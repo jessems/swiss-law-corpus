@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/192"
 title: "Regolamento di previdenza del 3 dicembre 2007 della Cassa di previdenza del Settore dei PF per i professori dei PF (RP-PF 2)"
 short: "RP-PF 2"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/192/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-192-20210101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/192/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2012-192-20220701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento di previdenza<br>della Cassa di previdenza del Settore dei PF<br>per
 
 (RP-PF 2)
 
-del 3 dicembre 2007 (Stato 1° gennaio 2021)
+del 3 dicembre 2007 (Stato 1° luglio 2022)
 
 L’organo paritetico della Cassa di previdenza del Settore dei PF (OP PF),
 
@@ -78,11 +78,11 @@ Il finanziamento delle spese amministrative, degli emolumenti dell’autorità d
 
 Gli assicurati e i beneficiari di rendite che hanno diritto a prestazioni di PUBLICA o i loro superstiti devono in particolare comunicare per scritto, senza indugio:
 
-- a. il matrimonio o il nuovo matrimonio, la registrazione di un’unione domestica ai sensi della LUD oppure l’inizio di una convivenza, nel caso del diritto a una rendita per coniugi o conviventi;
+- a.[^6] il matrimonio, il nuovo matrimonio oppure l’inizio di una convivenza, nel caso del diritto a una rendita per coniugi o conviventi;
 - b. la conclusione della formazione o il raggiungimento dell’abilità al lavoro di un figlio per il quale sussiste il diritto alla rendita per figli rispettivamente per orfani oltre il 18° anno di età;
 - c. il decesso della persona assicurata o del beneficiario di rendita.
 
-<sup>3</sup> Gli assicurati e i beneficiari di rendite aventi diritto a prestazioni di invalidità di PUBLICA devono inoltre comunicare spontaneamente per scritto e senza indugio le prestazioni e i proventi computabili ai sensi dell’articolo 77 capoverso 1, le loro modifiche, nonché i cambiamenti del grado di invalidità e dell’entità della rendita.[^6]
+<sup>3</sup> Gli assicurati e i beneficiari di rendite aventi diritto a prestazioni di invalidità di PUBLICA devono inoltre comunicare spontaneamente per scritto e senza indugio le prestazioni e i proventi computabili ai sensi dell’articolo 77 capoverso 1, le loro modifiche, nonché i cambiamenti del grado di invalidità e dell’entità della rendita.[^7]
 
 <sup>4</sup> I diritti nei confronti di altre assicurazioni o di altri responsabili devono essere comunicati spontaneamente per scritto e senza indugio a PUBLICA.
 
@@ -98,9 +98,9 @@ Gli assicurati e i beneficiari di rendite che hanno diritto a prestazioni di PUB
 
 <sup>5</sup> Le prestazioni sono in ogni caso pagate soltanto se l’avente diritto ha fornito tutti i documenti necessari alla valutazione del diritto alla prestazione. In caso di presentazione tardiva di questi documenti le prestazioni sono pagate senza interesse.
 
-###### Art. 12 Obbligo di informazione di PUBLICA, certificato di previdenza[^7]
+###### Art. 12 Obbligo di informazione di PUBLICA, certificato di previdenza[^8]
 
-<sup>1</sup> All’atto della sua ammissione a PUBLICA la persona assicurata riceve un certificato di previdenza, nel quale figurano le indicazioni determinanti per la previdenza professionale dell’assicurato. Quest’ultimo riceve almeno una volta all’anno un certificato di previdenza.[^8]
+<sup>1</sup> All’atto della sua ammissione a PUBLICA la persona assicurata riceve un certificato di previdenza, nel quale figurano le indicazioni determinanti per la previdenza professionale dell’assicurato. Quest’ultimo riceve almeno una volta all’anno un certificato di previdenza.[^9]
 
 <sup>2</sup> PUBLICA informa adeguatamente almeno una volta all’anno le persone assicurate in merito alla propria organizzazione e al proprio finanziamento nonché sulla composizione dell’organo paritetico.
 
@@ -116,7 +116,7 @@ Gli assicurati e i beneficiari di rendite che hanno diritto a prestazioni di PUB
 
 Le persone impiegate sono assicurate contro i rischi di vecchiaia, decesso e di invalidità a contare dal 1° gennaio successivo al compimento del 21° anno di età.
 
-###### Art. 15 e 16[^9]
+###### Art. 15 e 16[^10]
 
 ###### Art. 17 Persone non ammesse nell’assicurazione
 
@@ -124,7 +124,7 @@ Non sono ammesse nell’assicurazione di PUBLICA le persone impiegate:
 
 - a. occupate soltanto a titolo accessorio dal datore di lavoro della Cassa di previdenza del Settore dei PF e già assicurate obbligatoriamente per un’attività lucrativa principale oppure che esercitano un’attività indipendente a titolo di professione principale;
 - b. invalide ai sensi della LAI nella misura di almeno il 70 per cento;
-- b<sup>bis</sup>.[^10] che continuano ad essere affiliate provvisoriamente all’istituto di previdenza tenuto a versare loro prestazioni d’invalidità ai sensi dell’articolo 26*a* LPP
+- b<sup>bis</sup>.[^11] che continuano ad essere affiliate provvisoriamente all’istituto di previdenza tenuto a versare loro prestazioni d’invalidità ai sensi dell’articolo 26*a* LPP
 - c. che hanno compiuto il 65° anno di età; oppure
 - d. non attive in Svizzera o la cui attività nel nostro Paese non presenta probabilmente un carattere durevole e che sono già sufficientemente assicurate all’estero, se ne fanno domanda.
 
@@ -134,27 +134,27 @@ Non sono ammesse nell’assicurazione di PUBLICA le persone impiegate:
 
 L’assicurazione termina:
 
-- [tab] a.[^11] con la cessazione del rapporto di lavoro, sempreché a quel momento non sia maturato un diritto a prestazioni di vecchiaia o di invalidità e l’assicurazione non venga continuata conformemente all’articolo 18*d*;
-- b.[^12] con il compimento del 65° anno di età, fatto salvo l’articolo 18*b*;
-- c.[^13] …
+- [tab] a.[^12] con la cessazione del rapporto di lavoro, sempreché a quel momento non sia maturato un diritto a prestazioni di vecchiaia o di invalidità e l’assicurazione non venga continuata conformemente all’articolo 18*d*;
+- b.[^13] con il compimento del 65° anno di età, fatto salvo l’articolo 18*b*;
+- c.[^14] …
 
 <sup>2</sup> Per quanto concerne i rischi di decesso e di invalidità la persona interessata rimane assicurata presso PUBLICA per la durata di un mese dalla cessazione del rapporto di lavoro. Le prestazioni corrispondono a quelle che erano assicurate al momento della cessazione del rapporto di lavoro. Se entro questo periodo viene costituito un nuovo rapporto di previdenza, la competenza spetta al nuovo istituto di previdenza.
 
-###### Art. 18a[^14] Mantenimento della protezione previdenziale in caso di congedo non pagato
+###### Art. 18a[^15] Mantenimento della protezione previdenziale in caso di congedo non pagato
 
 Durante un congedo non pagato o parzialmente pagato, la persona assicurata può mantenere in tutto o in parte la copertura assicurativa avuta finora tenendo conto dell’articolo 29 e conformemente alle disposizioni del diritto del lavoro.
 
-###### Art. 18b[^15] Mantenimento della previdenza per la vecchiaia dopo il compimento del 65° anno di età
+###### Art. 18b[^16] Mantenimento della previdenza per la vecchiaia dopo il compimento del 65° anno di età
 
 Se il rapporto di lavoro continua dopo il compimento del 65° anno di età, la previdenza per la vecchiaia della persona assicurata è protratta fino alla cessazione del rapporto di lavoro, ma al massimo fino al compimento dei 70 anni. Su richiesta della persona assicurata è possibile rinunciare al mantenimento della previdenza per la vecchiaia.
 
-###### Art. 18c[^16] Mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante
+###### Art. 18c[^17] Mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante
 
 <sup>1</sup> Le persone assicurate che hanno compiuto i 58 anni il cui stipendio annuo determinante diminuisce al massimo della metà hanno la possibilità di chiedere il mantenimento totale o parziale della loro previdenza al livello del precedente guadagno assicurato.
 
 <sup>2</sup> La previdenza può essere mantenuta al livello del precedente guadagno assicurato al massimo fino alla fine del rapporto di lavoro. Essa termina in ogni caso al più tardi con il compimento del 65° anno di età.
 
-###### Art. 18d[^17] Continuazione dell’assicurazione in caso di scioglimento del rapporto di lavoro da parte del datore di lavoro o di comune intesa
+###### Art. 18d[^18] Continuazione dell’assicurazione in caso di scioglimento del rapporto di lavoro da parte del datore di lavoro o di comune intesa
 
 <sup>1</sup> Se il rapporto di lavoro di una persona assicurata è sciolto dopo il compimento del 58° anno di età e prima del compimento del 65° anno di età da parte del datore di lavoro o di comune intesa, ma su iniziativa del datore di lavoro, l’assicurazione può essere continuata su richiesta della persona assicurata ai sensi dell’articolo 47*a* capoversi 2–6 LPP. La comunicazione relativa alla continuazione dell’assicurazione deve pervenire a PUBLICA in forma scritta entro tre mesi dallo scioglimento del rapporto di lavoro.
 
@@ -188,7 +188,7 @@ Se l’assicurazione termina in seguito alla disdetta da parte della persona ass
 
 <sup>2</sup> I criteri decisivi per stabilire lo stipendio annuo determinante sono definiti dal datore di lavoro secondo principi uniformi per ogni categoria di persone assicurate e nell’osservanza delle disposizioni della LPP e delle sue disposizioni di esecuzione.
 
-<sup>3</sup> Lo stipendio annuo determinante non può superare il reddito soggetto ai contributi AVS della persona assicurata. Sono fatti salvi gli articoli 18*a* e 18*c*.[^18]
+<sup>3</sup> Lo stipendio annuo determinante non può superare il reddito soggetto ai contributi AVS della persona assicurata. Sono fatti salvi gli articoli 18*a* e 18*c*.[^19]
 
 ###### Art. 20 Guadagno assicurato
 
@@ -196,11 +196,11 @@ Se l’assicurazione termina in seguito alla disdetta da parte della persona ass
 
 <sup>2</sup> L’importo di coordinamento corrisponde al 30 per cento dello stipendio annuo determinante, ma al massimo all’importo limite inferiore di cui all’articolo 8 capoverso 1 LPP.
 
-<sup>3</sup> Nel caso delle persone assicurate parzialmente invalide per il calcolo del guadagno assicurato si applica per analogia l’articolo 21.[^19]
+<sup>3</sup> Nel caso delle persone assicurate parzialmente invalide per il calcolo del guadagno assicurato si applica per analogia l’articolo 21.[^20]
 
-<sup>4</sup> Il guadagno assicurato garantito immediatamente prima della riduzione funge da base di calcolo per il mantenimento del livello massimo di guadagno assicurato.[^20]
+<sup>4</sup> Il guadagno assicurato garantito immediatamente prima della riduzione funge da base di calcolo per il mantenimento del livello massimo di guadagno assicurato.[^21]
 
-###### Art. 21[^21] Occupazione a tempo parziale
+###### Art. 21[^22] Occupazione a tempo parziale
 
 Nel caso delle persone assicurate occupate a tempo parziale lo stipendio annuo determinante corrisponde allo stipendio che sarebbe realizzato in caso di occupazione al 100 per cento. Il guadagno assicurato corrisponde allo stipendio annuo determinante diminuito dell’importo di coordinamento e convertito nel grado di occupazione determinante per l’assicurazione.
 
@@ -220,12 +220,13 @@ Per il calcolo dei contributi di risparmio e del premio di rischio il guadagno a
 
 <sup>2</sup> Si applicano i seguenti contributi di risparmio:
 
-| Graduazione delle età (classe di contributo) | Contributo di risparmio della persona impiegata (%) | Contributo di risparmio del datore di lavoro (%) | Totale degli accrediti di vecchiaia (%) |
+| Graduazione delle età <br>(classe di contributo) | Contributo di risparmio <br>della persona impiegata (%) | Contributo di risparmio <br>del datore di lavoro (%) | Totale degli accrediti <br>di vecchiaia (%) |
 |---|---|---|---|
 | 22–34 | 5,80 | 10,30 | 16,10 |
 | 35–44 | 7,05 | 12,50 | 19,55 |
 | 45–54 | 11,50 | 20,50 | 32,00 |
-| 55–70 | 14,25 | 25,30 | 39,55.[^22] |
+| 55–65 | 14,25 | 25,30 | 39,55. |
+| 66–70 | 5,80 | 10,30 | 16,10.[^23] |
 
 <sup>3</sup> L’età per determinare i contributi di risparmio e quindi gli accrediti di vecchiaia corrisponde alla differenza tra l’anno civile corrente e l’anno di nascita della persona assicurata.
 
@@ -238,23 +239,23 @@ Per il calcolo dei contributi di risparmio e del premio di rischio il guadagno a
 | Graduazione delle età (classe di contributo) | Piano di previdenza complementare 1 Contributo volontario di risparmio (%) | Piano di previdenza complementare 2 Contributo volontario di risparmio (%) |
 |---|---|---|
 | 22–44 | 2,00 | 1,50 |
-| 45–70 | 2,00 | 3,50.[^23] |
+| 45–70 | 2,00 | 3,50.[^24] |
 
-<sup>2</sup> Il datore di lavoro comunica a PUBLICA, se e quale piano di previdenza complementare ha scelto la persona assicurata, la modifica della sua entità o la rinuncia completa. La mutazione ha di volta in volta effetto dal primo giorno del mese successivo alla comunicazione.[^24]
+<sup>2</sup> Il datore di lavoro comunica a PUBLICA, se e quale piano di previdenza complementare ha scelto la persona assicurata, la modifica della sua entità o la rinuncia completa. La mutazione ha di volta in volta effetto dal primo giorno del mese successivo alla comunicazione.[^25]
 
-<sup>3</sup> ...[^25]
+<sup>3</sup> ...[^26]
 
 <sup>4</sup> Il guadagno assicurato della persona assicurata costituisce la base di calcolo per determinare il contributo volontario di risparmio.
 
-<sup>5</sup> I contributi volontari di risparmio non sono accreditati all’avere di vecchiaia, ma su un conto di risparmio separato (conto del piano complementare). I prelievi anticipati nel quadro della promozione della proprietà d’abitazioni (art. 92) o i trasferimenti in seguito a divorzio (art. 99 cpv. 2 primo periodo) riducono in misura proporzionale il conto del piano complementare (conto del PC). Per la gestione del conto del PC si applicano le stesse regole come per la gestione dell’avere di vecchiaia (art. 36). Il tasso di interesse per i contributi volontari di risparmio rispettivamente per il conto del PC è stabilito nell’allegato 1.[^26]
+<sup>5</sup> I contributi volontari di risparmio non sono accreditati all’avere di vecchiaia, ma su un conto di risparmio separato (conto del piano complementare). I prelievi anticipati nel quadro della promozione della proprietà d’abitazioni (art. 92) o i trasferimenti in seguito a divorzio (art. 99 cpv. 2 primo periodo) riducono in misura proporzionale il conto del piano complementare (conto del PC). Per la gestione del conto del PC si applicano le stesse regole come per la gestione dell’avere di vecchiaia (art. 36). Il tasso di interesse per i contributi volontari di risparmio rispettivamente per il conto del PC è stabilito nell’allegato 1.[^27]
 
 ###### Art. 26 Premio di rischio
 
 <sup>1</sup> Per l’assicurazione dei rischi di decesso e di invalidità è riscosso un premio di rischio, calcolato in percento del guadagno assicurato. La percentuale è uguale per tutte le età.
 
-<sup>2</sup> Il premio di rischio è pagato dalla persona assicurata e dal datore di lavoro. La quota della persona assicurata al premio di rischio ammonta, indipendentemente dal piano in cui è assicurata, allo 0,55 per cento del guadagno assicurato. Il premio di rischio pagato dal datore di lavoro ammonta almeno allo 0,55 per cento.[^27]
+<sup>2</sup> Il premio di rischio è pagato dalla persona assicurata e dal datore di lavoro. La quota della persona assicurata al premio di rischio ammonta, indipendentemente dal piano in cui è assicurata, allo 0,55 per cento del guadagno assicurato. Il premio di rischio pagato dal datore di lavoro ammonta almeno allo 0,55 per cento.[^28]
 
-<sup>3</sup> È fatto salvo il pagamento del premio di rischio in caso di continuazione dell’assicurazione di cui all’articolo 18*d.*[^28]
+<sup>3</sup> È fatto salvo il pagamento del premio di rischio in caso di continuazione dell’assicurazione di cui all’articolo 18*d.*[^29]
 
 ###### Art. 27 Pagamento dei contributi di risparmio e del premio di rischio
 
@@ -262,7 +263,7 @@ Per il calcolo dei contributi di risparmio e del premio di rischio il guadagno a
 
 <sup>2</sup> Il contributo di risparmio (art. 24 e 25) e il premio di rischio (art. 26) della persona assicurata sono dedotti ogni mese dal suo stipendio. Il contributo di risparmio ai sensi dell’articolo 24 e il premio di rischio ai sensi dell’articolo 26, entrambi pagati dalla persona assicurata, nonché il contributo di risparmio prestato dal datore di lavoro figurano nella tabella dell’allegato 2.
 
-<sup>2bis</sup> In caso di continuazione dell’assicurazione di cui all’articolo 18*d*i contributi di risparmio e il premio di rischio sono integralmente dovuti dalla persona assicurata. Sono fatturati a quest’ultima a cadenza mensile.[^29]
+<sup>2bis</sup> In caso di continuazione dell’assicurazione di cui all’articolo 18*d*i contributi di risparmio e il premio di rischio sono integralmente dovuti dalla persona assicurata. Sono fatturati a quest’ultima a cadenza mensile.[^30]
 
 <sup>3</sup> L’obbligo di pagare i contributi e i premi insorge con l’ammissione nell’assicurazione.
 
@@ -273,18 +274,18 @@ Esso termina:
 - a. con il decesso della persona assicurata;
 - b. in caso di invalidità ai sensi dell’articolo 53;
 - c. con la cessazione del rapporto di lavoro;
-- [tab] c<sup>bis</sup>.[^30]con la cessazione della continuazione dell’assicurazione di cui all’articolo 18*d*;
+- [tab] c<sup>bis</sup>.[^31]con la cessazione della continuazione dell’assicurazione di cui all’articolo 18*d*;
 - d. tuttavia, al più tardi al compimento del 65° anno di età della persona assicurata per il premio di rischio e del 70° anno di età per i contributi di risparmio (art. 24 e 25);
 
 <sup>5</sup> È fatto salvo l’articolo 28.
 
-###### Art. 28 Obbligo di pagare i contributi e i premi in caso di entrata o uscita nel corso del mese, di congedo non pagato, di mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante e di decesso[^31]
+###### Art. 28 Obbligo di pagare i contributi e i premi in caso di entrata o uscita nel corso del mese, di congedo non pagato, di mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante e di decesso[^32]
 
 <sup>1</sup> È dovuto l’intero contributo mensile se l’ammissione della persona assicurata nell’assicurazione avviene prima del 15 del mese. Se l’ammissione della persona assicurata avviene il 15 del mese o dopo, i contributi sono dovuti a contare dal 1° giorno del mese successivo.
 
 <sup>2</sup> Non è dovuto alcun contributo per il mese corrente se la persona assicurata esce (ultimo giorno del rapporto di lavoro) prima del 15 del mese. Se l’uscita della persona assicurata avviene il 15 del mese o dopo, è dovuto l’intero contributo mensile.
 
-<sup>3</sup> La normativa ai sensi dei capoversi 1 e 2 si applica per analogia in caso di congedo non pagato (art. 29) e di mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante (art. 29*a*).[^32]
+<sup>3</sup> La normativa ai sensi dei capoversi 1 e 2 si applica per analogia in caso di congedo non pagato (art. 29) e di mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante (art. 29*a*).[^33]
 
 <sup>4</sup> In caso di decesso della persona assicurata è dovuto il contributo per tutto il mese.
 
@@ -294,7 +295,7 @@ Esso termina:
 
 <sup>2</sup> La persona assicurata può continuare l’assicurazione a contare dal secondo mese di congedo, pagando oltre ai propri contributi di risparmio e al premio di rischio, anche la parte di contributi di risparmio e premio di rischio a carico del datore di lavoro. Se mantiene l’assicurazione solo per i rischi di decesso e di invalidità, l’avere di vecchiaia e il conto del PC sono rimunerati fino alla fine del congedo (vedi allegato 1).
 
-###### Art. 29a[^33] Contributi di risparmio e premio di rischio per il mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante
+###### Art. 29a[^34] Contributi di risparmio e premio di rischio per il mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante
 
 <sup>1</sup> Se in caso di riduzione dello stipendio annuo determinante la persona assicurata mantiene la previdenza di cui all’articolo 18*c*, deve pagare oltre ai propri contributi di risparmio e al premio di rischio anche i contributi di risparmio e il premio di rischio del datore di lavoro per il mantenimento della previdenza al livello del precedente guadagno assicurato (art. 24 e 26).
 
@@ -304,25 +305,25 @@ Esso termina:
 
 Le prestazioni di uscita di altri istituti di previdenza e gli averi di istituti di libero passaggio devono essere trasferiti in caso di ammissione a PUBLICA. Essi sono integralmente accreditati all’avere di vecchiaia della persona assicurata.
 
-###### Art. 31[^34]
+###### Art. 31[^35]
 
-###### Art. 32 Riscatto – disposizioni generali[^35]
+###### Art. 32 Riscatto – disposizioni generali[^36]
 
-<sup>1</sup> Fatto salvo il capoverso 4, il riscatto delle prestazioni regolamentari è possibile entro i limiti stabiliti dalla LPP, conformemente all’allegato 3. Fatto salvo l’articolo 32*b* capoverso 2, sono determinanti l’età e il guadagno assicurato al momento del riscatto.[^36]
+<sup>1</sup> Fatto salvo il capoverso 4, il riscatto delle prestazioni regolamentari è possibile entro i limiti stabiliti dalla LPP, conformemente all’allegato 3. Fatto salvo l’articolo 32*b* capoverso 2, sono determinanti l’età e il guadagno assicurato al momento del riscatto.[^37]
 
-<sup>2</sup> …[^37]
+<sup>2</sup> …[^38]
 
-<sup>3</sup> I beneficiari di prestazioni di vecchiaia possono riscattare le prestazioni regolamentari soltanto nella misura in cui queste superano la protezione previdenziale esistente prima dell’insorgere dell’evento di previdenza vecchiaia.[^38]
+<sup>3</sup> I beneficiari di prestazioni di vecchiaia possono riscattare le prestazioni regolamentari soltanto nella misura in cui queste superano la protezione previdenziale esistente prima dell’insorgere dell’evento di previdenza vecchiaia.[^39]
 
 <sup>4</sup> I riscatti effettuati dopo l’insorgere dell’incapacità al lavoro che ha determinato l’invalidità sono rimborsati (art. 57 cpv. 3).
 
-<sup>5</sup> Se sono stati effettuati prelievi anticipati per la promozione della proprietà d’abitazioni, i riscatti possono essere effettuati soltanto dopo il rimborso di tali prelievi anticipati.[^39]
+<sup>5</sup> Se sono stati effettuati prelievi anticipati per la promozione della proprietà d’abitazioni, i riscatti possono essere effettuati soltanto dopo il rimborso di tali prelievi anticipati.[^40]
 
-###### Art. 32a[^40] Riscatto mediante conferimento unico fino al compimento del 65° anno di età
+###### Art. 32a[^41] Riscatto mediante conferimento unico fino al compimento del 65° anno di età
 
 Nel quadro dell’articolo 32 la persona assicurata può liberamente stabilire, entro 90 giorni dall’ammissione nell’assicurazione, l’entità del primo riscatto. Trascorso questo termine l’importo minimo del riscatto ammonta a 5000 franchi. Se la somma residua possibile di riscatto è inferiore a 5000 franchi l’intero importo deve essere pagato in un solo versamento.
 
-###### Art. 32b[^41] Riscatto mediante conferimento unico dopo il compimento del 65° anno di età
+###### Art. 32b[^42] Riscatto mediante conferimento unico dopo il compimento del 65° anno di età
 
 <sup>1</sup>
 
@@ -339,7 +340,7 @@ Per il calcolo della somma di riscatto è determinante:
 - b. il fattore (in per cento del guadagno assicurato) per l’età di 65 anni secondo l’allegato 3; e
 - c. l’avere di vecchiaia disponibile al momento del riscatto.
 
-###### Art. 32c[^42]
+###### Art. 32c[^43]
 
 ###### Art. 33 Aumento della rendita di vecchiaia in caso di pensionamento prima del compimento del 65° anno di età
 
@@ -387,7 +388,7 @@ La deduzione della quota di contributo è effettuata:
 - a. mensilmente dallo stipendio delle persone assicurate;
 - b. mensilmente dalla rendita dei beneficiari di rendite.
 
-<sup>3</sup> In caso di continuazione dell’assicurazione di cui all’articolo 18*d,* la persona assicurata è tenuta a pagare il proprio contributo di risanamento. Quest’ultimo è fatturato alla persona assicurata.[^43]
+<sup>3</sup> In caso di continuazione dell’assicurazione di cui all’articolo 18*d,* la persona assicurata è tenuta a pagare il proprio contributo di risanamento. Quest’ultimo è fatturato alla persona assicurata.[^44]
 
 # Capitolo 6: Prestazioni
 
@@ -403,10 +404,10 @@ L’avere di vecchiaia è composto:
 
 - a. dagli accrediti di vecchiaia ai sensi dell’articolo 24;
 - b. dalle prestazioni di uscita apportate ai sensi dell’articolo 30;
-- c.[^44] dagli importi che sono stati accreditati conformemente all’articolo 99 capoverso 1 in seguito a divorzio;
-- d.[^45] dai riscatti ai sensi dell’articolo 32*a* e 32*b*;
-- d<sup>bis</sup>.[^46] ...
-- d<sup>ter</sup>.[^47] dai riacquisti dopo un divorzio, conformemente all’articolo 99 capoverso 2 terzo periodo;
+- c.[^45] dagli importi che sono stati accreditati conformemente all’articolo 99 capoverso 1 in seguito a divorzio;
+- d.[^46] dai riscatti ai sensi dell’articolo 32*a* e 32*b*;
+- d<sup>bis</sup>.[^47] ...
+- d<sup>ter</sup>.[^48] dai riacquisti dopo un divorzio, conformemente all’articolo 99 capoverso 2 terzo periodo;
 - e. dai rimborsi dei prelievi anticipati per la proprietà d’abitazioni o dai versamenti provenienti dal ricavo della realizzazione di pegni su averi di previdenza;
 - f. da eventuali accrediti complementari;
 - g. da riscatti eventualmente effettuati dal datore di lavoro;
@@ -417,8 +418,8 @@ L’avere di vecchiaia è composto:
 Sono dedotti dall’avere di vecchiaia:
 
 - a. i prelievi anticipati nel quadro della promozione della proprietà d’abitazioni o provenienti dal ricavo della realizzazione di pegni su averi di previdenza (art. 91);
-- b.[^48] la quota di prestazione di uscita trasferita a favore del coniuge avente diritto in seguito a divorzio (art. 99 cpv. 2 primo periodo);
-- c.[^49] ...
+- b.[^49] la quota di prestazione di uscita trasferita a favore del coniuge avente diritto in seguito a divorzio (art. 99 cpv. 2 primo periodo);
+- c.[^50] ...
 
 <sup>4</sup> Per l’anno in corso gli accrediti di vecchiaia sono conteggiati senza interesse nell’avere di vecchiaia.
 
@@ -428,7 +429,7 @@ Sono dedotti dall’avere di vecchiaia:
 
 <sup>7</sup> Se insorge il caso di previdenza o la persona assicurata esce dalla cassa di previdenza durante l’anno in corso, l’interesse per lo stesso anno secondo l’allegato 1 è calcolato *pro rata temporis*in funzione dello stato dell’avere di vecchiaia alla fine dell’anno precedente.
 
-<sup>8</sup> Alla fine di ogni anno l’organo paritetico stabilisce il tasso di interesse per la rimunerazione dell’avere di vecchiaia per l’anno successivo sulla base del risultato annuale provvisorio nonché della situazione patrimoniale e di reddito della Cassa di previdenza del Settore dei PF.
+<sup>8</sup> Alla fine di ogni anno l’organo paritetico stabilisce il tasso di interesse per la rimunerazione dell’avere di vecchiaia per l’anno in corso sulla base del risultato annuale provvisorio e della situazione patrimoniale e di reddito della Cassa di previdenza del Settore dei PF nonché il tasso di interesse per la rimunerazione applicabile al calcolo della prestazione di uscita nell’anno successivo.[^51]
 
 ###### Art. 37 Nascita ed estinzione del diritto a una prestazione di vecchiaia
 
@@ -436,7 +437,7 @@ Sono dedotti dall’avere di vecchiaia:
 
 <sup>2</sup> Esso si estingue alla fine del mese nel corso del quale il beneficiario della rendita decede.
 
-<sup>3</sup> Se ha diritto a una rendita di vecchiaia alla fine del rapporto di lavoro e non ha ancora compiuto il 70° anno di età, la persona assicurata può esigere al posto della rendita di vecchiaia il trasferimento della prestazione di uscita all’istituto di previdenza del nuovo datore di lavoro. Se non ha ancora compiuto il 65° anno di età ed è annunciata all’assicurazione contro la disoccupazione o inizia un’attività lucrativa indipendente, può esigere al posto della rendita di vecchiaia il trasferimento della prestazione di uscita a un istituto di libero passaggio (art. 84).[^50]
+<sup>3</sup> Se ha diritto a una rendita di vecchiaia alla fine del rapporto di lavoro e non ha ancora compiuto il 70° anno di età, la persona assicurata può esigere al posto della rendita di vecchiaia il trasferimento della prestazione di uscita all’istituto di previdenza del nuovo datore di lavoro. Se non ha ancora compiuto il 65° anno di età ed è annunciata all’assicurazione contro la disoccupazione o inizia un’attività lucrativa indipendente, può esigere al posto della rendita di vecchiaia il trasferimento della prestazione di uscita a un istituto di libero passaggio (art. 84).[^52]
 
 <sup>4</sup> La persona assicurata deve chiedere per scritto a PUBLICA il trasferimento della prestazione di uscita al più tardi 30 giorni prima della fine del rapporto di lavoro. Se la domanda è effettuata meno di 30 giorni prima della fine del rapporto di lavoro o dopo tale fine, i relativi costi amministrativi possono essere fatturati alla persona assicurata sempreché il regolamento delle spese lo preveda.
 
@@ -444,35 +445,35 @@ Sono dedotti dall’avere di vecchiaia:
 
 <sup>1</sup> Se riduce il suo grado di occupazione dopo il compimento del 60° anno di età, la persona assicurata ha diritto a una prestazione parziale di vecchiaia corrispondente alla riduzione del grado di occupazione. Il grado di pensionamento parziale corrisponde alla riduzione del grado di occupazione.
 
-<sup>2</sup> Dopo il compimento del 60° anno di età la persona assicurata può chiedere a una o più riprese una prestazione parziale di vecchiaia.[^51]
+<sup>2</sup> Dopo il compimento del 60° anno di età la persona assicurata può chiedere a una o più riprese una prestazione parziale di vecchiaia.[^53]
 
-<sup>3</sup> In caso di pensionamento parziale, l’avere di vecchiaia nonché un eventuale avere su un conto del piano complementare (art. 25) sono convertiti proporzionalmente secondo l’articolo 39 in una prestazione parziale di vecchiaia. Le quote residue dell’avere di vecchiaia e dell’avere sul conto del piano complementare continuano ad essere gestite. Il guadagno assicurato residuo è calcolato conformemente alle disposizioni sull’occupazione a tempo parziale (art. 21).[^52]
+<sup>3</sup> In caso di pensionamento parziale, l’avere di vecchiaia nonché un eventuale avere su un conto del piano complementare (art. 25) sono convertiti proporzionalmente secondo l’articolo 39 in una prestazione parziale di vecchiaia. Le quote residue dell’avere di vecchiaia e dell’avere sul conto del piano complementare continuano ad essere gestite. Il guadagno assicurato residuo è calcolato conformemente alle disposizioni sull’occupazione a tempo parziale (art. 21).[^54]
 
-<sup>4</sup> L’articolo 37 capoversi 3 e 4 si applica per analogia se alla fine del rapporto di lavoro la persona assicurata ha diritto a una rendita parziale di vecchiaia e non ha ancora compiuto il 70° anno di età. È fatto salvo il mantenimento della previdenza di cui all’articolo 18*c.*[^53]
+<sup>4</sup> L’articolo 37 capoversi 3 e 4 si applica per analogia se alla fine del rapporto di lavoro la persona assicurata ha diritto a una rendita parziale di vecchiaia e non ha ancora compiuto il 70° anno di età. È fatto salvo il mantenimento della previdenza di cui all’articolo 18*c.*[^55]
 
 ###### Art. 39 Rendita di vecchiaia
 
 <sup>1</sup> Fatto salvo l’articolo 40, la prestazione di vecchiaia è versata come rendita.
 
-<sup>2</sup> L’importo della rendita annuale di vecchiaia è stabilito in funzione dell’avere di vecchiaia esistente al momento del pensionamento ai sensi dell’articolo 36, aumentato di un eventuale avere proveniente dal conto del PC (art. 25) e moltiplicato per il tasso di conversione determinante per l’età di pensionamento al momento del pensionamento secondo l’allegato 4; in caso di divorzio è fatto salvo l’articolo 99 capoversi 4 e 5.[^54]
+<sup>2</sup> L’importo della rendita annuale di vecchiaia è stabilito in funzione dell’avere di vecchiaia esistente al momento del pensionamento ai sensi dell’articolo 36, aumentato di un eventuale avere proveniente dal conto del PC (art. 25) e moltiplicato per il tasso di conversione determinante per l’età di pensionamento al momento del pensionamento secondo l’allegato 4; in caso di divorzio è fatto salvo l’articolo 99 capoversi 4 e 5.[^56]
 
 <sup>3</sup> Il tasso di conversione è stabilito con precisione mensile.
 
 ###### Art. 40 Prelievo di capitale
 
-<sup>1</sup> All’atto del pensionamento, la persona assicurata può prelevare, sotto forma di liquidazione in capitale unica, fino al 100 per cento della somma dell’avere di vecchiaia secondo l’articolo 36 nonché della somma di un eventuale avere derivante dal conto del PC (art. 25). Se la comunicazione del prelievo di capitale è effettuata meno di tre mesi prima del pensionamento, i costi amministrativi sono fatturati alla persona assicurata conformemente al regolamento delle spese. La liquidazione in capitale è versata ad avvenuto pagamento dei costi amministrativi.[^55]
+<sup>1</sup> All’atto del pensionamento, la persona assicurata può prelevare, sotto forma di liquidazione in capitale unica, fino al 100 per cento della somma dell’avere di vecchiaia secondo l’articolo 36 nonché della somma di un eventuale avere derivante dal conto del PC (art. 25). Se la comunicazione del prelievo di capitale è effettuata meno di tre mesi prima del pensionamento, i costi amministrativi sono fatturati alla persona assicurata conformemente al regolamento delle spese. La liquidazione in capitale è versata ad avvenuto pagamento dei costi amministrativi.[^57]
 
-<sup>2</sup> *...* [^56]
+<sup>2</sup> *...*[^58]
 
-<sup>2</sup> <sup>bis</sup>Se il rapporto di lavoro di una persona assicurata che può percepire una liquidazione in capitale è sciolto dal datore di lavoro, senza che questa ne abbia colpa, la stessa può comunicare il prelievo di capitale o l’unica modifica di un prelievo di capitale già comunicato fino al pensionamento. Per il pagamento dei costi amministrativi si applica per analogia il capoverso 1.[^57]
+<sup>2bis</sup> Se il rapporto di lavoro di una persona assicurata che può percepire una liquidazione in capitale è sciolto dal datore di lavoro, senza che questa ne abbia colpa, la stessa può comunicare il prelievo di capitale o l’unica modifica di un prelievo di capitale già comunicato fino al pensionamento. Per il pagamento dei costi amministrativi si applica per analogia il capoverso 1.[^59]
 
 <sup>3</sup> Nel caso degli assicurati coniugati il prelievo di una liquidazione unica in capitale presuppone il consenso scritto del coniuge, con firma autenticata. Invece di fare autenticare la firma, il coniuge può firmare personalmente presso PUBLICA la dichiarazione di consenso, presentando un documento ufficiale di identità.
 
 <sup>4</sup> Fatta salva la rendita transitoria, la rendita di vecchiaia e le relative altre prestazioni assicurate sono ridotte in misura corrispondente alla liquidazione in capitale ottenuta.
 
-<sup>5</sup> Se sono stati effettuati riscatti (art. 32, 32*a*, 32*b*e 33), nel corso dei tre anni successivi le prestazioni che ne risultano non possono essere ritirate dalla previdenza sotto forma di capitale. Sono esclusi da questa limitazione i riacquisti in caso di divorzio secondo l’articolo 22*d* LFLP.[^58]
+<sup>5</sup> Se sono stati effettuati riscatti (art. 32, 32*a*, 32*b*e 33), nel corso dei tre anni successivi le prestazioni che ne risultano non possono essere ritirate dalla previdenza sotto forma di capitale. Sono esclusi da questa limitazione i riacquisti in caso di divorzio secondo l’articolo 22*d* LFLP.[^60]
 
-<sup>6</sup> Il prelievo di capitale è escluso se la continuazione dell’assicurazione di cui all’articolo 18*d* ha avuto una durata di oltre due anni. [^59]
+<sup>6</sup> Il prelievo di capitale è escluso se la continuazione dell’assicurazione di cui all’articolo 18*d* ha avuto una durata di oltre due anni. [^61]
 
 ###### Art. 41 Diritto alla rendita per figli del beneficiario di una rendita di vecchiaia
 
@@ -480,7 +481,7 @@ Sono dedotti dall’avere di vecchiaia:
 
 <sup>2</sup> Per i figli in formazione dopo il compimento del 18° anno di età deve essere fornita spontaneamente ogni anno la prova della formazione. In assenza di questa prova il versamento della rendita per figli del beneficiario di una rendita di vecchiaia è sospeso.
 
-###### Art. 42[^60] Entità della rendita per figli del beneficiario di una rendita di vecchiaia
+###### Art. 42[^62] Entità della rendita per figli del beneficiario di una rendita di vecchiaia
 
 La rendita per figli del beneficiario di una rendita di vecchiaia ammonta a un sesto della rendita di vecchiaia corrente; in caso di divorzio è fatto salvo l’articolo 99 capoverso 6 primo periodo.
 
@@ -526,9 +527,9 @@ Al decesso della persona assicurata o del beneficiario di una rendita di vecchia
 Se non adempie nessuna di queste condizioni, il coniuge superstite ha diritto:
 
 - a. in caso di decesso della persona assicurata, a una liquidazione unica pari a tre rendite annue per coniugi, ma almeno all’entità del capitale garantito in caso di decesso di cui all’articolo 50;
-- b. in caso di decesso della persona beneficiaria della rendita, a una liquidazione unica pari a tre rendite annue per coniugi.[^61]
+- b. in caso di decesso della persona beneficiaria della rendita, a una liquidazione unica pari a tre rendite annue per coniugi.[^63]
 
-<sup>2bis</sup> Se in un caso di cui al capoverso 2 nasce un diritto alla rendita per coniugi dopo che il coniuge superstite ha ricevuto la liquidazione, quest’ultima è computata nella rendita per coniugi.[^62]
+<sup>2bis</sup> Se in un caso di cui al capoverso 2 nasce un diritto alla rendita per coniugi dopo che il coniuge superstite ha ricevuto la liquidazione, quest’ultima è computata nella rendita per coniugi.[^64]
 
 <sup>3</sup> Il diritto alla rendita per coniugi nasce con il decesso della persona assicurata, ma al più presto il giorno successivo a quello in cui cessa il diritto della persona defunta allo stipendio, al godimento ulteriore dello stipendio, alla rendita di vecchiaia o di invalidità.
 
@@ -539,9 +540,9 @@ Se non adempie nessuna di queste condizioni, il coniuge superstite ha diritto:
 Il coniuge divorziato è equiparato al vedovo per quanto riguarda il diritto alle prestazioni di cui al capoverso 1 se:
 
 - a. il matrimonio è durato almeno dieci anni; e
-- b.[^63] in seguito a divorzio gli è stata assegnata una rendita ai sensi dell’articolo 124*e* capoverso 1 oppure 126 capoverso 1 CC.
+- b.[^65] in seguito a divorzio gli è stata assegnata una rendita ai sensi dell’articolo 124*e* capoverso 1 oppure 126 capoverso 1 CC.
 
-<sup>5bis</sup> Il diritto del coniuge divorziato di cui al capoverso 5 sussiste fintantoché sarebbe dovuta la rendita assegnata in seguito a divorzio.[^64]
+<sup>5bis</sup> Il diritto del coniuge divorziato di cui al capoverso 5 sussiste fintantoché sarebbe dovuta la rendita assegnata in seguito a divorzio.[^66]
 
 <sup>6</sup> L’entità della rendita per coniugi per il coniuge divorziato è retta dall’articolo 46 capoverso 3.
 
@@ -596,7 +597,7 @@ Le rendite per coniugi o conviventi ammontano:
 
 <sup>3</sup> La rendita per coniugi secondo l’articolo 44 capoverso 5 corrisponde all’importo della rendita per coniugi ai sensi della LPP (prestazione minima LPP).
 
-<sup>4</sup> La rendita è ridotta nella misura in cui, sommata alle prestazioni per superstiti dell’AVS, supera l’importo delle pretese derivanti dalla sentenza di divorzio. Le rendite per superstiti dell’AVS sono conteggiate soltanto nella misura in cui queste superano un proprio diritto a una rendita di invalidità dell’AI o una rendita di vecchiaia dell’AVS.[^65]
+<sup>4</sup> La rendita è ridotta nella misura in cui, sommata alle prestazioni per superstiti dell’AVS, supera l’importo delle pretese derivanti dalla sentenza di divorzio. Le rendite per superstiti dell’AVS sono conteggiate soltanto nella misura in cui queste superano un proprio diritto a una rendita di invalidità dell’AI o una rendita di vecchiaia dell’AVS.[^67]
 
 ###### Art. 47 Diritto alla rendita per orfani
 
@@ -622,7 +623,7 @@ Il diritto alla rendita per orfani si estingue quando l’orfano muore o compie 
 La rendita per orfani ammonta:
 
 - a. al decesso di una persona assicurata che non ha ancora compiuto i 65 anni di età: a un sesto della rendita di invalidità assicurata;
-- b.[^66] al decesso di un beneficiario di una rendita di vecchiaia o di invalidità: a un sesto della rendita di vecchiaia corrente o della rendita di invalidità assicurata; in caso di divorzio è fatto salvo l’articolo 99 capoverso 6 secondo periodo;
+- b.[^68] al decesso di un beneficiario di una rendita di vecchiaia o di invalidità: a un sesto della rendita di vecchiaia corrente o della rendita di invalidità assicurata; in caso di divorzio è fatto salvo l’articolo 99 capoverso 6 secondo periodo;
 - c. al decesso di una persona assicurata che ha compiuto i 65 anni di età: a un sesto della rendita di vecchiaia acquisita al momento del decesso della persona assicurata, calcolata in base all’avere di vecchiaia ai sensi dell’articolo 36.
 
 <sup>2</sup> Gli orfani di padre e madre hanno diritto a una doppia rendita per orfani.
@@ -634,7 +635,7 @@ La rendita per orfani ammonta:
 Qualora al decesso di una persona assicurata non sussista alcun diritto ai sensi degli articoli 44 e 45, PUBLICA versa un capitale garantito in caso di decesso. A prescindere dal diritto delle successioni, sono aventi diritto nell’ordine seguente:
 
 - a. le persone fisiche che erano assistite in misura considerevole dalla persona assicurata;
-- b.[^67] la persona che ha ininterrottamente convissuto con la persona assicurata negli ultimi cinque anni prima del decesso o che deve provvedere al mantenimento di uno o più figli comuni, sempreché adempia le condizioni del diritto di cui all’articolo 45 capoversi 2 e 3;
+- b.[^69] la persona che ha ininterrottamente convissuto con la persona assicurata negli ultimi cinque anni prima del decesso o che deve provvedere al mantenimento di uno o più figli comuni, sempreché adempia le condizioni del diritto di cui all’articolo 45 capoversi 2 e 3;
 - c. i figli della persona assicurata;
 - d. i genitori.
 
@@ -652,7 +653,7 @@ Il capitale garantito in caso di decesso destinato agli aventi diritto ai sensi 
 
 ###### Art. 51 Invalidità
 
-<sup>1</sup> ...[^68]
+<sup>1</sup> ...[^70]
 
 <sup>2</sup>
 
@@ -666,20 +667,20 @@ Ha diritto alle prestazioni di invalidità la persona assicurata che:
 
 <sup>4</sup> In caso di pensionamento prima del compimento del 65° anno di età il diritto alla rendita di invalidità è dato unicamente se l’incapacità al lavoro che ha portato all’invalidità è insorta prima del pensionamento.
 
-###### Art. 52[^69] Nascita del diritto e inizio del pagamento
+###### Art. 52[^71] Nascita del diritto e inizio del pagamento
 
 <sup>1</sup> Per la nascita del diritto alle prestazioni di invalidità sono applicabili per analogia le pertinenti disposizioni della LAI (art. 26 cpv. 1 LPP).
 
 <sup>2</sup> Il pagamento delle prestazioni di invalidità presuppone una decisione dell’AI passata in giudicato. Esso inizia alla cessazione del diritto della persona invalida alla continuazione del versamento dello stipendio da parte del datore di lavoro.
 
-###### Art. 52a[^70] Estinzione del diritto
+###### Art. 52a[^72] Estinzione del diritto
 
 Il diritto del beneficiario della rendita alle prestazioni di invalidità si estingue:
 
 - a. in caso di decesso; oppure
 - b. nella misura in cui egli recupera la capacità al guadagno, fatto salvo l’articolo 52*b* capoversi 1 e 2.
 
-###### Art. 52b[^71] Diritto in caso di riduzione o soppressione della rendita AI
+###### Art. 52b[^73] Diritto in caso di riduzione o soppressione della rendita AI
 
 <sup>1</sup> Se la rendita AI è ridotta o soppressa in seguito all’abbassamento del grado di invalidità, il beneficiario della rendita continua per tre anni ad essere assicurato, alle stesse condizioni, sempre che prima della riduzione o della soppressione della rendita AI egli abbia partecipato ai provvedimenti di reintegrazione o che la rendita AI gli sia stata ridotta o soppressa in seguito alla ripresa dell’attività lucrativa o dell’aumento del grado di occupazione (art. 26*a* cpv. 1 LPP).
 
@@ -689,7 +690,7 @@ Il diritto del beneficiario della rendita alle prestazioni di invalidità si est
 
 <sup>4</sup> Se una rendita dell’AI è ridotta o soppressa sulla base di un riesame ai sensi della lettera a delle disposizioni finali della modifica del 18 marzo 2011 della LAI, il diritto alle prestazioni di invalidità si riduce o estingue nel momento in cui il beneficiario della rendita non percepisce alcuna rendita dell’AI o tale rendita è ridotta.
 
-###### Art. 53[^72] Esenzione dal pagamento dei contributi di risparmio e del premio di rischio
+###### Art. 53[^74] Esenzione dal pagamento dei contributi di risparmio e del premio di rischio
 
 Fintanto che il diritto alle prestazioni di invalidità sussiste, la persona assicurata e il datore di lavoro sono esentati dal pagamento dei contributi di risparmio secondo l’articolo 24 e del premio di rischio secondo l’articolo 26 in misura corrispondente al diritto alla rendita. L’esenzione dal pagamento dei contributi di risparmio è data solamente in considerazione dell’articolo 54.
 
@@ -699,7 +700,7 @@ Fintanto che il diritto alle prestazioni di invalidità sussiste, la persona ass
 
 <sup>2</sup> In vista di un reinserimento la parte passiva dell’avere di vecchiaia della persona assicurata è aumentata in ragione degli accrediti annui di vecchiaia ai sensi dell’articolo 24 che le sarebbero stati accordati se non fosse divenuta invalida; è determinante in questo caso il guadagno assicurato al momento in cui è subentrata l’incapacità al lavoro che ha portato all’invalidità. Eventuali compensazioni del rincaro fino alla nascita del diritto alla rendita di invalidità sono prese in considerazione.
 
-<sup>3</sup> In caso di reinserimento la prestazione di uscita corrisponde alla parte dell’avere di vecchiaia costituito secondo il capoverso 2 che diviene nuovamente attiva con l’estinzione del diritto alla rendita di invalidità; in caso di divorzio è fatto salvo l’articolo 99 capoverso 3 primo periodo.[^73]
+<sup>3</sup> In caso di reinserimento la prestazione di uscita corrisponde alla parte dell’avere di vecchiaia costituito secondo il capoverso 2 che diviene nuovamente attiva con l’estinzione del diritto alla rendita di invalidità; in caso di divorzio è fatto salvo l’articolo 99 capoverso 3 primo periodo.[^75]
 
 ###### Art. 55 Trattamento dell’avere proveniente dal conto del PC (art. 25) in caso di invalidità
 
@@ -727,15 +728,15 @@ La persona invalida ha diritto:
 
 <sup>1</sup>
 
-L’intera rendita di invalidità è calcolata secondo il tasso di conversione applicabile all’età ordinaria di pensionamento AVS (allegato 4). Fatto salvo l’articolo 99 capoverso 3 in caso di divorzio sono computati come avere di vecchiaia:[^74]
+L’intera rendita di invalidità è calcolata secondo il tasso di conversione applicabile all’età ordinaria di pensionamento AVS (allegato 4). Fatto salvo l’articolo 99 capoverso 3 in caso di divorzio sono computati come avere di vecchiaia:[^76]
 
 - a. l’avere di vecchiaia secondo l’articolo 36 che la persona assicurata ha acquisito fino alla nascita del diritto alla prestazione di invalidità;
-- b.[^75] la somma degli accrediti di vecchiaia secondo l’articolo 24 a contare dalla nascita del diritto alla prestazione di invalidità fino al compimento del 65° anno di età; è determinante ai fini dell’entità degli accrediti di vecchiaia il guadagno assicurato al momento dell’insorgere dell’incapacità al lavoro che ha portato all’invalidità. Eventuali compensazioni del rincaro fino alla nascita del diritto alla rendita di invalidità non sono prese in considerazione; e
+- b.[^77] la somma degli accrediti di vecchiaia secondo l’articolo 24 a contare dalla nascita del diritto alla prestazione di invalidità fino al compimento del 65° anno di età; è determinante ai fini dell’entità degli accrediti di vecchiaia il guadagno assicurato al momento dell’insorgere dell’incapacità al lavoro che ha portato all’invalidità. Eventuali compensazioni del rincaro fino alla nascita del diritto alla rendita di invalidità non sono prese in considerazione; e
 - c. l’interesse del due per cento per anno a partire dall’età di 53 anni sui rispettivi contributi conformemente alle lettere a e b a contare dalla nascita del diritto alla prestazione di invalidità fino alla fine dell’anno civile in cui la persona assicurata ha compiuto il 64° anno di età.
 
 <sup>2</sup> In base alla stima (proiezione) di cui al capoverso 1 lettera c, l’età per determinare la rimunerazione corrisponde alla differenza tra l’anno civile corrente e l’anno di nascita della persona assicurata. Si applica l’articolo 36 capoversi 4 e 5.
 
-<sup>3</sup> Nel calcolo dell’avere di vecchiaia secondo il capoverso 1 non sono presi in considerazione i riscatti effettuati e gli averi trasferiti da conti o polizze esistenti di libero passaggio dopo l’insorgere dell’incapacità al lavoro che ha portato all’invalidità. Tali riscatti e versamenti sono rimborsati.[^76]
+<sup>3</sup> Nel calcolo dell’avere di vecchiaia secondo il capoverso 1 non sono presi in considerazione i riscatti effettuati e gli averi trasferiti da conti o polizze esistenti di libero passaggio dopo l’insorgere dell’incapacità al lavoro che ha portato all’invalidità. Tali riscatti e versamenti sono rimborsati.[^78]
 
 <sup>4</sup> Se il diritto a una rendita di invalidità nasce nel corso di un congedo non pagato o di un congedo parzialmente pagato, l’ultimo guadagno assicurato prima dell’inizio del congedo è determinante per il calcolo della rendita di invalidità.
 
@@ -747,11 +748,11 @@ L’intera rendita di invalidità è calcolata secondo il tasso di conversione a
 
 <sup>2</sup> Per i figli in formazione dopo il compimento del 18° anno di età deve essere fornita spontaneamente ogni anno la prova della formazione. In assenza di questa prova il versamento della rendita per figli del beneficiario di una rendita di invalidità è sospeso.
 
-###### Art. 59[^77] Entità della rendita per figli del beneficiario di una rendita di invalidità
+###### Art. 59[^79] Entità della rendita per figli del beneficiario di una rendita di invalidità
 
 La rendita per figli del beneficiario di una rendita di invalidità ammonta a un sesto della rendita di invalidità; in caso di divorzio è fatto salvo l’articolo 99 capoverso 6 primo periodo.
 
-# Capitolo 7: Rendita transitoria, invalidità professionale e piano sociale
+# Capitolo 7: Rendita transitoria e piano sociale[^80]
 
 ## Sezione 1: Rendita transitoria
 
@@ -765,13 +766,13 @@ La rendita per figli del beneficiario di una rendita di invalidità ammonta a un
 
 <sup>4</sup>
 
-La persona assicurata comunica a PUBLICA, al più tardi tre mesi prima della riscossione della rendita transitoria, secondo quali dei principi di calcolo seguenti intende finanziare la propria quota:[^78]
+La persona assicurata comunica a PUBLICA, al più tardi tre mesi prima della riscossione della rendita transitoria, secondo quali dei principi di calcolo seguenti intende finanziare la propria quota:[^81]
 
 - a. con una riduzione a vita immediata della rendita di vecchiaia alla quale ha diritto ai sensi dell’articolo 39 (allegato 5, tabella 1); oppure
 - b. con una riduzione a vita, a contare dal raggiungimento dell’età AVS, della rendita di vecchiaia e delle prestazioni ad essa connesse, alle quali ha diritto ai sensi dell’articolo 39 (allegato 6, cifra I, tabella 1); oppure
 - c. con il riscatto della riduzione (allegato 5, tabella 2).
 
-<sup>4bis</sup> Se la comunicazione della persona assicurata perviene a PUBLICA meno di tre mesi prima della riscossione della rendita transitoria, i costi amministrativi sono fatturati alla persona assicurata conformemente al regolamento delle spese.[^79]
+<sup>4bis</sup> Se la comunicazione della persona assicurata perviene a PUBLICA meno di tre mesi prima della riscossione della rendita transitoria, i costi amministrativi sono fatturati alla persona assicurata conformemente al regolamento delle spese.[^82]
 
 <sup>5</sup> In caso di decesso prima del raggiungimento dell’età AVS di un beneficiario della rendita che ha optato a favore del finanziamento secondo il capoverso 4 lettera b, le prestazioni per superstiti sono ridotte sotto il profilo attuariale (allegato 6, numero II).
 
@@ -783,59 +784,9 @@ La persona assicurata comunica a PUBLICA, al più tardi tre mesi prima della ris
 
 <sup>2</sup> Il datore di lavoro comunica a PUBLICA il grado medio di occupazione tre mesi prima dell’uscita per motivi di età della persona assicurata.
 
-## Sezione 2: Prestazione di invalidità professionale
+## Sezione 2: ...
 
-###### Art. 62 Diritto
-
-<sup>1</sup>
-
-In caso di invalidità professionale la persona assicurata ha diritto a una prestazione di invalidità professionale se:
-
-- a. ha compiuto il 50° anno di età;
-- b. una decisione dell’AI che esclude il diritto a una rendita o che prevede soltanto una rendita parziale passa in giudicato; e
-- c. i provvedimenti di integrazione sono stati infruttuosi senza che vi fosse colpa della persona assicurata.
-
-<sup>2</sup> È data invalidità professionale integrale se per motivi di salute una persona assicurata non è più in grado di esercitare l’attività esercitata finora o un’altra attività ragionevolmente esigibile e se in virtù della decisione dell’AI non ha diritto a una rendita.
-
-<sup>3</sup>
-
-È data invalidità professionale parziale se per motivi di salute una persona assicurata:
-
-- a. non è più in grado di esercitare l’attività esercitata finora o un’altra attività ragionevolmente esigibile e se in virtù della decisione dell’AI ha diritto a una rendita parziale; oppure
-- b. è solo parzialmente in grado di esercitare l’attività esercitata finora o un’altra attività ragionevolmente esigibile e se in virtù della decisione dell’AI non ha alcun diritto a una rendita, oppure soltanto il diritto a una rendita parziale che non superi il grado di invalidità professionale secondo l’articolo 63 capoverso 6.
-
-<sup>4</sup> La presenza di un’invalidità professionale è constatata dal servizio medico ai sensi dell’articolo 47 OPers PF su richiesta del datore di lavoro.
-
-<sup>5</sup> Il servizio medico si esprime in merito al momento in cui è subentrata l’invalidità professionale integrale o parziale. La sua decisione è determinante per la fissazione della nascita del diritto alle prestazioni in seguito a invalidità professionale.
-
-<sup>6</sup> Il diritto alla rendita di invalidità professionale si estingue con il decesso del beneficiario di rendita, ma al più tardi e nella misura in cui la persona assicurata ha diritto a una rendita dell’AI o nella misura in cui, secondo le constatazioni del servizio medico, non sussiste più alcuna invalidità professionale.
-
-<sup>7</sup> Il diritto alla rendita AI di sostituzione si estingue con il decesso del beneficiario di rendita, ma al più tardi e nella misura in cui ha diritto a una rendita AI o AVS o nella misura in cui, secondo le constatazioni del servizio medico, non sussiste più alcuna invalidità professionale. Se l’AI versa retroattivamente le sue rendite, le rendite AI di sostituzione versate in eccesso devono essere restituite a PUBLICA (art. 63 cpv. 1 lett. b).
-
-<sup>8</sup> I beneficiari di prestazioni di invalidità professionale hanno diritto a una rendita per figli complementare alla rendita per invalidità professionale per ogni figlio che avrebbe diritto a una rendita per orfani nel caso del loro decesso (art. 47). Il diritto a una rendita per figli nasce simultaneamente al diritto alla rendita di invalidità professionale. Esso si estingue con la soppressione della rendita di invalidità professionale o se le condizioni ai sensi dell’articolo 47 capoverso 3 non sono più adempiute. L’articolo 47 capoverso 4 si applica anche alle rendite per figli complementari alla rendita di invalidità professionale.
-
-<sup>9</sup> Gli articoli 53 e 54 si applicano per analogia al diritto all’esenzione dai contributi e dal premio in funzione del grado di invalidità professionale (art. 63 cpv. 6) e alla costituzione dell’avere di vecchiaia della persona con invalidità professionale.
-
-<sup>10</sup> Il datore di lavoro trasferisce a PUBLICA il capitale di copertura necessario per il finanziamento delle prestazioni in seguito a invalidità professionale.
-
-###### Art. 63 Genere e entità delle prestazioni di invalidità professionale
-
-<sup>1</sup>
-
-La prestazione di invalidità professionale si compone di:
-
-- a. una rendita di invalidità professionale;
-- b. una rendita AI di sostituzione.
-
-<sup>2</sup> La rendita annuale intera di invalidità professionale corrisponde alla rendita annuale intera di invalidità ai sensi dell’articolo 56.
-
-<sup>3</sup> La rendita annuale intera AI di sostituzione corrisponde all’importo massimo della rendita intera AVS, ponderato in funzione del grado medio di occupazione. I datori di lavoro comunicano a PUBLICA il grado medio di occupazione.
-
-<sup>4</sup> La rendita intera per figli complementare alla rendita di invalidità professionale corrisponde a un sesto della rendita intera di invalidità professionale; in caso di divorzio è fatto salvo l’articolo 99 capoverso 6 primo periodo.[^80]
-
-<sup>5</sup> Il diritto alle prestazioni di invalidità professionale sussiste in misura pari al grado di invalidità professionale.
-
-<sup>6</sup> Il grado di invalidità professionale corrisponde alla differenza tra il guadagno assicurato prima e il guadagno assicurato dopo che è subentrato il danno alla salute e sono state eseguite misure mediche o provvedimenti di integrazione professionale; si tiene conto di un’eventuale rendita parziale assegnata dall’AI.
+###### Art. 62 e 63[^83]
 
 ## Sezione 3: Prestazioni del piano sociale
 
@@ -859,7 +810,7 @@ Al posto delle rendite PUBLICA eroga una liquidazione in capitale stabilita seco
 
 - a. la rendita di vecchiaia è inferiore al 10 per cento o la rendita per figli del beneficiario di una rendita di vecchiaia è inferiore al 2 per cento dell’importo minimo della rendita di vecchiaia ai sensi dell’articolo 34 LAVS;
 - b. la rendita per coniugi o la rendita per conviventi è inferiore al 6 per cento o la rendita per orfani è inferiore al 2 per cento dell’importo minimo della rendita di vecchiaia ai sensi dell’articolo 34 LAVS;
-- c. la rendita di invalidità o la rendita di invalidità professionale è inferiore al 10 per cento o la rendita per figli del beneficiario di una rendita di invalidità è inferiore al 2 per cento dell’importo minimo della rendita di vecchiaia ai sensi dell’articolo 34 LAVS.
+- c.[^84] la rendita di invalidità è inferiore al 10 per cento o la rendita per figli del beneficiario di una rendita di invalidità è inferiore al 2 per cento dell’importo minimo della rendita di vecchiaia ai sensi dell’articolo 34 LAVS.
 
 <sup>2</sup> Con il pagamento del capitale si estinguono tutti gli altri diritti della persona assicurata o dei suoi superstiti nei confronti di PUBLICA, in particolare i diritti a eventuali futuri adeguamenti legali o volontari all’evoluzione dei prezzi nonché alla rendita per figli del beneficiario di una rendita di vecchiaia o di invalidità.
 
@@ -891,7 +842,7 @@ Se PUBLICA è tenuta a fornire una prestazione anticipata perché l’istituto d
 
 <sup>1</sup> PUBLICA provvede alla rettifica se risulta a posteriori che una prestazione è stata fissata in maniera inesatta.
 
-<sup>2</sup> Se ha fornito una prestazione di rendita troppo bassa, PUBLICA procede immediatamente al pagamento delle prestazioni arretrate in seguito alla rettifica senza interesse. Se PUBLICA è posta in mora, paga gli interessi di mora secondo l’allegato 1.[^81]
+<sup>2</sup> Se ha fornito una prestazione di rendita troppo bassa, PUBLICA procede immediatamente al pagamento delle prestazioni arretrate in seguito alla rettifica senza interesse. Se PUBLICA è posta in mora, paga gli interessi di mora secondo l’allegato 1.[^85]
 
 ###### Art. 72 Restituzione delle prestazioni ricevute indebitamente
 
@@ -921,7 +872,7 @@ Le rendite di vecchiaia, per superstiti e di invalidità sono adeguate all’evo
 
 <sup>2</sup> Nei casi di rigore si può rinunciare in tutto o in parte alla riduzione delle prestazioni. La Commissione della Cassa disciplina i dettagli in un regolamento per i casi di rigore.
 
-###### Art. 77[^82] Sovraindennizzo
+###### Art. 77[^86] Sovraindennizzo
 
 <sup>1</sup> Per il calcolo del sovraindennizzo si applicano gli articoli 34*a* LPP, 24, 24*a* e 25 OPP 2. In deroga all’articolo 34*a* capoverso 1 LPP, le prestazioni per superstiti, di invalidità e di invalidità professionale di PUBLICA unitamente alle altre prestazioni di medesimo genere e destinazione nonché a ulteriori proventi computabili non possono superare il 100 per cento del guadagno presumibilmente perso.
 
@@ -953,7 +904,7 @@ Non è dato diritto a una prestazione di uscita se il rapporto di lavoro di una 
 
 <sup>2</sup> Nel caso di una persona parzialmente invalida il diritto è limitato alla prestazione di uscita sulla parte attiva dell’assicurazione.
 
-###### Art. 81a[^83] Diritto al termine dell’assicurazione secondo l’articolo 18d
+###### Art. 81a[^87] Diritto al termine dell’assicurazione secondo l’articolo 18d
 
 Se l’assicurazione termina senza che subentri un evento di previdenza, il diritto alla prestazione di uscita si fonda sull’articolo 18*d* capoversi 6 e 7.
 
@@ -978,7 +929,7 @@ Se l’assicurazione termina senza che subentri un evento di previdenza, il diri
 La persona assicurata può esigere il pagamento in contanti della prestazione di uscita se:
 
 - a. lascia definitivamente la Svizzera e non si stabilisce nel Principato del Liechtenstein; è fatto salvo il capoverso 4;
-- b.[^84] inizia un’attività lucrativa indipendente in Svizzera e non sottostà più alla previdenza professionale obbligatoria; oppure
+- b.[^88] inizia un’attività lucrativa indipendente in Svizzera e non sottostà più alla previdenza professionale obbligatoria; oppure
 - c. la prestazione di uscita è inferiore al contributo annuo che ha versato.
 
 <sup>2</sup>
@@ -992,25 +943,25 @@ La persona uscente da PUBLICA deve fornire la prova dell’esistenza di un motiv
 
 <sup>4</sup> La persona assicurata non può esigere un pagamento in contanti pari all’avere di vecchiaia ai sensi dell’articolo 15 LPP, acquisito fino al momento dell’uscita da PUBLICA, se trasferisce il proprio domicilio in uno Stato membro dell’Unione europea, in Islanda o in Norvegia e sottostà ulteriormente in detto Stato all’assicurazione obbligatoria per la vecchiaia e dei rischi di decesso e di invalidità.
 
-<sup>5</sup> ... [^85]
+<sup>5</sup> ... [^89]
 
 <sup>6</sup> Nel caso degli assicurati coniugati il pagamento in contanti della prestazione di uscita presuppone il consenso scritto del coniuge, con firma autenticata. Invece di fare autenticare la firma, il coniuge può firmare personalmente presso PUBLICA la dichiarazione di consenso, prestando un documento ufficiale di identità.
 
 <sup>7</sup> Sono fatte salve eventuali limitazioni legali di pagamento se negli ultimi tre anni precedenti il pagamento in contanti la persona assicurata ha effettuato un riscatto per migliorare la propria protezione previdenziale.
 
-###### Art. 84 Diritto in caso di cessazione intera o parziale del rapporto di lavoro dopo il compimento del 60° anno di età[^86]
+###### Art. 84 Diritto in caso di cessazione intera o parziale del rapporto di lavoro dopo il compimento del 60° anno di età[^90]
 
 <sup>1</sup>
 
 Se per motivi diversi dal decesso e dall’invalidità il rapporto di lavoro di una persona assicurata cessa interamente o parzialmente dopo il compimento del 60° anno di età e prima del compimento del 65° anno di età (art. 37 cpv. 3 e 38 cpv. 4), la persona assicurata può optare tra:
 
 - a. il trasferimento della prestazione di uscita all’istituto di previdenza del nuovo datore di lavoro; oppure
-- [tab] a<sup>bis</sup>.[^87]il trasferimento della prestazione di uscita a un istituto di libero passaggio, se è annunciata all’assicurazione contro la disoccupazione o inizia un’attività lucrativa indipendente; oppure
+- [tab] a<sup>bis</sup>.[^91]il trasferimento della prestazione di uscita a un istituto di libero passaggio, se è annunciata all’assicurazione contro la disoccupazione o inizia un’attività lucrativa indipendente; oppure
 - b. il prelievo delle prestazioni di vecchiaia.
 
-<sup>2</sup> Le persone assicurate che hanno compiuto il 65° anno di età possono chiedere il trasferimento della prestazione di uscita di cui al capoverso 1 lettera a solo se sono ammesse nell’assicurazione secondo il regolamento dell’istituto di previdenza del nuovo datore di lavoro e se mantengono la previdenza ai sensi dell’articolo 33*b* LPP.[^88]
+<sup>2</sup> Le persone assicurate che hanno compiuto il 65° anno di età possono chiedere il trasferimento della prestazione di uscita di cui al capoverso 1 lettera a solo se sono ammesse nell’assicurazione secondo il regolamento dell’istituto di previdenza del nuovo datore di lavoro e se mantengono la previdenza ai sensi dell’articolo 33*b* LPP.[^92]
 
-###### Art. 84a[^89] Diritto in caso di riduzione dello stipendio annuo determinante dopo il compimento del 60° anno di età
+###### Art. 84a[^93] Diritto in caso di riduzione dello stipendio annuo determinante dopo il compimento del 60° anno di età
 
 Se per motivi diversi dall’invalidità il suo stipendio annuo determinante si riduce dopo il compimento del 60° anno di età, la persona assicurata può optare, oltre alle possibilità di cui all’articolo 84, tra:
 
@@ -1023,19 +974,19 @@ Se per motivi diversi dall’invalidità il suo stipendio annuo determinante si 
 
 <sup>2</sup>
 
-Fatto salvo il capoverso 5, deduzione fatta dei prelievi anticipati per la proprietà d’abitazioni, del ricavo della realizzazione di pegni su averi di previdenza e dei pagamenti in seguito a divorzio, l’importo minimo ai sensi dell’articolo 17 LFLP si compone della somma:[^90]
+Fatto salvo il capoverso 5, deduzione fatta dei prelievi anticipati per la proprietà d’abitazioni, del ricavo della realizzazione di pegni su averi di previdenza e dei pagamenti in seguito a divorzio, l’importo minimo ai sensi dell’articolo 17 LFLP si compone della somma:[^94]
 
 - a. delle prestazioni di uscita portate con sé e dei riscatti effettuati dalla persona assicurata, entrambi con interesse;
-- b.[^91] dei contributi di risparmio versati durante il periodo di contribuzione dalla persona assicurata (art. 24 e 25) con interesse e aumentati del quattro per cento per anno di età a contare dal 20° anno di età, ma al massimo del 100 per cento; è fatto salvo il capoverso 5;
+- b.[^95] dei contributi di risparmio versati durante il periodo di contribuzione dalla persona assicurata (art. 24 e 25) con interesse e aumentati del quattro per cento per anno di età a contare dal 20° anno di età, ma al massimo del 100 per cento; è fatto salvo il capoverso 5;
 - c. gli eventuali riscatti effettuati dal datore di lavoro ai sensi dell’articolo 87, con interesse.
 
-<sup>2</sup> <sup>bis</sup> ...[^92]
+<sup>2bis</sup> ...[^96]
 
-<sup>3</sup> Il tasso di interesse per la rimunerazione secondo il capoverso 2 è retto dalla LFLP. Per la durata di una copertura insufficiente esso può essere ridotto al tasso con cui viene rimunerato l’avere di vecchiaia.[^93]
+<sup>3</sup> Il tasso di interesse per la rimunerazione secondo il capoverso 2 è retto dalla LFLP. Per la durata di una copertura insufficiente esso può essere ridotto al tasso con cui viene rimunerato l’avere di vecchiaia.[^97]
 
-<sup>4</sup> Non sono computati (art. 17 cpv. 2 lett. f della LFLP) i contributi eventualmente prelevati per colmare la copertura insufficiente (art. 34).[^94]
+<sup>4</sup> Non sono computati (art. 17 cpv. 2 lett. f della LFLP) i contributi eventualmente prelevati per colmare la copertura insufficiente (art. 34).[^98]
 
-<sup>5</sup> Per i contributi di risparmio che la persona assicurata ha versato al posto del datore di lavoro in caso di congedo non pagato di cui all’articolo 18*a*, di mantenimento della previdenza di cui all’articolo 18*c*o di continuazione dell’assicurazione di cui all’articolo 18*d*, non viene calcolato un supplemento ai sensi del capoverso 2 lettera b.[^95]
+<sup>5</sup> Per i contributi di risparmio che la persona assicurata ha versato al posto del datore di lavoro in caso di congedo non pagato di cui all’articolo 18*a*, di mantenimento della previdenza di cui all’articolo 18*c*o di continuazione dell’assicurazione di cui all’articolo 18*d*, non viene calcolato un supplemento ai sensi del capoverso 2 lettera b.[^99]
 
 ###### Art. 86 Rettifica delle prestazioni di uscita
 
@@ -1054,11 +1005,11 @@ In caso di libero passaggio la persona assicurata e il nuovo istituto di previde
 - a. l’entità dell’avere di vecchiaia secondo l’articolo 36;
 - b. l’entità dell’importo minimo secondo l’articolo 85 capoverso 2 (art. 17 LFLP);
 - c. l’entità dell’avere di vecchiaia secondo l’articolo 15 LPP;
-- d.[^96] informazioni concernenti i prelievi anticipati per la promozione della proprietà d’abitazioni secondo gli articoli 91–97;
+- d.[^100] informazioni concernenti i prelievi anticipati per la promozione della proprietà d’abitazioni secondo gli articoli 91–97;
 - e. informazioni concernenti la costituzione in pegno del diritto alle prestazioni di previdenza ai sensi degli articoli 91 e 94;
-- f.[^97] se del caso l’entità dell’avere di vecchiaia al compimento del 50° anno di età;
+- f.[^101] se del caso l’entità dell’avere di vecchiaia al compimento del 50° anno di età;
 - g. se del caso l’entità dell’avere di vecchiaia in caso di matrimonio o al 1° gennaio 1995;
-- h.[^98] informazioni concernenti i contributi che sono stati trasferiti in seguito a divorzio secondo l’articolo 99 capoverso 1.
+- h.[^102] informazioni concernenti i contributi che sono stati trasferiti in seguito a divorzio secondo l’articolo 99 capoverso 1.
 
 ###### Art. 89 Conservazione della protezione previdenziale in casi particolari
 
@@ -1076,7 +1027,7 @@ PUBLICA effettua in ogni caso il conteggio come nel caso del libero passaggio se
 
 <sup>1</sup> Per finanziare la proprietà d’abitazioni ad uso proprio ai sensi degli articoli 1–4 OPPA, la persona assicurata può effettuare il prelievo anticipato di prestazioni di PUBLICA prima della loro scadenza oppure costituire in pegno il diritto alle prestazioni di previdenza o ancora costituire in pegno un importo pari all’entità della prestazione di uscita.
 
-<sup>1bis</sup> Se la continuazione dell’assicurazione di cui all’articolo 18*d* è durata oltre due anni, non sussiste alcun diritto al prelievo anticipato o alla costituzione in pegno.[^99]
+<sup>1bis</sup> Se la continuazione dell’assicurazione di cui all’articolo 18*d* è durata oltre due anni, non sussiste alcun diritto al prelievo anticipato o alla costituzione in pegno.[^103]
 
 <sup>2</sup> PUBLICA può prelevare emolumenti amministrativi sui prelievi anticipati e la costituzione in pegno per il finanziamento della proprietà d’abitazioni. Essi sono stabiliti nel regolamento dei costi e comunicati preliminarmente alla persona assicurata su sua richiesta.
 
@@ -1086,7 +1037,7 @@ PUBLICA effettua in ogni caso il conteggio come nel caso del libero passaggio se
 
 <sup>2</sup> L’importo minimo del prelievo anticipato ammonta a 20 000 franchi. Tale importo minimo non si applica all’acquisto di quote di partecipazione a cooperative di costruzione e di partecipazioni analoghe.
 
-<sup>3</sup> Il prelievo anticipato può essere fatto valere ogni cinque anni fino al compimento del 62° anno di età. Se prima dell’ammissione a PUBLICA la persona assicurata ha effettuato un prelievo anticipato presso un altro istituto di previdenza, gli anni trascorsi da quel momento devono essere presi in considerazione.[^100]
+<sup>3</sup> Il prelievo anticipato può essere fatto valere ogni cinque anni fino al compimento del 62° anno di età. Se prima dell’ammissione a PUBLICA la persona assicurata ha effettuato un prelievo anticipato presso un altro istituto di previdenza, gli anni trascorsi da quel momento devono essere presi in considerazione.[^104]
 
 <sup>4</sup> La persona assicurata può effettuare fino al 50° anno di età un prelievo anticipato pari all’entità della prestazione di uscita.
 
@@ -1115,11 +1066,11 @@ L’importo prelevato anticipatamente deve essere rimborsato se:
 
 L’importo prelevato anticipatamente può essere rimborsato fino:
 
-- a.[^101] al compimento del 65° anno di età;
+- a.[^105] al compimento del 65° anno di età;
 - b. al verificarsi di un altro caso di previdenza; oppure
 - c. al pagamento in contanti della prestazione di uscita.
 
-<sup>3</sup> Se la persona assicurata rimborsa il prelievo anticipato, l’importo corrispondente è accreditato con valuta esatta all’avere di vecchiaia secondo l’articolo 36 capoverso 2 lettera e. L’importo minimo del rimborso è di 10 000 franchi. Se il saldo del prelievo anticipato non ancora restituito è inferiore all’importo minimo, il rimborso deve essere effettuato in una rata unica.[^102]
+<sup>3</sup> Se la persona assicurata rimborsa il prelievo anticipato, l’importo corrispondente è accreditato con valuta esatta all’avere di vecchiaia secondo l’articolo 36 capoverso 2 lettera e. L’importo minimo del rimborso è di 10 000 franchi. Se il saldo del prelievo anticipato non ancora restituito è inferiore all’importo minimo, il rimborso deve essere effettuato in una rata unica.[^106]
 
 ###### Art. 94 Costituzione in pegno
 
@@ -1155,25 +1106,25 @@ Se intende ottenere un prelievo anticipato o effettuare una costituzione in pegn
 
 <sup>4</sup> Se, per motivi di liquidità, il pagamento non è possibile o non può essere ragionevolmente preteso entro sei mesi, PUBLICA stabilisce un ordine di priorità che deve essere reso noto all’autorità di vigilanza.
 
-###### Art. 97 Effetti sul diritto previdenziale[^103]
+###### Art. 97 Effetti sul diritto previdenziale[^107]
 
-<sup>1</sup> In caso di pagamento di un prelievo anticipato o di realizzazione di un pegno, un avere proveniente dal conto del PC e, se necessario, l’avere di vecchiaia sono diminuiti nella misura dell’importo in questione e le prestazioni assicurate sono ridotte in maniera corrispondente. L’avere di vecchiaia ai sensi della LPP è ridotto nella medesima proporzione come la somma dell’avere di vecchiaia e di un avere proveniente dal conto del PC.[^104]
+<sup>1</sup> In caso di pagamento di un prelievo anticipato o di realizzazione di un pegno, un avere proveniente dal conto del PC e, se necessario, l’avere di vecchiaia sono diminuiti nella misura dell’importo in questione e le prestazioni assicurate sono ridotte in maniera corrispondente. L’avere di vecchiaia ai sensi della LPP è ridotto nella medesima proporzione come la somma dell’avere di vecchiaia e di un avere proveniente dal conto del PC.[^108]
 
 <sup>2</sup> Per evitare diminuzioni della protezione previdenziale consecutive a una riduzione delle prestazioni in caso di decesso e di invalidità, PUBLICA informa la persona assicurata in merito alle possibilità di concludere un’assicurazione di rischio presso un’assicurazione privata.
 
-<sup>3</sup> Se la persona assicurata rimborsa il prelievo anticipato o il pagamento dovuto alla realizzazione di un pegno, l’importo corrispondente è accreditato con valuta esatta in maniera corrispondente alla riduzione di cui al capoverso 1. L’avere di vecchiaia ai sensi della LPP viene aumentato nella stessa proporzione della riduzione di cui al capoverso 1.[^105]
+<sup>3</sup> Se la persona assicurata rimborsa il prelievo anticipato o il pagamento dovuto alla realizzazione di un pegno, l’importo corrispondente è accreditato con valuta esatta in maniera corrispondente alla riduzione di cui al capoverso 1. L’avere di vecchiaia ai sensi della LPP viene aumentato nella stessa proporzione della riduzione di cui al capoverso 1.[^109]
 
 # Capitolo 11: Divorzio
 
-###### Art. 98[^106] Conguaglio della previdenza
+###### Art. 98[^110] Conguaglio della previdenza
 
 Le pertinenti disposizioni del CC, del CPC, della LPP, della LFLP e le relative disposizioni di esecuzione si applicano al conguaglio della previdenza in caso di divorzio.
 
-###### Art. 99[^107] Effetti sul diritto previdenziale
+###### Art. 99[^111] Effetti sul diritto previdenziale
 
 <sup>1</sup> In seguito a divorzio, la quota della prestazione di uscita o la parte di rendita convertita in una rendita vitalizia o in capitale trasferita a favore di una persona assicurata è accreditata all’avere di vecchiaia ai sensi della LPP e all’avere di vecchiaia secondo il presente regolamento, proporzionalmente alla quota prelevata dalla previdenza del coniuge debitore.
 
-<sup>2</sup> In seguito a divorzio, la quota di prestazione di uscita trasferita a carico di una persona assicurata è dedotta da un avere proveniente dal conto del PC e, se necessario, dall’avere di vecchiaia. L’avere di vecchiaia ai sensi della LPP è ridotto nella medesima proporzione come la somma dell’avere di vecchiaia e di un avere proveniente dal conto del PC. La persona assicurata può effettuare un riacquisto nella misura della prestazione di uscita trasferita; in caso di riacquisto l’avere di vecchiaia secondo la LPP viene aumentato nella medesima proporzione della riduzione effettuata. È applicabile l’articolo 32 capoverso 4.[^108]
+<sup>2</sup> In seguito a divorzio, la quota di prestazione di uscita trasferita a carico di una persona assicurata è dedotta da un avere proveniente dal conto del PC e, se necessario, dall’avere di vecchiaia. L’avere di vecchiaia ai sensi della LPP è ridotto nella medesima proporzione come la somma dell’avere di vecchiaia e di un avere proveniente dal conto del PC. La persona assicurata può effettuare un riacquisto nella misura della prestazione di uscita trasferita; in caso di riacquisto l’avere di vecchiaia secondo la LPP viene aumentato nella medesima proporzione della riduzione effettuata. È applicabile l’articolo 32 capoverso 4.[^112]
 
 <sup>3</sup> Se in seguito a divorzio una quota di prestazione di uscita di una persona assicurata e invalida è trasferita a favore del coniuge avente diritto, tale trasferimento comporta una riduzione della prestazione di uscita. Questa riduzione è calcolata ai sensi dell’articolo 54 capoverso 3. La riduzione della rendita di invalidità della persona debitrice è calcolata ai sensi dell’articolo 19 capoversi 2 e 3 OPP 2. Il presente capoverso si applica per analogia alle persone con invalidità professionale.
 
@@ -1197,11 +1148,11 @@ Le pertinenti disposizioni del CC, del CPC, della LPP, della LFLP e le relative 
 
 ## Sezione 1: Disposizioni transitorie
 
-###### Art. 101[^109]
+###### Art. 101[^113]
 
 ###### Art. 102 Prestazioni assicurative secondo il diritto previgente
 
-<sup>1</sup> Tutte le rendite, i supplementi fissi, le rendite transitorie e le rendite AI di sostituzione, fondati sul diritto previgente, sono trasferiti per lo stesso importo.[^110]
+<sup>1</sup> Tutte le rendite, i supplementi fissi, le rendite transitorie e le rendite AI di sostituzione, fondati sul diritto previgente, sono trasferiti per lo stesso importo.[^114]
 
 <sup>2</sup> La riduzione della rendita di vecchiaia consecutiva all’ottenimento di una rendita transitoria secondo il diritto previgente è retta dal diritto previgente (allegato 7).
 
@@ -1217,7 +1168,7 @@ Il presente regolamento si applica alle rendite fondate sul diritto previgente e
   il calcolo del sovraindennizzo (art. 77):
   - 1. in caso di decesso del beneficiario della rendita,
   - 2. al raggiungimento dell’età ordinaria AVS da parte del beneficiario della rendita, oppure
-  - <sup>3.</sup> in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra assicurazione sociale.[^111]
+  - <sup>3.</sup> in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra assicurazione sociale.[^115]
 
 ###### Art. 103 Supplemento fisso, rendita transitoria e rendita AI di sostituzione secondo il diritto previgente
 
@@ -1229,9 +1180,9 @@ Il diritto al supplemento fisso e alla rendita transitoria fondato sul diritto p
 - b. quando il coniuge del beneficiario della rendita decede, ma al più tardi quando raggiunge l’età ordinaria AVS oppure in caso di divorzio, sempreché il beneficiario della rendita percepisca un supplemento ai sensi dell’articolo 29 capoverso 1 lettera b numero 3 degli Statuti della CFA o ai sensi dell’articolo 40 capoverso 1 lettera b numero 3 degli Statuti della CPC; oppure
 - c. quando, con effetto a contare dall’entrata in vigore del presente regolamento, è assegnata per la prima volta una rendita AI o il diritto a una rendita AI è modificato oppure il grado di invalidità professionale è aumentato o ridotto in base alle constatazioni del servizio medico.
 
-<sup>2</sup> Se il diritto a un supplemento fisso si estingue secondo il capoverso 1 lettera c, la persona che percepisce una rendita di invalidità insorta prima del 1° giugno 2003 ha diritto a una rendita AI di sostituzione ai sensi del presente regolamento, corrispondente al grado di invalidità professionale ancora esistente. Ciò si applica anche quando la persona non aveva alcun diritto a un supplemento fisso e il diritto a una rendita AI è stato ridotto per la prima volta con effetto a contare dall’entrata in vigore del presente regolamento.[^112]
+<sup>2</sup> Se il diritto a un supplemento fisso si estingue secondo il capoverso 1 lettera c, la persona che percepisce una rendita di invalidità insorta prima del 1° giugno 2003 ha diritto a una rendita AI di sostituzione ai sensi del presente regolamento, corrispondente al grado di invalidità professionale ancora esistente. Ciò si applica anche quando la persona non aveva alcun diritto a un supplemento fisso e il diritto a una rendita AI è stato ridotto per la prima volta con effetto a contare dall’entrata in vigore del presente regolamento.[^116]
 
-<sup>3</sup> Se il grado di invalidità professionale è ridotto in seguito a una decisione dell’AI o del servizio medico[^113], con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita AI di sostituzione fondata sul diritto previgente è ridotta in maniera corrispondente alla riduzione del grado di invalidità professionale.[^114]
+<sup>3</sup> Se il grado di invalidità professionale è ridotto in seguito a una decisione dell’AI o del servizio medico[^117], con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita AI di sostituzione fondata sul diritto previgente è ridotta in maniera corrispondente alla riduzione del grado di invalidità professionale.[^118]
 
 <sup>4</sup> Il diritto alla rendita AI di sostituzione fondato sul diritto previgente si estingue quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età ordinaria AVS.
 
@@ -1241,43 +1192,43 @@ Il diritto al supplemento fisso e alla rendita transitoria fondato sul diritto p
 
 <sup>2</sup> Le rendite di invalidità di PUBLICA il cui diritto è sorto prima dell’entrata in vigore del presente regolamento sono trasferite a rendite di invalidità di pari importo.
 
-<sup>3</sup> Il presente regolamento si applica alle esigenze (art. 62 e 51) e all’entità (art. 62 e 56) del diritto alla rendita nel caso delle rendite di invalidità e di invalidità professionale ai sensi dei capoversi 1 e 2. Esso si applica parimenti all’inizio (art. 62 e 52) e al calcolo (art. 63 e 57) del diritto alle prestazioni in seguito all’aumento del grado di invalidità o di invalidità professionale, sempreché tale aumento abbia effetto dopo l’entrata in vigore del presente regolamento.[^115]
+<sup>3</sup> Il presente regolamento si applica alle esigenze (art. 62 e 51) e all’entità (art. 62 e 56) del diritto alla rendita nel caso delle rendite di invalidità e di invalidità professionale ai sensi dei capoversi 1 e 2. Esso si applica parimenti all’inizio (art. 62 e 52) e al calcolo (art. 63 e 57) del diritto alle prestazioni in seguito all’aumento del grado di invalidità o di invalidità professionale, sempreché tale aumento abbia effetto dopo l’entrata in vigore del presente regolamento.[^119]
 
-<sup>4</sup> Per le rendite di invalidità o di invalidità professionale ai sensi dei capoversi 1 e 2 si applica il presente regolamento all’estinzione del diritto alla rendita (art. 62 cpv. 6 e 52*a*).[^116]
+<sup>4</sup> Per le rendite di invalidità o di invalidità professionale ai sensi dei capoversi 1 e 2 si applica il presente regolamento all’estinzione del diritto alla rendita (art. 62 cpv. 6 e 52*a*).[^120]
 
-<sup>5</sup> Se il diritto a una rendita di invalidità o di invalidità professionale ai sensi dei capoversi 1 e 2 è ridotto in seguito a una decisione dell’AI o del servizio medico con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita è ridotta in maniera corrispondente alla riduzione del diritto alla rendita. L’entità della rendita di invalidità insorta prima del 1° giugno 2003 rimane immutata se, con effetto a contare dall’entrata in vigore del presente regolamento l’AI assegna per la prima volta una rendita o viene modificato per la prima volta il diritto alla rendita.[^117]
+<sup>5</sup> Se il diritto a una rendita di invalidità o di invalidità professionale ai sensi dei capoversi 1 e 2 è ridotto in seguito a una decisione dell’AI o del servizio medico con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita è ridotta in maniera corrispondente alla riduzione del diritto alla rendita. L’entità della rendita di invalidità insorta prima del 1° giugno 2003 rimane immutata se, con effetto a contare dall’entrata in vigore del presente regolamento l’AI assegna per la prima volta una rendita o viene modificato per la prima volta il diritto alla rendita.[^121]
 
-###### Art. 105[^118] Reinserimento di beneficiari di rendite di invalidità trasferite
+###### Art. 105[^122] Reinserimento di beneficiari di rendite di invalidità trasferite
 
 Se una persona beneficiaria di una rendita di invalidità insorta prima del 1° giugno 2003 o di una rendita di invalidità professionale di PUBLICA o di una rendita di invalidità di PUBLICA (art. 104 cpv. 1 o 2) insorta prima del 1° luglio 2008 è reinserita con effetto a partire dall’entrata in vigore del presente regolamento, una prestazione di uscita secondo l’articolo 46 OCPC 1 o l’articolo 27 capoverso 3 OCPC 2 viene calcolata per il giorno precedente l’entrata in vigore del presente regolamento. Per il calcolo della prestazione di uscita (art. 54 cpv. 3) questo importo è preso in considerazione nell’avere di vecchiaia accumulato dall’entrata in vigore del presente regolamento secondo l’articolo 54 capoverso 2.
 
-###### Art. 106[^119]
+###### Art. 106[^123]
 
 ###### Art. 107 Garanzia secondo l’articolo 25 della legge su PUBLICA
 
 <sup>1</sup> La garanzia presuppone che entro la nascita del diritto alla rendita i contributi regolamentari di risparmio del datore di lavoro e della persona impiegata siano stati versati per intero e corrispondentemente al grado di occupazione il giorno precedente l’entrata in vigore del presente regolamento.
 
-<sup>2</sup> ... [^120]
+<sup>2</sup> ... [^124]
 
 <sup>3</sup> I riscatti, i rimborsi di prelievi anticipati per la promozione della proprietà d’abitazioni o i conferimenti in seguito a divorzio effettuati dopo l’entrata in vigore del presente regolamento non influenzano il diritto alla garanzia.
 
 <sup>4</sup> I prelievi anticipati per la promozione della proprietà d’abitazioni, i ricavi provenienti dalla realizzazione di pegni sugli averi di previdenza e i pagamenti in seguito a divorzio, ottenuti dopo l’entrata in vigore del presente regolamento, determinano una riduzione attuariale del diritto alla garanzia.
 
-<sup>5</sup> In caso di riduzione dell’avere di vecchiaia della persona assicurata per i motivi di cui al capoverso 4 e di restituzione o di riacquisto integrali prima del pensionamento, il diritto iniziale alla garanzia è ripristinato. Nel caso contrario è effettuata una riduzione attuariale del diritto originale alla garanzia in misura pari alla mancata restituzione o al mancato riacquisto.[^121]
+<sup>5</sup> In caso di riduzione dell’avere di vecchiaia della persona assicurata per i motivi di cui al capoverso 4 e di restituzione o di riacquisto integrali prima del pensionamento, il diritto iniziale alla garanzia è ripristinato. Nel caso contrario è effettuata una riduzione attuariale del diritto originale alla garanzia in misura pari alla mancata restituzione o al mancato riacquisto.[^125]
 
-###### Art. 107a[^122] Disposizioni transitorie relative alle modifiche del 31 marzo 2011 e del 10 maggio 2011
+###### Art. 107a[^126] Disposizioni transitorie relative alle modifiche del 31 marzo 2011 e del 10 maggio 2011
 
 <sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età AVS delle rendite di vecchiaia insorte tra il 1° luglio 2008 e l’entrata in vigore delle modifiche del 31 marzo 2011 e del 10 maggio 2011, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 102 capoverso 2.
 
 <sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore delle modifiche del 31 marzo 2011 e del 10 maggio 2011 è retta per analogia dall’articolo 102 capoverso 3 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2008 e l’entrata in vigore della presente modifica decede prima del raggiungimento dell’età AVS.
 
-###### Art. 107b[^123] Disposizioni transitorie della modifica del 25 novembre 2013
+###### Art. 107b[^127] Disposizioni transitorie della modifica del 25 novembre 2013
 
 <sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età AVS delle rendite di vecchiaia insorte tra il 1° luglio 2012 e l’entrata in vigore delle modifiche del 25 novembre 2013, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 102 capoverso 2.
 
 <sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore delle modifiche del 25 novembre 2013 è retta per analogia dall’articolo 102 capoverso 3 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2012 e l’entrata in vigore della presente modifica decede prima del raggiungimento dell’età AVS.
 
-###### Art. 107c[^124] Disposizioni transitorie della modifica del 1° dicembre 2016
+###### Art. 107c[^128] Disposizioni transitorie della modifica del 1° dicembre 2016
 
 <sup>1</sup> I coniugi divorziati a cui è stata assegnata prima dell’entrata in vigore della modifica del 1° dicembre 2016 una rendita o una liquidazione in capitale invece di una rendita vitalizia in seguito a divorzio hanno diritto a una rendita per superstiti secondo il diritto previgente.
 
@@ -1285,15 +1236,15 @@ Se una persona beneficiaria di una rendita di invalidità insorta prima del 1° 
 
 <sup>3</sup> In seguito a divorzio, la quota della prestazione di uscita trasferita dopo l’entrata in vigore della presente modifica a favore del coniuge avente diritto determina una riduzione attuariale del diritto alla garanzia ai sensi dell’articolo 107.
 
-<sup>4</sup> Per le rendite insorte prima del 1° luglio 2008 e trasferite per lo stesso importo ai sensi dell’articolo 102 capoverso 1, alla riduzione della prestazione d’uscita e delle prestazioni in seguito a divorzio si applica l’articolo 99 capoversi 3–5. La riduzione di tali rendite si calcola in funzione delle basi tecniche vigenti al momento del passaggio in giudicato della sentenza di divorzio.[^125]
+<sup>4</sup> Per le rendite insorte prima del 1° luglio 2008 e trasferite per lo stesso importo ai sensi dell’articolo 102 capoverso 1, alla riduzione della prestazione d’uscita e delle prestazioni in seguito a divorzio si applica l’articolo 99 capoversi 3–5. La riduzione di tali rendite si calcola in funzione delle basi tecniche vigenti al momento del passaggio in giudicato della sentenza di divorzio.[^129]
 
-###### Art. 107d[^126] Disposizioni transitorie della modifica del 30 novembre 2017: adeguamento dei parametri tecnici con effetto dal 1° gennaio 2019 – Garanzia nominale dei diritti acquisiti sulla rendita di vecchiaia
+###### Art. 107d[^130] Disposizioni transitorie della modifica del 30 novembre 2017: adeguamento dei parametri tecnici con effetto dal 1° gennaio 2019 – Garanzia nominale dei diritti acquisiti sulla rendita di vecchiaia
 
 <sup>1</sup> Le persone assicurate che in data 31 dicembre 2018 hanno almeno 60 anni hanno diritto in caso di pensionamento a una rendita di vecchiaia corrispondente almeno alla rendita di vecchiaia alla quale avrebbero avuto diritto se fossero andati in pensione il 31 dicembre 2018, senza adeguamento dei parametri tecnici.
 
 <sup>2</sup> Se a partire dal 1° gennaio 2019 l’avere di vecchiaia o un avere proveniente dal conto del PC è ridotto, in particolare in caso di riscossione delle prestazioni di vecchiaia sotto forma di liquidazione unica in capitale, di pensionamento parziale di vecchiaia, di riscossione delle prestazioni di invalidità parziale o invalidità professionale parziale, o in caso di prelievi anticipati e di versamenti provenienti dal ricavo della realizzazione di pegni oppure in seguito a divorzio o scioglimento giudiziale dell’unione domestica registrata, la garanzia di cui al capoverso 1 viene meno. La garanzia decade altresì in caso di uscita dalla cassa di previdenza dopo il 1° gennaio 2019.
 
-###### Art. 107e[^127] Disposizioni transitorie della modifica del 30 novembre 2017: adeguamento dei parametri tecnici con effetto dal 1° gennaio 2019 – Rivalutazione della rendita di vecchiaia, di invalidità o per superstiti
+###### Art. 107e[^131] Disposizioni transitorie della modifica del 30 novembre 2017: adeguamento dei parametri tecnici con effetto dal 1° gennaio 2019 – Rivalutazione della rendita di vecchiaia, di invalidità o per superstiti
 
 <sup>1</sup> Per attenuare le conseguenze dell’entrata in vigore il 1° gennaio 2019 dei nuovi parametri tecnici, gli averi di vecchiaia e gli averi provenienti dal conto del PC delle persone che sono assicurate ininterrottamente dal 1° gennaio 2018 al 31 dicembre 2018 nella Cassa di previdenza del Settore dei PF e che il 31 dicembre 2018 hanno almeno 60 anni vengono rivalutati conformemente ai capoversi 2–5.
 
@@ -1329,17 +1280,17 @@ Per la rivalutazione sono determinanti:
 
 <sup>7</sup> Se una persona assicurata decede dopo il 31 dicembre 2018, la rivalutazione viene effettuata conformemente ai capoversi 1 e 3–5 sull’avere di vecchiaia disponibile in data 31 dicembre 2018 per il calcolo della rendita per superstiti. Se la rendita per coniugi o la rendita per conviventi è percepita interamente o parzialmente sotto forma di liquidazione unica in capitale, la rivalutazione è ridotta proporzionalmente.
 
-###### Art. 107f[^128] Disposizioni transitorie della modifica del 30 novembre 2017
+###### Art. 107f[^132] Disposizioni transitorie della modifica del 30 novembre 2017
 
 <sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età AVS delle rendite di vecchiaia insorte tra il 1° gennaio 2015 e l’entrata in vigore della modifica del 30 novembre 2017, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 102 capoverso 2.
 
 <sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modifica del 30 novembre 2017 è retta per analogia dall’articolo 102 capoverso 3 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° gennaio 2015 e l’entrata in vigore della presente modifica decede prima del raggiungimento dell’età AVS.
 
-###### Art. 107g[^129] Disposizione transitoria della modifica del 16 ottobre 2019
+###### Art. 107g[^133] Disposizione transitoria della modifica del 16 ottobre 2019
 
 Con l’entrata in vigore della modifica del 16 ottobre 2019 le riserve relative allo stato di salute esistenti decadono.
 
-###### Art. 107h[^130] Disposizione transitoria della modifica del 20 novembre 2020
+###### Art. 107h[^134] Disposizione transitoria della modifica del 20 novembre 2020
 
 Gli assicurati che hanno compiuto il 62° anno di età prima del 1° dicembre 2020 e che al 1° gennaio 2021 non hanno ancora rimborsato i prelievi anticipati per la promozione della proprietà d’abitazioni:
 
@@ -1360,7 +1311,7 @@ Allegato 1
 
 # Interessi
 
-|  |  | Stato 2017<sup>[^131]</sup> |
+|  |  | Stato 2017<sup>[^135]</sup> |
 |---|---|---|
 | Art. 24 e 36 | Rimunerazione degli accrediti di vecchiaia e dell’avere di vecchiaia | 1,00 % |
 | Art. 25 | Rimunerazione dei contributi volontari di risparmio (conto del PC) | 1,00 % |
@@ -1807,7 +1758,6 @@ Importo secondo le tabelle a oppure b × quota del datore di lavoro × (RT al me
 
 - a. età AVS 65: 338.25 × 0.5 × 2.32 = **fr. 392.35**
 - b. età AVS 64: 271.95 × 0.5 × 2.32 = **fr. 315.45**
-- [tab]
 
 ## IV. Riduzione a vita della rendita mensile di vecchiaia insorta tra il 1° gennaio 2015 e il 31 dicembre 2018 a partire dal raggiungimento dell’età AVS a causa dell’ottenimento di una rendita transitoria (art. 107f cpv. 1)
 
@@ -1914,129 +1864,133 @@ Allegato 8
 [^3]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
 [^4]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
 [^5]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 21 mar./16 ott. 2019, approvate dal CF il 6 dic. 2019 (RU 2019 4737). Correzione del 28 gen. 2020 (RU 2020 353).
-[^6]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^7]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
+[^6]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 394).
+[^7]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
 [^8]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
-[^9]: Abrogati dal n. I delle Dec. dell’OP PF del 21 mar./16 ott. 2019, approvate dal CF il 6 dic. 2019, con effetto dal 1° gen. 2020 (RU 2019 4737)
-[^10]: Introdotta dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^11]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^12]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^13]: Abrogata dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, con effetto dal 1° lug. 2012 (RU 2012 2119).
-[^14]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^9]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
+[^10]: Abrogati dal n. I delle Dec. dell’OP PF del 21 mar./16 ott. 2019, approvate dal CF il 6 dic. 2019, con effetto dal 1° gen. 2020 (RU 2019 4737)
+[^11]: Introdotta dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^12]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^13]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^14]: Abrogata dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, con effetto dal 1° lug. 2012 (RU 2012 2119).
 [^15]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
 [^16]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^17]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^18]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^19]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^20]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^21]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^22]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
-[^23]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
-[^24]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^25]: Abrogato dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, con effetto dal 1° gen. 2013 (RU 2013 999).
-[^26]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^27]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
-[^28]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^17]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^18]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^19]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^20]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^21]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^22]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^23]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 394).
+[^24]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
+[^25]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^26]: Abrogato dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, con effetto dal 1° gen. 2013 (RU 2013 999).
+[^27]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^28]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
 [^29]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^30]: Introdotta dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^31]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^30]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^31]: Introdotta dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
 [^32]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^33]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^34]: Abrogato dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, con effetto dal 1° gen. 2017 (RU 2017 3301).
-[^35]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^33]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^34]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^35]: Abrogato dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, con effetto dal 1° gen. 2017 (RU 2017 3301).
 [^36]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^37]: Abrogato dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, con effetto dal 1° lug. 2012 (RU 2012 2119).
-[^38]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^39]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^40]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^37]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^38]: Abrogato dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, con effetto dal 1° lug. 2012 (RU 2012 2119).
+[^39]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
+[^40]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
 [^41]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^42]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogato dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
-[^43]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^44]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^45]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^46]: Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogata dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
-[^47]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^48]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^49]: Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogata dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
-[^50]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^51]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^42]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^43]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogato dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
+[^44]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^45]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^46]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^47]: Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogata dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
+[^48]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^49]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^50]: Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogata dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
+[^51]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 394).
 [^52]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
 [^53]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^54]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^55]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^56]: Abrogato dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, con effetto dal 1° gen. 2021 (RU 2022 75).
-[^57]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^58]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^59]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^60]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^61]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^62]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^63]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^64]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^54]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^55]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^56]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^57]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^58]: Abrogato dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, con effetto dal 1° gen. 2021 (RU 2022 75).
+[^59]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^60]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
+[^61]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^62]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^63]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^64]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
 [^65]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^66]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^67]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^68]: Abrogato dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, con effetto dal 1° gen. 2013 (RU 2013 999).
-[^69]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^70]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^71]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^72]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^73]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^74]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^75]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
-[^76]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
-[^77]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^78]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^79]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^80]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^66]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^67]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^68]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^69]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^70]: Abrogato dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, con effetto dal 1° gen. 2013 (RU 2013 999).
+[^71]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^72]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^73]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^74]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^75]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^76]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^77]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
+[^78]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
+[^79]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^80]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 394).
 [^81]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^82]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^83]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^84]: Nuovo testo gisuta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^85]: Abrogato dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, con effetto dal 1° gen. 2021 (RU 2022 75).
-[^86]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^87]: Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^88]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^89]: Introdotto dall’all. della Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3429).
+[^82]: Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^83]: Abrogati dal n. I della Dec. dell’OP PF del 30 mar. 2022, approvata dal CF il 29 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 394).
+[^84]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 394).
+[^85]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^86]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
+[^87]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^88]: Nuovo testo gisuta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^89]: Abrogato dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, con effetto dal 1° gen. 2021 (RU 2022 75).
 [^90]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^91]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
-[^92]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogato dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
-[^93]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^91]: Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^92]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^93]: Introdotto dall’all. della Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3429).
 [^94]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^95]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^96]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^97]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^98]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^99]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^100]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^101]: Nuovo testo gisuta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^102]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^103]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^104]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^105]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^106]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^95]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4753).
+[^96]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Abrogato dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2485).
+[^97]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^98]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^99]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2119). Nuovo testo giusta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^100]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^101]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^102]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^103]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^104]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^105]: Nuovo testo gisuta il n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^106]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
 [^107]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
 [^108]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^109]: Abrogato dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, con effetto dal 1° gen. 2017 (RU 2017 3301).
-[^110]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^111]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^112]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^113]: Nuova espr. giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301). Di detta mod. é tenuto conto in tutto il presente testo.
+[^109]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^110]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^111]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^112]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
+[^113]: Abrogato dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, con effetto dal 1° gen. 2017 (RU 2017 3301).
 [^114]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
 [^115]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^116]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
-[^117]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^116]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^117]: Nuova espr. giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301). Di detta mod. é tenuto conto in tutto il presente testo.
 [^118]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^119]: Abrogato dal n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4753).
-[^120]: Abrogato dal n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4753).
-[^121]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^122]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
-[^123]: Introdotto dall’all. della Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3429).
-[^124]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
-[^125]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
-[^126]: Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
-[^127]: Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
-[^128]: Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
-[^129]: Introdotto dal n. I della Dec. dell’OP PF del 21 mar./16 ott. 2019, approvata dal CF il 6 dic. 2019, in vigore dal 1° gen. 2020 (RU 2019 4737)
-[^130]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
-[^131]: Gli interessi attuali sono disponibili sul sito di PUBLICA.
+[^119]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^120]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 999).
+[^121]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^122]: Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^123]: Abrogato dal n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4753).
+[^124]: Abrogato dal n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4753).
+[^125]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^126]: Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2119).
+[^127]: Introdotto dall’all. della Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3429).
+[^128]: Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3301).
+[^129]: Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2485).
+[^130]: Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
+[^131]: Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
+[^132]: Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF i 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2485).
+[^133]: Introdotto dal n. I della Dec. dell’OP PF del 21 mar./16 ott. 2019, approvata dal CF il 6 dic. 2019, in vigore dal 1° gen. 2020 (RU 2019 4737)
+[^134]: Introdotto dal n. I delle Dec. dell’OP PF del 26 mar./20 nov. 2020, approvate dal CF il 26 gen. 2022, in vigore dal 1° gen. 2021 (RU 2022 75).
+[^135]: Gli interessi attuali sono disponibili sul sito di PUBLICA.
