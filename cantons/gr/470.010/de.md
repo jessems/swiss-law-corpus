@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "470.010"
 title: "Verordnung über die Förderung von Sport und Bewegung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/207256/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/245163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9896"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Förderung von Sport und Bewegung
 (Sportförderungsverordnung)
-Vom 7. Juli 2015 (Stand 1. August 2015)
+Vom 7. Juli 2015 (Stand 1. Juli 2022)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 7. Juli 2015
@@ -24,8 +24,8 @@ Zuständigkeit
 1
 Das Erziehungs-, Kultur- und Umweltschutzdepartement (Departement) sorgt für
 die Umsetzung des Sportförderungsgesetzes und übt alle Befugnisse aus, die keiner
-anderen Behörde oder Verwaltungseinheit übertragen sind. Kantonale Dienststelle ist
-das Amt für Volksschule und Sport (Amt).
+anderen Behörde oder Verwaltungseinheit übertragen sind. Kantonale Dienststelle
+ist das Amt für Volksschule und Sport (Amt).
 2
 Für die Bewegungsförderung im Bereich Gesundheitsförderung ist das Departement für Justiz, Sicherheit und Gesundheit zuständig.
 Art. 2
@@ -97,8 +97,8 @@ Der Kanton kann zusätzlich zu den Bundesbeiträgen kantonale Förderbeiträge a
 470.010
 2
 
-Er kann Leihmaterial anschaffen und zur Verfügung stellen, soweit dies nicht durch
-den Bund erfolgt.
+Er kann Leihmaterial anschaffen und zur Verfügung stellen, soweit dies nicht
+durch den Bund erfolgt.
 
 4. Spezialfinanzierung Sport
 Art. 9
@@ -137,13 +137,13 @@ Gemeinden im Kanton Graubünden.
 Art. 13
 Pauschalbeiträge
 1
-Pauschalbeiträge gemäss Artikel 6 Litera a des Sportförderungsgesetzes1) können
+Pauschalbeiträge gemäss Artikel 6 Litera a des Sportförderungsgesetzes2) können
 folgende Sportorganisationen erhalten:
 a)
 kantonale Sportverbände;
 b)
 Sportvereine, sofern kein kantonaler Sportverband in dieser Disziplin besteht.
-1)
+2)
 
 BR 470.000
 
@@ -185,8 +185,7 @@ wenn sich die Trägerschaft im Laufe des Jahres auflöst.
 Art. 16
 Beizug von Fachpersonen
 1
-Für die Erledigung fachspezifischer Aufgaben kann das Departement Fachpersonen
-beauftragen. Die Entschädigung erfolgt zu Lasten der Spezialfinanzierung Sport.
+Für die Erledigung fachspezifischer Aufgaben kann das Departement Fachpersonen beauftragen. Die Entschädigung erfolgt zu Lasten der Spezialfinanzierung Sport.
 
 5. Angebote für Kinder im Vorschulalter
 Art. 17
@@ -239,9 +238,53 @@ Leistungszentren
 Der Kanton fördert den Leistungssport, insbesondere durch Beiträge an nationale
 oder regionale Leistungszentren im Kanton Graubünden.
 
+7a. Lokale Bewegungs- und Sportnetze *
+Art. 21a *
+Trägerschaft und Zweck
+1
+Träger eines lokalen Bewegungs- und Sportnetzes ist eine Gemeinde, eine Gemeindekooperation oder eine Region.
 5
 
 470.010
+2
+
+Lokale Bewegungs- und Sportnetze dienen insbesondere:
+a)
+der Vernetzung und Koordination sämtlicher Sportakteure innerhalb der Trägerschaft;
+b)
+der Schaffung guter Rahmenbedingungen für Bewegung und Sport;
+c)
+der Förderung von Bewegung und Sport für die ganze Bevölkerung.
+Art. 21b *
+Beitragsvoraussetzungen
+1
+Im Einzugsgebiet der Trägerschaft wohnen mindestens 750 Einwohnerinnen und
+Einwohner. Massgebend für die Berechnung ist die aktuelle Bevölkerungsstatistik
+des Bundesamts für Statistik zum Zeitpunkt der Unterzeichnung der Leistungsvereinbarung.
+2
+Die Trägerschaft beschliesst den Aufbau oder die Weiterentwicklung einer Sportkoordinationsstelle mittels Schaffung von mindestens zehn Stellenprozenten.
+3
+Es liegt eine von der Trägerschaft und dem Departement unterzeichnete Leistungsvereinbarung inklusive Kopie des Arbeitsvertrags vor.
+4
+Der Aufbau beziehungsweise die Weiterentwicklung des lokalen Bewegungs- und
+Sportnetzes dient weder der Erfüllung öffentlich-rechtlicher Verpflichtungen noch
+vorwiegend touristischen und kommerziellen Zwecken.
+Art. 21c *
+Beitragshöhe und -dauer, Anrechenbarkeit
+1
+Der Kanton leistet ab Anstellungsbeginn der Sportkoordinatorin oder des Sportkoordinators Beiträge an den Aufbau und die Weiterentwicklung von lokalen Bewegungs- und Sportnetzen in Form einer Pauschale von jährlich maximal 13 000 Franken pro zehn Stellenprozenten für die Dauer von maximal vier Jahren. Die Höhe der
+Pauschale ist abhängig von der effektiven Bruttojahreslohnsumme (auf 1000 Fr. aufgerundet) und wird in der Leistungsvereinbarung festgelegt.
+2
+Für Beiträge anrechenbar sind:
+a)
+maximal zehn Stellenprozente pro 1000 Einwohnerinnen und Einwohner (auf
+500 gerundete Einwohnerzahl);
+b)
+maximal 50 Prozent des Arbeitsumfangs, welcher für die Sportkoordination
+gemäss Artikel 21a Absatz 2 eingesetzt wird.
+3
+Nicht anrechenbar sind Stellenprozente der Sportkoordinatorin oder des Sportkoordinators gemäss Artikel 21b Absatz 4.
+
 8. Preise
 Art. 22
 Preisträgerinnen und Preisträger
@@ -249,6 +292,10 @@ Preisträgerinnen und Preisträger
 Der Bündner Sportpreis sowie weitere Preise können an Einzelpersonen, Teams
 oder Organisationen vergeben werden, sofern sie im Sportbereich Herausragendes
 geleistet haben und einen besonderen Bezug zum Kanton Graubünden haben.
+
+6
+
+470.010
 Art. 23
 
 Bündner Sportpreis und weitere Preise
@@ -286,23 +333,26 @@ Zusammensetzung
 Die Sportförderungskommission besteht aus sieben von der Regierung gewählten
 Mitgliedern, die Sommer- und Wintersportarten angemessen vertreten. Die Leitung
 des Amts nimmt mit beratender Stimme Einsitz.
-6
-
-470.010
 Art. 29
 Aufgaben
 1
 Die Sportförderungskommission:
 a)
 berät das Departement und die Regierung in Fragen der Sportförderung, insbesondere auch bei der Ausarbeitung und Überprüfung des Sportförderungskonzepts;
+
+7
+
+470.010
 b)
+
 prüft Beitragsgesuche aus der Spezialfinanzierung Sport von über 25 000
 Franken und gibt zuhanden der Regierung oder des Departements eine fachliche Beurteilung ab.
+
 Art. 30
 Entschädigung
 1
-Die Mitglieder der Sportförderungskommission gelten als nebenamtliche Mitarbeitende und werden aus Mitteln der Spezialfinanzierung Sport gemäss Artikel 70 Absatz 1 Klasse 4 des Personalgesetzes1) entschädigt. Im Weiteren gilt die Verordnung
-für die nebenamtlichen Mitarbeitenden des Kantons Graubünden 2).
+Die Mitglieder der Sportförderungskommission gelten als nebenamtliche Mitarbeitende und werden aus Mitteln der Spezialfinanzierung Sport gemäss Artikel 70 Absatz 1 Klasse 4 des Personalgesetzes3) entschädigt. Im Weiteren gilt die Verordnung
+für die nebenamtlichen Mitarbeitenden des Kantons Graubünden4).
 
 11. Schlussbestimmungen
 Art. 31
@@ -328,50 +378,90 @@ zum Sport für Kinder im Vorschulalter;
 c)
 zu den Beiträgen an den freiwilligen Schulsport.
 
-1)
-2)
+3)
+4)
+
+8
 
 BR 170.400
 BR 170.420
-
-7
 
 470.010
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 07.07.2015
-
-8
+07.06.2022
+07.06.2022
+07.06.2022
+07.06.2022
 
 Inkrafttreten
 01.08.2015
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Element
 Erlass
+Titel 7a.
+Art. 21a
+Art. 21b
+Art. 21c
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-031
+2022-024
+2022-024
+2022-024
+2022-024
+
+9
 
 470.010
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Titel 7a.
+Art. 21a
+Art. 21b
+Art. 21c
+
+10
 
 Beschluss
 07.07.2015
+07.06.2022
+07.06.2022
+07.06.2022
+07.06.2022
 
 Inkrafttreten
 01.08.2015
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-031
-
-9
+2022-024
+2022-024
+2022-024
+2022-024

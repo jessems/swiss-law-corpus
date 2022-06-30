@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "470.010"
 title: "Verordnung über die Förderung von Sport und Bewegung"
 lang: "rm"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/207256/rm"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/245163/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9896"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la promoziun dal sport e dal moviment
 (ordinaziun da promoziun dal sport)
-dals 07-07-2015 (versiun dals 01-08-2015)
+dals 07-07-2015 (versiun dals 01-07-2022)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 7 da fanadur 2015
@@ -154,13 +154,13 @@ Art. 13
 Contribuziuns pauschalas
 1
 Contribuziuns pauschalas tenor l'artitgel 6 litera a da la lescha da promoziun dal
-sport1) pon survegnir las suandantas organisaziuns da sport:
+sport2) pon survegnir las suandantas organisaziuns da sport:
 a)
 federaziuns chantunalas da sport;
 b)
 uniuns da sport, nun ch'i dettia ina federaziun chantunala da sport per questa
 disciplina.
-1)
+2)
 
 DG 470.000
 
@@ -262,9 +262,63 @@ Centers da prestaziun
 Il chantun promova il sport da prestaziun, spezialmain cun contribuziuns a centers
 da prestaziun naziunals u regiunals en il chantun Grischun.
 
+7a. Raits localas da moviment e da sport *
+Art. 21a *
+Purtadras ed intent
+1
+Ina rait locala da moviment e da sport vegn purtada d'ina vischnanca, d'ina
+cooperaziun da vischnancas u d'ina regiun.
+
 5
 
 470.010
+2
+
+Raits localas da moviment e da sport servan en emprima lingia a:
+a)
+colliar e coordinar tut ils acturs da sport entaifer la purtadra;
+b)
+crear bunas cundiziuns generalas per il moviment e per il sport;
+c)
+promover il moviment ed il sport per tut la populaziun.
+Art. 21b *
+Premissas per survegnir contribuziuns
+1
+En l'intschess da la purtadra abitan almain 750 abitantas ed abitants. Decisiva per la
+calculaziun è la statistica actuala da la populaziun da l'Uffizi federal da statistica il
+mument che la cunvegna da prestaziun vegn suttascritta.
+2
+La purtadra concluda d'installar u da sviluppar vinavant in post per la coordinaziun
+dal sport cun stgaffir ina plazza d'almain 10 pertschient.
+3
+Igl è avant maun ina cunvegna da prestaziun suttascritta da la purtadra e dal
+departament inclusiv la copia dal contract da lavur.
+4
+L'installaziun respectivamain l'ulteriur svilup da la rait locala da moviment e da
+sport na serva ni per ademplir obligaziuns da dretg public ni per ademplir intents
+principalmain turistics u commerzials.
+Art. 21c *
+Autezza e durada da la contribuziun, imputabladad
+1
+A partir dal cumenzament da l'engaschament da la coordinatura u dal coordinatur
+da sport paja il chantun contribuziuns en furma d'ina pauschala da maximalmain
+13 000 francs per onn per mintgamai 10 pertschient d'ina plazza e per ina durada da
+maximalmain 10 onns per installar e per sviluppar vinavant raits localas da
+moviment e da sport. L'autezza da la pauschala dependa da la summa effectiva dal
+salari annual brut (arrundà sin 1000 francs) e vegn fixada en la cunvegna da
+prestaziun.
+2
+Imputabels per las contribuziuns èn:
+a)
+maximalmain 10 pertschient d'ina plazza per 1000 abitantas ed abitants
+(dumber d'abitantas e d'abitants arrundà sin 500);
+b)
+maximalmain 50 pertschient dal grad d'occupaziun che vegn impundì per la
+coordinaziun dal sport tenor l'artitgel 21a alinea 2.
+3
+Betg imputabels n'èn pertschients da plazzas da la coordinatura u dal coordinatur
+da sport tenor l'artitgel 21b alinea 4.
+
 8. Premis
 Art. 22
 Premiadas e premiads
@@ -273,6 +327,10 @@ Il premi da sport grischun sco er ulteriurs premis pon vegnir surdads a persunas
 singulas, a squadras u ad organisaziuns, sch'ellas han mussà prestaziuns
 extraordinarias en il sectur da sport e sch'ellas han ina relaziun speziala cun il
 chantun Grischun.
+
+6
+
+470.010
 Art. 23
 
 Premi da sport grischun sco er ulteriurs premis
@@ -309,9 +367,6 @@ Prestond ina prevenziun cumbatta il chantun cunter ils fenomens secundars
 negativs dal sport. En spezial realisescha el ils programs da prevenziun da la
 confederaziun e da la federaziun da tetg dal sport svizzer.
 
-6
-
-470.010
 10. Cumissiun per promover il sport
 Art. 28
 Cumposiziun
@@ -320,6 +375,10 @@ La cumissiun per promover il sport consista da 7 commembras e commembers che
 vegnan tschernids da la regenza e che represchentan en moda adequata las
 disciplinas dal sport da stad e dal sport d'enviern. La direcziun da l'uffizi fa part cun
 vusch consultativa.
+
+7
+
+470.010
 Art. 29
 Incumbensas
 1
@@ -337,8 +396,8 @@ Indemnisaziun
 Las commembras ed ils commembers da la cumissiun per promover il sport valan
 sco collavuraturas e collavuraturs en uffizi accessoric e vegnan indemnisads or dals
 meds da la finanziaziun speziala "sport" tenor l'artitgel 70 alinea 1 classa 4 da la
-lescha dal persunal1). Plinavant vala l'ordinaziun davart las collavuraturas ed ils
-collavuraturs en uffizi accessoric dal chantun Grischun2).
+lescha dal persunal3). Plinavant vala l'ordinaziun davart las collavuraturas ed ils
+collavuraturs en uffizi accessoric dal chantun Grischun4).
 
 11. Disposiziuns finalas
 Art. 31
@@ -364,50 +423,91 @@ b)
 concernent il sport per uffants da la vegliadetgna prescolara;
 c)
 concernent las contribuziuns al sport da scola voluntar.
-1)
-2)
+
+3)
+4)
+
+8
 
 DG 170.400
 DG 170.420
-
-7
 
 470.010
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 07-07-2015
-
-8
+07-06-2022
+07-06-2022
+07-06-2022
+07-06-2022
 
 Entrada en vigur
 01-08-2015
+01-07-2022
+01-07-2022
+01-07-2022
+01-07-2022
 
 Element
 relasch
+Titel 7a.
+Art. 21a
+Art. 21b
+Art. 21c
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-031
+2022-024
+2022-024
+2022-024
+2022-024
+
+9
 
 470.010
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Titel 7a.
+Art. 21a
+Art. 21b
+Art. 21c
+
+10
 
 Conclus
 07-07-2015
+07-06-2022
+07-06-2022
+07-06-2022
+07-06-2022
 
 Entrada en vigur
 01-08-2015
+01-07-2022
+01-07-2022
+01-07-2022
+01-07-2022
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-031
-
-9
+2022-024
+2022-024
+2022-024
+2022-024
