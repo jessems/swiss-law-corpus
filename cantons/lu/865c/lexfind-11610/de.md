@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865c"
 title: "Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/865c/versions/3872/show_as_json"
+version: "2022-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865c/versions/3917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Zulassung von Leistungserbringern zur Tätigkeit zulaste
 
 (Kantonale Zulassungsverordnung, VZL)
 
-vom 30.11.2021 (Stand 01.01.2022)
+vom 30.11.2021 (Stand 01.07.2022)
 
 Der Regierunsrat des Kantons Luzern,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Zulassung von ambulanten Leistungserbringern gemäss Artikel 35 Absatz 2a–g, m und n des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^2] zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
 
-<sup>2</sup> Die Einzelheiten über die Berufsausübungs- und die Betriebsbewilligung der Leistungserbringer sind in der Medizinalberufeverordnung vom 28. April 2009[^3] und der Gesundheitsberufeverordnung vom 28. April 2009[^4] geregelt.
+<sup>2</sup> Die Einzelheiten über die Berufsausübungs- und die Betriebsbewilligung der Leistungserbringer sind in der Medizinalberufeverordnung vom 28. April 2009[^3], in der Gesundheitsberufeverordnung vom 28. April 2009[^4] und in der Psychotherapeutenverordnung vom 16. April 2013[^5] geregelt. \*
 
 ###### § 2 Dienststelle Gesundheit und Sport
 
@@ -72,14 +72,17 @@ G 2021-084
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 30.11.2021 | 01.01.2022 | Erstfassung | G 2021-084 |
+| § 1 Abs. 2 | 15.03.2022 | 01.07.2022 | geändert | G 2022-016 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 30.11.2021 | 01.01.2022 | Erlass | Erstfassung | G 2021-084 |
+| 15.03.2022 | 01.07.2022 | § 1 Abs. 2 | geändert | G 2022-016 |
 
 [^1]: SR 832.10
 [^2]: SR 832.10
 [^3]: SRL Nr. 805
 [^4]: SRL Nr. 806
+[^5]: SRL Nr. 806a
