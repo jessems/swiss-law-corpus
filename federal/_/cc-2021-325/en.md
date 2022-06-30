@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220627/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220627-en-xml-2.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 27 June 2022)
+of 4 June 2021 (Status as of 1 July 2022)
 
 The Swiss Federal Council,
 
@@ -823,7 +823,6 @@ Annex 6
   - c. a recovery certificate, the period of validity of which did not begin more than 120 days previously and which was not issued on the basis of an antibody test under Article 16 paragraph 3 in its version of 3 November 2021[^82]; or
   - d. an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^83].
 - 4. “Test certificate”: Access for persons with a test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^84].
-- [tab]
 
 [^1]: SR 818.102
 [^2]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
@@ -868,8 +867,8 @@ Annex 6
 [^41]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
 [^42]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
 [^43]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
-[^44]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic. Last amended by OJ L 211 of 15.6.2021, p. 1.
-[^45]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^44]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic. Version in OJ L 211 of 15.6.2021, p. 1; amended by Regulation (EU) 2022/1034, OJ L 173 of 30.6.2022, p. 37.
+[^45]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 10 June 2022, in force since 1 July. 2022 (AS 2022 374,382).
 [^46]: Amended by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
 [^47]: SR 818.101.24
 [^48]: Inserted by Annex No 3 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
@@ -903,7 +902,7 @@ Annex 6
 [^76]: AS 2021 653, 813
 [^77]: SR 818.101.24
 [^78]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2019, p. 24.
-[^79]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic, as amended by OJ L 211, 15.6.2021, p. 1.
+[^79]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic. Version in OJ L 211 of 15.6.2021, p. 1; amended by Regulation (EU) 2022/1034, OJ L 173 of 30.6.2022, p. 37.
 [^80]: AS 2021 653, 813
 [^81]: AS 2021 653, 813
 [^82]: AS 2021 653
