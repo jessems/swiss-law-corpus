@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Fortpflanzungsmedizinverordnung vom 4. Dezember 2000 (FMedV)"
 short: "FMedV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2000-555-20190101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2000-555-20220701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Fortpflanzungsmedizinverordnung
 
 (FMedV)
 
-vom 4. Dezember 2000 (Stand am 1. Januar 2019)
+vom 4. Dezember 2000 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -203,13 +203,13 @@ Das Formular zur Eintragung von Samenspenderdaten enthält folgende Daten:
   - 3. Ergebnisse der medizinischen Untersuchungen,
   - 4. Beschreibung der äusseren Erscheinung: Statur, Grösse, Haarfarbe, Augenfarbe, Hautfarbe, besondere Merkmale;
 - b.
-  betreffend die Empfängerin der Samenspende und ihren Ehemann:
+  betreffend die Empfängerin der Samenspende und ihren Ehemann oder ihre Ehefrau:[^19]
   - 1. Name und Vorname, Geburtsdatum und Geburtsort, Wohnort, Heimatort oder Staatsangehörigkeit,
   - 2. Datum der Insemination oder des Embryotransfers;
 - c. betreffend das Kind, falls der behandelnden Ärztin oder dem behandelnden Arzt bekannt: Name und Vorname, Geburtsdatum und Geburtsort, Geschlecht, Wohnort; falls die Geburt nicht bekannt ist: das mutmassliche Geburtsdatum;
 - d. betreffend die Ärztin oder den Arzt, die oder der die Samenspende aufbewahrt oder vermittelt hat, sofern es sich nicht um die behandelnde Ärztin oder den behandelnden Arzt handelt: Name und Adresse.
 
-###### Art. 16a[^19] Übermittlung in Papierform
+###### Art. 16a[^20] Übermittlung in Papierform
 
 <sup>1</sup> Wird das Formular von Hand ausgefüllt, so muss es lesbar mit Druckbuchstaben ausgefüllt und unterschrieben werden.
 
@@ -217,13 +217,13 @@ Das Formular zur Eintragung von Samenspenderdaten enthält folgende Daten:
 
 <sup>3</sup> Die Übermittlung der Daten nach Artikel 24 des Gesetzes und Artikel 17 der vorliegenden Verordnung erfolgt mit eingeschriebenem Brief oder mittels Privatkurier.
 
-###### Art. 16b[^20] Übermittlung in elektronischer Form
+###### Art. 16b[^21] Übermittlung in elektronischer Form
 
-<sup>1</sup> Das Amt kann von den Ärztinnen und Ärzten, welche die Daten elektronisch übermitteln wollen, verlangen, dass sie sich auf einer anerkannten Plattform für die sichere Zustellung nach Artikel 2 der Verordnung vom 18. Juni 2010[^21] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren eintragen.
+<sup>1</sup> Das Amt kann von den Ärztinnen und Ärzten, welche die Daten elektronisch übermitteln wollen, verlangen, dass sie sich auf einer anerkannten Plattform für die sichere Zustellung nach Artikel 2 der Verordnung vom 18. Juni 2010[^22] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren eintragen.
 
 <sup>2</sup> Die Ärztinnen und Ärzte benutzen das vom Amt auf seiner Internetseite, auf der Plattform für die sichere Zustellung oder per Post zur Verfügung gestellte elektronische Formular.
 
-<sup>3</sup> Das Formular muss mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^22] über die elektronische Signatur versehen sein.[^23]
+<sup>3</sup> Das Formular muss mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^23] über die elektronische Signatur versehen sein.[^24]
 
 <sup>4</sup> Eine qualifizierte elektronische Signatur ist nicht erforderlich, wenn die Identifizierung der Absenderin oder des Absenders und die Integrität der Übermittlung in anderer geeigneter Weise sichergestellt sind.
 
@@ -241,25 +241,25 @@ Das Formular zur Eintragung von Samenspenderdaten enthält folgende Daten:
 
 Auf Wunsch des Samenspenders werden ausser den in Artikel 24 des Gesetzes erwähnten Daten weitere Spenderdaten, namentlich Bilder des Spenders, aufbewahrt.
 
-###### Art. 18[^24] Nachführung der aufbewahrten Daten
+###### Art. 18[^25] Nachführung der aufbewahrten Daten
 
 Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthaltenen Daten nachgeführt. Das Paar liefert dazu die Angaben.
 
-###### Art. 19[^25] Datensicherheit
+###### Art. 19[^26] Datensicherheit
 
 <sup>1</sup> Das Amt sorgt dafür, dass die Daten im Spenderdatenregister und die Daten nach Artikel 15*b* Absatz 2 nach datenschutzrechtlichen Grundsätzen sicher aufbewahrt werden.
 
 <sup>2</sup> Es sorgt insbesondere für den Schutz vor Feuer, Wasser, Einbruch sowie unbefugter Bearbeitung der Daten.
 
-###### Art. 19a[^26] Elektronische Datenträger
+###### Art. 19a[^27] Elektronische Datenträger
 
 <sup>1</sup> Die in Papierform übermittelten Akten werden digitalisiert und in elektronischer Form aufbewahrt. Nach der Digitalisierung wird die Papierform vernichtet.
 
-<sup>2</sup> Das Amt kann diese Aufgaben einem externen Auftragnehmer übertragen, der sich in einer schriftlichen Vereinbarung verpflichtet, sämtliche Daten elektronisch zu erfassen, vertraulich zu behandeln und deren Sicherheit zu gewährleisten. Artikel 10*a* des Bundesgesetzes vom 19. Juni 1992[^27] über den Datenschutz ist sinngemäss anwendbar.
+<sup>2</sup> Das Amt kann diese Aufgaben einem externen Auftragnehmer übertragen, der sich in einer schriftlichen Vereinbarung verpflichtet, sämtliche Daten elektronisch zu erfassen, vertraulich zu behandeln und deren Sicherheit zu gewährleisten. Artikel 10*a* des Bundesgesetzes vom 19. Juni 1992[^28] über den Datenschutz ist sinngemäss anwendbar.
 
 <sup>3</sup> Das Amt bestätigt auf Anfrage, dass die digitalisierten Dokumente dem Original in Papierform entsprechen.
 
-###### Art. 20[^28] Archivierung und Vernichtung der Daten
+###### Art. 20[^29] Archivierung und Vernichtung der Daten
 
 <sup>1</sup> Nach Ablauf der Aufbewahrungsfrist von 80 Jahren (Art. 26 des Gesetzes) werden die Daten des Spenderdatenregisters und die Daten nach Artikel 15*b* Absatz 2 dem Bundesarchiv zur Archivierung angeboten.
 
@@ -271,9 +271,9 @@ Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthalte
 
 <sup>1</sup> Das Kind muss das Auskunftsgesuch nach Artikel 27 Absatz 1 oder 2 des Gesetzes unter Nennung der Personalien der Mutter dem Amt schriftlich einreichen.
 
-<sup>2</sup> Es muss seine Identität mit einer Kopie des Reisepasses, der Identitätskarte oder eines gleichwertigen Ausweises belegen und die Erfüllung der Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes nachweisen.[^29]
+<sup>2</sup> Es muss seine Identität mit einer Kopie des Reisepasses, der Identitätskarte oder eines gleichwertigen Ausweises belegen und die Erfüllung der Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes nachweisen.[^30]
 
-<sup>3</sup> Ist das Kind offensichtlich nicht im Stande, seine Sache selber zu führen, so kann das Amt es auffordern, eine Vertreterin oder einen Vertreter beizuziehen.[^30]
+<sup>3</sup> Ist das Kind offensichtlich nicht im Stande, seine Sache selber zu führen, so kann das Amt es auffordern, eine Vertreterin oder einen Vertreter beizuziehen.[^31]
 
 ###### Art. 22 Benachrichtigung des Samenspenders
 
@@ -283,7 +283,7 @@ Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthalte
 
 <sup>3</sup> Das Amt informiert den Samenspender über den Umstand, dass seine Personalien dem Kind auf jeden Fall mitgeteilt werden. Es setzt ihm eine angemessene Frist zur Stellungnahme betreffend den persönlichen Kontakt mit dem Kind.
 
-###### Art. 23[^31] Information des Kindes
+###### Art. 23[^32] Information des Kindes
 
 <sup>1</sup>
 
@@ -302,7 +302,7 @@ Sind die Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes erfüllt, 
 
 <sup>6</sup> Es weist das Kind auf Beratungsangebote hin.
 
-###### Art. 24[^32]
+###### Art. 24[^33]
 
 ###### Art. 25 Datenschutz
 
@@ -312,15 +312,15 @@ Sind die Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes erfüllt, 
 
 ###### Art. 26 Gebühren
 
-Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 1999[^33] über die Gebühren im Zivilstandswesen.
+Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 1999[^34] über die Gebühren im Zivilstandswesen.
 
 # 3. Kapitel: Schlussbestimmungen
 
 ###### Art. 27 Änderung bisherigen Rechts
 
-…[^34]
+…[^35]
 
-###### Art. 28[^35] Übergangsbestimmungen zur Änderung vom 21. Juni 2017
+###### Art. 28[^36] Übergangsbestimmungen zur Änderung vom 21. Juni 2017
 
 <sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung nach Artikel 8 Absatz 1 Buchstabe a des Gesetzes, die bei Inkrafttreten der Änderung vom 21. Juni 2017 bereits Fortpflanzungsverfahren anwenden und diese Tätigkeit weiterhin ausüben wollen, müssen der Aufsichtsbehörde innerhalb von drei Jahren ein entsprechendes Gesuch einreichen und darin nachweisen, dass die Voraussetzungen nach Artikel 4 Absatz 1 erfüllt sind. Sie dürfen ihre Tätigkeit weiterführen, bis der rechtskräftige Entscheid der Aufsichtsbehörde vorliegt.
 
@@ -338,7 +338,7 @@ Anhang 2
 
 # Qualitätsmanagementsystem
 
-Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien) oder ISO 15189:2012 (Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz)[^36].
+Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien) oder ISO 15189:2012 (Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz)[^37].
 
 [^1]: SR 810.11
 [^2]: Fassung gemäss Ziff. I der V vom 21. Juni 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3651).
@@ -358,21 +358,22 @@ Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz 
 [^16]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
 [^17]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
 [^18]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012 (AS 2012 6097).
-[^19]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012 (AS 2012 6097).
-[^20]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
-[^21]: SR 272.1
-[^22]: SR 943.03
-[^23]: Fassung gemäss Anhang Ziff. II 8 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^24]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
+[^19]: Fassung gemäss Ziff. II der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^20]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012 (AS 2012 6097).
+[^21]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
+[^22]: SR 272.1
+[^23]: SR 943.03
+[^24]: Fassung gemäss Anhang Ziff. II 8 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
 [^25]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
-[^26]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
-[^27]: SR 235.1
-[^28]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012 (AS 2012 6097).
-[^29]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
+[^26]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
+[^27]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
+[^28]: SR 235.1
+[^29]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012 (AS 2012 6097).
 [^30]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
 [^31]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
-[^32]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4681).
-[^33]: SR 172.042.110
-[^34]: Die Änderung kann unter AS 2000 3068 konsultiert werden.
-[^35]: Fassung gemäss Ziff. I der V vom 21. Juni 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3651).
-[^36]: Die Normen können beim Bundesamt für Gesundheit, Schwarzenburgstrasse 157, 3003 Bern, eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^32]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
+[^33]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4681).
+[^34]: SR 172.042.110
+[^35]: Die Änderung kann unter AS 2000 3068 konsultiert werden.
+[^36]: Fassung gemäss Ziff. I der V vom 21. Juni 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3651).
+[^37]: Die Normen können beim Bundesamt für Gesundheit, Schwarzenburgstrasse 157, 3003 Bern, eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
