@@ -1,414 +1,319 @@
 ---
 jurisdiction: "OW"
 number: "814.211"
-title: "Ausführungsbestimmungen über die Arzneimittel und die Medizinprodukte"
+title: "Ausführungsbestimmungen über die Heilmittel und die Betäubungsmittel"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/70462/de"
+version: "2022-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/814.211/versions/1584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13937"
-format: "pdf"
+format: "lexwork"
 ---
 
 814.211
-Ausführungsbestimmungen
-über die Arzneimittel und die Medizinprodukte
-vom 19. Januar 2016 (Stand 1. Mai 2019)
+
+Ausführungsbestimmungen<br>über die Heilmittel und die Betäubungsmittel
+
+vom 23.05.2022 (Stand 01.07.2022)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 83 des Bundesgesetzes über Arzneimittel und
-Medizinprodukte vom 15. Dezember 20001),
-gestützt auf Artikel 71 Absatz 2 des Gesundheitsgesetzes vom 3. Dezember 20152),
+
+gestützt auf Artikel 44 Absatz 3, Artikel 46 Absatz 1 und Artikel 71 des Gesundheitsgesetzes vom 3. Dezember 2015[^1],
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Geltungsbereich
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Geltungsbereich
 
-Diese Ausführungsbestimmungen regeln den Vollzug des Bundesgesetzes über Arzneimittel und Medizinprodukte 3).
-2
+<sup>1</sup> Diese Ausführungsbestimmungen regeln den Vollzug des Bundesgesetzes über Arzneimittel und Medizinprodukte[^2] und des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe[^3].
 
-Vorbehalten bleiben die besonderen Vorschriften eidgenössischer und
-kantonaler Erlasse, insbesondere über Betäubungs- und Tierarzneimittel.
-Art. 2
+<sup>2</sup> Sie gelten auch für Tierarzneimittel, sofern die Verordnung über die Tierarzneimittel[^4] keine abweichenden Vorschriften enthält.
 
-Zuständigkeit
+###### Art. 2 Zuständigkeiten
 
-1
+<sup>1</sup> Der Kantonsapotheker bzw. die Kantonsapothekerin ist für den Vollzug des Bundesgesetzes über Arzneimittel und Betäubungsmittel[^5], des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe[^6] und der Verordnung über die Tierarzneimittel[^7] zuständig, sofern nachfolgend nichts anderes bestimmt wird.
 
-Der Kantonsapotheker bzw. die Kantonsapothekerin vollzieht die Heilmittelgesetzgebung, soweit das Gesundheitsgesetz 4), die Ausführungsbestimmungen über die Berufe und die Einrichtungen des Gesundheitswesens5) und diese Ausführungsbestimmungen nichts anderes bestimmen.
-2
+<sup>2</sup> Das Sicherheits- und Sozialdepartement :
 
-Er bzw. sie kann im Rahmen des übergeordneten Rechts Weisungen
-und Richtlinien betreffend Arzneimittel und Medizinprodukte erlassen.
+- a. erteilt Bewilligungen an Ärzte und Ärztinnen für die Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur Behandlung betäubungsmittelabhängiger Personen;
+- b. führt ein Verzeichnis über erteilte Bewilligungen;
+- c. erteilt anderen Ärzten und Ärztinnen über Bewilligungen Auskunft, sofern medizinische Gründe dies erfordern;
+- d. übt zusammen mit dem Bund die Kontrolle über Einrichtungen aus, die heroingestützte Behandlungen durchführen.
 
-1)
-2)
-3)
-4)
-5)
+<sup>3</sup> Der Kantonstierarzt bzw. die Kantonstierärztin ist in den Bereichen des Bundesgesetzes über Arzneimittel und Medizinprodukte[^8] und des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe[^9] bei den tierärztlichen Privatapotheken und den übrigen Einrichtungen gemäss Art. 30 Abs. 1 der Verordnung über die Tierarzneimittel[^10] für den Vollzug, insbesondere für die Erteilung von Detailhandelsbewilligungen und die Durchführung von Inspektionen, zuständig.
 
-SR 812.21
-GDB 810.1
-SR 812.21
-GDB 810.1
-GDB ...
+###### Art. 3 Bewilligungen
 
-OGS 2016, 5
+<sup>1</sup> Für die Erteilung, den Entzug und das Erlöschen der heilmittel- und betäubungsmittelrechtlichen Bewilligungen gelten die Bestimmungen des Gesundheitsgesetzes[^11], sofern diese Ausführungsbestimmungen keine spezifischen Vorschriften vorsehen.
 
-814.211
-2. Arzneimittel
-Art. 3
+# 2. Arzneimittel und Betäubungsmittel
 
-Bewilligung zur Herstellung von Arzneimitteln
+###### Art. 4 Bewilligung zur Herstellung von Arzneimitteln
 
-1
+<sup>1</sup> Die Herstellung von Arzneimitteln im Sinne von Art. 8 der Verordnung über die Bewilligungen im Arzneimittelbereich[^12] bedarf einer Bewilligung des Sicherheits- und Sozialdepartements. Dieses holt vorgängig die Stellungnahme des Kantonsapothekers bzw. der Kantonsapothekerin ein.
 
-Die Herstellung von Arzneimitteln im Sinne von Art. 9 Abs. 2 Bst. a bis
-cbis des Bundesgesetzes über Arzneimittel und Medizinprodukte 6) und
-Art. 6 der Verordnung über die Bewilligungen im Arzneimittelbereich 7) bedarf einer kantonalen Bewilligung.
-2
+<sup>2</sup> Die Bewilligung wird erteilt, wenn im Rahmen einer Inspektion festgestellt worden ist, dass die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind und ein Qualitätssicherungssystem, das der Art und dem Umfang der Herstellertätigkeit entspricht, vorhanden ist.
 
-Die Herstellungsbewilligung wird zusammen mit der Berufsausübungsbewilligung vom Finanzdepartement erteilt, wenn die Voraussetzungen
-dafür erfüllt sind.
-3
+###### Art. 5 Kennzeichnung der Arzneimittel
 
-Die Zusammensetzung der nach eigener Formel hergestellten Arzneimittel ist zusammen mit den Arzneimittelinformationen und den dafür verwendeten Anpreisungen dem Kantonsapotheker bzw. der Kantonsapothekerin zu melden, bevor diese Arzneimittel in Verkehr gebracht werden.
-Art. 4
+<sup>1</sup> Arzneimittel der Abgabekategorien A und B sind, neben den vom Bundesrecht vorgeschriebenen Kennzeichnungen, jeweils mit den relevanten Angaben der betreffenden Abgabestelle zu versehen.
 
-Verschreibung von Arzneimitteln
+<sup>2</sup> Nach Formula magistralis hergestellte Arzneimittel sind zusätzlich mit dem Namen des Patienten bzw. der Patientin sowie dem Datum der Abgabe zu bezeichnen.
 
-1
+<sup>3</sup> Sofern dies das Rezept erfordert, sind weitere Kennzeichnungen vorzunehmen.
 
-Rezepte müssen nach den Vorschriften der Pharmakopöe ausgestellt
-werden.
-2
+<sup>4</sup> In ärztlichen, zahnärztlichen und tierärztlichen Privatapotheken sind die Arzneimittelverpackungen mit einem Etikett, das mit dem Namen des Patienten bzw. der Patientin und den Vorgaben für die Arzneimitteleinnahme beschriftet ist, zu versehen. Alternativ ist ein schriftlicher Medikationsplan abzugeben.
 
-Sie haben insbesondere den Namen der ausstellenden Person und deren eigenhändige Unterschrift, die Konkordatsnummer, die Praxisadresse,
-den Vornamen, Namen und das Geburtsdatum des Patienten bzw. der
-Patientin, das Datum der Ausstellung sowie die Art, die Menge und die
-Dosierung des abzugebenden Arzneimittels zu enthalten.
-3
+###### Art. 6 Anwendung verschreibungspflichtiger Arzneimittel
 
-Ein Rezept ist ohne besonderen Vermerk drei Monate gültig. Dauerrezepte haben eine Gültigkeit von sechs bis zwölf Monaten.
-Art. 5
+<sup>1</sup> Personen gemäss Art. 24 Abs. 1 Bst c des Bundesgesetzes über Arzneimittel und Medizinprodukte[^13] und Art. 52 Abs. 2 der Verordnung über die Arzneimittel[^14] sind im Rahmen ihrer Berufsausübung zur Anwendung von bestimmten, verschreibungspflichtigen Arzneimitteln berechtigt.
 
-Abgabe und Anwendung verschreibungspflichtiger Arzneimittel
+<sup>2</sup> Die Berufsausübungsbewilligung oder die Betriebsbewilligung beinhaltet die Bewilligung zur Anwendung von bestimmten, verschreibungspflichtigen Arzneimitteln durch die in Absatz 1 genannten Personen.
 
-1
+<sup>3</sup> Der Kantonsapotheker bzw. die Kantonsapothekerin bezeichnet die Arzneimittel, welche die in Absatz 1 genannten Personen im Rahmen der Berufsausübung anwenden dürfen, in einer Richtlinie.
 
-Die Abgabe und die Anwendung von verschreibungspflichtigen Arzneimitteln richtet sich nach den Art. 24 des Bundesgesetzes über Arzneimittel und Medizinprodukte8) und Art. 27a f. der Verordnung über die Arzneimittel9).
+## 2.2. Betäubungsmittel
 
-6)
-7)
-8)
-9)
+###### Art. 7 Betäubungsmittelgestützte Behandlung
 
-2
+<sup>1</sup> Die Bewilligung für eine betäubungsmittelgestützte Behandlung im Einzelfall durch Ärzte und Ärztinnen sowie in ärztlich geleiteten ambulanten und stationären Einrichtungen wird erteilt, wenn:
 
-SR 812.21
-SR 812.212.1
-SR 812.21
-SR 812.212.21
+- a. die Angaben gemäss Art. 9 der Verordnung über Betäubungsmittelsucht und andere suchtbedingte Störungen[^15] vorliegen;
+- b. hinreichende Gründe für eine betäubungsmittelgestützte Behandlung dargelegt werden.
 
-814.211
-2
+<sup>2</sup> Die Bewilligung gilt für ein Jahr. Sie kann auf Gesuch hin erneuert werden, wenn der behandelnde Arzt bzw. die behandelnde Ärztin die Zweckmässigkeit einer Fortführung hinreichend darlegt. Allgemeine Bewilligungen werden erteilt, wenn der Arzt bzw. die Ärztin über spezielle Kenntnisse in der Behandlung von betäubungsmittelabhängigen Personen verfügt.
 
-Der Kantonsapotheker bzw. die Kantonsapothekerin bestimmt die verschreibungspflichtigen Arzneimittel, welche von den Personen gemäss
-Art. 27a Abs. 2 der Verordnung über die Arzneimittel 10) im Rahmen der
-Berufsausübung angewendet werden dürfen.
-Art. 6
+<sup>3</sup> Die Bewilligung an ärztlich geleitete, ambulante und stationäre Einrichtungen lautet auf die gesamtverantwortliche Leitungsperson.
 
-Abgabe nicht verschreibungspflichtiger Arzneimittel
+###### Art. 8 Entzug und Erlöschen der Bewilligung
 
-1
+<sup>1</sup> Die Bewilligung wird entzogen, wenn:
 
-Die Abgabe von nicht verschreibungspflichtigen Arzneimitteln richtet sich
-nach den Art. 25 Abs. 1 des Bundesgesetzes über Arzneimittel und Medizinprodukte11) und Art. 25a der Verordnung über die Arzneimittel 12).
-2
+- a. die im Bewilligungsgesuch angeführten Gründe für die betäubungsmittelgestützte Behandlung dahinfallen;
+- b. dem behandelnden Arzt bzw. der behandelnden Ärztin die Berechtigung zum Verkehr mit Betäubungsmitteln entzogen worden ist.
 
-Personen, welche über eine übergangsrechtliche, befristete Berufsausübungsbewilligung für die Ausübung von komplementärmedizinischen Tätigkeiten gemäss Art. 81 Abs. 2 des Gesundheitsgesetzes 13) und/oder
-über ein Zertifikat der Organisation der Arbeitswelt Alternativmedizin
-Schweiz (Oda AM) verfügen, sind nicht zur selbstständigen Abgabe von
-nicht verschreibungspflichtigen Arzneimitteln berechtigt. Die selbstständige Abgabe von nicht verschreibungspflichtigen Arzneimitteln setzt vielmehr ein eidgenössisch anerkanntes Diplom in einem Bereich der Komplementärmedizin voraus.
-Art. 7
+<sup>2</sup> Die Bewilligung erlischt, wenn die Behandlung abgebrochen wird.
 
-Dokumentations- und Kennzeichnungspflicht
+###### Art. 9 Verzeichnis
 
-1
+<sup>1</sup> Die Inhaber und Inhaberinnen von Bewilligungen haben dem Sicherheits- und Sozialdepartement den Beginn und das Ende der Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln sowie die Personalien der zu behandelnden Personen zu melden.
 
-Die Herstellung von Arzneimitteln und die Abgabe von Heilmitteln sind
-zu dokumentieren.
-2
+<sup>2</sup> Das Sicherheits- und Sozialdepartement führt ein Verzeichnis der Meldungen. Sofern es aus medizinischen Gründen erforderlich ist, kann anderen Ärzten und Ärztinnen daraus Auskunft erteilt werden.
 
-Arzneimittel sind so zu kennzeichnen, dass sie identifiziert werden können.
-3. Einrichtungen im Heilmittelbereich
-3.1. Allgemeine Bestimmungen
-Art. 8
+###### Art. 10 Lagerung
 
-Qualitätssicherung
+<sup>1</sup> Betäubungsmittel müssen diebstahlsicher aufbewahrt werden. Die gelagerte Menge an Betäubungsmitteln ist entsprechend dem aktuellen Bedarf möglichst gering zu halten.
 
-1
+<sup>2</sup> Das Sicherheits- und Sozialdepartement kann nach vorgängiger Anhörung des Kantonsapothekers bzw. der Kantonsapothekerin im Einzelfall abweichende oder weitergehende Sicherheitsvorkehrungen anordnen, sofern Betäubungsmittel in grossen Mengen gelagert werden.
 
-Jede Einrichtung verfügt über ein geeignetes Qualitätssicherungssystem, das der Art, der Bedeutung und dem Umfang der durchzuführenden
-Arbeiten und Dienstleistungen angemessen ist.
+## 2.3. Rezepte
 
-10)
-11)
-12)
-13)
+###### Art. 11 Ausstellung
 
-SR 812.212.21
-SR 812.21
-SR 812.212.21
-GDB 810.1
-3
+<sup>1</sup> Einzig Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen, Chiropraktoren und Chiropraktorinnen sowie Tierärzte und Tierärztinnen sind im Rahmen ihrer beruflichen Kompetenzen zur Ausstellung von Rezepten für Arzneimittel berechtigt.
 
-814.211
-2
+###### Art. 12 Verschreibung
 
-Der Kantonsapotheker bzw. die Kantonsapothekerin überprüft das Qualitätssicherungssystem betreffend Lagerung und Vertrieb von Arzneimitteln
-und Medizinprodukten.
-3
+<sup>1</sup> Rezepte sind gültig, wenn sie nach den Vorschriften der Pharmakopöe ausgestellt werden und folgende Angaben enthalten:
 
-Er bzw. sie nimmt im Rahmen von Baubewilligungsverfahren zu Baugesuchen von Einrichtungen im Heilmittelbereich Stellung.
-Art. 9
+- a. den Namen und Vornamen der ausstellenden Person sowie deren Praxis oder Betriebsadresse in Druckschrift;
+- b. die eigenhändige Unterschrift oder die qualifizierte elektronische Signatur im Sinne von Art. 14 Abs. 2<sup>bis</sup> des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht[^16]);
+- c. den Namen und Vornamen sowie das Geburtsdatum des Patienten bzw. der Patientin;
+- d. das Datum der Ausstellung;
+- e. die Art und Menge des abzugebenden Heilmittels sowie die Dosierung.
 
-Weisungsunabhängigkeit der gesamtverantwortlichen Leitungsperson
+<sup>2</sup> Rezepte für Arzneimittel sind, wenn nichts anderes verordnet wurde oder sich aus den Umständen ergibt, längstens sechs Monate, Dauerrezepte ein Jahr gültig.
 
-1
+<sup>3</sup> Rezepte für Betäubungsmittel werden nach den Vorschriften der Pharmakopöe und der Verordnung über die Betäubungsmittelkontrolle[^17] ausgestellt. Sie sind nur gültig, sofern sie auf den vom Kantonsapotheker bzw. von der Kantonsapothekerin abgegebenen Rezeptformularen ausgestellt werden.
 
-Die Kompetenz der gesamtverantwortlichen Leitungsperson, in Fachfragen frei zu entscheiden, darf nicht durch entgegenstehende Vertragsbestimmungen und Weisungen eingeschränkt werden.
-2
+<sup>4</sup> Rezepte für Tierarzneimittel werden nach den Vorschriften der Verordnung über die Tierarzneimittel[^18] ausgestellt.
 
-Auf Verlangen haben die gesamtverantwortliche Leitungsperson und der
-Inhaber bzw. die Inhaberin der Einrichtung Auskunft über die relevanten
-Verpflichtungen und Weisungen, die die Geschäftsführung betreffen, zu
-erteilen und die entsprechenden Unterlagen vorzulegen.
-Art. 10
+###### Art. 13 Ausführung
 
-Abgabebeschränkungen
+<sup>1</sup> Rezepte sind nach den Vorschriften der ausstellenden Person auszuführen. Enthält das Rezept Unstimmigkeiten, hat die Abgabestelle mit der ausstellenden Person Kontakt aufzunehmen. Hinsichtlich der Substitution von Originalpräparaten durch Generika ist Art. 52a des Bundesgesetzes über die Krankenversicherung[^19] auch im überobligatorischen Bereich anwendbar.
 
-1
+<sup>2</sup> Die Abgabestelle hat bei auffälligen Rezepten zu prüfen, ob dieses durch eine berechtigte Person ausgestellt wurde. Bestehen Zweifel hinsichtlich der Identität der Person, auf welche das Rezept ausgestellt worden ist, hat die Abgabestelle einen Identitätsnachweis zu verlangen.
 
-Arzneimittel der Kategorien A bis D dürfen nicht in Selbstbedienung
-angeboten werden.
-2
+<sup>3</sup> Auf Rezepten für verschreibungspflichtige Arzneimittel sind bei jeder Abgabe der Name der Abgabestelle und das Datum der Abgabe zu vermerken.
 
-Verboten sind weiter:
-a.
-die Abgabe von Heilmitteln an Personen, bei denen der Verdacht auf
-eine missbräuchliche Verwendung besteht;
-b.
-der Verkauf von Heilmitteln im Strassenhandel und auf Märkten;
-c.
-die Streusendung von Mustern.
-3
+###### Art. 14 Abgabe ohne Rezept
 
-Arzneimittel der Kategorie E sind frei verkäuflich.
+<sup>1</sup> Wer ein verschreibungspflichtiges Arzneimittel ohne Rezept im Sinne von Art. 24 Abs. 1 Bst. a Ziff. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte[^20] abgibt, hat dies unter Angabe des Grundes zu dokumentieren.
 
-3.2. Öffentliche Apotheken
-Art. 11
-1
+###### Art. 15 Rückgabe und Zurückbehaltung der Rezepte
 
-Aufgaben und Befugnisse
+<sup>1</sup> Rezepte sind der überbringenden Person auf Verlangen zurückzugeben.
 
-Öffentliche Apotheken müssen die gebräuchlichen Heilmittel führen und
-in der Lage sein, Arzneimittel nach Formula magistralis herstellen und abgeben zu können.
+<sup>2</sup> Auffällige oder missbräuchlich verwendete Rezepte sind dem Kantonsapotheker bzw. der Kantonsapothekerin und bei Rezepten für Tierarzneimittel dem Kantonstierarzt bzw. der Kantonstierärztin zuzustellen.
 
-4
+# 3. Detailhandelsgeschäfte
 
-814.211
-Art. 11a *
+## 3.1. Allgemeine Bestimmungen
 
-Impfungen
+###### Art. 16 Detailhandelsgeschäfte
 
-1
+<sup>1</sup> Folgende Einrichtungen bedürfen für die Abgabe von Arzneimitteln der Abgabekategorien A-D einer Detailhandelsbewilligung des Sicherheits- und Sozialdepartements, welches vorgängig die Stellungnahme des Kantonsapothekers bzw. der Kantonapothekerin einholt, oder, bei Abgabe von Tierarzneimitteln, des Kantonstierarztes bzw. der Kantonstierärztin:
 
-Apotheker und Apothekerinnen können ohne ärztliche Verschreibung folgende Impfungen an gesunden Personen, die das 16. Altersjahr vollendet
-haben, durchführen:
-a.
-Impfungen gegen Grippe;
-b.
-Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
-c.
-Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn
-die erste Impfung durch einen Arzt erfolgt ist.
-2
+- a. öffentliche Apotheken;
+- b. ärztliche, zahnärztliche und tierärztliche Privatapotheken;
+- c. Spital- und Heimapotheken;
+- d. Drogerien;
+- e. Privatapotheken von Fachleuten der Komplementärmedizin;
+- f. Zoo- und Imkerfachgeschäfte;
+- g. Versandhandelsgeschäfte.
 
-Der Kantonsapotheker bzw. die Kantonsapothekerin kann ergänzende
-Weisungen erlassen.
-Art. 12
+<sup>2</sup> Die Bewilligung wird erteilt, wenn im Rahmen einer Inspektion festgestellt worden ist, dass die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind und ein Qualitätssicherungssystem, das der Art und dem Umfang der Herstellertätigkeit entspricht, vorhanden ist.
 
-Gesamtverantwortliche Leitungsperson
+<sup>3</sup> Die Bewilligung wird auf die Einrichtung, die gesamtverantwortliche Person oder auf den Inhaber bzw. die Inhaberin der Berufsausübungsbewilligung ausgestellt.
 
-1
+###### Art. 17 Räumlichkeiten und Einrichtungen
 
-Die Apotheke muss von einem Apotheker bzw. von einer Apothekerin,
-der bzw. die über eine Berufsausübungsbewilligung verfügt, als fachtechnisch verantwortliche Person geführt werden.
-2
+<sup>1</sup> Detailhandelsgeschäfte sind so einzurichten, dass Arzneimittel der Abgabekategorien A-D Fremdpersonen nicht zugänglich sind.
 
-Die gesamtverantwortliche Leitungsperson hat folgende Arbeiten zu
-kontrollieren:
-a.
-die Herstellung von Arzneimitteln und die Abgabe von Heilmitteln;
-b.
-pharmazeutisch-analytische Arbeiten.
-3.3. Privat- und Spitalapotheken
-Art. 13
+<sup>2</sup> Die Anforderungen an die Hygiene richten sich sinngemäss nach Art. 6, Art. 9, Art. 10, Art. 14 und Art. 20 der Verordnung des EDI über die Hygiene beim Umgang mit Lebensmitteln[^21].
 
-Bewilligungspflicht
+<sup>3</sup> Öffentliche Apotheken verfügen über einen separaten Raum für Herstellungstätigkeiten und analytische Arbeiten. Sofern in Drogerien entsprechende Tätigkeiten vorgenommen werden, müssen diese ebenfalls über einen solchen Raum verfügen.
 
-1
+<sup>4</sup> Die Baupläne für die Neueinrichtung, die Verlegung, den Umbau oder für wesentliche Veränderungen von Detailhandelsgeschäften sind dem Kantonsapotheker bzw. der Kantonsapothekerin oder, sofern es sich um Detailhandelsgeschäfte handelt, die Tierarzneimittel abgeben, dem Kantonstierarzt bzw. der Kantonstierärztin zur vorgängigen Begutachtung einzureichen.
 
-Die Führung einer Privatapotheke durch Ärzte bzw. Ärztinnen, Zahnärzte
-bzw. -ärztinnen und Tierärzte und -ärztinnen sowie die Führung einer
-Spitalapotheke bedürfen einer kantonalen Bewilligung gemäss Art. 72 des
-Gesundheitsgesetzes14).
-2
+###### Art. 18 Gesamtverantwortliche Leitungsperson
 
-Die Bewilligung zur Führung einer Privatapotheke wird jeweils zusammen mit der betreffenden Berufsausübungsbewilligung und die Bewilligung zur Führung einer Spitalapotheke zusammen mit der entsprechenden Betriebsbewilligung erteilt.
-3
+<sup>1</sup> Die Kompetenz der gesamtverantwortlichen Leitungsperson, in Fachfragen frei zu entscheiden, darf nicht durch entgegenstehende Vertragsbestimmungen oder Weisungen eingeschränkt werden.
 
-Die Abgabe von Heilmitteln hat unter der Kontrolle der betreffenden Personen gemäss Art. 72 Abs. 1 und 2 des Gesundheitsgesetzes 15) zu erfolgen.
-14)
-15)
+<sup>2</sup> Auf Verlangen haben die gesamtverantwortliche Leitungsperson und der Inhaber bzw. die Inhaberin der Einrichtung dem Sicherheits- und Sozialdepartement oder, sofern es sich um Einrichtungen handelt, die Tierarzneimittel abgeben, dem Kantonstierarzt bzw. der Kantonstierärztin Auskunft über die relevanten Verpflichtungen und Weisungen, welche die Geschäftsführung betreffen, zu erteilen und die entsprechenden Unterlagen vorzulegen.
 
-GDB 810.1
-GDB 810.1
-5
+###### Art. 19 Abgabebeschränkungen
 
-814.211
-3.4. Drogerien
-Art. 14
+<sup>1</sup> Arzneimittel der Abgabekategorien A-D dürfen nicht in Selbstbedienung angeboten werden.
 
-Gesamtverantwortliche Leitungsperson
+<sup>2</sup> Arzneimittel der Kategorien A-D dürfen ausserhalb der ständigen Geschäftsräume lediglich anlässlich von Haus- und Bestandesbesuchen sowie im Notfall abgegeben werden. Das Sicherheits- und Sozialdepartement oder, sofern es sich um Tierarzneimittel handelt, der Kantonstierarzt bzw. die Kantonstierärztin können die Abgabe an Messen und Ausstellungen bewilligen, sofern in infrastruktureller und personeller Hinsicht eine ordnungsgemässe Abgabe gewährleistet ist.
 
-1
+<sup>3</sup> Es ist verboten, Arzneimittel an Personen abzugeben, von denen die abgebende Person weiss oder annehmen muss, dass diese sie missbräuchlich verwenden.
 
-Jede Drogerie muss durch einen Drogisten bzw. eine Drogistin, der bzw.
-die über eine Berufsausübungsbewilligung verfügt, als fachtechnisch verantwortliche Person geführt werden.
-Art. 15
+<sup>4</sup> Die Vermittlung von Arzneimitteln ist nur dann erlaubt, sofern die vermittelnde Person selbst befugt ist, die betreffenden Arzneimittel abzugeben.
 
-Abgabekompetenz
+###### Art. 20 Lagerung
 
-1
+<sup>1</sup> Arzneimittel der Abgabekategorien A-D sind getrennt von anderen Waren aufzubewahren.
 
-Drogisten bzw. Drogistinnen dürfen im Rahmen ihrer Abgabekompetenz
-und unter ihrer Kontrolle Arzneimittel der Abgabekategorie C, D und E
-herstellen und abgeben sowie nicht verschreibungspflichtige Medizinprodukte abgeben.
-4. Schlussbestimmungen
-Art. 16
+<sup>2</sup> Detailhandelsgeschäfte lagern keine Arzneimittel, zu deren Abgabe oder Verarbeitung sie nicht befugt sind. Die Rücknahme von Arzneimitteln zwecks fachgerechter Entsorgung ist zulässig.
 
-Verwaltungsmassnahmen
+###### Art. 21 Aufbewahrung
 
-1
+<sup>1</sup> Rechnungen, welche Arzneimittel betreffen, müssen fünf Jahre aufbewahrt werden. Die einzelnen Rechnungspositionen müssen vollständig ersichtlich sein.
 
-Bei Beanstandungen treffen das Finanzdepartement oder der Kantonsapotheker bzw. die Kantonsapothekerin in ihren Zuständigkeitsbereichen
-die im Bundesgesetz über Arzneimittel und Medizinprodukte 16) und im Gesundheitsgesetz17) vorgesehenen Verwaltungsmassnahmen.
-2
+###### Art. 22 Öffentliche Apotheken
 
-Über beschlagnahmte Heilmittel sowie entnommene Proben wird eine
-Quittung ausgestellt.
-3
+<sup>1</sup> Öffentliche Apotheken führen in der Regel ein Sortiment mit den gebräuchlichsten Arzneimitteln.
 
-Die durch eine Beschlagnahme oder Probeentnahme entstehenden
-Kosten trägt der Betrieb, sofern sich die Massnahme als berechtigt erweist.
-Art. 17
-1
+<sup>2</sup> Als gesamtverantwortliche Leitungsperson einer öffentlichen Apotheke ist ein Apotheker bzw. eine Apothekerin mit einer Berufsausübungsbewilligung zu bezeichnen.
 
-Übergangsbestimmungen
+<sup>3</sup> Apotheker und Apothekerinnen, die über die entsprechenden Fachkenntnisse verfügen, sind nach vorgängiger Meldung beim Sicherheits- und Sozialdepartement zudem berechtigt:
 
-Arzneimittel, die nach eigener Formel hergestellt werden, sind innerhalb
-eines Jahres nach Inkrafttreten dieser Ausführungsbestimmungen dem
-Kantonsapotheker bzw. der Kantonsapothekerin zu melden. Bis zur Bestätigung dürfen sie weiter abgegeben werden.
+- a. Blutdruckmessungen vorzunehmen sowie Stoffwechselparameter und Lipide zu bestimmen;
+- b. an Personen, welche das 16. Altersjahr vollendet haben und kein impfspezifisches Gesundheitsrisiko, wie insbesondere Schwangerschaft, Immunschwäche oder Autoimmunkrankheit, aufweisen, ohne ärztliche Verschreibungen folgende Impfungen vorzunehmen:
+  -  Impfungen gegen Grippe;
+  -  Impfungen gegen Diphtherie, Tetanus, Pertussis und Polio;
+  -  Impfungen gegen Frühsommer-Meningitis;
+  -  Impfungen gegen Hepatitis A, Hepatitis B und Hepatitis A und B;
+  -  Impfungen gegen Covid-19;
+  -  weitere Impfungen gemäss dem nationalen Impfplan;
+- c. anderweitige präventiv-medizinische Leistungen zu erbringen.
 
-16)
-17)
+<sup>4</sup> Apotheker und Apothekerinnen, die Impfungen vornehmen, benötigen insbesondere:
 
-6
+- a. den Fähigkeitsausweis FPH Impfen und Blutentnahme oder eine gleichwertige Ausbildung, wobei die damit verbundenen Fortbildungspflichten zu erfüllen sind;
+- b. eine Berufshaftpflichtversicherung, die das spezifische Risiko der Impftätigkeit abdeckt;
+- c. einen für Impfungen geeigneten, akustisch und optisch abgetrennten Raum mit einer Liegemöglichkeit für die zu impfende Person;
+- d. eine Notfallausrüstung;
+- e. ein Qualitätssicherungssystem.
 
-SR 812.21
-GDB 810.1
+<sup>5</sup> An geschlossenen öffentlichen Apotheken ist in gut sichtbarer Weise anzugeben, wo im Notfall Arzneimittel bezogen werden können.
 
-814.211
-2
+###### Art. 23 Drogerien
 
-Bis zum Inkrafttreten der 2. Etappe der Revision des Bundesgesetzes
-über Arzneimittel und Medizinprodukte 18) sind Drogisten bzw. Drogistinnen
-berechtigt, im Rahmen ihrer Abgabekompetenz und unter ihrer Kontrolle
-Arzneimittel der Abgabekategorie D und E herzustellen und abzugeben
-sowie nicht verschreibungspflichtige Medizinprodukte abzugeben.
+<sup>1</sup> Drogerien verkaufen Arzneimittel der Abgabekategorien D und E, Medizinprodukte, Chemikalien und weitere Drogeriewaren.
 
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 2016, 5
-Ursprüngliches Inkrafttreten: 1. Februar 2016
-Dem Schweizerischen Institur für Heilmittel am 19. Januar 2016 zur
-Kenntnis gebracht (Art. 83 Abs. 2 Heilmittelgesetz)
-Geändert durch:
-- Nachtrag vom 19. März 2019, in Kraft seit 1. Mai 2019 (OGS 2019, 22)
+<sup>2</sup> Als gesamtverantwortliche Leitungsperson einer Drogerie ist ein Drogist bzw. eine Drogistin mit einer Berufsausübungsbewilligung zu bezeichnen.
 
-18)
+<sup>3</sup> Drogisten und Drogistinnen dürfen unblutige Körperfunktionsmessungen vornehmen, sofern sie in der Lage sind, diese gemäss dem aktuellen Stand der Wissenschaft auszuführen.
 
-SR 812.21
-7
+## 3.3. Weitere Detailhandelsgeschäfte
 
-814.211
+###### Art. 24 Privatapotheken von Fachleuten der Komplementärmedizin
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Fachleute der Komplementärmedizin, die über ein Diplom einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin verfügen, sind im Rahmen von Art. 49 der Verordnung über die Arzneimittel[^22] und gemäss ihren beruflichen Kompetenzen zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln befugt.
 
-Inkrafttreten
+###### Art. 25 Zoo- und Imkerfachgeschäfte
 
-Element
+<sup>1</sup> Zoo- und Imkerfachgeschäfte sind zur Abgabe von Tierarzneimitteln befugt, sofern diese die Voraussetzungen gemäss Art. 9 der Verordnung über die Tierarzneimittel[^23] erfüllen.
 
-Änderung
+###### Art. 26 Versandhandelsgeschäfte
 
-Fundstelle
+<sup>1</sup> Die Bewilligung für den Versandhandel wird erteilt, sofern die Voraussetzungen gemäss Art. 27 Abs. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte[^24] und Art. 55 der Verordnung über die Arzneimittel[^25] erfüllt sind. Für den Versandhandel mit Tierarzneimitteln sind zusätzlich die Anforderungen betreffend Verschreibung, Abgabe und Anwendung gemäss der Verordnung über Tierarzneimittel[^26] zu beachten.
 
-19.01.2016
-19.03.2019
+# 4. Blut und Blutprodukte
 
-01.02.2016
-01.05.2019
+###### Art. 27 Bewilligung zur Lagerung von Blut und Blutprodukten
 
-Erlass
-Art. 11a
+<sup>1</sup> Die Bewilligung zur Lagerung von Blut und Blutprodukten wird erteilt, wenn die Voraussetzungen gemäss Art. 34 Abs. 4 des Bundesgesetzes über Arzneimittel und Medizinprodukte[^27] erfüllt sind.
 
-Erstfassung
-eingefügt
+# 5. Übergangs- und Schlussbestimmungen
 
-OGS 2016, 5
-OGS 2019, 22
+###### Art. 28 Übergangsbestimmungen
 
-8
+<sup>1</sup> Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben gültig. Ihr Inhalt richtet sich nach dem neuen Recht.
 
-814.211
+**Informationen zum Erlass:**
 
-Änderungstabelle - Nach Artikel
-Element
+Ursprüngliche Fundstelle: OGS 2022, 12
 
-Beschluss
+Ursprüngliches Inkrafttreten: 1. Juli 2022
 
-Inkrafttreten
+Dem Schweizerischen Institut für Heilmittel (Swissmedic) wurde zur Kenntnis gebracht (Art. 83 Abs. 2 Heilmittelgesetz)
 
-Änderung
+Aufgehobener Erlass:
 
-Fundstelle
+Ausführungsbestimmungen über die Arzneimittel und die Medizinprodukte vom 19. Januar 2016; GDB 814.211 (OGS 2016, 5)
 
-Erlass
-Art. 11a
+OGS 2022, 12
 
-19.01.2016
-19.03.2019
+# Änderungstabelle - Nach Beschluss
 
-01.02.2016
-01.05.2019
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.05.2022 | 01.07.2022 | Erlass | Erstfassung | OGS 2022, 12 |
 
-Erstfassung
-eingefügt
+# Änderungstabelle - Nach Artikel
 
-OGS 2016, 5
-OGS 2019, 22
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.05.2022 | 01.07.2022 | Erstfassung | OGS 2022, 12 |
 
-9
+[^1]: GDB 810.1
+[^2]: SR 812.21
+[^3]: SR 812.121
+[^4]: SR 812.212.27
+[^5]: SR 812.21
+[^6]: SR 812.121
+[^7]: SR 812.212.27
+[^8]: SR 821.21
+[^9]: SR 821.121
+[^10]: SR 812.212.27
+[^11]: GDB 810.1
+[^12]: SR 812.212.1
+[^13]: SR 812.21
+[^14]: SR 812.212.21
+[^15]: SR 812.121.6
+[^16]: SR 220
+[^17]: SR 812.121.1
+[^18]: SR 812.212.27
+[^19]: SR 832.10
+[^20]: SR 812.21
+[^21]: SR 817.024.1
+[^22]: SR 812.212.21
+[^23]: SR 812.212.27
+[^24]: SR 812.21
+[^25]: SR 812.212.21
+[^26]: SR 812.212.27
+[^27]: SR 812.21
