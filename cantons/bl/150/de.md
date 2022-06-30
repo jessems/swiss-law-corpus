@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/214998/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/221798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Gesetz
 über die Arbeitsverhältnisse der Mitarbeiterinnen und
 Mitarbeiter des Kantons (Personalgesetz)
-Vom 25. September 1997 (Stand 1. April 2022)
-
+Vom 25. September 1997 (Stand 1. Juli 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 81 Abs. 1 Bst. b der Verfassung des Kantons Basel-Landschaft
 vom 17. Mai 19841),
@@ -158,16 +157,14 @@ Umsetzung der Personalpolitik
 1
 Die Direktionen, die Gerichte und die Besonderen Behörden vollziehen die
 Personalpolitik.
+1bis
+Die HR-Beratungen der Direktionen und der Besonderen Behörden sind
+dem Personalamt zugeordnet. Die HR-Beratung der Gerichte ist der Gerichtsverwaltung zugeordnet. *
 2
 Das Personalamt erarbeitet die Grundlagen für die Personalpolitik und sorgt
 mit entsprechenden Weisungen für die einheitliche Anwendung der personalrechtlichen Bestimmungen.
-§ 9*
-Führung der Mitarbeitenden
-1
-Die Vorgesetzten tragen die Führungsverantwortung für die Mitarbeitenden.
-2
-Die Mitarbeitenden sowie die Vorgesetzten fordern und fördern sich gegenseitig und setzen dabei auf Eigenverantwortung.
-
+3
+Die fachliche und organisatorische Führung der Mitarbeitenden der HR-Beratungen der Direktionen und der Besonderen Behörden, des Dienstleistungszentrums Personal sowie des Kompetenzzentrums Personal liegt in der Verantwortung der Leitung des Personalamts. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -176,8 +173,13 @@ GS 32.1008
 
 150
 
+§ 9*
+Führung der Mitarbeitenden
+1
+Die Vorgesetzten tragen die Führungsverantwortung für die Mitarbeitenden.
+2
+Die Mitarbeitenden sowie die Vorgesetzten fordern und fördern sich gegenseitig und setzen dabei auf Eigenverantwortung.
 3
-
 Die Vorgesetzten streben die Delegation von Aufgaben, Kompetenzen und
 Verantwortung an. Sie informieren die Mitarbeitenden frühzeitig und vollständig
 über Tatsachen und Vorhaben, die für deren Tätigkeit von Bedeutung sind.
@@ -212,11 +214,6 @@ der Integration der Datenverwaltung in das System für das Finanz- und
 Rechnungswesen.
 2
 Im Personalinformationssystem können besonders schützenswerte Personendaten gemäss § 10a bearbeitet werden.
-3
-Die Personaldienste, das Personalamt, die verantwortlichen Vorgesetzten
-und die für den technischen Support verantwortlichen Dienststellen haben Zugriff auf das Personalinformationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
-4
-Das Nähere regelt die Verordnung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -225,6 +222,12 @@ GS 32.1008
 5
 
 150
+
+Die Personaldienste, das Personalamt, die verantwortlichen Vorgesetzten
+und die für den technischen Support verantwortlichen Dienststellen haben Zugriff auf das Personalinformationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
+4
+Das Nähere regelt die Verordnung.
+3
 
 2 Das Arbeitsverhältnis
 2.1 Begründung
@@ -256,14 +259,6 @@ Das Arbeitsverhältnis ist in der Regel unbefristet. Es kann beidseitig gekündi
 Probezeit
 1
 Die ersten 3 Monate des Arbeitsverhältnisses gelten als Probezeit; bei Lehrpersonen dauert die Probezeit 6 Monate. *
-1 bis
-Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung und bei einem befristeten Arbeitsverhältnis kann auf das Ansetzen einer Probezeit verzichtet werden. *
-2
-Die Probezeit kann in begründeten Fällen um höchstens 3 Monate, bei Lehrpersonen um 6 Monate verlängert werden. *
-3
-Während der ersten 2 Monate kann das Arbeitsverhältnis beidseitig jederzeit
-mit einer Kündigungsfrist von 7 Tagen gekündigt werden, danach mit einer
-Kündigungsfrist von 30 Tagen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -273,9 +268,17 @@ GS 32.1008
 
 150
 
+Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung und bei einem befristeten Arbeitsverhältnis kann auf das Ansetzen einer Probezeit verzichtet werden. *
+2
+Die Probezeit kann in begründeten Fällen um höchstens 3 Monate, bei Lehrpersonen um 6 Monate verlängert werden. *
+3
+Während der ersten 2 Monate kann das Arbeitsverhältnis beidseitig jederzeit
+mit einer Kündigungsfrist von 7 Tagen gekündigt werden, danach mit einer
+Kündigungsfrist von 30 Tagen.
 4
-
 Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter gilt keine Probezeit. *
+1 bis
+
 2.3 Beendigung
 § 16
 Beendigungsarten
@@ -285,7 +288,9 @@ a.
 Kündigung;
 b.
 Ablauf einer befristeten Anstellung;
-c. * fristlose Kündigung;
+*
+c.
+fristlose Kündigung;
 d.
 Auflösung in gegenseitigem Einvernehmen;
 e.
@@ -318,7 +323,14 @@ Ordentliche Kündigung
 1
 Die Mitarbeiterinnen und Mitarbeiter können das Arbeitsverhältnis ohne
 Grundangabe kündigen.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+7
+
+150
+
 Die Anstellungsbehörde kann das Arbeitsverhältnis nach Ablauf der Probezeit
 kündigen, wenn wesentliche Gründe diese Massnahme rechtfertigen.
 3
@@ -326,17 +338,7 @@ Wesentliche Gründe liegen insbesondere vor: *
 a.
 wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an
 der Aufgabenerfüllung verhindert ist;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-150
-
-7
-b. *
-
-wenn die Arbeitsstelle aufgehoben oder geänderten organisatorischen
+b. * wenn die Arbeitsstelle aufgehoben oder geänderten organisatorischen
 oder wirtschaftlichen Gegebenheiten angepasst wird und die Mitarbeiterin
 oder der Mitarbeiter die Annahme einer neuen oder einer anderen zumutbaren Arbeitsstelle ablehnt oder die Zuweisung einer anderen Arbeitsstelle nicht möglich ist;
 c. * wenn Mängel in der Leistung oder im Verhalten trotz schriftlicher Verwar nung anhalten oder sich wiederholen;
@@ -352,6 +354,8 @@ mit der ordnungsgemässen Aufgabenerfüllung und Durchsetzung gesetzlicher oder 
 b.
 mit der Tätigkeit als Interessenvertreterin oder Interessenvertreter des
 Personals.
+2
+
 § 20
 Fristlose Kündigung *
 1
@@ -370,14 +374,7 @@ betroffenen Person eine gleichwertige Arbeitsstelle anzubieten.
 Besteht keine Möglichkeit einer gleichwertigen Arbeitsstelle oder lehnt die
 Mitarbeiterin oder der Mitarbeiter die angebotene gleichwertige Arbeitsstelle
 ab, wird das Arbeitsverhältnis auf den nächstmöglichen Kündigungstermin aufgelöst.
-3
-Kann keine gleichwertige Arbeitsstelle durch den Arbeitgeber gefunden werden, kann eine Entschädigung in der Höhe von maximal 3 Monatslöhnen zugesprochen werden.
-4
-Die Verordnung regelt das Verfahren.
-§ 21
-Arbeitsunfähigkeit bei Invalidität *
-1
-Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -385,8 +382,17 @@ GS 32.1008
 150
 
 8
-2
 
+Kann keine gleichwertige Arbeitsstelle durch den Arbeitgeber gefunden werden, kann eine Entschädigung in der Höhe von maximal 3 Monatslöhnen zugesprochen werden.
+4
+Die Verordnung regelt das Verfahren.
+3
+
+§ 21
+Arbeitsunfähigkeit bei Invalidität *
+1
+Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente. *
+2
 Bei der Zusprechung einer Invalidenrente aufgrund einer Teilinvalidität kann
 ein neues Arbeitsverhältnis begründet werden. *
 § 22 *
@@ -436,14 +442,6 @@ Die Anstellungsbehörde kann eine Abgangsentschädigung von maximal
 
 …
 
-§ 25b * Härtefallmassnahmen
-1
-Die Anstellungsbehörde kann Mitarbeitenden, die aufgrund einer Kündigung
-nach § 19 Abs. 3 Bst. b dieses Gesetzes unverschuldet unzumutbare Folgen
-erleiden, einmalig eine Härtefallleistung gewähren.
-2
-Das Nähere regelt die Verordnung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -452,6 +450,13 @@ GS 32.1008
 
 150
 
+§ 25b * Härtefallmassnahmen
+1
+Die Anstellungsbehörde kann Mitarbeitenden, die aufgrund einer Kündigung
+nach § 19 Abs. 3 Bst. b dieses Gesetzes unverschuldet unzumutbare Folgen
+erleiden, einmalig eine Härtefallleistung gewähren.
+2
+Das Nähere regelt die Verordnung.
 § 26
 Kündigung zur Unzeit
 1
@@ -487,14 +492,6 @@ die Sozialleistungen;
 c.
 das Ausmass einer Anpassung von Löhnen, Zulagen und Renten an die
 Kosten der Lebenshaltung;
-d.
-die Lohnbestandteile, bei deren Festsetzung die Zahl der Dienstjahre zu
-berücksichtigen ist;
-e.
-die Einführung allfälliger Leistungskomponenten;
-f.
-die periodische Überprüfung des Lohnsystems.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -502,6 +499,16 @@ GS 32.1008
 10
 
 150
+
+d.
+
+die Lohnbestandteile, bei deren Festsetzung die Zahl der Dienstjahre zu
+berücksichtigen ist;
+die Einführung allfälliger Leistungskomponenten;
+die periodische Überprüfung des Lohnsystems.
+
+e.
+f.
 
 § 31
 Auslagen, Schadenersatz
@@ -550,10 +557,6 @@ Sie haben Anspruch auf ein Austrittzeugnis, das sich über die Art und Dauer
 des Arbeitsverhältnisses sowie über ihre Leistung und ihr Verhalten ausspricht.
 Auf Wunsch der Mitarbeiterin oder des Mitarbeiters hat sich das Zeugnis auf
 Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
-§ 35 *
-Schutz vor ungerechtfertigten Angriffen, Kostenersatz
-1
-Der Kanton gewährt Mitarbeitenden Rechtsschutz, wenn gegen sie von Dritten im Zusammenhang mit ihrer Tätigkeit für den Kanton ein gerichtliches Verfahren angehoben wird.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -562,8 +565,11 @@ GS 32.1008
 
 150
 
+§ 35 *
+Schutz vor ungerechtfertigten Angriffen, Kostenersatz
+1
+Der Kanton gewährt Mitarbeitenden Rechtsschutz, wenn gegen sie von Dritten im Zusammenhang mit ihrer Tätigkeit für den Kanton ein gerichtliches Verfahren angehoben wird.
 2
-
 Mitarbeitende, die sich veranlasst sehen, gegen jemanden wegen Vorkommnissen im Zusammenhang mit ihrer Tätigkeit beim Kanton gerichtlich vorzugehen, können beim Kanton um Rechtsschutz ersuchen.
 3
 Der Regierungsrat und bei den Mitarbeitenden der Gerichte die Geschäftsleitung des Kantonsgerichts entscheiden über die Art und den Umfang des
@@ -600,10 +606,6 @@ Keine Geheimhaltungspflicht besteht in Fällen, in denen die Gesetzgebung
 die Aussage- oder Publikationspflicht vorsieht.
 4
 Die Verordnung kann Ausnahmen im Zusammenhang mit dem Informationsanspruch der Öffentlichkeit vorsehen.
-§ 38a * Meldung von Missständen
-1
-Mitarbeitende sind berechtigt, der kantonalen Ombudsperson Missstände zu
-melden. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -612,8 +614,11 @@ GS 32.1008
 
 150
 
+§ 38a * Meldung von Missständen
+1
+Mitarbeitende sind berechtigt, der kantonalen Ombudsperson Missstände zu
+melden. *
 2
-
 Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn die Ombudsperson nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie im öffentlichen Interesse erfolgt. *
 3
 Zulässige Meldungen verstossen nicht gegen die Verschwiegenheitspflicht
@@ -654,12 +659,6 @@ Nebenbeschäftigungen dürfen die Aufgabenerfüllung nicht nachteilig beeinfluss
 2
 Die Ausübung einer entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung. Die Inhaberinnen und Inhaber der kantonalen Nebenämter unterliegen
 dieser Bewilligungspflicht nicht.
-3
-Die Bewilligung darf nur verweigert werden:
-a.
-wenn Haupt- und Nebenbeschäftigung mehr als ein Vollpensum ergeben;
-b.
-wenn die Nebenbeschäftigung die Aufgabenerfüllung beeinträchtigt;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -667,11 +666,18 @@ GS 32.1008
 150
 
 13
-c.
 
+Die Bewilligung darf nur verweigert werden:
+a.
+wenn Haupt- und Nebenbeschäftigung mehr als ein Vollpensum ergeben;
+b.
+wenn die Nebenbeschäftigung die Aufgabenerfüllung beeinträchtigt;
+c.
 wenn die Nebenbeschäftigung den Arbeitgeber oder die Arbeitgeberin direkt konkurrenziert.
 4
 Das Nähere regelt die Verordnung.
+3
+
 § 42
 Öffentliche Ämter
 1
@@ -715,9 +721,6 @@ Der Kanton stellt Ausbildungsplätze zur Verfügung.
 
 …
 
-§ 46a * Personalentwicklung
-1
-Der Kanton fördert im Rahmen seiner Bedürfnisse als Arbeitgeber mit geeigneten Massnahmen eine nachhaltige Personalentwicklung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -725,8 +728,11 @@ GS 32.1008
 150
 
 14
-2
 
+§ 46a * Personalentwicklung
+1
+Der Kanton fördert im Rahmen seiner Bedürfnisse als Arbeitgeber mit geeigneten Massnahmen eine nachhaltige Personalentwicklung.
+2
 Personalentwicklung umfasst alle Massnahmen, welche Mitarbeitende befähigen, die mit ihrer gegenwärtigen oder zukünftigen Funktion verbundenen Aufgaben zu erfüllen.
 3
 Personalentwicklungsmassnahmen können von den vorgesetzten Stellen
@@ -766,8 +772,6 @@ Die Arbeitsgemeinschaft ist Bindeglied zwischen den Personalverbänden und
 dem Regierungsrat.
 3
 Die Arbeitsgemeinschaft hat das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen.
-4
-Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass und Vollzug solcher Bestimmungen zu stellen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -776,6 +780,9 @@ GS 32.1008
 15
 
 150
+
+Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass und Vollzug solcher Bestimmungen zu stellen.
+4
 
 § 51
 Betriebskommission
@@ -812,16 +819,12 @@ Der Kanton kann eine kollektive Kautions- und Haftpflichtversicherung abschliess
 Haftung
 1
 Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den
-Bestimmungen der Kantonsverfassung1) und des Haftungsgesetzes vom
-24. April 20082).
+Bestimmungen der Kantonsverfassung3) und des Haftungsgesetzes vom
+24. April 20084).
 2
 Der Kanton haftet den Mitarbeiterinnen und Mitarbeitern nach den Bestimmungen der Kantonsverfassung und des Haftungsgesetzes.
-3
-Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton
-richtet sich nach den §§ 71 und 72 dieses Gesetzes.
-
-1) SGS 100
-2) SGS 105
+3) SGS 100
+4) SGS 105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -830,6 +833,10 @@ GS 32.1008
 16
 
 150
+
+Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton
+richtet sich nach den §§ 71 und 72 dieses Gesetzes.
+3
 
 6 Bestimmungen für auf Amtsperiode Gewählte
 § 56
@@ -870,7 +877,15 @@ Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerdere
 Disziplinarverfahren
 1
 Besteht gegenüber einer auf Amtsperiode gewählten Person oder der Inhaberin bzw. dem Inhaber eines Nebenamtes des Kantons der Verdacht eines Disziplinartatbestandes, so hat die Disziplinarbehörde von Amtes wegen ein Disziplinarverfahren zu eröffnen.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+17
+
+150
+
 Die Disziplinarbehörde kann ein Disziplinarverfahren auch auf Antrag der auf
 Amtsperiode gewählten Person bzw. der Inhaberin oder des Inhabers eines
 Nebenamtes eröffnen.
@@ -879,13 +894,7 @@ Sind seit dem Vorfall 5 Jahre verflossen, so kann kein Disziplinarverfahren
 mehr eingeleitet werden.
 4
 Das Nähere regelt das Dekret.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-17
-
-150
+2
 
 § 60
 Disziplinarbehörden
@@ -923,6 +932,14 @@ schriftlicher Verweis;
 b.
 Amtsenthebung.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+18
+
+150
+
 7 Bestimmungen über die kantonalen Nebenämter
 § 63
 Ausschreibung
@@ -933,15 +950,6 @@ Wahl
 1
 Inhaberinnen und Inhaber von Nebenämtern werden durch Volk, Landrat oder
 Regierungsrat auf Amtsperiode gewählt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-18
-
-150
-
 § 65 *
 Vergütung, Auslagen, Schadenersatz
 1
@@ -977,6 +985,15 @@ wenn das Amt aufgehoben wird.
 2
 Organe der Gemeinden verlieren ihre kantonalen Funktionen nur bei Aufgabe
 oder Verlust des Gemeindeamtes.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+19
+
+150
+
 § 69
 Ansprüche bei Ausscheiden aus dem Amt
 1
@@ -989,17 +1006,7 @@ Anhörung
 1
 Die Mitarbeiterinnen und Mitarbeiter sind vor Erlass einer sie belastenden
 Verfügung anzuhören.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-19
-
-150
-
 2
-
 Wenn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist, kann er
 vorläufig gefällt werden. Die Anhörung ist sobald wie möglich nachzuholen.
 § 71 *
@@ -1011,9 +1018,9 @@ beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörd
 a.bis * beim Schulrat gegen Verfügungen der Schulleitung als Anstellungsbehörde;
 b. * beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle und der Ombudsperson.
 2
-Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO) 1).
+Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO) 5).
 3
-Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 19882) kostenlos. *
+Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 19886) kostenlos. *
 4
 Eine Beschwerde gegen die Kündigung eines öffentlich-rechtlichen Anstellungsverhältnisses hat keine aufschiebende Wirkung. *
 § 72
@@ -1029,17 +1036,10 @@ Disziplinarentscheide des Landrates und des Regierungsrates;
 b.
 Disziplinarentscheide der Geschäftsleitung Gerichte.
 3
-Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)3) sinngemäss anwendbar. *
-
-9 Übergangsbestimmungen
-§ 73
-Amtsperiode
-1
-Die neue, vierjährige Amtsperiode beginnt am 1. April 1998.
-
-1) SGS 271
-2) SGS 175
-3) SGS 271
+Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)7) sinngemäss anwendbar. *
+5) SGS 271
+6) SGS 175
+7) SGS 271
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1049,10 +1049,15 @@ GS 32.1008
 
 150
 
+9 Übergangsbestimmungen
+§ 73
+Amtsperiode
+1
+Die neue, vierjährige Amtsperiode beginnt am 1. April 1998.
 § 74
 Disziplinarwesen
 1
-Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes vom 5. Juni 19781) abzuschliessen.
+Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes vom 5. Juni 19788) abzuschliessen.
 
 10 Änderungsbestimmungen
 § 75
@@ -1061,43 +1066,38 @@ Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes 
 Folgende Gesetze werden geändert:
 a.
 Gesetz über die Einführung des Zivilgesetzbuches: Das Gesetz vom 30.
-Mai 19112) über die Einführung des Zivilgesetzbuches wird wie folgt geändert: ...3)
+Mai 19119) über die Einführung des Zivilgesetzbuches wird wie folgt geändert: ...10)
 b.
 Gesetz betreffend die Amtsvormundschaft: Das Gesetz vom 19. Juni
-19614) betreffend die Amtsvormundschaft wird wie folgt geändert: ... 5)
+196111) betreffend die Amtsvormundschaft wird wie folgt geändert: ... 12)
 c.
 Gesetz über die Jugendstrafrechtspflege: Das Gesetz vom 1. Dezember
-19806) über die Jugendstrafrechtspflege wird wie folgt geändert: ... 7)
+198013) über die Jugendstrafrechtspflege wird wie folgt geändert: ... 14)
 d.
-Gesetz über die Verfassungs- und Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 19938) über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...9)
+Gesetz über die Verfassungs- und Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 15) über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...16)
 e.
-Polizeigesetz: Das Polizeigesetz vom 28. November 1996 10) wird wie folgt
-geändert: ...11)
+Polizeigesetz: Das Polizeigesetz vom 28. November 1996 17) wird wie folgt
+geändert: ...18)
 f.
-Schulgesetz: Das Schulgesetz vom 26. April 1979 12) wird wie folgt geändert: ...13)
+Schulgesetz: Das Schulgesetz vom 26. April 1979 19) wird wie folgt geändert: ...20)
 g.
-Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 14) über die
-Berufsbildung wird wie folgt geändert: ...15)
-h.
-Gesetz über die Kinder- und Erziehungsheime: Das Gesetz vom 24. September 195116) über die Kinder- und Erziehungsheime wird wie folgt geändert: ...17)
-
-1) GS 26.784
-2) GS 16.104, SGS 211
-3) GS 32.1024
-4) GS 21.746, SGS 214
-5) GS 32.1024
-6) GS 27.672, SGS 242
-7) GS 32.1024
-8) GS 31.847, SGS 271
-9) GS 32.1025
-10) GS 32.778, SGS 700
-11) GS 32.1025
-12) GS 27.169, SGS 640
-13) GS 32.1025
-14) GS 29.124, SGS 681
-15) GS 32.1028
-16) GS 20.352, SGS 855
-17) GS 32.1028
+Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 21) über die
+Berufsbildung wird wie folgt geändert: ...22)
+8) GS 26.784
+9) GS 16.104, SGS 211
+10) GS 32.1024
+11) GS 21.746, SGS 214
+12) GS 32.1024
+13) GS 27.672, SGS 242
+14) GS 32.1024
+15) GS 31.847, SGS 271
+16) GS 32.1025
+17) GS 32.778, SGS 700
+18) GS 32.1025
+19) GS 27.169, SGS 640
+20) GS 32.1025
+21) GS 29.124, SGS 681
+22) GS 32.1028
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1107,16 +1107,18 @@ GS 32.1008
 
 150
 
-i.
+h.
 
-Spitalgesetz vom 24. Juni 1976: Das Spitalgesetz vom 24. Juni 1976 1)
-wird wie folgt geändert: ...2)
-Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz): Das Gesetz vom 30. Oktober 1941 3) betreffend die
+Gesetz über die Kinder- und Erziehungsheime: Das Gesetz vom 24. September 195123) über die Kinder- und Erziehungsheime wird wie folgt geändert: ...24)
+Spitalgesetz vom 24. Juni 1976: Das Spitalgesetz vom 24. Juni 1976 25)
+wird wie folgt geändert: ...26)
+Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz): Das Gesetz vom 30. Oktober 1941 27) betreffend die
 Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz)
-wird wie folgt geändert: ...4)
+wird wie folgt geändert: ...28)
 Gesetz über den Schutz von Personendaten (Datenschutzgesetz): Das
-Gesetz vom 7. März 19915) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...6)
+Gesetz vom 7. März 199129) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...30)
 
+i.
 j.
 
 k.
@@ -1125,8 +1127,8 @@ k.
 § 76
 Aufhebung bisherigen Rechts
 1
-Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978 7)
-wird aufgehoben.
+Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni
+197831) wird aufgehoben.
 § 76a *
 
 …
@@ -1135,25 +1137,18 @@ wird aufgehoben.
 Inkrafttreten
 1
 Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des
-Regierungsrates in Kraft8).
+Regierungsrates in Kraft32).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-GS 26.187, SGS 930
-GS 32.1029
-GS 18.672, SGS 170
-GS 32.1030
-GS 30.625, SGS 162
-GS 32.1031
-GS 26.784, SGS 150
-Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
+23) GS 20.352, SGS 855
+24) GS 32.1028
+25) GS 26.187, SGS 930
+26) GS 32.1029
+27) GS 18.672, SGS 170
+28) GS 32.1030
+29) GS 30.625, SGS 162
+30) GS 32.1031
+31) GS 26.784, SGS 150
+32) Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1163,8 +1158,8 @@ GS 32.1008
 
 22
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1561,7 +1556,7 @@ GS 32.1008
 150
 
 23
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1861,6 +1856,36 @@ Inhalt geändert
 
 GS 2017.075
 
+27.06.2019
+
+01.07.2022
+
+§ 8 Abs. 1bis
+
+eingefügt
+
+GS 2022.064
+
+27.06.2019
+
+01.07.2022
+
+§ 8 Abs. 3
+
+eingefügt
+
+GS 2022.064
+
+27.06.2019
+
+01.07.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.064
+
 13.01.2022
 
 01.04.2022
@@ -1912,7 +1937,7 @@ GS 32.1008
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1979,6 +2004,26 @@ GS 38.223
 totalrevidiert
 
 GS 38.223
+
+§ 8 Abs. 1bis
+
+27.06.2019
+
+01.07.2022
+
+eingefügt
+
+GS 2022.064
+
+§ 8 Abs. 3
+
+27.06.2019
+
+01.07.2022
+
+eingefügt
+
+GS 2022.064
 
 §9
 
@@ -2280,6 +2325,23 @@ eingefügt
 
 GS 37.887
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+25
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32
 
 17.10.2002
@@ -2299,23 +2361,6 @@ GS 34.1065
 totalrevidiert
 
 GS 38.223
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-150
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 38 Abs. 1
 
@@ -2639,6 +2684,16 @@ GS 2017.075
 
 Anhang 1
 
+27.06.2019
+
+01.07.2022
+
+Inhalt geändert
+
+GS 2022.064
+
+Anhang 1
+
 13.01.2022
 
 01.04.2022
@@ -2665,7 +2720,10 @@ GS-Nr.
 
 32.1008
 
-Erlassdatum 25.09.1997 (1996/177, Totalrevision Beamtengesetz)
+Erlassdatum
+
+25.09.1997 (1996/177, Totalrevision Beamtengesetz)
+
 In Kraft seit
 
 01.04.1998
@@ -2679,27 +2737,26 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
-
-13.01.2022 2022.043 01.04.2022 2018/158, Einführung des Jobsharing-Modells
-Ombudsperson
+13.01.2022 2022.043
 10.09.2020
 
 $
 
+In Kraft seit Bemerkungen
+01.04.2022 2018/158, Einführung des Jobsharing-Modells
+Ombudsperson
 $
 
 2020/178, Erlass E-GovG
 
-27.06.2019
+27.06.2019 2022.064
 
-$
+01.07.2022 2016/138, Motion «Zusammenführen, was zusammengehört»
 
-$
+09.02.2017 2017.075
 
-2016/138, Motion «Zusammenführen, was zusammengehört»
+01.01.2018 2016/270, Beschwerden/Whistleblowing
 
-09.02.2017 2017.075 01.01.2018 2016/270, Beschwerden/Whistleblowing
 16.05.2013
 
 38.0273
