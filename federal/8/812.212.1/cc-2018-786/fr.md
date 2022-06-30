@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments (OAMéd)"
 short: "OAMéd"
 lang: "fr"
-version: "2022-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20220128/fr/xml/fedlex-data-admin-ch-eli-cc-2018-786-20220128-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-786-20220701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les autorisations dans le domaine des médicaments
 
 (OAMéd)
 
-du 14 novembre 2018 (Etat le 28 janvier 2022)
+du 14 novembre 2018 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -665,7 +665,7 @@ Tout médecin traitant titulaire d’une autorisation cantonale de pratiquer peu
 
 <sup>6</sup> Elle tient un registre sur le contrôle visé à l’al. 5 et sur la date de ce contrôle et de l’importation, dans lequel elle consigne le type, la quantité et l’utilisation prévue du médicament à usage humain importé.
 
-<sup>7</sup> L’importation de médicaments à usage vétérinaire par des personnes exerçant une profession médicale est régie par l’art. 7 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^11].
+<sup>7</sup> L’importation de médicaments à usage vétérinaire par des vétérinaires est régie par les art. 7 à 7*d* de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^11].[^12]
 
 ###### Art. 50 Médicaments susceptibles d’être utilisés pour l’exécution d’êtres humains
 
@@ -680,7 +680,7 @@ Une autorisation au sens des al. 1 et 2 peut être délivrée dans la mesure où
 - a. confirme à Swissmedic que, sur la base des vérifications effectuées, rien n’indique que le médicament concerné sera utilisé pour l’exécution d’êtres humains, et qu’il
 - b. fournit une déclaration du destinataire dans laquelle celui-ci s’engage à ce que le médicament ne soit pas utilisé par lui-même ou par un tiers dans le but d’exécuter des êtres humains.
 
-<sup>4</sup> Swissmedic publie une liste des médicaments susceptibles d’être utilisés pour l’exécution d’êtres humains. À cette fin, il se fonde sur le droit en vigueur dans l’UE, notamment sur les actes délégués et les actes d’exécution adoptés par la Commission européenne conformément au règlement (CE) n<sup>o</sup> 1236/2005[^12].
+<sup>4</sup> Swissmedic publie une liste des médicaments susceptibles d’être utilisés pour l’exécution d’êtres humains. À cette fin, il se fonde sur le droit en vigueur dans l’UE, notamment sur les actes délégués et les actes d’exécution adoptés par la Commission européenne conformément au règlement (CE) n<sup>o</sup> 1236/2005[^13].
 
 ###### Art. 51 Transit
 
@@ -718,7 +718,7 @@ Une autorisation à durée limitée d’administration de médicaments selon l�
 
 ###### Art. 54 Charges
 
-<sup>1</sup> Le promoteur communique à Swissmedic toutes les modifications essentielles qui ont des répercussions sur le médicament ou son utilisation, au sens de l’art. 34, al. 3, de l’ordonnance du 20 septembre 2013 sur les essais cliniques[^13] applicable par analogie.
+<sup>1</sup> Le promoteur communique à Swissmedic toutes les modifications essentielles qui ont des répercussions sur le médicament ou son utilisation, au sens de l’art. 34, al. 3, de l’ordonnance du 20 septembre 2013 sur les essais cliniques[^14] applicable par analogie.
 
 <sup>2</sup> Il communique à Swissmedic tout effet indésirable ou incident au sens de l’art. 59 LPTh.
 
@@ -873,12 +873,12 @@ Annexe 1
 
 - 1.
   Sont applicables au titre de règles des bonnes pratiques de fabrication (BPF) les dispositions suivantes:
-  - a. directive 2003/94/CE de la Commission du 8 octobre 2003 établissant les principes et lignes directrices de bonnes pratiques de fabrication concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain[^14];
-  - b. directive 91/412/CEE de la Commission, du 23 juillet 1991 établissant les principes et lignes directrices de bonnes pratiques de fabrication pour les médicaments vétérinaires[^15];
-  - c. guide des bonnes pratiques de fabrication pour les médicaments à usage humain et les médicaments à usage vétérinaire (EudraLex, volume 4)[^16];
-  - d. principes et lignes directrices des bonnes pratiques de fabrication selon la Convention du 8 octobre 1970 pour la reconnaissance mutuelle des inspections concernant la fabrication des produits pharmaceutiques[^17].
-- 2. *Dispositions particulières pour les aliments médicamenteux pour animaux:* directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté[^18].
-- 3. *Dispositions particulières pour le sang et les produits sanguins labiles:*lignes directrices de bonnes pratiques au sens de l’annexe de la Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins[^19].
+  - a. directive 2003/94/CE de la Commission du 8 octobre 2003 établissant les principes et lignes directrices de bonnes pratiques de fabrication concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain[^15];
+  - b. directive 91/412/CEE de la Commission, du 23 juillet 1991 établissant les principes et lignes directrices de bonnes pratiques de fabrication pour les médicaments vétérinaires[^16];
+  - c. guide des bonnes pratiques de fabrication pour les médicaments à usage humain et les médicaments à usage vétérinaire (EudraLex, volume 4)[^17];
+  - d. principes et lignes directrices des bonnes pratiques de fabrication selon la Convention du 8 octobre 1970 pour la reconnaissance mutuelle des inspections concernant la fabrication des produits pharmaceutiques[^18].
+- 2. *Dispositions particulières pour les aliments médicamenteux pour animaux:* directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté[^19].
+- 3. *Dispositions particulières pour le sang et les produits sanguins labiles:*lignes directrices de bonnes pratiques au sens de l’annexe de la Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins[^20].
 
 Annexe 2
 
@@ -886,7 +886,7 @@ Annexe 2
 
 # Règles de bonnes pratiques de fabrication de médicaments en petites quantités
 
-Les chap. 20.1 et 20.2 de la Pharmacopée suisse[^20] sont applicables au titre de règles de bonnes pratiques de fabrication de médicaments en petites quantités.
+Les chap. 20.1 et 20.2 de la Pharmacopée suisse[^21] sont applicables au titre de règles de bonnes pratiques de fabrication de médicaments en petites quantités.
 
 Annexe 3
 
@@ -967,13 +967,13 @@ Annexe 4
 
 Sont applicables au titre de règles de bonnes pratiques de distribution (BPD) les dispositions suivantes:
 
-- a. lignes directrices de la Commission européenne du 5 novembre 2013 concernant les bonnes pratiques de distribution en gros des médicaments à usage humain[^21];
-- b. règlement d’exécution (UE) 2021/1248[^22];
+- a. lignes directrices de la Commission européenne du 5 novembre 2013 concernant les bonnes pratiques de distribution en gros des médicaments à usage humain[^22];
+- b. règlement d’exécution (UE) 2021/1248[^23];
 - c.
   dispositions particulières pour les principes actifs:
-  - 1. lignes directrices de la Commission européenne du 19 mars 2015 concernant les principes de bonnes pratiques de distribution des substances actives des médicaments à usage humain[^23],
-  - 2. règlement d’exécution (UE) 2021/1280[^24];
-- d. dispositions particulières pour les aliments médicamenteux pour animaux: par analogie au règlement (UE) n<sup>o</sup> 2019/4[^25].
+  - 1. lignes directrices de la Commission européenne du 19 mars 2015 concernant les principes de bonnes pratiques de distribution des substances actives des médicaments à usage humain[^24],
+  - 2. règlement d’exécution (UE) 2021/1280[^25];
+- d. dispositions particulières pour les aliments médicamenteux pour animaux: par analogie au règlement (UE) n<sup>o</sup> 2019/4[^26].
 
 Annexe 5
 
@@ -983,7 +983,7 @@ Annexe 5
 
 ## 1 Appréciation de l’aptitude à donner son sang
 
-Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins[^26], annexes comprises.
+Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins[^27], annexes comprises.
 
 ## 2 Exigences relatives à la procédure de test
 
@@ -1062,13 +1062,13 @@ Annexe 8
 
 I
 
-L’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments[^27] est abrogée.
+L’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments[^28] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^28]
+…[^29]
 
 [^1]: RS 812.21
 [^2]: RS 810.211
@@ -1081,20 +1081,21 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^9]: RS 812.121
 [^10]: RS 810.211
 [^11]: RS 812.212.27
-[^12]: Règlement (CE) no 1236/2005 du Conseil du 27 juin 2005 concernant le commerce de certains biens susceptibles d’être utilisés en vue d’infliger la peine capitale, la torture ou d’autres peines ou traitements cruels, inhumains ou dégradants; version du JO L 200 du 30.7.2005, p. 1
-[^13]: RS 810.305
-[^14]: Version selon JO L 262 du 14.10.2003, p. 22.
-[^15]: Version selon JO L 228 du 17.8.1991, p. 70.
-[^16]: Le guide peut être obtenu contre paiement auprès de l’Association suisse de normalisa-tion (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch, ou téléchargé à l’adresse: https://ec.europa.eu/health/documents/eudralex/vol-4
-[^17]: RS 0.812.101. Les principes et lignes directrices peuvent être obtenus auprès du Secrétariat PIC/S, case postale 5695, CH-1211 Genève 11, ou téléchargés à l’adresse: www.picscheme.org.
-[^18]: Version selon JO L 92 du 7.4.1990, p. 42.
-[^19]: La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
-[^20]: La Pharmacopée suisse est publiée par Swissmedic et peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 novembre 2014 sur les émoluments relatifs aux publications; RS 172.041.11.
-[^21]: Communication de la Commission européenne, JO C 343 du 23.11.2013, p. 1.
-[^22]: Règlement d’exécution (UE) 2021/1248 de la Commission du 29 juillet 2021 concernant les mesures relatives aux bonnes pratiques de distribution des médicaments vétérinaires conformément au règlement (UE) 2019/6 du Parlement européen et du Conseil; version du JO L 272 du 30.7.2021, p. 46.
-[^23]: Communication de la Commission européenne, JO C 95 du 21.3.2015, p. 1.
-[^24]: Règlement d’exécution (UE) 2021/1280 de la Commission du 2 août 2021 concernant les mesures relatives aux bonnes pratiques de distribution des substances actives utilisées comme matières premières dans les médicaments vétérinaires conformément au règlement (UE) 2019/6 du Parlement européen et du Conseil; version du JO L 279 du 3.8.2021, p. 1.
-[^25]: Règlement (UE) 2019/4 du Parlement européen et du Conseil du 11 décembre 2018 concernant la fabrication, la mise sur le marché et l’utilisation d’aliments médicamenteux pour animaux, modifiant le règlement (CE) no 183/2005 du Parlement européen et du Conseil et abrogeant la directive 90/167/CEE du Conseil; version du JO L 4 du 7.1.2019, p. 1.
-[^26]: La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
-[^27]: [RO 2001 3399, 2004 4037 ch. I 2, 2006 2945, 2007 1469 annexe 4 ch. 40 1847 annexe 3 ch. 2 1961 annexe 7 ch. 1 5651 ch. II 2, 2010 4031, 2011 2561 art. 87 ch. 1, 2015 1497 art. 27 ch. 2 1901 ch. II, 2016 1171 ch. I 3, 2017 2785 5935 annexe ch. 2, 2018 3577 annexe 6 ch. II 3]
-[^28]: Les mod. peuvent être consultées au RO 2018 5029.
+[^12]: Nouvelle teneur selon le ch. III 2 de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^13]: Règlement (CE) no 1236/2005 du Conseil du 27 juin 2005 concernant le commerce de certains biens susceptibles d’être utilisés en vue d’infliger la peine capitale, la torture ou d’autres peines ou traitements cruels, inhumains ou dégradants; version du JO L 200 du 30.7.2005, p. 1
+[^14]: RS 810.305
+[^15]: Version selon JO L 262 du 14.10.2003, p. 22.
+[^16]: Version selon JO L 228 du 17.8.1991, p. 70.
+[^17]: Le guide peut être obtenu contre paiement auprès de l’Association suisse de normalisa-tion (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch, ou téléchargé à l’adresse: https://ec.europa.eu/health/documents/eudralex/vol-4
+[^18]: RS 0.812.101. Les principes et lignes directrices peuvent être obtenus auprès du Secrétariat PIC/S, case postale 5695, CH-1211 Genève 11, ou téléchargés à l’adresse: www.picscheme.org.
+[^19]: Version selon JO L 92 du 7.4.1990, p. 42.
+[^20]: La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
+[^21]: La Pharmacopée suisse est publiée par Swissmedic et peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 novembre 2014 sur les émoluments relatifs aux publications; RS 172.041.11.
+[^22]: Communication de la Commission européenne, JO C 343 du 23.11.2013, p. 1.
+[^23]: Règlement d’exécution (UE) 2021/1248 de la Commission du 29 juillet 2021 concernant les mesures relatives aux bonnes pratiques de distribution des médicaments vétérinaires conformément au règlement (UE) 2019/6 du Parlement européen et du Conseil; version du JO L 272 du 30.7.2021, p. 46.
+[^24]: Communication de la Commission européenne, JO C 95 du 21.3.2015, p. 1.
+[^25]: Règlement d’exécution (UE) 2021/1280 de la Commission du 2 août 2021 concernant les mesures relatives aux bonnes pratiques de distribution des substances actives utilisées comme matières premières dans les médicaments vétérinaires conformément au règlement (UE) 2019/6 du Parlement européen et du Conseil; version du JO L 279 du 3.8.2021, p. 1.
+[^26]: Règlement (UE) 2019/4 du Parlement européen et du Conseil du 11 décembre 2018 concernant la fabrication, la mise sur le marché et l’utilisation d’aliments médicamenteux pour animaux, modifiant le règlement (CE) no 183/2005 du Parlement européen et du Conseil et abrogeant la directive 90/167/CEE du Conseil; version du JO L 4 du 7.1.2019, p. 1.
+[^27]: La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
+[^28]: [RO 2001 3399, 2004 4037 ch. I 2, 2006 2945, 2007 1469 annexe 4 ch. 40 1847 annexe 3 ch. 2 1961 annexe 7 ch. 1 5651 ch. II 2, 2010 4031, 2011 2561 art. 87 ch. 1, 2015 1497 art. 27 ch. 2 1901 ch. II, 2016 1171 ch. I 3, 2017 2785 5935 annexe ch. 2, 2018 3577 annexe 6 ch. II 3]
+[^29]: Les mod. peuvent être consultées au RO 2018 5029.
