@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/437"
 title: "Verordnung vom 15. Juni 2007 über die Zulassung von Fahrzeugführern und Fahrzeugführerinnen zum Personen- und Gütertransport auf der Strasse (Chauffeurzulassungsverordnung, CZV)"
 short: "CZV"
 lang: "de"
-version: "2022-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220426/de/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220426-de-xml-2.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220701-de-xml-6.xml"
 format: "akn"
 ---
 
 741.521
 
-Verordnung<br>über die Zulassung von Fahrzeugführern und <br>Fahrzeugführerinnen zum Personen- und <br>Gütertransport auf der Strasse
+Verordnung <br>über die Zulassung von Fahrzeugführern und <br>Fahrzeugführerinnen zum Personen- und <br>Gütertransport auf der Strasse
 
 (Chauffeurzulassungsverordnung, CZV)
 
-vom 15. Juni 2007 (Stand am 26. April 2022)
+vom 15. Juni 2007 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -77,7 +77,7 @@ Auf den Fahrten ist mitzuführen:
 
 ###### Art. 5[^16] Fahrzeugführer und Fahrzeugführerinnen aus der Europäischen Union und der Europäischen Freihandelsassoziation
 
-Den Befähigungsnachweis nach der Richtlinie 2003/59/EG[^17] benötigen:
+Den Befähigungsnachweis nach der Richtlinie (EU) 2022/2561[^17] benötigen:
 
 - a. Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz in einem Mitgliedstaat der Europäischen Union oder der Europäischen Freihandelsassoziation;
 - b. Fahrzeugführer und Fahrzeugführerinnen, die von einem in der Europäischen Union oder der Europäischen Freihandelsassoziation niedergelassenen Unternehmen beschäftigt werden.
@@ -105,7 +105,7 @@ Der Fähigkeitsausweis für den Gütertransport wird Personen erteilt, die:
 
 Fahrzeugführern und Fahrzeugführerinnen aus dem Ausland, die in der Schweiz Wohnsitz nehmen, wird der Fähigkeitsausweis ohne Prüfung erteilt, wenn:
 
-- a. eine entsprechende Berechtigung im ausländischen Führerausweis eingetragen oder mit dem Fahrerqualifizierungsnachweis nach Anhang II der Richtlinie 2003/59/EG[^20] dokumentiert ist; oder
+- a. eine entsprechende Berechtigung im ausländischen Führerausweis eingetragen oder mit dem Fahrerqualifizierungsnachweis nach Anhang II der Richtlinie (EU) 2022/2561[^20] dokumentiert ist; oder
 - b. sie eine nationale Bescheinigung besitzen, die das Bundesamt für Strassen (ASTRA) als gleichwertig anerkennt.
 
 <sup>2</sup> Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz ausserhalb eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation, die von einem in der Schweiz niedergelassenen Unternehmen beschäftigt werden, wird der Fähigkeitsausweis ohne Prüfung erteilt, wenn sie die Voraussetzungen nach Absatz 1 Buchstabe a oder b erfüllen.
@@ -130,23 +130,23 @@ Die Fähigkeitsausweise werden erteilt:
 Die Erteilung des Fähigkeitsausweises erfolgt unter Angabe der Gültigkeitsdauer mittels:
 
 - a. Eintrag als Zusatzangabe im Führerausweis (Art. 24*c* Bst. e der Verkehrszulassungsverordnung vom 27. Okt. 1976[^23], VZV); oder
-- b.[^24] Ausstellung einer separaten Karte nach dem Modell des Fahrerqualifizierungsnachweises nach Anhang II der Richtlinie 2003/59/EG[^25].[^26]
+- b.[^24] Ausstellung einer separaten Karte nach dem Modell des Fahrerqualifizierungsnachweises nach Anhang II der Richtlinie (EU) 2022/2561[^25].[^26]
 
 <sup>4</sup> Die Angaben auf der separaten Karte müssen mit denjenigen auf dem zugrunde liegenden Führerausweis übereinstimmen. Bei einem allfälligen Ersatz des Führerausweises muss eine neue Karte beantragt werden.[^27]
 
 # 3. Abschnitt: Prüfungen
 
-###### Art. 10 Allgemeines
+###### Art. 10[^28] Allgemeines
 
-An der Theorieprüfung und an der praktischen Prüfung haben die Kandidaten und Kandidatinnen nachzuweisen, dass sie die zur Durchführung von Personen- oder Gütertransporten erforderlichen grundlegenden Kenntnisse und Fähigkeiten nach dem Anhang besitzen.
+An der Theorieprüfung und an der praktischen Prüfung haben die Kandidaten und Kandidatinnen nachzuweisen, dass sie die zur Durchführung von Personen- und Gütertransporten erforderlichen grundlegenden Handlungskompetenzen, Kenntnisse und Fähigkeiten nach dem Anhang besitzen.
 
 ###### Art. 11 Zulassung zur Prüfung
 
-<sup>1</sup> Zur Theorieprüfung wird zugelassen, wer den Lernfahrausweis der entsprechenden Kategorie oder Unterkategorie besitzt. Die Inhaber und Inhaberinnen eines Führerausweises der Kategorie C oder der Unterkategorie C1, die den Fähigkeitsausweis für den Personentransport erwerben wollen, werden zur Theorieprüfung zugelassen, wenn sie das Mindestalter für den Erwerb eines Führerausweises der Kategorie D oder der Unterkategorie D1 (Art. 6 Abs. 1 Bst. e VZV[^28]) erreicht haben.
+<sup>1</sup> Zur Theorieprüfung wird zugelassen, wer den Lernfahrausweis der entsprechenden Kategorie oder Unterkategorie besitzt. Die Inhaber und Inhaberinnen eines Führerausweises der Kategorie C oder der Unterkategorie C1, die den Fähigkeitsausweis für den Personentransport erwerben wollen, werden zur Theorieprüfung zugelassen, wenn sie das Mindestalter für den Erwerb eines Führerausweises der Kategorie D oder der Unterkategorie D1 (Art. 6 Abs. 1 Bst. e VZV[^29]) erreicht haben.
 
 <sup>2</sup> Zum allgemeinen Teil der praktischen Prüfung (Art. 14 Abs. 2) wird zugelassen, wer die Theorieprüfung nach Artikel 12 bestanden hat und den Lernfahrausweis oder den Führerausweis für das verwendete Fahrzeug besitzt. Die Zulassung zur Prüfungsfahrt nach Artikel 14 Absatz 3 richtet sich nach Anhang 12 Ziffer I VZV.
 
-<sup>3</sup> Zu einer kombinierten Prüfung (Art. 14<sup>bis</sup>) wird zugelassen, wer die Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe a bestanden hat und den Lernfahrausweis oder den Führerausweis für das verwendete Fahrzeug besitzt. Die Zulassung zur Prüfungsfahrt nach Artikel 14 Absatz 3 richtet sich nach Anhang 12 Ziffer I VZV.[^29]
+<sup>3</sup> Zu einer kombinierten Prüfung (Art. 14<sup>bis</sup>) wird zugelassen, wer die Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe a bestanden hat und den Lernfahrausweis oder den Führerausweis für das verwendete Fahrzeug besitzt. Die Zulassung zur Prüfungsfahrt nach Artikel 14 Absatz 3 richtet sich nach Anhang 12 Ziffer I VZV.[^30]
 
 ###### Art. 12 Theorieprüfung
 
@@ -157,7 +157,7 @@ Die Theorieprüfung beinhaltet:
 - a. Multiple-choice-Fragen, Fragen mit direkter Antwort oder eine Kombination beider Systeme; und
 - b. eine Erörterung von Praxissituationen.
 
-<sup>2</sup> Die Bewerber und Bewerberinnen um einen Fähigkeitsausweis für den Personentransport oder einen Fähigkeitsausweis für den Gütertransport müssen mindestens eine Frage zu jedem der nach dem Anhang für alle Kategorien und Unterkategorien erforderlichen Kenntnisbereiche beantworten, ausgenommen Ziffer 2.113.[^30]
+<sup>2</sup> Die Bewerber und Bewerberinnen um einen Fähigkeitsausweis für den Personentransport oder einen Fähigkeitsausweis für den Gütertransport müssen mindestens eine Frage zu jedem der nach dem Anhang für alle Kategorien und Unterkategorien erforderlichen Kenntnisbereiche beantworten, ausgenommen Ziffer 2.113.[^31]
 
 <sup>3</sup> Die Bewerber und Bewerberinnen um den Fähigkeitsausweis für den Personentransport müssen zusätzlich mindestens eine Frage zu jedem der nach dem Anhang für die Kategorie D und die Unterkategorie D1 erforderlichen Kenntnisbereiche beantworten.
 
@@ -171,25 +171,25 @@ Die Theorieprüfung beinhaltet:
 
 <sup>2</sup> Die Inhaber und Inhaberinnen des Fähigkeitsausweises für den Gütertransport, die den Fähigkeitsausweis für den Personentransport erwerben wollen, müssen ausschliesslich die Prüfungsfragen nach Artikel 12 Absatz 3 beantworten.
 
-<sup>3</sup> Die Inhaber und Inhaberinnen eines Fachausweises nach dem dritten Abschnitt der Verordnung vom 1. November 2000[^31] über die Zulassung als Strassentransport-unternehmung im Personen- und Güterverkehr sind von jenen Prüfungsteilen befreit, für die sie bereits qualifiziert sind.
+<sup>3</sup> Die Inhaber und Inhaberinnen eines Fachausweises nach dem dritten Abschnitt der Verordnung vom 1. November 2000[^32] über die Zulassung als Strassentransport-unternehmung im Personen- und Güterverkehr sind von jenen Prüfungsteilen befreit, für die sie bereits qualifiziert sind.
 
 ###### Art. 14 Praktische Prüfung
 
 <sup>1</sup> Die praktische Prüfung besteht aus einem allgemeinen Teil und einer Prüfungsfahrt.
 
-<sup>2</sup> Der allgemeine Teil muss von allen Bewerbern und Bewerberinnen um einen Fähigkeitsausweis absolviert werden. Er muss sich mindestens auf die Ziffern 2.121, 2.141, 2.142, 2.312, 2.313 und 2.315 des Anhangs erstrecken und dauert mindestens 30 Minuten. Es ist ein Fahrzeug der Kategorie oder Unterkategorie, mit der die Personen- oder Gütertransporte durchgeführt werden sollen, zu verwenden.[^32]
+<sup>2</sup> Der allgemeine Teil muss von allen Bewerbern und Bewerberinnen um einen Fähigkeitsausweis absolviert werden. Er muss sich mindestens auf die Ziffern 2.121, 2.131, 2.132, 2.312, 2.313 und 2.315 des Anhangs erstrecken und dauert mindestens 30 Minuten. Es ist ein Fahrzeug der Kategorie oder Unterkategorie, mit der die Personen- oder Gütertransporte durchgeführt werden sollen, zu verwenden.[^33]
 
-<sup>3</sup> Die Prüfungsfahrt muss von Inhabern und Inhaberinnen des Führerausweises der Unterkategorie C1 oder D1 absolviert werden. Auf der Prüfungsfahrt wird festgestellt, ob sie sowohl zu einer rücksichtsvollen und sicherheitsbewussten als auch zu einer umweltschonenden und energieeffizienten Fahrweise fähig sind. Die Prüfungsfahrt muss mindestens 30 Minuten dauern. Es ist ein Motorfahrzeug zu verwenden, das die Anforderungen an ein Prüfungsfahrzeug der entsprechenden Unterkategorie (Anhang 12 Ziff. V VZV[^33]) erfüllt.
+<sup>3</sup> Die Prüfungsfahrt muss von Inhabern und Inhaberinnen des Führerausweises der Unterkategorie C1 oder D1 absolviert werden. Auf der Prüfungsfahrt wird festgestellt, ob sie sowohl zu einer rücksichtsvollen und sicherheitsbewussten als auch zu einer umweltschonenden und energieeffizienten Fahrweise fähig sind. Die Prüfungsfahrt muss mindestens 30 Minuten dauern. Es ist ein Motorfahrzeug zu verwenden, das die Anforderungen an ein Prüfungsfahrzeug der entsprechenden Unterkategorie (Anhang 12 Ziff. V VZV[^34]) erfüllt.
 
-###### Art. 14<sup>bis</sup>[^34] Kombinierte Prüfung
+###### Art. 14<sup>bis</sup>[^35] Kombinierte Prüfung
 
 Der Teil der Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe b und der allgemeine Teil der praktischen Prüfung nach Artikel 14 Absatz 2 können zu einer kombinierten Prüfung verknüpft werden.
 
 ###### Art. 15 Wiederholung
 
-<sup>1</sup> Wer die Theorieprüfung oder den allgemeinen Teil der praktischen Prüfung (Art. 14 Abs. 2) nicht besteht, kann die nicht bestandenen Teile beliebig oft wiederholen. [^35]
+<sup>1</sup> Wer die Theorieprüfung oder den allgemeinen Teil der praktischen Prüfung (Art. 14 Abs. 2) nicht besteht, kann die nicht bestandenen Teile beliebig oft wiederholen. [^36]
 
-<sup>2</sup> Die Wiederholung der Prüfungsfahrt (Art. 14 Abs. 3) richtet sich nach Artikel 23 VZV[^36].
+<sup>2</sup> Die Wiederholung der Prüfungsfahrt (Art. 14 Abs. 3) richtet sich nach Artikel 23 VZV[^37].
 
 # 4. Abschnitt: Weiterbildung
 
@@ -201,17 +201,21 @@ Der Teil der Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe b und der allgem
 
 <sup>3</sup> Den Inhabern und Inhaberinnen eines Fähigkeitsausweises für den Personentransport oder eines Fähigkeitsausweises für den Gütertransport, dessen Gültigkeit abgelaufen ist, ist die Verlängerung einzutragen, wenn sie eine vollständige Weiterbildung absolviert haben. Weiterbildungskurse, die in den vorangegangenen fünf Jahren besucht wurden, sind an die 35 Stunden anzurechnen.
 
-###### Art. 17[^37] Ziel und Durchführung
+###### Art. 17[^38] Ziel und Durchführung
 
 <sup>1</sup> Mit dem Besuch der Weiterbildung sollen die zur Durchführung von Personen- oder Gütertransporten erforderlichen Kenntnisse und Fähigkeiten nach dem Anhang Ziffer 2 auf dem neuesten Stand gehalten und damit die Handlungskompetenzen nach dem Anhang Ziffer 1 optimiert werden.
 
 <sup>2</sup> Die Durchführung der Weiterbildung ist im Anhang Ziffer 3 geregelt.
 
-###### Art. 18 Dauer und Aufbau[^38]
+###### Art. 18 Dauer und Aufbau[^39]
 
 <sup>1</sup> Wer den Fähigkeitsausweis für den Personentransport oder den Fähigkeitsausweis für den Gütertransport oder beide besitzt, muss für deren Verlängerung den Besuch von 35 Stunden Weiterbildung nachweisen.
 
-<sup>2</sup> Die Weiterbildung kann als Wochenkurs oder in Tageskursen besucht werden. Ein Kurstag muss mindestens 7 Stunden dauern.
+<sup>2</sup> Die Weiterbildung kann als Wochenkurs oder in Einzelkursen besucht werden. Ein Einzelkurs muss ohne Anrechnung von Pausen mindestens sieben Stunden dauern. Er kann auf zwei aufeinanderfolgende Tage aufgeteilt werden.[^40]
+
+<sup>3</sup> Von einem Einzelkurs von sieben Stunden dürfen maximal drei Stunden im Rahmen eines E-Learning-Moduls angeboten werden. Ein Einzelkurs mit E-Learning-Modul kann auf zwei Tage aufgeteilt werden. Zwischen dem E-Learning-Modul und dem Präsenzunterricht dürfen höchstens fünf Tage liegen.[^41]
+
+<sup>4</sup> Die Durchführung von Einzelkursen mit E-Learning-Modul ist im Anhang Ziffer 4 geregelt.[^42]
 
 ###### Art. 19 Kursbescheinigung
 
@@ -222,7 +226,7 @@ Die Weiterbildungsstätten haben den Teilnehmern und Teilnehmerinnen den Kursbes
 Ausländische Bescheinigungen über den Besuch einer Weiterbildung werden als gleichwertig anerkannt, wenn:
 
 - a. die Weiterbildung ganz oder teilweise während der Beschäftigung bei einem im Ausland niedergelassenen Unternehmen besucht wurde; und
-- b.[^39] die Kursveranstalterin in einem Mitgliedstaat der Europäischen Union oder der Europäischen Freihandelsassoziation als Anbieterin von Weiterbildungskursen nach Anhang I Abschnitt 5 der Richtlinie 2003/59/EG[^40] zugelassen ist.
+- b.[^43] die Kursveranstalterin in einem Mitgliedstaat der Europäischen Union oder der Europäischen Freihandelsassoziation als Anbieterin von Weiterbildungskursen nach Anhang I Abschnitt 5 der Richtlinie (EU) 2022/2561[^44] zugelassen ist.
 
 # 5. Abschnitt: Weiterbildungsstätten
 
@@ -260,11 +264,11 @@ Die Bewilligung wird erteilt, wenn der Gesuchsteller oder die Gesuchstellerin:
 - b. während mindestens drei Jahren in einem Beruf tätig war, der in die Lage versetzt, die erforderlichen Kenntnisse und Fähigkeiten zu vermitteln;
 - c. nach dem bisherigen Verhalten Gewähr für eine einwandfreie Berufsausübung bietet.
 
-<sup>5</sup> Wer praktische Weiterbildungskurse erteilen will, muss zusätzlich Inhaber oder Inhaberin einer Fahrlehrerbewilligung sein, die zur Erteilung von Fahrunterricht mit einem Motorfahrzeug oder einer Fahrzeugkombination der Kategorien C, D, CE und DE sowie der Unterkategorien C1, D1, C1E und D1E berechtigt, oder die Ausbildungsbewilligung nach Artikel 20 Absatz 2 VZV[^41] besitzen beziehungsweise den Besuch eines gleichwertigen Kurses nachweisen.[^42]
+<sup>5</sup> Wer praktische Weiterbildungskurse erteilen will, muss zusätzlich Inhaber oder Inhaberin einer Fahrlehrerbewilligung sein, die zur Erteilung von Fahrunterricht mit einem Motorfahrzeug oder einer Fahrzeugkombination der Kategorien C, D, CE und DE sowie der Unterkategorien C1, D1, C1E und D1E berechtigt, oder die Ausbildungsbewilligung nach Artikel 20 Absatz 2 VZV[^45] besitzen beziehungsweise den Besuch eines gleichwertigen Kurses nachweisen.[^46]
 
 <sup>6</sup> Die Bewilligung kann entzogen werden, wenn der Inhaber oder die Inhaberin die Voraussetzungen nach Absatz 4 Buchstaben a und c oder Absatz 5 nicht mehr erfüllt.
 
-###### Art. 24[^43]
+###### Art. 24[^47]
 
 # 6. Abschnitt: Strafbestimmung
 
@@ -286,25 +290,26 @@ Die Kantone:
 - d. erteilen die Bewilligungen für die Lehrkräfte an den Weiterbildungsstätten;
 - e. beaufsichtigen die Durchführung der Weiterbildungskurse;
 - f. genehmigen die Ausbildungsprogramme für die berufsbegleitende Ausbildung, die noch nicht eidgenössisch anerkannt sind;
-- g. entscheiden über die Anrechnung von im Ausland besuchten Weiterbildungen.
+- g. entscheiden über die Anrechnung von im Ausland besuchten Weiterbildungen;
+- h.[^48] können zur Vermeidung von Härtefällen individuelle, konkrete Ausnahmen von einzelnen Bestimmungen bewilligen.
 
 <sup>2</sup> Sie können die Erfüllung dieser Aufgaben Dritten übertragen.
 
-<sup>3</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Zur Vermeidung von Härtefällen kann es Ausnahmen von einzelnen Bestimmungen bewilligen.[^44]
+<sup>3</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Zur Vermeidung von Härtefällen kann es generelle, abstrakte Ausnahmen von einzelnen Bestimmungen bewilligen.[^49]
 
-###### Art. 27[^45]
+###### Art. 27[^50]
 
-###### Art. 27a[^46] Übergangsbestimmungen zur Änderung vom 22. Oktober 2008
+###### Art. 27a[^51] Übergangsbestimmungen zur Änderung vom 22. Oktober 2008
 
-<sup>1</sup> Personen, die den Führerausweis der Kategorie C oder der Unterkategorie C1 <br>vor dem 1. September 2009 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Gütertransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^47]
+<sup>1</sup> Personen, die den Führerausweis der Kategorie C oder der Unterkategorie C1 <br>vor dem 1. September 2009 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Gütertransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^52]
 
-<sup>2</sup> …[^48]
+<sup>2</sup> …[^53]
 
-<sup>3</sup> Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 <br>vor dem 1. September 2008 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Personentransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^49]
+<sup>3</sup> Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 <br>vor dem 1. September 2008 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Personentransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^54]
 
 <sup>4</sup> Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 in der Zeit vom 1. September 2008 bis zum 31. August 2009 erworben haben, wird der Fähigkeitsausweis für den Personentransport ohne weitere Prüfung mit fünfjähriger Befristung erteilt.
 
-<sup>5</sup> …[^50]
+<sup>5</sup> …[^55]
 
 ###### Art. 28 Inkrafttreten
 
@@ -314,159 +319,209 @@ Die Kantone:
 
 Anhang
 
-(Art. 10 und 16)
+(Art. 4 Abs. 1, 10, 12 Abs. 2–4, 14 Abs. 2, 17, 18 Abs. 4 und 21 Abs. 2 Bst. d)
 
-# Für den Erwerb und die Verlängerung der Fähigkeitsausweise verlangte Kenntnisse und Fähigkeiten
+# Erwerb und Verlängerung der Fähigkeitsausweise
 
-## 1. Verbesserung des rationellen Fahrverhaltens auf der Grundlage<br>der Sicherheitsregeln
-
-Alle Kategorien und Unterkategorien
-
-- 1.1 *Ziel:* Kenntnis der Eigenschaften der kinematischen Kette für eine optimierte Nutzung
-  - – Drehmomentkurven
-  - – Leistungskurven
-  - – spezifische Verbrauchskurven eines Motors
-  - – optimaler Nutzungsbereich Drehzahlmesser
-  - – optimaler Drehzahlbereich beim Schalten
-- 1.2 *Ziel:* Kenntnis der technischen Merkmale und der Funktionsweise der Sicherheitsausstattung, um das Fahrzeug zu beherrschen, seinen Verschleiss möglichst gering zu halten und Fehlfunktionen vorzubeugen
-  - – Zweikreisbremsanlage
-  - – Grenzen des Einsatzes der Bremsanlagen und der Dauerbremsanlage
-  - – kombinierter Einsatz von Brems- und Dauerbremsanlage
-  - – optimales Verhältnis Geschwindigkeit/Übersetzung
-  - – Einsatz der Trägheit des Fahrzeugs
-  - – Einsatz der Bremsanlagen im Gefälle
-  - – Verhalten bei Defekten
-- 1.3 *Ziel:* Fähigkeit zur Optimierung des Treibstoffverbrauchs
-  - – Anwendung der Kenntnisse von 1.1 und 1.2
-
-Kategorien C und CE sowie Unterkategorien C1 und C1E
-
-- 1.4 *Ziel:* Fähigkeit zur Gewährleistung der Sicherung der Ladung unter Anwendung der Sicherheitsvorschriften und durch die richtige Benutzung des Fahrzeugs
-  - – Bei der Fahrt auf das Fahrzeug wirkende Kräfte
-  - – Einsatz der Getriebeübersetzung entsprechend der Belastung des Fahrzeugs und dem Fahrbahnprofil
-  - – Berechnung der Nutzlast eines Motorwagens oder einer Anhängerkombination
-  - – Berechnung des Nutzvolumens
-  - – Verteilung der Ladung
-  - – Auswirkungen der Überladung auf die Achse
-  - – Fahrzeugstabilität und -schwerpunkt
-  - – Arten von Verpackungen und Lastträgern
-  - – Wichtigste Kategorien von Gütern, bei denen eine Ladungssicherung erforderlich ist
-  - – Feststell- und Verzurrtechniken
-  - – Verwendung der Zurrgurte
-  - – Überprüfung der Haltevorrichtungen
-  - – Einsatz des Umschlaggeräts
-  - – Abdecken mit einer Plane und Entfernen der Plane
-
-Kategorien D und DE sowie Unterkategorien D1 und D1E
-
-- 1.5 *Ziel:* Fähigkeit zur Gewährleistung der Sicherheit und des Komforts der Fahrgäste
-  - – Richtige Einschätzung der Längs- und Seitwärtsbewegungen des Fahrzeugs
-  - – Rücksichtsvolles Verkehrsverhalten
-  - – Positionierung auf der Fahrbahn
-  - – Sanftes Abbremsen
-  - – Beachtung der Überhänge
-  - – Nutzung spezifischer Infrastrukturen (öffentliche Verkehrsflächen, bestimmten Verkehrsteilnehmern und -nehmerinnen vorbehaltene Verkehrswege)
-  - – Angemessene Prioritätensetzung im Hinblick auf die sichere Steuerung des Fahrzeugs und die Erfüllung anderer dem Fahrer oder der Fahrerin obliegender Aufgaben
-  - – Umgang mit den Fahrgästen
-  - – Besonderheit der Beförderung bestimmter Fahrgastgruppen (Behinderte, Kinder)
-- 1.6 *Ziel:* Fähigkeit zur Gewährleistung der Sicherung der Ladung unter Anwendung der Sicherheitsvorschriften und durch die richtige Benutzung des Fahrzeugs
-  - – Bei der Fahrt auf das Fahrzeug wirkende Kräfte
-  - – Einsatz der Getriebeübersetzung entsprechend der Belastung des Fahrzeugs und dem Fahrbahnprofil
-  - – Berechnung der Nutzlast eines Motorwagens oder einer Anhängerkombination
-  - – Verteilung der Ladung
-  - – Auswirkungen der Überladung auf die Achse
-  - – Fahrzeugstabilität und -schwerpunkt
-
-## 2. Anwendung der Vorschriften
-
-Alle Kategorien und Unterkategorien
-
-- 2.1 *Ziel:* Kenntnis der sozialrechtlichen Rahmenbedingungen und Vorschriften für den Schwerverkehr
-  - – Vorschriften über die Arbeits- und Ruhezeit, einschliesslich Benützung des Fahrtschreibers
-  - – Grundlegende und kategorienspezifische Verkehrsvorschriften
-  - – Neu in Kraft getretene Verkehrsvorschriften
-  - – Rechte und Pflichten der Fahrzeugführer und -führerinnen in der Weiterbildung
-
-Kategorien C und CE sowie Unterkategorien C1 und C1E
-
-- 2.2 *Ziel:* Kenntnis der Vorschriften für den Gütertransport
-  - – Beförderungsgenehmigungen
-  - – Verpflichtungen im Rahmen von Musterverträgen
-  - – Erstellen von Beförderungsdokumenten
-  - – Genehmigungen im internationalen Verkehr
-  - – Verpflichtungen im Rahmen des Übereinkommens vom 19. Mai 1956[^51] über den Beförderungsvertrag im internationalen Strassengüterverkehr
-  - – Erstellen des internationalen Frachtbriefs
-  - – Internationaler Güterverkehr
-  - – Besondere Begleitdokumente
-
-Kategorien D und DE sowie Unterkategorien D1 und D1E
-
-- 2.3 *Ziel:* Kenntnis der Vorschriften für den Personenverkehr
-  - – Beförderung bestimmter Personengruppen
-  - – Sicherheitsausstattung in Bussen
-  - – Sicherheitsgurte
-  - – Beladen des Fahrzeugs
-
-## 3. Gesundheit, Verkehrssicherheit, Kriminalitätsbekämpfung,<br>Imageförderung, wirtschaftliches Umfeld, Dienstleistung, Logistik
-
-Alle Kategorien und Unterkategorien
-
-- 3.1 *Ziel:* Sensibilisierung in Bezug auf die Risiken des Strassenverkehrs und auf Arbeitsunfälle
-  - – Typologie der Arbeitsunfälle in der Verkehrsbranche
-  - – Verkehrsunfallstatistiken
-  - – Verkehrsunfälle unter Beteiligung von Lastwagen, Gesellschaftswagen und Kleinbussen
-  - – Menschliche, materielle und finanzielle Auswirkungen von Verkehrsunfällen
-  - – Unfallprävention
-- 3.2 *Ziel:* Fähigkeit, der Kriminalität und illegalen Einwanderungen vorzubeugen
-  - – Allgemeine Information
-  - – Folgen für die Fahrer und Fahrerinnen
-  - – Vorbeugende Massnahmen
-  - – Checkliste für Überprüfungen
-  - – Rechtsvorschriften über die Verantwortlichkeit der Unternehmen
-- 3.3 *Ziel:* Gesundheitsschäden vorbeugen
-  - – Grundsätze der Ergonomie
-  - – Riskante Bewegungen und Haltungen
-  - – Physische Kondition
-  - – Übungen für den Umgang mit Lasten
-  - – Individueller Schutz
-- 3.4 *Ziel:* Sensibilisierung für die Bedeutung einer guten körperlichen und geistigen Verfassung
-  - – Grundsätze einer gesunden, ausgewogenen Ernährung
-  - – Einfluss von Alkohol, Medikamenten und Drogen
-  - – Einfluss von Müdigkeit und Stress
-  - – Zyklus von Aktivität und Ruhezeit
-- 3.5 *Ziel:* Richtiges Verhalten bei Notfällen
-  - – Lagebeurteilung
-  - – Vermeidung von Folgeunfällen
-  - – Verständigung der Hilfskräfte
-  - – Bergung von verletzten Personen, erste Hilfe
-  - – Reaktion bei Brand (Evakuierung von Fahrgästen/anderen Mitfahrenden)
-  - – Gewährleistung der Sicherheit der Fahrgäste
-  - – Vorgehen bei Gewalttaten
-  - – Erstellen von Unfallmeldungen
-- 3.6 *Ziel:* Fähigkeit zu einem Verhalten, das zu einem positiven Image des Unternehmens beiträgt
-  - – Bedeutung der Qualität der Leistung des Fahrers oder der Fahrerin für das Unternehmen
-  - – Unterschiedliche Rollen des Fahrers oder der Fahrerin
-  - – Unterschiedliche Gesprächspartner des Fahrers oder der Fahrerin
-  - – Wartung des Fahrzeugs
-  - – Arbeitsorganisation
-  - – Kommerzielle und finanzielle Konsequenzen eines Rechtsstreits
-
-Kategorien C und CE sowie Unterkategorien C1 und C1E
-
-- 3.7 *Ziel:* Kenntnis des wirtschaftlichen Umfelds
-  - – Gütertransport mit Motorfahrzeugen im Verhältnis zum Gütertransport mit anderen Verkehrsmitteln (Wettbewerb, Verlader)
-  - – Unterschiedliche Tätigkeiten im Gütertransport
-  - – Organisation der wichtigsten Arten von Gütertransportunternehmen
-  - – Unterschiedliche Spezialisierungen (Tankwagen usw.)
-  - – Weiterentwicklung der Branche
-
-Kategorien D und DE sowie Unterkategorien D1 und D1E
-
-- 3.8 *Ziel:* Kenntnis des wirtschaftlichen Umfelds
-  - – Personentransport mit Motorfahrzeugen im Verhältnis zum Personentransport mit anderen Verkehrsmitteln (z.B. Bahn)
-  - – Unterschiedliche Tätigkeiten im Personentransport
-  - – Internationaler Personentransport
-  - – Organisation der wichtigsten Arten von Personentransportunternehmen
+- 1. Handlungskompetenzen
+- 1.1 Die Fahrzeugführer und Fahrzeugführerinnen wenden die Strassenverkehrsvorschriften an, insbesondere jene betreffend das Führen von schweren Motorwagen.
+- 1.2 Die Fahrzeugführer und Fahrzeugführerinnen sind mit den ihnen zur Verfügung stehenden Fahrzeugen vertraut. Sie setzen sie technisch korrekt und ressourcenschonend ein. Sie führen die notwendigen Sicherheitskontrollen und Wartungsarbeiten durch. Sie erkennen Mängel und beheben sie im Rahmen ihrer Möglichkeiten.
+- 1.3 Die Fahrzeugführer und Fahrzeugführerinnen führen schwere Motorwagen bei unterschiedlichen äusseren Bedingungen und mit wechselnden Ladungen ohne Gefährdung anderer Verkehrsteilnehmer und -teilnehmerinnen umweltschonend und energieeffizient.
+- 1.4 Die Fahrzeugführer und Fahrzeugführerinnen übernehmen die Verantwortung für sich, ihre Fahrgäste, das Transportgut, das Fahrzeug, den Auftraggeber und andere Verkehrsteilnehmer und -teilnehmerinnen.
+- 1.5 Die Fahrzeugführer und Fahrzeugführerinnen verhalten sich bei Pannen, Unfällen, Notfällen und Konflikten situationsgerecht. Sie setzen sich mit deren möglichen Ursachen auseinander und tragen so dazu bei, dass solche Situationen möglichst nicht entstehen oder mit möglichst geringem Schaden bewältigt werden können.
+- 1.6 Nur Personentransport:
+- Die Fahrzeugführer und Fahrzeugführerinnen transportieren ihre Fahrgäste mit grösstmöglicher Sicherheit und grösstmöglichem Fahrkomfort nach Fahrplan oder Reiseprogramm an die Bestimmungsorte.
+- 1.7 Nur Gütertransport:
+- Die Fahrzeugführer und Fahrzeugführerinnen transportieren die anvertrauten Güter unter Einhaltung der Vorschriften über die Ladungssicherung.
+- 2. Kenntnisse und Fähigkeiten
+- 2.1 Verbesserung des rationellen Fahrverhaltens auf der Grundlage der Sicherheitsregeln
+- 2.11
+  Alle Kategorien und Unterkategorien:
+  - 2.111 Kenntnis der Eigenschaften der kinematischen Kette für eine optimierte Nutzung
+    - 2.1111 Drehmomentkurven
+    - 2.1112 Leistungskurven
+    - 2.1113 Spezifische Verbrauchskurven eines Motors
+    - 2.1114 Optimaler Nutzungsbereich Drehzahlmesser
+    - 2.1115 Optimaler Drehzahlbereich beim Schalten
+  - 2.112 Kenntnis der technischen Merkmale und der Funktionsweise der Sicherheitsausstattung, um das Fahrzeug zu beherrschen, seinen Verschleiss möglichst gering zu halten und Fehlfunktionen vorzubeugen
+    - 2.1121 Grenzen des Einsatzes der Bremsanlagen und der Dauerbremsanlage
+    - 2.1122 Kombinierter Einsatz von Brems- und Dauerbremsanlage
+    - 2.1123 Optimales Verhältnis Geschwindigkeit/Übersetzung
+    - 2.1124 Einsatz der Trägheit des Fahrzeugs
+    - 2.1125 Einsatz der Bremsanlagen im Gefälle
+    - 2.1126 Verhalten bei Defekten
+    - 2.1127 Verwendung von elektronischen und mechanischen Geräten wie elektronischen Stabilitätsprogrammen, vorausschauenden Notbremssystemen, Antiblockiersystemen, Traktionskontrollsystemen und Überwachungssystemen im Fahrzeug sowie von weiteren zugelassenen Fahrerassistenz- oder Automatisierungssystemen
+  - 2.113 Fähigkeit zur Optimierung des Treibstoffverbrauchs
+    - 2.1131 Anwendung der Kenntnisse von Ziffer 2.111 und 2.112
+    - 2.1132 Antizipation des Verkehrsflusses
+    - 2.1133 Geeigneter Abstand und Nutzung der Fahrzeugdynamik
+    - 2.1134 Konstante Geschwindigkeit
+    - 2.1135 Ausgeglichener Fahrstil
+    - 2.1136 Angemessener Reifendruck
+    - 2.1137 Kenntnis intelligenter Verkehrssysteme für ein effizienteres Fahren und eine bessere Routenplanung
+  - 2.114 Fähigkeit, Risiken im Strassenverkehr vorherzusehen, zu bewerten und sich daran anzupassen
+    - 2.1141 Sensibilisierung für und Anpassung an unterschiedliche Strassen-, Verkehrs- und Witterungsbedingungen
+    - 2.1142 Vorhersehen künftiger Ereignisse
+    - 2.1143 Ermessen, welche Vorkehrungen für eine Fahrt bei aussergewöhnlichen Witterungsbedingungen getroffen werden müssen, und Beherrschen der Verwendung der damit verbundenen Sicherheitsausrüstung sowie Erkenntnis, wann eine Fahrt aufgrund extremer Witterungsbedingungen verschoben oder abgesagt werden muss
+    - 2.1144 Anpassung an Verkehrsrisiken, einschliesslich gefährlicher Verhaltensweisen im Verkehr oder Ablenkung beim Fahren (z. B. durch die Nutzung elektronischer Geräte oder die Nahrungs- und Getränkeaufnahme)
+    - 2.1145 Erkennen von Gefahrensituationen, Anpassung daran und Bewältigung des damit verbundenen Stresses, insbesondere in Bezug auf Grösse und Gewicht des Fahrzeugs und schwächere Verkehrsteilnehmer und -teilnehmerinnen wie Fussgänger und Fussgängerinnen oder Rad- und Motorradfahrer und -fahrerinnen
+    - 2.1146 Erkennen möglicher Gefahrenlagen und Ziehen korrekter Schlüsse, wie daraus Situationen entstehen können, in denen Unfälle allenfalls nicht mehr zu vermeiden sind
+    - 2.1147 Wahl und Durchführung von Massnahmen, durch welche die Sicherheitsabstände in einem solchen Umfang erhöht werden, dass Unfälle in Gefahrenlagen noch zu verhindern sind
+- 2.12 Kategorien C und CE sowie Unterkategorien C1 und C1E
+  - 2.121 Fähigkeit zur Sicherung der Ladung unter Anwendung der Sicherheitsvorschriften und durch die richtige Benutzung des Fahrzeugs
+    - 2.1211 Bei der Fahrt auf das Fahrzeug wirkende Kräfte
+    - 2.1212 Einsatz der Getriebeübersetzung entsprechend der Belastung des Fahrzeugs und dem Fahrbahnprofil
+    - 2.1213 Nutzung von Automatikgetrieben
+    - 2.1214 Berechnung der Nutzlast eines Motorwagens oder einer Fahrzeugkombination
+    - 2.1215 Berechnung des Nutzvolumens
+    - 2.1216 Verteilung der Ladung
+    - 2.1217 Auswirkungen der Überladung auf die Achse
+    - 2.1218 Fahrzeugstabilität und -schwerpunkt
+    - 2.1219 Arten von Verpackungen und Lastträgern
+    - 2.1220 Wichtigste Kategorien von Gütern, bei denen eine Ladungssicherung erforderlich ist
+    - 2.1221 Feststell- und Verzurrtechniken
+    - 2.1222 Verwendung der Zurrgurte
+    - 2.1223 Überprüfung der Haltevorrichtungen
+    - 2.1224 Einsatz des Umschlaggeräts
+    - 2.1225 Abdecken mit einer Plane und Entfernen der Plane
+- 2.13 Kategorien D und DE sowie Unterkategorien D1 und D1E
+  - 2.131 Fähigkeit zur Gewährleistung der Fahrgastsicherheit und des Fahrgastkomforts
+    - 2.1311 Richtige Einschätzung der Längs- und Seitwärtsbewegungen des Fahrzeugs
+    - 2.1312 Rücksichtsvolles Verkehrsverhalten
+    - 2.1313 Positionierung auf der Fahrbahn
+    - 2.1314 Sanftes Abbremsen
+    - 2.1315 Beachtung der Überhänge
+    - 2.1316 Nutzung spezifischer Infrastrukturen (öffentliche Verkehrsflächen, bestimmten Verkehrsteilnehmern und -teilnehmerinnen vorbehaltene Verkehrswege)
+    - 2.1317 Angemessene Prioritätensetzung im Hinblick auf die sichere Steuerung des Fahrzeugs und die Erfüllung anderer dem Fahrzeugführer oder der Fahrzeugführerin obliegender Aufgaben
+    - 2.1318 Umgang mit den Fahrgästen
+    - 2.1319 Besonderheiten der Beförderung bestimmter Fahrgastgruppen (Menschen mit Behinderungen, Kinder)
+  - 2.132 Fähigkeit zur Sicherung der Ladung unter Anwendung der Sicherheitsvorschriften und durch die richtige Benutzung des Fahrzeugs
+    - 2.1321 Bei der Fahrt auf das Fahrzeug wirkende Kräfte
+    - 2.1322 Einsatz der Getriebeübersetzung entsprechend der Belastung des Fahrzeugs und dem Fahrbahnprofil
+    - 2.1323 Nutzung von Automatikgetrieben
+    - 2.1324 Berechnung der Nutzlast eines Motorwagens oder einer Fahrzeugkombination
+    - 2.1325 Verteilung der Ladung
+    - 2.1326 Auswirkungen der Überladung auf die Achse
+    - 2.1327 Fahrzeugstabilität und -schwerpunkt
+- 2.2 Anwendung der Vorschriften
+- 2.21 Alle Kategorien und Unterkategorien
+  - 2.211 Kenntnis der sozialrechtlichen Rahmenbedingungen und Vorschriften für den Schwerverkehr
+    - 2.2111 Vorschriften über die Arbeits- und Ruhezeit, einschliesslich Benützung des Fahrtschreibers
+    - 2.2112 Grundlegende kategorienspezifische Verkehrsvorschriften
+    - 2.2113 Neu in Kraft getretene Verkehrsvorschriften
+    - 2.2114 Rechte und Pflichten der Fahrzeugführer und Fahrzeugführerinnen in der Weiterbildung
+- 2.22 Kategorien C und CE sowie Unterkategorien C1 und C1E
+  - 2.221 Kenntnis der Vorschriften für den Gütertransport
+    - 2.2211 Beförderungsgenehmigungen
+    - 2.2212 Im Fahrzeug mitzuführende Dokumente
+    - 2.2213 Fahrverbote für bestimmte Strassen
+    - 2.2214 Strassenbenutzungsgebühren
+    - 2.2215 Verpflichtungen im Rahmen von Musterverträgen
+    - 2.2216 Erstellen von Beförderungsdokumenten
+    - 2.2217 Genehmigungen im internationalen Verkehr
+    - 2.2218 Verpflichtungen im Rahmen des Übereinkommens vom 19. Mai 1956[^56] über den Beförderungsvertrag im internationalen Strassengüterverkehr
+    - 2.2219 Erstellen des internationalen Frachtbriefs
+    - 2.2220 Internationaler Güterverkehr
+    - 2.2221 Besondere Begleitdokumente
+- 2.23 Kategorien D und DE sowie Unterkategorien D1 und D1E
+  - 2.231 Kenntnis der Vorschriften für den Personenverkehr
+    - 2.2311 Beförderung bestimmter Personengruppen
+    - 2.2312 Sicherheitsausstattung in Bussen
+    - 2.2313 Sicherheitsgurte
+    - 2.2314 Beladen des Fahrzeugs
+- 2.3 Gesundheit, Verkehrssicherheit, Kriminalitätsbekämpfung, Imageförderung, wirtschaftliches Umfeld, Dienstleistung, Logistik
+- 2.31 Alle Kategorien und Unterkategorien
+  - 2.311 Sensibilisierung in Bezug auf die Risiken des Strassenverkehrs und auf Arbeitsunfälle
+    - 2.3111 Typologie der Arbeitsunfälle in der Verkehrsbranche
+    - 2.3112 Verkehrsunfallstatistiken
+    - 2.3113 Verkehrsunfälle unter Beteiligung von Lastwagen, Gesellschaftswagen und Kleinbussen
+    - 2.3114 Menschliche, materielle und finanzielle Auswirkungen von Verkehrsunfällen
+    - 2.3115 Unfallprävention
+  - 2.312 Fähigkeit, der Kriminalität und illegalen Einwanderungen vorzubeugen
+    - 2.3121 Allgemeine Informationen
+    - 2.3122 Folgen für die Fahrzeugführer und Fahrzeugführerinnen
+    - 2.3123 Vorbeugende Massnahmen
+    - 2.3124 Checkliste für Überprüfungen
+    - 2.3125 Rechtsvorschriften über die Verantwortlichkeit der Unternehmen
+  - 2.313 Gesundheitsschäden vorbeugen
+    - 2.3131 Grundsätze der Ergonomie
+    - 2.3132 Riskante Bewegungen und Haltungen
+    - 2.3133 Physische Kondition
+    - 2.3134 Übungen für den Umgang mit Lasten
+    - 2.3135 Individueller Schutz
+  - 2.314 Sensibilisierung für die Bedeutung einer guten körperlichen und geistigen Verfassung
+    - 2.3141 Grundsätze einer gesunden, ausgewogenen Ernährung
+    - 2.3142 Einfluss von Alkohol, Medikamenten und Drogen
+    - 2.3143 Einfluss von Müdigkeit und Stress
+    - 2.3144 Zyklus von Aktivität und Ruhezeit
+  - 2.315 Richtiges Verhalten bei Notfällen
+    - 2.3151 Lagebeurteilung
+    - 2.3152 Vermeidung von Folgeunfällen
+    - 2.3153 Verständigung der Hilfskräfte
+    - 2.3154 Bergung von verletzten Personen, erste Hilfe
+    - 2.3155 Vorgehen bei Brand (Evakuierung von Fahrgästen oder anderen Mitfahrenden)
+    - 2.3156 Gewährleistung der Sicherheit der Fahrgäste
+    - 2.3157 Vorgehen bei Gewalttaten
+    - 2.3158 Erstellen von Unfallmeldungen
+  - 2.316 Fähigkeit zu einem Verhalten, das zu einem positiven Image des Unternehmens beiträgt
+    - 2.3161 Bedeutung der Qualität der Leistung des Fahrzeugführers oder der Fahrzeugführerin für das Unternehmen
+    - 2.3162 Unterschiedliche Rollen des Fahrzeugführers oder der Fahrzeugführerin
+    - 2.3163 Unterschiedliche Gesprächspartner des Fahrzeugführers oder der Fahrzeugführerin
+    - 2.3164 Wartung des Fahrzeugs
+    - 2.3165 Arbeitsorganisation
+    - 2.3166 Kommerzielle und finanzielle Konsequenzen eines Rechtsstreits
+- 2.32 Kategorien C und CE sowie Unterkategorien C1 und C1E
+  - 2.321 Kenntnis des wirtschaftlichen Umfelds
+    - 2.3211 Gütertransport mit Motorfahrzeugen im Verhältnis zum Gütertransport mit anderen Verkehrsmitteln (Wettbewerb, Verlader)
+    - 2.3212 Unterschiedliche Tätigkeiten im Gütertransport
+    - 2.3213 Organisation der wichtigsten Arten von Gütertransportunternehmen
+    - 2.3214 Unterschiedliche Spezialisierungen (z. B. Tankwagen, gefährliche Güter, Tiertransporte)
+    - 2.3215 Weiterentwicklung der Branche
+- 2.33 Kategorien D und DE sowie Unterkategorien D1 und DE
+  - 2.331 Kenntnis des wirtschaftlichen Umfelds
+    - 2.3311 Personentransport mit Motorfahrzeugen im Verhältnis zum Personentransport mit anderen Verkehrsmitteln (z. B. Bahn)
+    - 2.3312 Unterschiedliche Tätigkeiten im Personentransport
+    - 2.3313 Sensibilisierung für die Belange von Menschen mit Behinderungen
+    - 2.3314 Internationaler Personentransport
+    - 2.3315 Organisation der wichtigsten Arten von Personentransportunternehmen
+- 3. Durchführung der Weiterbildung
+- 3.1
+  Die Weiterbildung ist nach dem pädagogisch-didaktischen Prinzip des handlungsorientierten Unterrichts zu erteilen:
+  - 3.11 Die Lehrperson vermittelt die Lerninhalte in sinnvoll strukturierten Unterrichtseinheiten.
+  - 3.12 Die Lehrperson richtet den Unterricht auf die Lernziele aus und setzt dafür ein breites Methodenrepertoire (erweiterte Lehr- und Lernformen) ein, das auf die unterschiedlichen Lerntypen und beim Gruppenunterricht auf die Konstellation der Gruppe der Teilnehmer und Teilnehmerinnen abgestimmt ist. Der Unterricht erfolgt unter Einbeziehung möglichst vieler Sinne.
+  - 3.13 Die Lehrperson bezieht die Teilnehmer und Teilnehmerinnen aktiv in den Unterricht ein und lässt sie ihre Erfahrungen einbringen.
+  - 3.14 Die Lehrperson knüpft an die Interessen der Teilnehmer und Teilnehmerinnen an und stellt einen Bezug zur Aktualität her.
+  - 3.15 Die Lehrperson regt bei den Teilnehmern und Teilnehmerinnen die Selbstreflexion an.
+  - 3.16 Die Lehrperson strebt zusammen mit den Teilnehmern und Teilnehmerinnen ein angenehmes Lernklima an.
+- 3.2 Die Klassengrösse darf 16 Teilnehmer und Teilnehmerinnen pro Lehrperson nicht übersteigen.
+- 3.3
+  Die Weiterbildung hat aus theoretischen und praktischen Lerninhalten nach Ziffer 2 zu bestehen. Zu vermitteln sind Inhalte, die:
+  - 3.31 für alle Fahrzeugführer und Fahrzeugführerinnen gelten, wobei Themen und Strategien zur Erhöhung der Verkehrssicherheit, zur Sicherheit und zum Gesundheitsschutz am Arbeitsplatz sowie zur umweltverträglichen und energieeffizienten Verwendung des Fahrzeugs vorrangig zu behandeln sind; und
+  - 3.32 auf das Branchenprofil des betreffenden Fahrzeugführers oder der betreffenden Fahrzeugführerin zugeschnitten sind.
+- 3.4 Für die detaillierten Lernziele, die zur Erreichung der Handlungskompetenzen erforderlich sind, und für die Details zu den Lerninhalten ist der Kompetenzenkatalog der kantonalen Behörde massgeblich.
+- 4. Weiterbildungskurse mit E-Learning-Modul
+- 4.1
+  Für die Durchführung von Weiterbildungskursen mit E-Learning-Modul gelten folgende Voraussetzungen:
+  - 4.11 Die Lerninhalte, die mit E-Learning-Modul angeboten werden, müssen dafür geeignet sein.
+  - 4.12 Das E-Learning-Modul muss Texte, Bilder, Schemata, Animationen oder Filme, interaktive Übungen und Ähnliches enthalten. Jedes dieser Elemente ist mediengerecht aufzubereiten.
+  - 4.13 Der Anbieter muss aufzeigen, dass der Präsenzunterricht auf das <br> E-Learning-Modul abgestimmt ist und das im Unterricht abgegebene Lehrmittel im Einklang mit dem E-Learning-Modul steht.
+  - 4.14 Das E-Learning-Modul muss mit einem Online-Test abgeschlossen werden.
+  - 4.15 Zum Präsenzunterricht wird nur zugelassen, wer den Online-Test des E-Learning-Moduls bestanden hat.
+  - 4.16 Zu Beginn des Präsenzunterrichts muss ein Einstiegstest bestanden werden. Ein nicht bestandener Einstiegstest darf einmal wiederholt werden.
+- 4.2
+  Die Anerkennung der Kursanbieter für Weiterbildungskurse mit E-Learning-Modul erfolgt auf Gesuch hin zunächst provisorisch für ein Jahr durch die kantonale Behörde. Diese prüft, ob die Anerkennungsvoraussetzungen erfüllt sind. Dem Gesuch sind folgende Unterlagen beizulegen:
+  - 4.21 Gesamtkonzept (Abstimmung des Präsenzunterrichts auf das E-Learning-Modul, Einstiegstest, Ablauf des Präsenzunterrichts)
+  - 4.22 Zugang zum E-Learning-Modul
+  - 4.23 Kursunterlagen für den Präsenzunterricht
+  - 4.24 Evaluationskonzept
+- 4.3 Während der Gültigkeit der provisorischen Anerkennung ist der Kurs mit <br>
+  E-Learning-Modul zu evaluieren und der Präsenzunterricht zu auditieren. Die Evaluation muss beinhalten:
+  - 4.31 Befragung der Kurseilnehmer und ‑teilnehmerinnen und der Kursleitung zum Kurskonzept, zur Funktionsweise des Kurses, zur Erreichung der Lernziele, zur Zufriedenheit der Kursteilnehmer und -teilnehmerinnen, zur generellen Akzeptanz des Kurses usw.
+  - 4.32 Nachweis, dass das E-Learning-Modul die für den Präsenzunterricht vorgeschriebene Dauer nicht massiv unterschreitet (z. B. mittels Tracking der Aktivitäten der Kursteilnehmer und -teilnehmerinnen)
+  - 4.33 Hinweise, wie und innert welcher Frist allfällige Mängel, die in der Evaluation aufgezeigt werden, behoben werden
+- 4.4 Spätestens zehn Monate nach der Erteilung der provisorischen Anerkennung muss der Kursanbieter der kantonalen Behörde den Evaluationsbericht einreichen.
+- 4.5 Die kantonale Behörde entscheidet aufgrund der Ergebnisse aus der Evaluation und einem Audit über die definitive Anerkennung des Kursanbieters.
+- 4.6 Ein Kursanbieter darf ein bereits anerkanntes E-Learning-Modul eines anderen Kursanbieters in seinen Kurs integrieren, sofern der Inhaber oder die Inhaberin des E-Learning-Moduls sein oder ihr Einverständnis gibt. Diesfalls muss der Kursanbieter der kantonalen Behörde ein Gesuch mit den Unterlagen nach den Ziffern 4.2.1, 4.2.3 und 4.2.4, einschliesslich Angabe des verwendeten E-Learning-Moduls, und die Einverständniserklärung des Inhabers oder der Inhaberin des bereits anerkannten E-Learning-Moduls einreichen.
 
 [^1]: SR 741.01
 [^2]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
@@ -484,7 +539,7 @@ Kategorien D und DE sowie Unterkategorien D1 und D1E
 [^14]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
 [^15]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
 [^16]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
-[^17]: Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15. Juli 2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. L 226 vom 10.9.2003, S. 4; zuletzt geändert durch Richtlinie (EU) 2018/645, ABl. L 112 vom 2.5.2018, S. 29.
+[^17]: Richtlinie (EU) 2022/2561 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. L 330 vom 23.12.2022, S. 46. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 12. Jan. 2023 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^18]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
 [^19]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
 [^20]: Siehe Fussnote zu Art. 5.
@@ -495,27 +550,32 @@ Kategorien D und DE sowie Unterkategorien D1 und D1E
 [^25]: Siehe Fussnote zu Art. 5.
 [^26]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
 [^27]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^28]: SR 741.51
-[^29]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^30]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
-[^31]: SR 744.103
-[^32]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
-[^33]: SR 741.51
-[^34]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^35]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
-[^36]: SR 741.51
-[^37]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^28]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Juli 2022 (AS 2021 893).
+[^29]: SR 741.51
+[^30]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^31]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^32]: SR 744.103
+[^33]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^34]: SR 741.51
+[^35]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^36]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^37]: SR 741.51
 [^38]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
 [^39]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
-[^40]: Siehe Fussnote zu Art. 5.
-[^41]: SR 741.51
-[^42]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^43]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
-[^44]: Berichtigung vom 26. April 2022 (AS 2022 256).
-[^45]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
-[^46]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^47]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
-[^48]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
-[^49]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^40]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Juli 2022 (AS 2021 893).
+[^41]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Juli 2022 (AS 2021 893).
+[^42]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Juli 2022 (AS 2021 893).
+[^43]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^44]: Siehe Fussnote zu Art. 5.
+[^45]: SR 741.51
+[^46]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^47]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
+[^48]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Juli 2022 (AS 2021 893).
+[^49]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Juli 2022 (AS 2021 893; 2022 256).
 [^50]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
-[^51]: SR 0.741.611
+[^51]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^52]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^53]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
+[^54]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^55]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
+[^56]: SR 0.741.611
