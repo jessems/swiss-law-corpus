@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/4646/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/5222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 15.11.1970 (Stand 01.01.2018)
+Vom 15.11.1970 (Stand 01.07.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -205,6 +205,12 @@ beschliesst:
 - a) unbestrittenen Begehren voll entsprochen wird;
 - b) die Eröffnung durch amtliche Publikation erfolgt;
 - c) den Parteien und den anderen Beteiligten am Verfahren angezeigt wird, dass sie innert zehn Tagen seit Zustellung des Dispositivs schriftlich eine Begründung verlangen können. Die Rechtsmittelfrist beginnt mit der Zustellung der Begründung erneut zu laufen.
+
+###### § 21<sup>ter</sup>\* 3<sup>ter</sup>. Form der Zustellung
+
+<sup>1</sup> Die Zustellung von Verfügungen und Entscheiden, für welche ein Zustellnachweis erbracht werden soll, erfolgt grundsätzlich durch eingeschriebene Postsendung oder auf andere Weise gegen Empfangsbestätigung.
+
+<sup>2</sup> Der Regierungsrat kann durch Verordnung Ausnahmen vorsehen und die Einzelheiten, namentlich unter welchen Voraussetzungen eine Form der Zustellung zulässig ist, regeln.
 
 ###### § 22 4. Abänderung und Widerruf
 
@@ -542,7 +548,7 @@ beschliesst:
 
 ###### § 67 II. Beschwerdefrist
 
-<sup>1</sup> Die Beschwerdefrist beträgt 10 Tage seit Eröffnung der Verfügung oder des Entscheides. Besondere Fristen des Bundesrechtes und der kantonalen Steuergesetzgebung bleiben vorbehalten.
+<sup>1</sup> Die Beschwerdefrist beträgt 10 Tage seit Eröffnung der Verfügung oder des Entscheides. Besondere Fristen des Bundesrechtes, des interkantonalen Rechtes und der kantonalen Steuergesetzgebung bleiben vorbehalten.\*
 
 ###### § 67<sup>bis</sup>\* II<sup>bis</sup>. Beschwerdegründe
 
@@ -878,6 +884,8 @@ GS 85, 244
 | 05.07.2017 | 01.01.2018 | § 36<sup>bis</sup> Abs. 1 | geändert | GS 2017, 36 |
 | 05.07.2017 | 01.01.2018 | § 39 Abs. 1 | geändert | GS 2017, 36 |
 | 05.07.2017 | 01.01.2018 | § 57<sup>bis</sup> | eingefügt | GS 2017, 36 |
+| 06.07.2021 | 01.07.2022 | § 21<sup>ter</sup> | eingefügt | GS 2021, 27 |
+| 31.08.2021 | 01.07.2022 | § 67 Abs. 1 | geändert | GS 2021, 38 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -915,6 +923,7 @@ GS 85, 244
 | § 21 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 21 Abs. 3 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 21<sup>bis</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
+| § 21<sup>ter</sup> | 06.07.2021 | 01.07.2022 | eingefügt | GS 2021, 27 |
 | § 22 Abs. 1 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 24 Abs. 3 | 22.09.1996 | 01.04.1997 | eingefügt | - |
 | § 28<sup>bis</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
@@ -959,6 +968,7 @@ GS 85, 244
 | § 62 Abs. 2 | 05.12.2007 | 01.04.2008 | aufgehoben | - |
 | § 63 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 63<sup>bis</sup> | 12.06.1994 | 01.08.1994 | eingefügt | - |
+| § 67 Abs. 1 | 31.08.2021 | 01.07.2022 | geändert | GS 2021, 38 |
 | § 67<sup>bis</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 68 | 05.12.2007 | 01.04.2008 | Sachüberschrift geändert | - |
 | § 68 Abs. 2 | 05.12.2007 | 01.04.2008 | geändert | - |
