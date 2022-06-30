@@ -3,26 +3,27 @@ jurisdiction: "GL"
 number: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/194060/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7476"
 format: "pdf"
 ---
 
 IV G/1/1
 Gesetz über den Natur- und Heimatschutz
-Vom 2. Mai 1971 (Stand 1. September 2014)
+Vom 2. Mai 1971 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
 1. Allgemeines
 Art. 1
 
-Grundsatz
+Zweck *
 
-Im Sinne des Umweltschutzes sind die Landschaft des Kantons Glarus, die
-Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die freilebenden Tiere und wildwachsenden Pflanzen zu
-schützen. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
+Dieses Gesetz hat zum Zweck, die Landschaft des Kantons Glarus, die
+Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die einheimischen Lebewesen und ihre Lebensräume zu
+schützen. Die Biodiversität ist zu schützen, zu erhalten und zu fördern. Zur
+Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen. *
 1
 
 Art. 2 *
@@ -105,6 +106,20 @@ dies erfordern und angemessener Ersatz geleistet wird. *
 Der Landrat erlässt die erforderlichen Bestimmungen. 1) Er kann diese Kompetenz ganz oder teilweise an den Regierungsrat delegieren.
 1
 
+Art. 8a *
+
+Biodiversitätsstrategie
+
+Der Regierungsrat beschliesst nach Anhörung der Gemeinden und der Interessenverbände eine Strategie zum Schutz, zur Erhaltung und zur Förderung der Biodiversität mit den notwendigen Massnahmen.
+1
+
+1)
+
+2
+
+Bestimmungen über den Arten- und Biotopschutz (GS IV G/3)
+
+IV G/1/1
 Art. 9
 
 Inventare und Verzeichnisse
@@ -116,21 +131,13 @@ Ortsbilder, Kultur- und Baudenkmäler. Er arbeitet dabei eng mit den
 Gemeinden zusammen und hört die Eigentümer der erhaltenswerten Objekte, die kantonale Natur- und Heimatschutzkommission sowie die Vereinigungen zum Schutz von Natur und Heimat an. Er trifft die Massnahmen, welche
 zum Schutz der Inventarobjekte erforderlich sind. Dem Umgebungsschutz
 ist in angemessener Weise Rechnung zu tragen.
-1
-
-1)
-
 2
-
-Bestimmungen über den Arten- und Biotopschutz (GS IV G/3)
-
-IV G/1/1
 Objekte, die in einem vom Bund erlassenen Inventar auf geführt sind, gelten ohne weiteres auch als Bestandteil des kantonalen Inventars.
 3
 Das zuständige Departement erstellt Verzeichnisse der in Absatz 1 aufgeführten Objektarten. Diese bilden die Grundlage für die Inventare. *
 4
 Die Inventare sind nicht abschliessend.
-2
+1
 
 Art. 10
 
@@ -154,6 +161,9 @@ Er kann die nach Absatz 2 erworbenen Objekte an geeignete Trägerschaften veräu
 Es ist vorgängig mit den betreffenden Gemeinden und den betroffenen Objekteigentümern Rücksprache zu nehmen und in wichtigen Fällen eine Begutachtung durch die kantonale Natur und Heimatschutzkommission einzuholen.
 1
 
+3
+
+IV G/1/1
 Art. 12
 
 Beiträge an Natur- und Landschaftsschutz
@@ -170,9 +180,6 @@ Der Kanton kann landschaftsschutzbedingte Mehraufwendungen bei notwendigen und s
 von regionaler oder nationaler Bedeutung abgelten.
 1
 
-3
-
-IV G/1/1
 Art. 13
 
 Beiträge an Ortsbildschutz und Denkmalpflege
@@ -204,6 +211,9 @@ die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben au
 Für schutzwürdige Objekte, die nicht in einem Inventar, aber in einem Verzeichnis gemäss Artikel 9 enthalten sind, können Kantonsbeiträge zugesichert werden.
 1
 
+4
+
+IV G/1/1
 Art. 15
 
 Gemeinsame Beitragsbestimmungen
@@ -221,13 +231,6 @@ Der Landrat erlässt in der Verordnung die für die Festsetzung der Beiträge
 notwendigen Bestimmungen.
 1
 
-1)
-
-4
-
-GS VI A/1/2
-
-IV G/1/1
 Art. 16
 
 Fonds
@@ -263,6 +266,13 @@ Verwaltung bzw. Beaufsichtigung geschützter Objekte
 Das zuständige Departement kann Gemeinden oder Dritte mit der Verwaltung bzw. Beaufsichtigung geschützter Objekte betrauen.
 1
 
+1)
+
+GS VI A/1/2
+
+5
+
+IV G/1/1
 Art. 19
 
 Anmerkung im Grundbuch
@@ -285,9 +295,6 @@ oder Busse bis zu 20 000 Franken bestraft.
 Die Bussen werden den Fonds gemäss Artikel 16 zugeschieden.
 1
 
-5
-
-IV G/1/1
 Art. 21
 
 Weitere Strafbestimmungen
@@ -318,6 +325,15 @@ Verfahrenskoordination
 Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung 2).
 1
 
+1)
+2)
+
+6
+
+GS III G/1
+GS VII B
+
+IV G/1/1
 Art. 25 *
 
 Rechtsschutz
@@ -332,16 +348,6 @@ Baugesetz.
 1
 
 Art. 25a * ……
-
-1)
-2)
-
-6
-
-GS III G/1
-GS VII B
-
-IV G/1/1
 Art. 26
 1
 
@@ -607,6 +613,36 @@ geändert
 
 SBE 2014 39
 
+01.05.2022
+
+01.07.2022
+
+Art. 1
+
+Sachüberschrift geänd.
+
+SBE 2022 32
+
+01.05.2022
+
+01.07.2022
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2022 32
+
+01.05.2022
+
+01.07.2022
+
+Art. 8a
+
+eingefügt
+
+SBE 2022 32
+
 8
 
 IV G/1/1
@@ -621,6 +657,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 1
+
+01.05.2022
+
+01.07.2022
+
+Sachüberschrift geänd.
+
+SBE 2022 32
+
+Art. 1 Abs. 1
+
+01.05.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 32
 
 Art. 2
 
@@ -651,6 +707,16 @@ Art. 8 Abs. 2
 geändert
 
 SBE X/1 42
+
+Art. 8a
+
+01.05.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 32
 
 Art. 9 Abs. 3
 
