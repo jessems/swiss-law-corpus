@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8d51d740-36c5-4dc7-b5fa-d0106e98fc05/html"
+version: "2022-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/54d444a6-7c64-4372-aad3-f61b571d1416/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "portal-html"
 ---
@@ -51,7 +51,7 @@ décrète
 
 ###### Art. 2 Principe[^11]
 
-<sup>1</sup> Toute activité économique peut être exercée librement, pour autant qu'elle ne soit pas expressément restreinte par l'article 4 ou par la législation spéciale.
+<sup>1</sup> Toute activité économique peut être exercée librement, pour autant qu'elle ne soit pas expressément restreinte par les articles 4 et 4a ou par la législation spéciale.
 
 <sup>2</sup> La raison de commerce doit figurer de manière visible sur les locaux commerciaux servant à recevoir la clientèle et sur les communications écrites. Si le commerce n'est pas inscrit au registre du commerce, le nom et le prénom de l'exploitant sont mentionnés. Les mêmes indications doivent figurer notamment sur les camions-magasins, échoppes, stands de foire et appareils automatiques.
 
@@ -79,6 +79,12 @@ décrète
 - l. vente en détail de tabac.
 - m. transport de personnes à titre professionnel au sens du droit fédéral.
 
+###### Art. 4a Activités soumises à annonce[^15]
+
+<sup>1</sup> La loi soumet à annonce les activités suivantes :
+
+- a. La location ou la sous-location d'un hébergement pour une brève durée.
+
 ###### Art. 5 Activités économiques présentant un danger pour la sécurité et l'ordre publics
 
 <sup>1</sup> Le Conseil d'Etat peut soumettre à l'obtention préalable d'une autorisation les activités économiques non mentionnées à l'article 4 de la présente loi, si elles présentent un danger pour la sécurité et l'ordre publics.
@@ -87,23 +93,23 @@ décrète
 
 <sup>1</sup> Le titulaire d'une autorisation délivrée par un autre canton ou un Etat étranger est autorisé à exercer son activité dans le Canton de Vaud si les cantons ou Etats en cause usent de réciprocité.
 
-<sup>2</sup> La loi fédérale sur le marché intérieur[^15] est réservée.
+<sup>2</sup> La loi fédérale sur le marché intérieur[^16] est réservée.
 
 # Titre II Registre des entreprises
 
-###### Art. 7 Définitions[^16]
+###### Art. 7 Définitions[^17]
 
 <sup>1</sup> Au sens de la présente loi, on entend par :
 
-- a. entreprise : une entité (personne morale, société de personnes et personne physique exerçant une activité indépendante) ayant reçu ou devant recevoir un numéro IDE au sens de l'article 3, alinéa 1, lettre c de la loi fédérale du 18 juin 2010 sur le numéro fédéral des entreprises (LIDE)[^17] ;
-- b. établissement : un établissement stable ou une base fixe d'affaires au sens des articles 4, alinéa 3 et 86, alinéa 3 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^18] ;
+- a. entreprise : une entité (personne morale, société de personnes et personne physique exerçant une activité indépendante) ayant reçu ou devant recevoir un numéro IDE au sens de l'article 3, alinéa 1, lettre c de la loi fédérale du 18 juin 2010 sur le numéro fédéral des entreprises (LIDE)[^18] ;
+- b. établissement : un établissement stable ou une base fixe d'affaires au sens des articles 4, alinéa 3 et 86, alinéa 3 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^19] ;
 - c. registre cantonal des entreprises : le registre central répertoriant les entreprises et établissements.
 
 <sup>2</sup> …
 
 <sup>3</sup> …
 
-###### Art. 7a Registre cantonal des entreprises[^19]
+###### Art. 7a Registre cantonal des entreprises[^20]
 
 <sup>1</sup> Sont enregistrées dans le registre cantonal des entreprises :
 
@@ -113,24 +119,24 @@ décrète
 - d. les entreprises propriétaires d'un immeuble sis dans le canton, ou titulaires d'un droit réel restreint sur un tel immeuble.
 - e. les établissements des entreprises visées aux lettres a à d ci-dessus.
 
-###### Art. 7b Service compétent[^20]
+###### Art. 7b Service compétent[^21]
 
-<sup>1</sup> Le Conseil d'Etat désigne le service qui tient le registre cantonal des entreprises et qui gère les relations avec la Confédération au sens des articles 9 et 18 LIDE[^17] .
+<sup>1</sup> Le Conseil d'Etat désigne le service qui tient le registre cantonal des entreprises et qui gère les relations avec la Confédération au sens des articles 9 et 18 LIDE[^18] .
 
-<sup>2</sup> Le service mentionné à l'alinéa 1 est le responsable du traitement au sens de la loi du 11 septembre 2007 sur la protection des données personnelles (LPrD)[^21] .
+<sup>2</sup> Le service mentionné à l'alinéa 1 est le responsable du traitement au sens de la loi du 11 septembre 2007 sur la protection des données personnelles (LPrD)[^22] .
 
-###### Art. 7c Registre communal des entreprises[^22]
+###### Art. 7c Registre communal des entreprises[^23]
 
 <sup>1</sup> Les communes tiennent, avec l'aide du canton, un registre communal des entreprises.
 
-###### Art. 8 Données enregistrées[^23]
+###### Art. 8 Données enregistrées[^24]
 
 <sup>1</sup> Pour chaque entreprise ou établissement, le registre cantonal des entreprises contient les données suivantes :
 
-- a. si l'entreprise est inscrite au registre du commerce, les inscriptions publiques figurant au registre principal, selon l'article 10 de l'ordonnance fédérale du 17 octobre 2007 sur le registre du commerce (ORC)[^24] ;
+- a. si l'entreprise est inscrite au registre du commerce, les inscriptions publiques figurant au registre principal, selon l'article 10 de l'ordonnance fédérale du 17 octobre 2007 sur le registre du commerce (ORC)[^25] ;
 - b. les informations publiées dans la Feuille officielle suisse du commerce sur le registre du commerce, la faillite, le concordat, les poursuites pour dettes et les appels aux créanciers ;
-- c. si l'entreprise est inscrite au registre fédéral d'identification des entreprises (ci-après : registre IDE), les caractères clés au sens de l'article 6, alinéa 2, lettre a LIDE[^17] et les caractères additionnels au sens de l'article 6, alinéa 2, lettre b LIDE et de l'article 9, alinéa 1 de l'ordonnance fédérale du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)[^25] ;
-- d. si l'entreprise ou l'établissement est inscrit au registre fédéral des entreprises et établissements de l'Office fédéral de la statistique (ci-après : REE et OFS), les données communiquées en vertu des articles 9, alinéa 4 et 10, alinéa 2 de l'ordonnance fédérale du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)[^26] ;
+- c. si l'entreprise est inscrite au registre fédéral d'identification des entreprises (ci-après : registre IDE), les caractères clés au sens de l'article 6, alinéa 2, lettre a LIDE[^18] et les caractères additionnels au sens de l'article 6, alinéa 2, lettre b LIDE et de l'article 9, alinéa 1 de l'ordonnance fédérale du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)[^26] ;
+- d. si l'entreprise ou l'établissement est inscrit au registre fédéral des entreprises et établissements de l'Office fédéral de la statistique (ci-après : REE et OFS), les données communiquées en vertu des articles 9, alinéa 4 et 10, alinéa 2 de l'ordonnance fédérale du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)[^27] ;
 - e. les noms usuels ;
 - f. l'adresse effective où l'entreprise exerce son activité ;
 - g. l'adresse postale, si elle diffère de la précédente ;
@@ -140,11 +146,11 @@ décrète
 
 <sup>2</sup> …
 
-<sup>3</sup> La législation sur la protection des données[^21] est réservée.
+<sup>3</sup> La législation sur la protection des données[^22] est réservée.
 
-###### Art. 9 Source des données[^27]
+###### Art. 9 Source des données[^28]
 
-<sup>1</sup> Le service en charge du registre cantonal des entreprises[^28] acquiert les données de ce dernier des sources suivantes :
+<sup>1</sup> Le service en charge du registre cantonal des entreprises[^29] acquiert les données de ce dernier des sources suivantes :
 
 - a. la Feuille officielle suisse du commerce et du registre du commerce ;
 - b. le registre IDE ;
@@ -155,33 +161,33 @@ décrète
 
 <sup>2</sup> …
 
-###### Art. 9a Obligation des entreprises[^29]
+###### Art. 9a Obligation des entreprises[^30]
 
 <sup>1</sup> Celui qui exploite de manière permanente une entreprise ou un établissement au sens de l'article 7 est tenu de s'inscrire au registre cantonal des entreprises et d'annoncer tout changement de situation.
 
 <sup>2</sup> Cette obligation est déjà réalisée lorsque l'entreprise et ses établissements sont inscrits au registre du commerce ou ont dû, en vertu d'une obligation légale, s'inscrire dans un registre professionnel ou encore ont demandé une autorisation pour leurs activités. Il s'agit notamment :
 
-- a. de l'inscription au registre des avocats (chapitre IV de la loi du 9 juin 2015 sur la profession d'avocat[^30] ) ;
-- b. de l'inscription au tableau des agents d'affaires brevetés (chapitre II de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté[^31] ) ;
-- c. de la délivrance de la patente pour l'exercice du notariat dans le canton (titre II de la loi sur le notariat du 29 juin 2004[^32] ) ;
-- d. de l'autorisation de pratiquer une profession de la santé à titre indépendant (chapitre VII de la loi du 29 mai 1985 sur la santé publique[^33] ) ;
+- a. de l'inscription au registre des avocats (chapitre IV de la loi du 9 juin 2015 sur la profession d'avocat[^31] ) ;
+- b. de l'inscription au tableau des agents d'affaires brevetés (chapitre II de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté[^32] ) ;
+- c. de la délivrance de la patente pour l'exercice du notariat dans le canton (titre II de la loi sur le notariat du 29 juin 2004[^33] ) ;
+- d. de l'autorisation de pratiquer une profession de la santé à titre indépendant (chapitre VII de la loi du 29 mai 1985 sur la santé publique[^34] ) ;
 - e. de l'autorisation d'exploiter pour les établissements sanitaires (chapitre VIII de la loi du 29 mai 1985 sur la santé publique) ;
-- f. de l'inscription au registre des licences et autorisations pour les auberges et les débits de boissons (titre II de la loi du 26 mars 2002 sur les auberges et les débits de boissons[^34] ) ;
+- f. de l'inscription au registre des licences et autorisations pour les auberges et les débits de boissons (titre II de la loi du 26 mars 2002 sur les auberges et les débits de boissons[^35] ) ;
 - g. des autorisations pour les activités économiques soumises à autorisation (titre III de la présente loi) ;
-- h. de l'inscription au système d'information agricole (titre IX chapitre III de la loi du 7 septembre 2010 sur l'agriculture vaudoise[^35] ) ;
-- i. de l'autorisation pour les pépiniéristes-viticulteurs (chapitre III de la loi du 21 novembre 1973 sur la viticulture[^36] ) ;
-- j. des autorisations dans le cadre de la protection des animaux (règlement du 2 juin 1982 sur la protection des animaux[^37] ) ;
-- k. de l'inscription au registre des entreprises actives dans le domaine des denrées alimentaires (loi du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrée alimentaires et objets usuels[^38] ) ;
-- l. de l'inscription au registre des contrôleurs des postes de distribution d'essence (règlement du 2 juin 1999 sur le contrôle obligatoire des postes de distribution d'essence[^39] ) ;
-- m. de l'inscription au registre des entreprises de ramonage et contrôleurs officiels (règlement du 13 août 2001 sur le contrôle obligatoire des installations de chauffage à combustion[^40] ) ;
-- n. de l'autorisation d'exploiter des installations d'élimination des déchets (titre II chapitre II de la loi du 5 septembre 2006 sur la gestion des déchets[^41] ) ;
-- o. du permis d'exploiter une carrière (chapitre III, section II de la loi du 24 mai 1988 sur les carrières[^42] ) ;
-- p. de l'autorisation d'enseigner la conduite (section II de l'ordonnance fédérale du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession[^43] ) ;
-- q. de l'autorisation de former (titre II, chapitre II, section I de la loi du 9 juin 2009 sur la formation professionnelle[^44] )
+- h. de l'inscription au système d'information agricole (titre IX chapitre III de la loi du 7 septembre 2010 sur l'agriculture vaudoise[^36] ) ;
+- i. de l'autorisation pour les pépiniéristes-viticulteurs (chapitre III de la loi du 21 novembre 1973 sur la viticulture[^37] ) ;
+- j. des autorisations dans le cadre de la protection des animaux (règlement du 2 juin 1982 sur la protection des animaux[^38] ) ;
+- k. de l'inscription au registre des entreprises actives dans le domaine des denrées alimentaires (loi du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrée alimentaires et objets usuels[^39] ) ;
+- l. de l'inscription au registre des contrôleurs des postes de distribution d'essence (règlement du 2 juin 1999 sur le contrôle obligatoire des postes de distribution d'essence[^40] ) ;
+- m. de l'inscription au registre des entreprises de ramonage et contrôleurs officiels (règlement du 13 août 2001 sur le contrôle obligatoire des installations de chauffage à combustion[^41] ) ;
+- n. de l'autorisation d'exploiter des installations d'élimination des déchets (titre II chapitre II de la loi du 5 septembre 2006 sur la gestion des déchets[^42] ) ;
+- o. du permis d'exploiter une carrière (chapitre III, section II de la loi du 24 mai 1988 sur les carrières[^43] ) ;
+- p. de l'autorisation d'enseigner la conduite (section II de l'ordonnance fédérale du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession[^44] ) ;
+- q. de l'autorisation de former (titre II, chapitre II, section I de la loi du 9 juin 2009 sur la formation professionnelle[^45] )
 
 <sup>3</sup> Le Conseil d'Etat fixe les modalités d'inscription.
 
-###### Art. 9b Obligation des services de l'Etat et des communes[^45]
+###### Art. 9b Obligation des services de l'Etat et des communes[^46]
 
 <sup>1</sup> Les autorités cantonales et communales qui gèrent des données concernant les entreprises communiquent au registre cantonal des entreprises :
 
@@ -189,19 +195,19 @@ décrète
 - b. toute modification ou rectification de ces mêmes données ;
 - c. la cessation de l'activité économique d'une entreprise.
 
-###### Art. 9c Priorité des sources[^46]
+###### Art. 9c Priorité des sources[^47]
 
 <sup>1</sup> Le Conseil d'Etat fixe l'ordre des priorités des sources et les modalités de mise en œuvre du registre.
 
-###### Art. 9d Communication des données aux autorités[^47]
+###### Art. 9d Communication des données aux autorités[^48]
 
-<sup>1</sup> Dès que les annonces reçues ont été validées et complétées, le service en charge du registre cantonal des entreprises[^28] les communique aux autorités cantonales et communales ainsi qu'aux institutions de droit public, dans l'exercice de leurs tâches légales, compte tenu des restrictions prévues par le droit fédéral.
+<sup>1</sup> Dès que les annonces reçues ont été validées et complétées, le service en charge du registre cantonal des entreprises[^29] les communique aux autorités cantonales et communales ainsi qu'aux institutions de droit public, dans l'exercice de leurs tâches légales, compte tenu des restrictions prévues par le droit fédéral.
 
 <sup>2</sup> Il communique ses données à intervalle régulier au REE.
 
-<sup>3</sup> La communication des données prévues à l'article 9, alinéa 1 LIDE[^17] a lieu par l'intermédiaire du registre cantonal des entreprises.
+<sup>3</sup> La communication des données prévues à l'article 9, alinéa 1 LIDE[^18] a lieu par l'intermédiaire du registre cantonal des entreprises.
 
-###### Art. 10 Publicité[^48]
+###### Art. 10 Publicité[^49]
 
 <sup>1</sup> Le registre cantonal des entreprises est public en ce qui concerne les données qui proviennent d'un registre public ou si les personnes physiques et morales en autorisent la publication.
 
@@ -209,7 +215,7 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat énumère les données publiées.
 
-###### Art. 11 …[^49]
+###### Art. 11 …[^50]
 
 # Titre III Activités économiques soumises à autorisation
 
@@ -221,7 +227,7 @@ décrète
 
 <sup>2</sup> Toute modification essentielle des conditions d'exploitation liées à l'autorisation doit être annoncée dans les 7 jours à l'autorité compétente.
 
-###### Art. 12a Compétences en matière de transport de personnes à titre professionnel[^50]
+###### Art. 12a Compétences en matière de transport de personnes à titre professionnel[^51]
 
 <sup>1</sup> La demande d'autorisation est adressée à l'autorité cantonale pour :
 
@@ -233,7 +239,7 @@ décrète
 
 ###### Art. 13 Préavis
 
-<sup>1</sup> L'autorité compétente demande le préavis des autorités habilitées à prendre une décision en vertu d'une loi spéciale, notamment sur la police des étrangers[^51] , sur la protection de l'environnement[^52] ou sur les auberges et les débits de boissons[^34] .
+<sup>1</sup> L'autorité compétente demande le préavis des autorités habilitées à prendre une décision en vertu d'une loi spéciale, notamment sur la police des étrangers[^52] , sur la protection de l'environnement[^53] ou sur les auberges et les débits de boissons[^35] .
 
 ###### Art. 14 Contenu de l'autorisation
 
@@ -241,7 +247,7 @@ décrète
 
 <sup>2</sup> Pour les personnes morales l'autorisation est délivrée à la personne morale elle-même, sauf si l'autorisation dépend d'aptitudes et de capacités d'ordre personnel, auquel cas elle est délivrée au responsable.
 
-<sup>3</sup> La durée de la validité de l'autorisation est fixée par le règlement d'exécution[^53] .
+<sup>3</sup> La durée de la validité de l'autorisation est fixée par le règlement d'exécution[^54] .
 
 ###### Art. 15 Nature de l'autorisation
 
@@ -255,7 +261,7 @@ décrète
 
 <sup>1</sup> Les autorisations délivrées par le préfet et la commune doivent être transmises au département, qui tient à jour un registre public des autorisations.
 
-<sup>2</sup> Le règlement[^53] fixe les modalités.
+<sup>2</sup> Le règlement[^54] fixe les modalités.
 
 ###### Art. 18 Autres autorisations
 
@@ -263,15 +269,15 @@ décrète
 
 <sup>2</sup> En cas d'utilisation du domaine privé, le propriétaire doit avoir donné son accord à ce qu'une activité économique soumise à autorisation et accessible au public se déroule sur son terrain. La commune peut demander à en avoir connaissance.
 
-###### Art. 18a Annulation[^54]
+###### Art. 18a Annulation[^55]
 
 <sup>1</sup> Une autorisation est annulée, soit à la demande écrite de son titulaire, soit d'office, lorsqu'elle n'est effectivement plus utilisée.
 
-###### Art. 18b Avertissement[^55]
+###### Art. 18b Avertissement[^56]
 
 <sup>1</sup> Dans les cas d'infractions de peu de gravité, l'autorité compétente peut adresser un avertissement au titulaire de l'autorisation ou à la personne exerçant l'activité économique.
 
-###### Art. 19 Retrait de l'autorisation[^56]
+###### Art. 19 Retrait de l'autorisation[^57]
 
 <sup>1</sup> L'autorité compétente retire l'autorisation, notamment lorsque :
 
@@ -282,21 +288,21 @@ décrète
 - e. le titulaire de l'autorisation contrevient à ses obligations de façon grave ou répétée ;
 - f. le titulaire a enfreint de façon grave ou répétée les législations fédérales, cantonales ou communales relatives à l'exercice des activités économiques.
 
-###### Art. 20 Emoluments[^57]
+###### Art. 20 Emoluments[^58]
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire[^53] le tarif des émoluments destinés à couvrir les frais effectifs, liés au travail de l'administration occasionné par l'octroi, le renouvellement, le retrait et le refus d'autorisations.
+<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire[^54] le tarif des émoluments destinés à couvrir les frais effectifs, liés au travail de l'administration occasionné par l'octroi, le renouvellement, le retrait et le refus d'autorisations.
 
 <sup>2</sup> Il peut prévoir l'affectation de toute ou partie de ces émoluments au développement et à la maintenance des outils informatiques destinés à la gestion des autorisations.
 
-###### Art. 20a Force exécutoire des décisions relatives aux émoluments[^58]
+###### Art. 20a Force exécutoire des décisions relatives aux émoluments[^59]
 
-<sup>1</sup> Les décisions relatives aux émoluments qui n'ont pas fait l'objet d'un recours, ou qui ont force exécutoire valent titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^59].
+<sup>1</sup> Les décisions relatives aux émoluments qui n'ont pas fait l'objet d'un recours, ou qui ont force exécutoire valent titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^60].
 
 ## Chapitre II Activités relevant de la compétence du canton
 
-### Section I Guides de montagne et organisateurs d'autres activités à risque[^60]
+### Section I Guides de montagne et organisateurs d'autres activités à risque[^61]
 
-###### Art. 21 Compétence[^61]
+###### Art. 21 Compétence[^62]
 
 <sup>1</sup> Le département est compétent pour l'octroi des autorisations accordées en application de la législation fédérale sur les guides de montagne et les organisateurs d'autres activités à risque[^14], soit notamment :
 
@@ -313,37 +319,37 @@ décrète
 - b. le titulaire de l'autorisation ne dispose plus d'assurance responsabilité civile professionnelle ;
 - c. l'obligation d'informer n'est pas respectée.
 
-###### Art. 21a Inventaire cantonal des variantes[^62]
+###### Art. 21a Inventaire cantonal des variantes[^63]
 
 <sup>1</sup> Le Conseil d'Etat peut, par voie réglementaire, recenser les randonnées et descentes du canton dans un inventaire spécifiant, pour chaque randonnée et chaque descente, la formation nécessaire.
 
-###### Art. 21b Accès limité à certaine zones[^63]
+###### Art. 21b Accès limité à certaine zones[^64]
 
 <sup>1</sup> Le Conseil d'Etat peut, par voie réglementaire, recenser les zones dont l'accès est interdit à la pratique des activités à risque, notamment pour des raisons de protection de la nature et des eaux.
 
-###### Art. 22 …[^64]
+###### Art. 22 …[^65]
 
-###### Art. 23 …[^65]
+###### Art. 23 …[^66]
 
-###### Art. 24 …[^66]
+###### Art. 24 …[^67]
 
-###### Art. 25 …[^67]
+###### Art. 25 …[^68]
 
-###### Art. 26 …[^68]
+###### Art. 26 …[^69]
 
-###### Art. 27 …[^69]
+###### Art. 27 …[^70]
 
-###### Art. 28 Colonnes de secours[^70]
+###### Art. 28 Colonnes de secours[^71]
 
-<sup>1</sup> Les professeurs de sports de neige et les guides de montagne sont tenus de se conformer aux prescriptions du règlement sur les colonnes de secours[^71], en particulier en se mettant à disposition de l'organisateur.
+<sup>1</sup> Les professeurs de sports de neige et les guides de montagne sont tenus de se conformer aux prescriptions du règlement sur les colonnes de secours[^72], en particulier en se mettant à disposition de l'organisateur.
 
 <sup>2</sup> Les modalités de fonctionnement sont fixées par le règlement sur les colonnes de secours.
 
-### Section II Enseignement des sports de neige aux mineurs[^72]
+### Section II Enseignement des sports de neige aux mineurs[^73]
 
-###### Art. 29 Condition d'octroi[^73]
+###### Art. 29 Condition d'octroi[^74]
 
-<sup>1</sup> Le règlement d'exécution[^53] détermine notamment :
+<sup>1</sup> Le règlement d'exécution[^54] détermine notamment :
 
 - a. les conditions d'octroi de l'autorisation délivrée à la personne, à l'école ou à l'entreprise proposant aux mineurs des prestations au sens de l'article 4, alinéa 1, lettre b de la loi ;
 - b. les droits et les devoirs des titulaires d'autorisation ;
@@ -355,33 +361,33 @@ décrète
 
 <sup>4</sup> …
 
-###### Art. 30 Formation[^74]
+###### Art. 30 Formation[^75]
 
 <sup>1</sup> Le Conseil d'Etat confie à des associations professionnelles l'organisation de la formation exigée des personnes qui proposent des prestations au sens de l'article 4, alinéa 1, lettre b de la loi, y compris les cours de perfectionnement et les examens y relatifs, dans leurs domaines respectifs.
 
 <sup>2</sup> Les modalités de la collaboration sont fixées par voie de règlement.
 
-###### Art. 31 …[^75]
+###### Art. 31 …[^76]
 
-###### Art. 32 …[^76]
+###### Art. 32 …[^77]
 
-###### Art. 33 …[^77]
+###### Art. 33 …[^78]
 
-###### Art. 34 …[^78]
+###### Art. 34 …[^79]
 
-###### Art. 35 …[^79]
+###### Art. 35 …[^80]
 
-###### Art. 36 …[^80]
+###### Art. 36 …[^81]
 
-###### Art. 37 …[^81]
+###### Art. 37 …[^82]
 
 ### Section III Vente aux enchères publiques volontaire
 
-###### Art. 38 Principe[^82]
+###### Art. 38 Principe[^83]
 
 <sup>1</sup> La vente aux enchères publiques volontaire ou de gré à gré d'objets mobiliers est soumise à l'obtention préalable d'une autorisation délivrée par le département.
 
-<sup>2</sup> Elle est au surplus soumise aux dispositions du code de droit privé judiciaire vaudois[^83], aux articles 229 à 236 du Code des obligations[^2] ainsi qu'à la loi fédérale sur le transfert international des biens culturels[^84] .
+<sup>2</sup> Elle est au surplus soumise aux dispositions du code de droit privé judiciaire vaudois[^84], aux articles 229 à 236 du Code des obligations[^2] ainsi qu'à la loi fédérale sur le transfert international des biens culturels[^85] .
 
 ###### Art. 39 Exception
 
@@ -403,9 +409,9 @@ décrète
 
 <sup>1</sup> Les droits d'enchères perçus sont déterminés librement.
 
-###### Art. 43 …[^85]
+###### Art. 43 …[^86]
 
-### Section IV …[^86]
+### Section IV …[^87]
 
 ### Section V Activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant
 
@@ -413,7 +419,7 @@ décrète
 
 <sup>1</sup> L'activité à titre professionnel du mandataire chargé de la conclusion d'un mariage ou de l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant, est soumise à l'autorisation du département.
 
-<sup>2</sup> Les modalités sont fixées par le règlement d'application[^53] .
+<sup>2</sup> Les modalités sont fixées par le règlement d'application[^54] .
 
 ### Section VI Application de la loi fédérale sur le crédit à la consommation
 
@@ -427,13 +433,13 @@ décrète
 
 ###### Art. 55 Formation
 
-<sup>1</sup> Le département organise la formation prévue à l'article 6 de l'ordonnance relative à la loi sur le crédit à la consommation (ci-après : OLCC)[^87] , en collaboration avec les écoles professionnelles qui soumettent les candidats à un examen professionnel, un examen professionnel supérieur ou à une formation équivalente dans le domaine des services financiers.
+<sup>1</sup> Le département organise la formation prévue à l'article 6 de l'ordonnance relative à la loi sur le crédit à la consommation (ci-après : OLCC)[^88] , en collaboration avec les écoles professionnelles qui soumettent les candidats à un examen professionnel, un examen professionnel supérieur ou à une formation équivalente dans le domaine des services financiers.
 
 <sup>2</sup> Le département tient une liste complète de ces écoles.
 
-###### Art. 56 Exemption de production d'assurance responsabilité civile[^88]
+###### Art. 56 Exemption de production d'assurance responsabilité civile[^89]
 
-<sup>1</sup> Lorsque les conditions particulières le justifient, le département peut renoncer à exiger la production d'un justificatif d'assurance responsabilité civile professionnelle en application de l'article 7, alinéa 2 OLCC[^87] .
+<sup>1</sup> Lorsque les conditions particulières le justifient, le département peut renoncer à exiger la production d'un justificatif d'assurance responsabilité civile professionnelle en application de l'article 7, alinéa 2 OLCC[^88] .
 
 <sup>2</sup> Est considéré comme tel, le cas où les fonds propres ne laissent aucun doute quant à la capacité du donneur de crédit à faire face à d'éventuelles demandes de dommages et intérêts.
 
@@ -476,7 +482,7 @@ décrète
 
 <sup>2</sup> Sous peine de déchéance des crédits octroyés, il est interdit au prêteur ou à l'acheteur d'aliéner d'une quelconque façon l'objet du contrat encore susceptible de revenir contractuellement à l'autre partie, comme de le détériorer, le modifier ou de l'utiliser pour son usage personnel, ou encore d'en remettre l'usage à un tiers.
 
-<sup>3</sup> La réalisation de la garantie ainsi régulièrement constituée est nécessairement assujettie à la loi d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite[^89] , la vente privée n'intervenant pas valablement.
+<sup>3</sup> La réalisation de la garantie ainsi régulièrement constituée est nécessairement assujettie à la loi d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite[^90] , la vente privée n'intervenant pas valablement.
 
 ###### Art. 61 Obligations de contrôle
 
@@ -492,21 +498,21 @@ décrète
 
 <sup>2</sup> Le département se réserve le droit de contrôler ces pièces, en tout temps.
 
-### Section VIII TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL[^90]
+### Section VIII TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL[^91]
 
-###### Art. 62a Compétence[^91]
+###### Art. 62a Compétence[^92]
 
 <sup>1</sup> Le département est l'autorité cantonale compétente pour l'octroi des autorisations définies à l'article 12a, alinéa 1.
 
-###### Art. 62b Entreprise de transport de personnes à titre professionnel[^92]
+###### Art. 62b Entreprise de transport de personnes à titre professionnel[^93]
 
 <sup>1</sup> Exploite une entreprise de transport de personnes à titre professionnel toute personne physique ou morale ayant son siège en Suisse qui offre des courses professionnelles au sens du droit fédéral dans le but de réaliser un profit économique régulier au moyen de taxis ou de véhicules de transport avec chauffeur (VTC).
 
-###### Art. 62c Diffuseurs de courses[^93]
+###### Art. 62c Diffuseurs de courses[^94]
 
 <sup>1</sup> Est un diffuseur de courses au sens de l'article 12a, alinéa 1, lettre c, toute personne physique ou morale qui sert d'intermédiaire entre un chauffeur et un client par le biais de moyens de transmission téléphoniques, informatiques ou autres.
 
-###### Art. 62d Conditions d'attribution des courses[^94]
+###### Art. 62d Conditions d'attribution des courses[^95]
 
 <sup>1</sup> Seules les entreprises de transport de personnes à titre professionnel ainsi que les diffuseurs de courses qui ont leur siège en Suisse sont autorisés à effectuer ou à attribuer des courses sur le territoire cantonal.
 
@@ -514,15 +520,15 @@ décrète
 
 - a. qui ne sont pas au bénéfice des autorisations et permis nécessaires pour exercer leur activité ;
 - b. qui ne respectent pas les exigences du droit fédéral applicables au transport de personnes à titre professionnel ;<br>ou
-- c. qui utilisent des véhicules ne répondant pas aux exigences du droit fédéral, de la présente loi ou de ses dispositions d'application[^53].
+- c. qui utilisent des véhicules ne répondant pas aux exigences du droit fédéral, de la présente loi ou de ses dispositions d'application[^54].
 
-###### Art. 62e Autorisations[^95]
+###### Art. 62e Autorisations[^96]
 
-<sup>1</sup> Pour obtenir l'autorisation, le requérant doit notamment fournir à l'autorité compétente toute information attestant de son assujettissement à l'assurance vieillesse et survivants (AVS), de son respect aux dispositions du droit du travail, de la conclusion d'une assurance responsabilité civile pour le transport de personnes à titre professionnel ainsi que de l'absence de condamnations à raison d'infractions pénales graves et intentionnelles protégeant l'intégrité physique ou sexuelle, d'infractions à la LFStup[^96], d'infraction à la législation sur la circulation routière[^97]. L'autorité compétente vérifie que l'immatriculation du véhicule corresponde à son lieu de stationnement (art. 11 LCR).
+<sup>1</sup> Pour obtenir l'autorisation, le requérant doit notamment fournir à l'autorité compétente toute information attestant de son assujettissement à l'assurance vieillesse et survivants (AVS), de son respect aux dispositions du droit du travail, de la conclusion d'une assurance responsabilité civile pour le transport de personnes à titre professionnel ainsi que de l'absence de condamnations à raison d'infractions pénales graves et intentionnelles protégeant l'intégrité physique ou sexuelle, d'infractions à la LFStup[^97], d'infraction à la législation sur la circulation routière[^98]. L'autorité compétente vérifie que l'immatriculation du véhicule corresponde à son lieu de stationnement (art. 11 LCR).
 
 <sup>2</sup> Pour obtenir l'autorisation, le requérant doit fournir à l'autorité compétente les modèles de contrats. Il tient ensuite à disposition de l'autorité compétente les contrats en vigueur. Ceux-ci sont soumis à la forme écrite, au droit suisse et prévoient un for en Suisse. Le requérant devra suivre une formation portant sur le cadre légal cantonal dont le département fixe les modalités.
 
-<sup>3</sup> Le requérant fournit à l'autorité compétente la preuve que les taxis et les VTC respectent les limitations d'émissions de CO2 établies dans le règlement d'exécution[^98], au plus tard trois ans après l'entrée en vigueur de la présente loi. Il tient ensuite à disposition de l'autorité compétente les documents attestant du respect de ces limitations.
+<sup>3</sup> Le requérant fournit à l'autorité compétente la preuve que les taxis et les VTC respectent les limitations d'émissions de CO2 établies dans le règlement d'exécution[^99], au plus tard trois ans après l'entrée en vigueur de la présente loi. Il tient ensuite à disposition de l'autorité compétente les documents attestant du respect de ces limitations.
 
 <sup>4</sup> Durant toute la durée de la validité de l'autorisation, le département est habilité à vérifier si les conditions d'octroi, notamment l'assujettissement à l'AVS, sont remplies. Il peut consulter les registres officiels correspondants à cet effet.
 
@@ -534,11 +540,11 @@ décrète
 
 <sup>8</sup> Le règlement d'exécution fixe les modalités.
 
-###### Art. 62f Durée de validité des autorisations[^99]
+###### Art. 62f Durée de validité des autorisations[^100]
 
-<sup>1</sup> Le règlement d'exécution[^53] fixe la durée de validité des autorisations.
+<sup>1</sup> Le règlement d'exécution[^54] fixe la durée de validité des autorisations.
 
-###### Art. 62g Registre des autorisations[^100]
+###### Art. 62g Registre des autorisations[^101]
 
 <sup>1</sup> Le département tient un registre informatique concernant :
 
@@ -554,9 +560,9 @@ décrète
 
 <sup>5</sup> Le registre n'est pas public.
 
-<sup>6</sup> Le règlement d'exécution[^98] fixe les modalités.
+<sup>6</sup> Le règlement d'exécution[^99] fixe les modalités.
 
-###### Art. 62h Obligation de renseigner[^101]
+###### Art. 62h Obligation de renseigner[^102]
 
 <sup>1</sup> Les entreprises de transport à titre individuel, les diffuseurs de courses et les chauffeurs fourniront à l'autorité d'exécution tous les renseignements nécessaires à l'application de la présente loi et aux contrôles.
 
@@ -568,9 +574,9 @@ décrète
 
 <sup>5</sup> Les données sont traitées avec la confidentialité requise par les dispositions applicables en matière de protection des données.
 
-## Chapitre III Autorisations délivrées par la préfecture[^102]
+## Chapitre III Autorisations délivrées par la préfecture[^103]
 
-### Section I Commerce itinérant, forains et cirques[^103]
+### Section I Commerce itinérant, forains et cirques[^104]
 
 ###### Art. 63 Compétences
 
@@ -594,9 +600,9 @@ décrète
 
 <sup>2</sup> Le montant rétrocédé ne peut pas dépasser le 50 % de l'émolument perçu par la préfecture.
 
-### Section II Vente en détail de tabac[^104]
+### Section II Vente en détail de tabac[^105]
 
-###### Art. 66a Principe[^105]
+###### Art. 66a Principe[^106]
 
 <sup>1</sup> La vente en détail de tabac, y compris par appareils automatiques mis à disposition du public contre finance, nécessite l'obtention préalable, auprès de la préfecture du lieu de situation du point de vente, d'une autorisation pour la vente en détail de tabac.
 
@@ -604,7 +610,7 @@ décrète
 
 <sup>3</sup> L'autorisation est personnelle et incessible.
 
-###### Art. 66b Définition[^106]
+###### Art. 66b Définition[^107]
 
 <sup>1</sup> Par vente en détail de tabac, on entend toute vente inférieure à 5'000 pièces à la fois pour les cigares et cigarettes, et à 50 kilogrammes pour le tabac à fumer, à mâcher ou à priser.
 
@@ -613,28 +619,28 @@ décrète
 - a. la vente du fabricant à un détaillant au bénéfice d'une autorisation de vente en détail de tabac ;
 - b. la vente du tabac en feuilles non manufacturées, quelle qu'en soit la quantité.
 
-###### Art. 66c Compétence[^107]
+###### Art. 66c Compétence[^108]
 
 <sup>1</sup> La personne qui souhaite obtenir une autorisation de vente en détail de tabac dépose sa demande auprès de la municipalité du lieu de situation du point de vente.
 
 <sup>2</sup> La municipalité transmet la demande à la préfecture, accompagnée de son préavis.
 
-###### Art. 66d Début de la vente en détail[^108]
+###### Art. 66d Début de la vente en détail[^109]
 
 <sup>1</sup> La vente en détail de tabac ne peut débuter qu'à partir du moment où l'autorisation est délivrée à l'intéressé.
 
-###### Art. 66e Responsabilité[^109]
+###### Art. 66e Responsabilité[^110]
 
 <sup>1</sup> Le titulaire de l'autorisation de vente en détail de tabac répond de la direction, en fait et en droit, du point de vente en détail de tabac pour lequel il a obtenu une autorisation.
 
-###### Art. 66f Conditions à l'octroi de l'autorisation[^110]
+###### Art. 66f Conditions à l'octroi de l'autorisation[^111]
 
 <sup>1</sup> L'autorisation d'exercer l'activité de vente en détail de tabac est octroyée par la préfecture, aux conditions suivantes :
 
 - a. le requérant n'a pas fait l'objet, dans les deux ans précédant le dépôt de la demande, d'une condamnation pénale en relation avec la vente en détail de tabac ;
 - b. le requérant n'a pas donné lieu, dans les deux ans précédant le dépôt de la demande, à une sanction administrative en rapport avec la vente en détail de tabac.
 
-###### Art. 66g Points de vente[^111]
+###### Art. 66g Points de vente[^112]
 
 <sup>1</sup> Une autorisation devra être demandée pour chaque point de vente en détail de tabac.
 
@@ -647,11 +653,11 @@ décrète
 
 <sup>3</sup> Les autres dispositions de la présente loi relatives aux distributeurs automatiques sont réservées.
 
-###### Art. 66h Vente de tabac par appareils automatiques[^112]
+###### Art. 66h Vente de tabac par appareils automatiques[^113]
 
 <sup>1</sup> Est interdite la vente de tabac par le biais d'appareils automatiques aux endroits accessibles au public, à l'exception des appareils placés à l'intérieur des établissements surveillés par leur exploitant.
 
-###### Art. 66i Interdiction de remise et de vente de tabac[^113]
+###### Art. 66i Interdiction de remise et de vente de tabac[^114]
 
 <sup>1</sup> Sont interdites :
 
@@ -660,7 +666,7 @@ décrète
 
 <sup>2</sup> Le personnel de vente contrôle l'âge des clients et clientes. Il peut à cette fin exiger la présentation d'une pièce d'identité.
 
-###### Art. 66j Protection de la jeunesse[^114]
+###### Art. 66j Protection de la jeunesse[^115]
 
 <sup>1</sup> Le titulaire d'une autorisation de vente en détail de tabac doit apposer un avis pour la protection de la jeunesse, bien en évidence :
 
@@ -675,7 +681,7 @@ décrète
 - b. la remise de tabac aux personnes de moins de 18 ans révolus est interdite ;
 - c. les contrevenants s'exposent à des sanctions pénales.
 
-###### Art. 66k Surveillance et droit d'inspection[^115]
+###### Art. 66k Surveillance et droit d'inspection[^116]
 
 <sup>1</sup> La surveillance des points de vente en détail de tabac est exercée par la municipalité. La police peut être requise à cet effet.
 
@@ -683,19 +689,19 @@ décrète
 
 <sup>3</sup> Toute intervention faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais à la préfecture, par l'envoi d'une copie dudit rapport.
 
-###### Art. 66l Emolument de délivrance de l'autorisation[^116]
+###### Art. 66l Emolument de délivrance de l'autorisation[^117]
 
 <sup>1</sup> Le Conseil d'Etat fixe par voie règlementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail de l'administration occasionné par la délivrance des autorisations pour la vente en détail de tabac.
 
-###### Art. 66m Emolument de surveillance[^117]
+###### Art. 66m Emolument de surveillance[^118]
 
 <sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail des administrations communales et cantonale occasionné par la surveillance ordinaire des points de vente en détail de tabac.
 
-###### Art. 66n Interdiction temporaire de vente[^118]
+###### Art. 66n Interdiction temporaire de vente[^119]
 
 <sup>1</sup> La préfecture peut prononcer une interdiction de vendre en détail du tabac pour une durée de dix jours à six mois en cas d'infraction, grave ou réitérée, aux dispositions des législations fédérales, cantonales, et communales en rapport avec la vente en détail de tabac ou la lutte contre le tabagisme.
 
-## Chapitre IV Autorisation délivrée par la commune ou l'association de communes[^119]
+## Chapitre IV Autorisation délivrée par la commune ou l'association de communes[^120]
 
 ### Section I Commerce d'occasions
 
@@ -703,7 +709,7 @@ décrète
 
 <sup>1</sup> Le commerce d'occasions est soumis à l'obtention préalable d'une autorisation délivrée par la commune du lieu de situation du commerce.
 
-<sup>2</sup> La LCI[^98] est réservée.
+<sup>2</sup> La LCI[^99] est réservée.
 
 ###### Art. 68 Exceptions
 
@@ -712,7 +718,7 @@ décrète
 - a. l'accessoire d'une autre transaction, elle-même soustraite au champ d'application de la loi;
 - b. déjà soumise à une autorisation qui en garantit la conformité.
 
-<sup>2</sup> La loi fédérale sur le transfert international de biens culturels[^84] est réservée.
+<sup>2</sup> La loi fédérale sur le transfert international de biens culturels[^85] est réservée.
 
 ###### Art. 69 Conditions pour l'octroi de l'autorisation
 
@@ -735,23 +741,23 @@ décrète
 
 <sup>1</sup> L'exploitation de distributeurs et d'appareils automatiques de marchandises et de prestations de services, mis à disposition du public contre finance, dans un lieu accessible au public est soumise à l'obtention préalable d'une autorisation délivrée par la commune du lieu de situation.
 
-<sup>2</sup> La loi sur les auberges et les débits de boissons[^34] , la loi fédérale sur les denrées alimentaires et les objets usuels[^120] et la loi fédérale sur les jeux de hasard et les maisons de jeu[^121] sont réservées.
+<sup>2</sup> La loi sur les auberges et les débits de boissons[^35] , la loi fédérale sur les denrées alimentaires et les objets usuels[^121] et la loi fédérale sur les jeux de hasard et les maisons de jeu[^122] sont réservées.
 
-<sup>3</sup> Le règlement[^53] fixe les modalités d'application.
+<sup>3</sup> Le règlement[^54] fixe les modalités d'application.
 
 ###### Art. 72 Exceptions
 
 <sup>1</sup> Les appareils et distributeurs automatiques de timbres-poste, de titres de transports publics ou mis gratuitement à disposition du public, les parcomètres, ne sont pas soumis à autorisation.
 
-###### Art. 73 Vente de tabac[^122]
+###### Art. 73 Vente de tabac[^123]
 
 <sup>1</sup> Les articles 66a et suivants sont applicables à la vente de tabac par le biais d'appareils automatiques.
 
-###### Art. 74 …[^123]
+###### Art. 74 …[^124]
 
-### Section III TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL[^124]
+### Section III TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL[^125]
 
-###### Art. 74a Principe[^125]
+###### Art. 74a Principe[^126]
 
 <sup>1</sup> Les communes ou associations de communes définissent pour leur territoire les modalités de l'utilisation accrue du domaine public par les taxis.
 
@@ -768,6 +774,45 @@ décrète
 <sup>5</sup> Le règlement communal ou intercommunal détermine notamment le montant de la taxe qui peut être prélevée.
 
 <sup>6</sup> Outre l'usage accru du domaine public, les taxis autorisés peuvent prétendre à l'utilisation de l'enseigne " taxi ". Seuls les taxis peuvent prétendre au droit de sillonner les rues à la recherche de clients et de prendre en charge ceux qui les hèlent si le règlement communal le prévoit.
+
+# Titre IIIbis Activités économiques soumises à annonce[^127]
+
+## Chapitre I Location ou sous-location d'hébergement de brève durée[^128]
+
+###### Art. 74b Définition[^129]
+
+<sup>1</sup> Constitue une location ou une sous-location d'un hébergement, au sens de l'article 4a, alinéa 1 et du présent chapitre, la mise à disposition de tout ou partie d'un logement contre rémunération, à compter d'une nuitée au minimum.
+
+<sup>2</sup> La location ou la sous-location est de brève durée lorsqu'elle porte sur une période pour laquelle l'hôte résidant n'est pas soumis à l'obligation de déclarer son arrivée à la commune concernée en application de la législation sur le contrôle des habitants.
+
+###### Art. 74c Obligations du loueur[^130]
+
+<sup>1</sup> La personne physique ou morale qui met en location ou en sous-location un hébergement s'annonce au moins dix jours avant la première nuitée auprès de la commune du lieu de situation du logement et lui communique les données nécessaires à la tenue du Registre des loueurs.
+
+<sup>2</sup> En particulier, le loueur fournira l'avis donné au bailleur et prescrit par l'article 262 CO[^2], ainsi que toute information utile sur le respect du délai et des exigences posées par l'article 15, alinéa 2 RLPPL[^131].
+
+<sup>3</sup> Le loueur tient un registre permettant le contrôle des personnes hébergées (copie d'une pièce d'identité ou d'un passeport) et mentionnant les périodes précises d'hébergement (dates d'arrivée et de départ).
+
+<sup>4</sup> Le loueur remet chaque mois une copie du registre prévu à l'alinéa 3 à l'autorité communale compétente. Pour le surplus, le règlement fixe les modalités.
+
+###### Art. 74d Registre des loueurs[^132]
+
+<sup>1</sup> Les communes tiennent un registre répertoriant les personnes physiques ou morales mettant en location ou en sous-location un hébergement situé sur leur territoire, sous réserve des exceptions définies à l'article 74e.
+
+<sup>2</sup> Pour chaque loueur, le registre contient les données suivantes :
+
+- a. si le loueur est une personne physique, son nom, prénom, date de naissance et adresse du domicile principal ;
+- b. si le loueur est une personne morale, sa raison de commerce et son siège social ;
+- c. l'adresse et la localisation précises des hébergements ;
+- d. la capacité d'accueil du logement loué ou sous-loué.
+
+<sup>3</sup> Les données enregistrées sont accessibles aux autorités communales et cantonales à des fins de contrôles de police ou fiscaux.
+
+<sup>4</sup> Les règles applicables en matière de protection des données sont réservées.
+
+###### Art. 74e Exception[^133]
+
+<sup>1</sup> Les établissements soumis à licence en application de la législation sur les auberges et débits de boissons ne sont pas soumis aux obligations définies par les articles 74c et 74d.
 
 # Titre IV Autres activités économiques
 
@@ -830,7 +875,7 @@ décrète
 
 ## Section II Indication des prix
 
-###### Art. 84 Compétence cantonale[^126]
+###### Art. 84 Compétence cantonale[^134]
 
 <sup>1</sup> Le département :
 
@@ -838,7 +883,7 @@ décrète
 - b. est compétent pour dénoncer toute infraction à l'ordonnance fédérale sur l'indication des prix (ci-après : OIP[^9]) ;
 - c. adresse copie de ses décisions et rapports de dénonciation aux communes concernées.
 
-###### Art. 85 Tâches communales[^127]
+###### Art. 85 Tâches communales[^135]
 
 <sup>1</sup> Les communes sont chargées de :
 
@@ -867,9 +912,9 @@ décrète
 
 <sup>1</sup> Seules les personnes autorisées par la législation sanitaire peuvent pratiquer le magnétisme, le somnambulisme, l'hypnotisme ou d'autres techniques s'appuyant sur des capacités thérapeutiques ou de modification du psychisme d'autrui.
 
-## Section V Solariums[^128]
+## Section V Solariums[^136]
 
-###### Art. 88a Protection des mineurs[^129]
+###### Art. 88a Protection des mineurs[^137]
 
 <sup>1</sup> La mise à dispositions des mineurs d'appareils de bronzage (solariums) est interdite.
 
@@ -877,17 +922,17 @@ décrète
 
 <sup>3</sup> Celui qui met à disposition du public des appareils de bronzage (solariums) est tenu d'apposer, en nombre suffisant, à l'entrée et à proximité immédiate des appareils, un affichage rappelant que l'utilisation de tels appareils est interdite aux mineurs.
 
-###### Art. 88b Devoir d'information[^130]
+###### Art. 88b Devoir d'information[^138]
 
 <sup>1</sup> Celui qui met à disposition du public des appareils de bronzage (solariums) doit veiller à fournir, de manière appropriée et aisément compréhensible, tous les renseignements nécessaires concernant les risques liés à ces appareils et leur utilisation adéquate.
 
 <sup>2</sup> Le Conseil d'Etat précise, par voie réglementaire, le contenu et les exigences minimums des renseignements à fournir en application de l'alinéa premier du présent article.
 
-###### Art. 88c Publicité[^131]
+###### Art. 88c Publicité[^139]
 
 <sup>1</sup> Toute publicité pour des appareils de bronzage (solariums) doit rappeler les risques liés à ces appareils, ainsi que l'interdiction faite aux mineurs d'utiliser lesdits appareils.
 
-###### Art. 88d Tâches communales[^132]
+###### Art. 88d Tâches communales[^140]
 
 <sup>1</sup> Les communes sont chargées de :
 
@@ -895,9 +940,9 @@ décrète
 - b. adresser des avertissements aux contrevenants ;
 - c. dénoncer toute infraction à l'interdiction de mettre des solariums à dispositions des mineurs.
 
-# Titre IVbis Protection des données[^133]
+# Titre IVbis Protection des données[^141]
 
-###### Art. 88e Traitement des données[^134]
+###### Art. 88e Traitement des données[^142]
 
 <sup>1</sup> Pour accomplir les tâches qui leur incombent de par la présente loi, les autorités cantonales et communales compétentes peuvent traiter des données personnelles nécessaires à l'accomplissement de leurs tâches de délivrance d'autorisation ou de surveillance, y compris des données sensibles et des profils de personnalité.
 
@@ -912,17 +957,17 @@ décrète
 
 <sup>4</sup> Les autorités cantonales et communales compétentes sont autorisées à s'échanger les données collectées en application de la présente loi, y compris les données sensibles, dans le cadre de l'accomplissement de leurs tâches.
 
-###### Art. 88f Transmission des données[^135]
+###### Art. 88f Transmission des données[^143]
 
 <sup>1</sup> Les autorités chargées de l'exécution de la présente loi s'assistent mutuellement dans l'accomplissement de leurs tâches. Elles se communiquent les données personnelles, y compris sensibles, dont elles ont besoin et s'accordent, sur demande, le droit de consulter les dossiers.
 
-<sup>2</sup> Les données personnelles, y compris sensibles, peuvent être rendues accessibles aux autorités chargées de l'exécution de la présente loi au moyen d'une procédure d'appel au sens de la loi du 11 septembre 2007 sur la protection des données personnelles[^21].
+<sup>2</sup> Les données personnelles, y compris sensibles, peuvent être rendues accessibles aux autorités chargées de l'exécution de la présente loi au moyen d'une procédure d'appel au sens de la loi du 11 septembre 2007 sur la protection des données personnelles[^22].
 
 <sup>3</sup> Les autorités tierces peuvent, sur demande, se voir communiquer des données personnelles, y compris sensibles, nécessaires à l'accomplissement de leurs tâches légales.
 
-###### Art. 88g Dispositions d'exécution[^136]
+###### Art. 88g Dispositions d'exécution[^144]
 
-<sup>1</sup> Le règlement d'application[^98] de la présente loi fixe des dispositions d'exécution. Il définit en particulier :
+<sup>1</sup> Le règlement d'application[^99] de la présente loi fixe des dispositions d'exécution. Il définit en particulier :
 
 - a. les catégories de données personnelles traitées ;
 - b. les droits d'accès ;
@@ -935,11 +980,11 @@ décrète
 
 ## Section I En général
 
-###### Art. 89 Principe[^137]
+###### Art. 89 Principe[^145]
 
-<sup>1</sup> La police des activités économiques soumises à autorisation est exercée par la commune.
+<sup>1</sup> La police des activités économiques soumises à autorisation ou à annonce est exercée par la commune.
 
-<sup>2</sup> Le règlement[^98] fixe les modalités d'application.
+<sup>2</sup> Le règlement[^99] fixe les modalités d'application.
 
 <sup>3</sup> Le département est l'autorité de surveillance.
 
@@ -949,13 +994,13 @@ décrète
 
 ###### Art. 91 Emoluments
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire[^53] les émoluments destinés à couvrir les frais effectifs relatifs au travail de l'autorité, occasionné pour la surveillance des activités soumises à la présente loi.
+<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire[^54] les émoluments destinés à couvrir les frais effectifs relatifs au travail de l'autorité, occasionné pour la surveillance des activités soumises à la présente loi.
 
 <sup>2</sup> Les communes peuvent percevoir selon leurs règlements des émoluments permettant de couvrir les frais effectifs relatifs au travail administratif engendré par la surveillance, le contrôle, les avertissements, les rapports et les dénonciations concernant les activités régies par la loi.
 
-###### Art. 92 Recours[^138]
+###### Art. 92 Recours[^146]
 
-<sup>1</sup> Les décisions cantonales et communales prises en application de la présente loi peuvent faire l'objet de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative[^139].
+<sup>1</sup> Les décisions cantonales et communales prises en application de la présente loi peuvent faire l'objet de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative[^147].
 
 <sup>2</sup> …
 
@@ -979,17 +1024,17 @@ décrète
 
 <sup>2</sup> Elle établit un procès-verbal lors de chaque audition.
 
-###### Art. 96 …[^140]
+###### Art. 96 …[^148]
 
 ###### Art. 97 Gains illicites
 
-<sup>1</sup> Au surplus, les dispositions du Code pénal[^141] sur la confiscation sont applicables au gain illicite.
+<sup>1</sup> Au surplus, les dispositions du Code pénal[^149] sur la confiscation sont applicables au gain illicite.
 
-###### Art. 98 …[^142]
+###### Art. 98 …[^150]
 
-## Section III Achats tests[^143]
+## Section III Achats tests[^151]
 
-###### Art. 98a Principe[^144]
+###### Art. 98a Principe[^152]
 
 <sup>1</sup> Des achats tests peuvent être organisés par les autorités cantonales et communales chargées de vérifier le respect de l'âge légal de remise ou d'accès à une prestation ou un service, notamment pour :
 
@@ -997,7 +1042,7 @@ décrète
 - b. les solariums ;
 - c. les films ou les jeux-vidéos.
 
-###### Art. 98b Utilisation des résultats[^145]
+###### Art. 98b Utilisation des résultats[^153]
 
 <sup>1</sup> Les résultats des achats tests ne peuvent être utilisés dans des procédures pénales et administratives que si :
 
@@ -1008,7 +1053,7 @@ décrète
 - e. aucune mesure n'a été prise pour dissimuler l'âge réel des adolescents ;
 - f. les achats tests ont été immédiatement protocolés et documentés.
 
-###### Art. 98c Dispositions particulières[^146]
+###### Art. 98c Dispositions particulières[^154]
 
 <sup>1</sup> Le Conseil d'Etat règle en particulier :
 
@@ -1021,9 +1066,9 @@ décrète
 
 # Titre VI Dispositions pénales et poursuite des infractions
 
-###### Art. 99 Sanction[^147]
+###### Art. 99 Sanction[^155]
 
-<sup>1</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[^98], ainsi que les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à Fr. 20'000.-, conformément à la loi sur les contraventions.
+<sup>1</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[^99], ainsi que les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à Fr. 20'000.-, conformément à la loi sur les contraventions.
 
 <sup>2</sup> Le maximum de l'amende peut être élevé jusqu'à Fr. 50'000.-, en cas de récidive dans les deux ans à compter du moment de l'infraction.
 
@@ -1053,7 +1098,7 @@ décrète
 
 <sup>2</sup> Un délai de deux ans dès l'entrée en vigueur de la présente loi est prévu pour la mise en oeuvre des dispositions relatives aux accompagnateurs en montagne.
 
-###### Art. 101a Dispositions transitoires de la loi du 12 mars 2019[^148]
+###### Art. 101a Dispositions transitoires de la loi du 12 mars 2019[^156]
 
 <sup>1</sup> Le registre des autorisations prévu à l'article 62g est mis en oeuvre dans un délai de deux ans dès l'entrée en vigueur de la loi du 12 mars 2019.
 
@@ -1093,150 +1138,157 @@ décrète
 [^8]: Ordonnance du 10.11.1999 sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant (RS 221.218.2)
 [^9]: Ordonnance du 11.12.1978 sur l’indication des prix (RS 942.211)
 [^10]: Historique: Modif. 6 du 08.12.2015 (Introduction Al. 2; entrée en vigueur au 01.01.2016)
-[^11]: Historique: Modif. 9 du 15.03.2022 (Modification Al. 1; entrée en vigueur au 01.07.2022; Introduction Art. 4a; entrée en vigueur au 01.07.2022; Introduction Art. 74b; entrée en vigueur au 01.07.2022; Introduction Art. 74c; entrée en vigueur au 01.07.2022; Introduction Art. 74d; entrée en vigueur au 01.07.2022; Introduction Art. 74e; entrée en vigueur au 01.07.2022)
+[^11]: Historique: Modif. 9 du 15.03.2022 (Modification Al. 1; entrée en vigueur au 01.07.2022)
 [^12]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 2; entrée en vigueur au 01.11.2014) / Modif. 6 du 08.12.2015 (Abrogation Al. 2; entrée en vigueur au 01.01.2016)
 [^13]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 a,b,c; entrée en vigueur au 01.11.2014; Abrogation Al. 1 d,f; entrée en vigueur au 01.11.2014; Introduction Al. 1 l; entrée en vigueur au 01.11.2014) / Modif. 7 du 12.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Introduction Al. 1, m; entrée en vigueur au 01.01.2020) / Modif. 10 du 21.11.2023 (Modification Al. 1, l; entrée en vigueur au 15.07.2024; Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024)
 [^14]: Loi fédérale du 17.12.2010 sur les guides de montagne et les organisateurs d'autres activités à risques (RS 935.91)
-[^15]: Loi fédérale du 06.10.1995 sur le marché intérieur (RS 943.02)
-[^16]: Historique: Modif. 6 du 08.12.2015 (Modification Al. t,1; entrée en vigueur au 01.01.2016; Abrogation Al. 2-3; entrée en vigueur au 01.01.2016)
-[^17]: Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
-[^18]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^19]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 7a; entrée en vigueur au 01.01.2016)
-[^20]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 7b; entrée en vigueur au 01.01.2016)
-[^21]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^22]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 7c; entrée en vigueur au 01.01.2016)
-[^23]: Historique: Modif. 6 du 08.12.2015 (Modification Al. t,1; entrée en vigueur au 01.01.2016; Abrogation Al. 2; entrée en vigueur au 01.01.2016)
-[^24]: Ordonnance du 17.10.2007 sur le registre du commerce (RS 221.411)
-[^25]: Ordonnance du 26.01.2011 sur le numéro d'identification des entreprises (RS 431.031)
-[^26]: Ordonnance du 30.06.1993 sur le Registre des entreprises et des établissements (RS 431.903)
-[^27]: Historique: Modif. 6 du 08.12.2015 (Modification Al. t,1; entrée en vigueur au 01.01.2016; Abrogation Al. 2; entrée en vigueur au 01.01.2016)
-[^28]: Voir l'organigramme de l'Etat de Vaud
-[^29]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9a; entrée en vigueur au 01.01.2016)
-[^30]: Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
-[^31]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
-[^32]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
-[^33]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^34]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
-[^35]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
-[^36]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
-[^37]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
-[^38]: Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (BLV 817.01)
-[^39]: Règlement du 02.06.1999 sur le contrôle obligatoire des postes de distribution d'essence (BLV 814.01.1.1)
-[^40]: Règlement du 13.08.2001 sur le contrôle obligatoire des installations de chauffage à combustion (BLV 814.05.1)
-[^41]: Loi du 05.09.2006 sur la gestion des déchets ( BLV 814.11)
-[^42]: Loi du 24.05.1988 sur les carrières (BLV 931.15)
-[^43]: Ordonnance du 28.09.2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession (BLV 741.522)
-[^44]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[^45]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9b; entrée en vigueur au 01.01.2016)
-[^46]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9c; entrée en vigueur au 01.01.2016)
-[^47]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9d; entrée en vigueur au 01.01.2016)
-[^48]: Historique: Modif. 6 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 2-3; entrée en vigueur au 01.01.2016)
-[^49]: Historique: Modif. 6 du 08.12.2015 (Abrogation Art. 11; entrée en vigueur au 01.01.2016)
-[^50]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 12a; entrée en vigueur au 01.01.2020)
-[^51]: Loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale sur les étrangers (BLV 142.11)
-[^52]: Règlement d'application du 08.11.1989 de la loi fédérale du 07.10.1983 sur la protection de l'environnement (BLV 814.01.1)
-[^53]: Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités économiques (BLV 930.01.1)
-[^54]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 18a; entrée en vigueur au 01.11.2014)
-[^55]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 18b; entrée en vigueur au 01.11.2014)
-[^56]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 e,f; entrée en vigueur au 01.11.2014)
-[^57]: Historique: Modif. 5 du 03.06.2014 (Introduction Al. 2; entrée en vigueur au 01.11.2014)
-[^58]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 20a; entrée en vigueur au 01.11.2014)
-[^59]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^60]: Historique: Modif. 5 du 03.06.2014 (Modification ; entrée en vigueur au 01.11.2014)
-[^61]: Historique: Modif. 5 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.11.2014; Introduction Al. 2; entrée en vigueur au 01.11.2014)
-[^62]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 21a; entrée en vigueur au 01.11.2014)
-[^63]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 21b; entrée en vigueur au 01.11.2014)
-[^64]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 22; entrée en vigueur au 01.11.2014)
-[^65]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 23; entrée en vigueur au 01.11.2014)
-[^66]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 24; entrée en vigueur au 01.11.2014)
-[^67]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 25; entrée en vigueur au 01.11.2014)
-[^68]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 26; entrée en vigueur au 01.11.2014)
-[^69]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 27; entrée en vigueur au 01.11.2014)
-[^70]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014)
-[^71]: Règlement du 11.06.1971 pour les colonnes de secours (BLV 935.21.2)
-[^72]: Historique: Modif. 5 du 03.06.2014 (Modification ; entrée en vigueur au 01.11.2014)
-[^73]: Historique: Modif. 5 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.11.2014; Abrogation Al. 2-4; entrée en vigueur au 01.11.2014)
-[^74]: Historique: Modif. 5 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.11.2014; Introduction Al. 2; entrée en vigueur au 01.11.2014)
-[^75]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 31; entrée en vigueur au 01.11.2014)
-[^76]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 32; entrée en vigueur au 01.11.2014)
-[^77]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 33; entrée en vigueur au 01.11.2014)
-[^78]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 34; entrée en vigueur au 01.11.2014)
-[^79]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 35; entrée en vigueur au 01.11.2014)
-[^80]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 36; entrée en vigueur au 01.11.2014)
-[^81]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 37; entrée en vigueur au 01.11.2014)
-[^82]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^83]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^84]: Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
-[^85]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 43; entrée en vigueur au 01.11.2014)
-[^86]: Historique: Modif. 5 du 03.06.2014 (Abrogation ; entrée en vigueur au 01.11.2014)
-[^87]: Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.11)
-[^88]: Abrogé implicitement par la modification du 25.11.2005 (RO 2006 95) de l'ordonnance fédérale du 06.11.2002 sur le crédit à la consommation, en vigueur au 01.03.2006 (RS 221.214.11)
-[^89]: Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
-[^90]: Historique: Modif. 7 du 12.03.2019 (Introduction ; entrée en vigueur au 01.01.2020)
-[^91]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1; entrée en vigueur au 01.01.2020; Introduction Art. 62a; entrée en vigueur au 01.01.2020)
-[^92]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62b; entrée en vigueur au 01.01.2020)
-[^93]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62c; entrée en vigueur au 01.01.2020)
-[^94]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62d; entrée en vigueur au 01.01.2020)
-[^95]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62e; entrée en vigueur au 01.01.2020)
-[^96]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
-[^97]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
-[^98]: Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce (BLV 930.01.1)
-[^99]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1; entrée en vigueur au 01.01.2020; Introduction Art. 62f; entrée en vigueur au 01.01.2020)
-[^100]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-6; entrée en vigueur au 01.01.2020; Introduction Art. 62g; entrée en vigueur au 01.01.2020)
-[^101]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-5; entrée en vigueur au 01.01.2020; Introduction Art. 62h; entrée en vigueur au 01.01.2020)
-[^102]: Historique: Modif. 5 du 03.06.2014 (Modification ; entrée en vigueur au 01.01.2016)
-[^103]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.01.2016)
+[^15]: Historique: Modif. 9 du 15.03.2022 (Introduction tArt; entrée en vigueur au 01.07.2022; Introduction Al. 1; entrée en vigueur au 01.07.2022; Introduction Art. 4a; entrée en vigueur au 01.07.2022)
+[^16]: Loi fédérale du 06.10.1995 sur le marché intérieur (RS 943.02)
+[^17]: Historique: Modif. 6 du 08.12.2015 (Modification Al. t,1; entrée en vigueur au 01.01.2016; Abrogation Al. 2-3; entrée en vigueur au 01.01.2016)
+[^18]: Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
+[^19]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^20]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 7a; entrée en vigueur au 01.01.2016)
+[^21]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 7b; entrée en vigueur au 01.01.2016)
+[^22]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^23]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 7c; entrée en vigueur au 01.01.2016)
+[^24]: Historique: Modif. 6 du 08.12.2015 (Modification Al. t,1; entrée en vigueur au 01.01.2016; Abrogation Al. 2; entrée en vigueur au 01.01.2016)
+[^25]: Ordonnance du 17.10.2007 sur le registre du commerce (RS 221.411)
+[^26]: Ordonnance du 26.01.2011 sur le numéro d'identification des entreprises (RS 431.031)
+[^27]: Ordonnance du 30.06.1993 sur le Registre des entreprises et des établissements (RS 431.903)
+[^28]: Historique: Modif. 6 du 08.12.2015 (Modification Al. t,1; entrée en vigueur au 01.01.2016; Abrogation Al. 2; entrée en vigueur au 01.01.2016)
+[^29]: Voir l'organigramme de l'Etat de Vaud
+[^30]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9a; entrée en vigueur au 01.01.2016)
+[^31]: Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
+[^32]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
+[^33]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[^34]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^35]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[^36]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
+[^37]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
+[^38]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
+[^39]: Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (BLV 817.01)
+[^40]: Règlement du 02.06.1999 sur le contrôle obligatoire des postes de distribution d'essence (BLV 814.01.1.1)
+[^41]: Règlement du 13.08.2001 sur le contrôle obligatoire des installations de chauffage à combustion (BLV 814.05.1)
+[^42]: Loi du 05.09.2006 sur la gestion des déchets ( BLV 814.11)
+[^43]: Loi du 24.05.1988 sur les carrières (BLV 931.15)
+[^44]: Ordonnance du 28.09.2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession (BLV 741.522)
+[^45]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^46]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9b; entrée en vigueur au 01.01.2016)
+[^47]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9c; entrée en vigueur au 01.01.2016)
+[^48]: Historique: Modif. 6 du 08.12.2015 (Introduction Art. 9d; entrée en vigueur au 01.01.2016)
+[^49]: Historique: Modif. 6 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 2-3; entrée en vigueur au 01.01.2016)
+[^50]: Historique: Modif. 6 du 08.12.2015 (Abrogation Art. 11; entrée en vigueur au 01.01.2016)
+[^51]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 12a; entrée en vigueur au 01.01.2020)
+[^52]: Loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale sur les étrangers (BLV 142.11)
+[^53]: Règlement d'application du 08.11.1989 de la loi fédérale du 07.10.1983 sur la protection de l'environnement (BLV 814.01.1)
+[^54]: Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités économiques (BLV 930.01.1)
+[^55]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 18a; entrée en vigueur au 01.11.2014)
+[^56]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 18b; entrée en vigueur au 01.11.2014)
+[^57]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 e,f; entrée en vigueur au 01.11.2014)
+[^58]: Historique: Modif. 5 du 03.06.2014 (Introduction Al. 2; entrée en vigueur au 01.11.2014)
+[^59]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 20a; entrée en vigueur au 01.11.2014)
+[^60]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^61]: Historique: Modif. 5 du 03.06.2014 (Modification ; entrée en vigueur au 01.11.2014)
+[^62]: Historique: Modif. 5 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.11.2014; Introduction Al. 2; entrée en vigueur au 01.11.2014)
+[^63]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 21a; entrée en vigueur au 01.11.2014)
+[^64]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 21b; entrée en vigueur au 01.11.2014)
+[^65]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 22; entrée en vigueur au 01.11.2014)
+[^66]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 23; entrée en vigueur au 01.11.2014)
+[^67]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 24; entrée en vigueur au 01.11.2014)
+[^68]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 25; entrée en vigueur au 01.11.2014)
+[^69]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 26; entrée en vigueur au 01.11.2014)
+[^70]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 27; entrée en vigueur au 01.11.2014)
+[^71]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014)
+[^72]: Règlement du 11.06.1971 pour les colonnes de secours (BLV 935.21.2)
+[^73]: Historique: Modif. 5 du 03.06.2014 (Modification ; entrée en vigueur au 01.11.2014)
+[^74]: Historique: Modif. 5 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.11.2014; Abrogation Al. 2-4; entrée en vigueur au 01.11.2014)
+[^75]: Historique: Modif. 5 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.11.2014; Introduction Al. 2; entrée en vigueur au 01.11.2014)
+[^76]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 31; entrée en vigueur au 01.11.2014)
+[^77]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 32; entrée en vigueur au 01.11.2014)
+[^78]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 33; entrée en vigueur au 01.11.2014)
+[^79]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 34; entrée en vigueur au 01.11.2014)
+[^80]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 35; entrée en vigueur au 01.11.2014)
+[^81]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 36; entrée en vigueur au 01.11.2014)
+[^82]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 37; entrée en vigueur au 01.11.2014)
+[^83]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^84]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^85]: Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
+[^86]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 43; entrée en vigueur au 01.11.2014)
+[^87]: Historique: Modif. 5 du 03.06.2014 (Abrogation ; entrée en vigueur au 01.11.2014)
+[^88]: Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.11)
+[^89]: Abrogé implicitement par la modification du 25.11.2005 (RO 2006 95) de l'ordonnance fédérale du 06.11.2002 sur le crédit à la consommation, en vigueur au 01.03.2006 (RS 221.214.11)
+[^90]: Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^91]: Historique: Modif. 7 du 12.03.2019 (Introduction ; entrée en vigueur au 01.01.2020)
+[^92]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1; entrée en vigueur au 01.01.2020; Introduction Art. 62a; entrée en vigueur au 01.01.2020)
+[^93]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62b; entrée en vigueur au 01.01.2020)
+[^94]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62c; entrée en vigueur au 01.01.2020)
+[^95]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62d; entrée en vigueur au 01.01.2020)
+[^96]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 62e; entrée en vigueur au 01.01.2020)
+[^97]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[^98]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
+[^99]: Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce (BLV 930.01.1)
+[^100]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1; entrée en vigueur au 01.01.2020; Introduction Art. 62f; entrée en vigueur au 01.01.2020)
+[^101]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-6; entrée en vigueur au 01.01.2020; Introduction Art. 62g; entrée en vigueur au 01.01.2020)
+[^102]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-5; entrée en vigueur au 01.01.2020; Introduction Art. 62h; entrée en vigueur au 01.01.2020)
+[^103]: Historique: Modif. 5 du 03.06.2014 (Modification ; entrée en vigueur au 01.01.2016)
 [^104]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.01.2016)
-[^105]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66a; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024)
-[^106]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66b; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 2, a; entrée en vigueur au 15.07.2024)
-[^107]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66c; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^108]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66d; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^109]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66e; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^110]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66f; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
-[^111]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66g; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 2, a-c; entrée en vigueur au 15.07.2024)
-[^112]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66h; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^113]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66i; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
-[^114]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66j; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a,d; entrée en vigueur au 15.07.2024; Modification Al. 2, a-b; entrée en vigueur au 15.07.2024)
-[^115]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66k; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024)
-[^116]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66l; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^117]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66m; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^118]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66n; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^119]: Historique: Modif. 7 du 12.03.2019 (Modification ; entrée en vigueur au 01.01.2020)
-[^120]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
-[^121]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
-[^122]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^123]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 74; entrée en vigueur au 01.11.2014)
-[^124]: Historique: Modif. 7 du 12.03.2019 (Introduction ; entrée en vigueur au 01.01.2020)
-[^125]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 74a; entrée en vigueur au 01.01.2020)
-[^126]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014)
-[^127]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 b; entrée en vigueur au 01.11.2014)
-[^128]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
-[^129]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88a; entrée en vigueur au 01.11.2014)
-[^130]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88b; entrée en vigueur au 01.11.2014)
-[^131]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88c; entrée en vigueur au 01.11.2014)
-[^132]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88d; entrée en vigueur au 01.11.2014)
-[^133]: Historique: Modif. 8 du 11.12.2019 (Introduction ; entrée en vigueur au 01.03.2020)
-[^134]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1-4; entrée en vigueur au 01.03.2020; Introduction Art. 88e; entrée en vigueur au 01.03.2020)
-[^135]: Historique: Modif. 8 du 11.12.2019 (Introduction Art. 88f; entrée en vigueur au 01.03.2020)
-[^136]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1; entrée en vigueur au 01.03.2020; Introduction Art. 88g; entrée en vigueur au 01.03.2020)
-[^137]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 4a; entrée en vigueur au 01.07.2022; Introduction Art. 74b; entrée en vigueur au 01.07.2022; Introduction Art. 74c; entrée en vigueur au 01.07.2022; Introduction Art. 74d; entrée en vigueur au 01.07.2022; Introduction Art. 74e; entrée en vigueur au 01.07.2022; Modification Al. 1; entrée en vigueur au 01.07.2022)
-[^138]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009; Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014; Abrogation Al. 3; entrée en vigueur au 01.11.2014)
-[^139]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^140]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 96; entrée en vigueur au 01.01.2011)
-[^141]: Code pénal suisse du 21.12.1937, RS 311.0
-[^142]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 98; entrée en vigueur au 01.01.2011)
-[^143]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
-[^144]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98a; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1, a; entrée en vigueur au 15.07.2024)
-[^145]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98b; entrée en vigueur au 01.11.2014)
-[^146]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98c; entrée en vigueur au 01.11.2014)
-[^147]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1,2; entrée en vigueur au 01.11.2014; Introduction Al. 3; entrée en vigueur au 01.11.2014)
-[^148]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 101a; entrée en vigueur au 01.01.2020)
-[^149]: Loi du 01.09.2015 d'application de la législation fédérale sur la protection des animaux (BLV 922.05)
-[^150]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^151]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^152]: Voir loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (BLV 817.01)
-[^153]: Service de la statistique
-[^154]: Voir loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^155]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux, RS 812.21
-[^156]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
-[^157]: Règlement du 25.10.2017 d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (BLV 840.15.1)
+[^105]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.01.2016)
+[^106]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66a; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024)
+[^107]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66b; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 2, a; entrée en vigueur au 15.07.2024)
+[^108]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66c; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^109]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66d; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^110]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66e; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^111]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66f; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
+[^112]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66g; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 2, a-c; entrée en vigueur au 15.07.2024)
+[^113]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66h; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^114]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66i; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
+[^115]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66j; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a,d; entrée en vigueur au 15.07.2024; Modification Al. 2, a-b; entrée en vigueur au 15.07.2024)
+[^116]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66k; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024)
+[^117]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66l; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^118]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66m; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^119]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66n; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^120]: Historique: Modif. 7 du 12.03.2019 (Modification ; entrée en vigueur au 01.01.2020)
+[^121]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[^122]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[^123]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^124]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 74; entrée en vigueur au 01.11.2014)
+[^125]: Historique: Modif. 7 du 12.03.2019 (Introduction ; entrée en vigueur au 01.01.2020)
+[^126]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 74a; entrée en vigueur au 01.01.2020)
+[^127]: Historique: Modif. 9 du 15.03.2022 (Introduction ; entrée en vigueur au 01.07.2022)
+[^128]: Historique: Modif. 9 du 15.03.2022 (Introduction ; entrée en vigueur au 01.07.2022)
+[^129]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74b; entrée en vigueur au 01.07.2022)
+[^130]: Historique: Modif. 9 du 15.03.2022 (Introduction tArt; entrée en vigueur au 01.07.2022; Introduction Al. 1-4; entrée en vigueur au 01.07.2022; Introduction Art. 74c; entrée en vigueur au 01.07.2022)
+[^131]: Règlement du 25.10.2017 d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (BLV 840.15.1)
+[^132]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74d; entrée en vigueur au 01.07.2022)
+[^133]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74e; entrée en vigueur au 01.07.2022)
+[^134]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014)
+[^135]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 b; entrée en vigueur au 01.11.2014)
+[^136]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
+[^137]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88a; entrée en vigueur au 01.11.2014)
+[^138]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88b; entrée en vigueur au 01.11.2014)
+[^139]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88c; entrée en vigueur au 01.11.2014)
+[^140]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88d; entrée en vigueur au 01.11.2014)
+[^141]: Historique: Modif. 8 du 11.12.2019 (Introduction ; entrée en vigueur au 01.03.2020)
+[^142]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1-4; entrée en vigueur au 01.03.2020; Introduction Art. 88e; entrée en vigueur au 01.03.2020)
+[^143]: Historique: Modif. 8 du 11.12.2019 (Introduction Art. 88f; entrée en vigueur au 01.03.2020)
+[^144]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1; entrée en vigueur au 01.03.2020; Introduction Art. 88g; entrée en vigueur au 01.03.2020)
+[^145]: Historique: Modif. 9 du 15.03.2022 (Modification Al. 1; entrée en vigueur au 01.07.2022)
+[^146]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009; Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014; Abrogation Al. 3; entrée en vigueur au 01.11.2014)
+[^147]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^148]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 96; entrée en vigueur au 01.01.2011)
+[^149]: Code pénal suisse du 21.12.1937, RS 311.0
+[^150]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 98; entrée en vigueur au 01.01.2011)
+[^151]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
+[^152]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98a; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1, a; entrée en vigueur au 15.07.2024)
+[^153]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98b; entrée en vigueur au 01.11.2014)
+[^154]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98c; entrée en vigueur au 01.11.2014)
+[^155]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1,2; entrée en vigueur au 01.11.2014; Introduction Al. 3; entrée en vigueur au 01.11.2014)
+[^156]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 101a; entrée en vigueur au 01.01.2020)
+[^157]: Loi du 01.09.2015 d'application de la législation fédérale sur la protection des animaux (BLV 922.05)
+[^158]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^159]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^160]: Voir loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (BLV 817.01)
+[^161]: Service de la statistique
+[^162]: Voir loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^163]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux, RS 812.21
+[^164]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
