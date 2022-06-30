@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Ordonnance du 4 juin 2010 sur les langues nationales et la compréhension entre les communautés linguistiques (Ordonnance sur les langues, OLang)"
 short: "OLang"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20141001/fr/xml/fedlex-data-admin-ch-eli-cc-2010-355-20141001-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220701-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les langues nationales et la compréhension entre les communau
 
 (Ordonnance sur les langues, OLang)
 
-du 4 juin 2010 (Etat le 1<sup>er</sup> octobre 2014)
+du 4 juin 2010 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -35,9 +35,9 @@ Lorsque, dans les cas visés à l’art. 4, al. 2, LLC, une unité de l’admini
 
 ###### Art. 2 Compréhensibilité (art. 7 LLC)
 
-<sup>1</sup> Les publications officielles et les textes fédéraux destinés au public doivent être formulés dans un langage adéquat, clair et compréhensible dans toutes les langues officielles et suivre les principes de la formulation non sexiste.
+<sup>1</sup> Les textes publiés par la Confédération sont formulés dans un langage adéquat, clair et compréhensible dans toutes les langues officielles; ils suivent les principes de la formulation non sexiste.[^3]
 
-<sup>2</sup> Les unités de l’administration fédérale prennent les mesures organisationnelles nécessaires pour assurer la qualité rédactionnelle et formelle des textes. La Chancellerie fédérale fixe les critères de qualité rédactionnels et formels dans des instructions.[^3]
+<sup>2</sup> Les unités de l’administration fédérale prennent les mesures organisationnelles nécessaires pour assurer la qualité rédactionnelle et formelle des textes. La Chancellerie fédérale fixe les critères de qualité rédactionnels et formels dans des instructions.[^4]
 
 ###### Art. 3 Romanche (art. 11 LLC)
 
@@ -51,7 +51,7 @@ Lorsque, dans les cas visés à l’art. 4, al. 2, LLC, une unité de l’admini
 
 ###### Art. 4 Sites Internet (art. 12, al. 2, LLC)
 
-<sup>1</sup> Les unités de l’administration fédérale publient les contenus principaux de leurs pages Internet en allemand, en français et en italien. Les contenus principaux sont déterminés en fonction de l’importance du texte et du cercle des destinataires.[^4]
+<sup>1</sup> Les unités de l’administration fédérale publient les contenus principaux de leurs pages Internet en allemand, en français et en italien. Les contenus principaux sont déterminés en fonction de l’importance du texte et du cercle des destinataires.[^5]
 
 <sup>2</sup> Elles conviennent avec la Chancellerie fédérale d’une sélection de pages à publier en romanche.
 
@@ -67,9 +67,9 @@ Un accord international peut être conclu en anglais dans les cas suivants:
 
 <sup>2</sup> On s’efforcera d’établir la version authentique dans une des langues officielles.
 
-###### Art. 6[^5] Egalité des chances entre les employés des différentes communautés linguistiques (art. 9 et 20 LLC)
+###### Art. 6[^6] Egalité des chances entre les employés des différentes communautés linguistiques (art. 9 et 20 LLC)
 
-<sup>1</sup> Les employeurs du personnel des unités de l’administration fédérale visées à l’art. 1, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^6], à l’exception du domaine des EPF, veillent à ce que les employés ne soient pas désavantagés du fait de leur appartenance à une communauté linguistique.
+<sup>1</sup> Les employeurs du personnel des unités de l’administration fédérale visées à l’art. 1, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^7], à l’exception du domaine des EPF, veillent à ce que les employés ne soient pas désavantagés du fait de leur appartenance à une communauté linguistique.
 
 <sup>2</sup>
 
@@ -79,11 +79,11 @@ Ils veillent en particulier à ce que les employés, quelle que soit la communau
 - b. puissent participer dans une mesure équivalente aux processus de décision, en fonction de leurs qualifications;
 - c. aient les mêmes chances de développement et de promotion.
 
-###### Art. 7[^7] Représentation des communautés linguistiques dans l’administration fédérale (art. 20, al. 2, LLC et art. 4, al. 2, let. e, LPers)
+###### Art. 7[^8] Représentation des communautés linguistiques dans l’administration fédérale (art. 20, al. 2, LLC et art. 4, al. 2, let. e, LPers)
 
 <sup>1</sup>
 
-La représentation des communautés linguistiques dans les unités de l’administration fédérale visées à l’art. 1, al. 1, let. a et b, OPers[^8], à l’exception du domaine des EPF, doit viser les fourchettes suivantes, y compris au niveau des cadres:
+La représentation des communautés linguistiques dans les unités de l’administration fédérale visées à l’art. 1, al. 1, let. a et b, OPers[^9], à l’exception du domaine des EPF, doit viser les fourchettes suivantes, y compris au niveau des cadres:
 
 - a. allemand: 68,5 % à 70,5 %
 - b. français: 21,5 % à 23,5 %
@@ -94,7 +94,7 @@ La représentation des communautés linguistiques dans les unités de l’admini
 
 <sup>3</sup> Lors du recrutement de personnel, les employeurs visés à l’al. 1, veillent à ce que des candidats de toutes les communautés linguistiques soient retenus à l’issue de la présélection et convoqués aux entretiens d’embauche, pour autant qu’ils remplissent les critères de sélection objectifs. A qualifications égales, sont engagés en priorité les candidats issus de communautés linguistiques sous-représentées dans l’unité administrative concernée; cette règle s’applique en particulier aux cadres.
 
-###### Art. 8[^9] Compétences linguistiques du personnel de la Confédération (art. 20, al. 1, LLC et art. 4, al. 2, let. e<sup>bis</sup>, LPers)
+###### Art. 8[^10] Compétences linguistiques du personnel de la Confédération (art. 20, al. 1, LLC et art. 4, al. 2, let. e<sup>bis</sup>, LPers)
 
 <sup>1</sup>
 
@@ -108,13 +108,13 @@ Les employeurs visés à l’art. 6, al. 1, veillent à ce que:
 
 <sup>3</sup> Si un cadre ne possède pas les connaissances linguistiques requises lors de son engagement, l’employeur prend dans l’année qui suit les mesures nécessaires pour les améliorer.
 
-<sup>4</sup> Les formations nécessaires à l’acquisition des compétences linguistiques sont considérées comme des formations répondant aux besoins du service au sens de l’art. 4, al. 4, OPers[^10].
+<sup>4</sup> Les formations nécessaires à l’acquisition des compétences linguistiques sont considérées comme des formations répondant aux besoins du service au sens de l’art. 4, al. 4, OPers[^11].
 
-###### Art. 8a[^11] Objectifs stratégiques (art. 20, al. 1 et 2, LLC)
+###### Art. 8a[^12] Objectifs stratégiques (art. 20, al. 1 et 2, LLC)
 
 Le Conseil fédéral fixe pour chaque législature les objectifs stratégiques en matière de promotion du plurilinguisme.
 
-###### Art. 8b[^12] Délégué fédéral au plurilinguisme (art. 20, al. 1 et 2, LLC)
+###### Art. 8b[^13] Délégué fédéral au plurilinguisme (art. 20, al. 1 et 2, LLC)
 
 <sup>1</sup> Le Conseil fédéral nomme un délégué au plurilinguisme (délégué fédéral au plurilinguisme). Il est rattaché au Département fédéral des finances.
 
@@ -129,13 +129,13 @@ Le délégué fédéral au plurilinguisme a notamment les tâches suivantes:
 - e. informer régulièrement le public sur le domaine du plurilinguisme;
 - f. représenter la Confédération dans les organismes nationaux qui s’occupent de la promotion du plurilinguisme.
 
-###### Art. 8c[^13] Mise en œuvre des objectifs stratégiques par les départements et les unités administratives (art. 20, al. 1 et 2, LLC)
+###### Art. 8c[^14] Mise en œuvre des objectifs stratégiques par les départements et les unités administratives (art. 20, al. 1 et 2, LLC)
 
 <sup>1</sup> Les départements et la Chancellerie fédérale établissent pour une période de quatre ans, avec les unités administratives qui leur sont subordonnées, un catalogue de mesures destiné à mettre en œuvre les objectifs stratégiques.
 
 <sup>2</sup> Les unités administratives sont responsables de la mise en œuvre du catalogue de mesures et prévoient les ressources financières et humaines nécessaires à cette mise en œuvre.
 
-###### Art. 8d[^14] Contrôle et évaluation (art. 20, al. 1 et 2, LLC)
+###### Art. 8d[^15] Contrôle et évaluation (art. 20, al. 1 et 2, LLC)
 
 <sup>1</sup> Le rapport annuel sur la gestion du personnel établi à l’intention des commissions parlementaires de surveillance rend compte de l’évolution de la représentation des communautés linguistiques pour les unités visées à l’art. 7, al. 1.
 
@@ -419,7 +419,7 @@ Elles doivent être déposées aux dates suivantes:
 
 <sup>1</sup> Les aides financières sont accordées dans les limites des crédits ouverts.
 
-<sup>2</sup> Si le montant des aides demandées excède les ressources disponibles, le Département fédéral de l’intérieur établit un ordre de priorité pour l’appréciation des requêtes, conformément à l’art. 13, al. 2, de la loi du 5 octobre 1990 sur les subventions[^15].
+<sup>2</sup> Si le montant des aides demandées excède les ressources disponibles, le Département fédéral de l’intérieur établit un ordre de priorité pour l’appréciation des requêtes, conformément à l’art. 13, al. 2, de la loi du 5 octobre 1990 sur les subventions[^16].
 
 ###### Art. 29 Versement des aides financières
 
@@ -445,28 +445,29 @@ Annexe
 
 I
 
-L’ordonnance du 26 juin 1996 sur les aides financières pour la sauvegarde et la promotion de la langue et de la culture romanches et italiennes<sup>[^16]</sup> est abrogée.
+L’ordonnance du 26 juin 1996 sur les aides financières pour la sauvegarde et la promotion de la langue et de la culture romanches et italiennes<sup>[^17]</sup> est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^17]
+...[^18]
 
 [^1]: RS 441.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^3]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^6]: RS 172.220.111.3
-[^7]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^8]: RS 172.220.111.3
-[^9]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^10]: RS 172.220.111.3
-[^11]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^7]: RS 172.220.111.3
+[^8]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^9]: RS 172.220.111.3
+[^10]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^11]: RS 172.220.111.3
 [^12]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^13]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^14]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^15]: RS 616.1
-[^16]: [RO 1996 2283]
-[^17]: Les mod. peuvent être consultées au RO 2010 2653.
+[^15]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^16]: RS 616.1
+[^17]: [RO 1996 2283]
+[^18]: Les mod. peuvent être consultées au RO 2010 2653.

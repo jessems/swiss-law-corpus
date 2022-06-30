@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Verordnung vom 4. Juni 2010 über die Landessprachen und die Verständigung zwischen den Sprachgemeinschaften (Sprachenverordnung, SpV)"
 short: "SpV"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20141001/de/xml/fedlex-data-admin-ch-eli-cc-2010-355-20141001-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Landessprachen und die Verständigung <br>zwischen den 
 
 (Sprachenverordnung, SpV)
 
-vom 4. Juni 2010 (Stand am 1. Oktober 2014)
+vom 4. Juni 2010 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -35,9 +35,9 @@ Bereitet eine Einheit der Bundesverwaltung in den Fällen nach Artikel 4 Absatz 
 
 ###### Art. 2 Verständlichkeit (Art. 7 SpG)
 
-<sup>1</sup> Die amtlichen Publikationen und die weiteren für die Öffentlichkeit bestimmten Texte des Bundes sind in allen Amtssprachen sachgerecht, klar und bürgerfreundlich sowie nach den Grundsätzen der sprachlichen Gleichbehandlung der Geschlechter zu formulieren.
+<sup>1</sup> Die zu veröffentlichenden Texte des Bundes sind in allen Amtssprachen sachgerecht, klar und bürgerfreundlich sowie nach den Grundsätzen der sprachlichen Gleichbehandlung der Geschlechter zu formulieren.[^3]
 
-<sup>2</sup> Die Einheiten der Bundesverwaltung treffen die organisatorischen Massnahmen, die notwendig sind, damit die redaktionelle und formale Qualität der Texte gewährleistet ist. Die Bundeskanzlei legt die redaktionellen und formalen Qualitätsstandards in Weisungen fest.[^3]
+<sup>2</sup> Die Einheiten der Bundesverwaltung treffen die organisatorischen Massnahmen, die notwendig sind, damit die redaktionelle und formale Qualität der Texte gewährleistet ist. Die Bundeskanzlei legt die redaktionellen und formalen Qualitätsstandards in Weisungen fest.[^4]
 
 ###### Art. 3 Rätoromanisch (Art. 11 SpG)
 
@@ -51,7 +51,7 @@ Bereitet eine Einheit der Bundesverwaltung in den Fällen nach Artikel 4 Absatz 
 
 ###### Art. 4 Internet (Art. 12 Abs. 2 SpG)
 
-<sup>1</sup> Die Einheiten der Bundesverwaltung stellen die wichtigsten Inhalte ihrer Internetseiten in Deutsch, Französisch und Italienisch zur Verfügung. Die wichtigsten Inhalte bestimmen sich nach der Bedeutung des Textes und des Adressatenkreises.[^4]
+<sup>1</sup> Die Einheiten der Bundesverwaltung stellen die wichtigsten Inhalte ihrer Internetseiten in Deutsch, Französisch und Italienisch zur Verfügung. Die wichtigsten Inhalte bestimmen sich nach der Bedeutung des Textes und des Adressatenkreises.[^5]
 
 <sup>2</sup> Sie bieten in Absprache mit der Bundeskanzlei zusätzlich eine Auswahl davon in Rätoromanisch an.
 
@@ -67,9 +67,9 @@ Völkerrechtliche Verträge können in englischer Sprache abgeschlossen werden, 
 
 <sup>2</sup> Eine Originalfassung in einer der Amtssprachen ist jedoch anzustreben.
 
-###### Art. 6[^5] Chancengleichheit für die Angestellten <br>der verschiedenen Sprachgemeinschaften (Art. 9 und 20 SpG)
+###### Art. 6[^6] Chancengleichheit für die Angestellten <br>der verschiedenen Sprachgemeinschaften (Art. 9 und 20 SpG)
 
-<sup>1</sup> Die Arbeitgeber des Personals der Verwaltungseinheiten nach Artikel 1 Absatz 1 der Bundespersonalverordnung vom 3. Juli 2001[^6] (BPV), mit Ausnahme des ETH-Bereichs, stellen sicher, dass die Angestellten aufgrund ihrer Zugehörigkeit zu einer bestimmten Sprachgemeinschaft nicht benachteiligt werden.
+<sup>1</sup> Die Arbeitgeber des Personals der Verwaltungseinheiten nach Artikel 1 Absatz 1 der Bundespersonalverordnung vom 3. Juli 2001[^7] (BPV), mit Ausnahme des ETH-Bereichs, stellen sicher, dass die Angestellten aufgrund ihrer Zugehörigkeit zu einer bestimmten Sprachgemeinschaft nicht benachteiligt werden.
 
 <sup>2</sup>
 
@@ -79,21 +79,21 @@ Sie stellen insbesondere sicher, dass alle Angestellten, unabhängig davon, welc
 - b. ihren Qualifikationen entsprechend gleichermassen am Entscheidungsprozess teilnehmen können;
 - c. die gleichen Entwicklungs- und Aufstiegschancen haben.
 
-###### Art. 7[^7] Vertretung der Sprachgemeinschaften in der Bundesverwaltung (Art. 20 Abs. 2 SpG und Art. 4 Abs. 2 Bst. e BPG)
+###### Art. 7[^8] Vertretung der Sprachgemeinschaften in der Bundesverwaltung (Art. 20 Abs. 2 SpG und Art. 4 Abs. 2 Bst. e BPG)
 
-<sup>1</sup> Bei der Vertretung der Sprachgemeinschaften in den Verwaltungseinheiten nach Artikel 1 Absatz 1 Buchstaben a und b BPV[^8], mit Ausnahme des ETH-Bereichs, namentlich auch in den Kaderfunktionen, sind folgende Bandbreiten anzustreben:
+<sup>1</sup> Bei der Vertretung der Sprachgemeinschaften in den Verwaltungseinheiten nach Artikel 1 Absatz 1 Buchstaben a und b BPV[^9], mit Ausnahme des ETH-Bereichs, namentlich auch in den Kaderfunktionen, sind folgende Bandbreiten anzustreben:
 
-|  | a. | Deutsch: | 68,5–70,5 % |
-|---|---|---|---|
-|  | b. | Französisch: | 21,5–23,5 % |
-|  | c. | Italienisch: | 6,5– 8,5 % |
-|  | d. | Rätoromanisch: | 0,5– 1,0 % |
+| [tab]a. | [tab]Deutsch: | [tab]68,5–70,5 % |
+|---|---|---|
+| [tab]b. | [tab]Französisch: | [tab]21,5–23,5 % |
+| [tab]c. | [tab]Italienisch: | [tab] 6,5– 8,5 % |
+| [tab]d. | [tab]Rätoromanisch: | [tab] 0,5– 1,0 % |
 
 <sup>2</sup> Die Vertretungen der lateinischen Sprachgemeinschaften können oberhalb der Bandbreiten nach Absatz 1 Buchstaben b–d liegen.
 
 <sup>3</sup> Bei Stellenbesetzungen stellen die Arbeitgeber nach Absatz 1 sicher, dass Personen aller Sprachgemeinschaften bei der Vorauswahl berücksichtigt und zu Vorstellungsgesprächen eingeladen werden, sofern sie die objektiven Kriterien erfüllen. Bei gleichwertiger Qualifikation werden vorrangig Personen eingestellt, die einer in der betreffenden Verwaltungseinheit untervertretenen Sprachgemeinschaft angehören; dies gilt insbesondere für Kaderstellen.
 
-###### Art. 8[^9] Sprachkenntnisse des Bundespersonals (Art. 20 Abs. 1 SpG und Art. 4 Abs. 2 Bst. e<sup>bis</sup> BPG)
+###### Art. 8[^10] Sprachkenntnisse des Bundespersonals (Art. 20 Abs. 1 SpG und Art. 4 Abs. 2 Bst. e<sup>bis</sup> BPG)
 
 <sup>1</sup>
 
@@ -107,13 +107,13 @@ Die Arbeitgeber nach Artikel 6 Absatz 1 sorgen dafür, dass:
 
 <sup>3</sup> Erfüllt ein Kadermitglied bei seiner Anstellung die sprachlichen Anforderungen nicht, so ergreift der Arbeitgeber innert eines Jahres die zur Verbesserung der Sprachkenntnisse notwendigen Massnahmen.
 
-<sup>4</sup> Die Ausbildung, die zur Erreichung der Sprachkenntnisse notwendig ist, gilt als bedarfsorientierte Aus- und Weiterbildung nach Artikel 4 Absatz 4 BPV[^10].
+<sup>4</sup> Die Ausbildung, die zur Erreichung der Sprachkenntnisse notwendig ist, gilt als bedarfsorientierte Aus- und Weiterbildung nach Artikel 4 Absatz 4 BPV[^11].
 
-###### Art. 8a[^11] Strategische Ziele (Art. 20 Abs. 1 und 2 SpG)
+###### Art. 8a[^12] Strategische Ziele (Art. 20 Abs. 1 und 2 SpG)
 
 Der Bundesrat legt für jede Legislaturperiode die strategischen Ziele im Zusammenhang mit der Förderung der Mehrsprachigkeit fest.
 
-###### Art. 8b[^12] Delegierte oder Delegierter des Bundes für Mehrsprachigkeit (Art. 20 Abs. 1 und 2 SpG)
+###### Art. 8b[^13] Delegierte oder Delegierter des Bundes für Mehrsprachigkeit (Art. 20 Abs. 1 und 2 SpG)
 
 <sup>1</sup> Der Bundesrat ernennt eine Delegierte oder einen Delegierten für Mehrsprachigkeit (Delegierte oder Delegierter des Bundes für Mehrsprachigkeit). Sie oder er ist dem Eidgenössischen Finanzdepartement zugeordnet.
 
@@ -128,13 +128,13 @@ Sie oder er hat namentlich folgende Aufgaben:
 - e. regelmässige Information der Öffentlichkeit im Bereich der Mehrsprachigkeit;
 - f. Vertretung des Bundes in nationalen Gremien, die sich mit der Förderung der Mehrsprachigkeit befassen.
 
-###### Art. 8c[^13] Umsetzung der strategischen Ziele durch die Departemente <br>und die Verwaltungseinheiten (Art. 20 Abs. 1 und 2 SpG)
+###### Art. 8c[^14] Umsetzung der strategischen Ziele durch die Departemente <br>und die Verwaltungseinheiten (Art. 20 Abs. 1 und 2 SpG)
 
 <sup>1</sup> Die Departemente und die Bundeskanzlei erstellen mit den nachgeordneten Verwaltungseinheiten für den Zeitraum von jeweils vier Jahren einen Massnahmenkatalog für die Umsetzung der strategischen Ziele.
 
 <sup>2</sup> Die Verwaltungseinheiten sind für die Umsetzung des Massnahmenkatalogs zuständig und stellen die erforderlichen finanziellen und personellen Ressourcen für die Förderung der Mehrsprachigkeit bereit.
 
-###### Art. 8d[^14] Überprüfung und Evaluation (Art. 20 Abs. 1 und 2 SpG)
+###### Art. 8d[^15] Überprüfung und Evaluation (Art. 20 Abs. 1 und 2 SpG)
 
 <sup>1</sup> Die Entwicklung der Vertretung der Sprachgemeinschaften in den Verwaltungseinheiten nach Artikel 7 Absatz 1 ist im jährlichen Reporting Personalmanagement an die parlamentarische Aufsichtskommissionen darzulegen.
 
@@ -420,7 +420,7 @@ Sie müssen bis zu den folgenden Terminen eingereicht werden:
 
 <sup>1</sup> Die Finanzhilfen werden im Rahmen der bewilligten Kredite gewährt.
 
-<sup>2</sup> Übersteigen die beantragten Finanzhilfen die verfügbaren Mittel, so erstellt das Eidgenössische Departement des Innern gestützt auf Artikel 13 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^15] eine Prioritätenordnung, nach der die Gesuche beurteilt werden.
+<sup>2</sup> Übersteigen die beantragten Finanzhilfen die verfügbaren Mittel, so erstellt das Eidgenössische Departement des Innern gestützt auf Artikel 13 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^16] eine Prioritätenordnung, nach der die Gesuche beurteilt werden.
 
 ###### Art. 29 Auszahlung der Finanzhilfen
 
@@ -446,28 +446,29 @@ Anhang
 
 I
 
-Die Verordnung vom 26. Juni 1996[^16] über Finanzhilfen für die Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur wird aufgehoben.
+Die Verordnung vom 26. Juni 1996[^17] über Finanzhilfen für die Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^17]
+…[^18]
 
 [^1]: SR 441.1
 [^2]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
-[^3]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
+[^3]: Fassung gemäss Anhang Ziff. 3 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
 [^4]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
 [^5]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
-[^6]: SR 172.220.111.3
-[^7]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
-[^8]: SR 172.220.111.3
-[^9]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
-[^10]: SR 172.220.111.3
-[^11]: Eingefügt durch Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
+[^6]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
+[^7]: SR 172.220.111.3
+[^8]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
+[^9]: SR 172.220.111.3
+[^10]: Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
+[^11]: SR 172.220.111.3
 [^12]: Eingefügt durch Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
 [^13]: Eingefügt durch Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
 [^14]: Eingefügt durch Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
-[^15]: SR 616.1
-[^16]: [AS 1996 2283]
-[^17]: Die Änderungen können unter AS 2010 2653 konsultiert werden.
+[^15]: Eingefügt durch Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
+[^16]: SR 616.1
+[^17]: [AS 1996 2283]
+[^18]: Die Änderungen können unter AS 2010 2653 konsultiert werden.
