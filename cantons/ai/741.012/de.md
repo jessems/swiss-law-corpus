@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206828/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 1. Mai 2021)
+vom 2. Juli 2019 (Stand 1. Juli 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -74,6 +74,12 @@ Parkplätze Verträge über den Betrieb der Parkplätze abschliessen und darin
 insbesondere das Bereitstellen von Infrastruktur, den Unterhalt, den Kontrolldienst und die Abgeltung der Leistungen regeln.
 2
 
+Die Eigentümerschaft von gebührenpflichtigen privaten Parkplätze kann für
+besondere Nutzergruppen von der Parkgebührerhebung gemäss diesem
+Beschluss abweichen und insbesondere pauschale Parkbewilligungen für
+ermässigte Preise vorsehen. *
+3
+
 Art. 5
 
 Pauschalbewilligungen
@@ -115,10 +121,10 @@ Kontrollschildnummer angegeben sind.
 
 Pauschalbewilligungen vermitteln keinen Anspruch auf einen Parkplatz.
 
+741.012
+
 Kanton Appenzell Innerrhoden
 Art. 8
-
-741.012
 
 Gebühren Parkplätze A
 
@@ -175,8 +181,38 @@ Die Gebühr beträgt für eine Tageskarte Fr. 5.--, für eine Monatskarte
 Fr. 50.--, für eine Saisonkarte (sechs Monate) Fr. 250.-- und für eine Jahreskarte Fr. 500.--. *
 4
 
+Art. 9a *
+1
+
+Gebühren Parkplätze C
+
+Die Gebührenplicht gilt täglich rund um die Uhr.
+
+Es werden folgende, proportional zur Parkierzeit ansteigende Gebühren erhoben:
+2
+
+1.
+2.
+3.
+4.
+3
+
+bis 90 Minuten
+bis 4 Stunden
+bis 12 Stunden
+bis 24 Stunden
+
+gratis
+Fr. 1.50 bis Fr. 3.-Fr. 3.-- bis Fr. 5.-Fr. 5.-- bis Fr. 8.--
+
+Es darf höchstens sieben Tage durchgehend parkiert werden.
+
+3
+
+741.012
 Art. 10
 
+Kanton Appenzell Innerrhoden
 Aufhebung bestehenden Rechts
 
 Der Standeskommissionsbeschluss über das gebührenpflichtige Parkieren
@@ -186,11 +222,11 @@ vom 20. Oktober 2015 wird aufgehoben.
 Art. 11
 1
 
+4
+
 Inkrafttreten
 
 Dieser Standeskommissionsbeschluss tritt am 9. Juli 2019 in Kraft.
-
-3
 
 741.012
 
@@ -257,7 +293,37 @@ Inhalt geändert
 
 2021-8
 
-4
+14.06.2022
+
+01.07.2022
+
+Art. 4 Abs. 3
+
+eingefügt
+
+2022-23
+
+14.06.2022
+
+01.07.2022
+
+Art. 9a
+
+eingefügt
+
+2022-23
+
+14.06.2022
+
+01.07.2022
+
+Anhang 741.012A1
+
+Inhalt geändert
+
+2022-23
+
+5
 
 741.012
 
@@ -284,6 +350,16 @@ Erstfassung
 
 2019-8
 
+Art. 4 Abs. 3
+
+14.06.2022
+
+01.07.2022
+
+eingefügt
+
+2022-23
+
 Art. 9 Abs. 1
 
 31.03.2020
@@ -303,6 +379,16 @@ Art. 9 Abs. 4
 geändert
 
 2020-9
+
+Art. 9a
+
+14.06.2022
+
+01.07.2022
+
+eingefügt
+
+2022-23
 
 Anhang 741.012A1
 
@@ -324,14 +410,24 @@ Inhalt geändert
 
 2021-8
 
-5
+Anhang 741.012A1
+
+14.06.2022
+
+01.07.2022
+
+Inhalt geändert
+
+2022-23
+
+6
 
 Kanton Appenzell Innerrhoden
 
 741.012-A1
 
 Anhang
-(Stand 1. Mai 2021)
+(Stand 1. Juli 2022)
 
 Parkplätze A
 Zielparkplatz, Parzelle Nr. 221, Bezirk Appenzell
@@ -354,3 +450,18 @@ Parkplatz auf der Parzelle Nr. 577, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 327, Bezirk Schwende
 
 1
+
+741.012-A1
+
+Kanton Appenzell Innerrhoden
+
+Parkplätze C
+Parkplatz auf der Parzelle Nr. 1375, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1673, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1801, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1803, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 2388, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 2387, Grundbuchkreis Rüte
+
+2
