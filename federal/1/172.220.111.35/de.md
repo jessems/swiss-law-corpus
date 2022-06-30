@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/154"
 title: "Verordnung vom 20. Februar 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien (VPABP)"
 short: "VPABP"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2013-154-20200101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2013-154-20220701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Pensionierung von Angehörigen <br>der besonderen Person
 
 (VPABP)
 
-vom 20. Februar 2013 (Stand am 1. Januar 2020)
+vom 20. Februar 2013 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -39,8 +39,8 @@ Diese Verordnung gilt für:
 - a.
   folgende Angehörige des Berufsmilitärs:
   - 1. Berufsoffizierinnen und Berufsoffiziere sowie Berufsunteroffizierinnen und Berufsunteroffiziere nach Artikel 2 Absatz 1 Buchstaben b, c und d und Absatz 2 der Verordnung des VBS vom 9. Dezember 2003[^4] über das militärische Personal (V Mil Pers),
-  - 2. Angehörige des militärischen Flugdienstes nach Artikel 2 Absatz 2 Buchstaben a Ziffer 1, b Ziffer 1 sowie c und d der Verordnung vom 19. November 2003[^5] über den militärischen Flugdienst (MFV),
-  - 3. Angehörige des militärischen Flugdienstes nach Artikel 2 Absatz 3 Buchstabe a Ziffer 1 MFV,
+  - 2.[^5] Angehörige des militärischen Flugdienstes nach Artikel 2 Absatz 2 Buchstabe a Ziffer 1 und Buchstabe c Ziffern 1, 3 und 4 der Militärflugdienstverordnung vom 18. März 2022[^6] (MFV),
+  - 3.[^7] Angehörige des militärischen Flugdienstes nach Artikel 2 Absatz 4 Buchstabe a Ziffer 1 MFV,
   - 4. hauptamtliche höhere Stabsoffizierinnen und Stabsoffiziere mit Ausnahme des Oberauditors der Armee;
 - b.
   folgende Angehörige des Grenzwachtkorps:
@@ -48,14 +48,14 @@ Diese Verordnung gilt für:
   - 2. Grenzwächterinnen und Grenzwächter mit abgeschlossener Grenzwachtgrundausbildung, die in einem Regionenkommando oder beim Kommando Grenzwachtkorps zeitlich befristete Einsätze von je höchstens fünf Jahren leisten,
   - 3. Grenzwächterinnen und Grenzwächter mit abgeschlossener Grenzwachtgrundausbildung, die in einem Regionenkommando oder beim Kommando Grenzwachtkorps einen zeitlich nicht befristeten Einsatz leisten sowie Grenzwächterinnen und Grenzwächter nach Ziffer 2, die nach dem Einsatz im Regionenkommando oder beim Kommando Grenzwachtkorps nicht mehr auf den Grenzwachtposten zurückkehren,
   - 4. Angestellte, die über keine Grenzwachtausbildung verfügen und bei den Regionenkommandos als Einsatzoffizierinnen und Einsatzoffiziere Dienst leisten;
-- c. die versetzungspflichtigen Angestellten des EDA nach Artikel 3 Buchstabe a der Verordnung des EDA vom 20. September 2002[^6] zur Bundespersonalverordnung, die an Einsatzorten mit sehr schwierigen Lebensbedingungen eingesetzt sind;
+- c. die versetzungspflichtigen Angestellten des EDA nach Artikel 3 Buchstabe a der Verordnung des EDA vom 20. September 2002[^8] zur Bundespersonalverordnung, die an Einsatzorten mit sehr schwierigen Lebensbedingungen eingesetzt sind;
 - d. das Testpilotenpersonal der armasuisse, dessen Einsätze im Flugdienst einen wesentlichen Teil der Aufgaben ausmachen.
 
-# 2. Abschnitt: Finanzierung des Altersrücktritts[^7]
+# 2. Abschnitt: Finanzierung des Altersrücktritts[^9]
 
 ###### Art. 3 Zusätzliche Beiträge des Arbeitgebers (Art. 32g Abs. 4 BPG)
 
-<sup>1</sup> Der Arbeitgeber bezahlt für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Ziffern 1–3, b Ziffern 1, 2 und 4 sowie c neben seinen reglementarischen Sparbeiträgen zusätzliche Beiträge zugunsten ihrer beruflichen Vorsorge.[^8]
+<sup>1</sup> Der Arbeitgeber bezahlt für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Ziffern 1–3, b Ziffern 1, 2 und 4 sowie c neben seinen reglementarischen Sparbeiträgen zusätzliche Beiträge zugunsten ihrer beruflichen Vorsorge.[^10]
 
 <sup>2</sup>
 
@@ -71,18 +71,18 @@ Die zusätzlichen Beiträge des Arbeitgebers werden in Prozenten des versicherte
     im Kaderplan, für angestellte Personen ab Lohnklasse 24:
     - – vom 22. bis zum 44. Lebensjahr: 2 Prozent
     - – vom 45 bis zum 65. Lebensjahr: 6 Prozent;
-- b. versetzungspflichtigen Angestellten des EDA: 10 Prozent.[^9]
+- b. versetzungspflichtigen Angestellten des EDA: 10 Prozent.[^11]
 
 <sup>3</sup>
 
-Die zusätzlichen Arbeitgeberbeiträge werden auf dem versicherten Verdienst nach Artikel 20 des Vorsorgereglements vom 15. Juni 2007[^10] für die Angestellten und Rentenbeziehenden des Bundes bezahlt. Der versicherte Verdienst berechnet sich auf der Grundlage:
+Die zusätzlichen Arbeitgeberbeiträge werden auf dem versicherten Verdienst nach Artikel 20 des Vorsorgereglements vom 15. Juni 2007[^12] für die Angestellten und Rentenbeziehenden des Bundes bezahlt. Der versicherte Verdienst berechnet sich auf der Grundlage:
 
-- a. des nach den Artikeln 36, 39 und 40 der Bundespersonalverordnung vom 3. Juli 2001[^11] (BPV) festgesetzten Lohnes;
+- a. des nach den Artikeln 36, 39 und 40 der Bundespersonalverordnung vom 3. Juli 2001[^13] (BPV) festgesetzten Lohnes;
 - b. des Ortszuschlags nach Artikel 43 oder 114 Absatz 2 Buchstabe d BPV;
 - c. des Teuerungsausgleichs nach Artikel 44 Absatz 2 Buchstaben a, b, e und f oder 114 Absatz 2 Buchstabe e BPV;
 - d. der Funktionszulagen nach Artikel 46 oder 114 Absatz 2 Buchstabe f BPV;
 - e. der Sonderzulagen nach Artikel 48 oder 115 Buchstabe e BPV;
-- f. der Arbeitsmarktzulage nach Artikel 50.[^12]
+- f. der Arbeitsmarktzulage nach Artikel 50.[^14]
 
 ###### Art. 4 Wegfall der zusätzlichen Beiträge des Arbeitgebers
 
@@ -91,18 +91,18 @@ Die zusätzlichen Arbeitgeberbeiträge werden auf dem versicherten Verdienst nac
 Die zusätzlichen Beiträge des Arbeitgebers entfallen für:
 
 - a.
-  die Angehörigen des Berufsmilitärs nach Artikel 2 Buchstabe a Ziffern 1–3, sobald sie:[^13]
+  die Angehörigen des Berufsmilitärs nach Artikel 2 Buchstabe a Ziffern 1–3, sobald sie:[^15]
   - 1. aus ihrer Funktion ausscheiden,
   - 2. in die Lohnklasse 30 oder höher eingereiht werden, oder
-  - 3.[^14] auf eine nichtmilitärische Stelle (Art. 17 Abs. 3 V Mil Pers[^15]) versetzt werden,
-  - 4.[^16] …
+  - 3.[^16] auf eine nichtmilitärische Stelle (Art. 17 Abs. 3 V Mil Pers[^17]) versetzt werden,
+  - 4.[^18] …
 - b.
   die Angehörigen des Grenzwachtkorps nach Artikel 2 Buchstabe b Ziffern 1, 2 und 4, sobald:
   - 1. sie aus ihrer Funktion ausscheiden,
   - 2. ein Einsatz auf dem Regionenkommando oder beim Kommando Grenzwachtkorps fünf Jahre überschreitet, oder
   - 3. sie in die Lohnklasse 30 oder höher eingereiht werden;
 - c.
-  die versetzungspflichtigen Angestellten des EDA nach Artikel 2 Buchstabe c, sobald:[^17]
+  die versetzungspflichtigen Angestellten des EDA nach Artikel 2 Buchstabe c, sobald:[^19]
   - 1. sie aus ihrer Funktion ausscheiden,
   - 2. sie den Einsatzort mit sehr schwierigen Lebensbedingungen dauernd verlassen,
   - 3. die Einsatzdauer an Einsatzorten mit sehr schwierigen Lebensbedingungen insgesamt 15 Jahre überschreitet, oder
@@ -110,15 +110,15 @@ Die zusätzlichen Beiträge des Arbeitgebers entfallen für:
 
 <sup>2</sup> Wenn die Voraussetzungen nach Absatz 1 erfüllt sind, werden die zusätzlichen Beiträge des Arbeitgebers noch bis zum Ende des Monats bezahlt.
 
-###### Art. 5[^18]
+###### Art. 5[^20]
 
-###### Art. 6[^19] Finanzierung der Überbrückungsrente
+###### Art. 6[^21] Finanzierung der Überbrückungsrente
 
-<sup>1</sup> Für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a, b und d finanziert der Arbeitgeber die Überbrückungsrente nach Artikel 88*f* BPV[^20].
+<sup>1</sup> Für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a, b und d finanziert der Arbeitgeber die Überbrückungsrente nach Artikel 88*f* BPV[^22].
 
 <sup>2</sup> Für versetzungspflichtige Angestellte des EDA finanziert der Arbeitgeber die Überbrückungsrente nach Artikel 88*f* BPV, sofern die angestellte Person insgesamt mindestens fünf Jahre an Orten mit schwierigen Lebensbedingungen eingesetzt war.
 
-###### Art. 6a[^21] Kompensationstage
+###### Art. 6a[^23] Kompensationstage
 
 <sup>1</sup>
 
@@ -137,17 +137,17 @@ Folgende Angehörige des Berufsmilitärs erhalten 7 Kompensationstage pro Jahr:
 
 ###### Art. 7 Änderung bisherigen Rechts
 
-…[^22]
+…[^24]
 
 ###### Art. 8 Übergangsbestimmungen zur Anwendung des bisherigen Rechts
 
 <sup>1</sup>
 
-Die Artikel 33–34*a,* 88*g*–88*j* und 116*c* BPV[^23] gelten weiterhin für:
+Die Artikel 33–34*a,* 88*g*–88*j* und 116*c* BPV[^25] gelten weiterhin für:
 
 - a.
   folgende Angehörige des Berufsmilitärs:
-  - 1. Berufsoffizierinnen und Berufsoffiziere sowie Berufsunteroffizierinnen und Berufsunteroffiziere nach Artikel 33 Absatz 1 Buchstabe a BPV und Angehörige des militärischen Flugdienstes nach Artikel 2 Absatz 2 Buchstaben a Ziffer 1, b Ziffer 1 sowie c und d der Verordnung vom 19. November 2003[^24] über den militärischen Flugdienst, die beim Inkrafttreten dieser Verordnung das 53. Altersjahr vollendet haben,
+  - 1. Berufsoffizierinnen und Berufsoffiziere sowie Berufsunteroffizierinnen und Berufsunteroffiziere nach Artikel 33 Absatz 1 Buchstabe a BPV und Angehörige des militärischen Flugdienstes nach Artikel 2 Absatz 2 Buchstaben a Ziffer 1, b Ziffer 1 sowie c und d der Verordnung vom 19. November 2003[^26] über den militärischen Flugdienst, die beim Inkrafttreten dieser Verordnung das 53. Altersjahr vollendet haben,
   - 2. Testpilotenpersonal der armasuisse nach Artikel 33 Absatz 2 Buchstabe b BPV, die beim Inkrafttreten dieser Verordnung das 57. Altersjahr vollendet haben;
 - b. Angehörige des Grenzwachtkorps nach Artikel 33 Absatz 1 Buchstabe b BPV, die beim Inkrafttreten dieser Verordnung das 53. Altersjahr vollendet haben.
 
@@ -155,38 +155,38 @@ Die Artikel 33–34*a,* 88*g*–88*j* und 116*c* BPV[^23] gelten weiterhin für:
 
 <sup>3</sup> Die Angestellten nach den Absätzen 1 und 2, die nach dem bisherigen Recht pensioniert werden, erhalten keine zusätzlichen Beiträge des Arbeitgebers.
 
-###### Art. 8a[^25] Übergangsbestimmung zur Rückerstattung von bezahlten AHV‑Beiträgen
+###### Art. 8a[^27] Übergangsbestimmung zur Rückerstattung von bezahlten AHV‑Beiträgen
 
-<sup>1</sup> Angehörigen des Berufsmilitärs und des Grenzwachtkorps nach Artikel 8 Absatz 1 Buchstabe a Ziffer 1 und Buchstabe b sowie den hauptamtlichen höheren Staboffizieren im Range eines Brigadiers nach Artikel 8 Absatz 2 werden die seit dem 1. Januar 2009 während des Vorruhestandsurlaubs (Art. 34 BPV[^26]) als Nichterwerbstätige bezahlten Beiträge nach Artikel 28–30 der Verordnung vom 31. Oktober 1947[^27] über die Alters- und Hinterlassenenversicherung vom Arbeitgeber zurückerstattet.
+<sup>1</sup> Angehörigen des Berufsmilitärs und des Grenzwachtkorps nach Artikel 8 Absatz 1 Buchstabe a Ziffer 1 und Buchstabe b sowie den hauptamtlichen höheren Staboffizieren im Range eines Brigadiers nach Artikel 8 Absatz 2 werden die seit dem 1. Januar 2009 während des Vorruhestandsurlaubs (Art. 34 BPV[^28]) als Nichterwerbstätige bezahlten Beiträge nach Artikel 28–30 der Verordnung vom 31. Oktober 1947[^29] über die Alters- und Hinterlassenenversicherung vom Arbeitgeber zurückerstattet.
 
 <sup>2</sup> Die Höhe der Rückerstattungen entspricht den von der Eidgenössischen Ausgleichskasse rechtskräftig verfügten und in Rechnung gestellten Beträgen. Die Rückerstattungen erfolgen ohne Zins.
 
 <sup>3</sup> Die Rückerstattungen werden durch das jeweils zuständige Departement vorgenommen; die Beträge werden dessen Personalkredit belastet.
 
-###### Art. 9 Übergangsbestimmungen zur Überführung in die besonderen <br>Vorsorgepläne[^28]
+###### Art. 9 Übergangsbestimmungen zur Überführung in die besonderen <br>Vorsorgepläne[^30]
 
 <sup>1</sup> Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Ziffern 1 und 2 sowie b und c, die das nach Artikel 8 Absatz 1 erforderliche Altersjahr noch nicht vollendet haben oder die das Gesuch nach Artikel 8 Absatz 2 nicht eingereicht haben, erhalten auf ihrem Altersguthaben eine vom Arbeitgeber finanzierte einmalige Gutschrift.
 
 <sup>2</sup>
 
-Die Gutschrift berechnet sich als Produkt aus dem durchschnittlichen versicherten Verdienst während der bis zum Inkrafttreten dieser Verordnung anrechenbaren Dienstjahre, dem Prozentsatz nach Artikel 3 Absatz 2 und:[^29]
+Die Gutschrift berechnet sich als Produkt aus dem durchschnittlichen versicherten Verdienst während der bis zum Inkrafttreten dieser Verordnung anrechenbaren Dienstjahre, dem Prozentsatz nach Artikel 3 Absatz 2 und:[^31]
 
-- a.[^30] der Anzahl Dienstjahre nach abgeschlossener Grundausbildung in einer Funktion als Angehörige des Berufsmilitärs nach Artikel 2 Buchstabe a Ziffern 1 und 2 oder des Grenzwachtkorps nach Artikel 2 Buchstabe b Ziffern 1, 2 und 4; oder
-- b. der Anzahl gewichteter Aufenthaltsjahre nach Anhang 1 Ziffer 3 der Verordnung des EDA vom 20. September 2002[^31] zur Bundespersonalverordnung, die sich aus der Hälfte von höchstens 396 Indexpunkten ergibt, die die versetzungspflichtigen Angestellten des EDA und die Angehörigen des Rotationspersonals der DEZA gesamthaft erworben haben.
+- a.[^32] der Anzahl Dienstjahre nach abgeschlossener Grundausbildung in einer Funktion als Angehörige des Berufsmilitärs nach Artikel 2 Buchstabe a Ziffern 1 und 2 oder des Grenzwachtkorps nach Artikel 2 Buchstabe b Ziffern 1, 2 und 4; oder
+- b. der Anzahl gewichteter Aufenthaltsjahre nach Anhang 1 Ziffer 3 der Verordnung des EDA vom 20. September 2002[^33] zur Bundespersonalverordnung, die sich aus der Hälfte von höchstens 396 Indexpunkten ergibt, die die versetzungspflichtigen Angestellten des EDA und die Angehörigen des Rotationspersonals der DEZA gesamthaft erworben haben.
 
 <sup>3</sup> Die nach Absatz 2 Buchstabe a ermittelten Dienstjahre werden auf das nächste volle Jahr und die gewichteten Aufenthaltsjahre nach Absatz 2 Buchstabe b werden auf den nächsten vollen Monat aufgerundet und an die Einsatzdauer nach Artikel 4 Absatz 1 Buchstabe c Ziffer 3 angerechnet.
 
-<sup>4</sup> Angehörige der besonderen Personalkategorien, die wegen ihrer Einreihung oder Funktion keine zusätzlichen Beiträge des Arbeitgebers erlangen können, erhalten die Gutschrift nach den Absätzen 2 und 3. Der Berechnung des durchschnittlichen versicherten Verdienstes werden die Lohnklasse und der Ortszuschlag vor der Beförderung oder dem Funktionswechsel nach Artikel 4 Absatz 1 Buchstabe a, höchstens jedoch die Lohnklasse 29 zugrunde gelegt. Massgebend für die Berechnung ist maximal der Höchstbetrag der Lohnklasse 29 und des entsprechenden Ortszuschlages am 30. Juni 2013.[^32]
+<sup>4</sup> Angehörige der besonderen Personalkategorien, die wegen ihrer Einreihung oder Funktion keine zusätzlichen Beiträge des Arbeitgebers erlangen können, erhalten die Gutschrift nach den Absätzen 2 und 3. Der Berechnung des durchschnittlichen versicherten Verdienstes werden die Lohnklasse und der Ortszuschlag vor der Beförderung oder dem Funktionswechsel nach Artikel 4 Absatz 1 Buchstabe a, höchstens jedoch die Lohnklasse 29 zugrunde gelegt. Massgebend für die Berechnung ist maximal der Höchstbetrag der Lohnklasse 29 und des entsprechenden Ortszuschlages am 30. Juni 2013.[^34]
 
-<sup>5</sup> Als Dienstjahre nach abgeschlossener Grundausbildung für die Berechnung der Gutschrift gelten für höhere Stabsoffizierinnen und Stabsoffiziere die Dienstjahre als Berufsoffizierin, Berufsoffizier, Berufsmilitärpilotin oder Berufsmilitärpilot, während derer sie höchstens in der Lohnklasse 29 eingereiht waren.[^33]
+<sup>5</sup> Als Dienstjahre nach abgeschlossener Grundausbildung für die Berechnung der Gutschrift gelten für höhere Stabsoffizierinnen und Stabsoffiziere die Dienstjahre als Berufsoffizierin, Berufsoffizier, Berufsmilitärpilotin oder Berufsmilitärpilot, während derer sie höchstens in der Lohnklasse 29 eingereiht waren.[^35]
 
-###### Art. 9a[^34] Übergangsbestimmungen zur Änderung vom 10. April 2019
+###### Art. 9a[^36] Übergangsbestimmungen zur Änderung vom 10. April 2019
 
 <sup>1</sup> Für Angehörige der besonderen Personalkategorien nach Artikel 2, die vor dem 1. Januar 2020 das 50. Altersjahr oder 23 Dienstjahre vollendet haben, gilt weiterhin das bisherige Recht.
 
 <sup>2</sup> Für Personen, die spätestens seit dem 30. April 2019 Angehörige der besonderen Personalkategorien nach Artikel 2 sind und vor dem 1. Januar 2020 weder das 50. Altersjahr noch 23 Dienstjahre vollendet haben, gilt bis zum 31. Dezember 2019 das bisherige Recht.
 
-<sup>3</sup> Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a und d, die vor dem 1. Januar 2020 das 50. Altersjahr oder 23 Dienstjahre vollendet haben, können bis zum 30. November 2019 bei der zuständigen Stelle nach Artikel 2 BPV[^35] schriftlich die Unterstellung unter das neue Recht ab dem 1. Januar 2020 verlangen.
+<sup>3</sup> Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a und d, die vor dem 1. Januar 2020 das 50. Altersjahr oder 23 Dienstjahre vollendet haben, können bis zum 30. November 2019 bei der zuständigen Stelle nach Artikel 2 BPV[^37] schriftlich die Unterstellung unter das neue Recht ab dem 1. Januar 2020 verlangen.
 
 <sup>4</sup> Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a, b und d, die vor dem 1. Januar 2020 weder das 50. Altersjahr noch 23 Dienstjahre vollendet haben, erhalten auf ihrem Altersguthaben eine vom Arbeitgeber finanzierte einmalige Gutschrift in Abhängigkeit ihrer Dienstjahre gemäss Anhang.
 
@@ -196,7 +196,7 @@ Die Gutschrift berechnet sich als Produkt aus dem durchschnittlichen versicherte
 
 ###### Art. 10 Übergangsbestimmungen für das zivile Flugdienstpersonal
 
-<sup>1</sup> Zivile Transportpilotinnen und Transportpiloten des Lufttransportdienstes des Bundes nach Artikel 33 Absatz 2 Buchstabe b BPV[^36] und Angehörige des zivilen Flugdienstpersonals des Bundesamtes für Zivilluftfahrt nach Artikel 33 Absatz 2 Buchstaben c BPV, die beim Inkrafttreten dieser Verordnung das 50., aber noch nicht das 55. Altersjahr vollendet haben, erhalten für jedes Dienstjahr im zivilen Flugdienst einen Dreiunddreissigstel des letzten Jahreslohnes. Angefangene Dienstjahre im zivilen Flugdienst werden auf ein ganzes Jahr aufgerundet.
+<sup>1</sup> Zivile Transportpilotinnen und Transportpiloten des Lufttransportdienstes des Bundes nach Artikel 33 Absatz 2 Buchstabe b BPV[^38] und Angehörige des zivilen Flugdienstpersonals des Bundesamtes für Zivilluftfahrt nach Artikel 33 Absatz 2 Buchstaben c BPV, die beim Inkrafttreten dieser Verordnung das 50., aber noch nicht das 55. Altersjahr vollendet haben, erhalten für jedes Dienstjahr im zivilen Flugdienst einen Dreiunddreissigstel des letzten Jahreslohnes. Angefangene Dienstjahre im zivilen Flugdienst werden auf ein ganzes Jahr aufgerundet.
 
 <sup>2</sup> Angestellte nach Absatz 1, die beim Inkrafttreten dieser Verordnung das 55. Altersjahr vollendet haben, erhalten die Abfindung nach Artikel 88*h* BPV, die sie bei der Pensionierung mit Vollendung des 62. Altersjahres erhalten hätten. Zusätzlich erhalten sie den Arbeitgeberanteil an der Überbrückungsrente nach Artikel 88*f* BPV, den der Arbeitgeber bei Beginn der Altersrente übernommen hätte.
 
@@ -251,35 +251,37 @@ Anhang
 [^2]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
 [^3]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019, Bst. a Ziff. 3 in Kraft seit 1. Jan. 2020 (AS 2019 1235).
 [^4]: SR 172.220.111.310.2
-[^5]: SR 512.271
-[^6]: SR 172.220.111.343.3
-[^7]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
-[^8]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1235).
+[^5]: Fassung gemäss Anhang 2 Ziff. 1 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^6]: SR 512.271
+[^7]: Fassung gemäss Anhang 2 Ziff. 1 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^8]: SR 172.220.111.343.3
 [^9]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
-[^10]: SR 172.220.141.1
-[^11]: SR 172.220.111.3
-[^12]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Juli 2013 (AS 2014 2171).
-[^13]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1235).
-[^14]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-[^15]: SR 172.220.111.310.2
-[^16]: Eingefügt durch Ziff. I der V vom 7. Juni 2013 (AS 2013 1613). Aufgehoben durch Anhang 2 Ziff. 2 der V vom 20. Juni 2014, mit Wirkung seit 1. Juli 2013 (AS 2014 2171).
-[^17]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
-[^18]: Aufgehoben durch Ziff. I der V vom 10. April 2019, mit Wirkung seit 1. Mai 2019 (AS 2019 1235).
+[^10]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1235).
+[^11]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
+[^12]: SR 172.220.141.1
+[^13]: SR 172.220.111.3
+[^14]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Juli 2013 (AS 2014 2171).
+[^15]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1235).
+[^16]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+[^17]: SR 172.220.111.310.2
+[^18]: Eingefügt durch Ziff. I der V vom 7. Juni 2013 (AS 2013 1613). Aufgehoben durch Anhang 2 Ziff. 2 der V vom 20. Juni 2014, mit Wirkung seit 1. Juli 2013 (AS 2014 2171).
 [^19]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
-[^20]: SR 172.220.111.3
-[^21]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019, Abs. 1 Bst. b in Kraft seit 1. Jan. 2020 (AS 2019 1235).
-[^22]: Die Änderung kann unter AS 2013 771 konsultiert werden.
-[^23]: AS 2007 2871, 2008 2181, 2009 6417, 2010 2649 5793
-[^24]: SR 512.271
-[^25]: Eingefügt durch Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4519).
-[^26]: AS 2009 6417, 2013 771
-[^27]: SR 831.101
-[^28]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-[^29]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-[^30]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Juli 2013 (AS 2014 2171).
-[^31]: SR 172.220.111.343.3
-[^32]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-[^33]: Eingefügt durch Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-[^34]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
-[^35]: SR 172.220.111.3
-[^36]: AS 2007 2871
+[^20]: Aufgehoben durch Ziff. I der V vom 10. April 2019, mit Wirkung seit 1. Mai 2019 (AS 2019 1235).
+[^21]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
+[^22]: SR 172.220.111.3
+[^23]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019, Abs. 1 Bst. b in Kraft seit 1. Jan. 2020 (AS 2019 1235).
+[^24]: Die Änderung kann unter AS 2013 771 konsultiert werden.
+[^25]: AS 2007 2871; 2008 2181; 2009 6417; 2010 2649, 5793
+[^26]: SR 512.271
+[^27]: Eingefügt durch Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4519).
+[^28]: AS 2009 6417; 2013 771
+[^29]: SR 831.101
+[^30]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+[^31]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+[^32]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Juli 2013 (AS 2014 2171).
+[^33]: SR 172.220.111.343.3
+[^34]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+[^35]: Eingefügt durch Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+[^36]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1235).
+[^37]: SR 172.220.111.3
+[^38]: AS 2007 2871
