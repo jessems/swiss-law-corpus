@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214008/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.1
 Gesetz zur Ausführung der Bundesgesetzgebung über den
 Strassenverkehr (AGSVG)
-vom 12.11.1981 (Fassung in Kraft getreten am 01.01.2022)
+vom 12.11.1981 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG) und
@@ -42,8 +42,7 @@ Staatsrat
 Der Staatsrat hat folgende Befugnisse:
 a) er gibt die Stellungnahme oder das Einverständnis des Kantons oder
 macht in dessen Namen Vorschläge in den Fällen nach Bundesgesetzgebung; wenn nötig befragt er die betroffenen Gemeinden;
-b) er ernennt die Mitglieder der in den Artikeln 8 und 10 dieses Gesetzes
-vorgesehenen Kommissionen;
+b) er ernennt die Mitglieder der in Artikel 10 dieses Gesetzes vorgesehenen Kommission;
 
 1
 
@@ -52,7 +51,6 @@ vorgesehenen Kommissionen;
 Strassenverkehr – G
 
 c)
-
 d)
 e)
 
@@ -60,7 +58,6 @@ f)
 g)
 h)
 i)
-
 j)
 
 er beschliesst den Tarif der Gebühren im Strassenverkehr und jenen der
@@ -87,8 +84,8 @@ nicht einer anderen Behörde die Zuständigkeit überträgt.
 Art. 4
 Amt für Strassenverkehr und Schifffahrt
 1
-Das Amt für Strassenverkehr und Schifffahrt ist die zuständige Behörde für
-die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.
+Das Amt für Strassenverkehr und Schifffahrt (das Amt) ist die zuständige
+Behörde für die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.
 2
 Diesbezüglich umfasst sein Aufgabenbereich:
 a) die Erteilung der Führerausweise und der Lernfahrausweise;
@@ -96,7 +93,6 @@ b) die Aushändigung und den Entzug der Fahrzeugausweise und der
 Kontrollschilder;
 c) die Erteilung und den Entzug der Fahrlehrerausweise;
 d) die Neuprüfung und die Nachprüfungen der Fahrzeuge.
-
 1)
 
 Heute: Sicherheits-, Justiz- und Sportdirektion.
@@ -107,12 +103,25 @@ Heute: Sicherheits-, Justiz- und Sportdirektion.
 
 Strassenverkehr – G
 
+Es ist ausserdem zuständig für folgende Massnahmen:
+a) Verwarnungen im Strassenverkehr;
+b) die Verpflichtung zum Besuch der Verkehrserziehungskurse;
+c) die Verweigerung oder den Entzug des Führerausweises oder Lernfahrausweises;
+d) das Verbot, ein Fahrrad oder ein Fuhrwerk zu benützen;
+e) das Verbot, einen ausländischen oder internationalen Führerausweis zu
+benützen;
+f)
+das Verbot, Motorfahrräder, fahrzeugähnliche Geräte oder Fahrzeuge,
+für die kein Führerausweis erforderlich ist, zu benützen;
+g) alle übrigen administrativen Massnahmen nach der eidgenössischen
+oder kantonalen Strassenverkehrsgesetzgebung.
+3
 Es übt zudem alle Aufgaben und Zuständigkeiten aus, die ihm durch die
 Ausführungsbestimmungen zu diesem Gesetz übertragen werden.
 4
 Die Organisation und die Verwaltung des Amtes werden in einem
 Spezialgesetz geregelt.
-3
+2a
 
 Art. 5
 Für die Strassen zuständige Direktion
@@ -131,7 +140,18 @@ Die Oberamtmänner üben die Kompetenzen aus, die ihnen durch dieses Gesetz und 
 2
 Sie sind zuständig, die Verwendung von Lautsprechern auf Fahrzeugen zu
 bewilligen. Bei Lautsprecherwerbung auf einer Fahrt durch mehrere Bezirke
-ist jedoch das Amt für Strassenverkehr und Schifffahrt zuständig.
+ist jedoch das Amt zuständig.
+
+2)
+
+Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
+
+3
+
+781.1
+
+Strassenverkehr – G
+
 Art. 7
 Gendarmerie
 1
@@ -144,35 +164,9 @@ Sie erlässt die zeitlich beschränkten Vorschriften über Verbot, Einschränkun
 Sie übt zudem die Aufgaben und Zuständigkeiten aus, die ihr durch das
 Bundesrecht und die Ausführungsbestimmungen zu diesem Gesetz übertragen werden.
 Art. 8
-Kommission für administrative Massnahmen
-1
-Die Kommission für administrative Massnahmen ist zuständig für die Entscheide über:
-a) die Verweigerung oder den Entzug des Führer- oder Lernfahrausweises;
-2)
 
-Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
+…
 
-3
-
-781.1
-
-Strassenverkehr – G
-
-b)
-c)
-
-das Verbot, ein Fahrrad oder ein Fuhrwerk zu benützen;
-das Verbot, einen ausländischen oder internationalen Führerausweis zu
-benützen.
-2
-Die Kommission setzt sich aus einem Präsidenten, einem stellvertretenden
-Präsidenten und acht Mitgliedern zusammen. Sie tagt mit drei Mitgliedern.
-3
-Die Kommission wird vom Direktor des Amtes für Strassenverkehr und
-Schifffahrt oder vom Vorsteher des Rechtsdiensts dieses Amtes präsidiert.
-Das Sekretariat wird von diesem Amt geführt.
-4
-Der Staatsrat regelt die Organisation und die Arbeitsweise der Kommission.
 Art. 9
 
 …
@@ -200,14 +194,18 @@ Reglement und unterbreiten es zur Genehmigung der in Artikel 3 genannten Direkti
 Sinne des Artikels 25 der Verordnung vom 6. Mai 1981 über die
 Arbeits- und Ruhezeit der Führer von leichten Motorwagen zum
 gewerbsmässigen Personentransport vorsehen;
-b) sie bewilligen die in Artikel 20 der Verkehrsregelnverordnung vom
-13. November 1962 vorgesehenen Ausnahmen;
-c) sie üben die anderen Aufgaben aus, die ihnen durch die Ausführungsbestimmungen dieses Gesetzes zukommen.
 4
 
 781.1
 
 Strassenverkehr – G
+
+b)
+c)
+
+sie bewilligen die in Artikel 20 der Verkehrsregelnverordnung vom
+13. November 1962 vorgesehenen Ausnahmen;
+sie üben die anderen Aufgaben aus, die ihnen durch die Ausführungsbestimmungen dieses Gesetzes zukommen.
 
 4 Beschwerden
 Art. 12
@@ -215,8 +213,15 @@ Grundsatz
 1
 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
 2
-Insbesondere kann gegen Entscheide der Kommission für administrative
-Massnahmen beim Kantonsgericht Beschwerde erhoben werden.
+…
+3
+Bei Verwarnungen, Entzügen und Verboten, deren Dauer den gesetzlichen
+Untergrenzen gemäss SVG entspricht, kann das Amt jedoch direkt einen mit
+Einsprache anfechtbaren Entscheid erlassen.
+4
+Wer von einem Entscheid im Sinne von Absatz 3 betroffen ist, hat das
+Recht, beim Amt innert 30 Tagen ab Erhalt des Entscheids eine schriftliche
+und begründete Einsprache einzureichen.
 Art. 13
 
 …
@@ -239,6 +244,13 @@ Art. 17
 Kompetenz im Allgemeinen
 1
 Zuwiderhandlungen werden unter Vorbehalt der nachfolgenden Bestimmungen nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
+
+5
+
+781.1
+
+Strassenverkehr – G
+
 Art. 18
 Kompetenz des Oberamtmannes
 1
@@ -252,13 +264,6 @@ Zuteilung der Kompetenz
 1
 Wenn mehrere Personen in einen Unfall verwickelt sind und verschiedene
 Strafbehörden für sie zuständig sind, so werden alle der für die schwerste Zuwiderhandlung zuständigen Behörde unterstellt.
-
-5
-
-781.1
-
-Strassenverkehr – G
-
 Art. 20
 Beibehaltung der Zuständigkeit
 1
@@ -296,6 +301,11 @@ Art. 25
 Art. 26
 
 …
+6
+
+781.1
+
+Strassenverkehr – G
 
 7 Schluss- und Übergangsbestimmungen
 Art. 27
@@ -315,7 +325,7 @@ Datum seines Inkrafttretens fest. 3)
 
 Datum des Inkrafttretens: 1. September 1982 (StRB 16.03.1982).
 
-6
+7
 
 781.1
 
@@ -477,7 +487,7 @@ geändert
 geändert
 geändert
 
-7
+8
 
 Inkrafttreten
 01.09.1982
@@ -600,6 +610,14 @@ Beschluss
 06.10.2021
 06.10.2021
 06.10.2021
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
 
 Berührtes Element
 Art. 19
@@ -615,6 +633,14 @@ Art. 23
 Art. 24
 Art. 25
 Art. 26
+Art. 2 Abs. 1, b)
+Art. 4 Abs. 1
+Art. 4 Abs. 2a
+Art. 6 Abs. 2
+Art. 8
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
 
 Änderungstyp
 geändert
@@ -630,6 +656,14 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2011
@@ -645,6 +679,14 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Quelle (ASF seit 2002)
 2010_066
@@ -660,6 +702,14 @@ Quelle (ASF seit 2002)
 2021_120
 2021_120
 2021_120
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
 
 Inkrafttreten
 01.09.1982
@@ -671,29 +721,21 @@ Inkrafttreten
 01.04.1987
 01.01.1992
 01.01.1999
+01.07.2022
 01.01.1999
 01.01.2003
 01.01.2003
 01.01.1997
 01.01.1999
+01.07.2022
+01.07.2022
 01.01.1999
 01.01.2003
 01.04.1987
 01.01.1999
 01.01.2003
+01.07.2022
 01.01.1992
-01.01.1999
-01.01.1992
-01.01.1999
-01.01.2011
-01.01.1999
-01.01.1999
-01.01.2003
-01.01.1999
-01.01.2003
-01.01.1992
-01.01.1992
-01.01.2008
 
 Quelle (ASF seit 2002)
 BL/AGS 1981 f 279 / d 279
@@ -705,29 +747,21 @@ BL/AGS 1998 f 103 / d 105
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 103 / d 105
+2022_037
 BL/AGS 1998 f 103 / d 105
 2002_120
 2002_120
 BL/AGS 1996 f 219 / d 222
 BL/AGS 1998 f 103 / d 105
+2022_037
+2022_037
 BL/AGS 1998 f 103 / d 105
 2002_120
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1998 f 103 / d 105
 2002_120
+2022_037
 BL/AGS 1990 f 477 / d 485
-BL/AGS 1998 f 103 / d 105
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 103 / d 105
-2010_066
-BL/AGS 1998 f 103 / d 105
-BL/AGS 1998 f 103 / d 105
-2002_120
-BL/AGS 1998 f 103 / d 105
-2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2008_001
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -740,29 +774,21 @@ Art. 1 Abs. 1
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 1, b)
 Art. 3
 Art. 3
 Art. 3
 Art. 4
 Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2a
 Art. 5
 Art. 5
 Art. 6
 Art. 6
 Art. 6
+Art. 6 Abs. 2
 Art. 7
-Art. 7
-Art. 8
-Art. 8
-Art. 8
-Art. 9
-Art. 10
-Art. 10
-Art. 11
-Art. 11
-Abschnitt 4
-Art. 12
-Art. 12
 
 Änderungstyp
 Grunderlass
@@ -781,15 +807,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -808,36 +826,44 @@ Beschluss
 06.11.1986
 25.09.1991
 17.02.1998
+24.03.2022
 17.02.1998
 14.11.2002
 14.11.2002
 07.05.1996
 17.02.1998
+24.03.2022
+24.03.2022
 17.02.1998
 14.11.2002
 06.11.1986
 17.02.1998
 14.11.2002
+24.03.2022
 15.11.1990
-17.02.1998
-25.09.1991
-17.02.1998
-31.05.2010
-17.02.1998
-17.02.1998
-14.11.2002
-17.02.1998
-14.11.2002
-25.09.1991
-25.09.1991
-08.01.2008
 
-8
+9
 
 781.1
 
 Strassenverkehr – G
 Berührtes Element
+Art. 7
+Art. 8
+Art. 8
+Art. 8
+Art. 8
+Art. 9
+Art. 10
+Art. 10
+Art. 11
+Art. 11
+Abschnitt 4
+Art. 12
+Art. 12
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
 Art. 13
 Art. 13
 Art. 14
@@ -872,6 +898,22 @@ Art. 26
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -904,6 +946,22 @@ geändert
 aufgehoben
 
 Beschluss
+17.02.1998
+25.09.1991
+17.02.1998
+31.05.2010
+24.03.2022
+17.02.1998
+17.02.1998
+14.11.2002
+17.02.1998
+14.11.2002
+25.09.1991
+25.09.1991
+08.01.2008
+24.03.2022
+24.03.2022
+24.03.2022
 25.09.1991
 17.02.1998
 25.09.1991
@@ -936,9 +994,25 @@ Beschluss
 07.02.1996
 06.10.2021
 
-9
+10
 
 Inkrafttreten
+01.01.1999
+01.01.1992
+01.01.1999
+01.01.2011
+01.07.2022
+01.01.1999
+01.01.1999
+01.01.2003
+01.01.1999
+01.01.2003
+01.01.1992
+01.01.1992
+01.01.2008
+01.07.2022
+01.07.2022
+01.07.2022
 01.01.1992
 01.01.1999
 01.01.1992
@@ -972,6 +1046,22 @@ Inkrafttreten
 01.01.2022
 
 Quelle (ASF seit 2002)
+BL/AGS 1998 f 103 / d 105
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1998 f 103 / d 105
+2010_066
+2022_037
+BL/AGS 1998 f 103 / d 105
+BL/AGS 1998 f 103 / d 105
+2002_120
+BL/AGS 1998 f 103 / d 105
+2002_120
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2008_001
+2022_037
+2022_037
+2022_037
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 103 / d 105
 BL/AGS 1991 f 448 / d 455

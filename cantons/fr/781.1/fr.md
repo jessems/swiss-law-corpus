@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214008/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.1
 Loi d'application de la législation fédérale sur la circulation
 routière (LALCR)
-du 12.11.1981 (version entrée en vigueur le 01.01.2022)
+du 12.11.1981 (version entrée en vigueur le 01.07.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) et
@@ -45,8 +45,7 @@ Le Conseil d'Etat a les attributions suivantes:
 a) il donne le préavis ou l'accord du canton ou fait des propositions au
 nom de celui-ci dans les cas prévus par la législation fédérale; il
 consulte s'il y a lieu les communes intéressées;
-b) il nomme les membres des commissions prévues aux articles 8 et 10 de
-la présente loi;
+b) il nomme les membres de la commission prévue à l'article 10 de la présente loi;
 c) il arrête le tarif des émoluments dus en matière de circulation routière et
 celui des taxes à percevoir pour l'utilisation accrue des routes par des
 transports spéciaux;
@@ -63,7 +62,6 @@ f)
 g)
 h)
 i)
-
 j)
 
 il peut édicter des prescriptions complémentaires de la législation fédérale, notamment au sens de l'article 106 al. 3 LCR;
@@ -90,8 +88,8 @@ la présente loi ou ses dispositions d'exécution à une autre autorité.
 Art. 4
 Office de la circulation et de la navigation
 1
-L'Office de la circulation et de la navigation est l'autorité d'admission des
-personnes et des véhicules à la circulation routière.
+L'Office de la circulation et de la navigation (ci-après: l'Office) est l'autorité
+d'admission des personnes et des véhicules à la circulation routière.
 2
 A ce titre, il procède notamment:
 a) à la délivrance des permis de conduire et d'élèves conducteurs;
@@ -99,12 +97,12 @@ b) à la délivrance et au retrait des permis de circulation et des plaques de
 contrôle;
 c) à la délivrance et au retrait des permis de moniteurs de conduite;
 d) à l'expertise et aux contrôles subséquents des véhicules.
-3
-Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par
-les dispositions d'exécution de la présente loi.
-4
-L'organisation et la gestion de l'Office sont régies par une loi spéciale.
-
+2a
+Il est également compétent pour prononcer les mesures suivantes:
+a) les avertissements en matière de circulation routière;
+b) l'obligation de suivre un cours d'éducation routière;
+c) le refus ou le retrait du permis de conduire ou d'élève conducteur;
+d) l'interdiction de conduire un cycle ou un véhicule à traction animale;
 1)
 
 Actuellement: Direction de la sécurité, de la justice et du sport.
@@ -115,6 +113,19 @@ Actuellement: Direction de la sécurité, de la justice et du sport.
 
 Circulation routière – L
 
+e)
+
+l'interdiction de faire usage d'un permis de conduire étranger ou international;
+f)
+l'interdiction de circuler avec des cyclomoteurs, engins assimilés à un
+véhicule ou encore des véhicules pour lesquels un permis de conduire
+n'est pas nécessaire;
+g) toutes les autres mesures administratives découlant de la législation fédérale ou cantonale sur la circulation routière.
+3
+Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par
+les dispositions d'exécution de la présente loi.
+4
+L'organisation et la gestion de l'Office sont régies par une loi spéciale.
 Art. 5
 Direction en charge des routes
 1
@@ -131,7 +142,8 @@ Les préfets exercent les compétences qui leur sont attribuées par la présent
 loi et ses dispositions d'exécution.
 2
 Ils sont compétents pour accorder l'autorisation d'utiliser des haut-parleurs
-montés sur des véhicules automobiles. L'Office de la circulation et de la navigation est toutefois compétent lorsque la publicité se fait en une même tournée dans plusieurs districts.
+montés sur des véhicules automobiles. L'Office est toutefois compétent
+lorsque la publicité se fait en une même tournée dans plusieurs districts.
 Art. 7
 Gendarmerie
 1
@@ -146,17 +158,9 @@ d'autres travaux touchant au domaine public des routes.
 Elle exerce en outre les tâches et les compétences qui lui sont attribuées par
 le droit fédéral et par les dispositions d'exécution de la présente loi.
 Art. 8
-Commission des mesures administratives
-1
-La commission des mesures administratives est compétente pour prononcer:
-a) le refus ou le retrait du permis de conduire ou d'élève conducteur;
-b) l'interdiction de conduire un cycle ou un véhicule à traction animale;
-c) l'interdiction de faire usage d'un permis de conduire étranger ou international.
-2
-La Commission est composée d'un président, d'un président suppléant et de
-huit membres. Elle siège à trois membres.
-
 2)
+
+…
 
 Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de
 l'environnement.
@@ -166,13 +170,6 @@ l'environnement.
 781.1
 
 Circulation routière – L
-
-La Commission est présidée par le directeur de l'Office de la circulation et
-de la navigation ou le chef de son service juridique. Son secrétariat est assumé par cet Office.
-4
-Le Conseil d'Etat fixe les règles d'organisation et de fonctionnement de la
-Commission.
-3
 
 Art. 9
 
@@ -204,13 +201,6 @@ décide sur le préavis du Service des communes; le règlement peut prévoir des
 b) elles accordent les exceptions prévues à l'article 20 de l'ordonnance du
 13 novembre 1962 sur les règles de la circulation routière;
 c) elles exercent les autres tâches qui leur sont déléguées par les dispositions d'exécution de la présente loi.
-
-4
-
-781.1
-
-Circulation routière – L
-
 4
 
 Recours
@@ -221,8 +211,20 @@ Principe
 Les décisions prises en application de la présente loi sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
 2
-En particulier, les décisions de la Commission des mesures administratives
-peuvent faire l'objet d'un recours au Tribunal cantonal.
+…
+Toutefois, l'Office peut rendre directement une décision avec voie de réclamation dans les cas d'avertissements ou de retraits ou interdictions dont la durée correspond aux seuils minimaux légaux prévus par la LCR.
+3
+
+4
+
+781.1
+
+Circulation routière – L
+
+Quiconque est atteint par une décision au sens de l'alinéa 3 a le droit de déposer une réclamation écrite et motivée auprès de l'Office dans un délai de
+30 jours dès réception de la décision querellée.
+4
+
 Art. 13
 
 …
@@ -265,13 +267,6 @@ Attraction de compétence
 1
 Lorsque plusieurs personnes sont impliquées dans un accident et qu'elles relèvent de différentes autorités pénales, elles sont toutes déférées à l'autorité
 compétente pour connaître de l'infraction la plus grave.
-
-5
-
-781.1
-
-Circulation routière – L
-
 Art. 20
 Maintien de compétence
 1
@@ -279,6 +274,12 @@ Lorsque l'autorité compétente pour connaître de l'infraction la plus grave a
 été régulièrement saisie, elle reste compétente pour connaître du cas, même si
 l'infraction devait se révéler moins grave par la suite et entrer de ce fait dans
 la compétence d'une autre autorité.
+5
+
+781.1
+
+Circulation routière – L
+
 Art. 21
 Mesures probatoires
 1
@@ -619,6 +620,14 @@ Elément touché
 06.10.2021
 06.10.2021
 06.10.2021
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
+24.03.2022
 
 Art. 18
 Art. 19
@@ -634,6 +643,14 @@ Art. 23
 Art. 24
 Art. 25
 Art. 26
+Art. 2 al. 1, b)
+Art. 4 al. 1
+Art. 4 al. 2a
+Art. 6 al. 2
+Art. 8
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 4
 
 Type de
 modification
@@ -651,6 +668,14 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -668,6 +693,14 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Source (ROF depuis 2002)
 
@@ -682,26 +715,18 @@ vigueur
 01.04.1987
 01.01.1992
 01.01.1999
+01.07.2022
 01.01.1999
 01.01.2003
 01.01.2003
 01.01.1997
 01.01.1999
+01.07.2022
+01.07.2022
 01.01.1999
 01.01.2003
 01.04.1987
 01.01.1999
-01.01.2003
-01.01.1992
-01.01.1999
-01.01.1992
-01.01.1999
-01.01.2011
-01.01.1999
-01.01.1999
-01.01.2003
-01.01.1999
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -719,6 +744,14 @@ Source (ROF depuis 2002)
 2021_120
 2021_120
 2021_120
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
+2022_037
 
 Tableau des modifications – Par article
 Elément touché
@@ -731,26 +764,18 @@ Art. 1 al. 1
 Art. 2
 Art. 2
 Art. 2
+Art. 2 al. 1, b)
 Art. 3
 Art. 3
 Art. 3
 Art. 4
 Art. 4
+Art. 4 al. 1
+Art. 4 al. 2a
 Art. 5
 Art. 5
 Art. 6
 Art. 6
-Art. 6
-Art. 7
-Art. 7
-Art. 8
-Art. 8
-Art. 8
-Art. 9
-Art. 10
-Art. 10
-Art. 11
-Art. 11
 
 Type de
 modification
@@ -770,15 +795,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
+introduit
 modifié
 modifié
 modifié
@@ -794,26 +811,18 @@ Adoption
 06.11.1986
 25.09.1991
 17.02.1998
+24.03.2022
 17.02.1998
 14.11.2002
 14.11.2002
 07.05.1996
 17.02.1998
+24.03.2022
+24.03.2022
 17.02.1998
 14.11.2002
 06.11.1986
 17.02.1998
-14.11.2002
-15.11.1990
-17.02.1998
-25.09.1991
-17.02.1998
-31.05.2010
-17.02.1998
-17.02.1998
-14.11.2002
-17.02.1998
-14.11.2002
 
 8
 
@@ -826,34 +835,42 @@ BL/AGS 1998 f 103 / d 105
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 103 / d 105
+2022_037
 BL/AGS 1998 f 103 / d 105
 2002_120
 2002_120
 BL/AGS 1996 f 219 / d 222
 BL/AGS 1998 f 103 / d 105
+2022_037
+2022_037
 BL/AGS 1998 f 103 / d 105
 2002_120
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1998 f 103 / d 105
-2002_120
-BL/AGS 1990 f 477 / d 485
-BL/AGS 1998 f 103 / d 105
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 103 / d 105
-2010_066
-BL/AGS 1998 f 103 / d 105
-BL/AGS 1998 f 103 / d 105
-2002_120
-BL/AGS 1998 f 103 / d 105
-2002_120
 
 781.1
 
 Circulation routière – L
 Elément touché
+Art. 6
+Art. 6 al. 2
+Art. 7
+Art. 7
+Art. 8
+Art. 8
+Art. 8
+Art. 8
+Art. 9
+Art. 10
+Art. 10
+Art. 11
+Art. 11
 Section 4
 Art. 12
 Art. 12
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 4
 Art. 13
 Art. 13
 Art. 14
@@ -892,6 +909,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+modifié
 abrogé
 modifié
 abrogé
@@ -924,9 +957,25 @@ modifié
 abrogé
 
 Adoption
+14.11.2002
+24.03.2022
+15.11.1990
+17.02.1998
+25.09.1991
+17.02.1998
+31.05.2010
+24.03.2022
+17.02.1998
+17.02.1998
+14.11.2002
+17.02.1998
+14.11.2002
 25.09.1991
 25.09.1991
 08.01.2008
+24.03.2022
+24.03.2022
+24.03.2022
 25.09.1991
 17.02.1998
 25.09.1991
@@ -963,9 +1012,25 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2003
+01.07.2022
+01.01.1992
+01.01.1999
+01.01.1992
+01.01.1999
+01.01.2011
+01.07.2022
+01.01.1999
+01.01.1999
+01.01.2003
+01.01.1999
+01.01.2003
 01.01.1992
 01.01.1992
 01.01.2008
+01.07.2022
+01.07.2022
+01.07.2022
 01.01.1992
 01.01.1999
 01.01.1992
@@ -999,9 +1064,25 @@ vigueur
 01.01.2022
 
 Source (ROF depuis 2002)
+2002_120
+2022_037
+BL/AGS 1990 f 477 / d 485
+BL/AGS 1998 f 103 / d 105
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1998 f 103 / d 105
+2010_066
+2022_037
+BL/AGS 1998 f 103 / d 105
+BL/AGS 1998 f 103 / d 105
+2002_120
+BL/AGS 1998 f 103 / d 105
+2002_120
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2008_001
+2022_037
+2022_037
+2022_037
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 103 / d 105
 BL/AGS 1991 f 448 / d 455
