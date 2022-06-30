@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/27760/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
 
 480.11
 Règlement sur les affaires culturelles (RAC)
-du 10.12.2007 (version entrée en vigueur le 01.10.2019)
+du 10.12.2007 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 24 mai 1991 sur les affaires culturelles (LAC);
@@ -124,9 +124,8 @@ Toute demande de subvention doit être adressée au Service de la culture (ciapr
 d'un budget détaillé et d'un plan de financement. Le requérant ou la requérante a l'obligation de fournir, sur demande, tous les autres renseignements et
 pièces justificatives nécessaires.
 2
-La Direction de l'instruction publique, de la culture et du sport (ci-après: la
-Direction) est compétente pour décider de l'octroi de la subvention demandée
-ou d'une partie seulement de celle-ci.
+La Direction de la formation et des affaires culturelles (ci-après: la Direction) est compétente pour décider de l'octroi de la subvention demandée ou
+d'une partie seulement de celle-ci.
 2bis
 La Direction peut arrêter des dispositions particulières en matière d'octroi
 de subventions sous la forme de directives.
@@ -335,7 +334,6 @@ président ou sa présidente l'estime nécessaire. Elle doit être convoquée si
 trois de ses membres en font la demande.
 3
 Elle ne peut prendre de décisions que si la majorité de ses membres est présente. Les délibérations font l'objet d'un procès-verbal.
-
 7
 
 480.11
@@ -520,10 +518,13 @@ Programme «sports-arts-formation»
 
 Art. 34a But et organisation
 1
-L'Etat met en œuvre un programme «sports-arts-formation», piloté par le
-Service du sport, permettant aux jeunes artistes de talent de concilier leur formation scolaire et la pratique d'un art de haut niveau.
+L'Etat met en œuvre un programme «sports-arts-formation», coordonné par
+le Service du sport, lequel gère un guichet unique pour les artistes et sportifs
+et sportives de talent (ci-après: le guichet), permettant aux jeunes artistes de
+talent de concilier leur formation scolaire et la pratique d'un art de haut niveau.
 2
-La Direction détermine la procédure d'admission, les mesures ainsi que l'organisation du programme.
+La Direction détermine, en concertation avec la Direction de la sécurité, de
+la justice et du sport, la procédure d'admission, les mesures ainsi que l'organisation du programme.
 3
 Les mesures scolaires du programme ressortissent à la législation scolaire.
 Art. 34b Conditions d'admission
@@ -532,40 +533,41 @@ Le programme est, en principe, réservé aux élèves du degré secondaire, prat
 2
 Peuvent être admis au programme les jeunes artistes de talent qui remplissent en outre les conditions suivantes:
 a) être affiliés à une formation préprofessionnelle reconnue par la Direction;
-b) avoir atteint un haut niveau artistique selon les critères fixés par le Service de la culture;
-c) exercer leur art à concurrence de dix heures de pratique hebdomadaires
-au minimum;
+
 11
 
 480.11
 
 Affaires culturelles – R
 
+b)
+c)
 d)
 e)
 
+avoir atteint un haut niveau artistique selon les critères fixés par le Service de la culture;
+exercer leur art à concurrence de dix heures de pratique hebdomadaires
+au minimum;
 présenter des résultats scolaires suffisants;
 attester un suivi médical.
 
 Art. 34c Demande
 1
-La demande doit être adressée au Service du sport jusqu'au 15 février précédant l'année scolaire suivante.
+La demande doit être adressée au guichet jusqu'au 15 février précédant l'année scolaire suivante. Le Service du sport la transmet au Conservatoire à bref
+délai.
 2
-Après avoir consulté le Service de la culture, le Service du sport examine si
-toutes les conditions de l'article 34b sont remplies et transmet son préavis à la
-direction d'école compétente.
+Le Conservatoire examine si toutes les conditions de l'article 34b sont remplies et transmet son préavis à la direction d'école compétente.
 Art. 34d Décision
 1
-La direction de l'école décide de l'admission d'un ou d'une élève au programme, en tenant compte du préavis du Service du sport.
+La direction de l'école décide de l'admission d'un ou d'une élève au programme, en tenant compte du préavis du Conservatoire et transmet une copie
+au Service du sport.
 2
 Elle est habilitée à conclure une convention avec la personne admise, fixant
 les mesures convenues, les devoirs spécifiques relatifs au suivi scolaire et à la
 pratique de l'art ainsi que les conséquences possibles de leur inobservation.
 3
-La décision d'admission au programme n'est valable que pour la durée d'une
-année scolaire et peut être renouvelée, le cas échéant, si les conditions fixées
-par l'article 34b sont remplies et si les engagements de la convention ont été
-pleinement respectés.
+La décision d'admission au programme et les mesures scolaires ne sont valables que pour la durée d'une année scolaire et peuvent être renouvelées, le
+cas échéant, si les conditions fixées par l'article 34b sont remplies et si les engagements de la convention ont été pleinement respectés.
 Art. 34e
 
 Prise en charge de frais d'écolage dans un autre canton – Conditions
@@ -578,11 +580,6 @@ Peuvent bénéficier d'une aide selon l'alinéa 1 les jeunes artistes de talent 
 remplissent en outre les conditions suivantes:
 a) être affiliés à une formation préprofessionnelle reconnue par la Direction;
 b) avoir atteint un haut niveau artistique selon les critères fixés par le Service de la culture;
-c) exercer leur art à concurrence de dix heures de pratique hebdomadaires
-au minimum;
-d) présenter des résultats scolaires suffisants;
-e) remplir les conditions d'admission du canton de domicile et du canton
-d'accueil pour le degré scolaire correspondant;
 
 12
 
@@ -590,13 +587,17 @@ d'accueil pour le degré scolaire correspondant;
 
 Affaires culturelles – R
 
-f)
-g)
-h)
+c)
 
+exercer leur art à concurrence de dix heures de pratique hebdomadaires
+au minimum;
+d) présenter des résultats scolaires suffisants;
+e) remplir les conditions d'admission du canton de domicile et du canton
+d'accueil pour le degré scolaire correspondant;
+f)
 être domiciliés légalement dans le canton de Fribourg depuis deux ans;
-attester un suivi médical;
-démontrer que leurs possibilités financières ou celles de leurs parents,
+g) attester un suivi médical;
+h) démontrer que leurs possibilités financières ou celles de leurs parents,
 de leur conjoint ou conjointe ou de leur partenaire enregistré-e et
 d'autres personnes légalement tenues à leur entretien ne suffisent pas à
 couvrir les frais d'écolage dans un autre canton.
@@ -606,11 +607,10 @@ Art. 34f
 
 Prise en charge de frais d'écolage dans un autre canton – Demande
 1
-La demande doit être adressée au Service du sport, jusqu'au 15 février précédant l'année scolaire suivante.
+La demande doit être adressée au guichet, jusqu'au 15 février précédant l'année scolaire suivante. Le Service du sport la transmet au Conservatoire à bref
+délai.
 2
-Après avoir consulté le Service de la culture, le Service du sport examine si
-toutes les conditions de l'article 34e sont remplies et transmet son préavis à la
-Direction.
+Le Conservatoire examine si toutes les conditions de l'article 34e sont remplies et transmet son préavis à la Direction.
 Art. 34g
 
 Prise en charge de frais d'écolage dans un autre canton – Décision
@@ -619,10 +619,22 @@ La Direction décide du principe et du montant de la prise en charge des frais
 d'écolage dans un autre canton.
 2
 Le montant de l'aide ne peut pas dépasser les contributions cantonales fixées
-par les conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un canton autre que celui de domicile pour le degré scolaire et la filière de formation correspondants.
+par les conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un canton autre que celui de domicile pour le degré scolaire et la filière de formation correspondants, y compris lorsque le
+canton d'accueil n'est pas conventionné.
+2a
+A défaut de convention scolaire avec le canton d'accueil, les frais d'écolage
+dans un autre canton sont pris en charge par le biais du Fonds cantonal de la
+culture.
 3
 La décision de participation aux frais d'écolage n'est valable que pour la durée d'une année solaire et peut être renouvelée, le cas échéant, si toutes les
 conditions de l'article 34e sont remplies.
+
+13
+
+480.11
+
+Affaires culturelles – R
+
 3
 
 Dispositions finales
@@ -636,7 +648,7 @@ Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er janvier 2008.
 
-13
+14
 
 480.11
 
@@ -667,6 +679,17 @@ Elément touché
 24.09.2019
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
 
 Acte
 Art. 15
@@ -689,6 +712,17 @@ Art. 34d
 Art. 34e
 Art. 34f
 Art. 34g
+Art. 8 al. 2
+Art. 34a al. 1
+Art. 34a al. 2
+Art. 34c al. 1
+Art. 34c al. 2
+Art. 34d al. 1
+Art. 34d al. 3
+Art. 34f al. 1
+Art. 34f al. 2
+Art. 34g al. 2
+Art. 34g al. 2a
 
 Type de
 modification
@@ -713,6 +747,17 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -737,6 +782,17 @@ vigueur
 01.10.2019
 01.10.2019
 01.10.2019
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Source (ROF depuis 2002)
 
@@ -745,23 +801,12 @@ vigueur
 01.01.2008
 01.07.2017
 01.01.2011
+01.07.2022
 01.01.2011
 01.01.2011
 01.09.2012
 01.07.2010
 01.10.2011
-01.06.2019
-01.06.2019
-01.10.2019
-01.07.2010
-01.01.2011
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
 
 Source (ROF depuis 2002)
 
@@ -786,29 +831,29 @@ Source (ROF depuis 2002)
 2019_077
 2019_077
 2019_077
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 4a
 Art. 8
+Art. 8 al. 2
 Art. 11
 Art. 12
 Art. 12
 Art. 15
 Art. 15
-Art. 15 al. 1, e)
-Art. 15 al. 1, f)
-Art. 15 al. 1, g)
-Art. 18
-Art. 25
-Section 2.9
-Art. 34a
-Art. 34b
-Art. 34c
-Art. 34d
-Art. 34e
-Art. 34f
 
 Type de
 modification
@@ -820,28 +865,86 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
 modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
 Adoption
 10.12.2007
 27.06.2017
 22.02.2011
+04.07.2022
 22.02.2011
 22.02.2011
 02.07.2012
 21.09.2010
 13.09.2011
+
+15
+
+2007_119
+2017_058
+2011_016
+2022_087
+2011_016
+2011_016
+2012_063
+2010_097
+2011_073
+
+480.11
+
+Affaires culturelles – R
+Elément touché
+Art. 15 al. 1, e)
+Art. 15 al. 1, f)
+Art. 15 al. 1, g)
+Art. 18
+Art. 25
+Section 2.9
+Art. 34a
+Art. 34a al. 1
+Art. 34a al. 2
+Art. 34b
+Art. 34c
+Art. 34c al. 1
+Art. 34c al. 2
+Art. 34d
+Art. 34d al. 1
+Art. 34d al. 3
+Art. 34e
+Art. 34f
+Art. 34f al. 1
+Art. 34f al. 2
+Art. 34g
+Art. 34g al. 2
+Art. 34g al. 2a
+
+Type de
+modification
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+
+Adoption
 28.05.2019
 28.05.2019
 24.09.2019
@@ -849,53 +952,72 @@ Adoption
 22.02.2011
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
+24.09.2019
+04.07.2022
+04.07.2022
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
 24.09.2019
+04.07.2022
+04.07.2022
 
-14
-
-2007_119
-2017_058
-2011_016
-2011_016
-2011_016
-2012_063
-2010_097
-2011_073
-2019_037
-2019_037
-2019_077
-2010_097
-2011_016
-2019_077
-2019_077
-2019_077
-2019_077
-2019_077
-2019_077
-2019_077
-
-480.11
-
-Affaires culturelles – R
-Elément touché
-Art. 34g
-
-Type de
-modification
-introduit
-
-Adoption
-24.09.2019
-
-15
+16
 
 Entrée en
 vigueur
+01.06.2019
+01.06.2019
 01.10.2019
+01.07.2010
+01.01.2011
+01.10.2019
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.07.2022
+01.07.2022
 
 Source (ROF depuis 2002)
+2019_037
+2019_037
 2019_077
+2010_097
+2011_016
+2019_077
+2019_077
+2022_087
+2022_087
+2019_077
+2019_077
+2022_087
+2022_087
+2019_077
+2022_087
+2022_087
+2019_077
+2019_077
+2022_087
+2022_087
+2019_077
+2022_087
+2022_087

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/27760/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
 
 480.11
 Reglement über die kulturellen Angelegenheiten (KAR)
-vom 10.12.2007 (Fassung in Kraft getreten am 01.10.2019)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. Mai 1991 über die kulturellen Angelegenheiten (KAG);
@@ -118,8 +118,8 @@ einem detaillierten Kostenvoranschlag und einem Finanzierungsplan an das
 Amt für Kultur (das Amt) gerichtet werden. Wer ein Gesuch stellt, muss auf
 Verlangen alle weiteren Auskünfte und die erforderlichen Belege einreichen.
 2
-Die Direktion für Erziehung, Kultur und Sport (die Direktion) entscheidet,
-ob die beantragte Subvention ganz oder teilweise gewährt wird.
+Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion)
+entscheidet, ob die beantragte Subvention ganz oder teilweise gewährt wird.
 2bis
 Die Direktion kann für die Gewährung von Subventionen besondere Bestimmungen in Form von Weisungen erlassen.
 3
@@ -484,7 +484,6 @@ Kulturelle Angelegenheiten – R
 b)
 c)
 d)
-
 e)
 
 Der Betrag für die Kunst am Bau entspricht höchstens 1 % der gesamten voraussichtlichen Bau- oder Renovationskosten.
@@ -507,12 +506,10 @@ Förderprogramm «Sport-Kunst-Ausbildung»
 
 Art. 34a Zweck und Organisation
 1
-Der Staat schafft ein Förderprogramm «Sport-Kunst-Ausbildung» unter der
-Leitung des Amts für Sport, das jungen Kunsttalenten erlauben soll, ihre
-schulische Ausbildung mit der Ausübung einer Kunst auf hohem Niveau zu
-verbinden.
+Der Staat schafft ein Förderprogramm «Sport-Kunst-Ausbildung», das vom
+Amt koordiniert wird und das jungen Kunsttalenten erlauben soll, ihre schulische Ausbildung mit der Ausübung einer Kunst auf hohem Niveau zu verbinden; das Amt betreibt dafür eine zentrale Anlaufstelle für Sport- und Kunsttalente (die zentrale Anlaufstelle).
 2
-Die Direktion legt das Zulassungsverfahren, die Massnahmen und die Organisation des Förderprogramms fest.
+Die Direktion legt in Absprache mit der Sicherheits-, Justiz- und Sportdirektion das Zulassungsverfahren, die Massnahmen und die Organisation des Förderprogramms fest.
 3
 Die schulischen Massnahmen des Förderprogramms werden in der Schulgesetzgebung geregelt.
 Art. 34b Zulassungsbedingungen
@@ -524,38 +521,42 @@ Zum Förderprogramm zugelassen werden können junge Kunsttalente, sofern sie aus
 a) Sie absolvieren einen von der Direktion anerkannten berufsvorbereitenden Bildungsgang.
 b) Sie erreichen das erforderliche künstlerische Leistungsniveau nach den
 vom Amt für Kultur festgelegten Kriterien.
-c) Sie üben ihre Kunst während mindestens zehn Stunden pro Woche aus.
 11
 
 480.11
 
 Kulturelle Angelegenheiten – R
 
+c)
 d)
 e)
 
+Sie üben ihre Kunst während mindestens zehn Stunden pro Woche aus.
 Sie erzielen genügende Schulresultate.
 Sie werden nachweislich medizinisch betreut.
 
 Art. 34c Gesuch
 1
-Das Gesuch muss jeweils bis zum 15. Februar vor Beginn des folgenden
-Schuljahres an das Amt für Sport gerichtet werden.
+Das Gesuch ist jeweils bis zum 15. Februar vor Beginn des folgenden
+Schuljahres an die zentrale Anlaufstelle zu richten. Das Amt für Sport leitet
+es innert kurzer Frist an das Konservatorium weiter.
 2
-Nach Rücksprache mit dem Amt für Kultur prüft das Amt für Sport, ob alle
-Voraussetzungen gemäss Artikel 34b erfüllt sind, und teilt seine Stellungnahme der zuständigen Schuldirektion mit.
+Das Konservatorium prüft, ob alle Voraussetzungen gemäss Artikel 34b erfüllt sind, und teilt seine Stellungnahme der zuständigen Schuldirektion mit.
 Art. 34d Entscheid
 1
 Die Schuldirektion entscheidet unter Berücksichtigung der Stellungnahme
-des Amtes für Sport über die Zulassung einer Schülerin oder eines Schülers
-zum Förderprogramm.
+des Konservatoriums über die Zulassung einer Schülerin oder eines Schülers
+zum Förderprogramm und lässt dem Amt für Sport eine Kopie des Entscheids zukommen.
 2
 Sie kann mit der zugelassenen Person eine Vereinbarung abschliessen, in
 der die vorgesehenen Massnahmen, die besonderen Pflichten beim Schulbesuch und bei der Ausübung der Kunst sowie die möglichen Folgen einer
 Missachtung dieser Pflichten festgelegt werden.
 3
-Der Entscheid über die Zulassung zum Programm ist nur für ein Schuljahr
-gültig und kann gegebenenfalls verlängert werden, wenn alle Voraussetzungen gemäss Artikel 34b erfüllt sind und die Verpflichtungen der Vereinbarung vollumfänglich eingehalten wurden.
+Der Entscheid über die Zulassung zum Programm und die schulischen
+Massnahmen sind nur für ein Schuljahr gültig. Sie können gegebenenfalls
+verlängert werden, wenn alle Voraussetzungen gemäss Artikel 34b erfüllt
+sind und die Verpflichtungen der Vereinbarung vollumfänglich eingehalten
+wurden.
 Art. 34e
 
 Übernahme von Schulkosten in einem anderen Kanton – Voraussetzungen
@@ -569,17 +570,19 @@ a) Sie absolvieren einen von der Direktion anerkannten berufsvorbereitenden Bild
 b) Sie erreichen das erforderliche künstlerische Leistungsniveau nach den
 vom Amt für Kultur festgelegten Kriterien.
 c) Sie üben ihre Kunst während mindestens zehn Stunden pro Woche aus.
-d) Sie erzielen genügende Schulresultate.
-e) Sie erfüllen die Zulassungsvoraussetzungen des Wohnsitzkantons und
-des Aufnahmekantons für die entsprechende Schulstufe.
 12
 
 480.11
 
 Kulturelle Angelegenheiten – R
 
-f)
+d)
+e)
 
+Sie erzielen genügende Schulresultate.
+Sie erfüllen die Zulassungsvoraussetzungen des Wohnsitzkantons und
+des Aufnahmekantons für die entsprechende Schulstufe.
+f)
 Sie haben ihren gesetzlichen Wohnsitz seit zwei Jahren im Kanton Freiburg.
 g) Sie werden nachweislich medizinisch betreut.
 h) Die finanziellen Möglichkeiten der gesuchstellenden Person, ihrer Eltern, ihres Ehegatten oder ihrer Ehegattin, ihres eingetragenen Partners
@@ -590,11 +593,11 @@ Vorbehalten sind die besonderen Bestimmungen der regionalen und interkantonalen 
 Wohnsitzkantons.
 Art. 34f Übernahme von Schulkosten in einem anderen Kanton – Gesuch
 1
-Das Gesuch muss jeweils bis zum 15. Februar vor Beginn des folgenden
-Schuljahres an das Amt für Sport gerichtet werden.
+Das Gesuch ist jeweils bis zum 15. Februar vor Beginn des folgenden
+Schuljahres an die zentrale Anlaufstelle zu richten. Das Amt für Sport leitet
+es innert kurzer Frist an das Konservatorium weiter.
 2
-Nach Rücksprache mit dem Amt für Kultur prüft das Amt für Sport, ob alle
-Voraussetzungen gemäss Artikel 34e erfüllt sind, und teilt seine Stellungnahme der Direktion mit.
+Das Konservatorium prüft, ob alle Voraussetzungen gemäss Artikel 34e erfüllt sind, und teilt seine Stellungnahme der Direktion mit.
 Art. 34g
 
 Übernahme von Schulkosten in einem anderen Kanton – Entscheid
@@ -602,11 +605,22 @@ Art. 34g
 Die Direktion entscheidet über den Grundsatz der Beitragsleistung und die
 Höhe des Beitrags an die Schulkosten in einem anderen Kanton.
 2
-Der Beitrag darf die Kantonsbeiträge für die entsprechende Schulstufe oder
-den entsprechenden Ausbildungsgang, die in den regionalen und interkantonalen Schulvereinbarungen für den Schulbesuch ausserhalb des Wohnkantons festgelegt werden, nicht überschreiten.
+Der Beitrag darf die in den regionalen und interkantonalen Schulvereinbarungen für den Schulbesuch ausserhalb des Wohnkantons festgelegten
+Kantonsbeiträge für die entsprechende Schulstufe oder den entsprechenden
+Ausbildungsgang nicht überschreiten, auch dann, wenn mit dem Aufnahmekanton keine Vereinbarung abgeschlossen wurde.
+2a
+Wenn mit dem Aufnahmekanton keine Schulvereinbarung abgeschlossen
+wurde, übernimmt der kantonale Kulturfonds die Schulkosten in einem anderen Kanton.
 3
 Der Entscheid über die Beitragsleistung an die Schulkosten ist nur für ein
 Schuljahr gültig und kann gegebenenfalls verlängert werden, wenn alle Voraussetzungen gemäss Artikel 34e erfüllt sind.
+
+13
+
+480.11
+
+Kulturelle Angelegenheiten – R
+
 3 Schlussbestimmungen
 Art. 35
 Aufhebung bisherigen Rechts
@@ -616,7 +630,8 @@ Art. 36
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2008 in Kraft.
-13
+
+14
 
 480.11
 
@@ -644,6 +659,17 @@ Beschluss
 24.09.2019
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
 
 Berührtes Element
 Erlass
@@ -667,6 +693,17 @@ Art. 34d
 Art. 34e
 Art. 34f
 Art. 34g
+Art. 8 Abs. 2
+Art. 34a Abs. 1
+Art. 34a Abs. 2
+Art. 34c Abs. 1
+Art. 34c Abs. 2
+Art. 34d Abs. 1
+Art. 34d Abs. 3
+Art. 34f Abs. 1
+Art. 34f Abs. 2
+Art. 34g Abs. 2
+Art. 34g Abs. 2a
 
 Änderungstyp
 Grunderlass
@@ -690,6 +727,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.01.2008
@@ -713,6 +761,17 @@ Inkrafttreten
 01.10.2019
 01.10.2019
 01.10.2019
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Quelle (ASF seit 2002)
 2007_119
@@ -736,11 +795,23 @@ Quelle (ASF seit 2002)
 2019_077
 2019_077
 2019_077
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
+2022_087
 
 Inkrafttreten
 01.01.2008
 01.07.2017
 01.01.2011
+01.07.2022
 01.01.2011
 01.01.2011
 01.09.2012
@@ -748,22 +819,12 @@ Inkrafttreten
 01.10.2011
 01.06.2019
 01.06.2019
-01.10.2019
-01.07.2010
-01.01.2011
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
 
 Quelle (ASF seit 2002)
 2007_119
 2017_058
 2011_016
+2022_087
 2011_016
 2011_016
 2012_063
@@ -771,23 +832,13 @@ Quelle (ASF seit 2002)
 2011_073
 2019_037
 2019_037
-2019_077
-2010_097
-2011_016
-2019_077
-2019_077
-2019_077
-2019_077
-2019_077
-2019_077
-2019_077
-2019_077
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 4a
 Art. 8
+Art. 8 Abs. 2
 Art. 11
 Art. 12
 Art. 12
@@ -795,17 +846,6 @@ Art. 15
 Art. 15
 Art. 15 Abs. 1, e)
 Art. 15 Abs. 1, f)
-Art. 15 Abs. 1, g)
-Art. 18
-Art. 25
-Abschnitt 2.9
-Art. 34a
-Art. 34b
-Art. 34c
-Art. 34d
-Art. 34e
-Art. 34f
-Art. 34g
 
 Änderungstyp
 Grunderlass
@@ -816,17 +856,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -834,6 +864,7 @@ Beschluss
 10.12.2007
 27.06.2017
 22.02.2011
+04.07.2022
 22.02.2011
 22.02.2011
 02.07.2012
@@ -841,22 +872,125 @@ Beschluss
 13.09.2011
 28.05.2019
 28.05.2019
+
+15
+
+480.11
+
+Kulturelle Angelegenheiten – R
+Berührtes Element
+Art. 15 Abs. 1, g)
+Art. 18
+Art. 25
+Abschnitt 2.9
+Art. 34a
+Art. 34a Abs. 1
+Art. 34a Abs. 2
+Art. 34b
+Art. 34c
+Art. 34c Abs. 1
+Art. 34c Abs. 2
+Art. 34d
+Art. 34d Abs. 1
+Art. 34d Abs. 3
+Art. 34e
+Art. 34f
+Art. 34f Abs. 1
+Art. 34f Abs. 2
+Art. 34g
+Art. 34g Abs. 2
+Art. 34g Abs. 2a
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+Beschluss
 24.09.2019
 21.09.2010
 22.02.2011
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
+24.09.2019
+04.07.2022
+04.07.2022
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
 24.09.2019
-24.09.2019
+04.07.2022
+04.07.2022
 
-14
+16
 
-480.11
+Inkrafttreten
+01.10.2019
+01.07.2010
+01.01.2011
+01.10.2019
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.10.2019
+01.07.2022
+01.07.2022
+01.10.2019
+01.07.2022
+01.07.2022
 
-Kulturelle Angelegenheiten – R
-
-15
+Quelle (ASF seit 2002)
+2019_077
+2010_097
+2011_016
+2019_077
+2019_077
+2022_087
+2022_087
+2019_077
+2019_077
+2022_087
+2022_087
+2019_077
+2022_087
+2022_087
+2019_077
+2019_077
+2022_087
+2022_087
+2019_077
+2022_087
+2022_087
