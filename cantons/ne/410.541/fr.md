@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.541"
 title: "Arrêté concernant l'éducation routière"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208628/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11777"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant l'éducation routière
 
 Etat au
-25 mai 2021
+1er juillet 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière1);
@@ -36,9 +36,9 @@ assure les mesures de coordination nécessaires.
 
 Définition
 
-Art. 2 1L'éducation routière comprend l'ensemble des mesures visant à donner
-aux enfants une instruction théorique et pratique destinée à les protéger contre
-les dangers de la route.
+Art. 25) 1L'éducation routière comprend l'ensemble des mesures visant à
+donner aux jeunes une instruction théorique et pratique destinée à les protéger
+contre les dangers de la route.
 2
 
 L'éducation routière complète les programmes d'enseignement des écoles
@@ -46,20 +46,17 @@ publiques.
 Champ
 d'application
 
-Art. 3 L'éducation routière concerne les écoles enfantines, les écoles primaires
-et secondaires et, cas échéant, les écoles suivant la scolarité obligatoire.
+Art. 36) L'éducation routière concerne l’école obligatoire et, cas échéant, les
+écoles suivant la scolarité obligatoire.
 
 Responsabilité
 
-Art. 45) 1Le Département de la formation, de la digitalisation et des sports (ciaprès: le département) est chargé de la responsabilité générale de l'éducation
+Art. 47) 1Le Département de la formation, de la digitalisation et des sports8) (ciaprès: le département) est chargé de la responsabilité générale de l'éducation
 routière.
 2
 
-A cet effet, il collabore avec:
-
-– la brigade scolaire de la gendarmerie;
-– les brigades scolaires des polices des villes;
-– les polices locales des autres communes.
+A cet effet, il collabore avec la police de la circulation et les services de sécurité
+des communes.
 3
 
 Il prend les mesures de coordination qui s'imposent.
@@ -69,7 +66,10 @@ RLN VII 1088
 2) RSN 410.10; actuellement L du 28 mars 1984
 3) RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
 4) RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
-5) Dans tout le texte, désignation du département a été adaptée en application de l'article 12 de
+5) Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1 er juillet 2022
+6) Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1 er juillet 2022
+7) Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1 er juillet 2022
+8) Dans tout le texte, désignation du département a été adaptée en application de l'article 12 de
 l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
 l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
@@ -83,24 +83,24 @@ cantonale
 d'éducation
 routière
 
-Art. 5 Au début de chaque période administrative, le Conseil d'Etat nomme la
-commission cantonale d'éducation routière.
+Art. 59) Au début de chaque période administrative, le département nomme la
+commission cantonale d'éducation routière (ci-après aussi: CER).
 
 Composition
 
-Art. 6
+Art. 610)
 
 1
 
 La commission comprend:
 
-– deux représentants du département, dont l'un assure la présidence;
-– les commandants de la gendarmerie et des polices des villes;
-– un représentant du service des automobiles et de la navigation;
-– trois directeurs d'école primaire ou secondaire;
-– quatre membres du corps enseignant proposés par les associations
-professionnelles;
-– quatre représentants des associations d'automobilistes.
+a) deux représentant-e-s du département, dont l'un-e assure la présidence;
+b) le ou la chef-fe de la police de la circulation;
+c) les responsables des services de sécurité des villes;
+d) un-e représentant-e du service des automobiles et de la navigation;
+e) trois représentant-e-s des directions d'écoles;
+f) quatre enseignant-e-s proposé-e-s par les associations professionnelles;
+g) trois représentant-e-s des associations pour la mobilité.
 2
 
 Le département assure le secrétariat de la commission.
@@ -125,10 +125,9 @@ routière.
 
 Composition
 
-Art. 9 La commission technique comprend:
-– un représentant du département qui en assure la présidence;
-– les moniteurs d'éducation routière de la gendarmerie et des polices locales
-des villes.
+Art. 911) La commission technique comprend un-e représentant-e du
+département, également membre de la CER, qui en assure la présidence, et les
+instructrices et instructeurs d'éducation routière de la police de la circulation.
 
 Compétences
 
@@ -143,27 +142,37 @@ les commissions cantonales.
 
 Moniteurs
 
-Art. 12 Les moniteurs d'éducation routière restent organiquement rattachés au
-corps de police dont ils relèvent.
+Art. 1212) Les instructrices et instructeurs d'éducation routière restent
+organiquement rattaché-e-s à la police de la circulation.
 
 Finances
 
-Art. 13 1Une rubrique particulière pour l'éducation routière est ouverte au
+Art. 1313) 1Une rubrique particulière pour l'éducation routière est ouverte au
 budget du département.
 2
 
 Le montant budgété sert notamment à financer les frais de campagnes de la
-brigade scolaire de la gendarmerie et les frais généraux de matériel didactique.
-3
+brigade scolaire de la police de la circulation et les frais généraux de matériel
+didactique.
+9)
 
-Les traitements des moniteurs sont pris en charge par les corps de police
-auxquels ils appartiennent.
+Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1 er juillet 2022
+Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1 er juillet 2022
+11) Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1er juillet 2022
+12) Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1 er juillet 2022
+13) Teneur selon A du 8 juin 2022 (FO 2022 N° 23) avec effet au 1 er juillet 2022
+10)
+
 2
 
 410.541
+3
+
+Les traitements des instructrices et instructeurs sont pris en charge par la
+police de la circulation.
 Application
 
-Art. 146) Le Département de l’économie, de la sécurité et de la culture et le
+Art. 1414) Le Département de l’économie, de la sécurité et de la culture et le
 Département de la formation, de la digitalisation et des sports sont chargés de
 l'application du présent arrêté qui entre en vigueur le 1er juillet 1981.
 
@@ -172,7 +181,7 @@ Publication
 Art. 15 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-6)
+14)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
