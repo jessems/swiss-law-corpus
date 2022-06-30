@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Ordinanza del 4 giugno 2010 sulle lingue nazionali e la comprensione tra le comunità linguistiche (Ordinanza sulle lingue, OLing)"
 short: "OLing"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20141001/it/xml/fedlex-data-admin-ch-eli-cc-2010-355-20141001-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220701-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle lingue nazionali e la comprensione<br>tra le comunità lingui
 
 (Ordinanza sulle lingue, OLing)
 
-del 4 giugno 2010 (Stato 1° ottobre 2014)
+del 4 giugno 2010 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -35,9 +35,9 @@ L’unità dell’Amministrazione federale che, nei casi di cui all’articolo 4
 
 ###### Art. 2 Comprensibilità (art. 7 LLing)
 
-<sup>1</sup> Le pubblicazioni ufficiali e gli altri testi della Confederazione destinati al pubblico sono redatti, in tutte le lingue ufficiali, in modo appropriato, chiaro e conforme alle esigenze dei destinatari, nonché secondo i principi della parità linguistica tra i sessi.
+<sup>1</sup> I testi della Confederazione che devono essere pubblicati sono redatti, in tutte le lingue ufficiali, in modo appropriato, chiaro e conforme alle esigenze dei destinatari, nonché secondo i principi della parità linguistica tra i sessi.[^3]
 
-<sup>2</sup> Le unità dell’Amministrazione federale adottano le misure organizzative necessarie per garantire la qualità redazionale e formale dei testi. I criteri qualitativi redazionali e formali sono disciplinati dalla Cancelleria federale mediante istruzioni.[^3]
+<sup>2</sup> Le unità dell’Amministrazione federale adottano le misure organizzative necessarie per garantire la qualità redazionale e formale dei testi. I criteri qualitativi redazionali e formali sono disciplinati dalla Cancelleria federale mediante istruzioni.[^4]
 
 ###### Art. 3 Romancio (art. 11 LLing)
 
@@ -51,7 +51,7 @@ L’unità dell’Amministrazione federale che, nei casi di cui all’articolo 4
 
 ###### Art. 4 Internet (art. 12 cpv. 2 LLing)
 
-<sup>1</sup> Le unità dell’Amministrazione federale mettono a disposizione in tedesco, francese e italiano i contenuti principali dei loro siti Internet. I contenuti principali sono determinati in funzione dell’importanza del testo e della cerchia di destinatari.[^4]
+<sup>1</sup> Le unità dell’Amministrazione federale mettono a disposizione in tedesco, francese e italiano i contenuti principali dei loro siti Internet. I contenuti principali sono determinati in funzione dell’importanza del testo e della cerchia di destinatari.[^5]
 
 <sup>2</sup> Offrono inoltre una selezione di contenuti in romancio, d’intesa con la Cancelleria federale.
 
@@ -67,9 +67,9 @@ Un trattato internazionale può essere concluso in inglese se:
 
 <sup>2</sup> Occorre tuttavia adoperarsi a favore della redazione di una versione originale in una delle lingue ufficiali.
 
-###### Art. 6[^5] Pari opportunità degli impiegati delle diverse comunità linguistiche (art. 9 e 20 LLing)
+###### Art. 6[^6] Pari opportunità degli impiegati delle diverse comunità linguistiche (art. 9 e 20 LLing)
 
-<sup>1</sup> I datori di lavoro del personale delle unità dell’Amministrazione federale di cui all’articolo 1 capoverso 1 dell’ordinanza del 3 luglio 2001[^6] sul personale federale (OPers), escluso il settore dei Politecnici federali, provvedono affinché gli impiegati non siano svantaggiati a causa della loro appartenenza a una comunità linguistica.
+<sup>1</sup> I datori di lavoro del personale delle unità dell’Amministrazione federale di cui all’articolo 1 capoverso 1 dell’ordinanza del 3 luglio 2001[^7] sul personale federale (OPers), escluso il settore dei Politecnici federali, provvedono affinché gli impiegati non siano svantaggiati a causa della loro appartenenza a una comunità linguistica.
 
 <sup>2</sup>
 
@@ -79,21 +79,22 @@ Provvedono in particolare affinché gli impiegati, a prescindere dalla comunità
 - b. possano partecipare in misura equivalente ai processi decisionali secondo le loro qualifiche;
 - c. abbiano le stesse opportunità di sviluppo e di carriera.
 
-###### Art. 7[^7] Rappresentanza delle comunità linguistiche<br>nell’Amministrazione federale (art. 20 cpv. 2 LLing e art. 4 cpv. 2 lett. e LPers)
+###### Art. 7[^8] Rappresentanza delle comunità linguistiche<br>nell’Amministrazione federale (art. 20 cpv. 2 LLing e art. 4 cpv. 2 lett. e LPers)
 
-<sup>1</sup> La rappresentanza delle comunità linguistiche nelle unità dell’Amministrazione federale di cui all’articolo 1 capoverso 1 lettere a e b OPers[^8], escluso il settore dei Politecnici federali, deve perseguire le fasce percentuali seguenti, anche a livello di quadri:
+<sup>1</sup>
 
-| a. tedesco: | 68,5–70,5 % |
-|---|---|
-| b. francese: | 21,5–23,5 % |
-| c. italiano: | 6,5– 8,5 % |
-| d. romancio: | 0,5– 1,0 % |
+La rappresentanza delle comunità linguistiche nelle unità dell’Amministrazione federale di cui all’articolo 1 capoverso 1 lettere a e b OPers[^9], escluso il settore dei Politecnici federali, deve perseguire le fasce percentuali seguenti, anche a livello di quadri:
+
+- a. tedesco: 68,5–70,5 %
+- b. francese: 21,5–23,5 %
+- c. italiano: 6,5– 8,5 %
+- d. romancio: 0,5– 1,0 %
 
 <sup>2</sup> Le rappresentanze delle comunità linguistiche latine possono superare il limite superiore delle fasce percentuali di cui al capoverso 1 lettere b–d.
 
 <sup>3</sup> Al momento del reclutamento del personale, i datori di lavoro di cui al capoverso 1 provvedono affinché candidati di tutte le comunità linguistiche vengano preselezionati e convocati per un colloquio, sempre che soddisfino i criteri di selezione oggettivi. A parità di qualifica, vengono assunti prioritariamente i candidati provenienti da comunità linguistiche sottorappresentate nell’unità amministrativa interessata; tale preferenza è accordata in particolare per i quadri.
 
-###### Art. 8[^9] Conoscenze linguistiche del personale federale (art. 20 cpv. 1 LLing e art. 4 cpv. 2 lett. e<sup>bis</sup> LPers)
+###### Art. 8[^10] Conoscenze linguistiche del personale federale (art. 20 cpv. 1 LLing e art. 4 cpv. 2 lett. e<sup>bis</sup> LPers)
 
 <sup>1</sup>
 
@@ -107,13 +108,13 @@ I datori di lavoro di cui all’articolo 6 capoverso 1 provvedono affinché:
 
 <sup>3</sup> Se al momento dell’assunzione un quadro non possiede le conoscenze linguistiche richieste, il datore di lavoro prende, entro un anno, le misure necessarie per migliorarle.
 
-<sup>4</sup> Le formazioni necessarie all’acquisizione di competenze linguistiche di cui al capoverso 1 sono considerate formazioni rispondenti ai bisogni del servizio di cui all’articolo 4 capoverso 4 OPers[^10].
+<sup>4</sup> Le formazioni necessarie all’acquisizione di competenze linguistiche di cui al capoverso 1 sono considerate formazioni rispondenti ai bisogni del servizio di cui all’articolo 4 capoverso 4 OPers[^11].
 
-###### Art. 8a[^11] Obiettivi strategici (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8a[^12] Obiettivi strategici (art. 20 cpv. 1 e 2 LLing)
 
 Il Consiglio federale fissa gli obiettivi strategici di promozione del plurilinguismo per ciascuna legislatura.
 
-###### Art. 8b[^12] Delegato federale al plurilinguismo (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8b[^13] Delegato federale al plurilinguismo (art. 20 cpv. 1 e 2 LLing)
 
 <sup>1</sup> Il Consiglio federale nomina un delegato al plurilinguismo (delegato federale al plurilinguismo). Quest’ultimo è aggregato al Dipartimento federale delle finanze.
 
@@ -128,13 +129,13 @@ Il delegato federale al plurilinguismo ha segnatamente i compiti seguenti:
 - e. informare regolarmente il pubblico sul settore del plurilinguismo;
 - f. rappresentare la Confederazione negli organismi nazionali che si occupano della promozione del plurilinguismo.
 
-###### Art. 8c[^13] Attuazione degli obiettivi strategici da parte dei dipartimenti<br>e delle unità amministrative (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8c[^14] Attuazione degli obiettivi strategici da parte dei dipartimenti<br>e delle unità amministrative (art. 20 cpv. 1 e 2 LLing)
 
 <sup>1</sup> I dipartimenti e la Cancelleria federale stabiliscono insieme alle unità amministrative a loro subordinate un catalogo di misure quadriennale destinato all’attuazione degli obiettivi strategici.
 
 <sup>2</sup> Le unità amministrative sono responsabili dell’attuazione del catalogo di misure e prevedono le risorse finanziarie e umane necessarie.
 
-###### Art. 8d[^14] Controllo e analisi (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8d[^15] Controllo e analisi (art. 20 cpv. 1 e 2 LLing)
 
 <sup>1</sup> Il rapporto annuale sulla gestione del personale destinato alle commissioni parlamentari di vigilanza descrive l’evoluzione della rappresentanza delle comunità linguistiche nelle unità di cui all’articolo 7 capoverso 1.
 
@@ -418,7 +419,7 @@ Esse vanno presentate entro i seguenti termini:
 
 <sup>1</sup> Gli aiuti finanziari sono concessi entro i limiti dei crediti stanziati.
 
-<sup>2</sup> Se gli aiuti finanziari richiesti superano i mezzi disponibili, il Dipartimento federale dell’interno istituisce un ordine di priorità per la valutazione delle domande ai sensi dell’articolo 13 capoverso 2 della legge del 5 ottobre 1990[^15] sui sussidi.
+<sup>2</sup> Se gli aiuti finanziari richiesti superano i mezzi disponibili, il Dipartimento federale dell’interno istituisce un ordine di priorità per la valutazione delle domande ai sensi dell’articolo 13 capoverso 2 della legge del 5 ottobre 1990[^16] sui sussidi.
 
 ###### Art. 29 Versamento degli aiuti finanziari
 
@@ -444,28 +445,29 @@ Allegato
 
 I
 
-L’ordinanza del 26 giugno 1996[^16] sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana è abrogata.
+L’ordinanza del 26 giugno 1996[^17] sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^17]
+…[^18]
 
 [^1]: RS 441.1
 [^2]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^3]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^3]: Nuovo testo giusta l’all. n. 3 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
 [^4]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
 [^5]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^6]: RS 172.220.111.3
-[^7]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^8]: RS 172.220.111.3
-[^9]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^10]: RS 172.220.111.3
-[^11]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^6]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^7]: RS 172.220.111.3
+[^8]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^9]: RS 172.220.111.3
+[^10]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^11]: RS 172.220.111.3
 [^12]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
 [^13]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
 [^14]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^15]: RS 616.1
-[^16]: [RU 1996 2283]
-[^17]: Le modifiche possono essere consultate alla RU 2010 2653.
+[^15]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^16]: RS 616.1
+[^17]: [RU 1996 2283]
+[^18]: Le mod. possono essere consultate alla RU 2010 2653.

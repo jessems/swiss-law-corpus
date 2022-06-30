@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Ordinance of 4 June 2010 on the National Languages and Understanding between the Linguistic Communities (Languages Ordinance, LangO)"
 short: "LangO"
 lang: "en"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20141001/en/xml/fedlex-data-admin-ch-eli-cc-2010-355-20141001-en-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220701-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the National Languages and Understanding between the Linguistic 
 
 (Languages Ordinance, LangO)
 
-of 4 June 2010 (Status as of 1 October 2014)
+of 4 June 2010 (Status as of 1 July 2022)
 
 The Swiss Federal Council,
 
@@ -37,9 +37,9 @@ Whenever, in the cases described in Article 4 paragraph 2 of the LangA, a unit o
 
 ###### Art. 2 Comprehensibility (Art. 7 LangA)
 
-<sup>1</sup> Official publications and other federal texts written for a public readership must be drawn up in all of the official languages in an appropriate, clear and citizen-friendly manner and must comply with the principles of gender equality in language.
+<sup>1</sup> The federal texts that are published must be drawn up in all of the official languages in an appropriate, clear and citizen-friendly manner and must comply with the principles of gender equality in language.[^3]
 
-<sup>2</sup> The units of the Federal Administration shall take the necessary organisational measures to guarantee the quality of the drafting and form of texts. The Federal Chancellery shall draw up instructions establishing quality standards for the drafting and form of texts.[^3]
+<sup>2</sup> The units of the Federal Administration shall take the necessary organisational measures to guarantee the quality of the drafting and form of texts. The Federal Chancellery shall draw up instructions establishing quality standards for the drafting and form of texts.[^4]
 
 ###### Art. 3 Romansh (Art. 11 LangA)
 
@@ -53,7 +53,7 @@ Whenever, in the cases described in Article 4 paragraph 2 of the LangA, a unit o
 
 ###### Art. 4 Internet (Art. 12 para. 2 LangA)
 
-<sup>1</sup> The units of the Federal Administration shall provide the key content of their websites in French, German and Italian. Key content is determined by the significance of the text and of the target readers.[^4]
+<sup>1</sup> The units of the Federal Administration shall provide the key content of their websites in French, German and Italian. Key content is determined by the significance of the text and of the target readers.[^5]
 
 <sup>2</sup> They shall also offer a selection of content in Romansh, in consultation with the Federal Chancellery.
 
@@ -69,9 +69,9 @@ International agreements may be concluded in English:
 
 <sup>2</sup> Nevertheless, every effort should be made to produce an original version in one of the official languages.
 
-###### Art. 6[^5] Equal opportunities for employees from the various linguistic communities (Art. 9 and 20 LangA)
+###### Art. 6[^6] Equal opportunities for employees from the various linguistic communities (Art. 9 and 20 LangA)
 
-<sup>1</sup> The employers of the personnel of the federal administrative units referred to in Article 1 paragraph 1 of the Federal Ordinance of 3 July 2001[^6] on the Personnel of the Swiss Confederation (FPersO), with the exception of the ETH Domain, shall ensure that employees are not disadvantaged on the basis of their membership of a specific linguistic community.
+<sup>1</sup> The employers of the personnel of the federal administrative units referred to in Article 1 paragraph 1 of the Federal Ordinance of 3 July 2001[^7] on the Personnel of the Swiss Confederation (FPersO), with the exception of the ETH Domain, shall ensure that employees are not disadvantaged on the basis of their membership of a specific linguistic community.
 
 <sup>2</sup>
 
@@ -81,11 +81,11 @@ In particular, they shall ensure that all employees, irrespective of their lingu
 - b. may participate equally in the decision-making process in accordance with their qualifications;
 - c. have the same prospects for development and promotion.
 
-###### Art. 7[^7] Representation of linguistic communities in the Federal Administration (Art. 20 para. 2 LangA and Art. 4 para. 2 let. e FPA)
+###### Art. 7[^8] Representation of linguistic communities in the Federal Administration (Art. 20 para. 2 LangA and Art. 4 para. 2 let. e FPA)
 
 <sup>1</sup>
 
-The representation of linguistic communities in the federal administrative units referred to in Article 1 paragraph 1 letters a and b of the FPersO[^8], with the exception of the ETH Domain, must aim to achieve the following ranges, including for management positions:
+The representation of linguistic communities in the federal administrative units referred to in Article 1 paragraph 1 letters a and b of the FPersO[^9], with the exception of the ETH Domain, must aim to achieve the following ranges, including for management positions:
 
 - a. German: 68.5 – 70.5%
 - b. French: 21.5 – 23.5%
@@ -96,7 +96,7 @@ The representation of linguistic communities in the federal administrative units
 
 <sup>3</sup> When recruiting personnel, the employers referred to in paragraph 1 shall ensure that candidates from all linguistic communities progress from the preselection phase to the interviews, provided they fulfil the objective criteria. Where candidates have equal qualifications, priority shall be given to those who belong to a linguistic community that is underrepresented in the administrative unit in question; this applies in particular for management positions.
 
-###### Art. 8[^9] Language skills of federal personnel (Art. 20 para. 1 LangA and Art. 4 para. 2 let. e<sup>bis</sup> FPA)
+###### Art. 8[^10] Language skills of federal personnel (Art. 20 para. 1 LangA and Art. 4 para. 2 let. e<sup>bis</sup> FPA)
 
 <sup>1</sup>
 
@@ -110,13 +110,13 @@ The employers referred to in Article 6 paragraph 1 shall ensure that:
 
 <sup>3</sup> If a manager does not have the required language skills when recruited, the employer shall take the measures necessary to improve them within one year of recruitment.
 
-<sup>4</sup> Training required for acquiring language skills is considered to be training which meets the needs of the service within the meaning of Article 4 paragraph 4 of the FPersO[^10].
+<sup>4</sup> Training required for acquiring language skills is considered to be training which meets the needs of the service within the meaning of Article 4 paragraph 4 of the FPersO[^11].
 
-###### Art. 8a[^11] Strategic objectives (Art. 20 para. 1 and 2 LangA)
+###### Art. 8a[^12] Strategic objectives (Art. 20 para. 1 and 2 LangA)
 
 The Federal Council shall set the strategic objectives in connection with the promotion of plurilingualism for each legislative period.
 
-###### Art. 8b[^12] Federal delegate for plurilingualism (Art. 20 para. 1 and 2 LangA)
+###### Art. 8b[^13] Federal delegate for plurilingualism (Art. 20 para. 1 and 2 LangA)
 
 <sup>1</sup> The Federal Council shall appoint a delegate for plurilingualism (the Federal Delegate for Plurilingualism), who will be affiliated to the Federal Department of Finance.
 
@@ -131,13 +131,13 @@ The tasks of the Federal Delegate for Plurilingualism include:
 - e. keeping the general public regularly informed on matters concerning plurilingualism;
 - f. representing the Confederation in national bodies that promote plurilingualism.
 
-###### Art. 8c[^13] Implementation of the strategic objectives by the departments and administrative units (Art. 20 para. 1 and 2 LangA)
+###### Art. 8c[^14] Implementation of the strategic objectives by the departments and administrative units (Art. 20 para. 1 and 2 LangA)
 
 <sup>1</sup> The departments and the Federal Chancellery together with their subordinate administrative units shall establish a range of measures for a four-year period for implementing the strategic objectives.
 
 <sup>2</sup> The administrative units are responsible for implementing the range of measures and shall provide the financial and human resources necessary for the promotion of plurilingualism.
 
-###### Art. 8d[^14] Monitoring and evaluation (Art. 20 para. 1 and 2 LangA)
+###### Art. 8d[^15] Monitoring and evaluation (Art. 20 para. 1 and 2 LangA)
 
 <sup>1</sup> The annual personnel management report for the attention of the parliamentary supervisory committees must include a section on the development of the representation of the linguistic communities in the administrative units referred to in Article 7 paragraph 1.
 
@@ -421,7 +421,7 @@ They must be submitted by the following deadlines:
 
 <sup>1</sup> Financial assistance shall be granted within the limits of the authorised credits.
 
-<sup>2</sup> If the amount of financial assistance requested exceeds the resources available, the Federal Department of Home Affairs shall establish an order of priorities for assessing the applications in accordance with Article 13 paragraph 2 of the Subsidies Act of 5 October 1990[^15].
+<sup>2</sup> If the amount of financial assistance requested exceeds the resources available, the Federal Department of Home Affairs shall establish an order of priorities for assessing the applications in accordance with Article 13 paragraph 2 of the Subsidies Act of 5 October 1990[^16].
 
 ###### Art. 29 Payment of financial assistance
 
@@ -447,28 +447,29 @@ Annex
 
 I
 
-The Ordinance of 26 June 1996[^16] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
+The Ordinance of 26 June 1996[^17] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
 
 II
 
 The following Ordinances are amended as follows:
 
-...[^17]
+...[^18]
 
 [^1]: SR 441.1
 [^2]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
-[^3]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
+[^3]: Amended by Annex No 3 of the O of 10 Nov. 2021, in force since 1 July 2022 (AS 2021 692).
 [^4]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
 [^5]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
-[^6]: SR 172.220.111.3
-[^7]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
-[^8]: SR 172.220.111.3
-[^9]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
-[^10]: SR 172.220.111.3
-[^11]: Inserted by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
+[^6]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
+[^7]: SR 172.220.111.3
+[^8]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
+[^9]: SR 172.220.111.3
+[^10]: Amended by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
+[^11]: SR 172.220.111.3
 [^12]: Inserted by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
 [^13]: Inserted by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
 [^14]: Inserted by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
-[^15]: SR 616.1
-[^16]: [AS 1996 2283]
-[^17]: The amendments may be consulted under AS 2010 2653..
+[^15]: Inserted by No I of the O of 27 Aug. 2014, in effect since 1 Oct. 2014 (AS 2014 2987).
+[^16]: SR 616.1
+[^17]: [AS 1996 2283]
+[^18]: The amendments may be consulted under AS 2010 2653..
