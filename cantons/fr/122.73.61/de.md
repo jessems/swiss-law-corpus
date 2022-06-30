@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.61"
 title: "Reglement über den Sozialfonds"
 lang: "de"
-version: "2014-08-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.73.61/versions/5042/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.73.61/versions/8398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4746"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über den Sozialfonds
 
-vom 13.12.1988 (Fassung in Kraft getreten am 19.08.2014)
+vom 13.12.1988 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Stiftung des Sozialfonds
 
-<sup>1</sup> Der Sozialfonds ist eine öffentlich-rechtliche Stiftung, für die der Vorbehalt von Artikel 59 des Schweizerischen Zivilgesetzbuches zur Anwendung gelangt.
+<sup>1</sup> Der Sozialfonds ist eine öffentlich-rechtliche Stiftung, für die der Vorbehalt von Artikel 59 des Schweizerischen Zivilgesetzbuches[^1] zur Anwendung gelangt.
 
 ###### Art. 2 Öffnung und Äufnung des Stiftungsfonds
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Der Vorstand besteht aus drei Mitgliedern, das heisst dem Finanzdirektor als Präsident, dem Chef des Amtes für Personal und Organisation und einem Vertreter des Personals.
 
-<sup>3</sup> Die Mitglieder des Vorstandes werden vom Staatsrat für jeweils eine Verwaltungsperiode ernannt. Sie können wiedergewählt werden. Der Vertreter des Personals wird auf Vorschlag der Vereinigung der Personalverbände des Staates ernannt.
+<sup>3</sup> Die Mitglieder des Vorstandes werden vom Staatsrat für jeweils eine Amtsperiode ernannt. Sie sind wiederwählbar. Die Person, die das Personal vertritt, wird im Einvernehmen zwischen den anerkannten Sozialpartnern ausgewählt. Kommt keine Einigung zustande, so entscheidet der Staatsrat auf Empfehlung seiner Delegation für das Personalwesen.
 
 ###### Art. 5 Vorstand – Aufgaben
 
@@ -142,6 +142,7 @@ BL/AGS 1988 f 397 / d 403
 | 07.11.2006 | Art. 3 | geändert | 01.01.2007 | 2006_140 |
 | 10.03.2009 | Art. 6 | geändert | 01.04.2009 | 2009_026 |
 | 19.08.2014 | Art. 6 | geändert | 19.08.2014 | 2014_066 |
+| 24.05.2022 | Art. 4 Abs. 3 | geändert | 01.07.2022 | 2022_063 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -152,6 +153,7 @@ BL/AGS 1988 f 397 / d 403
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 07.11.2006 | 01.01.2007 | 2006_140 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 Abs. 3 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
 | Art. 6 | geändert | 24.01.2006 | 01.03.2006 | 2006_007 |
 | Art. 6 | geändert | 10.03.2009 | 01.04.2009 | 2009_026 |
 | Art. 6 | geändert | 19.08.2014 | 19.08.2014 | 2014_066 |
@@ -160,3 +162,5 @@ BL/AGS 1988 f 397 / d 403
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | geändert | 24.01.2006 | 01.03.2006 | 2006_007 |
 | Art. 12 | geändert | 09.12.1998 | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
+
+[^1]: SR 210
