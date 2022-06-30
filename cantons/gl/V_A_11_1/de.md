@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211684/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 V A/11/1
 Polizeigesetz *
 (PolG)
-Vom 6. Mai 2007 (Stand 1. Januar 2022)
+Vom 6. Mai 2007 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -328,6 +328,8 @@ Betracht, bringt das Zwangsmassnahmengericht die Wegweisung der zuständigen KES
 Das Zwangsmassnahmengericht informiert die gefährdete Person und die
 Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene
 Person, über geeignete Beratungsstellen und über die rechtlichen Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
+3a
+Das Verfahren und der Entscheid sind nicht öffentlich. *
 4
 Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine
 aufschiebende Wirkung zu.
@@ -1707,6 +1709,16 @@ geändert
 
 SBE 2021 31
 
+05.09.2021
+
+01.07.2022
+
+Art. 16a Abs. 3a
+
+eingefügt
+
+SBE 2022 10
+
 22
 
 V A/11/1
@@ -1791,6 +1803,16 @@ Art. 16a Abs. 2
 geändert
 
 SBE XII/4 282
+
+Art. 16a Abs. 3a
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
 
 Art. 17 Abs. 2a
 
@@ -2082,16 +2104,6 @@ eingefügt
 
 SBE 2016 14
 
-Titel 9.
-
-04.05.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 41
-
 23
 
 V A/11/1
@@ -2104,6 +2116,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Titel 9.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
 
 Art. 40 Abs. 1
 
