@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/2/1"
 title: "Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/2/1/versions/1070/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/2/1/versions/2282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7020"
 format: "lexwork"
 ---
@@ -15,17 +15,13 @@ Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgeset
 
 (Einführungsgesetz zum Obligationenrecht; EG OR)
 
-Vom 06.05.1923 (Stand 01.01.2011)
+Vom 06.05.1923 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1923)
 
 # 1. Zuständige Behörden und Verfahren
 
-###### Art. 1 \*
-
-<sup>1</sup> Zuständigkeit und Verfahren vor Gerichtsbehörden richten sich nach der Zivilprozessordnung[^1] und dem Gerichtsorganisationsgesetz[^2].
-
-###### Art. 2–4a \* …
+###### Art. 1–4a \* …
 
 ###### Art. 5 \*
 
@@ -47,7 +43,7 @@ Vom 06.05.1923 (Stand 01.01.2011)
 
 ###### Art. 7 \*
 
-<sup>1</sup> Tritt einer der in Artikel 6 vorgesehenen Fälle ein, so trifft der Betreibungsbeamte nach Verfügung des Kantonsgerichtspräsidiums (Ziff. 1, 4, 5 und 6) oder auf Begehren des Klägers (Ziff. 2, 3 und 7) diejenigen Anordnungen, die das Obligationenrecht in den angeführten Artikeln vorschreibt.
+<sup>1</sup> Tritt einer der in Artikel 6 vorgesehenen Fälle ein, so trifft der Betreibungsbeamte nach Verfügung des Kantonsgerichts (Ziff. 1, 4, 5 und 6) oder auf Begehren des Klägers (Ziff. 2, 3 und 7) diejenigen Anordnungen, welche das Obligationenrecht in den angeführten Artikeln vorschreibt. \*
 
 ###### Art. 8
 
@@ -59,12 +55,12 @@ Vom 06.05.1923 (Stand 01.01.2011)
 
 <sup>1</sup> Der Regierungsrat ist zuständige Behörde für:
 
-- 1. Art. 246 Abs. 2, Vollziehung der im öffentlichen Interesse liegenden Auflage nach dem Tode des Schenkers[^3];
-- 2. Art. 359 und 359a, Aufsetzung von Normalarbeitsverträgen[^4];
-- 3. Art. 325, [^5]
+- 1. Art. 246 Abs. 2, Vollziehung der im öffentlichen Interesse liegenden Auflage nach dem Tode des Schenkers[^1];
+- 2. Art. 359 und 359a, Aufsetzung von Normalarbeitsverträgen[^2];
+- 3. Art. 325, [^3]
 - 4. Art. 482, Bewilligung zur Ausgabe von Lagerscheinen;
 - 5. \* …
-- 6. \* [^6]
+- 6. \* [^4]
 
 ###### Art. 10a \*
 
@@ -130,7 +126,7 @@ Vom 06.05.1923 (Stand 01.01.2011)
 
 ###### Art. 22 \*
 
-<sup>1</sup> Die Schlichtungsbehörde für Mietverhältnisse ist zuständig für die Genehmigung der von der Bundesgesetzgebung vorgeschriebenen Formulare (Art. 266l, 269d und 298 OR).
+<sup>1</sup> Die Schlichtungsbehörde ist zuständig für die Genehmigung der von der Bundesgesetzgebung vorgeschriebenen Formulare (Art. 266l, 269d und 298 OR). \*
 
 <sup>2</sup> Bei indexierten und gestaffelten Mietzinsen gilt die Kopie der Mietzinsvereinbarung als rechtsgenügendes Formular im Sinne von Artikel 19 Absatz 2 der eidgenössischen Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG).
 
@@ -144,11 +140,11 @@ Vom 06.05.1923 (Stand 01.01.2011)
 
 # 5. Wechselprotest
 
-###### Art. 32 [^7]
+###### Art. 32 [^5]
 
 <sup>1</sup> Wer einen Wechselprotest im Sinne der Artikel 1034 ff. OR oder einen Protest gemäss Artikel 1129 OR aufnehmen lassen will, sei es mangels Annahme oder mangels Zahlung, hat den betreffenden Wechsel oder Scheck dem Protestbeamten zu übergeben oder einzusenden und ihm seine Absicht zu eröffnen und das Begehren zu stellen.
 
-###### Art. 33 [^8]
+###### Art. 33 [^6]
 
 <sup>1</sup> Auf das Protestbegehren hin hat der Protestbeamte innert der Protestfrist sich zum Bezogenen (resp. Domiziliaten Art. 994 und 1107 OR) zu begeben, den Wechsel oder Scheck zu präsentieren, den Mangel festzustellen und die Protesturkunde gemäss Artikel 1036 ff. OR auszufertigen.
 
@@ -164,7 +160,7 @@ Vom 06.05.1923 (Stand 01.01.2011)
 
 # 6. Handelsregister
 
-###### Art. 36 [^9]
+###### Art. 36 [^7]
 
 <sup>1</sup> Der Kanton Glarus führt als einheitlicher Bezirk im Sinne von Artikel 927 OR ein Handelsregister, in welchem die im Obligationenrecht oder in andern Bundesgesetzen (Zivilgesetzbuch) vorgeschriebenen Eintragungen zu geschehen haben.
 
@@ -186,13 +182,13 @@ Vom 06.05.1923 (Stand 01.01.2011)
 
 <sup>1</sup> Beschwerden gegen Verfügungen der Handelsregisterbehörde beurteilt das Verwaltungsgericht.
 
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Verwaltungsrechtspflegegesetz[^10].
+<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Verwaltungsrechtspflegegesetz[^8].
 
-###### Art. 42 [^11]
+###### Art. 42 [^9]
 
 <sup>1</sup> Im Übrigen gelten für die Führung des Handelsregisters die Artikel 927–943 OR sowie die bundesrätlichen Verordnungen.
 
-<sup>2</sup> Die vermögensrechtliche Verantwortlichkeit der Organe des Handelsregisters richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 1991[^12]. \*
+<sup>2</sup> Die vermögensrechtliche Verantwortlichkeit der Organe des Handelsregisters richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 1991[^10]. \*
 
 # 7. Schlussbestimmungen
 
@@ -288,6 +284,9 @@ LB 4 85
 | 02.05.2010 | 01.01.2011 | Art. 23 | eingefügt | SBE XI/6 419 |
 | 02.05.2010 | 02.05.2010 | Art. 38 | aufgehoben | SBE XI/6 419 |
 | 02.05.2010 | 02.05.2010 | Art. 41 | totalrevidiert | SBE XI/6 419 |
+| 05.09.2021 | 01.07.2022 | Art. 1 | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 7 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 22 Abs. 1 | geändert | SBE 2022 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -298,6 +297,7 @@ LB 4 85
 | Art. 1 | 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2586 |
 | Art. 1 | 02.05.1971 | 01.07.1971 | totalrevidiert | N 35 2589 |
 | Art. 1 | 06.05.2001 | 01.01.2002 | totalrevidiert | SBE VIII/1 84 |
+| Art. 1 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 10 |
 | Art. 2 | 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2586 |
 | Art. 2 | 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 84 |
 | Art. 2 Abs. 3 | 02.05.1971 | 01.07.1971 | geändert | N 35 2589 |
@@ -313,6 +313,7 @@ LB 4 85
 | Art. 6 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 33 |
 | Art. 6 Abs. 2 | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 419 |
 | Art. 7 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 33 |
+| Art. 7 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 9 | 02.05.1993 | 01.07.1994 | aufgehoben | SBE V/5 270 |
 | Art. 10 Abs. 1, 5. | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 33 |
 | Art. 10 Abs. 1, 6. | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 33 |
@@ -330,6 +331,7 @@ LB 4 85
 | Art. 21 | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 419 |
 | Art. 22 | 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 84 |
 | Art. 22 | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 419 |
+| Art. 22 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 23 | 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 84 |
 | Art. 23 | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 419 |
 | Art. 24 | 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 84 |
@@ -365,15 +367,13 @@ LB 4 85
 | Art. 41 | 02.05.2010 | 02.05.2010 | totalrevidiert | SBE XI/6 419 |
 | Art. 42 Abs. 2 | 05.05.1991 | 01.01.1992 | eingefügt | SBE V/1 1 |
 
-[^1]: Ab 1. Januar 2011 EG ZPO, GS III C/1
-[^2]: GS III A/2
-[^3]: Eingefügt durch LBK vgl. Fussnote zu Art. 15 EG ZGB (GS III B/1/1). Liegt die Vollziehung im öffentlichen Interesse einer einzelnen Gemeinde, ist der Gemeinderat zuständig.
-[^4]: Von der LBK den neuen Bestimmungen des OR (Der Arbeitsvertrag) angepasst.
-[^5]: Ziff. 3 ist nur teilweise wiedergegeben, weil ein Teil durch Art. 62 Bst. b des BG vom 20. September 1963 über die Berufsbildung aufgehoben worden ist.
-[^6]: Die frühere Ziff. 6 durch die LBK weggelassen, weil durch BG vom 18. Dezember 1936 über die Revision der Titel 24–33 des OR (Ziff. 18 der Schluss- und Übergangsbestimmungen) Art. 710 aufgehoben wurde, ohne durch eine entsprechende Vorschrift ersetzt worden zu sein.
+[^1]: Eingefügt durch LBK vgl. Fussnote zu Art. 15 EG ZGB (GS III B/1/1). Liegt die Vollziehung im öffentlichen Interesse einer einzelnen Gemeinde, ist der Gemeinderat zuständig.
+[^2]: Von der LBK den neuen Bestimmungen des OR (Der Arbeitsvertrag) angepasst.
+[^3]: Ziff. 3 ist nur teilweise wiedergegeben, weil ein Teil durch Art. 62 Bst. b des BG vom 20. September 1963 über die Berufsbildung aufgehoben worden ist.
+[^4]: Die frühere Ziff. 6 durch die LBK weggelassen, weil durch BG vom 18. Dezember 1936 über die Revision der Titel 24–33 des OR (Ziff. 18 der Schluss- und Übergangsbestimmungen) Art. 710 aufgehoben wurde, ohne durch eine entsprechende Vorschrift ersetzt worden zu sein.
+[^5]: Bereinigt durch LBK
+[^6]: Bereinigt durch LBK
 [^7]: Bereinigt durch LBK
-[^8]: Bereinigt durch LBK
+[^8]: GS III G/1
 [^9]: Bereinigt durch LBK
-[^10]: GS III G/1
-[^11]: Bereinigt durch LBK
-[^12]: GS II F/2
+[^10]: GS II F/2
