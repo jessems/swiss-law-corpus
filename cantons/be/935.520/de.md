@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Kantonale Geldspielverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192560/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 935.520
 
 Kantonale Geldspielverordnung (KGSV)
-vom 02.12.2020 (Stand 01.01.2021)
+vom 02.12.2020 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 11 Absatz 1, Artikel 17 Absatz 4, Artikel 18 Absatz 2, Artikel
 20 Absatz 1, Artikel 21 Absatz 1, Artikel 24 Absatz 3, Artikel 30 Absatz 3 Buchstabe b, Artikel 32 Absatz 3, Artikel 38 Absatz 1, Artikel 45 Absatz 1, Artikel 47
-Absatz 3, Artikel 49 Absatz 1, Artikel 54 Absatz 2, Artikel 64 Absatz 1, Artikel 76
-Absatz 1 und 2 des Kantonalen Geldspielgesetzes vom 10. Juni 2020
+Absatz 3, Artikel 49 Absatz 1, Artikel 54 Absatz 2, Artikel 64 Absatz 1, Artikel
+76 Absatz 1 und 2 des Kantonalen Geldspielgesetzes vom 10. Juni 2020
 (KGSG)1),
 auf Antrag der Sicherheitsdirektion,
 beschliesst:
@@ -128,8 +128,8 @@ Kleinlotterien werden nur für gemeinnützige Zwecke mit mindestens regionaler B
 Art. 8
 Gesuch
 1
-Das Gesuch für die Ausgabe einer Kleinlotterie muss bis am 30. September
-des Jahres vor dem vorgesehenen Beginn des Losverkaufs beim Generalsekretariat der Sicherheitsdirektion eingereicht werden.
+Das Gesuch für die Ausgabe einer Kleinlotterie muss bis spätestens drei Monate vor dem vorgesehenen Beginn des Losverkaufs beim Generalsekretariat
+der Sicherheitsdirektion eingereicht werden. *
 Art. 9
 Plansumme
 1
@@ -337,7 +337,8 @@ schulen.
 Art. 23
 Verfahren
 1
-Das Gesuch um Durchführung eines kleinen Pokerturniers ist mit dem elektronischen Formular und unter Beilage der erforderlichen Unterlagen beim Generalsekretariat der Sicherheitsdirektion zwei Monate im Voraus für eine gestaffelte dreimonatige Periode wie folgt einzureichen:
+Das Gesuch um Durchführung eines kleinen Pokerturniers ist mit dem elektronischen Formular und unter Beilage der erforderlichen Unterlagen beim Generalsekretariat der Sicherheitsdirektion zwei Monate im Voraus für eine
+gestaffelte dreimonatige Periode wie folgt einzureichen:
 a
 b
 c
@@ -551,8 +552,8 @@ Termine, Fristen und Rechtsfolge
 Die Termine und Fristen der jeweiligen Zuwendungsbereiche und Beitragskategorien richten sich nach Anhang 3.
 2
 
-Für die Einhaltung der Termine und Fristen gemäss dieser Bestimmung ist die
-Erfassung in der elektronischen Geschäftsverwaltung massgebend.
+Für die Einhaltung der Termine und Fristen gemäss dieser Bestimmung ist
+die Erfassung in der elektronischen Geschäftsverwaltung massgebend.
 3
 
 Auf zu spät eingereichte Gesuche wird nicht eingetreten.
@@ -684,8 +685,16 @@ Beiträge an mobile technische Denkmäler können ausschliesslich an gemeinnütz
 
 935.520
 
-3
+2a
 
+Vom Erfordernis gemäss Absatz 2 kann abgesehen werden, wenn die mobilen technischen Denkmäler *
+a
+
+im Eigentum eines konzessionierten Transportunternehmens stehen sowie
+b
+für regelmässige und fahrplanmässige Personenbeförderungen eingesetzt
+werden.
+3
 Bei einer ausschliesslich musealen Nutzung von mobilen technischen Denkmälern ist zusätzlich deren Zugehörigkeit zu einer Sammlung von nationaler
 Bedeutung erforderlich.
 Art. 50
@@ -721,13 +730,16 @@ höchstens zehn Millionen Franken gemessen am Durchschnitt einer Vierjahresperio
 Das Generalsekretariat der Sicherheitsdirektion und das Amt für Kultur ziehen
 spätestens zur Hälfte der Vierjahresperiode eine Zwischenbilanz und ergreifen
 die erforderlichen Massnahmen.
-3
-
-Beiträge an archäologische Stätten, Fundstellen und Ruinen sind von der Beitragsgrenze gemäss Absatz 1 nicht erfasst.
 
 935.520
+3
 
 14
+
+Beiträge an archäologische Stätten, Fundstellen und Ruinen *
+
+a * sind von der Beitragsgrenze gemäss Absatz 1 nicht erfasst,
+b * können höchstens 70 Prozent der relevanten Kosten ausmachen.
 
 4.2.4 Natur und Umweltschutz
 Art. 54
@@ -767,27 +779,27 @@ Anforderungen an die Projekte
 1
 Unterstützt werden können Projekte, die
 a
+b
 
 der materiellen Bedürfnissicherung im Bereich der Nahrungsmittelproduktion und Nahrungsmittelversorgung, der Trinkwasserversorgung, der Abwasserentsorgung und der Gesundheitsversorgung oder
-b
 der immateriellen Bedürfnissicherung in den Bereichen der Ausbildung
 und der Erwerbsarbeit dienen.
-2
-Die Projekte
-a
-b
-c
-
-gewähren unter Berücksichtigung der örtlichen und natürlichen Gegebenheiten Hilfe zur Selbsthilfe,
-werden sukzessive selbsttragend bzw. in ihrer Finanzierung autonom,
-binden die Zielgruppen von der Planung bis zur Durchführung ein.
 
 15
+2
 
 935.520
 
-3
+Die Projekte
 
+a
+
+gewähren unter Berücksichtigung der örtlichen und natürlichen Gegebenheiten Hilfe zur Selbsthilfe,
+b
+werden sukzessive selbsttragend bzw. in ihrer Finanzierung autonom,
+c
+binden die Zielgruppen von der Planung bis zur Durchführung ein.
+3
 Bei Bauvorhaben darf das zu verwendende Grundstück nicht in Privatbesitz
 sein.
 Art. 57
@@ -824,10 +836,10 @@ Anrechenbar sind die im Entwicklungsland anfallenden direkten Projektkosten. In 
 nicht angerechnet.
 2
 
-Der Beitrag ist beschränkt auf höchstens
-
 a
 b
+
+Der Beitrag ist beschränkt auf höchstens
 
 40 Prozent der anrechenbaren Kosten und
 250'000 Franken pro Organisation.
@@ -835,15 +847,15 @@ b
 Für die Entwicklungszusammenarbeit stehen bis zu zehn Prozent der dem
 Kanton pro Jahr zufliessenden Reingewinne gemäss Artikel 125 Absatz 1 BGS
 und höchstens drei Millionen Franken zur Verfügung.
-4
-
-Übersteigt die Gesamtsumme aller bewilligungsfähigen Beitragsgesuche in
-einem Jahr den Betrag von drei Millionen Franken, werden die einzelnen Beiträge proportional gekürzt. Vorbehalten bleiben weitere Kürzungen gemäss Artikel 32 Absatz 2.
 
 935.520
 
 16
 
+4
+
+Übersteigt die Gesamtsumme aller bewilligungsfähigen Beitragsgesuche in
+einem Jahr den Betrag von drei Millionen Franken, werden die einzelnen Beiträge proportional gekürzt. Vorbehalten bleiben weitere Kürzungen gemäss Artikel 32 Absatz 2.
 Art. 60
 Aus- und Rückzahlung
 1
@@ -874,14 +886,14 @@ zur Förderung des gesellschaftlichen Zusammenhalts gewährt werden, sofern
 sich die Vorhaben an breite Bevölkerungsschichten wenden und öffentlich zugänglich sind.
 2
 
-Ausgeschlossen sind namentlich Beiträge in folgenden Bereichen:
-
 a
 b
 c
 d
 e
 f
+
+Ausgeschlossen sind namentlich Beiträge in folgenden Bereichen:
 
 Schule,
 Kinderbetreuung,
@@ -892,21 +904,20 @@ behördliche Sensibilisierungs- und Informationskampagnen.
 3
 Beiträge an Veranstaltungen sind bis 30 Prozent der anrechenbaren Kosten
 möglich, höchstens jedoch bis 500'000 Franken pro Veranstaltung.
-Art. 63
-Pro-Kopf-Beiträge an Jugendorganisationen
-1
-Pro-Kopf-Beiträge bis höchstens 50 Franken können für jugendliche Mitglieder im Alter von 5 bis 20 Jahren mit Wohnsitz im Kanton an aktive Jugendvereine und -verbände gewährt werden, die
-a
-
-kantonal organisiert sind,
 
 17
 
 935.520
 
+Art. 63
+Pro-Kopf-Beiträge an Jugendorganisationen
+1
+Pro-Kopf-Beiträge bis höchstens 50 Franken können für jugendliche Mitglieder im Alter von 5 bis 20 Jahren mit Wohnsitz im Kanton an aktive Jugendvereine und -verbände gewährt werden, die
+a
 b
 c
 
+kantonal organisiert sind,
 grundsätzlich allen Kindern und Jugendlichen offenstehen,
 Tätigkeiten von Pfadfinderinnen und Pfadfindern oder Vergleichbares anbieten,
 d
@@ -954,6 +965,10 @@ Beitragsgrenze
 Für diesen Zuwendungsbereich stehen jährlich höchstens zwei Millionen
 Franken zur Verfügung.
 
+935.520
+
+18
+
 4.2.8 Wiederkehrende Beiträge für Erhalt und Pflege von nationalen
 Baudenkmälern
 Art. 66
@@ -965,13 +980,7 @@ a
 
 in geschichtlicher Hinsicht im grundsätzlich nicht auf einzelne Personen
 bezogenen Charakter,
-
-935.520
-
-18
-
 b
-
 in baulicher Hinsicht namentlich in der dem Objekt zukommenden architekturhistorischen Bedeutung innerhalb einer Stilepoche,
 c
 im Quervergleich mit den bernischen Objekten des Schweizerischen Inventars der Kulturgüter von nationaler Bedeutung derselben Baugattung,
@@ -1006,7 +1015,13 @@ c
 schwergewichtig des Breitensports,
 des Nachwuchs-Leistungssports,
 von gemeinnützigen Vorhaben, die möglichst unmittelbar der Sportausübung dienen.
+
+19
+
+935.520
+
 2
+
 Gefördert wird der Sport als eine unmittelbare und sportartbestimmende körperlich-motorische Handlung.
 3
 
@@ -1014,31 +1029,22 @@ Von Beiträgen ausgeschlossen sind insbesondere
 
 a
 b
-c
-d
+c*
 
 kommerzielle Veranstaltungen,
 der Profi-Sport,
-von Motorantrieben abhängige Sportarten,
+von Motorantrieben abhängige Sportarten, mit Ausnahme des Segelfliegens,
+d
 Extrem- und Risikosportarten,
-
-19
-
-935.520
-
-e
+e * Denksportarten, mit Ausnahme des Schachs,
 f
-g
-h
-
-Denksportarten,
 E-Sport,
+g
 Tiersportarten, bei welchen primär das Tier im Fokus steht,
+h
 wissenschaftliche Publikationen, Kongresse und Vergleichbares zum Thema Sport,
-sportliche Aktivitäten, die von staatlichen Organisationen organisiert werden.
-
 i
-
+sportliche Aktivitäten, die von staatlichen Organisationen organisiert werden.
 Art. 70
 Beitragsberechtigung
 1
@@ -1068,23 +1074,25 @@ Beitragsberechtigung
 1
 Beiträge können gewährt werden für
 a
+b
 
 den Bau und die Instandsetzung von Sportbauten und Sportanlagen im
 Kanton,
-b
 mobile Sportanlagen,
-c
-grosse Unterhaltsgeräte.
-2
-Gemeinden sind nur im Bereich von Absatz 1 Buchstabe a und b beitragsberechtigt.
-3
-
-Kantonale Organisationseinheiten sind nur im Bereich von Absatz 1 Buchstabe b beitragsberechtigt.
 
 935.520
 
 20
 
+c
+
+grosse Unterhaltsgeräte.
+Gemeinden sind nur im Bereich von Absatz 1 Buchstabe a und b beitragsberechtigt.
+2
+
+3
+
+Kantonale Organisationseinheiten sind nur im Bereich von Absatz 1 Buchstabe b beitragsberechtigt.
 Art. 72
 Öffentliche Zugänglichkeit und Umfang der Unterstützung
 1
@@ -1105,7 +1113,7 @@ Art. 73
 Beitragsbemessung und Kontingentierung der Bereiche gemäss
 Artikel 71 Absatz 1 Buchstabe a und b
 1
-Die Beitragssätze an die anrechenbaren Kosten für die Bereiche gemäss Artikel 71 Absatz 1 Buchstabe a und b berechnen sich nach der im Anhang 2 aufgeführten Formel.
+Die Beitragssätze an die anrechenbaren Kosten für die Bereiche gemäss Artikel 71 Absatz 1 Buchstabe a und b berechnen sich nach der im Anhang 2 auf geführten Formel.
 2
 
 Der Regierungsrat kann die Summe der Beiträge jährlich aufgrund der Einnahmen des Sportfonds festlegen.
@@ -1118,24 +1126,22 @@ Art. 74
 Beiträge für grosse Unterhaltsgeräte
 1
 Beiträge an die Anschaffung grosser Unterhaltsgeräte, die eine für die
-Sportausübung spezifische und zwingend notwendige Vorarbeit leisten, können
-in der Höhe von bis zu zehn Prozent der anrechenbaren Kosten und höchstens
-10‘000 Franken ausgerichtet werden.
+Sportausübung spezifische und zwingend notwendige Vorarbeit leisten, können in der Höhe von bis zu zehn Prozent der anrechenbaren Kosten und
+höchstens 10‘000 Franken ausgerichtet werden.
 2
 
 Die beitragsberechtigten Unterhaltsgeräte sind Eisaufbereitungsmaschinen
 und Loipenspurgeräte.
+
+21
+
+935.520
 
 4.3.3 Sportmaterial
 Art. 75
 Grundsätze
 1
 Beiträge können für die Anschaffung von mobilem Sportmaterial von kantonalbernischen Vereinen, Verbänden und Gemeinden gewährt werden.
-
-21
-
-935.520
-
 2
 
 Gemeinden haben das Sportmaterial Vereinen und Verbänden unentgeltlich
@@ -1182,6 +1188,11 @@ Nachwuchs-Breitensport
 1
 Beitragsberechtigt sind ausschliesslich kantonalbernische Sportvereine, die
 Nachwuchsförderbeiträge im Breitensport für sportliche Aktivitäten von Jugendlichen zwischen 5 und 20 Jahren mit Wohnsitz im Kanton einsetzen.
+
+935.520
+
+22
+
 2
 
 Für Nachwuchsförderbeiträge im Breitensport können pro Kalenderjahr
@@ -1194,17 +1205,15 @@ höchstens 500‘000 Franken als zusätzliche Vereinsbeiträge.
 3
 Das Generalsekretariat der Sicherheitsdirektion legt nach Eingang aller Gesuche per Stichtag die möglichen Beiträge pro Kopf bis höchstens 50 Franken
 fest.
-
-935.520
-
-22
-
 Art. 80
 Nachwuchs-Leistungssport
 1
-Nachwuchsförderbeiträge im Leistungssport können für die Unterstützung von
-Kadernachwuchs oder Talenten zwischen 5 und 20 Jahren mit Wohnsitz im
-Kanton pro Kalenderjahr höchstens drei Millionen Franken gewährt werden.
+Für Nachwuchsförderbeiträge im Leistungssport können für die Unterstützung
+von Kadernachwuchs oder Talenten zwischen 5 und 20 Jahren mit Wohnsitz
+im Kanton pro Kalenderjahr höchstens vier Millionen Franken gewährt werden. *
+1a
+
+Die Beiträge können höchstens 75 Prozent der Gesamtausgaben der Gesuchstellerin oder des Gesuchstellers zur Nachwuchsförderung ausmachen. *
 2
 
 Beitragsberechtigt sind
@@ -1235,7 +1244,13 @@ Beiträge an das Kurswesen können nach dem vom Generalsekretariat der Sicherhei
 Trainerinnen und Trainer sowie Funktionärinnen und Funktionäre gewährt werden, die kantonale oder interkantonale Sportverbände ausschreiben, organisieren und abrechnen.
 2
 
-Pro Tag können höchstens acht Kurslektionen à 60 Minuten abgerechnet werden für Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton.
+Pro Tag können höchstens acht Kurslektionen à 60 Minuten abgerechnet
+werden für Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton.
+
+23
+
+935.520
+
 3
 
 Für die Beitragskategorie können pro Kalenderjahr höchstens 700’000 Franken eingesetzt werden.
@@ -1246,16 +1261,10 @@ Verbandsbeiträge können ausgerichtet werden an
 a
 
 kantonalbernische Verbände als Unterstützung für ihre Leistung zugunsten der Berner Sportvereine und deren Mitglieder,
-b
-anteilsmässig an interkantonale Verbände, sofern mindestens 25 Prozent
-der Mitgliedsvereine Sitz Kanton haben.
+b * anteilsmässig an interkantonale Verbände, sofern mindestens 25 Prozent
+der Mitgliedsvereine Sitz im Kanton haben.
 2
 Das Generalsekretariat der Sicherheitsdirektion legt nach Eingang aller Gesuche per Stichtag die möglichen Beiträge pro Verband gestützt auf objektive Kriterien für eine zu bestimmende Dauer fest.
-
-23
-
-935.520
-
 3
 
 Für die Beitragskategorie können pro Kalenderjahr höchstens 700’000 Franken eingesetzt werden.
@@ -1271,7 +1280,8 @@ Qualifikation.
 3
 
 Anrechenbar sind die effektiven Reisekosten bis höchstens 40 Prozent sowie
-die bestimmten Wettkampftage mit einem Tagessatz von 40 Franken pro Sportlerin oder Sportler.
+die bestimmten Wettkampftage mit einem Tagessatz von 40 Franken pro
+Sportlerin oder Sportler.
 
 4.3.5 Übrige Sportförderung
 Art. 84
@@ -1286,6 +1296,10 @@ c
 Sportwettkämpfe,
 sportliche Veranstaltungen für den Breitensport,
 besondere Projekte zur Förderung des Sports.
+
+935.520
+
+24
 
 Art. 85
 Voraussetzungen für Beiträge für Sportwettkämpfe
@@ -1305,18 +1319,12 @@ Höhe der Beiträge für Sportwettkämpfe
 1
 Beiträge setzen sich zusammen aus
 a
+b
 
 zwei Franken pro teilnehmender Sportlerin oder teilnehmendem Sportler,
-
-935.520
-b
-2
-
-24
-
 20 Prozent der anrechenbaren Wettkampfkosten.
+2
 Nicht anrechenbar sind insbesondere folgende Kosten:
-
 a
 b
 
@@ -1349,7 +1357,13 @@ des Breitensports ausgerichtet werden,
 a
 
 die ausschliesslich von kantonalbernischen Veranstalterinnen oder Veranstaltern organisiert werden und im Kanton stattfinden,
+
+25
+
+935.520
+
 b
+
 die interkantonal und zu mindestens 15 Prozent im Kanton durchgeführt
 werden.
 2
@@ -1366,20 +1380,15 @@ Besondere Projekte zur Förderung des Sports
 Beiträge bis höchstens 500‘000 Franken pro Jahr können als Anschubfinanzierung für besondere Projekte zur Förderung des Sports gewährt werden, insbesondere im Breitensport, wenn sie einmalig und für den Kanton von erheblicher Bedeutung sind.
 2
 
-a
-
 Für Vorhaben gemäss Absatz 1, die durch den Kanton geführt werden, gilt:
-Er trägt mindestens ein Drittel der Kosten,
 
-25
-
-935.520
-
+a
 b
 
+Er trägt mindestens ein Drittel der Kosten,
 es kann höchstens ein Projekt pro Jahr unterstützt werden.
-Das Gesuch muss vor Inangriffnahme des Vorhabens beim Generalsekretariat der Sicherheitsdirektion eingehen.
 3
+Das Gesuch muss vor Inangriffnahme des Vorhabens beim Generalsekretariat der Sicherheitsdirektion eingehen.
 
 5 Finanzrecht
 5.1 Allgemeine Bestimmungen
@@ -1401,10 +1410,19 @@ Ausgabenbefugnisse im Bereich des Lotteriefonds
 1
 Die Sicherheitsdirektion gewährt neue einmalige Ausgaben
 a
-b
+
+1)
 
 im Zuwendungsbereich der Denkmalpflege gemäss Artikel 43 Absatz 1
 Buchstabe b KGSG bis 100‘000 Franken,
+
+BSG 620.0
+
+935.520
+b
+
+26
+
 in den übrigen Zuwendungsbereichen gemäss Artikel 43 Absatz 1 KGSG
 bis 20’000 Franken.
 
@@ -1426,16 +1444,6 @@ Jahresrechnung vom Regierungsrat und vom Grossen Rat genehmigt.
 
 Über die Mittel darf nur mit Doppelunterschrift verfügt werden. Die entsprechenden Bestimmungen der Verordnung vom 3. Dezember 2003 über die
 Steuerung von Finanzen und Leistungen (FLV)2) gelten sinngemäss.
-1)
-2)
-
-BSG 620.0
-BSG 621.1
-
-935.520
-
-26
-
 Art. 94
 Anlage
 1
@@ -1461,6 +1469,15 @@ Kleinlotterien
 1
 Gesuche für Kleinlotterien für das Jahr 2021 sind bis spätestens 28. Februar
 2021 bei der Bewilligungsbehörde einzureichen.
+
+2)
+
+BSG 621.1
+
+27
+
+935.520
+
 Art. 96
 Beitragsgesuche in der Finanzkompetenz des Grossen Rates
 1
@@ -1483,14 +1500,6 @@ Gesuchstellerinnen und Gesuchsteller im Bereich der Entwicklungszusammenarbeit, 
 Gesuche um Beiträge für Lager von gemeinnützigen Jugendorganisationen
 im Sinne von Artikel 63 Absatz 1, die im Jahr 2020 stattgefunden haben, können bis 31. Januar 2021 gestellt werden. Sie richten sich nach bisherigem
 Recht.
-1)
-
-BSG 935.52
-
-27
-
-935.520
-
 5
 
 Verbände können bis 30. Juni 2021 ein Beitragsgesuch für die allgemeine
@@ -1501,6 +1510,14 @@ Leistungsvereinbarungen im Bereich der wiederkehrenden Beiträge
 1
 Die im Zeitpunkt des Inkrafttretens dieser Verordnung bestehenden Leistungsvereinbarungen mit den Empfängerinnen und Empfängern von wiederkehrenden Beiträgen gemäss Artikel 48a LotG behalten ihre Gültigkeit bis zum
 Ende der Leistungsperiode.
+
+1)
+
+BSG 935.52
+
+935.520
+
+28
 
 7 Schlussbestimmungen
 Art. 99
@@ -1529,6 +1546,21 @@ a
 b
 c
 
+Sportfondsverordnung vom 24. März 2010 (SpfV)6),
+Lotterieverordnung vom 20. Oktober 2004 (LV)7),
+Spielapparateverordnung vom 20. Dezember 1995 (SpV) 8).
+
+Art. 101
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2021 in Kraft.
+
+T1 Übergangsbestimmungen der Änderung vom 25.05.2022 *
+Art. T1-1 *
+1
+Die zum Zeitpunkt des Inkrafttretens dieser Änderung hängigen erstinstanzlichen Gesuchsverfahren werden nach neuem Recht beurteilt.
+2
+
 1)
 2)
 3)
@@ -1538,9 +1570,7 @@ c
 7)
 8)
 
-Sportfondsverordnung vom 24. März 2010 (SpfV)6),
-Lotterieverordnung vom 20. Oktober 2004 (LV)7),
-Spielapparateverordnung vom 20. Dezember 1995 (SpV) 8).
+Nach bisherigem Recht beschlossene Beitragszusicherungen bleiben gültig.
 
 BSG 102.111
 BSG 152.061
@@ -1551,78 +1581,215 @@ BSG 437.63
 BSG 935.520
 BSG 935.551
 
-935.520
-
-28
-
-Art. 101
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2021 in Kraft.
-
+29
 Bern, 2. Dezember 2020
 
+935.520
 Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
-
-29
-
-935.520
-
-Änderungstabelle - nach Beschluss
-Beschluss
-02.12.2020
-
-Inkrafttreten
-01.01.2021
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-133
 
 935.520
 
 30
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 02.12.2020
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
 
 Inkrafttreten
 01.01.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+
+Element
+Erlass
+Art. 8 Abs. 1
+Art. 49 Abs. 2a
+Art. 53 Abs. 3
+Art. 53 Abs. 3, a
+Art. 53 Abs. 3, b
+Art. 69 Abs. 3, c
+Art. 69 Abs. 3, e
+Art. 80 Abs. 1
+Art. 80 Abs. 1a
+Art. 82 Abs. 1, b
+Titel T1
+Art. T1-1
+Anhang A1
+Anhang A3
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 20-133
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+
+31
+
+935.520
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 8 Abs. 1
+Art. 49 Abs. 2a
+Art. 53 Abs. 3
+Art. 53 Abs. 3, a
+Art. 53 Abs. 3, b
+Art. 69 Abs. 3, c
+Art. 69 Abs. 3, e
+Art. 80 Abs. 1
+Art. 80 Abs. 1a
+Art. 82 Abs. 1, b
+Titel T1
+Art. T1-1
+Anhang A1
+Anhang A3
+
+Beschluss
+02.12.2020
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+
+Inkrafttreten
+01.01.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+20-133
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
 
 1
 
 935.520-A1
 
 Anhang 1 zu Artikel 35 Absatz 2
-(Stand 01.01.2021)
+(Stand 01.07.2022)
 
 Art. A1-1 Beitragsformel für Bauvorhaben im Bereich des Lotteriefonds
-1 Die Beitragssätze werden auf die als anrechenbar ermittelten Kosten ge-
+1 Die Beitragssätze werden unter Vorbehalt von Absatz 1a auf die als anre-
 
-mäss Artikel 35 Absatz 1 gemäss der folgenden Formel berechnet:
+chenbar ermittelten Kosten gemäss Artikel 35 Absatz 1 gemäss der folgenden
+Formel berechnet:
 y = f (x ) = Ymax –
 
 K
 xz + K
 Ymax
 
+1a Bei anrechenbaren Kosten unter 500'000 Franken werden Beiträge von
+
+pauschal 30 Prozent der anrechenbaren Kosten ausgerichtet.
 2 Die Asymptote Y
 
 max wird auf zehn Millionen Franken begrenzt.
@@ -1638,46 +1805,49 @@ Beitrag in Franken
 
 6000
 
-1020
+1800
 
-17%
+30%
 
 10’000
 
-1830
+3000
 
-18%
+30%
 
 25’000
 
-5190
+7500
 
-21%
+30%
 
 50’000
 
-11’400
+15’000
 
-23%
+30%
 
 100’000
 
-25’100
+30’000
 
-25%
+30%
 
 125’000
 
-32’400
+37’500
 
-26%
+30%
 
 250’000
 
-71’200
+75’000
 
-28%
+30%
 
+2
+
+935.520-A1
 500’000
 
 155’500
@@ -1702,9 +1872,6 @@ Beitrag in Franken
 
 32%
 
-2
-
-935.520-A1
 25’000’000
 
 5’771’500
@@ -1809,7 +1976,7 @@ anrechenbaren Kosten
 935.520-A3
 
 Anhang 3 zu Artikel 40 Absatz 1
-(Stand 01.01.2021)
+(Stand 01.07.2022)
 
 Art. A3-1 Termine und Fristen
 1 Für die einzelnen Zuwendungsbereiche und Beitragskategorien des Lotterie-
@@ -1820,12 +1987,13 @@ a
 b
 
 c
-
 d
 
 e
 
 f
+
+g
 
 im Zuwendungsbereich Kultur,
 Beitragskategorie Volkskultur, für
@@ -1834,12 +2002,8 @@ Volkskultur gemäss Artikel 47,
 im Zuwendungsbereich Kultur,
 Beitragskategorie Volkskultur, für
 die Anschaffung von Uniformen,
-Trachten und Musikinstrumenten
-gemäss Artikel 48 Absatz 1,
-im Zuwendungsbereich Kultur,
-Beitragskategorie Volkskultur, für
-Veranstaltungen an Vereine der
-Volkskultur gemäss Artikel 48 Absatz 2,
+Trachten und Instrumenten gemäss Artikel 48 Absatz 1,
+…
 im Zuwendungsbereich Entwicklungszusammenarbeit und Katastrophenhilfe, Beitragskategorie
 Entwicklungszusammenarbeit, für
 Projekte in Entwicklungsländern
@@ -1847,14 +2011,14 @@ gemäss Artikel 55 bis 60,
 im Zuwendungsbereich Entwicklungszusammenarbeit und Katastrophenhilfe, Beitragskategorie
 Katastrophenhilfe, gemäss Artikel 61,
 im Zuwendungsbereich Gesellschaft, Beitragskategorie Jugendorganisationen, für Pro-Kopf-Beiträge gemäss Artikel 63,
+im Zuwendungsbereich wiederkehrende Beiträge für Erhalt und
+Pflege von nationalen Baudenkmälern gemäss Artikel 66 bis 68,
 
 bis 30. April des laufenden Kalenderjahres,
 
 bis 31. Dezember des Jahres nach
 Anschaffung des Materials (Rechnungsdatum massgebend),
-
-bis 31. Oktober für das nachfolgende Jahr,
-
+…
 bis Ende Februar,
 
 zeitnah nach einem Ereignis auf
@@ -1862,15 +2026,12 @@ Anfrage,
 
 bis 30. Juni des laufenden Kalenderjahres,
 
+bei erstmaliger Gesuchseingabe
+bis spätestens zwei Jahre vor Beginn einer neuen Leistungsperiode.
+
 2
 
 935.520-A3
-g
-
-im Zuwendungsbereich wiederkehrende Beiträge für Erhalt und
-Pflege von nationalen Baudenkmälern gemäss Artikel 66 bis 68,
-
-bis spätestens zwei Jahre vor Beginn einer neuen Leistungsperiode.
 
 2 Für die einzelnen Zuwendungsbereiche und Beitragskategorien des Sport-
 
@@ -1889,6 +2050,8 @@ f
 
 g
 
+h
+
 im Zuwendungsbereich Bau und
 Instandsetzungen von Sportbauten und -anlagen, Kategorie
 grosse Unterhaltsgeräte gemäss
@@ -1903,6 +2066,9 @@ im Zuwendungsbereich allgemeine
 Verbandsförderung, Beitragskategorie allgemeine Verbandsförderung, für Verbandsbeiträge gemäss Artikel 82,
 im Zuwendungsbereich allgemeine
 Verbandsförderung, Beitragskategorie Teilnahme an europäischen
+Sportwettkämpfen gemäss Artikel 83,
+im Zuwendungsbereich übrige
+Sportförderung, Beitragskategorie
 
 bis 60 Tage nach Anschaffung des
 Unterhaltsgeräts,
@@ -1921,23 +2087,18 @@ bis 30. Juni der geraden Kalenderjahre,
 bis 90 Tage nach Abschluss des
 Wettkampfes,
 
+bis 31. Dezember des der Veranstaltung nachfolgenden Jahres,
+
 3
 
 935.520-A3
 
-h
-
 i
 
-Sportwettkämpfen gemäss Artikel 83,
-im Zuwendungsbereich übrige
-Sportförderung, Beitragskategorie
-Spotwettkämpfe gemäss Artikel 85,
+Sportwettkämpfe gemäss Artikel 85,
 im Zuwendungsbereich übrige
 Sportförderung, Beitragskategorie
 sportliche Grossveranstaltungen
 für den Breitensport gemäss Artikel 88,
-
-bis 31. Dezember des der Veranstaltung nachfolgenden Jahres,
 
 bis 31. Dezember des der Veranstaltung nachfolgenden Jahres.
