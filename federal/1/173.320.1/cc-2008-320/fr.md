@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2008-320-20211001-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-320-20220701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>du Tribunal administratif fédéral
 
 (RTAF)
 
-du 17 avril 2008 (Etat le 1<sup>er</sup> octobre 2021)
+du 17 avril 2008 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Tribunal administratif fédéral,
 
@@ -38,13 +38,13 @@ La Cour plénière est compétente pour:
 - d. élire les membres du Comité de conciliation qui n’en font pas partie d’office;
 - e. se prononcer sur les modifications du taux d’occupation des juges durant la période de fonction;
 - f. adopter le rapport de gestion;
-- g. constituer les cours et nommer leur président sur proposition de la Commission administrative;
+- g.[^2] constituer les cours et nommer leur président;
 - h. faire une proposition à l’Assemblée fédérale pour l’élection du président et du vice-président;
 - i. nommer le secrétaire général et son suppléant sur proposition de la Commission administrative;
 - j. statuer sur l’adhésion à des associations internationales;
 - k. exercer les autres tâches que la LTAF lui attribue.
 
-###### Art. 2[^2]
+###### Art. 2[^3]
 
 ###### Art. 3 Convocation
 
@@ -76,19 +76,17 @@ Seules sont éligibles les personnes dont la candidature a été annoncée dans 
 
 <sup>3</sup> Tout membre de la Cour plénière peut proposer la candidature d’un autre membre; celui-ci doit donner son accord au plus tard à l’ouverture de l’assemblée électorale.
 
-###### Art. 6 Élection des présidents de cours
+###### Art. 6[^4] Élection des présidents de cours
 
-<sup>1</sup> Ne peuvent être élues président d’une cour que les personnes dont la candidature a été préalablement annoncée et soumise à l’examen de la Commission administrative.
+<sup>1</sup> Les candidatures à l’élection de la présidence d’une cour doivent être annoncées à la cour. Cette dernière définit la procédure interne et propose à la Commission administrative un candidat.
 
-<sup>2</sup> La Commission administrative fixe le délai de dépôt des candidatures et les communique à la Cour plénière.
+<sup>2</sup> La Commission administrative fixe le délai de dépôt des candidatures au sens de l’al. 1 et communique la date aux membres de la Cour plénière.
 
-<sup>3</sup> Elle examine les candidatures et consulte la cour concernée.
+<sup>3</sup> Elle examine la proposition de la cour et fait parvenir sa proposition (art. 16, al. 1, let. e, LTAF) aux membres de la Cour plénière au plus tard cinq jours avant l’élection.
 
-<sup>4</sup> Elle communique sa proposition et le nom des autres candidats examinés aux membres de la Cour plénière au plus tard cinq jours avant l’élection.
+<sup>4</sup> et <sup>5</sup> *Abrogés*
 
-<sup>5</sup> Si la Commission administrative ne propose qu’une personne et qu’elle n’a pas examiné d’autres candidatures, le candidat n’est élu que si la majorité absolue des membres participants à la séance approuve la proposition. À défaut, l’affaire est renvoyée à la Commission administrative.
-
-###### Art. 7[^3]
+###### Art. 7[^5]
 
 ###### Art. 8 Nomination du secrétaire général
 
@@ -100,7 +98,7 @@ La Commission administrative fait une proposition à la Cour plénière pour la 
 
 <sup>2</sup> Est élue la personne qui réunit sur son nom plus de la moitié des bulletins valables.
 
-<sup>3</sup> Les bulletins nuls et blancs ne sont pas pris en compte dans le calcul de la majorité absolue prévue à l’art. 22 LTAF. L’art. 6, al. 5, est réservé.
+<sup>3</sup> Les bulletins nuls et blancs ne sont pas pris en compte dans le calcul de la majorité absolue prévue à l’art. 22 LTAF.[^6]
 
 <sup>4</sup> Si aucun candidat n’obtient la majorité absolue, un nouveau tour de scrutin est organisé, le candidat recueillant le moins de voix étant éliminé.
 
@@ -192,7 +190,7 @@ La Conférence des présidents est notamment compétente pour:
 
 <sup>4</sup> La Conférence des présidents peut déléguer une affaire à un ou plusieurs de ses membres, ou au secrétariat général.
 
-## Section 4a[^4] Présidence de cour
+## Section 4a[^7] Présidence de cour
 
 ###### Art. 14a
 
@@ -218,12 +216,12 @@ Il est notamment compétent pour:
 
 <sup>1</sup>
 
-Le secrétaire général dirige l’administration du tribunal, y compris les services scientifiques, et surveille l’activité des commissions d’estimation et de leurs présidents. Il est chargé de la préparation et de l’exécution des décisions de la Cour plénière, de la Commission administrative et de la Conférence des présidents. Il lui incombe notamment:[^5]
+Le secrétaire général dirige l’administration du tribunal, y compris les services scientifiques, et surveille l’activité des commissions d’estimation et de leurs présidents. Il est chargé de la préparation et de l’exécution des décisions de la Cour plénière, de la Commission administrative et de la Conférence des présidents. Il lui incombe notamment:[^8]
 
 - a. d’édicter des directives et des règles uniformes, en particulier dans le domaine du personnel, de l’enregistrement des affaires, de la tenue des dossiers, de la sécurité et de l’archivage;
 - b. de gérer les immeubles (entretien, utilisation, constructions, loyers);
 - c. de préparer les comptes annuels, le budget et le plan financier et de contrôler les finances;
-- d. de s’occuper de l’information et des relations publiques conformément au règlement du 21 février 2008 du Tribunal administratif fédéral relatif à l’information[^6];
+- d. de s’occuper de l’information et des relations publiques conformément au règlement du 21 février 2008 du Tribunal administratif fédéral relatif à l’information[^9];
 - e. de préparer et d’exécuter les décisions en matière de personnel concernant les juges ou les greffiers;
 - f. de prendre les décisions en matière de personnel concernant le reste des effectifs du tribunal; les cours sont associées, dans une forme appropriée, à la prise de décision;
 - g. d’assurer la sécurité;
@@ -234,11 +232,11 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 <sup>3</sup> Le suppléant assiste le secrétaire général et exerce avec lui les tâches dévolues au secrétariat général.
 
-## Section 6 Organes de conciliation[^7]
+## Section 6 Organes de conciliation[^10]
 
-###### Art. 16 Comité de conciliation[^8]
+###### Art. 16 Comité de conciliation[^11]
 
-<sup>1</sup> Un Comité de conciliation est créé pour aplanir les différends entre juges. Il se compose du président du tribunal et de six autres membres.[^9]
+<sup>1</sup> Un Comité de conciliation est créé pour aplanir les différends entre juges. Il se compose du président du tribunal et de six autres membres.[^12]
 
 <sup>2</sup> Les membres sont élus par la Cour plénière pour la période de fonction prévue à l’art. 9, al. 1, LTAF. Ils ne doivent pas appartenir à la Commission administrative ou être présidents de cour.
 
@@ -248,9 +246,9 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 <sup>5</sup> Il se dote d’un règlement concernant la procédure devant lui; il le soumet à l’approbation de la Cour plénière.
 
-###### Art. 16a[^10] Commission de conciliation
+###### Art. 16a[^13] Commission de conciliation
 
-<sup>1</sup> La Commission de conciliation prévue par la loi du 24 mars 1995 sur l’égalité[^11] est composée d’un président et d’un vice-président de sexe différent ainsi que de quatre membres et de quatre membres suppléants, représentant paritairement l’employeur et les employés. Elle compte autant de femmes que d’hommes.
+<sup>1</sup> La Commission de conciliation prévue par la loi du 24 mars 1995 sur l’égalité[^14] est composée d’un président et d’un vice-président de sexe différent ainsi que de quatre membres et de quatre membres suppléants, représentant paritairement l’employeur et les employés. Elle compte autant de femmes que d’hommes.
 
 <sup>2</sup> L’employeur est représenté par un juge au moins et un collaborateur exerçant une fonction dirigeante, chacun de sexe différent. Il en va de même pour les deux membres suppléants. Les représentants de l’employeur sont désignés par la Commission administrative.
 
@@ -262,7 +260,7 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 <sup>6</sup> La durée de fonction des membres de la Commission de conciliation, président et vice-président compris, est de quatre ans. La réélection n’est possible qu’une fois.
 
-<sup>7</sup> Les dispositions de l’ordonnance du 10 décembre 2004 concernant la commission de conciliation selon la loi sur l’égalité[^12] s’appliquent par analogie à la procédure.
+<sup>7</sup> Les dispositions de l’ordonnance du 10 décembre 2004 concernant la commission de conciliation selon la loi sur l’égalité[^15] s’appliquent par analogie à la procédure.
 
 ## Section 7 Signatures
 
@@ -270,7 +268,7 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 <sup>1</sup> Pour les affaires ressortissant à la Cour plénière ou à la Commission administrative, le président du tribunal et le secrétaire général signent collectivement.
 
-<sup>2</sup> Pour les affaires ressortissant à la Conférence des présidents, celui qui la préside et le secrétaire général signent collectivement.[^13]
+<sup>2</sup> Pour les affaires ressortissant à la Conférence des présidents, celui qui la préside et le secrétaire général signent collectivement.[^16]
 
 <sup>3</sup> Pour les affaires ressortissant exclusivement au président du tribunal, le président signe seul.
 
@@ -282,7 +280,7 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 ###### Art. 18 Nombre et composition
 
-<sup>1</sup> Le tribunal se compose de six cours.[^14]
+<sup>1</sup> Le tribunal se compose de six cours.[^17]
 
 <sup>2</sup> Les cours se composent des juges qui leur ont été attribués par la Cour plénière.
 
@@ -304,7 +302,7 @@ En cas de vacance d’un poste de juge, le tribunal décide si ce poste est repo
 
 Les cours s’organisent elles-mêmes, dans la mesure où les tâches et l’organisation ne sont pas définies par la LTAF ou le présent règlement.
 
-###### Art. 22[^15] Cours réunies
+###### Art. 22[^18] Cours réunies
 
 <sup>1</sup> La séance des cours réunies est présidée par le président de la Conférence des présidents.
 
@@ -316,21 +314,21 @@ Les cours s’organisent elles-mêmes, dans la mesure où les tâches et l’org
 
 <sup>5</sup> La Conférence des présidents règle dans une directive la procédure des cours réunies.
 
-<sup>6</sup> Les Cours IV, V et VI règlent la procédure de leurs cours réunies. L’al. 1 ne s’applique pas à cette procédure.[^16]
+<sup>6</sup> Les Cours IV, V et VI règlent la procédure de leurs cours réunies. L’al. 1 ne s’applique pas à cette procédure.[^19]
 
 ###### Art. 23 Compétences
 
-<sup>1</sup> La première cour traite les affaires concernant principalement les infrastructures, l’environnement, les redevances et le personnel, ainsi que les procédures selon la loi fédérale du 25 septembre 2015 sur le renseignement[^17].[^18]
+<sup>1</sup> La première cour traite les affaires concernant principalement les infrastructures, l’environnement, les redevances et le personnel, ainsi que les procédures selon la loi fédérale du 25 septembre 2015 sur le renseignement[^20].[^21]
 
-<sup>2</sup> La deuxième cour traite les affaires concernant principalement l’économie, la concurrence et la formation. Elle est compétente pour traiter des recours contre les mesures de recherche soumises à autorisation en vertu de la loi sur le renseignement.[^19]
+<sup>2</sup> La deuxième cour traite les affaires concernant principalement l’économie, la concurrence et la formation. Elle est compétente pour traiter des recours contre les mesures de recherche soumises à autorisation en vertu de la loi sur le renseignement.[^22]
 
-<sup>3</sup> La troisième cour traite les affaires concernant principalement les assurances sociales et la santé.[^20]
+<sup>3</sup> La troisième cour traite les affaires concernant principalement les assurances sociales et la santé.[^23]
 
-<sup>4</sup> Les quatrième et cinquième cours traitent les affaires relevant principalement de l’asile.[^21]
+<sup>4</sup> Les quatrième et cinquième cours traitent les affaires relevant principalement de l’asile.[^24]
 
-<sup>5</sup> La sixième cour traite les affaires concernant principalement le droit des étrangers et le droit de cité.[^22]
+<sup>5</sup> La sixième cour traite les affaires concernant principalement le droit des étrangers et le droit de cité.[^25]
 
-<sup>6</sup> La répartition des affaires est détaillée dans l’annexe.[^23]
+<sup>6</sup> La répartition des affaires est détaillée dans l’annexe.[^26]
 
 ###### Art. 24 Attribution et gestion des affaires
 
@@ -435,7 +433,7 @@ Le collège de cinq juges est composé:
 - b. du président de la chambre compétente, lorsqu’il ne fait pas déjà partie du collège ordinaire ;
 - c. si nécessaire d’un ou deux autres membres de la cour, lesquels doivent être désignés conformément à l’art. 31 al. 3, pour autant que la participation du président de la cour ne résulte pas du règlement de la cour.
 
-<sup>3bis</sup> Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il s’agit de statuer sur une question qui concerne des domaines juridiques communs.[^24]
+<sup>3bis</sup> Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il s’agit de statuer sur une question qui concerne des domaines juridiques communs.[^27]
 
 <sup>4</sup> Les cours règlent si et de quelle manière s’effectue la communication aux parties de la composition du collège.
 
@@ -477,13 +475,13 @@ Lors des audiences publiques du tribunal, les juges, les greffiers et les repré
 
 ###### Art. 38 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> Le règlement du 11 décembre 2006 du Tribunal administratif fédéral[^25] est abrogé.
+<sup>1</sup> Le règlement du 11 décembre 2006 du Tribunal administratif fédéral[^28] est abrogé.
 
-<sup>2</sup> ...[^26]
+<sup>2</sup> ...[^29]
 
 ###### Art. 39 Disposition transitoire concernant l’art. 19
 
-L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173, ch. 5, de la loi du 13 décembre 2002 sur le Parlement[^27] (disposition transitoire concernant l’art. 40*a*) est valable jusqu’au 31 décembre 2008. Sont réservés les transferts au sens de l’art. 19, al. 3.
+L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173, ch. 5, de la loi du 13 décembre 2002 sur le Parlement[^30] (disposition transitoire concernant l’art. 40*a*) est valable jusqu’au 31 décembre 2008. Sont réservés les transferts au sens de l’art. 19, al. 3.
 
 ###### Art. 40 Disposition transitoire concernant l’art. 31
 
@@ -493,7 +491,7 @@ Il peut être dérogé à la clé de répartition prévue à l’art. 31, al. 3,
 
 <sup>1</sup> Le nouveau droit est applicable aux affaires pendantes.
 
-<sup>2</sup> La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règlement du 11 décembre 2006 du Tribunal administratif fédéral[^28] avant l’entrée en vigueur du présent règlement n’est pas modifiée.
+<sup>2</sup> La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règlement du 11 décembre 2006 du Tribunal administratif fédéral[^31] avant l’entrée en vigueur du présent règlement n’est pas modifiée.
 
 ###### Art. 42 Entrée en vigueur
 
@@ -622,9 +620,9 @@ Sont attribuées à la troisième cour les affaires concernant les domaines juri
 - – activité d´intermédiaire en vue de l´adoption;
 - – prestations de la Confédération pour l´exécution des peines et mesures;
 - – aide financière aux ressortissants suisses séjournant temporairement à l´étranger;
-- – aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les Suisses de l´étranger[^29];
+- – aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les Suisses de l´étranger[^32];
 - – refus provisoire de l´entrée en Suisse et assignation d´un lieu de séjour à l´aéroport (droit des étrangers);
-- – interdiction de se rendre dans un pays donné conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^30];
+- – interdiction de se rendre dans un pays donné conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^33];
 - – partage des valeurs patrimoniales confisquées;
 - – droit des armes;
 - – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la sixième cour;
@@ -633,32 +631,35 @@ Sont attribuées à la troisième cour les affaires concernant les domaines juri
 <sup>3</sup> D’autres affaires relatives au droit d’asile peuvent être attribuées à la sixième cour.
 
 [^1]: RS 173.32
-[^2]: Abrogé par le ch. I de la D du TAF du 17 nov. 2015, avec effet au 1er juil. 2016 (RO 2016 1373).
-[^3]: Abrogé par le ch. I de la D du TAF du 23 mars 2021, avec effet au 1er jan. 2021 (RO 2021 629).
-[^4]: Introduite par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^5]: Nouvelle teneur selon le ch. I de la D du TAF du 23 mars 2021, en vigueur depuis le 1er jan. 2021 (RO 2021 629).
-[^6]: RS 173.320.4
-[^7]: Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
-[^8]: Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
-[^9]: Nouvelle teneur selon le ch. I de la D du TAF du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2203).
-[^10]: Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
-[^11]: RS 151.1
-[^12]: RS 172.327.1
-[^13]: Nouvelle teneur selon le ch. I de la D du TAF du 12 déc. 2017, en vigueur depuis le 1er janv. 2018 (RO 2018 3).
-[^14]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^15]: Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 695).
-[^16]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^17]: RS 121
-[^18]: Nouvelle teneur selon le ch. I de la D du TAF du 23 mars 2021, en vigueur depuis le 1er jan. 2021 (RO 2021 629).
-[^19]: Nouvelle teneur selon le ch. I de la D du TAF du 6 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4305).
-[^20]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^21]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^22]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^23]: Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^24]: Introduit par le ch. I de la D du TAF du 19 sept. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5767).
-[^25]: [RO 2006 5287]
-[^26]: La mod. peut être consultée au RO 2008 2189.
-[^27]: RS 171.10
+[^2]: Nouvelle teneur selon le ch. I de la D du TAF du 14 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 355).
+[^3]: Abrogé par le ch. I de la D du TAF du 17 nov. 2015, avec effet au 1er juil. 2016 (RO 2016 1373).
+[^4]: Nouvelle teneur selon le ch. I de la D du TAF du 14 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 355).
+[^5]: Abrogé par le ch. I de la D du TAF du 23 mars 2021, avec effet au 1er jan. 2021 (RO 2021 629).
+[^6]: Nouvelle teneur selon le ch. I de la D du TAF du 14 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 355).
+[^7]: Introduite par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^8]: Nouvelle teneur selon le ch. I de la D du TAF du 23 mars 2021, en vigueur depuis le 1er jan. 2021 (RO 2021 629).
+[^9]: RS 173.320.4
+[^10]: Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
+[^11]: Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
+[^12]: Nouvelle teneur selon le ch. I de la D du TAF du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2203).
+[^13]: Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
+[^14]: RS 151.1
+[^15]: RS 172.327.1
+[^16]: Nouvelle teneur selon le ch. I de la D du TAF du 12 déc. 2017, en vigueur depuis le 1er janv. 2018 (RO 2018 3).
+[^17]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^18]: Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 695).
+[^19]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^20]: RS 121
+[^21]: Nouvelle teneur selon le ch. I de la D du TAF du 23 mars 2021, en vigueur depuis le 1er jan. 2021 (RO 2021 629).
+[^22]: Nouvelle teneur selon le ch. I de la D du TAF du 6 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4305).
+[^23]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^24]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^25]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^26]: Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^27]: Introduit par le ch. I de la D du TAF du 19 sept. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5767).
 [^28]: [RO 2006 5287]
-[^29]: RS 195.1
-[^30]: RS 120
+[^29]: La mod. peut être consultée au RO 2008 2189.
+[^30]: RS 171.10
+[^31]: [RO 2006 5287]
+[^32]: RS 195.1
+[^33]: RS 120

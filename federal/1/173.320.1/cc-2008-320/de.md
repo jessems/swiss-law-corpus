@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20211001-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20220701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement<br>für das Bundesverwaltungsgericht
 
 (VGR)
 
-Vom 17. April 2008 (Stand am 1. Oktober 2021)
+Vom 17. April 2008 (Stand am 1. Juli 2022)
 
 Das Bundesverwaltungsgericht (BVGer),
 
@@ -38,13 +38,13 @@ Das Gesamtgericht ist zuständig für:
 - d. die Wahl der Mitglieder der Schlichtungsstelle, die ihr nicht von Amtes wegen angehören;
 - e. Entscheide über Veränderungen des Beschäftigungsgrades der Richter und Richterinnen während der Amtsdauer;
 - f. die Verabschiedung des Geschäftsberichts;
-- g. die Bestellung der Abteilungen und die Wahl ihrer Präsidenten und Präsidentinnen auf Antrag der Verwaltungskommission;
-- h. den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten <br> oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
+- g.[^2] die Bestellung der Abteilungen und die Wahl ihrer Präsidenten und Präsidentinnen;
+- h. den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
 - i. die Anstellung des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder der Stellvertreterin auf Antrag der Verwaltungskommission;
 - j. Beschlüsse betreffend den Beitritt zu internationalen Vereinigungen;
 - k. andere Aufgaben, die ihm vom VGG zugewiesen werden.
 
-###### Art. 2[^2]
+###### Art. 2[^3]
 
 ###### Art. 3 Einberufung
 
@@ -76,19 +76,17 @@ Wählbar sind nur Kandidaten und Kandidatinnen, deren Kandidatur den Mitgliedern
 
 <sup>3</sup> Jedes Mitglied des Gesamtgerichts kann ein anderes Mitglied zur Wahl vorschlagen; das Einverständnis des vorgeschlagenen Mitglieds muss spätestens bei Beginn der Wahlversammlung vorliegen.
 
-###### Art. 6 Wahl der Präsidenten oder Präsidentinnen der Abteilungen
+###### Art. 6[^4] Wahl der Präsidenten oder Präsidentinnen der Abteilungen
 
-<sup>1</sup> Zum Präsidenten oder zur Präsidentin einer Abteilung können nur Kandidaten und Kandidatinnen gewählt werden, deren Kandidatur vorgängig bei der Verwaltungskommission angemeldet und von dieser geprüft worden ist.
+<sup>1</sup> Kandidaturen zur Wahl als Präsident oder Präsidentin einer Abteilung sind bei der Abteilung anzumelden. Diese bestimmt das abteilungsinterne Verfahren und reicht ihren Wahlvorschlag, welcher einen Kandidaten oder eine Kandidatin enthält, der Verwaltungskommission ein.
 
-<sup>2</sup> Die Verwaltungskommission legt die Frist für die Anmeldung von Kandidaturen fest und teilt diese dem Gesamtgericht mit.
+<sup>2</sup> Die Verwaltungskommission legt die Eingabefristen nach Absatz 1 fest und teilt diese den Mitgliedern des Gesamtgerichts mit.
 
-<sup>3</sup> Sie prüft die Kandidaturen und hört die betroffene Abteilung an.
+<sup>3</sup> Die Verwaltungskommission prüft den Wahlvorschlag der Abteilung und stellt ihren Antrag (Art. 16 Abs. 1 Bst. e VGG) spätestens fünf Tage vor der Wahl den Mitgliedern des Gesamtgerichts zu.
 
-<sup>4</sup> Sie teilt ihren Wahlvorschlag zusammen mit den Namen der übrigen geprüften Kandidaten und Kandidatinnen spätestens fünf Tage vor der Wahl den Mitgliedern des Gesamtgerichts mit.
+<sup>4</sup> und <sup>5</sup> *Aufgehoben*
 
-<sup>5</sup> Schlägt die Verwaltungskommission für die Wahl nur einen einzigen Kandidaten oder eine einzige Kandidatin vor und stehen auch keine weiteren geprüften Kandidaturen zur Wahl, so ist der Kandidat oder die Kandidatin nur gewählt, wenn die absolute Mehrheit aller an der Sitzung teilnehmenden Mitglieder des Gesamtgerichts dem Vorschlag zustimmt. Andernfalls wird das Geschäft an die Verwaltungskommission zurückgewiesen.
-
-###### Art. 7[^3]
+###### Art. 7[^5]
 
 ###### Art. 8 Anstellung des Generalsekretärs oder der Generalsekretärin
 
@@ -100,7 +98,7 @@ Für die Anstellung des Generalsekretärs oder der Generalsekretärin und dessen
 
 <sup>2</sup> Gewählt ist, wer mehr als die Hälfte der gültigen Stimmen auf sich vereinigt.
 
-<sup>3</sup> Für die Bestimmung des absoluten Mehrs nach Artikel 22 VGG werden die leeren und die ungültigen Wahlzettel nicht gezählt. Vorbehalten bleibt Artikel 6 Absatz 5.
+<sup>3</sup> Für die Bestimmung des absoluten Mehrs nach Artikel 22 VGG werden die leeren und die ungültigen Wahlzettel nicht gezählt.[^6]
 
 <sup>4</sup> Erreicht niemand das absolute Mehr, so scheidet nach jedem Wahlgang der Kandidat oder die Kandidatin mit der geringsten Stimmenzahl aus.
 
@@ -192,7 +190,7 @@ Die Präsidentenkonferenz ist insbesondere zuständig für:
 
 <sup>4</sup> Die Präsidentenkonferenz kann Geschäfte an eines oder mehrere ihrer Mitglieder oder an das Generalsekretariat delegieren.
 
-## 4a. Abschnitt:[^4] Abteilungspräsidium
+## 4a. Abschnitt:[^7] Abteilungspräsidium
 
 ###### Art. 14a
 
@@ -218,12 +216,12 @@ Er oder sie ist insbesondere dafür zuständig:
 
 <sup>1</sup>
 
-Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung einschliesslich der wissenschaftlichen Dienste vor und übt die Aufsicht über die Geschäftsführung der Schätzungskommissionen und ihrer Präsidenten oder Präsidentinnen aus. Er oder sie ist zuständig für die Vorbereitung und Ausführung der vom Gesamtgericht, der Verwaltungskommission und der Präsidentenkonferenz gefassten Beschlüsse. Dabei ist er oder sie insbesondere zuständig für:[^5]
+Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung einschliesslich der wissenschaftlichen Dienste vor und übt die Aufsicht über die Geschäftsführung der Schätzungskommissionen und ihrer Präsidenten oder Präsidentinnen aus. Er oder sie ist zuständig für die Vorbereitung und Ausführung der vom Gesamtgericht, der Verwaltungskommission und der Präsidentenkonferenz gefassten Beschlüsse. Dabei ist er oder sie insbesondere zuständig für:[^8]
 
 - a. den Erlass von Weisungen und einheitlichen Regeln, insbesondere in den Bereichen Personal, Registratur, Dossierführung, Sicherheit und Archivierung;
 - b. die Liegenschaftsverwaltung (Unterhalt, Benützung, Bauten, Miete);
 - c. die Vorbereitung von Rechnung, Voranschlag und Finanzplan sowie die Kontrolle des Finanzwesens;
-- d. die Informations- und Öffentlichkeitsarbeit gemäss dem Informationsreglement vom 21. Februar 2008[^6] für das Bundesverwaltungsgericht;
+- d. die Informations- und Öffentlichkeitsarbeit gemäss dem Informationsreglement vom 21. Februar 2008[^9] für das Bundesverwaltungsgericht;
 - e. die Vorbereitung und Ausführung von Personalentscheiden, welche die Richter und Richterinnen sowie die Gerichtsschreiber und Gerichtsschreiberinnen betreffen;
 - f. sämtliche Personalentscheide, welche das übrige Personal betreffen; die Abteilungen sind in geeigneter Form in die Entscheidfindung einzubeziehen;
 - g. die Gewährleistung der Sicherheit;
@@ -234,11 +232,11 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 <sup>3</sup> Der Stellvertreter oder die Stellvertreterin unterstützt den Generalsekretär oder die Generalsekretärin und nimmt zusammen mit ihm oder ihr die dem Generalsekretariat zugewiesenen Aufgaben wahr.
 
-## 6. Abschnitt: Schlichtungsbehörden[^7]
+## 6. Abschnitt: Schlichtungsbehörden[^10]
 
-###### Art. 16 Schlichtungsstelle[^8]
+###### Art. 16 Schlichtungsstelle[^11]
 
-<sup>1</sup> Zur Beilegung von Konflikten zwischen Richtern und Richterinnen besteht eine Schlichtungsstelle. Diese setzt sich zusammen aus dem Präsidenten oder der Präsidentin des Bundesverwaltungsgerichts und sechs weiteren Mitgliedern.[^9]
+<sup>1</sup> Zur Beilegung von Konflikten zwischen Richtern und Richterinnen besteht eine Schlichtungsstelle. Diese setzt sich zusammen aus dem Präsidenten oder der Präsidentin des Bundesverwaltungsgerichts und sechs weiteren Mitgliedern.[^12]
 
 <sup>2</sup> Die Mitglieder werden vom Gesamtgericht gewählt; die Amtsdauer richtet sich nach Artikel 9 Absatz 1 VGG. Sie gehören weder der Verwaltungskommission an noch sind sie Präsidenten oder Präsidentinnen einer Abteilung.
 
@@ -248,9 +246,9 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 <sup>5</sup> Die Schlichtungsstelle erlässt ein Verfahrensreglement und unterbreitet es dem Gesamtgericht zur Genehmigung.
 
-###### Art. 16a[^10] Schlichtungskommission
+###### Art. 16a[^13] Schlichtungskommission
 
-<sup>1</sup> Die Schlichtungskommission gemäss dem Gleichstellungsgesetz vom 24. März 1995[^11] besteht aus einem Präsidenten oder einer Präsidentin und einem Vizepräsidenten oder einer Vizepräsidentin, wobei diese beiden Funktionen mit Personen unterschiedlichen Geschlechts zu besetzen sind, sowie vier Mitgliedern und vier Ersatzmitgliedern, welche den Arbeitgeber sowie die Arbeitnehmer und Arbeitnehmerinnen paritätisch vertreten. Sie zählen gleich viele Frauen wie Männer.
+<sup>1</sup> Die Schlichtungskommission gemäss dem Gleichstellungsgesetz vom 24. März 1995[^14] besteht aus einem Präsidenten oder einer Präsidentin und einem Vizepräsidenten oder einer Vizepräsidentin, wobei diese beiden Funktionen mit Personen unterschiedlichen Geschlechts zu besetzen sind, sowie vier Mitgliedern und vier Ersatzmitgliedern, welche den Arbeitgeber sowie die Arbeitnehmer und Arbeitnehmerinnen paritätisch vertreten. Sie zählen gleich viele Frauen wie Männer.
 
 <sup>2</sup> Der Arbeitgeber wird durch mindestens ein Mitglied des Gerichts und einen Mitarbeiter oder eine Mitarbeiterin in Führungsposition jeweils unterschiedlichen Geschlechts vertreten. Es sind zwei Ersatzmitglieder unterschiedlichen Geschlechts zu stellen. Die Vertreter und Vertreterinnen des Arbeitgebers werden von der Verwaltungskommission gewählt.
 
@@ -262,7 +260,7 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 <sup>6</sup> Die Amtsdauer der Mitglieder einschliesslich des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin beträgt vier Jahre. Einmalige Wiederwahl ist möglich.
 
-<sup>7</sup> Für das Verfahren sind die Bestimmungen der Verordnung vom 10. Dezember 2004[^12] über die Schlichtungskommission gemäss Gleichstellungsgesetz sinngemäss anwendbar.
+<sup>7</sup> Für das Verfahren sind die Bestimmungen der Verordnung vom 10. Dezember 2004[^15] über die Schlichtungskommission gemäss Gleichstellungsgesetz sinngemäss anwendbar.
 
 ## 7. Abschnitt: Unterschriften
 
@@ -270,7 +268,7 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 <sup>1</sup> Bei Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Verwaltungskommission fallen, unterzeichnen der Präsident oder die Präsidentin des Bundesverwaltungsgerichts und der Generalsekretär oder die Generalsekretärin gemeinsam.
 
-<sup>2</sup> Bei Geschäften, die in die Zuständigkeit der Präsidentenkonferenz fallen, unterzeichnen der oder die Vorsitzende und der Generalsekretär oder die Generalsekretärin gemeinsam.[^13]
+<sup>2</sup> Bei Geschäften, die in die Zuständigkeit der Präsidentenkonferenz fallen, unterzeichnen der oder die Vorsitzende und der Generalsekretär oder die Generalsekretärin gemeinsam.[^16]
 
 <sup>3</sup> Bei Geschäften, die in die alleinige Zuständigkeit des Präsidenten oder der Präsidentin des Bundesverwaltungsgerichts fallen, unterzeichnet dieser oder diese allein.
 
@@ -282,7 +280,7 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 ###### Art. 18 Zahl und Zusammensetzung
 
-<sup>1</sup> Das Bundesverwaltungsgericht besteht aus sechs Abteilungen.[^14]
+<sup>1</sup> Das Bundesverwaltungsgericht besteht aus sechs Abteilungen.[^17]
 
 <sup>2</sup> Die Abteilungen setzen sich aus den ihnen vom Gesamtgericht zugeteilten Richtern und Richterinnen zusammen.
 
@@ -304,7 +302,7 @@ Bei Vakanzen entscheidet das Bundesverwaltungsgericht vor der Ausschreibung durc
 
 Soweit die Aufgaben und die Organisation nicht durch das VGG oder dieses Geschäftsreglement festgelegt sind, organisieren sich die Abteilungen selbst.
 
-###### Art. 22[^15] Vereinigte Abteilungen
+###### Art. 22[^18] Vereinigte Abteilungen
 
 <sup>1</sup> Der oder die Vorsitzende der Präsidentenkonferenz präsidiert die Sitzung der vereinigten Abteilungen.
 
@@ -316,21 +314,21 @@ Soweit die Aufgaben und die Organisation nicht durch das VGG oder dieses Geschä
 
 <sup>5</sup> Die Präsidentenkonferenz regelt das Verfahren der vereinigten Abteilungen in einer Richtlinie.
 
-<sup>6</sup> Die Abteilungen IV, V und VI regeln das Verfahren der vereinigten Abteilungen IV, V und VI. In diesem Verfahren findet Absatz 1 keine Anwendung.[^16]
+<sup>6</sup> Die Abteilungen IV, V und VI regeln das Verfahren der vereinigten Abteilungen IV, V und VI. In diesem Verfahren findet Absatz 1 keine Anwendung.[^19]
 
 ###### Art. 23 Zuständigkeiten
 
-<sup>1</sup> Die erste Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen Infrastruktur, Umwelt, Abgaben und Personal haben, sowie Verfahren aufgrund des Nachrichtendienstgesetzes vom 25. September 2015[^17].[^18]
+<sup>1</sup> Die erste Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen Infrastruktur, Umwelt, Abgaben und Personal haben, sowie Verfahren aufgrund des Nachrichtendienstgesetzes vom 25. September 2015[^20].[^21]
 
-<sup>2</sup> Die zweite Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen Wirtschaft, Wettbewerb und Bildung haben. Sie ist für die Behandlung von Beschwerden gegen genehmigungspflichtige Beschaffungsmassnahmen aufgrund des Nachrichtendienstgesetzes zuständig.[^19]
+<sup>2</sup> Die zweite Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen Wirtschaft, Wettbewerb und Bildung haben. Sie ist für die Behandlung von Beschwerden gegen genehmigungspflichtige Beschaffungsmassnahmen aufgrund des Nachrichtendienstgesetzes zuständig.[^22]
 
-<sup>3</sup> Die dritte Abteilung behandelt Geschäfte*,*die ihren Schwerpunkt in den Bereichen Sozialversicherungen und Gesundheit haben.[^20]
+<sup>3</sup> Die dritte Abteilung behandelt Geschäfte*,*die ihren Schwerpunkt in den Bereichen Sozialversicherungen und Gesundheit haben.[^23]
 
-<sup>4</sup> Die vierte und die fünfte Abteilung behandeln Geschäfte, die ihren Schwerpunkt im Bereich des Asylrechts haben.[^21]
+<sup>4</sup> Die vierte und die fünfte Abteilung behandeln Geschäfte, die ihren Schwerpunkt im Bereich des Asylrechts haben.[^24]
 
-<sup>5</sup> Die sechste Abteilung behandelt Geschäfte, die ihren Schwerpunkt im Bereich des Ausländer- und Bürgerrechts haben.[^22]
+<sup>5</sup> Die sechste Abteilung behandelt Geschäfte, die ihren Schwerpunkt im Bereich des Ausländer- und Bürgerrechts haben.[^25]
 
-<sup>6</sup> Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.[^23]
+<sup>6</sup> Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.[^26]
 
 ###### Art. 24 Zuteilung der Geschäfte und Ausgleichung der Geschäftslast
 
@@ -435,7 +433,7 @@ Die Fünferbesetzung besteht aus:
 - b. dem Präsidenten oder der Präsidentin der zuständigen Kammer, falls er oder sie nicht bereits zum ordentlichen Spruchkörper gehört;
 - c. soweit notwendig einem oder zwei weiteren Mitgliedern der Abteilung. Diese sind gemäss Artikel 31 Absatz 3 zu bestimmen, sofern nicht der Abteilungspräsident oder die Abteilungspräsidentin gemäss Abteilungsreglement als weiteres Mitglied mitwirkt.
 
-<sup>3bis</sup> Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.[^24]
+<sup>3bis</sup> Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.[^27]
 
 <sup>4</sup> Die Abteilungen regeln, ob und in welcher Form den Parteien die Zusammensetzung des Spruchkörpers bekannt gegeben wird.
 
@@ -477,13 +475,13 @@ Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richter und Richterin
 
 ###### Art. 38 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Geschäftsreglement vom 11. Dezember 2006[^25] für das Bundesverwaltungsgericht wird aufgehoben.
+<sup>1</sup> Das Geschäftsreglement vom 11. Dezember 2006[^28] für das Bundesverwaltungsgericht wird aufgehoben.
 
-<sup>2</sup> ...[^26]
+<sup>2</sup> …[^29]
 
 ###### Art. 39 Übergangsbestimmung zu Artikel 19
 
-Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember 2002[^27] (Übergangsbestimmung zu Art. 40*a*) ist bis 31. Dezember 2008 verbindlich. Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
+Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember 2002[^30] (Übergangsbestimmung zu Art. 40*a*) ist bis 31. Dezember 2008 verbindlich. Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
 
 ###### Art. 40 Übergangsbestimmung zu Artikel 31
 
@@ -493,7 +491,7 @@ Bei der Zuteilung der Geschäfte, die das Bundesverwaltungsgericht gemäss Artik
 
 <sup>1</sup> Auf hängige Verfahren ist das neue Recht anwendbar.
 
-<sup>2</sup> Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 1−3 des Geschäftsreglements vom 11. Dezember 2006[^28] für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+<sup>2</sup> Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 1−3 des Geschäftsreglements vom 11. Dezember 2006[^31] für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
 
 ###### Art. 42 Inkrafttreten
 
@@ -622,9 +620,9 @@ Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 - – Adoptionsvermittlung;
 - – Leistungen des Bundes für den Straf- und Massnahmenvollzug;
 - – finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehörige;
-- – Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 2014[^29];
+- – Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 2014[^32];
 - – vorläufige Verweigerung der Einreise und Zuweisung eines Aufenthaltsortes am Flughafen (Ausländerrecht);
-- – Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 1997[^30] über Massnahmen zur Wahrung der inneren Sicherheit;
+- – Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 1997[^33] über Massnahmen zur Wahrung der inneren Sicherheit;
 - – Teilung eingezogener Vermögenswerte;
 - – Waffenrecht;
 - – Amts- oder Rechtshilfe, soweit sie Geschäfte der sechsten Abteilung betrifft;
@@ -633,32 +631,35 @@ Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 <sup>3</sup> Der sechsten Abteilung können weitere asylrechtliche Geschäfte zugeteilt werden.
 
 [^1]: SR 173.32
-[^2]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1373).
-[^3]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 23. März 2021, mit Wirkung seit 1. Jan. 2021 (AS 2021 629).
-[^4]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^5]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 23. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 629).
-[^6]: SR 173.320.4
-[^7]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Juli 2017 (AS 2017 3401).
-[^8]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Juli 2017 (AS 2017 3401).
-[^9]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 25. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2203).
-[^10]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Juli 2017 (AS 2017 3401).
-[^11]: SR 151.1
-[^12]: SR 172.327.1
-[^13]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 12. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2018 3).
-[^14]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^15]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 18. März 2014, in Kraft seit 1. April 2014 (AS 2014 695).
-[^16]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^17]: SR 121
-[^18]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 23. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 629).
-[^19]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 6. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4305).
-[^20]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^21]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^22]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^23]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^24]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5767).
-[^25]: [AS 2006 5287]
-[^26]: Die Änderung kann unter AS 2008 2189 konsultiert werden.
-[^27]: SR 171.10
+[^2]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 14. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 355).
+[^3]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1373).
+[^4]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 14. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 355).
+[^5]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 23. März 2021, mit Wirkung seit 1. Jan. 2021 (AS 2021 629).
+[^6]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 14. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 355).
+[^7]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
+[^8]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 23. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 629).
+[^9]: SR 173.320.4
+[^10]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Juli 2017 (AS 2017 3401).
+[^11]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Juli 2017 (AS 2017 3401).
+[^12]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 25. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2203).
+[^13]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Juli 2017 (AS 2017 3401).
+[^14]: SR 151.1
+[^15]: SR 172.327.1
+[^16]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 12. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2018 3).
+[^17]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
+[^18]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 18. März 2014, in Kraft seit 1. April 2014 (AS 2014 695).
+[^19]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
+[^20]: SR 121
+[^21]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 23. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 629).
+[^22]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 6. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4305).
+[^23]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
+[^24]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
+[^25]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
+[^26]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
+[^27]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5767).
 [^28]: [AS 2006 5287]
-[^29]: SR 195.1
-[^30]: SR 120
+[^29]: Die Änderung kann unter AS 2008 2189 konsultiert werden.
+[^30]: SR 171.10
+[^31]: [AS 2006 5287]
+[^32]: SR 195.1
+[^33]: SR 120
