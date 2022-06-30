@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/6/1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/194159/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/243236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6972"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VII D/6/1
 Gesetz über den öffentlichen Verkehr
 (öV-Gesetz)
-Vom 5. Mai 1996 (Stand 1. Januar 2011)
+Vom 5. Mai 1996 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1996)
 
@@ -38,12 +38,11 @@ Art. 3
 Massnahmen
 
 Der Kanton und die Gemeinden gewährleisten zusammen mit dem Bund
-auf der Basis des Eisenbahngesetzes (EBG) den öffentlichen Regionalverkehr durch Abgeltung der ungedeckten Kosten des Verkehrsangebotes an
-die Transportunternehmungen (Art. 49 ff. EBG) und durch Finanzhilfen und
-Darlehen an technische Verbesserungen und Betriebsumstellungen (Art. 56,
-57 und 60 EBG).
+auf der Basis des Personenbeförderungsgesetzes (PBG)1) den öffentlichen
+Regionalverkehr durch Abgeltung der ungedeckten Kosten des Verkehrsangebotes an die Transportunternehmungen (Art. 28 ff. PBG) und durch
+Finanzhilfen und Darlehen an technische Verbesserungen und Betriebsumstellungen. *
 2
-Im weiteren gestaltet und fördert der Kanton zusammen mit den Gemein den unter Vorbehalt der Bundesvorschriften den öffentlichen Verkehr durch
+Im weiteren gestaltet und fördert der Kanton zusammen mit den Gemeinden unter Vorbehalt der Bundesvorschriften den öffentlichen Verkehr durch
 eine aktive Verkehrspolitik sowie durch die Ausrichtung von Beiträgen.
 3
 Die Massnahmen richten sich nach folgenden Zielsetzungen:
@@ -53,14 +52,17 @@ Kanton, wobei grundsätzlich ein Stundentakt vorzusehen ist;
 b.
 Verbesserung der Anschlüsse von und zu den angrenzenden regionalen und übergeordneten Verkehrsnetzen, insbesondere beim
 Knotenbahnhof Ziegelbrücke, und rasche Erreichbarkeit ausserkantonaler zentraler Orte, insbesondere Zürich;
-c.
-Gewährung möglichst gleicher Entwicklungschancen für alle
-Gemeinden unter Berücksichtigung volks- und betriebswirtschaftlicher Gesichtspunkte;
+c. *
+Erschliessung aller Ortschaften mit dem öffentlichen Verkehr;
 d.
 Verbesserung der Nahtstellen zwischen dem öffentlichen und privaten Verkehr;
 e.
 Schaffung finanzieller und anderer Anreize zur vermehrten Benützung der öffentlichen Verkehrsmittel.
 1
+
+1)
+
+SR 745.1
 
 SBE VI/3 244
 
@@ -85,7 +87,7 @@ des Kantons und der Gemeinden abgegolten. Transportunternehmungen
 oder Dritten (z. B. Gemeinden, Industriebetrieben) können für weitere Investitionen, wie das Erstellen von Parkplätzen an Bahnhöfen, Haltestellen und
 Anschlussgeleisen, Finanzhilfen gewährt werden.
 2
-Die Finanzhilfen des Kantons und der Gemeinden können in Form von Bei trägen, Darlehen, Kapitalbeteiligung oder Bürgschaften erfolgen.
+Die Finanzhilfen des Kantons und der Gemeinden können in Form von Beiträgen, Darlehen, Kapitalbeteiligung oder Bürgschaften erfolgen.
 1
 
 Art. 6
@@ -144,7 +146,7 @@ Der Kanton übernimmt den Kantonsanteil an den Kosten des Regionalverkehrs, die 
 Er trägt zudem die Kosten für Angebote des Regionalverkehrs, die nicht
 vom Bund mitfinanziert werden. *
 3
-…… *
+…*
 1
 
 Art. 10
@@ -288,6 +290,26 @@ geändert
 
 SBE XI/5 340
 
+05.09.2021
+
+01.07.2022
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2022 23
+
+05.09.2021
+
+01.07.2022
+
+Art. 3 Abs. 3, c.
+
+geändert
+
+SBE 2022 23
+
 5
 
 VII D/6/1
@@ -302,6 +324,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 3 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 23
+
+Art. 3 Abs. 3, c.
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 23
 
 Art. 7 Abs. 2
 
