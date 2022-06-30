@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.213"
 title: "Übergangsverordnung zum Bundesgesetz über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-04-16"
-source: "https://www.lexfind.ch/tolv/215334/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33898"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 gesetzlichen Grundlagen für Verordnungen des
 Bundesrates zur Bewältigung der Covid-19-Epidemie
 (Übergangsverordnung Covid-19-Gesetz)
-Vom 9. März 2022 (Stand 16. April 2022)
+Vom 9. März 2022 (Stand 1. Juli 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 2bis lit. b der Kantonsverfassung,
@@ -145,11 +145,10 @@ Das Departement Bildung, Kultur und Sport (BKS) ist zuständig für die Behandlu
 3
 
 961.213
-4. Solidarbürgschaften im Sport
-§ 7
-Solidarbürgschaften im Sport
-1
-Das BKS kann gemäss Art. 13 lit. b Ziff. 5 der Covid-19-Verordnung Mannschaftssport Sicherheiten in Form von Solidarbürgschaften leisten.
+4. … *
+§ 7*
+
+…
 
 5. Unterstützung von Veranstaltungsunternehmen
 § 8
@@ -179,3 +178,53 @@ Staatsschreiberin
 FILIPPI
 
 4
+
+961.213
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+09.03.2022
+09.03.2022
+
+Inkrafttreten
+01.07.2022
+01.07.2022
+
+Element
+Titel 4.
+§7
+
+Änderung
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+2022/06-01
+2022/06-01
+
+5
+
+961.213
+
+Änderungstabelle - Nach Paragraph
+Element
+Titel 4.
+§7
+
+6
+
+Beschluss
+09.03.2022
+09.03.2022
+
+Inkrafttreten
+01.07.2022
+01.07.2022
+
+Änderung
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+2022/06-01
+2022/06-01
