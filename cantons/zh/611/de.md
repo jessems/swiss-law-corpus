@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/611-115.html"
+version: "2022-07-01"
+source: "https://zh.odat.ch/cc/611-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ beschliesst:
 - b. Festlegung der zu erbringenden Leistungen,
 - c. Verbindung von Leistungen und finanziellen Mitteln,
 - d. Globalbudgetierung,
-- e. Übereinstimmung von Aufgaben, Kompetenzenund Verantwortung.
+- e. Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
 
 ###### § 3[^3] b. Verursacherprinzip
 
@@ -207,7 +207,7 @@ Budgetkredite dürfen grundsätzlich nicht überschritten werden.
 
 <sup>2</sup> Kreditüberschreitungen sind nur zulässig, falls die Kompensation innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen hätte.
 
-<sup>3</sup> Die vom Regierungsrat bewilligten Kreditüberschreitungen werden dem Kantonsrat in den Zwischenberichten und im Geschäftsbericht zur Kenntnis gebracht.
+<sup>3</sup> Die vom Regierungsrat bewilligten Kreditüberschreitungen werden dem Kantonsrat im Geschäftsbericht zur Kenntnis gebracht.[^9]
 
 ## IV. Rücklagen und Kreditübertragung
 
@@ -239,11 +239,11 @@ Budgetkredite dürfen grundsätzlich nicht überschritten werden.
 
 ## V. Berichterstattung
 
-###### § 26[^3] Zwischenbericht
+###### § 26[^9] Zwischenbericht
 
-<sup>1</sup> Der Regierungsrat erstellt zweimal jährlich einen Zwischenbericht über die finanzielle Entwicklung des Kantons, bedeutende Veränderungen in der Leistungsentwicklung sowie über Kreditüberschreitungen und Nachtragskredite.
+<sup>1</sup> Der Regierungsrat erstellt einen Zwischenbericht über die finanzielle Entwicklung des Kantons, bedeutende Veränderungen in der Leistungsentwicklung und Nachtragskredite.
 
-<sup>2</sup> Er leitet die Zwischenberichte dem Kantonsrat zur Kenntnisnahme zu und unterbreitet diesem Vorschläge zur nachhaltigen Senkung des Aufwands.
+<sup>2</sup> Er leitet den Zwischenbericht dem Kantonsrat zur Kenntnisnahme zu.
 
 ###### § 27[^3] Geschäftsbericht
 
@@ -331,7 +331,7 @@ Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher
 
 Die Ausgabenbewilligung erfolgt
 
-- a. [^9] bei neuen einmaligen Ausgaben für einen bestimmten Zweck über 4 Millionen Franken und für neue wiederkehrende Ausgaben über 400 000 Franken durch Verpflichtungskredit des Kantonsrates,
+- a. [^10] bei neuen einmaligen Ausgaben für einen bestimmten Zweck über 4 Millionen Franken und für neue wiederkehrende Ausgaben über 400 000 Franken durch Verpflichtungskredit des Kantonsrates,
 - b. in den übrigen Bereichen durch Beschluss des Regierungsrates.
 
 ###### § 37[^3] Neue und gebundene Ausgaben
@@ -342,8 +342,8 @@ Die Ausgabenbewilligung erfolgt
 
 - a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwingend erforderlich ist und namentlich der Beschaffung und Erneuerung der für die Verwaltungstätigkeit erforderlichen personellen und sachlichen Mittel dient,
 - b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
-- c. [^10] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
-- d. [^9] sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 4 Millionen Franken betrifft.
+- c. [^11] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
+- d. [^10] sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 4 Millionen Franken betrifft.
 
 ###### § 38[^3] Verpflichtungskredit – a. Zweck
 
@@ -389,7 +389,7 @@ Wird ein vom Kantonsrat oder von den Stimmberechtigten bewilligter Verpflichtung
 
 <sup>3</sup> Der Kantonsrat genehmigt die Abrechnung.
 
-###### § 43a[^11] Zahlungsfristen
+###### § 43a[^12] Zahlungsfristen
 
 <sup>1</sup> Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
 
@@ -472,7 +472,7 @@ Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals a
 - c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
 - d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
 
-<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^12]
+<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^13]
 
 ## III. Konsolidierte Rechnung
 
@@ -546,11 +546,11 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 - c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens,
 - d. die Erstellung der Staatsfinanzstatistik.
 
-<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^13]
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^14]
 
-§§ 61 und 62.[^14]
+§§ 61 und 62.[^15]
 
-# F.[^15] Schlussbestimmungen[^16]
+# F.[^16] Schlussbestimmungen[^17]
 
 ###### § 63[^3] Aufhebung bisherigen Rechts
 
@@ -564,12 +564,12 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^17]: . . .[^18]
-- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^19]: . . .[^18]
-- c. [^20] Das Kantonsratsgesetz vom 5. April 1981[^21]: . . .[^18]
-- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^22]: . . .[^18]
-- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^23]: . . .[^18]
-- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^24]: . . .[^18]
+- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^18]: . . .[^19]
+- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^20]: . . .[^19]
+- c. [^21] Das Kantonsratsgesetz vom 5. April 1981[^22]: . . .[^19]
+- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^23]: . . .[^19]
+- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^24]: . . .[^19]
+- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^25]: . . .[^19]
 
 # Übergangsbestimmungen zum Inkraftsetzungsbeschluss vom 12. März 2008
 
@@ -599,23 +599,24 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^6]: Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 [^7]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 [^8]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
-[^9]: Fassung gemäss G vom 17. August 2020 (OS 76, 373; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
-[^10]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-[^11]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
-[^12]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
-[^13]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^14]: Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
-[^15]: Fassung gemäss Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
-[^16]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^17]: LS 131.1.
-[^18]: Text siehe OS 62, 354.
-[^19]: LS 132.2.
-[^20]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
-[^21]: LS 171.1.
-[^22]: LS 175.2.
-[^23]: LS 211.1.
-[^24]: LS 614.
-[^25]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
-[^26]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^27]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
-[^28]: Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
+[^9]: Fassung gemäss G vom 15. November 2021 (OS 77, 230; ABl 2020-05-08). In Kraft seit 1. Juli 2022.
+[^10]: Fassung gemäss G vom 17. August 2020 (OS 76, 373; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
+[^11]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
+[^12]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^13]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
+[^14]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
+[^15]: Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
+[^16]: Fassung gemäss Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
+[^17]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^18]: LS 131.1.
+[^19]: Text siehe OS 62, 354.
+[^20]: LS 132.2.
+[^21]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
+[^22]: LS 171.1.
+[^23]: LS 175.2.
+[^24]: LS 211.1.
+[^25]: LS 614.
+[^26]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
+[^27]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^28]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
+[^29]: Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
