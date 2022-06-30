@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-262-20220101-fr-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-262-20220701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code de procédure civile
 
 (CPC)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 décembre 2008 (Etat le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -859,7 +859,7 @@ Les décisions relatives aux avances de frais et aux sûretés peuvent faire l�
 
 <sup>2</sup> Lorsqu’aucune des parties n’obtient entièrement gain de cause, les frais sont répartis selon le sort de la cause.
 
-<sup>3</sup> Lorsque plusieurs personnes participent au procès en tant que parties principales ou accessoires, le tribunal détermine la part de chacune au frais du procès. Il peut les tenir pour solidairement responsables.
+<sup>3</sup> Lorsque plusieurs personnes participent au procès en tant que parties principales ou accessoires, le tribunal détermine la part de chacune aux frais du procès. Il peut les tenir pour solidairement responsables.
 
 ###### Art. 107 Répartition en équité
 
@@ -2991,7 +2991,7 @@ Une partie peut demander la révision de la décision entrée en force au tribun
 
 La révision pour violation de la convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^157] peut être demandée aux conditions suivantes:
 
-- a. la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la CEDH ou de ses protocoles;
+- a.[^158] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -3043,9 +3043,9 @@ La décision sur la demande en révision peut faire l’objet d’un recours.
 
 <sup>1</sup> Les décisions sont exécutées selon les dispositions du présent chapitre.
 
-<sup>2</sup> Les décisions portant sur le versement d’une somme ou la fourniture de sûretés sont exécutées selon les dispositions de la LP[^158].
+<sup>2</sup> Les décisions portant sur le versement d’une somme ou la fourniture de sûretés sont exécutées selon les dispositions de la LP[^159].
 
-<sup>3</sup> La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la LDIP[^159] n’en dispose autrement.
+<sup>3</sup> La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la LDIP[^160] n’en dispose autrement.
 
 ###### Art. 336 Caractère exécutoire
 
@@ -3082,7 +3082,7 @@ Un des tribunaux suivants est impérativement compétent pour ordonner les mesur
 
 <sup>2</sup> Le tribunal rend sa décision en procédure sommaire.
 
-###### Art. 340[^160] Mesures conservatoires
+###### Art. 340[^161] Mesures conservatoires
 
 Le tribunal de l’exécution peut ordonner des mesures conservatoires, si nécessaire sans entendre préalablement la partie adverse.
 
@@ -3104,13 +3104,13 @@ Les décisions prévoyant une prestation conditionnelle ou subordonnée à contr
 
 Lorsque la décision prescrit une obligation de faire, de s’abstenir ou de tolérer, le tribunal de l’exécution peut:
 
-- a. assortir la décision de la menace de la peine prévue à l’art. 292 CP[^161];
+- a. assortir la décision de la menace de la peine prévue à l’art. 292 CP[^162];
 - b. prévoir une amende d’ordre de 5000 francs au plus;
 - c. prévoir une amende d’ordre de 1000 francs au plus pour chaque jour d’inexécution;
 - d. prescrire une mesure de contrainte telle que l’enlèvement d’une chose mobilière ou l’expulsion d’un immeuble;
 - e. ordonner l’exécution de la décision par un tiers.
 
-<sup>1bis</sup> Lorsque la décision prévoit une interdiction au sens de l’art. 28*b* CC[^162], le tribunal chargé de statuer sur l’exécution peut ordonner, à la requête du demandeur, une surveillance électronique au sens de l’art. 28*c* CC.[^163]
+<sup>1bis</sup> Lorsque la décision prévoit une interdiction au sens de l’art. 28*b* CC[^163], le tribunal chargé de statuer sur l’exécution peut ordonner, à la requête du demandeur, une surveillance électronique au sens de l’art. 28*c* CC.[^164]
 
 <sup>2</sup> La partie succombante et les tiers sont tenus de fournir tous renseignements utiles et de tolérer les perquisitions nécessaires.
 
@@ -3155,15 +3155,15 @@ Les titres authentiques relatifs à des prestations de toute nature peuvent êtr
 
 Ne sont pas directement exécutoires les titres relatifs à des prestations:
 
-- a. relevant de la loi du 24 mars 1995 sur l’égalité[^164];
+- a. relevant de la loi du 24 mars 1995 sur l’égalité[^165];
 - b. découlant de contrats de bail à loyer ou à ferme d’habitations et de locaux commerciaux et de bail à ferme agricole;
-- c. relevant de la loi du 17 décembre 1993 sur la participation[^165];
-- d. découlant d’un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^166];
+- c. relevant de la loi du 17 décembre 1993 sur la participation[^166];
+- d. découlant d’un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^167];
 - e. découlant de contrats conclus avec des consommateurs (art. 32).
 
 ###### Art. 349 Titre portant sur une prestation en argent
 
-Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP[^167].
+Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP[^168].
 
 ###### Art. 350 Titre portant sur une autre prestation
 
@@ -3187,9 +3187,9 @@ Une décision judiciaire concernant la prestation due est réservée dans tous l
 
 ###### Art. 353 Champ d’application
 
-<sup>1</sup> Les dispositions de la présente partie s’appliquent aux procédures devant les tribunaux arbitraux ayant leur siège en Suisse, sauf si les dispositions du chapitre 12 de la LDIP[^168] sont applicables.
+<sup>1</sup> Les dispositions de la présente partie s’appliquent aux procédures devant les tribunaux arbitraux ayant leur siège en Suisse, sauf si les dispositions du chapitre 12 de la LDIP[^169] sont applicables.
 
-<sup>2</sup> Les parties peuvent, par une déclaration dans la convention d’arbitrage ou dans une convention ultérieure, exclure l’application de la présente partie et convenir que les dispositions du chapitre 12 de la LDIP sont applicables. La déclaration doit satisfaire aux conditions de forme de l’art. 358.[^169]
+<sup>2</sup> Les parties peuvent, par une déclaration dans la convention d’arbitrage ou dans une convention ultérieure, exclure l’application de la présente partie et convenir que les dispositions du chapitre 12 de la LDIP sont applicables. La déclaration doit satisfaire aux conditions de forme de l’art. 358.[^170]
 
 ###### Art. 354 Objet de la convention d’arbitrage
 
@@ -3222,9 +3222,9 @@ Le canton du siège du tribunal arbitral désigne un tribunal différent ou comp
 - b. prolonge la mission du tribunal arbitral;
 - c. assiste le tribunal arbitral dans l’accomplissement de tout acte de procédure.
 
-<sup>3</sup> L’autorité judiciaire compétente statue en procédure sommaire, sauf dans le cas prévu à l’al. 1, let. a.[^170]
+<sup>3</sup> L’autorité judiciaire compétente statue en procédure sommaire, sauf dans le cas prévu à l’al. 1, let. a.[^171]
 
-## Titre 2 Convention et clause d’arbitrage[^171]
+## Titre 2 Convention et clause d’arbitrage[^172]
 
 ###### Art. 357 Convention d’arbitrage
 
@@ -3236,7 +3236,7 @@ Le canton du siège du tribunal arbitral désigne un tribunal différent ou comp
 
 <sup>1</sup> La convention d’arbitrage est passée en la forme écrite ou par tout autre moyen permettant d’en établir la preuve par un texte.
 
-<sup>2</sup> Les dispositions de la présente partie s’appliquent par analogie aux clauses d’arbitrage prévues dans des actes juridiques unilatéraux ou des statuts.[^172]
+<sup>2</sup> Les dispositions de la présente partie s’appliquent par analogie aux clauses d’arbitrage prévues dans des actes juridiques unilatéraux ou des statuts.[^173]
 
 ###### Art. 359 Contestation de la compétence du tribunal arbitral
 
@@ -3278,7 +3278,7 @@ Lorsque la convention d’arbitrage ne prévoit pas d’autre organe de nominati
 
 ###### Art. 363 Obligation de déclarer
 
-<sup>1</sup> Toute personne à laquelle est proposé un mandat d’arbitre doit révéler sans retard l’existence des faits qui pourraient éveiller des doutes légitimes sur son indépendance ou son impartialité.[^173]
+<sup>1</sup> Toute personne à laquelle est proposé un mandat d’arbitre doit révéler sans retard l’existence des faits qui pourraient éveiller des doutes légitimes sur son indépendance ou son impartialité.[^174]
 
 <sup>2</sup> Cette obligation perdure jusqu’à la clôture de la procédure arbitrale.
 
@@ -3317,7 +3317,7 @@ Un arbitre peut être récusé dans les cas suivants:
 - b. en présence d’un motif de récusation prévu par le règlement d’arbitrage adopté par les parties;
 - c. en cas de doutes légitimes sur son indépendance ou son impartialité.
 
-<sup>2</sup> Une partie ne peut récuser un arbitre qu’elle a désigné ou contribué à désigner que pour un motif dont, bien qu’ayant fait preuve de la diligence requise, elle n’a eu connaissance qu’après la nomination.[^174] Le motif de la récusation est communiqué sans délai au tribunal arbitral et à la partie adverse.
+<sup>2</sup> Une partie ne peut récuser un arbitre qu’elle a désigné ou contribué à désigner que pour un motif dont, bien qu’ayant fait preuve de la diligence requise, elle n’a eu connaissance qu’après la nomination.[^175] Le motif de la récusation est communiqué sans délai au tribunal arbitral et à la partie adverse.
 
 ###### Art. 368 Récusation du tribunal arbitral
 
@@ -3331,9 +3331,9 @@ Un arbitre peut être récusé dans les cas suivants:
 
 <sup>1</sup> Les parties peuvent convenir librement de la procédure de récusation.
 
-<sup>2</sup> Si aucune procédure n’a été convenue et que la procédure arbitrale n’est pas encore terminée, la demande de récusation, écrite et motivée, doit être adressée à l’arbitre dont la récusation est demandée dans les 30 jours qui suivent celui où la partie requérante a pris connaissance du motif de récusation ou aurait pu en prendre connaissance si elle avait fait preuve de la diligence requise; la demande est communiquée aux autres arbitres dans le même délai.[^175]
+<sup>2</sup> Si aucune procédure n’a été convenue et que la procédure arbitrale n’est pas encore terminée, la demande de récusation, écrite et motivée, doit être adressée à l’arbitre dont la récusation est demandée dans les 30 jours qui suivent celui où la partie requérante a pris connaissance du motif de récusation ou aurait pu en prendre connaissance si elle avait fait preuve de la diligence requise; la demande est communiquée aux autres arbitres dans le même délai.[^176]
 
-<sup>3</sup> La partie requérante peut, dans les 30 jours suivant le dépôt de la demande, demander à l’organe désigné par les parties de statuer ou, à défaut d’un tel organe, à l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^176]
+<sup>3</sup> La partie requérante peut, dans les 30 jours suivant le dépôt de la demande, demander à l’organe désigné par les parties de statuer ou, à défaut d’un tel organe, à l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^177]
 
 <sup>4</sup> Sauf convention contraire des parties, le tribunal arbitral peut, pendant la procédure de récusation, continuer la procédure et rendre une sentence avec la participation de l’arbitre visé par la récusation.
 
@@ -3343,7 +3343,7 @@ Un arbitre peut être récusé dans les cas suivants:
 
 <sup>1</sup> Tout arbitre peut être révoqué par accord écrit entre les parties.
 
-<sup>2</sup> Sauf convention contraire des parties, lorsqu’un arbitre n’est pas en mesure de remplir sa mission en temps utile ou ne s’en acquitte pas avec la diligence requise, il peut être destitué, à la demande d’une partie, par l’organe désigné par les parties ou, à défaut, par l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^177]
+<sup>2</sup> Sauf convention contraire des parties, lorsqu’un arbitre n’est pas en mesure de remplir sa mission en temps utile ou ne s’en acquitte pas avec la diligence requise, il peut être destitué, à la demande d’une partie, par l’organe désigné par les parties ou, à défaut, par l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^178]
 
 <sup>3</sup> L’art. 369, al. 5, s’applique au recours contre la décision de révocation.
 
@@ -3388,7 +3388,7 @@ Les parties peuvent:
 
 <sup>5</sup> Chaque partie peut se faire représenter.
 
-<sup>6</sup> Toute violation des règles de procédure doit être invoquée immédiatement après avoir été constatée ou au moment où elle aurait pu être constatée en faisant preuve de la diligence requise; à défaut, elle ne peut l’être par la suite.[^178]
+<sup>6</sup> Toute violation des règles de procédure doit être invoquée immédiatement après avoir été constatée ou au moment où elle aurait pu être constatée en faisant preuve de la diligence requise; à défaut, elle ne peut l’être par la suite.[^179]
 
 ###### Art. 374 Mesures provisionnelles, sûretés et dommages-intérêts
 
@@ -3514,7 +3514,7 @@ Toute partie peut demander au tribunal arbitral:
 
 <sup>2</sup> La demande est adressée au tribunal arbitral dans les 30 jours qui suivent la découverte de l’erreur, des passages à interpréter ou des compléments à apporter mais au plus tard dans l’année qui suit la notification de la sentence.
 
-<sup>3</sup> La demande ne suspend pas les délais de recours. Un nouveau délai de recours commence à courir pour le passage de la sentence qui a été rectifié ou interprété et pour la sentence additionnelle.[^179]
+<sup>3</sup> La demande ne suspend pas les délais de recours. Un nouveau délai de recours commence à courir pour le passage de la sentence qui a été rectifié ou interprété et pour la sentence additionnelle.[^180]
 
 ## Titre 7 Recours contre la sentence
 
@@ -3524,7 +3524,7 @@ Toute partie peut demander au tribunal arbitral:
 
 <sup>1</sup> La sentence arbitrale peut faire l’objet d’un recours devant le Tribunal fédéral.
 
-<sup>2</sup> La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral[^180] sauf disposition contraire du présent chapitre.
+<sup>2</sup> La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral[^181] sauf disposition contraire du présent chapitre.
 
 ###### Art. 390 Recours au tribunal cantonal
 
@@ -3562,7 +3562,7 @@ Le Tribunal fédéral ou le tribunal cantonal peuvent, après audition des parti
 
 <sup>1</sup> Si la sentence n’est ni renvoyée au tribunal arbitral pour complément ou rectification ni rectifiée ou complétée dans le délai imparti, le Tribunal fédéral ou le tribunal cantonal statue; s’il admet le recours, il annule la sentence.
 
-<sup>2</sup> Lorsque la sentence est annulée, les arbitres statuent à nouveau en se conformant aux considérants de l’arrêt de renvoi. L’art. 371 s’applique si le tribunal arbitral ne comprend plus le nombre d’arbitres requis.[^181]
+<sup>2</sup> Lorsque la sentence est annulée, les arbitres statuent à nouveau en se conformant aux considérants de l’arrêt de renvoi. L’art. 371 s’applique si le tribunal arbitral ne comprend plus le nombre d’arbitres requis.[^182]
 
 <sup>3</sup> L’annulation peut se limiter à certains chefs du dispositif de la sentence, sauf si les autres en dépendent.
 
@@ -3579,13 +3579,13 @@ Une partie peut, pour l’une des raisons suivantes, demander au tribunal compé
 - a. elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’a pu invoquer dans la procédure précédente, à l’exclusion des faits ou moyens de preuve postérieurs à la sentence;
 - b. une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
 - c. elle fait valoir que le désistement d’action, l’acquiescement ou la transaction judiciaire n’est pas valable;
-- d.[^182] bien que les parties aient fait preuve de la diligence requise, un motif de récusation au sens de l’art. 367, al. 1, let. c, n’est découvert qu’après la clôture de la procédure arbitrale et aucune autre voie de droit n’est ouverte.
+- d.[^183] bien que les parties aient fait preuve de la diligence requise, un motif de récusation au sens de l’art. 367, al. 1, let. c, n’est découvert qu’après la clôture de la procédure arbitrale et aucune autre voie de droit n’est ouverte.
 
 <sup>2</sup>
 
-La révision pour violation de la CEDH[^183] peut être demandée aux conditions suivantes:
+La révision pour violation de la CEDH[^184] peut être demandée aux conditions suivantes:
 
-- a. la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la CEDH ou de ses protocoles;
+- a.[^185] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -3635,7 +3635,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 ## Titre 3 Dispositions transitoires
 
-### Chapitre 1 Dispositions transitoires du 19 décembre 2008[^184]
+### Chapitre 1 Dispositions transitoires du 19 décembre 2008[^186]
 
 ###### Art. 404 Application de l’ancien droit
 
@@ -3663,13 +3663,13 @@ La validité d’une clause d’élection de for est déterminée selon le droit
 
 <sup>4</sup> Les procédures judiciaires visées à l’art. 356 qui sont pendantes à l’entrée en vigueur de la présente loi sont régies par l’ancien droit.
 
-### Chapitre 2[^185] Disposition transitoire de la modification du 28 septembre 2012
+### Chapitre 2[^187] Disposition transitoire de la modification du 28 septembre 2012
 
 ###### Art. 407a
 
 Les actes des procédures en cours accomplis après l’entrée en vigueur de la modification du 28 septembre 2012 sont régis par le nouveau droit.
 
-### Chapitre 3[^186] Disposition transitoire de la modification du 20 mars 2015
+### Chapitre 3[^188] Disposition transitoire de la modification du 20 mars 2015
 
 ###### Art. 407b
 
@@ -3677,7 +3677,7 @@ Les actes des procédures en cours accomplis après l’entrée en vigueur de la
 
 <sup>2</sup> Les parties peuvent présenter de nouvelles conclusions sur les questions touchées par la modification du droit applicable; les points du jugement qui ne font pas l’objet d’un recours sont définitifs, pour autant qu’ils n’aient pas de lien matériel si étroit avec des questions encore ouvertes qu’une appréciation globale se justifie.
 
-### Chapitre 4[^187] Disposition transitoire de la modification du 19 juin 2015
+### Chapitre 4[^189] Disposition transitoire de la modification du 19 juin 2015
 
 ###### Art. 407c
 
@@ -3685,7 +3685,7 @@ Les actes des procédures en cours accomplis après l’entrée en vigueur de la
 
 <sup>2</sup> Les parties peuvent présenter de nouvelles conclusions sur les questions touchées par la modification du droit applicable; les points du jugement qui ne font pas l’objet d’un recours sont définitifs, pour autant qu’ils n’aient pas de lien matériel si étroit avec des questions encore ouvertes qu’une appréciation globale se justifie.
 
-### Chapitre 5[^188] Disposition transitoire de la modification du 14 décembre 2018
+### Chapitre 5[^190] Disposition transitoire de la modification du 14 décembre 2018
 
 ###### Art. 407d
 
@@ -3699,7 +3699,7 @@ Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vig
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^189]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^191]
 
 Annexe 1
 
@@ -3709,11 +3709,11 @@ Annexe 1
 
 ## I. Abrogation du droit en vigueur
 
-La loi du 24 mars 2000 sur les fors[^190] est abrogée.
+La loi du 24 mars 2000 sur les fors[^192] est abrogée.
 
 ## II. Modification du droit en vigueur
 
-…[^191]
+…[^193]
 
 Annexe 2
 
@@ -3723,19 +3723,19 @@ Annexe 2
 
 ## 1. Coordination du code de procédure civile avec la loi sur la responsabilité civile en matière nucléaire
 
-Quel que soit l’ordre dans lequel le code de procédure civile du 19 décembre 2008 (CPC) et la loi du 13 juin 2008 sur la responsabilité civile en matière nucléaire (nouvelle LRCN)*[^192]* entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
+Quel que soit l’ordre dans lequel le code de procédure civile du 19 décembre 2008 (CPC) et la loi du 13 juin 2008 sur la responsabilité civile en matière nucléaire (nouvelle LRCN)*[^194]* entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
 
-...[^193]
+...[^195]
 
 ## 2. Coordination du ch. 19 de l’annexe 1 avec la nouvelle LRCN
 
-Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN*[^194]* entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 19 de l’annexe 1 CPC est sans objet et la nouvelle LRCN est modifiée selon le ch. 20 de l’annexe 1 CPC.
+Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN*[^196]* entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 19 de l’annexe 1 CPC est sans objet et la nouvelle LRCN est modifiée selon le ch. 20 de l’annexe 1 CPC.
 
 ## 3. Coordination du code de procédure civile avec la modification du CC du 19 décembre 2008 (Protection de l’adulte, droit des personnes et droit de la filiation)
 
-Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décembre 2008 (Protection de l’adulte, droit des personnes et droit de la filiation)*[^195]* entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
+Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décembre 2008 (Protection de l’adulte, droit des personnes et droit de la filiation)*[^197]* entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
 
-…[^196]
+…[^198]
 
 [^1]: RS 101
 [^2]: FF 2006 6841
@@ -3894,42 +3894,44 @@ Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décem
 [^155]: RS 0.275.12
 [^156]: RS 281.1
 [^157]: RS 0.101
-[^158]: RS 281.1
-[^159]: RS 291
-[^160]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^161]: RS 311.0
-[^162]: RS 210
-[^163]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er janv. 2022 (RO 2019 2273; FF 2017 6913).
-[^164]: RS 151.1
-[^165]: RS 822.14
-[^166]: RS 823.11
-[^167]: RS 281.1
-[^168]: RS 291
-[^169]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^170]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^171]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^172]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^173]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^158]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^159]: RS 281.1
+[^160]: RS 291
+[^161]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^162]: RS 311.0
+[^163]: RS 210
+[^164]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er janv. 2022 (RO 2019 2273; FF 2017 6913).
+[^165]: RS 151.1
+[^166]: RS 822.14
+[^167]: RS 823.11
+[^168]: RS 281.1
+[^169]: RS 291
+[^170]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^171]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^172]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^173]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^174]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^175]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^176]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^177]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^178]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^179]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^180]: RS 173.110
-[^181]: Phrase introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^182]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^183]: RS 0.101
-[^184]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-[^185]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-[^186]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^187]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^188]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^189]: ACF du 31 mars 2010
-[^190]: [RO 2000 2355, 2004 2617 annexe ch. 3, 2005 5685 annexe ch. 14, 2006 5379 annexe ch. II 2]
-[^191]: Les mod. peuvent être consultées au RO 2010 1739.
-[^192]: RS 732.44; en vigueur depuis le 1er janv. 2022, publié le 27 janv. 2022 (RO 2022 43).
+[^180]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^181]: RS 173.110
+[^182]: Phrase introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^183]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^184]: RS 0.101
+[^185]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^186]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+[^187]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+[^188]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^189]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^190]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^191]: ACF du 31 mars 2010
+[^192]: [RO 2000 2355, 2004 2617 annexe ch. 3, 2005 5685 annexe ch. 14, 2006 5379 annexe ch. II 2]
 [^193]: Les mod. peuvent être consultées au RO 2010 1739.
 [^194]: RS 732.44; en vigueur depuis le 1er janv. 2022, publié le 27 janv. 2022 (RO 2022 43).
-[^195]: RS 210
-[^196]: Les mod. peuvent être consultées au RO 2010 1739.
+[^195]: Les mod. peuvent être consultées au RO 2010 1739.
+[^196]: RS 732.44; en vigueur depuis le 1er janv. 2022, publié le 27 janv. 2022 (RO 2022 43).
+[^197]: RS 210
+[^198]: Les mod. peuvent être consultées au RO 2010 1739.
