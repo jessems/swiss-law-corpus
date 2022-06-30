@@ -3,985 +3,250 @@ jurisdiction: "NW"
 number: "741.411"
 title: "Ausführungsbestimmungen über die berufliche Vorsorge"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/210921/de"
+version: "2022-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/741.411/versions/1029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12300"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.411
-Ausführungsbestimmungen über die berufliche
-Vorsorge
-vom 16. September 2005 (Stand 1. September 2019)
 
-Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht
-(ZBSA),
-gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen
-und Invalidenvorsorge (BVG)1) sowie Art. 6 Bst. k des Konkordats vom
-19. April 20042) über die Zentralschweizer BVG- und Stiftungsaufsicht,
+Ausführungsbestimmungen über die berufliche Vorsorge
+
+vom 16.09.2005 (Stand 01.07.2022)
+
+Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
+
+gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG)[^1] sowie Art. 6 Bst. k des Konkordats vom 19. April 2004[^2] über die Zentralschweizer BVG- und Stiftungsaufsicht,
+
 beschliesst:
 
-1 Geltungsbereich, Aufsichtsbehörde
-§ 1*
-
-Geltungsbereich
-
-Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über
-folgende Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem
-Zweck der beruflichen Vorsorge dienen, mit Sitz in einem der Konkordatskantone:
-a.
-Vorsorgeeinrichtungen des privaten und des öffentlichen Rechts,
-die an der Durchführung der obligatorischen Versicherung gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)3) teilnehmen (Art. 48 ff. BVG),
-b. * Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-,
-Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6
-und 7 ZGB)4),
-c.
-Freizügigkeitsstiftungen (Ar. 10 Abs. 3 FZV5)),
-d.
-Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 36)).
-1
-
-SR 831.40
-NG 741.41
-3)
-SR 831.40
-4)
-SR 210
-5)
-SR 831.425
-6)
-SR 831.461.3
-1)
-2)
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-741.411
-Die Ausführungsbestimmungen sind nicht anwendbar auf Stiftungen,
-die unter Aufsicht des Bundes stehen (Art. 64a Abs. 2 BVG).
-2
-
-§ 2*
-
-Aufsichtsbehörde
-
-Die Aufsicht über die Vorsorgeeinrichtungen und die Einrichtungen, die
-nach ihrem Zweck der beruflichen Vorsorge dienen, ist im Sinn von
-Art. 61 Abs. 1 BVG die Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet).
-1
-
-2 Aufgaben der Aufsichtsbehörde
-§ 3
-
-Aufgaben im Allgemeinen
-
-Der Aufsichtsbehörde obliegen die ihr durch Bundesrecht übertragenen Aufgaben. Sie führt für die Konkordatskantone die kantonalen Register für die berufliche Vorsorge. *
-1
-
-Beim Vollzug der Gesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge ist sie für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz zugewiesen
-werden.
-2
-
-Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen und Richtlinien erlassen.
-3
-
-§ 4*
-
-Prüfung der Berichterstattung
-
-Die Aufsichtsbehörde prüft die Tätigkeitsberichte und Jahresrechnungen der Vorsorgeeinrichtungen sowie der Einrichtungen, die nach ihrem
-Zweck der beruflichen Vorsorge dienen, und nimmt davon mittels Verfügung Kenntnis. Im Rahmen ihrer Kontrolle und der gesetzlichen Arbeitsteilung nimmt sie auch Einsicht in die Berichte der Revisionsstellen und
-der Experten für berufliche Vorsorge sowie in die Protokolle der Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen. Sie ist befugt, weitere sachdienliche Unterlagen
-einzuverlangen.
-1
-
-2
-
-741.411
-§ 5
-
-Aufsichtsmittel
-
-Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen Massnahmen. Zu diesem Zweck stehen ihr insbesondere
-folgende Aufsichtsmittel zur Verfügung:
-a. * die Erteilung von verbindlichen Weisungen an die Organe der
-Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem
-Zweck der beruflichen Vorsorge dienen sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,
-b.
-die Ermahnung, die Verwarnung und die Abberufung von Organen,
-c. * die Einsetzung einer amtlichen Verwaltung,
-d. * die Einsetzung einer ausserordentlichen Revisionsstelle,
-e.
-die Aufhebung und Änderung von Entscheiden der Organe,
-f.
-die Anordnung von Expertisen,
-g.
-die Ersatzvornahme,
-h.
-die Verhängung von Ordnungsbussen bis zu 4'000 Franken,
-i. *
-die Prüfung der Geschäftsführung und des Rechnungswesens
-am Sitz der Vorsorgeeinrichtung oder der Einrichtung, die nach
-ihrem Zweck der beruflichen Vorsorge dient.
-1
-
-§ 6
-
-Änderung der Stiftungsurkunde
-
-Die Aufsichtsbehörde entscheidet auf Antrag des zuständigen Organs
-der Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der
-beruflichen Vorsorge dient, über die Änderungen der Stiftungsurkunde.
-Ihr Entscheid hat konstitutive Wirkung. *
-1
-
-Die Änderungen werden auf Veranlassung der Aufsichtsbehörde im
-Handelsregister eingetragen.
-2
-
-§ 7*
-
-Reglementsprüfung
+# 1 Geltungsbereich, Aufsichtsbehörde
 
-Gestützt auf Art. 62 Abs. 1 lit. a BVG7) und Art. 89a Abs. 6 Ziff. 12 und
-Abs. 7 Ziff. 7 ZGB8) prüft die Aufsichtsbehörde im Sinne einer generellabstrakten Normenkontrolle die reglementarischen Bestimmungen und
-deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur
-oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen.
-1
+###### § 1 \* Geltungsbereich
 
-7)
-8)
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über folgende Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, mit Sitz in einem der Konkordatskantone:
 
-SR 831.40
-SR 210
+- a. Vorsorgeeinrichtungen des privaten und des öffentlichen Rechts, die an der Durchführung der obligatorischen Versicherung gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^3] teilnehmen (Art. 48 ff. BVG),
+- b. \* Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6 und 7 ZGB)[^4],
+- c. Freizügigkeitsstiftungen (Ar. 10 Abs. 3 FZV[^5]),
+- d. Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 3[^6]).
 
-3
+<sup>2</sup> Die Ausführungsbestimmungen sind nicht anwendbar auf Stiftungen, die unter Aufsicht des Bundes stehen (Art. 64a Abs. 2 BVG).
 
-741.411
-Gemäss Art. 53b Abs. 2 BVG und Art. 89a Abs. 6 Ziff. 9 ZGB prüft die
-Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung.
-2
+###### § 2 \* Aufsichtsbehörde
 
-§ 8
+<sup>1</sup> Die Aufsicht über die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, ist im Sinn von Art. 61 Abs. 1 BVG die Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet).
 
-Aufhebung der Vorsorgeeinrichtung und der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge
-dient; Vermögensübertragung und Liquidation *
+# 2 Aufgaben der Aufsichtsbehörde
 
-Beschlüsse betreffend die globale Vermögensübertragung auf einen
-anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie
-Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge
-dienen, bedürfen vor ihrem Vollzug der Genehmigung der Aufsichtsbehörde und soweit erforderlich der Eintragung des Übertragungsvertrages im Handeslregister. *
-1
+###### § 3 Aufgaben im Allgemeinen
 
-Die Aufsichtsbehörde stellt die Aufhebung einer Stiftung fest, wenn ihr
-Zweck unerreichbar geworden ist (Art. 88 Abs. 1 ZGB).
-2
+<sup>1</sup> Der Aufsichtsbehörde obliegen die ihr durch Bundesrecht übertragenen Aufgaben. Sie führt für die Konkordatskantone die kantonalen Register für die berufliche Vorsorge. \*
 
-§ 9*
+<sup>2</sup> Beim Vollzug der Gesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge ist sie für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz zugewiesen werden.
 
-Beschwerden betreffend Informationsrechte
+<sup>3</sup> Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen und Richtlinien erlassen.
 
-Die Aufsichtsbehörde beurteilt als Beschwerdeinstanz Streitigkeiten
-betreffend das Recht der versicherten Person auf Informationen gemäss
-Art. 65a (Transparenz) und Art. 86b Abs. 2 BVG (Information der Versicherten). Dieses Verfahren ist gemäss Art. 62 Abs. 1 lit. e BVG für die
-Versicherten in der Regel kostenlos.
-1
+###### § 4 \* Prüfung der Berichterstattung
 
-§ 10
+<sup>1</sup> Die Aufsichtsbehörde prüft die Tätigkeitsberichte und Jahresrechnungen der Vorsorgeeinrichtungen sowie der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, und nimmt davon mittels Verfügung Kenntnis. Im Rahmen ihrer Kontrolle und der gesetzlichen Arbeitsteilung nimmt sie auch Einsicht in die Berichte der Revisionsstellen und der Experten für berufliche Vorsorge sowie in die Protokolle der Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen. Sie ist befugt, weitere sachdienliche Unterlagen einzuverlangen.
 
-Entscheide der Aufsichtsbehörde
+###### § 5 Aufsichtsmittel
 
-Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere:
-a. * die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen
-Vorsorge dienen, aus der Aufsicht,
-b. * die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für die berufliche Vorsorge,
-c. * die Änderung im und Streichung aus dem jeweiligen kantonalen
-Register für die berufliche Vorsorge,
-d. * die Genehmigung des Schlussberichtes von im jeweiligen kantonalen Register zu streichenden Vorsorgeeinrichtungen,
-e.
-die Änderung von Stiftungsurkunden,
-f. *
-den Zusammenschluss und die Aufhebung mit und ohne Liquidation von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen,
-1
+<sup>1</sup> Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende Aufsichtsmittel zur Verfügung:
 
-4
+- a. \* die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,
+- b. die Ermahnung, die Verwarnung und die Abberufung von Organen,
+- c. \* die Einsetzung einer amtlichen Verwaltung,
+- d. \* die Einsetzung einer ausserordentlichen Revisionsstelle,
+- e. die Aufhebung und Änderung von Entscheiden der Organe,
+- f. die Anordnung von Expertisen,
+- g. die Ersatzvornahme,
+- h. die Verhängung von Ordnungsbussen bis zu 4'000 Franken,
+- i. \* die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient.
 
-741.411
-g.
-h.
-i.
+###### § 6 Änderung der Stiftungsurkunde
 
-die Genehmigung des Verteilungsplans bei der Gesamtliquidation
-einer Vorsorgeeinrichtung (Art. 53c BVG),
-die Genehmigung der reglementarischen Bestimmungen über die
-Teilliquidation (Art. 53b Abs. 2 BVG),
-behördliche Massnahmen zur Behebung von Mängeln.
+<sup>1</sup> Die Aufsichtsbehörde entscheidet auf Antrag des zuständigen Organs der Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient, über die Änderungen der Stiftungsurkunde. Ihr Entscheid hat konstitutive Wirkung. \*
 
-Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz:
-a.
-Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle);
-b.
-Streitigkeiten betreffend das Recht der versicherten Person auf
-Informationen;
-c. * die Voraussetzungen, das Verfahren und den Verteilplan bei Teilund Gesamtliquidationen.
-2
+<sup>2</sup> Die Änderungen werden auf Veranlassung der Aufsichtsbehörde im Handelsregister eingetragen.
 
-3 Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die
-nach ihrem Zweck der beruflichen Vorsorge dienen *
-§ 11
+###### § 7 \* Reglementsprüfung
 
-Grundsatz
+<sup>1</sup> Gestützt auf Art. 62 Abs. 1 lit. a BVG[^7] und Art. 89a Abs. 6 Ziff. 12 und Abs. 7 Ziff. 7 ZGB[^8] prüft die Aufsichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen.
 
-Die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die
-nach ihrem Zweck der beruflichen Vorsorge dienen, erfüllen die ihnen
-durch Gesetz, Verordnungen, Stiftungsurkunde und weitere Bestimmungen (Reglemente, aufsichtsbehördliche Weisungen) zugewiesenen Aufgaben. *
-1
+<sup>2</sup> Gemäss Art. 53b Abs. 2 BVG und Art. 89a Abs. 6 Ziff. 9 ZGB prüft die Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung.
 
-§ 12
+###### § 8 Aufhebung der Vorsorgeeinrichtung und der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient; Vermögensübertragung und Liquidation \*
 
-Jährliche Berichterstattung
+<sup>1</sup> Beschlüsse betreffend die globale Vermögensübertragung auf einen anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, bedürfen vor ihrem Vollzug der Genehmigung der Aufsichtsbehörde und soweit erforderlich der Eintragung des Übertragungsvertrages im Handeslregister. \*
 
-Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem
-Zweck der beruflichen Vorsorge dienen, haben der Aufsichtsbehörde
-alljährlich ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen. *
-1
+<sup>2</sup> Die Aufsichtsbehörde stellt die Aufhebung einer Stiftung fest, wenn ihr Zweck unerreichbar geworden ist (Art. 88 Abs. 1 ZGB).
 
-2
+###### § 9 \* Beschwerden betreffend Informationsrechte
 
-…*
+<sup>1</sup> Die Aufsichtsbehörde beurteilt als Beschwerdeinstanz Streitigkeiten betreffend das Recht der versicherten Person auf Informationen gemäss Art. 65a (Transparenz) und Art. 86b Abs. 2 BVG (Information der Versicherten). Dieses Verfahren ist gemäss Art. 62 Abs. 1 lit. e BVG für die Versicherten in der Regel kostenlos.
 
-§ 13
+###### § 10 Entscheide der Aufsichtsbehörde
 
-Reglemente
+<sup>1</sup> Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere:
 
-Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem
-Zweck der beruflichen Vorsorge dienen, reichen der Aufsichtsbehörde
-ihre reglementarischen Bestimmungen und deren Änderungen unmittelbar nach dem Erlass durch das Organ unaufgefordert und in doppelter
-Ausfertigung inkl. Beschlussprotokoll zur Prüfung und Kenntnisnahme
-ein. *
-1
+- a. \* die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, aus der Aufsicht,
+- b. \* die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für die berufliche Vorsorge,
+- c. \* die Änderung im und Streichung aus dem jeweiligen kantonalen Register für die berufliche Vorsorge,
+- d. \* die Genehmigung des Schlussberichtes von im jeweiligen kantonalen Register zu streichenden Vorsorgeeinrichtungen,
+- e. die Änderung von Stiftungsurkunden,
+- f. \* den Zusammenschluss und die Aufhebung mit und ohne Liquidation von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen,
+- g. die Genehmigung des Verteilungsplans bei der Gesamtliquidation einer Vorsorgeeinrichtung (Art. 53c BVG),
+- h. die Genehmigung der reglementarischen Bestimmungen über die Teilliquidation (Art. 53b Abs. 2 BVG),
+- i. behördliche Massnahmen zur Behebung von Mängeln.
 
-5
+<sup>2</sup> Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz:
 
-741.411
-Bei der Aufhebung von Reglementen oder einzelnen Bestimmungen
-ist der Aufsichtsbehörde das entsprechende Beschlussprotokoll des Organs zuzustellen.
-2
+- a. Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle);
+- b. Streitigkeiten betreffend das Recht der versicherten Person auf Informationen;
+- c. \* die Voraussetzungen, das Verfahren und den Verteilplan bei Teil- und Gesamtliquidationen.
 
-4 Rechtspflege
-§ 14 *
+# 3 Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen \*
 
-Entscheide der Aufsichtsbehörde
+###### § 11 Grundsatz
 
-Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim
-Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG9)
-und Art. 89a Abs. 6 Ziff. 19 ZGB10)).
-1
+<sup>1</sup> Die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, erfüllen die ihnen durch Gesetz, Verordnungen, Stiftungsurkunde und weitere Bestimmungen (Reglemente, aufsichtsbehördliche Weisungen) zugewiesenen Aufgaben. \*
 
-§ 15
+###### § 12 Jährliche Berichterstattung
 
-Streitigkeiten und Verantwortlichkeitsansprüche
+<sup>1</sup> Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, haben der Aufsichtsbehörde alljährlich ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen. \*
 
-Die Erledigung von Streitigkeiten und Verantwortlichkeitsansprüchen
-richtet sich nach Art. 73 BVG.
-1
+<sup>2</sup> … \*
 
-5 Gebühren
-§ 16
-1
+###### § 13 Reglemente
 
-Grundsatz
+<sup>1</sup> Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, reichen der Aufsichtsbehörde ihre reglementarischen Bestimmungen und deren Änderungen unmittelbar nach dem Erlass durch das Organ unaufgefordert und in doppelter Ausfertigung inkl. Beschlussprotokoll zur Prüfung und Kenntnisnahme ein. \*
 
-Die Aufsichtsbehörde erhebt für ihre Tätigkeit Gebühren.
+<sup>2</sup> Bei der Aufhebung von Reglementen oder einzelnen Bestimmungen ist der Aufsichtsbehörde das entsprechende Beschlussprotokoll des Organs zuzustellen.
 
-Die Gebühren decken die Kosten und bestehen aus:
-a.
-einer jährlichen Aufsichtsgebühr,
-b.
-Gebühren für Verfügungen und Dienstleistungen.
-2
+# 4 Rechtspflege
 
-Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und
-die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, oder
-den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. *
-3
+###### § 14 \* Entscheide der Aufsichtsbehörde
 
-§ 17
+<sup>1</sup> Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG[^9] und Art. 89a Abs. 6 Ziff. 19 ZGB[^10]).
 
-Jährliche Aufsichtsgebühr
+###### § 15 Streitigkeiten und Verantwortlichkeitsansprüche
 
-Für die jährliche Prüfung der Berichte und Rechnungen wird eine
-Grundgebühr von 300 Franken zuzüglich 0.2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von
-6'300 Franken erhoben.
-1
+<sup>1</sup> Die Erledigung von Streitigkeiten und Verantwortlichkeitsansprüchen richtet sich nach Art. 73 BVG.
 
-9)
-10)
+# 5 Gebühren
 
-6
+###### § 16 Grundsatz
 
-SR 831.40
-SR 210
+<sup>1</sup> Die Aufsichtsbehörde erhebt für ihre Tätigkeit Gebühren.
 
-741.411
-Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf
-die Gebühr auf maximal den doppelten Betrag erhöht werden.
-2
+<sup>2</sup> Die Gebühren decken die Kosten und bestehen aus:
 
-§ 17a *
+- a. einer jährlichen Aufsichtsgebühr,
+- b. Gebühren für Verfügungen und Dienstleistungen.
 
-Weiterbelastung der von der Oberaufsicht erhobenen
-Aufsichtsabgabe
+<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, oder den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. \*
 
-Die Aufsichtsbehörde überwälzt die nach Art. 64c Abs. 2 lit. a BVG 11)
-der Oberaufsicht geschuldeten Aufgabe auf die von ihr beaufsichtigten
-Vorsorgeeinrichtungen.
-1
+###### § 17 Jährliche Aufsichtsgebühr
 
-6 Schlussbestimmungen
-§ 18
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0.2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 7'300 Franken erhoben. \*
 
-Inkrafttreten
+<sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
-Diese Ausführungsbestimmungen über die berufliche Vorsorge treten
-am 1. Januar 2006 in Kraft. Sie sind in den Publikationsorganen der
-Konkordatskantone zu veröffentlichen.
-1
+###### § 17a \* Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
 
-11)
+<sup>1</sup> Die Aufsichtsbehörde überwälzt die nach Art. 64c Abs. 2 lit. a BVG[^11] der Oberaufsicht geschuldeten Aufgabe auf die von ihr beaufsichtigten Vorsorgeeinrichtungen.
 
-SR 831.40
+# 6 Schlussbestimmungen
 
-7
+###### § 18 Inkrafttreten
 
-741.411
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-16.09.2005
-
-01.01.2006
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft. Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.
 
 A 2005, 1971
 
-28.11.2011
-
-01.01.2012
-
-§ 17a
-
-eingefügt
-
-A 2011, 1819
-
-17.05.2013
-
-01.07.2013
-
-§1
-
-totalrevidiert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§2
-
-totalrevidiert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§4
-
-totalrevidiert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 5 Abs. 1, a.
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 5 Abs. 1, c.
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 5 Abs. 1, d.
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 5 Abs. 1, i.
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 6 Abs. 1
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§8
-
-Titel geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 8 Abs. 1
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§9
-
-totalrevidiert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 10 Abs. 1, a.
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 10 Abs. 1, d.
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 10 Abs. 1, f.
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-Titel 3
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 11 Abs. 1
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 12 Abs. 1
-
-geändert
-
-A 2013, 1865
-
-17.05.2013
-
-01.07.2013
-
-§ 13 Abs. 1
-
-geändert
-
-A 2013, 1865
-
-03.06.2019
-
-01.09.2019
-
-§ 1 Abs. 1, b.
-
-geändert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 3 Abs. 1
-
-geändert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§7
-
-totalrevidiert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 10 Abs. 1, b.
-
-geändert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 10 Abs. 1, c.
-
-geändert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 10 Abs. 2, c.
-
-geändert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 12 Abs. 2
-
-aufgehoben
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 14
-
-totalrevidiert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 16 Abs. 3
-
-geändert
-
-A 2019, 1352
-
-03.06.2019
-
-01.09.2019
-
-§ 17a
-
-totalrevidiert
-
-A 2019, 1352
-
-8
-
-741.411
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-16.09.2005
-
-01.01.2006
-
-Erstfassung
-
-A 2005, 1971
-
-§1
-
-17.05.2013
-
-01.07.2013
-
-totalrevidiert
-
-A 2013, 1865
-
-§ 1 Abs. 1, b.
-
-03.06.2019
-
-01.09.2019
-
-geändert
-
-A 2019, 1352
-
-§2
-
-17.05.2013
-
-01.07.2013
-
-totalrevidiert
-
-A 2013, 1865
-
-§ 3 Abs. 1
-
-03.06.2019
-
-01.09.2019
-
-geändert
-
-A 2019, 1352
-
-§4
-
-17.05.2013
-
-01.07.2013
-
-totalrevidiert
-
-A 2013, 1865
-
-§ 5 Abs. 1, a.
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 5 Abs. 1, c.
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 5 Abs. 1, d.
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 5 Abs. 1, i.
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 6 Abs. 1
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§7
-
-03.06.2019
-
-01.09.2019
-
-totalrevidiert
-
-A 2019, 1352
-
-§8
-
-17.05.2013
-
-01.07.2013
-
-Titel geändert
-
-A 2013, 1865
-
-§ 8 Abs. 1
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§9
-
-17.05.2013
-
-01.07.2013
-
-totalrevidiert
-
-A 2013, 1865
-
-§ 10 Abs. 1, a.
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 10 Abs. 1, b.
-
-03.06.2019
-
-01.09.2019
-
-geändert
-
-A 2019, 1352
-
-§ 10 Abs. 1, c.
-
-03.06.2019
-
-01.09.2019
-
-geändert
-
-A 2019, 1352
-
-§ 10 Abs. 1, d.
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 10 Abs. 1, f.
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 10 Abs. 2, c.
-
-03.06.2019
-
-01.09.2019
-
-geändert
-
-A 2019, 1352
-
-Titel 3
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 11 Abs. 1
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 12 Abs. 1
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 12 Abs. 2
-
-03.06.2019
-
-01.09.2019
-
-aufgehoben
-
-A 2019, 1352
-
-§ 13 Abs. 1
-
-17.05.2013
-
-01.07.2013
-
-geändert
-
-A 2013, 1865
-
-§ 14
-
-03.06.2019
-
-01.09.2019
-
-totalrevidiert
-
-A 2019, 1352
-
-§ 16 Abs. 3
-
-03.06.2019
-
-01.09.2019
-
-geändert
-
-A 2019, 1352
-
-§ 17a
-
-28.11.2011
-
-01.01.2012
-
-eingefügt
-
-A 2011, 1819
-
-§ 17a
-
-03.06.2019
-
-01.09.2019
-
-totalrevidiert
-
-A 2019, 1352
-
-9
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.09.2005 | 01.01.2006 | Erlass | Erstfassung | A 2005, 1971 |
+| 28.11.2011 | 01.01.2012 | § 17a | eingefügt | A 2011, 1819 |
+| 17.05.2013 | 01.07.2013 | § 1 | totalrevidiert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 2 | totalrevidiert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 4 | totalrevidiert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 5 Abs. 1, a. | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 5 Abs. 1, c. | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 5 Abs. 1, d. | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 5 Abs. 1, i. | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 6 Abs. 1 | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 8 | Titel geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 8 Abs. 1 | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 9 | totalrevidiert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 10 Abs. 1, a. | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 10 Abs. 1, d. | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 10 Abs. 1, f. | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | Titel 3 | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 11 Abs. 1 | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 12 Abs. 1 | geändert | A 2013, 1865 |
+| 17.05.2013 | 01.07.2013 | § 13 Abs. 1 | geändert | A 2013, 1865 |
+| 03.06.2019 | 01.09.2019 | § 1 Abs. 1, b. | geändert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 3 Abs. 1 | geändert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 7 | totalrevidiert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 1, b. | geändert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 1, c. | geändert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 2, c. | geändert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 12 Abs. 2 | aufgehoben | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 14 | totalrevidiert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 16 Abs. 3 | geändert | A 2019, 1352 |
+| 03.06.2019 | 01.09.2019 | § 17a | totalrevidiert | A 2019, 1352 |
+| 23.05.2022 | 01.07.2022 | § 17 Abs. 1 | geändert | CNG 2022-020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.09.2005 | 01.01.2006 | Erstfassung | A 2005, 1971 |
+| § 1 | 17.05.2013 | 01.07.2013 | totalrevidiert | A 2013, 1865 |
+| § 1 Abs. 1, b. | 03.06.2019 | 01.09.2019 | geändert | A 2019, 1352 |
+| § 2 | 17.05.2013 | 01.07.2013 | totalrevidiert | A 2013, 1865 |
+| § 3 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | A 2019, 1352 |
+| § 4 | 17.05.2013 | 01.07.2013 | totalrevidiert | A 2013, 1865 |
+| § 5 Abs. 1, a. | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 5 Abs. 1, c. | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 5 Abs. 1, d. | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 5 Abs. 1, i. | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 6 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 7 | 03.06.2019 | 01.09.2019 | totalrevidiert | A 2019, 1352 |
+| § 8 | 17.05.2013 | 01.07.2013 | Titel geändert | A 2013, 1865 |
+| § 8 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 9 | 17.05.2013 | 01.07.2013 | totalrevidiert | A 2013, 1865 |
+| § 10 Abs. 1, a. | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 10 Abs. 1, b. | 03.06.2019 | 01.09.2019 | geändert | A 2019, 1352 |
+| § 10 Abs. 1, c. | 03.06.2019 | 01.09.2019 | geändert | A 2019, 1352 |
+| § 10 Abs. 1, d. | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 10 Abs. 1, f. | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 10 Abs. 2, c. | 03.06.2019 | 01.09.2019 | geändert | A 2019, 1352 |
+| Titel 3 | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 11 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 12 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 12 Abs. 2 | 03.06.2019 | 01.09.2019 | aufgehoben | A 2019, 1352 |
+| § 13 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
+| § 14 | 03.06.2019 | 01.09.2019 | totalrevidiert | A 2019, 1352 |
+| § 16 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | A 2019, 1352 |
+| § 17 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | CNG 2022-020 |
+| § 17a | 28.11.2011 | 01.01.2012 | eingefügt | A 2011, 1819 |
+| § 17a | 03.06.2019 | 01.09.2019 | totalrevidiert | A 2019, 1352 |
+
+[^1]: SR 831.40
+[^2]: NG 741.41
+[^3]: SR 831.40
+[^4]: SR 210
+[^5]: SR 831.425
+[^6]: SR 831.461.3
+[^7]: SR 831.40
+[^8]: SR 210
+[^9]: SR 831.40
+[^10]: SR 210
+[^11]: SR 831.40
