@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211691/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur Schweizerischen
 Jugendstrafprozessordnung
 (EG StPO)
-Vom 2. Mai 2010 (Stand 1. Januar 2022)
+Vom 2. Mai 2010 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -58,13 +58,19 @@ Art. 4
 
 Amtliche Verteidigung (Art. 132 StPO)
 
-Drei im Anwaltsregister eingetragene Personen nehmen die Aufgaben der
-amtlichen Verteidigung wahr.
+Die Aufgaben der amtlichen Verteidigung nehmen im Anwaltsregister eingetragene Personen wahr. *
+2
+Die Verwaltungskommission der Gerichte schlägt dem Landrat die nötige
+Anzahl Personen zur Wahl auf Amtsdauer vor. *
+3
+Vorbehalten bleibt Artikel 12 Buchstabe g des Anwaltsgesetzes 2). *
 1
 
 1)
+2)
 
 GS III A/2
+SR 935.61
 
 SBE XI/6 387
 
@@ -115,17 +121,13 @@ Der Regierungsrat kann der Staats- und Jugendanwaltschaft weitere Aufgaben, die 
 Verbindung stehen, übertragen.
 1
 
-Art. 8
-
-Übertretungsstrafbehörde (Art. 17 StPO)
-
-Die Staats- und Jugendanwaltschaft ist zuständig für die Verfolgung und
-Beurteilung von Übertretungen.
-1
+Art. 8 *
 
 2)
 
 2
+
+……
 
 GS V A/11/1
 
@@ -157,7 +159,7 @@ Art. 11
 
 Erster Staatsanwalt
 
-Der Erste Staatsanwalt
+Der Erste Staatsanwalt: *
 a.
 führt die Staats- und Jugendanwaltschaft und vertritt diese nach
 aussen;
@@ -177,14 +179,10 @@ insbesondere über die Einleitung, den Abschluss sowie über die
 Ergreifung von Rechtsmitteln;
 g.
 kann jederzeit Verfahren an sich ziehen oder umteilen;
-h.
-regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren.
-1a
-Er bezeichnet innerhalb der Staats- und Jugendanwaltschaft eine für die
-Datenschutzberatung zuständige Person mit folgenden Aufgaben: *
-a.
-sie berät und unterstützt mit Ausnahme der Kantonspolizei die
-Strafverfolgungsbehörden bei der Bearbeitung von Personendaten;
+h. *
+regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren;
+i. *
+kann für bestimmte Gebiete dauernd bestellte oder amtliche Sachverständige im Strafuntersuchungsverfahren bezeichnen.
 1
 
 1)
@@ -194,13 +192,19 @@ GS II A/2/3
 3
 
 III F/1
+Er bezeichnet innerhalb der Staats- und Jugendanwaltschaft eine für die
+Datenschutzberatung zuständige Person mit folgenden Aufgaben: *
+a.
+sie berät und unterstützt mit Ausnahme der Kantonspolizei die
+Strafverfolgungsbehörden bei der Bearbeitung von Personendaten;
+b.
 sie nimmt Datenschutz-Folgenabschätzungen gemäss dem kantonalen Datenschutzrecht vor;
 c.
 sie ist Ansprechperson der oder des Beauftragten für den Datenschutz und arbeitet mit dieser oder diesem zusammen.
 2
 Sodann nimmt der Erste Staatsanwalt diejenigen Aufgaben wahr, die nicht
 einer anderen Stelle zukommen. Er führt zudem eigene Fälle.
-b.
+1a
 
 Art. 12
 
@@ -244,6 +248,9 @@ Der Regierungsrat kann gegenüber der Staats- und Jugendanwaltschaft
 generelle Weisungen über die Wahrnehmung ihrer Aufgaben erteilen.
 1
 
+4
+
+III F/1
 4. Ergänzende Verfahrensbestimmungen
 4.1. Allgemeines
 Art. 15
@@ -253,9 +260,6 @@ Verfahrenssprache (Art. 67 Abs. 1 StPO)
 
 Die Verfahrenssprache ist Deutsch.
 
-4
-
-III F/1
 Art. 16
 
 Nationale Rechtshilfe (Art. 44 StPO)
@@ -301,6 +305,9 @@ Vorbehalten bleiben Mitteilungsrechte und -pflichten aus Gesetzen des
 Kantons und des Bundes.
 1
 
+5
+
+III F/1
 Art. 20
 1
 
@@ -315,19 +322,31 @@ Belohnungen (Art. 211 Abs. 2 StPO)
 Belohnungen können aussetzen:
 a.
 im Vorverfahren: die Staatsanwaltschaft oder die Jugendanwaltschaft;
+b.
+im Hauptverfahren: die Verfahrensleitung des Gerichts.
 1
 
-5
+Art. 21a * Entschädigungen
+Die Entschädigungen im Strafverfahren bemessen sich nach dem notwendigen Zeitaufwand, dem Streit- oder Interessenwert und der Schwierigkeit
+des Falls.
+2
+Das Obergericht erlässt einen Tarif über die Kosten der berufsmässigen
+Vertretung durch Anwältinnen und Anwälte im Strafverfahren. Dieser bedarf
+der Genehmigung durch den Landrat.
+1
 
-III F/1
-b.
 Art. 22
 
-im Hauptverfahren: die Verfahrensleitung des Gerichts.
 Vollstreckung finanzieller Leistungen (Art. 442 StPO)
 
 Der Regierungsrat bestimmt die zuständigen Behörden für das Inkasso der
 im Zusammenhang mit der Tätigkeit der Strafverfolgungsbehörden aufzuerlegenden Kosten.
+1
+
+Art. 22a * Rückzahlung (Art. 135 Abs. 4 StPO)
+Das Kantonsgericht entscheidet als Einzelgericht über die Rückzahlung
+von Verfahrenskosten im Sinne von Artikel 135 Absatz 4 StPO sowie von
+Entschädigungen im Sinne von Artikel 138 StPO und Artikel 25 Absatz 2 JStPO.
 1
 
 Art. 23
@@ -352,6 +371,9 @@ Sie informiert weitere Behörden, sofern Schutzmassnahmen zu treffen
 sind.
 1
 
+6
+
+III F/1
 Art. 25
 
 Aussergewöhnliche Todesfälle (Art. 253 StPO)
@@ -376,14 +398,9 @@ Art. 27
 
 Ermächtigung (Art. 7 Abs. 2 Bst. b StPO)
 
-Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und der Gerichte sowie der Staatsanwälte und
-Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann
-nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit ab soluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt. *
+Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen, der Gerichte und der Schlichtungsbehörde sowie gegen Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt. *
 1
 
-6
-
-III F/1
 Art. 28
 
 Kaution und Ordnungsbussen
@@ -396,19 +413,22 @@ Die Höchstgrenze der Ordnungsbussen beträgt 1000 Franken.
 3
 Der Regierungsrat erlässt zu den Übertretungen des kantonalen Rechts,
 die durch Ordnungsbussen zu ahnden sind, eine Verordnung, bestimmt darin den Bussenbetrag und regelt das Verfahren.
+4
+Der Regierungsrat übt die Befugnisse aus, welche die Bundesgesetzgebung bei durch Ordnungsbussen zu ahndenden Delikten den Kantonen zuweist. Für die Bussenerhebung im Bereich des ruhenden Verkehrs richten
+sich die Zuständigkeiten nach Artikel 4 EG SVG. *
 1
 
 Art. 28a * Register über Datenbearbeitungstätigkeiten
 Die Staats- und Jugendanwaltschaft führt ein Register über die Datenbearbeitungstätigkeiten in ihrem Zuständigkeitsbereich.
 1
 
+7
+
+III F/1
 4.2. Verfahren bei Jugendlichen im Besonderen
-Art. 29
+Art. 29 *
 
-Ausschluss und Orientierung der Öffentlichkeit (Art. 14 JStPO)
-
-Die Jugendstrafverfahren finden in der Regel unter Ausschluss der Öffentlichkeit statt. Es besteht keine Orientierungspflicht der Öffentlichkeit.
-1
+……
 
 Art. 30
 
@@ -422,7 +442,7 @@ Art. 31
 
 Strassenverkehrsvorschriften
 
-Begehen Jugendliche unter 15 Jahren Übertretungen von Strassenverkehrsvorschriften, die bei Jugendlichen über 15 Jahren im Ordnungsbussenverfahren geahndet werden können, kann die Polizei
+Begehen Jugendliche unter 15 Jahren Übertretungen von Strassenver kehrsvorschriften, die bei Jugendlichen über 15 Jahren im Ordnungsbussenverfahren geahndet werden können, kann die Polizei
 a.
 von der Verzeigung bei der Jugendanwaltschaft absehen und den
 Jugendlichen auf die Verkehrsübertretung aufmerksam machen,
@@ -436,9 +456,6 @@ Folgt der Jugendliche der Einladung zum Verkehrsunterricht nicht, gibt die
 Polizei der Jugendanwaltschaft von der Übertretung Kenntnis.
 1
 
-7
-
-III F/1
 Art. 32
 
 Straftaten vor dem zehnten Altersjahr (Gefährdungsmeldung)
@@ -450,12 +467,9 @@ dafür vor, dass das Kind besondere Hilfe benötigt, so ist auch die KESB
 oder die für die Jugendhilfe zuständige Verwaltungsbehörde zu benachrichtigen. *
 1
 
-Art. 33
+Art. 33 *
 
-Zivilforderungen
-
-Die Zivilforderungen können gestützt auf die Artikel 32 Absatz 3 und 34 Absatz 6 JStPO auf den Zivilweg verwiesen werden.
-1
+……
 
 Art. 34
 
@@ -467,7 +481,11 @@ Sie erteilen den schriftlichen Auftrag zur Durchführung der Mediation nach
 vorheriger Anhörung der Beteiligten. Die Durchführungsfrist beträgt in der
 Regel sechs Monate und kann auf begründeten Antrag der beauftragten
 Stelle verlängert werden.
-3
+1
+
+8
+
+III F/1
 Nimmt die jugendliche Person unentschuldigt nicht an der Mediation teil,
 verweigert sie trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie
 während der Dauer der Mediation weitere Straftaten, wird der Mediationsversuch abgebrochen und das Verfahren auf Mitteilung der beauftragten
@@ -478,7 +496,7 @@ das Ergebnis einer erfolgreichen Mediation schriftlich mit.
 5
 Die Mediation ist gelungen, sobald die zustande gekommene Vereinbarung
 vollumfänglich erfüllt worden ist.
-1
+3
 
 Art. 35
 
@@ -494,9 +512,6 @@ wegen über das Ergebnis der Untersuchung informiert werden, wenn es das
 öffentliche Interesse oder die Interessen der Jugendlichen erfordern. *
 1
 
-8
-
-III F/1
 5. Schluss- und Übergangsbestimmungen
 Art. 36
 1
@@ -616,6 +631,136 @@ eingefügt
 
 SBE 2021 30
 
+05.09.2021
+
+01.07.2022
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 4 Abs. 2
+
+eingefügt
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 4 Abs. 3
+
+eingefügt
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 8
+
+aufgehoben
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 11 Abs. 1, h.
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 11 Abs. 1, i.
+
+eingefügt
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 21a
+
+eingefügt
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 22a
+
+eingefügt
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 27 Abs. 1
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 28 Abs. 4
+
+eingefügt
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 29
+
+aufgehoben
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 33
+
+aufgehoben
+
+SBE 2022 10
+
 10
 
 III F/1
@@ -630,6 +775,76 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 4 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
+Art. 4 Abs. 2
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
+
+Art. 4 Abs. 3
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
+
+Art. 8
+
+05.09.2021
+
+01.07.2022
+
+aufgehoben
+
+SBE 2022 10
+
+Art. 11 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
+Art. 11 Abs. 1, h.
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
+Art. 11 Abs. 1, i.
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
 
 Art. 11 Abs. 1a
 
@@ -671,6 +886,26 @@ geändert
 
 SBE 2018 05
 
+Art. 21a
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
+
+Art. 22a
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
+
 Art. 27 Abs. 1
 
 04.05.2014
@@ -680,6 +915,26 @@ Art. 27 Abs. 1
 geändert
 
 SBE 2014 41
+
+Art. 27 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
+Art. 28 Abs. 4
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
 
 Art. 28a
 
@@ -691,6 +946,16 @@ eingefügt
 
 SBE 2021 30
 
+Art. 29
+
+05.09.2021
+
+01.07.2022
+
+aufgehoben
+
+SBE 2022 10
+
 Art. 32 Abs. 1
 
 06.05.2012
@@ -700,6 +965,16 @@ Art. 32 Abs. 1
 geändert
 
 SBE XII/4 282
+
+Art. 33
+
+05.09.2021
+
+01.07.2022
+
+aufgehoben
+
+SBE 2022 10
 
 Art. 35 Abs. 2
 
