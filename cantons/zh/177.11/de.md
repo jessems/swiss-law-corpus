@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213509/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ für die Mitglieder der Kommissionen des Regierungsrates und seiner
 Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des
 Regierungsrates.
 
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 1
 
@@ -135,7 +135,7 @@ die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
 der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
 Zuständigkeit zur Einreihung bis Lohnklasse 23.
 
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 3
 
@@ -233,7 +233,7 @@ Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 4 Angestellten in der ersten Leistungsklasse, die mit mindestens
 «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen
 gewährt werden.20
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 5
 
@@ -329,7 +329,7 @@ Höchstlohn gewähren.
 § 28.22 1 Für treue Tätigkeit im Dienst des Kantons wird den An- Dienstaltersgestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je geschenk
 15 Arbeitstage bezahlter Urlaub als Dienstaltersgeschenk gewährt.
 Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 7
 
@@ -410,7 +410,7 @@ Vergütungen nach § 31 ausgerichtet.
 § 36.11
 § 37.14
 
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 9
 
@@ -481,14 +481,17 @@ hierzu erlassenen kantonalen Einführungsrecht4.
 § 44.14
 
 E. Mitsprache
-§ 45. 1 Die Vereinigten Personalverbände sind die ständigen Ver- Mitsprache
-handlungspartner des Regierungsrates in personalpolitischen Fragen. der Personalverbände
+§ 45.25 1 Der Regierungsrat anerkennt Personalverbände als stän- Anerkennung
+dige Verhandlungspartner in personalpolitischen Fragen, sofern sie und Mitsprache
+Personaleigene Rechtspersönlichkeit haben, repräsentativ sind und sich loyal der
+verbände
+verhalten.
 2 Die Federführung für die Verhandlungen nach Abs. 1 obliegt der
 Finanzdirektion.
-3 Die Vereinigten Personalverbände werden vor dem Erlass oder
+3 Die ständigen Verhandlungspartner werden vor dem Erlass oder
 der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
 
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 11
 
@@ -496,10 +499,9 @@ der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
 
 Personalverordnung (PVO)
 
-4 Personalverbände, die nicht den Vereinigten Personalverbänden
-angehören, werden vor Änderungen des Personalgesetzes2, der Personalverordnung, der Spezialverordnungen und der Vollzugsverordnung3
-von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
-a. eigene Rechtspersönlichkeit und Statuten haben und
+4 Andere Personalverbände werden vor dem Erlass oder der Änderung von Bestimmungen des Personalrechts, der Spezialverordnungen
+und der Vollzugsverordnungen von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
+a. eigene Rechtspersönlichkeit haben und
 b. wesentliche Teile des Personals oder einer Personalgruppe vertreten, die von der Änderung betroffen sind.
 
 Personalausschüsse
@@ -574,8 +576,11 @@ oder dem Vorsitzenden der Stichentscheid zu.
 wird der Amtsleitung zugestellt.
 4 Die Amtsleitung ist berechtigt, ihre Anliegen vor dem Personalausschuss zu vertreten. Der Personalausschuss kann eine Vertretung
 der Personalverbände mit beratender Stimme zur Sitzung beiziehen.
+§ 50. Die Direktionen erlassen für die Personalausschüsse in ihrem e. Ergänzende
+Bereich soweit erforderlich ergänzende Bestimmungen, insbesondere Bestimmungen
+hinsichtlich der Grösse und Zusammensetzung sowie des Wahlverfahrens.
 
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 13
 
@@ -583,23 +588,26 @@ der Personalverbände mit beratender Stimme zur Sitzung beiziehen.
 
 Personalverordnung (PVO)
 
-e. Ergänzende
-Bestimmungen
-
-§ 50. Die Direktionen erlassen für die Personalausschüsse in ihrem
-Bereich soweit erforderlich ergänzende Bestimmungen, insbesondere
-hinsichtlich der Grösse und Zusammensetzung sowie des Wahlverfahrens.
-
 Besondere
 Informationsund Mitwirkungsrechte
 
-§ 51. 1 Die besonderen Mitwirkungsrechte des Personals und der
-Personalausschüsse in Fragen der Arbeitssicherheit und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern,
-bei der Schliessung von Ämtern oder Teilen davon sowie beim Anschluss an eine Einrichtung der beruflichen Vorsorge und bei der Auflösung eines Anschlussvertrages richten sich nach dem Bundesgesetz
-vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben7.22
-2 Die Personalverbände und Personalausschüsse haben das Recht, in
-der Nähe aller Eingänge zu den Verwaltungs- und Betriebsgebäuden
-Anschlagbretter für ihre Informationen und Flugblätter anzubringen.
+§ 51.25 Die besonderen Informations- und Mitwirkungsrechte des
+Personals und der Personalausschüsse in Fragen der Arbeitssicherheit
+und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern, bei der Schliessung von Ämtern oder Teilen davon
+sowie beim Anschluss an eine Einrichtung der beruflichen Vorsorge
+und bei der Auflösung eines Anschlussvertrages richten sich nach dem
+Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben7.
+
+Austausch mit
+dem Personal
+
+§ 51 a.24 1 Die ständigen Verhandlungspartner erhalten für den
+Austausch mit dem Personal Zutritt zu kantonalen Verwaltungs- und
+Betriebsgebäuden sowie zu kantonalen Mittel- und Berufsfachschulen.
+Der Regierungsrat regelt die Einzelheiten.
+2 Das Personalamt weist das Personal auf die ständigen Verhandlungspartner und deren Angebot hin.
+3 Die Personalverbände und die Personalausschüsse können in den
+Verwaltungs- und Betriebsgebäuden an geeigneter Stelle Informationsmaterial bereitstellen.
 
 Verbot der
 Benachteiligung
@@ -657,7 +665,19 @@ seit 1. Januar 2010.
 Kraft seit 1. Januar 2011.
 18 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
 Kraft seit 1. Juli 2011.
-19 Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
+2
+
+1. 7. 22 - 117
+
+15
+
+177.11
+
+19
+
+Personalverordnung (PVO)
+
+Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
 In Kraft seit 1. Januar 2012.
 20 Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In
 Kraft seit 1. Januar 2014.
@@ -666,11 +686,12 @@ Kraft seit 1. Januar 2014.
 seit 1. Januar 2017.
 23 Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 2; ABl 2021-11-05). In
 Kraft seit 1. Januar 2022.
-2
+24 Eingefügt durch RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04).
+In Kraft seit 1. Juli 2022.
+25 Fassung gemäss RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04).
+In Kraft seit 1. Juli 2022.
 
-1. 4. 22 - 116
-
-15
+16
 
 177.11
 
@@ -777,4 +798,6 @@ Maximum (LS 29)
 * In Lohnklasse 28 entspricht das Maximum der LS 27.
 ** In Lohnklasse 29 entspricht das Maximum der LS 25.
 
-16
+1. 7. 22 - 117
+
+17
