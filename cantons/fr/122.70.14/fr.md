@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.14"
 title: "Verordnung über Mobbing, sexuelle Belästigung und zwischenmenschliche Probleme am Arbeitsplatz"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.14/versions/5020/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.14/versions/8294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6647"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative au harcèlement et aux difficultés relationnelles sur le li
 
 (OHarc)
 
-du 14.12.2015 (version entrée en vigueur le 01.07.2016)
+du 14.12.2015 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 <sup>2</sup> Elle précise en outre certaines règles de la procédure formelle.
 
-<sup>3</sup> La présente ordonnance s'applique à l'ensemble du personnel soumis à la loi sur le personnel de l'Etat. Elle s'applique par analogie aux apprenti-e-s et aux stagiaires.
+<sup>3</sup> La présente ordonnance s'applique à l'ensemble du personnel soumis à la loi sur le personnel de l'Etat[^1]. Elle s'applique par analogie aux apprenti-e-s et aux stagiaires.
 
 ###### Art. 2 Définitions
 
@@ -160,13 +160,13 @@ Arrête:
 
 ###### Art. 14 Application du CPJA
 
-<sup>1</sup> La procédure formelle est régie par le code de procédure et de juridiction administrative (CPJA), sous réserve des dispositions de la loi sur le personnel de l'Etat et des garanties particulières prévues par la législation fédérale dans le domaine de l'égalité entre femmes et hommes. L'autorité qui mène la procédure formelle collabore systématiquement avec le BEF sur les aspects juridiques pour les situations de harcèlement sexuel.
+<sup>1</sup> La procédure formelle est régie par le code de procédure et de juridiction administrative (CPJA)[^2], sous réserve des dispositions de la loi sur le personnel de l'Etat[^3] et des garanties particulières prévues par la législation fédérale dans le domaine de l'égalité entre femmes et hommes. L'autorité qui mène la procédure formelle collabore systématiquement avec le BEF sur les aspects juridiques pour les situations de harcèlement sexuel.
 
 <sup>2</sup> Si une médiation, demandée et acceptée par les parties, est effectuée par une personne de confiance n'étant pas intervenue dans la procédure informelle ou par un médiateur ou une médiatrice externe, l'autorité d'engagement peut suspendre la procédure formelle.
 
 <sup>3</sup> Si la procédure formelle suit une procédure informelle, les personnes de confiance, ou toute autre personne ayant participé à la procédure informelle, sont exclues du processus d'enquête afin que la confidentialité de leur action soit garantie.
 
-<sup>4</sup> Conformément à l'article 141a du règlement du 17 décembre 2002 du personnel de l'Etat, la Commission de conciliation en matière d'égalité entre les sexes dans les rapports de travail peut être appelée à rendre un avis sur un recours dirigé contre une décision de première instance portant sur les rapports de service de droit public et comprenant une discrimination au sens de la loi fédérale sur l'égalité entre femmes et hommes invoquée par la partie recourante.
+<sup>4</sup> Conformément à l'article 141a du règlement du 17 décembre 2002 du personnel de l'Etat[^4], la Commission de conciliation en matière d'égalité entre les sexes dans les rapports de travail peut être appelée à rendre un avis sur un recours dirigé contre une décision de première instance portant sur les rapports de service de droit public et comprenant une discrimination au sens de la loi fédérale sur l'égalité entre femmes et hommes[^5] invoquée par la partie recourante.
 
 ###### Art. 15 Collaboration avec un avocat ou une avocate externe
 
@@ -182,11 +182,11 @@ Arrête:
 
 ###### Art. 17 Composition
 
-<sup>1</sup> La Commission OHarc est composée de sept membres, soit le président ou la présidente, trois personnes représentant le personnel et trois autres personnes.
+<sup>1</sup> La Commission OHarc est composée de neuf membres, soit le président ou la présidente, quatre personnes représentant le personnel et quatre autres personnes.
 
-<sup>2</sup> Pour les trois personnes représentant le personnel, dont deux au moins doivent être membres du personnel de l'Etat, deux sont désignées par la Fédération des associations du personnel des services publics du canton de Fribourg et une, par l'Association des cadres supérieurs et magistrats, magistrates de l'Etat de Fribourg.
+<sup>2</sup> Les quatre personnes représentant le personnel, dont trois au moins doivent être membres du personnel de l'Etat, sont choisies d'entente entre les partenaires reconnus. A défaut d'entente, le Conseil d'Etat tranche sur recommandation de la Délégation du Conseil d'Etat pour les questions du personnel.
 
-<sup>3</sup> Les trois autres personnes sont choisies par le Conseil d'Etat, et deux d'entre elles au moins doivent être membres du personnel de l'Etat.
+<sup>3</sup> Les quatre autres personnes sont choisies par le Conseil d'Etat, et trois d'entre elles au moins doivent être membres du personnel de l'Etat.
 
 <sup>4</sup> Le président ou la présidente est une personne spécialisée dans la thématique du harcèlement sexuel et psychologique. Il ou elle est désigné-e par le Conseil d'Etat.
 
@@ -213,7 +213,7 @@ Arrête:
 
 ###### Art. 20 Fusion de la Commission OHarc et de la Commission SST
 
-<sup>1</sup> La Commission OHarc, selon l'article 16, et la Commission SST, selon l'article 6 de l'ordonnance du 24 avril 2007 relative à la sécurité et à la protection de la santé au travail dans l'administration cantonale, fusionneront dans un délai expirant le 31 décembre 2017.
+<sup>1</sup> La Commission OHarc, selon l'article 16, et la Commission SST, selon l'article 6 de l'ordonnance du 24 avril 2007 relative à la sécurité et à la protection de la santé au travail dans l'administration cantonale[^6], fusionneront dans un délai expirant le 31 décembre 2017.
 
 ###### Art. 21 Modification
 
@@ -236,9 +236,22 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.12.2015 | Acte | acte de base | 01.07.2016 | 2015_140 |
+| 24.05.2022 | Art. 17 al. 1 | modifié | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 17 al. 2 | modifié | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 17 al. 3 | modifié | 01.07.2022 | 2022_063 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2015 | 01.07.2016 | 2015_140 |
+| Art. 17 al. 1 | modifié | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 17 al. 2 | modifié | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 17 al. 3 | modifié | 24.05.2022 | 01.07.2022 | 2022_063 |
+
+[^1]: RSF 122.70.1
+[^2]: RSF 150.1
+[^3]: RSF 122.70.1
+[^4]: RSF 122.70.11
+[^5]: RS 151.1
+[^6]: RSF 122.0.81

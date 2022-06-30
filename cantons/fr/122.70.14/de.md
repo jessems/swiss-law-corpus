@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.14"
 title: "Verordnung über Mobbing, sexuelle Belästigung und zwischenmenschliche Probleme am Arbeitsplatz"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.14/versions/5020/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.14/versions/8294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6647"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Mobbing, sexuelle Belästigung und zwischenmenschliche Probleme
 
 (MobV)
 
-vom 14.12.2015 (Fassung in Kraft getreten am 01.07.2016)
+vom 14.12.2015 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>2</sup> Sie legt ausserdem einige Regeln für das formelle Verfahren fest.
 
-<sup>3</sup> Diese Verordnung gilt für das gesamte dem Gesetz über das Staatspersonal unterstehende Personal. Sie gilt sinngemäss für die Lernenden sowie die Praktikantinnen und Praktikanten.
+<sup>3</sup> Diese Verordnung gilt für das gesamte dem Gesetz über das Staatspersonal[^1] unterstehende Personal. Sie gilt sinngemäss für die Lernenden sowie die Praktikantinnen und Praktikanten.
 
 ###### Art. 2 Begriffsbestimmung
 
@@ -160,13 +160,13 @@ beschliesst:
 
 ###### Art. 14 Anwendung des VRG
 
-<sup>1</sup> Das formelle Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (VRG); die Bestimmungen des Gesetzes über das Staatspersonal und die besonderen Garantien im Bereich der Gleichstellung von Frau und Mann nach der Bundesgesetzgebung bleiben vorbehalten. Die Behörde, die das formelle Verfahren leitet, arbeitet bei den rechtlichen Aspekten in Fällen sexueller Belästigung in jedem Fall mit dem GFB zusammen.
+<sup>1</sup> Das formelle Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (VRG)[^2]; die Bestimmungen des Gesetzes über das Staatspersonal[^3] und die besonderen Garantien im Bereich der Gleichstellung von Frau und Mann nach der Bundesgesetzgebung bleiben vorbehalten. Die Behörde, die das formelle Verfahren leitet, arbeitet bei den rechtlichen Aspekten in Fällen sexueller Belästigung in jedem Fall mit dem GFB zusammen.
 
 <sup>2</sup> Werden von den Parteien verlangte und akzeptierte Mediationen von Vertrauenspersonen, die nicht in das informelle Verfahren einbezogen waren, oder von externen Mediatorinnen oder Mediatoren durchgeführt, so kann die Anstellungsbehörde das formelle Verfahren sistieren.
 
 <sup>3</sup> Folgt ein formelles Verfahren auf ein informelles Verfahren, so sind die Vertrauenspersonen und alle anderen Personen, die am informellen Verfahren teilgenommen haben, vom Untersuchungsprozess ausgeschlossen, damit die Vertraulichkeit ihres Handelns gewahrt ist.
 
-<sup>4</sup> Nach Artikel 141a des Reglements vom 17. Dezember 2002 über das Staatspersonal kann die Schlichtungskommission für die Gleichstellung der Geschlechter im Erwerbsleben ersucht werden, zu einer Beschwerde gegen einen erstinstanzlichen Entscheid Stellung zu nehmen, der ein öffentlich-rechtliches Arbeitsverhältnis betrifft und eine von der beschwerdeführenden Partei geltend gemachte Diskriminierung im Sinne des Bundesgesetzes über die Gleichstellung von Frau und Mann enthält.
+<sup>4</sup> Nach Artikel 141a des Reglements vom 17. Dezember 2002 über das Staatspersonal[^4] kann die Schlichtungskommission für die Gleichstellung der Geschlechter im Erwerbsleben ersucht werden, zu einer Beschwerde gegen einen erstinstanzlichen Entscheid Stellung zu nehmen, der ein öffentlich-rechtliches Arbeitsverhältnis betrifft und eine von der beschwerdeführenden Partei geltend gemachte Diskriminierung im Sinne des Bundesgesetzes über die Gleichstellung von Frau und Mann[^5] enthält.
 
 ###### Art. 15 Zusammenarbeit mit externen Rechtsanwältinnen und Rechtsanwälten
 
@@ -182,11 +182,11 @@ beschliesst:
 
 ###### Art. 17 Zusammensetzung
 
-<sup>1</sup> Die MobV-Kommission setzt sich aus sieben Mitgliedern zusammen, der Präsidentin oder dem Präsidenten, drei Personalvertreterinnen und -vertretern und drei anderen Personen.
+<sup>1</sup> Die MobV-Kommission setzt sich aus neun Mitgliedern zusammen, der Präsidentin oder dem Präsidenten, vier Personalvertreterinnen und ‑vertretern und vier anderen Personen.
 
-<sup>2</sup> Mindestens zwei der drei Personalvertreterinnen und -vertreter müssen Staatsangestellte sein, zwei Personalvertreterinnen und -vertreter werden von der Föderation der Personalverbände der Staatsangestellten des Kantons Freiburg (FEDE) bestimmt und eine Personalvertreterin bzw. ein Personalvertreter von der Vereinigung der Magistraten und höheren Beamten der Kantonverwaltung Freiburg.
+<sup>2</sup> Die vier Personalvertreterinnen und -vertreter, von denen mindestens drei Staatsangestellte sein müssen, werden im Einvernehmen zwischen den anerkannten Sozialpartnern ausgewählt. Kommt keine Einigung zustande, so entscheidet der Staatsrat auf Empfehlung seiner Delegation für das Personalwesen.
 
-<sup>3</sup> Die drei übrigen Personen werden vom Staatsrat bestimmt; mindestens zwei von ihnen müssen Staatsangestellte sein.
+<sup>3</sup> Die vier übrigen Personen werden vom Staatsrat bestimmt; mindestens drei von ihnen müssen Staatsangestellte sein.
 
 <sup>4</sup> Die Präsidentin oder der Präsident muss eine Fachperson im Bereich Mobbing und sexuelle Belästigung sein. Sie oder er wird vom Staatsrat bestimmt.
 
@@ -213,7 +213,7 @@ beschliesst:
 
 ###### Art. 20 Zusammenschluss der MobV-Kommission und der SGA-Kommission
 
-<sup>1</sup> Die MobV-Kommission nach Artikel 16 und die SGA-Kommission nach Artikel 6 der Verordnung vom 24. April 2007 über die Sicherheit und den Gesundheitsschutz am Arbeitsplatz in der Kantonsverwaltung werden bis 31. Dezember 2017 zusammengeschlossen.
+<sup>1</sup> Die MobV-Kommission nach Artikel 16 und die SGA-Kommission nach Artikel 6 der Verordnung vom 24. April 2007 über die Sicherheit und den Gesundheitsschutz am Arbeitsplatz[^6] in der Kantonsverwaltung werden bis 31. Dezember 2017 zusammengeschlossen.
 
 ###### Art. 21 Änderung bisherigen Rechts
 
@@ -236,9 +236,22 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.12.2015 | Erlass | Grunderlass | 01.07.2016 | 2015_140 |
+| 24.05.2022 | Art. 17 Abs. 1 | geändert | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 17 Abs. 2 | geändert | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 17 Abs. 3 | geändert | 01.07.2022 | 2022_063 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2015 | 01.07.2016 | 2015_140 |
+| Art. 17 Abs. 1 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 17 Abs. 2 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 17 Abs. 3 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+
+[^1]: SGF 122.70.1
+[^2]: SGF 150.1
+[^3]: SGF 122.70.1
+[^4]: SGF 122.70.11
+[^5]: SR 151.1
+[^6]: SGF 122.0.81
