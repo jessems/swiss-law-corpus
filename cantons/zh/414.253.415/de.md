@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/132937/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ von Credits
 während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.5
 2 Die Studiengangleitung entscheidet über Ausnahmen.
 
-1. 1. 19 - 103
+1. 7. 22 - 117
 
 1
 
@@ -79,18 +79,25 @@ und Beruf; Nachweis über relevante berufliche Erfahrung sowie
 2 Die Einzelheiten werden im Anhang geregelt.
 3 . . .7
 
-Wechsel der
-Vertiefung
+Endgültige
+Abweisung an
+einer anderen
+Hochschule
 
-§ 8. 1 Ein Wechsel der Vertiefung muss schriftlich bei der Studiengangleitung beantragt werden.
-2 Die Studiengangleitung entscheidet über den Antrag.
-3 Sie kann die Bewilligung des Wechsels vom Bestehen der Aufnahmeprüfung fachliche Eignung für die neu gewählte Vertiefung abhängig machen.6
+§ 7 a.8 Bewerberinnen und Bewerber, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig
+abgewiesen wurden, wird die Zulassung zum Studium in der entsprechenden Vertiefung verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 
 2
 
 Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
+
+§ 8. 1 Ein Wechsel der Vertiefung muss schriftlich bei der Studien- Wechsel der
+Vertiefung
+gangleitung beantragt werden.
+2 Die Studiengangleitung entscheidet über den Antrag.
+3 Sie kann die Bewilligung des Wechsels vom Bestehen der Aufnahmeprüfung fachliche Eignung für die neu gewählte Vertiefung abhängig machen.6
 
 C. Prüfungen und andere Leistungsnachweise
 § 9.5 Mit der Masterarbeit kann begonnen werden, wenn die Masterarbeit
@@ -117,7 +124,7 @@ men.
 § 14.5 Der Masterstudiengang wird mit dem Titel «Master of Arts Titel
 ZFH in Angewandter Linguistik mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
-1. 1. 19 - 103
+1. 7. 22 - 117
 
 3
 
@@ -137,8 +144,7 @@ den Fachhochschulrat am 1. August 2009 in Kraft.
 
 OS 64, 417. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 LS 414.252.3.
-3 Fassung gemäss B vom 23. August 2012 (OS 67, 581; ABl 2012-10-12). In Kraft
-seit 1. Februar 2013.
+3 Obsolet.
 4 Eingefügt durch B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit
 1. Februar 2014.
 5 Fassung gemäss B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit
@@ -147,6 +153,8 @@ seit 1. Februar 2013.
 seit 1. Januar 2019.
 7 Aufgehoben durch B vom 14. Juni 2018 (OS 73, 372; ABl 2018-07-27). In Kraft
 seit 1. Januar 2019.
+8 Eingefügt durch B vom 21. Januar 2022 (OS 77, 286; ABl 2022-03-25). In Kraft
+seit 1. Juli 2022.
 2
 
 4
@@ -168,6 +176,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 19 - 103
+1. 7. 22 - 117
 
 5
