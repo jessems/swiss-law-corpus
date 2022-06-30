@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213588/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7339"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 III G/1
 Gesetz über die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz)
-Vom 4. Mai 1986 (Stand 1. Februar 2022)
+Vom 4. Mai 1986 (Stand 1. Juli 2022)
 
 Die Landsgemeinde,
 gestützt auf die Artikel 54a und 59a der Kantonsverfassung 1),
@@ -257,7 +257,7 @@ Ist der Ausstand streitig, so entscheidet darüber die vorgesetzte oder die
 aufsichtsführende Behörde oder, wenn es sich um den Ausstand eines Mitgliedes einer Kollegialbehörde handelt, dieses Kollegium unter Ausschluss
 des betroffenen Mitgliedes von der Beratung und Beschlussfassung.
 3
-Für das Verwaltungsgericht gilt Artikel 22 des Gerichtsorganisationsgesetzes1). *
+Für das Verwaltungsgericht gilt Artikel 32 des Gerichtsorganisationsgesetzes1). *
 1
 
 3.2. Parteien und Parteistellung
@@ -461,6 +461,12 @@ Berichtigung oder Ergänzung der Eingabe verlangen.
 8
 
 III G/1
+Art. 28a * Amtssprache
+Die Amtssprache ist Deutsch.
+Die Bestimmungen von Artikel 38 des Gerichtsorganisationsgesetzes gelten sinngemäss.
+1
+2
+
 Art. 29
 
 Vorladungen
@@ -508,13 +514,14 @@ Art. 31
 
 Kann eine Zustellung an eine Partei wegen unbekannten Aufenthaltes oder
 aus einem anderen Grunde nicht erfolgen, so kann die Behörde ihre Vorladung, ihren Entscheid oder eine andere Mitteilung im Amtsblatt und bei Bedarf in Zeitungen veröffentlichen.
-2
-Eine öffentliche Bekanntmachung kann auch erfolgen, wenn in einer Angelegenheit eine Vielzahl von Parteien vorhanden ist, die sich nur mit unverhältnismässigem Aufwand ermitteln lässt.
 1
 
 9
 
 III G/1
+Eine öffentliche Bekanntmachung kann auch erfolgen, wenn in einer Angelegenheit eine Vielzahl von Parteien vorhanden ist, die sich nur mit unverhältnismässigem Aufwand ermitteln lässt.
+2
+
 3.4.2. Fristen und Termine; Säumnisfolgen; Wiederherstellung
 Art. 32
 
@@ -573,14 +580,15 @@ handeln, und innert zehn Tagen nach Wegfall des Hindernisses ein begründetes Be
 Unter diesen Voraussetzungen kann eine Wiederherstellung auch nach der
 Eröffnung des Entscheides bewilligt werden, der in diesem Fall aufgehoben
 wird.
-3
-Wird die Wiederherstellung gewährt, so läuft die Frist für die versäumte
-Rechtshandlung von der Zustellung dieser Entscheidung an.
 1
 
 10
 
 III G/1
+Wird die Wiederherstellung gewährt, so läuft die Frist für die versäumte
+Rechtshandlung von der Zustellung dieser Entscheidung an.
+3
+
 3.5. Feststellung des Sachverhalts
 3.5.1. Allgemeine Beweisregeln
 Art. 37
@@ -643,6 +651,9 @@ Für ein künftiges Verfahren kann sie von Amtes wegen oder auf Begehren
 einer Partei vorsorglich Beweise erheben oder sichern, soweit diese bei längerem Zuwarten als gefährdet erscheinen.
 1
 
+11
+
+III G/1
 Art. 41
 
 Beweiswürdigung
@@ -650,9 +661,6 @@ Beweiswürdigung
 Die entscheidende Behörde würdigt die Beweismittel und den Wert der Beweise nach eigenem, pflichtgemässem Ermessen.
 1
 
-11
-
-III G/1
 3.5.2. Beweis durch Urkunden
 Art. 42
 
@@ -701,20 +709,19 @@ möglich ist, sie einzureichen, oder wenn durch das Einreichen berechtigte
 Interessen verletzt würden, kann die Behörde beim Besitzer einen Augenschein (Art. 58 und 59) nehmen.
 1
 
+12
+
+III G/1
 Art. 46
 
 Beweiswert
 
 Öffentliche Urkunden erbringen für die durch sie bezeugten Tatsachen den
 vollen Beweis, solange nicht ihre Unechtheit oder die Unrichtigkeit ihres Inhaltes nachgewiesen ist.
-1
-
-12
-
-III G/1
+2
 Im Übrigen würdigt die Behörde den Beweiswert von Urkunden nach eigenem, pflichtgemässem Ermessen; das gilt auch, wenn eine öffentliche oder
 private Urkunde Einschaltungen, Durchstreichungen oder andere Veränderungen aufweist.
-2
+1
 
 3.5.3. Befragung der Parteien
 Art. 47
@@ -3224,6 +3231,26 @@ eingefügt
 
 SBE 2021 29
 
+05.09.2021
+
+01.07.2022
+
+Art. 14 Abs. 3
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 28a
+
+eingefügt
+
+SBE 2022 10
+
 45
 
 III G/1
@@ -3278,6 +3305,16 @@ Art. 14 Abs. 3
 eingefügt
 
 SBE XI/6 421
+
+Art. 14 Abs. 3
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
 
 Art. 17 Abs. 2
 
@@ -3398,6 +3435,16 @@ Art. 27
 totalrevidiert
 
 SBE X/1 40
+
+Art. 28a
+
+05.09.2021
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 10
 
 Art. 30 Abs. 3
 
@@ -3589,6 +3636,19 @@ totalrevidiert
 
 SBE VII/1 41
 
+46
+
+III G/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 90 Abs. 1
 
 07.05.2006
@@ -3608,19 +3668,6 @@ Art. 90 Abs. 1
 geändert
 
 SBE 2021 29
-
-46
-
-III G/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 90 Abs. 3
 
@@ -4012,6 +4059,19 @@ eingefügt
 
 SBE X/7 511
 
+47
+
+III G/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 135a Abs. 1, c.
 
 04.05.2014
@@ -4031,19 +4091,6 @@ Art. 139
 totalrevidiert
 
 SBE VII/9 483
-
-47
-
-III G/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 139 a
 
