@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865c"
 title: "Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211726/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11610"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 Tätigkeit zulasten der obligatorischen
 Krankenpflegeversicherung
 (Kantonale Zulassungsverordnung, VZL)
-vom 30. November 2021 (Stand 1. Januar 2022)
+vom 30. November 2021 (Stand 1. Juli 2022)
 
 Der Regierunsrat des Kantons Luzern,
 gestützt auf die Artikel 36, 38 Absätze 1 und 2 und 40d des Bundesgesetzes über die
@@ -34,12 +34,12 @@ Artikel 35 Absatz 2a–g, m und n des Bundesgesetzes über die Krankenversicheru
 
 2
 
-Die Einzelheiten über die Berufsausübungs- und die Betriebsbewilligung der Leistungserbringer sind in der Medizinalberufeverordnung vom 28. April 20093 und der Gesundheitsberufeverordnung vom 28. April 20094 geregelt.
-
+Die Einzelheiten über die Berufsausübungs- und die Betriebsbewilligung der Leistungserbringer sind in der Medizinalberufeverordnung vom 28. April 20093, in der Gesundheitsberufeverordnung vom 28. April 20094 und in der Psychotherapeutenverordnung vom 16. April 20135 geregelt. *
 1
 2
 3
 4
+5
 
 *
 
@@ -47,6 +47,7 @@ SR 832.10
 SR 832.10
 SRL Nr. 805
 SRL Nr. 806
+SRL Nr. 806a
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2021-084
@@ -114,18 +115,23 @@ Nr. 865c
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 2
 
 Beschlussdatum
 30.11.2021
+15.03.2022
 
 Inkrafttreten
 01.01.2022
+01.07.2022
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2021-084
+G 2022-016
 
 4
 
@@ -134,15 +140,20 @@ Nr. 865c
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 30.11.2021
+15.03.2022
 
 Inkrafttreten
 01.01.2022
+01.07.2022
 
 Element
 Erlass
+§ 1 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2021-084
+G 2022-016
