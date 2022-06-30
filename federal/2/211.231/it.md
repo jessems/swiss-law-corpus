@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Legge federale del 18 giugno 2004 sull'unione domestica registrata di coppie omosessuali (Legge sull'unione domestica registrata, LUD)"
 short: "LUD"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2005-782-20180101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2005-782-20220701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’unione domestica registrata<br>di coppie omosessuali
 
 (Legge sull’unione domestica registrata, LUD)
 
-del 18 giugno 2004 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 18 giugno 2004 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -24,67 +24,25 @@ visti gli articoli 38 capoverso 2, 112 capoverso 1, 113 capoverso 1, 119 capover
 
 decreta:
 
-# Capitolo 1: Disposizioni generali
+# Capitolo 1:[^3] Oggetto
 
-###### Art. 1 Oggetto
+###### Art. 1
 
-La presente legge disciplina la costituzione, gli effetti e lo scioglimento dell’unione domestica registrata di coppie omosessuali.
+La presente legge disciplina gli effetti e lo scioglimento nonché la conversione in matrimonio dell’unione domestica registrata contratta da coppie omosessuali prima dell’entrata in vigore integrale della modifica del Codice civile del 18 dicembre 2020[^4].
 
-###### Art. 2 Principio
+###### Art. 2
 
-<sup>1</sup> Due persone dello stesso sesso possono far registrare ufficialmente la loro unione domestica.
-
-<sup>2</sup> In tal modo si uniscono in una comunione di vita con diritti e doveri reciproci.
-
-<sup>3</sup> Il loro stato civile è: «in unione domestica registrata».
+*Abrogato*
 
 # Capitolo 2: Registrazione dell’unione domestica
 
-## Sezione 1: Condizioni e impedimenti
+## Sezione 1: ...
 
-###### Art. 3 Condizioni
+###### Art. 3 e 4[^5]
 
-<sup>1</sup> Entrambi i partner devono aver compiuto il diciottesimo anno di età ed essere capaci di discernimento.
+## Sezione 2: ...
 
-<sup>2</sup> ...[^3]
-
-###### Art. 4 Impedimenti
-
-<sup>1</sup> È proibito contrarre un’unione domestica registrata tra parenti in linea retta e tra fratelli o sorelle germani, consanguinei o uterini.
-
-<sup>2</sup> Entrambi i partner devono provare di non essere già vincolati da un’unione domestica registrata o coniugati.
-
-## Sezione 2: Procedura
-
-###### Art. 5 Domanda
-
-<sup>1</sup> La domanda di registrazione si fa all’ufficio dello stato civile del domicilio di uno dei partner.
-
-<sup>2</sup> I partner compaiono personalmente. Se provano che la comparsa personale non può essere manifestamente pretesa da loro, la procedura preliminare si svolge per scritto.
-
-<sup>3</sup> I partner producono i documenti necessari. Dichiarano personalmente all’ufficio dello stato civile di soddisfare le condizioni di registrazione dell’unione domestica.
-
-<sup>4</sup> I partner che non hanno la cittadinanza svizzera devono provare la legalità del loro soggiorno in Svizzera durante la procedura preliminare.[^4]
-
-###### Art. 6 Esame
-
-<sup>1</sup> L’ufficio dello stato civile competente esamina se sono soddisfatte le condizioni di registrazione e se non sussistono impedimenti né circostanze secondo cui la domanda non corrisponde manifestamente alla libera volontà dei partner.[^5]
-
-<sup>2</sup> L’ufficiale dello stato civile si rifiuta di procedere se uno dei partner manifestamente non intende creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.[^6]
-
-<sup>3</sup> Nei casi di cui al capoverso 2, l’ufficiale dello stato civile sente i partner e può sollecitare informazioni da altre autorità o terzi.[^7]
-
-<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei partner che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^8]
-
-###### Art. 7 Forma
-
-<sup>1</sup> L’ufficiale dello stato civile registra la dichiarazione di volontà di entrambi i partner e fa loro firmare il certificato di unione.
-
-<sup>2</sup> La registrazione dell’unione domestica è pubblica.
-
-###### Art. 8 Disposizioni di esecuzione
-
-Il Consiglio federale emana le disposizioni di esecuzione.
+###### Art. 5 a 8[^6]
 
 ## Sezione 3: Annullamento
 
@@ -95,7 +53,8 @@ Il Consiglio federale emana le disposizioni di esecuzione.
 Qualsiasi interessato può in ogni tempo domandare al giudice l’annullamento dell’unione domestica registrata se:
 
 - a. al momento della registrazione dell’unione domestica uno dei partner non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
-- b. l’unione domestica è stata registrata in violazione dell’articolo 4;
+- b.**[^7]** i partner sono parenti in linea retta oppure fratelli o sorelle germani, consanguinei o uterini;
+- b<sup>bis</sup>.[^8] al momento della costituzione dell’unione domestica registrata uno dei partner era già coniugato o vincolato da un’unione domestica registrata e il matrimonio o l’unione domestica registrata contratti in precedenza non sono stati sciolti;
 - c.[^9] uno dei partner non intendeva creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri;
 - d.[^10] l’unione domestica registrata non corrispondeva alla libera volontà di uno dei partner;[^11]
 - e.[^12] uno dei partner è minorenne, salvo che interessi preponderanti dello stesso impongano il proseguimento dell’unione.
@@ -236,21 +195,19 @@ Se un bene è in comproprietà dei partner, il partner che provi d’avere un in
 
 ## Sezione 3: Effetti particolari
 
-###### Art. 26 Esclusione del matrimonio
-
-Chi è vincolato da un’unione domestica registrata non può contrarre matrimonio.
+###### Art. 26[^21]
 
 ###### Art. 27 Figli del partner
 
 <sup>1</sup> Se uno dei partner ha figli, l’altro lo assiste in modo adeguato nell’adempimento del suo obbligo di mantenimento e nell’esercizio dell’autorità parentale e lo rappresenta ove le circostanze lo richiedano. I diritti dei genitori rimangono in ogni caso salvaguardati.
 
-<sup>2</sup> In caso di sospensione della vita comune o di scioglimento dell’unione domestica registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274*a*CC[^21], conferire il diritto di intrattenere relazioni personali.
+<sup>2</sup> In caso di sospensione della vita comune o di scioglimento dell’unione domestica registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274*a*CC[^22], conferire il diritto di intrattenere relazioni personali.
 
-###### Art. 27a[^22] Adozione del figliastro
+###### Art. 27a[^23] Adozione del figliastro
 
-Se una persona ha adottato il figlio minorenne del partner, si applicano per analogia gli articoli 270–327*c* CC[^23].
+Se una persona ha adottato il figlio minorenne del partner, si applicano per analogia gli articoli 270–327*c* CC[^24].
 
-###### Art. 28[^24] Adozione e medicina riproduttiva
+###### Art. 28[^25] Adozione e medicina riproduttiva
 
 Chi è vincolato da un’unione domestica registrata non può adottare congiuntamente né valersi di tecniche di procreazione medicalmente assistita.
 
@@ -272,7 +229,7 @@ Un partner può domandare lo scioglimento dell’unione domestica registrata se 
 
 ## Sezione 2: Effetti
 
-###### Art. 30a[^25] Cognome
+###### Art. 30a[^26] Cognome
 
 Il partner che ha cambiato cognome in occasione della registrazione dell’unione domestica conserva il nuovo cognome anche dopo lo scioglimento della stessa; può tuttavia dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
 
@@ -302,9 +259,29 @@ Le prestazioni di uscita della previdenza professionale acquisite durante l’un
 
 <sup>3</sup> Un partner può inoltre esigere contributi di mantenimento adeguati se si trova in stato di bisogno in seguito allo scioglimento dell’unione domestica registrata e si può ragionevolmente pretendere dall’altro, dato l’insieme delle circostanze, il versamento di contributi di mantenimento.
 
-<sup>4</sup> Per il rimanente si applicano per analogia gli articoli 125 capoversi 2 e 3 nonché 126–134 CC[^26].[^27]
+<sup>4</sup> Per il rimanente si applicano per analogia gli articoli 125 capoversi 2 e 3 nonché 126–134 CC[^27].[^28]
 
-###### Art. 35[^28]
+# Capitolo 4a: Conversione dell’unione domestica registrata in matrimonio[^29]
+
+###### Art. 35[^30] Dichiarazione di conversione
+
+<sup>1</sup> In qualunque momento, i partner possono dichiarare congiuntamente a qualsiasi ufficiale dello stato civile di voler convertire l’unione domestica registrata in matrimonio.
+
+<sup>2</sup> Devono comparire personalmente davanti all’ufficiale dello stato civile, provare la loro identità e l’esistenza dell’unione domestica registrata per mezzo di documenti, e firmare la dichiarazione di conversione.
+
+<sup>3</sup> Su domanda, la dichiarazione di conversione è resa in presenza di due testimoni maggiorenni e capaci di discernimento nel locale dei matrimoni.
+
+<sup>4</sup> Il Consiglio federale emana le disposizioni di esecuzione.
+
+###### Art. 35a[^31] Effetti della dichiarazione di conversione
+
+<sup>1</sup> Dal momento in cui la dichiarazione di conversione è firmata, i partner sono considerati coniugati.
+
+<sup>2</sup> Se gli effetti giuridici di una disposizione legale dipendono dalla durata del matrimonio, la durata dell’unione domestica registrata che lo precede è computata.
+
+<sup>3</sup> Il regime ordinario della partecipazione agli acquisti ha effetto dalla data della conversione, salvo che i partner abbiano disposto altrimenti per convenzione patrimoniale o matrimoniale.
+
+<sup>4</sup> Se è stata conclusa una convenzione patrimoniale o matrimoniale, essa resta valida anche dopo la conversione.
 
 # Capitolo 5: Disposizioni finali
 
@@ -314,9 +291,9 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 ###### Art. 37 Coordinamento con modifiche di altre leggi
 
-...[^29]
+...[^32]
 
-###### Art. 37a[^30] Disposizione transitoria della modifica del 30 settembre 2011
+###### Art. 37a[^33] Disposizione transitoria della modifica del 30 settembre 2011
 
 Se l’unione domestica è stata registrata prima dell’entrata in vigore della modifica del 30 settembre 2011 del Codice civile, i partner possono, entro un anno dall’entrata in vigore di tale modifica, dichiarare all’ufficiale dello stato civile di voler assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile di uno di loro.
 
@@ -326,7 +303,7 @@ Se l’unione domestica è stata registrata prima dell’entrata in vigore della
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2007[^31]
+Data dell’entrata in vigore: 1° gennaio 2007[^34]
 
 Allegato
 
@@ -334,16 +311,16 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^32]
+...[^35]
 
 [^1]: RS 101
 [^2]: FF 2003 1165
-[^3]: Abrogato dal n. 8 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^4]: Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
-[^5]: Nuovo testo giusta il n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^6]: Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-[^7]: Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-[^8]: Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^3]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^4]: RU 2021 747
+[^5]: Abrogati dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), con effetto dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^6]: Abrogati dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), con effetto dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^7]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^8]: Introdotta dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
 [^9]: Introdotta dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
 [^10]: Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 [^11]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
@@ -356,15 +333,18 @@ Allegato
 [^18]: Introdotto dal n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^19]: RS 210
 [^20]: Nuovo testo del per. giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^21]: RS 210
-[^22]: Introdotto dal n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^23]: RS 210
-[^24]: Nuovo testo giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^25]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^26]: RS 210
-[^27]: Nuovo testo giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^28]: Abrogato dal n. II 4 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^29]: Le disp. di coordinazione possono essere consultate alla RU 2005 5685.
-[^30]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^31]: DCF del 9 dic. 2005.
-[^32]: Le mod. possono essere consultate alla RU 2005 5685.
+[^21]: Abrogato dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), con effetto dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^22]: RS 210
+[^23]: Introdotto dal n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^24]: RS 210
+[^25]: Nuovo testo giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^26]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^27]: RS 210
+[^28]: Nuovo testo giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^29]: Introdotto dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^30]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^31]: Introdotto dal l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^32]: Le disp. di coordinazione possono essere consultate alla RU 2005 5685.
+[^33]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^34]: DCF del 9 dic. 2005.
+[^35]: Le mod. possono essere consultate alla RU 2005 5685.
