@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192737/it"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219334/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Ordinanza sulle valutazioni immobiliari ufficiali (OVI)
-del 26 settembre 2017 (stato 1 gennaio 2021)
+del 26 settembre 2017 (stato 1 luglio 2022)
 
 emanata dal Governo il 26 settembre 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -141,7 +141,7 @@ Ispezione
 In caso di valutazioni su richiesta di norma viene effettuata un'ispezione. Non vengono ispezionati oggetti di valutazione con un valore a nuovo inferiore a
 100 000 franchi.
 2
-In caso di valutazioni di revisione, di norma viene effettuata un'ispezione se è soddisfatta almeno una delle seguenti condizioni: *
+In caso di valutazioni di revisione, di norma viene effettuata un'ispezione se è sod disfatta almeno una delle seguenti condizioni: *
 a)
 il valore a nuovo indicizzato per oggetto di valutazione è superiore a 2 milioni
 di franchi (indice dei prezzi delle costruzioni nell'edilizia Svizzera orientale);
@@ -214,7 +214,7 @@ del valore attuale delle parti costitutive e degli accessori che non sono compre
 Art. 11
 Deprezzamento economico
 1
-Nel valore effettivo si deve tenere conto del deprezzamento economico che può su bentrare in particolare a seguito di nuove conoscenze sui materiali da costruzione,
+Nel valore effettivo si deve tenere conto del deprezzamento economico che può subentrare in particolare a seguito di nuove conoscenze sui materiali da costruzione,
 nel comfort o per via di nuovi metodi di fabbricazione, nonché in seguito alla perdita
 di potenziale di sfruttamento.
 Art. 12
@@ -298,7 +298,7 @@ Reddito netto
 1
 Il reddito netto corrisponde al reddito locativo netto, dedotti i costi di gestione effettivi.
 2
-Qualora sussista la comprova dei costi di gestione effettivi, il valore di reddito risulta dalla capitalizzazione del reddito netto con il relativo tasso d'interesse sul capitale.
+Qualora sussista la comprova dei costi di gestione effettivi, il valore di reddito ri sulta dalla capitalizzazione del reddito netto con il relativo tasso d'interesse sul capitale.
 Art. 18
 Valore commerciale
 1
@@ -309,7 +309,7 @@ Art. 19
 Artigianato e industria in generale
 1
 In caso di oggetti artigianali e industriali si prendono a riferimento valori comparativi. Inoltre, per il calcolo del reddito locativo netto è possibile fare riferimento
-all'andamento degli affari, alla rendita, al grado di occupazione, alla riserva di terreno e alla prospettive future.
+all'andamento degli affari, alla rendita, al grado di occupazione, alla riserva di terre no e alla prospettive future.
 
 6
 
@@ -464,7 +464,7 @@ cremagliera e telecabine, nonché funicolari e funivie.
 850.110
 2
 
-Il valore effettivo si compone dei costi d'investimento, incluso il terreno e le co struzioni necessarie all'esercizio, come impianti di innevamento, ponti, sottopassaggi
+Il valore effettivo si compone dei costi d'investimento, incluso il terreno e le costruzioni necessarie all'esercizio, come impianti di innevamento, ponti, sottopassaggi
 e cavalcavia, gallerie, sentieri, strade e parcheggi, nonché dei costi di urbanizzazione.
 3
 Il valore di reddito risulta dalla capitalizzazione dell'utile netto
@@ -588,10 +588,10 @@ una prima valutazione e richieste senza obbligo di valutazione, se vengono valut
 2. * ripartizioni di fondi con obbligo di valutazione, se l'ultima valutazione
 risale a più di 3 anni prima e/o da allora si sono verificati cambiamenti
 sostanziali;
+3. * richieste senza obbligo di valutazione in caso di azienda agricola.
 11
 
 850.110
-3. * richieste senza obbligo di valutazione in caso di azienda agricola.
 d) * 0,3 per mille del valore a nuovo per:
 1. * trasformazione in proprietà per piani;
 2. * trasformazione in comproprietà con regolamento per l'uso e l'amministrazione;
@@ -624,7 +624,7 @@ Art. 39
 Tasse e partecipazioni ai costi per altri beneficiari di prestazioni
 1
 In caso di valutazioni di revisione, l'Ufficio riscuote dai comuni una tassa pari allo
-0,125 per mille del valore a nuovo. Le tasse vengono fatturate ai comuni su base trimestrale. Su richiesta la fatturazione può avvenire anche su base mensile. *
+0,1 per mille del valore a nuovo. Le tasse vengono fatturate ai comuni su base trimestrale. Su richiesta la fatturazione può avvenire anche su base mensile. *
 1bis
 L'Ufficio riscuote le partecipazioni ai costi per la valutazione del valore a nuovo e
 del valore attuale conformemente all'articolo 20 capoverso 2 integralmente dall'Assicurazione fabbricati dei Grigioni. *
@@ -657,6 +657,7 @@ Decisione
 10.11.2020
 10.11.2020
 10.11.2020
+10.05.2022
 
 Entrata in vigore
 01.01.2018
@@ -675,6 +676,7 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2022
 
 Elemento
 atto normativo
@@ -693,6 +695,7 @@ Art. 39 cpv. 1ter
 Art. 37 cpv. 1, b), 2.
 Art. 37 cpv. 1, c), 3.
 Art. 39 cpv. 1
+Art. 39 cpv. 1
 
 Cambiamento
 prima versione
@@ -708,6 +711,7 @@ introduzione
 abrogazione
 introduzione
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -729,6 +733,7 @@ Rimando AGS
 2020-052
 2020-052
 2020-052
+2022-022
 
 13
 
@@ -750,6 +755,7 @@ Art. 37 cpv. 1, d), 3.
 Art. 37 cpv. 1, d), 4.
 Art. 38 cpv. 1, b)
 Art. 39 cpv. 1
+Art. 39 cpv. 1
 Art. 39 cpv. 1bis
 Art. 39 cpv. 1ter
 
@@ -770,6 +776,7 @@ Decisione
 12.05.2020
 12.05.2020
 10.11.2020
+10.05.2022
 12.05.2020
 12.05.2020
 
@@ -788,6 +795,7 @@ Entrata in vigore
 01.06.2020
 01.06.2020
 01.01.2021
+01.07.2022
 01.06.2020
 01.06.2020
 
@@ -805,6 +813,7 @@ modifica
 modifica
 introduzione
 abrogazione
+modifica
 modifica
 introduzione
 introduzione
@@ -824,5 +833,6 @@ Rimando AGS
 2020-026
 2020-026
 2020-052
+2022-022
 2020-026
 2020-026
