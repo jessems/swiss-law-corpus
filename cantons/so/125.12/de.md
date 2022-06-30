@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2021-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5117/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.11.2021)
+Vom 13.03.1977 (Stand 01.07.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -398,6 +398,7 @@ beschliesst:
 - b)\* Streitigkeiten aus öffentlich-rechtlichen Verträgen, ausgenommen Streitigkeiten aus öffentlich-rechtlichen Anstellungsverträgen nach § 18 des Gesetzes über das Staatspersonal, soweit es sich nicht um vermögensrechtliche Streitigkeiten handelt;
 - b<sup>bis</sup>)\* Streitigkeiten zwischen dem Konzessionär oder der Konzessionärin und der Konzessionsbehörde über die Rechte und Pflichten aus der Konzession;
 - c) Schadenersatz- und Regressansprüche gegen den Staat und seine Funktionäre im Rahmen bundesrechtlicher Haftungsbestimmungen;
+- c<sup>bis</sup>)\* Schadenersatzansprüche gegen Auftraggeber gemäss Artikel 58 Absatz 4 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019[^20], wenn diese nicht im Beschwerdeverfahren gemäss Artikel 58 Absatz 3 IVöB entschieden werden;
 - d) die Rückübertragung enteigneter Rechte und damit zusammenhängende Fristverlängerungen.
 
 <sup>2</sup> Den Gemeinden gleichgestellt sind andere öffentlich-rechtliche Körperschaften und Anstalten, eingeschlossen Gemeindeverbände.
@@ -408,15 +409,15 @@ beschliesst:
 
 <sup>2</sup> Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der Kantonalen Schätzungskommission und ihres Präsidenten.\*
 
-<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^20] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^21] Beschwerde beim Verwaltungsgericht geführt werden.
 
-<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^21] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^22] Beschwerde beim Verwaltungsgericht geführt werden.
 
 ###### § 50\* c) Ausschluss
 
 <sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates, ausgenommen solche betreffend Disziplinarmassnahmen und Auflösung von Dienstverhältnissen.
 
-<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^22]
+<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^23]
 
 - a) Begnadigungen;
 - b) Behördenwahlen;
@@ -465,7 +466,7 @@ beschliesst:
 
 <sup>2</sup> Der Präsident kann Streitsachen von grundsätzlicher Bedeutung dem Gesamtgericht übertragen.
 
-<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen[^23], Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^24] und Klagen gegen die Staatliche Pensionskasse.\*
+<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen[^24], Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^25] und Klagen gegen die Staatliche Pensionskasse.\*
 
 ###### § 54<sup>ter</sup>\* 4. Verfahren
 
@@ -473,7 +474,7 @@ beschliesst:
 
 <sup>2</sup> Er bestimmt Organisation und Verfahren der Schiedsgerichte.
 
-## 3.14. Kantonales Steuergericht[^25]
+## 3.14. Kantonales Steuergericht[^26]
 
 ###### § 55 1. Bestand, Wahlart, Stellvertretung und Beschlussfähigkeit
 
@@ -521,7 +522,7 @@ beschliesst:
 - a) Entschädigungen für Enteignungen und öffentlich-rechtliche Eigentumsbeschränkungen;
 - b) Beiträge und Gebühren der Grundeigentümer an öffentliche Anlagen;
 - c)\* …
-- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^26];
+- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^27];
 - e) weitere durch Gesetz oder Beschluss des Kantonsrates bezeichnete Gegenstände.
 
 <sup>2</sup> Der Präsident beurteilt als Einzelrichter Streitfälle bis zu einem Streitwert von 6000 Franken.\*
@@ -800,8 +801,8 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 <sup>2</sup> Amtssitz für die Amtsgerichtspräsidenten und die Amtsgerichte ist für die Amteien\*
 
 - a) Solothurn-Lebern: Solothurn;
-- b) Bucheggberg-Wasseramt[^27]: Solothurn;
-- c) Thal-Gäu[^28]: Balsthal;
+- b) Bucheggberg-Wasseramt[^28]: Solothurn;
+- c) Thal-Gäu[^29]: Balsthal;
 - d) Olten-Gösgen: Olten;
 - e) Dorneck-Thierstein: Dornach.
 
@@ -1412,6 +1413,7 @@ GS 87, 195
 | 04.11.2020 | 01.11.2021 | § 12 Abs. 1, c) | geändert | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 12 Abs. 1, c<sup>bis</sup> | eingefügt | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 15 Abs. 3 | eingefügt | GS 2020, 73 |
+| 31.08.2021 | 01.07.2022 | § 48 Abs. 1, c<sup>bis</sup>) | eingefügt | GS 2021, 38 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1530,6 +1532,7 @@ GS 87, 195
 | § 48 Abs. 1, a) | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 48 Abs. 1, b) | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 48 Abs. 1, b<sup>bis</sup>) | 04.03.2009 | 01.01.2010 | eingefügt | - |
+| § 48 Abs. 1, c<sup>bis</sup>) | 31.08.2021 | 01.07.2022 | eingefügt | GS 2021, 38 |
 | § 49 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 | § 49 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 50 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
@@ -1718,12 +1721,13 @@ GS 87, 195
 [^17]: BGS 211.1.
 [^18]: BGS 323.1.
 [^19]: SR 151.1.
-[^20]: GS 93, 1060 (BGS 113.111).
-[^21]: GS 92, 325 (BGS 131.1).
-[^22]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^23]: SR 836.1 und SR 836.2.
-[^24]: SR 831.10.
-[^25]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
-[^26]: BGS 931.11.
-[^27]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^20]: BGS 721.532.
+[^21]: GS 93, 1060 (BGS 113.111).
+[^22]: GS 92, 325 (BGS 131.1).
+[^23]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^24]: SR 836.1 und SR 836.2.
+[^25]: SR 831.10.
+[^26]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
+[^27]: BGS 931.11.
 [^28]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^29]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
