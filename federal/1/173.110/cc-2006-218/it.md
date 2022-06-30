@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Legge del 17 giugno 2005 sul Tribunale federale (LTF)"
 short: "LTF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-218-20220101-it-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2006-218-20220701-it-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sul Tribunale federale
 
 (LTF)
 
-del 17 giugno 2005 (Stato 1° gennaio 2022)
+del 17 giugno 2005 (Stato 1° luglio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1265,7 +1265,7 @@ La revisione di una sentenza del Tribunale federale può essere domandata se:
 
 La revisione di una sentenza del Tribunale federale per violazione della Convenzione del 4 novembre 1950[^102] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere domandata se:
 
-- a. la Corte europea dei diritti dell’uomo ha constatato in una sentenza definitiva che la CEDU o i suoi protocolli sono stati violati;
+- a.[^103] la Corte europea dei diritti dell’uomo ha constatato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un’indennità non è atta a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimediare alla violazione.
 
@@ -1278,8 +1278,8 @@ La revisione di una sentenza del Tribunale federale per violazione della Convenz
 La revisione può inoltre essere domandata:
 
 - a. in materia civile e di diritto pubblico, se l’instante, dopo la pronuncia della sentenza, viene a conoscenza di fatti rilevanti o ritrova mezzi di prova decisivi che non ha potuto addurre nel procedimento precedente, esclusi i fatti e i mezzi di prova posteriori alla sentenza;
-- b.[^103] in materia penale, se sono adempiute le condizioni di cui all’articolo 410 capoversi 1 lettere a e b e 2 CPP[^104];
-- c.[^105] in materia di pretese di risarcimento di un danno nucleare, per i motivi di cui all’articolo 5 capoverso 5 della legge federale del 13 giugno 2008[^106] sulla responsabilità civile in materia nucleare.
+- b.[^104] in materia penale, se sono adempiute le condizioni di cui all’articolo 410 capoversi 1 lettere a e b e 2 CPP[^105];
+- c.[^106] in materia di pretese di risarcimento di un danno nucleare, per i motivi di cui all’articolo 5 capoverso 5 della legge federale del 13 giugno 2008[^107] sulla responsabilità civile in materia nucleare.
 
 ###### Art. 124 Termine
 
@@ -1289,7 +1289,7 @@ La domanda di revisione deve essere depositata presso il Tribunale federale:
 
 - a. per violazione delle norme sulla ricusazione, entro 30 giorni dalla scoperta del motivo di ricusazione;
 - b. per violazione di altre norme procedurali, entro 30 giorni dalla notificazione del testo integrale della sentenza;
-- c. per violazione della CEDU[^107], entro 90 giorni da quello in cui la sentenza della Corte europea dei diritti dell’uomo diviene definitiva ai sensi dell’articolo 44 CEDU;
+- c. per violazione della CEDU[^108], entro 90 giorni da quello in cui la sentenza della Corte europea dei diritti dell’uomo diviene definitiva ai sensi dell’articolo 44 CEDU;
 - d. per altri motivi, entro 90 giorni dalla loro scoperta, non prima però della notificazione del testo integrale della sentenza o della chiusura del procedimento penale.
 
 <sup>2</sup>
@@ -1299,7 +1299,7 @@ Dopo dieci anni dalla pronuncia della sentenza la revisione non può più essere
 - a. in materia penale, per i motivi di cui all’articolo 123 capoversi 1 e 2 lettera b;
 - b. negli altri casi, per il motivo di cui all’articolo 123 capoverso 1.
 
-<sup>3</sup> Sono fatti salvi i termini particolari di cui all’articolo 5 capoverso 5 della legge federale del 13 giugno 2008[^108] sulla responsabilità civile in materia nucleare.[^109]
+<sup>3</sup> Sono fatti salvi i termini particolari di cui all’articolo 5 capoverso 5 della legge federale del 13 giugno 2008[^109] sulla responsabilità civile in materia nucleare.[^110]
 
 ###### Art. 125 Perenzione
 
@@ -1319,7 +1319,7 @@ Se non ritiene inammissibile o infondata la domanda di revisione, il Tribunale f
 
 <sup>2</sup> Se annulla una sentenza di rinvio della causa all’autorità inferiore, il Tribunale federale determina gli effetti di tale annullamento nei riguardi della nuova decisione eventualmente già pronunciata dall’autorità inferiore.
 
-<sup>3</sup> Se pronuncia una nuova sentenza in una causa penale, si applica per analogia l’articolo 415 CPP[^110].[^111]
+<sup>3</sup> Se pronuncia una nuova sentenza in una causa penale, si applica per analogia l’articolo 415 CPP[^111].[^112]
 
 ## Sezione 2: Interpretazione e rettifica
 
@@ -1333,7 +1333,7 @@ Se non ritiene inammissibile o infondata la domanda di revisione, il Tribunale f
 
 # Capitolo 8: Disposizioni finali
 
-###### Art. 130[^112] Disposizioni cantonali di esecuzione
+###### Art. 130[^113] Disposizioni cantonali di esecuzione
 
 <sup>1</sup> Con effetto dall’entrata in vigore del diritto processuale penale svizzero unificato, i Cantoni emanano le disposizioni di esecuzione concernenti la competenza, l’organizzazione e la procedura delle giurisdizioni inferiori in materia penale ai sensi degli articoli 80 capoverso 2 e 111 capoverso 3, incluse le disposizioni necessarie alla garanzia della via giudiziaria di cui all’articolo 29*a* della Costituzione federale. Se il diritto processuale penale unificato non è ancora vigente sei anni dopo l’entrata in vigore della presente legge, il Consiglio federale, previa consultazione dei Cantoni, stabilisce il termine per l’emanazione delle disposizioni di esecuzione.
 
@@ -1345,7 +1345,7 @@ Se non ritiene inammissibile o infondata la domanda di revisione, il Tribunale f
 
 ###### Art. 131 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> La legge federale del 16 dicembre 1943[^113] sull’organizzazione giudiziaria è abrogata.
+<sup>1</sup> La legge federale del 16 dicembre 1943[^114] sull’organizzazione giudiziaria è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato.
 
@@ -1355,13 +1355,13 @@ Se non ritiene inammissibile o infondata la domanda di revisione, il Tribunale f
 
 <sup>1</sup> La presente legge si applica ai procedimenti promossi dinanzi al Tribunale federale dopo la sua entrata in vigore; ai procedimenti su ricorso si applica soltanto se la decisione impugnata è stata pronunciata dopo la sua entrata in vigore.
 
-<sup>2</sup> ...[^114]
+<sup>2</sup> ...[^115]
 
-<sup>3</sup> I giudici ordinari e i giudici supplenti eletti in base alla legge del 16 dicembre 1943[^115] sull’organizzazione giudiziaria o al decreto federale del 23 marzo 1984[^116] concernente l’aumento del numero dei giudici supplenti del Tribunale federale e quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.[^117]
+<sup>3</sup> I giudici ordinari e i giudici supplenti eletti in base alla legge del 16 dicembre 1943[^116] sull’organizzazione giudiziaria o al decreto federale del 23 marzo 1984[^117] concernente l’aumento del numero dei giudici supplenti del Tribunale federale e quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.[^118]
 
-<sup>4</sup> La limitazione del numero dei giudici supplenti secondo l’articolo 1 capoverso 4 si applica dal 2009.[^118]
+<sup>4</sup> La limitazione del numero dei giudici supplenti secondo l’articolo 1 capoverso 4 si applica dal 2009.[^119]
 
-###### Art. 132a[^119] Disposizione transitoria della modifica del 20 giugno 2014
+###### Art. 132a[^120] Disposizione transitoria della modifica del 20 giugno 2014
 
 La procedura di ricorso contro le decisioni pronunciate prima dell’entrata in vigore della modifica del 20 giugno 2014 è retta dal diritto anteriore.
 
@@ -1371,7 +1371,7 @@ La procedura di ricorso contro le decisioni pronunciate prima dell’entrata in 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2007[^120]
+Data dell’entrata in vigore: 1° gennaio 2007[^121]
 
 Allegato
 
@@ -1379,7 +1379,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^121]
+...[^122]
 
 [^1]: RS 101
 [^2]: FF 2001 3764
@@ -1483,22 +1483,23 @@ Allegato
 [^100]: RS 170.32
 [^101]: RS 273
 [^102]: RS 0.101
-[^103]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^104]: RS 312.0
-[^105]: Introdotta dall’all. n. II 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicata il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
-[^106]: RS 732.44
-[^107]: RS 0.101
-[^108]: RS 732.44
-[^109]: Introdotto dall’all. n. II 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
-[^110]: RS 312.0
-[^111]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^112]: Nuovo testo giusta il n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
-[^113]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 lett. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7]
-[^114]: Abrogato dal n. 1 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^115]: CS 3 499
-[^116]: [RU 1984 748, 1992 339, 1993 879]
-[^117]: Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
+[^103]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^104]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^105]: RS 312.0
+[^106]: Introdotta dall’all. n. II 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicata il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
+[^107]: RS 732.44
+[^108]: RS 0.101
+[^109]: RS 732.44
+[^110]: Introdotto dall’all. n. II 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
+[^111]: RS 312.0
+[^112]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^113]: Nuovo testo giusta il n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
+[^114]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 lett. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7]
+[^115]: Abrogato dal n. 1 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^116]: CS 3 499
+[^117]: [RU 1984 748, 1992 339, 1993 879]
 [^118]: Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
-[^119]: Introdotto dal n. I 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
-[^120]: Art. 1 lett. a dell’O del 1° mar. 2006 (RU 2006 1069).
-[^121]: Le mod. possono essere consultate alla RU 2006 1205.
+[^119]: Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
+[^120]: Introdotto dal n. I 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
+[^121]: Art. 1 lett. a dell’O del 1° mar. 2006 (RU 2006 1069).
+[^122]: Le mod. possono essere consultate alla RU 2006 1205.

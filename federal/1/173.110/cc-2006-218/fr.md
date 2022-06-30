@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Loi du 17 juin 2005 sur le Tribunal fédéral (LTF)"
 short: "LTF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-218-20220101-fr-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-218-20220701-fr-xml-15.xml"
 format: "akn"
 ---
 
 173.110
 
-Loi<br>sur le Tribunal fédéral**<sup>[^1]∗</sup>**
+Loi<br>sur le Tribunal fédéral<sup>[^1]</sup>
 
 (LTF)
 
-du 17 juin 2005 (Etat le 1<sup>er</sup> janvier 2022)
+du 17 juin 2005 (État le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 188 à 191*c* de la Constitution[^2],<br>vu le message du Conseil fédéral du 28 février 2001[^3],
+vu les art. 188 à 191*c* de la Constitution[^2], <br>vu le message du Conseil fédéral du 28 février 2001[^3],
 
 arrête:
 
@@ -1266,7 +1266,7 @@ La révision d’un arrêt du Tribunal fédéral peut être demandée:
 
 La révision d’un arrêt du Tribunal fédéral pour violation de la Convention de sauvegarde des droits de l’homme et des libertés fondamentales du 4 novembre 1950 (CEDH)[^106] peut être demandée aux conditions suivantes:
 
-- a. la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la CEDH ou de ses protocoles;
+- a.[^107] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -1279,8 +1279,8 @@ La révision d’un arrêt du Tribunal fédéral pour violation de la Convention
 La révision peut en outre être demandée:
 
 - a. dans les affaires civiles et les affaires de droit public, si le requérant découvre après coup des faits pertinents ou des moyens de preuve concluants qu’il n’avait pas pu invoquer dans la procédure précédente, à l’exclusion des faits ou moyens de preuve postérieurs à l’arrêt;
-- b.[^107] dans les affaires pénales, si les conditions fixées à l’art. 410, al. 1, let. a et b, et 2 CPP[^108] sont remplies;
-- c.[^109] en matière de réparation d’un dommage nucléaire, pour les motifs prévus à l’art. 5, al. 5, de la loi fédérale du 13 juin 2008 sur la responsabilité civile en matière nucléaire[^110].
+- b.[^108] dans les affaires pénales, si les conditions fixées à l’art. 410, al. 1, let. a et b, et 2 CPP[^109] sont remplies;
+- c.[^110] en matière de réparation d’un dommage nucléaire, pour les motifs prévus à l’art. 5, al. 5, de la loi fédérale du 13 juin 2008 sur la responsabilité civile en matière nucléaire[^111].
 
 ###### Art. 124 Délai
 
@@ -1290,7 +1290,7 @@ La demande de révision doit être déposée devant le Tribunal fédéral:
 
 - a. pour violation des dispositions sur la récusation, dans les 30 jours qui suivent la découverte du motif de récusation;
 - b. pour violation d’autres règles de procédure, dans les 30 jours qui suivent la notification de l’expédition complète de l’arrêt;
-- c. pour violation de la CEDH[^111], au plus tard 90 jours après que l’arrêt de la Cour européenne des droits de l’homme est devenu définitif au sens de l’art. 44 CEDH;
+- c. pour violation de la CEDH[^112], au plus tard 90 jours après que l’arrêt de la Cour européenne des droits de l’homme est devenu définitif au sens de l’art. 44 CEDH;
 - d. pour les autres motifs, dans les 90 jours qui suivent la découverte du motif de révision, mais au plus tôt cependant dès la notification de l’expédition complète de l’arrêt ou dès la clôture de la procédure pénale.
 
 <sup>2</sup>
@@ -1300,7 +1300,7 @@ Après dix ans à compter de l’entrée en force de l’arrêt, la révision ne
 - a. dans les affaires pénales, pour les motifs visés à l’art. 123, al. 1 et 2, let. b;
 - b. dans les autres affaires, pour le motif visé à l’art. 123, al. 1.
 
-<sup>3</sup> Les délais particuliers prévus à l’art. 5, al. 5, de la loi fédérale du 13 juin 2008 sur la responsabilité civile en matière nucléaire[^112] sont réservés.[^113]
+<sup>3</sup> Les délais particuliers prévus à l’art. 5, al. 5, de la loi fédérale du 13 juin 2008 sur la responsabilité civile en matière nucléaire[^113] sont réservés.[^114]
 
 ###### Art. 125 Péremption
 
@@ -1320,7 +1320,7 @@ Pour autant que le Tribunal fédéral ne considère pas la demande de révision 
 
 <sup>2</sup> Si le Tribunal fédéral annule un arrêt qui avait renvoyé la cause à l’autorité précédente, il détermine les effets de cette annulation à l’égard d’un nouveau jugement de l’autorité précédente rendu entre-temps.
 
-<sup>3</sup> Si le Tribunal fédéral statue à nouveau dans une affaire pénale, l’art. 415 CPP[^114] est applicable par analogie.[^115]
+<sup>3</sup> Si le Tribunal fédéral statue à nouveau dans une affaire pénale, l’art. 415 CPP[^115] est applicable par analogie.[^116]
 
 ## Section 2 Interprétation et rectification
 
@@ -1334,7 +1334,7 @@ Pour autant que le Tribunal fédéral ne considère pas la demande de révision 
 
 # Chapitre 8 Dispositions finales
 
-###### Art. 130[^116] Dispositions cantonales d’exécution
+###### Art. 130[^117] Dispositions cantonales d’exécution
 
 <sup>1</sup> Les cantons édictent d’ici à l’entrée en vigueur d’un code de procédure pénale suisse les dispositions d’exécution relatives à la compétence, à l’organisation et à la procédure des autorités précédentes en matière pénale au sens des art. 80, al. 2, et 111, al. 3, y compris les dispositions nécessaires pour garantir l’accès au juge prévu à l’art. 29*a* de la Constitution. Si un code de procédure pénale suisse n’est pas encore entré en vigueur six ans après l’entrée en vigueur de la présente loi, le Conseil fédéral fixe, après avoir consulté les cantons, le délai dans lequel ceux-ci doivent édicter les dispositions d’exécution.
 
@@ -1346,7 +1346,7 @@ Pour autant que le Tribunal fédéral ne considère pas la demande de révision 
 
 ###### Art. 131 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> La loi fédérale d’organisation judiciaire du 16 décembre 1943[^117] est abrogée.
+<sup>1</sup> La loi fédérale d’organisation judiciaire du 16 décembre 1943[^118] est abrogée.
 
 <sup>2</sup> Les modifications du droit en vigueur figurent en annexe.
 
@@ -1356,13 +1356,13 @@ Pour autant que le Tribunal fédéral ne considère pas la demande de révision 
 
 <sup>1</sup> La présente loi s’applique aux procédures introduites devant le Tribunal fédéral après son entrée en vigueur; elle ne s’applique aux procédures de recours que si l’acte attaqué a été rendu après son entrée en vigueur.
 
-<sup>2</sup> ...[^118]
+<sup>2</sup> ...[^119]
 
-<sup>3</sup> La période de fonction des juges ordinaires et suppléants qui ont été élus sur la base de l’organisation judiciaire du 16 décembre 1943[^119] ou de l’arrêté fédéral du 23 mars 1984 concernant l’augmentation du nombre des juges suppléants du Tribunal fédéral[^120] ou qui seront élus pendant les années 2007 et 2008 prend fin le 31 décembre 2008.[^121]
+<sup>3</sup> La période de fonction des juges ordinaires et suppléants qui ont été élus sur la base de l’organisation judiciaire du 16 décembre 1943[^120] ou de l’arrêté fédéral du 23 mars 1984 concernant l’augmentation du nombre des juges suppléants du Tribunal fédéral[^121] ou qui seront élus pendant les années 2007 et 2008 prend fin le 31 décembre 2008.[^122]
 
-<sup>4</sup> La limitation du nombre de juges suppléants au sens de l’art. 1, al. 4, s’applique dès 2009.[^122]
+<sup>4</sup> La limitation du nombre de juges suppléants au sens de l’art. 1, al. 4, s’applique dès 2009.[^123]
 
-###### Art. 132a[^123] Disposition transitoire relative à la modification du 20 juin 2014
+###### Art. 132a[^124] Disposition transitoire relative à la modification du 20 juin 2014
 
 La procédure de recours contre des décisions prononcées avant l’entrée en vigueur de la modification du 20 juin 2014 de la présente loi est régie par l’ancien droit.
 
@@ -1372,7 +1372,7 @@ La procédure de recours contre des décisions prononcées avant l’entrée en 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^124]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^125]
 
 Annexe
 
@@ -1380,7 +1380,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^125]
+...[^126]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1488,22 +1488,23 @@ Annexe
 [^104]: RS 170.32
 [^105]: RS 273
 [^106]: RS 0.101
-[^107]: Nouvelle teneur selon le ch. II 3 de l’annexe 1 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^108]: RS 312.0
-[^109]: Introduite par l’annexe ch. II 1 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1er janv. 2022, publiée le 27 janv. 2022 (RO 2022 43; FF 2007 5125).
-[^110]: RS 732.44
-[^111]: RS 0.101
-[^112]: RS 732.44
-[^113]: Introduit par l’annexe ch. II 1 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1er janv. 2022, publiée le 27 janv. 2022 (RO 2022 43; FF 2007 5125).
-[^114]: RS 312.0
-[^115]: Nouvelle teneur selon le ch. II 3 de l’annexe 1 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^116]: Nouvelle teneur selon le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4213; FF 2006 2969).
-[^117]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7]
-[^118]: Abrogé par l’annexe ch. 1 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^119]: [RS 3 521]
-[^120]: [RO 1984 748, 1992 339, 1993 879]
-[^121]: Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4213; FF 2006 2969).
+[^107]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^108]: Nouvelle teneur selon le ch. II 3 de l’annexe 1 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^109]: RS 312.0
+[^110]: Introduite par l’annexe ch. II 1 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1er janv. 2022, publiée le 27 janv. 2022 (RO 2022 43; FF 2007 5125).
+[^111]: RS 732.44
+[^112]: RS 0.101
+[^113]: RS 732.44
+[^114]: Introduit par l’annexe ch. II 1 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1er janv. 2022, publiée le 27 janv. 2022 (RO 2022 43; FF 2007 5125).
+[^115]: RS 312.0
+[^116]: Nouvelle teneur selon le ch. II 3 de l’annexe 1 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^117]: Nouvelle teneur selon le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4213; FF 2006 2969).
+[^118]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7]
+[^119]: Abrogé par l’annexe ch. 1 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^120]: [RS 3 521]
+[^121]: [RO 1984 748, 1992 339, 1993 879]
 [^122]: Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4213; FF 2006 2969).
-[^123]: Introduit par le ch. I 1 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
-[^124]: Art. 1 let. a de l’O du 1er mars 2006 (RO 2006 1069)
-[^125]: Les mod. peuvent être consultées au RO 2006 1205.
+[^123]: Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4213; FF 2006 2969).
+[^124]: Introduit par le ch. I 1 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
+[^125]: Art. 1 let. a de l’O du 1er mars 2006 (RO 2006 1069)
+[^126]: Les mod. peuvent être consultées au RO 2006 1205.
