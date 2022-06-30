@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207803/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif (GT)
-Vom 8. März 2016 (Stand 1. August 2021)
+Vom 8. März 2016 (Stand 1. Juli 2022)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons
@@ -871,6 +871,7 @@ subventionierten Wohnungsbau betragen 15 Franken.
 Boden- und Pachtrecht
 Die Gebühren für Schätzungen und Verfügungen in den Bereichen Boden
 und Pachtrecht betragen 50-1'000 Franken.
+
 1
 
 12
@@ -2923,12 +2924,17 @@ c)
 Aufhebung einer Bewilligung oder Freigabe der
 Kaution
 250-500
+§ 140bis* Submissionsrechtliche Sanktionen gegenüber Anbietern und Subunternehmern
+1
+Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 20193) betragen 100-10'000 Franken.
 
 1)
 2)
+3)
 
 BGS 940.11.
 BGS 512.41.
+BGS 721.532.
 
 37
 
@@ -3844,6 +3850,10 @@ Inkrafttreten
 
 01.08.2021
 
+31.08.2021
+
+01.07.2022
+
 46
 
 Element
@@ -3857,6 +3867,7 @@ Element
 1.
 § 94 Abs. 1, c),
 2.
+§ 140bis
 
 Änderung
 geändert
@@ -3879,6 +3890,10 @@ GS 2020, 50
 eingefügt
 
 GS 2020, 50
+
+eingefügt
+
+GS 2021, 39
 
 615.11
 * Änderungstabelle - Nach Artikel
@@ -4424,6 +4439,7 @@ Element
 § 123 Abs. 3
 § 123 Abs. 4, a)
 § 125 Abs. 1, d)
+§ 140bis
 Titel 3.1bis.
 § 143bis
 Titel 3.4.
@@ -4436,6 +4452,7 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
+31.08.2021
 05.07.2017
 05.07.2017
 05.07.2017
@@ -4448,6 +4465,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2022
 01.01.2018
 01.01.2018
 01.01.2018
@@ -4462,6 +4480,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -4472,6 +4491,7 @@ GS 2016, 39
 GS 2016, 39
 GS 2016, 39
 GS 2016, 39
+GS 2021, 39
 GS 2017, 37
 GS 2017, 37
 GS 2017, 37
