@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211751/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/229221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -14,14 +14,13 @@ Vollzugsverordnung
 zum Gesetz über die Organisation des Regierungsrates
 und der Verwaltung *
 (Regierungsratsverordnung, RRV)
-vom 7. Juli 1998 (Stand 1. Januar 2022)
+vom 7. Juli 1998 (Stand 1. Juli 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26,
 36 und 39 des Gesetzes vom 4. Februar 1998 über die Organisation
 des Regierungsrates und der Verwaltung (Regierungsratsgesetz) 1),
 beschliesst:
-
 1 Regierungsrat
 1.1 Aufgabenbereiche
 § 1
@@ -45,8 +44,7 @@ Die Finanzdirektion erfüllt die Aufgaben auf dem Gebiete des Finanzhaushaltes, 
 2. Baudirektion
 
 Die Baudirektion erfüllt die Aufgaben auf dem Gebiet der Mobilität, des
-Gefahrenmanagements, des Hochbaus und der Liegenschaftsverwaltung, der Raumplanung einschliesslich Natur- und Landschaftsschutz
-sowie der amtlichen Vermessung.
+Hochbaus und der Liegenschaftsverwaltung, der Raumplanung einschliesslich Natur- und Landschaftsschutz sowie der amtlichen Vermessung. *
 1
 
 1)
@@ -80,7 +78,7 @@ Die Bildungsdirektion erfüllt die Aufgaben auf dem Gebiete der Bildung, der Kul
 
 Die Landwirtschafts- und Umweltdirektion erfüllt die Aufgaben auf dem
 Gebiete der Landwirtschaft, des Umweltschutzes, der Energie und der
-Wassernutzung sowie der allgemeinen Waldwirtschaft und der forstlichen Infrastrukturbauten.
+Wassernutzung, der Naturgefahren sowie der allgemeinen Waldwirtschaft und der forstlichen Infrastrukturbauten. *
 1
 
 § 7
@@ -1033,21 +1031,7 @@ Sicherheitsbeauftragter Verkehr
 Luftfahrt
 7.
 Nationalstrassen
-c.
-Amt für Gefahrenmanagement
-1.
-Wasserbau Engelberger-Aa
-2.
-Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
-3.
-Aufsicht über den Wasserbau und Gewässerunterhalt der
-Gemeinden und Privater
-4.
-Regulierung Vierwaldstättersee
-5.
-Naturgefahren (Wasser, Erdbeben)
-6.
-Überwachung von Stauanlagen
+c. * 6)
 d.
 Hochbauamt
 1.
@@ -1070,27 +1054,31 @@ Mehrwertabgabe
 Baukoordination
 4.
 Zweitwohnungen
-1
-
-17
-
-152.11
 5.
-6.
-7.
-
 Bauten und Anlagen ausserhalb der Bauzonen
+6.
 Natur- und Landschaftsschutz
+7.
 Amtliche Vermessung und Geoinformation
+1
 
 Der Baudirektion sind zugewiesen:
 a.
 GIS Daten AG
 b.
 Bahnhofparking Stans AG
-c.
-Heizverbund untere Kniri AG Stans
 2
+
+6)
+
+Berichtigung vom 22.09.2022 gemäss § 13 Publikationsverordnung
+
+17
+
+152.11
+c.
+
+Heizverbund untere Kniri AG Stans
 
 § A1-4
 
@@ -1149,27 +1137,28 @@ Zuständigkeit im Bereich des EG ZGB (mit Ausnahme des
 Kindes- und Erwachsenenschutzes)
 8.
 Grundstückerwerb durch Personen im Ausland
-1
-
-18
-
-152.11
 9.
-
-d.
-
-e.
-
-f.
-
 Hilfe an Opfer von Straftaten (ohne die Aufgaben der Beratungsstelle gemäss Art. 2 kOHG)
 10. Vollzug von Strafen und Massnahmen bei volljährigen Personen
 11. Untersuchungs- und Strafgefängnis
 12. Bewährungshilfe
 13. Jagd
 14. Fischerei
-15. Hundeverzeichnis, Hundesteuer
-16 * Vollzug von gerichtlich angeordneten elektronischen Überwachungen gemäss Art. 28c ZGB
+1
+
+18
+
+152.11
+15.
+16 *
+d.
+
+e.
+
+f. *
+
+Hundeverzeichnis, Hundesteuer
+Vollzug von gerichtlich angeordneten elektronischen Überwachungen gemäss Art. 28c ZGB
 Grundbuchamt und Notariat
 1.
 Grundbuch
@@ -1191,7 +1180,7 @@ Sprengstoffe
 Waffen
 5.
 Strafregister
-Amt für Militär und Bevölkerungsschutz
+Amt für Militär und Zivilschutz
 1.
 Militärverwaltung
 2.
@@ -1226,9 +1215,6 @@ d.
 Staatsanwaltschaft
 2
 
-19
-
-152.11
 § A1-5
 
 Bildungsdirektion
@@ -1240,6 +1226,18 @@ Direktionssekretariat
 Planung und Organisation
 2.
 Vorbereitung von Geschäften
+1
+
+19
+
+152.11
+
+b.
+
+c.
+
+d.
+
 3.
 Koordination
 4.
@@ -1252,7 +1250,6 @@ Ausserkantonale Bildungsinstitutionen
 Ausbildungsbeiträge (Stipendien und Darlehen)
 8.
 Private Bildungsinstitutionen
-b.
 Amt für Volksschulen und Sport
 1.
 Volksschulen
@@ -1272,7 +1269,6 @@ fachliche Aufsicht über den Schulbetrieb
 Sport
 9.
 Beziehungen zur Schulpräsidentenkonferenz
-c.
 Amt für Berufsbildung und Mittelschule
 1.
 Mittelschule
@@ -1292,7 +1288,6 @@ Berufs , Studien- und Laufbahnberatung
 Bildungsinformation
 9.
 Erwachsenenbildung
-d.
 Amt für Kultur
 1.
 Kulturpflege und Kulturförderung
@@ -1303,7 +1298,6 @@ Kantonsbibliothek
 4.
 Denkmalpflege
 5. * Kulturgüterschutz
-1
 
 Der Bildungsdirektion sind zugewiesen:
 a.
@@ -1312,9 +1306,6 @@ b.
 Interkantonale Försterschule Maienfeld (IFM)
 2
 
-20
-
-152.11
 § A1-6
 
 Landwirtschafts- und Umweltdirektion
@@ -1324,6 +1315,18 @@ a.
 Direktionssekretariat
 1.
 Planung und Organisation
+1
+
+20
+
+152.11
+
+b.
+
+c.
+
+d.
+
 2.
 Vorbereitung von Geschäften
 3.
@@ -1334,7 +1337,6 @@ Kommunikation und Öffentlichkeitsarbeit
 Controlling
 6.
 Beziehungen zu den Korporationen
-b.
 Amt für Landwirtschaft
 1.
 Förderung der Landwirtschaft
@@ -1354,7 +1356,6 @@ Pflanzenschutz gemäss Landwirtschaftsgesetzgebung
 Soziale Begleitmassnahmen
 9.
 Beratung und Weiterbildung
-c.
 Amt für Wald und Energie
 1.
 Waldwirtschaft
@@ -1377,7 +1378,6 @@ Elektrizitätsversorgung
 9.
 Energieberatung und Förderprogramm
 10. Wasserkraft
-d.
 Amt für Umwelt
 1.
 Schutz ober- und unterirdischer Gewässer
@@ -1391,35 +1391,40 @@ Abfallwirtschaft
 Altlasten
 6.
 Lärm- und Schallschutz
-1
-
+7.
+Luftreinhaltung
+8.
+Umweltverträglichkeitsprüfung
+9.
+Bodenschutz
+10. Umweltgefährdende Stoffe
+11. Nichtionisierende Strahlung (NIS) einschliesslich Lichtimmissionen
 21
 
 152.11
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
 
-Luftreinhaltung
-Umweltverträglichkeitsprüfung
-Bodenschutz
-Umweltgefährdende Stoffe
-Nichtionisierende Strahlung (NIS) einschliesslich Lichtimmissionen
-Trinkwasserversorgung in Notlagen
-Gewässernutzung (ohne Wasserbau, Gewässerunterhalt,
-Sicherheit von Stauanlagen sowie Wasserkraft)
-Bergregal, Nutzung des Untergrundes
-Kantonsgeologie
-Klima
-Störfallvorsorge
+e. *
+
+12. Trinkwasserversorgung in Notlagen
+13. * Gewässernutzung (ohne Wasserkraft)
+14. Bergregal, Nutzung des Untergrundes
+15. Kantonsgeologie
+16. Klima
+17. Störfallvorsorge
+Amt für Naturgefahren
+1.
+Wasserbau Engelberger-Aa
+2.
+Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
+3.
+Aufsicht über den Wasserbau und den Gewässerunterhalt
+der Gemeinden und Privater
+4.
+Regulierung Vierwaldstättersee
+5.
+Naturgefahren (Wasser, Erdbeben)
+6.
+Überwachung von Stauanlagen
 
 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
 a.
@@ -1464,20 +1469,20 @@ Spitalgesetzgebung
 Spitalplanung und Spitalversorgung
 4.
 Berufe und Institutionen im Gesundheitswesen
-5.
-Pflegefinanzierung (Information der Bevölkerung, Pflegetaxe und Controlling)
-6.
-Patientenrechte und -pflichten
 1
 
 22
 
 152.11
+5.
 
 c.
 
 d.
 
+Pflegefinanzierung (Information der Bevölkerung, Pflegetaxe und Controlling)
+6.
+Patientenrechte und -pflichten
 7.
 Krankheitsbekämpfung
 8.
@@ -1635,7 +1640,6 @@ Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
 25
 
 152.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1827,10 +1831,129 @@ eingefügt
 
 A 2021, 2297
 
+21.06.2022
+
+01.07.2022
+
+§ 3 Abs. 1
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 6 Abs. 1
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-3 Abs. 1, c.
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-3 Abs. 1, c., 1.
+
+aufgehoben
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-3 Abs. 1, c., 2.
+
+aufgehoben
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-3 Abs. 1, c., 3.
+
+aufgehoben
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-3 Abs. 1, c., 4.
+
+aufgehoben
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-3 Abs. 1, c., 5.
+
+aufgehoben
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-3 Abs. 1, c., 6.
+
+aufgehoben
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-4 Abs. 1, f.
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-6 Abs. 1, d., 13.
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ A1-6 Abs. 1, e.
+
+eingefügt
+
+2022-023
+
 26
 
 152.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1871,6 +1994,26 @@ A 2016, 1473
 totalrevidiert
 
 A 2016, 7
+
+§ 3 Abs. 1
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§ 6 Abs. 1
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
 
 §8
 
@@ -2002,6 +2145,76 @@ geändert
 
 A 2020, 1808
 
+§ A1-3 Abs. 1, c.
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§ A1-3 Abs. 1, c., 1.
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+2022-023
+
+§ A1-3 Abs. 1, c., 2.
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+2022-023
+
+§ A1-3 Abs. 1, c., 3.
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+2022-023
+
+§ A1-3 Abs. 1, c., 4.
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+2022-023
+
+§ A1-3 Abs. 1, c., 5.
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+2022-023
+
+§ A1-3 Abs. 1, c., 6.
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+2022-023
+
 § A1-4 Abs. 1, c., 16
 
 14.12.2021
@@ -2012,6 +2225,16 @@ eingefügt
 
 A 2021, 2297
 
+§ A1-4 Abs. 1, f.
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
 § A1-5 Abs. 1, d., 5.
 
 08.09.2020
@@ -2021,5 +2244,25 @@ A 2021, 2297
 geändert
 
 A 2020, 1837
+
+§ A1-6 Abs. 1, d., 13.
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§ A1-6 Abs. 1, e.
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+2022-023
 
 27
