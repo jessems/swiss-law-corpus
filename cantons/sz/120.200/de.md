@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "120.200"
 title: "Kantonsratswahlgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/188276/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/230361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16999"
 format: "pdf-layout"
 ---
@@ -52,13 +52,13 @@ beschliesst:
 
 <sup>3</sup> Ein einmal eingegebener Wahlvorschlag kann nach Ablauf der Eingabefrist nicht mehr zurückgezogen werden.
 
-###### § 4 b) Inhalt
+###### § 4[^4] b) Inhalt
 
 <sup>1</sup> Die Wahlvorschläge dürfen höchstens so viele Namen wählbarer Personen enthalten, als der Gemeinde Sitze zugeteilt wurden, und keinen Namen mehr als zweimal.
 
 <sup>2</sup> Enthält ein Wahlvorschlag mehr Namen oder wird der gleiche Name mehr als zweimal aufgeführt, werden die letzten überzähligen Namen gestrichen.
 
-<sup>3</sup> Die Vorgeschlagenen sind im Wahlvorschlag mit Namen und Vornamen, Geburtsdatum, Berufsbezeichnung sowie Wohnadresse einschliesslich Postleitzahl anzugeben.
+<sup>3</sup> Die Vorgeschlagenen sind im Wahlvorschlag mit Namen und Vornamen, Geburtsdatum, Berufsbezeichnung sowie Wohnadresse einschliesslich Postleitzahl anzugeben. Zudem haben die Vorgeschlagenen gleichzeitig ihre Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019[^5] offenzulegen.
 
 ###### § 5 c) Unterzeichnung
 
@@ -96,7 +96,7 @@ beschliesst:
 
 <sup>2</sup> Die Listen sind mit der von den Eingebern gewählten Bezeichnung bis spätestens Mittwochabend der Staatskanzlei zwecks Veröffentlichung im Amtsblatt einzusenden.
 
-<sup>3</sup> Die Veröffentlichung enthält die in den Gemeinden eingegebenen Listen mit dem Namen und Vornamen, Geburtsdatum, Berufsbezeichnung, Wohnadresse und bei bisherigen Mitgliedern dem Zusatz „Kantonsrat“.
+<sup>3</sup> Die Veröffentlichung enthält die in den Gemeinden eingegebenen Listen mit dem Namen und Vornamen, Geburtsdatum, Berufsbezeichnung, Wohnadresse und bei bisherigen Mitgliedern dem Zusatz «Kantonsrat».
 
 ###### § 10 Listengruppen
 
@@ -222,18 +222,20 @@ Die Staatskanzlei veröffentlicht im Amtsblatt:
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-Das Kantonsratswahlgesetz vom 28. November 1906[^4] wird aufgehoben.
+Das Kantonsratswahlgesetz vom 28. November 1906[^6] wird aufgehoben.
 
 ###### § 24 Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung. Das Gesetz wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung. Das Gesetz wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>2</sup> Es kann nur in Kraft gesetzt werden, wenn der Kantonsratsbeschluss vom 17. Dezember 2014 betreffend die Änderung der Kantonsverfassung (Gegenvorschlag zur Majorzinitiative) in Kraft tritt.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^7]
 
-[^1]: GS 24-28.
+[^1]: GS 24-28 mit Änderungen vom 6. Februar 2019 (TPG, GS 25-45b).
 [^2]: SRSZ 100.100.
 [^3]: SRSZ 120.100.
-[^4]: SRSZ 120.200; GS 5-312.
-[^5]: Am 1. Juli 2015 in Kraft getreten (Abl 2015 1427).
+[^4]: Abs. 3 in der Fassung vom 6. Februar 2019
+[^5]: SRSZ 140.700.
+[^6]: SRSZ 120.200; GS 5-312.
+[^7]: Am 1. Juli 2015 in Kraft getreten (Abl 2015 1427); Änderungen vom 6. Februar 2019 am 1. Juli 2022 (Abl 2022 1366) in Kraft getreten.
