@@ -3,17 +3,15 @@ jurisdiction: "SZ"
 number: "211.210.3"
 title: "Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/188174/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/230379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17245"
 format: "pdf"
 ---
 
 211.210.3
 Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen 1
-
 (Vom 16. September 2005)
-
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 gestützt auf Art. 84 ZGB2 und Art. 52 des Schlusstitels ZGB sowie Art. 6 Bst. l
 des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom
@@ -27,7 +25,8 @@ Geltungsbereich
 1 Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die priva-
 
 ten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach
-ihrer Bestimmung den Kantonen Luzern, Schwyz, Nidwalden oder Zug angehören.
+ihrer Bestimmung den Kantonen Luzern, Schwyz, Obwalden, Nidwalden oder Zug
+angehören.
 2 Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen
 (Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für
 Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und
@@ -53,8 +52,7 @@ dem sie nach ihrer Bestimmung angehört.
 Aufsichtsbehörde betreffend die Übernahme der Stiftungsaufsicht wird die Aufsichtsbehörde im Handelsregister eingetragen.
 3 Erachtet sich die ZBSA für unzuständig, überweist sie die Unterlagen an die
 ihrer Ansicht nach zuständige Aufsichtsbehörde.
-
-SRSZ 1.2.2020
+SRSZ 1.2.2023
 
 1
 
@@ -110,6 +108,7 @@ k) die Ernennung des fehlenden Organs.
 2 Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom
 
 Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen verlangen.
+
 III. Aufgaben der Stiftung
 § 7 10
 
@@ -131,6 +130,7 @@ Mitteilungspflicht
 
 Über neu erlassene oder geänderte Statuten und Reglemente sowie die Wahl von
 Mitgliedern der Organe ist die Aufsichtsbehörde sofort zu informieren.
+
 IV. Änderung, Umwandlung und Aufhebung der Stiftung 11
 §9
 
@@ -154,7 +154,7 @@ Entscheide
 
 Stiftung sind der ZBSA zum Entscheid zu unterbreiten. Ihre Verfügung hat konstitutive Wirkung.
 
-SRSZ 1.2.2020
+SRSZ 1.2.2023
 
 3
 
@@ -188,14 +188,14 @@ b) Gebühren für Verfügungen und Dienstleistungen.
 3 Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens der Stiftung
 und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem
 Aufwand bemessen und den Stiftungen oder den Gesuchstellern in Rechnung gestellt.
-§ 13
+§ 13 15
 
 Jährliche Aufsichtsgebühr
 
 1 Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr
 
 von 300 Franken zuzüglich 0,1 Promille des Bruttovermögens, abgerundet auf
-den nächsten vollen Franken, höchstens aber von 3 300 Franken erhoben.
+den nächsten vollen Franken, höchstens aber von 3800 Franken erhoben.
 2 Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr
 auf maximal den doppelten Betrag erhöht werden.
 3 In begründeten Fällen kann von der Erhebung der Gebühr abgesehen werden.
@@ -205,16 +205,16 @@ VII. Schlussbestimmungen
 Inkrafttreten
 
 Diese Ausführungsbestimmungen über die Stiftungsaufsicht treten am 1. Januar
-2006 in Kraft.15 Sie sind in den Publikationsorganen der Konkordatskantone zu
+2006 in Kraft.16 Sie sind in den Publikationsorganen der Konkordatskantone zu
 veröffentlichen.
 
 4
 
 211.210.3
-1 GS 21-36 mit Änderungen vom 3. Juni 2019 (GS 25-58).
+1 GS 21-36 mit Änderungen vom 3. Juni 2019 (GS 25-58) und vom 23. Mai 2022 (GS 26-83).
 2 SR 210.
 3 SRSZ 211.210.1.
-4 Abs. 2 in der Fassung vom 3. Juni 2019.
+4 Abs. 2 in der Fassung vom 3. Juni 2019; Abs. 1 in der Fassung vom 23. Mai 2022.
 5 SRSZ 211.210.2.
 6 Abs. 3 in der Fassung vom 3. Juni 2019.
 7 Abs. 2 in der Fassung vom 3. Juni 2019.
@@ -225,9 +225,11 @@ veröffentlichen.
 12 Abs. 1 in der Fassung vom 3. Juni 2019.
 13 Fassung vom 3. Juni 2019.
 14 Abs. 3 in der Fassung vom 3. Juni 2019.
-15 Abl 2005 1679; Änderungen vom 3. Juni 2019 am 1. September 2019 (Abl 2019 1925) in
-Kraft getreten.
+15 Abs. 1 in der Fassung vom 23. Mai 2022.
+16 Abl 2005 1679; Änderungen vom 3. Juni 2019 am 1. September 2019 (Abl 2019 1925) und
 
-SRSZ 1.2.2020
+vom 23. Mai 2022 am 1. Juli 2022 (Abl 2022 1506) in Kraft getreten.
+
+SRSZ 1.2.2023
 
 5
