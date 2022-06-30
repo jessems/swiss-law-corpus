@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2021-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5089/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.08.2021)
+Vom 08.03.2016 (Stand 01.07.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -1376,6 +1376,10 @@ beschliesst:
 - b) Erneuerung einer Bewilligung oder Anpassung der Kautionshöhe
 - c) Aufhebung einer Bewilligung oder Freigabe der Kaution
 
+###### § 140<sup>bis</sup>\* Submissionsrechtliche Sanktionen gegenüber Anbietern und Subunternehmern
+
+<sup>1</sup> Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019[^61] betragen 100-10'000 Franken.
+
 # 3. Gebühren der Gerichte
 
 ## 3.1. Allgemeine Bestimmungen
@@ -1450,7 +1454,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Gebühren sind geschuldet für
 
-- a) Verfahren nach §§ 48 und 49 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^61]
+- a) Verfahren nach §§ 48 und 49 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^62]
 - b) übrige Verfahren
 
 ###### § 148 Versicherungsgericht
@@ -1475,10 +1479,10 @@ beschliesst:
   -  Gemeindesteuerrekurse
   -  Beschwerden betreffend direkte Bundessteuer, wenn nur die Bundessteuertaxation umstritten ist:
   -  Beschwerden betreffend direkte Bundessteuer, bei gleichzeitiger Beurteilung der Staatssteuerveranlagung
-  -  Militärpflichtersatz, Verrechnungssteuer sowie Nebensteuern und Gebühren nach § 56 Absatz 1 Buchstabe b GO[^62]
+  -  Militärpflichtersatz, Verrechnungssteuer sowie Nebensteuern und Gebühren nach § 56 Absatz 1 Buchstabe b GO[^63]
   -  Beschwerden gegen die Katasterschätzung
 
-<sup>2</sup> In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG[^63], Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
+<sup>2</sup> In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG[^64], Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
 
 <sup>3</sup> Die Gerichtsgebühr beträgt maximal 15'000 Franken.
 
@@ -1500,7 +1504,7 @@ beschliesst:
 - b) Gebühren in Strafsachen: Für den Erlass eines Strafbefehls oder einer Einstellungsverfügung
 - c) Gebühren für andere Tätigkeiten:
   -  Durchführung einer Steigerung von anderen Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von Waren, pro Stunde
-  -  Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^64]
+  -  Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^65]
 
 <sup>2</sup> Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen für die Zustellung von Strafbefehlen und Einstellungsverfügungen verlangen.
 
@@ -1554,7 +1558,7 @@ beschliesst:
 
 ###### § 159 Entschädigung Anwalt erster Stunde
 
-<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^65] gelten sinngemäss.\*
+<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^66] gelten sinngemäss.\*
 
 ## 3.8. Parteientschädigungen und Entschädigungen der unentgeltlichen Rechtsbeistände in Zivilverfahren
 
@@ -1688,6 +1692,7 @@ GS 2016, 8
 | 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c) | geändert | GS 2020, 50 |
 | 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c), 1. | eingefügt | GS 2020, 50 |
 | 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c), 2. | eingefügt | GS 2020, 50 |
+| 31.08.2021 | 01.07.2022 | § 140<sup>bis</sup> | eingefügt | GS 2021, 39 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1779,6 +1784,7 @@ GS 2016, 8
 | § 123 Abs. 3 | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 4, a) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
 | § 125 Abs. 1, d) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
+| § 140<sup>bis</sup> | 31.08.2021 | 01.07.2022 | eingefügt | GS 2021, 39 |
 | Titel 3.1<sup>bis</sup>. | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
 | § 143<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
 | Titel 3.4. | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 37 |
@@ -1846,8 +1852,9 @@ GS 2016, 8
 [^58]: SR 221.214.1.
 [^59]: BGS 940.11.
 [^60]: BGS 512.41.
-[^61]: BGS 125.12.
+[^61]: BGS 721.532.
 [^62]: BGS 125.12.
-[^63]: BGS 614.11.
-[^64]: SR 220.
-[^65]: SR 312.0.
+[^63]: BGS 125.12.
+[^64]: BGS 614.11.
+[^65]: SR 220.
+[^66]: SR 312.0.
