@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Ordonnance du 20 mars 2020 sur les mesures dans le domaine de l'assurance-chômage en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 assurance-chômage)"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220401-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures dans le domaine de l’assurance-chômage <br>en 
 
 (Ordonnance COVID-19 assurance-chômage)
 
-du 20 mars 2020 (Etat le 1<sup>er</sup> avril 2022)
+du 20 mars 2020 (État le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -70,8 +70,6 @@ arrête:
 <sup>4</sup> Lorsque l’entreprise demande l’indemnité en cas de réduction de l’horaire de travail pour le temps de travail qui n’est pas consacré à la formation d’apprentis, elle doit apporter la preuve d’une perte de travail à prendre en considération.
 
 ###### Art. 8k[^21]
-
-La durée maximale de l’indemnité en cas de réduction de l’horaire de travail est prolongée de douze périodes de décompte.
 
 ###### Art. 9[^22]
 
@@ -131,7 +129,7 @@ La durée maximale de l’indemnité en cas de réduction de l’horaire de trav
 [^18]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
 [^19]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). En vigueur jusqu’au 31 mars 2022 (art. 9, al. 10).
 [^20]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
-[^21]: Introduit par le ch. I de l’O du 23 juin 2021 (Hausse de la durée maximale de perception de l’indemnité en cas de réduction de l’horaire de travail et prolongation de la durée de validité d’autres mesures), en vigueur depuis le 1er juil. 2021 (RO 2021 382).
+[^21]: Introduit par le ch. I de l’O du 23 juin 2021 (Hausse de la durée maximale de perception de l’indemnité en cas de réduction de l’horaire de travail et prolongation de la durée de validité d’autres mesures) (RO 2021 382). En vigueur jusqu’au 30 juin 2022 (art. 9, al. 8 et 9).
 [^22]: Nouvelle teneur selon le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur depuis le 9 avr. 2020 (RO 2020 1201).
 [^23]: RO 2020 877 1075 1201
 [^24]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
