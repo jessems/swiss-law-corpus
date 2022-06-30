@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.21"
 title: "Verordnung über die Integration der Migrantinnen und Migranten und die Rassismusprävention"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/7234/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/8158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6500"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur l'intégration des migrants et des migrantes et la prévention du
 
 (OInt)
 
-du 06.03.2012 (version entrée en vigueur le 01.02.2022)
+du 06.03.2012 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -76,7 +76,8 @@ Arrête:
 - g) une personne représentant la Direction de la formation et des affaires culturelles;
 - h) une personne représentant la Direction de la sécurité, de la justice et du sport;
 - i) une personne représentant la Direction de l'économie, de l'emploi et de la formation professionnelle;
-- j) une personne représentant la Direction de la santé et des affaires sociales.
+- j) une personne représentant la Direction de la santé et des affaires sociales;
+- k) une personne représentant la Direction des institutions, de l'agriculture et des forêts.
 
 <sup>2</sup> La Commission pour l'intégration désigne son vice-président ou sa vice-présidente, qui doit être choisi-e parmi les personnes représentant les communautés étrangères.
 
@@ -112,7 +113,7 @@ Arrête:
 
 <sup>1</sup> La Commission de la scolarisation et de l'intégration a pour objectifs:
 
-- a) d'encourager et de soutenir la mise en œuvre de recommandations concernant la scolarisation et l'intégration des élèves ainsi que des dispositions de l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (HarmoS) relatives aux cours de langue et de culture d'origine (art. 4 al. 4 de l'accord intercantonal);
+- a) d'encourager et de soutenir la mise en œuvre de recommandations concernant la scolarisation et l'intégration des élèves ainsi que des dispositions de l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (HarmoS) relatives aux cours de langue et de culture d'origine (art. 4 al. 4 de l'accord intercantonal[^1]);
 - b) de veiller à la prise en compte des particularités des enfants de migrants et migrantes dans la mise en œuvre des mesures d'accueil et de scolarisation;
 - c) de veiller à la mise en place des propositions du concept cantonal de l'apprentissage des langues étrangères à l'école relatives à la langue d'origine;
 - d) de promouvoir et de coordonner des activités d'information et de formation auprès des acteurs et actrices de l'éducation chargés d'enfants de migrants et migrantes et plus spécifiquement auprès des enseignants et enseignantes réguliers et d'appui.
@@ -123,7 +124,7 @@ Arrête:
 
 - a) le coordinateur ou la coordinatrice de la scolarisation des enfants de migrants et migrantes de la partie francophone;
 - b) le coordinateur ou la coordinatrice de la scolarisation des enfants de migrants et migrantes de la partie alémanique;
-- c) une personne représentant l'inspectorat scolaire;
+- c) une personne représentant les migrants et les migrantes;
 - d) ...
 - e) une personne représentant les conseillers et conseillères en orientation professionnelle;
 - f) une personne représentant la Direction de la santé et des affaires sociales;
@@ -135,7 +136,7 @@ Arrête:
 - l) une personne représentant ORS Service AG;
 - m) une personne représentant Caritas Suisse;
 - n) ...
-- o) une personne représentant les chef-fe-s de service de la Direction de la formation et des affaires culturelles, qui en assume la présidence.
+- o) une personne représentant les services de l'enseignement de la Direction de la formation et des affaires culturelles, qui en assume la présidence.
 
 ###### Art. 11 Commission de la scolarisation et de l'intégration – Attributions
 
@@ -221,6 +222,9 @@ Arrête:
 | 18.02.2022 | Art. 10 al. 1, g) | modifié | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 10 al. 1, o) | modifié | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 11 al. 1, h) | modifié | 01.02.2022 | 2022_018 |
+| 03.05.2022 | Art. 10 al. 1, c) | modifié | 01.07.2022 | 2022_048 |
+| 03.05.2022 | Art. 10 al. 1, o) | modifié | 01.07.2022 | 2022_048 |
+| 31.05.2022 | Art. 5 al. 1, k) | introduit | 01.07.2022 | 2022_062 |
 
 # Tableau des modifications – Par article
 
@@ -232,9 +236,14 @@ Arrête:
 | Art. 5 al. 1, g) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 5 al. 1, h) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 5 al. 1, i) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 al. 1, k) | introduit | 31.05.2022 | 01.07.2022 | 2022_062 |
 | Art. 8 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 8 al. 3 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 | modifié | 25.04.2017 | 01.07.2017 | 2017_033 |
+| Art. 10 al. 1, c) | modifié | 03.05.2022 | 01.07.2022 | 2022_048 |
 | Art. 10 al. 1, g) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 al. 1, o) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 10 al. 1, o) | modifié | 03.05.2022 | 01.07.2022 | 2022_048 |
 | Art. 11 al. 1, h) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+
+[^1]: RSF 416.2

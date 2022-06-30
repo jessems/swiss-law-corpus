@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.21"
 title: "Verordnung über die Integration der Migrantinnen und Migranten und die Rassismusprävention"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/7234/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/8158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6500"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Integration der Migrantinnen und Migranten und die Rassismu
 
 (IntV)
 
-vom 06.03.2012 (Fassung in Kraft getreten am 01.02.2022)
+vom 06.03.2012 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -76,7 +76,8 @@ beschliesst:
 - g) eine Vertreterin oder ein Vertreter der Direktion für Bildung und kulturelle Angelegenheiten;
 - h) eine Vertreterin oder ein Vertreter der Sicherheits-, Justiz- und Sportdirektion;
 - i) eine Vertreterin oder ein Vertreter der Volkswirtschafts- und Berufsbildungsdirektion;
-- j) eine Vertreterin oder ein Vertreter der Direktion für Gesundheit und Soziales.
+- j) eine Vertreterin oder ein Vertreter der Direktion für Gesundheit und Soziales;
+- k) eine Vertreterin oder ein Vertreter der Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 <sup>2</sup> Die Kommission für die Integration bezeichnet eine Vertreterin oder einen Vertreter der Ausländervereinigungen als Vizepräsidentin oder Vizepräsidenten.
 
@@ -112,7 +113,7 @@ beschliesst:
 
 <sup>1</sup> Die Kommission für die schulische Betreuung und Integration hat zum Ziel:
 
-- a) die Umsetzung der Empfehlungen zur schulischen Betreuung und Integration der Schülerinnen und Schüler sowie der Bestimmungen der interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule (HarmoS) zu den Kursen in heimatlicher Sprache und Kultur (Art. 4 Abs. 4 der interkantonalen Vereinbarung) zu fördern und zu unterstützen;
+- a) die Umsetzung der Empfehlungen zur schulischen Betreuung und Integration der Schülerinnen und Schüler sowie der Bestimmungen der interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule (HarmoS) zu den Kursen in heimatlicher Sprache und Kultur (Art. 4 Abs. 4 der interkantonalen Vereinbarung[^1]) zu fördern und zu unterstützen;
 - b) dafür zu sorgen, dass die Besonderheiten der Kinder von Migrantinnen und Migranten bei der Umsetzung der Aufnahme- und schulischen Betreuungsmassnahmen berücksichtigt werden;
 - c) dafür zu sorgen, dass die Vorschläge des Kantonalen Konzepts für den Erwerb von Fremdsprachen in der Schule zur heimatlichen Sprache umgesetzt werden;
 - d) die Informations- und Ausbildungsaktivitäten bei den Bildungsakteurinnen und -akteuren, die für Kinder von Migrantinnen und Migranten zuständig sind, und insbesondere bei den regulären und den Aushilfslehrkräften zu fördern und zu koordinieren.
@@ -123,7 +124,7 @@ beschliesst:
 
 - a) die Koordinatorin oder der Koordinator der schulischen Betreuung der Kinder von Migrantinnen und Migranten für den französischsprachigen Kantonsteil;
 - b) die Koordinatorin oder der Koordinator der schulischen Betreuung der Kinder von Migrantinnen und Migranten für den deutschsprachigen Kantonsteil;
-- c) eine Vertreterin oder ein Vertreter des Schulinspektorats;
+- c) eine Vertreterin oder ein Vertreter der Migrantinnen und Migranten;
 - d) ...
 - e) eine Vertreterin oder ein Vertreter der Berufsberaterinnen und Berufsberater;
 - f) eine Vertreterin oder ein Vertreter der Direktion für Gesundheit und Soziales;
@@ -135,7 +136,7 @@ beschliesst:
 - l) eine Vertreterin oder ein Vertreter von ORS Service AG;
 - m) eine Vertreterin oder ein Vertreter von Caritas Schweiz;
 - n) ...
-- o) eine Vertreterin oder ein Vertreter der Amtsvorsteherinnen und Amtsvorsteher der Direktion für Bildung und kulturelle Angelegenheiten; diese Person hat den Vorsitz inne.
+- o) eine Vertreterin oder ein Vertreter der Unterrichtsämter der Direktion für Bildung und kulturelle Angelegenheiten; diese Person hat den Vorsitz inne.
 
 ###### Art. 11 Kommission für die schulische Betreuung und Integration – Befugnisse
 
@@ -221,6 +222,9 @@ beschliesst:
 | 18.02.2022 | Art. 10 Abs. 1, g) | geändert | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 10 Abs. 1, o) | geändert | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 11 Abs. 1, h) | geändert | 01.02.2022 | 2022_018 |
+| 03.05.2022 | Art. 10 Abs. 1, c) | geändert | 01.07.2022 | 2022_048 |
+| 03.05.2022 | Art. 10 Abs. 1, o) | geändert | 01.07.2022 | 2022_048 |
+| 31.05.2022 | Art. 5 Abs. 1, k) | eingefügt | 01.07.2022 | 2022_062 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -232,9 +236,14 @@ beschliesst:
 | Art. 5 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 5 Abs. 1, h) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 5 Abs. 1, i) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 Abs. 1, k) | eingefügt | 31.05.2022 | 01.07.2022 | 2022_062 |
 | Art. 8 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 8 Abs. 3 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 | geändert | 25.04.2017 | 01.07.2017 | 2017_033 |
+| Art. 10 Abs. 1, c) | geändert | 03.05.2022 | 01.07.2022 | 2022_048 |
 | Art. 10 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 Abs. 1, o) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 10 Abs. 1, o) | geändert | 03.05.2022 | 01.07.2022 | 2022_048 |
 | Art. 11 Abs. 1, h) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+
+[^1]: SGF 416.2
