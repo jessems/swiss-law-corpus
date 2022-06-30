@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/771"
 title: "Ordinanza del 14 novembre 2012 sui servizi linguistici dell'Amministrazione federale (Ordinanza sui servizi linguistici, OSLing)"
 short: "OSLing"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20141001/it/xml/fedlex-data-admin-ch-eli-cc-2012-771-20141001-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2012-771-20220701-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi linguistici dell’Amministrazione federale
 
 (Ordinanza sui servizi linguistici, OSLing)
 
-del 14 novembre 2012 (Stato 1° ottobre 2014) (Stato 1° ottobre 2014)
+del 14 novembre 2012 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -40,7 +40,7 @@ La presente ordinanza disciplina:
 
 Essa disciplina inoltre il contributo che i servizi linguistici dell’Amministrazione federale forniscono:
 
-- a. alla qualità formale e materiale dei testi che sottostanno alla legislazione sulle pubblicazioni ufficiali e di altri documenti della Confederazione;
+- a.[^3] alla qualità formale e materiale dei testi della Confederazione che devono essere pubblicati;
 - b. all’attività di informazione e comunicazione plurilingue della Confederazione;
 - c. alla promozione del plurilinguismo e al funzionamento plurilingue e integrato dell’Amministrazione federale.
 
@@ -92,7 +92,7 @@ Le prestazioni linguistiche comprendono segnatamente:
 
 <sup>1</sup> Le prestazioni linguistiche seguono criteri qualitativi tali da contribuire in particolare all’esattezza, alla coerenza, alla semplicità, alla comprensibilità e alla formulazione non sessista dei testi.
 
-<sup>2</sup> I criteri qualitativi sono definiti nelle istruzioni di cui all’articolo 2 capoverso 2 dell’ordinanza del 4 giugno 2010[^3] sulle lingue.[^4]
+<sup>2</sup> I criteri qualitativi sono definiti nelle istruzioni di cui all’articolo 2 capoverso 2 dell’ordinanza del 4 giugno 2010[^4] sulle lingue.[^5]
 
 ###### Art. 8 Lingue delle prestazioni
 
@@ -102,9 +102,12 @@ Le prestazioni linguistiche comprendono segnatamente:
 
 <sup>3</sup> La Cancelleria federale disciplina i dettagli mediante istruzioni.
 
-###### Art. 9 Pianificazione concertata
+###### Art. 9[^6] Pianificazione concertata
 
-I servizi linguistici dell’Amministrazione federale e i committenti pianificano congiuntamente il tempo necessario per le singole prestazioni linguistiche; fissano i termini di consegna in modo da includere i controlli qualitativi e, trattandosi di pubblicazioni ufficiali, garantire la pubblicazione simultanea dei testi nelle lingue ufficiali.
+I servizi linguistici dell’Amministrazione federale e i committenti pianificano congiuntamente il tempo necessario per le singole prestazioni linguistiche. Fissano di concerto i termini di consegna in modo da:
+
+- a. includere i controlli qualitativi; e
+- b. se si tratta di testi pubblicati in più di una lingua, garantire la loro pubblicazione simultanea nelle lingue richieste.
 
 ###### Art. 10 Fornitura delle prestazioni
 
@@ -118,7 +121,7 @@ Le unità che forniscono prestazioni linguistiche nella Cancelleria federale eff
 
 - a. le traduzioni e le revisioni dei testi che emanano dalla Cancelleria federale;
 - b. le traduzioni e le revisioni dei testi che pertengono alla funzione del Presidente della Confederazione;
-- c. il controllo linguistico finale dei testi pubblicati in virtù della legislazione sulle pubblicazioni ufficiali.
+- c.[^7] il controllo linguistico finale dei testi pubblicati in virtù della legislazione sulle pubblicazioni ufficiali, ad eccezione in particolare dei testi da pubblicare mediante rimando e del commento alle ordinanze.
 
 ###### Art. 11 Mandati affidati a esterni
 
@@ -144,7 +147,7 @@ Le unità che forniscono prestazioni linguistiche nella Cancelleria federale eff
 
 <sup>1</sup> L’unità responsabile per il romancio presso la Cancelleria federale coordina la traduzione dei testi in romancio.
 
-<sup>2</sup> La pubblicazione dei testi in romancio è disciplinata dall’articolo 3 dell’ordinanza del 4 giugno 2010[^5] sulle lingue.
+<sup>2</sup> La pubblicazione dei testi in romancio è disciplinata dall’articolo 3 dell’ordinanza del 4 giugno 2010[^8] sulle lingue.
 
 ###### Art. 14 Lingua inglese
 
@@ -164,11 +167,11 @@ Le unità che forniscono prestazioni linguistiche nella Cancelleria federale eff
 
 ###### Art. 16 Diritto previgente: abrogazione
 
-L’ordinanza del 19 giugno 1995[^6] sulla traduzione nell’amministrazione generale della Confederazione è abrogata.
+L’ordinanza del 19 giugno 1995[^9] sulla traduzione nell’amministrazione generale della Confederazione è abrogata.
 
 ###### Art. 17 Modifica del diritto vigente
 
-…[^7]
+…[^10]
 
 ###### Art. 18 Entrata in vigore
 
@@ -176,8 +179,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2013.
 
 [^1]: RS 172.010
 [^2]: RS 441.1
-[^3]: RS 441.11
-[^4]: Nuovo testo giusta il n. II 1 dell’O 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^5]: RS 441.11
-[^6]: [RU 1995 3632, 2008 5153 all. n. 3, 2010 2653 all. n. II 2]
-[^7]: La mod. può essere consultata alla RU 2012 6457.
+[^3]: Nuovo testo giusta l’all. n. 1 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
+[^4]: RS 441.11
+[^5]: Nuovo testo giusta il n. II 1 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^6]: Nuovo testo giusta l’all. n. 1 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
+[^7]: Nuovo testo giusta l’all. n. 1 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
+[^8]: RS 441.11
+[^9]: [RU 1995 3632, 2008 5153 all. n. 3, 2010 2653 all. n. II 2]
+[^10]: La mod. può essere consultata alla RU 2012 6457.
