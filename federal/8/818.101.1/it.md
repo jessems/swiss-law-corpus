@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2022-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220611/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220611-it-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 11 giugno 2022)
+del 29 aprile 2015 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1318,7 +1318,7 @@ Allegato
 [^18]: RS 832.10
 [^19]: RS 833.1
 [^20]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 648). Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 825).
-[^21]: Introdotto dal n. I dell’O del 10 giu. 2022, in vigore dall’11 giu. 2022 fino al 31 dic. 2022 (RU 2022 345).
+[^21]: Introdotto dal n. I dell’O del 10 giu. 2022, in vigore dall’11 giu. 2022 al 31 dic. 2022 (RU 2022 345).
 [^22]: Introdotto dal n. I dell’O del 16 feb. 2022 (Assunzione dei costi dei medicamenti COVID-19), in vigore dal 17 feb. 2022 (RU 2022 95).
 [^23]: RS 832.10
 [^24]: Nuovo testo giusta il n. I dell’O del 10 giu. 2022, in vigore dal 20 mag. 2022 (RU 2022 345).
@@ -1330,7 +1330,7 @@ Allegato
 [^30]: RS 0.818.61
 [^31]: RS 811.11
 [^32]: RS 510.911
-[^33]: Introdotta dal n. III dell’O del 18 nov. 2020 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
+[^33]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore fino al 30 giu. 2022 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
 [^34]: RS 235.11
 [^35]: RS 0.818.103
 [^36]: [RU 2002 3902]
