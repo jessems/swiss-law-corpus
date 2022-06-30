@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-262-20220101-it-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2010-262-20220701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Codice di diritto processuale civile svizzero
 
 (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2022)
+del 19 dicembre 2008 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2991,7 +2991,7 @@ Una parte può chiedere al giudice che ha statuito sulla causa in ultima istanza
 
 La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^150] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
 
-- a. la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la CEDU o i suoi protocolli sono stati violati;
+- a.[^151] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
@@ -3043,9 +3043,9 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
 <sup>1</sup> Le decisioni sono eseguite secondo le disposizioni del presente capitolo.
 
-<sup>2</sup> Se concernono pagamenti in denaro o la prestazione di garanzie, le decisioni sono eseguite secondo le disposizioni della LEF[^151].
+<sup>2</sup> Se concernono pagamenti in denaro o la prestazione di garanzie, le decisioni sono eseguite secondo le disposizioni della LEF[^152].
 
-<sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^152] dispongano altrimenti.
+<sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^153] dispongano altrimenti.
 
 ###### Art. 336 Esecutività
 
@@ -3082,7 +3082,7 @@ Una decisione è esecutiva se:
 
 <sup>2</sup> Il giudice decide in procedura sommaria.
 
-###### Art. 340[^153] Provvedimenti conservativi
+###### Art. 340[^154] Provvedimenti conservativi
 
 Il giudice dell’esecuzione può ordinare provvedimenti conservativi, se necessario anche senza sentire preventivamente la controparte.
 
@@ -3104,13 +3104,13 @@ La decisione in merito a una prestazione condizionata o dipendente da una contro
 
 Se la decisione impone un obbligo di fare, omettere o tollerare, il giudice dell’esecuzione può ordinare:
 
-- a. una comminatoria penale secondo l’articolo 292 CP[^154];
+- a. una comminatoria penale secondo l’articolo 292 CP[^155];
 - b. una multa disciplinare fino a 5000 franchi;
 - c. una multa disciplinare fino a 1000 franchi per ogni giorno d’inadempimento;
 - d. misure coercitive come il ritiro di una cosa mobile o lo sgombero di un fondo; oppure
 - e. l’adempimento sostitutivo.
 
-<sup>1bis</sup> Se la decisione prevede un divieto secondo l’articolo 28*b*CC[^155], il giudice dell’esecuzione può, ad istanza dell’attore, ordinare una sorveglianza elettronica secondo l’articolo 28*c* CC.[^156]
+<sup>1bis</sup> Se la decisione prevede un divieto secondo l’articolo 28*b*CC[^156], il giudice dell’esecuzione può, ad istanza dell’attore, ordinare una sorveglianza elettronica secondo l’articolo 28*c* CC.[^157]
 
 <sup>2</sup> La parte soccombente e i terzi devono fornire le necessarie informazioni e tollerare le necessarie ispezioni.
 
@@ -3155,15 +3155,15 @@ Un documento pubblico avente per oggetto prestazioni di qualsiasi genere può es
 
 Non sono direttamente esecutivi i documenti concernenti prestazioni:
 
-- a. secondo la legge del 24 marzo 1995[^157] sulla parità dei sessi;
+- a. secondo la legge del 24 marzo 1995[^158] sulla parità dei sessi;
 - b. inerenti alla locazione o all’affitto di locali d’abitazione e commerciali, nonché all’affitto agricolo;
-- c. secondo la legge del 17 dicembre 1993[^158] sulla partecipazione;
-- d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^159] sul collocamento;
+- c. secondo la legge del 17 dicembre 1993[^159] sulla partecipazione;
+- d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^160] sul collocamento;
 - e. inerenti a contratti conclusi con consumatori (art. 32).
 
 ###### Art. 349 Documenti concernenti prestazioni in denaro
 
-I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^160].
+I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^161].
 
 ###### Art. 350 Documenti concernenti prestazioni non pecuniarie
 
@@ -3187,9 +3187,9 @@ I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli 
 
 ###### Art. 353 Campo d’applicazione
 
-<sup>1</sup> Le disposizioni del presente titolo si applicano ai procedimenti davanti ai tribunali arbitrali con sede in Svizzera, per quanto non siano applicabili le disposizioni del capitolo 12 LDIP[^161].
+<sup>1</sup> Le disposizioni del presente titolo si applicano ai procedimenti davanti ai tribunali arbitrali con sede in Svizzera, per quanto non siano applicabili le disposizioni del capitolo 12 LDIP[^162].
 
-<sup>2</sup> Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato mediante una dichiarazione nel patto d’arbitrato o in un accordo successivo e convenire di applicare le disposizioni del capitolo 12 LDIP. Tale dichiarazione richiede la forma di cui all’articolo 358.[^162]
+<sup>2</sup> Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato mediante una dichiarazione nel patto d’arbitrato o in un accordo successivo e convenire di applicare le disposizioni del capitolo 12 LDIP. Tale dichiarazione richiede la forma di cui all’articolo 358.[^163]
 
 ###### Art. 354 Arbitrabilità
 
@@ -3222,9 +3222,9 @@ Un altro tribunale o un tribunale composto in altro modo, designato dal Cantone 
 - b. prorogare il mandato del tribunale arbitrale;
 - c. prestare concorso al tribunale arbitrale per procedere ad atti procedurali.
 
-<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^163]
+<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^164]
 
-## Titolo secondo: Patto e clausole d’arbitrato[^164]
+## Titolo secondo: Patto e clausole d’arbitrato[^165]
 
 ###### Art. 357 Oggetto
 
@@ -3236,7 +3236,7 @@ Un altro tribunale o un tribunale composto in altro modo, designato dal Cantone 
 
 <sup>1</sup> Il patto d’arbitrato dev’essere stipulato per scritto o in un’altra forma che consenta la prova per testo.
 
-<sup>2</sup> Alle clausole di arbitrato previste in negozi giuridici unilaterali o in statuti si applicano per analogia le disposizioni della presente Parte.[^165]
+<sup>2</sup> Alle clausole di arbitrato previste in negozi giuridici unilaterali o in statuti si applicano per analogia le disposizioni della presente Parte.[^166]
 
 ###### Art. 359 Contestata competenza del tribunale arbitrale
 
@@ -3317,7 +3317,7 @@ Un arbitro può essere ricusato se:
 - b. vi è un motivo di ricusazione contemplato dall’ordinamento procedurale convenuto dalle parti; oppure
 - c. sussistono dubbi legittimi quanto alla sua indipendenza o imparzialità.
 
-<sup>2</sup> Una parte può ricusare un arbitro da lei designato, o alla cui designazione ha partecipato, soltanto per motivi di cui è venuta a conoscenza dopo la designazione nonostante abbia usato la dovuta attenzione.[^166] Il motivo di ricusazione dev’essere comunicato senza indugio al tribunale arbitrale e all’altra parte.
+<sup>2</sup> Una parte può ricusare un arbitro da lei designato, o alla cui designazione ha partecipato, soltanto per motivi di cui è venuta a conoscenza dopo la designazione nonostante abbia usato la dovuta attenzione.[^167] Il motivo di ricusazione dev’essere comunicato senza indugio al tribunale arbitrale e all’altra parte.
 
 ###### Art. 368 Ricusazione del tribunale arbitrale
 
@@ -3331,9 +3331,9 @@ Un arbitro può essere ricusato se:
 
 <sup>1</sup> Le parti possono accordarsi liberamente sulla procedura di ricusazione.
 
-<sup>2</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusazione, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui la parte instante è venuta a conoscenza del motivo di ricusazione o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.[^167]
+<sup>2</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusazione, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui la parte instante è venuta a conoscenza del motivo di ricusazione o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.[^168]
 
-<sup>3</sup> La parte instante può, entro 30 giorni dal deposito dell’istanza di ricusazione, rivolgersi all’ente designato dalle parti oppure, se un tale ente non è stato previsto, chiedere di pronunciarsi al tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^168]
+<sup>3</sup> La parte instante può, entro 30 giorni dal deposito dell’istanza di ricusazione, rivolgersi all’ente designato dalle parti oppure, se un tale ente non è stato previsto, chiedere di pronunciarsi al tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^169]
 
 <sup>4</sup> Se le parti non hanno pattuito altrimenti, durante l’esame dell’istanza di ricusazione il tribunale arbitrale può continuare la procedura fino e compresa la pronuncia del lodo, senza escludere l’arbitro ricusato.
 
@@ -3343,7 +3343,7 @@ Un arbitro può essere ricusato se:
 
 <sup>1</sup> Ciascun arbitro può essere destituito per accordo scritto tra le parti.
 
-<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^169]
+<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^170]
 
 <sup>3</sup> All’impugnazione di una tale decisione si applica l’articolo 369 capoverso 5.
 
@@ -3388,7 +3388,7 @@ Le parti possono regolare la procedura arbitrale:
 
 <sup>5</sup> Ogni parte può farsi rappresentare.
 
-<sup>6</sup> Le violazioni di regole di procedura devono essere eccepite non appena siano state accertate o sia possibile accertarle usando la dovuta attenzione, pena la perenzione.[^170]
+<sup>6</sup> Le violazioni di regole di procedura devono essere eccepite non appena siano state accertate o sia possibile accertarle usando la dovuta attenzione, pena la perenzione.[^171]
 
 ###### Art. 374 Provvedimenti cautelari, garanzie e risarcimento dei danni
 
@@ -3514,7 +3514,7 @@ Ogni parte può chiedere al tribunale arbitrale di:
 
 <sup>2</sup> La richiesta dev’essere presentata al tribunale arbitrale entro 30 giorni dalla scoperta dell’errore o dell’esigenza di interpretazione o di completamento di alcune parti del lodo, in ogni caso però entro un anno dalla notificazione del lodo.
 
-<sup>3</sup> La richiesta non sospende i termini d’impugnazione. Per la parte del lodo rettifi-cata, interpretata o completata decorre un nuovo termine d’impugnazione.[^171]
+<sup>3</sup> La richiesta non sospende i termini d’impugnazione. Per la parte del lodo rettifi-cata, interpretata o completata decorre un nuovo termine d’impugnazione.[^172]
 
 ## Titolo settimo: Mezzi d’impugnazione
 
@@ -3524,7 +3524,7 @@ Ogni parte può chiedere al tribunale arbitrale di:
 
 <sup>1</sup> Il lodo è impugnabile mediante ricorso al Tribunale federale.
 
-<sup>2</sup> La procedura è retta dalle disposizioni della legge del 17 giugno 2005[^172] sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
+<sup>2</sup> La procedura è retta dalle disposizioni della legge del 17 giugno 2005[^173] sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
 
 ###### Art. 390 Ricorso al tribunale cantonale
 
@@ -3562,7 +3562,7 @@ L’autorità di ricorso, sentite le parti, può rinviare il lodo al tribunale a
 
 <sup>1</sup> Se il lodo non è rinviato al tribunale arbitrale oppure se non è rettificato o completato da quest’ultimo nel termine assegnatogli, l’autorità di ricorso pronuncia sul ricorso e, se l’accoglie, annulla il lodo.
 
-<sup>2</sup> Se il lodo è annullato, il tribunale arbitrale decide di nuovo fondandosi sui considerandi del giudizio di rinvio. Se il tribunale arbitrale non è più al completo, è applicabile l’articolo 371.[^173]
+<sup>2</sup> Se il lodo è annullato, il tribunale arbitrale decide di nuovo fondandosi sui considerandi del giudizio di rinvio. Se il tribunale arbitrale non è più al completo, è applicabile l’articolo 371.[^174]
 
 <sup>3</sup> L’annullamento può limitarsi a singole parti del lodo, salvo che le altre dipendano da queste.
 
@@ -3579,13 +3579,13 @@ Una parte può chiedere la revisione del lodo al tribunale statale competente se
 - a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
 - b. da un procedimento penale risulta che il lodo a lei sfavorevole è stato influenzato da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
 - c. fa valere che l’acquiescenza, la desistenza o la transazione arbitrale è inefficace;
-- d.[^174] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
+- d.[^175] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
 
 <sup>2</sup>
 
-La revisione può essere chiesta per violazione della CEDU[^175] se:
+La revisione può essere chiesta per violazione della CEDU[^176] se:
 
-- a. la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la CEDU o i suoi protocolli sono stati violati;
+- a.[^177] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
@@ -3635,7 +3635,7 @@ Il coordinamento di disposizioni di altri nuovi atti normativi con il presente C
 
 ## Titolo terzo: Disposizioni transitorie
 
-### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008[^176]
+### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008[^178]
 
 ###### Art. 404 Applicabilità del diritto previgente
 
@@ -3663,13 +3663,13 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-### Capitolo 2:[^177] Disposizione transitoria della modifica del 28 settembre 2012
+### Capitolo 2:[^179] Disposizione transitoria della modifica del 28 settembre 2012
 
 ###### Art. 407a
 
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del 28 settembre 2012 del presente Codice gli atti procedurali compiuti dall’entrata in vigore della stessa sono retti dal nuovo diritto.
 
-### Capitolo 3:[^178] Disposizione transitoria della modifica del 20 marzo 2015
+### Capitolo 3:[^180] Disposizione transitoria della modifica del 20 marzo 2015
 
 ###### Art. 407b
 
@@ -3677,7 +3677,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della decisione che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-### Capitolo 4:[^179] Disposizione transitoria della modifica del 19 giugno 2015
+### Capitolo 4:[^181] Disposizione transitoria della modifica del 19 giugno 2015
 
 ###### Art. 407c
 
@@ -3685,7 +3685,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della sentenza che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-### Capitolo 5:[^180] Disposizione transitoria della modifica del 14 dicembre 2018
+### Capitolo 5:[^182] Disposizione transitoria della modifica del 14 dicembre 2018
 
 ###### Art. 407d
 
@@ -3699,7 +3699,7 @@ I procedimenti pendenti al momento dell’entrata in vigore della modifica del 1
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2011[^181]
+Data dell’entrata in vigore: 1° gennaio 2011[^183]
 
 Allegato 1
 
@@ -3709,13 +3709,13 @@ Allegato 1
 
 ## I. Abrogazione
 
-La legge del 24 marzo 2000[^182] sul foro è abrogata.
+La legge del 24 marzo 2000[^184] sul foro è abrogata.
 
 ## II. Modifica
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^183]
+…[^185]
 
 Allegato 2
 
@@ -3725,19 +3725,19 @@ Allegato 2
 
 ## 1. Coordinamento del Codice di procedura civile con la nuova legge federale sulla responsabilità civile in materia nucleare
 
-*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 gi**u**gno 2008*[^184]*sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modif**i**cato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 gi**u**gno 2008*[^186]*sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modif**i**cato come segue:*
 
-… [^185]
+… [^187]
 
 ## 2. Coordinamento del numero 19 dell’allegato 1 CPC con la nuova LRCN
 
-*Indipendentemente dal fatto che entri prima in vigore la nuova LRCN*[^186]*o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.*
+*Indipendentemente dal fatto che entri prima in vigore la nuova LRCN*[^188]*o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.*
 
 ## 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione)
 
-*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^187]*(Protezione degli adulti, diritto delle persone e diritto della filiazi**o**ne) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^189]*(Protezione degli adulti, diritto delle persone e diritto della filiazi**o**ne) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
-… [^188]
+… [^190]
 
 [^1]: RS 101
 [^2]: FF 2006 6593
@@ -3889,41 +3889,43 @@ Allegato 2
 [^148]: RS 0.275.12
 [^149]: RS 281.1
 [^150]: RS 0.101
-[^151]: RS 281.1
-[^152]: RS 291
-[^153]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^154]: RS 311.0
-[^155]: RS 210
-[^156]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 (RU 2019 2273; FF 2017 6267).
-[^157]: RS 151.1
-[^158]: RS 822.14
-[^159]: RS 823.11
-[^160]: RS 281.1
-[^161]: RS 291
-[^162]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^163]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^164]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^165]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^166]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^151]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^152]: RS 281.1
+[^153]: RS 291
+[^154]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^155]: RS 311.0
+[^156]: RS 210
+[^157]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 (RU 2019 2273; FF 2017 6267).
+[^158]: RS 151.1
+[^159]: RS 822.14
+[^160]: RS 823.11
+[^161]: RS 281.1
+[^162]: RS 291
+[^163]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^164]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^165]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^166]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^167]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^168]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^169]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^170]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^171]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^172]: RS 173.110
-[^173]: Per. introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^174]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^175]: RS 0.101
-[^176]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^177]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^178]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^179]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^180]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^181]: DCF del 31 mar. 2010.
-[^182]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2]
-[^183]: Le mod. possono essere consultate alla RU 2010 1739.
-[^184]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
+[^172]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^173]: RS 173.110
+[^174]: Per. introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^175]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^176]: RS 0.101
+[^177]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^178]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^179]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^180]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^181]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^182]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^183]: DCF del 31 mar. 2010.
+[^184]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2]
 [^185]: Le mod. possono essere consultate alla RU 2010 1739.
 [^186]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
-[^187]: RS 210
-[^188]: Le mod. possono essere consultate alla RU 2010 1739.
+[^187]: Le mod. possono essere consultate alla RU 2010 1739.
+[^188]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
+[^189]: RS 210
+[^190]: Le mod. possono essere consultate alla RU 2010 1739.

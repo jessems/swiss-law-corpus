@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-262-20220101-de-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2010-262-20220701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Schweizerische Zivilprozessordnung
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2022)
+vom 19. Dezember 2008 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2991,7 +2991,7 @@ Eine Partei kann beim Gericht, welches als letzte Instanz in der Sache entschied
 
 Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom 4. November 1950[^155] (EMRK) kann verlangt werden, wenn:
 
-- a. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind;
+- a.[^156] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
@@ -3043,9 +3043,9 @@ Der Entscheid über das Revisionsgesuch ist mit Beschwerde anfechtbar.
 
 <sup>1</sup> Die Entscheide werden nach den Bestimmungen dieses Kapitels vollstreckt.
 
-<sup>2</sup> Lautet der Entscheid auf eine Geldzahlung oder eine Sicherheitsleistung, so wird er nach den Bestimmungen des SchKG[^156] vollstreckt.
+<sup>2</sup> Lautet der Entscheid auf eine Geldzahlung oder eine Sicherheitsleistung, so wird er nach den Bestimmungen des SchKG[^157] vollstreckt.
 
-<sup>3</sup> Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das IPRG[^157] etwas anderes bestimmen.
+<sup>3</sup> Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das IPRG[^158] etwas anderes bestimmen.
 
 ###### Art. 336 Vollstreckbarkeit
 
@@ -3082,7 +3082,7 @@ Zwingend zuständig für die Anordnung von Vollstreckungsmassnahmen und die Eins
 
 <sup>2</sup> Das Gericht entscheidet im summarischen Verfahren.
 
-###### Art. 340[^158] Sichernde Massnahmen
+###### Art. 340[^159] Sichernde Massnahmen
 
 Das Vollstreckungsgericht kann sichernde Massnahmen anordnen, nötigenfalls ohne vorherige Anhörung der Gegenpartei.
 
@@ -3104,13 +3104,13 @@ Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige L
 
 Lautet der Entscheid auf eine Verpflichtung zu einem Tun, Unterlassen oder Dulden, so kann das Vollstreckungsgericht anordnen:
 
-- a. eine Strafdrohung nach Artikel 292 StGB[^159];
+- a. eine Strafdrohung nach Artikel 292 StGB[^160];
 - b. eine Ordnungsbusse bis zu 5000 Franken;
 - c. eine Ordnungsbusse bis zu 1000 Franken für jeden Tag der Nichterfüllung;
 - d. eine Zwangsmassnahme wie Wegnahme einer beweglichen Sache oder Räumung eines Grundstückes; oder
 - e. eine Ersatzvornahme.
 
-<sup>1bis</sup> Enthält der Entscheid ein Verbot nach Artikel 28*b*ZGB[^160], so kann das Vollstreckungsgericht auf Antrag der gesuchstellenden Person eine elektronische Überwachung nach Artikel 28*c* ZGB anordnen.[^161]
+<sup>1bis</sup> Enthält der Entscheid ein Verbot nach Artikel 28*b*ZGB[^161], so kann das Vollstreckungsgericht auf Antrag der gesuchstellenden Person eine elektronische Überwachung nach Artikel 28*c* ZGB anordnen.[^162]
 
 <sup>2</sup> Die unterlegene Partei und Dritte haben die erforderlichen Auskünfte zu erteilen und die notwendigen Durchsuchungen zu dulden.
 
@@ -3155,15 +3155,15 @@ Dritte, die von einem Vollstreckungsentscheid in ihren Rechten betroffen sind, k
 
 Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 
-- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^162];
+- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^163];
 - b. aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht;
-- c. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^163];
-- d. aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^164];
+- c. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^164];
+- d. aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^165];
 - e. aus Konsumentenverträgen (Art. 32).
 
 ###### Art. 349 Urkunde über eine Geldleistung
 
-Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG[^165].
+Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG[^166].
 
 ###### Art. 350 Urkunde über eine andere Leistung
 
@@ -3187,9 +3187,9 @@ Die gerichtliche Beurteilung der geschuldeten Leistung bleibt in jedem Fall vorb
 
 ###### Art. 353 Geltungsbereich
 
-<sup>1</sup> Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG[^166] anwendbar sind.
+<sup>1</sup> Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG[^167] anwendbar sind.
 
-<sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.[^167]
+<sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.[^168]
 
 ###### Art. 354 Schiedsfähigkeit
 
@@ -3222,9 +3222,9 @@ Ein vom Sitzkanton bezeichnetes anderes oder anders zusammengesetztes Gericht is
 - b. die Verlängerung der Amtsdauer des Schiedsgerichts;
 - c. die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen.
 
-<sup>3</sup> Mit Ausnahme von Absatz 1 Buchstabe a entscheidet das zuständige staatliche Gericht im summarischen Verfahren.[^168]
+<sup>3</sup> Mit Ausnahme von Absatz 1 Buchstabe a entscheidet das zuständige staatliche Gericht im summarischen Verfahren.[^169]
 
-## 2. Titel: Schiedsvereinbarung und Schiedsklausel[^169]
+## 2. Titel: Schiedsvereinbarung und Schiedsklausel[^170]
 
 ###### Art. 357 Schiedsvereinbarung
 
@@ -3236,7 +3236,7 @@ Ein vom Sitzkanton bezeichnetes anderes oder anders zusammengesetztes Gericht is
 
 <sup>1</sup> Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, die den Nachweis durch Text ermöglicht.
 
-<sup>2</sup> Für Schiedsklauseln, die in einseitigen Rechtsgeschäften oder in Statuten vorgesehen sind, gelten die Bestimmungen dieses Teils sinngemäss.[^170]
+<sup>2</sup> Für Schiedsklauseln, die in einseitigen Rechtsgeschäften oder in Statuten vorgesehen sind, gelten die Bestimmungen dieses Teils sinngemäss.[^171]
 
 ###### Art. 359 Bestreitung der Zuständigkeit des Schiedsgerichts
 
@@ -3317,7 +3317,7 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden, wenn:
 - b. ein Ablehnungsgrund vorliegt, der in der von den Parteien vereinbarten Verfahrensordnung vorgesehen ist; oder
 - c. berechtigte Zweifel an seiner Unabhängigkeit oder Unparteilichkeit bestehen.
 
-<sup>2</sup> Eine Partei kann ein Mitglied, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie trotz gehöriger Aufmerksamkeit erst nach der Ernennung Kenntnis erhalten hat.[^171] Der Ablehnungsgrund ist dem Schiedsgericht und der anderen Partei unverzüglich mitzuteilen.
+<sup>2</sup> Eine Partei kann ein Mitglied, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie trotz gehöriger Aufmerksamkeit erst nach der Ernennung Kenntnis erhalten hat.[^172] Der Ablehnungsgrund ist dem Schiedsgericht und der anderen Partei unverzüglich mitzuteilen.
 
 ###### Art. 368 Ablehnung des Schiedsgerichts
 
@@ -3331,9 +3331,9 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden, wenn:
 
 <sup>1</sup> Die Parteien können das Ablehnungsverfahren frei vereinbaren.
 
-<sup>2</sup> Haben sie nichts vereinbart und ist das Schiedsverfahren noch nicht abgeschlossen, so ist das Ablehnungsgesuch schriftlich und begründet innert 30 Tagen, seit die gesuchstellende Partei Kenntnis vom Ablehnungsgrund hat oder bei gehöriger Aufmerksamkeit haben konnte, an das abgelehnte Mitglied zu richten und den übrigen Mitgliedern mitzuteilen.[^172]
+<sup>2</sup> Haben sie nichts vereinbart und ist das Schiedsverfahren noch nicht abgeschlossen, so ist das Ablehnungsgesuch schriftlich und begründet innert 30 Tagen, seit die gesuchstellende Partei Kenntnis vom Ablehnungsgrund hat oder bei gehöriger Aufmerksamkeit haben konnte, an das abgelehnte Mitglied zu richten und den übrigen Mitgliedern mitzuteilen.[^173]
 
-<sup>3</sup> Die gesuchstellende Partei kann innert 30 Tagen seit Einreichung des Ablehnungsgesuchs einen Entscheid von der von den Parteien bezeichneten Stelle oder, wenn keine solche bezeichnet wurde, von dem nach Artikel 356 Absatz 2 zuständigen staatlichen Gericht verlangen.[^173]
+<sup>3</sup> Die gesuchstellende Partei kann innert 30 Tagen seit Einreichung des Ablehnungsgesuchs einen Entscheid von der von den Parteien bezeichneten Stelle oder, wenn keine solche bezeichnet wurde, von dem nach Artikel 356 Absatz 2 zuständigen staatlichen Gericht verlangen.[^174]
 
 <sup>4</sup> Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht während des Ablehnungsverfahrens das Verfahren ohne Ausschluss der abgelehnten Personen bis und mit Schiedsspruch weiterführen.
 
@@ -3343,7 +3343,7 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden, wenn:
 
 <sup>1</sup> Jedes Mitglied des Schiedsgerichts kann durch schriftliche Vereinbarung der Parteien abberufen werden.
 
-<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgaben innert nützlicher Frist oder mit gehöriger Sorgfalt zu erfüllen und haben die Parteien nichts anderes vereinbart, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.[^174]
+<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgaben innert nützlicher Frist oder mit gehöriger Sorgfalt zu erfüllen und haben die Parteien nichts anderes vereinbart, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.[^175]
 
 <sup>3</sup> Für die Anfechtung eines solchen Entscheides gilt Artikel 369 Absatz 5.
 
@@ -3388,7 +3388,7 @@ Die Parteien können das Schiedsverfahren:
 
 <sup>5</sup> Jede Partei kann sich vertreten lassen.
 
-<sup>6</sup> Verstösse gegen die Verfahrensregeln sind sofort zu rügen, nachdem sie erkannt wurden oder bei gehöriger Aufmerksamkeit erkennbar waren; andernfalls können sie später nicht mehr geltend gemacht werden.[^175]
+<sup>6</sup> Verstösse gegen die Verfahrensregeln sind sofort zu rügen, nachdem sie erkannt wurden oder bei gehöriger Aufmerksamkeit erkennbar waren; andernfalls können sie später nicht mehr geltend gemacht werden.[^176]
 
 ###### Art. 374 Vorsorgliche Massnahmen, Sicherheit und Schadenersatz
 
@@ -3514,7 +3514,7 @@ Jede Partei kann beim Schiedsgericht beantragen, dass dieses:
 
 <sup>2</sup> Der Antrag ist innert 30 Tagen seit Entdecken des Fehlers oder der erläuterungs- und ergänzungsbedürftigen Teile des Schiedsspruches zu stellen, spätestens aber innert eines Jahres seit Zustellung des Schiedsspruches.
 
-<sup>3</sup> Der Antrag hemmt die Rechtsmittelfristen nicht. Bezüglich des berichtigten, erläuterten oder ergänzten Teils des Schiedsspruchs läuft die Rechtsmittelfrist von Neuem.[^176]
+<sup>3</sup> Der Antrag hemmt die Rechtsmittelfristen nicht. Bezüglich des berichtigten, erläuterten oder ergänzten Teils des Schiedsspruchs läuft die Rechtsmittelfrist von Neuem.[^177]
 
 ## 7. Titel: Rechtsmittel
 
@@ -3524,7 +3524,7 @@ Jede Partei kann beim Schiedsgericht beantragen, dass dieses:
 
 <sup>1</sup> Der Schiedsspruch unterliegt der Beschwerde an das Bundesgericht.
 
-<sup>2</sup> Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^177], soweit dieses Kapitel nichts anderes bestimmt.
+<sup>2</sup> Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^178], soweit dieses Kapitel nichts anderes bestimmt.
 
 ###### Art. 390 Beschwerde an das kantonale Gericht
 
@@ -3562,7 +3562,7 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 
 <sup>1</sup> Wird der Schiedsspruch nicht an das Schiedsgericht zurückgewiesen oder von diesem nicht fristgerecht berichtigt oder ergänzt, so entscheidet die Rechtsmittelinstanz über die Beschwerde und hebt bei deren Gutheissung den Schiedsspruch auf.
 
-<sup>2</sup> Wird der Schiedsspruch aufgehoben, so entscheidet das Schiedsgericht nach Massgabe der Erwägungen im Rückweisungsentscheid neu. Ist es nicht mehr vollständig, so ist Artikel 371 anwendbar.[^178]
+<sup>2</sup> Wird der Schiedsspruch aufgehoben, so entscheidet das Schiedsgericht nach Massgabe der Erwägungen im Rückweisungsentscheid neu. Ist es nicht mehr vollständig, so ist Artikel 371 anwendbar.[^179]
 
 <sup>3</sup> Die Aufhebung kann auf einzelne Teile des Schiedsspruches beschränkt werden, sofern die andern nicht davon abhängen.
 
@@ -3579,13 +3579,13 @@ Eine Partei kann beim nach Artikel 356 Absatz 1 zuständigen staatlichen Gericht
 - a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
 - b. wenn ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder ein Vergehen zum Nachteil der betreffenden Partei auf den Schiedsspruch eingewirkt wurde; eine Verurteilung durch das Strafgericht ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden;
 - c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der schiedsgerichtliche Vergleich unwirksam ist;
-- d.[^179] ein Ablehnungsgrund gemäss Artikel 367 Absatz 1 Buchstabe c trotz gehöriger Aufmerksamkeit erst nach Abschluss des Schiedsverfahrens entdeckt wurde und kein anderes Rechtsmittel zur Verfügung steht.
+- d.[^180] ein Ablehnungsgrund gemäss Artikel 367 Absatz 1 Buchstabe c trotz gehöriger Aufmerksamkeit erst nach Abschluss des Schiedsverfahrens entdeckt wurde und kein anderes Rechtsmittel zur Verfügung steht.
 
 <sup>2</sup>
 
-Die Revision wegen Verletzung der EMRK[^180] kann verlangt werden, wenn:
+Die Revision wegen Verletzung der EMRK[^181] kann verlangt werden, wenn:
 
-- a. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind;
+- a.[^182] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
@@ -3635,7 +3635,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 ## 3. Titel: Übergangsbestimmungen
 
-### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008[^181]
+### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008[^183]
 
 ###### Art. 404 Weitergelten des bisherigen Rechts
 
@@ -3663,13 +3663,13 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, d
 
 <sup>4</sup> Für Verfahren vor den nach Artikel 356 zuständigen staatlichen Gerichten, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
 
-### 2. Kapitel:[^182] Übergangsbestimmung zur Änderung vom 28. September 2012
+### 2. Kapitel:[^184] Übergangsbestimmung zur Änderung vom 28. September 2012
 
 ###### Art. 407a
 
 In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses Gesetzes rechtshängig sind, gilt für Verfahrenshandlungen ab dem Zeitpunkt des Inkrafttretens das neue Recht.
 
-### 3. Kapitel:[^183] Übergangsbestimmung zur Änderung vom 20. März 2015
+### 3. Kapitel:[^185] Übergangsbestimmung zur Änderung vom 20. März 2015
 
 ###### Art. 407b
 
@@ -3677,7 +3677,7 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wechsel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile eines Entscheids bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-### 4. Kapitel:[^184] Übergangsbestimmung zur Änderung vom 19. Juni 2015
+### 4. Kapitel:[^186] Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
 ###### Art. 407c
 
@@ -3685,7 +3685,7 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wandel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile des Urteils bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-### 5. Kapitel:[^185] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
+### 5. Kapitel:[^187] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
 
 ###### Art. 407d
 
@@ -3699,7 +3699,7 @@ Für Verfahren, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 rechts
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 2011[^186]
+Datum des Inkrafttreten: 1. Januar 2011[^188]
 
 Anhang 1
 
@@ -3709,13 +3709,13 @@ Anhang 1
 
 ## I. Aufhebung bisherigen Rechts
 
-Das Gerichtsstandsgesetz vom 24. März 2000[^187] wird aufgehoben.
+Das Gerichtsstandsgesetz vom 24. März 2000[^189] wird aufgehoben.
 
 ## II. Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^188]
+…[^190]
 
 Anhang 2
 
@@ -3725,19 +3725,19 @@ Anhang 2
 
 ## 1. Koordination der Zivilprozessordnung mit dem neuen Kernenergiehaftpflichtgesetz
 
-*Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^189]*(ne**u**es KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeit**i**gem Inkrafttreten die ZPO wie folgt geändert:*
+*Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^191]*(ne**u**es KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeit**i**gem Inkrafttreten die ZPO wie folgt geändert:*
 
-…[^190]
+…[^192]
 
 ## 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
 
-*Unabhängig davon, ob das neue KHG*[^191]*oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkraf**t**treten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
+*Unabhängig davon, ob das neue KHG*[^193]*oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkraf**t**treten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
 
 ## 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht)
 
-*Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^192]*des ZGB (Erwac**h**se**nenschutz, Persone**n**recht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**t**i**gem Inkrafttreten die ZPO wie folgt geändert:*
+*Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^194]*des ZGB (Erwac**h**se**nenschutz, Persone**n**recht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**t**i**gem Inkrafttreten die ZPO wie folgt geändert:*
 
-…[^193]
+…[^195]
 
 [^1]: SR 101
 [^2]: BBl 2006 7221
@@ -3894,41 +3894,43 @@ Anhang 2
 [^153]: SR 0.275.12
 [^154]: SR 281.1
 [^155]: SR 0.101
-[^156]: SR 281.1
-[^157]: SR 291
-[^158]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^159]: SR 311.0
-[^160]: SR 210
-[^161]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Jan. 2022 (AS 2019 2273; BBl 2017 7307).
-[^162]: SR 151.1
-[^163]: SR 822.14
-[^164]: SR 823.11
-[^165]: SR 281.1
-[^166]: SR 291
-[^167]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^168]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^169]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^170]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^171]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^156]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
+[^157]: SR 281.1
+[^158]: SR 291
+[^159]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^160]: SR 311.0
+[^161]: SR 210
+[^162]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Jan. 2022 (AS 2019 2273; BBl 2017 7307).
+[^163]: SR 151.1
+[^164]: SR 822.14
+[^165]: SR 823.11
+[^166]: SR 281.1
+[^167]: SR 291
+[^168]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^169]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^170]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^171]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^172]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^173]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^174]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^175]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^176]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^177]: SR 173.110
-[^178]: Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^179]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^180]: SR 0.101
-[^181]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^182]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^183]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^184]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^185]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^186]: BRB vom 31. März 2010
-[^187]: [AS 2000 2355, 2004 2617 Anhang Ziff. 3, 2005 5685 Anhang Ziff. 14, 2006 5379 Anhang Ziff. II 2]
-[^188]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
-[^189]: SR 732.44; in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 (AS 2022 43).
+[^177]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^178]: SR 173.110
+[^179]: Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^180]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^181]: SR 0.101
+[^182]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
+[^183]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^184]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^185]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^186]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^187]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
+[^188]: BRB vom 31. März 2010
+[^189]: [AS 2000 2355; 2004 2617 Anhang Ziff. 3; 2005 5685 Anhang Ziff. 14; 2006 5379 Anhang Ziff. II 2]
 [^190]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
 [^191]: SR 732.44; in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 (AS 2022 43).
-[^192]: SR 210
-[^193]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
+[^192]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
+[^193]: SR 732.44; in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 (AS 2022 43).
+[^194]: SR 210
+[^195]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
