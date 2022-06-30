@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "640.11"
-title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
+title: "Verordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/2185/show_as_json"
+version: "2022-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/2532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
 
 640.11
 
-Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
+Verordnung zum Gesetz über die Staats- und Gemeindesteuern \*
 
 (StV)
 
-vom 10.11.1992 (Stand 01.01.2021)
+vom 10.11.1992 (Stand 01.07.2022)
 
 # 1. Allgemeine Bestimmungen
 
@@ -33,8 +33,8 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>1</sup> Bei der Steuerberechnung gemäss § 17a Abs. 6 des Gesetzes können abgezogen werden: \*
 
-- 1. die Kosten für den Unterhalt von Liegenschaften;
-- 2. die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen, soweit die daraus fliessenden Einkünfte besteuert werden.
+- 1. die Kosten für den Unterhalt von Liegenschaften
+- 2. die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen, soweit die daraus fliessenden Einkünfte besteuert werden
 
 <sup>2</sup> Andere Abzüge, insbesondere solche für Schuldzinsen, Renten und dauernde Lasten sind nicht zulässig.
 
@@ -90,14 +90,14 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>1</sup> Das vereinfachte Verfahren nach § 38a des Gesetzes ist nicht anwendbar für:
 
-- 1. Kapitalgesellschaften und Genossenschaften;
-- 2. die Mitarbeit des Ehegatten sowie der Kinder im eigenen Betrieb.
+- 1. Kapitalgesellschaften und Genossenschaften
+- 2. die Mitarbeit des Ehegatten sowie der Kinder im eigenen Betrieb
 
 ###### § 5 \* Liquidationsgewinne
 
 <sup>1</sup> Bei der Festsetzung der Liquidationsgewinne nach § 38b Abs. 1 des Gesetzes ist die Verordnung des Bundesrates über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV)[^1] sinngemäss anwendbar.
 
-<sup>2</sup> Die Abzugsfähigkeit von tatsächlich geleisteten Einkaufsbeiträgen in die berufliche Vorsorge nach § 38b Abs. 1 des Gesetzes steht unter dem Vorbehalt von Art. 79b Abs. 3 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^2].
+<sup>2</sup> Die Abzugsfähigkeit von tatsächlich geleisteten Einkaufsbeiträgen in die berufliche Vorsorge nach § 38b Abs. 1 des Gesetzes steht unter dem Vorbehalt von Art. 79b Abs. 3 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^2].
 
 ###### § 6 \* Geschäftsmässig begründeter Aufwand
 
@@ -109,11 +109,11 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>1</sup> Nicht als Kosten für den Unterhalt von Liegenschaften gelten insbesondere:
 
-- 1. wertvermehrende Aufwendungen für Neueinrichtungen und die Verbesserung von Liegenschaften;
-- 2. Grundeigentümerbeiträge an Strassen, Trottoirs, Werkleitungen, Abwasserreinigungsanlagen, Kanalisationen und dergleichen;
-- 3. Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten;
-- 4. die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
-- 5. private Aufwendungen wie Heizungskosten, Energieverbrauch, Wasserzins, Kehrichtabfuhr- oder Abwasserbeseitigungsgebühren.
+- 1. wertvermehrende Aufwendungen für Neueinrichtungen und die Verbesserung von Liegenschaften
+- 2. Grundeigentümerbeiträge an Strassen, Trottoirs, Werkleitungen, Abwasserreinigungsanlagen, Kanalisationen und dergleichen
+- 3. Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten
+- 4. die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern
+- 5. private Aufwendungen wie Heizungskosten, Energieverbrauch, Wasserzins, Kehrichtabfuhr- oder Abwasserbeseitigungsgebühren
 
 ###### § 7a \* Rückbaukosten im Hinblick auf den Ersatzneubau
 
@@ -151,8 +151,8 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>2</sup> Die Pauschale beträgt:
 
-- 1. \* für Gebäude, die am Ende der Steuerperiode bis zu zehn Jahre alt sind, 10 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes;
-- 2. für mehr als zehn Jahre alte Gebäude 20 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes.
+- 1. \* für Gebäude, die am Ende der Steuerperiode bis zu zehn Jahre alt sind, 10 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes
+- 2. für mehr als zehn Jahre alte Gebäude 20 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes
 
 <sup>3</sup> Im Pauschalabzug sind die Kosten für den Unterhalt, die Instandstellung von neu erworbenen Liegenschaften, die Verwaltung durch Dritte, die Investitionen, die dem Energiesparen und dem Umweltschutz dienen, die Rückbaukosten im Hinblick auf den Ersatzneubau, die Versicherungsprämien, die Denkmalpflege sowie die Liegenschaftensteuer inbegriffen. \*
 
@@ -160,9 +160,9 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>1</sup> Nur die tatsächlichen Unterhaltskosten können abgezogen werden:
 
-- 1. bei Liegenschaften des Geschäftsvermögens;
-- 2. bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden;
-- 3. bei Liegenschaften, deren Bruttomietertrag Fr. 50'000 im Jahr übersteigt.
+- 1. bei Liegenschaften des Geschäftsvermögens
+- 2. bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden
+- 3. \* …
 
 ###### § 10a \* Vermögensverwaltungskosten
 
@@ -206,8 +206,8 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>2</sup> Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge ohne gemeinsamem Haushalt wird der Kinderabzug nach § 36 Abs. 2 Ziff. 1 des Gesetzes wie folgt zugeteilt:
 
-- 1. \* Befindet sich das Kind in alternierender Obhut beider Elternteile und fliessen keine Unterhaltsbeiträge nach § 34 Abs. 1 Ziff. 5 des Gesetzes, wird der Kinderabzug hälftig aufgeteilt;
-- 2. Befindet sich das Kind nicht in alternierender Obhut, dann steht der Abzug dem mit dem Kind im gleichen Haushalt lebenden Elternteil zu.
+- 1. \* Befindet sich das Kind in alternierender Obhut beider Elternteile und fliessen keine Unterhaltsbeiträge nach § 34 Abs. 1 Ziff. 5 des Gesetzes, wird der Kinderabzug hälftig aufgeteilt
+- 2. Befindet sich das Kind nicht in alternierender Obhut, dann steht der Abzug dem mit dem Kind im gleichen Haushalt lebenden Elternteil zu
 
 <sup>3</sup> Der Vermögensfreibetrag gemäss § 53 Abs. 1 Ziff. 3 des Gesetzes steht jenem Elternteil zu, der den Kinderabzug nach § 36 Abs. 2 Ziff. 1 des Gesetzes beanspruchen kann. Bei hälftiger Teilung des Kinderabzuges wird auch der Vermögensfreibetrag entsprechend aufgeteilt. \*
 
@@ -283,10 +283,10 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>2</sup> Jede quellensteuerpflichtige Person – unabhängig von ihrer Ansässigkeit – kann bis zum 31. März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres eine Neuberechnung der Quellensteuer beantragen, und zwar in den nachfolgend abschliessend angeführten Fällen: \*
 
-- 1. \* Falsche Ermittlung des der Quellensteuer unterliegenden Bruttolohns;
-- 2. \* falsche Ermittlung des satzbestimmenden Einkommens;
+- 1. \* Falsche Ermittlung des der Quellensteuer unterliegenden Bruttolohns
+- 2. \* falsche Ermittlung des satzbestimmenden Einkommens
 - 3. \* falsche Tarifanwendung sowie
-- 4. \* Nichtgewährung von Steuergutschriften im Sinn von § 188a Abs. 2 und Abs. 3 des Gesetzes.
+- 4. \* Nichtgewährung von Steuergutschriften im Sinn von § 188a Abs. 2 und Abs. 3 des Gesetzes
 
 <sup>3</sup> Die Bestimmungen der Verordnung des Eidgenössischen Finanzdepartements über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)[^3] gelten sinngemäss auch für die Belange der Staats- und Gemeindesteuern. \*
 
@@ -346,10 +346,10 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>1</sup> Als Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt über Grundstücke wirtschaftlich wie Veräusserungen wirken, sind insbesondere anzusehen:
 
-- 1. Veräusserung einer beherrschenden Beteiligung an einer Immobiliengesellschaft oder -genossenschaft;
-- 2. Abschluss eines Kaufvertrages mit Substitutionsklausel;
-- 3. entgeltliche Übertragung eines Kaufrechtes oder Rückkaufrechtes an einem Grundstück;
-- 4. Verzicht auf ein Kauf- oder Rückkaufrecht gegen Entgelt.
+- 1. Veräusserung einer beherrschenden Beteiligung an einer Immobiliengesellschaft oder -genossenschaft
+- 2. Abschluss eines Kaufvertrages mit Substitutionsklausel
+- 3. entgeltliche Übertragung eines Kaufrechtes oder Rückkaufrechtes an einem Grundstück
+- 4. Verzicht auf ein Kauf- oder Rückkaufrecht gegen Entgelt
 
 ###### § 28 Kosten des Erwerbs und der Veräusserung
 
@@ -493,8 +493,8 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>4</sup> In jedem Falle wird die Steuer im Umfang der bis zu den folgenden Zeitpunkten entstandenen Verpflichtung fällig: \*
 
-- 1. bei der Konkurseröffnung über den Steuerpflichtigen;
-- 2. beim Tod des Steuerpflichtigen.
+- 1. bei der Konkurseröffnung über den Steuerpflichtigen
+- 2. beim Tod des Steuerpflichtigen
 
 <sup>5</sup> ... \*
 
@@ -506,9 +506,9 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>1</sup> Als Verfalltag im Sinne von § 189 Ziff. 2 des Gesetzes gilt für die Einkommens- und Vermögenssteuern:
 
-- 1. bei ganzjähriger Steuerpflicht oder bei Beginn der Steuerpflicht vor dem 1. Juni, der 31. August der Steuerperiode;
-- 2. bei Beginn der Steuerpflicht nach dem 31. Mai, der 90. Tag nach Beginn der Steuerpflicht, spätestens der 31. Dezember der Steuerperiode;
-- 3. bei Ende der Steuerpflicht vor dem 1. Juni, der 90 Tag nach Beendigung der Steuerpflicht.
+- 1. bei ganzjähriger Steuerpflicht oder bei Beginn der Steuerpflicht vor dem 1. Juni, der 31. August der Steuerperiode
+- 2. bei Beginn der Steuerpflicht nach dem 31. Mai, der 90. Tag nach Beginn der Steuerpflicht, spätestens der 31. Dezember der Steuerperiode
+- 3. bei Ende der Steuerpflicht vor dem 1. Juni, der 90 Tag nach Beendigung der Steuerpflicht
 
 <sup>2</sup> Zieht der Steuerpflichtige aus einem anderen Postnumerandokanton zu, gilt der ordentliche Verfalltermin.
 
@@ -520,9 +520,9 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>2</sup> Ist der ordentliche Verfalltag nach Abs. 1 noch nicht eingetreten, bestimmt sich in folgenden Fällen der Verfalltag durch Zustellung der Schlussrechnung:
 
-- 1. bei Ende der Steuerpflicht in der Schweiz;
-- 2. bei Konkurseröffnung über die steuerpflichtige juristische Person;
-- 3. bei erfolgter Anmeldung zur Löschung der juristischen Person im Handelsregister.
+- 1. bei Ende der Steuerpflicht in der Schweiz
+- 2. bei Konkurseröffnung über die steuerpflichtige juristische Person
+- 3. bei erfolgter Anmeldung zur Löschung der juristischen Person im Handelsregister
 
 ###### § 41b \* Verfalltag für Liquidationsgewinne
 
@@ -634,6 +634,8 @@ vom 10.11.1992 (Stand 01.01.2021)
 
 <sup>5</sup> Ein Erlass kann an Auflagen und Bedingungen geknüpft werden. Werden diese nicht erfüllt, geht die Erlassforderung nicht unter. \*
 
+<sup>6</sup> Die Gebühren im Zusammenhang mit Bussen und Steuern können im selben Erlassverfahren erlassen werden. \*
+
 ###### § 50b \* Erlassvoraussetzungen
 
 <sup>1</sup> Ein Härtefall liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in absehbarer Zeit nicht vollumfänglich beglichen werden kann. Für die Bezahlung des geschuldeten Betrags ist ein Eingriff in die Vermögenssubstanz grundsätzlich zumutbar.
@@ -741,6 +743,7 @@ ABl. 51/1992
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 10.11.1992 | 01.01.1993 | Erstfassung | ABl. 51/1992 |
+| Erlasstitel | 28.06.2022 | 01.07.2022 | geändert | ABl. 26/2022 |
 | Titel 2.1. | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 1a | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 1a | 29.11.2011 | 01.01.2012 | aufgehoben | ABl. 48/2011 |
@@ -780,6 +783,7 @@ ABl. 51/1992
 | § 8 | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
 | § 9 Abs. 2, 1. | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
 | § 9 Abs. 3 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
+| § 10 Abs. 1, 3. | 28.06.2022 | 01.07.2022 | aufgehoben | ABl. 26/2022 |
 | § 10a | 02.12.2008 | 01.01.2009 | eingefügt | ABl. 49/2008 |
 | § 10a Abs. 1 | 02.12.2014 | 01.01.2015 | geändert | ABl. 49/2014 |
 | § 10a Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
@@ -953,6 +957,7 @@ ABl. 51/1992
 | § 50a | 23.10.2001 | 01.01.2002 | eingefügt | ABl. 44/2001 |
 | § 50a Abs. 4 | 11.11.2003 | 01.01.2004 | aufgehoben | ABl. 45/2003 |
 | § 50a Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | ABl. 48/2015 |
+| § 50a Abs. 6 | 28.06.2022 | 01.07.2022 | eingefügt | ABl. 26/2022 |
 | § 50b | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 51 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
 | § 52 Abs. 1 | 23.10.2001 | 01.01.2002 | geändert | ABl. 44/2001 |
