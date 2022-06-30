@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.617"
 title: "Reglement der Justizleitung über Akteneinsicht und Archivierung"
 lang: "de"
-version: "2018-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.617/versions/2587/show_as_json"
+version: "2022-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.617/versions/3218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1795"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über Akteneinsicht und Archivierung
 
-Vom 28.04.2017 (Stand 01.05.2018)
+Vom 28.04.2017 (Stand 01.07.2022)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -196,7 +196,7 @@ beschliesst:
 
 - a) Akten und Entscheide (als Protokollbände mit Register) der Justizleitung und der Aufsichtskommission,
 - b) Akten und Entscheide (als Protokollbände mit Register) der Anwaltskommission,
-- c) das Amtsblatt, das Bundesblatt, die Staatskalender und die Ragionenbücher,
+- c) \* …
 - d) vor Einführung der elektronischen Datenverarbeitung (EDV) geführte Geschäftskontrollen, Kassabücher und Gebührenkontrollen,
 - e) nach Einführung der EDV vorhandene geschäfts- und verwaltungsrelevante Belege,
 - f) Geschäftsberichte der Gerichte,
@@ -334,12 +334,14 @@ Urs Hodel
 | 28.04.2017 | 01.07.2017 | Erlass | Erstfassung | 2017/5-19 |
 | 12.03.2018 | 01.05.2018 | § 33 Abs. 6 | geändert | 2018/3-04 |
 | 12.03.2018 | 01.05.2018 | § 33 Abs. 7 | eingefügt | 2018/3-04 |
+| 18.05.2022 | 01.07.2022 | § 26 Abs. 1, lit. c) | aufgehoben | 2022/12-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.04.2017 | 01.07.2017 | Erstfassung | 2017/5-19 |
+| § 26 Abs. 1, lit. c) | 18.05.2022 | 01.07.2022 | aufgehoben | 2022/12-07 |
 | § 33 Abs. 6 | 12.03.2018 | 01.05.2018 | geändert | 2018/3-04 |
 | § 33 Abs. 7 | 12.03.2018 | 01.05.2018 | eingefügt | 2018/3-04 |
 
