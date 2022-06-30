@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/24192/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.22
 Reglement über das Verfahren zur Bewertung und
 Einreihung der Funktionen des Staatspersonals (BEFR)
-vom 11.06.1991 (Fassung in Kraft getreten am 01.06.2015)
+vom 11.06.1991 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987 über
@@ -37,30 +37,26 @@ Die Kommission ist verwaltungsmässig der Finanzdirektion angegliedert.
 Art. 2
 Zusammensetzung
 1
-Die Kommission setzt sich aus sieben Mitgliedern zusammen, und zwar
-dem Chef des Amtes für Personal und Organisation als Präsidenten, drei Personalvertretern und drei weiteren Personen, die vom Staatsrat bezeichnet
-werden.
+Die Kommission setzt sich aus neun Mitgliedern zusammen, und zwar dem
+Chef des Amtes für Personal und Organisation als Präsidenten, vier Personalvertretern und vier weiteren Personen, die vom Staatsrat bezeichnet werden.
 2
-Die drei Personalvertreter, von denen mindestens zwei Staatsangestellte sein
-müssen, werden ausgewählt:
-a) von der ständigen beratenden Kommission für Personalfragen unter den
-sechs Mitgliedern, die in dieser Kommission das Personal vertreten;
-b) vom Dachverband des Personals öffentlicher Dienste des Kantons Freiburg, und
+Die vier Personalvertreter, von denen mindestens drei Staatsangestellte sein
+müssen, werden im Einvernehmen zwischen den anerkannten Sozialpartnern
+ausgewählt. Kommt keine Einigung zustande, so entscheidet der Staatsrat auf
+Empfehlung seiner Delegation für das Personalwesen.
+3
+Von den vier vom Staatsrat bezeichneten Personen müssen mindestens zwei
+Staatsangestellte sein.
+
 1
 
 Staatspersonal, Bewertung und Einreihung der Funktionen – B
 
 122.72.22
 
-c)
-
-von der Vereinigung der höheren Kader und Magistratspersonen des
-Staates Freiburg Freiburg.
-3
-Von den drei vom Staatsrat bezeichneten Personen müssen mindestens zwei
-Staatsangestellte sein.
-4
 Das Amt für Personal und Organisation führt das Sekretariat der Kommission.
+4
+
 2 Bewertungssystem
 Art. 3
 Beschlussverfahren
@@ -91,6 +87,11 @@ Form und den Inhalt des Auftrags zu erlassen.
 3
 Die Delegation oder der Staatsrat kann die Kommission über die betreffende Direktion beauftragen, die gemeinnützigen Institutionen, deren Gehaltskosten vom Staat subventioniert werden, in Fragen der Funktionsbewertung
 und -einreihung zu beraten.
+Art. 5
+Antrag
+1
+Die Anträge von Mitarbeitern oder Verbänden in Bezug auf die Bewertung
+und Einreihung der Funktionen sind schriftlich an die betreffenden Direktionen zu richten. Sie sind ausreichend zu begründen.
 
 2
 
@@ -98,12 +99,6 @@ Staatspersonal, Bewertung und Einreihung der Funktionen – B
 
 122.72.22
 
-Art. 5
-Antrag
-1
-Die Anträge von Mitarbeitern oder Verbänden in Bezug auf die Bewertung
-und Einreihung der Funktionen sind schriftlich an die betreffenden Direktionen zu richten. Sie sind ausreichend zu begründen.
-2
 Die betreffende Direktion unterbreitet den Antrag mit ihrer Stellungnahme
 der Delegation und der Kommission. Die Kommission prüft den Antrag vorgängig und macht Vorschläge für das weitere Vorgehen. Dabei kann sie sich
 mit den Antragstellerinnen und Antragsteller oder einer Delegation von ihnen
@@ -113,6 +108,8 @@ Die Delegation kann den Antrag mit ihrer Stellungnahme entweder in Form
 eines Auftrags an die Kommission weiterleiten oder ihn mit ihrer Stellungnahme dem Staatsrat vorlegen. Im letzteren Fall beschliesst der Staatsrat, den
 Antrag in Form eines Auftrags an die Kommission weiterzuleiten oder den
 Antrag abzuweisen.
+2
+
 Art. 6
 Bewertung und Kommissionsbericht
 1
@@ -137,6 +134,7 @@ Einreihung
 1
 Der Staatsrat beschliesst gestützt auf den Kommissionsbericht und die Stellungnahme der Delegation über die Beibehaltung oder die Änderung der Einreihung der betreffenden Funktionen oder über ihre erstmalige Einreihung. Er
 ändert gegebenenfalls den Beschluss vom 19. November 1990 über die Einreihung der Funktionen des Staatspersonals.
+
 3
 
 Staatspersonal, Bewertung und Einreihung der Funktionen – B
@@ -200,6 +198,9 @@ Beschluss
 14.11.2002
 08.01.2008
 10.07.2015
+24.05.2022
+24.05.2022
+24.05.2022
 
 Berührtes Element
 Erlass
@@ -217,6 +218,9 @@ Art. 9
 Art. 2
 Art. 9
 Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -234,6 +238,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+totalrevidiert
+geändert
 
 Inkrafttreten
 01.01.1992
@@ -251,6 +258,9 @@ Inkrafttreten
 01.01.2003
 01.01.2008
 01.06.2015
+01.07.2022
+01.07.2022
+01.07.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 302 / d 308
@@ -268,12 +278,18 @@ BL/AGS 1999 f 235 / d 238
 2002_120
 2008_001
 2015_076
+2022_063
+2022_063
+2022_063
 
 Inkrafttreten
 01.01.1992
 29.03.1994
 01.01.2003
 01.06.2015
+01.07.2022
+01.07.2022
+01.07.2022
 01.07.1999
 29.03.1994
 01.07.1999
@@ -291,6 +307,9 @@ BL/AGS 1991 f 302 / d 308
 BL/AGS 1994 f 215 / d 219
 2002_120
 2015_076
+2022_063
+2022_063
+2022_063
 BL/AGS 1999 f 235 / d 238
 BL/AGS 1994 f 215 / d 219
 BL/AGS 1999 f 235 / d 238
@@ -309,6 +328,9 @@ Erlass
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
 Art. 3a
 Art. 4
 Art. 4
@@ -325,6 +347,9 @@ Art. 9
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+totalrevidiert
 geändert
 eingefügt
 geändert
@@ -343,6 +368,9 @@ Beschluss
 29.03.1994
 14.11.2002
 10.07.2015
+24.05.2022
+24.05.2022
+24.05.2022
 29.06.1999
 29.03.1994
 29.06.1999
