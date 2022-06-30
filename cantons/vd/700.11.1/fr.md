@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "700.11.1"
 title: "RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/219215/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/223565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19108"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2018 jusqu'au 30.06.2022 (Actuelle)
-Document généré le : 17.06.2022
+Entrée en vigueur dès le 01.07.2022 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 20.12.2022
 
 RÈGLEMENT
 700.11.1
@@ -1369,16 +1369,13 @@ dispensés d'enquête publique sont soumis à permis de construire.
 Art. 73
 
 Signature, nombre d'exemplaires, transmission du dossier aux autorités 2, 3, 6, 8,
-10
+10, 15
 
-1 Les plans, le questionnaire général et les pièces annexes sont signés par leur auteur, le propriétaire du
+1 Les versions papier des plans, du questionnaire général et des pièces annexes sont signés par leur
 
-fonds et, le cas échéant, par le promettant-acquéreur et le maître de l'ouvrage. Si les circonstances le
-justifient, ces derniers peuvent donner une procuration au mandataire. Celle-ci doit être jointe au
-dossier.
-1bis Le questionnaire général, les questionnaires particuliers et leurs annexes sont saisis par le
-
-requérant ou son mandataire sur le site Internet officiel de la CAMAC.
+auteur, le propriétaire du fonds et, le cas échéant, par le promettant-acquéreur et le maître de l'ouvrage.
+Si les circonstances le justifient, ces derniers peuvent donner une procuration au mandataire. Celle-ci
+doit être jointe au dossier.
 
 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
@@ -1389,29 +1386,43 @@ Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 8
 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
 10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+15 Modifié par le règlement du 18.05.2022 entré en vigueur le 01.07.2022
 10
 2
 
 21
 
-2 Lorsque l'ouvrage n'a pas à être autorisé ou approuvé par l'autorité cantonale, les plans, le
+1bis Le questionnaire général est saisi par le requérant ou son mandataire sur le site officiel de la
 
-questionnaire général et les pièces annexes sont produits en trois exemplaires. La municipalité
-transmet à la CAMAC un exemplaire du dossier complet.
+CAMAC. Les questionnaires particuliers concernés et leurs annexes sont saisis par le requérant ou son
+mandataire via le site de la CAMAC ou sur les sites officiels des services concernés.
+1ter Le requérant ou son mandataire transmet deux exemplaires papier signés de la demande complète
+
+à la commune. Il lui transmet également une version électronique certifiée identique de la demande
+complète.
+
+1quater Le requérant ou son mandataire certifie au moyen d'une formule mise à disposition par le service,
+
+signée et scannée, l'identité de la version électroniques des plans et des pièces annexes à leur version
+papier. En cas de divergence, la version papier fait foi.
+1quinquies La Municipalité contrôle les documents transmis ainsi que l'identité de leur version
+
+électronique.
+
+2 La Municipalité transmet la demande complète à la CAMAC par voie électronique par le biais du
+
+système informatique cantonal dédié.
 3…
-4 Lorsque l'ouvrage doit être autorisé ou approuvé par l'autorité cantonale (art. 113, 120 et 121 de la loi
+4 ...
 
-[A] et annexe II du règlement), il est produit en principe quatre exemplaires supplémentaires des plans et
-
-annexes, les questionnaires particuliers et leurs propres annexes dans le nombre prescrit. La
-municipalité transmet alors à la CAMAC un exemplaire du questionnaire général signé, en principe cinq
-exemplaires complets des plans, les questionnaires particuliers et leurs propres pièces annexes, après
-les avoir contrôlés.
-5 Le délai d'opposition de vingt jours est applicable au département. Celui-ci peut cependant encore
+5 Le délai d'opposition de trente jours est applicable au département. Celui-ci peut cependant encore
 
 formuler des observations ou une opposition avec la communication de la décision cantonale (loi, art.
 110).
-[A] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+6 Le service peut préciser par voie de directive les éléments techniques que la version informatique de
+
+la demande doit respecter, notamment les formats autorisés, la taille maximale des documents livrés
+et la nomenclature.
 
 Art. 73a
 
@@ -1442,6 +1453,14 @@ a) Objets et conditions
 
 mentionnées à l'annexe II au règlement.
 
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+2
+6
+
+22
+
 2 Les conditions générales à l'octroi d'une délégation sont les suivantes :
 
 a.
@@ -1457,14 +1476,6 @@ le plan informatique.
 3 La décision de délégation peut contenir des conditions ou restrictions particulières. Le Conseil d'Etat
 
 établit des directives.
-
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-2
-6
-
-22
 
 Art. 74b
 
@@ -1523,12 +1534,6 @@ Octroi du permis d'implantation ou du permis de construire 2, 6, 8
 
 particulières posées par celles-ci pour l'exécution de l'ouvrage.
 
-3 La municipalité saisit ou transfère électroniquement le permis de construire ou d'implantation sur le
-
-site Internet officiel de la CAMAC ou transmet un double du permis de construire à la CAMAC, en même
-temps qu'elle le communique à celui qui l'a requis.
-4…
-
 10
 2
 6
@@ -1540,6 +1545,12 @@ Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
 
 23
+
+3 La municipalité saisit ou transfère électroniquement le permis de construire ou d'implantation sur le
+
+site Internet officiel de la CAMAC ou transmet un double du permis de construire à la CAMAC, en même
+temps qu'elle le communique à celui qui l'a requis.
+4…
 
 Section II
 Art. 76
@@ -1603,6 +1614,11 @@ b.
 si la construction est conforme aux plans approuvés et aux conditions posées dans le permis de
 construire;
 
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
+
+24
+
 c.
 
 si les travaux extérieurs et intérieurs sont suffisamment achevés pour assurer la sécurité et la santé
@@ -1611,11 +1627,6 @@ des habitants ou des utilisateurs;
 d.
 
 si l'équipement du terrain est réalisé.
-
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
-
-24
 
 2 La municipalité saisit ou transfère électroniquement le permis d'habiter ou d'utiliser sur le site Internet
 
@@ -1670,6 +1681,14 @@ dépend notamment du choix de leur implantation, de leur volume, des matériaux 
 existants et former un ensemble architectural. Des dérogations peuvent être accordées par le
 département si le propriétaire apporte la preuve que les impératifs de l'exploitation agricole le justifient.
 
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+6
+7
+
+25
+
 Art. 84
 
 Constructions ou installations existantes non conformes à l'affectation de la zone
@@ -1678,14 +1697,6 @@ Constructions ou installations existantes non conformes à l'affectation de la z
 1 Les constructions ou installations existantes non conformes à l'affectation de la zone sont soumises
 
 aux dispositions de la législation fédérale et cantonale sur l'aménagement du territoire[A].
-
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-6
-7
-
-25
 
 [A] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
@@ -1725,6 +1736,12 @@ Début des travaux
 l'inscription d'une charge foncière, aucun travail ne peut être entrepris avant que cette inscription ne
 soit effectuée.
 
+10
+
+Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+
+26
+
 Art. 88
 
 …6
@@ -1752,16 +1769,6 @@ Autorisations spéciales cantonales
 
 d'une approbation spéciale de l'autorité cantonale est annexée au présent règlement dont elle fait
 partie intégrante (annexe II).
-
-10
-6
-2
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-
-26
 
 Chapitre VI
 Art. 90
@@ -1814,24 +1821,32 @@ Autorité chargée de l'exécution du règlement 6
 
 1 Le département est chargé de l'exécution du présent règlement.
 
+6
+2
+6
+
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+
+27
+
 Annexes 2, 3, 6, 7, 9
 1. 700.11.1.annexeI
 2. 700.11.1.annexeII
 3. 700.11.1.annexeIII
 
-6
 2
 3
 7
 9
 
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
 Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
 Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
 Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
 
-27
+28
 
 700.11.1.annexeI
 
