@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2021-10-20"
-source: "https://www.lexfind.ch/tolv/210243/fr"
+version: "2022-07-04"
+source: "https://www.lexfind.ch/tolv/219703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'autorisation d'exploitation et la surveillance des
 institutions (RASI)1)
 
 Etat au
-20 octobre 2021
+4 juillet 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19942);
@@ -64,7 +64,7 @@ Catégories
 d'institutions
 1)
 
-Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
 FO 2002 No 63
 2) RS 832.10
 3) RS 812.21
@@ -129,7 +129,6 @@ est attribuée nommément à la personne.
 
 L'institution fournit les données requises pour l'élaboration des statistiques
 fédérales et cantonales ainsi que toutes autres données nécessaires à la
-
 7)
 
 8)
@@ -141,8 +140,9 @@ Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 
 septembre 2015 (FO 2015 N° 37) avec effet au 1er octobre 2015 et A du 20 octobre 2021 (FO
 2021 N° 42) avec effet immédiat
 Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10), A du 25 septembre 2017 (FO 2017 N° 39)
-avec effet au 1er septembre 2017 et A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009, A du 25
+septembre 2017 (FO 2017 N° 39) avec effet au 1 er septembre 2017 et A du 20 octobre 2021
+(FO 2021 N° 42) avec effet immédiat
 
 800.100.01
 politique de santé publique. Les dispositions de la loi fédérale sur la protection
@@ -1711,7 +1711,7 @@ par une sage-femme ou par un homme sage-femme au bénéfice d'une
 Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
 Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 81) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-82) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+82) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
 83) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 84) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013 et modifié par A
 du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
@@ -1794,10 +1794,10 @@ approprié vers l'hôpital.
 
 Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013 et modifié par A
 du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-86) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
+86) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 87) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 88) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-89) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+89) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
 90) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 
 23
@@ -1939,8 +1939,8 @@ laboratoire autorisé dans un autre canton.
 3
 
 La responsabilité du centre de prélèvement est assurée par une personne au
-bénéfice du diplôme fédéral de médecin ou d'un titre de spécialiste délivré par
-la FMH, inscrite dans le registre de sa profession.
+bénéfice du diplôme fédéral de médecine ou d'un titre de spécialiste délivré par
+la FAMH ou la FPH, inscrite dans le registre de sa profession.
 4
 
 Les prélèvements sont exécutés par des professionnels de la santé au sens de
@@ -1952,10 +1952,10 @@ Le centre respecte les bonnes pratiques de laboratoires de microbiologie de
 l’annexe 1, de l’ordonnance fédérale sur les laboratoires de microbiologie, du 29
 avril 2015, notamment en ce qui concerne les locaux, la sécurité, la gestion des
 dossiers des bénéficiaires, les assurances qualités.
-
 92)
 
-Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat et modifié par A du 4
+juillet 2022 (FO 2022 N° 27) avec effet immédiat
 
 25
 
@@ -2021,7 +2021,7 @@ de personnes adultes, âgées, handicapées ou dépendantes, du 10 janvier
 93)
 
 RSN 152.130
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
 95) Teneur selon A du 20 octobre 2021 (FO 2012 N°42) avec effet immédiat
 96) Teneur selon A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
 97) Abrogé par A du 20 octobre 2021 (FO 2012 N°42) avec effet immédiat
