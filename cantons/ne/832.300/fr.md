@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.300"
 title: "Règlement sur le financement des établissements spécialisés"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213450/fr"
+version: "2022-07-04"
+source: "https://www.lexfind.ch/tolv/219706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12348"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le financement des établissements spécialisés
 (RFinES)
 
 État au
-1er janvier 2022
+4 juillet 2022
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
@@ -902,14 +902,14 @@ fixés par la directive.
 
 b) coût par lit neuf
 
-Art. 50 1La valeur de l’infrastructure immobilière prise en compte dans le calcul
-de la prestation journalière loyer, reconvertie en nombre de lits autorisés, ne
-peut excéder le coût plafond par lit neuf fixé par le département.
+Art. 5010) 1La valeur de l’infrastructure immobilière prise en compte dans le
+calcul de la prestation journalière loyer, reconvertie en nombre de lits autorisés,
+ne peut excéder le coût plafond par lit neuf fixé par le département.
 2
 
 Le coût par lit neuf :
 
-a) comprend les CFC 0 à 5, à l’exception du CFC 1 (travaux préparatoires) et
+a) comprend les CFC 0 à 4, à l’exception du CFC 1 (travaux préparatoires) et
 les frais de concours ;
 b) tient compte du respect de l'ensemble des lois et normes en vigueur ;
 c) est indexé à l'indice Mittelland en vigueur des coûts de construction
@@ -933,7 +933,7 @@ d) stationnement
 
 Art. 52 1Le nombre de places de stationnement est calculé selon les exigences
 règlementaires communales et le règlement d’exécution de la loi sur les
-constructions (RELConstr.), du 16 octobre 199610). Les places peuvent être
+constructions (RELConstr.), du 16 octobre 199611). Les places peuvent être
 situées en tout ou partie dans un garage couvert.
 2
 
@@ -941,7 +941,9 @@ Le nombre de places de stationnement surnuméraire est exclu de la valeur de
 l’infrastructure immobilière.
 
 10)
+11)
 
+Teneur selon A du 4 juillet 2022 (FO 2022 No 27) avec effet immédiat
 RSN 720.1
 
 13
@@ -955,9 +957,9 @@ Critères qualitatifs
 (système de
 bonus/malus)
 
-Art. 53 1Les critères qualitatifs ont pour objectif d’adapter la valeur du bâtiment
-en fonction de la qualité de son emplacement, de son environnement direct ou
-de la convivialité de ses espaces collectifs.
+Art. 5312) 1Les critères qualitatifs ont pour objectif d’adapter la valeur du
+bâtiment en fonction de la qualité de son emplacement, de son environnement
+direct ou de la convivialité de ses espaces collectifs.
 L’évaluation qualitative se fait sur la base des critères pondérés suivants
 (système de bonus/malus) :
 2
@@ -972,6 +974,11 @@ e) l’ensoleillement, la vue et les dégagements.
 
 La pondération et la notation des critères qualitatifs sont fixés par directive du
 département.
+4
+
+La prise en compte des critères qualitatifs (application du système de
+bonus/malus) ne peut induire une correction de la valeur du bâtiment de plus de
+15%.
 
 Section 3 : Critères de valorisation de l’infrastructure mobilière
 Critères
@@ -981,12 +988,12 @@ valorisation
 Art. 54 1L’infrastructure mobilière comprend les équipements mobiles
 médicaux, administratifs, informatiques, de transmission et de téléphonie,
 hôteliers, de cuisine et techniques.
+2
+
 Ne sont pas compris dans l’infrastructure mobilière, les équipements
 d’exploitation de la cuisine, de la buanderie et le système d’appel du personnel
 (art. 46), ainsi que les équipements fixes comme les ascenseurs et les
 installations de chauffage.
-2
-
 La valeur de l’infrastructure mobilière est fixée forfaitairement à 16'000 francs
 par lit autorisé.
 3
@@ -1011,6 +1018,14 @@ bénéfices
 Art. 57 1Le bénéfice libre d'attribution d'un ES, après impôts et constitution des
 réserves légales, ne peut pas dépasser l'équivalent d'un demi-salaire annuel de
 direction opérationnelle.
+
+12)
+
+14
+
+Teneur selon A du 4 juillet 2022 (FO 2022 No 27) avec effet immédiat
+
+832.300
 2
 
 Le bénéfice dépassant le montant admis à l'alinéa 1 doit être attribué à des
@@ -1019,12 +1034,8 @@ Contrôle des
 revenus
 a) principe
 
-14
-
 Art. 58 1Les revenus des personnes suivantes doivent respecter les
 dispositions édictées par le département et être soumis au contrôle du service :
-
-832.300
 a) le titulaire de l’autorisation d’exploiter au sens du RASI ;
 b) les membres de la direction opérationnelle ;
 c) les personnes ayant investi dans l'ES ;
@@ -1087,13 +1098,14 @@ Les revenus obtenus dans le cadre de la rémunération des infrastructures
 mobilières et immobilières qui n’ont pas été utilisés durant l’année concernée
 doivent être versés dans un fonds de rénovation, dans un fonds pour le
 renouvellement ou dans un fonds d’amortissement.
-L’ES doit pouvoir justifier en tout temps de l’existence d’un fonds de rénovation,
-de renouvellement ou d’amortissement lié à l’immeuble.
-4
 
 15
 
 832.300
+L’ES doit pouvoir justifier en tout temps de l’existence d’un fonds de rénovation,
+de renouvellement ou d’amortissement lié à l’immeuble.
+4
+
 CHAPITRE 6
 Aides individuelles (EMS et pensions)
 Autorités
@@ -1163,20 +1175,19 @@ Les travaux réalisés sans l’autorisation du département ne sont pas reconnu
 Le département règle les motifs d’exception dans une directive.
 2
 
+16
+
+832.300
 Valeur de la
 prestation
 journalière loyer
 
-16
-
-Art. 67 1Sous réserve de modification de la valeur de l’infrastructure mobilière
-et immobilière, la valeur de la prestation journalière loyer autorisée à être
-facturée par l’EMS ou la pension autorisés avant le 20 octobre 2021 et qui
-
-832.300
-correspond à 85% de la valeur calculée sera augmentée à 90% à l’entrée en
-vigueur du présent règlement pour autant que le plan quinquennal de l’EMS ou
-la pension ait été préavisé favorablement par le département.
+Art. 6713) 1Sous réserve de modification de la valeur de l’infrastructure
+mobilière et immobilière, la valeur de la prestation journalière loyer autorisée à
+être facturée par l’EMS ou la pension autorisés avant le 20 octobre 2021 et qui
+correspond à moins de 90% de la valeur calculée est augmentée à 90% avec
+effet au 1er janvier 2022 pour autant que le plan quinquennal de l’EMS ou la
+pension ait été déposé auprès du département avant le 31 mai 2022.
 2
 
 Sur la base des valeurs transmises au département (art. 66, al. 1), la valeur de
@@ -1230,13 +1241,17 @@ juillet 2018.
 b) l’arrêté fixant la liste et les tarifs des prestations pour les établissements
 médico-sociaux EMS et pensions au bénéfice d'un contrat de prestations au
 sens de la LFinEMS, du 19 juin 2019 :
-Préambule
-(À adapter formellement selon les directives légistiques du SJEN qui sont en
-cours de modification)
+
+13)
+
+Teneur selon A du 4 juillet 2022 (FO 2022 No 27) avec effet immédiat
 
 17
 
 832.300
+Préambule
+(À adapter formellement selon les directives légistiques du SJEN qui sont en
+cours de modification)
 « vu le règlement provisoire d’exécution de la loi sur le financement des
 EMS, du 19 décembre 2012 » devient :
 « vu le règlement sur le financement des établissements spécialisés
@@ -1244,7 +1259,7 @@ EMS, du 19 décembre 2012 » devient :
 Abrogation
 
 Art. 71 1Le règlement provisoire d'exécution de la loi sur le financement des
-établissements médico-sociaux (RELFinEMS) du 19 décembre 201211), est
+établissements médico-sociaux (RELFinEMS) du 19 décembre 201214), est
 abrogé.
 
 Entrée en vigueur
@@ -1260,7 +1275,7 @@ Le présent règlement entre en vigueur le 1er janvier 2022.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-11)
+14)
 
 18
 
