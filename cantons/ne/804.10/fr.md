@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.10"
 title: "Règlement sur les produits thérapeutiques, les pharmacies et les drogueries"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/61987/fr"
+version: "2022-07-04"
+source: "https://www.lexfind.ch/tolv/226205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11711"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur les produits thérapeutiques, les pharmacies et les
 drogueries
 
 Etat au
-er
-1 septembre 2014
+4 juillet 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les médicaments et les dispositifs médicaux (loi sur les
@@ -75,18 +74,12 @@ a) des pharmacies et autres institutions qui fabriquent, distribuent, remettent
 ou administrent des médicaments, des dispositifs médicaux et des
 stupéfiants;
 
-o
-
-FO 2006 N 80
-1)
-RS 812.21
-2)
-RSN 800.1
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 2006 No 80
+1) RS 812.21
+2) RSN 800.1
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -163,20 +156,16 @@ L'autorisation est limitée à cinq ans au maximum.
 
 Son renouvellement doit faire l'objet d'une demande préalable auprès du
 pharmacien cantonal qui procédera à une nouvelle inspection.
-4
-
 L’autorisation, son renouvellement et les inspections y relatives sont soumis à
 émoluments.
+4
+
 4)
 5)
 
 2
 
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
 RS 812.212.1
 
 804.10
@@ -266,11 +255,7 @@ dans le cadre de leur activité.
 
 6)
 
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
 
 3
 
@@ -340,10 +325,10 @@ Seule une pharmacie publique est habilitée à présenter une telle requête.
 L'autorisation est délivrée par le département après inspection. Elle est limitée
 à cinq ans et peut être renouvelée sur la base d'une inspection, au moyen
 d'une demande préalable formulée six mois à l'avance.
-4
-
 L’autorisation, son renouvellement et les inspections y relatives sont soumis à
 émoluments.
+4
+
 Importation de
 Art. 16 1Toute pharmacie publique ou pharmacie d'institution dûment
 médicaments prêts autorisée peut importer en petite quantité, pour un patient donné ou pour les
@@ -433,11 +418,7 @@ LPTh.
 
 8)
 
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
 
 5
 
@@ -510,11 +491,7 @@ nouvelle ordonnance.
 
 6
 
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
 
 804.10
 Remplacement
@@ -639,10 +616,10 @@ pour la "contraception d'urgence".
 
 Lors de la remise des médicaments pour la "contraception d'urgence", ils
 assurent un conseil personnalisé.
-3
-
 L’autorisation du département est délivrée au service de planification familiale
 à condition que:
+3
+
 a) son personnel justifie d'une formation adéquate;
 b) un médecin assure la surveillance de l'activité du service;
 c) il dispose d’un local agencé garantissant la confidentialité des conseils
@@ -670,14 +647,8 @@ délivrée par le département.
 
 8
 
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-er
-er
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
 
 804.10
 2
@@ -810,16 +781,9 @@ d'assurance qualité dans le laboratoire médical (Qualab) sont applicables.
 
 13)
 
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-er
-er
-Introduit par A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-15)
-RS 813.1
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+Introduit par A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1er septembre 2014
+15) RS 813.1
 14)
 
 10
@@ -866,14 +830,19 @@ Décision
 Art. 40 1L'autorisation d'exploitation est délivrée à l'exploitant par le
 département, sur préavis du pharmacien cantonal. Elle mentionne le nom du
 ou des pharmaciens responsables.
-2
-
 L’autorisation d’exploitation et l’inspection y relative sont soumises à
 émoluments.
+2
+
 Durée et
 renouvellement
 
-Art. 41 1L'autorisation est octroyée en principe pour cinq ans.
+Art. 41
+
+1
+
+L'autorisation est octroyée en principe pour cinq ans.
+
 2
 
 Elle est renouvelée automatiquement, pour autant que les conditions de son
@@ -898,11 +867,7 @@ sites électroniques.
 
 16)
 
-er
-
-er
-
-Introduit par A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
+Introduit par A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
 
 11
 
@@ -941,11 +906,46 @@ durant son absence.
 
 Le ou les nom-s du ou des remplaçant-s doit ou doivent être communiqué-s
 au pharmacien cantonal.
+Remplacement du- Art. 44a19) 1Le-la pharmacien-ne responsable peut se faire remplacer par unde la pharmacienune pharmacien-ne autorisé-e à pratiquer sous sa propre responsabilité ou
+ne responsable
+
+autorisé-e à pratiquer sous surveillance, au sens des articles 22 et 22a du
+règlement sur l’exercice des professions médicales universitaires et des autres
+professions de la santé, du 2 mars 1998.
+S’il s’agit d’un-e pharmacien-ne autorisé-e à pratiquer sous surveillance, celuici/celle-ci doit avoir exercé durant au moins trois mois sous la surveillance dude la pharmacien-ne responsable et dans la même officine. La durée du
+remplacement du-de la pharmacien-ne responsable par un-e ou plusieurs
+pharmaciens-nes autorisés-es à pratiquer sous surveillance ne peut excéder
+130 jours par année civile.
+2
+
+3
+
+Si la personne qui remplace doit procéder à des vaccinations ou des
+prélèvements sanguins, elle doit être titulaire des titres et certificats adéquats.
+4
+
+En cas de décès, de maladie grave ou de force majeure du-de la pharmacienne responsable, le département peut autoriser son remplacement par un-e
+titulaire d’une autorisation d’exercer sous surveillance pour une durée de 6
+mois au plus.
+5
+
+Le ou les noms du-de la ou des remplaçant-e-s doit ou doivent être
+communiqués au-à la pharmacien-ne cantonal-e.
 Démission
 
 Art. 45 Tout pharmacien responsable ayant l'intention de quitter son poste en
 avise le pharmacien cantonal au minimum un mois avant son départ.
 
+17)
+
+RS 817.022.104
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
+19) Introduit par A du 4 juillet 2022 (FO 2022 N° 27) avec effet immédiat
+18)
+
+12
+
+804.10
 Mutation dans le
 personnel
 
@@ -988,19 +988,11 @@ garde
 
 Art. 48 Le nom et l'adresse de la pharmacie de service assumant le service
 de garde doivent être affichés à la devanture des pharmacies publiques.
-17)
-18)
 
-12
-
-RS 817.022.104
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-
-804.10
 Section 2: Pharmacies d'hôpitaux et autres institutions
 Autorisations
 
-Art. 4919) 1Les pharmacies d'hôpitaux doivent être au bénéfice d'une
+Art. 4920) 1Les pharmacies d'hôpitaux doivent être au bénéfice d'une
 autorisation d'exploitation délivrée par le département.
 2
 
@@ -1042,6 +1034,13 @@ Elle doit comprendre au minimum:
 a) un local de stockage d'une surface suffisante, bien éclairé et muni d'un
 mobilier permettant un rangement sûr des médicaments; la température du
 local de stockage n'excède pas 25 degrés Celsius;
+20)
+
+Teneur selon A du 19 février 2007 (FO 2007 N° 15)
+
+13
+
+804.10
 b) une armoire frigorifique permettant d'entreposer des médicaments entre 2
 et 8 degrés Celsius;
 c) une armoire de sécurité pour les stupéfiants et les substances pouvant
@@ -1056,7 +1055,6 @@ g) cas échéant, un local permettant de fabriquer et de conditionner des
 médicaments conformément aux Règles des Bonnes Pratiques de
 Fabrication de médicaments en petites quantités en vigueur de la
 pharmacopée.
-
 b) pharmacies
 d'unités
 
@@ -1068,13 +1066,6 @@ A l'intérieur de l'institution, les pharmacies d'unités disposent d'un mobilie
 compris d'un réfrigérateur, permettant un rangement sûr des médicaments,
 d'un matériel adéquat pour la répartition des doses unitaires aux patients ou
 aux pensionnaires et d'une place de travail bien éclairée.
-19)
-
-Teneur selon A du 19 février 2007 (FO 2007 N° 15)
-
-13
-
-804.10
 Procédure de
 qualité
 
@@ -1084,7 +1075,7 @@ médicament, de la prescription médicale à l'administration au patient.
 
 Responsabilité
 
-Art. 5320) 1Toute pharmacie d'hôpital ou d'autre institution doit être placée
+Art. 5321) 1Toute pharmacie d'hôpital ou d'autre institution doit être placée
 sous la responsabilité d'un pharmacien ou d'une pharmacienne, au bénéfice
 d'une autorisation de pratique selon les articles 53 et suivants LS.
 2
@@ -1114,6 +1105,14 @@ pharmaceutique
 Art. 54 1Un contrat d'assistance pharmaceutique comprenant un cahier des
 charges doit être passé entre l'hôpital ou l'institution et le pharmacien ou la
 pharmacienne responsable.
+
+21)
+
+14
+
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+
+804.10
 2
 
 Pour tout hôpital ou institution faisant appel au service d'un pharmacien ou
@@ -1146,24 +1145,13 @@ Demande écrite
 
 Art. 57 Toute personne physique ou morale qui souhaite exploiter une
 droguerie, en reprendre une, transporter la sienne dans d'autres locaux
-
-20)
-
-14
-
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-
-804.10
 adresse sa demande par écrit au département, accompagnée des documents
 suivants:
 a) dénomination de la droguerie et extrait du registre du commerce;
 b) plans de la droguerie;
 c) descriptif des installations;
 d) nom et autorisation du droguiste responsable.
+
 Obligation de
 renseigner
 
@@ -1194,6 +1182,9 @@ fabrication en vigueur de la pharmacopée;
 c) un local ou une zone de stockage des médicaments, cas échéant avec
 une climatisation, permettant de respecter les conditions de conservation
 édictées par la pharmacopée; ce local doit comprendre une armoire
+15
+
+804.10
 frigorifique permettant d'entreposer des médicaments entre 2 et 8 degrés
 Celsius;
 d) un local spécial ou une armoire antifeu destiné à la conservation des
@@ -1214,23 +1205,12 @@ b) la pharmacopée.
 Responsabilité
 d'une droguerie
 
-Art. 6021) 1Toute droguerie est placée sous la responsabilité d'un droguiste
+Art. 6022) 1Toute droguerie est placée sous la responsabilité d'un droguiste
 titulaire du diplôme fédéral.
 2
 
 Un droguiste ne peut assumer la responsabilité de plus d'une droguerie.
 
-21)
-
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-
-15
-
-804.10
 3
 
 Deux droguistes peuvent se partager la responsabilité d'une même droguerie
@@ -1255,10 +1235,10 @@ ou des droguistes responsables.
 
 L'autorisation d'exploitation est intransmissible.
 
-3
-
 L’autorisation d’exploitation et l’inspection y relative sont soumises à
 émoluments.
+3
+
 Durée et
 renouvellement
 
@@ -1279,6 +1259,13 @@ entier sur les portes d'entrée ou à la devanture de la droguerie et sont suivi
 la mention, en toutes lettres, de "droguiste-s responsable-s". Ces noms doivent
 toujours être bien visibles.
 
+22)
+
+16
+
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1er septembre 2014
+
+804.10
 Indépendance du
 droguiste
 responsable
@@ -1317,9 +1304,6 @@ autorisation de pratiquer. Il lui signale également les changements de nom ou
 d'adresse ainsi que toute modification significative de situations
 professionnelles.
 
-16
-
-804.10
 CHAPITRE 5
 Dispositions particulières applicables au sang et autres produits
 sanguins
@@ -1356,6 +1340,9 @@ que d'un descriptif des locaux, des équipements et du système d'assurancequali
 Délivrance de
 l'autorisation
 
+17
+
+804.10
 Art. 71 1L'autorisation est délivrée par le département après inspection par le
 pharmacien cantonal.
 2
@@ -1366,10 +1353,9 @@ L'autorisation est limitée à cinq ans au maximum.
 
 Son renouvellement doit faire l'objet d'une demande préalable auprès du
 pharmacien cantonal qui procédera à une nouvelle inspection.
-4
-
 L’autorisation, son renouvellement et les inspections y relatives sont soumis à
 émoluments.
+4
 
 CHAPITRE 6
 Dispositions particulières concernant l'utilisation des dispositifs
@@ -1377,7 +1363,7 @@ médicaux
 Contrôle cantonal
 
 Art. 72 1Le pharmacien cantonal est l'autorité définie par l'article 24, alinéa 2,
-de l'ordonnance sur les dispositifs médicaux (ODim), du 17 octobre 200122),
+de l'ordonnance sur les dispositifs médicaux (ODim), du 17 octobre 200123),
 pour opérer le contrôle:
 a) du commerce de détail et des points de remise;
 b) de la fabrication artisanale des dispositifs sur mesure, des systèmes et des
@@ -1386,16 +1372,9 @@ unités de traitement.
 
 Les dispositifs médicaux sont définis par l'article premier ODim.
 
-22)
-
-RS 812.213
-
-17
-
-804.10
 Compétences
 
-Art. 7323) 1Pour répondre aux exigences de l'ODim, le pharmacien cantonal
+Art. 7324) 1Pour répondre aux exigences de l'ODim, le pharmacien cantonal
 contrôle notamment:
 a) les techniciens dentistes;
 b) les audioprothésistes;
@@ -1426,6 +1405,16 @@ produits thérapeutiques et collaborer avec les autres services de l'Etat.
 Il peut également collaborer avec les pharmaciens cantonaux des autres
 cantons dans le but d'édicter des directives communes en vue d'harmoniser
 les critères d'inspection.
+
+23)
+24)
+
+18
+
+RS 812.213
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+
+804.10
 Attributions
 
 Art. 75 Afin de vérifier la conformité des produits thérapeutiques aux
@@ -1445,29 +1434,14 @@ e) prendre, au besoin, les mesures immédiates qui s'imposent.
 Section 2: Inspections ordinaires
 Principe
 
-Art. 7624) Le pharmacien cantonal inspecte et contrôle périodiquement les
+Art. 7625) Le pharmacien cantonal inspecte et contrôle périodiquement les
 pharmacies publiques, les pharmacies d'institutions, les drogueries, les lieux
 de stockage du sang et autres produits sanguins labiles, ainsi que les
 fabricants de dispositifs sur mesure.
 
-23)
-24)
-
-18
-
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-er
-er
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-
-804.10
 Périodicité
 
-Art. 7725)
+Art. 7726)
 
 1
 
@@ -1496,13 +1470,23 @@ l'intéressé qui conteste les résultats obtenus peut demander une contreexpert
 
 Si la contre-expertise confirme les conclusions du pharmacien cantonal, celleci est mise à la charge de l'exploitant. Dans le cas contraire, elle incombe à
 l'Etat.
+
+25)
+26)
+
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+
+19
+
+804.10
 Elimination des
 produits
 thérapeutiques
 périmés ou non
 autorisés
 
-Art. 7926) 1L'élimination des produits thérapeutiques par les professionnels de
+Art. 7927) 1L'élimination des produits thérapeutiques par les professionnels de
 la santé doit se faire conformément au droit fédéral sur l'élimination des
 déchets spéciaux.
 2
@@ -1531,25 +1515,8 @@ présenter un calendrier de mesures destiné à remédier aux écarts observés.
 
 En cas de contestation, l'intéressé peut requérir une décision motivée
 susceptible de recours, au sens de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197927).
+administratives (LPJA), du 27 juin 197928).
 
-25)
-
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-er
-er
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-27)
-RSN 152.130
-26)
-
-19
-
-804.10
 Section 3: Inspections extraordinaires
 Principe
 
@@ -1568,11 +1535,11 @@ Art. 82 Les inspections extraordinaires sont soumises au prélèvement
 d'émoluments.
 
 CHAPITRE 8
-Mesures administratives et mesures disciplinaires28)
+Mesures administratives et mesures disciplinaires29)
 Mesures
 administratives
 
-Art. 8329)
+Art. 8330)
 temps:
 
 1
@@ -1584,6 +1551,18 @@ b) si son titulaire manque gravement à ses devoirs professionnels, ou
 c) si la surveillance révèle d'autres manquements graves dans la gestion de
 l'entreprise, de l'institution ou du commerce ou dans la qualité des
 prestations offertes.
+
+27)
+
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+RSN 152.130
+29) Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
+30) Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
+28)
+
+20
+
+804.10
 2
 
 L'article 123 LS est en outre applicable en cas de violation du présent
@@ -1591,7 +1570,7 @@ règlement.
 Mesures
 disciplinaires
 
-Art. 83a30) L'article 123b LS est applicable en cas de violation du présent
+Art. 83a31) L'article 123b LS est applicable en cas de violation du présent
 règlement.
 
 CHAPITRE 9
@@ -1628,17 +1607,6 @@ Si les conditions exigées par les législations fédérale et cantonale sont d�
 remplies au 31 décembre 2006, l'autorisation pourra être octroyée d'office,
 contre émolument.
 
-28)
-
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-30)
-Introduit selon A du 9 mars 2009 (FO 2009 N° 10)
-29)
-
-20
-
-804.10
 2
 
 Passé ce délai, la fabrication n'est plus autorisée et toute requête sera
@@ -1660,45 +1628,40 @@ jusqu'au 31 décembre 2006 conformément à l'article 95, alinéa 5, LPTh.
 
 Abrogation
 
-Art. 8831) Sont abrogés dès l'entrée en vigueur du présent règlement:
+Art. 8832) Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement sur l'exploitation des pharmacies, la fabrication et le commerce
-des agents thérapeutiques, du 15 février 198432);
-b) le règlement sur l'exploitation des drogueries, du 4 mai 198833);
+des agents thérapeutiques, du 15 février 198433);
+b) le règlement sur l'exploitation des drogueries, du 4 mai 198834);
 c) la liste des médicaments qui peuvent être vendus dans les dépôts de
-médicaments, du 4 juillet 198434);
+médicaments, du 4 juillet 198435);
 d) l’arrêté sur l'interdiction de certains médicaments amaigrissants, du 9
-janvier 199135).
+janvier 199136).
+31)
 
+Introduit selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
+Teneur selon A du 1er septembre 2014 (FO 2014 N° 36) avec effet au 1 er septembre 2014
+33) RLN X 126
+34) RLN XIII 323
+35) RLN X 317
+36) RLN XV 323
+32)
+
+21
+
+804.10
 Entrée en vigueur
 
 Art. 89
+2
 
 1
 
 Le présent règlement entre en vigueur le 1er janvier 2007.
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-31)
-
-er
-
-er
-
-Teneur selon A du 1 septembre 2014 (FO 2014 N° 36) avec effet au 1 septembre 2014
-RLN X 126
-33)
-RLN XIII 323
-34)
-RLN X 317
-35)
-RLN XV 323
-32)
-
-21
+22
 
 804.10
 REGLEMENT SUR LES PRODUITS
@@ -1803,7 +1766,7 @@ c) par les services de planification familiale .................................
 Médicaments délivrés en vrac ............................................................
 31
 
-22
+23
 
 804.10
 Section 4
@@ -1844,6 +1807,8 @@ Indépendance du pharmacien responsable ........................................
 43
 Présence d'un pharmacien .................................................................
 44
+Remplacement du-de la pharmacien-ne responsable..........................
+44a
 Démission ..........................................................................................
 45
 Mutation dans le personnel ................................................................
@@ -1912,7 +1877,7 @@ Conditions d'octroi de l'autorisation ..........................................
 Délivrance de l'autorisation ................................................................
 71
 
-23
+24
 
 804.10
 CHAPITRE 6 Dispositions particulières concernant
@@ -1973,4 +1938,4 @@ Abrogation .....................................................................
 Entrée en vigueur ...............................................................................
 89
 
-24
+25
