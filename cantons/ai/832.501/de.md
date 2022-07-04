@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211404/de"
+version: "2022-07-05"
+source: "https://www.lexfind.ch/tolv/219607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 individuelle Prämienverbilligung in der
 Krankenversicherung *
 (StKB IPV)
-vom 2. April 1996 (Stand 1. Januar 2022)
+vom 2. April 1996 (Stand 5. Juli 2022)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März
 1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung
@@ -224,18 +224,21 @@ umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen
 mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
 1
 
-Bezüger von Ergänzungsleistungen erhalten den tiefsten der folgenden Beträge: *
+Bezüger von Ergänzungsleistungen haben keinen Anspruch auf Prämienverbilligung nach diesem Standeskommissionsbeschluss. Die von der
+Kantonalen Ausgleichskasse verfügten Ergänzungsleistungen beinhalten
+bereits eine Prämienpauschale für die Krankenversicherung.
 2
 
+Die Ausgleichskasse meldet dem Gesundheits- und Sozialdepartement monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienpauschale für die Krankenversicherung. Das Gesundheits- und Sozialdepartement fungiert bei Bezügern von Ergänzungsleistungen als Zahlstelle und
+überweist insbesondere die von der Ausgleichskasse verfügten Prämienpauschalen für die Krankenversicherung an die zuständigen Krankenversicherer. *
 a*
 b*
 c*
 
-Betrag der jährlichen Ergänzungsleistungen;
-Betrag der regionalen Durchschnittsprämie;
-Betrag der tatsächlichen Prämie für die obligatorische Krankenversicherung.
+…
+…
+…
 
-Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung.
 Bezüger von Sozialhilfe erhalten die volle Richtprämie, jedoch maximal
 die tatsächliche Prämie. Das Sozialamt meldet der zuständigen Amtsstelle
 jährlich die Bezüger von Sozialhilfeleistungen. *
@@ -252,7 +255,6 @@ Keinen Anspruch auf Prämienverbilligung haben:
 a)
 b)
 c)
-d)
 
 Angehörige eines nicht in Art. 65a KVG aufgeführten Staates, deren
 Aufenthaltsbewilligung weniger als 12 Monate gültig ist;
@@ -262,14 +264,15 @@ Verhältnisse nicht bekannt sind;
 Personen, bei welchen Familienmitglieder oder Dritte vollständig für
 den Lebensunterhalt aufkommen. Ausgenommen bleiben Personen
 gemäss Art. 6 Abs. 2;
-Asylsuchende und vorläufig aufgenommene Personen ohne Flüchtlingsstatus, solange sie Sozialhilfe beziehen oder in einer kantonalen
-Unterkunft wohnen.
-
 5
 
 832.501
+d)
 
 Kanton Appenzell Innerrhoden
+
+Asylsuchende und vorläufig aufgenommene Personen ohne Flüchtlingsstatus, solange sie Sozialhilfe beziehen oder in einer kantonalen
+Unterkunft wohnen.
 
 Bei Personen mit einer Änderung des Zivilstandes im Vorjahr und bei Erwachsenen, deren massgebendes Gesamteinkommen im Vorvorjahr des
 Anspruchsjahres unter Fr. 12'000.-- lag, wird für die Ermittlung des massgebenden Gesamteinkommens auf die rechtskräftige definitive Steuerveranlagung für das Vorjahr gewartet und der Anspruch auf dieser Grundlage berechnet.
@@ -1838,6 +1841,46 @@ geändert
 
 2021-38
 
+05.07.2022
+
+05.07.2022
+
+Art. 6 Abs. 2
+
+geändert
+
+2022-26
+
+05.07.2022
+
+05.07.2022
+
+Art. 6 Abs. 2, a
+
+aufgehoben
+
+2022-26
+
+05.07.2022
+
+05.07.2022
+
+Art. 6 Abs. 2, b
+
+aufgehoben
+
+2022-26
+
+05.07.2022
+
+05.07.2022
+
+Art. 6 Abs. 2, c
+
+aufgehoben
+
+2022-26
+
 14
 
 832.501
@@ -2371,6 +2414,16 @@ geändert
 
 2021-38
 
+Art. 6 Abs. 2
+
+05.07.2022
+
+05.07.2022
+
+geändert
+
+2022-26
+
 Art. 6 Abs. 2, a
 
 17.11.2020
@@ -2380,6 +2433,16 @@ Art. 6 Abs. 2, a
 eingefügt
 
 2020-45
+
+Art. 6 Abs. 2, a
+
+05.07.2022
+
+05.07.2022
+
+aufgehoben
+
+2022-26
 
 Art. 6 Abs. 2, b
 
@@ -2391,6 +2454,16 @@ eingefügt
 
 2020-45
 
+Art. 6 Abs. 2, b
+
+05.07.2022
+
+05.07.2022
+
+aufgehoben
+
+2022-26
+
 Art. 6 Abs. 2, c
 
 17.11.2020
@@ -2400,6 +2473,16 @@ Art. 6 Abs. 2, c
 eingefügt
 
 2020-45
+
+Art. 6 Abs. 2, c
+
+05.07.2022
+
+05.07.2022
+
+aufgehoben
+
+2022-26
 
 Art. 6 Abs. 2bis
 
@@ -2481,6 +2564,21 @@ geändert
 
 -
 
+16
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 10
 
 14.08.2006
@@ -2520,21 +2618,6 @@ Art. 11
 geändert
 
 -
-
-16
-
-832.501
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 11a
 
@@ -2836,46 +2919,6 @@ geändert
 
 -
 
-Art. A1-1
-
-26.11.2013
-
-26.11.2013
-
-geändert
-
--
-
-Art. A1-1
-
-28.01.2014
-
-28.01.2014
-
-geändert
-
--
-
-Art. A1-1
-
-16.12.2014
-
-16.12.2014
-
-geändert
-
--
-
-Art. A1-1
-
-24.03.2015
-
-24.03.2015
-
-geändert
-
--
-
 17
 
 832.501
@@ -2891,6 +2934,46 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. A1-1
+
+26.11.2013
+
+26.11.2013
+
+geändert
+
+-
+
+Art. A1-1
+
+28.01.2014
+
+28.01.2014
+
+geändert
+
+-
+
+Art. A1-1
+
+16.12.2014
+
+16.12.2014
+
+geändert
+
+-
+
+Art. A1-1
+
+24.03.2015
+
+24.03.2015
+
+geändert
+
+-
 
 Art. A1-1
 
@@ -3115,6 +3198,21 @@ geändert
 
 2020-45
 
+18
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. A1-1 Abs. 1,
 1., c)
 
@@ -3147,21 +3245,6 @@ Art. A1-1 Abs. 1,
 geändert
 
 2020-45
-
-18
-
-832.501
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. A1-1 Abs. 1,
 2., b)
