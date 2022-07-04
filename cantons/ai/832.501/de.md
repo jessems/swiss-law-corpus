@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/2073/show_as_json"
+version: "2022-07-05"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/2074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der K
 
 (StKB IPV)
 
-vom 02.04.1996 (Stand 01.01.2022)
+vom 02.04.1996 (Stand 05.07.2022)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -107,13 +107,13 @@ beschliesst:
 
 <sup>1</sup> Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
 
-<sup>2</sup> Bezüger von Ergänzungsleistungen erhalten den tiefsten der folgenden Beträge: \*
+<sup>2</sup> Bezüger von Ergänzungsleistungen haben keinen Anspruch auf Prämienverbilligung nach diesem Standeskommissionsbeschluss. Die von der Kantonalen Ausgleichskasse verfügten Ergänzungsleistungen beinhalten bereits eine Prämienpauschale für die Krankenversicherung.
 
-- a \* Betrag der jährlichen Ergänzungsleistungen;
-- b \* Betrag der regionalen Durchschnittsprämie;
-- c \* Betrag der tatsächlichen Prämie für die obligatorische Krankenversicherung.
+Die Ausgleichskasse meldet dem Gesundheits- und Sozialdepartement monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienpauschale für die Krankenversicherung. Das Gesundheits- und Sozialdepartement fungiert bei Bezügern von Ergänzungsleistungen als Zahlstelle und überweist insbesondere die von der Ausgleichskasse verfügten Prämienpauschalen für die Krankenversicherung an die zuständigen Krankenversicherer. \*
 
-Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung.
+- a \* …
+- b \* …
+- c \* …
 
 <sup>2<sup>bis</sup></sup> Bezüger von Sozialhilfe erhalten die volle Richtprämie, jedoch maximal die tatsächliche Prämie. Das Sozialamt meldet der zuständigen Amtsstelle jährlich die Bezüger von Sozialhilfeleistungen. \*
 
@@ -365,6 +365,10 @@ cGS -
 | 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, 1., a) | geändert | 2021-38 |
 | 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, 1., b) | geändert | 2021-38 |
 | 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, 1., c) | geändert | 2021-38 |
+| 05.07.2022 | 05.07.2022 | Art. 6 Abs. 2 | geändert | 2022-26 |
+| 05.07.2022 | 05.07.2022 | Art. 6 Abs. 2, a | aufgehoben | 2022-26 |
+| 05.07.2022 | 05.07.2022 | Art. 6 Abs. 2, b | aufgehoben | 2022-26 |
+| 05.07.2022 | 05.07.2022 | Art. 6 Abs. 2, c | aufgehoben | 2022-26 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -420,9 +424,13 @@ cGS -
 | Art. 6 | 08.05.2018 | 01.01.2018 | geändert | - |
 | Art. 6 Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. 6 Abs. 2 | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
+| Art. 6 Abs. 2 | 05.07.2022 | 05.07.2022 | geändert | 2022-26 |
 | Art. 6 Abs. 2, a | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
+| Art. 6 Abs. 2, a | 05.07.2022 | 05.07.2022 | aufgehoben | 2022-26 |
 | Art. 6 Abs. 2, b | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
+| Art. 6 Abs. 2, b | 05.07.2022 | 05.07.2022 | aufgehoben | 2022-26 |
 | Art. 6 Abs. 2, c | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
+| Art. 6 Abs. 2, c | 05.07.2022 | 05.07.2022 | aufgehoben | 2022-26 |
 | Art. 6 Abs. 2<sup>bis</sup> | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
 | Art. 6a | 28.05.2002 | 01.06.2002 | eingefügt | - |
 | Art. 6a | 30.08.2005 | 30.08.2005 | Titel geändert | - |
