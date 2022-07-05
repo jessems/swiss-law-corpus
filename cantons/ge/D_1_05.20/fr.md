@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.20"
 title: "Règlement sur la trésorerie de l'Etat"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218356/fr"
+version: "2022-07-06"
+source: "https://www.lexfind.ch/tolv/219571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.20: Règlement sur la trésorerie de l'Etat (RTE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 6 juillet 2022
 
 Règlement sur la trésorerie de
 l'Etat
@@ -119,7 +119,7 @@ b) la part maximale de la dette à court terme;
 c) la part maximale de la dette à taux variable.
 3 La trésorerie générale actualise annuellement, dans le cadre du maintien de son système de contrôle interne,
 la stratégie en matière de gestion des placements et la soumet pour approbation au conseiller d’Etat chargé du
-département des finances et des ressources humaines (1).
+département des finances et des ressources humaines(1).
 Art. 9
 Plan de trésorerie
 1 La trésorerie générale établit un plan de trésorerie prévisionnel pour l'exercice budgétaire.
@@ -214,16 +214,22 @@ Gestion centralisée des liquidités d’entités tierces
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 1 05.20: Règlement sur la trésorerie de l'Etat (RTE)
+Art. 18
+
 Périmètre de la gestion centralisée des liquidités d’entités tierces
-Entités
+Gestion centralisée obligatoire(2)
 1 La gestion centralisée des liquidités d’entités tierces s'applique obligatoirement :
 a) aux entités au bénéfice d'une indemnité supérieure à 8 millions de francs. Une disposition du contrat de
 prestations le prévoit explicitement;
 b) aux entités qui ont obtenu de l'Etat un capital de dotation initial supérieur à 5 millions de francs.
 2 Demeurent réservés les cas de participation financière partielle de l’Etat, par le biais de subventions ou de
 capitaux de dotation, à des projets de construction.
-3 Les entités au bénéfice d'une indemnité inférieure à 8 millions de francs peuvent adhérer à la gestion
-centralisée des liquidités sur proposition de leur département de tutelle et sur décision de la trésorerie générale.
+Gestion centralisée facultative
+3 Peuvent adhérer à la gestion centralisée des liquidités sur proposition de leur département de tutelle et sur
+décision de la trésorerie générale :
+a) les entités au bénéfice d'une indemnité inférieure à 8 millions de francs;
+b) les fonds intercommunaux institués par une loi cantonale, pour autant qu'ils ne deviennent pas débiteurs
+du système de gestion centralisée.(2)
 Activités
 4 La gestion centralisée des liquidités d’entités tierces s'applique aux flux monétaires de l’entité, en particulier
 et obligatoirement à ceux en lien avec les indemnités de fonctionnement ou les subventions d'investissement
@@ -234,8 +240,6 @@ serait assuré par l'entité elle-même ou par le biais d'un tiers autre que l'E
 b) aux fonds affectés par un tiers ou par l'entité, pour un projet d'investissement ou un autre usage, sur une
 base annuelle et à condition que l'affectation soit décidée avant la réception de ces fonds;
 c) aux dépôts de garantie ou de caution.
-Art. 18
-
 Art. 19
 Modalités de la gestion centralisée des liquidités d’entités tierces
 1 La trésorerie générale édicte les modalités de gestion, ainsi que les modèles de conventions tripartites entre
@@ -274,18 +278,14 @@ ou responsable et procède périodiquement à la facturation des intérêts et a
 générale.
 
 Chapitre V
-Art. 23
 
 Conservation de titres, papiers-valeur et contrats
-
-Titres et participations
-
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 1 05.20: Règlement sur la trésorerie de l'Etat (RTE)
-1 La
-
-trésorerie générale tient à jour l’inventaire des titres cotés et non cotés composant le patrimoine
+Art. 23
+Titres et participations
+1 La trésorerie générale tient à jour l’inventaire des titres cotés et non cotés composant le patrimoine
 administratif et financier. Elle évalue annuellement ses participations permanentes et non permanentes,
 contrôle l'encaissement des dividendes y attachés et récupère l'impôt anticipé.
 2 Les départements transmettent à la trésorerie générale, par le biais de leur direction financière, les documents
@@ -326,6 +326,7 @@ D 1 05.20 R sur la trésorerie de l’Etat
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/d,
 7/2, 8/3, 10/3, 19/1, 22/3)
+2. n.t. : 18/1 (sous-note), 18/3
 
 Date
 d'adoption
@@ -340,5 +341,9 @@ vigueur
 04.09.2018
 
 04.09.2018
+
+29.06.2022
+
+06.07.2022
 
 Source SILGENEVE PUBLIC, 5
