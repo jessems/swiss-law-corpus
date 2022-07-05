@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2021-12-22"
-source: "https://www.lexfind.ch/tolv/218168/fr"
+version: "2022-07-06"
+source: "https://www.lexfind.ch/tolv/219583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 décembre 2021
+Dernières modifications au 6 juillet 2022
 
 Règlement sur les commissions
 officielles
@@ -53,7 +53,7 @@ h) la commission consultative de la solidarité internationale.(53)
 Art. 3(44) Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
 a) la commission consultative de l'école inclusive;
-b) la commission cantonale de la petite enfance;
+b) la plateforme pour l'accueil préscolaire;(62)
 c) le conseil interprofessionnel pour la formation;
 d) le groupe pour le développement de la politique de formation continue à des fins professionnelles;
 e) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle;
@@ -102,14 +102,14 @@ x) la commission consultative en matière d'addictions;(58)
 y) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(58)
 z) la commission consultative chargée d’évaluer les formations des psychologues; (58)
-aa) la commission de surveillance des professions de la santé et des droits des patients;(58)
+aa) la commission de surveillance des professions de la santé et des droits des patients; (58)
 bb) la commission chargée de statuer sur les demandes de levée du secret professionnel; (58)
 cc) la commission de surveillance en matière d’assistance au suicide;(58)
 dd) la commission cantonale d’éthique de la recherche;(58)
 ee) la commission de contrôle du fonds des épizooties;(58)
-ff) la commission consultative en matière de gestion des chiens; (58)
+ff) la commission consultative en matière de gestion des chiens;(58)
 gg) la commission cantonale pour la protection des animaux;(58)
-hh) la commission cantonale pour les expériences sur les animaux; (58)
+hh) la commission cantonale pour les expériences sur les animaux;(58)
 ii) la commission cantonale d’évaluation des équipements médico-techniques lourds.(58)
 Art. 5(44) Département du territoire
 Dépendent du département du territoire :
@@ -133,7 +133,7 @@ m) la commission des monuments, de la nature et des sites;
 n) la commission cantonale de nomenclature;
 o) la commission de gestion globale des déchets;
 p) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
-q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog; (61)
+q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog;(61)
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
@@ -325,7 +325,7 @@ b) pour les membres, à raison de 65 francs par heure.
 par heure :
 a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
 b) chambre des architectes et des ingénieurs;(36)
-c) commission de surveillance des professions de la santé et des droits des patients.(36)
+c) commission de surveillance des professions de la santé et des droits des patients. (36)
 4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
 Source SILGENEVE PUBLIC, 5
@@ -346,11 +346,11 @@ sur la base d'un mandat.(21)
 9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité
 sont rémunérés à raison de 200 francs par heure.(25)
 10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de
-65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent.(37)
+65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent. (37)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
 12 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée.(45)
+commission au secrétariat général du département auquel la commission est rattachée. (45)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -360,7 +360,7 @@ base d’un décompte détaillé dûment établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect
 du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12(48).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (48).
 Art. 26
 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont
@@ -674,9 +674,12 @@ Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 61. n.t. : 5/q
+62. n.t. : 3/b
 
 15.12.2021
+29.06.2022
 
 22.12.2021
+06.07.2022
 
 Source SILGENEVE PUBLIC, 9
