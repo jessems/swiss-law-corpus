@@ -1,31 +1,32 @@
 ---
 jurisdiction: "GE"
 number: "B 5 05.13"
-title: "Règlement sur le télétravail"
+title: "Règlement sur le télétravail dans l'administration cantonale"
 lang: "fr"
-version: "2019-07-24"
-source: "https://www.lexfind.ch/tolv/218237/fr"
+version: "2022-07-06"
+source: "https://www.lexfind.ch/tolv/219570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31859"
 format: "pdf"
 ---
 
-rsGE B 5 05.13: Règlement sur le télétravail (RTt)
+rsGE B 5 05.13: Règlement sur le télétravail dans l'administration cantonale (RTAC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 juillet 2019
+Refonte
 
-Règlement sur le télétravail
-(RTt)
+Règlement sur le télétravail dans
+l'administration cantonale
+(RTAC)
 
 B 5 05.13
 
-du 30 juin 2010
-(Entrée en vigueur : 8 juillet 2010)
+du 29 juin 2022
+(Entrée en vigueur : 6 juillet 2022)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 2 et 2A, lettre d, de la loi générale relative au personnel de l’administration cantonale, du pouvoir
-judiciaire et des établissements publics médicaux, du 4 décembre 1997,
+vu les articles 2 et 2A, alinéa 1, lettre d, de la loi générale relative au personnel de l’administration cantonale,
+du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997,
 arrête :
 
 Chapitre I
@@ -34,206 +35,210 @@ Dispositions générales
 
 Art. 1
 But et champ d'application
-1 Le présent règlement fixe les principes de l'organisation du télétravail dans l'administration cantonale.
-2 Le télétravail est ouvert aux fonctionnaires, employés, auxiliaires et agents spécialisés.
+1 Le présent règlement a pour but de déterminer les conditions auxquelles le télétravail peut être effectué dans
+l'administration cantonale.
+2 Les fonctionnaires, les employées et employés, les auxiliaires payés au mois, les agentes et agents
+spécialisés, ainsi que les collaboratrices et collaborateurs personnels d'une conseillère ou d'un conseiller d'Etat,
+peuvent télétravailler aux conditions du présent règlement.
+3 Dans des cas exceptionnels, les auxiliaires payés à l'heure, les stagiaires ainsi que les apprenties et apprentis
+peuvent télétravailler.
 Art. 2
-Définition
-1 Le télétravail consiste à effectuer régulièrement, en principe à domicile, par l'intermédiaire des technologies
-de l'information, le travail qui est normalement réalisé dans les locaux de l'Etat (ci-après : lieu de service
-ordinaire).(1)
-2 Le télétravail est, en règle générale, alterné, c'est-à-dire qu'il s'effectue en alternance avec le travail au lieu de
-service ordinaire.
-3 D'autres formes de télétravail peuvent être autorisées à titre exceptionnel, comme par exemple le télétravail
-nomade (sans place de travail fixe) ou le télétravail intégral (exclusivement en dehors des locaux de l'Etat).
-4 La loi fédérale sur le travail à domicile, du 20 mars 1981, n'est pas applicable en matière de télétravail.
-Art. 3
-Statut
-1 Le passage au télétravail n'affecte pas le statut du télétravailleur.
-2 En particulier, les dispositions relatives aux conditions de travail et au traitement restent applicables, sous
-réserve du présent règlement.
+Définitions
+1 Le télétravail consiste à effectuer en dehors des locaux de l'administration cantonale le travail qui est
+normalement exécuté au lieu de travail, en principe au moyen de services et outils numériques.
+2 Le travail inhérent à la fonction exécuté habituellement en dehors des locaux de l'administration cantonale,
+ainsi que le travail des membres du personnel du corps enseignant exécuté hors de la présence des élèves,
+ne sont pas considérés comme du télétravail.
 
 Chapitre II
 
-Principes de bases
+Principes généraux
 
-Art. 4
+Art. 3
 Caractère volontaire et réversible
-1 Le télétravail revêt un caractère volontaire de la part du télétravailleur comme de l'employeur.
-2 Si le télétravail ne fait pas partie du descriptif initial du poste, le passage au télétravail est réversible. Le
-télétravail peut prendre fin dans un délai de 15 jours pour la fin d'une semaine au début du télétravail, de 1 mois
-pour la fin d'un mois pendant la première année du télétravail et de 3 mois pour la fin d'un mois par la suite. Le
-préavis peut être donné soit par le télétravailleur, soit par le supérieur hiérarchique. L'arrêt immédiat en
-présence de justes motifs est réservé.
-3 Une panne technique, notamment l'interruption persistante de la connexion à Internet ou au réseau de l'Etat,
-peut constituer un juste motif d'arrêt, au moins temporaire, du télétravail. (1)
-4 Il n'existe aucun droit au télétravail et le principe du télétravail n'est pas un droit acquis.
+1 Le télétravail est effectué après accord entre le membre du personnel et sa hiérarchie.
+2 Il n'existe pas de droit au télétravail.
+3 Le membre du personnel qui télétravaille n'a pas un droit acquis à ce mode de travail.
+4 L'employeur peut imposer le télétravail dans des cas exceptionnels.
+Art. 4
+Taux de télétravail et répartition
+1 Le télétravail est au maximum de 40% du taux d'activité.
+2 Dans des cas exceptionnels, le télétravail peut dépasser ce taux pour une période limitée.
+3 Le télétravail est effectué en alternance avec le travail au lieu de travail.
 Art. 5
-Conditions
-Le télétravail s'applique aux activités qui s'accommodent d'un degré élevé d'autonomie et d'une gestion par
-objectifs. Les conditions suivantes doivent en outre être remplies et maintenues cumulativement :
-a) la présence physique au lieu de service ordinaire, ainsi que le contact direct avec la hiérarchie, les
-collègues, le public ou autres interlocuteurs ne sont pas requis en permanence;
-Source SILGENEVE PUBLIC, 1
-
-rsGE B 5 05.13: Règlement sur le télétravail (RTt)
-b) les résultats du travail réalisé sont mesurables facilement et de manière objective;
-c) l'investissement technique et organisationnel répondent au principe de proportionnalité;
-d) le taux d'occupation ordinaire de la personne candidate au télétravail est supérieur ou égal à 50%.
-Art. 6
-Conduite et contrôle du personnel
-1 Des objectifs de travail concrets, à atteindre durant une période déterminée, sont définis. Le supérieur
-hiérarchique vérifie régulièrement leur degré de réalisation.
-2 Le supérieur hiérarchique peut exclure en tout temps certaines tâches du télétravail.
+Loi fédérale sur le travail à domicile
+La loi fédérale sur le travail à domicile, du 20 mars 1981, n'est pas applicable au télétravail.
 
 Chapitre III
+Art. 6
 
-Procédure et organisation
+Conditions, organisation et accord
 
-Art. 7(2)
-Procédure
-Le télétravail est autorisé, au cas par cas, par le secrétaire général du département concerné, sur proposition
-du supérieur hiérarchique. Le préavis positif de l’office cantonal des systèmes d’information et du numérique (5)
-est requis.
+Conditions
+Source SILGENEVE PUBLIC, 1
+
+rsGE B 5 05.13: Règlement sur le télétravail dans l'administration cantonale (RTAC)
+En principe, la hiérarchie peut accepter que le membre du personnel télétravaille si les conditions cumulatives
+suivantes sont remplies :
+a) les prestations aux administrées et aux administrés sont garanties;
+b) le télétravail ne perturbe pas le bon fonctionnement du service;
+c) la présence du membre du personnel à son lieu de travail n’est pas requise en permanence;
+d) les prestations du membre du personnel peuvent être exécutées en télétravail;
+e) les résultats des prestations effectuées en télétravail sont objectivement mesurables;
+f) l’investissement technologique et organisationnel n'est pas disproportionné au regard des prestations à
+effectuer en télétravail;
+g) l'espace de télétravail du membre du personnel est conforme aux exigences fixées aux articles 12 et 17.
+Art. 7
+Devoirs de la hiérarchie
+1 La hiérarchie s'assure que :
+a) les prestations du service sont garanties;
+b) la cohésion de l'équipe est préservée et les mesures nécessaires pour prévenir l’isolement du membre du
+personnel en télétravail sont prises.
+2 La hiérarchie informe le membre du personnel de la politique de l'administration cantonale en matière de santé
+et de sécurité au travail, en particulier des dispositions légales et des risques de surmenage liés à
+l'hyperconnexion.
 Art. 8
-Convention de télétravail
-1 Les modalités du télétravail sont fixées par un accord écrit entre la personne concernée, son supérieur
-hiérarchique et le responsable des ressources humaines du département.
-2 La convention porte en particulier sur les missions faisant l'objet du télétravail, la durée du télétravail, sa
-répartition, la fréquence des contacts entre le télétravailleur et son supérieur hiérarchique, ainsi que sur les
-aspects de confidentialité absolue.(1)
-3 L’office cantonal des systèmes d'information et du numérique (5), en concertation avec l'office du personnel de
-l'Etat, établit les directives qui fixent notamment les moyens et modalités techniques.(1)
-Art. 9(1)
-Part du télétravail
-1 La part du télétravail est d'au minimum une journée non fractionnée par semaine.
-2 La part du télétravail alterné ne peut dépasser 50% du temps de travail ordinaire. Pour les autres formes de
-télétravail, le département définit le pourcentage maximal en accord avec le supérieur hiérarchique.
-3 Les cadres ayant des responsabilités hiérarchiques peuvent exceptionnellement recourir au télétravail. Dans
-leur cas, le télétravail ne dépasse pas, en principe, une journée par semaine.
-Art. 10
-Répartition
-1 Le supérieur hiérarchique peut fixer la présence au lieu de service ordinaire pour des journées ou demijournées définies.
-2 Il peut demander la présence au lieu de service ordinaire à l'occasion de séances ponctuelles, pour des cours
-de formation ou pour pallier l'absence d'un collègue.
-Art. 11
-Horaire de travail(6)
-1 Le télétravailleur reste soumis à son type d’horaires et aux modalités y relatives. (6)
-2 Le travail de nuit et le travail du dimanche sont à éviter. Ils ne donnent lieu à aucune indemnité ni compensation
-en temps. Le télétravailleur est réputé accomplir le télétravail pendant l’horaire ordinaire, les jours ouvrables
-durant lesquels il ne se rend pas sur son lieu de service ordinaire.(6)
+Accord écrit
+1 Le télétravail fait l'objet d'un accord écrit entre le membre du personnel et sa hiérarchie.
+2 Aucun accord écrit n'est nécessaire lorsque, d'entente avec la hiérarchie, le membre du personnel télétravaille
+à titre exceptionnel.
+3 L'accord définit, notamment, le lieu principal du télétravail, le taux de télétravail, sa répartition ainsi que les
+services et outils numériques utilisés.
+4 Le membre du personnel et sa hiérarchie discutent chaque année de la poursuite du télétravail.
+5 Le membre du personnel ou sa hiérarchie peut, en tout temps et par écrit, mettre un terme à l'accord dans le
+respect du préavis convenu.
+6 Le membre du personnel ou sa hiérarchie peut, par écrit et pour de justes motifs, mettre un terme à l'accord
+avec effet immédiat.
+Art. 9
+Exception
+En fonction des besoins du service, la hiérarchie peut imposer au membre du personnel de venir à son lieu de
+travail pendant un jour de télétravail.
 
 Chapitre IV
 
-Lieu du télétravail et outils de travail
+Gestion du temps et accidents
 
-Art. 12
-Lieu du télétravail
-1 Le lieu du télétravail (espace bureau) est mis à disposition par le télétravailleur en principe à son domicile.
-2 Le télétravail n'implique pas de déplacements de clients, d'usagers ou de personnel. (1)
-Art. 13
-Aménagement de la place de télétravail
-1 Par son aménagement et sa dimension, l'espace bureau doit permettre de travailler sans dérangement.
-2 L'espace bureau doit pouvoir être fermé à clé ou tout au moins disposer de meubles de rangement pouvant
-être fermés à clé.
-3 Le télétravailleur doit veiller à ce que son espace bureau soit conforme aux règles de sécurité, d'hygiène et
-d'ergonomie.
-Art. 14
-Outils de travail et matériel de bureau
-1 L’office cantonal des systèmes d’information et du numérique (5), en accord avec le supérieur hiérarchique,
-évalue les moyens à mettre en œuvre.(2)
+Art. 10
+Gestion du temps
+1 Le membre du personnel qui télétravaille doit :
+a) respecter son horaire ordinaire de travail, ainsi que les temps d'interruption de travail, de pause et de repos;
+b) être atteignable pendant son horaire de travail ordinaire;
+c) annoncer ses absences conformément au règlement d'application de la loi générale relative au personnel
+de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février
+1999.
+2 Les conditions de travail les samedis, dimanches, jours fériés et de nuit, ainsi que les conditions pour faire
+des heures supplémentaires, sont fixées dans le règlement d'application de la loi générale relative au personnel
+de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999.
+3 Les trajets entre le lieu de télétravail et les locaux de l'administration cantonale ne sont ni indemnisés ni
+considérés comme temps de travail.
+4 Le membre du personnel qui télétravaille doit veiller à une gestion optimale de son temps afin d'éviter,
+notamment, le surmenage, ainsi que les atteintes à sa santé et à sa vie familiale.
+Art. 11
+Assurance-accidents
+Durant son activité en télétravail, le membre du personnel est assuré contre les suites d'accidents et de maladie
+professionnels ainsi que d'accidents non professionnels, aux conditions posées par la loi fédérale sur
+l'assurance-accidents, du 20 mars 1981, conformément à l'article 1 du règlement concernant les prestations
+complémentaires aux magistrats et aux membres du personnel de l'Etat en cas d'accidents, du 21 décembre
+1983.
+
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 5 05.13: Règlement sur le télétravail (RTt)
-2 Le petit matériel de bureau (par exemple papier, trombones) mis à disposition au lieu de service ordinaire peut
-
-être utilisé si nécessaire pour le télétravail.
-Art. 15
-Support technique
-1 Le télétravailleur peut accéder au service d’assistance de l’office cantonal des systèmes d’information et du
-numérique(5) pendant l’horaire ordinaire de travail.(2)
-2 L’office cantonal des systèmes d’information et du numérique (5) fournit au télétravailleur un service approprié
-d'appui technique en rapport avec la plateforme d'accès à distance au réseau de l'Etat. (2)
-3 L'intervention au domicile du télétravailleur est exclue. (1)
-Art. 16
-Coûts
-1 Le télétravail ne donne droit à aucune indemnité.
-2 Les documents sont imprimés au lieu de service ordinaire.
-3 Les trajets entre le lieu du télétravail et le lieu de service ordinaire ne sont pas indemnisés.
-Art. 17
-Utilisation privée
-1 Les outils de travail éventuellement mis à disposition du télétravailleur sont propriété de l'Etat. Ils doivent être
-utilisés conformément à l'usage convenu et restitués sans délai après la réparation de la panne ou lors de la
-cessation du télétravail.(1)
-2 L'utilisation des outils de travail de l'Etat par des tiers, y compris des membres de la famille, est interdite.
+rsGE B 5 05.13: Règlement sur le télétravail dans l'administration cantonale (RTAC)
 
 Chapitre V
 
-Secret de fonction et confidentialité absolue
+Espace de télétravail, impression de documents, assistance technique
+et frais
 
-Art. 18(3) Restrictions au télétravail
-1 Aucune autorisation de télétravail ne peut être accordée pour le traitement de données personnelles sensibles.
-2 Aucune autorisation de télétravail à l'étranger ne peut être accordée pour le traitement de données fiscales.
-Art. 18A(1) Secret de fonction et confidentialité absolue
-1 Le télétravailleur s'engage à accorder une attention toute particulière au respect du secret de fonction et à la
-confidentialité absolue.
-2 Il est responsable de la sécurité des données à sa place de télétravail.
-3 Il doit veiller, en particulier, à ce que :
-a) les données et documents soient protégés contre les accès non autorisés et les vols; qu'ils ne puissent
-pas être lus, copiés ou modifiés de manière illicite;
-b) lors de la transmission des données, des tiers ne puissent pas y avoir accès, pour autant que le
-télétravailleur puisse influencer cet élément;
-c) la destruction de documents confidentiels se fasse au lieu de service ordinaire.
-4 Le télétravail depuis un lieu public est interdit.
-Art. 19
-Confidentialité absolue à la fin du télétravail
-1 La hiérarchie prend toutes les mesures pour que la confidentialité absolue soit garantie à la fin du télétravail.
-2 Le collaborateur concerné est tenu de collaborer activement au respect de ces conditions.
+Art. 12
+Espace de télétravail
+1 Le membre du personnel doit disposer d'un espace de télétravail adéquat qui respecte la politique de
+l'administration cantonale en matière de santé et de sécurité au travail ainsi que les dispositions légales qui s'y
+rapportent.
+2 Le membre du personnel s'assure, notamment, que l'espace de télétravail soit ergonomique, qu'il lui permette
+d'avoir une posture correcte et de bénéficier d’un éclairage optimal. L'employeur n'a pas d'obligation de contrôle
+dans ce domaine.
+3 Le membre du personnel doit respecter les exigences relatives à la prévention du risque de surmenage causé
+par l'hyperconnexion.
+4 Le membre du personnel n'est pas autorisé à recevoir des administrées et administrés dans son espace de
+télétravail, ni à y organiser des séances en présentiel.
+Art. 13
+Impression de documents
+Le membre du personnel doit en principe imprimer les documents professionnels à son lieu de travail.
+Art. 14
+Services et outils numériques
+1 Le membre du personnel doit télétravailler en n'utilisant que les services numériques que l'employeur lui a
+fournis ou dont ce dernier a validé l'usage.
+2 Le membre du personnel ne peut utiliser, pour télétravailler, les services et outils numériques que l'employeur
+lui a fournis qu'après avoir obtenu l'accord de sa hiérarchie.
+3 Les services numériques que l'employeur a mis à disposition du membre du personnel pour télétravailler
+restent propriété de l'employeur.
+4 A la fin de l'accord de télétravail ou des rapports de service, le membre du personnel doit restituer sans délai
+à l'employeur les outils numériques que ce dernier a mis à sa disposition pour télétravailler.
+Art. 15
+Assistance technique
+1 Le membre du personnel doit immédiatement annoncer à sa hiérarchie ainsi qu'au service d’assistance de
+l’office cantonal des systèmes d’information et du numérique tout dysfonctionnement des services et outils
+numériques que l'employeur a mis à sa disposition pour télétravailler.
+2 Le membre du personnel peut contacter le service d’assistance de l’office cantonal des systèmes d’information
+et du numérique pendant l’horaire ordinaire de travail.
+3 L’office cantonal des systèmes d’information et du numérique ne fournit aucune assistance technique pour les
+services et outils numériques privés ou la connexion Internet privée du membre du personnel.
+4 Le personnel de l’office cantonal des systèmes d’information et du numérique ne se rend pas dans l'espace
+de télétravail du membre du personnel.
+Art. 16
+Frais
+Le membre du personnel n'a droit à aucune indemnité ou remboursement de frais en lien avec le télétravail.
 
 Chapitre VI
 
-Protection du télétravailleur
+Confidentialité, sécurité de l'information et restrictions
 
-Art. 20
-Prévention des risques professionnels
-1 Le supérieur hiérarchique informe le télétravailleur de la politique de l'administration cantonale et des
-dispositions légales en matière de santé et de sécurité au travail, en particulier des exigences relatives à
-l'utilisation des écrans de visualisation.
-2 Le télétravailleur veille au respect de ces dispositions. Il décharge l'Etat de Genève de son obligation de
-contrôle dans ce domaine.
-3 Les objectifs sont imposés ou convenus de sorte que le travail puisse être effectué dans les limites du temps
-de travail quotidien.
-4 Le télétravailleur doit s'organiser et veiller à une gestion optimale de son temps afin d'éviter le surmenage, les
-atteintes à la santé et à la vie familiale ou d'autres conséquences négatives.
-Art. 21
-Accidents
-1 Les accidents qui se produisent durant l'exécution du télétravail sont considérés comme accidents
-professionnels.
+Art. 17
+Secret de fonction, sécurité de l'information et protection des données
+1 Dans son espace de télétravail, le membre du personnel doit garantir le secret de fonction, la sécurité de
+l'information, ainsi que la protection des données vis-à-vis de tout tiers non autorisé qui peut accéder à son
+espace de travail, y compris des membres de sa famille.
+2 Le membre du personnel doit, notamment :
+a) protéger les données et les documents contre tout accès non autorisé et tout vol;
+b) empêcher qu’ils soient lus, copiés ou modifiés par des tiers non autorisés;
+c) prendre toute mesure utile afin que les services et outils numériques que l'office cantonal des systèmes
+d’information et du numérique a mis à sa disposition ne soient pas utilisés par un tiers non autorisé, y
+compris les membres de sa famille, ni qu'ils soient endommagés ou volés.
+3 Le membre du personnel doit effacer de ses moyens numériques privés toute donnée professionnelle dès
+qu'il n'en a plus besoin, mais au plus tard à la fin de l'accord de télétravail ou des rapports de service.
+Art. 18
+
+Restrictions au télétravail
+
 Source SILGENEVE PUBLIC, 3
 
-rsGE B 5 05.13: Règlement sur le télétravail (RTt)
-2 L'employeur doit en être avisé le plus vite possible par téléphone.
+rsGE B 5 05.13: Règlement sur le télétravail dans l'administration cantonale (RTAC)
+1 Le
+
+membre du personnel n'a pas le droit de télétravailler à l'étranger, sauf si c'est pour accéder
+occasionnellement aux services et outils numériques, et pour autant que le pays de séjour ait un niveau de
+protection des données adéquat. L'alinéa 4 est réservé.
+2 Le membre du personnel de nationalité suisse peut télétravailler en France métropolitaine, sous réserve de
+l'alinéa 4.
+3 Le membre du personnel, qui ne possède pas la nationalité suisse, peut télétravailler en France métropolitaine,
+aussi longtemps que l'accord amiable du 13 mai 2020 conclu en application du paragraphe 3 de l'article 27 de
+la Convention entre la France et la Suisse du 9 septembre 1966 est en vigueur, sous réserve de l'alinéa 4.
+4 Le membre du personnel de l'administration fiscale cantonale n'a pas le droit de traiter des données fiscales
+à l'étranger.
 
 Chapitre VII
 
-Intégration sociale et formation
-
-Art. 22
-Intégration sociale
-1 Le supérieur hiérarchique prend les mesures pour prévenir l'isolement du télétravailleur par rapport aux autres
-employés. Dans ce but, il lui donne notamment la possibilité de rencontrer régulièrement ses collègues et d'avoir
-accès aux informations du service.
-2 Le télétravailleur, la hiérarchie et les collègues du service sont tenus d'assurer les flux d'informations
-nécessaires.
-Art. 23
-Formation et carrière
-Les télétravailleurs ont le même accès à la formation et les mêmes possibilités de carrière que des travailleurs
-comparables exerçant leur activité dans les locaux du service.
-
-Chapitre VIII
-
 Dispositions finales et transitoires
 
-Art. 24
+Art. 19
+Modalités d'application
+L'office du personnel de l'Etat ainsi que l’office cantonal des systèmes d’information et du numérique peuvent
+adopter des directives d'application du présent règlement.
+Art. 20
+Clause abrogatoire
+Le règlement sur le télétravail, du 30 juin 2010, est abrogé.
+Art. 21
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -241,19 +246,9 @@ RSG
 
 Intitulé
 
-B 5 05.13 R sur le télétravail
-Modifications :
-1. n. : 15/3, 18A;
-n.t. : 2/1, 4/3, 8/2, 8/3, 9, 12/2, 17/1, 18;
-a. : 12/3
-2. n.t. : 7, 14/1, 15/1, 15/2
-3. n.t. : 18
-4. n.t. : rectification selon 7C/1, B 2 05 (7, 8/3,
-14/1, 15/1, 15/2)
-5. n.t. : rectification selon 7C/1, B 2 05 (7, 8/3,
-14/1, 15/1, 15/2)
-6. n.t. : 11 (note), 11/1;
-a. : 11/2, 11/3 (d. : 11/4 >> 11/2)
+B 5 05.13 R sur le télétravail dans
+l'administration cantonale
+Modification : néant
 
 Date
 d'adoption
@@ -261,28 +256,8 @@ d'adoption
 Entrée en
 vigueur
 
-30.06.2010
+29.06.2022
 
-08.07.2010
-
-05.12.2012
-
-12.12.2012
-
-26.06.2013
-23.08.2017
-04.09.2018
-
-03.07.2013
-30.08.2017
-04.09.2018
-
-18.02.2019
-
-18.02.2019
-
-17.07.2019
-
-24.07.2019
+06.07.2022
 
 Source SILGENEVE PUBLIC, 4
