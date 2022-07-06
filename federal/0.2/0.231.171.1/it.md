@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Trattato OMPI del 20 dicembre 1996 sulle interpretazioni ed esecuzioni e sui fonogrammi (WPPT) (con dich.)"
 short: "WPPT"
 lang: "it"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20211005/it/xml/fedlex-data-admin-ch-eli-cc-2008-359-20211005-it-xml-1.xml"
+version: "2022-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20220707/it/xml/fedlex-data-admin-ch-eli-cc-2008-359-20220707-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 5 ottobre 2021)
+(Stato 7 luglio 2022)
 
 Le Parti contraenti,
 
@@ -304,7 +304,7 @@ In merito all’art. 19
 
 La dichiarazione concordata in merito all’articolo 12 (Obblighi in materia di informazioni sulla gestione dei diritti) del trattato OMPI sul diritto d’autore si applica, in quanto compatibile, anche all’articolo 19 (Obblighi in materia di informazioni sulla gestione dei diritti) del presente trattato.
 
-Campo d’applicazione il 5 ottobre 2021
+Campo d’applicazione il 7 luglio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -331,8 +331,9 @@ Campo d’applicazione il 5 ottobre 2021
 | Capo Verde | 22 febbraio | 2019 A | 22 maggio | 2019 |
 | Ceca, Repubblica | 10 ottobre | 2001 A | 20 maggio | 2002 |
 | Cile* | 11 aprile | 2001 | 20 maggio | 2002 |
-| Cina* <sup>a</sup> | 9 marzo | 2007 A | 9 giugno | 2007 |
+| Cina* | 9 marzo | 2007 A | 9 giugno | 2007 |
 | Hong Kong | 23 settembre | 2008 | 1° ottobre | 2008 |
+| Macao* | 9 marzo | 2007 | 6 novembre | 2013 |
 | Cipro | 2 settembre | 2005 A | 2 dicembre | 2005 |
 | Colombia | 29 novembre | 2000 | 20 maggio | 2002 |
 | Comore | 25 gennaio | 2021 A | 25 aprile | 2021 |
@@ -340,7 +341,8 @@ Campo d’applicazione il 5 ottobre 2021
 | Corea del Sud* | 18 dicembre | 2008 A | 18 marzo | 2009 |
 | Costa Rica* | 23 maggio | 2000 | 20 maggio | 2002 |
 | Croazia | 3 luglio | 2000 | 20 maggio | 2002 |
-| Danimarca* | 12 marzo | 2009 | 14 marzo | 2010 |
+| Danimarca* | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Faeröer, Isole | 30 gennaio | 2018 | 30 aprile | 2018 |
 | Dominicana, Repubblica | 10 ottobre | 2005 A | 10 gennaio | 2006 |
 | Ecuador | 21 giugno | 2000 | 20 maggio | 2002 |
 | El Salvador | 20 ottobre | 1998 A | 20 maggio | 2002 |
@@ -394,6 +396,7 @@ Campo d’applicazione il 5 ottobre 2021
 | Portogallo | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Qatar | 28 luglio | 2005 A | 28 ottobre | 2005 |
 | Regno Unito | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Gibilterra | 2 marzo | 2022 A | 17 maggio | 2022 |
 | Guernesey | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 1° febbraio | 2001 | 20 maggio | 2002 |
@@ -416,13 +419,14 @@ Campo d’applicazione il 5 ottobre 2021
 | Trinidad e Tobago | 28 agosto | 2008 A | 28 novembre | 2008 |
 | Turchia | 28 agosto | 2008 A | 28 novembre | 2008 |
 | Ucraina | 29 novembre | 2001 A | 20 maggio | 2002 |
+| Uganda | 28 gennaio | 2022 A | 28 aprile | 2022 |
 | Ungheria | 27 novembre | 1998 | 20 maggio | 2002 |
 | Unione europea | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Uruguay | 28 maggio | 2008 | 28 agosto | 2008 |
 | Uzbekistan | 17 aprile | 2019 A | 17 luglio | 2019 |
-| Vanuatu | 2 maggio | 2020 A | 2 agosto | 2020 |
+| Vanuatu | 6 maggio | 2020 A | 6 agosto | 2020 |
+| Vietnam* | 1° aprile | 2022 A | 1° luglio | 2022 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.<br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Il Trattato non si applica a Macao. |  |  |  |  |
 
 Riserve e dichiarazioni
 
