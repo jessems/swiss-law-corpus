@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "340.100"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2021-04-08"
-source: "https://www.lexfind.ch/tolv/201024/de"
+version: "2022-07-07"
+source: "https://www.lexfind.ch/tolv/240516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3601"
 format: "pdf"
 ---
 
-Heilmittelverordnung
+Heilmittelkontrolle / Gifte
 
 340.100
 
 Heilmittelverordnung
-Vom 6. Dezember 2011 (Stand 8. April 2021)
+Vom 6. Dezember 2011 (Stand 7. Juli 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 54 und 64 des Gesundheitsgesetzes (GesG) vom 21. September 2011 1) und Art.
 83 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000 2),
@@ -66,34 +66,31 @@ Herstellung von Arzneimitteln
 
 Die Herstellung von Arzneimitteln nach Art. 9 Abs. 2 Bst. a bis c bis HMG und Art. 8 der Verordnung
 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom
-14. November 2018 ist bewilligungspflichtig. 3)
+14. November 2018 ist bewilligungspflichtig. *
+2
+Die Herstellung von Arzneimitteln wird bewilligt, wenn:
+a)
+das erforderliche Fachpersonal verfügbar ist;
 1
 
 1)
 2)
-3)
 
 SG 300.100.
 SR 812.21.
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 
 1
 
-Heilmittelverordnung
+Heilmittelkontrolle / Gifte
+
+b)
+c)
+3
 
 340.100
 
-2
-
-Die Herstellung von Arzneimitteln wird bewilligt, wenn:
-a)
-das erforderliche Fachpersonal verfügbar ist;
-b)
 die Räumlichkeiten, Einrichtungen und Ausrüstung eine fachgerechte Beschaffung, Herstellung, Abgabe sowie den fachgerechten Vertrieb der Arzneimittel gewährleisten;
-c)
 ein angemessenes Qualitätssicherungssystem vorhanden ist.
-
-3
 
 Die Vorschriften betreffend Detailhandel gelten sinngemäss (vgl. §§ 18 bis 23).
 
@@ -136,7 +133,7 @@ IV. Rezept
 Ein Rezept für ein Heilmittel enthält folgende Angaben:
 a)
 Name der ausstellenden Person mit Praxisadresse in Druckschrift; eigenhändige Unterschrift der ausstellenden Person oder qualifizierte elektronische Signatur im Sinne von
-Art. 14 Abs. 2 bis des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zi vilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911;
+Art. 14 Abs. 2 bis des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911;
 b)
 Name und Jahrgang der Patientin oder des Patienten;
 c)
@@ -153,7 +150,7 @@ Das Rezept ist, sofern nichts anderes vermerkt ist, ein Jahr lang gültig.
 Ausführung des Rezeptes
 
 Rezepte sind nach den Vorschriften der ausstellenden Person auszuführen.
-Die abgebende Stelle nimmt bei Unstimmigkeiten des Rezeptes oder bei möglichen Kontraindikationen des Arzneimittels mit der ausstellenden Person Kontakt auf.
+Die abgebende Stelle nimmt bei Unstimmigkeiten des Rezeptes oder bei möglichen Kontraindikatio nen des Arzneimittels mit der ausstellenden Person Kontakt auf.
 3
 Die abgebende Stelle prüft bei Auffälligkeiten, ob das Rezept durch eine berechtigte Person ausgestellt wurde.
 4
@@ -164,20 +161,19 @@ Rezepte für verschreibungspflichtige Heilmittel sind bei jeder Abgabe mit dem N
 1
 2
 
-2
-
-Heilmittelverordnung
-
 § 11
 1
 2
 
-340.100
-
 Abgabe ohne Rezept
 
-Die Abgabe von verschreibungspflichtigen Heilmitteln ohne Rezept richtet sich nach Art. 24 HMG. 4)
-… 5)
+Die Abgabe von verschreibungspflichtigen Heilmitteln ohne Rezept richtet sich nach Art. 24 HMG. *
+…*
+2
+
+Heilmittelkontrolle / Gifte
+
+340.100
 
 V. Abgabe, Anwendung und Selbstdispensationsverbot
 § 12
@@ -188,18 +184,16 @@ Zur Abgabe von verschreibungspflichtigen Arzneimitteln sind Fachpersonen im Gesu
 (Fachpersonen) nach Art. 24 Abs. 1 und 2 HMG berechtigt. Das Selbstdispensationsverbot ist zu beachten.
 2
 Im Rahmen ihrer Berufsausübung ist es neben Medizinalpersonen folgenden Fachpersonen gestattet,
-verschreibungspflichtige Arzneimittel anzuwenden: 6)
-a) 7)
+verschreibungspflichtige Arzneimittel anzuwenden: *
+a) *
 Bachelor of Science FH in Hebamme;
-8)
-b)
+b) *
 diplomierten Dentalhygienikerinnen HF und Dentalhygienikern HF;
-c) 9)
+c) *
 diplomierten Chiropraktorinnen und Chiropraktoren;
-10)
-d)
+d) *
 diplomierten Rettungssanitäterinnen HF und -sanitätern HF;
-e) 11)
+e) *
 Fachpersonen im Gebiet der nicht ärztlichen alternativ- und komplementärmedizinischen
 Berufe und Tätigkeiten mit einer eidgenössisch anerkannten Ausbildung in einem Bereich
 der Komplementärmedizin (Art. 52 Abs. 2 Bst. e der Verordnung über die Arzneimittel
@@ -208,93 +202,55 @@ der Komplementärmedizin (Art. 52 Abs. 2 Bst. e der Verordnung über die Arzneim
 
 Die Bewilligung zur Berufsausübung nach § 30 GesG oder die Betriebsbewilligung nach § 36 GesG
 beinhaltet die Bewilligung zur Anwendung von verschreibungspflichtigen Arzneimitteln durch die in
-Abs. 2 genannten Fachpersonen. 12)
+Abs. 2 genannten Fachpersonen. *
 4
 Die Kantonsapothekerin oder der Kantonsapotheker bestimmt die Arzneimittel, welche die in Abs. 2
 genannten Fachpersonen anwenden dürfen.
 3
 
-§ 12a 13)
+§ 12a *
 
 Impfungen durch Apothekerinnen und Apotheker
 
-Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen, die das 18. Altersjahr vollendet haben, vornehmen:
+Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen, die das 16. Altersjahr vollendet haben, vornehmen: *
 a)
 Impfung gegen Grippe;
 b)
 Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
-c) 14)
+c) *
 Impfungen gegen Hepatitis A, Hepatitis B sowie Hepatitis A + B;
-15)
-d)
-Impfung gegen Covid-19.
+d) *
+Impfung gegen Covid-19;
+e) *
+Impfung gegen Diphtherie, Tetanus und Keuchhusten (DTP);
+f) *
+Impfung gegen Masern, Mumps und Röteln (MMR);
+g) *
+Impfung gegen Meningokokken;
+h) *
+Impfung gegen Herpes Zoster (Gürtelrose).
 1
 
 2
 
-Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über: 16)
-a) 17)
+Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über: *
+a) *
 den Fähigkeitsausweis FPH Impfen und Blutentnahme und erfüllen die damit verbundenen Fortbildungspflichten;
-18)
-b)
+b) *
 geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren
 Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern;
-19)
-c)
+c) *
 eine Notfallausrüstung;
-
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Aufgehoben am 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
-Eingefügt am 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
-Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Eingefügt am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Eingefügt am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-
-3
-
-Heilmittelverordnung
-
-d) 20)
-
-340.100
-
+d) *
 ein angemessenes Qualitätssicherungssystem.
 
 Sie melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder
-dem Kantonsapotheker. 21)
-a) 22)
+dem Kantonsapotheker. *
+a) *
 …
-b) 23)
+b) *
 …
-24)
-c)
+c) *
 …
 3
 
@@ -304,14 +260,20 @@ c)
 Das spezifische Risiko der Impftätigkeit ist durch eine Haftpflichtversicherung abgedeckt.
 Die Kantonsapothekerin oder der Kantonsapotheker kann ergänzende Weisungen erlassen.
 
+3
+
+Heilmittelkontrolle / Gifte
+
 § 13
+
+340.100
 
 Nicht verschreibungspflichtige Arzneimittel
 
 Zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln sind Fachpersonen gemäss Art. 25
-Abs. 1 HMG und Art. 49 VAM im Rahmen ihrer Abgabekompetenz berechtigt. Das Selbstdispensationsverbot ist zu beachten. 25)
+Abs. 1 HMG und Art. 49 VAM im Rahmen ihrer Abgabekompetenz berechtigt. Das Selbstdispensationsverbot ist zu beachten. *
 2
-… 26)
+…*
 1
 
 § 14
@@ -340,9 +302,9 @@ Arzneimittel sind getrennt von anderen Waren zu lagern.
 Fachpersonen und Betriebe lagern keine Arzneimittel, zu deren Abgabe oder Anwendung sie nicht
 berechtigt sind; ausgenommen ist die Rücknahme zur fachgeregten Entsorgung.
 3
-Arzneimittel der Abgabekategorien A bis D dürfen nicht frei zugänglich sein. 27)
+Arzneimittel der Abgabekategorien A bis D dürfen nicht frei zugänglich sein. *
 4
-… 28)
+…*
 1
 2
 
@@ -353,40 +315,13 @@ wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass
 a)
 die für die Lagerung zuständige Fachperson über die notwendigen Fachkenntnisse und
 Erfahrung verfügt;
+b)
+die Räumlichkeiten, Einrichtungen und Ausrüstungen zweckentsprechend sind;
+c)
+ein angemessenes Qualitätssicherungssystem vorhanden ist.
 1
 
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-27)
-28)
-
-Eingefügt am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Aufgehoben am 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Aufgehoben am 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-
-4
-
-Heilmittelverordnung
-
-b)
-c)
 2
-
-340.100
-
-die Räumlichkeiten, Einrichtungen und Ausrüstungen zweckentsprechend sind;
-ein angemessenes Qualitätssicherungssystem vorhanden ist.
 
 Die Bewilligung wird auf längstens fünf Jahre befristet.
 
@@ -394,13 +329,20 @@ VIII. Versandhandel
 § 17
 Der Versandhandel mit Arzneimitteln ist grundsätzlich untersagt (Art. 27 Abs. 1 HMG).
 Die Bewilligungserteilung erfolgt nach den Voraussetzungen von Art. 27 Abs. 2 HMG und Art. 55
-VAM. 29)
+VAM. *
 3
-Das Gesuch für eine Bewilligung für den Versandhandel ist bei der zuständigen Behörde einzureichen. 30)
-4
-Die Bewilligungserteilung für den Versandhandel mit Tierarzneimitteln beachtet zusätzlich die Anforderungen für die Verschreibung, Abgabe und Anwendung gemäss Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.
+Das Gesuch für eine Bewilligung für den Versandhandel ist bei der zuständigen Behörde einzureichen. *
 1
 2
+
+4
+
+Heilmittelkontrolle / Gifte
+
+340.100
+
+Die Bewilligungserteilung für den Versandhandel mit Tierarzneimitteln beachtet zusätzlich die Anforderungen für die Verschreibung, Abgabe und Anwendung gemäss Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.
+4
 
 IX. Detailhandel
 § 18
@@ -430,7 +372,7 @@ Die Räumlichkeiten, Einrichtungen und Ausrüstung gewährleisten zusätzlich di
 Lagerung von Chemikalien und Heilmitteln.
 2
 Die Hygienevorschriften der Art. 6, 9, 10, 14 und 20 der Verordnung des EDI über die Hygiene beim
-Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV) vom 16. Dezember 2016 gelten sinngemäss. 31)
+Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV) vom 16. Dezember 2016 gelten sinngemäss. *
 3
 Die Anordnung der Räumlichkeiten und Einrichtungen gewährleistet die Aufsicht durch die fachliche
 Leitung oder eine Fachperson, welche dieselben Voraussetzungen wie die fachliche Leitung erfüllt.
@@ -448,28 +390,12 @@ Das Qualitätssicherungssystem hat das Risiko der jeweiligen Berufs- und Betrieb
 Apotheken und Drogerien
 
 Die Bewilligung zur Berufsausübung als Apothekerin oder Apotheker oder die Bewilligung zur Berufsausübung für Berufe und Tätigkeiten im Gebiet der Drogerie oder die Betriebsbewilligung einer
-Apotheke oder Drogerie, umfasst die Detailhandelsbewilligung. 32)
+Apotheke oder Drogerie, umfasst die Detailhandelsbewilligung. *
 2
 Apotheken in Spitälern oder Pflegeheimen erhalten die Detailhandelsbewilligung separat.
 1
 
-29)
-30)
-31)
-32)
-
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
-
-5
-
-Heilmittelverordnung
-
 § 22
-
-340.100
 
 Andere Detailhandelsgeschäfte
 
@@ -489,6 +415,12 @@ Bewilligung durch die zuständige Behörde.
 2
 Die Bewilligung wird erteilt, wenn die ordnungsgemässe Abgabe durch die Infrastruktur und das Personal gewährleistet ist.
 1
+
+5
+
+Heilmittelkontrolle / Gifte
+
+340.100
 
 X. Besondere Bestimmungen zu den Apotheken
 § 24
@@ -514,7 +446,7 @@ fachliche Beratung bieten.
 Pflichten der fachlichen Leitung
 
 Die Inhaberin oder der Inhaber der Bewilligung zur Berufsausübung als Apothekerin beziehungsweise Apotheker oder mindestens ein Mitglied der fachlichen Leitung der Apotheke übt die Aufsicht über
-das Personal aus. 33)
+das Personal aus. *
 2
 Sie oder er ist verantwortlich, dass
 a)
@@ -528,7 +460,7 @@ XI. Erlöschen und Entzug von Bewilligungen
 1
 
 Nach dieser Verordnung erteilte Bewilligungen erlöschen oder werden entzogen, wenn:
-a) 34)
+a) *
 die Bewilligung zur Berufsausübung erlischt oder entzogen wird;
 b)
 die Betriebsbewilligung erlischt oder entzogen wird;
@@ -539,20 +471,10 @@ die Bewilligungsinhaberin oder der Bewilligungsinhaber oder der Betrieb die Gesc
 e)
 ihre Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer die Bewilligung hätte verweigert werden müssen.
 
-33)
-34)
-
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
-
-6
-
-Heilmittelverordnung
-
-340.100
-
 XII. Gebühren
-§ 28 35)
+§ 28 *
+
+…
 
 XIII. Übergangs- und Schlussbestimmungen
 § 29
@@ -568,8 +490,838 @@ Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt
 wird die Verordnung über Arzneimittel (Arzneimittelverordnung) vom 7. September 2004 aufgehoben.
 
-35)
+6
 
-§ 28 aufgehoben durch § 17 Abs. 1 lit. b der Verordnung über die Gebühren im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
+340.100
+
+Heilmittelkontrolle / Gifte
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+06.12.2011
+
+01.01.2012
+
+Erlass
+
+Erstfassung
+
+KB 10.12.2011
+
+22.10.2013
+
+27.10.2013
+
+§ 28
+
+aufgehoben
+
+-
+
+24.04.2018
+
+01.05.2018
+
+§ 12 Abs. 2
+
+geändert
+
+KB 28.04.2018
+
+24.04.2018
+
+01.05.2018
+
+§ 12 Abs. 3
+
+geändert
+
+KB 28.04.2018
+
+24.04.2018
+
+01.05.2018
+
+§ 12a
+
+eingefügt
+
+KB 28.04.2018
+
+24.04.2018
+
+01.05.2018
+
+§ 21 Abs. 1
+
+geändert
+
+KB 28.04.2018
+
+24.04.2018
+
+01.05.2018
+
+§ 26 Abs. 1
+
+geändert
+
+KB 28.04.2018
+
+24.04.2018
+
+01.05.2018
+
+§ 27 Abs. 1, lit. a)
+
+geändert
+
+KB 28.04.2018
+
+18.02.2020
+
+27.02.2020
+
+§ 5 Abs. 1
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 11 Abs. 1
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 11 Abs. 2
+
+aufgehoben
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 12 Abs. 2, lit. a)
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 12 Abs. 2, lit. b)
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 12 Abs. 2, lit. c)
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 12 Abs. 2, lit. d)
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 12 Abs. 2, lit. e)
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 13 Abs. 1
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 13 Abs. 2
+
+aufgehoben
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 15 Abs. 3
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 15 Abs. 4
+
+aufgehoben
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 17 Abs. 2
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 17 Abs. 3
+
+geändert
+
+KB 22.02.2020
+
+18.02.2020
+
+27.02.2020
+
+§ 19 Abs. 2
+
+geändert
+
+KB 22.02.2020
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 1, lit. c)
+
+geändert
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 1, lit. d)
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 2
+
+geändert
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 2, lit. a)
+
+geändert
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 2, lit. b)
+
+geändert
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 2, lit. c)
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 2, lit. d)
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 3
+
+geändert
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 3, lit. a)
+
+aufgehoben
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 3, lit. b)
+
+aufgehoben
+
+KB 03.04.2021
+
+30.03.2021
+
+08.04.2021
+
+§ 12a Abs. 3, lit. c)
+
+aufgehoben
+
+KB 03.04.2021
+
+28.06.2022
+
+07.07.2022
+
+§ 12a Abs. 1
+
+geändert
+
+KB 02.07.2022
+
+28.06.2022
+
+07.07.2022
+
+§ 12a Abs. 1, lit. d)
+
+geändert
+
+KB 02.07.2022
+
+28.06.2022
+
+07.07.2022
+
+§ 12a Abs. 1, lit. e)
+
+eingefügt
+
+KB 02.07.2022
+
+28.06.2022
+
+07.07.2022
+
+§ 12a Abs. 1, lit. f)
+
+eingefügt
+
+KB 02.07.2022
+
+28.06.2022
+
+07.07.2022
+
+§ 12a Abs. 1, lit. g)
+
+eingefügt
+
+KB 02.07.2022
+
+28.06.2022
+
+07.07.2022
+
+§ 12a Abs. 1, lit. h)
+
+eingefügt
+
+KB 02.07.2022
 
 7
+
+340.100
+
+Heilmittelkontrolle / Gifte
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+06.12.2011
+
+01.01.2012
+
+Erstfassung
+
+KB 10.12.2011
+
+§ 5 Abs. 1
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 11 Abs. 1
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 11 Abs. 2
+
+18.02.2020
+
+27.02.2020
+
+aufgehoben
+
+KB 22.02.2020
+
+§ 12 Abs. 2
+
+24.04.2018
+
+01.05.2018
+
+geändert
+
+KB 28.04.2018
+
+§ 12 Abs. 2, lit. a)
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 12 Abs. 2, lit. b)
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 12 Abs. 2, lit. c)
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 12 Abs. 2, lit. d)
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 12 Abs. 2, lit. e)
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 12 Abs. 3
+
+24.04.2018
+
+01.05.2018
+
+geändert
+
+KB 28.04.2018
+
+§ 12a
+
+24.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 28.04.2018
+
+§ 12a Abs. 1
+
+28.06.2022
+
+07.07.2022
+
+geändert
+
+KB 02.07.2022
+
+§ 12a Abs. 1, lit. c)
+
+30.03.2021
+
+08.04.2021
+
+geändert
+
+KB 03.04.2021
+
+§ 12a Abs. 1, lit. d)
+
+30.03.2021
+
+08.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 12a Abs. 1, lit. d)
+
+28.06.2022
+
+07.07.2022
+
+geändert
+
+KB 02.07.2022
+
+§ 12a Abs. 1, lit. e)
+
+28.06.2022
+
+07.07.2022
+
+eingefügt
+
+KB 02.07.2022
+
+§ 12a Abs. 1, lit. f)
+
+28.06.2022
+
+07.07.2022
+
+eingefügt
+
+KB 02.07.2022
+
+§ 12a Abs. 1, lit. g)
+
+28.06.2022
+
+07.07.2022
+
+eingefügt
+
+KB 02.07.2022
+
+§ 12a Abs. 1, lit. h)
+
+28.06.2022
+
+07.07.2022
+
+eingefügt
+
+KB 02.07.2022
+
+§ 12a Abs. 2
+
+30.03.2021
+
+08.04.2021
+
+geändert
+
+KB 03.04.2021
+
+§ 12a Abs. 2, lit. a)
+
+30.03.2021
+
+08.04.2021
+
+geändert
+
+KB 03.04.2021
+
+§ 12a Abs. 2, lit. b)
+
+30.03.2021
+
+08.04.2021
+
+geändert
+
+KB 03.04.2021
+
+§ 12a Abs. 2, lit. c)
+
+30.03.2021
+
+08.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 12a Abs. 2, lit. d)
+
+30.03.2021
+
+08.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 12a Abs. 3
+
+30.03.2021
+
+08.04.2021
+
+geändert
+
+KB 03.04.2021
+
+§ 12a Abs. 3, lit. a)
+
+30.03.2021
+
+08.04.2021
+
+aufgehoben
+
+KB 03.04.2021
+
+§ 12a Abs. 3, lit. b)
+
+30.03.2021
+
+08.04.2021
+
+aufgehoben
+
+KB 03.04.2021
+
+§ 12a Abs. 3, lit. c)
+
+30.03.2021
+
+08.04.2021
+
+aufgehoben
+
+KB 03.04.2021
+
+§ 13 Abs. 1
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 13 Abs. 2
+
+18.02.2020
+
+27.02.2020
+
+aufgehoben
+
+KB 22.02.2020
+
+§ 15 Abs. 3
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 15 Abs. 4
+
+18.02.2020
+
+27.02.2020
+
+aufgehoben
+
+KB 22.02.2020
+
+§ 17 Abs. 2
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 17 Abs. 3
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 19 Abs. 2
+
+18.02.2020
+
+27.02.2020
+
+geändert
+
+KB 22.02.2020
+
+§ 21 Abs. 1
+
+24.04.2018
+
+01.05.2018
+
+geändert
+
+KB 28.04.2018
+
+§ 26 Abs. 1
+
+24.04.2018
+
+01.05.2018
+
+geändert
+
+KB 28.04.2018
+
+§ 27 Abs. 1, lit. a)
+
+24.04.2018
+
+01.05.2018
+
+geändert
+
+KB 28.04.2018
+
+§ 28
+
+22.10.2013
+
+27.10.2013
+
+aufgehoben
+
+-
+
+8
