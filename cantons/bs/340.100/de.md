@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.100"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2021-04-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/5215/show_as_json"
+version: "2022-07-07"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/6019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3601"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-Vom 6. Dezember 2011 (Stand 8. April 2021)
+Vom 6. Dezember 2011 (Stand 7. Juli 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -132,12 +132,16 @@ beschliesst:
 
 ###### § 12a \* Impfungen durch Apothekerinnen und Apotheker
 
-<sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen, die das 18. Altersjahr vollendet haben, vornehmen:
+<sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen, die das 16. Altersjahr vollendet haben, vornehmen: \*
 
 - a) Impfung gegen Grippe;
 - b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
 - c) \* Impfungen gegen Hepatitis A, Hepatitis B sowie Hepatitis A + B;
-- d) \* Impfung gegen Covid-19.
+- d) \* Impfung gegen Covid-19;
+- e) \* Impfung gegen Diphtherie, Tetanus und Keuchhusten (DTP);
+- f) \* Impfung gegen Masern, Mumps und Röteln (MMR);
+- g) \* Impfung gegen Meningokokken;
+- h) \* Impfung gegen Herpes Zoster (Gürtelrose).
 
 <sup>2</sup> Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über: \*
 
@@ -341,6 +345,12 @@ KB 10.12.2011
 | 30.03.2021 | 08.04.2021 | § 12a Abs. 3, lit. a) | aufgehoben | KB 03.04.2021 |
 | 30.03.2021 | 08.04.2021 | § 12a Abs. 3, lit. b) | aufgehoben | KB 03.04.2021 |
 | 30.03.2021 | 08.04.2021 | § 12a Abs. 3, lit. c) | aufgehoben | KB 03.04.2021 |
+| 28.06.2022 | 07.07.2022 | § 12a Abs. 1 | geändert | KB 02.07.2022 |
+| 28.06.2022 | 07.07.2022 | § 12a Abs. 1, lit. d) | geändert | KB 02.07.2022 |
+| 28.06.2022 | 07.07.2022 | § 12a Abs. 1, lit. e) | eingefügt | KB 02.07.2022 |
+| 28.06.2022 | 07.07.2022 | § 12a Abs. 1, lit. f) | eingefügt | KB 02.07.2022 |
+| 28.06.2022 | 07.07.2022 | § 12a Abs. 1, lit. g) | eingefügt | KB 02.07.2022 |
+| 28.06.2022 | 07.07.2022 | § 12a Abs. 1, lit. h) | eingefügt | KB 02.07.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -358,8 +368,14 @@ KB 10.12.2011
 | § 12 Abs. 2, lit. e) | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
 | § 12 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 12a | 24.04.2018 | 01.05.2018 | eingefügt | KB 28.04.2018 |
+| § 12a Abs. 1 | 28.06.2022 | 07.07.2022 | geändert | KB 02.07.2022 |
 | § 12a Abs. 1, lit. c) | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
 | § 12a Abs. 1, lit. d) | 30.03.2021 | 08.04.2021 | eingefügt | KB 03.04.2021 |
+| § 12a Abs. 1, lit. d) | 28.06.2022 | 07.07.2022 | geändert | KB 02.07.2022 |
+| § 12a Abs. 1, lit. e) | 28.06.2022 | 07.07.2022 | eingefügt | KB 02.07.2022 |
+| § 12a Abs. 1, lit. f) | 28.06.2022 | 07.07.2022 | eingefügt | KB 02.07.2022 |
+| § 12a Abs. 1, lit. g) | 28.06.2022 | 07.07.2022 | eingefügt | KB 02.07.2022 |
+| § 12a Abs. 1, lit. h) | 28.06.2022 | 07.07.2022 | eingefügt | KB 02.07.2022 |
 | § 12a Abs. 2 | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
 | § 12a Abs. 2, lit. a) | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
 | § 12a Abs. 2, lit. b) | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
