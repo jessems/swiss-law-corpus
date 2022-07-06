@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.)"
 short: "WPPT"
 lang: "de"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20211005/de/xml/fedlex-data-admin-ch-eli-cc-2008-359-20211005-de-xml-1.xml"
+version: "2022-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20220707/de/xml/fedlex-data-admin-ch-eli-cc-2008-359-20220707-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 5. Oktober 2021)
+(Stand am 7. Juli 2022)
 
 Die Vertragsparteien,
 
@@ -304,7 +304,7 @@ Zu Art. 19
 
 Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt *mutatis muta**n**dis* ebenfalls für Artikel 19 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Vertrags über Darbietungen und Tonträger.
 
-Geltungsbereich am 5. Oktober 2021
+Geltungsbereich am 7. Juli 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -328,11 +328,13 @@ Geltungsbereich am 5. Oktober 2021
 | Burkina Faso | 19. Juli | 1999 | 20. Mai | 2002 |
 | Cabo Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
 | Chile* | 11. April | 2001 | 20. Mai | 2002 |
-| China* <sup>a</sup> | 9. März | 2007 B | 9. Juni | 2007 |
+| China* | 9. März | 2007 B | 9. Juni | 2007 |
 | Hongkong | 23. September | 2008 | 1. Oktober | 2008 |
+| Macau* | 9. März | 2007 | 6. November | 2013 |
 | Cook-Inseln | 19. März | 2019 B | 19. Juni | 2019 |
 | Costa Rica* | 23. Mai | 2000 | 20. Mai | 2002 |
 | Dänemark* | 12. März | 2009 | 14. März | 2010 |
+| Färöer | 30. Januar | 2018 | 30. April | 2018 |
 | Deutschland* | 14. Dezember | 2009 | 14. März | 2010 |
 | Dominikanische Republik | 10. Oktober | 2005 B | 10. Januar | 2006 |
 | Ecuador | 21. Juni | 2000 | 20. Mai | 2002 |
@@ -410,19 +412,21 @@ Geltungsbereich am 5. Oktober 2021
 | Trinidad und Tobago | 28. August | 2008 B | 28. November | 2008 |
 | Tschechische Republik | 10. Oktober | 2001 B | 20. Mai | 2002 |
 | Türkei | 28. August | 2008 B | 28. November | 2008 |
+| Uganda | 28. Januar | 2022 B | 28. April | 2022 |
 | Ukraine | 29. November | 2001 B | 20. Mai | 2002 |
 | Ungarn | 27. November | 1998 | 20. Mai | 2002 |
 | Uruguay | 28. Mai | 2008 | 28. August | 2008 |
 | Usbekistan | 17. April | 2019 B | 17. Juli | 2019 |
-| Vanuatu | 2. Mai | 2020 B | 2. August | 2020 |
+| Vanuatu | 6. Mai | 2020 B | 6. August | 2020 |
 | Vereinigte Arabische Emirate | 9. März | 2005 B | 9. Juni | 2005 |
 | Vereinigte Staaten | 14. September | 1999 | 20. Mai | 2002 |
 | Vereinigtes Königreich | 14. Dezember | 2009 | 14. März | 2010 |
+| Gibraltar | 2. März | 2022 B | 17. Mai | 2022 |
 | Guernsey | 1. Januar | 2021 | 1. Januar | 2021 |
 | Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
+| Vietnam* | 1. April | 2022 B | 1. Juli | 2022 |
 | Zypern | 2. September | 2005 B | 2. Dezember | 2005 |
 | * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| <sup>a</sup> Dieser Vertag gilt nicht für Macau. |  |  |  |  |
 
 # Erklärung
 

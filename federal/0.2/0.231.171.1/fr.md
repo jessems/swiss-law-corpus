@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Traité de l'OMPI du 20 décembre 1996 sur les interprétations et exécutions et les phonogrammes (WPPT) (avec décl.)"
 short: "WPPT"
 lang: "fr"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20211005/fr/xml/fedlex-data-admin-ch-eli-cc-2008-359-20211005-fr-xml-1.xml"
+version: "2022-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20220707/fr/xml/fedlex-data-admin-ch-eli-cc-2008-359-20220707-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 31 mars 2008
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2008
 
-(Etat le 5 octobre 2021)
+(Etat le 7 juillet 2022)
 
 Les Parties contractantes,
 
@@ -304,7 +304,7 @@ Concernant l’art. 19
 
 La déclaration commune concernant l’art. 12 (sur les obligations relatives à l’information sur le régime des droits) du Traité de l’OMPI sur le droit d’auteur est applicable *mutatis mutandis* à l’art. 19 (sur les obligations relatives à l’information sur le régime des droits) du Traité de l’OMPI sur les interprétations et exécutions et les phonogrammes.
 
-Champ d’application le 5 octobre 2021
+Champ d’application le 7 juillet 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -331,15 +331,17 @@ Champ d’application le 5 octobre 2021
 | Cabo Verde | 22 février | 2019 A | 22 mai | 2019 |
 | Canada | 13 mai | 2014 | 13 août | 2014 |
 | Chili* | 11 avril | 2001 | 20 mai | 2002 |
-| Chine* <sup>a</sup> | 9 mars | 2007 A | 9 juin | 2007 |
-| [tab] Hong Kong | 23 septembre | 2008 | 1<sup>er</sup> octobre | 2008 |
+| Chine* | 9 mars | 2007 A | 9 juin | 2007 |
+| Hong Kong | 23 septembre | 2008 | 1<sup>er</sup> octobre | 2008 |
+| Macao* | 9 mars | 2007 | 6 novembre | 2013 |
 | Chypre | 2 septembre | 2005 A | 2 décembre | 2005 |
 | Colombie | 29 novembre | 2000 | 20 mai | 2002 |
 | Comores | 25 janvier | 2021 A | 25 avril | 2021 |
 | Corée (Sud)* | 18 décembre | 2008 A | 18 mars | 2009 |
 | Costa Rica* | 23 mai | 2000 | 20 mai | 2002 |
 | Croatie | 3 juillet | 2000 | 20 mai | 2002 |
-| Danemark* | 12 mars | 2009 | 14 mars | 2010 |
+| Danemark* | 14 décembre | 2009 | 14 mars | 2010 |
+| Îles Féroé | 30 janvier | 2018 | 30 avril | 2018 |
 | El Salvador | 20 octobre | 1998 A | 20 mai | 2002 |
 | Émirats arabes unis | 9 mars | 2005 A | 9 juin | 2005 |
 | Équateur | 21 juin | 2000 | 20 mai | 2002 |
@@ -386,6 +388,7 @@ Champ d’application le 5 octobre 2021
 | Nouvelle-Zélande* | 17 décembre | 2018 A | 17 mars | 2019 |
 | Tokelau | 17 décembre | 2018 | 17 mars | 2019 |
 | Oman | 20 juin | 2005 A | 20 septembre | 2005 |
+| Ouganda | 28 janvier | 2022 A | 28 avril | 2022 |
 | Ouzbékistan | 17 avril | 2019 A | 17 juillet | 2019 |
 | Panama | 17 mars | 1999 | 20 mai | 2002 |
 | Paraguay | 29 novembre | 2000 A | 20 mai | 2002 |
@@ -399,6 +402,7 @@ Champ d’application le 5 octobre 2021
 | République tchèque | 10 octobre | 2001 A | 20 mai | 2002 |
 | Roumanie | 1<sup>er</sup> février | 2001 | 20 mai | 2002 |
 | Royaume-Uni | 14 décembre | 2009 | 14 mars | 2010 |
+| Gibraltar | 2 mars | 2022 A | 17 mai | 2022 |
 | Guernesey | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Île de Man | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Russie* | 5 novembre | 2008 A | 5 février | 2009 |
@@ -420,9 +424,9 @@ Champ d’application le 5 octobre 2021
 | Ukraine | 29 novembre | 2001 A | 20 mai | 2002 |
 | Union européenne | 14 décembre | 2009 | 14 mars | 2010 |
 | Uruguay | 28 mai | 2008 | 28 août | 2008 |
-| Vanuatu | 2 mai | 2020 A | 2 août | 2020 |
+| Vanuatu | 6 mai | 2020 A | 6 août | 2020 |
+| Vietnam* | 1<sup>er</sup> avril | 2022 A | 1<sup>er</sup> juillet | 2022 |
 | * Réserves et déclarations.Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Le traité ne s’applique pas à Macao. |  |  |  |  |
 
 Réserves et déclarations
 
