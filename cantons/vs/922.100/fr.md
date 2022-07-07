@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2021-06-25"
-source: "https://www.lexfind.ch/tolv/207259/fr"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/219698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 Règlement
 d'exécution de la loi sur la chasse
 (RexChP)
-du 16.06.2021 (état 25.06.2021)
+du 16.06.2021 (état 08.07.2022)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 1 de la Constitution cantonale;
 vu l'article 53 alinéa 2 de la loi sur la chasse et la protection des mammifères et oiseaux sauvages du 30 janvier 1991 (LcChP);
 sur la proposition du département en charge de la chasse,
-arrête: 1)
+arrête:1)
 
 1 Examen de capacité
 Art. 1
@@ -37,18 +37,17 @@ lieu de craindre qu'en possession d'une arme elle puisse l'utiliser d'une maniè
 
 La responsabilité de la formation obligatoire incombe au Service de la
 chasse, de la pêche et de la faune (ci-après: SCPF), qui peut déléguer à la
-Fédération valaisanne des sociétés de chasse (ci-après: FVSC) tout ou
-partie de l'organisation des cours et examens nécessaires.
+Fédération valaisanne des sociétés de chasse (ci-après: FVSC) tout ou partie de l'organisation des cours et examens nécessaires.
 3
 
-En cas d'échec à l'examen, le candidat n'est pas tenu de suivre à nouveau les cours de formation.
+En cas d'échec à l'examen, le candidat n'est pas tenu de suivre à nouveau
+les cours de formation.
 4
-
-1)
 
 Dans le présent règlement, toute désignation de personne, de statut ou de fonction,
 vise indifféremment l'homme ou la femme.
 * Tableaux des modifications à la fin du document
+1)
 
 1
 
@@ -60,8 +59,8 @@ Formation
 
 La formation s'étend sur 2 ans au minimum.
 
-Le programme de la première année consiste en une formation pratique
-de 50 heures au moins portant notamment sur les matières suivantes:
+Le programme de la première année consiste en une formation pratique de
+50 heures au moins portant notamment sur les matières suivantes:
 2
 
 a)
@@ -76,9 +75,9 @@ la connaissance et l'utilisation des chiens de chasse et de rouge;
 le tir, la connaissance et la manipulation des armes;
 des travaux d'utilité, définis de cas en cas par le SCPF, pour un maximum de 10 heures.
 
-La commission d'examen fixe le nombre minimum d'heures de formation
-à suivre dans les différents modules pour être admis aux examens. Le candidat qui a manqué une journée de formation pour des motifs impérieux,
-peut la remplacer par une journée de rattrapage organisée par le SCPF.
+La commission d'examen fixe le nombre minimum d'heures de formation à
+suivre dans les différents modules pour être admis aux examens. Le candidat qui a manqué une journée de formation pour des motifs impérieux, peut
+la remplacer par une journée de rattrapage organisée par le SCPF.
 3
 
 Le programme de la deuxième année comprend un cours théorique, avec
@@ -119,17 +118,18 @@ tirs déterminés par le SCPF dans les différentes régions du canton.
 
 2
 
-922.100
 2
 
 Le SCPF peut prévoir un tournus entre les stands de tirs agréés.
 
+922.100
 Art. 4
 
 Inscription aux cours de formation
 
 Celui qui requiert son inscription aux cours de formation doit être âgé d'au
-moins 18 ans révolus au 31 décembre de l'année en cours et ne pas réaliser un motif de refus du permis selon l’article 13 LcChP.
+moins 18 ans révolus au 31 décembre de l'année en cours et ne pas réaliser
+un motif de refus du permis selon l’article 13 LcChP.
 1
 
 L'inscription doit être accomplie au plus tard le 1er octobre de l'année en
@@ -155,23 +155,24 @@ L'examen comporte:
 a)
 b)
 
-une épreuve de tir avec une arme à canon rayée et une arme à canon lisse au terme de la formation pratique;
+une épreuve de tir avec une arme à canon rayée et une arme à canon
+lisse au terme de la formation pratique;
 un examen théorique, écrit et oral, au terme de la deuxième année de
 formation.
 
 Celui qui obtient un résultat insuffisant aux épreuves du tir n'est pas autorisé à poursuivre sa formation.
 3
 
-Celui qui échoue à l’examen théorique est dispensé de refaire l’épreuve
-du tir dans le délai de quatre ans.
+Celui qui échoue à l’examen théorique est dispensé de refaire l’épreuve du
+tir dans le délai de quatre ans.
 4
 
 Dès le deuxième échec à l'examen théorique, le candidat peut demander
-d'effectuer la totalité de l'examen par oral. Cet examen est organisé lors
-des sessions ordinaires.
+d'effectuer la totalité de l'examen par oral. Cet examen est organisé lors des
+sessions ordinaires.
 5
 
-Dès le deuxième échec à l'examen de tir, le candidat peut demander à ef fectuer le tir seul. Cet examen personnel, organisé hors d'une session ordinaire, exige la disponibilité d'une cible équipée de système électronique
+Dès le deuxième échec à l'examen de tir, le candidat peut demander à effectuer le tir seul. Cet examen personnel, organisé hors d'une session ordinaire, exige la disponibilité d'une cible équipée de système électronique
 avec une imprimante affichant le résultat.
 6
 
@@ -191,9 +192,9 @@ période de formation, sauf avis contraire de sa part signifié au SCPF 15
 jours avant la session. Le SCPF décide des exceptions pour de justes motifs.
 2
 
-Le candidat qui ne se présente pas à l'examen ou qui a subi un échec
-peut se réinscrire auprès du SCPF, au plus tard dans les 30 jours qui précèdent une nouvelle session et s'acquitter dans le même délai de la taxe
-prescrite.
+Le candidat qui ne se présente pas à l'examen ou qui a subi un échec peut
+se réinscrire auprès du SCPF, au plus tard dans les 30 jours qui précèdent
+une nouvelle session et s'acquitter dans le même délai de la taxe prescrite.
 3
 
 Le candidat qui échoue aux épreuves de tir a la possibilité de refaire ces
@@ -232,12 +233,11 @@ Emoluments de formation et d'examen
 Au moment de son inscription au cours, le candidat s'acquitte d'un émolument de formation et d'examen fixé par le Conseil d'Etat.
 1
 
-Le candidat qui se réinscrit à un nouvel examen, à la suite d'un échec,
-doit s'acquitter d'un émolument complémentaire fixé par le Conseil d'Etat.
+Le candidat qui se réinscrit à un nouvel examen, à la suite d'un échec, doit
+s'acquitter d'un émolument complémentaire fixé par le Conseil d'Etat.
 2
 
-Le candidat qui, pour une raison de force majeure dûment annoncée, renonce à l'examen peut se présenter à la session suivante sans nouvel
-émolument, une fois au plus.
+Le candidat qui, pour une raison de force majeure dûment annoncée, renonce à l'examen peut se présenter à la session suivante sans nouvel émolument, une fois au plus.
 3
 
 4
@@ -252,8 +252,8 @@ Art. 9
 
 Résultat d'examen et recours
 
-Le résultat de l'examen est notifié à chaque candidat par le SCPF dans
-les 15 jours suivant le déroulement des épreuves.
+Le résultat de l'examen est notifié à chaque candidat par le SCPF dans les
+15 jours suivant le déroulement des épreuves.
 1
 
 2
@@ -311,8 +311,8 @@ Art. 13
 
 Horaire de travail des gardes-faune
 
-Le modèle horaire appliqué est celui de la durée annuelle du temps de
-travail. Celle-ci est répartie en fonction des fluctuations saisonnières du volume effectif de travail.
+Le modèle horaire appliqué est celui de la durée annuelle du temps de travail. Celle-ci est répartie en fonction des fluctuations saisonnières du volume
+effectif de travail.
 1
 
 Le garde-faune est tenu de fournir la preuve de l'exécution du minimum
@@ -321,7 +321,8 @@ travail dans l'administration cantonale. Ce temps de travail est réparti sur 5
 ou 6 jours par semaine, il comprend une proportion de travail de nuit adaptée aux nécessités particulières de son périmètre de gardiennage.
 2
 
-Le garde-faune fournit à son chef de secteur un programme hebdomadaire qui doit être remis au plus tard le dimanche pour la semaine suivante.
+Le garde-faune fournit à son chef de secteur un programme hebdomadaire
+qui doit être remis au plus tard le dimanche pour la semaine suivante.
 3
 
 Le garde-faune remet également chaque semaine à son chef de secteur
@@ -339,8 +340,9 @@ Service spécial
 Selon les circonstances, le chef de secteur peut exiger de ses collaborateurs qu'ils accomplissent leur service à des endroits et jours déterminés.
 1
 
-A l'exclusion des périodes de vacances, le chef de secteur peut faire appel en tout temps à ses collaborateurs lorsqu'une situation particulière
-exige une intervention rapide ou une action spéciale ou collective.
+A l'exclusion des périodes de vacances, le chef de secteur peut faire appel
+en tout temps à ses collaborateurs lorsqu'une situation particulière exige une
+intervention rapide ou une action spéciale ou collective.
 2
 
 Art. 15
@@ -374,7 +376,8 @@ différentes indemnités qui sont définies par une décision spécifique du
 Conseil d'Etat.
 3
 
-Le garde-faune qui dispose d'un chien de travail reconnu utile à sa fonction par le SCPF est exonéré de la taxe due pour la médaille.
+Le garde-faune qui dispose d'un chien de travail reconnu utile à sa fonction
+par le SCPF est exonéré de la taxe due pour la médaille.
 4
 
 Le garde-faune est autorisé à utiliser ses armes privées dans le cadre de
@@ -382,8 +385,9 @@ son travail pour autant que ce matériel soit enregistré au bureau des armes
 et annoncé au SCPF.
 5
 
-En général, le garde-faune est tenu de restituer l'équipement de service
-en cas de démission ou de renvoi. Le Conseil d'Etat fixe les critères d'aliénation éventuelle du matériel dans une directive.
+En général, le garde-faune est tenu de restituer l'équipement de service en
+cas de démission ou de renvoi. Le Conseil d'Etat fixe les critères d'aliénation
+éventuelle du matériel dans une directive.
 6
 
 Art. 17
@@ -454,21 +458,21 @@ le gibier blessé, malade ou dépérissant, en informant chaque fois et
 sans délai le garde-faune.
 
 Le garde auxiliaire a la priorité pour effectuer des tirs d'assainissement et
-de régulation dans les districts francs de son secteur, dans la mesure où
-ces tirs dépassent les possibilités des gardes-faune. Demeure réservé l'article 5 alinéa 2 LcChP.
+de régulation dans les districts francs de son secteur, dans la mesure où ces
+tirs dépassent les possibilités des gardes-faune. Demeure réservé l'article 5
+alinéa 2 LcChP.
 4
 
-Le garde auxiliaire peut bénéficier d'une indemnité adaptée au volume
-des prestations effectuées durant l'année, selon une directive interne, établie par le SCPF et approuvée par le chef du département.
+Le garde auxiliaire peut bénéficier d'une indemnité adaptée au volume des
+prestations effectuées durant l'année, selon une directive interne, établie par
+le SCPF et approuvée par le chef du département.
 5
 
 L'engagement d'un garde auxiliaire sur un autre périmètre de gardiennage
-que celui pour lequel il a été nommé, nécessite l'autorisation du chef de
-secteur où la prestation est prévue.
+que celui pour lequel il a été nommé, nécessite l'autorisation du chef de secteur où la prestation est prévue.
 6
 
-Lorsqu'un garde auxiliaire change de domicile et s'établit sur un autre secteur de gardiennage, son rattachement à un autre garde-faune est subordonné au respect des dispositions relatives à une procédure ordinaire de
-nomination.
+Lorsqu'un garde auxiliaire change de domicile et s'établit sur un autre secteur de gardiennage, son rattachement à un autre garde-faune est subordonné au respect des dispositions relatives à une procédure ordinaire de nomination.
 7
 
 Le SCPF édicte une directive interne sur les droits, les devoirs et les
@@ -524,12 +528,12 @@ carte d’invité par année.
 Le chasseur hôte ne peut bénéficier que d’une seule carte d’invité par année.
 3
 
-La carte d’invité permet de chasser durant 2 journées consécutives ou
-dissociées, à l’exclusion des 3 premiers jours de la chasse haute.
+La carte d’invité permet de chasser durant 2 journées consécutives ou dissociées, à l’exclusion des 3 premiers jours de la chasse haute.
 4
 
 Le nombre de cartes d’invité annuellement délivrées peut être fixé par le
-SCPF en fonction des plans de chasse adoptés pour les différentes espèces concernées, et du nombre de preneurs de permis.
+SCPF en fonction des plans de chasse adoptés pour les différentes espèces
+concernées, et du nombre de preneurs de permis.
 5
 
 Art. 24
@@ -537,14 +541,13 @@ Art. 24
 Formation continue
 
 Le porteur du permis de chasse reçoit annuellement, à titre de formation
-continue, le journal de sa corporation. La taxe d'abonnement à ce journal
-est comprise dans le prix du permis de chasse.
+continue, le journal de sa corporation. La taxe d'abonnement à ce journal est
+comprise dans le prix du permis de chasse.
 1
 
-Le preneur de permis qui utilise une arme à canon rayé ou une arme à
-canon lisse doit être en mesure de le faire avec efficience et sans danger,
-tant pour lui-même que pour autrui. Afin de justifier de ses capacités, il est
-tenu de fournir une attestation annuelle sur la sûreté du tir.
+Le preneur de permis qui utilise une arme à canon rayé ou une arme à canon lisse doit être en mesure de le faire avec efficience et sans danger, tant
+pour lui-même que pour autrui. Afin de justifier de ses capacités, il est tenu
+de fournir une attestation annuelle sur la sûreté du tir.
 2
 
 9
@@ -554,21 +557,21 @@ Les modalités de l'attestation sur la sûreté du tir correspondent aux exigenc
 3
 
 Les attestations validant la réussite de l'exercice sur la sûreté du tir dans
-un autre canton sont reconnues pour autant que les exigences émises par
-le SCPF soient respectées.
+un autre canton sont reconnues pour autant que les exigences émises par le
+SCPF soient respectées.
 4
 
 Art. 25
 
 Contrôle
 
-Tout chasseur doit être porteur de son permis ou d'une pièce d'identité valable et de son carnet de contrôle ou un document similaire (ci-après: carnet de contrôle). Sur réquisition du surveillant de la faune, il est tenu de
-fournir tous les renseignements relatifs au tir d'un animal ou à son matériel
-de chasse.
+Tout chasseur doit être porteur de son permis ou d'une pièce d'identité valable et de son carnet de contrôle ou un document similaire (ci-après: carnet
+de contrôle). Sur réquisition du surveillant de la faune, il est tenu de fournir
+tous les renseignements relatifs au tir d'un animal ou à son matériel de
+chasse.
 1
 
-Sur réquisition du surveillant de la faune, il est tenu de fournir tous les
-renseignements relatifs au tir d'un animal ou à son matériel de chasse.
+Sur réquisition du surveillant de la faune, il est tenu de fournir tous les renseignements relatifs au tir d'un animal ou à son matériel de chasse.
 2
 
 Art. 26
@@ -580,7 +583,8 @@ contre les dommages qu'il pourrait causer en qualité de détenteur d'armes
 et/ou de chiens.
 1
 
-S'il ne présente pas une quittance d'assurance responsabilité civile le couvrant pour la garantie précitée, le montant de la prime d'assurance collective du canton sera perçu avec le prix du permis.
+S'il ne présente pas une quittance d'assurance responsabilité civile le couvrant pour la garantie précitée, le montant de la prime d'assurance collective
+du canton sera perçu avec le prix du permis.
 2
 
 Art. 27
@@ -618,11 +622,15 @@ Art. 29
 
 Armes de chasse
 
-Pour la chasse avec arme à canon rayé, il ne peut être utilisé que des carabines à répétition manuelle ou à canon basculant, disposant d'un seul canon rayé d'un calibre minimal de 7 millimètres.
+Pour la chasse avec arme à canon rayé, il ne peut être utilisé que des carabines à répétition manuelle, à bloc tombant ou à canon basculant, disposant d'un seul canon rayé d'un calibre minimal de 7 millimètres. *
 1
 
-L'utilisation d'une arme à canon rayée disposant d'un magasin est permise pour autant que celui-ci soit conservé dans sa configuration originale.
+L'utilisation d'une arme à canon rayée disposant d'un magasin est permise
+pour autant que celui-ci soit conservé dans sa configuration originale.
 2
+
+Les express à canon rayé d'un calibre minimal de 7 millimètres sont autorisés lors de la chasse spéciale au sanglier. *
+2bis
 
 Le calibre des armes à canon lisse doit être de 12 à 20. Ces armes à canon lisse à un ou deux canons ne doivent pouvoir contenir que deux cartouches.
 3
@@ -638,22 +646,20 @@ de chasse par l'instance qu'il désigne.
 Art. 30
 1
 
-Pour la chasse avec arme à canon rayé:
-
-a)
-b)
-c)
-d)
-2
-
 Munitions autorisées
 
-la cartouche à balle d'une énergie initiale de 3500 joules (EO) au minimum;
+Pour la chasse avec arme à canon rayé:
+
+a) * la cartouche à balle d'une énergie initiale de 3000 joules (EO) au minimum;
+b)
 la balle blindée est interdite, à l’exception du tir de la marmotte;
+c)
 la cartouche à balle d’un calibre allant du .22 Hornet jusqu’au 5.6X52
 est autorisée pour le tir des petits prédateurs à l’affût;
+d)
 les munitions avec des projectiles en plomb ou comprenant un noyau
 en plomb sont interdites.
+2
 
 Pour la chasse avec arme à canon lisse:
 
@@ -667,7 +673,6 @@ la cartouche à grenaille est interdite pour le tir du sanglier;
 la cartouche à grenaille contenant du plomb est interdite pour la
 chasse aux oiseaux d’eau;
 la cartouche à balle, uniquement autorisée pour le tir du sanglier;
-
 11
 
 922.100
@@ -692,10 +697,10 @@ Art. 32
 
 Prescriptions techniques
 
-Il est interdit de tirer le cerf, le chevreuil, le sanglier et le chamois à une
-distance de plus de 250 mètres et la marmotte à une distance de plus de
-150 mètres. La distance de 40 mètres est un maximum pour le tir avec une
-arme à canon lisse. Une erreur d'estimation des distances de tir d'au maximum 10 pour cent est tolérée.
+Il est interdit de tirer le cerf, le chevreuil, le sanglier et le chamois à une distance de plus de 250 mètres et la marmotte à une distance de plus de 150
+mètres. La distance de 40 mètres est un maximum pour le tir avec une arme
+à canon lisse. Une erreur d'estimation des distances de tir d'au maximum 10
+pour cent est tolérée.
 1
 
 En outre, aucun gibier ne peut être abattu à moins de 100 mètres d'une
@@ -703,16 +708,25 @@ zone d'habitation ou d'un bâtiment dans lequel une activité humaine est
 constatée, d'un cimetière, d'un terrain de sport ou d'un autre terrain d'agrément public. Une distance identique de sécurité est à conserver pour l'utilisation d'un poste de chasse.
 2
 
-Dès qu'un chasseur se déplace avec un moyen de locomotion, il doit décharger son arme. Les modalités de déplacement avec une arme à feu
-sont précisées dans l'arrêté périodique.
+Dès qu'un chasseur se déplace avec un moyen de locomotion, il doit décharger son arme. Les modalités de déplacement avec une arme à feu sont
+précisées dans l'arrêté périodique.
 3
 
-Le tir depuis l'intérieur d'un véhicule, même à l'arrêt, est en principe interdit. A titre exceptionnel, une dérogation peut être accordée par le SCPF.
+Le tir depuis l'intérieur d'un véhicule, même à l'arrêt, est en principe interdit.
+A titre exceptionnel, une dérogation peut être accordée par le SCPF.
 4
 
 Les instruments d'optique tels que les jumelles, longues-vues, lunettes de
-visée et télémètres sont autorisés. Les appareils électroniques de reproduction du son pour attirer les animaux, appareils produisant des électro chocs, sources lumineuses artificielles, miroirs ou autres objets éblouissants ainsi que dispositifs de visée laser ou de visée nocturne et combinaisons d’appareils de fonction comparable ainsi qu’aéronefs civils sans occupant, en particulier drones, sont interdits lors de l'exercice de la chasse.
+visée et télémètres sont autorisés. *
 5
+
+Pendant les 24 heures du jour de chasse autorisé, la détention et l'utilisation des instruments d'optique à vision nocturne ou thermique, des appareils
+électroniques de reproduction du son pour attirer les animaux, des appareils
+produisant des électrochocs, des sources lumineuses artificielles, des miroirs ou autres objets éblouissants ainsi que des dispositifs de visée laser ou
+de visée nocturne et combinaisons d’appareils de fonction comparable ainsi
+qu’aéronefs civils sans occupant, en particulier drones, sont interdites pour
+le chasseur et tout accompagnant. *
+5bis
 
 6
 
@@ -729,13 +743,12 @@ La construction d'un poste fixe d'affût et son utilisation sont interdites. Le
 chasseur peut aménager un poste provisoire pour autant qu'il se serve exclusivement des matériaux disponibles sur place (sans recours à des clous
 ou des vis). Une bâche peut être utilisée uniquement pour une fonction de
 couverture contre les précipitations météorologiques. L'aménagement d'un
-tel poste ne donne aucune exclusivité sur son utilisation. Par contre la responsabilité de la remise en état des lieux après la chasse revient au chas seur qui a aménagé le poste; les dispositions applicables en matière de police des constructions sont en outre réservées.
+tel poste ne donne aucune exclusivité sur son utilisation. Par contre la responsabilité de la remise en état des lieux après la chasse revient au chasseur qui a aménagé le poste; les dispositions applicables en matière de police des constructions sont en outre réservées.
 8
 
 La mise en place et l'utilisation provisoires d'une tente de bivouac dans le
 terrain ouvert à la chasse sont autorisées, sous réserve du respect des
-autres exigences légales en la matière (forêt, aménagement du territoire,
-règlements communaux, etc.).
+autres exigences légales en la matière (forêt, aménagement du territoire, règlements communaux, etc.).
 9
 
 Art. 33
@@ -767,18 +780,20 @@ sur l'aptitude d'un chien, le SCPF tranche.
 
 Afin de respecter les prescriptions fédérales en matière de protection des
 animaux, chaque chien de chasse utilisé doit avoir reçu une éducation adéquate et disposer de toutes les aptitudes nécessaires à l'exercice de la
-chasse pour laquelle il est engagé. Pour la recherche, l’arrêt et le rapport,
-la chasse au terrier et la chasse aux sangliers, seuls les chiens pouvant attester d’un examen d’aptitude effectué par la FVSC, ainsi que les épreuves
+chasse pour laquelle il est engagé. Pour la recherche, l’arrêt et le rapport, la
+chasse au terrier et la chasse aux sangliers, seuls les chiens pouvant attester d’un examen d’aptitude effectué par la FVSC, ainsi que les épreuves
 dont les exigences correspondent à celles prévues par le règlement du
-Conseil d’administration de la Communauté de travail pour chiens de
-chasse (ci-après: CoTCH), et qui sont organisées par des associations cynologiques validées par la CoTCH, sont reconnus pas le SCPF.
+Conseil d’administration de la Communauté de travail pour chiens de chasse
+(ci-après: CoTCH), et qui sont organisées par des associations cynologiques
+validées par la CoTCH, sont reconnus pas le SCPF.
 3
 
 13
 
 922.100
 Sur rapport écrit d'un garde-faune, le SCPF peut interdire l'utilisation d'un
-chien manifestement inapte; le cas échéant cette interdiction peut être levée dès que le propriétaire de l'animal pourra attester de la réussite d'une
+chien manifestement inapte; le cas échéant cette interdiction peut être levée
+dès que le propriétaire de l'animal pourra attester de la réussite d'une
 épreuve confirmant l'aptitude du chien concerné.
 4
 
@@ -791,18 +806,19 @@ l'année précédente ou le nouveau chasseur ayant réussi l'examen est autoris�
 1
 
 a)
-b)
-
 dans les territoires d'essais de chiens portés sur la carte de chasse;
-du 1er au 31 août dans les territoires ouverts à la chasse le mardi, jeudi, samedi et dimanche. Le chasseur doit accompagner son chien et
+b) * du 1er au 31 août dans les territoires ouverts à la chasse le mardi, jeudi, samedi et dimanche. Le chasseur doit accompagner son chien et
 faire son possible pour le ramener au domicile. Si le chien erre sans
-contrôle, le chasseur est punissable.
-
-Dès que le chien s'écarte du territoire autorisé, le chasseur doit en informer le garde-faune ou la police.
+contrôle, le chasseur est punissable;
+c) * l'entraînement des chiens d'arrêt est autorisé uniquement à partir du
+15 août.
+Dès que le chien s'écarte du territoire autorisé, le chasseur doit en informer
+le garde-faune ou la police.
 2
 
-Les essais des chiens sont interdits dans les districts francs ainsi que
-dans les autres zones de protection sous réserve d'autres dispositions prévues dans l'arrêté périodique ou dans un avenant.
+Les essais des chiens sont interdits dans les districts francs ainsi que dans
+les autres zones de protection sous réserve d'autres dispositions prévues
+dans l'arrêté périodique ou dans un avenant.
 3
 
 Art. 35
@@ -818,27 +834,28 @@ Art. 36
 Chien de rouge, liste officielle et utilisation pour l'exercice de la
 chasse
 
-Est autorisé à entreprendre des recherches de gibier, le conducteur dont
-le chien rempli les conditions suivantes:
+Est autorisé à entreprendre des recherches de gibier, le conducteur dont le
+chien rempli les conditions suivantes:
 1
 
 a)
 b)
 
-c)
-
 14
 
-avoir réussi durant l'année en cours un examen d'aptitude reconnu
-par le SCPF, ou
+avoir réussi durant l'année en cours un examen d'aptitude reconnu par
+le SCPF, ou
 avoir participé à un cours de répétition organisé par la FVSC dans les
 trois années qui suivent la réussite de l'examen, puis selon cette
 même fréquence par la suite, ou
+
+922.100
+c)
+
 pouvoir attester la réussite d'un examen d'aptitude et apporter la
 preuve de recherches régulières et réussies, opérées sur du gibier
 blessé.
 
-922.100
 Seuls les examens d'aptitudes effectués par la FVSC, ainsi que les
 épreuves dont les exigences correspondent à celles prévues par le règlement du CoTCH, et qui sont organisées par des associations cynologiques
 validées par le CoTCH, sont reconnus par le SCPF.
@@ -865,7 +882,8 @@ pour lui-même et les membres de son groupe de chasse.
 
 Durant la chasse haute, le chien de rouge doit être tenu en laisse courte.
 
-Le lâcher du chien, au-delà de la laisse longue, doit être motivé et annoncé préalablement dans chaque cas au garde-faune.
+Le lâcher du chien, au-delà de la laisse longue, doit être motivé et annoncé
+préalablement dans chaque cas au garde-faune.
 7
 
 Art. 37
@@ -887,26 +905,25 @@ Sous réserve de dispositions contraires dans l'arrêté périodique ou l'avenan
 Il n'y a pas de jours de trêve pour la chasse aux petits prédateurs.
 
 Art. 39
+1
 
 Chasse de nuit
 
-Hormis la chasse aux petits prédateurs, la chasse de nuit est interdite,
-soit:
-1
+Hormis la chasse aux petits prédateurs, la chasse de nuit est interdite, soit:
 
 a)
-b)
-c)
 
 en septembre de 20h15 à 06h30;
-du 1er au 15 octobre de 20h00 à 06h45;
-du 16 au 31 octobre de 19h00 à 07h30;
 15
 
 922.100
+b)
+c)
 d)
 e)
 
+du 1er au 15 octobre de 20h00 à 06h45;
+du 16 au 31 octobre de 19h00 à 07h30;
 du 1er novembre au 30 novembre de 18h00 à 07h00;
 du 1er décembre au 15 février de 18h00 à 08h00.
 
@@ -932,17 +949,17 @@ La chasse dans les vignes est autorisée dès le 25 octobre. Cette disposition n
 cultures, pour autant que la récolte du raisin soit terminée.
 1
 
-Dans les vergers et dans les cultures, la chasse est autorisée dès la fin
-des récoltes.
+Dans les vergers et dans les cultures, la chasse est autorisée dès la fin des
+récoltes.
 2
 
 Art. 42
 
 Appâts
 
-La pose de nourriture ou de toute substance destinée à attirer, localiser
-ou stabiliser le gibier est interdite à l'exception des appâts admis pour
-l'exercice de la chasse à l'affût aux petits prédateurs.
+La pose de nourriture ou de toute substance destinée à attirer, localiser ou
+stabiliser le gibier est interdite à l'exception des appâts admis pour l'exercice
+de la chasse à l'affût aux petits prédateurs.
 1
 
 Art. 43
@@ -954,6 +971,9 @@ avenant, les animaux suivants sont protégés: le mouflon, la chèvre de chamois
 ou un dispositif similaire.
 1
 
+16
+
+922.100
 Art. 44
 
 Erreur de tir et tir du gibier protégé ou non autorisé
@@ -964,17 +984,13 @@ de le présenter personnellement au garde-faune du secteur de l’endroit où
 l’animal a été abattu.
 1
 
-16
-
-922.100
-Il doit prendre toutes les mesures nécessaires à la conservation et à
-l'identification de ce gibier. Le chasseur qui ne se conforme pas à ces dispositions, qui cherche à soustraire le gibier aux organes de contrôle, à le
-mutiler en vue de le rendre méconnaissable, à l'abandonner volontairement
-ou à l'utiliser à son profit, sera dénoncé.
+Il doit prendre toutes les mesures nécessaires à la conservation et à l'identification de ce gibier. Le chasseur qui ne se conforme pas à ces dispositions, qui cherche à soustraire le gibier aux organes de contrôle, à le mutiler
+en vue de le rendre méconnaissable, à l'abandonner volontairement ou à
+l'utiliser à son profit, sera dénoncé.
 2
 
 En cas de tir accidentel d'un animal protégé ou non autorisé et annoncé
-correctement, les taxes forfaitaires suivantes sont appliquées:
+correctement, pour le porteur de permis dont l'espèce concernée est autorisée, les taxes forfaitaires suivantes sont appliquées: *
 3
 
 a)
@@ -982,85 +998,82 @@ a)
 durant la chasse haute:
 1.
 tir d'une chèvre de chamois allaitante:
-2.
-3.
-
+Fr. 300.2.
 tir d'un cabri de chamois:
+Fr. 200.3.
 tir d'un éterle de chamois non autorisé:
+Fr. 200.4.
+erreur de tir sur la catégorie chamois
+lorsque le chasseur ne dispose plus du
+droit de tir correspondant:
+Fr. 200.5.
+tir d'une chevrette allaitante:
+Fr. 250.6.
+tir d'un faon de chevreuil:
+Fr. 200.6bis. * tir d'un brocard sans bois ou dont la longueur des bois est inférieure à 5cm y.c.:
+Fr. 250.6ter. * tir d'un brocard dont la longueur est supérieure à 5cm et jusqu'à 15cm y.c.:
+Fr. 300.quater
+6
+.*
+tir d'un brocard dont la longueur est supérieure à 15cm:
+Fr. 350.7.
+tir d'une 3e biche ou bichette:
+Fr. 500.8. * tir d'un daguet non-chétif dont la longueur
+des bois est supérieure à 25cm et jusqu'à
+30cm y.c.:
+Fr. 750.9. * tir d'un daguet non-chétif dont la longueur
+des bois est supérieure à 30cm et jusqu'à
+35cm y.c.:
+Fr. 1'000.10. * tir d'un daguet non-chétif dont la longueur
+des bois est supérieure à 35cm:
+Fr. 1'250.11. tir d'une laie allaitante:
+Fr. 250.17
 
-Fr. 300.Fr. 200.Fr. 200.-
-
-4.
-
+922.100
 b)
 
 c)
 
-erreur de tir sur la catégorie chamois
-lorsque le chasseur ne dispose plus du
-droit de tir correspondant:
-5.
-tir d'une chevrette allaitante:
-6.
-tir d'un faon de chevreuil:
-7.
-tir d'une 3e biche ou bichette:
-8.
-tir d'un daguet non-chétif dont la longueur
-des bois est supérieur à 25cm et jusqu'à
-30cm y.c.:
-9.
-tir d'un daguet non-chétif dont la longueur
-des bois est supérieur à 30cm et jusqu'à
-35cm y.c.:
-10. tir d'un daguet non-chétif dont la longueur
-des bois est supérieur à 35cm:
-11. tir d'une laie allaitante:
-durant la chasse au brocard:
-1.
-tir d'une chevrette allaitante ou non:
-2.
-tir d'un faon de chevreuil:
-3.
-tir d'une laie allaitante:
-durant la chasse particulière au chevreuil:
-1.
-tir d'une 2e chevrette:
-2.
-tir d'une 2e chevrette allaitante:
-3.
-tir d'une laie allaitante:
-
-Fr. 200.Fr. 250.Fr. 200.Fr. 500.-
-
-Fr. 750.-
-
-Fr. 1'000.Fr. 1'250.Fr. 250.-
-
-Fr. 300.Fr. 200.Fr. 250.Fr. 200.Fr. 300.Fr. 250.17
-
-922.100
 d)
 e)
 
-durant le permis S:
+durant la chasse au brocard:
+1.
+tir d'une chevrette allaitante ou non:
+Fr. 300.2.
+tir d'un faon de chevreuil:
+Fr. 200.3.
+tir d'une laie allaitante:
+Fr. 250.durant la chasse particulière au chevreuil:
+1.
+tir d'une 2e chevrette:
+Fr. 200.2.
+tir d'une 2e chevrette allaitante:
+Fr. 300.2bis. * tir d'un brocard sans bois ou dont la longueur des bois est inférieure à 5cm y.c.:
+Fr. 250.2ter. * tir d'un brocard dont la longueur est supérieure à 5cm et jusqu'à 15cm y.c.:
+Fr. 300.quater
+2
+.*
+tir d'un brocard dont la longueur est supérieure à 15cm:
+Fr. 350.3.
+tir d'une laie allaitante:
+Fr. 250.durant le permis S:
 1.
 tir d'une laie allaitante:
-durant la régulation du bouquetin:
+Fr. 250.durant la régulation du bouquetin:
 1.
 tir d'une femelle allaitante:
-2.
+Fr. 350.2.
 tir d'un cabri de bouquetin:
-
-Fr. 250.Fr. 350.Fr. 200.-
+Fr. 200.-
 
 Dans tous les autres cas, le tir d'un animal protégé ou non autorisé est
-sanctionné par une amende et par le paiement de la bête au tarif officiel
-fixé par le Conseil d'Etat, bête entière vidée dans la peau.
+sanctionné par une amende et par le paiement de la bête au tarif officiel fixé
+par le Conseil d'Etat, bête entière vidée dans la peau.
 4
 
-Lors du tir d’un animal protégé ou non autorisé, la tête de l’animal qui
-porte un trophée est confisqué au moment de la présentation du gibier.
+Lors du tir d’un animal protégé ou non autorisé, la tête de l’animal qui porte
+un trophée est confisqué au moment de la présentation du gibier.
 5
 
 Dans tous les cas susmentionnés, le chasseur a l'obligation de prendre en
@@ -1077,6 +1090,9 @@ Tout animal sur lequel le chasseur a tiré doit être recherché. Cette exigence
 La recherche du gibier blessé dans un district franc s'opère sous la supervision du garde-faune qui fixe les conditions.
 2
 
+18
+
+922.100
 Art. 46
 
 Gibier à présenter ou à annoncer
@@ -1085,7 +1101,8 @@ Le cerf, le chamois, le chevreuil et le sanglier doivent être présentés
 conformément aux dispositions de l'arrêté périodique ou de l'avenant.
 1
 
-Dans le cadre de la prévention des épizooties, tout gibier malade ou trouvé mort doit être annoncé au garde-faune du secteur.
+Dans le cadre de la prévention des épizooties, tout gibier malade ou trouvé
+mort doit être annoncé au garde-faune du secteur.
 2
 
 Art. 47
@@ -1097,25 +1114,24 @@ d'une autorisation spéciale a le droit, les jours de chasse du permis correspon
 la chasse.
 1
 
-Lors de la chasse haute, le chasseur peut se rendre à partir de 12h00
-avec son arme dans le secteur de chasse le dimanche qui précède l'ouverture ainsi que le 2e dimanche de chasse. A cet effet, l'utilisation des véhicules à moteur est libre pour autant que la route soit ouverte à tous.
+Lors de la chasse haute, le chasseur peut se rendre à partir de 12h00 avec
+son arme dans le secteur de chasse le dimanche qui précède l'ouverture
+ainsi que le 2e dimanche de chasse. A cet effet, l'utilisation des véhicules à
+moteur est libre pour autant que la route soit ouverte à tous.
 2
 
-18
-
-922.100
-Lors de la chasse basse, le chasseur peut se rendre, la veille au soir à
-partir de 18h00, dans son logement de chasse avec son arme. A cet effet,
-l'utilisation des véhicules à moteur est libre pour autant que la route soit ouverte à tous.
+Lors de la chasse basse, le chasseur peut se rendre, la veille au soir à partir de 18h00, dans son logement de chasse avec son arme. A cet effet, l'utilisation des véhicules à moteur est libre pour autant que la route soit ouverte
+à tous.
 3
 
-Pour tous les déplacements avec un véhicule, l'arme doit être déchargée
-et rangée dans une housse de protection fermée. En l'absence d'une
-housse de protection, l'arme doit être mise hors service.
+Pour tous les déplacements avec un véhicule, l'arme doit être déchargée et
+rangée dans une housse de protection fermée. En l'absence d'une housse
+de protection, l'arme doit être mise hors service.
 4
 
 Le fait d'être en possession de plusieurs permis n'autorise pas à chasser
-en étant porteur de 2 armes différentes, l'une à canon rayé et l'autre à ca non lisse.
+en étant porteur de 2 armes différentes, l'une à canon rayé et l'autre à canon
+lisse.
 5
 
 Art. 48
@@ -1133,15 +1149,19 @@ chasse en Valais sont considérés comme des personne qualifiées. Ils sont
 habilités à effectuer les contrôles, à poser les marques de contrôle et à établir la fiche d’accompagnement du gibier.
 2
 
-Les marques de contrôle sont disponibles aux postes de contrôle du gibier, elles peuvent également être demandées aux gardes-faune.
+19
+
+922.100
+Les marques de contrôle sont disponibles aux postes de contrôle du gibier,
+elles peuvent également être demandées aux gardes-faune.
 3
 
 La fiche d’accompagnement du gibier peut être téléchargée sur le site Internet du SCPF, elle est également disponible aux postes de contrôle du gibier.
 4
 
-Pour les sangliers, l’examen de dépistage des trichines est obligatoire.
-Cet examen doit être effectué dans tous les cas, même si aucune anomalie
-n’a été constatée par la personne qualifiée.
+Pour les sangliers, l’examen de dépistage des trichines est obligatoire. Cet
+examen doit être effectué dans tous les cas, même si aucune anomalie n’a
+été constatée par la personne qualifiée.
 5
 
 Les échantillons requis pour l’examen de dépistage doivent être prélevés
@@ -1160,12 +1180,10 @@ Tout chasseur a l'obligation de remettre à l'autorité compétente une liste
 complète du gibier abattu. A cet effet, il lui est remis un carnet de contrôle.
 1
 
-19
-
-922.100
 Le chasseur qui abat un gibier doit l'inscrire au moyen d'un stylo à bille
-dans son carnet de contrôle, avec tous les détails requis, dès qu'il se
-trouve près de l'animal abattu, avant toute manipulation et tout déplacement. Tout gribouillage ou gommage rendant l'inscription illisible est interdit.
+dans son carnet de contrôle, avec tous les détails requis, dès qu'il se trouve
+près de l'animal abattu, avant toute manipulation et tout déplacement. Tout
+gribouillage ou gommage rendant l'inscription illisible est interdit.
 2
 
 Le carnet de contrôle fait partie intégrante du permis. Sa perte entraîne
@@ -1182,7 +1200,8 @@ Art. 50
 
 Chats errants
 
-Seuls les organes de surveillance de la faune sauvage sont habilités à tirer les chats errants.
+Seuls les organes de surveillance de la faune sauvage sont habilités à tirer
+les chats errants.
 1
 
 Art. 51
@@ -1194,15 +1213,18 @@ dans les arrêtés spéciaux, les dispositions spécifiques régissant la pratiq
 de la chasse.
 1
 
+20
+
+922.100
 4 Dommages causés par la faune sauvage
 Art. 52
 
 Mesures préventives
 
-Les plantations seront entourées d'une protection efficace ou traitées
-avec des produits répulsifs expérimentés et conseillés par les stations arboricoles et viticoles; celles-ci rappellent ces mesures préventives en temps
-opportun par des communiqués et donnent périodiquement des conseils
-aux intéressés.
+Les plantations seront entourées d'une protection efficace ou traitées avec
+des produits répulsifs expérimentés et conseillés par les stations arboricoles
+et viticoles; celles-ci rappellent ces mesures préventives en temps opportun
+par des communiqués et donnent périodiquement des conseils aux intéressés.
 1
 
 Les arbres rongés doivent être mastiqués immédiatement afin d'éviter une
@@ -1213,13 +1235,9 @@ aggravation du dommage.
 
 Demeurent réservées les mesures préventives prévues par la LcChP.
 
-Les mesures préventives dans les forêts contiennent notamment l'amélioration des biotopes définis en collaboration entre les propriétaires et les
-services concernés.
+Les mesures préventives dans les forêts contiennent notamment l'amélioration des biotopes définis en collaboration entre les propriétaires et les services concernés.
 4
 
-20
-
-922.100
 Art. 53
 
 Réduction de l'indemnité
@@ -1247,7 +1265,8 @@ Art. 54
 
 Suppression de l'indemnité
 
-Aucune indemnité n'est allouée au lésé qui a omis de prendre les mesures préventives appropriées, à la suite d'une faute grave.
+Aucune indemnité n'est allouée au lésé qui a omis de prendre les mesures
+préventives appropriées, à la suite d'une faute grave.
 1
 
 2
@@ -1255,14 +1274,20 @@ Aucune indemnité n'est allouée au lésé qui a omis de prendre les mesures pr�
 Se rend en principe coupable d'une faute grave celui qui, notamment:
 
 a)
+
+néglige de prendre les mesures préventives qui, dans les mêmes circonstances, se seraient imposées à toute personne raisonnable;
+
+21
+
+922.100
 b)
 
 c)
 d)
 
-néglige de prendre les mesures préventives qui, dans les mêmes circonstances, se seraient imposées à toute personne raisonnable;
 néglige de prendre les mesures préventives que lui recommande le
-SCPF ou un surveillant de la faune sauvage, s'il existe un rapport raisonnable entre le coût effectif de ces mesures pour le lésé et l'ampleur du dommage qu'il s'agit de prévenir;
+SCPF ou un surveillant de la faune sauvage, s'il existe un rapport raisonnable entre le coût effectif de ces mesures pour le lésé et l'ampleur
+du dommage qu'il s'agit de prévenir;
 néglige tout entretien des moyens de prévention;
 ne procède pas aux récoltes en temps voulu.
 
@@ -1271,9 +1296,8 @@ Art. 55
 Administration de la preuve à futur
 
 Dès la constatation du dommage, le lésé doit en informer sans délai le
-SCPF pour permettre à celui-ci de procéder à toutes les constatations
-utiles en vue de prévenir la perte d'un moyen de preuve ou de trop grandes
-difficultés dans l'administration de la preuve.
+SCPF pour permettre à celui-ci de procéder à toutes les constatations utiles
+en vue de prévenir la perte d'un moyen de preuve ou de trop grandes difficultés dans l'administration de la preuve.
 1
 
 Le SCPF est notamment compétent pour requérir ou faire requérir des informations de personnes entendues à titre de renseignement, procéder ou
@@ -1284,18 +1308,14 @@ frais occasionnés sont supportés par le canton.
 Demeure réservée la possibilité pour le lésé de requérir, à ses frais, l'administration de la preuve à futur par le juge civil.
 3
 
-21
-
-922.100
-Le Conseil d'Etat désigne périodiquement les experts chargés de la taxation sur requête du SCPF. Pour des situations particulières, cette désigna tion intervient au cas par cas.
+Le Conseil d'Etat désigne périodiquement les experts chargés de la taxation sur requête du SCPF. Pour des situations particulières, cette désignation intervient au cas par cas.
 4
 
 Art. 56
 
 Fond cantonal
 
-Une contribution annuelle minimale de 25 francs par permis délivré est
-prélevée sur la taxe du permis de chasse.
+Une contribution annuelle minimale de 25 francs par permis délivré est prélevée sur la taxe du permis de chasse.
 1
 
 5 Dispositions diverses
@@ -1303,15 +1323,19 @@ Art. 57
 
 Autorisation particulière
 
-Le Conseil d'Etat fixe, par arrêté, la taxe perçue pour la délivrance de l'autorisation particulière de réguler le bouquetin et le chamois. Les taxes
-fixées incluent un émolument régalien, les frais administratifs et de décision. Le chasseur résidant en Valais bénéficie d'un tarif réduit.
+Le Conseil d'Etat fixe, par arrêté, la taxe perçue pour la délivrance de l'autorisation particulière de réguler le bouquetin et le chamois. Les taxes fixées
+incluent un émolument régalien, les frais administratifs et de décision. Le
+chasseur résidant en Valais bénéficie d'un tarif réduit.
 1
 
 Le SCPF est compétent pour réduire le montant de la taxe pour tenir
 compte des malformations et autres tares du gibier abattu.
 2
 
-La gratuité d'une autorisation particulière peut être accordée par le département en charge de la chasse dans des cas particuliers. Le don de tro phées provenant de tirs de régulation ou d'assainissement est de la compétence du SCPF.
+22
+
+922.100
+La gratuité d'une autorisation particulière peut être accordée par le département en charge de la chasse dans des cas particuliers. Le don de trophées provenant de tirs de régulation ou d'assainissement est de la compétence du SCPF.
 3
 
 Art. 58
@@ -1335,9 +1359,6 @@ son ordonnance d'application, ainsi que la loi cantonale d'application de la
 loi fédérale sur les armes, les accessoires d'armes et les munitions (LALArm) s'appliquent.
 1
 
-22
-
-922.100
 2
 
 Est réputée prohibée:
@@ -1377,14 +1398,19 @@ chasse sont déterminants.
 La définition des périmètres doit tenir compte:
 
 a)
-b)
 
 des buts fixés par la loi aux districts francs;
-des dispositions du plan directeur cantonal régissant les secteurs sur
-lesquels les districts francs exercent une incidence. Ces secteurs
-sont définis par le département en charge de l'aménagement du territoire.
+23
 
-Pour la création ou la suppression d'un district franc, les milieux concernés cités dans l'article 8 LcChP doivent être consultés.
+922.100
+b)
+
+des dispositions du plan directeur cantonal régissant les secteurs sur
+lesquels les districts francs exercent une incidence. Ces secteurs sont
+définis par le département en charge de l'aménagement du territoire.
+
+Pour la création ou la suppression d'un district franc, les milieux concernés
+cités dans l'article 8 LcChP doivent être consultés.
 5
 
 Art. 62
@@ -1395,19 +1421,14 @@ Conformément à l'article 11 alinéa 5 phrase 2 de la loi fédérale sur la
 chasse et la protection des mammifères et oiseaux sauvages (Loi sur la
 chasse, LChP), à l'article 9 de l'ordonnance concernant les districts francs
 fédéraux (ODF) et à l'article 9 de l'ordonnance sur les réserves d'oiseaux
-d'eau et de migrateurs d'importance internationale et nationale (OROEM),
-le SCPF édicte annuellement des dispositions concernant la régulation des
-effectifs d'espèces non protégées.
+d'eau et de migrateurs d'importance internationale et nationale (OROEM), le
+SCPF édicte annuellement des dispositions concernant la régulation des effectifs d'espèces non protégées.
 1
 
-23
-
-922.100
-Pour ce faire, le SCPF prépare une planification annuelle des tirs avec
-des indications concrètes concernant le but de la mesure, les tirs prévus,
-leur répartition parmi les classes d'âge et de sexe, les restrictions de temps
-et de lieu, les moyens autorisés, les personnes autorisées aux tirs (de manière concrète et individuelle), ainsi que les mesures d'accompagnement
-pour minimiser le dérangement.
+Pour ce faire, le SCPF prépare une planification annuelle des tirs avec des
+indications concrètes concernant le but de la mesure, les tirs prévus, leur répartition parmi les classes d'âge et de sexe, les restrictions de temps et de
+lieu, les moyens autorisés, les personnes autorisées aux tirs (de manière
+concrète et individuelle), ainsi que les mesures d'accompagnement pour minimiser le dérangement.
 2
 
 Art. 63
@@ -1419,20 +1440,14 @@ leurs annexes, ainsi que des avenants sont punies selon la LChP et selon
 les dispositions cantonales.
 1
 
-Doit être considérée comme infraction grave au sens de l'article 14 alinéa
-1 lettre g LcChP:
+Doit être considérée comme infraction grave au sens de l'article 14 alinéa 1
+lettre g LcChP:
 2
 
 a)
 b)
 c)
 d)
-e)
-
-f)
-g)
-h)
-i)
 
 24
 
@@ -1442,6 +1457,15 @@ l'inscription d'un gibier abattu par un autre chasseur, sous réserve de
 dispositions spécifiques;
 le fait de faire inscrire son gibier par un autre chasseur, sous réserve
 de dispositions spécifiques;
+
+922.100
+e)
+
+f)
+g)
+h)
+i)
+
 le non-respect des prescriptions relatives au contrôle du tir et à la recherche du gibier blessé. En particulier le fait de ne pas contrôler le
 lieu du tir, de ne pas rechercher un animal sur lequel un coup de feu a
 été lâché et qui n'est pas tombé sur place, de ne pas recourir à un
@@ -1451,55 +1475,60 @@ l'utilisation abusive et réitérée d'un véhicule à moteur;
 les menaces ou voies de fait à l'encontre d'autres chasseurs pendant
 la pratique de chasse;
 le non-respect des prescriptions de sécurité lors de l'utilisation d'une
-arme durant la pratique de la chasse, en particulier les tirs non fichant, le manque de visibilité et/ou l'identification sommaire de la
-cible, les tirs pouvant mettre en danger des biens ou des personnes.
+arme durant la pratique de la chasse, en particulier les tirs non fichant,
+le manque de visibilité et/ou l'identification sommaire de la cible, les
+tirs pouvant mettre en danger des biens ou des personnes.
 
-922.100
 Art. 64
 
 Dispositions transitoires
 
 Dans un délai transitoire de 4 ans, dès l’entrée en vigueur du présent règlement d’exécution, afin de justifier de ses capacités à utiliser son arme
 avec efficience le chasseur doit présenter, au minimum tous les 2 ans, une
-attestation correspondant aux modalités fixées dans la directive du SCPF
-relative aux exercices périodiques de tir. Pour 2021, le chasseur qui n’a pas
-fourni d’attestation depuis 2018, doit impérativement faire valoir une attestation justifiant de ses compétences de tir pour la délivrance de son permis
-de chasse.
+attestation correspondant aux modalités fixées dans la directive du SCPF relative aux exercices périodiques de tir. Pour 2021, le chasseur qui n’a pas
+fourni d’attestation depuis 2018, doit impérativement faire valoir une attestation justifiant de ses compétences de tir pour la délivrance de son permis de
+chasse.
 1
 
-Dans un délai transitoire de 2 ans, dès l’entrée du présent règlement, la
-cartouche à grenaille d'un diamètre de plus que 4,5 millimètres est tolérée
-pour l'exercice de la chasse selon l'article 30 alinéa 2 lettre a du présent règlement.
+Dans un délai transitoire de 2 ans, dès l’entrée en vigueur du présent règlement, la cartouche à grenaille d'un diamètre de plus que 4,5 millimètres
+est tolérée pour l'exercice de la chasse selon l'article 30 alinéa 2 lettre a du
+présent règlement. *
 2
 
 Dans un délai transitoire de 5 ans, dès l’entrée en vigueur du présent règlement, la munition, pour les armes à canon rayé, contenant du plomb est
-tolérée pour l'exercice de la chasse selon l'article 30 alinéa 1 lettre d du
-présent règlement, ceci afin de résorber les stocks de munition en circula tion. Tout achat de nouvelle munition doit concerner prioritairement de la
-munition sans plomb.
+tolérée pour l'exercice de la chasse selon l'article 30 alinéa 1 lettre d du présent règlement, ceci afin de résorber les stocks de munition en circulation.
+Tout achat de nouvelle munition doit concerner prioritairement de la munition
+sans plomb.
 3
 
-Les chiens ne répondant pas aux exigences minimales posées en matières de validation de compétences reconnues par le SCPF peuvent être
-engagés pour autant qu’ils ne présentent pas de risque pour eux ou pour le
-gibier. Un garde-faune peut interdire l'utilisation d'un chien manifestement
-inapte; cette interdiction est confirmée par le SCPF, elle est levée dès que
-le propriétaire de l'animal pourra attester de la réussite d'une épreuve
-confirmant l'aptitude du chien concerné. Après un délai de 3 ans, dès l’entrée en vigueur du présent règlement, seuls les chiens pouvant apporter la
-preuve d’une attestation de compétence selon l’article 33 du présent règlement, pourront être engagés.
+25
+
+922.100
+Les chiens ne répondant pas aux exigences minimales posées en matières
+de validation de compétences reconnues par le SCPF peuvent être engagés
+pour autant qu’ils ne présentent pas de risque pour eux ou pour le gibier. Un
+garde-faune peut interdire l'utilisation d'un chien manifestement inapte; cette
+interdiction est confirmée par le SCPF, elle est levée dès que le propriétaire
+de l'animal pourra attester de la réussite d'une épreuve confirmant l'aptitude
+du chien concerné. Après un délai de 3 ans, dès l’entrée en vigueur du présent règlement, seuls les chiens pouvant apporter la preuve d’une attestation de compétence selon l’article 33 du présent règlement, pourront être engagés.
 4
 
-25
+T1 Disposition transitoire de la modification du 28 juin 2022 *
+Art. T1-1 * Adaptations de dispositions et dispositions transitoires
+Dans un délai transitoire de 4 ans, dès l’entrée en vigueur du présent règlement d’exécution, afin de justifier de ses capacités à utiliser son arme
+avec efficience le chasseur doit présenter, au minimum tous les 2 ans, une
+attestation correspondant aux modalités fixées dans la directive du SCPF relative aux exercices périodiques de tir. Pour 2022, le chasseur qui n’a pas
+fourni d’attestation en 2021, doit impérativement faire valoir une attestation
+justifiant de ses compétences de tir pour la délivrance de son permis de
+chasse.
+1
+
+26
 
 922.100
 
 Tableau des modifications par date de décision
 Décision
-16.06.2021
-
-26
-
-Entrée en
-vigueur
-25.06.2021
 
 Elément
 
@@ -1507,12 +1536,154 @@ Modification
 
 Source publication
 
+16.06.2021
+
+Entrée en
+vigueur
+25.06.2021
+
 Acte législatif
+
+RO/AGS 2021-075
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+
+28.06.2022
+
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+
+modifié
+modifié
+modifié
+introduit
+
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+28.06.2022
+28.06.2022
+
+08.07.2022
+08.07.2022
+08.07.2022
+
+Art. 29 al. 1
+Art. 29 al. 2bis
+Art. 30 al. 1, a)
+Art. 32 al. 5
+Art. 32 al. 5bis
+Art. 34 al. 1, b)
+Art. 34 al. 1, c)
+Art. 44 al. 3
+Art. 44 al. 3, a),
+6bis.
+Art. 44 al. 3, a),
+6ter.
+Art. 44 al. 3, a),
+6quater.
+Art. 44 al. 3, a), 8.
+Art. 44 al. 3, a), 9.
+Art. 44 al. 3, a), 10.
+Art. 44 al. 3, c),
+2bis.
+Art. 44 al. 3, c),
+2ter.
+Art. 44 al. 3, c),
+2quater.
+Art. 64 al. 2
+Titre T1
+Art. T1-1
 
 première
 version
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
 
-RO/AGS 2021-075
+modifié
+introduit
+introduit
+
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+
+27
 
 922.100
 
@@ -1529,13 +1700,146 @@ Entrée en
 vigueur
 25.06.2021
 
+Art. 29 al. 1
+Art. 29 al. 2bis
+Art. 30 al. 1, a)
+Art. 32 al. 5
+Art. 32 al. 5bis
+Art. 34 al. 1, b)
+Art. 34 al. 1, c)
+Art. 44 al. 3
+Art. 44 al. 3, a),
+6bis.
+Art. 44 al. 3, a),
+6ter.
+Art. 44 al. 3, a),
+6quater.
+Art. 44 al. 3, a), 8.
+Art. 44 al. 3, a), 9.
+Art. 44 al. 3, a), 10.
+Art. 44 al. 3, c),
+2bis.
+Art. 44 al. 3, c),
+2ter.
+Art. 44 al. 3, c),
+2quater.
+Art. 64 al. 2
+Titre T1
+Art. T1-1
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+28
+
 Modification
 
 Source publication
+RO/AGS 2021-075
+
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
 
 première
 version
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
 
-RO/AGS 2021-075
+28.06.2022
 
-27
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+
+modifié
+modifié
+modifié
+introduit
+
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+introduit
+
+RO/AGS 2022-059
+
+28.06.2022
+28.06.2022
+28.06.2022
+
+08.07.2022
+08.07.2022
+08.07.2022
+
+modifié
+introduit
+introduit
+
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
