@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "416.110"
 title: "Regolamento della formazione professionale e continua"
 lang: "it"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208347/it"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/219621/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20451"
 format: "pdf"
 ---
 
 416.110
-
 Regolamento
 della formazione professionale e continua
 (del 1° luglio 2014)
@@ -60,6 +59,7 @@ a) attività o stages d’orientamento e formativi previsti tramite accordi con 
 senza scopo di lucro;
 b) periodi formativi finalizzati all’apprendimento o a un miglioramento delle competenze di base
 necessarie per iniziare una formazione postobbligatoria di base;
+
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
 3 Art. introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
@@ -1016,14 +1016,13 @@ delle prestazioni del servizio.
 4La traduzione o l’elaborazione di sussidi didattici può essere affidata a docenti delle scuole
 professionali.
 Capitolo sesto
-Servizio Lingue e stage all’estero
-Istituzione e compiti
+…44
 Art. 90
-È istituito il Servizio lingue e stage all’estero, che promuove lo scambio di persone in
-formazione e studenti fra le regioni linguistiche, nonché gli studi linguistici e i periodi di pratica fuori
-Cantone.
+
+…45
 Capitolo settimo
 Controllo della qualità
+
 Sistemi di qualità riconosciuti
 1Sono riconosciuti ai fini dell’erogazione di sussidi i sistemi per la gestione e lo sviluppo
 Art. 91
@@ -1031,6 +1030,8 @@ della qualità certificati secondo:
 Capitolo modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 43 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+44 Capitolo abrogato dal R 6.7.2022; in vigore dal 8.7.2022 - BU 2022, 187.
+45 Art. abrogato dal R 6.7.2022; in vigore dal 8.7.2022 - BU 2022, 187.
 41
 42
 
@@ -1043,12 +1044,12 @@ le rispettive norme ISO per le attività di formazione professionale di base, no
 di formazione superiore scolastica;
 b) la norma eduQua per le attività di formazione superiore non scolastica e di formazione continua.
 2La Divisione può riconoscere altri sistemi.
-TITOLO VI44
+TITOLO VI46
 Certificazioni
 Capitolo primo
 Titoli cantonali
 Attestati di partecipazione
-Art. 9245 La Divisione, in comune con l’ente organizzatore, rilascia su richiesta attestati di
+Art. 9247 La Divisione, in comune con l’ente organizzatore, rilascia su richiesta attestati di
 partecipazione ad attività di formazione al beneficio di contributi cantonali. Essa definisce altresì gli
 standard necessari a favorire il riconoscimento degli apprendimenti acquisiti ai fini della loro
 spendibilità nei cicli di formazione formali e vigila sulla loro applicazione.
@@ -1095,8 +1096,8 @@ a) pretendere una capacità di esecuzione secondo le regole dell’arte;
 b) garantire competenza in merito alla sicurezza generale;
 c) garantire competenza nella tutela della salute;
 d) garantire competenza nella salvaguardia ambientale.
-44
-45
+46
+47
 
 Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
@@ -1146,7 +1147,7 @@ d’insegnamento.
 intervenire per:
 a) chiedere la rettifica delle denominazioni;
 b) informare gli utenti in merito.
-TITOLO VII46
+TITOLO VII48
 Formazione dei responsabili della formazione professionale
 Corsi per formatori in azienda
 Art. 100 1La Divisione organizza, tramite un istituto specifico, se del caso in collaborazione con
@@ -1161,7 +1162,7 @@ esonerati.
 per formatori in azienda.
 6Per la frequenza dei corsi ai partecipanti viene chiesta una tassa a copertura delle spese, dedotti i
 contributi della Confederazione o di terzi e la partecipazione del Cantone.
-46
+48
 
 18
 
@@ -1173,7 +1174,7 @@ Corsi per altri responsabili della formazione
 Art. 101 I corsi per altri responsabili della formazione professionale, segnatamente promotori di
 posti di tirocinio, ispettori del tirocinio, funzionari cantonali della formazione professionale, sono
 organizzati dal medesimo istituto.
-TITOLO VIII47
+TITOLO VIII49
 Finanziamento della formazione professionale
 Domanda
 Art. 102 1OML, aziende o altri enti che intendono chiedere contributi al Cantone e alla
@@ -1224,7 +1225,7 @@ nel fondo di cui all’art. 34 cpv. 4 Lorform, è competente:
 a) fino a fr. 20’000.– l’Ufficio amministrativo, delle finanze e del controllo;
 b) fino a fr. 60’000.– la Divisione;
 c) fino a fr. 200’000.– il Dipartimento;
-47
+49
 
 Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
 19
@@ -1240,7 +1241,7 @@ Spese e uscite computabili
 Art. 107 Per i contributi cantonali, obbligatori o facoltativi, sono computabili le spese e le uscite
 per:
 a) le retribuzioni, di regola senza gli oneri sociali, comprese quelle di direzione e del personale
-amministrativo, per ogni attività contemplata dalla Lorform;48
+amministrativo, per ogni attività contemplata dalla Lorform;50
 b) le retribuzioni di eventuali supplenti dei formatori;
 c) la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
 informativo;
@@ -1267,7 +1268,7 @@ il costo è assunto totalmente.
 2Esso partecipa nella misura massima del 50% alle singole altre spese di gestione o alle uscite per
 investimenti per le altre attività previste dall’art. 32 cpv. 1 Lorform.
 Entità dei contributi facoltativi
-Art. 10949 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
+Art. 10951 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
 facoltativi è:
 a) al massimo del 50% sulle singole spese di gestione corrente e sulle uscite per investimenti
 computabili delle OML o degli altri enti pubblici e privati d’interesse pubblico per le attività di cui
@@ -1289,8 +1290,8 @@ Gratuità delle infrastrutture e spese rimborsabili
 Art. 111 Per le infrastrutture messe a disposizione gratuitamente, il Cantone o il Comune possono
 chiedere il rimborso delle spese per la presenza del custode, per il materiale di consumo e per le
 pulizie.
-48
-49
+50
+51
 
 20
 
@@ -1332,7 +1333,7 @@ Art. 117 Richieste da parte di enti terzi non cantonali di contributi federali p
 della formazione professionale e della qualità e per prestazioni particolari di interesse pubblico sono
 inoltrati alla Segreteria di Stato per la formazione, la ricerca e l’innovazione per il tramite della
 Divisione, che può esprimere un parere non vincolante.
-TITOLO IX50
+TITOLO IX52
 Commissione cantonale per la formazione professionale
 Composizione
 Art. 118 1La Commissione cantonale per la formazione professionale è composta da 25 membri
@@ -1350,7 +1351,7 @@ b) della formazione di base;
 c) della formazione continua.
 3Il direttore della Divisione e il capo dell’Ufficio dell’orientamento scolastico e professionale
 partecipano alle riunioni della Commissione con parere consultivo.
-50
+52
 
 Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
 21
@@ -1361,18 +1362,18 @@ iniziativa del presidente o su richiesta di almeno 5 membri.
 5La Divisione e l’Ufficio informano la Commissione mediante periodici rapporti, sulla loro attività e
 su ogni aspetto d’interesse della commissione e le sottopongono in esame un rapporto annuale.
 
-TITOLO X51
+TITOLO X53
 Rimedi giuridici e norme penali
 Reclami e ricorsi
 Art. 119 1Il reclamo verso l’istanza decisionale è ammesso nel termine di 15 giorni. Contro l’esito
-dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda formatrice.52
+dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda formatrice.54
 2Contro le decisioni su reclamo delle sezioni della formazione e della Divisione è dato ricorso al
-Consiglio di Stato nel termine di 15 giorni.53
+Consiglio di Stato nel termine di 15 giorni.55
 Norme penali
-Art. 12054 Le infrazioni alla legge federale sulla formazione professionale del 13 dicembre 2002 e
+Art. 12056 Le infrazioni alla legge federale sulla formazione professionale del 13 dicembre 2002 e
 alle relative disposizioni esecutive sono perseguite in applicazione della legge di procedura per le
 contravvenzioni del 20 aprile 2010; l’avvertimento o la multa sono pronunciati dalla Divisione.
-TITOLO XI55
+TITOLO XI57
 Disposizioni finali
 Abrogazioni
 Art. 121 I seguenti regolamenti sono abrogati:
@@ -1392,10 +1393,10 @@ Pubblicato nel BU 2014, 344.
 
 Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
 Cpv. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-53 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-54 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-55 Titolo introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
-51
-52
+55 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+56 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+57 Titolo introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
+53
+54
 
 22
