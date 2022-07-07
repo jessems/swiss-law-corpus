@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/215298/fr"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/220481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Ordonnance concernant la chasse (OCha)
-du 06.06.2016 (version entrée en vigueur le 01.03.2022)
+du 06.06.2016 (version entrée en vigueur le 08.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages ainsi que son ordonnance du 29 février 1988 (ordonnance fédérale sur la chasse);
@@ -690,6 +690,8 @@ tir du sanglier et du cerf, cette énergie doit être d'au moins 1962 joules à 
 distance de 200 mètres.
 2
 Sous réserve des dispositions concernant l'achèvement des animaux, l'utilisation de balles blindées est interdite.
+3
+L'utilisation de balles contenant du plomb est interdite.
 Art. 35
 Munitions – Cartouches à grenaille
 1
@@ -698,9 +700,8 @@ moins.
 2
 L'utilisation de grenaille d'un diamètre supérieur à 4,5 mm est interdite.
 3
-L'utilisation de grenaille en plomb est interdite pour la chasse aux oiseaux
-d'eau. Toutefois, l'utilisation de toute autre matière substituant le plomb est
-autorisée.
+L'utilisation de grenaille en plomb est interdite. Toutefois, l'utilisation de
+toute autre matière substituant le plomb est autorisée.
 
 14
 
@@ -808,7 +809,6 @@ peuvent faire usage des chiens durant les jours et les heures de chasse.
 4
 Il est toutefois interdit de laisser chasser des chiens:
 a) dans les lieux où la chasse est interdite;
-
 16
 
 922.11
@@ -1095,8 +1095,8 @@ Les chasseurs et chasseuses tirés au sort sont autorisés à échanger les brac
 Art. 60
 Chasse spéciale du chamois
 1
-Une chasse spéciale du chamois peut avoir lieu dans les districts francs fédéraux, les réserves cantonales de faune en montagne, les réserves cantonales
-de faune en plaine et éventuellement dans certaines régions de plaine.
+Une chasse spéciale du chamois peut avoir lieu dans les réserves cantonales
+de faune en montagne, les réserves cantonales de faune en plaine et éventuellement dans certaines régions de plaine.
 22
 
 922.11
@@ -1256,19 +1256,15 @@ Chasse – O
 Art. 66
 
 Chasse du sanglier – dans les réserves cantonales de la rive sud
-du lac de Neuchâtel ainsi que dans la réserve OROEM de Chevroux–Portalban
+du lac de Neuchâtel
 1
-La chasse du sanglier est autorisée sur la rive sud du lac de Neuchâtel et
-dans la réserve OROEM de Chevroux–Portalban définie dans l'Annexe 1 de
-l'ordonnance du 21 juin 2016 sur la protection des mammifères, des oiseaux
-sauvages et de leurs biotopes.
+La chasse du sanglier est autorisée dans les réserves cantonales sur la rive
+sud du lac de Neuchâtel définies dans l'Annexe 1 de l'ordonnance sur la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
 2
 Cette chasse est autorisée du 15 octobre au 31 décembre. Le Service peut
 mettre fin à cette chasse le 15 décembre s'il juge la régulation suffisante.
 3
-La chasse dans les réserves d'oiseaux d'eau et de migrateurs (OROEM) se
-termine le 31 décembre. Dans les réserves cantonales, la chasse se termine au
-plus tard le 31 janvier.
+…
 4
 Cette chasse n'est autorisée qu'aux chasseurs et chasseuses titulaires du permis D pour la saison de chasse en cours.
 5
@@ -1290,13 +1286,20 @@ L'emploi de chiens est interdit, sauf l'emploi de chiens de rouge pour la recher
 Le tir des laies qui conduisent des marcassins rayés est interdit.
 11
 Si la régulation est jugée insuffisante par le Service, la chasse est prolongée
-dans certaines ou dans toutes les réserves définies à l'alinéa 1 jusqu'au 31 janvier, à l'exclusion des vendredis.
+dans certaines ou dans toutes les réserves jusqu'au 31 janvier au plus tard.
 12
-L'utilisation ponctuelle de lampes de poche est admise uniquement dans la
-réserve OROEM. Les chasseurs et chasseuses doivent recevoir une instruction par le Service.
+…
 13
 Les chasseurs et chasseuses qui ont commis une infraction à la législation
 sur la chasse n'ont pas le droit de participer à cette chasse l'année suivante.
+Art. 67
+Chasse du gibier à plumes en plaine
+1
+Le permis E confère à son ou sa titulaire le droit de tirer en plaine:
+a) les bécasses des bois, du 20 octobre au 14 décembre;
+1.
+du 20 au 31 octobre: il est interdit de tirer plus d'une bécasse par
+jour (trois au maximum durant cette période);
 
 26
 
@@ -1304,11 +1307,11 @@ sur la chasse n'ont pas le droit de participer à cette chasse l'année suivante
 
 Chasse – O
 
-Art. 67
-Chasse du gibier à plumes en plaine
-1
-Le permis E confère à son ou sa titulaire le droit de tirer en plaine:
-a) les bécasses des bois, du 15 octobre au 14 décembre; il est interdit de tirer plus de deux bécasses par jour;
+2.
+
+du 1er novembre au 14 décembre: il est interdit de tirer plus de
+deux bécasses par jour (dix au maximum durant toute la période
+de chasse);
 b) les canards colverts, les sarcelles d'hiver et les cormorans, du lundi du
 Jeûne fédéral au 31 janvier.
 2
@@ -1452,7 +1455,6 @@ détenteur ou détentrice;
 Chasse – O
 
 c)
-
 d)
 
 après avoir utilisé leur marque de contrôle personnelle, les chasseurs et
@@ -1674,8 +1676,12 @@ Le montant à verser pour les diverses espèces d'animaux est celui qui est
 fixé par le concordat sur l'exercice et la surveillance de la chasse.
 7
 
-Dispositions finales
+Dispositions transitoires et finales
 
+Art. 88a Disposition transitoire relative à la modification du 28 juin 2022
+1
+L'utilisation des munitions contenant du plomb au sens des articles 34 al. 3
+et 35 al. 3 est autorisée pour la chasse jusqu'à la saison 2026-2027, à l'exception de la chasse aux oiseaux d'eau.
 Art. 89
 Abrogations
 1
@@ -1684,16 +1690,20 @@ a) le règlement du 20 juin 2000 sur la chasse et la protection des mammifères,
 b) l'ordonnance du 8 juillet 2008 concernant l'exercice périodique de tir
 pour chasseurs (RSF 922.13);
 c) le règlement du 20 juin 2000 sur l'exercice de la chasse (RSF 922.14);
-d) l'ordonnance du 22 mai 2012 sur l'exercice de la chasse de 2012 à 2015
-(RSF 922.15);
-e) l'ordonnance du 5 juillet 2011 concernant la régulation du cheptel des
-bouquetins en 2011 (RSF 922.171).
 
 34
 
 922.11
 
 Chasse – O
+
+d)
+e)
+
+l'ordonnance du 22 mai 2012 sur l'exercice de la chasse de 2012 à 2015
+(RSF 922.15);
+l'ordonnance du 5 juillet 2011 concernant la régulation du cheptel des
+bouquetins en 2011 (RSF 922.171).
 
 Art. 90
 Modifications – Sécurité alimentaire
@@ -2302,6 +2312,17 @@ Elément touché
 23.11.2021
 22.02.2022
 22.02.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 Art. 67 al. 2, c)
 Art. 67 al. 2, d)
@@ -2343,6 +2364,17 @@ Art. 86 al. 1
 Art. 87
 Art. 40 al. 1
 Art. 40 al. 2
+Art. 34 al. 3
+Art. 35 al. 3
+Art. 60 al. 1
+Art. 66
+Art. 66 al. 1
+Art. 66 al. 3
+Art. 66 al. 11
+Art. 66 al. 12
+Art. 67 al. 1, a)
+Art. 67 al. 1, a), 1.
+Art. 67 al. 1, a), 2.
 
 Type de
 modification
@@ -2386,6 +2418,19 @@ abrogé
 abrogé
 modifié
 modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+introduit
+introduit
+
+38
 
 Entrée en
 vigueur
@@ -2429,17 +2474,19 @@ vigueur
 01.01.2022
 01.03.2022
 01.03.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.07.2016
-01.04.2019
-01.04.2019
-
-Source (ROF depuis 2002)
-
 2021_059
 2021_059
 2021_059
@@ -2480,34 +2527,97 @@ Source (ROF depuis 2002)
 2021_148
 2022_021
 2022_021
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+
+922.11
+
+Chasse – O
+Adoption
+
+Elément touché
+
+28.06.2022
+28.06.2022
+
+Section 7
+Art. 88a
+
+Type de
+modification
+modifié
+introduit
+
+Entrée en
+vigueur
+08.07.2022
+08.07.2022
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.07.2016
+01.04.2019
+01.04.2019
+01.04.2019
+01.07.2021
+01.07.2021
+01.07.2021
+01.09.2020
+01.09.2020
+01.07.2017
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.09.2020
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Source (ROF depuis 2002)
+
+2022_078
+2022_078
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2 al. 1
 Art. 3
-
-Type de
-modification
-acte de base
-modifié
-titre modifié
-
-Adoption
-06.06.2016
-02.04.2019
-02.04.2019
-
-38
-
-2016_085
-2019_023
-2019_023
-
-922.11
-
-Chasse – O
-Elément touché
 Art. 3 al. 1
 Art. 10 al. 7
 Art. 12 al. 2
@@ -2546,22 +2656,12 @@ Art. 22 al. 1, e)
 Art. 23 al. 1, a)
 Art. 23 al. 1, b)
 Art. 23 al. 1, c)
-Art. 23 al. 1, d)
-Art. 23 al. 1, e)
-Art. 23 al. 1, f)
-Art. 23 al. 2
-Art. 24 al. 1, i)
-Art. 24 al. 2, b)
-Art. 24 al. 2, b)
-Art. 29 al. 1
-Art. 29 al. 3
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 33
-Art. 34 al. 2
 
 Type de
 modification
+acte de base
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2600,21 +2700,11 @@ introduit
 modifié
 modifié
 abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
+06.06.2016
+02.04.2019
+02.04.2019
 02.04.2019
 26.05.2021
 26.05.2021
@@ -2653,77 +2743,12 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-17.08.2020
-26.05.2021
-17.08.2020
-26.05.2021
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
 
 39
 
-Entrée en
-vigueur
-01.04.2019
-01.07.2021
-01.07.2021
-01.07.2021
-01.09.2020
-01.09.2020
-01.07.2017
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.09.2020
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.09.2020
-01.07.2021
-01.09.2020
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-
-Source (ROF depuis 2002)
+2016_085
+2019_023
+2019_023
 2019_023
 2021_059
 2021_059
@@ -2762,24 +2787,26 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2020_092
-2021_059
-2020_092
-2021_059
-2021_059
-2021_059
-2017_051
-2021_059
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 23 al. 1, d)
+Art. 23 al. 1, e)
+Art. 23 al. 1, f)
+Art. 23 al. 2
+Art. 24 al. 1, i)
+Art. 24 al. 2, b)
+Art. 24 al. 2, b)
+Art. 29 al. 1
+Art. 29 al. 3
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35 al. 3
 Art. 35 al. 3
 Art. 35 al. 4
 Art. 36 al. 4
@@ -2807,6 +2834,7 @@ Art. 57 al. 2
 Art. 58 al. 1
 Art. 59
 Art. 59 al. 6
+Art. 60 al. 1
 Art. 61 al. 1
 Art. 61 al. 2
 Art. 62 al. 1
@@ -2815,25 +2843,24 @@ Art. 62 al. 5
 Art. 64 al. 2
 Art. 64 al. 2a
 Art. 65 al. 1
-Art. 65 al. 2
-Art. 65 al. 3
-Art. 66 al. 1
-Art. 66 al. 2
-Art. 66 al. 12
-Art. 66 al. 13
-Art. 67 al. 1, a)
-Art. 67 al. 1, b)
-Art. 67 al. 2
-Art. 67 al. 2, a)
-Art. 67 al. 2, b)
-Art. 67 al. 2, c)
-Art. 67 al. 2, d)
-Art. 67 al. 3
-Art. 67 al. 4
-Art. 67 al. 5
 
 Type de
 modification
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 modifié
 abrogé
@@ -2865,29 +2892,29 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 introduit
 modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
 
 Adoption
 26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+17.08.2020
+26.05.2021
+17.08.2020
+26.05.2021
+26.05.2021
+26.05.2021
+19.06.2017
+26.05.2021
+28.06.2022
+26.05.2021
+28.06.2022
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2914,22 +2941,7 @@ Adoption
 26.05.2021
 19.06.2017
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-14.05.2019
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
+28.06.2022
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2944,6 +2956,21 @@ Adoption
 Entrée en
 vigueur
 01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.09.2020
+01.07.2021
+01.09.2020
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+08.07.2022
+01.07.2021
+08.07.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2970,22 +2997,7 @@ vigueur
 01.07.2021
 01.07.2017
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.06.2019
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
+08.07.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2997,6 +3009,21 @@ vigueur
 
 Source (ROF depuis 2002)
 2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2020_092
+2021_059
+2020_092
+2021_059
+2021_059
+2021_059
+2017_051
+2021_059
+2022_078
+2021_059
+2022_078
 2021_059
 2021_059
 2021_059
@@ -3023,22 +3050,7 @@ Source (ROF depuis 2002)
 2021_059
 2017_051
 2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2019_032
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
+2022_078
 2021_059
 2021_059
 2021_059
@@ -3052,6 +3064,30 @@ Source (ROF depuis 2002)
 
 Chasse – O
 Elément touché
+Art. 65 al. 2
+Art. 65 al. 3
+Art. 66
+Art. 66 al. 1
+Art. 66 al. 1
+Art. 66 al. 2
+Art. 66 al. 3
+Art. 66 al. 11
+Art. 66 al. 12
+Art. 66 al. 12
+Art. 66 al. 13
+Art. 67 al. 1, a)
+Art. 67 al. 1, a)
+Art. 67 al. 1, a), 1.
+Art. 67 al. 1, a), 2.
+Art. 67 al. 1, b)
+Art. 67 al. 2
+Art. 67 al. 2, a)
+Art. 67 al. 2, b)
+Art. 67 al. 2, c)
+Art. 67 al. 2, d)
+Art. 67 al. 3
+Art. 67 al. 4
+Art. 67 al. 5
 Art. 68 al. 1
 Art. 68 al. 2
 Art. 69 al. 1
@@ -3079,17 +3115,33 @@ Art. 80 al. 1, c), 2.
 Art. 80 al. 1, d)
 Art. 80 al. 1a
 Art. 80 al. 3
-Art. 80 al. 5
-Art. 80a
-Art. 82 al. 1
-Art. 84 al. 1
-Art. 85 al. 1
-Art. 85 al. 2
-Art. 86 al. 1
-Art. 87
 
 Type de
 modification
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 introduit
 modifié
@@ -3116,17 +3168,33 @@ introduit
 introduit
 abrogé
 introduit
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-abrogé
 abrogé
 
 Adoption
+26.05.2021
+26.05.2021
+28.06.2022
+14.05.2019
+28.06.2022
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+26.05.2021
+28.06.2022
+28.06.2022
+28.06.2022
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
 26.05.2021
 17.08.2020
 26.05.2021
@@ -3154,19 +3222,35 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-23.11.2021
-23.11.2021
-23.11.2021
 
 41
 
 Entrée en
 vigueur
+01.07.2021
+01.07.2021
+08.07.2022
+01.06.2019
+08.07.2022
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+01.07.2021
+08.07.2022
+08.07.2022
+08.07.2022
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.07.2021
 01.09.2020
 01.07.2021
@@ -3194,16 +3278,32 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.01.2022
-01.01.2022
-01.01.2022
 
 Source (ROF depuis 2002)
+2021_059
+2021_059
+2022_078
+2019_032
+2022_078
+2021_059
+2022_078
+2022_078
+2021_059
+2022_078
+2021_059
+2021_059
+2022_078
+2022_078
+2022_078
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
 2021_059
 2020_092
 2021_059
@@ -3231,6 +3331,63 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
+
+922.11
+
+Chasse – O
+Elément touché
+Art. 80 al. 5
+Art. 80a
+Art. 82 al. 1
+Art. 84 al. 1
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 86 al. 1
+Art. 87
+Section 7
+Art. 88a
+
+Type de
+modification
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+introduit
+
+Adoption
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+23.11.2021
+23.11.2021
+23.11.2021
+28.06.2022
+28.06.2022
+
+42
+
+Entrée en
+vigueur
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.01.2022
+01.01.2022
+01.01.2022
+08.07.2022
+08.07.2022
+
+Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
@@ -3239,3 +3396,5 @@ Source (ROF depuis 2002)
 2021_148
 2021_148
 2021_148
+2022_078
+2022_078

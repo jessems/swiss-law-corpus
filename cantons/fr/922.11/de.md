@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/215298/de"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/220481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Jagdverordnung (JaV)
-vom 06.06.2016 (Fassung in Kraft getreten am 01.03.2022)
+vom 06.06.2016 (Fassung in Kraft getreten am 08.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -140,7 +140,6 @@ Anerkennung einer im Ausland bestandenen Fähigkeitsprüfung.
 Damit eine in einem anderen Kanton oder im Ausland bestandene Fähigkeitsprüfung anerkannt wird, muss die betreffende Person zum Zeitpunkt des
 Bestehens der Prüfung im betreffenden Kanton oder Land wohnhaft gewesen
 sein.
-
 3
 
 922.11
@@ -660,26 +659,27 @@ Das Geschoss der Kugelpatronen muss ein Kaliber von mindestens 6,5mm
 (oder .257 gemäss der amerikanischen und englischen Bezeichnung) aufweisen und die Minimalenergie muss auf 200m Entfernung 1700 Joules betragen. Für den Abschuss des Wildschweins und des Hirschs muss die Minimalenergie auf 200m Entfernung jedoch mindestens 1962 Joules betragen.
 2
 Unter Vorbehalt der Bestimmungen über den Fangschuss ist die Verwendung von Vollmantelgeschossen verboten.
-Art. 35
-Munition – Schrotpatronen
-1
-Schrotmunition darf nur für Waffen mit einem Kaliber von höchstens
-18,2mm (Kaliber 12) und mindestens 15,7mm (Kaliber 20) verwendet werden.
+3
+Die Verwendung von bleihaltigen Kugelpatronen ist verboten.
+
 14
 
 922.11
 
 Jagdverordnung
 
+Art. 35
+Munition – Schrotpatronen
+1
+Schrotmunition darf nur für Waffen mit einem Kaliber von höchstens
+18,2mm (Kaliber 12) und mindestens 15,7mm (Kaliber 20) verwendet werden.
+2
 Die Verwendung von Schrotkörnern mit mehr als 4,5 mm Durchmesser ist
 verboten.
 3
-Für die Jagd auf Wasservögel ist die Verwendung von Bleischrot verboten.
-Die Verwendung sämtlicher Ersatzstoffe für Blei ist jedoch gestattet.
+Die Verwendung von bleihaltigen Schrotpatronen ist verboten. Die Verwendung sämtlicher Ersatzstoffe für Blei ist jedoch gestattet.
 4
 Für den Abschuss des Wildschweins, des Hirschs, der Gämse und des Steinwilds ist die Verwendung von Schrot verboten.
-2
-
 Art. 36
 Munition – Spezialfälle
 1
@@ -712,12 +712,6 @@ Alle für die Jagd verwendeten Waffen müssen mit einem Sicherheitsdispositiv ve
 Ausserhalb der Jagdhandlung muss jede Waffe entladen sein.
 3
 Der Transport der Waffen wird in der Waffengesetzgebung des Bundes geregelt.
-Art. 39
-Schussdistanz
-1
-Die Schussdistanz beträgt höchstens:
-a) 35 m (mit einer Toleranz von 10 %) für den Schrot- und Kugelschuss
-mit glattem Lauf;
 
 15
 
@@ -725,14 +719,16 @@ mit glattem Lauf;
 
 Jagdverordnung
 
-b)
-c)
-
-200 m (mit einer Toleranz von 15 %) für den Kugelschuss (ausser für
+Art. 39
+Schussdistanz
+1
+Die Schussdistanz beträgt höchstens:
+a) 35 m (mit einer Toleranz von 10 %) für den Schrot- und Kugelschuss
+mit glattem Lauf;
+b) 200 m (mit einer Toleranz von 15 %) für den Kugelschuss (ausser für
 den Fuchs und den Dachs);
-100 m (mit einer Toleranz von 15 %) für den Kugelschuss auf den
+c) 100 m (mit einer Toleranz von 15 %) für den Kugelschuss auf den
 Fuchs und den Dachs.
-
 Art. 40
 Waffenproben
 1
@@ -763,6 +759,13 @@ Die Inhaberinnen und Inhaber eines Grundpatents für die laufende Jagdsaison kö
 2
 Während der Jagdsaison müssen sie Inhaber eines Jagdpatents sein, das zum
 gegebenen Zeitpunkt und an dem Ort, wo sie sich befinden, gültig ist.
+
+16
+
+922.11
+
+Jagdverordnung
+
 Art. 43
 Jagdhunde – Verwendung und Verbote
 1
@@ -770,13 +773,9 @@ Wer die Bedingungen nach Artikel 42 erfüllt, kann vom 2. bis 31. August
 Hundeproben durchführen, ausser mittwochs, freitags und sonntags.
 2
 Wer die Bedingungen nach Artikel 42 erfüllt, kann die Hunde an den Tagen, an denen die Jagd erlaubt ist, und innerhalb der Jagdzeiten einsetzen.
-16
-
-922.11
-
-Jagdverordnung
-
+3
 …
+4
 Es ist jedoch verboten, Hunde jagen zu lassen:
 a) an Orten, wo die Jagd verboten ist;
 b) im Gebirge, ausgenommen innerhalb von Gebäuden während der Winterjagd;
@@ -790,9 +789,6 @@ Hunden ist verboten.
 Das Amt kann für Fährtenhunde oder auf Wildschweine abgerichtete Hunde, die für die Wildschweinjagd eingesetzt werden, Abweichungen von Absatz 5 vorsehen.
 7
 Die Baujagd mit mehr als einem Hund pro Bau ist verboten.
-3
-4
-
 Art. 44
 Jagdhunde – Von einem Hund verletzte oder getötete Tiere
 1
@@ -809,23 +805,24 @@ Für die Jagd mit dem Patent E ist die Verwendung von Vorsteh-, Stöberund gebra
 Für die Jagd auf Wasservögel muss ein Hund verwendet werden, der für das
 Apportieren zu Land und zu Wasser abgerichtet ist, es sei denn, es wird von
 einem Boot aus gejagt.
-3
-In den Fällen nach diesem Artikel können zwei Jägerinnen oder Jäger denselben Hund verwenden, wenn sie nicht mehr als 100 m voneinander entfernt
-sind.
-Art. 46
-Jagdhunde – Nachsuche der Hunde
-1
-Jagdhunde, die Tieren in ein mit einem Jagdverbot belegtes Gebiet oder ins
-Gebirge nachfolgen, müssen unverzüglich eingefangen werden.
+
 17
 
 922.11
 
 Jagdverordnung
+
+In den Fällen nach diesem Artikel können zwei Jägerinnen oder Jäger denselben Hund verwenden, wenn sie nicht mehr als 100 m voneinander entfernt
+sind.
+3
+
+Art. 46
+Jagdhunde – Nachsuche der Hunde
+1
+Jagdhunde, die Tieren in ein mit einem Jagdverbot belegtes Gebiet oder ins
+Gebirge nachfolgen, müssen unverzüglich eingefangen werden.
 2
-
 Wer diese Hunde sucht, darf keine Waffe tragen.
-
 Art. 47
 Schweisshunde – Allgemeines
 1
@@ -854,7 +851,13 @@ Schweisshunde – Einsatz
 1
 Wenn ein Tier am Vortag eines Tages, an dem die Jagd verboten ist, angeschossen wird und die Schweisshundeführerin oder der Schweisshundeführer
 es erst am folgenden Tag nachsuchen kann, muss die Wildhüterin-Fischereiaufseherin oder der Wildhüter-Fischereiaufseher der Region informiert werden. In diesem Fall kann die Wildhüterin-Fischereiaufseherin oder der Wildhüter-Fischereiaufseher das Tragen einer Waffe erlauben.
-2
+
+18
+
+922.11
+
+Jagdverordnung
+
 Wenn ein angeschossenes Tier in ein Wildschutzgebiet flüchtet, darf die
 Schweisshundeführerin oder der -führer es dort mit einer Waffe nachsuchen
 und ihm den Fangschuss geben.
@@ -863,16 +866,10 @@ Jegliche Nachsuche ausserhalb der üblichen Jagdzeiten muss vorgängig von
 der Wildhüterin-Fischereiaufseherin oder vom Wildhüter-Fischereiaufseher
 der Region bewilligt werden. Aus diesem Anlass kann die WildhüterinFischereiaufseherin oder der Wildhüter-Fischereiaufseher das Tragen einer
 Waffe erlauben.
-
-18
-
-922.11
-
-Jagdverordnung
-
+4
 Die Direktion kann weitere Möglichkeiten, die für die Nachsuche geeignet
 sind, direkt in der jährlichen Verordnung über die Planung der Jagd vorschlagen.
-4
+2
 
 Art. 50
 Schweisshunde – Verunfalltes Tier
@@ -899,6 +896,13 @@ Art. 53
 Schweisshunde – Befreiung von der kantonalen Hundesteuer
 1
 Um von der kantonalen Hundesteuer befreit zu werden, müssen die Halterinnen und Halter von Schweisshunden einen vom Amt visierten Ausweis unterbreiten, der belegt, dass sie die entsprechenden von den anerkannten kynologischen und Jägervereinigungen organisierten Prüfungen bestanden haben.
+
+19
+
+922.11
+
+Jagdverordnung
+
 4.7
 
 Rechte der Patentinhaber
@@ -908,13 +912,7 @@ Falknerei (oder Beizjagd)
 1
 Die Bewilligung zur Ausübung der Falknerei (oder Beizjagd) wird nur Personen erteilt, die über eine Einrichtung zur Haltung von Greifvögeln verfügen, die als Pflegestation gemäss der Tierschutzgesetzgebung dient und von
 ihnen persönlich betreut wird.
-
-19
-
-922.11
-
-Jagdverordnung
-
+2
 Die Bewilligung wird nur Personen erteilt, welche die Bedingungen nach
 Artikel 19 Abs. 1 JaG erfüllen und eine vom Amt anerkannte Prüfung über
 die erforderlichen theoretischen und praktischen Kenntnisse in der Haltung
@@ -931,12 +929,17 @@ Haltung der Vögel jederzeit kontrollieren.
 Die Beizjagd darf nur auf wildlebende Tiere ausgeübt werden, die gejagt
 werden dürfen oder Schaden verursachen. Die Bewilligung bezeichnet die
 Arten und legt alle weiteren Bedingungen fest.
-2
-
 Art. 55
 Gebirge
 1
 Das Gebirge im Sinne dieser Verordnung umfasst folgende Wildsektoren:
+
+20
+
+922.11
+
+Jagdverordnung
+
 – 0505 (Schwyberg und Umgebung), 0506 (Ättenberg und Umgebung), 0507
 (Muschera, Gantrisch und Umgebung), 0508 (Hohberg und Umgebung),
 0509 (Les Recardets, Bürglenberg, Spielmannda und Umgebung), 0510
@@ -951,13 +954,6 @@ Dents-Vertes und Umgebung), 1001 (Pointe-de-Cray, Vanil-Carré, Les Millets, Poi
 Vanil-des-Artses, Allières, Bonaudon und Umgebung), 1003 (Dent-de-Lys,
 Vanil-Blanc und Umgebung), 1004 (Moléson, Vudalla, Entre-Deux-Dents
 und Umgebung), 1501 (Teysachaux, Vanil-des-Artses und Umgebung).
-
-20
-
-922.11
-
-Jagdverordnung
-
 Art. 56
 Jagdplanung
 1
@@ -980,11 +976,18 @@ c) die Jagdzeiten pro Wildtierkategorie oder pro Wildsektor.
 4
 Die Direktion kann die Dauer für gewisse Jagden während bestimmten
 Jagdsaisons verlängern, wenn Gründe in Zusammenhang mit der Wildregulierung dies rechtfertigen.
-5
+21
+
+922.11
+
+Jagdverordnung
+
 Die Jagd wird unterbrochen, falls das Geschlechts- oder Alterskontingent
 vor Ablauf der in dieser Verordnung vorgesehenen Saison ausgeschöpft ist.
 6
 Der Verband nimmt vorgängig zur Jagdplanung Stellung.
+5
+
 Art. 57
 Grundpatent – ausserhalb des Gebirges
 1
@@ -1000,13 +1003,7 @@ Die Jagd auf die Tiere nach Absatz 1 ist gestattet:
 nur ausserhalb des Waldes und danach bis zum 15. Februar (15. Januar für
 die Dachse), ausser an Mittwochen und Freitagen in den Monaten September
 und Oktober und an Freitagen vom 1. November bis zum 15. Februar.
-
-21
-
-922.11
-
-Jagdverordnung
-
+3
 Ab dem 1. November darf das Haarraubwild nur mit Schrot erlegt werden,
 ausser dem Fuchs und dem Dachs, die während der ganzen Jagdsaison mit
 der Waffe mit gezogenem Lauf erlegt werden können.
@@ -1016,8 +1013,6 @@ Waffe. Die Jägerin oder der Jäger muss somit das für Jägerinnen und Jäger
 obligatorische Übungsschiessen nicht absolvieren, um das Patent zu erhalten.
 Dieses gibt kein Anrecht auf Kontrollmarken. Die Jägerin oder der Jäger
 muss die Taxe zugunsten des Fonds für das Wild entrichten.
-3
-
 Art. 58
 Grundpatent – im Gebirge
 1
@@ -1033,6 +1028,12 @@ Während der Jagdsaison auf die Gämse nach Artikel 59 und 60 und der
 Hirschjagd nach Artikel 62 dürfen Füchse und Dachse und, für Inhaberinnen
 und Inhaber eines Patents D, Wildschweine, mit einer Waffe mit gezogenem
 Lauf erlegt werden.
+22
+
+922.11
+
+Jagdverordnung
+
 Art. 59
 Jagd auf die Gämse
 1
@@ -1054,33 +1055,31 @@ Spezialjagd auf die Gämse nach Artikel 60 eine Gämse zu erlegen, ist nicht
 berechtigt, eine Gämse nach diesem Artikel zu erlegen.
 4
 Die Treibjagd ist verboten.
-22
-
-922.11
-
-Jagdverordnung
-
+5
 Die jährliche Verordnung über die Planung der Jagd (Art. 56) kann die Entnahme nach Geschlecht oder Alter oder eine Höchstentnahme der Gämsen
 vorsehen.
 6
 Die ausgelosten Jägerinnen und Jäger dürfen die Armbänder untereinander
 tauschen; die Bestimmungen der jährlichen Verordnung über die Planung der
 Jagd bleiben vorbehalten.
-5
-
 Art. 60
 Spezialjagd auf die Gämse
 1
-Eine Spezialjagd auf die Gämse kann in den eidgenössischen Jagdbanngebieten, in den kantonalen Wildschutzgebieten im Gebirge, in den kantonalen
-Wildschutzgebieten im Flachland und eventuell in gewissen Gebieten im
-Flachland stattfinden.
+Eine Spezialjagd auf die Gämse kann in den kantonalen Wildschutzgebieten
+im Gebirge, in den kantonalen Wildschutzgebieten im Flachland und eventuell in gewissen Gebieten im Flachland stattfinden.
 2
 Diese Jagd ist gestattet:
 – während einer Woche ab dem Montag des eidgenössischen Buss- und Bettages.
 3
 Die Direktion legt in ihrer jährlichen Verordnung über die Planung der Jagd
 (Art. 56) die Liste der Gebiete, in denen diese Jagd stattfindet, die zu erlegende Anzahl Tiere und deren Verteilung nach Geschlecht und Alter (erwachsene Tiere, Jährlinge) fest.
-4
+
+23
+
+922.11
+
+Jagdverordnung
+
 Die Jägerinnen und Jäger, die an dieser Spezialjagd teilnehmen wollen,
 müssen sich für die Jagd auf die Gämse nach Artikel 59 anmelden. Ausserdem müssen sie:
 a) Inhaber des Jagdpatents A für die laufende Jagdsaison sein und die Taxen nach Artikel 20 bezahlt haben;
@@ -1097,12 +1096,7 @@ Die ausgelosten Jägerinnen und Jäger, die verzichten, dürfen an den
 Spezialjagden auf die Gämse in den beiden nächsten Jahren nicht teilnehmen.
 7
 Die Jagd erfolgt nach den Bestimmungen in Artikel 59.
-
-23
-
-922.11
-
-Jagdverordnung
+4
 
 Art. 61
 Jagd auf Rehwild
@@ -1124,7 +1118,15 @@ Der Hirsch darf während des Zeitraums gemäss der jährlichen Verordnung
 3
 Jägerinnen und Jäger, die einen Hirsch erlegen, müssen folgende Zusatztaxen, die vom Amt einkassiert werden, entrichten:
 a) 100 Franken für den Abschuss eines Spiessers, einer Hirschkuh oder eines Schmaltiers;
-b) 200 Franken für den Abschuss eines männlichen Hirschs mit vier
+24
+
+922.11
+
+Jagdverordnung
+
+b)
+
+200 Franken für den Abschuss eines männlichen Hirschs mit vier
 Sprossen;
 c) 300 Franken für den Abschuss eines männlichen Hirschs mit sechs
 Sprossen;
@@ -1145,35 +1147,27 @@ wie folgt festgelegt:
 a) Der BWR 1 umfasst die folgenden Wildsektoren: 0202, 0501, 0502,
 0503, 0504, 0505, 0506, 0507, 0508, 0509, 0510, 0511, 0701, 0702,
 0801, 0802, 0803, 0901, 0902, 0903, 0908 und 0909;
-24
+b) Der BWR 2 umfasst die folgenden Wildsektoren: 0703, 0704, 0804,
+0805, 0806, 0904, 0905, 0906, 0907, 1001 und 1005 (rechtes Saaneufer);
+c) Der BWR 3 umfasst die folgenden Wildsektoren: 0705, 0706, 1002,
+1003, 1004, 1005 (linkes Saaneufer), 1501, 1502 und 1503;
+d) Der BWR 4 umfasst die folgenden Wildsektoren: 0204, 0303, 0304,
+0305, 0601, 0602, 0603, 0604, 1201, 1202, 1203, 1204, 1205, 1206 und
+1504;
+e) Der BWR 5 umfasst die folgenden Wildsektoren: 0102, 0103, 0104,
+0105, 0106, 0302, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108,
+1109, 1110, 1301, 1302, 1303, 1304, 1305, 1306, 1401, 1402, 1403,
+1404, 1405 und 1406;
+f)
+Der BWR 6 umfasst die folgenden Wildsektoren: 0101, 0201, 0203,
+0301, 0401, 0402, 0403, 0404, 0405, 0406, 0407, 0408, 0409, 1601,
+1602, 1603, 1604, 1605 und 1606.
+
+25
 
 922.11
 
 Jagdverordnung
-
-b)
-
-c)
-d)
-
-e)
-
-f)
-
-Der BWR 2 umfasst die folgenden Wildsektoren: 0703, 0704, 0804,
-0805, 0806, 0904, 0905, 0906, 0907, 1001 und 1005 (rechtes Saaneufer);
-Der BWR 3 umfasst die folgenden Wildsektoren: 0705, 0706, 1002,
-1003, 1004, 1005 (linkes Saaneufer), 1501, 1502 und 1503;
-Der BWR 4 umfasst die folgenden Wildsektoren: 0204, 0303, 0304,
-0305, 0601, 0602, 0603, 0604, 1201, 1202, 1203, 1204, 1205, 1206 und
-1504;
-Der BWR 5 umfasst die folgenden Wildsektoren: 0102, 0103, 0104,
-0105, 0106, 0302, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108,
-1109, 1110, 1301, 1302, 1303, 1304, 1305, 1306, 1401, 1402, 1403,
-1404, 1405 und 1406;
-Der BWR 6 umfasst die folgenden Wildsektoren: 0101, 0201, 0203,
-0301, 0401, 0402, 0403, 0404, 0405, 0406, 0407, 0408, 0409, 1601,
-1602, 1603, 1604, 1605 und 1606.
 
 Art. 63
 Nachjagden
@@ -1197,18 +1191,10 @@ Diese Jagd ist gestattet:
 2a
 Der Kugelschuss mit der Waffe mit gezogenem Lauf ist für die Treibjagd
 mit und ohne Hund (Ansitzjagd, Treibjagd und Drückjagd) gestattet.
-
-25
-
-922.11
-
-Jagdverordnung
-
+3
 Ist die Anzahl der während dieser Zeiträume erlegten Wildschweine ungenügend, so kann die Direktion diese Jagd bis Ende Februar verlängern.
 4
 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
-3
-
 Art. 65
 Jagd auf Wildschweine – im Gebirge
 1
@@ -1225,21 +1211,24 @@ immer an der Leine geführt werden. Der Einsatz von Schweisshunden für die
 Nachsuche von angeschossenem Wild ist gestattet.
 4
 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
+26
+
+922.11
+
+Jagdverordnung
+
 Art. 66
 
-Jagd auf Wildschweine – in den kantonalen Reservaten am Südufer des Neuenburgersees und im WZVV-Reservat ChevrouxPortalban
+Jagd auf Wildschweine – in den kantonalen Reservaten am Südufer des Neuenburgersees
 1
-Am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux–Portalban gemäss Anhang 1 der Verordnung vom 21. Juni 2016 über den Schutz
-wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd auf
-Wildschweine gestattet.
+In den kantonalen Reservaten am Südufer des Neuenburgersees, gemäss
+Anhang 1 der Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume, ist die Jagd auf Wildschweine gestattet.
 2
 Diese Jagd ist vom 15. Oktober bis 31. Dezember gestattet. Das Amt kann
 diese Jagd am 15. Dezember beenden, wenn es die Regulierung als genügend
 betrachtet.
 3
-Die Jagd in den Wasser- und Zugvogelreservaten (WZVV) dauert bis am
-31. Dezember. In den kantonalen Reservaten dauert die Jagd bis spätestens
-am 31. Januar.
+…
 4
 Diese Jagd steht nur Jägerinnen und Jägern offen, die Inhaber des Patents D
 für die laufende Jagdsaison sind.
@@ -1251,12 +1240,7 @@ Moors zu reduzieren, wird die Anzahl und der Standort der mobilen Hochsitze vom 
 7
 Ausschliesslich an den Jagdtagen ist die Kirrung auf einer Fläche von 25m²
 mit höchstens 100g Mais pro Tag und Jägerin oder Jäger erlaubt.
-26
-
-922.11
-
-Jagdverordnung
-
+8
 Die Jägerinnen und Jäger dürfen das Wildschutzgebiet höchstens 1 Stunde
 vor der Jagdzeit betreten und müssen es spätestens 30 Minuten nach dem
 Ende der Jagdzeit verlassen haben.
@@ -1266,20 +1250,31 @@ die Nachsuche von angeschossenem Wild.
 10
 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
 11
-Betrachtet das Amt die Regulierung als ungenügend, wird die Jagd in bestimmten oder allen Reservaten gemäss Absatz 1 bis zum 31. Januar verlängert, ausser an Freitagen.
+Betrachtet das Amt die Regulierung als ungenügend, wird die Jagd in bestimmten oder allen Reservaten bis spätestens zum 31. Januar verlängert.
 12
-Die punktuelle Verwendung von Taschenlampen ist nur im WZVV-Reservat gestattet. Die Jägerinnen und Jäger müssen vom Amt instruiert werden.
+…
 13
 Jägerinnen und Jäger, die gegen die Jagdgesetzgebung verstossen haben,
 dürfen im folgenden Jahr nicht an dieser Jagd teilnehmen.
-8
-
 Art. 67
 Jagd auf Federwild im Flachland
 1
 Das Patent E berechtigt die Inhaberin oder den Inhaber im Flachland zu jagen:
-a) Waldschnepfen, vom 15. Oktober bis 14. Dezember; es ist verboten,
-mehr als zwei Schnepfen pro Tag zu erlegen;
+a) Waldschnepfen, vom 20. Oktober bis 14. Dezember;
+1.
+vom 20. bis 31. Oktober ist es verboten mehr als eine Schnepfe
+pro Tag zu erlegen (maximal drei in dieser Zeitspanne);
+
+27
+
+922.11
+
+Jagdverordnung
+
+2.
+
+vom 1. November bis 14. Dezember ist es verboten mehr als zwei
+Schnepfen pro Tag zu erlegen (maximal zehn während der gesamten Jagdsaison).
 b) Stockenten, Krickenten und Kormorane, vom Montag des eidgenössischen Buss- und Bettages bis zum 31. Januar.
 2
 Wasserwild darf erlegt werden:
@@ -1297,13 +1292,6 @@ d) …
 …
 5
 …
-
-27
-
-922.11
-
-Jagdverordnung
-
 Art. 68
 Jagd auf dem Neuenburgersee
 1
@@ -1321,6 +1309,13 @@ Jagd auf dem Murtensee festgesetzt wurden, zu erlegen.
 2
 Das Patent H berechtigt Berufsfischerinnen und Berufsfischer, die noch
 berufstätig sind, den Kormoran ausserhalb der Schonzeit gemäss dem entsprechenden Konkordat zu jagen.
+
+28
+
+922.11
+
+Jagdverordnung
+
 4.8
 
 Weitere Pflichten
@@ -1347,13 +1342,7 @@ Erlegte Tiere, Eingeweide, Verstümmelung
 1
 Die erlegten Tiere müssen mitgenommen werden; es ist verboten, sie im
 Gelände liegen zu lassen.
-
-28
-
-922.11
-
-Jagdverordnung
-
+2
 Die Eingeweide, die nicht in eine Sammelstelle für tierische Abfälle gebracht werden können, dürfen nicht in einer Entfernung von weniger als 20 m
 von Strassen, Waldwegen, Fusswegen, Seen, Wasserläufen, Mooren, Brunnen oder Höhlen liegen gelassen werden; sie müssen mit Laub oder anderen
 natürlichen Stoffen bedeckt werden. Oberhalb der Waldgrenze genügt es, die
@@ -1362,8 +1351,6 @@ Eingeweide mit Steinen zu bedecken.
 Es ist verboten, ein erlegtes Tier zu verstümmeln, um es der Kontrolle zu
 entziehen oder diese zu vereiteln; es ist insbesondere verboten, die Milchdrüsen von Gämsen und Rehen im Jagdgebiet und diejenigen von Hirschen und
 Wildschweinen vor der Vorführung bei den Kontrollorganen zu entfernen.
-2
-
 Art. 72
 Kontrollmarken
 1
@@ -1375,8 +1362,15 @@ Die Kontrollmarke muss bei den Säugetieren am Sprunggelenk so befestigt
 werden, dass sie nicht mehr geöffnet werden kann. Vorher sind bei den
 Kontrollmarken des Typs «Armband» die Marken des Erlegungsmonats und
 -tags abzuschneiden.
-3
+29
+
+922.11
+
+Jagdverordnung
+
 Die Kontrollmarke muss bis zum Zeitpunkt des Zerwirkens am Tier befestigt bleiben.
+3
+
 Art. 73
 Kontrollformulare
 1
@@ -1391,13 +1385,6 @@ in dem das Tier erlegt wurde, übergeben oder per Post oder gemäss den Anweisun
 abgegeben werden, wobei das Datum des Poststempels massgebend ist. Die
 Bestimmungen dieses Absatzes sind nicht auf irrtümlich erlegte Tiere anwendbar, die gemäss den Bestimmungen von Artikel 76 dieses Reglements
 vorgewiesen werden müssen.
-
-29
-
-922.11
-
-Jagdverordnung
-
 Art. 74
 Kontroll- und Statistikheft
 1
@@ -1417,12 +1404,22 @@ a) Kontrollmarken und -formulare dürfen nur unter Jägerinnen und Jägern
 übertragen werden, die zur Jagd auf diese Tiere befugt sind und sich zusammen im Jagdgebiet aufhalten.
 b) Die Übertragung der Kontrollmarken und -formulare muss unmittelbar
 nach der Schussabgabe, im Jagdgebiet und in Anwesenheit der Inhaberin oder des Inhabers erfolgen.
-c) Nachdem sie ihre persönliche Kontrollmarke gebraucht haben, können
+30
+
+922.11
+
+Jagdverordnung
+
+c)
+d)
+
+Nachdem sie ihre persönliche Kontrollmarke gebraucht haben, können
 Jägerinnen und Jäger höchstens zwei Hirsche und zwei Gämsen für eine
 andere Jägerin oder einen anderen Jäger erlegen.
-d) Die Jägerin oder der Jäger, die Eigentümerin oder der Eigentümer der
+Die Jägerin oder der Jäger, die Eigentümerin oder der Eigentümer der
 Kontrollmarke ist, trägt das erlegte Tier in ihr oder sein Kontroll- und
 Statistikheft ein.
+
 Art. 76
 Vorweisung, Änderung, Verlust und Rückgabe der Unterlagen
 1
@@ -1435,13 +1432,7 @@ irgendeiner Weise zu ändern oder Kopien davon zu verwenden.
 Im Falle eines Verlusts werden die Kontrollmarken und die Kontroll- und
 Statistikhefte gegen Bezahlung einer Verwaltungsgebühr von 12 Franken für
 jede Marke, jedes Formular und jedes Heft vom Amt ersetzt.
-
-30
-
-922.11
-
-Jagdverordnung
-
+4
 Das Kontroll- und Statistikheft muss spätestens am folgenden 1. März dem
 Oberamt zurückgegeben werden, von dem es ausgestellt wurde. Wird das
 Kontroll- und Statistikheft nicht fristgerecht zurückgegeben oder enthält es
@@ -1449,8 +1440,6 @@ offensichtlich unvollständige oder falsche Angaben, so wird das bei der Ausstel
 5
 Nicht gebrauchte Kontrollmarken müssen spätestens am folgenden 1. März
 dem Oberamt zurückgegeben werden, das sie ausgehändigt hat.
-4
-
 Art. 77
 Kontrolle der erlegten Tiere
 1
@@ -1462,6 +1451,13 @@ dem Abschuss gemeldet.
 Eine erlegte Gämse muss der Wildhüterin-Fischereiaufseherin oder dem
 Wildhüter-Fischereiaufseher der Region spätestens 72 Stunden nach dem Abschuss vorgewiesen werden. Das Amt legt die Kontrollpunkte und die Zeiten
 für die Kontrolle der Gämsen fest.
+
+31
+
+922.11
+
+Jagdverordnung
+
 Art. 78
 Unbrauchbare Tiere
 1
@@ -1476,13 +1472,6 @@ einschliesslich der Trophäen beschlagnahmt.
 Ist der schlechte Zustand des Tiers auf einen schlecht ausgeführten Schuss
 oder auf einen Schuss zurückzuführen, der unter Bedingungen ausgeführt
 wurde, welche die Suche nach dem verletzten Tier verunmöglichen, so werden die Kontrollmarke und das Kontrollformular nicht ersetzt.
-
-31
-
-922.11
-
-Jagdverordnung
-
 Art. 79
 Markierte Tiere
 1
@@ -1512,7 +1501,14 @@ a) Gämse, zusätzlich zur Beschlagnahmung der Trophäe:
 3.
 200 Franken für ein erwachsenes Tier des anderen Geschlechts als
 desjenigen, das zugeteilt wurde;
+32
+
+922.11
+
+Jagdverordnung
+
 4.
+
 300 Franken für ein erwachsenes Tier anstelle eines Jährlings oder
 Kitzes.
 b) Reh, zusätzlich zur Beschlagnahmung der Trophäe:
@@ -1524,21 +1520,12 @@ von weniger als 13 kg oder für einen Rehbock anstatt einer Rehgeiss oder umgeke
 c) Hirsch:
 1.
 300 Franken für eine führende Hirschkuh;
-
-32
-
-922.11
-
-Jagdverordnung
-
 2.
-
 200 Franken für ein Stierkalb, einen erwachsenen Hirschstier,
 einen Spiesser, eine Hirschkuh oder ein Schmaltier, das unter
 Missachtung des Abschussplans erlegt wurde; die in Artikel 62
 vorgesehenen Zusatztaxen werden zu diesem Betrag hinzugezählt
 und das Tier wird beschlagnahmt.
-
 d) …
 1a
 Im Falle eines irrtümlichen Abschusses, für den mehrere Entschädigungen
@@ -1559,6 +1546,13 @@ Art. 80a Kommunikationsmittel
 1
 Die Wildhüterin-Fischereiaufseherin oder der Wildhüter-Fischereiaufseher
 kann nur telefonisch kontaktiert werden, unter Ausschluss aller anderen ähnlichen Kommunikationsmittel (Internet, SMS, App usw.).
+
+33
+
+922.11
+
+Jagdverordnung
+
 5
 
 Information, Ausbildung, Forschung
@@ -1577,20 +1571,13 @@ Die Grundausbildung der Jägerinnen und Jäger muss vom Verband sichergestellt w
 Die Weiterbildung der Jägerinnen und Jäger kann mit Beiträgen aus dem
 Fonds für das Wild, durch die Bereitstellung von Personal oder Material oder
 in einer anderen geeigneten Form unterstützt werden. Artikel 81 gilt sinngemäss.
-33
-
-922.11
-
-Jagdverordnung
-
+3
 Als Beitrag an die Weiterbildung sind die Jägerinnen und Jäger auf die Zeitschrift Diana Chasse et Nature oder Schweizerjäger abonniert. Die Kosten
 dieses Abonnements sind in der Taxe inbegriffen, die bei der Patentausstellung zu bezahlen ist.
 4
 Jede Person, die ein Patent löst, kann auf die vorgenannten Zeitschriften
 verzichten; sie ist jedoch in diesem Fall nicht von den Abonnementskosten
 befreit.
-3
-
 6
 
 Verwaltungsstrafen und Strafbestimmungen
@@ -1609,16 +1596,6 @@ a) Die Jägerin oder der Jäger ist Inhaber eines Patents, das sie oder ihn
 zum Abschuss dieser Tierart berechtigt.
 b) Die Jägerin oder der Jäger hat ihr oder sein Kontingent nicht ausgeschöpft, sofern es sich um ein Tier handelt, dessen Abschuss beschränkt
 ist.
-c) Das Tier wurde während der für die betreffende Tierart festgesetzten
-Jagdsaison und an einem Ort erlegt, wo die Jagd gestattet ist.
-d) Die Jägerin oder der Jäger erledigt die Formalitäten nach den Artikeln
-71–73 und 76.
-e) Die Jägerin oder der Jäger bezahlt eine Entschädigung, deren Betrag im
-Artikel 80 geregelt wird.
-Art. 84
-Beschlagnahmung des Patents
-1
-Bei Verstössen gegen Artikel 72–75 kann das Patent gemäss den Bestimmungen von Artikel 20 Abs. 3 und 4 JaG beschlagnahmt werden.
 
 34
 
@@ -1626,6 +1603,21 @@ Bei Verstössen gegen Artikel 72–75 kann das Patent gemäss den Bestimmungen v
 
 Jagdverordnung
 
+c)
+d)
+e)
+
+Das Tier wurde während der für die betreffende Tierart festgesetzten
+Jagdsaison und an einem Ort erlegt, wo die Jagd gestattet ist.
+Die Jägerin oder der Jäger erledigt die Formalitäten nach den Artikeln
+71–73 und 76.
+Die Jägerin oder der Jäger bezahlt eine Entschädigung, deren Betrag im
+Artikel 80 geregelt wird.
+
+Art. 84
+Beschlagnahmung des Patents
+1
+Bei Verstössen gegen Artikel 72–75 kann das Patent gemäss den Bestimmungen von Artikel 20 Abs. 3 und 4 JaG beschlagnahmt werden.
 Art. 85
 Übertretungen
 1
@@ -1653,7 +1645,21 @@ Das Amt ist dafür zuständig, für den durch ein Jagdvergehen oder eine
 2
 Der für die verschiedenen Tierarten zu bezahlende Betrag entspricht demjenigen nach dem Konkordat über die Ausübung und die Beaufsichtigung der
 Jagd.
-7 Schlussbestimmungen
+7
+
+Übergangs- und Schlussbestimmungen
+
+Art. 88a Übergangsbestimmung zur Änderung vom 28. Juni 2022.
+1
+Die Verwendung von bleihaltiger Munition im Sinne der Artikel 34 Abs. 3
+und 35 Abs. 3 ist für die Jagd bis zur Saison 2026-2027 erlaubt, mit Ausnahme der Jagd auf Wasservögel.
+
+35
+
+922.11
+
+Jagdverordnung
+
 Art. 89
 Aufhebung bisherigen Rechts
 1
@@ -1670,12 +1676,6 @@ Art. 90
 1
 Das Reglement vom 8. April 2014 über die Lebensmittelsicherheit (SGF
 821.30.11) wird wie folgt geändert:
-35
-
-922.11
-
-Jagdverordnung
-
 ...
 Art. 91
 
@@ -2275,6 +2275,19 @@ Beschluss
 23.11.2021
 22.02.2022
 22.02.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 Berührtes Element
 Art. 67 Abs. 3
@@ -2315,6 +2328,19 @@ Art. 86 Abs. 1
 Art. 87
 Art. 40 Abs. 1
 Art. 40 Abs. 2
+Art. 34 Abs. 3
+Art. 35 Abs. 3
+Art. 60 Abs. 1
+Art. 66
+Art. 66 Abs. 1
+Art. 66 Abs. 3
+Art. 66 Abs. 11
+Art. 66 Abs. 12
+Art. 67 Abs. 1, a)
+Art. 67 Abs. 1, a), 1.
+Art. 67 Abs. 1, a), 2.
+Abschnitt 7
+Art. 88a
 
 Änderungstyp
 aufgehoben
@@ -2355,6 +2381,21 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+39
 
 Inkrafttreten
 01.07.2021
@@ -2395,6 +2436,19 @@ Inkrafttreten
 01.01.2022
 01.03.2022
 01.03.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
 
 Quelle (ASF seit 2002)
 2021_059
@@ -2435,25 +2489,23 @@ Quelle (ASF seit 2002)
 2021_148
 2022_021
 2022_021
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
+2022_078
 
-Inkrafttreten
-01.07.2016
-01.04.2019
-01.04.2019
-01.04.2019
-01.07.2021
-01.07.2021
-01.07.2021
+922.11
 
-Quelle (ASF seit 2002)
-2016_085
-2019_023
-2019_023
-2019_023
-2021_059
-2021_059
-2021_059
-
+Jagdverordnung
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -2463,31 +2515,6 @@ Art. 3 Abs. 1
 Art. 10 Abs. 7
 Art. 12 Abs. 2
 Art. 12 Abs. 9
-
-Änderungstyp
-Grunderlass
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-06.06.2016
-02.04.2019
-02.04.2019
-02.04.2019
-26.05.2021
-26.05.2021
-26.05.2021
-
-39
-
-922.11
-
-Jagdverordnung
-Berührtes Element
 Art. 13 Abs. 2, j)
 Art. 13 Abs. 3
 Abschnitt 3.6
@@ -2531,55 +2558,21 @@ Art. 24 Abs. 2, b)
 Art. 24 Abs. 2, b)
 Art. 29 Abs. 1
 Art. 29 Abs. 3
-Art. 32 Abs. 1
-Art. 32 Abs. 2
-Art. 33
-Art. 34 Abs. 2
-Art. 35 Abs. 3
-Art. 35 Abs. 4
-Art. 36 Abs. 4
-Art. 39 Abs. 1, b)
-Art. 39 Abs. 1, c)
 
 Änderungstyp
-eingefügt
-eingefügt
+Grunderlass
+geändert
+Titel geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
-eingefügt
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 eingefügt
 geändert
 geändert
@@ -2591,40 +2584,56 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
 geändert
 geändert
 
 Beschluss
-17.08.2020
-17.08.2020
-19.06.2017
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
+06.06.2016
+02.04.2019
+02.04.2019
+02.04.2019
 26.05.2021
 26.05.2021
 26.05.2021
 17.08.2020
+17.08.2020
+19.06.2017
+26.05.2021
+19.06.2017
+26.05.2021
+26.05.2021
+19.06.2017
 26.05.2021
 26.05.2021
 26.05.2021
+19.06.2017
+26.05.2021
+26.05.2021
+19.06.2017
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2637,50 +2646,48 @@ Beschluss
 26.05.2021
 17.08.2020
 26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
 17.08.2020
 26.05.2021
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
+17.08.2020
 26.05.2021
 
 40
 
 Inkrafttreten
-01.09.2020
-01.09.2020
-01.07.2017
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
+01.07.2016
+01.04.2019
+01.04.2019
+01.04.2019
 01.07.2021
 01.07.2021
 01.07.2021
 01.09.2020
+01.09.2020
+01.07.2017
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2693,48 +2700,46 @@ Inkrafttreten
 01.07.2021
 01.09.2020
 01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.09.2020
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
+01.09.2020
 01.07.2021
 
 Quelle (ASF seit 2002)
-2020_092
-2020_092
-2017_051
-2021_059
-2017_051
-2021_059
-2021_059
-2017_051
-2021_059
-2021_059
-2021_059
-2017_051
-2021_059
-2021_059
-2017_051
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
+2016_085
+2019_023
+2019_023
+2019_023
 2021_059
 2021_059
 2021_059
 2020_092
+2020_092
+2017_051
+2021_059
+2017_051
+2021_059
+2021_059
+2017_051
 2021_059
 2021_059
 2021_059
+2017_051
+2021_059
+2021_059
+2017_051
 2021_059
 2021_059
 2021_059
@@ -2747,22 +2752,38 @@ Quelle (ASF seit 2002)
 2021_059
 2020_092
 2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
 2020_092
 2021_059
-2021_059
-2021_059
-2017_051
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
+2020_092
 2021_059
 
 922.11
 
 Jagdverordnung
 Berührtes Element
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 33
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 35 Abs. 3
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 36 Abs. 4
+Art. 39 Abs. 1, b)
+Art. 39 Abs. 1, c)
 Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 40 Abs. 2
@@ -2785,6 +2806,7 @@ Art. 57 Abs. 2
 Art. 58 Abs. 1
 Art. 59
 Art. 59 Abs. 6
+Art. 60 Abs. 1
 Art. 61 Abs. 1
 Art. 61 Abs. 2
 Art. 62 Abs. 1
@@ -2795,32 +2817,31 @@ Art. 64 Abs. 2a
 Art. 65 Abs. 1
 Art. 65 Abs. 2
 Art. 65 Abs. 3
+Art. 66
+Art. 66 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 2
+Art. 66 Abs. 3
+Art. 66 Abs. 11
 Art. 66 Abs. 12
-Art. 66 Abs. 13
-Art. 67 Abs. 1, a)
-Art. 67 Abs. 1, b)
-Art. 67 Abs. 2
-Art. 67 Abs. 2, a)
-Art. 67 Abs. 2, b)
-Art. 67 Abs. 2, c)
-Art. 67 Abs. 2, d)
-Art. 67 Abs. 3
-Art. 67 Abs. 4
-Art. 67 Abs. 5
-Art. 68 Abs. 1
-Art. 68 Abs. 2
-Art. 69 Abs. 1
-Art. 69 Abs. 2
-Art. 70
-Art. 70 Abs. 3
+Art. 66 Abs. 12
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -2843,34 +2864,34 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
 geändert
 aufgehoben
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
+aufgehoben
 
 Beschluss
+26.05.2021
+26.05.2021
+19.06.2017
+26.05.2021
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
 22.02.2022
 17.08.2020
 22.02.2022
@@ -2893,6 +2914,7 @@ Beschluss
 26.05.2021
 19.06.2017
 26.05.2021
+28.06.2022
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2903,30 +2925,29 @@ Beschluss
 26.05.2021
 26.05.2021
 26.05.2021
+28.06.2022
 14.05.2019
+28.06.2022
 26.05.2021
+28.06.2022
+28.06.2022
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-17.08.2020
-26.05.2021
-17.08.2020
-19.06.2017
-26.05.2021
+28.06.2022
 
 41
 
 Inkrafttreten
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.03.2022
 01.09.2020
 01.03.2022
@@ -2949,6 +2970,7 @@ Inkrafttreten
 01.07.2021
 01.07.2017
 01.07.2021
+08.07.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2959,28 +2981,27 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+08.07.2022
 01.06.2019
+08.07.2022
 01.07.2021
+08.07.2022
+08.07.2022
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.09.2020
-01.07.2021
-01.09.2020
-01.07.2017
-01.07.2021
+08.07.2022
 
 Quelle (ASF seit 2002)
+2021_059
+2021_059
+2017_051
+2021_059
+2022_078
+2021_059
+2022_078
+2021_059
+2021_059
+2021_059
+2021_059
 2022_021
 2020_092
 2022_021
@@ -3003,6 +3024,7 @@ Quelle (ASF seit 2002)
 2021_059
 2017_051
 2021_059
+2022_078
 2021_059
 2021_059
 2021_059
@@ -3013,31 +3035,39 @@ Quelle (ASF seit 2002)
 2021_059
 2021_059
 2021_059
+2022_078
 2019_032
+2022_078
 2021_059
+2022_078
+2022_078
 2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2020_092
-2021_059
-2020_092
-2017_051
-2021_059
+2022_078
 
 922.11
 
 Jagdverordnung
 Berührtes Element
+Art. 66 Abs. 13
+Art. 67 Abs. 1, a)
+Art. 67 Abs. 1, a)
+Art. 67 Abs. 1, a), 1.
+Art. 67 Abs. 1, a), 2.
+Art. 67 Abs. 1, b)
+Art. 67 Abs. 2
+Art. 67 Abs. 2, a)
+Art. 67 Abs. 2, b)
+Art. 67 Abs. 2, c)
+Art. 67 Abs. 2, d)
+Art. 67 Abs. 3
+Art. 67 Abs. 4
+Art. 67 Abs. 5
+Art. 68 Abs. 1
+Art. 68 Abs. 2
+Art. 69 Abs. 1
+Art. 69 Abs. 2
+Art. 70
+Art. 70 Abs. 3
 Art. 70 Abs. 3bis
 Art. 70 Abs. 4
 Art. 72 Abs. 1
@@ -3067,8 +3097,30 @@ Art. 85 Abs. 1
 Art. 85 Abs. 2
 Art. 86 Abs. 1
 Art. 87
+Abschnitt 7
+Art. 88a
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -3098,10 +3150,32 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 
 Beschluss
 26.05.2021
 26.05.2021
+28.06.2022
+28.06.2022
+28.06.2022
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+17.08.2020
+26.05.2021
+17.08.2020
+19.06.2017
+26.05.2021
+26.05.2021
+26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3129,12 +3203,34 @@ Beschluss
 23.11.2021
 23.11.2021
 23.11.2021
+28.06.2022
+28.06.2022
 
 42
 
 Inkrafttreten
 01.07.2021
 01.07.2021
+08.07.2022
+08.07.2022
+08.07.2022
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.09.2020
+01.07.2021
+01.09.2020
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3162,10 +3258,32 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+08.07.2022
+08.07.2022
 
 Quelle (ASF seit 2002)
 2021_059
 2021_059
+2022_078
+2022_078
+2022_078
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2020_092
+2021_059
+2020_092
+2017_051
+2021_059
+2021_059
+2021_059
 2021_059
 2021_059
 2021_059
@@ -3193,3 +3311,5 @@ Quelle (ASF seit 2002)
 2021_148
 2021_148
 2021_148
+2022_078
+2022_078
