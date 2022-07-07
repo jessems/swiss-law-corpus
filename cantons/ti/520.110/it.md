@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "520.110"
 title: "Regolamento sulla protezione civile"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215205/it"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/219622/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23070"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ gli acquisti;
 f) la pianificazione per la realizzazione, il rinnovo e l’equipaggiamento di rifugi e impianti;
 g) la consulenza ai Comuni per la realizzazione dei rifugi pubblici;
 h) la gestione dei sistemi d’allarme e dei rifugi pubblici, riservate eventuali convenzioni speciali
-con il singolo Comune;
+con il singolo Comune. Il Dipartimento può delegare tale compito alle Regioni;3
 i)
 la gestione del controllo dei dati delle persone tenute a prestare il servizio di protezione civile;
 j)
@@ -57,16 +57,17 @@ Regioni di protezione civile
 a. Comprensorio
 1Il Cantone è suddiviso in un distaccamento cantonale e sei comprensori di protezione
 Art. 3
-civile regionali (Regioni di protezione civile) nelle forme previste dalla legge.3
+civile regionali (Regioni di protezione civile) nelle forme previste dalla legge.4
 2I comprensori delle Regioni di protezione civile sono i seguenti:
 a) Regione TreValli: Distretti di Riviera, Leventina e Blenio;
-b) Regione Bellinzonese: Distretto di Bellinzona, escluso il Comune di Isone;4
+b) Regione Bellinzonese: Distretto di Bellinzona, escluso il Comune di Isone;5
 c) Regione Locarno e Vallemaggia: Distretti di Locarno e Vallemaggia;
 
 Ingresso modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-3 Cpv. modificato R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-4 Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+3 Lett. modificata dal R 6.7.2022; in vigore dal 8.7.2022 - BU 2022, 185.
+4 Cpv. modificato R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+5 Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 1
 2
 
@@ -76,19 +77,19 @@ Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
 d)
 
 Regione Lugano-Campagna: Circoli della Magliasina, Sessa, Breno, Capriasca, Taverne e
-Agno, escluso il Comune di Muzzano, Comuni di Cadempino, Cureglia, Lamone e Isone;5
+Agno, escluso il Comune di Muzzano, Comuni di Cadempino, Cureglia, Lamone e Isone;6
 e) Regione Lugano-Città: Comuni di Lugano e Muzzano, Circoli di Paradiso e Vezia, esclusi i
-Comuni di Cadempino, Cureglia e Lamone;6
+Comuni di Cadempino, Cureglia e Lamone;7
 f) Regione Mendrisiotto: Distretto di Mendrisio e Circolo del Ceresio.
 3Le Regioni suddividono il loro territorio tenendo conto delle direttive federali e cantonali.
 b. Compiti
-Art. 47
+Art. 48
 La Regione esercita tutte le attribuzioni che la legge assegna ai Comuni, riservato quanto
 previsto dall’art. 7, e in particolare:
 a) promuove la realizzazione e il rinnovo degli impianti secondo la pianificazione cantonale, in
 collaborazione con il Dipartimento;
 b) gestisce gli impianti e, su accordi regolati in apposite convenzioni con il singolo Comune, i rifugi
-pubblici, riservato l’art. 2 cpv. 1 lett. h.
+pubblici e i sistemi d’allarme, giusta l’art. 2 cpv. 1 lett. h, seconda frase;9
 c) segue dal profilo tecnico la realizzazione e il rinnovo delle costruzioni di protezione civile,
 secondo le direttive federali e cantonali;
 d) designa e promuove i quadri e gli specialisti secondo le direttive federali e cantonali di
@@ -133,20 +134,22 @@ Art. 6
 Comuni: compiti
 1Il Comune è competente per:
 Art. 7
-a) concordare con il Dipartimento il piano delle realizzazioni dei rifugi e curarne l’aggiornamento;8
-b) realizzare e gestire i rifugi pubblici;
+a) concordare con il Dipartimento il piano delle realizzazioni dei rifugi e curarne l’aggiornamento;10
 Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-7 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-8 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-5
+8 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+9 Lett. modificata dal R 6.7.2022; in vigore dal 8.7.2022 - BU 2022, 185.
+10 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
 6
+7
 
 2
 
 520.110
+b)
 c)
 
+realizzare e gestire i rifugi pubblici;
 collaborare con la Regione per la realizzazione degli impianti sulla base delle pianificazioni
 cantonale e regionale;
 d) collaborare con la Regione e il Cantone nell’allestimento della pianificazione della gestione dei
@@ -156,22 +159,22 @@ tra le parti.
 3Al Comune sono inoltre assegnati i compiti seguenti:
 a) allarmare la popolazione in tempo di pace;
 b) segnalare al Dipartimento ogni modifica o variante effettuata dal proprietario nella realizzazione
-del progetto di costruzione per il quale è stata rilasciata la licenza edilizia;9
+del progetto di costruzione per il quale è stata rilasciata la licenza edilizia;11
 c) segnalare al Dipartimento tutte le notifiche concernenti gli interventi edili che i proprietari di
-edifici intendono effettuare;10
-d) segnalare al Dipartimento ogni abuso in materia di edilizia di protezione civile;11
+edifici intendono effettuare;12
+d) segnalare al Dipartimento ogni abuso in materia di edilizia di protezione civile;13
 e) ordinare la sospensione dei lavori in caso di mancato tempestivo versamento dei contributi
-sostitutivi;12
+sostitutivi;14
 f) segnalare al Dipartimento ogni abuso in materia di edilizia di protezione civile.
 Conferenza dei Presidenti e dei Comandanti delle Regioni di protezione civile
 1Il Dipartimento e le Regioni costituiscono la Conferenza dei Presidenti e dei Comandanti
-Art. 813
+Art. 815
 delle Regioni di protezione civile.
 2La Conferenza è presieduta dal Direttore del Dipartimento e si riunisce almeno una volta all’anno
 per discutere temi di portata generale.
 Commissione cantonale di protezione civile (CCPCi)
 1Il Dipartimento nomina una Commissione cantonale di protezione civile per l’esame di
-Art. 914
+Art. 916
 problemi generali e ne definisce compiti e competenze.
 2La Commissione cantonale è composta dal Capo sezione del militare e della protezione della
 popolazione e dai Comandanti delle Regioni di protezione civile.
@@ -181,8 +184,8 @@ Volontari e naturalizzati
 1Il Dipartimento, sentito il parere della Regione interessata, decide in merito
 Art. 10
 all’incorporazione quale volontario nella protezione civile. L’incorporazione è concessa quando
-necessaria per completare gli effettivi o per garantire esigenze particolari.15
-2I naturalizzati a partire dal 24° anno di età sottostanno agli obblighi di protezione civile.16
+necessaria per completare gli effettivi o per garantire esigenze particolari.17
+2I naturalizzati a partire dal 24° anno di età sottostanno agli obblighi di protezione civile.18
 3La decisione d’incorporazione è subordinata all’apprezzamento medico, obbligatorio per tutti i
 candidati, che si svolge al Centro di reclutamento.
 Proscioglimento anticipato
@@ -191,27 +194,26 @@ Art. 11
 Il Dipartimento decide il proscioglimento anticipato dei militi conformemente ai requisiti
 previsti dalla legislazione federale.
 Disposizioni dipartimentali
-Art. 1217 Il Dipartimento emana le necessarie disposizioni per l’istruzione, l’equipaggiamento e le
+Art. 1219 Il Dipartimento emana le necessarie disposizioni per l’istruzione, l’equipaggiamento e le
 attrezzature speciali, conformemente alle prescrizioni delle norme federali.
 Istruzione
 (art. 15 LPCi)
 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-11 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-12 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-13 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-14 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-15 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-16 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-17 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-9
-
-10
+13 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+14 Lett. modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+15 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+16 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+17 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+18 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+19 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+11
+12
 
 3
 
 520.110
-Art. 1318 1L’istruzione dei militi incorporati nella protezione civile si compone dei seguenti moduli:
+Art. 1320 1L’istruzione dei militi incorporati nella protezione civile si compone dei seguenti moduli:
 –
 istruzione di base;
 –
@@ -219,34 +221,34 @@ istruzione complementare;
 –
 istruzione quadri;
 –
-perfezionamento.19
+perfezionamento.21
 2Non esiste il diritto ad accedere automaticamente all’istruzione specialistica.
 3Il Dipartimento stabilisce i contenuti dell’istruzione e ne sorveglia l’esecuzione.
 Cambiamenti di funzione e di incorporazione
 1Il Dipartimento, sentita la Regione interessata, modifica la funzione iniziale del milite
 Art. 14
-fino al termine di un’eventuale seconda istruzione di base.20
+fino al termine di un’eventuale seconda istruzione di base.22
 2Il cambiamento di Regione avviene per decisione delle Regioni interessate, con comunicazione al
 Dipartimento.
 Capitolo quarto
 Formazioni specialistiche e di intervento
 Art. 15
 
-…21
+…23
 
 Costi
-Art. 1622 1I costi per il finanziamento di quanto previsto dall’art. 48 cpv. 1 LPCi sono ripartiti tra
+Art. 1624 1I costi per il finanziamento di quanto previsto dall’art. 48 cpv. 1 LPCi sono ripartiti tra
 Regioni e Cantone dando priorità alle formazioni di primo intervento.
 2I costi per l’impiego ordinato dalla Regione di protezione civile sono a carico di quest’ultima, quelli
 ordinati dal Cantone o da altre Regioni, al di fuori del comprensorio regionale sono, per principio, a
 carico di chi ha ordinato l’intervento; in casi eccezionali, il Cantone può assumersi tali oneri.
 Partecipazioni agli Stati maggiori (SM)
-Art. 1723 I militi della protezione civile possono essere chiamati, previo accordo tra le istanze
+Art. 1725 I militi della protezione civile possono essere chiamati, previo accordo tra le istanze
 cantonali e regionali interessate, per il tramite dell’organo responsabile della convocazione in seno
 all’appartenenza del milite, a far parte dello Stato maggiore cantonale di condotta, dello Stato
 maggiore regionale di condotta o dello Stato maggiore degli Enti di Primo Intervento.
 Stato maggiore della protezione civile
-Art. 1824 Se le circostanze operative lo giustificano, il Cantone può fare capo alle Organizzazioni
+Art. 1826 Se le circostanze operative lo giustificano, il Cantone può fare capo alle Organizzazioni
 regionali di protezione civile per la gestione dell’evento o per l’organizzazione di esercitazioni;
 questo Stato maggiore può essere completato con elementi dei partner.
 Capitolo quinto
@@ -254,7 +256,7 @@ Costruzioni protette
 Zone di valutazione
 1La raccolta dei dati e la determinazione delle zone di valutazione sono aggiornate di
 Art. 19
-regola ogni cinque anni.25
+regola ogni cinque anni.27
 2Le zone di valutazione possono essere in casi eccezionali estese oltre i confini comunali se
 attraverso questa operazione si ottiene una compensazione ottimale dei posti protetti.
 3Il fabbisogno di posti protetti nelle zone di valutazione è coperto quando esiste un posto protetto
@@ -263,20 +265,20 @@ Sistemazione, equipaggiamento e infrastrutture dei rifugi
 
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-20 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87; precedente modifica: BU 2013,
+22 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87; precedente modifica: BU 2013,
 561.
-21 Art. abrogato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-22 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-23 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-24 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-25 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-18
-19
+23 Art. abrogato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+24 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+25 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+26 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+27 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+20
+21
 
 4
 
 520.110
-Art. 2026 1I proprietari di immobili e locatari devono sistemare i rifugi ed equipaggiarli con il
+Art. 2028 1I proprietari di immobili e locatari devono sistemare i rifugi ed equipaggiarli con il
 materiale indicato nelle prescrizioni tecniche ed organizzative dell’Ufficio federale della protezione
 della popolazione.
 2I proprietari di immobili e locatari devono tollerare infrastrutture ed attrezzature, in particolare gli
@@ -285,11 +287,11 @@ Sopralluoghi
 1I proprietari e i possessori di immobili sono tenuti a consentire sopralluoghi effettuati da
 Art. 21
 funzionari cantonali e regionali così come da militi della protezione civile per il controllo dei rifugi e
-dei sistemi d’allarme.27
+dei sistemi d’allarme.29
 2Le persone che effettuano il controllo devono essere in possesso di un documento di
 legittimazione.
 3Il proprietario dell’immobile deve essere preventivamente avvisato e può presenziare al
-sopralluogo; lo stesso informa l’eventuale possessore.28
+sopralluogo; lo stesso informa l’eventuale possessore.30
 Raggruppamento di rifugi
 Art. 22
 Per assicurare entro un congruo termine la realizzazione di rifugi collettivi, il proprietario
@@ -299,7 +301,7 @@ corrispondenti ai posti protetti da realizzare.
 Collaudo
 1Per l’esecuzione del collaudo il Dipartimento fissa una tassa da versare alla Regione
 Art. 23
-che effettua il collaudo.29
+che effettua il collaudo.31
 2Se il collaudo deve essere ripetuto poiché la costruzione non ottempera le condizioni tecniche
 stabilite dalla legislazione e dalle prescrizioni in materia, la tassa è nuovamente dovuta.
 3Se il collaudo non può essere eseguito per impedimenti causati dal proprietario, l’ente incaricato
@@ -322,7 +324,7 @@ collaborazione tra Comuni per la realizzazione congiunta di uno o più rifugi pu
 2In tal caso viene sottoscritta una convenzione che ne regola la proprietà, l’uso in tempo di pace e
 la manutenzione; la convenzione deve essere approvata dal Dipartimento.
 Soppressione di rifugi
-Art. 2730 1Gli eventuali sussidi cantonali e comunali devono essere restituiti se il rifugio non
+Art. 2732 1Gli eventuali sussidi cantonali e comunali devono essere restituiti se il rifugio non
 adempie i requisiti minimi richiesti dalle normative federali.
 2I proprietari sono tenuti al versamento di un contributo sostitutivo pari ai posti soppressi se il rifugio
 non adempie i requisiti minimi richiesti.
@@ -332,11 +334,11 @@ Art. 28
 costruzione e è incassata dal Cantone.
 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-28 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-29 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-30 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-26
-27
+30 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+31 Cpv. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+32 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+28
+29
 
 5
 
@@ -348,41 +350,41 @@ di decisione.
 
 collaudo.
 Capitolo quinto bis
-...31
+...33
 Art. 28a
 
-…32
+…34
 Capitolo sesto
 Contributi sostitutivi
 
 Ammontare e Incasso
 (art. 35 cpv. 1 LPCi)
-Art. 2933 1Il Dipartimento fissa l’ammontare dei contributi sostitutivi.
+Art. 2935 1Il Dipartimento fissa l’ammontare dei contributi sostitutivi.
 2Il Dipartimento fissa all’inizio di ogni anno i contributi sostitutivi a dipendenza del numero dei posti
 protetti obbligatori dei rifugi e ne dà pubblicazione sul Foglio ufficiale.
-3La fatturazione e l’incasso dei contributi sono compito del Cantone.34
-4…35
+3La fatturazione e l’incasso dei contributi sono compito del Cantone.36
+4…37
 Impiego
-(art. 36 LPCi)36
+(art. 36 LPCi)38
 1L’impiego dei contributi sostitutivi deve essere approvato e autorizzato dal Dipartimento,
 Art. 30
 il quale tiene il controllo dei contributi sostitutivi incassati, conservati e spesi.
 2La domanda di impiego dei contributi sostitutivi deve essere inoltrata dalla Regione al Dipartimento
 corredata di tutta la documentazione necessaria, in particolare delle offerte per le opere edili o di
-acquisto. La Regione deve comprovare il rispetto delle norme sulle commesse pubbliche.37
+acquisto. La Regione deve comprovare il rispetto delle norme sulle commesse pubbliche.39
 3Il Dipartimento effettua gli accertamenti necessari e formula il suo preavviso per l’utilizzo dei
 contributi sostitutivi. Se mancano i presupposti per un preavviso favorevole, il Dipartimento informa
-il richiedente.38
+il richiedente.40
 4Il versamento dei contributi sostitutivi è condizionato dal rilascio di un preavviso favorevole ai sensi
-dei cpv. 2 e 3.39
+dei cpv. 2 e 3.41
 Altri impieghi
-Art. 3140 Il Dipartimento definisce le priorità sull’impiego dei contributi sostitutivi per i compiti
+Art. 3142 Il Dipartimento definisce le priorità sull’impiego dei contributi sostitutivi per i compiti
 definiti dall’art. 62 cpv. 3 LPPC.
 Utilizzo dei fondi
 Capitolo abrogato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87; precedente modifica: BU 2013,
 561.
-32 Art. abrogato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-33 Norma transitoria introdotta dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+34 Art. abrogato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+35 Norma transitoria introdotta dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 Norma transitoria dell’articolo 29
 Riversamento dei contributi sostitutivi decisi fino al 31 dicembre 2013
 1I Comuni riversano alle Regioni, al più tardi entro il 30 giugno 2017, i contributi sostitutivi in giacenza
@@ -393,20 +395,20 @@ dicembre 2013; il riversamento ha luogo entro il 30 giugno 2014. Per gli anni se
 del 2018, il riversamento avrà luogo ogni anno entro il 30 giugno.
 3Le Regioni riversano al Cantone i contributi sostitutivi decisi tra il 1° gennaio 2012 e il 31 dicembre 2013;
 il riversamento, di cui al cpv. 2, ha luogo entro ogni 30 luglio.
-34 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-35 Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-36 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-37 Cpv. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-38 Cpv. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+36 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+37 Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+38 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 39 Cpv. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-40 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87; precedente modifica: BU 2013,
+40 Cpv. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+41 Cpv. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+42 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87; precedente modifica: BU 2013,
 561.
-31
+33
 
 6
 
 520.110
-Art. 31a41 1Per i rifugi pubblici e il rinnovo dei rifugi obbligatori, i fondi sono prelevati
+Art. 31a43 1Per i rifugi pubblici e il rinnovo dei rifugi obbligatori, i fondi sono prelevati
 sussidiariamente:
 a) dal conto contributi sostitutivi della Regione di PCi versati nel Comune dove è ubicato il rifugio;
 b) dal Fondo contributi sostitutivi del Cantone dall’importo disponibile del Comune dove è ubicato
@@ -416,20 +418,20 @@ Comuni con un grado di copertura superiore al 100%;
 d) dal Fondo contributi sostitutivi del Cantone dall’importo disponibile;
 e) dai mezzi propri del Comune interessato.
 2Per i compiti definiti dall’art. 62 cpv. 3 LPPC a favore di una Regione, i fondi sono prelevati
-sussidiariamente:42
+sussidiariamente:44
 a) dal conto contributi sostitutivi della Regione dall’importo disponibile in percentuale di quei
 Comuni con un grado di copertura superiore al 100%;
 b) eventualmente dal fondo del Cantone dall’importo disponibile;
 c) dai mezzi propri della Regione interessata.
 3Per i compiti definiti dall’art. 62 cpv. 3 LPPC a favore del Cantone, i fondi sono prelevati
-sussidiariamente:43
+sussidiariamente:45
 a) dal Fondo contributi sostitutivi del Cantone dall’importo disponibile;
 b) dai mezzi propri del Cantone.
 Modalità di impiego dei contributi sostitutivi
-Art. 3244 I contributi sostitutivi sono versati al beneficiario al termine delle prestazioni riconosciute,
+Art. 3246 I contributi sostitutivi sono versati al beneficiario al termine delle prestazioni riconosciute,
 dietro fattura e liquidazione finale controllata e approvata.
 Sussidio per interventi
-Art. 32a45 1Chi effettua degli interventi in un rifugio pubblico o impianto per l’utilizzo in tempo di
+Art. 32a47 1Chi effettua degli interventi in un rifugio pubblico o impianto per l’utilizzo in tempo di
 pace inoltra una domanda scritta al Dipartimento per l’ottenimento di un sussidio cantonale per la
 costruzione, il rimodernamento o la trasformazione di detta struttura.
 2La domanda, corredata dalla dovuta documentazione deve essere inoltrata prima
@@ -437,7 +439,7 @@ dell’approvazione del progetto esecutivo da parte del Dipartimento.
 3Il sussidio è concesso al massimo nella misura del 30% e viene finanziato tramite il fondo cantonale
 dei contributi sostitutivi.
 Sussidio per acquisti
-Art. 32b46 1La Regione può inoltrare una domanda scritta al Dipartimento per l’ottenimento di un
+Art. 32b48 1La Regione può inoltrare una domanda scritta al Dipartimento per l’ottenimento di un
 sussidio cantonale per l’acquisto dell’equipaggiamento o di materiale di valenza cantonale.
 2La domanda, corredata dalla dovuta documentazione deve essere inoltrata prima che la spesa
 venga sottoposta per autorizzazione al Consorzio di PCi.
@@ -448,21 +450,21 @@ o stoccaggio.
 5La vendita o la messa fuori uso del materiale acquistato tramite sussidio cantonale deve essere
 autorizzato dal Dipartimento.
 Rimedi di diritto
-Art. 3347 Contro le decisioni in materia di contributi sostitutivi è data facoltà di ricorso al Consiglio
+Art. 3349 Contro le decisioni in materia di contributi sostitutivi è data facoltà di ricorso al Consiglio
 di Stato entro il termine di 30 giorni dalla notifica.
 Capitolo settimo
 Surrogazione
 Inadempienza del Comune e della Regione
 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 Frase modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-43 Frase modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-44 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-45 Art. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-46 Art. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
-47 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87; precedente modifica: BU 2014,
+45 Frase modificata dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+46 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+47 Art. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+48 Art. introdotto dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87.
+49 Art. modificato dal R 6.4.2022; in vigore dal 1.1.2022 - BU 2022, 87; precedente modifica: BU 2014,
 115.
-41
-42
+43
+44
 
 7
 
@@ -482,7 +484,7 @@ Dipartimento fissa un congruo termine per la realizzazione delle misure corretti
 2Se il termine assegnato scade infruttuosamente, il Dipartimento adotta le misure necessarie.
 3Le spese sono a carico del proprietario.
 4Se la realizzazione del rifugio non è più possibile, il proprietario è tenuto a versare al Cantone il
-contributo sostitutivo e l’eventuale multa.48
+contributo sostitutivo e l’eventuale multa.50
 5Rimane riservato il procedimento penale.
 Capitolo ottavo
 Disposizioni finali
@@ -497,7 +499,7 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 ed entra in vigore il 1° luglio 2008.
 Pubblicato nel BU 2008, 320.
 
-48
+50
 
 8
 
