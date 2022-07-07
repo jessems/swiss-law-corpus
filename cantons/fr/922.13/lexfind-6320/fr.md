@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.13"
 title: "Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207353/fr"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/220483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.13
 Ordonnance concernant la protection des mammifères, des
 oiseaux sauvages et de leurs biotopes (OProt)
-du 21.06.2016 (version entrée en vigueur le 01.07.2021)
+du 21.06.2016 (version entrée en vigueur le 08.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages ainsi que son ordonnance du 29 février 1988 (ordonnance fédérale sur la chasse);
@@ -302,7 +302,8 @@ c) les animaux ne doivent pas y être traqués;
 d) les animaux ne doivent pas être rabattus ni attirés activement ou passivement hors de ces zones.
 3
 Les dispositions des ordonnances fédérales concernant les districts francs
-fédéraux et les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale sont réservées.
+fédéraux et les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale ainsi que les dispositions cantonales relatives aux tirs de
+régulation sont réservées.
 Art. 17
 Lâcher d'espèces animales (art. 13 LCha)
 1
@@ -566,7 +567,6 @@ Carte topographique de chasse
 Les zones protégées ainsi que les limites des secteurs de faune mentionnées
 dans la présente ordonnance figurent sur la carte topographique de chasse du
 canton de Fribourg (carte de chasse) éditée par le Service.
-
 12
 
 Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
@@ -979,6 +979,9 @@ Noires-Joux; puis l'arête des Noires-Joux et du Folliu (pt 1751,5) jusqu'au
 chalet du Pra; puis le ruisseau de Fin-Hugon jusqu'au rio du Gros-Mont; ce
 dernier jusqu'à la route cantonale à Pra-Jean (pt 890) et cette route jusqu'à Im
 Fang.
+Dans toute la surface du district franc, seuls les tirs de régulation sont autorisés, en application des dispositions fédérales et cantonales en la matière.
+2
+
 Art. A1-2
 1
 Les limites du district franc fédéral de la Dent-de-Lys sont les suivantes:
@@ -986,6 +989,8 @@ la route alpestre depuis la chapelle d'Albeuve jusqu'au pont de Beaucu; le
 ruisseau de Beaucu jusqu'au pont de Pra-Nicod; puis la route des Prés, le sentier de Lys jusqu'au col; ensuite, la crête jusqu'au sommet de la Dent-de-Lys;
 puis, vers le nord, la raie jusqu'au ruisseau de la Marivue; ensuite, ce ruisseau
 jusqu'à la chapelle d'Albeuve.
+2
+Dans toute la surface du district franc, seuls les tirs de régulation sont autorisés, en application des dispositions fédérales et cantonales en la matière.
 
 21
 
@@ -1003,9 +1008,11 @@ contournant l'étang de Glungge et retour à la route en direction de Gampelen
 jusqu'à la gare de Gampelen; puis l'Islerenkanal jusqu'au canal de la Thielle;
 ce canal jusqu'à l'extrémité du môle nord; de là, une ligne droite jusqu'à l'extrémité du môle du canal de la Broye et jusqu'à Cudrefin (camping)
 2
-Dans le nouveau périmètre IIIb, seule la chasse à l'affût est autorisée pour la
-chasse du chevreuil, de même que la chasse du sanglier et des prédateurs (renards, blaireaux, fouines, chats harets, à l'exception du chat tigré) durant la
-chasse du chevreuil et jusqu'au 31 décembre. L'emploi de chiens est interdit.
+…
+3
+Dans toute la surface de la réserve, seuls les tirs de régulation depuis des
+miradors sont autorisés en application des dispositions fédérales et cantonales
+en la matière.
 Art. A1-4
 1
 Les limites de la réserve de Chevroux–Portalban sont les suivantes: depuis l'extrémité du môle est du port de Chevroux; ce môle; puis la route du
@@ -1015,14 +1022,10 @@ chenal de Gletterens parallèle à la rive du lac; puis le chemin des Grèves ju
 chenal de Gletterens; puis une ligne droite jusqu'à l'extrémité du môle est du
 port de Chevroux.
 2
-Dans cette réserve, seule la chasse du sanglier est autorisée selon les conditions mentionnées dans l'ordonnance concernant la chasse et dans l'ordonnance annuelle concernant la planification de la chasse.
-Art. A1-5
-1
-Les limites de la réserve d'Yvonand–Cheyres sont les suivantes: la route
-cantonale Yvonand–Cheyres jusqu'à la limite cantonale; puis la lisière de la
-forêt, le bord de la terre ferme devant les chalets à Crevel et la lisière de la forêt de la Rochette; puis en contournant par l'ouest les maisons de vacances
-jusqu'au chenal; de l'embouchure de ce dernier en ligne droite jusqu'à environ
-200 mètres au large de l'embouchure de la Mentue; puis cette rivière, la lisière sud de la forêt des Grèves jusqu'à la route cantonale à l'entrée est d'Yvonand et cette route en direction de Cheyres.
+…
+3
+Dans toute la surface de la réserve, seuls les tirs de régulation depuis des
+miradors sont autorisés, en application des dispositions fédérales et cantonales en la matière.
 
 22
 
@@ -1030,29 +1033,51 @@ Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
 
 922.13
 
-Dans cette réserve, la chasse du sanglier est autorisée selon les conditions
-mentionnées dans l'ordonnance concernant la chasse et dans l'ordonnance annuelle concernant la planification de la chasse.
+Art. A1-5
+1
+Les limites de la réserve d'Yvonand–Cheyres sont les suivantes: la route
+cantonale Yvonand–Cheyres jusqu'à la limite cantonale; puis la lisière de la
+forêt, le bord de la terre ferme devant les chalets à Crevel et la lisière de la forêt de la Rochette; puis en contournant par l'ouest les maisons de vacances
+jusqu'au chenal; de l'embouchure de ce dernier en ligne droite jusqu'à environ
+200 mètres au large de l'embouchure de la Mentue; puis cette rivière, la lisière sud de la forêt des Grèves jusqu'à la route cantonale à l'entrée est d'Yvonand et cette route en direction de Cheyres.
 2
-
+…
+3
+Dans toute la surface de la réserve, seuls les tirs de régulation depuis des
+miradors sont autorisés, en application des dispositions fédérales et cantonales en la matière.
 Art. A1-6
 1
 Les limites de la réserve du Chablais (lac de Morat) sont les suivantes:
 depuis Muntelier sur le chemin pédestre jusqu'à Vor Moos en longeant la lisière jusqu'au dernier canal transversal devant Sugiez; ce canal à travers la forêt jusqu'au canal de la Broye et en ligne droite jusqu'à Muntelier.
 2
-Seule la chasse à l'affût est autorisée pour la chasse du chevreuil, de même
-que pour la chasse du sanglier et des prédateurs (renards, blaireaux, fouines,
-chats harets, à l'exception du chat tigré) durant la chasse du chevreuil et jusqu'au 31 décembre. L'emploi de chiens est interdit.
+…
+3
+Dans toute la surface de la réserve, seuls les tirs de régulation depuis des
+miradors sont autorisés, en application des dispositions fédérales et cantonales en la matière.
 Art. A1-7
 1
 Les limites de la réserve du lac de la Gruyère, à Broc, sont les suivantes:
 la rive du lac de la Gruyère depuis le Bois-des-Crêts (cette forêt exclue) jusqu'au pont de la route Morlon–Broc sur la Sarine; cette route jusqu'au carrefour de la route Broc–Broc-Fabrique, puis la route jusqu'à l'usine électrique;
 de là, la lisière inférieure de la forêt, puis le bas du talus jusqu'au bord du lac;
 ensuite, la rive du lac jusqu'à l'embouchure du ruisseau en dessous de Botterens; de là, une ligne droite à travers le lac jusqu'au Bois-des-Crêts.
+2
+Dans toute la surface de la réserve, seuls les tirs de régulation depuis des
+miradors sont autorisés, en application des dispositions fédérales et cantonales en la matière.
 Art. A1-8
 1
 Les limites de la réserve du lac de Pérolles sont les suivantes: depuis le
 Creux-du-Loup jusqu'au barrage. Cette réserve est entièrement comprise dans
 la réserve cantonale de faune de Fribourg.
+23
+
+Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
+
+922.13
+
+Dans toute la surface de la réserve, seuls les tirs de régulation depuis des
+miradors sont autorisés, en application des dispositions fédérales et cantonales en la matière.
+2
+
 Art. A1-9
 1
 La réserve de Grandson–Champ-Pittet ne touche pas le territoire fribourgeois et ne concerne que les titulaires du permis de chasse F.
@@ -1060,14 +1085,7 @@ Art. A1-10
 1
 La réserve de Salavaux ne touche pas le territoire fribourgeois et ne
 concerne que les titulaires du permis de chasse G.
-
-23
-
-Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
-
 A1-3
-
-922.13
 
 Réserves cantonales de faune en montagne
 
@@ -1093,6 +1111,13 @@ Gros-Mont à Pra-Jean.
 2
 Dans cette réserve, la chasse du chamois est autorisée selon les conditions
 mentionnées dans l'ordonnance concernant la chasse et dans l'ordonnance annuelle concernant la planification de la chasse.
+
+24
+
+Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
+
+922.13
+
 Art. A1-13
 1
 Les limites de la réserve de la Weisse Fluh–Hohberg sont les suivantes: le
@@ -1104,12 +1129,6 @@ parc de Schönenboden (pt 1322); ensuite, le chemin jusqu'au chalet de Steiners 
 2
 Dans cette réserve, la chasse du chamois est autorisée selon les conditions
 mentionnées dans l'ordonnance concernant la chasse et dans l'ordonnance annuelle concernant la planification de la chasse.
-24
-
-Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
-
-922.13
-
 Art. A1-14
 1
 Les limites de la réserve du Breccaschlund sont les suivantes: depuis l'entrée de Wälschi Rippa (pt 1210), en ligne droite jusqu'au point 1489; de là,
@@ -1295,7 +1314,6 @@ la forêt jusqu'au bord du lac;
 c) limites de la partie est: les bouées délimitant la place de tir de Forel jusqu'à la jetée de cette place de tir; de là, le bord de la roselière jusqu'à la
 limite cantonale; cette limite jusqu'au chemin de Chevroux; ce chemin
 jusqu'aux bâtiments de la place de tir; puis la rive du lac jusqu'à la limite ouest de la place de tir.
-
 29
 
 Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
@@ -1754,6 +1772,19 @@ Elément touché
 26.05.2021
 26.05.2021
 26.05.2021
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 Art. A1-31
 Art. A1-32
@@ -1772,6 +1803,19 @@ Art. A1-42
 Art. A1-43
 Art. A1-44
 Annexe 1
+Art. 16 al. 3
+Art. A1-1 al. 2
+Art. A1-2 al. 2
+Art. A1-3 al. 2
+Art. A1-3 al. 3
+Art. A1-4 al. 2
+Art. A1-4 al. 3
+Art. A1-5 al. 2
+Art. A1-5 al. 3
+Art. A1-6 al. 2
+Art. A1-6 al. 3
+Art. A1-7 al. 2
+Art. A1-8 al. 2
 
 Type de
 modification
@@ -1792,6 +1836,19 @@ introduit
 introduit
 introduit
 abrogé
+modifié
+introduit
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+introduit
+introduit
 
 922.13
 
@@ -1814,6 +1871,19 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
 
 Source (ROF depuis 2002)
 
@@ -1825,26 +1895,13 @@ vigueur
 01.07.2021
 01.07.2017
 01.07.2017
+08.07.2022
 01.07.2021
 01.07.2017
 01.06.2019
 01.07.2017
 01.07.2021
 01.06.2019
-01.06.2019
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 
 Source (ROF depuis 2002)
 
@@ -1865,6 +1922,19 @@ Source (ROF depuis 2002)
 2021_060
 2021_060
 2021_060
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
 
 Tableau des modifications – Par article
 Elément touché
@@ -1874,26 +1944,13 @@ Art. 4
 Art. 8 al. 3
 Art. 9
 Art. 12
+Art. 16 al. 3
 Art. 19 al. 2
 Art. 27
 Art. 27
 Art. 28
 Art. 28 al. 1
 Art. 29
-Art. 30 - 35
-Section A1
-Section A1-1
-Art. A1-1
-Art. A1-2
-Section A1-2
-Art. A1-3
-Art. A1-4
-Art. A1-5
-Art. A1-6
-Art. A1-7
-Art. A1-8
-Art. A1-9
-Art. A1-10
 
 Type de
 modification
@@ -1909,20 +1966,7 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+modifié
 
 Adoption
 21.06.2016
@@ -1931,26 +1975,13 @@ Adoption
 26.05.2021
 19.06.2017
 19.06.2017
+28.06.2022
 26.05.2021
 19.06.2017
 14.05.2019
 19.06.2017
 26.05.2021
 14.05.2019
-14.05.2019
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
 
 35
 
@@ -1960,29 +1991,42 @@ Adoption
 2021_060
 2017_052
 2017_052
+2022_079
 2021_060
 2017_052
 2019_032
 2017_052
 2021_060
 2019_032
-2019_032
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
 
 Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
 Elément touché
+Art. 30 - 35
+Section A1
+Section A1-1
+Art. A1-1
+Art. A1-1 al. 2
+Art. A1-2
+Art. A1-2 al. 2
+Section A1-2
+Art. A1-3
+Art. A1-3 al. 2
+Art. A1-3 al. 3
+Art. A1-4
+Art. A1-4 al. 2
+Art. A1-4 al. 3
+Art. A1-5
+Art. A1-5 al. 2
+Art. A1-5 al. 3
+Art. A1-6
+Art. A1-6 al. 2
+Art. A1-6 al. 3
+Art. A1-7
+Art. A1-7 al. 2
+Art. A1-8
+Art. A1-8 al. 2
+Art. A1-9
+Art. A1-10
 Section A1-3
 Art. A1-11
 Art. A1-12
@@ -2008,6 +2052,227 @@ Art. A1-30
 Art. A1-31
 Art. A1-32
 Art. A1-33
+
+Type de
+modification
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+abrogé
+introduit
+introduit
+abrogé
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+Adoption
+14.05.2019
+26.05.2021
+26.05.2021
+26.05.2021
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+
+36
+
+Entrée en
+vigueur
+01.06.2019
+01.07.2021
+01.07.2021
+01.07.2021
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+922.13
+
+Source (ROF depuis 2002)
+2019_032
+2021_060
+2021_060
+2021_060
+2022_079
+2021_060
+2022_079
+2021_060
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2021_060
+2022_079
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+
+Protection des mammifères, des oiseaux sauvages et de leurs biotopes – O
+Elément touché
 Art. A1-34
 Art. A1-35
 Section A1-5
@@ -2040,31 +2305,6 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 abrogé
 
 Adoption
@@ -2081,63 +2321,13 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
 14.05.2019
 26.05.2021
 
-36
+37
 
 Entrée en
 vigueur
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2157,31 +2347,6 @@ vigueur
 922.13
 
 Source (ROF depuis 2002)
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
 2021_060
 2021_060
 2021_060

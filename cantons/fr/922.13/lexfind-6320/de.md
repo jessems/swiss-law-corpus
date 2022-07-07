@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.13"
 title: "Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207353/de"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/220483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.13
 Verordnung über den Schutz wildlebender Säugetiere und
 Vögel und ihrer Lebensräume (SchutzV)
-vom 21.06.2016 (Fassung in Kraft getreten am 01.07.2021)
+vom 21.06.2016 (Fassung in Kraft getreten am 08.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -282,7 +282,7 @@ d) Die Tiere dürfen weder aktiv noch passiv aus den Schutzgebieten hinausgetrie
 3
 Die Bestimmungen der Bundesverordnungen über die eidgenössischen
 Jagdbanngebiete und die Wasser- und Zugvogelreservate von internationaler
-und nationaler Bedeutung bleiben vorbehalten.
+und nationaler Bedeutung sowie die kantonalen Bestimmungen zu den Regulierungsabschüssen bleiben vorbehalten.
 Art. 17
 Wiederansiedlung (Art. 13 JaG)
 1
@@ -579,7 +579,6 @@ c)
 
 von den bei Rechnungsabschluss zu leistenden Beträgen, und
 vom Vermögen des Fonds für das Wild.
-
 13
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
@@ -936,6 +935,9 @@ des Gipfels der Noires-Joux, dann der Grat der Noires-Joux und des Folliu
 (Pkt. 1751.5) bis zur Alphütte Pra; dann der Bach von Fin-Hugon bis zum
 Rio du Gros-Mont; diesen Bach entlang bis zur Kantonsstrasse bei Pra-Jean
 (Pkt. 890) und diese Strasse bis Im Fang.
+Auf der gesamten Fläche des eidgenössischen Jagdbanngebiets sind nur Regulierungsabschüsse erlaubt, in Anwendung der entsprechenden eidgenössischen und kantonalen Bestimmungen.
+2
+
 Art. A1-2
 1
 Das eidgenössische Jagdbanngebiet Dent-de-Lys hat folgende Grenzen:
@@ -944,6 +946,8 @@ Beaucubach bis zur Brücke von Pra-Nicod, dann die Strasse nach Les Prés,
 der Fussweg nach Lys bis auf den Pass; dann der Grat bis zum Gipfel der
 Dent-de-Lys; dann in Richtung Norden, der Zug bis zum Marivuebach; dann
 dieser Bach bis zur Kapelle von Albeuve.
+2
+Auf der gesamten Fläche des eidgenössischen Jagdbanngebiets sind nur Regulierungsabschüsse erlaubt, in Anwendung der entsprechenden eidgenössischen und kantonalen Bestimmungen.
 
 21
 
@@ -961,8 +965,11 @@ Gampelen, den Bach Schwarzgrabe entlang, die Strasse, die den Weiher
 Glungge umfährt, und zurück zur Strasse Richtung Gampelen bis zum Bahnhof Gampelen; dann der Islerenkanal bis zum Zihlkanal; diesem Kanal entlang bis zum Ende der Nord-Mole; von da in gerader Linie zum Ende der
 Mole des Broyekanals und bis Cudrefin (Camping).
 2
-Im neuen Teilgebiet IIIb ist die Ansitzjagd auf Reh, Wildschwein, Fuchs,
-Dachs, Steinmarder und verwilderte Hauskatzen (mit Ausnahme der getigerten Katze) im Rahmen der allgemeinen Jagdvorschriften während der Rehjagd und bis zum 31. Dezember gestattet. Die Jagd mit Hunden ist untersagt.
+…
+3
+Auf der gesamten Fläche des Reservats sind nur Regulierungsabschüsse von
+Hochsitzen aus erlaubt, in Anwendung der entsprechenden eidgenössischen
+und kantonalen Bestimmungen.
 Art. A1-4
 1
 Das Reservat Chevroux–Portalban hat folgende Grenzen: vom Ende der
@@ -976,9 +983,18 @@ den See und seine Verlängerung auf einer Länge von 500 m in den See hinaus; vo
 Gletterens; dann in gerader Linie bis zum Ende der Ost-Mole des Hafens von
 Chevroux.
 2
-In diesem Reservat ist ausschliesslich die Jagd auf Wildschweine gemäss
-der Jagdverordnung und der jährlichen Verordnung über die Planung der
-Jagd erlaubt.
+…
+3
+Auf der gesamten Fläche des Reservats sind nur Regulierungsabschüsse von
+Hochsitzen aus erlaubt, in Anwendung der entsprechenden eidgenössischen
+und kantonalen Bestimmungen.
+
+22
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Art. A1-5
 1
 Das Reservat Yvonand–Cheyres hat folgende Grenzen: die Kantonsstrasse
@@ -987,15 +1003,12 @@ Festlands vor den Chalets in Crevel und der Rand des Waldes La Rochette;
 dann die Ferienhäuser im Westen umfahrend bis zum Kanal; von der Einmündung dieses Kanals in gerader Linie bis ungefähr 200 m in den See hinaus vor der Einmündung der Mentue, dann diesem Fluss entlang, der südliche
 Waldrand bis zur Kantonsstrasse am Ost-Eingang von Yvonand und diese
 Strasse nach Cheyres.
-22
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-In diesem Reservat ist die Jagd auf Wildschweine gemäss der Jagdverordnung und der jährlichen Verordnung über die Planung der Jagd erlaubt.
 2
-
+…
+3
+Auf der gesamten Fläche des Reservats sind nur Regulierungsabschüsse von
+Hochsitzen aus erlaubt, in Anwendung der entsprechenden eidgenössischen
+und kantonalen Bestimmungen.
 Art. A1-6
 1
 Das Reservat Chablais (Murtensee) hat folgende Grenzen: von Muntelier
@@ -1003,8 +1016,11 @@ auf dem Wanderweg bis Vor Moos, dem Waldrand entlang bis zum letzten
 Kanal vor Sugiez, diesen Kanal entlang durch den Wald bis zum Broyekanal
 und in gerader Linie zurück nach Muntelier.
 2
-Die Ansitzjagd auf Reh, Wildschwein, Fuchs, Dachs, Steinmarder und verwilderte Hauskatzen (mit Ausnahme der getigerten Katze) ist während der
-Rehjagd und bis zum 31. Dezember gestattet. Die Jagd mit Hunden ist untersagt.
+…
+3
+Auf der gesamten Fläche des Reservats sind nur Regulierungsabschüsse von
+Hochsitzen aus erlaubt, in Anwendung der entsprechenden eidgenössischen
+und kantonalen Bestimmungen.
 Art. A1-7
 1
 Das Reservat Greyerzersee bei Broc hat folgende Grenzen: das Greyerzersee-Ufer von Bois-des-Crêts (dieser Wald ausgeschlossen) bis zur Brücke der
@@ -1012,10 +1028,25 @@ Strasse Morlon–Broc über die Saane; diese Strasse bis zur Kreuzung der
 Strasse Broc–Broc-Fabrique, dann die Strasse bis zum Elektrizitätswerk; von
 da der untere Waldrand, dann der Fuss der Böschung bis zum See; dann das
 Seeufer bis zur Einmündung des Bachs unterhalb Botterens; von da in gerader Linie durch den See bis zum Bois-des-Crêts.
+2
+Auf der gesamten Fläche des Reservats sind nur Regulierungsabschüsse von
+Hochsitzen aus erlaubt, in Anwendung der entsprechenden eidgenössischen
+und kantonalen Bestimmungen.
 Art. A1-8
 1
 Das Reservat Pérolles-See hat folgende Grenzen: von Creux-du-Loup bis
 zur Staumauer. Das Reservat befindet sich vollständig innerhalb des kantonalen Wildschutzgebietes Freiburg.
+23
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+Auf der gesamten Fläche des Reservats sind nur Regulierungsabschüsse von
+Hochsitzen aus erlaubt, in Anwendung der entsprechenden eidgenössischen
+und kantonalen Bestimmungen.
+2
+
 Art. A1-9
 1
 Das Reservat Grandson–Champ-Pittet berührt das Freiburger Gebiet
@@ -1024,14 +1055,7 @@ Art. A1-10
 1
 Das Reservat Salavaux berührt das Freiburger Gebiet nicht und betrifft nur
 die Inhaber des Jagdpatentes G.
-
-23
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
 A1-3
-
-922.13
 
 Kantonale Wildschutzgebiete im Gebirge
 
@@ -1055,6 +1079,13 @@ Wegkreuzung des Gros-Mont bei Pra-Jean.
 2
 In diesem Reservat ist die Gamsjagd gemäss der Jagdverordnung und der
 jährlichen Verordnung über die Planung der Jagd erlaubt.
+
+24
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Art. A1-13
 1
 Das Wildschutzgebiet Weisse Fluh–Hohberg hat folgende Grenzen: der
@@ -1069,13 +1100,6 @@ zur Abzweigung Schönenboden-Gantrisch.
 2
 In diesem Reservat ist die Gamsjagd gemäss der Jagdverordnung und der
 jährlichen Verordnung über die Planung der Jagd erlaubt.
-
-24
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Art. A1-14
 1
 Das Wildschutzgebiet Breccaschlund hat folgende Grenzen: vom Eingang
@@ -1098,7 +1122,14 @@ Draillardabach bis zum Rio du Motélon und diesem Bach entlang bis zur
 Brücke von Mausault.
 2
 In diesem Reservat sind die Hirsch- und die Gamsjagd gemäss der Jagdverordnung und der jährlichen Verordnung über die Planung der Jagd erlaubt.
+
+25
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
 A1-4
+
+922.13
 
 Kantonale Wildschutzgebiete im Flachland
 
@@ -1117,16 +1148,9 @@ Nordufer des Sees; dieses Ufer bis zur Einmündung des Grabenholzbaches
 und dieser Bach bis zum Weiler Chastels; von da die Kantonsstrasse und
 dann der Weg über Vorder Bruch nach Uebewil bis zur Kantonsstrasse; diese
 Strasse über Bierhus, Tafers, Ameismühle, Tasberg und Römerswil bis Bürglen.
-25
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
+2
 In diesem Wildschutzgebiet dürfen die Inhaber des Patentes E den Kormoran an den Ufern der Saane oberhalb der Einmündung der Aergera sowie an
 den Ufern der Glane oberhalb ihrer Einmündung in die Saane jagen.
-2
-
 Art. A1-17
 1
 Das Wildschutzgebiet der Kleinen Saane hat folgende Grenzen: vom
@@ -1144,6 +1168,13 @@ Strasse über Seedorf bis zur Brücke über die Sonnaz; dieser Bach bis zur
 Brücke des Weges Seedorf–Maison-Rouge; dieser Weg bis Maison-Rouge;
 von da die Kantonsstrasse bis zum Gasthaus in Prez-vers-Noréaz; dann der
 Weg über La Varna und La Goillette bis Noréaz.
+
+26
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Art. A1-20
 1
 Das Wildschutzgebiet von Schwandholz hat folgende Grenzen: die Kantonsstrasse vom Dorf St. Ursen über Engertswil bis zur Kreuzung der Strasse
@@ -1161,12 +1192,6 @@ Das Wildschutzgebiet Fragnièremoos hat folgende Grenzen: von Ried die
 Kantonsstrasse bis zur Abzweigung der Strasse nach Bäriswil; dieser Strasse
 entlang bis Gassacher; von da in gerader Linie zur Hohi Zelg, dann der Weg
 nach Ried.
-26
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Art. A1-23
 1
 Das Wildschutzgebiet Düdinger Moos hat folgende Grenzen: die Strasse
@@ -1188,6 +1213,13 @@ de Gruyères und die Rue de l'Ancien-Comté; dann die Kantonsstrasse bis zur
 Brücke über die Saane in Broc (La Salette); von da die Saane entlang bis zur
 Brücke bei Morlon; dann über die Gemeindestrasse bis Morlon; von da die
 Strasse Morlon–Bulle entlang bis zur Rue de la Condémine.
+
+27
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Art. A1-26
 1
 Das Wildschutzgebiet Kleinbösingen (Auried) hat folgende Grenzen:
@@ -1204,12 +1236,6 @@ Das Wildschutzgebiet Pré-du-Bœuf–Krümmi hat folgende Grenzen: von
 der Eisenbahnlinie Kerzers–Ins, ein ca. 2300 m langer Abschnitt des Grossen
 Kanals (dieser Kanal und seine beiden Ufer sind im Wildschutzgebiet inbegriffen); dann der Weg senkrecht bis zur Kantonsgrenze an der südöstlichen
 Ecke des Berner Staatswaldes; von da die Kantonsstrasse bis zur Eisenbahnlinie Kerzers–Ins und diese bis zur Brücke über den Grossen Kanal.
-27
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Art. A1-29
 1
 Das Wildschutzgebiet Perretengraben (Brand) hat folgende Grenzen:
@@ -1223,6 +1249,13 @@ bis zur Kantonsstrasse Vuisternens-devant-Romont–Mézières; dann diese
 Strasse bis zur Kreuzung (Pkt. 764) der Strasse Mézières–Villaraboud; dann
 diese Strasse bis zum Bahnübergang der Eisenbahnlinie Bulle–Romont; dann
 diese Eisenbahnlinie bis zur Bahnunterführung der Strasse Villaraboud–Vuisternens-devant-Romont.
+
+28
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Art. A1-31
 1
 Das Wildschutzgebiet Bellechasse hat folgende Grenzen: von der Spitze
@@ -1237,13 +1270,6 @@ in Richtung Ins bis zum Zaun der Strafanstalt und dann in nord-östlicher
 Richtung diesem Zaun entlang bis zur südlichen Ecke der Pré-au-Bœuf.
 2
 In diesem Wildschutzgebiet ist die Jagd ab dem Montag des eidgenössischen Buss- und Bettages offen.
-
-28
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Art. A1-33
 1
 Das Wildschutzgebiet Cheyres hat folgende Grenzen: der Rand des Schilfbestandes (Seeseite) vom Camping-Caravaning Cheyres bis zur Einmündung
@@ -1261,7 +1287,16 @@ Das Wildschutzgebiet Grèves de La Corbière hat folgende Grenzen:
 a) Grenzen des westlichen Teils: das Seeufer und der Rand des Schilfbestandes (Seeseite) vom Sicel-Kanal über den Strand von Estavayer-leLac bis zum Kanal in Saut-de-la-Pucelle; von da in gerader Linie bis
 zum Weg und dieser bis zur Strasse bei der Grande-Gouille; dann diese
 Strasse bis zum Sicel-Kanal.
-b) Grenzen des Mittelteils: das Seeufer und der Rand des Schilfbestandes
+
+29
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+b)
+
+Grenzen des Mittelteils: das Seeufer und der Rand des Schilfbestandes
 (Seeseite) von der östlichen Grenze der Gruppe von Häusern in Sautde-la-Pucelle bis zum Weg unterhalb Autavaux; dieser Weg bis zur
 Kreuzung (Pkt. 432) und zu den Häusern in Saut-de-la-Pucelle; von da
 der Waldrand bis zum Seeufer.
@@ -1273,14 +1308,7 @@ Art. A1-35
 1
 Das Wildschutzgebiet La Mosse-d'en-Bas hat folgende Grenzen: von der
 Kreuzung der Kantonsstrasse in Le Crêt die Strasse über Bremudens und Surle-Gendre bis Montborget und zur Kantonsstrasse; diese Strasse bis zur Kreuzung in Le Crêt.
-
-29
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
 A1-5
-
-922.13
 
 Vogelschutzgebiete
 
@@ -1293,7 +1321,14 @@ bis zum ersten Punkt 432, den Wanderweg bis Vor Moos, dem Waldrand entlang bis z
 bis zum Broyekanal.
 2
 In diesem Vogelschutzgebiet ist die Jagd auf jegliches Federwild verboten.
+
+30
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
 A1-6
+
+922.13
 
 Teilschutzgebiete
 
@@ -1312,13 +1347,6 @@ mit Ausnahme der Jagd auf Wildschweine, verboten. Ab dem 1. November
 dürfen für die Jagd auf Wildschweine Fährtenhunde an der Leine eingesetzt
 werden. Schweisshunde für die Nachsuche von angeschossenem Wild sind
 erlaubt. Hundeproben sind verboten.
-
-30
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Art. A1-38
 1
 Das Teilschutzgebiet Bounavaux hat folgende Grenzen: von der Tafel des
@@ -1331,6 +1359,13 @@ zur Tête-de-l'Herbette (Pkt. 2261); dann eine gerade Linie bis zum Bounavalette
 bis zum Punkt 1822; von diesem Punkt der Kamm bis zur Tafel des Naturschutzgebietes oberhalb der Alphütte Coudré.
 2
 In diesem Teilschutzgebiet ist die Murmeltierjagd verboten.
+
+31
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Art. A1-39
 1
 Das Teilschutzgebiet Vallée de la Trême hat folgende Grenzen: vom Chalet Les Alpettes den Fussweg über das Kreuz von Les Alpettes zum Chalet
@@ -1351,28 +1386,28 @@ Das Teilschutzgebiet Höllbach hat folgende Grenzen: vom Parbock die
 Strasse über die gedeckte Höllbachbrücke bis zur Kreuzung; dann die Höllbachstrasse über Hölli und Luggeli und der Weg Richtung Fuchses Schwyberg; dann der Waldrand und der Fussweg über La Patta (Pkt. 1616) bis zur
 Alphütte Auta Chia; von da der Weg bis zur Forststrasse und diese bis Gaussmattli (Pkt. 1347); von da den Weg entlang bis zum Waldrand und dann den
 Waldrand und die Strasse entlang bis Parbock.
-
-31
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
+2
 In diesem Teilschutzgebiet ist nur die Jagd auf Wildschweine erlaubt. Nur
 Schweisshunde für die Nachsuche von angeschossenem Wild und Fährtenhunde an der Leine sind erlaubt. Hundeproben sind verboten.
-2
-
 Art. A1-41
 1
 Das Teilschutzgebiet Canada hat folgende Grenzen: Grenzen: von der östlichen Grenze der touristischen Zone von Gletterens, den Weg entlang bis zu
 den ersten Häusern von Portalban; von da den Waldrand entlang und eine gerade Linie bis oberhalb der Felswand; dann den Waldrand entlang in gerader
 Linie den Bach Champ-du-Mez querend bis oberhalb der touristischen Zone
 von Gletterens und die östliche Grenze dieser Zone.
-2
+
+32
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf Wildschweine
 gemäss der Jagdverordnung und der jährlichen Verordnung über die Planung
 der Jagd erlaubt. Der Einsatz von Jagdhunden ist verboten; ausgenommen
 sind Schweisshunde für die Nachsuche von angeschossenem Wild. Hundeproben sind verboten.
+2
+
 Art. A1-42
 1
 Das Teilschutzgebiet Châbles–Estavayer-le-Lac hat folgende Grenzen:
@@ -1389,13 +1424,6 @@ In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf Wildschweine
 gemäss der Jagdverordnung und der jährlichen Verordnung über die Planung
 der Jagd erlaubt. Der Einsatz von Jagdhunden ist verboten; ausgenommen
 sind Schweisshunde für die Nachsuche von angeschossenem Wild. Ausserhalb der Jagdzeiten dürfen sich Fährtenhunde nicht im Teilschutzgebiet aufhalten. Hundeproben sind verboten.
-
-32
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Art. A1-43
 1
 Das Teilschutzgebiet Grèves de La Corbière hat folgende Grenzen: der
@@ -1409,6 +1437,13 @@ In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf Wildschweine
 gemäss der Jagdverordnung und der jährlichen Verordnung über die Planung
 der Jagd erlaubt. Der Einsatz von Jagdhunden ist verboten; ausgenommen
 sind Schweisshunde für die Nachsuche von angeschossenem Wild. Ausserhalb dieser Zeiten dürfen sich Fährtenhunde nicht im Teilschutzgebiet aufhalten. Hundeproben sind verboten.
+
+33
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Art. A1-44
 1
 Das Teilschutzgebiet Grèves de La Motte hat folgende Grenzen: das
@@ -1426,7 +1461,7 @@ Anhang 1:
 
 …
 
-33
+34
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
@@ -1589,7 +1624,7 @@ eingefügt
 eingefügt
 eingefügt
 
-34
+35
 
 Inkrafttreten
 01.07.2016
@@ -1713,6 +1748,19 @@ Beschluss
 26.05.2021
 26.05.2021
 26.05.2021
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 Berührtes Element
 Art. A1-32
@@ -1731,6 +1779,19 @@ Art. A1-42
 Art. A1-43
 Art. A1-44
 Anhang 1
+Art. 16 Abs. 3
+Art. A1-1 Abs. 2
+Art. A1-2 Abs. 2
+Art. A1-3 Abs. 2
+Art. A1-3 Abs. 3
+Art. A1-4 Abs. 2
+Art. A1-4 Abs. 3
+Art. A1-5 Abs. 2
+Art. A1-5 Abs. 3
+Art. A1-6 Abs. 2
+Art. A1-6 Abs. 3
+Art. A1-7 Abs. 2
+Art. A1-8 Abs. 2
 
 Änderungstyp
 eingefügt
@@ -1749,6 +1810,19 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 922.13
 
@@ -1769,6 +1843,19 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
 
 Quelle (ASF seit 2002)
 2021_060
@@ -1787,6 +1874,19 @@ Quelle (ASF seit 2002)
 2021_060
 2021_060
 2021_060
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
+2022_079
 
 Inkrafttreten
 01.07.2016
@@ -1795,6 +1895,7 @@ Inkrafttreten
 01.07.2021
 01.07.2017
 01.07.2017
+08.07.2022
 01.07.2021
 01.07.2017
 01.06.2019
@@ -1802,20 +1903,6 @@ Inkrafttreten
 01.07.2021
 01.06.2019
 01.06.2019
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 01.07.2021
 01.07.2021
 
@@ -1826,6 +1913,7 @@ Quelle (ASF seit 2002)
 2021_060
 2017_052
 2017_052
+2022_079
 2021_060
 2017_052
 2019_032
@@ -1833,20 +1921,6 @@ Quelle (ASF seit 2002)
 2021_060
 2019_032
 2019_032
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
 2021_060
 2021_060
 
@@ -1858,6 +1932,7 @@ Art. 4
 Art. 8 Abs. 3
 Art. 9
 Art. 12
+Art. 16 Abs. 3
 Art. 19 Abs. 2
 Art. 27
 Art. 27
@@ -1867,20 +1942,6 @@ Art. 29
 Art. 30 - 35
 Abschnitt A1
 Abschnitt A1-1
-Art. A1-1
-Art. A1-2
-Abschnitt A1-2
-Art. A1-3
-Art. A1-4
-Art. A1-5
-Art. A1-6
-Art. A1-7
-Art. A1-8
-Art. A1-9
-Art. A1-10
-Abschnitt A1-3
-Art. A1-11
-Art. A1-12
 
 Änderungstyp
 Grunderlass
@@ -1895,21 +1956,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -1920,6 +1968,7 @@ Beschluss
 26.05.2021
 19.06.2017
 19.06.2017
+28.06.2022
 26.05.2021
 19.06.2017
 14.05.2019
@@ -1927,27 +1976,39 @@ Beschluss
 26.05.2021
 14.05.2019
 14.05.2019
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
 26.05.2021
 26.05.2021
 
-35
+36
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 Berührtes Element
+Art. A1-1
+Art. A1-1 Abs. 2
+Art. A1-2
+Art. A1-2 Abs. 2
+Abschnitt A1-2
+Art. A1-3
+Art. A1-3 Abs. 2
+Art. A1-3 Abs. 3
+Art. A1-4
+Art. A1-4 Abs. 2
+Art. A1-4 Abs. 3
+Art. A1-5
+Art. A1-5 Abs. 2
+Art. A1-5 Abs. 3
+Art. A1-6
+Art. A1-6 Abs. 2
+Art. A1-6 Abs. 3
+Art. A1-7
+Art. A1-7 Abs. 2
+Art. A1-8
+Art. A1-8 Abs. 2
+Art. A1-9
+Art. A1-10
+Abschnitt A1-3
+Art. A1-11
+Art. A1-12
 Art. A1-13
 Art. A1-14
 Art. A1-15
@@ -1974,6 +2035,228 @@ Art. A1-34
 Art. A1-35
 Abschnitt A1-5
 Art. A1-36
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Beschluss
+26.05.2021
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+28.06.2022
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+
+37
+
+Inkrafttreten
+01.07.2021
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+08.07.2022
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+922.13
+Quelle (ASF seit 2002)
+2021_060
+2022_079
+2021_060
+2022_079
+2021_060
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2022_079
+2021_060
+2022_079
+2021_060
+2022_079
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+2021_060
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+Berührtes Element
 Abschnitt A1-6
 Art. A1-37
 Art. A1-38
@@ -1997,32 +2280,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
 
 Beschluss
@@ -2035,64 +2292,12 @@ Beschluss
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
 14.05.2019
 26.05.2021
 
-36
+38
 
 Inkrafttreten
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2107,32 +2312,6 @@ Inkrafttreten
 
 922.13
 Quelle (ASF seit 2002)
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
-2021_060
 2021_060
 2021_060
 2021_060
