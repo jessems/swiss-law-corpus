@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2022-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7449/show_as_json"
+version: "2022-07-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 01.03.2022)
+vom 06.06.2016 (Fassung in Kraft getreten am 08.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -414,13 +414,15 @@ beschliesst:
 
 <sup>2</sup> Unter Vorbehalt der Bestimmungen über den Fangschuss ist die Verwendung von Vollmantelgeschossen verboten.
 
+<sup>3</sup> Die Verwendung von bleihaltigen Kugelpatronen ist verboten.
+
 ###### Art. 35 Munition – Schrotpatronen
 
 <sup>1</sup> Schrotmunition darf nur für Waffen mit einem Kaliber von höchstens 18,2mm (Kaliber 12) und mindestens 15,7mm (Kaliber 20) verwendet werden.
 
 <sup>2</sup> Die Verwendung von Schrotkörnern mit mehr als 4,5 mm Durchmesser ist verboten.
 
-<sup>3</sup> Für die Jagd auf Wasservögel ist die Verwendung von Bleischrot verboten. Die Verwendung sämtlicher Ersatzstoffe für Blei ist jedoch gestattet.
+<sup>3</sup> Die Verwendung von bleihaltigen Schrotpatronen ist verboten. Die Verwendung sämtlicher Ersatzstoffe für Blei ist jedoch gestattet.
 
 <sup>4</sup> Für den Abschuss des Wildschweins, des Hirschs, der Gämse und des Steinwilds ist die Verwendung von Schrot verboten.
 
@@ -659,7 +661,7 @@ beschliesst:
 
 ###### Art. 60 Spezialjagd auf die Gämse
 
-<sup>1</sup> Eine Spezialjagd auf die Gämse kann in den eidgenössischen Jagdbanngebieten, in den kantonalen Wildschutzgebieten im Gebirge, in den kantonalen Wildschutzgebieten im Flachland und eventuell in gewissen Gebieten im Flachland stattfinden.
+<sup>1</sup> Eine Spezialjagd auf die Gämse kann in den kantonalen Wildschutzgebieten im Gebirge, in den kantonalen Wildschutzgebieten im Flachland und eventuell in gewissen Gebieten im Flachland stattfinden.
 
 <sup>2</sup> Diese Jagd ist gestattet:
 
@@ -748,13 +750,13 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 <sup>4</sup> Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
 
-###### Art. 66 Jagd auf Wildschweine – in den kantonalen Reservaten am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux-Portalban
+###### Art. 66 Jagd auf Wildschweine – in den kantonalen Reservaten am Südufer des Neuenburgersees
 
-<sup>1</sup> Am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux–Portalban gemäss Anhang 1 der Verordnung vom 21. Juni 2016 über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd auf Wildschweine gestattet.
+<sup>1</sup> In den kantonalen Reservaten am Südufer des Neuenburgersees, gemäss Anhang 1 der Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume, ist die Jagd auf Wildschweine gestattet.
 
 <sup>2</sup> Diese Jagd ist vom 15. Oktober bis 31. Dezember gestattet. Das Amt kann diese Jagd am 15. Dezember beenden, wenn es die Regulierung als genügend betrachtet.
 
-<sup>3</sup> Die Jagd in den Wasser- und Zugvogelreservaten (WZVV) dauert bis am 31. Dezember. In den kantonalen Reservaten dauert die Jagd bis spätestens am 31. Januar.
+<sup>3</sup> …
 
 <sup>4</sup> Diese Jagd steht nur Jägerinnen und Jägern offen, die Inhaber des Patents D für die laufende Jagdsaison sind.
 
@@ -770,9 +772,9 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 <sup>10</sup> Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
 
-<sup>11</sup> Betrachtet das Amt die Regulierung als ungenügend, wird die Jagd in bestimmten oder allen Reservaten gemäss Absatz 1 bis zum 31. Januar verlängert, ausser an Freitagen.
+<sup>11</sup> Betrachtet das Amt die Regulierung als ungenügend, wird die Jagd in bestimmten oder allen Reservaten bis spätestens zum 31. Januar verlängert.
 
-<sup>12</sup> Die punktuelle Verwendung von Taschenlampen ist nur im WZVV-Reservat gestattet. Die Jägerinnen und Jäger müssen vom Amt instruiert werden.
+<sup>12</sup> …
 
 <sup>13</sup> Jägerinnen und Jäger, die gegen die Jagdgesetzgebung verstossen haben, dürfen im folgenden Jahr nicht an dieser Jagd teilnehmen.
 
@@ -780,7 +782,9 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 <sup>1</sup> Das Patent E berechtigt die Inhaberin oder den Inhaber im Flachland zu jagen:
 
-- a) Waldschnepfen, vom 15. Oktober bis 14. Dezember; es ist verboten, mehr als zwei Schnepfen pro Tag zu erlegen;
+- a) Waldschnepfen, vom 20. Oktober bis 14. Dezember;
+  -  vom 20. bis 31. Oktober ist es verboten mehr als eine Schnepfe pro Tag zu erlegen (maximal drei in dieser Zeitspanne);
+  -  vom 1. November bis 14. Dezember ist es verboten mehr als zwei Schnepfen pro Tag zu erlegen (maximal zehn während der gesamten Jagdsaison).
 - b) Stockenten, Krickenten und Kormorane, vom Montag des eidgenössischen Buss- und Bettages bis zum 31. Januar.
 
 <sup>2</sup> Wasserwild darf erlegt werden:
@@ -983,7 +987,11 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 <sup>2</sup> Der für die verschiedenen Tierarten zu bezahlende Betrag entspricht demjenigen nach dem Konkordat über die Ausübung und die Beaufsichtigung der Jagd.
 
-# 7 Schlussbestimmungen
+# 7 Übergangs- und Schlussbestimmungen
+
+###### Art. 88a Übergangsbestimmung zur Änderung vom 28. Juni 2022.
+
+<sup>1</sup> Die Verwendung von bleihaltiger Munition im Sinne der Artikel 34 Abs. 3 und 35 Abs. 3 ist für die Jagd bis zur Saison 2026-2027 erlaubt, mit Ausnahme der Jagd auf Wasservögel.
 
 ###### Art. 89 Aufhebung bisherigen Rechts
 
@@ -1157,6 +1165,19 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | 23.11.2021 | Art. 87 | aufgehoben | 01.01.2022 | 2021_148 |
 | 22.02.2022 | Art. 40 Abs. 1 | geändert | 01.03.2022 | 2022_021 |
 | 22.02.2022 | Art. 40 Abs. 2 | geändert | 01.03.2022 | 2022_021 |
+| 28.06.2022 | Art. 34 Abs. 3 | eingefügt | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 35 Abs. 3 | geändert | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 60 Abs. 1 | geändert | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 | Titel geändert | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 Abs. 1 | geändert | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 Abs. 3 | aufgehoben | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 Abs. 11 | geändert | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 Abs. 12 | aufgehoben | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 67 Abs. 1, a) | geändert | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 67 Abs. 1, a), 1. | eingefügt | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 67 Abs. 1, a), 2. | eingefügt | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Abschnitt 7 | geändert | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 88a | eingefügt | 08.07.2022 | 2022_078 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1216,7 +1237,9 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 32 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 33 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 34 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 34 Abs. 3 | eingefügt | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 35 Abs. 3 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 35 Abs. 3 | geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 35 Abs. 4 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 36 Abs. 4 | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 39 Abs. 1, b) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1243,6 +1266,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 58 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 59 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 59 Abs. 6 | eingefügt | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 60 Abs. 1 | geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 61 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 61 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 62 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1253,11 +1277,19 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 65 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 65 Abs. 2 | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 65 Abs. 3 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 66 | Titel geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 Abs. 1 | geändert | 14.05.2019 | 01.06.2019 | 2019_032 |
+| Art. 66 Abs. 1 | geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 66 Abs. 3 | aufgehoben | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 66 Abs. 11 | geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 Abs. 12 | eingefügt | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 66 Abs. 12 | aufgehoben | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 Abs. 13 | eingefügt | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 Abs. 1, a) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 67 Abs. 1, a) | geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 67 Abs. 1, a), 1. | eingefügt | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 67 Abs. 1, a), 2. | eingefügt | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 67 Abs. 1, b) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 Abs. 2, a) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1302,3 +1334,5 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 85 Abs. 2 | eingefügt | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 86 Abs. 1 | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 87 | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Abschnitt 7 | geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 88a | eingefügt | 28.06.2022 | 08.07.2022 | 2022_078 |

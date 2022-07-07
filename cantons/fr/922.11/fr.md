@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2022-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7449/show_as_json"
+version: "2022-07-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la chasse
 
 (OCha)
 
-du 06.06.2016 (version entrée en vigueur le 01.03.2022)
+du 06.06.2016 (version entrée en vigueur le 08.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -414,13 +414,15 @@ Arrête:
 
 <sup>2</sup> Sous réserve des dispositions concernant l'achèvement des animaux, l'utilisation de balles blindées est interdite.
 
+<sup>3</sup> L'utilisation de balles contenant du plomb est interdite.
+
 ###### Art. 35 Munitions – Cartouches à grenaille
 
 <sup>1</sup> La munition à grenaille ne peut être utilisée que dans des armes dont le calibre est de 18,2 mm (calibre 12) au plus et de 15,7 mm (calibre 20) au moins.
 
 <sup>2</sup> L'utilisation de grenaille d'un diamètre supérieur à 4,5 mm est interdite.
 
-<sup>3</sup> L'utilisation de grenaille en plomb est interdite pour la chasse aux oiseaux d'eau. Toutefois, l'utilisation de toute autre matière substituant le plomb est autorisée.
+<sup>3</sup> L'utilisation de grenaille en plomb est interdite. Toutefois, l'utilisation de toute autre matière substituant le plomb est autorisée.
 
 <sup>4</sup> L'utilisation de la grenaille est interdite pour le tir du sanglier, du cerf, du chamois et du bouquetin.
 
@@ -659,7 +661,7 @@ Arrête:
 
 ###### Art. 60 Chasse spéciale du chamois
 
-<sup>1</sup> Une chasse spéciale du chamois peut avoir lieu dans les districts francs fédéraux, les réserves cantonales de faune en montagne, les réserves cantonales de faune en plaine et éventuellement dans certaines régions de plaine.
+<sup>1</sup> Une chasse spéciale du chamois peut avoir lieu dans les réserves cantonales de faune en montagne, les réserves cantonales de faune en plaine et éventuellement dans certaines régions de plaine.
 
 <sup>2</sup> Cette chasse est autorisée:
 
@@ -748,13 +750,13 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 
 <sup>4</sup> Le tir des laies qui conduisent des marcassins rayés est interdit.
 
-###### Art. 66 Chasse du sanglier – dans les réserves cantonales de la rive sud du lac de Neuchâtel ainsi que dans la réserve OROEM de Chevroux–Portalban
+###### Art. 66 Chasse du sanglier – dans les réserves cantonales de la rive sud du lac de Neuchâtel
 
-<sup>1</sup> La chasse du sanglier est autorisée sur la rive sud du lac de Neuchâtel et dans la réserve OROEM de Chevroux–Portalban définie dans l'Annexe 1 de l'ordonnance du 21 juin 2016 sur la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
+<sup>1</sup> La chasse du sanglier est autorisée dans les réserves cantonales sur la rive sud du lac de Neuchâtel définies dans l'Annexe 1 de l'ordonnance sur la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
 
 <sup>2</sup> Cette chasse est autorisée du 15 octobre au 31 décembre. Le Service peut mettre fin à cette chasse le 15 décembre s'il juge la régulation suffisante.
 
-<sup>3</sup> La chasse dans les réserves d'oiseaux d'eau et de migrateurs (OROEM) se termine le 31 décembre. Dans les réserves cantonales, la chasse se termine au plus tard le 31 janvier.
+<sup>3</sup> …
 
 <sup>4</sup> Cette chasse n'est autorisée qu'aux chasseurs et chasseuses titulaires du permis D pour la saison de chasse en cours.
 
@@ -770,9 +772,9 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 
 <sup>10</sup> Le tir des laies qui conduisent des marcassins rayés est interdit.
 
-<sup>11</sup> Si la régulation est jugée insuffisante par le Service, la chasse est prolongée dans certaines ou dans toutes les réserves définies à l'alinéa 1 jusqu'au 31 janvier, à l'exclusion des vendredis.
+<sup>11</sup> Si la régulation est jugée insuffisante par le Service, la chasse est prolongée dans certaines ou dans toutes les réserves jusqu'au 31 janvier au plus tard.
 
-<sup>12</sup> L'utilisation ponctuelle de lampes de poche est admise uniquement dans la réserve OROEM. Les chasseurs et chasseuses doivent recevoir une instruction par le Service.
+<sup>12</sup> …
 
 <sup>13</sup> Les chasseurs et chasseuses qui ont commis une infraction à la législation sur la chasse n'ont pas le droit de participer à cette chasse l'année suivante.
 
@@ -780,7 +782,9 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 
 <sup>1</sup> Le permis E confère à son ou sa titulaire le droit de tirer en plaine:
 
-- a) les bécasses des bois, du 15 octobre au 14 décembre; il est interdit de tirer plus de deux bécasses par jour;
+- a) les bécasses des bois, du 20 octobre au 14 décembre;
+  -  du 20 au 31 octobre: il est interdit de tirer plus d'une bécasse par jour (trois au maximum durant cette période);
+  -  du 1<sup>er</sup> novembre au 14 décembre: il est interdit de tirer plus de deux bécasses par jour (dix au maximum durant toute la période de chasse);
 - b) les canards colverts, les sarcelles d'hiver et les cormorans, du lundi du Jeûne fédéral au 31 janvier.
 
 <sup>2</sup> Le gibier d'eau peut être tiré:
@@ -983,7 +987,11 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 
 <sup>2</sup> Le montant à verser pour les diverses espèces d'animaux est celui qui est fixé par le concordat sur l'exercice et la surveillance de la chasse.
 
-# 7 Dispositions finales
+# 7 Dispositions transitoires et finales
+
+###### Art. 88a Disposition transitoire relative à la modification du 28 juin 2022
+
+<sup>1</sup> L'utilisation des munitions contenant du plomb au sens des articles 34 al. 3 et 35 al. 3 est autorisée pour la chasse jusqu'à la saison 2026-2027, à l'exception de la chasse aux oiseaux d'eau.
 
 ###### Art. 89 Abrogations
 
@@ -1157,6 +1165,19 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | 23.11.2021 | Art. 87 | abrogé | 01.01.2022 | 2021_148 |
 | 22.02.2022 | Art. 40 al. 1 | modifié | 01.03.2022 | 2022_021 |
 | 22.02.2022 | Art. 40 al. 2 | modifié | 01.03.2022 | 2022_021 |
+| 28.06.2022 | Art. 34 al. 3 | introduit | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 35 al. 3 | modifié | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 60 al. 1 | modifié | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 | titre modifié | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 al. 1 | modifié | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 al. 3 | abrogé | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 al. 11 | modifié | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 66 al. 12 | abrogé | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 67 al. 1, a) | modifié | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 67 al. 1, a), 1. | introduit | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 67 al. 1, a), 2. | introduit | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Section 7 | modifié | 08.07.2022 | 2022_078 |
+| 28.06.2022 | Art. 88a | introduit | 08.07.2022 | 2022_078 |
 
 # Tableau des modifications – Par article
 
@@ -1216,7 +1237,9 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | Art. 32 al. 2 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 33 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 34 al. 2 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 34 al. 3 | introduit | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 35 al. 3 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 35 al. 3 | modifié | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 35 al. 4 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 36 al. 4 | abrogé | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 39 al. 1, b) | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1243,6 +1266,7 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | Art. 58 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 59 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 59 al. 6 | introduit | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 60 al. 1 | modifié | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 61 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 61 al. 2 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 62 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1253,11 +1277,19 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | Art. 65 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 65 al. 2 | abrogé | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 65 al. 3 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 66 | titre modifié | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 al. 1 | modifié | 14.05.2019 | 01.06.2019 | 2019_032 |
+| Art. 66 al. 1 | modifié | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 al. 2 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 66 al. 3 | abrogé | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 66 al. 11 | modifié | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 al. 12 | introduit | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 66 al. 12 | abrogé | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 66 al. 13 | introduit | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 al. 1, a) | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 67 al. 1, a) | modifié | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 67 al. 1, a), 1. | introduit | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 67 al. 1, a), 2. | introduit | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 67 al. 1, b) | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 al. 2 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 al. 2, a) | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1302,3 +1334,5 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | Art. 85 al. 2 | introduit | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 86 al. 1 | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 87 | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Section 7 | modifié | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 88a | introduit | 28.06.2022 | 08.07.2022 | 2022_078 |
