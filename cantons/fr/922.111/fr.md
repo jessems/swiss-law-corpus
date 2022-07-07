@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "922.111"
-title: "Verordnung ILFD über die Planung der Jagd für die Saison 2021"
+title: "Verordnung ILFD über die Planung der Jagd für die Saison 2022"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207529/fr"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/219592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
 format: "pdf"
 ---
 
 922.111
 Ordonnance DIAF concernant la planification de la chasse
-pour la saison 2021 (OPlan 2021)
-du 25.06.2021 (version entrée en vigueur le 01.07.2021)
+pour la saison 2022 (OPlan 2022)
+du 30.06.2022 (version entrée en vigueur le 08.07.2022)
 
 La Direction des institutions, de l'agriculture et des forêts
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (Loi sur la chasse, LChP) ainsi que son ordonnance
@@ -20,7 +20,7 @@ du 29 février 1988 (Ordonnance sur la chasse, OChP);
 Vu l'ordonnance fédérale du 21 janvier 1991 sur les réserves d'oiseaux d'eau
 et de migrateurs d'importance internationale et nationale (OROEM);
 Vu l'ordonnance fédérale du 30 septembre 1991 concernant les districts
-francs fédéraux (LDF);
+francs fédéraux (ODF);
 Vu la loi du 14 novembre 1996 sur la chasse et la protection des mammifères,
 des oiseaux sauvages et de leurs biotopes (LCha);
 Vu l'ordonnance du 6 juin 2016 concernant la chasse (OCha);
@@ -37,11 +37,11 @@ Planification de la chasse
 Art. 1
 1
 La présente ordonnance a pour objet d'établir des contingents pour certaines
-espèces ainsi que les règles particulières pour la saison de chasse 2021.
+espèces ainsi que les règles particulières pour la saison de chasse 2022.
 
 1
 
-Planification de la chasse pour la saison 2021 – O
+Planification de la chasse pour la saison 2022 – O
 
 2
 
@@ -58,11 +58,11 @@ chamois dans les territoires de montagne définis à l'article 55 OCha, et du
 permis pour la chasse spéciale du chamois, qui confère à son ou sa titulaire le
 droit de participer à des chasses spéciales du chamois, sont les suivants:
 a) 1 bouc:
-Fr. 250.–
+Fr. 250
 b) 1 chèvre:
-Fr. 250.–
+Fr. 250
 c) 1 éterle / cabri:
-Fr. 150.–
+Fr. 150
 Art. 3
 Remboursements
 1
@@ -80,7 +80,7 @@ terme de la période de chasse, le chasseur ou la chasseuse n'a pas tiré de cha
 pour l'obtention du permis.
 4
 La demande de remboursement prévu aux alinéas 1 à 3 doit être déposée
-jusqu'au 1er mars 2022 auprès de la préfecture qui a délivré le permis.
+jusqu'au 1er mars 2023 auprès de la préfecture qui a délivré le permis.
 5
 En cas de blessure avérée d'un animal par un chasseur ou une chasseuse durant la chasse, l'attestation prévue selon l'alinéa 3 ne peut être délivrée.
 6
@@ -91,11 +91,11 @@ permis.
 Art. 4
 Période de chasse et participation (art. 59 et 60 OCha)
 1
-La chasse du chamois est autorisée du 20 septembre au 2 octobre 2021 ainsi
-que durant trois samedis supplémentaires (18 septembre, 9 octobre et 16 octobre 2021) (art. 59 OCha).
+La chasse du chamois est autorisée du 19 septembre au 1er octobre 2022 ainsi que durant trois samedis supplémentaires (17 septembre, 8 octobre et
+15 octobre 2022) (art. 59 OCha).
 2
 
-Planification de la chasse pour la saison 2021 – O
+Planification de la chasse pour la saison 2022 – O
 
 922.111
 
@@ -106,66 +106,69 @@ La période de chasse spéciale du chamois et la procédure de désignation des
 participants sont définies à l'article 60 OCha.
 4
 Un échange de bracelets est possible uniquement entre chasseurs et chasseuses qui ont été tirés au sort. Celui-là doit être communiqué au Service, via
-la formule disponible en ligne, au plus tard jusqu'au 20 août 2021.
+la formule disponible en ligne, au plus tard jusqu'au 21 août 2022.
+5
+Si un chasseur ou une chasseuse a effectué, durant deux années consécutives un tir par erreur, il ou elle ne pourra plus pratiquer la chasse du chamois
+durant les trois saisons de chasse qui suivent le dernier tir par erreur.
 2
 
 Art. 5
 Quotas de tirs
 1
-Les quotas de tirs sont fixés par unités de gestion (ci-après: UdG, art. 62
-OCha).
+Les quotas de tirs sont fixés par unités de gestion (ci-après: UdG,
+art. 62 OCha).
 2
 Dans l'UdG 1, les contingents sont les suivants:
-a) Territoires ouverts à la chasse: 63 individus, soit 21 boucs, 21 chèvres
-et 21 jeunes (cabris et éterles);
+a) Territoires ouverts à la chasse: 75 individus, soit 25 boucs, 25 chèvres
+et 25 jeunes (cabris et éterles);
 b) Réserve cantonale des Raveires (chasse spéciale): 9 individus, soit
 3 boucs, 3 chèvres et 3 jeunes (cabris et éterles);
 c) Réserve cantonale des Dents-Vertes (chasse spéciale): 9 individus, soit
 3 boucs, 3 chèvres et 3 jeunes (cabris et éterles);
-d) Réserve cantonale du Breccaschlund (chasse spéciale): 3 individus, soit
-1 bouc, 1 chèvre et 1 jeune (cabri et éterle),
+d) Réserve cantonale du Breccaschlund (chasse spéciale): 5 individus, soit
+1 bouc, 2 chèvres et 2 jeunes (cabri et éterle).
 3
 Dans l'UdG 2, les contingents sont les suivants:
-a) Territoires ouverts à la chasse: 69 individus, soit 23 boucs, 23 chèvres
-et 23 jeunes (cabris et éterles);
-b) Réserve cantonale de la Dent-du-Chamois (chasse spéciale): 12 individus, soit 4 boucs, 4 chèvres et 4 jeunes (cabris et éterles).
+a) Territoires ouverts à la chasse: 66 individus, soit 22 boucs, 22 chèvres
+et 22 jeunes (cabris et éterles);
+b) Réserve cantonale de la Dent-du-Chamois (chasse spéciale): 9 individus, soit 3 boucs, 3 chèvres et 3 jeunes (cabris et éterles).
 4
 Dans l'UdG 3, les contingents sont les suivants:
-a) Territoires ouverts à la chasse: 27 individus, soit 9 boucs, 9 chèvres et
-9 jeunes (cabris et éterles).
+a) Territoires ouverts à la chasse: 24 individus, soit 8 boucs, 8 chèvres et
+8 jeunes (cabris et éterles).
 5
 Dans l'UdG 4, la chasse du chamois n'est pas autorisée.
 6
 Dans l'UdG 5, les contingents sont les suivants:
 a) Surpierre: 4 individus, soit 1 bouc, 1 chèvre et 2 jeunes (cabris et
 éterles).
-7
-Dans l'UdG 6, les contingents sont les suivants:
-a) Réserve cantonale de la Petite-Sarine: 7 individus, soit 2 boucs,
-2 chèvres et 3 jeunes (cabris et éterles).
 3
 
-Planification de la chasse pour la saison 2021 – O
+Planification de la chasse pour la saison 2022 – O
 
 922.111
 
+Dans l'UdG 6, les contingents sont les suivants:
+a) Réserve cantonale de la Petite-Sarine: 8 individus, soit 2 boucs,
+3 chèvres et 3 jeunes (cabris et éterles).
+8
 Dans les UdG 1, 2 et 3, seuls les secteurs de montagne sont ouverts à la
 chasse du chamois.
-8
+7
 
 Art. 6
 Postes de contrôle et horaires (art. 77 OCha)
 1
 Les postes de contrôle ainsi que les horaires applicables pour la présentation
 des chamois abattus sont les suivants:
-a) Friesmattli, Zollhaus, dépôt des cantonniers: le 18 septembre 2021 ainsi
-que du 20 au 25 septembre 2021, de 20 à 21 heures, uniquement sur appel téléphonique avec le ou la garde-faune de la région;
-b) Saussivue, dépôt des cantonniers, Gruyères: le 18 septembre 2021, de
-20 à 21 heures, ainsi que du 20 au 25 septembre 2021, de 13 à
+a) Friesmattli, Zollhaus, dépôt des cantonniers: le 17 septembre 2022 ainsi
+que du 19 au 24 septembre 2022, de 20 à 21 heures, uniquement sur appel téléphonique avec le ou la garde-faune de la région;
+b) Saussivue, dépôt des cantonniers, Gruyères: le 17 septembre 2022, de
+20 à 21 heures, ainsi que du 19 au 24 septembre 2022, de 13 à
 14 heures et de 20 à 21 heures;
-c) Vaulruz, dépôt des cantonniers: le 18 septembre 2021 ainsi que du
-20 au 25 septembre 2021, de 20 à 21 heures.
-Du 27 septembre au 2 octobre 2021 ainsi que les 9 et 16 octobre 2021: uni quement sur appel téléphonique avec le ou la garde-faune de la région.
+c) Vaulruz, dépôt des cantonniers: le 17 septembre 2022 ainsi que du
+19 au 24 septembre 2022, de 20 à 21 heures.
+Du 26 septembre au 1er octobre 2022 ainsi que les 8 et 15 octobre 2022: uniquement sur appel téléphonique avec le ou la garde-faune de la région.
 2
 Les chasseurs et chasseuses qui ont bénéficié du contrôle du ou de la gardefaune sur le terrain de chasse ne doivent pas présenter l'animal aux postes de
 contrôle mentionnés à l'alinéa 1.
@@ -186,26 +189,26 @@ sa titulaire a payé le prix de 240 francs; le chevreuil de 13 kilogrammes
 ou plus peut être remplacé par un chevreuil pesant moins de 13 kilogrammes;
 c) un chevreuil de tout âge et de tout poids (sauf la chevrette suitée), si son
 ou sa titulaire a payé le prix de 160 francs;
-d) un chevreuil pesant moins de 13 kilogrammes, si son ou sa titulaire a
-payé le prix de 80 francs.
-
 4
 
-Planification de la chasse pour la saison 2021 – O
+Planification de la chasse pour la saison 2022 – O
 
 922.111
 
+d)
+
+un chevreuil pesant moins de 13 kilogrammes, si son ou sa titulaire a
+payé le prix de 80 francs.
+2
 Le ou la titulaire qui a payé le prix de 400 francs peut acheter un quatrième
 chevreuil uniquement après avoir utilisé la totalité de ses marques de
 contrôle. L'attribution du bracelet (un chevreuil femelle de 13 kg ou plus,
 sauf la chèvre suitée, ou un chevreuil pesant moins de 13 kg) se fait par tirage
 au sort directement sur le terrain de chasse.
-2
-
 Art. 8
 Période de chasse
 1
-La chasse du chevreuil est autorisée du 20 septembre au 16 octobre 2021.
+La chasse du chevreuil est autorisée du 19 septembre au 15 octobre 2022.
 Art. 9
 Organisation par secteur
 1
@@ -215,8 +218,8 @@ Un seul chevreuil par chasseur ou chasseuse peut être abattu dans l'ensemble de
 0802, 1005 et 1503.
 3
 Pour les chasseurs et chasseuses au bénéfice de quatre marques de contrôle,
-le quatrième chevreuil doit être tiré dans les secteurs de faune 1107, 1108,
-1301, 1302, 1305, 1306, 1403, 1404 et 1603.
+le quatrième chevreuil doit être tiré dans les secteurs de faune 0104, 1107,
+1108, 1301, 1302, 1305, 1403, 1404 et 1603.
 4
 
 Chasse du cerf (art. 62 OCha)
@@ -224,25 +227,25 @@ Chasse du cerf (art. 62 OCha)
 Art. 10
 Période de chasse
 1
-La chasse du cerf est autorisée du 18 au 30 octobre 2021 et du 6 au 20 no vembre 2021 dans les UdG 1, 2 et 3.
+La chasse du cerf est autorisée du 17 au 29 octobre 2022 et du 5 au 19 no vembre 2022 dans les UdG 1, 2 et 3.
 2
-Le Service peut prolonger la période de chasse du 22 au 30 novembre 2021,
+Le Service peut prolonger la période de chasse du 21 au 30 novembre 2022,
 si le contingent de chasse n'est pas atteint.
 Art. 11
 Contingents de chasse
 1
-Le contingent pour l'exercice de la chasse 2021 est de 111 individus, soit:
-a) 15 mâles coiffés;
-b) 20 daguets;
-c) 38 biches et bichettes;
-d) 38 faons.
+Le contingent pour l'exercice de la chasse 2022 est de 145 individus, soit:
+a) 20 mâles coiffés;
+b) 25 daguets;
+c) 50 biches et bichettes;
+d) 50 faons.
 2
 L'acquisition de bracelets supplémentaires n'est possible qu'à partir de la
 troisième semaine de chasse.
 
 5
 
-Planification de la chasse pour la saison 2021 – O
+Planification de la chasse pour la saison 2022 – O
 
 922.111
 
@@ -262,7 +265,8 @@ Chasse du sanglier (art. 43 et 64 à 66 OCha)
 
 Art. 13
 
-Chasse du sanglier dans les réserves de la rive sud du lac de Neuchâtel
+Chasse du sanglier dans les réserves cantonales de la rive sud du
+lac de Neuchâtel
 1
 Dans les zones protégées pour les animaux sauvages selon l'ordonnance
 concernant la protection des mammifères, des oiseaux sauvages et de leurs
@@ -277,27 +281,15 @@ saison de chasse.
 Dans les cas mentionnés aux alinéas 1 et 2, le chasseur ou la chasseuse dont
 le nom est indiqué sur le mirador peut être tenu-e pour responsable et privé-e
 de la possibilité de participer à cette chasse.
-4
-Dans la réserve d'oiseaux d'eau et de migrateurs d'importance internationale
-(Chevroux–Portalban), seuls les chasseurs et chasseuses tirés au sort pour
-cette dernière peuvent participer à la chasse. Le nombre de sangliers qui peut
-être prélevé est limité à 15 individus.
 Art. 14
 
-Heures pour la chasse pratiquée depuis les miradors dans les réserves de la rive sud du lac de Neuchâtel
+Heures pour la chasse pratiquée depuis les miradors dans les réserves cantonales de la rive sud du lac de Neuchâtel
 1
 La chasse du sanglier depuis des miradors dans les réserves de la rive sud
 du lac de Neuchâtel est autorisée, par visibilité suffisante, durant les heures
 suivantes:
 a) une heure avant le lever du soleil selon les éphémérides de Berne;
 b) jusqu'à 21 heures.
-
-6
-
-Planification de la chasse pour la saison 2021 – O
-
-922.111
-
 Art. 15
 Chiens de plus de 45 centimètres (art. 43 al. 5 OCha)
 1
@@ -307,6 +299,12 @@ sanglier en battue dans les secteurs de faune 0104, 0105, 0106, 1101, 1106,
 1304, 1305 et 1306. Aucune limitation de taille ne s'applique aux chiens
 créancés pour la chasse du sanglier.
 6
+
+Planification de la chasse pour la saison 2022 – O
+
+6
+
+922.111
 
 Circulation sur le territoire de chasse (art. 27 OCha)
 
@@ -322,8 +320,8 @@ trente minutes, il est permis aux chasseurs et chasseuses de circuler sur des
 routes et chemins forestiers fermés à la circulation. Les autorisations sont
 ponctuelles et de courte durée. Ces dernières ne peuvent pas être délivrées sur
 des territoires ouverts à la chasse du chevreuil, du cerf ou du chamois durant
-les périodes de chasse desdites espèces. Le ou la garde-faune indique l'endroit
-où le chasseur ou la chasseuse doit garer son véhicule.
+les périodes de chasse desdites espèces. Le lieu de stationnement ainsi que le
+nombre de véhicules autorisés sont indiqués par le ou la garde-faune.
 Art. 17
 Déplacements en dehors de la période de chasse
 1
@@ -335,7 +333,7 @@ conditions.
 Pour le surplus, la législation fédérale sur les armes est réservée.
 7
 
-Répondeur téléphonique
+Répondeur téléphonique SMS
 
 Art. 18
 Informations
@@ -344,41 +342,28 @@ Les chasseurs et chasseuses doivent s'informer sur le déroulement de la
 chasse et sur l'état des contingents via un répondeur téléphonique par SMS.
 Pour ce faire, ils envoient le texte suivant au numéro T +41 79 512 96 21:
 a) pour la chasse du chamois: PERMIS A
-b)
-
-pour la chasse du chevreuil: PERMIS B
-
-7
-
-Planification de la chasse pour la saison 2021 – O
-
-c)
-d)
-e)
+b) pour la chasse du chevreuil: PERMIS B
+c) pour la chasse du cerf: PERMIS C
+d) pour la chasse du sanglier: PERMIS D
+e) pour la chasse du gibier à plumes: PERMIS E
 f)
+pour la chasse sur le lac de Neuchâtel: PERMIS F
 g)
 h)
 
-pour la chasse du cerf: PERMIS C
-pour la chasse du sanglier: PERMIS D
-pour la chasse du gibier à plumes: PERMIS E
-pour la chasse sur le lac de Neuchâtel: PERMIS F
 pour la chasse sur le lac de Morat: PERMIS G
 pour la chasse du cormoran: PERMIS H
-
-8
-
-922.111
+7
 
 922.111
 
-Planification de la chasse pour la saison 2021 – O
+Planification de la chasse pour la saison 2022 – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-25.06.2021
+30.06.2022
 
 Acte
 
@@ -388,17 +373,17 @@ acte de base
 
 Entrée en
 vigueur
-01.07.2021
+08.07.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.07.2021
+08.07.2022
 
 Source (ROF depuis 2002)
 
-2021_075
+2022_077
 
 Tableau des modifications – Par article
 Elément touché
@@ -409,8 +394,8 @@ modification
 acte de base
 
 Adoption
-25.06.2021
+30.06.2022
 
-9
+8
 
-2021_075
+2022_077

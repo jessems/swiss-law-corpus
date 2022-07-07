@@ -1,22 +1,22 @@
 ---
 jurisdiction: "FR"
 number: "922.111"
-title: "Verordnung ILFD über die Planung der Jagd für die Saison 2021"
+title: "Verordnung ILFD über die Planung der Jagd für die Saison 2022"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207529/de"
+version: "2022-07-08"
+source: "https://www.lexfind.ch/tolv/219592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
 format: "pdf"
 ---
 
 922.111
 Verordnung ILFD über die Planung der Jagd für die Saison
-2021 (PlanV 2021)
-vom 25.06.2021 (Fassung in Kraft getreten am 01.07.2021)
+2022 (PlanV 2022)
+vom 30.06.2022 (Fassung in Kraft getreten am 08.07.2022)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
-Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) sowie die dazugehörige Verordnung vom 29. Februar 1988 (Jagdverordnung, JSV);
+Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) und die dazugehörige Verordnung vom 29. Februar 1988 (Jagdverordnung, JSV);
 gestützt auf die Verordnung des Bundesrates vom 21. Januar 1991 über die
 Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung
 (WZVV);
@@ -37,13 +37,13 @@ Planung der Jagd
 Art. 1
 1
 Diese Verordnung hat zum Zweck, Kontingente für bestimmte Tierarten
-festzulegen und besondere Vorschriften für die Jagdsaison 2021 zu erlassen.
+festzulegen und besondere Vorschriften für die Jagdsaison 2022 zu erlassen.
 
 1
 
 922.111
 
-Planung der Jagdsaison 2021 – V
+Planung der Jagdsaison 2022 – V
 
 2
 
@@ -57,11 +57,11 @@ Für das Patent A, das die Inhaberin oder den Inhaber berechtigt, die Gämse
 im Gebirge nach Artikel 55 JaV zu jagen, und für das Patent für die Spezialjagd auf die Gämse, das die Inhaberin oder den Inhaber berechtigt, an
 Spezialjagden auf die Gämse teilzunehmen, gelten folgende Preise:
 a) 1 Bock:
-Fr. 250.–
+Fr. 250
 b) 1 Geiss:
-Fr. 250.–
+Fr. 250
 c) 1 Jährling / Kitz:
-Fr. 150.–
+Fr. 150
 Art. 3
 Rückzahlung
 1
@@ -80,7 +80,7 @@ so zahlt das Oberamt, welches das Patent ausgestellt hat, nach Vorweisung
 einer Bescheinigung der Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers die Hälfte des für das Patent entrichteten Preises zurück.
 4
 Das Gesuch um die Rückerstattung nach den Absätzen 1–3 muss bis
-1. März 2022 beim Oberamt eingereicht werden, welches das Patent ausgestellt hat.
+1. März 2023 beim Oberamt eingereicht werden, welches das Patent ausgestellt hat.
 5
 Wurde ein Tier während der Jagd nachweislich von einer Jägerin oder einem Jäger verletzt, so kann die Bescheinigung nach Absatz 3 nicht ausgestellt werden.
 6
@@ -93,12 +93,12 @@ Im Falle eines irrtümlichen Abschusses wird der Inhaberin oder dem Inhaber des 
 
 922.111
 
-Planung der Jagdsaison 2021 – V
+Planung der Jagdsaison 2022 – V
 
 Art. 4
 Jagdsaison und Teilnahme (Art. 59 und 60 JaV)
 1
-Die Jagd auf die Gämse ist vom 20. September bis am 2. Oktober 2021 sowie an drei zusätzlichen Samstagen (18. September, 9. Oktober und 16. Oktober 2021) erlaubt (Art. 59 JaV).
+Die Jagd auf die Gämse ist vom 19. September bis am 1. Oktober 2022 sowie an drei zusätzlichen Samstagen (17. September, 8. Oktober und 15. Oktober 2022) erlaubt (Art. 59 JaV).
 2
 Das Amt für Wald und Natur (das Amt) bestimmt durch Auslosung die Jägerinnen und Jäger, die an der Jagd auf die Gämse teilnehmen dürfen (Patent
 A). Das Verfahren zur Bestimmung der Jägerinnen und Jäger, die an der
@@ -107,7 +107,11 @@ Spezialjagd nach Artikel 60 JaV teilnehmen dürfen, wird angewendet.
 Der Zeitraum für die Spezialjagd auf die Gämse und das Bezeichnungsverfahren der Teilnehmerinnen und Teilnehmer werden in Artikel 60 JaV festgelegt.
 4
 Ein Austausch von Kontrollmarken kann nur zwischen Jägerinnen und Jägern erfolgen, die ausgelost wurden. Dieser Austausch muss dem Amt mit
-dem Online-Formular bis spätestens am 20. August 2021 mitgeteilt werden.
+dem Online-Formular bis spätestens am 21. August 2022 mitgeteilt werden.
+5
+Falls eine Jägerin oder ein Jäger in zwei aufeinanderfolgenden Jahren einen
+Fehlabschuss getätigt hat, so darf sie oder er in den drei Jagdsaisons nach
+dem letzten Fehlabschuss keine Gämsjagd mehr ausüben.
 Art. 5
 Abschussquoten
 1
@@ -115,60 +119,66 @@ Die Abschussquoten werden nach Bewirtschaftungsräumen (BWR, Art. 62
 JaV) festgelegt.
 2
 Im BWR 1 gelten folgende Kontingente:
-a) In den für die Jagd offenen Gebieten: 63 Tiere, d. h. 21 Böcke, 21 Geissen und 21 Jungtiere (Kitze und Jährlinge);
+a) In den für die Jagd offenen Gebieten: 75 Tiere, d. h. 25 Böcke, 25 Geissen und 25 Jungtiere (Kitze und Jährlinge);
 b) Kantonales Wildschutzgebiet Raveires (Spezialjagd): 9 Tiere, d. h.
 3 Böcke, 3 Geissen und 3 Jungtiere (Kitze und Jährlinge);
 c) Kantonales Wildschutzgebiet Dents-Vertes (Spezialjagd): 9 Tiere, d. h.
 3 Böcke, 3 Geissen und 3 Jungtiere (Kitze und Jährlinge);
-d) Kantonales Wildschutzgebiet Breccaschlund (Spezialjagd): 3 Tiere,
-d. h. 1 Bock, 1 Geiss und 1 Jungtier (Kitze und Jährlinge).
+d) Kantonales Wildschutzgebiet Breccaschlund (Spezialjagd): 5 Tiere,
+d. h. 1 Bock, 2 Geissen und 2 Jungtiere (Kitze und Jährlinge).
 3
 Im BWR 2 gelten folgende Kontingente:
-a) In den für die Jagd offenen Gebieten: 69 Tiere, d. h. 23 Böcke, 23 Geissen und 23 Jungtiere (Kitze und Jährlinge);
-b) Kantonales Wildschutzgebiet Dent-du-Chamois (Spezialjagd): 12 Tiere,
-d. h. 4 Böcke, 4 Geissen und 4 Jungtiere (Kitze und Jährlinge).
+a) In den für die Jagd offenen Gebieten: 66 Tiere, d. h. 22 Böcke, 22 Geissen und 22 Jungtiere (Kitze und Jährlinge);
+b) Kantonales Wildschutzgebiet Dent-du-Chamois (Spezialjagd): 9 Tiere,
+d. h. 3 Böcke, 3 Geissen und 3 Jungtiere (Kitze und Jährlinge).
 4
 Im BWR 3 gelten folgende Kontingente:
-a) In den für die Jagd offenen Gebieten: 27 Tiere, d. h. 9 Böcke, 9 Geissen
-und 9 Jungtiere (Kitze und Jährlinge).
-5
-Im BWR 4 ist die Jagd auf die Gämse nicht gestattet.
-
+a) In den für die Jagd offenen Gebieten: 24 Tiere, d. h. 8 Böcke, 8 Geissen
+und 8 Jungtiere (Kitze und Jährlinge).
 3
 
 922.111
 
-Planung der Jagdsaison 2021 – V
+Planung der Jagdsaison 2022 – V
 
+Im BWR 4 ist die Jagd auf die Gämse nicht gestattet.
 Im BWR 5 gelten folgende Kontingente:
 a) Surpierre: 4 Tiere, d. h. 1 Bock, 1 Geiss und 2 Jungtiere (Kitze und
 Jährlinge).
 7
 Im BWR 6 gelten folgende Kontingente:
-a) Kantonales Wildschutzgebiet Petite-Sarine: 7 Tiere, d. h. 2 Böcke,
-2 Geissen und 3 Jungtiere (Kitze und Jährlinge).
+a) Kantonales Wildschutzgebiet Petite-Sarine: 8 Tiere, d. h. 2 Böcke,
+3 Geissen und 3 Jungtiere (Kitze und Jährlinge).
 8
 In den BWR 1, 2 und 3 sind nur die Gebirgssektoren (Gebirgsregionen) offen für die Jagd auf die Gämse.
+5
 6
 
 Art. 6
 Kontrollposten und Zeiten (Art. 77 JaV)
 1
 Die erlegten Gämsen können an folgenden Kontrollposten, Daten und Uhrzeiten gezeigt werden:
-a) Friesmattli, Zollhaus, Depot Strassenwärter: am 18. September 2021
-und vom 20. bis 25. September 2021, von 20.00 bis 21.00 Uhr, nur nach
+a) Friesmattli, Zollhaus, Depot Strassenwärter: am 17. September 2022
+und vom 19. bis 24. September 2022, von 20.00 bis 21.00 Uhr, nur nach
 telefonischer Vereinbarung mit der Wildhüterin-Fischereiaufseherin
 oder dem Wildhüter-Fischereiaufseher der Region;
-b) Saussivue, Depot Strassenwärter, Gruyères: am 18. September 2021
-von 20.00 bis 21.00 Uhr, und vom 20. bis 25. September 2021 von
+b) Saussivue, Depot Strassenwärter, Gruyères: am 17. September 2022
+von 20.00 bis 21.00 Uhr, und vom 19. bis 24. September 2022 von
 13.00 bis 14.00 Uhr und von 20.00 bis 21.00 Uhr;
-c) Vaulruz, Depot Strassenwärter: am 18. September 2021 und vom
-20. bis 25. September 2021, von 20.00 bis 21.00 Uhr.
-Vom 27. September bis 2. Oktober 2021 sowie am 9. und 16. Oktober 2021:
+c) Vaulruz, Depot Strassenwärter: am 17. September 2022 und vom
+19. bis 24. September 2022, von 20.00 bis 21.00 Uhr.
+Vom 26. September bis 1. Oktober 2022 sowie am 8. und 15. Oktober 2022:
 nur nach telefonischer Vereinbarung mit der Wildhüterin-Fischereiaufseherin
 oder dem Wildhüter-Fischereiaufseher der Region.
 2
 Die Jägerinnen und Jäger, die bereits im Jagdgebiet von einer WildhüterinFischereiaufseherin oder einem Wildhüter-Fischereiaufseher kontrolliert wurden, müssen das Tier nicht auf einem Kontrollposten nach Absatz 1 zeigen.
+
+4
+
+922.111
+
+Planung der Jagdsaison 2022 – V
+
 3
 
 Jagd auf das Reh (Art. 61 JaV)
@@ -181,16 +191,7 @@ erlegen:
 a) ein männliches Reh von 13 kg oder mehr, ein weibliches Reh von 13 kg
 oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin oder der Inhaber 400 Franken bezahlt hat; die Rehe von 13 kg oder mehr können
 durch Rehe mit einem Gewicht von weniger als 13 kg ersetzt werden;
-
-4
-
-922.111
-
-Planung der Jagdsaison 2021 – V
-
-b)
-
-ein männliches oder weibliches Reh von 13 kg oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin oder der Inhaber 240 Franken bezahlt
+b) ein männliches oder weibliches Reh von 13 kg oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin oder der Inhaber 240 Franken bezahlt
 hat; das Reh von 13 kg oder mehr kann durch ein Reh mit einem
 Gewicht von weniger als 13 kg ersetzt werden;
 c) ein Reh beliebigen Alters und Gewichts (mit Ausnahme der führenden
@@ -199,14 +200,12 @@ hat;
 d) ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin
 oder der Inhaber 80 Franken bezahlt hat.
 2
-Inhaberinnen oder der Inhaber, die 400 Franken bezahlt haben, können ein
-viertes Reh erst dann kaufen, wenn sie alle ihre Kontrollmarken aufgebraucht
-haben. Die Kontrollmarke (ein weibliches Reh von 13 kg oder mehr, mit
-Ausnahme der führenden Rehgeiss, oder ein Reh mit einem Gewicht von weniger als 13 kg) wird durch Auslosung direkt im Jagdgebiet zugeteilt.
+Inhaberinnen oder Inhaber, die 400 Franken bezahlt haben, können ein viertes Reh erst dann kaufen, wenn sie alle ihre Kontrollmarken aufgebraucht haben. Die Kontrollmarke (ein weibliches Reh von 13 kg oder mehr, mit Ausnahme der führenden Rehgeiss, oder ein Reh mit einem Gewicht von weniger
+als 13 kg) wird durch Auslosung direkt im Jagdgebiet zugeteilt.
 Art. 8
 Jagdsaison
 1
-Die Jagd auf das Reh ist vom 20. September bis 16. Oktober 2021 erlaubt.
+Die Jagd auf das Reh ist vom 19. September bis 15. Oktober 2022 erlaubt.
 Art. 9
 Organisation pro Sektor
 1
@@ -217,8 +216,15 @@ Pro Jägerin oder Jäger darf in den gesamten Wildsektoren 0502, 0504,
 0701, 0704, 0705, 0706, 0801, 0802, 1005 und 1503 nur ein Reh erlegt werden.
 3
 Jägerinnen und Jäger, die über vier Kontrollmarken verfügen, müssen das
-vierte Reh in den Wildsektoren 1107, 1108, 1301, 1302, 1305, 1306, 1403,
+vierte Reh in den Wildsektoren 0104, 1107, 1108, 1301, 1302, 1305, 1403,
 1404 oder 1603 erlegen.
+
+5
+
+922.111
+
+Planung der Jagdsaison 2022 – V
+
 4
 
 Jagd auf den Hirsch (Art. 62 JaV)
@@ -226,26 +232,19 @@ Jagd auf den Hirsch (Art. 62 JaV)
 Art. 10
 Jagdsaison
 1
-Die Hirschjagd ist erlaubt vom 18. bis 30. Oktober 2021 und vom 6. bis
-20. November 2021 in den BWR 1, 2 und 3.
+Die Hirschjagd ist erlaubt vom 17. bis 29. Oktober 2022 und vom 5. bis
+19. November 2022 in den BWR 1, 2 und 3.
 2
-Das Amt kann die Jagdsaison um die Dauer vom 22. bis 30. November
-2021 verlängern, sollte das Kontingent nicht erreicht worden sein.
-
-5
-
-922.111
-
-Planung der Jagdsaison 2021 – V
-
+Das Amt kann die Jagdsaison um die Dauer vom 21. bis 30. November
+2022 verlängern, sollte das Kontingent nicht erreicht worden sein.
 Art. 11
 Jagdkontingente
 1
-Das Kontingent für die Ausübung der Jagd 2021 beträgt 111 Tiere, nämlich:
-a) 15 Hirschstiere;
-b) 20 Spiesser;
-c) 38 Hirschkühe und Schmaltiere;
-d) 38 Kälber.
+Das Kontingent für die Ausübung der Jagd 2022 beträgt 145 Tiere, nämlich:
+a) 20 Hirschstiere;
+b) 25 Spiesser;
+c) 50 Hirschkühe und Schmaltiere;
+d) 50 Kälber.
 2
 Zusätzliche Kontrollmarken können erst ab der dritten Jagdwoche erworben
 werden.
@@ -258,14 +257,21 @@ Wildhüterin-Fischereiaufseherin oder dem Wildhüter-Fischereiaufseher;
 b) Saussivue, Depot Strassenwärter, Gruyères: gemäss Absprache mit der
 Wildhüterin-Fischereiaufseherin oder dem Wildhüter-Fischereiaufseher;
 c) Vaulruz, Depot Strassenwärter: gemäss Absprache mit der WildhüterinFischereiaufseherin oder dem Wildhüter-Fischereiaufseher.
+
+6
+
+922.111
+
+Planung der Jagdsaison 2022 – V
+
 5
 
 Jagd auf das Wildschwein (Art. 43 und 64–66 JaV)
 
 Art. 13
 
-Jagd auf das Wildschwein in den Schutzgebieten am Südufer des
-Neuenburgersees
+Jagd auf das Wildschwein in den kantonalen Schutzgebieten am
+Südufer des Neuenburgersees
 1
 In den Wildschutzgebieten nach der Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume (SchutzV) sind Mähungen der Vegetation, welche die für die Kirrung maximal zulässige Fläche von
 25 m² übersteigen, verboten; vorbehalten sind strengere Vorschriften, die bei
@@ -278,19 +284,9 @@ Die Kirrungsflächen und die Hochsitze müssen am Ende der Jagdsaison gereinigt 
 Bei Widerhandlungen gegen die Absätze 1 und 2 kann die Jägerin oder der
 Jäger, deren oder dessen Name auf dem Hochsitz steht, haftbar gemacht und
 von der Teilnahme an dieser Jagd ausgeschlossen werden.
-
-6
-
-922.111
-
-Planung der Jagdsaison 2021 – V
-
-Im Wasser- und Zugvogelreservat von internationaler Bedeutung (Chevroux-Portalban) dürfen nur die Jägerinnen und Jäger an der Jagd teilnehmen, die dafür ausgelost wurden. Die Zahl der Wildschweine, die erlegt werden dürfen, ist auf 15 Tiere beschränkt.
-4
-
 Art. 14
 
-Zeiten für die Jagd ab den Hochsitzen in den Naturschutzgebieten des Südufers des Neuenburgersees
+Zeiten für die Jagd ab den Hochsitzen in den kantonalen Naturschutzgebieten des Südufers des Neuenburgersees
 1
 Die Jagd auf das Wildschwein ab den Hochsitzen in den Naturschutzgebieten des Südufers des Neuenburgersees ist bei genügender Sicht während der
 folgenden Zeiten erlaubt:
@@ -302,8 +298,8 @@ Hunde über 45 cm (Art. 43 Abs. 5 JaV)
 Für die Treibjagd auf das Wildschwein sind Hunde mit einer Risthöhe von
 über 45 cm in folgenden Wildsektoren erlaubt: 0104, 0105, 0106, 1101,
 1106, 1107, 1108, 1109, 1401, 1402, 1403, 1404, 1405, 1406, 1301, 1302,
-1303, 1304, 1305 und 1306. Für auf Wildschweine abgerichtete Hunde für
-die Wildschweinjagd gelten keine Grössenbeschränkungen.
+1303, 1304, 1305 und 1306. Für auf Wildschweine abgerichtete Hunde gelten
+keine Grössenbeschränkungen.
 6
 
 Verkehr im Jagdgebiet (Art. 27 JaV)
@@ -313,19 +309,19 @@ Erlaubnis
 1
 Um die Jagd zu fördern, ist der Transport von Jägerinnen und Jägern und erlegten Tieren auf folgendem Abschnitt erlaubt: Gemeinde Ménières, an der
 Ostseite der Kiesgrube, Beginn des Weges ab Punkt 503 bis Punkt 537.
-2
-Mit der Zustimmung der Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers der Region, in der Wildschweinschäden festgestellt
-wurden, und sofern die Marschzeit mehr als 30 Minuten beträgt, darf die Jägerin oder der Jäger Waldstrassen oder -wege befahren, die für den Verkehr
-gesperrt sind. Die Bewilligungen sind punktuell und nur für eine kurze Dauer
-gültig. Während der Jagdsaison für Reh, Hirsch oder Gämse können für die
-Gebiete, die für die Jagd auf diese Arten offen sind, keine Bewilligungen ausgestellt werden. Die Wildhüterin-Fischereiaufseherin oder der WildhüterFischereiaufseher gibt der Jägerin oder dem Jäger den Ort an, wo sie oder er
-das Fahrzeug parkieren kann.
 
 7
 
 922.111
 
-Planung der Jagdsaison 2021 – V
+Planung der Jagdsaison 2022 – V
+
+Mit der Zustimmung der Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers der Region, in der Wildschweinschäden festgestellt
+wurden, und sofern die Marschzeit mehr als 30 Minuten beträgt, darf die Jägerin oder der Jäger Waldstrassen oder -wege befahren, die für den Verkehr
+gesperrt sind. Die Bewilligungen sind punktuell und nur für eine kurze Dauer
+gültig. Während der Jagdsaison für Reh, Hirsch oder Gämse können für die
+Gebiete, die für die Jagd auf diese Arten offen sind, keine Bewilligungen ausgestellt werden. Der Ort zum Parkieren und die Anzahl der erlaubten Fahrzeuge werden von der Wildhüterin-Fischereiaufseherin oder vom WildhüterFischereiaufseher vorgegeben.
+2
 
 Art. 17
 Tragen von Waffen ausserhalb der Jagdzeit
@@ -336,7 +332,7 @@ Am Tag nach dem Jagdtag ist die Rückkehr unter den gleichen Bedingungen
 gestattet.
 2
 Im Übrigen bleibt die Bundesgesetzgebung über Waffen vorbehalten.
-7 Telefonbeantworter
+7 Telefonbeantworter SMS
 Art. 18
 Informationen
 1
@@ -356,10 +352,10 @@ h) für die Jagd auf den Kormoran: PATENT H
 
 922.111
 
-Planung der Jagdsaison 2021 – V
+Planung der Jagdsaison 2022 – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-25.06.2021
+30.06.2022
 
 Berührtes Element
 Erlass
@@ -368,8 +364,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2021
-2021_075
+08.07.2022
+2022_077
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -379,10 +375,10 @@ Erlass
 Grunderlass
 
 Beschluss
-25.06.2021
+30.06.2022
 
 9
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2021
-2021_075
+08.07.2022
+2022_077
