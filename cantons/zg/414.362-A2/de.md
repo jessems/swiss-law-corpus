@@ -1,0 +1,42 @@
+---
+jurisdiction: "ZG"
+number: "414.362-A2"
+title: "Kantonsratsbeschluss betreffend Austritt des Kantons Zug aus der Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich vom 21. September 1999"
+lang: "de"
+version: "2022-07-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.362-A2/versions/2925/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33977"
+format: "lexwork"
+---
+
+414.362-A2
+
+Kantonsratsbeschluss betreffend Austritt des Kantons Zug aus der Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich vom 21. September 1999
+
+Vom 5. Mai 2022 (Stand 12. Juli 2022)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 41 Abs. 1 Bst. e und i der Kantonsverfassung[^1],
+
+beschliesst:
+
+###### § 1 Austritt aus dem Konkordat
+
+<sup>1</sup> Der Kanton Zug tritt auf den 31. Juli 2025 aus der Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich vom 21. September 1999 aus.
+
+GS 2022/040
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 05.05.2022 | 12.07.2022 | Erlass | Erstfassung | GS 2022/040 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.05.2022 | 12.07.2022 | Erstfassung | GS 2022/040 |
+
+[^1]: BGS 111.1
