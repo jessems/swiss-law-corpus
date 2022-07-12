@@ -3,27 +3,29 @@ jurisdiction: "GE"
 number: "E 2 40.03"
 title: "Règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral et aux membres du conseil supérieur de la magistrature"
 lang: "fr"
-version: "2018-09-05"
-source: "https://www.lexfind.ch/tolv/218459/fr"
+version: "2022-07-13"
+source: "https://www.lexfind.ch/tolv/219635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31055"
 format: "pdf"
 ---
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats ...
+rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 5 septembre 2018
+Dernières modifications au 13 juillet 2022
 
 Règlement concernant les
 indemnités allouées à divers
 magistrats du pouvoir judiciaire,
 aux membres du Tribunal arbitral
 et aux membres du conseil
-supérieur de la magistrature(3)
+supérieur de la magistrature
 (RIPJ)
 
 E 2 40.03
+
+(3)
 
 du 25 avril 2012
 (Entrée en vigueur : 1er juillet 2012)
@@ -65,29 +67,28 @@ par heure.
 a) pour l'étude des dossiers et la préparation des débats : 75 francs par heure;
 b) pour l'audience : 100 francs par heure.
 Art. 3
-
 Tribunal de protection de l’adulte et de l’enfant (2)
+Il est alloué aux juges suppléants du Tribunal de protection de l’adulte et de l’enfant (2) :
 Source SILGENEVE PUBLIC, 1
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats ...
-Il est alloué aux juges suppléants du Tribunal de protection de l’adulte et de l’enfant(2) :
+rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
 a) pour les audiences, délibération comprise :
 1° pour la première heure : 300 francs,
 2° par heure supplémentaire : 50 francs;
 b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
 Art. 4
 Tribunal des prud'hommes
-1 Les présidents et vice-présidents des 5 groupes professionnels perçoivent une indemnité forfaitaire,
-respectivement fixée à 1 300 francs et à 1 000 francs par année, pour leur activité de gestion de leur groupe.
+1 Les présidents et vice-présidents de groupe perçoivent une indemnité forfaitaire fixée à 2 000 francs par
+année, pour leur activité de gestion de leur groupe.(4)
 2 Le président des juges conciliateurs et des juges conciliateurs-assesseurs et son suppléant perçoivent une
-indemnité forfaitaire, respectivement fixée à 1 300 francs et 300 francs par année, pour leur activité de gestion
-du groupe.(3)
-3 Il est alloué aux présidents du Tribunal des prud'hommes :
+indemnité forfaitaire, respectivement fixée à 1 500 francs et 500 francs par année, pour leur activité de gestion
+du groupe.(4)
+3 Il est alloué aux présidents de tribunal :
 a) pour les audiences, délibération comprise :
-1° pour la première heure : 280 francs,
+1° pour la première heure : 300 francs,
 2° par heure supplémentaire : 50 francs;
-b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction de décisions : 140 francs par
-heure.(3)
+b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction de décisions : 150 francs par
+heure.(4)
 4 Il est alloué aux juges assesseurs du Tribunal des prud'hommes :
 a) pour les audiences :
 1° pour la première heure : 190 francs,
@@ -131,10 +132,10 @@ a) pour les audiences et les séances de délibération :
 b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction des décisions : 160 francs
 par heure.
 2 Il est alloué aux juges assesseurs de la Cour de justice :
+a) pour les audiences et les séances de délibération :
 Source SILGENEVE PUBLIC, 2
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats ...
-a) pour les audiences et les séances de délibération :
+rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
 1° pour la première heure : 200 francs,
 2° par heure supplémentaire : 30 francs;
 b) en cas d'étude du dossier de la cause lorsqu'ils ne sont pas chargés de la rédaction des décisions :
@@ -176,7 +177,7 @@ de rédaction sont indemnisées pro rata temporis.
 Art. 12
 Etat de frais
 1 Le juge ou le président transmet son état de frais au greffe de la juridiction concernée, dans la forme et le
-délai fixés par la juridiction et les services financiers du pouvoir judiciaire.(3)
+délai fixés par la juridiction et les services financiers du pouvoir judiciaire. (3)
 2 L'état de frais établi par le juge ou le président est vérifié et visé par le greffier de juridiction et le président ou
 le vice-président de la juridiction ou de la composition.(3)
 3 Sur décision du président ou du vice-président de la juridiction ou de la composition, les indemnités prévues
@@ -192,13 +193,11 @@ Art. 13
 Directives des juridictions
 1 Les juridictions peuvent adopter des directives d'application du présent règlement, qu'elles soumettent pour
 validation à la commission de gestion du pouvoir judiciaire.
-
+2 La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
+pouvoir judiciaire.
 Source SILGENEVE PUBLIC, 3
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats ...
-2 La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
-
-pouvoir judiciaire.
+rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
 Art. 14
 Clause abrogatoire
 Le règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, du 8 novembre 2000,
@@ -222,16 +221,18 @@ Intitulé
 
 E 2 40.03 R concernant les indemnités
 allouées à divers magistrats du
-pouvoir judiciaire, aux membres du
-Tribunal arbitral et aux membres du
-conseil supérieur de la magistrature
+pouvoir judiciaire, aux membres
+du Tribunal arbitral et aux
+membres du conseil supérieur
+de la magistrature
 Modifications :
 1. n. : 10A
-2. n.t. : rectification selon 7C/1, B 2 05 (3 (note),
-3 phr. 1)
+2. n.t. : rectification selon 7C/1, B 2 05
+(3 (note), 3 phr. 1)
 3. n. : (d. : 4/2-5 >> 4/3-6) 4/2;
-n.t. : intitulé du règlement, 4/5, 4/6, 12/1, 12/2,
-12/3, 12/4, 12/5
+n.t. : intitulé du règlement, 4/5, 4/6, 12/1,
+12/2, 12/3, 12/4, 12/5
+4. n.t. : 4/1, 4/2, 4/3
 
 Date
 d'adoption
@@ -252,5 +253,9 @@ vigueur
 29.08.2018
 
 05.09.2018
+
+06.07.2022
+
+13.07.2022
 
 Source SILGENEVE PUBLIC, 4
