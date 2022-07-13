@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220131/de/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220131-de-xml-1.xml"
+version: "2022-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220714/de/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220714-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 31. Januar 2022)
+(Stand am 14. Juli 2022)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -509,7 +509,7 @@ Anlage
 - p) soziale Anerkennung;
 - q) gemeinschaftliche Inhaberschaft an einschlägigen Rechten des geistigen Eigentums.
 
-Geltungsbereich am 31. Januar 2022
+Geltungsbereich am 14. Juli 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -521,6 +521,7 @@ Geltungsbereich am 31. Januar 2022
 | Argentinien* | 9. Dezember | 2016 | 9. März | 2017 |
 | Äthiopien | 16. November | 2012 B | 12. Oktober | 2014 |
 | Bahamas | 30. Dezember | 2021 B | 30. März | 2022 |
+| Bahrain | 22. Februar | 2022 B | 23. Mai | 2022 |
 | Belarus | 26. Juni | 2014 B | 12. Oktober | 2014 |
 | Belgien* | 9. August | 2016 | 7. November | 2016 |
 | Benin | 22. Januar | 2014 | 12. Oktober | 2014 |
@@ -583,6 +584,7 @@ Geltungsbereich am 31. Januar 2022
 | Malaysia | 5. November | 2018 | 3. November | 2019 |
 | Malediven | 1. Juli | 2019 B | 29. September | 2019 |
 | Malta | 1. Dezember | 2016 B | 1. März | 2017 |
+| Marokko | 22. April | 2022 | 21. Juli | 2022 |
 | Marshallinseln | 10. Oktober | 2014 B | 8. Januar | 2015 |
 | Mauretanien | 18. August | 2015 | 16. November | 2015 |
 | Mauritius | 17. Dezember | 2012 B | 12. Oktober | 2014 |
@@ -599,6 +601,7 @@ Geltungsbereich am 31. Januar 2022
 | Niederlande | 19. August | 2016 | 17. November | 2016 |
 | Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 19. August | 2016 | 17. November | 2016 |
 | Niger | 2. Juli | 2014 | 12. Oktober | 2014 |
+| Nigeria | 29. Juni | 2022 | 27. September | 2022 |
 | Norwegen | 1. Oktober | 2013 | 12. Oktober | 2014 |
 | Oman | 23. Juni | 2020 B | 21. September | 2020 |
 | Österreich | 20. Juli | 2018 | 18. Oktober | 2018 |
@@ -625,6 +628,7 @@ Geltungsbereich am 31. Januar 2022
 | Slowakei | 29. Dezember | 2015 B | 28. März | 2016 |
 | Spanien | 3. Juni | 2014 | 12. Oktober | 2014 |
 | St. Kitts und Nevis | 5. September | 2018 B | 4. Dezember | 2018 |
+| St. Lucia | 14. März | 2022 B | 12. Juni | 2022 |
 | Sudan | 7. Juli | 2014 | 12. Oktober | 2014 |
 | Syrien | 5. April | 2013 B | 12. Oktober | 2014 |
 | Südafrika | 10. Januar | 2013 | 12. Oktober | 2014 |
@@ -638,6 +642,7 @@ Geltungsbereich am 31. Januar 2022
 | Turkmenistan | 4. November | 2020 B | 2. Februar | 2021 |
 | Tuvalu | 28. August | 2018 B | 26. November | 2018 |
 | Uganda | 25. Juni | 2014 B | 12. Oktober | 2014 |
+| Ukraine | 15. Februar | 2022 | 16. Mai | 2022 |
 | Ungarn | 29. April | 2014 | 12. Oktober | 2014 |
 | Uruguay | 14. Juli | 2014 | 12. Oktober | 2014 |
 | Vanuatu | 1. Juli | 2014 | 12. Oktober | 2014 |

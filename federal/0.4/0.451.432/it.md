@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220131-it-xml-1.xml"
+version: "2022-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220714/it/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220714-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo di Nagoya<br>sull’accesso alle risorse genetiche e la giusta ed equ
 
 Concluso a Nagoya il 29 ottobre 2010<br>Approvato dall’Assemblea federale il 21 marzo 2014[^1]<br>Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014<br>Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 31 gennaio 2022)
+(Stato 14 luglio 2022)
 
 Le Parti del presente Protocollo,
 
@@ -503,7 +503,7 @@ Allegato
 - p) il riconoscimento sociale;
 - q) la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
-Campo d’applicazione il 31 gennaio 2022
+Campo d’applicazione il 14 luglio 2022
 
 | Stati partecipanti | Ratificazione Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -515,6 +515,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Argentina* | 9 dicembre | 2016 | 9 marzo | 2017 |
 | Austria | 20 luglio | 2018 | 18 ottobre | 2018 |
 | Bahamas | 30 dicembre | 2021 A | 30 marzo | 2022 |
+| Bahrein | 22 febbraio | 2022 A | 23 maggio | 2022 |
 | Belarus | 26 giugno | 2014 A | 12 ottobre | 2014 |
 | Belgio<sup>*</sup> | 9 agosto | 2016 | 7 novembre | 2016 |
 | Benin | 22 gennaio | 2014 | 12 ottobre | 2014 |
@@ -582,6 +583,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Malaysia | 5 novembre | 2018 | 3 novembre | 2019 |
 | Maldive | 1° luglio | 2019 A | 29 settembre | 2019 |
 | Malta | 1° dicembre | 2016 A | 1° marzo | 2017 |
+| Marocco | 22 aprile | 2022 | 21 luglio | 2022 |
 | Marshall, Isole | 10 ottobre | 2014 A | 8 gennaio | 2015 |
 | Mauritania | 18 agosto | 2015 | 16 novembre | 2015 |
 | Maurizio | 17 dicembre | 2012 A | 12 ottobre | 2014 |
@@ -596,6 +598,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Nepal | 28 dicembre | 2018 A | 28 marzo | 2019 |
 | Nicaragua | 12 giugno | 2020 A | 10 settembre | 2020 |
 | Niger | 2 luglio | 2014 | 12 ottobre | 2014 |
+| Nigeria | 29 giugno | 2022 | 27 settembre | 2022 |
 | Norvegia | 1° ottobre | 2013 | 12 ottobre | 2014 |
 | Oman | 23 giugno | 2020 A | 21 settembre | 2020 |
 | Paesi Bassi | 19 agosto | 2016 | 17 novembre | 2016 |
@@ -612,6 +615,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Saint Kitts e Nevis | 5 settembre | 2018 A | 4 dicembre | 2018 |
 | Salomone, Isole | 24 ottobre | 2019 A | 22 gennaio | 2020 |
 | Samoa | 20 maggio | 2014 A | 12 ottobre | 2014 |
+| Santa Lucia | 14 marzo | 2022 A | 12 giugno | 2022 |
 | São Tomé e Príncipe | 10 gennaio | 2017 A | 10 aprile | 2017 |
 | Seicelle | 20 aprile | 2012 | 12 ottobre | 2014 |
 | Senegal | 3 marzo | 2016 | 1° giugno | 2016 |
@@ -631,6 +635,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Tunisia | 27 agosto | 2021 | 25 novembre | 2021 |
 | Turkmenistan | 4 novembre | 2020 A | 2 febbraio | 2021 |
 | Tuvalu | 28 agosto | 2018 A | 26 novembre | 2018 |
+| Ucraina | 15 febbraio | 2022 | 16 maggio | 2022 |
 | Uganda | 25 giugno | 2014 A | 12 ottobre | 2014 |
 | Ungheria | 29 aprile | 2014 | 12 ottobre | 2014 |
 | Unione europea<sup>*</sup> | 16 maggio | 2014 | 12 ottobre | 2014 |
