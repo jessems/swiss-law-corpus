@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220131-fr-xml-1.xml"
+version: "2022-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220714/fr/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220714-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 juillet 2014
 
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 31 janvier 2022)
+(Etat le 14 juillet 2022)
 
 Les Parties au présent Protocole,
 
@@ -458,7 +458,7 @@ Aucune réserve ne peut être faite au présent Protocole.
 
 ###### Art. 35 Dénonciation
 
-<sup>1.</sup> A l’expiration d’un délai de deux ans à compter de la date d’entrée en vigueur du présent Protocole à l’égard d’une Partie, cette Partie peut dénoncer le présent Protocole par notification écrite au Dépositaire.
+<sup>1.</sup> À l’expiration d’un délai de deux ans à compter de la date d’entrée en vigueur du présent Protocole à l’égard d’une Partie, cette Partie peut dénoncer le présent Protocole par notification écrite au Dépositaire.
 
 <sup>2.</sup> Cette dénonciation prend effet à l’expiration d’un délai d’un an à compter de la date de sa réception par le Dépositaire, ou à toute date ultérieure qui pourra être spécifiée dans ladite notification.
 
@@ -509,7 +509,7 @@ Annexe
 - p) reconnaissance sociale;
 - q) copropriété et droits de propriété intellectuelle pertinents.
 
-Champ d’application le 31 janvier 2022
+Champ d’application le 14 juillet 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -523,6 +523,7 @@ Champ d’application le 31 janvier 2022
 | Argentine* | 9 décembre | 2016 | 9 mars | 2017 |
 | Autriche | 20 juillet | 2018 | 18 octobre | 2018 |
 | Bahamas | 30 décembre | 2021 A | 30 mars | 2022 |
+| Bahreïn | 22 février | 2022 A | 23 mai | 2022 |
 | Bélarus | 26 juin | 2014 A | 12 octobre | 2014 |
 | Belgique* | 9 août | 2016 | 7 novembre | 2016 |
 | Bénin | 22 janvier | 2014 | 12 octobre | 2014 |
@@ -588,6 +589,7 @@ Champ d’application le 31 janvier 2022
 | Malawi | 26 août | 2014 A | 24 novembre | 2014 |
 | Maldives | 1<sup>er</sup> juillet | 2019 A | 29 septembre | 2019 |
 | Malte | 1<sup>er</sup> décembre | 2016 A | 1<sup>er</sup> mars | 2017 |
+| Maroc | 22 avril | 2022 | 21 juillet | 2022 |
 | Maurice | 17 décembre | 2012 A | 12 octobre | 2014 |
 | Mauritanie | 18 août | 2015 | 16 novembre | 2015 |
 | Mexique | 16 mai | 2012 | 12 octobre | 2014 |
@@ -601,6 +603,7 @@ Champ d’application le 31 janvier 2022
 | Népal | 28 décembre | 2018 A | 28 mars | 2019 |
 | Nicaragua | 12 juin | 2020 A | 10 septembre | 2020 |
 | Niger | 2 juillet | 2014 | 12 octobre | 2014 |
+| Nigéria | 29 juin | 2022 | 27 septembre | 2022 |
 | Norvège | 1<sup>er</sup> octobre | 2013 | 12 octobre | 2014 |
 | Oman | 23 juin | 2020 A | 21 septembre | 2020 |
 | Ouganda | 25 juin | 2014 A | 12 octobre | 2014 |
@@ -620,6 +623,7 @@ Champ d’application le 31 janvier 2022
 | Royaume-Uni | 22 février | 2016 | 22 mai | 2016 |
 | Rwanda | 20 mars | 2012 | 12 octobre | 2014 |
 | Saint-Kitts-et-Nevis | 5 septembre | 2018 A | 4 décembre | 2018 |
+| Sainte-Lucie | 14 mars | 2022 A | 12 juin | 2022 |
 | Samoa | 20 mai | 2014 A | 12 octobre | 2014 |
 | Sao Tomé-et-Principe | 10 janvier | 2017 A | 10 avril | 2017 |
 | Sénégal | 3 mars | 2016 | 1<sup>er</sup> juin | 2016 |
@@ -639,6 +643,7 @@ Champ d’application le 31 janvier 2022
 | Tunisie | 27 août | 2021 | 25 novembre | 2021 |
 | Turkménistan | 4 novembre | 2020 A | 2 février | 2021 |
 | Tuvalu | 28 août | 2018 A | 26 novembre | 2018 |
+| Ukraine | 15 février | 2022 | 16 mai | 2022 |
 | Union européenne* | 16 mai | 2014 | 12 octobre | 2014 |
 | Uruguay | 14 juillet | 2014 | 12 octobre | 2014 |
 | Vanuatu | 1<sup>er</sup> juillet | 2014 | 12 octobre | 2014 |
