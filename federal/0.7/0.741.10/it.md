@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convenzione dell'8 novembre 1968 sulla circolazione stradale (con All.)"
 lang: "it"
-version: "2020-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20200519/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20200519-it-xml-1.xml"
+version: "2022-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220714/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220714-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sulla circolazione stradale
 
-Conclusa a Vienna l’8 novembre 1968
+Conclusa a Vienna l’8 novembre 1968<br>Approvata dall’Assemblea federale il 15 dicembre 1978[^1]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991<br>Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-Approvata dall’Assemblea federale il 15 dicembre 1978[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991
-
-Entrata in vigore per la Svizzera l’11 dicembre 1992
-
-(Stato 19 maggio 2020)
+(Stato 14 luglio 2022)
 
 Le Parti contraenti,
 
@@ -40,6 +34,8 @@ hanno convenuto le seguenti disposizioni:
 Ai fini dell’applicazione delle disposizioni della presente Convenzione, i termini sottoindicati avranno il significato che è loro attribuito nel presente articolo:
 
 - a) il termine «legislazione nazionale» di una Parte contraente indica l’insieme delle leggi e dei regolamenti nazionali o locali in vigore nel territorio di detta Parte contraente;
+- ab)[^2] il termine «sistema di guida autonoma» indica un dispositivo costituito da ele-menti hardware e software capace di assicurare senza soluzione di continuità il controllo dinamico di un veicolo;
+- ac)[^3] il termine «controllo dinamico» indica l’insieme delle funzioni operative e stra-tegiche eseguite in tempo reale necessarie allo spostamento del veicolo, in par-ticolare il controllo di marcia laterale e longitudinale del veicolo, il monitorag-gio della strada, le reazioni agli eventi nella circolazione stradale nonché la preparazione e la segnalazione di manovre;
 - b)
   un veicolo è detto in «circolazione internazionale» sul territorio di uno, Stato quando:
   - i) appartiene ad una persona fisica o giuridica che ha la propria residenza fuori di detto Stato,
@@ -47,14 +43,14 @@ Ai fini dell’applicazione delle disposizioni della presente Convenzione, i ter
   - iii) e vi è temporaneamente importato,
 - ogni Parte contraente restando, tuttavia, libera di rifiutare di considerare in per un periodo superiore ad un anno senza interruzione di rilievo, della quale «circolazione internazionale» ogni veicolo che sia rimasto sul suo territorio la Parte contraente può fissare la durata.
 - Un complesso di veicoli si dice in «circolazione internazionale» se almeno uno dei veicoli che lo compongono risponde alla definizione;
-- c)[^2] il termine «centro abitato» indica un’area che comprende degli edifici e le cui vie di accesso sono specificatamente indicate come tali, o che è definita in altro modo dalla legislazione nazionale;
-- [tab] ...[^3]
+- c)[^4] il termine «centro abitato» indica un’area che comprende degli edifici e le cui vie di accesso sono specificatamente indicate come tali, o che è definita in altro modo dalla legislazione nazionale;
+- [tab] ...[^5]
 - d) il termine «strada» indica tutta l’ampiezza di ogni area o via aperta alla circolazione pubblica;
 - e) il termine «carreggiata» indica la parte di strada normalmente destinata alla circolazione dei veicoli; una strada può comprendere più carreggiate nettamente separate l’una dall’altra, in particolare a mezzo di uno spartitraffico centrale o di una differenza di livello;
 - f) sulle carreggiate nelle quali sono riservate alla circolazione di determinati veicoli una corsia laterale o una pista oppure delle corsie laterali o delle piste, il termine «bordo della carreggiata» indica, per gli altri utenti della strada, il bordo della restante carreggiata;
 - g) il termine «corsia» indica una qualsiasi delle suddivisioni longitudinali, delimitate o no da segnaletica stradale orizzontale, ma aventi larghezza sufficiente per consentire lo scorrimento di una fila di autoveicoli diversi dai motocicli, nelle quali può esser suddivisa la carreggiata;
-- [tab] g<sup>bis</sup>)[^4] il termine «corsia per velocipedi» indica la parte di carreggiata riservata ai velocipedi. Una corsia per velocipedi è delimitata dalla restante carreggiata da segnaletica stradale orizzontale;
-- [tab] g<sup>ter</sup>)[^5] il termine «pista per velocipedi» indica una strada indipendente o la parte di strada riservata ai ciclisti e contrassegnata da appositi segnali stradali. Una pista per velocipedi è delimitata dalle altre strade o dalle altre parti della medesima strada da dotazioni infrastrutturali;
+- [tab] g<sup>bis</sup>)[^6] il termine «corsia per velocipedi» indica la parte di carreggiata riservata ai velocipedi. Una corsia per velocipedi è delimitata dalla restante carreggiata da segnaletica stradale orizzontale;
+- [tab] g<sup>ter</sup>)[^7] il termine «pista per velocipedi» indica una strada indipendente o la parte di strada riservata ai ciclisti e contrassegnata da appositi segnali stradali. Una pista per velocipedi è delimitata dalle altre strade o dalle altre parti della medesima strada da dotazioni infrastrutturali;
 - h) il termine «intersezione» indica ogni incrocio a livello, confluenza o biforcazione di strade, comprese le piazze formate da tali incroci, confluenze o biforcazioni;
 - i) il termine «passaggio a livello» indica ogni incrocio a livello tra una strada ed una linea ferroviaria o tranviaria a piattaforma indipendente;
 - j)
@@ -68,8 +64,8 @@ Ai fini dell’applicazione delle disposizioni della presente Convenzione, i ter
   - ii) «in sosta», allorché è immobilizzato per un motivo diverso dalla necessità di evitare una collisione con un altro utente della strada o di un ostacolo o di obbedire alle prescrizioni delle norme sulla circolazione, e allorché la sua immobilizzazione non si limita al tempo necessario per prendere o depositare delle persone o delle cose.
 - Le Parti contraenti potranno, tuttavia, considerare come «fermi» i veicoli immobilizzati nelle condizioni previste al punto ii) sopraindicato se la durata della immobilizzazione non supera il limite di tempo fissato dalla legislazione nazionale e potranno considerare come «in sosta» i veicoli immobilizzati nelle condizioni previste al punto i) sopraindicato se la durata dell’immobilizzazione supera il limite di tempo fissato dalla legislazione nazionale;
 - l) il termine «velocipede» indica ogni veicolo che ha almeno due ruote e che è mosso esclusivamente dall’energia muscolare delle persone che si trovano su tale veicolo, in particolare a mezzo di pedali o manovelle;
-- m) il termine «ciclomotore» indica ogni veicolo a due o tre ruote provvisto di un motore termico di propulsione avente cilindrata non superiore a 50 cm<sup>3</sup> (3,05 pollici cubici) ed il cui limite di velocità, per costruzione, non supera 50 km (30 miglia) all’ora. Le Parti contraenti possono, tuttavia, non considerare come ciclomotori, nei confronti della propria legislazione nazionale, i veicoli che non hanno le caratteristiche dei velocipedi per quanto riguarda le loro possibilità di impiego, in particolare la caratteristica di poter essere azionati a mezzo di pedali, o la cui velocità massima, per costruzione, la massa[^6] o alcune caratteristiche del motore superino certi limiti prescritti. Nulla nella presente definizione potrà essere interpretato come impedimento per le Parti contraenti di assimilare completamente i ciclomotori ai velocipedi per l’applicazione delle prescrizioni della loro legislazione nazionale sulla circolazione stradale;
-- n)[^7] il termine «motociclo» indica ogni veicolo a due ruote, con o senza carrozzetta, provvisto di un motore di propulsione. Le Parti contraenti possono, nella loro legislazione nazionale, assimilare ai motocicli i veicoli a tre ruote la cui massa a vuoto non superi 400 Kg (900 libbre). Il termine «motociclo» non comprende i ciclomotori, tuttavia le Parti contraenti possono, a condizione di fare una dichiarazione a tal fine, conformemente al paragrafo 2 dell’articolo 54 della presente Convenzione, assimilare i ciclomotori ai motocicli per l’applicazione della Convenzione;
+- m) il termine «ciclomotore» indica ogni veicolo a due o tre ruote provvisto di un motore termico di propulsione avente cilindrata non superiore a 50 cm<sup>3</sup> (3,05 pollici cubici) ed il cui limite di velocità, per costruzione, non supera 50 km (30 miglia) all’ora. Le Parti contraenti possono, tuttavia, non considerare come ciclomotori, nei confronti della propria legislazione nazionale, i veicoli che non hanno le caratteristiche dei velocipedi per quanto riguarda le loro possibilità di impiego, in particolare la caratteristica di poter essere azionati a mezzo di pedali, o la cui velocità massima, per costruzione, la massa[^8] o alcune caratteristiche del motore superino certi limiti prescritti. Nulla nella presente definizione potrà essere interpretato come impedimento per le Parti contraenti di assimilare completamente i ciclomotori ai velocipedi per l’applicazione delle prescrizioni della loro legislazione nazionale sulla circolazione stradale;
+- n)[^9] il termine «motociclo» indica ogni veicolo a due ruote, con o senza carrozzetta, provvisto di un motore di propulsione. Le Parti contraenti possono, nella loro legislazione nazionale, assimilare ai motocicli i veicoli a tre ruote la cui massa a vuoto non superi 400 Kg (900 libbre). Il termine «motociclo» non comprende i ciclomotori, tuttavia le Parti contraenti possono, a condizione di fare una dichiarazione a tal fine, conformemente al paragrafo 2 dell’articolo 54 della presente Convenzione, assimilare i ciclomotori ai motocicli per l’applicazione della Convenzione;
 - o) il termine «veicolo a motore» indica ogni veicolo provvisto di un motore di propulsione che circoli su strada con mezzi propri, ad eccezione dei ciclomotori sul territorio delle Parti contraenti che non li hanno assimilati ai motocicli e ad eccezione dei veicoli che si muovono su rotaie;
 - p) il termine «autoveicolo» indica i veicoli a motore destinati normalmente al trasporto su strada di persone o di cose o alla trazione su strada di veicoli adibiti al trasporto di persone o di cose. Questo termine comprende i filoveicoli cioè i veicoli adibiti al trasporto di persone o di cose. Questo termine comprende i filoveicoli, cioè i veicoli collegati ad una linea elettrica e non circolanti su rotaie. Non comprende i veicoli, come i trattori agricoli, la cui utilizzazione per il trasporto su strada di persone o di cose oppure la trazione su strada di veicoli adibiti al trasporto di persone o di cose è solamente accessoria;
 - q) il termine «rimorchio» indica ogni veicolo destinato ad essere trainato da un veicolo a motore; questo termine comprende i semirimorchi;
@@ -83,7 +79,7 @@ Ai fini dell’applicazione delle disposizioni della presente Convenzione, i ter
 - y) il termine «massa a pieno carico» indica la massa effettiva del veicolo quando è caricato, con equipaggio e passeggeri a bordo;
 - z) i termini «senso di circolazione» e «corrispondente al senso di circolazione» indicano la destra allorché, secondo la legislazione nazionale, il conducente di un veicolo deve incrociare un altro veicolo lasciandolo alla sua sinistra; essi indicano la sinistra nel caso contrario;
 - aa) l’obbligo per il conducente di un veicolo di «cedere il passaggio» ad altri veicoli significa che detto conducente non deve continuare la marcia o la manovra oppure riprenderla se ciò può costringere i conducenti di altri veicoli a modificare bruscamente la direzione o la velocità dei loro veicoli;
-- [tab] ...[^8]
+- [tab] ...[^10]
 
 ###### Art. 2 Allegati alla Convenzione
 
@@ -115,15 +111,15 @@ L’allegato 7: patente internazionale di guida; sono parte integrante della pre
 
 <sup>3.</sup> Con riserva delle deroghe previste nell’allegato 1 alla presente Convenzione, le Parti contraenti saranno tenute ad ammettere in circolazione internazionale sul loro territorio gli autoveicoli ed i rimorchi che soddisfano alle condizioni definite dal capitolo III della presente Convenzione ed i cui conducenti soddisfano alle condizioni definite dal capitolo IV; esse saranno tenute anche a riconoscere i certificati di immatricolazione rilasciati in conformità con le disposizioni del capitolo III come attestanti, fino a prova contraria, che i veicoli che ne sono oggetto soddisfano alle condizioni definite nel suddetto capitolo III.
 
-<sup>4.</sup> Saranno considerate conformi allo scopo della presente Convenzione le misure che le Parti contraenti hanno preso o prenderanno, sia unilateralmente sia a mezzo di accordi bilaterali o multilaterali, per ammettere in circolazione internazionale sul loro territorio degli autoveicoli o dei rimorchi che non soddisfano a tutte le condizioni definite nel capitolo III della presente Convenzione e per riconoscere, al di fuori dei casi previsti nel capitolo IV, la validità sul loro territorio di permessi rilasciati da un’altra Parte contraente.[^9]
+<sup>4.</sup> Saranno considerate conformi allo scopo della presente Convenzione le misure che le Parti contraenti hanno preso o prenderanno, sia unilateralmente sia a mezzo di accordi bilaterali o multilaterali, per ammettere in circolazione internazionale sul loro territorio degli autoveicoli o dei rimorchi che non soddisfano a tutte le condizioni definite nel capitolo III della presente Convenzione e per riconoscere, al di fuori dei casi previsti nel capitolo IV, la validità sul loro territorio di permessi rilasciati da un’altra Parte contraente.[^11]
 
 <sup>5.</sup> Le Parti contraenti saranno tenute ad ammettere in circolazione internazionale sul loro territorio i velocipedi ed i ciclomotori che soddisfano alle condizioni tecniche definite al Capitolo V della presente Convenzione ed il cui conducente ha la propria residenza abituale sul territorio dì un’altra Parte contraente. Nessuna Parte contraente potrà esigere che i conducenti di velocipedi o di ciclomotori in circolazione internazionale siano titolari di un permesso di guida; tuttavia, le Parti contraenti che, in conformità con il paragrafo 2 dell’articolo 54 della presente Convenzione, avranno fatto una dichiarazione per assimilare i ciclomotori ai motocicli potranno esigere un permesso di guida dai conducenti di ciclomotori in circolazione internazionale.
 
-5<sup>bis</sup>.  Le Parti contraenti adottano le misure necessarie affinché l’insegnamento della sicurezza stradale sia assicurato nelle scuole, a tutti i livelli, in maniera sistematica e continua.[^10]
+5<sup>bis</sup>.  Le Parti contraenti adottano le misure necessarie affinché l’insegnamento della sicurezza stradale sia assicurato nelle scuole, a tutti i livelli, in maniera sistematica e continua.[^12]
 
-5<sup>ter</sup>.  Qualora i corsi di guida per principianti siano impartiti da istituti professionali per l’insegnamento della guida, le legislazioni nazionali devono stabilire requisiti minimi per i precedenti e le qualifiche del personale incaricato di impartire i corsi sopraccitati.[^11]
+5<sup>ter</sup>.  Qualora i corsi di guida per principianti siano impartiti da istituti professionali per l’insegnamento della guida, le legislazioni nazionali devono stabilire requisiti minimi per i precedenti e le qualifiche del personale incaricato di impartire i corsi sopraccitati.[^13]
 
-<sup>6.</sup> Le Parti contraenti si impegnano a comunicare a ogni Parte contraente che ne farà richiesta le informazioni necessarie per stabilire l’identità della persona al nome della quale un veicolo a motore o un rimorchio trainato da tale veicolo è immatricolato nel loro territorio, allorché la domanda presentata indica che, sul territorio della Parte contraente che ha avanzato la richiesta, tale veicolo è stato coinvolto in un incidente oppure che il conducente del veicolo ha commesso un’infrazione grave del codice stradale punibile con sanzioni importanti o con il ritiro della patente di guida.[^12]
+<sup>6.</sup> Le Parti contraenti si impegnano a comunicare a ogni Parte contraente che ne farà richiesta le informazioni necessarie per stabilire l’identità della persona al nome della quale un veicolo a motore o un rimorchio trainato da tale veicolo è immatricolato nel loro territorio, allorché la domanda presentata indica che, sul territorio della Parte contraente che ha avanzato la richiesta, tale veicolo è stato coinvolto in un incidente oppure che il conducente del veicolo ha commesso un’infrazione grave del codice stradale punibile con sanzioni importanti o con il ritiro della patente di guida.[^14]
 
 <sup>7.</sup> Saranno considerate conformi allo scopo della presente Convenzione le misure che le Parti contraenti hanno preso o prenderanno sia unilateralmente, sia a mezzo di accordi bilaterali o multilaterali, per facilitare la circolazione stradale internazionale con la semplificazione delle formalità doganali, di polizia e sanitarie e delle altre simili formalità, nonché le misure prese per far coincidere le competenze e gli orari di apertura degli uffici e dei posti doganali in uno stesso posto di frontiera.
 
@@ -131,16 +127,16 @@ L’allegato 7: patente internazionale di guida; sono parte integrante della pre
 
 ###### Art. 4 Segnaletica
 
-Le Parti contraenti alla presente Convenzione che non siano Parti contraenti alla Convenzione sulla segnaletica stradale[^13] aperta alla firma a Vienna lo stesso giorno della presente Convenzione si impegnano a fare in modo:
+Le Parti contraenti alla presente Convenzione che non siano Parti contraenti alla Convenzione sulla segnaletica stradale[^15] aperta alla firma a Vienna lo stesso giorno della presente Convenzione si impegnano a fare in modo:
 
-- a)[^14] che tutti i segnali stradali, i segnali luminosi della circolazione e i segni sulla carreggiata installati nel loro territorio costituiscano un sistema coerente e siano concepiti e installati in maniera da essere facilmente riconoscibili;
+- a)[^16] che tutti i segnali stradali, i segnali luminosi della circolazione e i segni sulla carreggiata installati nel loro territorio costituiscano un sistema coerente e siano concepiti e installati in maniera da essere facilmente riconoscibili;
 - b) che il numero dei tipi di segnali sia limitato e che i segnali siano installati soltanto nei punti in cui la loro presenza sia ritenuta utile;
 - c) che i segnali di pericolo siano installati ad una distanza sufficiente dagli ostacoli per avvertire efficacemente gli utenti della loro presenza;
 - d)
   ed a fare in modo che sia proibito:
   - i) far figurare su di un segnale, sul suo supporto o su ogni altra installazione che serve a regolare il traffico qualsiasi cosa che non si riferisca all’oggetto di detto segnale o di detta installazione; tuttavia, allorché le Parti contraenti o le loro parti costitutive autorizzano un’associazione non avente scopo di lucro ad installare i segnali di indicazione esse possono consentire che l’emblema di tale associazione figuri sul segnale o sul suo rapporto, purché ciò non renda più difficoltosa la comprensione del segnale;
   - ii) installare pannelli, cartelli, segni o installazioni che rischino sia di essere confusi con dei segnali o con altre installazioni che servono a regolare la circolazione, sia di ridurne la visibilità o l’efficacia, sia di abbagliare gli utenti della strada o di distrarre la loro attenzione in maniera pericolosa per la sicurezza della circolazione;
-  - iii)[^15] installare su marciapiedi e banchine dispositivi o apparecchiature che possano disturbare inutilmente la circolazione dei pedoni, in particolare anziani e invalidi.
+  - iii)[^17] installare su marciapiedi e banchine dispositivi o apparecchiature che possano disturbare inutilmente la circolazione dei pedoni, in particolare anziani e invalidi.
 
 # Capitolo II: Norme applicabili alla circolazione stradale
 
@@ -162,7 +158,7 @@ Si raccomanda che le legislazioni nazionali prevedano che siano in particolare c
 
 - a) il braccio alzato verticalmente; questo gesto significa «attenzione, arresto» per tutti gli utenti della strada, tranne che per i conducenti che non potrebbero più arrestarsi in condizioni sufficienti di sicurezza; inoltre, se questo gesto è compiuto ad un’intersezione, non impone l’arresto ai conducenti che si siano già immessi nell’intersezione;
 - b) il braccio o le braccia tese orizzontalmente; questo gesto significa «arresto» per tutti gli utenti della strada che vengono, qualunque sia il loro senso di marcia, da direzioni intersecanti quella che è indicata dal braccio o dalle braccia tese; dopo aver compiuto questo gesto, l’agente preposto alla circolazione potrà abbassare il braccio o le braccia; per i conducenti che si trovano di fronte all’agente o dietro di lui questo gesto significa ugualmente «arresto»;
-- c) l’oscillazione di una luce rossa; questo gesto significa «arresto» per gli utenti della strada verso i quali è diretta la luce.[^16]
+- c) l’oscillazione di una luce rossa; questo gesto significa «arresto» per gli utenti della strada verso i quali è diretta la luce.[^18]
 
 <sup>4.</sup> I segnali degli agenti preposti alla circolazione prevalgono sulle prescrizioni indicate dai segnali luminosi della circolazione o dai segni sulla carreggiata, nonché sulle norme di circolazione.
 
@@ -170,45 +166,45 @@ Si raccomanda che le legislazioni nazionali prevedano che siano in particolare c
 
 <sup>1.</sup> Gli utenti della strada debbono evitare ogni comportamento che possa costituire un pericolo o un ostacolo per la circolazione, mettere in pericolo le persone o provocare un danno alle proprietà pubbliche o private.
 
-<sup>2.</sup> Si raccomanda che le legislazioni nazionali prevedano che gli utenti della strada debbano evitare di disturbare la circolazione o di rischiare di renderla pericolosa gettando, deponendo o abbandonando sulla strada oggetti o materiali o creando qualche altro ostacolo sulla strada. Gli utenti della strada che non hanno potuto evitare di creare un ostacolo o un pericolo debbono prendere le misure necessarie per rimuoverlo al più presto possibile e se non possono rimuoverlo immediatamente, per segnalarlo agli altri utenti della strada.[^17]
+<sup>2.</sup> Si raccomanda che le legislazioni nazionali prevedano che gli utenti della strada debbano evitare di disturbare la circolazione o di rischiare di renderla pericolosa gettando, deponendo o abbandonando sulla strada oggetti o materiali o creando qualche altro ostacolo sulla strada. Gli utenti della strada che non hanno potuto evitare di creare un ostacolo o un pericolo debbono prendere le misure necessarie per rimuoverlo al più presto possibile e se non possono rimuoverlo immediatamente, per segnalarlo agli altri utenti della strada.[^19]
 
-<sup>3.</sup> I conducenti devono dimostrare maggiore prudenza nei confronti delle categorie di utenti più vulnerabili quali i pedoni e i ciclisti, in particolare i bambini, gli anziani e gli invalidi.[^18]
+<sup>3.</sup> I conducenti devono dimostrare maggiore prudenza nei confronti delle categorie di utenti più vulnerabili quali i pedoni e i ciclisti, in particolare i bambini, gli anziani e gli invalidi.[^20]
 
-<sup>4.</sup> I conducenti devono fare in modo che il proprio veicolo non incomodi gli utenti della strada e i rivieraschi, dando luogo, per esempio, a rumori, polvere e fumo altrimenti evitabili.[^19]
+<sup>4.</sup> I conducenti devono fare in modo che il proprio veicolo non incomodi gli utenti della strada e i rivieraschi, dando luogo, per esempio, a rumori, polvere e fumo altrimenti evitabili.[^21]
 
-<sup>5.</sup> L’uso di una cintura di sicurezza è obbligatorio per i conducenti e i passeggeri che occupino sedili che ne siano dotati, salvo nei casi eccettuati dalla legislazione nazionale.[^20]
+<sup>5.</sup> L’uso di una cintura di sicurezza è obbligatorio per i conducenti e i passeggeri che occupino sedili che ne siano dotati, salvo nei casi eccettuati dalla legislazione nazionale.[^22]
 
-...[^21]
+...[^23]
 
 ###### Art. 8 Conducenti
 
 <sup>1.</sup> Ogni veicolo in movimento o ogni complesso di veicoli in movimento deve avere un conducente.
 
-<sup>2.</sup> Si raccomanda che le legislazioni nazionali prevedano che gli animali da carico, gli animali da traino o da sella e, salvo eventualmente nelle zone particolarmente segnalate all’entrata, il bestiame isolato o in greggi debbano avere un conducente.[^22]
+<sup>2.</sup> Si raccomanda che le legislazioni nazionali prevedano che gli animali da carico, gli animali da traino o da sella e, salvo eventualmente nelle zone particolarmente segnalate all’entrata, il bestiame isolato o in greggi debbano avere un conducente.[^24]
 
 <sup>3.</sup> Ogni conducente deve possedere le qualità fisiche e psichiche necessarie ad essere in stato fisico e mentale atto a condurre.
 
 <sup>4.</sup> Ogni conducente di veicolo a motore deve avere le cognizioni e l’abilità necessarie per la guida del veicolo; questa disposizione non è tuttavia di ostacolo al l’apprendimento della guida secondo la legislazione nazionale.
 
-<sup>5.</sup> Ogni conducente deve avere costantemente il controllo del proprio veicolo o deve poter guidare i propri animali.[^23]
+<sup>5.</sup> Ogni conducente deve avere costantemente il controllo del proprio veicolo o deve poter guidare i propri animali.[^25]
 
-...[^24]
+...[^26]
 
-5<sup>bis</sup>. I sistemi di bordo che influiscono sulla guida del veicolo sono considerati conformi al paragrafo 5 del presente articolo e al primo paragrafo dell’articolo 13 se sono conformi alle disposizioni in materia di costruzione, montaggio e utilizzo previste negli strumenti giuridici internazionali riguardanti i veicoli a ruote e gli equipaggiamenti e componenti montati e/o utilizzati sugli stessi.[^25]
+5<sup>bis</sup>. I sistemi di bordo che influiscono sulla guida del veicolo sono considerati conformi al paragrafo 5 del presente articolo e al primo paragrafo dell’articolo 13 se sono conformi alle disposizioni in materia di costruzione, montaggio e utilizzo previste negli strumenti giuridici internazionali riguardanti i veicoli a ruote e gli equipaggiamenti e componenti montati e/o utilizzati sugli stessi.[^27]
 
-I sistemi di bordo che influiscono sulla guida del veicolo e non conformi alle disposizioni in materia di costruzione, montaggio e utilizzo summenzionate sono considerati conformi al paragrafo 5 del presente articolo e al primo paragrafo dell’articolo 13 se possono essere neutralizzati o disattivati dal conducente.[^26]
+I sistemi di bordo che influiscono sulla guida del veicolo e non conformi alle disposizioni in materia di costruzione, montaggio e utilizzo summenzionate sono considerati conformi al paragrafo 5 del presente articolo e al primo paragrafo dell’articolo 13 se possono essere neutralizzati o disattivati dal conducente.[^28]
 
-<sup>6.</sup> Il conducente di un veicolo deve astenersi da qualsiasi attività diversa dalla guida. La legislazione nazionale dovrebbe prescrivere delle norme sull’utilizzo dei telefoni da parte dei conducenti di veicoli. La legislazione deve in ogni caso vietare al conducente di un veicolo a motore o di un ciclomotore di utilizzare, mentre il veicolo è in movimento, un telefono senza auricolare o viva voce.[^27]
+<sup>6.</sup> Il conducente di un veicolo deve astenersi da qualsiasi attività diversa dalla guida. La legislazione nazionale dovrebbe prescrivere delle norme sull’utilizzo dei telefoni da parte dei conducenti di veicoli. La legislazione deve in ogni caso vietare al conducente di un veicolo a motore o di un ciclomotore di utilizzare, mentre il veicolo è in movimento, un telefono senza auricolare o viva voce.[^29]
 
-###### Art. 9[^28] Greggi
+###### Art. 9[^30] Greggi
 
 Si raccomanda che le legislazioni nazionali prevedano che, salvo deroghe accordate per facilitare le migrazioni, i greggi siano suddivisi in gruppi di lunghezza moderata e separati gli uni dagli altri da intervalli sufficientemente distanziati per la convenienza della circolazione.
 
-###### Art. 10 Posizione sulla carreggiata[^29]
+###### Art. 10 Posizione sulla carreggiata[^31]
 
 <sup>1.</sup> Il senso della circolazione deve essere lo stesso su tutte le strade di uno Stato, tranne, se del caso, sulle strade che servono esclusivamente o in via principale il transito fra altri due Stati.
 
-...[^30]
+...[^32]
 
 <sup>2.</sup> Gli animali circolanti sulla carreggiata debbono essere mantenuti il più possibile presso il bordo della carreggiata corrispondente al senso della circolazione.
 
@@ -219,13 +215,13 @@ Si raccomanda che le legislazioni nazionali prevedano che, salvo deroghe accorda
 - 5. a) Sulle carreggiate in cui la circolazione avviene nei due sensi e che comportano almeno quattro corsie, nessun conducente deve occupare le corsie situate completamente sulla metà della carreggiata opposta al lato corrispondente al senso della circolazione.
 - b) Sulle carreggiate in cui la circolazione avviene nei due sensi e che comportano tre corsie, nessun conducente deve occupare la corsia situata al bordo della carreggiata opposto a quello corrispondente al senso della circolazione.
 
-<sup>6.</sup> Senza pregiudizio delle disposizioni dell’articolo 11, se un’apposita corsia supplementare è segnalata, ogni conducente di un veicolo che procede lentamente deve utilizzare tale corsia.[^31]
+<sup>6.</sup> Senza pregiudizio delle disposizioni dell’articolo 11, se un’apposita corsia supplementare è segnalata, ogni conducente di un veicolo che procede lentamente deve utilizzare tale corsia.[^33]
 
 ###### Art. 11 Sorpasso e circolazione in file
 
 - 1. a) Il sorpasso deve essere fatto dal lato opposto a quello corrispondente al senso della circolazione.
 - b) Tuttavia, il sorpasso deve essere fatto dal lato corrispondente al senso della circolazione nel caso in cui il conducente da sorpassare, dopo aver indicato la propria intenzione di dirigersi dal lato opposto a quello corrispondente al senso della circolazione, ha portato il proprio veicolo o i propri animali verso quel lato della carreggiata allo scopo sia di voltare da quel lato per percorrere un’altra strada o per entrare in una proprietà fiancheggiante la strada, sia di fermarsi da quel lato.
-- c)[^32] La legislazione nazionale può autorizzare i ciclisti e i ciclomotoristi a sorpassare i veicoli immobilizzati o i veicoli che circolano lentamente, diversi dai velocipedi e dai ciclomotori, dal lato corrispondente al senso di circolazione, a condizione che vi sia uno spazio sufficiente.
+- c)[^34] La legislazione nazionale può autorizzare i ciclisti e i ciclomotoristi a sorpassare i veicoli immobilizzati o i veicoli che circolano lentamente, diversi dai velocipedi e dai ciclomotori, dal lato corrispondente al senso di circolazione, a condizione che vi sia uno spazio sufficiente.
 
 <sup>2.</sup>
 
@@ -233,7 +229,7 @@ Prima di sorpassare, ogni conducente deve, senza pregiudizio delle disposizioni 
 
 - a) che nessun conducente che lo segue abbia iniziato una manovra per sorpassarlo;
 - b) che il conducente che lo precede sulla stessa corsia non abbia segnalato la propria intenzione di sorpassare un terzo conducente;
-- c)[^33] che possa farlo senza mettere in pericolo o intralciare la circolazione proveniente in senso inverso assicurandosi, in particolar modo, che la corsia che egli sta per percorrere è libera per una distanza sufficiente e che la velocità relativa dei due veicoli permetta di effettuare il sorpasso in un tempo sufficientemente breve;
+- c)[^35] che possa farlo senza mettere in pericolo o intralciare la circolazione proveniente in senso inverso assicurandosi, in particolar modo, che la corsia che egli sta per percorrere è libera per una distanza sufficiente e che la velocità relativa dei due veicoli permetta di effettuare il sorpasso in un tempo sufficientemente breve;
 - d) e che, salvo il caso che egli percorra una strada vietata alla circolazione in senso inverso, egli potrà, senza inconveniente per l’utente o gli utenti della strada sorpassati, riprendere la posizione prescritta al paragrafo 3 dell’articolo 10 della presente Convenzione.
 
 <sup>3.</sup> Conformemente alle disposizioni del paragrafo 2 del presente articolo, è in particolare proibito sulle carreggiate a doppio senso di circolazione il sorpasso in prossimità di un dosso e, allorché la visibilità è insufficiente, nelle curve, a meno che non esistano in quei punti delle corsie delimitate da segni longitudinali sulla carreggiata ed il sorpasso si effettui senza uscire da quelle corsie che i segni sulla carreggiata vietano alla circolazione proveniente in senso inverso.
@@ -241,14 +237,14 @@ Prima di sorpassare, ogni conducente deve, senza pregiudizio delle disposizioni 
 <sup>4.</sup> Durante il sorpasso, ogni conducente deve discostarsi dall’utente o dagli utenti della strada sorpassati in modo da lasciare libera una distanza laterale sufficiente.
 
 - 5. a) Sulle carreggiate aventi almeno due corsie riservate alla circolazione nel senso da lui seguito, un conducente che sia costretto ad intraprendere una nuova manovra di sorpasso appena o poco dopo aver ripreso la posizione prescritta dal paragrafo 3 dell’articolo 10 della presente Convenzione può, per effettuare questa manovra e a condizione di assicurarsi che ciò non porti un intralcio ai conducenti di veicoli più rapidi che sopravvengono dietro il suo, restare sulla corsia che ha occupato per il primo sorpasso.
-- b)[^34] Le Parti contraenti, o le loro parti costitutive possono, tuttavia, non rendere applicabili le disposizioni del presente paragrafo ai conducenti di velocipedi, di ciclomotori, di motocicli e di veicoli che non sono autoveicoli ai sensi della presente Convenzione, nonché ai conducenti di autoveicoli la cui massa massima autorizzata superi 3500 Kg (7700 libbre) e la cui velocità per costruzione non possa superare 40 km/h (25 miglia).
+- b)[^36] Le Parti contraenti, o le loro parti costitutive possono, tuttavia, non rendere applicabili le disposizioni del presente paragrafo ai conducenti di velocipedi, di ciclomotori, di motocicli e di veicoli che non sono autoveicoli ai sensi della presente Convenzione, nonché ai conducenti di autoveicoli la cui massa massima autorizzata superi 3500 Kg (7700 libbre) e la cui velocità per costruzione non possa superare 40 km/h (25 miglia).
 
 <sup>6.</sup>
 
 Allorché le disposizioni del paragrafo 5 a del presente articolo sono applicabili e la densità della circolazione è tale che i veicoli, non soltanto occupano tutta la larghezza della carreggiata riservata al loro senso di circolazione, ma circolano altresì ad una velocità che dipende dalla velocità del veicolo che li precede nella fila:
 
 - a) senza pregiudizio delle disposizioni del paragrafo 9 del presente articolo, il fatto che i veicoli di una fila circolino più velocemente di quelli di un’altra fila non è considerato sorpasso ai sensi del presente articolo;
-- b)[^35] un conducente che non si trovi sulla corsia più prossima al bordo della carreggiata corrispondente al senso della circolazione deve cambiare fila soltanto per prepararsi a svoltare a destra o a sinistra o a sostare, con riserva dei cambiamenti di corsia operati dai conducenti conformemente alla legislazione nazionale che risultasse dall’applicazione delle disposizioni del paragrafo 5b del presente articolo.
+- b)[^37] un conducente che non si trovi sulla corsia più prossima al bordo della carreggiata corrispondente al senso della circolazione deve cambiare fila soltanto per prepararsi a svoltare a destra o a sinistra o a sostare, con riserva dei cambiamenti di corsia operati dai conducenti conformemente alla legislazione nazionale che risultasse dall’applicazione delle disposizioni del paragrafo 5b del presente articolo.
 
 <sup>7.</sup> Nella circolazione in fila descritta ai paragrafi 5 e 6 del presente articolo, è vietato ai conducenti, allorché le corsie sono delimitate sulla carreggiata da segni longitudinali, circolare a cavallo di tali segni.
 
@@ -261,7 +257,7 @@ Senza pregiudizio delle disposizioni del paragrafo 2 del presente articolo e di 
   - i) nel caso previsto al paragrafo 1b del presente articolo,
   - ii) nel caso in cui la strada in cui ha luogo il sorpasso gode della precedenza all’intersezione,
   - iii) nel caso in cui la circolazione è regolata all’intersezione da un agente della circolazione o da segnali luminosi di circolazione;
-- b)[^36] immediatamente prima o su dei passaggi a livello non provvisti di barriere o di semibarriere; le Parti contraenti o le loro Parti costitutive potranno, tuttavia, permettere un sorpasso ai passaggi a livello in cui la circolazione stradale è regolata da segnali luminosi di circolazione comportanti un segnale positivo che dà ai veicoli l’autorizzazione a procedere.
+- b)[^38] immediatamente prima o su dei passaggi a livello non provvisti di barriere o di semibarriere; le Parti contraenti o le loro Parti costitutive potranno, tuttavia, permettere un sorpasso ai passaggi a livello in cui la circolazione stradale è regolata da segnali luminosi di circolazione comportanti un segnale positivo che dà ai veicoli l’autorizzazione a procedere.
 
 <sup>9.</sup> Un veicolo non deve sorpassare un altro veicolo che si avvicina ad un passaggio pedonale, delimitato da segni sulla carreggiata o segnalato come tale, o che è fermo immediatamente prima di questo passaggio, se non a velocità sufficientemente ridotta per potersi arrestare immediatamente se un pedone si trova sul passaggio. Nessuna disposizione del presente paragrafo dovrà essere interpretata come un impedimento per le Parti contraenti o per le loro parti costitutive a vietare il sorpasso a partire da una certa distanza da un passaggio pedonale o ad imporre delle prescrizioni più severe al conducente di un veicolo che intende sorpassare un altro veicolo fermo immediatamente prima del passaggio.
 
@@ -271,17 +267,17 @@ Senza pregiudizio delle disposizioni del paragrafo 2 del presente articolo e di 
   - i) autorizzare i veicoli che circolano su di una corsia a sorpassare dal lato corrispondente al senso della circolazione, i veicoli che seguono un’altra corsia;
   - ii) rendere non applicabili le disposizioni del paragrafo 3 dell’articolo 10 della presente Convenzione;
 - con riserva di emanare delle disposizioni appropriate limitanti la possibilità di cambiare corsia.
-- b) Nel caso previsto dal comma a) del presente paragrafo, il modo di guida previsto sarà considerato non costituente un sorpasso ai sensi della presente Convenzione; tuttavia, le disposizioni del paragrafo 9 del presente articolo restano applicabili.[^37]
+- b) Nel caso previsto dal comma a) del presente paragrafo, il modo di guida previsto sarà considerato non costituente un sorpasso ai sensi della presente Convenzione; tuttavia, le disposizioni del paragrafo 9 del presente articolo restano applicabili.[^39]
 
 ###### Art. 12 Incrocio
 
 <sup>1.</sup> Per incrociare, ogni conducente deve lasciare libera una distanza laterale sufficiente e, se necessario, accostarsi al bordo della carreggiata corrispondente al senso della circolazione; se, così facendo, la sua marcia si trova impedita da un ostacolo o dalla presenza di altri utenti della strada, egli deve rallentare e, se necessario, fermarsi per lasciar passare l’utente o gli utenti che vengono in senso inverso.
 
-<sup>2.</sup> Sulle strade di montagna e sulle strade a forte pendenza aventi analoghe caratteristiche, in cui l’incrocio è impossibile o difficile, il conducente del veicolo che scende deve accostare il proprio veicolo per lasciar passare ogni veicolo che sale, salvo il caso in cui le piazzole che permettono ai veicoli di accostare siano disposte lungo la carreggiata in modo tale che, tenuto conto della velocità e della posizione dei veicoli, il veicolo che sale disponga dinanzi a sé di una piazzola e che una retromarcia di uno dei veicoli sia necessaria se il veicolo che sale non si accosti su tale piazzola. Nel caso in cui uno dei due veicoli che stanno per incrociare debba fare retromarcia per consentire l’incrocio, è il conducente del veicolo che scende che deve fare tale manovra, salvo se questa si presenta chiaramente più facile per il conducente del veicolo che sale. Le Parti contraenti o le loro parti costitutive possono, tuttavia, per determinati veicoli o determinate strade o sezioni di strade, prescrivere delle regole speciali differenti da quelle del presente paragrafo.[^38]
+<sup>2.</sup> Sulle strade di montagna e sulle strade a forte pendenza aventi analoghe caratteristiche, in cui l’incrocio è impossibile o difficile, il conducente del veicolo che scende deve accostare il proprio veicolo per lasciar passare ogni veicolo che sale, salvo il caso in cui le piazzole che permettono ai veicoli di accostare siano disposte lungo la carreggiata in modo tale che, tenuto conto della velocità e della posizione dei veicoli, il veicolo che sale disponga dinanzi a sé di una piazzola e che una retromarcia di uno dei veicoli sia necessaria se il veicolo che sale non si accosti su tale piazzola. Nel caso in cui uno dei due veicoli che stanno per incrociare debba fare retromarcia per consentire l’incrocio, è il conducente del veicolo che scende che deve fare tale manovra, salvo se questa si presenta chiaramente più facile per il conducente del veicolo che sale. Le Parti contraenti o le loro parti costitutive possono, tuttavia, per determinati veicoli o determinate strade o sezioni di strade, prescrivere delle regole speciali differenti da quelle del presente paragrafo.[^40]
 
-###### Art. 13[^39] Velocità e distanza tra veicoli
+###### Art. 13[^41] Velocità e distanza tra veicoli
 
-<sup>1.</sup> Ogni conducente di veicolo deve, in ogni circostanza, restare padrone del proprio veicolo, in modo da potersi conformare alle esigenze della prudenza e da essere costantemente in grado di effettuare tutte le manovre che gli competono. Deve, regolando la velocità del proprio veicolo, tenere costantemente conto delle circostanze, in particolare della disposizione dei luoghi, dello stato della strada, dello stato del carico del proprio veicolo, delle condizioni atmosferiche e dell’intensità della circolazione, in modo da poter arrestare il proprio veicolo nei limiti del proprio campo di visibilità verso l’avanti, nonché dinanzi ad ogni ostacolo prevedibile. Deve rallentare e, se necessario, fermarsi tutte le volte che le circostanze lo esigano, in particolare quando la visibilità non è buona.[^40]
+<sup>1.</sup> Ogni conducente di veicolo deve, in ogni circostanza, restare padrone del proprio veicolo, in modo da potersi conformare alle esigenze della prudenza e da essere costantemente in grado di effettuare tutte le manovre che gli competono. Deve, regolando la velocità del proprio veicolo, tenere costantemente conto delle circostanze, in particolare della disposizione dei luoghi, dello stato della strada, dello stato del carico del proprio veicolo, delle condizioni atmosferiche e dell’intensità della circolazione, in modo da poter arrestare il proprio veicolo nei limiti del proprio campo di visibilità verso l’avanti, nonché dinanzi ad ogni ostacolo prevedibile. Deve rallentare e, se necessario, fermarsi tutte le volte che le circostanze lo esigano, in particolare quando la visibilità non è buona.[^42]
 
 <sup>2.</sup> Le legislazioni nazionali devono fissare i limiti di velocità massima per tutte le strade. Devono inoltre stabilire i limiti di velocità da applicare ad alcune categorie di veicoli che, a causa, ad esempio, del peso o del carico, possono costituire un pericolo. Le legislazioni nazionali possono prevedere disposizioni in questo senso anche per certe categorie di conducenti, segnatamente per i principianti.
 
@@ -296,17 +292,17 @@ Senza pregiudizio delle disposizioni del paragrafo 2 del presente articolo e di 
 Fuori dei centri abitati, allo scopo di facilitare i sorpassi, i conducenti di veicoli o di complessi di veicoli il cui peso massimo autorizzato superi 3500 kg (7700 libbre), e la cui lunghezza complessiva superi 10 metri (33 piedi) devono, salvo quando sorpassano o si accingono a sorpassare, mantenere tra i loro veicoli ed i veicoli a motore che li precedono una distanza tale che i veicoli che li sorpassano possano servirsi senza pericolo dello spazio lasciato libero davanti al veicolo sorpassato. Questa disposizione non è tuttavia applicabile quando la circolazione è molto intensa né quando il sorpasso è vietato. Inoltre:
 
 - a) le autorità competenti possono far beneficiare alcuni convogli di veicoli di deroghe a questa disposizione o rendere quest’ultima inapplicabile anche sulle strade in cui due corsie sono adibite alla circolazione nel senso in questione;
-- b) le Parti contraenti o le loro parti costitutive possono fissare delle cifre diverse da quelle che sono indicate nel presente paragrafo per le caratteristiche dei veicoli in questione.[^41]
+- b) le Parti contraenti o le loro parti costitutive possono fissare delle cifre diverse da quelle che sono indicate nel presente paragrafo per le caratteristiche dei veicoli in questione.[^43]
 
 ###### Art. 14 Prescrizioni generali per le manovre
 
-<sup>1.</sup> Ogni conducente che vuole eseguire una manovra, come uscire da una fila di veicoli in sosta o entrarvi, spostarsi a destra o a sinistra sulla carreggiata, svoltare a sinistra o a destra per percorrere un’altra strada o per entrare in una proprietà fiancheggiante la strada, deve cominciare ad eseguire tale manovra soltanto dopo essersi assicurato che può farlo senza rischiare di costituire un pericolo per gli altri utenti della strada che lo seguono, lo precedono o stanno per incrociarlo, tenuto conto della loro posizione, della loro direzione e della loro velocità.[^42]
+<sup>1.</sup> Ogni conducente che vuole eseguire una manovra, come uscire da una fila di veicoli in sosta o entrarvi, spostarsi a destra o a sinistra sulla carreggiata, svoltare a sinistra o a destra per percorrere un’altra strada o per entrare in una proprietà fiancheggiante la strada, deve cominciare ad eseguire tale manovra soltanto dopo essersi assicurato che può farlo senza rischiare di costituire un pericolo per gli altri utenti della strada che lo seguono, lo precedono o stanno per incrociarlo, tenuto conto della loro posizione, della loro direzione e della loro velocità.[^44]
 
 <sup>2.</sup> Ogni conducente che vuole effettuare una conversione a U o una retromarcia deve cominciare ad eseguire tale manovra soltanto dopo essersi assicurato che può farlo senza costituire un pericolo o un ostacolo per gli altri utenti della strada.
 
 <sup>3.</sup> Prima di svoltare o di compiere una manovra che comporti uno spostamento laterale, ogni conducente deve annunziare la sua intenzione chiaramente e con sufficiente anticipo a mezzo dell’indicatore o degli indicatori di direzione del proprio veicolo, o in mancanza, facendo se possibile un segno appropriato con il braccio. L’indicazione data dal o dagli indicatori di direzione deve continuare ad essere data durante tutto il tempo della manovra. L’indicazione deve cessare appena la manovra è compiuta.
 
-###### Art. 15[^43] Prescrizioni particolari relative ai veicoli dei servizi regolari di trasporto pubblico
+###### Art. 15[^45] Prescrizioni particolari relative ai veicoli dei servizi regolari di trasporto pubblico
 
 Si raccomanda che le legislazioni nazionali prevedano che, nei centri abitati, allo scopo di facilitare la circolazione dei veicoli dei servizi regolari di trasporto pubblico, i conducenti degli altri veicoli, con riserva delle disposizioni del paragrafo 1 dell’articolo 17 della presente Convenzione, rallentino e se necessario, si fermino per consentire che i veicoli di trasporto pubblico effettuino la manovra necessaria per rimettersi in moto alla partenza dalle fermate segnalate come tali. Le disposizioni così emanate dalle Parti contraenti o dalle loro parti costitutive non modificano in alcun modo l’obbligo per i conducenti dei veicoli di trasporto pubblico di adottare, dopo avere annunciato a mezzo degli indicatori di direzione la loro intenzione di rimettersi in moto, le precauzioni necessarie per evitare ogni rischio di incidente.
 
@@ -317,9 +313,9 @@ Si raccomanda che le legislazioni nazionali prevedano che, nei centri abitati, a
 Prima di svoltare a destra o a sinistra per immettersi in un’altra strada o per entrare in una proprietà fiancheggiante la strada, ogni conducente deve, senza pregiudizio delle disposizioni del paragrafo 1 dell’articolo 7 e di quelle dell’articolo 14 della presente Convenzione:
 
 - a) se vuole lasciare la strada dal lato corrispondente al senso della circolazione accostarsi il più possibile al margine della carreggiata corrispondente a questo senso ed eseguire la sua manovra in uno spazio il più ristretto possibile;
-- b)[^44] se vuole lasciare la strada dall’altro lato, con riserva della possibilità per le Parti contraenti o per le loro parti costitutive di emanare delle disposizioni diverse per i velocipedi e per i ciclomotori, che consentano loro segnatamente di effettuare un cambiamento di direzione attraversando l’intersezione in due fasi, accostarsi il più possibile all’asse mediano della carreggiata, se si tratta di una carreggiata a doppio senso, oppure al bordo opposto al lato corrispondente al senso della circolazione, se si tratta di una carreggiata a senso unico, e, se vuole immettersi in un’altra strada a doppio senso, deve effettuare la manovra in modo da immettersi nella carreggiata di quest’altra strada dal lato corrispondente al senso della circolazione.
+- b)[^46] se vuole lasciare la strada dall’altro lato, con riserva della possibilità per le Parti contraenti o per le loro parti costitutive di emanare delle disposizioni diverse per i velocipedi e per i ciclomotori, che consentano loro segnatamente di effettuare un cambiamento di direzione attraversando l’intersezione in due fasi, accostarsi il più possibile all’asse mediano della carreggiata, se si tratta di una carreggiata a doppio senso, oppure al bordo opposto al lato corrispondente al senso della circolazione, se si tratta di una carreggiata a senso unico, e, se vuole immettersi in un’altra strada a doppio senso, deve effettuare la manovra in modo da immettersi nella carreggiata di quest’altra strada dal lato corrispondente al senso della circolazione.
 
-<sup>2.</sup> Durante la manovra di cambiamento di direzione il conducente deve, senza pregiudizio delle disposizioni dell’articolo 21 della presente Convenzione per quanto riguarda i pedoni, lasciar passare gli utenti della strada sulla carreggiata o sulle altre parti della medesima strada che egli si appresta a lasciare.[^45]
+<sup>2.</sup> Durante la manovra di cambiamento di direzione il conducente deve, senza pregiudizio delle disposizioni dell’articolo 21 della presente Convenzione per quanto riguarda i pedoni, lasciar passare gli utenti della strada sulla carreggiata o sulle altre parti della medesima strada che egli si appresta a lasciare.[^47]
 
 ###### Art. 17 Rallentamento
 
@@ -333,22 +329,22 @@ Prima di svoltare a destra o a sinistra per immettersi in un’altra strada o pe
 
 <sup>2.</sup> Ogni conducente che si immette da un sentiero o da una strada di campagna su di una strada che non è né un sentiero né una strada di campagna è obbligato a cedere il passaggio ai veicoli circolanti su tale strada. Ai fini del presente articolo i termini «sentiero» e «strada di campagna» potranno essere definiti nelle legislazioni nazionali.
 
-<sup>3.</sup> Ogni conducente che da una proprietà laterale si immette su di una strada è obbligato a cedere il passaggio ai veicoli circolanti su tale strada.[^46]
+<sup>3.</sup> Ogni conducente che da una proprietà laterale si immette su di una strada è obbligato a cedere il passaggio ai veicoli circolanti su tale strada.[^48]
 
 <sup>4.</sup>
 
 Con riserva delle disposizioni del paragrafo 7 del presente articolo:
 
 - a) negli Stati in cui il senso della circolazione è a destra, alle intersezioni diverse da quelle che sono previste al paragrafo 2 del presente articolo ed ai paragrafi 2 e 4 dell’articolo 25 della presente Convenzione, il conducente di un veicolo è obbligato a cedere il passaggio ai veicoli provenienti dalla sua destra;
-- b)[^47] le Parti contraenti o le loro parti costitutive nel cui territorio la circolazione si svolge a sinistra sono libere di fissare come ritengono le regole di precedenza alle intersezioni.
+- b)[^49] le Parti contraenti o le loro parti costitutive nel cui territorio la circolazione si svolge a sinistra sono libere di fissare come ritengono le regole di precedenza alle intersezioni.
 
 <sup>5.</sup> Anche se i segnali luminosi glielo consentono un conducente non deve immettersi in una intersezione se la densità della circolazione è tale che egli resterebbe probabilmente immobilizzato nell’intersezione, intralciando o impedendo così la circolazione trasversale.
 
 <sup>6.</sup> Ogni conducente immessosi in una intersezione in cui la circolazione è regolata da segnali luminosi di circolazione può lasciare libera l’intersezione senza attendere che la circolazione sia consentita nel senso in cui egli si sta dirigendo, ma a condizione di non intralciare la circolazione degli altri utenti della strada che avanzano nel senso in cui la circolazione è consentita.
 
-<sup>7.</sup> ...[^48], i conducenti di veicoli che non si muovono su rotaie sono obbligati a cedere il passaggio ai veicoli che si muovono su rotaie.
+<sup>7.</sup> ...[^50], i conducenti di veicoli che non si muovono su rotaie sono obbligati a cedere il passaggio ai veicoli che si muovono su rotaie.
 
-... [^49]
+... [^51]
 
 ###### Art. 19 Passaggi a livello
 
@@ -357,12 +353,12 @@ Ogni utente della strada deve fare uso di una maggiore prudenza all’avvicinars
 - a) ogni conducente di veicolo deve circolare ad andatura moderata;
 - b) senza pregiudizio dell’obbligo di obbedire alle indicazioni di arresto date da un segnale luminoso o da un segnale acustico, nessun utente della strada deve immettersi in un passaggio a livello le cui barriere o semibarriere sono collocate attraverso la strada o sono in movimento per collocarsi attraverso la strada o nel quale le semi-barriere si stanno alzando;
 - c) se un passaggio a livello non è munito di barriere, né di semi-barriere né di segnali luminosi, nessun utente della strada deve immettervisi prima di essersi assicurato che nessun veicolo su rotaie si sta avvicinando;
-- d)[^50] prima di immettersi in un passaggio a livello il conducente deve accertarsi che non sarà obbligato a sostarvi;
-- e)[^51] nessun utente della strada deve prolungare indebitamente l’attraversamento di un passaggio a livello; in caso di immobilizzazione forzata di un veicolo il suo conducente deve sforzarsi di portarlo fuori delle linee ferroviarie e se non può farlo, deve prendere immediatamente tutte le misure in suo potere affinché i conducenti dei veicoli circolanti su rotaie siano avvisati in tempo sufficiente dell’esistenza del pericolo.
+- d)[^52] prima di immettersi in un passaggio a livello il conducente deve accertarsi che non sarà obbligato a sostarvi;
+- e)[^53] nessun utente della strada deve prolungare indebitamente l’attraversamento di un passaggio a livello; in caso di immobilizzazione forzata di un veicolo il suo conducente deve sforzarsi di portarlo fuori delle linee ferroviarie e se non può farlo, deve prendere immediatamente tutte le misure in suo potere affinché i conducenti dei veicoli circolanti su rotaie siano avvisati in tempo sufficiente dell’esistenza del pericolo.
 
 ###### Art. 20 Prescrizioni applicabili ai pedoni
 
-<sup>1.</sup> Le Parti contraenti o le loro parti costitutive potranno rendere applicabili le disposizioni del presente articolo soltanto nel caso in cui la circolazione di pedoni sulla carreggiata sia pericolosa o intralci la circolazione dei veicoli.[^52]
+<sup>1.</sup> Le Parti contraenti o le loro parti costitutive potranno rendere applicabili le disposizioni del presente articolo soltanto nel caso in cui la circolazione di pedoni sulla carreggiata sia pericolosa o intralci la circolazione dei veicoli.[^54]
 
 <sup>2.</sup>
 
@@ -371,13 +367,13 @@ Se, di lato alla carreggiata, esistono dei marciapiedi o delle banchine praticab
 - a) i pedoni che spingono o trasportano oggetti ingombranti possono usare la carreggiata se la loro circolazione sul marciapiede o sulle banchine provoca un notevole intralcio agli altri pedoni;
 - b) i gruppi di pedoni accompagnati da una guida, o formanti un corteo, possono circolare sulla carreggiata.
 
-...[^53]
+...[^55]
 
 <sup>3.</sup> Se non è possibile usare i marciapiedi o le banchine o in assenza di questi, i pedoni possono circolare sulla carreggiata; quando esiste una pista per velocipedi e quando la densità della circolazione lo consente, essi possono circolare su tale pista per velocipedi, ma senza intralciare il passaggio dei ciclisti e dei ciclomotoristi.
 
-<sup>4.</sup> Quando dei pedoni circolano sulla carreggiata, in applicazione dei paragrafi 2 e 3 del presente articolo, essi debbono tenersi più vicino possibile al bordo della carreggiata.[^54]
+<sup>4.</sup> Quando dei pedoni circolano sulla carreggiata, in applicazione dei paragrafi 2 e 3 del presente articolo, essi debbono tenersi più vicino possibile al bordo della carreggiata.[^56]
 
-<sup>5.</sup> Si raccomanda che le legislazioni nazionali prevedano quanto segue: quando dei pedoni circolano sulla carreggiata, essi debbono tenersi, salvo nel caso in cui ciò possa compromettere la loro sicurezza, sul lato opposto a quello corrispondente al senso della circolazione. Tuttavia, le persone che spingono a mano un velocipede, un ciclomotore o un motociclo debbono sempre tenersi sul lato della carreggiata corrispondente al senso di circolazione e analogamente i gruppi di pedoni accompagnati da una guida o formanti un corteo. Salvo qualora essi formino un corteo, i pedoni che circolano sulla carreggiata debbono, di notte o con cattiva visibilità, nonché di giorno se la densità della circolazione dei veicoli lo richiede, camminare, per quanto possibile, in fila semplice.[^55]
+<sup>5.</sup> Si raccomanda che le legislazioni nazionali prevedano quanto segue: quando dei pedoni circolano sulla carreggiata, essi debbono tenersi, salvo nel caso in cui ciò possa compromettere la loro sicurezza, sul lato opposto a quello corrispondente al senso della circolazione. Tuttavia, le persone che spingono a mano un velocipede, un ciclomotore o un motociclo debbono sempre tenersi sul lato della carreggiata corrispondente al senso di circolazione e analogamente i gruppi di pedoni accompagnati da una guida o formanti un corteo. Salvo qualora essi formino un corteo, i pedoni che circolano sulla carreggiata debbono, di notte o con cattiva visibilità, nonché di giorno se la densità della circolazione dei veicoli lo richiede, camminare, per quanto possibile, in fila semplice.[^57]
 
 - 6. a) I pedoni non debbono inoltrarsi su di una carreggiata per attraversarla se non facendo uso di prudenza; essi debbono usare il passaggio pedonale quando ne esiste uno in prossimità.
 - b)
@@ -385,12 +381,12 @@ Se, di lato alla carreggiata, esistono dei marciapiedi o delle banchine praticab
   - i) se il passaggio è munito di segnali luminosi per i pedoni, questi debbono obbedire alle prescrizioni indicate da tali segnali;
   - ii) se il passaggio non è munito di tale segnalazione, ma se la circolazione dei veicoli è regolata da segnali luminosi di circolazione o da un agente preposto alla circolazione, i pedoni non debbono inoltrarsi sulla carreggiata finché il segnale luminoso o il gesto dell’agente preposto alla circolazione indica che i veicoli possono passarvi;
   - iii) agli altri passaggi pedonali, i pedoni non debbono inoltrarsi sulla carreggiata senza tener conto della distanza e della velocità dei veicoli che si avvicinano.
-- c)[^56] Per attraversare al di fuori di un passaggio pedonale segnalato come tale o delimitato da segni sulla carreggiata, i pedoni non debbono inoltrarsi sulla carreggiata prima di essersi assicurati che possono farlo senza intralciare la circolazione dei veicoli.
+- c)[^58] Per attraversare al di fuori di un passaggio pedonale segnalato come tale o delimitato da segni sulla carreggiata, i pedoni non debbono inoltrarsi sulla carreggiata prima di essersi assicurati che possono farlo senza intralciare la circolazione dei veicoli.
 - d) Una volta iniziato l’attraversamento di una carreggiata, i pedoni non debbono allungare il loro percorso, attardarsi o arrestarsi senza necessità.
 
 <sup>7.</sup> Tuttavia, le Parti contraenti o le loro parti costitutive possono emanare delle disposizioni più severe per i pedoni che attraversano le carreggiate.
 
-###### Art. 21[^57] Comportamento dei conducenti nei confronti dei pedoni
+###### Art. 21[^59] Comportamento dei conducenti nei confronti dei pedoni
 
 <sup>1.</sup> Ogni conducente deve evitare di adottare un comportamento che possa mettere in pericolo i pedoni.
 
@@ -406,11 +402,11 @@ Senza pregiudizio delle disposizioni del paragrafo 1 dell’articolo 7, del para
 Nessuna disposizione del presente articolo sarà interpretata come un impedimento per le Parti contraenti o per le loro parti costitutive:
 
 - – ad obbligare i conducenti dei veicoli a fermarsi ogni volta che dei pedoni si sono inoltrati o si inoltrano su di un passaggio pedonale segnalato come tale o delimitato da segni sulla carreggiata nelle condizioni previste nell’articolo 20 della presente Convenzione, oppure
-- – a vietare loro di impedire o di disturbare il passaggio dei pedoni che attraversano la carreggiata ad un’intersezione o nelle immediate vicinanze di un’intersezione, anche se non vi è in quel punto un passaggio pedonale segnalato come tale o delimitato da segni sulla carreggiata.[^58]
+- – a vietare loro di impedire o di disturbare il passaggio dei pedoni che attraversano la carreggiata ad un’intersezione o nelle immediate vicinanze di un’intersezione, anche se non vi è in quel punto un passaggio pedonale segnalato come tale o delimitato da segni sulla carreggiata.[^60]
 
 <sup>4.</sup> I conducenti che intendono sorpassare, dal lato corrispondente al senso della circolazione, un veicolo di trasporto pubblico ad una fermata segnalata come tale debbono ridurre la loro velocità e se necessario fermarsi per permettere ai viaggiatori di salire su detto veicolo o di discenderne.
 
-... [^59]
+... [^61]
 
 ###### Art. 22 Isole di rifugio sulla carreggiata
 
@@ -421,33 +417,33 @@ Senza pregiudizio delle disposizioni dell’articolo 10 della presente Convenzio
 
 ###### Art. 23 Fermata e sosta
 
-<sup>1.</sup> Fuori dei centri abitati, i veicoli e gli animali fermi o in sosta debbono essere posti, per quanto possibile, fuori della carreggiata. Sia dentro sia fuori i centri urbani, non debbono essere posti sulle piste per velocipedi, né sulle corsie per velocipedi o sulle corsie riservate ai veicoli dei servizi regolari di trasporto pubblico, sulle piste per cavalli, sui percorsi pedonali, sui marciapiedi o sulle banchine predisposte per la circolazione dei pedoni, salvo nella misura in cui la legislazione nazionale applicabile lo consenta.[^60] [^61]
+<sup>1.</sup> Fuori dei centri abitati, i veicoli e gli animali fermi o in sosta debbono essere posti, per quanto possibile, fuori della carreggiata. Sia dentro sia fuori i centri urbani, non debbono essere posti sulle piste per velocipedi, né sulle corsie per velocipedi o sulle corsie riservate ai veicoli dei servizi regolari di trasporto pubblico, sulle piste per cavalli, sui percorsi pedonali, sui marciapiedi o sulle banchine predisposte per la circolazione dei pedoni, salvo nella misura in cui la legislazione nazionale applicabile lo consenta.[^62] [^63]
 
 - 2. a)
   Gli animali ed i veicoli fermi o in sosta sulla carreggiata debbono essere posti il più vicino possibile al bordo della carreggiata. Un conducente non deve arrestare il proprio veicolo o sostare su una carreggiata se non sul lato corrispondente, per lui, al senso della circolazione; tuttavia, tale fermata o sosta è autorizzata sull’altro lato quando non è possibile sul lato corrispondente al senso della circolazione a causa della presenza di binari. Inoltre, le Parti contraenti o le loro parti costitutive possono:
   - i) non vietare la fermata né la sosta sull’uno o sull’altro lato in determinate condizioni, specialmente se dei segnali stradali vietano la fermata sul lato corrispondente al senso della circolazione;
   - ii) sulle carreggiate a senso unico, autorizzare la fermata e la sosta sull’altro lato, contemporaneamente o no con la fermata e la sosta sul lato corrispondente al senso della circolazione;
   - iii) autorizzare la fermata e la sosta al centro della carreggiata entro delle aree particolarmente segnalate.
-- b)[^62] Salvo disposizioni contrarie della legislazione nazionale, i veicoli diversi dai velocipedi a due ruote, dai ciclomotori a due ruote oppure dai motocicli a due ruote senza carrozzetta non debbono fermarsi o sostare in doppia fila sulla carreggiata. 1 veicoli fermi o in sosta devono, con riserva dei casi in cui la disposizione dei luoghi permette di fare altrimenti, essere disposti parallelamente al bordo della carreggiata.
-- 3. a)[^63]
+- b)[^64] Salvo disposizioni contrarie della legislazione nazionale, i veicoli diversi dai velocipedi a due ruote, dai ciclomotori a due ruote oppure dai motocicli a due ruote senza carrozzetta non debbono fermarsi o sostare in doppia fila sulla carreggiata. 1 veicoli fermi o in sosta devono, con riserva dei casi in cui la disposizione dei luoghi permette di fare altrimenti, essere disposti parallelamente al bordo della carreggiata.
+- 3. a)[^65]
   La fermata e la sosta di un veicolo sono vietate sulla carreggiata:
   - i) sui passaggi pedonali, sui passaggi per ciclisti e sui passaggi a livello;
   - ii) sui binari tramviari o ferroviari posti sulla strada, o così vicino a detti binari che la circolazione dei tram o di treni potrebbe trovarsi ostacolata, nonché, con riserva della possibilità per le Parti contraenti o per le loro parti costitutive di prevedere delle disposizioni contrarie, sui marciapiedi e sulle piste per velocipedi.
-  - [tab] ... [^64]
+  - [tab] ... [^66]
 - b)
   La fermata e la sosta di un veicolo sono vietate in ogni luogo in cui esse possano costituire un pericolo, in particolare:
   - i) sotto i cavalcavia e nelle gallerie, salvo eventualmente in luoghi specialmente indicati;
   - ii) sulla carreggiata, in prossimità di dossi e nelle curve, quando la visibilità è insufficiente perché il sorpasso del veicolo possa farsi in tutta sicurezza, tenuto conto della velocità dei veicoli sul tratto di strada in questione;
   - iii) sulla carreggiata in prossimità di un segno longitudinale, quando il capoverso b), ii) del presente paragrafo non si applica ma la larghezza della carreggiata tra il segno ed il veicolo è inferiore a 3 metri (10 piedi) e il segno è tale che il suo attraversamento è vietato ai veicoli che lo abbordano dallo stesso lato;
-  - iv)[^65] nei luoghi in cui il veicolo in sosta nasconda alla vista degli utenti della strada segnali stradali o segnali luminosi di circolazione;
-  - v)[^66] su una corsia supplementare appositamente segnalata per i veicoli che procedono lentamente.
+  - iv)[^67] nei luoghi in cui il veicolo in sosta nasconda alla vista degli utenti della strada segnali stradali o segnali luminosi di circolazione;
+  - v)[^68] su una corsia supplementare appositamente segnalata per i veicoli che procedono lentamente.
 - c)
   La sosta di un veicolo sulla carreggiata è vietata:
-  - i)[^67] in prossimità dei passaggi a livello, delle intersezioni e delle fermate degli autobus, dei filobus o dei veicoli che circolano su rotaie, entro le distanze precisate dalla legislazione nazionale;
+  - i)[^69] in prossimità dei passaggi a livello, delle intersezioni e delle fermate degli autobus, dei filobus o dei veicoli che circolano su rotaie, entro le distanze precisate dalla legislazione nazionale;
   - ii) davanti ai passi carrabili delle proprietà;
   - iii) in ogni luogo in cui il veicolo in sosta impedisca l’accesso ad un altro veicolo regolarmente in sosta oppure lo spostamento di tale veicolo;
   - iv) sulla carreggiata centrale delle strade a tre corsie e, fuori dei centri abitati, sulle carreggiate delle strade indicate come aventi la precedenza da una appropriata segnaletica.
-  - [tab] v)[^68] ...
+  - [tab] v)[^70] ...
 
 <sup>4.</sup> Un conducente non deve lasciare il proprio veicolo o i propri animali senza avere preso tutte le precauzioni opportune per evitare ogni incidente e, nel caso di un autoveicolo, per evitare che esso venga usato senza autorizzazione.
 
@@ -456,11 +452,11 @@ Senza pregiudizio delle disposizioni dell’articolo 10 della presente Convenzio
 Si raccomanda che le legislazioni nazionali prevedano che ogni veicolo a motore diverso da un ciclomotore a due ruote o da un motociclo a due ruote senza carrozzetta, nonché ogni rimorchio, agganciato o no, fermo sulla carreggiata fuori di un centro abitato, sia segnalato a distanza, a mezzo di un dispositivo appropriato, posto nel luogo più indicato per avvertire sufficientemente in tempo gli altri conducenti che si avvicinano:
 
 - a) quando il veicolo è fermo di notte sulla carreggiata in condizioni tali che i conducenti che si avvicinano non possono rendersi conto dell’ostacolo che esso costituisce;
-- b) quando il conducente, in altri casi, è stato costretto ad immobilizzare il proprio veicolo in un luogo in cui la fermata è vietata.[^69]
+- b) quando il conducente, in altri casi, è stato costretto ad immobilizzare il proprio veicolo in un luogo in cui la fermata è vietata.[^71]
 
-<sup>6.</sup> Nulla del presente articolo potrà essere interpretato come un impedimento per le Parti contraenti o per le loro parti costitutive ad introdurre altre disposizioni in materia di sosta o di fermata o ad adottare disposizioni diverse per la sosta e la fermata dei velocipedi e dei ciclomotori.[^70]
+<sup>6.</sup> Nulla del presente articolo potrà essere interpretato come un impedimento per le Parti contraenti o per le loro parti costitutive ad introdurre altre disposizioni in materia di sosta o di fermata o ad adottare disposizioni diverse per la sosta e la fermata dei velocipedi e dei ciclomotori.[^72]
 
-...[^71]
+...[^73]
 
 ###### Art. 24 Apertura degli sportelli
 
@@ -476,19 +472,19 @@ Sulle autostrade e, se la legislazione nazionale così dispone, sulle strade spe
 - b)
   è vietato ai conducenti:
   - i) fermare i loro veicoli o sostare se non nei luoghi di sosta segnalati; in caso di immobilizzazione forzata di un veicolo, il conducente deve sforzarsi di portarlo fuori della carreggiata e anche fuori delle corsie di emergenza e, se non può farlo, deve segnalare immediatamente a distanza la presenza del veicolo per avvisare sufficientemente in anticipo gli altri conducenti che si avvicinano;
-  - ii) fare conversione a U, o retromarcia o penetrare sulla striscia di terreno centrale, compresi i raccordi trasversali colleganti le due carreggiate tra loro. [^72]
-
-...[^73]
-
-<sup>2.</sup> I conducenti che si immettono in un’autostrada debbono cedere il passaggio ai veicoli che vi circolano. Se esiste una corsia di accelerazione essi debbono immettervisi.[^74]
-
-<sup>3.</sup> Il conducente che lascia l’autostrada deve inoltrarsi sufficientemente in anticipo nella corsia di circolazione corrispondente all’uscita dall’autostrada ed immettersi al più presto sulla corsia di decelerazione, se esiste.
+  - ii) fare conversione a U, o retromarcia o penetrare sulla striscia di terreno centrale, compresi i raccordi trasversali colleganti le due carreggiate tra loro. [^74]
 
 ...[^75]
 
-<sup>4.</sup> Per l’applicazione dei paragrafi 1, 2 e 3 del presente articolo, sono assimilate alle autostrade le altre strade riservate alla circolazione automobilistica debitamente segnalate come tali e nelle quali le proprietà laterali non hanno accesso.[^76]
+<sup>2.</sup> I conducenti che si immettono in un’autostrada debbono cedere il passaggio ai veicoli che vi circolano. Se esiste una corsia di accelerazione essi debbono immettervisi.[^76]
 
-###### Art. 25<sup>bis</sup>[^77] Prescrizioni particolari applicabili ai tunnel dotati di segnalazione speciale
+<sup>3.</sup> Il conducente che lascia l’autostrada deve inoltrarsi sufficientemente in anticipo nella corsia di circolazione corrispondente all’uscita dall’autostrada ed immettersi al più presto sulla corsia di decelerazione, se esiste.
+
+...[^77]
+
+<sup>4.</sup> Per l’applicazione dei paragrafi 1, 2 e 3 del presente articolo, sono assimilate alle autostrade le altre strade riservate alla circolazione automobilistica debitamente segnalate come tali e nelle quali le proprietà laterali non hanno accesso.[^78]
+
+###### Art. 25<sup>bis</sup>[^79] Prescrizioni particolari applicabili ai tunnel dotati di segnalazione speciale
 
 Nei tunnel dotati di una segnalazione speciale, vigono le seguenti prescrizioni:
 
@@ -498,13 +494,13 @@ Nei tunnel dotati di una segnalazione speciale, vigono le seguenti prescrizioni:
 
 - a) fare retromarcia;
 - b) fare inversione a U.
-- c)[^78] ...
+- c)[^80] ...
 
 <sup>2.</sup> Anche se il tunnel è illuminato, ogni conducente deve accendere i proiettori di profondità o i proiettori di incrocio.
 
-<sup>3.</sup> Il conducente può fermare il proprio veicolo o sostare esclusivamente in caso di urgenza o di pericolo. A questo scopo egli deve, se possibile, utilizzare i luoghi di sosta segnalati.[^79]
+<sup>3.</sup> Il conducente può fermare il proprio veicolo o sostare esclusivamente in caso di urgenza o di pericolo. A questo scopo egli deve, se possibile, utilizzare i luoghi di sosta segnalati.[^81]
 
-<sup>4.</sup> In caso di arresto forzato, ogni conducente deve spegnere il motore del proprio veicolo.[^80]
+<sup>4.</sup> In caso di arresto forzato, ogni conducente deve spegnere il motore del proprio veicolo.[^82]
 
 ###### Art. 26 Prescrizioni particolari applicabili al cortei e agli invalidi
 
@@ -516,15 +512,15 @@ Nei tunnel dotati di una segnalazione speciale, vigono le seguenti prescrizioni:
 
 <sup>1.</sup> Nonostante le disposizioni del paragrafo 3 dell’articolo 10 della presente Convenzione, le Parti contraenti o le loro parti costitutive possono consentire ai ciclisti di circolare affiancati.
 
-<sup>2.</sup> È vietato ai ciclisti circolare senza tenere il manubrio almeno con una mano, farsi trainare a un altro veicolo o trasportare, trainare o spingere degli oggetti che disturbino la guida o che siano pericolosi per gli altri utenti della strada. Le stesse disposizioni sono applicabili ai ciclomotoristi ed ai motociclisti, ma, inoltre, questi debbono tenere il manubrio con ambedue le mani, salvo eventualmente per segnalare la manovra descritta al paragrafo 3 dell’articolo 14 della presente Convenzione.[^81]
+<sup>2.</sup> È vietato ai ciclisti circolare senza tenere il manubrio almeno con una mano, farsi trainare a un altro veicolo o trasportare, trainare o spingere degli oggetti che disturbino la guida o che siano pericolosi per gli altri utenti della strada. Le stesse disposizioni sono applicabili ai ciclomotoristi ed ai motociclisti, ma, inoltre, questi debbono tenere il manubrio con ambedue le mani, salvo eventualmente per segnalare la manovra descritta al paragrafo 3 dell’articolo 14 della presente Convenzione.[^83]
 
 <sup>3.</sup> È vietato ai ciclisti ed ai ciclomotoristi trasportare passeggeri sul loro veicolo; le Parti contraenti o le loro parti costitutive possono, tuttavia, autorizzare delle deroghe a questa disposizione, in particolare, autorizzare il trasporto di passeggeri sul o sui sedili supplementari che fossero installati sul veicolo. 1 motociclisti potranno trasportare dei passeggeri soltanto nella carrozzetta, se esiste, e sul sedile supplementare eventualmente installato dietro il conducente.
 
-<sup>4.</sup> Quando esiste una corsia per velocipedi o una pista per velocipedi, le Parti contraenti o le loro parti costitutive possono vietare ai ciclisti di circolare sulla rimanente carreggiata. Nello stesso caso esse possono autorizzare i ciclomotoristi a circolare sulla corsia per velocipedi o sulla pista per velocipedi e, se lo ritengono opportuno, vietare loro di circolare sulla rimanente carreggiata. La legislazione nazionale deve precisare in quali circostanze altri utenti della strada possono utilizzare la corsia per velocipedi o la pista per velocipedi o attraversarle, in maniera tale che la sicurezza dei ciclisti sia sempre garantita. [^82] [^83]
+<sup>4.</sup> Quando esiste una corsia per velocipedi o una pista per velocipedi, le Parti contraenti o le loro parti costitutive possono vietare ai ciclisti di circolare sulla rimanente carreggiata. Nello stesso caso esse possono autorizzare i ciclomotoristi a circolare sulla corsia per velocipedi o sulla pista per velocipedi e, se lo ritengono opportuno, vietare loro di circolare sulla rimanente carreggiata. La legislazione nazionale deve precisare in quali circostanze altri utenti della strada possono utilizzare la corsia per velocipedi o la pista per velocipedi o attraversarle, in maniera tale che la sicurezza dei ciclisti sia sempre garantita. [^84] [^85]
 
-... [^84]
+... [^86]
 
-###### Art. 27 <sup>bis</sup> a 27<sup>quater</sup> [^85]
+###### Art. 27 <sup>bis</sup> a 27<sup>quater</sup> [^87]
 
 ###### Art. 28 Avvertimenti acustici e luminosi
 
@@ -537,7 +533,7 @@ Si può fare uso degli avvisatori acustici soltanto:
 
 L’emissione di suoni a mezzo di avvisatori acustici non deve prolungarsi più del necessario.
 
-<sup>2.</sup> I conducenti di autoveicoli possono dare gli avvertimenti luminosi definiti al paragrafo 3 dell’articolo 32 della presente Convenzione in luogo degli avvertimenti acustici.[^86] Essi possono anche farlo durante il giorno ai fini indicati al comma b) dei paragrafo 1 del presente articolo, se ciò è più appropriato alle circostanze.
+<sup>2.</sup> I conducenti di autoveicoli possono dare gli avvertimenti luminosi definiti al paragrafo 3 dell’articolo 32 della presente Convenzione in luogo degli avvertimenti acustici.[^88] Essi possono anche farlo durante il giorno ai fini indicati al comma b) dei paragrafo 1 del presente articolo, se ciò è più appropriato alle circostanze.
 
 <sup>3.</sup> Le Parti contraenti o le loro parti costitutive possono autorizzare l’uso di avvertimenti luminosi ai fini previsti al paragrafo 1 b del presente articolo anche nei centri abitati.
 
@@ -545,9 +541,9 @@ L’emissione di suoni a mezzo di avvisatori acustici non deve prolungarsi più 
 
 <sup>1.</sup> Quando un binario passa su di una carreggiata, ogni utente della strada deve, all’avvicinarsi di un tram o di un altro veicolo su rotaie, lasciar libero al più presto il binario per far passare il veicolo su rotaie.
 
-<sup>2.</sup> Le Parti contraenti o le loro parti costitutive possono adottare delle norme speciali, diverse da quelle definite al presente articolo, per la circolazione su strada dei veicoli su rotaie o per l’incrocio o il sorpasso di questi veicoli. Tuttavia, le Parti contraenti o le loro parti costitutive non possono adottare delle disposizioni contrarie a quelle del paragrafo 7 dell’articolo 18 della presente Convenzione.[^87]
+<sup>2.</sup> Le Parti contraenti o le loro parti costitutive possono adottare delle norme speciali, diverse da quelle definite al presente articolo, per la circolazione su strada dei veicoli su rotaie o per l’incrocio o il sorpasso di questi veicoli. Tuttavia, le Parti contraenti o le loro parti costitutive non possono adottare delle disposizioni contrarie a quelle del paragrafo 7 dell’articolo 18 della presente Convenzione.[^89]
 
-...[^88]
+...[^90]
 
 ###### Art. 30 Carico dei veicoli
 
@@ -569,11 +565,11 @@ Ogni carico di un veicolo deve essere disposto e, se necessario, fissato in modo
 I carichi sporgenti dal veicolo verso l’avanti, verso il dietro o sui lati debbono essere segnalati in maniera chiaramente visibile in tutti i casi in cui i loro contorni rischiano di non essere notati dai conducenti degli altri veicoli; la notte, questa segnalazione deve essere fatta in avanti con una luce bianca ed un dispositivo rifrangente bianco e dietro con una luce rossa ed un dispositivo rifrangente rosso. In particolare, sui veicoli a motore:
 
 - a) i carichi sporgenti dall’estremità del veicolo più di un metro (3 piedi e 4 pollici) verso il dietro o verso l’avanti debbono essere segnalati;
-- b) i carichi sporgenti lateralmente oltre la sagoma del veicolo in modo che la loro estremità laterale si trovi a più di 0,40 m (16 pollici) dal bordo esterno della luce di posizione anteriore del veicolo debbono essere segnalati di notte verso l’avanti e analogamente debbono essere segnalati verso il dietro quelli la cui estremità laterale si trovi a più di 0,40 m (16 pollici) dal bordo esterno della luce di posizione posteriore rossa del veicolo.[^89]
+- b) i carichi sporgenti lateralmente oltre la sagoma del veicolo in modo che la loro estremità laterale si trovi a più di 0,40 m (16 pollici) dal bordo esterno della luce di posizione anteriore del veicolo debbono essere segnalati di notte verso l’avanti e analogamente debbono essere segnalati verso il dietro quelli la cui estremità laterale si trovi a più di 0,40 m (16 pollici) dal bordo esterno della luce di posizione posteriore rossa del veicolo.[^91]
 
 <sup>5.</sup> Nulla del paragrafo 4 del presente articolo potrà essere interpretato come impedimento per le Parti contraenti o per le loro parti costitutive a vietare, a limitare o a sottoporre ad una autorizzazione speciale le sporgenze di carico previste a detto paragrafo 4.
 
-###### Art. 30<sup>bis</sup>[^90] Trasporto di passeggeri
+###### Art. 30<sup>bis</sup>[^92] Trasporto di passeggeri
 
 I passeggeri non devono essere trasportati in numero o in maniera tale da disturbare la guida o da ridurre il campo visivo del conducente.
 
@@ -587,11 +583,11 @@ Senza pregiudizio delle disposizioni delle legislazioni nazionali per quanto rig
 - b) sforzarsi di salvaguardare la sicurezza della circolazione nel luogo dell’incidente e se una persona è stata uccisa o gravemente ferita nell’incidente, evitare, purché ciò non ostacoli la sicurezza della circolazione, che siano modificate le condizioni del luogo e che scompaiano le tracce che possono essere utili per stabilire le responsabilità;
 - c) se altre persone implicate nell’incidente glielo chiedono, comunicare la propria identità;
 - d) se una persona è stata ferita o uccisa nell’incidente, avvertire la polizia e restare o tornare sul luogo dell’incidente fino all’arrivo di questa, a meno che egli sia stato autorizzato dalla polizia a lasciare il luogo o a meno che debba recare soccorso ai feriti o essere egli stesso curato.
-- [tab] ... [^91]
+- [tab] ... [^93]
 
 <sup>2.</sup> Le parti contraenti o le loro parti costitutive possono, nella loro legislazione nazionale, astenersi dall’imporre la prescrizione prevista al comma d) del paragrafo 1 del presente articolo quando nessuna ferita grave è stata provocata e nessuna delle persone implicate nell’incidente esige che sia avvisata la polizia.
 
-###### Art. 32[^92] Regole di utilizzo delle luci
+###### Art. 32[^94] Regole di utilizzo delle luci
 
 <sup>1.</sup>
 
@@ -658,7 +654,7 @@ La legislazione nazionale può autorizzare l’uso di luci di segnalazione speci
 
 <sup>15.</sup> In nessun caso un veicolo può essere dotato anteriormente di luci rosse e posteriormente di luci bianche, fatte salve le deroghe previste nell’articolo 61 dell’allegato 5. Non è consentito modificare un veicolo, né dotarlo di luci supplementari suscettibili di contravvenire alla presente disposizione.
 
-###### Art. 33[^93] Regole di illuminazione applicabili ai veicoli non menzionati nell’articolo 32 e ad alcuni utenti della strada
+###### Art. 33[^95] Regole di illuminazione applicabili ai veicoli non menzionati nell’articolo 32 e ad alcuni utenti della strada
 
 <sup>1.</sup> Ogni veicolo o complesso di veicoli al quale non si applicano le disposizioni dell’articolo 32 della presente Convenzione e che si trovi su una strada tra il tramonto e l’alba, deve avere anteriormente almeno una luce rossa. Allorché vi è soltanto una luce anteriore o una luce posteriore, tale luce deve essere posta sull’asse del veicolo o dal lato opposto a quello corrispondente al senso della circolazione.
 
@@ -674,11 +670,20 @@ La legislazione nazionale può autorizzare l’uso di luci di segnalazione speci
 
 <sup>1.</sup> Non appena avvertito dell’avvicinarsi di un veicolo prioritario a mezzo degli speciali apparecchi di segnalazione, luminosi o acustici, di tale veicolo, ogni conducente della strada deve lasciare libero il passaggio sulla carreggiata e, se necessario, fermarsi.
 
-<sup>2.</sup> Le legislazioni nazionali possono prescrivere che i conducenti di veicoli prioritari, quando la loro circolazione è annunciata dagli speciali apparecchi di segnalazione del veicolo e con riserva di non mettere in pericolo gli altri utenti della strada, non sono tenuti a rispettare in tutto o in parte le disposizioni del presente Capitolo Il diverse da quelle del paragrafo 2 dell’articolo 6.[^94]
+<sup>2.</sup> Le legislazioni nazionali possono prescrivere che i conducenti di veicoli prioritari, quando la loro circolazione è annunciata dagli speciali apparecchi di segnalazione del veicolo e con riserva di non mettere in pericolo gli altri utenti della strada, non sono tenuti a rispettare in tutto o in parte le disposizioni del presente Capitolo Il diverse da quelle del paragrafo 2 dell’articolo 6.[^96]
 
 <sup>3.</sup> Le legislazioni nazionali possono determinare la misura entro la quale il personale che lavora alla costruzione, alla riparazione e alla manutenzione della strada, compresi i conducenti dei mezzi impiegati per i lavori, non è tenuto, con riserva di osservare ogni utile precauzione, a rispettare durante il lavoro le disposizioni del presente Capitolo II.
 
 <sup>4.</sup> Per sorpassare o incrociare i mezzi previsti al paragrafo 3 del presente articolo mentre sono al lavoro sulla strada, i conducenti degli altri veicoli possono, nella misura necessaria ed a condizione di adottare ogni utile precauzione, non osservare le disposizioni degli articoli 11 e 12 della presente Convenzione.
+
+###### Art. 34<sup>bis</sup>[^97] Guida autonoma
+
+Si considera soddisfatto il requisito della presenza di un conducente in ogni veicolo o complesso di veicoli in movimento quando tale veicolo (o complesso di veicoli) utilizza un sistema di guida autonoma conforme:
+
+- a) ai regolamenti tecnici nazionali, e a qualsiasi strumento giuridico internazionale, applicabili ai veicoli a motore, agli accessori e alle parti che possono essere installati e/o utilizzati sui veicoli a motore;
+- b) alla legislazione nazionale che regola il funzionamento del veicolo.
+
+Il campo di applicazione del presente articolo è limitato al territorio della Parte contraente nel quale si applicano i regolamenti tecnici nazionali e la legislazione nazionale che regola il funzionamento del veicolo.
 
 # Capitolo III: Condizioni per l’ammissione degli autoveicoli e dei rimorchi alla circolazione internazionale
 
@@ -692,16 +697,16 @@ La legislazione nazionale può autorizzare l’uso di luci di segnalazione speci
   - – il nome o il marchio di fabbrica del costruttore del veicolo;
   - – il numero d’ordine del telaio (numero di fabbricazione o numero di serie del costruttore);
   - – se si tratta di un veicolo destinato al trasporto di merci, la massa massima autorizzata;
-  - – [^95] se si tratta di un veicolo destinato al trasporto di merci, la massa a vuoto;
+  - – [^98] se si tratta di un veicolo destinato al trasporto di merci, la massa a vuoto;
   - – il periodo di validità, se non è illimitato.
 - Le indicazioni iscritte sul certificato debbono essere sia unicamente in caratteri latini o in corsivo detto inglese, sia ripetute in tale forma.
 - b) Le Parti contraenti o le loro parti costitutive possono, tuttavia, decidere che sui certificati rilasciati sul loro territorio in luogo della data della prima immatricolazione sia indicato l’anno di fabbricazione.
-- c)[^96]
+- c)[^99]
   Per gli autoveicoli delle categorie A e B definite negli allegati 6 e 7 della presente Convenzione e, se possibile, per tutti gli altri autoveicoli:
   - i) il segno distintivo dello Stato d’immatricolazione definito nell’allegato 3 della presente Convenzione deve figurare in cima al certificato;
   - ii) le otto indicazioni che, conformemente al comma a) del presente paragrafo, devono figurare su ogni certificato di immatricolazione, devono essere precedute o seguite rispettivamente dalle lettere A, B, C, D, E, F, G e H;
   - iii) i titoli dei certificati iscritti nella lingua o nelle lingue nazionali del Paese di immatricolazione possono essere preceduti o seguiti dalla dicitura, in francese, ’certificat d’immatriculation’.
-- d)[^97] Per i rimorchi (inclusi i semirimorchi) importati temporaneamente con modalità di trasporto diverse da quelle su strada, è considerata sufficiente una fotocopia del certificato di immatricolazione autenticata dall’autorità che ha rilasciato il detto certificato.
+- d)[^100] Per i rimorchi (inclusi i semirimorchi) importati temporaneamente con modalità di trasporto diverse da quelle su strada, è considerata sufficiente una fotocopia del certificato di immatricolazione autenticata dall’autorità che ha rilasciato il detto certificato.
 
 <sup>2.</sup> In deroga alle disposizioni del paragrafo 1 del presente articolo, un veicolo articolato non diviso mentre è in circolazione internazionale beneficerà delle disposizioni della presente Convenzione anche se non è oggetto che di una sola immatricolazione e di un solo certificato per il trattore e per il semirimorchio che lo costituiscono.
 
@@ -721,42 +726,42 @@ La legislazione nazionale può autorizzare l’uso di luci di segnalazione speci
 
 - 1. a) ogni autoveicolo in circolazione internazionale deve recare nella parte posteriore, oltre al proprio numero di immatricolazione, il segno distintivo dello Stato in cui è immatricolato;
 - b) questo segno può essere apposto separatamente o essere incorporato nella targa di immatricolazione;
-- c) quando il segno distintivo è incorporato nella targa di immatricolazione, esso deve essere riprodotto anche sulla targa di immatricolazione anteriore del veicolo, sempre che quest’ultima sia obbligatoria.[^98]
+- c) quando il segno distintivo è incorporato nella targa di immatricolazione, esso deve essere riprodotto anche sulla targa di immatricolazione anteriore del veicolo, sempre che quest’ultima sia obbligatoria.[^101]
 
-<sup>2.</sup> Ogni rimorchio agganciato ad un autoveicolo e che, in virtù dell’articolo 36 della presente Convenzione, deve recare nella parte posteriore un numero di immatricolazione deve anche recare nella parte posteriore, separatamente o incorporato nella targa di immatricolazione, il segno distintivo dello Stato in cui tale numero di immatricolazione è stato rilasciato.[^99] Le disposizioni del presente paragrafo si applicano anche se il rimorchio è immatricolato in uno Stato diverso dallo Stato di immatricolazione dell’autoveicolo cui è agganciato; se il rimorchio non è immatricolato, deve recare nella parte posteriore il segno distintivo dello Stato d’immatricolazione del veicolo trattore, eccetto quando circola in tale Stato.
+<sup>2.</sup> Ogni rimorchio agganciato ad un autoveicolo e che, in virtù dell’articolo 36 della presente Convenzione, deve recare nella parte posteriore un numero di immatricolazione deve anche recare nella parte posteriore, separatamente o incorporato nella targa di immatricolazione, il segno distintivo dello Stato in cui tale numero di immatricolazione è stato rilasciato.[^102] Le disposizioni del presente paragrafo si applicano anche se il rimorchio è immatricolato in uno Stato diverso dallo Stato di immatricolazione dell’autoveicolo cui è agganciato; se il rimorchio non è immatricolato, deve recare nella parte posteriore il segno distintivo dello Stato d’immatricolazione del veicolo trattore, eccetto quando circola in tale Stato.
 
-<sup>3.</sup> La composizione e le modalità di apposizione o di incorporazione del segno distintivo nella targa di immatricolazione devono soddisfare le condizioni definite negli allegati 2 e 3 della presente Convenzione.[^100]
+<sup>3.</sup> La composizione e le modalità di apposizione o di incorporazione del segno distintivo nella targa di immatricolazione devono soddisfare le condizioni definite negli allegati 2 e 3 della presente Convenzione.[^103]
 
 ###### Art. 38 Marchi d’identificazione
 
 Ogni autoveicolo ed ogni rimorchio in circolazione internazionale debbono recare i marchi di identificazione definiti all’allegato 4 della presente Convenzione.
 
-###### Art. 39 Prescrizioni tecniche e revisione dei veicoli[^101]
+###### Art. 39 Prescrizioni tecniche e revisione dei veicoli[^104]
 
-<sup>1.</sup> Ogni autoveicolo, ogni rimorchio e ogni complesso di veicoli in circolazione internazionale deve soddisfare le disposizioni dell’allegato 5 della presente Convenzione. Deve inoltre essere in buono stato di marcia. Tali veicoli sono considerati conformi all’allegato 5 se sono dotati di sistemi, componenti o equipaggiamenti conformi alle disposizioni tecniche di costruzione, montaggio e utilizzo previste negli strumenti giuridici internazionali di cui al paragrafo 5<sup>bis</sup> dell’articolo 8 della presente Convenzione.[^102]
+<sup>1.</sup> Ogni autoveicolo, ogni rimorchio e ogni complesso di veicoli in circolazione internazionale deve soddisfare le disposizioni dell’allegato 5 della presente Convenzione. Deve inoltre essere in buono stato di marcia. Tali veicoli sono considerati conformi all’allegato 5 se sono dotati di sistemi, componenti o equipaggiamenti conformi alle disposizioni tecniche di costruzione, montaggio e utilizzo previste negli strumenti giuridici internazionali di cui al paragrafo 5<sup>bis</sup> dell’articolo 8 della presente Convenzione.[^105]
 
 <sup>2.</sup>
 
 Le legislazioni nazionali devono prescrivere un controllo tecnico periodico:
 
 - a) degli autoveicoli destinati al trasporto di persone e aventi, escluso il sedile del conducente, più di otto posti a sedere;
-- b) degli autoveicoli destinati al trasporto di merci la cui massa massima autorizzata superi 3500 kg nonché dei rimorchi concepiti per essere agganciati a questo tipo di veicoli.[^103]
+- b) degli autoveicoli destinati al trasporto di merci la cui massa massima autorizzata superi 3500 kg nonché dei rimorchi concepiti per essere agganciati a questo tipo di veicoli.[^106]
 
-<sup>3.</sup> Le legislazioni nazionali estenderanno, nella misura del possibile, le disposizioni del paragrafo 2 ad altre categorie di veicoli.[^104]
+<sup>3.</sup> Le legislazioni nazionali estenderanno, nella misura del possibile, le disposizioni del paragrafo 2 ad altre categorie di veicoli.[^107]
 
-###### Art. 40 Disposizioni transitorie[^105]
+###### Art. 40 Disposizioni transitorie[^108]
 
 <sup>1.</sup> Per la durata di dieci anni a partire dall’entrata in vigore della presente Convenzione conformemente al paragrafo 1 dell’articolo 47, i rimorchi in circolazione internazionale beneficeranno, qualunque sia il loro peso massimo autorizzato, delle disposizioni della presente Convenzione, anche se non sono immatricolati.
 
-<sup>2.</sup> Il certificato d’immatricolazione deve essere conforme alle prescrizioni dell’articolo 35 paragrafo 1 entro cinque anni a decorrere dall’entrata in vigore di quest’ultimo. I certificati rilasciati prima di questa data sono riconosciuti reciprocamente fino alla data di scadenza su questi indicata.[^106]
+<sup>2.</sup> Il certificato d’immatricolazione deve essere conforme alle prescrizioni dell’articolo 35 paragrafo 1 entro cinque anni a decorrere dall’entrata in vigore di quest’ultimo. I certificati rilasciati prima di questa data sono riconosciuti reciprocamente fino alla data di scadenza su questi indicata.[^109]
 
 # Capitolo IV: Conducenti di autoveicoli
 
-###### Art. 41[^107] Patenti di guida
+###### Art. 41[^110] Patenti di guida
 
 - 1. a) Ogni conducente di un autoveicolo deve essere titolare di una patente di guida;
-- b)[^108] le Parti contraenti si impegnano a far sì che le patenti di guida vengano rilasciate solo dopo che le autorità competenti hanno verificato che il conducente possiede le conoscenze e le capacità richieste. Le persone abilitate a effettuare questa verifica devono possedere le qualifiche necessarie. Il contenuto e le modalità degli esami teorici e pratici sono definiti dalla legislazione nazionale;
-- c)[^109] la legislazione nazionale deve fissare le condizioni per il conseguimento della patente di guida. Deve segnatamente definire l'età minima per il possesso di una patente di guida, i requisiti medici da soddisfare e le condizioni di superamento degli esami teorici e pratici;
+- b)[^111] le Parti contraenti si impegnano a far sì che le patenti di guida vengano rilasciate solo dopo che le autorità competenti hanno verificato che il conducente possiede le conoscenze e le capacità richieste. Le persone abilitate a effettuare questa verifica devono possedere le qualifiche necessarie. Il contenuto e le modalità degli esami teorici e pratici sono definiti dalla legislazione nazionale;
+- c)[^112] la legislazione nazionale deve fissare le condizioni per il conseguimento della patente di guida. Deve segnatamente definire l'età minima per il possesso di una patente di guida, i requisiti medici da soddisfare e le condizioni di superamento degli esami teorici e pratici;
 - d) nessuna disposizione della presente Convenzione deve essere interpretata come un’interdizione alle Parti contraenti o ad una delle loro parti costitutive di esigere patenti di guida per gli altri veicoli a motore e per i ciclomotori.
 - 2. a)
   Le Parti contraenti riconosceranno:
@@ -764,9 +769,9 @@ Le legislazioni nazionali devono prescrivere un controllo tecnico periodico:
   - ii) ogni patente internazionale conforme alle disposizioni dell’allegato 7 della presente Convenzione, a condizione che sia esibita insieme alla patente nazionale corrispondente;
 - come valevole per la guida sul loro territorio di un veicolo che rientri nelle categorie coperte dalle patenti, a condizione che dette patenti siano valide e che siano state rilasciate da un’altra Parte contraente o da una delle sue parti costitutive o da un’associazione abilitata a tale scopo da tale altra Parte contraente o da una delle sue parti costitutive;
 - b) le patenti di guida rilasciate da una Parte contraente devono essere riconosciute sul territorio di un’altra Parte contraente fino al momento in cui detto territorio diventa il luogo di residenza abituale del titolare delle patenti;
-- c) le disposizioni del presente paragrafo non si applicano a patenti per allievi conducenti.[^110]
+- c) le disposizioni del presente paragrafo non si applicano a patenti per allievi conducenti.[^113]
 
-<sup>3.</sup> La legislazione nazionale può limitare la durata della validità di una patente di guida nazionale. La patente di guida internazionale è valida al massimo tre anni dalla data del rilascio e non oltre la data di scadenza della patente di guida nazionale, se questa scade prima. [^111]
+<sup>3.</sup> La legislazione nazionale può limitare la durata della validità di una patente di guida nazionale. La patente di guida internazionale è valida al massimo tre anni dalla data del rilascio e non oltre la data di scadenza della patente di guida nazionale, se questa scade prima. [^114]
 
 <sup>4.</sup>
 
@@ -774,18 +779,18 @@ Nonostante le disposizioni dei paragrafi 1 e 2:
 
 - a) quando la validità della patente di guida è subordinata, con una speciale menzione, al possesso da parte dell’interessato di determinati apparecchi o a determinati adattamenti del veicolo per tenere conto dell’invalidità del conducente, la patente sarà riconosciuta valida soltanto se saranno osservate tali prescrizioni;
 - b) le Parti contraenti possono rifiutare di riconoscere la validità sul loro territorio di ogni patente di guida il cui titolare non abbia compiuto 18 anni;
-- c) le Parti contraenti possono rifiutare di riconoscere la validità sul loro territorio, per la guida degli autoveicoli o dei complessi di veicoli delle categorie C, D, CE e DE previste negli allegati 6 e 7 della presente Convenzione, di ogni patente di guida il cui titolare non abbia compiuto 21 anni.[^112]
+- c) le Parti contraenti possono rifiutare di riconoscere la validità sul loro territorio, per la guida degli autoveicoli o dei complessi di veicoli delle categorie C, D, CE e DE previste negli allegati 6 e 7 della presente Convenzione, di ogni patente di guida il cui titolare non abbia compiuto 21 anni.[^115]
 
-<sup>5.</sup> La patente internazionale potrà essere rilasciata soltanto al titolare di una patente nazionale per il rilascio della quale saranno state soddisfatte le condizioni minime fissate dalla presente Convenzione. La patente di guida internazionale sarà rilasciata soltanto dalla Parte contraente sul cui territorio si trova la residenza abituale del titolare e che ha rilasciato la patente di guida nazionale o ha riconosciuto la patente di guida rilasciata da un’altra Parte contraente; non sarà valida su detto territorio.[^113]
+<sup>5.</sup> La patente internazionale potrà essere rilasciata soltanto al titolare di una patente nazionale per il rilascio della quale saranno state soddisfatte le condizioni minime fissate dalla presente Convenzione. La patente di guida internazionale sarà rilasciata soltanto dalla Parte contraente sul cui territorio si trova la residenza abituale del titolare e che ha rilasciato la patente di guida nazionale o ha riconosciuto la patente di guida rilasciata da un’altra Parte contraente; non sarà valida su detto territorio.[^116]
 
 <sup>6.</sup>
 
 Le disposizioni del presente articolo non obbligano le Parti contraenti:
 
 - a) a riconoscere la validità delle patenti nazionali rilasciate sul territorio di un’altra Parte contraente a persone aventi la loro residenza abituale sul loro territorio al momento di tale rilascio o la cui residenza abituale è stata trasferita sul loro territorio dopo tale rilascio;
-- b) a riconoscere la validità delle patenti nazionali rilasciate a conducenti la cui residenza abituale al momento del rilascio non si trovava sul territorio in cui la patente è stata rilasciata o la cui residenza è stata trasferita, dopo tale rilascio, in un altro territorio.[^114]
+- b) a riconoscere la validità delle patenti nazionali rilasciate a conducenti la cui residenza abituale al momento del rilascio non si trovava sul territorio in cui la patente è stata rilasciata o la cui residenza è stata trasferita, dopo tale rilascio, in un altro territorio.[^117]
 
-7.[^115] ...
+7.[^118] ...
 
 ###### Art. 42 Sospensione della validità delle patenti di guida
 
@@ -802,7 +807,7 @@ Le Parti contraenti o le loro parti costitutive possono ritirare ad un conducent
 
 <sup>3.</sup> Nulla nella presente Convenzione dovrà essere interpretato come un’interdizione alle Parti contraenti o ad una delle loro parti costitutive di impedire ad un conducente titolare di una patente di guida, nazionale o internazionale, di guidare se è evidente o provato che il suo stato non gli consente di guidare con sicurezza o se il diritto di guidare gli è stato ritirato nello Stato in cui ha la sua residenza abituale.
 
-###### Art. 43[^116] Disposizioni transitorie
+###### Art. 43[^119] Disposizioni transitorie
 
 <sup>1.</sup> Le Parti contraenti rilasciano le patenti di guida nazionali conformemente alle nuove disposizioni dell’allegato 6 al più tardi 5 anni dopo la loro entrata in vigore. Le patenti di guida nazionali, rilasciate prima della scadenza di detto termine conformemente alle precedenti disposizioni dell’articolo 41, dell’articolo 43 e dell’allegato 6 della presente Convenzione, saranno riconosciute fino alla data di scadenza della loro validità.
 
@@ -819,7 +824,7 @@ I velocipedi senza motore in circolazione internazionale debbono:
 - a) avere un freno efficace;
 - b) essere muniti di un campanello capace di essere udito ad una distanza sufficiente e non recare alcun altro avvisatore acustico;
 - c) essere muniti di un dispositivo rifrangente rosso verso il dietro e di dispositivi che consentano di mostrare una luce bianca o giallo-selettivo verso l’avanti ed una luce rossa verso il dietro.
-- [tab] ... [^117]
+- [tab] ... [^120]
 
 <sup>2.</sup>
 
@@ -828,9 +833,9 @@ Sul territorio delle Parti contraenti che non hanno, conformemente al paragrafo 
 - a) avere due freni indipendenti;
 - b) essere muniti di un campanello, o di un altro avvisatore acustico, capace di essere udito a distanza sufficiente;
 - c) essere muniti di un efficace dispositivo di scappamento silenzioso;
-- d)[^118] essere muniti di dispositivi che consentano di mostrare una luce bianca o giallo-selettivo verso l’avanti, nonché una luce rossa ed un dispositivo rifrangente rosso verso il dietro;
+- d)[^121] essere muniti di dispositivi che consentano di mostrare una luce bianca o giallo-selettivo verso l’avanti, nonché una luce rossa ed un dispositivo rifrangente rosso verso il dietro;
 - e) recare il marchio d’identificazione definito all’allegato 4 della presente Convenzione.
-- [tab] ... [^119]
+- [tab] ... [^122]
 
 <sup>3.</sup> Sul territorio delle Parti contraenti che hanno, conformemente al paragrafo 2 dell’articolo 54 della presente Convenzione, fatto una dichiarazione assimilante i ciclomotori ai motocicli, le condizioni cui debbono soddisfare i ciclomotori per essere ammessi in circolazione internazionale sono quelle definite per i motocicli all’allegato 5 della presente Convenzione.
 
@@ -838,7 +843,7 @@ Sul territorio delle Parti contraenti che non hanno, conformemente al paragrafo 
 
 ###### Art. 45
 
-<sup>1.</sup> La presente Convenzione sarà aperta presso la sede dell’Organizzazione delle Nazioni Unite a New York fino al 31 dicembre 1969 alla firma di tutti gli Stati membri dell’Organizzazione delle Nazioni Unite o membri di una delle sue istituzioni specializzate o dell’Agenzia Internazionale dell’Energia Atomica o Parti dello Statuto della Corte internazionale di Giustizia[^120], e di ogni altro Stato invitato dall’Assemblea generale dell’Organizzazione delle Nazioni Unite a divenire Parte della Convenzione.
+<sup>1.</sup> La presente Convenzione sarà aperta presso la sede dell’Organizzazione delle Nazioni Unite a New York fino al 31 dicembre 1969 alla firma di tutti gli Stati membri dell’Organizzazione delle Nazioni Unite o membri di una delle sue istituzioni specializzate o dell’Agenzia Internazionale dell’Energia Atomica o Parti dello Statuto della Corte internazionale di Giustizia[^123], e di ogni altro Stato invitato dall’Assemblea generale dell’Organizzazione delle Nazioni Unite a divenire Parte della Convenzione.
 
 <sup>2.</sup> La presente Convenzione è soggetta a ratifica. Gli strumenti di ratifica saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 
@@ -862,7 +867,7 @@ Sul territorio delle Parti contraenti che non hanno, conformemente al paragrafo 
 
 ###### Art. 48
 
-Alla sua entrata in vigore, la presente Convenzione abrogherà e sostituirà, nelle relazioni tra le Parti contraenti, la Convenzione internazionale relativa alla circolazione automobilistica[^121] e la Convenzione internazionale relativa alla circolazione stradale firmate ambedue a Parigi il 24 aprile 1926, la Convenzione sulla regolazione della circolazione automobilistica interamericana aperta alla firma a Washington il 15 dicembre 1943 e la Convenzione sulla circolazione stradale aperta alla firma a Ginevra il 19 settembre 1949.
+Alla sua entrata in vigore, la presente Convenzione abrogherà e sostituirà, nelle relazioni tra le Parti contraenti, la Convenzione internazionale relativa alla circolazione automobilistica[^124] e la Convenzione internazionale relativa alla circolazione stradale firmate ambedue a Parigi il 24 aprile 1926, la Convenzione sulla regolazione della circolazione automobilistica interamericana aperta alla firma a Washington il 15 dicembre 1943 e la Convenzione sulla circolazione stradale aperta alla firma a Ginevra il 19 settembre 1949.
 
 ###### Art. 49
 
@@ -971,7 +976,7 @@ Allegato 1
 
 7. Le Parti contraenti possono subordinare l’ammissione in circolazione internazionale, su determinate strade accidentate o in determinate regioni a rilievo accidentato del loro territorio, degli autoveicoli la cui massa massima autorizzata superi 3,500 kg (7700 libbre) al rispetto delle prescrizioni speciali imposte dalla loro legislazione nazionale per l’ammissione su tali strade, o in tali regioni, dei veicoli della stessa massa massima autorizzata da esse immatricolati.
 
-7<sup>bis</sup>. ... [^122]
+7<sup>bis</sup>. ... [^125]
 
 8. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio ogni autoveicolo munito di proiettori di incrocio a fascio asimmetrico allorché la regolazione dei fasci di luce non è adatta al senso di circolazione nel loro territorio.
 
@@ -1354,7 +1359,7 @@ Allegato 6
 
 - 1. Cognome;
 - 2. Nome/i e altri cognomi;
-- 3. Data e luogo di nascita[^123];
+- 3. Data e luogo di nascita[^126];
 - 4a) Data di rilascio;
 - 4b) Data di scadenza;
 - 4c) Nome o timbro dell’autorità che ha rilasciato la patente;
@@ -1612,7 +1617,7 @@ Riserve e dichiarazioni
 
 Riserve
 
-...[^124]
+...[^127]
 
 Ad articolo 18 paragrafo 3
 
@@ -1670,126 +1675,129 @@ Segni distintivi dei veicoli in circolazione internazionale
 | Marocco | MA | Zimbabwe | ZW |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 15 dic. 1978 (RU 1993 400).
-[^2]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
-[^3]: Per il comma supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
-[^4]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^5]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^6]: Nuovo termine giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402). Di tale mod. è tenuto conto in tutto il presente testo.
-[^7]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
-[^8]: Per l’alinea addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
-[^9]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 4).
-[^10]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^11]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^12]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^13]: RS 0.741.20
+[^2]: Introdotta dagli emendamenti del 14 dic. 2020, in vigore dal 14 lug. 2022 (RU 2022 51).
+[^3]: Introdotta dagli emendamenti del 14 dic. 2020, in vigore dal 14 lug. 2022 (RU 2022 51).
+[^4]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
+[^5]: Per il comma supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
+[^6]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^7]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^8]: Nuovo termine giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402). Di tale mod. è tenuto conto in tutto il presente testo.
+[^9]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
+[^10]: Per l’alinea addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 3).
+[^11]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 4).
+[^12]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^13]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
 [^14]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^15]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^16]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 5).
-[^17]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 6).
-[^18]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^19]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^15]: RS 0.741.20
+[^16]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^17]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^18]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 5).
+[^19]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 6).
 [^20]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^21]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 6).
-[^22]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 7).
-[^23]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 7).
-[^24]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 7).
-[^25]: Introdotto dagli emendamenti del 26 mar. 2014, in vigore dal 23 mar. 2016 (RU 2016 1019).
-[^26]: I regolamenti dell’ONU all. all’Acc. conchiuso a Ginevra il 20 mar. 1958 concernente l’accettazione di prescrizioni tecniche uniformi per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni, rilasciate sulla base di tali prescrizioni (RS 0.741.411). I regolamenti tecnici dell’ONU elaborati nel quadro dell’Acc. concluso a Ginevra il 25 giu. 1998 sull’approvazione di regolamenti tecnici applicabili a livello mondiale ai veicoli a motore, agli accessori e alle parti che possono essere installati e/o utilizzati sui veicoli a motore.
-[^27]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^28]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 8).
-[^29]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 9).
-[^30]: Per il par. integrativo vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 9).
-[^31]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^32]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^21]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^22]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^23]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 6).
+[^24]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 7).
+[^25]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 7).
+[^26]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 7).
+[^27]: Introdotto dagli emendamenti del 26 mar. 2014, in vigore dal 23 mar. 2016 (RU 2016 1019).
+[^28]: I regolamenti dell’ONU all. all’Acc. conchiuso a Ginevra il 20 mar. 1958 concernente l’accettazione di prescrizioni tecniche uniformi per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni, rilasciate sulla base di tali prescrizioni (RS 0.741.411). I regolamenti tecnici dell’ONU elaborati nel quadro dell’Acc. concluso a Ginevra il 25 giu. 1998 sull’approvazione di regolamenti tecnici applicabili a livello mondiale ai veicoli a motore, agli accessori e alle parti che possono essere installati e/o utilizzati sui veicoli a motore.
+[^29]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^30]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 8).
+[^31]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 9).
+[^32]: Per il par. integrativo vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 9).
 [^33]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^34]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
-[^35]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
+[^34]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^35]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
 [^36]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
 [^37]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
-[^38]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 11).
-[^39]: Aggiornato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^40]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 12).
-[^41]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 12).
-[^42]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 13).
-[^43]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 14).
-[^44]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^45]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^46]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 15).
-[^47]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, anness,o n. 15).
-[^48]: Parole stralciate giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^49]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 15).
-[^50]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^51]: Originario par. d).
-[^52]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
-[^53]: Per il par. addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
+[^38]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
+[^39]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
+[^40]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 11).
+[^41]: Aggiornato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^42]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 12).
+[^43]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 12).
+[^44]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 13).
+[^45]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 14).
+[^46]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^47]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^48]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 15).
+[^49]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, anness,o n. 15).
+[^50]: Parole stralciate giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^51]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 15).
+[^52]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^53]: Originario par. d).
 [^54]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
-[^55]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
+[^55]: Per il par. addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
 [^56]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
-[^57]: Aggiornato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^58]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 17).
-[^59]: Per i par. supplementari vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 17).
-[^60]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^61]: Nuovo testo del per. giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^62]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
-[^63]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
-[^64]: Per il testo addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
-[^65]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^66]: Introdotto giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^67]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
-[^68]: Par. stralciato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^57]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
+[^58]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 16).
+[^59]: Aggiornato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^60]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 17).
+[^61]: Per i par. supplementari vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 17).
+[^62]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^63]: Nuovo testo del per. giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^64]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
+[^65]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
+[^66]: Per il testo addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
+[^67]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^68]: Introdotto giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
 [^69]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
-[^70]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^71]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
-[^72]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
-[^73]: Per il par. addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
-[^74]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^75]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
-[^76]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
-[^77]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^78]: Abrogato dagli emendamenti del 28 set. 2004, con effetto dal 28 mar. 2006 (RU 2007 3594).
-[^79]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^80]: Originario par. 3.
-[^81]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 20).
-[^82]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^70]: Par. stralciato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^71]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
+[^72]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^73]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 18).
+[^74]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
+[^75]: Per il par. addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
+[^76]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^77]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
+[^78]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 19).
+[^79]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^80]: Abrogato dagli emendamenti del 28 set. 2004, con effetto dal 28 mar. 2006 (RU 2007 3594).
+[^81]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^82]: Originario par. 3.
 [^83]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 20).
-[^84]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 20).
-[^85]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 20bis).
-[^86]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^87]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 21).
-[^88]: Per il par. addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 21).
-[^89]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 22).
-[^90]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402)
-[^91]: Per l’alinea addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 24).
-[^92]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^93]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^94]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 26).
-[^95]: Comma settimo introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^96]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^97]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^98]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^99]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^100]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^101]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^102]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 23 mar. 2016 (RU 2016 1019).
-[^103]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^104]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^105]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^84]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^85]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 20).
+[^86]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 20).
+[^87]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 20bis).
+[^88]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^89]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 21).
+[^90]: Per il par. addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 21).
+[^91]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 22).
+[^92]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402)
+[^93]: Per l’alinea addizionale vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 24).
+[^94]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^95]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^96]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 26).
+[^97]: Introdotto dagli emendamenti del 14 dic. 2020, in vigore dal 14 lug. 2022 (RU 2022 51).
+[^98]: Comma settimo introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^99]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^100]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^101]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^102]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^103]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^104]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^105]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 23 mar. 2016 (RU 2016 1019).
 [^106]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^107]: Aggiornato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
-[^108]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^109]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^110]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^107]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^108]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^109]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^110]: Aggiornato giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
 [^111]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
 [^112]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
 [^113]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
 [^114]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^115]: Abrogato dagli emendamenti del 28 set. 2004, con effetto dal 28 mar. 2006 (RU 2007 3599).
+[^115]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
 [^116]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^117]: Per il comma supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
-[^118]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
-[^119]: Per il comma supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
-[^120]: RS 0.193.501
-[^121]: RS 0.741.11
-[^122]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
-[^123]: Il luogo di nascita può essere sostituito da altre precisazioni stabilite dalla legislazione nazionale.
-[^124]: Il 12 dicembre 2005, la Svizzera ha notificato al Segretario generale dell’Organizzazione delle Nazioni Unite la sua decisione di ritirare la riserva formulata al momento della ratifica riguardo all’articolo 11 paragrafo 1 lettera a. Ritirata con effetto dal 28 mar. 2006 (RU 2006 1881).
+[^117]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^118]: Abrogato dagli emendamenti del 28 set. 2004, con effetto dal 28 mar. 2006 (RU 2007 3599).
+[^119]: Nuovo testo giusta gli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
+[^120]: Per il comma supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
+[^121]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
+[^122]: Per il comma supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
+[^123]: RS 0.193.501
+[^124]: RS 0.741.11
+[^125]: Per il par. supplementare vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 27).
+[^126]: Il luogo di nascita può essere sostituito da altre precisazioni stabilite dalla legislazione nazionale.
+[^127]: Il 12 dicembre 2005, la Svizzera ha notificato al Segretario generale dell’Organizzazione delle Nazioni Unite la sua decisione di ritirare la riserva formulata al momento della ratifica riguardo all’art. 11 para. 1 lett. a. Ritirata con effetto dal 28 mar. 2006 (RU 2006 1881).

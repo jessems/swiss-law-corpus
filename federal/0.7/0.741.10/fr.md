@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2020-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20200519/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20200519-fr-xml-1.xml"
+version: "2022-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220714/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220714-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 décembre 1991
 
 Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 19 mai 2020)
+(Etat le 14 juillet 2022)
 
 Les Parties contractantes,
 
@@ -40,6 +40,8 @@ sont convenues des dispositions suivantes:
 Pour l’application des dispositions de la présente Convention, les termes ci-après auront le sens qui leur est donné dans le présent article:
 
 - a) le terme «législation nationale» d’une Partie contractante désigne l’ensemble des lois et règlements nationaux ou locaux en vigueur sur le territoire de cette Partie contractante;
+- ab)[^2] le terme «système de conduite automatisé» désigne un dispositif associant des éléments matériels et logiciels permettant d’assurer le contrôle dynamique d’un véhicule de façon ininterrompue;
+- ac)[^3] le terme «contrôle dynamique» désigne l’exécution de toutes les fonctions opérationnelles et tactiques en temps réel nécessaires au déplacement du véhicule. Il s’agit notamment du contrôle du déplacement latéral et longitudinal du véhicule, de la surveillance de la route, des réactions aux événements survenant dans la circulation routière, ainsi que de la préparation et du signalement des manœuvres;
 - b)
   un véhicule est dit en «circulation internationale» sur le territoire d’un état lorsque:
   - i) il appartient à une personne physique ou morale qui a sa résidence normale hors de cet État,
@@ -47,14 +49,14 @@ Pour l’application des dispositions de la présente Convention, les termes ci-
   - iii) et il y est temporairement importé;
 - toute Partie contractante restant libre, toutefois, de refuser de considérer comme étant en «circulation internationale» tout véhicule qui serait resté sur son territoire pendant plus d’un an sans une interruption importante, dont cette Partie contractante peut fixer la durée.
 - Un ensemble de véhicules est dit en «circulation internationale» si l’un au moins des véhicules qui le composent répond à la définition.
-- c)[^2] le terme «agglomération» désigne un espace qui comprend des immeubles bâtis et dont les entrées et les sorties sont spécialement désignées comme telles, ou qui est défini de quelque autre manière dans la législation nationale;
-- [tab] ...[^3]
+- c)[^4] le terme «agglomération» désigne un espace qui comprend des immeubles bâtis et dont les entrées et les sorties sont spécialement désignées comme telles, ou qui est défini de quelque autre manière dans la législation nationale;
+- [tab] ...[^5]
 - d) le terme «route» désigne toute l’emprise de tout chemin ou rue ouvert à la circulation publique;
 - e) le terme «chaussée» désigne la partie de la route normalement utilisée pour la circulation des véhicules; une route peut comporter plusieurs chaussées nettement séparées l’une de l’autre, notamment par un terre-plein central ou une différence de niveau;
 - f) sur les chaussées où une voie latérale ou une piste ou des voies latérales ou des pistes sont réservées à la circulation de certains véhicules, le terme «bord de la chaussée» désigne, pour les autres usagers de la route, le bord du reste de la chaussée;
 - g) le terme «voie» désigne l’une quelconque des bandes longitudinales, matérialisées ou non par des marques routières longitudinales, mais ayant une largeur suffisante pour permettre l’écoulement d’une file d’automobiles autres que des motocycles, en lesquelles peut être subdivisée la chaussée;
-- g<sup>bis</sup>)[^4] Le terme «voie cyclable» désigne la partie d’une chaussée conçue pour les cycles. Une voie cyclable est séparée du reste de la chaussée par des marques routières longitudinales;
-- g<sup>ter</sup>)[^5] le terme «piste cyclable» désigne une route indépendante ou la partie d’une route destinée aux cyclistes et indiquée comme telle par des signaux. Une piste cyclable est séparée des autres routes ou des autres parties de la même route par des aménagements matériels;
+- g<sup>bis</sup>)[^6] Le terme «voie cyclable» désigne la partie d’une chaussée conçue pour les cycles. Une voie cyclable est séparée du reste de la chaussée par des marques routières longitudinales;
+- g<sup>ter</sup>)[^7] le terme «piste cyclable» désigne une route indépendante ou la partie d’une route destinée aux cyclistes et indiquée comme telle par des signaux. Une piste cyclable est séparée des autres routes ou des autres parties de la même route par des aménagements matériels;
 - h) le terme «intersection» désigne toute croisée à niveau, jonction ou bifurcation de routes, y compris les places formées par de telles croisées, jonctions ou bifurcations;
 - i) le terme «passage à niveau» désigne tout croisement à niveau d’une route et d’une voie de chemin de fer ou de tramway à plate-forme indépendante;
 - j)
@@ -68,8 +70,8 @@ Pour l’application des dispositions de la présente Convention, les termes ci-
   - ii) «En stationnement», lorsqu’il est immobilisé pour une raison autre que la nécessité d’éviter un conflit avec un autre usager de la route ou un obstacle ou d’obéir aux prescriptions de la réglementation de la circulation et que son immobilisation ne se limite pas au temps nécessaire pour prendre ou déposer des personnes ou des choses.
 - Les Parties contractantes pourront, toutefois, considérer comme «à l’arrêt» les véhicules immobilisés dans les conditions définies à l’alinéa ii) ci-dessus si la durée de l’immobilisation n’excède pas une limite de temps fixée par la législation nationale et considérer comme «en stationnement» les véhicules immobilisés dans les conditions définies à l’alinéa i) ci-dessus si la durée de l’immobilisation excède une limite de temps fixée par la législation nationale.
 - l) le terme «cycle» désigne tout véhicule qui a deux roues au moins et qui est propulsé exclusivement par l’énergie musculaire des personnes se trouvant sur ce véhicule, notamment à l’aide de pédales ou de manivelles;
-- m) le terme «cyclomoteur» désigne tout véhicule à deux ou trois roues qui est pourvu d’un moteur thermique de propulsion de cylindrée au plus égale à 50 cm<sup>3</sup> (3,05 pouces cubes) et dont la limite de vitesse, par construction, n’excède pas 50 km (30 miles) à l’heure. Les Parties contractantes peuvent, toutefois, ne pas considérer comme cyclomoteurs, au regard de leur législation nationale, les engins qui n’ont pas les caractéristiques des cycles quant à leurs possibilités d’emploi, notamment la caractéristique de pouvoir être mus par des pédales, ou dont la vitesse maximale, par construction, la masse[^6] ou certaines caractéristiques du moteur excèdent des limites données. Rien dans la présente définition ne saurait être interprété comme empêchant les Parties contractantes d’assimiler complètement les cyclomoteurs aux cycles pour l’application des prescriptions de leur législation nationale sur la circulation routière;
-- n)[^7] le terme «motocycle» désigne tout véhicule à deux roues, avec ou sans side-car, pourvu d’un moteur de propulsion. Les Parties contractantes peuvent, dans leur législation nationale, assimiler aux motocycles les véhicules à trois roues dont la masse à vide n’excède pas 400 kg (900 livres). Le terme «motocycle» n’englobe pas les cyclomoteurs; toutefois, les Parties contractantes peuvent, à condition de faire une déclaration à cet effet, conformément au paragraphe 2 de l’article 54 de la présente Convention, assimiler les cyclomoteurs aux motocycles pour l’application de la Convention;
+- m) le terme «cyclomoteur» désigne tout véhicule à deux ou trois roues qui est pourvu d’un moteur thermique de propulsion de cylindrée au plus égale à 50 cm<sup>3</sup> (3,05 pouces cubes) et dont la limite de vitesse, par construction, n’excède pas 50 km (30 miles) à l’heure. Les Parties contractantes peuvent, toutefois, ne pas considérer comme cyclomoteurs, au regard de leur législation nationale, les engins qui n’ont pas les caractéristiques des cycles quant à leurs possibilités d’emploi, notamment la caractéristique de pouvoir être mus par des pédales, ou dont la vitesse maximale, par construction, la masse[^8] ou certaines caractéristiques du moteur excèdent des limites données. Rien dans la présente définition ne saurait être interprété comme empêchant les Parties contractantes d’assimiler complètement les cyclomoteurs aux cycles pour l’application des prescriptions de leur législation nationale sur la circulation routière;
+- n)[^9] le terme «motocycle» désigne tout véhicule à deux roues, avec ou sans side-car, pourvu d’un moteur de propulsion. Les Parties contractantes peuvent, dans leur législation nationale, assimiler aux motocycles les véhicules à trois roues dont la masse à vide n’excède pas 400 kg (900 livres). Le terme «motocycle» n’englobe pas les cyclomoteurs; toutefois, les Parties contractantes peuvent, à condition de faire une déclaration à cet effet, conformément au paragraphe 2 de l’article 54 de la présente Convention, assimiler les cyclomoteurs aux motocycles pour l’application de la Convention;
 - o) le terme «véhicule à moteur» désigne, à l’exception des cyclomoteurs sur le territoire des Parties contractantes qui ne les ont pas assimilés aux motocycles et à l’exception des véhicules qui se déplacent sur rails, tout véhicule pourvu d’un moteur de propulsion et circulant sur route par ses moyens propres;
 - p) le terme «automobile» désigne ceux des véhicules à moteur qui servent normalement au transport sur route de personnes ou de choses ou à la traction sur route de véhicules utilisés pour le transport de personnes ou de choses. Ce terme englobe les trolleybus, c’est-à-dire les véhicules reliés à une ligne électrique et ne circulant pas sur rails. Il n’englobe pas les véhicules, tels que les tracteurs agricoles, dont l’utilisation pour le transport sur route de personnes ou de choses ou la traction sur route de véhicules utilisés pour le transport de personnes ou de choses n’est qu’accessoire;
 - q) le terme «remorque» désigne tout véhicule destiné à être attelé à un véhicule à moteur; ce terme englobe les semi-remorques;
@@ -83,7 +85,7 @@ Pour l’application des dispositions de la présente Convention, les termes ci-
 - y) le terme «masse en charge» désigne la masse effective du véhicule tel qu’il est chargé, l’équipage et les passagers restant à bord;
 - z) les termes «sens de la circulation» et «correspondant au sens de la circulation» désignent la droite lorsque, d’après la législation nationale, le conducteur d’un véhicule doit croiser un autre véhicule en laissant ce véhicule à sa gauche; ils désignent la gauche dans le cas contraire;
 - aa) l’obligation pour le conducteur d’un véhicule de «céder le passage» à d’autres véhicules signifie que ce conducteur ne doit pas continuer sa marche ou sa manoeuvre ou la reprendre si cela risque d’obliger les conducteurs d’autres véhicules à modifier brusquement la direction ou la vitesse de leurs véhicules.
-- [tab] ...[^8]
+- [tab] ...[^10]
 
 ###### Art. 2 Annexes de la Convention
 
@@ -109,15 +111,15 @@ Les annexes de la présente Convention, savoir:
 
 <sup>3.</sup> Sous réserve des dérogations prévues à l’annexe 1 de la présente Convention, les Parties contractantes seront tenues d’admettre sur leur territoire en circulation internationale les automobiles et les remorques remplissant les conditions définies par le chapitre III de la présente Convention et dont les conducteurs remplissent les conditions définies par le chapitre IV; elles seront tenues de reconnaître aussi les certificats d’immatriculation délivrés conformément aux dispositions du chapitre III comme attestant, jusqu’à preuve du contraire, que les véhicules qui en font l’objet remplissent les conditions définies audit chapitre III.
 
-4.[^9] Les mesures qu’ont prises, ou que prendront les Parties contractantes, soit unilatéralement, soit par voie d’accords bilatéraux ou multilatéraux, pour admettre sur leur territoire en circulation internationale des automobiles et des remorques qui ne remplissent pas toutes les conditions définies au chapitre III de la présente Convention et pour reconnaître, en dehors des cas prévus au chapitre IV, la validité sur leur territoire de permis délivrés par une autre Partie contractante, seront considérées comme conformes à l’objet de la présente Convention.
+4.[^11] Les mesures qu’ont prises, ou que prendront les Parties contractantes, soit unilatéralement, soit par voie d’accords bilatéraux ou multilatéraux, pour admettre sur leur territoire en circulation internationale des automobiles et des remorques qui ne remplissent pas toutes les conditions définies au chapitre III de la présente Convention et pour reconnaître, en dehors des cas prévus au chapitre IV, la validité sur leur territoire de permis délivrés par une autre Partie contractante, seront considérées comme conformes à l’objet de la présente Convention.
 
 <sup>5.</sup> Les Parties contractantes seront tenues d’admettre en circulation internationale sur leur territoire les cycles et les cyclomoteurs remplissant les conditions techniques définies au chapitre V de la présente Convention et dont le conducteur a sa résidence normale sur le territoire d’une autre Partie contractante. Aucune Partie contractante ne pourra exiger que les conducteurs de cycles ou de cyclomoteurs en circulation internationale soient titulaires d’un permis de conduire; toutefois, les Parties contractantes qui auront, conformément au paragraphe 2 de l’article 54 de la présente Convention, fait une déclaration assimilant les cyclomoteurs aux motocycles pourront exiger un permis de conduire des conducteurs de cyclomoteurs en circulation internationale.
 
-5<sup>bis</sup>. Les Parties contractantes prendront les mesures nécessaires afin que l’enseignement de la sécurité routière soit dispensé dans les écoles, à tous les niveaux, de façon systématique et continue.[^10]
+5<sup>bis</sup>. Les Parties contractantes prendront les mesures nécessaires afin que l’enseignement de la sécurité routière soit dispensé dans les écoles, à tous les niveaux, de façon systématique et continue.[^12]
 
-5<sup>ter</sup>. Dans tous les cas où des cours de conduite pour apprentis conducteurs sont dispensés par des établissements professionnels d’enseignement de la conduite, les législations nationales doivent fixer des exigences minimales relatives aux antécédents et aux qualifications du personnel chargé de dispenser lesdits cours.[^11]
+5<sup>ter</sup>. Dans tous les cas où des cours de conduite pour apprentis conducteurs sont dispensés par des établissements professionnels d’enseignement de la conduite, les législations nationales doivent fixer des exigences minimales relatives aux antécédents et aux qualifications du personnel chargé de dispenser lesdits cours.[^13]
 
-<sup>6.</sup> Les Parties contractantes s’engagent à communiquer à toute Partie contractante qui les leur demandera les renseignements propres à établir l’identité de la personne au nom de laquelle un véhicule à moteur, ou une remorque attelée à un tel véhicule, est immatriculé sur leur territoire lorsque la demande présentée indique que, sur le territoire de la Partie contractante demanderesse, le véhicule a été impliqué dans un accident ou le conducteur de ce véhicule a commis une infraction grave aux règlements sur la circulation routière pouvant donner lieu à des sanctions importantes ou au retrait du permis de conduire.[^12]
+<sup>6.</sup> Les Parties contractantes s’engagent à communiquer à toute Partie contractante qui les leur demandera les renseignements propres à établir l’identité de la personne au nom de laquelle un véhicule à moteur, ou une remorque attelée à un tel véhicule, est immatriculé sur leur territoire lorsque la demande présentée indique que, sur le territoire de la Partie contractante demanderesse, le véhicule a été impliqué dans un accident ou le conducteur de ce véhicule a commis une infraction grave aux règlements sur la circulation routière pouvant donner lieu à des sanctions importantes ou au retrait du permis de conduire.[^14]
 
 <sup>7.</sup> Les mesures qu’ont prises, ou prendront, les Parties contractantes, soit unilatéralement, soit par voie d’accords bilatéraux ou multilatéraux, pour faciliter la circulation routière internationale par la simplification des formalités de douane, de police et de santé et des autres formalités du même genre, ainsi que les mesures prises pour faire coïncider les compétences et les heures d’ouverture des bureaux et des postes de douane à un même point frontière, seront considérées comme conformes à l’objet de la présente Convention.
 
@@ -125,16 +127,16 @@ Les annexes de la présente Convention, savoir:
 
 ###### Art. 4 Signalisation
 
-Les Parties contractantes à la présente Convention qui ne seraient pas Parties contractantes à la Convention sur la signalisation routière[^13] ouverte à la signature à Vienne le même jour que la présente Convention s’engagent:
+Les Parties contractantes à la présente Convention qui ne seraient pas Parties contractantes à la Convention sur la signalisation routière[^15] ouverte à la signature à Vienne le même jour que la présente Convention s’engagent:
 
-- a)[^14] à ce que tous les signaux routiers, signaux lumineux de circulation et marques routières mis en place sur son territoire constituent un système cohérent et soient conçus et implantés de manière à être facilement reconnaissables;
+- a)[^16] à ce que tous les signaux routiers, signaux lumineux de circulation et marques routières mis en place sur son territoire constituent un système cohérent et soient conçus et implantés de manière à être facilement reconnaissables;
 - b) à ce que le nombre des types de signaux soit limité et que les signaux ne soient implantés qu’aux endroits où leur présence est jugée utile;
 - c) à ce que les signaux d’avertissement de danger soient implantés à une distance suffisante des obstacles pour annoncer efficacement ceux-ci aux conducteurs;
 - d)
   et à faire en sorte qu’il soit interdit:
   - i) de faire figurer sur un signal, sur son support ou sur toute autre installation servant à régler la circulation quoi que ce soit qui ne se rattache pas à l’objet de ce signal ou de cette installation; toutefois, lorsque les Parties contractantes ou leurs subdivisions autorisent une association sans but lucratif à implanter les signaux d’indication, elles peuvent permettre que l’emblème de cette association figure sur le signal ou sur son support, à condition que la compréhension du signal n’en soit pas rendue moins aisée,
   - ii) de mettre en place des panneaux, affiches, marques ou installations qui risquent soit d’être confondus avec des signaux ou d’autres installations servant à régler la circulation, soit d’en réduire la visibilité ou l’efficacité, soit d’éblouir les usagers de la route ou de distraire leur attention de façon dangereuse pour la sécurité de la circulation,
-  - iii)[^15] d’installer sur les trottoirs et accotements des dispositifs ou équipements susceptibles de gêner inutilement la circulation des piétons, notamment des personnes âgées et des handicapés.
+  - iii)[^17] d’installer sur les trottoirs et accotements des dispositifs ou équipements susceptibles de gêner inutilement la circulation des piétons, notamment des personnes âgées et des handicapés.
 
 # Chapitre II Règles applicables à la circulation routière
 
@@ -150,7 +152,7 @@ Les Parties contractantes à la présente Convention qui ne seraient pas Parties
 
 <sup>2.</sup> Les usagers de la route sont tenus d’obtempérer immédiatement à toute injonction des agents réglant la circulation.
 
-3.[^16] Il est recommandé que les législations nationales prévoient que sont notamment considérés comme injonctions des agents réglant la circulation:
+3.[^18] Il est recommandé que les législations nationales prévoient que sont notamment considérés comme injonctions des agents réglant la circulation:
 
 - a) le bras levé verticalement; ce geste signifie «attention, arrêt» pour tous les usagers de la route, sauf pour les conducteurs qui ne pourraient plus s’arrêter dans des conditions de sécurité suffisantes; de plus, si ce geste est fait à une intersection, il n’impose pas l’arrêt aux conducteurs déjà engagés dans l’intersection;
 - b) le bras ou les bras tendus horizontalement; ce geste signifie «arrêt» pour tous les usagers de la route qui viennent, quel que soit le sens de leur marche, de directions coupant celle qui est indiquée par le ou les bras tendus; après avoir fait ce geste, l’agent réglant la circulation pourra abaisser le bras ou les bras; pour les conducteurs se trouvant en face de l’agent ou derrière lui, ce geste signifie également «arrêt»;
@@ -162,45 +164,45 @@ Les Parties contractantes à la présente Convention qui ne seraient pas Parties
 
 <sup>1.</sup> Les usagers de la route doivent éviter tout comportement susceptible de constituer un danger ou un obstacle pour la circulation, de mettre en danger des personnes ou de causer un dommage à des propriétés publiques ou privées.
 
-2.[^17] Il est recommandé que les législations nationales prévoient que les usagers de la route doivent éviter de gêner la circulation ou de risquer de la rendre dangereuse en jetant, déposant ou abandonnant sur la route des objets ou matières ou en créant quelque autre obstacle sur la route. Les usagers de la route qui n’ont pu ainsi éviter de créer un obstacle ou un danger doivent prendre les mesures nécessaires pour le faire disparaître le plus tôt possible et, s’ils ne peuvent le faire disparaître immédiatement, pour le signaler aux autres usagers de la route.
+2.[^19] Il est recommandé que les législations nationales prévoient que les usagers de la route doivent éviter de gêner la circulation ou de risquer de la rendre dangereuse en jetant, déposant ou abandonnant sur la route des objets ou matières ou en créant quelque autre obstacle sur la route. Les usagers de la route qui n’ont pu ainsi éviter de créer un obstacle ou un danger doivent prendre les mesures nécessaires pour le faire disparaître le plus tôt possible et, s’ils ne peuvent le faire disparaître immédiatement, pour le signaler aux autres usagers de la route.
 
-<sup>3.</sup> Les conducteurs doivent faire preuve d’une prudence accrue à l’égard des catégories d’usagers les plus vulnérables tels que les piétons et les cyclistes, et notamment les enfants, les personnes âgées et les handicapés.[^18]
+<sup>3.</sup> Les conducteurs doivent faire preuve d’une prudence accrue à l’égard des catégories d’usagers les plus vulnérables tels que les piétons et les cyclistes, et notamment les enfants, les personnes âgées et les handicapés.[^20]
 
-<sup>4.</sup> Les conducteurs doivent veiller à ce que leurs véhicules n’incommodent pas les usagers de la route et les riverains, notamment en provoquant du bruit, de la poussière ou de la fumée lorsqu’il est possible d’éviter de le faire.[^19]
+<sup>4.</sup> Les conducteurs doivent veiller à ce que leurs véhicules n’incommodent pas les usagers de la route et les riverains, notamment en provoquant du bruit, de la poussière ou de la fumée lorsqu’il est possible d’éviter de le faire.[^21]
 
-<sup>5.</sup> Le port d’une ceinture de sécurité est obligatoire pour les conducteurs et les passagers des automobiles qui occupent les sièges équipés de ces ceintures, sauf dans les cas d’exemption prévus par la législation nationale.[^20]
+<sup>5.</sup> Le port d’une ceinture de sécurité est obligatoire pour les conducteurs et les passagers des automobiles qui occupent les sièges équipés de ces ceintures, sauf dans les cas d’exemption prévus par la législation nationale.[^22]
 
-...[^21]
+...[^23]
 
 ###### Art. 8 Conducteurs
 
 <sup>1.</sup> Tout véhicule en mouvement ou tout ensemble de véhicules en mouvement doit avoir un conducteur.
 
-2.[^22] Il est recommandé que les législations nationales prévoient que les bêtes de charge, les bêtes de trait ou de selle et, sauf éventuellement dans les zones spécialement signalées à l’entrée, les bestiaux isolés ou en troupeaux doivent avoir un conducteur.
+2.[^24] Il est recommandé que les législations nationales prévoient que les bêtes de charge, les bêtes de trait ou de selle et, sauf éventuellement dans les zones spécialement signalées à l’entrée, les bestiaux isolés ou en troupeaux doivent avoir un conducteur.
 
 <sup>3.</sup> Tout conducteur doit posséder les qualités physiques et psychiques nécessaires et être en état physique et mental de conduire.
 
 <sup>4.</sup> Tout conducteur de véhicule à moteur doit avoir les connaissances et l’habileté nécessaires à la conduite du véhicule; cette disposition ne fait pas obstacle, toutefois, à l’apprentissage de la conduite selon la législation nationale.
 
-5.[^23] Tout conducteur doit constamment avoir le contrôle de son véhicule ou pouvoir guider ses animaux.
+5.[^25] Tout conducteur doit constamment avoir le contrôle de son véhicule ou pouvoir guider ses animaux.
 
-...[^24]
+...[^26]
 
-5<sup>bis</sup>. Les systèmes embarqués ayant une incidence sur la conduite du véhicule sont réputés conformes au par. 5 du présent article et au premier paragraphe de l’art. 13 s’ils sont conformes aux prescriptions en matière de construction, de montage et d’utilisation énoncées dans les instruments juridiques internationaux relatifs aux véhicules à roues et aux équipements et pièces susceptibles d’être montés et/ou utilisés sur un véhicule à roues.[^25]
+5<sup>bis</sup>. Les systèmes embarqués ayant une incidence sur la conduite du véhicule sont réputés conformes au par. 5 du présent article et au premier paragraphe de l’art. 13 s’ils sont conformes aux prescriptions en matière de construction, de montage et d’utilisation énoncées dans les instruments juridiques internationaux relatifs aux véhicules à roues et aux équipements et pièces susceptibles d’être montés et/ou utilisés sur un véhicule à roues.[^27]
 
-Les systèmes embarqués ayant une incidence sur la conduite d’un véhicule qui ne sont pas conformes aux prescriptions en matière de construction, de montage et d’utilisation susmentionnées sont réputés conformes au par. 5 du présent article et au premier paragraphe de l’art. 13 pour autant qu’ils puissent être neutralisés ou désactivés par le conducteur.[^26]
+Les systèmes embarqués ayant une incidence sur la conduite d’un véhicule qui ne sont pas conformes aux prescriptions en matière de construction, de montage et d’utilisation susmentionnées sont réputés conformes au par. 5 du présent article et au premier paragraphe de l’art. 13 pour autant qu’ils puissent être neutralisés ou désactivés par le conducteur.[^28]
 
-<sup>6.</sup> Le conducteur d’un véhicule doit éviter toute activité autre que la conduite. La législation nationale devrait prescrire des règles sur l’utilisation des téléphones par les conducteurs de véhicules. En tout cas, la législation doit interdire l’utilisation par le conducteur d’un véhicule à moteur ou d’un cyclomoteur d’un téléphone tenu à la main lorsque le véhicule est en mouvement.[^27]
+<sup>6.</sup> Le conducteur d’un véhicule doit éviter toute activité autre que la conduite. La législation nationale devrait prescrire des règles sur l’utilisation des téléphones par les conducteurs de véhicules. En tout cas, la législation doit interdire l’utilisation par le conducteur d’un véhicule à moteur ou d’un cyclomoteur d’un téléphone tenu à la main lorsque le véhicule est en mouvement.[^29]
 
-###### Art. 9[^28] Troupeaux
+###### Art. 9[^30] Troupeaux
 
 Il est recommandé que les législations nationales prévoient que, sauf dérogation accordée pour faciliter les migrations, les troupeaux soient fractionnés en tronçons de longueur modérée et séparés les uns des autres par des intervalles suffisamment grands pour la commodité de la circulation.
 
-###### Art. 10 Place sur la chaussée[^29]
+###### Art. 10 Place sur la chaussée[^31]
 
 <sup>1.</sup> Le sens de la circulation doit être le même sur toutes les routes d’un État, réserve faite, le cas échéant, des routes servant exclusivement ou principalement au transit entre deux autres États.
 
-...[^30]
+...[^32]
 
 <sup>2.</sup> Les animaux circulant sur la chaussée doivent être maintenus, dans toute la mesure possible, près du bord de la chaussée correspondant au sens de la circulation.
 
@@ -211,13 +213,13 @@ Il est recommandé que les législations nationales prévoient que, sauf déroga
 - 5. a) Sur les chaussées où la circulation se fait dans les deux sens et qui comportent quatre voies au moins, aucun conducteur ne doit emprunter les voies situées tout entières sur la moitié de la chaussée opposée au côté correspondant au sens de la circulation.
 - b) Sur les chaussées où la circulation se fait dans les deux sens et qui comportent trois voies, aucun conducteur ne doit emprunter la voie située au bord de la chaussée opposé à celui correspondant au sens de la circulation.
 
-6.[^31] Sans préjudice des dispositions de l’article 11, si une voie additionnelle est indiquée par des signaux, tout conducteur de véhicule qui se déplace lentement doit utiliser cette voie.
+6.[^33] Sans préjudice des dispositions de l’article 11, si une voie additionnelle est indiquée par des signaux, tout conducteur de véhicule qui se déplace lentement doit utiliser cette voie.
 
 ###### Art. 11 Dépassement et circulation en files
 
 - 1. a) Le dépassement doit se faire par le côté opposé à celui correspondant au sens de la circulation.
 - b) Toutefois, le dépassement doit se faire par le côté correspondant au sens de la circulation dans le cas où le conducteur à dépasser, après avoir indiqué son intention de se diriger du côté opposé à celui correspondant au sens de la circulation, a porté son véhicule ou ses animaux vers ce côté de la chaussée en vue soit de tourner de ce côté pour emprunter une autre route ou entrer dans une propriété riveraine, soit de s’arrêter de ce côté.
-- c)[^32] La législation nationale peut autoriser les cyclistes et les cyclomotoristes à dépasser les véhicules immobilisés ou les véhicules circulant lentement autres que les cycles et les cyclomoteurs du côté correspondant au sens de la circulation, à condition qu’il existe un espace suffisant.
+- c)[^34] La législation nationale peut autoriser les cyclistes et les cyclomotoristes à dépasser les véhicules immobilisés ou les véhicules circulant lentement autres que les cycles et les cyclomoteurs du côté correspondant au sens de la circulation, à condition qu’il existe un espace suffisant.
 
 <sup>2.</sup>
 
@@ -225,7 +227,7 @@ Avant de dépasser, tout conducteur doit, sans préjudice des dispositions du pa
 
 - a) qu’aucun conducteur qui le suit n’a commencé une manoeuvre pour le dépasser;
 - b) que celui qui le précède sur la même voie n’a pas signalé son intention de dépasser un tiers;
-- c)[^33] qu’il peut le faire sans mettre en danger ou gêner la circulation en sens inverse en vérifiant notamment que la voie qu’il va emprunter est libre sur une distance suffisante et que la vitesse relative des deux véhicules permet d’effectuer le dépassement dans un délai suffisamment court;
+- c)[^35] qu’il peut le faire sans mettre en danger ou gêner la circulation en sens inverse en vérifiant notamment que la voie qu’il va emprunter est libre sur une distance suffisante et que la vitesse relative des deux véhicules permet d’effectuer le dépassement dans un délai suffisamment court;
 - d) et que, sauf s’il emprunte une voie interdite à la circulation venant en sens inverse, il pourra, sans inconvénient pour l’usager ou les usagers de la route dépassés, regagner la place prescrite au paragraphe 3 de l’article 10 de la présente Convention.
 
 <sup>3.</sup> Conformément aux dispositions du paragraphe 2 du présent article, est en particulier interdit sur les chaussées où la circulation se fait dans les deux sens le dépassement à l’approche du sommet d’une côte et, lorsque la visibilité est insuffisante, dans les virages, à moins qu’il n’existe à ces endroits des voies matérialisées par des marques routières longitudinales et que le dépassement ne s’effectue sans sortir de celles de ces voies que les marques interdisent à la circulation venant en sens inverse.
@@ -233,14 +235,14 @@ Avant de dépasser, tout conducteur doit, sans préjudice des dispositions du pa
 <sup>4.</sup> Pendant qu’il dépasse, tout conducteur doit s’écarter de l’usager ou des usagers de la route dépassés de façon à laisser libre une distance latérale suffisante.
 
 - 5. a) Sur les chaussées ayant au moins deux voies réservées à la circulation dans le sens qu’il suit, un conducteur qui serait amené à entreprendre une nouvelle manoeuvre de dépassement aussitôt ou peu après avoir regagné la place prescrite par le paragraphe 3 de l’article 10 de la présente Convention peut, pour effectuer cette manœuvre et à condition de s’assurer que cela n’apporte pas de gêne notable à des conducteurs de véhicules plus rapides survenant derrière le sien, rester sur la voie qu’il a empruntée pour le premier dépassement.
-- b)[^34] Les Parties contractantes ou leurs subdivisions peuvent, toutefois, ne pas rendre applicables les dispositions du présent paragraphe aux conducteurs de cycles, de cyclomoteurs, de motocycles et de véhicules qui ne sont pas des automobiles au sens de la présente Convention, ainsi qu’aux conducteurs d’automobiles dont la masse maximale autorisée excède 3500 kg (7700 livres) ou dont la vitesse par construction ne peut excéder 40 km (25 miles) à l’heure.
+- b)[^36] Les Parties contractantes ou leurs subdivisions peuvent, toutefois, ne pas rendre applicables les dispositions du présent paragraphe aux conducteurs de cycles, de cyclomoteurs, de motocycles et de véhicules qui ne sont pas des automobiles au sens de la présente Convention, ainsi qu’aux conducteurs d’automobiles dont la masse maximale autorisée excède 3500 kg (7700 livres) ou dont la vitesse par construction ne peut excéder 40 km (25 miles) à l’heure.
 
 <sup>6.</sup>
 
 Lorsque les dispositions du paragraphe 5a du présent article sont applicables et que la densité de la circulation est telle que les véhicules, non seulement occupent toute la largeur de la chaussée réservée à leur sens de circulation, mais encore ne circulent qu’à une vitesse dépendant de la vitesse du véhicule qui les précède dans la file qu’ils suivent:
 
 - a) sans préjudice des dispositions du paragraphe 9 du présent article, le fait que les véhicules d’une file circulent plus vite que les véhicules d’une autre file n’est pas considéré comme un dépassement au sens du présent article;
-- b)[^35] un conducteur ne se trouvant pas sur la voie la plus rapprochée du bord de la chaussée correspondant au sens de la circulation doit ne changer de file que pour se préparer à tourner à droite ou à gauche ou à stationner, réserve faite des changements de voie opérés par les conducteurs conformément à la législation nationale qui résulterait de l’application des dispositions du paragraphe 5b du présent article.
+- b)[^37] un conducteur ne se trouvant pas sur la voie la plus rapprochée du bord de la chaussée correspondant au sens de la circulation doit ne changer de file que pour se préparer à tourner à droite ou à gauche ou à stationner, réserve faite des changements de voie opérés par les conducteurs conformément à la législation nationale qui résulterait de l’application des dispositions du paragraphe 5b du présent article.
 
 <sup>7.</sup> Dans les circulations en file décrites aux paragraphes 5 et 6 du présent article, il est interdit aux conducteurs, lorsque les voies sont délimitées sur la chaussée par des marques longitudinales, de circuler en chevauchant ces marques.
 
@@ -253,13 +255,13 @@ Sans préjudice des dispositions du paragraphe 2 du présent article et d’autr
   - i) dans le cas prévu au paragraphe 1b du présent article,
   - ii) dans le cas où la route où a lieu le dépassement bénéficie de la priorité à l’intersection,
   - iii) dans le cas où la circulation est réglée à l’intersection par un agent de la circulation ou par des signaux lumineux de circulation;
-- b)[^36] immédiatement avant et sur des passages à niveau non munis de barrières ni de demi-barrières; les Parties contractantes ou leurs subdivisions pouvant, toutefois, permettre ce dépassement aux passages à niveau où la circulation routière est réglée par des signaux lumineux de circulation comportant un signal positif qui donne aux véhicules l’autorisation de passer.
+- b)[^38] immédiatement avant et sur des passages à niveau non munis de barrières ni de demi-barrières; les Parties contractantes ou leurs subdivisions pouvant, toutefois, permettre ce dépassement aux passages à niveau où la circulation routière est réglée par des signaux lumineux de circulation comportant un signal positif qui donne aux véhicules l’autorisation de passer.
 
-<sup>9.</sup> Un véhicule ne doit dépasser un autre véhicule s’approchant d’un passage pour piétons, délimité par des marques sur la chaussée ou signalé comme tel, ou arrêté à l’aplomb de celui-ci, qu’à allure suffisamment réduite pour pouvoir s’arrêter immédiatement[^37] si un piéton se trouve sur le passage. Aucune disposition du présent paragraphe ne sera interprétée comme empêchant les Parties contractantes ou leurs subdivisions d’interdire le dépassement à partir d’une certaine distance d’un passage pour piétons ou d’imposer des prescriptions plus strictes au conducteur d’un véhicule qui se propose de dépasser un autre véhicule arrêté à l’aplomb du passage.
+<sup>9.</sup> Un véhicule ne doit dépasser un autre véhicule s’approchant d’un passage pour piétons, délimité par des marques sur la chaussée ou signalé comme tel, ou arrêté à l’aplomb de celui-ci, qu’à allure suffisamment réduite pour pouvoir s’arrêter immédiatement[^39] si un piéton se trouve sur le passage. Aucune disposition du présent paragraphe ne sera interprétée comme empêchant les Parties contractantes ou leurs subdivisions d’interdire le dépassement à partir d’une certaine distance d’un passage pour piétons ou d’imposer des prescriptions plus strictes au conducteur d’un véhicule qui se propose de dépasser un autre véhicule arrêté à l’aplomb du passage.
 
 <sup>10.</sup> Tout conducteur, qui constate qu’un conducteur qui le suit désire le dépasser, doit, sauf dans le cas prévu au paragraphe 1b de l’article 16 de la présente Convention, serrer le bord de la chaussée correspondant au sens de la circulation et ne doit pas accélérer son allure. Lorsque l’insuffisance de largeur, le profil ou l’état de la chaussée ne permettent pas, compte tenu de la densité de la circulation en sens inverse, de dépasser avec facilité et sans danger un véhicule lent, encombrant ou tenu de respecter une limite de vitesse, le conducteur de ce dernier véhicule doit ralentir et au besoin se ranger dès que possible pour laisser passer les véhicules qui le suivent.
 
-- 11.[^38] a)
+- 11.[^40] a)
   Les Parties contractantes ou leurs subdivisions peuvent, sur les chaussées à sens unique et sur les chaussées où la circulation se fait dans les deux sens lorsqu’au moins deux voies dans les agglomérations et trois voies hors des agglomérations sont réservées à la circulation dans le même sens et sont délimitées par des marques longitudinales:
   - i) autoriser les véhicules circulant dans une voie à dépasser, du côté correspondant au sens de la circulation, les véhicules qui suivent une autre voie;
   - ii) rendre non applicables les dispositions du paragraphe 3 de l’article 10 de la présente Convention;
@@ -270,11 +272,11 @@ Sans préjudice des dispositions du paragraphe 2 du présent article et d’autr
 
 <sup>1.</sup> Pour croiser, tout conducteur doit laisser libre une distance latérale suffisante et, au besoin, serrer vers le bord de la chaussée correspondant au sens de la circulation; si, ce faisant, sa progression se trouve entravée par un obstacle ou par la présence d’autres usagers de la route, il doit ralentir et, au besoin, s’arrêter pour laisser passer l’usager ou les usagers venant en sens inverse.
 
-2.[^39] Sur les routes de montagne et sur les routes à forte pente qui ont des caractéristiques similaires, où le croisement est impossible ou difficile, il incombe au conducteur du véhicule descendant de ranger son véhicule pour laisser passer tout véhicule montant, sauf dans le cas où la façon dont sont disposés le long de la chaussée des refuges pour permettre aux véhicules de se ranger est telle que, compte tenu de la vitesse et de la position des véhicules, le véhicule montant dispose d’un refuge devant lui et qu’une marche arrière d’un des véhicules serait nécessaire si le véhicule montant ne se rangeait pas sur ce refuge. Dans le cas où l’un des deux véhicules qui vont se croiser doit faire marche arrière pour permettre le croisement, c’est le conducteur du véhicule descendant qui doit faire cette manoeuvre, sauf si celle-ci est manifestement plus facile pour le conducteur du véhicule montant. Les Parties contractantes ou leurs subdivisions peuvent, toutefois, pour certains véhicules ou certaines routes ou sections de routes, prescrire des règles spéciales différentes de celles du présent paragraphe.
+2.[^41] Sur les routes de montagne et sur les routes à forte pente qui ont des caractéristiques similaires, où le croisement est impossible ou difficile, il incombe au conducteur du véhicule descendant de ranger son véhicule pour laisser passer tout véhicule montant, sauf dans le cas où la façon dont sont disposés le long de la chaussée des refuges pour permettre aux véhicules de se ranger est telle que, compte tenu de la vitesse et de la position des véhicules, le véhicule montant dispose d’un refuge devant lui et qu’une marche arrière d’un des véhicules serait nécessaire si le véhicule montant ne se rangeait pas sur ce refuge. Dans le cas où l’un des deux véhicules qui vont se croiser doit faire marche arrière pour permettre le croisement, c’est le conducteur du véhicule descendant qui doit faire cette manoeuvre, sauf si celle-ci est manifestement plus facile pour le conducteur du véhicule montant. Les Parties contractantes ou leurs subdivisions peuvent, toutefois, pour certains véhicules ou certaines routes ou sections de routes, prescrire des règles spéciales différentes de celles du présent paragraphe.
 
-###### Art. 13[^40] Vitesse et distance entre véhicules
+###### Art. 13[^42] Vitesse et distance entre véhicules
 
-1.[^41] Tout conducteur de véhicule doit rester, en toutes circonstances, maître de son véhicule, de façon à pouvoir se conformer aux exigences de la prudence et à être constamment en mesure d’effectuer toutes les manœuvres qui lui incombent. Il doit, en réglant la vitesse de son véhicule, tenir constamment compte des circonstances, notamment de la disposition des lieux, de l’état de la route, de l’état et du chargement de son véhicule, des conditions atmosphériques et de l’intensité de la circulation, de manière à pouvoir arrêter son véhicule dans les limites de son champ de visibilité vers l’avant ainsi que devant tout obstacle prévisible. Il doit ralentir et, au besoin, s’arrêter toutes les fois que les circonstances l’exigent, notamment lorsque la visibilité n’est pas bonne.
+1.[^43] Tout conducteur de véhicule doit rester, en toutes circonstances, maître de son véhicule, de façon à pouvoir se conformer aux exigences de la prudence et à être constamment en mesure d’effectuer toutes les manœuvres qui lui incombent. Il doit, en réglant la vitesse de son véhicule, tenir constamment compte des circonstances, notamment de la disposition des lieux, de l’état de la route, de l’état et du chargement de son véhicule, des conditions atmosphériques et de l’intensité de la circulation, de manière à pouvoir arrêter son véhicule dans les limites de son champ de visibilité vers l’avant ainsi que devant tout obstacle prévisible. Il doit ralentir et, au besoin, s’arrêter toutes les fois que les circonstances l’exigent, notamment lorsque la visibilité n’est pas bonne.
 
 <sup>2.</sup> Les législations nationales doivent fixer des limitations de vitesse maximale pour toutes les routes. Les législations nationales doivent aussi déterminer des limitations de vitesse applicables à certaines catégories de véhicules présentant un danger spécial en raison notamment de leur poids ou de leur chargement. Elles peuvent prévoir de semblables dispositions pour certaines catégories de conducteurs, en particulier pour les conducteurs débutants.
 
@@ -284,20 +286,20 @@ Sans préjudice des dispositions du paragraphe 2 du présent article et d’autr
 
 <sup>5.</sup> Le conducteur d’un véhicule circulant derrière un autre véhicule doit laisser libre, derrière celui-ci, une distance de sécurité suffisante pour pouvoir éviter une collision en cas de ralentissement brusque ou d’arrêt subit du véhicule qui le précède.
 
-6.[^42] En dehors des agglomérations, en vue de faciliter les dépassements, les conducteurs de véhicules ou d’ensembles de véhicules de plus de 3500 kg (7700 livres) de masse maximale autorisée, ou de plus de 10 m (33 pieds) de longueur hors tout doivent, sauf lorsqu’ils dépassent ou s’apprêtent à dépasser, adapter l’intervalle entre leurs véhicules et les véhicules à moteur les précédant de façon que les véhicules les dépassant puissent sans danger se rabattre dans l’intervalle laissé devant le véhicule dépassé. Cette disposition n’est toutefois applicable ni lorsque la circulation est très encombrée ni lorsque le dépassement est interdit. En outre:
+6.[^44] En dehors des agglomérations, en vue de faciliter les dépassements, les conducteurs de véhicules ou d’ensembles de véhicules de plus de 3500 kg (7700 livres) de masse maximale autorisée, ou de plus de 10 m (33 pieds) de longueur hors tout doivent, sauf lorsqu’ils dépassent ou s’apprêtent à dépasser, adapter l’intervalle entre leurs véhicules et les véhicules à moteur les précédant de façon que les véhicules les dépassant puissent sans danger se rabattre dans l’intervalle laissé devant le véhicule dépassé. Cette disposition n’est toutefois applicable ni lorsque la circulation est très encombrée ni lorsque le dépassement est interdit. En outre:
 
 - a) les autorités compétentes peuvent faire bénéficier certains convois de véhicules de dérogations à cette disposition ou rendre celle-ci inapplicable également sur les routes où deux voies sont affectées à la circulation dans le sens en cause;
 - b) les Parties contractantes ou leurs subdivisions peuvent fixer des chiffres différents de ceux qui sont mentionnés au présent paragraphe pour les caractéristiques des véhicules en cause.
 
 ###### Art. 14 Prescriptions générales pour les manœuvres
 
-1.[^43] Tout conducteur qui veut exécuter une manœuvre, telle que sortir d’une file de véhicules en stationnement ou y entrer, se déporter à droite ou à gauche sur la chaussée, tourner à gauche ou à droite pour emprunter une autre route ou pour entrer dans une propriété riveraine, doit ne commencer à exécuter cette manœuvre qu’après s’être assuré qu’il peut le faire sans risquer de constituer un danger pour les autres usagers de la route qui le suivent, le précèdent ou vont le croiser, compte tenu de leur position, de leur direction et de leur vitesse.
+1.[^45] Tout conducteur qui veut exécuter une manœuvre, telle que sortir d’une file de véhicules en stationnement ou y entrer, se déporter à droite ou à gauche sur la chaussée, tourner à gauche ou à droite pour emprunter une autre route ou pour entrer dans une propriété riveraine, doit ne commencer à exécuter cette manœuvre qu’après s’être assuré qu’il peut le faire sans risquer de constituer un danger pour les autres usagers de la route qui le suivent, le précèdent ou vont le croiser, compte tenu de leur position, de leur direction et de leur vitesse.
 
 <sup>2.</sup> Tout conducteur qui veut effectuer un demi-tour ou une marche arrière doit ne commencer à exécuter cette manœuvre qu’après s’être assuré qu’il peut le faire sans constituer un danger ou un obstacle pour les autres usagers de la route.
 
 <sup>3.</sup> Avant de tourner ou d’accomplir une manœuvre impliquant un déplacement latéral, tout conducteur doit annoncer son intention clairement et suffisamment à l’avance au moyen de l’indicateur ou des indicateurs de direction de son véhicule, ou, à défaut, en faisant si possible un signe approprié avec le bras. L’indication donnée par le ou les indicateurs de direction doit continuer à être donnée pendant toute la durée de la manoeuvre. L’indication doit cesser dès que la manoeuvre est accomplie.
 
-###### Art. 15[^44] Prescriptions particulières relatives aux véhicules des services réguliers de transport en commun
+###### Art. 15[^46] Prescriptions particulières relatives aux véhicules des services réguliers de transport en commun
 
 Il est recommandé que les législations nationales prévoient que, dans les agglomérations, afin de faciliter la circulation des véhicules des services réguliers de transport en commun, les conducteurs des autres véhicules, sous réserve des dispositions du paragraphe 1 de l’article 17 de la présente Convention, ralentissent et, au besoin, s’arrêtent pour laisser ces véhicules de transport en commun effectuer la manoeuvre nécessaire pour se remettre en mouvement au départ des arrêts signalés comme tels. Les dispositions ainsi édictées par les Parties contractantes ou leurs subdivisions ne modifient en rien l’obligation pour les conducteurs de véhicules de transport en commun de prendre, après avoir annoncé au moyen de leurs indicateurs de direction leur intention de se remettre en mouvement, les précautions nécessaires pour éviter tout risque d’accident.
 
@@ -308,9 +310,9 @@ Il est recommandé que les législations nationales prévoient que, dans les agg
 Avant de tourner à droite ou à gauche pour s’engager sur une autre route ou entrer dans une propriété riveraine, tout conducteur doit, sans préjudice des dispositions du paragraphe 1 de l’article 7 et de celles de l’article 14 de la présente Convention:
 
 - a) s’il veut quitter la route du côté correspondant au sens de la circulation, serrer le plus possible le bord de la chaussée correspondant à ce sens et exécuter sa manoeuvre dans un espace aussi restreint que possible;
-- b)[^45] s’il veut quitter la route de l’autre côté, sous réserve de la possibilité pour les Parties contractantes ou leurs subdivisions d’édicter des dispositions différentes pour les cycles et les cyclomoteurs leur permettant notamment d’effectuer un changement de direction en traversant l’intersection en deux phases, serrer le plus possible l’axe médian de la chaussée s’il s’agit d’une chaussée à double sens, ou le bord opposé au côté correspondant au sens de la circulation s’il s’agit d’une chaussée à sens unique et, s’il veut s’engager sur une autre route à double sens, exécuter sa manœuvre de manière à aborder la chaussée de cette autre route par le côté correspondant au sens de la circulation.
+- b)[^47] s’il veut quitter la route de l’autre côté, sous réserve de la possibilité pour les Parties contractantes ou leurs subdivisions d’édicter des dispositions différentes pour les cycles et les cyclomoteurs leur permettant notamment d’effectuer un changement de direction en traversant l’intersection en deux phases, serrer le plus possible l’axe médian de la chaussée s’il s’agit d’une chaussée à double sens, ou le bord opposé au côté correspondant au sens de la circulation s’il s’agit d’une chaussée à sens unique et, s’il veut s’engager sur une autre route à double sens, exécuter sa manœuvre de manière à aborder la chaussée de cette autre route par le côté correspondant au sens de la circulation.
 
-<sup>2.</sup> Pendant sa manœuvre de changement de direction, le conducteur doit, sans préjudice des dispositions de l’art. 21 de la présente Convention en ce qui concerne les piétons, laisser passer les usagers de la route sur la chaussée ou sur les autres parties de la même route qu’il s’apprête à quitter.[^46]
+<sup>2.</sup> Pendant sa manœuvre de changement de direction, le conducteur doit, sans préjudice des dispositions de l’art. 21 de la présente Convention en ce qui concerne les piétons, laisser passer les usagers de la route sur la chaussée ou sur les autres parties de la même route qu’il s’apprête à quitter.[^48]
 
 ###### Art. 17 Ralentissement
 
@@ -324,22 +326,22 @@ Avant de tourner à droite ou à gauche pour s’engager sur une autre route ou 
 
 <sup>2.</sup> Tout conducteur débouchant d’un sentier ou d’un chemin de terre sur une route qui n’est ni un sentier ni un chemin de terre est tenu de céder le passage aux véhicules circulant sur cette route. Aux fins du présent article, les termes «sentier» et «chemin de terre» pourront être définis dans les législations nationales.
 
-3.[^47] Tout conducteur débouchant d’une propriété riveraine sur une route est tenu de céder le passage aux véhicules circulant sur cette route.
+3.[^49] Tout conducteur débouchant d’une propriété riveraine sur une route est tenu de céder le passage aux véhicules circulant sur cette route.
 
 <sup>4.</sup>
 
 Sous réserve des dispositions du paragraphe 7 du présent article:
 
 - a) dans les États où le sens de la circulation est à droite, aux intersections autres que celles qui sont visées au paragraphe 2 du présent article et aux paragraphes 2 et 4 de l’article 25 de la présente Convention, le conducteur d’un véhicule est tenu de céder le passage aux véhicules venant sur sa droite;
-- b)[^48] les Parties contractantes ou leurs subdivisions sur le territoire desquelles le sens de la circulation est à gauche sont libres de fixer comme elles l’entendent les règles de priorité aux intersections.
+- b)[^50] les Parties contractantes ou leurs subdivisions sur le territoire desquelles le sens de la circulation est à gauche sont libres de fixer comme elles l’entendent les règles de priorité aux intersections.
 
 <sup>5.</sup> Même si les signaux lumineux lui en donnent l’autorisation, un conducteur ne doit pas s’engager dans une intersection si l’encombrement de la circulation est tel qu’il serait vraisemblablement immobilisé dans l’intersection, gênant ou empêchant ainsi la circulation transversale.
 
 <sup>6.</sup> Tout conducteur engagé dans une intersection où la circulation est réglée par des signaux lumineux de circulation peut évacuer l’intersection sans attendre que la circulation soit ouverte dans le sens où il va s’engager, mais à condition de ne pas gêner la circulation des autres usagers de la route qui avancent dans le sens où la circulation est ouverte.
 
-7 ...[^49] Les conducteurs de véhicules ne se déplaçant pas sur rails ont l’obligation de céder le passage aux véhicules se déplaçant sur rails.
+7 ...[^51] Les conducteurs de véhicules ne se déplaçant pas sur rails ont l’obligation de céder le passage aux véhicules se déplaçant sur rails.
 
-...[^50]
+...[^52]
 
 ###### Art. 19 Passages à niveau
 
@@ -348,12 +350,12 @@ Tout usager de la route doit faire preuve d’une prudence accrue à l’approch
 - a) tout conducteur de véhicule doit circuler à une allure modérée;
 - b) sans préjudice de l’obligation d’obéir aux indications d’arrêt données par un signal lumineux ou un signal acoustique, aucun usager de la route ne doit s’engager sur un passage à niveau dont les barrières ou les demi-barrières sont en travers de la route ou en mouvement pour se placer en travers de la route ou dont les demi-barrières sont en train de se relever;
 - c) si un passage à niveau n’est muni ni de barrières, ni de demi-barrières, ni de signaux lumineux, aucun usager de la route ne doit s’y engager sans s’être assuré qu’aucun véhicule sur rails n’approche;
-- d)[^51] il est interdit aux conducteurs de s’engager sur un passage à niveau sans S’assurer au préalable qu’il ne sera pas obligé de s’y immobiliser;
-- e)[^52] aucun usager de la route ne doit prolonger indûment le franchissement d’un passage à niveau; en cas d’immobilisation forcée d’un véhicule, son conducteur doit s’efforcer de l’amener hors de l’emprise des voies ferrées et, s’il ne peut le faire, prendre immédiatement toutes mesures en son pouvoir pour que les mécaniciens des véhicules sur rails soient prévenus suffisamment à temps de l’existence du danger.
+- d)[^53] il est interdit aux conducteurs de s’engager sur un passage à niveau sans S’assurer au préalable qu’il ne sera pas obligé de s’y immobiliser;
+- e)[^54] aucun usager de la route ne doit prolonger indûment le franchissement d’un passage à niveau; en cas d’immobilisation forcée d’un véhicule, son conducteur doit s’efforcer de l’amener hors de l’emprise des voies ferrées et, s’il ne peut le faire, prendre immédiatement toutes mesures en son pouvoir pour que les mécaniciens des véhicules sur rails soient prévenus suffisamment à temps de l’existence du danger.
 
 ###### Art. 20 Prescriptions applicables aux piétons
 
-1.[^53] Les Parties contractantes ou leurs subdivisions pourront ne rendre applicables les dispositions du présent article que dans les cas où la circulation de piétons sur la chaussée serait dangereuse ou serait gênante pour la circulation des véhicules.
+1.[^55] Les Parties contractantes ou leurs subdivisions pourront ne rendre applicables les dispositions du présent article que dans les cas où la circulation de piétons sur la chaussée serait dangereuse ou serait gênante pour la circulation des véhicules.
 
 <sup>2.</sup>
 
@@ -361,13 +363,13 @@ S’il existe, en bordure de la chaussée, des trottoirs ou des accotements prat
 
 - a) les piétons qui poussent ou qui portent des objets encombrants peuvent emprunter la chaussée si leur circulation sur le trottoir ou l’accotement devait causer une gêne importante aux autres piétons;
 - b) les groupes de piétons conduits par un moniteur, ou formant un cortège, peuvent circuler sur la chaussée.
-- [tab] ...[^54]
+- [tab] ...[^56]
 
 <sup>3.</sup> S’il n’est pas possible d’utiliser les trottoirs ou les accotements ou en l’absence de ceux-ci, les piétons peuvent circuler sur la chaussée; lorsqu’il existe une piste cyclable et lorsque la densité de la circulation le leur permet, ils peuvent circuler sur cette piste cyclable, mais sans gêner le passage des cyclistes et des cyclomotoristes.
 
-4.[^55] Lorsque des piétons circulent sur la chaussée en application des paragraphes 2 et 3 du présent article, ils doivent se tenir le plus près possible du bord de la chaussée.
+4.[^57] Lorsque des piétons circulent sur la chaussée en application des paragraphes 2 et 3 du présent article, ils doivent se tenir le plus près possible du bord de la chaussée.
 
-5.[^56] Il est recommandé que les législations nationales prévoient ce qui suit: lorsque des piétons circulent sur la chaussée, ils doivent se tenir, sauf si cela est de nature à compromettre leur sécurité, du côté opposé à celui correspondant au sens de la circulation. Toutefois, les personnes qui poussent à la main un cycle, un cyclomoteur ou un motocycle doivent toujours se tenir du côté de la chaussée correspondant au sens de la circulation et il en est de même des groupes de piétons conduits par un moniteur ou formant un cortège. Sauf s’ils forment un cortège, les piétons circulant sur la chaussée doivent, de nuit ou par mauvaise visibilité, ainsi que de jour si la densité de la circulation des véhicules l’exige, marcher autant qu’il leur est possible en une seule file.
+5.[^58] Il est recommandé que les législations nationales prévoient ce qui suit: lorsque des piétons circulent sur la chaussée, ils doivent se tenir, sauf si cela est de nature à compromettre leur sécurité, du côté opposé à celui correspondant au sens de la circulation. Toutefois, les personnes qui poussent à la main un cycle, un cyclomoteur ou un motocycle doivent toujours se tenir du côté de la chaussée correspondant au sens de la circulation et il en est de même des groupes de piétons conduits par un moniteur ou formant un cortège. Sauf s’ils forment un cortège, les piétons circulant sur la chaussée doivent, de nuit ou par mauvaise visibilité, ainsi que de jour si la densité de la circulation des véhicules l’exige, marcher autant qu’il leur est possible en une seule file.
 
 - 6. a) Les piétons ne doivent s’engager sur une chaussée pour la traverser qu’en faisant preuve de prudence; ils doivent emprunter le passage pour piétons lorsqu’il en existe un à proximité.
 - b)
@@ -375,12 +377,12 @@ S’il existe, en bordure de la chaussée, des trottoirs ou des accotements prat
   - i) si le passage est équipé de signaux lumineux pour les piétons, ceux-ci doivent obéir aux prescriptions indiquées par ces feux;
   - ii) si le passage n’est pas équipé d’une telle signalisation, mais si la circulation des véhicules est réglée par des signaux lumineux de circulation ou par un agent de la circulation, les piétons ne doivent pas s’engager sur la chaussée tant que le signal lumineux ou le geste de l’agent de la circulation notifie que les véhicules peuvent y passer;
   - iii) aux autres passages pour piétons, les piétons ne doivent pas s’engager sur la chaussée sans tenir compte de la distance et de la vitesse des véhicules qui s’en approchent.
-- c)[^57] Pour traverser en dehors d’un passage pour piétons signalé comme tel ou délimité par des marques sur la chaussée, les piétons ne doivent pas s’engager sur la chaussée avant de s’être assurés qu’ils peuvent le faire sans gêner la circulation des véhicules.
+- c)[^59] Pour traverser en dehors d’un passage pour piétons signalé comme tel ou délimité par des marques sur la chaussée, les piétons ne doivent pas s’engager sur la chaussée avant de s’être assurés qu’ils peuvent le faire sans gêner la circulation des véhicules.
 - d) Une fois engagés dans la traversée d’une chaussée, les piétons ne doivent pas y allonger leur parcours, s’y attarder ou s’y arrêter sans nécessité.
 
 <sup>7.</sup> Toutefois, les Parties contractantes ou leurs subdivisions peuvent édicter des dispositions plus strictes pour les piétons traversant la chaussée.
 
-###### Art. 21[^58] Comportement des conducteurs à l’égard des piétons
+###### Art. 21[^60] Comportement des conducteurs à l’égard des piétons
 
 <sup>1.</sup> Tout conducteur doit éviter les comportements susceptibles de mettre en danger les piétons.
 
@@ -391,14 +393,14 @@ Sans préjudice des dispositions du paragraphe 1 de l’article 7, du paragraphe
 - a) si la circulation des véhicules est réglée à ce passage par des signaux lumineux de circulation ou par un agent de la circulation, les conducteurs doivent, lorsqu’il leur est interdit de passer, s’arrêter avant de s’engager sur le passage ou sur les marques transversales qui le précèdent et, lorsqu’il leur est permis de passer, ne pas entraver ni gêner la traversée des piétons qui se sont engagés sur le passage; si les conducteurs tournent pour s’engager sur une autre route à l’entrée de laquelle se trouve un passage pour piétons, ils ne doivent le faire qu’à allure lente et en laissant passer, quitte à s’arrêter à cet effet, les piétons qui se sont engagés ou qui s’engagent sur le passage;
 - b) si la circulation des véhicules n’est réglée à ce passage ni par des signaux lumineux de circulation ni par un agent de la circulation, les conducteurs ne doivent s’approcher de ce passage qu’à allure suffisamment modérée pour ne pas mettre en danger les piétons qui s’y sont engagés ou qui s’y engagent; au besoin, ils doivent s’arrêter pour les laisser passer.
 
-3.[^59] Aucune disposition du présent article ne sera interprétée comme empêchant les Parties contractantes ou leurs subdivisions:
+3.[^61] Aucune disposition du présent article ne sera interprétée comme empêchant les Parties contractantes ou leurs subdivisions:
 
 - – d’obliger les conducteurs de véhicule à marquer l’arrêt chaque fois que des piétons se sont engagés ou s’engagent sur un passage pour piétons signalé comme tel ou délimité par des marques sur la chaussée dans les conditions prévues à l’article 20 de la présente Convention, ou
 - – de leur interdire d’empêcher ou de gêner la marche des piétons qui traversent la chaussée à une intersection ou tout près d’une intersection, même si aucun passage pour piétons n’est à cet endroit signalé comme tel ou délimité par des marques sur la chaussée.
 
 <sup>4.</sup> Les conducteurs ayant l’intention de dépasser, du côté correspondant au sens de la circulation, un véhicule de transport public à un arrêt signalé comme tel doivent réduire leur vitesse et au besoin s’arrêter pour permettre aux voyageurs de monter dans ce véhicule ou d’en descendre.
 
-...[^60]
+...[^62]
 
 ###### Art. 22 Refuges sur la chaussée
 
@@ -409,44 +411,44 @@ Sans préjudice des dispositions de l’article 10 de la présente Convention, t
 
 ###### Art. 23 Arrêt et stationnement
 
-1.[^61] En dehors des agglomérations, les véhicules et animaux à l’arrêt ou en stationnement doivent être autant que possible placés hors de la chaussée. Aussi bien dans les agglomérations qu’en dehors de celles-ci, ils ne doivent pas être placés sur les pistes cyclables, les voies cyclables, les voies réservées aux véhicules des services réguliers de transport en commun, les pistes pour cavaliers, les chemins pour piétons**,**les trottoirs ou les accotements aménagés pour la circulation des piétons, sauf dans la mesure où la législation nationale applicable le permet.[^62]
+1.[^63] En dehors des agglomérations, les véhicules et animaux à l’arrêt ou en stationnement doivent être autant que possible placés hors de la chaussée. Aussi bien dans les agglomérations qu’en dehors de celles-ci, ils ne doivent pas être placés sur les pistes cyclables, les voies cyclables, les voies réservées aux véhicules des services réguliers de transport en commun, les pistes pour cavaliers, les chemins pour piétons**,**les trottoirs ou les accotements aménagés pour la circulation des piétons, sauf dans la mesure où la législation nationale applicable le permet.[^64]
 
 - 2. a)
   Les animaux et véhicules à l’arrêt ou en stationnement sur la chaussée doivent être placés aussi près que possible du bord de la chaussée. Un conducteur ne doit arrêter son véhicule ou stationner sur une chaussée que du côté correspondant pour lui au sens de la circulation; toutefois, cet arrêt ou stationnement est autorisé de l’autre côté lorsqu’il n’est pas possible du côté correspondant au sens de la circulation par suite de la présence de voies ferrées. En outre, les Parties contractantes ou leurs subdivisions peuvent:
   - i) ne pas interdire l’arrêt ni le stationnement de l’un ou de l’autre côté dans certaines conditions, notamment si des signaux routiers interdisent l’arrêt du côté correspondant au sens de la circulation;
   - ii) sur les chaussées à sens unique, autoriser l’arrêt et le stationnement de cet autre côté, simultanément ou non avec l’arrêt et le stationnement du côté correspondant au sens de la circulation;
   - iii) autoriser l’arrêt et le stationnement au milieu de la chaussée en des emplacements spécialement indiqués.
-- b)[^63] Sauf dispositions contraires de la législation nationale, les véhicules autres que les cycles à deux roues, les cyclomoteurs à deux roues ou les motocycles à deux roues sans side-car ne doivent pas être à l’arrêt ou en stationnement en double file sur la chaussée. Les véhicules à l’arrêt ou en stationnement doivent, sous réserve des cas où la disposition des lieux permet qu’il en soit autrement, être rangés parallèlement au bord de la chaussée.
-- 3. a)[^64]
+- b)[^65] Sauf dispositions contraires de la législation nationale, les véhicules autres que les cycles à deux roues, les cyclomoteurs à deux roues ou les motocycles à deux roues sans side-car ne doivent pas être à l’arrêt ou en stationnement en double file sur la chaussée. Les véhicules à l’arrêt ou en stationnement doivent, sous réserve des cas où la disposition des lieux permet qu’il en soit autrement, être rangés parallèlement au bord de la chaussée.
+- 3. a)[^66]
   Tout arrêt et tout stationnement d’un véhicule sont interdits sur la chaussée:
   - i) sur les passages pour piétons, sur les passages pour cyclistes et sur les passages à niveau;
   - ii) sur les voies de tramways ou de trains sur route ou si près de ces voies que la circulation de ces tramways ou de ces trains pourrait se trouver entravée, ainsi que, sous réserve de la possibilité pour les Parties contractantes ou leurs subdivisions de prévoir des dispositions contraires, sur les trottoirs et les pistes cyclables.
-  - [tab] ...[^65]
+  - [tab] ...[^67]
 - b)
   Tout arrêt et tout stationnement d’un véhicule sont interdits en tout endroit où ils constitueraient un danger, en particulier:
   - i) sous les passages supérieurs et dans les tunnels, sauf éventuellement à des emplacements spécialement indiqués;
   - ii) sur la chaussée, à proximité des sommets des côtes et dans les virages, lorsque la visibilité est insuffisante pour que le dépassement du véhicule puisse se faire en toute sécurité, compte tenu de la vitesse des véhicules sur la section de route en cause;
   - iii) sur la chaussée à la hauteur d’une marque longitudinale, lorsque l’alinéa b ii) du présent paragraphe ne s’applique pas mais que la largeur de la chaussée entre la marque et le véhicule est inférieure à 3 m. (10 pieds) et que la marque est telle que son franchissement est interdit aux véhicules qui l’aborderaient du même côté;
-  - iv)[^66] aux emplacements tels que le véhicule masquerait un signal routier ou un signal lumineux de circulation à la vue des usagers de la route;
-  - v)[^67] sur une voie additionnelle signalée pour les véhicules qui se déplacent lentement.
+  - iv)[^68] aux emplacements tels que le véhicule masquerait un signal routier ou un signal lumineux de circulation à la vue des usagers de la route;
+  - v)[^69] sur une voie additionnelle signalée pour les véhicules qui se déplacent lentement.
 - c)
   Tout stationnement d’un véhicule sur la chaussée est interdit:
-  - i)[^68] aux abords des passages à niveau, des intersections et des arrêts d’autobus, de trolleybus ou de véhicules sur rails, sur les distances précisées par la législation nationale;
+  - i)[^70] aux abords des passages à niveau, des intersections et des arrêts d’autobus, de trolleybus ou de véhicules sur rails, sur les distances précisées par la législation nationale;
   - ii) devant les entrées carrossables des propriétés;
   - iii) à tout emplacement où le véhicule en stationnement empêcherait l’accès à un autre véhicule régulièrement stationné ou le dégagement d’un tel véhicule;
   - iv) sur la chaussée centrale des routes à trois chaussées et, en dehors des agglomérations, sur les chaussées des routes indiquées comme prioritaires par une signalisation appropriée.
-  - v) ...[^69]
+  - v) ...[^71]
 
 <sup>4.</sup> Un conducteur ne doit pas quitter son véhicule ou ses animaux sans avoir pris toutes les précautions utiles pour éviter tout accident et, dans le cas d’une automobile, pour éviter qu’elle ne soit utilisée sans autorisation.
 
-5.[^70] Il est recommandé que les législations nationales prévoient que tout véhicule à moteur autre qu’un cyclomoteur à deux roues ou un motocycle à deux roues sans side-car, ainsi que toute remorque, attelée ou non, qui est immobilisé sur la chaussée hors d’une agglomération, soit signalé à distance, au moyen d’au moins un dispositif approprié, placé à l’endroit le mieux indiqué pour avertir suffisamment à temps les autres conducteurs qui s’approchent:
+5.[^72] Il est recommandé que les législations nationales prévoient que tout véhicule à moteur autre qu’un cyclomoteur à deux roues ou un motocycle à deux roues sans side-car, ainsi que toute remorque, attelée ou non, qui est immobilisé sur la chaussée hors d’une agglomération, soit signalé à distance, au moyen d’au moins un dispositif approprié, placé à l’endroit le mieux indiqué pour avertir suffisamment à temps les autres conducteurs qui s’approchent:
 
 - a) lorsque le véhicule est immobilisé de nuit sur la chaussée dans des conditions telles que les conducteurs qui s’approchent ne peuvent se rendre compte de l’obstacle qu’il constitue;
 - b) lorsque le conducteur, dans d’autres cas, a été contraint d’immobiliser son véhicule à un endroit où l’arrêt est interdit.
 
-<sup>6.</sup> Rien dans le présent article ne saurait être interprété comme empêchant les Parties contractantes ou leurs subdivisions d’introduire d’autres dispositions en matière de stationnement et d’arrêt ou d’adopter des dispositions distinctes pour le stationnement et l’arrêt des cycles et des cyclomoteurs.[^71]
+<sup>6.</sup> Rien dans le présent article ne saurait être interprété comme empêchant les Parties contractantes ou leurs subdivisions d’introduire d’autres dispositions en matière de stationnement et d’arrêt ou d’adopter des dispositions distinctes pour le stationnement et l’arrêt des cycles et des cyclomoteurs.[^73]
 
-...[^72]
+...[^74]
 
 ###### Art. 24 Ouverture des portières
 
@@ -454,24 +456,24 @@ Il est interdit d’ouvrir la portière d’un véhicule, de la laisser ouverte 
 
 ###### Art. 25 Autoroutes et routes de caractère similaire
 
-1.[^73] Sur les autoroutes et, si la législation nationale en dispose ainsi, sur les routes spéciales d’accès aux autoroutes et de sortie des autoroutes:
+1.[^75] Sur les autoroutes et, si la législation nationale en dispose ainsi, sur les routes spéciales d’accès aux autoroutes et de sortie des autoroutes:
 
 - a) la circulation est interdite aux piétons, aux animaux, aux cycles, aux cyclomoteurs s’ils ne sont pas assimilés à des motocycles, et à tous les véhicules autres que les automobiles et leurs remorque; ainsi qu’aux automobiles ou à leurs remorques qui ne seraient pas, par construction, susceptibles d’atteindre en palier une vitesse fixée par la législation nationale;
 - b)
   il est interdit aux conducteurs:
   - i) d’arrêter leurs véhicules ou de stationner ailleurs qu’aux places de stationnement signalées; en cas d’immobilisation forcée d’un véhicule, son conducteur doit s’efforcer de l’amener hors de la chaussée et aussi hors de la bande d’urgence et, s’il ne peut le faire, signaler immédiatement à distance la présence du véhicule, pour avertir suffisamment à temps les autres conducteurs qui s’approchent,
   - ii) de faire demi-tour ou marche arrière ou de pénétrer sur la bande de terrain centrale, y compris les raccordements transversaux reliant entre elles les deux chaussées.
-  - [tab] ...[^74]
+  - [tab] ...[^76]
 
-<sup>2.</sup> Les conducteurs débouchant sur une autoroute doivent céder le passage aux véhicules qui y circulent. S’il existe une voie d’accélération, ils doivent l’emprunter.[^75]
+<sup>2.</sup> Les conducteurs débouchant sur une autoroute doivent céder le passage aux véhicules qui y circulent. S’il existe une voie d’accélération, ils doivent l’emprunter.[^77]
 
 <sup>3.</sup> Le conducteur qui quitte l’autoroute doit, suffisamment à temps, emprunter la voie de circulation correspondant à la sortie de l’autoroute et s’engager au plus tôt sur la voie de décélération si une telle voie existe.
 
-...[^76]
+...[^78]
 
-4.[^77] Pour l’application des paragraphes 1, 2 et 3 du présent article, sont assimilées aux autoroutes les autres routes réservées à la circulation automobile dûment signalées comme telles et ne desservant pas les propriétés riveraines.
+4.[^79] Pour l’application des paragraphes 1, 2 et 3 du présent article, sont assimilées aux autoroutes les autres routes réservées à la circulation automobile dûment signalées comme telles et ne desservant pas les propriétés riveraines.
 
-###### Art. 25<sup>bis</sup>[^78] Prescriptions particulières applicables aux tunnels comportant une signalisation spéciale
+###### Art. 25<sup>bis</sup>[^80] Prescriptions particulières applicables aux tunnels comportant une signalisation spéciale
 
 Dans les tunnels comportant une signalisation spéciale, les prescriptions ci-après sont applicables:
 
@@ -481,13 +483,13 @@ Il est interdit à tout conducteur:
 
 - a) de faire marche arrière;
 - b) de faire demi-tour;
-- c)[^79] ...
+- c)[^81] ...
 
 <sup>2.</sup> Même si le tunnel est éclairé, tout conducteur doit allumer ses feux de route ou ses feux de croisement.
 
-<sup>3.</sup> Le conducteur ne doit mettre son véhicule à l’arrêt ou en stationnement qu’en cas d’urgence ou de danger. Pour ce faire, il doit, si possible, utiliser les endroits spécialement signalés.[^80]
+<sup>3.</sup> Le conducteur ne doit mettre son véhicule à l’arrêt ou en stationnement qu’en cas d’urgence ou de danger. Pour ce faire, il doit, si possible, utiliser les endroits spécialement signalés.[^82]
 
-<sup>4.</sup> En cas d’immobilisation prolongée des véhicules, le conducteur doit arrêter son moteur.[^81]
+<sup>4.</sup> En cas d’immobilisation prolongée des véhicules, le conducteur doit arrêter son moteur.[^83]
 
 ###### Art. 26 Prescriptions particulières applicables aux cortèges et aux infirmes
 
@@ -499,15 +501,15 @@ Il est interdit à tout conducteur:
 
 <sup>1.</sup> Nonobstant les dispositions du paragraphe 3 de l’article 10 de la présente Convention, les Parties contractantes ou leurs subdivisions peuvent ne pas interdire aux cyclistes de circuler à plusieurs de front.
 
-2.[^82] Il est interdit aux cyclistes de rouler sans tenir le guidon au moins d’une main, de se faire remorquer par un autre véhicule ou de transporter, traîner ou pousser des objets gênants pour la conduite ou dangereux pour les autres usagers de la route. Les mêmes dispositions sont applicables aux cyclomotoristes et aux motocyclistes, mais, de plus, ceux-ci doivent tenir le guidon des deux mains, sauf éventuellement pour donner l’indication de la manœuvre décrite au paragraphe 3 de l’article 14 de la présente Convention.
+2.[^84] Il est interdit aux cyclistes de rouler sans tenir le guidon au moins d’une main, de se faire remorquer par un autre véhicule ou de transporter, traîner ou pousser des objets gênants pour la conduite ou dangereux pour les autres usagers de la route. Les mêmes dispositions sont applicables aux cyclomotoristes et aux motocyclistes, mais, de plus, ceux-ci doivent tenir le guidon des deux mains, sauf éventuellement pour donner l’indication de la manœuvre décrite au paragraphe 3 de l’article 14 de la présente Convention.
 
 <sup>3.</sup> Il est interdit aux cyclistes et aux cyclomotoristes de transporter des passagers sur leur véhicule; les Parties contractantes ou leurs subdivisions peuvent, toutefois, autoriser des dérogations à cette disposition, notamment autoriser le transport de passagers sur le ou les sièges supplémentaires qui seraient aménagés sur le cycle. Il n’est permis aux motocyclistes de transporter des passagers que dans le side-car, s’il en existe un, et sur le siège supplémentaire éventuellement aménagé derrière le conducteur.
 
-4.[^83] Lorsqu’il existe une voie cyclable ou une piste cyclable, les Parties contractantes ou leurs subdivisions peuvent interdire aux cyclistes de circuler sur le reste de la chaussée. Dans le même cas, elles peuvent autoriser les cyclomotoristes à circuler sur la voie cyclable ou la piste cyclable et, si elles le jugent opportun, leur interdire de circuler sur le reste de la chaussée. La législation nationale doit préciser dans quelles conditions d’autres usagers de la route peuvent utiliser la voie cyclable ou la piste cyclable ou les traverser, de telle manière que la sécurité des cyclistes soit tout le temps assurée.[^84]
+4.[^85] Lorsqu’il existe une voie cyclable ou une piste cyclable, les Parties contractantes ou leurs subdivisions peuvent interdire aux cyclistes de circuler sur le reste de la chaussée. Dans le même cas, elles peuvent autoriser les cyclomotoristes à circuler sur la voie cyclable ou la piste cyclable et, si elles le jugent opportun, leur interdire de circuler sur le reste de la chaussée. La législation nationale doit préciser dans quelles conditions d’autres usagers de la route peuvent utiliser la voie cyclable ou la piste cyclable ou les traverser, de telle manière que la sécurité des cyclistes soit tout le temps assurée.[^86]
 
-...[^85]
+...[^87]
 
-###### Art. 27<sup>bis</sup> à 27<sup>quater</sup>[^86]
+###### Art. 27<sup>bis</sup> à 27<sup>quater</sup>[^88]
 
 ###### Art. 28 Avertissements sonores et lumineux
 
@@ -520,7 +522,7 @@ Il peut seulement être fait usage des avertisseurs sonores:
 
 L’émission de sons par les avertisseurs sonores ne doit pas se prolonger plus qu’il est nécessaire.
 
-<sup>2.</sup> Les conducteurs d’automobiles peuvent donner les avertissements lumineux définis au paragraphe 3 de l’article 32 de la présente Convention au lieu des avertissements sonores.[^87] Ils peuvent également le faire pendant la journée aux fins indiquées à l’alinéa b du paragraphe 1 du présent article, si cette façon de faire convient mieux en raison des circonstances.
+<sup>2.</sup> Les conducteurs d’automobiles peuvent donner les avertissements lumineux définis au paragraphe 3 de l’article 32 de la présente Convention au lieu des avertissements sonores.[^89] Ils peuvent également le faire pendant la journée aux fins indiquées à l’alinéa b du paragraphe 1 du présent article, si cette façon de faire convient mieux en raison des circonstances.
 
 <sup>3.</sup> Les Parties contractantes ou leurs subdivisions peuvent autoriser l’emploi d’avertissements lumineux aux fins visées au paragraphe 1b du présent article dans les agglomérations également.
 
@@ -528,9 +530,9 @@ L’émission de sons par les avertisseurs sonores ne doit pas se prolonger plus
 
 <sup>1.</sup> Lorsqu’une voie ferrée emprunte une chaussée, tout usager de la route doit, à l’approche d’un tramway ou d’un autre véhicule sur rails, dégager celle-ci dès que possible pour laisser le passage au véhicule sur rails.
 
-2.[^88] Les Parties contractantes ou leurs subdivisions peuvent adopter pour la circulation sur route des véhicules se déplaçant sur rails et pour le croisement ou le dépassement de ces véhicules des règles spéciales différentes de celles qui sont définies au présent chapitre. Toutefois, les Parties contractantes ou leurs subdivisions ne peuvent adopter de dispositions contraires à celles du paragraphe 7 de l’article 18 de la présente Convention.
+2.[^90] Les Parties contractantes ou leurs subdivisions peuvent adopter pour la circulation sur route des véhicules se déplaçant sur rails et pour le croisement ou le dépassement de ces véhicules des règles spéciales différentes de celles qui sont définies au présent chapitre. Toutefois, les Parties contractantes ou leurs subdivisions ne peuvent adopter de dispositions contraires à celles du paragraphe 7 de l’article 18 de la présente Convention.
 
-...[^89]
+...[^91]
 
 ###### Art. 30 Chargement des véhicules
 
@@ -547,14 +549,14 @@ Tout chargement d’un véhicule doit être disposé et, au besoin, arrimé de t
 
 <sup>3.</sup> Tous les accessoires, tels que câbles, chaînes, bâches, servant à arrimer ou à protéger le chargement doivent serrer celui-ci et être fixés solidement. Tous les accessoires servant à protéger le chargement doivent satisfaire aux conditions prévues pour le chargement au paragraphe 2 du présent article.
 
-4.[^90] Les chargements dépassant du véhicule vers l’avant, vers l’arrière ou sur les côtés doivent être signalés de façon bien visible dans tous les cas où leurs contours risquent de n’être pas perçus des conducteurs des autres véhicules; la nuit, cette signalisation doit être faite à l’avant par un feu blanc et un dispositif réfléchissant blanc et à l’arrière par un feu rouge et un dispositif réfléchissant rouge. En particulier, sur les véhicules à moteur,
+4.[^92] Les chargements dépassant du véhicule vers l’avant, vers l’arrière ou sur les côtés doivent être signalés de façon bien visible dans tous les cas où leurs contours risquent de n’être pas perçus des conducteurs des autres véhicules; la nuit, cette signalisation doit être faite à l’avant par un feu blanc et un dispositif réfléchissant blanc et à l’arrière par un feu rouge et un dispositif réfléchissant rouge. En particulier, sur les véhicules à moteur,
 
 - a) les chargements dépassant l’extrémité du véhicule de plus d’un mètre (3 pieds 4 pouces) vers l’arrière ou vers l’avant doivent toujours être signalés;
 - b) les chargements dépassant latéralement le gabarit du véhicule de telle sorte que leur extrémité latérale se trouve à plus de 0,40 m (16 pouces) du bord extérieur du feu-position avant du véhicule doivent être signalés la nuit vers l’avant et il en est de même, vers l’arrière, de ceux dont l’extrémité latérale se trouve à plus de 0,40 m (16 pouces) du bord extérieur du feu-position arrière rouge du véhicule.
 
 <sup>5.</sup> Rien dans le paragraphe 4 du présent article ne saurait être interprété comme empêchant les Parties contractantes ou leurs subdivisions d’interdire, de limiter ou de soumettre à autorisation spéciale les dépassements du chargement visés audit paragraphe 4.
 
-###### Art. 30<sup>bis</sup>[^91] Transport de passagers
+###### Art. 30<sup>bis</sup>[^93] Transport de passagers
 
 Les passagers ne doivent pas être transportés en nombre tel ou de telle façon qu’ils gênent la conduite ou réduisent le champ de vision du conducteur.
 
@@ -568,11 +570,11 @@ Sans préjudice des dispositions des législations nationales en ce qui concerne
 - b) s’efforcer d’assurer la sécurité de la circulation au lieu de l’accident et , si une personne a été tuée ou grièvement blessée dans l’accident, d’éviter, dans la mesure où cela n’affecte pas la sécurité de la circulation, la modification de l’état des lieux et la disparition des traces qui peuvent être utiles pour établir les responsabilités;
 - c) si d’autres personnes impliquées dans l’accident le lui demandent, leur communiquer son identité;
 - d) si une personne a été blessée ou tuée dans l’accident, avertir la police et rester ou revenir sur le lieu de l’accident jusqu’à l’arrivée de celle-ci, à moins qu’il n’ait été autorisé par elle à quitter les lieux ou qu’il ne doive porter secours aux blessés ou être lui-même soigné.
-- [tab] ...[^92]
+- [tab] ...[^94]
 
 <sup>2.</sup> Les Parties contractantes ou leurs subdivisions peuvent, dans leur législation nationale, s’abstenir d’imposer la prescription prévue à l’alinéa d du paragraphe 1 du présent article, lorsqu’aucune blessure grave n’a été causée et qu’aucune des personnes impliquées dans l’accident n’exige que la police soit avertie.
 
-###### Art. 32[^93] Règles d’utilisation des feux
+###### Art. 32[^95] Règles d’utilisation des feux
 
 <sup>1.</sup>
 
@@ -639,7 +641,7 @@ L’utilisation de feux d’avertissement émettant d’autres couleurs peut êt
 
 <sup>15.</sup> En aucun cas, un véhicule ne doit être équipé de feux rouges à l’avant ou de feux blancs à l’arrière, sous réserve des dérogations indiquées au paragraphe 61 de l’annexe 5. Un véhicule ne doit pas être modifié ni être équipé de feux supplémentaires d’une manière qui risque de contrevenir à la présente disposition.
 
-###### Art. 33[^94] Règles d’éclairage applicables aux véhicules qui ne sont pas mentionnés dans l’article 32 et à certains usagers de la route
+###### Art. 33[^96] Règles d’éclairage applicables aux véhicules qui ne sont pas mentionnés dans l’article 32 et à certains usagers de la route
 
 <sup>1.</sup> Tout véhicule ou ensemble de véhicules auquel ne s’appliquent pas les dispositions de l’article 32 de la présente Convention et qui se trouve sur une route entre la tombée de la nuit et le lever du jour doit avoir au moins un feu blanc ou jaune sélectif à l’avant et au moins un feu rouge à l’arrière. Lorsqu’il n’y a qu’un feu à l’avant ou qu’un feu à l’arrière, ce feu doit être placé sur l’axe du véhicule ou du côté opposé à celui correspondant au sens de la circulation.
 
@@ -655,11 +657,20 @@ L’utilisation de feux d’avertissement émettant d’autres couleurs peut êt
 
 <sup>1.</sup> Dès que l’approche d’un véhicule prioritaire est signalée par les avertisseurs spéciaux, lumineux et sonores de ce véhicule, tout usager de la route doit dégager le passage sur la chaussée et, au besoin, s’arrêter.
 
-2.[^95] Les législations nationales peuvent prévoir que les conducteurs de véhicules prioritaires ne sont pas tenus, quand leur circulation est annoncée par les avertisseurs spéciaux du véhicule et sous réserve de ne pas mettre en danger les autres usagers de la route, de respecter tout ou partie des dispositions du présent chapitre Il autres que celles du paragraphe 2 de l’article 6.
+2.[^97] Les législations nationales peuvent prévoir que les conducteurs de véhicules prioritaires ne sont pas tenus, quand leur circulation est annoncée par les avertisseurs spéciaux du véhicule et sous réserve de ne pas mettre en danger les autres usagers de la route, de respecter tout ou partie des dispositions du présent chapitre Il autres que celles du paragraphe 2 de l’article 6.
 
 <sup>3.</sup> Les législations nationales peuvent déterminer dans quelle mesure le personnel travaillant à la construction, à la réparation ou à l’entretien de la route, y compris les conducteurs des engins employés pour les travaux, n’est pas tenu, sous réserve d’observer toutes précautions utiles, de respecter pendant leur travail les dispositions du présent chapitre II.
 
 <sup>4.</sup> Pour dépasser ou croiser les engins visés au paragraphe 3 du présent article pendant qu’ils participent aux travaux sur la route, les conducteurs des autres véhicules peuvent, dans la mesure nécessaire et à condition de prendre toutes précautions utiles, ne pas observer les dispositions des articles 11 et 12 de la présente Convention.
+
+###### Art. 34<sup>bis</sup>[^98] Conduite automatisée
+
+L’exigence selon laquelle tout véhicule ou tout ensemble de véhicules en mouvement doit avoir un conducteur est réputée satisfaite lorsque le véhicule utilise un système de conduite automatisé qui est conforme:
+
+- a) à la réglementation technique nationale, et à tout instrument juridique international applicable, concernant les véhicules à roues et les équipements et pièces susceptibles d’être montés et/ou utilisés sur un véhicule à roues;
+- b) à la législation nationale régissant le fonctionnement du véhicule.
+
+Le champ d’application du présent article est limité au territoire de la Partie contractante où s’appliquent la réglementation technique nationale et la législation nationale régissant le fonctionnement du véhicule.
 
 # Chapitre III Conditions à remplir par les automobiles et les remorques pour être admises en circulation internationale
 
@@ -673,16 +684,16 @@ L’utilisation de feux d’avertissement émettant d’autres couleurs peut êt
   - – le nom ou la marque de fabrique du constructeur du véhicule;
   - – le numéro d’ordre du châssis (numéro de fabrication ou numéro de série du constructeur);
   - – s’il s’agit d’un véhicule destiné au transport de marchandises, la masse maximale autorisée;
-  - – s’il s’agit d’un véhicule destiné au transport de marchandises, la masse à vide[^96];
+  - – s’il s’agit d’un véhicule destiné au transport de marchandises, la masse à vide[^99];
   - – la période de validité, si elle n’est pas illimitée.
 - Les indications portées sur le certificat sont soit uniquement en caractères latins ou en cursive dite anglaise, soit répétées de cette façon.
 - b) Les Parties contractantes ou leurs subdivisions peuvent, toutefois, décider que, sur les certificats délivrés sur leur territoire, l’année de fabrication sera indiquée au lieu de la date de la première immatriculation.
-- c)[^97]
+- c)[^100]
   Pour les automobiles des catégories A et B définies aux annexes 6 et 7 de la présente Convention ainsi que, si possible, pour les autres automobiles:
   - i) le signe distinctif de l’État d’immatriculation défini à l’annexe 3 de ladite Convention doit figurer en tête du certificat;
   - ii) les huit indications que, conformément aux dispositions de l’alinéa a) du présent paragraphe, tout certificat d’immatriculation doit porter doivent être précédées ou suivies respectivement des lettres A, B, C, D, E, F, G et H;
   - iii) le titre du certificat inscrit dans la langue ou les langues nationales du pays d’immatriculation peut être précédé ou suivi de la mention, en français, «certificat d’immatriculation».
-- d)[^98] Pour les remorques (y compris les semi-remorques) qui sont importées temporairement par un mode de transport autre que la route, une photocopie du certificat d’immatriculation, certifiée conforme par l’autorité qui a délivré ce certificat, doit être considérée comme suffisante.
+- d)[^101] Pour les remorques (y compris les semi-remorques) qui sont importées temporairement par un mode de transport autre que la route, une photocopie du certificat d’immatriculation, certifiée conforme par l’autorité qui a délivré ce certificat, doit être considérée comme suffisante.
 
 <sup>2.</sup> Par dérogation aux dispositions du paragraphe 1 du présent article, un véhicule articulé non dissocié pendant qu’il est en circulation internationale bénéficiera des dispositions de la présente Convention même s’il ne fait l’objet que d’une seule immatriculation et d’un seul certificat pour le tracteur et la semi-remorque qui le constituent.
 
@@ -702,52 +713,52 @@ L’utilisation de feux d’avertissement émettant d’autres couleurs peut êt
 
 - 1. a) Toute automobile en circulation internationale doit porter à l’arrière, en sus de son numéro d’immatriculation, le signe distinctif de l’État où elle est immatriculée.
 - b) Ce signe peut être porté soit séparément de la plaque d’immatriculation, soit incorporé à celle*-*ci.
-- c) Lorsque le signe distinctif est incorporé à la plaque d’immatriculation, il doit également être reproduit sur la plaque d’immatriculation avant du véhicule dès lors que cette dernière est obligatoire.[^99]
+- c) Lorsque le signe distinctif est incorporé à la plaque d’immatriculation, il doit également être reproduit sur la plaque d’immatriculation avant du véhicule dès lors que cette dernière est obligatoire.[^102]
 
-<sup>2.</sup> Toute remorque attelée à une automobile et devant, en vertu de l’art. 36 de la présente Convention, porter à l’arrière un numéro d’immatriculation doit aussi porter à l’arrière, soit séparément de la plaque d’immatriculation, soit incorporé à celle-ci, le signe distinctif de l’État où ce numéro d’immatriculation a été délivré.[^100] Les dispositions du présent paragraphe s’appliquent même si la remorque est immatriculée dans un État autre que l’État d’immatriculation de l’automobile à laquelle elle est attelée; si la remorque n’est pas immatriculée, elle doit porter à l’arrière le signe distinctif de l’État d’immatriculation du véhicule tracteur, sauf lorsqu’elle circule dans cet État.
+<sup>2.</sup> Toute remorque attelée à une automobile et devant, en vertu de l’art. 36 de la présente Convention, porter à l’arrière un numéro d’immatriculation doit aussi porter à l’arrière, soit séparément de la plaque d’immatriculation, soit incorporé à celle-ci, le signe distinctif de l’État où ce numéro d’immatriculation a été délivré.[^103] Les dispositions du présent paragraphe s’appliquent même si la remorque est immatriculée dans un État autre que l’État d’immatriculation de l’automobile à laquelle elle est attelée; si la remorque n’est pas immatriculée, elle doit porter à l’arrière le signe distinctif de l’État d’immatriculation du véhicule tracteur, sauf lorsqu’elle circule dans cet État.
 
-<sup>3.</sup> La composition et les modalités d’apposition ou d’incorporation du signe distinctif sur la plaque d’immatriculation doivent répondre aux conditions définies dans les annexes 2 et 3 de la présente Convention.[^101]
+<sup>3.</sup> La composition et les modalités d’apposition ou d’incorporation du signe distinctif sur la plaque d’immatriculation doivent répondre aux conditions définies dans les annexes 2 et 3 de la présente Convention.[^104]
 
 ###### Art. 38 Marques d’identification
 
 Toute automobile et toute remorque en circulation internationale doivent porter les marques d’identification définies à l’annexe 4 de la présente Convention.
 
-###### Art. 39 Prescriptions techniques et inspection des véhicules[^102]
+###### Art. 39 Prescriptions techniques et inspection des véhicules[^105]
 
-<sup>1.</sup> 1. Toute automobile, toute remorque et tout ensemble de véhicules en circulation internationale doivent satisfaire aux dispositions de l’annexe 5 de la présente Convention. Ils doivent, en outre, être en bon état de marche. Lorsque ces véhicules sont équipés de systèmes, de pièces ou d’équipements qui sont conformes aux prescriptions techniques de construction, de montage et d’utilisation énoncées dans les instruments juridiques internationaux visés au par. 5<sup>bis</sup> de l’art. 8 de la présente Convention, ils sont réputés conformes à l’annexe 5.[^103]
+<sup>1.</sup> 1. Toute automobile, toute remorque et tout ensemble de véhicules en circulation internationale doivent satisfaire aux dispositions de l’annexe 5 de la présente Convention. Ils doivent, en outre, être en bon état de marche. Lorsque ces véhicules sont équipés de systèmes, de pièces ou d’équipements qui sont conformes aux prescriptions techniques de construction, de montage et d’utilisation énoncées dans les instruments juridiques internationaux visés au par. 5<sup>bis</sup> de l’art. 8 de la présente Convention, ils sont réputés conformes à l’annexe 5.[^106]
 
 <sup>2.</sup>
 
 Les législations nationales doivent prescrire un contrôle technique périodique:
 
 - a) Des automobiles affectées au transport de personnes et comportant, outre le siège du conducteur, plus de huit places assises;
-- b) Des automobiles affectées au transport de marchandises dont la masse maximale autorisée dépasse 3500 kg ainsi que des remorques conçues pour être attelées à de tels véhicules.[^104]
+- b) Des automobiles affectées au transport de marchandises dont la masse maximale autorisée dépasse 3500 kg ainsi que des remorques conçues pour être attelées à de tels véhicules.[^107]
 
-<sup>3.</sup> Les législations nationales étendront, autant que possible, les dispositions du paragraphe 2 à d’autres catégories de véhicules.[^105]
+<sup>3.</sup> Les législations nationales étendront, autant que possible, les dispositions du paragraphe 2 à d’autres catégories de véhicules.[^108]
 
-###### Art. 40 Dispositions transitoires[^106]
+###### Art. 40 Dispositions transitoires[^109]
 
 <sup>1.</sup> Pendant dix ans à partir de l’entrée en vigueur de la présente Convention conformément au paragraphe 1 de l’article 47, les remorques en circulation internationale bénéficieront, quelle que soit leur masse maximale autorisée, des dispositions de la présente Convention, même si elles ne sont pas immatriculées.
 
-<sup>2.</sup> Le certificat d’immatriculation doit être conforme aux prescriptions du paragraphe 1 de l’article 35 dans les cinq ans qui suivent son entrée en vigueur. Les certificats délivrés avant cette échéance sont mutuellement reconnus jusqu’à la date limite de validité qui y est indiquée.[^107]
+<sup>2.</sup> Le certificat d’immatriculation doit être conforme aux prescriptions du paragraphe 1 de l’article 35 dans les cinq ans qui suivent son entrée en vigueur. Les certificats délivrés avant cette échéance sont mutuellement reconnus jusqu’à la date limite de validité qui y est indiquée.[^110]
 
 # Chapitre IV Conducteurs d’automobiles
 
-###### Art. 41[^108] Permis de conduire
+###### Art. 41[^111] Permis de conduire
 
 - 1. a) Tout conducteur d’une automobile doit être titulaire d’un permis de conduire;
-- b)[^109] Les Parties contractantes s’engagent à faire en sorte que les permis de conduire ne soient délivrés qu’après vérification par les autorités compétentes que le conducteur détient les connaissances et capacités requises. Les personnes habilitées à effectuer cette vérification doivent détenir les qualifications appropriées. Le contenu et les modalités des épreuves théorique et pratique sont définis par la législation nationale;
-- c)[^110] La législation nationale doit fixer les conditions pour l’obtention d’un permis de conduire. Notamment, elle doit définir les âges minimaux pour détenir un permis de conduire, les aptitudes médicales à remplir et les conditions de réussite aux épreuves théorique et pratique.
+- b)[^112] Les Parties contractantes s’engagent à faire en sorte que les permis de conduire ne soient délivrés qu’après vérification par les autorités compétentes que le conducteur détient les connaissances et capacités requises. Les personnes habilitées à effectuer cette vérification doivent détenir les qualifications appropriées. Le contenu et les modalités des épreuves théorique et pratique sont définis par la législation nationale;
+- c)[^113] La législation nationale doit fixer les conditions pour l’obtention d’un permis de conduire. Notamment, elle doit définir les âges minimaux pour détenir un permis de conduire, les aptitudes médicales à remplir et les conditions de réussite aux épreuves théorique et pratique.
 - d) Aucune disposition de la présente Convention ne doit être interprétée comme interdisant aux Parties contractantes ou à leurs subdivisions d’exiger des permis de conduire pour les autres véhicules à moteur et pour les cyclomoteurs.
 - 2. a)
   Les Parties contractantes reconnaîtront:
   - i) tout permis national conforme aux dispositions de l’annexe 6 de la présente Convention;
   - ii) tout permis international conforme aux dispositions de l’annexe 7 de la présente Convention, à condition qu’il soit présenté avec le permis national correspondant;
-- comme valables pour la conduite sur leurs territoires, d’un véhicule qui rentre dans les catégories couvertes par les permis, à condition que lesdits permis soient en cours de validité et qu’ils aient été délivrés par une autre Partie contractante ou une de ses subdivisions ou par une association habilitée à cet effet par cette autre Partie contractante ou par une de ses subdivisions;[^111]
+- comme valables pour la conduite sur leurs territoires, d’un véhicule qui rentre dans les catégories couvertes par les permis, à condition que lesdits permis soient en cours de validité et qu’ils aient été délivrés par une autre Partie contractante ou une de ses subdivisions ou par une association habilitée à cet effet par cette autre Partie contractante ou par une de ses subdivisions;[^114]
 - b) Les permis de conduire délivrés par une Partie contractante doivent être reconnus sur le territoire d’une autre Partie contractante jusqu’à ce que ce territoire devienne le lieu de résidence normale de leur titulaire;
 - c) Les dispositions du présent paragraphe ne s’appliquent pas aux permis d’élève conducteur.
 
-<sup>3.</sup> La législation nationale peut limiter la durée de validité d’un permis de conduire national*.*La durée de validité d’un permis de conduire international ne pourra être supérieure à trois ans à compter de la date de sa délivrance ou excéder la date d’expiration de la validité du permis de conduire national, si celle-ci survient auparavant.[^112]
+<sup>3.</sup> La législation nationale peut limiter la durée de validité d’un permis de conduire national*.*La durée de validité d’un permis de conduire international ne pourra être supérieure à trois ans à compter de la date de sa délivrance ou excéder la date d’expiration de la validité du permis de conduire national, si celle-ci survient auparavant.[^115]
 
 <sup>4.</sup>
 
@@ -755,18 +766,18 @@ Nonobstant les dispositions des par. 1 et 2:
 
 - a) lorsque la validité du permis de conduire est subordonnée, par une mention spéciale, au port par l’intéressé de certains appareils ou à certains aménagements du véhicule pour tenir compte de l’invalidité du conducteur, le permis ne sera reconnu comme valable que si ces prescriptions sont observées;
 - b) les Parties contractantes peuvent refuser de reconnaître la validité sur leur territoire de tout permis de conduire dont le titulaire n’a pas 18 ans révolus;
-- c) les Parties contractantes peuvent refuser de reconnaître la validité sur leur territoire, pour la conduite des automobiles ou des ensembles de véhicules des catégories C, D, CE et DE visées aux annexes 6 et 7 de la présente Convention, de tout permis de conduire dont le titulaire n’a pas 21 ans révolus.[^113]
+- c) les Parties contractantes peuvent refuser de reconnaître la validité sur leur territoire, pour la conduite des automobiles ou des ensembles de véhicules des catégories C, D, CE et DE visées aux annexes 6 et 7 de la présente Convention, de tout permis de conduire dont le titulaire n’a pas 21 ans révolus.[^116]
 
-<sup>5.</sup> Le permis international ne pourra être délivré qu’au titulaire d’un permis national pour la délivrance duquel auront été remplies les conditions minimales fixées par la présente Convention. Un permis de conduire international ne sera délivré que par la Partie contractante sur le territoire de laquelle le titulaire a sa résidence normale et qui a délivré le permis de conduire national ou a reconnu le permis de conduire délivré par une autre Partie contractante; il ne sera pas valable sur ce territoire.[^114]
+<sup>5.</sup> Le permis international ne pourra être délivré qu’au titulaire d’un permis national pour la délivrance duquel auront été remplies les conditions minimales fixées par la présente Convention. Un permis de conduire international ne sera délivré que par la Partie contractante sur le territoire de laquelle le titulaire a sa résidence normale et qui a délivré le permis de conduire national ou a reconnu le permis de conduire délivré par une autre Partie contractante; il ne sera pas valable sur ce territoire.[^117]
 
 <sup>6.</sup>
 
 Les dispositions du présent article n’obligent pas les Parties contractantes:
 
 - a) à reconnaître la validité des permis nationaux qui auraient été délivrés sur le territoire d’une autre Partie contractante à des personnes qui avaient leur résidence normale sur leur territoire au moment de cette délivrance ou dont la résidence normale a été transférée sur leurterritoire depuis cette délivrance;
-- b) à reconnaître la validité des permis nationaux qui auraient été délivrés à des conducteurs dont la résidence normale au moment de la délivrance ne se trouvait pas sur le territoire dans lequel le permis a été délivré ou dont la résidence a été transférée depuis cette délivrance sur un autre territoire.[^115]
+- b) à reconnaître la validité des permis nationaux qui auraient été délivrés à des conducteurs dont la résidence normale au moment de la délivrance ne se trouvait pas sur le territoire dans lequel le permis a été délivré ou dont la résidence a été transférée depuis cette délivrance sur un autre territoire.[^118]
 
-<sup>7.</sup> ... [^116]
+<sup>7.</sup> ... [^119]
 
 ###### Art. 42 Suspension de la validité des permis de conduire
 
@@ -783,7 +794,7 @@ Les Parties contractantes ou leurs subdivisions peuvent retirer à un conducteur
 
 <sup>3.</sup> Rien dans la présente Convention ne saurait être interprété comme interdisant aux Parties contractantes ou à une de leurs subdivisions d’empêcher un conducteur titulaire d’un permis de conduire, national ou international, de conduire s’il est évident ou prouvé que son état ne lui permet pas de conduire en sécurité ou si le droit de conduire lui a été retiré dans l’État où il a sa résidence normale.
 
-###### Art. 43[^117] Disposition transitoire
+###### Art. 43[^120] Disposition transitoire
 
 <sup>1.</sup> Les Parties contractantes délivrent les permis de conduire nationaux conformément aux nouvelles dispositions de l’annexe 6 au plus tard 5 ans après leur entrée en vigueur. Les permis de conduire nationaux, délivrés avant l’expiration de ce délai conformément aux dispositions précédentes de l’art. 41, de l’art. 43 et de l’annexe 6 de la présente Convention, seront reconnus jusqu’à la date limite de leur validité.
 
@@ -800,7 +811,7 @@ Les cycles sans moteur en circulation internationale doivent:
 - a) avoir un frein efficace;
 - b) être munis d’un timbre susceptible d’être entendu à une distance suffisante et ne porter aucun autre avertisseur sonore;
 - c) être munis d’un dispositif réfléchissant rouge vers l’arrière et de dispositifs permettant de montrer un feu blanc ou jaune sélectif vers l’avant et un feu rouge vers l’arrière.
-- [tab] ...[^118]
+- [tab] ...[^121]
 
 <sup>2.</sup>
 
@@ -809,9 +820,9 @@ Sur le territoire des Parties contractantes qui n’ont pas, conformément au pa
 - a) avoir deux freins indépendants;
 - b) être munis d’un timbre, ou d’un autre avertisseur sonore, susceptible d’être entendu à une distance suffisante;
 - c) être munis d’un dispositif d’échappement silencieux efficace;
-- d)[^119] être munis de dispositifs permettant de montrer un feu blanc ou jaune sélectif à l’avant, ainsi qu’un feu rouge et un dispositif réfléchissant rouge à l’arrière;
+- d)[^122] être munis de dispositifs permettant de montrer un feu blanc ou jaune sélectif à l’avant, ainsi qu’un feu rouge et un dispositif réfléchissant rouge à l’arrière;
 - e) porter la marque d’identification définie à l’annexe 4 de la présente Convention.
-- [tab] ...[^120]
+- [tab] ...[^123]
 
 <sup>3.</sup> Sur le territoire des Parties contractantes qui ont, conformément au paragraphe 2 de l’article 54 de la présente Convention, fait une déclaration assimilant les cyclomoteurs aux motocycles, les conditions à remplir par les cyclomoteurs pour être admis en circulation internationale sont celles qui sont définies pour les motocycles à l’annexe 5 de la présente Convention.
 
@@ -819,7 +830,7 @@ Sur le territoire des Parties contractantes qui n’ont pas, conformément au pa
 
 ###### Art. 45
 
-<sup>1.</sup> La présente Convention sera ouverte au Siège de l’Organisation des Nations Unies à New York jusqu’au 31 décembre 1969 à la signature de tous les États Membres de l’Organisation des Nations Unies ou membres de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique ou Parties au Statut de la Cour internationale de Justice[^121], et de tout autre État invité par l’Assemblée générale de l’Organisation des Nations Unies à devenir Partie à ladite Convention.
+<sup>1.</sup> La présente Convention sera ouverte au Siège de l’Organisation des Nations Unies à New York jusqu’au 31 décembre 1969 à la signature de tous les États Membres de l’Organisation des Nations Unies ou membres de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique ou Parties au Statut de la Cour internationale de Justice[^124], et de tout autre État invité par l’Assemblée générale de l’Organisation des Nations Unies à devenir Partie à ladite Convention.
 
 <sup>2.</sup> La présente Convention est sujette à ratification. Les instruments de ratification seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
@@ -843,7 +854,7 @@ Sur le territoire des Parties contractantes qui n’ont pas, conformément au pa
 
 ###### Art. 48
 
-A son entrée en vigueur, la présente Convention abrogera et remplacera, dans les relations entre les Parties contractantes, la Convention internationale relative à la circulation automobile[^122] et la Convention internationale relative à la circulation routière signées l’une et l’autre à Paris le 24 avril 1926, la Convention sur la réglementation de la circulation automobile interaméricaine ouverte à la signature à Washington le 15 décembre 1943 et la Convention sur la circulation routière ouverte à la signature à Genève le 19 septembre 1949.
+A son entrée en vigueur, la présente Convention abrogera et remplacera, dans les relations entre les Parties contractantes, la Convention internationale relative à la circulation automobile[^125] et la Convention internationale relative à la circulation routière signées l’une et l’autre à Paris le 24 avril 1926, la Convention sur la réglementation de la circulation automobile interaméricaine ouverte à la signature à Washington le 15 décembre 1943 et la Convention sur la circulation routière ouverte à la signature à Genève le 19 septembre 1949.
 
 ###### Art. 49
 
@@ -875,7 +886,7 @@ Tout différend entre deux ou plusieurs Parties contractantes touchant l’inter
 
 ###### Art. 53
 
-Aucune disposition de la présente Convention ne sera interprétée comme interdisant à une Partie contractante de prendre les mesures compatibles avec les dispositions de la Charte des Nations Unies[^123] et limitées aux exigences de la situation qu’elle estime nécessaires pour sa sécurité extérieure ou intérieure.
+Aucune disposition de la présente Convention ne sera interprétée comme interdisant à une Partie contractante de prendre les mesures compatibles avec les dispositions de la Charte des Nations Unies[^126] et limitées aux exigences de la situation qu’elle estime nécessaires pour sa sécurité extérieure ou intérieure.
 
 ###### Art. 54
 
@@ -949,7 +960,7 @@ Annexe 1
 
 7. Les Parties contractantes peuvent subordonner l’admission en circulation internationale, sur certaines routes difficiles ou dans certaines régions à relief difficile de leur territoire, des automobiles dont la masse maximale autorisée dépasse 3500 kg (7700 livres) au respect des prescriptions spéciales imposées par leur législation nationale pour l’admission sur ces routes ou dans ces régions des véhicules de même masse maximale autorisée qu’elles immatriculent.
 
-7<sup>bis</sup> ...[^124]
+7<sup>bis</sup> ...[^127]
 
 8. Les Parties contractantes peuvent ne pas admettre en circulation internationale sur leur territoire toute automobile munie de feux-croisement à faisceau asymétrique lorsque le réglage des faisceaux n’est pas adapté au sens de circulation sur leur territoire.
 
@@ -1331,7 +1342,7 @@ Annexe 6
 
 - 1. Nom;
 - 2. Prénom(s) et autres noms;
-- 3. Date et lieu de naissance[^125];
+- 3. Date et lieu de naissance[^128];
 - 4a) Date de délivrance;
 - 4b) Date d’expiration;
 - 4c) Nom ou cachet de l’autorité ayant délivré le permis;
@@ -1508,7 +1519,7 @@ Champ d’application le 19 mai 2020
 | Gibraltar* | 26 février | 2019 | 31 mars | 2019 |
 | Guernesey* | 26 février | 2019 | 31 mars | 2019 |
 | Jersey* | 26 février | 2019 | 31 mars | 2019 |
-| Russie | 7 juin | 1974 | 21 mai | 1977 |
+| Russie* | 7 juin | 1974 | 21 mai | 1977 |
 | Saint-Marin | 20 juillet | 1970 | 21 mai | 1977 |
 | Sénégal | 16 août | 1972 A | 21 mai | 1977 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
@@ -1536,11 +1547,11 @@ Suisse
 
 Réserves
 
-...[^126]
+...[^129]
 
 Ad article 18, paragraphe 3
 
-La Suisse applique l’article 18, paragraphe 3, conformément à la version du chiffre 15 de l’annexe à l’Accord européen du 1<sup><sup>er</sup></sup> mai 1971[^127] complétant la Convention sur la circulation routière.
+La Suisse applique l’article 18, paragraphe 3, conformément à la version du chiffre 15 de l’annexe à l’Accord européen du 1<sup><sup>er</sup></sup> mai 1971[^130] complétant la Convention sur la circulation routière.
 
 Déclarations
 
@@ -1594,129 +1605,132 @@ Signe distinctif des véhicules en circulation internationale
 | Maroc | MA | Zimbabwe | ZW |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 15 déc. 1978 (RO 1993 400).
-[^2]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
-[^3]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
-[^4]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^5]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^6]: Nouveau terme selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
-[^8]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
-[^9]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 4).
-[^10]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^11]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^12]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^13]: RS 0.741.20
+[^2]: Introduite par les Am. du 14 déc. 2020, en vigueur depuis le 14 juil. 2022 (RO 2022 51).
+[^3]: Introduite par les Am. du 14 déc. 2020, en vigueur depuis le 14 juil. 2022 (RO 2022 51).
+[^4]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
+[^5]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
+[^6]: Introduite par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^7]: Introduite par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^8]: Nouveau terme selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
+[^10]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 3).
+[^11]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 4).
+[^12]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^13]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 [^14]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^15]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
-[^16]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 5).
-[^17]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 6).
-[^18]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
-[^19]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
+[^15]: RS 0.741.20
+[^16]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^17]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
+[^18]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 5).
+[^19]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 6).
 [^20]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
-[^21]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 6).
-[^22]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 7).
-[^23]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 7).
-[^24]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 7).
-[^25]: Les Règlements de l’ONU annexés à l’Accord concernant l’adoption de prescriptions techniques uniformes applicables aux véhicules à roues, aux équipements et aux pièces susceptibles d’être montés et/ou utilisés sur un véhicule à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces prescriptions, fait à Genève, le 20 mars 1958 (RS 0.741.411). Les Règlements techniques mondiaux de l’ONU élaborés dans le cadre de l’Accord concernant l’établissement de règlements techniques mondiaux applicables aux véhicules à roues, ainsi qu’aux équipements et pièces qui peuvent être montés et/ou utilisés sur les véhicules à roues, fait à Genève, le 25 juin 1998.
-[^26]: Al. introduit par les Am. du 26 mars 2014, en vigueur depuis le 23 mars 2016 (RO 2016 1019).
-[^27]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^28]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 8).
-[^29]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 9).
-[^30]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 9).
-[^31]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
-[^32]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^33]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993(RO 1993 3402).
-[^34]: Non applicable selon la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 10).
-[^35]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 10).
-[^36]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 10).
-[^37]: Nouveau terme selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^21]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
+[^22]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
+[^23]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 6).
+[^24]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 7).
+[^25]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 7).
+[^26]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 7).
+[^27]: Les Règlements de l’ONU annexés à l’Accord concernant l’adoption de prescriptions techniques uniformes applicables aux véhicules à roues, aux équipements et aux pièces susceptibles d’être montés et/ou utilisés sur un véhicule à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces prescriptions, fait à Genève, le 20 mars 1958 (RS 0.741.411). Les Règlements techniques mondiaux de l’ONU élaborés dans le cadre de l’Accord concernant l’établissement de règlements techniques mondiaux applicables aux véhicules à roues, ainsi qu’aux équipements et pièces qui peuvent être montés et/ou utilisés sur les véhicules à roues, fait à Genève, le 25 juin 1998.
+[^28]: Al. introduit par les Am. du 26 mars 2014, en vigueur depuis le 23 mars 2016 (RO 2016 1019).
+[^29]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^30]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 8).
+[^31]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 9).
+[^32]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 9).
+[^33]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
+[^34]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^35]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993(RO 1993 3402).
+[^36]: Non applicable selon la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 10).
+[^37]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 10).
 [^38]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 10).
-[^39]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 11).
-[^40]: Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^41]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 12).
-[^42]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 12).
-[^43]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 13).
-[^44]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 14).
-[^45]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^46]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^47]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 15).
-[^48]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 15).
-[^49]: Mots abrogés par les Am. entrés en vigueur le 3 sept. 1993 (RO 1993 3402).
-[^50]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 15).
-[^51]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^52]: Anciennement let. d.
-[^53]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
-[^54]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
+[^39]: Nouveau terme selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^40]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 10).
+[^41]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 11).
+[^42]: Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^43]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 12).
+[^44]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 12).
+[^45]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 13).
+[^46]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 14).
+[^47]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^48]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^49]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 15).
+[^50]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 15).
+[^51]: Mots abrogés par les Am. entrés en vigueur le 3 sept. 1993 (RO 1993 3402).
+[^52]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 15).
+[^53]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^54]: Anciennement let. d.
 [^55]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
-[^56]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
+[^56]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
 [^57]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
-[^58]: Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^59]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 17).
-[^60]: Pour les par. introduits, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 17).
-[^61]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^62]: Nouvelle teneur de la phrase selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^63]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
-[^64]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
-[^65]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
-[^66]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^67]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^68]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
-[^69]: Abrogé par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^58]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
+[^59]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 16).
+[^60]: Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^61]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 17).
+[^62]: Pour les par. introduits, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 17).
+[^63]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^64]: Nouvelle teneur de la phrase selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^65]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
+[^66]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
+[^67]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
+[^68]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^69]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 [^70]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
-[^71]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^72]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
-[^73]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 19).
-[^74]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 19).
-[^75]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^71]: Abrogé par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^72]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
+[^73]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^74]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 18).
+[^75]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 19).
 [^76]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 19).
-[^77]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 19).
-[^78]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^79]: Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
-[^80]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^81]: Anciennement par. 3.
-[^82]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20).
-[^83]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20).
-[^84]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^85]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20).
-[^86]: Pour les art. 27 bis à 27 quater introduits, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20bis).
-[^87]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^88]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 21).
-[^89]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 21).
-[^90]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 22).
-[^91]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^92]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 24).
-[^93]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^94]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^95]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 26).
-[^96]: Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^97]: Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^98]: Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^99]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^100]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^101]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^102]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^103]: Introduit par les Am. du 26 mars 2014, en vigueur depuis le 23 mars 2016 (RO 2016 1019).
-[^104]: Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^105]: Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^106]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^77]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^78]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 19).
+[^79]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 19).
+[^80]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^81]: Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
+[^82]: Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^83]: Anciennement par. 3.
+[^84]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20).
+[^85]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20).
+[^86]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^87]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20).
+[^88]: Pour les art. 27 bis à 27 quater introduits, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 20bis).
+[^89]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^90]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 21).
+[^91]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 21).
+[^92]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 22).
+[^93]: Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^94]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 24).
+[^95]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^96]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^97]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 26).
+[^98]: Introduit par les Am. du 14 déc. 2020, en vigueur depuis le 14 juil. 2022 (RO 2022 51).
+[^99]: Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^100]: Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^101]: Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^102]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^103]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^104]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^105]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^106]: Introduit par les Am. du 26 mars 2014, en vigueur depuis le 23 mars 2016 (RO 2016 1019).
 [^107]: Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^108]: Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-[^109]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^110]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^111]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^108]: Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^109]: Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^110]: Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+[^111]: Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 [^112]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
 [^113]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
 [^114]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
 [^115]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^116]: Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
+[^116]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
 [^117]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
-[^118]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 27).
-[^119]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 27).
-[^120]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 27).
-[^121]: RS 0.193.501
-[^122]: RS 0.741.11
-[^123]: RS 0.120
-[^124]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 28).
-[^125]: Le lieu de naissance peut être remplacé par d’autres précisions définies par la législation nationale.
-[^126]: Le 12 déc. 2005, la Suisse a notifié au Secrétaire général de l’Organisation des Nations Unies sa décision de retirer la réserve formulée lors de sa ratification à l’égard de l’art. 11, par. 1, let. a, avec effet au 28 mars 2006 (RO 2006 1881).
-[^127]: RS 0.741.101
+[^118]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^119]: Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
+[^120]: Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
+[^121]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 27).
+[^122]: Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 27).
+[^123]: Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 27).
+[^124]: RS 0.193.501
+[^125]: RS 0.741.11
+[^126]: RS 0.120
+[^127]: Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv. (RS 0.741.101 annexe ch. 28).
+[^128]: Le lieu de naissance peut être remplacé par d’autres précisions définies par la législation nationale.
+[^129]: Le 12 déc. 2005, la Suisse a notifié au Secrétaire général de l’Organisation des Nations Unies sa décision de retirer la réserve formulée lors de sa ratification à l’égard de l’art. 11, par. 1, let. a, avec effet au 28 mars 2006 (RO 2006 1881).
+[^130]: RS 0.741.101
