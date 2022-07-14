@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Übereinkommen vom 8. November 1968 über den Strassenverkehr (mit Anhängen)"
 lang: "de"
-version: "2022-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220714/de/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220714-de-xml-1.xml"
+version: "2022-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220715/de/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220715-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1993** 402; BBl **1978** I 1440
 
 Abgeschlossen in Wien am 8. November 1968 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 14. Juli 2022)
+(Stand am 15. Juli 2022)
 
 **Vorbemerkung**
 
@@ -1515,17 +1515,19 @@ Muster 3
 - <sup>5)</sup> Name des Staates.
 - <sup>6)</sup> Siegel oder Stempel der Behörde, welche den Führerschein für ihr Hoheitsgebiet als ungültig erklärt hat. Falls die auf dieser Seite für die Ungültigkeitserklärungen<br> vorgesehenen Felder nicht ausreichen, können weitere Ungültigkeitserklärungen auf der Rückseite eingetragen werden.
 
-Geltungsbereich am 19. Mai 2020
+Geltungsbereich am 15. Juli 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 29. Juni | 2000 B | 29. Juni | 2001 |
 | Armenien | 8. Februar | 2005 B | 8. Februar | 2006 |
 | Aserbaidschan | 3. Juli | 2002 B | 3. Juli | 2003 |
+| Äthiopien | 25. August | 2021 B | 25. August | 2022 |
 | Bahamas | 14. Mai | 1991 B | 14. Mai | 1992 |
 | Bahrain | 4. Mai | 1973 B | 21. Mai | 1977 |
 | Belarus* | 18. Juni | 1974 | 21. Mai | 1977 |
 | Belgien* | 16. November | 1988 | 16. November | 1989 |
+| Benin | 7. Juli | 2022 B | 7. Juli | 2023 |
 | Bosnien und Herzegowina | 1. September | 1993 N | 6. März | 1992 |
 | Brasilien* | 29. Oktober | 1980 | 29. Oktober | 1981 |
 | Bulgarien* | 28. Dezember | 1978 | 28. Dezember | 1979 |
@@ -1539,7 +1541,7 @@ Geltungsbereich am 19. Mai 2020
 | Georgien | 23. Juli | 1993 B | 23. Juli | 1994 |
 | Griechenland | 18. Dezember | 1986 B | 18. Dezember | 1987 |
 | Guyana | 31. Januar | 1973 B | 21. Mai | 1977 |
-| Honduras | 3. Februar | 2020 B | 3. Februar | 2021 |
+| Honduras* | 3. Februar | 2020 B | 3. Februar | 2021 |
 | Irak | 1. Februar | 2017 B | 1. Februar | 2018 |
 | Iran | 21. Mai | 1976 | 21. Mai | 1977 |
 | Israel* | 11. Mai | 1971 | 21. Mai | 1977 |
@@ -1569,9 +1571,10 @@ Geltungsbereich am 19. Mai 2020
 | Nigeria | 18. Oktober | 2018 B | 18. Oktober | 2019 |
 | Nordmazedonien | 18. August | 1993 N | 17. November | 1991 |
 | Norwegen* | 1. April | 1985 | 1. April | 1986 |
+| Oman* | 9. Juni | 2020 B | 9. Juni | 2021 |
 | Österreich | 11. August | 1981 | 11. August | 1982 |
 | Pakistan | 19. März | 1986 B | 19. März | 1987 |
-| Palästina* | 11. November | 2019 B | 11. November | 2020 |
+| Palästina | 11. November | 2019 B | 11. November | 2020 |
 | Peru | 6. Oktober | 2006 B | 6. Oktober | 2007 |
 | Philippinen | 27. Dezember | 1973 | 21. Mai | 1977 |
 | Polen | 23. August | 1984 | 23. August | 1985 |
@@ -1591,7 +1594,7 @@ Geltungsbereich am 19. Mai 2020
 | Südafrika* | 1. November | 1977 B | 1. November | 1978 |
 | Tadschikistan | 9. März | 1994 B | 9. März | 1995 |
 | Thailand* | 1. Mai | 2020 | 1. Mai | 2021 |
-| Tschechische Republik* | 2. Juni | 1993 N | 1. Januar | 1993 |
+| Tschechische Republik | 2. Juni | 1993 N | 1. Januar | 1993 |
 | Tunesien* | 5. Januar | 2004 B | 5. Januar | 2005 |
 | Türkei* | 22. Januar | 2013 B | 22. Januar | 2014 |
 | Turkmenistan | 14. Juni | 1993 B | 14. Juni | 1994 |
@@ -1676,6 +1679,8 @@ Israel IL
 
 Italien I
 
+Kap Verde CV
+
 Kasachstan KZ
 
 Kenia E.A.K
@@ -1689,6 +1694,8 @@ Kroatien HR
 Kuwait KWT
 
 Lettland LV
+
+Liechtenstein FL
 
 Litauen LT
 
@@ -1717,6 +1724,8 @@ Norwegen N
 Österreich A
 
 Pakistan PK
+
+Palästina PS
 
 Philippinen RP
 
@@ -1748,9 +1757,11 @@ Südafrika ZA
 
 Tadschikistan TJ
 
-Tschechische CZ
+Thailand T
 
-Republik Tunesien TN
+Tschechische Republik CZ
+
+Tunesien TN
 
 Turkmenistan TM
 
