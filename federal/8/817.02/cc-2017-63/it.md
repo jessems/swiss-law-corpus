@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordinanza del 16 dicembre 2016 sulle derrate alimentari e gli oggetti d'uso"
 short: "ODerr"
 lang: "it"
-version: "2020-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20201017/it/xml/fedlex-data-admin-ch-eli-cc-2017-63-20201017-it-xml-1.xml"
+version: "2022-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20220715/it/xml/fedlex-data-admin-ch-eli-cc-2017-63-20220715-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle derrate alimentari e gli oggetti d’uso
 
 (ODerr)
 
-del 16 dicembre 2016 (Stato 17 ottobre 2020) (Stato 17 ottobre 2020)
+del 16 dicembre 2016 (Stato 15 luglio 2022) (Stato 15 luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -244,12 +244,17 @@ In particolare sono vietati:
 - h. per le bevande alcoliche: le indicazioni che in qualche modo si riferiscono alla salute; sono fatte salve le denominazioni di bevande alcoliche tradizionali fissate dal DFI;
 - i. nel caso di prodotti soggetti ad autorizzazione: riferimenti a carattere pubblicitario all’autorizzazione rilasciata dall’USAV.
 
+<sup>2</sup> <sup>bis</sup> Il DFI può prevedere deroghe temporanee ai requisiti in materia di informazione sulle derrate alimentari in caso di difficoltà di approvvigionamento a seguito di una situazione imprevista dovuta a fattori esterni come un conflitto armato, una pandemia o una catastrofe naturale. È eccettuata l’informazione sulle derrate alimentari di cui all’articolo 31 capoverso 1.[^30]
+
+<sup>2ter</sup> Le deroghe ai requisiti in materia di informazione sulle derrate alimentari non possono essere rilevanti per la protezione della salute dei consumatori, in particolare per quanto riguarda gli ingredienti che potrebbero provocare allergie o altre reazioni indesiderate.[^31]
+
 <sup>3</sup>
 
 Il DFI disciplina:
 
 - a. i limiti della pubblicità ammessa;
-- b. le indicazioni nutrizionali o sulla salute ammesse.
+- b. le indicazioni nutrizionali o sulla salute ammesse;
+- c.[^32] le modalità delle deroghe ai requisiti in materia di informazione sulle derrate alimentari di cui al capoverso 2<sup>bis</sup>; esso garantisce che i consumatori siano in-formati in modo adeguato sulla composizione effettiva delle derrate alimentari.
 
 <sup>4</sup> Può prescrivere requisiti per la presentazione, la confezione e l’imballaggio.
 
@@ -265,8 +270,8 @@ Le derrate alimentari che non rispettano i valori massimi possono essere trasfor
 
 Le derrate alimentari possono essere unicamente designate tramite la denominazione specifica di una derrata alimentare specificata se corrispondono alla specificazione e ai requisiti ad essa associati; sono fatte salve:
 
-- a. le denominazioni nella rispettiva lingua di cui all’allegato 1 della decisione 2010/791/UE[^30];
-- b. le eccezioni stabilite dal DFI.[^31]
+- a. le denominazioni nella rispettiva lingua di cui all’allegato 1 della decisione 2010/791/UE[^33];
+- b. le eccezioni stabilite dal DFI.[^34]
 
 ## Sezione 2: Nuovi tipi di derrate alimentari
 
@@ -447,7 +452,7 @@ Il trattamento di erbe aromatiche e spezie secche con radiazioni ionizzanti non 
 
 - a. serve a ridurre il tenore di germi o a evitare l’infestazione con organismi nocivi;
 - b. non provoca il superamento della dose media totale assorbita di 10 kGy; e
-- c. è eseguito secondo le prescrizioni del *«*Codex General Standard for Irradiated Foods»[^32] e del «Recommended International Code of Practice for Radiation Processing of Food»[^33] del Codex Alimentarius.
+- c. è eseguito secondo le prescrizioni del *«*Codex General Standard for Irradiated Foods»[^35] e del «Recommended International Code of Practice for Radiation Processing of Food»[^36] del Codex Alimentarius.
 
 <sup>4</sup> Il trattamento con radiazioni ionizzanti è autorizzato soltanto se ha lo scopo di garantire la sicurezza alimentare.
 
@@ -472,7 +477,7 @@ L’USAV può, nel singolo caso, autorizzare a titolo provvisorio altri procedim
 
 Gli organismi geneticamente modificati (OGM) sono organismi il cui materiale genetico è stato modificato in un modo non ottenibile naturalmente mediante incroci o ricombinazioni naturali (art. 5 cpv. 2 LIG).
 
-###### Art. 31[^34] Obbligo di autorizzazione
+###### Art. 31[^37] Obbligo di autorizzazione
 
 <sup>1</sup> L’immissione sul mercato di derrate alimentari che sono OGM, che li contengono o che ne sono state ricavate (prodotti OGM) e sono destinate a essere consegnate ai consumatori necessita dell’autorizzazione dell’USAV.
 
@@ -483,13 +488,13 @@ L’autorizzazione è rilasciata se i prodotti di cui al capoverso 1:
 - a. sono sicuri in base allo stato attuale della scienza;
 - b.
   soddisfano le disposizioni e i requisiti secondo le seguenti leggi:
-  - 1. legge federale del 16 dicembre 2005[^35] sulla protezione degli animali,
+  - 1. legge federale del 16 dicembre 2005[^38] sulla protezione degli animali,
   - 2. LPAmb,
   - 3. LIG,
-  - 4. legge del 28 settembre 2012[^36] sulle epidemie,
-  - 5. legge del 29 aprile 1998[^37] sull’agricoltura,
-  - 6. legge del 1° luglio 1966[^38] sulle epizoozie;
-- c. soddisfano anche i requisiti relativi alla legislazione in ambito ambientale previsti per tali prodotti dall’ordinanza del 10 settembre 2008*[^39]* sull’emissione deliberata nell’ambiente; sono esclusi i prodotti ricavati da OGM.
+  - 4. legge del 28 settembre 2012[^39] sulle epidemie,
+  - 5. legge del 29 aprile 1998[^40] sull’agricoltura,
+  - 6. legge del 1° luglio 1966[^41] sulle epizoozie;
+- c. soddisfano anche i requisiti relativi alla legislazione in ambito ambientale previsti per tali prodotti dall’ordinanza del 10 settembre 2008*[^42]* sull’emissione deliberata nell’ambiente; sono esclusi i prodotti ricavati da OGM.
 
 <sup>3</sup> In caso di derrate alimentari che sono OGM o che li contengono, lʼUSAV trasmette la domanda di autorizzazione all’Ufficio federale dell’ambiente (UFAM) per una valutazione nella propria sfera di competenza. L’USAV rilascia l’autorizzazione se l’UFAM nel quadro delle sue competenze acconsente all’immissione sul mercato.
 
@@ -498,7 +503,7 @@ L’autorizzazione è rilasciata se i prodotti di cui al capoverso 1:
 In caso di derrate alimentari che soddisfano le condizioni esposte qui di seguito, si applicano le condizioni e la procedura di autorizzazione di cui agli articoli 17 e 19:
 
 - a. le derrate alimentari sono state ottenute da microorganismi geneticamente modificati;
-- b. sono state fabbricate in un sistema chiuso secondo l’articolo 3 lettera h dell’ordinanza del 9 maggio 2012[^40] sull’impiego confinato;
+- b. sono state fabbricate in un sistema chiuso secondo l’articolo 3 lettera h dell’ordinanza del 9 maggio 2012[^43] sull’impiego confinato;
 - c. sono state separate da tali organismi, sono depurate e chimicamente definibili.
 
 <sup>5</sup> Una derrata alimentare è considerata depurata ai sensi del capoverso 4 lettera c quando in essa non possono essere rilevati residui di DNA del microorganismo geneticamente modificato.
@@ -590,7 +595,7 @@ Il DFI disciplina:
 
 <sup>4</sup> Per determinate categorie di derrate alimentari può prevedere deroghe alle disposizioni dei capoversi 1 e 2 o prescrivere che determinate categorie di derrate alimentari debbano essere caratterizzate con indicazioni supplementari.
 
-###### Art. 37[^41] Derrate alimentari geneticamente modificate
+###### Art. 37[^44] Derrate alimentari geneticamente modificate
 
 <sup>1</sup>
 
@@ -618,9 +623,9 @@ Occorre indicare che si tratta di OGM nel caso di:
 L’USAV può, in singoli casi, autorizzare ulteriori indicazioni sulla salute non ammesse, se:
 
 - a. può essere dimostrato per mezzo di dati e informazioni scientifici universalmente riconosciuti che la categoria alimentare, la derrata alimentare o il componente della derrata alimentare presenta le proprietà indicate; e
-- b. le indicazioni non inducono i consumatori in inganno sulle proprietà della della categoria alimentare, della derrata alimentare o del componente della derrata alimentare.[^42]
+- b. le indicazioni non inducono i consumatori in inganno sulle proprietà della della categoria alimentare, della derrata alimentare o del componente della derrata alimentare.[^45]
 
-<sup>3</sup> Per il resto, la procedura di autorizzazione si basa sugli articoli 4–7. Il DFI può disciplinare i dettagli della procedura di autorizzazione.[^43]
+<sup>3</sup> Per il resto, la procedura di autorizzazione si basa sugli articoli 4–7. Il DFI può disciplinare i dettagli della procedura di autorizzazione.[^46]
 
 <sup>4</sup>
 
@@ -638,9 +643,9 @@ Per cinque anni dalla data del rilascio dell’autorizzazione, i dati scientific
 
 In ogni caso devono essere indicate per scritto:
 
-- a.[^44] nel caso della carne di ungulati addomesticati, pollame domestico, ratiti e pesce: la provenienza dell’animale utilizzato per la produzione della derrata alimentare;
+- a.[^47] nel caso della carne di ungulati addomesticati, pollame domestico, ratiti e pesce: la provenienza dell’animale utilizzato per la produzione della derrata alimentare;
 - b. l’applicazione di tecniche di modificazione genetica o di procedimenti tecnologici particolari nella fabbricazione (art. 36 cpv. 1 lett. h);
-- c. le indicazioni secondo l’ordinanza del 26 novembre 2003[^45] sulle dichiarazioni agricole.
+- c. le indicazioni secondo l’ordinanza del 26 novembre 2003[^48] sulle dichiarazioni agricole.
 
 <sup>3</sup>
 
@@ -649,7 +654,7 @@ Il DFI disciplina:
 - a. le modalità delle indicazioni di cui ai capoversi 1 e 2;
 - b. a quali condizioni si può rinunciare alla forma scritta delle indicazioni; è fatto salvo il capoverso 2.
 
-###### Art. 40[^46] Commercio intermedio
+###### Art. 40[^49] Commercio intermedio
 
 Nel commercio di materie prime, prodotti intermedi, semilavorati e derrate alimentari non destinate a essere consegnate direttamente ai consumatori (commercio intermedio), le indicazioni devono essere tali per cui le derrate alimentari possano essere composte e caratterizzate in conformità alla legge.
 
@@ -709,9 +714,9 @@ Gli oggetti d’uso che, a causa della loro forma, del loro odore, del loro colo
 
 ###### Art. 46 Biocidi negli e sugli oggetti d’uso
 
-<sup>1</sup> Gli oggetti d’uso possono essere trattati unicamente con biocidi e a essi possono essere aggiunti intenzionalmente solo biocidi i cui principi attivi sono elencati negli allegati 1 o 2 OBioc[^47] per l’uso corrispondente.
+<sup>1</sup> Gli oggetti d’uso possono essere trattati unicamente con biocidi e a essi possono essere aggiunti intenzionalmente solo biocidi i cui principi attivi sono elencati negli allegati 1 o 2 OBioc[^50] per l’uso corrispondente.
 
-<sup>2</sup> Agli oggetti d’uso che contengono biocidi o sono trattati con questi ultimi si applicano per analogia gli articoli 31–31*b* e 62*c* OBioc.[^48]
+<sup>2</sup> Agli oggetti d’uso che contengono biocidi o sono trattati con questi ultimi si applicano per analogia gli articoli 31–31*b* e 62*c* OBioc.[^51]
 
 <sup>3</sup> Per l’utilizzo di biocidi nei cosmetici e nei giocattoli il DFI stabilisce limitazioni più severe.
 
@@ -745,7 +750,7 @@ Il DFI disciplina:
 
 <sup>1</sup> I materiali e gli oggetti a contatto con le derrate alimentari (materiali e oggetti), inclusi i materiali e gli oggetti attivi e intelligenti, sono oggetti d’uso destinati a entrare in contatto con le derrate alimentari o per cui ci si deve attendere che nel caso di un utilizzo normale o ragionevolmente prevedibile entrino in contatto con esse.
 
-<sup>2</sup> Non sono considerati materiali e oggetti quelli consegnati in qualità di articoli d’antiquariato.[^49]
+<sup>2</sup> Non sono considerati materiali e oggetti quelli consegnati in qualità di articoli d’antiquariato.[^52]
 
 ###### Art. 49 Requisiti
 
@@ -819,7 +824,7 @@ Il DFI definisce:
 
 ###### Art. 54 Requisiti per le sostanze
 
-<sup>1</sup> Nei cosmetici è vietato l’utilizzo delle sostanze elencate nell’allegato II in combinato disposto con gli altri allegati del regolamento (CE) n. 1223/2009[^50].
+<sup>1</sup> Nei cosmetici è vietato l’utilizzo delle sostanze elencate nell’allegato II in combinato disposto con gli altri allegati del regolamento (CE) n. 1223/2009[^53].
 
 <sup>2</sup> L’utilizzo delle sostanze elencate nell’allegato III in combinato disposto con gli altri allegati del regolamento (CE) n. 1223/2009 è consentito soltanto nel rispetto delle limitazioni di utilizzo e di applicazione e con l’indicazione delle avvertenze ivi fissate.
 
@@ -992,7 +997,7 @@ Per l’acqua destinata a entrare in contatto con il corpo umano (art. 5 lett. i
 
 ###### Art. 73 Persona responsabile
 
-<sup>1</sup> Per ogni azienda alimentare e ogni azienda di oggetti d’uso deve essere designata una persona responsabile con indirizzo professionale in Svizzera (art. 2 cpv. 1 n. 7).[^51]
+<sup>1</sup> Per ogni azienda alimentare e ogni azienda di oggetti d’uso deve essere designata una persona responsabile con indirizzo professionale in Svizzera (art. 2 cpv. 1 n. 7).[^54]
 
 <sup>2</sup> Se non è designata una persona responsabile, la direzione dell’azienda o dell’impresa è responsabile della sicurezza dei prodotti dell’azienda.
 
@@ -1040,7 +1045,7 @@ L’obbligo del controllo autonomo comprende in particolare:
 
 ###### Art. 76 Buona prassi igienica
 
-<sup>1</sup> La buona prassi igienica per le derrate alimentari comprende tutte le misure volte a evitare la compromissione di materie prime, prodotti intermedi e semilavorati e prodotti finali. Essa si basa sugli standard di validità internazionale del Codex Alimentarius[^52].
+<sup>1</sup> La buona prassi igienica per le derrate alimentari comprende tutte le misure volte a evitare la compromissione di materie prime, prodotti intermedi e semilavorati e prodotti finali. Essa si basa sugli standard di validità internazionale del Codex Alimentarius[^55].
 
 <sup>2</sup>
 
@@ -1112,7 +1117,7 @@ I principi HACCP comprendono i seguenti componenti:
 
 Esse devono essere concordate con le cerchie interessate e:
 
-- a. tener conto del pertinente codice procedurale del Codex Alimentarius[^53];
+- a. tener conto del pertinente codice procedurale del Codex Alimentarius[^56];
 - b. assicurare la corretta esecuzione delle procedure di cui all’articolo 78 capoverso 1.
 
 <sup>4</sup> Per le microaziende, esse possono stabilire requisiti semplificati relativi al controllo autonomo.
@@ -1125,11 +1130,11 @@ Esse devono essere concordate con le cerchie interessate e:
 
 <sup>2</sup> La verifica delle misure di controllo autonomo avviene in una forma adeguata al rischio per la sicurezza e al volume della produzione.
 
-<sup>3</sup> Il DFI può dichiarare vincolanti determinate procedure di analisi e di campionatura.[^54]
+<sup>3</sup> Il DFI può dichiarare vincolanti determinate procedure di analisi e di campionatura.[^57]
 
 ###### Art. 82 Analisi autonome delle zoonosi
 
-Le aziende alimentari che svolgono autonomamente analisi relative agli agenti zoonotici sottoposti a un programma di sorveglianza ai sensi dell’articolo 11 capoverso 2 dell’ordinanza del 16 dicembre 2016[^55] sul piano di controllo nazionale della catena alimentare e degli oggetti dʼuso sono tenute:
+Le aziende alimentari che svolgono autonomamente analisi relative agli agenti zoonotici sottoposti a un programma di sorveglianza ai sensi dell’articolo 11 capoverso 2 dell’ordinanza del 16 dicembre 2016[^58] sul piano di controllo nazionale della catena alimentare e degli oggetti dʼuso sono tenute:
 
 - a. a conservare per almeno tre anni i risultati e i ceppi isolati;
 - b. su richiesta, a comunicare i risultati e a presentare alle autorità competenti gli agenti patogeni isolati.
@@ -1208,7 +1213,7 @@ Nel caso di acqua potabile e di acqua destinata a entrare in contatto con il cor
 
 <sup>4</sup> Il DFI può disciplinare i dettagli relativi alla documentazione.
 
-# Capitolo 4a:[^56] Obblighi delle aziende alimentari e delle aziende di oggetti d’uso nei controlli ufficiali e in altre attività ufficiali
+# Capitolo 4a:[^59] Obblighi delle aziende alimentari e delle aziende di oggetti d’uso nei controlli ufficiali e in altre attività ufficiali
 
 ###### Art. 85a
 
@@ -1260,20 +1265,20 @@ Le aziende che fabbricano, trasformano, trattano, depositano o trasportano derra
 
 <sup>2</sup> I prodotti esportati con una denominazione geografica protetta secondo la legislazione svizzera devono soddisfare le prescrizioni svizzere che stabiliscono i requisiti per l’utilizzazione delle denominazioni geografiche.
 
-## Sezione 2: Derrate alimentari soggette a controlli approfonditi all’importazione[^57]
+## Sezione 2: Derrate alimentari soggette a controlli approfonditi all’importazione[^60]
 
-###### Art. 90[^58] Modalità di importazione
+###### Art. 90[^61] Modalità di importazione
 
 <sup>1</sup>
 
-Chiunque importa per via aerea attraverso gli aeroporti di Ginevra e Zurigo derrate alimentari che secondo l’allegato 2 o 3 dell’ordinanza del 27 maggio 2020[^59] sull’esecuzione della legislazione sulle derrate alimentari (OELDerr) sono sottoposte a controlli approfonditi deve notificare preventivamente per via elettronica all’autorità competente del controllo ufficiale:
+Chiunque importa per via aerea attraverso gli aeroporti di Ginevra e Zurigo derrate alimentari che secondo l’allegato 2 o 3 dell’ordinanza del 27 maggio 2020[^62] sull’esecuzione della legislazione sulle derrate alimentari (OELDerr) sono sottoposte a controlli approfonditi deve notificare preventivamente per via elettronica all’autorità competente del controllo ufficiale:
 
 - a. la data e l’orario dell’arrivo della spedizione al punto di entrata designato nonché eventuali ritardi;
 - b. il tipo di spedizione.
 
 <sup>2</sup> L’importatore è responsabile della dichiarazione preventiva conformemente all’articolo 2 capoverso 1 lettera i OELDerr. Egli può incaricare, per tale compito, una persona soggetta all’obbligo di dichiarazione.
 
-<sup>3</sup> Per la notifica preventiva occorre compilare la parte I del modulo di cui agli articoli 56–58 del regolamento (UE) 2017/625[^60] (documento sanitario comune di entrata, DSCE) nel Trade Control and Expert System (TRACES)[^61]. Il DSCE deve essere trasmesso all’autorità di esecuzione del punto di entrata almeno un giorno lavorativo prima dell’arrivo della spedizione.
+<sup>3</sup> Per la notifica preventiva occorre compilare la parte I del modulo di cui agli articoli 56–58 del regolamento (UE) 2017/625[^63] (documento sanitario comune di entrata, DSCE) nel Trade Control and Expert System (TRACES)[^64]. Il DSCE deve essere trasmesso all’autorità di esecuzione del punto di entrata almeno un giorno lavorativo prima dell’arrivo della spedizione.
 
 <sup>4</sup> Per le spese causate da spedizioni importate o fatte transitare senza la necessaria dichiarazione preventiva è riscosso un emolumento supplementare secondo il numero 1.6 dell’allegato 4 OELDerr.
 
@@ -1296,15 +1301,15 @@ Alle autorità responsabili dei controlli occorre mettere a disposizione:
 
 ###### Art. 91 Documenti richiesti
 
-<sup>1</sup> Le derrate alimentari da sottoporre a controlli approfonditi secondo l’articolo 90 capoverso 1 possono essere importate in Svizzera soltanto su presentazione della parte II del DSCE debitamente compilata e firmata dal posto d’ispezione frontaliero.[^62]
+<sup>1</sup> Le derrate alimentari da sottoporre a controlli approfonditi secondo l’articolo 90 capoverso 1 possono essere importate in Svizzera soltanto su presentazione della parte II del DSCE debitamente compilata e firmata dal posto d’ispezione frontaliero.[^65]
 
-<sup>1</sup> <sup>bis</sup> L’originale del DSCE accompagna la spedizione durante il trasporto successivo fino al luogo di destinazione citato nel documento stesso. L’USAV può disporre deroghe.[^63]
+<sup>1</sup> <sup>bis</sup> L’originale del DSCE accompagna la spedizione durante il trasporto successivo fino al luogo di destinazione citato nel documento stesso. L’USAV può disporre deroghe.[^66]
 
-<sup>2</sup> La campionatura e l’analisi secondo la parte II del modulo riportato all’allegato II del regolamento (UE) n. 669/2009 devono essere eseguiti secondo le disposizioni del regolamento (CE) n. 401/2006[^64] oppure secondo una procedura equivalente.
+<sup>2</sup> La campionatura e l’analisi secondo la parte II del modulo riportato all’allegato II del regolamento (UE) n. 669/2009 devono essere eseguiti secondo le disposizioni del regolamento (CE) n. 401/2006[^67] oppure secondo una procedura equivalente.
 
-<sup>3</sup> Per le derrate alimentari che devono essere sottoposte a controlli approfonditi secondo l’allegato 3 OELDerr, oltre al DSCE deve essere disponibile un certificato ufficiale conforme all’allegato IV del regolamento di esecuzione (UE) 2019/1793[^65]. Tale certificato deve essere rilasciato dall’autorità competente del Paese di origine o dall’autorità competente del Paese da cui la spedizione è stata spedita. Esso è valido per un periodo di quattro mesi dalla data di rilascio oppure per un periodo di sei mesi dalla data dei risultati delle analisi di laboratorio.[^66]
+<sup>3</sup> Per le derrate alimentari che devono essere sottoposte a controlli approfonditi secondo l’allegato 3 OELDerr, oltre al DSCE deve essere disponibile un certificato ufficiale conforme all’allegato IV del regolamento di esecuzione (UE) 2019/1793[^68]. Tale certificato deve essere rilasciato dall’autorità competente del Paese di origine o dall’autorità competente del Paese da cui la spedizione è stata spedita. Esso è valido per un periodo di quattro mesi dalla data di rilascio oppure per un periodo di sei mesi dalla data dei risultati delle analisi di laboratorio.[^69]
 
-<sup>3</sup> <sup>bis</sup> Ogni spedizione secondo l’allegato 3 OELDerr deve essere caratterizzata da un codice di identificazione, che deve riferirsi al certificato ufficiale allegato. Ogni singola confezione o altra unità di imballaggio della partita deve essere caratterizzata con questo codice. Se un imballaggio contiene diverse piccole unità imballate, è possibile riportare il codice sull’involucro esterno.[^67]
+<sup>3</sup> <sup>bis</sup> Ogni spedizione secondo l’allegato 3 OELDerr deve essere caratterizzata da un codice di identificazione, che deve riferirsi al certificato ufficiale allegato. Ogni singola confezione o altra unità di imballaggio della partita deve essere caratterizzata con questo codice. Se un imballaggio contiene diverse piccole unità imballate, è possibile riportare il codice sull’involucro esterno.[^70]
 
 <sup>4</sup> Il certificato di idoneità al consumo deve essere rilasciato in una lingua ufficiale della Confederazione o in inglese.
 
@@ -1315,7 +1320,7 @@ Alle autorità responsabili dei controlli occorre mettere a disposizione:
 L’USAV può emanare disposizioni riguardanti:
 
 - a. la procedura che deve essere osservata per garantire la rintracciabilità;
-- b. i documenti che devono accompagnare le merci, se le autorità competenti devono prelevare campioni.[^68]
+- b. i documenti che devono accompagnare le merci, se le autorità competenti devono prelevare campioni.[^71]
 
 # Capitolo 6: Delega della competenza legislativa e procedura decisionale
 
@@ -1333,7 +1338,7 @@ Il DFI prevede quali delle sue prescrizioni amministrative o tecniche possano es
 
 ###### Art. 94 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 23 novembre 2005[^69] sulle derrate alimentari e gli oggetti d’uso è abrogata.
+<sup>1</sup> L’ordinanza del 23 novembre 2005[^72] sulle derrate alimentari e gli oggetti d’uso è abrogata.
 
 <sup>2</sup> La modifica di altri atti legislativi è disciplinata nell’allegato.
 
@@ -1347,11 +1352,11 @@ Il DFI prevede quali delle sue prescrizioni amministrative o tecniche possano es
 - b. il divieto di immissione sul mercato di cosmetici se la composizione finale o i singoli componenti sono stati oggetto di una sperimentazione animale (art. 59);
 - c. l’obbligo di notifica per le aziende che offrono tatuaggi o trucco permanente (art. 62);
 - d. la designazione di una persona responsabile con sede sociale in Svizzera se la persona responsabile finora aveva una sede commerciale o un domicilio all’estero (art. 73 cpv. 1);
-- e.[^70] …
+- e.[^73] …
 
-<sup>1bis</sup> È previsto un periodo transitorio di tre anni a partire dall’entrata in vigore della presente ordinanza per le disposizioni relative alle derrate alimentari assoggettate a controlli approfonditi all’importazione (art. 90 e 91).[^71]
+<sup>1bis</sup> È previsto un periodo transitorio di tre anni a partire dall’entrata in vigore della presente ordinanza per le disposizioni relative alle derrate alimentari assoggettate a controlli approfonditi all’importazione (art. 90 e 91).[^74]
 
-<sup>2</sup> È previsto un periodo transitorio di quattro anni a partire dall’entrata in vigore della presente ordinanza per la composizione, la caratterizzazione e la pubblicità delle derrate alimentari e degli oggetti d’uso, sempreché non sia applicabile il periodo transitorio di cui al capoverso 1 lettera a. Alla scadenza del periodo transitorio, le derrate alimentari o gli oggetti d’uso caratterizzati e composti secondo il diritto anteriore possono essere consegnati ai consumatori fino a esaurimento delle scorte.[^72]
+<sup>2</sup> È previsto un periodo transitorio di quattro anni a partire dall’entrata in vigore della presente ordinanza per la composizione, la caratterizzazione e la pubblicità delle derrate alimentari e degli oggetti d’uso, sempreché non sia applicabile il periodo transitorio di cui al capoverso 1 lettera a. Alla scadenza del periodo transitorio, le derrate alimentari o gli oggetti d’uso caratterizzati e composti secondo il diritto anteriore possono essere consegnati ai consumatori fino a esaurimento delle scorte.[^75]
 
 <sup>3</sup>
 
@@ -1364,7 +1369,7 @@ Per singoli settori, il DFI può prevedere periodi transitori divergenti:
 
 <sup>5</sup> Le autorizzazioni che secondo il diritto anteriore sono state rilasciate a tempo indeterminato devono essere rinnovate entro il 30 aprile 2021. Si estinguono se entro tale data non è stata presentata una domanda di rinnovo.
 
-###### Art. 95a[^73] Disposizione transitoria della modifica del 27 maggio 2020
+###### Art. 95a[^76] Disposizione transitoria della modifica del 27 maggio 2020
 
 Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono essere importate e fabbricate secondo il diritto anteriore sino al 30 giugno 2021 e consegnate ai consumatori fino a esaurimento delle scorte.
 
@@ -1380,7 +1385,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^74]
+…[^77]
 
 [^1]: RS 817.0
 [^2]: RS 814.01
@@ -1406,53 +1411,56 @@ Le ordinanze qui appresso sono modificate come segue:
 [^22]: La correzione del 15 ott. 2019 concerne soltanto il testo francese (RU 2019 3157).
 [^23]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
 [^24]: RS 813.12
-[^25]: Introdotto dal n. I dell'O dell'16 apr. 2020, in vigore dal 17 apr. 2020 fino al 16 ott. 2020 (RU 2020 1243).
-[^26]: Introdotto dal n. I dell'O dell'16 apr. 2020, in vigore dal 17 apr. 2020 fino al 16 ott. 2020 (RU 2020 1243).
+[^25]: Introdotto dal n. I dell’O dell’16 apr. 2020, in vigore dal 17 apr. 2020 fino al 16 ott. 2020 (RU 2020 1243).
+[^26]: Introdotto dal n. I dell’O dell’16 apr. 2020, in vigore dal 17 apr. 2020 fino al 16 ott. 2020 (RU 2020 1243).
 [^27]: RS 910.12
 [^28]: RS 232.112.2
 [^29]: RS 232.11
-[^30]: 2010/791/UE: Decisione della Commissione, del 20 dicembre 2010, che fissa lʼelenco dei prodotti di cui allʼallegato XII, punto III.1, secondo comma, del regolamento (CE) n. 1234/2007 del Consiglio, GU L 336 del 21.12.2010, pag. 55.
-[^31]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^32]: www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan 106-1983; modificato da ultimo nel 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
-[^33]: www.codexalimentarius.org; Code of Practice for Radiation Processing of Food (CAC/RCP 19-1979).
+[^30]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 15 lug. 2022 (RU 2022 396).
+[^31]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 15 lug. 2022 (RU 2022 396).
+[^32]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 15 lug. 2022 (RU 2022 396).
+[^33]: 2010/791/UE: Decisione della Commissione, del 20 dicembre 2010, che fissa lʼelenco dei prodotti di cui allʼallegato XII, punto III.1, secondo comma, del regolamento (CE) n. 1234/2007 del Consiglio, GU L 336 del 21.12.2010, pag. 55.
 [^34]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^35]: RS 455
-[^36]: RS 818.101
-[^37]: RS 910.1
-[^38]: RS 916.40
-[^39]: RS 814.911
-[^40]: RS 814.912
-[^41]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^42]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^43]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^35]: www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan 106-1983; modificato da ultimo nel 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
+[^36]: www.codexalimentarius.org; Code of Practice for Radiation Processing of Food (CAC/RCP 19-1979).
+[^37]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^38]: RS 455
+[^39]: RS 818.101
+[^40]: RS 910.1
+[^41]: RS 916.40
+[^42]: RS 814.911
+[^43]: RS 814.912
 [^44]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^45]: RS 916.51
+[^45]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
 [^46]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^47]: RS 813.12
-[^48]: Correzione del 16 lug. 2019 (RU 2019 2193).
+[^47]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^48]: RS 916.51
 [^49]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^50]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; nella versione in vigore nell’UE.
-[^51]: Correzione del 2 mag. 2017 (RU 2017 2695).
-[^52]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
-[^53]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
-[^54]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^55]: [RU 2017 339; 2018 4171 all. 2 n. 2, 4209 all. 8 n. 5. RU 2020 2441 art. 22]. Vedi ora l’art. 18 cpv. 2 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso (RS 817.032).
-[^56]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^57]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1243).
-[^58]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^59]: RS 817.042
-[^60]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4 lett. e.
-[^61]: Regolamento di esecuzione (UE) 2019/1715 della Commissione, del 30 settembre 2019, che stabilisce norme per il funzionamento del sistema per il trattamento delle informazioni per i controlli ufficiali e dei suoi elementi di sistema (il regolamento IMSOC), GU L 261 del 14.10.2019, pag. 37.
-[^62]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^63]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^64]: Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine nei prodotti alimentari, GU L 70 del 9.3.2006, p. 12; modificato da ultimo dal regolamento (UE) n 519/2014, GU L 147 del 17.5.2014, p. 29.
-[^65]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89.
-[^66]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^67]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^68]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^69]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5]
-[^70]: Abrogata dal n. I dell’O del 28 mar. 2018, con effetto dal 1° mag. 2018 (RU 2018 1243).
-[^71]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1243).
-[^72]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1243).
-[^73]: Introdotto dal n. I dell'O del 16 apr. 2020 (RU 2020 1243). Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^74]: Le mod. possono essere consultate alla RU 2017 283.
+[^50]: RS 813.12
+[^51]: Correzione del 16 lug. 2019 (RU 2019 2193).
+[^52]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^53]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; nella versione in vigore nell’UE.
+[^54]: Correzione del 2 mag. 2017 (RU 2017 2695).
+[^55]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
+[^56]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
+[^57]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^58]: [RU 2017 339; 2018 4171 all. 2 n. 2, 4209 all. 8 n. 5. RU 2020 2441 art. 22]. Vedi ora l’art. 18 cpv. 2 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso (RS 817.032).
+[^59]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^60]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1243).
+[^61]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^62]: RS 817.042
+[^63]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4 lett. e.
+[^64]: Regolamento di esecuzione (UE) 2019/1715 della Commissione, del 30 settembre 2019, che stabilisce norme per il funzionamento del sistema per il trattamento delle informazioni per i controlli ufficiali e dei suoi elementi di sistema (il regolamento IMSOC), GU L 261 del 14.10.2019, pag. 37.
+[^65]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^66]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^67]: Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine nei prodotti alimentari, GU L 70 del 9.3.2006, p. 12; modificato da ultimo dal regolamento (UE) n 519/2014, GU L 147 del 17.5.2014, p. 29.
+[^68]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89.
+[^69]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^70]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^71]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^72]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5]
+[^73]: Abrogata dal n. I dell’O del 28 mar. 2018, con effetto dal 1° mag. 2018 (RU 2018 1243).
+[^74]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1243).
+[^75]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1243).
+[^76]: Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1243). Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^77]: Le mod. possono essere consultate alla RU 2017 283.
