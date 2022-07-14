@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2020-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20201017/de/xml/fedlex-data-admin-ch-eli-cc-2017-63-20201017-de-xml-1.xml"
+version: "2022-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20220715/de/xml/fedlex-data-admin-ch-eli-cc-2017-63-20220715-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Lebensmittel- und <br>Gebrauchsgegenständeverordnung
 
 (LGV)
 
-vom 16. Dezember 2016 (Stand am 17. Oktober 2020)
+vom 16. Dezember 2016 (Stand am 15. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -244,12 +244,17 @@ Verboten sind insbesondere:
 - h. bei alkoholischen Getränken: Angaben, die sich in irgendeiner Weise auf die Gesundheit beziehen; vorbehalten sind die vom EDI festgelegten Bezeichnungen traditioneller alkoholischer Getränke;
 - i. bei bewilligungspflichtigen Produkten: Hinweise mit Werbecharakter auf die durch das BLV erteilte Bewilligung.
 
+<sup>2bis</sup> Das EDI kann bei Versorgungsengpässen infolge einer unvorhergesehenen, durch äussere Faktoren bedingten Situation, wie einen bewaffneten Konflikt, eine Pandemie oder eine Naturkatastrophe, befristet Abweichungen von den Anforderungen an die Information über Lebensmittel vorsehen. Ausgenommen ist die Information über Lebensmittel nach Artikel 31 Absatz 1.[^30]
+
+<sup>2ter</sup> Die Abweichungen von den Anforderungen an die Information über Lebensmittel dürfen für den Schutz der Gesundheit der Konsumentinnen und Konsumenten, insbesondere in Bezug auf Zutaten, die Allergien oder andere unerwünschte Reaktionen auslösen können, nicht relevant sein.[^31]
+
 <sup>3</sup>
 
 Das EDI regelt:
 
 - a. die Grenzen zulässiger Werbung;
-- b. die zulässigen nährwert- und gesundheitsbezogenen Angaben.
+- b. die zulässigen nährwert- und gesundheitsbezogenen Angaben;
+- c.[^32] die Modalitäten der Abweichungen von den Anforderungen an die Information über Lebensmittel nach Absatz 2<sup>bis</sup>; es stellt sicher, dass die Konsumentinnen und Konsumenten in geeigneter Weise über die tatsächliche Zusammensetzung der Lebensmittel informiert werden.
 
 <sup>4</sup> Es kann Anforderungen an die Aufmachung sowie an die Umhüllung und Verpackung festlegen.
 
@@ -265,8 +270,8 @@ Lebensmittel, welche die Höchstwerte nicht einhalten, dürfen nur weiterverarbe
 
 Lebensmittel dürfen nur mit der Sachbezeichnung eines umschriebenen Lebensmittels bezeichnet werden, wenn sie der Umschreibung und den mit der Umschreibung verbundenen Anforderungen entsprechen; vorbehalten bleiben:
 
-- a. die Bezeichnungen in der jeweiligen Sprache nach Anhang 1 des Beschlusses 2010/791/EU[^30];
-- b. die vom EDI festgelegten Ausnahmen.[^31]
+- a. die Bezeichnungen in der jeweiligen Sprache nach Anhang 1 des Beschlusses 2010/791/EU[^33];
+- b. die vom EDI festgelegten Ausnahmen.[^34]
 
 ## 2. Abschnitt: Neuartige Lebensmittel
 
@@ -447,7 +452,7 @@ Keine Bewilligung benötigt die Behandlung getrockneter aromatischer Kräuter un
 
 - a. zur Verminderung der Keimzahl oder zur Vermeidung des Befalls mit Schadorganismen erfolgt;
 - b. nicht dazu führt, dass die mittlere total absorbierte Dosis 10 kGy überschreitet; und
-- c. nach den Vorgaben des «Codex General Standard for Irradiated Foods»[^32] und des «Recommended International Code of Practice for Radiation Processing of Food»[^33] des Codex Alimentarius durchgeführt wird.
+- c. nach den Vorgaben des «Codex General Standard for Irradiated Foods»[^35] und des «Recommended International Code of Practice for Radiation Processing of Food»[^36] des Codex Alimentarius durchgeführt wird.
 
 <sup>4</sup> Die Behandlung mit ionisierenden Strahlen wird nur bewilligt, wenn damit die Gewährleistung der Lebensmittelsicherheit bezweckt wird.
 
@@ -472,7 +477,7 @@ Das BLV kann im Einzelfall weitere Verfahren vorläufig bewilligen. Es erteilt d
 
 Gentechnisch veränderte Organismen (GVO) sind Organismen, deren genetisches Material so verändert worden ist, wie dies unter natürlichen Bedingungen durch Kreuzen oder natürliche Rekombination nicht vorkommt (Art. 5 Abs. 2 GTG).
 
-###### Art. 31[^34] Bewilligungspflicht
+###### Art. 31[^37] Bewilligungspflicht
 
 <sup>1</sup> Das Inverkehrbringen von Lebensmitteln, die GVO sind, solche enthalten oder daraus gewonnen wurden (GVO-Erzeugnisse) und die zur Abgabe an Konsumentinnen und Konsumenten bestimmt sind, bedarf der Bewilligung durch das BLV.
 
@@ -483,13 +488,13 @@ Die Bewilligung wird erteilt, wenn die Erzeugnisse nach Absatz 1:
 - a. nach dem Stand der Wissenschaft sicher sind;
 - b.
   die Bestimmungen und Voraussetzungen nach den folgenden Gesetzen erfüllen:
-  - 1. Tierschutzgesetz vom 16. Dezember 2005[^35],
+  - 1. Tierschutzgesetz vom 16. Dezember 2005[^38],
   - 2. USG,
   - 3. GTG,
-  - 4. Epidemiengesetz vom 28. September 2012[^36],
-  - 5. Landwirtschaftsgesetz vom 29. April 1998[^37],
-  - 6. Tierseuchengesetz vom 1. Juli 1966[^38];
-- c. zusätzlich die für sie relevanten umweltrechtlichen Anforderungen nach der Freisetzungsverordnung vom 10. September 2008[^39] erfüllen; ausgenommen sind Erzeugnisse, die aus GVO gewonnen wurden.
+  - 4. Epidemiengesetz vom 28. September 2012[^39],
+  - 5. Landwirtschaftsgesetz vom 29. April 1998[^40],
+  - 6. Tierseuchengesetz vom 1. Juli 1966[^41];
+- c. zusätzlich die für sie relevanten umweltrechtlichen Anforderungen nach der Freisetzungsverordnung vom 10. September 2008[^42] erfüllen; ausgenommen sind Erzeugnisse, die aus GVO gewonnen wurden.
 
 <sup>3</sup> Handelt es sich um Lebensmittel, die GVO sind oder enthalten, so leitet das BLV das Bewilligungsgesuch dem Bundesamt für Umwelt (BAFU) zur Beurteilung in seinem Zuständigkeitsbereich weiter. Das BLV erteilt die Bewilligung, wenn das BAFU im Rahmen seiner Zuständigkeit dem Inverkehrbringen zustimmt.
 
@@ -498,7 +503,7 @@ Die Bewilligung wird erteilt, wenn die Erzeugnisse nach Absatz 1:
 Handelt es sich um Lebensmittel, welche die nachstehenden Voraussetzungen erfüllen, so gelten die Bewilligungsvoraussetzungen und das Bewilligungsverfahren nach den Artikeln 17 und 19:
 
 - a. Die Lebensmittel wurden durch gentechnisch veränderte Mikroorganismen gewonnen.
-- b. Sie wurden in einem geschlossenen System nach Artikel 3 Buchstabe h der Einschliessungsverordnung vom 9. Mai 2012[^40] hergestellt.
+- b. Sie wurden in einem geschlossenen System nach Artikel 3 Buchstabe h der Einschliessungsverordnung vom 9. Mai 2012[^43] hergestellt.
 - c. Sie sind von den Organismen abgetrennt, gereinigt und chemisch definierbar.
 
 <sup>5</sup> Als gereinigt nach Absatz 4 Buchstabe c gilt ein Lebensmittel, wenn darin keine DNA-Reste des gentechnisch veränderten Mikroorganismus nachweisbar sind.
@@ -589,7 +594,7 @@ Das EDI regelt:
 
 <sup>4</sup> Es kann für bestimmte Lebensmittelgruppen Ausnahmen von den Bestimmungen nach den Absätzen 1 und 2 vorsehen oder vorschreiben, dass bestimmte Lebensmittelgruppen mit zusätzlichen Angaben gekennzeichnet werden müssen.
 
-###### Art. 37[^41] Gentechnisch veränderte Lebensmittel
+###### Art. 37[^44] Gentechnisch veränderte Lebensmittel
 
 <sup>1</sup>
 
@@ -617,9 +622,9 @@ Auf GVO ist hinzuweisen bei:
 Das BLV kann weitere gesundheitsbezogene Angaben im Einzelfall bewilligen, wenn:
 
 - a. anhand allgemein anerkannter wissenschaftlicher Daten und Informationen der Nachweis erbracht werden kann, dass die Lebensmittelkategorie, das Lebensmittel oder der Lebensmittelbestandteil die angegebenen Eigenschaften aufweist; und
-- b. die Konsumentinnen und Konsumenten durch die Angabe nicht über die Eigenschaften der Lebensmittelkategorie, des Lebensmittels oder des Lebensmittelbestandteils getäuscht werden.[^42]
+- b. die Konsumentinnen und Konsumenten durch die Angabe nicht über die Eigenschaften der Lebensmittelkategorie, des Lebensmittels oder des Lebensmittelbestandteils getäuscht werden.[^45]
 
-<sup>3</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach den Artikeln 4–7. Das EDI kann Einzelheiten des Bewilligungsverfahrens festlegen.[^43]
+<sup>3</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach den Artikeln 4–7. Das EDI kann Einzelheiten des Bewilligungsverfahrens festlegen.[^46]
 
 <sup>4</sup>
 
@@ -637,9 +642,9 @@ Wissenschaftliche Daten und Informationen zur Bewilligung einer gesundheitsbezog
 
 In jedem Fall sind schriftlich anzugeben:
 
-- a.[^44] bei Fleisch domestizierter Huftiere, von Hausgeflügel, Laufvögeln und bei Fisch: die Herkunft des zur Lebensmittelgewinnung verwendeten Tieres;
+- a.[^47] bei Fleisch domestizierter Huftiere, von Hausgeflügel, Laufvögeln und bei Fisch: die Herkunft des zur Lebensmittelgewinnung verwendeten Tieres;
 - b. die Anwendung gentechnischer oder besonderer technologischer Verfahren bei der Herstellung (Art. 36 Abs. 1 Bst. h);
-- c. die Angaben nach der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^45].
+- c. die Angaben nach der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^48].
 
 <sup>3</sup>
 
@@ -648,7 +653,7 @@ Das EDI regelt:
 - a. wie die Angaben nach den Absätzen 1 und 2 im Einzelnen zu erfolgen haben;
 - b. unter welchen Voraussetzungen auf die Schriftlichkeit der Angaben verzichtet werden kann; Absatz 2 bleibt vorbehalten.
 
-###### Art. 40[^46] Zwischenhandel
+###### Art. 40[^49] Zwischenhandel
 
 Im Handel von Rohstoffen, Zwischenprodukten, Halbfabrikaten sowie Lebensmitteln, die nicht direkt zur Abgabe an die Konsumentinnen und Konsumenten vorgesehen sind (Zwischenhandel), müssen die Angaben so gehalten sein, dass die Lebensmittel gesetzeskonform zusammengesetzt und gekennzeichnet werden können.
 
@@ -708,9 +713,9 @@ Gebrauchsgegenstände, bei denen aufgrund ihrer Form, ihres Geruchs, ihrer Farbe
 
 ###### Art. 46 Biozidprodukte in und an Gebrauchsgegenständen
 
-<sup>1</sup> Gebrauchsgegenstände dürfen nur mit solchen Biozidprodukten behandelt und es dürfen ihnen nur solche Biozidprodukte absichtlich zugesetzt werden, deren Wirkstoffe in der Liste nach Anhang 1 oder 2 VBP[^47] für den entsprechenden Verwendungszweck aufgeführt sind.
+<sup>1</sup> Gebrauchsgegenstände dürfen nur mit solchen Biozidprodukten behandelt und es dürfen ihnen nur solche Biozidprodukte absichtlich zugesetzt werden, deren Wirkstoffe in der Liste nach Anhang 1 oder 2 VBP[^50] für den entsprechenden Verwendungszweck aufgeführt sind.
 
-<sup>2</sup> Für Gebrauchsgegenstände, die Biozidprodukte enthalten oder mit solchen behandelt sind, gelten die Artikel 31–31b und 62c VBP sinngemäss.[^48]
+<sup>2</sup> Für Gebrauchsgegenstände, die Biozidprodukte enthalten oder mit solchen behandelt sind, gelten die Artikel 31–31b und 62c VBP sinngemäss.[^51]
 
 <sup>3</sup> Für die Verwendung von Biozidprodukten bei kosmetischen Mitteln und Spielzeug legt das EDI strengere Beschränkungen fest.
 
@@ -744,7 +749,7 @@ Das EDI regelt:
 
 <sup>1</sup> Materialien und Gegenstände im Kontakt mit Lebensmitteln (Bedarfsgegenstände) einschliesslich aktiver und intelligenter Materialien und Gegenstände sind Gebrauchsgegenstände, die dazu bestimmt sind oder bei denen erwartet werden kann, dass sie bei normaler oder vernünftigerweise vorhersehbarer Verwendung mit Lebensmitteln mittelbar oder unmittelbar in Berührung kommen.
 
-<sup>2</sup> Nicht als Bedarfsgegenstände gelten Materialien und Gegenstände, die als Antiquitäten abgeben werden.[^49]
+<sup>2</sup> Nicht als Bedarfsgegenstände gelten Materialien und Gegenstände, die als Antiquitäten abgeben werden.[^52]
 
 ###### Art. 49 Anforderungen
 
@@ -818,7 +823,7 @@ Das EDI regelt:
 
 ###### Art. 54 Anforderungen an Stoffe
 
-<sup>1</sup> In kosmetischen Mitteln ist die Verwendung von Stoffen, die in Anhang II in Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/2009[^50] aufgeführt sind, verboten.
+<sup>1</sup> In kosmetischen Mitteln ist die Verwendung von Stoffen, die in Anhang II in Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/2009[^53] aufgeführt sind, verboten.
 
 <sup>2</sup> Die Verwendung von Stoffen, die in Anhang III in Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/2009 aufgeführt sind, ist nur unter den dort festgelegten Verwendungs- und Anwendungseinschränkungen und unter Angabe der dort festgelegten Warnhinweise erlaubt.
 
@@ -991,7 +996,7 @@ Für Wasser, das dazu bestimmt ist, mit dem menschlichen Körper in Kontakt zu k
 
 ###### Art. 73 Verantwortliche Person
 
-<sup>1</sup> Für jeden Lebensmittel- und jeden Gebrauchsgegenständebetrieb ist eine verantwortliche Person mit Geschäftsadresse in der Schweiz zu bezeichnen (Art. 2 Abs. 1 Ziff. 7).[^51]
+<sup>1</sup> Für jeden Lebensmittel- und jeden Gebrauchsgegenständebetrieb ist eine verantwortliche Person mit Geschäftsadresse in der Schweiz zu bezeichnen (Art. 2 Abs. 1 Ziff. 7).[^54]
 
 <sup>2</sup> Ist keine solche bestimmt, so ist für die Produktesicherheit im Betrieb die Betriebs- oder Unternehmensleitung verantwortlich.
 
@@ -1039,7 +1044,7 @@ Die Pflicht zur Selbstkontrolle beinhaltet insbesondere:
 
 ###### Art. 76 Gute Hygienepraxis
 
-<sup>1</sup> Die gute Hygienepraxis bei Lebensmitteln umfasst alle Massnahmen, die eine Beeinträchtigung von Rohstoffen, Zwischenprodukten und Halbfabrikaten sowie Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius[^52].
+<sup>1</sup> Die gute Hygienepraxis bei Lebensmitteln umfasst alle Massnahmen, die eine Beeinträchtigung von Rohstoffen, Zwischenprodukten und Halbfabrikaten sowie Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius[^55].
 
 <sup>2</sup>
 
@@ -1111,7 +1116,7 @@ Die HACCP-Grundsätze umfassen folgende Komponenten:
 
 Sie müssen mit den betroffenen Kreisen abgesprochen sein und:
 
-- a. die einschlägigen Verfahrenskodizes des Codex Alimentarius[^53] berücksichtigen;
+- a. die einschlägigen Verfahrenskodizes des Codex Alimentarius[^56] berücksichtigen;
 - b. die korrekte Umsetzung der Verfahren nach Artikel 78 Absatz 1 sicherstellen.
 
 <sup>4</sup> Sie können für Kleinstbetriebe vereinfachte Anforderungen an die Selbstkontrolle festlegen.
@@ -1124,11 +1129,11 @@ Sie müssen mit den betroffenen Kreisen abgesprochen sein und:
 
 <sup>2</sup> Die Überprüfung der Selbstkontrollmassnahmen hat in einer dem Sicherheitsrisiko und dem Produktionsumfang angepassten Form zu erfolgen.
 
-<sup>3</sup> Das EDI kann bestimmte Analyse- und Probenahmeverfahren für verbindlich erklären.[^54]
+<sup>3</sup> Das EDI kann bestimmte Analyse- und Probenahmeverfahren für verbindlich erklären.[^57]
 
 ###### Art. 82 Eigene Zoonoseuntersuchungen
 
-Lebensmittelbetriebe, die selber Untersuchungen auf Zoonoseerreger durchführen, die auch Gegenstand eines Überwachungsprogramms im Sinne von Artikel 11 Absatz 2 der Verordnung vom 16. Dezember 2016[^55] über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
+Lebensmittelbetriebe, die selber Untersuchungen auf Zoonoseerreger durchführen, die auch Gegenstand eines Überwachungsprogramms im Sinne von Artikel 11 Absatz 2 der Verordnung vom 16. Dezember 2016[^58] über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
 
 - a. Ergebnisse und isolierte Stämme während mindestens dreier Jahre aufzubewahren;
 - b. den zuständigen Behörden auf Verlangen die Ergebnisse mitzuteilen oder Erregerisolate vorzulegen.
@@ -1207,7 +1212,7 @@ Bei gesundheitsgefährdendem Trinkwasser und bei gesundheitsgefährdendem Wasser
 
 <sup>4</sup> Das EDI kann die Einzelheiten der Dokumentation regeln.
 
-# 4a. Kapitel:[^56] <br>Pflichten der Lebensmittel- und Gebrauchsgegenständebetriebe bei amtlichen Kontrollen und anderen amtlichen Tätigkeiten
+# 4a. Kapitel:[^59] <br>Pflichten der Lebensmittel- und Gebrauchsgegenständebetriebe bei amtlichen Kontrollen und anderen amtlichen Tätigkeiten
 
 ###### Art. 85a
 
@@ -1261,18 +1266,18 @@ Betriebe, die Lebensmittel oder Gebrauchsgegenstände herstellen, verarbeiten, b
 
 ## 2. Abschnitt: Bei der Einfuhr verstärkt zu kontrollierende Lebensmittel
 
-###### Art. 90[^57] Einfuhrmodalitäten
+###### Art. 90[^60] Einfuhrmodalitäten
 
 <sup>1</sup>
 
-Wer im Luftverkehr über die Flughäfen Genf und Zürich Lebensmittel einführt, die nach Anhang 2 oder 3 der Verordnung vom 27. Mai 2020[^58] über den Vollzug der Lebensmittelgesetzgebung (LMVV) verstärkt kontrolliert werden, muss der für die amtliche Kontrolle zuständigen Behörde elektronisch voranmelden:
+Wer im Luftverkehr über die Flughäfen Genf und Zürich Lebensmittel einführt, die nach Anhang 2 oder 3 der Verordnung vom 27. Mai 2020[^61] über den Vollzug der Lebensmittelgesetzgebung (LMVV) verstärkt kontrolliert werden, muss der für die amtliche Kontrolle zuständigen Behörde elektronisch voranmelden:
 
 - a. das Datum und die Zeit der Ankunft der Sendung am bezeichneten Eingangsort sowie allfällige Verspätungen;
 - b. die Art der Sendung.
 
 <sup>2</sup> Verantwortlich für die Voranmeldung ist die Importeurin oder der Importeur nach Artikel 2 Absatz 1 Buchstabe j LMVV. Sie oder er kann eine anmeldepflichtige Person mit dieser Aufgabe betrauen.
 
-<sup>3</sup> Für die Voranmeldung ist Teil I des Formulars nach den Artikeln 56–58 der Verordnung (EU) 2017/625[^59] (gemeinsames Gesundheitseingangsdokument, GGED) im Trade Control and Expert System (TRACES)[^60] auszufüllen. Das GGED muss der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung übermittelt werden.
+<sup>3</sup> Für die Voranmeldung ist Teil I des Formulars nach den Artikeln 56–58 der Verordnung (EU) 2017/625[^62] (gemeinsames Gesundheitseingangsdokument, GGED) im Trade Control and Expert System (TRACES)[^63] auszufüllen. Das GGED muss der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung übermittelt werden.
 
 <sup>4</sup> Für Sendungen, die ohne die erforderliche Voranmeldung eingeführt oder durchgeführt werden, wird für die Umtriebe eine Zusatzgebühr nach Ziffer 1.6 von Anhang 4 LMVV erhoben.
 
@@ -1295,15 +1300,15 @@ Der für die Kontrolle zuständigen Behörde sind zur Verfügung zu stellen:
 
 ###### Art. 91 Erforderliche Dokumente
 
-<sup>1</sup> Verstärkt zu kontrollierende Lebensmittel nach Artikel 90 Absatz 1 dürfen nur dann in die Schweiz eingeführt werden, wenn der ausgefüllte und von der Grenzkontrollstelle unterzeichnete Teil II des GGED vorliegt.[^61]
+<sup>1</sup> Verstärkt zu kontrollierende Lebensmittel nach Artikel 90 Absatz 1 dürfen nur dann in die Schweiz eingeführt werden, wenn der ausgefüllte und von der Grenzkontrollstelle unterzeichnete Teil II des GGED vorliegt.[^64]
 
-<sup>1</sup> <sup>bis</sup> Das Original des GGED für die Einfuhr begleitet die Sendung bei ihrer Weiterbeförderung bis zu dem in diesem Dokument genannten Bestimmungsort. Das BLV kann Abweichungen festlegen.[^62]
+<sup>1</sup> <sup>bis</sup> Das Original des GGED für die Einfuhr begleitet die Sendung bei ihrer Weiterbeförderung bis zu dem in diesem Dokument genannten Bestimmungsort. Das BLV kann Abweichungen festlegen.[^65]
 
-<sup>2</sup> Die Probenahme und die Analyse gemäss Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/2009 müssen nach den Bestimmungen der Verordnung (EG) Nr. 401/2006[^63] oder nach gleichwertigen Verfahren vorgenommen worden sein.
+<sup>2</sup> Die Probenahme und die Analyse gemäss Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/2009 müssen nach den Bestimmungen der Verordnung (EG) Nr. 401/2006[^66] oder nach gleichwertigen Verfahren vorgenommen worden sein.
 
-<sup>3</sup> Für Lebensmittel, die nach Anhang 3 LMVV verstärkt zu kontrollieren sind, muss nebst dem GGED eine amtliche Bescheinigung nach Anhang IV der Durchführungsverordnung (EU) 2019/1793[^64] vorliegen. Sie muss von der zuständigen Behörde des Ursprungslandes oder der zuständigen Behörde des Landes ausgestellt werden, aus dem die Sendung versandt wird. Sie ist vier Monate ab dem Datum der Ausstellung oder sechs Monate ab dem Datum der Ergebnisse der Laboranalysen gültig.[^65]
+<sup>3</sup> Für Lebensmittel, die nach Anhang 3 LMVV verstärkt zu kontrollieren sind, muss nebst dem GGED eine amtliche Bescheinigung nach Anhang IV der Durchführungsverordnung (EU) 2019/1793[^67] vorliegen. Sie muss von der zuständigen Behörde des Ursprungslandes oder der zuständigen Behörde des Landes ausgestellt werden, aus dem die Sendung versandt wird. Sie ist vier Monate ab dem Datum der Ausstellung oder sechs Monate ab dem Datum der Ergebnisse der Laboranalysen gültig.[^68]
 
-<sup>3</sup> <sup>bis</sup> Jede Sendung nach Anhang 3 LMVV muss mit einem Identifikationscode gekennzeichnet werden. Dieser muss sich auf die mitgelieferte amtliche Bescheinigung beziehen. Jede einzelne Packung oder sonstige Verpackungseinheit der Sendung muss mit dem Code gekennzeichnet sein. Enthält eine Verpackung mehrere kleine verpackte Einheiten, so kann die umhüllende Verpackung mit dem Code versehen werden.[^66]
+<sup>3</sup> <sup>bis</sup> Jede Sendung nach Anhang 3 LMVV muss mit einem Identifikationscode gekennzeichnet werden. Dieser muss sich auf die mitgelieferte amtliche Bescheinigung beziehen. Jede einzelne Packung oder sonstige Verpackungseinheit der Sendung muss mit dem Code gekennzeichnet sein. Enthält eine Verpackung mehrere kleine verpackte Einheiten, so kann die umhüllende Verpackung mit dem Code versehen werden.[^69]
 
 <sup>4</sup> Die Genusstauglichkeitsbescheinigung muss in einer Amtssprache des Bundes oder in englischer Sprache ausgestellt sein.
 
@@ -1314,7 +1319,7 @@ Der für die Kontrolle zuständigen Behörde sind zur Verfügung zu stellen:
 Das BLV kann Bestimmungen erlassen über:
 
 - a. die Verfahren, die für die Gewährleistung der Weiterverfolgbarkeit zu beachten sind;
-- b. die Dokumente, die die Waren begleiten müssen, wenn von den zuständigen Behörden Proben entnommen wurden.[^67]
+- b. die Dokumente, die die Waren begleiten müssen, wenn von den zuständigen Behörden Proben entnommen wurden.[^70]
 
 # 6. Kapitel: Übertragung der Rechtsetzungskompetenz und Entscheidverfahren
 
@@ -1332,7 +1337,7 @@ Das EDI legt fest, welche seiner administrativen oder technischen Vorschriften d
 
 ###### Art. 94 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^68] wird aufgehoben.
+<sup>1</sup> Die Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^71] wird aufgehoben.
 
 <sup>2</sup> Die Änderung anderer Erlasse ist im Anhang geregelt.
 
@@ -1346,9 +1351,9 @@ Eine Übergangsfrist von einem Jahr ab Inkrafttreten dieser Verordnung gilt für
 - b. das Verbot des Inverkehrbringens kosmetischer Mittel, wenn deren endgültige Zusammensetzung oder einzelne Bestandteile dieser Zusammensetzung mit Tierversuchen getestet worden sind (Art. 59);
 - c. die Meldepflicht für Betriebe, die Tätowierungen oder Permanent-Make-up anbieten (Art. 62);
 - d. das Bezeichnen einer verantwortlichen Person mit Geschäftsadresse in der Schweiz, wenn die verantwortliche Person bisher eine Geschäftsadresse oder Wohnsitz im Ausland hatte (Art. 73 Absatz 1);
-- e.[^69] …
+- e.[^72] …
 
-<sup>1bis</sup> Eine Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung gilt für die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel (Art. 90 und 91).[^70]
+<sup>1bis</sup> Eine Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung gilt für die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel (Art. 90 und 91).[^73]
 
 <sup>2</sup> Eine Übergangsfrist von vier Jahren ab Inkrafttreten dieser Verordnung gilt für die Zusammensetzung, Kennzeichnung und Werbung von Lebensmitteln und Gebrauchsgegenständen, soweit nicht die Übergangsfrist nach Absatz 1 Buchstabe a gilt. Nach bisherigem Recht zusammengesetzte und gekennzeichnete Lebensmittel oder Gebrauchsgegenstände dürfen nach Ablauf der Übergangsfrist noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -1363,7 +1368,7 @@ Das EDI kann für einzelne Bereiche abweichende Übergangsfristen vorsehen:
 
 <sup>5</sup> Bewilligungen, die nach bisherigem Recht unbefristet erteilt worden sind, müssen bis zum 30. April 2021 erneuert werden. Sie erlöschen, wenn bis zu diesem Zeitpunkt kein Antrag auf Erneuerung gestellt wird.
 
-###### Art. 95a[^71] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 95a[^74] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -1379,7 +1384,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^72]
+…[^75]
 
 [^1]: SR 817.0
 [^2]: SR 814.01
@@ -1410,46 +1415,49 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^27]: SR 910.12
 [^28]: SR 232.112.2
 [^29]: SR 232.11
-[^30]: 2010/791/EU: Beschluss der Kommission vom 20. Dezember 2010 zur Festlegung des Verzeichnisses der Erzeugnisse gemäss Anhang XII Abschnitt III Nummer 1 Unterabsatz 2 der Verordnung (EG) Nr. 1234/2007 des Rates, ABl. L 336 vom 21.12.2010, S. 55.
-[^31]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^32]: www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan 106‑1983; zuletzt geändert 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
-[^33]: www.codexalimentarius.org; Code of Practice for Radiation Processing of Food (CAC/RCP 19-1979).
+[^30]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 15. Juli 2022 (AS 2022 396).
+[^31]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 15. Juli 2022 (AS 2022 396).
+[^32]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 15. Juli 2022 (AS 2022 396).
+[^33]: 2010/791/EU: Beschluss der Kommission vom 20. Dezember 2010 zur Festlegung des Verzeichnisses der Erzeugnisse gemäss Anhang XII Abschnitt III Nummer 1 Unterabsatz 2 der Verordnung (EG) Nr. 1234/2007 des Rates, ABl. L 336 vom 21.12.2010, S. 55.
 [^34]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^35]: SR 455
-[^36]: SR 818.101
-[^37]: SR 910.1
-[^38]: SR 916.40
-[^39]: SR 814.911
-[^40]: SR 814.912
-[^41]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^42]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^43]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^35]: www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan 106‑1983; zuletzt geändert 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
+[^36]: www.codexalimentarius.org; Code of Practice for Radiation Processing of Food (CAC/RCP 19-1979).
+[^37]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^38]: SR 455
+[^39]: SR 818.101
+[^40]: SR 910.1
+[^41]: SR 916.40
+[^42]: SR 814.911
+[^43]: SR 814.912
 [^44]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^45]: SR 916.51
+[^45]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
 [^46]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^47]: SR 813.12
-[^48]: Berichtigung vom 16. Juli 2019 (AS 2019 2193).
+[^47]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^48]: SR 916.51
 [^49]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^50]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59, in der in der EU jeweils verbindlichen Fassung.
-[^51]: Die Berichtigung vom 2. Mai 2017 betrifft nur den italienischen Text (AS 2017 2695).
-[^52]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
-[^53]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
-[^54]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^55]: [AS 2017 339; 2018 4171 Anhang 2 Ziff. 2, 4209 Anhang 8 Ziff. 5. AS 2020 2441 Art. 22]. Siehe heute: Art. 18 Abs. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (SR 817.032).
-[^56]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^50]: SR 813.12
+[^51]: Berichtigung vom 16. Juli 2019 (AS 2019 2193).
+[^52]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^53]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59, in der in der EU jeweils verbindlichen Fassung.
+[^54]: Die Berichtigung vom 2. Mai 2017 betrifft nur den italienischen Text (AS 2017 2695).
+[^55]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
+[^56]: www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
 [^57]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^58]: SR 817.042
-[^59]: Siehe Fussnote zu Art. 2 Abs. 4 Bst. e.
-[^60]: Durchführungsverordnung (EU) 2019/1715 der Kommission vom 30. September 2019 mit Vorschriften zur Funktionsweise des Informationsmanagementsystems für amtliche Kontrollen und seiner Systemkomponenten (IMSOC-Verordnung), ABl. L 261 vom 14.10.2019, S. 37.
-[^61]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^62]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^63]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmittel, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch Verordnung (EU) Nr. 519/2014, ABl. L 147 vom 17.5.2014, S. 29.
-[^64]: Durchführungsverordnung (EU) Nr. 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89.
-[^65]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^66]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^67]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^68]: [AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5]
-[^69]: Aufgehoben durch Ziff. I der V vom 28. März 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 1243).
-[^70]: Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1243).
-[^71]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1243). Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
-[^72]: Die Änderungen können unter AS 2017 283 konsultiert werden.
+[^58]: [AS 2017 339; 2018 4171 Anhang 2 Ziff. 2, 4209 Anhang 8 Ziff. 5. AS 2020 2441 Art. 22]. Siehe heute: Art. 18 Abs. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (SR 817.032).
+[^59]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^60]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^61]: SR 817.042
+[^62]: Siehe Fussnote zu Art. 2 Abs. 4 Bst. e.
+[^63]: Durchführungsverordnung (EU) 2019/1715 der Kommission vom 30. September 2019 mit Vorschriften zur Funktionsweise des Informationsmanagementsystems für amtliche Kontrollen und seiner Systemkomponenten (IMSOC-Verordnung), ABl. L 261 vom 14.10.2019, S. 37.
+[^64]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^65]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^66]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmittel, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch Verordnung (EU) Nr. 519/2014, ABl. L 147 vom 17.5.2014, S. 29.
+[^67]: Durchführungsverordnung (EU) Nr. 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89.
+[^68]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^69]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^70]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^71]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5]
+[^72]: Aufgehoben durch Ziff. I der V vom 28. März 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 1243).
+[^73]: Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1243).
+[^74]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1243). Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2229).
+[^75]: Die Änderungen können unter AS 2017 283 konsultiert werden.
