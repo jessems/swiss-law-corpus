@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.102"
 title: "Standeskommissionsbeschluss über die Jagd"
 lang: "de"
-version: "2021-07-15"
-source: "https://www.lexfind.ch/tolv/207747/de"
+version: "2022-07-15"
+source: "https://www.lexfind.ch/tolv/227157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33541"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Jagd
 (StKB Jagd)
-vom 6. Juli 2021 (Stand 15. Juli 2021)
+vom 6. Juli 2021 (Stand 15. Juli 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 1 Abs. 1 der Verordnung zum Jagdgesetz vom 13. Juni
 1989 (JaV),
@@ -353,22 +353,22 @@ Art. 25
 
 Patenttaxen
 
-Die Grundtaxe für die Hochwildjagd für im Kanton Wohnhafte und Niedergelassene beträgt Fr. 480.--.
+Die Grundtaxe für die Hochwildjagd für im Kanton Wohnhafte und Niedergelassene beträgt Fr. 550.--. *
 1
 
 Die Grundtaxe für die
-Fr. 1'200.--.
+Fr. 1'375.--. *
 2
 
 Hochwildjagd für Ausserkantonale
 
 beträgt
 
-Die Grundtaxe für die Niederwildjagd für im Kanton Wohnhafte und Niedergelassene beträgt Fr. 450.--.
+Die Grundtaxe für die Niederwildjagd für im Kanton Wohnhafte und Niedergelassene beträgt Fr. 500.--. *
 3
 
 Die Grundtaxe für die Niederwildjagd für Ausserkantonale beträgt
-Fr. 1'125.--.
+Fr. 1'250.--. *
 4
 
 Der Wildschadenbeitrag beträgt Fr. 20.--, die Hegebeiträge Fr. 100.--. Für
@@ -384,7 +384,7 @@ Die Gebühr für die Anmeldung an die Hoch- und Niederwildjagd beträgt Fr.
 wird darauf ein Zuschlag von 100% erhoben.
 1
 
-Für eine Gästebewilligung wird eine Gebühr von Fr. 60.-- je Patent erhoben.
+Für eine Gästebewilligung wird eine Gebühr von Fr. 100.-- je Patent erhoben. *
 2
 
 Für die verspätete Jagdanmeldung wird eine Gebühr von Fr. 100.-- erhoben. Für Ausserkantonale wird darauf ein Zuschlag von Fr. 100.-- erhoben.
@@ -543,6 +543,76 @@ Erstfassung
 
 2021-19
 
+28.06.2022
+
+15.07.2022
+
+Art. 25 Abs. 1
+
+geändert
+
+2022-27
+
+28.06.2022
+
+15.07.2022
+
+Art. 25 Abs. 2
+
+geändert
+
+2022-27
+
+28.06.2022
+
+15.07.2022
+
+Art. 25 Abs. 3
+
+geändert
+
+2022-27
+
+28.06.2022
+
+15.07.2022
+
+Art. 25 Abs. 4
+
+geändert
+
+2022-27
+
+28.06.2022
+
+15.07.2022
+
+Art. 26 Abs. 2
+
+geändert
+
+2022-27
+
+28.06.2022
+
+15.07.2022
+
+Anhang 2
+
+Inhalt geändert
+
+2022-27
+
+28.06.2022
+
+15.07.2022
+
+Anhang 3
+
+Inhalt geändert
+
+2022-27
+
 10
 
 922.102
@@ -570,6 +640,76 @@ Erstfassung
 
 2021-19
 
+Art. 25 Abs. 1
+
+28.06.2022
+
+15.07.2022
+
+geändert
+
+2022-27
+
+Art. 25 Abs. 2
+
+28.06.2022
+
+15.07.2022
+
+geändert
+
+2022-27
+
+Art. 25 Abs. 3
+
+28.06.2022
+
+15.07.2022
+
+geändert
+
+2022-27
+
+Art. 25 Abs. 4
+
+28.06.2022
+
+15.07.2022
+
+geändert
+
+2022-27
+
+Art. 26 Abs. 2
+
+28.06.2022
+
+15.07.2022
+
+geändert
+
+2022-27
+
+Anhang 2
+
+28.06.2022
+
+15.07.2022
+
+Inhalt geändert
+
+2022-27
+
+Anhang 3
+
+28.06.2022
+
+15.07.2022
+
+Inhalt geändert
+
+2022-27
+
 11
 
 Kanton Appenzell Innerrhoden
@@ -590,31 +730,31 @@ Kanton Appenzell Innerrhoden
 922.102-A2
 
 Anhang 2: Jagd- und Schusszeiten
-(Stand 15. Juli 2021)
+(Stand 22. Juni 2022)
 
 Hochwildjagd
-Die ordentliche Hochwildjagd findet vom 6. September 2021 bis zum 2. Oktober 2021 statt. Während der dritten Hochwildjagdwoche darf die Hochwildjagd nur ausserhalb des Rotwildlebensraums (grüner Bereich) ausgeübt
+Die ordentliche Hochwildjagd findet vom 5. September 2022 bis zum 1. Oktober 2022 statt. Während der dritten Hochwildjagdwoche darf die Hochwildjagd nur ausserhalb des Rotwildlebensraums (grüner Bereich) ausgeübt
 werden (s. Karte). Es dürfen Gamswild, Rehwild, Schwarzwild, Murmeltiere,
 Füchse, Dachse, Waschbären und Marderhunde erlegt werden.
 
 Es gelten die folgenden Schusszeiten:
-6. September 2021 bis
-11. September 2021
+5. September 2022 bis
+10. September 2022
 
 05:45 Uhr bis 20:20 Uhr
 
-13. September 2021 bis
-18. September 2021
+12. September 2022 bis
+17. September 2022
 
 05:50 Uhr bis 20:10 Uhr
 
-20. September 2021 bis
-25. September 2021
+19. September 2022 bis
+24. September 2022
 
 06:00 Uhr bis 20:05 Uhr
 
-27. September 2021 bis
-2. Oktober 2021
+26. September 2022 bis
+1. Oktober 2022
 
 06:15 Uhr bis 19:45 Uhr
 
@@ -625,49 +765,49 @@ Es gelten die folgenden Schusszeiten:
 Kanton Appenzell Innerrhoden
 
 Niederwildjagd
-Die ordentliche Niederwildjagd findet vom 4. Oktober 2021 bis zum 13. November 2021 statt.
+Die ordentliche Niederwildjagd findet vom 3. Oktober 2022 bis zum 12. November 2022 statt.
 Es gelten die folgenden Schusszeiten:
-4. Oktober 2021 bis
-9. Oktober 2021
+3. Oktober 2022 bis
+8. Oktober 2022
 
 06:30 Uhr bis 19:15 Uhr
 
-11. Oktober 2021 bis
-16. Oktober 2021
+10. Oktober 2022 bis
+15. Oktober 2022
 
 06:45 Uhr bis 19:00 Uhr
 
-18. Oktober 2021 bis
-23. Oktober 2021
+17. Oktober 2022 bis
+22. Oktober 2022
 
 07:00 Uhr bis 18:45 Uhr
 
-25. Oktober 2021 bis
-30. Oktober 2021
+24. Oktober 2022 bis
+29. Oktober 2022
 
 06:15 Uhr bis 17:30 Uhr
 (Winterzeit)
 
-1. November 2021 bis
-6. November 2021
+31. Oktober 2022 bis
+5. November 2022
 
 06:30 Uhr bis 17:15 Uhr
 (Winterzeit)
 
-8. November 2021 bis
-13. November 2021
+7. November 2022 bis
+12. November 2022
 
 06:30 Uhr bis 17:15 Uhr
 (Winterzeit)
 
 Bau- und Vogeljagd
-Die ordentliche Bau- und Vogeljagd findet vom 4. Oktober 2021 bis zum
-18. Dezember 2021 statt.
-Die verlängerte Bau- und Vogeljagd findet vom 3. Januar 2022 bis zum
-29. Januar 2022 statt. Dachse dürfen nur bis am 15. Januar 2022 erlegt
-werden. Marder, Fuchs, Waschbär und Marderhund dürfen bis am 30. Januar 2022 erlegt werden.
+Die ordentliche Bau- und Vogeljagd findet vom 3. Oktober 2022 bis zum
+17. Dezember 2022 statt.
+Die verlängerte Bau- und Vogeljagd findet vom 2. Januar 2023 bis zum
+31. Januar 2023 statt. Dachse dürfen nur bis am 14. Januar 2023 erlegt
+werden. Marder, Fuchs, Waschbär und Marderhund dürfen bis am 31. Januar 2023 erlegt werden.
 Der Abschuss von Rabenkrähen und Elstern aus festen Gebäuden ist vom
-15. November 2021 bis zum 29. Januar 2022 erlaubt.
+15. November 2022 bis zum 31. Januar 2023 erlaubt.
 
 2
 
@@ -676,40 +816,40 @@ Kanton Appenzell Innerrhoden
 922.102-A2
 
 Passjagd
-Die Passjagd findet vom 15. November 2021 bis zum 26. Februar 2022 statt.
+Die Passjagd findet vom 15. November 2022 bis zum 28. Februar 2023 statt.
 Es gelten die folgenden Einschränkungen:
 -
 
-Dachse dürfen nur bis zum 15. Januar 2022 erlegt werden.
+Dachse dürfen nur bis zum 14. Januar 2023 erlegt werden.
 
 -
 
-Schwarzwild darf nur bis zum 29. Januar 2022 erlegt werden.
+Schwarzwild darf nur bis zum 31. Januar 2023 erlegt werden.
 
 -
 
-Marder dürfen nur bis zum 14. Februar 2022 erlegt werden.
+Marder dürfen nur bis zum 14. Februar 2023 erlegt werden.
 
 -
 
-Füchse, Waschbären und Marderhunde dürfen nur bis zum 26. Februar
-2022 erlegt werden.
+Füchse, Waschbären und Marderhunde dürfen nur bis zum 28. Februar
+2023 erlegt werden.
 
-Die Anmeldung zur Passjagd muss bis zum 24. Oktober 2021 eingereicht
+Die Anmeldung zur Passjagd muss bis zum 29. Oktober 2022 eingereicht
 werden.
-Der Luderplatz muss bis zum 6. März 2022 gereinigt sein.
+Der Luderplatz muss bis zum 4. März 2023 gereinigt sein.
 
 Fallenjagd
-Die Fallenjagd findet vom 5. Oktober 2021 bis zum 27. Februar 2022 statt.
+Die Fallenjagd findet vom 3. Oktober 2022 bis zum 28. Februar 2023 statt.
 Es gelten die folgenden Einschränkungen bzw. Ausweitungen:
 -
 
 Füchse, Waschbären, Marderhunde und Bisamratten dürfen bis am
-26. Februar 2022 erlegt werden.
+28. Februar 2023 erlegt werden.
 
 -
 
-Marder dürfen bis am 14. Februar 2022 erlegt werden.
+Marder dürfen bis am 14. Februar 2023 erlegt werden.
 
 3
 
@@ -718,13 +858,15 @@ Marder dürfen bis am 14. Februar 2022 erlegt werden.
 Kanton Appenzell Innerrhoden
 
 Anhang 3: Kontingente und Wildbretpreise
-(Stand 15. Juli 2021)
+(Stand 22. Juni 2022)
 
 Hochwildkontingente
 Es bestehen die folgenden Abschusspläne:
 -
 
-Gamsabschussplan: 10 Geissen, 10 Böcke, 10 Jährlinge
+Gamsabschussplan: 13 Geissen, 13 Böcke, 13 Jährlinge. Im Bezirk
+Oberegg dürfen im Rahmen dieses Kontingents höchstens 1 Bock, 1
+Geiss und vier Jährlinge erlegt werden.
 
 -
 
