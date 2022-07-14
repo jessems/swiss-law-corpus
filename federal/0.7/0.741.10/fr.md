@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2022-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220714/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220714-fr-xml-1.xml"
+version: "2022-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220715/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220715-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 décembre 1991
 
 Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 14 juillet 2022)
+(Etat le 15 juillet 2022)
 
 Les Parties contractantes,
 
@@ -1446,7 +1446,7 @@ Modèle 3 (page de droite)
 
 [Bild]
 
-Champ d’application le 19 mai 2020
+Champ d’application le 15 juillet 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1461,27 +1461,29 @@ Champ d’application le 19 mai 2020
 | Bahreïn | 4 mai | 1973 A | 21 mai | 1977 |
 | Bélarus* | 18 juin | 1974 | 21 mai | 1977 |
 | Belgique* | 16 novembre | 1988 | 16 novembre | 1989 |
+| Bénin | 7 juillet | 2022 A | 7 juillet | 2023 |
 | Bosnie et Herzégovine | 1<sup>er</sup> septembre | 1993 S | 6 mars | 1992 |
 | Brésil* | 29 octobre | 1980 | 29 octobre | 1981 |
 | Bulgarie* | 28 décembre | 1978 | 28 décembre | 1979 |
 | Cabo Verde | 12 juin | 2018 A | 12 juin | 2019 |
 | Congo (Kinshasa) * | 25 juillet | 1977 A | 25 juillet | 1978 |
-| Côte d'Ivoire* | 24 juillet | 1985 A | 24 juillet | 1986 |
+| Côte d’Ivoire* | 24 juillet | 1985 A | 24 juillet | 1986 |
 | Croatie | 23 novembre | 1992 S | 8 octobre | 1991 |
 | Cuba* | 30 septembre | 1977 A | 30 septembre | 1978 |
 | Danemark* <sup>a</sup> | 3 novembre | 1986 | 3 novembre | 1987 |
 | émirats arabes unis | 10 janvier | 2007 A | 10 janvier | 2008 |
 | Estonie* | 24 août | 1992 A | 24 août | 1993 |
+| Éthiopie | 25 août | 2021 A | 25 août | 2022 |
 | Finlande* | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
 | France | 9 décembre | 1971 | 21 mai | 1977 |
-| [tab] Territoires d'outre-mer | 9 décembre | 1971 | 21 mai | 1977 |
+| [tab] Territoires d’outre-mer | 9 décembre | 1971 | 21 mai | 1977 |
 | Géorgie | 23 juillet | 1993 A | 23 juillet | 1994 |
 | Grèce | 18 décembre | 1986 A | 18 décembre | 1987 |
 | Guyana | 31 janvier | 1973 A | 21 mai | 1977 |
-| Honduras | 3 février | 2020 A | 3 février | 2021 |
+| Honduras* | 3 février | 2020 A | 3 février | 2021 |
 | Hongrie* | 16 mars | 1976 | 21 mai | 1977 |
-| Iraq | 1<sup>er</sup> février | 2017 A | 1<sup>er</sup> février | 2018 |
 | Iran | 21 mai | 1976 | 21 mai | 1977 |
+| Iraq | 1<sup>er</sup> février | 2017 A | 1<sup>er</sup> février | 2018 |
 | Israël* | 11 mai | 1971 | 21 mai | 1977 |
 | Italie | 2 octobre | 1996 | 2 octobre | 1997 |
 | Kazakhstan | 4 avril | 1994 A | 4 avril | 1995 |
@@ -1496,16 +1498,17 @@ Champ d’application le 19 mai 2020
 | Macédoine du Nord | 18 août | 1993 S | 17 novembre | 1991 |
 | Maroc* | 29 décembre | 1982 A | 29 décembre | 1983 |
 | Moldova | 26 mai | 1993 A | 26 mai | 1994 |
-| Monaco<sup>*</sup> | 6 juin | 1978 A | 6 juin | 1979 |
+| Monaco* | 6 juin | 1978 A | 6 juin | 1979 |
 | Mongolie | 19 décembre | 1997 A | 19 décembre | 1998 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Myanmar* | 26 juin | 2019 A | 26 juin | 2010 |
 | Niger | 11 juillet | 1975 A | 21 mai | 1977 |
 | Nigéria | 18 octobre | 2018 A | 18 octobre | 2019 |
 | Norvège* | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
+| Oman* | 9 juin | 2020 A | 9 juin | 2021 |
 | Ouzbékistan | 17 janvier | 1995 A | 17 janvier | 1996 |
 | Pakistan | 19 mars | 1986 A | 19 mars | 1987 |
-| Palestine* | 11 novembre | 2019 A | 11 novembre | 2020 |
+| Palestine | 11 novembre | 2019 A | 11 novembre | 2020 |
 | Pays-Bas* <sup>b</sup> | 8 novembre | 2007 A | 8 novembre | 2008 |
 | Pérou | 6 octobre | 2006 A | 6 octobre | 2007 |
 | Philippines | 27 décembre | 1973 | 21 mai | 1977 |
@@ -1513,7 +1516,7 @@ Champ d’application le 19 mai 2020
 | Portugal | 30 septembre | 2010 | 30 octobre | 2011 |
 | Qatar* | 6 mars | 2013 A | 6 mars | 2014 |
 | République centrafricaine | 3 février | 1988 A | 3 février | 1989 |
-| République tchèque* | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| République tchèque | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 9 décembre | 1981 | 9 décembre | 1981 |
 | Royaume-Uni* | 28 mars | 2018 | 28 mars | 2019 |
 | Gibraltar* | 26 février | 2019 | 31 mars | 2019 |
@@ -1537,9 +1540,7 @@ Champ d’application le 19 mai 2020
 | Uruguay* | 8 avril | 1981 A | 8 avril | 1982 |
 | Vietnam* | 20 août | 2014 A | 20 août | 2015 |
 | Zimbabwe* | 31 juillet | 1981 A | 31 juillet | 1982 |
-| * Réserves et déclarations.(les * de tous les États parties concernant le signe distinctif des véhicules en circulation internationale, selon l’art. 45, par. 4, ne figurent pas dans le champ d’application ci-dessus).Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>La Convention ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
-| <sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.(les * de tous les États parties concernant le signe distinctif des véhicules en circulation internationale, selon l’art. 45, par. 4, ne figurent pas dans le champ d’application ci-dessus).Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -1577,9 +1578,10 @@ Signe distinctif des véhicules en circulation internationale
 | Bahreïn | BRN | Norvège | N |
 | Bélarus | BY | Ouzbékistan | UZ |
 | Belgique | B | Pakistan | PK |
-| Bosnie et Herzégovine | BIH | Pays-Bas | NL |
-| Brésil | BR | Philippines | RP |
-| Bulgarie | BG | Pologne | PL |
+| Bosnie et Herzégovine | BIH | Palestine | PS |
+| Brésil | BR | Pays-Bas | NL |
+| Bulgarie | BG | Philippines | RP |
+| Cap-Vert | CV | Pologne | PL |
 | Congo (Kinshasa) | ZRE | République<br>Centrafricaine | RCA |
 | Côte d’Ivoire | CI | République tchèque | CZ |
 | Croatie | HR | Roumanie | RO |
@@ -1597,8 +1599,9 @@ Signe distinctif des véhicules en circulation internationale
 | Kazakhstan | KZ | Suède | S |
 | Kenya | E.A.K. | Suisse | CH |
 | Kirghizistan | KG | Tadjikistan | TJ |
-| Koweït | KWT | Tunisie | TN |
-| Lettonie | LV | Turkménistan | TM |
+| Koweït | KWT | Thaïlande | T |
+| Lettonie | LV | Tunisie | TN |
+| Liechtenstein | FL | Turkménistan | TM |
 | Lituanie | LT | Ukraine | UA |
 | Luxembourg | L | Uruguay | ROU |
 | Macédoine du Nord | MK | Vietnam | VN |

@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convenzione dell'8 novembre 1968 sulla circolazione stradale (con All.)"
 lang: "it"
-version: "2022-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220714/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220714-it-xml-1.xml"
+version: "2022-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220715/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220715-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla circolazione stradale
 
 Conclusa a Vienna l’8 novembre 1968<br>Approvata dall’Assemblea federale il 15 dicembre 1978[^1]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991<br>Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 14 luglio 2022)
+(Stato 15 luglio 2022)
 
 Le Parti contraenti,
 
@@ -668,7 +668,7 @@ La legislazione nazionale può autorizzare l’uso di luci di segnalazione speci
 
 ###### Art. 34 Deroghe
 
-<sup>1.</sup> Non appena avvertito dell’avvicinarsi di un veicolo prioritario a mezzo degli speciali apparecchi di segnalazione, luminosi o acustici, di tale veicolo, ogni conducente della strada deve lasciare libero il passaggio sulla carreggiata e, se necessario, fermarsi.
+<sup>1.</sup> Non appena avvertito dell’avvicinarsi di un veicolo prioritario a mezzo degli speciali apparecchi di segnalazione, luminosi e acustici, di tale veicolo, ogni conducente della strada deve lasciare libero il passaggio sulla carreggiata e, se necessario, fermarsi.
 
 <sup>2.</sup> Le legislazioni nazionali possono prescrivere che i conducenti di veicoli prioritari, quando la loro circolazione è annunciata dagli speciali apparecchi di segnalazione del veicolo e con riserva di non mettere in pericolo gli altri utenti della strada, non sono tenuti a rispettare in tutto o in parte le disposizioni del presente Capitolo Il diverse da quelle del paragrafo 2 dell’articolo 6.[^96]
 
@@ -1516,7 +1516,7 @@ Modello 3 (pagina di destra)
 
 <sup>6)</sup>Firma e sigillo o timbro dell’autorità che ha annullato la validità della patente sul proprio territorio. Se tutti gli spazi previsti per le esclusioni su questa pagina sono già utilizzati, ogni altra esclusione dovrebbe essere scritta sul retro.
 
-Campo d’applicazione il 19 maggio 2020
+Campo d’applicazione il 15 luglio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1529,6 +1529,7 @@ Campo d’applicazione il 19 maggio 2020
 | Bahrein | 4 maggio | 1973 A | 21 maggio | 1977 |
 | Belarus<sup>*</sup> | 18 giugno | 1974 | 21 maggio | 1977 |
 | Belgio<sup>*</sup> | 16 novembre | 1988 | 16 novembre | 1989 |
+| Benin | 7 luglio | 2022 A | 7 luglio | 2023 |
 | Bosnia e Erzegovina | 1° settembre | 1993 S | 6 marzo | 1992 |
 | Brasile<sup>*</sup> | 29 ottobre | 1980 | 29 ottobre | 1981 |
 | Bulgaria<sup>*</sup> | 28 dicembre | 1978 | 28 dicembre | 1979 |
@@ -1542,6 +1543,7 @@ Campo d’applicazione il 19 maggio 2020
 | Danimarca<sup>*</sup> <sup>a</sup> | 3 novembre | 1986 | 3 novembre | 1987 |
 | Emirati Arabi Uniti | 10 gennaio | 2007 A | 10 gennaio | 2008 |
 | Estonia<sup>*</sup> | 24 agosto | 1992 A | 24 agosto | 1993 |
+| Etiopia | 25 agosto | 2021 A | 25 agosto | 2022 |
 | Filippine | 27 dicembre | 1973 | 21 maggio | 1977 |
 | Finlandia<sup>*</sup> | 1 aprile | 1985 | 1 aprile | 1986 |
 | Francia | 9 dicembre | 1971 | 21 maggio | 1977 |
@@ -1550,7 +1552,7 @@ Campo d’applicazione il 19 maggio 2020
 | Germania<sup>*</sup> | 3 agosto | 1978 | 3 agosto | 1979 |
 | Grecia | 18 dicembre | 1986 A | 18 dicembre | 1987 |
 | Guyana | 31 gennaio | 1973 A | 21 maggio | 1977 |
-| Honduras | 3 febbraio | 2020 A | 3 febbraio | 2021 |
+| Honduras<sup>*</sup> | 3 febbraio | 2020 A | 3 febbraio | 2021 |
 | Iran | 21 maggio | 1976 | 21 maggio | 1977 |
 | Iraq | 1° febbraio | 2017 A | 1° febbraio | 2018 |
 | Israele<sup>*</sup> | 11 maggio | 1971 | 21 maggio | 1977 |
@@ -1574,9 +1576,10 @@ Campo d’applicazione il 19 maggio 2020
 | Niger | 11 luglio | 1975 A | 21 maggio | 1977 |
 | Nigeria | 18 ottobre | 2018 A | 18 ottobre | 2019 |
 | Norvegia<sup>*</sup> | 1° aprile | 1985 | 1° aprile | 1986 |
+| Oman<sup>*</sup> | 9 giugno | 2020 A | 9 giugno | 2021 |
 | Paesi Bassi<sup>*</sup> <sup>b</sup> | 8 novembre | 2007 A | 8 novembre | 2008 |
 | Pakistan | 19 marzo | 1986 A | 19 marzo | 1987 |
-| Palestina<sup>*</sup> | 11 novembre | 2019 A | 11 novembre | 2020 |
+| Palestina | 11 novembre | 2019 A | 11 novembre | 2020 |
 | Perù | 6 ottobre | 2006 A | 6 ottobre | 2007 |
 | Polonia | 23 agosto | 1984 | 23 agosto | 1985 |
 | Portogallo | 30 settembre | 2010 | 30 ottobre | 2011 |
@@ -1647,7 +1650,8 @@ Segni distintivi dei veicoli in circolazione internazionale
 | Belgio | B | Norvegia | N |
 | Bosnia ed Erzegovina | BIH | Paesi Bassi | NL |
 | Brasile | BR | Pakistan | PK |
-| Bulgaria | BG | Polonia | PL |
+| Bulgaria | BG | Palestina | PS |
+| Capo Verde | CV | Polonia | PL |
 | Ceca, Repubblica | CZ | Regno Unito | UK |
 | Congo (Kinshasa) | ZRE | Gibilterra | GBZ |
 | Croazia | HR | Guernesey | GBG |
@@ -1665,10 +1669,11 @@ Segni distintivi dei veicoli in circolazione internazionale
 | Israele | IL | Svezia | S |
 | Italia | I | Svizzera | CH |
 | Kazakistan | KZ | Tagikistan | TJ |
-| Kenya | E.A.K. | Tunisia | TN |
-| Kirghizistan | KG | Turkmenistan | TM |
-| Kuwait | KWT | Ucraina | UA |
-| Lettonia | LV | Ungheria | H |
+| Kenya | E.A.K. | Thailandia | T |
+| Kirghizistan | KG | Tunisia | TN |
+| Kuwait | KWT | Turkmenistan | TM |
+| Lettonia | LV | Ucraina | UA |
+| Liechtenstein | FL | Ungheria | H |
 | Lituania | LT | Uruguay | ROU |
 | Lussemburgo | L | Uzbekistan | UZ |
 | Macedonia del Nord | MK | Vietnam | VN |
