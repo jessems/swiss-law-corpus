@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2020-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20201017/fr/xml/fedlex-data-admin-ch-eli-cc-2017-63-20201017-fr-xml-1.xml"
+version: "2022-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20220715/fr/xml/fedlex-data-admin-ch-eli-cc-2017-63-20220715-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les denrées alimentaires et les objets usuels
 
 (ODAlOUs)
 
-du 16 décembre 2016 (Etat le 17 octobre 2020)
+du 16 décembre 2016 (Etat le 15 juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -244,12 +244,17 @@ Sont notamment interdites:
 - h. dans le cas des boissons alcooliques: les indications se référant d’une quelconque manière à la santé; sont réservées les désignations des boissons alcooliques traditionnelles fixées par le DFI;
 - i. dans le cas des produits soumis à autorisation: la mention à des fins publicitaires de l’autorisation accordée par l’OSAV.
 
+<sup>2bis</sup> En cas de difficultés d’approvisionnement résultant d’une situation imprévue due à des facteurs extérieurs, tels qu’un conflit armé, une pandémie ou une catastrophe naturelle, le DFI peut prévoir, pour une durée limitée, des dérogations aux prescriptions d’information sur les denrées alimentaires, exception faite de l’information sur les denrées alimentaires visées à l’art. 31, al. 1.[^30]
+
+<sup>2ter</sup> Les dérogations aux prescriptions d’information sur les denrées alimentaires ne doivent pas avoir d’incidence sur la protection de la santé des consommateurs, notamment en ce qui concerne les ingrédients susceptibles de provoquer des allergies ou d’autres réactions indésirables.[^31]
+
 <sup>3</sup>
 
 Le DFI règle:
 
 - a. les limites de la publicité admise;
-- b. les allégations nutritionnelles et de santé admises.
+- b. les allégations nutritionnelles et de santé admises;
+- c.[^32] les modalités de dérogation aux prescriptions d’information sur les denrées alimentaires visées à l’al. 2<sup>bis</sup>; il garantit que les consommateurs sont informés de manière adéquate sur la composition réelle de la denrée alimentaire.
 
 <sup>4</sup> Il peut fixer des exigences pour la présentation, le conditionnement et l’emballage.
 
@@ -265,8 +270,8 @@ En cas de non-respect des valeurs maximales, les denrées alimentaires ne peuven
 
 Des denrées alimentaires ne peuvent être désignées par la dénomination spécifique d’une denrée alimentaire spécifiée que si elles correspondent à la spécification et satisfont aux exigences liées à la spécification; sont réservées:
 
-- a. les désignations dans les différentes langues conformément à l’annexe I de la décision 2010/791/UE[^30];
-- b. les exceptions prévues par le DFI.[^31]
+- a. les désignations dans les différentes langues conformément à l’annexe I de la décision 2010/791/UE[^33];
+- b. les exceptions prévues par le DFI.[^34]
 
 ## Section 2 Nouvelles sortes de denrées alimentaires
 
@@ -447,7 +452,7 @@ a. il vise à réduire le nombre de germes ou à éviter la contamination par de
 
 b. il ne provoque pas de dépassement de la dose globale moyenne absorbée de 10 kGy;
 
-c. il est effectué selon les données de la Norme générale du Codex pour les denrées alimentaires irradiées[^32] et du Code d’usages international recommandé pour le traitement des aliments par irradiation[^33] du Codex Alimentarius.
+c. il est effectué selon les données de la Norme générale du Codex pour les denrées alimentaires irradiées[^35] et du Code d’usages international recommandé pour le traitement des aliments par irradiation[^36] du Codex Alimentarius.
 
 <sup>4</sup> Le traitement par des rayonnements ionisants est autorisé uniquement s’il vise à garantir la sécurité des denrées alimentaires.
 
@@ -472,7 +477,7 @@ Dans des cas particuliers, l’OSAV peut autoriser à titre provisoire d’autre
 
 Par organisme génétiquement modifié (OGM), on entend tout organisme dont le matériel génétique a subi une modification qui ne se produit pas naturellement, ni par multiplication ni par recombinaison naturelle (art. 5, al. 2, LGG).
 
-###### Art. 31[^34] Régime d’autorisation
+###### Art. 31[^37] Régime d’autorisation
 
 <sup>1</sup> La mise sur le marché de denrées alimentaires qui sont des OGM, qui contiennent de tels organismes ou qui en sont issues (produits OGM) et qui sont destinées à être remises au consommateur est soumise à l’autorisation de l’OSAV.
 
@@ -483,13 +488,13 @@ L’autorisation est délivrée si les produits visés à l’al. 1 satisfont au
 - a. ils sont sûrs en l’état des connaissances scientifiques;
 - b.
   ils sont conformes aux dispositions et aux exigences des lois suivantes:
-  - 1. loi fédérale du 16 décembre 2005 sur la protection des animaux[^35],
+  - 1. loi fédérale du 16 décembre 2005 sur la protection des animaux[^38],
   - 2. LPE,
   - 3. LGG,
-  - 4. loi du 28 septembre 2012 sur les épidémies[^36],
-  - 5. loi du 29 avril 1998 sur l’agriculture[^37],
-  - 6. loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^38];
-- c. ils satisfont en sus aux exigences relatives au droit de l’environnement applicables à ces produits selon l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^39]; font exception les produits qui sont issus d’OGM.
+  - 4. loi du 28 septembre 2012 sur les épidémies[^39],
+  - 5. loi du 29 avril 1998 sur l’agriculture[^40],
+  - 6. loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^41];
+- c. ils satisfont en sus aux exigences relatives au droit de l’environnement applicables à ces produits selon l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^42]; font exception les produits qui sont issus d’OGM.
 
 <sup>3</sup> S’agissant des denrées alimentaires qui sont des OGM ou qui en contiennent, l’OSAV transmet la demande d’autorisation à l’Office fédéral de l’environnement (OFEV) pour évaluation dans son domaine de compétence. L’OSAV accorde l’autorisation si l’OFEV, dans le cadre de ses compétences, approuve la mise sur le marché.
 
@@ -498,7 +503,7 @@ L’autorisation est délivrée si les produits visés à l’al. 1 satisfont au
 S’agissant des denrées alimentaires qui satisfont aux exigences ci-dessous, les conditions d’octroi de l’autorisation et la procédure d’autorisation visées aux art. 17 et 19 s’appliquent lorsque les denrées alimentaires:
 
 - a. sont obtenues par des micro-organismes génétiquement modifiés;
-- b. sont obtenues en milieu confiné au sens de l’art. 3, let. h, de l’ordonnance du 9 mai 2012 sur l’utilisation confinée[^40];
+- b. sont obtenues en milieu confiné au sens de l’art. 3, let. h, de l’ordonnance du 9 mai 2012 sur l’utilisation confinée[^43];
 - c. sont séparées des organismes, épurées et chimiquement définissables.
 
 <sup>5</sup> Une denrée alimentaire est considérée comme épurée au sens de l’al. 4, let. c, lorsqu’aucun résidu d’ADN provenant du micro-organisme génétiquement modifié n’y est détecté.
@@ -589,7 +594,7 @@ Le DFI règle:
 
 <sup>4</sup> Il peut prévoir pour certains groupes de denrées alimentaires des dérogations aux al. 1 et 2 ou prescrire des indications complémentaires dans l’étiquetage de certains groupes de denrées alimentaires.
 
-###### Art. 37[^41] Denrées alimentaires génétiquement modifiées
+###### Art. 37[^44] Denrées alimentaires génétiquement modifiées
 
 <sup>1</sup>
 
@@ -617,9 +622,9 @@ Une mention des OGM est requise pour:
 Dans certains cas, l’OSAV peut autoriser d’autres allégations de santé si les conditions suivantes sont remplies:
 
 - a. des données et des informations scientifiques généralement admises apportent la preuve que la catégorie de denrée alimentaire, la denrée alimentaire ou le composant alimentaire possède les propriétés indiquées, et
-- b. l’allégation ne peut pas induire le consommateur en erreur quant aux propriétés de la catégorie de denrée alimentaire, de la denrée alimentaire ou du composant alimentaire.[^42]
+- b. l’allégation ne peut pas induire le consommateur en erreur quant aux propriétés de la catégorie de denrée alimentaire, de la denrée alimentaire ou du composant alimentaire.[^45]
 
-<sup>3</sup> En outre, la procédure d’autorisation est régie par les art. 4 à 7. Le DFI peut régler des modalités de la procédure d’autorisation.[^43]
+<sup>3</sup> En outre, la procédure d’autorisation est régie par les art. 4 à 7. Le DFI peut régler des modalités de la procédure d’autorisation.[^46]
 
 <sup>4</sup>
 
@@ -637,9 +642,9 @@ Les données et les informations scientifiques ayant servi à l’autorisation d
 
 Dans chaque cas, il faut cependant indiquer par écrit:
 
-- a.[^44] la provenance de l’animal pourvoyeur de la denrée alimentaire s’il s’agit de la viande d’ongulés domestiqués, de volailles domestiques, de ratites ou de poissons;
+- a.[^47] la provenance de l’animal pourvoyeur de la denrée alimentaire s’il s’agit de la viande d’ongulés domestiqués, de volailles domestiques, de ratites ou de poissons;
 - b. le recours au génie génétique ou à des procédés technologiques particuliers durant la fabrication (art. 36, al. 1, let. h);
-- c. les informations prévues dans l’ordonnance du 26 novembre 2003 sur la déclaration[^45].
+- c. les informations prévues dans l’ordonnance du 26 novembre 2003 sur la déclaration[^48].
 
 <sup>3</sup>
 
@@ -648,7 +653,7 @@ Le DFI règle:
 - a. les modalités selon lesquelles les indications visées aux al. 1 et 2 doivent être fournies;
 - b. à quelles conditions on peut se passer de fournir des indications écrites; l’al. 2 demeure réservé.
 
-###### Art. 40[^46] Commerce intermédiaire
+###### Art. 40[^49] Commerce intermédiaire
 
 Dans le commerce de matières premières, de produits intermédiaires, de produits semi-finis et de denrées alimentaires qui ne sont pas prévus pour être remis directement aux consommateurs (commerce intermédiaire), les indications doivent être formulées de manière à ce que les denrées alimentaires puissent être composées et étiquetées conformément à la loi.
 
@@ -708,9 +713,9 @@ Les objets usuels dont on peut s’attendre, en raison de leur forme, de leur od
 
 ###### Art. 46 Produits biocides dans et sur les objets usuels
 
-<sup>1</sup> Les objets usuels ne peuvent être traités avec des produits biocides et des produits biocides ne peuvent leur être délibérément incorporés que si les substances actives de ces produits figurent sur les listes de l’annexe 1 ou 2 OPBio[^47] pour le domaine d’utilisation correspondant.
+<sup>1</sup> Les objets usuels ne peuvent être traités avec des produits biocides et des produits biocides ne peuvent leur être délibérément incorporés que si les substances actives de ces produits figurent sur les listes de l’annexe 1 ou 2 OPBio[^50] pour le domaine d’utilisation correspondant.
 
-<sup>2</sup> Les objets usuels qui contiennent des produits biocides ou qui sont traités avec de tels produits sont soumis par analogie aux art. 31 à 31*b* et 62*c* OPBio.[^48]
+<sup>2</sup> Les objets usuels qui contiennent des produits biocides ou qui sont traités avec de tels produits sont soumis par analogie aux art. 31 à 31*b* et 62*c* OPBio.[^51]
 
 <sup>3</sup> Le DFI soumet à des restrictions plus strictes l’utilisation de produits biocides pour les produits cosmétiques et les jouets.
 
@@ -744,7 +749,7 @@ Le DFI règle:
 
 <sup>1</sup> Les objets et matériaux en contact avec des denrées alimentaires (objets et matériaux), y compris les objets et matériaux actifs et intelligents, sont des objets usuels, destinés à entrer en contact, directement ou indirectement, avec des denrées alimentaires ou dont on peut prévoir qu’ils seront mis en contact, directement on indirectement, avec des denrées alimentaires dans les conditions normales ou prévisibles de leur emploi.
 
-<sup>2</sup> Les objets et matériaux remis comme antiquités ne sont pas considérés comme des objets et matériaux.[^49]
+<sup>2</sup> Les objets et matériaux remis comme antiquités ne sont pas considérés comme des objets et matériaux.[^52]
 
 ###### Art. 49 Exigences
 
@@ -818,7 +823,7 @@ Le DFI règle:
 
 ###### Art. 54 Exigences auxquelles doivent satisfaire les substances
 
-<sup>1</sup> Il est interdit d’utiliser dans des produits cosmétiques les substances figurant à l’annexe II en lien avec les autres annexes du règlement (CE) n<sup>o</sup> 1223/2009[^50].
+<sup>1</sup> Il est interdit d’utiliser dans des produits cosmétiques les substances figurant à l’annexe II en lien avec les autres annexes du règlement (CE) n<sup>o</sup> 1223/2009[^53].
 
 <sup>2</sup> L’utilisation des substances mentionnées à l’annexe III en relation avec les autres annexes du règlement (CE) n<sup>o</sup> 1223/2009 n’est admise qu’avec les restrictions d’utilisation et d’application fixées dans ce règlement et à condition de mentionner les avertissements prévus dans ce règlement.
 
@@ -991,7 +996,7 @@ Le DFI peut fixer pour l’eau destinée à entrer en contact avec le corps huma
 
 ###### Art. 73 Personne responsable
 
-<sup>1</sup> Il y a lieu de désigner, pour chaque établissement du secteur alimentaire et du secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).[^51]
+<sup>1</sup> Il y a lieu de désigner, pour chaque établissement du secteur alimentaire et du secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).[^54]
 
 <sup>2</sup> À défaut, la sécurité des produits dans l’établissement relève de la responsabilité de la direction de l’établissement ou de l’entreprise.
 
@@ -1039,7 +1044,7 @@ Le devoir d’autocontrôle comprend en particulier les éléments suivants:
 
 ###### Art. 76 Bonnes pratiques d’hygiène
 
-<sup>1</sup> Les bonnes pratiques d’hygiène pour les denrées alimentaires comprennent toutes les mesures qui permettent d’exclure les effets préjudiciables sur les matières premières, les produits intermédiaires, les produits semi-finis et les produits finis. Elles sont régies par le Code d’usages international recommandé du Codex Alimentarius[^52].
+<sup>1</sup> Les bonnes pratiques d’hygiène pour les denrées alimentaires comprennent toutes les mesures qui permettent d’exclure les effets préjudiciables sur les matières premières, les produits intermédiaires, les produits semi-finis et les produits finis. Elles sont régies par le Code d’usages international recommandé du Codex Alimentarius[^55].
 
 <sup>2</sup>
 
@@ -1111,7 +1116,7 @@ Les principes HACCP comprennent les composantes suivantes:
 
 Ils doivent être élaborés en concertation avec les milieux concernés et:
 
-- a. tenir compte des codes des usages pertinents du Codex Alimentarius[^53];
+- a. tenir compte des codes des usages pertinents du Codex Alimentarius[^56];
 - b. garantir la mise en œuvre correcte des procédés visés à l’art. 78, al. 1;
 
 <sup>4</sup> Ils peuvent fixer des exigences simplifiées pour l’autocontrôle à effectuer dans les très petits établissements.
@@ -1124,11 +1129,11 @@ Ils doivent être élaborés en concertation avec les milieux concernés et:
 
 <sup>2</sup> La vérification des mesures d’autocontrôle doit être adaptée au risque pour la sécurité des produits et au volume de la production.
 
-<sup>3</sup> Le DFI peut déclarer obligatoires certaines méthodes d’analyse et de prélèvement d’échantillons.[^54]
+<sup>3</sup> Le DFI peut déclarer obligatoires certaines méthodes d’analyse et de prélèvement d’échantillons.[^57]
 
 ###### Art. 82 Analyses visant à détecter les agents zoonotiques
 
-Les établissements du secteur alimentaire qui procèdent eux-mêmes à des analyses visant à détecter des agents zoonotiques et qui font parallèlement l’objet d’un programme de surveillance au sens de l’art. 11, al. 2, de l’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^55] sont tenus:
+Les établissements du secteur alimentaire qui procèdent eux-mêmes à des analyses visant à détecter des agents zoonotiques et qui font parallèlement l’objet d’un programme de surveillance au sens de l’art. 11, al. 2, de l’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^58] sont tenus:
 
 - a. d’archiver les résultats et de conserver les souches pendant au moins trois ans;
 - b. de communiquer les résultats ou de remettre les souches à l’autorité compétente, à sa demande.
@@ -1207,7 +1212,7 @@ Si l’eau potable ou l’eau destinée à entrer en contact avec le corps humai
 
 <sup>4</sup> Le DFI peut régler les modalités documentaires.
 
-# Chapitre 4a[^56] Obligations des établissements du secteur des denrées alimentaires et des objets usuels lors des contrôles officiels et autres activités officielles
+# Chapitre 4a[^59] Obligations des établissements du secteur des denrées alimentaires et des objets usuels lors des contrôles officiels et autres activités officielles
 
 ###### Art. 85a
 
@@ -1261,18 +1266,18 @@ Les établissements qui fabriquent, transforment, traitent, entreposent ou trans
 
 ## Section 2 Denrées alimentaires soumises à des contrôles renforcés à l’importation
 
-###### Art. 90[^57] Modalités d’importation
+###### Art. 90[^60] Modalités d’importation
 
 <sup>1</sup>
 
-Toute personne qui importe, par transport aérien via les aéroports de Genève et de Zurich, des denrées alimentaires soumises à des contrôles renforcés en vertu de l’annexe 2 ou 3 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires (OELDAl)[^58] doit notifier au préalable par voie électronique à l’autorité compétente pour les contrôles officiels:
+Toute personne qui importe, par transport aérien via les aéroports de Genève et de Zurich, des denrées alimentaires soumises à des contrôles renforcés en vertu de l’annexe 2 ou 3 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires (OELDAl)[^61] doit notifier au préalable par voie électronique à l’autorité compétente pour les contrôles officiels:
 
 - a. la date et l’heure prévues de l’arrivée du lot au point d’entrée désigné et les éventuels retards;
 - b. la nature du lot.
 
 <sup>2</sup> L’importateur, visé à l’art. 2, al. 1, let. j, OELDAl, est responsable de la notification préalable. Il peut déléguer cette tâche à une personne assujettie à l’obligation de déclarer.
 
-<sup>3</sup> Pour la notification préalable, il y a lieu de compléter la partie I du formulaire visé aux articles 56 à 58 du règlement (UE) 2017/625[^59] (document sanitaire commun d’entrée, DSCE) dans le *Trade Control and Expert System* (TRACES)[^60]. Le DSCE doit être transmis à l’autorité d’exécution du point d’entrée au plus tard un jour ouvrable avant l’arrivée du lot.
+<sup>3</sup> Pour la notification préalable, il y a lieu de compléter la partie I du formulaire visé aux articles 56 à 58 du règlement (UE) 2017/625[^62] (document sanitaire commun d’entrée, DSCE) dans le *Trade Control and Expert System* (TRACES)[^63]. Le DSCE doit être transmis à l’autorité d’exécution du point d’entrée au plus tard un jour ouvrable avant l’arrivée du lot.
 
 <sup>4</sup> Un émolument supplémentaire indiqué au ch. 1.6 de l’annexe 4 OELDAl est perçu pour le surcroît de travail occasionné par les lots importés ou en transit qui n’ont pas fait l’objet d’une notification préalable.
 
@@ -1295,15 +1300,15 @@ Il y a lieu de mettre à la disposition de l’autorité compétente pour les co
 
 ###### Art. 91 Documents requis
 
-<sup>1</sup> Les denrées alimentaires soumises à des contrôles renforcés en vertu de l’art. 90, al. 1, ne peuvent être importées en Suisse que sur présentation de la partie II du DSCE remplie et signée par le poste d’inspection frontalier.[^61]
+<sup>1</sup> Les denrées alimentaires soumises à des contrôles renforcés en vertu de l’art. 90, al. 1, ne peuvent être importées en Suisse que sur présentation de la partie II du DSCE remplie et signée par le poste d’inspection frontalier.[^64]
 
-<sup>1</sup> <sup>bis</sup> L’original du DSCE accompagne le lot durant son acheminement jusqu’à son arrivée à la destination indiquée dans ledit document. Le DFI peut prévoir des dérogations.[^62]
+<sup>1</sup> <sup>bis</sup> L’original du DSCE accompagne le lot durant son acheminement jusqu’à son arrivée à la destination indiquée dans ledit document. Le DFI peut prévoir des dérogations.[^65]
 
-<sup>2</sup> Les échantillonnages et analyses visés dans la partie II du formulaire de l’annexe II du règlement (UE) n<sup>o</sup> 669/2009 doivent être effectués conformément au règlement (CE) n<sup>o</sup> 401/2006[^63] ou selon des procédés équivalents.
+<sup>2</sup> Les échantillonnages et analyses visés dans la partie II du formulaire de l’annexe II du règlement (UE) n<sup>o</sup> 669/2009 doivent être effectués conformément au règlement (CE) n<sup>o</sup> 401/2006[^66] ou selon des procédés équivalents.
 
-<sup>3</sup> Les denrées alimentaires soumises à des contrôles renforcés au sens de l’annexe 3 OELDAl doivent être accompagnées non seulement du DSCE, mais aussi du certificat officiel visé à l’annexe IV du règlement d’exécution (UE) 2019/1793[^64]. Celui-ci doit être délivré par les autorités compétentes du pays d’origine ou par les autorités compétentes du pays duquel le lot a été expédié. Il est valable quatre mois à compter de la date de délivrance ou six mois à compter de la date des résultats des analyses de laboratoire.[^65]
+<sup>3</sup> Les denrées alimentaires soumises à des contrôles renforcés au sens de l’annexe 3 OELDAl doivent être accompagnées non seulement du DSCE, mais aussi du certificat officiel visé à l’annexe IV du règlement d’exécution (UE) 2019/1793[^67]. Celui-ci doit être délivré par les autorités compétentes du pays d’origine ou par les autorités compétentes du pays duquel le lot a été expédié. Il est valable quatre mois à compter de la date de délivrance ou six mois à compter de la date des résultats des analyses de laboratoire.[^68]
 
-<sup>3bis</sup> Chaque lot au sens de l’annexe 3 OELDAl doit porter un code d’identification. Ce code doit se référer au certificat officiel qui accompagne le lot. Il doit figurer sur chaque emballage ou autre unité d’emballage du lot. Si un emballage contient plusieurs autres unités d’emballage, le code peut apparaitre sur l’emballage principal.[^66]
+<sup>3bis</sup> Chaque lot au sens de l’annexe 3 OELDAl doit porter un code d’identification. Ce code doit se référer au certificat officiel qui accompagne le lot. Il doit figurer sur chaque emballage ou autre unité d’emballage du lot. Si un emballage contient plusieurs autres unités d’emballage, le code peut apparaitre sur l’emballage principal.[^69]
 
 <sup>4</sup> Le certificat d’exportation doit être rédigé dans l’une des langues officielles de la Confédération ou en anglais.
 
@@ -1314,7 +1319,7 @@ Il y a lieu de mettre à la disposition de l’autorité compétente pour les co
 L’OSAV peut édicter des dispositions sur:
 
 - a. les procédures à respecter pour garantir la traçabilité;
-- b. les documents qui doivent accompagner les marchandises lorsque des échantillons ont été prélevés par les autorités compétentes.[^67]
+- b. les documents qui doivent accompagner les marchandises lorsque des échantillons ont été prélevés par les autorités compétentes.[^70]
 
 # Chapitre 6 Délégation de la compétence législative et procédure de décision
 
@@ -1332,7 +1337,7 @@ Le DFI détermine celles de ses dispositions administratives ou techniques que l
 
 ###### Art. 94 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^68] est abrogée.
+<sup>1</sup> L’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^71] est abrogée.
 
 <sup>2</sup> La modification d’autres actes est réglée en annexe.
 
@@ -1346,9 +1351,9 @@ Un délai transitoire d’un an à compter de l’entrée en vigueur de la prés
 - b. à l’interdiction de mettre sur le marché des produits cosmétiques si la formulation finale ou des ingrédients de celle-ci ont été testés sur des animaux (art. 59);
 - c. au devoir d’annonce incombant aux établissements qui proposent un service de tatouage ou de maquillage permanent (art. 62);
 - d. à la désignation d’une personne responsable ayant une adresse professionnelle en Suisse si la personne responsable avait auparavant une adresse professionnelle ou son domicile à l’étranger (art. 73, al. 1);
-- e.[^69] ...
+- e.[^72] ...
 
-<sup>1bis</sup> Un délai transitoire de trois ans à compter de l’entrée en vigueur de la présente ordonnance s’applique aux dispositions relatives à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).[^70]
+<sup>1bis</sup> Un délai transitoire de trois ans à compter de l’entrée en vigueur de la présente ordonnance s’applique aux dispositions relatives à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).[^73]
 
 <sup>2</sup> Un délai transitoire de quatre ans à compter de l’entrée en vigueur de la présente ordonnance s’applique à la composition, à l’étiquetage et à la publicité des denrées alimentaires et des objets usuels, à condition que le délai transitoire prévu à l’al. 1, let. a, ne s’applique pas; les denrées alimentaires et les objets usuels composés et étiquetés en vertu du droit en vigueur peuvent encore être remis aux consommateurs, après l’échéance du délai transitoire, jusqu’à épuisement des stocks.
 
@@ -1363,7 +1368,7 @@ Dans certains domaines, le DFI peut prévoir d’autres délais transitoires:
 
 <sup>5</sup> Les autorisations délivrées selon l’ancien droit pour une durée indéterminée doivent être renouvelées d’ici au 30 avril 2021. Elles expirent si aucune demande de renouvellement n’a été déposée jusqu’à cette date.
 
-###### Art. 95a[^71] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 95a[^74] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
 
@@ -1379,7 +1384,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^72]
+...[^75]
 
 [^1]: RS 817.0
 [^2]: RS 814.01
@@ -1410,46 +1415,49 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^27]: RS 910.12
 [^28]: RS 232.112.2
 [^29]: RS 232.11
-[^30]: 2010/791/UE: décision de la commission du 20 décembre 2010 établissant la liste des produits visés à l’annexe XII, point III 1, deuxième alinéa, du règlement (CE) n° 1234/2007 du Conseil, JO L 336 du 21.12.2010, p. 55.
-[^31]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^32]: www.codexalimentarius.org, Norme générale du Codex pour les denrées alimentaires irradiées, Codex Stan 106-1983, modifiée en dernier lieu en 2003; www.codexalimentarius.org, Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969, modifié en dernier lieu en 2003.
-[^33]: www.codexalimentarius.org, Code d’usages international recommandé pour le traitement des aliments par irradiation (CAC/RCP 19-1979)
+[^30]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 15 juil. 2022 (RO 2022 396).
+[^31]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 15 juil. 2022 (RO 2022 396).
+[^32]: Introduite par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 15 juil. 2022 (RO 2022 396).
+[^33]: 2010/791/UE: décision de la commission du 20 décembre 2010 établissant la liste des produits visés à l’annexe XII, point III 1, deuxième alinéa, du règlement (CE) n° 1234/2007 du Conseil, JO L 336 du 21.12.2010, p. 55.
 [^34]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^35]: RS 455
-[^36]: RS 818.101
-[^37]: RS 910.1
-[^38]: RS 916.40
-[^39]: RS 814.911
-[^40]: RS 814.912
-[^41]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^35]: www.codexalimentarius.org, Norme générale du Codex pour les denrées alimentaires irradiées, Codex Stan 106-1983, modifiée en dernier lieu en 2003; www.codexalimentarius.org, Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969, modifié en dernier lieu en 2003.
+[^36]: www.codexalimentarius.org, Code d’usages international recommandé pour le traitement des aliments par irradiation (CAC/RCP 19-1979)
+[^37]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^38]: RS 455
+[^39]: RS 818.101
+[^40]: RS 910.1
+[^41]: RS 916.40
+[^42]: RS 814.911
+[^43]: RS 814.912
 [^44]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^45]: RS 916.51
+[^45]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^47]: RS 813.12
-[^48]: Erratum du 16 juil. 2019 (RO 2019 2193).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^48]: RS 916.51
 [^49]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^50]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59, dans la version en vigueur dans l’UE.
-[^51]: L’erratum du 2 mai 2017 ne concerne que le texte italien (RO 2017 2695).
-[^52]: www.codexalimentarius.org; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
-[^53]: www.codexalimentarius.org; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
-[^54]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^55]: [RO 2017 339; 2018 4171 annexe 2 ch. 2, 4209 annexe 8 ch. 5. RO 2020 2441 art. 22]. Voir actuellement art. 18 al. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (RS 817.032).
-[^56]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^50]: RS 813.12
+[^51]: Erratum du 16 juil. 2019 (RO 2019 2193).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^53]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59, dans la version en vigueur dans l’UE.
+[^54]: L’erratum du 2 mai 2017 ne concerne que le texte italien (RO 2017 2695).
+[^55]: www.codexalimentarius.org; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
+[^56]: www.codexalimentarius.org; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
 [^57]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^58]: RS 817.042
-[^59]: Voir la note de bas de page relative à l’art. 2, al. 4, let. e.
-[^60]: Règlement d’exécution (UE) 2019/1715 de la Commission du 30 septembre 2019 établissant les règles de fonctionnement du système de gestion de l’information sur les contrôles officiels et de ses composantes (règlement IMSOC), JO L 261 du 14.10.2019, p. 37.
-[^61]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^62]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^63]: Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12; modifié en dernier lieu par le règlement (UE) no 519/2014, JO L 147 du 17.05.2014, p. 29.
-[^64]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) n° 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 669/2009, (UE) n° 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89.
-[^65]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^66]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^67]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^68]: [RO 2005 5451, 2006 4909, 2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201, annexe ch. II 2 2016 277 annexe ch. 5].
-[^69]: Abrogée par le ch. I de l’O du 28 mars 2018, avec effet au 1er mai 2018 (RO 2018 1243).
-[^70]: Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1243).
-[^71]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1243). Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^72]: Les mod. peuvent être consultées au RO 2017 283.
+[^58]: [RO 2017 339; 2018 4171 annexe 2 ch. 2, 4209 annexe 8 ch. 5. RO 2020 2441 art. 22]. Voir actuellement art. 18 al. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (RS 817.032).
+[^59]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^61]: RS 817.042
+[^62]: Voir la note de bas de page relative à l’art. 2, al. 4, let. e.
+[^63]: Règlement d’exécution (UE) 2019/1715 de la Commission du 30 septembre 2019 établissant les règles de fonctionnement du système de gestion de l’information sur les contrôles officiels et de ses composantes (règlement IMSOC), JO L 261 du 14.10.2019, p. 37.
+[^64]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^65]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^66]: Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12; modifié en dernier lieu par le règlement (UE) no 519/2014, JO L 147 du 17.05.2014, p. 29.
+[^67]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) n° 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 669/2009, (UE) n° 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89.
+[^68]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^69]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^70]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^71]: [RO 2005 5451, 2006 4909, 2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201, annexe ch. II 2 2016 277 annexe ch. 5].
+[^72]: Abrogée par le ch. I de l’O du 28 mars 2018, avec effet au 1er mai 2018 (RO 2018 1243).
+[^73]: Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1243).
+[^74]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1243). Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^75]: Les mod. peuvent être consultées au RO 2017 283.
