@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordinanza del 10 gennaio 2001 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon)"
 short: "OCon"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220101-it-xml-1.xml"
+version: "2022-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220716/it/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220716-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla messa in commercio di concimi
 
 (Ordinanza sui concimi, OCon)
 
-del 10 gennaio 2001 (Stato 1° gennaio 2022)
+del 10 gennaio 2001 (Stato 16 luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -444,7 +444,11 @@ Il nome e l’indirizzo della ditta responsabile per la messa in commercio o l�
 
 <sup>6</sup> Il DEFR disciplina le indicazioni supplementari specifiche per i singoli tipi di concime.
 
-###### Art. 24[^80] Etichettatura di prodotti della fermentazione e del compostaggio
+###### Art. 23a[^80] Etichettatura prevista dal regolamento (UE) 2019/1009
+
+In sostituzione dell’etichettatura prevista all’articolo 23 e conformemente alle disposizioni emanate dal DEFR in virtù dell’articolo 23 capoverso 6, è consentita l’etichettatura dei concimi prevista dalle prescrizioni del regolamento (UE) 2019/1009[^81].
+
+###### Art. 24[^82] Etichettatura di prodotti della fermentazione e del compostaggio
 
 <sup>1</sup>
 
@@ -467,9 +471,9 @@ Se il concime aziendale non trattato con fermentazione viene fornito in sacchi, 
 - d. il tenore di sostanza secca e di materia organica;
 - e. il tenore di azoto totale, fosforo e potassio.
 
-<sup>4</sup> I concimi aziendali, forniti direttamente al consumatore finale a titolo professionale da un’azienda con allevamento di animali da reddito e registrati secondo il sistema d’informazione ai sensi dell’articolo 165*f* LAgr, sono esclusi dalle prescrizioni di etichettatura di cui all’articolo 23 capoverso 2 lettere a–e. Per istruzioni per l’uso si intendono i dati di base per la concimazione[^81] di Agroscope[^82]
+<sup>4</sup> I concimi aziendali, forniti direttamente al consumatore finale a titolo professionale da un’azienda con allevamento di animali da reddito e registrati secondo il sistema d’informazione ai sensi dell’articolo 165*f* LAgr, sono esclusi dalle prescrizioni di etichettatura di cui all’articolo 23 capoverso 2 lettere a–e. Per istruzioni per l’uso si intendono i dati di base per la concimazione[^83] di Agroscope[^84]
 
-###### Art. 24a[^83] Istruzioni per l’uso
+###### Art. 24a[^85] Istruzioni per l’uso
 
 <sup>1</sup>
 
@@ -483,15 +487,15 @@ Le istruzioni per l’uso devono contenere:
 Le istruzioni per l’uso non possono contenere indicazioni o avvertenze che:
 
 - a. inducono un’utilizzazione scorretta che compromette la fertilità del suolo, pregiudica lo stato delle acque e dell’aria o nuoce alla qualità delle piante;
-- b. sono in contraddizione con le limitazioni e i divieti d’utilizzazione secondo l’allegato 2.6 ORRPChim[^84].
+- b. sono in contraddizione con le limitazioni e i divieti d’utilizzazione secondo l’allegato 2.6 ORRPChim[^86].
 
 <sup>3</sup> Nel caso di forniture di compost o digestato, le istruzioni per l’uso devono rispettare il dosaggio autorizzato per un fabbisogno medio conformemente all’ORRPChim.
 
 <sup>4</sup> Se il concime aziendale viene fornito in sacchi, le istruzioni per l’uso devono tener conto delle raccomandazioni in materia di concimazione applicabili per il rispettivo acquirente.
 
-<sup>5</sup> ...[^85]
+<sup>5</sup> ...[^87]
 
-###### Art. 24b[^86] Registrazione delle forniture di concimi aziendali e concimi ottenuti dal riciclaggio
+###### Art. 24b[^88] Registrazione delle forniture di concimi aziendali e concimi ottenuti dal riciclaggio
 
 <sup>1</sup> Chi fornisce concimi aziendali deve registrare tutte le forniture nel sistema d’informazione ai sensi dell’articolo 165*f* LAgr. Le forniture di concimi aziendali in sacchi non devono essere registrate.
 
@@ -499,9 +503,9 @@ Le istruzioni per l’uso non possono contenere indicazioni o avvertenze che:
 
 <sup>3</sup> I detentori di impianti ai sensi dell’articolo 24 capoverso 1, che forniscono concimi aziendali o concimi ottenuti dal riciclaggio ai sensi dei capoversi 1 e 2, devono registrare nel sistema d’informazione anche i materiali apportati compostabili o fermentabili. Per i materiali apportati di origine agricola va registrato ogni ritiro; per i materiali apportati di origine non agricola va registrato una volta all’anno il quantitativo totale.
 
-<sup>4</sup> I dati da registrare si basano sull’articolo 14 dell’ordinanza del 23 novembre 2013[^87] sui sistemi d’informazione nel campo dell’agricoltura.
+<sup>4</sup> I dati da registrare si basano sull’articolo 14 dell’ordinanza del 23 novembre 2013[^89] sui sistemi d’informazione nel campo dell’agricoltura.
 
-###### Art. 24c[^88] Oneri complementari per lo stoccaggio e la fornitura di concimi aziendali e concimi ottenuti dal riciclaggio
+###### Art. 24c[^90] Oneri complementari per lo stoccaggio e la fornitura di concimi aziendali e concimi ottenuti dal riciclaggio
 
 <sup>1</sup> I detentori di impianti ai sensi dell’articolo 24 capoverso 1 possono fornire concimi ad acquirenti che non li utilizzano su terreni in proprietà o in affitto soltanto se gli acquirenti dimostrano di possedere le conoscenze necessarie per l’utilizzo.
 
@@ -509,11 +513,11 @@ Le istruzioni per l’uso non possono contenere indicazioni o avvertenze che:
 
 <sup>3</sup> I detentori di impianti devono effettuare le necessarie analisi secondo le istruzioni dell’UFAG, onde garantire che le esigenze di cui all’articolo 21*a* capoverso 1 siano adempiute. Mettono immediatamente a disposizione dell’UFAG e delle autorità cantonali i risultati delle analisi.
 
-###### Art. 25[^89] Caratterizzazione dei concimi geneticamente modificati
+###### Art. 25[^91] Caratterizzazione dei concimi geneticamente modificati
 
 <sup>1</sup> I concimi costituiti da organismi geneticamente modificati o contenenti tali organismi devono essere caratterizzati con l’indicazione «ottenuto da X geneticamente modificato».
 
-<sup>2</sup> Per i concimi che contengono, in quantità inferiore allo 0,1 per cento della massa, tracce involontarie di organismi geneticamente modificati autorizzati, l’UFAG, d’intesa con gli altri uffici coinvolti nella procedura di omologazione, può stabilire in casi particolari deroghe all’obbligo di etichettatura.[^90]
+<sup>2</sup> Per i concimi che contengono, in quantità inferiore allo 0,1 per cento della massa, tracce involontarie di organismi geneticamente modificati autorizzati, l’UFAG, d’intesa con gli altri uffici coinvolti nella procedura di omologazione, può stabilire in casi particolari deroghe all’obbligo di etichettatura.[^92]
 
 ###### Art. 26 Pubblicità
 
@@ -524,17 +528,17 @@ Le istruzioni per l’uso non possono contenere indicazioni o avvertenze che:
 Ogni pubblicità (prospetti, annunci, ecc.) indica chiaramente:
 
 - a. il nome commerciale o il nome della linea di prodotti;
-- b. che si tratta di concimi.[^91]
+- b. che si tratta di concimi.[^93]
 
 # Capitolo 6: Informazione e statistiche di vendita
 
-###### Art. 27[^92] Informazione dell’opinione pubblica
+###### Art. 27[^94] Informazione dell’opinione pubblica
 
 L’UFAG può pubblicare un elenco dei concimi notificati e autorizzati. L’elenco non contiene alcuna informazione confidenziale.
 
 ###### Art. 28 Statistiche di vendita
 
-Ditte e persone che producono e/o mettono in commercio concimi sono tenute a fornire all’UFAG, su richiesta, dati concernenti i prodotti da loro messi in commercio e le relative quantità. Le statistiche di vendita sottostanno alle disposizioni dell’ordinanza del 30 giugno 1993[^93] sull’esecuzione di rilevazioni statistiche federali.
+Ditte e persone che producono e/o mettono in commercio concimi sono tenute a fornire all’UFAG, su richiesta, dati concernenti i prodotti da loro messi in commercio e le relative quantità. Le statistiche di vendita sottostanno alle disposizioni dell’ordinanza del 30 giugno 1993[^95] sull’esecuzione di rilevazioni statistiche federali.
 
 # Capitolo 7: Esecuzione e controllo
 
@@ -542,7 +546,7 @@ Ditte e persone che producono e/o mettono in commercio concimi sono tenute a for
 
 <sup>1</sup> Salvo disposizioni contrarie, l’esecuzione della presente ordinanza e delle prescrizioni che ne derivano compete all’UFAG; in particolare gli compete l’autorizzazione dei concimi e il controllo del rispetto dell’obbligo di notifica.
 
-<sup>2</sup> I Cantoni controllano se i concimi messi in commercio sono conformi alle prescrizioni della presente ordinanza e se i divieti di utilizzazione fondati su quest’ultima sono rispettati. L’UFAG assume tale compito a titolo sussidiario e coordina i compiti di esecuzione dei Cantoni.[^94]
+<sup>2</sup> I Cantoni controllano se i concimi messi in commercio sono conformi alle prescrizioni della presente ordinanza e se i divieti di utilizzazione fondati su quest’ultima sono rispettati. L’UFAG assume tale compito a titolo sussidiario e coordina i compiti di esecuzione dei Cantoni.[^96]
 
 <sup>3</sup> Gli organi di esecuzione possono prelevare, far prelevare o esigere campioni nonché analizzarli o farli analizzare.
 
@@ -552,13 +556,13 @@ Ditte e persone che producono e/o mettono in commercio concimi sono tenute a for
 
 ###### Art. 30 Collaborazione tra le autorità
 
-<sup>1</sup> Prima di omologare un concime, l’UFAG consulta i servizi federali interessati. La loro partecipazione è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^95] sull’organizzazione del Governo e dell’Amministrazione.[^96]
+<sup>1</sup> Prima di omologare un concime, l’UFAG consulta i servizi federali interessati. La loro partecipazione è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^97] sull’organizzazione del Governo e dell’Amministrazione.[^98]
 
-<sup>2</sup> Trattandosi dell’omologazione di concimi composti da organismi geneticamente modificati o patogeni o che contengono questo tipo di organismi, l’UFAG dirige e coordina la procedura tenendo conto dell’ordinanza del 10 settembre 2008[^97] sull’emissione deliberata nell’ambiente.[^98]
+<sup>2</sup> Trattandosi dell’omologazione di concimi composti da organismi geneticamente modificati o patogeni o che contengono questo tipo di organismi, l’UFAG dirige e coordina la procedura tenendo conto dell’ordinanza del 10 settembre 2008[^99] sull’emissione deliberata nell’ambiente.[^100]
 
-<sup>3</sup> L’UFAG, l’organo di notifica e i servizi di valutazione ai sensi dell’OPChim[^99] mettono a reciproca disposizione i dati rilevati nel quadro della presente ordinanza, dell’OPChim o di altri atti normativi che disciplinano la protezione dell’uomo o dell’ambiente da sostanze, preparati e oggetti, nella misura necessaria all’adempimento dei loro compiti. A tal fine possono istituire procedure di richiamo automatizzate.[^100]
+<sup>3</sup> L’UFAG, l’organo di notifica e i servizi di valutazione ai sensi dell’OPChim[^101] mettono a reciproca disposizione i dati rilevati nel quadro della presente ordinanza, dell’OPChim o di altri atti normativi che disciplinano la protezione dell’uomo o dell’ambiente da sostanze, preparati e oggetti, nella misura necessaria all’adempimento dei loro compiti. A tal fine possono istituire procedure di richiamo automatizzate.[^102]
 
-###### Art. 30a[^101] Competenze dell’UFAG
+###### Art. 30a[^103] Competenze dell’UFAG
 
 <sup>1</sup>
 
@@ -567,16 +571,16 @@ L’UFAG può:
 - a. decidere la classificazione e la definizione dei concimi;
 - b. elaborare e pubblicare i metodi per il prelievo, la preparazione e l’analisi dei campioni nonché per il calcolo e la valutazione dei risultati;
 - c. riconoscere i laboratori chiamati ad effettuare le analisi e offrire loro una consulenza;
-- d. mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 21 dell’ORRPChim[^102] la documentazione sull’impiego di concimi.
+- d. mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 21 dell’ORRPChim[^104] la documentazione sull’impiego di concimi.
 
 <sup>2</sup>
 
-Per un periodo limitato, l’UFAG può autorizzare la fornitura di compost o digestato che non supera di oltre il 50 per cento i valori limite di cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim se:[^103]
+Per un periodo limitato, l’UFAG può autorizzare la fornitura di compost o digestato che non supera di oltre il 50 per cento i valori limite di cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim se:[^105]
 
 - a. i valori limite vengono superati in via del tutto eccezionale o per un periodo massimo di sei mesi; oppure
 - b. l’autorità cantonale ne fa domanda e provvede alle necessarie misure di risanamento nel comprensorio dell’impianto in questione.
 
-<sup>3</sup> Se rilascia un’autorizzazione ai sensi del capoverso 2, l’UFAG limita la quantità fornita in modo tale che il carico di inquinanti per ettaro del compost o del digestato non sia superiore al carico che si avrebbe rispettando i valori limite di cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim.[^104]
+<sup>3</sup> Se rilascia un’autorizzazione ai sensi del capoverso 2, l’UFAG limita la quantità fornita in modo tale che il carico di inquinanti per ettaro del compost o del digestato non sia superiore al carico che si avrebbe rispettando i valori limite di cui all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim.[^106]
 
 <sup>4</sup> L’UFAG e i laboratori di analisi riconosciuti ai sensi del capoverso 1 lettera c possono in ogni momento prelevare campioni presso i produttori di concimi, segnatamente negli impianti di compostggio e di fermentazione, nonché sul luogo del loro impiego come fertilizzanti.
 
@@ -594,27 +598,23 @@ Per un periodo limitato, l’UFAG può autorizzare la fornitura di compost o dig
 
 <sup>1</sup> Il DEFR può emanare prescrizioni relative al prelievo di campioni e alle analisi.
 
-<sup>2</sup> Il DEFR fissa gli scarti ammessi fra il valore misurato e il tenore dichiarato di sostanze che determinano o diminuiscono il valore del concime (limiti di tolleranza). Sono eccettuati i valori limite di cui all’allegato 2.6 numero 2.2 nonché 5.1 capoverso 1 lettera a ORRPChim[^105].[^106]
+<sup>2</sup> Il DEFR fissa gli scarti ammessi fra il valore misurato e il tenore dichiarato di sostanze che determinano o diminuiscono il valore del concime (limiti di tolleranza). Sono eccettuati i valori limite di cui all’allegato 2.6 numero 2.2 nonché 5.1 capoverso 1 lettera a ORRPChim[^107].[^108]
 
 # Capitolo 8: Disposizioni finali
 
 ###### Art. 33 Diritto previgente: abrogazione
 
-L’ordinanza del 26 gennaio 1994[^107] sui concimi è abrogata.
+L’ordinanza del 26 gennaio 1994[^109] sui concimi è abrogata.
 
 ###### Art. 34 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-###### Art. 35[^108] Disposizioni transitorie relative alla modifica del 14 novembre 2007
+###### Art. 35[^110]
 
-<sup>1</sup> I concimi omologati in base al diritto previgente possono essere venduti o ceduti gratuitamente secondo il diritto previgente fino al 31 dicembre 2010.
+###### Art. 35a[^111] Disposizione transitoria della modifica del 18 novembre 2020
 
-<sup>2</sup> Le autorizzazioni concesse prima dell’entrata in vigore della modifica del 14 novembre 2007 mantengono la loro validità fino al 31 dicembre 2017.
-
-###### Art. 35a[^109] Disposizione transitoria della modifica del 18 novembre 2020
-
-L’identificatore unico di formula (UFI) secondo l’articolo 15*a* OPChim[^110] deve essere comunicato all’UFAG nella domanda di cui all’articolo 15, nella domanda di cui all’articolo 16 e nella notifica per l’immissione in commercio di cui all’articolo 20 entro i seguenti termini:
+L’identificatore unico di formula (UFI) secondo l’articolo 15*a* OPChim[^112] deve essere comunicato all’UFAG nella domanda di cui all’articolo 15, nella domanda di cui all’articolo 16 e nella notifica per l’immissione in commercio di cui all’articolo 20 entro i seguenti termini:
 
 - a. fino al 31 marzo 2022 per i concimi che disponevano di un UFI al 1° gennaio 2022;
 - b. fino al 31 dicembre 2025 per i concimi destinati a utilizzatori professionali e che non disponevano di un UFI al 1° gennaio 2022;
@@ -630,7 +630,7 @@ Allegato
 
 # Diritto vigente: modifica
 
-...[^111]
+...[^113]
 
 [^1]: RS 910.1
 [^2]: RS 814.01
@@ -711,35 +711,37 @@ Allegato
 [^77]: RS 813.11
 [^78]: Introdotto dall’all. n. 3 dell’O del 19 mag. 2010 sull’immissione in commercio di prodotti conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
 [^79]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-[^80]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^81]: I dati di base per la concimazione sono disponibili sotto www.agroscope.ch
-[^82]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-[^83]: Introdotto dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^84]: RS 814.81
-[^85]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3971).
-[^86]: Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6295). Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-[^87]: RS 919.117.71
-[^88]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-[^89]: Nuovo testo giusta il n. I 7 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4793).
-[^90]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-[^91]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^92]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^93]: RS 431.012.1
-[^94]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4923).
-[^95]: RS 172.010
-[^96]: Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^97]: RS 814.911
-[^98]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-[^99]: RS 813.11
-[^100]: Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^101]: Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^102]: RS 814.81
-[^103]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^104]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^105]: RS 814.81
-[^106]: Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^107]: [RU 1994 700, 1999 303n. I 142748 all. 5 n. 5]
-[^108]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^109]: Introdotto dall’all. n. 4 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
-[^110]: RS 813.11
-[^111]: Le mod. possono essere consultate alla RU 2001 522.
+[^80]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 lug. 2022 (RU 2021 686).
+[^81]: Regolamento (UE) 2019/1009 del Parlamento europeo e del Consiglio, del 5 giugno 2019, che stabilisce norme relative alla messa a disposizione sul mercato di prodotti fertilizzanti dell’UE, che modifica i regolamenti (CE) n. 1069/2009 e (CE) n. 1107/2009 e che abroga il regolamento (CE) n. 2003/2003, versione della GU L 170 del 25.6.2019, pag. 1.
+[^82]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+[^83]: I dati di base per la concimazione sono disponibili sotto www.agroscope.ch
+[^84]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+[^85]: Introdotto dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+[^86]: RS 814.81
+[^87]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3971).
+[^88]: Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6295). Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+[^89]: RS 919.117.71
+[^90]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+[^91]: Nuovo testo giusta il n. I 7 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4793).
+[^92]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^93]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+[^94]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+[^95]: RS 431.012.1
+[^96]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4923).
+[^97]: RS 172.010
+[^98]: Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^99]: RS 814.911
+[^100]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^101]: RS 813.11
+[^102]: Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^103]: Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^104]: RS 814.81
+[^105]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+[^106]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+[^107]: RS 814.81
+[^108]: Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^109]: [RU 1994 700, 1999 303n. I 142748 all. 5 n. 5]
+[^110]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 16 lug. 2022 (RU 2021 686).
+[^111]: Introdotto dall’all. n. 4 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^112]: RS 813.11
+[^113]: Le mod. possono essere consultate alla RU 2001 522.
