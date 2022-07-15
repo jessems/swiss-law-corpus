@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Verordnung des BLV vom 6. August 2021 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2022-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220702/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220702-de-xml-2.xml"
+version: "2022-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220716/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220716-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen gegen die Verschleppung <br>der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen
 
-vom 6. August 2021 (Stand am 2. Juli 2022)
+vom 6. August 2021 (Stand am 16. Juli 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -169,10 +169,10 @@ Slowakei
 
 Die Mitgliedstaaten der EU sowie die infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687[^14], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in den folgenden Durchführungsbeschlüssen festgelegt:
 
-| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
 |---|---|
 | Durchführungsbeschluss (EU) 2022/920 | Durchführungsbeschluss (EU) 2022/920 der Kommission vom 13. Juni 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Italien, Fassung gemäss ABl. L 159 vom 14.6.2022, S. 90 |
-| Durchführungsbeschluss (EU) 2022/921 | Durchführungsbeschluss (EU) 2022/921 der Kommission vom 13. Juni 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Deutschland, Fassung gemäss ABl. L 159 vom 14.6.2022, S. 94 |
+| Durchführungsbeschluss (EU) 2022/1189 | Durchführungsbeschluss (EU) 2022/1189 der Kommission vom 8. Juli 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Deutschland, Fassung gemäss ABl. L 184 vom 11.7.2022, S. 66 |
 
 In folgenden Mitgliedstaaten der EU bestehen solche infizierten Zonen:
 

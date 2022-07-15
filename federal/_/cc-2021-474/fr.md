@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Ordonnance de l’OSAV du 6 août 2021 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège"
 lang: "fr"
-version: "2022-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220702/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220702-fr-xml-2.xml"
+version: "2022-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220716/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220716-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV<br>instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège
 
-du 6 août 2021 (Etat le 2 juillet 2022)
+du 6 août 2021 (Etat le 16 juillet 2022)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -170,7 +170,7 @@ Les États membres de l’UE et les zones infectées selon le règlement délég
 | Acte de l’UE | Titre et date de publication de l’acte et dates de publication des actes modificateurs |
 |---|---|
 | Décision d’exécution (UE) 2022/920 | Décision d’exécution (UE) 2022/920 de la Commission du 13 juin 2022 concernant certaines mesures d’urgence contre la peste porcine africaine en Italie, version du JO L 159 du 14.6.2022, p. 90 |
-| Décision d’exécution (UE) 2022/921 | Décision d’exécution (UE) 2022/921 de la Commission du 13 juin 2022 concernant certaines mesures d’urgence contre la peste porcine africaine en Allemagne, version du JO L 159 du 14.6.2022, p. 94 |
+| Décision d’exécution (UE) 2022/1189 | Décision d’exécution (UE) 2022/1189 de la Commission du 8 juillet 2022 concernant certaines mesures d’urgence contre la peste porcine africaine en Allemagne, version du JO L 184 du 11.7.2022, p. 66 |
 
 Des zones réglementées ont été délimitées dans les États membres de l’UE suivants:
 
