@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordonnance du 10 janvier 2001 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng)"
 short: "OEng"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220101-fr-xml-1.xml"
+version: "2022-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220716/fr/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220716-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la mise en circulation des engrais
 
 (Ordonnance sur les engrais, OEng)
 
-du 10 janvier 2001 (Etat le 1<sup>er</sup> janvier 2022)
+du 10 janvier 2001 (Etat le 16 juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -444,7 +444,11 @@ Le nom et l’adresse de l’entreprise responsable de la mise en circulation ou
 
 <sup>6</sup> Le DEFR règle les indications spécifiques supplémentaires concernant les différents types d’engrais.
 
-###### Art. 24[^79] Etiquetage des produits issus de la fermentation et du compostage
+###### Art. 23a[^79] Étiquetage prévu par le règlement (UE) 2019/1009
+
+À la place de l'étiquetage prévu à l’art. 23 et par les dispositions que le DEFR a édictées en vertu de l'art. 23, al. 6, l’étiquetage des engrais prévu par les prescriptions du règlement (UE) 2019/1009[^80] est admis.
+
+###### Art. 24[^81] Etiquetage des produits issus de la fermentation et du compostage
 
 <sup>1</sup>
 
@@ -467,9 +471,9 @@ Si des engrais de ferme, qui n’ont pas été traités par méthanisation, sont
 - d. la teneur en matière sèche et en matière organique;
 - e. la teneur en azote total, en phosphore et en potassium.
 
-<sup>4</sup> Les engrais de ferme qui sont directement remis à usage commercial à un utilisateur final (artisan) par une exploitation pratiquant la garde d’animaux de rente et qui sont enregistrés dans le système d’information visé à l’art. 165*f* LAgr ne sont pas soumis aux dispositions de l’art. 23, al. 2, let. a à e, sur l’étiquetage. Les données de base pour la fumure éditées par Agroscope[^80] font office de mode d’emploi.[^81]
+<sup>4</sup> Les engrais de ferme qui sont directement remis à usage commercial à un utilisateur final (artisan) par une exploitation pratiquant la garde d’animaux de rente et qui sont enregistrés dans le système d’information visé à l’art. 165*f* LAgr ne sont pas soumis aux dispositions de l’art. 23, al. 2, let. a à e, sur l’étiquetage. Les données de base pour la fumure éditées par Agroscope[^82] font office de mode d’emploi.[^83]
 
-###### Art. 24a[^82] Mode d’emploi
+###### Art. 24a[^84] Mode d’emploi
 
 <sup>1</sup>
 
@@ -483,15 +487,15 @@ Le mode d’emploi doit contenir:
 Le mode d’emploi ne doit pas contenir d’indications ou de remarques qui:
 
 - a. entraînent une utilisation non appropriée susceptible de menacer la fertilité du sol, de détériorer l’état des eaux et de l’air ou de porter atteinte à la qualité des plantes;
-- b. enfreignent les restrictions et interdictions d’utilisation selon l’annexe 2.6 de l’ORRChim[^83].
+- b. enfreignent les restrictions et interdictions d’utilisation selon l’annexe 2.6 de l’ORRChim[^85].
 
 <sup>3</sup> Lors de la remise de compost ou de digestats, le mode d’emploi doit respecter la quantité autorisée pour des besoins moyens, conformément à l’ORRChim.
 
 <sup>4</sup> Lors de la remise d’engrais de ferme en sacs, le mode d’emploi doit prendre en considération les recommandations de fumure applicables aux acheteurs concernés.
 
-<sup>5</sup> …[^84]
+<sup>5</sup> …[^86]
 
-###### Art. 24b[^85] Enregistrement des remises d’engrais de ferme et d’engrais de recyclage
+###### Art. 24b[^87] Enregistrement des remises d’engrais de ferme et d’engrais de recyclage
 
 <sup>1</sup> Quiconque remet des engrais de ferme à des tiers doit enregistrer les livraisons dans le système d’information visé à l’art. 165*f* LAgr. Sont exemptées les exploitations qui remettent des engrais de ferme conditionnés en sacs.
 
@@ -499,9 +503,9 @@ Le mode d’emploi ne doit pas contenir d’indications ou de remarques qui:
 
 <sup>3</sup> Les détenteurs d’installations au sens de l’art. 24, al. 1, qui remettent des engrais de ferme ou des engrais de recyclage au sens des al. 1 et 2 doivent également enregistrer dans le système d’information les matières premières destinées à être compostées ou méthanisées. Concernant les matières premières d’origine agricole, chaque réception doit être enregistrée; concernant les matières premières d’origine non agricole, la quantité totale doit être enregistrée une fois par année.
 
-<sup>4</sup> Les données à enregistrer sont déterminées par l’art. 14 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^86].
+<sup>4</sup> Les données à enregistrer sont déterminées par l’art. 14 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^88].
 
-###### Art. 24c[^87] Autres conditions pour la remise d’engrais de ferme et d’engrais de recyclage
+###### Art. 24c[^89] Autres conditions pour la remise d’engrais de ferme et d’engrais de recyclage
 
 <sup>1</sup> Les détenteurs d’installations au sens de l’art. 24, al. 1, ne sont autorisés à remettre des engrais à un acquéreur qui ne les emploie pas sur ses propres terres ou sur des terres en fermage que si celui-ci prouve qu’il possède les connaissances techniques requises pour leur épandage.
 
@@ -509,11 +513,11 @@ Le mode d’emploi ne doit pas contenir d’indications ou de remarques qui:
 
 <sup>3</sup> Les détenteurs d’installations doivent, conformément aux instructions de l’OFAG, faire effectuer les analyses nécessaires pour s’assurer que les exigences mentionnées à l’art. 21*a*, al. 1, sont satisfaites. Ils mettent sans délai les résultats des analyses à la disposition de l’OFAG et des autorités cantonales.
 
-###### Art. 25[^88] Déclaration des engrais génétiquement modifiés
+###### Art. 25[^90] Déclaration des engrais génétiquement modifiés
 
 <sup>1</sup> Les engrais qui consistent en des organismes génétiquement modifiés ou contiennent de tels organismes doivent porter sur l’étiquette la mention «produit à partir de X génétiquement modifié».
 
-<sup>2</sup> En accord avec les autres offices participant à la procédure d’homologation, l’OFAG peut accorder exceptionnellement des dérogations à l’obligation de déclaration pour des engrais contenant, indépendamment de la volonté du fabricant ou de l’importateur, des traces d’organismes génétiquement modifiés autorisés, à raison de moins de 0,1 % masse. [^89]
+<sup>2</sup> En accord avec les autres offices participant à la procédure d’homologation, l’OFAG peut accorder exceptionnellement des dérogations à l’obligation de déclaration pour des engrais contenant, indépendamment de la volonté du fabricant ou de l’importateur, des traces d’organismes génétiquement modifiés autorisés, à raison de moins de 0,1 % masse. [^91]
 
 ###### Art. 26 Publicité
 
@@ -524,17 +528,17 @@ Le mode d’emploi ne doit pas contenir d’indications ou de remarques qui:
 Toute publicité (prospectus, annonces, etc.) doit indiquer clairement:
 
 - a. la dénomination commerciale ou le nom de la ligne de produits;
-- b. une indication spécifiant qu’il s’agit d’engrais.[^90]
+- b. une indication spécifiant qu’il s’agit d’engrais.[^92]
 
 # Chapitre 6 Information et statistique de commercialisation
 
-###### Art. 27[^91] Information du public
+###### Art. 27[^93] Information du public
 
 L’OFAG peut publier une liste des engrais annoncés et autorisés. La liste ne doit pas contenir de données confidentielles
 
 ###### Art. 28 Statistique de commercialisation
 
-Les entreprises et les personnes qui fabriquent ou mettent en circulation des engrais sont tenues de fournir sur demande à l’OFAG des renseignements sur les produits et les quantités commercialisés. La statistique de commercialisation est régie par les dispositions de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^92].
+Les entreprises et les personnes qui fabriquent ou mettent en circulation des engrais sont tenues de fournir sur demande à l’OFAG des renseignements sur les produits et les quantités commercialisés. La statistique de commercialisation est régie par les dispositions de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^94].
 
 # Chapitre 7 Exécution et contrôle
 
@@ -542,7 +546,7 @@ Les entreprises et les personnes qui fabriquent ou mettent en circulation des en
 
 <sup>1</sup> Sauf dispositions contraires, l’exécution de la présente ordonnance et l’application des prescriptions qui en découlent relèvent de l’OFAG; il lui incombe en particulier d’autoriser les engrais et de contrôler l’annonce obligatoire.
 
-<sup>2</sup> Les cantons vérifient que les engrais mis en circulation sont conformes aux prescriptions de la présente ordonnance et que les interdictions d’utilisation fondées sur celle-ci sont respectées. L’OFAG exécute ces tâches à titre subsidiaire et coordonne les tâches d’exécution des cantons.[^93]
+<sup>2</sup> Les cantons vérifient que les engrais mis en circulation sont conformes aux prescriptions de la présente ordonnance et que les interdictions d’utilisation fondées sur celle-ci sont respectées. L’OFAG exécute ces tâches à titre subsidiaire et coordonne les tâches d’exécution des cantons.[^95]
 
 <sup>3</sup> Les organes chargés de l’exécution peuvent prélever, faire prélever ou exiger des échantillons et les analyser ou les faire analyser.
 
@@ -552,13 +556,13 @@ Les entreprises et les personnes qui fabriquent ou mettent en circulation des en
 
 ###### Art. 30 Collaboration entre autorités
 
-<sup>1</sup> L’OFAG consulte les services fédéraux dont les domaines de compétence sont touchés. Cette collaboration est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^94].[^95]
+<sup>1</sup> L’OFAG consulte les services fédéraux dont les domaines de compétence sont touchés. Cette collaboration est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^96].[^97]
 
-<sup>2</sup> S’agissant des engrais qui consistent en des organismes génétiquement modifiés ou pathogènes ou qui contiennent de tels organismes, l’OFAG dirige et coordonne la procédure, en tenant compte de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^96].[^97]
+<sup>2</sup> S’agissant des engrais qui consistent en des organismes génétiquement modifiés ou pathogènes ou qui contiennent de tels organismes, l’OFAG dirige et coordonne la procédure, en tenant compte de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^98].[^99]
 
-<sup>3</sup> L’OFAG ainsi que l’organe de réception des notifications et les organes d’évaluation au sens de l’OChim[^98] se mettent mutuellement à disposition, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches, les données qu’ils ont recueillies dans le cadre de la présente ordonnance, de l’ordonnance sur les produits<br><br>chimiques ou d’autres actes législatifs régissant la protection de l’être humain ou de l’environnement contre des substances, des préparations et des objets. Pour ce faire, des systèmes automatisés d’appel de données peuvent être mis en place. [^99]
+<sup>3</sup> L’OFAG ainsi que l’organe de réception des notifications et les organes d’évaluation au sens de l’OChim[^100] se mettent mutuellement à disposition, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches, les données qu’ils ont recueillies dans le cadre de la présente ordonnance, de l’ordonnance sur les produits<br><br>chimiques ou d’autres actes législatifs régissant la protection de l’être humain ou de l’environnement contre des substances, des préparations et des objets. Pour ce faire, des systèmes automatisés d’appel de données peuvent être mis en place. [^101]
 
-###### Art. 30a[^100] Compétences de l’OFAG
+###### Art. 30a[^102] Compétences de l’OFAG
 
 <sup>1</sup>
 
@@ -567,16 +571,16 @@ L’OFAG peut:
 - a. déterminer le groupe auquel appartiennent les engrais;
 - b. établir et publier des méthodes pour le prélèvement, la préparation et l’analyse des échantillons, ainsi que pour le calcul et l’évaluation des résultats;
 - c. reconnaître et conseiller les laboratoires qui analysent les engrais;
-- d. fournir la documentation nécessaire aux conseils techniques au sens de l’art. 21 ORRChim[^101] concernant l’utilisation des engrais.
+- d. fournir la documentation nécessaire aux conseils techniques au sens de l’art. 21 ORRChim[^103] concernant l’utilisation des engrais.
 
 <sup>2</sup>
 
-Il peut autoriser, pour une durée limitée, la remise de compost ou de digestats qui dépassent de 50 % au plus les valeurs limites fixées à l’annexe 2.6, ch. 2.2.1, ORRChim:[^102]
+Il peut autoriser, pour une durée limitée, la remise de compost ou de digestats qui dépassent de 50 % au plus les valeurs limites fixées à l’annexe 2.6, ch. 2.2.1, ORRChim:[^104]
 
 - a. si le dépassement des valeurs limites est exceptionnel ou dure au maximum six mois; ou
 - b. si les autorités cantonales en font la demande, pour autant qu’elles veillent à ce que les mesures d’assainissement nécessaires soient prises dans la zone d’apport de l’installation concernée.
 
-<sup>3</sup> Lorsqu’une autorisation au sens de l’al. 2 est accordée, la quantité de compost ou de digestats pouvant être remise est restreinte de manière à ce que la charge en polluants par hectare ne soit pas supérieure à ce qu’elle serait si les valeurs limites fixées à l’annexe 2.6, ch. 2.2.1, al. 1, ORRChim étaient respectées.[^103]
+<sup>3</sup> Lorsqu’une autorisation au sens de l’al. 2 est accordée, la quantité de compost ou de digestats pouvant être remise est restreinte de manière à ce que la charge en polluants par hectare ne soit pas supérieure à ce qu’elle serait si les valeurs limites fixées à l’annexe 2.6, ch. 2.2.1, al. 1, ORRChim étaient respectées.[^105]
 
 <sup>4</sup> L’OFAG et les laboratoires reconnus au sens de l’al. 1, let. c, peuvent prélever à tout moment des échantillons auprès des fabricants d’engrais, notamment dans les installations de compostage et de méthanisation, et sur les lieux d’épandage.
 
@@ -594,27 +598,23 @@ Il peut autoriser, pour une durée limitée, la remise de compost ou de digestat
 
 <sup>1</sup> Le DEFR peut édicter des prescriptions relatives au prélèvement d’échantillons et aux analyses.
 
-<sup>2</sup> Il fixe les écarts admissibles entre la valeur mesurée et la teneur déclarée en substances déterminant ou diminuant la valeur des engrais (tolérances). Font exception les valeurs limites fixées à l’annexe 2.6, ch. 2.2 et 5.1, al. 1, let. a, ORRChim[^104].[^105]
+<sup>2</sup> Il fixe les écarts admissibles entre la valeur mesurée et la teneur déclarée en substances déterminant ou diminuant la valeur des engrais (tolérances). Font exception les valeurs limites fixées à l’annexe 2.6, ch. 2.2 et 5.1, al. 1, let. a, ORRChim[^106].[^107]
 
 # Chapitre 8 Dispositions finales
 
 ###### Art. 33 Abrogation du droit en vigueur
 
-L’ordonnance du 26 janvier 1994 sur la mise dans le commerce des engrais et des produits assimilés aux engrais[^106] est abrogée.
+L’ordonnance du 26 janvier 1994 sur la mise dans le commerce des engrais et des produits assimilés aux engrais[^108] est abrogée.
 
 ###### Art. 34 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe.
 
-###### Art. 35[^107] Dispositions transitoires concernant la modification du 14 novembre 2007
+###### Art. 35[^109]
 
-<sup>1</sup> Les engrais homologués selon l’ancien droit peuvent être vendus ou remis gratuitement selon l’ancien droit jusqu’au 31 décembre 2010.
+###### Art. 35a[^110] Dispositions transitoires de la modification <br>du 18 novembre 2020
 
-<sup>2</sup> Les autorisations délivrées avant l’entrée en vigueur de la modification du 14 novembre 2007 restent valables jusqu’au 31 décembre 2017.
-
-###### Art. 35a[^108] Dispositions transitoires de la modification <br>du 18 novembre 2020
-
-L’identifiant unique de formulation (UFI) au sens de l’art. 15*a* OChim[^109] peut être transmis à l’OFAG dans la demande selon l’art. 15, dans la demande selon l’art. 16, dans l’annonce pour la mise en circulation selon l’art. 20:
+L’identifiant unique de formulation (UFI) au sens de l’art. 15*a* OChim[^111] peut être transmis à l’OFAG dans la demande selon l’art. 15, dans la demande selon l’art. 16, dans l’annonce pour la mise en circulation selon l’art. 20:
 
 - a. jusqu’au 31 mars 2022 pour les engrais qui disposaient d’un UFI avant le 1<sup>er</sup> janvier 2022;
 - b. jusqu’au 31 décembre 2025 pour les engrais destinés aux utilisateurs professionnels et qui ne disposaient pas d’un UFI avant le 1<sup>er</sup> janvier 2022;
@@ -630,7 +630,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^110]
+…[^112]
 
 [^1]: RS 910.1
 [^2]: RS 814.01
@@ -644,17 +644,17 @@ Annexe
 [^10]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4205).
 [^11]: RS 813.11
 [^12]: RS 814.81
-[^13]: Nouvelle teneur selon le ch. 7 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^13]: Nouvelle teneur selon l’annexe 6 ch. 7 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
 [^15]: Introduite par le ch. II 18 de l’O du 18 mai 2005, en vigueur depuis le 1er août 2005 (RO 2005 2695).
 [^16]: RS 813.11
 [^17]: RS 451.61
-[^18]: Introduit par le ch. 8 de l’annexe à l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
+[^18]: Introduit par l’annexe ch. 8 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
 [^19]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^20]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4923).
 [^21]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4923).
 [^22]: Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2403).
-[^23]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 26 mars 2003, en vigueur depuis le 1er mai 2003 (RO 2003 940).
+[^23]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 26 mars 2003, en vigueur depuis le 1er mai 2003 (RO 2003 940).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
@@ -665,31 +665,31 @@ Annexe
 [^31]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^34]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 26 mars 2003, en vigueur depuis le 1er mai 2003 (RO 2003 940).
+[^34]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 26 mars 2003, en vigueur depuis le 1er mai 2003 (RO 2003 940).
 [^35]: Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
-[^37]: Introduite par le ch. II 3 de l’annexe 8 à l’O du 25 mai 2011 concernant l’élimination des sous-produits animaux (RO 2011 2699). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
+[^37]: Introduite par l’annexe 8 ch. II 3 de l’O du 25 mai 2011 concernant l’élimination des sous-produits animaux (RO 2011 2699). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
 [^38]: Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6295).
 [^39]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4205).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^41]: RS 814.911
-[^42]: Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^42]: Nouvelle teneur selon l’annexe 5 ch. 12 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^44]: Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^45]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4205).
 [^46]: RS 814.911
-[^47]: Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^47]: Nouvelle teneur selon l’annexe 5 ch. 12 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 [^48]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
 [^49]: RS 813.11
 [^50]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
 [^51]: RS 813.11
 [^52]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^53]: RS 814.911
-[^54]: Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^54]: Nouvelle teneur selon l’annexe 5 ch. 12 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 [^55]: RS 813.11
-[^56]: Nouvelle teneur selon le ch. 7 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^56]: Nouvelle teneur selon l’annexe 6 ch. 7 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 [^57]: RS 814.911
-[^58]: Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^58]: Nouvelle teneur selon l’annexe 5 ch. 12 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 [^59]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^60]: Abrogé par le ch. II 18 de l’O du 18 mai 2005 , avec effet le 1er août 2005 (RO 2005 2695).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
@@ -700,45 +700,47 @@ Annexe
 [^66]: Introduit par le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^67]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
 [^68]: RS 814.81
-[^69]: Introduit par le ch. II 3 de l’annexe 8 à l’O du 25 mai 2011 concernant l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011 (RO 2011 2699).
+[^69]: Introduit par l’annexe 8 ch. II 3 de l’O du 25 mai 2011 concernant l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011 (RO 2011 2699).
 [^70]: RS 916.441.22
 [^71]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
 [^73]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^74]: Nouvelle teneur selon le ch. 7 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
-[^75]: Nouvelle teneur selon le ch. 7 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^74]: Nouvelle teneur selon l’annexe 6 ch. 7 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^75]: Nouvelle teneur selon l’annexe 6 ch. 7 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 [^76]: RS 813.11
-[^77]: Introduit par le ch. 3 de l’annexe à l’O du 19 mai 2010 sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, en vigueur depuis le 1er juil. 2010 (RO 2010 2631).
+[^77]: Introduit par l’annexe ch. 3 de l’O du 19 mai 2010 sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, en vigueur depuis le 1er juil. 2010 (RO 2010 2631).
 [^78]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^80]: Les données de base pour la fumure sont disponibles sous www.agroscope.ch
-[^81]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
-[^82]: Introduit par le ch. II 18 de l’O du 18 mai 2005 (Produits chimiques; RO 2005 2695). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^83]: RS 814.81
-[^84]: Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3971).
-[^85]: Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6295). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
-[^86]: RS 919.117.71
-[^87]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
-[^88]: Nouvelle teneur selon le ch. I 7 de l’O du 19 nov. 2003 (Génie génétique), en vigueur depuis le 1er janv. 2004 (RO 2003 4793).
-[^89]: Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-[^90]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^92]: RS 431.012.1
-[^93]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4923).
-[^94]: RS 172.010
-[^95]: Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
-[^96]: RS 814.911
-[^97]: Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-[^98]: RS 813.11
-[^99]: Introduit par le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
-[^100]: Introduit par le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
-[^101]: RS 814.81
-[^102]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^104]: RS 814.81
-[^105]: Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
-[^106]: [RO 1994 700, 1999 303 ch. I 14 2748 annexe 5 ch. 5]
-[^107]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^108]: Introduit par l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
-[^109]: RS 813.11
-[^110]: Les mod. peuvent être consultées au RO 2001 522.
+[^79]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 juil. 2022 (RO 2021 686).
+[^80]: Règlement (UE) 2019/1009 du parlement européen et du Conseil du 5 juin 2019 établissant les règles relatives à la mise à disposition sur le marché des fertilisants UE, modifiant les règlements (CE) no 1069/2009 et (CE) no 1107/2009 et abrogeant le règlement (CE) no 2003/2003, version du JO L 170 du 25.6.2019 p. 1.
+[^81]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+[^82]: Les données de base pour la fumure sont disponibles sous www.agroscope.ch
+[^83]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
+[^84]: Introduit par le ch. II 18 de l’O du 18 mai 2005 (Produits chimiques; RO 2005 2695). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+[^85]: RS 814.81
+[^86]: Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3971).
+[^87]: Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6295). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
+[^88]: RS 919.117.71
+[^89]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3971).
+[^90]: Nouvelle teneur selon le ch. I 7 de l’O du 19 nov. 2003 (Génie génétique), en vigueur depuis le 1er janv. 2004 (RO 2003 4793).
+[^91]: Nouvelle teneur selon l’annexe 5 ch. 12 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+[^94]: RS 431.012.1
+[^95]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4923).
+[^96]: RS 172.010
+[^97]: Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^98]: RS 814.911
+[^99]: Nouvelle teneur selon l’annexe 5 ch. 12 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^100]: RS 813.11
+[^101]: Introduit par le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^102]: Introduit par le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^103]: RS 814.81
+[^104]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
+[^106]: RS 814.81
+[^107]: Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^108]: [RO 1994 700; 1999 303 ch. I 14, 2748 annexe 5 ch. 5]
+[^109]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 16 juil. 2022 (RO 2021 686).
+[^110]: Introduit par l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
+[^111]: RS 813.11
+[^112]: Les mod. peuvent être consultées au RO 2001 522.
