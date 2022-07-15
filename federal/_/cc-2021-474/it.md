@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Ordinanza dell’USAV del 6 agosto 2021 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell’Unione europea, Islanda e Norvegia"
 lang: "it"
-version: "2022-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220702/it/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220702-it-xml-2.xml"
+version: "2022-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220716/it/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220716-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce provvedimenti contro la propagazione della <br>peste suina africana nel traffico con Stati membri dell’Unione europea, Islanda e Norvegia
 
-del 6 agosto 2021 (Stato 2 luglio 2022)
+del 6 agosto 2021 (Stato 16 luglio 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -171,7 +171,7 @@ Gli Stati membri dell’UE nonché le zone infette secondo il regolamento delega
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
 | Decisione di esecuzione (UE) 2022/920 | Decisione di esecuzione (UE) 2022/920 della Commissione del 13 giugno 2022 relativa ad alcune misure di emergenza contro la peste suina africana in Italia, versione della GU L 159 del 14.6.2022, pag. 90 |
-| Decisione di esecuzione (UE) 2022/921 | Decisione di esecuzione (UE) 2022/921 della Commissione del 13 giugno 2022 relativa ad alcune misure di emergenza contro la peste suina africana in Germania, GU L 159 del 14.6.2022, pag. 94 |
+| Decisione di esecuzione (UE) 2022/1189 | Decisione di esecuzione (UE) 2022/1189 della Commissione, dell’8 luglio 2022, relativa ad alcune misure di emergenza contro la peste suina africana in Germania, versione della GU L 184 dell’11.7.2022, pag. 66 |
 
 Nei seguenti Stati membri dell’UE vi sono tali zone soggette a restrizioni:
 
