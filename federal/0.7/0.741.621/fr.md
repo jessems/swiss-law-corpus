@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2022-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220223/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220223-fr-xml-1.xml"
+version: "2022-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220722/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220722-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -20,17 +20,9 @@ Accord <br>relatif au transport international<br>des marchandises dangereuses pa
 
 (ADR)
 
-Conclu à Genève le 30 septembre 1957
+Conclu à Genève le 30 septembre 1957<br>Approuvé par l’Assemblée fédérale le 4 décembre 1969[^2]<br>Instrument de ratification déposé le 20 juin 1972<br>Entré en vigueur pour la Suisse le 20 juillet 1972<br>Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le 30 décembre 1971
 
-Approuvé par l’Assemblée fédérale le 4 décembre 1969[^2]
-
-Instrument de ratification déposé le 20 juin 1972
-
-Entré en vigueur pour la Suisse le 20 juillet 1972
-
-Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le 30 décembre 1971
-
-(Etat le 23 février 2022)
+(Etat le 22 juillet 2022)
 
 Les Parties contractantes,
 
@@ -199,13 +191,14 @@ Au moment de signer l’Accord européen relatif au transport international des 
 
 Annexes A et B
 
-Champ d’application le 19 juin 2019
+Champ d’application le 22 juillet 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 26 janvier | 2005 A | 26 février | 2005 |
 | Allemagne* | 1<sup>er</sup> décembre | 1969 | 1<sup>er</sup> janvier | 1970 |
 | Andorre | 9 mars | 2009 A | 9 avril | 2009 |
+| Arménie | 12 avril | 2022 A | 12 mai | 2022 |
 | Autriche | 20 septembre | 1973 | 20 octobre | 1973 |
 | Azerbaïdjan | 28 septembre | 2000 A | 28 octobre | 2000 |
 | Bélarus | 5 avril | 1993 A | 5 mai | 1993 |
@@ -237,6 +230,7 @@ Champ d’application le 19 juin 2019
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Nigéria | 18 octobre | 2018 A | 18 novembre | 2018 |
 | Norvège | 5 février | 1976 A | 5 mars | 1976 |
+| Ouzbékistan | 24 janvier | 2020 A | 24 février | 2020 |
 | Pays-Bas* <sup>a</sup> | 1<sup>er</sup> novembre | 1963 | 29 janvier | 1968 |
 | Pologne | 6 mai | 1975 A | 6 juin | 1975 |
 | Portugal | 29 décembre | 1967 A | 29 janvier | 1968 |
@@ -244,8 +238,8 @@ Champ d’application le 19 juin 2019
 | Roumanie | 8 juin | 1994 A | 8 juillet | 1994 |
 | Royaume-Uni | 29 juin | 1968 | 29 juillet | 1968 |
 | Russie | 28 avril | 1994 A | 28 mai | 1994 |
-| Serbie | 12 mars | 2001 S | 27 avril | 1992 |
 | Saint-Marin | 15 janvier | 2018 | 15 février | 2018 |
+| Serbie | 12 mars | 2001 S | 27 avril | 1992 |
 | Slovaquie* | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
 | Suède | 1<sup>er</sup> mars | 1974 A | 1<sup>er</sup> avril | 1974 |

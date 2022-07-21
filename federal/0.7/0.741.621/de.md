@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2022-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220223/de/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220223-de-xml-1.xml"
+version: "2022-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220722/de/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220722-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ AS **1972**1073; BBl **1969**II 1
 
 Abgeschlossen in Genf am 30. September 1957 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1969[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1972 <br>In Kraft getreten für die Schweiz am 20. Juli 1972 <br>Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970 <br>und 30. Dezember 1971
 
-(Stand am 23. Februar 2022)
+(Stand am 22. Juli 2022)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr zu erhöhen,
 
@@ -195,12 +195,13 @@ Bei der Unterzeichnung des Europäischen Übereinkommens über die international
 
 Anlagen A und B
 
-Geltungsbereich am 19. Juni 2019
+Geltungsbereich am 22. Juli 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 26. Januar | 2005 B | 26. Februar | 2005 |
 | Andorra | 9. März | 2009 B | 9. April | 2009 |
+| Armenien | 12. April | 2022 B | 12. Mai | 2022 |
 | Aserbaidschan | 28. September | 2000 B | 28. Oktober | 2000 |
 | Belarus | 5. April | 1993 B | 5. Mai | 1993 |
 | Belgien | 25. August | 1960 | 29. Januar | 1968 |
@@ -248,6 +249,7 @@ Geltungsbereich am 19. Juni 2019
 | Türkei | 22. Februar | 2010 B | 22. März | 2010 |
 | Ukraine | 1. Mai | 2000 B | 1. Juni | 2000 |
 | Ungarn* | 19. Juli | 1979 B | 19. August | 1979 |
+| Usbekistan | 24. Januar | 2020 B | 24. Februar | 2020 |
 | Vereinigtes Königreich | 29. Juni | 1968 | 29. Juli | 1968 |
 | Zypern | 19. April | 2004 B | 19. Mai | 2004 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
