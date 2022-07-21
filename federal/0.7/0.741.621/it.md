@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2022-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220223/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220223-it-xml-1.xml"
+version: "2022-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220722/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220722-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,17 +18,9 @@ Accordo<br>relativo al trasporto internazionale su strada <br>delle merci perico
 
 (ADR)
 
-Conchiuso a Ginevra, il 30 settembre 1957
+Conchiuso a Ginevra, il 30 settembre 1957<br>Approvato dall’Assemblea federale il 4 dicembre 1969[^2]<br>Istrumento di ratificazione depositato il 20 giugno 1972<br>Entrata in vigore per la Svizzera il 20 luglio 1972<br>Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-Approvato dall’Assemblea federale il 4 dicembre 1969[^2]
-
-Istrumento di ratificazione depositato il 20 giugno 1972
-
-Entrata in vigore per la Svizzera il 20 luglio 1972
-
-Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
-
-(Stato 23 febbraio 2022)
+(Stato 22 luglio 2022)
 
 Le parti contraenti,
 
@@ -201,12 +193,13 @@ Al momento di firmare l’Accordo europeo relativo al trasporto internazionale s
 
 Allegati A e B
 
-Campo d’applicazione il 19 giugno 2019
+Campo d’applicazione il 22 luglio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 26 gennaio | 2005 A | 26 febbraio | 2005 |
 | Andorra | 9 marzo | 2009 A | 9 aprile | 2009 |
+| Armenia | 12 aprile | 2022 A | 12 maggio | 2022 |
 | Austria | 20 settembre | 1973 | 20 ottobre | 1973 |
 | Azerbaigian | 28 settembre | 2000 A | 28 ottobre | 2000 |
 | Belarus | 5 aprile | 1993 A | 5 maggio | 1993 |
@@ -256,6 +249,7 @@ Campo d’applicazione il 19 giugno 2019
 | Turchia | 22 febbraio | 2010 A | 22 marzo | 2010 |
 | Ucraina | 1° maggio | 2000 A | 1° giugno | 2000 |
 | Ungheria* | 19 luglio | 1979 A | 19 agosto | 1979 |
+| Uzbekistan | 24 gennaio | 2020 A | 24 febbraio | 2020 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup>Al Regno in Europa. |  |  |  |  |
 
