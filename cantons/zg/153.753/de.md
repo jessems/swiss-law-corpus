@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.753"
 title: "Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion"
 lang: "de"
-version: "2019-08-17"
-source: "https://www.lexfind.ch/tolv/115486/de"
+version: "2022-07-23"
+source: "https://www.lexfind.ch/tolv/219672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21152"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verfügung über die Delegation von Entscheid- und
 Unterzeichnungsbefugnissen in der Sicherheitsdirektion *
 (Delegationsverfügung SD, DelV SD)
-Vom 12. Dezember 2007 (Stand 17. August 2019)
+Vom 12. Dezember 2007 (Stand 23. Juli 2022)
 
 Die Sicherheitsdirektion des Kantons Zug,
 gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der
@@ -33,7 +33,8 @@ Umfang der Delegation
 Die Sicherheitsdirektion delegiert die Entscheid- und Unterzeichnungsbefugnisse in jenen Bereichen, die nachstehend in den §§ 4–8 aufgeführt oder
 in separaten Delegationsverfügungen 3) geregelt sind, an die von den Amtsleiterinnen und Amtsleitern bezeichneten Funktionen ihrer Ämter.
 2
-Die Amtsleiterinnen und Amtsleiter geben der Sicherheitsdirektion die entscheid- und unterzeichnungsberechtigten Funktionen bekannt.
+Die Amtsleiterinnen und Amtsleiter geben der Sicherheitsdirektion die
+entscheid- und unterzeichnungsberechtigten Funktionen bekannt.
 § 3
 Zeichnung von Entscheiden
 1
@@ -155,14 +156,17 @@ BGS 753.6
 2
 
 Die Delegation der Entscheid- und Unterzeichnungsbefugnis umfasst jeweils auch die entsprechende Delegation zum Bewilligungsentzug.
+2a
+Die Polizei erlässt vorübergehende Verkehrsanordnungen an Kantonsstrassen (§ 6 Abs. 1 der Verordnung über den Strassenverkehr und die
+Strassensignalisation vom 22. Februar 19771)). *
 3
 Die Polizei nimmt zudem gegenüber der kantonalen Koordinationsstelle
 Stellung zu dauernden Strassenreklamen im Bereich von Kantonsstrassen
-(§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 19771)). *
+(§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 19772)). *
 4
 Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum
 Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über
-die Binnenschifffahrt vom 29. September 19882)).
+die Binnenschifffahrt vom 29. September 19883)).
 5
 Die Polizei trifft im Zusammenhang mit dem Betrieb des Durchgangsplatzes für Fahrende in Oberwil bei Cham die erforderlichen administrativen
 Vorkehrungen, um *
@@ -178,21 +182,23 @@ a) * …
 b) * …
 c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2
 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober
-19863));
+19864));
 d) * den Entzug des Schiffsführerausweises, des Schiffsausweises und der
-Kennzeichen (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 19884)).
+Kennzeichen (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 19885)).
 § 9
-Inkrafttreten
 1
-Diese Verfügung tritt am 1. Januar 2008 in Kraft.
-
+…*
 1)
 2)
 3)
 4)
+5)
 
 4
 
+Inkrafttreten
+
+BGS 751.21
 BGS 751.21
 BGS 753.1
 BGS 751.22
@@ -200,87 +206,76 @@ BGS 753.1
 
 153.753
 
-5
-
-153.753
-
 Änderungstabelle - Nach Beschluss
-
-6
-
 Beschluss
 12.12.2007
 27.05.2010
 13.11.2013
 04.09.2014
+04.09.2014
+04.09.2014
+04.09.2014
+04.09.2014
+04.09.2014
+18.07.2019
+18.07.2019
+18.07.2019
+18.07.2019
+18.07.2019
+15.07.2022
+15.07.2022
 
 Inkrafttreten
 01.01.2008
 01.06.2010
 01.01.2014
 01.01.2015
-
-04.09.2014
-
-01.01.2015
-
-04.09.2014
-
-01.01.2015
-
-04.09.2014
-04.09.2014
-
 01.01.2015
 01.01.2015
-
-04.09.2014
-
 01.01.2015
-
-18.07.2019
-18.07.2019
-18.07.2019
-
+01.01.2015
+01.01.2015
 17.08.2019
 17.08.2019
 17.08.2019
-
-18.07.2019
-
 17.08.2019
-
-18.07.2019
-
 17.08.2019
+23.07.2022
+23.07.2022
 
 Element
 Erlass
 § 7 Abs. 5
 § 5a
-§ 7 Abs. 1,
-a)
-§ 7 Abs. 1,
-b)
-§ 7 Abs. 1,
-c)
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
 § 7 Abs. 3
-§ 8 Abs. 1,
-a)
-§ 8 Abs. 1,
-b)
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, b)
 Erlasstitel
 Ingress
-§ 6 Abs. 1,
-a)
-§ 6 Abs. 1,
-b)
-§ 8 Abs. 1,
-d)
+§ 6 Abs. 1, a)
+§ 6 Abs. 1, b)
+§ 8 Abs. 1, d)
+§ 7 Abs. 2a
+§ 9 Abs. 1
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 aufgehoben
 
@@ -289,40 +284,20 @@ GS 29, 585
 GS 30, 483
 GS 2013/075
 GS 2014/052
-
-aufgehoben
-
-GS 2014/052
-
-aufgehoben
-
-GS 2014/052
-
-geändert
-aufgehoben
-
 GS 2014/052
 GS 2014/052
-
-aufgehoben
-
 GS 2014/052
-
-geändert
-geändert
-aufgehoben
-
+GS 2014/052
+GS 2014/052
 GS 2019/045
 GS 2019/045
 GS 2019/045
-
-aufgehoben
-
 GS 2019/045
-
-geändert
-
 GS 2019/045
+GS 2022/045
+GS 2022/045
+
+5
 
 153.753
 
@@ -337,11 +312,15 @@ Ingress
 § 7 Abs. 1, a)
 § 7 Abs. 1, b)
 § 7 Abs. 1, c)
+§ 7 Abs. 2a
 § 7 Abs. 3
 § 7 Abs. 5
 § 8 Abs. 1, a)
 § 8 Abs. 1, b)
 § 8 Abs. 1, d)
+§ 9 Abs. 1
+
+6
 
 Beschluss
 12.12.2007
@@ -353,11 +332,13 @@ Beschluss
 04.09.2014
 04.09.2014
 04.09.2014
+15.07.2022
 04.09.2014
 27.05.2010
 04.09.2014
 04.09.2014
 18.07.2019
+15.07.2022
 
 Inkrafttreten
 01.01.2008
@@ -369,11 +350,13 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+23.07.2022
 01.01.2015
 01.06.2010
 01.01.2015
 01.01.2015
 17.08.2019
+23.07.2022
 
 Änderung
 Erstfassung
@@ -385,11 +368,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 geändert
 eingefügt
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 29, 585
@@ -401,10 +386,10 @@ GS 2019/045
 GS 2014/052
 GS 2014/052
 GS 2014/052
+GS 2022/045
 GS 2014/052
 GS 30, 483
 GS 2014/052
 GS 2014/052
 GS 2019/045
-
-7
+GS 2022/045
