@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.753"
 title: "Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion"
 lang: "de"
-version: "2019-08-17"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.753/versions/2000/show_as_json"
+version: "2022-07-23"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.753/versions/2362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in
 
 (Delegationsverfügung SD, DelV SD)
 
-Vom 12. Dezember 2007 (Stand 17. August 2019)
+Vom 12. Dezember 2007 (Stand 23. Juli 2022)
 
 Die Sicherheitsdirektion des Kantons Zug,
 
@@ -85,9 +85,11 @@ verfügt:
 
 <sup>2</sup> Die Delegation der Entscheid- und Unterzeichnungsbefugnis umfasst jeweils auch die entsprechende Delegation zum Bewilligungsentzug.
 
-<sup>3</sup> Die Polizei nimmt zudem gegenüber der kantonalen Koordinationsstelle Stellung zu dauernden Strassenreklamen im Bereich von Kantonsstrassen (§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^10]). \*
+<sup>2a</sup> Die Polizei erlässt vorübergehende Verkehrsanordnungen an Kantonsstrassen (§ 6 Abs. 1 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^10]). \*
 
-<sup>4</sup> Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^11]).
+<sup>3</sup> Die Polizei nimmt zudem gegenüber der kantonalen Koordinationsstelle Stellung zu dauernden Strassenreklamen im Bereich von Kantonsstrassen (§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^11]). \*
+
+<sup>4</sup> Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^12]).
 
 <sup>5</sup> Die Polizei trifft im Zusammenhang mit dem Betrieb des Durchgangsplatzes für Fahrende in Oberwil bei Cham die erforderlichen administrativen Vorkehrungen, um \*
 
@@ -101,12 +103,12 @@ verfügt:
 
 - a) \* …
 - b) \* …
-- c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^12]);
-- d) \* den Entzug des Schiffsführerausweises, des Schiffsausweises und der Kennzeichen (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^13]).
+- c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^13]);
+- d) \* den Entzug des Schiffsführerausweises, des Schiffsausweises und der Kennzeichen (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^14]).
 
 ###### § 9 Inkrafttreten
 
-<sup>1</sup> Diese Verfügung tritt am 1. Januar 2008 in Kraft.
+<sup>1</sup> … \*
 
 GS 29, 585
 
@@ -128,6 +130,8 @@ GS 29, 585
 | 18.07.2019 | 17.08.2019 | § 6 Abs. 1, a) | aufgehoben | GS 2019/045 |
 | 18.07.2019 | 17.08.2019 | § 6 Abs. 1, b) | aufgehoben | GS 2019/045 |
 | 18.07.2019 | 17.08.2019 | § 8 Abs. 1, d) | geändert | GS 2019/045 |
+| 15.07.2022 | 23.07.2022 | § 7 Abs. 2a | eingefügt | GS 2022/045 |
+| 15.07.2022 | 23.07.2022 | § 9 Abs. 1 | aufgehoben | GS 2022/045 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -142,11 +146,13 @@ GS 29, 585
 | § 7 Abs. 1, a) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
 | § 7 Abs. 1, b) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
 | § 7 Abs. 1, c) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
+| § 7 Abs. 2a | 15.07.2022 | 23.07.2022 | eingefügt | GS 2022/045 |
 | § 7 Abs. 3 | 04.09.2014 | 01.01.2015 | geändert | GS 2014/052 |
 | § 7 Abs. 5 | 27.05.2010 | 01.06.2010 | eingefügt | GS 30, 483 |
 | § 8 Abs. 1, a) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
 | § 8 Abs. 1, b) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
 | § 8 Abs. 1, d) | 18.07.2019 | 17.08.2019 | geändert | GS 2019/045 |
+| § 9 Abs. 1 | 15.07.2022 | 23.07.2022 | aufgehoben | GS 2022/045 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
@@ -158,6 +164,7 @@ GS 29, 585
 [^8]: BGS 753.1
 [^9]: BGS 753.6
 [^10]: BGS 751.21
-[^11]: BGS 753.1
-[^12]: BGS 751.22
-[^13]: BGS 753.1
+[^11]: BGS 751.21
+[^12]: BGS 753.1
+[^13]: BGS 751.22
+[^14]: BGS 753.1
