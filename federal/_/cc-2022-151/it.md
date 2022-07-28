@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2022-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220629/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220629-it-xml-2.xml"
+version: "2022-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220729/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220729-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 29 giugno 2022)
+del 4 marzo 2022 (Stato 29 luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -835,33 +835,34 @@ Allegato 4
 
 |  | Voce di tariffa | Designazione |
 |---|---|---|
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di alchilazione e isomerizzazione |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di produzione di idrocarburi aromatici |
-| ex | 8419 40 00 | Unità di distillazione del greggio (CDU) a vuoto atmosferico |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di reforming / cracking catalitico |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Apparecchi per coking ritardato |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di cokefazione flessibile |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Reattori di idrocracking |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Contenitori di reattori di idrocracking |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Tecnologia per la generazione di idrogeno |
-| ex | 8421 39 15, 8421 39 25, 8421 39 35, 8421 39 85, 8419 60 00, 8419 89 98 <br>o <br>8419 89 10 | Tecnologia di recupero e purificazione dell’idrogeno |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Tecnologia/unità di idrotrattamento |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di isomerizzazione della nafta |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di polimerizzazione |
-| ex | 8419 89 10, 8419 89 98, 8421 39 35, 8421 39 85 <br>o <br>8419 60 00 | Tecnologia di trattamento dei gas di raffineria e di recupero dello zolfo (comprese le unità di lavaggio con ammine, le unità di recupero dello zolfo, le unità di trattamento dei gas di coda) |
-| ex | 8479 89 97 | Unità di deasfaltazione con solvente |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di produzione dello zolfo |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di alchilazione e rigenerazione con acido solforico |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di cracking termico |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di transalchilazione<br>[del toluene e degli aromatici pesanti] |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Riduttori di viscosità (visbreaker) |
-| ex | 8419 89 98 <br>o <br>8419 89 10 | Unità di idrocracking con gasolio sottovuoto |
+| ex | 8414.1090 | Pompe criogeniche nel trattamento del GNL |
 | ex | 8418 69 | Unità di processo per il raffreddamento del gas nel trattamento del GNL |
+| ex | 8419 40 | Unità di distillazione del greggio (CDU) a vuoto atmosferico |
 | ex | 8419 40 | Unità di processo per la separazione e il frazionamento degli idrocarburi nel trattamento del GNL |
-| ex | 8419 60 | Unità di processo per la liquefazione del gas naturale |
 | ex | 8419 50 | Camera fredda (cold box) nel trattamento del GNL |
-| ex | 8419 50 20 | Scambiatori criogenici nel trattamento del GNL |
-| ex | 8414 10 90 | Pompe criogeniche nel trattamento del GNL |
+| ex | 8419 50 | Scambiatori criogenici nel trattamento del GNL |
+| ex | 8414 60 | Unità di processo per la liquefazione del gas naturale |
+| ex | 8419 60, 8419 89, 8421 39 | Tecnologia di recupero e purificazione dell’idrogeno |
+| ex | 8419 60, 8419 89, 8421 39 | Tecnologia di trattamento dei gas di raffineria e di recupero dello zolfo (comprese le unità di lavaggio con ammine, le unità di recupero dello zolfo, le unità di trattamento dei gas di coda) |
+| ex | 8419 89 | Apparecchi e dispositivi di raffreddamento a ritorno d’acqua, nei quali lo scambio termico non si effettua attraverso una parete, progettati per essere utilizzati con la tecnologia di cui al presente allegato |
+| ex | 8419 89 | Unità di alchilazione e isomerizzazione |
+| ex | 8419 89 | Unità di produzione di idrocarburi aromatici |
+| ex | 8419 89 | Unità di reforming / cracking catalitico |
+| ex | 8419 89 | Apparecchi per coking ritardato |
+| ex | 8419 89 | Unità di cokefazione flessibile |
+| ex | 8419 89 | Reattori di idrocracking |
+| ex | 8419 89 | Contenitori di reattori di idrocracking |
+| ex | 8419 89 | Tecnologia per la generazione di idrogeno |
+| ex | 8419 89 | Tecnologia/unità di idrotrattamento |
+| ex | 8419 89 | Unità di isomerizzazione della nafta |
+| ex | 8419 89 | Unità di polimerizzazione |
+| ex | 8419 89 | Unità di produzione dello zolfo |
+| ex | 8419 89 | Unità di alchilazione e rigenerazione con acido solforico |
+| ex | 8419 89 | Unità di cracking termico |
+| ex | 8419 89 | Unità di transalchilazione [del toluene e degli aromatici pesanti] |
+| ex | 8419 89 | Riduttori di viscosità (visbreaker) |
+| ex | 8419 89 | Unità di idrocracking con gasolio sottovuoto |
+| ex | 8479 89 | Unità di deasfaltazione con solvente |
 
 Allegato 5
 
@@ -1819,7 +1820,7 @@ Allegato 25
 [^48]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^49]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
 [^50]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^51]: In vigore dal 29 lug. 2022 (RU 2022 260)
+[^51]: In vigore dal 29 lug. 2022 (RU 2022 260).
 [^52]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
 [^53]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
 [^54]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
@@ -1856,8 +1857,8 @@ Allegato 25
 [^85]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^86]: RS 0.422.10
 [^87]: RS 0.424.10
-[^88]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^89]: Abrogato n. I dell’O del 29 giu. 2022, con effetto dal 29 giu. 2022 alle ore 18.00, al 31 lug. 2022 (RU 2022 381).
+[^88]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, il cpv. 2 entra in vigore il 29 mag. 2022 (RU 2022 260).
+[^89]: Abrogato temporanemente dal n. I dell’O del 29 giu. 2022, con effetto dal 29 giu. 2022 alle ore 18.00 al 31 lug. 2022 (RU 2022 381).
 [^90]: Introdotta dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
 [^91]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
 [^92]: RS 142.204
@@ -1889,15 +1890,15 @@ Allegato 25
 [^118]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
 [^119]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
 [^120]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^121]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^122]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^123]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^124]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^125]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^126]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^127]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^128]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^129]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^130]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^131]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^132]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^121]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^122]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^123]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^124]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^125]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^126]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^127]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^128]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^129]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^130]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^131]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^132]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
