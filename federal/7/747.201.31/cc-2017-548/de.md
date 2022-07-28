@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/548"
 title: "Ausführungsbestimmungen des UVEK vom 28. August 2017 zur Verordnung über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (AB-VASm)"
 short: "AB-VASm"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/548/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2017-548-20200401-de-xml-1.xml"
+version: "2022-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/548/20220729/de/xml/fedlex-data-admin-ch-eli-cc-2017-548-20220729-de-xml-8.xml"
 format: "akn"
 ---
 
 747.201.31
 
-Ausführungsbestimmungen des UVEK<br>zur Verordnung über die Anforderungen<br>an Schiffsmotoren auf schweizerischen Gewässern
+Ausführungsbestimmungen des UVEK<br>zur Verordnung über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern
 
 (AB-VASm)
 
-vom 28. August 2017 (Stand am 1. April 2020)
+vom 28. August 2017 (Stand am 29. Juli 2022)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
-gestützt auf Artikel 18 Absatz 1 der Verordnung vom 14. Oktober 2015[^1] über <br>die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (VASm),
+gestützt auf Artikel 18 Absatz 1 der Verordnung vom 14. Oktober 2015[^1] über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (VASm),
 
 verordnet:
 
@@ -41,11 +41,11 @@ In diesen Ausführungsbestimmungen bedeuten:
 
 # 2. Abschnitt: Abgasnachuntersuchung, periodische Kontrolle der Partikelfilter‑Systeme und Abgasnachkontrolle
 
-###### Art. 3[^3] Pflicht zur Abgasnachuntersuchung und zur Kontrolle an Motoren mit Partikelfilter-System
+###### Art. 3[^3] Pflicht zur Abgasnachuntersuchung und zur Kontrolle an Motoren mit Partikelfilter‑System
 
 An Motoren und Abgasnachbehandlungssystemen von zugelassenen Schiffen sind in regelmässigen Zeitabständen Abgasnachuntersuchungen und Kontrollen durchzuführen.
 
-###### Art. 4 Umfang der Abgasnachuntersuchung an Fremdzündungs- und Selbstzündungsmotoren und deren Abgasnachbehandlungs-systemen[^4]
+###### Art. 4 Umfang der Abgasnachuntersuchung an Fremdzündungs- und Selbstzündungsmotoren und deren Abgasnachbehandlungssystemen[^4]
 
 <sup>1</sup> Der Mindestumfang der Abgasnachuntersuchung an Fremdzündungs- und Selbstzündungsmotoren und deren Abgasnachbehandlungssystemen richtet sich nach den Vorgaben in Anhang 1 Ziffer 6. Sofern vom Hersteller zur Gewährleistung einer einwandfreien Wartung zusätzliche oder abweichende Vorgaben über den Umfang und die Periodizität der Abgasnachuntersuchung vorliegen, sind diese zu berücksichtigen.[^5]
 
@@ -65,7 +65,7 @@ Im Rahmen der Kontrolle der Partikelfilter-Systeme ist hinter allen Partikelfilt
 
 Die Messung der Partikelanzahl ist mit Messmitteln für Nanopartikel aus Verbrennungsmotoren durchzuführen, die den Anforderungen der Messmittelverordnung vom 15. Februar 2006[^7] (MessMV) und der Verordnung des EJPD vom 19. März 2006[^8] über Abgasmessmittel für Verbrennungsmotoren (VAMV) genügen.
 
-###### Art. 8 Fristen für die Abgasnachuntersuchung und die Kontrolle der Partikelfilter-Systeme
+###### Art. 8 Fristen für die Abgasnachuntersuchung und die Kontrolle der Partikelfilter‑Systeme
 
 <sup>1</sup>
 
@@ -88,9 +88,9 @@ Die Fristen für die Abgasnachuntersuchung und die Kontrolle der Partikelfilter-
 
 <sup>4</sup> Für die Abgasmessung im Rahmen der Abgasnachkontrollen dürfen nur Messmittel für Gasgemischanteile verwendet werden, die den Anforderungen der MessMV[^10] und der VAMV[^11] genügen.
 
-# 3. Abschnitt: Durchführung der Abgasnachuntersuchung und der periodischen Kontrolle der Partikelfilter-Systeme
+# 3. Abschnitt: Durchführung der Abgasnachuntersuchung und der periodischen Kontrolle der Partikelfilter‑Systeme
 
-###### Art. 10 Voraussetzungen für die Durchführung von Abgasnachuntersuchungen und periodischen Kontrollen der Partikelfilter-Systeme
+###### Art. 10 Voraussetzungen für die Durchführung von Abgasnachuntersuchungen und periodischen Kontrollen der Partikelfilter‑Systeme
 
 <sup>1</sup> Abgasnachuntersuchungen und periodische Kontrollen der Partikelfiltersysteme dürfen nur von Personen und Betrieben vorgenommen werden, die von der zuständigen Behörde dafür zugelassen sind.
 
@@ -106,7 +106,7 @@ Die notwendigen Kenntnisse nach Absatz 2 gelten als vorhanden, wenn die für die
 - d. den Nachweis, dass sie im Rahmen einer Berufsausbildung Kenntnisse der Verbrennungsmotoren erworben hat und bei einer von der zuständigen Behörde anerkannten Fachorganisation einen Kurs für die Abgaswartung von Schiffsmotoren erfolgreich absolviert hat;
 - e. den Nachweis, dass sie bei einer von der zuständigen Behörde anerkannten Fachorganisation eine Schulung über Kenntnisse der Verbrennungsmotoren und über die Abgaswartung von Schiffsmotoren erfolgreich absolviert hat.
 
-###### Art. 11 Zulassung zur Durchführung von Abgasnachuntersuchungen oder zu periodischen Kontrollen von Partikelfilter-Systemen
+###### Art. 11 Zulassung zur Durchführung von Abgasnachuntersuchungen oder zu periodischen Kontrollen von Partikelfilter‑Systemen
 
 <sup>1</sup> Ist eine Person oder ein Betrieb an der Durchführung von Abgasnachuntersuchungen oder periodischen Kontrollen der Partikelfilter-Systeme interessiert, so hat sie oder er die Angaben im Antragsformular nach Anhang 2 zu bestätigen und den Antrag an die zuständige Behörde zu senden. Zuständig ist die Behörde des Kantons, in dem sich der Betrieb befindet. Die zuständige Behörde entscheidet über den Antrag. Sie kann Kontrollen durchführen.
 
@@ -128,7 +128,7 @@ Das Abgaswartungsdokument ist vom Hersteller eines Motors oder von der Inhaberin
 
 ###### Art. 14 Vorweisen des Abgaswartungsdokuments
 
-<sup>1</sup> Die Eigentümerin, der Eigentümer, die Halterin oder der Halter eines Schiffes muss für Motoren und Partikelfilter-Systeme, die in Betrieb sind, ein Abgaswartungsdokument vorweisen können. Davon ausgenommen sind Motoren, die nach Artikel 3 Absatz 2 von der Abgasnachuntersuchung befreit sind.
+<sup>1</sup> Die Eigentümerin, der Eigentümer, die Halterin oder der Halter eines Schiffes muss für Motoren und Partikelfilter-Systeme, die in Betrieb sind, ein Abgaswartungsdokument vorweisen können.[^12]
 
 <sup>2</sup> Das Abgaswartungsdokument ist der zuständigen Behörde bei der Inbetriebnahme eines Motors, der der Abgasnachuntersuchung oder der Kontrolle des Partikelfilter-Systems unterliegt, vorzuweisen.
 
@@ -152,7 +152,7 @@ Fehlt das Abgaswartungsdokument oder ist dessen Gültigkeit verfallen, so hat di
 
 ###### Art. 18 Aufhebung eines anderen Erlasses
 
-Die Ausführungsbestimmungen des UVEK vom 9. Januar 2009[^12] zur Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern werden aufgehoben.
+Die Ausführungsbestimmungen des UVEK vom 9. Januar 2009[^13] zur Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern werden aufgehoben.
 
 ###### Art. 19 Übergangsbestimmungen
 
@@ -193,8 +193,8 @@ Das Abgaswartungsdokument muss die folgenden Rubriken und Angaben (Mindestanford
   - – Motormarke
   - – Motortyp (Modell)
   - – Motornummer
-  - – Prüfnummer der Abgastypengenehmigung, Nummer der Bestätigung über die Konformität des Motors mit den Anforderungen gemäss der Richtlinie 2013/53/EU[^13] oder des Abgastypengenehmigungszertifikates
-  - – Bereich der maximalen Drehzahl nach «ISO 3046, 2009-12, Hubkolben-Verbrennungsmotoren – Anforderungen – Teil 4: Drehzahlregelung» oder «EN 8665, 2006-12, Kleine Wasserfahrzeuge – Schiffsantriebs-Hubkolben-Verbrennungsmotoren – Leistungsmessungen und Leistungsangaben (ISO 8665:2006)»[^14]
+  - – Prüfnummer der Abgastypengenehmigung, Nummer der Bestätigung über die Konformität des Motors mit den Anforderungen gemäss der Richtlinie 2013/53/EU[^14] oder des Abgastypengenehmigungszertifikates
+  - – Bereich der maximalen Drehzahl nach «ISO 3046, 2009-12, Hubkolben-Verbrennungsmotoren – Anforderungen – Teil 4: Drehzahlregelung» oder «EN 8665, 2006‑12, Kleine Wasserfahrzeuge – Schiffsantriebs-Hubkolben-Verbrennungsmotoren – Leistungsmessungen und Leistungsangaben (ISO 8665:2006)»[^15]
   - – Lehrlaufdrehzahlbereich in min<sup>-1</sup>
 - 6. *Auszuführende Arbeiten und Kontrollen bei der Abgasnachuntersuchung*
 - 6.1 *Fremdzündungsmotoren*
@@ -243,7 +243,7 @@ Wenn Ihr Betrieb die genannten Anforderungen erfüllt und Sie Abgasnachuntersuch
 
 Besondere Bemerkungen:
 
-Unser Betrieb erfüllt die oben aufgeführten Bedingungen und beantragt, gemäss Artikel 13 der Verordnung vom 14. Oktober 2015[^15] über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (VASm) folgende Wartungen bzw. Kontrollen durchführen zu können:
+Unser Betrieb erfüllt die oben aufgeführten Bedingungen und beantragt, gemäss Artikel 13 der Verordnung vom 14. Oktober 2015[^16] über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (VASm) folgende Wartungen bzw. Kontrollen durchführen zu können:
 
 - ◻ Abgasnachuntersuchungen von Fremdzündungsmotoren
 - ◻ Abgasnachuntersuchungen von Selbstzündungsmotoren
@@ -267,7 +267,8 @@ Unser Betrieb erfüllt die oben aufgeführten Bedingungen und beantragt, gemäss
 [^9]: Fassung gemäss Ziff. I der V des UVEK vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 723).
 [^10]: SR 941.210
 [^11]: SR 941.242
-[^12]: [AS 2009 387]
-[^13]: Richtlinie 2013/53/EU des Europäischen Parlamentes und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG, ABl. L 354 vom 28.12.2013, S. 90.
-[^14]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^15]: SR 747.201.3
+[^12]: Fassung gemäss Ziff. I der V des UVEK vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 723). Berichtigung vom 29. Juli 2022 (AS 2022 431).
+[^13]: [AS 2009 387]
+[^14]: Richtlinie 2013/53/EU des Europäischen Parlamentes und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG, ABl. L 354 vom 28.12.2013, S. 90.
+[^15]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: SR 747.201.3

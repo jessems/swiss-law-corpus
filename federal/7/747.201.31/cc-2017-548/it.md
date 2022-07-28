@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/548"
 title: "Disposizioni esecutive del DATEC del 28 agosto 2017 dell'ordinanza sui requisiti per i motori di battelli nelle acque svizzere (DE-OMBat)"
 short: "DE-OMBat"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/548/20200401/it/xml/fedlex-data-admin-ch-eli-cc-2017-548-20200401-it-xml-1.xml"
+version: "2022-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/548/20220729/it/xml/fedlex-data-admin-ch-eli-cc-2017-548-20220729-it-xml-8.xml"
 format: "akn"
 ---
 
 747.201.31
 
-Disposizioni esecutive del DATEC<br>dell’ordinanza sui requisiti per i motori di battelli<br>nelle acque svizzere
+Disposizioni esecutive del DATEC <br>dell’ordinanza sui requisiti per i motori di battelli nelle acque svizzere
 
 (DE-OMBat)
 
-del 28 agosto 2017 (Stato 1° aprile 2020)
+del 28 agosto 2017 (Stato 29 luglio 2022)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
-visto l’articolo 18 capoverso 1 dell’ordinanza del 14 ottobre 2015[^1] sui requisiti <br>per i motori di battelli nelle acque svizzere (OMBat),
+visto l’articolo 18 capoverso 1 dell’ordinanza del 14 ottobre 2015[^1] sui requisiti per i motori di battelli nelle acque svizzere (OMBat),
 
 ordina:
 
@@ -45,7 +45,7 @@ A sensi delle presenti disposizioni esecutive valgono le seguenti definizioni:
 
 I motori e i sistemi di post-trattamento dei gas di scarico di battelli immatricolati devono essere sottoposti, a intervalli regolari, ai controlli periodici dei gas di scarico e ad altri controlli.
 
-###### Art. 4 Portata del controllo periodico dei gas di scarico dei motori ad accensione comandata e ad accensione per compressione nonché dei sistemi di post-trattamento dei gas di scarico di tali motori[^4]
+###### Art. 4 Portata del controllo periodico dei gas di scarico dei motori ad accensione comandata e ad accensione per compressione nonché dei sistemi di post‑trattamento dei gas di scarico di tali motori[^4]
 
 <sup>1</sup> La portata minima dei controlli periodici dei gas di scarico sui motori ad accensione comandata e ad accensione per compressione nonché sui sistemi di post-trattamento dei gas di scarico di tali motori è retta dalle disposizioni di cui all’allegato 1 numero 6. Vanno osservate, per garantire una manutenzione ineccepibile, eventuali disposizioni supplementari o derogatorie del fabbricante riguardo alla portata e alla periodicità di tali controlli.[^5]
 
@@ -53,7 +53,7 @@ I motori e i sistemi di post-trattamento dei gas di scarico di battelli immatric
 
 ###### Art. 5 Controllo dei sistemi di filtri antiparticolato
 
-- [tab] Durante il controllo dei sistemi di filtri antiparticolato deve essere misurato il numero di particelle alla fine di tutti i sistemi di filtri antiparticolato, se presenti. Nel quadro di queste misurazioni non deve essere superato il valore limite di 2,5×10<sup>5</sup> particelle/cm<sup>3</sup> (= 250 000 particelle/cm<sup>3</sup>) conformemente all’articolo 15 capoverso 1 OMBat. La misurazione del numero di particelle si effettua secondo la procedura stabilita nell’Allegato A5 della direttiva dell’Ufficio federale dell’ambiente sulle misure funzionali e tecniche per la limitazione delle emissioni di inquinanti atmosferici dai cantieri (Direttiva aria cantieri); edizione completata, stato febbraio 2016[^6].
+Durante il controllo dei sistemi di filtri antiparticolato deve essere misurato il numero di particelle alla fine di tutti i sistemi di filtri antiparticolato, se presenti. Nel quadro di queste misurazioni non deve essere superato il valore limite di 2,5×10<sup>5</sup> particelle/cm<sup>3</sup> (= 250 000 particelle/cm<sup>3</sup>) conformemente all’articolo 15 capoverso 1 OMBat. La misurazione del numero di particelle si effettua secondo la procedura stabilita nell’Allegato A5 della direttiva dell’Ufficio federale dell’ambiente sulle misure funzionali e tecniche per la limitazione delle emissioni di inquinanti atmosferici dai cantieri (Direttiva aria cantieri); edizione completata, stato febbraio 2016[^6].
 
 ###### Art. 6 Conferma del controllo periodico dei gas di scarico e del numero di particelle
 
@@ -128,7 +128,7 @@ Il documento sulla manutenzione deve essere rilasciato e firmato dal fabbricante
 
 ###### Art. 14 Esibizione del documento sulla manutenzione
 
-<sup>1</sup> Il proprietario o il detentore di un battello deve poter esibire il documento sulla manutenzione per i motori e i sistemi di filtri antiparticolato in servizio. Fanno eccezione i motori esenti dal controllo periodico dei gas di scarico secondo l’articolo 3 capoverso 2.
+<sup>1</sup> Il proprietario o il detentore di un battello deve poter esibire il documento sulla manutenzione per i motori e i sistemi di filtri antiparticolato in servizio.[^12]
 
 <sup>2</sup> Il documento sulla manutenzione va esibito all’autorità competente in occasione della messa in servizio di un motore soggetto al controllo periodico dei gas di scarico o al controllo del sistema di filtri antiparticolato.
 
@@ -152,7 +152,7 @@ Nel caso in cui il documento sulla manutenzione manchi o sia scaduto, il proprie
 
 ###### Art. 18 Abrogazione di un altro atto normativo
 
-Le disposizioni esecutive del DATEC del 9 gennaio 2009[^12] dell’ordinanza sulle prescrizioni in materia di gas di scarico dei motori di battelli nelle acque svizzere sono abrogate.
+Le disposizioni esecutive del DATEC del 9 gennaio 2009[^13] dell’ordinanza sulle prescrizioni in materia di gas di scarico dei motori di battelli nelle acque svizzere sono abrogate.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -193,8 +193,8 @@ Il documento sulla manutenzione deve comprendere le voci e i dati (requisiti min
   - – Marca
   - – Tipo (modello)
   - – Numero
-  - – Numero di controllo dell’omologazione relativa ai gas di scarico, numero della conferma sulla conformità del motore ai requisiti di cui alla direttiva 2013/53/UE[^13] o al certificato dell’omologazione relativa ai gas di scarico
-  - – Fascia del numero massimo di giri secondo la norma «ISO 3046, 2009-12, Hubkolben-Verbrennungsmotoren – Anforderungen – Teil 4: Drehzahlregelung» oppure «EN 8665, 2006-12, Kleine Wasserfahrzeuge – Schiffsantriebs-Hubkolben-Verbrennungsmotoren – Leistungsmessungen und Leistungsangaben (ISO 8665:2006)»[^14]
+  - – Numero di controllo dell’omologazione relativa ai gas di scarico, numero della conferma sulla conformità del motore ai requisiti di cui alla direttiva 2013/53/UE[^14] o al certificato dell’omologazione relativa ai gas di scarico
+  - – Fascia del numero massimo di giri secondo la norma «ISO 3046, 2009-12, Hubkolben-Verbrennungsmotoren – Anforderungen – Teil 4: Drehzahlregelung» oppure «EN 8665, 2006‑12, Kleine Wasserfahrzeuge – Schiffsantriebs-Hubkolben-Verbrennungsmotoren – Leistungsmessungen und Leistungsangaben (ISO 8665:2006)»[^15]
   - – Numero di giri al minimo in min<sup>-1</sup>
 - 6. *Lavori e controlli da eseguire nell’ambito del controllo periodico dei gas di scarico*
 - 6.1 *Motori ad accensione comandata*
@@ -243,7 +243,7 @@ Se l’azienda che intende effettuare il servizio di controllo periodico dei gas
 
 Osservazioni particolari:
 
-L’azienda soddisfa le condizioni summenzionate e chiede pertanto di poter eseguire i seguenti controlli e manutenzioni ai sensi dell’articolo 13 dell’ordinanza del 14 ottobre 2015[^15] sui requisiti per i motori di battelli nelle acque svizzere (OMBat):
+L’azienda soddisfa le condizioni summenzionate e chiede pertanto di poter eseguire i seguenti controlli e manutenzioni ai sensi dell’articolo 13 dell’ordinanza del 14 ottobre 2015[^16] sui requisiti per i motori di battelli nelle acque svizzere (OMBat):
 
 - ◻ controlli periodici dei gas di scarico di motori ad accensione comandata
 - ◻ controlli periodici dei gas di scarico di motori ad accensione per compressione
@@ -253,7 +253,7 @@ L’azienda soddisfa le condizioni summenzionate e chiede pertanto di poter eseg
 |---|---|
 | Indirizzo: |  |
 | NPA/Luogo: |  |
-| Tel. : |  |
+| Tel.: |  |
 |  | Firma e timbro |
 
 [^1]: RS 747.201.3
@@ -267,7 +267,8 @@ L’azienda soddisfa le condizioni summenzionate e chiede pertanto di poter eseg
 [^9]: Nuovo testo giusta il n. I dell’O del DATEC del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 723).
 [^10]: RS 941.210
 [^11]: RS 941.242
-[^12]: [RU 2009 387]
-[^13]: Direttiva 2013/53/UE del Parlamento europeo e del Consiglio, del 20 novembre 2013, relativa alle imbarcazioni da diporto e alle moto d’acqua e che abroga la direttiva 94/25/CE, GU L 354 del 28.12.2013, pag. 90.
-[^14]: Le norme menzionate possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^15]: RS 747.201.3
+[^12]: Nuovo testo giusta il n. I dell’O del DATEC del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 723). Correzione del 29 lug. 2022 (RU 2022 431).
+[^13]: [RU 2009 387]
+[^14]: Direttiva 2013/53/UE del Parlamento europeo e del Consiglio, del 20 novembre 2013, relativa alle imbarcazioni da diporto e alle moto d’acqua e che abroga la direttiva 94/25/CE, GU L 354 del 28.12.2013, pag. 90.
+[^15]: Le norme menzionate possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: RS 747.201.3
