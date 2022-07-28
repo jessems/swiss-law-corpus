@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/548"
 title: "Dispositions d'exécution du DETEC du 28 août 2017 de l'ordonnance sur les exigences applicables aux moteurs de bateaux dans les eaux suisses (DE-OMBat)"
 short: "DE-OMBat"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/548/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-548-20200401-fr-xml-1.xml"
+version: "2022-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/548/20220729/fr/xml/fedlex-data-admin-ch-eli-cc-2017-548-20220729-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Dispositions d’exécution du DETEC<br>de l’ordonnance sur les exigences appl
 
 (DE-OMBat)
 
-du 28 août 2017 (Etat le 1<sup>er</sup> avril 2020)
+du 28 août 2017 (État le 29 juillet 2022)
 
 Le Département fédéral de l’environnement, des transports, des communications et de l’énergie (DETEC),
 
@@ -45,7 +45,7 @@ Au sens des présentes dispositions d’exécution, on entend par:
 
 Les moteurs et les systèmes de post-traitement des gaz d’échappement de bateaux immatriculés doivent, à intervalles réguliers, faire l’objet de contrôles subséquents des gaz d’échappement et de contrôles des systèmes de filtres à particules.
 
-###### Art. 4 Étendue des contrôles subséquents des gaz d’échappement des moteurs à allumage commandé et à allumage par compression et de leurs systèmes de post-traitement des gaz d’échappement[^4]
+###### Art. 4 Étendue des contrôles subséquents des gaz d’échappement des moteurs à allumage commandé et à allumage par compression et de leurs systèmes de post‑traitement des gaz d’échappement[^4]
 
 <sup>1</sup> L’étendue minimale du contrôle subséquent des gaz d’échappement des moteurs à allumage commandé et à allumage par compression ainsi que de leurs systèmes de post-traitement des gaz d’échappement est régie par les prescriptions figurant à l’annexe 1, ch. 6. Si le fabricant a prévu des prescriptions supplémentaires ou différentes quant à l’étendue et à la périodicité du contrôle subséquent des gaz d’échappement afin de garantir un entretien irréprochable, il y a lieu d’en tenir compte.[^5]
 
@@ -128,7 +128,7 @@ Le fabricant du moteur ou le titulaire de l’homologation par type des gaz d’
 
 ###### Art. 14 Présentation de la fiche
 
-<sup>1</sup> Le propriétaire ou le détenteur du bateau doivent être en mesure de présenter la fiche relative aux moteurs et aux systèmes de filtres à particules en exploitation. Sont exceptés de cette obligation les moteurs exemptés du contrôle subséquent des gaz d’échappement en vertu de l’art. 3, al. 2.
+<sup>1</sup> Le propriétaire ou le détenteur du bateau doivent être en mesure de présenter la fiche relative aux moteurs et aux systèmes de filtres à particules en exploitation.[^12]
 
 <sup>2</sup> La fiche doit être présentée à l’autorité compétente lors de la mise en exploitation du moteur soumis au contrôle subséquent des gaz d’échappement ou au contrôle du système de filtres à particules.
 
@@ -152,7 +152,7 @@ Si la fiche manque ou si elle est périmée, le propriétaire ou le détenteur d
 
 ###### Art. 18 Abrogation d’un autre acte
 
-Les dispositions d’exécution de l’ordonnance du 9 janvier 2009 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses[^12] sont abrogées.
+Les dispositions d’exécution de l’ordonnance du 9 janvier 2009 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses[^13] sont abrogées.
 
 ###### Art. 19 Dispositions transitoires
 
@@ -193,8 +193,8 @@ La fiche d’entretien du système antipollution doit contenir, dans l’une des
   - – Marque
   - – Type (modèle)
   - – Numéro
-  - – Numéro de contrôle pour l’homologation par type des gaz d’échappement, numéro de l’attestation de la conformité du moteur aux exigences de la directive 2013/53/UE[^13] ou du certificat d’homologation par type des gaz d’échappement
-  - – Nombre de tours maximal selon les normes «ISO 3046, 2009-12, Moteurs alternatifs à combustion interne – Performances – Partie 4: Régulation de la vitesse» ou «EN 8665, 2006-12, Navires de plaisance – Moteurs et systèmes de propulsion marins – Mesurage et déclaration de la puissance (ISO 8665:2006)»[^14]
+  - – Numéro de contrôle pour l’homologation par type des gaz d’échappement, numéro de l’attestation de la conformité du moteur aux exigences de la directive 2013/53/UE[^14] ou du certificat d’homologation par type des gaz d’échappement
+  - – Nombre de tours maximal selon les normes «ISO 3046, 2009-12, Moteurs alternatifs à combustion interne – Performances – Partie 4: Régulation de la vitesse» ou «EN 8665, 2006-12, Navires de plaisance – Moteurs et systèmes de propulsion marins – Mesurage et déclaration de la puissance (ISO 8665:2006)»[^15]
   - – Nombre de tours au ralenti en min<sup>-1</sup>
 - 6. *Travaux et contrôles à effectuer lors du contrôle subséquent des gaz d’échappement*
 - 6.1 *Moteurs à allumage commandé*
@@ -243,7 +243,7 @@ Si votre entreprise remplit les conditions précitées et qu’elle entend effec
 
 Remarques:
 
-Notre entreprise remplit les conditions mentionnées ci-dessus et demande l’autorisation d’effectuer l’entretien et les contrôles suivants requis à l’art. 13 de l’ordonnance du 14 octobre 2015 sur les moteurs de bateaux (OMBat)[^15]:
+Notre entreprise remplit les conditions mentionnées ci-dessus et demande l’autorisation d’effectuer l’entretien et les contrôles suivants requis à l’art. 13 de l’ordonnance du 14 octobre 2015 sur les moteurs de bateaux (OMBat)[^16]:
 
 - ◻ contrôles subséquents des gaz d’échappement pour moteurs à allumage commandé
 - ◻ contrôles subséquents des gaz d’échappement pour moteurs à allumage par compression
@@ -261,13 +261,14 @@ Notre entreprise remplit les conditions mentionnées ci-dessus et demande l’au
 [^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 723).
 [^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 723).
 [^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 723).
-[^6]: Téléchargeable sous: www.bafu.admin.ch > Publications, médias > Publications > Air
+[^6]: Téléchargeable sous: www.bafu.admin.ch > Publications, médias > Publications > Air.
 [^7]: RS 941.210
 [^8]: RS 941.242
 [^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 723).
 [^10]: RS 941.210
 [^11]: RS 941.242
-[^12]: [RO 2009 387]
-[^13]: Directive 2013/53/UE du Parlement européen et du Conseil du 20 novembre 2013 relative aux bateaux de plaisance et aux véhicules nautiques à moteur et abrogeant la directive 94/25/CE, JO L 354 du 28.12.2013, p. 90.
-[^14]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch
-[^15]: RS 747.223
+[^12]: Nouvelle teneur selon le ch. I de l’O du DETEC du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 723). Erratum du 29 juil. 2022 (RO 2022 431).
+[^13]: [RO 2009 387]
+[^14]: Directive 2013/53/UE du Parlement européen et du Conseil du 20 novembre 2013 relative aux bateaux de plaisance et aux véhicules nautiques à moteur et abrogeant la directive 94/25/CE, JO L 354 du 28.12.2013, p. 90.
+[^15]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^16]: RS 747.201.3
