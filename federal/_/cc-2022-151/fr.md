@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2022-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220629/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220629-fr-xml-2.xml"
+version: "2022-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220729/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220729-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (Etat le 29 juin 2022)
+du 4 mars 2022 (Etat le 29 juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -438,7 +438,7 @@ L’aide à l’émission, le négoce, ou la prestation de services d’investis
 
 ###### Art. 19 Interdiction d’octroi de prêts
 
-<sup>1</sup> L’octroi direct ou indirect de prêts dont l’échéance est supérieure à 30 jours est interdit lorsque le bénéficiaire est visé à l’art. 18, al. 1 ou 3, après le 12 novembre 2014 et jusqu’au 5 mars 2022;
+<sup>1</sup> L’octroi direct ou indirect de prêts dont l’échéance est supérieure à 30 jours est interdit lorsque le bénéficiaire est visé à l’art. 18, al. 1 ou 3, après le 12 novembre 2014 et jusqu’au 5 mars 2022.
 
 <sup>2</sup> L’octroi direct ou indirect de prêts est interdit lorsque le bénéficiaire est visé à l’art. 18 al. 1 à 3, après le 5 mars 2022
 
@@ -831,37 +831,38 @@ Annexe 4
 
 (art. 10, al. 1 et 4)
 
-# Biens destinés au raffinage de pétrole et à la liquéfaction <br>du gaz naturel
+# Biens destinés au raffinage de pétrole et à la liquéfaction du gaz naturel
 
 |  | N<sup>o</sup> du tarif | Désignation |
 |---|---|---|
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités d’alkylation et d’isomérisation |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de production d’hydrocarbures aromatiques |
-| ex | 8419 40 00 | Unités de distillation atmosphérique-sous vide de pétrole brut (CDU) |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de reformage/craquage catalytique |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de cokéfaction retardée |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de flexicokéfaction |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Réacteurs d’hydrocraquage |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Cuves de réacteur d’hydrocraquage |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Technologies de production d’hydrogène |
-| ex | 8421 39 15, 8421 39 25, 8421 39 35, 8421 39 85, 8419 60 00, 8419 89 98 <br>ou <br>8419 89 10 | Technologies de récupération et de purification de l’hydrogène |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Technologies/unités d’hydrotraitement |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités d’isomérisation du naphta |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de polymérisation |
-| ex | 8419 89 10, 8419 89 98, 8421 39 35, 8421 39 85 <br>ou <br>8419 60 00 | Technologies de traitement des gaz de raffinerie et de récupération du soufre (y compris les unités d’épuration des amines, les unités de récupération du soufre, les unités de traitement des gaz résiduaires) |
-| ex | 8479 89 97 | Unités de désasphaltage au solvant |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de production de soufre |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités d’alkylation et de régénération de l’acide sulfurique |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de craquage thermique |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de transalkylation [toluène et hydrocarbures aromatiques lourds] |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités de viscoréduction |
-| ex | 8419 89 98 <br>ou <br>8419 89 10 | Unités d’hydrocraquage de gazole sous vide |
+| ex | 8414.1090 | Pompes cryogéniques dans le traitement du GNL |
 | ex | 8418 69 | Unités de traitement pour le refroidissement des gaz dans le traitement du GNL |
+| ex | 8419 40 | Unités de distillation atmosphérique-sous vide de pétrole brut (CDU) |
 | ex | 8419 40 | Unités de traitement pour la séparation et le fractionnement des hydrocarbures dans le traitement du GNL |
-| ex | 8419 60 | Unités de traitement pour la liquéfaction du gaz naturel |
 | ex | 8419 50 | Boîtes froides dans le traitement du GNL |
-| ex | 8419 50 20 | Échangeurs cryogéniques dans le traitement du GNL |
-| ex | 8414 10 90 | Pompes cryogéniques dans le traitement du GNL |
+| ex | 8419 50 | Échangeurs cryogéniques dans le traitement du GNL |
+| ex | 8419 60 | Unités de traitement pour la liquéfaction du gaz naturel |
+| ex | 8419 60, 8419 89, 8421 39 | Technologies de récupération et de purification de l’hydrogène |
+| ex | 8419 60, 8419 89, 8421 39 | Technologies de traitement des gaz de raffinerie et de récupération du soufre (y compris les unités d’épuration des amines, les unités de récupération du soufre, les unités de traitement des gaz résiduaires) |
+| ex | 8419 89 | Appareils et dispositifs de refroidissement par retour d’eau, dans lesquels l’échange thermique ne s’effectue pas à travers une paroi, conçus pour être utilisés avec les technologies énumérées dans la présente annexe. |
+| ex | 8419 89 | Unités d’alkylation et d’isomérisation |
+| ex | 8419 89 | Unités de production d’hydrocarbures aromatiques |
+| ex | 8419 89 | Unités de reformage/craquage catalytique |
+| ex | 8419 89 | Unités de cokéfaction retardée |
+| ex | 8419 89 | Unités de flexicokéfaction |
+| ex | 8419 89 | Réacteurs d’hydrocraquage |
+| ex | 8419 89 | Cuves de réacteur d’hydrocraquage |
+| ex | 8419 89 | Technologies de production d’hydrogène |
+| ex | 8419 89 | Technologies/unités d’hydrotraitement |
+| ex | 8419 89 | Unités d’isomérisation du naphta |
+| ex | 8419 89 | Unités de polymérisation |
+| ex | 8419 89 | Unités de production de soufre |
+| ex | 8419 89 | Unités d’alkylation et de régénération de l’acide sulfurique |
+| ex | 8419 89 | Unités de craquage thermique |
+| ex | 8419 89 | Unités de transalkylation [toluène et hydrocarbures aromatiques lourds] |
+| ex | 8419 89 | Unités de viscoréduction |
+| ex | 8419 89 | Unités d’hydrocraquage de gazole sous vide |
+| ex | 8479 89 | Unités de désasphaltage au solvant |
 
 Annexe 5
 
@@ -1826,7 +1827,7 @@ Annexe 25
 [^48]: Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^51]: En vigueur à partir du 29 juil. 2022 (RO 2022 260).
+[^51]: En vigueur depuis le 29 juil. 2022 (RO 2022 260).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2022, en vigueur depuis le 25 mars 2022 à 23 heures (RO 2022 198).
 [^53]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2022, en vigueur depuis le 25 mars 2022 à 23 heures (RO 2022 198).
@@ -1864,7 +1865,7 @@ Annexe 25
 [^86]: RS 0.422.10
 [^87]: RS 0.424.10
 [^88]: Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
-[^89]: Abrogé par le ch. I de l’O du 29 juin 2022, avec effet du 29 juin 2022 à 18 heures jusqu’au 31 juil. 2022 (RO 2022 381).
+[^89]: Abrogé temporairement par le ch. I de l’O du 29 juin 2022, avec effet du 29 juin 2022 à 18 heures jusqu’au 31 juil. 2022 (RO 2022 381).
 [^90]: Introduite par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^91]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^92]: RS 142.204
@@ -1896,15 +1897,15 @@ Annexe 25
 [^118]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^119]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^120]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^121]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^122]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^123]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
-[^124]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^125]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^126]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^127]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^128]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^129]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^130]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^131]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^132]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions / Embargos > Sanctions de la Suisse.
+[^121]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^122]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^123]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^124]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^125]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^126]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^127]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^128]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^129]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^130]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^131]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^132]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
