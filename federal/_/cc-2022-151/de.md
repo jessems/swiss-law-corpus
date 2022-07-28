@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220629/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220629-de-xml-2.xml"
+version: "2022-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220729/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220729-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 29. Juni 2022)
+vom 4. März 2022 (Stand am 29. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -835,33 +835,34 @@ Anhang 4
 
 |  | Tarifnummer | Bezeichnung |
 |---|---|---|
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Alkylierungs- und Isomerisierungsanlagen |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Anlagen zur Herstellung von aromatischen Kohlenwasserstoffen |
-| ex | 8419 40 00 | Anlagen zur atmosphärischen und Vakuum-Rohöldestillation (CDU) |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Anlagen zum katalytischen Reformieren / Cracken |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Verzögerte Verkoker |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Flexicoking-Anlagen |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Hydrocracking-Reaktoren |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Hydrocracking-Reaktorbehälter |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Technologie zur Wasserstofferzeugung |
-| ex | 8421 39 15, 8421 39 25, 8421 39 35, 8421 39 85, 8419 60 00, 8419 89 98 <br>oder <br>8419 89 10 | Wasserstoffrückgewinnungs- und -reinigungstechnologie |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Hydrierungstechnologie/-anlagen |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Anlagen zur Naphtha-Isomerisierung |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Polymerisationsanlagen |
-| ex | 8419 89 10, 8419 89 98, 8421 39 35, 8421 39 85 <br>oder<br>8419 60 00 | Raffineriebrenngasbehandlungs- und Schwefelrückgewinnungstechnologie (einschliesslich Aminwäscheanlagen, Schwefelrückgewinnungsanlangen, Tailgas-Behandlungsanlagen) |
-| ex | 8479 89 97 | Solvententasphaltierungsanlagen |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Anlagen zur Schwefelerzeugung |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Anlagen zur Alkylierung und Regeneration von Schwefelsäure |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Thermische Crackanlagen |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Transalkylierungsanlagen [Toluol und schwere Aromaten] |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Viskositätsbrecher |
-| ex | 8419 89 98 <br>oder <br>8419 89 10 | Hydrocracker-Vakuumgasöl-Anlagen |
+| ex | 8414.1090 | Kryopumpen im LNG-Prozess |
 | ex | 8418 69 | Prozesseinheiten für die Kühlung des Gases im LNG-Prozess |
+| ex | 8419 40 | Anlagen zur atmosphärischen und Vakuum-Rohöldestillation (CDU) |
 | ex | 8419 40 | Prozesseinheiten für die Trennung und Fraktionierung der Kohlenwasserstoffe im LNG-Prozess |
-| ex | 8419 60 | Prozesseinheiten für die Verflüssigung von Erdgas |
 | ex | 8419 50 | Kaltkästen im LNG-Prozess |
-| ex | 8419 50 20 | Kryogene Austauscher im LNG-Prozess |
-| ex | 8414 10 90 | Kryopumpen im LNG-Prozess |
+| ex | 8419 50 | Kryogene Austauscher im LNG-Prozess |
+| ex | 8419 60 | Prozesseinheiten für die Verflüssigung von Erdgas |
+| ex | 8419 60, 8419 89, 8421 39 | Wasserstoffrückgewinnungs- und -reinigungstechnologie |
+| ex | 8419 60, 8419 89, 8421 39 | Raffineriebrenngasbehandlungs- und Schwefelrückgewinnungstechnologie (einschließlich Aminwäscheanlagen, Schwefelrückgewinnungsanlangen, Tailgas-Behandlungsanlagen) |
+| ex | 8419 89 | Kühltürme und ähnliche Anlagen zur direkten Kühlung (ohne Trennwand) durch rezirkulierendes Wasser, entwickelt für den Einsatz mit der in diesem Anhang genannten Technologie. |
+| ex | 8419 89 | Alkylierungs- und Isomerisierungsanlagen |
+| ex | 8419 89 | Anlagen zur Herstellung von aromatischen Kohlenwasserstoffen |
+| ex | 8419 89 | Anlagen zum katalytischen Reformieren / Cracken |
+| ex | 8419 89 | Verzögerte Verkoker |
+| ex | 8419 89 | Flexicoking-Anlagen |
+| ex | 8419 89 | Hydrocracking-Reaktoren |
+| ex | 8419 89 | Hydrocracking-Reaktorbehälter |
+| ex | 8419 89 | Technologie zur Wasserstofferzeugung |
+| ex | 8419 89 | Hydrierungstechnologie/-anlage |
+| ex | 8419 89 | Anlagen zur Naphtha-Isomerisierung |
+| ex | 8419 89 | Polymerisationsanlagen |
+| ex | 8419 89 | Anlagen zur Schwefelerzeugung |
+| ex | 8419 89 | Anlagen zur Alkylierung und Regeneration von Schwefelsäure |
+| ex | 8419 89 | Thermische Crackanlagen |
+| ex | 8419 89 | Transalkylierungsanlagen [Toluol und schwere Aromaten] |
+| ex | 8419 89 | Viskositätsbrecher |
+| ex | 8419 89 | Hydrocracker-Vakuumgasöl-Anlagen |
+| ex | 8479 89 | Solvententasphaltierungsanlagen |
 
 Anhang 5
 
@@ -1831,7 +1832,7 @@ Anhang 25
 [^49]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^50]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^51]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^52]: Tritt am 29. Juli 2022 in Kraft (AS 2022 260).
+[^52]: In Kraft seit 29. Juli 2022 (AS 2022 260).
 [^53]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
 [^54]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^55]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
@@ -1871,8 +1872,8 @@ Anhang 25
 [^89]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^90]: SR 0.422.10
 [^91]: SR 0.424.10
-[^92]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^93]: Aufgehoben durch Ziff. I der V vom 29. Juni 2022, mit Wirkung vom 29. Juni 2022 um 18.00 Uhr bis zum 31. Juli 2022 (AS 2022 381).
+[^92]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr, Abs. 2 seit 29. Mai 2022 (AS 2022 260).
+[^93]: Temporär aufgehoben durch Ziff. I der V vom 29. Juni 2022, mit Wirkung vom 29. Juni 2022 um 18.00 Uhr bis zum 31. Juli 2022 (AS 2022 381).
 [^94]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^95]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^96]: SR 142.204
@@ -1904,15 +1905,15 @@ Anhang 25
 [^122]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^123]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^124]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^125]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^126]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^127]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^128]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^129]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^130]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^131]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^132]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^133]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^134]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^135]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^136]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^125]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^126]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^127]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^128]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^129]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^130]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^131]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^132]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^133]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^134]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^135]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^136]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
