@@ -3,13 +3,13 @@ jurisdiction: "ZG"
 number: "131.2-A3"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 3)"
 lang: "de"
-version: "2015-07-11"
-source: "https://www.lexfind.ch/tolv/119055/de"
+version: "2022-07-30"
+source: "https://www.lexfind.ch/tolv/219738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21580"
 format: "pdf"
 ---
 
-Staatskanzlei, 25. Juni 2015
+Staatskanzlei, 7. Juli 2022 (Muster)
 
 Hier falzen!
 
@@ -30,76 +30,83 @@ max. 185 mm
 
 Wahlanleitung Majorz
 Wahl des Regierungsrats
-5. Oktober 2014
-7 Mandate
+2. Oktober 2022
+7 Sitze
 
 Gültig wählen
-– Ich trenne den Wahlzettel ab.
+– Ich trenne den Wahlzettel vom Wahlzettelbogen ab.
 – Ich darf den Wahlzettel nur handschriftlich ausfüllen.
 
 Hier falzen!
 
-– Ich darf auf dem Wahlzettel nur Namen der Kandidierenden vom Beiblatt aufführen.
-– Ich darf den Namen der gleichen Person nur einmal
-aufführen (kumulieren nicht erlaubt).
-– Ich darf maximal 7 Kandidierende vom Beiblatt auf den
-Wahlzettel übertragen.
+– Ich darf auf dem Wahlzettel nur Namen der kandidierenden Personen vom Beiblatt aufführen.
+– Ich darf den Wahlzettel ganz oder teilweise mit
+Namen von kandidierenden Personen ausfüllen.
+– Ich darf den Namen der gleichen kandidierenden Person nur einmal aufführen (kumulieren nicht erlaubt).
+– Ich darf auf dem Wahlzettel nur so viele Namen von
+kandidierenden Personen aufführen, wie zu wählen
+sind.
 Ich führe aus zähltechnischen Gründen zusätzlich zu den
-Namen der Kandidierenden auch ihre Nummer auf.
+Namen der kandidierenden Personen auch ihre jeweilige
+Nummer auf.
 
 Wahl des Regierungsrats
-5. Oktober 2014
-7 Mandate
-Nr. Kandidierende
+2. Oktober 2022
+7 Sitze
+Nr. Kandidierende Personen
 01	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen, bisher
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
 02	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen, bisher
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
 03	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen, bisher
-04	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen, bisher
-05 Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen, bisher
-06 Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen, bisher
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+04 Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+05 Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+06 Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
 07	
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen, bisher
-08 Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen
-09 Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen
-10 Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+08 Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+09 Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+10 Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
 
 Hier falzen!
 
 Wahlzettel
 Wahl des Regierungsrats
-5. Oktober 2014
-7 Mandate
+2. Oktober 2022
+7 Sitze
 Unbedingt beachten:
-– Diesen Wahlzettel abtrennen.
-– Diesen Wahlzettel handschriftlich ausfüllen.
-– Maximal 7 Kandidierende vom Beiblatt übertragen.
+– Wahlzettel abtrennen.
+– Wahlzettel handschriftlich ausfüllen.
+– Maximal 7 kandidierende Personen vom Beiblatt
+übertragen.
 7 Mitglieder des Regierungsrats
 Nr.
 
 Nachname, Vorname
+
+Nur Wahlzettel ins
+Stimmzettelkuver t oder
+in die Urne legen!
 
 Hier falzen!
