@@ -3,53 +3,54 @@ jurisdiction: "ZG"
 number: "131.2-A1"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 1)"
 lang: "de"
-version: "2015-07-11"
-source: "https://www.lexfind.ch/tolv/119043/de"
+version: "2022-07-30"
+source: "https://www.lexfind.ch/tolv/220611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21578"
 format: "pdf"
 ---
 
-Wahlanleitung Proporz
-
-Gemeinde Risch
-
-Wahl des Kantonsrats
-5. Oktober 2014
-Gültig wählen
-– Ich trenne den mir genehmen Wahlzettel ab.
-– Ich darf den Wahlzettel unverändert lassen oder ihn
-nur handschriftlich ändern.
-
-148 mm
-
 BGS 131.2-A1
-
-Staatskanzlei, 16. Juni 2015 (Variante Platzhalter)
+Staatskanzlei, 17. August 2022 (Muster)
 
 105 mm
 
+Wahlanleitung Proporz
+
+Wahl des Kantonsrats
+2. Oktober 2022
+
+Gemeinde Risch
+
+Risch
+
+Gültig wählen
+
+148 mm
+
+– Ich trenne den mir genehmen Wahlzettel ab.
+– Ich darf den Wahlzettel unverändert lassen oder ihn
+nur handschriftlich ändern.
 Vorgedruckter Wahlzettel (Liste)
-– Ich darf auf dem Wahlzettel Namen von Kandidatinnen oder
-Kandidaten streichen.
-– Ich darf den Namen der gleichen Kandidatin oder des
-gleichen Kandidaten maximal zweimal aufführen (kumulieren).
-– Ich darf den Namen von Kandidatinnen oder Kandidaten aus
-anderen vorgedruckten Wahlzetteln (Listen) eintragen (panaschieren).
-– Ich darf die Listenbezeichnung streichen oder durch eine
-andere ersetzen.
-– Ich darf auf dem Wahlzettel nur so viele Namen von Kandidatinnen
-oder Kandidaten aufführen, wie zu wählen sind.
+– Ich darf auf dem Wahlzettel Namen von kandidierenden Personen
+streichen.
+– Ich darf den Namen der gleichen kandidierenden Person maximal
+zweimal aufführen (kumulieren).
+– Ich darf den Namen von kandidierenden Personen aus anderen vorgedruckten Wahlzetteln (Listen) eintragen (panaschieren).
+– Ich darf die Listenbezeichnung streichen oder durch eine andere
+ersetzen.
+– Ich darf auf dem Wahlzettel nur so viele Namen von kandidierenden
+Personen aufführen, wie zu wählen sind.
 Leerer Wahlzettel
 – Ich darf den leeren Wahlzettel mit einer Listenbezeichnung
-versehen oder nicht.
+versehen.
 – Ich darf den leeren Wahlzettel ganz oder teilweise mit Namen von
-Kandidatinnen oder Kandidaten ausfüllen.
-– Ich darf den Namen der gleichen Kandidatin oder des gleichen
-Kandidaten maximal zweimal aufführen (kumulieren).
-– Ich kann auf dem Wahlzettel nur so viele Namen von Kandidatinnen
-oder Kandidaten aufführen, wie zu wählen sind.
+kandidierenden Personen ausfüllen.
+– Ich darf den Namen der gleichen kandidierenden Person maximal
+zweimal aufführen (kumulieren).
+– Ich kann auf dem Wahlzettel nur so viele Namen von kandidierenden
+Personen aufführen, wie zu wählen sind.
 Ich führe aus zähltechnischen Gründen zusätzlich zu den Namen der
-Kandidatinnen oder Kandidaten auch ihre Nummer auf.
+kandidierenden Personen auch ihre jeweilige Nummer auf.
 
 Gemeinde Risch
 
@@ -78,213 +79,258 @@ Wahlzettel
 Wahlzettel
 
 Wahl des Kantonsrats
-5. Oktober 2014
+2. Oktober 2022
 7 Mandate
 
 Wahl des Kantonsrats
-5. Oktober 2014
+2. Oktober 2022
 7 Mandate
 
 Wahl des Kantonsrats
-5. Oktober 2014
+2. Oktober 2022
 7 Mandate
 
 Wahl des Kantonsrats
-5. Oktober 2014
+2. Oktober 2022
 7 Mandate
 
 Wahl des Kantonsrats
-5. Oktober 2014
+2. Oktober 2022
 7 Mandate
 
 Wahl des Kantonsrats
-5. Oktober 2014
+2. Oktober 2022
 7 Mandate
 
 Wahl des Kantonsrats
-5. Oktober 2014
+2. Oktober 2022
 7 Mandate
 
-Liste 01: Vollständige Parteibezeichnung (Abkürzung)
+Liste 01: Partei 01
 
-Liste 02: Vollständige Parteibezeichnung (Abkürzung)
+Liste 02: Partei 02
 
-Liste 03: Vollständige Parteibezeichnung (Abkürzung)
+Liste 03: Partei 03
 
-Liste 04: Vollständige Parteibezeichnung (Abkürzung)
+Liste 04: Partei 04
 
-Liste 06: Vollständige Parteibezeichnung (Abkürzung)
+Liste 05: Partei 05
 
-Liste 07: Vollständige Parteibezeichnung (Abkürzung)
+Liste 06: Partei 06
 
-Listentitel:
+Listenbezeichnung:
 
 Kand.-Nr.
 
 01.01
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 02.01
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer, bisher oder leer
 
 03.01
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 04.01
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+05.01
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 06.01
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-07.01
+01.02
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-01.01
+02.02
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-02.01
+03.02
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
-
-03.01
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 04.02
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+05.02
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 06.02
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-07.01
+01.03
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-01.02
+02.03
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-02.02
+03.03
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-03.02
+04.03
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
-04.01
+05.03
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 06.03
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-07.02
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-01.02
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-02.02
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse (bisher)
-
-03.02
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-04.02
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-06.04
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-07.02
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-01.03
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-02.03
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-03.03
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-01.03
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-02.03
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
-
-03.03
-
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 01.04
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 02.04
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 03.04
 
-Nachname, Vorname, Jahrgang, Berufsbezeichnung,
-Wohnadresse
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+04.04
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+05.04
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+06.04
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+01.05
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+02.05
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+03.05
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+04.05
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+05.05
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+06.05
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+01.06
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+02.06
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+03.06
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+04.06
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+05.06
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+06.06
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+01.07
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+02.07
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+03.07
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+04.07
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+05.07
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
+
+06.07
+
+Nachname Vorname, Jahrgang, Berufsbezeichnung,
+Wohnadresse, bisher oder leer
 
 Hier falzen
 und perforieren!
