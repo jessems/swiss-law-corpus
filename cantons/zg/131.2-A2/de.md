@@ -3,13 +3,13 @@ jurisdiction: "ZG"
 number: "131.2-A2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 2)"
 lang: "de"
-version: "2015-07-11"
-source: "https://www.lexfind.ch/tolv/119050/de"
+version: "2022-07-30"
+source: "https://www.lexfind.ch/tolv/219737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21579"
 format: "pdf"
 ---
 
-Staatskanzlei, 25. Juni 2015
+Staatskanzlei, 11. Juli 2022 (Muster)
 
 Hier falzen!
 
@@ -26,62 +26,65 @@ BGS 131.2-A2
 
 Beiblatt
 
-max. 185 mm
+165 mm
 
 Wahlanleitung Majorz
+
 Wahl des Regierungsrats
-5. Oktober 2014
-1 Mandat
+2. Oktober 2022
+1 Sitz
+
+Wahl des Regierungsrats
+2. Oktober 2022
+1 Sitz
+
+Nr. Kandidierende Personen
 
 Gültig wählen
-– Ich trenne den Wahlzettel ab.
+
+02	
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+
+– Ich trenne den Wahlzettel vom Wahlzettelbogen ab.
 – Ich darf den Wahlzettel nur handschriftlich ausfüllen.
-
-Hier falzen!
-
 – Ich darf maximal 1 kandidierende Person vom Beiblatt
 auf den Wahlzettel übertragen.
-
-Wahl des Regierungsrats
-5. Oktober 2014
-1 Mandat
-Nr. Kandidierende
-01	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen
-02	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen
-03	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen
-04	
-Nachname, Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, ABC – Parteibezeichnung
-Ganzer Block maximum drei Zeilen
-
 Ich führe aus zähltechnischen Gründen zusätzlich zum
 Namen der kandidierenden Person auch ihre jeweilige
 Nummer auf.
 
-Hier falzen!
+01	
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+
+03	
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
+04	
+Nachname Vorname, Jahrgang , Berufsbezeichnung,
+Wohnadresse, Parteibezeichnung,
+Ganzer Block maximum drei Zeilen, bisher oder leer
 
 Wahlzettel
 Wahl des Regierungsrats
-5. Oktober 2014
-1 Mandat
+2. Oktober 2022
+1 Sitz
 Unbedingt beachten:
-– Diesen Wahlzettel abtrennen.
-– Diesen Wahlzettel handschriftlich ausfüllen.
-– Maximal 1 Kandidierende oder 1 Kandidierenden vom
-Beiblatt übertragen.
-
+– Wahlzettel abtrennen.
+– Wahlzettel handschriftlich ausfüllen.
+– Maximal 1 kandidierende Person vom Beiblatt
+übertragen.
 1 Mitglied des Regierungsrats
 Nr.
 
 Nachname, Vorname
+
+Nur Wahlzettel ins
+Stimmzettelkuvert oder
+in die Urne legen!
 
 Hier falzen!
