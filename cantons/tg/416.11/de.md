@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "416.11"
-title: "Verordnung des Regierungsrates zum Gesetz über Ausbildungsbeiträge"
+title: "Stipendienverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/214150/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/251440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18464"
 format: "pdf"
 ---
 
 416.11
 
-Verordnung des Regierungsrates zum Gesetz über
-Ausbildungsbeiträge * (Stipendienverordnung; StipV)
-vom 4. Dezember 1990 (Stand 1. August 2019)
+Stipendienverordnung * (StipV)
+vom 4. Dezember 1990 (Stand 1. August 2022)
 
 1. Voraussetzungen für Ausbildungsbeiträge
 § 1*
@@ -25,7 +24,7 @@ StipG1) besteht und sie ihre Ausbildung in der Schweiz absolvieren. *
 von Ausbildungsdarlehen ist nicht möglich. *
 § 2
 Zivilrechtlicher Wohnsitz als stipendienrechtlicher Wohnsitz *
-1 § 3 Abs. 2 StipG gilt auch für Bewerberinnen und Bewerber, die infolge Verheiratung finanziell unabhängig waren. *
+1 Der stipendienrechtliche Wohnsitz nach § 3 Abs. 2 StipG gilt auch für Bewerberinnen und Bewerber, die während zwei Jahren Kinder im eigenen Haushalt betreut haben. *
 2 Der stipendienrechtliche Wohnsitz nach § 3 Abs. 2 StipG bleibt bei einer Verlegung des zivilrechtlichen Wohnsitzes ausserhalb des Kantons solange massgebend,
 bis ausserkantonal ein stipendienrechtlicher Wohnsitz begründet ist. *
 3 Der stipendienrechtliche Wohnsitz nach § 3 Abs. 1 StipG liegt bei getrennt lebenden Eltern am zivilrechtlichen Wohnsitz jenes Elternteils, dem das Sorgerecht zugesprochen wurde. Beim gemeinsamen Sorgerecht liegt er am zivilrechtlichen Wohnsitz jenes Elternteils, der die Obhut zuletzt ausgeübt hat. Am Sitz der zuletzt zuständigen Kindes- und Erwachsenenschutzbehörde liegt er, wenn eine umfassende Beistandschaft vorlag und den Eltern das Sorgerecht ganz oder teilweise entzogen worden ist. *
@@ -81,15 +80,12 @@ sich mit einer Ausbildung gemäss Abs. 1 vergleichen lässt, namentlich eine sys
 
 StipV
 
-§ 6*
-
 416.11
+
+§ 6*
 Voraussetzung der Stipendienberechtigung von Zweitausbildungen
-
-Eine Zweitausbildung ist stipendienberechtigt, wenn die Erstausbildung der Bewerberin oder des Bewerbers aus gesundheitlichen Gründen oder wegen des Verschwindens von Berufsfeldern infolge dauerhafter Veränderungen in der Arbeitswelt nicht
+1 Eine Zweitausbildung ist stipendienberechtigt, wenn die Erstausbildung der Bewerberin oder des Bewerbers aus gesundheitlichen Gründen oder wegen des Verschwindens von Berufsfeldern infolge dauerhafter Veränderungen in der Arbeitswelt nicht
 mehr ökonomisch verwertet werden kann. *
-1
-
 § 7
 Dauer der Beitragsberechtigung
 1 Als übliche Ausbildungsdauer gilt die Zeitspanne, in der die überwiegende Mehrheit der Absolventinnen und Absolventen des betreffenden Ausbildungsganges
@@ -107,8 +103,8 @@ die anrechenbaren Ausbildungskosten und die vorausgesetzten Einnahmen einander
 gegenübergestellt werden. *
 2 Massgebend sind die Einkommens- und Vermögensverhältnisse zu Beginn des jeweiligen Studiensemesters. *
 3 Beiträge für ein bestimmtes Semester werden nur ausgerichtet, wenn das Gesuch
-spätestens bis zum 15. Mai für das Frühjahrssemester und spätestens bis zum 15.
-November für das Herbstsemester eingereicht wurde. *
+spätestens bis zum 15. Mai für das Frühjahrssemester und spätestens bis zum
+15. November für das Herbstsemester eingereicht wurde. *
 § 9*
 Anrechenbare Ausbildungskosten
 1 Die anrechenbaren Ausbildungskosten richten sich nach Anhang 1. *
@@ -131,23 +127,23 @@ auf den Kosten der günstigsten Ausbildungsvariante. *
 § 10 *
 Zumutbare Eigenleistungen
 1 Als zumutbare Eigenleistungen pro Jahr gelten:
-1. * bei Mittelschülerinnen und Mittelschülern in Erstausbildung Fr. 1'500;
+1. * bei Mittelschülerinnen und Mittelschülern in Erstausbildung Fr. 1'500
 2. * bei Absolventinnen und Absolventen der Vollzeitausbildung an Fachschulen,
 Fachhochschulen, Universitäten und Konservatorien Fr. 5'000, sofern sie kein
-Vollzeitpraktikum absolvieren;
+Vollzeitpraktikum absolvieren
 3. * bei allen übrigen Bewerberinnen und Bewerbern sowie Praktikantinnen und
-Praktikanten die effektiven Verdienstmöglichkeiten.
+Praktikanten die effektiven Verdienstmöglichkeiten
 2 … *
 3 Die vorausgesetzten pauschalierten Eigenleistungen können in Härtefällen herabgesetzt werden. *
 4 Für Bewerberinnen und Bewerber, die eine anerkannte, berufsbefähigende Ausbildung abgeschlossen haben und vor Aufnahme der neuen Ausbildung während mindestens zweier Jahre ein existenzsicherndes Erwerbseinkommen erzielt haben, erhöht sich die pauschalierte Eigenleistung um Fr. 1'000 pro Jahr. *
 § 10a * Weitere anrechenbare Einnahmen
 1 Zu den weiteren anrechenbaren Einnahmen gehören namentlich:
 1.
-Renten;
+Renten
 2.
-Ergänzungsleistungen, auf die ein gesetzlicher Anspruch besteht;
+Ergänzungsleistungen, auf die ein gesetzlicher Anspruch besteht
 3.
-Vermögenserträge.
+Vermögenserträge
 2 Bei Bewerberinnen und Bewerbern, die zu Hause wohnen, werden die ersten
 Fr. 6'000 der Rente nicht berücksichtigt. *
 § 11
@@ -157,9 +153,12 @@ wird durch die Anzahl der bevorstehenden Ausbildungsjahre geteilt und jährlich 
 gleichbleibender Betrag den Einnahmen zugeschlagen. *
 2 Die Freigrenze beträgt:
 1. * Fr. 20'000 für nicht verheiratete Bewerberinnen und Bewerber, bei denen ein
-Elternbeitrag nach § 12 Abs. 1 der Verordnung vorausgesetzt wird;
-2. * Fr. 30'000 für verheiratete Bewerberinnen und Bewerber ohne Kinder und für
-nicht verheiratete Bewerberinnen oder Bewerber, bei denen nur unter der Voraussetzung von § 7 Abs. 2 StipG und § 10 Abs. 4 ein Elternbeitrag vorausgesetzt wird;
+Elternbeitrag nach § 12 Abs. 1 der Verordnung vorausgesetzt wird
+2. * Fr. 40'000 für verheiratete Bewerberinnen und Bewerber ohne Kinder und für
+nicht verheiratete Bewerberinnen oder Bewerber, bei denen nur gemäss
+§ 7 Abs. 2 StipG und § 10 Abs. 4 ein Elternbeitrag vorausgesetzt wird
+3. * Fr. 10'000 zusätzlich für jedes Kind, sofern die Bewerberin oder der Bewerber
+für dessen Unterhalt aufzukommen hat
 
 4
 
@@ -167,12 +166,10 @@ StipV
 
 416.11
 
-3. *
-
-Fr. 10'000 zusätzlich für jedes Kind, sofern die Bewerberin oder der Bewerber
-für dessen Unterhalt aufzukommen hat.
-3 Bei aussergewöhnlichem Vermögenszuwachs während der Ausbildung wird der
+Bei aussergewöhnlichem Vermögenszuwachs während der Ausbildung wird der
 Betrag nach Abs. 1 für die restliche Ausbildungszeit unter Berücksichtigung des Zuwachses neu festgelegt. *
+3
+
 § 12 *
 Anrechenbares Einkommen für die Bemessung des Elternbeitrages *
 1 Der Elternbeitrag wird auf der Grundlage des anrechenbaren Einkommens der Familie festgesetzt. Das anrechenbare Einkommen geht vom Total der Einkünfte gemäss dem Veranlagungsprotokoll zur Staatssteuer aus. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100'000 übersteigenden Reinvermögens. *
@@ -184,42 +181,37 @@ fremdvermieteten Liegenschaften werden im anrechenbaren Einkommen nicht berücks
 2ter Hypothekarzinsen fremdvermieteter Liegenschaften werden maximal bis zu ihrem Nettoertrag vom Total der Einkünfte in Abzug gebracht. *
 2a … *
 3 Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares Einkommen
-zusammengerechnet. Von diesem Einkommen werden Fr. 30'000 in Abzug gebracht,
+zusammengerechnet. Von diesem Einkommen werden Fr. 40'000 in Abzug gebracht,
 sofern die Eltern örtlich getrennte Haushalte führen. Im Total der Einkünfte enthaltene Alimente dürfen nicht doppelt berücksichtigt werden. *
 3bis Für jedes vorschulpflichtige oder in der obligatorischen Schulpflicht stehende
-Kind wird das anrechenbare Einkommen um Fr. 4'000 reduziert. *
-3ter Bei Bewerberinnen und Bewerbern, welche die Voraussetzungen von § 10 Abs. 4
-erfüllen, wird das anrechenbare Einkommen um Fr. 50'000 reduziert. *
+Kind wird das anrechenbare Einkommen um Fr. 6'000 reduziert. *
+3ter Bei Bewerberinnen und Bewerbern, die die Voraussetzungen von § 10 Abs. 4 erfüllen, wird das anrechenbare Einkommen um Fr. 80'000 reduziert. *
 4–6 … *
 § 12a * Haushaltskosten für die Bemessung des Elternbeitrages *
 1 … *
 2 Als Haushaltskosten werden pauschal berücksichtigt: *
-1. * Ein Grundbedarf von Fr. 30'000;
-2. * Wohnungskosten von Fr. 26'800;
-3. * die auf dem anrechenbaren Einkommen anfallenden Steuern;
-4. * die um allfällige Prämienverbilligungen reduzierten Krankenkassenprämien;
-5. * für weitere Gesundheitskosten Fr. 4'000 und
-6. * für Versicherungskosten Fr. 2'000.
+1. * Ein Grundbedarf von Fr. 30'000
+2. * Wohnungskosten von Fr. 26'800
+3. * die auf dem anrechenbaren Einkommen anfallenden Steuern
+4. * die um allfällige Prämienverbilligungen reduzierten Krankenkassenprämien
+5. * für weitere Gesundheitskosten Fr. 4'000
+6. * für Versicherungskosten Fr. 2'000
 
 5
 
 416.11
-§ 12b *
 
 StipV
 
-Bemessung des Elternbeitrages
-
-Die Differenz zwischen dem anrechenbaren Einkommen gemäss § 12 und den
+§ 12b * Bemessung des Elternbeitrages
+1 Die Differenz zwischen dem anrechenbaren Einkommen gemäss § 12 und den
 Haushaltskosten gemäss § 12a wird zu einem zwischen 10 % und 80 % liegenden
 Anteil als Elternbeitrag berücksichtigt. Die genauen Werte ergeben sich aus Anhang 2.
 2 Stehen mehrere Kinder gleichzeitig in einer Ausbildung gemäss § 4 Abs. 2 StipG,
 wird der Elternbeitrag zu gleichen Teilen bei den vorausgesetzten Einnahmen gemäss § 8 Abs. 1 berücksichtigt.
 3 Bei Eltern mit Wohnsitz im Ausland kann das anrechenbare Einkommen ermessensweise festgesetzt werden.
-4 Aus wichtigen Gründen kann von der Anrechnung eines Elternbeitrages abgesehen
-werden.
-1
-
+4 Aus wichtigen Gründen kann von der Anrechnung eines Elternbeitrages ganz oder
+teilweise abgesehen werden. *
 § 13 *
 
 …
@@ -237,31 +229,26 @@ im Umfang von 10 % zum Einkommen der Bewerberin oder des Bewerbers geschlagen. *
 Bewerberinnen und Bewerber in eheähnlichen Verhältnissen *
 1 Bewerberinnen und Bewerber, die in eheähnlichen Verhältnissen leben, werden
 wie Verheiratete behandelt. *
-2 Eheähnliche Verhältnisse liegen vor, wenn jemand mit einem Partner oder einer
-Partnerin seit mindestens zwei Jahren in einer gemeinsamen Wohnung zusammenlebt. *
+2 Eheähnliche Verhältnisse liegen vor, wenn der Bewerber oder die Bewerberin das
+25. Altersjahr vollendet hat und mit einer Partnerin oder einem Partner seit mindestens vier Jahren in einer gemeinsamen Wohnung zusammenlebt. *
 3 Führt die Anrechnung des Einkommens der Lebenspartnerin oder des Lebenspartners zu einem unbilligen Ergebnis, wird die Bewerberin oder der Bewerber als alleinstehende Person behandelt. *
 
 6
 
-416.11
-
 StipV
 
+416.11
+
 § 16 *
-
 Zusprache der Beiträge
-
-Die Beiträge werden für die ganze Ausbildungsdauer zugesprochen.
-Ändern sich die Verhältnisse, sind die Beiträge zu Beginn eines neuen Semesters
+1 Die Beiträge werden für die ganze Ausbildungsdauer zugesprochen.
+2 Ändern sich die Verhältnisse, sind die Beiträge zu Beginn eines neuen Semesters
 anzupassen, unter Vorbehalt von § 11. Neue Steuerveranlagungen werden erst zu
 Beginn des Herbst- oder Wintersemesters berücksichtigt. *
 3 Beiträge unter Fr. 200 im Jahr werden nicht ausgerichtet. *
 4 Die Auszahlung erfolgt an eine Schweizer Zahlungsverbindung des Bewerbers
 oder der Bewerberin, des gesetzlichen Vertreters oder der gesetzlichen Vertreterin
 oder einer beteiligten Amtsstelle. *
-1
-2
-
 § 17
 Meldepflicht
 1 Die Empfänger von Beiträgen haben dem Amt Änderungen in den persönlichen
@@ -269,13 +256,15 @@ Verhältnissen, die einen Einfluss auf die Beitragsberechnung haben, unaufgeford
 mitzuteilen.
 2 Namentlich mitzuteilen sind:
 1.
-Adressänderungen,
+Adressänderungen
 2.
-Änderungen in den Einkommens- und Vermögensverhältnissen,
+Änderungen in den Einkommens- und Vermögensverhältnissen
 3.
-jeweiliger Stand der Ausbildung nach Schluss eines Semesters oder Kurses,
-4.
-Beendigung oder Abbruch der Ausbildung.
+jeweiliger Stand der Ausbildung nach Schluss eines Semesters oder Kurses
+4. * Beendigung oder Abbruch der Ausbildung
+5. * Heirat
+6. * Elternschaft
+7. * Haushaltsgründung mit Lebenspartner oder Lebenspartnerin
 § 18 *
 Ausbildungsdarlehen
 1 Die Zusprechung von Ausbildungsdarlehen setzt voraus, dass die Ausbildung den
@@ -285,26 +274,23 @@ Einnahmen aus wichtigen Gründen nicht erzielt werden können oder die Bewerberi
 oder der Bewerber kurz vor der Beendigung der Ausbildung steht, die übliche Ausbildungsdauer aber bereits überschritten hat. *
 3 … *
 3bis Bei der Bemessung des Darlehensanspruchs für Ausbildungen auf der Sekundarstufe II wird bei Erst- und Zweitausbildungen auf die kostengünstigste Ausbildungsvariante abgestellt. *
-§ 19 *
-Darlehensvertrag
-1 Bei der Zusprache von Ausbildungsdarlehen ist ein Darlehensvertrag zwischen der
-Bewerberin oder dem Bewerber und dem Amt für Mittel- und Hochschulen abzu schliessen. Dieser hat namentlich die Höhe des Darlehens, die mutmassliche Darlehensdauer, die Verzinsung und die Rückerstattung zu regeln. *
 
 7
 
 416.11
-§ 20
 
 StipV
 
+§ 19 *
+Darlehensvertrag
+1 Bei der Zusprache von Ausbildungsdarlehen ist ein Darlehensvertrag zwischen der
+Bewerberin oder dem Bewerber und dem Amt für Mittel- und Hochschulen abzuschliessen. Dieser hat namentlich die Höhe des Darlehens, die mutmassliche Darlehensdauer, die Verzinsung und die Rückerstattung zu regeln. *
+§ 20
 Rückerstattung, Zinsen
-
-Die Rückerstattung von Beiträgen nach § 12 Abs. 2 StipG hat innert zwei Jahren ab
+1 Die Rückerstattung von Beiträgen nach § 12 Abs. 2 StipG hat innert zwei Jahren ab
 Entscheid des Amtes für Mittel- und Hochschulen zu erfolgen. Innert dieser Frist
 werden keine Zinsen berechnet. *
 2 Soweit das Gesetz eine Verzinsung vorsieht, wird der gleiche Zins wie in Steuersachen erhoben.
-1
-
 § 20a * Vollzug
 1 Für den Vollzug dieser Verordnung ist das Amt für Mittel- und Hochschulen zuständig.
 2 Die Gemeindesteuerämter erteilen dem Amt für Mittel- und Hochschulen Auskunft
@@ -327,10 +313,12 @@ StipV
 Element
 Erlass
 Erlasstitel
+Erlasstitel
 §1
 § 1 Abs. 1
 § 1 Abs. 2
 §2
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 2
 § 2 Abs. 3
@@ -367,17 +355,17 @@ Erlasstitel
 § 9 Abs. 3
 § 9 Abs. 4
 § 10
-§ 10 Abs. 1, 1.
-§ 10 Abs. 1, 2.
 
 Beschluss
 04.12.1990
 26.02.2019
+01.03.2022
 03.08.1999
 26.02.2019
 01.06.2010
 07.07.2004
 26.02.2019
+01.03.2022
 26.02.2019
 26.02.2019
 07.07.2004
@@ -413,17 +401,17 @@ Beschluss
 26.02.2019
 21.05.2019
 02.10.2001
-26.02.2019
-26.02.2019
 
 Inkrafttreten
 01.09.1990
 01.08.2019
+01.08.2022
 01.08.1999
 01.08.2019
 01.08.2010
 01.08.2004
 01.08.2019
+01.08.2022
 01.08.2019
 01.08.2019
 01.08.2004
@@ -459,21 +447,21 @@ Inkrafttreten
 01.08.2019
 25.05.2019
 06.10.2001
-01.08.2019
-01.08.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
-eingefügt
-Titel geändert
-geändert
 geändert
 eingefügt
 Titel geändert
 geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -504,18 +492,18 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 
 Amtsblatt
 ABl. 49/1990
 ABl. 9/2019
+ABl. 9/2022
 ABl. 31/1999
 ABl. 9/2019
 ABl. 22/2010
 ABl. 28/2004
 ABl. 9/2019
+ABl. 9/2022
 ABl. 9/2019
 ABl. 9/2019
 ABl. 28/2004
@@ -551,13 +539,13 @@ ABl. 9/2019
 ABl. 9/2019
 ABl. 21/2019
 ABl. 40/2001
-ABl. 9/2019
-ABl. 9/2019
 
 9
 
 416.11
 Element
+§ 10 Abs. 1, 1.
+§ 10 Abs. 1, 2.
 § 10 Abs. 1, 3.
 § 10 Abs. 1, 3.
 § 10 Abs. 2
@@ -568,6 +556,7 @@ Element
 § 10a Abs. 2
 § 11 Abs. 1
 § 11 Abs. 2, 1.
+§ 11 Abs. 2, 2.
 § 11 Abs. 2, 2.
 § 11 Abs. 2, 3.
 § 11 Abs. 3
@@ -587,7 +576,10 @@ Element
 § 12 Abs. 2a
 § 12 Abs. 3
 § 12 Abs. 3
+§ 12 Abs. 3
 § 12 Abs. 3bis
+§ 12 Abs. 3bis
+§ 12 Abs. 3ter
 § 12 Abs. 3ter
 § 12 Abs. 4
 § 12 Abs. 5
@@ -598,18 +590,14 @@ Element
 § 12a
 § 12a Abs. 1
 § 12a Abs. 1
-§ 12a Abs. 2
-§ 12a Abs. 2, 1.
-§ 12a Abs. 2, 2.
-§ 12a Abs. 2, 3.
-§ 12a Abs. 2, 4.
-§ 12a Abs. 2, 5.
 
 10
 
 StipV
 
 Beschluss
+26.02.2019
+26.02.2019
 26.02.2019
 29.10.2019
 20.08.2007
@@ -621,6 +609,7 @@ Beschluss
 20.08.2007
 26.02.2019
 26.02.2019
+01.03.2022
 26.02.2019
 20.08.2007
 02.10.2001
@@ -639,8 +628,11 @@ Beschluss
 26.02.2019
 20.08.2007
 26.02.2019
+01.03.2022
 26.02.2019
+01.03.2022
 26.02.2019
+01.03.2022
 26.02.2019
 07.07.2004
 26.02.2019
@@ -650,16 +642,12 @@ Beschluss
 26.02.2019
 20.08.2007
 26.02.2019
-26.02.2019
-26.02.2019
-26.02.2019
-26.02.2019
-26.02.2019
-26.02.2019
 
 Inkrafttreten
 01.08.2019
 01.08.2019
+01.08.2019
+01.08.2019
 25.08.2007
 01.08.2013
 01.08.2013
@@ -669,6 +657,7 @@ Inkrafttreten
 25.08.2007
 01.08.2019
 01.08.2019
+01.08.2022
 01.08.2019
 25.08.2007
 06.10.2001
@@ -687,8 +676,11 @@ Inkrafttreten
 01.08.2019
 25.08.2007
 01.08.2019
+01.08.2022
 01.08.2019
+01.08.2022
 01.08.2019
+01.08.2022
 01.08.2019
 01.08.2004
 01.08.2019
@@ -698,21 +690,18 @@ Inkrafttreten
 01.08.2019
 25.08.2007
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -735,8 +724,11 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -746,14 +738,10 @@ eingefügt
 Titel geändert
 geändert
 aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 Amtsblatt
+ABl. 9/2019
+ABl. 9/2019
 ABl. 9/2019
 ABl. 44/2019
 ABl. 34/2007
@@ -765,6 +753,7 @@ ABl. 9/2019
 ABl. 34/2007
 ABl. 9/2019
 ABl. 9/2019
+ABl. 9/2022
 ABl. 9/2019
 ABl. 34/2007
 ABl. 40/2001
@@ -783,8 +772,11 @@ ABl. 20/2013
 ABl. 9/2019
 ABl. 34/2007
 ABl. 9/2019
+ABl. 9/2022
 ABl. 9/2019
+ABl. 9/2022
 ABl. 9/2019
+ABl. 9/2022
 ABl. 9/2019
 ABl. 28/2004
 ABl. 9/2019
@@ -794,20 +786,21 @@ ABl. 31/1999
 ABl. 9/2019
 ABl. 34/2007
 ABl. 9/2019
-ABl. 9/2019
-ABl. 9/2019
-ABl. 9/2019
-ABl. 9/2019
-ABl. 9/2019
-ABl. 9/2019
 
 416.11
 
 StipV
 
 Element
+§ 12a Abs. 2
+§ 12a Abs. 2, 1.
+§ 12a Abs. 2, 2.
+§ 12a Abs. 2, 3.
+§ 12a Abs. 2, 4.
+§ 12a Abs. 2, 5.
 § 12a Abs. 2, 6.
 § 12b
+§ 12b Abs. 4
 § 13
 § 13 Abs. 1
 § 14
@@ -817,12 +810,17 @@ Element
 § 15
 § 15 Abs. 1
 § 15 Abs. 2
+§ 15 Abs. 2
 § 15 Abs. 3
 § 15 Abs. 3
 § 16
 § 16 Abs. 2
 § 16 Abs. 3
 § 16 Abs. 4
+§ 17 Abs. 2, 4.
+§ 17 Abs. 2, 5.
+§ 17 Abs. 2, 6.
+§ 17 Abs. 2, 7.
 § 18
 § 18 Abs. 2
 § 18 Abs. 3
@@ -845,6 +843,13 @@ Beschluss
 26.02.2019
 26.02.2019
 26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+01.03.2022
+26.02.2019
 02.10.2001
 26.02.2019
 26.02.2019
@@ -853,12 +858,17 @@ Beschluss
 26.02.2019
 26.02.2019
 07.05.2013
+01.03.2022
 03.08.1999
 26.02.2019
 08.01.2001
 20.08.2007
 26.04.2005
 21.05.2019
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 07.07.2004
 26.02.2019
 01.06.2010
@@ -881,6 +891,13 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2022
+01.08.2019
 06.10.2001
 01.08.2019
 01.08.2019
@@ -889,12 +906,17 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2013
+01.08.2022
 01.08.1999
 01.08.2019
 01.01.2001
 25.08.2007
 01.05.2005
 25.05.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2004
 01.08.2019
 01.08.2010
@@ -914,8 +936,15 @@ Inkrafttreten
 01.08.2019
 
 Änderung
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -929,6 +958,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -953,6 +987,13 @@ Amtsblatt
 ABl. 9/2019
 ABl. 9/2019
 ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2022
+ABl. 9/2019
 ABl. 40/2001
 ABl. 9/2019
 ABl. 9/2019
@@ -961,12 +1002,17 @@ ABl. 9/2019
 ABl. 9/2019
 ABl. 9/2019
 ABl. 20/2013
+ABl. 9/2022
 ABl. 31/1999
 ABl. 9/2019
 ABl. 2/2001
 ABl. 34/2007
 ABl. 17/2005
 ABl. 21/2019
+ABl. 9/2022
+ABl. 9/2022
+ABl. 9/2022
+ABl. 9/2022
 ABl. 28/2004
 ABl. 9/2019
 ABl. 22/2010
@@ -986,6 +1032,12 @@ ABl. 35/2019
 ABl. 35/2019
 
 11
+
+416.11
+
+12
+
+StipV
 
 416.11
 Anhang 1
