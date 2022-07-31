@@ -3,2843 +3,734 @@ jurisdiction: "VD"
 number: "412.11.1"
 title: "RÈGLEMENT des gymnases"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215614/fr"
+version: "2022-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2122936/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18423"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.05.2022 (Actuelle)
-Document généré le : 10.05.2022
-
 RÈGLEMENT
+
 des gymnases
-(RGY )
 
-412.11.1
+(RGY)
 
-du 6 juillet 2016
+du 6 juillet 2022
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985 (ci-après : la loi)[A]
-vu la loi sur l'enseignement obligatoire du 7 juin 2011[B]
-vu la loi fédérale sur la formation professionnelle du 13 décembre 2002[C]
-vu le règlement sur la reconnaissance des certificats de maturité gymnasiale
-du 16 janvier 1995[D]
-vu le préavis du Département de la formation, de la jeunesse et de la culture (ci-après : le
-département)
+
+vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985[^1]
+
+vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-[B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
-[C] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[D] Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale (FAO
 
-1995, p.3829)
+# Chapitre I Dispositions générales et définitions
 
-Chapitre I
-Art. 1
+###### Art. 1 Champ d'application
 
-Dispositions générales
-Champ d'application
+<sup>1</sup> Le présent règlement constitue le règlement général d'application de la loi sur l'enseignement secondaire supérieur[^1] (ci-après : la loi) pour les voies de formation faisant directement suite au Secondaire I.
 
-1 Le présent règlement constitue le règlement d'application de la loi sur l'enseignement secondaire
+<sup>2</sup> Les différentes voies de formation font l'objet d'un règlement spécifique, définissant notamment les règles d'admission, les disciplines ou domaines étudiés, l'organisation de la formation, les règles de promotion, le déroulement des examens et les conditions d'obtention des titres.
 
-supérieur (ci-après : la loi)[A] .
+<sup>3</sup> Les dispositions prévues dans les règlements relatifs aux différentes voies de formation sont réservées.
 
-2 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
+<sup>4</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
+###### Art. 2 Gymnases
 
-Art. 2
+<sup>1</sup> Les gymnases sont des établissements de l'enseignement secondaire supérieur qui comprennent les Écoles de maturité, les Écoles de culture générale et les Écoles de commerce.
 
-Gymnases
+<sup>2</sup> Chaque gymnase a sa propre organisation et élabore un règlement interne qu'il soumet pour approbation au chef du Département en charge de la formation[^2] (ci-après : le Département).
 
-1 Chaque gymnase a sa propre organisation et élabore un règlement interne qu'il soumet pour
+###### Art. 3 Écoles de maturité
 
-approbation au chef du département en charge de la formation (ci-après : le département).
+<sup>1</sup> Les Écoles de maturité délivrent le certificat de maturité gymnasiale et le baccalauréat au terme du cursus d'études.
 
-1
+###### Art. 4 Écoles de culture générale
 
-Art. 3
+<sup>1</sup> Les Écoles de culture générale délivrent le certificat d'École de culture générale et le certificat de maturité spécialisée au terme du cursus d'études.
 
-Formations et titres
+###### Art. 5 Écoles de commerce
 
-1 Les gymnases comprennent les écoles de maturité, de culture générale et de commerce, ainsi que les
+<sup>1</sup> Les Écoles de commerce délivrent le certificat fédéral de capacité d'employé de commerce, le certificat de maturité professionnelle orientation économie et services, type économie, et l'attestation des branches de culture générale supplémentaires au terme du cursus d'études.
 
-formations complémentaires.
+# Chapitre II Autorités et compétences
 
-2 L'Ecole de maturité délivre le certificat de maturité gymnasiale et le baccalauréat.
-3 L'Ecole de culture générale délivre :
+###### Art. 6 Département
 
- le certificat de culture générale ;
- le certificat de maturité spécialisée.
-Elle délivre également, aux conditions fixées par la législation sur la formation professionnelle :
- le certificat fédéral de capacité d'assistant-e socio-éducatif-ve ;
- le certificat de maturité professionnelle orientation santé et social.
-4 L'Ecole de commerce délivre, aux conditions fixées par la législation sur la formation professionnelle :
+<sup>1</sup> Le Département exerce les compétences qui lui sont dévolues par la loi[^1], la loi sur l'enseignement obligatoire[^3], le présent règlement et les règlements relatifs aux différentes voies de formation[^4][^5][^6].
 
--
+###### Art. 7 Conférence des directeurs des gymnases vaudois[^7]
 
-le certificat fédéral de capacité d'employé-e de commerce ;
+<sup>1</sup> La Conférence des directeurs des gymnases vaudois (ci-après : CDGV) réunit les directeurs de tous les gymnases sous la présidence de l'un d'entre eux.
 
--
+<sup>2</sup> Elle assure la coordination nécessaire à l'activité des gymnases dans le respect de l'autonomie de chaque établissement.
 
-le certificat de maturité professionnelle orientation économie et services, type économie ;
+<sup>3</sup> Elle est l'autorité de décision en matière d'admission et de répartition des élèves dans les établissements, sous réserve des dispositions spéciales relatives à l'admission aux formations complémentaires et aux formations pour adultes.
 
--
+<sup>4</sup> Elle concourt avec le Département à la bonne marche de l'enseignement gymnasial.
 
-l'attestation des branches de culture générale supplémentaires.
+<sup>5</sup> Elle définit sa propre organisation et son mode de fonctionnement.
 
-5 Les formations complémentaires aboutissent aux titres suivants :
+<sup>6</sup> Au surplus, la CDGV exerce les attributions qui lui sont dévolues par le présent règlement.
 
--
+###### Art. 8 Directeur
 
-certificat d'examen complémentaire pour l'admission aux hautes écoles universitaires ;
+<sup>1</sup> Le directeur de l'établissement (ci-après : le directeur) exerce les compétences qui lui sont dévolues par la loi[^1], la loi sur l'enseignement obligatoire[^3], la loi scolaire[^8] et le présent règlement. Il peut déléguer, sous sa responsabilité, une partie de ses compétences à ses collaborateurs et en informe la Conférence des maîtres.
 
--
+<sup>2</sup> Il est responsable de la gestion financière de l'établissement dont il propose et exécute le budget.
 
-attestations de formations complémentaires.
+<sup>3</sup> Il est responsable, en dernier ressort, de toutes les activités pédagogiques de l'établissement, notamment :
 
-Chapitre II
-Art. 4
+- a. de la surveillance de l'enseignement et du respect des plans d'études, notamment par des visites de leçons ;
+- b. de la coordination pédagogique, en cherchant à donner l'unité désirable aux enseignements dans les classes de même niveau et aux méthodes pédagogiques, tout en laissant aux maîtres la latitude compatible avec l'efficacité d'un enseignement équilibré ;
+- c. de la répartition de l'enseignement, des rétributions ou des décharges pour tâches particulières ;
+- d. de la confection de l'horaire des maîtres et des élèves ;
+- e. de l'organisation et du déroulement des examens ;
+- f. du respect de la discipline, ainsi que de l'observation des dispositions légales et réglementaires par les maîtres et les élèves ;
+- g. des activités parascolaires organisées par ou dans l'établissement ;
+- h. de l'information donnée aux futurs élèves ou à leur représentant légal ;
+- i. des relations de son établissement avec les autorités politiques et scolaires locales.
 
-Autorités et compétences
+<sup>4</sup> Il favorise les relations avec les représentants légaux des élèves.
 
-Département
+<sup>5</sup> Il veille, en collaboration avec les services concernés, à :
 
-1 Le département exerce les compétences qui lui sont dévolues par la loi[A] , la loi sur l'enseignement
+- a. la bonne utilisation, l'entretien et la sécurité du matériel, des locaux et des terrains ;
+- b. l'application de la législation sanitaire en matière d'hygiène et de salubrité des locaux.
 
-obligatoire[B] et le présent règlement.
+<sup>6</sup> Il assure les relations de son établissement avec l'ensemble des services auxiliaires d'encadrement. Il accorde une attention particulière aux élèves en difficulté.
 
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-[B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+<sup>7</sup> En collaboration avec le service concerné, il veille à l'information et à l'orientation scolaire et professionnelle des élèves.
 
-Art. 5
+<sup>8</sup> Il assure les relations avec les autres établissements.
 
-Conférence des directeurs
+<sup>9</sup> Il concourt à la bonne marche de l'enseignement postobligatoire en participant à des groupes de travail convoqués par le Département.
 
-1 La conférence des directeurs réunit les directeurs de tous les gymnases, sous la présidence de l'un
+###### Art. 9 Titres et conditions exigés pour le directeur
 
-d'entre eux.
+<sup>1</sup> Lorsqu'un poste de directeur est vacant, le Département ouvre un concours et l'annonce conformément aux directives de l'État de Vaud et à la loi sur le personnel de l'État de Vaud[^9].
 
-2 Elle assure la coordination nécessaire à l'activité des gymnases dans le respect de l'autonomie de
+<sup>2</sup> Le directeur doit être porteur d'un diplôme d'enseignement pour les Écoles de maturité, reconnu en Suisse par la Conférence des directeurs cantonaux de l'instruction publique, et justifier de connaissances en matière de gestion, selon des conditions fixées par le Département.
 
-chaque établissement.
+<sup>3</sup> À titre exceptionnel, le directeur peut être porteur de titres permettant d'enseigner dans un autre ordre d'enseignement.
 
-3 Elle est l'autorité de décision en matière d'admission et de répartition des élèves dans les
+###### Art. 10 Doyen
 
-établissements, sous réserve des articles 97, 131 et 134 du présent règlement.
+<sup>1</sup> Sur proposition du directeur et suite à une mise au concours interne, le Département décide de l'attribution d'une charge décanale à un maître de l'établissement.
 
-2
+<sup>2</sup> Le doyen reste titulaire de l'enseignement pour lequel il a été engagé, mais il est libéré d'une partie de ses périodes d'enseignement.
 
-4 Elle concourt avec le département à la bonne marche de l'enseignement gymnasial.
-5 Au surplus, la conférence des directeurs exerce les attributions qui lui sont dévolues par le présent
+<sup>3</sup> Le directeur définit l'activité du doyen.
 
-règlement.
+<sup>4</sup> Le doyen reçoit une indemnité annuelle déterminée par le département. L'indemnité annuelle et le nombre de périodes d'enseignement dont le doyen est libéré font l'objet d'un avenant à son contrat, d'une durée déterminée de quatre ans au maximum. Le mandat est renouvelable.
 
-Art. 6
+###### Art. 11 Conseil de direction
 
-Directeur
+<sup>1</sup> Le Conseil de direction d'un établissement se compose du directeur et des doyens. Il est placé sous la présidence du directeur. Des délégués de la Conférence des maîtres ainsi que tout autre membre du personnel administratif et technique peuvent y être invités de cas en cas.
 
-a) Compétences générales
+<sup>2</sup> Le Conseil de direction exerce les compétences que lui attribue la loi[^1], notamment dans le domaine pédagogique et dans le suivi du parcours scolaire des élèves.
 
-1 Le directeur de l'établissement (ci-après : le directeur) exerce les compétences qui lui sont dévolues
+###### Art. 12 Collaborateurs administratifs, techniques et d'exploitation
 
-par la loi[A] , la loi sur l'enseignement obligatoire[B] et le présent règlement. Il peut déléguer, sous sa
-responsabilité, une partie de ses compétences à ses collaborateurs et en informe la conférence des
-maîtres.
-2 Il est responsable, en dernier ressort, de toutes les activités pédagogiques de l'établissement.
-3 Il est responsable de la gestion financière de l'établissement dont il propose et exécute le budget.
-4 Il veille, en collaboration avec les services concernés, à :
+<sup>1</sup> Des collaborateurs administratifs, techniques et d'exploitation dont le nombre est adapté à la structure de l'établissement assistent le directeur. Lorsque ces collaborateurs dépendent d'un service qui n'est pas rattaché au Département, une convention entre les services concernés précise les compétences du directeur.
 
--
+###### Art. 13 Maître de classe
 
-la bonne utilisation, l'entretien et la sécurité du matériel, des locaux et des terrains,
+<sup>1</sup> L'activité du maître de classe est déterminée par la loi sur l'enseignement obligatoire[^3] et le présent règlement. Elle donne lieu à une rétribution ou une décharge.
 
--
+###### Art. 14 Conseil de classe
 
-l'application de la législation sanitaire en matière d'hygiène et de salubrité des locaux.
+<sup>1</sup> Le Conseil de classe se compose du maître de classe et de tous les maîtres qui enseignent à une classe ou à un groupe d'élèves déterminé et, lorsque la situation l'exige, d'un membre du Conseil de direction, avec voix consultative.
 
-5 Il assure les relations de son établissement avec les services auxiliaires d'encadrement, notamment
+<sup>2</sup> Il assure la coordination de l'enseignement et de la discipline dans la classe et émet des préavis à l'intention du directeur et de la Conférence des maîtres.
 
-la santé, la médiation et l'aumônerie. Il accorde une attention particulière aux élèves en difficultés.
+<sup>3</sup> Il est présidé par le maître de classe ou, sur décision du directeur, par un membre du Conseil de direction.
 
-6 En collaboration avec le service concerné il veille à l'information et à l'orientation professionnelle des
+<sup>4</sup> Il se réunit lorsque la situation de la classe ou d'un groupe d'élèves l'exige.
 
-élèves.
+###### Art. 15 Conseil de l'élève
 
-7 Il assure les relations avec les autres établissements.
-8 Il concourt à la bonne marche de l'enseignement postobligatoire en participant à des groupes de
+<sup>1</sup> Le Conseil de l'élève se compose du maître de classe et de tous les maîtres qui enseignent à un élève et, lorsque la situation l'exige, d'un membre du Conseil de direction, avec voix consultative.
 
-travail convoqués par le département.
+<sup>2</sup> Il émet les préavis concernant le cursus d'un élève à l'intention du directeur et de la Conférence des maîtres.
 
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-[B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+<sup>3</sup> Il est présidé par le maître de classe ou, sur décision du directeur, par un membre du Conseil de direction.
 
-Art. 7
+<sup>4</sup> Il se réunit lorsque la situation d'un élève l'exige.
 
-b) Compétences spécifiques
+###### Art. 16 Conférence des maîtres
 
-1 Le directeur est responsable :
+<sup>1</sup> La Conférence des maîtres est présidée par un membre du Conseil de direction. Elle se compose du Conseil de direction et de tous les maîtres de l'établissement.
 
--
+<sup>2</sup> La Conférence des maîtres exerce les compétences qui lui sont dévolues par la loi, la loi sur l'enseignement obligatoire[^3], le présent règlement et les règlements relatifs aux différentes voies de formation[^4][^6][^5].
 
-de la surveillance de l'enseignement et du respect des plans d'études, notamment par des visites de
-leçons ;
+<sup>3</sup> Elle a notamment les attributions suivantes :
 
--
+- a. elle est l'autorité de décision en matière de promotions, passages entre écoles et attribution des titres, dans le cadre fixé par le Département ;
+- b. elle concourt avec le directeur à la bonne marche de l'établissement. Elle collabore avec le directeur pour régler les questions relatives à la vie de l'établissement, en particulier en ce qui concerne les orientations pédagogiques, l'utilisation des ressources, la discipline, les activités culturelles, ainsi que les manifestations scolaires et parascolaires ;
+- c. elle élabore le règlement interne de l'établissement.
 
-de la coordination pédagogique, en cherchant à donner l'unité désirable aux enseignements dans les
-classes de même niveau et aux méthodes pédagogiques, tout en laissant aux maîtres la latitude
-compatible avec l'efficacité d'un enseignement équilibré ;
+<sup>4</sup> Les séances sont réunies et ont lieu suivant les modalités suivantes :
 
--
+- a. le directeur réunit la Conférence des maîtres chaque fois qu'il le juge nécessaire, mais au moins quatre fois par année. Il est en outre tenu de la convoquer dans la quinzaine, sur la demande d'un cinquième au moins des maîtres ;
+- b. les membres de la Conférence des maîtres sont tenus d'assister aux séances. Le contenu des délibérations est soumis au secret de fonction ;
+- c. les séances de la Conférence des maîtres donnent lieu à un procès-verbal, rédigé par l'un de ses membres, qui est conservé et ne peut être consulté que par les maîtres, le Conseil de direction et le Département ;
+- d. des délégués peuvent être désignés par la Conférence des maîtres, notamment pour la préparation des séances ;
+- e. en principe, la Conférence des maîtres siège en dehors des heures de cours.
 
-de la répartition de l'enseignement, des rétributions ou des décharges pour tâches particulières ;
+###### Art. 17 Chef de file
 
--
+<sup>1</sup> Le chef de file assure la coordination de l'enseignement dans une discipline déterminée. En particulier, il :
 
-de la confection de l'horaire des maîtres et des élèves ;
+- a. conseille les maîtres débutants et remplaçants ;
+- b. préside à l'élaboration des épreuves d'examen ;
+- c. collabore avec les chefs de file des autres disciplines ;
+- d. représente ses collègues auprès de la direction et des instances cantonales ;
+- e. participe aux séances des Conférences cantonales de sa discipline ;
+- f. élabore avec le directeur le projet de budget de sa discipline ;
+- g. gère le budget de sa discipline.
 
--
+<sup>2</sup> Le directeur consulte les maîtres de la discipline avant de désigner le chef de file pour un mandat de quatre ans au maximum. Sur décision du directeur, le mandat peut être renouvelé.
 
-de l'organisation et du déroulement des examens ;
+<sup>3</sup> L'activité du chef de file donne lieu à une rétribution ou à une décharge qui dépend de l'importance de la dotation horaire de sa discipline, des dimensions de son établissement et de son cahier des charges.
 
-3
+###### Art. 18 Conférences cantonales des chefs de file
 
--
+<sup>1</sup> Les chefs de file d'une discipline se réunissent en Conférence cantonale au moins deux fois par année, sous la présidence de l'un d'entre eux, pour assurer la coordination de l'enseignement de leur discipline et pour en proposer les programmes dans le respect des prescriptions légales, des plans d'études cadres ou des plans de formation fédéraux. Pour chaque séance, le président peut inviter le directeur répondant de la discipline.
 
-du respect de la discipline, ainsi que de l'observation des dispositions légales et réglementaires par
-les maîtres et les élèves ;
+<sup>2</sup> Le président est désigné par le Département sur proposition de la Conférence cantonale des chefs de file et sur préavis de la CDGV. Son activité donne lieu à une rétribution ou à une décharge pour une durée déterminée de quatre ans au maximum. Le mandat est renouvelable.
 
--
+<sup>3</sup> Les Conférences cantonales peuvent être appelées à collaborer entre elles. Elles collaborent aussi avec les instances représentant d'autres ordres d'enseignement en vue notamment d'assurer la coordination avec le degré secondaire I.
 
-des activités parascolaires organisées par ou dans l'établissement ;
+###### Art. 19 Conférences cantonales des présidents
 
--
+<sup>1</sup> La Conférence cantonale des présidents réunit au moins une fois par année les présidents des conférences cantonales des chefs de file. Elle est en principe présidée par le directeur général de l'enseignement postobligatoire.
 
-de l'information donnée aux futurs élèves, à leurs parents ou à leur représentant légal ;
+<sup>2</sup> Convoquée par son président ou à la demande d'un cinquième au moins de ses membres, elle se réunit pour donner son avis ou faire des propositions sur les questions pédagogiques touchant la répartition et la coordination des disciplines.
 
--
+<sup>3</sup> Les directeurs peuvent assister aux séances à titre consultatif.
 
-des relations de son établissement avec les autorités politiques et scolaires locales.
+# Chapitre III Admission
 
-2 Il favorise les relations avec les parents ou le représentant légal des élèves.
+###### Art. 20 Inscription
 
-Art. 8
+<sup>1</sup> Les délais et les modalités d'inscription sont annoncés dans la "Feuille des avis officiels du Canton de Vaud" et sur le site Internet du Département.
 
-Collaborateurs administratifs, techniques et d'exploitation
+<sup>2</sup> L'élève ne peut pas modifier les choix de formation opérés lors de son inscription. La CDGV peut toutefois déterminer des exceptions pour des cas particuliers, dans la limite des places disponibles et des possibilités d'organisation.
 
-1 Le directeur est assisté par des collaborateurs administratifs, techniques et d'exploitation dont le
+###### Art. 21 Formations organisées, classes et options
 
-nombre est adapté à l'importance de son établissement. Lorsque ces collaborateurs dépendent d'un
-service qui n'est pas rattaché au département, une convention entre les services concernés précise les
-compétences du directeur.
+<sup>1</sup> Le Département détermine chaque année quelles formations sont organisées.
 
-Art. 9
+<sup>2</sup> Sur proposition de la CDGV et en fonction des effectifs, le Département fixe chaque année le nombre de classes ainsi que les options ouvertes dans les établissements pour toutes les voies de formation.
 
-Titres et conditions exigés pour les directeurs de gymnase
+###### Art. 22 Mesures d'encouragement pour les artistes et les sportifs d'élite[^10]
 
-1 Lorsqu'un poste de directeur est vacant, le département ouvre un concours et l'annonce selon les
+<sup>1</sup> Le Département peut autoriser la mise en place de mesures d'encouragement pour les artistes et les sportifs d'élite, notamment par l'ouverture de classes spéciales et par la mise en place de dispositions individuelles.
 
-mêmes modalités que pour un maître.
+<sup>2</sup> Pour pourvoir bénéficier de ces mesures, le candidat doit satisfaire à des critères artistiques ou sportifs et scolaires fixés par le Département et les instances concernées.
 
-2 Les directeurs doivent être porteurs d'un diplôme d'enseignement pour les écoles de maturité,
+<sup>3</sup> Si le nombre de candidats admissibles aux classes spéciales pour artistes et sportifs d'élite est supérieur au nombre de places disponibles, la CDGV attribue celles-ci aux candidats en fonction de l'appréciation obtenues aux critères définis à l'alinéa 2.
 
-reconnu en Suisse par la Conférence des directeurs cantonaux de l'instruction publique, et justifier de
-connaissances en matière de gestion, selon des conditions fixées par le département.
-3 A titre exceptionnel, les directeurs peuvent être porteurs de titres permettant d'enseigner dans un
+<sup>4</sup> En cas de désistement avant le début de l'année scolaire, la CDGV attribue les places vacantes conformément à l'alinéa 3.
 
-autre ordre d'enseignement.
+<sup>5</sup> Aucune admission en classe spéciale n'est possible en 3<sup>e</sup> année.
 
-Art. 10
+<sup>6</sup> Si un élève échoue son année ou ne satisfait plus aux critères artistiques ou sportifs au sens de l'alinéa 2, il ne peut pas poursuivre sa formation en classe spéciale.
 
-Conférence des maîtres
+###### Art. 23 Autres mesures d'encouragement
 
-a) Composition¿
+<sup>1</sup> Le Département peut autoriser la mise en place d'autres mesures d'encouragement.
 
-1 La conférence des maîtres se compose du directeur et de tous les maîtres appelés à enseigner plus
+###### Art. 24 Effectif des classes et des cours[^11]
 
-de trois mois dans l'établissement.
+<sup>1</sup> En principe, l'effectif d'une classe ou d'un cours ne dépasse pas 26 élèves et n'est pas inférieur à 10 élèves.
 
-2 La conférence des maîtres est présidée par le directeur ou un doyen.
+<sup>2</sup> En 1<sup>re</sup> année l'effectif d'une classe ou d'un cours ne dépasse pas, en principe, 24 élèves. Il en va de même pour les cours d'options complémentaires de 3<sup>e</sup> année.
 
-Art. 11
+<sup>3</sup> Le Département peut déterminer des exceptions et en fixe les modalités.
 
-b) Attributions
+<sup>4</sup> L'effectif est limité à 20 élèves dans les classes spéciales pour artistes et sportifs d'élite.
 
-1 La conférence des maîtres exerce les compétences qui lui sont dévolues par la loi[A] , la loi sur
+###### Art. 25 Admission en cours d'année scolaire et cas particuliers
 
-l'enseignement obligatoire[B] et le présent règlement.
+<sup>1</sup> En principe, aucun élève n'est admis en cours d'année scolaire.
 
-2 Elle est l'autorité de décision en matière de promotions, passages entre écoles et attribution des
+<sup>2</sup> La CDGV statue sur les exceptions motivées, notamment par un changement de domicile ou par le caractère particulier de certaines formations.
 
-titres, dans le cadre fixé par le département.
+###### Art. 26 Élève auditeur
 
-3 Elle concourt avec le directeur à la bonne marche de l'établissement. Elle collabore avec le directeur
+<sup>1</sup> Le directeur peut admettre à titre d'auditeur un élève non admissible sans examens aux conditions suivantes :
 
-pour régler les questions relatives à la vie de l'établissement, en particulier en ce qui concerne les
-orientations pédagogiques, l'utilisation de l'enveloppe pédagogique, la discipline, les activités
-culturelles, ainsi que les manifestations scolaires et parascolaires.
-4 Elle élabore le règlement interne de l'établissement.
+- a. il doit remplir les mêmes conditions d'âge que les autres élèves ;
+- b. l'effectif de la classe permet de le recevoir.
 
-4
+<sup>2</sup> L'élève auditeur est soumis aux mêmes règles de discipline que les autres élèves.
 
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-[B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+<sup>3</sup> Le directeur, après avoir pris l'avis du Conseil de classe, peut l'exclure en tout temps si sa conduite, son assiduité ou son travail ne donnent pas satisfaction.
 
-Art. 12
+<sup>4</sup> Au terme de l'année scolaire, l'élève auditeur ne peut prétendre à aucune promotion ni certification.
 
-c) Séances
+<sup>5</sup> L'élève auditeur ne peut devenir élève régulier dans la même année scolaire.
 
-1 Le directeur réunit la conférence des maîtres chaque fois qu'il le juge nécessaire, mais au moins
+###### Art. 27 Élève à l'essai
 
-quatre fois par année. Il est en outre tenu de la convoquer dans la quinzaine, sur la demande d'un
-cinquième au moins des maîtres.
-2 Les membres de la conférence des maîtres sont tenus d'assister aux séances. Le contenu des
+<sup>1</sup> Dans des situations particulières, et aux conditions fixées par la CDGV, un élève peut être admis à titre d'essai durant une année scolaire au plus dans l'un des gymnases vaudois.
 
-délibérations est soumis au secret de fonction.
+<sup>2</sup> Il est soumis aux mêmes règles de discipline que les élèves réguliers.
 
-3 Les séances de la conférence des maîtres donnent lieu à un procès-verbal, rédigé par l'un de ses
+<sup>3</sup> A la fin de sa période à l'essai, il peut être régularisé et continuer son cursus.
 
-membres, qui est conservé et ne peut être consulté que par les maîtres, le directeur et le département.
-4 La conférence des maîtres peut désigner des délégués, notamment pour la préparation de ses
+###### Art. 28 Âge limite d'admission
 
-séances.
+<sup>1</sup> À l'admission, un élève ne peut avoir plus de deux années d'avance ou de retard sur l'âge normal des élèves de sa volée.
 
-5 Sauf cas exceptionnels, la conférence des maîtres siège en dehors des heures de cours.
+<sup>2</sup> Des dérogations peuvent être prévues dans les règlements relatifs aux différentes voies de formation[^4][^6][^5].
 
-Art. 13
+<sup>3</sup> Le Département peut accorder des dérogations sur préavis de la CDGV.
 
-Doyen et conseil de direction
+# Chapitre IV Examens d'admission
 
-1 Sur proposition du directeur, le département décide de l'attribution d'une charge décanale à un maître
+###### Art. 29 Conditions
 
-de l'établissement.
+<sup>1</sup> Le candidat qui n'est pas admissible de droit doit satisfaire aux mêmes conditions d'âge et de domicile que l'élève admissible sans examen, ou être au bénéfice d'une dérogation du Département.
 
-2 Le doyen reste titulaire de l'enseignement pour lequel il a été engagé, mais il est libéré d'une partie de
+<sup>2</sup> Aucun candidat ne peut se présenter aux examens d'admission s'il suit ou a suivi durant l'année en cours tout ou partie du programme d'une classe de l'école publique obligatoire.
 
-ses périodes d'enseignement.
+<sup>3</sup> Aucun candidat ne peut se présenter aux examens d'admission s'il suit ou a suivi, même partiellement, un enseignement dans un gymnase vaudois. Le passage d'une École à une autre s'effectue par le biais des passages existants.
 
-3 Son activité est définie par le directeur. Il reçoit une indemnité annuelle déterminée par le
+<sup>4</sup> Le candidat peut se présenter deux fois au maximum aux examens d'admission.
 
-département.
+###### Art. 30 Organisation et contenu
 
-4 Les doyens collaborent à la direction et constituent, avec le directeur et sous sa présidence, le conseil
+<sup>1</sup> La session d'examens d'admission a lieu une fois par année. Son organisation est attribuée par le Département à un ou plusieurs établissements.
 
-de direction de l'établissement. Des délégués de la conférence des maîtres peuvent y être associés de
-cas en cas.
+<sup>2</sup> Les examens d'admission sont organisés pour l'entrée en 1<sup>re</sup> année de l'École de maturité, de l'École de culture générale, de l'École de commerce et en maturité professionnelle intégrée.
 
-Art. 14
+<sup>3</sup> Ils sont composés d'épreuves écrites déterminées par le Département et portent sur les objectifs du plan d'études romand de la dernière année de scolarité obligatoire.
 
-Conseil de classe
+<sup>4</sup> Les modalités générales d'organisation sont fixées par le Département, sur préavis de la CDGV.
 
-1 Le conseil de classe assure la coordination de l'enseignement et de la discipline dans la classe et
+<sup>5</sup> Les modalités de défraiement des maîtres en charge des examens sont fixées par le Département.
 
-émet des préavis à l'intention du directeur et de la conférence des maîtres.
+###### Art. 31 Conditions de réussite
 
-2 Il est présidé par le maître de classe ou éventuellement, selon l'objet traité, par un doyen ou le
+<sup>1</sup> L'examen d'admission est réussi si les conditions suivantes sont remplies :
 
-directeur.
+- a. le total des notes d'examens est au moins égal à autant de fois 4 points qu'il y a de notes ;
+- b. aucune note n'est égale à 1.
 
-Art. 15
+<sup>2</sup> Le Conseil de direction de l'établissement en charge de l'organisation des examens apprécie les circonstances particulières.
 
-Maître de classe
+###### Art. 32 Admission dans un autre niveau que celui visé
 
-1 L'activité du maître de classe est déterminée par la loi sur l'enseignement obligatoire[B] et le présent
+<sup>1</sup> Le Département détermine les conditions auxquelles le candidat qui a échoué à l'examen d'admission en 1<sup>re</sup> année de l'École de maturité peut être admis en 1<sup>re</sup> année de l'École de culture générale ou de l'École de commerce.
 
-règlement. Elle donne lieu à une rétribution ou une décharge.
+# Chapitre V Organisation de l'enseignement
 
-[B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+###### Art. 33 Période d'enseignement
 
-5
+<sup>1</sup> La période d'enseignement dure 45 minutes.
 
-Art. 16
+###### Art. 34 Journée d'enseignement
 
-Chef de file
+<sup>1</sup> La journée d'enseignement des maîtres et des élèves ne peut compter plus de huit périodes. Les demi-journées ne peuvent comporter plus de cinq périodes consécutives. La pause de midi a une durée de 45 minutes au moins.
 
-1 Le chef de file assure la coordination de l'enseignement dans une discipline déterminée. En
+###### Art. 35 Répartition horaire des disciplines
 
-particulier, il :
--
+<sup>1</sup> Le Département arrête la répartition horaire des disciplines pour toutes les voies de formation après consultation de la CDGV, de la Conférence cantonale des présidents et des Conférences des maîtres.
 
-conseille les maîtres débutants et remplaçants ;
+<sup>2</sup> Sur demande d'un établissement, le Département peut autoriser de légères variations dans des circonstances particulières.
 
--
+###### Art. 36 Allocation de ressources
 
-préside à l'élaboration des épreuves d'examen ;
+<sup>1</sup> En principe, les ressources nécessaires au fonctionnement des gymnases sont allouées sous forme de budgets qu'ils gèrent dans les limites de leur autonomie.
 
--
+###### Art. 37 Plan d'études
 
-propose au directeur le projet de budget de sa discipline ;
+<sup>1</sup> Le Département arrête le plan d'études de chaque discipline sur proposition de la Conférence des chefs de file et sur préavis de la CDGV.
 
--
+<sup>2</sup> Ces plans d'études respectent les plans d'études cadres édictés par les autorités intercantonales et fédérales.
 
-collabore avec les chefs de file des autres disciplines ;
+###### Art. 38 Moyens d'enseignement
 
--
+<sup>1</sup> Le choix des moyens d'enseignement est opéré par le maître, sous la responsabilité du directeur.
 
-représente ses collègues auprès de la direction et des instances cantonales ;
+###### Art. 39 Mesures de soutien
 
--
+<sup>1</sup> Le directeur décide, sur demande motivée des représentants légaux de l'élève, si nécessaire en collaboration avec les professionnels concernés, des mesures de soutien et d'encouragement pertinentes et les met en œuvre.
 
-participe aux séances des conférences cantonales de sa discipline.
+<sup>2</sup> Ces mesures sont destinées à l'élève présentant un trouble, un problème de santé ou une situation de handicap.
 
-2 Le directeur consulte les maîtres de la discipline avant de désigner le chef de file dont le mandat est
+<sup>3</sup> Ces mesures doivent garantir le respect des exigences de formation. Elles sont périodiquement réévaluées.
 
-limité et renouvelable.
+###### Art. 40 Cours facultatifs et leçons d'appui
 
-3 L'activité du chef de file donne lieu à une rétribution ou une décharge qui dépend de l'importance de
+<sup>1</sup> Des cours facultatifs et des leçons d'appui ou de mise à niveau peuvent être organisés par le directeur dans les limites du budget.
 
-sa discipline, des dimensions de son établissement et de son cahier des charges.
+<sup>2</sup> L'élève inscrit à un cours facultatif est tenu d'y participer pendant toute sa durée.
 
-Art. 17
+###### Art. 41 Activités parascolaires
 
-Conférences cantonales des chefs de file
+<sup>1</sup> Durant l'année scolaire, les établissements disposent au maximum de cinq jours, consécutifs ou non, pour des activités parascolaires. Le Département émet des instructions à ce sujet.
 
-1 Les chefs de file d'une discipline se réunissent en conférence cantonale au moins une fois par année,
+# Chapitre VI Évaluation
 
-sous la présidence de l'un d'entre eux, pour assurer la coordination de l'enseignement de leur branche
-et pour en proposer les programmes.
+###### Art. 42 Notes
 
-2 Le président est désigné par le département sur proposition de la conférence cantonale des chefs de
+<sup>1</sup> L'échelle des notes va de 6 (la meilleure) à 1 (la plus mauvaise). La note 4 est la limite inférieure du suffisant. Les notes exprimées au demi-point sont admises, sauf dispositions spéciales.
 
-file et sur préavis de la conférence des directeurs. Son activité donne lieu à une rétribution ou une
-décharge.
+<sup>2</sup> Le maître veille à la répartition équilibrée des contrôles notés durant l'année scolaire.
 
-3 Les conférences cantonales peuvent être appelées à collaborer entre elles. Elles collaborent aussi
+<sup>3</sup> Les maîtres de la classe veille à la répartition équilibrée des contrôles notés.
 
-avec les instances représentant d'autres ordres d'enseignement.
+###### Art. 43 Fraude et plagiat
 
-Art. 18
+<sup>1</sup> En cas de fraude ou de tentative de fraude dans un travail scolaire, en particulier en cas de plagiat, la note 1 est attribuée.
 
-Conférences cantonales des présidents
+# Chapitre VII Examens
 
-1 La conférence cantonale des présidents réunit au moins une fois par année les présidents des
+###### Art. 44 Candidat aux examens finals
 
-conférences cantonales des chefs de file. Elle est présidée par un représentant du département.
-2 Convoquée par son président ou à la demande d'un cinquième au moins de ses membres, elle se
+<sup>1</sup> Seul l'élève qui a accompli l'entier de la formation telle que prévue dans le plan d'études concerné peut se présenter aux examens finals.
 
-réunit pour donner son avis ou faire des propositions sur les questions pédagogiques touchant la
-répartition et la coordination des branches d'enseignement.
-3 Selon les cas, les directeurs peuvent également assister aux séances à titre consultatif.
+###### Art. 45 Dates
 
-6
+<sup>1</sup> La session ordinaire des examens finals a lieu, en principe, entre les mois de juin et de juillet.
 
-Art. 19
+<sup>2</sup> La session de rattrapage et l'éventuelle session spéciale ont lieu avant la fin de la première semaine de cours.
 
-Conseil des gymnases
+###### Art. 46 Disciplines d'examens
 
-1 Le conseil des gymnases (ci-après : le conseil) est un organe consultatif présidé par le chef du
+<sup>1</sup> Le Département fixe la liste des examens écrits et oraux de chaque école après consultation de la CDGV et de la Conférence cantonale des présidents dans le respect des dispositions supérieures.
 
-département ou le chef du service en charge de l'enseignement postobligatoire et composé de quinze à
-vingt membres au maximum désignés pour cinq ans par le Conseil d'Etat. Il comprend notamment des
-représentants du département, de la conférence des directeurs, de la conférence cantonale des
-présidents, des Hautes écoles, des associations professionnelles concernées, des associations
-d'élèves constituées au niveau cantonal et reconnues par le département, de l'économie et de la
-société civile.
-2 Le conseil se réunit au moins une fois par an sur convocation de son président ou à la demande de
+###### Art. 47 Matière et sujets
 
-cinq de ses membres.
+<sup>1</sup> Après accord entre les maîtres ayant des programmes parallèles, les chefs de file soumettent les sujets des épreuves écrites à l'approbation du directeur.
 
-3 Le conseil donne son avis sur les questions importantes de l'enseignement gymnasial.
+###### Art. 48 Coordination
 
-Chapitre III
+<sup>1</sup> La CDGV assure la coordination des examens dans le respect de l'autonomie de chaque établissement.
 
-Dispositions communes à toute formation
+###### Art. 49 Jury
 
-Section I
+<sup>1</sup> Lors d'une session d'examen ordinaire, le jury d'examen est constitué, en règle générale, du maître enseignant qui fonctionne comme examinateur et d'un expert extérieur à l'établissement désigné par le directeur.
 
-Admission
+<sup>2</sup> Pour les autres sessions, le jury est composé, en règle générale, du maître enseignant et d'au moins un expert.
 
-Art. 20
+<sup>3</sup> Le jury apprécie les épreuves écrites et orales. Les experts externes à l'établissement, collaborateurs de l'État ou non, reçoivent une indemnité fixée par le Département avec l'accord du Département en charge des finances[^2].
 
-Inscription
+###### Art. 50 Absence lors des examens
 
-1 Les délais et les modalités d'inscription sont annoncés dans la "Feuille des avis officiels du Canton de
+<sup>1</sup> Le directeur autorise l'élève qui, pour des raisons de force majeure, n'a pu se présenter aux examens de la session ordinaire ou les terminer, à les subir ou à les achever lors d'une session de rattrapage.
 
-Vaud" et sur le site internet du département.
+###### Art. 51 Fraude lors des examens
 
-2 Les élèves ne peuvent pas modifier les choix de formation opérés lors de leur inscription. La
+<sup>1</sup> Le directeur peut, après avoir pris l'avis du Conseil de direction, exclure de la session l'élève qui a eu recours à des moyens frauduleux. L'année est réputée échouée.
 
-conférence des directeurs peut toutefois déterminer des exceptions pour des cas particuliers, dans la
-limite des places disponibles et des possibilités d'organisation.
+# Chapitre VIII Fréquentation des cours
 
-Art. 21
+###### Art. 52 Obligation de suivre les cours et de participer aux activités
 
-Formations organisées, classes et options
+<sup>1</sup> Les élèves sont tenus de suivre tous les enseignements et de participer à toutes les activités obligatoires avec régularité et ponctualité. Les maîtres contrôlent la présence des élèves au début de chaque leçon.
 
-1 Le département détermine chaque année quelles formations sont organisées.
-2 Sur proposition de la conférence des directeurs et en fonction des effectifs, le département fixe
+<sup>2</sup> Les établissements tiennent un contrôle régulier des absences et des arrivées tardives des élèves.
 
-chaque année le nombre de classes ainsi que les options ouvertes dans chaque zone de recrutement et
-établissements pour toutes les filières de formation et formations complémentaires organisées.
+<sup>3</sup> Les absences et les arrivées tardives sans motifs valables sont suivies de sanctions pouvant aller jusqu'à l'exclusion définitive.
 
-Art. 22
+###### Art. 53 Justification d'absence
 
-Classes spéciales pour artistes et sportifs d'élite
+<sup>1</sup> Toute absence doit être justifiée par écrit auprès d'un membre du Conseil de direction.
 
-1 Le département peut autoriser l'ouverture de classes spéciales pour artistes et sportifs d'élite.
-2 Pour être admissible en classe spéciale pour artistes et sportifs d'élite, le candidat doit satisfaire à
+<sup>2</sup> Après trois jours d'absence, le Conseil de direction doit être informé des raisons de l'absence. Il apprécie le motif invoqué.
 
-des critères artistiques ou sportifs et scolaires fixés par le département et les milieux intéressés.
+<sup>3</sup> Le Conseil de direction peut exiger un certificat médical en cas d'absences répétées ou d'une absence d'une durée de trois jours consécutifs.
 
-3 Si le nombre de candidats admissibles est supérieur au nombre de places disponibles, la conférence
+<sup>4</sup> En cas de doute sur le bien-fondé d'un certificat médical, le Conseil de direction peut demander au médecin scolaire de l'établissement une vérification de celui-ci.
 
-des directeurs attribue celles-ci aux meilleurs candidats en fonction des critères définis à l'alinéa 2.
+###### Art. 54 Absence lors d'une épreuve
 
-4 En cas de désistement avant le début de l'année scolaire, la conférence des directeurs attribue les
+<sup>1</sup> En cas d'absence justifiée lors d'une épreuve, le maître impose en principe une épreuve de rattrapage à l'élève. L'élève qui ne se présente pas à cette épreuve de rattrapage sans motif reconnu valable reçoit la note 1.
 
-places vacantes conformément à l'alinéa 3.
+<sup>2</sup> Une absence dont le motif n'est pas reconnu valable conduit, en principe, à l'attribution de la note 1 à l'épreuve annoncée et manquée.
 
-5 Aucune admission en classe spéciale n'est possible en 3e année.
+###### Art. 55 Absences de longue durée
 
-7
+<sup>1</sup> En cas d'absence de longue durée pour des motifs reconnus valables, le directeur apprécie la situation de l'élève et peut décider de l'autoriser à répéter son année. Dans ce cas, cette dernière n'est pas considérée comme échouée.
 
-6 Si un élève échoue son année ou ne satisfait plus aux critères artistiques ou sportifs au sens de
+###### Art. 56 Congés
 
-l'alinéa 2, il ne peut pas poursuivre sa formation en classe spéciale.
+<sup>1</sup> Pour toute absence prévisible, une demande de congé écrite et clairement motivée doit être adressée d'avance au directeur, qui en apprécie le bien-fondé et décide de l'accorder ou non.
 
-Art. 23
+<sup>2</sup> Immédiatement avant ou après les vacances scolaires ou un jour férié, il n'est accordé de congé que dans des cas exceptionnels.
 
-Effectif des classes et des cours
+###### Art. 57 Départ en cours de formation
 
-1 En principe, l'effectif d'une classe ou d'un cours ne dépasse pas 26 élèves et n'est pas inférieur
+<sup>1</sup> L'abandon, sans motif reconnu valable par le directeur, au cours d'une année scolaire équivaut à l'échec de cette dernière.
 
-à 10 élèves.
+<sup>2</sup> En principe, l'élève ne peut abandonner sa formation sans déclaration écrite. S'il est mineur, celle-ci est établie par ses représentants légaux.
 
-2 En première année l'effectif d'une classe ou d'un cours ne dépasse pas, en principe, 24 élèves. Il en va
+<sup>3</sup> En l'absence de déclaration écrite, le directeur impartit un délai à l'élève ou à ses représentants légaux pour se positionner ou en établir une ; à défaut, le départ de l'élève est considéré comme un abandon, ce qui lui est signifié par écrit.
 
-de même pour les cours d'options complémentaires de 3e année.
+###### Art. 58 Congés de longue durée
 
-3 Le département peut déterminer des exceptions et en fixe les modalités.
-4 L'effectif est limité à 20 élèves dans les classes spéciales pour artistes et sportifs d'élite.
+<sup>1</sup> Sur demande écrite et motivée de l'élève ou de ses représentants légaux, le directeur peut accorder un congé jusqu'à concurrence de douze mois.
 
-Art. 24
+<sup>2</sup> Sur demande écrite et motivée de l'élève ou de ses représentants légaux, le directeur peut autoriser un élève à fréquenter un autre établissement de type gymnasial durant une année complète, notamment pour favoriser l'apprentissage d'une langue étrangère enseignée au gymnase. Cette année peut être validée par le directeur aux conditions fixées par le Département.
 
-Répartition des élèves dans les établissements
+# Chapitre IX Dispositions diverses
 
-1 La conférence des directeurs répartit les élèves entre les établissements à l'entrée et, le cas échéant,
+###### Art. 59 Relations avec les représentants légaux de l'élève mineur
 
-au cours des études.
+<sup>1</sup> Les représentants légaux de l'élève mineur sont tenus informés des résultats, du déroulement de la scolarité et de la fréquentation de l'école par le maître de classe, le doyen ou le directeur, sous la responsabilité de ce dernier.
 
-Art. 25
+###### Art. 60 Données personnelles de l'élève
 
-Admission en cours d'année scolaire et cas particuliers
+<sup>1</sup> La création de fichiers concernant l'élève par l'établissement n'est autorisée qu'en ce qui concerne le traitement des données personnelles nécessaires au suivi de l'élève et, le cas échéant, à la prise en compte de situations particulières d'élèves, à la gestion administrative et à l'organisation de l'établissement, à des fins statistiques ou de recherches scientifiques. Le principe de proportionnalité est respecté.
 
-1 En principe, aucun élève n'est admis en cours d'année scolaire.
-2 Les exceptions motivées, notamment par un changement de domicile ou par le caractère particulier
+<sup>2</sup> Lorsqu'un élève quitte un établissement gymnasial pour rejoindre un autre établissement gymnasial, son dossier personnel est transmis intégralement au directeur et aux professionnels du nouvel établissement.
 
-de certaines formations, sont réglées par la conférence des directeurs.
+<sup>3</sup> La loi du 11 septembre 2007 sur la protection des données personnelles[^12] est applicable pour le surplus.
 
-Art. 26
+###### Art. 61 Participation des élèves
 
-Auditeurs
+<sup>1</sup> Les élèves sont associés à la vie de l'établissement selon des modalités fixées par le règlement interne.
 
-1 Le directeur peut admettre à titre d'auditeur un élève non admissible sans examens aux conditions
+###### Art. 62 Activités hors cadre scolaire
 
-suivantes :
--
+<sup>1</sup> L'organisation, au sein de l'établissement, de clubs ou de groupements, de réunions, de collectes d'argent ou de signatures est soumise à l'autorisation du directeur.
 
-il doit remplir les mêmes conditions d'âge que les autres élèves ;
+<sup>2</sup> Il en va de même pour toute annonce ou communication affichée ou distribuée sur le périmètre de l'établissement.
 
--
+###### Art. 63 Propagande et publicité
 
-l'effectif de la classe permet de le recevoir.
+<sup>1</sup> Toutes formes de propagande et de publicité sont interdites dans les établissements. Est réservé le droit d'affichage et de diffusion des associations et syndicats des professionnels en milieu scolaire prévu par la loi sur l'enseignement obligatoire[^3], ainsi que celui des associations d'élèves constituées au niveau cantonal et reconnues par le Département.
 
-2 L'élève auditeur est soumis aux mêmes règles de discipline que les autres élèves.
-3 Le directeur, après avoir pris l'avis du conseil de classe, peut l'exclure en tout temps si sa conduite,
+<sup>2</sup> Le directeur peut consentir des exceptions justifiées par l'intérêt général.
 
-son assiduité ou son travail ne donne pas satisfaction.
-4 Un élève auditeur ne peut devenir élève régulier.
+###### Art. 64 Concours
 
-Art. 27
+<sup>1</sup> Les établissements peuvent organiser des concours, sous forme de travaux d'élèves.
 
-Age limite d'admission
+<sup>2</sup> Les modalités sont fixées par l'établissement.
 
-1 A l'admission, un élève ne peut avoir plus de deux années d'avance ou de retard sur l'âge normal des
+###### Art. 65 Cérémonie de promotion et prix
 
-élèves de sa volée.
+<sup>1</sup> Les titres sont remis aux impétrants lors d'une cérémonie organisée par l'établissement.
 
-2 Cette règle n'est pas applicable aux formations menant à la maturité spécialisée ou la maturité
+<sup>2</sup> Des prix peuvent être décernés aux élèves méritants.
 
-professionnelle, aux formations complémentaires ainsi qu'à l'Ecole de culture générale du soir.
-3 Le département peut accorder des dérogations sur préavis de la conférence des directeurs.
+# Chapitre X Corps enseignant
 
-8
+###### Art. 66 Titres pour l'enseignement
 
-Section II
-Art. 28
+<sup>1</sup> Le titre requis pour être engagé pour enseigner dans les gymnases est un diplôme d'enseignement pour les Écoles de maturité pour la ou les disciplines enseignées, reconnu en Suisse, conformément au règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) concernant la reconnaissance des diplômes d'enseignement pour les Écoles de maturité[^13].
 
-Examens d'admission
-Conditions
+<sup>2</sup> Pour enseigner les branches propres au certificat fédéral de capacité ou à la maturité professionnelle, l'enseignant doit remplir les conditions prévues par les lois fédérales et cantonales sur la formation professionnelle.
 
-1 Le candidat qui n'est pas admissible de droit doit satisfaire aux mêmes conditions d'âge et de
+###### Art. 67 Maîtres auxiliaires
 
-domicile que l'élève admissible sans examen ou être au bénéfice d'une dérogation de la conférence des
-directeurs.
-2 Aucun candidat ne peut se présenter aux examens d'admission s'il suit ou a suivi l'année en cours,
+<sup>1</sup> Le Département fixe les conditions d'engagement, en tant que maîtres auxiliaires, de personnes non pourvues des titres requis.
 
-tout ou partie du programme d'une classe qui lui aurait permis une promotion ordinaire dans la classe
-dans laquelle il souhaite être admis.
-3 Aucun candidat ne peut se présenter aux examens d'admission s'il suit ou a suivi,
+###### Art. 68 Chargés de cours
 
-même partiellement, un enseignement dans un gymnase vaudois. Le passage d'une école à une autre
-s'effectue par le biais des passerelles existantes.
-4 Le candidat peut se présenter deux fois au maximum aux examens d'admission.
-5 Exceptionnellement, selon les modalités fixées par le département, la conférence des directeurs peut
+<sup>1</sup> En principe, l'enseignement donné par un chargé de cours est une activité accessoire par rapport à son activité principale.
 
-dispenser d'une partie des examens un candidat non admissible de droit. Dans ce cas, l'admission est
-conditionnelle pour le premier semestre.
+<sup>2</sup> Le Département fixe les conditions d'engagement, de rémunération et de statut horaire des chargés de cours.
 
-Art. 29
+###### Art. 69 Maîtres remplaçants
 
-Organisation et contenu 1
+<sup>1</sup> Les titres requis pour les maîtres remplaçants sont, en principe, les mêmes que ceux qui sont exigés pour être titulaire du poste. Leur statut horaire et les conditions de rémunération sont alors ceux correspondant à leur titre d'enseignement.
 
-1 La session d'examens d'admission a lieu une fois par année. Son organisation est attribuée par le
+<sup>2</sup> Si le Service en charge de l'enseignement postobligatoire[^2] (ci-après : le Service) doit engager un maître remplaçant non pourvu des titres requis, les conditions relatives à son statut horaire et à sa rémunération sont les mêmes que les conditions initiales prévues pour la fonction correspondante de maître auxiliaire, au sens de l'article 67 du présent règlement.
 
-département à un ou plusieurs établissements.
+###### Art. 70 Procédure d'engagement des maîtres
 
-2 Les examens d'admission sont organisés pour l'entrée en 1re année de l'Ecole de maturité, de l'Ecole
+<sup>1</sup> Lorsqu'un poste est vacant dans un établissement, le directeur annonce au Service l'ouverture d'un concours en concertation avec la CDGV.
 
-de culture générale et de l'Ecole de commerce.
+<sup>2</sup> Avant de mettre un poste au concours, le directeur vérifie que l'article 35a de la loi[^1] a été appliqué.
 
-3 Ils sont composés d'épreuves écrites déterminées par le département et portent sur le programme de
+<sup>3</sup> Le Service publie le concours en précisant la nature du poste, les titres exigés, les conditions requises (au sens de l'article 66 du présent règlement) et le délai de postulation.
 
-l'année précédente.
+<sup>4</sup> Après consultation des doyens et du chef de file concerné, le directeur fait part au Département de son choix de candidat, pour validation formelle.
 
-4 Les modalités générales d'organisation sont fixées par le département, sur préavis de la conférence
+###### Art. 71 Premier engagement par contrat de durée déterminée d'une année, puis désignation par contrat de durée indéterminée
 
-des directeurs.
+<sup>1</sup> L'engagement initial est d'une durée d'un an conformément à l'article 80 de la loi scolaire[^8].
 
-5 Les modalités de défraiement des maîtres en charge des examens sont fixées par le département.
+<sup>2</sup> À la fin de la première année d'engagement, si l'enseignement du maître a donné satisfaction, un nouveau contrat est établi pour une durée indéterminée, sur la base d'un rapport d'évaluation et d'un préavis établis par le Conseil de direction de l'établissement.
 
-Art. 30
+<sup>3</sup> Le contrat de durée indéterminée tient lieu de désignation au sens de l'article 33 du règlement d'application de la loi du 12 novembre 2001 sur le personnel de l'État de Vaud[^14] (RLPers-VD).
 
-... 1
+###### Art. 72 Cumul de postes partiels et affectation principale
 
-1 ...
-2 ...
+<sup>1</sup> Si un maître est engagé par plusieurs établissements au sein du Département avec des contrats de postes à temps partiel, le cumul des taux d'activité ne peut pas dépasser les normes définies par la loi sur l'enseignement obligatoire[^3].
 
-Art. 31
+<sup>2</sup> Si un maître intervient dans plusieurs établissements au sein du Département, l'établissement dans lequel son taux d'activité est le plus élevé devient son établissement d'affectation principale.
 
-Conditions de réussite 1
+<sup>3</sup> Les activités professionnelles liées au temps de travail non librement géré, au sens de la loi sur l'enseignement obligatoire[^3], sont prioritairement dues à l'établissement d'affectation principale.
 
-1 L'examen d'admission est réussi si les conditions suivantes sont remplies :
+###### Art. 73 Aspects salariaux
 
-1
+<sup>1</sup> L'autorité chargée de rendre une décision de blocage de salaire ou d'augmentation annuelle supplémentaire est le chef de service, sur proposition du directeur.
 
--
+<sup>2</sup> Le responsable départemental des ressources humaines établit des comparaisons entre les pratiques des différents services d'enseignement.
 
-le total des notes d'examens est au moins égal à autant de fois 4 points qu'il y a de notes ;
+###### Art. 74 Maître détaché
 
--
+<sup>1</sup> En cas de détachement partiel, au sens de l'article 35a de la loi[^1], les directeurs concernés se concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
 
-...
-Modifié par le règlement du 25.09.2019 entré en vigueur le 01.11.2019
+<sup>2</sup> Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des indemnités prévues par le Département pour les maîtres itinérants.
 
-9
+<sup>3</sup> Le temps de déplacement est inclus dans le temps de travail non librement géré au sens de la loi sur l'enseignement obligatoire[^3].
 
--
+###### Art. 75 Absences
 
-...
+<sup>1</sup> Sauf cas d'urgence, un maître ne peut manquer une leçon sans en avoir préalablement obtenu l'autorisation du directeur.
 
--
+<sup>2</sup> Le directeur tient un contrôle écrit des absences des maîtres.
 
-aucune note n'est égale à 1.
+###### Art. 76 Décharges en fin de carrière et congés sabbatiques
 
-2 Le Conseil de direction de l'établissement dans lequel le candidat a passé l'examen apprécie les
+<sup>1</sup> Les dispositions relatives à l'octroi des décharges en fin de carrière sont réglées par la loi scolaire[^8].
 
-circonstances particulières.
+<sup>2</sup> Les modalités concernant l'octroi des congés sabbatiques prévus par la loi scolaire[^8] sont réglées par un règlement spécifique commun aux ordres d'enseignement bénéficiant de cette mesure.
 
-Art. 32
+###### Art. 77 Séances et conférences
 
-Admission dans un autre niveau que celui visé 1
+<sup>1</sup> En dehors des semaines ou des jours de cours, les maîtres peuvent être appelés, lorsque les besoins de l'enseignement l'exigent, à participer à des examens, des conférences et des séances de travail, en particulier dans les deux semaines précédant la rentrée d'août.
 
-1 Le département détermine les conditions auxquelles le candidat qui a échoué à l'examen d'admission
+###### Art. 78 Organisation des examens de rattrapage et de passage
 
-en 1re année de l'Ecole de maturité peut être admis en 1re année de l'Ecole de culture générale ou de
-l'Ecole de commerce.
-2 ...
-3 ...
+<sup>1</sup> La possibilité de convoquer les maîtres au sens de l'article 36a de la loi[^1] est limitée aux 10 jours ouvrables précédant la rentrée scolaire d'août.
 
-Section III
-Art. 33
+###### Art. 79 Rencontre, réunion ou assemblée des maîtres
 
-Organisation de l'enseignement
-Période d'enseignement
+<sup>1</sup> En principe, les rencontres pédagogiques ou culturelles, les réunions corporatives ou syndicales ne peuvent donner lieu à un congé que si leur déroulement sur le temps d'école se justifie par une organisation touchant d'autres secteurs d'enseignement, d'autres cantons ou d'autres pays.
 
-1 La période d'enseignement dure 45 minutes.
+<sup>2</sup> Si tout ou partie des maîtres d'un établissement désire se réunir pour faire connaître sa position, son statut est celui d'une assemblée des maîtres qui n'est alors pas présidée par le directeur ou un membre de la direction.
 
-Art. 34
+<sup>3</sup> Avec l'autorisation du directeur, elles peuvent avoir lieu dans les locaux scolaires.
 
-Journée d'enseignement
+###### Art. 80 Dossier personnel
 
-1 La journée d'enseignement des maîtres et des élèves ne peut compter plus de huit périodes. Les
+<sup>1</sup> Un dossier personnel est tenu par l'établissement. Les documents figurant dans le dossier font l'objet d'un bordereau.
 
-demi-journées ne peuvent comporter plus de cinq périodes consécutives. La pause de midi a une durée
-de 45 minutes au moins.
+<sup>2</sup> Un dossier technique se trouve au Service du personnel de l'État de Vaud et auprès du Service autorité d'engagement.
 
-Art. 35
+<sup>3</sup> De plus, le Service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou qu'il émet ; un bordereau est tenu à jour.
 
-Répartition horaire des disciplines
+###### Art. 81 Formation continue personnelle
 
-1 Le département arrête la répartition horaire des disciplines fondamentales et des options après
+<sup>1</sup> Par année scolaire, un maître peut prendre sur son horaire d'enseignement la moitié de sa formation continue obligatoire, telle que définie par le Département. Le maître travaillant à temps partiel bénéficie pleinement de cette mesure, quel que soit son taux d'activité. Les périodes prévues ne peuvent pas être reportées sur une autre année scolaire.
 
-consultation de la conférence des directeurs, de la conférence des présidents et des conférences des
-maîtres.
-2 Sur demande d'un établissement, le département peut autoriser de légères variations dans des
+<sup>2</sup> Le maître présente au directeur une demande de congé dès que les dates de la formation continue à laquelle il s'inscrit sont connues.
 
-circonstances particulières.
+<sup>3</sup> Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
 
-3 Le département arrête la répartition horaire des disciplines enseignées dans les classes spéciales
+###### Art. 82 Formation continue collective
 
-pour artistes et sportifs d'élite et de l'Ecole de culture générale du soir ainsi que dans les formations qui
-conduisent à la maturité spécialisée, après consultation de la conférence des directeurs.
+<sup>1</sup> Chaque établissement peut également organiser une journée ou deux demi-journées de formation continue collective avec mise en congé des élèves conformément à l'article 40 de la loi[^1]. Si ces deux demi-jours de congé ont déjà été octroyés, l'établissement présente une demande spéciale au Service.
 
-Art. 36
+###### Art. 83 Journées de formation supplémentaires
 
-Enveloppe pédagogique
+<sup>1</sup> Les jours de formation supplémentaires se prennent hors du temps d'enseignement, sauf congé particulier accordé par le directeur ou le Service.
 
-1 Les gymnases disposent d'une enveloppe pédagogique basée sur un taux de périodes par élève fixé
+###### Art. 84 Formation organisée par le Département
 
-par le département pour chaque année scolaire et pour chaque établissement.
+<sup>1</sup> Certaines actions de formation continue de grande envergure peuvent être organisées par le Département en partie sur temps d'enseignement.
 
-1
+###### Art. 85 Leçons particulières
 
-Modifié par le règlement du 25.09.2019 entré en vigueur le 01.11.2019
+<sup>1</sup> Sauf exception accordée par le directeur, les maîtres ne sont pas autorisés à donner des leçons particulières à leurs propres élèves.
 
-10
+###### Art. 86 Plaintes
 
-Art. 37
+<sup>1</sup> Les plaintes contre un maître sont adressées par écrit au directeur qui entend le plaignant et le maître concerné. Après les avoir entendus, il peut transmettre au Département un rapport, dont le maître reçoit copie.
 
-Plan d'études
+<sup>2</sup> Les plaintes contre un directeur sont adressées par écrit au Département, qui en informe le directeur.
 
-1 Le département arrête le plan d'études de chaque discipline sur proposition de la conférence des
+# Chapitre XI Discipline et sanctions
 
-chefs de file et sur préavis de la conférence des directeurs.
+###### Art. 87 Responsabilité des représentants légaux de l'élève mineur
 
-2 Ces plans d'études tiennent compte des plans d'études cadres édictés par les autorités
+<sup>1</sup> Les représentants légaux d'un élève mineur s'engagent à lui faire observer les règlements scolaires.
 
-intercantonales et fédérales.
+###### Art. 88 Responsabilité de l'élève
 
-Art. 38
+<sup>1</sup> L'élève est tenu d'observer les règles en vigueur de l'établissement. Il doit avoir une tenue appropriée et se conduire correctement dans l'ensemble du périmètre de l'établissement.
 
-Moyens d'enseignement
+###### Art. 89 Responsabilité de l'établissement
 
-1 Le choix des moyens d'enseignement est opéré par le maître, sous le contrôle du directeur.
+<sup>1</sup> Le directeur, les doyens et les maîtres assurent le maintien de l'ordre et de la discipline en classe et dans l'ensemble du périmètre de l'établissement. Ils sont tenus de faire respecter les règles en vigueur.
 
-Art. 39
+###### Art. 90 Sanctions
 
-Cours facultatifs et leçons d'appui
+<sup>1</sup> À l'exception de l'exclusion d'une leçon et des devoirs supplémentaires, les sanctions font l'objet d'un avis aux représentants légaux de l'élève mineur.
 
-1 Des cours facultatifs et des leçons d'appui ou de mise à niveau peuvent être organisés aux conditions
+<sup>2</sup> Une première sanction est suivie, en cas de récidive, d'une sanction plus forte.
 
-fixées par le département.
+###### Art. 91 Fraude et plagiat
 
-2 L'élève inscrit à un cours facultatif est tenu d'y participer pendant toute sa durée.
+<sup>1</sup> Toute fraude ou tentative de fraude dans un travail scolaire sera punie. Il en va de même du plagiat.
 
-Art. 40
+# Chapitre XII Écolage et taxe annuelle d'inscription
 
-Activités parascolaires
+###### Art. 92 Écolage[^15]
 
-1 Durant l'année scolaire, les établissements disposent au maximum de cinq jours, consécutifs ou non,
+<sup>1</sup> Chaque élève s'acquitte, avant le 30 novembre de chaque année, d'un écolage de 720 francs à titre de participation aux frais directement liés à l'enseignement menant au certificat de culture générale, à la maturité gymnasiale ou à la maturité spécialisée.
 
-pour des activités parascolaires. Le département émet des instructions à ce sujet.
+<sup>2</sup> Aucun écolage n'est perçu pour l'enseignement menant au certificat fédéral de capacité ou à la maturité professionnelle.
 
-Section IV
-Art. 41
+<sup>3</sup> Le Département fixe le montant des écolages relatifs aux formations complémentaires.
 
-Evaluation
-Notes
+<sup>4</sup> Pour les élèves admis sur la base d'accords intercantonaux, le montant de l'écolage est fixé sur la base de ces derniers.
 
-1 L'échelle des notes va de 6 (la meilleure) à 1 (la plus mauvaise). La note 4 est la limite inférieure du
+<sup>5</sup> Le montant de l'écolage est réduit d'un tiers pour les élèves dont les parents ont deux ou trois enfants à charge. Il est réduit de moitié pour les élèves dont les parents ont plus de trois enfants à charge.
 
-suffisant. Les demi-points sont admis.
+<sup>6</sup> L'écolage est dû même si l'élève interrompt ses études, sous réserve des cas de rigueur appréciés par le directeur.
 
-2 Pour les formations relevant de la législation sur la formation professionnelle, cette dernière
+###### Art. 93 Taxe annuelle d'inscription
 
-s'applique.
+<sup>1</sup> Chaque élève s'acquitte d'une taxe annuelle d'inscription dont le montant est fixé par le Département. Elle s'élève au maximum à 100 francs.
 
-Art. 42
+<sup>2</sup> Cette taxe est utilisée conformément au règlement du 3 mars 2000 des fonds des gymnases[^16].
 
-Fraude et plagiat
+###### Art. 94 Autres frais
 
-1 En cas de fraude ou de tentative de fraude dans un travail scolaire ou à l'examen, en particulier en cas
+<sup>1</sup> Sont notamment à la charge de l'élève :
 
-de plagiat, la note 1 est attribuée.
+- a. le matériel scolaire individuel ;
+- b. les repas, que ceux-ci soient pris ou non dans l'établissement ;
+- c. la participation à des manifestations et activités organisées ou proposées par l'établissement ;
+- d. les frais de transport.
 
-Section V
-Art. 43
+# Chapitre XIII Dispositions finales
 
-Examens
-Candidats aux examens finals
+###### Art. 95 Abrogation
 
-1 Seuls les élèves de 3e année sont admis aux examens finals.
-2 Pour les formations relevant de la législation sur la formation professionnelle les dispositions de
+<sup>1</sup> Le présent règlement abroge le règlement des gymnases du 6 juillet 2016[^17].
 
-cette dernière s'appliquent.
+###### Art. 96 Entrée en vigueur
 
-Art. 44
+<sup>1</sup> Le Département en charge de la formation est chargé de l'exécution du présent règlement qui entre en vigueur le 1<sup>er</sup> août 2022.
 
-Date
-
-1 La session ordinaire des examens finals a lieu en juin-juillet.
-
-11
-
-2 La session de rattrapage et l'éventuelle session spéciale ont lieu avant la fin de la première semaine
-
-de cours.
-
-Art. 45
-
-Disciplines d'examens
-
-1 Le département fixe la liste des examens écrits et oraux de chaque école après consultation de la
-
-conférence des directeurs et de la conférence cantonale des présidents.
-
-Art. 46
-
-Matière et sujets
-
-1 Sous réserve des alinéas 3 et 4 du présent article, les épreuves écrites et orales portent sur le
-
-programme des deux dernières années, sous réserve de dispositions particulières fixées par le
-département.
-
-2 Après accord entre les maîtres ayant des programmes parallèles, les chefs de file soumettent les
-
-sujets des épreuves écrites à l'approbation du directeur.
-
-3 Les épreuves écrites et orales des branches ou domaines relevant de la maturité professionnelle
-
-portent sur le programme défini par le plan d'études cadre de la maturité professionnelle.
-
-4 Les épreuves écrites et orales des disciplines relevant uniquement du CFC portent sur le
-
-programme défini par le plan de formation FIEc.
-
-Art. 47
-
-Coordination
-
-1 La conférence des directeurs assure, selon les besoins, la coordination des examens dans le respect
-
-de l'autonomie de chaque établissement.
-
-Art. 48
-
-Jury
-
-1 Lors d'une session d'examen ordinaire, le jury d'examen est constitué du maître enseignant qui
-
-fonctionne comme examinateur et d'un expert extérieur à l'établissement désigné par le directeur.
-2 Pour les autres sessions, le jury est composé du maître enseignant et d'un expert au moins.
-3 Le jury apprécie les épreuves écrites et orales. Les experts externes à l'établissement, collaborateurs
-
-de l'Etat ou non, reçoivent une indemnité fixée par le département avec l'accord du département en
-charge des finances.
-
-Art. 49
-
-Absence lors des examens
-
-1 Le directeur autorise l'élève qui, pour des raisons de force majeure, n'a pu se présenter aux examens
-
-de la session ordinaire ou les terminer, à les subir ou à les achever lors d'une session spéciale,
-organisée à son intention.
-
-Art. 50
-
-Fraude
-
-1 Le directeur peut, après avoir pris l'avis du conseil de direction, exclure de la session l'élève qui a eu
-
-recours à des moyens frauduleux. L'année est réputée échouée.
-
-12
-
-Section VI
-Art. 51
-
-Redoublement
-Redoublement volontaire
-
-1 Un élève promu ne peut pas répéter son année, sauf dans des situations particulières définies par le
-
-département.
-
-Art. 52
-
-Conditions lors du redoublement en Ecole de maturité et en Ecole de culture
-générale
-
-1 Un élève qui répète la 1re ou la 2e année doit obtenir un bulletin suffisant au premier semestre, faute
-
-de quoi il n'est pas autorisé à continuer sa classe.
-
-2 Les notes du bulletin du premier semestre doivent dans ce cas être établies sur deux notes au moins
-
-par discipline.
-
-3 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-Art. 53
-
-Conditions lors du redoublement en Ecole de commerce
-
-1 Un élève qui répète les deux derniers semestres suivis au sens de l'article 122 doit obtenir un bulletin
-
-suffisant à tous les semestres restants, faute de quoi il est en échec définitif.
-
-2 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-Art. 54
-
-Second redoublement
-
-1 Un élève peut redoubler une seule fois au cours de ses études gymnasiales.
-2 Toutefois, un élève qui a déjà redoublé peut effectuer la 3e année une seconde fois.
-
-Section VII
-Art. 55
-
-Fréquentation des cours
-
-Obligation de suivre les cours et de participer aux activités
-
-1 Les élèves sont tenus de suivre tous les enseignements et de participer à toutes les activités
-
-obligatoires avec régularité et ponctualité. Les maîtres contrôlent la présence des élèves au début de
-chaque leçon.
-2 Les établissements tiennent un contrôle régulier des absences et des arrivées tardives des élèves.
-3 Après trois jours d'absence, le directeur doit être informé des raisons de l'absence.
-4 Les absences et les arrivées tardives sans motifs valables sont punies par des sanctions pouvant
-
-aller jusqu'à l'exclusion définitive.
-
-Art. 56
-
-Justification d'absence
-
-1 Toute absence doit être justifiée par écrit auprès du directeur, qui apprécie le motif invoqué.
-2 Il peut exiger un certificat médical en cas d'absences répétées ou de longue durée.
-
-13
-
-Art. 57
-
-Absence lors d'une épreuve
-
-1 Lorsque le motif de l'absence lors d'une épreuve est reconnu valable, le maître peut en exiger le
-
-remplacement. L'élève qui se dérobe à cette exigence reçoit la note 1.
-
-2 Une absence dont le motif n'est pas reconnu valable conduit, en principe, à l'attribution de la note 1 à
-
-l'épreuve annoncée et manquée.
-
-Art. 58
-
-Absences de longue durée
-
-1 En cas d'absence de longue durée pour des motifs reconnus valables, le directeur apprécie la
-
-situation de l'élève et, après avoir pris l'avis du conseil de classe, peut décider en fin d'année scolaire de
-l'autoriser à répéter son année. Dans ce cas, cette dernière - ou les deux derniers semestres pour les
-élèves de l'Ecole de commerce - n'est pas considérée comme échouée.
-
-Art. 59
-
-Congés
-
-1 Pour toute absence prévisible, une demande de congé écrite et clairement motivée doit être adressée
-
-d'avance au directeur, qui en apprécie le bien-fondé et décide de l'accorder ou non.
-
-2 Immédiatement avant ou après les vacances scolaires ou un jour férié, il n'est accordé de congé que
-
-dans des cas exceptionnels.
-
-Art. 60
-
-Congés de longue durée, détachements et interruptions d'études
-
-1 Le directeur peut accorder un congé jusqu'à concurrence de trois mois. Dans des cas exceptionnels,
-
-le département peut accorder, sur préavis du directeur, un congé de plus longue durée.
-
-2 Le directeur peut autoriser un élève à fréquenter un autre établissement de type gymnasial durant une
-
-année complète notamment pour favoriser l'apprentissage d'une langue étrangère enseignée au
-gymnase. Il en informe le département. Cette année peut être validée par le directeur aux conditions
-fixées par le département.
-3 Le directeur peut autoriser une interruption d'études d'une année.
-
-Section VIII
-Art. 61
-
-Dispositions diverses
-
-Relations avec les parents ou le représentant légal de l'élève mineur
-
-1 Les parents ou le représentant légal de l'élève mineur sont tenus au courant des résultats et du
-
-déroulement de la scolarité par le maître de classe, le doyen ou le directeur, sous la responsabilité de
-ce dernier.
-
-Art. 62
-
-Départ en cours d'année
-
-1 L'abandon, sans motif accepté par l'autorité compétente, au cours d'une année scolaire équivaut à
-
-l'échec de cette dernière.
-
-14
-
-Art. 63
-
-Départ définitif
-
-1 En principe, l'élève ne peut quitter définitivement l'établissement sans déclaration écrite. S'il est
-
-mineur, celle-ci est produite par ses parents ou son représentant légal.
-
-2 En l'absence de déclaration écrite, le directeur impartit un délai à l'élève, à ses parents ou à son
-
-représentant légal pour réagir ; à défaut, le départ de l'élève est considéré comme définitif.
-
-Art. 64
-
-Participation des élèves
-
-1 Les élèves sont associés à la vie de l'établissement selon des modalités fixées par le règlement
-
-interne.
-
-Art. 65
-
-Activités extrascolaires
-
-1 L'organisation, dans le cadre de l'établissement, de clubs ou de groupements, de réunions, de
-
-collectes d'argent ou de signatures est soumise à l'autorisation du directeur.
-
-2 Il en va de même pour toute annonce ou communication affichée ou distribuée dans l'établissement
-
-ou sur son terrain.
-
-Art. 66
-
-Propagande et publicité
-
-1 Toutes formes de propagande et de publicité sont interdites dans les établissements. Est réservé le
-
-droit d'affichage et de diffusion des associations et syndicats des professionnels en milieu scolaire
-prévu par la loi sur l'enseignement obligatoire, ainsi que celui des associations d'élèves constituées au
-niveau cantonal et reconnues par le département.
-2 Le directeur peut consentir des exceptions justifiées par l'intérêt général.
-
-Art. 67
-
-Concours
-
-1 Les établissements peuvent organiser des concours, sous forme de travaux d'élèves.
-2 Les modalités sont fixées par l'établissement.
-
-Art. 68
-
-Promotions et prix
-
-1 Les titres sont remis aux impétrants lors d'une cérémonie organisée par l'établissement.
-2 Des prix peuvent être décernés aux élèves méritants.
-
-Chapitre IV
-Art. 69
-
-Ecole de maturité
-
-Admission
-
-1 Pour être admis de droit à l'Ecole de maturité, l'élève doit être porteur d'un certificat de fin d'études de
-
-la voie prégymnasiale.
-
-15
-
-Art. 70
-
-Passage à l'issue de la 1re année de l'Ecole de commerce à l'Ecole de maturité
-
-1 Les gymnases organisent durant le deuxième semestre de 1re année des cours préparatoires et des
-
-examens dans les branches de français et mathématiques, en vue du passage de l'Ecole de commerce
-à l'Ecole de maturité à l'issue de la 1re année.
-2 Pour être admis aux cours préparatoires, l'élève doit remplir les conditions suivantes :
-
--
-
-ne pas répéter son année ni avoir suivi, même partiellement, la 1re année de l'Ecole de maturité ;
-
--
-
-avoir un bulletin du premier semestre suffisant ;
-
--
-
-avoir obtenu un total de 15 points au premier semestre dans les branches de français,
-mathématiques et d'une des deux langues étrangères.
-
-3 L'élève qui a suivi les cours préparatoires peut être admis en 1re année de l'Ecole de maturité s'il
-
-remplit les conditions suivantes :
--
-
-avoir obtenu un bulletin du deuxième semestre suffisant ;
-
--
-
-avoir obtenu un total de 15 points au deuxième semestre dans les branches de français,
-mathématiques et d'une des deux langues étrangères ;
-
--
-
-avoir obtenu un résultat suffisant dans chacun des examens de français et de mathématiques.
-
-Art. 71
-
-Passage à l'issue de la 1re année de l'Ecole de culture générale à l'Ecole de
-maturité
-
-1 Les gymnases organisent durant le deuxième semestre de 1re année des cours préparatoires et des
-
-examens dans les branches de français et mathématiques en vue du passage de l'Ecole de culture
-générale en 1re année de l'Ecole de maturité.
-2 Pour être admis aux cours préparatoires, l'élève doit remplir les conditions suivantes :
-
--
-
-ne pas répéter son année ni avoir suivi, même partiellement, la 1re année de l'Ecole de maturité ;
-
--
-
-avoir un bulletin semestriel suffisant ;
-
--
-
-avoir obtenu un total de 15 points au premier semestre dans les branches de français,
-mathématiques et d'une des deux langues étrangères.
-
-3 L'élève qui a suivi les cours préparatoires peut être admis en 1re année de l'Ecole de maturité s'il
-
-remplit les conditions suivantes :
--
-
-avoir obtenu un bulletin annuel suffisant ;
-
--
-
-avoir obtenu un total de 15 points à la fin de l'année dans les branches de français, mathématiques
-et d'une des deux langues étrangères ;
-
--
-
-avoir obtenu un résultat suffisant dans chacun des examens de français et de mathématiques.
-
-16
-
-Art. 72
-
-Passage à l'issue de la 3e année de l'Ecole de culture générale à l'Ecole de
-maturité
-
-1 Sous réserve des articles 51, alinéa 1 et 54 du présent règlement, l'élève qui obtient le certificat de
-
-culture générale est admissible en 2e année de l'Ecole de maturité s'il réussit des examens spécifiques
-selon des modalités définies par le département.
-2 L'élève qui échoue à ces examens ne peut s'y présenter une seconde fois.
-3 L'élève transféré est responsable du rattrapage des disciplines nouvelles.
-
-Art. 73
-
-Options spécifiques
-
-1 Pour le début de sa 1re année de formation, l'élève doit choisir l'une des options spécifiques
-
-suivantes :
--
-
-arts visuels,
-
--
-
-biologie et chimie,
-
--
-
-économie et droit,
-
--
-
-espagnol,
-
--
-
-grec, italien, latin,
-
--
-
-musique,
-
--
-
-philosophie et psychologie,
-
--
-
-physique et applications des mathématiques.
-
-2 Un élève peut remplacer l'option spécifique suivie dans la voie secondaire prégymnasiale par une
-
-autre option spécifique.
-
-3 S'il choisit une option spécifique qu'il n'a pas suivie dans la voie prégymnasiale, l'élève est
-
-responsable du rattrapage nécessaire de la matière. Le directeur peut prévoir des mesures
-particulières.
-4 Le département peut fixer des conditions pour le choix de certaines options.
-
-Art. 74
-
-Options complémentaires
-
-1 Pour le début de sa 3e année de formation, l'élève choisit l'une des options complémentaires
-
-déterminées par le département.
-
-2 Le département peut fixer des conditions pour le choix de certaines options.
-
-Art. 75
-
-Ouverture de filières mention bilingue
-
-1 Le département peut autoriser l'ouverture de filières préparant à une maturité gymnasiale avec
-
-mention bilingue et fixe les modalités de formation.
-
-17
-
-2 Pour être admissible dans une filière préparant à une maturité bilingue, le candidat doit satisfaire à
-
-des critères fixés par le département.
-
-Art. 76
-
-Semestres et bulletins
-
-1 L'année scolaire est divisée en deux semestres.
-2 Des bulletins intermédiaires sont établis à la fin du premier semestre et, pour les élèves de première
-
-et deuxième années, au milieu du premier semestre.
-
-3 Les bulletins intermédiaires et le bulletin annuel sont transmis aux parents ou au représentant légal
-
-de l'élève mineur ou à l'élève majeur.
-
-Art. 77
-
-Notes et bulletins intermédiaires et notes annuelles
-
-1 Les notes des bulletins intermédiaires et annuels sont les moyennes des notes obtenues depuis le
-
-début de l'année. Elles sont exprimées au demi-point.
-
-Art. 78
-
-Nombre de notes
-
-1 Le nombre minimum de notes (contrôles notés) requis pour établir la note annuelle d'une discipline
-
-est de :
--
-
-3 notes pour 1 période d'enseignement hebdomadaire ;
-
--
-
-4 notes pour 2 périodes d'enseignement hebdomadaire ;
-
--
-
-6 notes pour 3 périodes d'enseignement hebdomadaire ;
-
--
-
-7 notes pour 4 périodes d'enseignement hebdomadaire ;
-
--
-
-8 notes pour 5 périodes d'enseignement hebdomadaire ;
-
--
-
-9 notes pour 6 périodes et plus d'enseignement hebdomadaire.
-
-2 Dans les disciplines incluant des travaux pratiques, une note de travaux pratiques au moins doit être
-
-attribuée.
-
-3 Lorsque plusieurs disciplines à faible dotation horaire sont regroupées dans un domaine, le
-
-département peut autoriser des dérogations à l'alinéa 1.
-
-4 Le maître veille à la répartition équilibrée des contrôles notés durant l'année scolaire.
-
-Art. 79
-
-Notes des domaines et options pluridisciplinaires
-
-1 Plusieurs disciplines peuvent être groupées en domaines ou en options pluridisciplinaires.
-2 Les moyennes calculées pour les notes des bulletins intermédiaires et les notes annuelles tiennent
-
-compte du poids respectif dans la grille horaire des dotations des disciplines composant les domaines
-ou les options pluridisciplinaires.
-
-18
-
-Art. 80
-
-Notes définitives
-
-1 Les titres sont décernés sur la base des moyennes obtenues lors de la dernière année durant laquelle
-
-la discipline a été enseignée selon les principes suivants :
--
-
-pour les disciplines ou les domaines d'études qui ne font pas l'objet d'un examen, la note définitive
-est la note annuelle ;
-
--
-
-pour les disciplines ou les domaines d'études qui font l'objet d'un examen, la note annuelle et la note
-d'examen ont le même poids dans le calcul de la note définitive ;
-
--
-
-les notes d'examen et la note définitive sont exprimées au demi-point.
-
-Art. 81
-
-Promotion et épreuves complémentaires
-
-1 Pour être promu, l'élève doit obtenir un bulletin annuel suffisant.
-2 Pour qu'un bulletin soit suffisant, l'élève doit remplir les conditions suivantes :
-
--
-
-obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
-
--
-
-obtenir au moins 16 points dans un groupe constitué du français, de la moyenne des moyennes des
-notes de la deuxième langue nationale et de la troisième langue, arrondie au demi-point, des
-mathématiques et de l'option spécifique ;
-
--
-
-ne pas avoir plus de quatre notes inférieures à 4.
-
-3 Lorsque l'insuffisance est due exclusivement au fait que l'élève a obtenu cinq notes annuelles
-
-inférieures à 4, les deux premières conditions prévues à l'alinéa 2 étant remplies, l'élève est néanmoins
-promu s'il obtient un résultat suffisant à une épreuve complémentaire, qu'il choisit parmi l'un des cinq
-domaines ou disciplines pour lesquels il n'a pas obtenu la note 4.
-4 Le département fixe les modalités de ces épreuves complémentaires qui ont lieu avant la rentrée
-
-d'août.
-
-5 Lorsque l'alinéa 3 ci-dessus ne peut pas ou plus s'appliquer, la conférence des maîtres peut
-
-promouvoir un élève dont le bulletin annuel est insuffisant, dans les cas limites ou lors de
-circonstances particulières. Une telle promotion porte sur l'année scolaire entière.
-
-Art. 82
-
-Travail de maturité
-
-1 Les élèves effectuent un travail de maturité, seuls ou en équipe, entre la 2e et la 3e année, selon le
-
-calendrier fixé par le directeur et les modalités fixées par le département.
-
-2 Le travail de maturité est évalué par un jury interne qui peut, le cas échéant, s'adjoindre un expert
-
-externe, sur la base de la mise en oeuvre du projet, du document écrit déposé et de la présentation
-orale.
-3 Le travail de maturité donne lieu à une note annuelle en 3e année.
-4 Le titre du travail de maturité est mentionné sur le certificat de maturité gymnasiale.
-
-19
-
-5 L'élève qui répète la 3e année choisit, pour le début de l'année scolaire, soit de conserver sa note, soit
-
-d'effectuer un nouveau travail de maturité. Dans ce dernier cas, la note attribuée au premier travail n'est
-pas conservée.
-6 Les experts internes à l'établissement et les experts externes, collaborateurs de l'Etat ou non,
-
-reçoivent une indemnité fixée par le département avec l'accord du département en charge des
-finances.
-
-Art. 83
-
-Obtention de la maturité gymnasiale
-
-1 Pour obtenir la maturité gymnasiale et le baccalauréat, l'élève doit remplir les conditions suivantes :
-
--
-
-obtenir un total des notes définitives, diminué de la somme des écarts à 4 des notes insuffisantes,
-au moins égal à autant de fois 4 points qu'il y a de notes ;
-
--
-
-ne pas avoir plus de quatre notes définitives inférieures à 4 ;
-
--
-
-obtenir un total des notes d'examen au moins égal à autant de fois 3,5 points qu'il y a d'examens
-écrits et oraux.
-
-2 Dans les cas limites ou au vu de circonstances particulières, la conférence des maîtres peut
-
-néanmoins attribuer le titre à un élève en échec. Dans ce cas, le directeur modifie la ou les notes en
-conséquence dans le cadre fixé par le département.
-
-Art. 84
-
-Session de rattrapage
-
-1 L'élève dont l'échec n'est dû qu'à l'examen peut se présenter à une session de rattrapage dont les
-
-modalités sont fixées par le département. Dans ce cas, seules les disciplines dont la note définitive est
-insuffisante font l'objet d'un examen. Les résultats des disciplines réussies restent acquis.
-2 L'article 83, alinéa 2 est applicable.
-
-Chapitre V
-
-Ecole de culture générale
-
-Section I
-
-Dispositions communes à toutes les options de l'Ecole de
-culture générale
-
-Art. 85
-
-Evaluation
-
-1 Les articles 76 à 80 relatifs à l'évaluation en Ecole de maturité sont applicables à l'Ecole de culture
-
-générale.
-
-Section II
-Art. 86
-
-Certificat de culture générale
-Admission 2
-
-1 Pour être admis de droit à l'Ecole de culture générale, l'élève doit être porteur d'un certificat de fin
-
-d'études de la voie prégymnasiale ou d'un certificat de fin d'études de la voie générale s'il a obtenu les
-totaux suivants dans un groupe constitué du français, des mathématiques et de l'allemand :
-2
-
-Modifié par le règlement du 04.05.2022 entré en vigueur le 01.05.2022
-
-20
-
--
-
-au moins 13.5 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
-
--
-
-au moins 14.5 points s'il a suivi deux disciplines en niveau 2 et une discipline en niveau 1.
-
-2 Un élève ayant échoué en voie prégymnasiale mais au bénéfice d'un certificat de la voie générale est
-
-admissible en Ecole de culture générale à condition d'avoir obtenu une moyenne annuelle finale de 4.0
-ou plus dans au moins deux disciplines du groupe restreint, dont le français et/ou les mathématiques.
-3 Le conseil de direction de l'établissement d'enseignement obligatoire d'où provient le candidat
-
-apprécie les cas limites ou les circonstances particulières et délivre le cas échéant une attestation
-d'admissibilité.
-
-Art. 87
-
-Passage de l'Ecole de maturité à l'Ecole de culture générale
-
-1 Le passage d'un élève de l'Ecole de maturité en 1re année de l'Ecole de culture générale est possible :
-
--
-
-pendant les deux premières semaines de la 1re année, sans condition ;
-
--
-
-à la fin du premier semestre de la 1re année, si l'élève obtient au moins 10,5 points dans un groupe
-constitué du français, des mathématiques et de la moyenne des moyennes des notes de la
-deuxième langue nationale et de la troisième langue, arrondie au demi-point ;
-
--
-
-à la fin de la 1re année si l'élève ne remplit pas les conditions de l'article 81 et s'il n'a pas déjà
-redoublé cette année.
-
-2 Le passage d'un élève de l'Ecole de maturité en 2e année de l'Ecole de culture générale est possible :
-
--
-
-à la fin de la 1re année si l'élève obtient au moins 10,5 points dans un groupe constitué du français,
-des mathématiques et de la moyenne des moyennes des notes de la deuxième langue nationale et
-de la troisième langue, arrondie au demi-point ;
-
--
-
-à la fin du premier semestre de la 2e année si l'élève conditionnel dont le bulletin est insuffisant
-obtient au moins 10.5 points dans un groupe constitué du français, des mathématiques et de la
-moyenne des moyennes des notes de la deuxième langue nationale et de la troisième langue,
-arrondie au demi-point ;
-
--
-
-à la fin de la 2e année, si l'élève ne remplit pas les conditions de l'article 81 et s'il peut redoubler son
-année conformément à l'article 54.
-
-3 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-4 En cas de passage à la fin du premier semestre, les notes annuelles sont établies sur la base des
-
-notes du deuxième semestre uniquement.
-
-5 En règle générale, l'élève qui a changé d'école est responsable du rattrapage des disciplines
-
-nouvelles.
-
-Art. 88
-
-Passage de l'Ecole de commerce à l'Ecole de culture générale
-
-1 Le passage d'un élève de l'Ecole de commerce en 1re année de l'Ecole de culture générale est
-
-possible :
--
-
-pendant les deux premières semaines de la 1re année, sans condition ;
-
--
-
-à la fin de la 1re année si l'élève ne remplit pas les conditions de promotion des 1er et 2e semestres.
-21
-
-Art. 89
-
-Options
-
-1 Les options à l'Ecole de culture générale sont les suivantes :
-
- artistique (arts visuels ou musique) ;
- santé ;
- sociopédagogique ;
- socio-éducative ;
- communication et information.
-
-Art. 90
-
-Stage pratique extrascolaire
-
-1 L'élève de l'Ecole de culture générale doit effectuer, lors de sa 2e année, un stage pratique
-
-extrascolaire de deux semaines au minimum, dans le domaine d'études de l'option choisie, sous la
-responsabilité d'un professionnel qualifié. Tout ou partie du stage se déroule, en principe, sur le temps
-de vacances scolaires.
-2 Le directeur valide le stage sur la base du rapport de stage établi par l'élève et de l'évaluation globale
-
-effectuée par l'entreprise ou l'institution.
-
-3 L'élève doit avoir fait valider le stage pratique extrascolaire pour se présenter aux examens finals.
-4 Le directeur peut dispenser de stage l'élève qui répète l'année, pour autant que le stage effectué lors
-
-de l'année scolaire précédente ait été validé.
-
-5 Le département fixe les modalités de mise en œuvre des stages.
-
-Art. 91
-
-Travail personnel
-
-1 Dans le cadre fixé par le département, le directeur arrête les modalités de mise en œuvre du travail
-
-personnel.
-
-2 Selon le calendrier fixé par le directeur, les élèves de l'Ecole de culture générale effectuent un travail
-
-personnel en 3e année.
-
-3 Le travail personnel permet à l'élève de démontrer ses capacités à résoudre et à présenter de façon
-
-autonome des tâches complexes dans les domaines d'études de l'option choisie.
-
-4 Pour les élèves de l'option socio-éducative, le travail personnel doit être interdisciplinaire et centré sur
-
-un projet (TIP).
-
-Art. 92
-
-Evaluation du travail personnel
-
-1 Pour les élèves des options artistique, santé, sociopédagogique ainsi que communication et
-
-information, le travail personnel donne lieu à une note annuelle.
-
-2 Pour les élèves de l'option socio-éducative, le travail personnel donne lieu à une note annuelle ; celle-
-
-ci compte également dans le calcul de la note annuelle des branches concernées.
-
-22
-
-3 L'évaluation du travail personnel tient compte de la mise en forme du document.
-
-Art. 93
-
-Promotion et épreuves complémentaires
-
-1 Pour être promu, l'élève doit obtenir un bulletin annuel suffisant.
-2 Pour qu'un bulletin soit suffisant, l'élève doit remplir les conditions suivantes :
-
--
-
-obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
-
--
-
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
-
--
-
-ne pas avoir plus de trois notes inférieures à 4.
-
-3 Lorsque l'insuffisance est due exclusivement au fait que l'élève a obtenu quatre notes annuelles
-
-inférieures à 4, les deux premières conditions prévues à l'alinéa 2 étant remplies, l'élève est néanmoins
-promu s'il obtient un résultat suffisant à une épreuve complémentaire, qu'il choisit parmi l'un des
-quatre domaines ou disciplines pour lesquels il n'a pas obtenu la note 4.
-4 Le département fixe les modalités de ces épreuves complémentaires qui ont lieu avant la rentrée
-
-d'août.
-
-5 Lorsque l'alinéa 3 ci-dessus ne peut pas ou plus s'appliquer, la conférence des maîtres peut
-
-promouvoir un élève dont le bulletin annuel est insuffisant, dans les cas limites ou lors de
-circonstances particulières. Une telle promotion porte sur l'année scolaire entière.
-
-Art. 94
-
-Conditions supplémentaires d'accès et de promotion pour les élèves de l'option
-socio-éducative
-
-1 Pour accéder en 2e année à l'option socio-éducative, l'élève doit avoir validé un stage préalable, aux
-
-conditions définies par le département.
-
-2 Pour être promu, l'élève de l'option socio-éducative qui remplit les conditions de promotion définies à
-
-l'article 93 doit avoir fait valider les stages prévus à la répartition horaire des disciplines de l'option. La
-non-validation des stages entraîne le doublement de l'année et un changement d'option, selon les
-modalités fixées par le département.
-3 Les cours de connaissances professionnelles spécifiques à l'option donnent lieu à un bulletin
-
-professionnel annuel.
-
-4 Un bulletin professionnel annuel insuffisant et comportant une note 1.0 entraîne le redoublement de
-
-l'année et le changement d'option, selon les modalités fixées par le département.
-5 Le directeur apprécie les circonstances particulières.
-
-Art. 95
-
-Obtention du certificat
-
-1 Pour obtenir le certificat de culture générale, l'élève doit remplir les conditions suivantes :
-
--
-
-obtenir un total des notes définitives au moins égal à autant de fois 4 points qu'il y a de notes ;
-
--
-
-ne pas avoir une somme des écarts à 4 des notes définitives insuffisantes (points négatifs)
-excédant 2 points ;
-
-23
-
--
-
-ne pas avoir plus de trois notes définitives inférieures à 4 ;
-
--
-
-obtenir un total des notes d'examen au moins égal à autant de fois 3,5 points qu'il y a d'examens
-écrits et oraux.
-
-2 Dans les cas limites ou au vu de circonstances particulières, la conférence des maîtres peut
-
-néanmoins attribuer le titre à un élève en échec. Dans ce cas, le directeur modifie la ou les notes en
-conséquence dans le cadre fixé par le département.
-
-Art. 96
-
-Session de rattrapage
-
-1 L'élève dont l'échec n'est dû qu'à l'examen peut se présenter à une session de rattrapage dont les
-
-modalités sont fixées par le département. Dans ce cas, seules les disciplines échouées font l'objet d'un
-examen. Les résultats des disciplines réussies restent acquis.
-2 L'article 95, alinéa 2 est applicable.
-
-Art. 97
-
-Admission des adultes à l'Ecole de culture générale du soir
-
-1 Le département peut autoriser l'ouverture de classes à l'Ecole de culture générale du soir.
-2 Pour être admissible à l'Ecole de culture générale du soir, le candidat doit être âgé d'au moins vingt
-
-ans. En outre, il doit être porteur d'un certificat fédéral de capacité ou être au bénéfice d'une formation
-jugée équivalente ou d'une expérience professionnelle.
-3 Le conseil de direction du gymnase en charge des cours de l'Ecole de culture générale du soir décide
-
-des admissions sur la base d'un dossier de motivation en relation avec un projet professionnel du
-candidat, du niveau scolaire et du nombre de places disponibles.
-4 Le département peut fixer des conditions supplémentaires d'admission.
-
-Section III
-Art. 98
-
-Certificat de maturité spécialisée
-Domaines
-
-1 L'Ecole de culture générale prépare au certificat de maturité spécialisée dans les domaines :
-
--
-
-des arts visuels ;
-
--
-
-de la communication et de l'information ;
-
--
-
-de la musique ;
-
--
-
-de la pédagogie ;
-
--
-
-de la santé ;
-
--
-
-du travail social.
-
-2 L'article 21, alinéa 1 du présent règlement est réservé.
-
-24
-
-Art. 99
-
-Titres pour l'admission
-
-1 Les porteurs d'un certificat de culture générale, quelle que soit l'option choisie, sont autorisés à
-
-poursuivre la formation menant au certificat de maturité spécialisée.
-
-2 Les porteurs d'un certificat de culture générale d'une option qui ne correspond pas au domaine visé
-
-du certificat de maturité spécialisée sont astreints à des compléments de formation dans les
-disciplines en relation avec le domaine professionnel visé.
-
-3 Le département peut fixer des conditions supplémentaires d'admission en concertation avec les
-
-écoles subséquentes.
-
-Art. 100
-
-Contenu et durée de la formation
-
-1 La formation qui conduit au certificat de maturité spécialisée dure une année et comprend :
-
--
-
-des prestations complémentaires, sous forme de cours ou stages, dans le domaine professionnel
-choisi ;
-
--
-
-un travail de maturité spécialisée dans le domaine professionnel choisi, préparé de façon
-personnelle ;
-
--
-
-le cas échéant, les compléments de formation exigés des porteurs d'un certificat de culture générale
-d'une option qui ne correspond pas au domaine visé.
-
-2 Le département en fixe les modalités, conformément aux règlements et directives de la Conférence
-
-des directeurs de l'instruction publique (CDIP).
-
-Art. 101
-
-Stages pratiques
-
-1 En principe, l'élève recherche lui-même la ou les éventuelles places de stage exigées dans le cadre
-
-des prestations complémentaires.
-
-2 Une convention régit les relations entre l'institution, le gymnase et l'élève.
-3 Les objectifs de la formation sont fixés par la convention et sont contrôlés notamment sur la base
-
-des rapports fournis par l'institution et l'élève.
-
-Art. 102
-
-Conditions d'obtention du titre
-
-1 Pour obtenir la maturité spécialisée, l'élève doit avoir :
-
--
-
-rempli les conditions, relatives aux prestations complémentaires dans le domaine professionnel
-choisi, fixées par le département ;
-
--
-
-obtenu au moins 4 à l'évaluation du travail de maturité spécialisée ;
-
--
-
-le cas échéant, avoir rempli les conditions relatives aux compléments de formation exigés des
-porteurs d'un certificat de culture générale d'une option qui ne correspond pas au domaine visé,
-fixées par le département.
-
-2 La conférence des maîtres apprécie les cas limites et les circonstances particulières.
-
-25
-
-Section IV
-Art. 103
-
-CFC d'assistant socio-éducatif et certificat de maturité
-professionnelle, orientation santé et social, travail social
-Description de la formation
-
-1 L'option socio-éducative de l'Ecole de culture générale prépare au certificat fédéral de capacité
-
-d'assistant socio-éducatif et au certificat de maturité professionnelle orientation santé et social, travail
-social.
-2 Elle est constituée de trois années (6 semestres) en école et d'une année de pratique professionnelle
-
-(2 semestres).
-
-Art. 104
-
-Contenu de la formation
-
-1 La formation comprend :
-
--
-
-une partie scolaire ;
-
--
-
-des cours de connaissances professionnelles en école ;
-
--
-
-une pratique professionnelle sous la forme de stages.
-
-2 Le département fixe les modalités de formation.
-
-Art. 105
-
-Pratique professionnelle de 4e année
-
-1 La pratique professionnelle de 4e année obéit aux modalités suivantes :
-
--
-
-l'élève participe activement à la recherche d'une place de stage ;
-
--
-
-un contrat de stage régit les relations entre l'institution et l'élève. Il est contrôlé et ratifié par le
-département ;
-
--
-
-les objectifs et les modalités du stage sont fixés par convention et sont contrôlés notamment sur la
-base des rapports fournis par l'institution et l'élève.
-
-Art. 106
-
-Travail interdisciplinaire
-
-1 Un dixième de l'enseignement menant à la maturité professionnelle est consacré à des travaux
-
-interdisciplinaires (travail interdisciplinaire dans les branches (TIB) et travail interdisciplinaire centré
-sur un projet (TIP)).
-2 Les travaux interdisciplinaires donnent lieu à des notes séparées qui comptent dans le certificat de
-
-maturité professionnelle.
-
-3 Le directeur est responsable des modalités de mise en œuvre de l'interdisciplinarité au sein de son
-
-établissement.
-
-Art. 107
-
-Promotion semestrielle dès la 2e année
-
-1 Pour être promu dans la maturité professionnelle, l'élève doit obtenir un bulletin semestriel suffisant.
-2 Pour qu'un bulletin semestriel soit suffisant, l'élève doit remplir les conditions suivantes :
-
-26
-
--
-
-obtenir une note globale au sens de l'Ordonnance du 24 juin 2009 sur la maturité professionnelle
-fédérale au moins égale à 4 ;
-
--
-
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
-
--
-
-ne pas avoir plus de deux notes inférieures à 4 dans les branches de maturité professionnelle.
-
-3 Un élève qui ne remplit pas les conditions de promotion une première fois est promu provisoirement.
-
-S'il ne les remplit pas une seconde fois, il est en échec définitif à la maturité professionnelle.
-4 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-Art. 108
-
-Session de rattrapage pour la maturité professionnelle
-
-1 Sous certaines conditions fixées par le département, une session de rattrapage est organisée pour
-
-l'élève en échec. Dans ce cas, seules les branches de la maturité professionnelle échouées font l'objet
-d'un examen. Les résultats des branches réussies restent acquis.
-
-Art. 109
-
-Accès à la procédure de qualification du certificat fédéral de capacité
-
-1 L'élève qui a satisfait aux conditions de réussite du certificat de culture générale et a validé la
-
-pratique professionnelle de 4e année peut se présenter à la procédure de qualification du certificat
-fédéral de capacité.
-
-Art. 110
-
-Conditions d'obtention du certificat fédéral de capacité
-
-1 Les conditions d'obtention du certificat fédéral de capacité sont définies par l'Ordonnance sur la
-
-formation professionnelle[E] .
-
-2 L'élève qui n'obtient pas la maturité professionnelle orientation santé et social mais satisfait aux
-
-exigences du CFC d'assistant socio-éducatif reçoit le certificat fédéral de capacité.
-[E] Ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
-
-Art. 111
-
-Conditions d'obtention du certificat de maturité professionnelle
-
-1 Pour obtenir le certificat de maturité professionnelle, l'élève doit remplir les conditions suivantes :
-
--
-
-obtenir une note globale au sens de l'Ordonnance du 24 juin 2009 sur la maturité professionnelle
-fédérale[F] au moins égale à 4 ;
-
--
-
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
-
--
-
-ne pas avoir plus de deux notes inférieures à 4.
-
-2 Les procédures de qualification peuvent être répétées une fois au maximum.
-3 Conformément à la législation sur la formation professionnelle, l'autorité cantonale décide de la
-
-validation des compétences acquises lors de la 1re année de formation.
-
-4 Le porteur d'un certificat de culture générale de l'option socio-éducative et du CFC d'assistant socio-
-
-éducatif qui remplit de plus les conditions de l'alinéa 1 du présent article, reçoit le certificat de maturité
-professionnelle orientation santé et social.
-27
-
-5 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-6 Le département fixe les modalités en cas d'échec.
-
-[F] Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
-
-Chapitre VI
-Art. 112
-
-Ecole de commerce
-
-Description de la formation
-
-1 L'Ecole de commerce prépare au certificat fédéral de capacité d'employé de commerce et au certificat
-
-fédéral de maturité professionnelle commerciale, orientation économie et services, type économie.
-
-Art. 113
-
-Contenu de la formation
-
-1 La formation menant au CFC et au certificat de maturité professionnelle comprend, conformément à
-
-la législation sur la formation professionnelle, trois ans (six semestres) en école et un stage, d'une
-durée d'une année, dans une entreprise ou institution agréées par le département.
-
-Art. 114
-
-Admission 2
-
-1 Pour être admis de droit à l'Ecole de commerce, l'élève doit être porteur d'un certificat de fin d'études
-
-de la voie prégymnasiale ou d'un certificat de fin d'études de la voie générale s'il a obtenu les totaux
-suivants dans un groupe constitué du français, des mathématiques et de l'allemand :
--
-
-au moins 13.5 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
-
--
-
-au moins 14.5 points s'il a suivi deux disciplines en niveau 2 et une discipline en niveau 1.
-
-2 Un élève ayant échoué en voie prégymnasiale mais au bénéfice d'un certificat de la voie générale est
-
-admissible en Ecole de commerce à condition d'avoir obtenu une moyenne annuelle finale de 4.0 ou
-plus dans au moins deux disciplines du groupe restreint, dont le français et/ou les mathématiques.
-3 Le conseil de direction de l'établissement d'enseignement obligatoire d'où provient le candidat
-
-apprécie les cas limites ou les circonstances particulières et délivre le cas échéant une attestation
-d'admissibilité.
-
-Art. 115
-
-Passage de l'Ecole de maturité ou de l'Ecole de culture générale à l'Ecole de
-commerce
-
-1 Le passage d'un élève de l'Ecole de maturité ou de l'Ecole de culture générale en 1re année de l'Ecole
-
-de commerce est possible :
--
-
-pendant les deux premières semaines de la 1re année, sans condition ;
-
--
-
-à la fin de la 1re année si l'élève ne remplit pas les conditions de l'article 81 ou de l'article 93 et s'il n'a
-pas déjà redoublé cette année.
-
-2 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-2
-
-Modifié par le règlement du 04.05.2022 entré en vigueur le 01.05.2022
-
-28
-
-Art. 116
-
-Parties pratiques intégrées
-
-1 L'élève de l'Ecole de commerce doit effectuer les périodes de Parties pratiques intégrées (PPI)
-
-prévues par le plan de formation FIEc, sous la responsabilité d'un professionnel qualifié. En principe,
-une partie des semaines de PPI se déroule sur le temps de vacances scolaires.
-2 Le directeur valide les PPI sur la base des rapports établis par l'élève et de l'évaluation globale
-
-effectuée par l'entreprise ou l'institution.
-
-3 L'élève doit avoir fait valider les PPI pour se présenter aux examens finals.
-4 Le directeur peut dispenser de PPI un élève redoublant, pour autant que les PPI effectuées aient été
-
-validées.
-
-5 Le département fixe les modalités de mise en œuvre des PPI.
-
-Art. 117
-
-Travail interdisciplinaire
-
-1 Un dixième de l'enseignement menant à la maturité professionnelle est consacré à des travaux
-
-interdisciplinaires (travail interdisciplinaire dans les branches (TIB) et travail interdisciplinaire centré
-sur un projet (TIP)).
-2 Les travaux interdisciplinaires donnent lieu à des notes séparées qui comptent dans le certificat de
-
-maturité professionnelle.
-
-3 Le directeur est responsable des modalités de mise en œuvre de l'interdisciplinarité au sein de son
-
-établissement.
-
-Art. 118
-
-Semestres et bulletins
-
-1 L'année scolaire est divisée en deux semestres, chacun faisant l'objet d'un bulletin comptant pour
-
-l'obtention du titre visé.
-
-2 Des bulletins intermédiaires sont établis, pour les élèves de 1re et 2e années, au milieu du premier
-
-semestre.
-
-3 Les bulletins intermédiaires et semestriels sont transmis aux parents ou au représentant légal de
-
-l'élève mineur ou à l'élève majeur.
-
-Art. 119
-
-Notes et bulletins intermédiaires et notes semestrielles
-
-1 Les notes des bulletins intermédiaires et semestriels sont les moyennes des notes obtenues depuis le
-
-début du semestre. Elles sont exprimées au demi-point.
-
-Art. 120
-
-Nombre de notes
-
-1 Conformément à la législation sur la formation professionnelle, chaque moyenne semestrielle doit
-
-être établie sur trois travaux notés au moins.
-
-29
-
-Art. 121
-
-Notes définitives
-
-1 Les titres sont décernés sur la base des moyennes obtenues lors de tous les semestres durant
-
-lesquels la branche a été enseignée selon les principes suivants :
--
-
-pour les branches ou les domaines qui ne font pas l'objet d'un examen, la note définitive (note
-d'école) est la moyenne des notes semestrielles obtenues durant toute la formation ;
-
--
-
-pour les branches ou les domaines qui font l'objet d'un examen, la note d'école au sens de la lettre a)
-du présent alinéa et la note d'examen ont le même poids dans le calcul de la note définitive.
-
-2 La note d'école, la note d'examen et la note définitive sont exprimées au demi-point, à l'exception des
-
-branches relevant uniquement du CFC dont la note définitive est exprimée au dixième.
-
-Art. 122
-
-Promotion semestrielle aux semestres un à cinq
-
-1 Pour être promu, l'élève doit obtenir un bulletin semestriel suffisant.
-2 Pour qu'un bulletin semestriel soit suffisant, l'élève doit remplir les conditions suivantes :
-
--
-
-obtenir une note globale au sens de l'Ordonnance du 24 juin 2009 sur la maturité professionnelle
-fédérale[F] au moins égale à 4 ;
-
--
-
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas deux
-points ;
-
--
-
-ne pas avoir plus de deux notes inférieures à 4 dans les branches de maturité professionnelle.
-
-3 Un élève qui ne remplit pas les conditions de promotion une première fois est promu provisoirement.
-
-S'il ne les remplit pas une seconde fois, il redouble les deux derniers semestres suivis.
-4 L'année d'enseignement ne peut être répétée qu'une fois.
-
-5 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-[F] Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
-
-Art. 123
-
-Bulletins CFC et MP partiels à l'issue de la 3e année
-
-1 Pour que les bulletins CFC et MP partiels soient suffisants, l'élève doit remplir les conditions fixées
-
-par la législation sur la formation professionnelle.
-
-2 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-Art. 124
-
-Sessions de rattrapage
-
-1 Sous certaines conditions fixées par le département, une session de rattrapage est organisée pour
-
-l'élève en échec. Dans ce cas, seules les branches échouées font l'objet d'un examen. Les résultats des
-branches réussies restent acquis.
-2 Les procédures de qualification du CFC peuvent être répétées deux fois au maximum et celles de la
-
-maturité professionnelle une seule fois.
-3 L'article 95, alinéa 2 est applicable.
-
-30
-
-Art. 125
-
-Poursuite de la formation en 4e année
-
-1 Sont autorisés à effectuer le stage pratique d'une année qui ouvre l'accès aux examens finals du CFC
-
-les élèves ayant suivi le cursus de l'Ecole de commerce et qui remplissent les conditions définies par le
-département.
-
-Art. 126
-
-Pratique professionnelle de 4e année et travail interdisciplinaire centré sur un
-projet (TIP)
-
-1 En principe, l'élève recherche lui-même une place de stage pour les semestres 7 et 8 de la formation.
-2 Un contrat de stage régissant les relations entre l'entreprise et l'élève est validé selon les modalités
-
-fixées par le département.
-
-3 Les compétences professionnelles sont évaluées par l'entreprise.
-4 Le travail interdisciplinaire centré sur un projet (TIP) / travail autonome (TA) est réalisé sous la
-
-responsabilité du répondant du gymnase durant l'année de stage.
-
-5 L'école s'assure du bon déroulement du stage et accompagne l'élève dans la recherche d'une place de
-
-stage.
-
-Art. 127
-
-Travail interdisciplinaire centré sur un projet (TIP) / Travail autonome (TA)
-
-1 Les élèves de l'Ecole de commerce effectuent en 4e année un travail interdisciplinaire centré sur un
-
-projet (TIP) / Travail autonome (TA).
-
-2 Les modalités de mise en œuvre sont fixées par le département.
-
-Art. 128
-
-Conditions d'obtention du certificat fédéral de capacité d'employé de commerce
-
-1 Les conditions d'obtention du titre sont définies par l'Ordonnance de formation d'employé de
-
-commerce[G] .
-
-2 Le directeur, après avoir pris l'avis du conseil de direction, apprécie les cas limites ou les
-
-circonstances particulières.
-
-[G] Ordonnance du 26.09.2011 sur la formation professionnelle initiale Employée de
-
-commerce/Employé de commerce avec certificat fédéral de capacité (RS 412.101.221.73)
-
-Art. 129
-
-Conditions d'obtention du certificat de maturité professionnelle
-
-1 Pour obtenir le certificat de maturité professionnelle, l'élève doit remplir les conditions suivantes :
-
--
-
-avoir obtenu le CFC d'employé de commerce ;
-
--
-
-remplir les conditions fixées par l'Ordonnance du 24 juin 2009 sur la maturité professionnelle
-fédérale (OMPr)[F] .
-
-2 L'élève qui n'obtient pas la maturité professionnelle, mais satisfait aux exigences du CFC d'employé
-
-de commerce reçoit le certificat fédéral de capacité.
-
-31
-
-3 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-[F] Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
-
-Art. 130
-
-Conditions d'obtention de l'attestation des branches de culture générale
-supplémentaires
-
-1 Pour obtenir l'attestation des branches supplémentaires, l'élève doit obtenir le CFC et remplir les
-
-conditions suivantes :
--
-
-obtenir une note globale au sens de l'Ordonnance du 24 juin 2009 sur la maturité professionnelle
-fédérale[F] au moins égale à 4 ;
-
--
-
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
-
--
-
-ne pas avoir plus de deux notes inférieures à 4.
-
-2 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
-[F] Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
-
-Chapitre VII
-
-Formations complémentaires
-
-Section I
-
-Passerelle permettant d'accéder aux Hautes écoles
-universitaires (Passerelle DUBS)
-
-Art. 131
-
-Admission et titres
-
-1 Sont admissibles à la formation préparant à l'examen passerelle délivrant le certificat d'examen
-
-complémentaire pour l'admission aux Hautes écoles universitaires, les porteurs d'un certificat de
-maturité professionnelle.
-
-2 Le conseil de direction du gymnase en charge de la formation préparant à l'examen passerelle décide
-
-des admissions sur la base d'un dossier de motivation du candidat et du nombre de places disponibles.
-3 Le département peut fixer des conditions d'admission supplémentaires.
-
-Art. 132
-
-Structure de formation
-
-1 En application de l'Ordonnance fédérale relative à l'examen complémentaire permettant aux titulaires
-
-d'un certificat fédéral de maturité professionnelle d'être admis aux hautes écoles universitaires[H] ,
-l'année de formation est composée de cours dans cinq domaines d'études :
--
-
-français ;
-
--
-
-allemand ou anglais ;
-
--
-
-mathématiques ;
-
--
-
-sciences expérimentales ;
-
--
-
-sciences humaines.
-
-32
-
-[H] Ordonnance du 19.12.2003 relative à la reconnaissance des certificats de maturité
-
-professionnelle pour l'admission aux hautes écoles universitaires (RS 413.14)
-
-Art. 133
-
-Conditions de réussite
-
-1 Pour obtenir le certificat d'examen complémentaire pour l'admission aux Hautes écoles universitaires,
-
-l'élève doit, dans les examens des cinq domaines d'études :
--
-
-obtenir un total de 20 points au moins ;
-
--
-
-ne pas avoir plus de deux notes inférieures à 4.0 ;
-
--
-
-ne pas avoir de note inférieure à 2.
-
-2 L'élève ne peut repasser qu'une seule fois l'examen auquel il a échoué.
-3 Les disciplines dans lesquelles il a obtenu au moins la note 5.0 lors de la première tentative sont
-
-considérées comme acquises.
-
-Section II
-Art. 134
-
-Autres formations complémentaires
-Formations complémentaires en vue de l'accès aux Hautes écoles spécialisées
-
-1 Le département peut organiser, d'entente avec les Hautes écoles spécialisées, des formations
-
-complémentaires de courte durée, en vue de l'accès à ces dernières. Elles donnent lieu à l'octroi d'une
-attestation.
-2 Le département fixe les modalités d'admission et de formation. Il peut prévoir des règles particulières
-
-en matière de domicile et d'écolage.
-
-Chapitre VIII
-Art. 135
-
-Corps enseignant
-
-Titres pour l'enseignement
-
-1 Le titre requis pour être engagé pour enseigner dans les gymnases est un diplôme d'enseignement
-
-pour les écoles de maturité pour la ou les branches enseignées, reconnu en Suisse, conformément au
-règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP)
-concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité.
-2 Pour les cours de connaissances professionnelles propres aux formations menant à la maturité
-
-professionnelle, le titre requis est celui exigé pour les enseignants de la formation professionnelle.
-
-Art. 136
-
-Maîtres auxiliaires
-
-1 Le département fixe les conditions d'engagement, en tant que maîtres auxiliaires, de personnes non
-
-pourvues des titres requis.
-
-33
-
-Art. 137
-
-Chargés de cours
-
-1 En principe, l'enseignement donné par un chargé de cours est une activité accessoire par rapport à
-
-son activité principale ; il est engagé pour des activités ne figurant pas à la grille horaire ou pour des
-cours de connaissances professionnelles des formations menant à la maturité professionnelle.
-2 Le département fixe les conditions d'engagement, de rémunération et de statut horaire des chargés
-
-de cours.
-
-Art. 138
-
-Maîtres remplaçants
-
-1 Les titres requis pour les maîtres remplaçants sont, en principe, les mêmes que ceux qui sont exigés
-
-pour être titulaire du poste. Leur statut horaire et les conditions de rémunération sont alors ceux
-correspondant à leur titre d'enseignement.
-
-2 Si le service en charge de l'enseignement postobligatoire (ci-après : le service) doit engager un maître
-
-remplaçant non pourvu des titres requis, les conditions relatives à son statut horaire et à sa
-rémunération sont les mêmes que les conditions initiales prévues pour la fonction correspondante de
-maître auxiliaire, au sens de l'article 136 du présent règlement.
-
-Art. 139
-
-Procédure d'engagement des maîtres
-
-1 Lorsqu'un poste est vacant dans un établissement, le directeur demande au service l'ouverture d'un
-
-concours avec l'accord de la conférence des directeurs.
-
-2 Avant de mettre un poste au concours, le service vérifie que l'article 35a de la loi[A] a été appliqué.
-3 Le service annonce le concours dans la "Feuille des avis officiels du Canton de Vaud", en précisant la
-
-nature du poste, les titres exigés, les conditions requises (au sens de l'article 135 du présent
-règlement) et le délai de postulation.
-
-4 Le service reçoit les dossiers de candidature, les étudie du point de vue de la recevabilité et les
-
-transmet au directeur.
-
-5 Le directeur examine les candidatures et propose ou non au service l'engagement d'un candidat après
-
-consultation des doyens et du chef de file concerné.
-
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-
-Art. 140
-
-Premier engagement par contrat de durée déterminée d'une année, puis
-désignation par contrat de durée indéterminée
-
-1 A la fin de la première année d'engagement, si l'enseignement du maître a donné satisfaction, un
-
-nouveau contrat est établi par le service pour une durée indéterminée, sur la base d'un rapport
-d'évaluation et d'un préavis établis par le conseil de direction de l'établissement. Ce contrat de durée
-indéterminée tient lieu de désignation au sens de l'article 33 du règlement d'application de la loi
-du 12 novembre 2001 sur le personnel de l'Etat de Vaud (RLPers-VD)[I] .
-2 Si, à l'issue de cette première année d'enseignement, l'activité professionnelle du maître ne répond
-
-pas aux exigences de l'enseignement, l'engagement prend fin et le service ne peut pas reconduire un
-contrat de durée déterminée.
-34
-
-[I] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 141
-
-Démission des maîtres
-
-1 Les démissions sont adressées au service par l'intermédiaire du directeur.
-
-Art. 142
-
-Affectation principale
-
-1 Si le contrat d'engagement d'un maître prévoit un enseignement dans deux ou plusieurs
-
-établissements relevant du même service, l'un est réputé, dans les dispositions contractuelles,
-établissement d'affectation principale.
-2 Les activités professionnelles liées au temps de travail non librement géré, au sens de la loi sur
-
-l'enseignement obligatoire, sont prioritairement dues à l'établissement d'affectation principale.
-
-Art. 143
-
-Cumul de postes partiels
-
-1 Si un maître est engagé par plusieurs services avec des contrats de postes à temps partiel, le cumul
-
-des taux d'activité ne peut pas dépasser les normes définies par la loi sur l'enseignement obligatoire[B] .
-[B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
-
-Art. 144
-
-Aspects salariaux
-
-1 L'autorité chargée de rendre une décision de blocage de salaire ou d'augmentation annuelle
-
-supplémentaire est le chef de service, sur proposition du directeur.
-
-2 Le responsable départemental des ressources humaines établit des comparaisons entre les pratiques
-
-des différents services d'enseignement.
-
-Art. 145
-
-Maître détaché
-
-1 En cas de détachement partiel, au sens de l'article 35a de la loi[A] , les directeurs concernés se
-
-concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
-2 Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des
-
-indemnités prévues par le département pour les maîtres itinérants.
-
-3 Le temps de déplacement est inclus dans le temps de travail non librement géré au sens de la loi sur
-
-l'enseignement obligatoire.
-
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-
-Art. 146
-
-Absences
-
-1 Sauf cas d'urgence, un maître ne peut manquer une leçon sans en avoir préalablement obtenu
-
-l'autorisation du directeur.
-
-2 Le directeur tient un contrôle écrit des absences des maîtres.
-
-35
-
-Art. 147
-
-Décharges en fin de carrière et congés sabbatiques
-
-1 Les dispositions relatives à l'octroi des décharges en fin de carrière sont réglées par la loi sur
-
-l'enseignement obligatoire[B] .
-
-2 Les modalités concernant l'octroi des congés sabbatiques prévus par la loi sur l'enseignement
-
-obligatoire sont réglées par un règlement spécifique commun aux ordres d'enseignement bénéficiant
-de cette mesure.
-[B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
-
-Art. 148
-
-Séances et conférences
-
-1 En dehors des semaines ou des jours de cours, les maîtres peuvent être appelés, lorsque les besoins
-
-de l'enseignement l'exigent, à participer à des examens, des conférences et des séances de travail, en
-particulier dans les deux semaines précédant la rentrée d'août.
-
-Art. 149
-
-Organisation des épreuves complémentaires et des examens de rattrapage
-
-1 La possibilité de convoquer les maîtres au sens de l'article 36a de la loi[A] est limitée aux 10 jours
-
-ouvrables précédant la rentrée scolaire d'août.
-
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-
-Art. 150
-
-Rencontre, réunion ou assemblée des maîtres
-
-1 En principe, les rencontres pédagogiques ou culturelles, les réunions corporatives ou syndicales ne
-
-peuvent donner lieu à un congé que si leur déroulement sur le temps d'école se justifie par une
-organisation touchant d'autres secteurs d'enseignement, d'autres cantons ou d'autres pays.
-
-2 Si tout ou partie des maîtres d'un établissement désire se réunir pour faire connaître sa position, son
-
-statut est celui d'une assemblée des maîtres qui n'est alors pas présidée par le directeur ou un membre
-de la direction.
-3 Avec l'autorisation du directeur, elles peuvent avoir lieu dans les locaux scolaires.
-
-Art. 151
-
-Dossier personnel
-
-1 Un dossier personnel est tenu par l'établissement. Les documents figurant dans le dossier font l'objet
-
-d'un bordereau.
-
-2 Un dossier technique se trouve au service du personnel de l'Etat de Vaud et auprès du service autorité
-
-d'engagement.
-
-3 De plus, le service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou qu'il
-
-émet ; un bordereau en est tenu à jour.
-
-Art. 152
-
-Formation continue personnelle
-
-1 Par année scolaire, un maître peut prendre sur son horaire d'enseignement la moitié de sa formation
-
-continue obligatoire, telle que définie par le département. Le maître travaillant à temps partiel bénéficie
-pleinement de cette mesure, quel que soit son taux d'activité.
-36
-
-2 Pour faciliter l'organisation des remplacements, chaque maître est à disposition de l'établissement
-
-pour 5 ou 6 périodes, ou plus avec son accord. Ces périodes de remplacement sont rémunérées selon
-des modalités et un tarif fixés par le département.
-3 Les périodes prévues aux alinéas 1 et 2 ne peuvent pas être reportées sur une autre année scolaire.
-4 Le maître présente au directeur une demande de congé dès que les dates de la formation continue à
-
-laquelle il s'inscrit sont connues.
-
-5 Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
-
-Art. 153
-
-Formation continue collective
-
-1 En plus des dispositions prévues à l'article 153, chaque établissement peut organiser une journée ou
-
-deux demi-journées de formation continue collective avec mise en congé des élèves, sur les deux demijours de congé supplémentaires prévus à l'article 40 de la loi[A] . Si ces deux demi-jours de congé ont
-déjà été octroyés, l'établissement présente une demande spéciale au service.
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-
-Art. 154
-
-Journées de formation supplémentaires
-
-1 Les jours de formation supplémentaires se prennent hors du temps d'enseignement, sauf congé
-
-particulier accordé par le directeur ou le service.
-
-Art. 155
-
-Formation organisée par le département
-
-1 Certaines actions de formation continue de grande envergure peuvent être organisées par le
-
-département en partie sur temps d'enseignement.
-
-Art. 156
-
-Leçons particulières
-
-1 Sauf exception accordée par le directeur, les maîtres ne sont pas autorisés à donner des leçons
-
-particulières à leurs propres élèves.
-
-Art. 157
-
-Plaintes
-
-1 Les plaintes contre un maître sont adressées par écrit au directeur qui statue. Après avoir entendu le
-
-maître, il peut transmettre au département un rapport, dont le maître reçoit copie.
-
-2 Les plaintes contre un directeur sont adressées par écrit au département, qui en informe le directeur.
-
-Chapitre IX
-Art. 158
-
-Discipline et sanctions
-
-Responsabilité des parents ou du représentant légal de l'élève mineur
-
-1 Les parents ou le représentant légal d'un élève mineur s'engagent à lui faire observer les règlements
-
-scolaires.
-
-37
-
-Art. 159
-
-Responsabilité de l'élève
-
-1 L'élève est tenu d'observer les règles en vigueur de l'établissement. Il doit avoir une tenue convenable
-
-et se conduire correctement tant au dehors qu'à l'intérieur de l'établissement.
-
-Art. 160
-
-Responsabilité de l'établissement
-
-1 Le directeur, les doyens et les maîtres assurent le maintien de l'ordre et de la discipline en classe et
-
-dans l'établissement. Ils sont tenus de faire respecter les règles en vigueur.
-
-Art. 161
-
-Sanctions
-
-1 A l'exception de l'exclusion d'une leçon et des devoirs supplémentaires, les sanctions font l'objet d'un
-
-avis aux parents ou au représentant légal de l'élève mineur.
-
-2 Une première sanction est suivie, en cas de récidive, d'une sanction plus forte.
-
-Art. 162
-
-Fraude et plagiat
-
-1 Toute fraude ou tentative de fraude dans un travail scolaire sera punie. Il en va de même du plagiat.
-
-Chapitre X
-Art. 163
-
-Ecolage et taxe annuelle d'inscription
-
-Ecolage
-
-1 Chaque élève s'acquitte, avant le 30 novembre de chaque année, d'un écolage de 720 francs à titre de
-
-participation aux frais directement liés à l'enseignement menant au certificat de culture générale, à la
-maturité gymnasiale, à la maturité spécialisée ou au certificat d'examen complémentaire pour
-l'admission aux hautes écoles universitaires.
-2 Aucun écolage n'est perçu pour l'enseignement menant au CFC ou à la maturité professionnelle.
-3 Le département fixe le montant des écolages relatifs aux formations complémentaires.
-4 Pour les élèves admis sur la base d'accords intercantonaux, le montant de l'écolage est fixé sur la
-
-base de ces derniers.
-
-5 Le montant de l'écolage est réduit d'un tiers pour les élèves dont les parents ont deux ou trois enfants
-
-à charge. Il est réduit de moitié pour les élèves dont les parents ont plus de trois enfants à charge.
-
-6 L'écolage est dû même si l'élève interrompt ses études, sous réserve des cas de rigueur appréciés par
-
-le directeur.
-
-Art. 164
-
-Taxe annuelle d'inscription
-
-1 Chaque élève s'acquitte d'une taxe annuelle d'inscription dont le montant est fixé par le département.
-
-Elle s'élève au maximum à 100 francs.
-
-2 Cette taxe est utilisée conformément au règlement du 3 mars 2000 des fonds des gymnases[J] .
-
-[J] Règlement du 03.03.2000 des fonds des élèves des gymnases (BLV 412.11.3)
-
-38
-
-Art. 165
-
-Autres frais
-
-1 Sont notamment à la charge de l'élève :
-
--
-
-le matériel scolaire individuel ;
-
--
-
-les repas, que ceux-ci soient pris ou non dans l'établissement ;
-
--
-
-la participation à des manifestations et activités organisées ou proposées par l'établissement ;
-
--
-
-les frais de transport.
-
-Chapitre XI
-Art. 166
-
-Dispositions transitoires et finales
-
-Dispositions transitoires
-
-1 Les élèves qui suivent une formation conduisant à l'obtention du certificat de culture générale, option
-
-commerce / communication et information, et qui l'ont débutée avant le 31 août 2014, la terminent
-selon les dispositions de l'ancien droit.
-
-Art. 167
-
-Abrogation
-
-1 Le présent règlement abroge le règlement des gymnases du 13 août 2008.
-
-Art. 168
-
-Entrée en vigueur
-
-1 Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent
-
-règlement qui entre en vigueur le 1er août 2016.
-
-39
+[^1]: Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+[^4]: Règlement du 06.07.2022 de l'École de commerce (BLV 413.04.1)
+[^5]: Règlement du 06.07.2022 de l'École de maturité (BLV 412.12.1)
+[^6]: Règlement du 06.07.2022 de l'École de culture générale (BLV 413.05.1)
+[^7]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 3; entrée en vigueur au 01.08.2025)
+[^8]: Loi scolaire du 12.06.1984 (BLV 400.01)
+[^9]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^10]: Historique: Modif. 1 du 28.06.2023 (Modification Al. 6; entrée en vigueur au 01.08.2023) / Modif. 2 du 05.11.2025 (Modification tArt; entrée en vigueur au 01.08.2025; Modification Al. 1,3,5; entrée en vigueur au 01.08.2025)
+[^11]: Historique: Modif. 1 du 28.06.2023 (Modification Al. 4; entrée en vigueur au 01.08.2023) / Modif. 2 du 05.11.2025 (Modification Al. 4; entrée en vigueur au 01.08.2025)
+[^12]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^13]: Règlement de la CDIP du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale
+[^14]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^15]: Historique: Modif. 2 du 05.11.2025 (Abrogation Al. 3; entrée en vigueur au 01.08.2025)
+[^16]: Règlement du 03.03.2000 des fonds des élèves des gymnases (BLV 412.11.3)
+[^17]: Règlement du 06.07.2016 des gymnases (BLV 412.11.1)
