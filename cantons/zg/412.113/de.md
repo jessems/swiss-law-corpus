@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/1995/show_as_json"
+version: "2022-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/2359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ format: "lexwork"
 
 Reglement<br>über die Promotion an den öffentlichen Schulen \*
 
-Vom 5. Juni 1982 (Stand 1. August 2019)
+(Promotionsreglement, PromR)
+
+Vom 5. Juni 1982 (Stand 1. August 2022)
 
 Der Bildungsrat des Kantons Zug,
 
-gestützt auf § 17 Abs. 2 des Schulgesetzes vom 27. September 1990[^1] und § 5 Abs. 1 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2],
+gestützt auf § 17 Abs. 3 und § 65 Abs. 3a Bst. a des Schulgesetzes vom 27. September 1990[^1] in Verbindung mit § 5 Abs. 1 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2], \*
 
 beschliesst:
 
@@ -27,13 +29,13 @@ beschliesst:
 
 <sup>1</sup> Die Beurteilung stützt sich auf die «Grundsätze Beurteilen und Fördern B&F».
 
-<sup>2</sup> Die Schüler der Primarstufe und Sekundarstufe I werden in den Fachkompetenzen sowie den Lern-, Selbst- und Sozialkompetenzen beurteilt und gefördert.
+<sup>2</sup> Die Schüler der Primarstufe und Sekundarstufe I werden in den fachlichen, methodischen, sozialen und personalen Kompetenzen beurteilt und gefördert. \*
 
 ###### § 1a \* Zeugnisse
 
 <sup>1</sup> Jede Klassenlehrperson hat für ihre Schüler Ende Schuljahr und ab der 2. Primarklasse zusätzlich Ende Januar ein Zeugnis auszustellen. \*
 
-<sup>2</sup> Das Zeugnis enthält die Beurteilung der Lern-, Selbst- und Sozialkompetenzen (überfachliche Kompetenzen). Ab der 2. Primarklasse gibt es zudem über den Lernerfolg in den Fachkompetenzen in Noten Auskunft. \*
+<sup>2</sup> Das Zeugnis enthält ab der 2. Primarklasse die Bewertung der fachlichen Kompetenzen in Noten und ab der 3. Primarklasse zusätzlich die Bewertung der personalen und sozialen Kompetenzen. Die Bewertung der methodischen Kompetenzen wird bei den fachlichen Kompetenzen miteinbezogen. \*
 
 ###### § 2 \* Noten
 
@@ -52,31 +54,37 @@ beschliesst:
 
 <sup>5</sup> Im Religionsunterricht richtet sich die Pflicht zur Zeugnisnote nach den Weisungen der Katholischen Kirche Zug bzw. der Reformierten Kirche Kanton Zug. Anstelle der Zeugnisnote kann der Besuch des Religionsunterrichts nach Weisungen der öffentlich-rechtlich anerkannten Kirchen mit dem Vermerk «besucht» bestätigt werden. \*
 
-###### § 3 \* Beurteilung der Lern-, Sozial- und Selbstkompetenzen
+###### § 3 \* Beurteilung der sozialen und personalen Kompetenzen \*
 
-<sup>1</sup> Die Lern-, Sozial- und Selbstkompetenzen werden aufgrund von folgenden Lernzielen beurteilt: Der Schüler
+<sup>1</sup> Bei den sozialen Kompetenzen werden folgende Bereiche beurteilt: \*
 
-- a) organisiert Arbeiten sinnvoll;
-- b) schätzt eigene Fähigkeiten realistisch ein;
-- c) arbeitet mit anderen zielorientiert zusammen;
-- d) verhält sich respektvoll;
-- e) motiviert sich für das Lernen;
-- f) übernimmt Verantwortung.
+- a) \* Dialog- und Kooperationsfähigkeit
+- b) \* Konfliktfähigkeit
+- c) \* Respektvoller Umgang
+- d) \* …
+- e) \* …
+- f) \* …
+
+<sup>1a</sup> Bei den personalen Kompetenzen werden folgende Bereiche beurteilt: \*
+
+- a) Selbstreflexion
+- b) Selbständigkeit
+- c) Eigenständigkeit
 
 <sup>2</sup> Die Wahrnehmungen in Bezug auf den Erfüllungsgrad der Lernziele werden auf einer vierstufigen Skala aufgezeigt:
 
-- a) \* • • • • = deutlich erkennbar
-- b) \* • • • = ausreichend erkennbar
-- c) \* • • = teilweise erkennbar
-- d) \* • = noch nicht erkennbar
+- a) \* • • • • übertrifft die Anforderungen
+- b) \* • • • erfüllt die Anforderungen
+- c) \* • • erfüllt die Anforderungen mehrheitlich
+- d) \* • erfüllt die Anforderungen kaum
 
-<sup>2a</sup> Für die Erfüllung der Lernziele in den Lern-, Sozial- und Selbstkompetenzen ist \*
+<sup>2a</sup> Für die Erfüllung der Lernziele in den sozialen und personalen Kompetenzen ist \*
 
-- • • • ausreichend erkennbar
+- • • • \* erfüllt die Anforderungen
 
 als Normbereich definiert.
 
-<sup>3</sup> Als Grundlage für die Beurteilung in den Lern-, Sozial- und Selbstkompetenzen im Zeugnis dienen die Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen (nachfolgend Beobachtungs- und Beurteilungsunterlagen genannt). \*
+<sup>3</sup> Als Grundlage für die Beurteilung der sozialen und personalen Kompetenzen im Zeugnis dienen die Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen. \*
 
 ###### § 4 Zeugnisnote in heimatlicher Sprache und Kultur \*
 
@@ -117,9 +125,13 @@ als Normbereich definiert.
 
 <sup>3</sup> Bemerkungen allgemeiner Art (Charaktereigenschaften usw.) sind im Zeugnis zu unterlassen. \*
 
+###### § 6a \* Gespräch zum Eintritt in die 1. Primarklasse
+
+<sup>1</sup> Die Kindergarten-Klassenlehrperson orientiert die Erziehungsberechtigten und deren Kind über den Lernstand in den entwicklungsorientierten Zugängen und in den fachlichen Kompetenzen im Übergang zur 1. Klasse.
+
 ###### § 7 \* Orientierungsgespräche
 
-<sup>1</sup> Die Klassenlehrperson orientiert die Erziehungsberechtigten und ihr Kind über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den Fachkompetenzen sowie den Lern-, Selbst- und Sozialkompetenzen. Als Grundlage dienen die Beobachtungs- und Beurteilungsunterlagen.
+<sup>1</sup> Die Klassenlehrperson orientiert die Erziehungsberechtigten und deren Kind über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, sowie in den sozialen und personalen Kompetenzen. Als Grundlage dienen Leistungsbelege und die Beobachtungs- und Beurteilungsunterlagen. \*
 
 <sup>2</sup> Orientierungsgespräche finden in der 1. bis 4. Primarklasse sowie in der 1. und 2. Klasse der Sekundarstufe I statt. \*
 
@@ -288,10 +300,10 @@ als Normbereich definiert.
 
 <sup>3</sup> Folgende Kriterien sind aufgrund einer Gesamtbeurteilung massgebend: \*
 
-- a) \* die Leistungen des Schülers in den Fächern bzw. Fachbereichen Mathematik, Deutsch, Französisch, Englisch, «Räume, Zeiten, Gesellschaft», Natur und Technik unter Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung, wobei
+- a) \* die fachlichen Kompetenzen des Schülers, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern bzw. Fachbereichen Mathematik, Deutsch, Französisch, Englisch, «Räume, Zeiten, Gesellschaft» und Natur und Technik unter Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung, wobei
   -  Realschüler überwiegend gute Leistungen erbringen;
   -  Sekundarschüler überwiegend ungenügende Leistungen erbringen;
-- b) \* die Lern-, Sozial- und Selbstkompetenzen des Schülers;
+- b) \* die sozialen und personalen Kompetenzen des Schülers;
 - c) \* die Neigungen und Interessen des Schülers.
 
 <sup>4</sup> Der Wechsel der Schulart erfolgt auf Beginn eines Schuljahres. Das Lehrerteam des betreffenden Schülers und die Erziehungsberechtigten entscheiden gemeinsam. Können sie sich nicht einigen, entscheidet der Rektor. \*
@@ -363,9 +375,9 @@ als Normbereich definiert.
 <sup>2</sup> Für den Zuweisungsentscheid sind folgende Kriterien massgebend:
 
 - a) Besuch des Niveaus A in den Niveaufächern;
-- b) \* die Leistungen in den Fächern, welche die Erfahrungsnote bilden. Für den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein Orientierungswert von 5.2, für den Eintritt in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert von 5.0;
+- b) \* die fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern, welche die Erfahrungsnote bilden. Für den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein Orientierungswert von 5,2, für den Eintritt in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert von 5,0;
 - b1) \* der Verlauf der Entwicklung des Schülers im ersten Semester des Schuljahres, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
-- c) die Lern-, Sozial- und Selbstkompetenzen des Schülers;
+- c) \* die sozialen und personalen Kompetenzen des Schülers;
 - d) die Neigungen und Interessen des Schülers.
 
 <sup>3</sup> Die Lehrperson hält entsprechende Feststellungen in den Beobachtungs- und Beurteilungsunterlagen fest.
@@ -395,7 +407,7 @@ als Normbereich definiert.
 <sup>1</sup> Sofern die Klassenlehrperson die Zuweisung nicht unterstützt und somit kein Zuweisungsentscheid vorliegt, kann der Schüler auf Anmeldung am Abklärungstest teilnehmen, wenn er folgende Voraussetzungen erfüllt: \*
 
 - a) \* Besuch des Niveaus A in den Niveaufächern;
-- b) \* eine Erfahrungsnote von mindestens 4,50 für die Fachmittelschule und die Wirtschaftsmittelschule sowie von 4,80 für das Kurzzeitgymnasium im ersten Semester des betreffenden Schuljahres.
+- b) \* eine Erfahrungsnote von mindestens 4,5 für die Fachmittelschule und die Wirtschaftsmittelschule sowie von 4,8 für das Kurzzeitgymnasium im ersten Semester des betreffenden Schuljahres.
 
 <sup>2</sup> Die Anmeldung zum Abklärungstest erfolgt bis spätestens 20. März durch die Erziehungsberechtigten. Der Anmeldung beizulegen sind folgende Vorakten: \*
 
@@ -700,6 +712,33 @@ GS 22, 291
 | 05.09.2018 | 01.08.2019 | § 32 Abs. 6 | aufgehoben | GS 2019/041 |
 | 05.09.2018 | 01.08.2019 | § 32 Abs. 7 | aufgehoben | GS 2019/041 |
 | 05.09.2018 | 01.08.2019 | § 32 Abs. 8 | eingefügt | GS 2019/041 |
+| 03.03.2021 | 01.08.2022 | Erlasstitel | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | Ingress | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 1 Abs. 2 | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 1a Abs. 2 | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 | Titel geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1 | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, a) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, b) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, c) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, d) | aufgehoben | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, e) | aufgehoben | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, f) | aufgehoben | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 1a | eingefügt | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, a) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, b) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, c) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, d) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 2a | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 2a, • • • | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 3 Abs. 3 | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 6a | eingefügt | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 7 Abs. 1 | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 24 Abs. 3, a) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 24 Abs. 3, b) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 27f Abs. 2, b) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 27f Abs. 2, c) | geändert | GS 2022/043 |
+| 03.03.2021 | 01.08.2022 | § 30 Abs. 1, b) | geändert | GS 2022/043 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -707,19 +746,39 @@ GS 22, 291
 |---|---|---|---|---|
 | Erlass | 05.06.1982 | 16.08.1982 | Erstfassung | GS 22, 291 |
 | Erlasstitel | 01.05.1996 | 01.08.1996 | geändert | GS 25, 269 |
+| Erlasstitel | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
+| Ingress | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 1 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
+| § 1 Abs. 2 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 1a | 28.02.2011 | 01.08.2011 | eingefügt | GS 31. 83 |
 | § 1a Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 1a Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 1a Abs. 2 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 2 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
 | § 2 Abs. 5 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
 | § 3 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
+| § 3 | 03.03.2021 | 01.08.2022 | Titel geändert | GS 2022/043 |
+| § 3 Abs. 1 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
+| § 3 Abs. 1, a) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
+| § 3 Abs. 1, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
+| § 3 Abs. 1, c) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
+| § 3 Abs. 1, d) | 03.03.2021 | 01.08.2022 | aufgehoben | GS 2022/043 |
+| § 3 Abs. 1, e) | 03.03.2021 | 01.08.2022 | aufgehoben | GS 2022/043 |
+| § 3 Abs. 1, f) | 03.03.2021 | 01.08.2022 | aufgehoben | GS 2022/043 |
+| § 3 Abs. 1a | 03.03.2021 | 01.08.2022 | eingefügt | GS 2022/043 |
 | § 3 Abs. 2, a) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 3 Abs. 2, a) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 3 Abs. 2, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 3 Abs. 2, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 3 Abs. 2, c) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 3 Abs. 2, c) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 3 Abs. 2, d) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 3 Abs. 2, d) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 3 Abs. 2a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
+| § 3 Abs. 2a | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
+| § 3 Abs. 2a, • • • | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 3 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 3 Abs. 3 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 4 | 28.02.2011 | 01.08.2011 | Titel geändert | GS 31, 83 |
 | § 4 Abs. 1 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
 | § 4 Abs. 1 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
@@ -748,7 +807,9 @@ GS 22, 291
 | § 6 Abs. 1, f) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 6 Abs. 1, g) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
 | § 6 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 6a | 03.03.2021 | 01.08.2022 | eingefügt | GS 2022/043 |
 | § 7 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
+| § 7 Abs. 1 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 7 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 7 Abs. 4 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
 | Titel 2. | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
@@ -867,7 +928,9 @@ GS 22, 291
 | § 24 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 24 Abs. 3, a) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 24 Abs. 3, a) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
+| § 24 Abs. 3, a) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 24 Abs. 3, b) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
+| § 24 Abs. 3, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 24 Abs. 3, c) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 24 Abs. 4 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 287 |
 | § 24 Abs. 4 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
@@ -897,7 +960,9 @@ GS 22, 291
 | § 27e | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 27f | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 27f Abs. 2, b) | 02.09.2015 | 01.01.2016 | geändert | GS 2015/048 |
+| § 27f Abs. 2, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 27f Abs. 2, b1) | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
+| § 27f Abs. 2, c) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 28 | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
 | § 28 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 28 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
@@ -918,6 +983,7 @@ GS 22, 291
 | § 30 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 30 Abs. 1, a) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 30 Abs. 1, b) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
+| § 30 Abs. 1, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
 | § 30 Abs. 2 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
 | § 30 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 30 Abs. 2, a) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
