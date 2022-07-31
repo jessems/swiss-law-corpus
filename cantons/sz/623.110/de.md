@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/206636/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/230393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf-layout"
 ---
@@ -161,7 +161,7 @@ Eine kantonale Mittelschule ist eine geleitete, pädagogische und betriebliche O
 - d) Androhung der Wegweisung aus der Schule;
 - e) Wegweisung aus der Schule.
 
-<sup>3</sup> Lehrpersonen können Disziplinarmassnahmen gemäss Abs. 2 Bst. a-b, die Schulleitung kann Disziplinarmassnahmen gemäss Abs. 2 Bst. a-e verfügen. Sie informiert die Eltern über Disziplinarmassnahmen gemäss Abs. 2 Bst. c-e.
+<sup>3</sup> Lehrpersonen können Disziplinarmassnahmen gemäss Abs. 2 Bst. a und b, die Schulleitung kann Disziplinarmassnahmen gemäss Abs. 2 Bst. a bis e verfügen. Sie informiert die Eltern über Disziplinarmassnahmen gemäss Abs. 2 Bst. c bis e.
 
 # V. Erziehungsberechtigte
 
@@ -311,10 +311,7 @@ Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein 
 
 <sup>1</sup> Der Kanton richtet den anerkannten privaten Mittelschulen jährliche Beiträge aus, sofern sie im Auftrag des Kantons ein Angebot der Mittelschulbildung erbringen und die Vorgaben im Leistungsauftrag erfüllen.
 
-<sup>2</sup> Der Kantonsbeitrag beträgt pro Schülerin oder Schüler mit zivilrechtlichem Wohnsitz im Kanton Schwyz, die an einer anerkannten privaten Mittelschule ein Mittelschulangebot auf der Sekundarstufe II besuchen, pro Schuljahr:
-
-- a) am Gymnasium Fr. 19 675.--;
-- b) an der Fachmittelschule Fr. 19 500.--.
+<sup>2</sup> Der Kantonsbeitrag beträgt pro Schülerin oder Schüler mit zivilrechtlichem Wohnsitz im Kanton Schwyz, die an einer anerkannten privaten Mittelschule ein Mittelschulangebot auf der Sekundarstufe II besuchen, Fr. 24 000.-- pro Schuljahr.
 
 <sup>3</sup> Dieser Beitrag entspricht dem Landesindex der Konsumentenpreise von 98.2 Punkten im März 2015 (Basisindex Dezember 2010 = 100 Punkte) und wird jeweils im Juni vom Regierungsrat für das folgende Schuljahr der Teuerung angepasst. Dabei wird Bezug genommen auf den Stand des Landesindexes der Konsumentenpreise von Ende März.
 
@@ -359,7 +356,7 @@ Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte e
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^24]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ao), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10e), vom 16. Dezember 2015 (GS 24-63) und vom 27. Mai 2020 (GS 26-13).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ao), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10e), vom 16. Dezember 2015 (GS 24-63), vom 27. Mai 2020 (GS 26-13) und vom 15. Dezember 2021 (Gegenvorschlag zur Initiative «Für eine faire Mittelschulfinanzierung», GS 26-66).
 [^2]: SRSZ 623.100.
 [^3]: Abs. 1 und 2 in der Fassung vom 25. September 2013.
 [^4]: Rechtssammlung der EDK 4.3.1.1.
@@ -370,7 +367,7 @@ Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte e
 [^9]: Fassung vom 25. September 2013.
 [^10]: SRSZ 623.100.
 [^11]: Abs. 2 in der Fassung vom 25. September 2013.
-[^12]: Überschrift, Abs. 1 und 3 in der Fassung vom 16. Dezember 2015; Abs. 2 in der Fassung vom 27. Mai 2020.
+[^12]: Überschrift, Abs. 1 und 3 in der Fassung vom 16. Dezember 2015; Abs. 2 in der Fassung vom 15. Dezember 2021.
 [^13]: SRSZ 234.110.
 [^14]: Fassung vom 25. September 2013.
 [^15]: SR 412.10.
@@ -382,4 +379,4 @@ Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte e
 [^21]: SRSZ 625.210; GS 18-233.
 [^22]: SRSZ 143.110; GS 17-620.
 [^23]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17. Dezember 2013.
-[^24]: Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. August 2015 (Abl 2014 2178), vom 16. Dezember 2015 am 1. August 2016 (Abl 2016 1202) und vom 27. Mai 2020 am 1. August 2020 (Abl 2020 2146) in Kraft getreten.
+[^24]: Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. August 2015 (Abl 2014 2178), vom 16. Dezember 2015 am 1. August 2016 (Abl 2016 1202), vom 27. Mai 2020 am 1. August 2020 (Abl 2020 2146) und vom 15. Dezember 2021 am 1. August 2022 (Abl 2022 978) in Kraft getreten.
