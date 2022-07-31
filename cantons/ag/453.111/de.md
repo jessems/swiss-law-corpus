@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.111"
 title: "Verordnung über die Aargauische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/193701/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1077"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Aargauische Maturitätsschule für Erwachsene *
 (V AME)
-Vom 9. September 1991 (Stand 1. Februar 2020)
+Vom 9. September 1991 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 3, 34
@@ -23,28 +23,32 @@ und 37 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober
 beschliesst:
 
 1. Allgemeine Bestimmungen
-§ 1
-Funktions- und Berufsbezeichnungen
-1
-Alle Funktions- und Berufsbezeichnungen in dieser Verordnung beziehen sich auf
-beide Geschlechter.
+§ 1*
+
+…
+
 § 1a * Ausbildung
 1
 Die Ausbildung gliedert sich in einen Grundkurs von einem Semester und in einen
 Aufbaukurs von sechs Semestern.
 2
-Sie umfasst Grundlagen-, Schwerpunkt- und Ergänzungsfächer gemäss dem Reglement über die Anerkennung von gymnasialen Maturitätsausweisen sowie die obligatorischen Fächer. Die Anhänge regeln die Stundentafeln und die Lehrpläne. *
+Sie umfasst Grundlagen-, Schwerpunkt- und Ergänzungsfächer gemäss dem Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)
+vom 16. Januar 1995 3) sowie die obligatorischen Fächer. Die Anhänge regeln die
+Stundentafeln und die Lehrpläne. *
 § 2
 Unterricht
 1
-Der Unterricht findet in der Regel am Mittwoch und am Samstag statt. *
+Der Unterricht findet in der Regel an ein bis zwei Werktagen und am Samstag
+statt. *
 2
 Im Verlauf der Ausbildung wird mindestens eine Studienwoche durchgeführt. *
 1)
 2)
+3)
 
 SAR 401.100
 SAR 423.120
+SAR 400.710
 
 * Änderungstabellen am Schluss des Erlasses
 Bd. 13 S. 600
@@ -71,10 +75,11 @@ Die Feriendaten richten sich nach denjenigen der Aarauer Mittelschulen.
 Kostentragung
 1
 Die Studierenden haben ein Studiengeld von Fr. 1'000.– pro Semester zu bezahlen. *
-§ 6
-Schularzt
-1
-Ein vom Regierungsrat bestellter Schularzt berät die Schulleitung und die Studierenden in Fragen der Gesundheit. *
+2
+Die Kosten für die Unterrichtsmaterialien tragen die Studierenden. *
+§ 6*
+
+…
 
 2. Studierende
 § 7
@@ -82,14 +87,17 @@ Ein vom Regierungsrat bestellter Schularzt berät die Schulleitung und die Studi
 Aufnahme
 a) Allgemeine Bedingungen
 1
-Voraussetzungen für die Aufnahme in die Aargauische Maturitätsschule für Erwachsene sind das zurückgelegte 20. Lebensjahr sowie der Ausweis über eine abgeschlossene Berufslehre oder eine Berufstätigkeit von mindestens drei Jahren Dauer.
-In Ausnahmefällen ist der Eintritt nach vollendetem 19. Lebensjahr möglich. Die
-Arbeit im Haushalt wird der Berufsarbeit gleichgestellt.
+Voraussetzungen für die Aufnahme in die Aargauische Maturitätsschule für Erwachsene (AME) sind das vollendete 18. Lebensjahr sowie entweder *
+a) * der Ausweis über eine abgeschlossene Berufslehre,
+b) * eine Berufstätigkeit von mindestens drei Jahren Dauer, wobei Care- und Erziehungsarbeit, die Freiwilligenarbeit sowie die Arbeit im Haushalt der
+Berufsarbeit gleichgestellt werden,
+c) * ein eidgenössisches Berufsmaturitätszeugnis oder
+d) * ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis.
 2
 Vor dem Eintritt kann ein Aufnahmegespräch durch die Schulleitung stattfinden.
 Das Aufnahmegespräch hat beratenden Charakter. *
 3
-Eintritte sind nur auf Semesteranfang möglich.
+Eintritte sind nur auf Semesteranfang möglich und erfolgen prüfungsfrei. *
 § 8
 b) Eintritt in den Grundkurs *
 1
@@ -105,12 +113,13 @@ c) Eintritt in den Aufbaukurs *
 1
 Der Eintritt in den Aufbaukurs kann höchstens bis zum Beginn des 3. Aufbausemesters erfolgen. *
 2
-Die Kandidierenden lassen sich von der Schulleitung darüber beraten, welches Semester ihrem Ausbildungsstand entspricht. *
+Die Schulleitung legt auf Basis des Ausbildungsstands fest, in welches Semester
+die Kandidierenden eingeteilt werden. *
 3
 …*
 4
-Der Übertritt erfolgt prüfungsfrei ins entsprechende Semester aus Maturitätsschulen des Zweiten Bildungsweges mit eidgenössischer Anerkennung oder mit gleichem
-Lehrmaterial.
+Studierende aus Maturitätsschulen des zweiten Bildungswegs mit eidgenössischer
+Anerkennung oder mit gleichwertiger Vorbildung werden ins entsprechende Semester aufgenommen. *
 5
 Die Schulleitung entscheidet über die Aufnahme. *
 § 10 *
@@ -130,7 +139,8 @@ Dispensation
 1
 Die Studierenden sind verpflichtet, den Unterricht regelmässig zu besuchen.
 2
-Dispensationen vom Unterricht in einzelnen Fächern können von der entsprechenden Fachlehrkraft für ein Semester bewilligt werden. Der Studierende ist verpflichtet, an den für die Promotion massgebenden Prüfungen während des Semesters teilzunehmen. *
+Dispensationen vom Unterricht in einzelnen Fächern können von der Schulleitung
+für ein Semester bewilligt werden. Studierende sind verpflichtet, an den für die Promotion massgebenden Prüfungen während des Semesters teilzunehmen. *
 3
 Dispensationen für Fächer, deren Zeugnisnote als Vorschlagsnote für die Maturität
 zählt, sind ausgeschlossen. *
@@ -141,31 +151,34 @@ Die Schulleitung kann den Studierenden aus wichtigen Gründen Urlaub gewähren. 
 § 14
 Absenzen
 1
-Über Absenzen ist die Fachlehrperson zu informieren. *
+Das Absenzen- und Urlaubswesen ist in der von der Schulleitung erlassenen Schulordnung geregelt. *
 2
-In jeder Klasse wird von einer beziehungsweise einem Studierenden eine Absenzenliste geführt. Diese wird von Fachlehrpersonen am Ende einer Stunde visiert. *
-
-3
-
-453.111
+…*
 § 15
 Austritt
 1
-Die Studierenden können jederzeit aus der Schule austreten.
+Der freiwillige Austritt einer oder eines Studierenden aus der AME im Laufe des
+Lehrgangs ist der Schulleitung schriftlich mitzuteilen. *
+3
+
+453.111
+1bis
+
+Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs. *
 2
-Beim Austritt während des Semesters werden Semesterbeitrag und Schulgeld nicht
-zurückerstattet. *
+Beim Austritt während des Semesters werden Studiengeld und Schulgeld nicht zurückerstattet. *
 3
 …*
 § 16 * Disziplinarverfahren
 1
-Disziplinarwesen und Rechtsmittel richten sich nach dem Mittelschuldekret.
+Das Disziplinarwesen richtet sich nach dem Mittelschuldekret. *
 § 17
-Vertreter der Studierenden
+Individuelle Anliegen und Anliegen von Abteilungen *
 1
-Die Studierenden einer Klasse wählen auf die Dauer eines Schuljahres eine Klas sensprecherin oder einen Klassensprecher, welche oder welcher die Klasse gegenüber der Lehrerschaft und der Schulleitung vertritt. *
+Bei schulischen Problemen können sich die Studierenden jederzeit an die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der Schulleitung
+wenden. *
 2
-Die Klassensprecherinnen und Klassensprecher treffen sich zu regelmässigen Sitzungen mit der Schulleitung. *
+Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten. *
 
 3. Lehrerschaft
 § 18 *
@@ -187,15 +200,15 @@ Die Klassensprecherinnen und Klassensprecher treffen sich zu regelmässigen Sitz
 
 4. Organe der Schule
 4.1. … *
-§ 23 * Lehrerkonferenz
+§ 23 * Organe *
 1
-In Bezug auf die Organe der Aargauischen Maturitätsschule für Erwachsene gelten
-die einschlägigen Bestimmungen der Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai 2010 1).
+In Bezug auf die Organe der AME gelten die einschlägigen Bestimmungen der
+Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 1) sinngemäss. *
 1)
 
 4
 
-SAR 423.121
+SAR 423.123
 
 453.111
 § 24 *
@@ -587,6 +600,32 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
 
 8
 
@@ -594,21 +633,125 @@ Inkrafttreten
 01.02.2020
 01.02.2020
 01.02.2020
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Anhang 1a
 Anhang 1b
+Anhang 2
+§1
+§ 1a Abs. 2
+§ 2 Abs. 1
+§ 5 Abs. 2
+§6
+§ 7 Abs. 1
+§ 7 Abs. 1, lit. a)
+§ 7 Abs. 1, lit. b)
+§ 7 Abs. 1, lit. c)
+§ 7 Abs. 1, lit. d)
+§ 7 Abs. 3
+§ 9 Abs. 2
+§ 9 Abs. 4
+§ 12 Abs. 2
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 15 Abs. 1
+§ 15 Abs. 1bis
+§ 15 Abs. 2
+§ 16 Abs. 1
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 23
+§ 23 Abs. 1
 Anhang 2
 
 Änderung
 Inhalt geändert
 eingefügt
 Inhalt geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 2019/3-16
 2019/3-16
 2019/3-16
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-05
 
 453.111
 
@@ -617,16 +760,27 @@ Element
 Erlasstitel
 Ingress
 Ingress
+§1
 § 1a
 § 1a Abs. 2
 § 1a Abs. 2
+§ 1a Abs. 2
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 2
 §4
 §5
 § 5 Abs. 1
+§ 5 Abs. 2
+§6
 § 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 1, lit. a)
+§ 7 Abs. 1, lit. b)
+§ 7 Abs. 1, lit. c)
+§ 7 Abs. 1, lit. d)
 § 7 Abs. 2
+§ 7 Abs. 3
 §8
 § 8 Abs. 1
 § 8 Abs. 2
@@ -634,28 +788,299 @@ Ingress
 §9
 § 9 Abs. 1
 § 9 Abs. 2
+§ 9 Abs. 2
 § 9 Abs. 3
+§ 9 Abs. 4
 § 9 Abs. 5
 § 9 Abs. 5
 § 10
 § 11
 § 12 Abs. 2
+§ 12 Abs. 2
 § 12 Abs. 3
 § 13 Abs. 1
 § 14 Abs. 1
+§ 14 Abs. 1
 § 14 Abs. 2
+§ 14 Abs. 2
+§ 15 Abs. 1
+§ 15 Abs. 1bis
+§ 15 Abs. 2
 § 15 Abs. 2
 § 15 Abs. 3
 § 16
+§ 16 Abs. 1
+§ 17
 § 17 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 17 Abs. 2
 § 18
 § 19
 § 20
+
+Beschluss
+15.05.2019
+19.05.2010
+03.05.2017
+04.05.2022
+07.01.1998
+19.05.2010
+15.05.2019
+04.05.2022
+07.01.1998
+04.05.2022
+07.01.1998
+14.05.2008
+11.05.2005
+03.05.2017
+04.05.2022
+04.05.2022
+15.05.2019
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+15.05.2019
+04.05.2022
+07.01.1998
+07.01.1998
+14.05.2008
+15.05.2019
+07.01.1998
+07.01.1998
+15.05.2019
+04.05.2022
+19.05.2010
+04.05.2022
+14.05.2008
+15.05.2019
+19.05.2010
+07.01.1998
+07.01.1998
+04.05.2022
+07.01.1998
+15.05.2019
+15.05.2019
+04.05.2022
+14.05.2008
+04.05.2022
+04.05.2022
+04.05.2022
+07.01.1998
+04.05.2022
+07.01.1998
+19.05.2010
+04.05.2022
+04.05.2022
+15.05.2019
+04.05.2022
+14.05.2008
+04.05.2022
+13.10.2004
+13.10.2004
+13.10.2004
+
+Inkrafttreten
+01.02.2020
+01.08.2010
+01.08.2017
+01.08.2022
+16.02.1998
+01.08.2010
+01.02.2020
+01.08.2022
+16.02.1998
+01.08.2022
+16.02.1998
+01.08.2008
+01.08.2005
+01.08.2017
+01.08.2022
+01.08.2022
+01.02.2020
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.02.2020
+01.08.2022
+16.02.1998
+16.02.1998
+01.08.2008
+01.02.2020
+16.02.1998
+16.02.1998
+01.02.2020
+01.08.2022
+01.08.2010
+01.08.2022
+01.08.2008
+01.02.2020
+01.08.2010
+16.02.1998
+16.02.1998
+01.08.2022
+16.02.1998
+01.02.2020
+01.02.2020
+01.08.2022
+01.08.2008
+01.08.2022
+01.08.2022
+01.08.2022
+16.02.1998
+01.08.2022
+16.02.1998
+01.08.2010
+01.08.2022
+01.08.2022
+01.02.2020
+01.08.2022
+01.08.2008
+01.08.2022
+01.01.2005
+01.01.2005
+01.01.2005
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+2019/3-16
+2010 S. 190
+2017/5-21
+2022/12-06
+1998 S. 47
+2010 S. 190
+2019/3-16
+2022/12-06
+1998 S. 47
+2022/12-06
+1998 S. 47
+2008 S. 167
+2005 S. 285
+2017/5-21
+2022/12-06
+2022/12-06
+2019/3-16
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2022/12-06
+2019/3-16
+2022/12-06
+1998 S. 47
+1998 S. 47
+2008 S. 167
+2019/3-16
+1998 S. 47
+1998 S. 47
+2019/3-16
+2022/12-06
+2010 S. 190
+2022/12-06
+2008 S. 167
+2019/3-16
+2010 S. 190
+1998 S. 47
+1998 S. 47
+2022/12-06
+1998 S. 47
+2019/3-16
+2019/3-16
+2022/12-06
+2008 S. 167
+2022/12-06
+2022/12-06
+2022/12-06
+1998 S. 47
+2022/12-06
+1998 S. 47
+2010 S. 190
+2022/12-06
+2022/12-06
+2019/3-16
+2022/12-06
+2008 S. 167
+2022/12-06
+2004 S. 274
+2004 S. 274
+2004 S. 274
+
+9
+
+453.111
+Element
 § 21
 § 22
 Titel 4.1.
 § 23
+§ 23
+§ 23 Abs. 1
 § 24
 § 25
 Titel 4.2.
@@ -675,50 +1100,15 @@ Anhang 1a
 Anhang 1a
 Anhang 1a
 Anhang 1b
+Anhang 2
 
 Beschluss
-15.05.2019
-19.05.2010
-03.05.2017
-07.01.1998
-19.05.2010
-15.05.2019
-07.01.1998
-07.01.1998
-14.05.2008
-11.05.2005
-03.05.2017
-15.05.2019
-15.05.2019
-07.01.1998
-07.01.1998
-14.05.2008
-15.05.2019
-07.01.1998
-07.01.1998
-15.05.2019
-19.05.2010
-14.05.2008
-15.05.2019
-19.05.2010
-07.01.1998
-07.01.1998
-07.01.1998
-15.05.2019
-15.05.2019
-14.05.2008
-07.01.1998
-07.01.1998
-19.05.2010
-15.05.2019
-14.05.2008
-13.10.2004
-13.10.2004
-13.10.2004
 13.10.2004
 13.10.2004
 13.10.2004
 19.05.2010
+04.05.2022
+04.05.2022
 13.10.2004
 13.10.2004
 13.10.2004
@@ -738,50 +1128,15 @@ Beschluss
 03.05.2017
 15.05.2019
 15.05.2019
+10.04.2013
 
 Inkrafttreten
-01.02.2020
-01.08.2010
-01.08.2017
-16.02.1998
-01.08.2010
-01.02.2020
-16.02.1998
-16.02.1998
-01.08.2008
-01.08.2005
-01.08.2017
-01.02.2020
-01.02.2020
-16.02.1998
-16.02.1998
-01.08.2008
-01.02.2020
-16.02.1998
-16.02.1998
-01.02.2020
-01.08.2010
-01.08.2008
-01.02.2020
-01.08.2010
-16.02.1998
-16.02.1998
-16.02.1998
-01.02.2020
-01.02.2020
-01.08.2008
-16.02.1998
-16.02.1998
-01.08.2010
-01.02.2020
-01.08.2008
-01.01.2005
-01.01.2005
-01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
 01.08.2010
+01.08.2022
+01.08.2022
 01.01.2005
 01.01.2005
 01.01.2005
@@ -801,50 +1156,26 @@ Inkrafttreten
 01.08.2017
 01.02.2020
 01.02.2020
+01.08.2013
+
+Anhang 2
+Anhang 2
+
+15.05.2019
+04.05.2022
+
+01.02.2020
+01.08.2022
+
+10
 
 Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
 Titel geändert
 geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -864,50 +1195,17 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
-2019/3-16
-2010 S. 190
-2017/5-21
-1998 S. 47
-2010 S. 190
-2019/3-16
-1998 S. 47
-1998 S. 47
-2008 S. 167
-2005 S. 285
-2017/5-21
-2019/3-16
-2019/3-16
-1998 S. 47
-1998 S. 47
-2008 S. 167
-2019/3-16
-1998 S. 47
-1998 S. 47
-2019/3-16
-2010 S. 190
-2008 S. 167
-2019/3-16
-2010 S. 190
-1998 S. 47
-1998 S. 47
-1998 S. 47
-2019/3-16
-2019/3-16
-2008 S. 167
-1998 S. 47
-1998 S. 47
-2010 S. 190
-2019/3-16
-2008 S. 167
-2004 S. 274
-2004 S. 274
-2004 S. 274
 2004 S. 274
 2004 S. 274
 2004 S. 274
 2010 S. 190
+2022/12-06
+2022/12-06
 2004 S. 274
 2004 S. 274
 2004 S. 274
@@ -927,34 +1225,9 @@ Bd. 14 S. 696
 2017/5-21
 2019/3-16
 2019/3-16
-
-9
-
-453.111
-Element
-Anhang 2
-
-Beschluss
-10.04.2013
-
-Inkrafttreten
-01.08.2013
-
-Anhang 2
-
-15.05.2019
-
-01.02.2020
-
-10
-
-Änderung
-Name und Inhalt geändert
-Inhalt geändert
-
-AGS Fundstelle
 2013/3-22
 2019/3-16
+2022/12-05
 
 453.111
 Anhang 1a 1 (Stand 1. Februar 2020)
@@ -1581,686 +1854,552 @@ Erwachsene
 
 Lehrpläne
 März 2013
-(Aktualisierung März 2019)
+(Aktualisierung August 2022)
 
-Lehrplan für das Grundlagenfach Deutsch
-Stundendotation
+LEHRPLAN FÜR DAS GRUNDLAGENFACH DEUTSCH
+A. STUNDENDOTATION
 Semester
 
-Grundkurs 1.
-2.
-3.
-4.
-5.
-6.
-Semester Semester Semester Semester Semester Semester
-Wochenlektion
-1
-2
-1
-2
-1
-2
-2
-Die AME unterrichtet im Verbundsystem: Zu den 11 bis 15 Wochenlektionen kommen noch
-durchschnittlich 20 Stunden Selbststudium. Die Studierenden erarbeiten also mehr als 50% des
-Stoffs selber.
+Grundkurs 1. AS 2. AS 3. AS 4. AS 5. AS 6. AS
 
-1. Allgemeine Bildungsziele
-Gegenstand des Deutschunterrichts sind die deutsche Sprache sowie deutschsprachige Literatur
-und Medien. In ihm setzen sich die Studierenden vertieft mit geschriebener und gesprochener
-Sprache auseinander. So wird das Ziel verfolgt, in den Bereichen Zuhören und Sprechen, Lesen,
-Schreiben sowie Sprach- und Medienreflexion kompetente, verantwortungsbewusste,
-empfindungsfähige und kritische Menschen heranzubilden. Die Studierenden werden darin
-gefördert, anspruchsvolle Texte lesen, analysieren und interpretieren zu können. Sie vertiefen ihre
-Schreib- und Reflexionskompetenzen wie auch ihre Fähigkeit, vor und mit anderen zu sprechen,
-ihnen genau zuzuhören und sich differenziert auszudrücken. Durch die rezeptive und produktive
-Beschäftigung mit Literatur und Sprache wird der Ausbau des sprachlich-kulturellen Horizonts der
-Studierenden gefördert, indem sie mit Welten, Werten und ästhetischen Wertungen, die teilweise
-ausserhalb ihres Erfahrungsbereichs liegen, konfrontiert werden.
-Der Deutschunterricht vermittelt zudem die Fähigkeit, sich methodisch bewusst mit Sprache und
-ihren verschiedenen Erscheinungsformen zu beschäftigen. In der Auseinandersetzung mit Sprachund Kommunikationstheorien entwickeln die Studierenden ein geschärftes Bewusstsein für die
-Verwendung und die Wirkung von Sprache. Die Kompetenz, Sprache und Sprachhandlungen
-kritisch zu reflektieren, fördert zudem ihre sprachliche Persönlichkeitsbildung.
-Der Deutschunterricht legt damit wichtige Grundlagen für die allgemeine Studierfähigkeit in allen
-Fachbereichen, indem er auf die zentralen mündlichen und schriftlichen Anforderungen des
-Hochschulstudiums vorbereitet.
+Wochenlektionen
 
 1
 
-2. Überfachliche Kompetenzen
+2
+
+1
+
+2
+
+1
+
+2
+
+2
+
+B. DIDAKTISCHE KONZEPTION
+Die AME unterrichtet im Verbundsystem: Zu den 11 bis 15 Wochenlektionen kommen noch durchschnittlich
+520 Stunden Selbststudium. Die Studierenden erarbeiten also mehr als 50% des Stoffs selber.
+(1) Beitrag des Faches zur gymnasialen Bildung
+Gegenstand des Deutschunterrichts sind die deutsche Sprache sowie deutschsprachige Literatur und
+Medien. In ihm setzen sich die Studierenden vertieft mit geschriebener und gesprochener Sprache auseinander. So wird das Ziel verfolgt, in den Bereichen Zuhören und Sprechen, Lesen, Schreiben sowie
+Sprach- und Medienreflexion kompetente, verantwortungsbewusste, empfindungsfähige und kritische
+Menschen heranzubilden. Die Studierenden werden darin gefördert, anspruchsvolle Texte lesen, analysieren und interpretieren zu können. Sie vertiefen ihre Schreib- und Reflexionskompetenzen wie auch ihre
+Fähigkeit, vor und mit anderen zu sprechen, ihnen genau zuzuhören und sich differenziert auszudrücken.
+Durch die rezeptive und produktive Beschäftigung mit Literatur und Sprache wird der Ausbau des sprachlich-kulturellen Horizonts der Studierenden gefördert, indem sie mit Welten, Werten und ästhetischen Wertungen, die teilweise ausserhalb ihres Erfahrungsbereichs liegen, konfrontiert werden.
+Der Deutschunterricht vermittelt zudem die Fähigkeit, sich methodisch bewusst mit Sprache und ihren
+verschiedenen Erscheinungsformen zu beschäftigen. In der Auseinandersetzung mit Sprach- und
+Kommunikationstheorien entwickeln die Studierenden ein geschärftes Bewusstsein für die Verwendung
+und die Wirkung von Sprache. Die Kompetenz, Sprache und Sprachhandlungen kritisch zu reflektieren,
+fördert zudem ihre sprachliche Persönlichkeitsbildung.
+Der Deutschunterricht legt damit wichtige Grundlagen für die allgemeine Studierfähigkeit in allen Fachbereichen, indem er auf die zentralen mündlichen und schriftlichen Anforderungen des Hochschulstudiums
+vorbereitet.
+(2) Überfachliche Kompetenzen
 Das Grundlagenfach Deutsch fördert besonders:
 Reflexive Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 Erkennen von Texten in ihrer Vielschichtigkeit (GK)
 Erfassen von Verwandtschaften zwischen einzelnen Sprachen (1.AS)
 Unterscheiden und Anwenden verschiedener Sprachregister (2.AS)
 Erkennen von sozialen Verhältnissen und Entwicklungen (2.AS)
-Reflexion von Begriffen in einem sachlogischen und grösseren kulturgeschichtlichen Horizont
-(3.AS)
-• Einordnung verschiedener Texte im Rahmen ihres kulturgeschichtlichen Horizontes (4.-6.AS)
-• Kontinuierliches Arbeiten an den eigenen Sprachkompetenzen (5.AS)
+Reflexion von Begriffen in einem sachlogischen und grösseren kulturgeschichtlichen Horizont (3.AS)
+Einordnung verschiedener Texte im Rahmen ihres kulturgeschichtlichen Horizontes (4.-6.AS)
+Kontinuierliches Arbeiten an den eigenen Sprachkompetenzen (5.AS)
+
+Seite 1 von 9
+
 Sozialkompetenz
-• Eigene Positionen entwickeln, vertreten und mit fremden Standpunkten angemessen umgehen
+
+
+
+Eigene Positionen entwickeln, vertreten und mit fremden Standpunkten angemessen umgehen
 (1.AS)
+
 Sprachkompetenz
-• Schriftliche Ausdrucksfähigkeit und Textgestaltungskompetenz (GK, 2.AS)
-• Umgang mit und Umsetzung von verschiedenen Textsorten (1.AS)
-• Sich in unterschiedlichen Situationen kompetent äussern und/oder überzeugend präsentieren
-(1.AS, 3.AS, 5.AS)
-• Anspruchsvolle Texte erarbeiten, verstehen und beurteilen(1.-3.AS)
-• Adressaten-, situations- und mediengerecht schreiben (4.AS)
-• Adressaten- und situationsgerecht reden (6.AS)
+
+
+
+
+
+Schriftliche Ausdrucksfähigkeit und Textgestaltungskompetenz (GK, 2.AS)
+
+
+
+
+
+Anspruchsvolle Texte erarbeiten, verstehen und beurteilen(1.-3.AS)
+
+Umgang mit und Umsetzung von verschiedenen Textsorten (1.AS)
+Sich in unterschiedlichen Situationen kompetent äussern und/oder überzeugend präsentieren (1.AS,
+3.AS, 5.AS)
+Adressaten-, situations- und mediengerecht schreiben (4.AS)
+Adressaten- und situationsgerecht reden (6.AS)
+
 Interessen
-• Herstellen geschichtlicher Zusammenhänge (GK, 1.-3.AS)
-• Ästhetische Dimensionen von Literatur, Kunst, Wissenschaft und Sprache wertschätzen (3.AS)
+Herstellen geschichtlicher Zusammenhänge (GK, 1.-3.AS)
+
+
+
+Ästhetische Dimensionen von Literatur, Kunst, Wissenschaft und Sprache wertschätzen (3.AS)
+
 IKT-Kompetenzen
-• Gestaltung von Texten mit Hilfe des Computers (6.AS)
 
-3. Querverbindungen zu anderen Fächern
-Die thematischen Querverweise zu anderen Unterrichtsfächern sind unten im Semesterlehrplan
-des Fachs Deutsch aufgeführt.
+
 
-2
+Gestaltung von Texten mit Hilfe des Computers (6.AS)
 
-4. Semesterlehrpläne
+(3) Querverbindungen zu anderen Fächern
+Die thematischen Querverweise zu anderen Unterrichtsfächern sind unten im Semesterlehrplan des
+Fachs Deutsch aufgeführt.
+
+Seite 2 von 9
+
+C. SEMESTER-LEHRPLÄNE *
 Grundkurs
 GROBINHALTE
 
 FACHLICHE KOMPETENZEN
-(Die Schülerinnen und Schüler können...)
-
-Sprach- und Medienreflexion:
-
-Sprach- und Medienreflexion:
-
-• Ausgewählte
-
-• Wortarten und Satzglieder erkennen und
-
-Schwerpunkte der
-deutschen Grammatik
-
-bestimmen
+(Die Studierenden können…)
 
 THEMATISCHE
 QUERVERWEISE
-• Vergleich: Latein
-und moderne
-Fremdsprachen
 
-• Die grundlegenden Regeln in
+Sprach- und Medienreflexion:
+ Ausgewählte Schwerpunkte der deutschen
+Grammatik
+
+Sprach- und Medienreflexion:
+ Wortarten und Satzglieder erkennen und bestimmen.
+
+Vergleich: Latein und
+moderne Sprachen
+
+Schreiben:
+ Freies und/oder dokumentierendes Schreiben
+
+Schreiben:
+ die grundlegenden Regeln in
 Rechtschreibung und Interpunktion
-korrekt anwenden
-
-Schreiben:
-
-Schreiben:
-
-• Freies und/oder
-
-• Freie und/oder dokumentierende Texte
-
-dokumentierendes
-Schreiben
-
-verfassen
-• Schriftliche Sprachkompetenz erweitern
-• Umgang mit
+korrekt anwenden.
+ zielgerichtet Notizen zu schriftlichen und mündlichen Texten machen.
+ freie und/oder dokumentierende
+Texte verfassen.
+ Schreiben bewusst als strukturierten Prozess organisieren.
 
 Lesen:
+ Umgang mit Texten
 
 Lesen:
+ literarische Ausdrucksformen beschreiben.
+ Texte unter inhaltlich-formalen Gesichtspunkten lesen und das eigene Verständnis hinterfragen.
+ den Informationsgehalt von
+Sachtexten herausarbeiten und
+korrekt wiedergeben.
 
-• Umgang mit Texten
+Umgang mit Quellen im
+Fach Geschichte
 
-• Literarische Ausdrucksformen
-beschreiben
+* Die basalen fachlichen Kompetenzen für allgemeine Studierfähigkeit in Erstsprache vom 17. März 2016
 
-Quellen im Fach
-Geschichte
+gemäss Anhang zum Rahmenlehrplan der EDK für die Maturitätsschulen sind kursiv und blau markiert.
+Seite 3 von 9
 
-• Literarische Texte unter inhaltlichformalen Gesichtspunkten lesen
-1. Semester
+1. Aufbausemester
 GROBINHALTE
 
 FACHLICHE KOMPETENZEN
-(Die Schülerinnen und Schüler können...)
-
-Sprach- und Medienreflexion:
-
-Sprach- und Medienreflexion:
-
-• Grundbegriffe der Rhetorik
-
-• Wichtige rhetorische Stilmittel (Sprach-
+(Die Studierenden können…)
 
 THEMATISCHE
 QUERVERWEISE
-• Etymologische
-Entwicklungen in
 
-bilder, Wort- und Satzfiguren) erkennen
-
-anderen
-
-• ausgewählte Bereiche der
-
-• Die deutsche Sprache als Teil der indo-
-
-Sprachen
-
+Sprach- und Medienreflexion:
+ Grundbegriffe der Rhetorik
+ Ausgewählte Bereiche der
 Sprachgeschichte und
+Sprachwandel (Historiolinguistik)
 
-europäischen Sprachfamilie verstehen
+Sprach- und Medienreflexion:
+ wichtige rhetorische Stilmittel
+(Sprachbilder, Wort- und Satzfiguren) erkennen
+ die deutsche Sprache als Teil der
+indoeuropäischen Sprachfamilie
+verstehen.
+ verschiedene Stufen in der Entwicklung der deutschen Sprache
+und die wichtigsten Veränderungen beschreiben und erklären.
 
-Sprachwandel
-(Historiolinguistik)
-
-• Verschiedene Stufen in der Entwicklung
-der deutschen Sprache und die
-wichtigsten Veränderungen beschreiben
-und erklären
+Etymologische Entwicklungen in anderen Sprachen
 
 Schreiben:
+ Formen des Argumentierens
 
 Schreiben:
+ argumentierende Aufsätze (freie
+Erörterung) schreiben.
+ bewusst mit verschiedenen
+Schreibstilen umgehen.
 
-• Formen des
-
-• Argumentative Aufsätze (freie
-
-Argumentierens
-
-Erörterung) schreiben
-
-• Vergleich:
-Moderne
+Vergleich: moderne
 Fremdsprachen
 
-• Bewusst mit verschiedenen
-Schreibstilen umgehen
-3
+Zuhören und Sprechen
+ Präsentieren
 
 Zuhören und Sprechen:
+ einen fachspezifischen Inhalt adäquat vortragen.
+ der Situation angemessene Redestrategien einsetzen.
 
-Zuhören und Sprechen:
-
-• Präsentieren
-
-• Einen fachspezifischen Inhalt adäquat
-vortragen
-
-• Vergleich:
-Moderne
+Vergleich: moderne
 Fremdsprachen
 
-• Der Situation angemessene
-Redestrategien einsetzen
 Lesen:
+ Literarische Gattungen
 
 Lesen:
-
-• Literarische Gattungen
-
-• Die drei literarischen Gattungen (Lyrik,
-Epik und Dramatik) unterscheiden und
-beschreiben
-
-• Literaturgeschichte
-
-• Die literarischen Strömungen des
+ die drei literarischen Gattungen
+(Lyrik, Epik und Dramatik) unterscheiden und beschreiben.
+ die Zugehörigkeit eines Textes zu
+einer bestimmten Textsorte erkennen.
+ die literarischen Strömungen des
 Mittelalters, des Barocks und der
-Aufklärung charakterisieren und anhand
-je eines Werkes beispielhaft erklären
+Aufklärung charakterisieren und
+anhand je eines Werkes beispielhaft erklären.
+ Lesetechniken situations- und textsortengerecht anwenden.
+ literarische Texte in ihrem kulturellen, politischen und gesellschaftlichen Kontext verstehen.
+ die Wirkungsabsicht eines Textes
+erkennen.
 
-• Lesetechnik
+
 
-• Lesetechniken unterscheiden sowie
-situations- und textsortengerecht
-einsetzen
+Literaturgeschichte
 
-• Kontextorientiertes und
-themenzentriertes Lesen
+
 
-• Literarische Texte in ihrem kulturellen,
+Lesetechnik
 
-• Umgang mit
+Umgang mit Quellen im
+Fach Geschichte
 
-politischen und gesellschaftlichen
+Seite 4 von 9
 
-Quellen im Fach
+2. Aufbausemester
 
-Kontext verstehen
-
-Geschichte
-
-2. Semester
 GROBINHALTE
 
 FACHLICHE KOMPETENZEN
-(Die Schülerinnen und Schüler können...)
+(Die Studierenden können…)
+
+THEMATISCHE
+QUERVERWEISE
 
 Sprach- und Medienreflexion:
-
-Sprach- und Medienreflexion:
-
-• ausgewählte Bereiche der
-
-• Sprechen als Sprachhandeln in einem
-
+ ausgewählte Bereiche der
 Psycholinguistik und der
-
-kulturellen und sozialen Umfeld
-
 Soziolinguistik (Soziolekte
-
-verstehen
-
 und Dialekte)
 
-THEMATISCHE
-QUERVERWEISE
+Sprach- und Medienreflexion:
+ Sprechen als Sprachhandeln in einem kulturellen und sozialen Umfeld verstehen.
+ verschiedene Formen mündlicher
+Kommunikation anwenden.
 
-• Verschiedene Formen mündlicher
-Kommunikation anwenden
-• Vergleich:
+Vergleich: Latein und
+moderne Sprachen
 
 Schreiben:
+ Formen des Fingierens
 
 Schreiben:
-
-• Formen des Fingierens
-
-• Fingierte Aufsätze schreiben
-
-Moderne
-
-• Verschiedene Textsorten unterscheiden
-
-Fremdsprachen
+ fingierte Aufsätze schreiben.
+ Grundtechniken der Wissenschaftssprache kennen und anwenden.
 
 Lesen:
+ Literaturgeschichte
 
 Lesen:
+ die literarischen Strömungen Sturm
+und Drang (optional Klassik) charakterisieren und anhand eines
+Werkes beispielhaft erklären.
+ literarische Texte in ihrem kulturellen, politischen und gesellschaftlichen Kontext verstehen.
+ die literarische Sprache als künstlerisches Ausdrucksmittel begreifen.
 
-• Literaturgeschichte
+
 
-• Die literarischen Strömungen Sturm und
-Drang (und optional Klassik)
-charakterisieren und anhand eines
-Werkes beispielhaft erklären
-
-4
-
-• Kontextorientiertes und
+Kontextorientiertes und
 themenzentriertes Lesen
 
-• Literarische Texte in ihrem kulturellen,
-politischen und gesellschaftlichen
-Kontext verstehen
-• Die literarische Sprache als
-künstlerisches Ausdrucks-mittel
-begreifen
+Seite 5 von 9
 
-3. Semester
+3. Aufbausemester
 GROBINHALTE
 
 FACHLICHE KOMPETENZEN
-(Die Schülerinnen und Schüler können...)
-
-Sprach- und Medienreflexion:
-
-Sprach- und Medienreflexion:
-
-• Kommunikations-
-
-• Kommunikationssituationen, verbale,
-
-situationen, verbale, para-
-
-paraverbale und nonverbale
-
-verbale und nonverbale
-
-Kommunikationsformen analysieren
+(Die Studierenden können…)
 
 THEMATISCHE
 QUERVERWEISE
 
-Kommunikationsformen
-Schreiben:
+Sprach- und Medienreflexion:
+ Kommunikationssituationen, verbale, paraverbale
+und nonverbale Kommunikationsformen
 
-• Vergleich:
+Sprach- und Medienreflexion:
+ Kommunikationssituationen, verbale, paraverbale und nonverbale
+Kommunikationsformen analysieren.
 
-• Formen des Interpretierens • Einen Interpretationsaufsatz verfassen
-
-Moderne
-
-• Formen des
-
-Fremdsprachen
+Vergleich: Latein und
+moderne Sprachen
 
 Schreiben:
+ Formen des Interpretierens
 
-Argumentierens (optional)
+Schreiben:
+ einen Interpretationsaufsatz verfassen.
+ textgebundene argumentierende
+Aufsätze (Erörterung oder Essay)
+verfassen.
 
-• Argumentierende Aufsätze
-(Zitaterörterung und/oder Essay)
-verfassen (optional)
+
+
+Formen des Argumentierens
 
 Zuhören und Sprechen:
-
-Zuhören und Sprechen:
-
-• Sprechen, Argumentieren,
-
-• Der Situation angemessene
-
+ Sprechen,
+Argumentiren,
 Diskutieren
-• Sprechen, Argumentieren,
-Präsentieren (optional)
 
-Kommunikationsformen einsetzen
+Zuhören und Sprechen:
+ einen fachspezifischen Inhalt adäquat und situationsgerecht formulieren.
+ sich deutlich artikulieren.
+ aktiv und kritisch zuhören.
 
-• Vergleich:
-Moderne
+Lesen:
+ Literarische Gattungen
+
+Lesen:
+ das Märchen als Sonderform der
+Epik beschreiben und/oder Gedichte analysieren.
+ ein Bewusstsein für den Nutzen und
+die Leistung von Fachterminologie
+im Allgemeinen entwickeln.
+ die literarische Sprache als künstle- Der Begriff des Schönen in
+den bildenden Künsten
+risches Ausdrucksmittel begreifen.
+ den Inhalt, Aufbau und die sprachliche Gestaltung analysieren und Interpretationsansätze anwenden.
+ die literarischen Strömungen der
+Klassik und Romantik charakterisieren und anhand eines Werks
+beispielhaft erklären.
+ die Argumentationsstruktur von
+Sachtexten analysieren.
+
+
+
+Erzähltheorie
+
+
+
+Kontextorientiertes und themenzentriertes Lesen
+
+
+
+Literaturgeschichte
+
+
+
+Sachtexte
+
+Vergleich: moderne
 Fremdsprachen
 
-• Einen fachspezifischen Inhalt adäquat
-formulieren
+Seite 6 von 9
 
-Lesen:
-
-Lesen:
-
-• Literarische Gattungen
-
-• Das Märchen als Sonderform der Epik
-beschreiben und/oder Gedichte
-analysieren
-
-• Erzähltheorie
-
-• Analyseverfahren umsetzen
-• Interpretationsansätze anwenden
-
-• Literaturgeschichte
-
-• Die literarischen Strömungen der
-Klassik und Romantik charakterisieren
-und anhand eines Werkes beispielhaft
-erklären
-
-• Kontextorientiertes und
-themenzentriertes Lesen
-
-• Literarische Texte in ihrem kulturellen,
-politischen und gesellschaftlichen
-Kontext verstehen
-
-5
-
-• Die literarische Sprache als
-
-• Der Begriff des
-
-künstlerisches Ausdrucksmittel
-
-Schönen in den
-
-begreifen
-
-bildenden
-Künsten
-
-4. Semester
+4. Aufbausemester
 GROBINHALTE
 
 FACHLICHE KOMPETENZEN
-(Die Schülerinnen und Schüler können...)
-
-Schreiben:
-
-Schreiben:
-
-• Formen des
-
-• Argumentierende Aufsätze
-
-Argumentierens
+(Die Studierenden können…)
 
 THEMATISCHE
 QUERVERWEISE
 
+Schreiben:
+ Formen des Argumentierens
+
+Schreiben:
+ argumentierende Aufsätze
 (Zitaterörterung und/oder Essay)
-verfassen
+verfassen.
+ Besonderheiten und Regeln ausgewählter Sachtextsorten umsetzen.
 
 Zuhören und Sprechen:
-
-Zuhören und Sprechen:
-
-• Sprechen, Argumentieren,
-
-• Der Situation angemessene
-
+ Sprechen,
+Argumentieren,
 Diskutieren
 
-Redestrategien einsetzen
+Zuhören und Sprechen:
+ der Situation angemessene Redestrategien einsetzen.
 
-Moderne
+Vergleich: moderne
 Fremdsprachen
-• Geschichte,
 
 Lesen:
+ Literarische Gattungen
 
 Lesen:
+ die Novelle als Untergattung der
+Epik beschreiben.
+ ausgewählte literarische Strömungen des 19. Jahrhunderts (Biedermeier/Vormärz/Realismus/Naturalismus) charakterisieren und anhand eines Werkes beispielhaft erklären.
+ Literatur in ihrem geschichtlichen
+und ästhetischen Kontext begreifen.
 
-• Literarische Gattungen
-
-• Die Novelle als Untergattung der Epik
-beschreiben
-
-• Literaturgeschichte
-
-• Vergleich:
-
-• Ausgewählte literarische Strömungen
-
+Geschichte,
 Philosophie,
-Psychologie
-fremdsprachige
-
-des 19. Jahrhunderts (Biedermeier /
-
-Literatur,
-
-Vormärz / Realismus / Naturalismus)
-
+Psychologie,
+fremdsprachige Literatur,
 Kunstgeschichte
 
-charakterisieren und anhand eines
-Werkes beispielhaft erklären
-• Literatur in ihrem geschichtlichen und
-ästhetischen Kontext begreifen
-5. Semester
+Seite 7 von 9
+
+5. Aufbausemester
 GROBINHALTE
 
 FACHLICHE KOMPETENZEN
-(Die Schülerinnen und Schüler können...)
-
-Sprach- und Medienreflexion:
-
-Sprach- und Medienreflexion:
-
-• Medientheorie
-
-• Die Phänomene und Erscheinungs-
+(Die Studierenden können…)
 
 THEMATISCHE
 QUERVERWEISE
 
-formen der Medienlandschaften
-verstehen
-Schreiben:
+Sprach- und Medienreflexion:
+ Medientheorie
+
+Sprach- und Medienreflexion:
+ die Phänomene und Erscheinungsformen der Medienlandschaften
+verstehen.
+ Nutzung und Wirkung analoger und
+digitaler Medien kritisch hinterfragen.
+
+Vergleich: Latein und
+moderne Sprachen
 
 Schreiben:
-
-• Formen des
-
-• Schreibfertigkeiten textsortengerecht
-
-Argumentierens,
-Interpretierens und
-
-anwenden
-
-• Vergleich:
-Moderne
-Fremdsprachen
-
-• Individuelle Schreibstärken ausbauen
-
+ Formen des Argumentierens, Interpretierens und
 Fingierens
-6
 
-Zuhören und Sprechen:
+Schreiben:
+ Schreibfertigkeiten textsortengerechtanwenden.
+ individuelle Schreibstärken ausbauen.
 
-Zuhören und Sprechen:
-
-• Sprechen, Argumentieren,
-
-• Der Situation angemessene
-
-Diskutieren, Präsentieren
-
-Redestrategien einsetzen
-
-(optional)
-
-• Vergleich:
-Moderne
+Vergleich: moderne
 Fremdsprachen
 
-• Komplexe Sachverhalte strukturieren
-und logisch darstellen
-• Geschichte,
+Zuhören und Sprechen:
+ Sprechen,
+Argumentieren,
+Diskutieren,
+Präsentieren
+
+Zuhören und Sprechen:
+ der Situation angemessene Redestrategien einsetzen.
+ komplexe Sachverhalte adressatengerecht aufbereiten und attraktiv vor
+Publikum präsentieren.
+ einem längeren Beitrag inhaltlich
+folgen und Hauptaussagen erkennen.
+
+Vergleich: moderne
+Fremdsprachen
 
 Lesen:
+ Literaturgeschichte
 
 Lesen:
+ ausgewählte Literatur des 20. Jahrhunderts (Expressionismus/Literatur der Zwischenkriegszeit/Exil- und
+Nachkriegsliteratur) charakterisieren und anhand verschiedener
+Werke beispielhaft erklären.
+ Literatur vor dem Hintergrund sozial- und kulturgeschichtlicher Zusammenhänge begreifen.
 
-• Literaturgeschichte
-
-• Ausgewählte Literatur des 20.
-
+Geschichte,
 Philosophie,
-
-Jahrhunderts (Expressionismus /
-
-Psychologie
-
-Literatur der Zwischenkriegszeit / Exil- /
-
-fremdsprachige
-
-Nachkriegsliteratur) charakterisieren und
-
-Literatur,
-
-anhand verschiedener Werke
-
+Psychologie,
+fremdsprachige Literatur,
 Kunstgeschichte
 
-beispielhaft erklären
-• Literatur vor dem Hintergrund sozialund kultur-geschichtlicher
-Zusammenhänge begreifen
-6. Semester
+Seite 8 von 9
+
+6. Aufbausemester
 GROBINHALTE
 
 FACHLICHE KOMPETENZEN
-(Die Schülerinnen und Schüler können...)
-
-Schreiben:
-
-Schreiben:
-
-• Formen des
-
-• Schreibfertigkeiten textsortengerecht
-
-Argumentierens, Inter-
-
-anwenden
+(Die Studierenden können…)
 
 THEMATISCHE
 QUERVERWEISE
-• Vergleich:
-Moderne
+
+Schreiben:
+ Formen des Argumentierens, Interpretierens und
+Fingierens
+ Planen, Strukturieren und
+Schreiben eines vierstündigen Maturaaufsatzes
+
+Schreiben:
+ Schreibfertigkeiten textsortengerecht anwenden.
+
+Vergleich: moderne
 Fremdsprachen
 
-pretierens und Fingierens
-• Planen, Strukturieren und
-
-• Individuelle Schreibstärken zu
-
-Schreiben eines
-
-adäquaten Maturabedingungen weiter
-
-vierstündigen
-
-ausbauen
-
-Maturaaufsatzes
 Zuhören und Sprechen:
-
-Zuhören und Sprechen:
-
-• Sprechen, Argumentieren,
-
-• Texte und/oder Textausschnitte
-
+ Sprechen,
+Argumentieren.
 Diskutieren
 
-mündlich analysieren und interpretieren
+Zuhören und Sprechen:
+ Texte und/oder Textausschnitte
+mündlich analysieren und interpretieren (in Hinblick auf die mündliche
+Matura).
+ ein(e) literarische(s) Urteil/Wertung
+begründet formulieren.
 
-• Vergleich:
-Moderne
+Vergleich: moderne
 Fremdsprachen
 
-(im Hinblick auf die mündliche Matura)
-• Ein(e) literarische(s) Urteil/Wertung
-begründet formulieren
 Lesen:
+ Literaturgeschichte
 
 Lesen:
+ Literatur des ausgehenden 20.
+Jahrhunderts und Gegenwartsliteratur charakterisieren und anhand
+eines Werkes beispielhaft erklären.
 
-• Literaturgeschichte
-
-• Literatur des ausgehenden 20.
-
-• Geschichte,
+Geschichte,
 Philosophie,
+Psychologie,
+fremdsprachige Literatur,
+Kunstgeschichte
 
-Jahrhunderts und Gegenwartsliteratur
+Sprach- und Medienreflexion
 
+Sprach- und Medienreflexion:
+ Sprache und Medien als komplexe
+Systeme begreifen.
+
+Geschichte,
+Philosophie,
 Psychologie
 
-charakterisieren und anhand eines
+
 
-fremdsprachige
+individuelle Schreibstärken zu adäquaten Maturabedingungen weiter
+ausbauen.
 
-Werkes beispielhaft erklären
-
-Literatur,
-Kunstgeschichte
-7
+Seite 9 von 9
 
 Informationen zu Französisch und Italienisch als Grundlagenfach bzw. Schwerpunktfach an der AME
 Die AME unterrichtet im Verbundsystem: Zu den 11 bis 15 Wochenlektionen (alle Fächer)
@@ -5591,142 +5730,150 @@ Wochenstunden
 7
 2
 
-Die AME unterrichtet im Verbundsystem: Zu den 11 bis 15 Wochenlektionen kommen noch durchschnittlich 20 Stunden Selbststudium. Die Studierenden erarbeiten also mehr als 50% des Stoffs selber.
-
 B. DIDAKTISCHE KONZEPTION
 (1)
 
 Beitrag des Faches zur gymnasialen Bildung
 
 Der Mathematikunterricht schult das exakte Argumentieren und das Abstraktionsvermögen. Er
-erzieht zu Genauigkeit, präzisem Sprachgebrauch und Objektivität. Er stärkt das Durchhaltevermögen und regt die Kreativität an. Dadurch fördert er die Eigenständigkeit im Urteil und das
-Vertrauen in das eigene Denken.
-Die Mathematik ist ein wesentliches Instrument zur Beschreibung naturwissenschaftlicher Vorgänge. Sie leistet entscheidende Beiträge bei der Gewinnung von Kenntnissen über unsere
-Umwelt. Mit dem im Mathematikunterricht erarbeiteten intellektuellen Instrumentarium wird eine
-vertiefte Einsicht in die Naturwissenschaften und damit in einen Teil unserer Welt möglich.
+erzieht zu Genauigkeit, präzisem Sprachgebrauch und Objektivität. Er stärkt das Durchhaltevermögen und regt die Kreativität an. Dadurch fördert er die Eigenständigkeit im Urteil und das Vertrauen in das eigene Denken.
+Die Mathematik ist ein wesentliches Instrument zur Beschreibung naturwissenschaftlicher Vorgänge. Sie leistet entscheidende Beiträge bei der Gewinnung von Kenntnissen über unsere Umwelt. Mit dem im Mathematikunterricht erarbeiteten intellektuellen Instrumentarium wird eine vertiefte Einsicht in die Naturwissenschaften und damit in einen Teil unserer Welt möglich.
 Der Umgang mit der Ideenwelt und der Geschichte der Mathematik macht bewusst, zu welch
-grossartigen gedanklichen Leistungen der Mensch fähig ist, ohne dass er sich allein am Nützlichkeitsdenken orientiert. Der Mathematikunterricht schult dadurch den Sinn für Ästhetik und
-weckt Freude an geistiger Arbeit.
-Der Mathematikunterricht legt Grundlagen und fördert Fertigkeiten und Haltungen, die für naturwissenschaftliche und technische und zunehmend auch für wirtschafts- und sozialwissenschaftliche Studiengänge Voraussetzung sind. Er weckt Interesse und erzeugt Verständnis für
-Technik und Naturwissenschaft.
+grossartigen gedanklichen Leistungen der Mensch fähig ist, ohne dass er sich allein am Nützlichkeitsdenken orientiert. Der Mathematikunterricht schult dadurch den Sinn für Ästhetik und weckt
+Freude an geistiger Arbeit.
+Der Mathematikunterricht legt Grundlagen und fördert Fertigkeiten und Haltungen, die für naturwissenschaftliche und technische und zunehmend auch für wirtschafts- und sozialwissenschaftliche Studiengänge Voraussetzung sind. Er weckt Interesse und erzeugt Verständnis für Technik
+und Naturwissenschaft.
 (2) Überfachliche Kompetenzen
 Das Grundlagenfach Mathematik fördert besonders
-Reflexive Fähigkeiten:
-Die Schülerinnen und Schüler können ausdauernd, konzentriert und zuverlässig arbeiten, und
-sie wissen um die Notwendigkeit, Wissenslücken immer sofort zu schliessen.
-Die Schülerinnen und Schüler können den Grad an Sicherheit von Aussagen kritisch beurteilen.
-Insbesondere ist ihnen klar, wie Vermutungen entstehen und überprüft werden können, was
-beweisende und widerlegende Argumente sind und dass die Sicherheit von Aussagen stets
-relativ zu den im System vereinbarten Axiomen und Regeln sind. In diesem Sinne sind sie wissenschaftlichem Denken verpflichtet.
+•
 
+Reflexive Fähigkeiten:
+Die Schülerinnen und Schüler können ausdauernd, konzentriert und zuverlässig arbeiten, und sie
+wissen um die Notwendigkeit, Wissenslücken immer sofort zu schliessen.
+Die Schülerinnen und Schüler können den Grad an Sicherheit von Aussagen kritisch beurteilen.
+Insbesondere ist ihnen klar, wie Vermutungen entstehen und überprüft werden können, was beweisende und widerlegende Argumente sind und dass die Sicherheit von Aussagen stets relativ zu
+den im System vereinbarten Axiomen und Regeln sind. In diesem Sinne sind sie wissenschaftlichem Denken verpflichtet.
 •
 
 Sozialkompetenz:
-Die Schülerinnen und Schüler gehen vorurteilslos auf Argumente anderer ein und kontrastieren
-sie kritisch mit ihrem eigenen Denken. Es ist überdies ihr Anliegen, andere bei der Suche nach
-Einsicht und wichtigen Erkenntnissen tatkräftig zu unterstützen.
-
-•
-
+Die Schülerinnen und Schüler gehen vorurteilslos auf Argumente anderer ein und kontrastieren sie
+kritisch mit ihrem eigenen Denken. Es ist überdies ihr Anliegen, andere bei der Suche nach Einsicht
+und wichtigen Erkenntnissen tatkräftig zu unterstützen.
 •
 
 Sprachkompetenz:
+Die Mathematik ist eine universelle, unzweideutige und streng formalisierte Sprache. Die Schülerinnen und Schüler beherrschen diese und tragen damit zur Vermeidung von Missverständnissen
+bei und zur reibungslosen Verständigung in der wissenschaftlichen Welt.
 
-Die Mathematik ist eine universelle, unzweideutige und streng formalisierte Sprache. Die Schülerinnen und Schüler beherrschen diese und tragen damit zur Vermeidung von Missverständnissen bei und zur reibungslosen Verständigung in der wissenschaftlichen Welt.
 Sie sind in der Lage, Umgangssprache in Formelsprache umzuwandeln und korrekt und verständlich über abstrakte Sachverhalte zu sprechen.
-Praktische Fähigkeiten und IKT-Kompetenzen:
-Die Schülerinnen und Schüler setzen unterstützende Technologie ein, wann immer das sinnvoll
-ist. Der Einsatz von Informatikmitteln (graphikfähige Taschenrechner, Computer Algebra Systeme, usw.), von Formelsammlungen und von Algorithmen für numerische Verfahren und zu
-Simulationszwecken sind in allen mathematischen Themen integrierender Bestandteil.
+•
 
+Praktische Fähigkeiten und IKT-Kompetenzen:
+Die Schülerinnen und Schüler setzen unterstützende Technologie ein, wann immer das sinnvoll ist.
+Der Einsatz von Informatikmitteln (graphikfähige Taschenrechner, Computer Algebra Systeme,
+usw.), von Formelsammlungen und von Algorithmen für numerische Verfahren und zu Simulationszwecken sind in allen mathematischen Themen integrierender Bestandteil.
 •
 
 Interessen:
-Die Schülerinnen und Schüler erleben die Mathematik als Problemlösungsmethode, als Instrument zur Modellierung von Ausschnitten der Wirklichkeit, als Wissenschaft zur Erarbeitung von
-Lösungen zu Praxisproblemen und als ästhetisches Prinzip. Sie begegnen der Mathematik mit
-Interesse, schon deswegen, weil sie um ihre Bedeutung wissen.
+Die Schülerinnen und Schüler erleben die Mathematik als Problemlösungsmethode, als Instrume nt
+zur Modellierung von Ausschnitten der Wirklichkeit, als Wissenschaft zur Erarbeitung von Lösungen zu Praxisproblemen und als ästhetisches Prinzip. Sie begegnen der Mathematik mit Interesse,
+schon deswegen, weil sie um ihre Bedeutung wissen.
 Sie sind bereit, sich auf Probleme einzulassen und sie mit Einfallsreichtum, Beharrlichkeit und
 Selbstvertrauen zu lösen.
 
-•
-
 2
 
-C. SEMESTER-LEHRPLÄNE
+C. SEMESTER-LEHRPLÄNE *
 Grundkurs
-1. Lerngebiet: Zahlen
+1. Lerngebiet: Grundlagen der Algebra
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 Zahlbereiche
 Zahlenstrahl
 Primzahlen
 Bruchrechnung
 Potenzgesetze
-
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-• Resultate mit Überschlagsrechnungen
-schätzen, mit sinnvoller Genauigkeit angeben und auf Plausibilität prüfen
-• den Zahlenstrahl als Hilfsmittel einsetzen
-und Intervalle beschreiben
-• natürliche, ganze, rationale und reelle Zahlen unterscheiden
-• eine Zahl in wissenschaftlicher Schreibweise
-aufschreiben und interpretieren
-• definieren, was Primzahlen sind und kennen
-die wichtigsten Eigenschaften von Primzahlen
-• die Grundrechenoperationen und die Potenzgesetze zur Umformung von Termen
-anwenden
-
-Querverweise: Alle Fächer, in denen Problemstellungen formalisiert und mathematisiert
-werden sollen und können. Dabei soll es den Studierenden möglich sein, ihre Resultate
-auf Richtigkeit zu überprüfen. Beispiele: Schätzen von Grössenordnungen im Fach Physik, Erfassen von Wachstumsprozessen im Fach Biologie.
-
-2. Lerngebiet: Gleichungen
-Grobinhalte
-•
-•
-•
-
 Grundlagen der Algebra
 Lineare Gleichungen
 Ungleichungen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• die Binomischen Formeln anwenden, um
-Gleichungen zu lösen
-• erklären was man unter der Lösung einer
+ Resultate mit Überschlagsrechnungen
+schätzen, mit sinnvoller Genauigkeit angeben und auf Plausibilität prüfen
+ den Zahlenstrahl als Hilfsmittel einsetzen
+und Intervalle beschreiben
+ natürliche, ganze, rationale und reelle Zahlen unterscheiden
+ eine Zahl in wissenschaftlicher Schreibweise
+aufschreiben und interpretieren
+ definieren, was Primzahlen sind und kennen
+die wichtigsten Eigenschaften von Primzahlen
+ die Grundrechenoperationen und die Potenzgesetze zur Umformung von Termen
+anwenden
+ die Binomischen Formeln anwenden
+ erklären was man unter der Lösung einer
 Gleichung versteht und Lösungen rechnerisch nachprüfen
-• geeignete in Texten vorliegende Problemstellungen durch Gleichungen formalisieren
-• lineare Gleichungen lösen und die Anzahl
+ geeignete in Texten vorliegende Problemstellungen durch Gleichungen formalisieren
+ lineare Gleichungen lösen und die Anzahl
 der Lösungen diskutieren
-• lineare Ungleichungen und Ungleichungssysteme lösen
+ lineare Ungleichungen und Ungleichungssysteme lösen
 
-Querverweise: Alle Fächer, in denen Problemstellungen formalisiert und mathematisiert
-werden sollen und können. Beispiel: Rentenrechnungen im Fach Wirtschaft und Recht,
-Berechnung von Kraftwirkungen im Fach Physik.
-
-3
-
-3. Lerngebiet: Funktionen
+Querverweise: Naturwissenschaften, Wirtschaftswissenschaften
+2. Lerngebiet: Funktionen
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
-•
-•
+
+
+
 
 Begriff der Funktion
 Operationen mit Funktionen
 Funktionsgraphen interpretieren
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ erklären, was eine Funktion ist
+ unterschiedliche Schreibweisen von Funktionszuordnungen benützen
+ Funktionen auswerten und grafisch darstellen
+
+* Die basalen fachlichen Kompetenzen für allgemeine Studierfähigkeit in Mathematik vom 17. März
+
+2016 gemäss Anhang zum Rahmenlehrplan der EDK für die Maturitätsschulen sind kursiv und blau
+markiert.
+
+3
+
+
+
+
+
+
+
+Funktionsgleichungen von gespiegelten
+Funktionen angeben und Symmetrieeigenschaften graphisch und mathematisch erklären
+Funktionen miteinander verketten
+erklären was eine Umkehrfunktion ist und
+sie graphisch interpretieren
+einfache funktionale Zusammenhänge mit
+Hilfe von Funktionen beschreiben
+
+Querverweise: Alle Fächer in denen es unter anderem darum geht, Graphen zu interpretieren oder in denen funktionale Zusammenhänge ersichtlich sind.
+3. Lerngebiet: Lineare Funktionen und lineare Gleichungssysteme
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+
+
+
 Begriff der linearen Funktion
 Begriff der Steigung eines
 Funktionsgraphen
@@ -5734,257 +5881,232 @@ Lineare Gleichungsysteme
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• erklären, was eine Funktion ist
-• unterschiedliche Schreibweisen von Funktionszuordnungen benützen
-• Funktionen auswerten und grafisch darstellen
-• Funktionsgleichungen von gespiegelten
-Graphen angeben und Symmetrieeigenschaften graphisch und mathematisch erklären
-• Funktionen miteinander verketten
-• erklären was eine Umkehrfunktion ist und
-sie graphisch interpretieren
-• einfache funktionale Zusammenhänge mit
-Hilfe von Funktionen beschreiben
-• erklären, was eine lineare Funktion ist
-• erklären wie die Steigung definiert ist und
+ erklären, was eine lineare Funktion ist
+ erklären wie die Steigung definiert ist und
 die Idee des Steigungsdreiecks zeigen
-• lineare Gleichungssysteme lösen und ihre
+ lineare Gleichungssysteme lösen und ihre
 Lösungsmengen geometrisch interpretieren
-• linear interpolieren
+ verschiedene Methoden erläutern, mit denen ein lineares Gleichungssystem gelöst
+werden kann und diese anwenden
+ linear interpolieren
 
-Querverweise: Alle Fächer in denen es unter anderem darum geht, Graphen zu interpretieren oder in denen funktionale Zusammenhänge ersichtlich sind. Beispiele: Weg-ZeitDiagramme im Fach Physik, Abbilden von Wachstumsvorgängen in den Fächern Biologie
-und Chemie, Zusammenhang zwischen Zinssatz und Arbeitslosigkeit im Fach Wirtschaft
-und Recht, Interpretation von Statistiken (als Graphen dargestellt) im Fach Geschichte.
-4. Lerngebiet: Geometrie
+Querverweise: Physik (av- und vt- Diagramme), Wirtschaftswissenschaften, Geschichtswissenschaften.
+4. Lerngebiet: Grundlagen der Geometrie
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
+
+
+
+
+
+Grundbegriffe der
+Elementargeometrie
+Pythagoras
+Strahlensätze
+Aehnlichkeit
 
 fachliche Kompetenzen
-
-Grundbegriffe der Elementargeometrie Die Schülerinnen und Schüler können
-• Die wichtigsten gemometrischen Objekte
-Satz des Pythagoras
+Die Schülerinnen und Schüler können
+ Die wichtigsten gemometrischen Objekte
 und deren Eigenschaften benennen
-Strahlensätze
-• Formeln zur Berechnung von einfachen
-Aehnlichkeit
-ebenen Figuren und Körpern anwenden
-• Den Satz von Pythagoras anwenden
-• den Unterschied zwischen Aehnlichkeit
-und Kongruenz erklären
-• die bestimmenden Elemente einer
+ Formeln zur Berechnung von einfachen ebenen Figuren und Körpern anwenden
+ Den Satz von Pythagoras anwenden
+ den Unterschied zwischen Aehnlichkeit und
+Kongruenz erklären
+ die bestimmenden Elemente einer
 zentrischen Streckung nennen
-• die Strahlensätze in typischen
-Situationen anwenden
+ die Strahlensätze in typischen Situationen
+anwenden
 
-Querverweise: Alle Wissenschaften, die auf geometrische Grundkenntnisse bauen (Architektur, Technik, Ingenieurwissenschaften, Mathematik)
+Querverweise: Alle Wissenschaften, die auf geometrische Grundkenntnisse bauen (Ar chitektur, Technik, Ingenieurwissenschaften, Mathematik)
 
 4
 
 1. Aufbausemester
-1. Lerngebiet: Funktionen
+1. Lerngebiet: Quadratische Gleichungen und Funktionen
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
+
+
+
+
+
+
 
 Quadratische Funktionen
-Parabeln
-
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-• quadratische Funktionen als Parabeln grafisch darstellen
-• den Scheitelpunkt einer Parabel bestimmen
-• die Gleichungen verschobener, axial gestreckter und gespiegelter Parabeln aufstellen
-• erklären, was eine quadratische Gleichung
-ist
-• quadratisch interpolieren
-
-2. Lerngebiet: Gleichungen
-Grobinhalte und fachliche Kompetenzen
-Grobinhalte
-•
-•
-
-•
-
 Quadratische Gleichungen
 Gleichungen, die sich auf
 quadratische Gleichungen
 zurückführen lassen
 Quadratische Gleichungssysteme
+Parabeln
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• die Technik des quadratisch Ergänzen auf
+ quadratische Funktionen als Parabeln grafisch darstellen
+ den Scheitelpunkt einer Parabel bestimmen
+ die Gleichungen verschobener, axial gestreckter und gespiegelter Parabeln aufstellen
+ erklären, was eine quadratische Gleichung
+ist
+ die Technik des quadratisch Ergänzen auf
 Gleichungen anwenden
-• die Auflösungsformel für quadratische Gleichungen anwenden
-• die Anzahl der Lösungen eine quadratischen
+ die Auflösungsformel für quadratische Gleichungen anwenden
+ die Anzahl der Lösungen eine quadratischen
 Gleichung bestimmen
-• die Lösung der quadratischen Gleichung in
+ die Lösung der quadratischen Gleichung in
 Zusammenhang mit den Nullstellen der
 quadratischen Funktion bringen
-• Probleme lösen, die auf quadratische Gleichungen führen (Bruchgleichungen, Wurzelgleichungen, quadratische Gleichungssysteme, quadratische Ungleichungen)
+ Probleme lösen, die auf quadratische Gleichungen führen (Bruchgleichungen, Wurzelgleichungen, quadratische Gleichungssysteme, quadratische Ungleichungen)
+ quadratisch interpolieren
 
-Querverweise: Alle Fachbereiche, in denen quadratische Gleichungen gelöst werden
-müssen. Beispiele: Parabolspiegel in den Ingenieurswissenschaften, Wurfparabel im
-Fach Physik.
-
-5
-
-3. Lerngebiet: Geometrie
+Querverweise: Alle Fachbereiche, in denen quadratische Gleichungen gelöst werden müssen (Wirtschaftswissenschaften, Naturwissenschaften, Sozialwissenschaften, Ingenieurwissenschaften etc.)
+2. Lerngebiet: Trigonometrie
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
+
+
+
+
+
+
 
 fachliche Kompetenzen
 
-Berechnungen am rechtwinkligen Drei- Die Schülerinnen und Schüler können
-eck
-• die trigonometrischen Funktionen im
-rechtwinkligen Dreieck und im
-Berechnungen am allgemeinen Dreieck
-Einheitskreis definieren
-• Berechungen im rechtwinkligen Dreieck
+Die Schülerinnen und Schüler können
+Trigonometrische Funktionen
+ die trigonometrischen Funktionen im rechtBerechnungen am rechtwinkligen Dreiwinkligen Dreieck und im Einheitskreis defieck
+nieren
+Berechungen am allgemeinen Dreieck
+ die wichtigsten Eigenschaften der
+Umformungen trigonometrischer Ausdrütrigonometrischen Funktionen erklären
+cke
+
+Berechungen im rechtwinkligen Dreieck
+Goniometrische Gleichungen
 durchführen
-• den Sinussatz und den Cosinussatz
+ den Sinussatz und den Cosinussatz
 anwenden und damit Seitenlängen und
 Winkel von Dreiecken und anderen
 Figuren berechnen
+ das Bogenmass verwenden
 
-4. Lerngebiet: Funktionen
-Grobinhalte und fachliche Kompetenzen
-Grobinhalte
-•
+5
 
-Trigonometrische Funktionen
+
+
+
+
+
+
 
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-• die trigonometrischen Funktionen im
-rechtwinkligen Dreieck und im
-Einheitskreis definieren
-• das Bogenmass verwenden
-• die Graphen der trigonometrischen
-Funktionen zeichnen und die wichtigsten
-Eigenschaften graphisch erklären
-• Harmonische Schwingungen skizzieren und
+die Graphen der trigonometrischen Funktionen zeichnen und die wichtigsten Eigenschaften graphisch erklären
+alle Winkel zum vorgegebenen Funktionswert einer Winkelfunktion finden
+Harmonische Schwingungen skizzieren und
 interpretieren
-• den Sinn der Additionstheoreme erklären
-• zu gegebenen Funktionen die Umkehrfunktion bestimmen
-
-5. Lerngebiet: Gleichungen
-Grobinhalte und fachliche Kompetenzen
-Grobinhalte
-• Trigonometrische Gleichungen
-
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-• die Additionstheoreme anwenden und damit
+den Sinn der Additionstheoreme erklären
+die Additionstheoreme anwenden und damit
 trigonometrische Ausdrücke vereinfachen
-• verschiedene Techniken anwenden, die zur
+verschiedene Techniken anwenden, die zur
 Lösung von goniometrischen Gleichungen
 führen
 
+Querverweise: Physik (Schwingungslehre), Technische Wissenschaften, Architektur, Geschichtswissenschaften, Philosophie (Pythagoräer)
+
 6
 
-Querverweise: Physik (Schwingungslehre), Technische Wissenschaften, Architektur, Geschichtswissenschaften, Philosophie (Pythagoräer). Beispiele: Optische Phänomene erklären im Fach Physik, Schallwellen beschreiben im Fach Physik.
 2. Aufbausemester
-1. Lerngebiet: Gleichungen
+1. Lerngebiet: Potenzen und Wurzeln
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
-•
+
+
+
+
 
 Potenzgesetze
+Potenzfunktionen
+Wurzelfunktionen
 Höhere Wurzeln
-Exponentialgleichungen
-Logarithmusgleichungen
-Polynomiale Gleichungen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• erklären weshalb negative und rationale Exponenten gebraucht werden
-• Potenzgesetze auch für negative und rationale Exponenten anwenden
-• die Graphen der Potenzfunktionen skizzieren
-• erklären wie höhere Wurzeln definiert sind
-• die Graphen der Wurzelfunktionen skizzieren
-• Gleichungen der Form x^n=a lösen und die
+ erklären weshalb negative und rationale Exponenten gebraucht werden
+ Potenzgesetze auch für negative und rationale Exponenten anwenden
+ die Graphen der Potenzfunktionen skizzieren
+ erklären wie höhere Wurzeln definiert sind
+ die Graphen der Wurzelfunktionen skizzieren
+ Gleichungen der Form x^n=a lösen und die
 Lösungen graphisch interpretieren
-• Funktionsgleichungen für das exponentielle
-Wachstum und den exponentiellen Zerfall
-aufstellen
-• mit den Logarithmengesetzen umgehen
-• verschiedene Exponentialgleichungen mit
-Hilfe von Logarithmen lösen
-• Gleichungen lösen, in denen Logarithmen
-vorkommen
-• den Aufbau von Polynomen erklären
-• eine Polynomdivision durchführen
-• verschiedene Polynomgleichungen auch
-von Hand lösen
 
-Querverweise: Wachstumsprobleme, Gleichungslehre. Beispiel: Populationswachstum
-modellieren im Fach Biologie (Räuber-Beute-Modell),
-2. Lerngebiet: Funktionen
+Querverweise: Wachstumsprobleme, Gleichungslehre
+2. Lerngebiet: Exponential- und Logarithmusfunktionen
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
+
+
+
+
 
 Exponentialfunktionen
 Logarithmusfunktionen
-Polynomfunktionen
+Exponentialgleichungen
+Logarithmusgleichungen
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ Potenz- und Exponentialfunktionen unterscheiden
+ den typischen Verlauf von Exponentialkurven erkennen
+ Funktionsgleichungen für das exponentielle
+Wachstum und den exponentiellen Zerfall
+aufstellen
+ die Bedeutung der Eulerschen Zahl e erklären
+ das exponentielle Wachstum in verschiedenen Bereichen anwenden, z.B. Kapitalentwicklung mit Zinseszins, radioaktiver Zerfall
+und die Verdoppelungszeit bzw. die Halbwertszeit bei Exponentialfunktionen berechnen
+ erklären, wie der Logarithmus definiert ist
+ mit den Logarithmengesetzen umgehen
+ Beispiele für den Einsatz von logarithmischen Skalen angeben
+ verschiedene Logarithmusfunktionen skizzieren
+ verschiedene Exponentialgleichungen mit
+Hilfe von Logarithmen lösen
+ Gleichungen lösen, in denen Logarithmen
+vorkommen
+
+7
+
+Querverweise: Alle Fachgebiete, in denen Wachstumsprobleme behandelt werden (Physik,
+Chemie, Geographie, Biologie, Geschichtswissenschaften, Wirtschaftswissenschaften)
+3. Lerngebiet: Polynome und gebrochen rationale Funktionen
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+
+
+Polynome
 Gebrochen rationale Funktionen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• Potenz- und Exponentialfunktionen unterscheiden
-• den typischen Verlauf von Exponentialkurven erkennen
-• die Bedeutung der Eulerschen Zahl e erklären
-• das exponentielle Wachstum in verschiedenen Bereichen anwenden, z.B. Kapitalentwicklung mit Zinseszins, radioaktiver Zerfall
-
-7
-
-•
-•
-•
-•
-•
-•
-•
-
-und die Verdoppelungszeit bzw. die Halbwertszeit bei Exponentialfunktionen berechnen
-erklären, wie der Logarithmus definiert ist
-Beispiele für den Einsatz von logarithmischen Skalen angeben
-verschiedene Logarithmusfunktionen skizzieren
-einfache Polynomfunktionen skizzieren
-Begriffe wie Polstellen, Asymptote, Definitionslücken, Nullstellen bei gebrochen rationalen Funktionen erklären
-einfache gebrochen rationale Funktionen
+ den Aufbau von Polynomen erklären
+ eine Polynomdivision durchführen
+ verschiedene Polynomgleichungen auch
+von Hand lösen
+ einfache Polynomfunktionen skizzieren
+ Begriffe wie Polstellen, Asymptote, Definitionslücken, Nullstellen bei gebrochen rationalen Funktionen erklären
+ einfache gebrochen rationale Funktionen
 von Hand skizzieren
-Polynomfunktionen und gebrochen rationale
+ Polynomfunktionen und gebrochen rationale
 Funktionen mittels Taschenrechner darstellen
 
-Querverweise: Alle Fachgebiete, in denen Wachstumsprobleme behandelt werden (Physik, Chemie, Geographie, Biologie, Geschichtswissenschaften, Wirtschaftswissenschaften)
-
-3. Lerngebiet: Vektorgeometrie
+Querverweise:
+4. Lerngebiet: Vektorgeometrie I
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Vektoren
 Punkt, Gerade
@@ -5995,45 +6117,43 @@ Flächen- und Rauminhalt
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• den Begriff des Vektors erklären
-• Vektoren rechnerisch und grafisch
-addieren, subtrahieren und mit einer Zahl
-multiplizieren
-• das Skalarprodukt zweier Vektoren
-ausrechnen und zur Berechnung von
-Zwischenwinkeln einsetzen
-• die Bedeutung des Skalarproduktes bei
+ den Begriff des Vektors erklären
+ Vektoren rechnerisch und grafisch addieren,
+subtrahieren und mit einer Zahl multiplizieren
+ das Skalarprodukt zweier Vektoren ausrechnen und zur Berechnung von Zwischenwinkeln einsetzen
+ die Bedeutung des Skalarproduktes bei
 senkrechten Vektoren aufzeigen
-• mit Hilfe von Vektoren Punkte und
+ mit Hilfe von Vektoren Punkte und
 Geraden beschreiben
-• räumliche Situationen anschaulich
+ räumliche Situationen anschaulich
 darstellen und dreidimensionale
 Darstellungen interpretieren
-• die gegenseitige Lage von Geraden und
-Schnittpunkte und Schnittwinkel
+ die gegenseitige Lage von Geraden und
+Schnittpunkte und Schnittwinkel berechnen
+ das vektorielle Produkt definieren und
 berechnen
-• das vektorielle Produkt definieren und
-berechnen
-• verschiedene Abständsprobleme lösen
-• Flächeninhalte zweidimensionaler
+ verschiedene Abständsprobleme lösen
+ Flächeninhalte zweidimensionaler
 Figuren im Raum berechnen (Vierecke,
 Dreiecke)
-• Rauminhalte mittels Spatprodukt
+ Rauminhalte mittels Spatprodukt
 berechnen
 
 8
 
 Querverweise: Physik (Vektoren als gerichtete Grössen), Architektur und Technik (dreidimensionale Darstellungen), Wirtschaftswissenschaften (Rechnen in mehreren Dimensionen)
 
+9
+
 3. Aufbausemester
-1. Lerngebiet: Analysis
+1. Lerngebiet: Differentialrechnung I
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Grenzwerte von Funktionen
 Begriff der Ableitung
@@ -6043,45 +6163,40 @@ Kurvensdiskussion von Polynomen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• Kennen Beispiele für Grenzwerte von
+ Kennen Beispiele für Grenzwerte von
 Funktionen
-• die Ableitung als momentane
-Änderungsrate erklären
-• die Ableitung grafisch als
-Tangentensteigung erklären
-• Ableitungen mit Hilfe von
-Differentialquotienten berechnen (können
-die Gundformel anwenden)
-• zu einem gegebenen Funktionsgraph
+ die Ableitung als momentane änderungsrate
+erklären
+ die Ableitung grafisch als Tangentensteigung erklären
+ Ableitungen mit Hilfe von Differentialquotienten berechnen (können die Gundformel anwenden)
+ zu einem gegebenen Funktionsgraph
 qualitativ richtig den Graph der
 Ableitungsfunktion zeichnen
-• die Gleichung einer Tangente an einen
+ die Gleichung einer Tangente an einen
 Funktionsgraphen aufstellen
-• die notwendigen und hinreichenden
+ die notwendigen und hinreichenden
 Bedingungen für relative Extrema und
 Wendepunkte von Funktionsgraphen
 nennen
-• in angewandten Aufgaben Extremwerte
-bestimmen
-• Kurvendiskussionen bei Polynomen durchführen
-• Steckbriefaufgaben im Zusammenhang mit
+ in angewandten Aufgaben Extremwerte bestimmen
+ Kurvendiskussionen bei Polynomen durchführen
+ Steckbriefaufgaben im Zusammenhang mit
 Polynomfunktionen lösen: Gesucht ist eine
 Polynom n-ten Grades, welches…
-• Tangenten an Polynome von Punkten ausserhalb legen
-• Schnittpunkte und Schnittwinkel von Graphen von Polynomfunktionen berechnen
+ Tangenten an Polynome von Punkten ausserhalb legen
+ Schnittpunkte und Schnittwinkel von Polynomen berechnen
 
-Querverweise: Dient der Vorbereitung der entsprechenden Anwendungen (nächstes
-Lerngebiet)
+Querverweise: Dient der Vorbereitung der entsprechenden Anwendungen (nächstes Lerngebiet)
 
-9
+10
 
 4. Aufbausemester
-1. Lerngebiet: Analysis
+1. Lerngebiet: Differentialrechnung II
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
+
+
+
 
 Ableitungsregeln
 Kurvendiskussionen verschiedener
@@ -6090,71 +6205,74 @@ Extremalaufgaben
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• die wichtigsten Ableitungsregeln erklären
+ die wichtigsten Ableitungsregeln erklären
 und anwenden (Produkteregel, Quotientenregel, Kettenregel)
-• Kurvendiskussionen von gebrochen rationalen Funktionen, Exponential- und Logarithmusfunktionen und trigonometrischen Funktionen durchführen
-• die Differentialrechnung zur
+ Kurvendiskussionen von gebrochen rationalen Funktionen, Exponential- und Logarithmusfunktionen und trigonometrischen Funktionen durchführen
+ die Differentialrechnung zur
 Problemlösung in verschiedenen
 Wissensgebieten einsetzen, z.B.
 Kinematik, Wirtschaft
-• Differentialrechnung als Mittel zum Lösen
+ Differentialrechnung als Mittel zum Lösen
 von Extremalaufgaben anwenden
-• Parameter in Funktionsgleichungen aus
+ Parameter in Funktionsgleichungen aus
 gegebenen Bedingungen bestimmen
-• Funktionsscharen rechnerisch bewältigen
-• Funktionen linear approximieren
+ Mit Funktionsscharen umgehen
+ lineare Approximationen durchführen und
+begreifen
 
-Querverweise: Fachrichtungen, die Optimierungsaufgaben lösen und den Verlauf von
-funktionalen Zusammenhängen untersuchen (Wirtschaftswissenschaften, Ingenieurwissenschaften, technische Wissenschaften, Naturwissenschaften, Informatik, Medizin)
-
-2. Lerngebiet: Vektorgeometrie
+Querverweise: Fachrichtungen, die Optimierungsaufgaben lösen und den Verlauf von funktionalen Zusammenhängen untersuchen (Wirtschaftswissenschaften, Ingenieurwissenschaften, technische Wissenschaften, Naturwissenschaften, Informatik , Medizin)
+2. Lerngebiet: Vektoren II
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
+
 
 Ebenen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• eine Ebenengleichung bestimmen
-• verschiedene Speziallagen von Ebenen richtig interpretieren
-• Schnittprobleme im Zusammenhang mit
-Ebenen lösen: Schnitt von Gerade und Ebene, Schnitt von zwei Ebenen
-• Die Hessenormalform erklären und Anwenden (Abstandsprobleme)
+ eine Ebenengleichung bestimmen
+ verschiedene Speziallagen von Ebenen richtig interpretieren
+ Schnittprobleme im Zusammenhang mit
+Ebenen lösen: Schnitt von Gerade und
+Ebene, Schnitt von zwei Ebenen
+ Die Hessenormalform erklären und Anwenden (Abstandsprobleme)
 
-10
+Querverweise:
+
+11
 
 5. Aufbausemester
-1. Lerngebiet: Vektorgeometrie
+1. Lerngebiet: Vektoren III
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
+
 
-Kreise und Kugeln
+Kreis und Kugeln
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• Kreise in der Grundebene und Kugeln im
+ Kreise in der Grundebene und Kugeln im
 Raum mit Koordinatengleichungen
 beschreiben
-• Schnittprobleme im Zusammenhang mit
+ Schnittprobleme im Zusammenhang mit
 Kreisen und Kugeln lösen: Kreis
 geschnitten mit Gerade, Kreis geschnitten
 mit Kreis, Kugel geschnitten mit Gerade
-• Gleichungen von Tangenten an Kreise
+ Gleichungen von Tangenten an Kreise
 brechnen
-• eine Tangentialebene an eine Kugel in
+ eine Tangentialebene an eine Kugel in
 einem Kugelpunkt berechnen
 
-2. Lerngebiet: Analysis
+Querverweise:
+2. Lerngebiet: Integralrechnung
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Begriff des Integrals
 Stammfunktionen
@@ -6165,39 +6283,45 @@ Anwendungen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• mit dem bestimmten Integral
+ das bestimmte Integral als Grenzwert
+einer Summe definieren
+ mit dem bestimmten Integral
 Flächeninhalte berechnen
-• die Aussage, die Bedeutung und die
+ das unbestimmte Integral als Menge
+aller Stammfunktionen definieren
+ die Aussage, die Bedeutung und die
 Beweisidee für den Hauptsatz der
 Differential- und Integralrechnung
 angeben
-• die Stammfunktionen elementarer
+ die Stammfunktionen elementarer
 Funktionen angeben
-• die wichtigsten Integrationsregeln
+ die wichtigsten Integrationsregeln
 anwenden
-• das Volumen von Rotationskörpern
+ das Volumen von Rotationskörpern
 berechnen
-• uneigentliche Integrale berechnen
-• in einfachen Fällen die Methode der
+ uneigentliche Integrale berechnen
+ in einfachen Fällen die Methode der
 partiellen Integration und der
 Substitution anwenden
-• die Integralrechnung zur Problemlösung
+ die Integralrechnung zur Problemlösung
 in der Physik und anderen
 Wissenschaften anwenden, z.B.
 Kinematik, Arbeit
 
+12
+
 Querverweise: Physik (Berechnung von Grössen), Chemie (Energieberechnungen) Ingenieurwissenschaften (Volumenberechnungen)
 
-11
-
-3. Lerngebiet: Stochastik
+3. Lerngebiet: Stochastik I
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
-•
-•
-•
+
+
+
+
+
 
+Kombinatorische Figuren
 Binomischer Lehrsatz
 Begriff der Wahrscheinlichkeit
 Bedingte Wahrscheinlichkeit
@@ -6205,57 +6329,73 @@ Wahrscheinlichkeitsverteilungen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• die Multiplikationsregel bei
+ die Multiplikationsregel bei
 mehrstufigen Versuchen anwenden
-• den Unterschied von Kombinationen
-und Variationen verstehen.
-• den binomischen Lehrsatz anwenden
-• die Begriffe Zufallsexperiment, Ereignis
+ die Anzahl Möglichkeiten berechnen,
+wenn eine Anzahl von Elementen auf
+eine Anzahl von Plätzen angeordnet
+wird, mit oder ohne Berücksichtigung
+der Reihenfolge, mit oder ohne
+Wiederholung
+ den binomischen Lehrsatz anwenden
+ die Begriffe Zufallsexperiment, Ereignis
 und Wahrscheinlichkeit erklären
-• bei mehrstufigen Versuchen
+ bei mehrstufigen Versuchen
 Baumdiagramme zeichnen oder
 Mehrfeldertafeln einsetzen
-• Wahrscheinlichkeiten und bedingte
+ Wahrscheinlichkeiten und bedingte
 Wahrscheinlichkeiten erkennen und
 berechnen
-• abhängige und unabhängige Ereignisse
+ abhängige und unabhängige Ereignisse
 unterscheiden
-• den Einsatzbereich und die
+ den Einsatzbereich und die
 Funktionsweise verschiedener
 Verteilungsarten erklären:
 Gleichverteilung, Binomialverteilung,
 hypergeometrische Verteilung
-• Aufgaben duch Anwenden der
+ Aufgaben duch Anwenden der
 verschiedenen Verteilungen lösen
 
 Querverweise: Alle Fachgebiete, die die Grundlagen der Stochastik nutzen, um Aussagen
 über die Zukunft zu machen (Wirtschaftswissenschaften, Sozialwissenschaften), Teilchenphysik
 
+13
+
 6. Aufbausemester
-1. Lerngebiet: Stochastik
+1. Lerngebiet: Stochastik II
 Grobinhalte und fachliche Kompetenzen
 Grobinhalte
-•
+
 
 Beschreibende Statistik
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-• die wichtigsten Darstellungsformen von
-Daten lesen
-• die gängigen Lage- und Streumasse
-interpretieren und berechnen
-• die Stabilität der relativen Häufigkeiten
+ die wichtigsten Darstellungsformen von
+Statistiken lesen
+ die gängigen Lage- und Streumasse
+interpretieren und anwenden
+ die Stabilität der relativen Häufigkeiten
 bei langen Versuchsreihen erklären
-• die Bedeutung der Normalverteilung
+ die Bedeutung der Normalverteilung
 und der Gaussschen Glockenkurve
 beschreiben
 
-12
-
 Querverweise: Alle Fachrichtungen, die Statistiken benutzen.
 
-13
+2. Repetition
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+
+Repetition
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler sind
+ auf die schriftliche und mündliche
+Prüfung gut vorbereitet
+
+14
 
 LEHRPLAN FÜR DAS ERGÄNZUNGSFACH BIOLOGIE
 A. STUNDENDOTATION
