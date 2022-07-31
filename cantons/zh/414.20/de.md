@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/414.20-109.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/414.20-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -59,7 +59,7 @@ Die Semestergebühr für Angebote der künstlerischen Vorbildung beträgt:
 
 <sup>2</sup> Die Studierenden der Hochschulen sind berechtigt, das Angebot des ASVZ zu nutzen.
 
-<sup>3</sup> Der Beitrag der Studierenden beträgt Fr. 30. Er wird mit der Semestergebühr erhoben.[^7]
+<sup>3</sup> Der Beitrag der Studierenden beträgt Fr. 35. Er wird mit der Semestergebühr erhoben.[^7]
 
 ###### § 5 Zusätzliche Semestergebühren – a. Ausserkantonale Studierende
 
@@ -99,7 +99,8 @@ Diese Verordnung tritt am 1. August 2008 in Kraft. Sie gilt für alle ab diesem 
 [^4]: Eingefügt durch RRB vom 4. Dezember 2019 (OS 75, 111; ABl 2019-12-13). In Kraft seit 1. August 2020.
 [^5]: Eingefügt durch RRB vom 13. Januar 2010 (OS 65, 89; ABl 2010, 115). In Kraft seit 1. Februar 2010.
 [^6]: Nummerierung gemäss RRB vom 4. Dezember 2019 (OS 75, 111; ABl 2019-12-13). In Kraft seit 1. August 2020.
-[^7]: Fassung gemäss RRB vom 1. März 2017 (OS 72, 332; ABl 2017-03-10). In Kraft seit 1. Juni 2017.
+[^7]: Fassung gemäss RRB vom 27. April 2022 (OS 77, 285; ABl 2022-05-06). In Kraft seit 1. August 2022.
 [^8]: LS 414.12.
 [^9]: Einsichtnahme in den Anhang unter www.edk.ch.
-[^10]: Fassung gemäss RRB vom 4. Dezember 2019 (OS 75, 111; ABl 2019-12-13). In Kraft seit 1. August 2020.
+[^10]: Fassung gemäss RRB vom 1. März 2017 (OS 72, 332; ABl 2017-03-10). In Kraft seit 1. Juni 2017.
+[^11]: Fassung gemäss RRB vom 4. Dezember 2019 (OS 75, 111; ABl 2019-12-13). In Kraft seit 1. August 2020.
