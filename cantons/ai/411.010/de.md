@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.010"
 title: "Schulverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/411.010/versions/1992/show_as_json"
+version: "2022-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/411.010/versions/2017/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/731"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Schulverordnung
 
 (SchV)
 
-vom 21.06.2004 (Stand 01.01.2022)
+vom 21.06.2004 (Stand 01.08.2022)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -156,6 +156,76 @@ beschliesst:
 <sup>2</sup> Falls Schulwege aus Sicherheitsgründen nicht zugemutet werden können, leitet der Schulrat entsprechende Massnahmen ein.
 
 <sup>3</sup> Für Schüler, die den ganzen Tag Unterricht haben und die Anspruch auf einen Transport hätten, kann die Schulgemeinde anstelle des Mittagstransportes eine Mittagsverpflegung anbieten, wenn dies kostengünstiger ist.
+
+## IV<sup>bis</sup> Schulergänzende Betreuungsangebote \*
+
+###### Art. 13a \* Versuchsweise Einführung
+
+<sup>1</sup> Die Schulgemeinden sind berechtigt, für ihre Schulkinder versuchsweise schulergänzende Betreuungsangebote einzuführen. Die Versuche dürfen längstens bis zum 31. Juli 2027 dauern.
+
+<sup>2</sup> Die versuchsweise Einführung von Betreuungsangeboten kann unter Vorbehalt allfällig notwendiger Kreditbeschlüsse der Schulgemeinden auf Beschluss des Schulrats vorgenommen werden.
+
+###### Art. 13b \* Angebotspalette
+
+<sup>1</sup> Die Schulgemeinden können eines oder mehrere der folgenden Module anbieten:
+
+- a) vor dem Unterrichtsbeginn am Morgen, spätestens ab 07.00 Uhr und mindestens bis 08.00 Uhr (Morgenmodul),
+- b) während der unterrichtsfreien Zeit über Mittag, spätestens ab 11.15 Uhr und mindestens bis 13.30 Uhr (Mittagsmodul),
+- c) nach dem Unterrichtsende am Nachmittag, spätestens ab 13.30 Uhr und mindestens bis 17.30 Uhr (Nachmittagsmodul),
+- d) während der Schulferien und anderer unterrichtsfreier Tage (Ferienbetreuung).
+
+<sup>2</sup> Bieten mehrere Schulgemeinden gemeinsame Module an, vereinbaren sie untereinander das Nötige für den Betrieb und die Finanzierung.
+
+###### Art. 13c \* Betreuungspersonal
+
+<sup>1</sup> Für die Leitung der schulergänzenden Betreuungsangebote ist eine Person einzusetzen, die mindestens über einen Abschluss auf der Sekundarstufe II im pädagogischen oder sozialen Bereich verfügt.
+
+<sup>2</sup> Die Standeskommission regelt die Anforderungen an das weitere für die Betreuung eingesetzte Personal.
+
+###### Art. 13d \* Rechnungsstellung
+
+<sup>1</sup> Die Schulgemeinde stellt dem Inhaber der elterlichen Sorge die Kosten der beanspruchten Betreuungsangebote in Rechnung, höchstens aber:
+
+- a) für das Morgenmodul
+- b) für das Mittagsmodul
+- c) für das Nachmittagsmodul pro Stunde
+- d) für die Ferienbetreuung pro Stunde
+
+<sup>2</sup> In diesen Preisen sind die Kosten für das Frühstück, das Mittagessen und allfällige Zwischenverpflegungen enthalten.
+
+<sup>3</sup> Bietet die Schulgemeinde das Mittagsmodul an, übernimmt sie für Schüler, die nach Art. 13 Abs. 3 Anspruch auf eine Mittagsverpflegung haben, die Kosten für dieses Modul.
+
+<sup>4</sup> Nehmen mehrere Kinder eines Inhabers der elterlichen Sorge Betreuungsangebote in Anspruch, werden die Preise ab dem zweiten Kind um 10% herabgesetzt.
+
+###### Art. 13e \* Kantonsbeitrag
+
+<sup>1</sup> Für den Besuch von schulergänzenden Betreuungsangeboten gewährt der Kanton dem Inhaber der elterlichen Sorge auf Gesuch Beiträge bis höchstens drei Viertel der Höchsttarife nach Art. 13d Abs. 1.
+
+<sup>2</sup> Beiträge werden abgestuft je nach den finanziellen Verhältnissen des Inhabers der elterlichen Sorge gewährt. Die Beitragsgewährung setzt voraus, dass der Inhaber der elterlichen Sorge seine finanziellen Verhältnisse und insbesondere die Steuerdaten gegenüber der kantonalen Entscheidbehörde ausweist.
+
+<sup>3</sup> Die Standeskommission bestimmt die Einzelheiten. Sie kann vorsehen, dass Inhabern der elterlichen Sorge mit beschränkten Mitteln Beiträge bevorschusst werden.
+
+###### Art. 13f \* Schulbeitrag
+
+<sup>1</sup> Die Schulgemeinde vergütet dem Kanton die Hälfte des Beitrags, welche dieser dem Inhaber der elterlichen Sorge ausrichtet.
+
+<sup>2</sup> Erfüllt eine Schulgemeinde die kantonalen Vorgaben nicht, kann die Höhe der Vergütung an den Kanton angehoben werden.
+
+###### Art. 13g \* Standeskommission
+
+<sup>1</sup> Die Standeskommission regelt das Erforderliche für den Versuch, insbesondere für die öffentlichen Unterstützungsleistungen und die Qualitätsanforderungen der Angebote.
+
+<sup>2</sup> Sie ist verantwortlich für die Aufsicht und kann bestimmte Aufsichtsfunktionen dem Departement übertragen.
+
+<sup>3</sup> Sie sorgt für eine angemessene Auswertung der Versuche und bereitet gestützt darauf gegebenenfalls die erforderlichen Anpassungen an der Schulgesetzgebung für eine Nachfolgeregelung im Anschluss an die Versuchsphase vor.
+
+###### Art. 13h \* Anschubfinanzierung
+
+<sup>1</sup> Schulgemeinden, die für ihr Angebot an schulergänzender Betreuung keine Anschubfinanzierung des Bundes erhalten können, erhalten während längstens drei Jahren eine kantonale Unterstützung, sofern die Angebote den kantonalen Vorgaben entsprechen.
+
+<sup>2</sup> Die kantonale Anschubfinanzierung entspricht für die ersten zwei Jahre jener des Bundes in seinem zweiten Beitragsjahr und für das dritte Jahr jener des Bundes in seinem dritten Beitragsjahr.
+
+<sup>3</sup> Die kantonale Anschubfinanzierung wird längstens bis am 31. Juli 2027 ausgerichtet.
 
 # V. Subventionierung der baulichen Aufwendungen
 
@@ -362,6 +432,15 @@ cGS -
 | 23.10.2017 | 23.10.2017 | Art. 30 | aufgehoben | - |
 | 25.10.2021 | 01.01.2022 | Art. 1 Abs. 1, e) | geändert | 2021-37 |
 | 25.10.2021 | 01.01.2022 | Art. 1 Abs. 1, h) | geändert | 2021-37 |
+| 28.03.2022 | 01.08.2022 | Titel IV<sup>bis</sup> | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13a | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13b | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13c | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13d | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13e | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13f | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13g | eingefügt | 2022-13 |
+| 28.03.2022 | 01.08.2022 | Art. 13h | eingefügt | 2022-13 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -383,6 +462,15 @@ cGS -
 | Art. 8 Abs. 3 | 23.10.2006 | 23.10.2006 | eingefügt | - |
 | Art. 10 | 22.10.2012 | 01.01.2013 | geändert | - |
 | Art. 11a | 22.10.2012 | 01.01.2013 | eingefügt | - |
+| Titel IV<sup>bis</sup> | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13a | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13b | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13c | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13d | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13e | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13f | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13g | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
+| Art. 13h | 28.03.2022 | 01.08.2022 | eingefügt | 2022-13 |
 | Art. 14 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 15 Abs. 1, b) | 23.10.2017 | 23.10.2017 | geändert | - |
 | Art. 15 Abs. 1, c) | 23.10.2017 | 23.10.2017 | geändert | - |
