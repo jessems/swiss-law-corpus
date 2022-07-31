@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/313"
 title: "Ordinanza della SEFRI del 18 maggio 2021 sulla formazione professionale di base Assistente del commercio al dettaglio con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220101-it-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220801-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Assistente del commercio al dettaglio <br>con certificato federale di formazione pratica (CFP)
 
-del 18 maggio 2021 (Stato 1° gennaio 2022)
+del 18 maggio 2021 (Stato 1° agosto 2022)
 
 | 71800 | Assistente del commercio al dettaglio CFP Detailhandelsassistentin EBA/<br>Detailhandelsassistent EBA Assistante du commerce de détail AFP/<br>Assistant du commerce de détail AFP |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr), <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] <br>sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr), <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] <br>sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -253,12 +253,13 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
   - 3. il lavoro pratico si svolge nel ramo di formazione e d’esame indicato nel contratto di tirocinio e riportato nell’allegato,
-  - 4. il campo di qualificazione comprende i campi di competenze operative sottoelencati con la seguente ponderazione:
+  - 4.[^9] per i rami di formazione e d’esame (RFE) riportati nell’allegato il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
 
-| Voce | Campi di competenze operative | Ponderazione |
-|---|---|---|
-| 1 | Creazione e organizzazione delle relazioni con il cliente Acquisizione, introduzione e ulteriore sviluppo <br>di conoscenze su prodotti e servizi | 60 % |
-| 2 | Gestione e presentazione di prodotti e servizi | 40 % |
+| Voce | Campi di competenze operative | Ponderazione |  |
+|---|---|---|---|
+|  |  | RFE <br>After-Sales Automobile<br>Alimentari<br>Landi | Altri RFE |
+| 1 | Creazione e organizzazione delle relazioni con il cliente Acquisizione, introduzione e ulteriore sviluppo di conoscenze su prodotti e servizi | 50 % | 70 % |
+| 2 | Gestione e presentazione di prodotti e servizi | 50 % | 30 % |
 
 - b.
   «conoscenze professionali», della durata di due ore; vale quanto segue:
@@ -407,7 +408,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 27 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^9]</sup> sulla formazione professionale di base Assistente del commercio al dettaglio con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^10]</sup> sulla formazione professionale di base Assistente del commercio al dettaglio con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 28 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -460,4 +461,5 @@ Allegato
 [^6]: Il programma quadro del 27 apr. 2006 per l’insegnamento della cultura generale è disponibile sul sito SEFRI: www.sefri.admin.ch >Formazione >Formazione professionale di base > Insegnamento della cultura generale
 [^7]: All. 1 al piano di formazione (art. 10 cpv. 3).
 [^8]: Il piano del 18 mag. 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^9]: [RU 2005 719; 2010 1451; 2011 4453; 2017 4821]
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 17 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 383).
+[^10]: [RU 2005 719; 2010 1451; 2011 4453; 2017 4821]
