@@ -1,10 +1,10 @@
 ---
 jurisdiction: "LU"
 number: "545d"
-title: "Reglement über das Weiterbildungsangebot «MAS in Effective Leadership», «CAS in Decision Making and Leadership», «CAS in Human Factors in Leadership» und «CAS in Information Management and Leadership» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee"
+title: "Reglement über das Weiterbildungsangebot «MAS in Effective Leadership» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/184885/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11915"
 format: "pdf"
 ---
@@ -12,12 +12,9 @@ format: "pdf"
 Nr. 545d
 Reglement
 über das Weiterbildungsangebot «MAS in Effective
-Leadership», «CAS in Decision Making and
-Leadership», «CAS in Human Factors in Leadership»
-und «CAS in Information Management and
 Leadership» der Universität Luzern in Kooperation
-mit der Höheren Kaderausbildung der Armee
-vom 15. Dezember 2017 (Stand 1. Januar 2018)
+mit der Höheren Kaderausbildung der Armee *
+vom 15. Dezember 2017 (Stand 1. August 2022)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -29,27 +26,12 @@ beschliesst:
 
 Zweck
 «Effective Leadership» ist ein universitäres Weiterbildungsangebot der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee (HKA). Es beinhaltet
-drei Zertifikatslehrgänge (Certificate of Advanced Studies) und ein Masterprogramm
-(Master of Advanced Studies).
+vier Zertifikatslehrgänge (Certificate of Advanced Studies) und einen Weiterbildungsmaster-Lehrgang (Master of Advanced Studies). *
 1
 
 2
 
-Das Weiterbildungsprogramm befähigt qualifizierte Führungspersonen, leistungsstarke
-und multidisziplinäre Organisationseinheiten in anspruchsvollen Situationen wirkungsvoll zu führen.
-
-1
-
-*
-
-SRL Nr. 539
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-G 2017-122
-
-2
-
-Nr. 545d
+Das Weiterbildungsprogramm befähigt qualifizierte Führungspersonen, multidisziplinäre Organisationseinheiten in anspruchsvollen Situationen wirkungsvoll zu führen. *
 
 § 2
 
@@ -60,7 +42,20 @@ Voraussetzungen zur Titelverleihung.
 
 2
 
+1
+
+*
+
 Einzelheiten können in einer Wegleitung geregelt werden.
+
+SRL Nr. 539
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2017-122
+
+2
+
+Nr. 545d
 
 3
 
@@ -81,8 +76,7 @@ Die Fakultätsversammlung wählt die Mitglieder des Vorstandes auf dessen Vorsch
 § 4
 
 Vorstand
-Der Vorstand des Weiterbildungsangebots (Studiengangsleitung) setzt sich paritätisch
-zusammen aus zwei bis vier Personen der Universität Luzern und der HKA. Die Mitglieder des Vorstandes werden für vier Jahre gewählt. Wiederwahl ist zulässig.
+Der Vorstand des Weiterbildungsangebots (Studienleitung) setzt sich paritätisch zusammen aus zwei bis vier Personen der Universität Luzern und der HKA. Die Mitglieder des Vorstandes werden für vier Jahre gewählt. Wiederwahl ist zulässig. *
 1
 
 2
@@ -91,16 +85,14 @@ Der Vorstand konstituiert sich selbst. Das Präsidium wird durch die Universitä
 gestellt, das Vizepräsidium durch die HKA.
 3
 
-Die Programm-Managerin bzw. der Programm-Manager nimmt an den Sitzungen des
-Vorstandes mit beratender Stimme teil.
+Die Programmleiterin bzw. der Programmleiter nimmt an den Sitzungen des Vorstandes mit beratender Stimme teil. *
 4
 
 Der Vorstand hat insbesondere folgende Aufgaben:
 a.
 Ausrichtung, Weiterentwicklung und Qualitätssicherung des Programms,
-b.
-Entscheid über das Lehrprogramm und über die Anrechnung und Zuordnung von
-ECTS Punkten,
+b. * Entscheid über das Lehrprogramm und über die Anrechnung und Zuordnung von
+ECTS-Punkten,
 c.
 Zulassung von Studierenden,
 d.
@@ -109,12 +101,14 @@ Jahresberichtes zuhanden der HKA und der Wirtschaftswissenschaftlichen Fakultät
 e.
 Entscheid über die Annahme und Verwendung von Drittmitteln und die Vergabe
 von Stipendien,
-f.
-Antrag an die Wirtschaftswissenschaftliche Fakultät zur Verleihung der Titel,
+f. * Antrag an die Wirtschaftswissenschaftliche Fakultät zur Verleihung der Abschlüsse,
 g.
 Vorschlag an die Fakultät für die Wahl der Mitglieder des Vorstandes,
-h.
-Bestellung des Programm-Managements.
+h. * Besetzung der Programmleitung.
+5
+Der Vorstand ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit
+anderer Organe fallen. Für die Zulassung kann er einen Ausschuss bestimmen.
+
 2
 
 SRL Nr. 539i
@@ -123,22 +117,17 @@ Nr. 545d
 
 3
 
-5
-
-Der Vorstand ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit
-anderer Organe fallen. Für die Zulassung kann er einen Ausschuss bestimmen.
-
 § 5
 
-Programm-Management
-Die Programm-Managerin oder der Programm-Manager ist für die operationelle Entwicklung und Führung des Weiterbildungsprogramms verantwortlich. Sie oder er kennt
-die Bedingungen universitärer Weiterbildung und ist vertraut mit der HKA und deren Inhalten. Sie oder er kann durch eine Programmassistentin bzw. einen Programmassistenten unterstützt werden. Das Programm-Management wird durch die Universität Luzern
-angestellt. Arbeitsort ist die Universität Luzern.
+Programmleitung *
+Die Programmleiterin oder der Programmleiter ist für die operationelle Entwicklung
+und Führung des Weiterbildungsprogramms verantwortlich. Sie oder er kennt die Bedingungen universitärer Weiterbildung und hat eine klar definierte Ansprechpartnerin oder
+einen klar definierten Ansprechpartner bei der HKA. Sie oder er kann durch eine Programmassistentin bzw. einen Programmassistenten unterstützt werden. Die Programmleitung wird durch die Universität Luzern angestellt. Arbeitsort ist die Universität Luzern. *
 1
 
 2
 
-Die Programm-Managerin oder der Programm-Manager ist insbesondere verantwortlich für:
+Die Programmleiterin oder der Programmleiter ist insbesondere verantwortlich für: *
 a.
 Auswahl, Anleitung und Förderung der Zusammenarbeit der Dozierenden,
 b.
@@ -157,49 +146,63 @@ Regelung der Leistungsnachweise und Organisation des ECTS-Systems,
 h.
 Erstellung des Budgets und der Rechnungsabschlüsse sowie des Jahresberichts zuhanden der Wirtschaftswissenschaftlichen Fakultät und des Vorstandes.
 3
-Die Programm-Managerin bzw. der Programm-Manager ist in geeigneter Form in die
-Forschung der Universität Luzern einzubeziehen.
+Die Programmleiterin bzw. der Programmleiter ist in geeigneter Form in die Forschung
+der Universität Luzern einzubeziehen. *
 
 3 Weiterbildungsangebot
 § 6
 
 Umfang und Struktur des Weiterbildungsangebots
-Das Weiterbildungsangebot wird berufsbegleitend durchgeführt. Es umfasst drei Zertifikatslehrgänge (CAS), und es kann mit einem Masterprogramm (MAS) abgeschlossen
-werden.
+Das Weiterbildungsangebot wird berufsbegleitend durchgeführt. Es umfasst vier Zertifikatslehrgänge (CAS), und es kann als Weiterbildungsmaster-Lehrgang (MAS) abgeschlossen werden. *
 1
 
 2
 
-Die Zertifikatslehrgänge beinhalten je spezifische Schwerpunkte, nämlich «Decision
-Making and Leadership», «Human Factors in Leadership» und «Information Management and Leadership». Dabei stehen die Lehrinhalte der HKA und der Universität Luzern in einem möglichst paritätischen Verhältnis.
+Die Zertifikatslehrgänge gliedern sich in ein- und mehrtägige Module. Die Lehrinhalte
+der HKA und der Universität Luzern stehen dabei in einem möglichst paritätischen Verhältnis. *
 3
 
-Das Studienprogramm für den Master of Advanced Studies baut auf den Zertifikatslehrgängen auf (Konsekution) und wird an der Universität Luzern durchgeführt.
+Zum Fokusbereich «Entscheidungsfindung» bestehen zwei Zertifikatslehränge, der
+CAS in «Decision Making and Leadership» und der CAS in «Decisive Leadership». *
+4
+
+Zum Fokusbereich «Humanfaktoren» besteht ein Zertifikatslehrgang, der CAS in «Human Factors in Leadership». *
+5
+
+Zum Fokusbereich «Informationsmanagement» besteht ein Zertifikatslehrgang, der
+CAS in «Information Management and Leadership». *
 
 4
 
 Nr. 545d
 
+6
+
+Der Weiterbildungsmaster-Lehrgang baut auf den drei Fokusbereichen auf (Konsekution) und wird mit einem Mastermodul und einer Masterarbeit vervollständigt. *
+
 § 7
 
 Zulassung
 Zu den Zertifikatslehrgängen und zum Masterprogramm kann zugelassen werden, wer
-über ein abgeschlossenes Universitäts- oder Fachhochschulstudium (inkl. Pädagogische
-Hochschulen) verfügt. Höchstens 20 Prozent der Teilnehmerinnen und Teilnehmer können «sur dossier» zugelassen werden.
+über ein abgeschlossenes Hochschulstudium verfügt. Sur-dossier-Aufnahmen sind möglich. *
 1
 
+1bis
+
+Der CAS in «Decisive Leadership» kann nur durch Absolventinnen und Absolventen
+des Führungslehrgangs «Einheit 22» absolviert werden. *
 2
 
 Die Zulassung zum Masterprogramm bedingt zusätzlich den erfolgreichen Abschluss
-der drei Zertifikationslehrgänge.
+von drei Zertifikationslehrgängen unterschiedlicher Fokusbereiche. *
 3
 
 Mit der Zulassung wird, basierend auf allfälligen bereits absolvierten Lehrgängen der
 HKA, entschieden, ob einzelne Module erlassen bzw. angerechnet werden.
 4
 
-Der Vorstand entscheidet über die Zulassung auf Antrag des Programm-Managers bzw.
-der Programm-Managerin.
+Der Vorstand entscheidet über die Zulassung auf Antrag der Programmleiterin bzw.
+des Programmleiters. *
 5
 
 Über die Äquivalenz der Abschlüsse entscheidet die Zulassungsstelle der Universität
@@ -208,24 +211,23 @@ Luzern aufgrund der Zulassungsrichtlinien.
 § 8
 
 Leistungsnachweise und ECTS-Credits
-Studierende des Master of Advanced Studies verfassen eine Masterarbeit. Diese wird
-von einem Dozenten oder einer Dozentin betreut. Sie wird benotet und entspricht einer
-Leistung von 20 ECTS-Punkten. Der MAS-Kurs weist einen Umfang von 7 ECTSPunkten auf. Der MAS-Kurs wird mit einer benoteten mündlichen Prüfung (3 ECTSPunkte) abgeschlossen.
+Ein Zertifikatslehrgang umfasst jeweils 13 ECTS-Punkte. Eintägige Module werden in
+der Regel auf pass/fail-Basis bewertet. Mehrtägige Module werden in der Regel benotet. *
 1
 
 2
 
-Studierende der Zertifikatslehrgänge (CAS) schliessen diese durch eine benotete
-Schlussprüfung ab. Nicht bestandene Prüfungen dürfen einmal wiederholt werden.
+Studierende des Weiterbildungsmaster-Lehrgangs verfassen eine Masterarbeit und absolvieren ein Mastermodul. Die Arbeit im Umfang von 13 ECTS-Punkten wird von einer Dozentin oder einem Dozenten betreut und benotet. Das Mastermodul im Umfang
+von 8 ECTS-Punkten wird ebenfalls benotet. *
 3
 
-Die Prüfung gilt als nicht bestanden, wenn ohne gewichtigen Grund ferngeblieben
-wird. Das Programm-Management entscheidet in dieser Sache.
+Nicht bestandene Leistungsnachweise dürfen einmal wiederholt werden. *
 
 § 9
 
 Qualitätssicherung und Reporting
-Das Weiterbildungsprogramm wird durch systematische Rückmeldeverfahren und Auswertungen kontrolliert und permanent evaluiert.
+Das Weiterbildungsprogramm wird durch systematische Rückmeldeverfahren und
+Auswertungen kontrolliert und permanent evaluiert.
 1
 
 2
@@ -233,7 +235,8 @@ Das Weiterbildungsprogramm wird durch systematische Rückmeldeverfahren und Ausw
 Der Vorstand berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
 3
 
-Der Vorstand erstattet der Fakultätsversammlung der Wirtschaftswissenschaftlichen Fakultät jährlich einen Bericht.
+Der Vorstand erstattet der Fakultätsversammlung der Wirtschaftswissenschaftlichen
+Fakultät jährlich einen Bericht.
 
 Nr. 545d
 
@@ -243,42 +246,49 @@ Nr. 545d
 § 10
 
 Abschlüsse
-Die Abschlüsse werden im Namen der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern ausgestellt und von der Rektorin oder vom Rektor der Universität Luzern, von der Präsidentin oder vom Präsidenten sowie von der Vizepräsidentin oder vom
-Vizepräsidenten des Vorstandes und von der Dekanin oder dem Dekan der Wirtschaftswissenschaftlichen Fakultät unterschrieben.
+Die Abschlüsse werden im Namen der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern ausgestellt und von der Dekanin oder vom Dekan der Universität Luzern, von der Präsidentin oder vom Präsidenten sowie von der Vizepräsidentin oder vom
+Vizepräsidenten des Vorstandes und von der Dekanin oder dem Dekan der Wirtschaftswissenschaftlichen Fakultät unterschrieben. *
 1
 
 § 11
 
 Certificate of Advanced Studies (CAS)
-Für den Erwerb eines «Certificate of Advanced Studies in Decision Making and Leadership of the University of Lucerne», eines «Certificate of Advanced Studies in Human
-Factors in Leadership of the University of Lucerne» oder eines «Certificate of Advanced
-Studies in Information Management and Leadership of the University of Lucerne» muss
-der erfolgreiche Abschluss des entsprechenden Zertifikatslehrganges im Umfang von 10
-ECTS-Punkten nachgewiesen werden.
+Für den Erwerb eines «Certificate of Advanced Studies in Decision Making and Leadership of the University of Lucerne», eines «Certificate of Advanced Studies in Decisive Leadership of the University of Lucerne», eines «Certificate of Advanced Studies in
+Human Factors in Leadership of the University of Lucerne» oder eines «Certificate of
+Advanced Studies in Information Management and Leadership of the University of Lucerne» muss der erfolgreiche Abschluss des entsprechenden Zertifikatslehrganges im
+Umfang von 13 ECTS-Punkten nachgewiesen werden. *
 1
+
+2
+
+Die Schlussnote des einzelnen Zertifikatslehrgangs ergibt sich aus dem arithmetischen
+Mittel der benoteten Module. Das Bestehen sämtlicher Module (pass oder Note 4.0) ist
+Voraussetzung für den erfolgreichen Abschluss des Zertifikatslehrgangs. *
 
 § 12
 
 Master of Advanced Studies (MAS)
 Für den Erwerb des «Masters of Advanced Studies in Effective Leadership of the University of Lucerne» muss der erfolgreiche Abschluss des Studienganges im Umfang von
-60 ECTS-Punkten nachgewiesen werden. Der Studiengang gilt dann als erfolgreich absolviert, wenn alle Voraussetzungen wie folgt erfüllt sind:
-a.
-Abschluss von drei Zertifikatslehrgängen im Umfang von insgesamt 30 ECTSPunkten,
-b.
-Absolvierung eines MAS-Kurses inklusive Präsentation des eigenen MASProjekts (7 ECTS),
-c.
-bestandene mündliche Prüfung (3 ECTS-Punkte),
-d.
-angenommene Masterarbeit (20 ECTS-Punkte).
-2
-Ein Diploma Supplement gibt Aufschluss über Inhalt und Umfang des Studiengangs
-sowie über die Thematik der schriftlichen Arbeit.
+60 ECTS-Punkten nachgewiesen werden. Der Studiengang gilt dann als erfolgreich absolviert, wenn die folgenden Voraussetzungen kumulativ erfüllt sind: *
+a. * Abschluss von drei Zertifikatslehrgängen (insgesamt 39 ECTS-Punkte),
+b. * erfolgreicher Besuch des Mastermoduls inklusive Präsentation (8 ECTS-Punkte),
+c. * …
+d. * angenommene Masterarbeit (13 ECTS-Punkte).
+1bis
+Die Schlussnote des Weiterbildungsmaster-Lehrgangs (MAS) setzt sich aus den nach
+ECTS-Punkten gewichteten Noten der drei Zertifikatslehrgänge, der Masterarbeiten und
+des Mastermoduls zusammen. *
 1
 
+2
+
+Ein Diploma Supplement gibt Aufschluss über Inhalt und Umfang des Studiengangs
+sowie über die Thematik der schriftlichen Arbeit.
 3
 
 Die Erzielung mehrerer Abschlüsse, welche auf denselben ECTS-Punkten beruhen, ist
-nicht möglich. Beim Erwerb eines MAS werden zuvor ausgestellte Zertifikate aberkannt. Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
+nicht möglich. Beim Erwerb des MAS werden zuvor ausgestellte Zertifikate aberkannt.
+Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen. *
 
 6
 
@@ -294,12 +304,12 @@ Gewinne entscheidet die Universitätsleitung.
 
 2
 
-Die Honorare der Dozierenden und des Programm-Managements werden vom Programm-Management festgelegt und als Teil der normalen Budgetierung vom Vorstand
-bewilligt. Dabei sind die an der Universität Luzern geltenden Regeln zu berücksichtigen.
-Die Angehörigen des Vorstandes arbeiten ehrenamtlich. Spesen werden vergütet.
+Die Honorare der Dozierenden und der Programmleitung werden von der Programmleitung festgelegt und als Teil der normalen Budgetierung vom Vorstand bewilligt. Die
+Mitglieder des Vorstandes arbeiten ehrenamtlich. Spesen werden vergütet. *
 3
 
-Die beanspruchten Querschnittsleistungen der Universität (Infrastruktur, Administration usw.) werden in Übereinstimmung mit den Richtlinien der Universität Luzern kostendeckend abgegolten.
+Die beanspruchten Querschnittsleistungen der Universität (Infrastruktur, Administration usw.) werden in Übereinstimmung mit den Richtlinien der Universität Luzern
+kostendeckend abgegolten.
 
 6 Schlussbestimmungen
 § 14
@@ -323,18 +333,198 @@ Nr. 545d
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 3
+§ 4 Abs. 4, b.
+§ 4 Abs. 4, f.
+§ 4 Abs. 4, h.
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 6 Abs. 6
+§ 7 Abs. 1
+§ 7 Abs. 1bis
+§ 7 Abs. 2
+§ 7 Abs. 4
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 1
+§ 12 Abs. 1, a.
+§ 12 Abs. 1, b.
+§ 12 Abs. 1, c.
+§ 12 Abs. 1, d.
+§ 12 Abs. 1bis
+§ 12 Abs. 3
+§ 13 Abs. 2
 
 Beschlussdatum
 15.12.2017
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
 
 Inkrafttreten
 01.01.2018
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2017-122
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
 
 8
 
@@ -343,15 +533,195 @@ Nr. 545d
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 15.12.2017
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
 
 Inkrafttreten
 01.01.2018
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 3
+§ 4 Abs. 4, b.
+§ 4 Abs. 4, f.
+§ 4 Abs. 4, h.
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 6 Abs. 6
+§ 7 Abs. 1
+§ 7 Abs. 1bis
+§ 7 Abs. 2
+§ 7 Abs. 4
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 1
+§ 12 Abs. 1, a.
+§ 12 Abs. 1, b.
+§ 12 Abs. 1, c.
+§ 12 Abs. 1, d.
+§ 12 Abs. 1bis
+§ 12 Abs. 3
+§ 13 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2017-122
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
+G 2022-006
