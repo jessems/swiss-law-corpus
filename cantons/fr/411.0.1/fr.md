@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7137/show_as_json"
+version: "2022-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la scolarité obligatoire
 
 (loi scolaire, LS)
 
-du 09.09.2014 (version entrée en vigueur le 01.08.2021)
+du 09.09.2014 (version entrée en vigueur le 01.08.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -208,6 +208,8 @@ Décrète:
 ###### Art. 21 Congés spéciaux
 
 <sup>1</sup> Le Conseil d'Etat édicte des dispositions sur l'octroi de congés spéciaux à des établissements, à des classes ou à des élèves.
+
+<sup>2</sup> Sur annonce préalable, les parents sont autorisés à ne pas envoyer leur enfant à l'école durant quatre demi-jours de classe par année scolaire (jours «joker») sans présenter de motif. Les conditions et modalités sont fixées par le Conseil d'Etat.
 
 ###### Art. 22 Plans d'études et moyens d'enseignement
 
