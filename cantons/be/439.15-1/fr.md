@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/208624/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/231082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais
 d'enseignement (Convention BEJUNE)
-du 01.07.2015 (état au 01.08.2021)
+du 01.07.2015 (état au 01.08.2022)
 
 Le Conseil-exécutif du Canton de Berne, Le Gouvernement de la République
 et Canton du Jura, Le Conseil d'Etat de la République et canton de Neuchâtel,
@@ -69,21 +69,21 @@ le canton de domicile.
 
 2
 
-2
-
 Les élèves admis issus des cantons signataires bénéficient des mêmes droits
 que ceux du canton siège, notamment en ce qui concerne la composition des
 classes, la promotion, l’exclusion ainsi que les taxes de scolarité, de cours et
 d’études. Les cantons signataires peuvent cependant limiter l’admission des
 personnes en formation des autres cantons signataires.
+2
+
 3
 
 Les personnes en formation sont soumises à la législation scolaire du canton
 de formation, notamment en ce qui concerne la promotion, l’exclusion et les
 émoluments de formation.
+En matière de bourse ou de mesures d’encouragement aux études, les personnes en formation sont soumises à la législation de leur canton de domicile.
 4
 
-En matière de bourse ou de mesures d’encouragement aux études, les personnes en formation sont soumises à la législation de leur canton de domicile.
 Art. 3
 Motifs
 1
@@ -114,10 +114,9 @@ S’agissant de l’enseignement professionnel en formation duale, le canton dé
 l’affectation d’un apprenti ou d’une apprentie dans une école professionnelle
 sise en dehors des frontières cantonales en accord avec le canton siège de ladite école, et les inscriptions se font conformément à la procédure en vigueur
 dans ce dernier.
-2
-
 S’agissant des autres formations régies par la présente convention, le canton
 débiteur est le canton de domicile au début de la formation.
+2
 
 3
 3
@@ -197,11 +196,11 @@ Art. 7
 Commission d’application
 1
 Une commission de trois à six membres est instituée pour veiller à l’application de la convention.
-2
-
 Les membres de la commission sont désignés par les services ou offices
 compétents des cantons signataires, à raison d’une représentation équivalente
 par canton signataire..
+2
+
 3
 
 a
@@ -240,10 +239,10 @@ de domicile.
 
 439.15-1
 
-2
-
 Chaque canton signataire fixe la procédure d’application en tenant compte
 des recommandations de la commission d’application.
+2
+
 Art. 11
 Facture
 1
@@ -366,10 +365,26 @@ Case postale
 3000 Berne 22
 Elle est également disponible sur Internet à l’adresse suivante:
 http://www.bkd.be.ch > Ecoles moyennes > Fréquentation d’une école extracantonale > Convention BEJUNE
+Art. A1-7 *
+1
+La modification des 29 août / 20 septembre / 13 octobre 2022 de l’annexe à la
+Convention BEJUNE est uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
 
 9
 
 439.15-1
+
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+Case postale
+3000 Berne 22
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.bkd.be.ch > Services numériques & prestations > Financement de
+la fréquentation d’une école extracantonale > Fréquentation d’un gymnase extracantonal ou d’une école de culture générale extracantonale > Convention
+BEJUNE
+
 Neuchâtel, le 6 juillet 2015
 Au nom du Conseil d’Etat,
 la présidente: Monika Maire-Hefti
@@ -396,6 +411,7 @@ Décision
 17.02.2020
 17.02.2020
 26.04.2021
+13.10.2022
 
 Entrée en vigueur
 01.08.2015
@@ -405,6 +421,7 @@ Entrée en vigueur
 01.08.2020
 01.08.2020
 01.08.2021
+01.08.2022
 
 Elément
 
@@ -419,8 +436,10 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-6
+Art. A1-7
 
 première version
+introduit
 introduit
 introduit
 introduit
@@ -435,6 +454,7 @@ introduit
 20-045
 20-045
 21-051
+23-038
 
 11
 
@@ -452,6 +472,7 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-6
+Art. A1-7
 
 01.07.2015
 05.04.2017
@@ -460,6 +481,7 @@ Art. A1-6
 17.02.2020
 17.02.2020
 26.04.2021
+13.10.2022
 
 Entrée en vigueur
 01.08.2015
@@ -469,12 +491,14 @@ Entrée en vigueur
 01.08.2020
 01.08.2020
 01.08.2021
+01.08.2022
 
 Modification
 
 Référence ROB
 
 première version
+introduit
 introduit
 introduit
 introduit
@@ -489,3 +513,4 @@ introduit
 20-045
 20-045
 21-051
+23-038
