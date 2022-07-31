@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219339/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Juli 2022)
+vom 24. September 2002 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -2714,6 +2714,8 @@ Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -2723,6 +2725,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 
+29.03.2022
 04.12.2012
 24.05.2016
 24.05.2016
@@ -2731,7 +2734,9 @@ Anhang 2
 04.02.2020
 10.03.2020
 20.10.2020
+29.03.2022
 
+01.08.2022
 01.08.2015
 01.08.2016
 01.01.2017
@@ -2740,14 +2745,17 @@ Anhang 2
 01.08.2020
 01.08.2020
 01.01.2022
+01.08.2022
 
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -2771,6 +2779,7 @@ G 2017-007
 G 2019-003
 G 2020-011
 G 2020-051 | G 2020051k
+G 2022-020
 G 2012 377
 G 2016 83
 G 2016 83
@@ -2779,6 +2788,7 @@ G 2019-039
 G 2020-011
 G 2020-017
 G 2020-077
+G 2022-020
 
 38
 
@@ -2894,8 +2904,8 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
-01.01.2017
 01.08.2016
+01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
@@ -3484,6 +3494,8 @@ Inhalt geändert
 23.08.2021
 23.08.2021
 23.08.2021
+29.03.2022
+29.03.2022
 12.04.2022
 12.04.2022
 12.04.2022
@@ -3507,6 +3519,8 @@ Inhalt geändert
 01.09.2021
 01.09.2021
 01.09.2021
+01.08.2022
+01.08.2022
 01.07.2022
 01.07.2022
 01.07.2022
@@ -3530,6 +3544,8 @@ Anhang 2
 Ingress
 § 61c Abs. 1
 § 61c Abs. 2
+Anhang 1
+Anhang 2
 § 41 Abs. 1, a.
 § 41 Abs. 2, a.
 § 45a
@@ -3553,6 +3569,8 @@ eingefügt
 geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 geändert
 geändert
 eingefügt
@@ -3583,6 +3601,8 @@ G 2021-039
 G 2021-055
 G 2021-055
 G 2021-055
+G 2022-020
+G 2022-020
 G 2022-024
 G 2022-024
 G 2022-024
@@ -3596,7 +3616,7 @@ Nr. 52-A1
 
 1
 Anhang 1
-(Stand 01.08.2021)
+(Stand 01.08.2022)
 
 Unterrichtsverpflichtungen (§ 77 Absatz 4)
 A. Volksschulen
@@ -3681,14 +3701,18 @@ Lehrpersonen an Untergymnasien
 
 Entlastung für
 –
-–
 
 Klassenlehrpersonen an Untergymnasien
+
+–
+
 Klassenlehrpersonen an Kurzzeitgymnasien
 (1. Klasse)
 
-1 Lektion pro Woche und Klasse
-1 Lektion pro Woche und Klasse
+1,5 Lektionen pro Woche und
+Klasse
+1,25 Lektionen pro Woche und
+Klasse
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
@@ -3772,8 +3796,8 @@ Klassenlehrpersonen an Kurzzeitgymnasien
 1⁄4 Lektion pro Woche und Klasse
 1⁄2 Lektion pro Woche und Klasse
 
-1 Lektion pro Woche und Klasse
-
+1,25 Lektionen pro Woche und
+Klasse
 1⁄2 Lektion pro Woche und Klasse
 1⁄2 Lektion pro Woche und Klasse
 
@@ -3802,7 +3826,7 @@ Nr. 52-A2
 
 1
 Anhang 2
-(Stand 01.01.2022)
+(Stand 01.08.2022)
 
 Entlastungen und Berechnung Schulleitungspensen
 A. Entlastungen (§ 80)
@@ -3967,7 +3991,7 @@ zusätzliches Sockelpensum in Gemeinden mit
 – 61 bis 120 Lernenden
 – 121 bis 180 Lernenden
 
-5,5
+6
 
 Stellenprozente
 
