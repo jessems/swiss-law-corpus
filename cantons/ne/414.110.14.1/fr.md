@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14.1"
 title: "Règlement concernant les filières de préapprentissage et de transition"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208654/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12327"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les filières de préapprentissage et de
 transition
 
 État au
-25 mai 2021
+1er août 2022
 
 La conseillère d’État, cheffe du Département de l’éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021) ;
@@ -39,14 +39,13 @@ CHAPITRE PREMIER
 Dispositions générales
 Objet
 
-Article premier 1Le présent règlement régit les conditions d’admission,
+Article premier7) 1Le présent règlement régit les conditions d’admission,
 l’organisation de l’année scolaire, l’évaluation du travail scolaire, les mesures
 permettant les régulations durant l’année et les éventuelles réorientations
 applicables aux filières de préapprentissage et de transition.
 Il s’applique aux filières de préapprentissage et de transition dispensées au sein
-de l’unité Préapprentissage et transition du Centre cantonal de formation
-professionnelle du littoral neuchâtelois (CPLN) et du Centre interrégional de
-formation des Montagnes neuchâteloises (CIFOM) (ci-après : unité).
+du pôle Préapprentissage et Transition du Centre de formation professionnelle
+neuchâtelois (CPNE-PT) (ci-après : pôle).
 2
 
 Définition
@@ -67,6 +66,7 @@ FO 2020 No 39
 4) RSN 412.110.01
 5) RSN 414.110.14
 6) RSN 414.110.26
+7) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 
 1
 
@@ -88,7 +88,7 @@ menant à une certification reconnue.
 
 Filières
 
-Art. 57)
+Art. 58)
 
 1
 
@@ -100,28 +100,28 @@ c) la filière « JET-Start » constituée des classes JET A, JET B et JET P, de
 mesures Start et de l’année d’accueil et de la mesure préparatoire JET pour
 personnes allophones ;
 d) la filière « Projet+ ».
-L’unité dispense également les cours de compétence de base pour les
-personnes réalisant le projet Start’Intégration.
 2
 
+Le pôle dispense également les cours de compétences de base pour les
+personnes réalisant le projet Start’intégration.
 Collaborations
 
-Art. 6 L’unité conclut des partenariats avec les acteur-trice-s de la formation
-professionnelle dans le but de présenter un large choix de places de stage, voire
-de places d’apprentissage.
+Art. 69) Le pôle conclut des partenariats avec les actrices ou acteurs de la
+formation professionnelle dans le but de présenter un large choix de places de
+stage, voire de places d’apprentissage.
 
 Mesures
 spécifiques
 
-Art. 7 L’unité peut dispenser des mesures spécifiques supplémentaires pour
-répondre à un besoin ponctuel ; elle règle les modalités d’organisation et
-d’admission de ces mesures par voie de directive de l’école.
+Art. 710) Le pôle peut dispenser des mesures spécifiques supplémentaires
+pour répondre à un besoin ponctuel ; il règle les modalités d’organisation et
+d’admission de ces mesures par voie de directive.
 
 CHAPITRE 2
 Admission
 Domicile
 
-Art. 88) 1Peut prétendre suivre les filières de préapprentissage et de transition
+Art. 811) 1Peut prétendre suivre les filières de préapprentissage et de transition
 la personne dont le domicile, ou celui de son ou sa représentant-e légal-e, est
 sis dans le canton de Neuchâtel, ou la personne qui est au bénéfice d’une
 autorisation de son canton de domicile.
@@ -130,24 +130,25 @@ intercantonal réglant les contributions dans le domaine de la formation
 professionnelle.
 2
 
+8)
+
+Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021 et A du 8 juillet
+2022 (FO 2022 N° 30) avec effet au 1er août 2022
+9) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+10) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+11) Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
+
+2
+
+414.110.14.1
 3
 
 L'admission des élèves provenant d'un autre canton est subordonnée aux
 possibilités d'accueil.
-
-7)
-8)
-
-2
-
-Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-
-414.110.14.1
 Filière Orientation
 a) principe
 
-Art. 9
+Art. 912)
 
 1
 
@@ -160,11 +161,11 @@ c) être libérée de l’école obligatoire et promue de 11ème année ;
 d) ne pas remplir les conditions d’admission en filières de type maturités
 (gymnasiale, professionnelle ou spécialisée) ;
 e) présenter un dossier de candidature.
-La direction de l’unité (ci-après : direction) demande, en principe, un préavis à
-la ou au titulaire de la classe fréquentée au moment de la demande d’admission
-ainsi qu’au conseiller ou à la conseillère en orientation scolaire.
 2
 
+La direction du pôle (ci-après : direction) demande, en principe, un préavis à la
+ou au titulaire de la classe fréquentée au moment de la demande d’admission
+ainsi qu’à la conseillère ou au conseiller en orientation scolaire.
 b) cas particuliers
 
 Art. 10 La direction peut admettre sur dossier un-e élève non promu-e en fin
@@ -194,7 +195,7 @@ fréquentée au moment de la demande d’admission.
 Filière JET-Start
 a) principe
 
-Art. 129) 1Est admise en filière JET-Start, la personne qui remplit les conditions
+Art. 12 1Est admise en filière JET-Start, la personne qui remplit les conditions
 suivantes :
 a) être au bénéfice d’un statut présageant une intégration durable ;
 b) viser une entrée en formation professionnelle et ne pas être déjà au bénéfice
@@ -207,16 +208,17 @@ a) avoir entre 18 et 25 ans au moment de l’admission ou au moment du premier
 cours de français suivi dans le cadre du processus d’intégration ;
 b) présenter un niveau de français d’au moins A2 à 50% en expression écrite et
 à 70% dans les trois autres compétences langagières ;
-c) avoir effectué un stage d’intégration d’une semaine au moins dans une classe
-JET et bénéficier à son terme d’un préavis favorable de l’équipe
-pédagogique.
-9)
 
-Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
+12)
+
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
 
 3
 
 414.110.14.1
+c) avoir effectué un stage d’intégration d’une semaine au moins dans une classe
+JET et bénéficier à son terme d’un préavis favorable de l’équipe
+pédagogique.
 Pour l’admission en classes JET B, la personne doit également remplir les
 conditions spécifiques suivantes :
 3
@@ -239,7 +241,7 @@ c) présenter un niveau de français d’au moins A2 à 50% en expression écrit
 d’au moins A2 à 70% dans les trois autres compétences langagières.
 b) cas particuliers
 
-Art. 12a10) 1La direction peut admettre en classes JET A une personne âgée
+Art. 12a13) 1La direction peut admettre en classes JET A une personne âgée
 de 26 à 35 ans, sur dossier, si des places sont disponibles et que la personne
 peut attester d’un projet de formation professionnelle défini, concret et
 atteignable en regard de son potentiel.
@@ -250,16 +252,16 @@ remplissant les conditions d’admission en classes JET A ou JET B et disposant
 d’une place de stage d’insertion en formation professionnelle (ci-après : SIFP).
 Projet+
 
-Art. 13 1Est admise la personne qui est proposée par le conseiller ou la
+Art. 1314) 1Est admise la personne qui est proposée par le conseiller ou la
 conseillère en charge de l’accompagnement après avoir soigneusement
 construit son projet.
-La direction de l’unité, si l’effectif le permet, peut accepter des auditeurs et des
-auditrices dans les classes.
+La direction, si l’effectif le permet, peut accepter des auditrices ou auditeurs
+dans les classes.
 2
 
 Capacité d’accueil
 
-Art. 14 1Lorsque le nombre de personnes inscrites dépasse la capacité
+Art. 1415) 1Lorsque le nombre de personnes inscrites dépasse la capacité
 d’accueil dans une filière, la direction effectue une sélection.
 Les critères de sélection portent sur l’année de sortie de l’école obligatoire, le
 dossier présenté, le préavis de la direction de l’école ou de la ou du titulaire de
@@ -270,21 +272,24 @@ de stages effectués avant l’inscription.
 3
 
 Pour la filière Projet + et la filière Start, lorsque le nombre de personnes inscrites
-dépasse la capacité d’accueil, la direction de l’unité dresse une liste d’attente,
-puis traite les demandes par ordre d’arrivée.
+dépasse la capacité d’accueil, la direction dresse une liste d’attente, puis traite
+les demandes par ordre d’arrivée.
 
+13)
+
+Introduit par A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
+15) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+14)
+
+4
+
+414.110.14.1
 CHAPITRE 3
 Organisation, durée et fréquentation
 Début des cours
 
-10)
-
-4
-
-Introduit par A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-
-414.110.14.1
-Art. 1511)
+Art. 1516)
 
 1
 
@@ -306,12 +311,12 @@ filières
 a) Orientation et
 Intégration
 
-Art. 1612) 1La durée de la fréquentation des filières « Orientation » et
+Art. 1617) 1La durée de la fréquentation des filières « Orientation » et
 « Intégration » est limitée à une année scolaire.
 
 b) JET-Start
 
-Art. 1713) 1La durée de fréquentation des classes JET est en principe limitée à
+Art. 1718) 1La durée de fréquentation des classes JET est en principe limitée à
 deux ans ; une année scolaire débutée peut néanmoins être terminée même si
 la limite de deux ans est atteinte.
 
@@ -335,7 +340,7 @@ Stages d’insertion
 en formation
 professionnelle
 
-Art. 1914) Les élèves des filières « Orientation », « Intégration » et celles et
+Art. 1919) Les élèves des filières « Orientation », « Intégration » et celles et
 ceux qui suivent une classe JET P effectuent deux ou trois jours hebdomadaires
 de SIFP en entreprise. Les dates des débuts des SIFP sont fixées par la
 direction.
@@ -343,8 +348,8 @@ direction.
 Convention de
 stage
 
-Art. 20 1Les élèves recherchent une place de stage en adéquation avec leur
-projet de formation professionnelle. Ils ou elles bénéficient de l’appui de l’unité.
+Art. 2020) 1Les élèves recherchent une place de stage en adéquation avec leur
+projet de formation professionnelle. Elles ou ils bénéficient de l’appui du pôle.
 Une convention de stage est signée entre l’élève et ses représentants légaux,
 l’entreprise de stage et la direction.
 2
@@ -352,23 +357,26 @@ l’entreprise de stage et la direction.
 Stage
 d’information
 
-Art. 21 1Les élèves peuvent également effectuer des stages de courte durée
+Art. 2121) 1Les élèves peuvent également effectuer des stages de courte durée
 dits d’information professionnelle.
-Ces stages sont annoncés à la direction par le biais d’un formulaire. Les
-modalités sont fixées par une directive de l’unité.
-2
 
-11)
+16)
 
 Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
 Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-13) Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-14) Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-12)
+18) Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
+19) Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
+20) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+21) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+17)
 
 5
 
 414.110.14.1
+Ces stages sont annoncés à la direction par le biais d’un formulaire. Les
+modalités sont fixées par une directive du pôle.
+2
+
 CHAPITRE 4
 Évaluation du travail scolaire, obligations et discipline
 Bulletin scolaire
@@ -388,7 +396,7 @@ activités proposées.
 
 Barème
 
-Art. 2415) 1L’échelle des notes s’étend de 6 (résultat excellent) à 1 (travail non
+Art. 2422) 1L’échelle des notes s’étend de 6 (résultat excellent) à 1 (travail non
 effectué). La note 4 indique un résultat suffisant. Les notes sont fixées au demipoint ou à l’entier.
 2
 
@@ -445,6 +453,13 @@ entretien de remédiation. Les partenaires signataires de la convention de stage
 peuvent être invité-e-s à l’entretien ainsi que tous les partenaires du réseau.
 3
 
+22)
+
+6
+
+Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
+
+414.110.14.1
 En cas de comportement inadéquat d’un-e élève, la direction peut, en tout
 temps, décider d’objectifs de remédiation et fixer des délais pour les atteindre
 afin de décider de la poursuite de la formation.
@@ -454,13 +469,6 @@ Pour le surplus, l’élève est soumis-e au règlement interne de l’établiss
 qu’il, elle fréquente.
 5
 
-15)
-
-6
-
-Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-
-414.110.14.1
 CHAPITRE 5
 Suivi de la formation de l’élève
 Conseils de
@@ -468,7 +476,7 @@ classe,
 composition et
 convocation
 
-Art. 2916) 1La direction veille à la mise en place des conseils de classe au début
+Art. 2923) 1La direction veille à la mise en place des conseils de classe au début
 de chaque année scolaire.
 2
 
@@ -489,8 +497,8 @@ autre membre du conseil ou de la direction convoquer le conseil de classe.
 
 Suivi individuel
 
-Art. 30 1La direction veille à ce qu’un suivi individuel régulier de la formation de
-chaque élève soit assuré par le conseil de classe.
+Art. 3024) 1La direction veille à ce qu’un suivi individuel régulier de la formation
+de chaque élève soit assuré par le conseil de classe.
 2
 
 Le conseil de classe, pour réaliser ce suivi individuel, apprécie la situation
@@ -511,22 +519,32 @@ la direction une réorientation de l’élève ou l’exclusion de la formation.
 La direction prend les décisions adéquates sur les situations qui lui sont
 signalées et informe l’élève sur les démarches qui doivent être entreprises pour
 pouvoir poursuivre la formation.
-Si une décision d’exclusion de la formation est prononcée, l’élève quitte l’unité
+Si une décision d’exclusion de la formation est prononcée, l’élève quitte le pôle
 Préapprentissage et de transition.
 6
 
 Attestation de
 fréquentation
 
-Art. 31 1Au terme de l’année scolaire l’élève reçoit une attestation de
+Art. 3125) 1Au terme de l’année scolaire l’élève reçoit une attestation de
 fréquentation mentionnant les dates de début et de fin de sa formation, le bulletin
 attestant des résultats et les éventuelles attestations de réussite de l’évaluation
 de fin d’année.
-L’élève qui quitte l’unité avant le terme de sa formation peut demander un
+L’élève qui quitte le pôle avant le terme de sa formation peut demander un
 bulletin daté mentionnant ses résultats scolaires ainsi qu’une attestation de
 fréquentation indiquant les dates de début et de fin de sa formation.
 2
 
+23)
+
+Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
+25) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+24)
+
+7
+
+414.110.14.1
 CHAPITRE 6
 Dispositions finales
 Recours
@@ -534,22 +552,15 @@ Recours
 Art. 32 1Les décisions rendues par la direction en application du présent
 règlement peuvent faire l’objet d’un recours auprès de la direction générale de
 l’établissement puis auprès du département en charge de la formation.
-16)
-
-Teneur selon A du 30 avril 2021 (FO 2021 N° 34) avec effet au 1er mai 2021
-
-7
-
-414.110.14.1
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197917),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197926),
 s'applique pour le surplus.
 Abrogation
 
 Art. 33 Le règlement concernant la filière de préapprentissage de l’École
 tertiaire du Centre interrégional de formation des Montagnes neuchâteloises
-(Ester-CIFOM), du 26 mars 201218), est abrogé.
+(Ester-CIFOM), du 26 mars 201227), est abrogé.
 
 Entrée en vigueur
 
@@ -560,8 +571,8 @@ scolaire 2020-2021.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-17)
-18)
+26)
+27)
 
 8
 
