@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.114"
 title: "Reglement betreffend das Übertrittsverfahren"
 lang: "de"
-version: "2019-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.114/versions/1996/show_as_json"
+version: "2022-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.114/versions/2357/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20367"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement<br>betreffend das Übertrittsverfahren \*
 
-Vom 17. Dezember 1991 (Stand 1. August 2019)
+Vom 17. Dezember 1991 (Stand 1. August 2022)
 
 Der Bildungsrat des Kantons Zug,
 
-gestützt auf § 30 Abs. 5 des Schulgesetzes vom 27. September 1990[^1],
+gestützt auf § 30 Abs. 5 und § 65 Abs. 3a Bst. c des Schulgesetzes vom 27. September 1990[^1], \*
 
 beschliesst:
 
@@ -51,8 +51,8 @@ beschliesst:
 
 <sup>2</sup> Für den Zuweisungsentscheid sind folgende Kriterien massgebend: \*
 
-- a) \* die Leistungen und der Entwicklungsverlauf des Schülers in der 5. Klasse und im 1. Semester der 6. Klasse der Primarstufe;
-- b) \* die Lern-, Sozial- und Selbstkompetenzen des Schülers;
+- a) \* die fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, und der Entwicklungsverlauf des Schülers in der 5. Klasse und im 1. Semester der 6. Klasse der Primarstufe;
+- b) \* die sozialen und personalen Kompetenzen des Schülers;
 - c) die Neigungen und Interessen des Schülers.
 
 <sup>3</sup> Die diesbezüglichen Feststellungen sind von der Lehrperson in den Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen (nachfolgend Beobachtungs- und Beurteilungsunterlagen genannt) festzuhalten. \*
@@ -91,7 +91,7 @@ beschliesst:
 
 ###### § 9 \* Orientierungsgespräche und Zuweisungsgespräch
 
-<sup>1</sup> Die Lehrperson der 5. Klasse der Primarstufe orientiert im zweiten Semester in einem Gespräch die Erziehungsberechtigten und ihr Kind über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den Fachkompetenzen sowie in den Lern-, Selbst- und Sozialkompetenzen. Sie orientiert auf der Grundlage der Beobachtungs- und Beurteilungsunterlagen. \*
+<sup>1</sup> Die Lehrperson der 5. Klasse der Primarstufe orientiert im zweiten Semester in einem Gespräch die Erziehungsberechtigten und ihr Kind über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, sowie in den sozialen und personalen Kompetenzen. Sie orientiert auf der Grundlage der Beobachtungs- und Beurteilungsunterlagen sowie weiterer Leistungsbelege. \*
 
 <sup>2</sup> Sofern sich die schulische Situation und die Leistungen des Schülers wesentlich verändern, führt sie im ersten Semester der 6. Klasse der Primarstufe ein weiteres Orientierungsgespräch mit den Erziehungsberechtigten und dem Kind. \*
 
@@ -167,7 +167,7 @@ beschliesst:
 
 ###### § 19 \* Übergangsbestimmung
 
-<sup>1</sup> Die Ausführungen zum Orientierungswert im Zusammenhang mit dem Übertrittsverfahren gelten erstmals für die Schülerinnen und Schüler der 5. Klassen im Schuljahr 2015/16.
+<sup>1</sup> … \*
 
 GS 23, 895
 
@@ -240,6 +240,11 @@ GS 23, 895
 | 02.09.2015 | 01.01.2016 | § 19 | eingefügt | GS 2015/049 |
 | 05.09.2018 | 01.08.2019 | § 4 Abs. 4 | geändert | GS 2019/041 |
 | 05.09.2018 | 01.08.2019 | § 4<sup>bis</sup> | aufgehoben | GS 2019/041 |
+| 03.03.2021 | 01.08.2022 | Ingress | geändert | GS 2022/044 |
+| 03.03.2021 | 01.08.2022 | § 4 Abs. 2, a) | geändert | GS 2022/044 |
+| 03.03.2021 | 01.08.2022 | § 4 Abs. 2, b) | geändert | GS 2022/044 |
+| 03.03.2021 | 01.08.2022 | § 9 Abs. 1 | geändert | GS 2022/044 |
+| 03.03.2021 | 01.08.2022 | § 19 Abs. 1 | aufgehoben | GS 2022/044 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -247,6 +252,7 @@ GS 23, 895
 |---|---|---|---|---|
 | Erlass | 17.12.1991 | 01.08.1992 | Erstfassung | GS 23, 895 |
 | Erlasstitel | 09.07.2007 | 01.08.2007 | geändert | GS 29, 289 |
+| Ingress | 03.03.2021 | 01.08.2022 | geändert | GS 2022/044 |
 | § 1 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 289 |
 | § 1 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 1 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 289 |
@@ -262,7 +268,9 @@ GS 23, 895
 | § 4 | 18.02.2003 | 01.03.2003 | totalrevidiert | GS 27, 653 |
 | § 4 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 4 Abs. 2, a) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
+| § 4 Abs. 2, a) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/044 |
 | § 4 Abs. 2, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
+| § 4 Abs. 2, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/044 |
 | § 4 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 4 Abs. 4 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/049 |
 | § 4 Abs. 4 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
@@ -282,6 +290,7 @@ GS 23, 895
 | § 8 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 9 | 18.02.2003 | 01.03.2003 | totalrevidiert | GS 27, 653 |
 | § 9 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
+| § 9 Abs. 1 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/044 |
 | § 9 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 9 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 9 Abs. 4 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
@@ -310,6 +319,7 @@ GS 23, 895
 | § 15 | 31.08.1999 | 01.08.2000 | aufgehoben | GS 26, 393 |
 | § 17 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/045 |
 | § 19 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/049 |
+| § 19 Abs. 1 | 03.03.2021 | 01.08.2022 | aufgehoben | GS 2022/044 |
 
 [^1]: BGS 412.11
 [^2]: BGS 412.11
