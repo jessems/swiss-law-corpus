@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2021-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3699/show_as_json"
+version: "2022-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.02.2021)
+vom 11.12.2007 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Als Sonderschulung gelten
 
-- a. heilpädagogische Früherziehung,
+- a. \* heilpädagogische Früherziehung sowie Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten (KITAplus),
 - b. Unterricht und pädagogisch-therapeutische Massnahmen in Sonderschulen,
 - c. integrative Sonderschulung und pädagogisch-therapeutische Massnahmen in Regelklassen,
 - d. sonderpädagogischer Einzelunterricht und psychotherapeutische Massnahmen.
@@ -115,6 +115,8 @@ beschliesst:
 ###### § 15 Heilpädagogische Früherziehung
 
 <sup>1</sup> Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum Eintritt in den Kindergarten beziehungsweise in die Basisstufe. Die heilpädagogische Früherziehung sowie die Förderung und Unterstützung von Kindern mit Behinderung in den Bereichen Hören und Sehen werden von der Fachstelle für Früherziehung und Integrative Sonderschulung angeboten. \*
+
+<sup>1<sup>bis</sup></sup> Die Fachstelle berät Fachpersonen bei der Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten (KITAplus). \*
 
 <sup>2</sup> … \*
 
@@ -231,7 +233,7 @@ beschliesst:
 
 <sup>4<sup>bis</sup></sup> Beim nachobligatorischen Überbrückungsangebot werden 10 Prozent der zur Verfügung stehenden Lektionen abgezogen. \*
 
-<sup>5</sup> Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen. \*
+<sup>5</sup> Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende pauschal zusätzliche Pensen bewilligen. Im Bereich Körper, Motorik, Gesundheit sowie im Bereich Sprachentwicklung kann sie im Einzelfall zusätzliche Pensen bewilligen. \*
 
 # 6 Rahmenbedingungen bei integrativer Sonderschulung \*
 
@@ -285,6 +287,10 @@ beschliesst:
 
 <sup>3</sup> Wird die maximale Klassengrösse überschritten, wird pro Kind eine zusätzliche Lektion abgegolten. Es werden maximal 4 Lektionen entschädigt. \*
 
+###### § 30b \* Beiträge für die familienergänzenden Betreuungsangebote
+
+<sup>1</sup> Kanton und Gemeinden bezahlen je hälftig die behinderungsbedingten Mehrkosten für die Betreuung von Kindern in familienergänzenden Betreuungsangeboten (KITAplus) sowie die Kosten der Beratung der Fachpersonen in solchen Betreuungsangeboten. Die Aufteilung des Gemeindebeitrages richtet sich nach § 29.
+
 ###### § 31 \* Abgeltung für die Sonderschulung in Privatschulen
 
 <sup>1</sup> Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton und Gemeinden je hälftig die von der Dienststelle Volksschulbildung anerkannten Kosten der Sonderschulung. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
@@ -324,6 +330,7 @@ G 2007 506
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | G 2007 506 |
 | Ingress | 27.04.2010 | 01.08.2010 | geändert | G 2010 81 |
+| § 1 Abs. 1, a. | 04.01.2022 | 01.08.2022 | geändert | G 2022-003 |
 | § 2 Abs. 1, b. | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 3 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 3 Abs. 2 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
@@ -353,6 +360,7 @@ G 2007 506
 | § 14a Abs. 1 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 15 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 15 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 15 Abs. 1<sup>bis</sup> | 04.01.2022 | 01.08.2022 | eingefügt | G 2022-003 |
 | § 15 Abs. 2 | 07.09.2012 | 01.01.2013 | geändert | G 2012 231 |
 | § 15 Abs. 2 | 22.08.2017 | 01.09.2017 | aufgehoben | G 2017-091 |
 | § 15 Abs. 3 | 22.08.2017 | 01.09.2017 | aufgehoben | G 2017-091 |
@@ -417,6 +425,7 @@ G 2007 506
 | § 23 Abs. 3<sup>bis</sup> | 22.08.2017 | 01.09.2017 | eingefügt | G 2017-091 |
 | § 23 Abs. 4<sup>bis</sup> | 22.08.2017 | 01.09.2017 | eingefügt | G 2017-091 |
 | § 23 Abs. 5 | 01.02.2011 | 01.03.2011 | eingefügt | G 2011 72 |
+| § 23 Abs. 5 | 04.01.2022 | 01.08.2022 | geändert | G 2022-003 |
 | Titel 6 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 24 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 24 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
@@ -431,6 +440,7 @@ G 2007 506
 | § 30 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 30a | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 30a Abs. 3 | 07.09.2012 | 01.08.2013 | geändert | G 2012 231 |
+| § 30b | 04.01.2022 | 01.08.2022 | eingefügt | G 2022-003 |
 | § 31 | 27.04.2010 | 01.08.2010 | geändert | G 2010 81 |
 | § 32 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 32 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
@@ -551,6 +561,10 @@ G 2007 506
 | 15.12.2020 | 01.02.2021 | § 24 Abs. 1 | geändert | G 2020-102 |
 | 15.12.2020 | 01.02.2021 | § 25 Abs. 1 | geändert | G 2020-102 |
 | 15.12.2020 | 01.02.2021 | § 32 Abs. 1 | geändert | G 2020-102 |
+| 04.01.2022 | 01.08.2022 | § 1 Abs. 1, a. | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 15 Abs. 1<sup>bis</sup> | eingefügt | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 23 Abs. 5 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 30b | eingefügt | G 2022-003 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 896
