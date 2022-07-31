@@ -1,103 +1,59 @@
 ---
 jurisdiction: "BE"
 number: "435.111.20"
-title: "Direktionsverordnung über den Rahmenlehrplan Vorlehre"
+title: "Direktionsverordnung über den Lehrplan Vorlehre 22"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/134544/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/253840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24129"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance de Direction concernant le plan d’études Préapprentissage 22
 
-435.111.20
+du 30.11.2021 (état au 01.08.2022)
 
-Ordonnance de Direction
-concernant le plan d'études cadre Préapprentissage
-du 15.06.2018 (état au 01.08.2018)
+La Direction de l’instruction publique et de la culture du canton de Berne,
 
-La Direction de l'instruction publique du canton de Berne,
-vu l'article 12 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (LFOP) 1) et l'article 35, alinéa 2
-de l'ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP)2),
+vu l’article 12 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP)[^1] et l’article 35, alinéa 2 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP)[^2],
+
 arrête:
-Art. 1
-Plan d'études cadre Préapprentissage
-1
-Le plan d'études cadre Préapprentissage de mars 2008, y compris les modifications du 15 juin 2018, publié à l'annexe 1, règle les conditions générales
-contraignantes du préapprentissage et s’applique pour les prestataires de formation cantonaux.
-Art. 2
-Entrée en vigueur
-1
-La présente ordonnance de Direction entre en vigueur le 1 er août 2018.
 
-A1 Annexe 1
-Art. A1-1
-1
-Conformément à l’article 5 de la loi du 18 janvier 1993 sur les publications officielles (LPO)3), le présent acte législatif est publié dans le Recueil officiel des
-lois bernoises sous la forme d’un renvoi uniquement.
-Il est disponible sur Internet:
-www.erz.be.ch → Formation professionnelle → Solutions transitoires → Préapprentissage standard
+###### Art. 1 Champ d’application
 
-1)
+<sup>1</sup> Le plan d’études Préapprentissage 22 publié à l’annexe 1 règle les conditions générales contraignantes du préapprentissage et s’applique aux prestataires de formation cantonaux.
 
-RSB 435.11
-RSB 435.111
-3)
-RSB 103.1
-* Tableaux des modifications à la fin du document
-18-052
-2)
+###### Art. 2 Abrogation
 
-435.111.20
-Berne, le 15 juin 2018
+<sup>1</sup> L’ordonnance de Direction du 15 juin 2018 concernant le plan d’études cadre Préapprentissage[^3] est abrogée.
 
-2
-La directrice de l'instruction publique: Häsler
+###### Art. 3 Entrée en vigueur
 
-3
+<sup>1</sup> Le plan d’études Préapprentissage 22 entre en vigueur le 1<sup>er</sup> août 2022.
 
-435.111.20
+# A1 Annexe 1 à l’article 1, alinéa 1
+
+###### Art. A1-1
+
+<sup>1</sup> Conformément à l’article 5 de la loi du 18 janvier 1993 sur les publications officielles (LPO)[^4], le présent acte législatif est publié dans le Recueil officiel des lois bernoises sous la forme d’un renvoi.
+
+Il est disponible sur Internet à l’adresse suivante : www.bkd.be.ch → Formation professionnelle → Solutions transitoires → Préapprentissage standard.
+
+Berne, le 30 novembre 2021 La directrice de l’instruction publique et de la culture: Häsler
 
 Tableau des modifications par date de décision
-Décision
-15.06.2018
 
-Entrée en vigueur
-01.08.2018
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-18-052
-
-435.111.20
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 30.11.2021 | 01.08.2022 | Texte législatif | première version | 22-031 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 30.11.2021 | 01.08.2022 | première version | 22-031 |
 
-Texte législatif
-
-15.06.2018
-
-Entrée en vigueur
-01.08.2018
-
-Modification
-
-Référence ROB
-
-première version
-
-18-052
+[^1]: RSB 435.11
+[^2]: RSB 435.111
+[^3]: RSB 435.111.20
+[^4]: RSB 103.1
