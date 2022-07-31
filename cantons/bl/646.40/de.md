@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2022-01-24"
-source: "https://www.lexfind.ch/tolv/213465/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/222052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über den Berufsauftrag und die Arbeitszeit von
 Lehrpersonen
-Vom 15. März 2005 (Stand 24. Januar 2022)
-
+Vom 15. März 2005 (Stand 1. August 2022)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 § 1
 Geltungsbereich
@@ -86,7 +85,8 @@ Bibliotheks- / Mediotheksbetreuerin / Bibliotheks- / Mediotheksbetreuer;
 d.
 Materialverantwortliche / Materialverantwortlicher;
 e. * Konventsleitung;
-f. * pädagogischer ICT-Support (PICTS).
+f. * pädagogischer ICT-Support (PICTS);
+g. * Laufbahnverantwortliche / Laufbahnverantwortlicher.
 3
 Die Bildungs-, Kultur- und Sportdirektion kann weitere Spezialfunktionen definieren, sofern die Aufgaben folgende Kriterien erfüllen:
 a.
@@ -108,7 +108,7 @@ gemäss den in § 2 Absatz 1 definierten Bereichen ein. *
 § 4
 Jahresarbeitszeit (JAZ)
 1
-Die Jahresarbeitszeit einer Lehrperson entspricht der jährlichen Sollarbeitszeit gemäss § 2 der Verordnung vom 4. Januar 20001) zur Arbeitszeit.
+Die Jahresarbeitszeit einer Lehrperson entspricht der jährlichen Sollarbeitszeit gemäss § 2 der Verordnung vom 4. Januar 20002) zur Arbeitszeit.
 2
 Für das 1. Semester gilt die Sollarbeitszeit der Monate August bis Januar, für
 das 2. Semester diejenige der Monate Februar bis Juli.
@@ -124,7 +124,7 @@ Als Mehrlektionen gelten jene Lektionen, die auf Anordnung der Schulleitung
 2
 Mehrlektionen werden vergütet, wenn sie nicht kompensiert werden können.
 
-1) GS 33.1033, SGS 153.11
+2) GS 33.1033, SGS 153.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -137,7 +137,7 @@ GS 35.0491
 § 6*
 Ferien und unterrichtsfreie Zeit
 1
-Die Lehrperson hat Anspruch auf Ferien gemäss Dekret vom 8. Juni 2000 2)
+Die Lehrperson hat Anspruch auf Ferien gemäss Dekret vom 8. Juni 2000 3)
 zum Personalgesetz (Personaldekret).
 2
 Die Ferien müssen während der unterrichtsfreien Zeit (Schulferien) bezogen
@@ -177,7 +177,7 @@ Unterrichtsausfall
 Fällt wegen abwesenden Klassen Unterricht aus, so können die betroffenen
 Lehrpersonen im Rahmen ihrer Unterrichtsverpflichtung gemäss Stundenplan
 eingesetzt werden.
-2) GS 33.1248, SGS 150.1
+3) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -187,12 +187,12 @@ GS 35.0491
 
 646.40
 
-2
-
 Bei kurzfristigem Ausfall von Lehrpersonen können parallel unterrichtende
 Lehrpersonen zur Betreuung von Klassen eingesetzt werden. Es besteht kein
 Anspruch auf Abgeltung. Spätestens nach 3 Schultagen ist eine Stellvertretung
 einzusetzen.
+2
+
 § 11 *
 Arbeitszeiterfassung
 1
@@ -244,8 +244,8 @@ GS 35.0491
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -435,6 +435,26 @@ eingefügt
 
 GS 2021.109
 
+07.12.2021
+
+01.08.2022
+
+§ 3 Abs. 2, lit. f.
+
+geändert
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 3 Abs. 2, lit. g.
+
+eingefügt
+
+GS 2021.111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0491
@@ -446,7 +466,7 @@ GS 35.0491
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -523,6 +543,26 @@ GS 2021.109
 eingefügt
 
 GS 2021.109
+
+§ 3 Abs. 2, lit. f.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.111
+
+§ 3 Abs. 2, lit. g.
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.111
 
 § 3 Abs. 5
 
