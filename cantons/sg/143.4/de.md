@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.4"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/206397/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Mittelschul-Lehrpersonen
-vom 15. Juni 2004 (Stand 1. August 2017)
+vom 15. Juni 2004 (Stand 1. August 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -258,8 +258,9 @@ b) Kernauftrag Unterricht
 
 Der Unterricht je Jahreswochenlektion wird im Lehrauftrag angerechnet mit:
 a) in wissenschaftlichen Fächern: 4,09 Stellenprozenten;
-b) in Chorgesang, Gestalten, Werken und berufskundlichen Fächern: 3,76 Stellenprozenten;
-c) in Sport: 3,48 Stellenprozenten;
+b)* in Chorgesang, Gestalten, Werken, berufskundlichen Fächern und Sport: 3,76
+Stellenprozenten;
+c)* …
 d) in Instrumentalunterricht: 3,36 Stellenprozenten.
 1
 
@@ -507,6 +508,8 @@ Art. 14, Abs. 3
 Art. 14, Abs. 4
 Art. 14a
 Art. 14b
+Art. 14b, Abs. 1, b)
+Art. 14b, Abs. 1, c)
 Art. 14c
 Art. 14d
 Art. 14d, Abs. 3, 5.
@@ -515,8 +518,6 @@ Art. 15
 Art. 15
 Art. 15, Abs. 1
 Art. 15, Abs. 2
-Art. 15, Abs. 3
-Art. 15, Abs. 3, a)
 
 Änderungstyp
 Grunderlass
@@ -546,6 +547,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -554,8 +557,6 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
 39–66
@@ -638,6 +639,8 @@ keine Angabe
 2015-046
 2015-046
 2015-046
+2022-040
+2022-040
 2015-046
 2015-046
 2017-024
@@ -651,6 +654,8 @@ keine Angabe
 24.03.2015
 24.03.2015
 24.03.2015
+28.06.2022
+28.06.2022
 24.03.2015
 24.03.2015
 25.10.2016
@@ -664,6 +669,8 @@ keine Angabe
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2022
+01.08.2022
 01.08.2015
 01.08.2015
 01.08.2017
@@ -673,16 +680,10 @@ keine Angabe
 
 2015-046
 2015-046
-2015-046
-2015-046
 
 24.03.2015
 24.03.2015
-24.03.2015
-24.03.2015
 
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 
@@ -690,6 +691,8 @@ keine Angabe
 
 143.4
 Bestimmung
+Art. 15, Abs. 3
+Art. 15, Abs. 3, a)
 Art. 15, Abs. 3, b)
 Art. 16
 Art. 16, Abs. 2
@@ -722,6 +725,8 @@ Art. 24
 Anhang 1
 
 Änderungstyp
+geändert
+eingefügt
 eingefügt
 Artikeltitel geändert
 eingefügt
@@ -756,11 +761,19 @@ Inhalt geändert
 nGS-Fundstelle
 2015-046
 2015-046
+2015-046
+2015-046
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+Vollzugsbeginn
 01.08.2015
-24.03.2015
+01.08.2015
+01.08.2015
 01.08.2015
 
 2015-046
@@ -870,36 +883,30 @@ Erlass
 13.12.2011
 keine Angabe
 Art. 11
-13.12.2011
 
 10
 
-keine Angabe
-
-Art. 12
-
 Änderungstyp
 Grunderlass
-Artikeltitel geändert
 Artikeltitel geändert
 
 nGS-Fundstelle
 39–66
 47–32
-47–32
 
 143.4
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+13.12.2011
+keine Angabe
+Art. 12
 13.12.2011
 13.12.2011
 13.12.2011
 
-Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
 
-Bestimmung
 Art. 12bis
 Art. 18
 Art. 24
@@ -1021,13 +1028,8 @@ Art. 15, Abs. 3, a)
 Art. 15, Abs. 3, b)
 Art. 16
 
-24.03.2015
-
-01.08.2015
-
-Art. 16, Abs. 2
-
 Änderungstyp
+Artikeltitel geändert
 eingefügt
 geändert
 Artikeltitel geändert
@@ -1067,9 +1069,9 @@ geändert
 eingefügt
 eingefügt
 Artikeltitel geändert
-eingefügt
 
 nGS-Fundstelle
+47–32
 47–32
 47–32
 47–32
@@ -1109,18 +1111,25 @@ nGS-Fundstelle
 2015-046
 2015-046
 2015-046
-2015-046
 
 11
 
 143.4
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 24.03.2015
+24.03.2015
+24.03.2015
+
+Vollzugsbeginn
 01.08.2015
+01.08.2015
+01.08.2015
+
+Bestimmung
+Art. 16, Abs. 2
 Art. 17
-24.03.2015
-01.08.2015
 Art. 18
+
 24.03.2015
 24.03.2015
 24.03.2015
@@ -1171,6 +1180,8 @@ Art. 19
 03.05.2016
 25.10.2016
 25.10.2016
+28.06.2022
+28.06.2022
 
 01.08.2015
 01.08.2015
@@ -1183,6 +1194,8 @@ Art. 19
 01.08.2016
 01.08.2017
 01.08.2017
+01.08.2022
+01.08.2022
 
 Art. 19, Abs. 1
 Art. 21, Abs. 1
@@ -1195,10 +1208,13 @@ Anhang 1
 Art. 18, Abs. 4
 Art. 14d, Abs. 3, 5.
 Art. 14d, Abs. 3, 6.
+Art. 14b, Abs. 1, b)
+Art. 14b, Abs. 1, c)
 
 12
 
 Änderungstyp
+eingefügt
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -1223,8 +1239,11 @@ Inhalt geändert
 eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
 
 nGS-Fundstelle
+2015-046
 2015-046
 2015-046
 2015-046
@@ -1249,6 +1268,8 @@ nGS-Fundstelle
 2016-060
 2017-024
 2017-024
+2022-040
+2022-040
 
 143.4
 Anhang 1
