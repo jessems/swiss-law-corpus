@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/215106/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’encouragement des activités culturelles (OEAC)
-du 13.11.2013 (état au 01.03.2022)
+du 13.11.2013 (état au 01.08.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1),
@@ -156,7 +156,7 @@ Une institution culturelle est soutenue par l’ensemble des communes de la rég
 Art. 10
 Institutions culturelles, communes-sièges, sous-régions
 1
-L’annexe définit pour chaque région
+L’annexe 1 définit pour chaque région *
 a
 b
 1)
@@ -175,8 +175,8 @@ RSB 170.211
 c
 
 les éventuelles sous-régions ainsi que les communes qui les composent.
-Si la région est subdivisée en sous-régions, l’annexe définit pour chacune
-d’elles les institutions culturelles ainsi que leurs communes-sièges.
+Si la région est subdivisée en sous-régions, l’annexe 1 définit pour chacune
+d’elles les institutions culturelles ainsi que leurs communes-sièges. *
 2
 
 3.2 Répartition des coûts entre les communes
@@ -874,14 +874,37 @@ activités culturelles à partir du 1er janvier 2021.
 Les transferts de charges entre le canton et les communes résultant de la
 présente modification sont imputés à la compensation des charges conformément à l'article 29b LPFC à partir du moment où ils interviennent.
 
-A1 Annexe 1: à l'article 10 *
-Art. A1-1 * Région Biel/Bienne-Seeland-Jura bernois
+T3 Disposition transitoire de la modification du 08.06.2022 *
+Art. T3-1 *
 1
-Les communes listées à l'annexe 1, chiffre 1 de l'ordonnance du 24 octobre
-2007 sur les conférences régionales (OCR) 1) forment la région Biel/BienneSeeland-Jura bernois. Cette région est subdivisée en deux sous-régions.
+Les subventions d'exploitation allouées aux institutions culturelles visées à
+l'article A1-1, alinéa 5, lettre b et à l'article A1-4, alinéa 2, lettres b et n sont versées conformément aux dispositions de l'ancien droit jusqu'au 31 décembre
+2023.
 2
 
+Les subventions d'exploitation allouées aux institutions culturelles visées à
+l'article A1-1, alinéa 4, lettre k et alinéa 5, lettre c ainsi qu'à l'article A1-4, alinéa
+2, lettre q à t sont versées conformément aux dispositions de la présente modification à partir du 1er janvier 2024.
+3
+
+Les transferts de charges entre le canton et les communes résultant de la
+présente modification sont imputés à la compensation des charges conformément à l'article 29b LPFC à partir du moment où ils interviennent.
+
+A1 Annexe 1: à l'article 10 *
+Art. A1-1 * Région Biel/Bienne-Seeland-Jura bernois *
+1
+Les communes listées à l'article A1-1, alinéa 2 de l'ordonnance du 24 octobre
+2007 sur les conférences régionales (OCR) 1) forment la région Biel/BienneSeeland-Jura bernois. Cette région est subdivisée en deux sous-régions. *
+2
+
+1)
+
 La sous-région Biel/Bienne-Seeland se compose des communes suivantes:
+RSB 170.211
+
+423.411.1
+
+18
 
 Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Evilard, Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, Lengnau (BE), Leuzigen, Ligerz, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port, Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau,
 Seedorf (BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten, Tschugg,
@@ -889,15 +912,6 @@ Twann-Tüscherz, Vinelz, Walperswil, Wengi, Worben. *
 3
 
 La sous-région Biel/Bienne-Jura bernois se compose des communes suivantes:
-
-1)
-
-RSB 170.211
-
-423.411.1
-
-18
-
 Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La
 Neuveville, Loveresse, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte, PéryLa Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan (BE),
 Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan,
@@ -905,37 +919,42 @@ Valbirse, Villeret. *
 4
 
 Les institutions culturelles suivantes sont soutenues par l'ensemble des communes de la région Biel/Bienne-Seeland-Jura bernois: *
-a
+a*
 b*
 c
-d
+d*
 e*
 f*
 g*
 
-Théâtre et Orchestre Bienne Soleure (commune-siège Biel/Bienne),
+Théâtre Orchestre Bienne Soleure (commune-siège Biel/Bienne),
 Nebia - Bienne spectaculaire (commune-siège Biel/Bienne),
 Bibliothèque de la Ville de Bienne (commune-siège Biel/Bienne),
-Nouveau Musée de Bienne (commune-siège Biel/Bienne),
+Nouveau Musée Bienne (commune-siège Biel/Bienne),
 Centre d'art Pasquart (commune-siège Biel/Bienne),
 Photoforum Pasquart (commune-siège Biel/Bienne),
 La Grenouille - Theaterzentrum junges Publikum Biel / Centre théâtre
 jeune public Bienne (commune-siège Biel/Bienne),
 h
 Journées photographiques de Bienne (commune-siège Biel/Bienne),
-i
-Festival du Film Français d'Helvétie (commune-siège Biel/ Bienne).
+i * Festival du Film Français d'Helvétie (commune-siège Biel/Bienne),
+k * KartellCulturel (commune-siège Biel/Bienne, Nidau).
 5
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Biel/Bienne-Seeland:
 a
-b
-
 Kulturfabrik KUFA (commune-siège Lyss),
-Kultur Kreuz Nidau (commune-siège Nidau).
+b* …
+c * Centre Albert Anker (commune-siège Anet).
+
+19
+
+423.411.1
+
 6
+
 Les institutions culturelles suivantes sont soutenues par les communes de la
-sous-région Biel/Bienne-Jura bernois:
+sous-région Biel/Bienne-Jura bernois: *
 a
 b
 c
@@ -943,8 +962,8 @@ d
 e
 f
 g
-h
-i
+h*
+i*
 k
 l
 m
@@ -956,20 +975,16 @@ Centre culturel Le Royal (commune-siège Tavannes),
 Revue Intervalles (commune-siège Plateau de Diesse),
 Musée de St-Imier (commune-siège Saint-Imier),
 Musée d'Art et d'Histoire de la Neuveville (commune-siège La Neuveville),
-Musée du Tour automatique et d'Histoire de Moutier (commune-siège:
+Musée du Tour automatique et d'Histoire de Moutier (commune-siège
 Moutier),
-Bibliothèque régionale de St-Imier (commune-siège Saint- Imier),
+Bibliothèque régionale de St-Imier (commune-siège Saint-Imier),
 Bibliothèque régionale de Moutier (commune-siège Moutier),
 Bibliothèque régionale de Tavannes (commune-siège Tavannes),
 Bibliothèque régionale de La Neuveville (commune-siège La Neuveville).
 
-19
-
-423.411.1
-
 Art. A1-2 * Région Haute-Argovie
 1
-Les communes listées à l’annexe 1, chiffre 2 OCR forment la région HauteArgovie.
+Les communes listées à l’article A1-2, alinéa 2 OCR forment la région HauteArgovie. *
 2
 
 Les institutions culturelles suivantes sont soutenues par les communes de la
@@ -988,7 +1003,7 @@ Kulturzentrum Chrämerhuus (commune-siège Langenthal).
 
 Art. A1-3 * Région Emmental
 1
-Les communes listées à l’annexe 1, chiffre 3 OCR forment la région Emmental.
+Les communes listées à l’article A1-3, alinéa 2 OCR forment la région Emmental. *
 2
 
 Les institutions culturelles suivantes sont soutenues par les communes de la
@@ -999,7 +1014,6 @@ c*
 d
 e*
 f*
-g*
 
 Casino Theater Burgdorf (commune-siège Berthoud),
 Stadtbibliothek Burgdorf (commune-siège Berthoud),
@@ -1007,34 +1021,27 @@ Museum Schloss Burgdorf (commune-siège Berthoud),
 Regionalbibliothek Langnau (commune-siège Langnau),
 Regionalmuseum Chüechlihus (commune-siège Langnau),
 Museum Franz Gertsch (commune-siège Berthoud),
-Gotthelf Zentrum Emmental Lützelflüh (commune-siège Lützelflüh).
 
+423.411.1
+
+20
+
+g * Gotthelf Zentrum Emmental Lützelflüh (commune-siège Lützelflüh).
 Art. A1-4 * Région Berne-Mittelland
 1
-Les communes listées à l’annexe 1, chiffre 4 OCR forment la région BerneMittelland.
+Les communes listées à l’article A1-4, alinéa 2 OCR forment la région BerneMittelland. *
 2
 
 Les institutions culturelles suivantes sont soutenues par les communes de la
 région Berne-Mittelland:
 a
-b
+b*
 c
 d
-e
-f
-g
+e*
+f*
+g*
 h
-
-BeJazz (commune-siège Köniz),
-Berner Kammerorchester (commune-siège Berne),
-Musée historique de Berne (commune-siège Berne),
-Buskers Bern (commune-siège Berne),
-CAMERATA BERN (commune-siège Berne),
-DAS Theater an der Effingerstrasse (commune-siège Berne),
-Konzert Theater Bern (commune-siège Berne),
-Kornhausbibliothek (commune-siège Berne),
-
-423.411.1
 i
 k
 l
@@ -1042,23 +1049,42 @@ m
 n*
 o*
 p*
+q*
+r*
+s*
+t*
 
-20
-
+BeJazz (commune-siège Köniz),
+…
+Musée historique de Berne (commune-siège Berne),
+Buskers Bern (commune-siège Berne),
+Camerata Bern (commune-siège Berne),
+Das Theater an der Effingerstrasse (commune-siège Berne),
+Bühnen Bern (commune-siège Berne),
+Kornhausbibliothek (commune-siège Berne),
 Kornhausforum (commune-siège Berne),
 Kulturhof Schloss Köniz (commune-siège Köniz),
 La Cappella (commune-siège Berne),
 Mühle Hunziken (commune-siège Rubigen),
-Reberhaus Bolligen (commune-siège Bolligen),
+…
 Swiss Jazz Orchestra (commune-siège Berne),
-Schloss Jegenstorf (commune-siège Jegenstorf).
+Museum Schloss Jegenstorf (commune-siège Jegenstorf),
+Bären Buchsi (commune-siège Münchenbuchsee),
+Heitere Fahne (commune-siège Berne, Köniz),
+Berner Puppen Theater (commune-siège Berne),
+Kulturfabrikbiglen (commune-siège Biglen, Jaberg, Konolfingen, Landiswil, Muri bei Bern, Oberdiessbach, Oberthal).
 
 Art. A1-5 * Région Thoune-Oberland occidental
 1
-Les communes listées à l’annexe 1, chiffre 5 OCR forment la région ThouneOberland occidental. Cette région est subdivisée en trois sous-régions.
+Les communes listées à l’article A1-5, alinéa 2 OCR forment la région
+Thoune-Oberland occidental. Cette région est subdivisée en trois sous-régions. *
 2
 
 La sous-région Thoune se compose des communes suivantes:
+
+21
+
+423.411.1
 
 Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thoune, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn,
 Wattenwil, Zwieselberg. *
@@ -1088,13 +1114,7 @@ Gastspieltheater der Kunstgesellschaft Thun (commune-siège Thoune),
 Museumsschloss Thun (commune-siège Thoune),
 Schlosskonzerte Thun (commune-siège Thoune),
 Museum Schloss Oberhofen (commune-siège Oberhofen).
-
-21
-
-423.411.1
-
 6
-
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Frutigen-Bas-Simmental:
 a
@@ -1117,10 +1137,13 @@ Gstaad Menuhin Festival (commune-siège Saanen),
 Sommets musicaux de Gstaad (commune-siège Saanen),
 Jazz Tage Lenk (commune-siège Lenk).
 
+423.411.1
+
+22
+
 Art. A1-6 * Région Oberland oriental
 1
-Les communes listées à l’annexe 1, chiffre 6 OCR forment la région Oberland
-oriental.
+Les communes listées à l’article A1-6, alinéa 2 OCR forment la région Oberland oriental. *
 2
 
 Les institutions culturelles suivantes sont soutenues par les communes de la
@@ -1143,9 +1166,9 @@ Au nom du Conseil-exécutif,
 le président: Neuhaus
 le chancelier: Auer
 
-423.411.1
+23
 
-22
+423.411.1
 
 Tableau des modifications par date de décision
 Décision
@@ -1366,7 +1389,7 @@ introduit
 20-001
 20-001
 
-23
+423.411.1
 Décision
 02.12.2020
 01.09.2021
@@ -1390,8 +1413,30 @@ Décision
 02.02.2022
 02.02.2022
 02.02.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
 
-423.411.1
+24
 Entrée en vigueur
 01.01.2021
 01.11.2021
@@ -1415,6 +1460,28 @@ Entrée en vigueur
 01.03.2022
 01.03.2022
 01.03.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Elément
 
@@ -1444,6 +1511,28 @@ Art. 16 al. 2a
 Art. 16 al. 3
 Art. 38 al. 3
 Art. 38 al. 4, b
+Art. 10 al. 1
+Art. 10 al. 2
+Titre T3
+Art. T3-1
+Art. A1-1
+Art. A1-1 al. 1
+Art. A1-1 al. 4
+Art. A1-1 al. 4, a
+Art. A1-1 al. 4, d
+Art. A1-1 al. 4, i
+Art. A1-1 al. 4, k
+Art. A1-1 al. 5, b
+Art. A1-1 al. 5, c
+Art. A1-1 al. 6
+Art. A1-1 al. 6, h
+Art. A1-1 al. 6, i
+Art. A1-2 al. 1
+Art. A1-3 al. 1
+Art. A1-4 al. 1
+Art. A1-4 al. 2, b
+Art. A1-4 al. 2, e
+Art. A1-4 al. 2, f
 
 modifié
 modifié
@@ -1465,6 +1554,28 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 
@@ -1490,10 +1601,92 @@ modifié
 22-010
 22-010
 22-010
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+
+25
+Décision
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+
+423.411.1
+Entrée en vigueur
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-4 al. 2, g
+Art. A1-4 al. 2, n
+Art. A1-4 al. 2, p
+Art. A1-4 al. 2, q
+Art. A1-4 al. 2, r
+Art. A1-4 al. 2, s
+Art. A1-4 al. 2, t
+Art. A1-5 al. 1
+Art. A1-6 al. 1
+
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
 
 423.411.1
 
-24
+26
 
 Tableau des modifications par disposition
 Elément
@@ -1503,6 +1696,8 @@ Décision
 Texte législatif
 Art. 3 al. 1, c
 Art. 3 al. 1, e
+Art. 10 al. 1
+Art. 10 al. 2
 Art. 16 al. 2, a
 Art. 16 al. 2, a
 Art. 16 al. 2, b
@@ -1535,16 +1730,16 @@ Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
+Titre T3
+Art. T3-1
 Titre A1
 Titre A1
-Art. A1-1
-Art. A1-1
-Art. A1-1 al. 2
-Art. A1-1 al. 3
 
 13.11.2013
 27.11.2019
 27.11.2019
+08.06.2022
+08.06.2022
 06.12.2017
 02.02.2022
 06.12.2017
@@ -1577,17 +1772,17 @@ Art. A1-1 al. 3
 23.05.2018
 27.11.2019
 27.11.2019
+08.06.2022
+08.06.2022
 14.05.2014
 09.09.2015
-17.09.2014
-09.09.2015
-28.10.2015
-12.11.2014
 
 Entrée en vigueur
 01.01.2014
 01.04.2020
 01.04.2020
+01.08.2022
+01.08.2022
 01.03.2018
 01.03.2022
 01.03.2018
@@ -1620,12 +1815,10 @@ Entrée en vigueur
 01.07.2018
 01.04.2020
 01.04.2020
+01.08.2022
+01.08.2022
 01.07.2014
 01.11.2015
-01.12.2014
-01.11.2015
-01.01.2016
-01.01.2015
 
 Modification
 
@@ -1639,21 +1832,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
@@ -1662,20 +1840,37 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 
 13-103
 20-001
 20-001
+22-048
+22-048
 18-003
 22-010
 18-003
@@ -1708,14 +1903,12 @@ modifié
 18-041
 20-001
 20-001
+22-048
+22-048
 14-50
 15-63
-14-83
-15-63
-15-89
-14-111
 
-25
+27
 
 423.411.1
 
@@ -1723,13 +1916,31 @@ Elément
 
 Décision
 
+Art. A1-1
+Art. A1-1
+Art. A1-1
+Art. A1-1 al. 1
+Art. A1-1 al. 2
+Art. A1-1 al. 3
 Art. A1-1 al. 4
+Art. A1-1 al. 4
+Art. A1-1 al. 4, a
 Art. A1-1 al. 4, b
+Art. A1-1 al. 4, d
 Art. A1-1 al. 4, e
 Art. A1-1 al. 4, f
 Art. A1-1 al. 4, g
+Art. A1-1 al. 4, i
+Art. A1-1 al. 4, k
+Art. A1-1 al. 5, b
+Art. A1-1 al. 5, c
+Art. A1-1 al. 6
+Art. A1-1 al. 6, h
+Art. A1-1 al. 6, i
 Art. A1-2
+Art. A1-2 al. 1
 Art. A1-3
+Art. A1-3 al. 1
 Art. A1-3 al. 2, c
 Art. A1-3 al. 2, e
 Art. A1-3 al. 2, f
@@ -1737,22 +1948,44 @@ Art. A1-3 al. 2, g
 Art. A1-4
 Art. A1-4
 Art. A1-4
+Art. A1-4 al. 1
+Art. A1-4 al. 2, b
+Art. A1-4 al. 2, e
+Art. A1-4 al. 2, f
+Art. A1-4 al. 2, g
+Art. A1-4 al. 2, n
 Art. A1-4 al. 2, n
 Art. A1-4 al. 2, o
 Art. A1-4 al. 2, p
-Art. A1-5
-Art. A1-5 al. 2
-Art. A1-6
-Art. A1-6 al. 2, d
-Art. A1-6 al. 2, e
+Art. A1-4 al. 2, p
+Art. A1-4 al. 2, q
+Art. A1-4 al. 2, r
 
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
+17.09.2014
 09.09.2015
+08.06.2022
+08.06.2022
+28.10.2015
+12.11.2014
+27.11.2019
+08.06.2022
+08.06.2022
+27.11.2019
+08.06.2022
+27.11.2019
+27.11.2019
+27.11.2019
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
 09.09.2015
+08.06.2022
+09.09.2015
+08.06.2022
 27.11.2019
 27.11.2019
 27.11.2019
@@ -1760,23 +1993,45 @@ Art. A1-6 al. 2, e
 14.05.2014
 17.09.2014
 09.09.2015
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+23.05.2018
+08.06.2022
 23.05.2018
 23.05.2018
-23.05.2018
-09.09.2015
-27.11.2019
-09.09.2015
-27.11.2019
-27.11.2019
+08.06.2022
+08.06.2022
+08.06.2022
 
 Entrée en vigueur
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
+01.12.2014
 01.11.2015
+01.08.2022
+01.08.2022
+01.01.2016
+01.01.2015
+01.04.2020
+01.08.2022
+01.08.2022
+01.04.2020
+01.08.2022
+01.04.2020
+01.04.2020
+01.04.2020
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.11.2015
+01.08.2022
+01.11.2015
+01.08.2022
 01.04.2020
 01.04.2020
 01.04.2020
@@ -1784,19 +2039,41 @@ Entrée en vigueur
 01.07.2014
 01.12.2014
 01.11.2015
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.07.2018
+01.08.2022
 01.07.2018
 01.07.2018
-01.07.2018
-01.11.2015
-01.04.2020
-01.11.2015
-01.04.2020
-01.04.2020
+01.08.2022
+01.08.2022
+01.08.2022
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
 modifié
 modifié
 modifié
@@ -1812,21 +2089,43 @@ introduit
 modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
 introduit
 introduit
 modifié
-modifié
-modifié
-modifié
+introduit
 introduit
 
-20-001
-20-001
-20-001
-20-001
-20-001
+14-83
 15-63
+22-048
+22-048
+15-89
+14-111
+20-001
+22-048
+22-048
+20-001
+22-048
+20-001
+20-001
+20-001
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
 15-63
+22-048
+15-63
+22-048
 20-001
 20-001
 20-001
@@ -1834,11 +2133,78 @@ introduit
 14-50
 14-83
 15-63
+22-048
+22-048
+22-048
+22-048
+22-048
+18-041
+22-048
 18-041
 18-041
-18-041
+22-048
+22-048
+22-048
+
+423.411.1
+
+28
+
+Elément
+
+Décision
+
+Art. A1-4 al. 2, s
+Art. A1-4 al. 2, t
+Art. A1-5
+Art. A1-5 al. 1
+Art. A1-5 al. 2
+Art. A1-6
+Art. A1-6 al. 1
+Art. A1-6 al. 2, d
+Art. A1-6 al. 2, e
+
+08.06.2022
+08.06.2022
+09.09.2015
+08.06.2022
+27.11.2019
+09.09.2015
+08.06.2022
+27.11.2019
+27.11.2019
+
+Entrée en vigueur
+01.08.2022
+01.08.2022
+01.11.2015
+01.08.2022
+01.04.2020
+01.11.2015
+01.08.2022
+01.04.2020
+01.04.2020
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+22-048
+22-048
 15-63
+22-048
 20-001
 15-63
+22-048
 20-001
 20-001
