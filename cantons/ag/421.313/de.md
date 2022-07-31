@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211362/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. Januar 2022)
+Vom 27. Juni 2012 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -30,7 +30,8 @@ Personalien.
 2 Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder am Wohn- beziehungsweise Aufenthaltsort bei der Schulleitung einschreiben zu lassen. *
 3 Eintritte in eine Privatschule und Austritte sowie Aufnahme und Beendigung einer
 privaten Schulung vor Beendigung der Schulpflicht sind der Schulleitung mindestens
-14 Tage im Voraus zu melden. *
+14 Tage im Voraus zu melden. Die Aufnahme einer privaten Schulung ist in der Regel
+nur auf Semesterbeginn möglich. *
 4 Die Schulleitung hat dem Departement Bildung, Kultur und Sport (BKS) im Zeitpunkt der Aufnahme und der Beendigung der privaten Schulung Meldung zu erstatten. *
 § 2
 Hinausschieben der Schulpflicht
@@ -293,7 +294,8 @@ unter geeigneten Bedingungen die Hausaufgaben erledigen können.
 Schule, arbeiten mit den Lehrpersonen, der Schulleitung und dem Gemeinderat zusammen und verhalten sich kooperativ. *
 § 25
 Absenzen der Lehrperson
-1 Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
+1
+Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
 
 2.5. Kantonale Leistungstests
 § 26
@@ -373,7 +375,8 @@ der §§ 26–31a dieser Verordnung zu den kantonalen Leistungstests.
 3. Privatschulen und private Schulung
 § 33
 Privatkindergarten und Privatschulen
-1 Die Bewilligung zur Errichtung und Führung eines Privatkindergartens beziehungsweise einer Privatschule wird unter folgenden Voraussetzungen erteilt:
+1
+Die Bewilligung zur Errichtung und Führung eines Privatkindergartens beziehungsweise einer Privatschule wird unter folgenden Voraussetzungen erteilt:
 a)
 Der Privatkindergarten beziehungsweise die Privatschule entspricht in Bezug
 auf Bildungsziele, Lehrplan, Qualifikation der Lehrpersonen und räumliche
@@ -423,7 +426,8 @@ Fernstudium erfolgt, wobei ein entsprechender Vertragsabschluss vorzulegen ist. 
 Unterrichts regelmässig und gibt jeweils eine Einschätzung zum Lernstand jedes Kindes ab, das unterrichtet wird. Erweist sich der Unterricht als ungenügend, beantragt es
 dem Gemeinderat die Zuweisung des Kinds oder Jugendlichen in die öffentliche
 Schule. *
-4 Das BKS und der Gemeinderat können mit den Eltern die einzelnen Modalitäten der
+4
+Das BKS und der Gemeinderat können mit den Eltern die einzelnen Modalitäten der
 privaten Schulung in einer schriftlichen Vereinbarung festlegen. *
 
 4. … *
@@ -489,8 +493,7 @@ Zahlung nach Vorlage der Abrechnung (auf Basis des eingereichten Kostenvoranschl
 Aargau bereits auf der Oberstufe privat geschult wurden, gelten für den Nachweis des
 genügenden Unterrichts die Voraussetzungen des bisherigen Rechts.
 § 39b * Lehrplan Oberstufe
-1
-Für Schülerinnen und Schüler der Real-, Sekundar- und Bezirksschule, die im Schuljahr 2020/21 die 2. oder 3. Klasse und im Schuljahr 2021/22 die 3. Klasse besuchen,
+1 Für Schülerinnen und Schüler der Real-, Sekundar- und Bezirksschule, die im Schuljahr 2020/21 die 2. oder 3. Klasse und im Schuljahr 2021/22 die 3. Klasse besuchen,
 gilt der bisherige Lehrplan gemäss Anhang 3.
 § 40
 Inkrafttreten
@@ -882,6 +885,9 @@ Beschluss
 07.04.2021
 07.04.2021
 07.04.2021
+08.12.2021
+26.01.2022
+18.05.2022
 
 Inkrafttreten
 01.08.2019
@@ -924,6 +930,9 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 § 34 Abs. 1, lit. cbis)
@@ -966,6 +975,9 @@ Anhang 5
 § 34 Abs. 3
 § 34 Abs. 4
 Anhang 5
+Anhang 3a
+Anhang 5
+§ 1 Abs. 3
 
 Änderung
 eingefügt
@@ -1008,6 +1020,9 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
 
 AGS Fundstelle
 2018/7-18
@@ -1050,6 +1065,9 @@ AGS Fundstelle
 2021/12-18
 2021/12-18
 2021/12-18
+2022/10-05
+2022/10-06
+2022/12-09
 
 15
 
@@ -1057,6 +1075,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Paragraph
 Element
 § 1 Abs. 2
+§ 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 4
 § 1 Abs. 4
@@ -1119,13 +1138,13 @@ Titel 2.6.
 § 34 Abs. 1, lit. abis)
 § 34 Abs. 1, lit. ater)
 § 34 Abs. 1, lit. c)
-§ 34 Abs. 1, lit. cbis)
 
 16
 
 Beschluss
 07.04.2021
 07.04.2021
+18.05.2022
 07.11.2018
 07.04.2021
 07.04.2021
@@ -1187,11 +1206,11 @@ Beschluss
 07.11.2018
 07.11.2018
 07.11.2018
-07.11.2018
 
 Inkrafttreten
 01.01.2022
 01.01.2022
+01.08.2022
 01.08.2019
 01.01.2022
 01.01.2022
@@ -1253,11 +1272,11 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
 
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1319,11 +1338,11 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
 
 AGS Fundstelle
 2021/12-18
 2021/12-18
+2022/12-09
 2018/7-18
 2021/12-18
 2021/12-18
@@ -1385,10 +1404,10 @@ AGS Fundstelle
 2018/7-18
 2018/7-18
 2018/7-18
-2018/7-18
 
 421.313
 Element
+§ 34 Abs. 1, lit. cbis)
 § 34 Abs. 1, lit. d)
 § 34 Abs. 1, lit. e)
 § 34 Abs. 1, lit. f)
@@ -1417,9 +1436,11 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3a
+Anhang 3a
 Anhang 4
 Anhang 4
 Anhang 4
+Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
@@ -1431,6 +1452,7 @@ Anhang 5
 Anhang 5
 
 Beschluss
+07.11.2018
 07.11.2018
 07.11.2018
 07.11.2018
@@ -1459,6 +1481,7 @@ Beschluss
 02.11.2016
 27.06.2018
 27.06.2018
+08.12.2021
 26.03.2014
 02.07.2014
 27.06.2018
@@ -1471,8 +1494,10 @@ Beschluss
 18.03.2020
 16.12.2020
 07.04.2021
+26.01.2022
 
 Inkrafttreten
+01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1501,6 +1526,7 @@ Inkrafttreten
 01.08.2017
 01.08.2020
 01.08.2020
+01.08.2022
 01.08.2014
 01.08.2015
 01.08.2020
@@ -1513,8 +1539,10 @@ Inkrafttreten
 01.08.2020
 01.08.2021
 01.01.2022
+01.08.2022
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -1543,10 +1571,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Inhalt geändert
 eingefügt
 Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1557,6 +1587,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2018/7-18
 2018/7-18
 2018/7-18
 2018/7-18
@@ -1585,6 +1616,7 @@ AGS Fundstelle
 2017/5-11
 2020/5-01
 2020/5-01
+2022/10-05
 2014/3-13
 2015/3-03
 2020/5-01
@@ -1597,6 +1629,7 @@ AGS Fundstelle
 2020/9-05
 2021/04-05
 2021/12-18
+2022/10-06
 
 17
 
@@ -30694,7 +30727,7 @@ Aargauer Lehrplan Volksschule
 
 Kindergarten, Primarschule und Oberstufe
 
-Inkrafttreten: 1. August 2020
+Inkrafttreten: 1. August 2022
 Anhang 3a zur Verordnung Volksschule vom 27. Juni 2012 (SAR 421.313)
 
 SAR 421.313
@@ -30813,6 +30846,7 @@ Zu diesem Dokument:
 
 Aargauer Lehrplan Volksschule
 Verabschiedet vom Regierungsrat des Kantons Aargau am 27.06.2018.
+Überarbeitung: Regierungsratsbeschluss 08.12.2021, Inkrafttreten 01.08.2022
 
 Design:
 
@@ -30849,7 +30883,7 @@ Werkjahr, Berufswahljahr, Integrations- und Berufsfindungsklasse
 
 9
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -30911,7 +30945,7 @@ ST
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Stundentafeln | Aargauer Lehrplan Volksschule | Kindergarten und Primarschule
 
@@ -30920,7 +30954,7 @@ Stundentafeln | Aargauer Lehrplan Volksschule | Kindergarten und Primarschule
 Kindergarten und Primarschule
 Kindergarten
 
-Der Kindergarten fördert die Entwicklung der Wahrnehmugs-, Ausdrucks- und
+Der Kindergarten fördert die Entwicklung der Wahrnehmungs-, Ausdrucks- und
 Gemeinschaftsfähigkeit der Kinder. Er schafft Voraussetzungen für das schulische
 Lernen. Die Unterrichtszeit am Kindergarten beträgt für die Kinder
 im ersten Kindergartenjahr: 18 bis 22 Lektionen
@@ -30939,7 +30973,7 @@ Könnens und schafft eine Basis für Urteilsfähigkeit und selbstständiges Denk
 Handeln.
 Die Primarschule wird mit ein- oder mehrklassigen Abteilungen geführt.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -30971,7 +31005,7 @@ Die Bezirksschule schafft durch eine umfassende Grundausbildung die Voraussetzun
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Stundentafeln | Aargauer Lehrplan Volksschule | Werkjahr, Berufswahljahr, Integrations- und Berufsfindungsklasse
 
@@ -31028,7 +31062,7 @@ soll gemeinsam mit den anderen Oberstufentypen genutzt werden. Ein
 Austausch der Schülerinnen und Schüler über die Angebotsgrenzen hinweg
 dient der sozialen Integration.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31082,7 +31116,7 @@ Struktur der Fachbereichs- und der Modullehrpläne
 
 18
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31137,7 +31171,7 @@ Lehrplans sind im Kapitel Grundlagen zu finden.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 15
 
@@ -31209,7 +31243,7 @@ Politische Bildung
 Einleitung
 Kompetenzaufbau
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31261,7 +31295,7 @@ Querverweisen gekennzeichnet: Politik, Demokratie und Menschenrechte;
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 17
 
@@ -31271,7 +31305,7 @@ Natürliche Umwelt und Ressourcen; Geschlechter und Gleichstellung; Gesundheit;
 Globale Entwicklung und Frieden; Kulturelle Identitäten und interkulturelle
 Verständigung; Wirtschaft und Konsum.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31313,7 +31347,7 @@ was Schülerinnen und Schüler dann wissen und können.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Überblick | Aargauer Lehrplan Volksschule | Struktur der Fachbereichs- und der Modullehrpläne
 
@@ -31384,7 +31418,7 @@ Beurteilen von Kompetenzen
 Nicht alle im Lehrplan aufgeführten Kompetenzen und Kompetenzstufen müssen
 beurteilt werden. Wie bisher obliegt es der Professionalität der Lehrpersonen
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31461,7 +31495,7 @@ Lerntempo an weiterführenden Kompetenzen oder Kompetenzstufen zu arbeiten
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Überblick | Aargauer Lehrplan Volksschule | Struktur der Fachbereichs- und der Modullehrpläne
 
@@ -31533,7 +31567,7 @@ In der Regel erfüllen die Sekundarschülerinnen und Sekundarschüler bis zum En
 der Volksschule mindestens die Grundansprüche des 3. Zyklus und erreichen
 darüber hinaus viele der weiterführenden Kompetenzstufen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31645,7 +31679,7 @@ Textiles und Technisches Gestalten
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Überblick | Aargauer Lehrplan Volksschule | Struktur der Fachbereichs- und der Modullehrpläne
 
@@ -31728,7 +31762,7 @@ Beispiel:
 MA.1.A.3.c = Mathematik; 1. Kompetenzbereich; Handlungsaspekt A; 3. Kompetenz;
 Kompetenzstufe c
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31780,17 +31814,17 @@ Lern- und Unterrichtsverständnis
 
 Bildung für Nachhaltige Entwicklung
 
-43
+44
 
 Schwerpunkte des 1. Zyklus
 
-50
+51
 
 Schwerpunkte des 2. und 3. Zyklus
 
-57
+58
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -31857,7 +31891,7 @@ GRU
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 29
 
@@ -31923,7 +31957,7 @@ in mindestens einer weiteren Fremdsprache.
 
 Mathematik
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler lernen mathematische Problemstellungen zu
 bearbeiten und zu lösen. Dazu lernen sie Rechenverfahren und mathematische
@@ -32014,7 +32048,7 @@ mit anderen Kindern zusammenzuarbeiten, Konflikte zu lösen und mit Vielfalt
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 31
 
@@ -32025,7 +32059,7 @@ Informationen sachgerecht umzugehen und entwickeln Problemlösefähigkeiten.
 Bildung für Nachhaltige
 Entwicklung
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler setzen sich mit der Komplexität der Welt und deren
 ökonomischen, ökologischen und gesellschaftlichen Entwicklungen auseinander.
@@ -32105,7 +32139,7 @@ Grundzügen skizziert.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Lern- und Unterrichtsverständnis
 
@@ -32167,7 +32201,7 @@ einen festen und bedeutsamen Platz in der täglichen Unterrichtsarbeit erhält.
 Im Überblick kann das Verständnis der Orientierung an Kompetenzen und ihrer
 Wechselwirkung wie folgt dargestellt werden:
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -32224,7 +32258,7 @@ GRU
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Lern- und Unterrichtsverständnis
 
@@ -32298,7 +32332,7 @@ Führen von Lerntagebüchern, der Einbezug von Spielelementen in
 Lernumgebungen, aber auch die Nutzung von fachdidaktischen Lernmedien und von
 ausserschulischen Lernorten.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -32376,7 +32410,7 @@ GRU
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Lern- und Unterrichtsverständnis
 
@@ -32440,7 +32474,7 @@ Betrachtung von Lernen und Unterricht, sondern auch mit Bezug auf die
 Rückmeldung und Beurteilung von Lernprozessen und Schülerleistungen. Zum
 kompetenzorientierten Unterricht gehört deshalb eine auf die Erreichung von
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -32518,7 +32552,7 @@ bezieht im Sinne einer Gesamtbeurteilung Elemente der formativen Beurteilung,
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Überfachliche Kompetenzen
 
@@ -32530,10 +32564,29 @@ Personale, soziale und methodische
 Kompetenzen
 
 Überfachliche Kompetenzen sind für eine erfolgreiche Lebensbewältigung zentral.
+Im Lehrplan 21 werden personale, soziale und methodische Kompetenzen
+unterschieden; sie sind auf den schulischen Kontext ausgerichtet. Die einzelnen
+personalen, sozialen und methodischen Kompetenzen lassen sich dabei kaum
+trennscharf voneinander abgrenzen, sondern überschneiden sich.
+
+Personale, soziale und methodische
+Kompetenzen
+
+Überfachliche Kompetenzen sind für eine erfolgreiche Lebensbewältigung zentral.
 Im Lehrplan werden personale, soziale und methodische Kompetenzen
 unterschieden; sie sind auf den schulischen Kontext ausgerichtet. Die einzelnen
 personalen, sozialen und methodischen Kompetenzen lassen sich dabei kaum
 trennscharf voneinander abgrenzen, sondern überschneiden sich.
+
+August 2022
+
+Aargauer Lehrplan Volksschule
+
+GRU
+
+40
+
+Grundlagen | Aargauer Lehrplan Volksschule | Überfachliche Kompetenzen
 
 Förderung in der Schule
 
@@ -32568,27 +32621,35 @@ Diese Schwerpunkte werden in den einleitenden Kapiteln des jeweiligen
 Fachbereichs- und Modullehrplans dargestellt. Sie werden in den
 Kompetenzaufbauten aufgegriffen und mit dem fachlichen Lernen verknüpft.
 
-27.06.2018
-
-Aargauer Lehrplan Volksschule
-
-GRU
-
-40
-
-Grundlagen | Aargauer Lehrplan Volksschule | Überfachliche Kompetenzen
-
 Personale Kompetenzen (Selbstreflexion, Selbstständigkeit und
 Eigenständigkeit)
-
-GRU
-
 Selbstreflexion:
 Eigene Ressourcen kennen und
 nutzen
 
-Die Schülerinnen und Schüler ...
+GRU
 
+Die Schülerinnen und Schüler ...
+können eigene Gefühle wahrnehmen und situationsangemessen ausdrücken.
+können ihre Interessen und Bedürfnisse wahrnehmen und formulieren.
+können Stärken und Schwächen ihres Lern- und Sozialverhaltens
+
+Aargauer Lehrplan Volksschule
+
+August 2022
+
+Grundlagen | Aargauer Lehrplan Volksschule | Überfachliche Kompetenzen
+
+41
+
+einschätzen.
+können auf ihre Stärken zurückgreifen und diese gezielt einsetzen.
+können Fehler analysieren und über alternative Lösungen nachdenken.
+können auf Lernwege zurückschauen, diese beschreiben und beurteilen.
+können eigene Einschätzungen und Beurteilungen mit solchen von aussen
+vergleichen und Schlüsse ziehen (Selbst- und Fremdeinschätzung).
+können aus Selbst- und Fremdeinschätzungen gewonnene Schlüsse
+umsetzen.
 Selbstständigkeit:
 Schulalltag und Lernprozesse
 zunehmend selbstständig
@@ -32602,17 +32663,7 @@ und verfolgen
 
 Die Schülerinnen und Schüler ...
 
-können eigene Gefühle wahrnehmen und situationsangemessen ausdrücken.
-können ihre Interessen und Bedürfnisse wahrnehmen und formulieren.
-können Stärken und Schwächen ihres Lern- und Sozialverhaltens
-einschätzen.
-können auf ihre Stärken zurückgreifen und diese gezielt einsetzen.
-können Fehler analysieren und über alternative Lösungen nachdenken.
-können auf Lernwege zurückschauen, diese beschreiben und beurteilen.
-können eigene Einschätzungen und Beurteilungen mit solchen von aussen
-vergleichen und Schlüsse ziehen (Selbst- und Fremdeinschätzung).
-können aus Selbst- und Fremdeinschätzungen gewonnene Schlüsse
-umsetzen.
+August 2022
 
 können sich in neuen, ungewohnten Situationen zurechtfinden.
 können Herausforderungen annehmen und konstruktiv damit umgehen.
@@ -32642,14 +32693,17 @@ dieser im Gegensatz zu vorherrschenden Meinungen/Erwartungen steht.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+GRU
+
+42
 
 Grundlagen | Aargauer Lehrplan Volksschule | Überfachliche Kompetenzen
 
-41
-
 Soziale Kompetenzen (Dialog- und Kooperationsfähigkeit, Konfliktfähigkeit
 und Umgang mit Vielfalt)
+
+GRU
+
 Dialog- und Kooperationsfähigkeit:
 Sich mit Menschen austauschen,
 zusammenarbeiten
@@ -32668,8 +32722,6 @@ Vielfalt als Bereicherung erfahren,
 Gleichberechtigung mittragen
 
 Die Schülerinnen und Schüler ...
-
-27.06.2018
 
 können sich aktiv und im Dialog an der Zusammenarbeit mit anderen
 beteiligen.
@@ -32712,17 +32764,14 @@ einen solchen nicht passiv hin.
 
 Aargauer Lehrplan Volksschule
 
-GRU
-
-42
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Überfachliche Kompetenzen
 
+43
+
 Methodische Kompetenzen (Sprachfähigkeit, Informationen nutzen und
 Aufgaben/Probleme lösen)
-
-GRU
-
 Sprachfähigkeit:
 Ein breites Repertoire sprachlicher
 Ausdrucksformen entwickeln
@@ -32740,6 +32789,8 @@ Lernstrategien erwerben, Lernund Arbeitsprozesse planen,
 durchführen und reflektieren
 
 Die Schülerinnen und Schüler ...
+
+August 2022
 
 können sprachliche Ausdrucksformen erkennen und ihre Bedeutung
 verstehen.
@@ -32779,11 +32830,11 @@ reflektieren.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+GRU
+
+44
 
 Grundlagen | Aargauer Lehrplan Volksschule | Bildung für Nachhaltige Entwicklung
-
-43
 
 Bildung für Nachhaltige Entwicklung
 Leitidee Nachhaltige Entwicklung
@@ -32813,15 +32864,15 @@ vernetzt sind;
 das heutige Handeln Auswirkungen auf die Zukunft hat;
 Wechselwirkungen bestehen zwischen lokalem und globalem Handeln.
 
-27.06.2018
+GRU
 
 Aargauer Lehrplan Volksschule
 
-GRU
-
-44
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Bildung für Nachhaltige Entwicklung
+
+45
 
 Die Förderung einer Nachhaltigen Entwicklung ist in der Schweizerischen
 Bundesverfassung als Auftrag staatlichen Handelns festgeschrieben.1
@@ -32877,7 +32928,7 @@ hinaus. Die Schule leistet hier einen grundlegenden Beitrag.
 Politik, Demokratie und
 Menschenrechte
 
-GRU
+August 2022
 
 Demokratie und Menschenrechte sind Grundwerte unserer Gesellschaft und bilden
 zusammen mit der Rechtsstaatlichkeit die Leitlinien für die Politik. Die Schülerinnen
@@ -32888,9 +32939,9 @@ politischen Prozessen auseinander, lernen diese zu erkennen, verstehen
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+GRU
 
-45
+46
 
 Grundlagen | Aargauer Lehrplan Volksschule | Bildung für Nachhaltige Entwicklung
 
@@ -32904,9 +32955,6 @@ Sie befassen sich mit dem Verhältnis von Macht und Recht, diskutieren
 grundlegende Werte und Normen und setzen sich mit Konflikten, deren
 Hintergründe sowie möglichen Lösungen auseinander.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Natürliche Umwelt und Ressourcen
-
 Deutsch
 
 D.3.C.1
@@ -32926,24 +32974,22 @@ ERG.3.2
 Musik
 
 MU.2.B.1.i
-
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.10.1
-
 NMG.10.4
 
 NMG.10.5
-
-Räume, Zeiten, Gesellschaften
-
-RZG.2.3.d
-RZG.8.1
 
 RZG.3.3
 RZG.8.2
 
 RZG.5.1.b
+
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.10.1
+Räume, Zeiten, Gesellschaften
+
+Natürliche Umwelt und Ressourcen
+
+RZG.2.3.d
+RZG.8.1
 
 ERG.4.4
 
@@ -32972,11 +33018,6 @@ werden befähigt, eigene Verhaltensweisen bezüglich eines nachhaltigen Umganges
 mit der natürlichen Umwelt und ihren Ressourcen sowie im Hinblick auf eine
 tragbare Zukunft zu reflektieren.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Geschlechter und Gleichstellung
-
-27.06.2018
-
 Bewegung und Sport
 
 BS.5.1.3h
@@ -32985,10 +33026,12 @@ Ethik, Religionen, Gemeinschaft
 
 ERG.4.5
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.2.1
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.2.1
 NMG.5.3.c
+
+Geschlechter und Gleichstellung
+
+GRU
 
 NMG.2.2
 NMG.5.3.f
@@ -33053,9 +33096,9 @@ Medien und untersuchen die Verwendung der Sprache in Geschlechterfragen und in
 
 Aargauer Lehrplan Volksschule
 
-GRU
+August 2022
 
-46
+47
 
 Grundlagen | Aargauer Lehrplan Volksschule | Bildung für Nachhaltige Entwicklung
 
@@ -33063,9 +33106,6 @@ der Kommunikation. Sie setzen sich mit Faktoren und Situationen auseinander, die
 Diskriminierungen und Übergriffe begünstigen, und wissen, wie sie sich dagegen
 wehren können.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Gesundheit
-
 Deutsch
 
 D.5.B.1
@@ -33074,19 +33114,17 @@ Ethik, Religionen, Gemeinschaft
 
 ERG.5.2
 
-ERG.5.3
-
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.1.6
-
-NMG.11.1.d
-
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.1.6
 Natur und Technik
 
-NT.7.3
+Gesundheit
+
+ERG.5.3
+NMG.11.1.d
 
 NMG.6.1.d
+
+NT.7.3
 
 Gesundheit umfasst das physische, psychische und soziale Wohlbefinden des Menschen. Die Schülerinnen und Schüler lernen zunehmend, Mitverantwortung für ihr
 Wohlbefinden und ihre Gesundheit zu übernehmen. Dafür erwerben sie Wissen über
@@ -33098,9 +33136,6 @@ Bewegungsverhalten, Hygiene, sicheres Bewegen im Verkehr, die Einschätzung von
 Gefahren in Bezug auf Naturereignisse und bei der Freizeitgestaltung ebenso wie
 sachgerechte Handhabung von Maschinen und Materialien.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Globale Entwicklung und Frieden
-
 Bewegung und Sport
 
 BS.1.A.1
@@ -33113,20 +33148,20 @@ ERG.1.1
 
 ERG.5.1
 
+Musik
+
+MU.2.C.1.2a MU.2.C.1.2b
+
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.1.2.f
+NMG.4.2.e
+
+Globale Entwicklung und Frieden
+
 BS.4.C.1
 
 BS.5.1
 
 BS.6.C.1
-
-Musik
-
-MU.2.C.1.2a MU.2.C.1.2b
-
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.1.2.f
-NMG.4.2.e
 
 NMG.1.2
 NMG.4.4.2b
@@ -33140,17 +33175,17 @@ NMG.8.5.b
 NMG.4.2.b
 NMG.8.5.g
 
+NT.7.4
+
 Natur und Technik
 
 NT.1.3.a
-
-Textiles und Technisches Gestalten
 
 NT.6.2.b
 
 NT.7.2.c
 
-NT.7.4
+Textiles und Technisches Gestalten
 
 TTG.2.B.1.5a TTG.2.E.1
 
@@ -33173,23 +33208,9 @@ Weltsichten und Weltdeutungen nach und befassen sich mit daraus entstehenden
 Dynamiken wie wirtschaftlichen und politischen Interessenskonflikten, Armut,
 Migrationsbewegungen und kriegerischen Auseinandersetzungen.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Kulturelle Identitäten und
-interkulturelle Verständigung
-
-GRU
-
 Ethik, Religionen, Gemeinschaft
 
 ERG.1.2.d
-
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.7.4
-
-Räume, Zeiten, Gesellschaften
-
-RZG.2.1
 
 ERG.4.5
 
@@ -33198,6 +33219,16 @@ ERG.5.6
 RZG.2.2
 
 RZG.6.3.b
+
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.7.4
+Räume, Zeiten, Gesellschaften
+
+Kulturelle Identitäten und
+interkulturelle Verständigung
+
+August 2022
+
+RZG.2.1
 
 RZG.6.3.c
 
@@ -33211,9 +33242,9 @@ Gemeinsamkeiten und Unterschiede. Die Schülerinnen und Schüler vergleichen
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+GRU
 
-47
+48
 
 Grundlagen | Aargauer Lehrplan Volksschule | Bildung für Nachhaltige Entwicklung
 
@@ -33224,9 +33255,6 @@ und lernen den respektvollen Umgang mit unterschiedlichen Lebensweisen,
 Traditionen und Weltsichten. Sie erwerben Wissen über die kulturelle Vielfalt der
 Schweiz und deren Wandel über die Zeit.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Wirtschaft und Konsum
-
 Bildnerisches Gestalten
 
 BG.3.A.1
@@ -33283,11 +33311,10 @@ MU.1.C.1.f
 
 MU.2.B.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.11.1.d
-
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.11.1.d
 Räume, Zeiten, Gesellschaften
+
+Wirtschaft und Konsum
 
 RZG.5.3.c
 
@@ -33332,11 +33359,9 @@ Thema Ernährung sowohl in Bezug auf gesundheitliche, ökologische und
 ökonomische Aspekte im Lebensalltag wie auch als globale Herausforderung.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
 
-27.06.2018
+GRU
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.6.1
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.6.1
 
 NMG.6.2
 
@@ -33381,11 +33406,11 @@ NMG.6.5
 
 WAH.4.3
 
-GRU
-
-48
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Bildung für Nachhaltige Entwicklung
+
+49
 
 Umsetzung im Unterricht
 Didaktische Prinzipien
@@ -33425,17 +33450,17 @@ Jahresthemen, Themenwochen oder -tage, Epochenunterricht, Projektarbeiten,
 Werkstattunterricht, Lernlandschaften usw. Fächerübergreifendes Lernen kann
 aber auch in jeder anderen Unterrichtsform stattfinden.
 
-GRU
+August 2022
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+GRU
+
+50
 
 Grundlagen | Aargauer Lehrplan Volksschule | Bildung für Nachhaltige Entwicklung
 
 Kriterien der Themenauswahl
-
-49
 
 Für die Auswahl der Unterrichtsthemen ist es sinnvoll, von einer gesellschaftlichen
 Fragestellung, einer Aktualität oder einer Alltagserfahrung der Schülerinnen und
@@ -33454,7 +33479,7 @@ Kann Ungleichheit und Macht thematisiert werden?
 
 Querverweis BNE
 
-27.06.2018
+GRU
 
 Mit dem Querverweis BNE werden Kompetenzen und Kompetenzstufen in den
 Fachbereichslehrplänen markiert, die sich besonders für einen Unterricht unter der
@@ -33463,11 +33488,11 @@ Themen Sicherheit im Verkehr sowie Kultur und Schule gibt es keine Querverweise.
 
 Aargauer Lehrplan Volksschule
 
-GRU
-
-50
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 1. Zyklus
+
+51
 
 Schwerpunkte des 1. Zyklus
 Einleitung
@@ -33528,13 +33553,13 @@ ihre Fähigkeiten einzuschätzen. Ausgehend vom interessegeleiteten Lernen in
 Alltags- und Spielsituationen werden Kinder zunehmend fähig, mit vorgegebenen
 Aufgaben, Aufträgen und fachspezifischer Ausrichtung umzugehen.
 
-GRU
+August 2022
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+GRU
 
-51
+52
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 1. Zyklus
 
@@ -33605,7 +33630,7 @@ Wahrnehmung an.
 
 Überfachliche Kompetenzen
 
-27.06.2018
+GRU
 
 Im 1. Zyklus ist die Verbindung von fachlichen und überfachlichen Kompetenzen und
 deren Förderung - bedingt durch die altersspezifische Nähe von Entwicklung und
@@ -33615,11 +33640,11 @@ Kompetenzen. (Siehe auch Grundlagen, Kapitel Überfachliche Kompetenzen.)
 
 Aargauer Lehrplan Volksschule
 
-GRU
-
-52
+August 2022
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 1. Zyklus
+
+53
 
 Entwicklungsorientierte Zugänge zum Lehrplan
 Entwicklungsorientierung und
@@ -33657,7 +33682,7 @@ Körper, Gesundheit und Motorik (1)
 
 Kinder erleben ihren Körper als Zentrum und entdecken die Welt durch ihr Handeln.
 Vielfältige Bewegungsmöglichkeiten unterstützen ihre gesunde physische und
-psychische Entwicklung. Mädchen und Jungen
+psychische Entwicklung. Mädchen und Jungen ...
 sind aktiv, erproben und üben verschiedene Bewegungsformen;
 verfeinern ihre Bewegungsmöglichkeiten und motorischen Fertigkeiten;
 üben ihre koordinativen Fähigkeiten;
@@ -33668,20 +33693,17 @@ lernen, vorsichtig zu handeln;
 entwickeln Selbstvertrauen und sind mutig;
 beginnen, ihre körperlichen Leistungen mit andern zu messen.
 
-GRU
+August 2022
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+GRU
 
-53
+54
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 1. Zyklus
 
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Wahrnehmung (2)
-
 Bildnerisches Gestalten
 
 BG.2.C.1
@@ -33705,13 +33727,10 @@ Musik
 
 MU.1.B.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.1.2
-
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.1.2
 Textiles und Technisches Gestalten
 
-TTG.2.D.1
+Wahrnehmung (2)
 
 BS.2.A.1
 
@@ -33729,11 +33748,13 @@ NMG.4.1
 
 BS.5.1
 
+TTG.2.D.1
+
 Über die Wahrnehmung treten Kinder mit sich selbst und ihrer Lebenswelt in
 Kontakt. Sie nehmen sich selbst, ihren Körper, die Mitmenschen und die Umwelt
 über die verschiedenen Sinne wahr. Sie sehen, hören, riechen, schmecken und
-spüren. Alle Bereiche sind eng miteinander verknüpft. Die Kinder
-machen sich über die Wahrnehmung von Gegenständen, Situationen, und
+spüren. Alle Bereiche sind eng miteinander verknüpft. Die Kinder ...
+machen sich über die Wahrnehmung von Gegenständen, Situationen und
 Vorgängen mit der Aussenwelt vertraut;
 nehmen ihren Körper in Zeit und Raum und über die Interaktion mit der
 Umwelt wahr;
@@ -33744,9 +33765,6 @@ lernen, Wahrnehmungen zu beschreiben und zu vergleichen;
 fokussieren ihre Aufmerksamkeit und üben das genaue Beobachten;
 bauen durch Erfahrung ein entsprechendes Begriffsfeld auf.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Zeitliche Orientierung (3)
-
 Bildnerisches Gestalten
 
 BG.1.A.1
@@ -33773,25 +33791,25 @@ MU.2.A.1
 
 MU.3.A.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.1.2
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.1.2
 
 NMG.3.3
 
 NMG.4.2
 
-Textiles und Technisches Gestalten
-
 TTG.1.A.1
 
 TTG.2.C.1
+
+Textiles und Technisches Gestalten
+
+Zeitliche Orientierung (3)
 
 Kinder müssen lernen, Zeitdauern abzuschätzen, Zeit zu planen und Zeitressourcen
 zielgerecht einzusetzen, da es keinen angeborenen Zeitsinn gibt und Zeit ein
 soziales Konstrukt ist. Das Erfassen der Zeit ist ein langwieriger und komplexer
 Prozess. Kinder lernen diese durch vielfältige Anregungen kennen und einschätzen:
-Sie
+Sie ...
 klären Zeitbegriffe (z.B. morgen oder vorgestern);
 bilden Reihen und Listen;
 sagen Wochentage und Monate auf;
@@ -33802,9 +33820,6 @@ stellen Zeit grafisch dar (Uhr, Monate, Jahreskreis);
 denken Handlungsabfolgen aus, führen sie durch und reflektieren sie;
 schätzen und messen die Zeitdauer von Handlungen.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Räumliche Orientierung (4)
-
 Bildnerisches Gestalten
 
 BG.3.A.1
@@ -33821,30 +33836,29 @@ Musik
 
 MU.6.A.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.9.1
-
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.9.1
 Textiles und Technisches Gestalten
 
-TTG.3.A.1
+Räumliche Orientierung (4)
 
 NMG.9.3
+
+TTG.3.A.1
 
 Kinder bauen über Erfahrungen eine kognitive Vorstellung ihrer näheren und
 weiteren Umgebung auf, die es ihnen erlaubt, sich zu orientieren. Durch vielfältige
 Erfahrungen in Räumen erwerben Kinder grundlegende Fähigkeiten der
-Orientierung. Mädchen und Jungen
+Orientierung. Mädchen und Jungen ...
 erkunden ihren Lebensraum (Wohnumgebung, Schulhausareal, Schulweg);
 lernen unterschiedliche Nutzungen von Räumen kennen (Innenräume,
 
-27.06.2018
+GRU
 
 Aargauer Lehrplan Volksschule
 
-GRU
+August 2022
 
-54
+55
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 1. Zyklus
 
@@ -33882,9 +33896,7 @@ MU.5.A.1
 
 MU.6.A.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.8.4
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.8.4
 
 NMG.8.5
 
@@ -33896,7 +33908,7 @@ Beziehungen. Sie werden dazu angeregt, ihr Handeln selbst zu initiieren, erhalte
 Gelegenheit zum individuellen und gemeinsamen Spielen und Explorieren und
 tauschen ihre Beobachtungen und Erfahrungen in Gesprächen aus. Im selbst
 initiierten Handeln, im individuellen und gemeinsamen Spielen und Explorieren wie
-auch in Gesprächen
+auch in Gesprächen ...
 erschliessen sich Kinder Zusammenhänge und kausale Gesetzmässigkeiten;
 bauen sie Begriffe und Konzepte auf, die sie im Alltag gebrauchen und
 einsetzen;
@@ -33904,9 +33916,6 @@ reflektieren Kinder ihre Vorstellungen und entwickeln diese weiter, angeregt
 durch Fragen wie Warum ist das so? oder Wozu dient dies?;
 differenzieren sie ihr Weltbild.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Fantasie und Kreativität (6)
-
 Bildnerisches Gestalten
 
 BG.3.B.1
@@ -33941,9 +33950,7 @@ MU.4.C.1
 
 MU.6.B.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.2.2
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.2.2
 NMG.5.2
 
 NMG.3.2
@@ -33953,13 +33960,15 @@ NMG.3.4
 
 NMG.4.3
 
-Textiles und Technisches Gestalten
-
 TTG.1.A.1
 
 TTG.3.A.2
 
 TTG.3.B.2
+
+Textiles und Technisches Gestalten
+
+Fantasie und Kreativität (6)
 
 NMG.4.5
 
@@ -33969,16 +33978,13 @@ diese deuten und in einen Zusammenhang mit ihren Vorstellungen und ihrem
 Wissen stellen. Ein fantasievolles Kind verfügt über eine grosse Vielfalt an inneren
 Bildern und Vorstellungen. Freiraum, Anregung und Unterstützung fordern kreative
 Ausdrucksformen heraus. Besondere Bedeutung hat Kreativität überall dort, wo
-Mädchen und Jungen
+Mädchen und Jungen ...
 frei spielen;
 Darstellungsmöglichkeiten für Erlebtes und Erdachtes ausprobieren;
 sich aktiv und eigenständig mit der Umwelt auseinander setzen;
 wahrgenommene Dinge neu denken und weiterentwickeln;
 ungewohnte Sichtweisen und Lösungen entwickeln.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-GRU
-
 Bildnerisches Gestalten
 
 BG.2.A.1
@@ -33986,6 +33992,8 @@ BG.2.A.1
 Bewegung und Sport
 
 BS.3.B.1
+
+BG.2.A.2
 
 Deutsch
 
@@ -34011,27 +34019,24 @@ MU.3.B.1
 
 MU.4.B.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
+MU.5.A.1
 
-NMG.9.3
+MU.5.B.1
 
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.9.3
 Textiles und Technisches Gestalten
+
+August 2022
 
 TTG.2.A.1
 
 Aargauer Lehrplan Volksschule
 
-BG.2.A.2
-
-MU.5.A.1
-
-MU.5.B.1
-
 TTG.2.B.1
 
-27.06.2018
+GRU
 
-55
+56
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 1. Zyklus
 
@@ -34040,14 +34045,14 @@ Lernen und Reflexion (7)
 Kinder erweitern im Verlaufe ihrer Entwicklung die eigenen Lernmöglichkeiten: Sie
 lassen sich auf unterschiedliche Themen ein, nehmen Anregungen und Aufträge an,
 erforschen, erkunden, üben, beobachten, vergleichen, ordnen, ahmen nach, wenden
-an, prüfen, vermuten interpretieren usw. Vieles davon erfolgt in einer spielerischen
+an, prüfen, vermuten, interpretieren usw. Vieles davon erfolgt in einer spielerischen
 Auseinandersetzung, die sukzessive durch systematische Lernformen ergänzt wird.
 Im 1. Zyklus spielen insbesondere das Lernen durch Beobachten und Nachahmen
 und das Vorzeigen und Nachmachen (Modelllernen) eine zentrale Rolle. Dabei
 lernen Kinder von Erwachsenen und ausgeprägt auch von- und miteinander.
 In der Reflexion werden Handlungen, Bilder, Sprache, Symbole und Gedanken
 aufeinander bezogen, um zu Klärung, Einordnung und Übersicht zu gelangen. Die
-Kinder erweitern ihre reflexiven Fähigkeiten unter anderem dadurch, dass sie
+Kinder erweitern ihre reflexiven Fähigkeiten unter anderem dadurch, dass sie ...
 über sachbezogene und soziale Tätigkeiten und Ziele nachdenken;
 Neues mit Bekanntem vergleichen;
 ihr Tun und Lernen planen und ihre Aufmerksamkeit auf das Erreichen von
@@ -34056,9 +34061,6 @@ ein konkretes Erlebnis bzw. eine Beobachtung zeichnerisch oder sprachlich
 bearbeiten;
 verschiedene Darstellungen eines Lerninhaltes oder Vorgehens besprechen.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-Sprache und Kommunikation (8)
-
 Bildnerisches Gestalten
 
 BG.2.B.1
@@ -34093,22 +34095,22 @@ MU.2.B.1
 
 MU.2.C.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.1.6
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.1.6
 NMG.8.1
 
 NMG.11.2
 
 NMG.3.1
 
-Textiles und Technisches Gestalten
-
 TTG.1.B.1
 
 TTG.2.A.3
 
 TTG.2.E.1
+
+Textiles und Technisches Gestalten
+
+Sprache und Kommunikation (8)
 
 NMG.4.4
 
@@ -34119,7 +34121,7 @@ Erlebnisse, Erfahrungen und Empfindungen in Worte fassen. Die Sprache spielt bei
 der Entwicklung des Denkens, der Gestaltung sozialer Kontakte, bei
 Problemlösungen und beim Erwerb methodischer Kompetenzen und Strategien eine
 fundamentale Rolle. Um sich auszudrücken nutzen Kinder ein sehr breites
-Spektrum an Sprach- und Kommunikationsmitteln. Mädchen und Jungen
+Spektrum an Sprach- und Kommunikationsmitteln. Mädchen und Jungen ...
 sind aufgefordert, sich in einer Grossgruppe zu äussern;
 gestalten vielfältige Sprechanlässe wie Absprachen, Erklärungen und
 Begründungen, Erzählungen, Beschreibungen, Präsentationen, Erlebnisse,
@@ -34127,9 +34129,6 @@ Geschichten und Spielsituationen;
 erweitern ihren Wortschatz und bauen ihre Ausdrucksmöglichkeiten aus;
 finden musikalisch, gestaltend und in Bewegung weitere Ausdrucksformen.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
-
-27.06.2018
-
 Bildnerisches Gestalten
 
 BG.1.A.2
@@ -34156,17 +34155,13 @@ MU.1.C.1
 
 MU.5.C.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.10.2
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.10.2
 
 NMG.11.3
 
 Textiles und Technisches Gestalten
 
-TTG.1.B.2
-
-Aargauer Lehrplan Volksschule
+GRU
 
 BG.1.B.1
 D.3.D.1
@@ -34179,9 +34174,13 @@ NMG.7.2
 
 NMG.8.2
 
-GRU
+TTG.1.B.2
 
-56
+Aargauer Lehrplan Volksschule
+
+August 2022
+
+57
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 1. Zyklus
 
@@ -34193,7 +34192,7 @@ erproben, die Initiative ergreifen, selbstständig Aufgaben lösen, Stärken ent
 und ihre Selbsteinschätzung differenzieren. Zugleich erleben die Kinder das SichEinfügen in eine grössere Gruppe von Gleichaltrigen, erfahren unterschiedliche
 Beziehungen und lernen, diese zu gestalten. Sie lernen, Interessen und Wünsche
 anderer Kinder zu berücksichtigen, zu kooperieren und Konflikte mit und ohne
-Unterstützung zu lösen. Die Kinder
+Unterstützung zu lösen. Die Kinder ...
 entwickeln Vertrauen in ihre Fähigkeiten und Fertigkeiten und können diese
 einschätzen;
 übernehmen zunehmend die Verantwortung für das eigene Handeln;
@@ -34207,7 +34206,7 @@ zu verfolgen;
 erweitern ihre Frustrationstoleranz.
 Beispiele für Bezüge zu den Fachbereichslehrplänen:
 
-GRU
+August 2022
 
 Bildnerisches Gestalten
 
@@ -34235,9 +34234,7 @@ MU.3.A.1
 
 MU.4.A.1
 
-Natur, Mensch, Gesellschaft (1./2.Zyklus)
-
-NMG.10.1
+Natur, Mensch, Gesellschaft (1./2. Zyklus) NMG.10.1
 
 NMG.10.2
 
@@ -34249,11 +34246,11 @@ BS.4.C.1
 
 NMG.10.5
 
-27.06.2018
+GRU
+
+58
 
 Grundlagen | Aargauer Lehrplan Volksschule | Schwerpunkte des 2. und 3. Zyklus
-
-57
 
 Schwerpunkte des 2. und 3. Zyklus
 2. Zyklus
@@ -34309,11 +34306,11 @@ grössere Autonomie an.
 Hinweise, wie im Lehrplan mit den unterschiedlichen Schulstrukturen auf der Sekundarstufe I umgegangen
 wird, sind im Ueberblick zum Lehrplan zu finden.
 
-27.06.2018
+GRU
 
 Aargauer Lehrplan Volksschule
 
-GRU
+August 2022
 
 Sprachen
 
@@ -34520,7 +34517,7 @@ A
 B
 C
 
-27.06.2018
+August 2022
 
 Monologische und dialogische Texte hören und verstehen
 Strategien
@@ -34747,7 +34744,7 @@ Handlungen
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Sprachen | Inhalt
 
@@ -34919,7 +34916,7 @@ A
 B
 C
 
-27.06.2018
+August 2022
 
 Texte lesen und verstehen
 Strategien
@@ -34985,7 +34982,7 @@ Literatur und ästhetische Bildung
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 65
 
@@ -34999,7 +34996,7 @@ aufgeführt. Der Kompetenzaufbau wird pro Sprache separat abgebildet. Die
 gemeinsame Struktur von Deutsch und den Fremdsprachen ermöglicht, gezielt
 Synergien zwischen den Sprachen zu nutzen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -35086,11 +35083,11 @@ sprachliche Entwicklungen wie auch das Verständnis für Sprachsysteme geförder
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
-
-Fachbereichslehrplan | Sprachen | Bedeutung und Zielsetzungen
+August 2022
 
 67
+
+Fachbereichslehrplan | Sprachen | Bedeutung und Zielsetzungen
 
 Sprachen im schulischen Kontext
 Rechtliche Grundlagen und
@@ -35162,7 +35159,7 @@ mehrsprachigen Schülerinnen und Schüler Kompetenzen in ihrer Erstsprache und
 Kenntnisse über ihre Herkunftskultur. Das Angebot des HSK-Unterrichts in der
 Schule wird kantonal geregelt.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -35249,7 +35246,7 @@ Förderung des Sprechflusses wird zurückhaltend korrigiert, für die korrekte
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 69
 
@@ -35313,7 +35310,7 @@ Schülerinnen und Schüler begegnen Kindern mit anderen Sprachen und Kulturen
 und werden dadurch für sprachliche und kulturelle Vielfalt sensibilisiert (siehe auch
 Grundlagen Kapitel Schwerpunkte des 1. Zyklus).
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -35389,7 +35386,7 @@ L
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 71
 
@@ -35460,7 +35457,7 @@ Beginn an, auf eine ergonomische Platzierung der Finger und Hände zu achten. Im
 2. und 3. Zyklus bietet sich die individuelle Schulung mittels geeigneter
 Tastaturschreib-Lernprogramme zum eigenständigen Lernen im Rahmen von
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -35553,7 +35550,7 @@ ins
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 73
 
@@ -35623,7 +35620,7 @@ ungefähr gleich viel Raum ein.
 
 Übersetzen und Interpretieren
 
-27.06.2018
+August 2022
 
 Beim Übersetzen und Interpretieren lateinischer Texte werden der Inhalt und die
 Sprache sowohl im Original als auch in der Übertragung reflektiert. Interpretieren
@@ -35693,7 +35690,7 @@ L
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 75
 
@@ -35717,7 +35714,7 @@ den 3. Zyklus beschrieben.
 Sprachenübergreifende
 gekennzeichnet.
 
-27.06.2018
+August 2022
 
 aufbauende
 
@@ -35754,7 +35751,7 @@ Hinweis auf die Grundkompetenzen (nationale Bildungsstandards) ergänzt.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Sprachen | Strukturelle und inhaltliche Hinweise
 
@@ -35788,7 +35785,7 @@ müssen jedoch alle Kompetenzbereiche berücksichtigt werden.
 Eine leere Stufe am Anfang eines Kompetenzaufbaus bedeutet, dass die Erarbeitung
 der Kompetenz erst nach einer gewissen Stundenzahl erfolgen kann.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -35804,7 +35801,7 @@ D
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 79
 
@@ -35828,7 +35825,7 @@ D.1.A.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Laute, Silben, Stimmen, Geräusche
 und Töne wahrnehmen, einordnen und vergleichen. Sie können ihren
@@ -36019,7 +36016,7 @@ Wichtigste zusammenzufassen (z.B. Bericht, Vortrag, Theaterstück).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 81
 
@@ -36043,7 +36040,7 @@ D.1.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Gesprächen folgen und ihre
 Aufmerksamkeit zeigen.
@@ -36221,7 +36218,7 @@ Hörinteresse reflektieren.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 83
 
@@ -36245,7 +36242,7 @@ D.2.A.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler verfügen über Grundfertigkeiten des
 Lesens. Sie können ihren rezeptiven Wortschatz aktivieren, um das
@@ -36431,7 +36428,7 @@ MI.1.2.a
 
 BG.3.B.1.2a
 
-27.06.2018
+August 2022
 
 85
 
@@ -36441,7 +36438,7 @@ Querverweise
 
 3
 
-27.06.2018
+August 2022
 
 h
 
@@ -36562,7 +36559,7 @@ Aargauer Lehrplan Volksschule
 
 MI.1.2.a
 
-27.06.2018
+August 2022
 
 87
 
@@ -36572,7 +36569,7 @@ Querverweise
 
 3
 
-27.06.2018
+August 2022
 
 h
 
@@ -36683,7 +36680,7 @@ FS2F.2.B.1.d
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 89
 
@@ -36754,7 +36751,7 @@ können der Hochlautung nahe Standardsprache sprechen, wobei diese leicht
 mundartlich und erstsprachlich gefärbt sein kann.
 können ihr Sprechtempo und ihre Stimmführung gezielt variieren.
 
-27.06.2018
+August 2022
 
 Querverweise
 EZ - Körper, Gesundheit und
@@ -36903,7 +36900,7 @@ Präsentation
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 91
 
@@ -36927,10 +36924,10 @@ D.3.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können sich aktiv an einem Dialog
-beteiligen
+beteiligen.
 
 Querverweise
 EZ - Sprache und
@@ -37052,7 +37049,7 @@ Aargauer Lehrplan Volksschule
 
 ERG.5.6.c
 
-27.06.2018
+August 2022
 
 93
 
@@ -37127,7 +37124,7 @@ können über die unterschiedliche Aussagekraft von eigenen Argumenten nachdenke
 
 3
 
-27.06.2018
+August 2022
 
 Querverweise
 EZ - Sprache und
@@ -37248,7 +37245,7 @@ MI - Handhabung
 
 MI - Handhabung
 
-27.06.2018
+August 2022
 
 95
 
@@ -37272,7 +37269,7 @@ D.4.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler kennen vielfältige Textmuster und können
 sie entsprechend ihrem Schreibziel in Bezug auf Struktur, Inhalt,
@@ -37474,7 +37471,7 @@ FS1E.4.B.1.d
 FS2F.4.B.1.d
 BG.1.A.1.c
 
-27.06.2018
+August 2022
 
 97
 
@@ -37558,7 +37555,7 @@ können einzelne Mittel zur Leserführung beim Entwerfen eines längeren Textes
 einsetzen (z.B. Überleitung, Untertitel, Wiederaufnahme).
 können Vorlagen zur Strukturierung und Gestaltung von Texten verwenden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -37668,7 +37665,7 @@ FS1E.4.B.1.b
 FS2F.4.B.1.b
 FS2F.4.B.1.d
 
-27.06.2018
+August 2022
 
 99
 
@@ -37706,7 +37703,7 @@ Die Schülerinnen und Schüler ...
 
 3
 
-27.06.2018
+August 2022
 
 a
 
@@ -37892,7 +37889,7 @@ Aargauer Lehrplan Volksschule
 FS1E.4.B.1.a
 FS2F.4.B.1.a
 
-27.06.2018
+August 2022
 
 101
 
@@ -37956,7 +37953,7 @@ d
 können eigene Vermutungen über das untersuchte Sprachphänomen begründen, indem
 sie die grammatischen Proben und Begriffe zur Begründung nutzen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -38067,7 +38064,7 @@ ERG.4.1.b
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 103
 
@@ -38137,7 +38134,7 @@ können verschiedene Schreibweisen untersuchen (z.B. SMS-Schreibweise: shön vs.
 schön, lg, 4u) und Vor- und Nachteile beschreiben.
 können die Bedeutung von Rechtschreibregeln reflektieren.
 
-27.06.2018
+August 2022
 
 Querverweise
 EZ - Zusammenhänge und
@@ -38214,7 +38211,7 @@ können einfach strukturierte Sätze in einem Verbenfächer darstellen.
 
 e
 
-können Präpositionen mihilfe einer reduzierten Liste benennen.
+können Präpositionen mithilfe einer reduzierten Liste benennen.
 können in typischen Fällen Nominativ, Akkusativ, Dativ und Genitiv mithilfe der
 Ersatzprobe bestimmen.
 können Wörter in Stamm-, Vor- und Nachmorphem zerlegen.
@@ -38250,7 +38247,7 @@ von Sprachstrukturen anwenden.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 105
 
@@ -38281,7 +38278,7 @@ Die Schülerinnen und Schüler ...
 
 3
 
-27.06.2018
+August 2022
 
 a
 
@@ -38418,7 +38415,7 @@ haben und wie er ihnen gefallen hat. Sie beziehen sich dabei auf den Text.
 f
 
 können aufgrund von vorgegebenen literarischen Mustertexten (z.B. Gedicht) oder
-Tetxtanfängen (z.B. Geschichte) eigene Texte schreiben und dabei einzelne Merkmale
+Textanfängen (z.B. Geschichte) eigene Texte schreiben und dabei einzelne Merkmale
 übernehmen.
 
 g
@@ -38446,7 +38443,7 @@ der Geschichte auf sie wirken.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 107
 
@@ -38464,7 +38461,7 @@ D.6.A.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können über literarische Texte und die
 Art, wie sie die Texte lesen, ein literarisches Gespräch führen. Sie
@@ -38635,7 +38632,7 @@ wertschätzen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 109
 
@@ -38660,7 +38657,7 @@ D.6.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler erfahren, erkennen und reflektieren, dass
 literarische Texte in Bezug auf Inhalt, Form und Sprache bewusst
@@ -38759,7 +38756,7 @@ genauer zu erfassen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Englisch 1. Fremdsprache | Kompetenzaufbau
 
@@ -38768,7 +38765,7 @@ Fachbereichslehrplan | Englisch 1. Fremdsprache | Kompetenzaufbau
 Englisch
 1. Fremdsprache
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -38876,7 +38873,7 @@ Gespräche im Kontakt mit Englisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 113
 
@@ -38911,7 +38908,7 @@ c
 
 können über Hörtexte neue Welten entdecken und zu eigenen Vorlieben finden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -39003,7 +39000,7 @@ LAT.5.A.2.b
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 115
 
@@ -39065,7 +39062,7 @@ Person oder zu alltäglichen Situationen verstehen und sinngemäss mündlich auf
 Französisch wiedergeben (z.B. Herkunft, Hobby, Interessen). Voraussetzung ist, dass die
 englischsprechende Person deutlich spricht und bereit ist zu helfen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -39174,7 +39171,7 @@ Kontakt mit Englisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 117
 
@@ -39189,7 +39186,7 @@ FS1E.2.A.2
 2
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können die ästhetische Wirkung von
 Lesetexten entdecken und beschreiben.
@@ -39307,7 +39304,7 @@ Kontext ableiten, internationale Wörter finden).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 119
 
@@ -39357,7 +39354,7 @@ d
 können die Hauptaussagen oder Einzelinformationen aus einfachen, kurzen Texten
 verstehen und sinngemäss schriftlich auf Französisch wiedergeben (z.B. Sachtext, EMail). Voraussetzung ist, dass es sich um vertraute, konkrete Themen handelt.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -39465,7 +39462,7 @@ mit Englisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 121
 
@@ -39555,7 +39552,7 @@ B 1.1
 
 B 1.2
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können zu verschiedenen Themen und in
 unterschiedlichen
@@ -39615,7 +39612,7 @@ Aargauer Lehrplan Volksschule
 
 MU.1.B.1.2e
 
-27.06.2018
+August 2022
 
 123
 
@@ -39637,7 +39634,7 @@ FS1E.3.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Strategien einsetzen und
 reflektieren, um das Sprechen zu steuern. Dabei nutzen sie auch in
@@ -39771,7 +39768,7 @@ Informationen zur Person oder zu alltäglichen Situationen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 125
 
@@ -39835,7 +39832,7 @@ e
 
 können einfache Texte über vertraute Themen zusammenfassen und ihre Meinung dazu
 äussern (z.B. Buch- oder Filmbesprechung).
-können in einfachen zusammenhängenden Themen über ein Ereignis berichten (z.B.
+können in einfachen zusammenhängenden Texten über ein Ereignis berichten (z.B.
 Reisebericht, Experiment, kultureller Anlass).
 können vertraute Themen mit kurzen Texten und Bildern darstellen (z.B. Poster,
 Blogeintrag, Schülerzeitung).
@@ -39856,7 +39853,7 @@ A 2.2
 
 B 1.1
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können verschiedene Texte verfassen
 (Sachtexte, ästhetische Texte, Texte im Schulalltag, im schriftlichen
@@ -39909,7 +39906,7 @@ Raptext, Werbespot).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 127
 
@@ -39931,7 +39928,7 @@ FS1E.4.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die
 Schülerinnen
@@ -40065,7 +40062,7 @@ konkrete Themen handelt.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 129
 
@@ -40161,7 +40158,7 @@ informelle Sprache, Umgangssprache).
 können sprachliche Phänomene in verschiedenen Sprachen vergleichen (z.B. Herkunft
 von Wörtern, Lehnwörter, Internationalismen).
 
-27.06.2018
+August 2022
 
 Querverweise
 NMG.7.2.b
@@ -40286,7 +40283,7 @@ Lernunterstützung
 MI - Recherche und
 Lernunterstützung
 
-27.06.2018
+August 2022
 
 131
 
@@ -40347,7 +40344,7 @@ FS1E.5.C.2
 
 3
 
-27.06.2018
+August 2022
 
 Aussprache-
 
@@ -40456,7 +40453,7 @@ Possessiv- und Reflexivpronomen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 133
 
@@ -40495,7 +40492,7 @@ sprachspezifische Regeln erkennen, reflektieren und für den eigenen Sprachgebra
 einschätzen (z.B. Relativpronomen und Relativsatz, unregelmässige Steigerungsform,
 Konditionalsatz).
 
-27.06.2018
+August 2022
 
 Querverweise
 D.5.C.1
@@ -40598,7 +40595,7 @@ FS3I.5.E.2.b
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 135
 
@@ -40620,7 +40617,7 @@ FS1E.5.F.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler
 reflektieren und planen.
@@ -40745,7 +40742,7 @@ BG.3.A.1.2b
 MU.1.C.1.f
 MU.2.B.1.f
 
-27.06.2018
+August 2022
 
 137
 
@@ -40788,7 +40785,7 @@ reflektieren und ihre Haltungen begründen (z.B. Jugendkultur).
 können aufgrund der erworbenen kulturellen Erfahrungen ihre Haltung gegenüber
 Klischees formulieren und diskutieren.
 
-27.06.2018
+August 2022
 
 Querverweise
 BNE - Kulturelle Identitäten
@@ -40876,7 +40873,7 @@ virtuellen Begegnung).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Französisch 2. Fremdsprache | Kompetenzaufbau
 
@@ -40885,7 +40882,7 @@ Fachbereichslehrplan | Französisch 2. Fremdsprache | Kompetenzaufbau
 Französisch
 2. Fremdsprache
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -40993,7 +40990,7 @@ Gespräche im Kontakt mit Französisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 141
 
@@ -41028,7 +41025,7 @@ c
 
 können über Hörtexte neue Welten entdecken und zu eigenen Vorlieben finden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -41120,7 +41117,7 @@ LAT.5.A.2.b
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 143
 
@@ -41182,7 +41179,7 @@ Person oder zu alltäglichen Situationen verstehen und sinngemäss mündlich auf
 Englisch wiedergeben (z.B. Herkunft, Hobby, Interessen). Voraussetzung ist, dass die
 Französisch sprechende Person deutlich spricht und bereit ist zu helfen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -41286,7 +41283,7 @@ Kontakt mit Französisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 145
 
@@ -41301,7 +41298,7 @@ FS2F.2.A.2
 2
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können die ästhetische Wirkung von
 Lesetexten entdecken und beschreiben.
@@ -41419,7 +41416,7 @@ Kontext ableiten, internationale Wörter finden).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 147
 
@@ -41470,7 +41467,7 @@ können die Hauptaussagen oder Einzelinformationen aus einfachen, kurzen Texten
 verstehen und sinngemäss schriftlich auf Englisch wiedergeben (z.B. Sachtext, E-Mail).
 Voraussetzung ist, dass es sich um vertraute, konkrete Themen handelt.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -41574,7 +41571,7 @@ mit Französisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 149
 
@@ -41664,7 +41661,7 @@ B 1.1
 
 B 1.2
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können zu verschiedenen Themen und in
 unterschiedlichen
@@ -41724,7 +41721,7 @@ Aargauer Lehrplan Volksschule
 
 MU.1.B.1.2e
 
-27.06.2018
+August 2022
 
 151
 
@@ -41746,7 +41743,7 @@ FS2F.3.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Strategien einsetzen und
 reflektieren, um das Sprechen zu steuern. Dabei nutzen sie auch in
@@ -41879,7 +41876,7 @@ Informationen zur Person oder zu alltäglichen Situationen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 153
 
@@ -41964,7 +41961,7 @@ A 2.2
 
 B 1.1
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können verschiedene Texte verfassen
 (Sachtexte, ästhetische Texte, Texte im Schulalltag, im schriftlichen
@@ -42017,7 +42014,7 @@ Raptext, Werbespot).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 155
 
@@ -42039,7 +42036,7 @@ FS2F.4.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die
 Schülerinnen
@@ -42174,7 +42171,7 @@ Themen handelt.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 157
 
@@ -42270,7 +42267,7 @@ informelle Sprache, Umgangssprache).
 können sprachliche Phänomene in verschiedenen Sprachen vergleichen (z.B. Herkunft
 von Wörtern, Lehnwörter, Internationalismen).
 
-27.06.2018
+August 2022
 
 Querverweise
 FS1E.5.A.1
@@ -42394,7 +42391,7 @@ Lernunterstützung
 MI - Recherche und
 Lernunterstützung
 
-27.06.2018
+August 2022
 
 159
 
@@ -42454,7 +42451,7 @@ FS2F.5.C.2
 
 3
 
-27.06.2018
+August 2022
 
 und
 
@@ -42560,7 +42557,7 @@ Possessiv- und Reflexivpronomen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 161
 
@@ -42599,7 +42596,7 @@ sprachspezifische Regeln erkennen, reflektieren und für den eigenen Sprachgebra
 einschätzen (z.B. Relativpronomen und Relativsatz, unregelmässige Steigerungsform,
 Konditionalsatz).
 
-27.06.2018
+August 2022
 
 Querverweise
 D.5.C.1
@@ -42704,7 +42701,7 @@ FS3I.5.E.2.b
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 163
 
@@ -42726,7 +42723,7 @@ FS2F.5.F.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler
 reflektieren und planen.
@@ -42851,7 +42848,7 @@ BG.3.A.1.2b
 MU.1.C.1.f
 MU.2.B.1.f
 
-27.06.2018
+August 2022
 
 165
 
@@ -42895,7 +42892,7 @@ Kulturraum reflektieren und ihre Haltung begründen (z.B. Jugendkultur).
 können aufgrund der erworbenen kulturellen Erfahrungen ihre Haltung gegenüber
 Klischees formulieren und diskutieren.
 
-27.06.2018
+August 2022
 
 Querverweise
 BNE - Kulturelle Identitäten
@@ -42983,7 +42980,7 @@ virtuellen Begegnung).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Italienisch 3. Fremdsprache | Kompetenzaufbau
 
@@ -42992,7 +42989,7 @@ Fachbereichslehrplan | Italienisch 3. Fremdsprache | Kompetenzaufbau
 Italienisch
 3. Fremdsprache
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -43100,7 +43097,7 @@ Aargauer Lehrplan Volksschule
 FS2F.1.A.2.b
 FS1E.1.A.2.b
 
-27.06.2018
+August 2022
 
 169
 
@@ -43120,7 +43117,7 @@ FS3I.1.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Hörstrategien einsetzen und
 reflektieren. Dabei nutzen sie auch in anderen Sprachen aufgebaute
@@ -43225,7 +43222,7 @@ zu helfen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 171
 
@@ -43302,7 +43299,7 @@ FS3I.2.A.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler ...
 a
@@ -43388,7 +43385,7 @@ verschiedene Informationsquellen nutzen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 173
 
@@ -43409,7 +43406,7 @@ FS3I.2.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Inhalte schriftlicher Texte auf
 Italienisch verstehen und sinngemäss ins Deutsche übertragen.
@@ -43512,7 +43509,7 @@ mit Italienisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 175
 
@@ -43597,7 +43594,7 @@ FS3I.3.B.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler ...
 a
@@ -43681,7 +43678,7 @@ korrigieren.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 177
 
@@ -43702,7 +43699,7 @@ FS3I.3.D.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Inhalte aus Gesprächen, Hörtexten
 oder schriftlichen Texte auf Deutsch sinngemäss ins Italienische
@@ -43822,7 +43819,7 @@ Kontakt mit Italienisch sprechenden Personen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 179
 
@@ -43836,7 +43833,7 @@ FS3I.4.A.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können eigene Texte kreativ
 spielerisch gestalten und eine ästhetische Wirkung erzielen.
@@ -43928,7 +43925,7 @@ können einige Fehler, die beim freien Schreiben auftreten, erkennen und korrigi
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 181
 
@@ -43949,7 +43946,7 @@ FS3I.4.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können
 sinngemäss ins Italienische übertragen.
@@ -44047,7 +44044,7 @@ Aargauer Lehrplan Volksschule
 
 LAT.5.A.2.a
 
-27.06.2018
+August 2022
 
 183
 
@@ -44099,7 +44096,7 @@ FS3I.5.B.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler verfügen über einen angemessenen
 Wortschatz, um sich mündlich und schriftlich zu äussern.
@@ -44199,7 +44196,7 @@ erkennen und steuern (z.B. Intonationsfrage, Befehlsformen).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 185
 
@@ -44259,7 +44256,7 @@ FS3I.5.D.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können grammatische Strukturen in Texten
 erkennen und für das Verständnis nutzen sowie beim Sprechen und
@@ -44362,7 +44359,7 @@ FS2F.5.E.2.c
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 187
 
@@ -44382,7 +44379,7 @@ FS3I.5.F.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler
 reflektieren und planen.
@@ -44500,7 +44497,7 @@ ERG.5.5.a
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 189
 
@@ -44520,7 +44517,7 @@ FS3I.6.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können über ihre Haltung gegenüber dem
 italienischsprachigen Kulturraum und gegenüber kultureller Vielfalt
@@ -44612,7 +44609,7 @@ Aargauer Lehrplan Volksschule
 NMG.7.2.g
 RZG.2.2.b
 
-27.06.2018
+August 2022
 
 191
 
@@ -44620,7 +44617,7 @@ Fachbereichslehrplan | Latein | Kompetenzaufbau
 
 Latein
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -44703,7 +44700,7 @@ wiedergeben.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 193
 
@@ -44723,7 +44720,7 @@ LAT.1.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Lesestrategien anwenden und
 reflektieren.
@@ -44817,7 +44814,7 @@ können selbstständig weitere Methoden zur Erschliessung von Texten anwenden.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 195
 
@@ -44839,7 +44836,7 @@ LAT.2.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können
 korrektes und verständliches Deutsch
@@ -44941,7 +44938,7 @@ Fabeln, Theaterstücke).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 197
 
@@ -45009,7 +45006,7 @@ LAT.2.D.2
 
 3
 
-27.06.2018
+August 2022
 
 und
 
@@ -45070,7 +45067,7 @@ Interpretation verwenden.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 199
 
@@ -45144,7 +45141,7 @@ LAT.3.A.3
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler ...
 a
@@ -45203,7 +45200,7 @@ schriftlicher Begleittext).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 201
 
@@ -45265,7 +45262,7 @@ LAT.4.A.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler ...
 a
@@ -45315,7 +45312,7 @@ nachdenken und sich auf Deutsch darüber austauschen (z.B. Komik, Parodie).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 203
 
@@ -45372,7 +45369,7 @@ LAT.5.A.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler ...
 a
@@ -45469,7 +45466,7 @@ in anderen Sprachen anstellen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 205
 
@@ -45525,7 +45522,7 @@ LAT.5.B.2
 
 3
 
-27.06.2018
+August 2022
 
 Querverweise
 FS1E.5.B.2
@@ -45616,7 +45613,7 @@ Aargauer Lehrplan Volksschule
 
 D.5.C.1.e
 
-27.06.2018
+August 2022
 
 207
 
@@ -45649,7 +45646,7 @@ Sklaverei, Naturwissenschaften, Religion).
 
 2a
 
-27.06.2018
+August 2022
 
 kennen einzelne kultur- und wissenschaftsgeschichtliche Errungenschaften der
 römischen Welt und ihre Nachwirkung bis in die Gegenwart (z.B. Ingenieurleistungen
@@ -45737,7 +45734,7 @@ lat. vinitor - dt. Winzer).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 209
 
@@ -45775,7 +45772,7 @@ LAT.6.B.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler reflektieren ihre Gedanken und Gefühle zu
 Inhalten lateinischer Texte.
@@ -45846,7 +45843,7 @@ Lebenswelt setzen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 211
 
@@ -45925,7 +45922,7 @@ LAT.6.D.3
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler ...
 a
@@ -45986,7 +45983,7 @@ Aargauer Lehrplan Volksschule
 
 D.6.C.1.h
 
-27.06.2018
+August 2022
 
 Mathematik
 
@@ -46062,7 +46059,7 @@ A
 B
 C
 
-27.06.2018
+August 2022
 
 Operieren und Benennen
 Erforschen und Argumentieren
@@ -46163,7 +46160,7 @@ MA
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Mathematik | Bedeutung und Zielsetzungen
 
@@ -46217,7 +46214,7 @@ Darstellen und Erforschen und Argumentieren an.
 Interesse an der Mathematik
 entwickeln
 
-27.06.2018
+August 2022
 
 Eigenes Tun und eigene (auch kleine) persönliche Erfolge vermögen Interesse
 auszulösen und regen zum Weiterdenken an. So kann die Arbeit an Zahlenfolgen, an
@@ -46306,7 +46303,7 @@ MA
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 219
 
@@ -46372,7 +46369,7 @@ ihre Erfahrungen untereinander aus. Vielfältige Angebote und Differenzierungen
 tragen den grossen Wissens- und Verstehensunterschieden Rechnung. (Siehe auch
 Grundlagen Kapitel Schwerpunkte des 1. Zyklus.)
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -46425,7 +46422,7 @@ MA
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Mathematik | Strukturelle und inhaltliche Hinweise
 
@@ -46492,7 +46489,7 @@ Zentrale Tätigkeiten:
 Zusammenhänge zum Rechnen nutzen;
 Grundlegende Formeln und Gesetze anwenden (z.B. beim Umformen und
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -46562,7 +46559,7 @@ MA
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Mathematik | Strukturelle und inhaltliche Hinweise
 
@@ -46588,7 +46585,7 @@ und Schülern bearbeitet werden. Die Erweiterungen werden allenfalls in einer
 Aufnahmeprüfung für eine weiterführende Schule verlangt. Aus fachlicher Logik
 stehen sie vor dem Grundanspruch.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -46698,7 +46695,7 @@ verstehen und verwenden die Begriffe reelle Zahlen, irrationale Zahlen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 225
 
@@ -46716,7 +46713,7 @@ MA.1.A.2
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können flexibel zählen, Zahlen nach der
 Grösse ordnen und Ergebnisse überschlagen.
@@ -46891,7 +46888,7 @@ ausführen und mit Zahlen belegen:
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 227
 
@@ -46921,7 +46918,7 @@ MA.1.A.4
 
 3
 
-27.06.2018
+August 2022
 
 Querverweise
 EZ - Zusammenhänge und
@@ -47040,7 +47037,7 @@ können lineare Gleichungssysteme mit 2 Unbekannten lösen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 229
 
@@ -47064,7 +47061,7 @@ MA.1.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Zahl- und Operationsbeziehungen
 sowie arithmetische Muster erforschen und Erkenntnisse austauschen.
@@ -47246,7 +47243,7 @@ können Term- und Äquivalenzumformungen überprüfen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 231
 
@@ -47271,7 +47268,7 @@ Die Schülerinnen und Schüler ...
 
 3
 
-27.06.2018
+August 2022
 
 a
 
@@ -47450,7 +47447,7 @@ konkretisieren.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 233
 
@@ -47462,7 +47459,7 @@ Querverweise
 
 3
 
-27.06.2018
+August 2022
 
 c
 
@@ -47516,9 +47513,9 @@ können arithmetische und algebraische Terme veranschaulichen, insbesondere mit
 Text, Symbolen und Skizzen (z.B. das Produkt zweier Binome, die Summe dreier
 aufeinanderfolgender Zahlen).
 können arithmetische Gesetzmässigkeiten mit Buchstabentermen verallgemeinern (z.B.
-3(4 + 5) = 3 · 4 + 3 · 5 → a(b + c) = ab + ac).
+3(4 + 5) = 3 · 4 + 3 · 5 ? a(b + c) = ab + ac).
 Erweiterung: können arithmetische Strukturen algebraisch formulieren (z.B. die
-Produkte 2 · 3 · 4 / 3 · 4 · 5 / 5 · 6 · 7, ... sind durch 6 teilbar → a(a + 1) · (a + 2) · ⅙ ist
+Produkte 2 · 3 · 4 / 3 · 4 · 5 / 5 · 6 · 7, ... sind durch 6 teilbar ? a(a + 1) · (a + 2) · ? ist
 ganzzahlig).
 
 j
@@ -47648,7 +47645,7 @@ Aargauer Lehrplan Volksschule
 
 NMG.8.4.a
 
-27.06.2018
+August 2022
 
 235
 
@@ -47677,7 +47674,7 @@ MA.2.A.2
 
 3
 
-27.06.2018
+August 2022
 
 Querverweise
 EZ - Räumliche Orientierung
@@ -47700,7 +47697,7 @@ c
 können Figuren in Rastern nachzeichnen, symmetrisch ergänzen bzw. spiegeln und
 Symmetrieachsen einzeichnen.
 können Rechteck, Quadrat, Dreieck, Kreis, Kugel und Würfel zerlegen und
-zusammensetzen (z.B. falten schneiden und aufkleben; Tangramteile).
+zusammensetzen (z.B. falten, schneiden und aufkleben; Tangramteile).
 können Bandornamente beschreiben, fortsetzen und variieren (z.B. Kreis, Dreieck,
 Quadrat, Rechteck, Kreis fortsetzen und Reihenfolge oder Lage variieren).
 
@@ -47846,7 +47843,7 @@ Aargauer Lehrplan Volksschule
 MI - Produktion und
 Präsentation
 
-27.06.2018
+August 2022
 
 237
 
@@ -47870,7 +47867,7 @@ MA.2.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können geometrische Beziehungen,
 insbesondere zwischen Längen, Flächen und Volumen, erforschen,
@@ -48047,7 +48044,7 @@ ganzzahlig sein).
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 239
 
@@ -48071,7 +48068,7 @@ MA.2.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Körper und räumliche Beziehungen
 darstellen.
@@ -48235,7 +48232,7 @@ Aargauer Lehrplan Volksschule
 
 MI.2.2.f
 
-27.06.2018
+August 2022
 
 241
 
@@ -48322,7 +48319,7 @@ Die Schülerinnen und Schüler ...
 1
 
 2
-27.06.2018
+August 2022
 
 a
 
@@ -48395,7 +48392,7 @@ Aargauer Lehrplan Volksschule
 
 NMG.8.5.h
 
-27.06.2018
+August 2022
 
 243
 
@@ -48419,7 +48416,7 @@ MA.3.A.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler verstehen und verwenden Begriffe und
 Symbole zu Grössen, Funktionen, Daten und Zufall.
@@ -48431,7 +48428,7 @@ NMG.9.1
 Die Schülerinnen und Schüler ...
 a
 
-können Gegenstände und Situationen mit lang/kurz (zeitlich und räumlich)
+können Gegenstände und Situationen mit lang/kurz (zeitlich und räumlich),
 schnell/langsam, vorher/nachher, breit/schmal, dick/dünn, gross/klein, schwer/leicht
 beschreiben.
 
@@ -48612,7 +48609,7 @@ NMG.9.1.a
 
 NMG.3.1.f
 
-27.06.2018
+August 2022
 
 245
 
@@ -48660,7 +48657,7 @@ Die Schülerinnen und Schüler ...
 
 3
 
-27.06.2018
+August 2022
 
 a
 
@@ -48749,7 +48746,7 @@ Aargauer Lehrplan Volksschule
 MI - Produktion und
 Präsentation
 
-27.06.2018
+August 2022
 
 247
 
@@ -48773,7 +48770,7 @@ MA.3.B.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können zu Grössenbeziehungen und
 funktionalen Zusammenhängen Fragen formulieren, diese erforschen
@@ -48934,7 +48931,7 @@ Handshakes bei 5 Personen ist analog zu von 5 Personen erhalten 2 einen Fünflib
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 249
 
@@ -48960,7 +48957,7 @@ MA.3.C.1
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Daten zu Statistik, Kombinatorik
 und Wahrscheinlichkeit erheben, ordnen, darstellen, auswerten und
@@ -49022,8 +49019,8 @@ als 5 min, 57 davon mehr als 10 min).
 
 j
 
-können Beziehungen zwischen verschiedenen Grössen datengestützt herstellen
-(z.B. Zusammenhang zwischen Laufstrecke und Sieg im Fussball).
+können Beziehungen zwischen verschiedenen Grössen datengestützt herstellen (z.B.
+Zusammenhang zwischen Laufstrecke und Sieg im Fussball).
 können soziale (z.B. Unfallprävention), wirtschaftliche (z.B. Zins, Rabatt, Leasing) und
 ökologische (z.B. Wasserverbrauch, Entsorgung) Fragestellungen bearbeiten und
 vergleichen Zahlenangaben absolut und relativ.
@@ -49126,7 +49123,7 @@ können Software zur graphischen Darstellung von Funktionen verwenden.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 251
 
@@ -49144,7 +49141,7 @@ MA.3.C.3
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Terme, Formeln, Gleichungen und
 Tabellen mit Sachsituationen konkretisieren.
@@ -49379,7 +49376,7 @@ NT.9
 
 337
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -49515,7 +49512,7 @@ Ich und die Gemeinschaft - Leben und Zusammenleben gestalten
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Zum Fachbereich
 
@@ -49534,7 +49531,7 @@ sind jeweils zuerst Aussagen aufgeführt, die für den gesamten Fachbereich NMG
 und über alle drei Zyklen Gültigkeit haben. Im zweiten Teil der Kapitel folgen dann
 spezifische Hinweise zu den vier inhaltlichen Perspektiven NT, WAH, RZG und ERG.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -49589,7 +49586,7 @@ Kenntnisse und Erkenntnisse.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Bedeutung und Zielsetzungen
 
@@ -49664,7 +49661,7 @@ und Zielkonflikte nach und begründen Entscheidungen zunehmend differenzierter
 und eigenständiger. Dabei erwerben sie Kompetenzen für die verantwortungsvolle
 Mitgestaltung einer gegenwärtigen und zukünftigen Welt für alle.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -49723,7 +49720,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Didaktische Hinweise
 
@@ -49776,7 +49773,7 @@ mit Dingen und Personen erleichtert dabei die Versprachlichung. Die Schülerinne
 und Schüler sollen im Unterricht Gelegenheit erhalten, Beobachtungen und
 Gedanken sprachlich präzis auszudrücken und anderen mitzuteilen. Sprachliche
 und begriffliche Kompetenzen entwickeln sich bei Kindern vom Konkreten zum
-Abstrakten. (Siehe auch Grundlagen, Kapitel Lern- und Unterrichtsverständnis.)
+Abstrakten (Siehe auch Grundlagen, Kapitel Lern- und Unterrichtsverständnis).
 
 Lernumgebungen
 
@@ -49796,7 +49793,7 @@ Umwelt zu entwickeln, zu entwerfen und umzusetzen.
 
 Aufgaben
 
-27.06.2018
+August 2022
 
 Anspruchsvolle, kognitiv aktivierende Aufgaben stellen wichtige Lerngelegenheiten
 dar und berücksichtigen die vier NMG-spezifischen Handlungsaspekte: Die
@@ -49878,7 +49875,7 @@ gefördert. In der Begegnung von Schülerinnen und Schülern mit der Welt sind
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Didaktische Hinweise
 
@@ -49949,7 +49946,7 @@ Natur, Mensch, Gesellschaft verankert und mit Querverweisen gekennzeichnet.
 Diese Kompetenzen und Kompetenzstufen eigenen sich besonders für einen fächerübergreifenden Unterricht unter der Leitidee Nachhaltiger Entwicklung. Die Koordination der Beiträge aus den verschiedenen Fachbereichen und Absprachen
 zwischen den jeweils zuständigen Lehrpersonen wirken sich günstig auf das erfolgreiche Lernen der Schülerinnen und Schüler im Bereich der Nachhaltigen Ent-
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50024,7 +50021,7 @@ reflektiert. (Siehe auch Modullehrplan Medien und Informatik.)
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Didaktische Hinweise
 
@@ -50095,7 +50092,7 @@ Erkenntnisgewinnung historisch eingeordnet und nachvollzogen wird.
 Durch einen expliziten Zugang, der sich dadurch auszeichnet, dass Prozesse
 der Erkenntnisgewinnung diskutiert und reflektiert werden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50160,7 +50157,7 @@ bezahlter Arbeit, mit Formen von Arbeitsteilung und mit technologischen Folgen i
 Arbeitswelten auseinander. Sie erkunden unterschiedliche Arbeitswelten, befragen
 Menschen zu beruflichen Tätigkeiten und dokumentieren und reflektieren die
 Ergebnisse. Über die Auseinandersetzung mit diesen Inhalten erwerben die
-Lernenden Kompetenzen die ihnen helfen, ihre Neigungen, Fähigkeiten und
+Lernenden Kompetenzen, die ihnen helfen, ihre Neigungen, Fähigkeiten und
 Fertigkeiten wahrzunehmen und erste Überlegungen zu der eigenen beruflichen
 Laufbahn anzustellen.
 
@@ -50183,7 +50180,7 @@ Vorstellungen zu Bedürfnissen, Tausch, Eigentum, Arbeit und einer gerechten
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Didaktische Hinweise
 
@@ -50260,7 +50257,7 @@ direkten Umgebung als auch in Medien und entsprechenden gesellschaftlichen
 Diskussionen. Daher sind Lernzugänge, die von Alltagsvorstellungen und
 Lebensweltbezügen ausgehen genauso bedeutend wie die direkte Begegnung mit
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50352,7 +50349,7 @@ wichtig und didaktisch sinnvoll. Schülerinnen und Schüler lernen bei der Arbei
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Didaktische Hinweise
 
@@ -50426,7 +50423,7 @@ Wertkonzepte wie Gerechtigkeit, Freiheit, Solidarität, Menschenwürde ein.
 
 Religionen
 
-27.06.2018
+August 2022
 
 Mit den Religionen begegnen Schülerinnen und Schüler vertrauten und fremden
 Traditionen und Vorstellungen. Religiöse Vielfalt ist in der Gesellschaft nicht nur in
@@ -50514,7 +50511,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Didaktische Hinweise
 
@@ -50533,7 +50530,7 @@ Die Lehrperson moderiert Reflexion und Austausch, vermittelt relevante
 Informationen und beteiligt die Lernenden an Aktivitäten der Klasse und am
 Schulleben.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50581,7 +50578,7 @@ Mittelspalte aufgeführt.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Strukturelle und inhaltliche Hinweise
 
@@ -50596,7 +50593,7 @@ Progressionslogiken. Möglichkeiten sind:
 zunehmende Schwierigkeit und Komplexität des Inhalts beziehungsweise der
 Denk-, Arbeits- oder Handlungsweise: z.B. vom Erkennen und Beschreiben
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50677,11 +50674,11 @@ nützlich sein.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Strukturelle und inhaltliche Hinweise
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50763,7 +50760,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Strukturelle und inhaltliche Hinweise
 
@@ -50841,7 +50838,7 @@ Geschichte, zur Weltgeschichte und zur Politischen Bildung in erster Linie gemä
 dem chronologischen Ordnungsprinzip. Parallel und ergänzend dazu werden
 Vergleiche ermöglicht, die die Gleichzeitigkeit des Ungleichzeitigen als historisches
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50920,7 +50917,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
@@ -50928,7 +50925,7 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Natur, Mensch, Gesellschaft
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -50953,14 +50950,31 @@ FS1E.3.A.1
 Ich bin ich
 NMG.1.1
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können sich als Person mit vielfältigen Merkmalen beschreiben (z.B. äussere
 Merkmale, Familie, Freunde, Hobby) und sich von anderen unterscheiden.
+
+b
+
 können anhand von Beispielen (z.B. in Geschichten) Gefühle und Interessen beschreiben
 und Unterschiede und Gemeinsamkeiten benennen.
+
+c
+
 können ihre Fähigkeiten erkunden und sich selber charakterisieren.
+
+d
+
 können von ihrem bisherigen Leben erzählen und dabei Veränderungen und
 Gleichbleibendes erkennen.
+
+e
+
 können Vorstellungen für ihre Zukunft entwickeln und davon erzählen (z.B. Schulwahl,
 Berufswunsch, Hobbys, Lebensweise).
 Nachfolgende Kompetenzen: ERG.5.1
@@ -50981,32 +50995,54 @@ NMG.1.2
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+NMG
+1
+
+a
+
 können subjektives Wohlbefinden beschreiben und mit Erfahrungen verbinden (z.B.
 Situationen der Freude, Aktivität, Ruhe, Zufriedenheit).
+
+b
+
 können sich vor Gefahren schützen und kennen entsprechende Schutzmassnahmen
 (z.B. im Strassenverkehr, bei Gewalt in der Schule, bei handwerklichen Arbeiten).
 können unangenehme und ungewollte Handlungen an ihrem Körper benennen und sich
 dagegen abgrenzen (z.B. Nein-Sagen, Hilfe holen).
+
+c
+
 können in konkreten Situationen (z.B. aus dem Alltag, aus Geschichten, Filmen) den
 Grad des Wohlbefindens und den Gesundheitszustand von Menschen erkennen.
 kennen Möglichkeiten, Gesundheit zu erhalten und Wohlbefinden zu stärken (z.B.
 Bewegung, Schlaf, Ernährung, Körperpflege, Freundschaften).
+
+d
+
 können sexuelle Übergriffe (z.B. sprachliche Anzüglichkeiten, taxierende Blicke,
 Berührungen, Gesten) und sexuelle Gewalt erkennen, wissen wie sie sich dagegen
 wehren und wo sie Hilfe holen können.
+
+e
+
 kennen präventive Vorkehrungen zur Erhaltung der Gesundheit und können diese
 umsetzen (z.B. Hygienemassnahmen, Körperpflege, Ernährung, Bewegung).
+
+f
+
 können Merkmale von Abhängigkeiten und Sucht beschreiben und Möglichkeiten der
 Prävention erkennen.
-NMG
-1
 
 BNE - Gesundheit
 
 Nachfolgende Kompetenz: NT.7.4, WAH.4.1
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 281
 
@@ -51025,19 +51061,43 @@ NMG.1.3
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können Lebensmittel untersuchen und nach Kriterien ordnen (z.B. nach Geruch, nach
 Geschmack, nach Aussehen, nach Erntezeitpunkt, nach Herkunft).
+
+b
+
 können Ernährungsgewohnheiten beschreiben und kulturelle Eigenheiten entdecken
 und die von anderen Menschen respektieren.
+
+c
+
 können angeleitet eine Mahlzeit zubereiten (z.B. Znüni, Zvieri, einfaches Essen).
+
+d
+
 können in Grundzügen die Bedeutung von Wasser und Nährstoffen für eine
 ausgewogene Ernährung beschreiben.
+
+e
+
 können eigene Vorstellungen zur Ernährung mit Modellen vergleichen sowie die
 Funktion von Modellen im Alltag einordnen (z.B. Ernährungsscheibe,
 Ernährungspyramide).
+
+f
+
 können die Herkunft von ausgewählten Lebensmitteln untersuchen und über den
 Umgang nachdenken (z.B. lokale, saisonale Produkte; sparsamer/verschwenderischer
 Umgang mit Lebensmitteln). Lebensmittelverschwendung, Footprint
+
+g
+
 können Merkmale zum sachgerechten Umgang mit Lebensmitteln beschreiben (z.B.
 Hygiene, Haltbarkeit, Lagerung, Konservierung).
 Nachfolgende Kompetenz: RZG.3.2, WAH.4.2, WAH.4.3, WAH.4.4, WAH.4.5
@@ -51055,21 +51115,39 @@ FS1E.3.A.1
 Aufbau und Funktion des menschlichen Körpers
 NMG.1.4
 
+1
+
+2
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können Körperteile, deren Lage und Funktion beschreiben.
+
+b
+
 können spezifische Eigenschaften ausgewählten Körperteilen zuordnen und die
 Bedeutung erfassen (z.B. Gelenke sind beweglich, Augen sind empfindlich,
 Schädelknochen wirken als Schutz).
+
+c
+
 können Vorgänge und Funktionen im eigenen Körper beobachten und im
 Zusammenhang von Organsystemen beschreiben (z.B. Bewegung-Muskulatur und
 Skelett; Verdauung-Kauapparat und Verdauungsorgane).
+
+d
+
 können Reaktionen im Körper auf Grund von Bau und Funktion einzelner Organe
 erkennen und Folgerungen ableiten (z.B. schwitzen, erröten, Schutz gegen
 Sonnenbrand). Bau und Funktion der Haut
+
+e
+
 können Zusammenhänge zwischen Bau und Funktion des menschlichen Körpers
 erklären. Aufrechter Gang: Skelett, Muskeln; Blutkreislauf: Herz, Venen, Arterien
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -51081,6 +51159,8 @@ NMG
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
+
+f
 
 können Grundlagen für die Gesunderhaltung des Körpers nennen und entsprechend
 handeln. Körperfunktionen: Beweglichkeit, Gleichgewicht, Kraft, Ausdauer
@@ -51096,23 +51176,48 @@ menschlichen Körpers wahrnehmen und verstehen.
 Wachstum und Entwicklung des menschlichen Körpers
 NMG.1.5
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Körperveränderungen messen, beschreiben und zu Wachstum und Entwicklung
 des Menschen einordnen (z.B. grösser werden-stärker werden). Körpergrösse
+
+b
+
 können Unterschiede im Körperbau von Mädchen und Knaben mit angemessenen
 Wörtern benennen.
+
+c
+
 können über die zukünftige Entwicklung zu Frau und Mann sprechen.
+
+d
+
 erhalten die Möglichkeit, Fragen und Unsicherheiten bezüglich Sexualität zu äussern.
+
+e
+
 können Veränderungen des Körpers mit angemessenen Begriffen benennen.
 
 Stimmbruch,
 
 Menstruation
 
+f
+
 verstehen Informationen zu Geschlechtsorganen, Zeugung, Befruchtung, Verhütung,
 Schwangerschaft und Geburt. Bau und Funktion der Geschlechtsorgane
+
+g
+
 können unter Anleitung die Qualität von ausgewählten Informationsquellen zu Sexualität MI.1.2.e
 vergleichen und einschätzen.
+
+h
+
 kennen psychische Veränderungen in der Pubertät (z.B. verstärkte Scham und
 Befangenheit, veränderte Einstellung zum eigenen Körper, erwachendes sexuelles
 Interesse) und wissen, dass diese zur normalen Entwicklung gehören.
@@ -51123,7 +51228,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 283
 
@@ -51141,14 +51246,29 @@ Gleichstellung
 Geschlecht und Rollen
 NMG.1.6
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können anhand von Beispielen Rollenverhalten beschreiben und vergleichen (z.B. Wer
 hat welche Aufgaben und Befugnisse? Wer trägt welche Kleidung? Wer pflegt welche
 Hobbys?).
+
+b
+
 können vielfältige Geschlechterrollen beschreiben (z.B. in Beruf, Familie, Sport) und
 wissen, dass Mädchen/Frauen und Jungen/Männer dieselben Rechte haben.
+
+c
+
 verwenden im Zusammenhang mit Geschlecht und Rollen eine sachliche und
 wertschätzende Sprache.
+
+d
+
 können Geschlechterrollen (z.B. Merkmale, Stereotypen, Verhalten) beschreiben und
 hinterfragen sowie Vorurteile und Klischees in Alltag und Medien erkennen.
 
@@ -51156,7 +51276,7 @@ MI.1.2.e
 
 Nachfolgende Kompetenz: ERG.5.2, ERG.5.3
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -51184,23 +51304,40 @@ Ressourcen
 Tiere, Pflanzen, Lebensräume
 NMG.2.1
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können bildhaft darstellen und erläutern, welche Pflanzen und Tiere in selber
 erkundeten Lebensräumen vorkommen.
+
+b
+
+können Lebewesen ihren typischen Lebensräumen zuordnen (z.B. Wiese: Wildkräuter,
+Gräser, Insekten, Regenwurm, Käfer).
+
+c
+
+können nahegelegene Lebensräume und deren Lebewesen erkunden (z.B. mit
+Massstab, Feldstecher, Lupe, Bestimmungsbuch) und ihre Forschungsresultate
+protokollieren sowie das Zusammenleben beschreiben.
+
+d
+
+können erklären, welche Tiere oder Pflanzen voneinander abhängig sind und
+Vermutungen über Wechselwirkungen zwischen Lebewesen anstellen (z.B. Weiher:
+Amphibien, Reiher, Süsswasserfische, Mücken; Nahrungsketten).
+
+e
+
+können zu Wechselwirkungen in Lebensräumen Informationen sammeln und
+schematisch darstellen (z.B. Nahrungsnetze, Räuber-Beute Beziehung).
 
 MI.1.3.b
 BG.1.A.2.2a
 
-können Lebewesen ihren typischen Lebensräumen zuordnen (z.B. Wiese: Wildkräuter,
-Gräser, Insekten, Regenwurm, Käfer).
-können nahegelegene Lebensräume und deren Lebewesen erkunden (z.B. mit
-Massstab, Feldstecher, Lupe, Bestimmungsbuch) und ihre Forschungsresultate
-protokollieren sowie das Zusammenleben beschreiben.
-können erklären, welche Tiere oder Pflanzen voneinander abhängig sind und
-Vermutungen über Wechselwirkungen zwischen Lebewesen anstellen (z.B. Weiher:
-Amphibien, Reiher, Süsswasserfische, Mücken; Nahrungsketten).
-können zu Wechselwirkungen in Lebensräumen Informationen sammeln und
-schematisch darstellen (z.B. Nahrungsnetze, Räuber-Beute Beziehung).
 Nachfolgende Kompetenz: NT.9.1, NT.9.2, NT.9.3, RZG.3.1
 
 2.
@@ -51220,23 +51357,35 @@ NMG.2.2
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+NMG
+2
+
+a
+
 können Einflüsse von Licht, Wärme, Luft, Wasser, Boden und Steinen auf das Wachstum
 und die Lebensweise von Pflanzen und Tieren an alltagsnahen Beispielen explorieren
 und Ergebnisse dazu darstellen und beschreiben.
+
+b
+
 können Vermutungen anstellen und erkennen, welche Bedeutung Sonne/Licht, Luft,
 Wasser, Boden, Steine für Pflanzen, Tiere und Menschen haben und was sie zum Leben
 brauchen.
+
+c
+
 können an Beispielen in der eigenen Umgebung Anpassungen von Pflanzen und Tieren
 an die natürlichen Grundlagen erkunden und untersuchen, Ergebnisse ordnen sowie
 kommentieren (z.B. Frühblüher, Tiere am und im Wasser, Pflanzen an verschiedenen
 Standorten).
 
-NMG
-2
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 285
 
@@ -51244,17 +51393,27 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+d
+
 können typische Merkmale und das Vorkommen von Gesteinen, Boden, Wasser in der
 eigenen Umgebung erkunden, Vergleiche zwischen ausgewählten Standorten und
 Lebensräumen anstellen und Ergebnisse dokumentieren (z.B. an Gewässern, in einer
 Kiesgrube, im Wald).
+
+e
+
 können Einflüsse von Sonne/Licht, Luft, Wärme, Wasser, Boden auf das Wachstum und
 die Lebensweise von Pflanzen und Tieren untersuchen, Beobachtungen über längere
 Zeit vornehmen, Ergebnisse festhalten und darstellen.
+
+f
+
 können verschiedene Phänomene und Merkmale zu Sonne/Licht, Luft, Wärme, Wasser,
 Boden, Gesteine in Beziehung stellen und strukturieren sowie Erkenntnisse daraus
 erklären und einordnen. Phänomene und Merkmale: Umwandlung, Lichtstrahlung, Wärmestrahlung, Erwärmung und
 Abkühlung, Verdunstung und Kondensation; Wasser und Wasserkreislauf; Aufbau von Bodenschichten
+
+g
 
 können ausgewählten Fragen zu Einflüssen und Zusammenhängen von
 Naturgrundlagen auf die Lebensweise von Tieren, Pflanzen und Menschen nachgehen,
@@ -51273,28 +51432,48 @@ FS1E.2.A.1
 Wachstum, Entwicklung, Fortpflanzung
 NMG.2.3
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können das Wachstum von Pflanzen und Tieren aus der eigenen Umgebung beobachten
 und von ihren Beobachtungen berichten.
+
+b
+
 können Wachstum und Entwicklung bei Pflanzen und Tieren beobachten, zeichnen und
 beschreiben. Entwicklung der Raupe über die Puppe zum Schmetterling; Blüten und Früchte von Pflanzen
+
+c
+
 können bei Tieren Besonderheiten zur Sicherung des Fortbestands erkennen,
 vergleichen und Unterschiede beschreiben (z.B. Entwicklung im Ei-schlüpfen,
 Entwicklung im Beutel, Entwicklung im Tierleib-lebendgebärend).
+
+d
+
 können Informationen zur Bestäubung von Pflanzen erschliessen und darstellen sowie
 Samenkeimung, Wachstum und Verbreitung bei Pflanzen erforschen (z.B.
 Verbreitungsarten: Wind, Tiere, Wasser, Mensch). Staubbeutel, Pollen, Fruchtknoten, Stempel, Narbe,
 Frucht, Samen, Keimung
 
+e
+
 können Informationen zu Wachstum, Entwicklung und Fortpflanzung von Säugetieren
 erschliessen und festhalten (z.B. in Steckbriefen).
+
+f
+
 können die Fortpflanzung, das Wachstum und die Entwicklung von Tieren beobachten
 und beschreiben. Entwicklung der Amphibien von der Kaulquappe zum Frosch; Entwicklung von der Kiemenatmung zur
 Lungenatmung
 
 Nachfolgende Kompetenz: NT.8.2, NT.8.3
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -51316,27 +51495,45 @@ FS1E.2.A.1
 Artenvielfalt und Ordnungssysteme
 NMG.2.4
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können ausgewählte Pflanzen- oder Tiergruppen auf ihre Eigenschaften untersuchen
 sowie Gemeinsamkeiten und Unterschiede beschreiben (z.B. Vögel haben ein Gefieder,
 Reptilien eine Haut aus Hornschuppen).
+
+b
+
 können ausgewählte Zuordnungen von Pflanzen und Tieren mithilfe ihrer Merkmale
 vornehmen. Nadelbäume/Laubbäume; Wildtiere/Nutztiere/ Heimtiere
+
+c
+
 können Gemeinsamkeiten und Unterschiede von Pflanzen und Tieren (z.B. Singvögel,
 Wasservögel, Greifvögel, Eulen; Zugvögel/Standvögel) mit geeigneten Instrumenten
 untersuchen (z.B. Lupe, Feldstecher, Bestimmungsbuch), Vergleiche anstellen sowie
 Informationen dazu suchen und wiedergeben.
+
+d
+
 können Merkmale von Pflanzen und Tieren beschreiben, die diesen erlauben, in einem
 bestimmten Lebensraum zu leben (z.B. Fell des Maulwurfs ist an das Leben in
 Grabgängen angepasst).
+
+e
+
 können Pflanzen, Pilze oder Tiere eigenen Ordnungssystemen zuordnen und die
 verwendeten Kriterien begründen. Kriterien von Ordnungssystemen; Merkmale von Pflanzen: Blattformen,
 Blütenaufbau, Wuchsformen; anatomische Merkmale von Tieren
 
+f
+
 können gebräuchliche Ordnungssysteme nutzen (z.B. krautige/holzige Pflanzen;
 Insekten: Schmetterlinge, Ameisen, Heuschrecken, Libellen, Käfer, Fliegen, Wespen).
-
-Querverweise
 
 5.
 
@@ -51344,28 +51541,39 @@ Die Schülerinnen und Schüler können Vorstellungen zur Geschichte der
 Erde und der Entwicklung von Pflanzen, Tieren und Menschen
 entwickeln.
 
+Querverweise
+
 Erdgeschichte
 NMG.2.5
 
 Die Schülerinnen und Schüler ...
 
+1
+2
+
+NMG
+2
+
+a
+
 können ihre Vorstellungen zur Geschichte der Erde und von Lebewesen nacherzählen
 (z.B. aus Geschichten, Berichten, Bilderbüchern) und in eigene zeitliche Vorstellungen
 einordnen.
 
-MI.1.2.a
+b
 
 können Vermutungen zur Entwicklung und Veränderung von Lebewesen anstellen und
 im Austausch Vorstellungen für sich klären und entwickeln.
 
-NMG
-2
+c
 
 können eigene Vorstellungen zur Geschichte der Erde und von Lebewesen den
 Darlegungen und Darstellungen gegenüberstellen (z.B. in Sachbüchern, in Museen) und
 Erkenntnisse daraus sowie zeitliche Dimensionen dazu beschreiben und erläutern.
 
 MI.1.3.e
+
+d
 
 können reale und fiktionale Darlegungen zur Geschichte der Erde und von Lebewesen
 (z.B. in Sachbüchern, Filmen, Comics) anhand von vorgegebenen Kriterien vergleichen
@@ -51378,7 +51586,9 @@ Lernunterstützung
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+MI.1.2.a
+
+August 2022
 
 287
 
@@ -51386,13 +51596,13 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+e
+
 können Informationen zu Entwicklungen und Veränderungen der Erde und der
 Lebewesen zeitlich einordnen und modellartig Vorstellungen zu zeitlichen Dimensionen
 sowie zu Prozessen strukturieren. Epochen der Erdgeschichte, Entwicklung und Veränderung von Lebewesen
 
-BNE - Natürliche
-Umwelt und
-Ressourcen
+f
 
 können Spuren der Entwicklung der Landschaft und von Lebewesen in der Wohnregion
 erkunden sowie diese räumlich und zeitlich einordnen (z.B. Prozess, Veränderung,
@@ -51403,6 +51613,10 @@ Abfolge).
 Die Schülerinnen und Schüler können Einflüsse des Menschen auf die
 Natur einschätzen und über eine nachhaltige Entwicklung nachdenken.
 
+BNE - Natürliche
+Umwelt und
+Ressourcen
+
 Querverweise
 BNE - Natürliche Umwelt und
 Ressourcen
@@ -51411,35 +51625,61 @@ FS1E.2.A.1
 Beziehungen Natur - Mensch
 NMG.2.6
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können eigene Beziehungen zu Lebensräumen, Pflanzen und Tieren wahrnehmen und
 beschreiben (z.B. Pflege, Umgang, Wertschätzung, Respekt).
+
+b
+
 können künstliche Lebensräume betrachten, beobachten, beschreiben und über eigene
 Erfahrungen und Erlebnisse berichten (z.B. Tiere im Haus, im Zoo).
+
+c
+
 können natürliche Lebensräume mit künstlichen Lebensräumen vergleichen,
 Unterschiede beschreiben und dabei über die Lebenssituation von Pflanzen und Tieren
 nachdenken.
+
+d
+
 können beim Anbau von Pflanzen und bei der Haltung von Heimtieren Aufgaben und
 Mitverantwortung übernehmen (z.B. Tierhaltung und Pflanzenanbau in der Schule).
+
+e
+
 können in Lebensräumen der Wohnregion erkunden und dokumentieren, wie Menschen
 die Lebensweise und die Lebensräume von Pflanzen und Tieren gestalten, nutzen und
 verändern.
+
+f
+
 können eigene Handlungs- und Verhaltensweisen (z.B. im Umgang mit Haustieren, bei
 Freizeitaktivitäten im Wald, am und im Wasser) den Lebensbedürfnissen von Pflanzen
 und Tieren gegenüberstellen und einschätzen.
+
+g
+
 können unterschiedliche Beziehungen und Verhaltensweisen von Menschen zu
 Pflanzen, Tieren und natürlichen Lebensräumen beschreiben und vergleichen und aus
 verschiedenen Perspektiven betrachten.
 können Schutz- und Verhaltensregeln zu Pflanzen und Tieren anwenden. Regeln zum Schutz
 der Tiere, geschützte Pflanzen, Verhalten in Naturschutzgebieten
 
+h
+
+August 2022
+
 können über den Nutzen von Pflanzen und Tieren für die Menschen nachdenken
 (ökonomisch, ästhetisch, für Gesundheit und Wohlbefinden).
 können zu Einflüssen des Menschen auf die Natur mögliche Folgen abschätzen,
 Erkenntnisse dazu ordnen und über eigene Verhaltens- und Handlungsweisen
 nachdenken.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -51465,34 +51705,57 @@ EZ - Lernen und Reflexion (7)
 Bewegungen und Kräfte
 NMG.3.1
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Objekte auf verschiedene Arten in Bewegung bringen und über die Unterschiede
 sprechen (z.B. Spielzeugauto, Schaukel, Ball: rollen, prellen, werfen; Feder aufziehen).
+
+b
+
 können das Phänomen Gleichgewicht ausprobieren, Vermutungen anstellen und diese
 überprüfen (z.B. Wippe im Gleichgewicht halten, sicher stehen beim Balancieren,
 Gleichgewicht und Ungleichgewicht beim Spielen mit Bauklötzen).
+
+c
+
 können Wirkungen von Kräften in Alltagssprache beschreiben (z.B. Objekte bewegen:
 ziehen, anstossen, heben, fallen lassen).
 
 TTG.1.A.1.a
+
+d
 
 können verschiedene Hebelwirkungen ausprobieren und Erfahrungen austauschen
 (z.B. am eigenen Körper, bei einer Wippe, Baumschere, Nussknacker, Zange).
 
 TTG.2.B.1.4b
 
+e
+
 können die Funktionsweise von Hebeln erläutern und im Alltag gezielt anwenden (z.B.
 etwas Schweres anheben, nahe am Körper transportieren).
+
+f
+
 können Zeiten und Strecken messen und darstellen sowie Messgenauigkeiten
 einschätzen (z.B. Streckenmessung: Anzahl Schritte vs. Messband).
 
 MA.3.A.2.f
+
+g
 
 können Geschwindigkeiten bestimmen und vergleichen (z.B. Schnecke, Bach, Velo;
 Vergleich mithilfe von Zeit-Weg-Diagrammen) sowie Geschwindigkeitsänderungen
 beschreiben.
 
 MA.3.A.3.e
+
+h
 
 können das Zusammenspiel von Grösse und Richtung von Kräften erkennen und an
 alltagsnahen Beispielen erläutern (z.B. Ziehen eines schweren Schlittens mit kurzer
@@ -51508,7 +51771,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 289
 
@@ -51527,10 +51790,19 @@ Gesetzmässigkeiten (5)
 Energie und Energieumwandlungen
 NMG.3.2
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Prozesse der Energieumwandlung wahrnehmen und darüber sprechen (z.B. die
 aufgezogene Feder treibt das Spielzeugauto an, die Kugel in der Kügelibahn wird beim
 Hinunterrollen immer schneller, Wasser wird warm/kühlt ab).
+
+b
+
 können Vorkommen und Bedeutung von Energie im Alltag beschreiben (z.B. Nahrung
 liefert uns die Energie, die wir benötigen; ohne elektrische Energie könnten elektrische
 Geräte nicht betrieben werden).
@@ -51539,22 +51811,30 @@ BNE - Natürliche
 Umwelt und
 Ressourcen
 
+c
+
 können verschiedene Energieformen (z.B. Bewegungs-, Lage-, elektrische, thermische,
 chemische Energie) benennen und bestimmten Energieträgern oder Anwendungen im
 Alltag zuordnen (z.B. Wind, Wasser, Sonnenstrahlung, Holz, Erdöl, Nahrung).
 
 TTG.2.B.1.5d
 
+d
+
 können Informationen zu Arten der Bereitstellung und Speicherung von Energie
 erschliessen und verarbeiten (z.B. Photovoltaikanlage, Batterie, Stausee).
 
 TTG.2.B.1.5d
+
+e
 
 können Energiewandler erkennen und deren Wirkung ohne genaue Kenntnis von Bau
 und Funktion erläutern (z.B. Generator wandelt Bewegungsenergie in elektrische
 Energie um).
 
 TTG.2.B.1.5d
+
+f
 
 können energiebewusstes Verhalten beschreiben und dies begründen (z.B. elektrische
 Energie: Lift-Treppe, Heizung-Kleidung, Stand-by vs. Gerät ganz ausgeschaltet).
@@ -51571,12 +51851,22 @@ EZ - Wahrnehmung (2)
 Stoffe und Stoffeigenschaften
 NMG.3.3
 
+1
+
+2
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können Objekte und Stoffe aus der Alltagswelt wahrnehmen und deren Eigenschaften
 beschreiben (z.B. fein, weich, elastisch, kalt, schwer, flüssig, schwimmt, brennt, tönt,
 rollt; gefährlich/ungefährlich).
 
 TTG.2.C.1
+
+b
 
 können Beschaffenheit von Stoffen und Objekten erforschen und beschreiben (z.B. Holz,
 Steine, Kunststoffe) sowie Gefahren hinsichtlich möglicher Verletzungen oder
@@ -51585,17 +51875,19 @@ Sachbeschädigungen erkennen (z.B. Reinigungsmittel, spitziges Werkzeug).
 BNE - Gesundheit
 TTG.2.C.1
 
+c
+
 können Objekte und Stoffe aus der Alltagswelt sammeln und nach Material, Gestalt,
 Beschaffenheit, Farbe und Verwendungszweck ordnen (z.B. Spielzeug, Werkzeug,
 Haushaltgegenstände, Baumaterialien).
 
 TTG.2.C.1
 
+d
+
 können mit Objekten und Stoffen laborieren und ihre Erkenntnisse festhalten (z.B.
 Verhalten gegenüber Magnet, Verhalten im Wasser: schwimmen, sinken;
 Wärmeleitfähigkeit, elektrische Leitfähigkeit).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -51608,16 +51900,21 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+e
+
 können Informationen zu Stoffen erschliessen (z.B. durch eigene Untersuchungen,
 mithilfe von Medien) und können die Ergebnisse dokumentieren (z.B. Steckbriefe zu
 Stoffen: Farbe, Glanz, Härte, Verformungen, Grösse, Leitfähigkeit, Temperatur,
 Aggregatzustand). Stoffeigenschaften
 
-MI.1.2.e
+f
 
 können Eigenschaften von Stoffen mithilfe von Analogien oder einfachen Modellen
 erläutern und veranschaulichen (z.B. Aggregatzustände mit dem Modell der kleinsten
 Teilchen erklären; Magnetisierung mit dem Modell der Elementarmagnete zeigen).
+
+MI.1.2.e
+
 Nachfolgende Kompetenz: NT.2.1, RZG.1.4
 
 4.
@@ -51632,14 +51929,29 @@ Gesetzmässigkeiten (5)
 Stoffbearbeitungen und Stoffveränderungen
 NMG.3.4
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Objekte und Stoffe angeleitet bearbeiten (z.B. Nüsse knacken, mahlen; Farbund Aromastoffe aus Teeblättern lösen).
+
+b
+
 können Objekte und Stoffe bearbeiten oder verändern und über das Verfahren berichten
 (z.B. Fruchtsaft pressen, aus Rahm Butter schlagen, Wachs schmelzen und Kerzen
 ziehen).
+
+c
+
 können nutzbare Stoffe aus dem Boden oder dem Wasser durch einfache
 Trennverfahren gewinnen (z.B. sieben, aufschlämmen, sedimentieren, filtrieren,
 verdunsten).
+
+d
+
 können Stoffveränderungen als Verfahren beschreiben und deren Nutzung im Alltag
 erklären (z.B. brennen, verbrennen, verkohlen; Zucker schmelzen, in Wasser auflösen;
 Beeren zu Konfitüre verarbeiten; Salzwasser auskristallisieren).
@@ -51650,7 +51962,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 291
 
@@ -51681,21 +51993,42 @@ Motorik (1)
 Signale, Sinne, Sinnesleistungen
 NMG.4.1
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können im Alltag gebräuchliche Signale erkennen und deren Bedeutung beschreiben
 (z.B. Sirene der Feuerwehr, Verkehrsampel, Handzeichen).
+
+b
+
 können Sinne, Sinnesorgane und Sinnesleistungen erforschen und Alltagserfahrungen
 beschreiben. Ohr, Hören; Auge, Sehen; Zunge, Schmecken; Nase, Riechen; Haut, Fühlen und Tasten
+
+c
+
 können ausgewählte Signale des Körpers und Reaktionen darauf wahrnehmen,
 einschätzen und entsprechend handeln (z.B. Gänsehaut, frieren, warm anziehen; Gefahr
 erkennen, bremsen, Bremsweg; starke Sonneneinstrahlung, blinzeln, Sonnenbrille
 tragen).
+
+d
+
 können Signale, Reizbarkeit und Reaktionen von Pflanzen und Tieren erkennen (z.B.
 Hinwendung zur Sonne, Reaktion bei Berührung, tarnen, warnen).
+
+e
+
 können Informationen zu Möglichkeiten und Grenzen von Sinnesleistungen erschliessen
 (z.B. Facettenaugen; Geruchssinn und Gehör des Hundes) und Folgen von
 Beeinträchtigungen abschätzen (z.B. schlecht oder gar nicht hören/sehen,
 Gebärdensprache, Brailleschrift).
+
+f
+
 können Besonderheiten, Unterschiede und Zusammenhänge verschiedener
 Sinnesleistungen und Signale beobachten, beschreiben und erklären (z.B.
 Zusammenhänge zwischen riechen, sehen, schmecken; erst sieht man den Blitz, dann
@@ -51714,16 +52047,26 @@ MU.2.A.1
 Akustische Phänomene, Ohr
 NMG.4.2
 
+1
+
+2
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können Schallquellen und akustische Phänomene erkunden und beschreiben (z.B.
 Rauschen des Waldes oder Bachs, Singen der Vögel und Menschen, Küchengeräusche,
 Bau- oder Verkehrslärm, Stille).
+
+b
+
 können Ideen für Schutzmassnahmen gegen laute und anhaltende Geräusche
 entwickeln und deren Wirkung einschätzen (z.B. Kopfhörer, Ohrstöpsel,
 Lärmschutzwände).
 
-BNE - Gesundheit
-MU.2.C.1.2a
+c
 
 können den Zusammenhang zwischen Schwingungen und Tönen erforschen und
 beschreiben (z.B. Luftbewegung mit flackernder Kerze vor schwingender Membran bei
@@ -51731,9 +52074,10 @@ der Lautsprecherbox).
 können Merkmale des Ohrs benennen sowie die jeweiligen Vorgänge und Funktionen
 beschreiben. Ohr: Ohrmuschel, Gehörgang, Trommelfell
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+BNE - Gesundheit
+MU.2.C.1.2a
 
 NMG
 4
@@ -51744,11 +52088,15 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+d
+
 können akustische Phänomene erforschen sowie einfache Gesetzmässigkeiten
 aufzeigen und erklären (z.B. Schallausbreitung: Echo benötigt Zeit; Verstärkung:
 Schalltrichter; Dämmung: Vorhang, Teppich).
 
 MU.4.C.1.d
+
+e
 
 können den Zusammenhang zwischen intensiver Gehörbelastung (Dauer, Lautstärke)
 und Hörschäden herstellen und an konkreten Beispielen im Alltag aufzeigen.
@@ -51770,19 +52118,43 @@ Gesetzmässigkeiten (5)
 Optische Phänomene, Auge
 NMG.4.3
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können verschiedene Lichtquellen unterscheiden und benennen (z.B. Sonne, Lampe,
 Scheinwerfer, Kerze, Feuer).
+
+b
+
 können Phänomene zu Licht und Schatten angeleitet untersuchen, vergleichen und
 beschreiben.
+
+c
+
 können die äusseren Merkmale des Auges benennen und die jeweiligen Vorgänge und
 Funktionen beschreiben. Auge: Augenbraue, Augenlid mit Wimpern, Tränenflüssigkeit, Hornhaut, Bindehaut
+
+d
+
 können Handlupe, Binokularlupe und Feldstecher in verschiedenen Situationen gezielt
 einsetzen und verwenden.
+
+e
+
 können den prinzipiellen Aufbau des Auges beschreiben und ein einfaches Augenmodell
 herstellen (z.B. Lochkamera).
+
+f
+
 können optische Phänomene untersuchen und beschreiben (z.B. Spiegelbilder,
 Lichtbrechung: Übergang Wasser-Luft, Prisma, Abbildungen in der Lochkamera).
+
+g
+
 können optische Phänomene mithilfe des Modells des Lichtstrahls bzw. Lichtbündels
 darstellen. Modell des Lichtstrahls bzw. Lichtbündels
 Nachfolgende Kompetenz: NT.6.2, NT.6.3
@@ -51792,7 +52164,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 293
 
@@ -51812,22 +52184,42 @@ NMG.4.4
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+1a
+
 können über eigene Erlebnisse und Erfahrungen mit unterschiedlichem Wetter
 berichten.
+
+1b
+
 können wahrnehmen und erkennen, welche Bedeutung unterschiedliches Wetter für
 uns und für andere Menschen hat (z.B. für die Arbeit, für Freizeit und Ferien, für die
 Landwirtschaft).
+
+1c
+
 können einfache Wetterphänomene beobachten und unterscheiden und dabei eigene
 Erkenntnisse festhalten und darstellen (z.B. Bewölkung, Wind, Niederschlag).
+
+1d
+
 können Wetterphänomene und typische Merkmale dazu beschreiben, verschiedenen
 Jahreszeiten zuordnen sowie mit eigenen Erfahrungen und Beobachtungen verbinden
 (z.B. Wolken, Wind, Niederschlagsformen, Temperaturveränderungen).
+
+1e
+
 können Beobachtungen, Messungen und Versuche zu Wetterelementen durchführen,
 Ergebnisse ordnen, Messergebnisse in Diagrammen darstellen sowie Sachverhalte
 dazu festhalten und kommentieren. Wetterelemente: Temperatur, Bewölkung, Niederschlag, Wind, Luftdruck
 
 MI - Produktion und
 Präsentation
+
+1f
 
 können Wetterprognosen lesen, Merkmale zu Wetterlagen einordnen und für die
 Planung eigener Vorhaben nutzen (z.B. Freizeit, Schulreise).
@@ -51836,6 +52228,8 @@ Blitzschlag, Hagel, Sturmwinde).
 
 MI - Recherche und
 Lernunterstützung
+
+1g
 
 können ausgewählten Fragen, Merkmalen und einfachen Zusammenhängen zu Wetter
 und Witterung nachgehen, Ergebnisse strukturieren und einordnen sowie Vorstellungen
@@ -51846,23 +52240,38 @@ NMG.4.4
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+2a
+
 können ausgehend von Erzählungen, Berichten und Bildern zu Naturereignissen eigene
 Vorstellungen entwickeln und über eigene Erfahrungen berichten.
+
+2b
+
 können Schutz- und Verhaltensregeln für Kinder bei Naturereignissen erkennen und für
 sich anwenden (z.B. an Gewässern, im Schnee, bei Wetterereignissen wie Gewitter und
 Starkregen).
 
-BNE - Gesundheit
+2c
 
 können Spuren von Naturereignissen in der eigenen Umgebung betrachten und
 erkennen, dazu Vermutungen anstellen, was sich ereignet hat sowie einschätzen, was
 Menschen gefährden und schützen kann.
+
+2d
+
 können eigene Vorstellungen und Erfahrungen mit Informationen und Berichten zu
 Naturereignissen in Verbindung bringen und daraus Merkmale und Prozesse bei
 Naturereignissen erkennen und benennen. Überschwemmungen, Lawinen, Sturmwetter, Veränderungen
+
+BNE - Gesundheit
+
 durch Naturereignisse früher und heute
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -51874,6 +52283,8 @@ NMG
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
+
+2e
 
 können Schutz- und Verhaltensregeln im Zusammenhang mit Naturereignissen
 einordnen, einschätzen und in entsprechenden Situationen anwenden. Verhaltensregeln bei
@@ -51899,21 +52310,44 @@ NMG.4.5
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können eigene Vorstellungen zu Himmel, Himmelskörpern und Weltall beschreiben und
 vergleichen.
+
+b
+
 können Erscheinungen am Tag- und Nachthimmel beobachten, beschreiben, darstellen
 und erklären. Sonnenlauf, Mond, Sterne
+
+c
+
 können Fragen zur Erde als Planet und zu Himmelskörpern bearbeiten und klären,
 Informationen dazu erschliessen sowie Ergebnisse darstellen (z.B. zu Tag- und
 Nachtverteilungen an verschiedenen Orten auf der Erde, zu Phänomenen und
 Eigenschaften von ausgewählten Himmelskörpern und deren Bewegungen).
+
+d
+
 können Beobachtungen zum Tag- und Nachthimmel über längere Zeit vornehmen und
 Ergebnisse dazu ordnen und strukturieren (z.B. Tag und Nacht, Jahreszeiten,
 Mondphasen, auffällige Sterne).
+
+e
+
 können Phänomene zu Erde, Mond, Planeten, Sonne und Sterne auf einfache Modelle
 übertragen und dabei Merkmale und Zusammenhänge zu Bewegungen sowie
 räumlichen und zeitlichen Situationen beschreiben, erklären und verknüpfen. Modelle:
 Bewegungen der Erde, Erde im Sonnensystem, Dimensionen des Universums
+
+f
+
+NMG
+4
 
 können zu ausgewählten Fragen zu Erde, Himmelskörpern und Universum
 Informationen erschliessen, Sachverhalte untersuchen sowie Erkenntnisse
@@ -51921,14 +52355,11 @@ zusammenstellen, ordnen und darstellen (z.B. zu Galaxien, Sternen, Sternbildern,
 Planeten, Kometen, zu Raum und Zeit im Universum, zu bedeutenden Astronominnen
 und Astronomen).
 
-NMG
-4
-
 Aargauer Lehrplan Volksschule
 
 MI.1.3.f
 
-27.06.2018
+August 2022
 
 295
 
@@ -51948,34 +52379,48 @@ Anlagen untersuchen und nachkonstruieren.
 Funktion von Geräten und Anlagen
 NMG.5.1
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können durch Spielen und Ausprobieren entdecken und beschreiben, wie Alltagsgeräte
 technisch aufgebaut sind und funktionieren (z.B. Spielgeräte, einfache Haushaltgeräte
 und Werkzeuge, Schloss und Schlüssel, Regenschirm).
 
-TTG.3.A.2.a
+b
 
 können spielerisch und modellartig technische Geräte und Anlagen nachkonstruieren
 (z.B. Türme, Brücken, Wippe, Balkenwaage) und dabei Vermutungen zu Konstruktion
 und Funktion anstellen sowie reale Beispiele suchen und beschreiben (z.B. auf dem
 Spielplatz, im Schulzimmer, auf dem Schulweg, bei Baustellen).
+
+c
+
 können Alltagsgeräte untersuchen und dabei einfache naturwissenschaftliche und
 technische Prinzipien erkennen und erläutern (z.B. Gleichgewicht bei Wippe,
 Balkenwaage, Stabilität bei Brücken, Türmen, Mauern, Hebel bei Schere, Zange,
 Hammer).
 
-TTG.2.B.1.4b
+d
 
 können zentrale Elemente von Konstruktionen bei Bauten und technischen Geräten und
 Anlagen entdecken, modellartig nachkonstruieren und darstellen (z.B. Winkel-,
 Zickzack- und U-Profile aus Papier und Karton, Umlenkrollen mit Fadenspulen,
 Ausgleichsgewichte bei Barrieren, Zugbrücken, Fallschirm, Heissluftballon).
+
+e
+
 können zu ausgewählten Geräten, Maschinen, Bauten und Anlagen Informationen über
 Konstruktionsweisen von früher und heute erschliessen, Entwicklungen vergleichen
 und einordnen (z.B. mechanischer Antrieb-elektrischer Antrieb, Dampfmaschinemoderner Verbrennungsmotor; Lochkamera-moderner Fotoapparat).
 
 TTG.2.B.1.4c
 TTG.2.B.1.4d
+
+f
 
 können bei technischen Geräten, Bauten und Anlagen naturwissenschaftliche und
 technische Prinzipien erkennen, die Funktionsweisen beschreiben und erklären (z.B.
@@ -51984,11 +52429,15 @@ Konstruktionsweisen bei Fahrrad, Kran, Ruderboot, Barriere). Hebel, Umlenkrolle,
 TTG.2.B.1.4c
 TTG.2.B.1.4d
 
+TTG.3.A.2.a
+
+TTG.2.B.1.4b
+
 Ebene, Gleichgewicht, Stabilität, Bewegung
 
 Nachfolgende Kompetenzen: NT.1.2
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -52013,23 +52462,38 @@ NMG.5.2
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+1a
+
 können die beiden Pole einer Batterie unterscheiden und entsprechend richtig
 einsetzen (z.B. Taschenlampe, batteriebetriebenes Spielzeug).
 
 TTG.2.B.1.5a
+
+1b
 
 können einfache Stromkreise aufbauen und die einzelnen Bestandteile benennen.
 
 TTG.2.B.1.5a
 TTG.2.B.1.5b
 
+1c
+
 können elektrischen Strom als bewegte kleinste Teilchen beschreiben und die Analogie
 zu strömendem Wasser herstellen und erklären.
+
+1d
+
 können verzweigte Stromkreise als Serie- oder Parallelschaltung aufbauen,
 ausprobieren, die Bauteile benennen und an Alltagsgeräten wieder erkennen (z.B. bei
 Spielgeräten, Beleuchtung). Serie- und Parallelschaltung von Stromkreisen
 
 TTG.2.B.1.5c
+
+1e
 
 können Stromkreise schematisch darstellen sowie einfache Schaltpläne lesen und
 umsetzen. Stromkreise
@@ -52037,6 +52501,8 @@ können mithilfe eines einfachen Stromkreises experimentell zeigen, welche Mater
 elektrisch leiten und welche nicht. elektrische Leitfähigkeit
 
 TTG.2.B.1.5c
+
+1f
 
 können untersuchen und darstellen, wie sich Veränderungen in Stromkreisen
 auswirken (z.B. schwächere Batterie, zwei statt ein Lämpchen, in Serie statt parallel).
@@ -52046,18 +52512,34 @@ TTG.2.B.1.5c
 Magnetische Phänomene und technische Anwendungen
 NMG.5.2
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+2a
+
 können verschiedene Magnete und Magnetspielzeuge untersuchen und das Verhalten
 beschreiben: stossen sich ab, ziehen sich an, nichts passiert.
+
+2b
+
 können beschreiben, dass Magnete immer zwei Pole haben, dass sich gleiche Pole
 abstossen und dass sich ungleiche Pole anziehen. Magnet, Magnetpole
+
+2c
+
 können die Wirkung von Magneten auf verschiedene Materialien untersuchen (z.B.
 messen, bei welchem Abstand eine Büroklammer angezogen wird; magnetische
 Türschliesser und Tragkraft von magnetischen Haken prüfen). magnetische Anziehung,
 Abstossung; Wechselwirkung von Magneten untereinander
 
+2d
+
 können einfache Elektromagnete unter Anleitung bauen und anwenden (z.B. Schraube
 mit Draht umwickeln und an Batterie anschliessen). Elektromagnet
+
+2e
+
 können Anwendungen von Magneten und Elektromagneten im Alltag erkennen und
 erklären (z.B. Kompass reagiert auf Magnetfeld der Erde, Induktionskochfeld).
 Nachfolgende Kompetenz: NT.5.2, NT.5.3
@@ -52067,7 +52549,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 297
 
@@ -52086,14 +52568,23 @@ NMG.5.3
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können am Beispiel von Geräten aus ihrer Alltagswelt erzählen, wozu sie uns dienen
 und was sie uns im Alltag erleichtern (z.B. zu Hause, auf Spielplätzen, auf Baustellen).
 
-TTG.3.A.2.a
+b
 
 können vermuten, wie es zu Erfindungen und Entwicklungen von Geräten gekommen ist
 (z.B. Backofen, Mixer, Bügeleisen, Regenschirm, Kugelschreiber, mechanische und
 elektrische Geräte).
+
+c
+
 können die Bedeutung von technischen Entwicklungen von Geräten und Anlagen für das
 Leben im Alltag heute erkennen und einschätzen (z.B. Armbanduhr, elektrische
 Zahnbürste, Geschirrspüler, Seilbahnen, Baumaschinen, Internet).
@@ -52103,21 +52594,33 @@ Umwelt und
 Ressourcen
 TTG.3.A.2.b
 
+d
+
 können Informationen zu Erfinderinnen und Erfindern und ihren technischen
 Entwicklungen erschliessen und darstellen (z.B. Marconi - Radio; Franklin Blitzableiter).
 
 MI.1.3.e
 TTG.3.A.2.b
 
+e
+
 können Phänomene und Dinge in der Natur als Vorbild für technische Entwicklungen
 erkennen, vergleichen und zuordnen (z.B. Bionik: Vogelflügel - Flugzeugflügel, Kletten Klettverschluss, Kälte- und Wärmeschutz bei Pflanzen und Tieren und bei technischen
 Geräten).
+
+f
+
 BNE - Natürliche
 können technische Anwendungen von früher und heute vergleichen, einordnen und
 Umwelt und
 einschätzen, was sich dadurch im Alltag für die Menschen und die Umwelt verändert hat Ressourcen
 (z.B. Beleuchtung, Heizung, Bauen, Verkehr, Kommunikationsmöglichkeiten). Bedeutung TTG.3.A.2.b
+
+TTG.3.A.2.a
+
 technischer Entwicklungen für das Alltagsleben
+
+g
 
 können angeleitet Informationen zur Bedeutung eines für die Naturwissenschaften
 wichtigen Geräts recherchieren und dokumentieren (z.B. Entwicklungen in der Medizin
@@ -52130,7 +52633,7 @@ TTG.3.A.2.b
 
 Nachfolgende Kompetenz: NT.1.1, NT.1.3
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -52159,22 +52662,39 @@ NMG.6.1
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können verschiedene Arbeitsorte in der Umgebung erkunden und über Tätigkeiten,
 typische Arbeitsgeräte, Arbeitskleidung berichten.
+
+b
+
 können Gemeinsamkeiten und Unterschiede von Hausarbeit, Erwerbsarbeit und
 Freiwilligenarbeit beschreiben (z.B. Leistung, Lohn).
+
+c
+
 können Arbeitsteilung angeleitet organisieren sowie über das Resultat und die
 Verteilung der Arbeit nachdenken (z.B. Schulfest, Verkaufsstand).
+
+d
+
 können Arbeiten von Frauen und Männern vergleichen, Unterschiede benennen und
 Überlegungen zur Beseitigung von Ungerechtigkeiten diskutieren (z.B. ungleiche
 Wahlmöglichkeiten und Chancen).
 
-BNE - Geschlechter
-und Gleichstellung
+e
 
 können Arbeitsformen und Arbeitszeitmodelle an ausgewählten Arbeitsplätzen
 erkunden und Unterschiede beschreiben (z.B. Hand-, Kopf-, Maschinenarbeit,
 Dienstleistung bzw. Voll-, Teilzeitarbeit, Arbeit auf Abruf). Arbeit als Tätigkeit, Arbeit als Ergebnis
+
+f
+
 kennen Gründe für Erwerbslosigkeit und mögliche Folgen für den Einzelnen und die
 Familie (z.B. Veränderungen beruflicher Anforderungen).
 
@@ -52182,6 +52702,9 @@ Familie (z.B. Veränderungen beruflicher Anforderungen).
 
 Die Schülerinnen und Schüler können Berufswelten erkunden und Berufe
 nach ausgewählten Kriterien beschreiben.
+
+BNE - Geschlechter
+und Gleichstellung
 
 Querverweise
 BNE - Wirtschaft und Konsum
@@ -52191,27 +52714,44 @@ NMG.6.2
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+NMG
+6
+
+a
+
 können eigene Vorstellungen zu Berufen aus dem familiären und weiteren Umfeld
 beschreiben (z.B. Tätigkeiten) und Berufe benennen.
+
+b
+
 können Informationen zu unterschiedlichen Berufen sammeln und nach Merkmalen
 ordnen (z.B. Arbeitsort, Tätigkeiten, Hilfsmittel, Kleidung, Arbeitsresultate).
+
+c
+
+können eigene Interessen für Berufe beschreiben und sich über Traumberufe sowie
+Rollenbilder austauschen (z.B. Männer- und Frauenberufe).
+
+d
+
+können Frauen und Männer zu ihrer Berufsarbeit befragen und die Bedeutung der
+Berufsarbeit für das familiäre Leben erkennen.
+
+e
+
+können anhand von Kriterien ausgewählte Berufe vergleichen und die Ausbildungswege
+zu diesen Berufen beschreiben (z.B. Tätigkeiten, Anforderungen, Laufbahn,
+Weiterbildung).
+Aargauer Lehrplan Volksschule
 
 MI - Recherche und
 Lernunterstützung
 
-können eigene Interessen für Berufe beschreiben und sich über Traumberufe sowie
-Rollenbilder austauschen (z.B. Männer- und Frauenberufe).
-können Frauen und Männer zu ihrer Berufsarbeit befragen und die Bedeutung der
-Berufsarbeit für das familiäre Leben erkennen.
-können anhand von Kriterien ausgewählte Berufe vergleichen und die Ausbildungswege
-zu diesen Berufen beschreiben (z.B. Tätigkeiten, Anforderungen, Laufbahn,
-Weiterbildung).
-NMG
-6
-
-Aargauer Lehrplan Volksschule
-
-27.06.2018
+August 2022
 
 299
 
@@ -52229,52 +52769,90 @@ NMG.6.3
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 kennen unterschiedliche Rohstoffe und können über deren Bedeutung im Alltag
 nachdenken (z.B. Holz, Wasser, Lehm).
+
+b
+
 können an Beispielen der täglichen Versorgung die Verarbeitung von Rohstoffen zu
 Produkten verfolgen und beschreiben (z.B. Apfel - Apfelsaft, Getreide - Brot, Milch Käse).
+
+c
+
 können Informationen zu Rohstoffen erschliessen und über deren Bedeutung für
 Menschen nachdenken (z.B. Erdöl, Glas, Metalle).
 
-BNE - Natürliche
-Umwelt und
-Ressourcen
+d
 
 können an Beispielen den Produktionsprozess von Gütern beschreiben und darstellen
 (z.B. vom Erdöl zum Legostein). Rohstoffkreislauf, Wertschöpfung
+
+e
+
 können Informationen zum Weg von Gütern sammeln und vergleichen (z.B. Kartoffeln,
 Schokolade, T-Shirt, Handy) sowie Arbeitsprozesse beschreiben.
+
+f
+
 können Produktions- und Dienstleistungsbetriebe der nahen Umgebung erkunden und
 typische Abläufe und Produktionsverfahren dokumentieren (z.B. Warenströme,
 Produktionsverfahren, Aufgaben und Ziele des Betriebes).
-
-Querverweise
 
 4.
 
 Die Schülerinnen und Schüler können Tauschbeziehungen untersuchen
 und einfache wirtschaftliche Regeln erkennen.
 
+BNE - Natürliche
+Umwelt und
+Ressourcen
+
+Querverweise
+
 Rollen und Regeln beim Kaufen, Tauschen, Verkaufen
 NMG.6.4
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+August 2022
+
+a
+
 können Sachen tauschen (z.B. im Spiel, Tauschbörsen), unterschiedliche Interessen von
 Käufern und Verkäufern entdecken sowie Ablauf und Handlungen beim Tausch von
 Waren bzw. Dienstleistungen gegen Geld beschreiben.
+
+b
+
 erkunden Tauschbeziehungen (z.B. auf dem Wochenmarkt, im Supermarkt, im
 Hofladen) und können Regeln und deren Bedeutung erkennen (z.B. Angebot, Nachfrage,
 Ware gegen Geld, Interessenskonflikte, Kooperation der Tauschpartner). Gütermarkt, Geld
+
+c
+
 können Eigenschaften von Tauschmitteln erklären (z.B. begehrt, knapp, portionierbar,
 haltbar, echt) und die Funktion von Geld in Tauschgeschäften erkennen.
+
+d
+
 können Güter verkaufen (z.B. für ein Schulprojekt) und den Prozess nach
 wirtschaftlichen Gesichtspunkten planen, durchführen und reflektieren (z.B. Einkaufs-,
 Materialaufwand, Stückzahlen, Verkaufspreis, Werbung, Gewinnmarge).
+
+e
+
 können an alltäglichen Beispielen untersuchen, wie sich Preise bilden und verändern
 (z.B. grosses Angebot-tiefer Preis, kleines Angebot-hoher Preis).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -52287,19 +52865,27 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+f
+
 kennen das Modell des einfachen Wirtschaftskreislaufes in Grundzügen.
 
 Tausch von Gütern,
 
 Arbeitskraft und Geld zwischen Unternehmen und Haushalten
 
-BNE - Wirtschaft und
-Konsum
+g
 
 können den Handel als Bindeglied zwischen Produktion und Konsum erkennen.
+
+h
+
 können an Beispielen (z.B. Besuch eines Landwirtschafts-Gewerbebetriebes,
 Medienbericht) einfache wirtschaftliche Regeln und Zusammenhänge erkennen (z.B.
 Produktionskosten, Qualität, Verkaufspreis).
+
+BNE - Wirtschaft und
+Konsum
+
 Nachfolgende Kompetenz: WAH.2.1, WAH.2.2, WAH.2.3, WAH.3.1, WAH.3.3
 
 5.
@@ -52315,31 +52901,56 @@ NMG.6.5
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können individuelle Wünsche und Bedürfnisse des eigenen Konsums benennen, ordnen,
 mit andern vergleichen sowie unterschiedliche Ideen entwickeln, wie sie sich Wünsche
 und Bedürfnisse erfüllen können (z.B. Geburtstagswünsche formulieren, Taschengeld
 sparen, Bibliothek und Ludothek nutzen, Vorhandenes anpassen und verwenden, mit
 anderen tauschen).
+
+b
+
 können Preise von Gütern (z.B. Spielsachen) und Dienstleistungen (z.B. Post, Coiffeur,
 Hallenbad) vergleichen.
 
 MA.3.A.1.b
+
+c
 
 können einen einfachen Einkauf planen sowie Nutzen, Kosten und Sparmöglichkeiten
 abwägen. Konflikte zwischen Wünschen, Bedürfnissen und knappen Mitteln
 
 MA.3.A.1.c
 
+d
+
 können an Beispielen den Wandel von Konsumgewohnheiten untersuchen sowie
 Auswirkungen auf den Alltag aufzeigen (z.B. Schulutensilien).
+
+e
+
 können Grundbedürfnisse von Menschen nach Dringlichkeit ordnen und Wünsche von
 überlebenswichtigen Bedürfnissen unterscheiden (z.B. Nahrung, Wohnen versus
 Spielsachen, Ausflüge).
+
+f
+
 können Konsumgüter als Statussymbole und als Zeichen der Zugehörigkeit oder
 Abgrenzung von Gruppen erkennen.
+
+g
+
 können an Beispielen Konsumentscheidungen unter Berücksichtigung der finanziellen
 Möglichkeiten prüfen sowie Alternativen der Bedürfnisdeckung diskutieren (z.B. selber
 herstellen).
+
+h
+
 können an Beispielen die Verteilung von Gütern analysieren und Gründe für die
 Unterschiede erkennen. Wohlstand, Armut
 Nachfolgende Kompetenz: WAH.2.3, WAH.3.1, WAH.3.2, WAH.3.3
@@ -52349,7 +52960,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 301
 
@@ -52373,21 +52984,38 @@ Verständigung
 Verschiedene Lebensweisen
 NMG.7.1
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Alltagswelten (z.B. soziales Umfeld, familiäre Organisation, Leben in der Stadt,
 auf dem Land) von Kindern beschreiben (z.B. in Geschichten, Filmen) und darin
 Vertrautes und Unvertrautes entdecken.
+
+b
+
 können unterschiedliche Merkmale und Lebensweisen von Mädchen/Frauen und
 Jungen/Männern beschreiben (z.B. Sprache, Kultur, Behinderung) und verwenden eine
 wertschätzende Sprache.
+
+c
+
 können wahrnehmen, was Herkunft und Zugehörigkeiten (z.B. Familie, Sprache,
 Vereine, Herkunftsland, Religion) Menschen bedeuten.
+
+d
+
 können ihre Vorstellungen über wenig vertraute Lebensweisen in ihrer Alltagswelt
 anhand von Informationen und eigenen Erkundungen erweitern (z.B. kulturelle
 Merkmale, Gemeinschaftsformen, religiöses Leben).
 
 FS1E.6.C.1.a
 FS2F.6.C.1.a
+
+e
 
 können Stereotypen und Vorurteile über Menschen mit anderen Lebensweisen
 hinterfragen (z.B. auf dem Pausenplatz, in Medien, Politik).
@@ -52415,22 +53043,31 @@ NMG.7.2
 
 Die Schülerinnen und Schüler ...
 
+1
+
+August 2022
+
+a
+
 können über eigene Vorstellungen zu Lebensweisen von Menschen in fernen Gebieten
 der Erde erzählen, austauschen und Unterschiede benennen.
+
+b
+
 können ausgehend von Berichten und Darstellungen über den Alltag von Kindern in
 fernen Gebieten der Erde Merkmale von Lebensweisen (z.B. Wohnen, Arbeiten,
 Zusammenleben) und deren Vielfalt wahrnehmen, beschreiben und einordnen.
 
-FS1E.5.A.1
+c
 
 können zu ausgewählten Themen der Alltagsgestaltung und Lebensweise von
 Menschen in fernen Gebieten der Erde Fragen stellen, angeleitet Informationen
 erschliessen, ordnen und darüber berichten (Wohnen, Sich-Ernähren, Zusammenleben,
 Arbeiten, Unterwegs-Sein).
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+FS1E.5.A.1
 
 NMG
 7
@@ -52441,10 +53078,17 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+2
+
+d
+
 können Merkmale der Lebensweise von Menschen in fernen Gebieten der Erde
 vergleichen, die Vielfalt und Eigenart von Lebensweisen erkennen und einordnen (z.B.
 Lebensweisen in kalten, heissen, trockenen, sehr feuchten Gebieten, am Meer/im
 Gebirge, Stadt/Land).
+
+e
+
 können Informationen und Berichte in Medien zu Lebenssituationen und aktuellen
 Ereignissen in fernen Gebieten der Erde verarbeiten, Fragen stellen und im Austausch
 mit anderen Sachverhalte klären und einordnen.
@@ -52452,6 +53096,8 @@ mit anderen Sachverhalte klären und einordnen.
 FS1E.6.C.1.c
 FS2F.6.C.1.c
 MI.1.2.e
+
+f
 
 können eigene Vorstellungen zu Lebensweisen und Lebensräumen in fernen Gebieten
 der Erde mit Informationen und Darstellungen vergleichen (z.B. in Sachbüchern,
@@ -52464,6 +53110,8 @@ FS1E.6.B.1.a
 FS2F.6.B.1.a
 FS2F.6.C.1.b
 MI.1.3.e
+
+g
 
 können eigene Einschätzungen und Einstellungen zur Lebensweise von und gegenüber
 Bevölkerungsgruppen in fernen Gebieten der Erde bewusst machen, vergleichen und
@@ -52487,44 +53135,69 @@ des Unterwegs-Sein für Mensch und Umwelt abschätzen.
 Mobilität, Verkehr, Transport
 NMG.7.3
 
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 können über Erfahrungen zum Unterwegs-Sein auf Ausflügen und Reisen und beim
 Wechsel von Wohnorten erzählen.
+
+b
+
 können Vermutungen anstellen, wie und warum Güter unseres Alltags zu uns gelangen,
 angeleitet das Unterwegs-Sein von ausgewählten Waren und Nachrichten erkunden und
 Ergebnisse dazu ordnen (z.B. Transportmittel, -wege und -anlagen).
+
+c
+
 können Elemente und Merkmale zum Unterwegs-Sein von Menschen, Gütern und
 Nachrichten benennen, beschreiben und ordnen. Reise- und Transportgründe; Reise- und
 Transportmittel, Transportwege und -anlagen
 
+2
+
+NMG
+7
+
+d
+
 können ausgehend von eigenen Gewohnheiten die Bedeutung des Unterwegs-Seins und
 des Verkehrs für das tägliche Leben beschreiben und einschätzen.
+
+e
+
 können an ausgewählten Beispielen das Unterwegs-Sein von Menschen, Gütern und
 Nachrichten in der Umgebung und über weite Strecken auf der Erde angeleitet
 recherchieren und Ergebnisse ordnen und darstellen.
 
-MI - Recherche und
-Lernunterstützung
+f
 
 können aufgrund von Berichten das Unterwegs-Sein von Menschen nacherzählen (z.B.
 Reisen, Auswanderung, Wohnortwechsel, Flucht), eigene Vorstellungen und
 Erfahrungen dazu beschreiben sowie eigene Unterwegs- und Reisegeschichten
 zusammentragen und dokumentieren.
+
+g
+
 können Vergleiche zur Mobilität und zum Verkehr früher und heute anstellen,
 Veränderungen beschreiben sowie Beispiele von Nutzen und Folgen für die
 Lebensqualität der Menschen und für die Natur einschätzen.
-NMG
-7
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+MI - Recherche und
+Lernunterstützung
+
+August 2022
 
 303
 
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
+
+h
 
 können Ideen und Perspektiven für die Mobilität und für Formen des Unterwegs-Seins
 in der Zukunft entwickeln sowie mögliche Handlungsweisen überdenken und
@@ -52557,36 +53230,60 @@ NMG.7.4
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können ausgehend von Geschichten und Darstellungen in Kinderbüchern und Filmen
 Verbindungen zwischen Menschen in verschiedenen Gebieten der Erde wahrnehmen
 und benennen.
 
-MI.1.2.a
+b
 
 können ausgehend von Alltagssituationen beschreiben, wie und in welcher Form sie mit
 Menschen und Produkten aus fernen Gebieten der Erde in Verbindung stehen (z.B.
 Nahrungsmittel, Spielzeuge, Musik).
+
+c
+
 können beschreiben, welche Fragen und Themen sie zu unserer Welt und zum
 Zusammenleben von Menschen auf der Erde beschäftigen, diesen nachgehen und für
 sich und im Austausch mit anderen klären und einordnen.
+
+d
+
 können sich bewusstmachen, beschreiben und einschätzen, was aus ihrer Sicht für das
 Zusammenleben von Menschen in verschiedenen Gebieten und für die Zukunft auf der
 Erde wichtig ist.
+
+e
+
 können sich mit Fragen zu Unterschieden und Ungleichheiten auf der Erde (z.B. Schule,
 Arbeit von Kindern, Wasserversorgung, Ernährung) auseinandersetzen, Vermutungen
 über Gründe und Ursachen dieser Unterschiede anstellen und sie einschätzen und
 einordnen.
+
+f
+
 setzen sich mit Formen von Begegnungen und Konflikten zwischen
 Bevölkerungsgruppen in verschiedenen Gebieten der Erde in früheren Zeiten und heute
 auseinandersetzen und können Folgen für die Lebensweise der Menschen einschätzen
 (z.B. Entdeckungen, Eroberungen, aktuelle Beispiele).
+
+g
+
 können zu aktuellen Themen über die Situation und die Entwicklung in verschiedenen
 Gebieten der Erde eigene Vorstellungen und Überlegungen darlegen, Fragen stellen
 und Sachverhalte klären (z.B. Entwicklung der Bevölkerung, Armut,
 Nahrungssicherheit).
+
+MI.1.2.a
+
 Nachfolgende Kompetenz: ERG.5.5, RZG.2.1, RZG.2.2, RZG.2.3, RZG.3.2
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -52615,30 +53312,53 @@ NMG.8.1
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können erkennen und beschreiben, was sie in der Wohn- und Schulumgebung vorfinden
 und was ihnen in Räumen bekannt und vertraut ist (z.B. bestimmte Häuser,
 Einkaufsorte, Verkehrsanlagen, für sie wichtige Orte).
+
+b
+
 können Räume in der vertrauten Umgebung erkunden, Objekte in der Natur und in der
 gebauten Umwelt benennen, verorten (z.B. Wälder, Gewässer, Felsgebiete,
 unterschiedliche und typische Bauten und Anlagen in Siedlungen und Naturräumen)
 und Unterschiede in der Gestaltung von Räumen beschreiben.
+
+c
+
 können zusammentragen und ordnen, welche unterschiedlichen Raumelemente (z.B.
 Bauten, Anlagen, Gewässer, Wälder) in der natürlichen und gebauten Umwelt
 vorkommen und deren Anordnung im Raum charakterisieren und dokumentieren (z.B.
 mit Skizzen, Plänen, Fotos).
+
+d
+
 können über eigene Wahrnehmungen, Vorstellungen und Bewertungen zu persönlich
 bedeutsamen Räumen am Wohnort und in der Wohnregion nachdenken, diese
 beschreiben und mit der Einschätzung anderer Kinder vergleichen (z.B. persönlich
 wichtige Orte, schöne Orte, Orte wo ich oft bin, gefährliche Orte, Orte, wo es mir gar
 nicht gefällt).
+
+e
+
 können erkunden, ordnen und dokumentieren, wie in verschiedenen Gebieten der
 näheren und weiteren Umgebung räumliche Merkmale (z.B. Bauten für verschiedene
 Zwecke, Anlagen für Verkehr, Freizeit, Ver- und Entsorgung) miteinander in Beziehung
 stehen und verflochten sind.
+
+f
+
 können Merkmale der natürlichen und gebauten Umwelt in unterschiedlichen Räumen
 charakterisieren und typische Merkmale in verschiedenen Räumen der Schweiz, im
 Jura, im Mittelland und im Alpenraum vergleichen und einordnen. typische Merkmale von
 Räumen in Städten, Agglomerationen, ländlichen Gebieten, Berggebieten
+
+g
 
 können sich mit Beschreibungen und Zuschreibungen zu Räumen und
 Bevölkerungsgruppen in der Wohnregion und in der Schweiz auseinandersetzen, sich
@@ -52651,7 +53371,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 305
 
@@ -52674,18 +53394,36 @@ NMG.8.2
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+a
+
 können über Erfahrungen erzählen, wie sie selber unterschiedliche Räume brauchen
 und nutzen (zum Wohnen, in der Freizeit, zum Einkaufen, zum Unterwegs-Sein).
+
+b
+
 können wahrnehmen, benennen und begründen, in welchen Räumen sie sich gerne
 bzw. nicht gerne aufhalten und was ihnen in ihrem Lebensraum wichtig ist.
+
+c
+
 können anhand von Beispielen in der eigenen Umgebung recherchieren und darlegen,
 wie Menschen unterschiedliche Räume und Raumelemente nutzen (z.B. Bauten,
 Anlagen, Gewässer, Wälder) und was sie den Menschen im Alltag
 ermöglichen. Nutzungsformen: Wohnen, Arbeiten, Einkaufen, Freizeit, Verkehr, Wasserversorgung
+
+d
+
 können zusammentragen und vergleichen, welche Bedeutung verschiedene Räume für
 die Nutzung verschiedener Menschen haben und über ihre eigene Ansprüche an Räume
 nachdenken (am Wohnort, in der Wohnregion, in der Stadt, an Freizeit- und
 Ferienorten).
+
+e
+
 können sich mithilfe von Bildern, Texten, Karten über Unterschiede und die Vielfalt von
 Nutzungsformen der Menschen in verschiedenen Landschaften informieren, diese
 vergleichen und einordnen. Vielfalt von Nutzungsformen in der Stadt, in der Agglomeration, in ländlichen Gebieten,
@@ -52694,12 +53432,14 @@ MI.1.2.e
 
 in Berggebieten, in Tälern, an Seen, in ebenen Gebieten
 
+f
+
+August 2022
+
 können in verschiedenartigen Räumen in der näheren und weiteren Umgebung
 erkunden und recherchieren, welche Nutzungsansprüche verschiedene Menschen
 haben sowie vermuten und einschätzen, welche Nutzungskonflikte dabei entstehen
 können (z.B. Landwirtschaft - Bauen, Wohnen - Verkehr, Freizeit/Tourismus Naturschutz).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -52725,20 +53465,37 @@ NMG.8.3
 
 Die Schülerinnen und Schüler ...
 
+1
+2
+
+a
+
 können Veränderungen in der eigenen Umgebung über einen längeren Zeitraum
 beobachten und dokumentieren (z.B. durch Bauen und Umgestalten im eigenen
 Quartier, an einem vertrauten Ort in der Natur über mehr als eine Jahreszeit hinweg).
+
+b
+
 können wahrnehmen, beschreiben und darüber nachdenken, wie Menschen z.B. durch
 das Wohnen, die Produktion von Nahrungsmitteln, das Unterwegs-Sein, die
 Freizeitgestaltung unsere Umgebung und unseren Lebensraum gestalten und
 verändern.
+
+c
+
 können für die Gestaltung des Lebensraumes eigene Wünsche und Anliegen benennen,
 Ideen und Perspektiven entwickeln und dazu Stellung nehmen (z.B. auf dem
 Schulhausareal, in der Wohnumgebung, Vorhaben zur Sicherheit im Verkehr, zur
 Gestaltung von Freizeiträumen, Schutz von Naturräumen).
+
+d
+
 können ausgehend von Spuren im Raum sowie von Informationen (z.B. Bilder, Berichte,
 Gespräche mit älteren Menschen) Veränderungen in der eigenen Wohnumgebung
 erfassen und Vergleiche zwischen früher und heute anstellen.
+
+e
+
 können über die Auswirkungen von Veränderungen im Raum für die Menschen und die
 Natur nachdenken (z.B. im Verkehr, bei Freizeitanlagen, an Gewässern) und über
 Gestaltungs- und Verhaltensmöglichkeiten in der Zukunft nachdenken. Aargauer Landschaft
@@ -52764,24 +53521,35 @@ NMG.8.4
 
 Die Schülerinnen und Schüler ...
 
-können die Lage und Richtung von Objekten im eigenen Erfahrungsraum beschreiben
-und dabei Orientierungsmuster anwenden (z.B. links/rechts, oben/unten, vorne/hinten).
+1
 
-MA.2.A.1.c
-
-können auf Karten und Plänen der Region, des Wohnortes der Schweiz, der Welt und
-auf dem Globus erkennen und zeigen, welche Orte und Gebiete sie schon kennen und
-diese beschreiben.
-können räumliche Orientierungspunkte verorten und für die eigene Orientierung im
-Raum anwenden (z.B. Himmelsrichtungen, markante Bauten, Anlagen in der
-Umgebung).
+2
 
 NMG
 8
 
+a
+
+können die Lage und Richtung von Objekten im eigenen Erfahrungsraum beschreiben
+und dabei Orientierungsmuster anwenden (z.B. links/rechts, oben/unten, vorne/hinten).
+
+b
+
+können auf Karten und Plänen der Region, des Wohnortes der Schweiz, der Welt und
+auf dem Globus erkennen und zeigen, welche Orte und Gebiete sie schon kennen und
+diese beschreiben.
+
+c
+
+können räumliche Orientierungspunkte verorten und für die eigene Orientierung im
+Raum anwenden (z.B. Himmelsrichtungen, markante Bauten, Anlagen in der
+Umgebung).
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+MA.2.A.1.c
+
+August 2022
 
 307
 
@@ -52789,15 +53557,26 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+d
+
 können Orte und Gebiete auf Karten, Luftbildern und auf dem Globus auffinden (z.B.
 Flüsse, Seen, Gebirge, Orte, wichtige Städte, Verkehrslinien).
+
+e
+
 können räumliche Ordnungsraster charakterisieren und erklären (z.B.
 Grosslandschaften der Schweiz, Lage und Verteilung der Meere und Kontinente,
 Verteilung der Bevölkerung).
+
+f
+
 können räumliche Grössen, Verhältnisse und Dimensionen in Beziehung zueinander
 setzen (z.B. Einordnung von Wohnort, Region, Kanton, Schweiz, Europa, Kontinente,
 Welt; ausgewählte Vorstellungen zu Distanzen und Flächen in der Region, in der
 Schweiz und weltweit).
+
+g
+
 können ausgehend von Informationen zu aktuellen Ereignissen (z.B. Naturereignisse,
 Konflikte zwischen Bevölkerungsgruppen) räumliche Bezüge in Orientierungsmitteln
 auffinden und Informationen zu räumlichen Situationen einordnen.
@@ -52818,13 +53597,26 @@ NMG.8.5
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+August 2022
+
+a
+
 können sich nach Anleitung auf dem Kindergarten- bzw. Schulareal, auf dem Schulweg
 und in der näheren Umgebung bewegen und orientieren sowie begangene Wegverläufe
 beschreiben. Kindergarten- und Schulareal, Schulweg
+
+b
+
 können selbstständig Wege im Wohn- und Schulumfeld zurücklegen, dabei sichere und
 unsichere Stellen erkennen, benennen und Regeln im Verkehr beachten.
 
 BNE - Gesundheit
+
+c
 
 können mithilfe von einfachen Orientierungsmitteln (z.B. Skizzen, Schularealkarten,
 Schatzkarten, Plan mit Bildern und Piktogrammen) Orte im Gelände auffinden sowie
@@ -52833,18 +53625,25 @@ Wohnort beschreiben.
 
 BS.1.A.1.3c
 
+d
+
 können räumliche Situationen (z.B. eigenes Zimmer, Schulzimmer, Spielplatz) mit
 eigenen Skizzen und Plänen darstellen und diese anderen Personen erklären.
+
+e
+
 können in der Umgebung vertraute räumliche Elemente mithilfe von Karten, bzw.
 Objekte im Gelände in Karten auffinden und dabei Darstellungsformen lesen und
 anwenden (z.B. Massstabs- und Richtungsangaben, ausgewählte Signaturen).
 
-27.06.2018
+f
 
 können in einfachen Karten und Modellen räumliche Situationen der natürlichen und
 gebauten Umwelt proportional angemessen darstellen und erklären.
 
 MA.2.C.4.f
+
+g
 
 können mit Velo und öffentlichem Verkehr selbstständig in der Wohnregion unterwegs
 sein und dabei auf die Sicherheit im Verkehr achten und Regeln einhalten.
@@ -52866,6 +53665,8 @@ Querverweise
 NMG
 8
 
+h
+
 können sich mithilfe unterschiedlicher Orientierungsmittel im Raum orientieren (z.B.
 Ortsplan, OL-Karten, topographischen Karten, Verkehrsnetzplan der Region).
 können ausgewählte Orte im Gelände auffinden sowie begangene Wege und
@@ -52876,6 +53677,8 @@ MI - Recherche und
 Lernunterstützung
 BS.1.A.1.3e
 
+i
+
 können unterschiedliche Orientierungsmittel (z.B. Karten, Kompass, GPS) im Gelände
 anwenden und mithilfe von Legenden Angaben aus Orientierungsmitteln herauslesen
 und räumliche Situationen charakterisieren.
@@ -52885,7 +53688,7 @@ Lernunterstützung
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 309
 
@@ -52908,62 +53711,102 @@ MA.3.A.1
 Zeit und Zeitkonzept
 NMG.9.1
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Zeitbegriffe korrekt anwenden (z.B. morgen, heute, gestern) und zeitliche
 Reihen und Listen bilden. Zeitwörter, Wochentage, Monate
 
 MA.3.A.2.a
+
+b
 
 können Zeit grafisch darstellen (z.B. Jahreskreis), markante Punkte im Jahresverlauf
 bezeichnen und die Uhr lesen. Frühling, Sommer, Herbst, Winter, Uhr
 
 MA.3.A.1.b
 
+c
+
 können Handlungsabfolgen denken, durchführen, reflektieren sowie Zeitdauer erleben
 und deren Dauer schätzen.
+
+d
+
 können gleichbleibende und variierende Tagesstrukturen unterscheiden und diese
 vergleichen.
+
+e
+
 können Zeitdauer von Handlungen schätzen, messen und grafisch darstellen.
 
-Zeitstrahl
+f
 
 können eine Entwicklung (z.B. eigene Familie) über drei Generationen auf einem
 Zeitstrahl einordnen.
+
+g
+
 können Epochen der Geschichte auf einem Zeitstrahl einordnen.
+
+Zeitstrahl
 
 Steinzeit, Antike, Mittelalter,
 
 Neuzeit
 
+h
+
 können ausgewählte historische Ereignisse oder Veränderungen auf einem Zeitstrahl
 einordnen (z.B. Erfindung der Schrift, Bundesbrief 1291).
-
-D.2.B.1.g
-
-Querverweise
 
 2.
 
 Die Schülerinnen und Schüler können Dauer und Wandel bei sich sowie
 in der eigenen Lebenswelt und Umgebung erschliessen.
 
+D.2.B.1.g
+
+Querverweise
+
 Dauer und Wandel
 NMG.9.2
 
+1
+
+2
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können die eigene Entwicklung als Kind und die Entwicklung ihrer Familie über drei
 Generationen erzählen (z.B. mit einer Fotoreihe).
+
+b
+
 können alte und moderne Dinge vergleichen. Was ist gleich? Was ist anders? (z.B.
 Werkzeuge, Kleider, Essen). früher/heute, alt/modern
+
+c
+
 können beschreiben, was in der eigenen Entwicklung und der eigenen Familie gleich
 geblieben ist und was sich geändert hat.
+
+d
+
 können historische Bilder aus der Umgebung mit der heutigen Situation vergleichen.
 Was ist gleich? Was ist anders? (z.B. Häuser, Strassen in der eigenen Umgebung).
+
+e
+
 können früher und heute vergleichen. Was ist gleich geblieben? Was hat sich geändert?
 (z.B. kindliche Lebenswelten, Wohnen, Feuer machen in der Altsteinzeit,
 Geschlechterverhältnisse). Altsteinzeit
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -52975,6 +53818,8 @@ NMG
 Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
+
+f
 
 können den Wandel menschlicher Kultur in einer früheren Epoche beschreiben (z.B. von
 der Alt- zur Jungsteinzeit, von der Antike zum Mittelalter). Jungsteinzeit
@@ -52993,34 +53838,53 @@ EZ - Fantasie und Kreativität
 Geschichte als Rekonstruktion von Vergangenheit
 NMG.9.3
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können das Prinzip von Geschichten und ihren typischen Aufbau verstehen (z.B. eine
 Geschichte hat einen Anfang, eine Mitte und einen Schluss; sie besteht aus einer
 Handlung mit verschiedenen Personen). Aufbau einer Geschichte
+
+b
+
 können aus Ruinen oder Bauten Vorstellungen entwickeln, wie diese in der
 Vergangenheit ausgesehen haben (z.B. Burgen, Höhlen, alte Häuser). Ruine
+
+c
+
 können aus Funden und alten Gegenständen (z.B. Objekte in Museen, prähistorische
 Felsmalereien) Vorstellungen über das Leben einer früheren Gesellschaft gewinnen
 (z.B. Steinzeit, Römer, Spätmittelalter). Ausgrabung, Fundstück
+
+d
+
 können sich aus Geschichten, Erzählungen, Bildern ein Bild über eine vergangene
 Kultur machen. Römische Antike im Aargau
 
 MI.1.2.c
+
+e
 
 können sich aus Sachtexten, Karten, Quellen ein differenziertes Bild einer historischen
 Epoche (z.B. die Habsburger) erarbeiten. Sachtext, Karte, Quelle
 
 MI.1.2.e
 
+f
+
 können verstehen, dass man ein historisches Ereignis in unterschiedlicher Weise
 erzählen kann (z.B. Eroberung des Aargaus, Eroberung Amerikas).
-
-Querverweise
 
 4.
 
 Die Schülerinnen und Schüler
 voneinander unterscheiden.
+
+Querverweise
 
 können
 
@@ -53033,27 +53897,43 @@ Geschichten
 Geschichte und Geschichten
 NMG.9.4
 
+1
+2
+
+NMG
+9
+
 Die Schülerinnen und Schüler ...
+a
+
 können fiktive Geschichten von realen Geschichten unterscheiden.
+
+b
+
 können die Absichten von Geschichten erkennen und die Wirkung von Geschichten auf
 sich selber beschreiben.
 
 MI.1.2.b
+
+c
 
 können erklären, aufgrund welcher Merkmale sich fiktive Geschichten von realen
 Geschichten unterscheiden. fiktive/reale Geschichten
 
 D.6.C.1.f
 
+d
+
 können die Absichten von Sagen und Mythen erklären (z.B. Sage von Wilhelm Tell).
+
+e
+
 können Kriterien geleitet Sagen und Mythen von geschichtlichen Darstellungen
 unterscheiden (z.B. Sagen der Schweiz).
-NMG
-9
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 311
 
@@ -53061,11 +53941,13 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+f
+
 können den Gebrauch von Sagen und Mythen in der aktuellen Gegenwart kritisch
 reflektieren und deren Verwendung in der politischen Diskussion erkennen.
 Nachfolgende Kompetenz: RZG.7.1, RZG.7.2, RZG.7.3
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -53078,10 +53960,11 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 NMG.10
 
-1.
-
 Gemeinschaft und Gesellschaft - Zusammenleben gestalten und sich
 engagieren
+
+1.
+
 Die Schülerinnen und Schüler
 Gemeinschaft mitgestalten.
 
@@ -53105,18 +53988,39 @@ PB
 Gemeinschaft und Konflikte
 NMG.10.1
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Erfahrungen von Zusammenleben beschreiben und Möglichkeiten für
 gelungenes Zusammenleben formulieren (z.B. Rücksicht nehmen, miteinander feiern).
+
+b
+
 können in Konflikten angeleitet eigene Bedürfnisse und Befindlichkeiten formulieren
 und jene von anderen wahrnehmen. Gesprächsregeln, Mobbing
+
+c
+
 können Vorschläge für eine faire Konfliktlösung äussern und sich an Abmachungen
 halten. Klassenregeln, Vertrag
+
+d
+
 können gemeinschaftsfördernde Aktivitäten in der Klasse vorschlagen und umsetzen
 sowie Mitverantwortung für das Wohlergehen aller übernehmen (z.B. Ordnung im
 Klassenzimmer, wertschätzender Umgang miteinander).
+
+e
+
 lernen, Konflikte in der Gruppe oder in der Schulklasse fair zu lösen und können
 verschiedene Strategien anwenden (z.B. Schlichtung, Abstimmung, Konsens).
+
+f
+
 können sich in andere Menschen hinein versetzen und deren Gefühle, Bedürfnisse und
 Rechte respektieren und sich für sie einsetzen (z.B. bei Streit, Mobbing).
 Nachfolgende Kompetenz: ERG.5.4, ERG.5.6
@@ -53135,15 +54039,32 @@ soziales Handeln (9)
 Freundschaft
 NMG.10.2
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können von Freundschaft erzählen und Freundschaft sprachlich, zeichenhaft sowie
 handelnd ausdrücken.
+
+b
+
 können Merkmale von Freundschaft beschreiben (z.B. Zuneigung, geteilte Interessen)
 und eigene Erwartungen reflektieren.
+
+c
+
 können Freundschaft auch in Konfliktsituationen und bei gegenläufigen Interessen
 gestalten (z.B. sich versöhnen, verschiedene Interessen berücksichtigen).
+
+d
+
 können Qualitäten von Freundschaft und Liebe beschreiben (z.B. Zuneigung, Vertrauen,
 Gleichberechtigung).
+
+e
+
 setzen sich mit dem Zusammenhang von Freundschaft, Liebe und Sexualität
 auseinander.
 Nachfolgende Kompetenzen: ERG.5.3
@@ -53153,7 +54074,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 313
 
@@ -53176,22 +54097,44 @@ PB
 Öffentliche Institutionen
 NMG.10.3
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Namen für Aufgaben nennen (z.B. Ämtli in der Klasse) und diese der
 entsprechenden Funktion zuordnen.
+
+b
+
 können Ämter und Funktionen in der Gemeinde benennen und unterscheiden (z.B.
 Polizist/in, Feuerwehrmann/frau, Förster/in, Gemeinderat/rätin).
+
+c
+
 können öffentliche Institutionen und Einrichtungen in der Gemeinde benennen und
 deren Funktion verstehen (z.B. Spital, Schule, Feuerwehr, Abfallentsorgung, Gericht).
+
+d
+
 können den Unterschied zwischen privater und öffentlicher Sphäre beschreiben (z.B.
 Unterschied zwischen Regeln in der Familie und Gesetzen wie ein Fahrverbot). öffentliche
 und private Sphäre
 
+e
+
 können zuständige Stellen für Fragen und Anliegen identifizieren (z.B. die Lehrperson,
 die Schulleitung, der/die Schulhauswart/-in, die Gemeindebehörde).
+
+f
+
 können ausgewählte Aufgaben einer Gemeinde den Ressorts einer Gemeinde zuordnen
 und deren Zusammenspiel erklären (z.B. Schneeräumung, Wasserversorgung). Ressort,
 Gemeinde
+
+g
 
 können das Zusammenwirken von verschiedenen Teilbereichen des Staates an einem
 Beispiel erklären (z.B. Polizei und Gericht).
@@ -53212,26 +54155,42 @@ PB
 Macht und Recht
 NMG.10.4
 
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 können Prinzipien der Entscheidungsfindung beispielhaft verstehen und in der Klasse
 anwenden (z.B. Los, Einstimmigkeit, Autorität, Delegation, Schlichtung). Mehrheit,
 Schiedsrichter
 
+b
+
 können verantwortungsvoll über andere bestimmen (z.B. Chef/in sein) und sich im Team
 an Anweisungen halten.
+
+c
+
 können anhand von exemplarischen Situationen (z.B. aus Geschichten, aus Märchen,
 aus dem Alltag) erkennen, wer Macht ausübt und wie Machtmissbrauch begegnet
 wird. Macht
+
+d
+
 können Sanktionen in Zusammenhang mit vorher bekannten Regeln bringen.
 
 Prinzip:
 
 Strafe für eine Übertretung soll vorher bekannt sein
 
+2
+
+August 2022
+
+e
+
 können über Sanktionen bei Regelverletzungen hinsichtlich ihrer Verhältnismässigkeit
 nachdenken. Prinzip der Verhältnismässigkeit
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -53244,13 +54203,24 @@ Fachbereichslehrplan | Natur, Mensch, Gesellschaft | Kompetenzaufbau
 
 Querverweise
 
+f
+
 können die Verteilung von Macht an einem geschichtlichen Beispiel erklären (z.B. Altes
 Ägypten, Römisches Imperium, Zunftverfassung) und Modelle von Macht
 unterscheiden. Monarchie, Demokratie
+
+g
+
 können erkennen, welche Bedeutung der Bundesbrief von 1291 für das Recht und die
 Machtverteilung in jener Zeit hatte.
+
+h
+
 können das Entstehen von staatlichen Strukturen an einem Beispiel
 nachvollziehen. Eidgenossenschaft im 13.-15. Jahrhundert
+
+i
+
 können das Ineinandergreifen von Wirtschaft, Politik und Recht an einem Beispiel
 erkennen (z.B. Alte Eidgenossenschaft und Alpenpässe).
 Nachfolgende Kompetenz: RZG.5.1, RZG.8.1, RZG.8.2, RZG.8.3
@@ -53270,15 +54240,31 @@ PB
 Politische Handlungskompetenz
 NMG.10.5
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können sich für die eigenen Interessen einsetzen und die Möglichkeiten zur aktiven
 Mitsprache wahrnehmen (z.B. im Morgenkreis, im Klassenrat).
+
+b
+
 können sich stellvertretend für die Interessen anderer einsetzen (z.B. im
 Schülerrat). Prinzip der Delegation
+
+c
+
 können politische Prozesse an einem aktuellen Beispiel nachvollziehen.
+
+d
+
 können an einem politischen Prozess aus der Schule oder Gemeinde die Phasen und die
 Möglichkeiten der Mitwirkung erkennen. Problemdefinition, Meinungsbildung, Lösungssuche, Entscheid,
 Bewertung
+
+e
 
 können Rechte und Pflichten von Individuen in unserer Gesellschaft nennen.
 
@@ -53293,7 +54279,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 315
 
@@ -53314,13 +54300,29 @@ Menschliche Grunderfahrungen
 NMG.11.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können in Geschichten und Berichten menschliche Grunderfahrungen entdecken (z.B.
 Gelingen, Scheitern, Angst, Geborgenheit), haben die Gelegenheit über vergleichbare
 Erfahrungen zu berichten und dazu Fragen zu stellen.
+
+2
+
+b
+
 können beschreiben, wie Menschen mit menschlichen Grunderfahrungen umgehen und
 daran Anteil nehmen. (z.B. Erfolg, Niederlage, Krankheit, Geburt, Tod, Abschied).
+
+c
+
 können an Beispielen beschreiben, wie Religionen menschliche Grunderfahrungen
 rituell gestalten (z.B. Umgang mit Geburt, Erwachsenwerden und Tod).
+
+d
+
 können menschliche Grunderfahrungen aus unterschiedlichen Perspektiven betrachten
 und vergleichen (z.B. verschiedene Kulturen, Generationen, Geschlecht).
 
@@ -53344,16 +54346,27 @@ EZ - Lernen und Reflexion (7)
 Philosophieren
 NMG.11.2
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 lernen in Bezug auf Erlebtes und Erzähltes Neugier, Staunen, Befremden und
 Verwunderung auszudrücken, äussern sich dazu und stellen Fragen.
+
+b
+
 stellen Fragen, die man nicht abschliessend beantworten kann und denken über sie
 nach und tauschen sich aus (z.B. Was ist Glück? Warum sind wir unterschiedlich?).
+
+c
+
 nehmen zu philosophischen Fragen verschiedene Perspektiven ein und bilden sich eine
 eigene Meinung.
 Nachfolgende Kompetenzen: ERG.1.2
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -53376,25 +54389,46 @@ Kommunikation (8)
 Werte und Normen
 NMG.11.3
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können beschreiben, was ihnen und Menschen in ihrer Umgebung wertvoll und
 bedeutsam ist. materielle und immaterielle Werte
 können dabei materielle und immaterielle Werte unterscheiden (z.B. Besitz,
 Freundschaft).
+
+b
+
 können verschiedene Normen und ihre Geltungsbereiche unterscheiden und über ihren
 Sinn nachdenken (z.B. Duzen oder Siezen; verschiedene Umgangsformen und Regeln in
 Schule, Familie oder Freizeit, Verkehrsregeln).
 
-D.5.B.1.b
+c
 
 können beschreiben, wofür sich Menschen engagieren und reflektieren, welche Motive
 und Werte darin zum Ausdruck kommen. Gerechtigkeit, Menschlichkeit, Solidarität
+
+d
+
 können im eigenen Handeln Werte erkennen und beschreiben, wie sie Verantwortung
 übernehmen können (z.B. Ressourcennutzung, zwischenmenschlicher Umgang).
+
+e
+
 können Werte und Normen verschiedener Generationen vergleichen (z.B. Gehorsam,
 Bedeutung materieller Güter, Freizeit).
+
+f
+
 können Werte, die in ihrem Leben bedeutsam sind, beschreiben, vertreten und mit
 denen von anderen vergleichen.
+
+D.5.B.1.b
+
 Nachfolgende Kompetenzen: ERG.2.1
 
 Querverweise
@@ -53407,16 +54441,31 @@ hinterfragen, ethisch beurteilen und Standpunkte begründet vertreten.
 Ethische Urteilsbildung
 NMG.11.4
 
+1
+
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können in Geschichten und Alltagssituationen gerechte und ungerechte Momente
 wahrnehmen und benennen.
 können anhand dieser Geschichten und Alltagssituationen über Schritte zu mehr
 Gerechtigkeit sprechen.
+
+b
+
 können ethisch problematische Situationen aus der Lebenswelt beschreiben und
 diskutieren (z.B. Ungerechtigkeit, Gewalt).
+
+c
+
 können Informationen zu ethisch problematischen Situationen erschliessen und
 Möglichkeiten zur Verbesserung der Situation erwägen (z.B. Krieg, Ausbeutung,
 Sexismus, Fortschritt).
+
+d
+
 können ethisch problematische Situationen aus verschiedenen Perspektiven betrachten
 und einen Standpunkt einnehmen.
 Nachfolgende Kompetenzen: ERG.2.2
@@ -53426,7 +54475,7 @@ NMG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 317
 
@@ -53446,18 +54495,32 @@ Alltag erkennen und erschliessen.
 Religiöse Spuren
 NMG.12.1
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können in der Umgebung Spuren religiösen Lebens entdecken und benennen (z.B.
 Kirche, Bilder, Namen). Kirchen, Statuen, Hausinschriften, Symbole
+
+b
+
 können in Bildern religiöse Gestalten und Motive identifizieren und beschreiben (z.B.
 Barmherziger Samariter, Arche Noah, Leben Jesu). religiöse Gestalten und Motive
+
+c
+
 können in der Umgebung und in Medien religiöse Spuren entdecken, Informationen
 dazu erschliessen und darstellen. Friedhof, religiöse Gebäude, Gegenstände, Symbole
 
-MI.1.3.e
+d
 
 können in der Sprache (z.B. Ausdrücke, Redewendungen) religiöse Motive identifizieren
 und ihre Bedeutung erschliessen.
+
+MI.1.3.e
+
 Nachfolgende Kompetenz: ERG.3.1, ERG.3.2
 
 2.
@@ -53472,22 +54535,37 @@ Kommunikation (8)
 Texte und Lehren
 NMG.12.2
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können bekannte Geschichten aus der Bibel und aus verschiedenen Religionen
 nacherzählen.
 
-D.3.B.1.d
+b
 
 können zum Leben bedeutender Gestalten aus verschiedenen Religionen Geschichten
 erzählen. Mose, Jesus, Mohammed, Buddha
+
+c
+
 können erläutern, wie religiöse Texte und Schriften traditionell verwendet werden.
+
+D.3.B.1.d
 
 Bibel,
 
 Torah, Koran, Pali-Kanon, Veden; Gebet, Gottesdienst, Fest; Erzählen, Vortragen, Kalligraphieren, Memorieren
 
+d
+
 können in Texten verschiedener Religionen religiöse Vorstellungen erkennen (z.B.
 Jenseitsvorstellungen, Gebote, Wunder, Gestalten).
+
+e
+
 können religiöse Sprachformen erkennen und von geschichtlichen Darstellungen und
 naturwissenschaftlichen Erkenntnissen unterscheiden. Schöpfungsmythen, Legenden, Gleichnisse
 
@@ -53495,7 +54573,7 @@ D.6.C.1.f
 
 Nachfolgende Kompetenzen: ERG.4.1
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -53526,20 +54604,36 @@ im
 Rituale und Bräuche
 NMG.12.3
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können Rituale im Tagesablauf erkennen (z.B. Tischrituale, Gutenacht-Ritual,
 Verabschiedung, Gebet).
+
+b
+
 können Merkmale von Ritualen wahrnehmen und über ihre Wirkung sprechen (z.B.
 Wiederholung, bestimmte Handlung/Zeichen, benutzte Gegenstände).
+
+c
+
 können anhand von Gebäuden Rituale und Bräuche in Religionen beschreiben.
 
 Kirche,
 
 Moschee, Synagoge, Tempel; Gebet, Gottesdienst, Segen
 
+d
+
 können zu Bräuchen (z.B. Fasten, Kleidung) und ausgewählten Ritualen im Lebenslauf
 (z.B. Geburtsrituale, Hochzeit, Begräbnis) Hintergrundwissen erschliessen und sie den
 entsprechenden Religionen zuordnen.
+
+e
+
 können Rituale und Bräuche der Religionen miteinander vergleichen und Unterschiede
 in der Praxis beschreiben (z.B. regionale und konfessionelle Unterschiede).
 Nachfolgende Kompetenzen: ERG.4.2
@@ -53553,29 +54647,43 @@ Die Schülerinnen und Schüler können Festtraditionen charakterisieren.
 Festtraditionen
 NMG.12.4
 
-Die Schülerinnen und Schüler ...
-können von Festanlässen in der Familie oder der Umgebung erzählen (z.B. Geburtstag,
-Weihnachten) und Merkmale benennen (z.B. Vorbereitung, Rollen, Rituale,
-Gegenstände).
-können einige Feste verschiedener Religionen beschreiben, über die Funktion von
-Festen nachdenken (z.B. Gemeinschaft, Erinnerung, Freude) und vergleichbare
-Elemente erkennen (z.B. Speisen, Dekoration, Gaben, Besuche, Geschichten).
-können Hauptfeste des christlichen Kirchenjahres, Brauchtum und Festzeiten
-verschiedener Religionen anhand ihrer Bräuche und Erzählungen erläutern und
-miteinander vergleichen. Weihnachten, Ostern, Fasnacht, Pessach, Ramadan, Holi, Divali
+1
 
-FS1E.6.C.1.a
-FS2F.6.C.1.a
-
-können säkulare Gedenkanlässe und Feiertage beschreiben und ihre Bedeutung
-erläutern (z.B. Bundesfeier, Tag der Arbeit, Tag der Menschenrechte, regionale Feste).
+2
 
 NMG
 12
 
+Die Schülerinnen und Schüler ...
+a
+
+können von Festanlässen in der Familie oder der Umgebung erzählen (z.B. Geburtstag,
+Weihnachten) und Merkmale benennen (z.B. Vorbereitung, Rollen, Rituale,
+Gegenstände).
+
+b
+
+können einige Feste verschiedener Religionen beschreiben, über die Funktion von
+Festen nachdenken (z.B. Gemeinschaft, Erinnerung, Freude) und vergleichbare
+Elemente erkennen (z.B. Speisen, Dekoration, Gaben, Besuche, Geschichten).
+
+c
+
+können Hauptfeste des christlichen Kirchenjahres, Brauchtum und Festzeiten
+verschiedener Religionen anhand ihrer Bräuche und Erzählungen erläutern und
+miteinander vergleichen. Weihnachten, Ostern, Fasnacht, Pessach, Ramadan, Holi, Divali
+
+d
+
+können säkulare Gedenkanlässe und Feiertage beschreiben und ihre Bedeutung
+erläutern (z.B. Bundesfeier, Tag der Arbeit, Tag der Menschenrechte, regionale Feste).
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+FS1E.6.C.1.a
+FS2F.6.C.1.a
+
+August 2022
 
 319
 
@@ -53595,22 +54703,39 @@ Verständigung
 Weltanschauliche und kulturelle Vielfalt
 NMG.12.5
 
+1
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 nehmen wahr und erkennen, wie sich Religionen im Leben von Menschen zeigen und
 was sie ihnen bedeuten.
+
+b
+
 können einzelne Elemente (z.B. Feste, Gebäude, Gegenstände) der entsprechenden
 Religion zuordnen.
+
+c
+
 können untersuchen, wie Menschen mit ihren religiösen und säkularen Vorstellungen,
 Überzeugungen und Ausdrucksweisen ihr Leben gestalten und sie können ihnen
 respektvoll begegnen.
+
+d
+
 können verschiedene Religionen und Konfessionen benennen und anhand elementarer
 Merkmale beschreiben und unterscheiden (z.B. Feste, Gebäude, Gegenstände,
 Geschichten, Lehren).
+
+e
+
 können Gemeinsamkeiten und Bezüge zwischen Judentum, Christentum und Islam an
 Beispielen erläutern.
 Nachfolgende Kompetenz: ERG.4.4, ERG.4.5
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -53628,7 +54753,7 @@ NT
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 321
 
@@ -53652,7 +54777,11 @@ ERG.4.5
 Physik, Chemie, Biologie, Technik: Prinzipien der Naturwissenschaften
 NT.1.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können beschreiben, wie naturwissenschaftliche Erkenntnisse gewonnen werden (z.B.
 Was ist eine Beobachtung? Was ist eine naturwissenschaftliche Frage? Was ist eine
 Hypothese? Was ist ein Experiment? Welche Rolle spielen die
@@ -53660,21 +54789,30 @@ Untersuchungsbedingungen?). Naturwissenschaftliche Beobachtung
 können naturwissenschaftliche Erkenntnisse von nicht naturwissenschaftlichen
 unterscheiden und an Beispielen verdeutlichen (z.B. Chemie versus Alchemie,
 Astronomie versus Astrologie). Naturwissenschaftliches Experimentieren
+
+b
+
 können Informationen zu ausgewählten Persönlichkeiten (z.B. Galilei, le Verrier, Adams
 und Galle, Curie, Einstein, das Team um Watson und Crick) erschliessen und daraus
 ableiten, was Naturwissenschaftler/innen machen bzw. wie sie zu ihren Erkenntnissen
 gelangen.
+
+c
+
 können angeleitet Informationen über eine naturwissenschaftliche Erkenntnis
 zusammenstellen sowie nachvollziehen und kommunizieren, wie diese Erkenntnis
 unser Weltbild verändert hat (z.B. Kopernikanische Wende, Entdeckung des
 Magensaftes, Gravitationsgesetz, Rutherfords Streuversuch, Atomtheorie, Entdeckung
 der Kernenergie, Penizillin, Entdeckung der Gene, Urknalltheorie).
+
+d
+
 können generalisieren, wie naturwissenschaftliche Erkenntnisgewinnung abläuft,
 welchen Prinzipien sie unterliegt und diese nicht naturwissenschaftlicher
 Erkenntnisgewinnung gegenüberstellen. Prinzipien der Naturwissenschaften: grundsätzliche Verstehbarkeit
 der Welt, Einfachheit der Lösung, Objektivität und Reproduzierbarkeit, Beständigkeit und Vorläufigkeit, Grenzen der Erkenntnisse
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -53698,7 +54836,11 @@ ERG.4.5
 Technik: Technik im Alltag
 NT.1.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können die Funktionsweise einfacher technischer Geräte erfassen und Komponenten
 nachbauen (z.B. Handbohrmaschine, Heissluftballon). Einfache technische Geräte: Funktionsweise
 können eine einfache Fehlersuche bei nicht funktionierenden Geräten durchführen und
@@ -53706,6 +54848,8 @@ die Fehl- oder Nichtfunktion genau beschreiben (z.B. defekte Lampe, Sicherung, K
 richtig einstecken). Einfache Fehlersuche
 
 TTG.3.B.4.c
+
+b
 
 können Anwendungsmöglichkeiten technischer Geräte unter unterschiedlichen
 Rahmenbedingungen bzw. Einflüssen testen (z.B. erhöhte Reibung, tiefere
@@ -53716,10 +54860,15 @@ vorschlagen (z.B. Schattenwurf und Neigungswinkel bei Solarzellen).
 TTG.2.A.3.c
 TTG.3.B.4.c
 
+c
+
 können Grundprinzipien von Alltagsgeräten erkennen, vergleichen und präsentieren
 (z.B. wärmeerzeugende Geräte, Wärmepumpe, Lampen, Übersetzung Fahrrad,
 Zapfenzieher, Personenlift, Sicherungsautomat, Lautsprecher, Leuchtdiode,
 Solarzellen).
+
+d
+
 können die grundlegende Funktionsweise aktueller Technologien aufgrund von
 Sachtexten erfassen und künftige Anwendungsmöglichkeiten unter unterschiedlichen
 Rahmenbedingungen skizzieren (z.B. Geothermie, Informations- und
@@ -53746,10 +54895,14 @@ Ressourcen
 Physik, Chemie, Biologie, Technik: Nachhaltigkeit von Anwendungen
 NT.1.3
 
+Die Schülerinnen und Schüler ...
+
+3
+
 NT
 1
 
-Die Schülerinnen und Schüler ...
+a
 
 können sich angeleitet über die Bedeutung von naturwissenschaftlich-technischen
 Anwendungen für den Menschen informieren, insbesondere in den Bereichen
@@ -53762,6 +54915,8 @@ BNE - Gesundheit
 TTG.3.B.2.c
 TTG.3.B.3.c
 
+b
+
 können sich angeleitet über die Nachhaltigkeit von naturwissenschaftlich-technischen
 Anwendungen informieren sowie Chancen und Risiken diskutieren (z.B.
 Verbrennungsmotoren, Kernenergie, Herstellung von Düngemittel, Computer).
@@ -53770,6 +54925,8 @@ BNE - Wirtschaft und
 Konsum
 TTG.3.B.2.c
 TTG.3.B.3.c
+
+c
 
 können selbstständig Sachinformationen zu naturwissenschaftlich-technischen
 Themenbereichen recherchieren, reflektieren und präsentieren (z.B. Auswirkungen bei
@@ -53786,7 +54943,7 @@ TTG.3.B.3.c
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 323
 
@@ -53808,14 +54965,23 @@ und ordnen.
 Chemie, Physik: Stoffeigenschaften
 NT.2.1
 
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Stoffeigenschaften nach Anleitung bestimmen, dazu geeignete Messverfahren
 und -geräte einsetzen. Schmelz- und Siedetemperatur, Dichte, Löslichkeit, pH-Wert, Brennbarkeit; Messgeräte
+
+1b
+
 können Versuchsergebnisse vergleichen und Messgenauigkeit diskutieren.
 
 Messverfahren,
 
 Messgenauigkeit
+
+1c
 
 können Versuche zur Unterscheidung oder Gruppierung von Stoffen selbstständig
 planen, durchführen und auswerten.
@@ -53823,15 +54989,23 @@ planen, durchführen und auswerten.
 Chemie, Physik: Teilchenmodell
 NT.2.1
 
+3
+
 Die Schülerinnen und Schüler ...
+2a
+
 können die Aggregatzustände und Zustandsänderungen mithilfe des Teilchenmodells
 erklären und veranschaulichen. Aggregatzustände, Zustandsänderungen; Teilchenmodell: Energie, Anziehung,
 Abstände und Ordnung der Teilchen
+
+2b
 
 können die Grenzen des Teilchenmodells bei ausgewählten Stoffeigenschaften,
 Lösevorgängen und Stoffgemischen aufzeigen und beschreiben, welche Vorteile die
 Weiterentwicklungen Ladungsmodell oder Elementarmagnetmodell haben. Ladungsmodell:
 elektrostatische Eigenschaften, elektrische Leitfähigkeit; Elementarmagnetmodell: Magnetismus, Magnetisierbarkeit
+
+2c
 
 können Unterschiede zwischen Modell und Wirklichkeit aufzeigen.
 
@@ -53847,18 +55021,27 @@ gezielt trennen.
 Chemie, Technik: Trennverfahren
 NT.2.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können Stoffe aufgrund ihrer Zusammensetzung benennen und nach ausgewählten
 naturwissenschaftlichen Prinzipien ordnen. Reinstoff/Gemisch, Gemischarten, Metall/Nichtmetall,
 Element/Verbindung
 
+August 2022
+
+b
+
 können einfache Gemische mit ausgewählten Methoden nach Anleitung trennen und
 das Vorgehen fachlich korrekt beschreiben. Extraktion, Chromatografie, Destillation
+
+c
+
 können Anwendungen der Trennverfahren im Alltag und bei Alltagsprodukten erkennen
 (z.B. Tee-, Kaffeezubereitung, Wäschereinigung, Kläranlage, Ölabscheider,
 Magnetscheide).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -53885,19 +55068,29 @@ und beschreiben.
 Chemie: Chemische Reaktionen
 NT.3.1
 
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Sicherheitsvorschriften und Regeln im Umgang mit Chemikalien und
 Gerätschaften einhalten. Laborführerschein: Gefahren- und Sicherheitshinweise nach globalem Klassifikations- und
 Einstufungssystem für Chemikalien GHS
+
+1b
 
 können ausgewählte Stoffumwandlungen (z.B. Kerzen- und Brennerflammen,
 Verbrennung, Gerinnung von Eiklar) beobachten, untersuchen, als materielle und
 energetische Umwandlung erkennen und in Fachsprache beschreiben. Chemische Reaktion,
 Reaktionsschema in Worten
 
+1c
+
 können angeleitet Reaktionen mit Sauerstoff durchführen, protokollieren, Fragen
 stellen, Vermutungen formulieren und diese experimentell überprüfen. Oxide,
 Korrosion/Korrosionsschutz
+
+1d
 
 können Zusammenhänge und Gesetzmässigkeiten bei chemischen Reaktionen
 vermuten und überprüfen (z.B. Einfluss der Temperatur, Erhaltung der Masse).
@@ -53907,23 +55100,33 @@ NT.3.1
 
 Die Schülerinnen und Schüler ...
 
+3
+
+NT
+3
+
+2a
+
 können angeleitet Kohlenstoffdioxid, Sauerstoff, Zucker, Stärke und Proteine chemisch
 nachweisen. Nachweisreaktionen
+
+2b
+
 können neutrale, saure oder basische Lösungen mittels Indikatoren nachweisen (z.B.
 Rotkohlsaft, Universalindikator) sowie Wirkungen von Säuren und Basen
 untersuchen. Eigenschaften Säuren/Basen, pH-Streifen, Neutralisation
 können ausgewählte Neutralisationen nach Anleitung durchführen und das Ergebnis
 beschreiben.
+
+2c
+
 können beim Untersuchen von Stoffen aus dem Alltag geeignete Nachweisverfahren
 auswählen, selbstständig einsetzen (z.B. Messstäbchen) und dabei die nötigen
 Sicherheits- und Sorgfaltsaspekte beachten. pH-Wert, Wasserhärte
 
-NT
-3
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 325
 
@@ -53941,24 +55144,37 @@ erklären.
 Chemie: Periodensystem und Modelle
 NT.3.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können in der Entstehungsgeschichte des Periodensystems der Elemente PSE die
 Bedeutung des systematischen Beschreibens und Ordnens erkennen. Element Metalle,
 Nichtmetalle, Edelgase
 
 können aus dem Periodensystem Informationen zu den Elementen herauslesen.
+b
+
 können eine chemische Reaktion mit dem Teilchenmodell veranschaulichen. Kugelmodell
 können Energiediagramme skizzieren und ausgewählten chemischen Reaktionen
 zuordnen. Energiediagramme
+
+c
+
 können am Beispiel der Entwicklungsgeschichte des Kern-Hülle-Modells die
-Bedeutung der Grenzen von Modellen erkennen. Masse-Ladungsmodell nach Thompson, Kern-HülleModell nach Rutherford
+Bedeutung der Grenzen von Modellen erkennen. Masse-Ladungsmodell nach Thomson, Kern-HülleModell nach Rutherford
 
 können Atome mit dem Kern-Hülle-Modell darstellen sowie Protonen und Neutronen
 als Kernbausteine benennen. PSE: Ordnungszahl, Atommasse, Hauptgruppen; Isotop
+d
+
 können Zusammenhänge zwischen Schalenmodell und PSE aufzeigen Schalenmodell
 können Stoffumwandlungen als Veränderung in der Anordnung von Teilchen und als
 Veränderung chemischer Bindungen erklären. Wertigkeit, Donator-Akzeptor-Konzept bei Redoxreaktionen,
 Bindungstypen, Edelgasregel
+
+e
 
 können die Vielfalt der Stoffe und deren Eigenschaften auf Anordnung und Kombination
 verschiedener Atome zurückführen. Ionen-, Metall-, Molekülbindung; Modifikation
@@ -53980,26 +55196,36 @@ Ressourcen
 Physik, Chemie, Biologie, Technik: Stoffkreisläufe
 NT.3.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können in ausgewählten Medien Informationen zusammentragen und die
 Umwandlungsschritte vom Rohstoff zu einem Produkt mit geeigneten
 Darstellungsformen präsentieren (z.B. Flusswasser - Trinkwasser, Steinsalz Kochsalz, Rohöl - Fraktionsprodukte). Rohstoff und Produkt
+
+b
+
 können Stoffkreisläufe erklären und darstellen.
+
+c
+
+können aufzeigen, welche lokalen und globalen Folgen die Nutzung von Rohstoffen auf MI.1.2.h
+die Umwelt hat und Möglichkeiten zum nachhaltigen Umgang mit globalen Ressourcen
+zusammenstellen und einschätzen. Globale Ressourcen: Wasser, Luft, fossile Brennstoffe, Uran; Endlichkeit der
 
 MI - Produktion und
 Präsentation
 
 Rohstoff-, Kohlenstoffkreislauf
 
-können aufzeigen, welche lokalen und globalen Folgen die Nutzung von Rohstoffen auf MI.1.2.h
-die Umwelt hat und Möglichkeiten zum nachhaltigen Umgang mit globalen Ressourcen
-zusammenstellen und einschätzen. Globale Ressourcen: Wasser, Luft, fossile Brennstoffe, Uran; Endlichkeit der
 Ressourcen
 
 können Informationsquellen beurteilen und einschätzen, ob mit den Informationen
 bestimmte Interessen vertreten werden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -54012,21 +55238,23 @@ Fachbereichslehrplan | Natur und Technik | Kompetenzaufbau
 
 Querverweise
 
+d
+
+NT
+3
+
 können selbstständig in Medien nach Informationen zum Recycling von Stoffen suchen
 und das eigene Recyclingverhalten reflektieren. Wertstoffkreislauf, PET
 können Ideen zur Abfallverminderung, zur Verbesserung des Recyclingverhaltens sowie
 Visionen für weitere Recyclingkreisläufe entwickeln und deren
 Realisierungsmöglichkeiten einschätzen.
 
-NT
-3
-
 Aargauer Lehrplan Volksschule
 
 MI - Recherche und
 Lernunterstützung
 
-27.06.2018
+August 2022
 
 327
 
@@ -54049,7 +55277,11 @@ RZG.1.4
 Physik, Chemie, Biologie: Energieformen und Energieumwandlungen
 NT.4.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können Vorgänge beschreiben, bei denen eine Energieform in eine andere Energieform
 umgewandelt wird (z.B. Verbrennung von Treibstoff, Verwertung der Nahrung im
 Körper, den Berg hinunterschlitteln, einen Backofen benutzen, eine Glüh-, Halogenoder Energiesparlampe verwenden). Energieformen qualitativ: Lage-, Bewegungs-, elektrische, chemische und
@@ -54058,27 +55290,41 @@ TTG.2.B.1.5f
 
 thermische Energie
 
+August 2022
+
+b
+
 können Energieumwandlungsketten schematisch darstellen sowie Energieformen und
 -wandler benennen (z. B. Bewegungsenergie - Energiewandler Generator - elektrische
 Energie - Energiewandler Heizung - thermische Energie) Energieumwandlungsketten
+
+c
+
 kennen die Bedeutung der Systemgrenzen bei der Beschreibung von
 Energieumwandlungsprozessen.
 können das Prinzip der Energieerhaltung beschreiben und mithilfe von Beispielen
 verdeutlichen.
+
+d
+
 können die umgewandelte Energie pro Zeit als Leistung experimentell erfassen und
 beschreiben (z.B. mechanische Leistung beim Treppensteigen als gewonnene
 Lageenergie pro Zeit, elektrische Leistung beim Wasserkochen als benötigte
 elektrische Energie pro Zeit).
 können die Arbeit als eine der massgeblichen Grössen im Prozess der
 Energieumwandlung identifizieren und beschreiben.
+
+e
+
 können in verschiedenen Situationen Lage-, Bewegungs- und elektrische Energie
 berechnen (z.B. verschieden schwere Steine werden in verschiedene Höhen gehoben,
 verschieden lange Laufzeiten von elektrischen Geräten).
 können mechanische und elektrische Leistung berechnen.
+
+f
+
 können Energieumwandlungen in lebenden Systemen als solche erkennen und
 beschreiben. Fotosynthese, Zellatmung
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -54101,37 +55347,53 @@ Bereitstellung und Transport von Energie beschreiben und reflektieren.
 Physik, (Chemie, Biologie): Speicherung, Bereitstellung und Transport von Energie
 NT.4.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können verschiedene Möglichkeiten der Isolation an Alltagsbeispielen beschreiben
 sowie die jeweilige Wirkung vergleichen (z.B. Thermoskanne versus Glaskanne,
 grobmaschiger Wollpullover versus Baumwollhemd). Wärmeleitung, Wärmestrahlung,
 Wärmeströmung; Isolation
 
+NT
+4
+
+b
+
 können mithilfe von Alltagsbeispielen zeigen, dass bei Energieumwandlungen fast
 immer ein Teil der Energie in thermische Energie umgewandelt wird. Energieentwertung
+
+c
+
 TTG.2.B.1.5f
 können verschiedene Möglichkeiten der Speicherung und Bereitstellung elektrischer
 Energie benennen und beschreiben (z.B. Batterie, Schwungrad, Dynamo, Generatoren in
 Energiewerken).
+
+d
 
 können verschiedene Formen der Energiebereitstellung recherchieren und diese
 vergleichend analysieren. Erneuerbare und fossile Energieträger
 können den Wirkungsgrad von Energiewandlern vergleichen und bewerten (z.B. nicht
 nutzbare Energieformen, Inexistenz eines Perpetuum mobile).
 
-TTG.2.B.1.5f
+e
 
 wissen, wie Energie unter verschiedenen Rahmenbedingungen gespeichert und
 transportiert werden kann und können jeweilige Vor- und Nachteile diskutieren.
+
+f
+
 können die Erkenntnisse über Energie in Alltagssituationen anwenden und im Umgang
 mit Energieressourcen reflektiert handeln.
 
-NT
-4
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+TTG.2.B.1.5f
+
+August 2022
 
 329
 
@@ -54153,23 +55415,41 @@ Kräften analysieren.
 Physik: Bewegungen und Kräfte
 NT.5.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können gleichförmige Bewegungen von Körpern in Diagrammen erkennen und
 darstellen.
+
+b
+
 können Wirkungen von Kräften untersuchen und beschreiben (z.B. verformte
 Plastilinkugel nach dem Herunterfallen, Bedeutung der Gurte beim Autofahren,
 Veränderung der Flugbahn eines Balls durch Krafteinwirkung). Angriffspunkt, Richtung und Betrag
 einer Kraft; Verformung, Bewegungs- und Lageänderungen durch Krafteinwirkung
 
+c
+
 können experimentell zeigen und in Diagrammen darstellen, dass die Gewichtskraft
 proportional zur Masse ist. Umgang mit einem Kraftmesser
+
+d
+
 können Kräfte einordnen und darstellen. Kräftediagramm
 können experimentell zeigen, dass bei einfachen Maschinen die benötigten Kräfte
 verringert werden können (z.B. Hebel, schiefe Ebene, Flaschenzug,
 Ketten-/Zahnradgetriebe).
+
+e
+
 können begründen, dass bei einfachen Maschinen die benötigten Kräfte verringert
 werden können, sich gleichzeitig aber die Strecke, entlang der die Kräfte wirken,
 verlängert (z.B. Hebel, schiefe Ebene, Flaschenzug). Goldene Regel der Mechanik
+
+f
+
 können beschleunigte Bewegungen von Körpern in Diagrammen erkennen und
 darstellen.
 
@@ -54185,21 +55465,31 @@ und anwenden.
 Physik: Grundlagen der Elektrik
 NT.5.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können erklären und mit einfachen Experimenten zeigen, dass der elektrische Strom
 verschiedene Wirkungen hat (z.B. Licht-, Wärme-, magnetische und chemische
 Wirkung).
 
-TTG.2.B.1.5e
+b
 
 können Veränderungen in Stromkreisen mithilfe geeigneter Messgeräte untersuchen
 und einfache Regeln aufstellen (z.B. mehr/weniger Lämpchen,
 Serie-/Parallelschaltung).
+
+c
+
 können die massgeblichen Grössen eines einfachen Stromkreises miteinander in
 Beziehung setzen und Gesetzmässigkeiten experimentell herleiten. Stromstärke, Spannung,
+
+TTG.2.B.1.5e
+
 Widerstand, Ohm'sches Gesetz
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -54212,11 +55502,13 @@ Fachbereichslehrplan | Natur und Technik | Kompetenzaufbau
 
 Querverweise
 
+d
+
 können die massgeblichen Grössen eines verzweigten Stromkreises miteinander in
 Beziehung setzen, Gesetzmässigkeiten experimentell herleiten sowie entsprechende
 Versuchsprotokolle anfertigen. Knoten- und Maschenregel
 
-3.
+e
 
 können die Funktionsweisen von Elektromotor und Generator beschreiben.
 
@@ -54227,6 +55519,8 @@ Vorangehende Kompetenzen: NMG.5.2
 
 Querverweise
 
+3.
+
 Die Schülerinnen und Schüler können elektrische und elektronische
 Schaltungen untersuchen und analysieren.
 
@@ -54235,6 +55529,13 @@ NT.5.3
 
 Die Schülerinnen und Schüler ...
 
+3
+
+NT
+5
+
+a
+
 können Schalter, Dioden und veränderbare Widerstände sachgemäss in einen
 Stromkreis einbauen und die prinzipielle Funktionsweise beschreiben (z.B.
 Bimetallstreifen, Reedkontakt, Relais, Leuchtdiode, Fotowiderstand, Heiss- oder
@@ -54242,25 +55543,29 @@ Kaltleiterwiderstand). Schaltplan, Vorwiderstand, Sperr- und Durchlassrichtung, 
 
 TTG.2.B.1.5e
 
+b
+
 können einfache Anwendungsprobleme analysieren und eine entsprechende Schaltung
 entwerfen (z.B. Thermoschalter im Haarföhn oder Rauchmelder).
 
 TTG.2.B.1.5e
 
+c
+
 können die Entwicklung der Halbleitertechnologie recherchieren und die Bedeutung für
 die Gesellschaft diskutieren.
+
+d
+
 können einfache Transistorschaltungen bauen und analysieren (z.B. Alarmanlage oder
 Feuchtigkeitsmelder). Schalter, Verstärker, Steuer-, Arbeitsstromkreis
 können die prinzipielle Funktionsweise von Halbleitern beschreiben. n- und -p-Leiter, Dotierung
-
-NT
-5
 
 Aargauer Lehrplan Volksschule
 
 TTG.2.B.1.5e
 
-27.06.2018
+August 2022
 
 331
 
@@ -54286,15 +55591,28 @@ deren
 Biologie: Sinnesorgane und Reizweiterleitung
 NT.6.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können den Bau und die Vielfalt der Sinnesorgane in Beziehung zur Lebensweise
 ausgewählter Tiere setzen (z.B. unterschiedliche Anordnung der Augen bei Fluchttieren
 und Raubtieren, Seitenlinienorgan der Fische).
+
+b
+
 können beobachten, beschreiben und dokumentieren, wie ein bestimmter Reiz eine
 entsprechende Reaktion auslöst (z.B. Stimme und Körpergeruch führen zu Zuneigung
 oder Abneigung).
+
+c
+
 können Reiz und Reaktion in das Zusammenspiel von Sinnesorgan, Nerven, Gehirn und
 Muskeln bzw. Drüsen einordnen. Reflex, unbewusste Reaktion, bewusste Reaktion
+
+d
+
 können mit einfachen Versuchen nachweisen, dass jeder Mensch bzw. jedes Lebewesen
 die Welt anders wahrnimmt (z.B. unterschiedliche Farbwahrnehmungen in der
 Dämmerung, unterschiedliches Geschmacksempfinden der Zunge). Intersubjektive
@@ -54311,25 +55629,37 @@ Die Schülerinnen und Schüler können Hören und Sehen analysieren.
 Biologie, Physik: Akustik und Hören, Optik und Sehen
 NT.6.2
 
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können die Schallausbreitung als fortschreitende Verdichtung der Luft beschreiben und
 mithilfe von entsprechenden Modellen erklären (z.B. grosse Spiralfeder, Magnete).
+
+b
+
 können mögliche Hörschäden mit unterschiedlichen Schalleinwirkungen in Beziehung
 setzen (z.B. Trommelfellriss durch lauten Knall, Lücken im Hörbereich durch
 Dauerbeschallung) und entsprechendes Verhalten daraus ableiten.
 
-BNE - Gesundheit
+c
 
 können die Funktionsweise des menschlichen Ohres beschreiben (z.B. Stereohören,
 Schallverstärkung, Frequenzverarbeitung, Hinhören/Weghören).
 können die Funktionsweise des menschlichen Auges beschreiben (z.B. Stereosehen,
 Farbsehen, Akkommodieren).
+
+d
+
 können Fehlsichtigkeiten und deren Korrekturen beschreiben (z.B. Kurz-, Weit- und
 Alterssichtigkeit).
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+BNE - Gesundheit
 
 NT
 6
@@ -54349,26 +55679,42 @@ Die Schülerinnen und Schüler können optische Phänomene untersuchen.
 Physik: Optik
 NT.6.3
 
-Die Schülerinnen und Schüler ...
-können die Eigenschaften von Konvex- und Konkavlinsen experimentell bestimmen und
-entsprechende Versuchsprotokolle anfertigen. Brennpunkt
-können die Entstehung von Spiegelbildern und Abbildungen mit Linsen mithilfe des
-Modells des Lichtstrahls resp. Lichtbündels erklären.
-können den Aufbau von optischen Geräten darstellen und die wichtigsten Bestandteile
-benennen (z.B. Fernrohr, Mikroskop, Fotoapparat).
-können die Bedingungen für Totalreflexion experimentell bestimmen und ein
-Versuchsprotokoll anfertigen.
-können das Phänomen der optischen Hebung mithilfe des Strahlengangmodells
-erklären.
-können die Entstehung der Abbildung in/mit optischen Geräten mithilfe des
-Strahlengangmodells erklären (z.B. Fernrohr, Mikroskop, Fotoapparat).
+3
 
 NT
 6
 
+Die Schülerinnen und Schüler ...
+a
+
+können die Eigenschaften von Konvex- und Konkavlinsen experimentell bestimmen und
+entsprechende Versuchsprotokolle anfertigen. Brennpunkt
+
+b
+
+können die Entstehung von Spiegelbildern und Abbildungen mit Linsen mithilfe des
+Modells des Lichtstrahls resp. Lichtbündels erklären.
+können den Aufbau von optischen Geräten darstellen und die wichtigsten Bestandteile
+benennen (z.B. Fernrohr, Mikroskop, Fotoapparat).
+
+c
+
+können die Bedingungen für Totalreflexion experimentell bestimmen und ein
+Versuchsprotokoll anfertigen.
+
+d
+
+können das Phänomen der optischen Hebung mithilfe des Strahlengangmodells
+erklären.
+
+e
+
+können die Entstehung der Abbildung in/mit optischen Geräten mithilfe des
+Strahlengangmodells erklären (z.B. Fernrohr, Mikroskop, Fotoapparat).
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 333
 
@@ -54390,13 +55736,23 @@ Physiologie des Körpers erklären.
 Biologie, (Chemie, Physik): Anatomie und Physiologie
 NT.7.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können ihren eigenen Körper sowie Funktions- und Strukturmodelle dazu nutzen, um
 das Zusammenspiel von Bau und Funktion des Bewegungsapparates zu analysieren
 (z.B. Biomechanik der Muskelansatzstellen). Biomechanik: Bau und Funktion des Bewegungsapparats
+
+b
+
 können mithilfe ausgewählter Medien, Modelle oder realer Objekte das Zusammenspiel
 von Bau und Funktion eines inneren Organs analysieren (z.B. Physiologie der
 Lungenbläschen). Physiologie: Bau und Funktion innerer Organe
+
+c
+
 können zum exemplarisch erarbeiteten Verständnis von Physiologie und Anatomie
 Gesetzmässigkeiten ableiten und diese erklären (z.B. Agonist - Antagonist,
 Röhrenknochen - Platte Knochen; Resorption benötigt grosse Oberfläche). anatomische und
@@ -54415,22 +55771,31 @@ WAH.4.3
 Biologie, (Chemie, Physik): Stoffwechselvorgänge
 NT.7.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können die Organe als Komponenten eines Systems erkennen, das die vier zentralen
 Stoffwechselvorgänge Aufnahme, Transport, Umwandlung und Abgabe
 umschliesst. Aufnahme: Lunge, Verdauungsorgane; Transport: Blut, Blutkreislauf, Herz; Umwandlung: Leber, Fettgewebe,
 Knochen, Muskeln, Hirn; Abgabe: Niere, Lunge Verdauungsorgane, Haut
 
+b
+
 können körpereigene Phänomene mit Stoffwechselvorgängen erklären (z.B.
 unterschiedliche Gelbfärbung des Urins, Verdauungskoma). Aktion und Reaktion bei
 Stoffwechselvorgängen
+
+c
+
 BNE - Gesundheit
 können Ergebnisse experimenteller Untersuchungen (z.B. Nährstoffnachweise in
 Lebensmitteln, Verdauung im Reagenzglas) dazu nutzen, um die Ansprüche des eigenen
 Körpers einzuschätzen und entsprechend zu handeln. Nährstoffexperimente, Ernährung, Bewegung,
 Schlaf
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -54458,13 +55823,26 @@ ERG.5.3
 Biologie: Menschliche Fortpflanzung
 NT.7.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 kennen die Wirk- und Anwendungsweise verschiedener Mittel und Methoden zur
 Empfängnisverhütung und können deren Risiken und Nebenwirkungen
 vergleichen. Fortpflanzung, Verhütung
+
+b
+
 wissen um die Verantwortung beider Geschlechter für Empfängnis und Verhütung.
+
+c
+
 kennen Krankheiten, die häufig sexuell übertragen werden, und können erläutern, wie
 man sich davor schützt. HIV, Geschlechtskrankheiten
+
+d
+
 kennen altersgemässe Medien und Informationsquellen zur Sexualaufklärung.
 
 Vorangehende Kompetenzen: NMG.1.2
@@ -54489,22 +55867,32 @@ BNE - Gesundheit
 Biologie: Krankheit und Genese
 NT.7.4
 
-Die Schülerinnen und Schüler ...
-können verschiedene Verursacher von Erkrankungen unterscheiden und kennen
-prinzipielle Reaktionsweisen des Immunsystems (z.B. Antikörper blockieren Viren in der
-Blutbahn). Krankheitsverursacher: Viren, Bakterien, Pilze; Immunsystem
-können präventiv (z.B. Hände waschen, Impfung) und kurativ (z.B. körperliche Ruhe bei
-einer Grippe) angemessen auf häufige Erkrankungen reagieren. Prävention, Therapie
-können grundlegende Wirkungsweisen von Medikamenten verstehen (z.B. keine
-Wirkung ohne Nebenwirkung), unterscheiden und abgrenzen (z.B. gegenüber
-Placebo). Wirkung, Nebenwirkung
+3
 
 NT
 7
 
+Die Schülerinnen und Schüler ...
+a
+
+können verschiedene Verursacher von Erkrankungen unterscheiden und kennen
+prinzipielle Reaktionsweisen des Immunsystems (z.B. Antikörper blockieren Viren in der
+Blutbahn). Krankheitsverursacher: Viren, Bakterien, Pilze; Immunsystem
+
+b
+
+können präventiv (z.B. Hände waschen, Impfung) und kurativ (z.B. körperliche Ruhe bei
+einer Grippe) angemessen auf häufige Erkrankungen reagieren. Prävention, Therapie
+
+c
+
+können grundlegende Wirkungsweisen von Medikamenten verstehen (z.B. keine
+Wirkung ohne Nebenwirkung), unterscheiden und abgrenzen (z.B. gegenüber
+Placebo). Wirkung, Nebenwirkung
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 335
 
@@ -54528,10 +55916,19 @@ NT.8.1
 
 Die Schülerinnen und Schüler ...
 
+3
+a
+
 können Ordnungssysteme der Lebewesen hinterfragen und als Modelle erkennen (z.B.
 Stammbäume). Biologische Ordnungssysteme
+
+b
+
 können zentrale Prinzipien der Evolutionstheorie an Beispielen erkennen und
 Gesetzmässigkeiten nachvollziehen. Evolutionstheorie: Mutation, Rekombination, Selektion
+
+c
+
 können die Veränderlichkeit der Arten erfassen, auftretende Probleme benennen und
 begründete Vermutungen äussern (z.B. Was spricht dafür, dass Teichfrosch,
 Wasserfrosch und Seefrosch verschiedene Arten sind, was dagegen?). Artkonzept
@@ -54548,19 +55945,28 @@ Organismen erforschen und in Grundzügen erklären.
 Biologie: Wachstum und Entwicklung
 NT.8.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können mikroskopische Phänomene an Zellen beobachten, dokumentieren und deren
 Funktionen präsentieren (z.B. Plasmaströme in Wasserpestzellen mikroskopieren und
 erläutern). Zellen, Mikroskopieren
+
+b
+
 können Experimente zu Wachstum und Entwicklung von Pflanzen planen, durchführen
 und dokumentieren (z.B. Keimungs- und Wachstumsexperimente). Pflanzenwachstum,
 Pflanzenentwicklung, Experimentierprozess
 
+c
+
+August 2022
+
 können Informationen zu Zellteilung, -streckung und -differenzierung recherchieren
 und damit Ergebnisse von Keimungs- und Wachstumsexperimenten
 interpretieren. Zellteilung, Zellstreckung, Zelldifferenzierung
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -54593,23 +55999,31 @@ NT.8.3
 
 Die Schülerinnen und Schüler ...
 
+3
+a
+
 können den Zusammenhang von DNS, Genen, Proteinen und Merkmalsausprägungen
 darstellen. Molekulare Genetik: DNS, Gene, Proteine, Phäne
+
+b
+
 können Ursachen und Wirkungen von Mutationen beschreiben und zur Erklärung von
 Merkmalsveränderungen herbeiziehen. Mutationen, gentechnische Veränderung, gentechnisch veränderte
 Organismen
 
 können aus dem Grundverständnis der molekularen Genetik das Prinzip der Gentechnik
 ableiten.
-können die Gesetzmässigkeiten der Vererbung erkennen und zur Erklärung von
-Phänomen herbeiziehen. Klassische Genetik: Wahrscheinlichkeit, Mendelsche Regel
+c
 
 NT
 8
 
+können die Gesetzmässigkeiten der Vererbung erkennen und zur Erklärung von
+Phänomenen herbeiziehen. Klassische Genetik: Wahrscheinlichkeit, Mendelsche Regel
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 337
 
@@ -54640,13 +56054,23 @@ RZG.3.1
 Physik, Chemie, Biologie: Gewässerforschung
 NT.9.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können mit geeigneten Instrumenten Daten über abiotische (z.B.
 Strömungsgeschwindigkeit, Wassertemperatur) und biotische Faktoren (z.B.
 Leitorganismen für Wassergüte wie Eintagsfliegenlarven) zu aquatischen Ökosystemen
 sammeln, ordnen und auswerten. Aquatisches Ökosystem, abiotische und biotische Faktoren
+
+b
+
 können die Planung sowie die Durchführung der Beobachtungen und Experimente
 kriteriengeleitet prüfen und mögliche Optimierungen vorschlagen. Methodenkritik
+
+c
+
 können vertiefende Informationen zu aquatischen Ökosystemen oder zum Wasser als
 Lebensgrundlage suchen, mit Modellen deuten und einschätzen. Nahrungskette, Nahrungsnetze,
 Konkurrenz
@@ -54675,8 +56099,17 @@ NT.9.2
 
 Die Schülerinnen und Schüler ...
 
+3
+
+August 2022
+
+a
+
 können Wechselwirkungen zwischen mehreren terrestrischen Ökosystemen erkennen
 und beschreiben (z.B. Verinselung von Lebensräumen). terrestrisches Ökosystem
+
+b
+
 können Untersuchungen zur Wechselwirkung zwischen Pflanzen und Böden planen,
 durchführen und auswerten (z.B. Veränderungen des pH-Wertes mit zunehmender
 Entfernung von einem Baumstamm, Zunahme des Sandanteils von der
@@ -54684,11 +56117,12 @@ Bodenoberfläche in den Untergrund). Bodeneigenschaften und Zeigereigenschaften 
 können auf der Basis der gesammelten Daten Schlussfolgerungen zu den vermuteten
 Wechselwirkungen innerhalb von terrestrischen Ökosystemen ziehen sowie diese
 gewichten und generalisieren.
+
+c
+
 können Informationen und Informationsquellen zum Boden als Ressource einordnen,
 Schlussfolgerungen für eine nachhaltige Nutzung ziehen und diese
 beurteilen. Bodennutzung, Nährstoffkreisläufe
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -54719,23 +56153,33 @@ RZG.3.1
 Biologie: Naturnutzung und Naturschutz
 NT.9.3
 
-Die Schülerinnen und Schüler ...
-können den eigenen Beobachtungen zum Einfluss des Menschen auf Ökosysteme
-Informationen aus verschiedenen Quellen gegenüberstellen und daraus
-Schlussfolgerungen ziehen (z.B. naturnahe und naturfremde Ufer,
-Nährstoffanreicherung in Gewässern). anthropogene Einflüsse
-können zum Einfluss des Menschen auf Ökosysteme verschiedene Perspektiven
-einnehmen und prüfen, welche langfristigen Folgen zu erwarten sind (z.B. intensive und
-extensive Bewirtschaftung, invasive Pflanzen und Tiere). Naturnutzung, Naturschutz
-können aufgrund von Fakten eigene Ideen und Visionen zu einem verantwortungsvollen
-Umgang mit der Natur entwickeln und begründen.
+3
 
 NT
 9
 
+Die Schülerinnen und Schüler ...
+a
+
+können den eigenen Beobachtungen zum Einfluss des Menschen auf Ökosysteme
+Informationen aus verschiedenen Quellen gegenüberstellen und daraus
+Schlussfolgerungen ziehen (z.B. naturnahe und naturfremde Ufer,
+Nährstoffanreicherung in Gewässern). anthropogene Einflüsse
+
+b
+
+können zum Einfluss des Menschen auf Ökosysteme verschiedene Perspektiven
+einnehmen und prüfen, welche langfristigen Folgen zu erwarten sind (z.B. intensive und
+extensive Bewirtschaftung, invasive Pflanzen und Tiere). Naturnutzung, Naturschutz
+
+c
+
+können aufgrund von Fakten eigene Ideen und Visionen zu einem verantwortungsvollen
+Umgang mit der Natur entwickeln und begründen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Wirtschaft, Arbeit, Haushalt | Kompetenzaufbau
 
@@ -54744,7 +56188,7 @@ Fachbereichslehrplan | Wirtschaft, Arbeit, Haushalt | Kompetenzaufbau
 Wirtschaft, Arbeit, Haushalt
 mit Hauswirtschaft
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -54776,27 +56220,34 @@ BO
 Bedeutung von Arbeit
 WAH.1.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können verschiedene Formen von Arbeit unterscheiden (z.B. Erwerbsarbeit, Haus-,
 Betreuungs- und Familienarbeit, Freiwilligenarbeit). Bezahlte und unbezahlte Arbeit
+
+b
+
 können Informationen zur Zuschreibung von persönlichem und gesellschaftlichem Wert
 von Arbeit zusammentragen (z.B. Befragung, Literatur, Medien) sowie
 Gemeinsamkeiten und Unterschiede diskutieren (z.B. Verantwortlichkeit,
 Zuverlässigkeit, Pflichtbewusstsein und Sorgfalt beim Arbeiten; persönlicher Sinngehalt
 und soziale Anerkennung der Arbeit, wirtschaftliche Bedeutung).
 
-MI - Recherche und
-Lernunterstützung
+c
 
 können Ursachen und Folgen erkennen und darlegen, die mit dem Abbruch einer
 Ausbildung (z.B. Berufslehre, Schule) oder mit Erwerbslosigkeit verbunden
 sind. Erwerbslosigkeit
+
+d
+
 können sich über die Vereinbarkeit von Arbeitsformen informieren, Vor- und Nachteile
 von Arbeitszeitmodellen einschätzen und vergleichen (z.B. Erwerbsarbeit, Haus- und
 Familienarbeit, Freiwilligenarbeit, Vollzeit-, Teilzeitarbeit, Jobsharing, Arbeit auf
 Abruf). Arbeitszeitmodelle, Vereinbarkeit von Haus-, Familien und Erwerbsarbeit
-
-Querverweise
 
 2.
 
@@ -54808,34 +56259,52 @@ können
 Anforderungen
 Gestaltungsspielräume in Arbeitswelten vergleichen.
 
+MI - Recherche und
+Lernunterstützung
+
+Querverweise
+
 und
 
 Arbeitswelten
 WAH.1.2
 
+3
+
+WAH
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 können Informationen zum Arbeitsalltag von Arbeitnehmer/innen und Arbeitgeber/innen
 zusammentragen (z.B. Aufgaben, Tätigkeiten, Verantwortung,
 Gestaltungsmöglichkeiten, Risiken, Lohn, Arbeitsumfeld, Leistungserwartungen,
 Veränderungen des Arbeitsplatzes, Besonderheiten) und diese Informationen mit
 eigenen Berufsvorstellungen vergleichen. Arbeitsalltag, Arbeitsbedingungen
+
+b
+
 können familiäre, geschlechtsspezifische, soziale und kulturelle Einflüsse in Bezug auf
 Berufswahl und Arbeitsformen reflektieren (z.B. Vorstellungen zu geschlechtstypischen
 Berufen, Vorstellungen zu Haus- und Familienarbeit, Bereitschaft zur
 Freiwilligenarbeit). Vorstellungen von Arbeitsformen
+
+c
+
 können sich am Beispiel eines Lehrvertrages über Rechte und Pflichten der
 Arbeitgeber/innen und Arbeitnehmer/innen informieren und Bedingungen für eine gute
 Zusammenarbeit benennen. Lehrvertrag
+
+d
+
 können Gestaltungsspielräume in verschiedenen Arbeitswelten erkunden und
 vergleichen (z.B. Arbeitsorganisation, Arbeitszeiten, Verantwortungsbereiche,
 Weiterbildungsmöglichkeiten, berufliche Perspektiven).
 
-WAH
-1
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 341
 
@@ -54857,23 +56326,34 @@ RZG.3.2
 Produktion von Gütern und Dienstleistungen
 WAH.1.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können den Produktionsprozess von exemplarischen Gütern darstellen und die
 produktionsbedingte Wertschöpfung einschätzen. Produktionsprozess: Rohstoffgewinnung, Herstellung,
 Vertrieb, Ge-/Verbrauch, Entsorgung; Wertschöpfung
+
+b
 
 können ökonomische, ökologische und soziale Überlegungen in der Güterproduktion
 bzw. der Bereitstellung von Dienstleistungen aus Sicht des Produzenten bzw. Anbieters
 beschreiben und Interessens- und Zielkonflikte erklären. Nachhaltigkeit: in der Güterproduktion, bei
 Dienstleistungen
 
+August 2022
+
+c
+
 können unterschiedliche Produktionsweisen innerhalb einer Produktegruppe
 vergleichen (z.B. Kleider, tierische und pflanzliche Nahrungsmittel, elektronische
 Geräte) Produktionsweisen: landwirtschaftlich, handwerklich, industriell
+
+d
+
 können anhand eines Unternehmens aufzeigen (z.B. Bäckerei, Schreinerei), wie
 Produktionsfaktoren zusammenspielen. Produktionsfaktoren: Wissen, Arbeit, Kapital, Boden
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -54904,13 +56384,25 @@ WAH.2.1
 
 Die Schülerinnen und Schüler ...
 
+3
+a
+
 können einen einfachen Wirtschaftskreislauf an einem Beispiel konkretisieren (z.B.
 Pausenkiosk, Hofverkauf, Lebensmittelgeschäft) und das Zusammenspiel von Akteuren
 auf Märkten darstellen. Einfacher Wirtschaftskreislauf
+
+b
+
 können am Beispiel der Preisbildung das Zusammenspiel von Angebot und Nachfrage
 beschreiben. Angebot und Nachfrage
+
+c
+
 können Einflüsse auf die Preisbildung sowie Auswirkungen von Preisveränderungen
 erklären (z.B. Schwankungen in Produktion und Absatz, Wettbewerb). Preisbildung
+
+d
+
 können Einflussmöglichkeiten des Staates auf Märkte an Beispielen erklären (z.B.
 Steuern, Subventionen, Umweltabgaben). Marktintervention
 
@@ -54928,21 +56420,31 @@ WAH.2.2
 
 Die Schülerinnen und Schüler ...
 
-können Aufgaben von Handel und Handelsbetrieben beschreiben (z.B. Verteilung und
-Austausch von Gütern, Sicherstellung der Versorgung und Verfügbarkeit, Import und
-Export, Transport, Lagerung). Handelsfunktionen
-können an exemplarischen Gütern das Zusammenspiel von Produktion und Handel
-beschreiben (z.B. globale Arbeitsteilung bei Kleidern, Lebensmitteln: Produktionsorte,
-Handelswege, personelle Ressourcen).
-können sich über globale Warenströme und damit verbundene Anforderungen
-informieren (z.B. Transportarten- und kosten, Logistik, Import- und ExportBestimmungen). globale Warenströme
+3
 
 WAH
 2
 
+a
+
+können Aufgaben von Handel und Handelsbetrieben beschreiben (z.B. Verteilung und
+Austausch von Gütern, Sicherstellung der Versorgung und Verfügbarkeit, Import und
+Export, Transport, Lagerung). Handelsfunktionen
+
+b
+
+können an exemplarischen Gütern das Zusammenspiel von Produktion und Handel
+beschreiben (z.B. globale Arbeitsteilung bei Kleidern, Lebensmitteln: Produktionsorte,
+Handelswege, personelle Ressourcen).
+
+c
+
+können sich über globale Warenströme und damit verbundene Anforderungen
+informieren (z.B. Transportarten- und kosten, Logistik, Import- und ExportBestimmungen). globale Warenströme
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 343
 
@@ -54968,26 +56470,39 @@ WAH.2.3
 
 Die Schülerinnen und Schüler ...
 
+3
+a
+
 können die Anforderungen einer selbstständigen Lebensführung erkennen sowie
 Herausforderungen und Handlungsspielräume bei unterschiedlichen finanziellen
 Ressourcen diskutieren. Lebensführungskosten
+
+b
+
 können ein Budget planen, sich über fixe und variable Kosten informieren,
 Auswirkungen von Einkommensveränderungen auf Handlungsspielräume und
 Sparmöglichkeiten aufzeigen (z.B. Taschengeld, Lehrlingslohn). Budgetplanung, fixe/variable
 Kosten
 
+c
+
 können Formen des Zahlungsverkehrs beschreiben und sich über Vertragsbedingungen
 informieren (z.B. Barzahlung, Überweisung, Online-Shopping, Kreditkarte, Kleinkredit,
 Leasing). Formen des Zahlungsverkehrs
+
+d
+
 können Ursachen von Jugendverschuldung sowie der Schuldenspirale erklären und
 präventive Handlungsmöglichkeiten aufzeigen und diskutieren. Verschuldung: Kredite,
 Zahlungsrückstände, Kontoüberzug, Steuerpflicht
 
+e
+
+August 2022
+
 können Möglichkeiten zum verantwortungsvollen Umgang mit eigenen finanziellen
 Ressourcen, eigenen Bedürfnissen und der Vielfalt an Marktanbietern und
 Marktangeboten diskutieren.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -55015,13 +56530,23 @@ BNE - Wirtschaft und Konsum
 Einflüsse auf Konsum
 WAH.3.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können Lebensstile vergleichen und Gemeinsamkeiten und Unterschiede beschreiben
 (z.B. Eigentum, Gewohnheiten, Ressourcenverbrauch, Umgang mit Wahlfreiheit,
 Werthaltungen). Wohlstand, Lebensstile, Lebensvorstellungen
+
+b
+
 können unterschiedliche Einflüsse auf die Gestaltung des Konsumalltages erkennen
 und benennen, sowie deren Bedeutung für das eigene Konsumieren reflektieren (z.B.
 Marktangebot, finanzielle Ressourcen, Medien, soziales Umfeld).
+
+c
+
 können bei Konsumgütern ausgewählte Marketingstrategien untersuchen und deren
 Einfluss auf Konsumentscheidungen diskutieren (z.B. Werbe- und Verkaufsstrategien,
 Marken). Marketingstrategien
@@ -55040,28 +56565,41 @@ NT.9.3
 Konsumfolgen
 WAH.3.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können auf der Grundlage von Informationen (z.B. aktuelle Studien, Fachartikel,
 Zeitungsberichte) die Wirkung alltäglicher Konsumsituationen auf die Umwelt
 reflektieren (z.B. Ökobilanz). Einsatz von Ressourcen: Rohstoffe, Energie, Wasser; Entsorgung
 
+b
+
+können ökonomische, ökologische oder soziale Folgen des Konsums aus verschiedenen
+Perspektiven betrachten (z.B. Konsument, Produzent, Arbeitnehmer, Gesellschaft). Fol-
+
 MI - Recherche und
 Lernunterstützung
 
-können ökonomische, ökologische oder soziale Folgen des Konsums aus verschiedenen
-Perspektiven betrachten (z.B. Konsument, Produzent, Arbeitnehmer, Gesellschaft). Folgen des Konsums: ökonomisch, ökologisch, sozial
-
-können anhand des Produktlebenszyklus von Gütern aufzeigen, welche ökonomischen,
-ökologischen und sozialen Überlegungen in Konsumentscheidungen
-einfliessen. Produktelebenszyklus: Rohstoffgewinnung, Herstellung, Vertrieb, Ge-/Verbrauch, Entsorgung
-können erklären, wie persönliche Entscheidungen Folgen des Konsums beeinflussen.
+gen des Konsums: ökonomisch, ökologisch, sozial
 
 WAH
 3
 
+c
+
+können anhand des Produktlebenszyklus von Gütern aufzeigen, welche ökonomischen,
+ökologischen und sozialen Überlegungen in Konsumentscheidungen
+einfliessen. Produktelebenszyklus: Rohstoffgewinnung, Herstellung, Vertrieb, Ge-/Verbrauch, Entsorgung
+
+d
+
+können erklären, wie persönliche Entscheidungen Folgen des Konsums beeinflussen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 345
 
@@ -55080,16 +56618,26 @@ BNE - Wirtschaft und Konsum
 Konsumentscheidungen
 WAH.3.3
 
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können Konsumangebote unter Berücksichtigung von Produktinformationen und
 weiteren Kriterien vergleichen (z.B. Materialeigenschaften, Praktikabilität; ökologische
 Kriterien bei Herstellung, Nutzung, Entsorgung). Kriterienorientierter Angebotsvergleich
+
+b
+
 können ausgehend von Situation und Bedarf sowie den Konsumangeboten eine an
 Kriterien orientierte Kaufentscheidung ableiten. Situationsanalyse, Bedarfsanalyse
+
+c
+
 können zu unterschiedlichen Konsumgütern und Situationen Informationen
 recherchieren und so relevante Kriterien für Kaufentscheidungen zusammenstellen.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -55128,15 +56676,28 @@ ERG.5.1
 Gesundheit als Ressource
 WAH.4.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können den Zusammenhang unterschiedlicher Einflüsse auf die Gesundheit erklären
 (z.B. Ernährung, Bewegung, Entspannung, Körperhaltung, Arbeitsbedingungen,
 Belastungen).
+
+b
+
 können im Alltag Bedingungen, Situationen und Handlungsweisen erkennen und
 benennen, die für die Gesundheit eine förderliche bzw. abträgliche Wirkung haben (z.B.
 Genuss, Sucht, Bewegung). Gesundheitsfaktoren
+
+c
+
 erkennen Gesundheit als Ressource und können sowohl Herausforderungen als auch
 Strategien für deren Erhaltung benennen.
+
+d
+
 können den Einfluss von politischen, ökonomischen, sozialen und kulturellen Faktoren
 auf gesundheitsfördernde Lebensbedingungen von Menschen erklären (z.B.
 Wohnumfeld, Arbeitsplatzbedingungen, Höhe des Einkommens).
@@ -55153,32 +56714,44 @@ erkennen und Essen und Trinken der Situation entsprechend gestalten.
 Essen und Trinken
 WAH.4.2
 
+3
+
+WAH
+4
+
 Die Schülerinnen und Schüler ...
+a
+
 können soziale und kulturelle Aspekte beim Essen und Trinken erkennen und deren
 Einflüsse auf die Entwicklung von Essverhalten reflektieren (z.B. familiäre
 Gewohnheiten, Peers, Werbung, kulturelle Eigenheiten in Bezug auf Wahl von
 Nahrungsmitteln und Zubereitung von Mahlzeiten). Esskulturelle Aspekte
 
-FS1E.6.A.1.c
-FS2F.6.A.1.c
-FS3I.6.A.1.c
+b
 
 können Nahrungsmittel über die Sinne vergleichen (z.B. Aussehen, Geruch, Geschmack
 bei Orangensaft), sensorische Eigenschaften beschreiben (z.B. Farbton,
 Geruchsintensität, Süssegrad) und Vermutungen formulieren, wie Unterschiede
 entstehen. Nahrungsmittel-Sensorik
+
+c
+
 können Handlungsmöglichkeiten für gesundheitsförderndes Essen und Trinken
 erkennen sowie Anforderungen bei der Umsetzung diskutieren (z.B. täglicher
 Flüssigkeitsbedarf, Umgang mit zuckerhaltigen Getränken). Mahlzeitengestaltung, Getränkewahl
+
+d
+
 können Essen und Trinken unterschiedlichen Situationen anpassen und variantenreich
 gestalten.
 
-WAH
-4
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+FS1E.6.A.1.c
+FS2F.6.A.1.c
+FS3I.6.A.1.c
+
+August 2022
 
 347
 
@@ -55209,14 +56782,23 @@ NT.7.2
 Auswahl von Nahrung
 WAH.4.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können die Wahl von Nahrung aus gesundheitlicher Perspektive beurteilen und
 Handlungsalternativen formulieren. Ernährungsempfehlungen: Nahrungsmittelgruppen, Nahrungsbedarf,
 Nährstoffe, Energiebalance
 
+b
+
 können Informationen aus Lebensmittelkennzeichnungen erschliessen und das Angebot
 hinsichtlich unterschiedlicher Aspekte beurteilen (z.B. Gesundheit, Haltbarkeit,
 Lagerung, Herkunft, Produktion, Ökologie, Zertifizierung). Lebensmittelkennzeichnung
+
+c
+
 können die Auswahl von Nahrung auf Ernährungsempfehlungen abstützen, dabei
 Interessenskonflikte und unterschiedliche Werthaltungen erkennen und diskutieren.
 
@@ -55232,22 +56814,38 @@ gesundheitlicher Aspekte zubereiten.
 Nahrungszubereitung
 WAH.4.4
 
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können im Umgang mit Nahrung die Wirkung von Mikroorganismen berücksichtigen
 (z.B. Haltbarkeit, Hygiene, Zubereitung). Hygiene im Umgang mit Nahrungsmitteln, Mikroorganismen
+
+b
+
 können Gerichte mithilfe eines Rezeptes selbstständig zubereiten (z.B. Aargauer
 Rezepte).
+
+c
+
 können Eigenschaften von Nahrungsmitteln bei der Verarbeitung und Zubereitung
 berücksichtigen (z.B. Erhalt von Geschmack, Konsistenz, Nährwert; Veränderung durch
 Temperatur, Wasser, Fett). Nahrungsmittelgerechte Zubereitung
+
+d
+
 können Gerichte unter Berücksichtigung von gesundheitlichen und ökologischen
 Aspekten auswählen und zubereiten (z.B. Energie- und Nährwert von Nahrungsmitteln,
 nährstofferhaltende Zubereitung, saisonale Nahrungsmittel).
+
+e
+
 können Mahlzeiten situationsangepasst planen und zubereiten (z.B. wenig Zeit für die
 Nahrungszubereitung, Berücksichtigung von Nahrungsmittelunverträglichkeiten,
 vorhandene Nahrungsmittel verwerten, finanzielle Möglichkeiten). Mahlzeitenplanung
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -55272,24 +56870,37 @@ RZG.3.2.c
 Globale Herausforderungen der Ernährung
 WAH.4.5
 
-Die Schülerinnen und Schüler ...
-können an exemplarischen Lebensmitteln globale Zusammenhänge der
-Lebensmittelproduktion aufzeigen (z.B. Produktionsstandorte, Produktionsprozesse,
-Umgang mit Ressourcen wie Luft, Boden, Wasser, Arbeits- und
-Einkommensbedingungen). weltweite Produktion und Verteilung von Lebensmitteln
-können Lebensmittelangebote nach lokalen und globalen Wirkungen analysieren (z.B.
-Fleisch, Fisch, Gemüse, Früchte).
-setzen sich mit Fragen der zukünftigen Ernährungssicherung einer steigenden
-Weltbevölkerung auseinander. weltweite Ernährungssicherung
-können Handlungsmöglichkeiten als Beitrag zur weltweiten Ernährungssicherung
-diskutieren.
+3
 
 WAH
 4
 
+Die Schülerinnen und Schüler ...
+a
+
+können an exemplarischen Lebensmitteln globale Zusammenhänge der
+Lebensmittelproduktion aufzeigen (z.B. Produktionsstandorte, Produktionsprozesse,
+Umgang mit Ressourcen wie Luft, Boden, Wasser, Arbeits- und
+Einkommensbedingungen). weltweite Produktion und Verteilung von Lebensmitteln
+
+b
+
+können Lebensmittelangebote nach lokalen und globalen Wirkungen analysieren (z.B.
+Fleisch, Fisch, Gemüse, Früchte).
+
+c
+
+setzen sich mit Fragen der zukünftigen Ernährungssicherung einer steigenden
+Weltbevölkerung auseinander. weltweite Ernährungssicherung
+
+d
+
+können Handlungsmöglichkeiten als Beitrag zur weltweiten Ernährungssicherung
+diskutieren.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 349
 
@@ -55309,53 +56920,74 @@ situativ planen sowie zielgerichtet und effizient durchführen.
 Planung und Durchführung von Alltagsarbeiten
 WAH.5.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können die Vielfalt der Arbeiten eines Haushaltes benennen, sich über Anforderungen
 einer situations- und sachgerechten Arbeitsausführung informieren und diese
 ausprobieren. Haushaltsarbeiten
+
+b
+
 können alltägliche Arbeiten planen und realisieren, gezielt mit Ressourcen, Geräten und
 Werkzeugen umgehen und dabei Sicherheitsaspekte berücksichtigen (z.B.
 Nahrungszubereitung, Reinigungsarbeiten, Textilpflege). Arbeitsplanung, Arbeitsausführung:
 Ressourcen, Sicherheit
 
+c
+
 können alltägliche Arbeiten organisiert und effizient ausführen (z.B. Arbeitsverteilung
 und -koordination im Team, Geräteeinsatz bei der Nahrungszubereitung). Arbeitsorganisation: Vor-, Haupt- und Nacharbeiten; Arbeitseffizienz
+
+d
 
 können exemplarische Alltagsarbeiten eines Haushaltes ausführen, Arbeitsergebnisse
 reflektieren und optimieren (z.B. Unterhalts-, Reinigungs-, Organisationsarbeiten;
 Reinigungsmaterialien).
+
+e
+
 können bei alltäglichen Arbeiten (z.B. Planung und Zubereitung von Mahlzeiten) der
 Situation angepasst zwischen verschiedenen Handlungsalternativen abwägen, den
 Entscheid erproben und Erfahrungen reflektieren (z.B. bei kurzer Mittagspause,
 spontanem Dazukommen von Gästen).
-
-Querverweise
 
 2.
 
 Die Schülerinnen und Schüler können soziale, rechtliche und
 ökonomische Aspekte im Alltag und im Zusammenleben recherchieren.
 
+Querverweise
+
 Soziale, rechtliche, ökonomische Aspekte im Alltag
 WAH.5.2
 
 Die Schülerinnen und Schüler ...
+
+3
+a
 
 können sich bei Miet- und Kaufverträgen über vertragliche Bedingungen informieren
 und rechtliche sowie finanzielle Verpflichtungen einschätzen (z.B. Wohnungsmiete,
 Online-Shopping, Kleinkredite, Leasing, Reparaturen, Abonnements, Reisen). Miet- und
 Kaufvertrag
 
+b
+
 können unterschiedliche Formen des Zusammenlebens beschreiben, deren Chancen
 und Herausforderungen in der Gestaltung des Alltags diskutieren (z.B.
 Wohngemeinschaft, traditionelle Familie, Alleinerziehende, Patchworkfamilie). Vielfalt von
 Lebensformen
 
+c
+
+August 2022
+
 können Überlegungen zu Sicherheit und Vorsorge im Umgang mit Risiken des täglichen
 Lebens formulieren (z.B. obligatorische und freiwillige Versicherungen, finanzielle
 Reserven). Vorsorge
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -55368,9 +57000,14 @@ Fachbereichslehrplan | Wirtschaft, Arbeit, Haushalt | Kompetenzaufbau
 
 Querverweise
 
+d
+
 können sich über Informations- und Beratungsangebote von Fachstellen und
 Institutionen erkundigen (z.B. bei persönlichen, rechtlichen, finanziellen Fragen und
 Problemen).
+
+e
+
 können Versicherungsangebote im Hinblick auf Versicherungsleistung und
 Vertragsbedingungen untersuchen und vergleichen (z.B. Abstimmung von
 Situationsanforderung und Umfang der Versicherung, Rechte und Pflichten durch
@@ -55383,7 +57020,7 @@ WAH
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Räume, Zeiten, Gesellschaften | Kompetenzaufbau
 
@@ -55392,7 +57029,7 @@ Fachbereichslehrplan | Räume, Zeiten, Gesellschaften | Kompetenzaufbau
 Räume, Zeiten, Gesellschaften
 mit Geografie, Geschichte
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -55417,15 +57054,24 @@ Die Schülerinnen und Schüler können die Erde als Planeten beschreiben.
 Geografie: Planet Erde
 RZG.1.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können Merkmale der Erde als Planeten beschreiben.
 
 Gestalt der Erde, Neigung der Erdachse,
 
 Rotation, Erdrevolution
 
+b
+
 können Phänomene erklären, die sich aus Stellung und Bewegung der Erde im
 Sonnensystem ergeben. Jahreszeiten, Tageslängen, Zeitzonen
+
+c
+
 können verschiedene Weltbilder zeitlich und räumlich einordnen.
 
 Weltbilder
@@ -55441,7 +57087,11 @@ Die Schülerinnen und Schüler können Wetter und Klima analysieren.
 Geografie: Wetter und Klima
 RZG.1.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können verschiedene Landschaftszonen beschreiben und ihnen die sie
 kennzeichnenden klimatischen Grundlagen (z.B. Klimadiagramme) zuordnen.
 
@@ -55449,18 +57099,25 @@ Kalte Zone,
 
 gemässigte Zone, Subtropenzone und Tropenzone; Höhenstufen; kontinentale und ozeanische Lage
 
+b
+
 können Grosswetterlagen und grossräumige Windsysteme benennen und die daraus
 entstehenden typischen Wetterabläufe erklären. tropische Zirkulation; europäische Grosswetterlagen:
 Föhn, Frontverlauf, Bise
 
+RZG
+1
+
+c
+
 können sich über den Klimawandel informieren, Ursachen erläutern und Auswirkungen
 des Klimawandels auf verschiedene Regionen der Welt, insbesondere die Schweiz,
 einschätzen. Treibhauseffekt; Extremereignisse: Hochwasser
+
+d
+
 können die aktuelle Situation in die Klimaentwicklung einordnen sowie Beiträge zur
 Begrenzung des Klimawandels in der Zukunft formulieren.
-
-RZG
-1
 
 Aargauer Lehrplan Volksschule
 
@@ -55468,7 +57125,7 @@ BNE - Natürliche
 Umwelt und
 Ressourcen
 
-27.06.2018
+August 2022
 
 353
 
@@ -55496,18 +57153,26 @@ und
 Geografie: Naturphänomene und Naturereignisse
 RZG.1.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können Naturphänomene und Naturlandschaften (z.B. Glazial-, Auen-,
 Vulkanlandschaft) beschreiben und deren Entstehung als Ergebnis endogener und
 exogener Prozesse erklären. Plattentektonik, Erosion, Ablagerung
+
+b
+
 können sich über aktuelle Naturereignisse informieren und deren Ursachen
 erklären. Vulkanismus, Erdbeben, Murgang, Felssturz
+
+c
+
 können die Auswirkungen von Naturereignissen auf Lebenssituationen von Menschen
 und auf die Umwelt benennen und einschätzen.
 
-BNE - Natürliche
-Umwelt und
-Ressourcen
+d
 
 können Naturlandschaften und Spuren von Naturereignissen an ausserschulischen
 Lernorten erkennen und untersuchen.
@@ -55523,6 +57188,10 @@ können
 
 natürliche
 
+BNE - Natürliche
+Umwelt und
+Ressourcen
+
 Querverweise
 
 Ressourcen
@@ -55536,20 +57205,36 @@ NT.4.1
 Geografie: Rohstoffe und Energieträger
 RZG.1.4
 
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können für den Menschen wichtige natürliche Ressourcen (z.B. Gesteine, mineralische
 Rohstoffe, Wasser, Boden) und deren Nutzung nennen. Rohstoff, Ressource
+
+b
+
 können zwischen erneuerbaren und nicht-erneuerbaren Energieträgern unterscheiden
 (z.B. Sonnenstrahlen, Wasserkraft, Erdöl, Holz) und deren Vor- und Nachteile
 vergleichen. Energieträger
+
+c
+
 können Auswirkungen analysieren, die durch die Gewinnung, den Abbau und die
 Nutzung natürlicher Ressourcen auf Mensch und Umwelt entstehen.
+
+d
+
 können Probleme benennen, die sich aus dem begrenzten Vorkommen von natürlichen
 Ressourcen ergeben und daraus entstehende Interessenskonflikte untersuchen.
+
+e
+
 reflektieren das eigene Verhalten im Hinblick auf einen nachhaltigen Umgang mit
 natürlichen Ressourcen.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -55586,19 +57271,27 @@ und Frieden
 Geografie: Bevölkerung und Migration
 RZG.2.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können Bevölkerungsverteilungen und -entwicklungen in ausgewählten Regionen der
 Welt beschreiben und anhand von Bevölkerungsdiagrammen vergleichen. Globales
 Bevölkerungswachstum
+
+b
 
 können aktuelle Bevölkerungsbewegungen erkennen, diese räumlich und zeitlich
 strukturieren sowie Gründe für Migration erklären. Migration in die Schweiz; wirtschaftliche, soziale,
 ökologische und politische Migrationsgründe
 
-können diskutieren, welche Auswirkungen Migration auf die betroffenen Personen und
-die Aufnahmegesellschaft hat.
+c
 
 2.
+
+können diskutieren, welche Auswirkungen Migration auf die betroffenen Personen und
+die Aufnahmegesellschaft hat.
 
 Vorangehende Kompetenz: NMG.7.1, NMG.7.2, NMG.7.4
 
@@ -55614,28 +57307,40 @@ ERG.5.5
 Geografie: Lebensweisen und Ungleichheiten
 RZG.2.2
 
+3
+
+RZG
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können eigene Vorstellungen von vertrauten und fremden Lebensweisen darstellen, mit
 anderen vergleichen und ordnen. Mental Maps
+
+b
+
 können vergangene und gegenwärtige Lebensweisen in verschiedenen Räumen
 untersuchen, charakterisieren und vergleichen. Daseinsgrundfunktionen
+
+c
+
+können soziale Ungleichheiten beschreiben, deren Ursachen erklären und
+Lebensbedingungen in verschiedenen Lebensräumen bewerten. Armut, Hunger, Bildung
+
+d
+
+können Auswirkungen von sozialen Ungleichheiten untersuchen, Massnahmen zu deren
+Verringerung beurteilen (z.B. Millenniumsziele, Entwicklungszusammenarbeit) und
+entsprechende eigene Ideen entwickeln.
+
+Aargauer Lehrplan Volksschule
 
 FS1E.6.C.1.d
 FS2F.6.C.1.d
 FS3I.6.C.1.c
 
-können soziale Ungleichheiten beschreiben, deren Ursachen erklären und
-Lebensbedingungen in verschiedenen Lebensräumen bewerten. Armut, Hunger, Bildung
-können Auswirkungen von sozialen Ungleichheiten untersuchen, Massnahmen zu deren
-Verringerung beurteilen (z.B. Millenniumsziele, Entwicklungszusammenarbeit) und
-entsprechende eigene Ideen entwickeln.
-
-RZG
-2
-
-Aargauer Lehrplan Volksschule
-
-27.06.2018
+August 2022
 
 355
 
@@ -55653,13 +57358,25 @@ ländlichen Räumen analysieren.
 Geografie: Dynamik in Stadt und Land
 RZG.2.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können ihre Vorstellungen von städtischen und ländlichen Räumen (z.B. im Aargau dem Stadt- und Landkanton) darstellen, mit anderen vergleichen und hinterfragen.
+
+b
+
 können Merkmale und Funktionen von städtischen und ländlichen Räumen erkennen
 und vergleichen. Zentrums-, Erholungs-, Wohnfunktion, Bevölkerungsverteilung, Nationalitäten
+
+c
+
 können Entwicklungen und Veränderungen in städtischen und ländlichen Räumen
 untersuchen und benennen. Agglomeration, Siedlungsentwicklung, Verstädterung, Landflucht, Push/Pullfaktoren,
 Segregation
+
+d
 
 können Wechselwirkungen zwischen städtischen und ländlichen Räumen hinterfragen
 und daraus resultierende Auswirkungen auf Mensch und Umwelt ableiten.
@@ -55696,18 +57413,27 @@ Ressourcen
 Geografie: Mobilität und Transport
 RZG.2.4
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können an Beispielen aus der Schweiz und im weltweiten Kontext die Entwicklung des
 Transports von Personen und Gütern, sowie die Entwicklung der Nachrichtentechnik
 analysieren.
+
+b
+
 können die Auswirkungen von Transport und Mobilität auf Mensch, Umwelt und
 Raumstrukturen (z.B. im Kanton Aargau) untersuchen und benennen. öffentlicher Verkehr,
 Individualverkehr
 
+c
+
+August 2022
+
 kennen Kriterien für ein nachhaltiges und sicheres Mobilitätsverhalten und können
 diese für die Reflexion des eigenen Mobilitätsverhaltens anwenden.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -55736,26 +57462,38 @@ NT.9.3
 Geografie: Tourismus
 RZG.2.5
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können das Verhalten von Tourist/innen beschreiben und im Vergleich mit statistischen
 Kennzahlen einordnen (z.B. Destinationen, Zweck, Dauer, Form, Übernachtung,
 Verkehrsmittel).
+
+b
+
 können Formen des Tourismus am Beispiel des Schweizer Alpenraumes und des
 Mittelmeerraumes beschreiben sowie die wirtschaftliche Bedeutung für ausgewählte
 Regionen charakterisieren. Individualtourismus, Massentourismus, sanfter Tourismus
+
+c
+
 können den Einfluss touristischer Aktivitäten auf Gebirgs- und Küstenregionen
 einschätzen und deren Auswirkungen für Mensch und Umwelt benennen. Winter- und
 Sommertourismus, Verkehr, Infrastruktur, Landschaftsveränderungen
 
-können die Anliegen des nachhaltigen Tourismus erklären und reflektieren sie in Bezug
-auf die eigene Feriengestaltung.
+d
 
 RZG
 2
 
+können die Anliegen des nachhaltigen Tourismus erklären und reflektieren sie in Bezug
+auf die eigene Feriengestaltung.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 357
 
@@ -55782,21 +57520,36 @@ NT.9.3
 Geografie: Natürliche Systeme
 RZG.3.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können natürliche Systeme charakterisieren und räumlich einordnen.
 
 Regenwald, Meer,
 
 Arktis/Antarktis, Gebirge, Wüsten, Städte
 
+b
+
 können Nutzungsformen natürlicher Systeme (z.B. Landwirtschaft, Fischfang,
 Rohstoffgewinnung, Tourismus, Besiedlung) untersuchen und den Nutzungswandel im
 Verlauf der Zeit beschreiben. Kulturlandschaftswandel in der Schweiz
+
+c
+
 können die Auswirkungen der Nutzung natürlicher Systeme auf das Landschaftsbild
 und den Verbrauch natürlicher Ressourcen ableiten. Desertifikation, Waldrodung, Bewässerung
+
+d
+
 können sich über Interessenskonflikte bei der Nutzung natürlicher Systeme
 informieren, diese abwägen und Eingriffe des Menschen in natürliche Systeme
 bewerten.
+
+e
+
 können Schutzmassnahmen von natürlichen Systemen bewerten (z.B. Nationalparks,
 Umweltlabels, Kampagnen) und über mögliche nachhaltige Nutzungen nachdenken.
 
@@ -55817,16 +57570,24 @@ RZG.3.2
 
 Die Schülerinnen und Schüler ...
 
+3
+a
+
 können verschiedene Wirtschaftsräume beschreiben und unterscheiden.
 
 Agrarräume,
 
 Industrieregionen, Dienstleistungszentren
 
+b
+
 können landwirtschaftliche Produktionsformen hinsichtlich ihrer Auswirkungen auf die
 Landschaft, den Verbrauch natürlicher Ressourcen und die Arbeitssituation der
 Menschen vergleichen und einschätzen sowie regionale und globale Verflechtungen
 erläutern. Landwirtschaftliche Produktionsformen: Berglandwirtschaft, Plantage
+
+c
+
 können die Produktion von industriellen Gütern und die Bereitstellung von
 Dienstleistungen hinsichtlich ihrer räumlichen und sozialen Auswirkungen
 untersuchen, sowie regionale und globale Verflechtungen erläutern. Bedarf an Ressourcen wie
@@ -55837,11 +57598,13 @@ WAH.4.5
 
 Boden, Wasser, Arbeitskräfte
 
+d
+
 können räumliche Veränderungen beschreiben, die sich aufgrund des Strukturwandels
 ergeben haben (z.B. Landwirtschaft - Industrie - Dienstleistung). Umnutzung und Aufwertung
 ehemaliger Industriezentren; Rolle der Kommunikationsmedien
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -55853,6 +57616,8 @@ RZG
 Fachbereichslehrplan | Räume, Zeiten, Gesellschaften | Kompetenzaufbau
 
 Querverweise
+
+e
 
 setzen sich mit der nachhaltigen Produktion von Gütern auseinander und können
 Erkenntnisse in Bezug auf das eigene Verhalten reflektieren.
@@ -55885,15 +57650,21 @@ PB
 Geografie: Raumplanung
 RZG.3.3
 
+Die Schülerinnen und Schüler ...
+
+3
+
 RZG
 3
 
-Die Schülerinnen und Schüler ...
+a
 
 können die gesellschaftliche Bedeutung geografischer und raumplanerischer
 Fragestellungen in Medien erkennen, sie auswerten und darüber diskutieren.
 
 MI.1.2.h
+
+b
 
 können fachliche Grundlagen bei raumplanerischen Prozessen erarbeiten (z.B.
 Siedlungsraumgestaltung, Umzonung), verschiedene Positionen dazu nennen und sich
@@ -55905,7 +57676,7 @@ Ressourcen
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 359
 
@@ -55926,19 +57697,28 @@ Die Schülerinnen und Schüler können Orte lokalisieren.
 Geografie: Topografie und Orientierungsraster
 RZG.4.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können zu Lernsituationen passende Orte auf Karten, analogen und digitalen Globen
 sowie Satellitenbildern in verschiedenen Massstabsebenen einzeichnen und
 auffinden. Kontinente, Ozeane, Gebirge, Länder, Ortschaften, Gewässer, Grosslandschaften
+
+b
+
+können die Lage von ausgewählten Orten mithilfe von Raummerkmalen geografisch
+charakterisieren (z.B. am Meer, im Alpenvorland, in aridem Gebiet).
+
+c
+
+können Orte in räumliche Orientierungsraster einordnen.
 
 MI - Recherche und
 Lernunterstützung
 MI - Produktion und
 Präsentation
-
-können die Lage von ausgewählten Orten mithilfe von Raummerkmalen geografisch
-charakterisieren (z.B. am Meer, im Alpenvorland, in aridem Gebiet).
-können Orte in räumliche Orientierungsraster einordnen.
 
 Gradnetz, Vegetationszonen,
 
@@ -55956,26 +57736,38 @@ auswerten.
 Geografie: Karten und Orientierungsmittel
 RZG.4.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können verschiedene Kartendarstellungen (z.B. euro- oder polzentriert, verzerrte
 Kartogramme) beschreiben und vergleichen.
+
+b
+
 können verschiedene Karten und Orientierungsmittel zur Beantwortung von
 Fragestellungen nutzen und auswerten. Orientierungsmittel: Sachtext, Bild, Blockbild, Profil, Statistik,
 Diagramm, Modell
 
-MI - Recherche und
-Lernunterstützung
-MI - Recherche und
-Lernunterstützung
+August 2022
+
+c
 
 können Kartenskizzen und einfache Karten zeichnen.
+
+d
+
 können räumliche Situationen und Problemstellungen in Modellen darstellen (z.B.
 Tellurium, Sandkasten, Grundwassermodell) und mithilfe einfacher Experimente
 untersuchen.
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+MI - Recherche und
+Lernunterstützung
+MI - Recherche und
+Lernunterstützung
 
 RZG
 4
@@ -55995,11 +57787,28 @@ Die Schülerinnen und Schüler können sich im Realraum orientieren.
 Geografie: Orientierung im Realraum
 RZG.4.3
 
+3
+
+RZG
+4
+
 Die Schülerinnen und Schüler ...
+a
+
 können mithilfe von Karten und Orientierungsmitteln den eigenen Standort bestimmen
 sowie Orte und Objekte im Realraum auffinden. Koordinaten
+
+b
+
 können sich mithilfe von Orientierungsmitteln (z.B. Kompass, GPS, Rallyekarte,
 Verkehrsnetzplan) im Realraum fortbewegen.
+
+c
+
+können einfache Kartierungen zu ausgewählten Fragestellungen im Realraum
+vornehmen.
+
+Aargauer Lehrplan Volksschule
 
 MI - Recherche und
 Lernunterstützung
@@ -56007,15 +57816,7 @@ MI - Recherche und
 Lernunterstützung
 BS.1.A.1.3f
 
-können einfache Kartierungen zu ausgewählten Fragestellungen im Realraum
-vornehmen.
-
-RZG
-4
-
-Aargauer Lehrplan Volksschule
-
-27.06.2018
+August 2022
 
 361
 
@@ -56037,10 +57838,16 @@ Schweiz erklären.
 Geschichte: Schweizer Geschichte
 RZG.5.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können wichtige Ereignisse aus Entstehung und Entwicklung der Eidgenossenschaften
 kurz erklären und berühmten Bildern zuordnen. Ursprungsmythen, Eidgenossenschaften, Gegensatz
 Stadtorte-Landorte, Konfessionelle Spaltung, Entstehung des Kantons Aargau, Revolution im Aargau
+
+b
 
 können Entstehung und Entwicklung der Schweiz als Bundesstaat schildern und in
 einen europäischen Zusammenhang stellen. Helvetik, Bundesstaat, Nation
@@ -56050,12 +57857,16 @@ Demokratie und
 Menschenrechte
 PB
 
+c
+
 können zu einem wichtigen Ereignis der Schweizer Geschichte im 20. Jahrhundert
 Ursachen, Verlauf und Folgen aufzeigen. Schweiz während der Zeit der Weltkriege; Landesstreik; Schweiz im
 
 ERG.3.2.c
 
 Kalten Krieg, in der Hochkonjunktur; Frauenstimmrecht
+
+d
 
 können zu ausgewählten Veränderungen in der Schweiz der letzten 200 Jahre
 selbstständig Materialien finden und damit die Veränderungen veranschaulichen (z.B.
@@ -56080,6 +57891,9 @@ RZG.5.2
 
 Die Schülerinnen und Schüler ...
 
+3
+a
+
 können die Entwicklung der Erwerbssektoren am Beispiel der Schweiz aufzeigen und
 erläutern (z.B. Veränderungen der Anzahl Bauernhöfe in der Schulgemeinde,
 Entwicklung der Anzahl Beschäftigten in den drei Erwerbssektoren im 19. und 20.
@@ -56087,12 +57901,17 @@ Jahrhundert in der Schweiz, Entwicklung des Aargaus vom Landwirtschafts- zum
 Industrie- und Technikkanton). Wandel von der Agrar- zur Industrie- und zur Dienstleistungsgesellschaft; Schweiz
 als Auswanderungs- und Einwanderungsland
 
+August 2022
+
+b
+
 können die Veränderung eines Berufs im Laufe der Zeit darstellen (z.B. mit Bild-,
 Textquellen). Technischer Fortschritt
+
+c
+
 können Auswirkungen von wirtschaftlichen Veränderungen auf einzelne Menschen
 erklären (z.B. Technisierung, Inflation, Hochkonjunktur, Energieknappheit).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -56115,13 +57934,21 @@ der Schweiz in verschiedenen Jahrhunderten vergleichen.
 Geschichte: Schweizer Geschichte
 RZG.5.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können die Veränderungen eines Ortes im Verlaufe der Zeit dokumentieren und
 erklären (z.B. Schulhaus, Dorfplatz, Stadtbild, Strasse, Tal). Schulgeschichte, Orts- und
 Regionalgeschichte
 
+b
+
 können einzelne Aspekte des Alltagslebens aus verschiedenen Zeiten vergleichen und
 Ursachen von Veränderungen benennen (z.B. Wohnen, Ernährung, Freizeit). Alltagsgeschichte
+
+c
 
 können einzelne Schweizerinnen und Schweizer porträtieren, die einen wichtigen
 Beitrag zur Entwicklung des Zusammenlebens oder der sozialen Gerechtigkeit in der
@@ -56137,19 +57964,21 @@ Verständigung
 
 Zivilcourage
 
-können eine Quelle oder eine Darstellung zum Alltag eines Menschen in der Schweiz in
-einer Bibliothek oder einem Archiv finden, lesen und analysieren (z.B. zu Familie,
-Gesundheit, Mobilität).
+d
 
 RZG
 5
+
+können eine Quelle oder eine Darstellung zum Alltag eines Menschen in der Schweiz in
+einer Bibliothek oder einem Archiv finden, lesen und analysieren (z.B. zu Familie,
+Gesundheit, Mobilität).
 
 Aargauer Lehrplan Volksschule
 
 MI - Recherche und
 Lernunterstützung
 
-27.06.2018
+August 2022
 
 363
 
@@ -56171,10 +58000,16 @@ Neuzeit bis heute in ausgewählten Längsschnitten erzählen.
 Geschichte: Weltgeschichte
 RZG.6.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können mit Materialien aufzeigen, wie sich das Bild der Welt zu Beginn der Neuzeit
 verändert hat (z.B. mit Karten, Bildern zu Entdeckungsreisen). Neuzeit: Kulturbegegnungen,
 Weltbild
+
+b
 
 BNE - Kulturelle
 Identitäten und
@@ -56185,9 +58020,14 @@ können an einem geschichtlichen Umbruch der frühen Neuzeit darlegen, wie sich
 Denken und Leben von Menschen verändert haben. Europäische Expansion, Reformation, Absolutismus,
 Aufklärung
 
+c
+
 können einen groben Überblick zur Geschichte vom Beginn der Neuzeit bis heute
 entwickeln (z.B. mit einem einfachen Zeitstrahl, einer Tabelle mit Informationen aus
 verschiedenen Kontinenten). Vergangenheit, Gegenwart, Zukunft
+
+d
+
 können eine kurze historische Darstellung einer ausgewählten Region vom Beginn der
 Neuzeit bis heute verfassen (z.B. zum Heimatland, zum Ferienziel, zu den USA, zum
 Nahen Osten, zu China).
@@ -56204,14 +58044,20 @@ Die Schülerinnen und Schüler können Kontinuitäten und Umbrüche im
 Geschichte: Weltgeschichte
 RZG.6.2
 
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können Ursachen und Folgen der Französischen Revolution erklären.
 
 Ständegesellschaft;
 
 Französische Revolution: Freiheit, Gleichheit
 
-27.06.2018
+b
 
 können zu einem Aspekt der Industrialisierung verschiedene Informationen finden und
 miteinander vergleichen (z.B. ein Bild, eine Textquelle, ein Erlebnisbericht zur
@@ -56220,6 +58066,8 @@ Dampfmaschine). Industrialisierung im Kanton Aargau, Soziale Frage, Kinderarbeit
 MI - Recherche und
 Lernunterstützung
 
+c
+
 können mit vorgegebenen Materialien eine kurze, historisch sachgerechte Geschichte
 zum 19. Jahrhundert erzählen. Imperialismus, Kolonialismus, Nationalismus
 
@@ -56227,6 +58075,8 @@ BNE - Politik,
 Demokratie und
 Menschenrechte
 PB
+
+d
 
 können Materialien zu Erfindungen und Entdeckungen im 19. Jahrhundert erschliessen
 und damit Ursache, Verlauf und Wirkung der Veränderung darstellen.
@@ -56258,9 +58108,14 @@ RZG.6.3
 
 Die Schülerinnen und Schüler ...
 
+3
+a
+
 können darlegen, warum das 20. Jahrhundert als Zeitalter der Extreme bezeichnet
 wird. Weltkriege, Faschismus, Kommunismus, Holocaust, Kalter Krieg, Unabhängigkeitsbewegung, Globalisierung,
 Bürgerkrieg, Terrorismus
+
+b
 
 können die Geschichte von ausgewählten Institutionen und Menschen erzählen, die sich
 im 20. und 21. Jahrhundert für Freiheit, Frieden, Wohlstand, Gerechtigkeit oder
@@ -56277,12 +58132,14 @@ Frieden
 
 Migration, Asyl
 
-können anhand vorgegebener Materialien Geschichten von Krieg betroffener Menschen
-aus den letzten 50 Jahren erzählen und diese in einen geschichtlichen Zusammenhang
-stellen.
+c
 
 RZG
 6
+
+können anhand vorgegebener Materialien Geschichten von Krieg betroffener Menschen
+aus den letzten 50 Jahren erzählen und diese in einen geschichtlichen Zusammenhang
+stellen.
 
 Aargauer Lehrplan Volksschule
 
@@ -56290,7 +58147,7 @@ BNE - Globale
 Entwicklung und
 Frieden
 
-27.06.2018
+August 2022
 
 365
 
@@ -56312,27 +58169,39 @@ geschichtlichen Bildungsorten zurechtfinden und sie zum Lernen nutzen.
 Geschichte: Geschichtskultur
 RZG.7.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können nach einem Museumsbesuch einen Ausstellungsgegenstand beschreiben und
 dazu eine Geschichte erzählen. Museum
+
+b
+
 können eine Karte relevanter Denkmäler und historisch bedeutsamer Orte in der
 eigenen Umgebung erstellen. Denkmal, historischer Schauplatz, Erinnerungsort
+
+c
+
 können erklären, woran ein ausgewähltes Denkmal erinnert.
 
-Recherche
-
-BNE - Kulturelle
-Identitäten und
-interkulturelle
-Verständigung
+d
 
 können Mitschülerinnen/Mitschüler durch einen Teil eines Museums oder eines
 historischen Schauplatzes führen und dabei ausgewählte Gegenstände bzw. Orte
 erklären.
 
+Recherche
+
 Vorangehende Kompetenzen: NMG.9.4
 
 2.
+
+BNE - Kulturelle
+Identitäten und
+interkulturelle
+Verständigung
 
 Querverweise
 
@@ -56342,21 +58211,32 @@ Unterhaltung nutzen.
 Geschichte: Geschichtskultur
 RZG.7.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können zu einem selber gewählten geschichtlichen Thema unterschiedliche Materialien
 finden, diese fachgerecht beschreiben und nach Quellenarten ordnen. Textquelle, Bildquelle,
 historische Karikatur, Fotografie, historische Karte und Geschichtskarte
+
+b
 
 können eine populäre Geschichtsdarstellung zu einem historischen Thema
 zusammenfassen und in einen historischen Zusammenhang stellen. populäre
 Geschichtsdarstellung: historischer Comic, Spielfilm, historisches Jugendbuch
 
+August 2022
+
+c
+
 können zu einer ausgewählten populären Geschichtsdarstellung weitere Materialien
 finden und diese mit der Darstellung vergleichen. Quelle und Darstellung, Quellenkritik
+
+d
+
 können erklären, wie Geschichte ihr Leben beeinflusst hat und worin für sie selber der
 Nutzen der Beschäftigung mit Geschichte liegt.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -56379,24 +58259,37 @@ Erkenntnisse über die Vergangenheit gewinnen.
 Geschichte: Geschichtskultur
 RZG.7.3
 
-Die Schülerinnen und Schüler ...
-können zur Geschichte des eigenen Lebens Quellen finden und in eine Erzählung
-integrieren. Biografie: Fotografien, Gegenstände, Urkunden
-können bei einem historischen Gegenstand darstellen, wie Menschen damit
-umgegangen sind und wozu er diente (z.B. altes Spinnrad, Waschbrett, Setzkasten,
-Dreschflegel). historischer Gegenstand
-können zu einem geschichtlichen Ereignis oder Phänomen ein Zeitzeugeninterview
-durchführen und dokumentieren. Zeitzeugen-Interview
-können ein selber durchgeführtes Zeitzeugeninterview mit anderen Quellen anreichern
-(z.B. mit Fotografien, Zeitungsberichten, Statistiken) und in einen geschichtlichen
-Zusammenhang stellen.
+3
 
 RZG
 7
 
+Die Schülerinnen und Schüler ...
+a
+
+können zur Geschichte des eigenen Lebens Quellen finden und in eine Erzählung
+integrieren. Biografie: Fotografien, Gegenstände, Urkunden
+
+b
+
+können bei einem historischen Gegenstand darstellen, wie Menschen damit
+umgegangen sind und wozu er diente (z.B. altes Spinnrad, Waschbrett, Setzkasten,
+Dreschflegel). historischer Gegenstand
+
+c
+
+können zu einem geschichtlichen Ereignis oder Phänomen ein Zeitzeugeninterview
+durchführen und dokumentieren. Zeitzeugen-Interview
+
+d
+
+können ein selber durchgeführtes Zeitzeugeninterview mit anderen Quellen anreichern
+(z.B. mit Fotografien, Zeitungsberichten, Statistiken) und in einen geschichtlichen
+Zusammenhang stellen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 367
 
@@ -56422,16 +58315,27 @@ PB.1.1
 Geschichte: Politische Bildung
 RZG.8.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können darlegen, wie Demokratie entstanden ist, wie sie sich weiterentwickelt hat und
 sich von anderen Regierungsformen unterscheidet. Demokratie, Volkssouveränität, Machtbegrenzung,
 Bürgerrecht
 
+b
+
 können die drei Gewalten auf Gemeinde-, Kantons- und Bundesebene unterscheiden
 und aufzeigen, welche Aufgaben sie lösen. Verfassung, Gewaltenteilung, Regierung, Parlament, Gericht
+
+c
+
 können wichtige Besonderheiten der Schweizer Demokratie sowie die daraus
 resultierenden Rechte und Pflichten erklären. Föderalismus, Volk, Gemeinde, direkte Demokratie,
 Initiative, Referendum, Parteien, Verbände
+
+d
 
 können zu aktuellen Problemen und Kontroversen Stellung beziehen, dabei persönliche
 Erfahrungen im schulischen und ausserschulischen Alltag einbeziehen und die
@@ -56458,15 +58362,24 @@ RZG.8.2
 
 Die Schülerinnen und Schüler ...
 
+3
+
+August 2022
+
+a
+
 können Kinder- und Menschenrechte erläutern.
 
-Grundrechte, Menschenrechte, Menschenwürde
+b
 
 können die Bedeutung von Kinder- und Menschenrechten für den eigenen Alltag und die
 Schulgemeinschaft erkennen und einschätzen. Diskriminierung
+
+c
+
 können historische Beispiele schildern, die zu einer besseren Durchsetzung der Kinderund Menschenrechte geführt haben.
 
-27.06.2018
+Grundrechte, Menschenrechte, Menschenwürde
 
 Aargauer Lehrplan Volksschule
 
@@ -56492,19 +58405,29 @@ RZG.8.3
 
 Die Schülerinnen und Schüler ...
 
-können ausgewählte Ziele und Anliegen sowie die Entwicklung einer internationalen
-Organisation beschreiben, bei der die Schweiz Mitglied ist. UNO
-können Phasen der europäischen Einigung aufzählen und dabei die Position der
-Schweiz charakterisieren. Neutralität; Europarat; OSZE
-können unterschiedliche Positionen zum Verhältnis Schweiz - Europa skizzieren und
-selber dazu Stellung nehmen.
+3
 
 RZG
 8
 
+a
+
+können ausgewählte Ziele und Anliegen sowie die Entwicklung einer internationalen
+Organisation beschreiben, bei der die Schweiz Mitglied ist. UNO
+
+b
+
+können Phasen der europäischen Einigung aufzählen und dabei die Position der
+Schweiz charakterisieren. Neutralität; Europarat; OSZE
+
+c
+
+können unterschiedliche Positionen zum Verhältnis Schweiz - Europa skizzieren und
+selber dazu Stellung nehmen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Räume, Zeiten, Gesellschaften | Planungsbeispiel
 
@@ -56514,7 +58437,7 @@ Planungsbeispiel
 Bezüge zwischen Geografie und
 Geschichte
 
-27.06.2018
+August 2022
 
 Werden Geografie und Geschichte parallel unterrichtet, sind Bezüge
 zwischen den beiden Fachperspektiven möglich. In der nachfolgenden
@@ -56541,7 +58464,7 @@ Fachbereichslehrplan | Räume, Zeiten, Gesellschaften | Planungsbeispiel
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Ethik, Religionen, Gemeinschaft | Kompetenzaufbau
 
@@ -56550,7 +58473,7 @@ Fachbereichslehrplan | Ethik, Religionen, Gemeinschaft | Kompetenzaufbau
 Ethik, Religionen, Gemeinschaft
 mit Lebenskunde
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -56577,16 +58500,29 @@ BNE - Gesundheit
 Menschliche Grunderfahrungen
 ERG.1.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können in Erzählungen und Berichten prägende Lebenserfahrungen entdecken und
 interpretieren (z.B. Glück, Erfolg, Scheitern, Beziehung, Selbstbestimmung, Krankheit,
 Krieg).
+
+b
+
 können Erfahrungen des Heranwachsens bzw. Erwachsenwerdens reflektieren (z.B. in
 Bezug auf Beziehungen, Abhängigkeit, Autonomie), indem sie auf Veränderungen und
 Entwicklungen achten.
+
+c
+
 können Grenzerfahrungen betrachten (z.B. Schritte ins Unbekannte, Risikoverhalten,
 Gefahr, Rettung, Tod), indem sie deren Unumgänglichkeit, Fragwürdigkeit und
 Faszination reflektieren.
+
+d
+
 können für prägende Erfahrungen Ausdrucksmöglichkeiten suchen und Worte finden
 für Fragen, die sie selber beschäftigen.
 
@@ -56602,22 +58538,35 @@ Die Schülerinnen und Schüler können philosophische Fragen stellen und
 Philosophieren
 ERG.1.2
 
+3
+
+ERG
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 können in einfachen Texten aus verschiedenen Zeiten und Kulturen philosophische
 Fragen und Überlegungen entdecken (z.B. Anekdote, Erzählung, Sinnspruch).
+
+b
+
 können in philosophischen Gesprächen Gedankenexperimente einsetzen (z.B. Stell dir
 vor,... Wenn du hättest entscheiden müssen,... Wenn du die Möglichkeit hättest,...).
+
+c
+
 können in Diskussionen oder Debatten philosophische Fragen identifizieren und
 Begriffe klären (z.B. Inwiefern gibt es Grenzen der Toleranz? Gehört Gewalt zur
 Gesellschaft? Muss oder kann es Gerechtigkeit geben? Was darf man alles
 verbieten?). Philosophieren
+
+d
+
 können Informationen und Positionen zu aktuellen gesellschaftlichen
 Herausforderungen und Konflikten bezüglich Interessen und Wahrheitsgehalt
 hinterfragen (z.B. Schutz und Verwendung von Daten, Umweltfragen,
 Friedenssicherung).
-
-ERG
-1
 
 Aargauer Lehrplan Volksschule
 
@@ -56625,7 +58574,7 @@ BNE - Globale
 Entwicklung und
 Frieden
 
-27.06.2018
+August 2022
 
 373
 
@@ -56651,13 +58600,25 @@ Verständigung
 Werte und Normen
 ERG.2.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können über Sinn und Nutzen gesellschaftlicher und individueller Werte und Normen
 nachdenken und Normen entsprechend aushandeln. Werte, Normen, Regeln, Legitimation, Legitimität
+
+b
+
 können alltägliche Situationen und gesellschaftliche Konstellationen (z.B. Jung/Alt,
 Arbeitschancen, Bürgerrechte und -pflichten, Gesundheitswesen) im Hinblick auf
 grundlegende Werte wie Gerechtigkeit, Freiheit, Verantwortung und Menschenwürde
 betrachten und diskutieren. Gerechtigkeit, Freiheit, Verantwortung, Menschenwürde
+
+c
+
+können an exemplarischen Beispielen nachvollziehen, wie sich Werte und Normen in
+ihrer Umgebung oder in der Gesellschaft wandeln. Wertewandel, Autoritäten, Gründe, Begründungen,
 
 BNE - Politik,
 Demokratie und
@@ -56665,8 +58626,6 @@ Menschenrechte
 RZG.8.2
 PB
 
-können an exemplarischen Beispielen nachvollziehen, wie sich Werte und Normen in
-ihrer Umgebung oder in der Gesellschaft wandeln. Wertewandel, Autoritäten, Gründe, Begründungen,
 Generationen, Epochen
 
 Vorangehende Kompetenzen: NMG.11.4
@@ -56684,32 +58643,46 @@ RZG.8.2
 Ethische Urteilsbildung
 ERG.2.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können erlebte, beobachtete oder erzählte Situationen anhand der Perspektiven
 verschiedener Beteiligter beurteilen.
+
+b
+
 können Massstäbe ethischer Beurteilung reflektieren.
 
 Werte, Normen, religiöse Vorstellungen,
 
 Deklarationen, Instanzen
 
+August 2022
+
+c
+
 können die Bedeutung des Gewissens für moralische, rechtliche, ethische Fragen und
 Konflikte einschätzen und respektieren. Gewissen
+
+d
+
 können im alltäglichen Handeln oder gesellschaftlichen Umfeld Benachteiligungen und
 Diskriminierungen erkennen und entsprechende Regeln diskutieren (z.B. Chancen,
 Zutritt, Ausschluss, Sprachgebrauch). Diskriminierung, Emanzipation, Rechte, Interessen, Bedürfnisse
+
+e
+
+können kontroverse Fragen diskutieren, Positionen, deren Interessen und
+Begründungen vergleichen und einen Standpunkt vertreten.
+
+Aargauer Lehrplan Volksschule
 
 BNE - Politik,
 Demokratie und
 Menschenrechte
 PB
-
-können kontroverse Fragen diskutieren, Positionen, deren Interessen und
-Begründungen vergleichen und einen Standpunkt vertreten.
-
-27.06.2018
-
-Aargauer Lehrplan Volksschule
 
 ERG
 2
@@ -56738,19 +58711,28 @@ Verständigung
 Religionen in Gesellschaft und Medien
 ERG.3.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können am Ort oder auf Reisen religiöse Spuren oder religiöse Stätten identifizieren und
 in ihrem Kontext betrachten. Zeichen, Symbole, Religionen
+
+b
+
 können in kulturellen Werken (z.B. der Populärkultur) religiöse Motive erkennen und
 nach ihrer Bedeutung fragen (z.B. biblische Gestalten in Bildern, Malerei, Musik, Film,
 Literatur, Bauten). Biblische Personen, Engel, Heilige, Gottesbilder
 
-BG.3.A.1.1c
-MU.2.C.1.1h
+c
 
 können in alltäglicher Umgebung, in kulturell bedingten Lebensweisen oder
 Lebensstilen religiöse Aspekte identifizieren und im Kontext ihrer Verwendung deuten
 (z.B. Kleidung, Accessoires, Musik, Wohnen). abstrakte, figürliche, konkrete Kunst
+
+d
+
 können Medienbeiträge zu Aspekten von Religionen und Kulturen vergleichen, nach
 ihrem sachlichen Gehalt fragen sowie hinterfragen, wie Religionen und Kulturen in den
 Medien dargestellt werden. Sachverhalte, Deutungen, Zuschreibungen
@@ -56767,6 +58749,9 @@ in
 gesellschaftlichen
 Zusammenhängen einschätzen.
 
+BG.3.A.1.1c
+MU.2.C.1.1h
+
 MI.1.2.h
 
 Querverweise
@@ -56777,12 +58762,22 @@ PB
 Rolle und Wirkungen von Religion
 ERG.3.2
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 erkunden eine soziale oder kulturelle Einrichtung (z.B. gemeinnützige Einrichtung,
 Schule, Friedhof, Kloster, Veranstaltung) und können anhand deren Geschichte den
 religiösen Hintergrund erkennen.
+
+b
+
 können positive, ambivalente und negative Wirkungen von Religion einschätzen (z.B.
 soziale Netze, Integration, Meinungsbildung, Orientierung, Fundamentalismus).
+
+c
+
 können an der Geschichte des Judentums im Kanton Aargau, in der Schweiz und
 Europa Erfahrungen religiöser und kultureller Minderheiten exemplarisch
 aufzeigen. Diaspora, Identität, Toleranz, Emanzipation, Antisemitismus, Schoah/Holocaust, öffentliche Anerkennung,
@@ -56792,15 +58787,17 @@ RZG.5.1.d
 
 Zionismus
 
-können aktuelle Debatten auf religiöse bzw. weltanschauliche Standpunkte (z.B.
-Fundamentalismus, Säkularismus) und diskriminierende Zuschreibungen untersuchen.
+d
 
 ERG
 3
 
+können aktuelle Debatten auf religiöse bzw. weltanschauliche Standpunkte (z.B.
+Fundamentalismus, Säkularismus) und diskriminierende Zuschreibungen untersuchen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 375
 
@@ -56826,10 +58823,16 @@ Verständigung
 Texte und Lehren
 ERG.4.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können exemplarische religiöse Texte mit ihrer kulturellen Herkunft erschliessen (z.B.
 Ursprung, Epoche, Alltagswelt). Tora, Tenach, Bibel, Altes und Neues Testament, Evangelien, Koran, Sunna,
 Hadith
+
+b
 
 können erläutern, wie heilige Schriften überliefert wurden und wie sie studiert und
 verwendet werden. mündliche Überlieferung, Handschrift, Buchdruck, Übersetzung; Schriften,Ikonographie, Rezitation,
@@ -56838,12 +58841,16 @@ D.5.B.1.d
 
 Meditation, Lesung, Auslegung
 
+c
+
 können die Bedeutung zentraler Gestalten aus den Religionen anhand von Leben und
 Lehren sowie ihrer Darstellung und Verehrung erläutern. Die Schülerinnen und Schüler
 können diese aus verschiedenen Perspektiven betrachten (z.B. historisch, ästhetisch,
 kulturell). Abraham: Sarah, Isaak, Hagar, Ismael; Mose: Auszug aus Ägypten, Offenbarung am Sinai; Jesus: Maria, Jünger
 und Jüngerinnen, Kreuz und Auferstehung; Mohammed: Chadidscha, Offenbarung des Korans, Mekka und Medina; Buddha:
 Ausfahrten, Erwachen
+
+d
 
 können in ausgewählten religiösen Texten Vorstellungen, Auslegungen und Lehren der
 betreffenden Religionen erschliessen.
@@ -56875,21 +58882,34 @@ Verständigung
 Rituale
 ERG.4.2
 
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können Gebäude verschiedener Religionen mit ihrer wesentlichen Ausstattung korrekt
 benennen, beschreiben (z.B. Eindrücke, Merkmale, Stil) und sachlich erläutern (z.B.
 Funktion, Gebrauch). Kirche, Moschee, Synagoge, Tempel
 wissen, wie sie sich als Besucher/in rücksichtsvoll verhalten.
+
+b
+
 können Übergangsrituale des Erwachsenwerdens in verschiedenen Religionen und
 Kulturen erläutern. Bar Mizwa, Firmung, Konfirmation, Pubertätsfeste, Hochzeit
+
+c
+
 können ausgewählte Gebote und Regeln verschiedener Religionen erläutern und
 entsprechende Auslegungen, Bräuche und Verhaltensweisen im Alltag erkennen und
 respektieren (z.B. Ernährung, Kleidung, Ruhezeiten).
+
+d
+
 können Angehörigen verschiedener Religionen und Weltsichten begegnen und
 respektieren, wie sie in ihrer Lebensgestaltung Traditionen einbeziehen (z.B. Rituale in
 der Familie, in der Gemeinschaft).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -56916,16 +58936,29 @@ Verständigung
 Festtraditionen
 ERG.4.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können ihre unterschiedlichen Erfahrungen mit Festtraditionen austauschen.
+
+b
+
 können an einem Beispiel beschreiben, wie sich Festtraditionen in Familie und
 Gesellschaft verändern und den Wandel kulturell einordnen (z.B. Generationen,
 Migration, Modernisierung).
+
+c
+
 können Festzeiten verschiedener Religionen vergleichen (z.B. Bräuche, Symbole,
 Geschichten, religiöser Gehalt und Bedeutung, soziale Funktion, gesellschaftliche
 Bedeutung).
 respektieren die Bedeutung von Festzeiten für religiöse Gemeinschaften, kulturelle
 Minderheiten und die Gesellschaft.
+
+d
+
 können die Bedeutung säkularer Gedenktage oder -jahre einschätzen und
 entsprechende Anlässe gemeinsam gestalten (z.B. Flüchtlingstage, Tag der
 Menschenrechte).
@@ -56949,28 +58982,39 @@ PB
 Weltanschauliche und kulturelle Vielfalt
 ERG.4.4
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 erkunden religiöses Leben und Religionsgemeinschaften in der lokalen Umgebung (z.B.
 Begegnungen, Besichtigungen, Recherchen, Interviews).
+
+b
+
 können Religionen und kulturelle Minderheiten mit ihren Anliegen nicht diskriminierend
 darstellen und verschiedene Auffassungen transparent wiedergeben. Lehren,
 Interpretation/Auslegung, Statements: öffentliche und private Äusserungen
+
+c
 
 können vereinnahmende Tendenzen - sowohl religiöser und weltanschaulicher Gruppen
 als auch des gesellschaftlichen Mainstreams - in religiösen und moralischen Fragen
 erkennen und aus unterschiedlichen Perspektiven betrachten. Autonomie, Manipulation,
 Abhängigkeit, Ausgrenzung, Mainstream
 
-können verschiedene Auslegungen innerhalb der Religionen erkennen, der Vielfalt von
-Überzeugungen und religiösen Traditionen sowie den Bemühungen um Toleranz,
-Integration und Verständigung respektvoll begegnen.
+d
 
 ERG
 4
 
+können verschiedene Auslegungen innerhalb der Religionen erkennen, der Vielfalt von
+Überzeugungen und religiösen Traditionen sowie den Bemühungen um Toleranz,
+Integration und Verständigung respektvoll begegnen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 377
 
@@ -56994,18 +59038,28 @@ NT.1.2
 Glauben und Wissen
 ERG.4.5
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können in verschiedenen Erfahrungsbereichen (z.B. individuelles Erleben, soziale
 Beziehungen) und Fachgebieten (z.B. Technik, Kunst, Religion, Politik, Geschichte,
 Biologie, Physik, Recht, Ökonomie) unterschiedliche Fragestellungen und Weltsichten
 erkennen.
+
+b
+
 können wissenschaftliches Fragen, Forschen und Erklären von Lebensweisheit,
 religiöser Tradition und Überzeugung abgrenzen. Wissen und Glauben, Weisheit
+
+c
+
 können religiös sowie nicht religiös begründete und religionskritische Positionen in
 konkreten Situationen auf ihre Anliegen prüfen und einschätzen. Tradition, Freiheit, Identität,
 Toleranz
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -57034,20 +59088,32 @@ WAH.4.1
 Eigene Ressourcen
 ERG.5.1
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können ihre Erfahrungen und Interessen einbringen, ihre Stärken und Talente
 beschreiben und sich in verschiedenen Situationen (z.B. Bewerbung, neue Gruppe)
 entsprechend vorstellen. Stärken, Talente, Entwicklung
+
+b
+
 kennen Möglichkeiten, mit Spannungssituationen und Stress umzugehen (z.B.
 Pausengestaltung, Bewegung). Erholung, Entspannung, Planungshilfen, Lerntechniken
+
+c
+
 kennen Anlaufstellen für Problemsituationen (z.B. Familie, Schule, Sexualität,
 Belästigung, Gewalt, Sucht, Armut) und können sie bei Bedarf konsultieren. Beratung,
 Therapie, Selbsthilfe
 
-können Träume und Sehnsüchte wahrnehmen, Vorstellungen ihrer Zukunft äussern und
-ihre Umsetzbarkeit reflektieren.
+d
 
 2.
+
+können Träume und Sehnsüchte wahrnehmen, Vorstellungen ihrer Zukunft äussern und
+ihre Umsetzbarkeit reflektieren.
 
 Vorangehende Kompetenzen: NMG.1.6
 
@@ -57061,25 +59127,34 @@ Gleichstellung
 Geschlecht und Rollen
 ERG.5.2
 
-Die Schülerinnen und Schüler ...
-können Erfahrungen und Erwartungen in Bezug auf Geschlecht und Rollenverhalten in
-der Gruppe formulieren und respektvoll diskutieren (z.B. Bedürfnisse, Kommunikation,
-Gleichberechtigung).
-können Darstellungen von Männer- und Frauenrollen sowie Sexualität in Medien auf
-Schönheitsideale und Rollenerwartungen analysieren und Diskriminierungen aufgrund
-des Geschlechts oder der sexuellen Orientierung kritisch betrachten.
-
-MI.1.2.h
-
-kennen Faktoren, die Diskriminierung und Übergriffe begünstigen und reflektieren ihr
-eigenes Verhalten. Klischee, Vorurteile, Abhängigkeit, Übergriffe
+3
 
 ERG
 5
 
+Die Schülerinnen und Schüler ...
+a
+
+können Erfahrungen und Erwartungen in Bezug auf Geschlecht und Rollenverhalten in
+der Gruppe formulieren und respektvoll diskutieren (z.B. Bedürfnisse, Kommunikation,
+Gleichberechtigung).
+
+b
+
+können Darstellungen von Männer- und Frauenrollen sowie Sexualität in Medien auf
+Schönheitsideale und Rollenerwartungen analysieren und Diskriminierungen aufgrund
+des Geschlechts oder der sexuellen Orientierung kritisch betrachten.
+
+c
+
+kennen Faktoren, die Diskriminierung und Übergriffe begünstigen und reflektieren ihr
+eigenes Verhalten. Klischee, Vorurteile, Abhängigkeit, Übergriffe
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+MI.1.2.h
+
+August 2022
 
 379
 
@@ -57101,14 +59176,27 @@ NT.7.3
 Beziehung und Sexualität
 ERG.5.3
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 reflektieren eigene Erwartungen und Ansprüche in ihrem Umfeld an Beziehungen,
 Freundschaften, Partnerschaft und Ehe. Freundschaft, Partnerschaft, Ehe
+
+b
+
 verbinden Sexualität mit Partnerschaft, Liebe, Respekt, Gleichwertigkeit und
 Gleichberechtigung und können sexuelle Orientierungen nicht diskriminierend
 benennen. Hetero-, Homosexualität
+
+c
+
 kennen ihre Rechte im Umgang mit Sexualität und respektieren die Rechte
 anderer. Selbstbestimmung, Schutzalter, sexuelle Orientierung, Schutz vor Abhängigkeit und Übergriffen
+
+d
+
 können Verhaltensweisen und ihre Auswirkungen im Bereich Sexualität kritisch
 beurteilen. Risiken, Übergriffe, Missbrauch, Pornographie, Promiskuität, Prostitution
 
@@ -57123,16 +59211,29 @@ Die Schülerinnen und Schüler können Gemeinschaft aktiv mitgestalten.
 Gemeinschaft
 ERG.5.4
 
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 lernen auf Gefühle und Bedürfnisse zu achten, Spannungen wahrzunehmen und wo
 nötig auszuhalten.
+
+b
+
 können Anerkennung aussprechen und Rückmeldungen wertschätzend anbringen.
+
+c
+
 können Zuständigkeiten aushandeln und vereinbaren und sich verantwortlich für die
 Gemeinschaft engagieren (z.B. Aufgaben, Ämter, Aktivitäten planen).
+
+d
+
 können vereinnahmende Einflüsse auf mögliche Ursachen analysieren und sich
 abgrenzen (z.B. Manipulation, Modetrends, Gruppendruck, Mobbing).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -57160,27 +59261,37 @@ RZG.2.2
 Lebenslagen und Lebenswelten
 ERG.5.5
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können Menschen in verschiedenen Lebenslagen und Lebenswelten wahrnehmen sowie FS1E.6.A.1.e
 FS2F.6.A.1.e
 über Erfahrungen, Bedürfnisse und Werte nachdenken (z.B. berufliche, ökonomische
 FS3I.6.A.1.e
 LAT.6.B.2.b
 und familiäre Situation; Krankheit, Behinderung, Asyl, Migration).
+
+b
+
 können Anteil nehmen, wie Menschen mit schweren Erfahrungen und
 Benachteiligungen umgehen, indem sie ihre Perspektive einnehmen (z.B. Verlust,
 Behinderung, Krankheit, Flucht, traumatische Erfahrungen).
+
+c
+
 können anhand von Beispielen Familiengeschichten in einen grösseren Zusammenhang
 einordnen und reflektieren, wie dies die Familienmitglieder geprägt hat (z.B.
 ökonomische Entwicklung, sozialer Wandel, Flucht, Migration, Erziehung, Rolle des
 Geschlechts, Generationen, Traditionen).
+
+d
+
 können Vorurteile, Stereotypen, Feindbilder und Befürchtungen auf ihre Ursachen hin
 analysieren (z.B. Medien, politische Interessen, eigene Erfahrungen).
 
-FS1E.6.A.1.c
-FS2F.6.A.1.c
-FS3I.6.A.1.c
-MI.1.2.h
+e
 
 können den gesellschaftlichen und politischen Umgang mit Andersdenkenden und
 Minderheiten diskutieren (z.B. Integration, Minoritäten, Nonkonformisten).
@@ -57192,6 +59303,11 @@ Vorangehende Kompetenz: NMG.10.1, NMG.10.5
 Die Schülerinnen und Schüler können Anliegen einbringen, Konflikte
 wahrnehmen und mögliche Lösungen suchen.
 
+FS1E.6.A.1.c
+FS2F.6.A.1.c
+FS3I.6.A.1.c
+MI.1.2.h
+
 Querverweise
 BNE - Politik, Demokratie und
 Menschenrechte
@@ -57202,17 +59318,29 @@ PB
 Konflikte
 ERG.5.6
 
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können eigene Anliegen vertreten und Anliegen anderer zur Meinungsbildung und zu
 Entscheidungen in Gruppen einbeziehen.
+
+b
+
 können mögliche Ursachen und Folgen von Aggression im alltäglichen Erleben
 erläutern und reflektieren. Aggression
+
+c
+
 kennen Diskussionsformen und Kommunikationsregeln (z.B. auf andere eingehen,
 Feedback, Nonverbales) und können diese anwenden. Aussprache, Rollengespräch, Debatte;
 
 D.3.C.1.h
 
 Kommunikationsregeln
+
+d
 
 können verschiedene Wege der Konfliktbewältigung erwägen und Scheinlösungen
 erkennen (z.B. Schuldabwälzung, Ausweichen, Verharmlosung, Mehrheitsdiktat). Konfliktlösung, Ausgleich, Mediation, Abstimmung
@@ -57222,7 +59350,7 @@ ERG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Gestalten
 
@@ -57362,7 +59490,7 @@ E
 A
 B
 
-27.06.2018
+August 2022
 
 Wahrnehmung und Reflexion
 Kommunikation und Dokumentation
@@ -57407,11 +59535,11 @@ GES
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
-
-Fachbereichslehrplan | Gestalten | Bedeutung und Zielsetzungen
+August 2022
 
 385
+
+Fachbereichslehrplan | Gestalten | Bedeutung und Zielsetzungen
 
 Bedeutung und Zielsetzungen
 Bildnerisches Gestalten
@@ -57475,7 +59603,7 @@ erkunden die Lebenswelt und entdecken dabei neue Zugänge. Sie erfahren
 Selbstwirksamkeit und erkennen die persönliche Bildsprache als eigenständige
 Ausdrucksform.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -57538,7 +59666,7 @@ oder die Grenzen der Machbarkeit zu erkennen, fördert den Realitätsbezug.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Gestalten | Didaktische Hinweise für das Bildnerische Gestalten
 
@@ -57596,7 +59724,7 @@ Werbung, Zeichen, Symbole.
 
 Aufgaben
 
-27.06.2018
+August 2022
 
 Bedeutsame Aufgaben ermöglichen den Schülerinnen und Schülern
 kompetenzorientiertes Lernen in den drei Kompetenzbereichen Wahrnehmung und
@@ -57651,25 +59779,25 @@ Rolle der Lehrpersonen
 
 In der Begleitung bildnerischer Prozesse fordert und fördert die Lehrperson die
 individuelle Ausdrucksart der Schülerinnen und Schüler und nimmt dabei
-unterschiedliche Rollen ein. Diese umfassen
+unterschiedliche Rollen ein. Diese umfassen:
 die Vermittlung von Sach- und Fachwissen, Fertigkeiten, künstlerischen
 Denk- und Handlungsweisen;
 die Anleitung und den Austausch;
 die Beratung und die Ermutigung;
 das Ermöglichen von ästhetischen Erfahrungen;
 die Anregung zu Reflexion, Bildbetrachtung und Kommunikation;
-die kritische Würdigung, Beurteilung und Bewertung.
 
 GES
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Gestalten | Didaktische Hinweise für das Bildnerische Gestalten
 
 389
 
+die kritische Würdigung, Beurteilung und Bewertung.
 Die Lehrperson initiiert experimentierende und entdeckende Lernwege sowie
 nachvollziehende und analysierende Lernsituationen. Sie unterstützt einen
 konstruktiven Umgang mit Schwierigkeiten und Blockaden, indem sie mit einer
@@ -57705,7 +59833,7 @@ Im Bereich der methodischen Kompetenzen wird schwerpunktmässig gearbeitet an:
 Sprachfähigkeit: Schülerinnen und Schüler lernen, bildnerische Phänomene
 mit fachlichen Begriffen zu beschreiben und Prozesse und Produkte mit
 fachspezifischem Wortschatz zu kommentieren und präsentieren.
-Aufgaben/Probleme lösen: Schülerinnen und Schüler lernen, verschiedene
+Aufgaben/Probleme lösen: Schülerinnen und Schüler lernen verschiedene
 Strategien beim Lösen von bildnerischen Aufgabenstellungen kennen und
 setzen diese gezielt ein. Dabei lernen sie, Herausforderungen anzunehmen,
 sich kreative Lösungen auszudenken, Informationen zu nutzen und
@@ -57714,7 +59842,7 @@ Umsetzungsschritte zu planen.
 
 Hinweise zum 1. Zyklus
 
-27.06.2018
+August 2022
 
 Bei Kindern im 1. Zyklus sind die Übergänge vom bildnerischen Gestalten zum
 freien Spiel fliessend. Die Auseinandersetzung mit grundlegenden Verfahren,
@@ -57783,7 +59911,7 @@ klären.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Gestalten | Didaktische Hinweise Textiles und Technisches Gestalten
 
@@ -57814,7 +59942,7 @@ Methoden
 Gute herausfordernde Aufgaben erfordern den gezielten Einsatz fachspezifischer
 Methoden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -57871,7 +59999,7 @@ GES
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Gestalten | Didaktische Hinweise Textiles und Technisches Gestalten
 
@@ -57912,7 +60040,7 @@ Sprechen (verbal) werden Begriffe für die Kinder in einen logischen Zusammenhan
 gebracht, illustriert und in den Wortschatz integriert.
 (Siehe auch Grundlagen Kapitel Schwerpunkte des 1. Zyklus.)
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -57941,7 +60069,7 @@ GES
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Gestalten | Strukturelle und inhaltliche Hinweise
 
@@ -57963,7 +60091,7 @@ naturwissenschaftlichen und technischen Zusammenhängen geht, werden in Natur,
 Mensch, Gesellschaft und Natur und Technik die theoretischen Grundlagen dazu
 erarbeitet.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -57981,7 +60109,7 @@ BG
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 397
 
@@ -58008,7 +60136,9 @@ BG.1.A.1
 
 Die Schülerinnen und Schüler ...
 
-2.
+1
+
+a
 
 können bildhaft anschauliche Vorstellungen aufgrund von Erinnerungen und Wünschen
 assoziativ aufbauen und kombinieren (z.B. Spielwelt, Schulweg, Wolkenbilder,
@@ -58017,6 +60147,10 @@ können von ihren bildhaft anschaulichen Vorstellungen erzählen und sich darüb
 austauschen.
 
 D.4.C.1.b
+
+2
+
+b
 
 können bildhaft anschauliche Vorstellungen zu vergangenen, gegenwärtigen und
 zukünftigen Situationen assoziativ und bewusst aus verschiedenen Blickwinkeln
@@ -58027,12 +60161,18 @@ kommunizieren.
 
 D.4.C.1.e
 
+3
+
+c
+
 können bildhaft anschauliche Vorstellungen aufgrund von Empfindungen, Fantasien und
 Wissen assoziativ und bewusst aufbauen, kombinieren und weiterentwickeln (z.B.
 unterschiedliche Atmosphären, Konstruktionen, Komposition, Storyboard).
 können ihre bildhaft anschauliche Vorstellungen analysieren und darüber diskutieren.
 
 D.4.C.1.g
+
+2.
 
 Die Schülerinnen und Schüler können Bilder wahrnehmen, beobachten
 und darüber reflektieren.
@@ -58046,10 +60186,25 @@ Wahrnehmen über mehrere Sinne
 BG.1.A.2
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 können in der visuellen, taktilen, auditiven und kinästhetischen Wahrnehmung
 Unterschiede erkennen und sich darüber austauschen.
+
+2
+
+1b
+
 können die Wechselwirkung zwischen visuellen, taktilen, auditiven und kinästhetischen
 Wahrnehmungen erkennen, beschreiben und darüber diskutieren.
+
+3
+
+1c
+
 können die Subjektivität und Vielschichtigkeit von visuellen, taktilen, auditiven und
 kinästhetischen Wahrnehmungen analysieren und mit anderen vergleichend
 reflektieren.
@@ -58057,18 +60212,24 @@ reflektieren.
 Aufmerksam beobachten
 BG.1.A.2
 
+1
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+2a
+
 können Lebewesen, Situationen, Gegenstände beobachten, Bilder betrachten und
 bedeutsame Merkmale sowie Empfindungen aufzeigen.
 
-NMG.2.1.a
+2b
 
 können ihre Beobachtungen von Farbe, Grösse, Bewegung und Form mit
 Beobachtungen anderer vergleichen.
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+NMG.2.1.a
 
 BG
 1
@@ -58079,15 +60240,30 @@ Fachbereichslehrplan | Bildnerisches Gestalten | Kompetenzaufbau
 
 Querverweise
 
+2
+
+3
+
+2c
+
 können Lebewesen, Situationen, Gegenstände über eine längere Zeit beobachten, Bilder
 betrachten und sich über ihre Empfindungen und Erkenntnisse austauschen.
 können ihr Vorwissen mit der Beobachtung vergleichen und Bildmerkmale erkennen.
+
+2d
+
 können ihre Beobachtungen zu Raum-, Farb- und Bewegungsphänomenen beschreiben
 (z.B. Nähe-Distanz, Licht-Schatten, optische Farbmischungen, Bildfolge).
+
+2e
+
 können Lebewesen, Situationen, Gegenstände und Bilder aus verschiedenen
 Perspektiven und in unterschiedlichen Kontexten beobachten.
 können ihr Vorwissen mit der Beobachtung vergleichen und ihren Blick schärfen.
 können ihre Empfindungen und Erkenntnisse beschreiben und vergleichen.
+
+2f
+
 können ihre Beobachtungen zu Raum-, Farb- und Bewegungsphänomenen beschreiben
 (z.B. optische Täuschungen, Anamorphose, Fluchtpunkt, farbige Nachbilder,
 Wundertrommel, Animation).
@@ -58104,22 +60280,40 @@ soziales Handeln (9)
 Ästhetisches Urteil bilden und begründen
 BG.1.A.3
 
-Die Schülerinnen und Schüler ...
+1
+
+a
+
 können ihre Vorlieben in Bezug auf Merkmale und Eigenschaften von Bildern
 beschreiben (Motive, Farben, Formen und Materialien).
+
+2
+
+b
+
 können Eigenschaften und Qualitätsmerkmale von Bildern beschreiben und beurteilen
 (z.B. Motiv, Farbklang, Bildaufbau).
+
+c
+
 können ein persönliches ästhetisches Urteil an Kriterien festmachen, eine eigene
 Meinung entwickeln und diese mit anderen Standpunkten vergleichen.
+
+d
+
 können Eigenschaften und Qualitätsmerkmale von Bildern analysieren, einordnen und
 beurteilen (z.B. Bildwirkung, inhaltliche und formale Umsetzung).
+
+3
 
 BG
 1
 
+Die Schülerinnen und Schüler ...
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 399
 
@@ -58147,34 +60341,60 @@ Kommunikation (8)
 Dokumentieren
 BG.1.B.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Spuren ihres Prozesses aufzeigen (z.B. Bilder nach ihrer Entstehung ordnen).
+
+1b
+
 können Spuren ihres Prozesses festhalten und aufzeigen (z.B. Tagebuch, Skizzenheft,
 Sammlung der Arbeiten).
 
-D.4.B.1.e
+1c
 
 können Phasen ihres Prozesses in Bild und Wort dokumentieren (z.B. Portfolio,
 Lernjournal).
+
+D.4.B.1.e
 
 Präsentieren und Kommunizieren
 BG.1.B.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+2a
+
 können ihre Prozesse und Produkte im kleineren Rahmen (Klasse) und
 im grösseren Rahmen (z.B. Projektwoche, Elternabend) präsentieren und darüber
 erzählen.
 können ihren Bildern Bedeutung geben und darüber sprechen.
+
+2
+
+2b
+
 können ihre Prozesse aufzeigen und ihre Produkte ausstellen (z.B. beschriften,
 beleuchten).
 können mit Fachbegriffen ihre Prozesse und Produkte kommentieren.
 können die subjektive Bedeutung ihrer Bilder aufzeigen.
+
+3
+
+2c
+
 können ihre Prozesse aufzeigen und ihre Produkte präsentieren (z.B. installieren, in
 Szene setzen, digital aufbereiten).
 können mit Fachbegriffen ihre Prozesse und Produkte kommentieren und diskutieren.
 können die subjektive Bedeutung ihrer Bilder aufzeigen und zur Diskussion stellen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -58207,11 +60427,26 @@ Bildidee entwickeln
 BG.2.A.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können eigene Bildideen zu Themen aus ihrer Fantasie- und Lebenswelt entwickeln
 (z.B. Familie, Tier, Figuren und Fantasiewesen).
+
+2
+
+b
+
 können eigene Bildideen und Fragestellungen aus ihrer Fantasie- und Lebenswelt zu
 Natur, Kultur und Alltag entwickeln (z.B. Mensch, Tier- und Pflanzenwelt, Geschichten,
 Erfindungen, Schriften).
+
+3
+
+c
+
 können eigene Bildideen und Fragestellungen aus ihrem Interessensbereich und
 gesellschaftlichen Umfeld entwickeln (z.B. Werbung, Selbstdarstellung, Schönheit,
 Lifestyle, virtuelle Welten, Streetart).
@@ -58228,32 +60463,55 @@ EZ - Fantasie und Kreativität
 Sammeln und Ordnen, Experimentieren
 BG.2.A.2
 
-Die Schülerinnen und Schüler ...
-können Materialien, Dinge und Bilder aus der eigenen Lebenswelt nach eigenen oder
-vorgegebenen Kriterien sammeln und ordnen sowie damit experimentieren.
-können Sammlungen und Experimente als Inspirationsquellen für ihren weiteren
-bildnerischen Prozess nutzen.
-können in Spiel und Experiment offen an Situationen herangehen, Neues entdecken und
-damit ihre bildnerischen Ausdrucksmöglichkeiten erweitern.
-können Materialien, Dinge und Bilder aus der eigenen Lebenswelt und dem weiteren
-Umfeld nach Kriterien sammeln und ordnen sowie damit experimentieren.
-können Sammlungen und Experimente als Inspirationsquellen für ihren weiteren
-bildnerischen Prozess nutzen.
-können in Spiel und Experiment auf Unerwartetes reagieren, ihre Aufmerksamkeit für
-Details schärfen und ihre Bildsprache erweitern.
-können Materialien, Dinge und Bilder aus eigenen und fremden Kontexten
-kriteriengeleitet sammeln und ordnen sowie damit experimentieren.
-können Sammlungen und Experimente als Inspirationsquellen für ihren weiteren
-bildnerischen Prozess nutzen.
-können in Spiel und Experiment Unbekanntes zulassen, Besonderheiten und
-Zusammenhänge entdecken und ihre Bildsprache differenzieren.
+1
+
+2
+
+3
 
 BG
 2
 
+Die Schülerinnen und Schüler ...
+1a
+
+können Materialien, Dinge und Bilder aus der eigenen Lebenswelt nach eigenen oder
+vorgegebenen Kriterien sammeln und ordnen sowie damit experimentieren.
+können Sammlungen und Experimente als Inspirationsquellen für ihren weiteren
+bildnerischen Prozess nutzen.
+
+1b
+
+können in Spiel und Experiment offen an Situationen herangehen, Neues entdecken und
+damit ihre bildnerischen Ausdrucksmöglichkeiten erweitern.
+
+1c
+
+können Materialien, Dinge und Bilder aus der eigenen Lebenswelt und dem weiteren
+Umfeld nach Kriterien sammeln und ordnen sowie damit experimentieren.
+können Sammlungen und Experimente als Inspirationsquellen für ihren weiteren
+bildnerischen Prozess nutzen.
+
+1d
+
+können in Spiel und Experiment auf Unerwartetes reagieren, ihre Aufmerksamkeit für
+Details schärfen und ihre Bildsprache erweitern.
+
+1e
+
+können Materialien, Dinge und Bilder aus eigenen und fremden Kontexten
+kriteriengeleitet sammeln und ordnen sowie damit experimentieren.
+können Sammlungen und Experimente als Inspirationsquellen für ihren weiteren
+bildnerischen Prozess nutzen.
+
+1f
+
+können in Spiel und Experiment Unbekanntes zulassen, Besonderheiten und
+Zusammenhänge entdecken und ihre Bildsprache differenzieren.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Bildnerisches Gestalten | Kompetenzaufbau
 
@@ -58262,15 +60520,27 @@ Fachbereichslehrplan | Bildnerisches Gestalten | Kompetenzaufbau
 Verdichten und Weiterentwickeln
 BG.2.A.2
 
+1
+2
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+2a
+
 können ihre Bilder begutachten und daraus Impulse für die Weiterarbeit gewinnen.
+
+2b
+
 können die Wirkung ihrer Bilder nach vorgegebenen Kriterien begutachten und daraus
 Impulse für das Verdichten oder Weiterentwickeln gewinnen.
+
+2c
+
 können die Bildidee und -wirkung ihrer Bilder nach eigenen oder vorgegebenen
 Kriterien begutachten und daraus Impulse für das Verdichten oder Weiterentwickeln
 gewinnen.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -58303,14 +60573,29 @@ Punkte, Linien, Formen
 BG.2.B.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 können durch Verdichtung, Streuung, Reihung, Überschneidung mit Punkten und Linien
 Spuren erzeugen.
 können offene, geschlossene, eckige, runde, organische und geometrische Formen
 bilden.
+
+2
+
+1b
+
 können diagonale, horizontale, vertikale Anordnungen von Punkten und Linien linear
 und flächig erproben und einsetzen.
 können durch Kontraste, Konturen und Positiv-Negativ-Beziehungen Formen
 entwickeln und einsetzen.
+
+3
+
+1c
+
 können Anordnungen von Punkten und Linien gezielt für eine lineare, flächige und
 räumliche Wirkung einsetzen.
 können durch Figur-Grund-Beziehung, Grössenveränderung, Reduktion und
@@ -58319,10 +60604,18 @@ Abstraktion Formen entwickeln und gezielt einsetzen.
 Farbe
 BG.2.B.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+2a
+
 können nach subjektiven Vorlieben Farben mischen und anordnen.
 
 TTG.2.C.1.3a
+
+2b
 
 können aus Primärfarben verwandte und gegensätzliche Farben mischen und diese
 miteinander in Beziehung setzen.
@@ -58331,6 +60624,8 @@ können Farben gegenstandsbezogen mischen und einsetzen.
 
 TTG.2.C.1.3b
 
+2c
+
 können Farben nach Helligkeit, Farbton und Sättigung nuanciert mischen und gezielt
 einsetzen.
 können Farbverläufe und Farbbeziehungen entdecken, aufeinander abstimmen und
@@ -58338,29 +60633,46 @@ einsetzen.
 
 TTG.2.C.1.3c
 
+2d
+
 können Erscheinungsfarben mischen und bewusst einsetzen.
 
 Raum
 BG.2.B.1
 
+BG
+2
+
 Die Schülerinnen und Schüler ...
+
+1
+
+3a
+
 können mit vorhandenem Material Räume aufbauen und einrichten.
 können räumliche Situationen in der Fläche zeichnen oder malen.
+
+2
+
+3b
+
 können Raum mit Mobiles, Licht-Schatten, Modellen und Installationen aufbauen und
 verändern.
 können Raum durch Staffelung, Hell-Dunkel-, Vorne-Hinten-Beziehung untersuchen
 und in der Fläche darstellen.
+
+3
+
+3c
+
 können Raum in Natur, Architektur und öffentlichem Raum untersuchen und
 dreidimensional gestalten.
 können Raum durch lineare Verkürzungen, Farb- und Luftperspektive in der Fläche
 darstellen.
 
-BG
-2
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 403
 
@@ -58370,12 +60682,26 @@ Oberflächenstruktur
 BG.2.B.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+4a
+
 können mithilfe von Strukturen eine glatte, raue, gekringelte und gewellte
 Oberflächenwirkung erzeugen.
+
+2
+
+4b
+
 können mithilfe von Strukturen eine differenzierte Oberflächenwirkung im Bild und am
 Objekt erzeugen (z.B. haarig, kantig, stachelig, porös, durchbrochen).
 
 TTG.2.C.1.1b
+
+3
+
+4c
 
 können mithilfe von Strukturen eine differenzierte Oberflächenwirkung im Bild und am
 Objekt erzeugen und gezielt einsetzen (z.B. glänzend, schuppig, gerillt, zerknittert).
@@ -58386,18 +60712,33 @@ Bewegung
 BG.2.B.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+5a
+
 können durch rhythmisches Zeichnen und gestisches Malen Bewegungsspuren
 darstellen.
+
+2
+
+5b
+
 können im Action Painting und Rolldruck mit ihrem Körper gezielte Bewegungspuren
 erzeugen.
 können Bewegungsmomente und Bildfolgen von bewegten Figuren und Objekten
 darstellen.
+
+3
+
+5c
+
 können durch Lichtzeichnen mit ihrem Körper Bewegungsspuren erforschen und
 einsetzen.
 können die Darstellung von Bewegung durch Schärfe-Unschärfe, Zeitraffer und Zeitlupe
 erproben und darstellen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -58431,63 +60772,119 @@ Motorik (1)
 Zeichnen, Malen
 BG.2.C.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können rhythmisch, linear und flächig, kritzelnd und wischend, klecksend und
 schmierend zeichnen und malen.
+
+1b
+
 können die Druckstärke im Zeichnen variieren und deckend sowie durchscheinend
 malen.
+
+1c
+
 können gestisch zeichnen (z.B. frech, bedächtig, schnell, langsam), frottieren, kribbeln,
 schichten und nass-in-nass malen.
+
+1d
+
 können schraffieren und gezielt deckend malen.
+
+1e
+
 können regelmässig und unregelmässig schraffieren sowie lasierend und pastos malen.
+
+1f
+
 können parallel, kreuz und quer schraffieren und ihren Duktus zeichnerisch und
 malerisch variieren (z.B. Pinselführung, Druckstärke, Geste).
 
 Drucken
 BG.2.C.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+2a
+
 können Materialdruck, Abklatsch und Körperabdruck erproben und anwenden.
 
-TTG.2.D.1.5a
+2b
 
 können Frottage und Stempeldruck (z.B. Schnur, Gummi, Kork) erproben und
 anwenden.
+
+2c
+
 können Schablonendruck und Tiefdruck (z.B. Tetrapack, Styropor) erproben und
 einsetzen.
 
-TTG.2.D.1.5b
+2d
 
 können Monotypie, Rolldruck und Zweifarbendruck erproben und einsetzen.
+
+2e
+
 kennen unterschiedliche Druckverfahren und deren Eigenheiten (z.B. spiegelverkehrt,
 verlorene Platte, Seriendruck, Reproduktion) und können diese gezielt einsetzen.
 
-TTG.2.D.1.5c
+2f
 
 können Prägedruck, Siebdruck und Linoldruck erproben und gezielt einsetzen.
+
+TTG.2.D.1.5a
+
+TTG.2.D.1.5b
+
+TTG.2.D.1.5c
 
 Collagieren, Montieren
 BG.2.C.1
 
+1
+2
+3
+BG
+2
+
 Die Schülerinnen und Schüler ...
+3a
+
 können durch Reissen, Schneiden, Falten und Kleben collagieren und montieren.
+
+3b
+
 können die Montage durch Schichten, Anhäufen, Verbinden und Kombinieren erproben
 und anwenden.
+
+3c
+
 können durch Überlagern, Einschneiden, Aufklappen, Arrangieren collagieren und
 montieren und dabei Übergänge und Verbindungen beachten.
+
+3d
+
 können die Collage und digitale Montage erproben und einsetzen (z.B. Bild im BildBezug, Bildpaare).
+
+3e
+
+können Collage und Montage als Handlungs- und Denkweise gezielt einsetzen (z.B.
+irreale oder surreale Bildkombinationen).
+
+Aargauer Lehrplan Volksschule
 
 MI - Produktion und
 Präsentation
 
-können Collage und Montage als Handlungs- und Denkweise gezielt einsetzen (z.B.
-irreale oder surreale Bildkombinationen).
-BG
-2
-
-Aargauer Lehrplan Volksschule
-
-27.06.2018
+August 2022
 
 405
 
@@ -58496,17 +60893,38 @@ Fachbereichslehrplan | Bildnerisches Gestalten | Kompetenzaufbau
 Modellieren, Bauen, Konstruieren
 BG.2.C.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+4a
+
 können durch additives Aufbauen und freies Formen modellieren und durch Verbinden,
 Schichten und Spannen bauen und konstruieren.
+
+4b
+
 können durch Abtragen und Aushöhlen modellieren und durch Zusammenfügen,
 Wickeln und Knoten bauen und konstruieren.
+
+4c
+
 können durch Verformen und Überformen modellieren und durch Montieren bauen und
 konstruieren (z.B. Mobile, Stabile).
+
+4d
+
 können durch Abformen und Nachformen modellieren (z.B. Figur und Objekt) und durch
 Biegen, Kleben und Schnüren bauen und konstruieren.
+
+4e
+
 kennen aufbauende, abtragende und konstruktive Verfahren und können diese gezielt
 einsetzen (z.B. Körperbild, Raumbild).
+
+4f
+
 kennen Positiv-Negativ-Formen, Hohl- und Vollplastik, Skulptur, Gussform,
 Raummodell und kinetische Objekte und können diese räumlich umsetzen.
 
@@ -58514,24 +60932,53 @@ Spielen, Agieren, Inszenieren
 BG.2.C.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+5a
+
 können mit Gegenständen, Figuren oder Materialien agieren und Spiel-Räume
 inszenieren (z.B. Kleine-Welt-Spiel, tun-als-ob-Spiel).
+
+2
+
+5b
+
 können den eigenen Körper, Objekte, Figuren und Räume inszenieren (z.B. Tableau
 vivant, Masken, Bildräume mit farbigem Licht, Schattenspiel).
+
+3
+
+5c
+
 können durch Performance und Aktion Raum-Körperbezüge schaffen (z.B. ungewohnte
 Beziehungen, Selbstinszenierung, Rauminstallation).
 
 Fotografieren, Filmen
 BG.2.C.1
 
+1
+2
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+6a
+
 können ausgewählte Situationen fotografisch festhalten.
+
+6b
+
 können unterschiedliche Blickwinkel, Lichtverhältnisse und Bildausschnitte beim
 Fotografieren einbeziehen.
+
+6c
+
 können Farbkontraste, Nähe und Distanz beim Fotografieren erproben und anwenden
 (z.B. Fotoroman, Trickfilm).
 
-27.06.2018
+6d
 
 kennen bildsprachliche Mittel in Fotografie und Film (z.B. Perspektive, Tiefenschärfe,
 Einstellungsgrösse) und können diese erproben und gezielt einsetzen.
@@ -58539,6 +60986,8 @@ können Bilder und Filme digital bearbeiten (z.B. Korrekturen, Schnitt, Montage)
 
 MI - Produktion und
 Präsentation
+
+6e
 
 können eine Reportage, Dokumentation oder ein Storyboard in der Gruppe erstellen.
 
@@ -58575,37 +61024,57 @@ Methoden
 Kunstorientierte Methoden
 BG.2.C.2
 
+1
+2
+
+3
+
+BG
+2
+
 Die Schülerinnen und Schüler ...
+a
+
 können durch Zerlegen, Vergrössern, Verkleinern, Drehen und Wiederholen
 Darstellungsmöglichkeiten entdecken.
-können Hör-, Riech- Schmeck-, Bewegungs- oder Tasterfahrungen bildnerisch
+
+b
+
+können Hör-, Riech-, Schmeck-, Bewegungs- oder Tasterfahrungen bildnerisch
 darstellen (z.B. Musik malen).
 
-MU.5.B.1.a
+c
 
 können durch Abbilden, Verfremden, Umgestalten und Schichten
 Darstellungsmöglichkeiten erproben und anwenden.
 können durch Umdeuten und Spiegeln Darstellungsmöglichkeiten erproben und
 anwenden.
-können Hör-, Riech- Schmeck-, Bewegungs- oder Tasterfahrungen bildnerisch
+
+d
+
+können Hör-, Riech-, Schmeck-, Bewegungs- oder Tasterfahrungen bildnerisch
 darstellen (z.B. Rhythmus zeichnen).
+
+e
+
+können durch Abstrahieren, Reduzieren, Kombinieren, Variieren und Dekonstruieren
+Darstellungsmöglichkeiten erproben, auswählen und gezielt einsetzen.
+
+f
+
+können Hör-, Riech-, Schmeck-, Bewegungs- oder Tasterfahrungen bildnerisch
+darstellen (z.B. Musik als Videoclip inszenieren).
+
+Aargauer Lehrplan Volksschule
+
+MU.5.B.1.a
 
 BG.3.A.1.1c
 MU.5.B.1.d
 
-können durch Abstrahieren, Reduzieren, Kombinieren, Variieren und Dekonstruieren
-Darstellungsmöglichkeiten erproben, auswählen und gezielt einsetzen.
-können Hör-, Riech- Schmeck-, Bewegungs- oder Tasterfahrungen bildnerisch
-darstellen (z.B. Musik als Videoclip inszenieren).
-
-BG
-2
-
-Aargauer Lehrplan Volksschule
-
 MU.5.B.1.g
 
-27.06.2018
+August 2022
 
 407
 
@@ -58632,24 +61101,47 @@ Motorik (1)
 Grafische, malerische Materialien und Bildträger
 BG.2.D.1
 
+1
+
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Farbstifte, Wachskreiden, Strassenkreiden und flüssige Farben erproben und
 einsetzen.
 können verschiedene Papiere, Karton, Tafeln und Pausenplatz als Bildträger erproben
 und nutzen.
+
+1b
+
 können Naturfarben, Naturmaterialien und Kohle zeichnerisch und malerisch erproben
 und einsetzen.
 können die Eigenschaften von Bildträgern erproben und nutzen (z.B. saugend,
 abstossend, glatt, rau, porös).
+
+1c
+
 können weiche und harte Bleistifte, wasserlösliche und wasserfeste Kreiden, Gouache
 und Wasserfarbe erproben und einsetzen.
 können Stoff, Holz und Glas als Bildträger erproben und nutzen.
+
+1d
+
 können Tusche, Graphit, Farbpigmente und Bindemittel erproben und einsetzen.
 können Bildträger erproben und auswählen (z.B. Postkarte, Post-it, Recyclingmaterial,
 Schulareal).
+
+1e
+
 können Acrylfarbe erproben und einsetzen.
 können Packpapier, Verpackungsmaterial und Druckerzeugnisse als Bildträger
 erproben und nutzen.
+
+1f
+
 können Materialien zeichnerisch und malerisch erproben und einsetzen (z.B. Rötel,
 Sprayfarbe, Ölfarbe, Aquarellfarbe).
 können Bildträger gezielt einsetzen und variieren.
@@ -58657,32 +61149,50 @@ können Bildträger gezielt einsetzen und variieren.
 Plastische, konstruktive Materialien
 BG.2.D.1
 
+1
+2
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+2a
+
 können plastische Massen, Kleister, Recyclingmaterial, Klebeband, Papier, Sand und
 Wasser für eine räumliche Darstellung einsetzen.
 
 TTG.2.E.1.1a
+
+2b
 
 können Ton, Holz, Stoff, Draht und Schnur plastisch erproben und für eine räumliche
 Darstellung einsetzen.
 
 TTG.2.E.1.1a
 
+2c
+
 können die Wirkung plastischer Materialien erproben und für eine räumliche
 Darstellung einsetzen.
+
+2d
+
 können Kernseife, Gips, Panzerkarton, Metall- und Plastikfolie als dreidimensionales
 Material erproben und einsetzen.
 
-TTG.2.E.1.1b
+2e
 
 können die Wirkung plastischer Materialien erproben und für eine differenzierte
 räumliche Darstellung einsetzen.
+
+2f
+
 können Materialien plastisch erproben und für eine räumliche Darstellung einsetzen
 (z.B. Porenbeton, Wachs, Offsetplatte).
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+TTG.2.E.1.1b
 
 TTG.2.E.1.1c
 
@@ -58696,21 +61206,36 @@ Fachbereichslehrplan | Bildnerisches Gestalten | Kompetenzaufbau
 Werkzeuge
 BG.2.D.1
 
-Die Schülerinnen und Schüler ...
-können den Gebrauch der eigenen Hände als Werkzeuge erproben.
-können die Anwendungsmöglichkeiten sowie die Wirkung von Borsten- und Haarpinsel
-(z.B. Flach-, Rund-, Stupfpinsel), Schwamm und Farbrollen erproben.
-können die Anwendungsmöglichkeit und Wirkung von selbst hergestellten Werkzeugen,
-von Druckwalze, Spachtel und Rolle ausloten und diese gezielt einsetzen.
-kennen die Anwendungsmöglichkeit und Wirkung von Werkzeugen und können diese
-sachgerecht einsetzen (z.B. Modellier-, Schnittwerkzeug).
-
 BG
 2
 
+Die Schülerinnen und Schüler ...
+
+1
+
+3a
+
+können den Gebrauch der eigenen Hände als Werkzeuge erproben.
+können die Anwendungsmöglichkeiten sowie die Wirkung von Borsten- und Haarpinsel
+(z.B. Flach-, Rund-, Stupfpinsel), Schwamm und Farbrollen erproben.
+
+2
+
+3b
+
+können die Anwendungsmöglichkeit und Wirkung von selbst hergestellten Werkzeugen,
+von Druckwalze, Spachtel und Rolle ausloten und diese gezielt einsetzen.
+
+3
+
+3c
+
+kennen die Anwendungsmöglichkeit und Wirkung von Werkzeugen und können diese
+sachgerecht einsetzen (z.B. Modellier-, Schnittwerkzeug).
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 409
 
@@ -58740,10 +61265,25 @@ Kunstwerke und Bilder lesen
 BG.3.A.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 können Zeichen, Farben, Formen und Materialien in Kunstwerken aus verschiedenen
 Kulturen und Zeiten sowie in Bildern aus dem Alltag untersuchen und beschreiben.
+
+2
+
+1b
+
 können Symbole, Komposition und Ausdruck in Kunstwerken aus verschiedenen
 Kulturen und Zeiten sowie in Bildern aus dem Alltag untersuchen und beschreiben.
+
+3
+
+1c
+
 können Bildsprache und Stilmittel in Kunstwerken aus verschiedenen Kulturen und
 Zeiten sowie in Bildern aus dem Alltag beschreiben und analysieren.
 
@@ -58754,8 +61294,18 @@ Kunstwerke kennen
 BG.3.A.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+2a
+
 können sich auf Begegnungen mit Kunstwerken einlassen (z.B. Museums-,
 Atelierbesuch).
+
+2
+
+2b
+
 kennen exemplarische Kunstwerke aus der Gegenwart und Vergangenheit sowie aus
 verschiedenen Kulturen.
 können Fragestellungen entwickeln (z.B. in Begegnungen mit Kunstschaffenden und
@@ -58763,6 +61313,10 @@ mit originalen Kunstwerken).
 
 FS1E.6.A.1.a
 FS2F.6.A.1.a
+
+3
+
+2c
 
 kennen verschiedene Kunstwerke aus unterschiedlichen Kulturen und Zeiten und
 können deren kulturelle Bedeutung einordnen.
@@ -58778,15 +61332,30 @@ Eigene Bilder mit Kunstwerken vergleichen
 BG.3.A.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+3a
+
 können Motiv, Farbe und Material in Kunstwerken mit eigenen Bildern vergleichen und
 Unterschiede sowie Gemeinsamkeiten aufzeigen.
+
+2
+
+3b
+
 können Entstehung, Formensprache, Körper- und Raumdarstellung in Kunstwerken
 erkennen, mit eigenen Bildern vergleichen und Unterschiede sowie Gemeinsamkeiten
 aufzeigen.
+
+3
+
+3c
+
 können Abbild, Fiktion und Abstraktion in Kunstwerken mit eigenen Bildern vergleichen
 und Unterschiede sowie Gemeinsamkeiten aufzeigen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -58826,12 +61395,27 @@ Bildwirkung
 BG.3.B.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 können die Wirkung von Kunstwerken und Bildern beschreiben (z.B. Gefühle,
 Erinnerungen, Fantasien).
+
+2
+
+1b
+
 können Kunstwerke und Bilder in Bezug auf Darstellungsabsicht und Bildwirkung
 untersuchen (z.B. Rollenbilder, Klischee, Fiktion).
 erkennen, dass Bilder verändert und manipuliert werden können (z.B. Blickwinkel,
 Bildausschnitt, Proportion, Farbwirkung, Kontrast, Verzerrung).
+
+3
+
+1c
+
 können Kunstwerke und Bilder in Bezug auf Darstellungsabsicht und Bildwirkung
 analysieren (z.B. Stilepochen, Trends, Schönheitsideale).
 kennen Möglichkeiten der Manipulation von Bildern in analogen und digitalen
@@ -58847,16 +61431,29 @@ BG
 3
 
 Die Schülerinnen und Schüler ...
+
+1
+
+2a
+
 erkennen, dass Kunstwerke und Bilder etwas erzählen und erklären können (z.B.
 Bildergeschichte, Sachbild).
 
 D.2.B.1.c
+
+2
+
+2b
 
 erkennen, dass Kunstwerke und Bilder auffordern, veranschaulichen, dokumentieren
 und informieren können (z.B. Werbebotschaft, Dokumentation, Gebrauchsanweisung,
 Fantasiebild).
 
 D.2.B.1.f
+
+3
+
+2c
 
 erkennen, dass Kunstwerke und Bilder irritieren, manipulieren, dekorieren, illustrieren,
 klären und unterhalten können (z.B. Propaganda, Schaubild, Zierbild, Schema).
@@ -58866,7 +61463,7 @@ MI.1.2.h
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Textiles und Technisches Gestalten | Kompetenzaufbau
 
@@ -58875,7 +61472,7 @@ Fachbereichslehrplan | Textiles und Technisches Gestalten | Kompetenzaufbau
 Textiles und
 Technisches Gestalten
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -58906,31 +61503,45 @@ Gesetzmässigkeiten (5)
 Wirkung und Zusammenhänge
 TTG.1.A.1
 
+TTG
+1
+
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können die Wirkung von alltäglichen Objekten wahrnehmen und mit einfachen Worten
 beschreiben (Zusammenspiel von Funktion, Konstruktion, Gestaltungselementen).
 können technische Zusammenhänge spielerisch erfahren und mit Worten und Gesten
 beschreiben (z.B. schaukeln, wippen, wägen, rollen, bauen).
 
-NMG.3.1.c
+2
+
+b
 
 können die Wirkung von Objekten wahrnehmen und beschreiben (Zusammenspiel von
 Funktion, Konstruktion, Gestaltungselementen).
 erkennen, mit welchen Verfahren Objekte hergestellt wurden.
 können technische Zusammenhänge erkennen und erklären (Kraftübertragung, Antrieb,
 Zweifadensystem der Nähmaschine).
+
+3
+
+c
+
 können Funktionen und Wirkung von Objekten zielgerichtet untersuchen
 (Zusammenspiel von Funktion, Konstruktion, Gestaltungselementen).
 erkennen, mit welchen Verfahren Objekte hergestellt wurden.
 können technische Zusammenhänge erkennen und erklären
 (Energiebereitstellung, Robotik, Overlockmaschine, Web- oder Wirkmaschine).
 
-TTG
-1
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+NMG.3.1.c
+
+August 2022
 
 413
 
@@ -58956,11 +61567,26 @@ Prozesse begutachten
 TTG.1.B.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 können über eigene Prozessschritte sprechen und diese mit Vorgehensweisen anderer
 vergleichen.
 können vorhandene und neu erworbene Fertigkeiten und Erkenntnisse aufzeigen.
+
+2
+
+1b
+
 können eigene Designprozesse mit denen von anderen vergleichen, Unterschiede
 beschreiben und Entwicklungsmöglichkeiten formulieren.
+
+3
+
+1c
+
 können Designprozesse analysieren und daraus Konsequenzen für nächste Prozesse
 formulieren.
 
@@ -58968,11 +61594,26 @@ Produkte begutachten
 TTG.1.B.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+2a
+
 erzählen, ob und warum sie mit dem eigenen Produkt zufrieden sind.
 können einzelne Aspekte ihres Produkts begutachten und konkrete Verbesserungen
 nennen.
+
+2
+
+2b
+
 können Erwartungen an das eigene Produkt mit dem erzielten Resultat und den
 Kriterien der Aufgabenstellung vergleichen und Optimierungen formulieren.
+
+3
+
+2c
+
 können Produkte kriterienorientiert begutachten, beurteilen und optimieren (z.B. mit
 professionell hergestellten Produkten vergleichen).
 
@@ -58989,25 +61630,39 @@ Dokumentieren und Präsentieren
 TTG.1.B.2
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können über den erlebten Prozess berichten und ihre Produkte zeigen (z.B. Portfolio,
 Lernjournal, Ausstellung).
 können erste Fachbegriffe verwenden (z.B. Werkzeuge, Material, Raumbeziehungen,
 Form, Farbe, Oberflächenbeschaffenheit).
 
-MI - Produktion und
-Präsentation
+2
+
+b
 
 können die Phasen des Designprozesses festhalten, veranschaulichen und die Produkte
 vorstellen (z.B. Portfolio, Lernjournal, Ausstellung).
 kennen die Fachbegriffe der im Prozess verwendeten Werkzeuge, Maschinen,
 Materialien und Verfahren und können diese anwenden.
+
+3
+
+c
+
 können die Phasen des Designprozesses und die entwickelten Produkte nachvollziehbar
 dokumentieren und präsentieren (z.B. Portfolio, Lernjournal, Ausstellung).
 können mit fachspezifischem Wortschatz über Prozesse und Produkte kommunizieren.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
+
+MI - Produktion und
+Präsentation
 
 TTG
 1
@@ -59037,41 +61692,68 @@ EZ - Fantasie und Kreativität
 Sammeln und Ordnen
 TTG.2.A.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können ihre Aufmerksamkeit auf ein Thema richten, Ideen sammeln und ordnen.
+
+b
+
 können eine Aufgabenstellung erfassen, Ideen und Informationen sammeln und nach
 eigenen oder vorgegebenen Kriterien ordnen.
+
+c
+
 können zu Aufgabenstellungen und zu eigenen Fragestellungen Ideen entwickeln und
 Informationen recherchieren, strukturieren und bewerten.
-
-Querverweise
 
 2.
 
 Die Schülerinnen und Schüler experimentieren und können daraus eigene
 Produktideen entwickeln.
 
+Querverweise
+
 Experimentieren und Entwickeln
 TTG.2.A.2
-
-Die Schülerinnen und Schüler ...
-können Materialien und Objekte aus ihrer Lebenswelt spielerisch und forschend
-erkunden und eigene Produktideen entwickeln.
-können bewusst einen Aspekt der Gestaltung in ihr Vorhaben integrieren (z.B. zu
-Funktion, Konstruktion, Gestaltungselemente, Verfahren, Material).
-können zu ausgewählten Aspekten Lösungen suchen und eigene Produktideen
-entwickeln (z.B. Funktion, Konstruktion, Gestaltungselementen, Verfahren, Material).
-können Lösungen für eigene Produktideen aus Experimentierreihen ableiten.
-können eigene Produktideen aufgrund selbst entwickelter Kriterien formulieren und
-experimentell entwickeln. Dabei berücksichtigen sie Funktion, Konstruktion,
-Gestaltungselemente, Verfahren, Material.
 
 TTG
 2
 
+Die Schülerinnen und Schüler ...
+
+1
+
+a
+
+können Materialien und Objekte aus ihrer Lebenswelt spielerisch und forschend
+erkunden und eigene Produktideen entwickeln.
+können bewusst einen Aspekt der Gestaltung in ihr Vorhaben integrieren (z.B. zu
+Funktion, Konstruktion, Gestaltungselemente, Verfahren, Material).
+
+2
+
+b
+
+können zu ausgewählten Aspekten Lösungen suchen und eigene Produktideen
+entwickeln (z.B. Funktion, Konstruktion, Gestaltungselementen, Verfahren, Material).
+können Lösungen für eigene Produktideen aus Experimentierreihen ableiten.
+
+3
+
+c
+
+können eigene Produktideen aufgrund selbst entwickelter Kriterien formulieren und
+experimentell entwickeln. Dabei berücksichtigen sie Funktion, Konstruktion,
+Gestaltungselemente, Verfahren, Material.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 415
 
@@ -59089,18 +61771,33 @@ Planen und Herstellen
 TTG.2.A.3
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können in einem Prozess angeleitete Schritte mit eigenen Ideen verbinden.
 können individuelle Produkte unter vorgegebenen Bedingungen und mit Unterstützung
 herstellen.
+
+2
+
+b
+
 können die formalen, funktionalen und konstruktiven Bedingungen der
 Aufgabenstellung berücksichtigen und für die Planung des Prozesses verwenden (z.B.
 Skizze, Plan, Arbeitsablauf, Schnittmuster, Modell).
 können das geplante Produkt mit punktueller Unterstützung herstellen.
+
+3
+
+c
+
 können unter Berücksichtigung formaler, funktionaler und konstruktiver Bedingungen
 Produkte planen (z.B. Konstruktionsplan, mehrteilige Schnittmuster, Schaltschema).
 können das geplante Produkt herstellen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -59134,15 +61831,32 @@ Bau/Wohnbereich, Mechanik/Transport und Elektrizität/Energie entwickeln.
 Spiel/Freizeit
 TTG.2.B.1
 
+1
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Spielobjekte je nach Situation verändern und ergänzen.
+
+1b
+
 können Figuren erfinden und gestalten (z.B. Puppen, Figuren für das Rollenspiel,
 Stofftiere)
 können für ihre eigenen Spielideen Objekte erfinden und herstellen (z.B.
 Geschicklichkeitsspiel, Windspiel, Spielplan).
+
+2
+
+1c
+
 können Funktionen und Konstruktionen von Spiel- und Freizeitobjekten erkennen und
 für eigene Spielideen nutzen (z.B. Flugdrachen, technisches Spielzeug,
 Pausenplatzgestaltung).
+
+3
+
+1d
+
 können Funktions- und Konstruktionsprinzipien von Spiel- und Freizeitobjekten
 analysieren und für eigene Umsetzungen nutzen (z.B. Sportgerät, Skaterrampe,
 Flipperkasten).
@@ -59150,29 +61864,51 @@ Flipperkasten).
 Mode/Bekleidung
 TTG.2.B.1
 
-Die Schülerinnen und Schüler ...
-können Funktionen alltäglicher und spezifischer Kleidungsstücke in ihr Spiel
-integrieren.
-können mit Tüchern und Alttextilien spielen und experimentieren.
-können über Funktionen von Kleidungsstücken nachdenken, diese spielerisch
-verändern und sich verkleiden (z.B. Schmuck, Schutz).
-können Funktionen von Kleidungsstücken oder Accessoires erkennen, deuten und
-daraus Ideen für eigene Vorhaben ableiten.
-können den Schritt von zweidimensionalen Schnittmustern zu dreidimensionalen
-Kleidungsstücken oder Accessoires nachvollziehen und unter Anleitung ausführen.
-können einfache textile Konstruktionen ableiten und komplexere Konstruktionen
-verstehen und unter Anleitung ausführen (Schnittmuster).
-können Trends und Formen von Kleidungsstücken und Accessoires erkennen und für
-eigene Produkte nutzen.
-können geeignete textile Konstruktionen auswählen und auf individuelle Vorhaben
-anpassen.
+1
+
+2
+3
 
 TTG
 2
 
+Die Schülerinnen und Schüler ...
+2a
+
+können Funktionen alltäglicher und spezifischer Kleidungsstücke in ihr Spiel
+integrieren.
+können mit Tüchern und Alttextilien spielen und experimentieren.
+
+2b
+
+können über Funktionen von Kleidungsstücken nachdenken, diese spielerisch
+verändern und sich verkleiden (z.B. Schmuck, Schutz).
+
+2c
+
+können Funktionen von Kleidungsstücken oder Accessoires erkennen, deuten und
+daraus Ideen für eigene Vorhaben ableiten.
+
+2d
+
+können den Schritt von zweidimensionalen Schnittmustern zu dreidimensionalen
+Kleidungsstücken oder Accessoires nachvollziehen und unter Anleitung ausführen.
+
+2e
+
+können einfache textile Konstruktionen ableiten und komplexere Konstruktionen
+verstehen und unter Anleitung ausführen (Schnittmuster).
+können Trends und Formen von Kleidungsstücken und Accessoires erkennen und für
+eigene Produkte nutzen.
+
+2f
+
+können geeignete textile Konstruktionen auswählen und auf individuelle Vorhaben
+anpassen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 417
 
@@ -59181,36 +61917,72 @@ Fachbereichslehrplan | Textiles und Technisches Gestalten | Kompetenzaufbau
 Bau/Wohnbereich
 TTG.2.B.1
 
+1
+
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+3a
+
 können Funktionen von Bauwerken aus ihrer Fantasie und Lebenswelt in ihr Spiel
 integrieren.
 können Funktionen von Objekten im alltäglichen Wohnen spielerisch verwandeln.
 können mit Materialien spielen und einfache Bauten konstruieren (z.B.
 Verpackungsmaterial, Steine, Dachlatten, Seile, Tücher).
+
+3b
+
 können den Zusammenhang zwischen Funktion und Konstruktion von Gefässen und
 Behältern erkennen und in alltäglichen Situationen nutzen.
 können für den Wohnbereich oder den Arbeitsplatz funktionale Objekte erfinden und mit
 einfachen Konstruktionen umsetzen (z.B. Sammelkiste, Bilderrahmen).
+
+3c
+
 können Funktionen von stabilisierenden Elementen in Konstruktionen und Bauten
 erkennen und anwenden (z.B. Stütze, Verspannung, Verstrebung, Profil).
 können eigene Bedürfnisse zu Einrichtungsgegenständen formulieren und ihre Ideen
 mit einfachen Konstruktionen unter Anleitung umsetzen (z.B. Kissen, Gefässe,
 Behälter).
+
+3d
+
 können eigene Bedürfnisse zu Einrichtungsgegenständen formulieren und ihre Ideen
 mit einfachen Konstruktionen selbstständig umsetzen.
+
+3e
+
 kennen funktionale und konstruktive Elemente des Bauens und der Raumgestaltung
 (z.B. Wärmedämmung, Skelett- oder Fachwerkbau, Raumteiler, Lichtobjekt).
 können ausgehend von einer Analyse der Raumsituation, von Farbe und Material eigene
 Bedürfnisse für Produkte im Wohnbereich formulieren und umsetzen.
+
+3f
+
 kennen Materialien, funktionale und konstruktive Elemente des Bauens und der
 Raumgestaltung und können diese anwenden (z.B. Sitzbank, Hausmodelle).
 
 Mechanik/Transport
 TTG.2.B.1
 
+1
+
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+4a
+
 sammeln Erfahrungen mit rollenden, schwimmenden, schwebenden und fliegenden
 Objekten.
+
+4b
+
 können mit beweglichen Konstruktionen experimentieren (z.B. Kugelbahn, Floss,
 Fallschirm).
 können Erfahrungen mit Hebel und Kraftübertragung sammeln (z.B. Wippe, Hammer,
@@ -59218,6 +61990,8 @@ Zange).
 
 NMG.3.1.d
 NMG.5.1.c
+
+4c
 
 kennen die Funktion und Konstruktion von Antrieben und können diese anwenden
 (Gummiantrieb, Luftschraube, Rückstoss).
@@ -59228,6 +62002,8 @@ NMG.3.1.h
 NMG.5.1.e
 NMG.5.1.f
 
+4d
+
 kennen die Funktion und Konstruktion von Antrieben und können diese anwenden
 (Elektromotor).
 setzen sich mit mechanisch- technischen Grundlagen auseinander und können diese
@@ -59237,11 +62013,14 @@ NMG.3.1.h
 NMG.5.1.e
 NMG.5.1.f
 
+4e
+
 kennen Maschinen und Transportmittel und können Funktionsmodelle bauen.
+
+4f
+
 kennen ausgewählte mechanisch-technische Gesetzmässigkeiten und können diese in
 Produkten anwenden (z.B. Steuerung, Übersetzung, Bewegungsübertragung).
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -59255,10 +62034,17 @@ Fachbereichslehrplan | Textiles und Technisches Gestalten | Kompetenzaufbau
 Elektrizität/Energie
 TTG.2.B.1
 
+1
+
+2
+3
+
 TTG
 2
 
 Die Schülerinnen und Schüler ...
+5a
+
 kennen Sicherheitsregeln im Umgang mit Haushaltstrom (Steckdose) und
 Schwachstrom (Batterie).
 machen spielerisch Erfahrungen mit Lichtquellen (z.B. Kerze, Taschenlampe).
@@ -59267,11 +62053,15 @@ BNE - Gesundheit
 NMG.5.2.1a
 NMG.5.2.1b
 
+5b
+
 können eine batteriebetriebene Beleuchtung mit Ein-/Ausschaltfunktion verwenden.
 machen Erfahrungen zu Wind- oder Wasserkraft an einem Beispiel (z.B. Wasserrad
 bewegt Hammerwerk).
 
 NMG.5.2.1b
+
+5c
 
 setzen sich mit Eigenschaften von Stromkreisen auseinander (Leuchtdioden, Serie- und
 Parallelschaltung) und können diese in eigenen Produkten einsetzen.
@@ -59279,6 +62069,8 @@ Parallelschaltung) und können diese in eigenen Produkten einsetzen.
 NMG.5.2.1d
 NMG.5.2.1e
 NMG.5.2.1f
+
+5d
 
 kennen Energiespeicher und Energiewandler und können damit Produkte entwickeln
 (Batterie oder Akku, Solarzelle oder Generator).
@@ -59288,6 +62080,8 @@ NMG.3.2.d
 NMG.3.2.e
 NT.5.2.e
 
+5e
+
 kennen Eigenschaften von schwachstrombetriebenen Geräten und können diese
 anwenden (z.B. Steuerung, Robotik, Leuchte mit Leuchtdioden, Thermobiegegerät).
 
@@ -59295,6 +62089,8 @@ NT.5.2.a
 NT.5.3.a
 NT.5.3.b
 NT.5.3.d
+
+5f
 
 kennen Formen der Energiebereitstellung (z.B. Photovoltaik, Wind-, Wasser-,
 Wärmekraftwerk) und können Elemente davon in ihre Produkte integrieren.
@@ -59306,7 +62102,7 @@ NT.5.2.e
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 419
 
@@ -59335,13 +62131,27 @@ Material und Oberfläche
 TTG.2.C.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 können Wirkungen von Materialien und Oberflächen untersuchen, erzählend
 beschreiben und Analogien dazu finden (z.B. rau, glänzend, Analogie
 Vorhangstoff/Gitter)
+
+2
+
+1b
+
 können Wirkungen von Materialien und Oberflächen treffend beschreiben und für das
 eigene Produkt bewusst auswählen.
 
 BG.2.B.1.4b
+
+3
+
+1c
 
 können Wirkungen von Materialien und Oberflächen beurteilen und gezielt in der
 eigenen Produktgestaltung einsetzen.
@@ -59352,10 +62162,19 @@ Form
 TTG.2.C.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+2a
+
 können Formen, Grössen, Ordnungen und Muster unterscheiden und erzählend
 beschreiben.
 
 MA.2.A.1
+
+2
+
+2b
 
 können Formen entwerfen und auf der Fläche bewusst anordnen (z.B. reihen, spiegeln,
 streuen, konzentrieren).
@@ -59363,6 +62182,10 @@ können dreidimensionale Formen in ihren Produkten bewusst einsetzen (z.B.
 geometrische, organische, unregelmässige Formen).
 
 MA.2.A.1
+
+3
+
+2c
 
 können Formen und Motive entwerfen und auf der Fläche bewusst anordnen (z.B. Logo,
 Ornamentik).
@@ -59373,13 +62196,20 @@ MA.2.A.1
 Farbe
 TTG.2.C.1
 
-27.06.2018
-
 Die Schülerinnen und Schüler ...
+
+1
+
+3a
+
 können Farben unterscheiden und benennen und zu einfachen Aufträgen gezielt
 auswählen.
 
 BG.2.B.1.2a
+
+2
+
+3b
 
 können eigene Farbkombinationen zusammenstellen und für die Gestaltung der
 Produkte auswählen (z.B. Hell-Dunkel, Komplementärkontrast, Qualitätskontrast,
@@ -59387,10 +62217,16 @@ Quantitätskontrast).
 
 BG.2.B.1.2b
 
+3
+
+3c
+
 können Farbkombinationen entwickeln und die Farbwirkung gezielt einsetzen (z.B.
 Sättigungskontrast, Farbtypanalyse).
 
 BG.2.B.1.2c
+
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -59422,13 +62258,28 @@ Formgebende Verfahren: Trennen
 TTG.2.D.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 können die Verfahren erkunden, angeleitet nachvollziehen und üben:
 - schneiden, reissen, lochen (Papier, Filz, Stoffe, Styropor);
 - sägen, bohren (Holzleisten, Sperrholz).
+
+2
+
+1b
+
 können die Verfahren erkunden, zunehmend selbstständig und genau ausführen und
 üben:
 - schneiden (Karton, Textilien, Polystyrol, PET);
 - sägen, bohren (Weichholz, Holzwerkstoffe).
+
+3
+
+1c
+
 können die Verfahren zunehmend selbstständig und gezielt einsetzen und anwenden:
 - schneiden (z.B. Bleche, Gewinde, Blachenstoffe, doppelte Stofflagen, Webpelz);
 - sägen, bohren (Massivholz, Metallhalbzeuge, Acrylglas).
@@ -59437,15 +62288,30 @@ Formgebende Verfahren: Umformen
 TTG.2.D.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+2a
+
 können die Verfahren erkunden, angeleitet nachvollziehen und üben:
 - fadenverstärkende Verfahren anwenden (z.B. knüpfen, dinteln, zwirnen);
 - falten (z.B. Papier), raspeln, feilen und schleifen (Holz);
 - modellieren (z.B. Sand, Papiermaché, Ton).
+
+2
+
+2b
+
 können die Verfahren erkunden, zunehmend selbstständig und genau ausführen und
 üben:
 - feilen, schleifen (z.B. Holzwerkstoffe);
 - biegen (Polystyrol), giessen (z.B. Zinn, Gips);
 - modellieren (z.B. Plattentechnik).
+
+3
+
+2c
+
 können die Verfahren zunehmend selbstständig und gezielt einsetzen und anwenden:
 - schleifen, polieren (z.B. Kunststoff);
 - biegen (Bleche, Acrylglas), tiefziehen (Kunststoffe);
@@ -59454,25 +62320,40 @@ können die Verfahren zunehmend selbstständig und gezielt einsetzen und anwende
 Formgebende Verfahren: Verbinden
 TTG.2.D.1
 
+TTG
+2
+
 Die Schülerinnen und Schüler ...
+
+1
+
+3a
+
 können die Verfahren erkunden, angeleitet nachvollziehen und üben:
 - nähen von Hand (Papier, Textilien);
 - nageln, kleben (Papier, Karton, Holz).
+
+2
+
+3b
+
 können die Verfahren erkunden, zunehmend selbstständig und genau ausführen und
 üben:
 - nähen (Naht, Randabschlüsse, Verschlüsse, verstürzen);
 - kleben (Polystyrol), schrauben, popnieten, weichlöten.
+
+3
+
+3c
+
 können die Verfahren zunehmend selbstständig und gezielt einsetzen und anwenden:
 - nähen (innovative textile Materialien, Maschenstoffe);
 - kleben (Acrylglas, textile Kunststoffe, Vliese);
 - hartlöten oder schweissen (z.B. schweissen mit Schutzgas, Kunststofffolie).
 
-TTG
-2
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 421
 
@@ -59482,26 +62363,48 @@ Flächenbildende textile Verfahren
 TTG.2.D.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+4a
+
 können die Verfahren erkunden, angeleitet nachvollziehen und üben:
 - bilden Flächen (z.B. Strickröhre, flechten, filzen, kaschieren).
+
+2
+
+4b
+
 können die Verfahren erkunden, zunehmend selbstständig und genau ausführen und
 üben:
 - stricken (z.B. Strickbrett), häkeln und weben.
+
+3
+
+4c
+
 können die Verfahren zunehmend selbstständig und gezielt einsetzen und anwenden:
 - stricken (z.B. Rundstricken, Formen stricken) oder häkeln (z.B. Formen häkeln).
 
 Oberflächenverändernde Verfahren
 TTG.2.D.1
 
-27.06.2018
-
 Die Schülerinnen und Schüler ...
+
+1
+
+5a
+
 können die Verfahren erkunden, angeleitet nachvollziehen und üben:
 - kaschieren, sticken, nadelfilzen;
 - perforieren;
 - ölen, wachsen, lackieren (Acryllack), drucken (z.B. mit Fundstücken), bemalen.
 
 BG.2.C.1.2a
+
+2
+
+5b
 
 können die Verfahren erkunden, zunehmend selbstständig und genau ausführen und
 üben:
@@ -59510,12 +62413,18 @@ können die Verfahren erkunden, zunehmend selbstständig und genau ausführen un
 
 BG.2.C.1.2c
 
+3
+
+5c
+
 können die Verfahren zunehmend selbstständig und gezielt einsetzen und anwenden:
 - sticken (z.B. Nähmaschine, Stickcomputer), applizieren, schichten, ausschneiden (z.B.
 Quilt);
 - drucken (z.B. Transferdruck, Siebdruck).
 
 BG.2.C.1.2e
+
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -59551,16 +62460,29 @@ Material
 TTG.2.E.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+1a
+
 kennen ausgewählte Materialien und können damit gestalten (Papier, Karton, Holz, Ton,
 Styropor, Textilien).
 
 BG.2.D.1.2a
 BG.2.D.1.2b
 
+2
+
+1b
+
 können Eigenschaften von Materialien benennen und diese bewusst einsetzen
 (Holzwerkstoffe, Polystyrol, Draht, dünne Bleche, Leder, textile Materialien).
 
 BG.2.D.1.2d
+
+3
+
+1c
 
 kennen die Eigenschaften von Materialien und können diese sachgerecht anwenden
 (Massivholz, Acrylglas, Metallhalbzeuge, Vlies, Blache, Gewebe, Maschenstoffe).
@@ -59570,27 +62492,45 @@ BG.2.D.1.2f
 Werkzeuge und Maschinen
 TTG.2.E.1
 
+TTG
+2
+
 Die Schülerinnen und Schüler ...
+
+1
+
+2a
+
 können ihrer feinmotorischen Entwicklung entsprechend Werkzeuge und einfache
 technische Geräte unter Anleitung und Aufsicht verwenden (Schere, Handsäge,
 Handbohrer, Thermoschneider, Einspannvorrichtung).
 können dabei Druck, Kraft, Geschwindigkeit und Ausdauer steuern und auf die
 Arbeitssicherheit achten.
+
+2
+
+2b
+
 können Werkzeuge und Maschinen verantwortungsbewusst und der feinmotorischen
 Entwicklung entsprechend korrekt einsetzen (Nähmaschine, Webgeräte,
 Decoupiersäge, Akku- und Ständerbohrmaschine).
+
+3
+
+2c
+
 können Werkzeuge und Maschinen verantwortungsbewusst einsetzen und sachgerecht
 anwenden (z.B. Overlockmaschine, Stickcomputer, Tellerschleifmaschine, Stich- und
 Bandsäge, Lamellen-Dübelfräse).
+
+2d
+
 können für die Bearbeitung von Materialien Werkzeuge und Maschinen selbstständig
 wählen und damit sachgerecht umgehen.
 
-TTG
-2
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 423
 
@@ -59623,14 +62563,29 @@ Bedeutung und symbolischer Gehalt
 TTG.3.A.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können an Objekten Unterschiede und Gemeinsamkeiten zwischen früher und heute
 oder zwischen verschiedenen Kulturen erkennen (z.B. Bekleidung, Bauweise, Wasserund Windrad).
 können den symbolischen Gehalt von Objekten deuten oder im Spiel neu interpretieren
 (z.B. Krone, Schmuck, Schwert).
+
+2
+
+b
+
 kennen kulturelle und historische Aspekte von Objekten und können deren Bedeutung
 für den Alltag abschätzen (z.B. Bekleidung, Wohnen, Spiel, Mobilität, Elektrizität).
 können im Alltag Objekte erkennen, welche einen symbolischen Gehalt besitzen (z.B.
 Kopfbedeckung, Schmuck).
+
+3
+
+c
+
 können eine Recherche zu kulturellen oder historischen Aspekten durchführen und
 deren Ergebnisse präsentieren (z.B. Kleidung, Mode, Freizeit, Maschine,
 Energiebereitstellung).
@@ -59650,11 +62605,20 @@ Erfindungen und Entwicklungen
 TTG.3.A.2
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 kennen Erfindungen aus ihrer Lebenswelt und können Aussagen über deren Bedeutung
 machen (z.B. Nadel, Nagel, Papier).
 
 NMG.5.1.a
 NMG.5.3.a
+
+2
+
+b
 
 können Auswirkungen von Erfindungen auf den Alltag einschätzen (z.B. Nähmaschine,
 Webstuhl, Bohrmaschine, Rad, Zahnrad).
@@ -59666,12 +62630,16 @@ NMG.5.3.d
 NMG.5.3.f
 NMG.5.3.g
 
+3
+
+c
+
 können Erfindungen und deren Folgen verstehen und bewerten (z.B. synthetische
 Materialien, Bionik, Energiebereitstellung, Robotik).
 können Entwicklungen und Innovationen aus Design und Technik in ihrer Vernetzung
 analysieren und deren Folgen für den Alltag einschätzen (z.B. Stickcomputer, CNCMaschine, 3D-Drucker).
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -59708,11 +62676,24 @@ Produktion und Nachhaltigkeit
 TTG.3.B.1
 
 Die Schülerinnen und Schüler ...
+
+2
+
+a
+
 kennen ökonomische, ökologische und gesellschaftliche Argumente zu Kauf und
 Nutzung von Materialien, Rohstoffen und Produkten (Textilien, Holz, Holzwerkstoffe,
 Kunststoffe).
+
+3
+
+b
+
 können Rohstoffgewinnung und Produktion im Sinne der Nachhaltigkeit einschätzen
 (Textilien, Möbel, Elektronik).
+
+c
+
 können Informationen zu ökonomischen, ökologischen und gesellschaftlichen
 Zusammenhängen der Rohstoffgewinnung recherchieren, um Vor- und Nachteile bei
 Kauf und Nutzung abzuwägen.
@@ -59732,24 +62713,39 @@ Ressourcen
 Herstellung und Verwendung
 TTG.3.B.2
 
+TTG
+3
+
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können Aussagen zu Gewinnung und Herstellung verschiedener Materialien machen,
 die im Unterricht verwendet werden (Papier, Wolle, Holz).
 können an Beispielen erklären, weshalb Materialien im Alltag oder für ein
 Gestaltungsvorhaben eingesetzt und wie sie sachgerecht entsorgt werden (z.B. Papier,
 Glas, Textilien, Farbe).
+
+2
+
+b
+
 können die Gewinnung und die Herstellung von Materialien beschreiben und Schlüsse
 für die Verwendung im Alltag ziehen (Holzwerkstoffe, Kunststoffe, Textilien).
 können Materialien unterscheiden und ausgewählten Entsorgungsgruppen zuordnen
 (Batterie, Farbe, Lösungsmittel, Leuchtmittel, PET).
+
+3
+
+c
+
 können die Herstellungsprozesse und den Gebrauch von Materialien erläutern und nach
 Kriterien der Nachhaltigkeit bewerten (Metalle, textile Fasern).
 kennen die Materialien, welche besondere Entsorgungsmassnahmen nötig machen und
 wissen um eine sinnvolle Weiter- oder Wiederverwertung (Altkleider, elektronische
 Geräte, Holzwerkstoffe).
-
-TTG
-3
 
 Aargauer Lehrplan Volksschule
 
@@ -59757,7 +62753,7 @@ NT.1.3.a
 NT.1.3.b
 NT.1.3.c
 
-27.06.2018
+August 2022
 
 425
 
@@ -59775,11 +62771,26 @@ Handwerk und Industrie
 TTG.3.B.3
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können einzelne Aspekte der handwerklichen Herstellung mit dem industriellen
 Vorgehen vergleichen und beschreiben (z.B. Ton und Backstein, Wolle und Garn,
 Zellulose und Papier).
+
+2
+
+b
+
 können Einzelprodukte mit Serienprodukten vergleichen, Unterschiede erkennen und
 benennen (z.B. Auswirkungen der Automatisierung).
+
+3
+
+c
+
 können gewerblich oder industriell gefertigte Produkte aus verschiedenen Perspektiven
 betrachten und bewerten (Unikat und Massenprodukt).
 können den Zusammenhang von technischen Innovationen und der Veränderung in der
@@ -59803,10 +62814,17 @@ Geräte und Bedienung
 TTG.3.B.4
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können Alltagsgeräte sachgemäss und sicher bedienen (z.B. Heissleimpistole, Föhn,
 Batterie einsetzen).
 
-27.06.2018
+2
+
+b
 
 können technische Geräte und einfache Produkte mit Unterstützung in Betrieb nehmen
 und sich an der Bedienungsanleitung orientieren (z.B. Digital- und Videokamera,
@@ -59814,6 +62832,10 @@ technisches Spielzeug, Experimentierkasten).
 
 MI - Recherche und
 Lernunterstützung
+
+3
+
+c
 
 können technische Geräte und Produkte aufgrund von Bedienungsanleitung und
 Montageplänen sicher in Betrieb nehmen (z.B. Bügeleisen, Möbelzusammenbau,
@@ -59823,6 +62845,8 @@ NT.1.2.a
 NT.1.2.b
 MI - Recherche und
 Lernunterstützung
+
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -59929,7 +62953,7 @@ C
 A
 B
 
-27.06.2018
+August 2022
 
 Stimme im Ensemble
 Stimme als Ausdrucksmittel
@@ -60039,7 +63063,7 @@ MU
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 431
 
@@ -60115,7 +63139,7 @@ Schülerinnen und Schüler stufengerecht über Musik, ihre Funktion in der
 Gesellschaft und über ihre persönlichen Empfindungen sprechen können. Dazu
 gehört der Aufbau eines entsprechenden Vokabulars über alle Zyklen hinweg.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -60192,7 +63216,7 @@ innerhalb des Klassenverbandes eine Musikkultur aufzubauen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 433
 
@@ -60236,7 +63260,7 @@ Instrumentalunterricht, ist nicht Gegenstand des Lehrplans. Ausserschulisch
 erworbene instrumentale Fertigkeiten und Fähigkeiten können nach Möglichkeit in
 den schulischen Musikunterricht miteinbezogen werden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -60289,7 +63313,7 @@ und zusammen bilden eine Basis für nonverbale Kommunikationsformen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Musik | Strukturelle und inhaltliche Hinweise
 
@@ -60310,7 +63334,7 @@ Verbindung mit Musikpraxen der anderen Kompetenzbereiche. Die Schülerinnen
 und Schüler eignen sich die elementare Musiklehre handlungs- und praxisorientiert
 an.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -60334,6 +63358,15 @@ Stimme im Ensemble
 
 MU.1.A.1
 
+1
+
+2
+
+3
+
+MU
+1
+
 Die Schülerinnen und Schüler können sich singend in der Gruppe
 wahrnehmen und ihre Stimme im chorischen Singen differenziert
 einsetzen.
@@ -60344,30 +63377,62 @@ EZ - Eigenständigkeit und
 soziales Handeln (9)
 
 Die Schülerinnen und Schüler ...
+a
+
 können mit ihrer Singstimme Vorgesungenes nachahmen.
+
+b
+
 können sich singend in der Klasse einordnen.
+
+c
+
 können sich beim Singen in der Klasse in ein Klangerlebnis einlassen und dabei eine
 Klangvorstellung entwickeln.
+
+d
+
 können in der Gruppe einstimmig singen.
+
+e
+
 können in der Klasse mehrstimmig im Kanon singen.
+
+f
+
 können ihre Stimme im chorischen Singen integrieren und sich für das gemeinsame
 Musizieren engagieren.
+
+g
+
 können in zweistimmigen Liedern ihre Stimme halten.
+
+h
+
 können im chorischen Singen den Anweisungen der Lehrperson bezüglich Einsätze,
 Tempo und Dynamik folgen.
+
+i
+
 können Lieder in der Klasse oder in Gruppen üben (z.B. Ausdauer zeigen, Konzentration
 beibehalten) sowie Interpretationsmöglichkeiten erproben und vergleichen.
+
+j
+
 können in mehrstimmigen Liedern ihre Stimme halten.
+
+k
+
 können ihren spezifischen Beitrag im mehrstimmigen chorischen Singen leisten (z.B.
 Rhythmus, Solo, Bewegung).
-können ein begleitetes Lied solistisch oder in Gruppen vortragen.
 
-MU
-1
+l
+
+können ein begleitetes Lied solistisch oder in Gruppen vortragen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 437
 
@@ -60396,43 +63461,112 @@ D.3.A.1
 Singen
 MU.1.B.1
 
+1
+
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können ihre Singstimme wahrnehmen, variieren und spielerisch erkunden.
+
+1b
+
 können angeleitet mit der Atmung spielen und diese beim Singen erproben.
+
+1c
+
 können in vorgegebenen Tonräumen experimentieren (z.B. Fünftonraum).
+
+1d
+
 können kurze ein- bis zweitaktige Tonfolgen memorieren und singen.
+
+1e
+
 können Artikulationen beim Singen differenziert anwenden (Vokale und Konsonanten).
+
+1f
+
 können ihre Stimme für unterschiedliche Ausdrucksformen und Stimmexperimente
 einsetzen (z.B. Beatbox, Vocal-Percussion).
+
+1g
+
 können ihre Stimmlage entdecken, festigen und Töne mit der Stimme sicher treffen.
+
+1h
+
 können mit ihrer Stimme unterschiedliche Klangfarben erzeugen.
+
+1i
+
 können zwischen Kopf- und Bruststimme unterscheiden und beide einsetzen.
+
+1j
+
 können die eigene Stimme im Tonumfang erweitern und kräftigen.
+
+1k
+
 können ihren Tonumfang erkennen und gezielt einsetzen.
 
 Sprechen
 MU.1.B.1
 
+1
+
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+2a
+
 können lautmalerisch mit Silben und Nonsenssprache spielen.
+
+2b
+
 können Verse und Reime rhythmisch sprechen.
+
+2c
+
 können die Sprechstimme als Ausdrucksmittel einsetzen.
+
+2d
+
 können beim Sprechen deutlich artikulieren (Wortverständlichkeit).
+
+2e
+
 können Sprechspiele, Lautmalereien und Zungenbrecher mit und ohne Vorgabe
 realisieren.
 
-FS1E.3.B.2.a
-FS2F.3.B.2.a
+2f
 
 können Texte mit oder ohne Begleitung rhythmisch darstellen.
+
+2g
+
 können Texte groovebezogen interpretieren und rappen (z.B. HipHop).
+
+2h
+
 können eigene Texte einem vorgegebenen Rhythmus anpassen (z.B. viertaktige
 Patterns).
+
+2i
+
 können eigene Song- und Raptexte schreiben und interpretieren.
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+FS1E.3.B.2.a
+FS2F.3.B.2.a
 
 MU
 1
@@ -60453,6 +63587,15 @@ Liedrepertoire
 
 MU.1.C.1
 
+1
+
+2
+
+3
+
+MU
+1
+
 Die Schülerinnen und Schüler können Lieder aus verschiedenen Zeiten,
 Stilarten und Kulturen singen und verfügen über ein vielfältiges
 Repertoire.
@@ -60464,19 +63607,58 @@ EZ - Zusammenhänge und
 Gesetzmässigkeiten (5)
 
 Die Schülerinnen und Schüler ...
+a
+
 können sich auf verschiedene Stimmungen in Liedern einlassen und mitsingen.
+
+b
+
 können aus ihrer Lebenswelt Kinderlieder und Singspiele singen (z.B. Alltag, Familie,
 Heimat, Natur).
+
+c
+
 können Kinderlieder in Mundart, Standardsprache und aus unterschiedlichen Kulturen
 singen.
+
+d
+
 können Lieder, Kanons und Volkslieder (z.B. Aargauer Liedgut) singen und verfügen
 über ein Repertoire.
+
+e
+
 können ausgewählte Lieder aus verschiedenen Stilarten singen (z.B. klassische Musik,
 Pop, Jazz).
+
+f
+
 können die Eigenart von Liedern aus unterschiedlichen Kulturen singend interpretieren
 und dem entsprechenden kulturellen Kontext zuordnen (z.B. Liebeslied, Heimatlied,
 Schweizerische Landeshymne, Lieder zu Festen und Ritualen verschiedener Länder,
 Jahreszeitenlied).
+
+g
+
+können Beispiele aus der aktuellen Musikszene singen und ihre musikalischen
+Präferenzen einbringen.
+
+h
+
+können Lieder aus unterschiedlichen Stilarten singen, die sprachlichen Besonderheiten
+berücksichtigen und den damit verbundenen Ausdruck erproben.
+
+i
+
+können Singtechniken aus verschiedenen Stilarten unterscheiden und erproben (z.B.
+Kunstlied, Popgesang).
+
+j
+
+können Lieder und exemplarische Kunstlieder aus Geschichte und Gegenwart solistisch
+oder chorisch interpretieren.
+
+Aargauer Lehrplan Volksschule
 
 BNE - Kulturelle
 Identitäten und
@@ -60485,26 +63667,11 @@ Verständigung
 FS1E.6.A.1.a
 FS2F.6.A.1.a
 
-können Beispiele aus der aktuellen Musikszene singen und ihre musikalischen
-Präferenzen einbringen.
-können Lieder aus unterschiedlichen Stilarten singen, die sprachlichen Besonderheiten
-berücksichtigen und den damit verbundenen Ausdruck erproben.
-
 FS1E.6.A.1.d
 FS2F.6.A.1.d
 FS3I.6.A.1.d
 
-können Singtechniken aus verschiedenen Stilarten unterscheiden und erproben (z.B.
-Kunstlied, Popgesang).
-können Lieder und exemplarische Kunstlieder aus Geschichte und Gegenwart solistisch
-oder chorisch interpretieren.
-
-MU
-1
-
-Aargauer Lehrplan Volksschule
-
-27.06.2018
+August 2022
 
 439
 
@@ -60522,6 +63689,13 @@ Akustische Orientierung
 
 MU.2.A.1
 
+1
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler können ihre Umwelt und musikalische
 Elemente hörend wahrnehmen, differenzieren und beschreiben.
 
@@ -60530,21 +63704,42 @@ EZ - Wahrnehmung (2)
 NMG.4.2
 
 Die Schülerinnen und Schüler ...
+a
+
 können ihre Aufmerksamkeit auf akustische Klangquellen fokussieren.
+
+b
+
 können Gehörtes wahrnehmen und differenziert in Bild und Bewegung darstellen.
+
+c
+
 können die Unterschiede von Geräusch, Ton und Mehrklang erkennen, nach
 ausgewählten Kriterien ordnen und beschreiben.
+
+d
+
 können musikalische Verläufe hörend verfolgen, zeigen und beschreiben (z.B.
 Melodieverlauf, Lautstärke).
+
+e
+
 können musikalische Formen unterscheiden und hörend wiedererkennen (z.B. Rondo,
 Liedform).
+
+f
+
 können musikalische Aspekte bewusst verfolgen und aufzeigen (z.B. Instrumentierung,
 Form, Interpretation).
+
+g
+
 können zu einem gehörten Musikstück eigene Fragen generieren und mögliche
 Antworten diskutieren.
-können gehörte Musikabschnitte mithilfe einer Partitur musikalisch beschreiben.
 
-27.06.2018
+h
+
+können gehörte Musikabschnitte mithilfe einer Partitur musikalisch beschreiben.
 
 Aargauer Lehrplan Volksschule
 
@@ -60567,6 +63762,15 @@ Begegnung mit Musik in Geschichte und Gegenwart
 
 MU.2.B.1
 
+1
+
+2
+
+3
+
+MU
+2
+
 Die Schülerinnen und Schüler können Musik aus verschiedenen Zeiten,
 Gattungen, Stilen und Kulturräumen erkennen, zuordnen und eine offene
 Haltung einnehmen.
@@ -60580,28 +63784,49 @@ und interkulturelle
 Verständigung
 
 Die Schülerinnen und Schüler ...
+a
+
 können sich auf verschiedene Musikangebote einlassen, Lieder und Musik aus ihrer
 Lebenswelt hören und unterscheiden.
+
+b
+
 können durch wiederholtes Hören musikalisch Vertrautes in Neuem wiedererkennen
 (z.B. Das klingt wie...).
+
+c
+
 können ihnen bekannte Musik wiedererkennen und verschiedenen Stilen zuordnen.
+
+d
+
 können exemplarische Musikbeispiele unterscheiden und einen Bezug zu Lebenswelten
 von Menschen herstellen.
+
+e
+
 kennen Biografien einiger Komponist/innen und Ausschnitte aus ihren Werken.
+
+f
+
 können exemplarische Musikstücke in Bezug zu Vergangenheit, Gegenwart und
 Kulturräumen ordnen.
 
-FS1E.6.A.1.a
-FS2F.6.A.1.a
+g
 
 können sich mit Musik von Mitschüler/innen auseinandersetzen und deren
 Musikvorlieben und Musiktraditionen mit Respekt begegnen.
+
+h
+
 können zu musikgeschichtlichen Werken Musikkulturen recherchieren und deren
 Eigenheiten hörend erkennen.
 
 FS1E.6.A.1.d
 FS2F.6.A.1.d
 FS3I.6.A.1.d
+
+i
 
 können Musik bezüglich ausgewählter Merkmale in musikgeschichtliche und
 gesellschaftliche Bezüge einordnen (z.B. politische Musik, Singstimmen in
@@ -60612,16 +63837,18 @@ Demokratie und
 Menschenrechte
 PB
 
+j
+
 kennen einzelne Musiker/innen und Komponist/innen der Gegenwart und können deren
 Musik mit eigenen Fragen begegnen und besprechen (z.B. Komponist/in der
 Postmoderne, Musiker/in der Popszene).
 
-MU
-2
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+FS1E.6.A.1.a
+FS2F.6.A.1.a
+
+August 2022
 
 441
 
@@ -60649,41 +63876,79 @@ MU.2.C.1
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+3
+
+1a
+
 können ein Musikereignis hörend dem jeweiligen gesellschaftlichen Anlass zuordnen
 (z.B. Zirkus, Fasnacht, Besinnung, Konzert).
+
+1b
+
 können durch Musik ausgelöste Stimmungen wahrnehmen und dabei entstehende
 Gefühle zulassen und sichtbar machen (z.B. fröhlich, ausgelassen, wütend,
 melancholisch).
+
+1c
+
 können musikalisch geschilderte Geschichten erfassen und dazu Situationen und
 Figuren spielen (z.B. reiten wie ein Prinz zu festlicher Musik).
+
+1d
+
 können in Werkbegegnungen Eindrücke beschreiben und typische Aufführungsorte
 vermuten und zuordnen (z.B. Kirche, Konzert, Tanzmusik).
+
+1e
+
 können ausgewählten Hörbeispielen Stimmungen und Lebenssituationen zuordnen und
 beschreiben.
+
+1f
+
 können bei Musikbeispielen hörend Eindrücke sammeln und diese in einen Bezug zu
 den eigenen musikalischen Präferenzen bringen.
+
+1g
+
 können die Wirkung eines Musikstückes aus persönlicher Sicht darlegen und
 begründen.
+
+1h
+
 können Funktionen exemplarischer Musikbeispiele erkennen und einem
 gesellschaftlichen Kontext zuordnen (z.B. Disco, Filmmusik, Nationalhymne).
 
-ERG.3.1.b
+1i
 
 können Atmosphären von Musikwerken und deren Wirkungsfelder differenziert
 wahrnehmen und dazugehörige Hintergründe erarbeiten (z.B. soziale, geschichtliche
 Aspekte).
 
+ERG.3.1.b
+
 Gehörschutz
 MU.2.C.1
 
-27.06.2018
-
 Die Schülerinnen und Schüler ...
+
+2
+
+2a
+
 kennen die Gefahr von anhaltend lauter Musik und können Schutzmassnahmen für das
 Gehör treffen (z.B. Kopfhörer, Konzert).
 
 BNE - Gesundheit
 NMG.4.2.b
+
+3
+
+2b
 
 kennen die Folgen von intensiver Gehörbelastung (Dauer, Lautstärke) und können
 sowohl als Musizierende, als auch beim Musikkonsum verantwortungsvoll mit ihrem
@@ -60691,6 +63956,8 @@ Gehör umgehen.
 
 BNE - Gesundheit
 NMG.4.2.e
+
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -60713,6 +63980,13 @@ Sensomotorische Schulung
 
 MU.3.A.1
 
+1
+
+2
+
+MU
+3
+
 Die Schülerinnen und Schüler können ihren Körper sensomotorisch
 differenziert wahrnehmen, einsetzen und musikbezogen reagieren. Sie
 können sich zu Musik im Raum und in der Gruppe orientieren.
@@ -60723,33 +63997,48 @@ EZ - Eigenständigkeit und
 soziales Handeln (9)
 
 Die Schülerinnen und Schüler ...
+a
+
 können einzelne Körperteile lokalisieren, benennen und den Körper im Musizieren und
 Tanzen bewusst einsetzen (z.B. winken und stampfen im Begrüssungslied).
 
-BS.3.A.1.a
+b
 
 können einzelne Sinne für die Bewegung zur Musik vielseitig nutzen (z.B.
 Richtungsgehen zu Musikquelle).
+
+c
+
 können Musik mit Bewegung im Raum spielerisch darstellen (z.B. Drehungen variiert
 ausführen, vorwärts, rückwärts) und sich in der Gruppe räumlich orientieren.
 
-BS.3.A.1.b
+d
 
 können sich in Figuren, Tiere, Gegenstände und Phänomene einfühlen und sich mit
 ihnen in der Bewegung identifizieren (z.B. herunterrollende Steine).
+
+e
+
 können Kontraste und Übergänge in der Musik erkennen und mit ihrem Körper
 darstellen (z.B. fliessend-akzentuiert-pausierend).
+
+f
+
 können Musik und musikalische Parameter im Körper empfinden und fantasievoll
 darstellen (z.B. Refrain eines Liedes, melodische Phrase).
+
+g
+
 können ihren Körperpuls wahrnehmen, ihren Atem sowie ihre Körperspannung mit
 Musik in Verbindung bringen.
 
-MU
-3
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+BS.3.A.1.a
+
+BS.3.A.1.b
+
+August 2022
 
 443
 
@@ -60767,6 +64056,14 @@ Körperausdruck zu Musik
 
 MU.3.B.1
 
+1
+
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler können ihren Körper als Ausdrucksmittel
 einsetzen und in Verbindung mit Materialien und Objekten zu Musik in
 Übereinstimmung bringen und in der Gruppe interagieren.
@@ -60779,23 +64076,47 @@ Motorik (1)
 BS.3.B.1
 
 Die Schülerinnen und Schüler ...
+a
+
 können Musik in der Bewegung mit Materialien sichtbar machen (z.B. mit Tuch, Feder,
 Stab, Kugel, Nüssen).
+
+b
+
 können Körperbewegungen musikalisch erkunden und erfinderisch einsetzen (z.B. Wie
 klingen Sprungkombinationen, schwingende Bänder?).
+
+c
+
 können zu einem Lied oder Musikstück passende Bewegungen finden und ausformen.
+
+d
+
 können musikalische Formen und Gestaltungsprinzipien mit Bewegung ausdrücken.
+
+e
+
 können Assoziationen zu Musik bilden und mit Bewegung darstellen (z.B. sommerlich,
 heiter, übermütig, monoton, sehnsüchtig, gefährlich).
+
+f
+
 können mit Objekten, Kostümen und Requisiten Bewegungselemente ausformen und
 damit ausgewählte Musik darstellen.
+
+g
+
 können in Gruppen musizieren und dazu passende Bewegungsabläufe erfinden.
+
+h
+
 können Melodie und Rhythmus eines Liedes sowie Texte mit Körpersprache und
 -ausdruck unterstützen (z.B. Song, Sprechgesang).
+
+i
+
 können zu Musikstücken vorgegebene Bewegungsabläufe übernehmen, variieren sowie
 Improvisationen in Gruppen entwickeln.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -60818,6 +64139,15 @@ Bewegungsanpassung an Musik und Tanzrepertoire
 
 MU.3.C.1
 
+1
+
+2
+
+3
+
+MU
+3
+
 Die Schülerinnen und Schüler können ihre Bewegungen koordiniert der
 Musik anpassen. Sie verfügen über ein Repertoire an Tänzen aus
 unterschiedlichen Zeiten, Kulturen und Stilen.
@@ -60828,31 +64158,57 @@ Motorik (1)
 BS.3.C.1
 
 Die Schülerinnen und Schüler ...
+a
+
 können in Reigentänzen die Kreisform halten und Bewegungslieder ausführen.
+
+b
+
 können Bewegungsmuster zu Musik mit Füssen und Händen koordinieren und
 wiederholen (z.B. Puls, Taktschwerpunkt, Rhythmus, Gangart, Gesten).
+
+c
+
 können in der Gruppe einen zweiteiligen Tanz nach Vorlage ausführen und einzelne
 Elemente variieren (z.B. Kreistanz, Kindertanz).
+
+d
+
 können Tanzschritte und Handfassungen in Gruppenformationen ausführen.
+
+e
+
 können zu einem Musikstück eine einfache vorgegebene Choreographie üben und
 ausführen.
+
+f
+
 können Rhythmusmuster in passende Bewegung umsetzen und Grundschritte aus
 verschiedenen Tanzstilen ausführen (z.B. Polka, Rock 'n' Roll).
+
+g
+
 können zu Musik aus verschiedenen Ländern unterschiedliche Rollen tanzen (z.B.
 Kreis-, Volks-, Folkloretanz).
+
+h
+
 können ungewohnte Taktarten und Taktwechsel in Schrittkombinationen ausführen (z.B.
 5-er, 7-er, Wechsel 3/4-6/8).
+
+i
+
 können Funktionen des Tanzes und der dazugehörenden Musik in verschiedenen
 gesellschaftlichen Situationen erkennen (z.B. Paartanz, sakraler Tanz, Jugendkultur).
+
+j
+
 können Bewegungs- und Tanzausschnitte und charakteristische Tanzfiguren in
 musikalischen Projekten einsetzen (z.B. in einem Musical).
 
-MU
-3
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 445
 
@@ -60879,26 +64235,61 @@ soziales Handeln (9)
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+3
+
+August 2022
+
+a
+
 können sich im musikalischen Spiel der Gruppe anpassen (z.B. Tempo, Rhythmus,
 Lautstärke).
+
+b
+
 können in der Gruppe einen vorgegebenen Strukturverlauf auf einem Instrument
 spielen oder mit Körper wiedergeben (z.B. Spannungsbogen, Melodie).
+
+c
+
 können eine Begleitung spielen und sich in die musizierende Gruppe einfügen.
+
+d
+
 können eine Melodie- oder Rhythmusstimme in der Gruppe spielen (z.B. Ostinato).
+
+e
+
 spielen mit dem Klasseninstrumentarium und können sich dem Tempo und dem
 musikalischen Ausdruck der Klasse anpassen.
+
+f
+
 üben einfache Klassenarrangements und können dabei Interpretationsmöglichkeiten
 ausprobieren, vergleichen und ihre Vorstellung realisieren (z.B. ein Stück lustig, traurig,
 schleppend, gehetzt spielen).
+
+g
+
 können ausgewählte Rhythmus- und Melodiepatterns (z.B. aus verschiedenen Kulturen,
 Epochen und Stilen) spielen und deren Besonderheit erkennen.
+
+h
+
 können nach Improvisationsvorlagen in der Gruppe musizieren (z.B. Harmoniefolge,
 Bluestonleiter, Pentatonik).
+
+i
+
 können Musik aus verschiedenen Kulturen, Epochen und Stilen im Klassenarrangement
 spielen.
-können Elemente aus Musikstilen adaptieren oder verfremden.
 
-27.06.2018
+j
+
+können Elemente aus Musikstilen adaptieren oder verfremden.
 
 Aargauer Lehrplan Volksschule
 
@@ -60930,41 +64321,84 @@ EZ - Fantasie und Kreativität
 Akustische Instrumente
 MU.4.B.1
 
+1
+
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Materialien musikalisch differenziert erkunden und bespielen (z.B.
 Alltagsgegenstand, Spielobjekt, Naturmaterial).
+
+1b
+
 können grafische Notation spielen und erfinden (z.B. Klangspur, einfache Partitur).
+
+1c
+
 können mit Instrumenten Stimmungen und Geschichten musikalisch gestalten.
+
+1d
+
 können sich in Gruppenimprovisationen einlassen, dabei Spielregeln definieren und
 musizierend miteinander kommunizieren.
+
+1e
+
 können eine eigene Klangpartitur gestalten und diese mit Instrumenten umsetzen.
+
+1f
+
 können musikalische Impressionen zu Stimmungen und Emotionen erfinden, spielen
 und Gegensätze herausarbeiten (z.B. heiter/bedrohlich, Glück/Trauer).
+
+1g
+
 können zu Begriffen musikalische Spannungsverläufe entwickeln und spielen und dabei
 verschiedene Artikulationen anwenden (z.B. wachsen, fliegen).
+
+1h
+
 können Pattern und Ostinati anwenden und verändern (z.B. Improvisationsmuster).
+
+1i
+
 können schriftliche Darstellungen umsetzen (z.B. Partiturausschnitt, Tabulatur,
 Akkordbezeichnung) und als Vorlage für eigene Ideen verwenden.
 
 Musikelektronik und neue Medien
 MU.4.B.1
 
+2
+
+3
+
+MU
+4
+
 Die Schülerinnen und Schüler ...
+2a
+
 können Rhythmusstrukturen übernehmen und erfinden und aktuelle Patterns umsetzen
 (z.B. mit Apps).
 
 MI.1.3.c
+
+2b
 
 können mit elektronischen Medien (z.B. Smartphone, Keyboard) musikalisch
 experimentieren.
 
 MI.1.3.c
 
+2c
+
 können Instrumente der aktuellen Musikszene ausprobieren und Erfahrungen im
 Umgang und Spiel mit diesen Instrumenten sammeln.
 
-MU
-4
+2d
 
 kennen ausgewählte Musiksoftware und können diese erkunden, testen und für
 musikalische Aufgaben einsetzen.
@@ -60972,12 +64406,16 @@ musikalische Aufgaben einsetzen.
 MI - Produktion und
 Präsentation
 
+2e
+
 können Klänge aus ihrer Umwelt elektronisch aufnehmen, verändern und damit
 musikalisch experimentieren und anwenden.
 
 MI.1.3.h
 MI - Produktion und
 Präsentation
+
+2f
 
 können ein Klangarrangement mit Instrumenten und elektronischen Klangquellen
 umsetzen.
@@ -60987,7 +64425,7 @@ Lernunterstützung
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 447
 
@@ -61005,6 +64443,14 @@ Instrumentenkunde
 
 MU.4.C.1
 
+1
+
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler kennen unterschiedliche Musikinstrumente
 und können verschiedene Arten der Klangerzeugung unterscheiden und
 deren Gesetzmässigkeiten erkennen.
@@ -61014,33 +64460,59 @@ EZ - Zusammenhänge und
 Gesetzmässigkeiten (5)
 
 Die Schülerinnen und Schüler ...
+a
+
 können einfache Materialien zu Instrumenten umfunktionieren (z.B. Büchse als Klinger,
 Tontopftrommel, Plastikrohr als Rufinstrument, klingende Wassergläser).
+
+b
+
 können eine Auswahl des Schulinstrumentariums benennen (z.B. Klangstab, Triangel,
 Schlagholz) und achtsam damit spielen (Materialsorgfalt).
+
+c
+
 können ausgewählte Instrumente unterscheiden und beschreiben.
+
+d
+
 können beim Bau von einfachen Instrumenten Gesetzmässigkeiten der Klangerzeugung
 ermitteln und anwenden (z.B. Erzeugung unterschiedlicher Tonhöhen durch
 Längenteilung mit HiIfe einer Saite).
 
-NMG.4.2.d
+e
 
 können Prinzipien der Klangerzeugung fantasievoll anwenden und in unterschiedlichen
 Situationen zum musikalischen Gestalten einsetzen (z.B. streichen, schlagen, blasen).
+
+f
+
 können Instrumentengruppen unterscheiden und einzelne Formationen beschreiben
 (z.B. Quartett, Orchester).
+
+g
+
 können einzelne Instrumente der aktuellen Musikszene (z.B. Pop, Elektro,
 zeitgenössische Musik) unterscheiden und erkennen.
+
+h
+
 können Schallwellen, Obertöne, Klangfärbungen und akustische Phänomene
 hörend verstehen und kommentieren.
+
+i
+
 können die Möglichkeiten der elektronischen Verstärkung und -bearbeitung erkennen
 und anwenden (z.B. Verstärkung der Singstimme mit Mikrofon).
+
+j
+
 können in einem notierten Musikstück (z.B. Partitur) Instrumente erkennen und
 beschreiben.
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+NMG.4.2.d
 
 MU
 4
@@ -61061,6 +64533,13 @@ Themen musikalisch erkunden und darstellen
 
 MU.5.A.1
 
+1
+2
+3
+
+MU
+5
+
 Die Schülerinnen und Schüler können Themen und Eindrücke aus ihrer
 Lebenswelt alleine und in Gruppen zu einer eigenen Musik formen und
 darstellen.
@@ -61072,25 +64551,40 @@ EZ - Fantasie und Kreativität
 (6)
 
 Die Schülerinnen und Schüler ...
+a
+
 können Aussen- und Innenräume musikalisch erkunden und damit spielen (z.B. Wie
 klingt der Pausenplatz? Spiel mit klingenden Objekten des Klassenzimmers).
+
+b
+
 können zu Themen ihrer Fantasie- und Lebenswelt eine Klanggeschichte entwickeln
 (z.B. im Wald, meine Wohnstrasse).
+
+c
+
 können Erlebnisse (z.B. Nachmittag im Schwimmbad) als musikalische Impulse nutzen,
 diese weiterentwickeln und musikalische Darstellungsformen finden.
+
+d
+
 können zu Themen (z.B. Geschichte, Kunstwerk, Emotion) eine einfache Musik
 entwickeln und ausgestalten.
+
+e
+
 können zu musikalischen Fragestellungen kreative Lösungen finden (z.B. Wie klingt die
 Musik der Grosseltern? Wie klingt eine Filmszene, ein Sportanlass?).
 
-MU
-5
+f
 
 können eine musikalische Collage zu einem aktuellen Thema entwickeln und
 produzieren (z.B. aus ihrem Interessensbereich, Thema aus der Gesellschaft).
 
 MI - Produktion und
 Präsentation
+
+g
 
 können in der Gruppe eine Performance oder einen Videoclip zu einem Thema
 produzieren und vertonen.
@@ -61102,7 +64596,7 @@ Präsentation
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 449
 
@@ -61120,6 +64614,13 @@ Gestalten zu bestehender Musik
 
 MU.5.B.1
 
+1
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler können zu
 unterschiedliche Darstellungsformen entwickeln.
 
@@ -61134,34 +64635,52 @@ EZ - Körper, Gesundheit und
 Motorik (1)
 
 Die Schülerinnen und Schüler ...
+a
+
 können zu Musik fantasieren, Ideen dazu entwickeln und diese in andere
 Ausdrucksformen bringen (z.B. malen, bauen, bewegen).
 
-BG.2.C.2.b
+b
 
 können sich zu Musik in Situationen und Rollen versetzen und diese ausgestalten (z.B.
 ein Schmetterling, ein spielender Bär, Kind auf einer Schlittenfahrt).
+
+c
+
 können zu bestehender Musik eigene musikalische Mitspielaktionen erfinden.
+
+d
+
 können zu bestehender Musik eine bildnerische, theatralische oder tänzerische
 Gestaltung entwickeln.
 
-BG.2.C.2.d
+e
 
 können Episoden aus einem Musiktheater in eine szenische Darstellung bringen.
+
+f
+
 können musikalische Vorbilder und deren Performances erkunden und in persönlicher
 Weise adaptieren.
+
+g
+
 können zu Musik Assoziationen bilden, eine thematische Auswahl treffen (z.B. Liebe,
 Protest, Macht) und diese in Musik und andere Medien umsetzen.
 
-BG.2.C.2.f
-MI.1.3.h
+h
 
 können aus einem gewählten Musikstil eine kurze Reproduktion oder Improvisation
 entwickeln und zeigen.
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+BG.2.C.2.b
+
+BG.2.C.2.d
+
+BG.2.C.2.f
+MI.1.3.h
 
 MU
 5
@@ -61182,6 +64701,14 @@ Musikalische Auftrittskompetenz
 
 MU.5.C.1
 
+1
+2
+
+3
+
+MU
+5
+
 Die Schülerinnen und Schüler können ihre musikalischen Fähigkeiten
 präsentieren.
 
@@ -61190,28 +64717,48 @@ EZ - Sprache und
 Kommunikation (8)
 
 Die Schülerinnen und Schüler ...
+a
+
 können ihre eigenen musikalischen Ideen der Gruppe vorzeigen.
+
+b
+
 können in der Gruppe oder alleine vor anderen singen, tanzen und musizieren (z.B. in
 der Klasse).
+
+c
+
 können ein Musikstück allein oder in der Gruppe zur Aufführung bringen (z.B.
 Musizieren mit Klasseninstrumentarium am Elternabend).
+
+d
+
 können ein Lied in Form einer ausgearbeiteten Präsentation alleine oder in der Gruppe
 zur Aufführung bringen.
+
+e
+
 können musikalischen Präsentationen von sich selber und ihren Mitschüler/innen
 kritisch und gleichzeitig wertschätzend begegnen.
+
+f
+
 können den Wert von Vorbereitung und Übung in einem Projekt erkennen und Einsatz
 und Leistungen von Projektmitwirkenden wertschätzen.
+
+g
+
 können Zusammenhänge zwischen Bühnenpräsenz, Bühnentechnik und der Qualität
 der musikalischen Darbietung erkennen und benennen.
+
+h
+
 können ihre instrumentalen, tänzerischen und stimmlichen Fähigkeiten vor Publikum
 oder auf der Bühne präsentieren.
 
-MU
-5
-
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 451
 
@@ -61238,41 +64785,108 @@ EZ - Räumliche Orientierung
 Rhythmus
 MU.6.A.1
 
+1
+
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können kurz/lang, schnell/langsam und schwer/leicht in Abstufungen unterscheiden.
+
+1b
+
 können Bewegungen rhythmisieren (z.B. klatschen, patschen, Ballon tupfen).
+
+1c
+
 können rhythmisierte Silben und Wörter an ein vorgegebenes Tempo anpassen.
+
+1d
+
 können Puls und Taktschwerpunkt in Bewegung umsetzen, halten und unterschiedliche
 Rhythmusmuster wiederholen.
+
+1e
+
 können unterschiedliche Taktarten mit Stimme, Bewegung oder Instrument umsetzen
 (z.B. 2/4, 4/4, 3/4, 6/8).
+
+1f
+
 können rhythmische Motive mithilfe einer Rhythmussprache anwenden (hören, lesen,
 spielen).
+
+1g
+
 können rhythmische Motive mit Triolen und ternären Rhythmen lesen und wiedergeben.
+
+1h
+
 können Rhythmen aus punktierten Noten und Synkopen klatschen und spielen.
+
+1i
+
 können gleichzeitig zwei Rhythmen üben und spielen (z.B. Bodypercussion).
+
+1j
+
 können rhythmische Sequenzen und zusammengesetzte Taktarten mit Stimme,
 Bewegung und Instrumenten umsetzen (z.B. 7/8, 5/8).
 
 Melodie
 MU.6.A.1
 
+1
+
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+2a
+
 können hoch/tief unterscheiden sowie einfache Tonfolgen im Fünftonraum erkennen
 und wiedergeben (z.B. Rufterz, Pentatonik, Quintraum).
+
+2b
+
 können nach visuellen Impulsen Teile einer Tonleiter singen.
+
+2c
+
 können ein- bis zweitaktige Tonfolgen wiedergeben.
+
+2d
+
 können nach visuellen Impulsen und Handzeichen einfache Tonfolgen und die
 Durtonleiter singen.
+
+2e
+
 können Halb- und Ganztonschritte in der Dur- und Moll-Tonleiter erkennen (lesen,
 hören, singen).
+
+2f
+
 können kurze Melodien mit relativen Notennamen singen (z.B. Solmisation).
+
+2g
+
 können die Beziehung zwischen Dur- und paralleler Molltonleiter erkennen (z.B. C-Dur
 und a-Moll).
-können weitere Tonsysteme singend erleben und vergleichen (z.B. Blues-Tonleiter).
-können Intervalle mit Liedanfängen in Verbindung bringen und umgekehrt.
 
-27.06.2018
+2h
+
+können weitere Tonsysteme singend erleben und vergleichen (z.B. Blues-Tonleiter).
+
+2i
+
+können Intervalle mit Liedanfängen in Verbindung bringen und umgekehrt.
 
 Aargauer Lehrplan Volksschule
 
@@ -61285,24 +64899,39 @@ Fachbereichslehrplan | Musik | Kompetenzaufbau
 
 Querverweise
 
+2j
+
 kennen spezielle Tonsysteme (z.B. Kirchentonarten, Zwölftonmusik).
 
 Harmonie
 MU.6.A.1
 
-Die Schülerinnen und Schüler ...
-können die harmonische Funktion der drei Hauptstufen anwenden.
-können grosse und kleine Terz und Quinte im Zusammenklang erkennen und anwenden
-(Dreiklang).
-können die leitereigenen Dreiklänge der Durtonleiter bestimmen und anwenden.
-können den Septakkord erkennen und anwenden.
+3
 
 MU
 6
 
+Die Schülerinnen und Schüler ...
+3a
+
+können die harmonische Funktion der drei Hauptstufen anwenden.
+
+3b
+
+können grosse und kleine Terz und Quinte im Zusammenklang erkennen und anwenden
+(Dreiklang).
+
+3c
+
+können die leitereigenen Dreiklänge der Durtonleiter bestimmen und anwenden.
+
+3d
+
+können den Septakkord erkennen und anwenden.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 453
 
@@ -61330,26 +64959,64 @@ Gesetzmässigkeiten (5)
 
 Die Schülerinnen und Schüler ...
 
+1
+
+2
+
+3
+
+August 2022
+
+a
+
 können Symbole (z.B. Zeichen, Geste, Muster) klanglich umsetzen und Gehörtes
 grafisch festhalten (z.B. langsam/schnell, laut/leise).
+
+b
+
 können rhythmische Motive und melodische Bewegungen im Notenbild erkennen (z.B.
 Höreindrücke zuordnen).
+
+c
+
 können Notenwerten eine Bedeutung zuordnen und rhythmische Motive aus Halben,
 Vierteln und Achteln lesen.
+
+d
+
 können kurze Tonfolgen erfinden, erkennen und notieren.
+
+e
+
 können die Stammtöne benennen und notieren (absolute Notennamen) und kennen die
 Bedeutung von Vorzeichen ( und ).
+
+f
+
 können notierte Melodien spielen und kurze Tonfolgen notieren.
+
+g
+
 können rhythmische Motive mit Sechzehnteln und punktierten Noten lesen und
 schreiben.
+
+h
+
 können die chromatische Tonleiter notieren.
+
+i
+
 kennen weitere Symbole der traditionellen und grafischen Musiknotation (z.B. Dynamik,
 Artikulation).
+
+j
+
 können eine Einzelstimme in mehrstimmigen Notenbildern hörend verfolgen (z.B. in
 einer Partitur).
-können musikalische Ideen mittels Notenschrift kommunizieren.
 
-27.06.2018
+k
+
+können musikalische Ideen mittels Notenschrift kommunizieren.
 
 Aargauer Lehrplan Volksschule
 
@@ -61454,7 +65121,7 @@ A
 B
 C
 
-27.06.2018
+August 2022
 
 Laufen
 Springen
@@ -61573,7 +65240,7 @@ BS
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Bewegung und Sport | Didaktische Hinweise
 
@@ -61647,7 +65314,7 @@ Ausdruck: Unter dieser Perspektive geht es darum, die expressiven
 Möglichkeiten des Körpers kennenzulernen und für die Gestaltung von
 Bewegung zu nutzen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -61686,7 +65353,7 @@ Unterrichtsarrangements ergeben sich individuelle Herausforderungen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Bewegung und Sport | Didaktische Hinweise
 
@@ -61766,7 +65433,7 @@ Das Dokumentieren von Erfahrungen, Erkenntnissen und Leistungen, z.B. in einem
 Sportheft oder Lernjournal, erleichtert den Schülerinnen und Schülern das
 Reflektieren und trägt zum Überdenken und Verändern von Einstellungen bei.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -61835,7 +65502,7 @@ Zyklus den Unterricht mehrheitlich geschlechtergetrennt zu organisieren.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Bewegung und Sport | Didaktische Hinweise
 
@@ -61865,7 +65532,7 @@ lernförderliches Klima ermöglicht Erfolgserlebnisse. Mädchen und Jungen, die 
 wenig oder zu viel zutrauen, kann durch angepasste Übungsauswahl und Begleitung
 eine realistische Selbsteinschätzung unterstützt werden.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -61951,7 +65618,7 @@ Schlittschuhen, den Skis oder dem Snowboard. Die erworbenen Fähigkeiten und
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Fachbereichslehrplan | Bewegung und Sport | Strukturelle und inhaltliche Hinweise
 
@@ -61962,7 +65629,7 @@ Sportaktivitäten übertragen. Aspekte der Sicherheit und Nachhaltigkeit im Sinn
 eines verantwortungsbewussten Umgangs mit Mensch und Natur werden gefördert.
 Bewegen im Wasser
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können Situationen im, am und auf dem Wasser
 bezüglich Sicherheit einschätzen und sich adäquat verhalten. Im Zentrum steht
@@ -62009,38 +65676,88 @@ Motorik (1)
 Schnell Laufen
 BS.1.A.1
 
+1
+
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können schnell laufen (z.B. Fangspiele, auf ein Signal weglaufen).
+
+1b
+
 können auf den Fussballen schnell laufen.
+
+1c
+
 können aus verschiedenen Positionen schnell starten und eine kurze Strecke maximal
 schnell laufen.
+
+1d
+
 können wichtige Merkmale der Schnelllauftechnik nennen und anwenden.
+
+1e
+
 können auf den Fussballen schnell über tiefe Hindernisse laufen.
+
+1f
+
 können auf den Fussballen schnell und rhythmisch über Hindernisse laufen.
+
+1g
+
 können wichtige Merkmale der Schnelllauftechnik im Hürdenlauf anwenden.
 
 Lange Laufen
 BS.1.A.1
 
-Die Schülerinnen und Schüler ...
-können die eigene Anstrengung und Erholung wahrnehmen.
-können nach kurzen Erholungspausen erneut intensiv laufen.
-können nach einer intensiven Laufbelastung beschreiben, wie sich Anstrengung und
-Erholung im Körper anfühlen.
-können während einer längeren Laufbelastung die Laufgeschwindigkeit anpassen.
-können ihr Alter in Minuten laufen und wissen, dass regelmässiges Trainieren für die
-Leistungssteigerung entscheidend ist.
-können ihr Alter in Minuten laufen. Sie können erklären, wie Ausdauer trainiert wird,
-und wissen, welche Prozesse im Körper ablaufen.
-können verschiedene Ausdauertrainingsmethoden erklären, ausführen und ihre
-Leistungsentwicklung begründen.
+1
+
+2
+3
 
 BS
 1
 
+Die Schülerinnen und Schüler ...
+2a
+
+können die eigene Anstrengung und Erholung wahrnehmen.
+
+2b
+
+können nach kurzen Erholungspausen erneut intensiv laufen.
+
+2c
+
+können nach einer intensiven Laufbelastung beschreiben, wie sich Anstrengung und
+Erholung im Körper anfühlen.
+
+2d
+
+können während einer längeren Laufbelastung die Laufgeschwindigkeit anpassen.
+
+2e
+
+können ihr Alter in Minuten laufen und wissen, dass regelmässiges Trainieren für die
+Leistungssteigerung entscheidend ist.
+
+2f
+
+können ihr Alter in Minuten laufen. Sie können erklären, wie Ausdauer trainiert wird,
+und wissen, welche Prozesse im Körper ablaufen.
+
+2g
+
+können verschiedene Ausdauertrainingsmethoden erklären, ausführen und ihre
+Leistungsentwicklung begründen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 467
 
@@ -62049,29 +65766,51 @@ Fachbereichslehrplan | Bewegung und Sport | Kompetenzaufbau
 Sich-Orientieren
 BS.1.A.1
 
+1
+
+2
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+3a
+
 können sich in der Sporthalle und auf dem Pausenplatz selbstständig zurechtfinden.
+
+3b
+
 können sich auf dem Schulgelände im Laufen orientieren.
+
+3c
+
 können sich beim Laufen mit Orientierungshilfen zurechtfinden (z.B. Foto-OL,
 Schatzsuche, Schnitzeljagd).
 
-NMG.8.5.c
+3d
 
 können sich beim Laufen auf dem Schulgelände mit einem Plan orientieren.
+
+3e
+
 können sich beim Laufen in der Schulgemeinde mit einem Plan orientieren.
 
 NMG.8.5.h
+
+3f
 
 können im Gelände oder im Wald eine Route mit einer Karte ablaufen.
 
 RZG.4.3.b
 
+3g
+
 können erklären, worauf sie beim Orientieren mit der Karte achten und wenden dies im
 Orientierungslauf an.
 
-27.06.2018
-
 Aargauer Lehrplan Volksschule
+
+NMG.8.5.c
 
 BS
 1
@@ -62101,46 +65840,104 @@ Motorik (1)
 Rhythmisch Springen
 BS.1.B.1
 
+1
+
 Die Schülerinnen und Schüler ...
+1a
+
 können rhythmisch hüpfen (z.B. Galopp, Einbeinhüpfen, Hampelmann).
+
+1b
+
 können verschiedene Hüpf- und Sprungformen mit Material springen (z.B. Gummitwist,
 Reifen).
+
+1c
+
 können seilspringen.
+
+2
+
+1d
+
 können verschiedene Tricks mit dem Seil springen (z.B. Kreuzen, Partnerformen).
+
+3
+
+1e
+
 können verschiedene Hüpf- und Sprungfolgen ohne und mit Material kombinieren (z.B.
 Spring- und Schwungseil).
+
+1f
+
 können Sprünge und Tricks den Mitschülerinnen und Mitschülern weitergeben.
 
 Weit Springen
 BS.1.B.1
 
+1
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+2a
+
 können einbeinig und beidbeinig in die Weite springen.
+
+2b
+
 können mit Anlauf mit dem rechten und linken Bein abspringen (z.B. über einen
 Graben).
+
+2c
+
 können mit Mehrfachsprüngen eine Strecke springen.
+
+2d
+
 können wichtige Merkmale der Weitsprungtechnik (Schrittsprung) nennen und mit dem
 rechten und linken Bein ab- und in die Weite springen.
+
+2e
+
 können die Anlaufgeschwindigkeit in einen weiten Sprung umsetzen.
+
+2f
+
 können wichtige Merkmale der Weitsprungtechnik anwenden.
+
+2g
+
 können wichtige Merkmale der Weitsprungtechnik bei Mitschülerinnen und Mitschülern
 beobachten und rückmelden.
 
 Hoch Springen
 BS.1.B.1
 
-Die Schülerinnen und Schüler ...
-können einbeinig und beidbeinig in die Höhe springen.
-können mit Anlauf mit dem rechten und linken Bein über tiefe Hindernisse springen.
-können mit aufrechtem Oberkörper und deutlichem Schwungbeineinsatz mit dem
-rechten und linken Bein in die Höhe springen.
-
+1
+2
 BS
 1
 
+Die Schülerinnen und Schüler ...
+3a
+
+können einbeinig und beidbeinig in die Höhe springen.
+
+3b
+
+können mit Anlauf mit dem rechten und linken Bein über tiefe Hindernisse springen.
+
+3c
+
+können mit aufrechtem Oberkörper und deutlichem Schwungbeineinsatz mit dem
+rechten und linken Bein in die Höhe springen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 469
 
@@ -62148,16 +65945,29 @@ Fachbereichslehrplan | Bewegung und Sport | Kompetenzaufbau
 
 Querverweise
 
+3
+
+August 2022
+
+3d
+
 können wichtige Merkmale des Springens in die Höhe nennen, mit dem rechten und
 linken Bein abspringen und in einer Hochsprungtechnik in die Höhe springen (z.B.
 Schersprung).
+
+3e
+
 können den Steigerungslauf in einen hohen Sprung umsetzen.
+
+3f
+
 können wichtige Merkmale einer Hochsprungtechnik (z.B. Fosbury-Flop) anwenden und
 die eigene Leistung realistisch einschätzen.
+
+3g
+
 können wichtige Merkmale der Hochsprungtechnik bei Mitschülerinnen und
 Mitschülern beobachten und rückmelden.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -62186,37 +65996,74 @@ schleudern und kennen die leistungsbestimmenden Merkmale.
 Werfen
 BS.1.C.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Gegenstände in die Weite werfen.
+
+1b
+
 können Gegenstände mit der rechten und der linken Hand in die Weite werfen
 (Standwurf).
+
+1c
+
 können wichtige Merkmale der Wurftechnik mit 3-Schrittanlauf nennen und anwenden.
+
+1d
+
 können einen Schleuderwurf aus dem Stand ausführen (z.B. zusammengeknotetes
 Seil).
+
+1e
+
 können wichtige Merkmale der Wurftechnik mit 5-Schrittanlauf nennen und anwenden
 (z.B. Ball, Speer).
+
+1f
+
 können einen Gegenstand aus einer Drehung schleudern (z.B. Velopneu).
+
+1g
+
 können wichtige Merkmale des Werfens und Schleuderns bei Mitschülerinnen und
 Mitschülern beobachten und rückmelden.
+
+1h
+
 können wichtige Merkmale des Speerwerfens oder des Drehwerfens nennen und
 anwenden.
 
 Stossen
 BS.1.C.1
 
-Die Schülerinnen und Schüler ...
-können einen Gegenstand mit einer Ganzkörperstreckung weit stossen (z.B.
-Medizinball).
-können wichtige Merkmale der Kugelstosstechnik nennen und beim Stossen anwenden.
-können eine Kugel weit stossen und wichtige Merkmale bei Mitschülerinnen und
-Mitschülern beobachten und rückmelden.
+3
 
 BS
 1
 
+Die Schülerinnen und Schüler ...
+2a
+
+können einen Gegenstand mit einer Ganzkörperstreckung weit stossen (z.B.
+Medizinball).
+
+2b
+
+können wichtige Merkmale der Kugelstosstechnik nennen und beim Stossen anwenden.
+
+2c
+
+können eine Kugel weit stossen und wichtige Merkmale bei Mitschülerinnen und
+Mitschülern beobachten und rückmelden.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 471
 
@@ -62246,41 +66093,97 @@ Motorik (1)
 Balancieren
 BS.2.A.1
 
+1
+
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können auf einer schmalen Unterlage balancieren (z.B. über Langbank gehen).
+
+1b
+
 können auf einer schmalen Unterlage auf verschiedene Arten balancieren (z.B.
 rückwärts, seitwärts, mit Drehung).
+
+1c
+
 können auf labilen Geräten balancieren (z.B. Stelzen, Wippe, Balancebrett, Pedalo).
+
+1d
+
 können auf Geräten unter erschwerten Bedingungen balancieren (z.B. schmaler, labiler,
 höher, mit Zusatzaufgabe).
+
+1e
+
 können eine Bewegungsfolge zum Balancieren ausführen.
+
+1f
+
 können auf schwierigen, anspruchsvollen Geräten balancieren (z.B. Slackline).
 
 Rollen und Drehen
 BS.2.A.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+2a
+
 können auf einer schiefen Ebene rollen und drehen.
+
+2b
+
 können eine Rolle vorwärts ausführen.
+
+2c
+
 können an verschiedenen Geräten rollen und drehen (vorwärts, rückwärts, seitwärts).
+
+2d
+
 können Roll- und Drehbewegungen ausführen (z.B. Rad, Drehen an den Ringen,
 Felgaufschwung).
+
+2e
+
 können eine Bewegungsfolge zum Rollen-Drehen ausführen.
+
+2f
+
 können Roll- und Drehbewegungen unter erschwerten Bedingungen ausführen (z.B.
 Rolle vorwärts mit Minitrampolin auf den Mattentisch, Handstand abrollen).
+
+2g
+
 können Roll- oder Drehbewegungen mit Flugphase kontrolliert ausführen (z.B. Salto
 vorwärts).
 
 Schaukeln und Schwingen
 BS.2.A.1
 
+1
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+3a
+
 können an und auf verschiedenen Geräten schaukeln.
+
+3b
+
 können im Schaukeln und Schwingen den Umkehrpunkt wahrnehmen (z.B. Schaukeln
 an den Ringen).
-können rhythmisch an den Ringen schaukeln.
 
-27.06.2018
+3c
+
+können rhythmisch an den Ringen schaukeln.
 
 Aargauer Lehrplan Volksschule
 
@@ -62293,53 +66196,121 @@ Fachbereichslehrplan | Bewegung und Sport | Kompetenzaufbau
 
 Querverweise
 
+2
+
+3d
+
 können das Schaukeln und Schwingen mit Elementen ergänzen (z.B. halbe Drehung an
 den Ringen, Grätschsitz am Barren).
+
+3
+
+3e
+
 können eine Bewegungsfolge zum Schaukeln (z.B. an den Ringen) oder zum Schwingen
 (z.B. am Barren) ausführen.
+
+3f
+
 können eine Bewegungsfolge unter erschwerten Bedingungen ausführen (z.B.
 synchron, zu Musik).
 
 Springen, Stützen und Klettern
 BS.2.A.1
 
+1
+
+2
+3
+
 Die Schülerinnen und Schüler ...
+4a
+
 können sich stützend und hangelnd an Geräten bewegen.
+
+4b
+
 können kontrolliert niederspringen.
+
+4c
+
 können beidbeinig vom Sprunggerät (z.B. Reutherbrett, Minitrampolin) abspringen und
 kontrolliert landen.
+
+4d
+
 können verschiedene Hindernisse in einer Folge stützend und kletternd bewältigen (z.B.
 Barren, Bock, Sprossenwand, Kasten).
+
+4e
+
 können kraftvoll vom Sprunggerät abspringen, im Flug Bewegungen ausführen (z.B.
 Strecksprung, Grätsche) und kontrolliert landen.
+
+4f
+
 können eine Folge von Hindernissen ökonomisch überwinden.
+
+4g
+
 können das Überwinden von Hindernissen variabel gestalten.
+
+4h
+
 können Überkopf-Stützsprünge ausführen (z.B. Hochwende, Handstandüberschlag).
 
 Wagnis und Verantwortung
 BS.2.A.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+5a
+
 können Wagnissituationen wahrnehmen und Emotionen benennen (z.B. Freude, Angst).
+
+5b
+
 können Wagnissituationen unter Anleitung reflektieren (z.B. Risiko einschätzen).
+
+5c
+
 können sich in Wagnissituationen realistisch einschätzen.
+
+5d
+
 können in Wagnissituationen verantwortungsbewusst handeln.
+
+5e
+
 können den anderen und sich selbst gegenüber verantwortungsbewusst handeln.
 
 Helfen, Sichern und Kooperieren
 BS.2.A.1
 
-Die Schülerinnen und Schüler ...
-können einander führen (z.B. mit taktilen, akustischen, visuellen Signalen).
-können einander korrekt und sicher tragen.
-können Geräte benennen, korrekt transportieren und nach Plan aufbauen.
+1
 
 BS
 2
 
+Die Schülerinnen und Schüler ...
+6a
+
+können einander führen (z.B. mit taktilen, akustischen, visuellen Signalen).
+
+6b
+
+können einander korrekt und sicher tragen.
+
+6c
+
+können Geräte benennen, korrekt transportieren und nach Plan aufbauen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 473
 
@@ -62347,13 +66318,24 @@ Fachbereichslehrplan | Bewegung und Sport | Kompetenzaufbau
 
 Querverweise
 
+2
+3
+
+August 2022
+
+6d
+
 können sich bei Bewegungsaufgaben helfen und sichern (z.B. Handstand, Partner- und
 Gruppenakrobatik).
+
+6e
+
 können Hilfsgriffe und Sicherheitsmassnahmen situationsgerecht anwenden.
+
+6f
+
 können Bewegungsfolgen an Gerätekombinationen in der Gruppe gestalten und
 präsentieren.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -62384,33 +66366,73 @@ EZ - Wahrnehmung (2)
 Beweglichkeit und Kraft
 BS.2.B.1
 
+1
+
 Die Schülerinnen und Schüler ...
+1a
+
 können den Bewegungsumfang der Gelenke wahrnehmen.
+
+1b
+
 können den Bewegungsumfang der Gelenke ausnützen sowie den Körper stützen (z.B.
 im Liegestütz vorlings und rücklings).
+
+1c
+
 können den gespannten Körper auf den Händen stützen (z.B. Handstand mit Hilfe).
+
+2
+
+1d
+
 können unter Anleitung Beweglichkeit und Kraft erhalten und steigern.
+
+3
+
+1e
+
 können Trainingsgrundsätze für das Verbessern der Beweglichkeit und das Steigern der
 Kraft erklären und anwenden.
+
+1f
+
 können selbstständig Beweglichkeit und Kraft trainieren.
 
 Körperspannung
 BS.2.B.1
 
-Die Schülerinnen und Schüler ...
-können den Körper als schlaff und gespannt wahrnehmen (z.B. Marionette).
-können den Körper in statischen I-Posen anspannen (z.B. Brett am Boden).
-können die Kernposen (C+, C-, I) in Bewegung gezielt anwenden (z.B. beim Schaukeln
-an den Ringen, Strecksprung).
-können den Körper in Bewegungsabläufen im richtigen Moment anspannen und
-entspannen.
+1
 
 BS
 2
 
+Die Schülerinnen und Schüler ...
+2a
+
+können den Körper als schlaff und gespannt wahrnehmen (z.B. Marionette).
+
+2b
+
+können den Körper in statischen I-Posen anspannen (z.B. Brett am Boden).
+
+2
+
+2c
+
+können die Kernposen (C+, C-, I) in Bewegung gezielt anwenden (z.B. beim Schaukeln
+an den Ringen, Strecksprung).
+
+3
+
+2d
+
+können den Körper in Bewegungsabläufen im richtigen Moment anspannen und
+entspannen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 475
 
@@ -62437,27 +66459,54 @@ EZ - Räumliche Orientierung
 Körperwahrnehmung
 BS.3.A.1
 
+1
+
+2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können die Umwelt und sich mit verschiedenen Sinnen wahrnehmen (z.B. taktil,
 kinästhetisch, vestibulär) sowie Körperteile unterscheiden und benennen.
 
 MU.3.A.1.a
+
+b
 
 können die Stellung des Körpers im Raum wahrnehmen (z.B. Aufstellung auf einer
 Linie, im Kreis, in versetzten Reihen).
 
 MU.3.A.1.c
 
+c
+
 können Körperteile gezielt steuern.
+
+d
+
 können Bewegungsanweisungen verstehen und umsetzen (z.B. Korrekturen umsetzen).
+
+e
+
 können Körperteile isoliert bewegen (z.B. Schultern, Kopf, Hüfte).
+
+f
+
 können auf die Qualität der Bewegung und auf die Körperhaltung achten (Wie stehe ich?
 Wie fühlt sich die Bewegung an?).
+
+g
+
 können sich in der Bewegungsausführung spüren und korrigieren.
+
+h
+
 können ein Verständnis für den Zusammenhang von Steuerung und Bewegungsqualität
 entwickeln.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -62492,39 +66541,86 @@ MU.3.B.1
 Darstellen
 BS.3.B.1
 
+1
+
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können sich zu Liedern, Versen und Bildern bewegen und deren Inhalte improvisierend
 darstellen (z.B. Sing- und Bewegungsspiele).
+
+1b
+
 können Bewegungen imitieren und sich in verschiedenen Rollen erleben (z.B.
 Pantomime).
+
+1c
+
 können Gefühle darstellen und dazu eigene Bewegungen finden.
+
+1d
+
 können Bewegungen verbinden und ausdrucksvoll gestalten.
+
+1e
+
 können eine Bewegungsfolge nach den Kriterien Raum, Zeit und Energie variieren und
 gestalten.
+
+1f
+
 können eine Bewegungsfolge choreografieren und präsentieren.
 
 Bewegungskunststücke
 BS.3.B.1
 
-Die Schülerinnen und Schüler ...
-können einen Gegenstand entsprechend seinen Eigenschaften bewegen (z.B. Ballon in
-der Luft halten, Reif drehen).
-können einen Gegenstand mit der rechten und der linken Hand aufwerfen und fangen
-(z.B. Sandsäckli, Jonglierball).
-können Bewegungsformen mit verschiedenen Materialien ausführen (z.B. Seil, Reif,
-Zeitung).
-können Bewegungskunststücke mit Material präsentieren (z.B. mit Ball, Diabolo, Band).
-können eine Folge von Bewegungskunststücken ausführen (mit drei Bällen jonglieren).
-können eine Folge von Bewegungskunststücken choreografieren und präsentieren (z.B.
-mit Musik).
-können Bewegungskunststücke vermitteln.
+1
+
+2
+3
 
 BS
 3
 
+Die Schülerinnen und Schüler ...
+2a
+
+können einen Gegenstand entsprechend seinen Eigenschaften bewegen (z.B. Ballon in
+der Luft halten, Reif drehen).
+
+2b
+
+können einen Gegenstand mit der rechten und der linken Hand aufwerfen und fangen
+(z.B. Sandsäckli, Jonglierball).
+
+2c
+
+können Bewegungsformen mit verschiedenen Materialien ausführen (z.B. Seil, Reif,
+Zeitung).
+
+2d
+
+können Bewegungskunststücke mit Material präsentieren (z.B. mit Ball, Diabolo, Band).
+
+2e
+
+können eine Folge von Bewegungskunststücken ausführen (mit drei Bällen jonglieren).
+
+2f
+
+können eine Folge von Bewegungskunststücken choreografieren und präsentieren (z.B.
+mit Musik).
+
+2g
+
+können Bewegungskunststücke vermitteln.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 477
 
@@ -62551,41 +66647,103 @@ MU.3.C.1
 Rhythmisch Bewegen
 BS.3.C.1
 
+1
+
 Die Schülerinnen und Schüler ...
+1a
+
 können ihre Bewegungen der Musik anpassen (z.B. Tempo, Bewegungsumfang).
+
+1b
+
 können sich im Metrum bewegen (z.B. im Puls laufen, springen).
+
+2
+
+1c
+
 können sich zu akzentuierter Musik im Rhythmus bewegen (z.B. gehen, laufen, hüpfen).
+
+3
+
+1d
+
 können verschiedene Taktarten und Musikstile rhythmisch interpretieren.
+
+1e
+
 können die Struktur der Musik erkennen und dazu eine eigene Bewegungsfolge
 erarbeiten.
 
 Tanzen
 BS.3.C.1
 
+1
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+2a
+
 können sich gegensätzlich bewegen (z.B. leicht/schwer, schnell/langsam, hoch/tief).
+
+2b
+
 können sich auf verschiedene Arten tänzerisch bewegen (z.B. gehend, laufend,
 hüpfend).
+
+2c
+
 können tanzspezifische Bewegungen (z.B. drehen, springen) unter Einbezug der
 Raumwege ausführen (z.B. vorwärts, rückwärts, diagonal, Platzwechsel).
+
+2d
+
 können tanzspezifische Bewegungsmuster zu Bewegungsfolgen verbinden und tanzen
 (z.B. Volkstanz).
+
+2e
+
 können Bewegungsmuster aus verschiedenen Tanzstilen erkennen und tanzen (z.B.
 Streetdance, Rock'n'Roll, Standardtänze).
+
+2f
+
 können sich Tanzchoreographien einprägen und präsentieren.
+
+2g
+
 können den Körper als Ausdrucks-, Darstellungs- und Kommunikationsmittel einsetzen
 (z.B. Improvisationstanz).
 
 Respektvoller Umgang
 BS.3.C.1
 
+1
+
 Die Schülerinnen und Schüler ...
+3a
+
 können sich in der Gruppe bewegen und respektvoll verhalten.
+
+3b
+
 können den eigenen Bewegungsausdruck wertschätzen.
+
+2
+
+3c
+
 können dem Bewegungsausdruck von anderen respektvoll begegnen.
+
+3
+
+3d
+
 können in Gestaltungsprozessen respektvoll miteinander umgehen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -62617,26 +66775,51 @@ soziales Handeln (9)
 Spielen, Weiterentwickeln, Erfinden
 BS.4.A.1
 
-Die Schülerinnen und Schüler ...
-können vorgegebene Rollen in Spielen erkennen (z.B. Fänger und Verfolgte).
-können in unterschiedlichen Rollen an Spielen teilnehmen und die Regeln einhalten
-(z.B. Fangspiele, Kreisspiele, Singspiele, Platzsuchspiele).
-können sich während des Spiels in unterschiedliche Rollen versetzen und entsprechend
-handeln (z.B. Wechsel zwischen Ballbesitzer und Balleroberer).
-können Spiele unter den Aspekten Regeln, Spielfeld, Spielobjekt, Team, Rollen
-verändern und selbstständig spielen.
-können faires Verhalten und Regelübertretungen bei sich und anderen erkennen und
-signalisieren.
-können Spiele weiterentwickeln, erfinden (z.B. Spielidee, Regeln, Material),
-selbstständig und fair spielen.
-können Konflikte im Spiel konstruktiv bearbeiten und bewältigen.
+1
+
+2
+3
 
 BS
 4
 
+Die Schülerinnen und Schüler ...
+a
+
+können vorgegebene Rollen in Spielen erkennen (z.B. Fänger und Verfolgte).
+
+b
+
+können in unterschiedlichen Rollen an Spielen teilnehmen und die Regeln einhalten
+(z.B. Fangspiele, Kreisspiele, Singspiele, Platzsuchspiele).
+
+c
+
+können sich während des Spiels in unterschiedliche Rollen versetzen und entsprechend
+handeln (z.B. Wechsel zwischen Ballbesitzer und Balleroberer).
+
+d
+
+können Spiele unter den Aspekten Regeln, Spielfeld, Spielobjekt, Team, Rollen
+verändern und selbstständig spielen.
+
+e
+
+können faires Verhalten und Regelübertretungen bei sich und anderen erkennen und
+signalisieren.
+
+f
+
+können Spiele weiterentwickeln, erfinden (z.B. Spielidee, Regeln, Material),
+selbstständig und fair spielen.
+
+g
+
+können Konflikte im Spiel konstruktiv bearbeiten und bewältigen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 479
 
@@ -62664,17 +66847,39 @@ Motorik (1)
 Annehmen und Abspielen
 BS.4.B.1
 
+1
+
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Gegenstände annehmen und wegspielen (z.B. aufwerfen, zuwerfen, aufspielen,
 fangen).
+
+1b
+
 können im Laufen einen Ball oder ein anderes Spielobjekt annehmen und wegspielen
 (mit Hand, Fuss, Schläger, Stock).
+
+1c
+
 können in Spielsituationen (z.B. Schnappball, Schnurball) in kleinen Gruppen den Ball
 oder das Spielobjekt im Spiel halten (z.B. zuspielen und annehmen).
+
+1d
+
 können in kleinen Teamspielen den Ball oder das Spielobjekt annehmen und abspielen
 (z.B. Linienball, Wandball, Königsball, GOBA).
+
+1e
+
 können in vereinfachten Sportspielen (z.B. bzgl. Regeln, Team- und Feldgrösse) den
 Ball oder das Spielobjekt annehmen und abspielen.
+
+1f
+
 können in Sportspielen den Ball oder das Spielobjekt situationsgerecht annehmen und
 abspielen (z.B. Basketball, Handball, Fussball, Unihockey, Volleyball, Badminton,
 Ultimate).
@@ -62682,23 +66887,54 @@ Ultimate).
 Ball/Spielobjekt führen
 BS.4.B.1
 
+1
+
 Die Schülerinnen und Schüler ...
+2a
+
 können den Ball oder das Spielobjekt führen (z.B. mit Hand, Fuss, Stock).
+
+2b
+
 können den Ball oder das Spielobjekt nebeneinander führen (z.B. mehrere Spieler
 führen den Ball im gleichen Feld).
+
+2
+
+2c
+
 können den Ball oder das Spielobjekt in kleinen Spielen führen.
+
+3
+
+2d
+
 können den Ball oder das Spielobjekt in Sportspielen kontrolliert führen.
+
+2e
+
 können den Ball oder das Spielobjekt dribbeln und dabei Täuschungen einsetzen.
 
 Ziel treffen
 BS.4.B.1
 
-Die Schülerinnen und Schüler ...
-können aus dem Stand ein Ziel treffen (z.B. Rollmops, Wurfstationen).
-können aus dem Lauf ein Ziel treffen.
-können im Spiel ein Ziel treffen.
+1
+2
 
-27.06.2018
+August 2022
+
+Die Schülerinnen und Schüler ...
+3a
+
+können aus dem Stand ein Ziel treffen (z.B. Rollmops, Wurfstationen).
+
+3b
+
+können aus dem Lauf ein Ziel treffen.
+
+3c
+
+können im Spiel ein Ziel treffen.
 
 Aargauer Lehrplan Volksschule
 
@@ -62711,52 +66947,121 @@ Fachbereichslehrplan | Bewegung und Sport | Kompetenzaufbau
 
 Querverweise
 
+3
+
+3d
+
 können trotz gegnerischer Beeinflussung ein Ziel treffen.
 
 Taktik
 BS.4.B.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+4a
+
 können Bewegungen des Mit- und Gegenspielers erkennen und darauf reagieren (z.B.
 zu dritt den Ball in Bewegung zuspielen).
+
+4b
+
 können sich anbieten und Mitspielende sinnvoll anspielen (z.B. Schnappball).
+
+4c
+
 können den Weg des Balls oder des Spielobjekts und den freien Raum erkennen (z.B.
 freilaufen, anbieten, in den freien Raum spielen).
+
+4d
+
 können sich in der Abwehr richtig positionieren (z.B. Personendeckung) und den freien
 Raum verteidigen.
+
+4e
+
 können taktische Handlungsmuster in Sportspielen anwenden (z.B. Doppelpass, 2
 gegen 1, sich sinnvoll positionieren).
+
+4f
+
 können Spielsituationen analysieren und Lösungen finden.
 
 Regeln
 BS.4.B.1
 
+1
+
 Die Schülerinnen und Schüler ...
+5a
+
 können Regeln nennen.
+
+5b
+
 können Regeln einhalten.
+
+5c
+
 können Regeln beim Spielen in kleinen Gruppen umsetzen.
+
+2
+
+5d
+
 können Mit- und Gegenspieler respektieren und zeitweise ohne Schiedsrichter spielen.
+
+3
+
+5e
+
 können wichtige Regeln der Sportspiele erklären, selbstständig und fair spielen.
+
+5f
+
 können Konflikte im Spiel bearbeiten und bewältigen.
 
 Emotionen
 BS.4.B.1
 
-Die Schülerinnen und Schüler ...
-können eigene Emotionen wahrnehmen (z.B. Freude über einen Sieg).
-können eigene Emotionen artikulieren und Emotionen der anderen wahrnehmen (z.B.
-im Umgang mit Sieg und Niederlage).
-können Emotionen unter Anleitung reflektieren (z.B. Teambildung).
-können Emotionen kontrollieren (z.B. Schiedsrichterentscheide akzeptieren).
-können Emotionen selbstständig reflektieren (z.B. Umgang mit Aggressivität).
-können bewusst mit Emotionen umgehen.
+1
+2
+3
 
 BS
 4
 
+Die Schülerinnen und Schüler ...
+6a
+
+können eigene Emotionen wahrnehmen (z.B. Freude über einen Sieg).
+
+6b
+
+können eigene Emotionen artikulieren und Emotionen der anderen wahrnehmen (z.B.
+im Umgang mit Sieg und Niederlage).
+
+6c
+
+können Emotionen unter Anleitung reflektieren (z.B. Teambildung).
+
+6d
+
+können Emotionen kontrollieren (z.B. Schiedsrichterentscheide akzeptieren).
+
+6e
+
+können Emotionen selbstständig reflektieren (z.B. Umgang mit Aggressivität).
+
+6f
+
+können bewusst mit Emotionen umgehen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 481
 
@@ -62783,27 +67088,62 @@ soziales Handeln (9)
 Kämpfen
 BS.4.C.1
 
+2
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können das Gegenüber gezielt aus dem Gleichgewicht bringen.
+
+1b
+
 können Bewegungen des Gegenübers in Kampfspielen wahrnehmen und darauf
 reagieren.
+
+1c
+
 können rund und rückwärts abrollen, um Verletzungen zu vermeiden.
+
+1d
+
 können Kraft und Strategie im Kampfspiel gezielt einsetzen (z.B. offensiv: das
 Gegenüber in Bedrängnis bringen; defensiv: sich dem Gegenüber entziehen).
 
 Regeln
 BS.4.C.1
 
+1
+2
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+2a
+
 können Berührungen zulassen.
+
+2b
+
 können Stoppsignale des Gegenübers beachten und selber setzen.
+
+2c
+
 können Rituale und Regeln in Kampfspielen nennen und einhalten.
+
+2d
+
 können das Gegenüber beim Kampfspiel respektieren (z.B. tue nie jemandem weh).
+
+2e
+
 können gefährliche Aktionen nennen und verzichten auf deren Anwendung (z.B.
 Hebelgriffe, Würgen).
-können ohne Schiedsrichter fair kämpfen, ohne das Gegenüber zu verletzen.
 
-27.06.2018
+2f
+
+können ohne Schiedsrichter fair kämpfen, ohne das Gegenüber zu verletzen.
 
 Aargauer Lehrplan Volksschule
 
@@ -62833,50 +67173,105 @@ Motorik (1)
 Rollen und Fahren
 BS.5.1
 
+1
+
 Die Schülerinnen und Schüler ...
+1a
+
 können in einer geschützten, sicheren Umgebung auf Rollgeräten fahren (z.B.
 Rollbrett).
+
+1b
+
 können auf Rollgeräten Hindernisse umfahren und sicher bremsen (z.B. Trottinett).
+
+2
+
+1c
+
 können sicher mit dem Fahrrad auf der Strasse fahren (z.B. einhändig, mit
 kontrolliertem Tempo, Blick zurück).
 
-NMG.8.5.g
+3
+
+1d
 
 können sich auf einem Rollgerät situationsangepasst fortbewegen (z.B. Inlineskates,
 Skateboard, Fahrrad).
 
+NMG.8.5.g
+
 Gleiten
 BS.5.1
 
+1
+2
+3
+
 Die Schülerinnen und Schüler ...
+2a
+
 können in verschiedenen Körperpositionen rutschen (z.B. auf Rutschbahn).
+
+2b
+
 können mit gleitenden Geräten kontrolliert rutschen (z.B. Teppichresten, Plastiksack,
 Tellerschlitten).
+
+2c
+
 können sich auf gleitenden Geräten fortbewegen (z.B. Snowboard, Ski, Schlittschuhe).
+
+2d
+
 können Kernbewegungen (Drehen, Beugen/Strecken, Kippen/Knicken) auf gleitenden
 Geräten ausführen.
+
+2e
+
 können Kernbewegungen (Drehen, Beugen/Strecken, Kippen/Knicken) auf gleitenden
 Geräten variieren (z.B. rückwärts fahren).
 
 Sicherheit und Verantwortung
 BS.5.1
 
-Die Schülerinnen und Schüler ...
-können sich bei unterschiedlicher Witterung und Bodenbeschaffenheit sicher in der
-Natur bewegen.
-können vorgegebene Sicherheitsregeln einhalten.
-können Gefahrensituationen erkennen (z.B. Kuppen, Kreuzungen, andere Personen).
-können ihr Leistungsvermögen realistisch einschätzen und kennen die Bedeutung der
-Schutzausrüstung.
-können Richtlinien zur Sicherheit benennen und beachten (z.B. Verkehrsregeln, FISund SKUS-Regeln).
-können Gefahrensituationen beurteilen und angepasst handeln.
+1
+
+2
 
 BS
 5
 
+Die Schülerinnen und Schüler ...
+3a
+
+können sich bei unterschiedlicher Witterung und Bodenbeschaffenheit sicher in der
+Natur bewegen.
+
+3b
+
+können vorgegebene Sicherheitsregeln einhalten.
+
+3c
+
+können Gefahrensituationen erkennen (z.B. Kuppen, Kreuzungen, andere Personen).
+
+3d
+
+können ihr Leistungsvermögen realistisch einschätzen und kennen die Bedeutung der
+Schutzausrüstung.
+
+3e
+
+können Richtlinien zur Sicherheit benennen und beachten (z.B. Verkehrsregeln, FISund SKUS-Regeln).
+
+3f
+
+können Gefahrensituationen beurteilen und angepasst handeln.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 483
 
@@ -62884,12 +67279,19 @@ Fachbereichslehrplan | Bewegung und Sport | Kompetenzaufbau
 
 Querverweise
 
+3
+
+August 2022
+
+3g
+
 können Strategien anwenden, um Gefahrensituationen zu vermeiden und wissen, wie
 sie im Notfall handeln.
+
+3h
+
 können der Natur, den anderen und sich selbst gegenüber verantwortungsbewusst
 handeln.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -62925,30 +67327,68 @@ Motorik (1)
 Schwimmen
 BS.6.A.1
 
-Die Schülerinnen und Schüler ...
-können sich im brusttiefen Wasser frei bewegen und spielen.
-können die Kernelemente Atmen, Schweben, Gleiten und Antreiben in verschiedenen
-Situationen anwenden.
-können sich eine Minute an Ort über Wasser halten (Wassersicherheitscheck WSC).
-können in frei gewählter Technik 50m schwimmen (Wassersicherheitscheck WSC).
-können die Kernbewegungen (Körperbewegung, Armzug, Beinschlag, Atmung) beim
-Rücken- und Brustcrawl anwenden.
-können die Kernbewegungen beim Brustgleichschlag anwenden.
-können wichtige Merkmale je einer Wechselschlag- und Gleichschlagtechnik nennen
-und auf einer Strecke von 50m anwenden.
-können in frei gewählter Technik 100m schwimmen.
-können eine lange Strecke in freier Technik schwimmen (z.B. Schwimme dein Alter in
-Minuten).
-können wichtige Merkmale verschiedener Schwimmtechniken nennen und anwenden.
-können Techniken aus anderen Schwimmsportarten anwenden (z.B.
-Synchronschwimmen, Wasserball).
+1
+
+2
+
+3
 
 BS
 6
 
+Die Schülerinnen und Schüler ...
+a
+
+können sich im brusttiefen Wasser frei bewegen und spielen.
+
+b
+
+können die Kernelemente Atmen, Schweben, Gleiten und Antreiben in verschiedenen
+Situationen anwenden.
+
+c
+
+können sich eine Minute an Ort über Wasser halten (Wassersicherheitscheck WSC).
+
+d
+
+können in frei gewählter Technik 50m schwimmen (Wassersicherheitscheck WSC).
+
+e
+
+können die Kernbewegungen (Körperbewegung, Armzug, Beinschlag, Atmung) beim
+Rücken- und Brustcrawl anwenden.
+
+f
+
+können die Kernbewegungen beim Brustgleichschlag anwenden.
+
+g
+
+können wichtige Merkmale je einer Wechselschlag- und Gleichschlagtechnik nennen
+und auf einer Strecke von 50m anwenden.
+
+h
+
+können in frei gewählter Technik 100m schwimmen.
+
+i
+
+können eine lange Strecke in freier Technik schwimmen (z.B. Schwimme dein Alter in
+Minuten).
+
+j
+
+können wichtige Merkmale verschiedener Schwimmtechniken nennen und anwenden.
+
+k
+
+können Techniken aus anderen Schwimmsportarten anwenden (z.B.
+Synchronschwimmen, Wasserball).
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 485
 
@@ -62971,19 +67411,50 @@ springen und tauchen.
 Ins Wasser springen und Tauchen
 BS.6.B.1
 
+1
+
+2
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können fusswärts ins brusttiefe Wasser springen.
+
+b
+
 können kurze Zeit unter Wasser bleiben und dabei ausatmen.
+
+c
+
 können ins tiefe Wasser springen und vollständig untertauchen.
+
+d
+
 können unter Wasser die Augen offen halten und Gegenstände im brusttiefen Wasser
 ertauchen.
-können ins tiefe Wasser rollen (Wassersicherheitscheck WSC).
-können eine kurze Strecke mit wenigen Zügen tauchen.
-können kopfwärts ins tiefe Wasser springen und tiefer als die Körpergrösse abtauchen.
-können verschiedene Sprünge aus unterschiedlicher Höhe ausführen.
-können beim Tauchen in die Tiefe den Druckausgleich anwenden.
 
-27.06.2018
+e
+
+können ins tiefe Wasser rollen (Wassersicherheitscheck WSC).
+
+f
+
+können eine kurze Strecke mit wenigen Zügen tauchen.
+
+g
+
+können kopfwärts ins tiefe Wasser springen und tiefer als die Körpergrösse abtauchen.
+
+h
+
+können verschiedene Sprünge aus unterschiedlicher Höhe ausführen.
+
+i
+
+können beim Tauchen in die Tiefe den Druckausgleich anwenden.
 
 Aargauer Lehrplan Volksschule
 
@@ -63015,33 +67486,76 @@ BNE - Gesundheit
 Sicherheit
 BS.6.C.1
 
+1
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+1a
+
 können Gefahren im, am und auf dem Wasser nennen.
+
+1b
+
 können Gefahrensituationen erkennen und die Baderegeln unter Aufsicht einhalten (z.B.
 Wassertiefe einschätzen).
+
+1c
+
 können sich in Gefahrensituationen realistisch einschätzen und diese vermeiden.
+
+1d
+
 können die Bade- und Tauchregeln einhalten (z.B. tauche nie alleine).
+
+1e
+
 können in Gefahrensituationen verantwortungsbewusst handeln.
+
+1f
+
 können andere auf das Einhalten von Bade- und Tauchregeln aufmerksam machen.
+
+1g
+
 können sich selbst und anderen gegenüber verantwortungsbewusst handeln.
+
+1h
+
 können Ertrinkungsursachen nennen.
 
 Alarmieren und Retten
 BS.6.C.1
 
-Die Schülerinnen und Schüler ...
-können auf Anweisung Alarm auslösen.
-erkennen, wenn eine Person in einer Notlage ist und können Alarm auslösen.
-können Notsituationen erkennen und sinnvolle Massnahmen ergreifen.
-können grundlegende Techniken des Rettens (z.B. Nacken- und Nackenstirngriff)
-anwenden.
+1
+2
+3
 
 BS
 6
 
+Die Schülerinnen und Schüler ...
+2a
+
+können auf Anweisung Alarm auslösen.
+
+2b
+
+erkennen, wenn eine Person in einer Notlage ist und können Alarm auslösen.
+
+2c
+
+können Notsituationen erkennen und sinnvolle Massnahmen ergreifen.
+
+2d
+
+können grundlegende Techniken des Rettens (z.B. Nacken- und Nackenstirngriff)
+anwenden.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Medien und Informatik
 
@@ -63105,7 +67619,7 @@ Informatik
 
 503
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -63141,7 +67655,7 @@ MI
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Modullehrplan | Medien und Informatik | Bedeutung und Zielsetzungen
 
@@ -63212,7 +67726,7 @@ gesellschaftliche Bedeutung der Informations- und Kommunikationstechnologien
 erfordert damit Anpassungen in allen Fachbereichen, auch im Sinne einer Stärkung
 überfachlicher Kompetenzen.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -63286,7 +67800,7 @@ und die spätere Berufsarbeit.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 493
 
@@ -63365,7 +67879,7 @@ Aufgabenstellungen können zuerst durch selbstständiges Experimentieren gelöst
 werden. Die dabei gesammelten Erfahrungen führen zum Entdecken allgemeiner
 Lösungsstrategien. Diese werden beim Programmieren für weitere
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -63443,7 +67957,7 @@ eigenen Umwelt, sondern ergänzt diese.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Modullehrplan | Medien und Informatik | Strukturelle und inhaltliche Hinweise
 
@@ -63491,7 +68005,7 @@ Handeln unterstützt.
 Informatik in der zweiten Hälfte des
 2. Zyklus
 
-27.06.2018
+August 2022
 
 Im 2. Zyklus beginnt der Unterricht im Kompetenzbereich Informatik durchgängig in
 der 2. Hälfte. Dies ist im Kompetenzaufbau durch das Pfeil-Symbol vor dem
@@ -63599,8 +68113,7 @@ MI
 1-3
 
 können mit Hilfe von vorgegebenen Medien
-lernen und Informationen zu einem
-bestimmten Thema beschaffen (z.B. Buch,
+lernen und Informationen zu einem bestimmten Thema beschaffen (z.B. Buch,
 Zeitschrift, Lernspiel, Spielgeschichte,
 Webseite).
 
@@ -63640,7 +68153,7 @@ WAH.1.1.b
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 497
 
@@ -63701,7 +68214,7 @@ Ort der Einarbeitung
 
 Die Schülerinnen und Schüler ...
 
-27.06.2018
+August 2022
 
 1-2
 
@@ -63857,7 +68370,7 @@ MI.1.4.f
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 499
 
@@ -63879,38 +68392,63 @@ Leben in der Mediengesellschaft
 MI.1.1
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können sich über Erfahrungen in ihrer unmittelbaren Umwelt, über Medienerfahrungen
 sowie Erfahrungen in virtuellen Lebensräumen austauschen und über ihre
 Mediennutzung sprechen (z.B. Naturerlebnis, Spielplatz, Film, Fernsehen, Bilderbuch,
 Hörspiel, Lernprogramm).
 
-D.4.C.1.a
+2
+
+b
 
 können Vor- und Nachteile direkter Erfahrungen, durch Medien oder virtuell
 vermittelter Erfahrungen benennen und die persönliche Mediennutzung begründen.
+
+c
+
 können Folgen medialer und virtueller Handlungen erkennen und benennen (z.B.
 Identitätsbildung, Beziehungspflege, Cybermobbing).
 
-NMG.7.1.e
+d
 
 können Regeln und Wertesysteme verschiedener Lebenswelten unterscheiden,
 reflektieren und entsprechend handeln (z.B. Netiquette, Werte in virtuellen Welten).
+
+e
+
 können Chancen und Risiken der Mediennutzung benennen und Konsequenzen für das
 eigene Verhalten ziehen (z.B. Vernetzung, Kommunikation, Cybermobbing,
 Schuldenfalle, Suchtpotential).
 können Verflechtungen und Wechselwirkungen zwischen physischer Umwelt, medialen
 und virtuellen Lebensräumen erkennen und für das eigene Verhalten einbeziehen (z.B.
 soziale Netzwerke und ihre Konsequenzen im realen Leben).
+
+f
+
 können Chancen und Risiken der zunehmenden Durchdringung des Alltags durch
 Medien und Informatik beschreiben (z.B. Globalisierung, Automatisierung, veränderte
 Berufswelt, ungleiche Möglichkeiten zum Zugang zu Information und Technologie).
+
+g
+
 können Funktion und Bedeutung der Medien für Kultur, Wirtschaft und Politik
 beschreiben und darlegen, wie gut einzelne Medien diese Funktion erfüllen (z.B.
 Manipulation, technische Abhängigkeit, Medien als vierte Gewalt).
 
-27.06.2018
+3
+
+August 2022
 
 Aargauer Lehrplan Volksschule
+
+D.4.C.1.a
+
+NMG.7.1.e
 
 D.5.B.1.d
 
@@ -63937,7 +68475,18 @@ Medienbeiträge
 Medien und Medienbeiträge verstehen
 MI.1.2
 
+1
+
+2
+
+3
+
+MI
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 verstehen einfache Beiträge in verschiedenen Mediensprachen und können darüber
 sprechen (Text, Bild, alltägliches Symbol, Ton, Film).
 können Werbung erkennen und über die Zielsetzung der Werbebotschaften sprechen.
@@ -63947,10 +68496,14 @@ D.2.C.1.b
 NMG.2.5.a
 NMG.7.4.a
 
+b
+
 können benennen, welche unmittelbaren Emotionen die Mediennutzung auslösen kann
 (z.B. Freude, Wut, Trauer).
 
 NMG.9.4.b
+
+c
 
 können mithilfe von vorgegebenen Medien lernen und Informationen zu einem
 bestimmten Thema beschaffen (z.B. Buch, Zeitschrift, Lernspiel, Spielgeschichte,
@@ -63960,12 +68513,48 @@ MI - Recherche und
 Lernunterstützung
 NMG.9.3.d
 
+d
+
 können die Grundfunktionen der Medien benennen (Information, Bildung,
 Meinungsbildung, Unterhaltung, Kommunikation).
 kennen Mischformen und können typische Beispiele aufzählen (Infotainment,
 Edutainment).
+
+e
+
 können Informationen aus verschiedenen Quellen gezielt beschaffen, auswählen und
 hinsichtlich Qualität und Nutzen beurteilen.
+
+f
+
+erkennen, dass Medien und Medienbeiträge auf Individuen unterschiedlich wirken.
+
+g
+
+kennen grundlegende Elemente der Bild-, Film- und Fernsehsprache und können ihre
+Funktion und Bedeutung in einem Medienbeitrag reflektieren.
+
+BG.3.B.1.1c
+
+h
+
+können die Absicht hinter Medienbeiträgen einschätzen (z.B. Werbung, Zeitschrift,
+Parteizeitung).
+
+NT.3.3.c
+RZG.3.3.a
+ERG.3.1.d
+ERG.5.2.b
+ERG.5.5.d
+BG.3.B.1.1c
+BG.3.B.1.2c
+
+i
+
+kennen Organisations- und Finanzierungsformen von Medienangeboten und deren
+Konsequenzen.
+
+Aargauer Lehrplan Volksschule
 
 MI - Recherche und
 Lernunterstützung
@@ -63979,32 +68568,7 @@ NMG.7.2.e
 NMG.8.2.e
 NMG.9.3.e
 
-erkennen, dass Medien und Medienbeiträge auf Individuen unterschiedlich wirken.
-kennen grundlegende Elemente der Bild-, Film- und Fernsehsprache und können ihre
-Funktion und Bedeutung in einem Medienbeitrag reflektieren.
-
-BG.3.B.1.1c
-
-können die Absicht hinter Medienbeiträgen einschätzen (z.B. Werbung, Zeitschrift,
-Parteizeitung).
-
-NT.3.3.c
-RZG.3.3.a
-ERG.3.1.d
-ERG.5.2.b
-ERG.5.5.d
-BG.3.B.1.1c
-BG.3.B.1.2c
-
-kennen Organisations- und Finanzierungsformen von Medienangeboten und deren
-Konsequenzen.
-
-MI
-1
-
-Aargauer Lehrplan Volksschule
-
-27.06.2018
+August 2022
 
 501
 
@@ -64021,13 +68585,25 @@ Regeln und Wertesysteme auch veröffentlichen.
 Medien und Medienbeiträge produzieren
 MI.1.3
 
+1
+2
+
+3
+
 Die Schülerinnen und Schüler ...
+a
+
 können spielerisch und kreativ mit Medien experimentieren.
+
+b
+
 können einfache Bild-, Text-, Tondokumente gestalten und präsentieren.
 
 MI - Produktion und
 Präsentation
 NMG.2.1.a
+
+c
 
 können Medien zum Erstellen und Präsentieren ihrer Arbeiten einsetzen (z.B.
 Klassenzeitung, Klassenblog, Hörspiel, Videoclip).
@@ -64038,8 +68614,13 @@ D.3.B.1.d
 MU.4.B.1.2a
 MU.4.B.1.2b
 
+d
+
 können in ihren Medienbeiträgen die Sicherheitsregeln im Umgang mit persönlichen
 Daten einbeziehen (z.B. Angaben zur Person, Passwort, Nickname).
+
+e
+
 können Medieninhalte weiterverwenden und unter Angabe der Quelle in
 Eigenproduktionen integrieren (z.B. Vortrag, Blog/Klassenblog).
 
@@ -64047,6 +68628,8 @@ NMG.2.5.c
 NMG.5.3.d
 NMG.7.2.f
 NMG.12.1.c
+
+f
 
 können Medien nutzen, um ihre Gedanken und ihr Wissen vor Publikum zu präsentieren
 und/oder zu veröffentlichen.
@@ -64061,11 +68644,13 @@ D.3.B.1.f
 NMG.4.5.f
 RZG.5.1.d
 
+g
+
 können mit eigenen und fremden Inhalten Medienbeiträge herstellen und
 berücksichtigen dabei die rechtlichen Rahmenbedingungen sowie Sicherheits- und
 Verhaltensregeln.
 
-4.
+h
 
 können allein und in Arbeitsteams mit medialen Möglichkeiten experimentieren und
 sich darüber austauschen.
@@ -64073,6 +68658,8 @@ sich darüber austauschen.
 MU.4.B.1.2e
 MU.5.A.1.g
 MU.5.B.1.g
+
+4.
 
 Die Schülerinnen und Schüler können Medien interaktiv nutzen sowie mit
 anderen kommunizieren und kooperieren.
@@ -64086,17 +68673,22 @@ Mit Medien kommunizieren und kooperieren
 MI.1.4
 
 Die Schülerinnen und Schüler ...
+
+1
+
+a
+
 können mittels Medien bestehende Kontakte pflegen und sich austauschen (z.B.
 Telefon, Brief).
 
-MI - Produktion und
-Präsentation
-D.3.C.1.c
+2
+
+b
 
 können Medien für gemeinsames Arbeiten und für Meinungsaustausch einsetzen und
 dabei die Sicherheitsregeln befolgen.
 
-27.06.2018
+c
 
 können mittels Medien kommunizieren und dabei die Sicherheits- und Verhaltensregeln
 befolgen.
@@ -64104,11 +68696,20 @@ befolgen.
 MI - Produktion und
 Präsentation
 
+d
+
 können Medien gezielt für kooperatives Lernen nutzen.
 
 D.4.D.1.f
 
+3
+August 2022
+
 Aargauer Lehrplan Volksschule
+
+MI - Produktion und
+Präsentation
+D.3.C.1.c
 
 MI
 1
@@ -64119,20 +68720,25 @@ Modullehrplan | Medien und Informatik | Kompetenzaufbau
 
 Querverweise
 
-können Medien zur Veröffentlichung eigener Ideen und Meinungen nutzen und das
-Zielpublikum zu Rückmeldungen motivieren.
-können kooperative Werkzeuge anpassen und für gemeinsames Arbeiten,
-Meinungsaustausch, Kommunikation sowie zum Publizieren einsetzen (z.B. Blog, Wiki).
-
 MI
 1
+
+e
+
+können Medien zur Veröffentlichung eigener Ideen und Meinungen nutzen und das
+Zielpublikum zu Rückmeldungen motivieren.
+
+f
+
+können kooperative Werkzeuge anpassen und für gemeinsames Arbeiten,
+Meinungsaustausch, Kommunikation sowie zum Publizieren einsetzen (z.B. Blog, Wiki).
 
 Aargauer Lehrplan Volksschule
 
 MI - Produktion und
 Präsentation
 
-27.06.2018
+August 2022
 
 503
 
@@ -64152,32 +68758,68 @@ strukturieren und auswerten.
 Datenstrukturen
 MI.2.1
 
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 können Dinge nach selbst gewählten Eigenschaften ordnen, damit sie ein Objekt mit
 einer bestimmten Eigenschaft schneller finden (z.B. Farbe, Form, Grösse).
 
+b
+
 können unterschiedliche Darstellungsformen für Daten verwenden (z.B. Symbole,
 Tabellen, Grafiken).
-können Daten mittels selbstentwickelten Geheimschriften verschlüsseln.
+
+c
+
+können Daten mittels selbstentwickelter Geheimschriften verschlüsseln.
+
+d
+
 kennen analoge und digitale Darstellungen von Daten (Text, Zahl, Bild und Ton) und
 können die entsprechenden Dateitypen zuordnen.
+
+e
+
 kennen die Bezeichnungen der von ihnen genutzten Dokumententypen.
+
+f
+
 erkennen und verwenden Baum- und Netzstrukturen (z.B. Ordnerstruktur auf dem
 Computer, Stammbaum, Mindmap, Website).
+
+g
+
 verstehen die Funktionsweise von fehlererkennenden und -korrigierenden Codes.
+
+h
+
 können Dokumente so ablegen, dass auch andere sie wieder finden.
 
-MI - Handhabung
+i
 
 können logische Operatoren verwenden (und, oder, nicht).
+
+j
+
 können Daten in einer Datenbank strukturieren, erfassen, suchen und automatisiert
 auswerten.
+
+k
+
 können Methoden zur Datenreplikation unterscheiden und anwenden (Backup,
 Synchronisation, Versionierung).
 
-27.06.2018
+2
+
+3
+
+August 2022
 
 Aargauer Lehrplan Volksschule
+
+MI - Handhabung
 
 MI
 2
@@ -64197,40 +68839,70 @@ umsetzen.
 Algorithmen
 MI.2.2
 
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 können formale Anleitungen erkennen und ihnen folgen (z.B. Koch- und Backrezepte,
 Spiel- und Bastelanleitungen, Tanzchoreographien).
+
+b
 
 können durch Probieren Lösungswege für einfache Problemstellungen suchen und auf
 Korrektheit prüfen (z.B. einen Weg suchen, eine Spielstrategie entwickeln). Sie können
 verschiedene Lösungswege vergleichen.
+
+c
+
 können Abläufe mit Schleifen und Verzweigungen aus ihrer Umwelt erkennen,
 beschreiben und strukturiert darstellen (z.B. mittels Flussdiagrammen).
+
+d
+
 können einfache Abläufe mit Schleifen, bedingten Anweisungen und Parametern lesen
 und manuell ausführen.
+
+e
+
 verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann und dass
 ein Programm eine Abfolge von solchen Anweisungen ist.
+
+f
+
 können Programme mit Schleifen, bedingten Anweisungen und Parametern schreiben
 und testen.
 
-MI - Produktion und
-Präsentation
-MA.2.C.2.g
+g
 
 können selbstentdeckte Lösungswege für einfache Probleme in Form von lauffähigen
 und korrekten Computerprogrammen mit Schleifen, bedingten Anweisungen und
 Parametern formulieren.
+
+h
+
 können selbstentwickelte Algorithmen in Form von lauffähigen und korrekten
 Computerprogrammen mit Variablen und Unterprogrammen formulieren.
+
+i
+
 können verschiedene Algorithmen zur Lösung desselben Problems vergleichen und
 beurteilen (z.B. lineare und binäre Suche, Sortierverfahren).
+
+2
+
+3
 
 MI
 2
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+MI - Produktion und
+Präsentation
+MA.2.C.2.g
+
+August 2022
 
 505
 
@@ -64247,51 +68919,93 @@ Datenverarbeitung anwenden.
 Informatiksysteme
 MI.2.3
 
+1
+
 Die Schülerinnen und Schüler ...
+a
+
 können Geräte ein- und ausschalten, Programme starten, bedienen und beenden sowie
 einfache Funktionen nutzen.
 
 MI - Handhabung
+
+b
 
 können sich mit eigenem Login in einem lokalen Netzwerk oder einer Lernumgebung
 anmelden.
 
 MI - Handhabung
 
+c
+
 können Dokumente selbstständig ablegen und wieder finden.
 
 MI - Handhabung
+
+d
 
 können mit grundlegenden Elementen der Bedienoberfläche umgehen (Fenster, Menu,
 mehrere geöffnete Programme).
 
 MI - Handhabung
 
+e
+
 können Betriebssystem und Anwendungssoftware unterscheiden.
+
+f
+
 kennen verschiedene Speicherarten (z.B. Festplatten, Flashspeicher, Hauptspeicher)
 und deren Vor- und Nachteile und verstehen Grösseneinheiten für Daten.
 
-MA.3.A.1.h
+g
 
 können bei Problemen mit Geräten und Programmen Lösungsstrategien anwenden
 (z.B. Hilfe-Funktion, Recherche).
+
+h
+
 können erklären, wie Daten verloren gehen können und kennen die wichtigsten
 Massnahmen, sich davor zu schützen.
+
+i
+
 verstehen die grundsätzliche Funktionsweise von Suchmaschinen.
+
+j
+
 können lokale Geräte, lokales Netzwerk und das Internet als Speicherorte für private
 und öffentliche Daten unterscheiden.
+
+k
+
 haben eine Vorstellung von den Leistungseinheiten informationsverarbeitender Systeme
 und können deren Relevanz für konkrete Anwendungen einschätzen (z.B.
 Speicherkapazität, Bildauflösung, Rechenkapazität, Datenübertragungsrate).
+
+l
+
 kennen die wesentlichen Eingabe-, Verarbeitungs- und Ausgabeelemente von
 Informatiksystemen und können diese mit den entsprechenden Funktionen von
 Lebewesen vergleichen (Sensor, Prozessor, Aktor und Speicher).
+
+m
+
 können das Internet als Infrastruktur von seinen Diensten unterscheiden (z.B. WWW, EMail, Internettelefonie, Soziale Netzwerke).
+
+n
+
 können die Risiken unverschlüsselter Datenübermittlung und -speicherung abschätzen.
 
-27.06.2018
+2
+
+3
+
+August 2022
 
 Aargauer Lehrplan Volksschule
+
+MA.3.A.1.h
 
 MI
 2
@@ -64370,7 +69084,7 @@ Planung, Umsetzung und Dokumentation
 
 518
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -64405,7 +69119,7 @@ BO
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 Modullehrplan | Berufliche Orientierung | Bedeutung und Zielsetzungen
 
@@ -64469,7 +69183,7 @@ gelingende Berufliche Orientierung hilft dem jungen Menschen, eine seinen
 persönlichen Wünschen und Möglichkeiten bestmöglich entsprechende Bildungsund Berufswahl zu treffen, die mit den Erwartungen und Bedürfnissen des sozialen
 Umfeldes und der Gesellschaft korrespondiert.
 
-27.06.2018
+August 2022
 
 Aargauer Lehrplan Volksschule
 
@@ -64557,11 +69271,11 @@ das eigene Persönlichkeitsprofil zu erkennen und zu nutzen oder Schwierigkeiten
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
-
-Modullehrplan | Berufliche Orientierung | Didaktische Hinweise
+August 2022
 
 513
+
+Modullehrplan | Berufliche Orientierung | Didaktische Hinweise
 
 Bildungs- und Berufswahlprozess zu erkennen und mit ihnen umgehen zu können.
 (Siehe auch Grundlagen Kapitel Überfachliche Kompetenzen.)
@@ -64578,7 +69292,7 @@ selber und die Berufswahlbegleiterinnen und -begleiter.
 Erfolgssicherung und
 Erfolgsbestätigung
 
-27.06.2018
+August 2022
 
 Im mehrjährigen Bildungs- und Berufswahlprozess sind Erfolgssicherung und
 -bestätigung besonders zu beachten. Dies ermöglicht Erreichtes und individuelle
@@ -64677,7 +69391,7 @@ D.4.F.1.f
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 515
 
@@ -64693,6 +69407,10 @@ Querverweise
 
 BO.1.1
 
+3
+
+August 2022
+
 Die Schülerinnen und
 beschreiben und nutzen.
 
@@ -64705,14 +69423,20 @@ ihr
 Persönlichkeitsprofil
 
 Die Schülerinnen und Schüler ...
+a
+
 können Elemente ihres Persönlichkeitsprofils wahrnehmen und beschreiben
 (Fähigkeiten, Voraussetzungen, Interessen, Einstellungen, Werte).
+
+b
+
 können das Selbstbild mit dem Fremdbild respektive der Aussensicht vergleichen und
 festhalten.
+
+c
+
 können aus ihrem Selbst- und Fremdbild Schlüsse für ihre Bildungs- und Berufswahl
 ziehen.
-
-27.06.2018
 
 Aargauer Lehrplan Volksschule
 
@@ -64733,45 +69457,65 @@ Querverweise
 
 BO.2.1
 
+3
+
 Die Schülerinnen und Schüler können sich mit Hilfe von Informationsund Beratungsquellen einen Überblick über das schweizerische
 Bildungssystem verschaffen.
 
 Die Schülerinnen und Schüler ...
+a
+
 können die Grundzüge der schweizerischen Aus- und Weiterbildung sowie seine
 Durchlässigkeit anhand einer einfachen Grafik erklären.
+
+b
+
 können sich selbstständig Informationen zu mindestens drei ausgewählten Berufen
 bzw. Ausbildungswegen in verschiedenen Berufsfeldern beschaffen (z.B. im
 Berufsinformationszentrum (BIZ), im Internet, an Berufsmessen, an
 Informationsveranstaltungen).
+
+c
+
 können Anforderungen und Tätigkeiten anhand von mindestens zwei ausgewählten
 Berufs- bzw. Ausbildungswegen aufzeigen und gegenüberstellen.
 können in ihre Überlegungen und Abklärungen auch Anforderungen und Tätigkeiten von
 geschlechtsuntypischen Ausbildungen und Berufen mit einbeziehen.
 
-Querverweise
-
 2.
-
-BO.2.2
 
 Die Schülerinnen und Schüler können einen persönlichen Bezug zur
 Arbeitswelt herstellen und Schlüsse für ihre Bildungs- und Berufswahl
 ziehen.
 
-Die Schülerinnen und Schüler ...
-können Berufe aus ihrem familiären und weiteren Umfeld in Bezug zu ihrem aktuellen
-Bildungs- und Berufswunsch setzen.
-können eigene biografische Prägungen und Erwartungen ihres Umfeldes zum Beruf
-reflektieren und geschlechtsspezifische, soziale und kulturelle Stereotypen hinterfragen
-und dazu eine eigenständige Position vertreten.
-können Konsequenzen für die eigene Bildungs- und Berufswahl ziehen.
+Querverweise
+
+BO.2.2
+
+3
 
 BO
 2
 
+Die Schülerinnen und Schüler ...
+a
+
+können Berufe aus ihrem familiären und weiteren Umfeld in Bezug zu ihrem aktuellen
+Bildungs- und Berufswunsch setzen.
+
+b
+
+können eigene biografische Prägungen und Erwartungen ihres Umfeldes zum Beruf
+reflektieren und geschlechtsspezifische, soziale und kulturelle Stereotypen hinterfragen
+und dazu eine eigenständige Position vertreten.
+
+c
+
+können Konsequenzen für die eigene Bildungs- und Berufswahl ziehen.
+
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 517
 
@@ -64787,40 +69531,61 @@ Querverweise
 
 BO.3.1
 
+3
+
 Die Schülerinnen und Schüler können Prioritäten setzen, sich entscheiden
 und zugleich gegenüber Alternativen offen bleiben.
 
 Die Schülerinnen und Schüler ...
-können verschiedene Methoden der Entscheidungsfindung an einfachen
+a
+
+können verschiedene Methoden der Entscheidungsfindung in einfachen
 Alltagssituationen anwenden (z.B. Entscheidungsbaum, Pro/Contra, Gefühl/Vernunft).
+
+b
+
 können aus dem Vergleich von Persönlichkeitsprofil und Überblick über Bildungswege,
 Berufs- und Arbeitswelt ihren Standort bestimmen und erste passende
 Ausbildungsziele festlegen.
+
+c
+
 können nach vorgegebenen Kriterien mindestens drei mögliche Berufe auswählen, die
 Auswahl begründen, gewichten und konsequent weiterverfolgen.
+
+d
+
 können sich für eine Ausbildung oder einen Beruf entscheiden und zugleich gegenüber
 Alternativen offen bleiben (z.B. verwandte Berufe, eine andere Ausbildung,
 Übergangslösung).
 
-Querverweise
-
 2.
-
-BO.3.2
 
 Die Schülerinnen und Schüler können mögliche Herausforderungen im
 Bildungs- und Berufswahlprozess erkennen, Frustrationen benennen,
 eigene Ressourcen miteinbeziehen und Lösungsmöglichkeiten entwickeln.
 
+Querverweise
+
+BO.3.2
+
+3
+
+August 2022
+
 Die Schülerinnen und Schüler ...
+a
+
 können Schwierigkeiten, belastende Gefühle und Gründe für Frustration im Bildungsund Berufswahlprozess benennen, sich damit auseinandersetzen und sich ihrer
 Ressourcen bewusst bleiben (z.B. Fähigkeiten, Unterstützung im Umfeld).
+
+b
+
 können mit Erziehungsberechtigten und/oder Fachpersonen Schwierigkeiten im
 Bildungs- und Berufswahlprozess analysieren (z.B. persönliche Voraussetzungen,
 Wirtschaftslage, Arbeitsmarkt).
-c
 
-27.06.2018
+c
 
 können bei Schwierigkeiten ressourcenorientiert Lösungen entwickeln (z.B. alleine, mit
 Erziehungsberechtigten und/oder Fachpersonen).
@@ -64899,7 +69664,7 @@ weitere Alternativen suchen.
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 519
 
@@ -64913,7 +69678,7 @@ BO.4.3
 
 3
 
-27.06.2018
+August 2022
 
 Die Schülerinnen und Schüler können ihren Berufswahlprozess
 nachvollziehbar dokumentieren und daraus ihre Bewerbungsunterlagen
@@ -64982,7 +69747,7 @@ Inhalt
 Zum Modul
 PB.1
 
-27.06.2018
+August 2022
 
 524
 Demokratie und Menschenrechte verstehen und sich dafür engagieren
@@ -65103,13 +69868,13 @@ einem
 
 Dialog
 
-27.06.2018
+August 2022
 
 525
 
 Modullehrplan | Politische Bildung | Zum Modul
 
-27.06.2018
+August 2022
 
 3
 
@@ -65290,7 +70055,7 @@ Grundrechte, Menschenrechte, Menschenwürde
 
 Aargauer Lehrplan Volksschule
 
-27.06.2018
+August 2022
 
 527
 
@@ -65311,7 +70076,7 @@ Die Schülerinnen und Schüler ...
 
 3
 
-27.06.2018
+August 2022
 
 a
 
@@ -65336,7 +70101,7 @@ PB
 Powered by TCPDF (www.tcpdf.org)
 
 421.313
-Anhang 5 1 (Stand 1. Januar 2022)
+Anhang 5 1 (Stand 1. August 2022)
 
 Lehrmittel Volksschule
 Verzeichnis über die obligatorischen und alternativ-obligatorischen
@@ -65361,8 +70126,6 @@ Die Sprachstarken 3
 Die Sprachstarken 4
 Die Sprachstarken 5
 Die Sprachstarken 6
-Englisch
-Double Decker 1
 
 1
 
@@ -65378,9 +70141,6 @@ Autorenteam
 Autorenteam
 Autorenteam
 Autorenteam
-
-Nicole Taylor,
-Michael Watts
 
 Klett und Balmer
 LMV Solothurn /
@@ -65401,11 +70161,6 @@ Klett und Balmer
 
 a
 
-Macmillan
-Education
-
-o
-
 a
 a
 
@@ -65420,13 +70175,12 @@ Anhang 5 zur Verordnung über die Volksschule vom 27. Juni 2012 (SAR 421.313)
 1
 
 421.313
+Englisch
+Double Decker 1
 Double Decker 2
 Double Decker 3
-Top Deck 2
-bis Ende Schuljahr
-2021/22
 Double Decker 4
-ab Schuljahr 2022/23
+
 Französisch
 Dis donc! 5
 Dis donc! 6
@@ -65458,23 +70212,19 @@ Nicole Taylor,
 Michael Watts
 Nicole Taylor,
 Michael Watts
-Maria José, Pepita
-Subirà
-
-Macmillan
-Education
-Macmillan
-Education
-Macmillan
-Education
-
-o
-
+Nicole Taylor,
+Michael Watts
 Nicole Taylor,
 Michael Watts
 
 Macmillan
 Education
+Macmillan
+Education
+Macmillan
+Education
+Macmillan
+Education
 
 o
 
@@ -65550,6 +70300,7 @@ Schulverlag Plus
 a
 a
 
+o
 o
 o
 
@@ -65577,15 +70328,15 @@ Die Sprachstarken 9
 
 Englisch
 New Inspiration 2
-
+bis Ende Schuljahr
+2023/24
 New Inspiration 3
+Bis Ende Schuljahr
+2024/25
+Beyond A2
 
-Französisch
-Envol 7
-bis Ende Schuljahr
-2021/22
-Envol 8
-bis Ende Schuljahr
+Beyond A2+
+Ab Anfang Schuljahr
 2023/24
 
 Schulverlag plus
@@ -65624,28 +70375,34 @@ a
 
 Judy GartonSprenger, Philip
 Prowse
+
+Macmillan
+Education
+
+a
+
 Judy GartonSprenger, Philip
 Prowse
 
 Macmillan
 Education
 
-o
+a
+
+Robert Cambell, Rob
+Metcalf, Rebecca
+Robb Benne
+Robert Cambell, Rob
+Metcalf, Rebecca
+Robb Benne
 
 Macmillan
 Education
 
-o
-
-Autorenteam
-
-LMV Zürich / ilz
-
 a
 
-Autorenteam
-
-LMV Zürich / ilz
+Macmillan
+Education
 
 a
 
@@ -65662,14 +70419,18 @@ a
 3
 
 421.313
-Dis donc! 7
+Open World 1
+Open World 2
+Ab Anfang Schuljahr
+2023/24
+Open World 3
+Ab Anfang Schuljahr
+2024/25
+Französisch
+Envol 8
 bis Ende Schuljahr
-2021/22
-ab Anfang Schuljahr
-2022/23
-
-Autorenteam
-
+2023/24
+Dis donc! 7
 Dis donc! 8
 bis Ende Schuljahr
 2022/23
@@ -65680,37 +70441,88 @@ bis Ende Schuljahr
 2023/24
 ab Anfang Schuljahr
 2024/25
-
-Autorenteam
-
 Italienisch
-Buongiorno!
-Espresso 1
+Tocca a te 1
 
 4
 
-LMV Zürich
-a
-o
-
-LMV Zürich
-a
-o
-
 Autorenteam
-
-LMV Zürich
-a
-o
-
 Autorenteam
-Luciana Ziglio,
-Giovanna Rizzo
 
 Klett und Balmer
-Max Hueber
+Klett und Balmer
 
 a
+a
+
+Autorenteam
+
+Klett und Balmer
+
+a
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+Autorenteam
+
+LMV Zürich
+LMV Zürich
+
+o
+a
+o
+
+Autorenteam
+
+LMV Zürich
+a
+o
+
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+
+hep Verlag
+
+a
+
+421.313
+Tocca a te 2
+
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+Euridice Orlandino,
+Giovanna Rizzo,
+Luciana Ziglio
+
+hep Verlag
+
+a
+
+hep Verlag
+
+a
+
+Hueber Verlag
+
 a
 
 Mathematik
@@ -65757,11 +70569,26 @@ LMV Zürich / ilz
 
 a
 
-a
-a
+Autorenteam
+
+Schulverlag plus /
+LMV Zürich / ilz
+Klett und Balmer
+
 a
 
-421.313
+Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+Tocca a te 3
+
+Espresso ragazzi 1
+
 Sekundarschule
 Deutsch
 Sprachwelt Deutsch
@@ -65769,59 +70596,94 @@ Die Sprachstarken 7
 Die Sprachstarken 8
 Die Sprachstarken 9
 
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+
+a
+a
+a
+
+a
+
+5
+
+421.313
 Englisch
 New Inspiration 2
-
-New Inspiration 3
-
-Französisch
-Envol 7
 bis Ende Schuljahr
-2021/22
+2023/24
+New Inspiration 3
+Bis Ende Schuljahr
+2024/25
+Beyond A2+
+
+Beyond B1
+Ab Anfang Schuljahr
+2023/24
+Open World 1
+Open World 2
+Ab Anfang Schuljahr
+2023/24
+Open World 3
+Ab Anfang Schuljahr
+2024/25
+Französisch
 Envol 8
 bis Ende Schuljahr
 2023/24
 Dis donc! 7
-bis Ende Schuljahr
-2021/22
-ab Anfang Schuljahr
-2022/23
 Dis donc! 8
 bis Ende Schuljahr
 2022/23
 ab Anfang Schuljahr
 2023/24
 
-Autorenteam
+6
 
-Schulverlag plus /
-LMV Zürich / ilz
-Klett und Balmer
-
-a
-
-Klett und Balmer
-
-a
-
-Klett und Balmer
-
-a
-
-Judy GartonSprenger, Philip
-Prowse
 Judy GartonSprenger, Philip
 Prowse
 
 Macmillan
 Education
 
-o
+a
+
+Judy GartonSprenger, Philip
+Prowse
 
 Macmillan
 Education
 
-o
+a
+
+Robert Cambell, Rob Macmillan
+Metcalf, Rebecca
+Education
+Robb Benne
+Autorenteam
+Macmillan
+Education
+
+a
+
+Autorenteam
+Autorenteam
+
+Klett und Balmer
+Klett und Balmer
+
+a
+a
+
+Autorenteam
+
+Klett und Balmer
+
+a
 
 Autorenteam
 
@@ -65830,33 +70692,17 @@ LMV Zürich / ilz
 a
 
 Autorenteam
-
-LMV Zürich / ilz
-
-a
-
 Autorenteam
 
 LMV Zürich
+LMV Zürich
 
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Thomas Lindauer,
-Werner Senn (Hrsg.)
+o
 
 a
 
 a
 o
-Autorenteam
-
-LMV Zürich
-a
-o
-
-5
 
 421.313
 Dis donc! 9
@@ -65865,21 +70711,50 @@ bis Ende Schuljahr
 ab Anfang Schuljahr
 2024/25
 Italienisch
-Buongiorno!
-Espresso 1
+Tocca a te 1
+
+Autorenteam
 
 LMV Zürich
 a
 o
 
-Autorenteam
-Luciana Ziglio,
-Giovanna Rizzo
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+Euridice Orlandino,
+Giovanna Rizzo,
+Luciana Ziglio
 
-Klett und Balmer
-Max Hueber
+hep Verlag
 
 a
+
+hep Verlag
+
+a
+
+hep Verlag
+
+a
+
+Hueber Verlag
+
 a
 
 Mathematik
@@ -65901,50 +70776,38 @@ Mathematik
 Sekundarstufe I Band 1
 Mathematik
 Sekundarstufe I Band 2
+
+Autorenteam
+
+Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+LMV Zürich / ilz
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Tocca a te 2
+
+Tocca a te 3
+
+Espresso ragazzi 1
+
+a
+a
+a
+
+7
+
+421.313
 Mathematik
 Sekundarstufe I Band 3
-
-Autorenteam
-
-Schulverlag plus /
-Klett und Balmer
-Schulverlag plus /
-Klett und Balmer
-Schulverlag plus /
-Klett und Balmer
-LMV Zürich / ilz
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-Schulverlag plus /
-LMV Zürich / ilz
-Klett und Balmer
-
-a
-
-Klett und Balmer
-
-a
-
-Klett und Balmer
-
-a
-
-LMV Zürich / ilz
-
-a
 
 Bezirksschule
 Deutsch
@@ -65953,10 +70816,77 @@ Die Sprachstarken 7
 Die Sprachstarken 8
 Die Sprachstarken 9
 Welt der Wörter 1
+Welt der Wörter 2
+Welt der Wörter 3
 
-6
+Englisch
+New Inspiration 2
+bis Ende Schuljahr
+2023/24
+New Inspiration 3
+Bis Ende Schuljahr
+2024/25
+Beyond A2+
+
+Beyond B1
+Ab Anfang Schuljahr
+2023/24
+Open World 1
+Open World 2
+Ab Anfang Schuljahr
+2023/24
+
+8
 
 Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+
+Schulverlag plus /
+LMV Zürich / ilz
+Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+LMV Zürich / ilz
+
+a
+
+LMV Zürich / ilz
+
+a
+
+LMV Zürich / ilz
+
+a
+
+Judy GartonSprenger, Philip
+Prowse
+
+Macmillan
+Education
+
+a
+
+Judy GartonSprenger, Philip
+Prowse
+
+Macmillan
+Education
+
+a
 
 Thomas Lindauer,
 Werner Senn (Hrsg.)
@@ -65966,34 +70896,43 @@ Thomas Lindauer,
 Werner Senn (Hrsg.)
 Walter Flückiger,
 Max Huwyler
+Walter Flückiger,
+Max Huwyler
+Walter Flückiger,
+Max Huwyler
+
+a
+
+Robert Cambell, Rob Macmillan
+Metcalf, Rebecca
+Education
+Robb Benne
+Autorenteam
+Macmillan
+Education
+
+a
+
+Autorenteam
+Autorenteam
 
 a
 a
-a
+
+Klett und Balmer
+Klett und Balmer
 
 a
 
 421.313
-Welt der Wörter 2
-Welt der Wörter 3
-
-Englisch
-New Inspiration 2
-
-New Inspiration 3
-
+Open World 3
+Ab Anfang Schuljahr
+2024/25
 Französisch
-Envol 7
-bis Ende Schuljahr
-2021/22
 Envol 8
 bis Ende Schuljahr
 2023/24
 Dis donc! 7
-bis Ende Schuljahr
-2021/22
-ab Anfang Schuljahr
-2022/23
 Dis donc! 8
 bis Ende Schuljahr
 2022/23
@@ -66005,85 +70944,83 @@ bis Ende Schuljahr
 ab Anfang Schuljahr
 2024/25
 Italienisch
-Buongiorno!
-Espresso 1
+Tocca a te 1
 
-Walter Flückiger,
-Max Huwyler
-Walter Flückiger,
-Max Huwyler
+Tocca a te 2
 
-LMV Zürich / ilz
-
-a
-
-LMV Zürich / ilz
-
-a
-
-Judy GartonSprenger, Philip
-Prowse
-Judy GartonSprenger, Philip
-Prowse
-
-Macmillan
-Education
-
-o
-
-Macmillan
-Education
-
-o
+Tocca a te 3
 
 Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-LMV Zürich
-a
-o
-
-Autorenteam
-
-LMV Zürich
-a
-o
-
-Autorenteam
-
-LMV Zürich
-a
-o
-
-Autorenteam
-Luciana Ziglio,
-Giovanna Rizzo
 
 Klett und Balmer
-Max Hueber
 
 a
+
+Autorenteam
+
+LMV Zürich / ilz
+
 a
 
-7
+Autorenteam
+Autorenteam
+
+LMV Zürich
+LMV Zürich
+
+o
+
+a
+o
+Autorenteam
+
+LMV Zürich
+a
+o
+
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+Sara Alloatti,
+Filomena
+Montemarano,
+Manuel Ballarino,
+Priscilla Felder,
+Anita Pfau
+
+hep Verlag
+
+a
+
+hep Verlag
+
+a
+
+hep Verlag
+
+a
+
+9
 
 421.313
+Espresso ragazzi 1
 
-Latein
-prima.nova
+Euridice Orlandino,
+Giovanna Rizzo,
+Luciana Ziglio
 
-8
+Hueber Verlag
+
+a
 
 Hrsg. Clement Utz,
 Andrea Kammerer
@@ -66138,6 +71075,11 @@ Autorenteam
 LMV Zürich / ilz
 
 a
+
+Latein
+prima.nova
+
+10
 
 a
 a
