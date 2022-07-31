@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207830/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2021)
+vom 3. März 2015 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -24,7 +24,7 @@ gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf
 die §§ 48 und 49 des Gesetzes über die Berufsbildung und die Weiterbildung vom
 12. September 20053, auf die §§ 34 und 35 des Gesetzes über die Gymnasialbildung
 vom 12. Februar 20014, auf § 30 Absatz 4 des Universitätsgesetzes vom 17. Januar
-20005 sowie auf § 31 Absatz 4 des PH-Gesetzes vom 10. Dezember 20126,
+20005 sowie auf § 31 Absatz 4 des PH-Gesetzes vom 10. Dezember 2012 6,
 auf Antrag des Bildungs- und Kulturdepartementes,
 beschliesst:
 
@@ -123,7 +123,8 @@ auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 3
 Es werden pro Semester folgende Studiengebühren erhoben:
 a. * Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
-(Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 340.–).
+(Studierende, welche nur noch eine Projektarbeit Fachdidaktik oder eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen,
+ohne Module zu besuchen: Fr. 340.–).
 Fr. 695.–
 1
 
@@ -155,7 +156,7 @@ Fr. 900.–
 freiwilliger Instrumental- oder Gesangsunterricht im Gruppenunterricht
 Fr. 450.–
 c.bis * Freiwilliger Sprachkurs Niveau B2
-Fr. 250.–
+Fr. 200.–
 d.
 Gebühren für Diplomerweiterungsstudien:
 1.
@@ -331,17 +332,21 @@ Kosten nicht übernimmt.
 2
 Durch die Berufsfachschulen werden für die Berufsmaturität folgende Schulgelder und
 Gebühren erhoben: *
-a. * Vorbereitungskurse für die Aufnahmeprüfung: Die Gebühren werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 100 bis 800 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+a. * Vorbereitungskurse für die Aufnahmeprüfung: Die Gebühren werden je nach
+Dauer und Umfang von der Schulleitung im Rahmen von 100 bis 800 Franken
+festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
 1. * …
 2. * …
 2.1. * …
+2.2. * …
 1
 
 6
 
 Nr. 544
 
-2.2. * …
+b. *
+
 Aufnahmeprüfung
 Fr. 70.–
 1. * …
@@ -373,8 +378,6 @@ b. * Kantone, welche der Berufsfachschulvereinbarung nicht beigetreten sind: Bei
 wie er von diesen beziehungsweise ihren Schulen in Rechnung gestellt wird, mindestens aber in der Höhe des anwendbaren Betrags der Berufsfachschulvereinbarung.
 4
 …*
-b. *
-
 5
 
 …*
@@ -414,8 +417,9 @@ Kostendeckung zu erreichen ist.
 
 2
 
-Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener kann
-die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz 1 abweichen. *
+Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener
+kann die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz
+1 abweichen. *
 
 § 9
 
@@ -538,10 +542,8 @@ Fr. 125.–
 § 12
 
 Wohnsitz
-Als Wohnsitz im Sinn dieser Verordnung gilt bei mündigen Lernenden und Studierenden der stipendienrechtliche Wohnsitz, bei unmündigen Lernenden und Studierenden der
-zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. Als Wohnsitz gilt
-auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter
-Wohnsitz.
+Als Wohnsitz im Sinn dieser Verordnung gilt bei mündigen Lernenden und Studierenden der stipendienrechtliche Wohnsitz, bei unmündigen Lernenden und Studierenden
+der zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. Als Wohnsitz gilt auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter Wohnsitz.
 1
 
 § 13
@@ -677,8 +679,10 @@ Element
 Erlass
 § 2 Abs. 1, a.
 § 2 Abs. 3, a.
-§ 2 Abs. 3, a.bis
-§ 2 Abs. 3, c.bis
+§ 2 Abs. 3, a.
+§ 2 Abs. 3, a. bis
+§ 2 Abs. 3, c. bis
+§ 2 Abs. 3, c. bis
 § 2 Abs. 3bis
 § 2 Abs. 3ter
 § 3 Abs. 1, b., 3.
@@ -732,15 +736,15 @@ Erlass
 § 6 Abs. 2, c.
 § 6 Abs. 2, d.
 § 6 Abs. 3
-§ 6 Abs. 3, a.
-§ 6 Abs. 3, b.
 
 Beschlussdatum
 03.03.2015
 16.06.2017
 16.06.2017
+29.03.2022
 12.05.2015
 31.05.2016
+29.03.2022
 13.03.2018
 22.01.2021
 10.03.2020
@@ -794,15 +798,15 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
-31.05.2016
-31.05.2016
 
 Inkrafttreten
 01.07.2015
 01.08.2017
 01.08.2017
+01.08.2022
 01.08.2015
 01.08.2016
+01.08.2022
 01.08.2018
 01.02.2021
 01.08.2020
@@ -856,15 +860,15 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
-01.08.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -918,15 +922,15 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
 
 Fundstelle G
 G 2015 94
 G 2017-067
 G 2017-067
+G 2022-019
 G 2015 204
 G 2016 90
+G 2022-019
 G 2018-021
 G 2021-011
 G 2020-017
@@ -980,11 +984,11 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
-G 2016 90
-G 2016 90
 
 12
 Element
+§ 6 Abs. 3, a.
+§ 6 Abs. 3, b.
 § 6 Abs. 4
 § 6 Abs. 5
 § 6 Abs. 6
@@ -1014,6 +1018,8 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
+31.05.2016
+31.05.2016
 07.04.2020
 07.04.2020
 07.04.2020
@@ -1039,6 +1045,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2016
+01.08.2016
 01.08.2021
 01.08.2021
 01.08.2021
@@ -1061,6 +1069,8 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1086,6 +1096,8 @@ eingefügt
 aufgehoben
 
 Fundstelle G
+G 2016 90
+G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
@@ -1241,8 +1253,8 @@ Inkrafttreten
 
 Element
 Erlass
-§ 2 Abs. 3, a.bis
-§ 2 Abs. 3, c.bis
+§ 2 Abs. 3, a. bis
+§ 2 Abs. 3, c. bis
 § 4 Abs. 2
 § 5 Abs. 1
 § 6 Abs. 1
@@ -1450,6 +1462,8 @@ Beschlussdatum
 18.05.2021
 18.05.2021
 18.05.2021
+29.03.2022
+29.03.2022
 
 Nr. 544
 Inkrafttreten
@@ -1476,6 +1490,8 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
 
 Element
 § 3 Abs. 1, b., 4.
@@ -1501,6 +1517,8 @@ Element
 § 6 Abs. 1, b., 3.
 § 6 Abs. 1, b., 4.
 § 22a
+§ 2 Abs. 3, a.
+§ 2 Abs. 3, c. bis
 
 Änderung
 aufgehoben
@@ -1526,6 +1544,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 
 Fundstelle G
 G 2020-017
@@ -1551,3 +1571,5 @@ G 2021-036
 G 2021-036
 G 2021-036
 G 2021-036
+G 2022-019
+G 2022-019
