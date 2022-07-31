@@ -1,20 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "541a"
-title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Theologischen Fakultät der Universität Luzern"
+title: "Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/184740/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9886"
 format: "pdf"
 ---
 
 Nr. 541a
 Studien- und Prüfungsordnung
-Bachelor- und Masterstudiengang Theologie als
-Vollstudium der Theologischen Fakultät der
-Universität Luzern *
-vom 24. April 2013 (Stand 1. Februar 2018)
+für die Diplom-, Bachelor- und Masterstudiengänge
+der Theologischen Fakultät der Universität Luzern
+vom 30. März 2022 (Stand 1. August 2022)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -24,570 +23,505 @@ beschliesst:
 1 Allgemeine Bestimmungen
 § 1
 
-Präambel
-Die vorliegende Studien- und Prüfungsordnung entspricht den kirchlichen Vorschriften,
-wie sie in der Apostolischen Konstitution «Sapientia Christiana» vom 15. April 1979
-vorliegen. Für die Umsetzung der gesamteuropäischen Normen des Bologna-Modells
-stützt sie sich auf das «Rahmenprogramm für das theologische Vollstudium nach dem
-Bologna-Modell» sowie das «Rahmenprogramm für Bachelor-Absolventen und die dazu
-gehörende Kreditpunkte- und Fächerverteilung» der Schweizer Bischofskonferenz vom
-1. Dezember 2005.
+Geltungsbereich
+Die Studien- und Prüfungsordnung gilt für die Diplom-, Lehrdiplom-, Bachelor- und
+Masterstudiengänge der Theologischen Fakultät der Universität Luzern mit Ausnahme
+des Joint-Degree-Masterstudiums Religion – Wirtschaft – Politik 2.
+1
+
+2 Organe
+§ 2
+
+Prüferinnen und Prüfer
+Die Prüfungen werden durch Professorinnen und Professoren oder durch promovierte
+Dozentinnen und Dozenten abgenommen.
 1
 
 2
 
-Die vorliegende Studien- und Prüfungsordnung bezieht sich auf die Rahmenstudienordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom
-24. April 20132.
-
+Die Dekanin oder der Dekan kann andere Dozentinnen und Dozenten zur Abnahme
+von Prüfungen ermächtigen.
 1
 2
 
 *
 
 SRL Nr. 539
-SRL Nr. 541i (G 2013 244)
+SRL Nr. 542h
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-G 2013 233
+G 2022-021
 
 2
 
 Nr. 541a
 
-§ 2
-
-Geltungsbereich
-Die Studien- und Prüfungsordnung regelt in Abhängigkeit von der Rahmenstudienordnung der Fakultät den kirchlich approbierten Bachelor- und den Masterstudiengang in
-Theologie an der Theologischen Fakultät der Universität Luzern.
-1
-
 § 3
 
-Verliehene Titel und Diplome
-Der Titel «Bachelor of Theology» (BTh) bescheinigt den erfolgreichen Abschluss des
-Bachelorstudienganges, der Titel «Master of Theology» (MTh) bescheinigt den erfolgreichen Abschluss des Masterstudienganges.
+Prüfungsbeisitzerinnen und -beisitzer
+Mündliche Prüfungen werden mit Beisitzerinnen und Beisitzern durchgeführt. Eine
+Beisitzerin oder ein Beisitzer verfügt mindestens über einen Masterabschluss im entsprechenden Fachgebiet oder eine äquivalente Qualifikation.
 1
 
 § 4
 
-Fächer und Fächergruppen
-Die Studiengänge orientieren sich an folgenden Fächern und Fächergruppen:
-a.
-Philosophie
-b.
-Fächergruppe 1 (Biblisch-historischer Schwerpunkt): Exegese des Alten Testaments, Exegese des Neuen Testaments, Judaistik, Kirchengeschichte, Patrologie,
-c.
-Fächergruppe 2 (Systematischer Schwerpunkt): Fundamentaltheologie, Dogmatik,
-Theologische Ethik,
-d.
-Fächergruppe 3 (Praktischer Schwerpunkt): Kirchenrecht/Staatskirchenrecht, Liturgiewissenschaft, Pastoraltheologie/Homiletik, Religionspädagogik/Katechetik.
-1
-
-2 Zulassungsvoraussetzungen
-§ 5
-
-Immatrikulationsberechtigung
-Die Zulassung zum Bachelorstudium Theologie regelt § 15 der Rahmenstudienordnung.
+Kirchliche Beisitzerinnen und Beisitzer
+Bei mündlichen Prüfungen im Fach Theologie können kirchliche Expertinnen und Experten als Beisitzerinnen und Beisitzer teilnehmen.
 1
 
 2
 
-Zum Masterstudium Theologie wird zugelassen, wer über ein Bachelordiplom Theologie im Sinne der Bologna-Deklaration verfügt. Studienbewerberinnen und -bewerber mit
-einem äquivalenten Bachelordiplom werden auf Antrag der Studienleiterin oder des Studienleiters zugelassen. Es können Ergänzungsstudien auferlegt werden.
-3
+Gemäss der Vereinbarung zwischen dem Bischof von Basel, der Universität Luzern
+und dem Regierungsrat des Kantons Luzern vom 8. November 2005 werden kirchliche
+Expertinnen und Experten durch den Bischof von Basel oder durch die Kantone des
+Basler Bistumskonkordats ernannt.
 
-Für einen kirchlichen Abschluss (Theologie Spezial-Curriculum) können auch Studierende auf die Empfehlung ihrer oder ihres kirchlichen Oberen immatrikuliert werden.
-Studium und Studienabschluss richten sich in diesem Fall nach den Vorschriften der
-oder des betreffenden Oberen, im Einvernehmen mit der Fakultät. Die Bestätigung der
-absolvierten Studien erfolgt durch ein kirchliches Abschlusszeugnis, das Dekanin oder
-Dekan und Obere unterzeichnen.
+3 Zulassungsvoraussetzungen
+§ 5
+1
 
-Nr. 541a
+Allgemeine Immatrikulation
+Die Immatrikulation wird in den Zulassungsrichtlinien der Universität Luzern geregelt.
 
-3
+2
+
+Die Studierenden müssen im Abschlusssemester sowie während mindestens eines weiteren Semesters immatrikuliert sein.
 
 § 6
 
-Kenntnisse in anderen Sprachen
-Studierende haben genügende Kenntnisse in den alten Sprachen Latein, Griechisch und
-Bibelhebräisch oder Modernhebräisch nachzuweisen.
+Zulassung im Nebenfach
+Zum Nebenfachstudium Theologie, Ethik und Judaistik sind alle immatrikulierten Studierenden von Universitäten zugelassen.
 1
 
 2
 
-Die erforderlichen Kenntnisse in zwei der in Absatz 1 genannten Sprachen können im
-Verlauf des Bachelorstudiums und in der dritten Sprache im Masterstudium an der Fakultät nachgeholt werden.
-3
+Das gewählte Hauptfach kann in der Regel nicht als Nebenfach belegt werden. Ausnahmen regelt die Wegleitung.
 
-Der Umfang der Ergänzungsstudien wird in der Wegleitung umschrieben. Die Studienleiterin oder der Studienleiter entscheidet über die Äquivalenz oder die Anrechnung von
-anders erworbenen Kenntnissen in diesen Bereichen.
-4
-
-Die erworbenen Credits aus den oben genannten Sprachkursen werden nicht für das
-Studium angerechnet. Werden zusätzliche Sprachkurse belegt, können deren Credits
-ebenfalls nicht für das Studium angerechnet werden.
-
-3 Prüfungen und Seminararbeiten
 § 7
 
-Prüfungen
-Im Studiengang wird zwischen benoteten Prüfungen, schriftlichen Seminararbeiten sowie unbenoteten Leistungsnachweisen unterschieden.
+Hörerinnen und Hörer
+Ausgewählte Vorlesungen stehen interessierten Personen als Hörerinnen und Hörern
+offen, andere Lehrangebote nach Absprache mit der Dozentin oder dem Dozenten.
 1
 
 2
 
-Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung
-umschrieben. *
+Zur Erlangung des Hörerinnen- oder Hörerstatus ist die Anmeldung bei den Studiendiensten innerhalb der publizierten Frist erforderlich.
+
+Nr. 541a
+
 3
 
-Die unbenoteten Leistungsnachweise können mündlich oder schriftlich verlangt werden. Die zur Wahl stehenden Modi und das Vorgehen sind in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung näher beschrieben.
-
+4 Studienangebote
 § 8
 
-Kirchliche Expertinnen und Experten
-Bei mündlichen Prüfungen können kirchliche Expertinnen und Experten Einsitz nehmen.
+Diplom-, Bachelor- und Masterstudienangebote
+Das Studienangebot der Theologischen Fakultät umfasst kirchlich approbierte und
+kirchlich nicht approbierte Diplom-, Bachelor- und Masterstudiengänge.
 1
 
 2
 
-Gemäss der Vereinbarung zwischen dem Bischof von Basel und dem Regierungsrat des
-Kantons Luzern vom 8. November 2005 werden kirchliche Expertinnen und Experten
-durch den Bischof von Basel oder die Kantone des Basler Bistumskonkordats ernannt.
+Für einen Bachelorabschluss beträgt die Regelstudiendauer sechs Semester.
+
+3
+
+Für einen Masterabschluss beträgt die Regelstudiendauer vier Semester.
+
+4
+
+Für das Lehrdiplom für Maturitätsschulen beträgt die Regelstudiendauer zwei Semester.
+5
+
+Ein Teilzeitstudium und Abweichungen von der Regelstudiendauer sind möglich.
+
+§ 9
+1
+
+Nebenfach Studienangebote
+Die Fakultät bietet auch Nebenfachstudiengänge an.
+
+2
+
+Die Nebenfachstudiengänge können als Teil eines Hauptfach-Nebenfach-Studiums
+oder als eigenständige Ergänzungsstudien belegt werden. Die Nebenfächer sind auch für
+andere Fakultäten offen.
+3
+
+Für den Abschluss eines Nebenfachs als eigenständiges Ergänzungsstudium beträgt die
+Regelstudiendauer zwei Semester.
+
+§ 10
+
+Joint-Degree-Studiengänge
+Die Fakultät kann mit anderen Fakultäten oder Universitäten Kooperationsvereinbarungen über Joint-Degree-Studiengänge auf Bachelor-, Master- oder Weiterbildungsstufe
+abschliessen und entsprechende Studiengänge anbieten.
+1
+
+§ 11
+1
+
+Mobilitäts- und Gaststudien
+Mobilitäts- und Gaststudierenden steht das gesamte Lehrangebot der Fakultät offen.
+
+2
+
+Die Fakultät fördert die Mobilität durch den Abschluss von interuniversitären und interfakultären Vereinbarungen und durch die Beteiligung an solchen Vereinbarungen.
+
+§ 12
+
+Wegleitungen
+Der Aufbau der Bachelor- und Masterstudienangebote, die kompetenzorientierten Inhalte und Credits sowie die Prüfungsanforderungen sind in den Wegleitungen geregelt.
+1
 
 4
 
 Nr. 541a
 
-4 Studieninhalte
-§ 9
+5 Leistungskontrollen
+§ 13
+1
 
-Verpflichtende Studieninhalte
-Im kirchlich approbierten Bachelor- und Masterstudiengang Theologie sind gemäss
-dem «Rahmenprogramm für das theologische Vollstudium nach dem Bologna-Modell»
-der Schweizer Bischofskonferenz vom 1. Dezember 2005 verpflichtende Studieninhalte
-vorgeschrieben.
+Prüfungsmodalitäten
+Prüfungssessionen an der Theologischen Fakultät finden zweimal jährlich statt.
+
+2
+
+Die Prüfungsart, sofern eine Auswahl gegeben ist, kann gemäss Vorlesungsverzeichnis
+von den Studierenden gewählt werden.
+3
+
+Die Studierenden müssen sich grundsätzlich zu allen Prüfungen verbindlich über das
+UniPortal anmelden.
+4
+
+Die Leistungskontrollen werden von den Dozierenden bestimmt.
+
+5
+
+Die Prüfungssprache ist Deutsch. Englischsprachige Lehrveranstaltungen werden in
+Englisch geprüft. Bei deutschsprachigen Lehrveranstaltungen kann auf Antrag die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen. Dieser Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
+6
+
+Tritt eine Kandidatin oder ein Kandidat die Prüfung nicht an oder legt sie oder er ohne
+triftigen Grund nicht alle Prüfungsteile ab, so gilt die Prüfung als nicht bestanden. Triftige Gründe sind namentlich eine durch Arztzeugnis nachgewiesene Krankheit, ein Todesfall in der Familie oder nachgewiesene berufliche Tätigkeiten.
+7
+
+Studierenden steht ein Einsichtsrecht in die Prüfungsakten zu.
+
+§ 14
+
+Erwerb von Credits
+Die Fakultät berechnet die Studienleistungen in Credits gemäss ECTS (European Credit Transfer System). Ein Credit entspricht einer Studienleistung von 25 bis 30 Stunden.
 1
 
 2
 
-In den einzelnen Fächern müssen Studienleistungen zu folgenden Inhalten erbracht
-werden:
-a.
-Philosophie
-1.
-Einführung in die Philosophie
-2.
-Philosophiegeschichte
-3.
-Anthropologie
-4.
-Erkenntnistheorie und Logik
-5.
-Metaphysik
-6.
-Naturphilosophie/Kosmologie
-7.
-Praktische Philosophie/Ethik
-b.
-Altes Testament
-1.
-Einleitung in AT und biblische Umwelt AT
-2.
-Exegese des AT:
-2.1. Pentateuch und Geschichtswerke
-2.2. Prophetische Bücher
-2.3. Psalmen und Weisheitsliteratur
-c.
-Neues Testament
-1.
-Einleitung in NT und biblische Umwelt NT
-2.
-Exegese des NT:
-2.1. Synoptische Evangelien
-2.2. Paulusbriefe
-2.3. Johanneische und weitere neutestamentliche Schriften
-d.
-Judaistik: Einführung in die Judaistik
-e.
-Kirchengeschichte
-1.
-Einführung in die «alte» Kirchengeschichte
-2.
-Alte Kirchengeschichte (1.–3. od. 4.–8. Jh.)
-3.
-Mittelalter
-4.
-Reformation
-5.
-Frühe Neuzeit
-6.
-Zeitgeschichte
-f.
-Patrologie: Einführung in die Patrologie (inkl. Theologie der Patrologie)
-g.
-Fundamentaltheologie
-1.
-Begriff der Religion, Religionskritik,
-2.
-Theologie der Religionen
-3.
-Theologie der Offenbarung
-4.
-Kirche als Ort der Glaubensvermittlung
+Die Studienleistungen und die zu erwerbenden Credits sind in den Wegleitungen geregelt.
+
+§ 15
+
+Bewertungen
+Benotete mündliche und schriftliche Prüfungen sowie benotete schriftliche Arbeiten
+werden mit Noten von 6 bis 1 in ganzen, halben oder Viertelnoten bewertet.
+1
+
+2
+
+Den einzelnen Noten entsprechen die folgenden Wertungen:
+Note
+
+Bedeutung
+
+6
+5
+4
+3
+2
+1
+
+sehr gut (very good)
+gut (good)
+genügend (pass)
+ungenügend (fail)
+schwach (poor)
+sehr schwach (very poor)
 
 Nr. 541a
 
-h.
-
-i.
-
-k.
-
-l.
-
-m.
-
-n.
-
-o.
-
-5.
-Theologische Erkenntnislehre (Glaube und Vernunft)
-Dogmatik
-1.
-Gottes- und Trinitätslehre
-2.
-Christologie und Soteriologie
-3.
-Schöpfungslehre
-4.
-Ekklesiologie
-5.
-Allgemeine und spezielle Sakramentenlehre
-6.
-Eschatologie
-Theologische Ethik
-1.
-Fundamentalmoral:
-1.1. Grundlegung einer theologischen Ethik
-1.2. Freiheit, Gewissen, Gesetz
-1.3. Sünde, Schuld, Gnade, Umkehr und Versöhnung
-2.
-Spezialmoral:
-2.1. Christliche Tugendlehre
-2.2. Ehe und Familie, Geschlechtlichkeit
-2.3. Bioethik
-3.
-Sozialethik
-Kirchenrecht / Staatskirchenrecht
-1.
-Einführung in das Kirchenrecht und in das rechtliche Verhältnis von Staat
-und Kirche
-2.
-Verfassungsrecht der Kirche und Theologie des Kirchenrechts
-3.
-Sakramentenrecht (Ehe), kath. Gerichtsbarkeit (insb. Ehestreitsachen)
-4.
-Theologie und Philosophie des Kirchenrechts und Strafrecht
-Liturgiewissenschaft
-1.
-Theologie der Liturgie
-2.
-Initiation und andere Sakramente, Sakramentalien
-3.
-Kirchenjahr
-4.
-Tagzeitenliturgie, der Wortgottesdienst
-Pastoraltheologie
-1.
-Einführung in die Pastoraltheologie
-2.
-Sakramentenpastoral
-3.
-Kirchliche Gemeinschaft (Pfarrei, Orden, Bewegungen)
-4.
-Verkündigung und Evangelisierung
-5.
-Kirchliche Diakonie
-6.
-Homiletik
-Religionspädagogik
-1.
-Theorie und Didaktik religiöser Lernprozesse
-2.
-Einführung in Felder religiösen Lernens
-3.
-Einübung in die Praxis religiöser Lernprozesse
-Humanwissenschaften
-1.
-(Religions-)Psychologie
-2.
-(Religions-)Soziologie
-
 5
+
+3
+
+Das Ergebnis von unbenoteten Leistungsnachweisen wird mit den Prädikaten «bestanden» oder «nicht bestanden» bestätigt.
+
+§ 16
+
+Leistungsausweise
+Alle Studierenden erhalten für jede erfolgreich erbrachte Studienleistung einen Leistungsausweis.
+1
+
+§ 17
+
+Fehlverhalten bei Prüfungen
+Es ist unzulässig, während einer Prüfung:
+a.
+andere als die zugelassenen Hilfsmittel zu verwenden,
+b.
+mit anderen Personen Informationen auszutauschen,
+c.
+die Ruhe im Raum bei einer schriftlichen Prüfung zu stören.
+2
+Die Prüfungsaufsicht kann eine schriftliche Prüfung abbrechen. In diesem Fall informiert sie sofort die Prüfungsorganisation und die Dozentinnen und Dozenten.
+1
+
+3
+
+Unkorrektheiten führen zum Nichtbestehen der betreffenden Prüfung, und die Dozentin
+oder der Dozent vergibt die Note 1 oder das Prädikat «nicht bestanden».
+
+§ 18
+
+Plagiate bei schriftlichen Arbeiten
+Wird eine schriftliche Arbeit nicht in allen Teilen selbständig von der oder dem Studierenden verfasst oder enthält eine schriftliche Arbeit Plagiate, wird sie endgültig durch
+die Dozentin oder den Dozenten abgelehnt (Note 1).
+1
+
+2
+
+Im Wiederholungsfall oder bei schwerer Zuwiderhandlung erfolgt der vorübergehende
+oder dauernde Ausschluss von der Universität Luzern. Der Ausschluss wird von der
+Lehr- und Prüfungskommission (LPK) bestimmt.
+3
+
+Wird eine Unkorrektheit erst nach Beendigung der Studien entdeckt, kann der verliehene Grad von der LPK entzogen werden.
+
+§ 19
+
+Bestehen und Wiederholen von Leistungsnachweisen
+Zum Bestehen einer benoteten Prüfung oder einer benoteten schriftlichen Arbeit muss
+mindestens die Note 4 erzielt werden.
+1
+
+2
+
+Zum Bestehen eines unbenoteten Leistungsnachweises muss das Prädikat «bestanden»
+erzielt werden.
+3
+
+Bestandene Prüfungen und bestandene Leistungsnachweise können nicht wiederholt
+werden.
+4
+
+Eine als ungenügend beurteilte schriftliche Arbeit kann innert sechs Monaten überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt. Die Fristen für die Überarbeitung können verkürzt werden. Dies ist vor der entsprechenden Lehrveranstaltung zu kommunizieren.
 
 6
 
 Nr. 541a
 
+5
+
+Eine endgültig abgelehnte schriftliche Arbeit in einem Proseminar oder Hauptseminar
+muss durch eine gleichwertige Arbeit in einer anderen Lehrveranstaltung ersetzt werden.
+6
+
+Eine nicht bestandene Prüfung oder ein nicht bestandener Leistungsnachweis kann einmal wiederholt werden.
+7
+
+Wird die Wiederholung erneut mit ungenügender Note (unter 4) oder mit dem Prädikat
+«nicht bestanden» bewertet, ist die Prüfung oder der Leistungsnachweis endgültig nicht
+bestanden.
+8
+
+Bei zwei endgültig nicht bestandenen Prüfungen oder Leistungsnachweisen oder endgültig abgelehnten schriftlichen Arbeiten ist der angestrebte Abschluss endgültig nicht
+bestanden.
+
+6 Bachelor- und Masterarbeiten
+§ 20
+
+Beginn, Betreuung und Gutachten
+Als Gutachterinnen oder Gutachter für Bachelor- und Masterarbeiten kommen Professorinnen und Professoren sowie Dozentinnen und Dozenten der Fakultät mit Promotion
+in Frage. Privatdozentinnen und Privatdozenten sind in Bezug auf die Betreuung von
+wissenschaftlichen Arbeiten den Professorinnen und Professoren gleichgestellt.
+1
+
+2
+
+Bachelor- und Masterarbeiten sind bestanden, wenn sie mindestens mit der Note 4 bewertet wurden.
 3
 
-Innerhalb des Bachelor- und Masterstudienganges Theologie müssen mindestens zwei
-Praxisseminare absolviert werden. Deren Kriterien und Kreditierung sind in der Wegleitung beschrieben.
+Bachelor- und Masterarbeiten können höchstens einmal überarbeitet und wiederholt
+werden. Wird die Bachelor- oder Masterarbeit erneut nicht mit mindestens der Note 4
+bewertet, ist der Bachelor- oder Masterabschluss endgültig nicht bestanden.
+4
 
-5 Bachelorstudium als Vollstudium
-5.1 Allgemeines
-§ 10
+Bachelor- und Masterarbeiten dürfen von der Verfasserin oder dem Verfasser mit dem
+schriftlichen Einverständnis der betreuenden Professorin oder des betreuenden Professors und unter Beachtung eventueller Auflagen veröffentlicht werden.
+5
 
-Studienziel
-Das Bachelorstudium vermittelt eine qualifizierte Grundlage im Bereich der wissenschaftlichen Theologie sowie ausserfachliche und praktische Kenntnisse. Das Bachelordiplom bildet sowohl die notwendige Voraussetzung für ein Masterstudium in Theologie
-als auch eine Basis für die Weiterbildung in einem anderen Hochschulfach oder für eine
-Berufsausbildung.
-1
+Die Anmeldeverfahren, die Abläufe und die detaillierten Anforderungen zu den Bachelor- und Masterarbeiten sind in den Wegleitungen geregelt.
 
-§ 11
+7 Studienabschlüsse
+§ 21
 
-Umfang
-Das Bachelorstudium umfasst Studienleistungen im Umfang von 180 Credits. Es ist
-aufgegliedert in ein Einführungsjahr und weitere Studienleistungen.
-1
-
-5.2 Studienleistungen Bachelorstudium
-§ 12
-
-Einführungsjahr: Ziel
-Das Einführungsjahr als Teil des Bachelorstudiums vermittelt methodische und inhaltliche Grundlagen als Einstieg ins Bachelorstudium.
-1
-
-§ 13
-
-Einführungsjahr: Studienleistungen
-Im Einführungsjahr müssen folgende Fächer belegt und die angegebene Zahl von Credits (Cr) erworben werden:
-a.
-Theologische Grundlegung:
-6 Cr
-1.
-Grundkurs «Theologische Propädeutik» (2 Cr)
-2.
-Proseminar «Einführung ins wissenschaftliche Arbeiten» (4 Cr)
-b.
-Einleitung Exegese AT oder NT
-3 Cr
-c.
-Einführung in die Judaistik
-2 Cr
-d.
-Einführung in das Kirchenrecht und Staatskirchenrecht
-2 Cr
-e.
-Einführung in die Pastoraltheologie
-2 Cr
-f.
-Einführung in die Philosophie
-2 Cr
+Abschlussvoraussetzungen
+Ein Diplomstudium besteht, wer 150 Credits erreicht und alle Anforderungen sowie
+allfällige Auflagen vollständig absolviert hat.
 1
 
 Nr. 541a
-2
 
 7
 
-Die Credits werden für das Bachelorstudium gemäss § 14 angerechnet.
-
-3
-
-Es können weitere Studienleistungen im Umfang von maximal 43 Credits erbracht und
-für das Bachelorstudium gemäss § 14 angerechnet werden.
-4
-
-Der Nachweis der Credits gemäss Absatz 1 ist Bedingung für die Weiterführung des
-Bachelorstudiums. Ausnahmefälle regelt der Studienleiter oder die Studienleiterin.
-
-§ 14
-
-Nachzuweisende Credits
-Im Bachelorstudiengang müssen folgende Fächer belegt und die angegebene Zahl von
-Credits erworben werden:
-a.
-6 Cr: in Theologischer Grundlegung
-b.
-24 Cr: in Philosophie
-c.
-15 Cr: in Altem Testament
-d.
-15 Cr: in Neuem Testament
-e.
-7 Cr: in Judaistik
-f.
-15 Cr: in Kirchengeschichte
-g.
-7 Cr: in Fundamentaltheologie
-h.
-17 Cr: in Dogmatik
-i.
-17 Cr: in Theologischer Ethik
-j.
-9 Cr: in Kirchenrecht/Staatskirchenrecht
-k.
-9 Cr: in Liturgiewissenschaft
-l.
-9 Cr: in Pastoraltheologie
-m. 9 Cr: in Religionspädagogik/Katechetik
-n.
-2 Cr: in Religionswissenschaft
-o.
-2 Cr: in Theologie der Spiritualität
-p.
-1 Cr: in (Religions-)Psychologie
-q.
-16 Cr: im Wahlbereich
 2
-Die ersten 2 Credits in den Fächern gemäss Absatz 1b–m müssen jeweils in Vorlesungen oder Proseminaren erworben werden.
+
+Ein Bachelorstudium besteht, wer 180 Credits erreicht und alle Anforderungen sowie
+allfällige Auflagen vollständig absolviert hat.
+3
+
+Ein Masterstudium besteht, wer 120 Credits erreicht und alle Anforderungen sowie allfällige Auflagen vollständig absolviert hat.
+4
+
+Das Studium zum Erwerb des Lehrdiploms für Maturitätsschulen besteht, wer 60 Credits erreicht und alle Anforderungen sowie allfällige Auflagen vollständig absolviert hat.
+
+§ 22
+
+Verliehene Grade
+Die Theologische Fakultät der Universität verleiht:
+a.
+Diplomzeugnisse und Lehrdiplome,
+b.
+Bachelor of Theology (BTh) und Bachelor of Arts (BA) für den Abschluss eines
+Bachelorstudiengangs,
+c.
+Master of Theology (MTh) und Master of Arts (MA) für den Abschluss eines
+Masterstudiengangs.
+2
+Die verliehenen Grade werden jeweils durch die Angabe der belegten Studienfächer
+oder der thematischen Ausrichtung des Studiengangs spezifiziert.
 1
 
 3
 
-In den Fächern gemäss Absatz 1b–m muss mindestens je eine benotete Prüfung in einer
-Vorlesung absolviert werden.
+Der Grad Master of Theology (MTh) entspricht dem kanonischen Bakkalaureat.
+
+§ 23
+
+Gesamtprädikat des Studienabschlusses
+Das Gesamtprädikat für die Bachelor- und Masterdiplome ergibt sich aus dem Notendurchschnitt:
+a.
+der Note 5,50 – 6,00: summa cum laude (ausgezeichnet),
+b.
+der Note 5,00 – 5,49: magna cum laude (mit grossem Erfolg),
+c.
+der Note 4,50 – 4,99: cum laude (mit Erfolg),
+d.
+der Note 4,00 – 4,49: rite (genügend).
+1
+
+§ 24
+
+Diplom und Diploma Supplement
+Die Diplome (Diplom, Bachelor- und Masterdiplom) enthalten die Bezeichnung des
+Studiengangs und den erworbenen Grad, die Gesamtnote und das entsprechende Prädikat gemäss Bologna-Deklaration.
+1
+
+2
+
+Die Diplome für die religionspädagogischen Studiengänge umfassen zusätzlich die
+Praxisbeurteilung und den Ausweis über die erworbenen Kompetenzen in den gewählten
+Kompetenzbereichen. Die Diplome für die theologischen Studiengänge im HauptfachNebenfach enthalten die Note des Hauptfachs und die Bezeichnung sowie die Note des
+Nebenfachs.
+3
+
+Alle Diplome der Theologischen Fakultät werden von der Dekanin oder vom Dekan
+unterzeichnet. Weitere Unterschriften von Institutsleitungen können hinzukommen.
 4
 
-Wird mehr als eine Note pro Fach erarbeitet, gilt deren Durchschnitt als Note des Faches.
-5
-
-Überzählige Credits in den Fächern gemäss Absatz 1b–p können für den Wahlbereich
-gemäss Absatz 1q angerechnet werden.
-
-§ 15
-
-Lehrveranstaltungen, Prüfungen und schriftliche Arbeiten
-In den Fächern «Altes Testament» und «Neues Testament» muss das biblische Proseminar «Einführung in die Methoden der Exegese» belegt werden. Der Anrechnungsmodus ist in der Wegleitung geregelt.
-1
+Mit dem Diplom wird auch ein Diploma Supplement gemäss europäischem Standard
+ausgehändigt. Es enthält eine Liste der erworbenen Credits, Noten und Leistungsbeurteilungen.
 
 8
 
 Nr. 541a
 
-2
+5
 
-Es müssen mindestens zwei Hauptseminare belegt und mit schriftlicher Arbeit abgeschlossen werden. Diese Arbeiten müssen in verschiedenen Fächergruppen gemäss § 4
-geschrieben werden. Zur Wahl steht auch das Fach Philosophie. Studierende ohne Philosophie-Matura müssen eine der schriftlichen Arbeiten im Fach Philosophie verfassen.
+Studierende anderer Fakultäten erhalten beim erfolgreichen Abschluss eines Nebenfachstudiengangs ein Abschlusszeugnis. Das Abschlusszeugnis enthält die Bezeichnung
+des Nebenfachs und die Gesamtnote. Es wird von der Dekanin oder vom Dekan unterzeichnet.
+6
 
-§ 16
+Mit dem Abschlusszeugnis wird der Absolventin oder dem Absolventen ein Diploma
+Supplement ausgehändigt. Er enthält detaillierte Angaben zum absolvierten Studiengang
+sowie eine Liste der erworbenen Credits (Transcript of Records) und der Noten oder
+Leistungsbeurteilungen.
+7
 
-Abschluss
-Das Bachelorstudium kann abschliessen, wer alle Anforderungen gemäss den §§ 13–15
-erfüllt hat, allfällige Ergänzungsstudien gemäss § 6 vollständig absolviert hat sowie im
-Abschlusssemester und während mindestens eines weiteren Semesters für das Bachelorstudium Theologie an der Universität Luzern immatrikuliert war.
+In allen Fachbereichen der Theologischen Fakultät wird die Verleihung der Diplome
+publiziert.
+
+8 Theologie (Bachelor, Master)
+§ 25
+
+Immatrikulation
+Für einen kirchlichen Abschluss in römisch-katholischer Theologie werden Studierende auf Empfehlung ihrer oder ihres kirchlichen Oberen immatrikuliert. Studium und Studienabschluss richten sich nach den Vorschriften der oder des betreffenden Oberen, im
+Einvernehmen mit der Fakultätsversammlung. Das kirchliche Abschlusszeugnis wird
+von der Dekanin oder vom Dekan und der oder dem Oberen unterzeichnet.
 1
 
 2
 
-Die Gesamtnote des Bachelorabschlusses berechnet sich als Durchschnitt aus allen Fächernoten, den Noten der Proseminararbeiten und den doppelt gewichteten Noten der
-Hauptseminararbeiten.
+Zum Masterstudium Theologie wird ohne Bedingung zugelassen, wer über ein Bachelordiplom in römisch-katholischer Theologie einer schweizerischen Universität im Sinne
+der Bologna-Deklaration verfügt.
+3
 
-6 Masterstudium als Vollstudium
-6.1 Allgemeines
-§ 17
+Studienbewerberinnen und -bewerber mit einem anderen Bachelordiplom können auf
+Antrag der Studienleitung zugelassen werden. Es können Auflagen durch die Studienleitung auferlegt werden.
+4
 
-Studienziel
-Mit dem bestandenen Masterabschluss weist die Kandidatin oder der Kandidat nach,
-dass sie oder er sich fortgeschrittene methodische und fachliche Qualifikationen angeeignet hat, welche für eine kompetente und verantwortungsvolle Tätigkeit im hauptamtlichen kirchlichen Dienst oder in Gesellschaft, Wirtschaft oder Verwaltung auf anspruchsvollem Niveau erforderlich sind und welche die Voraussetzungen für die theologische Weiterbildung und für die wissenschaftliche Forschung in der Theologie darstellen.
+Studienbewerberinnen und -bewerber mit einem Bachelordiplom einer Fachhochschule
+oder pädagogischen Hochschule können nach Massgabe der Zulassungsrichtlinien zugelassen werden. Die Zulassung ist mit Auflagen verbunden.
+
+§ 26
+
+Prüfungszulassung
+Mehrere Lehrveranstaltungen können zu einer kompetenzorientierten Prüfung zusammengefasst werden. Dies ist in den Wegleitungen geregelt.
 1
 
-§ 18
-1
+2
 
-Umfang
-Das Masterstudium umfasst Studienleistungen im Umfang von 120 Credits.
-
-6.2 Studienleistungen Masterstudium
-§ 19
-
-Nachzuweisende Credits
-Im Masterstudiengang müssen folgende Fächer belegt und die angegebene Zahl von
-Credits erworben werden:
-a.
-5 Cr: in Altem Testament
-1
+In den theologischen Studiengängen ist bei interaktiven Lehrveranstaltungen eine aktive Mitarbeit der Studierenden erforderlich. Die aktive Mitarbeit wird durch die Dozierenden bestimmt und ist Bedingung zum Bestehen des Leistungsnachweises. Details regelt die Wegleitung.
 
 Nr. 541a
 
 9
 
-b.
-5 Cr: in Neuem Testament
-c.
-5 Cr: in Judaistik
-d.
-5 Cr: in Kirchengeschichte
-e.
-3 Cr: in Patrologie
-f.
-7 Cr: in Fundamentaltheologie
-g.
-9 Cr: in Dogmatik
-h.
-9 Cr: in Theologischer Ethik
-i.
-5 Cr: in Kirchenrecht/Staatskirchenrecht
-j.
-5 Cr: in Liturgiewissenschaft
-k.
-5 Cr: in Religionspädagogik/Katechetik
-l.
-5 Cr: in Pastoraltheologie
-m. 1 Cr: in Ökumenischer Theologie
-n.
-1 Cr: in Missionswissenschaft
-o.
-2 Cr: in Kairos-Theologie (Theologische Gender Studies)
-p.
-2 Cr: in (Religions-)Soziologie
-q.
-20 Cr: durch die Masterarbeit
-r.
-5 Cr: durch die Masterprüfung
-s.
-21 Cr: im Wahlbereich
-2
-In den Fächern gemäss Absatz 1a–l muss mindestens je eine benotete Prüfung in einer
-Vorlesung absolviert werden.
 3
 
-Wird mehr als eine Note pro Fach erarbeitet, gilt deren Durchschnitt als Note des Faches.
+Eine endgültig nicht bestandene Prüfung oder ein endgültig nicht bestandener Leistungsnachweis kann durch eine Prüfung oder einen Leistungsnachweis über eine andere
+Lehrveranstaltung im selben Fach ersetzt werden.
 4
 
-Überzählige Credits in den Fächern gemäss 1a–q können für den Wahlbereich gemäss
-Absatz 1s angerechnet werden
-5
+Die Masterprüfung Theologie wird im letzten Jahr des Masterstudiengangs abgelegt.
+Die Einreichung der Masterarbeit ist nicht vorausgesetzt.
 
-Die praktische Homiletik (Vorlesung und homiletische Übungen) ist im Wahlbereich
-anrechenbar.
+§ 27
 
-§ 20
-
-Schriftliche Arbeiten und Masterprüfung
-Neben der Masterarbeit sind in Hauptseminaren zwei weitere schriftliche Arbeiten zu
-verfassen. Sie müssen in verschiedenen Fächergruppen gemäss § 4 geschrieben werden.
-Zur Wahl steht auch das Fach Philosophie. Die Fächer, in denen im Bachelorstudium
-eine Hauptseminararbeit gemäss § 15 Absatz 2 angerechnet worden ist, sind nicht mehr
-wählbar.
+Bachelor- und Masterarbeiten
+Studierende schreiben in einem Fach ihrer Wahl, das durch eine Professur vertreten
+wird, eine Bachelor- oder Masterarbeit.
 1
 
 2
 
-Die Masterprüfung ist im letzten Jahr des Masterstudienganges abzulegen. Die vorherige Fertigstellung der Masterarbeit ist keine Bedingung dafür. Mit der Masterprüfung
-weist sich die Studentin oder der Student über die Fähigkeit aus, ein Thema fächerübergreifend und vernetzt argumentativ zu bearbeiten. Ausführende Bestimmungen zur Masterprüfung finden sich in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung.
+Die Bachelor- und Masterarbeiten werden mit einem Erst- und einem Zweitgutachten
+bewertet.
 
-10
+§ 28
 
-Nr. 541a
-
-§ 21
-
-Abschluss
-Das Masterstudium kann abschliessen, wer alle Anforderungen gemäss den §§ 19 und
-20 erfüllt hat sowie im Abschlusssemester und während mindestens eines weiteren Semesters für das Masterstudium Theologie an der Universität Luzern immatrikuliert war.
+Gesamtnote
+Die Gesamtnote des Bachelorabschlusses berechnet sich als Durchschnitt aus allen
+Modulnoten (einfach gewichtet) und der Note der Bachelorarbeit (gewichtet nach Anzahl der Credits).
 1
 
 2
@@ -595,105 +529,405 @@ Das Masterstudium kann abschliessen, wer alle Anforderungen gemäss den §§ 19 
 Die Gesamtnote des Masterabschlusses berechnet sich als Durchschnitt aus allen Fächernoten, den doppelt gewichteten Noten der Hauptseminararbeiten und der fünffach
 gewichteten Note der Masterarbeit.
 
-7 Schlussbestimmungen
-§ 22
+9 Religionspädagogik (Diplom, Bachelor)
+§ 29
 
-Aufhebung bisherigen Rechts
-Die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie
-der Universität Luzern vom 4. Dezember 20023 wird aufgehoben.
+Immatrikulation
+Für die Zulassung werden in einem Aufnahmeverfahren zusätzlich die studienspezifischen Voraussetzungen für ein pädagogisches Studium sowie die erforderlichen überfachlichen Kompetenzen abgeklärt. Details regelt die Wegleitung.
 1
 
-§ 23
+§ 30
 
-Übergangsbestimmungen
-Credits, die gemäss den Bestimmungen der Studien- und Prüfungsordnung der Fakultät
-I für Römisch-katholische Theologie der Universität Luzern vom 4. Dezember 20024 bis
-am 31. Juli 2013 erworben worden sind, bleiben erhalten.
+Prüfungszulassung
+Studierende sind während des Grundstudiums automatisch für die Prüfungen angemeldet. Voraussetzung für die Zulassung zu den Prüfungen ist die Erfüllung der Präsenzpflicht von 80 Prozent.
 1
 
 2
 
-Studierende, die ihr Studium nach der Studien- und Prüfungsordnung der Fakultät I für
-Römisch-katholische Theologie der Universität Luzern begonnen haben, können den
-Studiengang, für den sie im Frühjahrssemester 2013 immatrikuliert sind, nach dieser
-Studienordnung beenden, spätestens aber bis zum 31. August 2016.
+Im Fachbereich Religionspädagogik gibt es Pflichtveranstaltungen ohne Ersatz, und
+das endgültige Nichtbestehen einer Prüfung oder eines Leistungsnachweises führt zum
+Fachausschluss.
 3
 
-Für das Bachelorstudium Theologie immatrikulierte Studierende, die zum Ende des
-Frühjahrssemesters 2013 einen Studienstand von mindestens 120 Credits besitzen, können das Masterstudium Theologie nach der Studien- und Prüfungsordnung vom 4. Dezember 2002 beenden, spätestens aber bis zum
-31. August 2016.
+Die Diplomprüfung Religionspädagogik findet in der Regel im letzten Semester statt.
+
 4
 
-Für die übrigen Studierenden gilt das neue Recht vollumfänglich.
+Die Bachelorprüfung Religionspädagogik findet in der Regel im letzten Semester statt.
 
-§ 24
+10
+
+Nr. 541a
+
+§ 31
 1
 
-3
-4
+Bachelor- und Masterarbeit
+Im Fach Religionspädagogik erfolgt die Bachelorarbeit im Fach Religionspädagogik.
 
-Inkrafttreten
-Die Studien- und Prüfungsordnung tritt am 1. August 2013 in Kraft.
+2
 
-G 2002 593 (SRL Nr. 541a)
-G 2002 593 (SRL Nr. 541a)
+Im Fach Religionspädagogik bestimmt die Professur für Religionspädagogik eine Person für das Zweitgutachten.
+
+§ 32
+
+Beurteilung von Praxiskompetenzen
+Die Praxiskompetenzen werden mit den folgenden Prädikaten beurteilt:
+a.
+Anforderungen auf hohem Niveau erfüllt,
+b.
+Anforderungen auf mittlerem Niveau erfüllt,
+c.
+Grundanforderungen erfüllt,
+d.
+Grundanforderungen nicht erfüllt.
+2
+Für die Anerkennung einer Praxisleistung ist mindestens das Prädikat «Grundanforderung erfüllt» erforderlich.
+1
+
+§ 33
+
+Spezifika zum Studienabschluss
+Das Diplomstudium Religionspädagogik und das Bachelorstudium Religionspädagogik
+besteht, wer die Diplomprüfung oder Bachelorprüfung bestanden und den Pflicht-Kompetenzbereich sowie mindestens zwei Wahl-Pflicht-Kompetenzbereiche vollständig absolviert hat.
+1
+
+§ 34
+
+Gesamtnote
+Für den Diplomabschluss Religionspädagogik ergibt sich die Gesamtnote aus dem
+Durchschnitt:
+a.
+der Note aller Benotungen des Grundstudiums,
+b.
+der Note der biblischen Seminararbeit im Grundstudium,
+c.
+der Note von zwei schriftlichen Arbeiten im Aufbaustudium,
+d.
+der doppelt gezählten Note der Diplomprüfung.
+2
+Für den Bachelorabschluss Religionspädagogik ergibt sich die Gesamtnote aus dem
+Durchschnitt:
+a.
+der Durchschnittsnote aller Benotungen des Grundstudiums,
+b.
+der Note der biblischen Seminararbeit im Grundstudium,
+c.
+der Note von vier Hauptvorlesungen mit benoteten Prüfungen des Aufbaustudiums,
+d.
+der Note von zwei schriftlichen Arbeiten im Aufbaustudium,
+e.
+der doppelt gewerteten Note der Bachelorprüfung,
+f.
+der fünffach gezählten Note der Bachelorarbeit.
+1
 
 Nr. 541a
 
 11
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Erlasstitel
-§ 7 Abs. 2
+10 Religionslehre (Master, Lehrdiplom)
+§ 35
 
-Beschlussdatum
-24.04.2013
-24.01.2018
-24.01.2018
+Immatrikulation
+Zum Studiengang Master Religionslehre mit integriertem Lehrdiplom wird zugelassen,
+wer ein Bachelordiplom in katholischer, evangelischer oder christkatholischer Theologie, in Religionspädagogik oder im Bachelor-Lehramtsstudium für das Schulfach Religionslehre, in Religionswissenschaft oder im integrierten Studiengang Kulturwissenschaften mit Major Religionswissenschaft vorweisen kann.
+1
 
-Inkrafttreten
-01.08.2013
-01.02.2018
-01.02.2018
+2
 
-Änderung
-Erstfassung
-geändert
-geändert
+Studienbewerberinnen und -bewerber mit anderen Abschlüssen können auf Antrag an
+die Studienleitung zugelassen werden. Nach der Äquivalenzprüfung können Auflagen
+durch die Studienleitung auferlegt werden.
+3
 
-Fundstelle G
-G 2013 233
-G 2018-009
-G 2018-009
+Das Lehrdiplomstudium kann parallel zum Masterstudium Religionslehre absolviert
+werden.
+
+§ 36
+
+Masterarbeit
+Im Masterstudium Religionslehre kann die Masterarbeit in mehreren Fächern geschrieben werden. Details regelt die entsprechende Wegleitung.
+1
+
+§ 37
+
+Gesamtnote
+Für den Masterabschluss Religionslehre ergibt sich die Gesamtnote aus dem Durchschnitt:
+a.
+der Noten der vorgeschriebenen benoteten Leistungsnachweise,
+b.
+der doppelt gewichteten Noten der vorgeschriebenen Haupt- und Masterseminararbeiten,
+c.
+der fünffach gewichteten Note der Masterarbeit.
+1
+
+§ 38
+
+Verleihung des Lehrdiploms
+Das Lehrdiplom kann nur erwerben, wer einen Masterabschluss in Religionslehre,
+Theologie oder Religionswissenschaft vorweisen kann und die in der Wegleitung festgelegten fachwissenschaftlichen Mindestanforderungen erfüllt. Das nach erfolgreichem
+Abschluss verliehene Lehrdiplom ist von der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektoren mit Beschluss vom 25. November 2009 als Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre anerkannt.
+1
 
 12
 
 Nr. 541a
 
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-24.04.2013
-24.01.2018
-24.01.2018
+11 Ethik (Master)
+§ 39
 
-Inkrafttreten
-01.08.2013
-01.02.2018
-01.02.2018
+Immatrikulation
+Zum Masterstudium Ethik wird ohne Bedingung zugelassen, wer über ein Bachelordiplom einer schweizerischen Universität im Umfang von 180 Credits verfügt.
+1
 
+2
+
+Studienbewerberinnen und -bewerber mit einem anderen Bachelordiplom können auf
+Antrag der Studienleitung zugelassen werden. Es können Auflagen durch die Studienleitung auferlegt werden.
+3
+
+Studienbewerberinnen und -bewerber mit einem Bachelordiplom einer Fachhochschule
+oder pädagogischen Hochschule können nach Massgabe der Zulassungsrichtlinien zugelassen werden. Die Zulassung ist mit Auflagen verbunden.
+
+§ 40
+1
+2
+
+Prüfungszulassung
+Die Masterprüfung Ethik wird im letzten Semester des Masterstudiengangs abgelegt.
+Das Anmeldeverfahren ist in der Wegleitung Ethik geregelt.
+
+§ 41
+
+Masterarbeit
+Die Masterarbeit in Ethik befasst sich mit einer Fragestellung der Ethik. Sie kann in einer der drei folgenden Spezialisierungen verfasst werden:
+a.
+Wirtschafts-, Finanz- und Unternehmensethik,
+b.
+Gesundheitsethik,
+c.
+Ethik der digitalen Transformation.
+1
+
+§ 42
+
+Gesamtnote
+Die Gesamtnote des Masterabschlusses Ethik berechnet sich wie folgt:
+a.
+alle benoteten Prüfungen (einfach gewichtet),
+b.
+Masterarbeit (fünffach gewichtet),
+c.
+Verteidigung der Masterarbeit (einfach gewichtet).
+1
+
+12 Philosophy, Theology and Religions (Master)
+§ 43
+
+Immatrikulation
+Zum Masterstudium Philosophy, Theology and Religions (PTR) wird ohne Bedingung
+zugelassen, wer über ein Bachelordiplom einer schweizerischen Universität in den Studienrichtungen Philosophie, Theologie oder Religionswissenschaften verfügt, das mindestens 60 Credits in einer der genannten Studienrichtungen umfasst.
+1
+
+Nr. 541a
+
+13
+
+2
+
+Studienbewerberinnen und -bewerber mit einem anderen Bachelordiplom (z.B. Kulturwissenschaften, Geschichte, Internationales Recht, Vergleichendes Verfassungsrecht
+und Religionen, Hebräisch und Arabisch) können auf Antrag der Studienleitung zugelassen werden. Nach der Äquivalenzprüfung können Auflagen durch die Studienleitung
+oder die Master-Koordination auferlegt werden.
+3
+
+Studienbewerberinnen und -bewerber mit einem Bachelordiplom einer Fachhochschule
+oder pädagogischen Hochschule können nach Massgabe der Zulassungsrichtlinien zugelassen werden. Die Zulassung ist mit Auflagen verbunden.
+
+§ 44
+
+Prüfungszulassung
+Der Masterabschluss besteht im erfolgreichen Bestehen des Moduls «Masterabschluss».
+1
+
+§ 45
+
+Masterarbeit
+Die Masterarbeit in PTR befasst sich mit einer Fragestellung aus dem Bereich der Philosophie und ihrer Wechselwirkung mit Theologie oder abrahamitischen Religionen (Judaismus, Christentum, Islam). Details regelt die Wegleitung.
+1
+
+§ 46
+
+Gesamtnote
+Den Masterstudiengang PTR kann abschliessen, wer allfällige Auflagen erfüllt, alle erforderlichen Credits erworben und das Masterprüfungsverfahren bestanden hat.
+1
+
+2
+
+Die Gesamtnote des Masterabschlusses berechnet sich wie folgt:
+a.
+3 benotete schriftliche Mastersemesterarbeiten (jeweils einfach gewichtet),
+b.
+Masterarbeit (doppelt gewichtet),
+c.
+Verteidigung der Masterarbeit (einfach gewichtet),
+d.
+Forschungskolloquium (bestanden; nicht bestanden).
+3
+Sind extern erbrachte Studienleistungen anzurechnen, legt die Studiengangsleitung die
+Zusammensetzung der Gesamtnote fest.
+
+13 Liturgical Music (Master)
+§ 47
+
+Immatrikulation
+Zum Masterstudium Liturgical Music wird ohne weitere Bedingung zugelassen, wer
+über ein Bachelordiplom einer schweizerischen Universität in den Studienrichtungen in
+katholischer, evangelischer, christkatholischer oder orthodoxer Theologie oder über
+einen Bachelor of Arts in Kirchenmusik verfügt.
+1
+
+14
+
+Nr. 541a
+
+2
+
+Studienbewerberinnen und -bewerber mit einem anderen Bachelordiplom können auf
+Antrag der Studienleitung zugelassen werden. Es können Auflagen durch die Studienleitung auferlegt werden.
+3
+
+Studienbewerberinnen und -bewerber mit einem Bachelordiplom einer Fachhochschule
+oder pädagogischen Hochschule können nach Massgabe der Zulassungsrichtlinien zugelassen werden. Die Zulassung ist mit Auflagen verbunden.
+
+§ 48
+
+Trägerschaft
+Die Theologische Fakultät ist Trägerin des Studiengangs und arbeitet mit der Hochschule Luzern – Musik zusammen.
+1
+
+§ 49
+
+Prüfungszulassung
+Für Leistungsnachweise und Prüfungen gelten die Bestimmungen der jeweiligen Institution, der die Lehrveranstaltung zugeordnet ist.
+1
+
+§ 50
+
+Masterarbeit
+Die Masterarbeit kann in einem Fach der Kernfachbereiche geschrieben werden. Die
+Masterarbeit wird von der Fachvertreterin oder vom Fachvertreter des jeweiligen Fachs
+betreut und begutachtet.
+1
+
+§ 51
+
+Gesamtnote
+Die Gesamtnote berechnet sich als Durchschnitt aus den Noten der vorgeschriebenen
+Prüfungen und der Note der Masterarbeit, wobei die Note der Masterarbeit fünffach
+gewichtet wird.
+1
+
+14 Schlussbestimmungen
+§ 52
+
+Gebühren
+Die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnung
+über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten
+Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung) 3.
+1
+
+3
+
+SRL Nr. 544
+
+Nr. 541a
+
+15
+
+§ 53
+
+Rechtsmittel
+Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann
+nach den Bestimmungen des Universitätsgesetzes4 und des Gesetzes über die Verwaltungsrechtspflege5 beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
+1
+
+2
+
+Die Beschwerdefrist beträgt 30 Tage.
+
+§ 54
+
+Härtefälle
+Zur Vermeidung von Härtefällen kann die Lehr- und Prüfungskommission auf Antrag
+der Studienleitung hin ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
+1
+
+§ 55
+
+Übergangsbestimmungen
+Studierende, die ihr Studium vor dem 1. August 2022 unter der Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Theologischen Fakultät der Universität Luzern vom 24. April 20136 begonnen haben, können den
+Studiengang, für den sie im Frühjahrssemester 2022 immatrikuliert sind, bis spätestens
+am 31. August 2025 nach bisherigem Recht beenden.
+1
+
+2
+
+Studierende, die ihr Studium nach der Studien- und Prüfungsordnung des Religionspädagogischen Instituts der Theologischen Fakultät der Universität Luzern vom 29.
+April 20097 oder nach der Studien- und Prüfungsordnung für den Studiengang Bachelor
+of Arts in Religionspädagogik (BA Religionspädagogik) vom 29. Juni 20118 begonnen
+haben, können den Studiengang, für den sie im Frühjahrssemester 2022 immatrikuliert
+sind, bis spätestens am 31. August 2026 nach bisherigem Recht beenden.
+
+4
+5
+6
+7
+8
+
+SRL Nr. 539
+SRL Nr. 40
+SRL Nr. 541a
+SRL Nr. 542b
+SRL Nr. 541h
+
+16
+
+Nr. 541a
+
+Änderungstabelle - nach Paragraf
 Element
 Erlass
-Erlasstitel
-§ 7 Abs. 2
+
+Beschlussdatum
+30.03.2022
+
+Inkrafttreten
+01.08.2022
 
 Änderung
 Erstfassung
-geändert
-geändert
 
 Fundstelle G
-G 2013 233
-G 2018-009
-G 2018-009
+G 2022-021
+
+Nr. 541a
+
+17
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+30.03.2022
+
+Inkrafttreten
+01.08.2022
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Fundstelle G
+G 2022-021
