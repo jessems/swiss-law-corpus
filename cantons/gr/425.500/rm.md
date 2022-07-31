@@ -1,307 +1,93 @@
 ---
 jurisdiction: "GR"
 number: "425.500"
-title: "Benützungs- und Gebührenverordnung für die Bündner Kantonsschule"
+title: "Benützungs- und Gebührenverordnung für die Mittelschulen mit kantonaler Trägerschaft"
 lang: "rm"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/47103/rm"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/263018/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8855"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-425.500
+Ordinaziun davart il diever e las taxas da las scolas medias cun purtaders chantunals (ODT da las scolas medias chantunalas)
 
-Ordinaziun davart il diever e las taxas da la scola
-chantunala grischuna (ODT da la scola chantunala
-grischuna)
-dals 16-11-2010 (versiun dals 01-12-2010)
+dals 01-02-2022 (versiun dals 01-08-2022)
 
-sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 19 da la lescha davart
-las scolas medias dals 7 d'october 19622)
-relaschada da la regenza ils 16 da november 2010
-Art. 1
-Metter a disposiziun a terzas persunas
-1
-La direcziun da la scola po metter a disposiziun las localitads sco er ils stabiliments
-da gimnastica e da sport Sand da la scola chantunala grischuna (stabiliments da
-scola) cunter ina indemnisaziun a terzas persunas, en spezial a scolas, ad uniuns da
-gimnastica e da sport sco er ad organisaturas ed ad organisaturs da curs e da
-cumpetiziuns, uschenavant ch'ils stabiliments da scola na vegnan betg duvrads da la
-scola chantunala per l'instrucziun.
-Art. 2
-Surveglianza, reglament da manaschi
-1
-La surveglianza dal diever dals stabiliments da scola è chaussa da la direcziun da la
-scola. Ella po surdar la surveglianza a collavuraturas ed a collavuraturs u a terzas
-persunas.
-2
-La direcziun da la scola relascha in reglament da manaschi. En quel vegnan fixadas
-las prescripziuns per duvrar ils stabiliments da scola, las uras d'avertura e da
-manaschi sco er las cumpetenzas per emetter las permissiuns d'utilisaziun inclusiv
-in'eventuala permissiun per manar in manaschi da restauraziun entaifer ils
-stabiliments da scola.
+Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala[^1]
 
-1)
-2)
+relaschà da la Regenza il 1. da favrer 2022
 
-DG 110.100
-DG 425.000
+###### Art. 1 Stabiliments da scola
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> Tar ils stabiliments da scola tutgan ils edifizis ed ils stabiliments, las localitads, ils indrizs ed ils urdains che servan al manaschi da scola.
 
-1
+###### Art. 2 Metter a disposiziun a terzas persunas
 
-425.500
-Art. 3
-Responsabladad
-1
-Uschenavant che quai è legalmain permess refusa il chantun mintga
-responsabladad, cur ch'ils stabiliments da scola vegnan surlaschads a locatarias ed a
-locataris per l'utilisaziun.
-2
-Las locatarias ed ils locataris stattan buns per tut ils donns che vegnan chaschunads
-dad ellas e dad els ubain da terzas persunas che sa trategnan cun lur consentiment en
-il stabiliment da scola.
-Art. 4
-Retratga da la permissiun d'utilisaziun
-1
-En cas da cuntravenziuns cunter las prescripziuns d'utilisaziun sco er en cas che las
-ordinaziuns e las instrucziuns da las persunas ch'èn incumbensadas cun la
-surveglianza na vegnan betg observadas po la direcziun da la scola retrair la
-permissiun d'utilisaziun.
-Art. 5
-Taxas d'utilisaziun
-1
-Per surlaschar ils stabiliments da scola per l'utilisaziun valan las taxas d'utilisaziun
-che vegnan numnadas en l'agiunta. Questas tariffas correspundan al stadi da l'index
-naziunal dals pretschs da consum da 103.2 puncts (index da basa dal december
-2005).
-2
-Sche l'index naziunal dals pretschs da consum s'augmenta per 10 puncts, vegnan
-las taxas d'utilisaziun auzadas correspundentamain.
-Art. 6
-Taxas d'utilisaziun reducidas
-1
-Sch'ils stabiliments da scola vegnan surlaschads a scolas dal chantun, a scolas
-professiunalas, ad atgnas uniuns da la scola, a curs da perfecziunament da G+S u a
-curs da manadras e da manaders da G+S sco er per il sport da persunas cun
-impediments, vegnan incassadas taxas d'utilisaziun en l'autezza da 75 pertschient da
-las taxas d'utilisaziun ordinarias.
-Art. 7
-Cundiziuns d'annullaziun
-1
-Annullaziuns da la reservaziun ston vegnir communitgadas en scrit al post
-cumpetent.
-2
-Sch'ina annullaziun vegn fatga pli tard che 24 uras avant il termin fixà da
-l'occurrenza, sto vegnir pajada ina indemnisaziun en l'autezza da la taxa d'utilisaziun
-cumplaina.
-3
-Sch'ina annullaziun da la reservaziun vegn fatga pli tard che 3 emnas avant il
-termin fixà da l'occurrenza, sto vegnir pajada ina indemnisaziun en l'autezza da la
-mesadad da la taxa d'utilisaziun cumplaina.
-4
-En ils auters cas d'annullaziun vegn messa a quint ina taxa d'elavuraziun da 20
-pertschient da l'autezza da la taxa d'utilisaziun, almain dentant 20 francs.
+<sup>1</sup> Uschenavant ch'il manaschi da scola permetta quai, pon ils stabiliments da scola vegnir mess a disposiziun a terzas persunas cun ina disposiziun da la rectura u dal rectur, en spezial a scolas, ad uniuns da gimnastica e da sport sco er ad organisaturas ed organisaturs da curs e da concurrenzas.
 
-2
+###### Art. 3 Reglament da manaschi, surveglianza
 
-425.500
-Art. 8
-Execuziun
-1
-L'uffizi per la furmaziun media-superiura regla l'execuziun.
-Art. 9
-Entrada en vigur, aboliziun dal dretg vertent
-1
-Questa ordinaziun entra en vigur il 1. da december 2010.
-2
-Per quest termin vegn abolida l'ordinaziun davart il diever e las taxas dals
-stabiliments chantunals da gimnastica e sport Sand da la scola chantunala grischuna
-dals 27 d'october 19981).
+<sup>1</sup> Las disposiziuns d'utilisaziun ston vegnir fixadas da la direcziun da la scola sco agiunta a la disposiziun da la rectura u dal rectur en in reglament da manaschi che sto vegnir approvà da l'Uffizi da scolas medias e furmaziun terziara (uffizi). Il reglament da manaschi dispona en spezial:
 
-1)
+- a) las uras d'avertura ed ils temps da manaschi;
+- b) las responsabladads;
+- c) l'exclusiun da la locatura da la responsabladad admessa per lescha;
+- d) las mesiras en cas che las disposiziuns d'utilisaziun vegnan violadas;
+- e) las cundiziuns d'annullaziun;
+- f) las cundiziuns per manar in manaschi da restauraziun sin l'areal da scola;
+- g) la responsabladad da la partida locataria per ils donns che vegnan chaschunads dad ella ubain da terzas persunas che sa trategnan cun ses consentiment en u sin ils stabiliments da scola.
 
-CUL 1998, 4193
+<sup>2</sup> La direcziun da la scola surveglia l'utilisaziun dals stabiliments da scola e po retrair la permissiun d'utilisaziun en cas da cuntravenziuns cunter las disposiziuns d'utilisaziun sco er en cas che las ordinaziuns e las instrucziuns na vegnan betg observadas.
 
-3
+###### Art. 4 Taxas d'utilisaziun
 
-425.500
+<sup>1</sup> Las taxas per utilisar ils stabiliments da scola èn fixadas en l'agiunta 1. Quellas sa basan sin il stadi da l'index naziunal dals pretschs da consum per la fin d'october 2019 da 100,9 puncts (basa da l'index: december 2020).
+
+<sup>2</sup> Sche l'index naziunal dals pretschs da consum sa mida per 10 puncts, vegnan las taxas d'utilisaziun adattadas correspundentamain.
+
+###### Art. 5 Reducziun da las taxas d'utilisaziun
+
+<sup>1</sup> Sch'ils stabiliments da scola vegnan mess a disposiziun ad autras scolas, per curs da scolaziun e da furmaziun supplementara per manadras e manaders da Giuventetgna e sport u per il sport da persunas cun impediments, vegnan las taxas tenor l'agiunta 1 reducidas per 25 pertschient.
+
+<sup>2</sup> Ad uniuns ed ad organisaziuns che han ina relaziun directa cun la scola media respectiva cun in purtader chantunal na vegnan mess a quint naginas taxas, premess che lur commembras e commembers sajan exclusivamain scolaras e scolars da la scola media respectiva.
+
+###### Art. 6 Execuziun
+
+<sup>1</sup> L'execuziun da questa ordinaziun è chaussa da l'uffizi.
+
+# A1 Agiunta 1: Pretschs da locaziun en francs (excl. taglia sin la plivalur) per l'utilisaziun dals stabiliments da scola (art. 4 al. 1 ed art. 5 al. 1)
+
+###### Art. A1-1
+
+<sup>1</sup> Stabiliments da scola generals:
+
+| Stabilime nt | 1 ura | fin 2.5 uras | fin 5 uras | fin 8 uras | dapli che 8 uras |
+|---|---|---|---|---|---|
+| Aula u sala gronda | 45 | 86 | 155 | 260 | 390 |
+| Sala pitschna | 23 | 44 | 80 | 130 | 200 |
+| Stanza da scola, da musica e da sesidas | 23 | 44 | 80 | 130 | 200 |
+| Laboratori, stanza da computer s, lavuratori, art figurativ | 35 | 67 | 120 | 200 | 300 |
+| Sala da musica | 35 | 67 | 120 | 200 | 300 |
+| Cella da clavazin | 12 | 23 | 40 | 70 | --- |
+
+<sup>2</sup> Stabiliments da sport:
+
+| Stabilim ent | 1 ura | fin 2.5 uras | fin 5 uras | fin 8 uras | dapli che 8 uras | per onn da scola |
+|---|---|---|---|---|---|---|
+| Halla da gimnasti ca, stabilim ent al liber | 23 | 44 | 80 | 130 | 200 | 310 |
+| Local da trename nt da forza, stanza da teoria | 12 | 23 | 40 | 70 | --- | 200 |
+| Bogn cuvert | 50 | 95 | 170 | 290 | --- | 1060 |
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-16-11-2010
 
-4
-
-Entrada en vigur
-01-12-2010
-
-Element
-relasch
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
-
-425.500
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 01-02-2022 | 01-08-2022 | relasch | emprima versiun | 2022-008 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
 
-Conclus
-16-11-2010
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 01-02-2022 | 01-08-2022 | emprima versiun | 2022-008 |
 
-Entrada en vigur
-01-12-2010
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
-
-5
-
-425.500-A1
-
-Agiunta 1: art. 5
-(versiun dals 01-12-2010)
-
-Taxas (100%) en francs exclusiv TPV
-
-aula Halde
-sala 1 u 2
-halla da gimnastica
-veglia
-(duvrada sco aula)
-aula Halde
-sala 1 u 2
-aula Plessur
-stanza da scola, da
-musica e da sesidas
-laboratori/stanza da
-computers/lavuratori da
-la furmaziun creativa
-sala da musica
-Plessur, plaun sur
-cella da clavazin
-stabiliment da sport
-Sand, sala da gimnastica
-implant exteriur
-stabiliment da sport
-Sand, local da trenament da forza
-local da teoria
-bogn cuvert
-
-1 ura
-
-fin 2.5
-uras
-
-per bloc
-da 5
-uras
-
-1 di
-
-1 di &
-saira
-
-23
-
-44
-
-80
-
-130
-
-200
-
-45
-
-86
-
-155
-
-260
-
-390
-
-23
-
-44
-
-80
-
-130
-
-200
-
-35
-
-67
-
-120
-
-200
-
-300
-
-35
-
-67
-
-120
-
-200
-
-300
-
-12
-
-23
-
-40
-
-70
-
-23
-
-44
-
-80
-
-130
-
-12
-
-23
-
-40
-
-70
-
-200
-
-50
-
-95
-
-170
-
-290
-
-1060
-
-200
-
-per onn
-da scola
-
-310
-
-1
+[^1]: DG 110.100
