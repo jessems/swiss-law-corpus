@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2021-11-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/3843/show_as_json"
+version: "2022-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/3951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern
 
-vom 24.01.2018 (Stand 01.11.2021)
+vom 24.01.2018 (Stand 01.08.2022)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -287,7 +287,7 @@ beschliesst:
 
 ###### § 35 Studienausschluss
 
-<sup>1</sup> Die Credits aller nichtbestandenen Studienleistungen (Fehlversuche) werden summiert, ausgenommen ist ein Fehlversuch bei der Bachelor- bzw. Masterarbeit. Erreicht die Gesamtsumme aller nicht bestandenen Studienleistungen das Äquivalent von 60 Credits (Bachelorstufe) bzw. 30 Credits (Masterstufe), wird die Studentin oder der Student vom Studium und der bzw. den betreffenden Studienrichtungen endgültig ausgeschlossen. Der Ausschluss wird von der Fakultät verfügt.
+<sup>1</sup> Die Credits aller nichtbestandenen Studienleistungen (Fehlversuche) werden summiert, ausgenommen ist ein Fehlversuch bei der Bachelor- bzw. Masterarbeit. Erreicht die Gesamtsumme aller nicht bestandenen Studienleistungen das Äquivalent von 60 Credits (Bachelorstufe) bzw. 24 Credits (Masterstufe), wird die Studentin oder der Student vom Studium und der bzw. den betreffenden Studienrichtungen endgültig ausgeschlossen. Der Ausschluss wird von der Fakultät verfügt. \*
 
 <sup>2</sup> Ebenfalls vom weiteren Studium ausgeschlossen wird, wer die Bachelor- bzw. Masterarbeit auch im zweiten Versuch nicht bestanden hat.
 
@@ -411,6 +411,7 @@ G 2018-011
 | § 30 Abs. 2 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
 | § 31 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 32 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 35 Abs. 1 | 20.10.2021 | 01.08.2022 | geändert | G 2021-076 |
 | § 37 Abs. 2 | 20.10.2021 | 01.11.2021 | geändert | G 2021-076 |
 | § 38 Abs. 1<sup>bis</sup> | 20.10.2021 | 01.11.2021 | eingefügt | G 2021-076 |
 | § 39 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
@@ -448,6 +449,7 @@ G 2018-011
 | 20.10.2021 | 01.11.2021 | § 17 Abs. 2 | geändert | G 2021-076 |
 | 20.10.2021 | 01.11.2021 | § 17 Abs. 3 | eingefügt | G 2021-076 |
 | 20.10.2021 | 01.11.2021 | § 21 Abs. 2, c. | geändert | G 2021-076 |
+| 20.10.2021 | 01.08.2022 | § 35 Abs. 1 | geändert | G 2021-076 |
 | 20.10.2021 | 01.11.2021 | § 37 Abs. 2 | geändert | G 2021-076 |
 | 20.10.2021 | 01.11.2021 | § 38 Abs. 1<sup>bis</sup> | eingefügt | G 2021-076 |
 | 20.10.2021 | 01.11.2021 | § 40 Abs. 3 | eingefügt | G 2021-076 |
