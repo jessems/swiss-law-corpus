@@ -1,704 +1,536 @@
 ---
 jurisdiction: "GR"
 number: "425.100"
-title: "Verordnung über die Organisation der Bündner Kantonsschule"
+title: "Verordnung über die Organisation der Mittelschulen mit kantonaler Trägerschaft"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47358/it"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219897/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8889"
 format: "pdf"
 ---
 
 425.100
 
-Ordinanza concernente l'organizzazione della Scuola
-cantonale
-del 15 marzo 1971 (stato 1 gennaio 2013)
+Ordinanza concernente l'organizzazione delle scuole medie
+superiori con ente responsabile cantonale (Ordinanza
+sull'organizzazione delle scuole medie superiori, OOSMS)
+del 22 febbraio 2022 (stato 1 agosto 2022)
 
-emanata dal Governo il 15 marzo 1971
-ai sensi dell'art. 19 della legge sulle scuole medie1)
+emanata dal Governo il 22 febbraio 2022
+visto l'art. 20 cpv. 1 della legge sulle scuole medie superiori1)
 
-1. Il corpo direttivo
-Art. 1 *
-
-…
-
-Art. 2 *
-
-…
-
-Art. 3 *
-
-…
-
-Art. 4 *
-Commissione di rettorato
+1. Disposizioni generali
+Art. 1
+Oggetto
 1
-La commissione di rettorato (direzione scolastica) dirige la scuola. Ne fanno parte
-il rettore, il vicerettore e i soprintendenti delle sezioni di questo complesso scolastico
-(prorettori).
-Art. 5 *
-Compiti
+La presente ordinanza disciplina, per le scuole medie superiori con ente responsabile cantonale, l'offerta formativa, le direttive concernenti la strategia di qualità nonché i rapporti d'impiego della direzione scolastica e degli insegnanti.
+Art. 2
+Strategia per garantire la qualità della formazione
 1
-La commissione di rettorato
-a) * vigila sulla gestione scolastica e sull'insegnamento,
+La strategia per garantire la qualità della formazione delle scuole medie superiori
+con ente responsabile cantonale si conforma ai principi della «qualità attraverso valutazione e sviluppo».
+Art. 3
+Concetti
+1
+Nella presente ordinanza, le seguenti espressioni significano:
+a)
+contratto variabile: contratto d'impiego nel quale il volume di lavoro viene
+previsto con una fascia variabile pari al massimo al 20 per cento;
 b)
-applica con l'aiuto degli insegnanti il regolamento interno 2),
+adeguamenti del volume di lavoro: integrazione del volume di lavoro standard
+annuo a seguito di pagamenti aggiuntivi o di correzioni;
 c)
-regola le questioni della disciplina e della vita scolastica in genere,
+supplemento standard: accredito per lezioni e singoli adeguamenti del volume
+di lavoro a seguito di un maggiore onere di lavoro;
 d)
-decide l'organizzazione di conferenze di singoli oratori, di manifestazioni musicali, teatrali e altre concernenti la Scuola,
-e)
-decide l'organizzazione di escursioni e di viaggi scolastici e approva i programmi di viaggio presentati dagli insegnanti di classe,
+volume di lavoro standard: quota d'insegnamento incluso il supplemento standard nonché le attività specifiche d'insegnamento più eventuali adeguamenti
+del volume di lavoro conformemente all'articolo 22 fino all'articolo 25;
 1)
-2)
 
 CSC 425.000
-CSC 425.110
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 425.100
-f) * evade i casi disciplinari secondo le norme del regolamento interno,
-g)
-decide richieste di esonero dalla tassa scolastica,
-h) * prepara la nomina degli insegnanti.
-2
-La commissione di rettorato può affidare ai suoi membri compiti speciali non menzionati negli articoli 8-10.
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…
-
-Art. 8 *
-Il rettore
-1
-Il rettore è il capo responsabile delle sezioni di scuola media superiore. Egli dirige
-la conferenza degli insegnanti e riferisce su quanto concerne le sezioni di scuola media superiore. *
-2
-Il rettore firma i diplomi. *
-3
-Il personale è subordinato al rettore. *
-4
-Di regola il rettore è tenuto a impartire cinque ore settimanali d'insegnamento.
-Art. 9 *
-Il vicerettore
-1
-Il vicerettore è il rappresentante del rettore e viene scelto fra i soprintendenti delle
-sezioni. Egli elabora insieme con un esperto gli orari delle sezioni di scuola media
-superiore e amministra la raccolta didattica. Di regola il vicerettore è tenuto a impartire 12 ore settimanali d'insegnamento.
-Art. 10 *
-Soprintendenti delle sezioni
-1
-Si distinguono le seguenti sezioni, ognuna delle quali è sorvegliata direttamente da
-un soprintendente (prorettore):
-a)
-liceo inferiore,
-b)
-liceo,
-c)
-scuola media di commercio,
-d)
-scuola specializzata.
-Art. 11
-
-Compiti
-a) Nella sezione
-1
-I soprintendenti delle sezioni dirigono le conferenze parziali e vigilano sull'inse gnamento nella sezione. Essi sono responsabili della tenuta dei registri dei voti e della compilazione delle pagelle. *
-2
-I soprintendenti evadono nell'ambito del regolamento interno 1) i casi disciplinari
-della loro sezione e sorvegliano il controllo delle assenze.
-1)
-
-2
-
-CSC 425.110
-
-425.100
-3
-
-È loro compito la sorveglianza degli allievi, in quanto essa non spetti all'insegnante
-della classe.
-4
-Di regola i soprintendenti delle sezioni sono tenuti a impartire 15 ore settimanali
-d'insegnamento.
-Art. 12
-b) Compiti generali
-1
-Oltre a sorvegliare le loro sezioni i soprintendenti prestano la propria opera
-nell'assolvimento di compiti generali della direzione scolastica, quali sarebbero:
-a)
-la cura dell'ordine negli edifici scolastici,
-b)
-a manutenzione e il rinnovo degli edifici e del mobilio,
-c)
-l'assegnazione delle palestre ad associazioni ginniche e la sorveglianza su
-quest'attività estranea alla scuola,
-d)
-l'amministrazione dell'archivio
 e)
-l'amministrazione della biblioteca degli insegnanti,
 f)
-il calcolo degli importi dovuti dagli allievi e il conteggio per i viaggi scolastici,
 g)
-la corrispondenza con l'Assicurazione infortuni.
-2
-La commissione di rettorato decide l'assegnazione dei singoli compiti ai soprintendenti delle sezioni.
-Art. 13 *
 
-…
+entità dei versamenti: entità notificata dal rettore dei versamenti mensili del
+salario per l'anno scolastico;
+saldo del volume di lavoro: scostamento in positivo o in negativo del volume
+di lavoro annuo rispetto all'entità dei versamenti notificata;
+lezione settimanale su base annua: somma di volume di lavoro standard e
+compiti supplementari divisa per 26 lezioni durante 38 settimane di lezioni in
+caso di volume di lavoro del 100 per cento.
 
-Art. 14 *
+2. Direzione scolastica
+2.1. MEMBRI E INCARICO
+Art. 4
 
-…
-
-Art. 15 *
-
-…
-
-2. Il corpo insegnante
-Art. 16
-Compiti generali
+Membri della direzione scolastica, volume d'impiego, rilevamento
+dell'orario di lavoro
 1
-Salvo disposizioni speciali, il rapporto di servizio degli insegnanti della Scuola
-cantonale è regolato dall'ordinanza cantonale sul personale 1) e dalle relative disposizioni di attuazione.2) Gli insegnanti sono tenuti a impartire coscienziosamente e puntualmente l'insegnamento previsto nel programma e nell'orario. È loro compito anche l'educazione in generale dei loro allievi.
+Il rettore è presidente della direzione scolastica conformemente all'articolo 63 capoverso 1 della legge sul personale1). Gli altri membri della direzione scolastica sono
+il supplente del rettore (corettore) e di norma almeno un'altra persona (prorettore).
 2
-Gli insegnanti aiutano la direzione a mantenere la disciplina entro e fuori Scuola e
-le notificano le infrazioni al regolamento interno 3).
-
+Il volume d'impiego per la direzione scolastica nonché la composizione della direzione scolastica per ciascuna scuola media superiore con ente responsabile cantonale
+sono disciplinati nell'allegato 1.
+3
+I membri della direzione scolastica rilevano il loro orario di lavoro in conformità
+alla legislazione cantonale sul personale. Tutti i lavori in relazione all'attività di inse gnamento, la rappresentanza della scuola in seno a gruppi di lavoro e commissioni
+(regionali e sovraregionali) nonché l'adempimento di incarichi per l'Ufficio della formazione medio-superiore (Ufficio) sono parte integrante del volume di lavoro.
+Art. 5
+Incarico della direzione scolastica
+1
+La direzione scolastica garantisce la gestione della scuola, del personale e dell'attività.
+2
+Essa allestisce la strategia di qualità e insieme agli insegnanti elabora la strategia di
+sviluppo della scuola e della didattica, le attua e le rielabora periodicamente.
+3
+Le compete l'assistenza agli allievi, nella misura in cui questo compito non venga
+assunto dal docente di classe. Oltre a occuparsi dei settori loro attribuiti dal rettore,
+all'occorrenza i membri della direzione scolastica collaborano all'adempimento di ul teriori compiti.
+Art. 6
+Obbligo di insegnare per i membri della direzione scolastica
+1
+Nella media di quattro anni scolastici, il rettore tiene due lezioni settimanali su
+base annua per anno scolastico.
 1)
-2)
-3)
+
+2
 
 CSC 170.400
-CSC 170.410
-CSC 425.110
+
+425.100
+2
+
+Nella media di quattro anni scolastici, il corettore tiene quattro lezioni settimanali
+su base annua per anno scolastico.
+3
+Nella media di quattro anni scolastici, il prorettore tiene sei lezioni settimanali su
+base annua per anno scolastico.
+Art. 7
+
+Riduzione a tempo determinato dell'obbligo di insegnare per i membri della direzione scolastica
+1
+Per riforme della formazione nazionali o cantonali oppure per l'assunzione di un
+mandato in seno al comitato di un organo nazionale nel settore delle scuole medie
+superiori, il Dipartimento può accordare a singoli membri della direzione scolastica
+una riduzione a tempo determinato dell'obbligo di insegnare.
+
+2.2. ASSUNZIONE
+Art. 8
+Commissione cerca e richiesta
+1
+Nel quadro della nomina dei membri della direzione scolastica il direttore del Dipartimento può istituire una commissione cerca quale organo consultivo.
+2
+Per via di servizio il rettore chiede al Dipartimento la nuova occupazione del posto
+di corettore nonché di prorettore. L'Ufficio chiede al Dipartimento la nuova occupazione del posto di rettore.
+
+3. Insegnanti
+3.1. MANDATO FORMATIVO
+Art. 9
+Insegnante
+1
+Il mandato formativo da adempiere con un impiego quale insegnante presso una
+scuola media superiore con ente responsabile cantonale è costituito dal volume di lavoro standard nonché dall'evasione di compiti supplementari.
+2
+L'onere temporale per i compiti supplementari che si scosta in positivo o in negativo dalle 60 rispettivamente 120 ore indicative viene convertito in lezioni settimanali
+su base annua senza supplemento standard e accreditato oppure addebitato al volume
+di lavoro annuo.
+3
+Il Dipartimento emana disposizioni concernenti la quota d'insegnamento del volume di lavoro standard nonché per compiti supplementari obbligatori e facoltativi.
 
 3
 
 425.100
-Art. 17 *
-Numero delle ore settimanali
+Art. 10
+Docente di classe
 1
-Di regola le ore settimanali d'insegnamento non devono essere più di 27. Agli insegnanti che hanno compiuto i 58 anni viene assegnato un numero inferiore di lezioni.
-È pure da ridurre il numero di ore obbligatorie per quegli insegnanti che hanno bisogno di molto tempo per la preparazione delle lezioni e la correzione dei compiti. Riguardo al numero di ore obbligatorie e all'attribuzione annua delle lezioni decide il
-Dipartimento dell'educazione, cultura e protezione dell'ambiente su proposta dei direttori della Scuola.
-Art. 18 *
-Dispensazioni, supplenze
-1
-In caso di malattia l'insegnante deve avvisarne immediatamente la direzione.
+Per ciascuna settimana di insegnamento, il docente di classe ha a disposizione una
+lezione singola prevista dalla griglia oraria e dall'orario settimanale delle lezioni
+nonché dotata di un piano di studio quale «ora di classe».
 2
-Il rettore provvede a un supplente in caso di lunga assenza. Ogni insegnante è obbligato ad accettare lezioni affidategli provvisoriamente per supplenze di breve durata. *
-3
-Il rettore può concedere congedi fino a tre giorni. *
-Art. 19
-Custodia del materiale didattico
-1
-Ogni insegnante è responsabile degli apparecchi, strumenti, opere d'arte, libri e altro materiale didattico da lui usato nella sua attività scolastica.
-2
-Gli insegnanti di ginnastica devono curare la buona conservazione e manutenzione
-degli attrezzi ginnici.
-Art. 20
-Assegnazione dei voti
-1
-Ogni semestre gli insegnanti stendono un protocollo dei voti di tutti gli allievi e li
-discutono in una conferenza speciale. I voti devono essere ben ponderati e non è per messo mutarli di poi, salvo un'evidente svista. In tutti gli altri casi soltanto la Confe renza speciale può apportare mutamenti di voti: un diritto di pronunciarsi al riguardo
-spetta all'insegnante unicamente per i suoi allievi. La stessa regola vale anche per gli
-esami di ammissione.
-Art. 21
-Controllo delle assenze
-1
-Ogni insegnante è obbligato a tenere un esatto controllo delle assenze in tutte le
-classi in cui insegna e a punire le assenze ingiustificate secondo il regolamento interno1).
+Il docente di classe accompagna la propria classe durante l'evento di classe, di norma insieme a un altro insegnante.
 
-1)
+3.2. ASSUNZIONE
+Art. 11
+Procedura per l'assunzione di insegnanti
+1
+La procedura per l'assunzione di insegnanti comprende di norma almeno una lezio ne di prova e la sua valutazione da parte di almeno un esperto di materia nonché di
+almeno un membro della direzione scolastica. Il rettore decide in merito a eccezioni.
+Art. 12
+Impiego con contratto variabile
+1
+A seconda delle esigenze d'esercizio, gli insegnanti vengono assunti a tempo determinato o indeterminato con un contratto variabile.
+2
+I contratti variabili per un «impiego a tempo determinato» iniziano il 1° agosto e
+terminano il 31 luglio. Il termine di disdetta ammonta a un mese nel primo anno
+d'impiego, a quattro mesi nel secondo e nel terzo anno d'impiego.
+3
+Un impiego con un contratto variabile senza scadenza viene definito «impiego a
+tempo indeterminato». I contratti variabili per un impiego a tempo indeterminato iniziano di norma il 1° agosto e possono essere disdetti con effetto al 31 gennaio o al
+31 luglio. Il termine di disdetta è di quattro mesi.
+Art. 13
+Prolungamento e modifica dell'impiego
+1
+In assenza di comunicazione scritta contraria presentata da una delle parti contraenti entro il 31 marzo, un contratto variabile per un impiego a tempo determinato si
+prolunga automaticamente di un ulteriore anno scolastico.
+2
+Dopo una durata di impiego complessiva di tre anni con un rapporto di lavoro a
+tempo determinato, in caso di continuazione esso deve essere trasferito in un impie go a tempo indeterminato, qualora la formazione specialistica e professionale necessaria per insegnare presso una scuola media superiore sia stata conclusa con successo.
+3
+Qualora non sia possibile un trasferimento in un impiego a tempo indeterminato secondo le disposizioni di cui al capoverso 2, il rapporto contrattuale deve essere sciolto oppure all'Ufficio deve essere presentata una richiesta scritta motivata di proroga
+di un anno dell'impiego a tempo determinato. L'Ufficio può autorizzare al massimo
+due proroghe di un anno.
 
 4
 
-CSC 425.110
-
 425.100
-Art. 22
-Titoli di studio
+3.3. VOLUME DI LAVORO ANNUO E PROGETTI DI
+PERFEZIONAMENTO PROFESSIONALE
+Art. 14
+Volume di lavoro annuo
 1
-Per la nomina a insegnante ordinario della Scuola cantonale si richiedono di regola
-i seguenti requisiti:
-a)
-insegnanti di materie scientifiche: studi specializzati conclusi in una università
-svizzera con il diploma per l'insegnamento medio; il dottorato è considerato
-un titolo supplementare di studio;
-b)
-insegnanti di materie artistiche (canto, musica strumentale, disegno): rispettivamente il diploma di maestro di musica rilasciato da un conservatorio o il diploma equipollente di un istituto musicale privato; il diploma per l'insegna mento del disegno, della calligrafia e del lavoro manuale nelle scuole medie
-superiori o un titolo di studio equivalente;
-c)
-insegnanti di religione: studi teologici conclusi e certificati degli studi universitari compiuti nelle altre materie da insegnare;
-d)
-insegnanti di ginnastica: diploma di maestro di ginnastica II, completato da un
-certificato sugli studi compiuti per un'altra materia;
-e) * …
-Art. 23 *
-Perfezionamento
-1
-Dev'essere incoraggiato il perfezionamento degli insegnanti. Si versano sussidi per
-la frequenza di corsi e altre manifestazioni serventi a tale scopo.
-Art. 24 *
-Lavori scientifici
-1
-La relazione annua della Scuola cantonale può esser completata da lavori scientifici
-degli insegnanti. Il Dipartimento decide della pubblicazione.
-
-3. Le conferenze degli insegnanti
-Art. 25 *
-
-…
-
-Art. 26 *
-Composizione, convocazione
-1
-La conferenza si compone di tutti gli insegnanti della Scuola cantonale.
+Il volume di lavoro annuo per insegnanti impiegati al 100 per cento ammonta a
+2016 ore di lavoro. Esso viene calcolato sulla base del saldo del volume di lavoro
+dell'anno scolastico precedente, del volume di lavoro standard nonché dei compiti
+supplementari e comprende 26 lezioni da 40 minuti durante 38 settimane di lezioni
+in caso di volume di lavoro del 100 per cento.
 2
-La conferenza viene convocata dal rettore di regola almeno dieci giorni prima del
-suo svolgimento, con l'indicazione delle trattande. Un terzo degli insegnanti può richiedere la convocazione della conferenza.
-3
-La partecipazione è obbligatoria per tutti gli insegnanti.
-Art. 27
-Compiti e competenze
+Nel volume di lavoro annuo pari al 100 per cento sono inclusi compiti supplementari per incarichi specifici in relazione alla scuola in misura di 60 ore indicative per
+insegnanti specialisti II, per insegnanti di scuola media superiore I nella classe di
+funzione 20 e per insegnanti di scuola media superiore II nella classe di funzione 21.
+Art. 15
+Definizione del volume di lavoro annuo
 1
-La conferenza degli insegnanti della Scuola cantonale tratta tutti gli oggetti che
-sono d'importanza basilare per la Scuola e per gli insegnanti.
+Il rettore definisce il volume di lavoro annuo nei limiti del contratto variabile. Per
+materie rilevanti ai fini della promozione (incluso latino I e II) con meno di otto allievi, sulla base di un regolamento emanato dall'Ufficio e in deroga alla griglia oraria
+il rettore può ridurre il numero di lezioni settimanali su base annua da pagare, tuttavia l'attività di insegnamento agli allievi deve avvenire conformemente alla griglia
+oraria.
+2
+Se il volume di lavoro annuo viene modificato a posteriori dal rettore, ciò viene re gistrato mediante un adeguamento del volume di lavoro. In caso di impieghi a tempo
+determinato l'entità dei versamenti non può essere inferiore rispetto a quella annun ciata.
+3
+In accordo con l'insegnante, nell'attribuzione del volume di lavoro annuo sono autorizzati scostamenti in positivo o in negativo rispetto alla variabilità definita per
+contratto al massimo per due volte consecutive. In seguito è necessario un adeguamento del contratto.
+Art. 16
+Approvazione del volume di lavoro annuo
+1
+La rappresentazione sinottica del volume di lavoro annuo di tutti gli insegnanti viene approvata dal Dipartimento.
+Art. 17
+Supplemento standard e adeguamento del volume di lavoro
+1
+I supplementi standard sono disciplinati nel modo seguente:
+a)
+nessun supplemento standard: educazione fisica quale materia fondamentale,
+attività manuali/tessili ed economia/lavoro/economia domestica quale materia
+fondamentale, ora di classe, materie facoltative (senza latino I e II, ma inclusi
+i corsi per la promozione dei talenti), direzione delle formazioni musicali
+coro, banda dei cadetti, orchestra;
 
 5
 
 425.100
+b)
+
+supplemento standard di due lezioni settimanali su base annua: Deutsch/tudestg/tedesco, romancio e italiano quale prima lingua, matematica e inglese;
+c)
+supplemento standard di una lezione settimanale su base annua: tutte le altre
+materie, inclusi latino I e II.
+2
+Adeguamenti del volume di lavoro vengono accordati in conformità all'articolo 22
+– articolo 25.
+Art. 18
+Congedo per progetti di perfezionamento professionale
+1
+Su richiesta del rettore e in accordo con l'Ufficio del personale, l'Ufficio può accor dare un congedo pagato della durata di al massimo dodici settimane, di cui una deve
+cadere durante il tempo libero da lezioni, agli insegnanti che prima del progetto di
+perfezionamento professionale richiesto hanno insegnato per almeno dieci anni presso una scuola media superiore con ente responsabile cantonale con un volume di lavoro medio pari almeno al 50 per cento.
+2
+L'Ufficio emana un regolamento concernente i progetti di perfezionamento professionale.
+
+3.4. CLASSIFICAZIONE, RETRIBUZIONE E SUPPLENZA
+Art. 19
+Classificazione
+1
+Gli insegnanti che dispongono di un diploma d'insegnamento conformemente al regolamento concernente il riconoscimento dei diplomi d'insegnamento per il livello
+elementare, il livello secondario I e per le scuole di maturità devono essere attribuiti
+a classi di funzione come segue:
+Classe di funzione
+Insegnante specialista I (dattilografia)
+
+15
+
+Insegnante specialista II (insegnante di 18
+attività manuali/tessili, informazione/comunicazione/amministrazione ed economia/lavoro/economia domestica)
+Insegnante di scuola media superiore I
+
+20
+
+Insegnante di scuola media superiore II
+
+21
+
+Art. 20
+Cambio della classe di stipendio
+1
+Per la durata dell'introduzione gli insegnanti devono essere attribuiti alla classe di
+stipendio inferiore alla rispettiva classe di funzione (classe d'avvio); lo stipendio
+all'interno della classe di funzione viene stabilito dall'Ufficio in accordo con l'Ufficio del personale su richiesta del rettore.
+6
+
+425.100
 2
 
-Essa può presentare alle autorità competenti per il ramo educazione desideri e sug gerimenti relativi a tutte le questioni scolastiche. Le proposte che ottengono l'appoggio della maggioranza degli insegnanti sono trasmesse dal rettore alle autorità.
+Gli insegnanti privi di un diploma di insegnante conforme al livello devono essere
+attribuiti alla classe immediatamente inferiore alla classe di funzione.
 3
-La conferenza degli insegnanti della Scuola cantonale ha specialmente le seguenti
-competenze:
-1.
-discute e fa proposte sui programmi d'insegnamento, gli orari e i progetti di riforme;
-2.
-discute regolamenti per gli esami d'ammissione e di promozione e il regolamento interno;
-3.
-stabilisce i criteri per viaggi scolastici, giorni sportivi e altre manifestazioni
-della scuola;
-4.
-discute sulle vacanze.
-4
-La conferenza può istituire commissioni per la preparazione di queste pratiche.
+Gli insegnanti di scuola media superiore I e II che nelle ultime due valutazioni globali hanno sempre ottenuto il giudizio «molto buono» di norma possono essere attribuiti alla classe di stipendio 21 rispettivamente 22 al più presto dopo dieci anni di attività di insegnamento a livello di scuola media superiore. L'aumento della classe di
+stipendio comporta la necessità di prestare compiti supplementari in misura di
+120 ore indicative in caso di volume di lavoro del 100 per cento.
+Art. 21
+Supplenza
+1
+Il Dipartimento disciplina le supplenze e la loro retribuzione.
+
+3.5. ADEGUAMENTI DEL VOLUME DI LAVORO
+Art. 22
+Esami finali, lavori scritti, periodi di pratica
+1
+Il rettore concede i seguenti adeguamenti del volume di lavoro:
+Volume di lavoro annuo: 26 lezioni
+settimanali su base annua
+Preparazione, svolgimento e correzione
+degli esami finali per ciascun esame finale orale o scritto
+
+0,025
+
+Assistenza in caso di lavoro di maturità 0,250
+liceale, lavoro di maturità specializzata,
+lavoro autonomo di scuola specializzata,
+progetto didattico interdisciplinare della
+scuola media di commercio/di informatica, per lavoro
+Assistenza in caso di periodo di pratica 0,200
+di lunga durata presso la scuola media di
+commercio/di informatica, per praticante
+Art. 23
+Congedo per anzianità di servizio
+1
+Nel primo anno in cui viene concesso, il congedo per anzianità di servizio viene
+considerato nel volume d'insegnamento. In relazione alla fruizione di un congedo di
+perfezionamento, il congedo per anzianità di servizio può essere combinato con il
+congedo di perfezionamento:
+
+7
+
+425.100
+Volume di lavoro annuo: 26 lezioni
+settimanali su base annua
+10 giorni di congedo per anzianità di
+servizio incluso supplemento standard
+
+1,125
+
+20 giorni di congedo per anzianità di
+servizio incluso supplemento standard
+
+2,250
+
+Art. 24
+Sgravio per anzianità
+1
+Agli insegnanti che prima del 1° agosto hanno compiuto 58 anni nonché agli insegnanti che prima del 1° agosto hanno compiuto 61 anni viene concesso lo sgravio
+per anzianità seguente sotto forma di adeguamento del volume di lavoro:
+Volume di lavoro annuo: 26 lezioni
+settimanali su base annua
+Sgravio per anzianità a partire dai
+58 anni compiuti
+
+1,500
+
+Sgravio per anzianità a partire dai
+61 anni compiuti
+
+3,500
+
+2
+
+Lo sgravio per anzianità viene calcolato in proporzione diretta del volume di lavoro
+annuo dell'insegnante.
+3
+Il saldo del volume di lavoro relativo all'anno precedente e l'adeguamento del volume di lavoro per il congedo per anzianità di servizio non vengono considerati nel
+calcolo dello sgravio per anzianità.
+Art. 25
+Adeguamenti individuali del volume di lavoro
+1
+Per via di esigenze relative all'attività scolastica, il rettore può chiedere all'Ufficio
+ulteriori adeguamenti del volume di lavoro.
+
+4. Conferenze ed eventi dell'intera scuola
+Art. 26
+
+Conferenza plenaria degli insegnanti
+1. Composizione e convocazione
+1
+Fanno parte della conferenza plenaria degli insegnanti (plenum) tutti gli insegnanti
+della scuola media superiore con ente responsabile cantonale. La partecipazione al
+plenum è obbligatoria.
+2
+Il rettore invita tutti gli insegnanti almeno dieci giorni prima dello svolgimento del
+plenum, indicando l'ordine del giorno. Deve essere svolto almeno un plenum per semestre.
+
+8
+
+425.100
+3
+
+Il rettore deve convocare il plenum se almeno un terzo degli insegnanti lo richiede.
+
+Art. 27
+2. Competenze
+1
+Il plenum:
+a)
+tratta e approva regolamenti pedagogici che sono di importanza fondamentale
+per la scuola media superiore con ente responsabile cantonale e per gli inse gnanti;
+b)
+può sottoporre proposte alla direzione scolastica in relazione ad affari che
+concernono la scuola media superiore oppure prendere posizione in merito;
+c)
+può delegare due insegnanti in un'eventuale commissione cerca per l'assunzione di membri della direzione scolastica conformemente all'articolo 8 capoverso 1.
 Art. 28
 Conferenze speciali
 1
-Possono esser convocate conferenze speciali di singole sezioni, materie o gruppi di
-materie, di classe, d'esame, di promozione e della pagelle nonché in primavera al
-fine di discutere su allievi.
-2
-Le conferenze di sezione comprendono tutti gli insegnanti che insegnano in una sezione, vengono convocate dal soprintendente della sezione e si pronunciano su questioni riguardanti solo la sezione.
-3
-Le conferenze di materie o gruppi di materie comprendono gli insegnanti di una
-materia o di un gruppo di materie, vengono convocate dalla direzione scolastica e discutono questioni dell'insegnamento della materia o del gruppo di materie.
-4
-Le conferenze di classe comprendono tutti gli insegnanti di una classe. Esse possono essere convocate dal maestro di classe per discutere questioni riguardanti la classe o singoli allievi della stessa.
-5
-Le conferenze d'esame, di promozione e della pagelle vengono convocate dalla direzione scolastica. Nell'ambito dell'ordinanza relativa 1) esse decidono sull'ammissione, la promozione o non promozione di allievi. Fissano i voti di condotta e possono
-formulare consigli per i genitori. Questo vale analogamente anche per la discussione
-primaverile sugli allievi.
-Art. 29 *
-
-1)
-
-6
-
-…
-
-CSC 425.200 risp. 425.210 (Scuola cantonale)
-
-425.100
-4. Il servizio medico scolastico e l'assicurazione infortuni
-Art. 30 *
-Servizio medico scolastico
+Possono essere convocate le seguenti conferenze speciali:
+a)
+da parte del rettore: la conferenza dei presidenti dei gruppi materia, le conferenze voti, di promozione e degli esami finali;
+b)
+dai membri della direzione scolastica: la conferenza degli insegnanti della
+scuola specializzata, della scuola media di commercio, della scuola media di
+informatica e del liceo inferiore;
+c)
+da parte dei presidenti dei gruppi di materia: la conferenza dei singoli gruppi
+di materia;
+d)
+da parte del docente di classe dopo aver conferito con il membro della direzione scolastica competente: la conferenza degli insegnanti di una classe.
+Art. 29
+Eventi dell'intera scuola
 1
-Il servizio medico scolastico si conforma alle disposizioni dell'ordinanza sul servizio medico scolastico.2)
-Art. 31 *
-Assicurazione
-1
-Per l'assicurazione infortuni degli insegnanti e del personale di servizio fa stato
-l'ordinanza sul personale2).
+Nel corso di un anno scolastico, la scuola media superiore ha a disposizione al
+massimo due giornate d'insegnamento da destinare a eventi dell'intera scuola. Fanno
+eccezione al massimo due settimane a tema, escursioni scientifiche sul campo ed
+eventi di classe.
 2
-Il titolare dell'autorità parentale deve provvedere all'assicurazione infortuni delle
-allieve e degli allievi. *
+Qualora l'intervento in settimane di progetto, giornate a tema o a blocco si scosti in
+positivo o in negativo del 15 per cento rispetto al volume di lavoro proporzionale annuo, il rettore stabilisce in un regolamento la compensazione delle lezioni singole
+supplementari prestate.
 
 5. Disposizioni finali
-Art. 32
-Entrata in vigore, abrogazione
+Art. 30
+Esecuzione
 1
-La presente ordinanza sostituisce l'ordinanza omonima del 27 ottobre 19693) ed entra in vigore il 1° settembre 1971.
-
-2)
-2)
-3)
-
-CSC 421.800
-Ora legge sul personale, CSC 170.400, e legislazione derivata
-AGS 1969, 150
-
-7
+Il Dipartimento emana un regolamento quadro relativo all'esecuzione della presente
+ordinanza.
+2
+L'esecuzione compete all'Ufficio.
+9
 
 425.100
 
 Tabella modifiche - Secondo decisione
 Decisione
-15.03.1971
-24.02.1975
-24.02.1975
-07.09.1979
-07.09.1979
-16.08.1983
-07.03.1988
-23.04.1991
-11.05.1993
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-09.11.2006
-11.12.2012
+22.02.2022
 
-8
+10
 
 Entrata in vigore
-01.09.1971
-02.03.1975
-02.03.1975
-01.08.1980
-01.08.1980
-16.08.1983
-01.08.1988
-15.08.1991
-01.08.1993
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.01.2007
-01.01.2013
+01.08.2022
 
 Elemento
 atto normativo
-Art. 8
-Art. 18
-Art. 5
-Art. 22 cpv. 1, e)
-Art. 30
-Art. 17
-Art. 23
-Art. 31
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5 cpv. 1, a)
-Art. 5 cpv. 1, f)
-Art. 5 cpv. 1, h)
-Art. 6
-Art. 7
-Art. 8 cpv. 1
-Art. 8 cpv. 2
-Art. 8 cpv. 3
-Art. 9
-Art. 10
-Art. 11 cpv. 1
-Art. 13
-Art. 14
-Art. 15
-Art. 18 cpv. 2
-Art. 18 cpv. 3
-Art. 25
-Art. 26
-Art. 29
-Art. 24
-Art. 31 cpv. 2
 
 Cambiamento
 prima versione
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-modifica
-modifica
-modifica
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-revisione totale
-revisione totale
-modifica
-abrogazione
-abrogazione
-abrogazione
-modifica
-modifica
-abrogazione
-revisione totale
-abrogazione
-revisione totale
-modifica
 
 Rimando AGS
-1993, 2739
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2006, 4286
--
+2022-011
 
 425.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 5 cpv. 1, a)
-Art. 5 cpv. 1, f)
-Art. 5 cpv. 1, h)
-Art. 6
-Art. 7
-Art. 8
-Art. 8 cpv. 1
-Art. 8 cpv. 2
-Art. 8 cpv. 3
-Art. 9
-Art. 10
-Art. 11 cpv. 1
-Art. 13
-Art. 14
-Art. 15
-Art. 17
-Art. 18
-Art. 18 cpv. 2
-Art. 18 cpv. 3
-Art. 22 cpv. 1, e)
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 29
-Art. 30
-Art. 31
-Art. 31 cpv. 2
 
 Decisione
-15.03.1971
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-07.09.1979
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-24.02.1975
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-07.03.1988
-24.02.1975
-23.08.2005
-23.08.2005
-07.09.1979
-23.04.1991
-09.11.2006
-23.08.2005
-23.08.2005
-23.08.2005
-16.08.1983
-11.05.1993
-11.12.2012
+22.02.2022
 
 Entrata in vigore
-01.09.1971
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.08.1980
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-02.03.1975
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.08.1988
-02.03.1975
-01.09.2005
-01.09.2005
-01.08.1980
-15.08.1991
-01.01.2007
-01.09.2005
-01.09.2005
-01.09.2005
-16.08.1983
-01.08.1993
-01.01.2013
+01.08.2022
 
 Cambiamento
 prima versione
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-revisione totale
-modifica
-modifica
-modifica
-abrogazione
-abrogazione
-revisione totale
-modifica
-modifica
-modifica
-revisione totale
-revisione totale
-modifica
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-revisione totale
-modifica
-modifica
-abrogazione
-revisione totale
-revisione totale
-abrogazione
-revisione totale
-abrogazione
-revisione totale
-revisione totale
-modifica
 
 Rimando AGS
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2006, 4286
-2005, 2725
-2005, 2725
-2005, 2725
-1993, 2739
--
+2022-011
 
-9
+11
+
+425.100-A1
+
+Allegato 1: Disposizioni per la Scuola cantonale grigione
+(SCG) quale scuola media superiore cantonale a Coira
+(art. 4 cpv. 2)
+(Stato 1° agosto 2022)
+
+1. Offerta formativa
+a) La SCG gestisce:
+1. un liceo della durata di sei anni e uno della durata di quattro anni;
+2. una scuola specializzata con i campi professionali salute, lavoro sociale nonché pedagogia ed è luogo di frequenza della scuola per la maturità specializzata in lavoro sociale;
+3. una scuola media di commercio con maturità professionale.
+b) Viene promosso in modo particolare l'insegnamento nelle lingue cantonali tedesco, romancio e italiano. Al liceo devono essere proposti cicli di maturità bilingue nelle lingue cantonali conformemente alle disposizioni della Commissione
+svizzera di maturità (CSM).
+c) L'insegnamento immersivo con l'inglese può essere proposto esclusivamente
+nelle opzioni specifiche e nelle opzioni complementari.
+
+2. Membri della direzione scolastica
+a) I membri della direzione scolastica della SCG sono il rettore, il corettore nonché
+i prorettori.
+b) Il volume d'impiego, inclusa la quota destinata all'insegnamento, ammonta:
+1. per il rettore al 100 per cento;
+2. per il corettore al 100 per cento;
+3. per i prorettori in totale al 300 per cento.
+
+3. Griglia oraria e piano di studio
+a) La griglia oraria e il piano di studio della SCG di Coira costituiscono il riferimento per le griglie orarie e i piani di studio corrispondenti delle altre scuole
+medie superiori cantonali nonché delle scuole medie superiori private.
+
+1
+
+425.100-A1
+b) Presso il liceo, per lo svolgimento delle opzioni specifiche (senza lingue nazionali) nonché delle materie opzionali/facoltative di tutte le sezioni sono richiesti
+almeno dodici allievi iscritti per materia. Per lo svolgimento delle opzioni specifiche nelle lingue francese, italiano e romancio sono richiesti almeno sei allievi
+iscritti.
+c) Presso il liceo, per lo svolgimento delle opzioni complementari sono richiesti
+almeno 14 allievi iscritti per materia.
+
+4. Sgravio per insegnanti con compiti particolari
+a) Il rettore può concedere i seguenti sgravi:
+1. per l'allestimento dell'orario settimanale delle lezioni al massimo sette lezioni settimanali su base annua;
+2. per la direzione degli esami d'ammissione al massimo sei lezioni settimanali
+su base annua;
+3. per la direzione d'esercizio degli impianti sportivi al massimo sette lezioni
+settimanali su base annua.
+b) Ulteriori sgravi superiori a una lezione settimanale su base annua necessitano
+dell'approvazione dell'Ufficio.
+
+5. Adeguamenti del volume di lavoro
+a) Presso la SCG la designazione «adeguamenti del volume di lavoro» viene utilizzata esclusivamente per un volume di lavoro dell'anno scolastico corrente o di
+quello passato modificato a posteriori.
+b) La designazione «compiti particolari» si riferisce all'indennizzo per prestazioni
+nell'anno scolastico seguente.
+
+2
