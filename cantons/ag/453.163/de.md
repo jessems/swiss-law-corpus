@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207846/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Vorkurs Pädagogik (V Vorkurs Pädagogik)
-Vom 21. Mai 2003 (Stand 1. August 2021)
+Vom 21. Mai 2003 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) sowie die §§ 34
@@ -103,10 +103,13 @@ Kostentragung *
 1
 Die Studierenden haben für den gesamten Lehrgang ein Studiengeld von
 Fr. 1'000.– zu bezahlen. *
+1bis
+Bei einem Austritt während des Semesters werden Studiengeld und Schulgeld
+nicht zurückerstattet. *
 2
 …*
 3
-Die Kosten für die Lehrmittel tragen die Studierenden.
+Die Kosten für die Unterrichtsmaterialien tragen die Studierenden. *
 § 6*
 Ergänzendes Recht
 1
@@ -115,7 +118,7 @@ Hinsichtlich der Ferien und des Disziplinarverfahrens sind die entsprechenden Be
 § 7
 Aufhebung bisherigen Rechts
 1
-Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der Aargaui schen Maturitätsschule für Erwachsene vom 18. Februar 2003 2) wird aufgehoben.
+Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der Aargauischen Maturitätsschule für Erwachsene vom 18. Februar 2003 2) wird aufgehoben.
 § 8
 Publikation und Inkrafttreten
 1
@@ -177,6 +180,8 @@ Beschluss
 05.05.2021
 05.05.2021
 05.05.2021
+04.05.2022
+04.05.2022
 
 4
 
@@ -217,6 +222,8 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
 
 Element
 §1
@@ -255,6 +262,8 @@ Anhang 2
 § 4 Abs. 1bis
 § 4 Abs. 2
 Anhang 3
+§ 5 Abs. 1bis
+§ 5 Abs. 3
 
 Änderung
 totalrevidiert
@@ -293,6 +302,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 2006 S. 53
@@ -331,6 +342,8 @@ AGS Fundstelle
 2021/07-08
 2021/07-08
 2021/07-08
+2022/12-06
+2022/12-06
 
 453.163
 
@@ -365,8 +378,10 @@ Ingress
 §5
 § 5 Abs. 1
 § 5 Abs. 1
+§ 5 Abs. 1bis
 § 5 Abs. 2
 § 5 Abs. 2
+§ 5 Abs. 3
 §6
 § 6 Abs. 1
 Anhang 1
@@ -403,8 +418,10 @@ Beschluss
 03.05.2017
 21.01.2015
 03.05.2017
+04.05.2022
 21.01.2015
 03.05.2017
+04.05.2022
 05.07.2006
 15.05.2019
 15.05.2019
@@ -441,8 +458,10 @@ Inkrafttreten
 01.08.2017
 01.08.2015
 01.08.2017
+01.08.2022
 01.08.2015
 01.08.2017
+01.08.2022
 01.09.2006
 01.02.2020
 01.08.2019
@@ -479,8 +498,10 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
+geändert
 totalrevidiert
 geändert
 aufgehoben
@@ -517,8 +538,10 @@ AGS Fundstelle
 2017/5-21
 2015/2-03
 2017/5-21
+2022/12-06
 2015/2-03
 2017/5-21
+2022/12-06
 2006 S. 53
 2019/3-16
 2019/3-14
