@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "546"
 title: "Reglement des Departements für Gesundheitswissenschaften und Medizin der Universität Luzern"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/52317/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9851"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 des Departements für Gesundheitswissenschaften
 und Medizin der Universität Luzern
 (Departementsreglement)
-vom 13. März 2019 (Stand 1. August 2019)
+vom 13. März 2019 (Stand 1. August 2022)
 
 Das Departement für Gesundheitswissenschaften und Medizin der Universität Luzern,
 gestützt auf § 19a Absatz 2 des Statuts der Universität Luzern vom 12. Dezember 20011,
@@ -84,6 +84,8 @@ Angehörige
 Dem Departement gehören an:
 a.
 seine Professorinnen und Professoren,
+abis. * seine Professorinnen und Professoren für medizinische Wissenschaften,
+ater. * seine Titularprofessorinnen und Titularprofessoren,
 b.
 seine Privatdozentinnen und Privatdozenten,
 c.
@@ -105,9 +107,9 @@ a.
 hauptamtliche ordentliche und ausserordentliche Professorinnen und Professoren,
 b.
 hauptamtliche Assistenzprofessorinnen und Assistenzprofessoren,
-c.
-nebenamtliche Professorinnen und Professoren, ständige Gastprofessorinnen und
-Gastprofessoren, Privatdozentinnen und Privatdozenten und Lehr- und Forschungsbeauftragte,
+bbis. * Professorinnen und Professoren für medizinische Wissenschaften,
+c. * nebenamtliche Professorinnen und Professoren, Titularprofessorinnen und -professoren, ständige und nicht ständige Gastprofessorinnen und Gastprofessoren,
+Privatdozentinnen und Privatdozenten und Lehr- und Forschungsbeauftragte,
 d.
 wissenschaftliche Mitarbeiterinnen und Mitarbeiter,
 e.
@@ -124,19 +126,19 @@ Organe
 Organe des Departements sind:
 a.
 die Departementsversammlung,
-b.
-die Departementsleitung,
-c.
-die Fachbereiche und dazugehörende Kollegien,
-d.
-ständige und nichtständige Kommissionen,
 1
 
 Nr. 546
+b.
+c.
+d.
 e.
 
 3
 
+die Departementsleitung,
+die Fachbereiche und dazugehörende Kollegien,
+ständige und nichtständige Kommissionen,
 Zentren, Institute sowie gegebenenfalls weitere Organisationseinheiten.
 
 § 7
@@ -183,13 +185,10 @@ b.
 Schaffung, Umwandlung, Aufhebung und Umbenennung von Zentren, Instituten
 und anderen Organisationseinheiten,
 c.
-Berufung, Beförderung, Verstetigung und Entlassung von Professorinnen und Professoren,
+Berufung, Beförderung, Verstetigung und Entlassung von Professorinnen und
+Professoren,
 d.
 Erteilung und Entzug der Lehrbefugnis (Venia Legendi),
-e.
-Änderung dieses Reglements,
-f.
-Erlass und Änderung der Studien- und Prüfungsordnung sowie der Promotionsordnung,
 3
 
 SRL Nr. 40
@@ -198,11 +197,16 @@ SRL Nr. 40
 
 Nr. 546
 
-g.
-h.
+e.
+f.
 
+Änderung dieses Reglements,
+Erlass und Änderung der Studien- und Prüfungsordnung sowie der Promotionsordnung,
+g.
 Regelung der universitären Weiterbildungsangebote des Departements,
-Verleihung und Entzug von Honorar- und Titularprofessuren, ständigen Gastprofessuren und Seniorprofessuren.
+h. * Verleihung und Entzug von Professuren für medizinische Wissenschaften,
+Honorar- und Titularprofessuren, ständigen und nicht ständigen Gastprofessuren
+und Seniorprofessuren.
 3
 Die Departementsversammlung ist abschliessend, unter Einhaltung allfälliger Mitwirkungsrechte übergeordneter Organe, zuständig für:
 a.
@@ -257,9 +261,9 @@ Professuren des Departements gemäss § 5 Absatz 1a und b sowie aus von den Grup
 
 Nr. 546
 
-5
-
 § 12
+
+5
 
 Stimmrechte und Einsitz
 In der Departementsversammlung sind folgende Gruppierungen und Vertretungen
@@ -268,16 +272,13 @@ a.
 alle hauptamtlichen ordentlichen und ausserordentlichen Professorinnen und Professoren,
 b.
 alle hauptamtlichen Assistenzprofessorinnen und Assistenzprofessoren,
-c.
-vier Vertreterinnen oder Vertreter der nebenamtlichen Professorinnen und Professoren, ständigen Gastprofessorinnen und Gastprofessoren, Privatdozentinnen und
-Privatdozenten und Lehr- und Forschungsbeauftragten, davon zwei Vertreterinnen
-oder Vertreter des Fachbereichs Medizin und jeweils eine Vertreterin oder ein Vertreter der Fachbereiche Gesundheitswissenschaften und Gesundheitspolitik sowie
-Rehabilitation,
+c. * fünf Vertreterinnen oder Vertreter der nebenamtlichen Professorinnen und Professoren, Professorinnen und Professoren für medizinische Wissenschaften, Titularprofessorinnen und -professoren, ständigen und nicht ständigen Gastprofessorinnen und Gastprofessoren, Privatdozentinnen und Privatdozenten sowie Lehr- und
+Forschungsbeauftragten, davon drei Vertreterinnen und Vertreter des Fachbereichs Medizin, eine Vertreterin oder ein Vertreter des Fachbereichs Gesundheitswissenschaften und Gesundheitspolitik und eine Vertreterin oder ein Vertreter des
+Fachbereichs Rehabilitations- und Funktionsfähigkeitswissenschaften,
 d.
 eine Vertreterin oder ein Vertreter der wissenschaftlichen Mitarbeiterinnen und
 Mitarbeiter,
-e.
-zwei Vertreterinnen oder Vertreter der Studierenden mit einem Stimmrecht,
+e. * zwei Vertreterinnen oder Vertreter der Studierenden,
 f.
 eine Vertreterin oder ein Vertreter der administrativen und technischen Mitarbeiterinnen und Mitarbeiter.
 2
@@ -311,22 +312,22 @@ Stimmen. Enthaltungen werden nicht mitgezählt.
 1
 
 2
-3
 
 Die Departementsversammlung kann in dringlichen Fällen Zirkularbeschlüsse fassen.
-
-Für Anträge auf Berufung, Beförderung, Verstetigung und Entlassung von Professorinnen und Professoren bedarf es zusätzlich zur Mehrheit aller abgegebenen Stimmen der
-Zweidrittelmehrheit der Stimmen aller anwesenden hauptamtlichen ordentlichen und
-ausserordentlichen Professorinnen und Professoren.
 
 6
 
 Nr. 546
 
+3
+
+Für Anträge auf Berufung, Beförderung, Verstetigung und Entlassung von Professorinnen und Professoren bedarf es zusätzlich zur Mehrheit aller abgegebenen Stimmen der
+Zweidrittelmehrheit der Stimmen aller anwesenden hauptamtlichen ordentlichen und
+ausserordentlichen Professorinnen und Professoren.
 4
 
-Bei Abstimmungen über Promotionen und Habilitationen dürfen nur diejenigen Stimmberechtigten mitwirken, die den entsprechenden akademischen Grad (oder Äquivalenz)
-erreicht haben.
+Bei Abstimmungen über Promotionen und Habilitationen dürfen nur diejenigen
+Stimmberechtigten mitwirken, die den entsprechenden akademischen Grad (oder Äquivalenz) erreicht haben.
 5
 
 Abstimmungen erfolgen durch Handerheben, es sei denn, mindestens ein Mitglied verlangt geheime Abstimmung.
@@ -367,24 +368,24 @@ Die Departementsvorsteherin oder der Departementsvorsteher wird von der Rektorin
 oder dem Rektor für eine Amtsperiode von vier Jahren ernannt. Sollte in dieser Zeit das
 Departement zu einer Fakultät weiterentwickelt werden, übernimmt sie oder er das Amt
 der Gründungsdekanin oder des Gründungsdekans.
+
+Nr. 546
+
+7
+
 3
 
-In den Aufgaben- und Zuständigkeitsbereich der Departementsvorsteherin oder des Departementsvorstehers fallen insbesondere:
+In den Aufgaben- und Zuständigkeitsbereich der Departementsvorsteherin oder des
+Departementsvorstehers fallen insbesondere:
 a.
 Vorbereitung, Einberufung und Leitung von Sitzungen der Departementsversammlung,
 b.
 Anträge an die Departementsversammlung,
 c.
 Durchführung der Beschlüsse der Departementsversammlung,
-
-Nr. 546
-
-7
-
 d.
-e.
-
 Ernennung von Delegierten und Beauftragten des Departements,
+e.
 Evaluation und Berichterstattung zuhanden universitärer und nichtuniversitärer
 Gremien und Organisationen,
 f.
@@ -420,6 +421,10 @@ einer Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten ve
 
 Der stellvertretenden Departementsvorsteherin oder dem stellvertretenden Departementsvorsteher können durch die Departementsvorsteherin oder den Departementsvorsteher spezifische Zuständigkeiten zugewiesen werden.
 
+8
+
+Nr. 546
+
 § 18
 
 Fachbereichsleiterinnen oder Fachbereichsleiter
@@ -432,11 +437,6 @@ zwei Jahre. Wiederwahl ist möglich.
 2
 
 Die Fachbereichsleiterinnen oder Fachbereichsleiter vertreten die Interessen ihrer jeweiligen Fachbereiche in der Departementsleitung und sind gegenüber der Departementsvorsteherin oder dem Departementsvorsteher rechenschaftspflichtig.
-
-8
-
-Nr. 546
-
 3
 
 In den Aufgaben- und Zuständigkeitsbereich der Fachbereichsleiterinnen und Fachbereichsleiter fallen insbesondere:
@@ -483,6 +483,10 @@ Die Leiterin oder der Leiter des Studienzentrums stellt die Koordination und die
 Administration der Lehre des Departements sicher. Sie oder er ist der Departementsvorsteherin oder dem Departementsvorsteher direkt unterstellt.
 1
 
+Nr. 546
+
+9
+
 2
 
 Der Leiterin oder dem Leiter des Studienzentrums obliegen insbesondere:
@@ -497,10 +501,6 @@ d.
 die Mitwirkung beim Qualitätsmanagement des Departements,
 e.
 weitere von der Departementsvorsteherin oder dem Departementsvorsteher übertragene Aufgaben.
-
-Nr. 546
-
-9
 
 5 Fachbereiche
 § 21
@@ -543,6 +543,10 @@ Im Falle von Abstimmungen beschliessen Kommissionen jeweils mit einfacher Mehrhe
 
 Die Departementsversammlung weist den Kommissionen Aufgaben zu und nimmt Anträge und Tätigkeitsberichte entgegen. Sie kann für die Kommissionen Geschäftsordnungen erlassen.
 
+10
+
+Nr. 546
+
 § 23
 
 Studien- und Prüfungsausschuss
@@ -559,11 +563,7 @@ Vorsitzende oder einen Vorsitzenden.
 
 Dem Studien- und Prüfungsausschuss gehören neben der Vorsitzenden oder dem Vorsitzenden mindestens die Fachbereichsleiterinnen bzw. Fachbereichsleiter sowie die
 Leiterin oder der Leiter des Studienzentrums an.
-
-10
 4
-
-Nr. 546
 
 Er gibt sich ein Reglement, das der Genehmigung durch die Departementsversammlung unterliegt.
 
@@ -574,18 +574,53 @@ Nr. 546
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 4 Abs. 1, abis.
+§ 4 Abs. 1, ater.
+§ 5 Abs. 1, bbis.
+§ 5 Abs. 1, c.
+§ 9 Abs. 2, h.
+§ 12 Abs. 1, c.
+§ 12 Abs. 1, e.
 
 Beschlussdatum
 13.03.2019
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
 
 Inkrafttreten
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2019-016
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
 
 12
 
@@ -594,15 +629,50 @@ Nr. 546
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 13.03.2019
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
+30.06.2022
 
 Inkrafttreten
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Erlass
+§ 4 Abs. 1, abis.
+§ 4 Abs. 1, ater.
+§ 5 Abs. 1, bbis.
+§ 5 Abs. 1, c.
+§ 9 Abs. 2, h.
+§ 12 Abs. 1, c.
+§ 12 Abs. 1, e.
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2019-016
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
+G 2022-042
