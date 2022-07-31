@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Ordinanza del Consiglio delle scuole universitarie del 28 maggio 2015 per l'accreditamento nel settore universitario svizzero (Ordinanza per l'accreditamento LPSU)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220101-it-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220801-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 Ordinanza del Consiglio delle scuole universitarie<br>per l’accreditamento nel settore universitario
 
-(Ordinanza per l’accreditamento LPSU)**[^1]**
+(Ordinanza per l’accreditamento LPSU)[^1]
 
-del 28 maggio 2015 (Stato 1° gennaio 2022)
+del 28 maggio 2015 (Stato 1° agosto 2022)
 
 Il Consiglio delle scuole universitarie,
 
-visto l’articolo 30 capoverso 2 della legge del 30 settembre 2011[^2] sulla promozione<br>e sul coordinamento del settore universitario svizzero (LPSU);<br>visto l’articolo 2 capoverso 2 lettera b numero 1 della Convenzione <br>del 26 febbraio 2015[^3] tra la Confederazione e i Cantoni sulla cooperazione <br>nel settore universitario,
+visto l’articolo 30 capoverso 2 della legge del 30 settembre 2011[^2] sulla promozione <br>e sul coordinamento del settore universitario svizzero (LPSU); <br>visto l’articolo 2 capoverso 2 lettera b numero 1 della Convenzione <br>del 26 febbraio 2015[^3] tra la Confederazione e i Cantoni sulla cooperazione <br>nel settore universitario,
 
-ordina:*[^4]*
+ordina:[^4]
 
 # Sezione 1: Disposizioni generali
 
@@ -31,7 +31,7 @@ La presente ordinanza[^5] specifica le condizioni per l’accreditamento istituz
 
 - a. le condizioni di ammissione alla procedura di accreditamento;
 - b. le condizioni per l’accreditamento istituzionale e l’accreditamento di programmi, nonché gli effetti dell’accreditamento istituzionale;
-- c.[^6] la procedura dell’accreditamento iniziale;
+- c.[^6] la procedura dell’accreditamento iniziale e del primo rinnovo dell’accreditamento;
 - d. gli standard di qualità da applicare nelle procedure.
 
 ###### Art. 2 Programmi di studio
@@ -122,11 +122,11 @@ I programmi di studio di scuole universitarie o di altri istituti accademici acc
 
 <sup>3</sup> Se un’alta scuola pedagogica è integrata in una scuola universitaria professionale, quest’ultima acquisisce il diritto alla denominazione per l’alta scuola pedagogica nell’ambito dell’accreditamento istituzionale della scuola universitaria professionale.
 
-# Sezione 5: Procedura di accreditamento iniziale[^14]
+# Sezione 5: Procedura dell’accreditamento iniziale e del primo rinnovo dell’accreditamento[^14]
 
 ###### Art. 8a[^15]
 
-Le disposizioni di questa sezione disciplinano la procedura dell’accreditamento iniziale.
+Le disposizioni di questa sezione disciplinano la procedura dell’accreditamento iniziale e del primo rinnovo dell’accreditamento.
 
 ###### Art. 9 Disposizioni generali
 
@@ -360,7 +360,7 @@ Allegato 2
 [^3]: RS 414.205
 [^4]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
 [^5]: Nuova espr. giusta il n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375). Di detta mod. é tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
+[^6]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 19 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 342).
 [^7]: ECTS = European Credit Transfer System
 [^8]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
 [^9]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
@@ -368,14 +368,14 @@ Allegato 2
 [^11]: [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18, 2011 5871, 2012 3655 n. 10. RU 2014 4103 all. n. I 1]
 [^12]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11. RU 2014 4103 all. n. I 2]
 [^13]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
-[^14]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
-[^15]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
+[^14]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 19 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 342).
+[^15]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017 (RU 2017 7375). Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 19 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 342).
 [^16]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
 [^17]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
 [^18]: RS 172.021
 [^19]: Abrogato dal n. I dell’O del Consiglio delle scuole universitarie del 25 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 788).
 [^20]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
 [^21]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
-[^22]: [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18, 2011 5871, 2012 3655 n. 10. RU 2014 4103 all. n. I 1]
+[^22]: [RU 2000 948; 2003 187 all. n. II; 2004 201; 2007 5779 n. II; 2008 307, 3437 n. II 1; 2011 587; 2012 3655 n. 10. RU 2014 4103 all. n. I 1]
 [^23]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11. RU 2014 4103 all. n. I 2]
 [^24]: RS 811.11
