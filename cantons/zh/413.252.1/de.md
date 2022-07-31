@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.1"
 title: "Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.252.1-074.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/413.252.1-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21849"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -112,7 +112,7 @@ Die Leistungen in den für die Maturität massgeblichen Fächern werden mit ganz
 
 <sup>1</sup> Die Maturitätsnoten setzen sich aus den Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
-<sup>2</sup> Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in denen das Fach erteilt wurde.[^3]
+<sup>2</sup> Erfahrungsnote: In allen Maturitätsfächern wird eine Erfahrungsnote gebildet. Die Erfahrungsnote ist das ungerundete Mittel der Noten der letzten beiden Semester, in denen das Fach unterrichtet wurde. Wird ein Fach in beiden Semestern des zweitletzten oder in beiden Semestern des letzten Schuljahres vor der Maturität unterrichtet, ist die Erfahrungsnote die Note aus dem entsprechenden Jahreszeugnis.[^6]
 
 <sup>3</sup> Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 
@@ -179,7 +179,7 @@ Der Maturitätsausweis kann ausser den Noten für die massgebenden Fächer und f
 
 ###### § 21[^4] Rekurs
 
-Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^6] des Kantons Zürich.
+Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^7] des Kantons Zürich.
 
 # H. Schlussbestimmungen[^4]
 
@@ -193,9 +193,10 @@ Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2011/2012 (22. Augu
 
 <sup>2</sup> Für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich gilt im Schuljahr 2011/2012 weiterhin das Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich in der Fassung vom 10. März 1998 . Im Schuljahr 2012/ 2013 gilt letztere Fassung mit den in Abs. 1 genannten Ausnahmen für Schülerinnen und Schüler, die 2012/2013 nach nicht bestandener Maturitätsprüfung das letzte Schuljahr wiederholen.
 
-[^1]: OS 5 4, 560.
+[^1]: OS 54, 560.
 [^2]: Vom Erziehungsrat erlassen.
 [^3]: Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 315; ABl 2011, 631). In Kraft seit 22. August 2011.
 [^4]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 451). In Kraft seit 18. August 2008.
-[^5]: Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME): –§ 2: an der KME am Ende des letzten Semesters der Ausbildung. –§ 5 Abs. 2: an der KME statt Geschichte, Geographie oder Wirtschaft und Recht auch die Ergänzungsfächer Philosophie und Anwendungen der Mathematik. –§ 19 lit. e: an der KME ohne Sport. –§ 22 Abs. 2: an der KME Reglement für die Maturitätsprüfungen an der Lehramtsabteilung der KME vom 10. August 1982.
-[^6]: LS 175.2.
+[^5]: Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME): – § 2: an der KME am Ende des letzten Semesters der Ausbildung. –§ 5 Abs. 2: an der KME statt Geschichte, Geographie oder Wirtschaft und Recht auch die Ergänzungsfächer Philosophie und Anwendungen der Mathematik. – § 19 lit. e: an der KME ohne Sport. – § 22 Abs. 2: an der KME Reglement für die Maturitätsprüfungen an der Lehramtsabteilung der KME vom 10. August 1982.
+[^6]: Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 282; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^7]: LS 175.2.
