@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189608/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. August 2020)
+vom 16. Dezember 2008 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37, 61a Absatz 4 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 19991,
@@ -203,7 +203,7 @@ Der Gemeinderat legt auf Antrag der Bildungskommission die Schulkreise für die 
 
 Wohnort
 
-Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 19992
+Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999 2
 gilt der Aufenthaltsort der Lernenden.
 1
 
@@ -268,9 +268,9 @@ Nr. 405
 
 g. *
 
-im Fach Textiles und Technisches Gestalten ab der 3. Klasse der Primarschule und
-im Fach Wirtschaft, Arbeit, Haushalt in der 2. Klasse der Sekundarschule sowie
-im Wahlpflichtfach Wirtschaft, Arbeit, Haushalt in der 3. Klasse der Sekundarschule mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
+im Fach Textiles und Technisches Gestalten ab der 3. Klasse der Primarschule
+und im Fach Wirtschaft, Arbeit, Haushalt in der 2. Klasse der Sekundarschule sowie im Wahlpflichtfach Wirtschaft, Arbeit, Haushalt in der 3. Klasse der Sekundarschule mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C
+mindestens 6 und höchstens 12 Lernende.
 2
 Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 20073.
 3
@@ -362,7 +362,8 @@ Dispensationen vom Fremdsprachenunterricht werden nur für eine Fremdsprache und
 frühestens ab der 5. Klasse der Primarschule bewilligt. *
 2
 
-Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die
+Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für
+längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die
 Schulleitung zuständig. Die Bildungskommission erlässt Richtlinien. *
 
 § 11
@@ -447,9 +448,9 @@ Nr. 405
 § 14a *
 
 Frühe Sprachförderung
-In Gemeinden mit Angeboten der frühen Sprachförderung kann die Schulleitung für
-Kinder mit unzureichenden Deutschkenntnissen im Hinblick auf den obligatorischen
-Kindergarteneintritt den Besuch eines Angebots der frühen Sprachförderung verfügen.
+Die Schulleitung kann für Kinder mit unzureichenden Deutschkenntnissen im Hinblick
+auf den obligatorischen Kindergarteneintritt den Besuch eines Angebots der frühen
+Sprachförderung verfügen. *
 1
 
 2
@@ -458,8 +459,8 @@ Die Dienststelle Volksschulbildung stellt ein Instrument zur Sprachstandserhebun
 Verfügung.
 3
 
-Die Gemeinden können von den Erziehungsberechtigten einen einkommensabhängigen
-Beitrag verlangen, der höchstens die Hälfte der Kosten deckt.
+Die Gemeinde kann von den Erziehungsberechtigten einen einkommensabhängigen
+Beitrag verlangen, der höchstens die Hälfte der Kosten deckt. *
 
 3 Private Anbieterinnen
 § 15
@@ -588,8 +589,7 @@ Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Bildu
 
 Die Trägerschaft oder die Leitung von Privatschulen sowie Privatunterricht erteilende
 Personen, die gegen die in der Betriebsbewilligung enthaltenen Bedingungen verstossen
-oder Anordnungen der zuständigen Behörden nicht befolgen, können vom Bildungs- und
-Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden.
+oder Anordnungen der zuständigen Behörden nicht befolgen, können vom Bildungsund Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden.
 
 5 Lehrpersonen
 § 22
@@ -622,10 +622,9 @@ Nr. 405
 
 11
 
-§ 22b *
+§ 22b * Finanzierung
 1
 
-Finanzierung
 Der Kanton und die Gemeinden finanzieren die Weiterbildung je zur Hälfte. *
 
 2
@@ -665,19 +664,21 @@ dem luzernischen Schuldienst ausscheiden.
 6 Qualitätsmanagement
 § 23a *
 
-Elemente des Qualitätsmanagements
-Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, Leistungsmessungen, interne Evaluation sowie Weiterbildung. *
+Qualitätskonzept *
+Die Schule erstellt unter Berücksichtigung der kommunalen Rahmenbedingungen ein
+Qualitätskonzept auf der Grundlage des Qualitätskreislaufs und des kantonalen Orientierungsrahmens Schulqualität. *
 1
 
 2
 
-Die Dienststelle Volksschulbildung kann für die einzelnen Elemente Mindeststandards
-festlegen.
+Die Dienststelle Volksschulbildung bestimmt die einzelnen Methoden und Instrumente
+und kann für diese Mindeststandards festlegen. *
 
 § 24
 
 Interne Evaluation
-Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Bildungskommission genehmigten mehrjährigen Planung durch. *
+Die Schulleitung verantwortet die interne Evaluation im Rahmen des vom Gemeinderat
+genehmigten Leistungsauftrags. *
 1
 
 2
@@ -691,7 +692,7 @@ Nr. 405
 
 3
 
-Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Bildungskommission festgehalten. *
+Die Ergebnisse der internen Evaluation werden in einem Bericht an die Bildungskommission festgehalten. Die Schulleitung setzt die Massnahmen aus der internen Evaluation um. *
 
 § 25
 
@@ -725,7 +726,8 @@ Bei den Besoldungen der Lehrpersonen dürfen nur die Kosten berücksichtigt werd
 b.
 Für Bereiche mit kantonalen Vorgaben, namentlich die Schulleitungspensen, dürfen nur die Kosten für Aufwände im vorgegebenen Umfang berücksichtigt werden.
 c.
-Für Bereiche mit kantonalen Mindestvorgaben, namentlich die Integrative Förderung, dürfen nur die Kosten für Aufwände bis maximal fünf Prozent über der Mindestvorgabe berücksichtigt werden.
+Für Bereiche mit kantonalen Mindestvorgaben, namentlich die Integrative Förderung, dürfen nur die Kosten für Aufwände bis maximal fünf Prozent über der
+Mindestvorgabe berücksichtigt werden.
 d.
 Bei den Kosten für Schulbauten ist ein pauschaler Abzug von zehn Prozent für
 nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage
@@ -813,9 +815,9 @@ und sollen durchschnittlich einen Viertel der Kosten decken.
 
 Nr. 405
 
-§ 28b *
+§ 28b * Beiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender
+1
 
-Beiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender
 Der Kanton leistet Schulen mit einem Anteil von mehr als 35 Prozent fremdsprachigen
 Lernenden pro Schuljahr (Stichtag 1. September) folgende Zusatzbeiträge:
 a.
@@ -824,7 +826,6 @@ b.
 Schulen mit 100 bis 250 Lernenden: 70 000 Franken,
 c.
 Schulen mit mehr als 250 Lernenden: 100 000 Franken.
-1
 
 § 29 *
 
@@ -846,9 +847,9 @@ Die Dienststelle Volksschulbildung erstellt jährlich die definitive Kostenabrec
 Ein allfälliger Überschuss oder ein Fehlbetrag wird bei der nächsten Rechnungstellung
 berücksichtigt.
 
-§ 29b *
+§ 29b * Ausgleichzahlungen der Gemeinden
+1
 
-Ausgleichzahlungen der Gemeinden
 Die Gemeinden leisten dem Kanton pro Klasse, welche die Vorgaben der Klassengrössen gemäss § 7 unterschreitet, folgende Ausgleichszahlung:
 a.
 Kindergarten und Basisstufe: 3750 Franken pro Semester,
@@ -859,7 +860,6 @@ Sekundarschule: 12 500 Franken pro Schuljahr.
 2
 Für die Berechnung der Zahlung ist die Anzahl Lernender am 1. September des Schuljahres massgebend. Werden die Mindestvorgaben im Kindergarten und in der Basisstufe
 im zweiten Semester erfüllt, ist für dieses Semester keine Zahlung zu leisten.
-1
 
 § 30
 1
@@ -902,20 +902,16 @@ Rechtsmittel
 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege4 schriftlich und begründet Beschwerde geführt werden.
 1
 
-§ 33
+§ 33 *
 
-Übergangsbestimmungen *
-§ 28 findet Anwendung, sobald die Gemeinden die schul- und familienergänzenden Tagesstrukturen gemäss den §§ 36 und 67 Absatz 4 des Volksschulbildungsgesetzes eingeführt haben.
+…*
+
+§ 33a *
+
+Übergangsbestimmung zur Änderung vom 4. Januar 2022
+§ 14a dieser Verordnung bleibt für eine Gemeinde so lange in der Fassung vom 1. August 2020 anwendbar, als sie die frühe Sprachförderung nicht eingeführt hat, längstens
+jedoch bis zum 31. Juli 2024.
 1
-
-2
-
-Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang
-2012/2013. *
-3
-
-Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den
-zweijährigen Kindergarten eingeführt hat. *
 
 § 34
 
@@ -990,6 +986,8 @@ Ingress
 § 12 Abs. 2
 § 12 Abs. 3
 § 14a
+§ 14a Abs. 1
+§ 14a Abs. 3
 § 18 Abs. 3
 § 21 Abs. 1
 § 21 Abs. 1
@@ -999,8 +997,6 @@ Ingress
 § 22b Abs. 2
 § 22b Abs. 3
 § 22c
-§ 22c Abs. 1
-§ 23
 
 Beschlussdatum
 16.12.2008
@@ -1052,6 +1048,8 @@ Beschlussdatum
 24.05.2011
 24.05.2016
 24.05.2016
+04.01.2022
+04.01.2022
 04.12.2012
 24.05.2011
 24.05.2016
@@ -1061,8 +1059,6 @@ Beschlussdatum
 17.09.2019
 17.09.2019
 14.02.2017
-17.09.2019
-24.05.2016
 
 Inkrafttreten
 01.01.2009
@@ -1114,6 +1110,8 @@ Inkrafttreten
 01.08.2011
 01.08.2016
 01.08.2016
+01.08.2022
+01.08.2022
 01.01.2013
 01.08.2011
 01.08.2016
@@ -1123,8 +1121,6 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.08.2017
-01.01.2020
-01.08.2016
 
 Änderung
 Erstfassung
@@ -1179,14 +1175,14 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 aufgehoben
 aufgehoben
 eingefügt
-geändert
-aufgehoben
 
 Fundstelle G
 G 2008 478
@@ -1238,6 +1234,8 @@ G 2016 83
 G 2011 162
 G 2016 83
 G 2016 83
+G 2022-003
+G 2022-003
 G 2012 353
 G 2011 162
 G 2016 83
@@ -1247,14 +1245,19 @@ G 2019-041
 G 2019-041
 G 2019-041
 G 2017-037
-G 2019-041
-G 2016 83
 
 Nr. 405
 Element
+§ 22c Abs. 1
+§ 23
+§ 23a
 § 23a
 § 23a Abs. 1
+§ 23a Abs. 1
+§ 23a Abs. 2
 § 24 Abs. 1
+§ 24 Abs. 1
+§ 24 Abs. 3
 § 24 Abs. 3
 § 25 Abs. 1
 § 25 Abs. 1
@@ -1278,15 +1281,24 @@ Element
 § 30 Abs. 2
 § 31
 § 33
+§ 33
 § 33 Abs. 2
 § 33 Abs. 3
+§ 33a
 
 17
 Beschlussdatum
+17.09.2019
+24.05.2016
 29.09.2009
+04.01.2022
 11.06.2019
+04.01.2022
+04.01.2022
 24.05.2016
+04.01.2022
 24.05.2016
+04.01.2022
 05.03.2013
 11.06.2019
 05.03.2013
@@ -1309,14 +1321,23 @@ Beschlussdatum
 05.03.2013
 06.01.2015
 24.05.2011
+04.01.2022
 24.05.2011
 24.05.2011
+04.01.2022
 
 Inkrafttreten
+01.01.2020
+01.08.2016
 01.01.2010
+01.08.2022
 01.08.2019
+01.08.2022
+01.08.2022
 01.08.2016
+01.08.2022
 01.08.2016
+01.08.2022
 01.04.2013
 01.08.2019
 01.04.2013
@@ -1339,11 +1360,20 @@ Inkrafttreten
 01.04.2013
 01.01.2015
 01.08.2011
+01.08.2022
 01.08.2011
 01.08.2011
+01.08.2022
 
 Änderung
+geändert
+aufgehoben
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1369,14 +1399,23 @@ eingefügt
 geändert
 geändert
 Titel geändert
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 
 Fundstelle G
+G 2019-041
+G 2016 83
 G 2009 283
+G 2022-003
 G 2019-021
+G 2022-003
+G 2022-003
 G 2016 83
+G 2022-003
 G 2016 83
+G 2022-003
 G 2013 59
 G 2019-021
 G 2013 59
@@ -1399,8 +1438,10 @@ G 2019-041
 G 2013 59
 G 2015 20
 G 2011 162
+G 2022-003
 G 2011 162
 G 2011 162
+G 2022-003
 
 18
 
@@ -1747,6 +1788,15 @@ Beschlussdatum
 07.04.2020
 07.04.2020
 07.04.2020
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
 
 19
 Inkrafttreten
@@ -1778,6 +1828,15 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 § 7 Abs. 3, a.
@@ -1808,6 +1867,15 @@ Ingress
 § 3d Abs. 2
 § 3d Abs. 2bis
 § 3d Abs. 3
+§ 14a Abs. 1
+§ 14a Abs. 3
+§ 23a
+§ 23a Abs. 1
+§ 23a Abs. 2
+§ 24 Abs. 1
+§ 24 Abs. 3
+§ 33
+§ 33a
 
 Änderung
 eingefügt
@@ -1838,6 +1906,15 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 Fundstelle G
 G 2018-029
@@ -1868,3 +1945,12 @@ G 2020-029
 G 2020-029
 G 2020-029
 G 2020-029
+G 2022-003
+G 2022-003
+G 2022-003
+G 2022-003
+G 2022-003
+G 2022-003
+G 2022-003
+G 2022-003
+G 2022-003
