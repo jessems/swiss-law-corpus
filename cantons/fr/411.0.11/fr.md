@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219644/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
 
 411.0.11
 Règlement de la loi sur la scolarité obligatoire (RLS)
-du 19.04.2016 (version entrée en vigueur le 01.07.2022)
+du 19.04.2016 (version entrée en vigueur le 01.08.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -35,9 +35,8 @@ Début de la scolarité obligatoire (art. 6 al. 1 LS)
 Les communes établissent chaque année la liste des enfants domiciliés sur
 leur territoire devant commencer l'école obligatoire et en informent les parents concernés jusqu'au 31 janvier.
 2
-A la rentrée scolaire, le ou la responsable d'établissement primaire s'assure
-que l'obligation scolaire est respectée sur la base des informations fournies
-par les communes.
+A la rentrée scolaire, la direction d'établissement s'assure que l'obligation
+scolaire est respectée sur la base des informations fournies par les communes.
 1
 
 Art. 2
@@ -47,8 +46,7 @@ Les parents peuvent adresser par écrit, jusqu'au 30 mars, une demande à
 l'inspecteur ou à l'inspectrice scolaire afin de reporter l'âge d'entrée de leur
 enfant à l'école.
 2
-L'inspecteur ou l'inspectrice scolaire s'entretient avec les parents avant d'accorder par écrit la dérogation, dont une copie est adressée au ou à la respon sable d'établissement et à la commune de domicile ou de résidence habituelle
-de l'enfant.
+L'inspecteur ou l'inspectrice scolaire s'entretient avec les parents avant d'accorder par écrit la dérogation, dont une copie est adressée à la direction d'établissement et à la commune de domicile ou de résidence habituelle de l'enfant.
 
 1
 
@@ -146,7 +144,6 @@ Conformément aux conventions intercantonales, la Direction peut, pour de
 justes motifs, autoriser la fréquentation d'un établissement situé dans un autre
 canton et émettre une garantie de prise en charge pour les contributions aux
 écolages demandées.
-
 3
 
 411.0.11
@@ -314,8 +311,9 @@ e) coordonner les activités du Réseau fribourgeois d'écoles en santé.
 Art. 21
 Premier cycle (art. 8 al. 2 LS)
 1
-La ou les communes d'un cercle scolaire, sur la proposition du ou de la res ponsable d'établissement primaire, peuvent décider de réunir les élèves du
-premier cycle (1–4H) dans une même classe dans la mesure où:
+La ou les communes d'un cercle scolaire, sur la proposition de la direction
+d'établissement, peuvent décider de réunir les élèves du premier cycle (1–4H)
+dans une même classe dans la mesure où:
 a) un nombre suffisant d'élèves fréquentera l'enseignement commun sur
 une période prolongée;
 b) des locaux appropriés sont disponibles;
@@ -648,6 +646,25 @@ des élèves.
 
 Scolarité obligatoire – R
 
+Art. 36a Jours joker (art. 21 al.2 LS)
+1
+Les jours joker ne peuvent pas être utilisés le premier jour d'école de l'année
+scolaire, lors des activités scolaires définies à l'article 33 et durant les jours de
+tests de référence cantonale, intercantonale ou internationale.
+2
+En début d'année scolaire, la direction d'établissement peut déterminer
+d'autres occasions particulières où un jour joker ne peut pas être pris.
+3
+Les jours joker peuvent être cumulés. Les jours joker non utilisés ne
+peuvent pas être reportés à l'année scolaire suivante.
+4
+En cas d'absences non justifiées d'un ou d'une élève, la direction d'établissement peut restreindre ou refuser l'utilisation des jours joker.
+5
+Les parents informent l'établissement de la prise d'un jour joker au moins
+une semaine à l'avance.
+6
+Les parents sont responsables des congés qu'ils sollicitent pour leurs enfants
+et assument le suivi des programmes. A la demande de l'école, les élèves rattrapent la matière et les évaluations manquées.
 Art. 37
 Congé à un ou une élève (art. 21 LS) – Principes
 1
@@ -660,7 +677,7 @@ activement;
 d) à l'école du cycle d'orientation, un stage, un examen ou un autre événement relevant de l'orientation professionnelle s'il ne peut être effectué
 en dehors du temps scolaire.
 2
-Sous réserve d'un motif cité à l'alinéa 1, il n'est pas accordé de congé immédiatement avant ou après les vacances scolaires ou un jour férié.
+…
 Art. 38
 Congé à un ou une élève (art. 21 LS) – Procédure
 1
@@ -670,30 +687,29 @@ motivée, le cas échéant, avec une pièce justificative, et signée des parent
 2
 La demande indique combien d'enfants sont concernés et leur année de scolarité. Dans le cas d'enfants scolarisés à l'école primaire et à l'école du cycle
 d'orientation, une décision commune des directions d'établissement est exigée.
-3
-La décision est communiquée aux parents par écrit.
-4
-Les parents sont responsables des congés qu'ils sollicitent pour leurs enfants
-et assument le suivi des programmes. A la demande de l'école, les élèves rattrapent la matière et les évaluations manquées. Si le congé interfère avec une
-période d'examens officiels, des mesures spécifiques doivent être prises.
-5
-Les directions d'établissement sont compétentes pour décider des congés
-jusqu'à quatre semaines ou vingt jours par année scolaire. Au-delà, la Direction est compétente.
-Art. 38a Fréquentation temporaire d'une école à l'étranger
-1
-La fréquentation temporaire d'une école à l'étranger est reconnue par la Direction si:
-a) sa durée est d'au moins un semestre scolaire entier;
-b) la formation dispensée permet l'atteinte des objectifs fixés par les plans
-d'études en vigueur;
 14
 
 411.0.11
 
 Scolarité obligatoire – R
 
-c)
+La décision est communiquée aux parents par écrit.
+Les parents sont responsables des congés qu'ils sollicitent pour leurs enfants
+et assument le suivi des programmes. A la demande de l'école, les élèves rattrapent la matière et les évaluations manquées. Si le congé interfère avec une
+période d'examens officiels, des mesures spécifiques doivent être prises.
+5
+Les directions d'établissement sont compétentes pour décider des congés
+jusqu'à quatre semaines ou vingt jours par année scolaire. Au-delà, la Direction est compétente.
+3
+4
 
-une attestation sur la fréquentation régulière des cours et un bulletin
+Art. 38a Fréquentation temporaire d'une école à l'étranger
+1
+La fréquentation temporaire d'une école à l'étranger est reconnue par la Direction si:
+a) sa durée est d'au moins un semestre scolaire entier;
+b) la formation dispensée permet l'atteinte des objectifs fixés par les plans
+d'études en vigueur;
+c) une attestation sur la fréquentation régulière des cours et un bulletin
 scolaire sont fournis au retour.
 2
 Des semestres partiels ne sont pas reconnus.
@@ -717,13 +733,21 @@ d'absences répétées.
 La demande de dispense d'un cours particulier ou d'une activité scolaire est
 accompagnée d'un certificat médical si elle est motivée par des raisons de
 santé.
-5
+
+15
+
+411.0.11
+
+Scolarité obligatoire – R
+
 D'autres justifications écrites peuvent être exigées lors d'absences dues à
 d'autres motifs.
 6
 A la demande de l'école, les élèves rattrapent la matière et les évaluations
 manquées. Si l'absence a interféré avec une période d'examens officiels, des
 mesures spécifiques doivent être prises.
+5
+
 Art. 39a Absences répétées ou de longue durée
 1
 Lorsque les absences d'un ou d'une élève, indépendamment du motif, sont si
@@ -734,13 +758,6 @@ décider de ne pas valider l'année scolaire, laquelle n'est pas comptabilisée.
 2
 Cette mesure ne peut être décidée qu'une seule fois au cours de la scolarité
 obligatoire.
-
-15
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 40
 Absences imputables aux parents (art. 32 LS)
 1
@@ -764,13 +781,21 @@ religieuses reconnues.
 2
 A la demande des autorités ecclésiastiques compétentes, la direction d'établissement accorde aux élèves qui souhaitent se préparer aux actes cultuels
 importants jusqu'à deux jours de congé par acte, choisis d'un commun accord.
-3
+
+16
+
+411.0.11
+
+Scolarité obligatoire – R
+
 La déclaration écrite des parents selon laquelle leur enfant ne suivra pas le
 cours d'enseignement religieux confessionnel est adressée, avant le début de
 l'année scolaire, à la direction d'établissement. Les élèves âgés de 16 ans révolus peuvent agir par eux-mêmes.
 4
 Les élèves dispensés restent sous la responsabilité et la surveillance de
 l'école.
+3
+
 Art. 43
 Projets pédagogiques (art. 24 LS)
 1
@@ -782,19 +807,11 @@ Le projet est soumis au ou à la supérieur-e hiérarchique du concepteur ou de
 la conceptrice, avec l'indication des buts, des intervenants et intervenantes,
 des moyens nécessaires, de la durée, des effets attendus, des modalités d'évaluation et de communication. Sa mise en œuvre ne peut se faire qu'une fois
 l'autorisation délivrée par le ou la supérieur-e hiérarchique.
-
-16
-
-411.0.11
-
-Scolarité obligatoire – R
-
+3
 Le conseil des parents et/ou les parents sont informés des projets mis en
 œuvre.
 4
 Les communes sont consultées au préalable lorsque le projet touche à l'organisation et au fonctionnement de leur cercle scolaire.
-3
-
 Art. 44
 
 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire
@@ -840,6 +857,14 @@ de 131 à 151 élèves
 de 152 à 172 élèves
 
 8 classes
+17
+
+411.0.11
+
+Scolarité obligatoire – R
+Nombre d'élèves
+
+Nombre de classes
 
 de 173 à 193 élèves
 
@@ -876,15 +901,6 @@ de 14 à 26 élèves
 de 27 à 45 élèves
 
 2 classes
-
-17
-
-411.0.11
-
-Scolarité obligatoire – R
-Nombre d'élèves
-
-Nombre de classes
 
 de 46 à 65 élèves
 
@@ -957,6 +973,14 @@ de 381 à 401 élèves
 de 402 à 422 élèves
 
 20 classes
+18
+
+411.0.11
+
+Scolarité obligatoire – R
+Nombre d'élèves
+
+Nombre de classes
 
 de 423 à 443 élèves
 
@@ -1018,15 +1042,6 @@ de 717 à 737 élèves
 
 35 classes
 
-18
-
-411.0.11
-
-Scolarité obligatoire – R
-Nombre d'élèves
-
-Nombre de classes
-
 de 738 à 758 élèves
 
 36 classes
@@ -1072,6 +1087,14 @@ de 6 à 11 élèves
 de 12 à 22 élèves
 
 2 classes
+19
+
+411.0.11
+
+Scolarité obligatoire – R
+Nombre d'élèves
+
+Nombre de classes
 
 ...
 
@@ -1092,24 +1115,17 @@ L'avis de la commission doit parvenir à la Direction le 10 juin au plus tard.
 4
 Si les objectifs fixés par le Conseil d'Etat ne peuvent être raisonnablement
 atteints, la Direction en informe le Conseil d'Etat.
-
-19
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 47
 
 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire
 d) Répartition des classes primaires
 1
-Le ou la responsable d'établissement primaire répartit les classes par année
-d'enseignement en fonction du nombre de classes attribué au cercle scolaire
-ou à l'établissement. Il ou elle répartit également les élèves dans les classes et
-les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
+La direction d'établissement répartit les classes par année d'enseignement en
+fonction du nombre de classes attribué au cercle scolaire ou à l'établissement.
+Elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
 2
-Les classes sont attribuées aux enseignants et enseignantes par le ou la responsable d'établissement primaire.
+Les classes sont attribuées aux enseignants et enseignantes par la direction
+d'établissement.
 Art. 48
 
 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation
@@ -1134,6 +1150,12 @@ de 59 à 87 élèves
 3 classes
 
 ...
+
+20
+
+411.0.11
+
+Scolarité obligatoire – R
 
 Une classe générale doit comprendre au minimum 14 élèves et au maximum
 27 élèves. Le nombre de classes est déterminé comme il suit:
@@ -1179,12 +1201,6 @@ de 43 à 63 élèves
 
 ...
 
-20
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Une classe de soutien, au sens de l'article 86 al. 3, doit comprendre au minimum 6 élèves et au maximum 11 élèves. Le nombre de classes est déterminé
 comme il suit:
 4
@@ -1215,18 +1231,25 @@ b) Cours à option et cours facultatifs à l'école du cycle d'orientation
 Un cours à option ou un cours facultatif doit comprendre au moins 8 élèves.
 2
 Lorsque des circonstances particulières le justifient, la Direction peut déroger à cette limite.
+
+21
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 50
 
 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation
 c) Répartition des classes du cycle d'orientation
 1
-Le directeur ou la directrice répartit les classes par année d'enseignement en
-fonction du nombre de classes attribué à l'établissement. Il ou elle répartit
-également les élèves dans les classes et les classes dans les locaux scolaires.
-Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
+La direction d'établissement répartit les classes par année d'enseignement en
+fonction du nombre de classes attribué à l'établissement. Elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces
+répartitions sont soumises pour approbation aux communes et à l'inspecteur
+ou à l'inspectrice scolaire.
 2
-Les classes sont attribuées aux enseignants et enseignantes par le directeur
-ou la directrice.
+Les classes sont attribuées aux enseignants et enseignantes par la direction
+d'établissement.
 Art. 51
 Enseignement par demi-classe
 1
@@ -1235,13 +1258,6 @@ pour l'enseignement des activités créatrices et de l'économie familiale dès 
 élèves.
 2
 …
-
-21
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 52
 Rôle des communes
 1
@@ -1269,7 +1285,15 @@ a) lorsqu'elle compte un nombre particulièrement élevé d'élèves présentant
 des besoins scolaires particuliers;
 b) lorsque sa fermeture imposerait un transport d'élèves trop long ou trop
 coûteux;
-c) à l'école primaire, lorsque sa fermeture impliquerait la création de
+22
+
+411.0.11
+
+Scolarité obligatoire – R
+
+c)
+
+à l'école primaire, lorsque sa fermeture impliquerait la création de
 classes à plus de deux années successives;
 d) à l'école du cycle d'orientation, lorsqu'elle est la seule de ce type.
 2
@@ -1288,13 +1312,6 @@ d'information peuvent faire le lien entre l'école et les parents.
 Les parents sont également informés du déroulement de la scolarité au travers de séances d'information ou de communications écrites.
 3
 Les parents sont représentés dans les conseils de parents.
-
-22
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 56
 Interprétariat (art. 30 LS)
 1
@@ -1319,17 +1336,6 @@ Ils sont responsables des dommages que leur enfant cause dans le cadre scolaire,
 6
 Ils assistent aux séances d'information et aux entretiens individuels organisés par l'école. Ils se conforment aux heures de visite ou de contact prévues
 par l'établissement.
-7
-Les établissements peuvent proposer aux parents et à leurs enfants la signature d'une charte engageant les uns et les autres au respect de leurs obligations respectives.
-8
-En cas de difficulté de collaboration, la direction d'établissement ou les parents peuvent exiger un entretien.
-Art. 58
-Conseil des parents (art. 31 LS) – Rôle
-1
-Le conseil des parents permet l'échange d'informations et le débat de propositions entre les parents, l'établissement et les communes. Il défend les préoccupations des parents et l'intérêt des élèves en général. Le conseil des parents
-n'est informé ni ne traite d'aucune situation individuelle.
-2
-Le conseil des parents peut remplir des tâches en lien avec la vie de l'établissement. Il peut, après concertation avec la direction d'établissement, organiser différentes actions ou activités auxquelles il participe.
 
 23
 
@@ -1337,6 +1343,18 @@ Le conseil des parents peut remplir des tâches en lien avec la vie de l'établi
 
 Scolarité obligatoire – R
 
+Les établissements peuvent proposer aux parents et à leurs enfants la signature d'une charte engageant les uns et les autres au respect de leurs obligations respectives.
+8
+En cas de difficulté de collaboration, la direction d'établissement ou les parents peuvent exiger un entretien.
+7
+
+Art. 58
+Conseil des parents (art. 31 LS) – Rôle
+1
+Le conseil des parents permet l'échange d'informations et le débat de propositions entre les parents, l'établissement et les communes. Il défend les préoccupations des parents et l'intérêt des élèves en général. Le conseil des parents
+n'est informé ni ne traite d'aucune situation individuelle.
+2
+Le conseil des parents peut remplir des tâches en lien avec la vie de l'établissement. Il peut, après concertation avec la direction d'établissement, organiser différentes actions ou activités auxquelles il participe.
 Art. 59
 Conseil des parents (art. 31 LS) – Constitution
 1
@@ -1360,6 +1378,13 @@ La présidence est la porte-parole du conseil. Elle est compétente pour traiter
 aux documents du conseil.
 2
 A la demande de la présidence, les membres ainsi que la personne qui assure le secrétariat sont tenus à la discrétion sur les objets traités en séance.
+
+24
+
+411.0.11
+
+Scolarité obligatoire – R
+
 4 Elèves
 4.1
 
@@ -1378,24 +1403,15 @@ Droits (art. 33 LS)
 Les élèves sont informés et associés à la vie générale de la classe et de l'éta blissement, et possibilité leur est donnée d'exprimer leur avis et d'émettre des
 propositions. Les modalités de participation à la vie scolaire sont définies
 dans le règlement d'établissement.
-Une délégation d'élèves peut être invitée et entendue par le conseil des parents.
 2
-
-24
-
-411.0.11
-
-Scolarité obligatoire – R
-
+Une délégation d'élèves peut être invitée et entendue par le conseil des parents.
+3
 Pour que l'élève soit impliqué-e dans ses apprentissages, il ou elle participe
 en principe aux entretiens entre l'école et ses parents.
-3
-
 Art. 64
 Obligations (art. 34 LS)
 1
 Les élèves fréquentent l'école aux horaires établis.
-2
 Ils font preuve de soin, d'attention et de régularité dans le travail et prennent
 une part active à la vie de l'établissement.
 3
@@ -1403,6 +1419,8 @@ Ils contribuent au bon climat de la classe.
 4
 Ils prennent soin du matériel, du mobilier et des locaux mis à leur disposition. Ils sont responsables de leurs objets et effets personnels en cas de vol,
 dommage ou perte.
+2
+
 Art. 65
 Devoirs à domicile
 1
@@ -1411,6 +1429,13 @@ devoirs à effectuer à domicile, conformément aux orientations du Service.
 2
 Les directions d'établissement veillent à l'harmonisation des pratiques au
 sein de leur établissement.
+
+25
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 66
 Interdictions
 1
@@ -1430,13 +1455,6 @@ qu'avec le consentement de son ou sa propriétaire.
 La restitution à l'élève ou aux parents a lieu au moment choisi par la direction d'établissement dans un délai maximal de deux semaines après la confiscation.
 5
 Les dispositions du droit pénal et du droit concernant la protection de l'enfant sont réservées.
-
-25
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 67
 Mesures éducatives
 1
@@ -1456,6 +1474,13 @@ Les amendes ou réparations en argent ne sont pas autorisées.
 L'élève reste sous la responsabilité et la surveillance de l'école.
 6
 Les parents sont informés à l'avance lorsque leur enfant est retenu-e en dehors du temps scolaire.
+
+26
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 68
 Sanctions disciplinaires (art. 39 LS)
 1
@@ -1477,13 +1502,7 @@ Exceptionnellement, les sanctions peuvent être cumulées.
 L'exclusion de cours de plus de deux jours et l'exclusion définitive ne
 peuvent, sauf cas grave, être prononcées que si la sanction a été précédée d'un
 avertissement écrit aux parents. L'avertissement relève de l'autorité compétente pour prononcer la sanction elle-même.
-
-26
-
-411.0.11
-
-Scolarité obligatoire – R
-
+5
 L'élève reste sous la responsabilité et la surveillance de l'école, sauf pendant
 les périodes d'exclusion des cours ou d'une activité scolaire où il ou elle est
 sous la responsabilité de ses parents.
@@ -1493,8 +1512,6 @@ L'autorité scolaire appelée à prononcer une sanction établit les faits et en
 La décision est communiquée aux parents par écrit.
 8
 Les dispositions du droit pénal et du droit concernant la protection de l'enfant sont réservées.
-5
-
 Art. 69
 
 Détermination de la mesure éducative ou de la sanction disciplinaire
@@ -1502,7 +1519,13 @@ Détermination de la mesure éducative ou de la sanction disciplinaire
 La mesure éducative ou la sanction disciplinaire est déterminée en tenant
 compte des circonstances, de l'âge et du comportement de l'élève, de la faute
 commise et de l'atteinte portée au fonctionnement de l'école.
-2
+
+27
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Une mesure éducative ou une sanction disciplinaire ne peut être prononcée
 par l'autorité scolaire ou être exécutée dans le cadre scolaire que si l'infraction
 a été commise alors que l'élève était placé-e sous la responsabilité de l'école
@@ -1511,6 +1534,8 @@ scolaire et les repas de midi pris au sein d'un établissement du cycle d'orient
 3
 Le coût et l'organisation d'un transport occasionné par une mesure éducative
 ou une sanction disciplinaire sont à la charge des parents.
+2
+
 Art. 70
 Travail scolaire non exécuté
 1
@@ -1526,16 +1551,7 @@ L'éloignement, dont la durée maximale est de deux semaines, est assorti en
 principe:
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des
 parents ou, le cas échéant, au sein d'un autre établissement;
-
-27
-
-411.0.11
-
-Scolarité obligatoire – R
-
-b)
-
-et/ou, si besoin, d'un accompagnement éducatif ou d'un soutien psychologique avec l'accord des parents.
+b) et/ou, si besoin, d'un accompagnement éducatif ou d'un soutien psychologique avec l'accord des parents.
 3
 Les parents et l'élève sont entendus le plus rapidement possible.
 4
@@ -1549,10 +1565,20 @@ L'évaluation vise à:
 a) conduire l'enseignement dans le but de permettre aux élèves de développer leurs compétences afin d'atteindre les objectifs fixés dans les
 plans d'études;
 b) situer l'élève dans ses apprentissages;
-c) informer les parents et l'élève de sa progression dans les apprentissages,
+28
+
+411.0.11
+
+Scolarité obligatoire – R
+
+c)
+d)
+
+informer les parents et l'élève de sa progression dans les apprentissages,
 en explicitant ses forces et ses difficultés;
-d) dresser des bilans des connaissances et des compétences acquises en
+dresser des bilans des connaissances et des compétences acquises en
 vue des décisions de promotion et d'orientation.
+
 Art. 73
 Contenus de l'évaluation
 1
@@ -1574,18 +1600,11 @@ a) l'évaluation à visée formative intégrée à l'enseignement-apprentissage,
 laquelle permet de repérer les éventuelles difficultés d'apprentissage;
 b) l'évaluation à visée sommative, laquelle est critériée et permet de dresser un bilan des connaissances et des compétences acquises par l'élève à
 un moment donné.
-28
-
-411.0.11
-
-Scolarité obligatoire – R
-
+3
 En fonction du développement et de l'âge de l'élève, les modalités de l'évaluation peuvent varier.
 4
 Les travaux des élèves sont conservés jusqu'à la fin de l'année scolaire. Ils
 sont ensuite rendus aux élèves ou détruits.
-3
-
 Art. 75
 Critères d'évaluation
 1
@@ -1598,10 +1617,18 @@ sont évaluées au moyen de notes allant de 6 à 1. Dans le bulletin scolaire, l
 notes peuvent être fractionnées au demi.
 3
 La note 4 indique le seuil de suffisance.
-4
+
+29
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Les capacités transversales sont évaluées par des appréciations.
-5
 La signification des appréciations et des notes est précisée dans des directives de la Direction.
+4
+5
+
 Art. 76
 Tests de référence (art. 37 al. 2 LS)
 1
@@ -1620,18 +1647,10 @@ Situations particulières
 Les connaissances et compétences de l'élève présentant des besoins scolaires particuliers peuvent être évaluées selon des modalités adaptées à sa situation.
 2
 Le bulletin scolaire mentionne les disciplines qui ont été évaluées de manière adaptée ainsi que les dispenses de disciplines.
-
-29
-
-411.0.11
-
-Scolarité obligatoire – R
-
+3
 En cas d'objectifs individualisés, un rapport pédagogique complète le bulletin scolaire. Le rapport contient une évaluation globale de la progression de
 l'élève dans ses apprentissages et du niveau de développement des capacités
 transversales.
-3
-
 Art. 78
 Communication de l'évaluation – Entretien avec les parents
 1
@@ -1645,9 +1664,14 @@ Art. 79
 Communication de l'évaluation – Bulletin scolaire
 1
 Le bulletin scolaire est le document attestant l'accomplissement de la scolarité obligatoire de chaque élève.
-2
+
+30
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Il est le moyen officiel de communication des résultats scolaires de l'élève.
-3
 La Direction fixe le contenu du bulletin scolaire et des directives y relatives
 en matière d'évaluation.
 4
@@ -1662,6 +1686,9 @@ ses frais.
 6
 Le bulletin scolaire est conservé à l'école, puis est remis à l'élève au terme
 de sa scolarité obligatoire.
+2
+3
+
 Art. 80
 
 Passage de l'école primaire à l'école du cycle d'orientation (art. 9
@@ -1674,15 +1701,9 @@ Les indicateurs permettant de prendre une décision de préorientation sont
 l'avis des enseignants et enseignantes de 8H, les notes du premier semestre de
 la 8H, l'avis des parents et de l'élève et les résultats obtenus à l'évaluation de
 préorientation.
-30
-
-411.0.11
-
-Scolarité obligatoire – R
-
-Lorsque les trois premiers indicateurs sont concordants, le directeur ou la
-directrice confirme l'accès de l'élève au type de classe correspondant. En cas
-de non-concordance, le directeur ou la directrice décide de la préorientation
+3
+Lorsque les trois premiers indicateurs sont concordants, la direction d'établissement confirme l'accès de l'élève au type de classe correspondant. En cas
+de non-concordance, la direction d'établissement décide de la préorientation
 de l'élève en tenant compte des quatre indicateurs.
 4
 La procédure vise à une préorientation. La perméabilité entre les types de
@@ -1691,9 +1712,7 @@ classes constitue une possibilité d'orientation en continu.
 La procédure de préorientation est définie par la Direction.
 6
 La préorientation des élèves provenant d'autres cantons, de l'étranger ou de
-l'enseignement privé est décidée par le directeur ou la directrice.
-3
-
+l'enseignement privé est décidée par la direction d'établissement.
 Art. 81
 Changement de type de classe (art. 9 al. 3 LS)
 1
@@ -1702,20 +1721,26 @@ Un changement de type de classe peut être effectué dans la mesure où le trava
 Le changement a lieu en principe au terme de chaque semestre. En 9H, un
 changement en cours d'année est toutefois possible s'il s'avère que la décision
 de préorientation n'est pas judicieuse.
-3
+31
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Le changement vers un type de classe plus exigeant est facilité par une pédagogie de soutien de durée limitée organisée par l'établissement en plus des
 unités d'enseignement hebdomadaires.
 4
-Avant de décider d'un changement de type de classe, le directeur ou la directrice entend l'élève et ses parents et prend l'avis des enseignants et enseignantes concernés.
+Avant de décider d'un changement de type de classe, la direction d'établissement entend l'élève et ses parents et prend l'avis des enseignants et enseignantes concernés.
 5
 La Direction fixe les conditions d'un changement de type de classe.
+3
+
 Art. 82
 Orientation continue (art. 9 al. 3 LS)
 1
 L'orientation continue des élèves est favorisée:
-a) par une concertation régulière entre le directeur ou la directrice, le corps
-enseignant, les parents et l'élève; d'autres professionnel-le-s intervenant
-auprès de l'élève peuvent être amenés à collaborer;
+a) par une concertation régulière entre la direction d'établissement, le
+corps enseignant, les parents et l'élève; d'autres professionnel-le-s intervenant auprès de l'élève peuvent être amenés à collaborer;
 b) par une information des élèves et des parents sur les conditions d'un
 changement de type de classe ainsi que sur les possibilités de formation,
 de leurs conditions d'accès et des débouchés qu'elles permettent.
@@ -1729,12 +1754,7 @@ Procédure d'octroi des mesures ordinaires
 Les enseignants et enseignantes vouent une attention particulière aux élèves
 présentant des besoins scolaires particuliers. Ils différencient leurs pratiques
 pédagogiques pour rendre leur enseignement accessible à tous les élèves.
-31
-
-411.0.11
-
-Scolarité obligatoire – R
-
+2
 En cas de besoin, l'enseignant ou l'enseignante, en collaboration avec les parents, requiert les mesures de soutien appropriées.
 3
 Sous réserve de la désignation d'une autre autorité, la direction d'établissement décide de l'octroi et de l'ampleur des mesures de soutien ordinaires
@@ -1743,18 +1763,24 @@ Les parents sont associés à la procédure.
 4
 La Direction fixe la distribution de l'offre des mesures de soutien ordinaires.
 L'inspecteur ou l'inspectrice scolaire veille au respect de ces règles.
-2
-
 Art. 84
 Mise en œuvre, suivi et évaluation des mesures
 1
 La direction d'établissement, en collaboration avec les professionnel-le-s intervenant auprès de l'élève, veille à la mise en œuvre et au suivi des mesures
 adoptées ainsi qu'à leur évaluation régulière sous l'angle de leur opportunité
 et de leur adéquation aux besoins de l'élève.
-2
+
+32
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Une étroite collaboration est nécessaire entre le corps enseignant et les professionnel-le-s qui dispensent les mesures de soutien. Ces derniers établissent
 en particulier les objectifs pédagogiques et éducatifs de la mesure octroyée,
 en concertation avec les enseignants et enseignantes.
+2
+
 Art. 85
 
 Elèves en difficulté d'apprentissage ou de développement – Appui pédagogique
@@ -1776,20 +1802,12 @@ L'élève peut être au bénéfice d'objectifs individualisés, élaborés à pa
 objectifs fixés dans les plans d'études. Ils prennent en compte les besoins et
 capacités de l'élève. L'évaluation des apprentissages se réfère aux objectifs
 prévus dans le projet pédagogique individualisé.
-
-32
-
-411.0.11
-
-Scolarité obligatoire – R
-
+3
 Les mesures d'aide ordinaires de pédagogie spécialisée peuvent être dispensées individuellement, à un petit groupe d'élèves ou dans une classe de soutien. Dans ce dernier cas, l'inspecteur ou l'inspectrice scolaire doit donner son
 accord. Les élèves sont le plus possible intégrés à l'enseignement et aux activités des classes ordinaires.
 4
 Le coût et l'organisation d'un transport scolaire occasionné par un regroupement d'élèves sont à la charge des communes du cercle scolaire de domicile
 ou de résidence habituelle des élèves.
-3
-
 Art. 87
 
 Elèves en difficulté d'apprentissage ou de développement – Mesure d'aide renforcée de pédagogie spécialisée
@@ -1797,8 +1815,16 @@ Elèves en difficulté d'apprentissage ou de développement – Mesure d'aide re
 L'élève en situation de handicap qui est entravé-e dans ses possibilités de
 développement et qui ne peut pas participer à l'enseignement de l'école ordinaire peut être mis-e au bénéfice d'une mesure d'aide renforcée de pédagogie
 spécialisée.
-2
+
+33
+
+411.0.11
+
+Scolarité obligatoire – R
+
 La procédure d'octroi est définie dans la législation sur la pédagogie spécialisée.
+2
+
 Art. 88
 
 Elèves en difficulté d'apprentissage ou de développement – Prolongement de cycle
@@ -1825,13 +1851,6 @@ mesure d'atteindre les objectifs des plans d'études.
 La Direction émet des directives sur les mesures de compensation.
 3
 Les mesures de compensation doivent respecter le principe de la proportionnalité.
-
-33
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 90
 
 Elèves à haut potentiel intellectuel – Projet pédagogique individualisé
@@ -1846,8 +1865,16 @@ plans d'études, prennent en compte les besoins et capacités de l'élève. L'é
 Avec l'accord de l'inspecteur ou de l'inspectrice scolaire, les directions d'établissement peuvent réunir, durant une demi-journée par semaine au maximum, des élèves à haut potentiel. Une fois inscrits, les élèves y sont engagés
 pour toute l'année scolaire. Seules des raisons majeures peuvent permettre à
 un ou une élève d'interrompre sa participation.
-4
+
+34
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Le coût et l'organisation d'un transport scolaire occasionné par un regroupement d'élèves sont à la charge des parents.
+4
+
 Art. 91
 
 Elèves à haut potentiel intellectuel – Programme d'enseignement
@@ -1873,13 +1900,6 @@ la direction d'établissement en informe les parents. Si cette mise en garde ne
 porte aucun effet, la direction d'établissement peut supprimer, temporairement ou définitivement, la mesure après avoir entendu les personnes concernées.
 6
 L'élève participe, dans la mesure du possible, aux activités scolaires mentionnées à l'article 33.
-
-34
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 92
 Elèves à haut potentiel intellectuel – Raccourcissement de cycle
 1
@@ -1896,7 +1916,13 @@ Elèves admis au programme «sports-arts-formation» – Aménagement et allége
 L'élève admis-e au programme «sports-arts-formation» selon la législation
 sur le sport et les affaires culturelles est mis-e au bénéfice d'un aménagement
 et/ou d'un allégement de son horaire hebdomadaire. La direction d'établissement en informe le Service du sport.
-2
+
+35
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Dans les limites fixées par le programme «sports-arts-formation», l'élève
 peut être mis-e au bénéfice d'une dispense, totale ou partielle, de cours particuliers pour une période donnée ou pour l'année scolaire. L'élève peut également être mis-e au bénéfice de congés pour la préparation et la participation à
 des événements sportifs ou artistiques d'importance.
@@ -1911,10 +1937,12 @@ provoquer des difficultés particulières.
 En cas de résultats scolaires insuffisants ou de comportement insatisfaisant,
 la direction d'établissement en informe les parents. Si cette mise en garde ne
 porte aucun effet, la direction d'établissement peut supprimer, temporairement ou définitivement, les mesures après avoir entendu les personnes
-concernées. Elle en informe le Service du sport.
+concernées.
 6
 Les élèves participent, dans la mesure du possible, aux activités scolaires
 mentionnées à l'article 33.
+2
+
 Art. 94
 Elèves primo-arrivants allophones – Cours de langue
 1
@@ -1923,17 +1951,9 @@ langue visant à l'acquisition la plus rapide possible des bases linguistiques e
 culturelles indispensables à son intégration scolaire et sociale.
 2
 Les cours de langue, en principe limités à deux années scolaires, sont dispensés individuellement ou à un petit groupe d'élèves.
-
-35
-
-411.0.11
-
-Scolarité obligatoire – R
-
+3
 Le coût et l'organisation d'un transport scolaire occasionné par un regroupement d'élèves sont à la charge des communes du cercle scolaire de domicile
 ou de résidence habituelle des élèves.
-3
-
 Art. 95
 
 Elèves primo-arrivants allophones – Cours de langue et de
@@ -1950,6 +1970,12 @@ direction d'établissement de la participation des élèves à ces cours.
 4
 Les communes mettent gratuitement à disposition les locaux nécessaires. Le
 coût et l'organisation d'un transport éventuel sont à la charge des parents.
+36
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 96
 
 Elèves présentant d'importantes difficultés de comportement –
@@ -1972,13 +1998,7 @@ du recours aux ressources à la disposition de l'établissement, compromet de
 manière importante l'enseignement et le climat de la classe ou de l'établissement ou qui présente un danger pour lui-même ou elle-même ou pour les
 autres peut être scolarisé-e en classe relais. La scolarisation, partielle ou totale, est décidée par l'inspecteur ou l'inspectrice scolaire, sur la proposition de
 la direction d'établissement.
-
-36
-
-411.0.11
-
-Scolarité obligatoire – R
-
+2
 La classe relais est une structure journalière qui a pour objectif spécifique
 d'amener l'élève à acquérir une plus grande maîtrise de ses attitudes et comportements dans le but de réintégrer une classe ordinaire ou, s'il ou si elle accomplit sa dernière année de scolarité obligatoire, d'envisager une formation
 professionnelle. La scolarisation en classe relais est limitée à quatre mois, renouvelable une fois dans l'année scolaire.
@@ -1993,10 +2013,16 @@ pédagogique individualisé.
 5
 Le coût et l'organisation du transport scolaire sont à la charge des communes du cercle scolaire de domicile ou de résidence habituelle de l'élève.
 Les frais de repas sont à la charge des parents.
-6
+
+37
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Les classes relais sont composées de professionnel-le-s de l'éducation engagés par la Direction et soumis à la législation sur le personnel de l'Etat. Les
 classes relais font partie intégrante de l'école obligatoire. Elles sont subordonnées aux Services de l'enseignement obligatoire qui définissent leur organisation et leurs attributions.
-2
+6
 
 Art. 98
 
@@ -2015,13 +2041,6 @@ Avec l'accord de l'inspecteur ou de l'inspectrice scolaire, les directions d'ét
 4
 Le coût et l'organisation d'un transport scolaire occasionné par un regroupement d'élèves sont à la charge des communes du cercle scolaire de domicile
 ou de résidence habituelle des élèves. Les transports nécessaires à l'accomplissement de visites en entreprise sont à la charge des parents.
-
-37
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 99
 
 Elèves en rupture scolaire et sans projet professionnel – Stages
@@ -2042,8 +2061,15 @@ Art. 100 Elèves hospitalisés ou en convalescence
 1
 L'élève hospitalisé-e ou en convalescence pour une longue période reçoit un
 enseignement adapté aux circonstances, organisé par la direction d'établissement en collaboration avec les parents et les instances médicales concernées.
+38
+
+411.0.11
+
+Scolarité obligatoire – R
 2
+
 L'établissement et les parents s'assurent du suivi de l'élève.
+
 Art. 101 Urgence médicale
 1
 En cas d'urgence médicale, l'établissement prend les mesures nécessaires à
@@ -2056,13 +2082,6 @@ En application de la législation sur la protection de l'enfant, le corps enseig
 lorsque des indices concrets existent que l'intégrité physique, psychique ou
 sexuelle de l'élève est menacée. La direction d'établissement avise l'autorité
 de protection de l'enfant et en informe l'inspecteur ou l'inspectrice scolaire.
-
-38
-
-411.0.11
-
-Scolarité obligatoire – R
-
 4.4 Traitement des données personnelles des élèves (art. 43 LS)
 Art. 103 Contenus des banques de données ou fichiers d'élèves
 1
@@ -2086,7 +2105,15 @@ les congés ou dispenses octroyés ou refusés à l'élève;
 k) les mesures éducatives liées au comportement de l'élève;
 l)
 les sanctions disciplinaires prononcées à l'égard de l'élève;
-m) les sanctions pénales ou informations concernant une enquête en cours
+39
+
+411.0.11
+
+Scolarité obligatoire – R
+
+m)
+
+les sanctions pénales ou informations concernant une enquête en cours
 lorsqu'elles concernent un ou une élève dont le comportement pourrait
 mettre en danger les autres élèves ou le personnel de l'établissement ou
 affecter gravement le fonctionnement de l'école;
@@ -2102,15 +2129,8 @@ Le catalogue des données est soumis pour ratification à la Commission cantonal
 Art. 104 Responsables du traitement des données
 1
 Les directions d'établissement sont responsables du traitement des données.
-39
-
-411.0.11
-
-Scolarité obligatoire – R
-
-Le corps enseignant, le personnel administratif des directions d'établissement ainsi que celui des autorités cantonales peuvent traiter les données servant à l'accomplissement de leurs tâches respectives.
 2
-
+Le corps enseignant, le personnel administratif des directions d'établissement ainsi que celui des autorités cantonales peuvent traiter les données servant à l'accomplissement de leurs tâches respectives.
 Art. 105 Droits d'accès
 1
 L'accès aux banques de données est strictement restreint au personnel enseignant et administratif au sens de l'article 104 al. 2, dans les limites de leurs
@@ -2130,6 +2150,26 @@ leur classe et le nom de l'enseignant ou de l'enseignante titulaire.
 Lorsque l'élève quitte l'école obligatoire pour entrer dans une formation du
 degré secondaire 2, ses données personnelles nécessaires à la transition sont
 communiquées d'une direction d'établissement à l'autre.
+
+40
+
+411.0.11
+
+Scolarité obligatoire – R
+
+Afin de faciliter l'accès aux services de formation en ligne, les données suivantes concernant les élèves, les enseignants et enseignantes ainsi que le personnel administratif peuvent être transmises, pour traitement, à la fédération
+des services d'identité de l'espace suisse de formation, mandatée par la
+Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP):
+a) le prénom et le nom;
+b) la date de naissance;
+c) la langue d'enseignement;
+d) le rôle ou la fonction;
+e) l'établissement scolaire, la voie de formation et le degré;
+f)
+le canton de domicile;
+g) l'identificateur technique (NAVS 13).
+4
+
 Art. 107 Communication dans un cas d'espèce
 1
 Les directions d'établissement peuvent communiquer, dans un cas d'espèce,
@@ -2145,13 +2185,7 @@ Art. 108 Conservation, archivage et destruction des données
 A l'exception des données relatives à l'identité et au cursus de l'élève
 (art. 103 al. 1 let. a et f), qui sont conservées durant cinquante ans, toutes les
 informations personnelles, qu'elles soient contenues dans les banques de données et fichiers d'élèves ou dans des dossiers séparés, sont détruites par la direction d'établissement lorsque l'élève quitte l'école publique.
-
-40
-
-411.0.11
-
-Scolarité obligatoire – R
-
+2
 A l'échéance du délai précité, les données conservées sont proposées aux
 Archives de l'Etat aux fins d'archivage conformément aux règles ordinaires.
 3
@@ -2159,7 +2193,12 @@ Les données sans intérêt archivistique sont détruites de façon à écarter 
 possibilité de reconstitution.
 4
 Au besoin, la Direction peut émettre des directives sur l'archivage.
-2
+
+41
+
+411.0.11
+
+Scolarité obligatoire – R
 
 Art. 109 Site Internet des établissements
 1
@@ -2185,41 +2224,33 @@ En cas de non-respect, la direction d'établissement peut interdire provisoireme
 Autorités scolaires
 Directions d'établissement (art. 50, 51, 54 et 55 LS)
 
-Art. 110
-
-Responsables d'établissement primaire et directeurs ou directrices – Statut
+Art. 110 Directeurs ou directrices – Statut
 1
-Le ou la responsable d'établissement primaire et le directeur ou la directrice
-sont engagés par la Direction, sur le préavis de l'inspecteur ou de l'inspectrice
-scolaire et du Service.
+Les directeurs ou les directrices sont engagés par la Direction, sur le préavis
+de l'inspecteur ou de l'inspectrice scolaire et du Service.
+2
 Avant de procéder à l'engagement, la Direction informe les communes
 concernées de son choix.
-2
+3
+Les directeurs ou les directrices sont subordonnés à l'inspecteur ou à l'inspectrice scolaire.
+Art. 111 Directeurs ou directrices – Taux d'activité
+1
+La Direction fixe le taux d'activité des directeurs et des directrices en fonction de la grandeur de l'établissement.
 
-41
+42
 
 411.0.11
 
 Scolarité obligatoire – R
 
-Le ou la responsable d'établissement primaire et le directeur ou la directrice
-sont subordonnés à l'inspecteur ou à l'inspectrice scolaire.
-3
-
-Art. 111
-
-Responsables d'établissement primaire et directeurs ou directrices – Taux d'activité
+Art. 112 Directeurs ou directrices – Charge publique
 1
-La Direction fixe le taux d'activité des responsables d'établissement primaire et des directeurs et directrices en fonction de la grandeur de l'établissement.
-Art. 112
-
-Responsables d'établissement primaire et directeurs ou directrices – Charge publique
-1
-Les responsables d'établissement primaire et les directeurs et directrices ne
-peuvent assumer la fonction de conseiller ou conseillère communal-e responsable des écoles dans leur cercle scolaire d'engagement.
+Les directeurs et les directrices ne peuvent assumer la fonction de conseiller
+ou conseillère communal-e responsable des écoles dans leur cercle scolaire
+d'engagement.
 Art. 113
 
-Responsables d'établissement primaire et directeurs ou directrices – Conférences des directions d'établissement
+Directeurs ou directrices – Conférences des directions d'établissement
 1
 Les conférences des directions d'établissement sont présidées par les inspecteurs et inspectrices scolaires.
 2
@@ -2229,8 +2260,8 @@ séance.
 Des représentants et représentantes de la Direction et des Services de l'enseignement obligatoire peuvent participer aux séances.
 Art. 114 Adjoints et adjointes de direction – Fonction
 1
-Sur décision de la Direction, le ou la responsable d'établissement primaire et
-le directeur ou la directrice peuvent être secondés par un ou une ou par plusieurs adjoints ou adjointes dans la conduite de l'établissement.
+Sur décision de la Direction, les directeurs ou les directrices peuvent être secondés par un ou une ou par plusieurs adjoints ou adjointes dans la conduite
+de l'établissement.
 2
 Les attributions de l'adjoint ou de l'adjointe sont définies dans un cahier des
 charges approuvé par la Direction. La direction d'établissement peut leur déléguer des compétences décisionnelles.
@@ -2242,20 +2273,20 @@ de prescriptions particulières ou complémentaires.
 Ils sont engagés par la Direction, sur le préavis de la direction d'établissement et du Service.
 3
 Ils sont subordonnés à la direction d'établissement.
-42
+4
+Ils doivent être titulaires d'un diplôme d'enseignement reconnu par la Conférence suisse des directeurs et directrices cantonaux de l'instruction publique
+(ci-après: la CDIP), être au bénéfice de plusieurs années d'expérience de l'enseignement et d'une formation complémentaire adéquate.
+Art. 116 Adjoints et adjointes de direction – Taux d'activité
+1
+La Direction fixe le taux d'activité des adjoints et adjointes en fonction de la
+grandeur de l'établissement.
+
+43
 
 411.0.11
 
 Scolarité obligatoire – R
 
-Ils doivent être titulaires d'un diplôme d'enseignement reconnu par la Conférence suisse des directeurs et directrices cantonaux de l'instruction publique
-(ci-après: la CDIP), être au bénéfice de plusieurs années d'expérience de l'enseignement et d'une formation complémentaire adéquate.
-4
-
-Art. 116 Adjoints et adjointes de direction – Taux d'activité
-1
-La Direction fixe le taux d'activité des adjoints et adjointes en fonction de la
-grandeur de l'établissement.
 Art. 117 Adjoints et adjointes de direction – Charge publique
 1
 Les adjoints et adjointes de direction ne peuvent assumer la fonction de
@@ -2283,13 +2314,6 @@ Les conférences se réunissent régulièrement et en particulier chaque fois
 que la présidence l'estime nécessaire. Les membres peuvent également demander une séance.
 3
 Des représentants et représentantes de la Direction et des Services de l'enseignement obligatoire peuvent participer aux séances.
-
-43
-
-411.0.11
-
-Scolarité obligatoire – R
-
 6
 
 Attributions des communes et organisation des cercles scolaires
@@ -2301,6 +2325,13 @@ let. b LS)
 1
 Dans la mesure du possible, les communes regroupent les locaux et installations scolaires de manière à éviter aux élèves des déplacements durant le
 temps consacré à l'enseignement.
+
+44
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 122 Périmètre de l'établissement
 1
 Les communes définissent, en collaboration avec la direction d'établissement, le périmètre de chaque établissement dans le règlement scolaire communal. Ce périmètre délimite l'aire dans laquelle les élèves sont placés sous
@@ -2324,13 +2355,6 @@ Les locaux et installations scolaires sont destinés en priorité à l'enseignem
 2
 L'utilisation des locaux et installations scolaires en dehors du temps scolaire
 est de la compétence des communes.
-
-44
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 126 Mesures de sécurité
 1
 En prévision d'un sinistre, les élèves et le personnel de l'établissement
@@ -2344,6 +2368,12 @@ des modalités d'accompagnement des devoirs.
 Cette prestation peut faire l'objet d'une participation financière des parents.
 Les communes indiquent, le cas échéant, dans leur règlement scolaire le
 montant maximal pouvant être facturé aux parents.
+45
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 128 Personnel administratif et technique (art. 57 al. 2 let. c LS)
 1
 Le personnel administratif et technique est engagé par les communes. Ces
@@ -2367,13 +2397,6 @@ répartition rationnelle des services de logopédie, psychologie et psychomotric
 4
 La reconnaissance est retirée si les conditions de son octroi ne sont plus
 remplies.
-
-45
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 130 Surveillance et coordination
 1
 La Direction a les attributions suivantes:
@@ -2384,6 +2407,12 @@ logopédie, de la psychologie, de la psychomotricité et sur le recours, le
 cas échéant, à un ou une médecin;
 d) elle établit des statistiques dans les domaines de la logopédie, de la psychologie et de la psychomotricité;
 e) elle favorise la collaboration entre les services de logopédie, psychologie et psychomotricité des communes et les services de logopédie, psychologie et psychomotricité des écoles spécialisées.
+46
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 131 Recours aux services (art. 64 LS)
 1
 Pour avoir recours aux services de logopédie, psychologie et psychomotricité, les parents, si possible en collaboration avec l'enseignant ou l'enseignante,
@@ -2413,13 +2442,7 @@ Frais des moyens d'enseignement et des fournitures scolaires (art.
 1
 La Direction établit annuellement et par degré d'enseignement la liste des
 moyens d'enseignement reconnus et des fournitures scolaires.
-
-46
-
-411.0.11
-
-Scolarité obligatoire – R
-
+2
 Les établissements passent les commandes auprès de l'Office cantonal du
 matériel scolaire et contrôlent les livraisons. S'agissant des fournitures spécifiques destinées à une activité créatrice particulière et à l'économie familiale,
 les établissements peuvent s'approvisionner auprès des commerces de proximité si les fournitures ne sont pas disponibles à l'Office cantonal du matériel
@@ -2434,7 +2457,11 @@ les moyens d'enseignement non reconnus.
 5
 Les moyens d'enseignement et les fournitures scolaires peuvent être facturés
 aux parents dans la mesure où leur enfant les perd ou n'en prend pas normalement soin.
-2
+47
+
+411.0.11
+
+Scolarité obligatoire – R
 
 Art. 134
 
@@ -2456,13 +2483,6 @@ b) les indemnités journalières de l'assurance-accidents;
 c) les parts de tiers aux traitements;
 d) les allocations pour perte de gain en cas de maternité;
 e) la part au produit de la taxe CO2.
-
-47
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 135
 
 Charges relatives aux frais de traitement (art. 67 al. 1 let. a, b et c
@@ -2484,12 +2504,21 @@ f)
 la part de l'Etat aux cotisations d'assurance-chômage;
 g) les contributions de l'Etat au fonds pré-AVS;
 h) la contribution de l'Etat aux structures d'accueil extrafamilial;
+
+48
+
+411.0.11
+
+Scolarité obligatoire – R
+
 i)
+j)
+
 les frais administratifs relatifs à l'assurance-vieillesse et survivants, à
 l'assurance-invalidité et aux allocations pour perte de gain;
-j)
 les frais administratifs relatifs au paiement et à la récupération des frais
 de traitement.
+
 Art. 136 Indemnités de déplacement (art. 67 al. 1 let. d LS)
 1
 Le corps enseignant ou le personnel socio-éducatif itinérants est le personnel dont la fonction est instituée par la Direction comme fonction unique,
@@ -2507,12 +2536,6 @@ A l'école primaire, le décompte des frais incombant à chaque commune est
 établi sur la base du chiffre de la population dite légale publié l'année précé dant l'année de décompte.
 2
 Les communes paient les factures dans les trente jours.
-48
-
-411.0.11
-
-Scolarité obligatoire – R
-
 9 Enseignement privé
 9.1 Ecoles privées (art. 76 à 80 LS)
 Art. 139 Autorisation (art. 76 LS)
@@ -2523,12 +2546,24 @@ a) la liste des membres de la direction et du corps enseignant avec un curriculu
 d'eux;
 b) la forme juridique et l'appellation de l'école;
 c) les années d'enseignement concernées;
-d) la description des locaux et installations scolaires;
-e) les conditions d'admission et la formule d'inscription des élèves;
+d)
+e)
+
+la description des locaux et installations scolaires;
+les conditions d'admission et la formule d'inscription des élèves;
+49
+
+411.0.11
+
+Scolarité obligatoire – R
+
 f)
+g)
+
 le programme d'enseignement, la répartition hebdomadaire des unités
 d'enseignement et la langue d'enseignement;
-g) un exemplaire du bulletin scolaire ou du document consignant les résultats scolaires ainsi qu'un exemplaire du certificat, du diplôme ou de l'attestation que l'école délivre.
+un exemplaire du bulletin scolaire ou du document consignant les résultats scolaires ainsi qu'un exemplaire du certificat, du diplôme ou de l'attestation que l'école délivre.
+
 Art. 140 Portée de l'autorisation
 1
 L'école privée est responsable de l'enseignement dispensé. L'autorisation délivrée ne constitue pas une reconnaissance de la Direction quant à la qualité
@@ -2546,20 +2581,12 @@ Art. 142 Atteinte des objectifs d'apprentissage (art. 76 al. 2 let. c LS)
 La Direction vérifie au moins une fois par année si la formation dispensée
 permet l'atteinte des objectifs fixés par les plans d'études en vigueur à l'école
 publique.
-
-49
-
-411.0.11
-
-Scolarité obligatoire – R
-
+2
 Lorsque la formation semble insuffisante, la Direction peut soumettre les
 élèves à des évaluations.
 3
 En cas d'insuffisance avérée, la Direction met en demeure la direction de
 l'école privée d'y remédier dans un délai déterminé. Si les insuffisances persistent, elle peut ordonner la scolarisation des élèves à l'école publique.
-2
-
 Art. 143 Mesures de sécurité
 1
 Les écoles privées sont soumises à l'article 126 sur les mesures de sécurité.
@@ -2570,7 +2597,15 @@ Art. 144 Autorisation (art. 81 LS)
 1
 La demande d'autorisation d'enseignement à domicile doit notamment comprendre les éléments suivants:
 a) le nom et la date de naissance de l'enfant ou des enfants concernés;
-b) le nom de la personne ou des personnes chargées de l'enseignement,
+50
+
+411.0.11
+
+Scolarité obligatoire – R
+
+b)
+
+le nom de la personne ou des personnes chargées de l'enseignement,
 avec un curriculum vitæ, accompagné des titres acquis, pour chacune
 d'elles;
 c) le programme d'enseignement, la répartition hebdomadaire des unités
@@ -2593,29 +2628,13 @@ Art. 146 Décisions sans possibilité de réclamation ou de recours
 1
 Les décisions suivantes, notamment, n'affectent pas le statut de l'élève et
 sont dès lors sans possibilité de réclamation ou de recours:
-a)
-
-le refus d'avancer l'âge d'entrée à l'école (art. 2);
-
-50
-
-411.0.11
-
-Scolarité obligatoire – R
-
-b)
-c)
-d)
-
-e)
-
-le refus d'un congé (art. 37);
-les mesures éducatives (art. 67);
-le résultat d'une évaluation, y compris l'attribution de la note la plus
+a) le refus d'avancer l'âge d'entrée à l'école (art. 2);
+b) le refus d'un congé (art. 37);
+c) les mesures éducatives (art. 67);
+d) le résultat d'une évaluation, y compris l'attribution de la note la plus
 basse, à moins qu'il ne constitue le fondement direct d'une promotion ou
 d'une orientation scolaire (art. 70 et 75);
-l'attribution ou le changement de classe à l'intérieur d'un établissement.
-
+e) l'attribution ou le changement de classe à l'intérieur d'un établissement.
 Art. 147 Procédure de réclamation (art. 86 LS)
 1
 La réclamation contient un bref exposé des faits et des motifs ainsi que
@@ -2629,6 +2648,12 @@ faits sans être limitée par le contenu de la réclamation; elle peut entendre 
 parents et, lorsque les circonstances le justifient, l'élève concerné-e.
 4
 La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
+51
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 148 Décisions prises sur délégation (art. 87 LS)
 1
 Les décisions des adjoints et adjointes de direction qui affectent ou peuvent
@@ -2636,24 +2661,16 @@ affecter le statut de l'élève sont susceptibles de recours à la Direction con
 Art. 149 Plainte des parents (art. 88 LS) – Autorités compétentes
 1
 Les autorités de plainte sont:
-a) le ou la responsable d'établissement primaire ou, au cycle d'orientation,
-le directeur ou la directrice, lorsque la plainte est portée contre les actes
+a) le directeur ou la directrice, lorsque la plainte est portée contre les actes
 ou les omissions d'un enseignant ou d'une enseignante ou d'un adjoint
 ou d'une adjointe de direction;
 b) l'inspecteur ou l'inspectrice scolaire, lorsque la plainte est portée contre
-les actes ou les omissions d'un ou d'une responsable d'établissement primaire ou d'un directeur ou d'une directrice;
+les actes ou les omissions d'un directeur ou d'une directrice;
 c) le Service, lorsque la plainte est portée contre les actes ou les omissions
 d'un inspecteur ou d'une inspectrice scolaire.
 2
 La Direction est l'autorité de recours contre la décision de l'autorité scolaire
 qui déclare la plainte irrecevable ou mal fondée ou qui met des frais de procédure à la charge du plaignant ou de la plaignante.
-
-51
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 150 Plainte des parents (art. 88 LS) – Procédure
 1
 La plainte est déposée par écrit, datée et signée, auprès de l'autorité compétente. Elle contient un bref exposé des faits et des motifs.
@@ -2677,6 +2694,12 @@ conclusions.
 La Direction mène la procédure avec célérité et établit les faits sans être limitée par le contenu de la réclamation.
 3
 La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
+52
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 153
 
 Décisions concernant l'organisation et le fonctionnement des
@@ -2696,12 +2719,6 @@ l'autorisation de conclure une entente intercommunale pour la création
 et la gestion d'une école du cycle d'orientation et l'approbation de la
 convention y relative (art. 61 al. 2 LS);
 g) la reconnaissance des services de logopédie, psychologie et psychomotricité (art. 129).
-52
-
-411.0.11
-
-Scolarité obligatoire – R
-
 11
 
 Autorités cantonales
@@ -2726,6 +2743,13 @@ Art. 156 Temps hebdomadaire d'enseignement (art. 30 et 35)
 1
 Les cercles scolaires ont jusqu'au 1er août 2018 pour modifier les unités
 d'enseignement des 3H et 4H.
+
+53
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 157 Enseignement par demi-classe (art. 51)
 1
 Les directions d'établissement ont jusqu'au 1er août 2019 pour organiser l'enseignement des activités créatrices et de l'économie familiale tel que le prescrit l'article 51 al. 1.
@@ -2743,27 +2767,15 @@ cycle d'orientation de langue française (RSF 411.31.52);
 e) l'ordonnance du 20 décembre 2005 fixant le montant des indemnités des
 responsables des écoles enfantines et primaires (RSF 415.4.21);
 f)
-
 l'ordonnance du 27 juin 2006 fixant le montant des indemnités des adjoints et adjointes de direction dans les cycles d'orientation (RSF
 415.4.22);
-53
-
-411.0.11
-
-Scolarité obligatoire – R
-
-g)
-
-h)
-i)
-
-l'arrêté du 30 septembre 1974 concernant le mode de paiement des traitements du personnel enseignant des classes spéciales AI (RSF
+g) l'arrêté du 30 septembre 1974 concernant le mode de paiement des traitements du personnel enseignant des classes spéciales AI (RSF
 415.4.62);
-l'arrêté du 7 juin 1982 instituant un bureau de coordination des
+h) l'arrêté du 7 juin 1982 instituant un bureau de coordination des
 échanges scolaires (RSF 417.12);
+i)
 le règlement du 7 janvier 1986 du Fonds des échanges scolaires (RSF
 417.16).
-
 Art. 159 Modification
 1
 Le règlement du 22 août 2000 sur les subventions (RSF 616.11) est modifié
@@ -2774,7 +2786,6 @@ Art. 160 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er août 2016, à l'exception des dispositions relatives à la reconnaissance d'un transport scolaire et aux modalités
 de sa gratuité (art. 10 à 16) qui restent soumises au droit antérieur encore
 deux ans suivant l'entrée en vigueur du présent règlement.
-
 54
 
 411.0.11
@@ -3057,10 +3068,13 @@ Adoption
 24.09.2019
 24.09.2019
 24.09.2019
-04.07.2022
-04.07.2022
-04.07.2022
-04.07.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Elément touché
 
@@ -3138,13 +3152,19 @@ Art. 139 al. 1
 modifié
 Art. 139 al. 1, a)
 modifié
-Art. 3 al. 2
+Art. 1 al. 2
 modifié
-Art. 93
-titre modifié
-Art. 93 al. 1
+Art. 2 al. 2
 modifié
-Art. 93 al. 5
+Art. 3 al. 5
+modifié
+Art. 5 al. 1
+modifié
+Art. 5 al. 2
+modifié
+Art. 21 al. 1
+modifié
+Art. 23 al. 3
 modifié
 
 56
@@ -3216,10 +3236,13 @@ Source (ROF depuis 2002)
 01.01.2020
 01.08.2019
 01.08.2019
-01.07.2022
-01.07.2022
-01.07.2022
-01.07.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 2019_075
 2019_075
@@ -3246,77 +3269,827 @@ Source (ROF depuis 2002)
 2019_075
 2019_075
 2019_075
-2022_087
-2022_087
-2022_087
-2022_087
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
 
 2019_075
 
 411.0.11
 
 Scolarité obligatoire – R
+Adoption
+
+Elément touché
+
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+
+Art. 25 al. 2
+Art. 26 al. 2
+Art. 26 al. 4
+Art. 27 al. 1
+Art. 28 al. 1
+Art. 28 al. 3
+Art. 31 al. 1
+Art. 31 al. 4
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33 al. 5
+Art. 36 al. 3
+Art. 36a
+Art. 37 al. 2
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 38 al. 5
+Art. 39 al. 3
+Art. 39a al. 1
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 42 al. 2
+Art. 42 al. 3
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 52 al. 1
+Art. 57 al. 8
+Art. 58 al. 2
+Art. 59 al. 1
+Art. 65 al. 2
+Art. 66 al. 4
+Art. 68 al. 1
+Art. 71 al. 1
+Art. 71 al. 4
+Art. 79 al. 5
+Art. 80 al. 3
+Art. 80 al. 6
+Art. 81 al. 4
+Art. 82 al. 1, a)
+Art. 83 al. 3
+Art. 84 al. 1
+Art. 90 al. 3
+Art. 91 al. 4
+Art. 91 al. 5
+Art. 93 al. 4
+Art. 93 al. 5
+Art. 95 al. 3
+Art. 96 al. 1
+Art. 97 al. 1
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+57
+
+Entrée en
+vigueur
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Source (ROF depuis 2002)
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+
+411.0.11
+
+Scolarité obligatoire – R
+Adoption
+
+Elément touché
+
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+
+Art. 98 al. 3
+Art. 100 al. 1
+Art. 102 al. 1
+Art. 104 al. 1
+Art. 104 al. 2
+Art. 106 al. 1
+Art. 106 al. 2
+Art. 106 al. 4
+Art. 107 al. 1
+Art. 108 al. 1
+Art. 109 al. 2
+Art. 109 al. 5
+Art. 110
+Art. 110 al. 1
+Art. 110 al. 3
+Art. 111
+Art. 111 al. 1
+Art. 112
+Art. 112 al. 1
+Art. 113
+Art. 113 al. 1
+Art. 114
+Art. 114 al. 1
+Art. 114 al. 2
+Art. 115 al. 2
+Art. 115 al. 3
+Art. 122 al. 1
+Art. 123 al. 1
+Art. 123 al. 2
+Art. 124 al. 2
+Art. 126 al. 1
+Art. 128 al. 1
+Art. 131 al. 2
+Art. 133 al. 3
+Art. 133 al. 4
+Art. 139 al. 1, a)
+Art. 147 al. 2
+Art. 147 al. 3
+Art. 148 al. 1
+Art. 149 al. 1, a)
+Art. 149 al. 1, b)
+Art. 157 al. 1
+Art. 3 al. 2
+Art. 93
+Art. 93 al. 1
+Art. 93 al. 5
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+
+58
+
+Entrée en
+vigueur
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+
+Source (ROF depuis 2002)
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_087
+2022_087
+2022_087
+2022_087
+
+411.0.11
+
+Scolarité obligatoire – R
 Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 1 al. 2
+Art. 2 al. 2
+Art. 3 al. 2
+Art. 3 al. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 2
+Art. 6
+Art. 6 al. 1
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 14 al. 1
+Art. 15
+Art. 16
+Art. 17 al. 2
+Art. 21 al. 1
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 23 al. 4
+Art. 25 al. 2
+Art. 26 al. 2
+Art. 26 al. 4
+Art. 27 al. 1
+Art. 28 al. 1
+Art. 28 al. 3
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 31 al. 4
+Art. 33
+Art. 33 al. 2
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33 al. 5
+Art. 33 al. 5
+Art. 33 al. 6
+Art. 35 al. 1, c)
+Art. 36 al. 3
+Art. 36a
+Art. 37 al. 2
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 38 al. 5
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+
+Adoption
+19.04.2016
+14.06.2022
+14.06.2022
+04.07.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+19.04.2016
+19.04.2016
+19.04.2016
+19.04.2016
+19.04.2016
+24.09.2019
+19.04.2016
+19.04.2016
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+24.09.2019
+24.09.2019
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+
+59
+
+Entrée en
+vigueur
+01.08.2016
+01.08.2022
+01.08.2022
+01.07.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2019
+01.08.2018
+01.08.2018
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+
+Source (ROF depuis 2002)
+2016_061
+2022_066
+2022_066
+2022_087
+2022_066
+2022_066
+2019_075
+2022_066
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2016_061
+2016_061
+2016_061
+2016_061
+2016_061
+2019_075
+2016_061
+2016_061
+2019_075
+2022_066
+2019_075
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2019_075
+2019_075
+2022_066
+2022_066
+2019_075
+2022_066
+2019_075
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+
+411.0.11
+
+Scolarité obligatoire – R
 Elément touché
 
 Type de
 modification
-Acte
-acte de base
-Art. 3 al. 2
-modifié
-Art. 5 al. 2
-modifié
-Art. 6
-titre modifié
-Art. 6 al. 1
-modifié
-Art. 9
-titre modifié
-Art. 9 al. 1
-abrogé
-Art. 9 al. 2
-abrogé
-Art. 10
-introduit
-Art. 11
-introduit
-Art. 12
-introduit
-Art. 13
-introduit
-Art. 14
-introduit
-Art. 14 al. 1
-modifié
-Art. 15
-introduit
-Art. 16
-introduit
-Art. 17 al. 2
-modifié
-Art. 23 al. 2
-modifié
-Art. 23 al. 4
-modifié
-Art. 30 al. 2
-modifié
-Art. 33
-titre modifié
-Art. 33 al. 2
-modifié
-Art. 33 al. 5
-modifié
-Art. 33 al. 6
-introduit
-Art. 35 al. 1, c)
-modifié
 Art. 38 al. 5
 modifié
 Art. 38a
 introduit
+Art. 39 al. 3
+modifié
 Art. 39a
 introduit
+Art. 39a al. 1
+modifié
+Art. 40 al. 1
+modifié
+Art. 40 al. 2
+modifié
+Art. 42 al. 2
+modifié
+Art. 42 al. 3
+modifié
 Art. 44 al. 2
 modifié
 Art. 45 al. 5
@@ -3327,6 +4100,10 @@ Art. 45 al. 5, Tableau, introduit
 "de 12 à 22 élèves"
 Art. 45 al. 5, Tableau, introduit
 "..."
+Art. 47 al. 1
+modifié
+Art. 47 al. 2
+modifié
 Art. 48 al. 1
 modifié
 Art. 48 al. 1, Tableau, introduit
@@ -3343,172 +4120,6 @@ Art. 48 al. 2, Tableau, introduit
 "de 14 à 27 élèves"
 Art. 48 al. 2, Tableau, introduit
 "de 28 à 54 élèves"
-
-Adoption
-
-Source (ROF depuis 2002)
-
-19.04.2016
-04.07.2022
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-19.04.2016
-19.04.2016
-19.04.2016
-19.04.2016
-19.04.2016
-24.09.2019
-19.04.2016
-19.04.2016
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-
-Entrée en
-vigueur
-01.08.2016
-01.07.2022
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2019
-01.08.2018
-01.08.2018
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-24.09.2019
-24.09.2019
-
-01.08.2019
-01.08.2019
-
-2019_075
-2019_075
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-24.09.2019
-24.09.2019
-
-01.08.2019
-01.08.2019
-
-2019_075
-2019_075
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-57
-
-2016_061
-2022_087
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2016_061
-2016_061
-2016_061
-2016_061
-2016_061
-2019_075
-2016_061
-2016_061
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-
-411.0.11
-
-Scolarité obligatoire – R
-Elément touché
-
-Type de
-modification
 Art. 48 al. 2, Tableau, introduit
 "de 55 à 81 élèves"
 Art. 48 al. 2, Tableau, introduit
@@ -3531,74 +4142,79 @@ Art. 48 al. 4, Tableau, introduit
 "de 12 à 22 élèves"
 Art. 48 al. 4, Tableau, introduit
 "..."
-Art. 51 al. 2
-abrogé
-Art. 67 al. 2, d)
-modifié
-Art. 68 al. 1, b)
-modifié
-Art. 75 al. 5
-modifié
-Art. 86 al. 2
-modifié
-Art. 90
-titre modifié
-Art. 90 al. 1
-modifié
-Art. 90 al. 2
-modifié
-Art. 93
-titre modifié
-Art. 93 al. 1
-modifié
-Art. 93 al. 5
-modifié
-Art. 97 al. 3
-modifié
-Art. 97 al. 4
-modifié
-Art. 98
-titre modifié
-Art. 98 al. 1
-modifié
-Art. 98 al. 2
-modifié
-Art. 102 al. 1
-modifié
-Art. 106 al. 2
-modifié
-Art. 108 al. 1
-modifié
-Art. 108 al. 4
-introduit
-Art. 127 al. 1
-modifié
-Art. 133
-titre modifié
-Art. 133 al. 1
-modifié
-Art. 133 al. 2
-modifié
-Art. 133 al. 3
-modifié
-Art. 133 al. 5
-modifié
-Art. 139 al. 1
-modifié
-Art. 139 al. 1, a)
-modifié
-Art. 157 al. 1
+Art. 50 al. 1
 modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+24.09.2019
 24.09.2019
 
 Entrée en
 vigueur
+01.08.2022
 01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+14.06.2022
+14.06.2022
+24.09.2019
+24.09.2019
+
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+
+2022_066
+2022_066
+2019_075
+2019_075
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+24.09.2019
+
+01.08.2019
+
+2019_075
 
 24.09.2019
 
@@ -3655,95 +4271,563 @@ vigueur
 2019_075
 
 24.09.2019
+
+01.08.2019
+
+2019_075
+
+24.09.2019
+24.09.2019
+
+01.08.2019
+01.08.2019
+
+2019_075
+2019_075
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+14.06.2022
+
+01.08.2022
+
+2022_066
+
+60
+
+2022_066
+2019_075
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2019_075
+2019_075
+
+411.0.11
+
+Scolarité obligatoire – R
+Elément touché
+Art. 50 al. 2
+Art. 51 al. 2
+Art. 52 al. 1
+Art. 57 al. 8
+Art. 58 al. 2
+Art. 59 al. 1
+Art. 65 al. 2
+Art. 66 al. 4
+Art. 67 al. 2, d)
+Art. 68 al. 1
+Art. 68 al. 1, b)
+Art. 71 al. 1
+Art. 71 al. 4
+Art. 75 al. 5
+Art. 79 al. 5
+Art. 80 al. 3
+Art. 80 al. 6
+Art. 81 al. 4
+Art. 82 al. 1, a)
+Art. 83 al. 3
+Art. 84 al. 1
+Art. 86 al. 2
+Art. 90
+Art. 90 al. 1
+Art. 90 al. 2
+Art. 90 al. 3
+Art. 91 al. 4
+Art. 91 al. 5
+Art. 93
+Art. 93 al. 1
+Art. 93 al. 4
+Art. 93 al. 5
+Art. 93 al. 5
+Art. 95 al. 3
+Art. 96 al. 1
+Art. 97 al. 1
+Art. 97 al. 3
+Art. 97 al. 4
+Art. 98
+Art. 98 al. 1
+Art. 98 al. 2
+Art. 98 al. 3
+Art. 100 al. 1
+Art. 102 al. 1
+Art. 102 al. 1
+Art. 104 al. 1
+Art. 104 al. 2
+Art. 106 al. 1
+Art. 106 al. 2
+Art. 106 al. 2
+Art. 106 al. 4
+
+Type de
+modification
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+Adoption
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
 04.07.2022
 04.07.2022
+14.06.2022
+14.06.2022
 04.07.2022
+14.06.2022
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+
+61
+
+Entrée en
+vigueur
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.07.2022
+01.07.2022
+01.08.2022
+01.08.2022
+01.07.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+
+Source (ROF depuis 2002)
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2019_075
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2019_075
+2019_075
+2019_075
+2022_066
+2022_066
+2022_066
+2022_087
+2022_087
+2022_066
+2022_066
+2022_087
+2022_066
+2022_066
+2022_066
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+
+411.0.11
+
+Scolarité obligatoire – R
+Elément touché
+Art. 107 al. 1
+Art. 108 al. 1
+Art. 108 al. 1
+Art. 108 al. 4
+Art. 109 al. 2
+Art. 109 al. 5
+Art. 110
+Art. 110 al. 1
+Art. 110 al. 3
+Art. 111
+Art. 111 al. 1
+Art. 112
+Art. 112 al. 1
+Art. 113
+Art. 113 al. 1
+Art. 114
+Art. 114 al. 1
+Art. 114 al. 2
+Art. 115 al. 2
+Art. 115 al. 3
+Art. 122 al. 1
+Art. 123 al. 1
+Art. 123 al. 2
+Art. 124 al. 2
+Art. 126 al. 1
+Art. 127 al. 1
+Art. 128 al. 1
+Art. 131 al. 2
+Art. 133
+Art. 133 al. 1
+Art. 133 al. 2
+Art. 133 al. 3
+Art. 133 al. 3
+Art. 133 al. 4
+Art. 133 al. 5
+Art. 139 al. 1
+Art. 139 al. 1, a)
+Art. 139 al. 1, a)
+Art. 147 al. 2
+Art. 147 al. 3
+Art. 148 al. 1
+Art. 149 al. 1, a)
+Art. 149 al. 1, b)
+Art. 157 al. 1
+Art. 157 al. 1
+
+Type de
+modification
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 18.12.2018
+14.06.2022
 
+62
+
+Entrée en
+vigueur
+01.08.2022
 01.08.2019
+01.08.2022
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.07.2022
-01.07.2022
-01.07.2022
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
+01.08.2022
+01.08.2022
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2022
+01.08.2022
 01.01.2020
 01.08.2019
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.01.2019
+01.08.2022
 
+Source (ROF depuis 2002)
+2022_066
+2019_075
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
 2019_075
 2019_075
 2019_075
 2019_075
+2022_066
+2022_066
 2019_075
 2019_075
 2019_075
-2019_075
-2022_087
-2022_087
-2022_087
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
 2018_127
-
-58
-
-2019_075
+2022_066

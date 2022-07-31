@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219644/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.0.11
 Reglement zum Gesetz über die obligatorische Schule
 (SchR)
-vom 19.04.2016 (Fassung in Kraft getreten am 01.07.2022)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.08.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
@@ -32,17 +32,17 @@ Beginn der Schulpflicht (Art. 6 Abs. 1 SchG)
 Die Gemeinden erstellen jährlich die Liste der auf ihrem Gebiet wohnhaften
 Kinder, welche die obligatorische Schule beginnen sollen, und benachrichtigen die betroffenen Eltern bis zum 31. Januar.
 2
-Die Primarschulleitung stellt zu Schuljahresbeginn sicher, dass die Schulpflicht auf der Grundlage der von den Gemeinden gelieferten Informationen
-erfüllt wird.
+Die Schuldirektion stellt zu Schuljahresbeginn sicher, dass die Schulpflicht
+auf der Grundlage der von den Gemeinden gelieferten Informationen erfüllt
+wird.
 Art. 2
 Ausnahme vom Schuleintrittsalter (Art. 6 Abs. 2 SchG)
 1
 Die Eltern können bis zum 30. März ein schriftliches Gesuch an das Schulinspektorat richten, um das Schuleintrittsalter ihres Kindes aufzuschieben.
 2
 Das Schulinspektorat bespricht sich mit den Eltern, bevor es die Ausnahme
-schriftlich bewilligt; eine Kopie der Bewilligung geht an die Schulleitung und
-an die Gemeinde, in der das Kind seinen Wohnsitz oder ständigen Aufenthalt
-hat.
+schriftlich bewilligt; eine Kopie der Bewilligung geht an die Schuldirektion
+und an die Gemeinde, in der das Kind seinen Wohnsitz oder ständigen Aufenthalt hat.
 
 1
 
@@ -71,7 +71,7 @@ Schülerinnen und Schüler, die während der obligatorischen Schulzeit in die
 Schweiz ziehen oder die nach einem privaten Unterricht in die öffentliche
 Schule übertreten, werden in der Regel in das Schuljahr und in den Klassentypus aufgenommen, die ihrem Alter und Bildungsstand entsprechen. Bei Bedarf können Evaluationen durchgeführt werden.
 5
-Die Schulleitung entscheidet über die Klassenzuteilung.
+Die Schuldirektion entscheidet über die Klassenzuteilung.
 Art. 4
 Ständiger Aufenthaltsort (Art. 13 Abs. 1 SchG)
 1
@@ -94,15 +94,15 @@ Art. 5
 Schulkreiswechsel (Art. 14 SchG) – Verfahren
 1
 Das für den Wohnsitz oder ständigen Aufenthaltsort der Schülerin oder des
-Schülers zuständige Schulinspektorat entscheidet auf begründetes schriftliches Gesuch der Eltern, der Schulleitung oder der Kinderschutzbehörde hin
+Schülers zuständige Schulinspektorat entscheidet auf begründetes schriftliches Gesuch der Eltern, der Schuldirektion oder der Kinderschutzbehörde hin
 über einen Schulkreiswechsel. Geht das Gesuch nicht von den Eltern aus, so
 werden diese angehört.
 2
 Vor dem Entscheid über einen Schulkreiswechsel holt das Schulinspektorat
-die Stellungnahme der betroffenen Gemeinden und Schulleitungen ein. Zieht
-der Schulkreiswechsel auch einen Wechsel des Inspektoratskreises nach sich,
-so wird auch die Stellungnahme des betroffenen Schulinspektorats eingeholt.
-Erfolgt der Schulkreiswechsel für einen Zeitraum von drei Monaten oder weniger, ist die Stellungnahme der Gemeinden jedoch nicht erforderlich.
+die Stellungnahme der betroffenen Gemeinden und Schuldirektionen ein.
+Zieht der Schulkreiswechsel auch einen Wechsel des Inspektoratskreises
+nach sich, so wird auch die Stellungnahme des betroffenen Schulinspektorats
+eingeholt. Erfolgt der Schulkreiswechsel für einen Zeitraum von drei Monaten oder weniger, ist die Stellungnahme der Gemeinden jedoch nicht erforderlich.
 3
 Wird der Schulkreiswechsel für eine Schülerin oder einen Schüler verlangt,
 die oder der ins Förderprogramm «Sport-Kunst-Ausbildung» aufgenommen
@@ -321,7 +321,9 @@ Art. 21
 Erster Zyklus (Art. 8 Abs. 2 SchG)
 1
 Die Gemeinde oder Gemeinden eines Schulkreises können auf Antrag der
-Primarschulleitung beschliessen, die Schülerinnen und Schüler des ersten Zyklus (1–4H) in einer einzigen Klasse gemeinsam zu unterrichten, sofern folgende Voraussetzungen erfüllt sind:
+Schuldirektion beschliessen, die Schülerinnen und Schüler des ersten Zyklus
+(1–4H) in einer einzigen Klasse gemeinsam zu unterrichten, sofern folgende
+Voraussetzungen erfüllt sind:
 a) Eine genügende Anzahl Schülerinnen und Schüler besuchen über einen
 längeren Zeitraum den gemeinsamen Unterricht.
 b) Es sind geeignete Räumlichkeiten vorhanden.
@@ -369,7 +371,7 @@ und Schüler organisieren. Der Austausch kann mit einer Schule des anderssprachi
 Erfolgt der Sprachaustausch in Form eines Aufenthalts, mit oder ohne Übernachtungen, so darf die Aufenthaltsdauer nicht länger als zehn Schultage pro
 Schuljahr betragen.
 3
-Die Schulleitung genehmigt die Sprachaufenthalte.
+Die Schuldirektion genehmigt die Sprachaufenthalte.
 4
 Finden die Sprachaufenthalte in der Schweiz statt, so sind sie für die Schülerinnen und Schüler obligatorisch und unentgeltlich. Die Eltern tragen einzig
 die Verpflegungskosten innerhalb der vom Staatsrat gesetzten Grenzen.
@@ -414,7 +416,7 @@ Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG)
 Aktivitäten oder Unterrichtssequenzen können nicht nur im spezifischen
 Fremdsprachenunterricht, sondern auch in anderen Fächern in der Partnersprache unterrichtet werden.
 2
-Die Schulleitung legt die Modalitäten im Rahmen des allgemeinen Konzepts für den Sprachenunterricht fest und unterbreitet ihren Vorschlag dem
+Die Schuldirektion legt die Modalitäten im Rahmen des allgemeinen Konzepts für den Sprachenunterricht fest und unterbreitet ihren Vorschlag dem
 Schulinspektorat zur Genehmigung.
 3
 An Schulen, an denen Aktivitäten und Unterrichtssequenzen in der Partnersprache eingeführt wurden, sind diese für die Schülerinnen und Schüler obligatorisch.
@@ -428,7 +430,7 @@ Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG)
 1
 Es können zweisprachige Klassen gebildet werden, wobei die Sprachkenntnisse der Schülerinnen und Schüler und die lokalen Gegebenheiten, insbesondere die Verfügbarkeit von Lehrpersonen, berücksichtigt werden.
 2
-Die Schulleitung legt die Modalitäten im Rahmen des allgemeinen Konzepts für den Sprachenunterricht fest und unterbreitet ihren Vorschlag dem
+Die Schuldirektion legt die Modalitäten im Rahmen des allgemeinen Konzepts für den Sprachenunterricht fest und unterbreitet ihren Vorschlag dem
 Schulinspektorat zur Genehmigung. Die Gemeinden müssen ebenfalls ihre
 Zustimmung erteilen.
 3
@@ -436,8 +438,10 @@ Der Besuch einer zweisprachigen Klasse ist für die Schülerinnen und Schüler f
 Gründen ist es einer Schülerin oder einem Schüler gestattet, die Teilnahme
 abzubrechen.
 4
-Die Schulleitung entscheidet darüber, ob eine Schülerin oder ein Schüler in
-eine zweisprachige Klasse aufgenommen werden kann. Sie berücksichtigt dabei die Stellungnahme der Lehrpersonen sowie die Schulergebnisse der einzelnen Schülerinnen und Schüler, ihr Verhalten, ihr Engagement und ihre
+Die Schuldirektion entscheidet darüber, ob eine Schülerin oder ein Schüler
+in eine zweisprachige Klasse aufgenommen werden kann. Sie berücksichtigt
+dabei die Stellungnahme der Lehrpersonen sowie die Schulergebnisse der
+einzelnen Schülerinnen und Schüler, ihr Verhalten, ihr Engagement und ihre
 schulische Eigenverantwortung.
 5
 Übersteigt die Zahl der in Frage kommenden Schülerinnen und Schüler die
@@ -460,7 +464,7 @@ Allgemeiner Schulbetrieb
 Art. 27
 Schulordnung
 1
-Die Schulleitung erlässt in Zusammenarbeit mit den Lehrpersonen eine
+Die Schuldirektion erlässt in Zusammenarbeit mit den Lehrpersonen eine
 Schulordnung, in der der Schulbetrieb und die Schulhausregeln festgelegt
 werden.
 2
@@ -480,11 +484,12 @@ Art. 28
 Mitwirkung von Dritten in der Schule
 1
 Mit Ausnahme des Schulpersonals und der Studierenden, die ein Praktikum
-absolvieren, müssen Personen, die für die Schülerinnen und Schülern punktuelle Leistungen erbringen sollen, vorab die Zustimmung der Schulleitung einholen; diese prüft, ob deren Mitwirkung zweckmässig ist.
+absolvieren, müssen Personen, die für die Schülerinnen und Schülern punktuelle Leistungen erbringen sollen, vorab die Zustimmung der Schuldirektion
+einholen; diese prüft, ob deren Mitwirkung zweckmässig ist.
 2
 Die Mitwirkung muss den Aufgaben und Zielen der Schule entsprechen.
 3
-Bestehen Zweifel hinsichtlich der Zweckmässigkeit oder Qualität einer Mitwirkung oder bei regelmässiger Mitwirkung, leitet die Schulleitung das Gesuch an das Amt für obligatorischen Unterricht (das Amt) weiter.
+Bestehen Zweifel hinsichtlich der Zweckmässigkeit oder Qualität einer Mitwirkung oder bei regelmässiger Mitwirkung, leitet die Schuldirektion das Gesuch an das Amt für obligatorischen Unterricht (das Amt) weiter.
 4
 Die gesetzlich berechtigten oder von der Direktion anerkannten Partner sind
 von Amtes wegen befugt, in den Schulen mitzuwirken. Vorbehalten bleibt
@@ -529,7 +534,8 @@ wenn eine Klasse die Lehrperson oder den Unterrichtsort wechselt.
 Art. 31
 Unterrichtszeiten der Klassen
 1
-Die Schulleitung erstellt in Zusammenarbeit mit den Lehrpersonen die Planung der Unterrichtszeiten und legt sie den Gemeinden und dem Schulinspektorat zur Genehmigung sowie dem Elternrat zur Information vor.
+Die Schuldirektion erstellt in Zusammenarbeit mit den Lehrpersonen die
+Planung der Unterrichtszeiten und legt sie den Gemeinden und dem Schulinspektorat zur Genehmigung sowie dem Elternrat zur Information vor.
 2
 An der Primarschule müssen die Lektionen in Blockzeiten (volle Halbtage)
 organisiert werden, die für alle Klassen des Schulkreises identisch sind. Das
@@ -538,8 +544,7 @@ wenn dies für die Organisation der Schülertransporte erforderlich ist.
 3
 An der Orientierungsschule sind die Lektionen nach Möglichkeit so zusammenzulegen, dass Blockzeiten entstehen (volle Halbtage).
 4
-Jede punktuelle Änderung der Unterrichtszeiten muss von der Schulleitung
-genehmigt werden.
+Jede punktuelle Änderung der Unterrichtszeiten muss von der Schuldirektion genehmigt werden.
 Art. 32
 Schulzeit
 1
@@ -573,11 +578,12 @@ Kulturtagen durchgeführt werden, jedoch pro Schuljahr höchstens während
 10 Tagen. Diese Aktivitäten müssen Ziele verfolgen, die einen Bezug zu den
 Lehrplänen aufweisen.
 2
-Für die schulischen Aktivitäten stellen die Schulleitungen den Gemeinden
+Für die schulischen Aktivitäten stellen die Schuldirektionen den Gemeinden
 im Rahmen der Erstellung der Gemeindevoranschläge vorab ein Finanzierungsgesuch. Die Modalitäten des Gesuchs werden von den Gemeinden festgelegt.
 3
-Die Lehrperson informiert die Schulleitung über die Organisation einer Aktivität. Besondere Aufmerksamkeit wird dabei dem Betreuungsverhältnis und
-der Sicherheit der Schülerinnen und Schüler geschenkt.
+Die Lehrperson informiert die Schuldirektion über die Organisation einer
+Aktivität. Besondere Aufmerksamkeit wird dabei dem Betreuungsverhältnis
+und der Sicherheit der Schülerinnen und Schüler geschenkt.
 4
 Der Elternrat und/oder die Eltern werden über die schulischen Aktivitäten
 informiert. Für Aktivitäten, die im Ausland stattfinden, ist die Zustimmung
@@ -585,8 +591,8 @@ der Eltern erforderlich.
 5
 Alle Schülerinnen und Schüler nehmen an den schulischen Aktivitäten teil,
 ausser eine Schülerin oder ein Schüler verfügt über eine individuelle Dispens
-der Schulleitung aus stichhaltigen Gründen. Die dispensierte Schülerin oder
-der dispensierte Schüler bleibt, ausser im Fall von Krankheit oder Unfall, unter der Verantwortung und Aufsicht der Schule
+der Schuldirektion aus stichhaltigen Gründen. Die dispensierte Schülerin
+oder der dispensierte Schüler bleibt, ausser im Fall von Krankheit oder Unfall, unter der Verantwortung und Aufsicht der Schule.
 6
 Die Direktion kann Richtlinien zu den schulischen Aktivitäten erlassen oder
 Empfehlungen dazu abgeben.
@@ -634,19 +640,39 @@ gewähren.
 Für die Gewährung von mehr als einem Urlaubstag ist die Direktion zuständig, ebenso für die Gewährung eines Urlaubs für mehrere Schulkreise oder
 für alle Schulen des Kantons.
 3
-Die Schulleitung kann während der Schulzeit für sämtliche Lehrpersonen
+Die Schuldirektion kann während der Schulzeit für sämtliche Lehrpersonen
 eine pädagogische Weiterbildung von einem Tag oder zwei Halbtagen pro
 Schuljahr organisieren. Die Schülerinnen und Schüler haben in dieser Zeit
-schulfrei. Die Schulleitung legt dem Schulinspektorat die Daten und den Inhalt der Weiterbildung zur Genehmigung vor. Zusätzliche Weiterbildungstage finden ausserhalb der Schulzeit statt.
+schulfrei. Die Schuldirektion legt dem Schulinspektorat die Daten und den
+Inhalt der Weiterbildung zur Genehmigung vor. Zusätzliche Weiterbildungstage finden ausserhalb der Schulzeit statt.
 4
 Den Eltern und Gemeinden wird so früh wie möglich mitgeteilt, wann die
 Schülerinnen und Schüler schulfrei haben.
-
+Art. 36a Jokertage (Art. 21 Abs. 2 SchG)
+1
+Jokertage dürfen nicht am ersten Schultag des Schuljahres, während schulischer Aktivitäten im Sinne von Artikel 33 und der Durchführung von kantonalen, interkantonalen oder internationalen Referenztests bezogen werden.
 14
 
 411.0.11
 
 Obligatorische Schule – R
+
+Zu Beginn des Schuljahres kann die Schuldirektion andere besondere Anlässe festlegen, an denen Jokertage nicht eingesetzt werden können.
+3
+Jokertage können kumuliert werden. Nicht bezogene Jokertage können nicht
+auf das nächste Schuljahr übertragen werden.
+4
+Im Falle von ungerechtfertigten Absenzen einer Schülerin oder eines Schülers kann die Schuldirektion den Bezug von Jokertagen einschränken oder
+verweigern.
+5
+Die Eltern informieren die Schule mindestens eine Woche im Voraus über
+die Inanspruchnahme eines Jokertages.
+6
+Die Eltern tragen die Verantwortung für den Urlaub, den sie für ihre Kinder
+beantragen und sorgen dafür, dass ihre Kinder dem Lernprogramm folgen.
+Auf Verlangen der Schule holen die Schülerinnen und Schüler den Stoff und
+die verpassten Prüfungen nach.
+2
 
 Art. 37
 
@@ -664,21 +690,27 @@ der die Schülerin oder der Schüler aktiv teilnimmt;
 d) an der Orientierungsschule ein Praktikum, eine Prüfung oder eine andere Veranstaltung im Zusammenhang mit der Berufswahl, sofern dies
 nicht ausserhalb der Schulzeit stattfinden kann.
 2
-Unmittelbar vor oder nach den Schulferien oder einem Feiertag wird grundsätzlich kein Urlaub gewährt, ausser aus einem der Gründe nach Absatz 1.
+…
 Art. 38
 
 Urlaub für eine Schülerin oder einen Schüler (Art. 21 SchG) –
 Verfahren
 1
 Das Urlaubsgesuch muss rechtzeitig im Voraus, spätestens, wenn der Grund
-bekannt ist, in schriftlicher Form bei der Schulleitung eingereicht werden.
+bekannt ist, in schriftlicher Form bei der Schuldirektion eingereicht werden.
 Das begründete Gesuch wird gegebenenfalls mit Unterlagen belegt und von
 den Eltern unterzeichnet.
-2
+
+15
+
+411.0.11
+
+Obligatorische Schule – R
+
 Im Gesuch wird angegeben, wie viele Kinder betroffen sind und in welchem
 Schuljahr sie sich befinden. Sind von einem Gesuch sowohl Schülerinnen
 und Schüler der Primarschule als auch der Orientierungsschule betroffen, so
-ist ein gemeinsamer Entscheid der Schulleitungen erforderlich.
+ist ein gemeinsamer Entscheid der Schuldirektionen erforderlich.
 3
 Der Entscheid wird den Eltern schriftlich mitgeteilt.
 4
@@ -687,14 +719,9 @@ beantragen, und sorgen dafür, dass die Lernprogramme weitergeführt werden. Auf
 und die verpassten Prüfungen nach. Überlagert sich der Urlaub mit einer ordentlichen Prüfungsperiode, so müssen besondere Massnahmen getroffen
 werden.
 5
-Die Schulleitungen sind für Entscheide über einen Urlaub von bis zu vier
+Die Schuldirektionen sind für Entscheide über einen Urlaub von bis zu vier
 Wochen oder 20 Tagen pro Schuljahr zuständig. Über längere Urlaube entscheidet die Direktion.
-
-15
-
-411.0.11
-
-Obligatorische Schule – R
+2
 
 Art. 38a Vorübergehender Besuch einer Schule im Ausland
 1
@@ -719,8 +746,14 @@ auf, um den Grund der Abwesenheit abzuklären. Ergeben ihre Nachforschungen kein
 Hilfe der Gemeinden. Sie ist dabei befugt, alle zweckdienlichen Massnahmen
 zu ergreifen, um die Schülerin oder den Schüler aufzufinden. Allfällige
 Kosten, die dabei entstehen, gehen zulasten der Eltern.
-3
-Eine Absenz wegen Krankheit oder Unfall muss mit einem ärztlichen Zeugnis an die Schulleitung belegt werden, wenn sie länger als vier aufeinanderfolgende Schultage dauert, Wochenenden und Feiertage nicht eingeschlossen,
+
+16
+
+411.0.11
+
+Obligatorische Schule – R
+
+Eine Absenz wegen Krankheit oder Unfall muss mit einem ärztlichen Zeugnis an die Schuldirektion belegt werden, wenn sie länger als vier aufeinanderfolgende Schultage dauert, Wochenenden und Feiertage nicht eingeschlossen,
 oder wenn sie wiederholt erfolgt.
 4
 Wird aus gesundheitlichen Gründen um eine Dispens für ein bestimmtes
@@ -732,19 +765,14 @@ Bei Absenzen aus anderen Gründen können andere schriftliche Bescheinigungen ve
 Auf Verlangen der Schule holen die Schülerinnen und Schüler den Stoff
 und die verpassten Prüfungen nach. Überlagert sich die Abwesenheit mit einer ordentlichen Prüfungsperiode, müssen besondere Massnahmen getroffen
 werden.
-
-16
-
-411.0.11
-
-Obligatorische Schule – R
+3
 
 Art. 39a Wiederholte oder längere Absenzen
 1
 Wenn die Absenzen einer Schülerin oder eines Schülers, unabhängig von
 der Begründung, so zahlreich sind, dass man nicht annehmen kann, dass sie
 oder er den Unterricht regelmässig besucht hat, insbesondere wenn die Abwesenheit mehr als 60 aufeinanderfolgende oder nicht aufeinanderfolgende
-Schultage gedauert hat, kann die Schulleitung nach Rücksprache mit den
+Schultage gedauert hat, kann die Schuldirektion nach Rücksprache mit den
 betreffenden Lehrpersonen beschliessen, das Schuljahr nicht zu validieren.
 Dieses wird nicht angerechnet.
 2
@@ -755,10 +783,9 @@ Absenzen auf Veranlassung der Eltern (Art. 32 SchG)
 1
 Bleibt eine Schülerin oder ein Schüler auf Veranlassung der Eltern ungerechtfertigt der Schule fern oder trifft sie oder er wiederholt verspätet zum
 Unterricht ein oder wurde ein Urlaub gestützt auf unwahren Angaben
-gewährt, so verzeigt die Schulleitung die Eltern beim Oberamt.
+gewährt, so verzeigt die Schuldirektion die Eltern beim Oberamt.
 2
-Die Direktion setzt die Schulleitung über den Ausgang einer Anzeige wegen
-Verletzung der Schulpflicht in Kenntnis.
+Die Direktion setzt die Schuldirektion über den Ausgang einer Anzeige wegen Verletzung der Schulpflicht in Kenntnis.
 3
 Vorbehalten bleibt eine Meldung an die Kinderschutzbehörde gemäss Artikel 102.
 Art. 41
@@ -766,20 +793,6 @@ Absenzenkontrolle
 1
 Die Lehrerinnen und Lehrer kontrollieren die Absenzen der Schülerinnen
 und Schüler und tragen diese entsprechend den Vorgaben der Direktion ein.
-Art. 42
-Konfessioneller Religionsunterricht (Art. 23 SchG)
-1
-Die Direktion setzt die Anzahl Unterrichtslektionen für den Religionsunterricht fest und holt dazu vorab die Stellungnahme der anerkannten Kirchen
-und Religionsgemeinschaften ein.
-2
-Auf Gesuch der zuständigen kirchlichen Behörden gibt die Schulleitung den
-Schülerinnen und Schülern, die sich auf wichtige Kultushandlungen vorbereiten möchten, im gegenseitigen Einvernehmen bis zu zwei Tage pro Ereignis
-frei.
-3
-Die Eltern übergeben ihre schriftliche Erklärung, dass ihr Kind den konfessionellen Religionsunterricht nicht besuchen wird, vor Beginn des Schuljahres der Schulleitung. Schülerinnen und Schüler, die das 16. Altersjahr vollendet haben, können diese Erklärung selber abgeben.
-4
-Die dispensierten Schülerinnen und Schüler stehen unter der Verantwortung
-und Aufsicht der Schule.
 
 17
 
@@ -787,6 +800,20 @@ und Aufsicht der Schule.
 
 Obligatorische Schule – R
 
+Art. 42
+Konfessioneller Religionsunterricht (Art. 23 SchG)
+1
+Die Direktion setzt die Anzahl Unterrichtslektionen für den Religionsunterricht fest und holt dazu vorab die Stellungnahme der anerkannten Kirchen
+und Religionsgemeinschaften ein.
+2
+Auf Gesuch der zuständigen kirchlichen Behörden gibt die Schuldirektion
+den Schülerinnen und Schülern, die sich auf wichtige Kultushandlungen vorbereiten möchten, im gegenseitigen Einvernehmen bis zu zwei Tage pro Ereignis frei.
+3
+Die Eltern übergeben ihre schriftliche Erklärung, dass ihr Kind den konfessionellen Religionsunterricht nicht besuchen wird, vor Beginn des Schuljahres der Schuldirektion. Schülerinnen und Schüler, die das 16. Altersjahr
+vollendet haben, können diese Erklärung selber abgeben.
+4
+Die dispensierten Schülerinnen und Schüler stehen unter der Verantwortung
+und Aufsicht der Schule.
 Art. 43
 Projekte zur Schulentwicklung (Art. 24 SchG)
 1
@@ -817,6 +844,11 @@ Klasse gemeinsam unterrichtet.
 2
 Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 Abs. 3 des Schulgesetzes wird auf der Grundlage der Gesamtzahl der
 Schülerinnen und Schüler der 1H und 2H wie folgt bestimmt:
+18
+
+411.0.11
+
+Obligatorische Schule – R
 Anzahl Schüler/innen
 
 Anzahl Klassen
@@ -862,12 +894,6 @@ Anzahl Klassen
 10 Klassen
 
 ...
-
-18
-
-411.0.11
-
-Obligatorische Schule – R
 
 Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse integriert
 ist und verstärkte sonderpädagogische Massnahmen erhält, wird im Schulkreis oder in der Schule dreifach gezählt.
@@ -932,6 +958,14 @@ Anzahl Klassen
 234 bis 254 Schüler/innen
 
 12 Klassen
+19
+
+411.0.11
+
+Obligatorische Schule – R
+Anzahl Schüler/innen
+
+Anzahl Klassen
 
 255 bis 275 Schüler/innen
 
@@ -980,15 +1014,6 @@ Anzahl Klassen
 486 bis 506 Schüler/innen
 
 24 Klassen
-
-19
-
-411.0.11
-
-Obligatorische Schule – R
-Anzahl Schüler/innen
-
-Anzahl Klassen
 
 507 bis 527 Schüler/innen
 
@@ -1058,7 +1083,14 @@ Anzahl Klassen
 
 Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse integriert
 ist und verstärkte sonderpädagogische Massnahmen erhält, wird im Schulkreis oder in der Schule dreifach gezählt.
-4
+3
+
+20
+
+411.0.11
+
+Obligatorische Schule – R
+
 Übertrifft eine Klasse die Grenze von 26 Schülerinnen und Schülern, so
 müssen sämtliche Möglichkeiten zur Klassenorganisation innerhalb einer
 Schule vom Schulinspektorat geprüft werden. Namentlich kann das Schulinspektorat einer Klasse pädagogischen Stützunterricht gewähren.
@@ -1066,7 +1098,7 @@ Schule vom Schulinspektorat geprüft werden. Namentlich kann das Schulinspektora
 Eine Förderklasse im Sinne von Artikel 86 Abs. 3 zählt mindestens 6 und
 höchstens 11 Schülerinnen und Schüler. Die Anzahl Klassen wird wie folgt
 bestimmt:
-3
+4
 
 Anzahl Schüler/innen
 
@@ -1081,12 +1113,6 @@ Anzahl Klassen
 2 Klassen
 
 ...
-
-20
-
-411.0.11
-
-Obligatorische Schule – R
 
 Art. 46
 
@@ -1112,11 +1138,17 @@ Art. 47
 Klassenbestände (Art. 26 und 27 SchG) – Primarschule
 d) Verteilung der Primarklassen
 1
-Die Primarschulleitung organisiert die Klassen gemäss der dem Schulkreis
-oder der Schule zugewiesenen Anzahl Klassen. Sie verteilt ebenfalls die
-Schülerinnen und Schüler auf die Klassen und die Klassen auf die Schulräume. Diese Verteilung wird den Gemeinden und dem Schulinspektorat zur Genehmigung vorgelegt.
+Die Schuldirektion organisiert die Klassen gemäss der dem Schulkreis oder
+der Schule zugewiesenen Anzahl Klassen. Sie verteilt ebenfalls die Schülerinnen und Schüler auf die Klassen und die Klassen auf die Schulräume. Diese Verteilung wird den Gemeinden und dem Schulinspektorat zur Genehmigung vorgelegt.
 2
-Die Primarschulleitung teilt die Klassen den Lehrerinnen und Lehrern zu.
+Die Schuldirektion teilt die Klassen den Lehrerinnen und Lehrern zu.
+
+21
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 48
 
 Klassenbestände (Art. 26 und 27 SchG) – Orientierungsschule
@@ -1145,11 +1177,6 @@ Eine Sekundarklasse zählt mindestens 14 und höchstens 27 Schülerinnen
 und Schüler. Die Anzahl Klassen wird wie folgt bestimmt:
 2
 
-21
-
-411.0.11
-
-Obligatorische Schule – R
 Anzahl Schüler/innen
 
 Anzahl Klassen
@@ -1213,6 +1240,12 @@ Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse integriert
 ist und verstärkte sonderpädagogische Massnahmen erhält, wird im Schulkreis oder in der Schule dreifach gezählt.
 5
 
+22
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 49
 
 Klassenbestände (Art. 26 und 27 SchG) – Orientierungsschule
@@ -1229,15 +1262,8 @@ c) Verteilung der Klassen an der Orientierungsschule
 Die Schuldirektion organisiert die Klassen gemäss der ihrer Schule zugewiesenen Anzahl Klassen. Sie verteilt ebenfalls die Schülerinnen und Schüler
 auf die Klassen und die Klassen auf die Schulräume. Diese Verteilung wird
 den Gemeinden und dem Schulinspektorat zur Genehmigung vorgelegt.
-22
-
-411.0.11
-
-Obligatorische Schule – R
 2
-
 Die Schuldirektion teilt die Klassen den Lehrerinnen und Lehrern zu.
-
 Art. 51
 Halbklassenunterricht
 1
@@ -1249,7 +1275,7 @@ Art. 52
 Aufgaben der Gemeinden
 1
 Die Gemeinden führen die Schülerstatistik, verfolgen die Entwicklung der
-Schülerzahlen und planen in Zusammenarbeit mit der Schulleitung entsprechende Klasseneröffnungen und Klassenschliessungen.
+Schülerzahlen und planen in Zusammenarbeit mit der Schuldirektion entsprechende Klasseneröffnungen und Klassenschliessungen.
 Art. 53
 Eröffnung und Schliessung von Klassen (Art. 27 SchG)
 1
@@ -1260,6 +1286,13 @@ Wenn besondere Umstände es rechtfertigen, kann die Direktion anstelle einer Kla
 3
 Ausnahmsweise kann die Direktion auch nach dem 15. Mai die Eröffnung
 einer Klasse bewilligen, vor allem bei einer starken Zuwanderung.
+
+23
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 54
 Beibehaltung einer Klasse (Art. 27 SchG)
 1
@@ -1273,13 +1306,6 @@ mit mehr als zwei aufeinanderfolgenden Schuljahren zur Folge hätte;
 d) an der Orientierungsschule: wenn sie die einzige ihres Klassentypus ist.
 2
 Überdies bleibt Artikel 27 Absatz 3 des Schulgesetzes vorbehalten.
-
-23
-
-411.0.11
-
-Obligatorische Schule – R
-
 3 Eltern
 Art. 55
 Information der Eltern (Art. 30 SchG)
@@ -1307,7 +1333,13 @@ Zusammenarbeit von Eltern und Schule (Art. 30 SchG)
 Die Eltern ermuntern und unterstützen ihr Kind beim Lernen, indem sie ein
 günstiges Lernumfeld schaffen und darauf achten, dass die ausserschulischen
 Aktivitäten des Kindes die Schularbeit nicht beeinträchtigen.
-2
+
+24
+
+411.0.11
+
+Obligatorische Schule – R
+
 Sie sorgen dafür, dass ihr Kind zweckmässig und angemessen ausgerüstet
 ist.
 3
@@ -1323,15 +1355,10 @@ von der Schule vorgesehenen Zeiten für Besuche oder Kontakte.
 7
 Die Schulen können den Eltern und ihren Kindern vorschlagen, eine Charta
 zu unterzeichnen, die alle beteiligten Parteien verpflichtet, sich an die vereinbarten Regeln zu halten.
-24
-
-411.0.11
-
-Obligatorische Schule – R
-
-Bei Schwierigkeiten in der Zusammenarbeit können die Schulleitung oder
-die Eltern ein Gespräch verlangen.
 8
+Bei Schwierigkeiten in der Zusammenarbeit können die Schuldirektion oder
+die Eltern ein Gespräch verlangen.
+2
 
 Art. 58
 Elternrat (Art. 31 SchG) – Rolle
@@ -1341,18 +1368,25 @@ Anliegen der Eltern sowie die Interessen der Schülerinnen und Schüler im
 Allgemeinen. Der Elternrat wird weder über Einzelfälle informiert noch befasst er sich mit solchen.
 2
 Der Elternrat kann Aufgaben übernehmen, die das Schulleben betreffen. Er
-kann in Absprache mit der Schulleitung verschiedene Aktionen oder Aktivitäten organisieren, an denen er teilnimmt.
+kann in Absprache mit der Schuldirektion verschiedene Aktionen oder Aktivitäten organisieren, an denen er teilnimmt.
 Art. 59
 Elternrat (Art. 31 SchG) – Bildung
 1
-Die Gemeinden bilden in Zusammenarbeit mit der Schulleitung den Elternrat. Das Schulreglement der Gemeinde regelt namentlich die Anzahl Mitglieder und die Ernennung der Mitglieder sowie allgemein die Organisation und
-die Arbeitsweise.
+Die Gemeinden bilden in Zusammenarbeit mit der Schuldirektion den Elternrat. Das Schulreglement der Gemeinde regelt namentlich die Anzahl Mitglieder und die Ernennung der Mitglieder sowie allgemein die Organisation
+und die Arbeitsweise.
 2
 Die Mitglieder werden für mindestens drei Jahre ernannt. Die Gemeinden
 können eine Höchstdauer festlegen.
 3
 Die Gemeinden können eine Person, die der Arbeitsweise oder dem Ansehen des Elternrates oder der Schule schadet, ihres Amtes entheben. Dieser
 Verfügung muss, ausser in schweren Fällen, eine Verwarnung vorausgehen.
+
+25
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 60
 Elternrat (Art. 31 SchG) – Versammlungen
 1
@@ -1366,13 +1400,6 @@ gemäss der entsprechenden kantonalen Gesetzgebung zu behandeln.
 2
 Auf Verlangen der oder des Vorsitzenden können die Mitglieder sowie die
 Person, die das Sekretariat führt, zur Verschwiegenheit über die an den Sitzungen behandelten Geschäfte verpflichtet werden.
-
-25
-
-411.0.11
-
-Obligatorische Schule – R
-
 4 Schülerinnen und Schüler
 4.1
 
@@ -1403,22 +1430,11 @@ Pflichten (Art. 34 SchG)
 1
 Die Schülerinnen und Schüler besuchen die Schule zu den festgelegten
 Zeiten.
-2
 Sie arbeiten sorgfältig, aufmerksam und regelmässig und nehmen aktiv am
 Schulleben teil.
 3
 Sie tragen zu einem guten Klassenklima bei.
-4
-Sie tragen Sorge zum bereitgestellten Material und Mobiliar sowie zu den
-Räumlichkeiten, die ihnen zur Verfügung gestellt werden. Bei Diebstahl,
-Schaden oder Verlust sind sie für ihre persönlichen Effekten verantwortlich.
-Art. 65
-Hausaufgaben
-1
-Ab der 3H können die Lehrpersonen den Schülerinnen und Schülern gemäss
-den Empfehlungen des Amtes Hausaufgaben erteilen.
 2
-Die Schulleitungen achten auf eine einheitliche Praxis innerhalb ihrer Schule.
 
 26
 
@@ -1426,6 +1442,19 @@ Die Schulleitungen achten auf eine einheitliche Praxis innerhalb ihrer Schule.
 
 Obligatorische Schule – R
 
+Sie tragen Sorge zum bereitgestellten Material und Mobiliar sowie zu den
+Räumlichkeiten, die ihnen zur Verfügung gestellt werden. Bei Diebstahl,
+Schaden oder Verlust sind sie für ihre persönlichen Effekten verantwortlich.
+4
+
+Art. 65
+Hausaufgaben
+1
+Ab der 3H können die Lehrpersonen den Schülerinnen und Schülern gemäss
+den Empfehlungen des Amtes Hausaufgaben erteilen.
+2
+Die Schuldirektionen achten auf eine einheitliche Praxis innerhalb ihrer
+Schule.
 Art. 66
 Verbote
 1
@@ -1443,7 +1472,7 @@ Bei einem Verstoss gegen dieses Verbot kann die Schule diese Gegenstände
 und Produkte umgehend einziehen. Der Zugriff auf den Inhalt eines Mobiltelefons ist nur mit dem Einverständnis der Eigentümerin oder des Eigentümers
 möglich.
 4
-Sie werden der Schülerin oder dem Schüler oder den Eltern wieder ausgehändigt, und zwar zu einem von der Schulleitung bestimmten Zeitpunkt innerhalb einer Frist von spätestens zwei Wochen nach dem Einziehen des Gegenstands.
+Sie werden der Schülerin oder dem Schüler oder den Eltern wieder ausgehändigt, und zwar zu einem von der Schuldirektion bestimmten Zeitpunkt innerhalb einer Frist von spätestens zwei Wochen nach dem Einziehen des Gegenstands.
 5
 Vorbehalten bleiben strafrechtliche und kinderschutzrechtliche Bestimmungen.
 Art. 67
@@ -1454,7 +1483,15 @@ Schülerin oder dem Schüler geeignete erzieherische Massnahmen.
 2
 Insbesondere kann die Lehrerin oder der Lehrer:
 a) von ihr oder ihm verlangen, den Schaden zu beheben;
-b) ihr oder ihm eine zusätzliche Arbeit zuhause oder in der Schule auferlegen;
+27
+
+411.0.11
+
+Obligatorische Schule – R
+
+b)
+
+ihr oder ihm eine zusätzliche Arbeit zuhause oder in der Schule auferlegen;
 c) sie oder ihn Schüler vorübergehend aus dem Schulzimmer weisen;
 d) ihr oder ihm eine erzieherische Aufgabe geben, die während oder ausserhalb der Schulzeit zu erledigen ist und pro Verstoss höchstens zwei
 Stunden dauert.
@@ -1462,24 +1499,16 @@ Stunden dauert.
 Die erzieherischen Massnahmen können kumuliert werden.
 4
 Bussen oder finanzielle Entschädigungen sind nicht erlaubt.
-
-27
-
-411.0.11
-
-Obligatorische Schule – R
-
+5
 Die Schülerin oder der Schüler bleibt unter der Verantwortung und Aufsicht
 der Schule.
 6
 Muss die Schülerin oder der Schüler ausserhalb der Schulzeit nachsitzen, so
 wird dies ihren oder seinen Eltern im Voraus mitgeteilt.
-5
-
 Art. 68
 Disziplinarmassnahmen (Art. 39 SchG)
 1
-Die Schulleitung ist für folgende Disziplinarmassnahmen zuständig:
+Die Schuldirektion ist für folgende Disziplinarmassnahmen zuständig:
 a) Verweis;
 b) erzieherische Aufgabe im Umfang von drei bis achtzehn Stunden pro
 Verstoss, die während oder ausserhalb der Schulzeit ausgeführt werden
@@ -1504,19 +1533,19 @@ Die Schülerin oder der Schüler bleibt unter der Verantwortung und Aufsicht
 der Schule, ausser während der Dauer des Ausschlusses vom Unterricht oder
 von einer schulischen Aktivität, wo sie oder er unter der Verantwortung der
 Eltern steht.
-6
+28
+
+411.0.11
+
+Obligatorische Schule – R
+
 Die Schulbehörde, die eine Disziplinarmassnahme anordnen will, klärt den
 Sachverhalt ab und hört die Schülerin oder den Schüler sowie die Eltern an.
 7
 Der Entscheid wird den Eltern schriftlich mitgeteilt.
 8
 Strafrechtliche und kinderschutzrechtliche Bestimmungen bleiben vorbehalten.
-
-28
-
-411.0.11
-
-Obligatorische Schule – R
+6
 
 Art. 69
 
@@ -1543,20 +1572,12 @@ Massnahme oder einer Disziplinarmassnahme zur Folge haben.
 Art. 71
 Dringende Schutzmassnahme
 1
-Unabhängig von einem allfälligen Disziplinarverstoss kann die Schulleitung
-mit sofortiger Wirkung entscheiden, dass eine Schülerin oder ein Schüler die
-Schule nicht mehr besucht, wenn ihr oder sein Wohl, das Wohl der anderen
-Schülerinnen und Schüler und der Schule dies erfordert. Das Schulinspektorat wird darüber in Kenntnis gesetzt.
+Unabhängig von einem allfälligen Disziplinarverstoss kann die Schuldirektion mit sofortiger Wirkung entscheiden, dass eine Schülerin oder ein Schüler
+die Schule nicht mehr besucht, wenn ihr oder sein Wohl, das Wohl der anderen Schülerinnen und Schüler und der Schule dies erfordert. Das Schulinspektorat wird darüber in Kenntnis gesetzt.
 2
 Die Wegweisung, für höchstens zwei Wochen, wird in der Regel mit folgenden Massnahmen verbunden:
 a) eine Schularbeit, die zuhause unter der Verantwortung der Eltern oder
 allenfalls in einer anderen Schule ausgeführt werden muss;
-b) und/oder wenn nötig eine erzieherische Begleitung oder psychologische
-Unterstützung mit dem Einverständnis der Eltern.
-3
-Die Eltern und die Schülerin oder der Schüler werden möglichst rasch angehört.
-4
-Die Schulleitung kann die Kindesschutzbehörde zur Zusammenarbeit beiziehen.
 
 29
 
@@ -1564,6 +1585,14 @@ Die Schulleitung kann die Kindesschutzbehörde zur Zusammenarbeit beiziehen.
 
 Obligatorische Schule – R
 
+b)
+
+und/oder wenn nötig eine erzieherische Begleitung oder psychologische
+Unterstützung mit dem Einverständnis der Eltern.
+3
+Die Eltern und die Schülerin oder der Schüler werden möglichst rasch angehört.
+4
+Die Schuldirektion kann die Kindesschutzbehörde zur Zusammenarbeit beiziehen.
 4.2 Beurteilung der Schularbeit (Art. 37 und 38 SchG)
 Art. 72
 Ziele der Beurteilung
@@ -1591,7 +1620,13 @@ Beurteilungsmodalitäten
 1
 Die Beurteilung der Schülerinnen und Schüler erfolgt in unterschiedlicher
 Form, sowohl mündlich wie auch schriftlich.
-2
+
+30
+
+411.0.11
+
+Obligatorische Schule – R
+
 Je nach Zielsetzung und Zeitpunkt einer Beurteilung erfüllt diese einen unterschiedlichen Zweck:
 a) Die in den Unterricht und Lernprozess integrierte formative Beurteilung
 erfasst allfällige Lernschwierigkeiten.
@@ -1600,16 +1635,10 @@ der Schüler zu einem bestimmten Zeitpunkt erworben hat.
 3
 Die Beurteilungsmodalitäten können je nach Entwicklungsstand und Alter
 der Schülerin oder des Schülers variieren.
-
-30
-
-411.0.11
-
-Obligatorische Schule – R
-
+4
 Die Arbeiten der Schülerinnen und Schüler werden bis zum Ende des Schuljahres aufbewahrt. Anschliessend werden sie den Schülerinnen und Schülern
 zurückgegeben oder vernichtet.
-4
+2
 
 Art. 75
 Beurteilungskriterien
@@ -1638,13 +1667,6 @@ fest.
 3
 Bei einer Schülerin oder einem Schüler mit besonderem Bildungsbedarf entscheidet das Schulinspektorat, ob sie oder er die Referenztests ablegen muss.
 Vor dem Entscheid werden die beteiligten Fachpersonen angehört.
-Art. 77
-Besondere Fälle
-1
-Die Kenntnisse und Fertigkeiten der Schülerin oder des Schülers mit besonderem Bildungsbedarf können nach Modalitäten beurteilt werden, die ihrer
-oder seiner Situation angepasst sind.
-2
-Im Schulzeugnis werden die Fächer, die in angepasster Form beurteilt worden sind, sowie die Fächer, von denen die Schülerin oder der Schüler dispensiert war, angegeben.
 
 31
 
@@ -1652,10 +1674,16 @@ Im Schulzeugnis werden die Fächer, die in angepasster Form beurteilt worden sin
 
 Obligatorische Schule – R
 
+Art. 77
+Besondere Fälle
+1
+Die Kenntnisse und Fertigkeiten der Schülerin oder des Schülers mit besonderem Bildungsbedarf können nach Modalitäten beurteilt werden, die ihrer
+oder seiner Situation angepasst sind.
+2
+Im Schulzeugnis werden die Fächer, die in angepasster Form beurteilt worden sind, sowie die Fächer, von denen die Schülerin oder der Schüler dispensiert war, angegeben.
+3
 Bei individuellen Lernzielen wird dem Schulzeugnis ein Lernbericht beigelegt. Dieser Lernbericht beinhaltet eine allgemeine Beurteilung der Lernfortschritte der Schülerin oder des Schülers und des Entwicklungsstands der
 überfachlichen Kompetenzen.
-3
-
 Art. 78
 Bekanntgabe der Beurteilung – Gespräch mit den Eltern
 1
@@ -1681,11 +1709,17 @@ Das Schulzeugnis wird den Eltern zweimal im Jahr zugestellt, jeweils am
 Ende des Semesters. Die Eltern bezeugen mit ihrer Unterschrift, dass sie die
 darin eingetragenen Ergebnisse zur Kenntnis genommen haben.
 5
-Nur die Lehrpersonen und die Schulleitungen dürfen im Schulzeugnis Anmerkungen anbringen oder Änderungen vornehmen. Die Schülerin oder der
+Nur die Lehrpersonen und die Schuldirektionen dürfen im Schulzeugnis Anmerkungen anbringen oder Änderungen vornehmen. Die Schülerin oder der
 Schüler oder jede andere Person, die das Schulzeugnis beschädigt, verliert
 oder persönliche Einträge oder Änderungen vornimmt, muss dieses auf eigene Kosten ersetzen.
 6
 Das Schulzeugnis wird an der Schule aufbewahrt und am Ende der obligatorischen Schulzeit der Schülerin oder dem Schüler ausgehändigt.
+32
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 80
 
 Übertritt von der Primar- zur Orientierungsschule (Art. 9 Abs. 2
@@ -1694,13 +1728,7 @@ SchG)
 In einem Übertrittsverfahren von der Primarschule in die Orientierungsschule wird der Klassentypus bestimmt, in dem die pädagogische Betreuung
 den Kenntnissen und Fähigkeiten der Schülerin oder des Schülers am besten
 entspricht.
-
-32
-
-411.0.11
-
-Obligatorische Schule – R
-
+2
 Die Indikatoren, auf deren Grundlage ein Erstzuweisungsentscheid getroffen wird, sind die Empfehlungen der Primarlehrperson der 8H, die Noten des
 ersten Semesters der 8H, die Empfehlungen der Eltern und der Schülerin oder
 des Schülers sowie die Ergebnisse der Zuweisungsprüfung.
@@ -1716,8 +1744,6 @@ Die Direktion legt das Übertrittsverfahren fest.
 6
 Über die Erstzuweisung von Schülerinnen und Schülern aus anderen Kantonen, aus dem Ausland oder aus dem privaten Unterricht entscheidet die
 Schuldirektion.
-2
-
 Art. 81
 Wechsel des Klassentypus (Art. 9 Abs. 3 SchG)
 1
@@ -1734,12 +1760,6 @@ Stellungnahme der betroffenen Lehrpersonen ein.
 5
 Die Direktion legt die Bedingungen für einen Wechsel des Klassentypus
 fest.
-Art. 82
-Wahl des weiteren Bildungswegs (Art. 9 Abs. 3 SchG)
-1
-Die Wahl des weiteren Bildungswegs der Schülerinnen und Schüler wird
-unterstützt:
-a) durch eine regelmässige Absprache unter der Schuldirektion, den Lehrpersonen, den Eltern und der Schülerin oder dem Schüler; andere beteiligte Fachpersonen können beigezogen werden;
 
 33
 
@@ -1747,13 +1767,16 @@ a) durch eine regelmässige Absprache unter der Schuldirektion, den Lehrpersonen
 
 Obligatorische Schule – R
 
-b)
-
-durch die Information der Schülerinnen und Schüler und ihrer Eltern
+Art. 82
+Wahl des weiteren Bildungswegs (Art. 9 Abs. 3 SchG)
+1
+Die Wahl des weiteren Bildungswegs der Schülerinnen und Schüler wird
+unterstützt:
+a) durch eine regelmässige Absprache unter der Schuldirektion, den Lehrpersonen, den Eltern und der Schülerin oder dem Schüler; andere beteiligte Fachpersonen können beigezogen werden;
+b) durch die Information der Schülerinnen und Schüler und ihrer Eltern
 über die Bedingungen für einen Wechsel des Klassentypus sowie über
 die Ausbildungsmöglichkeiten, die Zulassungsbedingungen und die
 Berufsaussichten, die sich dadurch eröffnen.
-
 4.3
 
 Unterstützungsmassnahmen(Art. 35 SchG)
@@ -1768,7 +1791,7 @@ Methoden so an, dass der Unterricht allen Schülerinnen und Schülern zugänglic
 Bei Bedarf beantragt die Lehrperson in Zusammenarbeit mit den Eltern geeignete Unterstützungsmassnahmen.
 3
 Wird keine andere Behörde als zuständig bezeichnet, so entscheidet die
-Schulleitung über die Gewährung und den Umfang der niederschwelligen
+Schuldirektion über die Gewährung und den Umfang der niederschwelligen
 Unterstützungsmassnahmen. Dabei stützt sie sich auf die Stellungnahme der
 für die Schülerin oder den Schüler zuständigen Fachpersonen. Die Eltern
 werden in das Verfahren miteinbezogen.
@@ -1779,13 +1802,19 @@ dieser Vorschriften.
 Art. 84
 Umsetzung, Kontrolle und Evaluation der Massnahmen
 1
-In Zusammenarbeit mit den beteiligten Fachpersonen sorgt die Schulleitung
-für die Umsetzung, die Kontrolle und die regelmässige Evaluation der
+In Zusammenarbeit mit den beteiligten Fachpersonen sorgt die Schuldirektion für die Umsetzung, die Kontrolle und die regelmässige Evaluation der
 gewährten Massnahmen, wobei sie deren Zweckmässigkeit und deren Übereinstimmung mit den Bedürfnissen der Schülerinnen und Schüler überprüft.
 2
 Dies erfordert eine enge Zusammenarbeit zwischen den Lehrpersonen und
 den Fachpersonen, welche die Unterstützungsmassnahmen erbringen. Namentlich bestimmen Letztere in Absprache mit den Lehrpersonen die
 pädagogischen und erzieherischen Ziele der gewährten Massnahme.
+
+34
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 85
 
 Schülerinnen und Schüler mit Lern- und Entwicklungsschwierigkeiten – Pädagogischer Stützunterricht
@@ -1795,16 +1824,8 @@ einer kleinen Gruppe von Schülerinnen und Schülern erteilt werden, wenn
 eine Schülerin, ein Schüler oder mehrere Schülerinnen oder Schüler aufgrund
 eines Lernrückstands Mühe bekunden, die Grundansprüche des Lehrplans zu
 erreichen.
-
-34
-
-411.0.11
-
-Obligatorische Schule – R
-
-An der Orientierungsschule kann der pädagogische Stützunterricht zusätzlich zu den wöchentlichen Unterrichtslektionen erteilt werden.
 2
-
+An der Orientierungsschule kann der pädagogische Stützunterricht zusätzlich zu den wöchentlichen Unterrichtslektionen erteilt werden.
 Art. 86
 
 Schülerinnen und Schüler mit Lern- und Entwicklungsschwierigkeiten – Niederschwellige sonderpädagogische Massnahme
@@ -1837,6 +1858,12 @@ verstärkte sonderpädagogische Massnahme gewährt werden.
 2
 Das Verfahren zur Gewährung der Massnahme wird in der Gesetzgebung
 über die Sonderpädagogik geregelt.
+35
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 88
 
 Schülerinnen und Schüler mit Lern- und Entwicklungsschwierigkeiten – Verlängerung des Zyklus
@@ -1844,21 +1871,13 @@ Schülerinnen und Schüler mit Lern- und Entwicklungsschwierigkeiten – Verlän
 An der Primarschule kann der Zyklus verlängert werden, wenn dadurch mit
 grosser Wahrscheinlichkeit zum Wohle der Schülerin oder des Schülers die
 Lern- und Entwicklungsschwierigkeiten überwunden werden können.
-
-35
-
-411.0.11
-
-Obligatorische Schule – R
-
+2
 An der Orientierungsschule wechselt die Schülerin oder der Schüler mit
 Schwierigkeiten gemäss Artikel 81 den Klassentypus. Ausnahmsweise kann
 ihr oder ihm gestattet werden, den Zyklus im gleichen Klassentypus zu verlängern.
 3
 Die Verlängerung des Zyklus kann während der obligatorischen Schulzeit in
 der Regel nur einmal verfügt werden.
-2
-
 Art. 89
 
 Schülerinnen und Schüler mit einer Behinderung oder Funktionsstörung – Nachteilsausgleich
@@ -1881,17 +1900,17 @@ Einer Schülerin oder einem Schüler, die oder der von einer von der Direktion a
 Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des Schülers
 Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Förderplan festgelegten Ziele.
 3
-Mit Zustimmung des Schulinspektorats können die Schulleitungen hochbegabte Schülerinnen und Schüler an einem gemeinsamen Unterrichtsort zusammenziehen, jedoch höchstens an einem Halbtag pro Woche. Wer sich für
+Mit Zustimmung des Schulinspektorats können die Schuldirektionen hochbegabte Schülerinnen und Schüler an einem gemeinsamen Unterrichtsort zusammenziehen, jedoch höchstens an einem Halbtag pro Woche. Wer sich für
 dieses Angebot anmeldet, ist verpflichtet, dieses während des ganzen Schuljahrs zu besuchen. Nur aus zwingenden Gründen ist es einer Schülerin oder
 einem Schüler gestattet, die Teilnahme abzubrechen.
-4
-Die Kosten und die Organisation der Schülertransporte, die durch das Zusammenziehen von Schülerinnen und Schüler entstehen, übernehmen die Eltern.
-
 36
 
 411.0.11
 
 Obligatorische Schule – R
+
+Die Kosten und die Organisation der Schülertransporte, die durch das Zusammenziehen von Schülerinnen und Schüler entstehen, übernehmen die Eltern.
+4
 
 Art. 91
 
@@ -1905,10 +1924,11 @@ Schülers, die weiterhin vorrangig bleibt, nicht gefährden und das gute Funktio
 3
 Die Eltern sind für die Teilnahme am besonderen Unterrichtsprogramm verantwortlich und tragen die dadurch entstehenden Kosten.
 4
-Die Eltern verpflichten sich, dass ihr Kind die von der Schulleitung festgelegten Regeln einhält, und melden ihr jegliche Umstände, die zu Schwierigkeiten führen könnten.
+Die Eltern verpflichten sich, dass ihr Kind die von der Schuldirektion festgelegten Regeln einhält, und melden ihr jegliche Umstände, die zu Schwierigkeiten führen könnten.
 5
 Falls die Schülerin oder der Schüler ungenügende Schulleistungen erbringt
-oder ein unbefriedigendes Verhalten zeigt, informiert die Schulleitung die Eltern. Hat diese Ermahnung keine Wirkung, so kann die Schulleitung die
+oder ein unbefriedigendes Verhalten zeigt, informiert die Schuldirektion die
+Eltern. Hat diese Ermahnung keine Wirkung, so kann die Schuldirektion die
 Massnahme, nach Anhörung der betroffenen Personen, vorübergehend oder
 endgültig aufheben.
 6
@@ -1936,7 +1956,7 @@ Schülerinnen und Schüler – Stundenplananpassungen und erleichterungen
 Der Schülerin oder dem Schüler, die oder der gemäss der Gesetzgebung
 über den Sport und die kulturellen Angelegenheiten ins Förderprogramm
 «Sport-Kunst-Ausbildung» aufgenommenen wurde, wird eine Anpassung des
-wöchentlichen Stundenplans oder eine Dispensation gewährt. Die Schulleitung informiert das Amt für Sport.
+wöchentlichen Stundenplans oder eine Dispensation gewährt. Die Schuldirektion informiert das Amt für Sport.
 2
 Nach den Vorgaben des Förderprogramms «Sport-Kunst-Ausbildung» kann
 die Schülerin oder der Schüler vollständig oder teilweise von bestimmten Fächern, für eine befristete Dauer oder ein Schuljahr, dispensiert werden. Ebenso können ihr oder ihm Sonderurlaube für die Vorbereitung von wichtigen
@@ -1946,13 +1966,13 @@ Diese Massnahmen dürfen die schulische Ausbildung der Schülerin oder
 des Schülers, die weiterhin vorrangig bleibt, nicht gefährden und das gute
 Funktionieren der Schule nicht beeinträchtigen.
 4
-Die Eltern verpflichten sich, dass ihr Kind die von der Schulleitung festgelegten Regeln einhält, und melden ihr alle Umstände, die zu Schwierigkeiten
-führen könnten.
+Die Eltern verpflichten sich, dass ihr Kind die von der Schuldirektion festgelegten Regeln einhält, und melden ihr alle Umstände, die zu Schwierigkeiten führen könnten.
 5
 Falls die Schülerin oder der Schüler ungenügende Schulleistungen erbringt
-oder ein unbefriedigendes Verhalten zeigt, informiert die Schulleitung die Eltern. Hat diese Ermahnung keinerlei Wirkung, so kann die Schulleitung, nach
-Anhörung der betroffenen Personen, die Massnahmen vorübergehend oder
-endgültig aufheben. Sie informiert das Amt für Sport.
+oder ein unbefriedigendes Verhalten zeigt, informiert die Schuldirektion die
+Eltern. Hat diese Ermahnung keinerlei Wirkung, so kann die Schuldirektion,
+nach Anhörung der betroffenen Personen, die Massnahmen vorübergehend
+oder endgültig aufheben.
 6
 Die Schülerin oder der Schüler nimmt soweit als möglich an den schulischen Aktivitäten nach Artikel 33 teil.
 Art. 94
@@ -1991,7 +2011,7 @@ erteilt.
 3
 Die Kurse sind freiwillig und finden ausserhalb der ordentlichen Schulzeit
 statt. Die Lehrpersonen, welche die Kurse in heimatlicher Sprache und Kultur
-erteilen, informieren die Schulleitung über die teilnehmenden Schülerinnen
+erteilen, informieren die Schuldirektion über die teilnehmenden Schülerinnen
 und Schüler.
 4
 Die Gemeinden stellen die notwendigen Räume unentgeltlich zur Verfügung. Die Kosten und die Organisation allfälliger Transporte übernehmen die
@@ -2001,7 +2021,7 @@ Art. 96
 Schülerinnen und Schüler mit Verhaltensauffälligkeiten – Mobile
 Einheit
 1
-Die Mobile Einheit unterstützt die Schulen bei der Prävention und der Bewältigung von Krisensituationen, die durch das schwierige Verhalten einzelner Schülerinnen und Schüler entstehen. Sie wird auf Begehren der Schulleitung tätig und koordiniert ihre Einsätze mit ihr sowie falls notwendig mit
+Die Mobile Einheit unterstützt die Schulen bei der Prävention und der Bewältigung von Krisensituationen, die durch das schwierige Verhalten einzelner Schülerinnen und Schüler entstehen. Sie wird auf Begehren der Schuldirektion tätig und koordiniert ihre Einsätze mit ihr sowie falls notwendig mit
 anderen sozialpädagogischen und -medizinischen Fachstellen.
 2
 Der Mobilen Einheit gehören auf Verhaltensauffälligkeiten spezialisierte
@@ -2022,7 +2042,8 @@ Schülerinnen und Schüler mit Verhaltensauffälligkeiten – Relaisklasse
 Eine Schülerin oder ein Schüler mit schweren Verhaltensauffälligkeiten, die
 oder der trotz Einsatz der der Schule zur Verfügung stehenden Ressourcen
 den Unterricht und das Klassen- oder Schulklima erheblich beeinträchtigt
-oder eine Gefahr für sich selber oder für Dritte darstellt, kann in einer Relaisklasse unterrichtet werden. Die teilweise oder vollzeitliche Beschulung in einer Relaisklasse wird vom Schulinspektorat auf Antrag der Schulleitung beschlossen.
+oder eine Gefahr für sich selber oder für Dritte darstellt, kann in einer Relaisklasse unterrichtet werden. Die teilweise oder vollzeitliche Beschulung in einer Relaisklasse wird vom Schulinspektorat auf Antrag der Schuldirektion
+beschlossen.
 2
 Die Relaisklasse ist eine Tagesstruktur, deren Zweck darin besteht, die
 Schülerin oder den Schüler dazu zu bringen, ihre oder seine Einstellungen
@@ -2061,7 +2082,7 @@ Obligatorische Schule – R
 Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des Schülers
 Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Förderplan festgelegten Ziele.
 3
-Mit Zustimmung des Schulinspektorats können die Schulleitungen Schülerinnen und Schüler mit ungenügenden Schulleistungen und ohne Anschlusslösung, während höchstens eines Halbtags pro Woche zusammenziehen.
+Mit Zustimmung des Schulinspektorats können die Schuldirektionen Schülerinnen und Schüler mit ungenügenden Schulleistungen und ohne Anschlusslösung während höchstens eines Halbtags pro Woche zusammenziehen.
 4
 Die Kosten und die Organisation der Schülertransporte, die durch das Zusammenziehen von Schülerinnen und Schülern entstehen, übernehmen die
 Gemeinden des Schulkreises, in dem die Schülerinnen und Schüler ihren
@@ -2085,8 +2106,8 @@ Die Kosten und die Organisation der Transporte zu den Praktikumsorten
 übernehmen die Eltern.
 Art. 100 Hospitalisierte oder rekonvaleszente Schülerinnen und Schüler
 1
-Eine Schülerin oder ein Schüler, die oder der über eine längere Dauer hospitalisiert oder rekonvaleszent ist, erhält einen den Umständen angepassten Unterricht, der von der Schulleitung in Zusammenarbeit mit den Eltern und den
-medizinischen Fachstellen organisiert wird.
+Eine Schülerin oder ein Schüler, die oder der über eine längere Dauer hospitalisiert oder rekonvaleszent ist, erhält einen den Umständen angepassten Unterricht, der von der Schuldirektion in Zusammenarbeit mit den Eltern und
+den medizinischen Fachstellen organisiert wird.
 2
 Die Schule und die Eltern sorgen für die Begleitung der Schülerin oder des
 Schülers.
@@ -2108,10 +2129,10 @@ Art. 102
 Meldung von Schülerinnen und Schülern an die Kinderschutzbehörde
 1
 In Anwendung der Gesetzgebung über den Kindesschutz informieren die
-Lehrpersonen und die sozialpädagogischen Fachpersonen die Schulleitung,
+Lehrpersonen und die sozialpädagogischen Fachpersonen die Schuldirektion,
 wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische
 oder sexuelle Integrität der Schülerin oder des Schülers gefährdet ist. Die
-Schulleitung meldet den Fall der Kindesschutzbehörde und informiert das
+Schuldirektion meldet den Fall der Kindesschutzbehörde und informiert das
 Schulinspektorat.
 4.4 Bearbeiten von Personendaten der Schülerinnen und Schüler (Art.
 43 SchG)
@@ -2160,9 +2181,9 @@ werden. Diese Daten werden anonymisiert.
 Der Datenkatalog wird der kantonalen Öffentlichkeits- und Datenschutzkommission zur Genehmigung vorgelegt.
 Art. 104 Verantwortliche der Datensammlung
 1
-Die Schulleitungen sind für die Datenbearbeitung verantwortlich.
+Die Schuldirektionen sind für die Datenbearbeitung verantwortlich.
 2
-Die Lehrpersonen sowie das Verwaltungspersonal der Schulleitungen und
+Die Lehrpersonen sowie das Verwaltungspersonal der Schuldirektionen und
 der kantonalen Schulbehörden dürfen nur diejenigen Daten bearbeiten, die sie
 zur Ausübung ihrer jeweiligen Aufgaben benötigen.
 Art. 105 Zugriffsberechtigungen
@@ -2175,23 +2196,37 @@ Art. 106 Systematische Datenbekanntgabe
 1
 Um die Qualität der Übertrittsentscheide sicherzustellen (Art. 80), können
 die Schulzeugnisse der Schülerinnen und Schüler am Ende des ersten oder
-zweiten Semesters an der Orientierungsschule den betroffenen Primarschulleitungen bekanntgegeben werden.
+zweiten Semesters an der Orientierungsschule den betroffenen Primarschuldirektionen bekanntgegeben werden.
 43
 
 411.0.11
 
 Obligatorische Schule – R
 
-Die Schulleitungen übermitteln den anerkannten Kirchen und Religionsgemeinschaften die Namen der Schülerinnen und Schüler, die am konfessionellen Religionsunterricht teilnehmen, und geben dabei auch die Anschrift der
-Eltern, die Klasse und die Klassenlehrperson an.
+Die Schuldirektionen übermitteln den anerkannten Kirchen und Religionsgemeinschaften die Namen der Schülerinnen und Schüler, die am konfessionellen Religionsunterricht teilnehmen, und geben dabei auch die Anschrift
+der Eltern, die Klasse und die Klassenlehrperson an.
 3
 Wechseln die Schülerinnen und Schüler von der obligatorischen Schule in
 die Sekundarstufe 2, so werden die für den Übertritt notwendigen Personendaten von einer Schuldirektion zur anderen übermittelt.
+4
+Um den Zugang zu den elektronischen Dienstleistungen im Bildungswesen
+zu erleichtern, dürfen folgende Daten von Schülerinnen und Schülern sowie
+des Lehr- und Verwaltungspersonals an die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragte Föderation der
+Identitätsdienste im Bildungsraum Schweiz zur Bearbeitung bekanntgeben
+werden:
+a) Vorname und Name;
+b) Geburtsdatum;
+c) Unterrichtssprache;
+d) Rolle oder Funktion;
+e) Schule, Bildungsgang, Stufe;
+f)
+Wohnsitzkanton;
+g) technischer Identifikator (AHVN13).
 2
 
 Art. 107 Datenbekanntgabe im Einzelfall
 1
-Die Schulleitungen dürfen im Einzelfall Personendaten von Schülerinnen
+Die Schuldirektionen dürfen im Einzelfall Personendaten von Schülerinnen
 und Schülern ohne die Zustimmung der betroffenen Personen bekanntgeben,
 wenn der Datenempfänger eine öffentliche, dem Kindesinteresse dienende
 Funktion ausübt. Es werden ausschliesslich diejenigen Daten bekanntgegeben, die nötig sind, damit der Datenempfänger seine Funktion ausüben kann.
@@ -2202,24 +2237,10 @@ Art. 108 Aufbewahrung, Archivierung und Vernichtung der Daten
 1
 Mit Ausnahme der Personen- und Schullaufbahndaten der Schülerin oder
 des Schülers (Art. 103 Abs. 1 Bst. a und f), die für eine Dauer von fünfzig
-Jahren aufbewahrt werden, vernichtet die Schulleitung nach Schulaustritt alle
-Personendaten, unabhängig davon, ob diese in Datenbanken und Schülerdateien oder in Papierform vorhanden sind.
+Jahren aufbewahrt werden, vernichtet die Schuldirektion nach Schulaustritt
+alle Personendaten, unabhängig davon, ob diese in Datenbanken und Schülerdateien oder in Papierform vorhanden sind.
 2
 Nach Ablauf der oben genannten Frist werden die aufbewahrten Daten gemäss den ordentlichen Regeln dem Staatsarchiv zur Archivierung angeboten.
-3
-Nicht archivierungswürdige Daten werden so vernichtet, dass ihre Wiederherstellung nicht mehr möglich ist.
-4
-Bei Bedarf kann die Direktion Richtlinien für die Archivierung erlassen.
-Art. 109 Website der Schulen
-1
-Schulen, die eine Website betreiben, müssen dies der zuständigen Fachstelle
-für Informations- und Kommunikationstechnologien im pädagogischen Bereich mitteilen. Die Fachstelle kann Richtlinien erlassen, namentlich über den
-obligatorischen Inhalt und die Veröffentlichung von Personendaten.
-2
-Ein öffentlicher Internetauftritt liegt in der Verantwortung der Schule. Die
-Schulleitungen müssen die Datenschutzgesetzgebung einhalten. Insbesondere
-ist es verboten, Bildmaterial ohne Zustimmung der betroffenen Personen zu
-publizieren oder Kontextdaten zu veröffentlichen, die eine Personenidentifikation erlauben.
 
 44
 
@@ -2227,39 +2248,39 @@ publizieren oder Kontextdaten zu veröffentlichen, die eine Personenidentifikati
 
 Obligatorische Schule – R
 
+Nicht archivierungswürdige Daten werden so vernichtet, dass ihre Wiederherstellung nicht mehr möglich ist.
+4
+Bei Bedarf kann die Direktion Richtlinien für die Archivierung erlassen.
+3
+
+Art. 109 Website der Schulen
+1
+Schulen, die eine Website betreiben, müssen dies der zuständigen Fachstelle
+für Informations- und Kommunikationstechnologien im pädagogischen Bereich mitteilen. Die Fachstelle kann Richtlinien erlassen, namentlich über den
+obligatorischen Inhalt und die Veröffentlichung von Personendaten.
+2
+Ein öffentlicher Internetauftritt liegt in der Verantwortung der Schule. Die
+Schuldirektionen müssen die Datenschutzgesetzgebung einhalten. Insbesondere ist es verboten, Bildmaterial ohne Zustimmung der betroffenen Personen
+zu publizieren oder Kontextdaten zu veröffentlichen, die eine Personenidentifikation erlauben.
+3
 Die auf dem Internet veröffentlichten Informationen und Diskussionen unterstehen den gesetzlichen Regeln des Persönlichkeits- und Urheberrechtsschutzes. Die Herausgeberinnen und Herausgeber eines Blogs sind für den
 gesamten veröffentlichten Inhalt verantwortlich, einschliesslich der Kommentare, die Besucherinnen und Besucher hinterlassen.
 4
 Um die Schülerinnen und Schüler sowie deren Eltern über den Internetgebrauch zu informieren und sie für die damit verbundenen Gefahren zu sensibilisieren, können sie von den Schulen zur Unterzeichnung einer InternetCharta angehalten werden.
 5
-Im Widerhandlungsfall kann die Schulleitung der Schülerin oder dem Schüler den Zugang zum Schulnetzwerk vorübergehend oder dauerhaft sperren.
-Disziplinarische und/oder strafrechtliche Sanktionen bleiben vorbehalten.
-3
-
+Im Widerhandlungsfall kann die Schuldirektion der Schülerin oder dem
+Schüler den Zugang zum Schulnetzwerk vorübergehend oder dauerhaft sperren. Disziplinarische und/oder strafrechtliche Sanktionen bleiben vorbehalten.
 5 Schulbehörden
 5.1 Leitung der Schule (Art. 50, 51, 54 und 55 SchG)
-Art. 110
-
-Schulleiterinnen und Schulleiter der Primarschule sowie Schuldirektorinnen und Schuldirektoren – Dienstverhältnis
+Art. 110 Schuldirektorinnen und Schuldirektoren – Dienstverhältnis
 1
-Die Schulleiterin oder der Schulleiter der Primarschule und die Schuldirektorin oder der Schuldirektor werden von der Direktion auf Antrag des Schulinspektorats und des Amtes angestellt.
+Die Schuldirektorinnen und Schuldirektoren werden von der Direktion auf
+Antrag des Schulinspektorats und des Amtes angestellt.
 2
 Vor der Anstellung informiert die Direktion die betreffenden Gemeinden
 über ihre Wahl.
+Die Schuldirektorinnen und Schuldirektoren sind dem Schulinspektorat unterstellt.
 3
-Die Schulleiterin oder der Schulleiter der Primarschule und die Schuldirektorin oder der Schuldirektor sind dem Schulinspektorat unterstellt.
-Art. 111
-
-Schulleiterinnen und Schulleiter der Primarschule sowie Schuldirektorinnen und Schuldirektoren – Beschäftigungsgrad
-1
-Die Direktion legt den Beschäftigungsgrad der Primarschulleiterinnen und
-Primarschulleiter sowie der Schuldirektorinnen und Schuldirektoren im Verhältnis zur Grösse der Schule fest.
-Art. 112
-
-Schulleiterinnen und Schulleiter der Primarschule sowie Schuldirektorinnen und Schuldirektoren – Öffentliches Amt
-1
-Die Schulleiterinnen und Schulleiter oder die Schuldirektorinnen und Schuldirektoren dürfen im Schulkreis, in dem sie ihre Funktion ausüben, als
-Gemeinderätin oder Gemeinderat nicht das Ressort Schulen übernehmen.
 
 45
 
@@ -2267,11 +2288,21 @@ Gemeinderätin oder Gemeinderat nicht das Ressort Schulen übernehmen.
 
 Obligatorische Schule – R
 
+Art. 111 Schuldirektorinnen und Schuldirektoren – Beschäftigungsgrad
+1
+Die Direktion legt den Beschäftigungsgrad der Schuldirektorinnen und
+Schuldirektoren im Verhältnis zur Grösse der Schule fest.
+Art. 112 Schuldirektorinnen und Schuldirektoren – Öffentliches Amt
+1
+Die Schuldirektorinnen und Schuldirektoren dürfen im Schulkreis, in dem
+sie ihre Funktion ausüben, als Gemeinderätin oder Gemeinderat nicht das
+Ressort Schulen übernehmen.
 Art. 113
 
-Schulleiterinnen und Schulleiter der Primarschule sowie Schuldirektorinnen und Schuldirektoren – Konferenzen der Schulleitungen
+Schuldirektorinnen und Schuldirektoren – Konferenzen der
+Schuldirektionen
 1
-Die Konferenzen der Schulleitungen werden von den Schulinspektorinnen
+Die Konferenzen der Schuldirektionen werden von den Schulinspektorinnen
 und Schulinspektoren geleitet.
 2
 Sie versammeln sich regelmässig und so oft es die oder der Vorsitzende für
@@ -2280,15 +2311,13 @@ nötig erachtet. Die Mitglieder können ebenfalls eine Sitzung verlangen.
 Vertreterinnen und Vertreter der Direktion und der Ämter für obligatorischen Unterricht können an den Konferenzen teilnehmen.
 Art. 114
 
-Stellvertretende Schulleiterin oder stellvertretender Schulleiter /
 Stellvertretende Schuldirektorin oder stellvertretender Schuldirektor – Funktion
 1
-Die Schulleiterinnen und Schulleiter der Primarschule und die Schuldirektorinnen und Schuldirektoren können auf Entscheid der Direktion in der Leitung der Schule von einer bzw. einem oder mehreren Stellvertreterinnen und
-Stellvertretern unterstützt werden.
+Die Schuldirektorinnen und Schuldirektoren können auf Entscheid der Direktion in der Leitung der Schule von einer bzw. einem oder mehreren Stellvertreterinnen und Stellvertretern unterstützt werden.
 2
 Die Zuständigkeiten der Stellvertreterin oder des Stellvertreters werden in
 einem Pflichtenheft festgelegt, das von der Direktion genehmigt wird. Die
-Schulleitung kann Entscheidungskompetenzen delegieren.
+Schuldirektion kann Entscheidungskompetenzen delegieren.
 Art. 115
 
 Stellvertretende Schulleiterin oder stellvertretender Schulleiter /
@@ -2297,25 +2326,27 @@ Stellvertretende Schuldirektorin oder stellvertretender Schuldirektor – Dienst
 Die Stellvertreterinnen und Stellvertreter unterstehen der Gesetzgebung
 über das Staatspersonal, soweit in den Ausführungsbestimmungen keine besonderen oder ergänzenden Vorschriften festgelegt werden.
 2
-Sie werden von der Direktion auf Antrag der Schulleitung und des Amtes
+Sie werden von der Direktion auf Antrag der Schuldirektion und des Amtes
 angestellt.
 3
-Sie sind der Schulleitung unterstellt.
-4
-Sie müssen über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom, über mehrere Jahre Unterrichtserfahrung und über eine angemessene
-Zusatzausbildung verfügen.
-Art. 116
+Sie sind der Schuldirektion unterstellt.
 
-Stellvertretende Schulleiterin oder stellvertretender Schulleiter /
-Stellvertretende Schuldirektorin oder stellvertretender Schuldirektor – Beschäftigungsgrad
-1
-Die Direktion legt den Beschäftigungsgrad der Stellvertreterinnen und Stellvertreter im Verhältnis zur Grösse der Schule fest.
 46
 
 411.0.11
 
 Obligatorische Schule – R
 
+Sie müssen über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom, über mehrere Jahre Unterrichtserfahrung und über eine angemessene
+Zusatzausbildung verfügen.
+4
+
+Art. 116
+
+Stellvertretende Schulleiterin oder stellvertretender Schulleiter /
+Stellvertretende Schuldirektorin oder stellvertretender Schuldirektor – Beschäftigungsgrad
+1
+Die Direktion legt den Beschäftigungsgrad der Stellvertreterinnen und Stellvertreter im Verhältnis zur Grösse der Schule fest.
 Art. 117
 
 Stellvertretende Schulleiterin oder stellvertretender Schulleiter /
@@ -2346,6 +2377,12 @@ Vorsitzende für nötig erachtet. Die Mitglieder können ebenfalls eine Sitzung
 verlangen.
 3
 Vertreterinnen und Vertreter der Direktion und der Ämter für obligatorischen Unterricht können an den Konferenzen teilnehmen.
+47
+
+411.0.11
+
+Obligatorische Schule – R
+
 6 Zuständigkeitsbereich der Gemeinden und Organisation der
 Schulkreise
 Art. 121
@@ -2356,35 +2393,34 @@ Abs. 2 Bst. b SchG)
 Die Gemeinden legen nach Möglichkeit die Schulräume und Schulanlagen
 zusammen, um den Schülerinnen und Schülern Verschiebungen während der
 Unterrichtszeit zu ersparen.
-
-47
-
-411.0.11
-
-Obligatorische Schule – R
-
 Art. 122 Schulgelände
 1
-Die Gemeinden legen in Zusammenarbeit mit der Schulleitung im Gemeindeschulreglement das Gelände jeder Schule fest. Das Schulgelände begrenzt
-den Bereich, in dem die Schülerinnen und Schüler während der Schulzeit unter der Verantwortung der Schule stehen.
+Die Gemeinden legen in Zusammenarbeit mit der Schuldirektion im
+Gemeindeschulreglement das Gelände jeder Schule fest. Das Schulgelände
+begrenzt den Bereich, in dem die Schülerinnen und Schüler während der
+Schulzeit unter der Verantwortung der Schule stehen.
 Art. 123
 
 Zustand der Schulräume und Schulanlagen (Art. 41 Abs. 3
 SchG)
 1
 Die Gemeinden kontrollieren regelmässig, ob der Zustand der Schulräume
-und Schulanlagen den Anforderungen von Artikel 41 Absatz 3 des Schulgesetzes entspricht, und informieren die Schulleitungen darüber.
+und Schulanlagen den Anforderungen von Artikel 41 Abs. 3 des Schulgesetzes entspricht, und informieren die Schuldirektionen darüber.
 2
-Die Schulleitungen melden alle Mängel den Gemeinden und wenden sich
+Die Schuldirektionen melden alle Mängel den Gemeinden und wenden sich
 nach Bedarf an die Direktion, damit diese einschreitet.
-Art. 124 Zugang zu den Schulräumen und Schulanlagen (Art. 94 SchG)
-1
+Art. 124
+
+Zugang zu den Schulräumen und Schulanlagen (Art. 94 SchG)
+
 Während der Schulzeit ist der Zugang zu den Schulräumen und Schulanlagen den Schülerinnen und Schülern, dem Personal der Schule und anderen
 berechtigten Personen vorbehalten.
 2
-Die Gemeinden und/oder die Schulleitung können, unter Androhung einer
+Die Gemeinden und/oder die Schuldirektion können, unter Androhung einer
 Strafanzeige, allen Personen, die den Unterricht oder den Schulbetrieb stören,
 den Zugang zum Schulgelände untersagen.
+1
+
 Art. 125 Bereitstellen von Schulräumen und Schulanlagen
 1
 Die Schulräume und Schulanlagen dienen in erster Linie dem Unterricht,
@@ -2392,16 +2428,6 @@ den schulischen Aktivitäten und den direkt damit verbundenen Dienstleistungen.
 2
 Für die Nutzung der Schulräume und Schulanlagen ausserhalb der Schulzeit
 sind die Gemeinden zuständig.
-Art. 126 Sicherheitsmassnahmen
-1
-Im Ernstfall müssen die Schülerinnen und die Schüler und das Personal der
-Schule in der Lage sein, die Schule unverzüglich und reibungslos zu evakuieren. Zu diesem Zweck erarbeiten die Gemeinden in Zusammenarbeit mit der
-Schulleitung ein Verfahren, das die Sicherheit der Schülerinnen und Schüler
-sowie des Schulpersonals gewährleistet.
-Art. 127 Hausaufgabenbetreuung
-1
-Wird ein entsprechender Bedarf festgestellt, so können die Gemeinden eine
-Hausaufgabenbetreuung anbieten.
 
 48
 
@@ -2409,16 +2435,24 @@ Hausaufgabenbetreuung anbieten.
 
 Obligatorische Schule – R
 
-Für dieses Angebot kann von den Eltern eine finanzielle Beteiligung verlangt werden. Die Gemeinden legen gegebenenfalls im Gemeindeschulreglement den Höchstbetrag fest, der den Eltern in Rechnung gestellt werden darf.
+Art. 126 Sicherheitsmassnahmen
+1
+Im Ernstfall müssen die Schülerinnen und die Schüler und das Personal der
+Schule in der Lage sein, die Schule unverzüglich und reibungslos zu evakuieren. Zu diesem Zweck erarbeiten die Gemeinden in Zusammenarbeit mit der
+Schuldirektion ein Verfahren, das die Sicherheit der Schülerinnen und Schüler sowie des Schulpersonals gewährleistet.
+Art. 127 Hausaufgabenbetreuung
+1
+Wird ein entsprechender Bedarf festgestellt, so können die Gemeinden eine
+Hausaufgabenbetreuung anbieten.
 2
-
+Für dieses Angebot kann von den Eltern eine finanzielle Beteiligung verlangt werden. Die Gemeinden legen gegebenenfalls im Gemeindeschulreglement den Höchstbetrag fest, der den Eltern in Rechnung gestellt werden darf.
 Art. 128
 
 Administratives und technisches Personal (Art. 57 Abs. 2 Bst. c
 SchG)
 1
-Das administrative und technische Personal wird von den Gemeinden angestellt. Diese legen nach Anhörung der Schulleitung sein Pflichtenheft fest.
-Die Schulleitung sowie das administrative und technische Personal arbeiten
+Das administrative und technische Personal wird von den Gemeinden angestellt. Diese legen nach Anhörung der Schuldirektion sein Pflichtenheft fest.
+Die Schuldirektion sowie das administrative und technische Personal arbeiten
 eng zusammen.
 7 Logopädische, psychologische und psychomotorische Dienste
 Art. 129
@@ -2437,6 +2471,12 @@ b) und wenn die Einrichtung des betreffenden Dienstes den Anforderungen einer ra
 und psychomotorischen Dienste im Kanton entspricht.
 4
 Die Anerkennung wird entzogen, wenn die Voraussetzungen ihrer Gewährung nicht mehr erfüllt sind.
+49
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 130 Aufsicht und Koordination
 1
 Die Direktion übt die folgenden Befugnisse aus:
@@ -2445,21 +2485,10 @@ psychologischen und psychomotorischen Dienste.
 b) Sie stellt die Qualitätskontrolle der Dienste sicher.
 c) Sie erlässt Weisungen und Empfehlungen über die Organisation der Logopädie, der Psychologie und der Psychomotorik sowie gegebenenfalls
 über den Beizug einer Ärztin oder eines Arztes.
-
-49
-
-411.0.11
-
-Obligatorische Schule – R
-
-d)
-e)
-
-Sie erstellt Statistiken in den Bereichen der Logopädie, der Psychologie
+d) Sie erstellt Statistiken in den Bereichen der Logopädie, der Psychologie
 und der Psychomotorik.
-Sie fördert die Zusammenarbeit zwischen den logopädischen, psychologischen und psychomotorischen Diensten der Gemeinden und den logopädischen, psychologischen und psychomotorischen Diensten der
+e) Sie fördert die Zusammenarbeit zwischen den logopädischen, psychologischen und psychomotorischen Diensten der Gemeinden und den logopädischen, psychologischen und psychomotorischen Diensten der
 Sonderschulen.
-
 Art. 131 Inanspruchnahme der Dienste (Art. 64 SchG)
 1
 Die Inanspruchnahme der logopädischen, psychologischen und psychomotorischen Dienste wird von den Eltern, nach Möglichkeit in Zusammenarbeit
@@ -2467,7 +2496,7 @@ mit der Lehrperson, bei der Leitung der besagten Dienste beantragt. Sie können 
 ihren Antrag zu stellen.
 2
 Die Leitung der logopädischen, psychologischen und psychomotorischen
-Dienste teilt der Schulleitung ihren Entscheid mit.
+Dienste teilt der Schuldirektion ihren Entscheid mit.
 Art. 132 Beitrag des Staates (Art. 65 SchG)
 1
 Die anerkannten Dienste erstellen auf den 31. Dezember eine Abrechnung
@@ -2487,27 +2516,27 @@ Abs. 2, 66 Abs. 2 und 71 Abs. 2 SchG)
 1
 Die Direktion erstellt jährlich für die jeweilige Unterrichtsstufe die Liste der
 anerkannten Lehrmittel und des Schulmaterials.
-2
-Die Schulen bestellen das Material bei der kantonalen Lehrmittelverwaltung
-und kontrollieren die Lieferungen. Spezifische Materialien für bestimmte gestalterische Aktivitäten oder für den Hauswirtschaftsunterricht können sie in
-den örtlichen Geschäften beziehen, wenn diese nicht bei der kantonalen Lehrmittelverwaltung erhältlich sind.
-3
-Die Direktion überweist der kantonalen Lehrmittelverwaltung den pro
-Schülerin oder Schüler anerkannten Pauschalbetrag. Die in lokalen Geschäften getätigten und von den Schulleitungen validierten Einkäufe werden nach
-den von der Direktion festgelegten Modalitäten übernommen.
 50
 
 411.0.11
 
 Obligatorische Schule – R
 
-Auf ein vorab begründetes Gesuch der Schulleitungen hin können die
+Die Schulen bestellen das Material bei der kantonalen Lehrmittelverwaltung
+und kontrollieren die Lieferungen. Spezifische Materialien für bestimmte gestalterische Aktivitäten oder für den Hauswirtschaftsunterricht können sie in
+den örtlichen Geschäften beziehen, wenn diese nicht bei der kantonalen Lehrmittelverwaltung erhältlich sind.
+3
+Die Direktion überweist der kantonalen Lehrmittelverwaltung den pro
+Schülerin oder Schüler anerkannten Pauschalbetrag. Die in lokalen Geschäften getätigten und von den Schuldirektionen validierten Einkäufe werden
+nach den von der Direktion festgelegten Modalitäten übernommen.
+4
+Auf ein vorab begründetes Gesuch der Schuldirektionen hin können die
 Gemeinden den Teil, der diesen Pauschalbetrag übersteigt, oder die Kosten
 der nicht anerkannten Lehrmittel übernehmen.
 5
 Die Lehrmittel und das Schulmaterial können den Eltern in Rechnung gestellt werden, wenn ihr Kind sie verliert oder nicht mit der üblichen Sorgfalt
 behandelt.
-4
+2
 
 Art. 134
 
@@ -2530,6 +2559,13 @@ b) die Taggelder der Unfallversicherung;
 c) der Anteil Dritter an den Gehältern;
 d) der Erwerbsersatz bei Mutterschaft;
 e) der Anteil am Ertrag der CO2-Abgabe.
+
+51
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 135
 
 Lohnnebenkosten (Art. 67 Abs. 1 Bst. a, b und c und Art. 72
@@ -2542,33 +2578,19 @@ b) den Beiträgen an die Kantonale Ausgleichskasse für Familienzulagen;
 c) dem Anteil des Staates an den Beiträgen für die Alters- und Hinterlassenenversicherung und die Invalidenversicherung sowie an den Beiträgen
 zum Erwerbsersatz für dienstleistendes Personal;
 d) dem Arbeitgeberbeitrag an die Finanzierung der Berufsschulen;
-
-51
-
-411.0.11
-
-Obligatorische Schule – R
-
-e)
-
-f)
-g)
-h)
-i)
-
-j)
-
-den Prämien der obligatorischen Versicherung gegen Berufsunfälle und
+e) den Prämien der obligatorischen Versicherung gegen Berufsunfälle und
 gegen Berufskrankheiten sowie dem Anteil des Staates an den Prämien
 der obligatorischen Versicherung gegen Nichtberufsunfälle;
+f)
 dem Anteil des Staates an den Beiträgen für die Arbeitslosenversicherung;
-den Zusatzrentenfondsbeiträgen des Staates;
-dem Beitrag des Staates an familienergänzende Betreuungsangebote;
+g) den Zusatzrentenfondsbeiträgen des Staates;
+h) dem Beitrag des Staates an familienergänzende Betreuungsangebote;
+i)
 den Verwaltungskosten für die Alters- und Hinterlassenenversicherung
 und die Invalidenversicherung sowie die Erwerbsausfallentschädigungen;
+j)
 den Verwaltungskosten für die Bezahlung und Rückforderung der
 Lohnkosten.
-
 Art. 136 Fahrkostenentschädigungen (Art. 67 Abs. 1 Bst. d SchG)
 1
 Zu den mobilen Lehrpersonen oder zum mobilen sozialpädagogischen Personal gehört das Personal, das von der Direktion in eigenständiger Funktion
@@ -2581,12 +2603,6 @@ Art. 137 Mittlere kantonale Kosten einer Klasse
 Die mittleren kantonalen Kosten einer Klasse entsprechen dem Total der
 Lohnkosten und Nebenkosten der Lehrpersonen und des sozialpädagogischen
 Personals geteilt durch die Anzahl Klassen.
-Art. 138 Verfahren (Art. 68 und 69 Abs. 2 SchG)
-1
-Auf Primarschulstufe wird die Kostenabrechnung für jede Gemeinde auf der
-Grundlage der gesetzlichen Einwohnerzahl erstellt, die in dem Jahr veröffentlicht worden ist, das dem Abrechnungsjahr vorausgegangen ist.
-2
-Die Gemeinden bezahlen die Rechnungen innert dreissig Tagen.
 
 52
 
@@ -2594,6 +2610,12 @@ Die Gemeinden bezahlen die Rechnungen innert dreissig Tagen.
 
 Obligatorische Schule – R
 
+Art. 138 Verfahren (Art. 68 und 69 Abs. 2 SchG)
+1
+Auf Primarschulstufe wird die Kostenabrechnung für jede Gemeinde auf der
+Grundlage der gesetzlichen Einwohnerzahl erstellt, die in dem Jahr veröffentlicht worden ist, das dem Abrechnungsjahr vorausgegangen ist.
+2
+Die Gemeinden bezahlen die Rechnungen innert dreissig Tagen.
 9
 9.1
 
@@ -2604,7 +2626,7 @@ Art. 139 Bewilligung (Art. 76 SchG)
 1
 Für die Erteilung der Bewilligung zur Eröffnung einer Privatschule ist bis
 31. Dezember für das folgende Schuljahr ein Gesuch einzureichen. Dem Gesuch müssen namentlich folgende Unterlagen beigelegt werden:
-a) die Liste der Mitglieder der Schulleitung und der Lehrpersonen mit
+a) die Liste der Mitglieder der Schuldirektion und der Lehrpersonen mit
 Lebenslauf und erworbenen Ausbildungsabschlüssen, ein Strafregisterauszug und ein Sonderprivatauszug aus dem Strafregister für jede einzelne Person;
 b) die Rechtsform und die Bezeichnung der Schule;
 c) die betreffenden Schuljahre;
@@ -2621,11 +2643,6 @@ Bewilligung ist nicht als eine Zertifizierung der Unterrichtsqualität durch die
 Direktion zu verstehen.
 2
 Die Bewilligung erlischt, wenn ihre Inhaberin oder ihr Inhaber darauf verzichtet oder während zwölf aufeinanderfolgenden Monaten nicht davon Gebrauch gemacht hat.
-Art. 141 Meldepflicht an die Gemeinden
-1
-Die Privatschule, die schulpflichtige Schülerinnen und Schüler aufnimmt
-oder entlässt, muss dies der Gemeinde mitteilen, in der die Schülerin oder der
-Schüler den Wohnsitz oder ständigen Aufenthaltsort hat.
 
 53
 
@@ -2633,6 +2650,11 @@ Schüler den Wohnsitz oder ständigen Aufenthaltsort hat.
 
 Obligatorische Schule – R
 
+Art. 141 Meldepflicht an die Gemeinden
+1
+Die Privatschule, die schulpflichtige Schülerinnen und Schüler aufnimmt
+oder entlässt, muss dies der Gemeinde mitteilen, in der die Schülerin oder der
+Schüler den Wohnsitz oder ständigen Aufenthaltsort hat.
 Art. 142 Erreichen der Lernziele (Art. 76 Abs. 2 Bst. c SchG)
 1
 Die Direktion überprüft mindestens einmal jährlich, ob mit der erteilten
@@ -2665,12 +2687,6 @@ Das Gesuch muss jährlich erneuert werden.
 3
 Der Unterricht zu Hause bleibt Geschwistern sowie Kindern von
 Patchwork-Familien vorbehalten.
-4
-Die Eltern tragen die Verantwortung für die Ausbildung ihres Kindes oder
-ihrer Kinder.
-Art. 145 Erreichen der Lernziele (Art. 81 Abs. 4 SchG)
-1
-Artikel 142 gilt sinngemäss.
 
 54
 
@@ -2678,6 +2694,13 @@ Artikel 142 gilt sinngemäss.
 
 Obligatorische Schule – R
 
+Die Eltern tragen die Verantwortung für die Ausbildung ihres Kindes oder
+ihrer Kinder.
+4
+
+Art. 145 Erreichen der Lernziele (Art. 81 Abs. 4 SchG)
+1
+Artikel 142 gilt sinngemäss.
 10
 
 Rechtsmittel
@@ -2697,20 +2720,18 @@ Art. 147 Einspracheverfahren (Art. 86 SchG)
 1
 Die Einsprache enthält eine kurze Darstellung des Sachverhalts, eine Begründung sowie ein Rechtsbegehren.
 2
-Die Schulleitung lädt die Lehrperson dazu ein, innert kurzer Frist zur Einsprache schriftlich Stellung zu nehmen.
+Die Schuldirektion lädt die Lehrperson dazu ein, innert kurzer Frist zur Einsprache schriftlich Stellung zu nehmen.
 3
-Die Schulleitung behandelt das Verfahren zügig. Sie stellt den Sachverhalt
-fest, wobei sie nicht an den Inhalt der Einsprache gebunden ist. Sie kann die
-Eltern und, wenn die Umstände es rechtfertigen, die betroffene Schülerin
+Die Schuldirektion behandelt das Verfahren zügig. Sie stellt den Sachverhalt fest, wobei sie nicht an den Inhalt der Einsprache gebunden ist. Sie kann
+die Eltern und, wenn die Umstände es rechtfertigen, die betroffene Schülerin
 oder den betroffenen Schüler anhören.
 4
 Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
 Art. 148 In Vertretung getroffene Entscheide (Art. 87 SchG)
 1
-Die Entscheide von Stellvertreterinnen und Stellvertretern der Schulleitung,
-welche die Stellung einer Schülerin oder eines Schülers beeinträchtigen oder
-zu beeinträchtigen vermögen, können nach Artikel 87 des Schulgesetzes bei
-der Direktion angefochten werden.
+Die Entscheide von Stellvertreterinnen und Stellvertretern der Schuldirektion, welche die Stellung einer Schülerin oder eines Schülers beeinträchtigen
+oder zu beeinträchtigen vermögen, können nach Artikel 87 des Schulgesetzes
+bei der Direktion angefochten werden.
 
 55
 
@@ -2723,12 +2744,11 @@ Art. 149
 Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Zuständige Beschwerdeinstanzen
 1
 Aufsichtsbeschwerdebehörden sind:
-a) die Schulleiterin oder der Schulleiter der Primarschule oder an der Orientierungsschule die Schuldirektorin oder der Schuldirektor bei Beschwerden gegen Handlungen oder Unterlassungen einer Lehrperson
-oder einer stellvertretenden Schulleiterin oder eines stellvertretenden
-Schulleiters oder einer stellvertretenden Schuldirektorin oder eines
-stellvertretenden Schuldirektors;
+a) die Schuldirektorin oder der Schuldirektor bei Beschwerden gegen
+Handlungen oder Unterlassungen einer Lehrperson oder einer stellvertretenden Schuldirektorin oder eines stellvertretenden Schuldirektors;
 b) die Schulinspektorin oder der Schulinspektor bei Beschwerden gegen
-Handlungen oder Unterlassungen einer Schulleiterin oder eines Schulleiters der Primarschule oder einer Schuldirektorin oder eines Schuldirektors;
+Handlungen oder Unterlassungen einer Schuldirektorin oder eines
+Schuldirektors;
 c) das Amt bei Beschwerden gegen Handlungen oder Unterlassungen einer Schulinspektorin oder eines Schulinspektors.
 2
 Die Direktion ist zuständig für die Beurteilung einer Beschwerde gegen den
@@ -2752,13 +2772,6 @@ Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Verfahrenskosten
 Verfahrenskosten sind die aus der Instruktion hervorgegangenen Auslagen,
 insbesondere die Kosten für die Beweiserhebung, die Reiseentschädigungen
 und die Honorare Dritter.
-
-56
-
-411.0.11
-
-Obligatorische Schule – R
-
 Art. 152 Einsprache gegen Finanzierungsentscheide (Art. 91 SchG)
 1
 Die Einsprache gegen einen Entscheid in finanziellen Angelegenheiten enthält eine Darlegung der Tatsachen, der Gründe und der Beweismittel sowie
@@ -2766,8 +2779,15 @@ ein Rechtsbegehren.
 2
 Die Direktion behandelt das Verfahren zügig und stellt den Sachverhalt fest,
 wobei sie nicht an den Inhalt der Einsprache gebunden ist.
+56
+
+411.0.11
+
+Obligatorische Schule – R
 3
+
 Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
+
 Art. 153
 
 Entscheide zur Organisation und zum Betrieb der Schulkreise
@@ -2795,13 +2815,6 @@ Das Schulsystem wird regelmässig evaluiert, um damit zur Qualitätssicherung be
 2
 Die Direktion richtet ein Evaluationskonzept mit quantitativen und qualitativen Indikatoren ein, mit denen das Schulsystem beobachtet, analysiert und
 reguliert werden kann.
-
-57
-
-411.0.11
-
-Obligatorische Schule – R
-
 12 Schlussbestimmungen
 Art. 155 Schulordnung (Art. 27)
 1
@@ -2810,9 +2823,16 @@ Art. 156 Wöchentliche Unterrichtszeit (Art. 30 und 35)
 1
 Die Schulkreise müssen bis 1. August 2018 die Anzahl Unterrichtslektionen
 der 3H und 4H anpassen.
+
+57
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 157 Halbklassenunterricht (Art. 51)
 1
-Die Schulleitungen müssen den Unterricht in den gestalterischen Fächern
+Die Schuldirektionen müssen den Unterricht in den gestalterischen Fächern
 und der Hauswirtschaft bis 1. August 2019 gemäss Artikel 51 Abs. 1 organisieren.
 Art. 158 Aufhebung bisherigen Rechts
 1
@@ -2836,17 +2856,18 @@ h) der Beschluss vom 7. Juni 1982 über die Einrichtung eines Koordinationsaussc
 i)
 das Reglement vom 7. Januar 1986 des Fonds der Schüleraustausche
 (SGF 417.16).
+Art. 159 Änderung bisherigen Rechts
+1
+Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
+folgt geändert:
+...
+
 58
 
 411.0.11
 
 Obligatorische Schule – R
 
-Art. 159 Änderung bisherigen Rechts
-1
-Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
-folgt geändert:
-...
 Art. 160 Inkrafttreten
 1
 Dieses Reglement tritt am 1. August 2016 in Kraft, mit Ausnahme der Bestimmungen über die Anerkennung eines Schülertransports sowie die Modalitäten seiner Unentgeltlichkeit (Art. 10–16), für die noch zwei Jahre nach Inkrafttreten dieses Reglements das bisherige Recht gilt.
@@ -2931,16 +2952,16 @@ Art. 44 Abs. 2
 Art. 45 Abs. 5
 Art. 45 Abs. 5, Tabelle, "6 bis 11 Schüler/
 innen"
-Art. 45 Abs. 5, Tabelle, "12 bis 22 Schüler/
-innen"
+Art. 45 Abs. 5, Tabelle, "12 bis 22
+Schüler/innen"
 Art. 45 Abs. 5, Tabelle, "..."
 Art. 48 Abs. 1
-Art. 48 Abs. 1, Tabelle, "15 bis 29 Schüler/
-innen"
-Art. 48 Abs. 1, Tabelle, "30 bis 58 Schüler/
-innen"
-Art. 48 Abs. 1, Tabelle, "59 bis 87 Schüler/
-innen"
+Art. 48 Abs. 1, Tabelle, "15 bis 29
+Schüler/innen"
+Art. 48 Abs. 1, Tabelle, "30 bis 58
+Schüler/innen"
+Art. 48 Abs. 1, Tabelle, "59 bis 87
+Schüler/innen"
 Art. 48 Abs. 1, Tabelle, "..."
 Art. 48 Abs. 2
 
@@ -3132,25 +3153,25 @@ Beschluss
 24.09.2019
 
 Berührtes Element
-Art. 48 Abs. 2, Tabelle, "14 bis 27 Schüler/
-innen"
-Art. 48 Abs. 2, Tabelle, "28 bis 54 Schüler/
-innen"
-Art. 48 Abs. 2, Tabelle, "55 bis 81 Schüler/
-innen"
+Art. 48 Abs. 2, Tabelle, "14 bis 27
+Schüler/innen"
+Art. 48 Abs. 2, Tabelle, "28 bis 54
+Schüler/innen"
+Art. 48 Abs. 2, Tabelle, "55 bis 81
+Schüler/innen"
 Art. 48 Abs. 2, Tabelle, "..."
 Art. 48 Abs. 3
-Art. 48 Abs. 3, Tabelle, "11 bis 21 Schüler/
-innen"
-Art. 48 Abs. 3, Tabelle, "22 bis 42 Schüler/
-innen"
+Art. 48 Abs. 3, Tabelle, "11 bis 21
+Schüler/innen"
+Art. 48 Abs. 3, Tabelle, "22 bis 42
+Schüler/innen"
 Art. 48 Abs. 3, Tabelle, "43 bis 63 Schülere/innen"
 Art. 48 Abs. 3, Tabelle, "..."
 Art. 48 Abs. 4
 Art. 48 Abs. 4, Tabelle, "6 bis 11 Schüler/
 innen"
-Art. 48 Abs. 4, Tabelle, "12 bis 22 Schüler/
-innen"
+Art. 48 Abs. 4, Tabelle, "12 bis 22
+Schüler/innen"
 Art. 48 Abs. 4, Tabelle, "..."
 Art. 51 Abs. 2
 Art. 67 Abs. 2, d)
@@ -3329,47 +3350,580 @@ Obligatorische Schule – R
 Beschluss
 24.09.2019
 24.09.2019
-04.07.2022
-04.07.2022
-04.07.2022
-04.07.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Berührtes Element
 Art. 139 Abs. 1
 Art. 139 Abs. 1, a)
-Art. 3 Abs. 2
-Art. 93
-Art. 93 Abs. 1
-Art. 93 Abs. 5
+Art. 1 Abs. 2
+Art. 2 Abs. 2
+Art. 3 Abs. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 21 Abs. 1
+Art. 23 Abs. 3
+Art. 25 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 4
+Art. 27 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+Art. 31 Abs. 1
+Art. 31 Abs. 4
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 5
+Art. 36 Abs. 3
+Art. 36a
+Art. 37 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 5
+Art. 39 Abs. 3
+Art. 39a Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 52 Abs. 1
+Art. 57 Abs. 8
+Art. 58 Abs. 2
+Art. 59 Abs. 1
+Art. 65 Abs. 2
+Art. 66 Abs. 4
+Art. 68 Abs. 1
+Art. 71 Abs. 1
+Art. 71 Abs. 4
+Art. 79 Abs. 5
+Art. 80 Abs. 3
+Art. 80 Abs. 6
+Art. 81 Abs. 4
+Art. 82 Abs. 1, a)
+Art. 83 Abs. 3
+Art. 84 Abs. 1
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+62
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Quelle (ASF seit 2002)
+2019_075
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+
+411.0.11
+
+Obligatorische Schule – R
+Beschluss
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+04.07.2022
+04.07.2022
+
+Berührtes Element
+Art. 90 Abs. 3
+Art. 91 Abs. 4
+Art. 91 Abs. 5
+Art. 93 Abs. 4
+Art. 93 Abs. 5
+Art. 95 Abs. 3
+Art. 96 Abs. 1
+Art. 97 Abs. 1
+Art. 98 Abs. 3
+Art. 100 Abs. 1
+Art. 102 Abs. 1
+Art. 104 Abs. 1
+Art. 104 Abs. 2
+Art. 106 Abs. 1
+Art. 106 Abs. 2
+Art. 106 Abs. 4
+Art. 107 Abs. 1
+Art. 108 Abs. 1
+Art. 109 Abs. 2
+Art. 109 Abs. 5
+Art. 110
+Art. 110 Abs. 1
+Art. 110 Abs. 3
+Art. 111
+Art. 111 Abs. 1
+Art. 112
+Art. 112 Abs. 1
+Art. 113
+Art. 113 Abs. 1
+Art. 114
+Art. 114 Abs. 1
+Art. 114 Abs. 2
+Art. 115 Abs. 2
+Art. 115 Abs. 3
+Art. 122 Abs. 1
+Art. 123 Abs. 1
+Art. 123 Abs. 2
+Art. 124 Abs. 2
+Art. 126 Abs. 1
+Art. 128 Abs. 1
+Art. 131 Abs. 2
+Art. 133 Abs. 3
+Art. 133 Abs. 4
+Art. 139 Abs. 1, a)
+Art. 147 Abs. 2
+Art. 147 Abs. 3
+Art. 148 Abs. 1
+Art. 149 Abs. 1, a)
+Art. 149 Abs. 1, b)
+Art. 157 Abs. 1
+Art. 3 Abs. 2
+Art. 93
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
 geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+63
 
 Inkrafttreten
-01.08.2019
-01.08.2019
-01.07.2022
-01.07.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.07.2022
 01.07.2022
 
 Quelle (ASF seit 2002)
-2019_075
-2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
 2022_087
 2022_087
+
+411.0.11
+
+Obligatorische Schule – R
+Beschluss
+04.07.2022
+04.07.2022
+
+Berührtes Element
+Art. 93 Abs. 1
+Art. 93 Abs. 5
+
+Änderungstyp
+geändert
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2022
 2022_087
+01.07.2022
 2022_087
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 2
 Art. 3 Abs. 2
+Art. 3 Abs. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 Art. 5 Abs. 2
 Art. 6
 Art. 6 Abs. 1
@@ -3385,30 +3939,37 @@ Art. 14 Abs. 1
 Art. 15
 Art. 16
 Art. 17 Abs. 2
+Art. 21 Abs. 1
 Art. 23 Abs. 2
+Art. 23 Abs. 3
 Art. 23 Abs. 4
+Art. 25 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 4
+Art. 27 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 3
 Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 31 Abs. 4
 Art. 33
 Art. 33 Abs. 2
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 5
 Art. 33 Abs. 5
 Art. 33 Abs. 6
 Art. 35 Abs. 1, c)
-Art. 38 Abs. 5
-Art. 38a
-Art. 39a
-Art. 44 Abs. 2
-Art. 45 Abs. 5
-Art. 45 Abs. 5, Tabelle, "6 bis 11 Schüler/
-innen"
-Art. 45 Abs. 5, Tabelle, "12 bis 22 Schüler/
-innen"
-Art. 45 Abs. 5, Tabelle, "..."
-Art. 48 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
@@ -3426,22 +3987,34 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
-eingefügt
 geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 Beschluss
 19.04.2016
+14.06.2022
+14.06.2022
 04.07.2022
+14.06.2022
+14.06.2022
 24.09.2019
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
@@ -3456,25 +4029,39 @@ Beschluss
 19.04.2016
 19.04.2016
 24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
+14.06.2022
+14.06.2022
 24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
+14.06.2022
 24.09.2019
 24.09.2019
 
+64
+
 Inkrafttreten
 01.08.2016
+01.08.2022
+01.08.2022
 01.07.2022
+01.08.2022
+01.08.2022
 01.08.2019
+01.08.2022
 01.08.2019
 01.08.2019
 01.08.2019
@@ -3489,25 +4076,37 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
 01.08.2019
 01.08.2019
+01.08.2022
+01.08.2022
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
+01.08.2022
 01.08.2019
 01.08.2019
 
 Quelle (ASF seit 2002)
 2016_061
+2022_066
+2022_066
 2022_087
+2022_066
+2022_066
 2019_075
+2022_066
 2019_075
 2019_075
 2019_075
@@ -3522,17 +4121,152 @@ Quelle (ASF seit 2002)
 2016_061
 2016_061
 2019_075
+2022_066
+2019_075
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
 2019_075
 2019_075
+2022_066
+2022_066
+2019_075
+2022_066
 2019_075
 2019_075
+
+411.0.11
+
+Obligatorische Schule – R
+Berührtes Element
+Art. 36 Abs. 3
+Art. 36a
+Art. 37 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 5
+Art. 38 Abs. 5
+Art. 38a
+Art. 39 Abs. 3
+Art. 39a
+Art. 39a Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 44 Abs. 2
+Art. 45 Abs. 5
+Art. 45 Abs. 5, Tabelle, "6 bis 11 Schüler/
+innen"
+Art. 45 Abs. 5, Tabelle, "12 bis 22
+Schüler/innen"
+Art. 45 Abs. 5, Tabelle, "..."
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48 Abs. 1
+Art. 48 Abs. 1, Tabelle, "15 bis 29
+Schüler/innen"
+Art. 48 Abs. 1, Tabelle, "30 bis 58
+Schüler/innen"
+Art. 48 Abs. 1, Tabelle, "59 bis 87
+Schüler/innen"
+Art. 48 Abs. 1, Tabelle, "..."
+Art. 48 Abs. 2
+Art. 48 Abs. 2, Tabelle, "14 bis 27
+Schüler/innen"
+Art. 48 Abs. 2, Tabelle, "28 bis 54
+Schüler/innen"
+Art. 48 Abs. 2, Tabelle, "55 bis 81
+Schüler/innen"
+Art. 48 Abs. 2, Tabelle, "..."
+Art. 48 Abs. 3
+Art. 48 Abs. 3, Tabelle, "11 bis 21
+Schüler/innen"
+
+Änderungstyp
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Beschluss
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+24.09.2019
+24.09.2019
+
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+
+Quelle (ASF seit 2002)
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
 2019_075
+2022_066
 2019_075
+2022_066
 2019_075
-2019_075
-2019_075
-2019_075
-2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
 2019_075
 2019_075
 2019_075
@@ -3554,6 +4288,26 @@ eingefügt
 2019_075
 
 geändert
+geändert
+geändert
+eingefügt
+
+14.06.2022
+14.06.2022
+24.09.2019
+24.09.2019
+
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+
+2022_066
+2022_066
+2019_075
+2019_075
+
+eingefügt
 
 24.09.2019
 
@@ -3561,52 +4315,122 @@ geändert
 
 2019_075
 
-62
+eingefügt
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+eingefügt
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+geändert
+eingefügt
+
+24.09.2019
+24.09.2019
+
+01.08.2019
+01.08.2019
+
+2019_075
+2019_075
+
+eingefügt
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+eingefügt
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+eingefügt
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+geändert
+eingefügt
+
+24.09.2019
+24.09.2019
+
+01.08.2019
+01.08.2019
+
+2019_075
+2019_075
+
+65
 
 411.0.11
 
 Obligatorische Schule – R
 Berührtes Element
-Art. 48 Abs. 1, Tabelle, "15 bis 29 Schüler/
-innen"
-Art. 48 Abs. 1, Tabelle, "30 bis 58 Schüler/
-innen"
-Art. 48 Abs. 1, Tabelle, "59 bis 87 Schüler/
-innen"
-Art. 48 Abs. 1, Tabelle, "..."
-Art. 48 Abs. 2
-Art. 48 Abs. 2, Tabelle, "14 bis 27 Schüler/
-innen"
-Art. 48 Abs. 2, Tabelle, "28 bis 54 Schüler/
-innen"
-Art. 48 Abs. 2, Tabelle, "55 bis 81 Schüler/
-innen"
-Art. 48 Abs. 2, Tabelle, "..."
-Art. 48 Abs. 3
-Art. 48 Abs. 3, Tabelle, "11 bis 21 Schüler/
-innen"
-Art. 48 Abs. 3, Tabelle, "22 bis 42 Schüler/
-innen"
+Art. 48 Abs. 3, Tabelle, "22 bis 42
+Schüler/innen"
 Art. 48 Abs. 3, Tabelle, "43 bis 63 Schülere/innen"
 Art. 48 Abs. 3, Tabelle, "..."
 Art. 48 Abs. 4
 Art. 48 Abs. 4, Tabelle, "6 bis 11 Schüler/
 innen"
-Art. 48 Abs. 4, Tabelle, "12 bis 22 Schüler/
-innen"
+Art. 48 Abs. 4, Tabelle, "12 bis 22
+Schüler/innen"
 Art. 48 Abs. 4, Tabelle, "..."
+Art. 50 Abs. 1
+Art. 50 Abs. 2
 Art. 51 Abs. 2
+Art. 52 Abs. 1
+Art. 57 Abs. 8
+Art. 58 Abs. 2
+Art. 59 Abs. 1
+Art. 65 Abs. 2
+Art. 66 Abs. 4
 Art. 67 Abs. 2, d)
+Art. 68 Abs. 1
 Art. 68 Abs. 1, b)
+Art. 71 Abs. 1
+Art. 71 Abs. 4
 Art. 75 Abs. 5
+Art. 79 Abs. 5
+Art. 80 Abs. 3
+Art. 80 Abs. 6
+Art. 81 Abs. 4
+Art. 82 Abs. 1, a)
+Art. 83 Abs. 3
+Art. 84 Abs. 1
 Art. 86 Abs. 2
 Art. 90
 Art. 90 Abs. 1
 Art. 90 Abs. 2
+Art. 90 Abs. 3
+Art. 91 Abs. 4
+Art. 91 Abs. 5
 Art. 93
 Art. 93 Abs. 1
+Art. 93 Abs. 4
 Art. 93 Abs. 5
-Art. 97 Abs. 3
+Art. 93 Abs. 5
+Art. 95 Abs. 3
+Art. 96 Abs. 1
 
 Änderungstyp
 eingefügt
@@ -3634,14 +4458,6 @@ eingefügt
 
 2019_075
 
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
 geändert
 eingefügt
 
@@ -3670,163 +4486,257 @@ eingefügt
 
 2019_075
 
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
 geändert
-eingefügt
-
-24.09.2019
-24.09.2019
-
-01.08.2019
-01.08.2019
-
-2019_075
-2019_075
-
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
 geändert
-eingefügt
-
-24.09.2019
-24.09.2019
-
-01.08.2019
-01.08.2019
-
-2019_075
-2019_075
-
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
 04.07.2022
 04.07.2022
+14.06.2022
+14.06.2022
 04.07.2022
-24.09.2019
+14.06.2022
+14.06.2022
 
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
 01.07.2022
 01.07.2022
+01.08.2022
+01.08.2022
 01.07.2022
-01.08.2019
+01.08.2022
+01.08.2022
 
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2019_075
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
 2019_075
 2019_075
 2019_075
 2019_075
-2019_075
-2019_075
-2019_075
-2019_075
+2022_066
+2022_066
+2022_066
 2022_087
 2022_087
+2022_066
+2022_066
 2022_087
-2019_075
+2022_066
+2022_066
 
-63
+66
 
 411.0.11
 
 Obligatorische Schule – R
 Berührtes Element
+Art. 97 Abs. 1
+Art. 97 Abs. 3
 Art. 97 Abs. 4
 Art. 98
 Art. 98 Abs. 1
 Art. 98 Abs. 2
+Art. 98 Abs. 3
+Art. 100 Abs. 1
 Art. 102 Abs. 1
+Art. 102 Abs. 1
+Art. 104 Abs. 1
+Art. 104 Abs. 2
+Art. 106 Abs. 1
 Art. 106 Abs. 2
+Art. 106 Abs. 2
+Art. 106 Abs. 4
+Art. 107 Abs. 1
+Art. 108 Abs. 1
 Art. 108 Abs. 1
 Art. 108 Abs. 4
+Art. 109 Abs. 2
+Art. 109 Abs. 5
+Art. 110
+Art. 110 Abs. 1
+Art. 110 Abs. 3
+Art. 111
+Art. 111 Abs. 1
+Art. 112
+Art. 112 Abs. 1
+Art. 113
+Art. 113 Abs. 1
+Art. 114
+Art. 114 Abs. 1
+Art. 114 Abs. 2
+Art. 115 Abs. 2
+Art. 115 Abs. 3
+Art. 122 Abs. 1
+Art. 123 Abs. 1
+Art. 123 Abs. 2
+Art. 124 Abs. 2
+Art. 126 Abs. 1
 Art. 127 Abs. 1
+Art. 128 Abs. 1
+Art. 131 Abs. 2
 Art. 133
 Art. 133 Abs. 1
 Art. 133 Abs. 2
 Art. 133 Abs. 3
+Art. 133 Abs. 3
+Art. 133 Abs. 4
 Art. 133 Abs. 5
 Art. 139 Abs. 1
-Art. 139 Abs. 1, a)
-Art. 157 Abs. 1
 
 Änderungstyp
 geändert
+geändert
+geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -3838,60 +4748,225 @@ geändert
 geändert
 
 Beschluss
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+24.09.2019
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
+14.06.2022
+14.06.2022
 24.09.2019
 24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-24.09.2019
-18.12.2018
 
-64
+67
+
+Inkrafttreten
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2022
+01.08.2022
+01.01.2020
+01.08.2019
+
+Quelle (ASF seit 2002)
+2022_066
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2019_075
+2022_066
+2022_066
+2019_075
+2019_075
+2019_075
+2019_075
+2022_066
+2022_066
+2019_075
+2019_075
+
+411.0.11
+
+Obligatorische Schule – R
+Berührtes Element
+Art. 139 Abs. 1, a)
+Art. 139 Abs. 1, a)
+Art. 147 Abs. 2
+Art. 147 Abs. 3
+Art. 148 Abs. 1
+Art. 149 Abs. 1, a)
+Art. 149 Abs. 1, b)
+Art. 157 Abs. 1
+Art. 157 Abs. 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+24.09.2019
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+18.12.2018
+14.06.2022
+
+68
 
 Inkrafttreten
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.08.2019
-01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.01.2019
+01.08.2022
 
 Quelle (ASF seit 2002)
 2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
+2022_066
 2018_127
+2022_066
