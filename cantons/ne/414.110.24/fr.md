@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.24"
 title: "Règlement concernant la formation de Designer dipl. ES, orientation Design de produit, spécialisation Objets horlogers"
 lang: "fr"
-version: "2018-11-21"
-source: "https://www.lexfind.ch/tolv/63984/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12228"
 format: "pdf"
 ---
@@ -19,16 +19,15 @@ concernant la formation de Designer dipl. ES, orientation
 Design de produit, spécialisation Objets horlogers
 
 Etat au
-21 novembre 2018
+1er août 2022
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
-20021);
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052);
 vu l'ordonnance du DFE concernant les conditions minimales de
-reconnaissance des filières de formation et des études postdiplômes des
-écoles supérieures, du 11 mars 20053);
+reconnaissance des filières de formation et des études postdiplômes des écoles
+supérieures, du 11 mars 20053);
 sur la proposition du service de la formation professionnelle et des lycées,
 arrête:
 
@@ -37,18 +36,18 @@ Dispositions générales
 Champ
 d'application
 
-Article premier Le présent règlement définit les conditions d'admission,
-d'évaluation, de promotion et d'obtention du diplôme ES de Designer,
-orientation Design de produit, spécialisation Objets horlogers, délivré par
-l'Ecole d'arts appliqués du CIFOM (ci-après: EAA).
+Article premier4) Le présent règlement définit les conditions d'admission,
+d'évaluation, de promotion et d'obtention du diplôme ES de Designer, orientation
+Design de produit, spécialisation Objets horlogers, délivré par le pôle Arts
+Appliqués (ci-après: pôle) du Centre de formation professionnelle neuchâtelois.
 
 TITRE II
 Admission
 Inscription
 
 Art. 2 La demande d'inscription sur formule ad hoc, accompagnée des pièces
-justificatives, doit être adressée à la direction de l'EAA dans le délai
-d'inscription fixé par l'EAA.
+justificatives, doit être adressée à la direction du pôle dans le délai d'inscription
+fixé par le pôle.
 
 Conditions
 d'admission
@@ -61,15 +60,13 @@ filière de formation ou d'un titre jugé équivalent;
 2
 
 Les conditions et procédures d'admission sont fixées dans des directives
-arrêtées par la direction de l'EAA.
+arrêtées par la direction du pôle.
 
 FO 2009 N° 44
-1)
-RS 412.10
-2)
-RSN 414.10
-3)
-RS 412.101.61
+1) RS 412.10
+2) RSN 414.10
+3) RS 412.101.61
+4) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
 
 1
 
@@ -80,62 +77,57 @@ Obligation de
 fréquenter les
 cours
 
-Art. 4 Les étudiants ont l'obligation de fréquenter tous les cours prévus au
-plan d'études détaillé.
+Art. 4 Les étudiants ont l'obligation de fréquenter tous les cours prévus au plan
+d'études détaillé.
 
 Exclusion et autres Art. 5 1En cas d'absences trop fréquentes, d'un comportement inadapté au
 mesures
 déroulement de la formation ou d'un manque d'assiduité manifeste, la direction
 disciplinaires
 
-de l'EAA adresse un avertissement à la personne concernée. En cas de
-récidive, l'exclusion peut être prononcée.
+du pôle adresse un avertissement à la personne concernée. En cas de récidive,
+l'exclusion peut être prononcée.
 2
 
-Les modalités de gestion des absences sont fixées dans des directives
-arrêtées par la direction de l'EAA.
+Les modalités de gestion des absences sont fixées dans des directives arrêtées
+par la direction du pôle.
 Dispenses
 
 Art. 6 1Les étudiants qui justifient qu'ils ont déjà acquis le niveau de
-compétence exigé peuvent être dispensés de l'enseignement d'une ou
-plusieurs branches.
+compétence exigé peuvent être dispensés de l'enseignement d'une ou plusieurs
+branches.
 2
 
-Les étudiants au bénéfice d'une dispense d'enseignement d'une branche ou
-de plusieurs branches peuvent être dispensés des évaluations
-correspondantes.
+Les étudiants au bénéfice d'une dispense d'enseignement d'une branche ou de
+plusieurs branches peuvent être dispensés des évaluations correspondantes.
 3
 
-Les modalités d'obtention d'une dispense sont fixées par la direction de l'EAA.
+Les modalités d'obtention d'une dispense sont fixées par la direction du pôle.
 
 TITRE IV
 Organisation de la formation
 Lieu des cours,
 stages
 
-Art. 74)
-
-1
-
-En principe, les cours ont lieu à l'EAA, à La Chaux-de-Fonds.
-
+Art. 75) 1En principe, les cours ont lieu au sein du pôle Arts appliqués, à La
+Chaux-de-Fonds.
 2
 
 Ils peuvent être dispensés dans d'autres établissements si des besoins
 spécifiques en infrastructures l'imposent.
-3
-
 Un stage en entreprise fait partie intégrante du plan d’études détaillé et est
 considéré comme une branche à part entière. Ce stage se déroule dans une
 entreprise horlogère disposant d’un département de design horloger ou dans
 une agence de design horloger, en Suisse ou à l’étranger. Ce stage fait l’objet
 d’une évaluation notée.
+3
+
 4
 
 Les modalités du stage en entreprise sont fixées dans des directives arrêtées
-par la direction de l'EAA.
+par la direction du pôle.
 Début, durée et
-Art. 85)
+Art. 86)
 mode de formation
 
 1
@@ -145,10 +137,9 @@ La formation débute à la rentrée scolaire d'août.
 2
 
 La durée de la formation s'étend sur deux années scolaires découpées en
-quatre semestres, selon le « plan d’études détaillé: calendrier semestriel » de
-l’EAA, qui comprend un stage de neuf semaines qui suit la fin du 2e semestre
-et douze semaines consacrées à l'examen de diplôme qui suivent le 4e
-semestre.
+quatre semestres, selon le « plan d’études détaillé: calendrier semestriel » du
+pôle, qui comprend un stage de neuf semaines qui suit la fin du 2e semestre et
+douze semaines consacrées à l'examen de diplôme qui suivent le 4e semestre.
 3
 
 A l'exception du stage en entreprise, la formation se déroule en école à plein
@@ -157,12 +148,15 @@ temps.
 
 L'enseignement est dispensé selon un mode de cours continus constitués de
 composantes théoriques et de composantes pratiques.
-4)
+
 5)
+
+6)
 
 2
 
-Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat
+Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat et A du 8 juillet
+2022 (FO 2022 N° 30) avec effet au 1er août 2022
 Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat
 
 414.110.24
@@ -172,13 +166,13 @@ plan d'études
 détaillé
 
 Art. 9 1La filière de formation proposée débouche sur une formation
-professionnelle supérieure de "Designer diplômée ES" / "Designer diplômé
-ES", orientation "Design de produit", spécialisation "Objets horlogers".
+professionnelle supérieure de "Designer diplômée ES" / "Designer diplômé ES",
+orientation "Design de produit", spécialisation "Objets horlogers".
 2
 
-Un plan d'études détaillé fixe les branches enseignées et précise pour
-chacune d'elles la dotation horaire, conformément au "plan d'études cadre du
-design et des arts visuels".
+Un plan d'études détaillé fixe les branches enseignées et précise pour chacune
+d'elles la dotation horaire, conformément au "plan d'études cadre du design et
+des arts visuels".
 3
 
 Un programme d'enseignement définit les objectifs généraux et le cadre
@@ -194,8 +188,8 @@ d'une évaluation continue et notée au moyen d'épreuves écrites, d'épreuves
 orales ou de travaux personnels.
 2
 
-La branche "Atelier central" du plan d'études détaillé fait obligatoirement
-l'objet d'un examen en fin d'année (fin des semestres 2 et 4).
+La branche "Atelier central" du plan d'études détaillé fait obligatoirement l'objet
+d'un examen en fin d'année (fin des semestres 2 et 4).
 3
 
 La branche "Anglais" du plan d'études détaillé fait obligatoirement l'objet d'une
@@ -211,8 +205,8 @@ organisée par l'enseignant concerné, cas échéant, en dehors de l'horaire
 régulier des cours.
 Echelle de notes
 
-Art. 11 1Les évaluations sont exprimées par des notes selon l'échelle
-fédérale suivante:
+Art. 11 1Les évaluations sont exprimées par des notes selon l'échelle fédérale
+suivante:
 6 = très bon, qualitativement et quantitativement
 5 = bon, répondant bien aux objectifs
 4 = satisfaisant aux exigences minimales
@@ -227,8 +221,8 @@ supérieur à partir de 25 centièmes ou à l'entier supérieur à partir de
 Calcul des
 moyennes
 
-Art. 12 Toutes les moyennes sont calculées au centième de point et
-arrondies au dixième supérieur à partir de cinq centièmes.
+Art. 12 Toutes les moyennes sont calculées au centième de point et arrondies
+au dixième supérieur à partir de cinq centièmes.
 
 Moyennes
 semestrielles de
@@ -241,29 +235,29 @@ semestre.
 3
 
 414.110.24
-Moyenne générale Art. 14 1Au terme de chaque semestre, une moyenne générale semestrielle
+Moyenne générale Art. 14 1Au terme de chaque semestre, une moyenne générale semestrielle de
 semestrielle de
-de toutes les branches est calculée sur la base des moyennes semestrielles
+toutes les branches est calculée sur la base des moyennes semestrielles de
 toutes les
-de branche.
+branche.
 branches
 2
 
-La moyenne générale semestrielle de toutes les branches s'obtient en
-calculant la moyenne de toutes les moyennes semestrielles de branche.
+La moyenne générale semestrielle de toutes les branches s'obtient en calculant
+la moyenne de toutes les moyennes semestrielles de branche.
 Moyennes
 annuelles de
 branche
 
 Art. 15 1Au terme de chaque année (fin des semestres 2 et 4) et dans chaque
-branche, à l'exception de la branche "Atelier central", une moyenne annuelle
-de branche est calculée sur la base des notes obtenues durant l'année. Cinq
-notes au minimum sont requises.
+branche, à l'exception de la branche "Atelier central", une moyenne annuelle de
+branche est calculée sur la base des notes obtenues durant l'année. Cinq notes
+au minimum sont requises.
 2
 
-La moyenne annuelle de la branche "Atelier central" est calculée sur la base
-de la moyenne des notes obtenues durant l'année affectée du coefficient 4 et
-de la note de l'examen de fin d'année selon la formule suivante:
+La moyenne annuelle de la branche "Atelier central" est calculée sur la base de
+la moyenne des notes obtenues durant l'année affectée du coefficient 4 et de la
+note de l'examen de fin d'année selon la formule suivante:
 MAA = (4MNA + NEA) / 5
 MAA : moyenne annuelle de la branche "Atelier central"
 MNA : moyenne des notes obtenues durant l'année dans la branche "Atelier
@@ -271,18 +265,18 @@ central"
 NEA : note de l'examen de fin d'année dans la branche "Atelier central"
 3
 
-Dans la branche "Atelier central", cinq notes au minimum sont requises en
-plus de la note de l'examen de fin d'année.
+Dans la branche "Atelier central", cinq notes au minimum sont requises en plus
+de la note de l'examen de fin d'année.
 Moyenne générale Art. 16 1Au terme de chaque année (fin des semestres 2 et 4), une moyenne
 annuelle de toutes
-générale annuelle de toutes les branches est calculée sur la base des
+générale annuelle de toutes les branches est calculée sur la base des moyennes
 les branches
 
-moyennes annuelles de branche.
+annuelles de branche.
 2
 
-La moyenne générale annuelle de toutes les branches s'obtient en calculant
-la moyenne de toutes les moyennes annuelles de branche.
+La moyenne générale annuelle de toutes les branches s'obtient en calculant la
+moyenne de toutes les moyennes annuelles de branche.
 Bulletin de notes
 
 Art. 17
@@ -314,12 +308,12 @@ Conditions de
 promotion
 annuelle
 
-Art. 186) 1Pour être promus, les étudiants doivent satisfaire aux conditions
+Art. 187) 1Pour être promus, les étudiants doivent satisfaire aux conditions
 cumulatives suivantes:
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
 moins;
 
-6)
+7)
 
 4
 
@@ -328,8 +322,7 @@ Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat
 414.110.24
 b) obtenir une moyenne annuelle dans la branche "Atelier central" de 4.0 au
 moins;
-c) ne pas avoir plus de deux moyennes annuelles de branche inférieures à
-4.0;
+c) ne pas avoir plus de deux moyennes annuelles de branche inférieures à 4.0;
 d) la somme des écarts entre les différentes moyennes annuelles de branche
 insuffisantes et 4.0 doit être inférieure ou égale à 2.0.
 2
@@ -341,8 +334,8 @@ stage dans le délai ne peut poursuivre sa formation.
 Pouvoir de
 décision
 
-Art. 19 Sous la présidence de la direction de l'EAA, le conseil de classe
-décide de la promotion en se référant au présent règlement.
+Art. 19 Sous la présidence de la direction du pôle, le conseil de classe décide
+de la promotion en se référant au présent règlement.
 
 Promotion
 conditionnelle
@@ -354,8 +347,7 @@ conditions de promotion prévues à l'article 18 du présent règlement.
 2
 
 La promotion devient définitive si les étudiants satisfont aux conditions de
-promotion au terme du semestre 3 dans lequel la promotion a été
-conditionnelle.
+promotion au terme du semestre 3 dans lequel la promotion a été conditionnelle.
 3
 
 Si les conditions de promotion ne sont pas remplies au terme du semestre 3,
@@ -368,19 +360,19 @@ pas autorisée, sous réserve d'un échec à l'examen de diplôme.
 2
 
 La répétition d'une année peut être refusée lorsque l'échec est dû à des
-absences fréquentes et délibérées ou à des résultats très nettement
-insuffisants. Le conseil de classe se prononce dans chaque cas.
+absences fréquentes et délibérées ou à des résultats très nettement insuffisants.
+Le conseil de classe se prononce dans chaque cas.
 Examen de
 diplôme
 
 Art. 22 1L'examen de diplôme sert à contrôler l'articulation des compétences
-acquises tout au long de la formation. Il consiste en un travail de diplôme
-orienté vers la pratique ainsi qu'en une présentation devant un jury d'experts.
-Une épreuve pratique et/ou théorique peut être organisée en sus. Par ailleurs,
-les notes obtenues durant la formation peuvent être prises en compte.
+acquises tout au long de la formation. Il consiste en un travail de diplôme orienté
+vers la pratique ainsi qu'en une présentation devant un jury d'experts. Une
+épreuve pratique et/ou théorique peut être organisée en sus. Par ailleurs, les
+notes obtenues durant la formation peuvent être prises en compte.
 2
 
-Des directives arrêtées par la direction de l'EAA fixent les composantes et les
+Des directives arrêtées par la direction du pôle fixent les composantes et les
 modalités de l'examen de diplôme.
 Admission à la
 session de
@@ -389,18 +381,19 @@ diplôme
 
 Art. 23 Pour être admis à la session de l'examen de diplôme, les étudiants
 doivent avoir accompli la totalité de la formation et satisfaire, à l'issue de la
-dernière année d'études (fin de semestre 4), aux conditions cumulatives
-prévues à l'article 18 du présent règlement.
+dernière année d'études (fin de semestre 4), aux conditions cumulatives prévues
+à l'article 18 du présent règlement.
 
 Jury d'experts à
 l'examen de
 diplôme
 
-Art. 24 La direction de l'EAA désigne le jury d'experts chargé de l'évaluation
-des composantes de l'examen de diplôme. Le jury est composé de professeurs
-de l'EAA et d'experts extérieurs à l'EAA, dont au moins une personne issue de
+Art. 24 La direction du pôle désigne le jury d'experts chargé de l'évaluation des
+composantes de l'examen de diplôme. Le jury est composé de professeurs du
+le pôle et d'experts extérieurs au le pôle, dont au moins une personne issue de
 l'organisation compétente du monde du travail ou de l'association
 professionnelle.
+
 5
 
 414.110.24
@@ -409,12 +402,12 @@ l'examen de
 diplôme
 
 Art. 25 1Le jury d'experts évalue toutes les composantes de l'examen de
-diplôme. Sous la présidence de la direction de l'EAA, il statue sur la réussite
-des étudiants.
+diplôme. Sous la présidence de la direction du pôle, il statue sur la réussite des
+étudiants.
 2
 
-Les modalités d'évaluation et de pondération des composantes de l'examen
-de diplôme sont fixées dans des directives arrêtées par la direction de l'EAA.
+Les modalités d'évaluation et de pondération des composantes de l'examen de
+diplôme sont fixées dans des directives arrêtées par la direction du pôle.
 Conditions de
 réussite de
 l'examen de
@@ -424,19 +417,18 @@ Art. 26 1L'examen de diplôme est considéré comme réussi s'il satisfait aux
 conditions cumulatives suivantes:
 a) la moyenne pondérée du travail de diplôme et de la présentation est de 4.0
 au moins;
-b) la moyenne pondérée de toutes les composantes de l'examen de diplôme
-est de 4.0 au moins.
+b) la moyenne pondérée de toutes les composantes de l'examen de diplôme est
+de 4.0 au moins.
 2
 
 Les pondérations attribuées sont fixées dans des directives arrêtées par la
-direction de l'EAA.
+direction du pôle.
 Répétition de
 l'examen de
 diplôme
 
 Art. 27 1Les étudiants qui n'ont pas rempli les conditions de réussite peuvent
-répéter l'examen de diplôme selon les modalités fixées par la direction de
-l'EAA.
+répéter l'examen de diplôme selon les modalités fixées par la direction du pôle.
 2
 
 L'examen de diplôme ne peut être répété qu'une seule fois.
@@ -448,10 +440,10 @@ cause de maladie
 
 Art. 28 Les étudiants empêchés de se présenter à l'examen de diplôme ou de
 présenter leur travail dans les délais fixés en raison de maladie ou d'accident
-doivent fournir un certificat médical. Dans ce cas, la direction de l'EAA examine
+doivent fournir un certificat médical. Dans ce cas, la direction du pôle examine
 selon quelles modalités une échéance ultérieure peut être fixée; une
-participation financière extraordinaire peut être demandée aux étudiants pour
-la couverture des frais additionnels d'expertise.
+participation financière extraordinaire peut être demandée aux étudiants pour la
+couverture des frais additionnels d'expertise.
 
 Exclusion de la
 session d'examen
@@ -460,13 +452,13 @@ de diplôme
 Art. 29 1Les étudiants doivent attester par écrit qu'ils sont les auteurs de leur
 travail de diplôme et que celui-ci relève bien d'une prestation personnelle. S'il
 doit apparaître que les déclarations des étudiants sont fausses, le travail de
-diplôme n'est pas évalué, l'examen est réputé échoué et l'exclusion de la
-session est prononcée par la direction de l'EAA.
+diplôme n'est pas évalué, l'examen est réputé échoué et l'exclusion de la session
+est prononcée par la direction du pôle.
 2
 
-Les étudiants exclus peuvent effectuer un nouveau travail de diplôme selon
-les modalités fixées par la direction de l'EAA. En cas d'échec, le diplôme est
-réputé définitivement échoué.
+Les étudiants exclus peuvent effectuer un nouveau travail de diplôme selon les
+modalités fixées par la direction du pôle. En cas d'échec, le diplôme est réputé
+définitivement échoué.
 
 TITRE VI
 Titre obtenu
@@ -474,13 +466,14 @@ Conditions
 d'obtention du
 diplôme
 
-Art. 307) 1Pour obtenir le diplôme, les étudiants doivent satisfaire aux
+Art. 308) 1Pour obtenir le diplôme, les étudiants doivent satisfaire aux
 conditions cumulatives suivantes:
 a) remplir les conditions de réussite de l'examen de diplôme prévues à l'article
 26 du présent règlement;
 b) être titulaire d'une certification internationale externe en anglais;
 c) abrogée.
-7)
+
+8)
 
 6
 
@@ -508,14 +501,14 @@ Le titre est complété par la mention de l'orientation "Design de produit".
 3
 
 La spécialisation "Objets horlogers" est signalée dans le bulletin de notes joint
-au diplôme ainsi que sur l'attestation de fin de formation de l'EAA.
+au diplôme ainsi que sur l'attestation de fin de formation du pôle.
 
 TITRE VII
 Dispositions financières
 Finances d'études
 
-Art. 328) Les frais suivants sont à la charge des étudiants durant toute la
-durée de la formation:
+Art. 329) Les frais suivants sont à la charge des étudiants durant toute la durée
+de la formation:
 a) taxe d'inscription;
 b) taxe d'études;
 c) contribution intercantonale (cas échéant);
@@ -531,35 +524,40 @@ TITRE VIII
 Dispositions finales
 Voies de recours
 
-Art. 339) 1Les décisions prises en application du présent règlement peuvent
+Art. 3310) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, dans les trente jours, en deux exemplaires, auprès du
-Département de l'éducation et de la famille, puis auprès du Tribunal cantonal.
+Département de la formation, de la digitalisation et des sports, puis auprès du
+Tribunal cantonal.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197910), s'applique pour le surplus.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197911),
+s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 34 1Le présent règlement entre en vigueur au début de la rentrée scolaire
 2009-2010 pour tous les étudiants.
+
+9)
+
+Teneur selon A du 25 novembre 2011 (FO 2011 N° 48) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+11) RSN 152.130
+10)
+
+7
+
+414.110.24
 2
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 systématique de la législation neuchâteloise.
 
-8)
-
-Teneur selon A du 25 novembre 2011 (FO 2011 N° 48) avec effet immédiat
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-10)
-RSN 152.130
-9)
-
-7
+8
