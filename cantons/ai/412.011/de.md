@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213177/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zur
 Gymnasialverordnung
-vom 12. April 2016 (Stand 1. Januar 2022)
+vom 12. April 2016 (Stand 1. August 2022)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 3, Art. 12 und Art. 15 der Gymnasialverordnung vom
 30. November 1998 (GymV),
@@ -305,41 +305,85 @@ Für den Vollzug des Bezugs der Altersentlastung ist die Schulleitung verantwort
 5
 
 412.011
-Art. 18
 
 Kanton Appenzell Innerrhoden
-Gehaltseinstufung
 
-Lehrpersonen in akademischen Fächern werden in die Klasse 16 oder 17
-gemäss Anhang eingereiht.
+Art. 17b * Gehalt
+Der Lehrperson wird das ihrer Gehaltsklasse und ihrer Dienststufe entsprechende Gehalt gemäss Anhang ausgerichtet.
 1
 
-Lehrpersonen in gestalterischen und musischen Fächern werden in die
-Klassen 15 bis 17 gemäss Anhang eingereiht.
+Das Gehalt bezieht sich auf ein ganzes Jahr und ein volles Pensum. Es
+wird unter Einbezug allfälliger Funktionszulagen in 13 Monatsraten ausbezahlt.
 2
-
-Lehrpersonen für Sport werden in die Klasse 15 oder 16 gemäss Anhang
-eingereiht.
-3
-
-Die Standeskommission kann in besonderen Fällen eine andere Einstufung
-vornehmen oder die Ausrichtung von Funktionszulagen beschliessen.
-4
-
-Art. 19
-
-Jahresgehalt
-
-Das Gehalt gemäss Anhang bezieht sich auf ein ganzes Jahr und ein volles Pensum. Es wird unter Einbezug allfälliger Funktionszulagen in 13 Monatsraten ausbezahlt.
-1
 
 Das Gehalt für Über- und Unterpensen wird im Verhältnis der erteilten Lektionen zum vollen Pensum berechnet.
-2
+3
 
-Art. 20
+Art. 18
+
+Gehaltsklasse *
+
+Lehrpersonen in akademischen Fächern werden in die Gehaltsklasse 16
+oder 17 gemäss Anhang eingereiht. *
 1
 
+Lehrpersonen in gestalterischen und musischen Fächern werden in die Gehaltsklassen 15 bis 17 gemäss Anhang eingereiht. *
+2
+
+Lehrpersonen für Sport werden in die Gehaltsklasse 15 oder 16 gemäss
+Anhang eingereiht. *
+3
+
+Die Standeskommission kann Lehrpersonen in besonderen Fällen in eine
+andere Gehaltsklasse einreihen oder die Ausrichtung von Funktionszulagen
+beschliessen. *
+4
+
+Art. 18a * Dienststufe und Stufenanstieg
+1
+
+Die Dienststufe entspricht den anrechenbaren Dienstjahren.
+
+Ab dem Schuljahr, das dem ersten anrechenbaren Dienstjahr folgt, wird
+der Lehrperson ein jährlicher Anstieg in die jeweils nächsthöhere Dienststufe
+gemäss Anhang gewährt.
+2
+
+Sind die Leistungen einer Lehrperson ungenügend, kann der Rektor nach
+Rücksprache mit dem Vorsteher des Erziehungsdepartements einen Stufenanstieg verweigern.
+3
+
+Art. 18b * Anrechnung der Dienstjahre
+1
+
+Das Schuljahr nach Dienstantritt ist anrechenbar.
+
+Erfolgt der Diensteintritt auf das zweite oder im zweiten Schulsemester, erfolgt auf das folgende Schuljahr kein Stufenanstieg.
+2
+
+6
+
+Kanton Appenzell Innerrhoden
+
+412.011
+
+An Schulen der Sekundarstufen I und II geleistete Lehrtätigkeiten werden
+der Dauer entsprechend als Dienstjahre angerechnet.
+3
+
+Die Erziehung von Kindern bis zum vollendeten 18. Altersjahr in der Familie und Tätigkeiten in anderen Berufen nach Abschluss der Erstausbildung
+werden zur Hälfte angerechnet. Die beiden Tätigkeiten sind nicht kumulierbar.
+4
+
+Art. 19 *
+
+…
+
+Art. 20
+
 Zusätzliche Entschädigungen
+
+1
 
 Nebenaufgaben gelten mit dem ordentlichen Lohn als abgegolten.
 
@@ -364,21 +408,20 @@ zum Zeitpunkt der Ausrichtung der Treueprämie.
 Für die Berechnung der Dienstzeit gilt:
 
 a)
-
-6
-
-Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht an die Dienstzeit angerechnet;
-
-Kanton Appenzell Innerrhoden
 b)
 c)
 
-412.011
-
+Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht an die Dienstzeit angerechnet;
 Dienstzeiten in der Volksschule des Kantons und im Gymnasium Appenzell werden zusammengezählt.
 Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit
 wird an die laufende Dienstzeit angerechnet, sofern sie insgesamt
 mindestens ein halbes Jahr ausmacht.
+
+7
+
+412.011
+
+Kanton Appenzell Innerrhoden
 
 Art. 20b * Bezug der Treueprämie
 Die Treueprämie kann mit Einwilligung der Landesschulkommission ganz
@@ -414,14 +457,21 @@ Aufhebung bestehenden Rechts
 Der Standeskommissionsbeschluss zur Gymnasialverordnung vom 14. August 2006 wird aufgehoben.
 1
 
+Art. 22a * Nachprüfung der Stufenerhöhung
+Die Dienststufe von Lehrpersonen, denen der Stufenanstieg in der Vergangenheit wegen zu geringer Pflichtpensen an Schulen im Kanton Appenzell
+I.Rh. nicht gewährt wurde, wird mit Wirkung ab Beginn des Schuljahrs
+2022/23 um die entgangenen Stufenanstiege erhöht, höchstens jedoch bis
+zur höchsten Dienststufe gemäss Anhang.
+1
+
 Art. 23
 1
+
+8
 
 Inkrafttreten
 
 Dieser Beschluss tritt sofort in Kraft.
-
-7
 
 412.011
 
@@ -548,7 +598,116 @@ Inhalt geändert
 
 2021-55
 
-8
+01.02.2022
+
+01.08.2022
+
+Art. 17b
+
+eingefügt
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 18
+
+Titel geändert
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 18 Abs. 1
+
+geändert
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 18 Abs. 2
+
+geändert
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 18 Abs. 3
+
+geändert
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 18 Abs. 4
+
+geändert
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 18a
+
+eingefügt
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 18b
+
+eingefügt
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 19
+
+aufgehoben
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Art. 22a
+
+eingefügt
+
+2022-7
+
+01.02.2022
+
+01.08.2022
+
+Anhang 4
+
+Name und Inhalt 2022-7
+geändert
+
+9
 
 412.011
 
@@ -585,6 +744,96 @@ eingefügt
 
 2019-10
 
+Art. 17b
+
+01.02.2022
+
+01.08.2022
+
+eingefügt
+
+2022-7
+
+Art. 18
+
+01.02.2022
+
+01.08.2022
+
+Titel geändert
+
+2022-7
+
+Art. 18 Abs. 1
+
+01.02.2022
+
+01.08.2022
+
+geändert
+
+2022-7
+
+Art. 18 Abs. 2
+
+01.02.2022
+
+01.08.2022
+
+geändert
+
+2022-7
+
+Art. 18 Abs. 3
+
+01.02.2022
+
+01.08.2022
+
+geändert
+
+2022-7
+
+Art. 18 Abs. 4
+
+01.02.2022
+
+01.08.2022
+
+geändert
+
+2022-7
+
+Art. 18a
+
+01.02.2022
+
+01.08.2022
+
+eingefügt
+
+2022-7
+
+Art. 18b
+
+01.02.2022
+
+01.08.2022
+
+eingefügt
+
+2022-7
+
+Art. 19
+
+01.02.2022
+
+01.08.2022
+
+aufgehoben
+
+2022-7
+
 Art. 20a
 
 18.12.2018
@@ -604,6 +853,16 @@ Art. 20b
 eingefügt
 
 ---
+
+Art. 22a
+
+01.02.2022
+
+01.08.2022
+
+eingefügt
+
+2022-7
 
 Anhang 1
 
@@ -675,7 +934,16 @@ Inhalt geändert
 
 2021-55
 
-9
+Anhang 4
+
+01.02.2022
+
+01.08.2022
+
+Name und Inhalt 2022-7
+geändert
+
+10
 
 412.011-A1
 
@@ -688,7 +956,6 @@ nachstehende Einstufungstabelle massgebend:
 
 Gehaltsskala 2022
 Beschluss der Standeskommission vom 21. Dezember 2021
-
 Kl.
 
 1
@@ -1001,8 +1268,6 @@ Kl.
 
 412.011-A1
 
-2
-
 Kanton Appenzell Innerrhoden
 
 Kl.
@@ -1136,6 +1401,8 @@ Kl.
 100'996
 
 101'593
+
+2
 
 10
 
