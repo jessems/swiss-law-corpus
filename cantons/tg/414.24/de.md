@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.24"
 title: "Gebührenreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/214234/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gebührenreglement der Pädagogischen Hochschule
 Thurgau
-vom 21. November 2019 (Stand 1. Januar 2020)
+vom 21. November 2019 (Stand 1. August 2022)
 
 Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf
 § 13 Abs. 1 Ziff. 8 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)1).
@@ -63,14 +63,15 @@ Wer einen Bachelor- oder Masterstudiengang, eine Stufenerweiterung, eine Facherw
 
 § 6
 Schulgeld Allgemeinbildendes Studienjahr
-1 Studierende mit einem stipendienrechtlichen Wohnsitz ausserhalb des Kantons
-zahlen für das Allgemeinbildende Studienjahr anstatt Semestergebühren ein Schulgeld.
+1 Studierende leisten für das Allgemeinbildende Studienjahr anstatt Semestergebühren ein Schulgeld, wenn ihr stipendienrechtlicher Wohnsitzkanton dieses Angebot
+der Studienvorbereitung nicht finanziert. *
+2 Für ausländische Studierende ist Abs. 1 sinngemäss anwendbar. *
 § 7
 Gebühren Weiterbildungen und Dienstleistungen
 1 Für Weiterbildungen und Dienstleistungen werden Gebühren erhoben.
 2 Es kann vom Kostendeckungsprinzip nach unten abgewichen werden, wenn
 1.
-die Bedürfnisse der Hochschule dies verlangen;
+die Bedürfnisse der Hochschule dies verlangen oder
 2.
 der Markt dies erfordert.
 § 8
@@ -88,7 +89,6 @@ können als Pauschale erhoben werden.
 Gebühren Benutzung der Infrastruktur und Ausstattung
 1 Für die ausserordentliche Benutzung der Infrastruktur und Ausstattung der PHTG
 ist eine Bewilligung der Verwaltungsdirektion einzuholen.
-2 Es wird eine Gebühr erhoben.
 
 2
 
@@ -96,7 +96,9 @@ Gebührenreglement PHTG
 
 414.24
 
+Es wird eine Gebühr erhoben.
 Die Höhe der Gebühr richtet sich nach dem Benutzungszweck. Für wissenschaftliche, kulturelle und ähnliche Veranstaltungen kann die Gebühr reduziert oder erlassen werden.
+2
 3
 
 § 11
@@ -133,20 +135,30 @@ Gebührenreglement PHTG
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 6 Abs. 1
+§ 6 Abs. 2
 
 4
 
 Beschluss
 21.11.2019
+28.02.2022
+28.02.2022
 
 Inkrafttreten
 01.01.2020
+01.08.2022
+01.08.2022
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Amtsblatt
 49/2019
+11/2022
+11/2022
 
 Gebührenreglement PHTG
 
