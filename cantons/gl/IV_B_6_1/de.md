@@ -3,90 +3,76 @@ jurisdiction: "GL"
 number: "IV B/6/1"
 title: "Gesetz über die musikalische Bildung"
 lang: "de"
-version: "2008-08-11"
-source: "https://www.lexfind.ch/tolv/37262/de"
+version: "2022-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/6/1/versions/2329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7383"
-format: "pdf"
+format: "lexwork"
 ---
 
 IV B/6/1
+
 Gesetz über die musikalische Bildung
-Vom 4. Mai 2008 (Stand 11. August 2008)
 
-(Erlassen von der Landsgemeinde am 4. Mai 2008)
-Art. 1
+(Musikschulgesetz, MSG)
 
-Zweck
+Vom 01.05.2022 (Stand 01.08.2022)
 
-Der Kanton fördert den freiwilligen Musikunterricht für schulpflichtige Lernende mit Wohnsitz im Kanton Glarus durch Beitragsleistungen.
-1
+Die Landsgemeinde,
 
-Art. 2
+gestützt auf Artikel 69 Absatz 1 der Kantonsverfassung[^1],
 
-Leistungsvereinbarungen
+erlässt:
 
-Der Regierungsrat kann mit geeigneten Institutionen Leistungsvereinbarungen abschliessen.
-2
-Mit den Leistungsvereinbarungen wird ein breites Angebot in guter Qualität
-für alle Lernenden angestrebt.
-1
+###### Art. 1 Zweck
 
-Art. 3
+<sup>1</sup> Allen Kindern und Jugendlichen soll zur Förderung ihrer musikalischen Bildung ein breites und qualitatives Angebot an freiwilligem Musikunterricht zu tragbaren Kosten zugänglich sein.
 
-Schülerbeitrag
+###### Art. 2 Gegenstand und Geltungsbereich
 
-Der Kanton leistet gestützt auf Leistungsvereinbarungen pauschale Schülerbeiträge.
-2
-Die Beiträge sind so zu bemessen, dass maximal 65 Prozent der anrechenbaren Unterrichtskosten abgedeckt werden. Sie sind der Entwicklung der
-Löhne des Staats- und Lehrpersonals anzupassen.
-3
-Die Zusicherung der Beiträge erfolgt im Rahmen des vom Landrat bewillig ten Budgets.
-1
+<sup>1</sup> Dieses Gesetz regelt die Leistungen der öffentlichen Hand an Glarner Institutionen für die musikalische Bildung von Kindern und Jugendlichen im Kanton, sowohl in der Breiten- wie auch der Begabtenförderung.
 
-Art. 4
+###### Art. 3 Leistungsumfang
 
-Grundbeitrag an Verein Glarner Musikschule
+<sup>1</sup> Der Kanton unterstützt den Unterricht ab dem Eintritt in die Schulpflicht bis zum vollendeten 20. Altersjahr oder bis zum Abschluss einer Erstausbildung, längstens aber bis zum vollendeten 25. Altersjahr.
 
-Der Kanton leistet im Rahmen der Leistungsvereinbarung mit dem Verein
-Glarner Musikschule einen Grundbeitrag an die Kosten der Administration,
-der Schulleitung sowie der Raumkosten.
-2
-Der Kanton kann im Rahmen von Leistungsvereinbarungen weiteren geeigneten Institutionen einen Grundbeitrag an die Kosten der Administration, der
-Schulleitung sowie der Raumkosten leisten.
-1
+<sup>2</sup> Die öffentlichen Leistungen sind so zu bemessen, dass sie einen fachlich qualifizierten Unterricht zu tragbaren, regional vergleichbaren Kosten für die Erziehungsberechtigten ermöglichen.
 
-Art. 5
+###### Art. 4 Leistungsvereinbarungen
 
-Aufsicht und Verfahren
+<sup>1</sup> Der Regierungsrat kann mit geeigneten Institutionen Leistungsvereinbarungen abschliessen, um allen Lernenden ein breites Angebot in guter Qualität zu ermöglichen.
 
-Der Regierungsrat regelt das Weitere, namentlich die für die Beitragsberechtigung erforderlichen Bedingungen, die beitragsberechtigen Unterrichtskosten, die Höhe des Grundbeitrags an den Verein Glarner Musikschule sowie die Aufsicht und das Verfahren.
-1
+###### Art. 5 Art der Beitragsleistungen
 
-SBE X/7 482
+<sup>1</sup> Der Kanton entrichtet im Rahmen von Leistungsvereinbarungen Schülerpauschalen an die Kosten des Unterrichts und leistet jährliche Grundbeiträge.
 
-1
+<sup>2</sup> Die Gemeinden stellen den Musikschulen im Rahmen ihrer Möglichkeiten Räumlichkeiten zur Verfügung.
 
-IV B/6/1
-Art. 6
+###### Art. 6 Pauschalen
 
-Übergangsbestimmung
+<sup>1</sup> Die Höhe der Pauschale wird pro Kopf und Semester festgelegt und berücksichtigt die wirtschaftliche Leistungsfähigkeit der Erziehungsberechtigten.
 
-Bis zum Zeitpunkt der Neuregelung des innerkantonalen Finanzausgleichs
-haben sich die Schulgemeinden zur Hälfte an den kantonalen Beitragsleistungen zu beteiligen, aufgeteilt im Verhältnis zu den Kosten der am Musikunterricht teilnehmenden schulpflichtigen Lernenden.
-1
+###### Art. 7 Grundbeiträge
 
-Art. 7
+<sup>1</sup> Grundbeiträge an die Institutionen decken einen angemessenen Anteil der Kosten der Administration, der Schulleitung sowie der Raumkosten.
 
-Aufhebung bisherigen Rechts
+###### Art. 8 Aufsicht und Verfahren
 
-Mit Inkrafttreten dieses Gesetzes wird dasjenige vom 6. Mai 1973 aufgehoben.
-1
+<sup>1</sup> Institutionen mit Leistungsvereinbarungen sind zur Offenlegung ihrer Betriebsrechnung gegenüber dem Kanton verpflichtet und erstatten diesem jährlich Bericht.
 
-Art. 8
-1
+<sup>2</sup> Der Regierungsrat regelt das Weitere, namentlich die für die Beitragsberechtigung erforderlichen Bedingungen, die beitragsberechtigen Unterrichtskosten, die Höhe des Grundbeitrags sowie die Aufsicht und das Verfahren.
 
-Inkrafttreten
+SBE 2022 36
 
-Dieses Gesetz tritt auf Beginn des Schuljahres 2008/2009 in Kraft.
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.05.2022 | 01.08.2022 | Erlass | Erstfassung | SBE 2022 36 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.05.2022 | 01.08.2022 | Erstfassung | SBE 2022 36 |
+
+[^1]: GS I A/1/1
