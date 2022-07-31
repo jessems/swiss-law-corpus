@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210701-it-xml-3.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20220801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° luglio 2021)
+del 21 maggio 2008 (Stato 1° agosto 2022) (Stato 1° agosto 2022)
 
 Il Consiglio federale svizzero,
 
@@ -501,11 +501,12 @@ Sono riscossi emolumenti forfettari per:
 
 <sup>1</sup> Il Dipartimento competente emana le tariffe degli emolumenti. Esso vi stabilisce le aliquote per gli emolumenti di cui all’articolo 44 capoversi 2–4, i costi di approntamento e gli emolumenti forfetari.
 
-<sup>2</sup> Nelle tariffe degli emolumenti, esso può prevedere eccezioni alla riscossione degli emolumenti o riduzioni degli emolumenti se:
+<sup>2</sup>
 
-a. ciò è nell’interesse della Confederazione;
+Nelle tariffe degli emolumenti, esso può prevedere eccezioni alla riscossione degli emolumenti o riduzioni degli emolumenti se:
 
-b. l’utilizzazione avviene a scopi di formazione e di ricerca.
+- a. ciò è nell’interesse della Confederazione;
+- b. l’utilizzazione avviene a scopi di formazione e di ricerca.
 
 ###### Art. 47[^26]
 
@@ -671,7 +672,7 @@ Allegato 1
 | Protezione contro le catastrofi naturali (ulteriori rilevamenti) | RS *721.100*art. 14 RS *721.100.1*art. 24, 27 cpv. 1 lett. a, d ed f RS*921.0*art. 36 RS*921.01* art. 15 cpv. 1 lett. a, art. 16 cpv. 1 | Cantoni [UFAM] |  |  | A |  | 81 |
 | Compendio degli impianti idroelettrici (WASTA) | RS *721.80*art. 29*a* | UFE |  |  | A | X | 82 |
 | Zone tutelate dall’OIFI | RS *721.821* art. 5 | UFE |  |  | A | X | 85 |
-| Strade nazionali | RS *725.11* art. 11 RS *725.113.11* allegato | USTRA | X |  | A | X | 86 |
+| Strade nazionali | RS *725.11* art. 11 FF *2017* 6695<br>allegato | USTRA | X |  | A | X | 86 |
 | Zone riservate per le strade nazionali | RS *725.11* art. 14 | USTRA |  | X | A | X | 87 |
 | Allineamenti per le strade nazionali | RS *725.11* art. 22 | USTRA |  | X | A | X | 88 |
 | Rete delle strade principali | RS *725.116.21* art. 16, allegato 2 | USTRA | X |  | A |  | 90 |
@@ -799,6 +800,7 @@ Allegato 1
 | Impianti di trasporto in condotta: perimetri di protezione | RS *746.12* art. 44 | Esercente [UFE] |  |  | A | X | 223 |
 | Posizione e perimetri di protezione degli impianti di trasporto in condotta nel settore delle opere militari | RS *746.12* art. 44, 45 | DDPS [UFE] |  |  | B |  | 224 |
 | Posizione e perimetri di protezione degli impianti di trasporto in condotta nel settore delle opere militari protette ai sensi della legge federale concernente la protezione delle opere militari | RS *510.518*art. 1 RS *746.12* art. 44, 45 | DDPS [UFE] |  |  | C |  | 225 |
+| Piano settoriale dei trasporti, parte Trasporto merci sotterraneo | RS *749.1* art. 7 RS *700.1* art. 14 segg. | UFT [ARE] |  |  | A | X | 226 |
 
 Allegato 2
 
