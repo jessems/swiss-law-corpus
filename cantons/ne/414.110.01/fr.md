@@ -1,559 +1,755 @@
 ---
 jurisdiction: "NE"
 number: "414.110.01"
-title: "Règlement général des établissements de la formation professionnelle"
+title: "Règlement général du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208630/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12036"
 format: "pdf"
 ---
 
 414.110.01
-5
-juillet
-2007
+22
+juin
+2022
 
-Règlement général
-des établissements de la formation professionnelle
+Règlement
+général du Centre de formation professionnelle
+neuchâtelois (RG-CPNE)
 
-Etat au
-25 mai 2021
+État au
+1er août 2022
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
-vu le règlement d'application de la loi sur la formation professionnelle, du 16
-août 20062);
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20051) ;
 vu le décret portant sur les établissements scolaires de la formation
-professionnelle, du 22 février 20053);
-vu le préavis de la Conférence des directeurs des centres professionnels, du
-29 mai 2007;
-vu le préavis du Conseil cantonal de la formation professionnelle, du 26 juin
-2007;
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation, de la culture et des sports,
-arrête:
+professionnelle, du 22 février 20052) ;
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19953) ;
+vu le règlement d'application de la loi sur la formation professionnelle, du 16 août
+20064) ;
+vu le règlement général d'application de la loi sur le statut de la fonction publique
+dans l'enseignement (RSten), du 21 décembre 20055) ;
+sur la proposition de la conseillère d’État, cheffe du Département de la formation,
+de la digitalisation et des sports,
+arrête :
 
-TITRE PREMIER
-Préambule
-Application
+CHAPITRE 1
+Champ d’application et structure
+Champ
+d’application
 
-Article premier Le présent règlement s'applique aux établissements
-scolaires de la formation professionnelle (ci-après: les établissements) tels
-qu'ils sont définis par le décret portant sur les établissements scolaires de la
-formation professionnelle, du 22 février 2005.
+Article premier 1Le présent règlement a pour but d'organiser et de régir
+l'activité du Centre de formation professionnelle neuchâtelois (ci-après : CPNE).
+2
 
-Objet
+Il est applicable aux différentes unités constituant l'établissement, à son
+personnel, aux personnes en formation et à toute personne ayant recours aux
+prestations ou installations du CPNE.
+Structure
 
-Art. 2 Le présent règlement a pour but de régir par des dispositions
-communes les établissements susmentionnés, ainsi que les écoles et unités
-de formation constituant ces établissements.
+Art. 2
 
-Délégation de
-compétence
+1
 
-Art. 34) Le Département de la formation, de la digitalisation et des sports (ciaprès: le département) est compétent pour élaborer le règlement particulier à
-un établissement, dans la mesure où ces dispositions ne sont pas contraires
-aux dispositions du présent règlement.
+Le CPNE est constitué des unités suivantes :
 
-FO 2007 No 50
+a) une direction générale ;
+b) sept pôles de compétences ;
+c) un pôle de formation ;
+Deux unités agissent de manière transversale pour les pôles : l’entité de
+l’enseignement de la culture générale (ci-après : ECG) et l’entité de l’éducation
+physique et sportive (ci-après : EPS).
+2
+
+L’activité du CPNE est répartie sur plusieurs sites.
+
+3
+
+Direction générale
+
+Art. 3 La direction générale est composée :
+a) d’une directrice ou d’un directeur général-e ;
+FO 2022 No 25
 1) RSN 414.10
-2) RSN 414.110
-3) RSN 414.11
-4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+2) RSN 414.11
+3) RSN 152.510
+4) RSN 414.110
+5) RSN 152.513
 
 1
 
 414.110.01
-TITRE II
-Buts et structures
-Buts
+b) d’un secrétariat général ;
+c) d’une administration finances ;
+d) d’une administration infrastructure et projets ;
+e) d’un service informatique du secondaire 2 (ci-après : SiS2) ;
+f) d’un service qualité, environnement et sécurité (ci-après : service QES).
+Pôles de
+compétences
 
-Art. 4 1Les établissements ont pour but d'offrir des prestations en matière de
-formation professionnelle, de formation générale du niveau secondaire 2, de
-formation professionnelle supérieure et de formation continue.
-2
-
-Ces prestations sont adaptées aux besoins des individus et des milieux
-économiques.
-Prestations
-
-Art. 5
+Art. 4
 
 1
 
-Les prestations offertes par les établissements sont notamment:
+Les sept pôles de compétences sont les suivants :
 
-a) les mesures préparatoires;
-b) la formation professionnelle initiale conduisant à l'obtention d'une attestation
-fédérale ou d'un certificat fédéral de capacité ou d'un certificat fédéral de
-maturité professionnelle;
-c) la formation professionnelle supérieure;
-d) la formation continue sanctionnée par un certificat ou une attestation;
-e) le recyclage et la reconversion professionnelle.
+a) Technologies et Industrie (CPNE-TI) ;
+b) Commerce et Gestion (CPNE-CG) ;
+c) Santé et Social (CPNE-2S) ;
+d) Bâtiment et Construction (CPNE-BC) ;
+e) Artisanat et Services (CPNE-AS) ;
+f) Terre et Nature (CPNE-TN) ;
+g) Arts Appliqués (CPNE-AA).
 2
 
-Les établissements participent à l'organisation des cours interentreprises,
-offrent aux personnes en formation l'accompagnement nécessaire, par
-exemple des cours d'appui, ainsi que des mesures d'accompagnement et des
-cours facultatifs.
+Les sept pôles de compétences dispensent la formation professionnelle initiale,
+la formation professionnelle supérieure, la formation continue ainsi que la
+formation passerelle vers les hautes écoles spécialisées.
+L’école supérieure de droguerie (ESD) est rattachée administrativement au
+pôle CPNE-CG mais bénéficie d’une direction propre.
 3
 
-Ils collaborent à la préparation, au déroulement et à l'évaluation des
-procédures de qualification.
-4
+Pôle de formation
 
-Ils assurent une coordination entre les différents domaines de formation et
-facilitent l'articulation entre les divers niveaux de qualification en organisant
-des cours de raccordement et des cours préparatoires à des procédures de
-qualification.
-Etablissements
-scolaires
+Art. 5 Le pôle de formation Préapprentissage et Transition (CPNE-PT)
+propose des mesures préparatoires et des mesures d’insertion en formation
+professionnelle.
 
-Art. 6 1Les établissements sont formés d'une ou de plusieurs unités
-responsables de prestations de formation et de prestations techniques ou
-administratives (ci-après: les unités).
-2
+Prérogatives
 
-L'organisation et la liste des unités, leurs attributions et leurs prestations sont
-prévues dans un règlement propre à chaque établissement.
+Art. 6 La direction générale réalise ses tâches dans le respect du cadre défini
+par l’État et ses services et collabore avec ces derniers.
+
 Relations
 extérieures
 
-Art. 7 1Les établissements pratiquent une politique d'ouverture auprès des
-institutions pédagogiques, culturelles, économiques et sociales, ainsi
-qu'auprès des associations professionnelles. Par leurs représentants, ils
-participent activement aux activités desdites institutions ou associations.
+Art. 7 1Les unités du CPNE pratiquent une politique d'ouverture auprès des
+institutions pédagogiques, culturelles, économiques et sociales, ainsi qu'auprès
+des associations professionnelles. Par leurs représentant-e-s, elles participent
+aux activités desdites institutions ou associations.
+Avec l’accord de la directrice ou du directeur général-e, elles peuvent
+développer des actions à l'échelon cantonal, intercantonal, national, voire
+international.
 2
 
-Les établissements peuvent développer des actions à l'échelon cantonal,
-intercantonal, national, voire international.
 3
 
-Dans cette perspective, les établissements accueillent des séminaires et
-favorisent les rencontres et les échanges utiles au développement de la
-formation professionnelle.
+Dans cette perspective, elles accueillent des séminaires et favorisent les
+rencontres et les échanges utiles au développement de la formation
+professionnelle.
+Délégation
 
-2
-
-414.110.01
-TITRE III
-Organisation de l'établissement
-CHAPITRE PREMIER
-Composition du personnel
-Organes
-
-Art. 8 Pour mener à bien sa mission, l'établissement comprend:
-– une direction;
-– du personnel administratif et technique;
-– du personnel enseignant et des formateurs d'adultes.
+Art. 8 Le Département de la formation, de la digitalisation et des sports (ciaprès : Département) adopte le règlement interne du CPNE. Il peut prendre
+toute disposition utile qui n'est pas expressément réservée au Conseil d'État.
 
 CHAPITRE 2
-La direction
-Direction
+Organisation et compétences
+Section 1 : Direction générale et administration
+Sous-section 1 : La direction générale
 
-Art. 9 1La direction élabore la politique générale de la formation en
-collaboration avec les unités, en tenant compte des besoins culturels,
-économiques et sociaux du canton, de la région et de la Confédération.
 2
 
-Pour le surplus, ses compétences et attributions sont celles prévues à l'article
-82 du règlement d'application de la loi sur la formation professionnelle, du 16
-août 2006.
-Unités
+414.110.01
+Direction générale
 
-Art. 10 Les unités formant l'établissement sont gérées par une direction qui a
-les compétences et attributions prévues à l'article 14 du règlement général
-d'application de la loi sur le statut de la fonction publique dans l'enseignement
-(ci-après: RSten), du 21 décembre 20055).
-
-Statut
-
-Art. 11 Le statut des membres de la direction est régi par la loi sur le statut
-de la fonction publique (ci-après: LSt), du 28 juin 19956) et le RSten.
-
-Règlement interne
-
-Art. 12 La structure interne, la répartition des attributions, le fonctionnement
-interne et les procédures de l'établissement et de ses unités sont définis dans
-un règlement.
-
-CHAPITRE 3
-Le personnel administratif et technique
-Personnel
-administratif et
-technique
-
-Art. 13 La direction procède à l'engagement du personnel administratif et
-technique nécessaire à la bonne marche de l'établissement.
-
-Statut
-
-Art. 14 1Les membres du personnel administratif et technique sont soumis
-aux dispositions de la LSt et à son règlement d'application7).
+Art. 9 1La direction générale élabore la politique générale de l’établissement et
+assume le développement de l’activité et la gestion du CPNE dans le respect du
+cadre législatif et réglementaire existant notamment l’article 14 du règlement
+général d'application de la loi sur le statut de la fonction publique dans
+l'enseignement (RSten), du 21 décembre 2005.
 2
 
-Les membres du personnel administratif et technique sous contrat de droit
-privé au sens de l'article 7 LSt sont soumis au code des obligations, sous
-réserve notamment des questions relatives au salaire en cas de maladie ou
-d'accident, à la durée des vacances et aux jours fériés et congés spéciaux
-régies par la législation mentionnée au premier alinéa.
-5)
-6)
-7)
+La directrice ou le directeur général-e assume en particulier les tâches
+suivantes :
+a) coordonner, avec les directions des pôles de compétences, la formation des
+adultes qu’ils dispensent ;
+b) assumer d’éventuels autres mandats dépassant le cadre strict du CPNE avec
+l’accord des autorités dont elle ou il dépend ;
+Elle ou il dirige le CPNE et, à ce titre, peut prendre en cas d’urgence toutes les
+mesures nécessaires au maintien ou au rétablissement de son bon
+fonctionnement.
+3
 
-RSN 152.513
-RSN 152.510
-RSN 152.511
+Secrétariat général Art. 10
+
+1
+
+Le secrétariat général assure la responsabilité de la gestion des
+ressources humaines de l'établissement, la communication, le soutien
+administratif aux directions des pôles et entités, l’accueil centralisé,
+l’accompagnement des élèves pour des stages de mobilité et la gestion des
+réseaux des psychologues-conseil et des médiathèques.
+2
+
+La ou le secrétaire général-e assume en particulier les tâches suivantes :
+
+a) diriger et superviser le secrétariat général ;
+b) suppléer la directrice ou le directeur général-e.
+Administration
+finances
+
+Art. 11 L'administration finances assure, sous la direction de sa ou son
+responsable, la gestion financière de l'établissement, en particulier de la bonne
+tenue de la comptabilité générale et de la comptabilité analytique, de
+l’élaboration des budgets et des contrôles budgétaires.
+
+Administration
+infrastructure et
+projets
+
+Art. 12 1L'administration infrastructure et projets assure, sous la direction de
+sa ou son responsable, la gestion de l’infrastructure de l'établissement ainsi que
+le suivi opérationnel et financier des projets ; elle ou il s'assure en particulier de
+la couverture financière intégrale de toute acquisition.
+2
+
+La responsabilité de budgétiser et de gérer de façon optimale les ressources
+financières dédiées au renouvellement et au développement des infrastructures
+lui incombe.
+SiS2
+
+Art. 13 1Le SiS2 assure, sous la direction de sa ou son responsable, la
+conduite des domaines infrastructures, télécommunications (IT) et solutions, et
+garantit l’efficience des prestations.
+Il lui appartient d’apporter son concours à la direction générale du CPNE et à
+la direction des lycées cantonaux pour recenser les besoins internes, analyser
+le développement tant du matériel que du logiciel et pour établir des
+programmes annuels d’acquisition.
+2
+
+3
+
+Il veille à ce que les dispositions cantonales concernant l'informatique scolaire
+soient respectées.
+Service QES
 
 3
 
 414.110.01
-CHAPITRE 4
-Le personnel enseignant et les formateurs d'adultes
-Le personnel
-enseignant et les
-formateurs
-d'adultes
-
-Art. 15 1Le personnel enseignant comprend les maîtres engagés à un poste
-complet ou à un poste partiel (1/3 à 2/3 de poste).
-
-Statut du
-personnel
-enseignant et des
-formateurs
-d'adultes
-
-Art. 16 1Le personnel enseignant est soumis en particulier aux dispositions
-de la LSt et du RSten.
-
+Art. 14 1Le service QES, sous la direction de sa ou son responsable, est en
+charge de la mise en œuvre du système intégré QES et veille au respect des
+exigences fédérales en matière de subventionnement de la formation
+professionnelle.
+Il lui appartient d’accompagner la direction générale dans la définition de la
+vision commune de l’établissement, de la mission, des valeurs et des objectifs
+stratégiques et de piloter la certification intégrée QES.
 2
 
-Les formateurs d'adultes regroupent les personnes dont la fonction est
-d'accompagner les apprenants adultes en formation continue.
-
-2
-
-Le statut des formateurs d'adultes est défini par l'arrêté sur les formateurs
-d'adultes.
 3
 
-Lorsque les personnes mentionnées dans cet article sont sous contrat de droit
-privé au sens de l'article 7 LSt, elles sont soumises au code des obligations,
-sous réserve notamment des questions relatives au salaire en cas de maladie
-ou d'accident, à la durée des vacances et aux jours fériés et congés spéciaux,
-régies par la législation cantonale au sens des alinéas 1 et 2 de cette
-disposition.
+La responsabilité des domaines liés au développement durable, à la prévention
+de la santé et à la sécurité, dans le cadre de la solution de branche de l’État
+s’agissant du personnel de l’établissement, lui incombe.
+Subordination
+
+Art. 15 Toutes ou tous les membres de la direction générale sont subordonnés
+à la directrice ou au directeur général-e, qui peut leur confier des mandats pour
+le bon fonctionnement de l’établissement.
+
+Sous-section 2 : Le secrétariat général
+Ressources
+humaines
+
+Art. 16 1La gestion des ressources humaines est assurée par un-e
+responsable des ressources humaines (RH).
+2
+
+Il lui incombe en particulier :
+
+a) d’appliquer la politique de gestion des ressources humaines de l’État au sein
+de l’établissement en étroite collaboration avec le service des ressources
+humaines de l’État ;
+b) de régler les questions d’assurances-accidents des élèves en collaboration
+avec la ou le responsable des assurances de l’État.
+3
+
+Elle ou il peut se voir confier des mandats relatifs au domaine des ressources
+humaines.
+Conseil aux
+personnes en
+formation
+
+Art. 17 1Le réseau des psychologues-conseil vise à développer le potentiel des
+personnes en formation qui rencontrent des difficultés dans les différentes
+sphères de leur vie (privée, professionnelle et scolaire).
+2
+
+Compte tenu des solutions qui doivent être recherchées, les psychologuesconseil collaborent avec les différents partenaires de la formation
+professionnelle et de l’orientation ainsi que tout autre organisme du tissu social
+et des réseaux de santé.
+3
+
+Elles ou ils peuvent se voir confier des mandats relatifs aux actions de
+promotion de la santé offertes dans l’établissement et participent à la réflexion
+et à la mise en place de projets de prévention en matière de santé.
+Médiathèques
+
+Art. 18 1Le CPNE met à disposition des personnes en formation et du
+personnel enseignant une médiathèque sur chacun de ses sites. Les prestations
+sont développées en fonction des besoins pédagogique.
+2
+
+Les responsables des médiathèques peuvent se voir confier des mandats
+relatifs aux prestations offertes dans l’établissement d'ordre culturel, d’éducation
+numérique ainsi qu’en lien avec les stages de mobilité.
+Échange et
+mobilité
+
+4
+
+Art. 19 1Dans le cadre de la stratégie des langues et de la mobilité, la
+promotion et l’implémentation des projets de mobilité et des échanges avec les
+
+414.110.01
+autres régions linguistiques en Suisse et à l’étranger est assuré par un-e
+coordinatrice ou coordinateur des échanges, dans le respect des principes
+définis par l’État.
+2
+
+Il lui appartient de :
+
+a) favoriser les expériences linguistiques, culturelles et professionnelles pour
+les personnes en formation ou le personnel enseignant dans d’autres régions
+de Suisse ou à l’étranger ;
+b) d’assurer l’interface avec le service des formations postobligatoires et de
+l’orientation (ci-après : SFPO) ainsi qu’avec l’agence nationale en charge de
+la promotion des échanges et de la mobilité.
+
+Sous-section 3 : L'administration infrastructure et projets
+Intendance
+
+Art. 20 1Chaque site dispose d’une intendance qui assure, avec le domaine de
+l’exploitation du service des bâtiments (ci-après : SBAT), toutes les prestations
+liées à l’usage et à l’entretien des installations immobilières et mobilières de
+l'établissement.
+2
+
+Les intendant-e-s sont chargé-e-s de régler toutes les questions techniques
+relatives aux sites auxquels elles ou ils sont rattaché-e-s, au personnel, aux
+personnes en formation et aux bâtiments.
+Elles ou ils sont subordonné-e-s à l’administratrice ou l’administrateur
+infrastructure et projets.
+3
+
+Section 2 : Les pôles et entités
+Sous-section 1 : Les pôles
+Organisation des
+pôles
+
+Art. 21 1Chaque pôle est dirigé par une directrice ou un directeur qui est
+responsable de l'organisation, de la surveillance de l'enseignement et qui assure
+la direction pédagogique.
+2
+
+Chaque pôle dispose d'un secrétariat pour la prise en charge des travaux
+administratifs.
+3
+
+Dans le cadre des formations et sans créer de distorsion de la concurrence
+injustifiée, un pôle peut réaliser des travaux pour des tiers, des mandats d'études
+ou de développement, pour autant que ceux-ci présentent un intérêt didactique
+et qu'ils soient compatibles avec les plans d'enseignement.
+Directrice ou
+directeur de pôle
+
+Art. 22 1La directrice ou le directeur collabore à la politique générale de
+l'établissement, assume le développement et la gestion de l'unité dans le respect
+du cadre budgétaire alloué et a la responsabilité de la bonne marche de son
+pôle conformément à l’article 14 RSten.
+2
+
+Il lui appartient de suivre l'évolution technologique, didactique et sociétale, et
+de tenir compte des besoins du marché du travail et du cadre légal de manière
+à adapter en permanence l'enseignement aux besoins du monde du travail.
+Dans leur domaine d’activités, elle ou il est l’interlocutrice ou interlocuteur des
+représentant-e-s du tissu socio-économique régional et des partenaires de
+formation.
+3
+
+5
+
+414.110.01
+4
+
+À la demande des autorités ou de la directrice ou du directeur général-e, elle
+ou il peut être appelé-e- à exercer des mandats particuliers qui dépassent le
+cadre strict du pôle ou du CPNE.
+5
+
+Elle ou il est subordonné-e à la directrice ou au directeur général-e.
+
+Sous-section 2 : Les entités
+Entité ECG
+
+Art. 23
+
+L’entité ECG est dirigée par une codirection organisée par régions.
+
+1
+
+2
+
+Elle prend en charge l'organisation des cours de culture générale mis à l'horaire
+des pôles.
+3
+
+Elle est en charge de la détection des personnes en formation rencontrant des
+difficultés en français et de l’organisation des cours d’appui.
+4
+
+Elle bénéficie d'un soutien administratif par le secrétariat général.
+
+Codirection ECG
+
+Art. 24 1Les codirectrices ou codirecteurs de l’entité ECG sont responsables
+de l'organisation et de la surveillance de l'enseignement et en assurent la
+direction pédagogique.
+2
+
+Elles ou ils peuvent se voir confier des mandats relatifs aux prestations d'ordre
+culturel offertes dans l’établissement.
+3
+
+Elles ou ils sont subordonné-e-s à la directrice ou au directeur général-e.
+
+Entité EPS
+
+Art. 25
+
+L’entité EPS est dirigée par une codirection organisée par régions.
+
+1
+
+2
+
+Elle prend en charge l'organisation des cours d'éducation physique et sportive
+mis à l'horaire des pôles.
+3
+
+Elle mutualise les offres de sports complémentaires à destination des élèves et
+du personnel du CPNE.
+4
+
+Elle bénéficie d'un soutien administratif par le secrétariat général.
+
+Codirection EPS
+
+Art. 26 1Les codirectrices ou codirecteurs de l’entité EPS sont responsables de
+l'organisation et de la surveillance de l'enseignement et en assurent la direction
+pédagogique.
+2
+
+Elles ou ils assurent l'organisation de camps et de journées sportives.
+
+3
+
+Elles ou ils peuvent se voir confier des mandats relatifs aux prestations
+d’activités sportives offertes dans l’établissement.
+4
+
+Elles ou ils sont subordonné-e-s à la directrice ou au directeur général-e.
+
+Sous-section 3 : Les formations
+Offres
+
+Art. 27 1Les formations offertes par les pôles avec l’appui des entités sont
+notamment :
+a) les mesures préparatoires et mesures d’insertion ;
+b) la formation professionnelle initiale : la formation conduisant à l'obtention
+d'une attestation fédérale de formation professionnelle (AFP), d'un certificat
+fédéral de capacité (CFC) ou d'un certificat fédéral de maturité
+professionnelle (MP) ;
+
+6
+
+414.110.01
+c) la formation professionnelle supérieure ;
+d) la formation continue sanctionnée par un certificat ou une attestation.
+La formation conduisant à l’obtention d’une AFP ou d’un CFC peut se dérouler
+en école à plein temps ou en voie duale en entreprise, institution formatrice.
+2
+
+La formation conduisant à l’obtention d’une MP peut se dérouler en école à
+plein temps ou à temps partiel.
+3
+
+Organisation
+
+Art. 28 1Les pôles et entités collaborent à la préparation et au déroulement des
+procédures de qualification.
+2
+
+Les pôles de compétence peuvent participer à l'organisation des cours
+interentreprises sur délégation des organisations du monde du travail et offrent
+aux personnes en formation l'accompagnement nécessaire, comme des cours
+d'appui ou des cours facultatifs.
+3
+
+Ils assurent une coordination entre les différents domaines de formation et
+facilitent l'articulation entre les divers niveaux de qualification en organisant des
+cours de raccordement.
+
+Section 3 : Les membres du personnel
+Les membres du
+personnel
+
+Art. 29 Les membres du personnel sont les membres de direction, le personnel
+enseignant ainsi que le personnel administratif et technique.
+
 Droits et
 obligations
 
-Art. 17 1Les membres du personnel enseignant et les formateurs d'adultes se
-conforment aux instructions et directives de la direction de l'établissement et
-de l'unité concernées, ainsi qu'aux règlements en vigueur.
+Art. 30 1Les membres du personnel se conforment aux instructions et
+directives de la direction générale du CPNE ainsi qu'à la législation en vigueur.
 2
 
-En sus de leur charge d'enseignement, les titulaires peuvent se voir confier
-des tâches particulières, telles que maîtrise de classe, coordination et mandats
-définis par les directives du département relatives au relevé des tâches
-pédagogiques et administratives comprises dans les obligations ordinaires
-d'une charge d'enseignement dans les écoles techniques et professionnelles
-neuchâteloises, du 18 décembre 1996.
+Outre sa charge d'enseignement, le personnel enseignant peut se voir confier
+des tâches particulières telles que maîtrise de classe, coordination et mandats.
+Recrutement
 
-CHAPITRE 5
-Formation continue
+Art. 31 La direction générale propose l'engagement des membres du
+personnel nécessaire à la bonne marche de l'établissement.
+
 Formation
 continue
 
-Art. 18 1Les membres du personnel de l'établissement sont responsables de
-leur formation continue.
+Art. 32 1Les membres du personnel veillent à parfaire de façon appropriée leur
+formation.
 2
 
-Dans le but d'encourager la formation continue, l'établissement les informe
+Dans le but de favoriser la formation continue, la direction générale les informe
 des offres de formation disponibles et les encourage à en profiter.
-3
 
-Ils peuvent demander ou être astreints à suivre des cours de
-perfectionnement ou des stages rendus nécessaires par l'évolution des
-programmes, des méthodes d'enseignement et des techniques
-professionnelles.
-4
+CHAPITRE 3
+Les personnes en formation
+Définition
 
-Sont réservées les dispositions légales et réglementaires propres à chaque
-catégorie de personnel mentionné dans le présent titre.
-
-4
-
-414.110.01
-TITRE IV
-Personnes en formation
-Catégories
-
-Art. 19 1Les personnes en formation répondant aux conditions d'admission
-fixées par la réglementation en vigueur se répartissent dans les catégories
-suivantes:
-– personnes en mesures préparatoires;
-– personnes au bénéfice d'un contrat d'apprentissage approuvé par l'autorité
-compétente;
-– personnes qui suivent une formation régulière, à plein temps, se déroulant
-sur la totalité de l'année scolaire à raison de 18 périodes hebdomadaires de
-cours obligatoires au moins, ainsi que celles qui suivent les cours, dont la
-durée peut être inférieure à un an, conduisant à des certifications;
-– personnes qui suivent une formation régulière, à temps partiel, se déroulant
-sur la totalité de l'année scolaire et qui comprend moins de 18 périodes
-hebdomadaires de cours obligatoires;
-– personnes qui fréquentent des cours temporaires d'une durée inférieure à
-l'année scolaire.
+Art. 33 1Les personnes en formation sont celles qui suivent une voie de
+formation proposée par le CPNE au sens de l’article 22 du présent règlement.
 2
 
-Des personnes, auditrices
-exceptionnellement.
+Sont également considérées comme des personnes en formation les
+personnes auditrices ou externes admises exceptionnellement.
 Droits et
 obligations
 
-ou
+Art. 34
+CPNE.
 
-externes,
+1
 
-peuvent
+Les personnes en formation se conforment au règlement interne du
 
-être
+7
 
-admises
-
-Art. 20 1Les personnes en formation se conformeront au règlement interne de
-l'établissement ou de l'unité de formation fréquentée pour toutes les questions
-administratives et de discipline.
+414.110.01
 2
 
 L'admission, les conditions de promotion, l'organisation des procédures de
 qualification et les conditions de réussite sont fixées, selon les formations, par
 des ordonnances fédérales, des règlements cantonaux ou scolaires.
-Assuranceaccidents
+Mesures et
+sanctions
 
-Art. 21 1Vu que les dispositions légales en vigueur relatives à la couverture
-contre les risques d'accidents ne sont pas identiques pour toutes les
-catégories de personnes en formation, une circulaire d'information leur est
-remise au début de chaque année scolaire.
-2
+Art. 35 Les mesures et sanctions disciplinaires sont de la compétence de la
+direction du pôle dont la personne en formation relève. Elles sont définies dans
+le règlement interne du CPNE.
 
-En principe, seules les personnes en formation régulière à plein temps
-engagées dans une formation professionnelle initiale sont assurées contre le
-risque d'accidents professionnels par l'établissement; ses obligations en la
-matière sont assimilées à celles qui incombent à un formateur en entreprise.
-3
-
-Les autres personnes en formation, ainsi que les auditeurs ou externes,
-doivent s'assurer personnellement contre les risques d'accidents.
-
-TITRE V
-Déroulement de l'année scolaire
+CHAPITRE 4
+Déroulement de l’année scolaire
 Année scolaire
 
-Art. 22 1Dans la règle, l'année scolaire débute après les vacances d'été et
+Art. 36 1Dans la règle, l'année scolaire débute après les vacances d'été et
 prend fin au terme de celles de l'année suivante.
 2
 
 L'année scolaire couvre en principe 39 semaines pendant lesquelles ont lieu
-l'enseignement et les procédures de qualification.
-
-5
-
-414.110.01
+l'enseignement et les procédures de qualification réglées par les ordonnances
+de formation.
 Vacances
 scolaires
 
-Art. 23 1Le plan annuel des vacances et des jours de congé officiels est fixé
-conformément aux dispositions légales cantonales.
+Art. 37 1Le plan annuel des vacances scolaires et des jours de congé officiels
+est fixé conformément aux dispositions légales cantonales.
 2
 
-Le plan annuel type comprend en principe 13 semaines de vacances,
-réparties de la manière suivante:
-–
-–
-–
-–
-–
-
-6 semaines en été;
-2 semaines en automne;
-2 semaines en hiver;
-1 semaine incluant le 1er mars;
-2 semaines au printemps.
-
+Le plan annuel type comprend en principe 13 semaines de vacances scolaires,
+réparties de la manière suivante :
+a) 6 semaines en été ;
+b) 2 semaines en automne ;
+c) 2 semaines en hiver ;
+d) 1 semaine incluant le 1er mars ;
+e) 2 semaines au printemps.
 3
 
-En application des dispositions fédérales, les vacances des apprenants qui
-suivent leur formation en voie duale ont lieu durant les vacances officielles des
-établissements.
+En application des dispositions fédérales, les vacances des personnes en
+formation qui suivent leur formation en voie duale ont lieu durant les vacances
+officielles de l’établissement.
 
-TITRE VI
+CHAPITRE 5
+Locaux, installations et outillages
+Location
+
+Art. 38 1Le CPNE peut louer ses locaux et installations à des particuliers, des
+entreprises ou des associations.
+2
+
+Les matières premières ou consommables sont facturées au prix de revient et
+une participation aux charges d'exploitation est en principe demandée.
+Cafétérias
+
+Art. 39 L'exploitation des cafétérias peut être confiée à des entreprises
+privées.
+
+Acquisition
+d’installations et
+d’outillages
+
+Art. 40 1Les associations professionnelles peuvent participer au financement
+des équipements destinés aux cours de pratiques professionnelles.
+Les équipements acquis deviennent propriété de l’établissement (État de
+Neuchâtel).
+2
+
+8
+
+414.110.01
+CHAPITRE 6
 Dispositions financières
 Compte annuel
-d'exploitation
+d’exploitation
 
-Art. 24 1Le compte annuel d'exploitation regroupe toutes les charges et tous
-les revenus générés par le fonctionnement de l'établissement, ainsi que les
-résultats nets de projets particuliers.
+Art. 41 1Le compte annuel d'exploitation regroupe toutes les charges et tous
+les revenus générés par le fonctionnement de l'établissement.
 2
 
 Il est présenté à l'échelon consolidé de l'établissement, conformément au plan
-comptable en vigueur à l'Etat de Neuchâtel.
-3
-
-La direction se dote des outils analytiques et comptables adaptés à son
-organisation, en collaboration avec les services intéressés de l'administration
-cantonale.
+comptable en vigueur à l'État de Neuchâtel.
 Revenus
 ordinaires
 
-Art. 25 1La couverture financière des charges inscrites au compte annuel
-d'exploitation est assurée par les revenus ordinaires suivants:
-– subventions fédérales et autres;
-– écolages et finances de cours;
-– contributions des autres cantons;
-– vente de fournitures scolaires;
-– chiffre d'affaires résultant des activités pédagogiques, productives et
-commerciales;
-– dons.
+Art. 42 1Les revenus enregistrés dans le compte annuel d’exploitation sont les
+suivants :
+a) subventions fédérales et autres ;
+b) écolages et finances de cours ;
+c) contributions des autres cantons ;
+d) vente de fournitures scolaires ;
+e) chiffre d'affaires résultant des activités pédagogiques, productives et
+commerciales ;
+f) dons.
 2
 
-Entrent également dans les revenus ordinaires, le remboursement de frais et
-la restitution d'indemnités en application des dispositions légales.
+Entrent également dans les revenus ordinaires, le remboursement de frais et la
+restitution d'indemnités en application des dispositions légales.
 Autres revenus
 
-Art. 26 1Le soutien financier apporté par des personnes morales ou des
-particuliers, sur la base de conventions ou en application de leurs propres
-statuts, constitue des revenus qui entrent également dans le compte annuel
-d'exploitation.
+Art. 43 1Les soutiens financiers apportés par des personnes morales ou des
+particuliers, sur la base de conventions ou de leur propre initiative, constituent
+des revenus qui entrent également dans le compte annuel d'exploitation.
 2
 
 Il en va de même des contributions des associations professionnelles lors
 d'acquisition d'équipements ou de constructions.
 Fonds spéciaux
 
-6
+Art. 44 Des fonds spéciaux peuvent être créés dans le respect du règlement
+concernant les fonds spéciaux existants dans les lycées et les établissements
+de la formation professionnelle, du 13 août 20086).
 
-Art. 27 1La direction peut créer des fonds spéciaux en vue d'affecter les
-revenus réalisés par des activités lucratives à un but particulier ou de couvrir
-de manière préalable des dépenses importantes.
-
-414.110.01
-2
-
-Les règlements internes régissant les modalités de constitution et de gestion
-de ces fonds sont soumis à l'approbation du département.
 Prix scolaires
 
-Art. 28 1Des sollicitations peuvent être faites auprès des entreprises privées
-et publiques en vue d'obtenir des prix permettant de récompenser des lauréats
+Art. 45 1Des sollicitations peuvent être faites auprès des entreprises privées et
+publiques en vue d'obtenir des prix permettant de récompenser des lauréat-e-s
 lors des cérémonies de remise de certificats ou de diplômes.
 2
 
-En principe, les prix reçus sont distribués dans l'année; les soldes éventuels
+En principe, les prix reçus sont distribués dans l'année ; les soldes éventuels
 sont utilisés lors des cérémonies suivantes.
-3
+Écolage, finance
+d’inscription et
+autres frais
 
-En cas de manque, l'établissement peut compléter les prix scolaires.
-
-Ecolages, taxes et
-finances
-d'inscription
-
-Art. 29 1Les établissements facturent aux personnes en formation l'écolage,
-la taxe d'inscription ou la finance de procédure de qualification due selon les
-conditions générales d'inscription.
+Art. 46 1L’établissement facture aux personnes en formation l'écolage, la
+finance d'inscription et les autres frais dus conformément à la législation en
+vigueur et selon les conditions générales d'inscription.
 2
 
-Ils encaissent et veillent au paiement de ces montants.
+Il veille au paiement de ces montants et les encaisse.
 
 Supports de cours
 et matériel
 personnel
 
-Art. 30 Les dépenses pour les supports de cours, les manuels, le matériel
-individuel et éventuellement, dans certaines écoles, les matières premières,
-sont à la charge des personnes en formation.
+Art. 47 Les dépenses pour les supports de cours, les manuels, le matériel
+personnel, les équipements numériques personnels et éventuellement les
+matières premières, sont à la charge des personnes en formation.
 
-Autres frais
+6)
 
-Art. 31 Sont également à la charge des personnes en formation, en tout ou
-partie, les dépenses entraînées par les activités parascolaires (visites,
-excursions, activités culturelles ou sportives).
+RSN 410.100
 
-TITRE VII
-Mesures disciplinaires et sanctions à l'égard du personnel de
-l'établissement
-Mesures
-Art. 32 1La direction de l'établissement a les compétences du chef de service
-disciplinaires et
-au sens de l'article 80 LSt.
-sanctions à l'égard
-2
-du personnel de
-Avant de prendre ou de proposer à l'autorité de nomination les mesures
-l'établissement
-
-énumérées aux articles 45 et suivants LSt, la direction de l'établissement est
-compétente pour prendre envers l'ensemble du personnel les mesures propres
-à trouver une solution au problème ou conflit qui pourrait se présenter.
-3
-
-Ce sont notamment un entretien, une remise à l'ordre, un rappel des tâches,
-une médiation ou toute autre mesure appropriée.
-Droits d'auteur
-
-Art. 33 1L'établissement respecte et fait appliquer les dispositions légales
-relatives aux droits d'auteur.
-2
-
-Il en va de même en ce qui concerne la protection des logiciels contre les
-duplications frauduleuses.
-3
-
-Les contrevenants s'exposent à des mesures disciplinaires, voire à des
-poursuites judiciaires.
-Informatique
-
-Art. 34 L'établissement veille à ce que les dispositions cantonales concernant
-l'informatique scolaire, en particulier les articles 60 à 62 RSten, soient
-respectées.
-
-7
+9
 
 414.110.01
+Autres frais
+
+Art. 48 1Sont également à la charge des personnes en formation, en tout ou
+partie, les dépenses entraînées par les activités extrascolaires.
+2
+
+Pour certaines filières, des frais liés à des projets particuliers peuvent être
+perçus.
+Taxe
+
+Art. 49 1Une taxe forfaitaire est perçue en début d’année scolaire ; elle doit
+couvrir les frais effectifs de la formation notamment les frais suivants :
+a) les photocopies, les imprimés et le matériel divers ;
+b) une partie des dépenses entraînées par les activités extrascolaires ;
+c) d'autres frais particuliers liés à la formation.
+En principe, cette taxe n’est pas remboursable en cas d’interruption de la
+formation.
+2
+
+CHAPITRE 7
+Dispositions finales
 Recours
 
-Art. 358) Les décisions de la direction de l'établissement peuvent faire l'objet
-d'un recours au département, puis auprès du Tribunal cantonal, conformément
-à la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19799).
+Art. 50 1Les décisions prises en application du présent règlement par la
+directrice ou le directeur général-e peuvent faire l’objet d’un recours dans un
+délai de 30 jours auprès du Département de la formation, de la digitalisation et
+des sports, sous réserve de dispositions légales contraires.
+2
 
-TITRE VIII
-Dispositions finales
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19797),
+s'applique pour le surplus.
+Abrogation et droit
+transitoire
+
+Art. 51 1Le règlement général des établissements de la formation
+professionnelle, du 5 juillet 20078), est abrogé.
+2
+
+Les autorités compétentes selon le nouveau droit assurent la continuité des
+tâches et la poursuite des procédures en cours dans la mesure de leurs
+nouvelles attributions.
 Entrée en vigueur
 
-Art. 36
+Art. 52
 
 1
 
-Le présent règlement entre en vigueur le 20 août 2007.
+Le présent règlement entre en vigueur le 1er août 2022.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+7)
 8)
 
-9)
+10
 
-8
-
-Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
-N°51) avec effet au 1er janvier 2011
 RSN 152.130
+FO 2007 N° 50
