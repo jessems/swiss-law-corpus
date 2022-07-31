@@ -3,395 +3,203 @@ jurisdiction: "BE"
 number: "439.38-1"
 title: "Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134028/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/253776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23950"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte
 
-439.38-1
+vom 20.02.2003 (Stand 01.08.2022)
 
-Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten
-Angeboten für Hochbegabte
-vom 20.02.2003 (Stand 01.08.2015)
+# 1 Allgemeine Bestimmungen
 
-1 Allgemeine Bestimmungen
-Art. 1
-Zweck, Geltungsbereich
-1
-Die Vereinbarung gilt für die Sekundarstufe I und Sekundarstufe II.
-2
+###### Art. 1 Zweck, Geltungsbereich
 
-Sie regelt für spezifisch-strukturierte Ausbildungsgänge zur Förderung von
-Hochbegabten in allen Bereichen:
-a
-b
-c
+<sup>1</sup> Die Vereinbarung gilt für die Sekundarstufe I und Sekundarstufe II.
 
-den interkantonalen Zugang,
-die Stellung der Schülerinnen und Schüler,
-die Abgeltung, welche die Wohnsitzkantone der Schülerinnen und Schüler
-den Trägern der Schulen leisten.
-3
-Interkantonale Vereinbarungen, welche die Mitträgerschaft oder Mitfinanzierung von Schulen oder von dieser Vereinbarung abweichende Abgeltungen für
-den Schulbesuch regeln, gehen dieser Vereinbarung vor.
+<sup>2</sup> Sie regelt für spezifisch-strukturierte Ausbildungsgänge zur Förderung von Hochbegabten in allen Bereichen:
 
-2 Ausbildungsgänge, Beiträge und zahlende Kantone
-Art. 2
-Anhang
-1
-Im Anhang wird festgehalten,
-a
-b
-c
-d
+- a den interkantonalen Zugang,
+- b die Stellung der Schülerinnen und Schüler,
+- c die Abgeltung, welche die Wohnsitzkantone der Schülerinnen und Schüler den Trägern der Schulen leisten.
 
-welche Ausbildungsgänge (inkl. kurze Umschreibung) unter diese Vereinbarung fallen,
-welche Beiträge für den Schulbesuch vom Wohnsitzkanton der ausserkantonalen Schülerinnen und Schüler zu entrichten sind,
-welche Kantone von welchen Ausbildungsgängen Gebrauch machen wollen und
-von welchen Bedingungen die Kantone ihre Zahlungsbereitschaft abhängig machen.
+<sup>3</sup> Interkantonale Vereinbarungen, welche die Mitträgerschaft oder Mitfinanzierung von Schulen oder von dieser Vereinbarung abweichende Abgeltungen für den Schulbesuch regeln, gehen dieser Vereinbarung vor.
 
-Art. 3
-Ausbildungsgänge
-1
-Ausbildungsgänge, die dieser Vereinbarung unterliegen, erfüllen folgende Bedingungen:
-a
+# 2 Ausbildungsgänge, Beiträge und zahlende Kantone
 
-sie fördern gezielt eine Hochbegabung,
+###### Art. 2 Anhang
 
-* Änderungstabellen am Schluss des Erlasses
-08-74
+<sup>1</sup> Im Anhang wird festgehalten,
 
-439.38-1
-b
-c
+- a welche Ausbildungsgänge (inkl. kurze Umschreibung) unter diese Vereinbarung fallen,
+- b welche Beiträge für den Schulbesuch vom Wohnsitzkanton der ausserkantonalen Schülerinnen und Schüler zu entrichten sind,
+- c welche Kantone von welchen Ausbildungsgängen Gebrauch machen wollen und
+- d von welchen Bedingungen die Kantone ihre Zahlungsbereitschaft abhängig machen.
 
-2
+###### Art. 3 Ausbildungsgänge
 
-sie gewährleisten eine schulische oder berufliche Ausbildung, die zu einem anerkannten Abschluss führt und
-sie bieten konkrete Unterstützung der Schülerinnen und Schüler, damit
-diese die Förderung der Hochbegabung und die Ausbildung verbinden sowie alle ihre Fähigkeiten harmonisch entwickeln können.
+<sup>1</sup> Ausbildungsgänge, die dieser Vereinbarung unterliegen, erfüllen folgende Bedingungen:
 
-Art. 4
-Aufnahme eines Ausbildungsganges in die Liste
-1
-Der Standortkanton meldet der Geschäftsstelle einen Ausbildungsgang, wenn
-dieser die Anforderungen gemäss Artikel 3 erfüllt.
-2
+- a sie fördern gezielt eine Hochbegabung,
+- b sie gewährleisten eine schulische oder berufliche Ausbildung, die zu einem anerkannten Abschluss führt und
+- c sie bieten konkrete Unterstützung der Schülerinnen und Schüler, damit diese die Förderung der Hochbegabung und die Ausbildung verbinden sowie alle ihre Fähigkeiten harmonisch entwickeln können.
 
-Die Geschäftsstelle nimmt die gemeldeten Ausbildungsgänge in den Anhang
-auf.
-Art. 5
-Zahlende Kantone
-1
-Zahlender Kanton ist der Wohnsitzkanton. Die interne Aufteilung oder Weiterverrechnung der Kosten richtet sich nach dem jeweiligen kantonalen Recht.
-2
+###### Art. 4 Aufnahme eines Ausbildungsganges in die Liste
 
-Der Kanton kann seine Zahlungsbereitschaft von Bedingungen abhängig machen (z.B. Kostengutsprache).
-Art. 6
-Wohnsitzkanton
-1
-Als Wohnsitzkanton von Schülerinnen und Schülern gilt:
-a
-b
+<sup>1</sup> Der Standortkanton meldet der Geschäftsstelle einen Ausbildungsgang, wenn dieser die Anforderungen gemäss Artikel 3 erfüllt.
 
-der Kanton, in dem mündige Schülerinnen oder Schüler ihren gegenwärtigen stipendienrechtlichen Wohnsitz haben,
-für unmündige Schülerinnen oder Schüler der Kanton, in dem ihre Eltern
-ihren gegenwärtigen zivilrechtlichen Wohnsitz haben bzw. in dem sich der
-Sitz der zuständigen Vormundschaftsbehörde befindet.
+<sup>2</sup> Die Geschäftsstelle nimmt die gemeldeten Ausbildungsgänge in den Anhang auf.
 
-Art. 7
-Beiträge *
-1
-Die Standortkantone legen die Beiträge für die in den Anhang aufgenommenen Ausbildungsgänge fest. *
-2
+###### Art. 5 Zahlende Kantone
 
-a
-b
+<sup>1</sup> Zahlender Kanton ist der Wohnsitzkanton. Die interne Aufteilung oder Weiterverrechnung der Kosten richtet sich nach dem jeweiligen kantonalen Recht.
 
-Es gelten folgende Grundsätze:
-die Abgeltungen werden als Beiträge pro Schülerin und Schüler und pro
-Semester festgelegt,
-Beiträge werden an die schulischen Ausbildungskosten sowie an die
-Kosten für die Unterstützung der Schülerinnen und Schüler (Art. 3 Abs. 1
-Bst. c) ausgerichtet; nicht ausgerichtet werden Beiträge an Kosten für Unterkunft und Verpflegung sowie für die spezifische Hochbegabungsförderung,
+<sup>2</sup> Der Kanton kann seine Zahlungsbereitschaft von Bedingungen abhängig machen (z.B. Kostengutsprache).
 
-3
+###### Art. 6 Wohnsitzkanton
 
-439.38-1
+<sup>1</sup> Als Wohnsitzkanton von Schülerinnen und Schülern gilt:
 
-c
+- a der Kanton, in dem mündige Schülerinnen oder Schüler ihren gegenwärtigen stipendienrechtlichen Wohnsitz haben,
+- b für unmündige Schülerinnen oder Schüler der Kanton, in dem ihre Eltern ihren gegenwärtigen zivilrechtlichen Wohnsitz haben bzw. in dem sich der Sitz der zuständigen Vormundschaftsbehörde befindet.
 
-die Beitragshöhe für ausserkantonale Schülerinnen und Schüler darf nicht
-höher sein als für Schülerinnen und Schüler mit Wohnsitz im Kanton.
+###### Art. 7 Beiträge \*
 
-Art. 8
-Modalitäten
-1
-Die Beiträge gelten jeweils für ein Jahr.
+<sup>1</sup> Die Standortkantone legen die Beiträge für die in den Anhang aufgenommenen Ausbildungsgänge fest. \*
 
-3 Schülerinnen und Schüler
-Art. 9
+<sup>2</sup> Es gelten folgende Grundsätze:
 
-Behandlung von Schülerinnen und Schülern aus Kantonen, die
-ihre Zahlungsbereitschaft erklärt haben
-1
-Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den
-Schülerinnen und Schülern, deren Wohnsitzkanton seine Zahlungsbereitschaft
-erklärt hat, die gleiche Rechtsstellung wie den eigenen Schülerinnen und Schülern.
-Art. 10
+- a die Abgeltungen werden als Beiträge pro Schülerin und Schüler und pro Semester festgelegt,
+- b Beiträge werden an die schulischen Ausbildungskosten sowie an die Kosten für die Unterstützung der Schülerinnen und Schüler (Art. 3 Abs. 1 Bst. c) ausgerichtet; nicht ausgerichtet werden Beiträge an Kosten für Unterkunft und Verpflegung sowie für die spezifische Hochbegabungsförderung,
+- c die Beitragshöhe für ausserkantonale Schülerinnen und Schüler darf nicht höher sein als für Schülerinnen und Schüler mit Wohnsitz im Kanton.
 
-Behandlung von Schülerinnen und Schülern aus Kantonen, die
-ihre Zahlungsbereitschaft nicht erklärt haben
-1
-Schülerinnen und Schüler aus Kantonen, die ihre Zahlungsbereitschaft für
-den angebotenen Ausbildungsgang nicht erklärt haben, haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Ausbildungsgang zugelassen werden, wenn die Schülerinnen und Schüler aus den Kantonen, die ihre
-Zahlungsbereitschaft erklärt haben, Aufnahme gefunden haben.
-2
+###### Art. 8 Modalitäten
 
-Schülerinnen und Schülern aus Kantonen, die ihre Zahlungsbereitschaft nicht
-erklärt haben, wird nebst allfälligen Schulgebühren eine Gebühr auferlegt, welche mindestens der Abgeltung nach Artikel 7 entspricht.
-Art. 11
-Schulgebühren
-1
-Die Schulen können von den Schülerinnen und Schülern angemessene
-Schulgebühren erheben.
-2
+<sup>1</sup> Die Beiträge gelten jeweils für ein Jahr.
 
-Die Schulgebühren pro Ausbildungsgang müssen für alle Schülerinnen und
-Schüler, deren Schulbesuch unter diese Vereinbarung fällt, eingeschlossen diejenigen des Standortkantons, gleich sein.
+# 3 Schülerinnen und Schüler
 
-4 Vollzug
-Art. 12
-Beitragsverfahren
-1
-Der Standortkanton bezeichnet für jede Schule die Zahlstelle.
+###### Art. 9 Behandlung von Schülerinnen und Schülern aus Kantonen, die ihre Zahlungsbereitschaft erklärt haben
 
-439.38-1
+<sup>1</sup> Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den Schülerinnen und Schülern, deren Wohnsitzkanton seine Zahlungsbereitschaft erklärt hat, die gleiche Rechtsstellung wie den eigenen Schülerinnen und Schülern.
 
-4
+###### Art. 10 Behandlung von Schülerinnen und Schülern aus Kantonen, die ihre Zahlungsbereitschaft nicht erklärt haben
 
-Art. 13
-Geschäftsstelle
-1
-Das Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) ist Geschäftsstelle dieser Vereinbarung.
-2
+<sup>1</sup> Schülerinnen und Schüler aus Kantonen, die ihre Zahlungsbereitschaft für den angebotenen Ausbildungsgang nicht erklärt haben, haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Ausbildungsgang zugelassen werden, wenn die Schülerinnen und Schüler aus den Kantonen, die ihre Zahlungsbereitschaft erklärt haben, Aufnahme gefunden haben.
 
-a
-b
-c
+<sup>2</sup> Schülerinnen und Schülern aus Kantonen, die ihre Zahlungsbereitschaft nicht erklärt haben, wird nebst allfälligen Schulgebühren eine Gebühr auferlegt, welche mindestens der Abgeltung nach Artikel 7 entspricht.
 
-Ihr obliegt insbesondere
-die Information der Vereinbarungskantone,
-die Koordination und
-die Regelung von Vollzugs- und Verfahrensfragen.
+###### Art. 11 Schulgebühren
 
-Art. 14
-Vollzugskosten
-1
-Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung sind
-durch die Vereinbarungskantone nach Massgabe der Bevölkerungszahl zu tragen. Sie werden ihnen jährlich in Rechnung gestellt. Für besondere Abklärungen, die sich nur auf einzelne Kantone und Schulen beziehen, können die
-Kosten auf die betroffenen Kantone abgewälzt werden.
+<sup>1</sup> Die Schulen können von den Schülerinnen und Schülern angemessene Schulgebühren erheben.
 
-5 Rechtspflege
-Art. 15
-Schiedsinstanz
-1
-Für allfällige, sich aus der Anwendung oder Auslegung dieser Vereinbarung
-ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein
-Schiedsgericht eingesetzt.
-2
+<sup>2</sup> Die Schulgebühren pro Ausbildungsgang müssen für alle Schülerinnen und Schüler, deren Schulbesuch unter diese Vereinbarung fällt, eingeschlossen diejenigen des Standortkantons, gleich sein.
 
-Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien
-bestimmt werden. Können sich die Parteien nicht einigen, so wird das Schiedsgericht durch den Vorstand der EDK bestimmt.
-3
+# 4 Vollzug
 
-Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27.
-März 1969 (SR 279) finden Anwendung.
-4
+###### Art. 12 Beitragsverfahren
 
-Das Schiedsgericht entscheidet endgültig.
+<sup>1</sup> Der Standortkanton bezeichnet für jede Schule die Zahlstelle.
 
-6 Übergangs- und Schlussbestimmungen
-Art. 16
-Beitritt
-1
-Der Beitritt zu dieser Vereinbarung ist dem Generalsekretariat der EDK mitzuteilen. Mit dem Beitritt verpflichten sich die Kantone, die für den Vollzug dieser
-Vereinbarung notwendigen Daten in vorgeschriebener Weise zur Verfügung zu
-stellen.
+###### Art. 13 Geschäftsstelle
 
-5
+<sup>1</sup> Das Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) ist Geschäftsstelle dieser Vereinbarung.
 
-439.38-1
+<sup>2</sup> Ihr obliegt insbesondere
 
-Art. 17
-Inkrafttreten
-1
-Diese Vereinbarung tritt in Kraft, wenn mindestens drei Kantone den Beitritt
-erklärt haben, frühestens aber auf den Beginn des Schuljahres 2004/2005.
-Art. 18
-Änderung des Anhangs
-1
-Eine Änderung des Anhangs (Liste der Ausbildungsgänge) ist jeweils auf Beginn des Schuljahres möglich.
-2
+- a die Information der Vereinbarungskantone,
+- b die Koordination und
+- c die Regelung von Vollzugs- und Verfahrensfragen.
 
-Neue Ausbildungsgänge werden aufgenommen, wenn sie vor Ende des dem
-Änderungstermin vorangehenden Kalenderjahres bei der Geschäftsstelle gemeldet sind.
-3
+###### Art. 14 Vollzugskosten
 
-Eine Änderung der Zahlungsbereitschaft oder der daran geknüpften Bedingungen muss der Geschäftsstelle vor Ende des dem Änderungstermin vorangehenden Kalenderjahres gemeldet werden.
-Art. 19
-Änderung der Vereinbarung
-1
-Eine Änderung der Vereinbarung bedarf der Zustimmung einer Zweidrittelmehrheit der beteiligten Kantone.
-Art. 20
-Kündigung
-1
-Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils
-auf den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt
-werden, erstmals jedoch nach fünf Beitrittsjahren.
-Art. 21
-Weiterdauer der Verpflichtung
-1
-Die Verpflichtungen aus dieser Vereinbarung für die zum Zeitpunkt des Austritts eingeschriebenen Schülerinnen und Schüler bleiben bis zum Austritt der
-Schülerin oder des Schülers weiter bestehen, wenn
-a
-b
+<sup>1</sup> Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung sind durch die Vereinbarungskantone nach Massgabe der Bevölkerungszahl zu tragen. Sie werden ihnen jährlich in Rechnung gestellt. Für besondere Abklärungen, die sich nur auf einzelne Kantone und Schulen beziehen, können die Kosten auf die betroffenen Kantone abgewälzt werden.
 
-ein Kanton die Vereinbarung kündigt oder
-ein Kanton seine Zahlungsbereitschaft für den Ausbildungsgang kündigt.
-2
-In gleicher Weise bleibt der Anspruch auf Gleichstellung (Art. 9) erhalten.
-Art. 22
-Fürstentum Liechtenstein
-1
-Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage
-seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten
-der anderen Vereinbarungspartner zu.
+# 5 Rechtspflege
 
-439.38-1
+###### Art. 15 Schiedsinstanz
 
-6
+<sup>1</sup> Für allfällige, sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein Schiedsgericht eingesetzt.
 
-A1 Anhang 1
-Art. A1-1 *
-1
-Der Anhang zur Interkantonalen Vereinbarung vom 20. Februar 2003 für
-Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte, inkl. der bisherigen Änderungen und der Änderung vom 30. März 2015, wird nur in Form
-eines Verweises publiziert.
-Er kann bei folgender Stelle bezogen werden:
-Erziehungsdirektion des Kantons Bern
-Generalsekretariat
-Sulgeneckstrasse 70
-3005 Bern
-Er ist auch auf Internet verfügbar unter:
-http://www.edk.ch/dyn/14361.php
+<sup>2</sup> Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird das Schiedsgericht durch den Vorstand der EDK bestimmt.
 
-Bern, 20. Februar 2003
+<sup>3</sup> Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969 (SR 279) finden Anwendung.
 
-Namens der Schweizerischen
-Erziehungsdirektorenkonferenz
-Der Präsident: Hans-Ulrich Stöckling
-Der Sekretär: Hans Ambühl
+<sup>4</sup> Das Schiedsgericht entscheidet endgültig.
 
-7
+# 6 Übergangs- und Schlussbestimmungen
 
-439.38-1
+###### Art. 16 Beitritt
+
+<sup>1</sup> Der Beitritt zu dieser Vereinbarung ist dem Generalsekretariat der EDK mitzuteilen. Mit dem Beitritt verpflichten sich die Kantone, die für den Vollzug dieser Vereinbarung notwendigen Daten in vorgeschriebener Weise zur Verfügung zu stellen.
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt in Kraft, wenn mindestens drei Kantone den Beitritt erklärt haben, frühestens aber auf den Beginn des Schuljahres 2004/2005.
+
+###### Art. 18 Änderung des Anhangs
+
+<sup>1</sup> Eine Änderung des Anhangs (Liste der Ausbildungsgänge) ist jeweils auf Beginn des Schuljahres möglich.
+
+<sup>2</sup> Neue Ausbildungsgänge werden aufgenommen, wenn sie vor Ende des dem Änderungstermin vorangehenden Kalenderjahres bei der Geschäftsstelle gemeldet sind.
+
+<sup>3</sup> Eine Änderung der Zahlungsbereitschaft oder der daran geknüpften Bedingungen muss der Geschäftsstelle vor Ende des dem Änderungstermin vorangehenden Kalenderjahres gemeldet werden.
+
+###### Art. 19 Änderung der Vereinbarung
+
+<sup>1</sup> Eine Änderung der Vereinbarung bedarf der Zustimmung einer Zweidrittelmehrheit der beteiligten Kantone.
+
+###### Art. 20 Kündigung
+
+<sup>1</sup> Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils auf den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitrittsjahren.
+
+###### Art. 21 Weiterdauer der Verpflichtung
+
+<sup>1</sup> Die Verpflichtungen aus dieser Vereinbarung für die zum Zeitpunkt des Austritts eingeschriebenen Schülerinnen und Schüler bleiben bis zum Austritt der Schülerin oder des Schülers weiter bestehen, wenn
+
+- a ein Kanton die Vereinbarung kündigt oder
+- b ein Kanton seine Zahlungsbereitschaft für den Ausbildungsgang kündigt.
+
+<sup>2</sup> In gleicher Weise bleibt der Anspruch auf Gleichstellung (Art. 9) erhalten.
+
+###### Art. 22 Fürstentum Liechtenstein
+
+<sup>1</sup> Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten der anderen Vereinbarungspartner zu.
+
+# A1 Anhang 1
+
+###### Art. A1-1 \*
+
+<sup>1</sup> Der Anhang wird von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, Speichergasse 6, 3001 Bern, publiziert und kann dort bezogen werden.
+
+Er ist auch auf Internet verfügbar unter: http://www.edk.ch \*
+
+Bern, 20. Februar 2003 Namens der Schweizerischen Erziehungsdirektorenkonferenz Der Präsident: Hans-Ulrich Stöckling Der Sekretär: Hans Ambühl
 
 Änderungstabelle - nach Beschluss
-Beschluss
-20.02.2003
-01.02.2011
-01.02.2011
-01.03.2012
-20.02.2013
-21.03.2014
-30.03.2015
 
-Inkrafttreten
-01.08.2008
-01.01.2012
-01.01.2012
-01.08.2012
-01.08.2013
-01.08.2014
-01.08.2015
-
-Element
-Erlass
-Art. 7
-Art. 7 Abs. 1
-Art. A1-1
-Art. A1-1
-Art. A1-1
-Art. A1-1
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-08-74
-11-105
-11-105
-12-48
-13-30
-14-40
-15-31
-
-439.38-1
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 20.02.2003 | 01.08.2008 | Erlass | Erstfassung | 08-74 |
+| 01.02.2011 | 01.01.2012 | Art. 7 | Titel geändert | 11-105 |
+| 01.02.2011 | 01.01.2012 | Art. 7 Abs. 1 | geändert | 11-105 |
+| 01.03.2012 | 01.08.2012 | Art. A1-1 | geändert | 12-48 |
+| 20.02.2013 | 01.08.2013 | Art. A1-1 | geändert | 13-30 |
+| 21.03.2014 | 01.08.2014 | Art. A1-1 | geändert | 14-40 |
+| 30.03.2015 | 01.08.2015 | Art. A1-1 | geändert | 15-31 |
+| 21.02.2022 | 01.08.2022 | Art. A1-1 Abs. 1 | geändert | 22-033 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 7
-Art. 7 Abs. 1
-Art. A1-1
-Art. A1-1
-Art. A1-1
-Art. A1-1
 
-Beschluss
-20.02.2003
-01.02.2011
-01.02.2011
-01.03.2012
-20.02.2013
-21.03.2014
-30.03.2015
-
-Inkrafttreten
-01.08.2008
-01.01.2012
-01.01.2012
-01.08.2012
-01.08.2013
-01.08.2014
-01.08.2015
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-08-74
-11-105
-11-105
-12-48
-13-30
-14-40
-15-31
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.02.2003 | 01.08.2008 | Erstfassung | 08-74 |
+| Art. 7 | 01.02.2011 | 01.01.2012 | Titel geändert | 11-105 |
+| Art. 7 Abs. 1 | 01.02.2011 | 01.01.2012 | geändert | 11-105 |
+| Art. A1-1 | 01.03.2012 | 01.08.2012 | geändert | 12-48 |
+| Art. A1-1 | 20.02.2013 | 01.08.2013 | geändert | 13-30 |
+| Art. A1-1 | 21.03.2014 | 01.08.2014 | geändert | 14-40 |
+| Art. A1-1 | 30.03.2015 | 01.08.2015 | geändert | 15-31 |
+| Art. A1-1 Abs. 1 | 21.02.2022 | 01.08.2022 | geändert | 22-033 |
