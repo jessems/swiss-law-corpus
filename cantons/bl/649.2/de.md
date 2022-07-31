@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.2"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/213951/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/222435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1953"
 format: "pdf"
 ---
@@ -16,11 +16,9 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 19. August 2008 (Stand 1. August 2021)
-
+Vom 19. August 2008 (Stand 1. August 2022)
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
-
 1 Allgemeine Bestimmungen
 Art. 1
 Zweck
@@ -54,9 +52,9 @@ GS 37.0189
 
 649.2
 
+Die Abkommenskantone sorgen durch institutionalisierte regelmässige Kontakte für eine koordinierte Anwendung und Weiterentwicklung des RSA 2009.
 3
 
-Die Abkommenskantone sorgen durch institutionalisierte regelmässige Kontakte für eine koordinierte Anwendung und Weiterentwicklung des RSA 2009.
 Art. 4
 Zahlungspflichtiger Wohnsitzkanton
 1
@@ -104,8 +102,6 @@ GS 37.0189
 
 649.2
 
-2
-
 Die Konferenz der Abkommenskantone entscheidet auf Antrag des Standortkantons über die Aufnahme öffentlicher und privater, subventionierter Schulen
 in die Liste der beitragsberechtigten Schulen; der entsendende Kanton entscheidet über die Leistung von Kantonsbeiträgen. Allfällige Einschränkungen
 werden mit einem Code vereinbart.
@@ -113,6 +109,7 @@ werden mit einem Code vereinbart.
 Die Auszubildenden haben keinen Rechtsanspruch auf Übernahme der
 Kantonsbeiträge für den Besuch von Schulen und Ausbildungsgängen, welche
 nicht mit Zustimmung des zahlungspflichtigen Kantons auf der Liste der beitragsberechtigten Schulen aufgeführt sind.
+2
 
 2 Kantonsbeiträge
 Art. 7
@@ -243,7 +240,6 @@ j.
 die Erstellung von Richtlinien zum RSA 2009;
 k.
 weitere Vollzugsaufgaben.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0189
@@ -321,8 +317,8 @@ GS 37.0189
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -353,7 +349,7 @@ GS 37.0189
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
