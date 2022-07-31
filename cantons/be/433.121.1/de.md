@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/208061/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121.1
 
 Mittelschuldirektionsverordnung (MiSDV)
-vom 16.06.2017 (Stand 01.08.2021)
+vom 16.06.2017 (Stand 01.08.2022)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 88 Absatz 1 der Mittelschulverordnung vom 7. November
@@ -48,8 +48,8 @@ die Leistungen mit Noten von 1 bis 6 bewertet.
 Leistungen.
 3
 
-Unter Vorbehalt von Artikel 102 Absatz 3 werden ganz- und halbzahlige Noten
-gesetzt.
+Unter Vorbehalt von Artikel 102 Absatz 3 werden ganz- und halbzahlige
+Noten gesetzt.
 
 1)
 
@@ -82,9 +82,7 @@ der Beiträge im Unterricht. *
 2
 
 Die Zeugnisnoten der Fächer, die aus mehreren Teilfächern zusammengesetzt sind, werden wie folgt berechnet: *
-a*
-
-sofern im gymnasialen Bildungsgang Noten für Teilfächer erteilt werden,
+a * sofern im gymnasialen Bildungsgang Noten für Teilfächer erteilt werden,
 zählen alle mit gleichem Gewicht, sie werden auf eine Nachkommastelle
 gerundet und die Gesamtnote entspricht dem arithmetischen Mittel der
 Teilnoten, wobei die Gesamtnoten X,25 und X,75 aufgerundet werden,
@@ -253,17 +251,29 @@ durch die betreuende Lehrkraft und die zuständige Expertin oder den zuständige
 Art. 13
 Ordentliche Aufnahmen und Altersgrenzen
 1
-Ordentliche Aufnahmen in mehrjährige Bildungsgänge erfolgen auf den Beginn der Ausbildung und auf den Beginn des zweitletzten Ausbildungsjahres.
-Im französischsprachigen Kantonsteil erfolgt zudem eine ordentliche Aufnahme
-auf das zweite Jahr des gymnasialen Bildungsgangs.
-2
-
-Aufnahmen in Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, erfolgen gemäss Artikel 49.
+Ordentliche Aufnahmen in mehrjährige Bildungsgänge erfolgen auf den Beginn der Ausbildung und auf den Beginn des zweitletzten Ausbildungsjahrs. Im
+französischsprachigen Kantonsteil erfolgt zudem eine ordentliche Aufnahme
+auf das zweite Jahr des gymnasialen Bildungsgangs. *
 
 433.121.1
+1a
 
 6
 
+Bei einem Wechsel der Sprachregion gilt Folgendes: *
+
+a
+
+eine Promotion am Ende des ersten Jahrs des gymnasialen Bildungsgangs im deutschsprachigen Kantonsteil berechtigt zu einem Übertritt in
+das zweite Jahr des gymnasialen Bildungsgangs im französischen
+Kantonsteil,
+b
+ein Entscheid für die Aufnahme in das zweite Jahr des gymnasialen Bildungsgangs im französischsprachigen Kantonsteil berechtigt zu einer Aufnahme in das erste Jahr des gymnasialen Bildungsgangs im deutschsprachigen Kantonsteil,
+c
+ein Entscheid für die Aufnahme in den Fachmittelschulbildungsgang
+(FMS-Bildungsgang) in einer Sprachregion des Kantons berechtigt zu einer Aufnahme in den FMS-Bildungsgang der anderen Sprachregion.
+2
+Aufnahmen in Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, erfolgen gemäss Artikel 49.
 3
 
 Aufnahmen in die weiteren Bildungsgänge erfolgen auf den Beginn der Ausbildung.
@@ -273,7 +283,7 @@ Ein Aufnahmeentscheid gilt nur für den nächstmöglichen Aufnahmezeitpunkt.
 
 5
 
-Zum Aufnahmeverfahren in den gymnasialen Bildungsgang und den Fachmittelschulbildungsgang (FMS-Bildungsgang) werden Kandidatinnen und Kandidaten zugelassen, die
+Zum Aufnahmeverfahren in den gymnasialen Bildungsgang und den FMS-Bildungsgang werden Kandidatinnen und Kandidaten zugelassen, die *
 a
 
 das 17. Altersjahr nicht vor dem 1. Mai desjenigen Jahrs vollendet haben,
@@ -291,30 +301,26 @@ Bei Aufnahmen in den FMS-Bildungsgang kann aus wichtigen Gründen von
 den Bestimmungen in Absatz 5 abgewichen werden. *
 7
 
-Zum Aufnahmeverfahren für gymnasiale Bildungsgänge, die spezifisch auf die
-Bedürfnisse Erwachsener ausgerichtet sind, werden in der Regel Kandidatinnen und Kandidaten zugelassen, die das 19. Altersjahr bei Ausbildungsbeginn
-vollendet haben.
-Art. 14
-Ausserordentliche Aufnahmen
-1
-Ausserhalb der vorgegebenen Aufnahmezeitpunkte sind Aufnahmen nur möglich, wenn die Schülerin oder der Schüler den gleichen Bildungsgang in einer
-Schule mit schweizerisch anerkanntem Abschluss oder eine ausländische
-Schule, die auf die gleichen abnehmenden Bildungsinstitutionen vorbereitet,
-besucht und weiterhin besuchen kann und
-a*
-b*
-c*
-
-der Schulwechsel aus wichtigen persönlichen Gründen, insbesondere bei
-Wohnortswechsel erfolgt,
-die Voraussetzungen für den Besuch eines Bildungsgangs, der besondere
-Begabungen unterstützt, nicht mehr erfüllt sind oder
-die Förderung einer neu attestierten besonderen Begabung den Schulwechsel notwendig macht.
+Zum Aufnahmeverfahren für gymnasiale Bildungsgänge, die spezifisch auf
+die Bedürfnisse Erwachsener ausgerichtet sind, werden in der Regel Kandidatinnen und Kandidaten zugelassen, die das 19. Altersjahr bei Ausbildungsbeginn vollendet haben.
 
 7
 
 433.121.1
 
+Art. 14
+Ausserordentliche Aufnahmen
+1
+Ausserhalb der vorgegebenen Aufnahmezeitpunkte sind Aufnahmen nur
+möglich, wenn die Schülerin oder der Schüler den gleichen Bildungsgang in einer Schule mit schweizerisch anerkanntem Abschluss oder eine ausländische
+Schule, die auf die gleichen abnehmenden Bildungsinstitutionen vorbereitet,
+besucht und weiterhin besuchen kann und
+a * der Schulwechsel aus wichtigen persönlichen Gründen, insbesondere bei
+Wohnortswechsel erfolgt,
+b * die Voraussetzungen für den Besuch eines Bildungsgangs, der besondere Begabungen unterstützt, nicht mehr erfüllt sind oder
+c * die Förderung einer neu attestierten besonderen Begabung den Schulwechsel notwendig macht.
+1a
+Schulwechsel gemäss Absatz 1 Buchstaben b und c erfolgen jeweils auf Beginn eines Schuljahrs. *
 2
 
 Aufnahmeentscheide anderer Kantone werden anerkannt. Bei Übertritten aus
@@ -330,19 +336,26 @@ Für Schülerinnen und Schüler, welche die Bedingung gemäss Absatz 1 nicht
 erfüllen, kann die Schulleitung in begründeten Fällen nach einer Abklärung der
 Eignung eine Aufnahme sur dossier vornehmen. *
 5
+6
 
 Die Altersgrenzen gelten bei ausserordentlichen Aufnahmen sinngemäss.
 
-6
-
 Die Schulleitung entscheidet, in welches Jahr des Bildungsgangs die Schülerin oder der Schüler aufgenommen wird. Die Schülerin oder der Schüler wird
 angehört.
+
+433.121.1
+
+8
+
 Art. 14a *
 
 Aufnahmen von Zuziehenden auf die ordentlichen Aufnahmezeitpunkte
 1
-Auf Beginn der Ausbildung oder auf den Beginn des zweitletzten Ausbildungsjahres sind Aufnahmen von zuziehenden Schülerinnen und Schülern nur möglich, wenn sie in den gleichen Bildungsgang einer Schule mit schweizerisch anerkanntem Abschluss oder in den Bildungsgang einer ausländischen Schule,
-der auf die gleichen abnehmenden Bildungsinstitutionen vorbereitet, aufgenommen wurden oder einen solchen besuchen und weiterhin besuchen könnten.
+Auf Beginn der Ausbildung oder auf den Beginn des zweitletzten Ausbildungsjahres sind Aufnahmen von zuziehenden Schülerinnen und Schülern nur
+möglich, wenn sie in den gleichen Bildungsgang einer Schule mit schweizerisch anerkanntem Abschluss oder in den Bildungsgang einer ausländischen
+Schule, der auf die gleichen abnehmenden Bildungsinstitutionen vorbereitet,
+aufgenommen wurden oder einen solchen besuchen und weiterhin besuchen
+könnten.
 Art. 15
 Probezeit
 1
@@ -356,11 +369,6 @@ Am Ende der Probezeit wird die Gesamtleistung der Schülerinnen und Schüler in 
 Ist das Semesterzeugnis ungenügend, so wird die Probezeit um ein Semester
 verlängert. Ist das Zeugnis für die das ganze erste Jahr umfassende Beurteilungsperiode genügend, erfolgt die definitive Aufnahme. Andernfalls muss die
 Schülerin oder der Schüler aus dem Bildungsgang austreten.
-
-433.121.1
-
-8
-
 4
 
 Ordentliche Aufnahmen in das zweitletzte Jahr von mehrjährigen Bildungsgängen erfolgen mit einer Probezeit von einem Jahr. Ist das Zeugnis für die
@@ -379,13 +387,22 @@ Kantonsteil und für den gymnasialen Bildungsgang für Erwachsene.
 
 Die Zeugnisbemerkungen richten sich nach Anhang 1.
 
+9
+
+433.121.1
+
 Art. 16
 Hospitium
 1
-In besonderen Fällen, insbesondere wenn fehlende Sprachkenntnisse das
-Verständnis des Unterrichts erheblich erschweren, kann eine Schülerin oder
-ein Schüler als Hospitantin oder als Hospitant in einen mehrjährigen Bildungsgang aufgenommen werden. Das Hospitium dauert in der Regel bis zum Ende
-des laufenden Schuljahrs. *
+In besonderen Fällen kann eine zuziehende Schülerin oder ein zuziehender
+Schüler als Hospitantin oder als Hospitant in einen mehrjährigen Bildungsgang
+aufgenommen werden. Dies ist insbesondere der Fall, wenn sich begründet
+annehmen lässt, dass die Schülerin oder der Schüler den Ansprüchen des Bildungsgangs genügen kann, aber fehlende Sprachkenntnisse das Verständnis
+des Unterrichts erheblich erschweren. *
+1a
+
+Das Hospitium dauert in der Regel bis zum Ende des laufenden Schuljahrs. *
+
 2
 
 Nach der Hälfte des Hospitiums werden die Schülerinnen und Schüler sowie
@@ -411,10 +428,15 @@ mehrjährigen Bildungsgangs für die Dauer von höchstens einem Jahr bewilligen.
 Der Unterrichtsbesuch wird bestätigt. Auf Wunsch kann der Gastschülerin
 oder dem Gastschüler ein Bericht über die erbrachten Leistungen ausgestellt
 werden.
+3
 
-9
+Eine Gastschülerin oder ein Gastschüler, die oder der vorher eine Schule mit
+schweizerisch anerkannter Maturität besucht hat, kann nach dem Jahr *
+a
+b
 
-433.121.1
+bei Erfüllen der Promotionsbestimmungen definitiv aufgenommen werden,
+bei Nichterfüllen der Promotionsbestimmungen provisorisch aufgenommen werden.
 
 1.6 Promotionen
 Art. 18
@@ -423,8 +445,12 @@ Promotionen
 Promotionen erfolgen in mehrjährigen Bildungsgängen nach der definitiven
 Aufnahme am Ende jedes Jahrs abgestützt auf die Beurteilung der Gesamtleistung in dieser Beurteilungsperiode. Am Ende des letzten Jahrs erfolgt keine
 Promotion mehr.
+
+433.121.1
 1a
 2
+
+10
 
 Promotionen gelten für das direkt anschliessende Schuljahr bzw. Semester. *
 
@@ -466,11 +492,6 @@ Die Schulleitung kann eine Schülerin oder einen Schüler aus wichtigen Gründen
 
 Als wichtige Gründe gelten insbesondere längere Abwesenheiten wegen
 Krankheit oder Unfall.
-
-433.121.1
-
-10
-
 3
 
 Eine Zuweisung aus wichtigen Gründen ist unabhängig von Probezeit- und
@@ -478,6 +499,10 @@ Promotionsvorschriften auch während des Schuljahrs möglich.
 4
 
 Eine Wiederholung wird nicht an die ordentlichen Wiederholungsmöglichkeiten angerechnet.
+
+11
+
+433.121.1
 
 1.7 Zeugnisse und Berichte
 Art. 20
@@ -503,8 +528,8 @@ d * die Zeugnisnoten oder die Bestätigung des Besuchs für weiteren obligatoris
 Anspruchsniveau des Promotionsfachs»,
 e
 die Bemerkung, „Zeugnis genügend“ bzw. „Zeugnis ungenügend“ in Abhängigkeit von der Beurteilung der Gesamtleistung sowie den Promotionsentscheid gemäss Artikel 18,
-f * die Anzahl der entschuldigten und unentschuldigten Absenzen gemäss Artikel 131 bis 133, ausser bei Bildungsgängen, welche spezifisch auf die
-Bedürfnisse Erwachsener ausgerichtet sind,
+f * die Anzahl der entschuldigten und unentschuldigten Absenzen gemäss
+Artikel 130 und 131, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind,
 g
 eine Rechtsmittelbelehrung und
 h
@@ -512,27 +537,23 @@ die Unterschriften der Schulleitung als verfügender Behörde und der Klassenleh
 3
 Das Zeugnis kann zudem enthalten
 a
-b
-c*
-d
-
 Noten von Teilfächern,
-Bemerkungen zum Arbeits- und Lernverhalten,
-den Vermerk zur zweisprachigen Matur, unter Erwähnung der Immersionssprache und der immersiv unterrichteten Fächer,
+b * Bemerkungen zu den methodischen und personalen Kompetenzen,
+c * den Vermerk zur zweisprachigen Matur, unter Erwähnung der Immersionssprache und der immersiv unterrichteten Fächer,
+d
 einen Vermerk zum Besuch eines Begabtenförderungsprogramms.
-
-11
-
-433.121.1
-
 4
-
 Die mündige Schülerin oder der mündige Schüler oder die Eltern bestätigen
 die Einsichtnahme durch Unterschrift.
 5
 
 Die Schule bewahrt das Zeugnis auf und händigt es der Inhaberin oder dem
 Inhaber bei Schulaustritt aus.
+
+433.121.1
+
+12
+
 Art. 21
 Zwischenbericht und formative Beurteilung
 1
@@ -551,8 +572,8 @@ Bis zum Zwischenbericht liegt in den bis dahin unterrichteten Fächern mindesten
 Die formative Beurteilung bezieht sich mindestens auf die Fächer mit bis dahin ungenügendem Notenstand. *
 5
 
-In den FMS-Bildungsgängen bezieht sich die formative Beurteilung zusätzlich
-auf das Arbeits- und Lernverhalten. *
+In den FMS-Bildungsgängen kann sich die formative Beurteilung zusätzlich
+auf die methodischen und personalen Kompetenzen beziehen. *
 Art. 22
 Aufbewahrungsfristen
 1
@@ -569,9 +590,9 @@ Fachmittelschulausweise,
 Fachmaturitätszeugnisse, Ausweise über die Ergänzungsprüfung für die
 Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses) 70 Jahre.
 
-433.121.1
+13
 
-12
+433.121.1
 
 2 Gymnasiale Bildungsgänge
 2.1 Aufnahmen
@@ -590,8 +611,9 @@ Die Eltern melden Schülerinnen und Schüler bis Anfang Dezember auf einem
 besonderen Formular bei der Schulleitung der abgebenden Schule an.
 3
 
-Eltern von Schülerinnen und Schüler, die nicht eine öffentliche Schule besuchen oder nicht am Empfehlungsverfahren einer öffentlichen Schule teilgenommen haben, melden diese bis Mitte Februar auf einem besonderen Formular
-direkt beim zuständigen Gymnasium zur Aufnahmeprüfung an.
+Eltern von Schülerinnen und Schüler, die nicht am Empfehlungsverfahren der
+öffentlichen Schule teilgenommen haben, können diese ebenfalls bis Mitte Februar auf einem besonderen Formular direkt beim zuständigen Gymnasium zur
+Aufnahmeprüfung anmelden. *
 Art. 24
 Empfehlungsverfahren
 1
@@ -617,9 +639,9 @@ Erfolgt keine Empfehlung, meldet sie die Schülerin oder den Schüler auf Antrag
 
 Die Einzelheiten zum Empfehlungsverfahren finden sich in Anhang 2.
 
-13
-
 433.121.1
+
+14
 
 Art. 25
 Aufnahmeprüfung
@@ -635,11 +657,8 @@ Art. 26
 Aufnahmeentscheid aufgrund der Prüfung
 1
 Über die Aufnahme gestützt auf das Ergebnis der Aufnahmeprüfung entscheidet: *
-a*
-b*
-
-die zuständige Behörde der abgebenden öffentlichen Schule oder
-die Schulleitung der prüfungsleitenden Schule in den Fällen von Artikel 23
+a * die zuständige Behörde der abgebenden öffentlichen Schule oder
+b * die Schulleitung der prüfungsleitenden Schule in den Fällen von Artikel 23
 Absatz 3.
 2
 Der Aufnahmeentscheid wird den Eltern durch Verfügung eröffnet. *
@@ -660,14 +679,14 @@ Aufnahmeentscheid
 Die Schulleitung der prüfungsleitenden Schule ist die für die Aufnahmeprüfung zuständige kantonale Behörde.
 2
 
-Sie entscheidet über die Aufnahme gestützt auf das Ergebnis der Aufnahmeprüfung.
+Sie entscheidet über die Aufnahme gestützt auf das Ergebnis der Aufnahme prüfung.
 3
 
 Sie eröffnet den Eltern den Aufnahmeentscheid durch Verfügung.
 
-433.121.1
+15
 
-14
+433.121.1
 
 2.1.3 Beurteilung im zweiten und dritten Jahr der Sekundarstufe I von
 öffentlichen Schulen des Kantons Bern und Aufnahme in den
@@ -678,8 +697,8 @@ Die Beurteilung und die Schullaufbahnentscheide im zweiten und dritten
 Schuljahr der Sekundarstufe I einer öffentlichen Schule des Kantons Bern sind
 in der Direktionsverordnung vom 6. März 2018 über die Beurteilung und
 Schullaufbahnentscheide in der Volksschule (DVBS) 1) geregelt und definieren
-für die «sections préparant aux écoles de maturité (section p)» die Aufnahme in
-den gymnasialen Bildungsgang auf den Beginn des dritten Jahrs der Sekundarstufe I. *
+für die «sections préparant aux écoles de maturité (section p)» die Aufnahme
+in den gymnasialen Bildungsgang auf den Beginn des dritten Jahrs der Sekundarstufe I. *
 
 2.1.4 Übertritte aus dem dritten Jahr der Sekundarstufe I von
 öffentlichen Schulen des Kantons Bern in das zweite Jahr des
@@ -693,82 +712,98 @@ erfolgen aufgrund einer Beurteilung der zuständigen Behörde der abgebenden
 Schule oder einer Aufnahmeprüfung.
 2
 
-Schülerinnen und Schüler, die in das zweite Jahr eines gymnasialen Bildungsgangs übertreten wollen, müssen vorgängig den Unterricht in einer «section préparant aux écoles de maturité (section p)» besuchen oder eine Aufnahmeprüfung absolvieren.
+…*
+
 3
 
-Die Eltern melden Schülerinnen und Schüler bis Ende Januar auf einem besonderen Formular bei der Schulleitung der abgebenden Schule an.
-Art. 31
-Beurteilung
-1
-Die Beurteilung im dritten Jahr der Sekundarstufe I einer öffentlichen Schule
-im Hinblick auf den Übertritt in das zweite Jahr des gymnasialen Bildungsgangs erfolgt gestützt auf
-a
-b
-c
+Die Eltern melden Schülerinnen und Schüler bis Anfang Dezember auf einem
+besonderen Formular bei der Schulleitung der abgebenden Schule an. *
+Art. 31 *
+
 1)
 
-die Sachkompetenz in den Fächern Französisch, Deutsch und Mathematik,
-die Sachkompetenz in den anderen Fächern,
-das Arbeits- und Lernverhalten.
+…
+
 BSG 432.213.11
-
-15
-
-433.121.1
-
-Art. 32
-Prüfungsfreier Übertritt, Anmeldung zur Aufnahmeprüfung
-1
-Schülerinnen und Schüler aus dem dritten Jahr einer «section préparant aux
-écoles de maturité (section p)» treten aufgrund der Beurteilung in das zweite
-Jahr des gymnasialen Bildungsgangs über, wenn die Leistungen am Ende des
-ersten Semesters des dritten Jahrs der Sekundarstufe I folgenden Anforderungen genügen:
-a
-
-in Französisch, Deutsch und Mathematik: drei Niveaus A (davon mindestens eines mit Note 5 oder besser, wenn keine der anderen Noten ungenügend ist; aber mindestens mit zwei Noten 5 oder besser, wenn die dritte
-ungenügend ist) oder zwei Niveaus A (jeweils mit der Note 5 oder besser)
-und ein Niveau B (mit einer genügenden Note),
-b
-in der Mehrheit der übrigen obligatorischen Fächern mindestens die Note
-4,5 und
-c
-in nicht mehr als einem der übrigen obligatorischen Fächer eine Note unter 4.
-2
-Sie treten mit einer Probezeit von einem Semester über. Vorbehalten bleibt
-Artikel 33.
-3
-
-Erfolgt kein prüfungsfreier Übertritt, meldet die Schulleitung der abgebenden
-Schule die Schülerin oder den Schüler auf Antrag der Eltern bis Mitte Februar
-beim Gymnase français de Bienne zur Aufnahmeprüfung an.
-Art. 33
-Definitive Aufnahme
-1
-Gemäss Artikel 32 Absätze 1 und 2 aufgenommene Schülerinnen und Schüler
-treten definitiv in das zweite Jahr des gymnasialen Bildungsgangs über, wenn
-die Leistungen am Ende des zweiten Semesters des dritten Jahrs der Sekundarstufe I den Anforderungen gemäss Artikel 32 Absatz 1 genügen.
-Art. 34
-Übertrittsakten
-1
-Die öffentliche Schule erstellt am Ende des ersten Semesters des dritten
-Jahrs der Sekundastufe I für alle angemeldeten Schülerinnen und Schüler
-Übertrittsakten zuhanden der Schulleitung des zuständigen Gymnasiums.
-2
-
-Darin enthalten sind das Anmeldeformular, die Beurteilungsberichte des zweiten Semesters des zweiten Jahrs der Sekundarstufe I und des ersten Semesters des dritten Jahrs des Sekundarstufe I; für Schülerinnen und Schüler, die
-für die Aufnahmeprüfung angemeldet sind, zusätzlich die Empfehlung der
-Schulleitung gemäss Anhang 4.
 
 433.121.1
 
 16
+
+Art. 32
+Beurteilung, Aufnahmeentscheid *
+1
+Schülerinnen und Schüler werden prüfungsfrei aufgenommen, wenn sie am
+Ende des ersten Semesters des dritten Jahrs der Sekundarstufe I der «section
+préparant aux écoles de maturité (section p)» zugewiesen sind und den nachfolgenden Anforderungen genügen. *
+1a
+
+Eine Schülerin oder ein Schüler muss *
+
+a
+
+in den Fächern Französisch, Deutsch und Mathematik dem Niveau A zugewiesen sein, wobei
+1. mindestens in zwei Fächern die Note 5 oder besser erreicht wird
+oder
+2. mindestens in einem Fach die Note 5 erreicht wird und keine der
+Noten in den anderen zwei Fächern unter 4 ist, oder
+b
+in zwei der Fächer Französisch, Deutsch und Mathematik dem Niveau A
+und im dritten Fach dem Niveau B zugewiesen sein, wobei in den zwei
+Fächern mit Niveau A mindestens die Note 5 erreicht wird und die Note
+des dritten Fachs nicht unter 4 ist.
+1b
+Die Zuweisung zu den Niveaus und die Beurteilung der fachlichen Kompetenzen richtet sich nach den Kriterien der DVBS. *
+1c
+
+Die Beurteilung der fachlichen Kompetenzen bezieht sich auf die Leistungen
+im vergangenen Semester. *
+2
+
+Die Schülerinnen und Schüler treten mit einer Probezeit von einem Semester
+über. Vorbehalten bleibt Artikel 33. *
+2a
+
+Über die prüfungsfreie Aufnahme entscheidet die Schulleitung der Schule
+der Sekundarstufe I durch Verfügung. *
+3
+
+Erfolgt kein prüfungsfreier Übertritt, meldet die Schulleitung der abgebenden
+Schule die Schülerin oder den Schüler auf Antrag der Eltern bis Mitte Februar
+beim zuständigen Gymnasium zur Aufnahmeprüfung an. *
+Art. 33
+Definitive Aufnahme
+1
+Gemäss Artikel 32 Absätze 1 und 2 aufgenommene Schülerinnen und Schüler der «section préparant aux écoles de maturité (section p)» treten definitiv in
+das zweite Jahr des gymnasialen Bildungsgangs über, wenn am Ende des
+zweiten Semesters des dritten Jahrs der Sekundarstufe I *
+a * die Leistungen in den Fächern Französisch, Deutsch und Mathematik den
+Anforderungen gemäss Artikel 32 Absatz 1a genügen,
+
+17
+
+433.121.1
+
+b * in der Mehrheit der übrigen obligatorischen Fächer mindestens die Note
+4,5 erreicht wird und
+c * in nicht mehr als einem der übrigen obligatorischen Fächer eine Note unter 4 erreicht wird.
+2
+Für sie gelten die ordentlichen Bestimmungen zur Promotion. *
+Art. 34
+Aufnahmeprüfung *
+1
+Die Aufnahmeprüfung richtet sich nach Artikel 35. *
+2
+
+…*
 
 2.1.5 Übrige Aufnahmen in das zweite Jahr des gymnasialen
 Bildungsgangs im französischsprachigen Kantonsteil
 Art. 35
 Aufnahmeprüfung
 1
-Schülerinnen und Schüler, die nicht das dritte Jahr der Sekundarstufe I an einer öffentlichen Schule besuchen, melden sich bis Mitte Februar beim Gymnase français de Bienne zur Aufnahmeprüfung an.
+Schülerinnen und Schüler, die nicht die «section préparant aux écoles de maturité (section p)» der Sekundarstufe I einer öffentlichen Schule besuchen, melden sich bis Mitte Februar beim zuständigen Gymnasium zur Aufnahmeprüfung
+an. *
 2
 
 Die Aufnahmeprüfung findet vor Ende März in der Region Bienne-Jura bernois statt.
@@ -778,16 +813,30 @@ Die Bestimmungen zum Prüfungsverfahren finden sich im Anhang 4.
 
 4
 
-Die Schulleitung der prüfungsleitenden Schule entscheidet über die Aufnahme. Sie eröffnet den Entscheid den Eltern durch Verfügung.
+Über die Aufnahme gestützt auf das Ergebnis der Aufnahmeprüfung entscheidet die Schulleitung des prüfungsleitenden Gymnasiums durch Verfügung. *
 5
 
 Die Aufnahme in das zweite Jahr des gymnasialen Bildungsgangs erfolgt mit
-einer Probezeit von einem Semester.
+einer Probezeit von einem Semester. Vorbehalten bleibt Artikel 36. *
 Art. 36
 Probezeit und definitive Aufnahme
 1
-Für Schülerinnen und Schüler, die gemäss Artikel 33 definitiv in das zweite
-Jahr des gymnasialen Bildungsgangs aufgenommen wurden, gelten die ordentlichen Bestimmungen zur Promotion.
+Schülerinnen und Schüler der «section préparant aux écoles de maturité
+(section p)», die in den gymnasialen Bildungsgang aufgenommen wurden, treten definitiv in das zweite Jahr des gymnasialen Bildungsgangs über, wenn am
+Ende des dritten Jahrs der Sekundarstufe I *
+a * die Leistungen in den Fächern Französisch, Deutsch und Mathematik den
+Anforderungen gemäss Artikel 32 Absatz 1a genügen,
+b * in der Mehrheit der übrigen obligatorischen Fächer mindestens die Note
+4,5 erreicht wird und
+c * in nicht mehr als einem der übrigen obligatorischen Fächer eine Note unter 4 erreicht wird.
+
+433.121.1
+1a
+
+18
+
+Für sie gelten die ordentlichen Bestimmungen zur Promotion. *
+
 2
 
 Schülerinnen und Schüler,die mit einer Probezeit in das zweite Jahr des gymnasialen Bildungsgangs aufgenommen wurden, werden nach der Hälfte des
@@ -798,10 +847,6 @@ Schüler, deren Gesamtleistung am Ende der Probezeit ungenügend ist, müssen au
 Die Schulleitung kann in begründeten Fällen auf Gesuch hin die Probezeit auf
 das ganze Schuljahr ausdehnen. Ist die Gesamtleistung am Ende des Schuljahrs ungenügend, muss die Schülerin oder der Schüler aus dem Bildungsgang
 austreten.
-
-17
-
-433.121.1
 
 2.1.6 Übertritte auf den Beginn des zweisprachigen gymnasialen
 Bildungsgangs der Gymnasien der Region Biel-Seeland und BienneJura bernois von Schülerinnen und Schülern des französischsprachigen
@@ -831,25 +876,26 @@ Anforderungen genügen. *
 a
 
 Eine Schülerin oder ein Schüler muss *
-
 im Fach Deutsch dem Niveau A zugewiesen sein, wobei mindestens die
 Note 4 erreicht wird und entweder
+
+19
+
+433.121.1
+
 b
+
 in den Fächern Französisch, Deutsch und Mathematik dem Niveau A zugewiesen sein, wobei
 1. mindestens in zwei Fächern die Note 5 oder besser erreicht wird
 oder
 2. mindestens in einem Fach die Note 5 oder besser erreicht wird und
 keine der Noten in den anderen zwei Fächern unter 4 ist, oder
-c
-in zwei der Fächer Französisch, Deutsch und Mathematik dem Niveau A
-zugewiesen sein, wobei in diesen zwei Fächern mindestens die Note 5 erreicht wird und die Note des dritten Fachs nicht unter 4 ist.
+c * in zwei der Fächer Französisch, Deutsch und Mathematik dem Niveau A
+und im dritten Fach dem Niveau B zugewiesen sein, wobei in den zwei
+Fächern mit Niveau A mindestens die Note 5 erreicht wird und die Note
+des dritten Fachs nicht unter 4 ist.
 1b
 Die Zuweisung zu den Niveaus und die Beurteilung der fachlichen Kompetenzen richtet sich nach den Kriterien der DVBS. *
-
-433.121.1
-
-18
-
 1c
 
 Die Beurteilung der fachlichen Kompetenzen bezieht sich auf die Leistungen
@@ -882,6 +928,11 @@ Bildungsgangs und Wechsel des Bildungsgangs
 1
 Für die Probezeit und die definitive Aufnahme gelten die Bestimmungen von
 Artikel 15.
+
+433.121.1
+
+20
+
 2
 
 Für die Promotion in das zweite Jahr des gymnasialen Bildungsgangs gelten
@@ -894,10 +945,6 @@ das zweite Jahr des gymnasialen Bildungsgangs erfolgt mit einer Aufnahmeprüfung
 4
 
 Für den Wechsel in den FMS-Bildungsgang oder in den Bildungsgang an einer Handelsmittelschule gelten für den prüfungsfreien Übertritt die Bestimmungen für den deutschsprachigen Kantonsteil. Die Aufnahmeprüfung erfolgt gemäss den Bestimmungen für den französischsprachigen Kantonsteil.
-
-19
-
-433.121.1
 
 2.1.7 Aufnahmen auf den Beginn des dritten Jahrs des gymnasialen
 Bildungsgangs
@@ -927,12 +974,18 @@ Inhaberinnen und Inhaber von anerkannten Berufsmaturitätsausweisen werden auf d
 
 Inhaberinnen und Inhaber von Fachmittelschulausweisen werden auf den Beginn des dritten Jahrs des gymnasialen Bildungsgangs prüfungsfrei aufgenommen,
 a
+b
 
 sofern der Abschluss von der Schweizerischen Konferenz der kantonalen
 Erziehungsdirektoren (EDK) anerkannt ist und
-b
 eine entsprechende Empfehlung der Fachmittelschule vorliegt.
+
+21
+
+433.121.1
+
 3
+
 Inhaberinnen und Inhaber von andern Mittelschulabschlüssen werden auf den
 Beginn des dritten Jahrs des gymnasialen Bildungsgangs prüfungsfrei aufgenommen, wenn
 a
@@ -946,11 +999,6 @@ eine entsprechende Empfehlung der Schule vorliegt.
 4
 Der prüfungsfreie Übertritt ist nur direkt nach den Abschlüssen gemäss den
 Absätzen 1 bis 3 möglich.
-
-433.121.1
-
-20
-
 Art. 44
 Aufnahmeentscheid
 1
@@ -975,23 +1023,23 @@ Zulassungsbeschränkungen
 1
 Im Falle von Zulassungsbeschränkungen für die Aufnahme in Bildungsgänge,
 die zu einer zweisprachigen Maturität führen, sind folgende Kriterien massgebend:
-a*
-
-im deutschsprachigen Kantonsteil der höhere Durchschnitt der Zeugnisnoten in Deutsch, Französisch und Mathematik des letzten der Aufnahme
+a * im deutschsprachigen Kantonsteil der höhere Durchschnitt der Zeugnisnoten in Deutsch, Französisch und Mathematik des letzten der Aufnahme
 vorangehenden Zeugnisses der Sekundarstufe I,
 b * im französischsprachigen Kantonsteil die bessere Beurteilung des letzten
 der Aufnahme vorangehenden Zeugnisses in der «section préparant aux
 écoles de maturité (section p)».
+
+433.121.1
+
+22
+
 2
+
 Für die Zulassung in Bildungsgänge, die besondere Begabungen unterstützen, sind in erster Linie die Ergebnisse der Eignungsabklärung und in zweiter
 Linie die Kriterien gemäss Absatz 1 massgebend.
 3
 
 Die Schulleitung der aufnehmenden Schule entscheidet über die Zulassung. *
-
-21
-
-433.121.1
 
 Art. 47
 
@@ -1015,8 +1063,7 @@ von Expertinnen und Experten des entsprechenden Fachbereichs einer
 Hochschule stattfindet,
 c
 für Aufnahmen und Übertritte im Begabungsbereich Sport der Nachweis,
-dass das Potenzial für eine nationale Karriere vorhanden ist, und ein positives Ergebnis der Abklärung, dass Schule und Training sinnvoll vereinbart
-werden können.
+dass das Potenzial für eine nationale Karriere vorhanden ist, und ein positives Ergebnis der Abklärung, dass Schule und Training sinnvoll vereinbart werden können.
 2a
 Die Schulleitung der aufnehmenden Schule entscheidet über die Aufnahme. *
 3
@@ -1027,6 +1074,11 @@ Besonders Begabte in ordentlichen Bildungsgängen
 1
 Besondere Begabungen können im ordentlichen gymnasialen Bildungsgang
 unterstützt werden, wenn die Schülerinnen und Schüler die Bedingungen gemäss Artikel 47 Absatz 2 erfüllen.
+
+23
+
+433.121.1
+
 Art. 49
 
 Aufnahmen in Bildungsgänge, die spezifisch auf die Bedürfnisse
@@ -1035,17 +1087,29 @@ Erwachsener ausgerichtet sind
 Aufnahmen können auf den Beginn des ersten bis vierten Semesters erfolgen.
 2
 
-Aufnahmen auf den Beginn des ersten Semesters sind prüfungsfrei. Die Aufnahmen in das zweite und dritte Semester erfolgen mit einer Aufnahmeprüfung.
-Die Bestimmungen zum Prüfungsverfahren finden sich in den Anhängen 6a
-und 6b.
-
-433.121.1
-
-22
+Aufnahmen auf den Beginn des ersten Semesters erfolgen prüfungsfrei. *
 
 3
 
-Auf den Beginn des vierten Semesters werden Inhaberinnen und Inhaber eines anerkannten Berufsmaturitäts- oder Fachmittelschulausweises aufgenommen. Die Aufnahme erfolgt prüfungsfrei mit einer Probezeit von einem Semester. *
+Aufnahmen auf den Beginn des zweiten Semesters erfolgen mit einer Aufnahmeprüfung, sofern keine Aufnahme gemäss Absatz 4 möglich ist. Die Bestimmungen zum Prüfungsverfahren finden sich im Anhang 6a. *
+4
+
+Auf den Beginn des zweiten, dritten oder vierten Semesters werden prüfungsfrei aufgenommen: *
+a
+b
+
+Inhaberinnen und Inhaber von anerkannten Berufsmaturitätsausweisen,
+Inhaberinnen und Inhaber von Fachmittelschulausweisen, sofern der Abschluss von der EDK anerkannt ist und eine entsprechende Empfehlung
+der Fachmittelschule vorliegt,
+c
+Inhaberinnen und Inhaber von andern Mittelschulabschlüssen, wenn der
+Bildungsgang nachobligatorisch mindestens drei Jahre umfasst und während mindestens fünf Jahren an der betreffenden Schule besucht worden
+ist sowie eine entsprechende Empfehlung der Schule vorliegt.
+5
+Bei Aufnahmen gemäss Absatz 4 bestimmt die oder der Eintretende nach einem Beratungsgespräch mit der Schulleitung das Eintrittssemester. *
+6
+
+Aufnahmen erfolgen ohne Probezeit. *
 
 2.2 Zeugnisnoten, Zeugnis und Promotionen
 2.2.1 Ordentliche gymnasiale Bildungsgänge
@@ -1056,19 +1120,25 @@ Für die Bewertung der Gesamtleistung massgebende Zeugnisnoten *
 Die Zeugnisnoten der folgenden Fächer legen fest, ob die Gesamtleistung in
 einer Beurteilungsperiode genügend oder ungenügend ist:
 a
-Erstsprache,
 b
-zweite Landessprache,
 c
-dritte Sprache (Englisch oder Italienisch oder Latein),
 d
-Mathematik,
 e
-Biologie,
 f
-Chemie,
 g
+
+Erstsprache,
+zweite Landessprache,
+dritte Sprache (Englisch oder Italienisch oder Latein),
+Mathematik,
+Biologie,
+Chemie,
 Physik,
+
+433.121.1
+
+24
+
 g1 * Informatik
 h
 Geschichte,
@@ -1096,16 +1166,10 @@ Aus wichtigen Gründen sind am Ende des ersten Semesters des ersten Jahrs
 oder am Ende des ersten und des zweiten Jahrs auf Gesuch hin folgende
 Fachwechsel möglich:
 a
-
-Wechsel zu einem anderen Schwerpunktfach,
-
-23
-
-433.121.1
-
 b
 c
 
+Wechsel zu einem anderen Schwerpunktfach,
 Wechsel zwischen den Fächern Bildnerisches Gestalten und Musik sowie
 Wechsel zu einer anderen dritten Sprache.
 2
@@ -1128,6 +1192,11 @@ Art. 51
 1
 Für Bildungsgänge, die zu einer zweisprachigen Maturität führen, gelten die
 Vorgaben für Zeugnisse und Promotionen des ordentlichen gymnasialen Bildungsgangs unter Vorbehalt der folgenden Absätze.
+
+25
+
+433.121.1
+
 2
 
 Ein ungenügendes Zeugnis führt zum Ausschluss aus dem Bildungsgang, der
@@ -1151,11 +1220,6 @@ Begabungsbereiche Musik bzw. Gestaltung und Kunst
 1
 Die Teilfächer im Begabungsbereich Musik bzw. Gestaltung und Kunst, die
 benotet werden, sind in einem besonderen Lehrplan festgelegt.
-
-433.121.1
-
-24
-
 2
 
 Die Zeugnisnote im Schwerpunktfach entspricht dem Durchschnitt der Teilnoten im besonderen Begabungsbereich.
@@ -1171,6 +1235,11 @@ der massgebenden Teilnoten mindestens 4,5 beträgt.
 5
 
 In begründeten Fällen ist eine Promotion auch dann möglich, wenn die Promotionsbestimmungen der beteiligten Hochschule nicht erfüllt sind. Die Schulleitung des Gymnasiums entscheidet.
+
+433.121.1
+
+26
+
 Art. 54
 Begabungsbereich Sport
 1
@@ -1194,11 +1263,6 @@ Bildungsgang ungenügend, ist eine Wiederholung im Sinne von Artikel 19 möglich
 3
 
 Ist die Nichtpromotion nur auf die Beurteilung im Begabungsbereich zurückzuführen, entscheidet die Schulleitung im Sinne von Artikel 19 über die Einstufung im ordentlichen Bildungsgang.
-
-25
-
-433.121.1
-
 4
 
 Die Schulleitung kann eine Wiederholung im besonderen Bildungsgang bewilligen, wenn die Nichtpromotion auf wichtige Gründe wie längere Krankheit, besonders hohe Belastung im Begabungsbereich oder wichtige persönliche Umstände zurückzuführen ist.
@@ -1211,6 +1275,11 @@ Werden besondere Begabungen von Schülerinnen und Schülern im ordentlichen gymn
 In ordentlichen Bildungsgängen müssen bei einer Verlängerung der Ausbildung auf mehr als vier Schuljahre zur Förderung besonderer Begabungen nicht
 in jedem Schuljahr in allen gemäss Lektionentafel vorgesehenen Fächern
 Zeugnisnoten gesetzt werden.
+
+27
+
+433.121.1
+
 3
 
 Die detaillierten Promotionsbestimmungen sind vorgängig in einer Vereinbarung zwischen der Schülerin oder dem Schüler bzw. den Eltern und der Schulleitung schriftlich festzuhalten.
@@ -1221,6 +1290,21 @@ Art. 57
 Grundsätzliches
 1
 Für Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, gelten die Vorgaben für Zeugnisse und Promotionen des ordentlichen gymnasialen Bildungsgangs unter Vorbehalt der folgenden Bestimmungen.
+1a
+
+Beurteilungsperioden sind: *
+
+a
+b
+c
+d
+
+das erste Semester,
+das zweite und dritte Semester,
+das vierte und fünfte Semester sowie
+das sechste und siebte Semester.
+1b
+Promotionen erfolgen am Ende jeder Beurteilungsperiode. Am Ende der letzten Beurteilungsperiode erfolgt keine Promotion mehr. *
 2
 
 Eine formative Beurteilung erfolgt bei Bedarf.
@@ -1228,54 +1312,34 @@ Eine formative Beurteilung erfolgt bei Bedarf.
 Art. 58
 Promotion
 1
-In Bildungsgängen, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, wird in das zweite und dritte Semester promoviert, wer die Prüfung
-gemäss Anhang 6a bzw. 6b bestanden hat.
+In Bildungsgängen, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, wird in das zweite Semester promoviert, wer die Prüfung gemäss
+Anhang 6a bestanden hat. *
 2
 
-In das vierte Semester wird definitiv promoviert, wer für das dritte Semester
-ein genügendes Zeugnis aufweist und den Unterricht in jedem Fach regelmässig besucht hat. Dispensationen gemäss Artikel 132 bleiben vorbehalten.
-3
+In das vierte und sechste Semester wird promoviert, wer für die vorangehende Beurteilungsperiode ein genügendes Zeugnis aufweist und den Unterricht in
+jedem Fach regelmässig besucht hat. Dispensationen gemäss Artikel 132 bleiben vorbehalten. *
+3–6
 
-Die Schulleitung kann auf ein begründetes Gesuch hin zudem eine Promotion
-in das vierte Semester mit Probezeit bewilligen für Schülerinnen und Schüler
-mit einem ungenügenden Zeugnis im dritten Semester. *
+…*
 
-433.121.1
-
-26
-
-4
-
-Für Schülerinnen und Schüler, die mit einer Probezeit ins vierte Semester
-promoviert wurden, wird die Gesamtleistung in diesem Semester beurteilt. Ist
-die Gesamtleistung genügend, so erfolgt die definitive Aufnahme. Ist die Gesamtleistung ungenügend, müssen sie aus dem Bildungsgang austreten. Die
-Schulleitung kann auf Gesuch hin einen Verbleib an der Schule bewilligen: *
-a
-
-für Schülerinnen und Schüler, die auf das vierte Semester gemäss Artikel
-49 Absatz 3 aufgenommen wurden: durch eine Ausdehnung der Probezeit
-auf die das ganze Schuljahr umfassende Beurteilungsperiode oder durch
-eine Wiederholung ab Beginn des dritten Semesters;
-b
-für Schülerinnen und Schüler, die mit einem ungenügenden Zeugnis des
-dritten Semesters in das vierte Semester übergetreten sind: durch eine
-Wiederholung ab Beginn des dritten Semesters.
-5
-Am Ende des fünften Semesters wird ein Zeugnis mit einer Beurteilungsperiode, die das vierte und fünfte Semester umfasst, ausgestellt. Am Ende des
-siebten Semesters wird ein Zeugnis mit einer Beurteilungsperiode, die das
-sechste und siebte Semester umfasst, ausgestellt.
-6
-
-In das sechste Semester wird promoviert, wer in der vorangegangenen Beurteilungsperiode, bestehend aus dem vierten und fünften Semester, eine genügende Gesamtleistung aufweist und den Unterricht in jedem Fach regelmässig
-besucht hat. Dispensationen gemäss Artikel 132 bleiben vorbehalten.
 Art. 59
 Wiederholungsmöglichkeit
 1
-Die Prüfung in das zweite und dritte Semester kann je einmal wiederholt werden.
+Die Prüfung in das zweite Semester kann einmal wiederholt werden. *
 2
 
-Vom Beginn des dritten Semesters an haben vorgängig definitiv aufgenommene, nicht promovierte Schülerinnen und Schüler das Recht, einmal ein Jahr
-zu wiederholen, wobei eine Wiederholung gemäss Artikel 58 Absatz 4 mitgezählt wird. *
+Vom Beginn des zweiten Semesters an haben aufgenommene, nicht promovierte Schülerinnen und Schüler das Recht, einmal ein Jahr zu wiederholen,
+wobei eine Wiederholung gemäss Absatz 3 mitzählt. *
+
+433.121.1
+
+28
+
+3
+
+In das dritte Semester aufgenommene Schülerinnen und Schüler, die am
+Ende des dritten Semesters ein ungenügendes Zeugnis haben und von der
+Wiederholungsmöglichkeit Gebrauch machen, nehmen den Unterricht im zweiten Semester wieder auf. *
 
 2.2.5 Basale fachliche Studierkompetenzen *
 Art. 59a *
@@ -1286,11 +1350,7 @@ Einstieg in einen Hochschulstudiengang.
 
 Die Schülerinnen und Schüler streben an, diese Kompetenzen im Verlauf der
 gymnasialen Ausbildung zu erwerben, und erhalten dazu von der Schule Unterstützung.
-
-27
 3
-
-433.121.1
 
 Jede Schule regelt in einem Konzept
 
@@ -1321,6 +1381,11 @@ Die Note für die Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftli
 
 Die Schulleitung eröffnet den Kandidatinnen und Kandidaten die Note der Maturaarbeit spätestens sechs Wochen vor Beginn der Maturitätsprüfungen durch
 Verfügung. *
+
+29
+
+433.121.1
+
 3
 
 An Mittelschulen privater Anbieter mit anerkanntem Maturitätsabschluss legt
@@ -1333,7 +1398,6 @@ Schulleitung zu den Maturitätsprüfungen an und bezahlen gleichzeitig die Prüf
 2
 
 Eine Abmeldung ist bis 30 Tage vor Beginn der Maturitätsprüfungen möglich. *
-
 Art. 62
 Zulassung zu den Maturitätsprüfungen
 1
@@ -1341,20 +1405,14 @@ Zu den Maturitätsprüfungen wird zugelassen, wer
 a
 b
 c
+d
 
 die Schule mindestens während des letzten Schuljahrs besucht hat,
 für dieses Schuljahr ein vollständiges Zeugnis erhalten hat,
 eine bewertbare Maturaarbeit abgegeben hat und
-
-433.121.1
-d
-2
-
-28
-
 die Prüfungsgebühr bezahlt hat.
+2
 Über die Prüfungszulassung entscheidet die Schulleitung.
-
 Art. 63
 Wiederholung der Maturitätsprüfungen
 1
@@ -1380,6 +1438,11 @@ das Schuljahr wiederholt wurde.
 
 Wer zweimal eine schweizerisch anerkannte Maturitätsprüfung nicht bestanden hat, wird zu keiner weiteren Maturitätsprüfung unter Aufsicht des Kantons
 zugelassen.
+
+433.121.1
+
+30
+
 Art. 64
 Kantonale Maturitätskommission
 1
@@ -1394,15 +1457,6 @@ Umfang der Maturitätsprüfungen
 1
 Die Maturitätsprüfungen sollen ermitteln, ob die Kandidatinnen und Kandidaten die allgemeine Hochschulreife (Art. 5 der Verordnung des Bundesrates /
 des Reglements der EDK vom 16. Januar / 15. Februar 1995 über die Anerkennung der gymnasialen Maturitätsausweise [MAR]1)) erlangt haben.
-
-1)
-
-BSG 439.181.1
-
-29
-
-433.121.1
-
 2
 
 Einerseits ist die Fähigkeit zu logischem, intuitivem, analogem sowie vernetztem Denken, andererseits die Beherrschung von grundlegenden Kenntnissen,
@@ -1432,6 +1486,15 @@ Bildungsgänge mit besonderen Aufgaben
 1
 In Bildungsgängen, die zu einer zweisprachigen Maturität führen, werden die
 Immersionsfächer in der Immersionssprache geprüft.
+
+1)
+
+BSG 439.181.1
+
+31
+
+433.121.1
+
 2
 
 In Bildungsgängen, die besondere Begabungen unterstützen, werden die Maturitätsprüfungen in zwei Teilprüfungen aufgeteilt. Die erste Teilprüfung in den
@@ -1450,11 +1513,6 @@ Verfügung eröffnet. *
 
 Die Maturitätsprüfungen werden auch bei Aufteilung in zwei Teilprüfungen als
 Einheit betrachtet. *
-
-433.121.1
-
-30
-
 6
 
 Kandidatinnen und Kandidaten, welche die Maturitätsprüfung nicht bestehen,
@@ -1486,6 +1544,11 @@ Maturitätsnoten
 1
 Die Maturitätsnote in den fünf Prüfungsfächern entspricht dem auf eine ganze
 oder halbe Zahl gerundeten arithmetischen Mittel aus der Erfahrungs- und Prüfungsnote. X,25 und X,75 werden aufgerundet.
+
+433.121.1
+
+32
+
 2
 
 Die Maturitätsnote für die Maturaarbeit ist die gemäss Artikel 60 verfügte
@@ -1510,11 +1573,6 @@ Art. 72
 Maturitätsausweis
 1
 Die Schule stellt den Maturitätsausweis gemäss Artikel 20 MAR aus.
-
-31
-
-433.121.1
-
 2
 
 Er enthält bei Schülerinnen und Schülern, die einen gymnasialen Bildungsgang mit besonderen Aufgaben abschliessen, eine entsprechende Bemerkung.
@@ -1531,9 +1589,15 @@ Der Maturitätsausweis wird von der Bildungs- und Kulturdirektorin oder dem
 Bildungs- und Kulturdirektor, von der Präsidentin oder dem Präsidenten der
 KMK sowie von dem Schulleitungsmitglied, das die Schule gegen aussen vertritt, als Rektorin oder Rektor unterschrieben. *
 Art. 73
-Duplikate
+Nachträglich erneut ausgestellte Ausweise *
 1
-Abhandengekommene Maturitätsausweise werden durch ein Duplikat mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung Mittelschulen ersetzt.
+Müssen Maturitätsausweise nachträglich erneut ausgestellt werden, bestätigt
+die Vorsteherin oder der Vorsteher der Abteilung Mittelschulen die Richtigkeit
+des neu ausgestellten Dokuments. *
+
+33
+
+433.121.1
 
 3 Fachmittelschulbildungsgänge
 3.1 FMS-Bildungsgang
@@ -1554,29 +1618,16 @@ Schülerinnen und Schüler aus einer privaten Schule können aufgrund einer
 Empfehlung nur aufgenommen werden, wenn sie diese private Schule zum
 Zeitpunkt der Empfehlung seit mindestens drei Semestern besucht haben.
 Andernfalls müssen sie eine Aufnahmeprüfung absolvieren.
-
-433.121.1
-
-32
-
 3
 
 Die Eltern melden Schülerinnen und Schüler, die einen FMS-Bildungsgang
-besuchen wollen, auf dem entsprechenden Formular bei der Schulleitung der
-abgebenden Schule an,
-a
-b
-
-im deutschsprachigen Kantonsteil bis Anfang Dezember und
-im französischsprachigen Kantonsteil bis Ende Januar.
-
+besuchen wollen, auf dem entsprechenden Formular bis Anfang Dezember bei
+der Schulleitung der abgebenden Schule an. *
 Art. 75
 Empfehlungsverfahren im deutschsprachigen Kantonsteil
 1
 Die Aufnahme aufgrund einer Empfehlung für den Besuch eines FMS-Bildungsgangs erfolgt gestützt auf die Beurteilung
-a*
-
-der fachlichen Kompetenzen in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Gesellschaft,
+a * der fachlichen Kompetenzen in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Gesellschaft,
 b * der methodischen und personalen Kompetenzen in den Fächern Deutsch
 und Mathematik und
 c
@@ -1592,6 +1643,11 @@ Berufsfeldern im Rahmen des Berufswahlprozesses.
 3
 Im Übrigen gelten die Bestimmungen für das Empfehlungsverfahren für den
 Besuch des gymnasialen Bildungsgangs sinngemäss (Anhang 2).
+
+433.121.1
+
+34
+
 4
 
 Die zuständige Behörde der abgebenden öffentlichen Schule eröffnet den Eltern am Ende des ersten Semesters des dritten Jahrs der Sekundarstufe I die
@@ -1611,15 +1667,10 @@ Beurteilung und prüfungsfreie Aufnahme im französischsprachigen Kantonsteil
 1
 Die Beurteilung erfolgt auf Sekundarschulniveau (section moderne [section m]
 oder section préparant aux écoles de maturité [section p]) in den Fächern Französisch, Deutsch und Mathematik.
-
-33
-
-433.121.1
-
 2
 
-Schülerinnen und Schüler werden aufgrund der Beurteilung prüfungsfrei aufgenommen, wenn sie im Zeugnis am Ende des ersten Semesters des dritten
-Jahrs der Sekundarstufe I ohne ungenügende Note in den entsprechenden Fächern folgende Punktzahl erreichen:
+Schülerinnen und Schüler werden prüfungsfrei aufgenommen, wenn sie in der
+Beurteilung am Ende des ersten Semesters des dritten Jahrs der Sekundarstufe I ohne ungenügende Note in den entsprechenden Fächern folgende Punktzahl erreichen: *
 a
 b
 c
@@ -1644,6 +1695,11 @@ Die zuständige Behörde der abgebenden öffentlichen Schule fällt den Entschei
 
 Erfolgt keine prüfungsfreie Aufnahme, können die Eltern die Schülerin oder
 den Schüler bis Mitte Februar bei der zuständigen Fachmittelschule zur Aufnahmeprüfung anmelden.
+
+35
+
+433.121.1
+
 Art. 77
 Definitive Aufnahme im französischsprachigen Kantonsteil
 1
@@ -1667,14 +1723,11 @@ Aufnahme gestützt auf das Ergebnis der Aufnahmeprüfung.
 
 Sie eröffnet den Eltern den Aufnahmeentscheid durch Verfügung.
 
-433.121.1
-
-34
-
 Art. 79
 Zulassungsbeschränkung
 1
-Im Falle von Zulassungsbeschränkungen zum FMS-Bildungsgang gemäss Artikel 21 Absatz 2 MiSV erhalten Kandidatinnen und Kandidaten mit positivem
+Im Falle von Zulassungsbeschränkungen zum FMS-Bildungsgang gemäss
+Artikel 21 Absatz 2 MiSV erhalten Kandidatinnen und Kandidaten mit positivem
 Empfehlungsentscheid bei der Aufnahmeprüfung eine Gutschrift von einem
 Punkt.
 2
@@ -1695,6 +1748,11 @@ Schülerinnen und Schüler, die im französischprachigen Kantonsteil mit einer
 Probezeit in den FMS-Bildungsgang aufgenommen wurden, werden nach der
 Hälfte des ersten Semesters über den Stand der Leistungen orientiert. Schülerinnen und Schüler, deren Gesamtleistung am Ende der Probezeit ungenügend
 ist, müssen aus dem Bildungsgang austreten.
+
+433.121.1
+
+36
+
 4
 
 Die Schulleitung kann in begründeten Fällen auf Gesuch hin die Probezeit auf
@@ -1710,10 +1768,6 @@ Aufnahmeprüfung.
 2
 
 Die Eltern melden Schülerinnen und Schüler bis Mitte Februar auf dem entsprechenden Formular bei der zuständigen Fachmittelschule zur Aufnahmeprüfung an.
-
-35
-
-433.121.1
 
 3.1.1.2 Aufnahmen auf den Beginn des zweiten Jahrs des FMSBildungsgangs
 Art. 82
@@ -1736,68 +1790,60 @@ Ordentliche FMS-Bildungsgänge
 1
 Die Zeugnisnoten folgender Fächer und Teilfächer sind für die Festlegung der
 Gesamtleistung in der jeweiligen Beurteilungsperiode massgebend: *
-a*
+a * «erste Landessprache»,
+
+37
+
+433.121.1
+
 b*
 c*
 d*
 e*
-f*
-g*
-h*
-i*
-j*
 
-«erste Landessprache»,
 «zweite Landessprache»,
 «dritte Sprache»,
 «Mathematik»,
 «Naturwissenschaften» bestehend aus den Teilfächern «Biologie», «Chemie» sowie «Physik»,
-«Geistes- und Sozialwissenschaften» bestehend aus den Teilfächern
+f * «Geistes- und Sozialwissenschaften» bestehend aus den Teilfächern
 «Geschichte und Politik», «Geografie», «Wirtschaft und Recht» sowie
 «Philosophie»,
-«Psychologie»,
-«musische Fächer» bestehend aus den Teilfächern «Bildnerisches Gestalten» sowie «Musik»,
-«Sport und Gesundheitsförderung»,
-«Berufsfeldeinblicke» bestehend aus den Teilfächern «Humanbiologie»,
+g * «Psychologie»,
+h * «musische Fächer» bestehend aus den Teilfächern «Bildnerisches Gestalten» sowie «Musik»,
+i * «Sport und Gesundheitsförderung»,
+j * «Berufsfeldeinblicke» bestehend aus den Teilfächern «Humanbiologie»,
 «Pädagogik/Entwicklungspsychologie» sowie «Soziologie».
-
-433.121.1
-
-36
-
 2
-
 Im dritten Jahr des FMS-Bildungsgangs sind im Berufsfeld Gesundheit zusätzlich die Zeugnisnoten der folgenden Fächer und Teilfächer massgebend: *
-a*
-b*
-
-«Humanbiologie»,
-«Chemie und Physik» bestehend aus den Teilfächern «Chemie» sowie
+a * «Humanbiologie»,
+b * «Chemie und Physik» bestehend aus den Teilfächern «Chemie» sowie
 «Physik»,
 c * «Mensch und Gesellschaft» bestehend aus den Teilfächern «Philosophie», «Wirtschaft und Recht» sowie «Psychologie».
 3
 Im dritten Jahr des FMS-Bildungsgangs sind im Berufsfeld Soziale Arbeit zusätzlich die Zeugnisnoten der folgenden Fächer und Teilfächer massgebend: *
-a*
-b*
-
-«Soziologie»,
-«Gesellschaft und Wirtschaft» bestehend aus den Teilfächern «Geschichte und Politik» sowie «Wirtschaft und Recht»,
+a * «Soziologie»,
+b * «Gesellschaft und Wirtschaft» bestehend aus den Teilfächern «Geschichte und Politik» sowie «Wirtschaft und Recht»,
 c * «Mensch und Gesellschaft» bestehend aus den Teilfächern «Psychologie», «Pädagogik/Entwicklungspsychologie» sowie «Philosophie».
 3a
 Im dritten Jahr des FMS-Bildungsgangs sind im Berufsfeld Pädagogik zusätzlich die Zeugnisnoten der folgenden Fächer und Teilfächer massgebend: *
 a
+b
+c
 
 «Psychologie» bestehend aus den Teilfächern «Psychologie» sowie «Pädagogik/Entwicklungspsychologie»,
-b
-«Musik und Bildnerisches Gestalten» bestehend aus den Teilfächern «Musik» sowie «Bildnerisches Gestalten»,
-c
+«Musik und Bildnerisches Gestalten» bestehend aus den Teilfächern
+«Musik» sowie «Bildnerisches Gestalten»,
 «Naturwissenschaften und Geografie» bestehend aus den Teilfächern
 «Naturwissenschaften (Chemie/Physik)» sowie «Geografie».
-4
-Die Gesamtleistung ist genügend, wenn *
-a*
 
-der Durchschnitt der Zeugnisnoten der massgebenden Fächer mindestens 4,0 beträgt,
+433.121.1
+4
+
+38
+
+Die Gesamtleistung ist genügend, wenn *
+
+a * der Durchschnitt der Zeugnisnoten der massgebenden Fächer mindestens 4,0 beträgt,
 b * von den Zeugnisnoten der massgebenden Fächer die Summe der Notenabweichungen von 4 nach unten nicht grösser als 2 ist und
 c * in den massgebenden Fächern, bzw. wenn ein Fach aus mehreren Teilfächern besteht, in den Teilfächern nicht mehr als drei Noten unter 4 auftreten.
 5
@@ -1807,11 +1853,6 @@ Art. 84a * Berufsfeldwahl für das letzte Jahr des FMS-Bildungsganges
 Die Schülerinnen und Schüler wählen bis Mitte Februar des zweiten Jahrs
 des FMS-Bildungsgangs ihr Berufsfeld für das letzte Schuljahr. Vorbehalten
 bleibt Absatz 2.
-
-37
-
-433.121.1
-
 2
 
 Die Schulleitung kann bis spätestens auf Beginn des letzten Ausbildungsjahrs
@@ -1839,6 +1880,11 @@ FMS-Bildungsgang richtet sich sinngemäss nach Artikel 53 bis 55.
 3
 
 Es müssen bei einer Verlängerung der Ausbildung auf mehr als drei Schuljahre zur Förderung besonderer Begabungen nicht in jedem Schuljahr in allen gemäss Lektionentafel vorgesehenen Fächern Zeugnisnoten gesetzt werden.
+
+39
+
+433.121.1
+
 4
 
 Die detaillierten Promotionsbestimmungen sind vorgängig in einer Vereinbarung zwischen der Schülerin oder dem Schüler bzw. den Eltern und der Schulleitung schriftlich festzuhalten.
@@ -1857,11 +1903,6 @@ der schriftlichen Arbeit und ihrer Präsentation gesetzt.
 
 Die Schulleitung eröffnet den Kandidatinnen und Kandidaten die Note der
 Selbstständigen Arbeit spätestens sechs Wochen vor Beginn der FMS-Ausweisprüfungen durch Verfügung. *
-
-433.121.1
-
-38
-
 3
 
 An Mittelschulen privater Anbieter mit anerkanntem Fachmittelschulabschluss
@@ -1893,6 +1934,11 @@ die obligatorischen Praktika abgeschlossen hat und
 die Prüfungsgebühr bezahlt hat.
 2
 Über die Prüfungszulassung entscheidet die Schulleitung.
+
+433.121.1
+
+40
+
 Art. 89
 
 Wiederholung des letzten Schuljahrs und der FMS-Ausweisprüfungen *
@@ -1902,25 +1948,18 @@ anderen Schule direkt anschliessend wiederholen. Vorbehalten bleibt Artikel
 84b. *
 2
 
-a
-
 Sie werden zur Prüfungswiederholung zugelassen, wenn sie
+
+a
 
 den Unterricht des letzten Schuljahrs an der betreffenden Schule wiederholt und dafür ein vollständiges Zeugnis erhalten haben,
 b
-auf Weisung der Schulleitung eine neue selbstständige Arbeit geschrieben
-und präsentiert oder die erste Arbeit in wesentlichen Bereichen erweitert
-und wiederum präsentiert haben und
+auf Weisung der Schulleitung eine neue selbstständige Arbeit geschrieben und präsentiert oder die erste Arbeit in wesentlichen Bereichen erweitert und wiederum präsentiert haben und
 c
 die Prüfungsgebühr bezahlt haben.
 3
 Über die Prüfungszulassung entscheidet die Schulleitung der Schule, an der
 das Schuljahr wiederholt wurde.
-
-39
-
-433.121.1
-
 4
 
 Wer zweimal eine schweizerisch anerkannte FMS-Ausweisprüfung im gleichen Berufsfeld nicht bestanden hat, wird zu keiner weiteren kantonal anerkannten FMS-Ausweisprüfung im gleichen Berufsfeld zugelassen. *
@@ -1945,13 +1984,18 @@ Einerseits ist die Fähigkeit zu logischem, analogem sowie vernetztem Denken, an
 
 Die FMS-Ausweisprüfungen erstrecken sich auf das Unterrichtspensum der
 gesamten FMS-Ausbildung. *
+
+41
 4
+
+433.121.1
 
 …*
 
 Art. 91a * Bereiche der Fachmittelschulausweisfächer
 1
-Fachmittelschulausweisfächer umfassen Fächer und Teilfächer im Bereich Allgemeinbildung und berufsfeldspezifische Fächer.
+Fachmittelschulausweisfächer umfassen Fächer und Teilfächer im Bereich
+Allgemeinbildung und berufsfeldspezifische Fächer.
 Art. 92
 Fachmittelschulausweisfächer
 1
@@ -1962,6 +2006,7 @@ c*
 d*
 e*
 f*
+g*
 
 erste Landessprache,
 zweite Landessprache,
@@ -1969,13 +2014,6 @@ dritte Sprache,
 Mathematik,
 Biologie,
 Geschichte und Politik,
-
-433.121.1
-
-40
-
-g*
-
 musische Fächer und Sport für den FMS-Ausweis in den Berufsfeldern
 Gesundheit und Soziale Arbeit bzw. Sport und Gesundheitsförderung für
 den FMS-Ausweis im Berufsfeld Pädagogik.
@@ -2003,6 +2041,11 @@ Musik und Bildnerisches Gestalten,
 Naturwissenschaften und Geografie.
 4
 Für jedes FMS-Ausweisfach und für die selbstständige Arbeit wird eine Fachmittelschulausweisnote (FMS-Ausweisnote) ermittelt.
+
+433.121.1
+
+42
+
 Art. 93
 Prüfungsfächer, Prüfungsart und Prüfungsdauer
 1
@@ -2019,11 +2062,6 @@ Für jedes FMS-Ausweisfach wird eine Erfahrungsnote ermittelt. *
 
 Die Erfahrungsnote ist das ungerundete arithmetische Mittel aller zum FMSAusweisfach gehörenden Zeugnisnoten des letzten Schuljahrs, in welchem das
 Fach unterrichtet worden ist. *
-
-41
-
-433.121.1
-
 1b
 
 Werden Semesterzeugnisse von Mittelschulen privater Anbieter mit anerkanntem Fachmittelschulabschluss ausgestellt, so wird zuerst pro für das
@@ -2049,6 +2087,11 @@ verfügte Note.
 
 Die FMS-Ausweisnote in den übrigen FMS-Ausweisfächern ist die auf eine
 ganze oder halbe Zahl gerundete Erfahrungsnote. X,25 und X,75 werden aufgerundet. *
+
+43
+
+433.121.1
+
 Art. 96
 Bestehensnorm
 1
@@ -2067,15 +2110,6 @@ Fachmittelschulausweis *
 1
 Die Schule stellt den Fachmittelschulausweis gemäss Artikel 22 des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 vom 25. Oktober 2018 über die Anerkennung der Abschlüsse von Fachmittelschulen1) aus. *
-
-1)
-
-BSG 439.181.1
-
-433.121.1
-
-42
-
 2
 
 Der Fachmittelschulausweis enthält bei Schülerinnen und Schülern mit einer
@@ -2088,10 +2122,9 @@ dem Bildungs- und Kulturdirektor, von der Präsidentin oder dem Präsidenten
 der KPFMS sowie dem für die Fachmittelschulbildungsgänge verantwortlichen
 Schulleitungsmitglied unterschrieben. *
 Art. 98
-Duplikate
+Nachträglich erneut ausgestellte Ausweise *
 1
-Abhandengekommene Fachmittelschulausweise werden durch ein Duplikat
-mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung Mittelschulen ersetzt.
+Müssen Fachmittelschulausweise nachträglich erneut ausgestellt werden, bestätigt die Vorsteherin oder der Vorsteher der Abteilung Mittelschulen die Richtigkeit des neu ausgestellten Dokuments. *
 
 3.2 Fachmaturitätsbildungsgang
 3.2.1 Aufbau der Bildungsgänge *
@@ -2100,11 +2133,19 @@ Art. 98a *
 Die Fachmaturitätsbildungsgänge Gesundheit und Soziale Arbeit setzen sich
 zusammen aus einführenden und begleitenden Unterrichtseinheiten, dem
 Praktikum im Berufsfeld, der schriftlichen Fachmaturitätsarbeit und den Fachmaturitätsprüfungen.
+
+1)
+
+BSG 439.181.1
+
+433.121.1
+
+44
+
 2
 
 Der Fachmaturitätsbildungsgang Pädagogik setzt sich zusammen aus dem
-Praktikum, der Fachmaturitätsarbeit, dem schulischen Teil von einem Semester
-und den Fachmaturitätsprüfungen.
+Praktikum, der Fachmaturitätsarbeit, dem schulischen Teil von einem Semester und den Fachmaturitätsprüfungen.
 
 3.2.1a Aufnahmen *
 Art. 99
@@ -2118,23 +2159,17 @@ Fachmittelschule kann in begründeten Fällen abweichende Termine festlegen.
 Die Fachmaturitätsbildungsgänge werden in der Regel an der Fachmittelschule absolviert, an welcher der Fachmittelschulausweis erworben wurde. *
 1b
 
-a
-b
-
 Sie können an einer anderen Fachmittelschule absolviert werden, wenn *
+
+a
+
 das gewünschte Berufsfeld nicht an der Schule angeboten wird, an welcher der Fachmittelschulausweis erworben wurde,
+b
 es keine freien Plätze im Bildungsgang gibt oder
-
-43
-
-433.121.1
-
 c
-
 wichtige Gründe vorliegen.
-Die Aufnahme erfolgt in der Regel unmittelbar nach dem Erwerb des Fachmittelschulausweises. *
 1c
-
+Die Aufnahme erfolgt in der Regel unmittelbar nach dem Erwerb des Fachmittelschulausweises. *
 1d
 
 In begründeten Fällen kann eine Aufnahme in den Fachmaturitätsbildungsgang bis spätestens drei Jahre nach Erwerb des Fachmittelschulausweises erfolgen. *
@@ -2153,12 +2188,18 @@ Art. 99a * Aufnahmebedingungen
 1
 Die Aufnahme in den Fachmaturitätsbildungsgang erfolgt unter der Voraussetzung, dass
 a
+b
 
 ein Fachmittelschulausweis im entsprechenden Berufsfeld vorliegt, vorbehalten bleibt Artikel 99b,
-b
 bis spätestens zu Beginn des Bildungsgangs ein Vertrag für den Besuch
 eines genehmigten Praktikums vorliegt und
+
+45
+
+433.121.1
+
 c
+
 für den Fachmaturitätsbildungsgang Pädagogik ein vierwöchiges Arbeitswelterfahrungspraktikum in der zweiten Landessprache gemäss Lehrplan
 absolviert wurde.
 2
@@ -2174,21 +2215,16 @@ Liegt kein Fachmittelschulausweis im entsprechenden Berufsfeld vor, müssen
 für die Aufnahme in den Fachmaturitätsbildungsgang die Kompensationsleistungen erfolgreich absolviert worden sein.
 2
 
-a
-b
-
 Die Kompensationsleistungen bestehen aus
+
+a
+
 dem Besuch des Unterrichts der entsprechenden berufsfeldspezifischen
 Fächer und
+b
 der Absolvierung der FMS-Ausweisprüfungen in den entsprechenden
 berufsfeldspezifischen FMS-Ausweisfächern.
-
-433.121.1
-
-44
-
 3
-
 Die Kompensationsleistungen gelten als erfolgreich absolviert, wenn der ungerundete Durchschnitt der gemäss Artikel 94 und 95 errechneten Noten der
 berufsfeldspezifischen FMS-Ausweisfächer mindestens 4,0 beträgt.
 4
@@ -2213,6 +2249,11 @@ betreuenden Personen sicherstellen. *
 2a
 
 Im Berufsfeld Gesundheit kann das Praktikum mit vergleichbarer Dauer innerhalb einer entsprechenden tertiären Ausbildung absolviert werden. *
+
+433.121.1
+
+46
+
 3
 
 Über die Genehmigung des Praktikums entscheidet die Schulleitung der
@@ -2233,10 +2274,6 @@ gemäss Praktikumsvertrag absolviert wurde.
 
 Wird das Praktikum nicht gemäss Praktikumsvertrag absolviert, muss der
 Fachmaturitätsbildungsgang neu aufgenommen werden. Vorbehalten bleibt Artikel 99 Absatz 7.
-
-45
-
-433.121.1
 
 3.2.3 Bewertung während des Fachmaturitätsbildungsgangs
 Art. 101
@@ -2265,6 +2302,11 @@ Die Leistungen im Praktikum werden in Abweichung zu Artikel 2 mit ganzzahligen N
 
 Die Bewertung des Praktikumsanbieters wird durch die Fachmittelschule
 durch Verfügung eröffnet.
+
+47
+
+433.121.1
+
 Art. 103
 Bewertung der schriftlichen Fachmaturitätsarbeit - Allgemeines
 1
@@ -2285,10 +2327,6 @@ höchstens mit der Note 4 bewertet werden.
 
 …*
 
-433.121.1
-
-46
-
 Art. 104
 Bewertung der Fachmaturitätsarbeit für das Berufsfeld Pädagogik
 1
@@ -2302,6 +2340,10 @@ gewichtet wird.
 
 Die Gesamtnote für die Fachmaturitätsarbeit wird durch die Fachmittelschule
 durch Verfügung eröffnet.
+4
+
+An Mittelschulen privater Anbieter mit anerkanntem Fachmaturitätsabschluss
+legt die Schulleitung die Gesamtnote für die Fachmaturitätsarbeit durch Verfügung fest. *
 Art. 105
 
 Bewertung der schriftlichen Fachmaturitätsarbeit für die Berufsfelder Gesundheit oder Soziale Arbeit
@@ -2313,10 +2355,20 @@ Praktikum im Berufsfeld absolviert hat.
 
 Die Bewertung der schriftlichen Fachmaturitätsarbeit erfolgt durch die betreuende Lehrkraft der Fachmittelschule und eine Expertin oder einen Experten
 aus dem betreffenden Berufsfeld. *
+
+433.121.1
+
+48
+
 3
 
 Die Schulleitung eröffnet die Bewertung der schriftlichen Fachmaturitätsarbeit
 durch Verfügung. *
+4
+
+An Mittelschulen privater Anbieter mit anerkanntem Fachmaturitätsabschluss
+legt die Schulleitung die Bewertung der schriftlichen Fachmaturitätsarbeit durch
+Verfügung fest. *
 
 3.2.4 Fachmaturitätsprüfungen
 Art. 106
@@ -2333,26 +2385,14 @@ Zulassung
 1
 Die Kandidatin oder der Kandidat für eine Fachmaturität Gesundheit oder
 Soziale Arbeit wird zu den Fachmaturitätsprüfungen zugelassen, wenn *
-a*
-b*
-c*
-
-die einführenden oder begleitenden Unterrichtseinheiten besucht wurden,
-das Praktikum und die schriftliche Fachmaturitätsarbeit mindestens als
+a * die einführenden oder begleitenden Unterrichtseinheiten besucht wurden,
+b * das Praktikum und die schriftliche Fachmaturitätsarbeit mindestens als
 genügend bewertet wurden und
-die Prüfungsgebühr entrichtet wurde.
-
-47
-
-433.121.1
-
+c * die Prüfungsgebühr entrichtet wurde.
 2
-
 Die Kandidatin oder der Kandidat wird zu den Fachmaturitätsprüfungen für
 die Fachmaturität Pädagogik zugelassen, wenn *
-a*
-
-das pädagogische Praktikum von sechs Wochen als absolviert bestätigt
+a * das pädagogische Praktikum von sechs Wochen als absolviert bestätigt
 wurde,
 b * in jedem Prüfungs- und Teilfach sowie im Intensivkurs im Kunstfach eine
 Präsenzzeit pro Fach von je mindestens 90 Prozent erreicht wurde,
@@ -2370,9 +2410,15 @@ Art. 108
 Wiederholung der Fachmaturitätsprüfungen
 1
 Kandidatinnen und Kandidaten, die die Fachmaturitätsprüfungen nicht bestanden haben, können direkt anschliessend wieder in den Fachmaturitätsbildungsgang eintreten. Vorbehalten bleibt Artikel 99 Absatz 7. *
+
+49
+
+433.121.1
+
 2
 
-Sie können die Fachmaturitätsprüfungen im gleichen Berufsfeld einmal wiederholen; dies gilt auch, wenn von Artikel 110 Absatz 4 Gebrauch gemacht wurde. *
+Sie können die Fachmaturitätsprüfungen im gleichen Berufsfeld einmal wiederholen; dies gilt auch, wenn von Artikel 110 Absatz 4 Gebrauch gemacht
+wurde. *
 3
 
 Bei einem erneuten Eintritt in einen Fachmaturitätsbildungsgang sind sämtliche Voraussetzungen für die Aufnahme in den Bildungsgang und die Zulassung zu den Fachmaturitätsprüfungen vollständig zu erfüllen. *
@@ -2398,11 +2444,6 @@ Minuten. *
 
 Die Fachmaturitätsprüfungen werden von einer Lehrkraft und einer Expertin
 oder einem Experten gemeinsam abgenommen. *
-
-433.121.1
-
-48
-
 3
 
 Bewertet werden insbesondere die Klarheit der Präsentation und die Darstellung der Zusammenhänge und Problemfelder sowie die überzeugende Argumentation im Prüfungsgespräch.
@@ -2418,11 +2459,15 @@ Die Prüfungsfächer, die Prüfungsart und die Prüfungsdauer finden sich in Anh
 2
 
 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet.
+
+433.121.1
 3
 
 a
 b
 c
+
+50
 
 Die Fachmaturitätsprüfungen sind bestanden, wenn
 der Durchschnitt aller fünf Noten der Prüfungsfächer und der Fachmaturitätsarbeit mindestens 4 beträgt,
@@ -2444,24 +2489,23 @@ Das Fachmaturitätszeugnis enthält bei Schülerinnen und Schülern mit einer
 Sonderregelung gemäss Artikel 11 Absatz 1 Buchstabe a eine entsprechende
 Bemerkung. *
 4
-5
 
 …*
+
+5
 
 Fachmaturitätszeugnisse werden von der Bildungs- und Kulturdirektorin oder
 dem Bildungs- und Kulturdirektor, von der Präsidentin oder dem Präsidenten
 der KPFMS sowie dem für die Fachmittelschulbildungsgänge verantwortlichen
 Schulleitungsmitglied unterschrieben. *
+Art. 113
+Nachträglich erneut ausgestellte Zeugnisse *
+1
+Müssen Fachmaturitätszeugnisse nachträglich erneut ausgestellt werden, bestätigt die Vorsteherin oder der Vorsteher der Abteilung Mittelschulen die Richtigkeit des neu ausgestellten Dokuments. *
 
-49
+51
 
 433.121.1
-
-Art. 113
-Duplikate
-1
-Abhandengekommene Fachmaturitätszeugnisse werden durch ein Duplikat
-mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung Mittelschulen ersetzt. *
 
 4 Weitere allgemeinbildende Bildungsgänge mit anerkannten
 Abschlüssen der Sekundarstufe II und spezielle Bildungsgänge,
@@ -2490,15 +2534,6 @@ Lehrplan
 Der Unterricht des Vorbereitungskurses auf die Ergänzungsprüfung richtet
 sich nach den Vorgaben zu den Prüfungsbereichen der Richtlinien der Schweizerischen Maturitätskommission gemäss der eidgenössischen Verordnung vom
 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen1).
-
-1)
-
-SR 413.14
-
-433.121.1
-
-50
-
 Art. 117
 Zulassung zur Ergänzungsprüfung
 1
@@ -2506,9 +2541,16 @@ Zur Ergänzungsprüfung an der betreffenden Schule wird zugelassen, wer
 a
 b
 
+1)
+
 den Unterricht regelmässig besucht und
 die im Rahmen des Unterrichts verlangten Arbeiten vollständig erledigt
 hat.
+SR 413.14
+
+433.121.1
+
+52
 
 Art. 118
 Ergänzungsprüfung
@@ -2533,15 +2575,10 @@ Die Schulleitung stellt den Ausweis über die Ergänzungsprüfung gemäss Artike
 Dieser Ausweis wird von der Präsidentin oder dem Präsidenten der KMK sowie von dem Schulleitungsmitglied, das die Schule gegen aussen vertritt, als
 Rektorin oder Rektor unterschrieben
 Art. 120
-Duplikate
+Nachträglich erneut ausgestellte Ausweise *
 1
-Abhandengekommene Ausweise über die Ergänzungsprüfung werden durch
-ein Duplikat mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung
-Mittelschulen ersetzt.
-
-51
-
-433.121.1
+Werden Fachmaturitätszeugnisse nachträglich erneut ausgestellt, erfolgt dies
+mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung Mittelschulen. *
 
 4.2 Vorbereitungskurse auf den Eintritt in bestimmte
 Hochschulstudiengänge
@@ -2555,6 +2592,11 @@ abgeklärt, ob das entsprechende Potenzial für ein Hochschulstudium vorhanden i
 Zur Aufnahmeprüfung wird zugelassen, wer mit einer Hausarbeit zu einem
 vorgegebenen Thema eine genügende Bewertung erzielt und über einen zum
 Hochschulstudium berechtigenden allgemeinbildenden Abschluss der Sekundarstufe II verfügt.
+
+53
+
+433.121.1
+
 3
 
 In der Aufnahmeprüfung wird durch das Lösen von gestalterischen Aufgaben
@@ -2589,17 +2631,16 @@ Unterrichtsfreie Schulhalbtage
 Die Schulleitung kann höchstens vier unterrichtsfreie Schulhalbtage pro
 Schuljahr bestimmen, um in besonderen Fällen schulorganisatorisch sinnvolle
 Lösungen zu treffen. Der Bildungserfolg darf dadurch nicht gefährdet werden.
-
-433.121.1
-
-52
-
 Art. 126
 Umteilungen von Schülerinnen und Schülern
 1
 Liegen für einen Schulungsort mehr Anmeldungen vor, als Plätze verfügbar
 sind, so werden in erster Linie die Erreichbarkeit der Schulen sowie wichtige
 persönliche Gründe als Entscheidungsgrundlage für die Umteilung hinzugezogen.
+
+433.121.1
+
+54
 
 5.2 Stützmassnahmen
 Art. 127
@@ -2616,9 +2657,7 @@ Sofern individuelle Lernziele verfügt worden sind, die bis zur Abschlussprüfun
 und Schüler rechtzeitig auf die Möglichkeit eines Gesuchs um Sonderregelungen für die Abschlussprüfung gemäss Artikel 11 hin.
 4
 
-Die Abteilung Mittelschulen kann auf Antrag der Schulleitung pro Schülerin
-oder Schüler für die Erst- oder Zweitsprache höchstens je 40 Stützlektionen
-bewilligen. *
+Die Abteilung Mittelschulen kann auf Antrag der Schulleitung für die Förderung der Kompetenzen in der Erst- und Zweitsprache Stützlektionen bewilligen. *
 Art. 128
 Integration von Schülerinnen und Schülern mit einer Behinderung
 1
@@ -2630,15 +2669,14 @@ Anmeldung einzureichen. *
 Die Schulleitung kann nach Anhören der Lehrkräfte für Leistungsüberprüfungen während des Bildungsgangs Massnahmen zum Ausgleich von Benachteiligungen bewilligen. Insbesondere kann sie besondere Hilfsmittel erlauben sowie die Prüfungsorganisation und die Prüfungsdauer anpassen. Sie kann auch
 die Dauer des Bildungsgangs individuell verlängern. Diese Sonderregelungen
 werden schriftlich festgehalten.
-
-53
-
-433.121.1
-
 3
 
 Die Schulleitung weist die betroffenen Schülerinnen und Schüler rechtzeitig
 auf die Möglichkeit eines Gesuchs um Sonderregelungen für die Abschlussprüfung gemäss Artikel 11 hin.
+
+55
+
+433.121.1
 
 5.3 Absenzen und Dispensationen
 Art. 129
@@ -2687,19 +2725,19 @@ c
 d
 
 Sie gelten insbesondere bei Fehlen aus folgenden Gründen als entschuldigt:
+
 Krankheit,
 Unfall,
 Arzt- oder Zahnarztbesuch,
 Todesfall in der Familie.
+4
+In strittigen Fällen entscheidet die Schulleitung. Diese kann Arztzeugnisse
+oder andere Bestätigungen einfordern.
 
 433.121.1
 
-54
+56
 
-4
-
-In strittigen Fällen entscheidet die Schulleitung. Diese kann Arztzeugnisse
-oder andere Bestätigungen einfordern.
 5
 
 Häufen sich bei unmündigen Schülerinnen und Schülern Absenzen oder Verspätungen, nimmt die Klassenlehrkraft mit den Eltern Rücksprache.
@@ -2758,7 +2796,7 @@ Folgen bei unentschuldigten und nicht begründeten Absenzen
 1
 Sind Absenzen nicht gemäss Artikel 131 begründet oder werden sie der Klassenlehrkraft nicht ordnungsgemäss gemeldet, gelten sie als unentschuldigt.
 
-55
+57
 
 433.121.1
 
@@ -2810,7 +2848,7 @@ BSG 433.12
 
 433.121.1
 
-56
+58
 
 Art. 136
 Prüfungskommissionen
@@ -2823,7 +2861,8 @@ eine Entschädigung von 3000 Franken für die Betreuung der gymnasialen Maturit�
 Der Präsidentin oder dem Präsidenten der KPFMS werden die Taggelder und
 Spesen nach der Verordnung über die Taggelder und Reiseentschädigungen
 der Mitglieder staatlicher Kommissionen sowie pro Jahr eine Entschädigung
-von insgesamt 2200 Franken für die Betreuung der FMS-Ausweis- und Fachmaturitätsprüfungen ausgerichtet.
+von insgesamt 2200 Franken für die Betreuung der FMS-Ausweisprüfungen
+sowie von 900 Franken für die Betreuung der Fachmaturitätsprüfungen ausgerichtet. *
 3
 
 Der Hauptexpertin oder dem Hauptexperten für die Fachmaturitätsprüfungen
@@ -2850,19 +2889,20 @@ für mehr als 1800 zu Prüfende: 3000 Franken.
 5
 Die Entschädigung weiterer Mitglieder der Prüfungskommissionen richtet sich
 nach der Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen.
+
+2)
+
+BSG 152.256
+
+59
+
+433.121.1
+
 Art. 137
 Expertinnen und Experten
 1
 Die Entschädigung der von der Prüfungskommission eingesetzten Expertinnen und Experten beträgt pro Kandidatin oder Kandidat 14 Franken für eine
 zweistündige Prüfung, 20 Franken für eine dreistündige Prüfung und 26 Franken für eine vierstündige Prüfung. Es wird mindestens der Betrag für acht Prüfungen ausgerichtet. *
-2)
-
-BSG 152.256
-
-57
-
-433.121.1
-
 2
 
 Die Entschädigung der Expertinnen und Experten beträgt für alle mündlich
@@ -2870,7 +2910,9 @@ geprüften Fächer pro Kandidatin oder Kandidaten 18 Franken, wobei pro Prüfung
 Pro Schule wird mindestens die Entschädigung für acht Prüfungen ausgerichtet.
 3
 
-Die Entschädigung der Expertinnen und Experten für die Korrektur der Fachmaturitätsarbeit und die Teilnahme an der Fachmaturitätsprüfung in den Berufsfeldern Gesundheit oder Soziale Arbeit beträgt pauschal 250 Franken pro Kandidatin oder Kandidaten.
+Die Entschädigung der Expertinnen und Experten für die Korrektur der Fachmaturitätsarbeit und die Teilnahme an der Fachmaturitätsprüfung in den
+Berufsfeldern Gesundheit oder Soziale Arbeit beträgt pauschal 250 Franken
+pro Kandidatin oder Kandidaten.
 3a
 
 Die Entschädigung der Expertinnen und Experten für die Korrektur einer gemäss Artikel 103 Absatz 3 nachgebesserten Fachmaturitätsarbeit oder die wiederholte Teilnahme an der Fachmaturitätsprüfung gemäss Artikel 110 Absatz 4
@@ -2892,17 +2934,17 @@ eine Entschädigung von 300 Franken ausgerichtet. *
 
 Für deutlich über die normale Beanspruchung hinausgehende Experten- oder
 Hauptexpertentätigkeiten, insbesondere im Zusammenhang mit Beschwerdeverfahren, kann durch die Präsidentin oder den Präsidenten der Prüfungskommission bzw. durch die Hauptexpertin oder den Hauptexperten eine Entschädigung von 30 Franken pro Stunde ausgerichtet werden.
+
+433.121.1
+
+60
+
 Art. 139
 Entschädigung an Schweizerschulen im Ausland
 1
 Die Expertentätigkeit an Schweizerschulen im Ausland wird pauschal mit
 3000 Franken entschädigt. Diese Entschädigung umfasst Korrektur und Teilnahme an schriftlichen und mündlichen Prüfungen sowie das Verfassen eines
 Berichts zuhanden der KMK. Zusätzlich werden die effektiven Spesen vergütet.
-
-433.121.1
-
-58
-
 Art. 140
 
 Ergänzungsprüfungen Passerelle Berufsmaturität-universitäre
@@ -2939,19 +2981,15 @@ den Promotionsbestimmungen nach bisherigem Recht.
 
 Wer ein Schuljahr wiederholt oder nach einem einjährigen Urlaub wieder in
 das direkt anschliessende Jahr des gymnasialen Bildungsgangs eintritt, untersteht den Promotionsbestimmungen nach neuem Recht.
+
+61
+
+433.121.1
+
 Art. 145
 Änderung eines Erlasses
 1
 Die Direktionsverordnung vom 14. Mai 2013 über Beurteilung und Schullaufbahnentscheide in der Volksschule (DVBS)1) wird geändert:
-
-1)
-
-BSG 432.213.11
-
-59
-
-433.121.1
-
 Art. 146
 Aufhebung eines Erlasses
 1
@@ -2974,7 +3012,7 @@ b
 die Aufnahmen aus dem dritten Jahr der Sekundarstufe I auf den Beginn
 des FMS-Bildungsgangs im deutschsprachigen Kantonsteil.
 2
-Die Bestimmung zum Fach Informatik (Art. 50 Abs. 1 Bst. g1) ist wie folgt anwendbar:
+Die Bestimmung zum Fach Informatik (Art. 50 Abs. 1 Bst. g1) ist wie folgt an wendbar:
 a
 
 für das erste gymnasiale Ausbildungsjahr im deutschsprachigen Kantonsteil: ab dem 1. August 2019,
@@ -2988,10 +3026,20 @@ b
 c
 d
 
+1)
+2)
+
 für das erste gymnasiale Ausbildungsjahr im deutschsprachigen Kantonsteil: ab dem 1. August 2019,
 für das zweite gymnasiale Ausbildungsjahr: ab dem 1. August 2020,
 für das dritte gymnasiale Ausbildungsjahr: ab dem 1. August 2021,
 für das vierte gymnasiale Ausbildungsjahr: ab dem 1. August 2022.
+
+BSG 432.213.11
+BSG 433.121.1
+
+433.121.1
+
+62
 
 T2 Übergangsbestimmungen der Änderung vom 06.07.2021 *
 Art. T2-1 *
@@ -2999,61 +3047,54 @@ Art. T2-1 *
 Die neuen Bestimmungen für den FMS-Bildungsgang sind wie folgt anwendbar:
 a
 b
-2)
+c
 
 für das erste Jahr des FMS-Bildungsgangs: ab dem 1. August 2021,
 für das zweite Jahr des FMS-Bildungsgangs: ab dem 1. August 2022,
-BSG 433.121.1
-
-433.121.1
-
-60
-
-c
-
 für das dritte Jahr des FMS-Bildungsgangs: ab dem 1. August 2023.
+2
 Schülerinnen und Schüler, welche eine Fachmittelschulausweisprüfung im
 französischsprachigen Kantonsteil mit dem Berufsfeld Musik oder Gestaltung
 und Kunst am Ende des Schuljahrs 2022/2023 nicht bestehen, haben die Möglichkeit, das letzte Schuljahr direkt anschliessend noch maximal einmal nach
 den alten Bestimmungen anzutreten, wobei
-2
-
 a
+
+b
+c
+
+d
+e
 
 die Erfahrungs- und Prüfungsnoten für die FMS-Ausweisfächer erste Landessprache, zweite Landessprache, dritte Sprache, Mathematik und Lernbereich Naturwissenschaften nach den neuen Bestimmungen ermittelt
 werden,
-b
 die Erfahrungsnote für das FMS-Ausweisfach musische Aktivitäten und
 Sport aus der Zeugnisnote des Fachs «Sport und Gesundheitsförderung»
 ermittelt wird,
-c
 die Erfahrungsnote für das FMS-Ausweisfach Lernbereich Sozialwissenschaften aus dem arithmetischen Mittel der Zeugnisnoten der zu besuchenden berufsfeldspezifischen Teilfächer des Berufsfelds Pädagogik
 «Geschichte und Politik», «Geografie» und «Psychologie» ermittelt wird,
-d
 die Prüfungsnote für das FMS-Ausweisfach Lernbereich Sozialwissenschaften aus der Prüfung des Teilfaches «Psychologie» des Berufsfelds
 Pädagogik gebildet wird und
-e
 die FMS-Ausweisnote für das FMS-Ausweisfach des Berufsfeldes Musik
 respektive Gestaltung und Kunst nach Wahl entweder der FMS-Ausweisnote des Schuljahrs 2022/2023 entspricht oder die FMS-Ausweisnote gemäss den bisherigen Bestimmungen an der ECG Delémont neu gebildet
 wird.
-3
-Die übrigen Schülerinnen und Schüler, welche eine Fachmittelschulausweisprüfung am Ende des Schuljahrs 2022/2023 nicht bestehen, können das letzte
-Schuljahr direkt anschliessend zweimal nach den neuen Bestimmungen wiederholen, wobei
-a
-b
 
-die Erfahrungsnote des FMS-Ausweisfachs Geistes- und Sozialwissenschaften der FMS-Ausweisnote des Lernbereichs Sozialwissenschaften
-des Schuljahrs 2022/2023 entspricht,
-die Erfahrungsnote des FMS-Ausweisfachs Musische Fächer und Sport
-der Berufsfelder Soziale Arbeit und Gesundheit im deutschsprachigen
-Kantonsteil aus dem arithmetischen Mittel der Zeugnisnoten des gewählten Kunstfachs des Schuljahrs 2022/2023 und des Fachs Sport des Wiederholungsjahrs ermittelt wird und
-
-61
+63
 
 433.121.1
 
-c
+3
 
+Die übrigen Schülerinnen und Schüler, welche eine Fachmittelschulausweisprüfung am Ende des Schuljahrs 2022/2023 nicht bestehen, können das letzte
+Schuljahr direkt anschliessend zweimal nach den neuen Bestimmungen wiederholen, wobei
+a
+
+die Erfahrungsnote des FMS-Ausweisfachs Geistes- und Sozialwissenschaften der FMS-Ausweisnote des Lernbereichs Sozialwissenschaften
+des Schuljahrs 2022/2023 entspricht,
+b
+die Erfahrungsnote des FMS-Ausweisfachs Musische Fächer und Sport
+der Berufsfelder Soziale Arbeit und Gesundheit im deutschsprachigen
+Kantonsteil aus dem arithmetischen Mittel der Zeugnisnoten des gewählten Kunstfachs des Schuljahrs 2022/2023 und des Fachs Sport des Wiederholungsjahrs ermittelt wird und
+c
 die Erfahrungsnote im FMS-Ausweisfach Musische Fächer und Sport im
 französischsprachigen Kantonsteil aus dem arithmetischen Mittel der
 Zeugnisnoten des Fachs Musik respektive Gesang/Musik des Schuljahrs
@@ -3087,6 +3128,16 @@ aufgenommen»
 
 «Zeugnis ungenügend, Probezeit verlängert»
 
+433.121.1
+
+64
+
+Zeitpunkt
+
+Zeugnis genügend
+
+Zeugnis ungenügend
+
 Einjährige Probezeit
 
 «Zeugnis genügend, definitiv
@@ -3115,11 +3166,6 @@ holung
 2
 
 Die Zeugnisbemerkung bei unvollständigem Zeugnis lautet: «Zeugnis unvollständig, Austritt».
-
-433.121.1
-
-62
-
 3
 
 Die Bestimmungen zu den Zeugnisbemerkungen bei Bildungsgängen, die
@@ -3131,9 +3177,7 @@ deutschsprachigen Kantonsteil (Artikel 24)
 Art. A2-1 Allgemeines
 1
 Die Beurteilung der Eignung für den Besuch des ersten Jahrs des gymnasialen Bildungsgangs richtet sich nach folgenden Grundsätzen:
-a*
-
-Massgebend ist die Beurteilung der fachlichen Kompetenzen (Beurteilung
+a * Massgebend ist die Beurteilung der fachlichen Kompetenzen (Beurteilung
 des Leistungsstands) sowie der methodischen und personalen Kompetenzen in den in Artikel 24 aufgeführten Fächern.
 b * Die Beurteilung umfasst jeweils die Zeitspanne vom 1. August bis Mitte
 Januar des betreffenden Schuljahrs.
@@ -3142,23 +3186,24 @@ personalen Kompetenzen erfolgt auf den offiziellen Beurteilungsdokumenten durch 
 d * Die Beurteilung der Fachlehrkräfte in den Bereichen fachliche Kompetenzen sowie methodische und personale Kompetenzen mündet je in eine
 Empfehlung mit folgenden Stufen (ohne Zwischenstufen):
 1. Empfohlen,
+
+65
+
+433.121.1
+
 2. Nicht empfohlen.
-2
 Diese Grundsätze entbinden die Lehrkräfte nicht von der Verpflichtung, im
 Rahmen der Beurteilung den einzelnen Fall sorgfältig zu prüfen und gegebenenfalls zu begründen.
+2
+
 Art. A2-2 Empfehlung im Bereich fachliche Kompetenzen *
 1
 Massgebend für die Empfehlung sind die Anforderungen im Hinblick auf den
 gymnasialen Unterricht im entsprechenden Fach. Die Empfehlung im jeweiligen Fach ist direkt auf dem offiziellen Beurteilungsdokument festzuhalten. *
 2
 
-Für Schülerinnen und Schüler, die einen Teil der Volksschule in einer anderen
-Sprache als der Unterrichtssprache absolviert bzw. weniger als drei Jahre Unterricht in der zweiten Landessprache besucht haben, ist dies bei der Beurteilung der fachlichen Kompetenzen in der Erstsprache bzw. der zweiten Landessprache angemessen zu berücksichtigen. *
-
-63
-
-433.121.1
-
+Für Schülerinnen und Schüler, die einen Teil der Volksschule in einer anderen Sprache als der Unterrichtssprache absolviert bzw. weniger als drei Jahre
+Unterricht in der zweiten Landessprache besucht haben, ist dies bei der Beurteilung der fachlichen Kompetenzen in der Erstsprache bzw. der zweiten Landessprache angemessen zu berücksichtigen. *
 Art. A2-3
 
 Empfehlung im Bereich methodische und personale Kompetenzen *
@@ -3183,6 +3228,11 @@ Teilbewertungen «Empfohlen» nötig.
 5
 
 Die Empfehlung im jeweiligen Fach ist auf dem offiziellen Beurteilungsdokument festzuhalten. *
+
+433.121.1
+
+66
+
 Art. A2-4
 
 Ermittlung des Antrags zur Aufnahme in den gymnasialen Bildungsgang
@@ -3200,13 +3250,10 @@ A3 Anhang 3: Prüfungsverfahren für die Aufnahme in das erste
 Jahr des gymnasialen Bildungsgangs im deutschsprachigen
 Kantonsteil (Artikel 25)
 Art. A3-1
-1
 
 Prüfungsart, Prüfungsdauer
 
-433.121.1
-
-64
+1
 
 Nr.
 
@@ -3252,6 +3299,28 @@ Art. A3-2 Aufnahmebedingungen
 1
 Alle Kandidatinnen und Kandidaten werden in den vier Prüfungsfächern
 schriftlich und in Französisch je nach Ergebnis der schriftlichen Prüfung zusätzlich mündlich geprüft. *
+1)
+
+2)
+
+3)
+4)
+5)
+
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache
+seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
+schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
+Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
+in Französisch oder in Englisch geprüft werden sollen.
+Prüfung in einer Dreiergruppe während 15 Minuten; vorbehalten ist Art. A3-2.
+Prüfung von Operieren und Benennen.
+Prüfung von Erforschen und Argumentieren sowie Mathematisieren und Darstellen.
+
+67
+
+433.121.1
+
 2
 
 In Französisch wird zur mündlichen Prüfung zugelassen, wer mit den Noten in
@@ -3274,29 +3343,6 @@ mündlichen Prüfung (0,25 und 0,75 werden aufgerundet).
 4
 Wer mindestens 16 Punkte erreicht und nicht mehr als zwei Noten unter 4
 aufweist, wird in den gymnasialen Bildungsgang aufgenommen. *
-
-1)
-
-2)
-
-3)
-4)
-5)
-
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache
-seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
-schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
-Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
-in Französisch oder in Englisch geprüft werden sollen.
-Prüfung in einer Dreiergruppe während 15 Minuten; vorbehalten ist Art. A3-2.
-Prüfung von Operieren und Benennen.
-Prüfung von Erforschen und Argumentieren sowie Mathematisieren und Darstellen.
-
-65
-
-433.121.1
-
 Art. A3-3 Prüfungspensen
 1
 Die Prüfungspensen richten sich nach dem Lehrplan der Volksschule Primarstufe und Sekundarstufe I und orientieren sich an den Anforderungen des Sekundarschulniveaus. Sie werden jährlich publiziert.
@@ -3320,10 +3366,13 @@ préparant aux écoles de maturité (section p)» auf den Beginn des
 zweiten Jahrs des gymnasialen Bildungsgangs im
 französischsprachigen Kantonsteil (Artikel 35)
 Art. A4-1
+1
 
 Prüfungsart, Prüfungsdauer
 
-1
+433.121.1
+
+68
 
 Nr.
 
@@ -3354,12 +3403,43 @@ Mathematik
 
 15 Min.
 
+120 Min.
+
+2
+
+Alle Kandidatinnen und Kandidaten werden in den drei Prüfungsfächern
+schriftlich und je nach Ergebnis der schriftlichen Prüfung zusätzlich mündlich
+geprüft.
+Art. A4-2 * …
+Art. A4-3 Aufnahme- bzw. Übertrittsbedingungen
+1
+Wer in den schriftlichen Prüfungen mit den Noten in den drei Prüfungsfächern
+weniger als zehn Punkte erreicht, wird abgewiesen. Alle übrigen Kandidatinnen
+und Kandidaten werden in allen drei Prüfungsfächern zusätzlich mündlich geprüft. *
+2
+
+Aus den schriftlichen und mündlichen Prüfungen ergeben sich sechs
+Noten. Aufgenommen wird, wer mit den sechs Prüfungsnoten *
+a
+b
+c
+
+mindestens 24 Punkte und keine ungenügende Note erreicht,
+mindestens 25 Punkte und eine ungenügende Note erreicht oder
+mindestens 26 Punkte und mehr als eine ungenügende Note erreicht.
+
+Art. A4-4 Prüfungspensen
+1
+Die Prüfungspensen richten sich nach dem «Plan d'études romand». Die Anforderungen werden jährlich publiziert. *
+2
+
+Die Prüfungspensen berücksichtigen für Schülerinnen und Schüler des letzten Jahrs der Sekundarstufe I, dass die Ziele und Inhalte des Lehrplans für das
+letzte Schuljahr zum Zeitpunkt der Aufnahmeprüfung erst zur Hälfte bearbeitet
+wurden. *
 1)
 2)
 
 3)
-
-120 Min.
 
 Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
 Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
@@ -3367,44 +3447,17 @@ schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterric
 Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie in
 Deutsch oder in Englisch geprüft werden sollen.
 
+69
+
 433.121.1
-
-66
-
-2
-
-Alle Kandidatinnen und Kandidaten werden in den drei Prüfungsfächern
-schriftlich und je nach Ergebnis der schriftlichen Prüfung zusätzlich mündlich
-geprüft.
-Art. A4-2 Empfehlung
-1
-Für Schülerinnen und Schüler der «sections préparant aux écoles de maturité
-(section p)», die nicht prüfungsfrei in das zweite Jahr des gymnasialen Bildungsgangs übertreten können, kann die Schulleitung auf Antrag der Klassenlehrkraft eine Empfehlung für den weiteren Besuch des gymnasialen Bildungsgangs aussprechen, falls abgestützt auf Lernmotivation, Fähigkeiten beim Auffassen und Verstehen sowie Leistungen beim Anwenden und Übertragen angenommen werden kann, dass die Schülerin oder der Schüler die Voraussetzungen für den gymnasialen Bildungsgang mit sich bringt.
-Art. A4-3 Aufnahme- bzw. Übertrittsbedingungen
-1
-Wer in den schriftlichen Prüfungen mit den Noten in den drei Prüfungsfächern
-zuzüglich von zwei Punkten bei gesprochener Empfehlung weniger als elf
-Punkte erreicht, wird abgewiesen. Alle übrigen Kandidatinnen und Kandidaten
-werden in allen drei Prüfungsfächern zusätzlich mündlich geprüft. Aus den
-schriftlichen und mündlichen Prüfungen ergeben sich sechs Noten. Wer mit
-den sechs Prüfungsnoten zuzüglich von zwei Punkten bei gesprochener Empfehlung mindestens 26 Punkte erreicht, wird aufgenommen.
-Art. A4-4 Prüfungspensen
-1
-Die Prüfungspensen richten sich nach dem «plan d'études pour les écoles secondaires de langue française» und entsprechen den Anforderungen von Niveau A. Sie werden jährlich publiziert.
-2
-
-Die Prüfungspensen berücksichtigen, dass die Ziele und Inhalte des Lehrplans für das letzte Schuljahr der Sekundarstufe I zum Zeitpunkt der Aufnahmeprüfung erst zur Hälfte bearbeitet wurden.
 
 A5 Anhang 5: Prüfungsverfahren für die Aufnahme in das dritte
 Jahr des gymnasialen Bildungsgangs (Artikel 42)
 Art. A5-1
-1
 
 Prüfungsart, Prüfungsdauer
 
-67
-
-433.121.1
+1
 
 Nr.
 
@@ -3417,7 +3470,7 @@ Mündliche Prüfung1)
 1
 
 Erstsprache (Deutsch
-oder Französisch)2) *
+oder Französisch) 2) *
 
 120 Min.
 
@@ -3457,13 +3510,6 @@ Die Prüfungspensen richten sich im deutschsprachigen und im französischsprachi
 
 Sie umfassen den Stoff bis und mit des zweiten Jahrs des gymnasialen Bildungsgangs.
 
-A6a Anhang 6a: Prüfungsverfahren für Aufnahme und
-Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
-Bedürfnisse Erwachsener ausgerichtet ist (Artikel 49): Zweites
-Semester
-Art. A6a-1 Prüfungsart, Prüfungsdauer
-1
-
 1)
 2)
 
@@ -3479,7 +3525,14 @@ Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
 
 433.121.1
 
-68
+70
+
+A6a Anhang 6a: Prüfungsverfahren für Aufnahme und
+Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
+Bedürfnisse Erwachsener ausgerichtet ist (Artikel 49): Zweites
+Semester
+Art. A6a-1 Prüfungsart, Prüfungsdauer
+1
 
 Nr.
 
@@ -3491,7 +3544,7 @@ Mündliche Prüfung
 
 1
 
-Französisch
+Deutsch *
 
 60 Min.
 
@@ -3499,15 +3552,15 @@ Französisch
 
 2
 
-Mathematik
+Französisch *
 
-90 Min.
+60 Min. *
 
 -
 
 3
 
-Biologie
+Mathematik *
 
 60 Min.
 
@@ -3515,11 +3568,11 @@ Biologie
 
 4
 
-Geschichte
+Biologie *
 
--
+60 Min. *
 
-15 Min.
+-*
 
 Art. A6a-2 Aufnahmebedingungen
 1
@@ -3529,100 +3582,19 @@ Art. A6a-3 Prüfungspensen
 1
 Die Prüfungspensen werden von der Schule auf Anfrage hin bekannt gegeben. Sie entsprechen dem im ersten Semester erarbeiteten Stoff.
 
-A6b Anhang 6b: Prüfungsverfahren für Aufnahme und
-Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
-Bedürfnisse Erwachsener ausgerichtet ist (Artikel 49): Drittes
-Semester
-Art. A6b-1 Prüfungsart, Prüfungsdauer
-1
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
-
-1
-
-Deutsch
-
-60 Min.
-
-15 Min.
-
-2
-
-Französisch
-
-60 Min.
-
-15 Min.
-
-3
-
-Englisch
-
-60 Min.
-
-15 Min.
-
-4
-
-Mathematik
-
-90 Min.
-
-15 Min.
-
-5
-
-Chemie
-
-60 Min.
-
-15 Min.
-
-6
-
-Geographie
-
-60 Min.
-
-15 Min.
-
-69
-
-433.121.1
-
-2
-
-Alle Kandidatinnen und Kandidaten werden in den sechs Prüfungsfächern
-schriftlich und je nach Ergebnis der schriftlichen Prüfung zusätzlich mündlich
-geprüft.
-Art. A6b-2 Aufnahmebedingungen
-1
-Wer in der schriftlichen Prüfung mit den sechs Prüfungsnoten mindestens 24
-Punkte erreicht und nicht mehr als zwei Noten unter 4 aufweist, wird aufgenommen.
-2
-
-Wer in der schriftlichen Prüfung mit den sechs Prüfungsnoten weniger als
-22,5 Punkte erreicht, wird abgewiesen.
-3
-
-Alle übrigen Kandidatinnen und Kandidaten werden in allen sechs Prüfungsfächern zusätzlich mündlich geprüft. Danach ergeben die ungerundeten Durchschnitte aus schriftlicher und mündlicher Prüfung die Fachnote. Wer mit den
-sechs Fachnoten mindestens 24 Punkte erreicht und nicht mehr als zwei Noten
-unter 4 aufweist, wird aufgenommen.
+A6b … *
+Art. A6b-1–A6b-2 * …
 Art. A6b-3 Prüfungspensen
-1
-Die Prüfungspensen werden von der Schule auf Anfrage hin bekannt gegeben. Sie entsprechen dem in den ersten beiden Semestern erarbeiteten Stoff.
 
 A7a Anhang 7a: Prüfungsverfahren für die Aufnahme in den
 Fachmittelschulbildungsgang auf den Beginn des ersten Jahrs des
 FMS-Bildungsgangs im deutschsprachigen Kantonsteil (Artikel 78)
 Art. A7a-1 Prüfungsart, Prüfungsdauer
 1
+
+71
+
+433.121.1
 
 Nr.
 
@@ -3645,29 +3617,7 @@ Erstsprache
 
 Zweite Landessprache (Französisch)2)
 
-1)
-
-2)
-
 15 Min.
-
-Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
-des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
-Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
-in Französisch oder in Englisch geprüft werden sollen.
-
-433.121.1
-
-70
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
 
 3
 
@@ -3687,12 +3637,14 @@ Berufsfeldeignung
 
 Art. A7a-2 Aufnahmebedingungen
 1
-Aus der Aufnahmeprüfung ergeben sich vier Noten. Wer mindestens 16 Punkte erreicht und nicht mehr als zwei Noten unter 4 aufweist, wird aufgenommen.
+Aus der Aufnahmeprüfung ergeben sich vier Noten. Wer mindestens 16
+Punkte erreicht und nicht mehr als eine Note unter 4 aufweist, wird aufgenommen. *
 Art. A7a-3 Prüfungspensen
 1
 Die Prüfungspensen richten sich nach dem Lehrplan Volksschule bis und mit
 dem ersten Semester des dritten Schuljahrs der Sekundarstufe I und orientieren sich an den Anforderungen des Sekundarschulniveaus. Für Kandidatinnen
-und Kandidaten, welche die Sekundarstufe I abgeschlossen haben, ist der gesamte Stoff des dritten Schuljahrs der Sekundarstufe I Prüfungspensum.
+und Kandidaten, welche die Sekundarstufe I abgeschlossen haben, ist der gesamte Stoff des dritten Schuljahrs der Sekundarstufe I Prüfungspensum. Die
+Anforderungen werden jährlich publiziert. *
 
 A7b Anhang 7b: Prüfungsverfahren für die Aufnahme in den
 Fachmittelschulbildungsgang auf den Beginn des zweiten Jahrs
@@ -3700,6 +3652,20 @@ des FMS-Bildungsgangs im deutschsprachigen Kantonsteil
 (Artikel 82)
 Art. A7b-1 Prüfungsart, Prüfungsdauer
 1
+
+1)
+
+2)
+
+Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
+des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
+Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
+in Französisch oder in Englisch geprüft werden sollen.
+
+433.121.1
+
+72
 
 Nr.
 
@@ -3740,28 +3706,6 @@ Biologie
 
 -
 
-1)
-
-2)
-
-Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
-des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
-Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
-in Französisch oder in Englisch geprüft werden sollen.
-
-71
-
-433.121.1
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
-
 5
 
 Berufsfeldeignung
@@ -3772,10 +3716,11 @@ Berufsfeldeignung
 
 Art. A7b-2 Aufnahmebedingungen
 1
-Aus der Aufnahmeprüfung ergeben sich fünf Noten. Wer mindestens 20 Punkte erreicht und nicht mehr als zwei Noten unter 4 aufweist, wird aufgenommen.
+Aus der Aufnahmeprüfung ergeben sich fünf Noten. Wer mindestens 20
+Punkte erreicht und nicht mehr als zwei Noten unter 4 aufweist, wird aufgenommen.
 Art. A7b-3 Prüfungspensen
 1
-Die Prüfungspensen entsprechen dem kantonalen Lehrplan für die Fachmittelschulen für das erste Jahr des FMS-Bildungsgangs.
+Die Prüfungspensen entsprechen dem kantonalen Lehrplan für die Fachmittelschulen für das erste Jahr des FMS-Bildungsgangs. Die Anforderungen werden jährlich publiziert. *
 
 A7c Anhang 7c: Prüfungsverfahren für die Aufnahme in den FMSBildungsgang auf den Beginn des ersten bzw. zweiten Schuljahrs
 im französischsprachigen Kantonsteil (Artikel 78 und 82)
@@ -3790,52 +3735,58 @@ Schriftliche Prüfung
 
 1
 
-Erstsprache (Französisch)1)
+Erstsprache (Französisch)3) *
 
-90 Min.
+120 Min. *
 
 2
 
 Zweite Landessprache
-(Deutsch)2)
+(Deutsch)4) *
 
 60 Min.
-
-3
-
-Mathematik
-
-90 Min.
-
-Art. A7c-2 Aufnahmebedingungen
-1
-Aus der Aufnahmeprüfung ergeben sich drei Noten. Wer mindestens zwölf
-Punkte erreicht, wird aufgenommen.
 
 1)
 
 2)
 
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
-schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie in
-Deutsch oder in Englisch geprüft werden sollen.
+Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
+des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
+Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
+in Französisch oder in Englisch geprüft werden sollen.
+
+73
 
 433.121.1
 
-72
+Nr.
 
+Prüfungsfach
+
+Schriftliche Prüfung
+
+3
+
+Mathematik
+
+120 Min. *
+
+Art. A7c-2 Aufnahmebedingungen
+1
+Aus der Aufnahmeprüfung ergeben sich drei Noten. Wer mindestens zwölf
+Punkte erreicht und nicht mehr als eine Note unter 4 aufweist, wird aufgenommen. *
 Art. A7c-3 Prüfungspensen
 1
-Die Prüfungspensen für Aufnahmeprüfungen in das erste Schuljahr des FMSBildungsgangs richten sich nach dem Lehrplan Volksschule bis und mit dem
-ersten Semester des dritten Schuljahrs der Sekundarstufe I und orientieren
-sich an den Anforderungen des Niveaus B. Für Kandidatinnen und Kandidaten,
-welche die Sekundarstufe I abgeschlossen haben, ist der gesamte Stoff des
-dritten Schuljahrs der Sekundarstufe I Prüfungspensum.
+Die Prüfungspensen für Aufnahmeprüfungen in das erste Schuljahr des FMSBildungsgangs richten sich nach dem «Plan d'études romand». Sie berücksichtigen für Schülerinnen und Schüler des letzten Jahrs der Sekundarstufe I, dass
+die Ziele und Inhalte des Lehrplans für das letzte Schuljahr zum Zeitpunkt der
+Aufnahmeprüfung erst zur Hälfte bearbeitet wurden. Für Schülerinnen und
+Schüler, welche die Sekundarstufe I abgeschlossen haben, ist der gesamte
+Stoff des dritten Schuljahrs der Sekundarstufe I Prüfungspensum. Die Anforderungen werden jährlich publiziert. *
 2
 
 Die Prüfungspensen für Aufnahmeprüfungen in das zweite Schuljahr des
-FMS-Bildungsgangs entsprechen dem kantonalen Lehrplan für die Fachmittelschulen für das erste Jahr des FMS-Bildungsgangs.
+FMS-Bildungsgangs entsprechen dem kantonalen Lehrplan für die Fachmittelschulen für das erste Jahr des FMS-Bildungsgangs. Die Anforderungen werden jährlich publiziert. *
 
 A8 Anhang 8: Prüfungsfächer, Prüfungsart und Prüfungsdauer der
 Maturitätsprüfungen (Artikel 67)
@@ -3858,6 +3809,23 @@ bzw. Französisch)
 240 Min.
 
 15 Min.
+
+3)
+
+4)
+
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
+schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie in
+Deutsch oder in Englisch geprüft werden sollen.
+
+433.121.1
+
+74
+
+Nr.
+
+Prüfungsfach
 
 2
 
@@ -3896,25 +3864,11 @@ Min. (dritte Sprache) *
 
 2
 
-1)
+Schriftliche Prüfung
 
-2)
-
-3)
-
-4)
+Mündliche Prüfung
 
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
-Bei Durchführung der mündlichen Prüfung in den modernen Fremdsprachen als Gruppenprüfung wird die Prüfungsdauer für die Gruppe so festgelegt, dass pro Kandidatin oder Kandidat 15
-Minuten zur Verfügung stehen.
-In den Bildungsgängen, die besondere Begabungen unterstützen, richtet sich die Prüfung im
-Schwerpunktfach Musik und Bildnerisches Gestalten nach den speziellen Vorgaben der KMK.
-Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
-Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
-
-73
-
-433.121.1
 
 A9 Anhang 9: Prüfungsfächer, Prüfungsart und Prüfungsdauer der
 FMS-Ausweisprüfungen (Artikel 93)
@@ -3965,6 +3919,40 @@ Mathematik *
 15 Min. *
 
 …
+
+1)
+
+2)
+
+3)
+
+4)
+5)
+
+6)
+
+Bei Durchführung der mündlichen Prüfung in den modernen Fremdsprachen als Gruppenprüfung wird die Prüfungsdauer für die Gruppe so festgelegt, dass pro Kandidatin oder Kandidat 15
+Minuten zur Verfügung stehen.
+In den Bildungsgängen, die besondere Begabungen unterstützen, richtet sich die Prüfung im
+Schwerpunktfach Musik und Bildnerisches Gestalten nach den speziellen Vorgaben der KMK.
+Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
+Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
+Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
+Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
+
+75
+
+433.121.1
+
+Nr
+
+Prüfungsfach *
+
+Schriftliche Prüfung *
+
+Mündliche Prüfung *
+
+*
 
 4
 
@@ -4057,27 +4045,6 @@ Chemie *
 
 …
 
-5)
-
-6)
-
-Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
-Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
-
-433.121.1
-
-74
-
-Nr.
-
-Prüfungsfach *
-
-Schriftliche Prüfung *
-
-Mündliche Prüfung *
-
-*
-
 5*
 
 …
@@ -4149,6 +4116,20 @@ Recht *
 
 …
 
+433.121.1
+
+76
+
+Nr.
+
+Prüfungsfach *
+
+Schriftliche Prüfung *
+
+Mündliche Prüfung *
+
+*
+
 4*
 
 …
@@ -4210,15 +4191,7 @@ Bildnerisches Gestalten oder Musik
 
 2
 
-1)
-
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
-
-Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
-
-75
-
-433.121.1
 
 A10 Anhang 10: Prüfungsfächer, Prüfungsart und Prüfungsdauer
 der Fachmaturitätsprüfungen Pädagogik (Artikel 111)
@@ -4267,15 +4240,38 @@ Biologie
 
 15 Min.
 
-5
-
 Chemie
 
 -
 
 15 Min.
 
+5
+
+1)
+
+Teilfach
+
+Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
+
+77
+Nr.
+
+433.121.1
+Prüfungsfach *
+
 6
+7
+8
+2
+
+Sozialwissenschaften
+
+Teilfach
+
+Schriftliche Prüfung
+
+Mündliche Prüfung
 
 Physik
 
@@ -4295,14 +4291,6 @@ Geografie
 
 15 Min.
 
-7
-8
-2
-
-Sozialwissenschaften
-
-Teilfach
-
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
 
 Bern,
@@ -4311,7 +4299,7 @@ Der Erziehungsdirektor: Pulver
 
 433.121.1
 
-76
+78
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -4390,9 +4378,7 @@ Inkrafttreten
 26.06.2019
 26.06.2019
 26.06.2019
-26.06.2019
 
-01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -4444,7 +4430,6 @@ Art. 128 Abs. 1
 Art. 137 Abs. 1
 Titel T1
 Art. T1-1
-Art. A2-1 Abs. 1, a
 
 Änderung
 Erstfassung
@@ -4522,6 +4507,168 @@ geändert
 geändert
 eingefügt
 eingefügt
+
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+
+79
+
+433.121.1
+
+Beschluss
+26.06.2019
+
+Inkrafttreten
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Element
+Art. A2-1 Abs. 1,
+a
+Art. A2-1 Abs. 1,
+b
+Art. A2-1 Abs. 1,
+c
+Art. A2-1 Abs. 1,
+d
+Art. A2-2
+Art. A2-2 Abs. 1
+Art. A2-2 Abs. 2
+Art. A2-3
+Art. A2-3 Abs. 1,
+a
+Art. A2-3 Abs. 1,
+b
+Art. A2-3 Abs. 1,
+c
+Art. A2-3 Abs. 1,
+d
+Art. A2-3 Abs. 1,
+e
+Art. A2-3 Abs. 1, f
+Art. A2-3 Abs. 3
+Art. A2-3 Abs. 5
+Art. A2-4 Abs. 1
+Art. A2-4 Abs. 2
+Art. A3-1 Abs. 1,
+Tabelle, "Mündliche Prüfung"
+Art. A3-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A3-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A3-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A3-2 Abs. 1
+Art. A3-2 Abs. 2
+Art. A3-2 Abs. 3
+Art. A3-2 Abs. 4
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-045
+
+geändert
+
+19-045
+
+geändert
+
+19-045
+
+geändert
+
+19-045
+
+Titel geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 19-045
@@ -4529,81 +4676,104 @@ geändert
 19-045
 19-045
 19-045
+
+geändert
+
+19-045
+
+geändert
+
+19-045
+
+geändert
+
+19-045
+
+geändert
+
+19-045
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+19-045
+19-045
 19-045
 19-045
 19-045
 19-045
 
-77
+geändert
+
+19-045
+
+geändert
+
+19-045
+
+geändert
+
+19-045
+
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+19-045
+19-045
+19-045
+19-045
 
 433.121.1
 
+80
+
 Beschluss
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
 26.06.2019
 
 Inkrafttreten
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
-26.06.2019
-
-01.08.2019
-
-26.06.2019
-
-01.08.2019
-
-26.06.2019
-
-01.08.2019
-
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 
 09.07.2020
 09.07.2020
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 06.07.2021
 06.07.2021
 06.07.2021
@@ -4619,38 +4789,41 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
-Art. A2-1 Abs. 1, b
-Art. A2-1 Abs. 1, c
-Art. A2-1 Abs. 1, d
-Art. A2-2
-Art. A2-2 Abs. 1
-Art. A2-2 Abs. 2
-Art. A2-3
-Art. A2-3 Abs. 1, a
-Art. A2-3 Abs. 1, b
-Art. A2-3 Abs. 1, c
-Art. A2-3 Abs. 1, d
-Art. A2-3 Abs. 1, e
-Art. A2-3 Abs. 1, f
-Art. A2-3 Abs. 3
-Art. A2-3 Abs. 5
-Art. A2-4 Abs. 1
-Art. A2-4 Abs. 2
-Art. A3-1 Abs. 1,
-Tabelle, "Mündliche Prüfung"
-Art. A3-1 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
-Art. A3-1 Abs. 1,
-Tabelle, "3" / "Prüfungsfach"
-Art. A3-1 Abs. 1,
-Tabelle, "4" / "Prüfungsfach"
-Art. A3-2 Abs. 1
-Art. A3-2 Abs. 2
-Art. A3-2 Abs. 3
-Art. A3-2 Abs. 4
 Art. A7b-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
@@ -4662,186 +4835,6 @@ Art. 4 Abs. 2
 Art. 4 Abs. 2, a
 Art. 4 Abs. 2, b
 Art. 4 Abs. 2, c
-
-Änderung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-BAG-Fundstelle
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-
-geändert
-
-19-045
-
-geändert
-
-19-045
-
-geändert
-
-19-045
-
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-19-045
-19-045
-19-045
-19-045
-19-045
-
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-20-070
-20-070
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-
-433.121.1
-Beschluss
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-
-78
-Inkrafttreten
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-
-Element
 Art. 12 Abs. 3
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, b
@@ -4875,547 +4868,57 @@ Art. 38 Abs. 2
 Art. 38 Abs. 3
 Art. 45 Abs. 1
 Art. 46 Abs. 1, a
-Art. 46 Abs. 1, b
-Art. 46 Abs. 3
-Art. 47 Abs. 2a
-Art. 47 Abs. 3
-Art. 51 Abs. 4
-Art. 58 Abs. 3
-Art. 58 Abs. 4
-Art. 59 Abs. 2
-Art. 60 Abs. 2
-Art. 60 Abs. 3
-Art. 61 Abs. 1
-Art. 61 Abs. 2
 
 Änderung
 geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
+19-045
 
-79
-Beschluss
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-
-433.121.1
-Inkrafttreten
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-
-Element
-Art. 68 Abs. 4a
-Art. 68 Abs. 5
-Art. 68 Abs. 6
-Art. 70 Abs. 2
-Art. 70 Abs. 3
-Art. 72 Abs. 5
-Titel 3.1.1.1
-Titel 3.1.2
-Art. 84 Abs. 1
-Art. 84 Abs. 1, a
-Art. 84 Abs. 1, b
-Art. 84 Abs. 1, c
-Art. 84 Abs. 1, d
-Art. 84 Abs. 1, e
-Art. 84 Abs. 1, f
-Art. 84 Abs. 1, g
-Art. 84 Abs. 1, h
-Art. 84 Abs. 1, i
-Art. 84 Abs. 1, j
-Art. 84 Abs. 2
-Art. 84 Abs. 2, a
-Art. 84 Abs. 2, b
-Art. 84 Abs. 2, c
-Art. 84 Abs. 3
-Art. 84 Abs. 3, a
-Art. 84 Abs. 3, b
-Art. 84 Abs. 3, c
-Art. 84 Abs. 3a
-Art. 84 Abs. 4
-Art. 84 Abs. 4, a
-Art. 84 Abs. 4, b
-Art. 84 Abs. 4, c
-Art. 84a
-Art. 84b
-Art. 85 Abs. 5
-Art. 86 Abs. 2
-Art. 86 Abs. 3
-Art. 87 Abs. 1
-Art. 87 Abs. 2
-Art. 89
-Art. 89 Abs. 1
-Art. 89 Abs. 4
-Art. 91 Abs. 3
-Art. 91 Abs. 4
-Art. 91a
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
 geändert
 Titel geändert
 geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
-BAG-Fundstelle
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-
-433.121.1
-Beschluss
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-
-80
-Inkrafttreten
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-
-Element
-Art. 92 Abs. 1
-Art. 92 Abs. 1, a
-Art. 92 Abs. 1, b
-Art. 92 Abs. 1, c
-Art. 92 Abs. 1, d
-Art. 92 Abs. 1, e
-Art. 92 Abs. 1, f
-Art. 92 Abs. 1, g
-Art. 92 Abs. 2
-Art. 92 Abs. 2, a
-Art. 92 Abs. 2, b
-Art. 92 Abs. 2, c
-Art. 92 Abs. 3
-Art. 92 Abs. 3, a
-Art. 92 Abs. 3, b
-Art. 92 Abs. 3, c
-Art. 92 Abs. 3a
-Art. 94 Abs. 1a
-Art. 95 Abs. 3
-Art. 97
-Art. 97 Abs. 1
-Art. 97 Abs. 3
-Titel 3.2.1
-Art. 98a
-Titel 3.2.1a
-Art. 99 Abs. 1a
-Art. 99 Abs. 1b
-Art. 99 Abs. 1c
-Art. 99 Abs. 1d
-Art. 99 Abs. 2
-Art. 99 Abs. 3
-Art. 99 Abs. 4
-Art. 99 Abs. 5
-Art. 99 Abs. 6
-Art. 99 Abs. 7
-Art. 99 Abs. 8
-Art. 99a
-Art. 99b
-Titel 3.2.2
-Art. 100
-Art. 100 Abs. 1
-Art. 100 Abs. 1, a
-Art. 100 Abs. 1, b
-Art. 100 Abs. 2
-Art. 100 Abs. 2a
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-
-BAG-Fundstelle
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
+20-070
+20-070
 21-059
 21-059
 21-059
@@ -5457,9 +4960,6 @@ BAG-Fundstelle
 21-059
 
 81
-
-433.121.1
-
 Beschluss
 06.07.2021
 06.07.2021
@@ -5497,7 +4997,17 @@ Beschluss
 06.07.2021
 06.07.2021
 06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 
+433.121.1
 Inkrafttreten
 01.08.2021
 01.08.2021
@@ -5535,16 +5045,503 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
-
-06.07.2021
-
 01.08.2021
-
-06.07.2021
-
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.08.2021
 
 Element
+Art. 46 Abs. 1, b
+Art. 46 Abs. 3
+Art. 47 Abs. 2a
+Art. 47 Abs. 3
+Art. 51 Abs. 4
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 59 Abs. 2
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 68 Abs. 4a
+Art. 68 Abs. 5
+Art. 68 Abs. 6
+Art. 70 Abs. 2
+Art. 70 Abs. 3
+Art. 72 Abs. 5
+Titel 3.1.1.1
+Titel 3.1.2
+Art. 84 Abs. 1
+Art. 84 Abs. 1, a
+Art. 84 Abs. 1, b
+Art. 84 Abs. 1, c
+Art. 84 Abs. 1, d
+Art. 84 Abs. 1, e
+Art. 84 Abs. 1, f
+Art. 84 Abs. 1, g
+Art. 84 Abs. 1, h
+Art. 84 Abs. 1, i
+Art. 84 Abs. 1, j
+Art. 84 Abs. 2
+Art. 84 Abs. 2, a
+Art. 84 Abs. 2, b
+Art. 84 Abs. 2, c
+Art. 84 Abs. 3
+Art. 84 Abs. 3, a
+Art. 84 Abs. 3, b
+Art. 84 Abs. 3, c
+Art. 84 Abs. 3a
+Art. 84 Abs. 4
+Art. 84 Abs. 4, a
+Art. 84 Abs. 4, b
+Art. 84 Abs. 4, c
+Art. 84a
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+
+433.121.1
+Beschluss
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+
+82
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Element
+Art. 84b
+Art. 85 Abs. 5
+Art. 86 Abs. 2
+Art. 86 Abs. 3
+Art. 87 Abs. 1
+Art. 87 Abs. 2
+Art. 89
+Art. 89 Abs. 1
+Art. 89 Abs. 4
+Art. 91 Abs. 3
+Art. 91 Abs. 4
+Art. 91a
+Art. 92 Abs. 1
+Art. 92 Abs. 1, a
+Art. 92 Abs. 1, b
+Art. 92 Abs. 1, c
+Art. 92 Abs. 1, d
+Art. 92 Abs. 1, e
+Art. 92 Abs. 1, f
+Art. 92 Abs. 1, g
+Art. 92 Abs. 2
+Art. 92 Abs. 2, a
+Art. 92 Abs. 2, b
+Art. 92 Abs. 2, c
+Art. 92 Abs. 3
+Art. 92 Abs. 3, a
+Art. 92 Abs. 3, b
+Art. 92 Abs. 3, c
+Art. 92 Abs. 3a
+Art. 94 Abs. 1a
+Art. 95 Abs. 3
+Art. 97
+Art. 97 Abs. 1
+Art. 97 Abs. 3
+Titel 3.2.1
+Art. 98a
+Titel 3.2.1a
+Art. 99 Abs. 1a
+Art. 99 Abs. 1b
+Art. 99 Abs. 1c
+Art. 99 Abs. 1d
+Art. 99 Abs. 2
+Art. 99 Abs. 3
+Art. 99 Abs. 4
+Art. 99 Abs. 5
+
+Änderung
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+
+83
+Beschluss
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+
+433.121.1
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Element
+Art. 99 Abs. 6
+Art. 99 Abs. 7
+Art. 99 Abs. 8
+Art. 99a
+Art. 99b
+Titel 3.2.2
+Art. 100
+Art. 100 Abs. 1
+Art. 100 Abs. 1, a
+Art. 100 Abs. 1, b
+Art. 100 Abs. 2
+Art. 100 Abs. 2a
 Art. 100 Abs. 3
 Art. 100a
 Art. 102 Abs. 1
@@ -5578,17 +5575,20 @@ Art. 127 Abs. 2
 Art. 127 Abs. 4
 Art. 137 Abs. 3a
 Art. 138 Abs. 2
-Titel T2
-Art. T2-1
-Art. A5-1 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
-Art. A5-1 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
-Art. A5-1 Abs. 1,
-Tabelle, "2" /
-"Mündliche Prüfung"
 
 Änderung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -5620,9 +5620,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
 eingefügt
 geändert
 
@@ -5663,24 +5660,41 @@ BAG-Fundstelle
 21-059
 21-059
 21-059
-
-geändert
-
 21-059
-
-geändert
-
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
 21-059
 
 433.121.1
 
-82
+84
 
 Beschluss
+06.07.2021
+06.07.2021
 06.07.2021
 
 Inkrafttreten
 01.08.2021
+01.08.2021
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
 
 06.07.2021
 
@@ -5700,22 +5714,6 @@ Inkrafttreten
 
 01.08.2021
 01.08.2021
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
 01.08.2021
 
 06.07.2021
@@ -5735,11 +5733,23 @@ Inkrafttreten
 01.08.2021
 
 Element
+Titel T2
+Art. T2-1
+Art. A5-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A5-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A5-1 Abs. 1,
+Tabelle, "2" /
+"Mündliche Prüfung"
 Art. A5-1 Abs. 1,
 Tabelle, "4" /
 "Mündliche Prüfung"
 Art. A8-1 Abs. 1,
-Tabelle, "4" / "Prüfungsfach"
+Tabelle, "4" /
+"Prüfungsfach"
 Art. A8-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
@@ -5749,31 +5759,38 @@ Tabelle, "5" /
 Titel A9.1
 Art. A9-1
 Art. A9-1 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
+Tabelle, "1" /
+"Prüfungsfach"
 Art. A9-1 Abs. 1,
 Tabelle, "Prüfungsfach"
-Art. A9-1 Abs. 1,
-Tabelle, "1" /
-"Schriftliche Prüfung"
 Art. A9-1 Abs. 1,
 Tabelle, "Schriftliche Prüfung"
 Art. A9-1 Abs. 1,
 Tabelle, "1" /
-"Mündliche Prüfung"
+"Schriftliche Prüfung"
 Art. A9-1 Abs. 1,
 Tabelle, "Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, ""
-Art. A9-1 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
-Art. A9-1 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
 
 Änderung
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
+21-059
+21-059
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
 21-059
 
 geändert
@@ -5800,10 +5817,6 @@ umbenannt
 
 21-059
 
-geändert
-
-21-059
-
 umbenannt
 
 21-059
@@ -5813,349 +5826,6 @@ geändert
 21-059
 
 umbenannt
-
-21-059
-
-aufgehoben
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-83
-
-433.121.1
-
-Beschluss
-06.07.2021
-
-Inkrafttreten
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-06.07.2021
-06.07.2021
-
-01.08.2021
-01.08.2021
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-Element
-Art. A9-1 Abs. 1,
-Tabelle, "2" /
-"Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "3" / "Prüfungsfach"
-Art. A9-1 Abs. 1,
-Tabelle, "3" /
-"Schriftliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "3" /
-"Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "4" / "Prüfungsfach"
-Art. A9-1 Abs. 1,
-Tabelle, "4" /
-"Schriftliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "4" /
-"Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "5"
-Art. A9-1 Abs. 1,
-Tabelle, "6"
-Titel A9.2
-Art. A9-2
-Art. A9-2 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
-Art. A9-2 Abs. 1,
-Tabelle, "Prüfungsfach"
-Art. A9-2 Abs. 1,
-Tabelle, "Schriftliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "1" /
-"Schriftliche Prüfung"
-
-Änderung
-geändert
-
-BAG-Fundstelle
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-aufgehoben
-
-21-059
-
-aufgehoben
-
-21-059
-
-geändert
-Titel geändert
-geändert
-
-21-059
-21-059
-21-059
-
-umbenannt
-
-21-059
-
-umbenannt
-
-21-059
-
-geändert
-
-21-059
-
-433.121.1
-
-84
-
-Beschluss
-06.07.2021
-
-Inkrafttreten
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-06.07.2021
-06.07.2021
-
-01.08.2021
-01.08.2021
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-Element
-Art. A9-2 Abs. 1,
-Tabelle, "Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "1" /
-"Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, ""
-Art. A9-2 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "3"
-Art. A9-2 Abs. 1,
-Tabelle, "4"
-Art. A9-2 Abs. 1,
-Tabelle, "5"
-Art. A9-2 Abs. 1,
-Tabelle, "6"
-Art. A9-2 Abs. 2
-Art. A9-3
-Art. A9-3 Abs. 1,
-Tabelle, "Prüfungsfach"
-Art. A9-3 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
-Art. A9-3 Abs. 1,
-Tabelle, "1" /
-"Schriftliche Prüfung"
-Art. A9-3 Abs. 1,
-Tabelle, "Schriftliche Prüfung"
-Art. A9-3 Abs. 1,
-Tabelle, "1" /
-"Mündliche Prüfung"
-
-Änderung
-umbenannt
-
-BAG-Fundstelle
-21-059
-
-geändert
-
-21-059
-
-aufgehoben
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-aufgehoben
-
-21-059
-
-aufgehoben
-
-21-059
-
-aufgehoben
-
-21-059
-
-aufgehoben
-
-21-059
-
-geändert
-Titel geändert
-umbenannt
-
-21-059
-21-059
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-umbenannt
-
-21-059
-
-geändert
 
 21-059
 
@@ -6202,18 +5872,398 @@ Inkrafttreten
 01.08.2021
 
 06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
 06.07.2021
 
 01.08.2021
 01.08.2021
 
 Element
+Art. A9-1 Abs. 1,
+Tabelle, "1" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, ""
+Art. A9-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A9-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "2" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A9-1 Abs. 1,
+Tabelle, "4" /
+"Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "4" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "5"
+Art. A9-1 Abs. 1,
+Tabelle, "6"
+Titel A9.2
+Art. A9-2
+
+Änderung
+geändert
+
+BAG-Fundstelle
+21-059
+
+aufgehoben
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+aufgehoben
+
+21-059
+
+aufgehoben
+
+21-059
+
+geändert
+Titel geändert
+
+21-059
+21-059
+
+433.121.1
+
+86
+
+Beschluss
+06.07.2021
+
+Inkrafttreten
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+06.07.2021
+06.07.2021
+
+01.08.2021
+01.08.2021
+01.08.2021
+
+Element
+Art. A9-2 Abs. 1,
+Tabelle, "Prüfungsfach"
+Art. A9-2 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A9-2 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "Schriftliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "Mündliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "1" /
+"Mündliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, ""
+Art. A9-2 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A9-2 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "2" /
+"Mündliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "3"
+Art. A9-2 Abs. 1,
+Tabelle, "4"
+Art. A9-2 Abs. 1,
+Tabelle, "5"
+Art. A9-2 Abs. 1,
+Tabelle, "6"
+Art. A9-2 Abs. 2
+Art. A9-3
+Art. A9-3 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+umbenannt
+
+21-059
+
+umbenannt
+
+21-059
+
+geändert
+
+21-059
+
+aufgehoben
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+aufgehoben
+
+21-059
+
+aufgehoben
+
+21-059
+
+aufgehoben
+
+21-059
+
+aufgehoben
+
+21-059
+
+geändert
+Titel geändert
+geändert
+
+21-059
+21-059
+21-059
+
+87
+
+433.121.1
+
+Beschluss
+06.07.2021
+
+Inkrafttreten
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+06.07.2021
+
+01.08.2021
+01.08.2021
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Element
+Art. A9-3 Abs. 1,
+Tabelle, "Prüfungsfach"
+Art. A9-3 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A9-3 Abs. 1,
+Tabelle, "Schriftliche Prüfung"
 Art. A9-3 Abs. 1,
 Tabelle, "Mündliche Prüfung"
 Art. A9-3 Abs. 1,
+Tabelle, "1" /
+"Mündliche Prüfung"
+Art. A9-3 Abs. 1,
 Tabelle, ""
 Art. A9-3 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
+Tabelle, "2" /
+"Prüfungsfach"
 Art. A9-3 Abs. 1,
 Tabelle, "2" /
 "Schriftliche Prüfung"
@@ -6231,11 +6281,32 @@ Tabelle, "6"
 Art. A9-4
 Art. A10-1 Abs. 1,
 Tabelle, "Prüfungsfach"
+Art. 13 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 1a
+Art. 13 Abs. 1a
+Art. 13 Abs. 5
 
 Änderung
 umbenannt
 
 BAG-Fundstelle
+21-059
+
+geändert
+
+21-059
+
+umbenannt
+
+21-059
+
+umbenannt
+
+21-059
+
+geändert
+
 21-059
 
 aufgehoben
@@ -6276,9 +6347,1198 @@ umbenannt
 21-059
 21-059
 
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+
+433.121.1
+Beschluss
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+88
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Element
+Art. 13 Abs. 5
+Art. 14 Abs. 1a
+Art. 14 Abs. 1a
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1a
+Art. 16 Abs. 1a
+Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 20 Abs. 2, f
+Art. 20 Abs. 2, f
+Art. 20 Abs. 3, b
+Art. 20 Abs. 3, b
+Art. 21 Abs. 5
+Art. 21 Abs. 5
+Art. 23 Abs. 3
+Art. 23 Abs. 3
+Art. 30 Abs. 2
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 30 Abs. 3
+Art. 31
+Art. 31
+Art. 32
+Art. 32
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, c
+Art. 32 Abs. 1, c
+Art. 32 Abs. 1a
+Art. 32 Abs. 1a
+Art. 32 Abs. 1b
+Art. 32 Abs. 1b
+Art. 32 Abs. 1c
+Art. 32 Abs. 1c
+Art. 32 Abs. 2
+Art. 32 Abs. 2
+Art. 32 Abs. 2a
+Art. 32 Abs. 2a
+Art. 32 Abs. 3
+Art. 32 Abs. 3
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+89
+Beschluss
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+433.121.1
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Element
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1, a
+Art. 33 Abs. 1, a
+Art. 33 Abs. 1, b
+Art. 33 Abs. 1, b
+Art. 33 Abs. 1, c
+Art. 33 Abs. 1, c
+Art. 33 Abs. 2
+Art. 33 Abs. 2
+Art. 34
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 35 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 4
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 35 Abs. 5
+Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 1, a
+Art. 36 Abs. 1, a
+Art. 36 Abs. 1, b
+Art. 36 Abs. 1, b
+Art. 36 Abs. 1, c
+Art. 36 Abs. 1, c
+Art. 36 Abs. 1a
+Art. 36 Abs. 1a
+Art. 38 Abs. 1a, c
+Art. 38 Abs. 1a, c
+Art. 49 Abs. 2
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Art. 49 Abs. 4
+Art. 49 Abs. 5
+Art. 49 Abs. 5
+Art. 49 Abs. 6
+Art. 49 Abs. 6
+Art. 57 Abs. 1a
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+433.121.1
+Beschluss
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+90
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Element
+Art. 57 Abs. 1a
+Art. 57 Abs. 1b
+Art. 57 Abs. 1b
+Art. 58 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 58 Abs. 2
+Art. 58 Abs. 3
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 58 Abs. 4
+Art. 58 Abs. 5
+Art. 58 Abs. 5
+Art. 58 Abs. 6
+Art. 58 Abs. 6
+Art. 59 Abs. 1
+Art. 59 Abs. 1
+Art. 59 Abs. 2
+Art. 59 Abs. 2
+Art. 59 Abs. 3
+Art. 59 Abs. 3
+Art. 73
+Art. 73
+Art. 73 Abs. 1
+Art. 73 Abs. 1
+Art. 74 Abs. 3
+Art. 74 Abs. 3
+Art. 74 Abs. 3, a
+Art. 74 Abs. 3, a
+Art. 74 Abs. 3, b
+Art. 74 Abs. 3, b
+Art. 76 Abs. 2
+Art. 76 Abs. 2
+Art. 98
+Art. 98
+Art. 98 Abs. 1
+Art. 98 Abs. 1
+Art. 104 Abs. 4
+Art. 104 Abs. 4
+Art. 105 Abs. 4
+Art. 105 Abs. 4
+Art. 113
+Art. 113
+Art. 113 Abs. 1
+Art. 113 Abs. 1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+91
+
 433.121.1
 
-86
+Beschluss
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+Element
+Art. 120
+Art. 120
+Art. 120 Abs. 1
+Art. 120 Abs. 1
+Art. 127 Abs. 4
+Art. 127 Abs. 4
+Art. 136 Abs. 2
+Art. 136 Abs. 2
+Art. A4-2
+Art. A4-2
+Art. A4-3 Abs. 1
+Art. A4-3 Abs. 1
+Art. A4-3 Abs. 2
+Art. A4-3 Abs. 2
+Art. A4-4 Abs. 1
+Art. A4-4 Abs. 1
+Art. A4-4 Abs. 2
+Art. A4-4 Abs. 2
+Art. A6a-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+
+Änderung
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+433.121.1
+
+92
+
+Beschluss
+22.06.2022
+
+Inkrafttreten
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+Element
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Mündliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Mündliche Prüfung"
+Titel A6b
+Titel A6b
+Art. A6b-1
+Art. A6b-1
+Art. A6b-2
+Art. A6b-2
+Art. A6b-3 Abs. 1
+Art. A6b-3 Abs. 1
+Art. A7a-2 Abs. 1
+Art. A7a-2 Abs. 1
+Art. A7a-3 Abs. 1
+Art. A7a-3 Abs. 1
+Art. A7b-3 Abs. 1
+Art. A7b-3 Abs. 1
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+93
+
+433.121.1
+
+Beschluss
+22.06.2022
+
+Inkrafttreten
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Element
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A7c-2 Abs. 1
+Art. A7c-2 Abs. 1
+Art. A7c-3 Abs. 1
+Art. A7c-3 Abs. 1
+Art. A7c-3 Abs. 2
+Art. A7c-3 Abs. 2
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+
+22-061
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+433.121.1
+
+94
 
 Änderungstabelle - nach Artikel
 Element
@@ -6294,36 +7554,36 @@ Art. 4 Abs. 2, b
 Art. 4 Abs. 2, c
 Art. 10 Abs. 5
 Art. 12 Abs. 3
+Art. 13 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 1a
+Art. 13 Abs. 1a
+Art. 13 Abs. 5
+Art. 13 Abs. 5
 Art. 13 Abs. 6
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, c
+Art. 14 Abs. 1a
+Art. 14 Abs. 1a
 Art. 14 Abs. 2
 Art. 14 Abs. 4
 Art. 14a
 Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1a
+Art. 16 Abs. 1a
 Art. 16 Abs. 4
 Art. 17 Abs. 1
+Art. 17 Abs. 3
+Art. 17 Abs. 3
 Art. 18 Abs. 1a
 Art. 19a
 Art. 20 Abs. 2, d
 Art. 20 Abs. 2, f
-Art. 20 Abs. 3, c
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 4
-Art. 21 Abs. 5
-Art. 24 Abs. 1
-Art. 24 Abs. 1, d
-Art. 26 Abs. 1
-Art. 26 Abs. 1, a
-Art. 26 Abs. 1, b
-Art. 26 Abs. 2
-Art. 29 Abs. 1
-Art. 37 Abs. 1
-Art. 37 Abs. 3
-Art. 38
-Art. 38 Abs. 1
+Art. 20 Abs. 2, f
+Art. 20 Abs. 2, f
 
 Beschluss
 16.06.2017
@@ -6338,36 +7598,36 @@ Beschluss
 06.07.2021
 26.06.2019
 06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 26.06.2019
 06.07.2021
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
 06.07.2021
 06.07.2021
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
 06.07.2021
 26.06.2019
 06.07.2021
 06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-06.03.2018
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
+22.06.2022
+22.06.2022
 
 Inkrafttreten
 01.08.2017
@@ -6382,36 +7642,36 @@ Inkrafttreten
 01.08.2021
 01.08.2019
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2019
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2019
 01.08.2021
 01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2018
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
+01.08.2022
+01.08.2022
 
 Änderung
 Erstfassung
@@ -6428,7 +7688,15 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -6440,21 +7708,13 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
-geändert
-geändert
-geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
-geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -6470,25 +7730,239 @@ BAG-Fundstelle
 21-059
 19-045
 21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 19-045
 21-059
 21-059
 21-059
+22-061
+22-061
 21-059
 21-059
 21-059
 21-059
+22-061
+22-061
+22-061
+22-061
 21-059
 21-059
+22-061
+22-061
 21-059
 19-045
 21-059
 21-059
+22-061
+22-061
+
+95
+Element
+Art. 20 Abs. 3, b
+Art. 20 Abs. 3, b
+Art. 20 Abs. 3, c
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 21 Abs. 5
+Art. 21 Abs. 5
+Art. 23 Abs. 3
+Art. 23 Abs. 3
+Art. 24 Abs. 1
+Art. 24 Abs. 1, d
+Art. 26 Abs. 1
+Art. 26 Abs. 1, a
+Art. 26 Abs. 1, b
+Art. 26 Abs. 2
+Art. 29 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 30 Abs. 3
+Art. 31
+Art. 31
+Art. 32
+Art. 32
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, c
+Art. 32 Abs. 1, c
+Art. 32 Abs. 1a
+Art. 32 Abs. 1a
+Art. 32 Abs. 1b
+Art. 32 Abs. 1b
+Art. 32 Abs. 1c
+Art. 32 Abs. 1c
+Art. 32 Abs. 2
+Art. 32 Abs. 2
+Art. 32 Abs. 2a
+Art. 32 Abs. 2a
+Art. 32 Abs. 3
+
+433.121.1
+Beschluss
+22.06.2022
+22.06.2022
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+06.03.2018
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2018
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+22-061
+22-061
 21-059
 21-059
 21-059
 21-059
 21-059
+22-061
+22-061
+22-061
+22-061
 19-045
 19-045
 19-045
@@ -6496,19 +7970,273 @@ BAG-Fundstelle
 19-045
 19-045
 18-033
-21-059
-21-059
-21-059
-21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 
-87
+433.121.1
 Element
+Art. 32 Abs. 3
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1, a
+Art. 33 Abs. 1, a
+Art. 33 Abs. 1, b
+Art. 33 Abs. 1, b
+Art. 33 Abs. 1, c
+Art. 33 Abs. 1, c
+Art. 33 Abs. 2
+Art. 33 Abs. 2
+Art. 34
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 35 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 4
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 35 Abs. 5
+Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 1, a
+Art. 36 Abs. 1, a
+Art. 36 Abs. 1, b
+Art. 36 Abs. 1, b
+Art. 36 Abs. 1, c
+Art. 36 Abs. 1, c
+Art. 36 Abs. 1a
+Art. 36 Abs. 1a
+Art. 37 Abs. 1
+Art. 37 Abs. 3
+Art. 38
+Art. 38 Abs. 1
 Art. 38 Abs. 1, a
 Art. 38 Abs. 1, b
 Art. 38 Abs. 1, c
 Art. 38 Abs. 1, d
 Art. 38 Abs. 1a
+Art. 38 Abs. 1a, c
+Art. 38 Abs. 1a, c
 Art. 38 Abs. 1b
+
+96
+Beschluss
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+06.07.2021
+
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2021
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+22-061
+22-061
+21-059
+
+97
+Element
 Art. 38 Abs. 1c
 Art. 38 Abs. 2
 Art. 38 Abs. 3
@@ -6518,15 +8246,239 @@ Art. 46 Abs. 1, b
 Art. 46 Abs. 3
 Art. 47 Abs. 2a
 Art. 47 Abs. 3
+Art. 49 Abs. 2
+Art. 49 Abs. 2
 Art. 49 Abs. 3
+Art. 49 Abs. 3
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Art. 49 Abs. 4
+Art. 49 Abs. 5
+Art. 49 Abs. 5
+Art. 49 Abs. 6
+Art. 49 Abs. 6
 Art. 50
 Art. 50 Abs. 1, g1
 Art. 50 Abs. 1, k
 Art. 50a
 Art. 51 Abs. 4
+Art. 57 Abs. 1a
+Art. 57 Abs. 1a
+Art. 57 Abs. 1b
+Art. 57 Abs. 1b
+Art. 58 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 58 Abs. 2
+Art. 58 Abs. 3
+Art. 58 Abs. 3
 Art. 58 Abs. 3
 Art. 58 Abs. 4
+Art. 58 Abs. 4
+Art. 58 Abs. 4
+Art. 58 Abs. 5
+Art. 58 Abs. 5
+Art. 58 Abs. 6
+Art. 58 Abs. 6
+Art. 59 Abs. 1
+Art. 59 Abs. 1
+
+433.121.1
+Beschluss
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+26.06.2019
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
+22.06.2022
+22.06.2022
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+22-061
+22-061
+19-045
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+19-045
+19-045
+19-045
+19-045
+21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+21-059
+22-061
+22-061
+21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+433.121.1
+Element
 Art. 59 Abs. 2
+Art. 59 Abs. 2
+Art. 59 Abs. 2
+Art. 59 Abs. 3
+Art. 59 Abs. 3
 Titel 2.2.5
 Art. 59a
 Art. 60 Abs. 2
@@ -6543,38 +8495,38 @@ Art. 69 Abs. 1b
 Art. 70 Abs. 2
 Art. 70 Abs. 3
 Art. 72 Abs. 5
+Art. 73
+Art. 73
+Art. 73 Abs. 1
+Art. 73 Abs. 1
 Titel 3.1.1.1
+Art. 74 Abs. 3
+Art. 74 Abs. 3
+Art. 74 Abs. 3, a
+Art. 74 Abs. 3, a
+Art. 74 Abs. 3, b
+Art. 74 Abs. 3, b
 Art. 75 Abs. 1, a
 Art. 75 Abs. 1, b
+Art. 76 Abs. 2
+Art. 76 Abs. 2
 Titel 3.1.2
 Art. 84 Abs. 1
+Art. 84 Abs. 1, a
+Art. 84 Abs. 1, b
+Art. 84 Abs. 1, c
+Art. 84 Abs. 1, d
+Art. 84 Abs. 1, e
+Art. 84 Abs. 1, f
+Art. 84 Abs. 1, g
 
-433.121.1
+98
 Beschluss
 06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 26.06.2019
 26.06.2019
 06.07.2021
@@ -6591,37 +8543,37 @@ Beschluss
 06.07.2021
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 26.06.2019
 26.06.2019
+22.06.2022
+22.06.2022
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 06.07.2021
 06.07.2021
 
 Inkrafttreten
 01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2019
 01.08.2019
 01.08.2021
@@ -6638,50 +8590,69 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2019
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.08.2021
 01.08.2021
 
 Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 Titel geändert
-eingefügt
+Titel geändert
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -6693,29 +8664,10 @@ geändert
 
 BAG-Fundstelle
 21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-19-045
-19-045
-19-045
-19-045
-19-045
-21-059
-21-059
-21-059
-21-059
+22-061
+22-061
+22-061
+22-061
 19-045
 19-045
 21-059
@@ -6732,21 +8684,33 @@ BAG-Fundstelle
 21-059
 21-059
 21-059
+22-061
+22-061
+22-061
+22-061
 21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 19-045
 19-045
+22-061
+22-061
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
 21-059
 21-059
 
-433.121.1
+99
 Element
-Art. 84 Abs. 1, a
-Art. 84 Abs. 1, b
-Art. 84 Abs. 1, c
-Art. 84 Abs. 1, d
-Art. 84 Abs. 1, e
-Art. 84 Abs. 1, f
-Art. 84 Abs. 1, g
 Art. 84 Abs. 1, h
 Art. 84 Abs. 1, i
 Art. 84 Abs. 1, j
@@ -6785,8 +8749,15 @@ Art. 92 Abs. 1, e
 Art. 92 Abs. 1, f
 Art. 92 Abs. 1, g
 Art. 92 Abs. 2
+Art. 92 Abs. 2, a
+Art. 92 Abs. 2, b
+Art. 92 Abs. 2, c
+Art. 92 Abs. 3
+Art. 92 Abs. 3, a
+Art. 92 Abs. 3, b
+Art. 92 Abs. 3, c
 
-88
+433.121.1
 Beschluss
 06.07.2021
 06.07.2021
@@ -6882,13 +8853,6 @@ Inkrafttreten
 01.08.2021
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
@@ -6927,6 +8891,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 21-059
@@ -6975,15 +8946,8 @@ BAG-Fundstelle
 21-059
 21-059
 
-89
+433.121.1
 Element
-Art. 92 Abs. 2, a
-Art. 92 Abs. 2, b
-Art. 92 Abs. 2, c
-Art. 92 Abs. 3
-Art. 92 Abs. 3, a
-Art. 92 Abs. 3, b
-Art. 92 Abs. 3, c
 Art. 92 Abs. 3a
 Art. 94 Abs. 1
 Art. 94 Abs. 1a
@@ -6993,6 +8957,10 @@ Art. 95 Abs. 3
 Art. 97
 Art. 97 Abs. 1
 Art. 97 Abs. 3
+Art. 98
+Art. 98
+Art. 98 Abs. 1
+Art. 98 Abs. 1
 Titel 3.2.1
 Art. 98a
 Titel 3.2.1a
@@ -7020,19 +8988,15 @@ Art. 100 Abs. 3
 Art. 100a
 Art. 102 Abs. 1
 Art. 103 Abs. 4
+Art. 104 Abs. 4
+Art. 104 Abs. 4
 Art. 105 Abs. 2
 Art. 105 Abs. 3
+Art. 105 Abs. 4
 
-433.121.1
+100
 Beschluss
 06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
 26.06.2019
 26.06.2019
 06.07.2021
@@ -7041,6 +9005,10 @@ Beschluss
 06.07.2021
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 06.07.2021
 06.07.2021
 06.07.2021
@@ -7068,18 +9036,14 @@ Beschluss
 06.07.2021
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
 06.07.2021
 06.07.2021
+22.06.2022
 
 Inkrafttreten
 01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
 01.08.2019
 01.08.2019
 01.08.2021
@@ -7088,6 +9052,10 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2021
 01.08.2021
@@ -7115,23 +9083,23 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2021
+01.08.2022
 
 Änderung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 geändert
 eingefügt
 geändert
 eingefügt
 geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
 Titel geändert
 geändert
 geändert
@@ -7162,18 +9130,14 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
 21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
 19-045
 19-045
 21-059
@@ -7182,6 +9146,10 @@ BAG-Fundstelle
 21-059
 21-059
 21-059
+22-061
+22-061
+22-061
+22-061
 21-059
 21-059
 21-059
@@ -7209,11 +9177,15 @@ BAG-Fundstelle
 21-059
 21-059
 21-059
+22-061
+22-061
 21-059
 21-059
+22-061
 
-433.121.1
+101
 Element
+Art. 105 Abs. 4
 Art. 106 Abs. 1
 Art. 106 Abs. 2
 Art. 107 Abs. 1
@@ -7241,27 +9213,27 @@ Art. 112 Abs. 1
 Art. 112 Abs. 3
 Art. 112 Abs. 4
 Art. 112 Abs. 5
+Art. 113
+Art. 113
 Art. 113 Abs. 1
+Art. 113 Abs. 1
+Art. 113 Abs. 1
+Art. 120
+Art. 120
+Art. 120 Abs. 1
+Art. 120 Abs. 1
 Art. 127 Abs. 1
 Art. 127 Abs. 1
 Art. 127 Abs. 2
 Art. 127 Abs. 4
+Art. 127 Abs. 4
+Art. 127 Abs. 4
 Art. 128 Abs. 1
 Art. 135a
-Art. 135a
-Art. 137 Abs. 1
-Art. 137 Abs. 3a
-Art. 138 Abs. 2
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Art. A2-1 Abs. 1, a
-Art. A2-1 Abs. 1, b
-Art. A2-1 Abs. 1, c
 
-90
+433.121.1
 Beschluss
+22.06.2022
 06.07.2021
 06.07.2021
 06.07.2021
@@ -7275,6 +9247,7 @@ Beschluss
 26.06.2019
 
 Inkrafttreten
+01.08.2022
 01.08.2021
 01.08.2021
 01.08.2021
@@ -7288,6 +9261,7 @@ Inkrafttreten
 01.08.2019
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -7301,6 +9275,7 @@ aufgehoben
 eingefügt
 
 BAG-Fundstelle
+22-061
 21-059
 21-059
 21-059
@@ -7328,24 +9303,23 @@ BAG-Fundstelle
 06.07.2021
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
 06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 26.06.2019
 06.07.2021
 06.07.2021
 06.07.2021
+22.06.2022
+22.06.2022
 26.06.2019
 09.07.2020
-09.07.2020
-26.06.2019
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-26.06.2019
 
 01.08.2019
 01.08.2021
@@ -7362,24 +9336,23 @@ BAG-Fundstelle
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2019
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
 01.08.2019
 01.06.2020
-01.08.2020
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2019
 
 eingefügt
 aufgehoben
@@ -7396,6 +9369,16 @@ geändert
 geändert
 aufgehoben
 geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -7403,17 +9386,6 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 19-045
 21-059
@@ -7430,37 +9402,58 @@ geändert
 21-059
 21-059
 21-059
+22-061
+22-061
 21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 19-045
 21-059
 21-059
 21-059
+22-061
+22-061
 19-045
 20-070
-20-070
-19-045
-21-059
-21-059
-19-045
-19-045
-21-059
-21-059
-19-045
-19-045
-19-045
 
-91
+433.121.1
 Element
-Art. A2-1 Abs. 1, d
+Art. 135a
+Art. 136 Abs. 2
+Art. 136 Abs. 2
+Art. 137 Abs. 1
+Art. 137 Abs. 3a
+Art. 138 Abs. 2
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Art. A2-1 Abs. 1,
+a
+Art. A2-1 Abs. 1,
+b
+Art. A2-1 Abs. 1,
+c
+Art. A2-1 Abs. 1,
+d
 Art. A2-2
 Art. A2-2 Abs. 1
 Art. A2-2 Abs. 2
 Art. A2-3
-Art. A2-3 Abs. 1, a
-Art. A2-3 Abs. 1, b
-Art. A2-3 Abs. 1, c
-Art. A2-3 Abs. 1, d
-Art. A2-3 Abs. 1, e
+Art. A2-3 Abs. 1,
+a
+Art. A2-3 Abs. 1,
+b
+Art. A2-3 Abs. 1,
+c
+Art. A2-3 Abs. 1,
+d
+Art. A2-3 Abs. 1,
+e
 Art. A2-3 Abs. 1, f
 Art. A2-3 Abs. 3
 Art. A2-3 Abs. 5
@@ -7471,113 +9464,235 @@ Tabelle, "Mündliche Prüfung"
 Art. A3-1 Abs. 1,
 Tabelle, "2" /
 "Schriftliche Prüfung"
+
+102
+Beschluss
+09.07.2020
+22.06.2022
+22.06.2022
+26.06.2019
+06.07.2021
+06.07.2021
+26.06.2019
+26.06.2019
+06.07.2021
+06.07.2021
+26.06.2019
+
+Inkrafttreten
+01.08.2020
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2019
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2019
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+20-070
+22-061
+22-061
+19-045
+21-059
+21-059
+19-045
+19-045
+21-059
+21-059
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+19-045
+19-045
+19-045
+19-045
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+103
+Element
 Art. A3-1 Abs. 1,
-Tabelle, "3" / "Prüfungsfach"
+Tabelle, "3" /
+"Prüfungsfach"
 Art. A3-1 Abs. 1,
-Tabelle, "4" / "Prüfungsfach"
+Tabelle, "4" /
+"Prüfungsfach"
 Art. A3-2 Abs. 1
 Art. A3-2 Abs. 2
 Art. A3-2 Abs. 3
 Art. A3-2 Abs. 4
+Art. A4-2
+Art. A4-2
+Art. A4-3 Abs. 1
+Art. A4-3 Abs. 1
+Art. A4-3 Abs. 2
+Art. A4-3 Abs. 2
+Art. A4-4 Abs. 1
+Art. A4-4 Abs. 1
+Art. A4-4 Abs. 2
+Art. A4-4 Abs. 2
 Art. A5-1 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
+Tabelle, "1" /
+"Prüfungsfach"
 Art. A5-1 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
+Tabelle, "2" /
+"Prüfungsfach"
 Art. A5-1 Abs. 1,
 Tabelle, "2" /
 "Mündliche Prüfung"
 Art. A5-1 Abs. 1,
 Tabelle, "4" /
 "Mündliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
 
 433.121.1
 Beschluss
 26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
 
 Inkrafttreten
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 01.08.2019
 
 Änderung
 geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
 19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
 
 26.06.2019
 
@@ -7591,24 +9706,64 @@ geändert
 26.06.2019
 26.06.2019
 26.06.2019
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 06.07.2021
 
 01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
 
 geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 
 19-045
 19-045
 19-045
 19-045
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 21-059
 
 06.07.2021
@@ -7633,15 +9788,382 @@ geändert
 
 geändert
 
+21-059
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+433.121.1
+Element
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Mündliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Mündliche Prüfung"
+Titel A6b
+Titel A6b
+Art. A6b-1
+Art. A6b-1
+Art. A6b-2
+Art. A6b-2
+Art. A6b-3 Abs. 1
+Art. A6b-3 Abs. 1
+Art. A7a-2 Abs. 1
+Art. A7a-2 Abs. 1
+Art. A7a-3 Abs. 1
+
+104
+Beschluss
+22.06.2022
+
+Inkrafttreten
+01.08.2022
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+105
+Element
+Art. A7a-3 Abs. 1
+Art. A7b-1 Abs. 1,
+Tabelle, "4" /
+"Schriftliche Prüfung"
+Art. A7b-3 Abs. 1
+Art. A7b-3 Abs. 1
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A7c-2 Abs. 1
+Art. A7c-2 Abs. 1
+Art. A7c-3 Abs. 1
+Art. A7c-3 Abs. 1
+Art. A7c-3 Abs. 2
+Art. A7c-3 Abs. 2
+Art. A8-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+
+433.121.1
+Beschluss
+22.06.2022
+26.06.2019
+
+Inkrafttreten
+01.08.2022
+01.08.2019
+
+Änderung
+geändert
+geändert
+
+BAG-Fundstelle
+22-061
+19-045
+
+22.06.2022
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 21-059
 
 433.121.1
 Element
-Art. A7b-1 Abs. 1,
-Tabelle, "4" /
-"Schriftliche Prüfung"
-Art. A8-1 Abs. 1,
-Tabelle, "4" / "Prüfungsfach"
 Art. A8-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
@@ -7651,7 +10173,8 @@ Tabelle, "5" /
 Titel A9.1
 Art. A9-1
 Art. A9-1 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
+Tabelle, "1" /
+"Prüfungsfach"
 Art. A9-1 Abs. 1,
 Tabelle, "Prüfungsfach"
 Art. A9-1 Abs. 1,
@@ -7667,38 +10190,29 @@ Tabelle, "Mündliche Prüfung"
 Art. A9-1 Abs. 1,
 Tabelle, ""
 Art. A9-1 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
+Tabelle, "2" /
+"Prüfungsfach"
 Art. A9-1 Abs. 1,
 Tabelle, "2" /
 "Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "2" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
 
-92
+106
 Beschluss
-26.06.2019
+06.07.2021
 
 Inkrafttreten
-01.08.2019
+01.08.2021
 
 Änderung
 geändert
 
 BAG-Fundstelle
-19-045
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
 21-059
 
 06.07.2021
@@ -7789,13 +10303,24 @@ geändert
 
 21-059
 
-93
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+107
 Element
-Art. A9-1 Abs. 1,
-Tabelle, "2" /
-"Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "3" / "Prüfungsfach"
 Art. A9-1 Abs. 1,
 Tabelle, "3" /
 "Schriftliche Prüfung"
@@ -7803,7 +10328,8 @@ Art. A9-1 Abs. 1,
 Tabelle, "3" /
 "Mündliche Prüfung"
 Art. A9-1 Abs. 1,
-Tabelle, "4" / "Prüfungsfach"
+Tabelle, "4" /
+"Prüfungsfach"
 Art. A9-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
@@ -7817,7 +10343,8 @@ Tabelle, "6"
 Titel A9.2
 Art. A9-2
 Art. A9-2 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
+Tabelle, "1" /
+"Prüfungsfach"
 Art. A9-2 Abs. 1,
 Tabelle, "Prüfungsfach"
 Art. A9-2 Abs. 1,
@@ -7825,6 +10352,13 @@ Tabelle, "1" /
 "Schriftliche Prüfung"
 Art. A9-2 Abs. 1,
 Tabelle, "Schriftliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "1" /
+"Mündliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "Mündliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, ""
 
 433.121.1
 Beschluss
@@ -7837,22 +10371,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
 21-059
 
 06.07.2021
@@ -7943,17 +10461,35 @@ umbenannt
 
 21-059
 
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+umbenannt
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+aufgehoben
+
+21-059
+
 433.121.1
 Element
 Art. A9-2 Abs. 1,
-Tabelle, "1" /
-"Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, ""
-Art. A9-2 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
+Tabelle, "2" /
+"Prüfungsfach"
 Art. A9-2 Abs. 1,
 Tabelle, "2" /
 "Schriftliche Prüfung"
@@ -7971,7 +10507,8 @@ Tabelle, "6"
 Art. A9-2 Abs. 2
 Art. A9-3
 Art. A9-3 Abs. 1,
-Tabelle, "1" / "Prüfungsfach"
+Tabelle, "1" /
+"Prüfungsfach"
 Art. A9-3 Abs. 1,
 Tabelle, "Prüfungsfach"
 Art. A9-3 Abs. 1,
@@ -7982,8 +10519,15 @@ Tabelle, "Schriftliche Prüfung"
 Art. A9-3 Abs. 1,
 Tabelle, "1" /
 "Mündliche Prüfung"
+Art. A9-3 Abs. 1,
+Tabelle, "Mündliche Prüfung"
+Art. A9-3 Abs. 1,
+Tabelle, ""
+Art. A9-3 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
 
-94
+108
 Beschluss
 06.07.2021
 
@@ -7994,30 +10538,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-21-059
-
-06.07.2021
-
-01.08.2021
-
-umbenannt
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-aufgehoben
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
 21-059
 
 06.07.2021
@@ -8116,14 +10636,32 @@ geändert
 
 21-059
 
-95
+06.07.2021
+
+01.08.2021
+
+umbenannt
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+aufgehoben
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+109
 Element
-Art. A9-3 Abs. 1,
-Tabelle, "Mündliche Prüfung"
-Art. A9-3 Abs. 1,
-Tabelle, ""
-Art. A9-3 Abs. 1,
-Tabelle, "2" / "Prüfungsfach"
 Art. A9-3 Abs. 1,
 Tabelle, "2" /
 "Schriftliche Prüfung"
@@ -8150,33 +10688,9 @@ Inkrafttreten
 01.08.2021
 
 Änderung
-umbenannt
+geändert
 
 BAG-Fundstelle
-21-059
-
-06.07.2021
-
-01.08.2021
-
-aufgehoben
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
 21-059
 
 06.07.2021
