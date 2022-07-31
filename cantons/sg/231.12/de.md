@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.12"
 title: "Gebührentarif für die Berufsbildung"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215443/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16771"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für die Berufsbildung
-vom 9. März 2010 (Stand 1. Mai 2022)
+vom 9. März 2010 (Stand 1. August 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -37,6 +37,7 @@ Den Teilnehmenden werden zusätzlich in Rechnung gestellt:
 a)* ergänzend zu den Gebühren nach den Nrn. 1 bis 19, 21 und 22 des Anhangs
 zu diesem Erlass die tatsächlichen Kosten für:
 1. Lehrmittel;
+1bis.*Schulmaterial;
 2. Exkursionen;
 3. externe Prüfungen, wie Sprachdiplome;
 4. Sonderveranstaltungen;
@@ -61,6 +62,25 @@ In Vollzug ab 1. August 2010.
 nGS 45–43
 
 231.12
+Art. 3a*
+
+Gebührenrückerstattung bei vorzeitigem Austritt aus Brückenangebot
+
+Bei vorzeitigem Austritt aus einem Brückenangebot während der Probezeit erstattet die Schule die Gebühren zurück. Davon ausgenommen ist die Gebühr für
+die Anmeldung und das Aufnahmeverfahren.
+1
+
+Bei vorzeitigem Austritt aus einem Brückenangebot nach der Probezeit kann das
+Amt für Berufsbildung auf Gesuch hin die Rückerstattung der Gebühren insbesondere anordnen:
+a) bei unterjährigem Eintritt in eine Lehre;
+b) aus gesundheitlichen Gründen;
+c) bei Wegzug.
+2
+
+Die Höhe der Rückerstattung bemisst sich anteilsmässig nach den besuchten
+Quartalen auf Basis der jährlichen Gebühren.
+3
+
 Art. 4
 
 Schlussbestimmungen
@@ -88,8 +108,11 @@ nGS 43-8.
 Bestimmung
 Erlass
 Art. 2, Abs. 1, a)
+Art. 2, Abs. 1, a), 1bis.
+Art. 3a
 Anhang 1
 Anhang 1
+Anhang –
 Anhang –
 Anhang –
 Anhang –
@@ -101,6 +124,8 @@ Anhang –
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+eingefügt
 Inhalt geändert
 aufgehoben
 eingefügt
@@ -108,6 +133,71 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+45–43
+2015-010
+2022-025
+2022-025
+2015-010
+2015-010
+2015-010
+2015-010
+2015-060
+2015-082
+2015-082
+2020-027
+2022-025
+2022-025
+
+Erlassdatum
+09.03.2010
+14.10.2014
+20.04.2022
+20.04.2022
+14.10.2014
+14.10.2014
+14.10.2014
+14.10.2014
+17.03.2015
+22.09.2015
+22.09.2015
+28.04.2020
+20.04.2022
+20.04.2022
+
+Vollzugsbeginn
+01.08.2010
+01.08.2014
+01.08.2022
+01.08.2022
+01.08.2014
+01.01.2015
+01.01.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2015
+01.06.2020
+01.05.2022
+01.08.2022
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 
@@ -123,57 +213,8 @@ nGS-Fundstelle
 2015-082
 2020-027
 2022-025
-
-Erlassdatum
-09.03.2010
-14.10.2014
-14.10.2014
-14.10.2014
-14.10.2014
-14.10.2014
-17.03.2015
-22.09.2015
-22.09.2015
-28.04.2020
-20.04.2022
-
-Vollzugsbeginn
-01.08.2010
-01.08.2014
-01.08.2014
-01.01.2015
-01.01.2015
-01.08.2015
-01.08.2015
-01.01.2015
-01.08.2015
-01.06.2020
-01.05.2022
-
-Änderungstyp
-Grunderlass
-geändert
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-nGS-Fundstelle
-45–43
-2015-010
-2015-010
-2015-010
-2015-010
-2015-010
-2015-060
-2015-082
-2015-082
-2020-027
+2022-025
+2022-025
 2022-025
 
 * Änderungstabelle - Nach Erlassdatum
@@ -189,19 +230,25 @@ Erlassdatum
 22.09.2015
 28.04.2020
 20.04.2022
+20.04.2022
+20.04.2022
+20.04.2022
 
 Vollzugsbeginn
 01.08.2010
 01.08.2014
+01.01.2015
 01.08.2014
-01.01.2015
-01.01.2015
-01.08.2015
 01.08.2015
 01.01.2015
 01.08.2015
+01.08.2015
+01.01.2015
 01.06.2020
+01.08.2022
+01.08.2022
 01.05.2022
+01.08.2022
 
 Bestimmung
 Erlass
@@ -213,6 +260,9 @@ Anhang –
 Anhang –
 Anhang –
 Anhang –
+Anhang –
+Art. 2, Abs. 1, a), 1bis.
+Art. 3a
 Anhang –
 Anhang –
 
@@ -227,39 +277,62 @@ Nr.
 1	Als Gebühr für das allgemeine Berufsvorbereitungsjahr bezahlen Lernende
 1.12 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 1.22 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
+1.33 für die Anmeldung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2	Als Gebühr für den gestalterischen Vorkurs bezahlen Kursteilnehmende
 2.1
 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 2.2
 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-33
-43
-53
-64	Als Gebühr für die Vorlehre und für den Integrationskurs
+2.33 für das Aufnahmeverfahren  . . . . . . . . . . . . . . . . . . . . . . . . .
+34
+44
+54
+65	Als Gebühr für die Vorlehre und für den Integrationskurs
 für Fremdsprachige bezahlen Lernende je Schuljahr
 6.1
 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
+6.1.13 bei Eintritt im zweiten Quartal  . . . . . . . . . . . . . . . . . . . . . .
+6.1.23 bei Eintritt im dritten Quartal  . . . . . . . . . . . . . . . . . . . . . .
 6.2
 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-73
-83
+6.2.13 bei Eintritt im zweiten Quartal  . . . . . . . . . . . . . . . . . . . . . .
+6.2.23 bei Eintritt im dritten Quartal . . . . . . . . . . . . . . . . . . . . . . .
+74
+84
 
 Fr.
 
 3 450.–
 16 100.–
+200.–
 
 4 200.–
 18 500.–
+200.–
 
 900.–
+675.–
+450.–
 5 600.–
+4 200.–
+2 800.–
 
+1	Ganzer Abschnitt geändert durch Nachtrag vom 13. Dezember 2011, nGS 47–5.
+2	
+Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010, und III. Nachtrag vom
+17. März 2015, nGS 2015-060; in Vollzug ab 1. August 2015.
+3
+Eingefügt durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab 1. August 2022.
+4	Ganzer Abschnitt aufgehoben durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in
+Vollzug ab 1. Januar 2015.
+5	Eingefügt durch IV. Nachtrag vom 22. September 2015, nGS 2015-082.
+
+231.12
 Lehrwerkstätten
 Nr.
 
 9	Als Gebühr für die Lehrwerkstätte für Gestalterinnen /
-Gestalter 5 des Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen bezahlen Lernende je Lehrjahr
+Gestalter 1 des Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen bezahlen Lernende je Lehrjahr
 9.1
 bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
@@ -275,17 +348,6 @@ Fr.
 
 30 000.–
 
-1	Ganzer Abschnitt geändert durch Nachtrag vom 13. Dezember 2011, nGS 47–5.
-2	
-Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010, und III. Nachtrag vom
-17. März 2015, nGS 2015-060; in Vollzug ab 1. August 2015.
-3	Ganzer Abschnitt aufgehoben durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in
-Vollzug ab 1. Januar 2015.
-4	Eingefügt durch IV. Nachtrag vom 22. September 2015, nGS 2015-082.
-5
-Neue Berufsbezeichnung ab Lehrbeginn 2010 / 2011: Grafiker / Grafikerin.
-
-231.12
 Bildung in beruflicher Praxis
 11	Als Gebühr für eine Zwischenprüfung bezahlt, wer deren
 Durchführung verlangt hat  . . . . . . . . . . . . . . . . . . . . . . . . .  50.– bis   400.–
@@ -308,34 +370,57 @@ bezahlen Teilnehmende
 der Abschlussprüfung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  50.– bis   500.–
 15.2 bei Wiederholung der Abschlussprüfung  . . . . . . . . . . . . . .  50.– bis   500.–
 Teilnehmende an anderen Qualifikationsverfahren bezahlen
-16 1	
+16 2	
 10 Prozent der Kosten, jedoch wenigstens oder höchstens 100.– bis 1 500.–
+
+1
+Neue Berufsbezeichnung ab Lehrbeginn 2010 / 2011: Grafiker / Grafikerin.
+2	Geändert durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS 2020-027
+(sGS 231.11).
+
+231.12
 Private Anbieter der schulisch organisierten Grundbildung
+Nr.
+
+Fr.
+
 17	Private Anbieter der schulisch organisierten Grundbildung
 bezahlen für die Aufsichts- und Revisionstätigkeit je Lernende bzw. Lernenden und je Jahr . . . . . . . . . . . . . . . . . . . .
 
 40.–
 
-Bildung der Berufsbildnerinnen und Berufsbildner 2
+Bildung der Berufsbildnerinnen und Berufsbildner 1
 17 bis 	Als Gebühr für die Bildung der Berufsbildnerinnen und
 Berufsbildner bezahlen Teilnehmende
-17 bis.1	mit Wohnsitz oder Anstellung in einem Lehrbetrieb im
+17 bis.12	mit Wohnsitz oder Anstellung in einem Lehrbetrieb im
 Kanton St.Gallen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-17 bis.2 ohne Wohnsitz oder Anstellung im Kanton St.Gallen . . . .
+17 bis.22 ohne Wohnsitz oder Anstellung im Kanton St.Gallen . . . .
 17 bis.33 bei Fernbleiben oder kurzfristiger Abmeldung  . . . . . . . . .
 
-450.–
-650.–
+510.–
+710.–
 50.–
 
-1	Geändert durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS 2020-027
-(sGS 231.11).
-2	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
+Duplikat oder Übersetzung eines Ausweises (Fähigkeitszeugnis,
+Berufsattest, Anlehreausweis) oder Notenauszugs 4
+17 ter.1 Duplikat Ausweis oder Notenauszug  . . . . . . . . . . . . . . . . .
+17 ter.2 Duplikat Ausweis und Notenauszug kombiniert  . . . . . . . .
+17 ter.3 Übersetzung Ausweis oder Notenauszug auf Englisch  . . .
+
+40.–
+60.–
+40.–
+
+1	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
+2
+Geändert durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab 1. August 2022.
 3	
 Eingefügt durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS
 2020-027 (sGS 231.11).
+4	Ganzer Abschnitt eingefügt durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab
+1. August 2022.
 
-231.12
+231.12
 2. Höhere Berufsbildung
 Nr.
 
@@ -385,27 +470,35 @@ sGS 211.82.
 6
 Aufgehoben durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab 1. Mai 2022.
 
-231.12
+231.12
 4. Gestalterischer Vorkurs für Erwachsene 1
 Nr.
 
 21	Als Gebühr für den Vollzeitlehrgang des Gestalterischen
 Vorkurses für Erwachsene (Propädeutikum) bezahlen Teilnehmende
 21.1	mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
-21.2 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-22	Als Gebühr für den berufsbegleitenden Lehrgang des Gestalterischen Vorkurses für Erwachsene (Propädeutikum) bezahlenTeilnehmende
+21.22 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
+21.33 für das Aufnahmeverfahren . . . . . . . . . . . . . . . . . . . . . . . . .
+22	Als Gebühr für den berufsbegleitenden Lehrgang des Gestalterischen Vorkurses für Erwachsene (Propädeutikum) bezahlen Teilnehmende
 22.1 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
-22.22	ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
+22.24	ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
+22.33	für das Aufnahmeverfahren . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Fr.
 
 6 500.–
-13 800.–
+18 000.–
+200.–
 
 9 750.–
 18 000.–
+200.–
 
 1	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2014.
-2	
+2
+Geändert durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab 1. August 2022.
+3
+Eingefügt durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab 1. August 2022.
+4	
 Geändert durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS
 2020-027 (sGS 231.11).
