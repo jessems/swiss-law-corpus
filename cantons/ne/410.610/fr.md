@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.610"
 title: "Arrêté concernant les écolages dans les écoles publiques du canton"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213428/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10865"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les écolages dans les écoles publiques du
 canton
 
 Etat au
-1er janvier 2022
+1er août 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -38,16 +38,21 @@ Les élèves dont les parents ou les représentants légaux sont domiciliés hor
 canton paient, en revanche, un écolage.
 Art. 25) 1Un écolage est perçu pour la fréquentation à plein temps ou en emploi
 des écoles publiques suivantes:
-– Lycée Denis-de-Rougemont;
-– Lycée Jean-Piaget;
-– Lycée Blaise-Cendrars;
-– Centre cantonal professionnel du Littoral neuchâtelois (CPLN);
-– Centre cantonal de formation professionnelle des métiers du bâtiment
-(CPMB);
-– Centre interrégional de formation des Montagnes neuchâteloises (CIFOM).
+a) Lycée Denis-de-Rougemont;
+b) Lycée Jean-Piaget;
+c) Lycée Blaise-Cendrars;
+d) Centre de formation professionnelle neuchâtelois (CPNE).
 2
 
 Sont réservées les dispositions d'écolage des autres écoles.
+
+Art. 36) 1Le tarif des écolages annuels dans les filières professionnelles du
+secondaire 2 est fixé en fonction de la convention intercantonale applicable pour
+les élèves dont les parents ou représentants légaux sont domiciliés dans un
+autre canton.
+Si le canton concerné n’a pas donné son autorisation à la formation, l’écolage
+fixé dans la convention intercantonale sur les contributions dans le domaine de
+2
 
 FO 1998 No 66
 1) RSN 410.10
@@ -55,23 +60,17 @@ FO 1998 No 66
 3) RSN 414.10
 4) Teneur selon A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
 scolaire 2006/2007
-5) Teneur selon A du 10 septembre 2003 (FO 2003 N° 70) avec effet au début de l'année scolaire
-2003-2004, A du 25 mai 2005 avec effet rétroactif au 1er janvier 2005 et A du 8 novembre 2006
-(FO 2006 N° 86) avec effet rétroactif au début de l’année scolaire 2006/2007
+5) Teneur selon A du 25 mai 2005 avec effet rétroactif au 1 er janvier 2005, A du 8 novembre 2006
+(FO 2006 N° 86) avec effet rétroactif au début de l’année scolaire 2006/2007 et A du 22 juin
+2022 (FO 2022 N° 25) avec effet au 1er août 2022
+6) Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 8 novembre 2006 (FO 2006 N° 86)
+avec effet rétroactif au début de l’année scolaire 2006/2007
 
 1
 
 410.610
-Art. 36) 1Le tarif des écolages annuels dans les filières professionnelles du
-secondaire 2 est fixé en fonction de la convention intercantonale applicable pour
-les élèves dont les parents ou représentants légaux sont domiciliés dans un
-autre canton.
-Si le canton concerné n’a pas donné son autorisation à la formation, l’écolage
-fixé dans la convention intercantonale sur les contributions dans le domaine de
 la formation professionnelle initiale est assumé par les parents ou représentants
 légaux de l’élève domicilié dans un autre canton.
-2
-
 L’écolage fixé dans la convention intercantonale sur les contributions dans le
 domaine de la formation professionnelle initiale est assumé par les parents ou
 les représentants légaux domiciliés à l’étranger.
@@ -115,26 +114,29 @@ n’indique aucun canton débiteur au sens de ladite convention.
 
 Le cas des échanges scolaires est réservé.
 
-6)
+Art. 3c11) Les montants arrêtés ci-devant seront modifiés lorsque l’indice
+suisse des prix à la consommation établi par le Département fédéral de
+l’économie aura varié de 10 points par rapport à l’indice de fin août 2006.
+Art. 3d12) 1Pour les cours relevant de la formation continue, sous déduction des
+contributions fédérales ou de tiers, les frais sont à la charge des apprenants.
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 8 novembre 2006 (FO 2006 N° 86)
-avec effet rétroactif au début de l’année scolaire 2006/2007
-7) Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
+Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
 scolaire 2006/2007
 8) Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
 scolaire 2006/2007 et modifié par A du 12 juin 2019 (FO 2019 N° 24) avec effet à la rentrée
 scolaire 2019-2020
 9) RS 412.101.61
 10) RSN 414.210
+11) Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
+scolaire 2006/2007
+12) Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
+scolaire 2006/2007 et modifié par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er
+janvier 2022
+7)
 
 2
 
 410.610
-Art. 3c11) Les montants arrêtés ci-devant seront modifiés lorsque l’indice
-suisse des prix à la consommation établi par le Département fédéral de
-l’économie aura varié de 10 points par rapport à l’indice de fin août 2006.
-Art. 3d12) 1Pour les cours relevant de la formation continue, sous déduction des
-contributions fédérales ou de tiers, les frais sont à la charge des apprenants.
 2
 
 Ces frais sont perçus sous la forme de finances de cours fixées par les
@@ -181,21 +183,6 @@ ces filières pour la deuxième fois ou pour les élèves dont les parents,
 représentants légaux sont domiciliés à l’étranger.
 Art. 415) 1Les communes sièges d'écoles primaires, secondaires, du degré
 inférieur, de statut communal ou intercommunal ont également la faculté
-Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
-scolaire 2006/2007
-12) Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
-scolaire 2006/2007 et modifié par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er
-janvier 2022
-13) RSN 414.110
-14) Introduit par A du 12 juin 2019 (FO 2019 N° 24) avec effet à la rentrée scolaire 2019-2020
-15) Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 er janvier 2005 et A
-du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année scolaire
-2006/2007. La désignation du département a été adaptée en application de l'article 12 de l'A
-11)
-
-3
-
-410.610
 d'exiger un écolage des élèves dont les parents ou les représentants légaux
 sont domiciliés hors du canton. Le montant de l'écolage est, en principe, fixé
 selon les normes de l'article 3.
@@ -203,6 +190,23 @@ selon les normes de l'article 3.
 
 Le Département de la formation, de la digitalisation et des sports (ci-après: le
 département) statue sur les cas spéciaux.
+
+13)
+
+RSN 414.110
+Introduit par A du 12 juin 2019 (FO 2019 N° 24) avec effet à la rentrée scolaire 2019-2020
+15) Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 er janvier 2005 et A
+du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année scolaire
+2006/2007. La désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
+juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+14)
+
+3
+
+410.610
 Art. 516) 1Le département est chargé de l'application du présent arrêté qui
 abroge celui du 25 octobre 199517).
 2
@@ -219,12 +223,9 @@ débutant à la rentrée 2006.
 Les nouveaux tarifs des écolages s'appliqueront à tous les apprenants dès la
 rentrée scolaire 2007-2008, pour les formations débutant à la rentrée 2007.
 
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
-juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
-16) Teneur selon A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
+Teneur selon A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
 scolaire 2006/2007
 17) FO 1995 No 83
+16)
 
 4
