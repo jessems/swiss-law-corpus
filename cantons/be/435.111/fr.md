@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214839/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP)
-du 09.11.2005 (état au 01.03.2022)
+du 09.11.2005 (état au 01.08.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP)1),
@@ -818,22 +818,23 @@ Son volume correspond aux trois quarts de celui du pool de direction. *
 
 3
 
-Il est augmenté d’un pourcentage de degré d’occupation équivalant à
+Il est augmenté: *
 
-a
-b
-
+a * d’un pourcentage de degré d’occupation équivalant à une demi-leçon par
+classe pour rétribuer la fonction de maîtrise de classe dans le cadre des
+formations professionnelles initiales duales,
+b * d’un pourcentage de degré d’occupation équivalant à une leçon entière
+par classe pour rétribuer la fonction de maîtrise de classe dans le cadre
+des formations à plein temps, et
 1)
 
-une demi-leçon par classe pour les formations professionnelles initiales
-duales menant au certificat fédéral de capacité (CFC) et
-une leçon entière par classe pour les formations à plein temps et les formations professionnelles initiales duales menant à l’attestation fédérale
-de formation professionnelle (AFP).
 RSB 430.251.0
 
 17
+c*
 
 435.111
+pour rétribuer l’accomplissement de tâches qui concernent toute l'école.
 
 Art. 47c * Emploi des ressources des pools au degré secondaire II
 1
@@ -4614,6 +4615,10 @@ Décision
 02.02.2022
 02.02.2022
 02.02.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 
 435.111
 Entrée en vigueur
@@ -4640,6 +4645,10 @@ Entrée en vigueur
 01.03.2022
 01.03.2022
 01.03.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Elément
 
@@ -4670,6 +4679,10 @@ Art. 4 al. 2
 Art. 40 al. 2a
 Art. 69 al. 1
 Art. 102 al. 2
+Art. 47b al. 3
+Art. 47b al. 3, a
+Art. 47b al. 3, b
+Art. 47b al. 3, c
 
 modifié
 modifié
@@ -4694,6 +4707,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 
 20-098
 20-098
@@ -4718,6 +4735,10 @@ modifié
 22-010
 22-010
 22-010
+22-057
+22-057
+22-057
+22-057
 
 435.111
 
@@ -5212,6 +5233,10 @@ Art. 47a al. 1
 Art. 47b
 Art. 47b al. 1
 Art. 47b al. 2
+Art. 47b al. 3
+Art. 47b al. 3, a
+Art. 47b al. 3, b
+Art. 47b al. 3, c
 Art. 47c
 Art. 47c al. 2
 Art. 48
@@ -5229,10 +5254,6 @@ Art. 50 al. 3, a
 Art. 50 al. 3, a
 Art. 50 al. 3, b
 Art. 50 al. 4
-Art. 51 al. 5
-Art. 52 al. 2
-Art. 54 al. 1
-Art. 54 al. 4
 
 08.04.2009
 28.03.2007
@@ -5257,6 +5278,10 @@ Art. 54 al. 4
 29.10.2014
 05.07.2017
 05.07.2017
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 05.07.2017
 16.09.2020
 29.10.2014
@@ -5273,10 +5298,6 @@ Art. 54 al. 4
 22.08.2018
 16.09.2020
 22.08.2018
-08.04.2009
-20.06.2012
-29.10.2014
-16.09.2020
 08.04.2009
 
 Entrée en vigueur
@@ -5303,6 +5324,10 @@ Entrée en vigueur
 01.08.2015
 01.08.2017
 01.08.2017
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2017
 01.11.2020
 01.01.2015
@@ -5319,10 +5344,6 @@ Entrée en vigueur
 01.10.2018
 01.11.2020
 01.10.2018
-01.07.2009
-01.09.2012
-01.01.2015
-01.11.2020
 01.07.2009
 
 Modification
@@ -5352,6 +5373,10 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -5369,10 +5394,6 @@ introduit
 modifié
 introduit
 abrogé
-introduit
-modifié
-modifié
-modifié
 
 09-46
 07-57
@@ -5397,6 +5418,10 @@ modifié
 14-104
 17-036
 17-036
+22-057
+22-057
+22-057
+22-057
 17-036
 20-098
 14-104
@@ -5413,10 +5438,6 @@ modifié
 18-059
 20-098
 18-059
-09-46
-12-56
-14-104
-20-098
 09-46
 
 65
@@ -5427,6 +5448,10 @@ Elément
 
 Décision
 
+Art. 51 al. 5
+Art. 52 al. 2
+Art. 54 al. 1
+Art. 54 al. 4
 Art. 57 al. 1
 Art. 58 al. 1
 Art. 58 al. 1
@@ -5467,11 +5492,11 @@ Art. 69 al. 2, b
 Art. 69 al. 2, c
 Art. 69 al. 2, d
 Art. 69 al. 3
-Art. 70 al. 2
-Art. 71 al. 1
-Art. 71 al. 2
-Art. 71 al. 2
 
+20.06.2012
+29.10.2014
+16.09.2020
+08.04.2009
 16.09.2020
 03.07.2019
 16.09.2020
@@ -5512,12 +5537,12 @@ Art. 71 al. 2
 23.05.2018
 23.05.2018
 16.09.2020
-16.09.2020
-29.10.2014
-29.10.2014
-16.09.2020
 
 Entrée en vigueur
+01.09.2012
+01.01.2015
+01.11.2020
+01.07.2009
 01.11.2020
 01.08.2019
 01.11.2020
@@ -5558,15 +5583,15 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.11.2020
-01.11.2020
-01.01.2015
-01.01.2015
-01.11.2020
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5607,11 +5632,11 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
 
+12-56
+14-104
+20-098
+09-46
 20-098
 19-044
 20-098
@@ -5652,10 +5677,6 @@ modifié
 18-043
 18-043
 20-098
-20-098
-14-104
-14-104
-20-098
 
 435.111
 
@@ -5665,6 +5686,10 @@ Elément
 
 Décision
 
+Art. 70 al. 2
+Art. 71 al. 1
+Art. 71 al. 2
+Art. 71 al. 2
 Art. 71 al. 3
 Art. 72
 Art. 73 al. 1
@@ -5705,13 +5730,13 @@ Titre 3.1
 Art. 88
 Art. 88
 Art. 89
-Art. 90
-Titre 3.2
-Art. 91
-Art. 91 al. 1
 
 16.09.2020
 29.10.2014
+29.10.2014
+16.09.2020
+16.09.2020
+29.10.2014
 16.09.2020
 16.09.2020
 16.09.2020
@@ -5750,14 +5775,14 @@ Art. 91 al. 1
 29.10.2014
 05.07.2017
 29.10.2014
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
 
 Entrée en vigueur
 01.11.2020
 01.01.2015
+01.01.2015
+01.11.2020
+01.11.2020
+01.01.2015
 01.11.2020
 01.11.2020
 01.11.2020
@@ -5796,10 +5821,6 @@ Entrée en vigueur
 01.01.2015
 01.08.2017
 01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
 
 Modification
 
@@ -5810,6 +5831,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -5845,13 +5870,13 @@ abrogé
 modifié
 abrogé
 abrogé
-abrogé
-modifié
-modifié
-modifié
 
 20-098
 14-104
+14-104
+20-098
+20-098
+14-104
 20-098
 20-098
 20-098
@@ -5890,10 +5915,6 @@ modifié
 14-104
 17-036
 14-104
-14-104
-17-036
-14-104
-17-036
 
 67
 
@@ -5903,6 +5924,10 @@ Elément
 
 Décision
 
+Art. 90
+Titre 3.2
+Art. 91
+Art. 91 al. 1
 Art. 91a
 Art. 91a
 Art. 91a al. 1
@@ -5943,11 +5968,11 @@ Art. 102 al. 2
 Art. 102 al. 3
 Art. 103 al. 1
 Art. 104 al. 1
-Art. 104 al. 1, f
-Art. 104 al. 2
-Titre 4.3
-Art. 105 al. 1
 
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
 29.10.2014
 05.07.2017
 05.07.2017
@@ -5988,12 +6013,12 @@ Art. 105 al. 1
 16.09.2020
 16.09.2020
 16.09.2020
-29.10.2014
-29.10.2014
-29.10.2014
-03.07.2019
 
 Entrée en vigueur
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
 01.01.2015
 01.08.2017
 01.08.2017
@@ -6034,15 +6059,15 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
-01.01.2015
-01.01.2015
-01.01.2015
-01.08.2019
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+modifié
 introduit
 titre modifié
 modifié
@@ -6070,10 +6095,6 @@ modifié
 introduit
 titre modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -6088,6 +6109,10 @@ modifié
 modifié
 modifié
 
+14-104
+17-036
+14-104
+17-036
 14-104
 17-036
 17-036
@@ -6128,10 +6153,6 @@ modifié
 20-098
 20-098
 20-098
-14-104
-14-104
-14-104
-19-044
 
 435.111
 
@@ -6141,6 +6162,10 @@ Elément
 
 Décision
 
+Art. 104 al. 1, f
+Art. 104 al. 2
+Titre 4.3
+Art. 105 al. 1
 Art. 105 al. 1
 Art. 105 al. 3
 Titre 5
@@ -6181,11 +6206,11 @@ Art. 120
 Art. 120 al. 2
 Art. 121
 Art. 121 al. 1
-Art. 121 al. 2
-Art. 121 al. 3
-Art. 122 al. 1
-Art. 122 al. 2
 
+29.10.2014
+29.10.2014
+29.10.2014
+03.07.2019
 16.09.2020
 08.04.2009
 08.04.2009
@@ -6226,12 +6251,12 @@ Art. 122 al. 2
 29.10.2014
 29.10.2014
 29.10.2014
-08.04.2009
-29.10.2014
-16.09.2020
-16.09.2020
 
 Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2019
 01.11.2020
 01.07.2009
 01.07.2009
@@ -6272,16 +6297,16 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
-01.07.2009
-01.01.2015
-01.11.2020
-01.11.2020
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -6320,12 +6345,12 @@ introduit
 titre modifié
 modifié
 titre modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 
+14-104
+14-104
+14-104
+19-044
 20-098
 09-46
 09-46
@@ -6366,10 +6391,6 @@ modifié
 14-104
 14-104
 14-104
-09-46
-14-104
-20-098
-20-098
 
 69
 
@@ -6379,6 +6400,10 @@ Elément
 
 Décision
 
+Art. 121 al. 2
+Art. 121 al. 3
+Art. 122 al. 1
+Art. 122 al. 2
 Art. 122 al. 3
 Art. 123
 Art. 125 al. 1
@@ -6419,11 +6444,11 @@ Art. 135 al. 1
 Art. 136 al. 1
 Art. 137
 Art. 138 al. 1
-Titre 7.5
-Art. 139a
-Art. 139a al. 1
-Art. 141 al. 1
 
+08.04.2009
+29.10.2014
+16.09.2020
+16.09.2020
 20.01.2010
 29.10.2014
 16.09.2020
@@ -6464,12 +6489,12 @@ Art. 141 al. 1
 07.11.2007
 08.04.2009
 16.09.2020
-20.01.2010
-20.01.2010
-16.09.2020
-16.09.2020
 
 Entrée en vigueur
+01.07.2009
+01.01.2015
+01.11.2020
+01.11.2020
 01.01.2010
 01.01.2015
 01.11.2020
@@ -6510,15 +6535,15 @@ Entrée en vigueur
 01.08.2008
 01.07.2009
 01.11.2020
-01.01.2010
-01.01.2010
-01.11.2020
-01.11.2020
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -6558,12 +6583,12 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
-introduit
-introduit
-modifié
 modifié
 
+09-46
+14-104
+20-098
+20-098
 10-20
 14-104
 20-098
@@ -6604,10 +6629,6 @@ modifié
 08-9
 09-46
 20-098
-10-20
-10-20
-20-098
-20-098
 
 435.111
 
@@ -6617,6 +6638,10 @@ Elément
 
 Décision
 
+Titre 7.5
+Art. 139a
+Art. 139a al. 1
+Art. 141 al. 1
 Art. 141 al. 1, e
 Art. 141 al. 1, g
 Art. 141 al. 1, l
@@ -6641,6 +6666,10 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 
+20.01.2010
+20.01.2010
+16.09.2020
+16.09.2020
 05.07.2017
 05.07.2017
 08.04.2009
@@ -6666,6 +6695,10 @@ Art. A1-4
 29.10.2014
 
 Entrée en vigueur
+01.01.2010
+01.01.2010
+01.11.2020
+01.11.2020
 01.08.2017
 01.08.2017
 01.07.2009
@@ -6694,6 +6727,10 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -6718,6 +6755,10 @@ abrogé
 abrogé
 abrogé
 
+10-20
+10-20
+20-098
+20-098
 17-036
 17-036
 09-46

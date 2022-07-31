@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214839/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)
-vom 09.11.2005 (Stand 01.03.2022)
+vom 09.11.2005 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 59 des Gesetzes vom 14. Juni 2005 über die Berufsbildung,
@@ -755,19 +755,14 @@ Der Pool für Spezialaufgaben beträgt drei Viertel des Schulleitungspools. *
 
 3
 
-Er wird mit entsprechenden Beschäftigungsgradprozenten wie folgt erhöht:
+Er wird erhöht: *
 
-a
-b
+a * zur Abgeltung der Klassenleitung pro Klasse der dualen Grundbildung um
+die je einer halben Lektion entsprechenden Beschäftigungsgradprozente,
+b * zur Abgeltung der Kassenleitung pro Klasse der Vollzeitausbildung um die
+je einer Lektion entsprechenden Beschäftigungsgradprozente und
+c * zur Wahrnehmung von schulübergreifenden Aufgaben.
 
-mit einer halben Lektion pro Klasse in der dualen Grundbildung mit eidgenössischem Fähigkeitszeugnis (EFZ) und
-mit einer ganzen Lektion pro Klasse in der Vollzeitausbildung und der
-dualen Grundbildung mit eidgenössischem Berufsattest (EBA).
-
-Art. 47c * Verwendung der Poolressourcen der Sekundarstufe II
-1
-Die Poolressourcen werden in der Regel für Anstellungen verwendet, die sich
-nach der Gesetzgebung über die Anstellung der Lehrkräfte richten.
 1)
 
 BSG 430.251.0
@@ -776,6 +771,10 @@ BSG 430.251.0
 
 16
 
+Art. 47c * Verwendung der Poolressourcen der Sekundarstufe II
+1
+Die Poolressourcen werden in der Regel für Anstellungen verwendet, die sich
+nach der Gesetzgebung über die Anstellung der Lehrkräfte richten.
 2
 
 Sie können mit Zustimmung der Abteilung Berufsfachschulen des Mittelschulund Berufsbildungsamts *
@@ -4507,6 +4506,10 @@ Inkrafttreten
 02.02.2022
 02.02.2022
 02.02.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 
 01.01.2022
 01.01.2022
@@ -4515,6 +4518,10 @@ Inkrafttreten
 01.03.2022
 01.03.2022
 01.03.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Art. 128 Abs. 3
@@ -4539,6 +4546,10 @@ Art. 4 Abs. 2
 Art. 40 Abs. 2a
 Art. 69 Abs. 1
 Art. 102 Abs. 2
+Art. 47b Abs. 3
+Art. 47b Abs. 3, a
+Art. 47b Abs. 3, b
+Art. 47b Abs. 3, c
 
 Änderung
 geändert
@@ -4579,6 +4590,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 21-116
 21-116
@@ -4587,6 +4602,10 @@ geändert
 22-010
 22-010
 22-010
+22-057
+22-057
+22-057
+22-057
 
 435.111
 
@@ -5073,6 +5092,10 @@ Art. 47a Abs. 1
 Art. 47b
 Art. 47b Abs. 1
 Art. 47b Abs. 2
+Art. 47b Abs. 3
+Art. 47b Abs. 3, a
+Art. 47b Abs. 3, b
+Art. 47b Abs. 3, c
 Art. 47c
 Art. 47c Abs. 2
 Art. 48
@@ -5093,10 +5116,6 @@ Art. 50 Abs. 4
 Art. 51 Abs. 5
 Art. 52 Abs. 2
 Art. 54 Abs. 1
-Art. 54 Abs. 4
-Art. 57 Abs. 1
-Art. 58 Abs. 1
-Art. 58 Abs. 1
 
 62
 Beschluss
@@ -5121,6 +5140,10 @@ Beschluss
 29.10.2014
 05.07.2017
 05.07.2017
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 05.07.2017
 16.09.2020
 29.10.2014
@@ -5140,10 +5163,6 @@ Beschluss
 08.04.2009
 20.06.2012
 29.10.2014
-16.09.2020
-08.04.2009
-16.09.2020
-03.07.2019
 16.09.2020
 
 Inkrafttreten
@@ -5168,6 +5187,10 @@ Inkrafttreten
 01.08.2015
 01.08.2017
 01.08.2017
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2017
 01.11.2020
 01.01.2015
@@ -5187,10 +5210,6 @@ Inkrafttreten
 01.07.2009
 01.09.2012
 01.01.2015
-01.11.2020
-01.07.2009
-01.11.2020
-01.08.2019
 01.11.2020
 
 Änderung
@@ -5215,6 +5234,10 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -5233,10 +5256,6 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -5262,6 +5281,10 @@ BAG-Fundstelle
 14-104
 17-036
 17-036
+22-057
+22-057
+22-057
+22-057
 17-036
 20-098
 14-104
@@ -5282,13 +5305,13 @@ BAG-Fundstelle
 12-56
 14-104
 20-098
-09-46
-20-098
-19-044
-20-098
 
 63
 Element
+Art. 54 Abs. 4
+Art. 57 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 1
 Art. 58 Abs. 1, a
 Art. 58 Abs. 1, b
 Art. 58 Abs. 1, c
@@ -5330,13 +5353,13 @@ Art. 70 Abs. 2
 Art. 71 Abs. 1
 Art. 71 Abs. 2
 Art. 71 Abs. 2
-Art. 71 Abs. 3
-Art. 72
-Art. 73 Abs. 1
-Art. 74 Abs. 1
 
 435.111
 Beschluss
+08.04.2009
+16.09.2020
+03.07.2019
+16.09.2020
 03.07.2019
 03.07.2019
 03.07.2019
@@ -5378,12 +5401,12 @@ Beschluss
 29.10.2014
 29.10.2014
 16.09.2020
-16.09.2020
-29.10.2014
-16.09.2020
-16.09.2020
 
 Inkrafttreten
+01.07.2009
+01.11.2020
+01.08.2019
+01.11.2020
 01.08.2019
 01.08.2019
 01.08.2019
@@ -5425,12 +5448,12 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.11.2020
-01.11.2020
-01.01.2015
-01.11.2020
-01.11.2020
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5472,12 +5495,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+09-46
+20-098
+19-044
+20-098
 19-044
 19-044
 19-044
@@ -5519,13 +5542,13 @@ BAG-Fundstelle
 14-104
 14-104
 20-098
-20-098
-14-104
-20-098
-20-098
 
 435.111
 Element
+Art. 71 Abs. 3
+Art. 72
+Art. 73 Abs. 1
+Art. 74 Abs. 1
 Art. 75 Abs. 1
 Art. 75 Abs. 4
 Art. 75 Abs. 4
@@ -5567,10 +5590,6 @@ Titel 3.2
 Art. 91
 Art. 91 Abs. 1
 Art. 91a
-Art. 91a
-Art. 91a Abs. 1
-Art. 91a Abs. 1, a
-Art. 91a Abs. 1, b
 
 64
 Beschluss
@@ -5578,6 +5597,10 @@ Beschluss
 29.10.2014
 16.09.2020
 16.09.2020
+16.09.2020
+29.10.2014
+16.09.2020
+16.09.2020
 20.06.2012
 20.06.2012
 05.07.2017
@@ -5615,16 +5638,16 @@ Beschluss
 29.10.2014
 05.07.2017
 29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
 
 Inkrafttreten
 01.11.2020
 01.01.2015
 01.11.2020
 01.11.2020
+01.11.2020
+01.01.2015
+01.11.2020
+01.11.2020
 01.09.2012
 01.09.2012
 01.08.2017
@@ -5662,13 +5685,13 @@ Inkrafttreten
 01.01.2015
 01.08.2017
 01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -5709,16 +5732,16 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
 20-098
 14-104
 20-098
 20-098
+20-098
+14-104
+20-098
+20-098
 12-56
 12-56
 17-036
@@ -5756,13 +5779,13 @@ BAG-Fundstelle
 14-104
 17-036
 14-104
-17-036
-17-036
-17-036
-17-036
 
 65
 Element
+Art. 91a
+Art. 91a Abs. 1
+Art. 91a Abs. 1, a
+Art. 91a Abs. 1, b
 Art. 91a Abs. 2
 Art. 91a Abs. 2, a
 Art. 91a Abs. 2, b
@@ -5804,13 +5827,13 @@ Titel 4.3
 Art. 105 Abs. 1
 Art. 105 Abs. 1
 Art. 105 Abs. 3
-Titel 5
-Art. 106 Abs. 1
-Art. 106 Abs. 3
-Art. 107 Abs. 1
 
 435.111
 Beschluss
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
 05.07.2017
 05.07.2017
 05.07.2017
@@ -5852,12 +5875,12 @@ Beschluss
 03.07.2019
 16.09.2020
 08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
 
 Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -5899,12 +5922,12 @@ Inkrafttreten
 01.08.2019
 01.11.2020
 01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
 
 Änderung
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -5946,12 +5969,12 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+17-036
+17-036
+17-036
+17-036
 17-036
 17-036
 17-036
@@ -5993,13 +6016,13 @@ BAG-Fundstelle
 19-044
 20-098
 09-46
-09-46
-09-46
-09-46
-09-46
 
 435.111
 Element
+Titel 5
+Art. 106 Abs. 1
+Art. 106 Abs. 3
+Art. 107 Abs. 1
 Art. 107 Abs. 1
 Art. 107 Abs. 2
 Art. 108
@@ -6041,13 +6064,13 @@ Art. 122 Abs. 2
 Art. 122 Abs. 3
 Art. 123
 Art. 125 Abs. 1
-Art. 128 Abs. 1
-Art. 128 Abs. 3
-Art. 128 Abs. 3
-Art. 130
 
 66
 Beschluss
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
 10.01.2013
 10.01.2013
 08.04.2009
@@ -6089,12 +6112,12 @@ Beschluss
 20.01.2010
 29.10.2014
 16.09.2020
-08.04.2009
-08.04.2009
-16.09.2020
-20.06.2012
 
 Inkrafttreten
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
 01.08.2013
 01.08.2013
 01.07.2009
@@ -6136,15 +6159,15 @@ Inkrafttreten
 01.01.2010
 01.01.2015
 01.11.2020
-01.07.2009
-01.07.2009
-01.11.2020
-01.09.2012
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -6183,12 +6206,12 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-Titel geändert
 
 BAG-Fundstelle
+09-46
+09-46
+09-46
+09-46
 13-9
 13-9
 09-46
@@ -6230,13 +6253,13 @@ BAG-Fundstelle
 10-20
 14-104
 20-098
-09-46
-09-46
-20-098
-12-56
 
 67
 Element
+Art. 128 Abs. 1
+Art. 128 Abs. 3
+Art. 128 Abs. 3
+Art. 130
 Art. 130 Abs. 1
 Art. 130 Abs. 1
 Art. 130 Abs. 1
@@ -6279,13 +6302,13 @@ Art. 138 Abs. 1
 Titel 7.5
 Art. 139a
 Art. 139a Abs. 1
-Art. 141 Abs. 1
-Art. 141 Abs. 1, e
-Art. 141 Abs. 1, g
-Art. 141 Abs. 1, l
 
 435.111
 Beschluss
+08.04.2009
+08.04.2009
+16.09.2020
+20.06.2012
 20.06.2012
 29.10.2014
 24.11.2021
@@ -6294,6 +6317,10 @@ Beschluss
 05.07.2017
 
 Inkrafttreten
+01.07.2009
+01.07.2009
+01.11.2020
+01.09.2012
 01.09.2012
 01.01.2015
 01.01.2022
@@ -6305,11 +6332,19 @@ Inkrafttreten
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
 
 BAG-Fundstelle
+09-46
+09-46
+20-098
+12-56
 12-56
 14-104
 21-116
@@ -6391,10 +6426,6 @@ aufgehoben
 20.01.2010
 20.01.2010
 16.09.2020
-16.09.2020
-05.07.2017
-05.07.2017
-08.04.2009
 
 01.08.2017
 01.01.2022
@@ -6418,10 +6449,6 @@ aufgehoben
 01.01.2010
 01.01.2010
 01.11.2020
-01.11.2020
-01.08.2017
-01.08.2017
-01.07.2009
 
 aufgehoben
 eingefügt
@@ -6444,10 +6471,6 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
 geändert
 
 17-036
@@ -6472,13 +6495,13 @@ geändert
 10-20
 10-20
 20-098
-20-098
-17-036
-17-036
-09-46
 
 435.111
 Element
+Art. 141 Abs. 1
+Art. 141 Abs. 1, e
+Art. 141 Abs. 1, g
+Art. 141 Abs. 1, l
 Art. 141 Abs. 1, m
 Art. 141 Abs. 1, o
 Art. 141 Abs. 1, p
@@ -6503,6 +6526,10 @@ Art. A1-4
 
 68
 Beschluss
+16.09.2020
+05.07.2017
+05.07.2017
+08.04.2009
 29.10.2014
 29.10.2014
 29.10.2014
@@ -6522,6 +6549,10 @@ Beschluss
 08.04.2009
 
 Inkrafttreten
+01.11.2020
+01.08.2017
+01.08.2017
+01.07.2009
 01.01.2015
 01.01.2015
 01.01.2015
@@ -6541,6 +6572,10 @@ Inkrafttreten
 01.07.2009
 
 Änderung
+geändert
+aufgehoben
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -6560,6 +6595,10 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+20-098
+17-036
+17-036
+09-46
 14-104
 14-104
 14-104
