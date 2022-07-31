@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215021/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. April 2022)
+Vom 21. März 2006 (Stand 1. August 2022)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -598,12 +598,13 @@ juristische Beratung der Departemente ohne eigenes juristisches
 Personal,
 i.
 Gesetzessammlung,
+k. *
+……
 1
 
 11
 
 II A/3/3
-k.
 l.
 m.
 n. *
@@ -612,7 +613,6 @@ p. *
 q. *
 r.
 
-Sekretariat Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz,
 Koordinationsstelle Statistik,
 Beglaubigungen und Apostillen,
 ……
@@ -674,15 +674,17 @@ Art. A1-3 Departement Bildung und Kultur
 Zu den Aufgaben des Departements Bildung und Kultur gehören insbesondere:
 a. *
 Volksschule,
+b.
+Sonderschulung,
+c. *
+Lehrmittelverlag,
 1
 
 12
 
 II A/3/3
-b.
-c. *
 d. *
-e.
+e. *
 f.
 g.
 h.
@@ -694,11 +696,10 @@ n.
 o.
 p.
 q. *
+r. *
 
-Sonderschulung,
-Lehrmittelverlag,
 Abklärung,
-Beratung für Fremdsprachige,
+Integration,
 schulisches Zusatzangebot,
 Berufsbildung und Berufsberatung,
 Mittelschulen,
@@ -710,6 +711,7 @@ Kulturpflege,
 Ortsbildschutz und Denkmalpflege,
 Archäologie und naturwissenschaftliche Sammlung.
 Familienfragen
+Fragen der Gleichstellung
 
 Art. A1-4 Departement Bau und Umwelt
 Zu den Aufgaben des Departements Bau und Umwelt gehören insbesondere:
@@ -877,8 +879,7 @@ Weibeldienst
 0.9.
 Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ
 zugewiesen)
-0.10. * Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz (gemäss Art. 25 Abs. 2
-RVOG administrativ zugewiesen)
+0.10. * ……
 0.11.
 Finanzkontrolle
 (gemäss
@@ -913,6 +914,10 @@ Abteilung natürliche Personen
 Abteilung juristische Personen
 3.
 Abteilung Verrechnungssteuer
+4.
+Abteilung Spezialsteuern
+5. *
+Abteilung Zentrale Dienste
 1
 
 1)
@@ -928,10 +933,6 @@ d.
 
 e. *
 
-4.
-Abteilung Spezialsteuern
-5. *
-Abteilung Zentrale Dienste
 5.1.
 Quellensteuer
 5.2. *
@@ -965,12 +966,10 @@ Hauptabteilung Volksschule und Sport
 Sport
 0.2.
 Sonderpädagogik
-0.3. *
-Integration
-0.4. *
+0.3.–0.4. *
 ……
 0.5. *
-Familie
+Gesellschaft
 1.
 Abteilung Volksschule
 1.1.
@@ -1004,29 +1003,29 @@ RVOG administrativ zugewiesen)
 Gewerblich-industrielle Berufsfachschule mit Brückenangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 4. *
 Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+5. *
+……
+d.
+Hauptabteilung Kultur
+0.1.
+Landesarchiv
 1
 
 16
 
 II A/3/3
-d.
-
-5. *
-……
-Hauptabteilung Kultur
-0.1.
-Landesarchiv
 0.2.
-Kulturpflege
 0.3.
-Kommission zur Förderung des kulturellen Lebens (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 0.4.
-Naturwissenschaftliche Sammlung
 0.5.
-Ortsbildschutz und Denkmalpflege
 0.6.
-Archäologie
 1.
+
+Kulturpflege
+Kommission zur Förderung des kulturellen Lebens (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+Naturwissenschaftliche Sammlung
+Ortsbildschutz und Denkmalpflege
+Archäologie
 Abteilung Landesbibliothek
 
 Art. A2-4 * Departement Bau und Umwelt
@@ -1091,20 +1090,18 @@ Abteilung Wald und Naturgefahren
 Wald
 2.2.
 Naturgefahren
+3.
+Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
+3.1.
+Kantonale
+Jägerprüfungskommission
+(gemäss
+Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 1
 
 17
 
 II A/3/3
-3.
-3.1.
-
-Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
-Kantonale
-Jägerprüfungskommission
-(gemäss
-Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-
 Art. A2-5 * Departement Volkswirtschaft und Inneres
 Das Departement Volkswirtschaft und Inneres ist wie folgt gegliedert:
 a.
@@ -1176,20 +1173,19 @@ Stützpunkten Nord, Mitte, Süd angeboten)
 Alimentenhilfe
 2.3.
 Opferberatungsstelle
-1
-
-18
-
-II A/3/3
-
-d. *
-
 2.4.
 strafrechtliche Mandate
 2.5.
 zivilrechtliche Mandate
 2.6.
 Pflegekinder
+1
+
+18
+
+II A/3/3
+d. *
+
 Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
 1. *
@@ -1265,20 +1261,15 @@ Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
 0.1.
 Gebäudeversicherung im Monopol
+0.2.
+Kulturschadenfonds
+0.3. *
+Versicherung im Wettbewerb
+0.4. *
+Prävention und Intervention
 1
 
 19
-
-II A/3/3
-0.2.
-0.3. *
-0.4. *
-
-20
-
-Kulturschadenfonds
-Versicherung im Wettbewerb
-Prävention und Intervention
 
 II A/3/3
 
@@ -1663,7 +1654,7 @@ geändert
 
 SBE 2014 22
 
-21
+20
 
 II A/3/3
 Beschluss
@@ -2086,7 +2077,7 @@ eingefügt
 
 SBE 2021 14
 
-22
+21
 
 II A/3/3
 Beschluss
@@ -2259,7 +2250,67 @@ geändert
 
 SBE 2022 11
 
-23
+29.03.2022
+
+01.08.2022
+
+Art. A1-1 Abs. 1, k.
+
+aufgehoben
+
+SBE 2022 15
+
+29.03.2022
+
+01.08.2022
+
+Art. A1-3 Abs. 1, e.
+
+geändert
+
+SBE 2022 15
+
+29.03.2022
+
+01.08.2022
+
+Art. A1-3 Abs. 1, r.
+
+eingefügt
+
+SBE 2022 15
+
+29.03.2022
+
+01.08.2022
+
+Art. A2-1 Abs. 1, a., 0.10.
+
+aufgehoben
+
+SBE 2022 15
+
+29.03.2022
+
+01.08.2022
+
+Art. A2-3 Abs. 1, b., 0.3.
+
+aufgehoben
+
+SBE 2022 15
+
+29.03.2022
+
+01.08.2022
+
+Art. A2-3 Abs. 1, b., 0.5.
+
+geändert
+
+SBE 2022 15
+
+22
 
 II A/3/3
 
@@ -2313,6 +2364,16 @@ Art. 26 Abs. 4
 eingefügt
 
 SBE 2015 02
+
+Art. A1-1 Abs. 1, k.
+
+29.03.2022
+
+01.08.2022
+
+aufgehoben
+
+SBE 2022 15
 
 Art. A1-1 Abs. 1, n.
 
@@ -2394,6 +2455,16 @@ geändert
 
 SBE XII/1 8
 
+Art. A1-3 Abs. 1, e.
+
+29.03.2022
+
+01.08.2022
+
+geändert
+
+SBE 2022 15
+
 Art. A1-3 Abs. 1, q.
 
 02.07.2015
@@ -2403,6 +2474,16 @@ Art. A1-3 Abs. 1, q.
 eingefügt
 
 SBE 2015 25
+
+Art. A1-3 Abs. 1, r.
+
+29.03.2022
+
+01.08.2022
+
+eingefügt
+
+SBE 2022 15
 
 Art. A1-5 Abs. 1, e.
 
@@ -2453,6 +2534,16 @@ Art. A2-1 Abs. 1, a., 0.10.
 geändert
 
 SBE 2014 22
+
+Art. A2-1 Abs. 1, a., 0.10.
+
+29.03.2022
+
+01.08.2022
+
+aufgehoben
+
+SBE 2022 15
 
 Art. A2-2
 
@@ -2594,6 +2685,29 @@ geändert
 
 SBE 2019 27
 
+Art. A2-3 Abs. 1, b., 0.3.
+
+29.03.2022
+
+01.08.2022
+
+aufgehoben
+
+SBE 2022 15
+
+23
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-3 Abs. 1, b., 0.4.
 
 18.06.2019
@@ -2613,6 +2727,16 @@ Art. A2-3 Abs. 1, b., 0.5.
 eingefügt
 
 SBE 2015 25
+
+Art. A2-3 Abs. 1, b., 0.5.
+
+29.03.2022
+
+01.08.2022
+
+geändert
+
+SBE 2022 15
 
 Art. A2-3 Abs. 1, b., 2.2.
 
@@ -2643,19 +2767,6 @@ Art. A2-3 Abs. 1, c., 1.
 geändert
 
 SBE 2019 27
-
-24
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-3 Abs. 1, c., 2.
 
@@ -3007,6 +3118,19 @@ geändert
 
 SBE 2014 22
 
+24
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-5 Abs. 1, d., 1.
 
 22.04.2014
@@ -3066,19 +3190,6 @@ Art. A2-6
 totalrevidiert
 
 SBE 2013 01
-
-25
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-6 Abs. 1, a., 0.2.
 
@@ -3240,4 +3351,4 @@ geändert
 
 SBE 2013 42
 
-26
+25
