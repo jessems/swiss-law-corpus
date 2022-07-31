@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/5211/show_as_json"
+version: "2022-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/6218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Bau- und Planungsgesetz
 
 (BPG)
 
-Vom 17. November 1999 (Stand 1. Januar 2021)
+Vom 17. November 1999 (Stand 1. August 2022)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung[^1], das Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974[^2], das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983[^3] und ihre Ausführungserlasse, auf Antrag seiner Kommission für Raumplanungsfragen,
+gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung[^1], das Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974[^2], das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983[^3] und ihre Ausführungserlasse, auf Antrag seiner Kommission für Raumplanungsfragen[^4],
 
 beschliesst:
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ## 1. Kapitel: Baureife
 
-### 1.1.1. Grundsatz[^4]
+### 1.1.1. Grundsatz[^5]
 
 ###### § 2
 
@@ -974,9 +974,11 @@ In den Zonen 2 und 2a 8 m
 - b) die Zahl der Wohnungen oder der nach der Erfahrung zu erwartenden Arbeitsplätze;
 - c) die Qualität der Verkehrserschliessung, besonders die Erreichbarkeit mit öffentlichen Verkehrsmitteln.
 
-<sup>2</sup> In Gebieten, die vom Motorfahrzeugverkehr zu entlasten sind, können Abstellplätze, die nicht zu einer Wohnung oder zu einem Arbeitsplatz gehören, ausgeschlossen oder auf den für unvermeidbare Fahrten bestehenden Bedarf beschränkt werden.
+<sup>2</sup> Die Nutzung von Abstellplätzen ist grundsätzlich frei. Mehrfachnutzungen sind zulässig, solange dadurch nicht wesentlich mehr Verkehr entsteht, als bei einer bewilligungsgemässen Nutzung im Durchschnitt entstehen würde. Die Einzelheiten regelt die Verordnung. \*
 
-<sup>3</sup> Der Regierungsrat kann die Baubewilligungsbehörde ermächtigen, eine grössere als die durch Verordnung zugelassene Zahl von Abstellplätzen in Gemeinschaftsanlagen zu bewilligen, wenn er im gleichen Beschluss für jeden zusätzlichen Platz mindestens 0,6 Plätze auf Allmend aufhebt. Die Publikationen des Baubegehrens und der verkehrspolizeilichen Anordnungen müssen auf diesen Zusammenhang hinweisen.
+<sup>3</sup> Der Regierungsrat kann die Baubewilligungsbehörde ermächtigen, Quartierparkings zu bewilligen, wenn die Bedingungen gemäss § 19<sup>bis</sup> USG BS eingehalten sind. \*
+
+<sup>4</sup> Ein angemessener Anteil — jedoch mindestens 25 % — der Parkplätze müssen mit Ladestationen für Elektroautos ausgerüstet sein. Für sämtliche restliche Parkplätze sind bauliche Vorkehrungen (Einbau von Leerrohren) zu treffen, um diese zu einem späteren Zeitpunkt nachrüsten zu können. Einzelheiten regelt die Verordnung. \*
 
 ##### 3.VI.6.c) Lage
 
@@ -1182,7 +1184,7 @@ In den Zonen 2 und 2a 8 m
 - a) wenn es zum Schutz von Menschen, der Umwelt oder erheblicher Sachwerte nötig ist;
 - b) um zu vermeiden, dass aus einer bösgläubigen Widerhandlung gegen Bauvorschriften Nutzen gezogen werden kann.
 
-<sup>3</sup> Die gestützt auf diese Bestimmungen erlassenen Verfügungen sind sofort vollstreckbar. Das zuständige Vollzugsorgan kann die Vollstrekung aufschieben, wenn es wichtige Interessen von Nutzungsberechtigten rechtfertigen.
+<sup>3</sup> Die gestützt auf diese Bestimmungen erlassenen Verfügungen sind sofort vollstreckbar. Das zuständige Vollzugsorgan kann die Vollstreckung aufschieben, wenn es wichtige Interessen von Nutzungsberechtigten rechtfertigen.
 
 #### 5.Kapitel.V.3. Ersatzvornahme
 
@@ -2262,7 +2264,7 @@ In den Zonen 2 und 2a 8 m
 
 <sup>1</sup> Zuständigkeit und Verfahren für die Änderung oder Aufhebung der nach altem Recht erlassenen Vorschriften oder Pläne richten sich nach neuem Recht. Für die nach altem Recht erlassenen speziellen Bauvorschriften und Vorschriften über die Gestaltung von Fassaden und Dächern gelten die Vorschriften über Bebauungspläne.
 
-<sup>2</sup> Die Verordnung betreffend Bauvorschriften für das Gebiet «Im Schlipf» in Riehen vom 15. Januar 1963[^5] und der Beschluss des Regierungsrates betreffend Erlass spezieller Bauvorschriften für das Gebiet «In den Weilmatten» und «In den Mühlematten» in Riehen vom 4. Februar 1958[^6] bleiben als Bebauungspläne der Gemeinde Riehen wirksam.
+<sup>2</sup> Die Verordnung betreffend Bauvorschriften für das Gebiet «Im Schlipf» in Riehen vom 15. Januar 1963[^6] und der Beschluss des Regierungsrates betreffend Erlass spezieller Bauvorschriften für das Gebiet «In den Weilmatten» und «In den Mühlematten» in Riehen vom 4. Februar 1958[^7] bleiben als Bebauungspläne der Gemeinde Riehen wirksam.
 
 <sup>3</sup> Solange Zonenpläne nicht an die neuen Zonenvorschriften der Zonen für Freiraumnutzungen angepasst werden, gelten für die nach altem Recht festgesetzten Grünanlagen, Landwirtschaftsgebiete und übrige Gebiete in der Grünzone die entsprechenden Zonenvorschriften des neuen Rechts: Für Grünanlagen gilt § 40b, für Landwirtschaftsgebiete gilt § 41 und für die übrigen Gebiete in der Grünzone gilt § 40a dieses Gesetzes. \*
 
@@ -2281,6 +2283,8 @@ In den Zonen 2 und 2a 8 m
 <sup>5</sup> Abweichende Übergangsbestimmungen bleiben vorbehalten.
 
 <sup>6</sup> § 73 Abs. 4 gilt für Neubauten, für die ab Inkrafttreten von § 73 Abs. 4 ein Baugesuch eingereicht wird. \*
+
+<sup>7</sup> Die im Zeitpunkt des Inkrafttretens von § 74 Abs. 2 - 4 hängigen Baugesuche werden in Abweichung von Abs. 1 nach bisherigem Recht beurteilt. \*
 
 ### I.3. Weitergeltung von Zonenvorschriften
 
@@ -2372,7 +2376,7 @@ In den Zonen 2 und 2a 8 m
 
 ## III. Geänderte Erlasse
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Vorschriften, welche die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch vorsehen, sind dem Bund zur Genehmigung zu unterbreiten. Nach Eintritt der Rechtskraft setzt der Regierungsrat den Zeitpunkt der Wirksamkeit fest.[^7]
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Vorschriften, welche die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch vorsehen, sind dem Bund zur Genehmigung zu unterbreiten. Nach Eintritt der Rechtskraft setzt der Regierungsrat den Zeitpunkt der Wirksamkeit fest.[^8]
 
 KB 20.11.1999
 
@@ -2513,6 +2517,10 @@ KB 20.11.1999
 | 13.05.2020 | 09.07.2020 | § 122 Abs. 2<sup>bis</sup> | eingefügt | KB 16.05.2020 |
 | 13.05.2020 | 09.07.2020 | § 122 Abs. 3 | geändert | KB 16.05.2020 |
 | 14.10.2020 | 01.01.2021 | § 93a | eingefügt | KB 17.10.2020 |
+| 24.06.2021 | 01.08.2022 | § 74 Abs. 2 | geändert | KB 26.06.2021 |
+| 24.06.2021 | 01.08.2022 | § 74 Abs. 3 | geändert | KB 26.06.2021 |
+| 24.06.2021 | 01.08.2022 | § 74 Abs. 4 | eingefügt | KB 26.06.2021 |
+| 24.06.2021 | 01.08.2022 | § 178 Abs. 7 | eingefügt | KB 26.06.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2579,6 +2587,9 @@ KB 20.11.1999
 | § 66 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 73 | 17.09.2014 | 02.11.2014 | totalrevidiert | - |
 | § 74 | 20.01.2005 | 06.03.2005 | Titel geändert | - |
+| § 74 Abs. 2 | 24.06.2021 | 01.08.2022 | geändert | KB 26.06.2021 |
+| § 74 Abs. 3 | 24.06.2021 | 01.08.2022 | geändert | KB 26.06.2021 |
+| § 74 Abs. 4 | 24.06.2021 | 01.08.2022 | eingefügt | KB 26.06.2021 |
 | § 75 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | Titel 3.VI.7. | 03.02.2010 | 21.03.2010 | eingefügt | - |
 | § 75 a | 03.02.2010 | 21.03.2010 | eingefügt | - |
@@ -2651,11 +2662,13 @@ KB 20.11.1999
 | § 177 Abs. 3 | 15.01.2014 | 02.03.2014 | eingefügt | - |
 | § 178 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 178 Abs. 6 | 17.09.2014 | 02.11.2014 | eingefügt | - |
+| § 178 Abs. 7 | 24.06.2021 | 01.08.2022 | eingefügt | KB 26.06.2021 |
 
 [^1]: SR 700.
 [^2]: SR 843.
 [^3]: SR 814.01.
-[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^5]: SG 730.150, Nr. 82a.
-[^6]: SG 730.150, Nr. 69.
-[^7]: Wirksam seit 1. 1. 2001.
+[^4]: Ratschlag und Entwurf zu einem Baugesetz und Bericht des RR zu 5 Anzügen und zur Initiative für betagten- und behindertenfreundliches Bauen vom 7. November 1995/BD Drucksache Nr. 8637, Bericht GRK dazu vom 1. Sept. 1999 Nr. 8940. Ratschlag Nr. 9230 zur Änderung des Bau- und Planungsetzes, beschlossen am 20.1.2005.
+[^5]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^6]: SG 730.150, Nr. 82a.
+[^7]: SG 730.150, Nr. 69.
+[^8]: Wirksam seit 1. 1. 2001.
