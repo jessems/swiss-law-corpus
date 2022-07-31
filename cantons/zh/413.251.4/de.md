@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.4"
 title: "Promotionsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2020-06-16"
-source: "https://www.lexfind.ch/tolv/213851/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23470"
 format: "pdf"
 ---
@@ -22,9 +22,8 @@ nach Einsichtnahme in den Antrag der Bildungsdirektion vom 29. Juni
 beschliesst:
 
 A. Geltungsbereich
-§ 1. 1 Diese Bestimmungen gelten für die Aufnahme am Ende der Geltungsbereich
-Probezeit und für die Promotion am Ende einer Zeugnisperiode.
-2 Die Probezeit dauert bis zum Ende des ersten Semesters.5
+§ 1.8 Diese Bestimmungen gelten für die Promotion am Ende einer Geltungsbereich
+Zeugnisperiode.
 
 B. Massgebliche Fächer
 § 2. 1 Massgeblich für die Promotion sind die Promotionsfächer Promotionsgemäss Anhang, sofern sie in der betreffenden Zeugnisperiode unter- fächer
@@ -40,7 +39,8 @@ lerinnen und Schülern für jedes Semester der Ausbildung ein Zeugnis
 über ihre Leistungen ausgestellt.
 2 Für die letzten beiden Semester vor den Prüfungen für den Abschluss mit Fachmittelschulausweis wird ein Jahreszeugnis ausgestellt.
 Im Sinne einer Standortbestimmung wird den Schülerinnen und Schülern auf Ende des Kalenderjahrs eine Zwischenbeurteilung ihrer Leistungen in ganzen und halben Noten mitgeteilt.
-1. 4. 22 - 116
+
+1. 7. 22 - 117
 
 1
 
@@ -63,28 +63,24 @@ Leistungsbeurteilung.
 D. Promotionsentscheide
 Entscheid
 
-§ 7.6 Der Klassenkonvent entscheidet am Ende der Probezeit über
-die definitive Aufnahme und jeweils am Ende des Semesters, letztmals
-am Ende des 4. Semesters, über die Promotion.
+§ 7.8 Der Klassenkonvent entscheidet jeweils am Ende einer Zeugnisperiode, letztmals am Ende des 5. Semesters, über die Promotion.
 
 Bedingungen
 
-§ 8. Die Bedingungen für die definitive Aufnahme bzw. Promotion sind erfüllt, wenn in allen Promotionsfächern, die im betreffenden
-Semester unterrichtet werden,
+§ 8. Die Bedingungen für die Promotion sind erfüllt, wenn in allen Promotionsfächern, die in der betreffenden Zeugnisperiode unterrichtet werden,8
 a. die doppelte Summe aller Notenabweichungen von 4 nach unten
 nicht grösser ist als die Summe aller Notenabweichungen von 4
 nach oben und
 b. nicht mehr als drei Noten unter 4 erteilt werden.
 
-Nichtaufnahme,
-provisorische
-Promotion,
+Provisorische
+Promotion und
 Nichtpromotion
 
-§ 9. Schülerinnen und Schüler, welche die Bedingungen für die
-definitive Aufnahme bzw. Promotion nach § 8 nicht erfüllen, werden am
-Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode
-provisorisch promoviert oder nicht promoviert. Sie werden nicht promoviert, wenn sie bereits einmal provisorisch promoviert wurden.
+§ 9.8 1 Schülerinnen und Schüler werden am Ende einer Zeugnisperiode provisorisch promoviert oder nicht promoviert, wenn sie die
+Bedingungen für die Promotion nach § 8 nicht erfüllen.
+2 Sie werden nicht promoviert, wenn sie bereits einmal provisorisch
+promoviert wurden.
 
 Letzte Promotionstermine
 
@@ -126,15 +122,16 @@ ABl 2011, 1995). In Kraft seit 22. August 2011.
 ABl 2011, 1995). In Kraft seit 22. August 2011.
 4 Aufgehoben durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 500;
 ABl 2011, 1995). In Kraft seit 22. August 2011.
-5 Fassung gemäss Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 194;
-ABl 2012, 857). In Kraft seit 20. August 2012.
+5 Obsolet.
 6 Fassung gemäss Beschluss des Bildungsrates vom 6. Juli 2020 (OS 75, 389; ABl
 2020-08-07). In Kraft seit 16. Juni 2020.
 7 Fassung gemäss Berichtigung vom 21. Februar 2022 (OS 77, 137). In Kraft seit
 16. Juni 2020.
+8 Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 277;
+ABl 2022-03-25). In Kraft seit 1. August 2022.
 2
 
-1. 4. 22 - 116
+1. 7. 22 - 117
 
 3
 
@@ -303,7 +300,7 @@ Theater
 413.251.4
 Fachmittelschulen des Kantons Zürich – Promotionsreglement
 
-1. 4. 22 - 116
+1. 7. 22 - 117
 Integriertes Projekt
 Gesundheit
 
