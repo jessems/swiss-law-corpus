@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "437.11"
-title: "Gesetz über die Förderung von Turnen und Sport"
+title: "Kantonales Sportförderungsgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200820/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20953"
 format: "pdf"
 ---
@@ -13,350 +13,503 @@ format: "pdf"
 
 437.11
 
-Gesetz
-über die Förderung von Turnen und Sport
-vom 11.02.1985 (Stand 01.04.2021)
+Kantonales Sportförderungsgesetz (KSpoFöG)
+vom 07.12.2021 (Stand 01.08.2022)
 
 Der Grosse Rat des Kantons Bern,
+gestützt auf Artikel 49 der Kantonsverfassung (KV) 1) sowie auf Artikel 7, Artikel 9 Absatz 1, Artikel 12 Absatz 1 und Artikel 13 Absatz 2 des Bundesgeset zes vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG)2),
 auf Antrag des Regierungsrates,
 beschliesst:
+
+1 Allgemeine Bestimmungen
 Art. 1
-Zweck
+Gegenstand
 1
-Dieses Gesetz legt die Aufgaben und Kompetenzen bei der Förderung von
-Turnen und Sport fest. Es regelt ausserdem den Vollzug der Bestimmungen
-der Bundesgesetzgebung über die Förderung von Turnen und Sport.
-2
-
-Es fördert die gesunde Entwicklung der Jugend und die Erhaltung der Gesundheit auf allen Altersstufen.
-Art. 2
-
-Sport in der Schule
-1 Obligatorischer Unterricht *
-1
-An den öffentlichen und privaten Schulen der Volksschulstufe und der Sekundarstufe II ist der Unterricht in Sport als Teil der Gesamterziehung obligatorisch. *
-2
-
-Das Nähere wird unter Berücksichtigung der Bundesvorschriften in der entsprechenden Schulgesetzgebung geregelt.
-3
-
-Behinderten ist nach Möglichkeit, wo notwendig nach ärztlicher Anweisung,
-die Teilnahme am Turn- und Sportunterricht zu erleichtern.
-Art. 3
-2 Freiwilliger Schulsport
-1
-An den vom Regierungsrat festgelegten Schul- und Altersstufen kann ausserhalb des ordentlichen Unterrichtes freiwilliger Schulsport im Rahmen und unter
-der Verantwortung der Schule durchgeführt werden.
-2
-
-Die Teilnahme am freiwilligen Schulsport ist für den Schüler in der Regel unentgeltlich.
-3
-
-Der Kanton kann Beiträge an die Entschädigungen für Leiter des freiwilligen
-Schulsportes leisten. *
-* Änderungstabellen am Schluss des Erlasses
-1985 d 32 | f 34
-
-437.11
-
-2
-
-Art. 4
-Lehrerbildung
-1
-Die Aus-, Fort- und Weiterbildung der Lehrer, die Turn- und Sportunterricht erteilen können, wird, unter Berücksichtigung der Bundesvorschriften, in den Bestimmungen über die Lehrerbildung geregelt.
-Art. 5
-Jugend und Sport (J+S)
-1
-Die Anwendung der Bundesvorschriften über Jugend und Sport und die Erfüllung kantonaler Aufgaben in diesem Bereich obliegen der Sicherheitsdirektion. *
-2
-
-Die Sicherheitsdirektion sorgt für die Durchführung von Veranstaltungen im
-Rahmen von Jugend und Sport sowie für die Aus- und Fortbildung der Leiter in
-Zusammenarbeit mit Vereinen und Verbänden. *
-Art. 5a *
-
-…
-
-Art. 6
-Freizeitsport
-1
-Der Kanton fördert den Freizeitsport durch die Koordination zwischen und die
-Zusammenarbeit mit den Sportinstitutionen, den Sportverbänden und den Jugendorganisationen.
-2
-
-Er organisiert in beschränktem Rahmen in Zusammenarbeit mit Vereinen und
-Verbänden Leiterfortbildungskurse.
-Art. 7
-
-Turn- und Sportanlagen
-1 Sportstättenplanung
-1
-Die Sicherheitsdirektion betreibt in Zusammenarbeit mit den übrigen Direktionen des Regierungsrates, den Regionalplanungsverbänden und den Gemeinden eine kantonale Sportstättenplanung für Projekte von kantonaler und regionaler Bedeutung. *
-2
-
-Die Sportstättenplanung ist vom Regierungsrat zu genehmigen. Sie ist für die
-Behörden verbindlich und bildet insbesondere die Grundlage für allfällige Subventionierungen.
-Art. 8
-2 Erstellung und Unterhalt von Kurs- und Sportzentren
-1
-Der Kanton kann für die Erfüllung seiner Aufgaben in Zusammenarbeit mit
-andern Trägern Kurs- und Sportzentren für die verschiedenen Sportarten erstellen und unterhalten.
-2
-
-Für Investitionsausgaben ist die finanzkompetente Behörde, für Betriebsausgaben der Regierungsrat im Rahmen des Budgets zuständig.
-
-3
-
-437.11
-
-Art. 9
-Fachkommission für Turn- und Sportfragen
-1
-Der Regierungsrat ernennt eine Fachkommission für Turn- und Sportfragen.
-2
-
-Diese berät die Direktionen des Regierungsrates in allen Fragen von Turnen
-und Sport unter Vorbehalt der gesetzlichen Befugnisse anderer Organe.
-3
-
-Die Kommission ist der Sicherheitsdirektion unterstellt. *
-
-Art. 10
-Weitere Bestimmungen
-1
-Der Regierungsrat erlässt unter Berücksichtigung der Bundesvorschriften die
-weiteren Bestimmungen, so insbesondere über
-1.
-
-die staatliche Aufsicht über den Turn- und Sportunterricht auf allen Schulstufen einschliesslich der Aus-, Fort- und Weiterbildung der Lehrer;
-2. den freiwilligen Schulsport;
-3. Jugend und Sport, namentlich über
+Dieses Gesetz
 a
-die Leiterausbildung,
 b
-die Entschädigung der Organe und der Kursstäbe, soweit sie nicht
-vom Bund festgelegt sind, sowie die Bestimmungen über die Urlaubsgewährung der Lehrer, die an Leiterbildungskursen teilnehmen,
-c
-die Kostenbeteiligung der Teilnehmer an kantonalen Veranstaltungen;
-4. * …
-5. die Förderung des Freizeitsportes;
-6. die Organisation und die Aufgaben der Fachkommission für Turn- und
-Sportfragen und
-7. die Berichterstattung an den Bund über den Turn- und Sportunterricht sowie über den Sportstättenbau.
-Art. 11
 
-Schlussbestimmungen
-1 Änderung eines Gesetzes
+legt die Aufgaben und Kompetenzen bei der Förderung von Sport und Bewegung fest,
+regelt den Vollzug des SpoFöG.
+
+Art. 2
+Ziele
 1
-Das Gesetz vom 7. Februar 1954 über die Universität 1) wird wie folgt geändert:
-Art. 12
-2 Inkrafttreten
-1
-Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in
-Kraft2).
+Dieses Gesetz strebt im Interesse der körperlichen Leistungsfähigkeit, der
+Gesundheit der Bevölkerung, der ganzheitlichen Bildung und des gesellschaftlichen Zusammenhalts folgende Ziele an:
+a
+b
+c
+d
+e
 1)
+
+Steigerung der Sport- und Bewegungsaktivitäten aller auf allen Altersstufen,
+Erhöhung des Stellenwerts des Sports und der Bewegung,
+Schaffung geeigneter Rahmenbedingungen zur Förderung des Breitensports und des Leistungssports (leistungsorientierter Nachwuchssport und
+Spitzensport),
+Förderung von Verhaltensweisen, mit denen die positiven Werte des
+Sports in der Gesellschaft verankert und unerwünschte Begleiterscheinungen bekämpft werden,
+Verhinderung von Unfällen bei Sport und Bewegung,
+
+BSG 101.1
+SR 415.0
+* Änderungstabellen am Schluss des Erlasses
+22-055
 2)
 
-Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–11
-RRB Nr. 1724 vom 23.4.1986: Inkraftsetzung der Artikel 8 und 11 auf 23.4.1986. RRB Nr. 1711
-vom 8.4.1987: Inkraftsetzung der Artikel 1, 2, 4, 5, 7, 9, 10 (ohne Ziffer 4) und 12 auf 1.5.1987.
-Inkraftsetzung der Artikel 3, 6 und 10 Ziffer 4 auf 1.1.1988.
+437.11
+f
+
+2
+
+Schaffung geeigneter Rahmenbedingungen für die Umsetzung des Bildungsauftrags, insbesondere im Bereich der Sportanlagen.
+
+Art. 3
+Erreichung der Ziele
+1
+Der Kanton erreicht die Ziele gemäss Artikel 2 durch
+a
+b
+
+die Unterstützung und Durchführung von Programmen und Projekten,
+Massnahmen namentlich im Bereich des Breitensports, des Leistungssports, der Fairness, der Sicherheit im Sport und der Forschung.
+2
+Er nimmt dabei Rücksicht auf Natur und Umwelt und fördert die Umweltverträglichkeit des Sports.
+3
+
+Er fördert die Gleichstellung von Frauen und Männern im Sport.
+
+Art. 4
+Zusammenarbeit
+1
+Der Kanton arbeitet zusammen mit
+a
+b
+
+dem Bund, anderen Kantonen, den Regionen und den Gemeinden,
+Sportverbänden, Sportvereinen und weiteren Privaten.
+2
+Er kann nichtkommerzielle Vorhaben von öffentlichen und privaten Trägerschaften unterstützen, die bezwecken, Sport und Bewegung zu fördern.
+Art. 5
+Kantonale Sportstrategie
+1
+Der Regierungsrat beschliesst eine kantonale Sportstrategie.
+2
+
+Er unterbreitet die Sportstrategie dem Grossen Rat zur Kenntnisnahme.
+
+3
+
+Die Strategie ist periodisch zu überprüfen und gegebenenfalls anzupassen.
+
+Art. 6
+Weitere kantonale Strategien und Konzepte
+1
+Bei der Erarbeitung von weiteren kantonalen Strategien und Konzepten mit
+Berührungspunkten zur Förderung von Sport und Bewegung ziehen die Direktionen und die Staatskanzlei die zuständige Stelle der Sicherheitsdirektion sowie, bei Betroffenheit des Schulsports, die Bildungs- und Kulturdirektion in geeigneter Form bei.
+2
+
+Sie prüfen periodisch, ob weitere kantonale Strategien und Konzepte mit Berührungspunkten zur Förderung von Sport und Bewegung aktualisiert werden
+müssen.
+
+3
 
 437.11
-Bern, 11. Februar 1985
+
+2 Breitensport
+Art. 7
+Programme und Projekte
+1
+Der Kanton initiiert, unterstützt und koordiniert Programme und Projekte zur
+Förderung regelmässiger, gesundheitsorientierter Sport- und Bewegungsaktivitäten aller auf allen Altersstufen oder bietet selbst entsprechende Angebote an.
+2
+
+Er kann namentlich Beiträge an Programme und Projekte ausrichten.
+
+3
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+Art. 8
+Jugend und Sport (J+S)
+1
+Die Umsetzung des Programms «Jugend und Sport (J+S)» für Kinder und Jugendliche im Kanton richtet sich nach der Sportförderungsgesetzgebung des
+Bundes und obliegt der zuständigen Stelle der Sicherheitsdirektion.
+2
+
+Die zuständige Stelle der Sicherheitsdirektion sorgt für die Aus- und Weiterbildung von Leiterinnen und Leitern in Zusammenarbeit mit Verbänden und Vereinen.
+3
+
+Sie kann im Rahmen der ordentlichen Finanzkompetenz gemäss der Finanzhaushaltsgesetzgebung Beiträge an die Kaderbildung sowie an J+S-Kurse, insbesondere an solche im Rahmen des freiwilligen Schulsports, ausrichten, soweit die Kosten nicht vom Bund übernommen werden.
+Art. 9
+Regionale Koordination des Sports
+1
+Der Kanton fördert die regionale Koordination des Sports.
+2
+
+Er prüft mit den Gemeinden und Regionen, ob lokale und regionale Bewegungs- und Sportnetze aufgebaut werden können.
+3
+
+Er kann für den Aufbau und den Betrieb von lokalen und regionalen Bewegungs- und Sportnetzen sowie für Anlässe, die der regionalen Koordination des
+Sports dienen, Beiträge ausrichten oder Sachleistungen erbringen.
+Art. 10
+Sport und Integration
+1
+Die zuständigen Stellen der Sicherheitsdirektion, der Gesundheits-, Sozialund Integrationsdirektion sowie der Bildungs- und Kulturdirektion können zur
+Integration insbesondere von Menschen mit körperlichen, psychischen oder kognitiven Beeinträchtigungen gemeinsam Sportangebote schaffen und nichtkommerzielle Projekte von privaten Trägerschaften finanziell und mit Dienstleistungen unterstützen.
+
+437.11
 
 4
-Im Namen des Grossen Rates
-Der Präsident: Mast
-Der Vizestaatsschreiber: Nuspliger
+
+2
+
+Im Übrigen gelten die Bestimmungen des Gesetzes vom 9. März 2021 über
+die sozialen Leistungsangebote (SLG)1).
+Art. 11
+Sportverbände, Sportvereine und nichtorganisierter Sport
+1
+Der Kanton sorgt im Rahmen seiner Zuständigkeiten dafür, dass Sportverbände und Sportvereine für ihre Tätigkeit im Kanton gute Rahmenbedingungen
+vorfinden.
+2
+
+Er kann
+
+a
+
+den Dachverband der kantonalen Sportverbände finanziell oder mit
+Dienstleistungen unterstützen,
+b
+weiteren kantonalen Sportverbänden Beiträge ausrichten,
+c
+mit Sportverbänden Leistungsvereinbarungen über die Wahrnehmung von
+Sportförderungsaufgaben gemäss diesem Gesetz abschliessen, sofern
+die Verbände die Leistung effizient erbringen können,
+d
+in Zusammenarbeit mit Sportverbänden und Sportvereinen Aus- und Fortbildungskurse organisieren,
+e
+Initiativen von Privaten, die den Aufbau nichtkommerzieller Angebote zur
+Förderung von Sport und Bewegung bezwecken, finanziell oder beratend
+unterstützen,
+f
+die Ehrenamtlichkeit insbesondere in den Sportverbänden und Sportvereinen mit geeigneten Massnahmen fördern.
+3
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+Art. 12
+Mobilität
+1
+Der Kanton kann
+a
+
+die Koexistenz des Fussverkehrs, Wanderns, Velofahrens und Reitens
+sowie von weiteren Sportaktivitäten, anderen Nutzungen auf den in Plänen festgelegten Langsamverkehrswegen und von Aktivitäten, die nicht
+auf Wegen ausgeübt werden, fördern,
+b
+Gemeinden bei der Umsetzung von Massnahmen auf Gemeinde- oder
+Privatstrassen beratend unterstützen,
+c
+Beiträge an Gemeinden zur Förderung der Bewegung auf dem Velo oder
+fahrzeugähnlichen Geräten ausrichten,
+d
+die Gemeinden dabei unterstützen, dass der Schulweg vermehrt zu Fuss
+oder per Velo zurückgelegt wird.
+2
+Er analysiert die Wirkung der Massnahmen und kommuniziert die Resultate in
+geeigneter Form.
+1)
+
+BSG 860.2
 
 5
 
 437.11
 
-Änderungstabelle - nach Beschluss
-Beschluss
-11.02.1985
-22.11.1989
-22.11.1989
-21.03.1995
-21.03.1995
-16.06.1997
-16.06.1997
-16.06.1997
-14.04.2003
-14.04.2003
-14.04.2003
-14.04.2003
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
+3 Leistungssport
+Art. 13
+Förderung von Athletinnen, Athleten, Trainerinnen und Trainern
+1
+Der Kanton kann Angebote unterstützen, welche die Vereinbarkeit des Leistungssports mit Aus- und Weiterbildungen sowie mit Beruf und Karriere ermöglichen.
+2
 
-Inkrafttreten
-23.04.1986
-01.06.1990
-01.01.1990
-01.01.1996
-01.01.1996
-01.01.1998
-01.01.1998
-01.08.1998
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
+Er kann im Bereich des leistungsorientierten Nachwuchssports Beiträge an
+Programme und Projekte ausrichten.
+3
 
-Element
-Erlass
-Art. 5a
-Art. 10 Abs. 1, 4.
-Art. 5a
-Art. 10 Abs. 1, 4.
-Art. 2
-Art. 2 Abs. 1
-Art. 3 Abs. 3
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 7 Abs. 1
-Art. 9 Abs. 3
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 7 Abs. 1
-Art. 9 Abs. 3
+Er legt die Rahmenbedingungen für die Förderung des Leistungssports fest
+und orientiert sich dabei am Dachverband der Schweizer Sportverbände sowie
+an weiteren nationalen Sportverbänden.
+Art. 14
+Sportveranstaltungen
+1
+Der Kanton kann
+a
 
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Sportveranstaltungen und -kongresse unterstützen, die im Kanton durchgeführt werden und die von regionaler, kantonaler, nationaler oder internationaler Bedeutung sind,
+b
+herausragende sportliche Leistungen und besondere sportliche Verdienste mit Preisen oder in anderer Weise auszeichnen,
+c
+Sportveranstalterinnen und -veranstalter sowie Organisatorinnen und Organisatoren von Sportkongressen beraten.
+2
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-BAG-Fundstelle
-1985 d 32 | f 34
-1990 d 77 | f 82
-1990 d 77 | f 82
-95-117
-95-117
-97-137
-97-137
-97-137
-03-121
-03-121
-03-121
-03-121
-21-020
-21-020
-21-020
-21-020
+4 Bildung und Sport
+Art. 15
+Obligatorischer Sportunterricht
+1
+Der obligatorische Sportunterricht ist Teil des ganzheitlichen Bildungsauftrags
+und wird in der kantonalen Schulgesetzgebung sowie im Bundesrecht geregelt.
+2
+
+Er befindet sich im Zuständigkeitsbereich der Bildungs- und Kulturdirektion.
+
+Art. 16
+Bewegte Schule
+1
+Der Kanton fördert im Rahmen des schulischen Unterrichts die täglichen
+Sport- und Bewegungsmöglichkeiten.
+2
+
+Er fördert regelmässige Sport- und Bewegungsaktivitäten in Form einer «Bewegten Schule» und kann diese mit einem Label auszeichnen.
+3
+
+Er fördert die Bewegung auf dem Schulweg und im Alltag.
 
 437.11
 
 6
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2
-Art. 2 Abs. 1
-Art. 3 Abs. 3
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 2
-Art. 5a
-Art. 5a
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 9 Abs. 3
-Art. 9 Abs. 3
-Art. 10 Abs. 1, 4.
-Art. 10 Abs. 1, 4.
+Art. 17
+Freiwilliger Schulsport
+1
+Der Kanton kann Beiträge an den freiwilligen Schulsport ausrichten und Material zur Verfügung stellen.
+Art. 18
+Vereinbarkeit von Sport und Ausbildung
+1
+Die Massnahmen zur Verbesserung der Vereinbarkeit von Sport und Ausbildung an den Schulen aller Ausbildungsstufen richten sich nach der Bildungsgesetzgebung.
+2
 
+Der Kanton kann die Vereinbarkeit von Sport und Ausbildung zusätzlich fördern und berücksichtigt dabei sowohl die Ausbildungsstufe als auch die jeweiligen sportartenspezifischen Anforderungen.
+
+5 Sportanlagenplanung
+Art. 19
+Sportanlagendatenbank
+1
+Sportanlagen sind für die Sportausübung bestimmte Gebäude, Anlagen oder
+Flächen.
+2
+
+Der Kanton führt eine Sportanlagendatenbank.
+
+3
+
+Die Gemeinden und Regionen liefern die dafür benötigten Daten ihrer Sportanlagen, namentlich:
+a
+b
+c
+d
+
+Eigentums- und Besitzverhältnisse,
+Standort,
+Dimensionen,
+Zweckbestimmung und Nutzungsmöglichkeiten.
+
+Art. 20
+Kantonales Sportanlagenkonzept
+1
+Der Kanton erarbeitet ein kantonales Sportanlagenkonzept, das der Planung
+und Koordination von Sportanlagen von kantonaler Bedeutung dient.
+2
+
+Das Konzept wird durch den Regierungsrat beschlossen und laufend aktualisiert.
+Art. 21
+Regionaler Richtplan Sportanlagen
+1
+Die Regionalkonferenzen bzw. die Planungsregionen erarbeiten und erlassen
+einen regionalen Richtplan Sportanlagen in einem Verfahren, das sich nach
+der Baugesetzgebung richtet.
+
+7
+2
+
+437.11
+Der regionale Richtplan Sportanlagen
+
+a
+
+stimmt die angestrebte räumliche Entwicklung und die Sportanlagenplanung aufeinander ab,
+b
+zeigt auf, in welcher zeitlichen Folge mit welchen Mitteln die Ziele zu erreichen sind.
+3
+Der Regierungsrat legt die Form und die minimalen Inhalte des regionalen
+Richtplans Sportanlagen durch Verordnung fest.
+Art. 22
+Leistungen des Kantons
+1
+Der Kanton richtet Staatsbeiträge an die Erstellung der regionalen Richtpläne
+Sportanlagen aus.
+2
+
+Zudem kann er
+
+a
+
+Beiträge an Neu-, Um- und Anbauten sowie für die Sanierung von Sportanlagen und deren Nebengebäuden ausrichten, sofern diese in einem regionalen Richtplan enthalten sind,
+b
+beim Bau und Betrieb von Sportanlagen beraten.
+3
+Der Regierungsrat legt die Höhe der Beiträge durch Verordnung fest.
+
+6 Weitere Bestimmungen
+Art. 23
+Form der Beitragsgewährung
+1
+Der Kanton gewährt Beiträge, die sich auf dieses Gesetz stützen, in der Regel durch Verfügung.
+2
+
+Beiträge oder andere Leistungen können auch aufgrund eines öffentlichrechtlichen Vertrags gewährt werden.
+3
+
+Bei Streitigkeiten aus dem Vertrag gemäss Absatz 2 erlässt die zuständige
+Stelle eine anfechtbare Verfügung.
+Art. 24
+Datenbearbeitung
+1
+Die für den Sport zuständigen Stellen des Kantons und der Gemeinden sind
+berechtigt, Personendaten zu bearbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist.
+2
+
+Sie sind berechtigt, besonders schützenswerte Personendaten über die Gesundheit zu bearbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben
+zwingend erforderlich ist.
+
+437.11
+
+8
+
+3
+
+Im Rahmen von Absatz 1 und 2 sind sie berechtigt, Daten in zentralen Personendatensammlungen gemäss dem Gesetz vom 10. März 2020 über die
+zentralen
+Personendatensammlungen
+(Personendatensammlungsgesetz,
+PDSG)1) zu bearbeiten.
+Art. 25
+Information
+1
+Der Kanton informiert die Öffentlichkeit über die gestützt auf dieses Gesetz
+getroffenen Massnahmen.
+2
+
+Er kann insbesondere folgende Personendaten und Angaben in elektronischer Form, namentlich im Internet, bekanntgeben:
+a
+
+die Namen von Personen und Organisationen, die Beiträge oder andere
+Unterstützungsleistungen gestützt auf dieses Gesetz erhalten,
+b
+Angaben zum Ort und zur Art der Unterstützungsleistung,
+c
+Namen und Fotos der Mitarbeiterinnen und Mitarbeiter, sofern sie damit
+einverstanden sind.
+3
+Im Übrigen gelten die Bestimmungen der Informations- und Datenschutzgesetzgebung.
+
+7 Vollzug
+Art. 26
+1
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
+Ausführungsbestimmungen, insbesondere über
+a
+b
+
+c
+d
+e
+1)
+
+den freiwilligen Schulsport,
+Jugend und Sport (J+S) sowie Erwachsenensport, namentlich über
+1. die Ausbildung von Leiterinnen und Leitern,
+2. die Entschädigung der Organe und der Kursstäbe, soweit sie nicht
+vom Bund festgelegt sind, sowie die Urlaubsgewährung von Lehrerinnen und Lehrern, die an Ausbildungskursen von Leiterinnen und
+Leitern teilnehmen,
+3. die Kostenbeteiligung der Teilnehmerinnen und Teilnehmer an vom
+Kanton durchgeführten Veranstaltungen,
+die Förderung von Sport und Bewegung,
+die Berichterstattung an den Bund über den Sportunterricht und über den
+Sportanlagenbau,
+die Zuständigkeiten.
+BSG 152.05
+
+9
+
+437.11
+
+8 Schlussbestimmungen
+Art. 27
+Aufhebung eines Erlasses
+1
+Das Gesetz vom 11. Februar 1985 über die Förderung von Turnen und
+Sport1) wird aufgehoben.
+Art. 28
+Inkrafttreten
+1
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 7. Dezember 2021
+
+Im Namen des Grossen Rates
+Der Präsident: Gullotti
+Der Generalsekretär: Trees
+
+Auszug aus dem Protokoll des Regierungsrates vom 4. Mai 2022
+Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Kantonalen
+Sportförderungsgesetz (KSpoFöG) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist.
+Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen.
+Für getreuen Protokollauszug
+Der Staatsschreiber: Auer
+RRB Nr. 665 vom 22. Juni 2022:
+Inkraftsetzung auf den 1. August 2022
+
+1)
+
+BSG 437.11
+
+437.11
+
+10
+
+Änderungstabelle - nach Beschluss
 Beschluss
-11.02.1985
-16.06.1997
-16.06.1997
-16.06.1997
-14.04.2003
-24.02.2021
-14.04.2003
-24.02.2021
-22.11.1989
-21.03.1995
-14.04.2003
-24.02.2021
-14.04.2003
-24.02.2021
-22.11.1989
-21.03.1995
+07.12.2021
 
 Inkrafttreten
-23.04.1986
-01.01.1998
-01.01.1998
-01.08.1998
-01.01.2004
-01.04.2021
-01.01.2004
-01.04.2021
-01.06.1990
-01.01.1996
-01.01.2004
-01.04.2021
-01.01.2004
-01.04.2021
-01.01.1990
-01.01.1996
+01.08.2022
+
+Element
+Erlass
 
 Änderung
 Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
 
 BAG-Fundstelle
-1985 d 32 | f 34
-97-137
-97-137
-97-137
-03-121
-21-020
-03-121
-21-020
-1990 d 77 | f 82
-95-117
-03-121
-21-020
-03-121
-21-020
-1990 d 77 | f 82
-95-117
+22-055
+
+11
+
+437.11
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+07.12.2021
+
+Inkrafttreten
+01.08.2022
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+22-055
