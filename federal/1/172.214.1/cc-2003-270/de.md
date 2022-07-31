@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-270-20220101-de-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2003-270-20220801-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Departement für <br>Verteid
 
 (OV-VBS)
 
-vom 7. März 2003 (Stand am 1. Januar 2022)
+vom 7. März 2003 (Stand am 1. August 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -33,8 +33,9 @@ Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 - a. Es trägt mit der Armee bei zum Schutz von Volk und Staat gegen Gewaltanwendung strategischen Ausmasses sowie zu internationalen Bemühungen um die Erhaltung des Friedens. Zu diesem Zweck verfolgt es eine langfristig angelegte Sicherheits- und Verteidigungspolitik und leistet im militärischen Bereich friedensfördernde Beiträge im internationalen Rahmen.
 - b. Es trägt bei zum Schutz der Bevölkerung vor den Auswirkungen von Katastrophen, Notlagen und machtpolitischen Bedrohungen.
 - c. Es schafft Voraussetzungen zur Förderung des Sports im Interesse der Entwicklung der Jugend und einer allgemeinen Volksgesundheit.
-- d. Es sorgt zusammen mit den anderen zuständigen eidgenössischen Departementen, den Kantonen, Gemeinden und Stellen ausserhalb der Verwaltung für eine umfassende und flexible Sicherheitspolitik des Bundes;
+- d. Es sorgt zusammen mit den anderen zuständigen eidgenössischen Departementen, den Kantonen, Gemeinden und Stellen ausserhalb der Verwaltung für eine umfassende und flexible Sicherheitspolitik des Bundes.
 - e.[^4] Es stellt den zivilen Nachrichtendienst des Bundes sicher.
+- f.[^5] Es sorgt für die Erhebung, Verwaltung und Bereitstellung der topografischen und geologischen Daten des Landes und koordiniert die Tätigkeiten der Behörden im Bereich der Geoinformationen.
 
 ###### Art. 2 Grundsätze der Departementstätigkeiten
 
@@ -42,16 +43,16 @@ Das VBS beachtet bei der Verfolgung seiner Ziele und Tätigkeiten neben den allg
 
 - a. Es arbeitet mit den Kantonen und Gemeinden sowie mit den Fachverbänden und Institutionen zusammen, die in seinen Departementsbereichen tätig sind.
 - b. Es leistet seine friedensfördernden Beiträge in Absprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) und kooperiert, in Zusammenarbeit mit dem EDA, in sicherheits- und verteidigungspolitischen Fragen mit ausländischen Staaten und internationalen Organisationen.
-- c.[^5] Es arbeitet mit dem Eidgenössischen Justiz- und Polizeidepartement und dem Eidgenössischen Finanzdepartement in Fragen der inneren Sicherheit zusammen und kooperiert dazu mit den Kantonen und Gemeinden.
+- c.[^6] Es arbeitet mit dem Eidgenössischen Justiz- und Polizeidepartement und dem Eidgenössischen Finanzdepartement in Fragen der inneren Sicherheit zusammen und kooperiert dazu mit den Kantonen und Gemeinden.
 - d. Es kooperiert mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation bei der Wahrung der Lufthoheit.
 
-###### Art. 3[^6] Besondere Zuständigkeiten
+###### Art. 3[^7] Besondere Zuständigkeiten
 
 <sup>1</sup> Das VBS nimmt die Aktionärsrechte des Bundes an der Beteiligungsgesellschaft der Rüstungsunternehmen des Bundes wahr.
 
-<sup>2</sup> Es erlässt Vorschriften zur Wahrung der militärischen Geheimhaltung sowie zur Sicherstellung der Ausrüstung der Armee.[^7]
+<sup>2</sup> Es erlässt Vorschriften zur Wahrung der militärischen Geheimhaltung sowie zur Sicherstellung der Ausrüstung der Armee.[^8]
 
-###### Art. 4[^8] Gemeinsame Bestimmungen für die Verwaltungseinheiten
+###### Art. 4[^9] Gemeinsame Bestimmungen für die Verwaltungseinheiten
 
 <sup>1</sup> Die Ziele nach den Artikeln 5–15 dienen den Verwaltungseinheiten des VBS als Richtschnur bei der Erfüllung ihrer Aufgaben und bei der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.
 
@@ -66,52 +67,52 @@ Das VBS beachtet bei der Verfolgung seiner Ziele und Tätigkeiten neben den allg
 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt auf Departementsstufe folgende Kernfunktionen wahr:
 
 - a. Es unterstützt den Departementschef oder die Departementschefin als Mitglied des Bundesrates und bei der Leitung des VBS.
-- b.[^9] Es ist betraut mit der Strategie.
-- b<sup>bis</sup>.[^10] Es initiiert, plant, koordiniert und kontrolliert die Departementsgeschäfte und begleitet insbesondere die wichtigen departementsübergreifenden Geschäfte.
+- b.[^10] Es ist betraut mit der Strategie.
+- b<sup>bis</sup>.[^11] Es initiiert, plant, koordiniert und kontrolliert die Departementsgeschäfte und begleitet insbesondere die wichtigen departementsübergreifenden Geschäfte.
 - c. Es setzt die strategischen Ziele des Bundesrates und des Departementschefs oder der Departementschefin um, formuliert die entsprechenden politischen Vorgaben und koordiniert deren Umsetzung durch die Gruppen und Ämter des VBS.
-- c<sup>bis</sup>.[^11] Es unterstützt den Departementschef oder die Departementschefin in der Gestaltung und Umsetzung der Sicherheits- und Verteidigungspolitik.
-- c<sup>ter</sup>.[^12] Es nimmt die Aufsicht über die militärische Cyberabwehr wahr und erstattet dem Bundesrat Bericht.
+- c<sup>bis</sup>.[^12] Es unterstützt den Departementschef oder die Departementschefin in der Gestaltung und Umsetzung der Sicherheits- und Verteidigungspolitik.
+- c<sup>ter</sup>.[^13] Es nimmt die Aufsicht über die militärische Cyberabwehr wahr und erstattet dem Bundesrat Bericht.
 - d. Es stellt die strategische Steuerung der Ressourcen sicher.
 - e. Es sorgt für die Informations- und Dokumentationsbeschaffung, die Informationsplanung und die Kommunikation.
-- f.[^13] Es führt das Bibliotheks-, Dokumentations- und Archivwesen im VBS und in der Armee.
+- f.[^14] Es führt das Bibliotheks-, Dokumentations- und Archivwesen im VBS und in der Armee.
 - g. Es sorgt für die Rechtsetzung, Rechtsanwendung und Rechtsberatung.
-- h.[^14] ...
+- h.[^15] …
 
-###### Art. 5a[^15] Führung der Bibliotheken der Bundesverwaltung
+###### Art. 5a[^16] Führung der Bibliotheken der Bundesverwaltung
 
 <sup>1</sup> Das Generalsekretariat führt koordinierend die Bibliotheken der Bundesverwaltung.
 
 <sup>2</sup> Es sorgt für die Zusammenarbeit innerhalb der Bundesverwaltung im Bereich der Sicherung und Bereitstellung von Informationen und Dokumentationen.
 
-###### Art. 5b[^16] Sicherheitsmanagement
+###### Art. 5b[^17] Sicherheitsmanagement
 
-<sup>1</sup> Das Generalsekretariat leitet das Sicherheitsmanagement des VBS und der Armee sowie den Katastrophenschutz im Sinne von Artikel 10 des Umweltschutzgesetzes vom 7. Oktober 1983[^17]. Es erlässt Weisungen und Richtlinien in diesen Bereichen.
+<sup>1</sup> Das Generalsekretariat leitet das Sicherheitsmanagement des VBS und der Armee sowie den Katastrophenschutz im Sinne von Artikel 10 des Umweltschutzgesetzes vom 7. Oktober 1983[^18]. Es erlässt Weisungen und Richtlinien in diesen Bereichen.
 
-<sup>2</sup> Es nimmt die ihm in der Verordnung vom 14. Dezember 1998[^18] über die Militärische Sicherheit zugewiesenen Aufgaben wahr.
+<sup>2</sup> Es nimmt die ihm in der Verordnung vom 14. Dezember 1998[^19] über die Militärische Sicherheit zugewiesenen Aufgaben wahr.
 
-###### Art. 6[^19] Administrativ zugeordnete Stellen
+###### Art. 6[^20] Administrativ zugeordnete Stellen
 
 Dem Generalsekretariat sind administrativ zugeordnet:
 
 - a. die Vertrauensstelle VBS;
 - b. die Koordinationsstelle für den Informationsschutz im Bund;
 - c. die Fachstelle für Personensicherheitsprüfungen im VBS;
-- d.[^20] die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten;
-- e.[^21] die Interne Revision VBS;
-- f.[^22] die Geschäftsstelle Delegierter Sicherheitsverbund Schweiz;
-- g.[^23] die Vertrauensstelle der Armee.
+- d.[^21] die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten;
+- e.[^22] die Interne Revision VBS;
+- f.[^23] die Geschäftsstelle Delegierter Sicherheitsverbund Schweiz;
+- g.[^24] die Vertrauensstelle der Armee.
 
-###### Art. 6a[^24]
+###### Art. 6a[^25]
 
-## 2. Abschnitt: ...
+## 2. Abschnitt: …
 
-###### Art. 7[^25]
+###### Art. 7[^26]
 
-## 3. Abschnitt:[^26] Ziviler Nachrichtendienst
+## 3. Abschnitt:[^27] Ziviler Nachrichtendienst
 
-###### Art. 8[^27] Nachrichtendienst des Bundes
+###### Art. 8[^28] Nachrichtendienst des Bundes
 
-<sup>1</sup> Der Nachrichtendienst des Bundes (NDB) erfüllt die Aufgaben nach Artikel 1 des Bundesgesetzes vom 3. Oktober 2008[^28] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes und nach der Verordnung vom 4. Dezember 2009[^29] über den Nachrichtendienst des Bundes.
+<sup>1</sup> Der Nachrichtendienst des Bundes (NDB) erfüllt die Aufgaben nach Artikel 1 des Bundesgesetzes vom 3. Oktober 2008[^29] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes und nach der Verordnung vom 4. Dezember 2009[^30] über den Nachrichtendienst des Bundes.
 
 <sup>2</sup> Der NDB stellt entsprechend den gesetzlichen Bestimmungen und den Vorgaben des Departements den In- und Auslandnachrichtendienst sicher.
 
@@ -137,7 +138,7 @@ Er nimmt zur Verfolgung dieser Ziele die folgenden Funktionen wahr:
 
 <sup>5</sup> Er ist als Bundesamt dem Departementschef oder der Departementschefin unterstellt.
 
-###### Art. 8a[^30]
+###### Art. 8a[^31]
 
 ## 4. Abschnitt: Oberauditorat
 
@@ -187,7 +188,7 @@ Zur Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr:
 - e. Sie führt die militärische Gesamtplanung.
 - f. Sie erteilt Aufträge an die Gruppe armasuisse.
 
-###### Art. 11[^31] Unterstellte Verwaltungseinheiten und ihre Funktionen
+###### Art. 11[^32] Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 Der Gruppe Verteidigung sind mit folgenden Funktionen unterstellt:
 
@@ -220,9 +221,9 @@ Der Gruppe Verteidigung sind mit folgenden Funktionen unterstellt:
   - 3. Es ist verantwortlich für die Einsatz- und Laufbahnsteuerung sowie für die Ausbildung der Berufsoffiziere und Berufsunteroffiziere der Armee.
   - 4. Es erlässt Vorgaben für die Militärdienstpflichtigen im Bereich Personelles der Armee.
 
-###### Art. 11a[^32]
+###### Art. 11a[^33]
 
-###### Art. 11b[^33] Oberfeldarzt
+###### Art. 11b[^34] Oberfeldarzt
 
 <sup>1</sup>
 
@@ -237,7 +238,7 @@ Der Oberfeldarzt führt die Aufsicht über:
 
 <sup>4</sup> Er ist zuständig für die Beurteilung der gesundheitlichen Eignung der höheren Stabsoffiziere sowie weiterer Personen, soweit eine solche Beurteilung vorgeschrieben oder vorgesehen ist.
 
-## 6. Abschnitt:[^34] Bundesamt für Rüstung
+## 6. Abschnitt:[^35] Bundesamt für Rüstung
 
 ###### Art. 12 Ziel und Aufgaben
 
@@ -245,7 +246,7 @@ Der Oberfeldarzt führt die Aufsicht über:
 
 <sup>2</sup>
 
-Zur Verfolgung dieses Ziels erfüllt die armasuisse als zentrale Beschaffungsstelle gemäss der Verordnung vom 24. Oktober 2012[^35] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Aufgaben:
+Zur Verfolgung dieses Ziels erfüllt die armasuisse als zentrale Beschaffungsstelle gemäss der Verordnung vom 24. Oktober 2012[^36] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Aufgaben:
 
 - a. Sie unterstützt die Armee und das VBS bei der Planung von Systemen und Material.
 - b. Sie stellt die Vorevaluation und die Evaluation, die Erst- und die Nachbeschaffung und die Einführung technisch komplexer Systeme im Wehr- und Sicherheitsbereich sicher.
@@ -265,17 +266,17 @@ Die armasuisse Wissenschaft und Technologie nimmt folgende Aufgaben wahr:
 
 b. Sie testet und beurteilt die Einsatz-, Funktions- und Wirkungsfähigkeit sowie die Sicherheitserfordernisse aktueller und künftiger Systeme im Wehr- und Sicherheitsbereich.
 
-<sup>3</sup> Die armasuisse Immobilien nimmt für das Immobilienportfolio des VBS die Rolle des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 2008[^36] über das Immobilienmanagement und die Logistik des Bundes wahr.
+<sup>3</sup> Die armasuisse Immobilien nimmt für das Immobilienportfolio des VBS die Rolle des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 2008[^37] über das Immobilienmanagement und die Logistik des Bundes wahr.
 
-## 6a. Abschnitt: Bundesamt für Landestopografie[^37]
+## 6a. Abschnitt: Bundesamt für Landestopografie[^38]
 
-###### Art. 13[^38]
+###### Art. 13[^39]
 
 <sup>1</sup> Das Bundesamt für Landestopografie (swisstopo) ist entsprechend den politischen Vorgaben das nationale Kompetenzzentrum der Schweizerischen Eidgenossenschaft für die Beschreibung, Darstellung und Archivierung von raumbezogenen Geodaten (Geoinformation).
 
 <sup>2</sup>
 
-Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^39] (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
+Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^40] (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
 
 - a. Es führt eine moderne, dreidimensionale Landesvermessung in erforderlicher Aktualität und Qualität durch.
 - b. Es stellt die bedarfsgerechte Versorgung ziviler und militärischer Kunden mit geodätischen, topografischen, kartografischen und geologischen Produkten und Dienstleistungen sicher.
@@ -288,7 +289,7 @@ Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^
 
 ## 7. Abschnitt: Bundesamt für Bevölkerungsschutz
 
-###### Art. 14[^40]
+###### Art. 14[^41]
 
 <sup>1</sup>
 
@@ -312,7 +313,7 @@ Zur Verfolgung dieser Ziele nimmt es folgende Funktionen wahr:
 
 ## 8. Abschnitt: Bundesamt für Sport
 
-###### Art. 15[^41]
+###### Art. 15[^42]
 
 <sup>1</sup> Das Bundesamt für Sport ist das nationale Kompetenzzentrum des Bundes für die Belange des Sports. Es fördert entsprechend den politischen Vorgaben die nachhaltige Entwicklung von Sport und Bewegung als Element der körperlichen Leistungsfähigkeit, der Gesundheit, der Bildung, der sozialen Integration und des gesellschaftlichen Zusammenhalts.
 
@@ -334,6 +335,7 @@ Zur Verfolgung dieser Ziele nimmt das Bundesamt für Sport insbesondere folgende
 - l. Es führt eine Dokumentationsstelle auf dem Gebiet des Sports.
 - m. Es erbringt gewerbliche Leistungen in seinem Tätigkeitsbereich.
 - n. Es stimmt seine Massnahmen auf diejenigen von Kantonen, Gemeinden und Sportorganisationen ab und arbeitet mit diesen zusammen.
+- o.[^43] Es arbeitet in internationalen Organisationen und Gremien aus seinem Zuständigkeitsbereich mit.
 
 # 3. Kapitel: Schlussbestimmungen
 
@@ -343,7 +345,7 @@ Das VBS erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
 
 ###### Art. 17 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Organisationsverordnung vom 13. Dezember 1999[^42] für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
+<sup>1</sup> Die Organisationsverordnung vom 13. Dezember 1999[^44] für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts findet sich im Anhang.
 
@@ -357,48 +359,50 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-...[^43]
+…[^45]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
 [^3]: Ausdruck gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6405). Diese Änderung wurde im ganzen Erlass berücksichtigt.
 [^4]: Eingefügt durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichten-dienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^5]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6401).
-[^6]: Urspünglich Art. 4. Der ursprüngliche Art. 3 ist gegenstandlos.
-[^7]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5965).
-[^8]: Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2893).
-[^9]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6549).
-[^10]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5965).
-[^11]: Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009 (AS 2009 3131).
-[^12]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6549).
-[^13]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6405).
-[^14]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2008 6405). Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5965).
-[^15]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6405).
-[^16]: Eingefügt durch Ziff. II der V vom 13. Sept. 2013 (AS 2013 3209). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
-[^17]: SR 814.01
-[^18]: [AS 1999 887, 2003 5011 Ziff. II 2, 2008 6405 Ziff. III, 2016 1785 Anhang Ziff. 3. AS 2018 4629 Art. 14]. Siehe heute: die V vom 21. November 2018 (SR 513.61).
-[^19]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
-[^20]: Eingefügt durch Anhang Ziff. 3 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
-[^21]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6549).
+[^5]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 392).
+[^6]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6401).
+[^7]: Urspünglich Art. 4. Der ursprüngliche Art. 3 ist gegenstandlos.
+[^8]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5965).
+[^9]: Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2893).
+[^10]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6549).
+[^11]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5965).
+[^12]: Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009 (AS 2009 3131).
+[^13]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6549).
+[^14]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6405).
+[^15]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2008 6405). Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5965).
+[^16]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6405).
+[^17]: Eingefügt durch Ziff. II der V vom 13. Sept. 2013 (AS 2013 3209). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
+[^18]: SR 814.01
+[^19]: [AS 1999 887, 2003 5011 Ziff. II 2, 2008 6405 Ziff. III, 2016 1785 Anhang Ziff. 3. AS 2018 4629 Art. 14]. Siehe heute: die V vom 21. November 2018 (SR 513.61).
+[^20]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
+[^21]: Eingefügt durch Anhang Ziff. 3 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
 [^22]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6549).
-[^23]: Eingefügt durch Ziff. II der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
-[^24]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2008 6405). Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5965).
-[^25]: Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 3131).
-[^26]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6401).
-[^27]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^28]: [AS 2009 6565, 2012 3745 Anhang Ziff. 1 5525, 2014 3223. AS 2017 4095 Anhang Ziff. I]. Siehe heute: das BG vom 25. September 2015 über den Nachrichtendienst (SR 121).
-[^29]: [AS 2009 6937, 2010 3865, 2012 3767 5527 Art. 15 Ziff. 2 6731 Anhang Ziff. 1, 2013 3041 Ziff. I 2, 2014 3231 Art. 46, 2016 2577 Anhang Ziff. II 1, 2017 707. AS 2017 4151 Anhang 4 Ziff. I 2]. Siehe heute: die V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (SR 121.1).
-[^30]: Aufgehoben durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichten-dienst des Bundes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6937).
-[^31]: Fassung gemäss Anhang 2 Ziff. II 2 der V vom 29. März 2017 über die Strukturen der Armee, in Kraft seit 1. Jan. 2018 (AS 2017 2307).
-[^32]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
-[^33]: Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6493).
-[^34]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
-[^35]: SR 172.056.15
-[^36]: SR 172.010.21
-[^37]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
-[^38]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
-[^39]: SR 510.62
-[^40]: Fassung gemäss Anhang 3 Ziff. II 2 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^41]: Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
-[^42]: [AS 2000 330, 2001 124 Art. 12 Abs. 3, 2002 723 Anh. 2 Ziff. 1 1453, 2003 237]
-[^43]: Die Änderung kann unter AS 2003 1808 konsultiert werden.
+[^23]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6549).
+[^24]: Eingefügt durch Ziff. II der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
+[^25]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2008 6405). Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5965).
+[^26]: Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 3131).
+[^27]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6401).
+[^28]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^29]: [AS 2009 6565, 2012 3745 Anhang Ziff. 1 5525, 2014 3223. AS 2017 4095 Anhang Ziff. I]. Siehe heute: das BG vom 25. September 2015 über den Nachrichtendienst (SR 121).
+[^30]: [AS 2009 6937, 2010 3865, 2012 3767 5527 Art. 15 Ziff. 2 6731 Anhang Ziff. 1, 2013 3041 Ziff. I 2, 2014 3231 Art. 46, 2016 2577 Anhang Ziff. II 1, 2017 707. AS 2017 4151 Anhang 4 Ziff. I 2]. Siehe heute: die V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (SR 121.1).
+[^31]: Aufgehoben durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichten-dienst des Bundes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6937).
+[^32]: Fassung gemäss Anhang 2 Ziff. II 2 der V vom 29. März 2017 über die Strukturen der Armee, in Kraft seit 1. Jan. 2018 (AS 2017 2307).
+[^33]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
+[^34]: Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6493).
+[^35]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
+[^36]: SR 172.056.15
+[^37]: SR 172.010.21
+[^38]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
+[^39]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
+[^40]: SR 510.62
+[^41]: Fassung gemäss Anhang 3 Ziff. II 2 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
+[^42]: Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
+[^43]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 392).
+[^44]: [AS 2000 330; 2001 124 Art. 12 Abs. 3; 2002 723 Anh. 2 Ziff. 1, 1453; 2003 237]
+[^45]: Die Änderung kann unter AS 2003 1808 konsultiert werden.
