@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2021-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/2252/show_as_json"
+version: "2022-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/2354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>zum Schulgesetz \*
 
 (Schulreglement; SchulR)
 
-Vom 10. Juni 1992 (Stand 1. August 2021)
+Vom 10. Juni 1992 (Stand 1. August 2022)
 
 Der Bildungsrat des Kantons Zug,
 
-gestützt auf § 65 Abs. 3 Bst. h und Abs. 3a des Schulgesetzes (SchulG) vom 27. September 1990[^1], \*
+gestützt auf § 65 Abs. 2 und Abs. 3a Bst. c und d des Schulgesetzes vom 27. September 1990[^1], \*
 
 beschliesst:
 
@@ -280,19 +280,22 @@ beschliesst:
 
 <sup>1</sup> Lernzielanpassungen sind Massnahmen der besonderen Förderung.
 
-<sup>2</sup> Vorübergehende Lernzielanpassungen können in der Regel für maximal zwei Jahre angeordnet werden, dies \*
+<sup>2</sup> Vorübergehende Lernzielanpassungen in einem oder mehreren Fächern können für maximal zwei Jahre angeordnet werden, dies \*
 
-- a) \* in einem oder mehreren Fächern:
-  -  als Folge besonderer Ereignisse;
-  -  bei Schülern mit ungenügenden Deutschkenntnissen;
-  -  bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
-- b) \* in mehreren Fächern:
-  -  bei Schülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, und gestützt auf die Stellungnahme des Schulpsychologischen Dienstes.
+- a) \* …
+- b) \* …
 - c) \* …
+- d) \* als Folge besonderer Ereignisse;
+- e) \* bei Schülern mit ungenügenden Deutschkenntnissen;
+- f) \* bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
 
-<sup>3</sup> Überdauernde Lernzielanpassungen in einem oder mehreren Fächern können angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig der Fall sein wird.
+<sup>2a</sup> Bei Primarschülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, können gestützt auf eine Stellungnahme des Schulpsychologischen Dienstes vorübergehende Lernzielanpassungen in mehreren Fächern für maximal zwei Jahre angeordnet werden. \*
 
-<sup>3a</sup> Sofern keine Lernbehinderung vorliegt, dürfen überdauernde Lernzielanpassungen, mit Ausnahme bei Vorliegen einer schweren Lese-Rechtschreib-Störung, in maximal zwei Fächern vorgenommen werden. \*
+<sup>3</sup> Bei Teilleistungsstörungen (Lese-Rechtschreib-Störung und Dyskalkulie) können überdauernde Lernzielanpassungen in maximal zwei Fächern angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig der Fall sein wird. \*
+
+<sup>3a</sup> … \*
+
+<sup>3b</sup> Die Anordnung von überdauernden Lernzielanpassungen in drei und mehr Fächern bei einer Lernbehinderung setzt eine Stellungnahme des Schulpsychologischen Dienstes voraus. \*
 
 <sup>4</sup> In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
 
@@ -567,6 +570,17 @@ GS 24, 71
 | 07.04.2021 | 01.08.2021 | Ingress | geändert | GS 2021/041 |
 | 07.04.2021 | 01.08.2021 | Titel 4a. | eingefügt | GS 2021/041 |
 | 07.04.2021 | 01.08.2021 | § 8a | eingefügt | GS 2021/041 |
+| 01.12.2021 | 01.08.2022 | Ingress | geändert | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 2 | geändert | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 2, a) | aufgehoben | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 2, b) | aufgehoben | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 2, d) | eingefügt | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 2, e) | eingefügt | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 2, f) | eingefügt | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 2a | eingefügt | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 3 | geändert | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 3a | aufgehoben | GS 2022/041 |
+| 01.12.2021 | 01.08.2022 | § 6a Abs. 3b | eingefügt | GS 2022/041 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -578,6 +592,7 @@ GS 24, 71
 | Ingress | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | Ingress | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | Ingress | 07.04.2021 | 01.08.2021 | geändert | GS 2021/041 |
+| Ingress | 01.12.2021 | 01.08.2022 | geändert | GS 2022/041 |
 | § 1 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 1 Abs. 1 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 1 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
@@ -618,14 +633,24 @@ GS 24, 71
 | Titel 3a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
 | § 6a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
 | § 6a Abs. 2 | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
+| § 6a Abs. 2 | 01.12.2021 | 01.08.2022 | geändert | GS 2022/041 |
 | § 6a Abs. 2, a) | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
+| § 6a Abs. 2, a) | 01.12.2021 | 01.08.2022 | aufgehoben | GS 2022/041 |
 | § 6a Abs. 2, a), 1. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
 | § 6a Abs. 2, a), 2. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
 | § 6a Abs. 2, a), 3. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
 | § 6a Abs. 2, b) | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
+| § 6a Abs. 2, b) | 01.12.2021 | 01.08.2022 | aufgehoben | GS 2022/041 |
 | § 6a Abs. 2, b), 1. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
 | § 6a Abs. 2, c) | 02.12.2015 | 01.08.2016 | aufgehoben | GS 2016/031 |
+| § 6a Abs. 2, d) | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
+| § 6a Abs. 2, e) | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
+| § 6a Abs. 2, f) | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
+| § 6a Abs. 2a | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
+| § 6a Abs. 3 | 01.12.2021 | 01.08.2022 | geändert | GS 2022/041 |
 | § 6a Abs. 3a | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
+| § 6a Abs. 3a | 01.12.2021 | 01.08.2022 | aufgehoben | GS 2022/041 |
+| § 6a Abs. 3b | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
 | § 6aa | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 6ab | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 6b | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
