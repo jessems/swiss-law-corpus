@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/1987/show_as_json"
+version: "2022-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/1989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landesschulkommissionsbeschluss zum Schulgesetz \*
 
 (LSKB SchG)
 
-vom 18.05.2005 (Stand 01.01.2022)
+vom 18.05.2005 (Stand 01.08.2022)
 
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 
@@ -945,18 +945,20 @@ Schnitt von (3 x Deutsch + 2 x Französisch + 2 x Englisch + 3 x Arithmetik + 2 
 
 <sup>1</sup> Die Unterrichtspräsenz im Kindergarten beträgt:
 
-- a) Im ersten Jahr des Kindergartens 15 bis 18 Lektionen pro Woche;
-- b) Im zweiten Jahr des Kindergartens 22 bis 24 Lektionen pro Woche.
+- a) \* Im ersten Jahr des Kindergartens 17 Lektionen pro Woche;
+- b) \* Im zweiten Jahr des Kindergartens 24 Lektionen pro Woche.
 
 <sup>2</sup> Eine Wochenlektion dauert 45 Minuten.
 
 ###### Art. 72 \* Blockzeiten
 
-<sup>1</sup> Die Schulgemeinden sind verpflichtet, an drei Vormittagen oder an zwei Vormittagen und einem Nachmittag pro Woche den Unterricht in Blockzeiten durchzuführen. \*
+<sup>1</sup> Die Schulgemeinden sind verpflichtet, den Unterricht im zweiten Jahr des Kindergartens und in der Primarschule (inkl. Einführungs-, Vorschul- und Kleinklassen) in Blockzeiten durchzuführen. \*
 
-<sup>2</sup> Der Unterricht in den Kindergärten und den Primarklassen sowie den Klein-, Vorschul- und Einführungsklassen hat zum gleichen Zeitpunkt zu beginnen und zu enden. \*
+<sup>2</sup> Blockzeiten bedeuten das Verweilen der Schülerinnen und Schüler an den Vormittagen von Montag bis Freitag zu je vier Lektionen in der Schule. \*
 
-<sup>3</sup> Die Blockzeiten gelten nicht für das erste Kindergartenjahr. \*
+<sup>3</sup> \*
+
+<sup>4</sup> Für das freiwillige erste Kindergartenjahr findet der Unterricht an drei Vormittagen und zwei Nachmittagen statt. \*
 
 ###### Art. 73 \* Stundenplanabgabe
 
@@ -1809,6 +1811,12 @@ cGS -
 | 24.06.2020 | 01.08.2020 | Art. 104 Abs. 1 | aufgehoben | 2020-19 |
 | 24.06.2020 | 01.08.2020 | Art. 104 Abs. 2 | aufgehoben | 2020-19 |
 | 16.12.2021 | 01.01.2022 | Art. 95 Abs. 1, a) | geändert | 2021-51 |
+| 16.12.2021 | 01.08.2022 | Art. 71 Abs. 1, a) | geändert | 2021-53 |
+| 16.12.2021 | 01.08.2022 | Art. 71 Abs. 1, b) | geändert | 2021-53 |
+| 16.12.2021 | 01.08.2022 | Art. 72 Abs. 1 | geändert | 2021-53 |
+| 16.12.2021 | 01.08.2022 | Art. 72 Abs. 2 | geändert | 2021-53 |
+| 16.12.2021 | 01.08.2022 | Art. 72 Abs. 3 | geändert | 2021-53 |
+| 16.12.2021 | 01.08.2022 | Art. 72 Abs. 4 | eingefügt | 2021-53 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2180,10 +2188,16 @@ cGS -
 | Titel G.I. | 07.12.2005 | 07.12.2005 | geändert | - |
 | Art. 71 | 07.12.2005 | 07.12.2005 | geändert | - |
 | Art. 71 | 16.12.2015 | 01.08.2016 | geändert | - |
+| Art. 71 Abs. 1, a) | 16.12.2021 | 01.08.2022 | geändert | 2021-53 |
+| Art. 71 Abs. 1, b) | 16.12.2021 | 01.08.2022 | geändert | 2021-53 |
 | Art. 72 | 07.12.2005 | 07.12.2005 | geändert | - |
 | Art. 72 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | --- |
+| Art. 72 Abs. 1 | 16.12.2021 | 01.08.2022 | geändert | 2021-53 |
 | Art. 72 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | --- |
+| Art. 72 Abs. 2 | 16.12.2021 | 01.08.2022 | geändert | 2021-53 |
 | Art. 72 Abs. 3 | 19.12.2018 | 01.01.2019 | geändert | --- |
+| Art. 72 Abs. 3 | 16.12.2021 | 01.08.2022 | geändert | 2021-53 |
+| Art. 72 Abs. 4 | 16.12.2021 | 01.08.2022 | eingefügt | 2021-53 |
 | Art. 73 | 07.12.2005 | 07.12.2005 | geändert | - |
 | Art. 73 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | --- |
 | Art. 73 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | --- |
