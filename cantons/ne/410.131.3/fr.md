@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.3"
 title: "Directive concernant l’admission au secondaire 2 des élèves des écoles privées suisses et des élèves scolarisés à domicile"
 lang: "fr"
-version: "2021-01-07"
-source: "https://www.lexfind.ch/tolv/200572/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12536"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l’admission au secondaire 2 des élèves des
 écoles privées suisses et des élèves scolarisés à domicile
 
 État au
-7 janvier 2021
+1er août 2022
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu le règlement des études des lycées cantonaux (admission, promotion et
@@ -110,26 +110,25 @@ L’examen est déclaré suffisant si :
 a) la moyenne des notes obtenues, arrondie au 10ème, est égale ou supérieure
 à 4.0 ;
 b) et il n’y a pas plus de deux notes inférieures à 4.0.
-Admission à
-l’École d’arts
-appliqués
+Admission au pôle
+Arts Appliqués
 
-Art. 7 1L’admission à l’École d’arts appliqués du CIFOM est soumise à un
-concours spécifique prévu dans le règlement de l’École du CIFOM.
+Art. 712) 1L’admission au sein du pôle Arts Appliqués du Centre de formation
+professionnelle neuchâtelois (ci-après : CPNE-AA) est soumise à un concours
+spécifique.
 2
 
 Les élèves issus des écoles privées et les élèves scolarisé-e-s à domicile
 passent le test d’aptitudes artistiques pour accéder aux filières CFC en école à
 plein temps.
 En cas de réussite, ils ou elles peuvent se présenter à l’examen organisé par
-l’École du CIFOM et portant sur les disciplines de français, allemand,
-mathématiques et anglais pour accéder en filière maturité professionnelle
-intégrée (MP1).
+le CPNE-AA et portant sur les disciplines de français, allemand, mathématiques
+et anglais pour accéder en filière maturité professionnelle intégrée (MP1).
 3
 
 Filières régulées
 
-Art. 812) 1L’admission dans les filières régulées est conditionnée par des
+Art. 813) 1L’admission dans les filières régulées est conditionnée par des
 exigences supplémentaires prévues dans les règlements de filières.
 2
 
@@ -143,15 +142,15 @@ Disposition
 particulière et
 transitoire
 
-Art. 913) 1Le département peut convenir avec une école privée, par le biais
+Art. 914) 1Le département peut convenir avec une école privée, par le biais
 d’une convention de collaboration, de modalités d’admission différentes pour
-
 10)
 
 Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
 Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
-12) Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
-13) Teneur selon A du 22 mars 2019 (FO 2019 N° 13) avec effet immédiat et A du 7 janvier 2021
+12) Teneur selon A du 14 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+13) Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
+14) Teneur selon A du 22 mars 2019 (FO 2019 N° 13) avec effet immédiat et A du 7 janvier 2021
 (FO 2021 N° 2) avec effet immédiat
 11)
 
