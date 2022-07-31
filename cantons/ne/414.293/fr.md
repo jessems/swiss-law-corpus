@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.293"
 title: "Règlement concernant la formation professionnelle de droguiste diplômé-e ES"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/213454/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32557"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la formation professionnelle de droguiste
 diplômé-e ES
 
 État au
-1er décembre 2021
+1er août 2022
 
 La conseillère d’État, cheffe du Département de l’éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -53,9 +53,9 @@ L’École est par ailleurs responsable de délivrer le diplôme ES de droguiste
 Champ
 d’application
 
-Art. 2 1Le présent règlement précise, en application et en complément du plan
-d’études cadre pour la filière d’étude « droguiste diplômé-e ES » (ci-après : plan
-d’études cadre), les conditions concernant l’admission, la procédure de
+Art. 25) 1Le présent règlement précise, en application et en complément du
+plan d’études cadre pour la filière d’étude « droguiste diplômé-e ES » (ci-après :
+plan d’études cadre), les conditions concernant l’admission, la procédure de
 qualification et l’examen de diplôme.
 Il contient également des dispositions particulières concernant l’organisation et
 l’administration de l’École, dans la mesure où elles diffèrent de la réglementation
@@ -66,12 +66,13 @@ FO 2020 No 14
 2) RSN 414.10
 3) RS 412.101.61
 4) RSN 414.211.5
+5) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 
 1
 
 414.293
-cantonale régissant le Centre professionnel du Littoral neuchâtelois (ci-après :
-CPLN) auquel l’École est rattachée.
+cantonale régissant le Centre de formation professionnelle neuchâtelois (ciaprès : CPNE), en particulier le pôle Commerce et Gestion (CPNE-CG) auquel
+l’École est rattachée.
 Autorité de
 surveillance
 
@@ -148,13 +149,13 @@ membres désignent une personne de remplacement parmi les membres ayant
 droit de vote.
 3
 
+2
+
+414.293
 Le-la président-e a droit de vote. En cas d’égalité, sa voix est prépondérante.
 
 4
 
-2
-
-414.293
 Les décisions de la commission d’école sont consignées dans un procèsverbal.
 5
 
@@ -246,10 +247,10 @@ c) une personne membre de l’ASD désignée par l'organe compétent de l’ASD.
 
 Tâches
 
-Art. 11 1La commission vérifie la bonne tenue de la comptabilité de l’École telle
-qu’elle est dressée et gérée par le CPLN, ainsi que le respect du budget. Elle
-peut également vérifier la réalisation des mesures proposées lors de la tenue de
-la précédente vérification des comptes.
+Art. 116) 1La commission vérifie la bonne tenue de la comptabilité de l’École
+telle qu’elle est dressée et gérée par le CPNE, ainsi que le respect du budget.
+Elle peut également vérifier la réalisation des mesures proposées lors de la
+tenue de la précédente vérification des comptes.
 2
 
 Elle est habilitée à consulter les documents comptables détaillés.
@@ -307,18 +308,21 @@ D’autres personnes peuvent être invitées.
 Tâches et
 organisation
 
-4
-
 Art. 14
+
+6)
+
+4
 
 1
 
 La conférence des enseignants a les tâches suivantes :
 
-a) elle permet l’échange d’informations entre enseignant-e-s et la directrice ou
-le directeur ;
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 
 414.293
+a) elle permet l’échange d’informations entre enseignant-e-s et la directrice ou
+le directeur ;
 b) elle peut être consultée sur des questions relatives à l’École, aux étudiant-es et aux intérêts professionnels des enseignant-e-s ;
 c) elle peut consulter et faire des propositions à la commission d’école sur des
 questions touchant au personnel, à l’organisation de la formation et à la
@@ -387,15 +391,15 @@ récusation
 
 Art. 18 1La direction d’école, les membres des commissions, les expert-e-s
 externes et les enseignant-e-s sont tenu-e-s par le devoir de discrétion.
+
+5
+
+414.293
 Les enseignant-e-s et expert-e-s ne peuvent examiner un-e étudiant-e lorsqu’il
 y a présomption de partialité, notamment en cas de :
 2
 
 a) mariage, partenariat enregistré ou concubinage ;
-
-5
-
-414.293
 b) parenté en ligne directe, par alliance ou en ligne collatérale jusqu’au 3e degré
 
 inclus ;
@@ -462,17 +466,18 @@ introductif, qu’il ou elle remplit bien les conditions exigées.
 
 Examen d’entrée
 
+6
+
 Art. 23 1En complément de l’article 6.4 du plan d’études cadre, il est précisé
 que l’examen d’entrée doit permettre de déterminer si le-la candidat-e possède
+
+414.293
 les compétences et les connaissances requises pour pouvoir suivre les cours
 dispensés par l’École.
 L’examen porte sur les connaissances nécessaires à l’obtention du CFC de
 droguiste. La préparation à l’examen se fait de manière autonome.
 2
 
-6
-
-414.293
 3
 
 Les candidat-e-s, qui remplissent les conditions énoncées au chiffre 6.3 du plan
@@ -550,14 +555,14 @@ Art. 28 1En application de l’article 6.5 du plan d’études cadre, la directi
 d’école peut proposer à la commission d’examen d’admettre sans examen ou
 d’autoriser un-e candidat-e à passer l’examen d’admission sur la base d’un
 dossier dûment motivé.
+7
+
+414.293
 Sur proposition de la direction d’école, la commission d’examen valide les
 compétences entrant dans le cursus de formation de droguiste diplômé-e ES ou
 l’expérience extraprofessionnelle acquises préalablement.
 2
 
-7
-
-414.293
 Capacité d’accueil
 
 Art. 29 Si le nombre de candidat-e-s ayant réussi l'examen est supérieur au
@@ -612,23 +617,22 @@ la procédure de qualification en français et en allemand.
 Auditeurs et
 auditrices
 
+8
+
 Art. 33 La direction d’école peut accepter, en tant qu’auditeurs et auditrices,
 les personnes intéressées à assister à certaines unités d’enseignement ; elle
 est responsable de l’organisation et fixe le montant de la taxe due par les
 auditeurs et auditrices.
 
+414.293
 CHAPITRE 4
 Procédure de qualification
 Objectif de la
 formation
 
-8
-
 Art. 34 1L’enseignement transmet aux étudiant-e-s les compétences requises
 pour pouvoir diriger une droguerie de façon autonome, conformément au plan
 d’études cadre et dans le respect des législations cantonales et fédérales.
-
-414.293
 La direction d’école définit le plan de formation pour l’acquisition et le contrôle
 des compétences exigées à partir du plan d’études cadre avec les différentes
 unités d’enseignement.
@@ -637,14 +641,14 @@ unités d’enseignement.
 Procédure de
 qualification
 
-Art. 34a5) La procédure de qualification comprend la procédure de promotion
+Art. 34a7) La procédure de qualification comprend la procédure de promotion
 et l’examen de diplôme.
 
 Notation dans la
 procédure de
 qualification
 
-Art. 356) 1Les prestations effectuées sont notées sur une échelle de 1.0 à 6.0 ;
+Art. 358) 1Les prestations effectuées sont notées sur une échelle de 1.0 à 6.0 ;
 toutes les notes sont arrondies au dixième et sont pondérées une seule fois.
 2
 
@@ -692,12 +696,10 @@ Art. 38
 Procédure de
 promotion
 
-Art. 397) 1Tout au long du cursus, les étudiant-e-s réalisent des prestations
+Art. 399) 1Tout au long du cursus, les étudiant-e-s réalisent des prestations
 d'apprentissage notées dans le cadre de diverses unités d'enseignement. Les
 prestations d'apprentissage sont déterminantes pour l'obtention de l'autorisation
 de se présenter à l'examen de diplôme et ont pour objectif la vérification des
-connaissances acquises dans les différentes unités d'enseignement et de
-l'acquisition des compétences exigées par le profil professionnel.
 
 Les examens ne sont en principe pas ouverts au public.
 
@@ -706,30 +708,32 @@ de la commission d'école, de la commission d'examen et les enseignant-e-s à
 assister à certains examens.
 2
 
+7)
+8)
+9)
+
+Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+
+9
+
+414.293
+connaissances acquises dans les différentes unités d'enseignement et de
+l'acquisition des compétences exigées par le profil professionnel.
 2
 
 La procédure de promotion dure tout le temps du cursus et se termine six
 semaines avant la fin de la deuxième année d’étude.
 La direction d’école fixe les unités d’enseignement ainsi que le nombre et la
 forme des prestations d’apprentissage à réaliser et à évaluer ; au moins deux
-3
-
-5)
-6)
-7)
-
-Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1er décembre 2021
-Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-
-9
-
-414.293
 prestations d'apprentissage notées doivent être réalisées dans au moins trois
 quarts des unités d’enseignement pendant leur cursus.
+3
+
 Notation
 
-Art. 39a8) 1La moyenne des notes obtenues dans
+Art. 39a10) 1La moyenne des notes obtenues dans
 d’enseignement constitue la note finale de chaque unité.
 
 chaque
@@ -757,7 +761,7 @@ Répétition des
 prestations
 d’apprentissage
 
-Art. 419) 1Les prestations d'apprentissage peuvent être rattrapées ou répétées
+Art. 4111) 1Les prestations d'apprentissage peuvent être rattrapées ou répétées
 une fois pour les raisons suivantes :
 a) la prestation d'apprentissage n'a pas pu être réalisée ou a été interrompue
 pour des raisons impératives ;
@@ -785,24 +789,24 @@ de la moyenne d’une unité d’enseignement.
 Répétition des
 années d’étude
 
-Art. 4210) 1Les prestations d'apprentissage sont évaluées à la fin de la première
+Art. 4212) 1Les prestations d'apprentissage sont évaluées à la fin de la première
 année d'étude. Les étudiant-e-s qui ne répondent pas aux exigences minimales
+10)
+
+Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+12) Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+11)
+
+10
+
+414.293
 suivantes ne peuvent être admis-e-s à l'examen de diplôme qu'à condition de
 répéter la première année d'étude lors de la prochaine volée :
 a) l’étudiant-e n'a pas été admis-e à suivre ou n’a pas effectué au maximum une
 prestation d'apprentissage ;
 b) dans toutes les unités d'enseignement achevées pendant la première année,
 il a obtenu la note de 3.0 au minimum.
-8)
-
-Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1er décembre 2021
-10) Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-9)
-
-10
-
-414.293
 2
 
 Les étudiant-e-s qui, au terme de la procédure de promotion en fin de deuxième
@@ -817,7 +821,7 @@ Inscription à
 l’examen de
 diplôme
 
-Art. 4311) 1Les étudiant-e-s s’inscrivent à l’examen de diplôme en s’acquittant
+Art. 4313) 1Les étudiant-e-s s’inscrivent à l’examen de diplôme en s’acquittant
 du paiement de la taxe d’examen dans le délai fixé par la direction d’école.
 Le paiement de la taxe d’examen vaut acceptation par les étudiant-e-s de la
 directive concernant la procédure de qualification sur le comportement lors des
@@ -828,7 +832,7 @@ Admission à
 l’examen de
 diplôme
 
-Art. 4412) 1Pour être admis-e à l'examen de diplôme, l’étudiant-e doit remplir
+Art. 4414) 1Pour être admis-e à l'examen de diplôme, l’étudiant-e doit remplir
 les conditions suivantes :
 a) durant le cursus, il-elle n'a pas été admis-e à suivre ou n’a pas effectué au
 maximum une prestation d'apprentissage ;
@@ -859,32 +863,30 @@ Composition de
 l’examen de
 diplôme
 
-Art. 45a13) L’examen de diplôme se compose des deux parties suivantes : le
+Art. 45a15) L’examen de diplôme se compose des deux parties suivantes : le
 travail de diplôme ou travail de projet avec présentation et l’entretien d’examen.
 
+13)
+
+Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+15) Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+14)
+
+11
+
+414.293
 Travail de diplôme
 ou de projet avec
 présentation
 
-Art. 45b14) 1Pendant la deuxième année d'étude, l'étudiant-e prépare un travail
+Art. 45b16) 1Pendant la deuxième année d'étude, l'étudiant-e prépare un travail
 de diplôme ou un travail de projet, qu'il-elle soutient dans le cadre d'une
 présentation.
 2
 
 Le dossier et la présentation sont notés séparément. La note finale est formée
 par la moyenne des deux notes.
-
-11)
-
-Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1er décembre 2021
-13) Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-14) Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-12)
-
-11
-
-414.293
 Le plan d’études-cadre, le guide et la directive concernant le travail de diplôme
 ou le travail de projet servent comme documents de base pour la rédaction du
 travail de diplôme ou du travail de projet et la préparation de la présentation.
@@ -893,7 +895,7 @@ travail de diplôme ou du travail de projet et la préparation de la présentati
 Entretien
 d’examen
 
-Art. 45c15) 1L’entretien d'examen dure au minimum 30 minutes et a lieu dans
+Art. 45c17) 1L’entretien d'examen dure au minimum 30 minutes et a lieu dans
 le dernier tiers de la deuxième année d'étude. L'objectif est de tester d'une part
 les connaissances et les compétences acquises sur la base du profil
 professionnel et d'autre part les capacités d'argumentation de l’étudiant-e.
@@ -905,7 +907,7 @@ Réussite de
 l’examen de
 diplôme
 
-Art. 4616) 1L’examen de diplôme est réussi si la note finale du travail de diplôme
+Art. 4618) 1L’examen de diplôme est réussi si la note finale du travail de diplôme
 ou du travail de projet et la note de l’entretien d’examen s’élèvent chacune au
 minimum à 4.0.
 La réussite de l’examen de diplôme donne droit au titre de « droguiste dipl.
@@ -916,7 +918,7 @@ Répétition de
 l’examen de
 diplôme
 
-Art. 4717) 1En cas d’échec à l'examen de diplôme, celui-ci peut être répété au
+Art. 4719) 1En cas d’échec à l'examen de diplôme, celui-ci peut être répété au
 maximum deux fois, au plus tard deux ans après l'échec, lors des dates
 officielles d'examen.
 2
@@ -943,13 +945,26 @@ Les taxes d’examen pour les étudiant-e-s qui répètent un examen de diplôme
 sont fixées au cas par cas, par la commission d’examen.
 7
 
-Non présentation à Art. 4818) 1Si un-e étudiant-e ne présente pas son travail de diplôme ou son
+Non présentation à Art. 4820) 1Si un-e étudiant-e ne présente pas son travail de diplôme ou son
 l’examen de
 travail de projet et/ou ne se présente pas à l'entretien d'examen pour des raisons
 diplôme
 
 impératives, le prestataire de formation fixe un nouveau délai au plus tard dans
 les trois mois qui suivent.
+
+16)
+
+Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1er décembre 2021
+18) Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+19) Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
+20) Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1er décembre 2021
+17)
+
+12
+
+414.293
 2
 
 Si un-e étudiant-e ne présente pas son travail de diplôme ou son travail de
@@ -961,17 +976,6 @@ En cas de non-présentation pour des raisons impératives, la matière contrôl�
 lors de l’examen de diplôme rattrapé ne doit pas être identique à celle de
 l’examen qui doit être rattrapé.
 
-15)
-
-Introduit par A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-17) Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-18) Teneur selon A du 24 novembre 2021 (FO 2021 N° 48) avec effet au 1 er décembre 2021
-16)
-
-12
-
-414.293
 CHAPITRE 5
 Diplôme et titre
 Diplôme
@@ -1022,6 +1026,9 @@ charge par le canton de domicile conformément à l’accord intercantonal sur
 les contributions dans le cadre des écoles supérieures (AES) ;
 e) matériel d’enseignement.
 
+13
+
+414.293
 CHAPITRE 7
 Dispositions finales
 Modification
@@ -1029,9 +1036,6 @@ Modification
 Art. 53 Toute modification du présent règlement doit être soumise à
 l’approbation préalable de la commission d’école.
 
-13
-
-414.293
 Conservation et
 consultation des
 épreuves
@@ -1072,7 +1076,7 @@ attaquée, les motifs, les conclusions et les moyens de preuve éventuels. Un
 émolument est en principe perçu lors du recours à titre d’avance de frais.
 4
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197919),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197921),
 s’applique pour le surplus.
 Disposition
 transitoire
@@ -1097,7 +1101,7 @@ Les étudiant-e-s ayant débuté leur formation avant la rentrée scolaire 20192
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la législation
 neuchâteloise.
 
-19)
+21)
 
 14
 
