@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.246"
 title: "Règlement de l'informatique scolaire dans l'enseignement obligatoire et postobligatoire"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/207725/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/225213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11682"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de l'informatique scolaire dans l'enseignement obligatoire
 et postobligatoire (RISE)
 
 État au
-1er mai 2021
+1er août 2022
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire (LOS), du 28 mars 19841) ;
@@ -373,36 +373,34 @@ neuchâtelois
 
 dans
 
-Art. 26 Sont connectés au RPN2 :
+Art. 265) Sont connectés au RPN2 :
 a) les lycées cantonaux :
 - Lycée Blaise-Cendrars ;
 - Lycée Jean-Piaget et ;
 - Lycée Denis-de-Rougemont ;
-b) et les établissements de la formation professionnelle :
-- Centre interrégional de formation des montagnes neuchâteloises (CIFOM)
-;
-- Centre cantonal de formation professionnelle du littoral neuchâtelois
-(CPLN) et ;
-- Centre cantonal de formation professionnelle des métiers du bâtiment
-(CPMB).
+b) le Centre de formation professionnelle neuchâtelois (CPNE).
 
 Normes
 Art. 27 1Le département, s'appuyant sur les standards techniques retenus par
 techniques et
-le SIEN, et en collaboration avec le service technique du secondaire 2 (ci-après
+le SIEN, et en collaboration avec le service technique du secondaire 2 (ci-après :
 principe applicable
 
-: SiS2) définit les normes applicables au réseau RPN2 et aux matériels le
+SiS2) définit les normes applicables au réseau RPN2 et aux matériels le
 constituant.
-
-5
-
-410.246
 2
 
 Sauf exception dûment répertoriée et autorisée par le département, seules les
 installations respectant ces normes techniques peuvent être connectées au
 réseau RPN2.
+
+5)
+
+Teneur selon A du 16 novembre 2022 (FO 2022 N° 46) avec effet rétroactif au 1 er août 2022
+
+5
+
+410.246
 Entités
 responsables du
 RPN2
@@ -421,12 +419,12 @@ exploitation et leur maintenance sont du ressort du SiS2 et du SIEN.
 
 Réseaux filaires
 
-Art. 305) En principe, les réseaux filaires sont privilégiés dans les classes du
+Art. 306) En principe, les réseaux filaires sont privilégiés dans les classes du
 secondaire 2 pour le raccordement d’installations et de postes fixes.
 
 Réseaux sans fil
 
-Art. 30a6) 1L’installation de réseaux sans fil est mise à disposition pour les
+Art. 30a7) 1L’installation de réseaux sans fil est mise à disposition pour les
 besoins de connexion des périphériques mobiles ainsi que des appareils fixes
 n’offrant pas le mode de connexion filaire.
 Le SiS2 s’assure que l’installation respecte les limites de l’intensité du champ
@@ -441,8 +439,8 @@ Abrogation
 
 Art. 31 Le règlement concernant l’utilisation du crédit d’impulsion en faveur de
 l’intégration des technologies de l’information et de la communication dans les
-écoles neuchâteloises, du 7 juillet 20037), et l'arrêté concernant le déploiement
-du réseau pédagogique neuchâtelois dans les écoles, du 1er novembre 20108),
+écoles neuchâteloises, du 7 juillet 20038), et l'arrêté concernant le déploiement
+du réseau pédagogique neuchâtelois dans les écoles, du 1er novembre 20109),
 sont abrogés.
 
 Entrée en vigueur
@@ -459,10 +457,10 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
 6)
 7)
 8)
+9)
 
 6
 
