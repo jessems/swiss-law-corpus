@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/101529/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/243665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ Kanton Zug
 
 Reglement
 über die Promotion an den öffentlichen Schulen *
-Vom 5. Juni 1982 (Stand 1. August 2019)
+(Promotionsreglement, PromR)
+Vom 5. Juni 1982 (Stand 1. August 2022)
 
 Der Bildungsrat des Kantons Zug,
-gestützt auf § 17 Abs. 2 des Schulgesetzes vom 27. September 19901) und
-§ 5 Abs. 1 des Gesetzes über die kantonalen Schulen vom 27. September
-19902),
+gestützt auf § 17 Abs. 3 und § 65 Abs. 3a Bst. a des Schulgesetzes vom 27.
+September 19901) in Verbindung mit § 5 Abs. 1 des Gesetzes über die
+kantonalen Schulen vom 27. September 19902), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -30,15 +31,17 @@ Beurteilen und Fördern
 Die Beurteilung stützt sich auf die «Grundsätze Beurteilen und Fördern
 B&F».
 2
-Die Schüler der Primarstufe und Sekundarstufe I werden in den Fachkompetenzen sowie den Lern-, Selbst- und Sozialkompetenzen beurteilt und gefördert.
+Die Schüler der Primarstufe und Sekundarstufe I werden in den fachlichen, methodischen, sozialen und personalen Kompetenzen beurteilt und
+gefördert. *
 § 1a *
 Zeugnisse
 1
 Jede Klassenlehrperson hat für ihre Schüler Ende Schuljahr und ab der
 2. Primarklasse zusätzlich Ende Januar ein Zeugnis auszustellen. *
 2
-Das Zeugnis enthält die Beurteilung der Lern-, Selbst- und Sozialkompetenzen (überfachliche Kompetenzen). Ab der 2. Primarklasse gibt es zudem
-über den Lernerfolg in den Fachkompetenzen in Noten Auskunft. *
+Das Zeugnis enthält ab der 2. Primarklasse die Bewertung der fachlichen
+Kompetenzen in Noten und ab der 3. Primarklasse zusätzlich die Bewertung
+der personalen und sozialen Kompetenzen. Die Bewertung der methodischen Kompetenzen wird bei den fachlichen Kompetenzen miteinbezogen. *
 
 1)
 2)
@@ -75,33 +78,39 @@ Weisungen der Katholischen Kirche Zug bzw. der Reformierten Kirche
 Kanton Zug. Anstelle der Zeugnisnote kann der Besuch des Religionsunterrichts nach Weisungen der öffentlich-rechtlich anerkannten Kirchen mit
 dem Vermerk «besucht» bestätigt werden. *
 § 3*
-Beurteilung der Lern-, Sozial- und Selbstkompetenzen
+Beurteilung der sozialen und personalen Kompetenzen *
 1
-Die Lern-, Sozial- und Selbstkompetenzen werden aufgrund von folgenden Lernzielen beurteilt: Der Schüler
-a) organisiert Arbeiten sinnvoll;
-b) schätzt eigene Fähigkeiten realistisch ein;
-c) arbeitet mit anderen zielorientiert zusammen;
-d) verhält sich respektvoll;
-e) motiviert sich für das Lernen;
-f)
-übernimmt Verantwortung.
+Bei den sozialen Kompetenzen werden folgende Bereiche beurteilt: *
+a) * Dialog- und Kooperationsfähigkeit
+b) * Konfliktfähigkeit
+c) * Respektvoller Umgang
+d) * …
+e) * …
+f) * …
+1a
+Bei den personalen Kompetenzen werden folgende Bereiche beurteilt: *
+a) Selbstreflexion
+b) Selbständigkeit
+c) Eigenständigkeit
 2
 Die Wahrnehmungen in Bezug auf den Erfüllungsgrad der Lernziele werden auf einer vierstufigen Skala aufgezeigt:
-a) * • • • • = deutlich erkennbar
-b) * • • • = ausreichend erkennbar
-c) * • • = teilweise erkennbar
-d) * • = noch nicht erkennbar
-2a
-Für die Erfüllung der Lernziele in den Lern-, Sozial- und Selbstkompetenzen ist *
-• • • ausreichend erkennbar
-als Normbereich definiert.
+a) * • • • • übertrifft die Anforderungen
+b) * • • • erfüllt die Anforderungen
+c) * • • erfüllt die Anforderungen mehrheitlich
+d) * • erfüllt die Anforderungen kaum
+
 2
 
 412.113
-3
+2a
 
-Als Grundlage für die Beurteilung in den Lern-, Sozial- und Selbstkompetenzen im Zeugnis dienen die Beobachtungs- und Beurteilungsunterlagen
-des Amts für gemeindliche Schulen (nachfolgend Beobachtungs- und Beurteilungsunterlagen genannt). *
+Für die Erfüllung der Lernziele in den sozialen und personalen Kompetenzen ist *
+•••*
+erfüllt die Anforderungen
+als Normbereich definiert.
+3
+Als Grundlage für die Beurteilung der sozialen und personalen Kompetenzen im Zeugnis dienen die Beobachtungs- und Beurteilungsunterlagen des
+Amts für gemeindliche Schulen. *
 § 4
 Zeugnisnote in heimatlicher Sprache und Kultur *
 1
@@ -138,14 +147,15 @@ Zeugnisrubrik Bemerkungen
 In der Zeugnisrubrik «Bemerkungen» werden insbesondere folgende Eintragungen vorgenommen:
 a) * …
 b) * …
+
+3
+
+412.113
 c) * Beurteilung mit Lernbericht wegen vorübergehend oder überdauernd
 angepasster Lernziele
 d) * …
 e) * …
 f) * …
-3
-
-412.113
 g) * Ersatzangebot oder Begleitetes Studium oder Wahlfach anstelle von
 Französisch oder Englisch
 2
@@ -154,21 +164,34 @@ Schuljahres werden vermerkt.
 3
 Bemerkungen allgemeiner Art (Charaktereigenschaften usw.) sind im
 Zeugnis zu unterlassen. *
+§ 6a *
+Gespräch zum Eintritt in die 1. Primarklasse
+1
+Die Kindergarten-Klassenlehrperson orientiert die Erziehungsberechtigten
+und deren Kind über den Lernstand in den entwicklungsorientierten Zugängen und in den fachlichen Kompetenzen im Übergang zur 1. Klasse.
 § 7*
 Orientierungsgespräche
 1
-Die Klassenlehrperson orientiert die Erziehungsberechtigten und ihr Kind
-über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den Fachkompetenzen sowie den
-Lern-, Selbst- und Sozialkompetenzen. Als Grundlage dienen die Beobachtungs- und Beurteilungsunterlagen.
+Die Klassenlehrperson orientiert die Erziehungsberechtigten und deren
+Kind über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den fachlichen Kompetenzen, in
+welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen
+ist, sowie in den sozialen und personalen Kompetenzen. Als Grundlage dienen Leistungsbelege und die Beobachtungs- und Beurteilungsunterlagen. *
 2
 Orientierungsgespräche finden in der 1. bis 4. Primarklasse sowie in der
 1. und 2. Klasse der Sekundarstufe I statt. *
 3
 In der 5. und 6. Primarklasse richten sich die Orientierungsgespräche nach
-dem «Reglement betreffend das Übertrittsverfahren 1)».
+dem «Reglement betreffend das Übertrittsverfahren3)».
 4
 In der 2. Klasse der Sekundarstufe I wird im Rahmen des Orientierungsgesprächs die Lernvereinbarung für die 3. Klasse der Sekundarstufe I getroffen. *
 
+3)
+
+4
+
+BGS 412.114
+
+412.113
 2. Primarstufe der gemeindlichen Schulen *
 § 8*
 Promotion
@@ -187,13 +210,6 @@ Zeugnisnoten 2. Primarklasse
 In den nachstehenden Fächern bzw. Fachbereichen sind Zeugnisnoten zu
 erteilen: *
 a) Mathematik
-1)
-
-4
-
-BGS 412.114
-
-412.113
 b) Deutsch
 c) * «Natur, Mensch, Gesellschaft»
 2
@@ -217,13 +233,21 @@ k) * Bewegung und Sport
 l) * Medien und Informatik (ab der 5. Primarklasse)
 2
 Die Zeugnisnote in Deutsch setzt sich aus Hören, Lesen, Sprechen, Schreiben, Sprache im Fokus und Literatur im Fokus zusammen. *
+
+5
+
+412.113
 3
+
 Die Zeugnisnoten in Englisch und Französisch setzen sich aus Hören, Lesen, Sprechen, Schreiben, Sprache im Fokus und Kulturen im Fokus zusammen. *
 § 10 *
 
 ...
 
 3. … *
+
+6
+
 § 11 *
 
 …
@@ -239,9 +263,7 @@ Die Zeugnisnoten in Englisch und Französisch setzen sich aus Hören, Lesen, Spr
 § 14 *
 
 …
-5
 
-412.113
 § 15 *
 
 …
@@ -270,6 +292,7 @@ Die Zeugnisnoten in Englisch und Französisch setzen sich aus Hören, Lesen, Spr
 
 …
 
+412.113
 4. Sekundarstufe I der gemeindlichen Schulen *
 § 22 *
 Zeugnisnoten *
@@ -295,9 +318,6 @@ m) Bildnerisches Gestalten
 n) * Textiles und Technisches Gestalten
 o) Musik
 p) * Bewegung und Sport
-6
-
-412.113
 q) * Medien und Informatik
 1a
 Die Zeugnisnote in Deutsch setzt sich aus Hören, Lesen, Sprechen,
@@ -311,7 +331,12 @@ a) * «Ethik, Religionen, Gemeinschaft»
 b) * Begleitetes Studium
 c) * Berufliche Orientierung
 d) * Projektunterricht
+
+7
+
+412.113
 2
+
 In den nachstehenden kantonalen Wahlfächern sind Zeugnisnoten zu erteilen: *
 a) * …
 a1) * Deutsch
@@ -341,11 +366,7 @@ e) * …
 f) * Begleitetes Studium
 g) * Begleitetes Studium Sprachen
 h) * Begleitetes Studium Mathematik
-7
-
-412.113
 3a
-
 Der Rektor entscheidet, ob in den gemeindlichen Wahlfächern Zeugnisnoten erteilt werden oder im Zeugnis der Besuch des entsprechenden Wahlfachs mit dem Vermerk «besucht» bestätigt wird. *
 4
 Im zweiten Semester der 3. Klasse der Sekundarstufe I ist für die Abschlussarbeit eine Note zu erteilen. Titel und Note der Abschlussarbeit sind
@@ -356,6 +377,10 @@ Schüler die Zeugnismappe. Diese bildet das Abschlussdossier. Darin enthalten si
 a) Zeugnis
 b) Beurteilung der Abschlussarbeit
 c) Dokumentation der Lernvereinbarung
+
+8
+
+412.113
 § 22a *
 Abschlussarbeit
 1
@@ -380,17 +405,16 @@ Für den Wechsel der Schulart sind die Leistungen und die mutmassliche
 Entwicklung des Schülers massgebend. *
 3
 Folgende Kriterien sind aufgrund einer Gesamtbeurteilung massgebend: *
-a) * die Leistungen des Schülers in den Fächern bzw. Fachbereichen Mathematik, Deutsch, Französisch, Englisch, «Räume, Zeiten, Gesellschaft», Natur und Technik unter Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung, wobei
+a) * die fachlichen Kompetenzen des Schülers, in welche die Beurteilung
+der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern
+bzw. Fachbereichen Mathematik, Deutsch, Französisch, Englisch,
+«Räume, Zeiten, Gesellschaft» und Natur und Technik unter Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung,
+wobei
 1.
 Realschüler überwiegend gute Leistungen erbringen;
-
-8
-
-412.113
 2.
-
 Sekundarschüler überwiegend ungenügende Leistungen erbringen;
-b) * die Lern-, Sozial- und Selbstkompetenzen des Schülers;
+b) * die sozialen und personalen Kompetenzen des Schülers;
 c) * die Neigungen und Interessen des Schülers.
 4
 Der Wechsel der Schulart erfolgt auf Beginn eines Schuljahres. Das
@@ -398,6 +422,9 @@ Lehrerteam des betreffenden Schülers und die Erziehungsberechtigten entscheiden
 5
 Sofern eine deutliche Unter- oder Überforderung feststellbar ist, ist ausnahmsweise auf Empfehlung des Lehrerteams des betreffenden Schülers sowie im Einverständnis mit den Erziehungsberechtigten ein Wechsel der
 Schulart während des Schuljahres möglich. *
+9
+
+412.113
 § 25
 Repetition *
 1
@@ -427,10 +454,6 @@ entscheiden gemeinsam. Können sie sich nicht einigen, entscheidet der Rektor. *
 Ausnahmsweise ist auf Empfehlung des Lehrerteams des betreffenden
 Schülers sowie im Einverständnis mit den Erziehungsberechtigten ein
 Wechsel der Niveaukurse während des Semesters möglich. *
-
-9
-
-412.113
 § 27a *
 Absenzen
 1
@@ -445,11 +468,16 @@ Geltungsbereich
 1
 Die §§ 27b ff. regeln die Zuweisung der Schüler von der 2. und 3. Klasse
 der Sekundarschule der gemeindlichen und privaten Schulen in die kantonalen Mittelschulen.
+
+10
+
+412.113
 2
+
 Mit kantonalen Mittelschulen werden das Kurzzeitgymnasium, die
 Wirtschaftsmittelschule und die Fachmittelschule bezeichnet.
 3
-Das Aufnahmeverfahren an die Berufsmaturitätsschule ist in den Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung1) geregelt.
+Das Aufnahmeverfahren an die Berufsmaturitätsschule ist in den Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung4) geregelt.
 § 27c *
 Grundsatz
 1
@@ -467,14 +495,6 @@ die 1. Klasse des Kuzzeitgymnasiums übertreten.
 2
 Erfüllen Schüler der 3. Sekundarklasse die Voraussetzungen, können sie
 entweder in die 1. Klasse des Kurzzeitgymnasiums, die Wirtschaftsmittelschule oder die Fachmittelschule übertreten.
-
-1)
-
-10
-
-BGS 413.111
-
-412.113
 § 27e *
 Übertrittskommission II
 1
@@ -491,6 +511,14 @@ möglich ist, eine Zuweisung vorzunehmen;
 begründete Ausnahmesituationen gemäss § 30a Abs. 4 vorliegen.
 c) Sie begleitet und überwacht das Übertrittsverfahren von der Sekundarschule in die kantonalen Mittelschulen.
 d) Sie erstattet dem Bildungsrat jährlich Bericht über das Verfahren.
+
+4)
+
+BGS 413.111
+
+11
+
+412.113
 § 27f *
 Zuweisung
 1
@@ -499,13 +527,14 @@ Entwicklung des Schülers.
 2
 Für den Zuweisungsentscheid sind folgende Kriterien massgebend:
 a) Besuch des Niveaus A in den Niveaufächern;
-b) * die Leistungen in den Fächern, welche die Erfahrungsnote bilden. Für
-den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein
-Orientierungswert von 5.2, für den Eintritt in die Fach- und die
-Wirtschaftsmittelschule gilt ein Orientierungswert von 5.0;
+b) * die fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern, welche die
+Erfahrungsnote bilden. Für den Eintritt ins Kurzzeitgymnasium gilt
+bei der Erfahrungsnote ein Orientierungswert von 5,2, für den Eintritt
+in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert
+von 5,0;
 b1) * der Verlauf der Entwicklung des Schülers im ersten Semester des
 Schuljahres, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
-c) die Lern-, Sozial- und Selbstkompetenzen des Schülers;
+c) * die sozialen und personalen Kompetenzen des Schülers;
 d) die Neigungen und Interessen des Schülers.
 3
 Die Lehrperson hält entsprechende Feststellungen in den Beobachtungsund Beurteilungsunterlagen fest.
@@ -519,13 +548,8 @@ Die Erfahrungsnote wird mit den Zeugnisnoten wie folgt berechnet: Die
 Summe aus Deutsch, Englisch, Französisch, Mathematik verdoppelt und
 dem Durchschnitt aus «Räume, Zeiten, Gesellschaften» und «Natur und
 Technik» wird durch sechs geteilt. *
-11
-
-412.113
 3
-
 Die Erfahrungsnote ist auszuweisen. *
-
 § 28a *
 
 …
@@ -537,7 +561,12 @@ Die Klassenlehrperson der 2. bzw. 3. Klasse der Sekundarschule ermittelt
 im Zuweisungsgespräch mit den Erziehungsberechtigten und dem Schüler
 bis spätestens 15. März, ob die Fähigkeiten, Interessen und die mutmassliche Entwicklung des Schülers der gewünschten kantonalen Mittelschule
 entsprechen.
+
+12
+
+412.113
 2
+
 Der Zuweisungsentscheid wird von den Erziehungsberechtigten und der
 Klassenlehrperson unter Einbezug der Wünsche und Vorstellungen des
 Schülers bis spätestens 15. März gefällt.
@@ -556,8 +585,9 @@ Sofern die Klassenlehrperson die Zuweisung nicht unterstützt und somit
 kein Zuweisungsentscheid vorliegt, kann der Schüler auf Anmeldung am
 Abklärungstest teilnehmen, wenn er folgende Voraussetzungen erfüllt: *
 a) * Besuch des Niveaus A in den Niveaufächern;
-b) * eine Erfahrungsnote von mindestens 4,50 für die Fachmittelschule und
-die Wirtschaftsmittelschule sowie von 4,80 für das Kurzzeitgymnasium im ersten Semester des betreffenden Schuljahres.
+b) * eine Erfahrungsnote von mindestens 4,5 für die Fachmittelschule und
+die Wirtschaftsmittelschule sowie von 4,8 für das Kurzzeitgymnasium
+im ersten Semester des betreffenden Schuljahres.
 2
 Die Anmeldung zum Abklärungstest erfolgt bis spätestens 20. März durch
 die Erziehungsberechtigten. Der Anmeldung beizulegen sind folgende Vorakten: *
@@ -566,12 +596,7 @@ b) * Kopien der von der Klassenlehrperson ausgefüllten Beobachtungsund Beurteil
 3
 Für das Gymnasium umfasst der Abklärungstest für Schüler der 2. Sekundarklasse den Unterrichtsstoff der ersten drei Semester, für Schüler der 3.
 Sekundarklasse den Unterrichtsstoff der ersten fünf Semester der Sekundarschule. Die Stoffabgrenzung erfolgt durch die Übertrittskommission II. *
-
-12
-
-412.113
 4
-
 Für die Wirtschaftsmittelschule und die Fachmittelschule wird der Unterrichtsstoff der ersten fünf Semester der Sekundarschule geprüft. *
 5
 Die Übertrittskommission II trifft aufgrund der Ergebnisse beim Abklärungstest sowie aufgrund der weiteren Vorakten bis spätestens Mitte Mai
@@ -580,7 +605,12 @@ den beschwerdefähigen Zuweisungsentscheid. *
 Spezialfälle
 1
 Ergebnisse ausserkantonaler Zuweisungsverfahren werden anerkannt.
+
+13
+
+412.113
 2
+
 Bei Schülern, die erst im Verlauf des Schuljahres in die 2. oder 3. Klasse
 der Sekundarschule eingetreten sind, ist die Beurteilung durch die ehemalige Klassenlehrperson beim Zuweisungsentscheid nach Möglichkeit mit zu
 berücksichtigen.
@@ -602,23 +632,29 @@ die Beobachtungen ausgetauscht.
 2
 Bei Bedarf kann die Klassenlehrperson der 1. Klasse der kantonalen Mittelschule ein Einzelgespräch mit der Lehrperson der 2. und 3. Sekundarklasse führen.
 § 30b bis * …
-
-13
-
-412.113
 § 30c *
 Rechtsmittel
 1
-Das Rechtsmittelverfahren richtet sich nach den Bestimmungen des Schulgesetzes1) und des Verwaltungsrechtspflegegesetzes 2) .
+Das Rechtsmittelverfahren richtet sich nach den Bestimmungen des Schulgesetzes5) und des Verwaltungsrechtspflegegesetzes6) .
 
 6. Schlussbestimmungen
 § 31
 1
 Dieses Reglement tritt vorbehältlich der Genehmigung durch den Regierungsrat auf Beginn des Schuljahres 1982/83 in Kraft.
+5)
+6)
+
+14
+
+BGS 412.11
+BGS 162.1
+
+412.113
 2
+
 Gleichzeitig werden alle widersprechenden Vorschriften über die Promotion an der Volksschule, insbesondere die Verordnung III zum Schulgesetz
 über die Abgabe der Schulzeugnisse in der Volksschule vom 28. Januar
-19713) in der Fassung vom 13. August 19814), aufgehoben.
+19717) in der Fassung vom 13. August 19818), aufgehoben.
 § 32
 Übergangsbestimmung *
 1
@@ -644,19 +680,11 @@ ist bis zum Schuljahr 2021/22 umzusetzen. Bis dahin wird im Fachbereich
 «Medien und Informatik» der 5. und 6. Klasse im Zeugnis nur der Besuch
 des Fachbereichs mit dem Vermerk «besucht» bestätigt. *
 
-1)
-2)
-3)
-4)
+7)
+8)
 
-14
-
-BGS 412.11
-BGS 162.1
 GS 20, 7
 GS 22, 187
-
-412.113
 
 15
 
@@ -1904,6 +1932,33 @@ Beschluss
 05.09.2018
 05.09.2018
 05.09.2018
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
 
 22
 
@@ -1915,6 +1970,33 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 § 22 Abs. 3a
@@ -1924,6 +2006,33 @@ Element
 § 32 Abs. 6
 § 32 Abs. 7
 § 32 Abs. 8
+Erlasstitel
+Ingress
+§ 1 Abs. 2
+§ 1a Abs. 2
+§3
+§ 3 Abs. 1
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, c)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, f)
+§ 3 Abs. 1a
+§ 3 Abs. 2, a)
+§ 3 Abs. 2, b)
+§ 3 Abs. 2, c)
+§ 3 Abs. 2, d)
+§ 3 Abs. 2a
+§ 3 Abs. 2a, • • •
+§ 3 Abs. 3
+§ 6a
+§ 7 Abs. 1
+§ 24 Abs. 3, a)
+§ 24 Abs. 3, b)
+§ 27f Abs. 2, b)
+§ 27f Abs. 2, c)
+§ 30 Abs. 1, b)
 
 Änderung
 eingefügt
@@ -1933,6 +2042,33 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2019/041
@@ -1942,6 +2078,33 @@ GS 2019/041
 GS 2019/041
 GS 2019/041
 GS 2019/041
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
 
 412.113
 
@@ -1949,20 +2112,197 @@ GS 2019/041
 Element
 Erlass
 Erlasstitel
+Erlasstitel
+Ingress
 §1
+§ 1 Abs. 2
 § 1a
 § 1a Abs. 1
+§ 1a Abs. 2
 § 1a Abs. 2
 §2
 § 2 Abs. 5
 §3
+§3
+§ 3 Abs. 1
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, c)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, f)
+§ 3 Abs. 1a
+§ 3 Abs. 2, a)
 § 3 Abs. 2, a)
 § 3 Abs. 2, b)
+§ 3 Abs. 2, b)
+§ 3 Abs. 2, c)
 § 3 Abs. 2, c)
 § 3 Abs. 2, d)
+§ 3 Abs. 2, d)
 § 3 Abs. 2a
+§ 3 Abs. 2a
+§ 3 Abs. 2a, • • •
+§ 3 Abs. 3
 § 3 Abs. 3
 §4
+
+Beschluss
+05.06.1982
+01.05.1996
+03.03.2021
+03.03.2021
+28.02.2011
+03.03.2021
+28.02.2011
+20.03.2013
+20.03.2013
+03.03.2021
+28.02.2011
+05.09.2018
+28.02.2011
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
+20.03.2013
+03.03.2021
+20.03.2013
+03.03.2021
+20.03.2013
+03.03.2021
+20.03.2013
+03.03.2021
+20.03.2013
+03.03.2021
+03.03.2021
+20.03.2013
+03.03.2021
+28.02.2011
+
+Inkrafttreten
+16.08.1982
+01.08.1996
+01.08.2022
+01.08.2022
+01.08.2011
+01.08.2022
+01.08.2011
+01.08.2013
+01.08.2013
+01.08.2022
+01.08.2011
+01.08.2019
+01.08.2011
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2013
+01.08.2022
+01.08.2013
+01.08.2022
+01.08.2013
+01.08.2022
+01.08.2013
+01.08.2022
+01.08.2013
+01.08.2022
+01.08.2022
+01.08.2013
+01.08.2022
+01.08.2011
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+GS Fundstelle
+GS 22, 291
+GS 25, 269
+GS 2022/043
+GS 2022/043
+GS 31, 83
+GS 2022/043
+GS 31. 83
+GS 2013/044
+GS 2013/044
+GS 2022/043
+GS 31, 83
+GS 2019/041
+GS 31, 83
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2022/043
+GS 2013/044
+GS 2022/043
+GS 2013/044
+GS 2022/043
+GS 2013/044
+GS 2022/043
+GS 2013/044
+GS 2022/043
+GS 2013/044
+GS 2022/043
+GS 2022/043
+GS 2013/044
+GS 2022/043
+GS 31, 83
+
+23
+
+412.113
+Element
 § 4 Abs. 1
 § 4 Abs. 1
 §5
@@ -1983,163 +2323,6 @@ Erlasstitel
 § 6 Abs. 1, b)
 § 6 Abs. 1, c)
 § 6 Abs. 1, c)
-
-Beschluss
-05.06.1982
-01.05.1996
-28.02.2011
-28.02.2011
-20.03.2013
-20.03.2013
-28.02.2011
-05.09.2018
-28.02.2011
-20.03.2013
-20.03.2013
-20.03.2013
-20.03.2013
-20.03.2013
-20.03.2013
-28.02.2011
-28.02.2011
-05.09.2018
-28.02.2011
-05.09.2018
-20.03.2013
-05.09.2018
-05.09.2018
-05.09.2018
-05.09.2018
-20.03.2013
-05.09.2018
-20.03.2013
-05.09.2018
-20.03.2013
-05.09.2018
-28.02.2011
-20.03.2013
-20.03.2013
-20.03.2013
-05.09.2018
-
-Inkrafttreten
-16.08.1982
-01.08.1996
-01.08.2011
-01.08.2011
-01.08.2013
-01.08.2013
-01.08.2011
-01.08.2019
-01.08.2011
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2011
-01.08.2011
-01.08.2019
-01.08.2011
-01.08.2019
-01.08.2013
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2013
-01.08.2019
-01.08.2013
-01.08.2019
-01.08.2013
-01.08.2019
-01.08.2011
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2019
-
-Änderung
-Erstfassung
-geändert
-totalrevidiert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-totalrevidiert
-Titel geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-geändert
-
-GS Fundstelle
-GS 22, 291
-GS 25, 269
-GS 31, 83
-GS 31. 83
-GS 2013/044
-GS 2013/044
-GS 31, 83
-GS 2019/041
-GS 31, 83
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 31, 83
-GS 31, 83
-GS 2019/041
-GS 31, 83
-GS 2019/041
-GS 2013/044
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2013/044
-GS 2019/041
-GS 2013/044
-GS 2019/041
-GS 2013/044
-GS 2019/041
-GS 31, 83
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 2019/041
-
-23
-
-412.113
-Element
 § 6 Abs. 1, d)
 § 6 Abs. 1, d)
 § 6 Abs. 1, e)
@@ -2147,7 +2330,9 @@ Element
 § 6 Abs. 1, f)
 § 6 Abs. 1, g)
 § 6 Abs. 3
+§ 6a
 §7
+§ 7 Abs. 1
 § 7 Abs. 2
 § 7 Abs. 4
 Titel 2.
@@ -2157,6 +2342,175 @@ Titel 2.
 § 8a Abs. 1, c)
 § 8a Abs. 2
 §9
+
+24
+
+Beschluss
+28.02.2011
+05.09.2018
+28.02.2011
+05.09.2018
+20.03.2013
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+20.03.2013
+05.09.2018
+20.03.2013
+05.09.2018
+20.03.2013
+05.09.2018
+28.02.2011
+20.03.2013
+20.03.2013
+20.03.2013
+05.09.2018
+20.03.2013
+05.09.2018
+20.03.2013
+05.09.2018
+20.03.2013
+05.09.2018
+20.03.2013
+03.03.2021
+28.02.2011
+03.03.2021
+20.03.2013
+01.08.2015
+28.02.2011
+28.02.2011
+20.03.2013
+05.09.2018
+05.09.2018
+05.09.2018
+28.02.2011
+
+Inkrafttreten
+01.08.2011
+01.08.2019
+01.08.2011
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2011
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2013
+01.08.2022
+01.08.2011
+01.08.2022
+01.08.2013
+01.08.2015
+01.08.2011
+01.08.2011
+01.08.2013
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2011
+
+Änderung
+geändert
+geändert
+totalrevidiert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+eingefügt
+geändert
+geändert
+geändert
+totalrevidiert
+
+GS Fundstelle
+GS 31, 83
+GS 2019/041
+GS 31, 83
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 31, 83
+GS 2013/044
+GS 2013/044
+GS 2013/044
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 2013/044
+GS 2022/043
+GS 31, 83
+GS 2022/043
+GS 2013/044
+GS 2015/036
+GS 31, 83
+GS 31, 83
+GS 2013/044
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 31, 83
+
+412.113
+Element
 §9
 § 9 Abs. 1
 § 9 Abs. 1, b)
@@ -2179,109 +2533,107 @@ Titel 2.
 § 9 Abs. 1, k)
 § 9 Abs. 1, k)
 § 9 Abs. 1, l)
-
-24
+§ 9 Abs. 2
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 10
+Titel 3.
+§ 11
+§ 12
+§ 13
+§ 14
+§ 15
+§ 16
+§ 17
+§ 18
+§ 19
+§ 20
+§ 21
+Titel 4.
 
 Beschluss
 20.03.2013
 05.09.2018
 20.03.2013
+14.01.2009
+20.03.2013
+14.01.2009
+20.03.2013
+05.09.2018
+14.01.2009
+20.03.2013
+14.01.2009
+20.03.2013
+05.09.2018
+14.01.2009
+14.01.2009
+05.09.2018
+14.01.2009
+05.09.2018
+14.01.2009
+14.01.2009
+05.09.2018
 05.09.2018
 20.03.2013
 05.09.2018
-20.03.2013
+05.09.2018
 28.02.2011
-20.03.2013
-01.08.2015
-28.02.2011
-28.02.2011
-20.03.2013
-05.09.2018
-05.09.2018
-05.09.2018
-28.02.2011
-20.03.2013
-05.09.2018
-20.03.2013
-14.01.2009
-20.03.2013
-14.01.2009
-20.03.2013
-05.09.2018
-14.01.2009
-20.03.2013
-14.01.2009
-20.03.2013
-05.09.2018
-14.01.2009
-14.01.2009
-05.09.2018
-14.01.2009
-05.09.2018
-14.01.2009
-14.01.2009
-05.09.2018
-05.09.2018
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+17.12.1991
+18.08.1999
 
 Inkrafttreten
 01.08.2013
 01.08.2019
 01.08.2013
+01.02.2009
+01.08.2013
+01.02.2009
+01.08.2013
+01.08.2019
+01.02.2009
+01.08.2013
+01.02.2009
+01.08.2013
+01.08.2019
+01.02.2009
+01.02.2009
+01.08.2019
+01.02.2009
+01.08.2019
+01.02.2009
+01.02.2009
+01.08.2019
 01.08.2019
 01.08.2013
 01.08.2019
-01.08.2013
+01.08.2019
 01.08.2011
-01.08.2013
-01.08.2015
-01.08.2011
-01.08.2011
-01.08.2013
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2011
-01.08.2013
-01.08.2019
-01.08.2013
-01.02.2009
-01.08.2013
-01.02.2009
-01.08.2013
-01.08.2019
-01.02.2009
-01.08.2013
-01.02.2009
-01.08.2013
-01.08.2019
-01.02.2009
-01.02.2009
-01.08.2019
-01.02.2009
-01.08.2019
-01.02.2009
-01.02.2009
-01.08.2019
-01.08.2019
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.1992
+01.08.2000
 
 Änderung
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
 Titel geändert
 geändert
 geändert
@@ -2304,67 +2656,69 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 2013/044
 GS 2019/041
 GS 2013/044
+GS 30, 265
+GS 2013/044
+GS 30, 265
+GS 2013/044
+GS 2019/041
+GS 30, 265
+GS 2013/044
+GS 30, 265
+GS 2013/044
+GS 2019/041
+GS 30, 265
+GS 30, 265
+GS 2019/041
+GS 30, 265
+GS 2019/041
+GS 30, 265
+GS 30, 265
+GS 2019/041
 GS 2019/041
 GS 2013/044
 GS 2019/041
-GS 2013/044
+GS 2019/041
 GS 31, 83
-GS 2013/044
-GS 2015/036
-GS 31, 83
-GS 31, 83
-GS 2013/044
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 31, 83
-GS 2013/044
-GS 2019/041
-GS 2013/044
-GS 30, 265
-GS 2013/044
-GS 30, 265
-GS 2013/044
-GS 2019/041
-GS 30, 265
-GS 2013/044
-GS 30, 265
-GS 2013/044
-GS 2019/041
-GS 30, 265
-GS 30, 265
-GS 2019/041
-GS 30, 265
-GS 2019/041
-GS 30, 265
-GS 30, 265
-GS 2019/041
-GS 2019/041
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 23, 895
+GS 26, 405
+
+25
 
 412.113
 Element
-§ 9 Abs. 2
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 10
-Titel 3.
-§ 11
-§ 12
-§ 13
-§ 14
-§ 15
-§ 16
-§ 17
-§ 18
-§ 19
-§ 20
-§ 21
-Titel 4.
 § 22
 § 22
 § 22 Abs. 1
@@ -2387,25 +2741,27 @@ Titel 4.
 § 22 Abs. 1, ii)
 § 22 Abs. 1, ii)
 § 22 Abs. 1, j)
+§ 22 Abs. 1, k)
+§ 22 Abs. 1, l)
+§ 22 Abs. 1, n)
+§ 22 Abs. 1, p)
+§ 22 Abs. 1, q)
+§ 22 Abs. 1a
+§ 22 Abs. 1a
+§ 22 Abs. 1aa
+§ 22 Abs. 1b
+§ 22 Abs. 1b
+§ 22 Abs. 1b, a)
+§ 22 Abs. 1b, b)
+§ 22 Abs. 1b, c)
+§ 22 Abs. 1b, d)
+§ 22 Abs. 2
+§ 22 Abs. 2, a)
+§ 22 Abs. 2, a1)
+
+26
 
 Beschluss
-20.03.2013
-05.09.2018
-05.09.2018
-28.02.2011
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-17.12.1991
-18.08.1999
 28.02.2011
 28.02.2011
 05.09.2018
@@ -2426,27 +2782,27 @@ Beschluss
 05.09.2018
 05.09.2018
 20.03.2013
+05.09.2018
+05.09.2018
+20.03.2013
+20.03.2013
+05.09.2018
+05.09.2018
+05.09.2018
+20.03.2013
+05.09.2018
+05.09.2018
+01.08.2015
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
 05.09.2018
 05.09.2018
 
 Inkrafttreten
-01.08.2013
-01.08.2019
-01.08.2019
-01.08.2011
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.1992
-01.08.2000
 01.08.2011
 01.08.2011
 01.08.2019
@@ -2467,27 +2823,27 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2013
+01.08.2019
+01.08.2019
+01.08.2013
+01.08.2013
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2013
+01.08.2019
+01.08.2019
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2019
 01.08.2019
 
 Änderung
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 Titel geändert
 totalrevidiert
 geändert
@@ -2510,25 +2866,25 @@ geändert
 eingefügt
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
 
 GS Fundstelle
-GS 2013/044
-GS 2019/041
-GS 2019/041
-GS 31, 83
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 23, 895
-GS 26, 405
 GS 31, 83
 GS 31, 83
 GS 2019/041
@@ -2551,28 +2907,26 @@ GS 2019/041
 GS 2013/044
 GS 2019/041
 GS 2019/041
-
-25
+GS 2013/044
+GS 2013/044
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2013/044
+GS 2019/041
+GS 2019/041
+GS 2015/036
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2019/041
+GS 2019/041
 
 412.113
 Element
-§ 22 Abs. 1, k)
-§ 22 Abs. 1, l)
-§ 22 Abs. 1, n)
-§ 22 Abs. 1, p)
-§ 22 Abs. 1, q)
-§ 22 Abs. 1a
-§ 22 Abs. 1a
-§ 22 Abs. 1aa
-§ 22 Abs. 1b
-§ 22 Abs. 1b
-§ 22 Abs. 1b, a)
-§ 22 Abs. 1b, b)
-§ 22 Abs. 1b, c)
-§ 22 Abs. 1b, d)
-§ 22 Abs. 2
-§ 22 Abs. 2, a)
-§ 22 Abs. 2, a1)
 § 22 Abs. 2, b)
 § 22 Abs. 2, c)
 § 22 Abs. 2, d)
@@ -2595,27 +2949,25 @@ Element
 § 22 Abs. 5
 § 22 Abs. 5
 § 22a
-
-26
+§ 22a Abs. 3
+§ 23
+§ 23
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 24 Abs. 3, a)
+§ 24 Abs. 3, a)
+§ 24 Abs. 3, a)
+§ 24 Abs. 3, b)
+§ 24 Abs. 3, b)
+§ 24 Abs. 3, c)
+§ 24 Abs. 4
+§ 24 Abs. 4
+§ 24 Abs. 5
+§ 25
 
 Beschluss
-20.03.2013
-20.03.2013
-05.09.2018
-05.09.2018
-05.09.2018
-20.03.2013
-05.09.2018
-05.09.2018
-01.08.2015
-05.09.2018
-05.09.2018
-05.09.2018
-05.09.2018
-05.09.2018
-05.09.2018
-05.09.2018
-05.09.2018
 05.09.2018
 05.09.2018
 05.09.2018
@@ -2638,25 +2990,25 @@ Beschluss
 01.08.2015
 07.12.2016
 01.08.2015
+07.12.2016
+28.02.2011
+20.03.2013
+18.08.1999
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+05.09.2018
+03.03.2021
+20.03.2013
+03.03.2021
+20.03.2013
+09.07.2007
+20.03.2013
+20.03.2013
+28.02.2011
 
 Inkrafttreten
-01.08.2013
-01.08.2013
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2013
-01.08.2019
-01.08.2019
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -2679,27 +3031,27 @@ Inkrafttreten
 01.08.2015
 01.02.2017
 01.08.2015
+01.02.2017
+01.08.2011
+01.08.2013
+01.08.2000
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2019
+01.08.2022
+01.08.2013
+01.08.2022
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2011
 
 Änderung
 aufgehoben
 aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2720,25 +3072,25 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
 
 GS Fundstelle
-GS 2013/044
-GS 2013/044
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2013/044
-GS 2019/041
-GS 2019/041
-GS 2015/036
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2019/041
-GS 2019/041
 GS 2019/041
 GS 2019/041
 GS 2019/041
@@ -2761,24 +3113,28 @@ GS 2015/036
 GS 2015/036
 GS 2017/002
 GS 2015/036
+GS 2017/002
+GS 31, 83
+GS 2013/044
+GS 26, 405
+GS 2013/044
+GS 2013/044
+GS 2013/044
+GS 2013/044
+GS 2019/041
+GS 2022/043
+GS 2013/044
+GS 2022/043
+GS 2013/044
+GS 29, 287
+GS 2013/044
+GS 2013/044
+GS 31, 83
+
+27
 
 412.113
 Element
-§ 22a Abs. 3
-§ 23
-§ 23
-§ 24
-§ 24 Abs. 1
-§ 24 Abs. 2
-§ 24 Abs. 3
-§ 24 Abs. 3, a)
-§ 24 Abs. 3, a)
-§ 24 Abs. 3, b)
-§ 24 Abs. 3, c)
-§ 24 Abs. 4
-§ 24 Abs. 4
-§ 24 Abs. 5
-§ 25
 § 25 Abs. 1
 § 26
 § 26 Abs. 1
@@ -2803,23 +3159,25 @@ Titel 5.
 § 27e
 § 27f
 § 27f Abs. 2, b)
+§ 27f Abs. 2, b)
+§ 27f Abs. 2, b1)
+§ 27f Abs. 2, c)
+§ 28
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2
+§ 28 Abs. 2
+§ 28 Abs. 3
+§ 28a
+§ 28a
+§ 28b
+§ 28b
+§ 29
+§ 29
+
+28
 
 Beschluss
-07.12.2016
-28.02.2011
-20.03.2013
-18.08.1999
-20.03.2013
-20.03.2013
-20.03.2013
-20.03.2013
-05.09.2018
-20.03.2013
-20.03.2013
-09.07.2007
-20.03.2013
-20.03.2013
-28.02.2011
 28.02.2011
 18.08.1999
 09.07.2007
@@ -2844,23 +3202,23 @@ Beschluss
 20.03.2013
 20.03.2013
 02.09.2015
+03.03.2021
+02.09.2015
+03.03.2021
+28.02.2011
+20.03.2013
+20.03.2013
+01.06.2016
+05.09.2018
+02.09.2015
+28.02.2011
+20.03.2013
+20.03.2013
+20.03.2013
+13.07.2005
+20.03.2013
 
 Inkrafttreten
-01.02.2017
-01.08.2011
-01.08.2013
-01.08.2000
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2019
-01.08.2013
-01.08.2013
-01.08.2007
-01.08.2013
-01.08.2013
-01.08.2011
 01.08.2011
 01.08.2000
 01.08.2007
@@ -2885,24 +3243,24 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.01.2016
+01.08.2022
+01.01.2016
+01.08.2022
+01.08.2011
+01.08.2013
+01.08.2013
+01.08.2016
+01.08.2019
+01.01.2016
+01.08.2011
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2005
+01.08.2013
 
 Änderung
 geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
 Titel geändert
 geändert
 geändert
@@ -2926,23 +3284,23 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+aufgehoben
 
 GS Fundstelle
-GS 2017/002
-GS 31, 83
-GS 2013/044
-GS 26, 405
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 2019/041
-GS 2013/044
-GS 2013/044
-GS 29, 287
-GS 2013/044
-GS 2013/044
-GS 31, 83
 GS 31, 83
 GS 26, 405
 GS 29, 287
@@ -2967,24 +3325,24 @@ GS 2013/044
 GS 2013/044
 GS 2013/044
 GS 2015/048
-
-27
+GS 2022/043
+GS 2015/048
+GS 2022/043
+GS 31, 83
+GS 2013/044
+GS 2013/044
+GS 2016/021
+GS 2019/041
+GS 2015/048
+GS 31, 83
+GS 2013/044
+GS 2013/044
+GS 2013/044
+GS 28, 405
+GS 2013/044
 
 412.113
 Element
-§ 27f Abs. 2, b1)
-§ 28
-§ 28 Abs. 1
-§ 28 Abs. 2
-§ 28 Abs. 2
-§ 28 Abs. 2
-§ 28 Abs. 3
-§ 28a
-§ 28a
-§ 28b
-§ 28b
-§ 29
-§ 29
 § 29a
 § 29a
 § 30
@@ -2992,6 +3350,7 @@ Element
 § 30 Abs. 1
 § 30 Abs. 1
 § 30 Abs. 1, a)
+§ 30 Abs. 1, b)
 § 30 Abs. 1, b)
 § 30 Abs. 2
 § 30 Abs. 2
@@ -3011,23 +3370,15 @@ Element
 § 32 Abs. 2
 § 32 Abs. 3
 § 32 Abs. 4
-
-28
+§ 32 Abs. 4
+§ 32 Abs. 5
+§ 32 Abs. 6
+§ 32 Abs. 6
+§ 32 Abs. 7
+§ 32 Abs. 7
+§ 32 Abs. 8
 
 Beschluss
-02.09.2015
-28.02.2011
-20.03.2013
-20.03.2013
-01.06.2016
-05.09.2018
-02.09.2015
-28.02.2011
-20.03.2013
-20.03.2013
-20.03.2013
-13.07.2005
-20.03.2013
 08.06.2006
 20.03.2013
 28.02.2011
@@ -3036,6 +3387,7 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
+03.03.2021
 28.02.2011
 20.03.2013
 20.03.2013
@@ -3054,21 +3406,15 @@ Beschluss
 01.08.2015
 01.08.2015
 14.01.2009
+01.08.2015
+01.08.2015
+02.09.2015
+05.09.2018
+01.06.2016
+05.09.2018
+05.09.2018
 
 Inkrafttreten
-01.01.2016
-01.08.2011
-01.08.2013
-01.08.2013
-01.08.2016
-01.08.2019
-01.01.2016
-01.08.2011
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2005
-01.08.2013
 01.08.2006
 01.08.2013
 01.08.2011
@@ -3077,6 +3423,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2022
 01.08.2011
 01.08.2013
 01.08.2013
@@ -3095,21 +3442,15 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.02.2009
+01.08.2015
+01.08.2015
+01.01.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2019
 
 Änderung
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
-Titel geändert
-aufgehoben
 totalrevidiert
 aufgehoben
 Titel geändert
@@ -3120,6 +3461,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -3136,21 +3478,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 
 GS Fundstelle
-GS 2015/048
-GS 31, 83
-GS 2013/044
-GS 2013/044
-GS 2016/021
-GS 2019/041
-GS 2015/048
-GS 31, 83
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 28, 405
-GS 2013/044
 GS 28, 719
 GS 2013/044
 GS 31, 83
@@ -3159,6 +3495,7 @@ GS 31, 83
 GS 2013/044
 GS 2013/044
 GS 2013/044
+GS 2022/043
 GS 31, 83
 GS 2013/044
 GS 2013/044
@@ -3177,45 +3514,6 @@ GS 2015/036
 GS 2015/036
 GS 2015/036
 GS 30, 265
-
-412.113
-Element
-§ 32 Abs. 4
-§ 32 Abs. 5
-§ 32 Abs. 6
-§ 32 Abs. 6
-§ 32 Abs. 7
-§ 32 Abs. 7
-§ 32 Abs. 8
-
-Beschluss
-01.08.2015
-01.08.2015
-02.09.2015
-05.09.2018
-01.06.2016
-05.09.2018
-05.09.2018
-
-Inkrafttreten
-01.08.2015
-01.08.2015
-01.01.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2019
-
-Änderung
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-
-GS Fundstelle
 GS 2015/036
 GS 2015/036
 GS 2015/048
