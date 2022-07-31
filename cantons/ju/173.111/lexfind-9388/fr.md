@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206763/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -2300,7 +2300,8 @@ Contrôle et suivi
 Art. 145 Le Service des ressources humaines contrôle le respect des
 décisions en matière de décompte de temps et, en collaboration avec la
 Trésorerie générale, les décomptes de frais spécifiques.
-SECTION 12 : Formation continue pour les enseignants
+SECTION 12 : Formation continue et perfectionnement professionnel
+pour les enseignants28)
 
 Principe
 
@@ -2315,9 +2316,10 @@ compétences professionnelles sur les plans scientifique et pédagogique.
 3
 
 Ils participent, selon l'établissement où ils enseignent, aux cours de
-formation continue et aux activités organisés ou reconnus par la Haute école
-pédagogique BEJUNE et par l'Institut fédéral des hautes études en formation
-professionnelle ou par tout autre organisme.
+formation continue et aux activités organisés ou reconnus par la Haute Ecole
+Pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel
+(HEP-BEJUNE) et par la Haute école fédérale en formation professionnelle
+(HEFP) ou par tout autre organisme habilité.28)
 Période de
 formation
 
@@ -2358,6 +2360,28 @@ aucune indemnité.
 
 Ce programme peut être décidé en tout temps, avant et durant toute la
 première année de retour à l'enseignement.
+Formations en
+emploi
+obligatoires
+
+Art. 149a29) 1 Les formations en emploi qui sont obligatoires pour le
+personnel enseignant au sens de la description de fonction font l'objet d'une
+prise en charge financière totale par l'Etat.
+2
+
+Le Service de l'enseignement, respectivement le Service de la formation
+postobligatoire, statue sur les demandes pour lesquelles les coûts totaux ne
+dépassent pas 10 000 francs. Le Département de la formation, de la culture et
+des sports statue sur les demandes pour lesquelles les coûts totaux excèdent
+ce montant. Les montants sont prélevés sur le budget de la formation
+continue du service concerné.
+3 Les dépenses prises en charge sont celles figurant à l'article 141, alinéa 1.
+4 Les articles 142 et 144 s'appliquent par analogie.
+5
+
+Le Service de l'enseignement, respectivement le Service de la formation
+postobligatoire, contrôle, en collaboration avec la Trésorerie générale, les
+décomptes de frais spécifiques.
 SECTION 13 : Certificat et attestation de travail
 Certificat et
 attestation de
@@ -2368,6 +2392,10 @@ de travail portant sur la nature et la durée des rapports de service, ainsi que
 sur la qualité de ses prestations, sur son comportement et sur ses aptitudes,
 ou une attestation de travail portant uniquement sur la nature et la durée des
 rapports de service.
+
+42
+
+173.111
 
 Requête
 
@@ -2396,10 +2424,6 @@ de l'unité administrative concernée.23)
 établissent, en collaboration avec le Service des ressources humaines, les
 certificats de travail et les attestations des membres des directions des écoles
 ou des divisions du Service de la formation postobligatoire.23).
-42
-
-173.111
-
 4 La requête est traitée dans un délai de 15 jours dans la mesure du possible
 
 CHAPITRE VII : Mobilité interne et mutation
@@ -2415,6 +2439,11 @@ ainsi qu'en cas de mutation.
 
 qui souhaitent changer d'orientation professionnelle ou dont le poste est
 supprimé en vue de leur attribuer un nouveau poste.
+
+43
+
+173.111
+
 Mutation
 a) dans
 l'administration
@@ -2432,8 +2461,7 @@ l'autorité d'engagement compétente.
 b) dans
 l'enseignement
 
-Art. 155
-En cas de suppression de postes d'enseignant, en raison
+Art. 155 En cas de suppression de postes d'enseignant, en raison
 notamment de la fermeture de classes, tout poste vacant d'un ordre
 d'enseignement correspondant peut être proposé à l'enseignant concerné,
 avant sa mise au concours.
@@ -2443,17 +2471,12 @@ les enseignants
 
 Art. 156 1 Lorsque l’organisation de l’enseignement l’exige, le Service de
 l'enseignement et le Service de la formation postobligatoire peuvent transférer
-leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement. 23)
+leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement.23)
 2
 
 L'enseignant ainsi que les commissions d'écoles et les directions de
 divisions concernées sont préalablement entendus.
 Art. 15718)
-
-43
-
-173.111
-
 CHAPITRE VIII : Cessation des rapports de service
 Résiliation d'un
 commun accord
@@ -2472,8 +2495,15 @@ pour les employés de l'administration cantonale, au Service des
 ressources humaines;
 b)
 pour les magistrats, au Parlement;
-c)23) pour les enseignants en fonction de leur niveau d'enseignement, au
+23)
+c)
+pour les enseignants en fonction de leur niveau d'enseignement, au
 Service de l’enseignement ou au Service de la formation postobligatoire.
+
+44
+
+173.111
+
 Modalités
 relatives à la fin
 des rapports de
@@ -2502,15 +2532,10 @@ ou, en cas de délégation, par le conseiller en matière de ressources humaines
 de l'unité administrative concernée, pour les employés de l'administration
 cantonale. Il est organisé par le Service de l’enseignement ou par le Service
 de la formation postobligatoire ou, en cas de délégation, par la direction du
-cercle scolaire ou de la division concernée, pour les enseignants.23)
+cercle scolaire ou de la division concernée, pour les enseignants. 23)
 3 L'entretien porte notamment sur les conditions de travail générales au sein
 
 de l'unité administrative ou de l'école concernée.
-
-44
-
-173.111
-
 4 Sur la base de l'entretien, l'autorité compétente détermine si des mesures
 
 doivent être prises, notamment
@@ -2541,6 +2566,11 @@ du titulaire est d'au moins 30 jours civils et correspond au moins à un taux
 d'activité de 50 %. Une indemnité de suppléance est versée dès le 1er jour de
 suppléance, pour chaque mois entier ou entamé où la suppléance a été
 exercée.
+
+45
+
+173.111
+
 3 Lorsque la suppléance fait partie des attributions de l'intéressé, en qualité de
 
 remplaçant ou d'adjoint, l'indemnité de suppléance est versée dès le 1 er jour
@@ -2572,11 +2602,6 @@ Art. 164 1 Le président de l'autorité de conciliation est rétribué selon les
 mêmes modalités que les juges suppléants du Tribunal cantonal,
 conformément au décret concernant les indemnités journalières et de
 déplacement dans l'administration de la justice et des tribunaux7).
-
-45
-
-173.111
-
 2 Les membres de l'autorité de conciliation qui ne sont pas employés de l'Etat
 
 sont rétribués selon les mêmes modalités que les assesseurs, conformément
@@ -2591,6 +2616,10 @@ Secrétariat
 
 Art. 165 Le secrétariat de l'autorité de conciliation est assuré par le Service
 des ressources humaines.
+
+46
+
+173.111
 
 Objets soumis à
 l'autorité
@@ -2634,10 +2663,6 @@ applicable
 Art. 169 Le Code de procédure administrative8) s'applique à la procédure
 devant l'autorité de conciliation.
 
-46
-
-173.111
-
 Relation avec la
 procédure de
 recours
@@ -2650,6 +2675,10 @@ Frais et dépens
 
 Art. 171 1 La procédure devant l'autorité de conciliation est gratuite.
 2 L'autorité de conciliation n'alloue pas de dépens.
+
+47
+
+173.111
 
 SECTION 2 : Réseau en matière de ressources humaines
 Principe
@@ -2687,12 +2716,8 @@ c) apporter des conseils en matière de ressources humaines;
 d) fournir les informations utiles en matière de ressources humaines;
 e) proposer toutes mesures pour prévenir et résoudre les conflits;
 f) informer et soutenir les employés au sein de leurs unités.
-
-47
-
-173.111
-
 SECTION 3 : Abus ou violation de la loi
+
 Suspicions
 d'abus ou de
 violation de la
@@ -2703,6 +2728,11 @@ personnel de l'Etat, le Service des ressources humaines peut, avec l'accord
 du chef du département auquel il est rattaché ou sur demande de ce dernier,
 procéder aux investigations nécessaires. Le chef du département concerné
 est informé.
+
+48
+
+173.111
+
 2 Le Gouvernement peut mandater le Service des ressources humaines, un
 
 autre service ou un tiers afin d'effectuer une enquête ou un audit au sein
@@ -2743,16 +2773,16 @@ Art. 177a20) 1 Le compte épargne-temps constitué avant l'entrée en vigueur
 de la présente disposition peut être utilisé comme il suit :
 a) par la prise de congés;
 b) par conversion en espèces.
-
-48
-
-173.111
-
 2 Le compte épargne-temps est supprimé le 31 juillet 2022. A cette date, le
 
 solde éventuel du compte épargne-temps est converti en espèces et est versé
 à l'employé, conformément à l'article 177c, alinéa 2. Il en va de même
 lorsqu'un employé quitte l'administration ou qu'il est muté.
+
+49
+
+173.111
+
 b) Par la prise de
 congés
 
@@ -2786,18 +2816,28 @@ Art. 177d20) Un congé prélevé sur le compte épargne-temps ne peut donner
 lieu au remplacement du bénéficiaire que si la durée du congé est supérieure
 à un mois.
 
+Formations en
+emploi
+obligatoires des
+enseignants
+
+Art. 177e29) Les enseignants qui ont débuté une formation en emploi
+obligatoire au sens de l'article 149a avant l'entrée en vigueur de cette
+disposition peuvent prétendre au remboursement de leurs dépenses à
+compter du 1er août 2022.
+
 Modification de
 l’ordonnance
 scolaire
 
-Art. 178 L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire9)
+Art. 178 L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire 9)
 est modifiée comme il suit :
 Articles 179 à 195
 Abrogés
 Article 196
 …11)
 
-49
+50
 
 173.111
 
@@ -2821,7 +2861,7 @@ des maîtres aux
 professionnelles
 
 Art. 179 L'ordonnance du 6 décembre 1983 sur les conditions d'engagement
-et de rémunération des maîtres aux écoles professionnelles10) est modifiée
+et de rémunération des maîtres aux écoles professionnelles 10) est modifiée
 comme il suit :
 TITRE
 Ordonnance sur les conditions d'engagement et de rémunération des
@@ -2839,7 +2879,7 @@ Abrogés
 SECTION 5 (art. 19 à 22)
 Abrogés
 
-50
+51
 
 173.111
 
@@ -2883,7 +2923,7 @@ les fonctions accessoires autorisées du personnel de l'Etat;
 la directive du 9 février 1999 relative aux congés payés octroyés aux
 magistrats, fonctionnaires et employés assumant une charge publique
 autre que celle de parlementaire fédéral ou cantonal;
-51
+52
 
 173.111
 5.
@@ -2930,7 +2970,7 @@ Le chancelier : Sigismond Jacquod
 RSJU 173.11
 RSJU 172.111
 
-52
+53
 
 173.111
 
@@ -2972,11 +3012,10 @@ le 15 juillet 2019
 25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
 26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin
 2021
-27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin 2021
+27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1er juin 2021
+28) Nouvelle teneur selon le ch. I de l'ordonnance du 10 mai 2022, en vigueur depuis le
+1er août 2022
+29) Introduit par le ch. I de l'ordonnance du 10 mai 2022, en vigueur depuis le 1er août 2022
 4)
-
-53
-
-173.111
 
 54
