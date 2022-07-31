@@ -3,206 +3,148 @@ jurisdiction: "ZH"
 number: "413.251.15"
 title: "Promotionsreglement für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich"
 lang: "de"
-version: "2012-08-20"
-source: "https://www.lexfind.ch/tolv/132319/de"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/413.251.15-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23574"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Promotionsreglement für die K+S Klassen
+Promotionsreglement für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich
 
-413.251.15
+(vom 17. November 1999)[^1]
 
-Promotionsreglement
-für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich
-(vom 17. November 1999)1
 Der Bildungsrat beschliesst:
 
-A. Geltungsbereich
-§ 1. 1 Diese Bestimmungen gelten für die Aufnahme am Ende der Geltungsbereich
-Probezeit und für die Promotion am Ende einer Zeugnisperiode.
-2 Die Probezeit dauert bis zum Ende des ersten Semesters.
+# A. Geltungsbereich
 
-B. Massgebliche Fächer
-§ 2. 1 Massgeblich für die Promotion sind die Maturitätsfächer Maturitätsgemäss den Bestimmungen des Bundesrates und der EDK über die fächer
-Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/
-15. Februar 19953, sofern sie in der betreffenden Zeugnisperiode unterrichtet wurden.
-2 Die Maturitätsfächer sind zehn Grundlagenfächer, ein Schwerpunktfach und ein Ergänzungsfach, welche jeweils aus einem einzelnen Fach oder aus einer Fächergruppe mit mehreren Fächern bestehen.5
-§ 3.5 1 Promotionsfächer sind die Maturitätsfächer sowie das obli- Promotionsgatorische Fach Einführung in Wirtschaft und Recht gemäss Lehrplan. fächer
-2 Für die Promotion zählt jedes Promotionsfach einfach.
-3 Werden im Schwerpunktfach «Biologie und Chemie» die Teilfächer einzeln unterrichtet, so zählen sie je einzeln als Promotionsfach.
-4 Solange Bildnerisches Gestalten und Musik gleichzeitig im Grundlagenfach unterrichtet werden, zählt für die Promotion das gerundete
-Mittel aus beiden Noten. Ergibt das Mittel eine Viertelnote, so ist diese
-auf die nächste ganze oder halbe Note aufzurunden.7
-5 Wird in einer Zeugnisperiode das gleiche Fach sowohl als Grundlagenfach wie auch als Schwerpunkt- oder Ergänzungsfach erteilt, so
-sind im Zeugnis die Noten für beide Bereiche getrennt auszuweisen;
-für die Promotion zählt das Mittel aus beiden Noten.
+###### § 1[^2] Geltungsbereich
 
-1. 10. 12 - 78
+Diese Bestimmungen gelten für die Promotion am Ende einer Zeugnisperiode.
 
-1
+# B. Massgebliche Fächer
 
-413.251.15
-Weitere Fächer
+###### § 2[^3] Promotionsfächer im Untergymnasium ( – 9. und – 10. Schuljahr)
 
-Promotionsreglement für die K+S Klassen
+Promotionsfächer im Untergymnasium sind die Fächer Deutsch, Französisch, Englisch, Latein, Mathematik, Biologie, Chemie, Physik, Informatik, Geschichte, Geografie, Bildnerisches Gestalten und Musik, soweit sie in der betreffenden Zeugnisperiode unterrichtet werden.
 
-§ 4.5 Die Noten für nicht promotionsrelevante Fächer werden im
-Zeugnis aufgeführt.
+###### § 3 Promotionsfächer im Obergymnasium ( – 11. bis – 15. Schuljahr)
 
-C. Beurteilung der Leistungen
-Zeugnis
+<sup>1</sup> Promotionsfächer im Obergymnasium sind die Grundlagen-, Schwerpunkt- und Ergänzungsfächer gemäss den Bestimmungen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15. Februar 1995[^4] sowie die Fächer Informatik und Einführung in Wirtschaft und Recht, soweit sie in der betreffenden Zeugnisperiode unterrichtet werden.[^3]
 
-§ 5.6 1 Mit Ausnahme der letzten beiden Semester wird für jedes
-Semester der Ausbildung den Schülerinnen und Schülern ein Zeugnis
-über ihre schulischen Leistungen ausgestellt.
-2 Für die letzten beiden Semester vor den Maturitätsprüfungen wird
-ein Jahreszeugnis ausgestellt. Im Sinne einer Standortbestimmung wird
-den Schülerinnen und Schülern auf Ende des Kalenderjahrs eine Zwischenbeurteilung ihrer Leistungen in ganzen und halben Noten mitgeteilt.
+<sup>2</sup> Für die Promotion zählt jedes Promotionsfach einfach.
 
-Noten
+<sup>3</sup> Werden im Schwerpunktfach «Biologie und Chemie» die Teilfächer einzeln unterrichtet, so zählen sie je einzeln als Promotionsfach.
 
-§ 6. Die Leistungen in den einzelnen Fächern werden mit ganzen
-und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten
-unter 4 stehen für ungenügende Leistungen.
+<sup>4</sup> Solange Bildnerisches Gestalten und Musik gleichzeitig im Grundlagenfach unterrichtet werden, zählt für die Promotion das gerundete Mittel aus beiden Noten. Ergibt das Mittel eine Viertelnote, so ist diese auf die nächste ganze oder halbe Note aufzurunden.[^5]
 
-Leistungsbeurteilung
+<sup>5</sup> Wird in einer Zeugnisperiode das gleiche Fach sowohl als Grundlagenfach wie auch als Schwerpunkt- oder Ergänzungsfach erteilt, so sind im Zeugnis die Noten für beide Bereiche getrennt auszuweisen; für die Promotion zählt das Mittel aus beiden Noten.
 
-§ 7. 1 Bei der Beurteilung der Leistungen ist neben den schriftlichen Arbeiten auch die mündliche Leistung angemessen zu berücksichtigen.
-2 Die Lehrperson informiert die Klasse rechtzeitig über die Art der
-Leistungsbeurteilung im betreffenden Fach.
+###### § 4[^6] Weitere Fächer
 
-D. Promotionsentscheide
-Entscheid
+Die Noten für nicht promotionsrelevante Fächer werden im Zeugnis aufgeführt.
 
-§ 8. Der Klassenkonvent entscheidet am Ende der Probezeit über
-die definitive Aufnahme und jeweils am Ende des Semesters, letztmals
-ein Jahr vor der Maturität, über die Promotion.
+# C. Beurteilung der Leistungen
 
-Bedingungen
+###### § 5[^2] Zeugnis
 
-§ 9. Die Bedingungen für die definitive Aufnahme bzw. Promotion sind erfüllt, wenn in allen Promotionsfächern, die im betreffenden
-Semester unterrichtet werden,
-a. die doppelte Summe aller Notenabweichungen von 4 nach unten
-nicht grösser ist als die Summe aller Notenabweichungen von 4
-nach oben und
-b. nicht mehr als drei Noten unter 4 erteilt werden.
+<sup>1</sup> Die Schülerinnen und Schüler erhalten mit Ausnahme der letzten beiden Schuljahre vor den Maturitätsprüfungen für jedes Semester der Ausbildung ein Zeugnis über ihre Leistungen.
 
-2
+<sup>2</sup> Sie erhalten in den letzten beiden Schuljahren auf Ende des Schuljahres ein Jahreszeugnis. Im Sinne einer Standortbestimmung wird ihnen auf Ende des ersten Semesters des zweitletzten Schuljahres sowie auf Ende des Kalenderjahres des letzten Schuljahres eine schriftliche Zwischenbeurteilung ihrer Leistungen in ganzen und halben Noten ausgestellt.
 
-Promotionsreglement für die K+S Klassen
+<sup>3</sup> Für Maturitätsfächer, die im zweitletzten Schuljahr in beiden Semestern und im letzten Schuljahr in einem Semester unterrichtet werden, wird die Leistung für das zweite Semester des zweitletzten Schuljahres gesondert ausgewiesen.
 
-413.251.15
+###### § 6 Noten
 
-§ 10.8 Schülerinnen und Schüler, welche die Bedingungen für die Nichtaufnahme,
-definitive Aufnahme bzw. Promotion nach § 9 nicht erfüllen, werden am provisorische
-Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode Promotion,
-Nichtpromotion
-provisorisch promoviert oder nicht promoviert. Sie werden nicht promoviert, wenn sie
-a. sich in den ersten beiden Klassen des Gymnasiums mit Anschluss
-an die 6. Klasse der Primarstufe (Unterstufe) befinden und schon
-einmal provisorisch promoviert wurden oder
-b. vom 11. Schuljahr an in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium waren oder
-c. vom 11. Schuljahr an in der K+S Ausbildung bereits zweimal im
-Provisorium waren oder
-d. am Ende der 2. Klasse der Unterstufe provisorisch promoviert wurden und am Ende des darauffolgenden Semesters die Promotionsbedingungen erneut nicht erfüllen. Eine provisorische Promotion
-am Ende der 2. Klasse der Unterstufe zählt als Provisorium auf der
-Unterstufe.
-§ 11.8 1 Die Schulleitung überprüft die musikalischen, sportlichen Verlust
-oder tänzerischen Fähigkeiten der Schülerinnen und Schüler regel- der Zusatzqualifikation
-mässig.
-2 Im 2. Semester der 2. Klasse der Unterstufe richtet sich die Abklärung dieser Fähigkeiten (Eignungsabklärung) nach § 17 des Reglements
-für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich mit Anschluss an die 2. Klasse
-der Sekundarstufe vom 13. Januar 2010.
-3 Wer die Zusatzqualifikation im musikalischen, sportlichen oder
-tänzerischen Bereich verliert, weil er die ausserschulische Laufbahn
-abbricht, die vereinbarten Ausbildungsstrukturen nicht einhält oder die
-ausserschulischen Bedingungen im musikalischen, sportlichen oder
-tänzerischen Bereich nicht mehr erfüllt, hat keinen Anspruch mehr auf
-den Besuch einer K+S Klasse. Für den Übertritt in eine Klasse auf vergleichbarer Jahrgangsstufe an einem anderen kantonalen Gymnasium
-ist der aktuelle Promotionsstand massgebend.
-§ 12. Eine provisorische Promotion kann letztmals 1½ Jahre, eine Letzte
-Nichtpromotion letztmals ein Jahr vor Abschluss der Mittelschulzeit Promotionstermine
-ausgesprochen werden.
-§ 13. 1 Wer erstmals nicht promoviert wird, wird einmal zu einer Repetition
-Repetition in der nächsttieferen Klassenstufe zugelassen.
+Die Leistungen in den einzelnen Fächern werden mit ganzen und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-1. 10. 12 - 78
+###### § 7 Leistungsbeurteilung
 
-3
+<sup>1</sup> Bei der Beurteilung der Leistungen ist neben den schriftlichen Arbeiten auch die mündliche Leistung angemessen zu berücksichtigen.
 
-413.251.15
+<sup>2</sup> Die Lehrperson informiert die Klasse rechtzeitig über die Art der Leistungsbeurteilung im betreffenden Fach.
 
-Promotionsreglement für die K+S Klassen
+# D. Promotionsentscheide
 
-2 Während der ganzen Mittelschulzeit kann nur einmal repetiert
-werden9. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine
-Klasse freiwillig wiederholt.
-3 Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Abs. 2.
+###### § 8[^2] Entscheid
 
-E. Besondere Bestimmungen
-Besondere Fälle
+Der Klassenkonvent entscheidet jeweils am Ende einer Zeugnisperiode, letztmals ein Jahr vor der Maturität, über die Promotion.
 
-§ 14. In besonderen Fällen kann der Klassenkonvent zugunsten
-der Schülerin oder des Schülers von §§ 9 bis 13 dieser Promotionsbestimmungen abweichen.
+###### § 9 Bedingungen
 
-Austauschaufenthalt
+Die Bedingungen für die Promotion sind erfüllt, wenn in allen Promotionsfächern, die in der betreffenden Zeugnisperiode unterrichtet werden,[^2]
 
-§ 15. Für den Wiedereintritt von Schülerinnen und Schülern, die
-nach einem von der Schule bewilligten Austauschaufenthalt an die
-Schule zurückkehren, erlässt der Bildungsrat besondere Bestimmungen.
+- a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
+- b. nicht mehr als drei Noten unter 4 erteilt werden.
 
-Überspringen
-einer Klasse
+###### § 10[^2] Provisorische Promotion und Nichtpromotion
 
-§ 16. Das Überspringen einer Klasse ist in Ausnahmefällen, spätestens zwei Jahre vor Abschluss der Mittelschulzeit, mit Bewilligung
-des Klassenkonvents zulässig. Die Aufnahme in die höhere Klasse erfolgt
-provisorisch; das Provisorium wird nicht an die Zahl der Provisorien
-gemäss § 10 angerechnet.
+<sup>1</sup> Schülerinnen und Schüler werden am Ende einer Zeugnisperiode provisorisch promoviert oder nicht promoviert, wenn sie die Bedingungen für die Promotion nach § 9 nicht erfüllen. Sie werden nicht promoviert, wenn sie
 
-F. Rechtsmittel
-Rekurs
+- a. sich im Untergymnasium befinden und bereits einmal provisorisch promoviert wurden,
+- b. am Ende des 10. Schuljahres provisorisch promoviert wurden und am Ende des darauffolgenden Semesters der K+S Ausbildung die Promotionsbedingungen erneut nicht erfüllen,
+- c. sie im Obergymnasium bereits einmal provisorisch promoviert wurden,
+- d. die Promotionsbedingungen am Ende des 14. Schuljahres nicht erfüllen.
 
-§ 17.5 Entscheide gegen eine provisorische Promotion oder Nichtpromotion unterliegen dem Rekurs an die Bildungsdirektion. Die
-Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz2 des Kantons Zürich.
+<sup>2</sup> Eine provisorische Promotion am Ende des 10. Schuljahres zählt als Provisorium im Untergymnasium.
 
-G. Schlussbestimmungen5
-Inkrafttreten
+###### § 11[^7] Verlust der Zusatzqualifikation
 
-§ 18.6 Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2012/2013 (20. August 2012) in Kraft.
+<sup>1</sup> Die Schulleitung überprüft die musikalischen, sportlichen oder tänzerischen Fähigkeiten der Schülerinnen und Schüler regelmässig.
 
-4
+<sup>2</sup> Im 2. Semester des 10. Schuljahres richtet sich die Abklärung dieser Fähigkeiten (Eignungsabklärung) nach § 26 der Verordnung über die Aufnahme in die Maturitätsschulen im Anschluss an Sekundarstufe und nach Abschluss der beruflichen Grundbildung vom 3. April 2019[^8].[^2]
 
-Promotionsreglement für die K+S Klassen
+<sup>3</sup> Wer die Zusatzqualifikation im musikalischen, sportlichen oder tänzerischen Bereich verliert, weil er die ausserschulische Laufbahn abbricht, die vereinbarten Ausbildungsstrukturen nicht einhält oder die ausserschulischen Bedingungen im musikalischen, sportlichen oder tänzerischen Bereich nicht mehr erfüllt, hat keinen Anspruch mehr auf den Besuch einer K+S Klasse. Für den Übertritt in eine Klasse auf vergleichbarer Jahrgangsstufe an einem anderen kantonalen Gymnasium ist der aktuelle Promotionsstand massgebend.
 
-413.251.15
+###### § 12[^2] Letzte Promotionstermine
 
-§ 19.6 Für Schülerinnen und Schüler, die die Ausbildung vor dem ÜbergangsSchuljahr 2008/2009 begonnen haben, gilt mit Ausnahme von § 5 weiter- bestimmung
-hin das Promotionsreglement für die K+S Klassen am MathematischNaturwissenschaftlichen Gymnasium Rämibühl Zürich in der Fassung
-vom 17. November 1999. § 5 (Jahreszeugnis im letzten Schuljahr) gilt
-für alle Schülerinnen und Schüler in der Fassung vom 30. August 2010.
+Schülerinnen und Schüler können letztmals am Ende des 13. Schuljahres provisorisch promoviert und letztmals am Ende des 14. Schuljahres nicht promoviert werden.
 
-1
+###### § 13 Repetition
 
-OS 63, 439.
-LS 175.2.
-3 SR 413.11.
-4 Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 443).
-In Kraft seit 18. August 2008.
-5 Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 443).
-In Kraft seit 18. August 2008.
-6 Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 311;
-ABl 2011, 631). In Kraft seit 20. August 2012.
-7 Eingefügt durch Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 192;
-ABl 2012, 851). In Kraft seit 20. August 2012.
-8 Fassung gemäss Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 192;
-ABl 2012, 851). In Kraft seit 20. August 2012.
-9 Bei Schülerinnen und Schülern, die ohne Aufnahmeprüfung aus einem kantonalzürcherischen oder entsprechenden Gymnasium in eine erste K+S Klasse
-des MNG Rämibühl eintreten, werden Repetitionen gemäss § 13 berücksichtigt. Wer – sofern die Möglichkeit dazu besteht – eine Aufnahmeprüfung und
-die Probezeit absolviert, kann ohne Anrechnung einer früheren Repetition
-eintreten.
-2
+<sup>1</sup> Wer erstmals nicht promoviert wird, wird einmal zu einer Repetition in der nächsttieferen Klassenstufe zugelassen.
 
-1. 10. 12 - 78
+<sup>2</sup> Während der ganzen Mittelschulzeit kann nur einmal repetiert werden[^9]. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine Klasse freiwillig wiederholt.
 
-5
+<sup>3</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Abs. 2.
+
+# E. Besondere Bestimmungen
+
+###### § 14 Besondere Fälle
+
+In besonderen Fällen kann der Klassenkonvent zugunsten der Schülerin oder des Schülers von §§ 9 bis 13 dieser Promotionsbestimmungen abweichen.
+
+###### § 15 Austauschaufenthalt
+
+Für den Wiedereintritt von Schülerinnen und Schülern, die nach einem von der Schule bewilligten Austauschaufenthalt an die Schule zurückkehren, erlässt der Bildungsrat besondere Bestimmungen.
+
+###### § 16 Überspringen einer Klasse
+
+Das Überspringen einer Klasse ist in Ausnahmefällen, spätestens zwei Jahre vor Abschluss der Mittelschulzeit, mit Bewilligung des Klassenkonvents zulässig. Die Aufnahme in die höhere Klasse erfolgt provisorisch; das Provisorium wird nicht an die Zahl der Provisorien gemäss § 10 angerechnet.
+
+# F. Rechtsmittel
+
+###### § 17[^6] Rekurs
+
+Entscheide gegen eine provisorische Promotion oder Nichtpromotion unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^10] des Kantons Zürich.
+
+# G. Übergangsbestimmung[^2]
+
+###### § 18[^2]
+
+Für Schülerinnen und Schüler, die das Obergymnasium vor dem Schuljahr 2022/2023 begonnen haben, gilt das Promotionsreglement für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich in der Fassung vom 12. April 2012.
+
+###### § 19[^11]
+
+[^1]: OS 63, 439.
+[^2]: Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 274; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^3]: Fassung gemäss Beschluss des Bildungsrates vom 25. August 2021 (OS 77, 94; ABl 2021-09-03). In Kraft seit 1. August 2022.
+[^4]: LS 410.5.
+[^5]: Eingefügt durch Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 192; ABl 2012, 851). In Kraft seit 20. August 2012.
+[^6]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 443). In Kraft seit 18. August 2008.
+[^7]: Fassung gemäss Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 192; ABl 2012, 851). In Kraft seit 20. August 2012.
+[^8]: LS 413.250.2.
+[^9]: Bei Schülerinnen und Schülern, die ohne Aufnahmeprüfung aus einem kantonalzürcherischen oder entsprechenden Gymnasium in eine erste K+S Klasse des MNG Rämibühl eintreten, werden Repetitionen gemäss § 13 berücksichtigt. Wer – sofern die Möglichkeit dazu besteht – eine Aufnahmeprüfung und die Probezeit absolviert, kann ohne Anrechnung einer früheren Repetition eintreten.
+[^10]: LS 175.2.
+[^11]: Aufgehoben durch Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 274; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^12]: Obsolet.
