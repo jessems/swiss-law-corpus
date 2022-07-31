@@ -3,17 +3,15 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/219102/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/230394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf"
 ---
 
 613.111
 Weisungen über die Unterrichtsorganisation an der Volksschule 1
-
 (Vom 1. Februar 2006)
-
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf §§ 11, 12, 13, 16 und 27 des Volksschulgesetzes vom 19. Oktober
 2005,2
@@ -57,7 +55,7 @@ Als Ergänzung und in den übrigen Fächern können zusätzliche geeignete Lehrm
 sowie für den Kindergarten.
 4 Der Schulträger sorgt für die unentgeltliche Abgabe der notwendigen Lehrmittel
 und Verbrauchsmaterialien.
-SRSZ 1.2.2022
+SRSZ 1.2.2023
 
 1
 
@@ -67,17 +65,17 @@ II. Kindergarten
 
 Eintritt
 
-1 Jedes Kind, das am 31. Mai das 5. Altersjahr zurückgelegt hat, besucht im
-nächsten Schuljahr den obligatorischen Kindergarten. Vollendet das Kind bis
-31. Juli das 5. Altersjahr, ist es zum Schuleintritt berechtigt. Vollendet das Kind
-das 5. Altersjahr nach dem 31. März, können die Erziehungsberechtigten es um
-ein Jahr in der Schulpflicht zurückstellen. Sie haben ihren Entscheid um vorzeitigen Schuleintritt oder Rückstellung dem Schulrat bis 31. Januar schriftlich mitzuteilen.
+1 Jedes Kind, das am 31. Mai das 5. Altersjahr zurückgelegt hat, besucht im nächs-
+
+ten Schuljahr den obligatorischen Kindergarten. Vollendet das Kind bis 31. Juli das
+5. Altersjahr, ist es zum Schuleintritt berechtigt. Vollendet das Kind das 5. Altersjahr nach dem 31. März, können die Erziehungsberechtigten es um ein Jahr in der
+Schulpflicht zurückstellen. Sie haben ihren Entscheid um vorzeitigen Schuleintritt
+oder Rückstellung dem Schulrat bis 31. Januar schriftlich mitzuteilen.
 2 Die Gemeinden führen einen altersgemischten Zweijahreskindergarten mit reduziertem Pensum für den jüngeren Jahrgang. Der Stichtag ist im freiwilligen Jahr
 des Zweijahreskindergartens um ein Jahr vorverlegt. Kinder, die bis am 31. Juli
 das 4. Altersjahr vollenden, sind zum Eintritt berechtigt.
 3 Das erste Jahr des Zweijahreskindergartens ist freiwillig und unentgeltlich. Nach
 der Aufnahme sind die Kinder zum regelmässigen Besuch verpflichtet.
-
 §65
 
 Unterrichtszeit, Alternieren
@@ -110,12 +108,11 @@ Block B Mathematik (inkl. Informatik)
 Block C Natur, Mensch, Gesellschaft
 Block D Gestalten, Bewegung und Sport, Musik
 Block E* konfessioneller Religionsunterricht
+2 Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss
+nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
 2
 
 613.111
-2 Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss
-
-nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
 3 Für jede Klasse gilt eine verbindliche Lektionenzahl. Eine bis zwei Lektionen
 
 stehen zur flexiblen Nutzung zur Verfügung. Diese können
@@ -136,10 +133,6 @@ Fachbereiche
 
 4. Kl.
 
-5. Kl.
-
-6. Kl.
-
 Deutsch
 Schrift/Tastaturschreiben
 Medien
@@ -152,23 +145,14 @@ Medien
 
 6–7
 
-5–6
-
-5–6
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
+Deutsch
+Schrift/Tastaturschreiben
 Englisch
+
+2
+
+2
+
 Französisch
 B
 
@@ -183,25 +167,49 @@ Informatik
 
 5–7
 
-5–7
+4–5
 
-5–7
+5–6
 
+5–6
+
+5–6
+
+Mathematik
 C
 
+D
+
 Natur, Mensch, Gesellschaft
+Medien und Informatik
 
-4–5
+5. Kl.
+
+6. Kl.
 
 5–6
 
 5–6
 
+2
+
+2
+
+2
+
+2
+
+5–6
+
 5–6
 
 4–5
 
 4–5
+
+1
+
+1
 
 Bildnerisches Gestalten
 
@@ -231,8 +239,6 @@ Gestalten
 3
 
 3
-
-D
 
 Bewegung und Sport
 
@@ -272,9 +278,9 @@ Flexible Lektionen
 
 2
 
-2
+1
 
-2
+1
 
 Verbindliche Schülerlektionen pro Woche
 
@@ -338,13 +344,14 @@ tionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus organisato
 und das Teamteaching in der ersten und zweiten Primarklasse. Es können in der
 ersten Primarklasse insgesamt vier, in der zweiten Primarklasse insgesamt zwei
 Unterrichtslektionen dafür eingesetzt werden.
-4 Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine Betreuung zu organisieren.
-
-SRSZ 1.2.2022
+SRSZ 1.2.2023
 
 3
 
 613.111
+4 Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine Be-
+
+treuung zu organisieren.
 § 10
 
 Einführungsklasse
@@ -382,6 +389,7 @@ d) Übertritte
 folgt der Übertritt in die zweite Primarklasse.
 2 Andere Übertritte können vom Schulrat nach Anhören der Lehrperson und der
 Erziehungsberechtigten und in Beachtung der diesbezüglichen Vorschriften bewilligt werden.
+
 IV. Sekundarstufe I
 § 14 9
 
@@ -393,16 +401,16 @@ höheren Ansprüchen (erfüllt den Grundanspruch der Kompetenzen des Lehrplans
 und arbeitet im erweiterten Bereich), Realschule mit mittleren Ansprüchen (erfüllt
 den Grundanspruch der Kompetenzen) und Werkschule mit Grundansprüchen
 (orientiert sich am Grundanspruch der Kompetenzen).
-2 Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A, B
-und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch
-und Englisch. Das Niveau A mit höheren Ansprüchen erfüllt den Grundanspruch der
-Kompetenzen des Lehrplans und arbeitet im erweiterten Bereich, das Niveau B mit
-mittleren Ansprüchen erfüllt den Grundanspruch der Kompetenzen. In der Regel
-arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen
-Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
 4
 
 613.111
+2 Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A,
+
+B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. Das Niveau A mit höheren Ansprüchen erfüllt den Grundanspruch der Kompetenzen des Lehrplans und arbeitet im erweiterten Bereich, das
+Niveau B mit mittleren Ansprüchen erfüllt den Grundanspruch der Kompetenzen.
+In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei
+einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung
+geführt werden.
 Stammkl. A
 
 Stammkl. B
@@ -419,11 +427,9 @@ Stammkl. C
 Mathematik B
 Mathematik,
 Französisch,
-
-Französisch A
-
 Englisch,
 
+Französisch A
 Französisch B
 
 Deutsch,
@@ -461,6 +467,12 @@ Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maximal eine Lekt
 2 Die dreiteilige Sekundarstufe I gestaltet das erste Jahr durchlässig. Mit einem
 geregelten Aufstufungsverfahren werden alle Schülerinnen und Schüler überprüft,
 um den geeigneten eine Aufstufung in den nächst höheren Schultyp ohne Zeitverlust zu ermöglichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Realschulklasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
+
+SRSZ 1.2.2023
+
+5
+
+613.111
 § 16 11
 
 Unterrichtszeit
@@ -468,12 +480,6 @@ Unterrichtszeit
 1 Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss
 
 nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
-
-SRSZ 1.2.2022
-
-5
-
-613.111
 1.
 
 Klasse
@@ -744,22 +750,23 @@ Verbindliche Lektionenzahl
 30–33 / 31–33**
 
 KOS = Kooperative Sekundarstufe I
-WF = Wahlfachangebot Obl = Obligatorische Lektionen
-* Sekundarschule und Stammklasse A: Französisch obligatorisch; Realschule und Stammklasse
-B: Französisch Wahlfach oder Ersatzprogramm (vor allem Sprachen und Mathematik)
+WF = Wahlfachangebot
+Obl = Obligatorische Lektionen
+* Sekundarschule und Stammklasse A: Französisch obligatorisch; Realschule und Stammklasse B:
+Französisch Wahlfach oder Ersatzprogramm (vor allem Sprachen und Mathematik)
 ** tieferer Wert: KOS B / höherer Wert: Realschule
 2 Die flexiblen Lektionen können auf der Grundlage eines vom Kanton bewilligten
 
 Konzepts zur bedarfsgerechten individuellen Förderung der Schülerinnen und
 Schüler eingesetzt werden (z.B. klassenübergreifend). Ohne Konzept sind anstelle
 der flexiblen Lektionen die kursiv und fett gedruckten Lektionenzahlen verbindlich.
-3 Die Abteilung Schulcontrolling regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
-
 6
 
 613.111
-4 Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der
+3 Die Abteilung Schulcontrolling regelt Einzelheiten zur Umsetzung der Lektionen-
 
+tafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
+4 Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der
 Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit
 Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich
 können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für
@@ -796,6 +803,7 @@ erweiterte Möglichkeiten in der methodisch-didaktischen Gestaltung.
 3 Im Rahmen der geltenden Lektionentafel können bis 15% der Unterrichtszeit
 für den interessenspezifischen Projektunterricht eingesetzt werden. Dieser wird in
 der Regel mit einer Abschlussarbeit beendet.
+
 V. Schlussbestimmungen
 § 20
 
@@ -804,19 +812,17 @@ Inkrafttreten
 1 Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.13
 2 Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
 
-–
-–
-
-Weisungen über die Führung von Kindergärten vom 3. April 197414
-Weisungen über die Einführungsklassen vom 3. Februar 198815
-
-SRSZ 1.2.2022
+SRSZ 1.2.2023
 
 7
 
 613.111
 –
+–
+–
 
+Weisungen über die Führung von Kindergärten vom 3. April 197414
+Weisungen über die Einführungsklassen vom 3. Februar 198815
 Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule
 vom 18. März 199316
 – Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 197417
@@ -834,7 +840,7 @@ vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c), v
 3 Abs. 2 in der Fassung vom 2. Juli 2008.
 4 Abs. 1 und 2 in der Fassung vom 26. April 2021.
 5 Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 3. Dezember 2015.
-6 Abs. 1 und 3 in der Fassung vom 3. Dezember 2015.
+6 Abs. 1 in der Fassung vom 3. Dezember 2015; Abs. 3 in der Fassung vom 26. April 2021.
 7 Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 24. April 2015;
 Abs. 3 in der Fassung vom 26. April 2021.
 8 Fassung vom 2. Juli 2008.
@@ -848,7 +854,7 @@ Abs. 3 in der Fassung vom 26. April 2021.
 24. April 2015 am 1. August 2015 (Abl 2015 1190), vom 3. Dezember 2015 am 1. August 2017
 (§§ 6 und 8) bzw. 1. August 2018 (§ 16, Abl 2017 538), vom 23. September 2016 am 1. August
 2018 (Abl 2017 535) und vom 26. April 2021 am 1. August 2021 (§§ 5 und 9, Abl 2021 1347)
-in Kraft getreten.
+bzw. 1. August 2022 (§ 8 Abs. 3) in Kraft getreten.
 14 GS 16-407.
 15 GS 17-763.
 16 GS 18-333.
