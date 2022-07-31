@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/215256/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/229313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 311.311
 Regionales Schulabkommen Zentralschweiz
 (RSZ)
-vom 19. Mai 2011 (Stand 1. August 2020)
+vom 19. Mai 2011 (Stand 1. August 2022)
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden
 und Zug treffen folgendes Abkommen:
 1 Allgemeine Bestimmungen
@@ -387,7 +387,7 @@ Anwendbare Wohnsitzregelung
 Sekundarstufe I (inkl.
 Untergymnasium)
 
-14'100.–
+16'700.– *
 
 Art. 4 dieser Vereinbarung
 
@@ -412,23 +412,23 @@ Anwendbare Wohnsitzregelung
 Gymnasien (nach
 MAR)
 
-16'700.–
+19'800.– *
 
 Art. 4 dieser Vereinbarung
 
 Fachmittelschulen,
 Vollzeitausbildung
 
-16'100.–
+18'000.– *
 
 Art. 4 dieser Vereinbarung
 
-Maturitätskurse für Er- 7'100.–
+Maturitätskurse für Er- 8'400.– *
 wachsene
 
 Art. 4 dieser Vereinbarung
 
-Fachmaturitätsjahr und 600.–
+Fachmaturitätsjahr und 670.– *
 Vorbereitungskurse
 auf Hochschulstudiengänge, Teilzeitausbildungen je Jahreswochenlektion
 
@@ -516,20 +516,19 @@ einer Lehrbefähigung
 für ein zusätzliches
 Fach) je ECTS-Punkt
 
-400.– *
+Je ECTS-Punkt 1/60
+von 25'100.– *
 
 Interkantonale Fachhochschulvereinb *
 
 A2 Anhang 2: Liste der Schulen
 Art. A2-1
-Die Liste der Schulen und die jeweilige Übernahme des Kantonsbeitrags kann auf der Bildungsdirektion oder im Internet unter bildung-z.ch/
-bkz/organisation/arbeiten/schulabkommen eingesehen werden.
+Die Liste der Schulen und die jeweilige Übernahme des Kantonsbeitrags kann auf der Bildungsdirektion oder im Internet unter bildungz.ch/bkz/organisation/arbeiten/schulabkommen eingesehen werden.
 1
 
 9
 
 311.311
-
 Änderungstabelle - Nach Beschluss
 Beschluss Inkrafttreten Element
 
@@ -539,78 +538,141 @@ Beschluss Inkrafttreten Element
 
 Erlass
 
-Erstfassung A 2011, 1585, 1587, A
-2012, 558
+Erstfassung A 2011, 1585,
+1587, A 2012, 558
 
 14.02.2014 01.08.2014
 
-Art. A1-1 Abs. 2, Tabelle, "Berufs- aufgehoben fachschulen: Fachlich-individuelle
-Begleitung bei Attestausbildungen"
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Fachlich-individuelle Begleitung bei Attestausbildungen"
+
+aufgehoben -
 
 10.02.2015 01.08.2015
 
 Art. A1-1 Abs. 3, Tabelle, "Höhere
 Fachschule Gesundheit Zentralschweiz"
 
+aufgehoben A 2015, 778
+
 06.03.2017 01.08.2017
 
-Art. A1-1 Abs. 3, Tabelle, "Fachgeändert
-schulen und Höhere Fachschulen,
-Vollzeitausbildungen" / "Beitrag pro
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen geändert
+und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag pro Schuljahr"
+
+A 2017, 500; A
+2018, 441
+
+06.03.2017 01.08.2017
+
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen geändert
+und Höhere Fachschulen, Vollzeitausbildungen" / "Anwendbare Wohnsitzregelung"
+
+A 2017, 500; A
+2018, 441
+
+06.03.2017 01.08.2017
+
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen geändert
+und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" /
+"Beitrag pro Schuljahr"
+
+A 2017, 500; A
+2018, 441
+
+06.03.2017 01.08.2017
+
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen geändert
+und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" /
+"Anwendbare Wohnsitzregelung"
+
+A 2017, 500; A
+2018, 441
+
+06.03.2017 01.08.2017
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogigeändert
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Beitrag pro
 Schuljahr"
 
-A 2017, 500; A 2018,
-441
+A 2017, 500; A
+2018, 441
 
 06.03.2017 01.08.2017
 
-Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen,
-Vollzeitausbildungen" / "Anwendbare Wohnsitzregelung"
-
-geändert
-
-A 2017, 500; A 2018,
-441
-
-06.03.2017 01.08.2017
-
-Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen,
-Teilzeitausbildungen je Jahreswochenlektion" / "Beitrag pro Schuljahr"
-
-geändert
-
-A 2017, 500; A 2018,
-441
-
-06.03.2017 01.08.2017
-
-Art. A1-1 Abs. 3, Tabelle, "Fachgeändert
-schulen und Höhere Fachschulen,
-Teilzeitausbildungen je Jahreswochenlektion" / "Anwendbare Wohnsitzregelung"
-
-A 2017, 500; A 2018,
-441
-
-06.03.2017 01.08.2017
-
-Art. A1-1 Abs. 3, Tabelle,
-geändert
-"Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je
-ECTS-Punkt" / "Beitrag pro Schuljahr"
-
-A 2017, 500; A 2018,
-441
-
-06.03.2017 01.08.2017
-
-Art. A1-1 Abs. 3, Tabelle,
-geändert
-"Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je
-ECTS-Punkt" / "Anwendbare
+Art. A1-1 Abs. 3, Tabelle, "Pädagogigeändert
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Anwendbare
 Wohnsitzregelung"
 
-A 2017, 500; A 2018,
-441
+A 2017, 500; A
+2018, 441
+
+09.02.2020 01.08.2022
+
+Art. A1-1 Abs. 1, Tabelle, "Sekundarstufe I (inkl. Untergymnasium)" / "Beitrag pro Schuljahr"
+
+geändert
+
+2022-014
+
+09.02.2020 01.08.2022
+
+Art. A1-1 Abs. 2, Tabelle, "Gymnasien
+(nach MAR)" / "Beitrag pro Schuljahr"
+
+geändert
+
+2022-014
+
+09.02.2020 01.08.2022
+
+Art. A1-1 Abs. 2, Tabelle, "Fachmittelschulen, Vollzeitausbildung" / "Beitrag
+pro Schuljahr"
+
+geändert
+
+2022-014
+
+09.02.2020 01.08.2022
+
+Art. A1-1 Abs. 2, Tabelle, "Maturitätskurse für Erwachsene" / "Beitrag pro
+Schuljahr"
+
+geändert
+
+2022-014
+
+10
+
+Fundstelle
+
+311.311
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+09.02.2020 01.08.2022
+
+Art. A1-1 Abs. 2, Tabelle, "Fachmaturi- geändert
+tätsjahr und Vorbereitungskurse auf
+Hochschulstudiengänge, Teilzeitausbildungen je Jahreswochenlektion" / "Beitrag pro Schuljahr"
+
+2022-014
+
+09.02.2020 01.08.2022
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogigeändert
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Beitrag pro
+Schuljahr"
+
+2022-014
 
 14.02.2020 01.08.2020
 
@@ -624,29 +686,15 @@ Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpausch
 
 aufgehoben 2022-013
 
-10
-
-Fundstelle
-
-aufgehoben A 2015, 778
-
-311.311
-Beschluss Inkrafttreten Element
-
-Änderung
-
 14.02.2020 01.08.2020
-
-aufgehoben 2022-013
 
 Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale III"
 
-Fundstelle
+aufgehoben 2022-013
 
 11
 
 311.311
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -656,65 +704,111 @@ Erlass
 
 19.05.2011 01.08.2012
 
+Erstfassung A 2011, 1585,
+1587, A 2012, 558
+
 Fundstelle
 
-Erstfassung A 2011, 1585, 1587, A 2012, 558
+Art. A1-1 Abs. 1, Tabelle, "Sekundarstufe I (inkl. Untergymnasium)" / "Beitrag pro Schuljahr"
 
-Art. A1-1 Abs. 2, Tabelle, 14.02.2014 01.08.2014
-"Berufsfachschulen:
-Fachlich-individuelle Begleitung bei Attestausbildungen"
+09.02.2020 01.08.2022
+
+geändert
+
+2022-014
+
+Art. A1-1 Abs. 2, Tabelle, "Gymnasien
+(nach MAR)" / "Beitrag pro Schuljahr"
+
+09.02.2020 01.08.2022
+
+geändert
+
+2022-014
+
+Art. A1-1 Abs. 2, Tabelle, "Fachmittelschulen, Vollzeitausbildung" / "Beitrag
+pro Schuljahr"
+
+09.02.2020 01.08.2022
+
+geändert
+
+2022-014
+
+Art. A1-1 Abs. 2, Tabelle, "Maturitätskurse für Erwachsene" / "Beitrag pro
+Schuljahr"
+
+09.02.2020 01.08.2022
+
+geändert
+
+2022-014
+
+Art. A1-1 Abs. 2, Tabelle, "Fachmaturi- 09.02.2020 01.08.2022
+tätsjahr und Vorbereitungskurse auf
+Hochschulstudiengänge, Teilzeitausbildungen je Jahreswochenlektion" / "Beitrag pro Schuljahr"
+
+geändert
+
+2022-014
+
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Fachlich-individuelle Begleitung bei Attestausbildungen"
+
+14.02.2014 01.08.2014
 
 aufgehoben -
 
-Art. A1-1 Abs. 2, Tabelle, 14.02.2020 01.08.2020
-"Berufsfachschulen: Validierungsverfahren, Teilpauschale I"
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale I"
+
+14.02.2020 01.08.2020
 
 aufgehoben 2022-013
 
-Art. A1-1 Abs. 2, Tabelle, 14.02.2020 01.08.2020
-"Berufsfachschulen: Validierungsverfahren, Teilpauschale II"
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale II"
+
+14.02.2020 01.08.2020
 
 aufgehoben 2022-013
 
-Art. A1-1 Abs. 2, Tabelle, 14.02.2020 01.08.2020
-"Berufsfachschulen: Validierungsverfahren, Teilpauschale III"
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale III"
+
+14.02.2020 01.08.2020
 
 aufgehoben 2022-013
 
-Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
-"Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag
-pro Schuljahr"
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen 06.03.2017 01.08.2017
+und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag pro Schuljahr"
 
 geändert
 
-A 2017, 500; A 2018, 441
+A 2017, 500; A
+2018, 441
 
-Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
-"Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Anwendbare Wohnsitzregelung"
-
-geändert
-
-A 2017, 500; A 2018, 441
-
-Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
-"Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Beitrag
-pro Schuljahr"
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen 06.03.2017 01.08.2017
+und Höhere Fachschulen, Vollzeitausbildungen" / "Anwendbare Wohnsitzregelung"
 
 geändert
 
-A 2017, 500; A 2018, 441
+A 2017, 500; A
+2018, 441
 
-Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
-"Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Anwendbare Wohnsitzregelung"
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen 06.03.2017 01.08.2017
+und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" /
+"Beitrag pro Schuljahr"
 
 geändert
 
-A 2017, 500; A 2018, 441
+A 2017, 500; A
+2018, 441
 
-Art. A1-1 Abs. 3, Tabelle, 10.02.2015 01.08.2015
-"Höhere Fachschule Gesundheit Zentralschweiz"
+Art. A1-1 Abs. 3, Tabelle, "Fachschulen 06.03.2017 01.08.2017
+und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" /
+"Anwendbare Wohnsitzregelung"
 
-aufgehoben A 2015, 778
+geändert
+
+A 2017, 500; A
+2018, 441
 
 12
 
@@ -723,25 +817,45 @@ Element
 
 Beschluss Inkrafttreten Änderung
 
+Art. A1-1 Abs. 3, Tabelle, "Höhere
+Fachschule Gesundheit Zentralschweiz"
+
+10.02.2015 01.08.2015
+
 Fundstelle
 
-Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
-"Pädagogische Hochschulen Luzern und Zug:
-Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je
-ECTS-Punkt" / "Beitrag
-pro Schuljahr"
+aufgehoben A 2015, 778
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogi06.03.2017 01.08.2017
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Beitrag pro
+Schuljahr"
 
 geändert
 
-A 2017, 500; A 2018, 441
+A 2017, 500; A
+2018, 441
 
-Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
-"Pädagogische Hochschulen Luzern und Zug:
-Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je
-ECTS-Punkt" / "Anwendbare Wohnsitzregelung"
+Art. A1-1 Abs. 3, Tabelle, "Pädagogi09.02.2020 01.08.2022
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Beitrag pro
+Schuljahr"
 
 geändert
 
-A 2017, 500; A 2018, 441
+2022-014
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogi06.03.2017 01.08.2017
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Anwendbare
+Wohnsitzregelung"
+
+geändert
+
+A 2017, 500; A
+2018, 441
 
 13
