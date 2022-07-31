@@ -3,17 +3,17 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190867/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "pdf"
 ---
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
 
 413.211
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)16
 (vom 26. Januar 2000)1
 Der Regierungsrat beschliesst:
 
@@ -45,13 +45,13 @@ Schulkommission teilnehmende Personen.
 § 5. 1 Die Mitglieder der Schulkommission haben Antrags- und Beschlüsse
 Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
 
-1. 10. 20 - 110
+1. 7. 22 - 117
 
 1
 
 413.211
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
 
 2 Die Schulkommission ist beschlussfähig, wenn die Mehrheit der
 Mitglieder anwesend ist. Sie fasst ihre Beschlüsse mit dem einfachen
@@ -93,7 +93,7 @@ würdigt dabei den Antrag des Gesamtkonvents.9
 
 2
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
 
 413.211
 
@@ -126,13 +126,13 @@ Jahren; Wiederwahl ist zweimal möglich.
 § 13. Der Gesamtkonvent beschliesst insbesondere über den Zuständigkeit
 Schulbetrieb betreffende Regelungen, sofern diese nicht in die Kompetenzen der Schulleitung, der Schulkommission oder anderer übergeordneter Behörden eingreifen.
 
-1. 10. 20 - 110
+1. 7. 22 - 117
 
 3
 
 413.211
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
 
 Sitzungen
 
@@ -180,7 +180,7 @@ ohne deren Zustimmung über wichtige Schulangelegenheiten informiert, sofern sie
 aufkommen.
 4
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
 
 413.211
 
@@ -190,6 +190,9 @@ sorgen durch die Umteilung von Schülerinnen und Schülern untereinander für de
 2 Das Mittelschul- und Berufsbildungsamt entscheidet über die
 Umteilung, wenn keine Einigung erzielt werden kann. Massgebend
 sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
+3 Über Umteilungen, die das Liceo artistico betreffen, entscheidet die
+Schulleitung des Liceo artistico insbesondere aufgrund der künstlerischen Eignung der Schülerinnen und Schüler. Die Schulleitung bestimmt
+die einzureichenden Unterlagen. Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann.15
 
 6. Absenzen, Dispensationen und Jokertage12
 § 21.13 §§ 22–35 gelten nicht für die Kantonale Maturitätsschule für Geltungsbereich
@@ -212,20 +215,20 @@ als Entschuldigungsgründe anerkennen.
 § 24.13 1 Möchte eine Schülerin oder ein Schüler dem Unterricht Dispensationen
 aus vorhersehbaren Gründen fernbleiben, ersucht sie oder er vorgängig a. Grundsatz
 um Dispensation.
-2 Die Schulleitung oder die von ihr bezeichnete Stelle dispensiert
-Schülerinnen und Schüler bei Vorliegen eines Dispensationsgrunds für
-einen bestimmten Zeitraum vom Besuch des Unterrichts, eines Fachs
-oder Teilen davon. Sie berücksichtigt dabei die persönlichen, familiären
-und schulischen Verhältnisse.
 
-1. 10. 20 - 110
+1. 7. 22 - 117
 
 5
 
 413.211
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
 
+2 Die Schulleitung oder die von ihr bezeichnete Stelle dispensiert
+Schülerinnen und Schüler bei Vorliegen eines Dispensationsgrunds für
+einen bestimmten Zeitraum vom Besuch des Unterrichts, eines Fachs
+oder Teilen davon. Sie berücksichtigt dabei die persönlichen, familiären
+und schulischen Verhältnisse.
 3 Eine vollständige Dispensation von promotionsrelevanten Fächern
 ist nicht zulässig.
 
@@ -264,13 +267,14 @@ Zeugnis ein bei
 a. einer Abwesenheit von mehr als vier Tagen,
 b. kurzen, sich wiederholenden Abwesenheiten,
 c. einer Abwesenheit an einer Abschlussprüfung.
-2 Die Schulleitung kann eine Untersuchung bei einer von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt anordnen, wenn begründete Zweifel an der Richtigkeit des ärztlichen Zeugnisses bestehen.
 
 6
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
 
 413.211
+
+2 Die Schulleitung kann eine Untersuchung bei einer von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt anordnen, wenn begründete Zweifel an der Richtigkeit des ärztlichen Zeugnisses bestehen.
 
 § 28.12 Schülerinnen und Schüler reichen das Gesuch ein bei
 a. Absenzen, sobald es die Umstände erlauben,
@@ -308,16 +312,16 @@ worden ist.
 Absenz, einer Dispensation oder eines Jokertages verpassen, holen den Unterrichtsstoff
 und Leistungsversäumten Unterrichtsstoff selbstständig nach.
 beurteilungen
-2 Sie holen Leistungsbeurteilungen vor oder nach. Die zuständige
-Lehrperson kann Ausnahmen gewähren.
-
-1. 10. 20 - 110
+1. 7. 22 - 117
 
 7
 
 413.211
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)
+
+2 Sie holen Leistungsbeurteilungen vor oder nach. Die zuständige
+Lehrperson kann Ausnahmen gewähren.
 
 7.14 Finanzen
 Kostenbeitrag
@@ -354,9 +358,13 @@ Amtszeitbeschränkung
 
 § 40.14 Die für die Anwendung der Amtszeitbeschränkung massgebliche Amtszeit beginnt mit dem Frühlingssemester 2000.
 
-Inkrafttreten
+8
 
-§ 41.14 Diese Verordnung tritt auf Beginn des Frühlingssemesters
+Mittelschulverordnung (MSV)
+
+413.211
+
+§ 41.14 Diese Verordnung tritt auf Beginn des Frühlingssemesters Inkrafttreten
 2000 in Kraft.
 
 1
@@ -364,18 +372,8 @@ Inkrafttreten
 OS 56, 58.
 LS 413.111.
 3 LS 413.21.
-2
-
-8
-
-Mittelschulverordnung
-
-413.211
-
-4
-
-Aufgehoben.
-Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
+4 Aufgehoben.
+5 Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
 6 Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit
 1. Januar 2004.
 7 Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit
@@ -394,8 +392,12 @@ seit 1. August 2020.
 seit 1. August 2020.
 14 Nummerierung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05).
 In Kraft seit 1. August 2020.
-5
+15 Eingefügt durch RRB vom 3. April 2019 (OS 74, 351; ABl 2019-04-12). In Kraft
+seit 1. August 2022 (OS 76, 266).
+16 Fassung gemäss RRB vom 3. April 2019 (OS 74, 351; ABl 2019-04-12). In Kraft
+seit 1. August 2022 (OS 76, 266).
+2
 
-1. 10. 20 - 110
+1. 7. 22 - 117
 
 9
