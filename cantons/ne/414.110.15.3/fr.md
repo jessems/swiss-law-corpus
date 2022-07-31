@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.3"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/207724/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/226062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12438"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ maturité professionnelle orientation Economie et services,
 type Economie, modèle i (intégré) en école à plein temps
 
 Etat au
-25 mai 2021
+1er août 2022
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -65,7 +65,7 @@ FO 2015 No 34
 5) RSN 414.110
 6) RSN 414.110.01
 7) RSN 414.110.1
-2) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
+2) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
 
 1
 
@@ -148,12 +148,13 @@ Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et modifi�
 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
 Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021 et modifié par A
 du 25 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 8 juillet 2022
+(FO 2022 N° 30) avec effet au 1er août 2022
 
 414.110.15.3
-Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
-dossier par la direction de l’école sous un statut provisoire. La direction peut
-décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
+Les élèves issus d’une école publique ou privée de l’étranger sont admis-es sur
+dossier par la direction du pôle (ci-après: la direction) sous un statut provisoire.
+Le statut provisoire peut être prolongé de 6 mois si les conditions ne sont pas
 atteintes pour des raisons de maîtrise de la langue d’enseignement.
 2
 
@@ -161,16 +162,17 @@ atteintes pour des raisons de maîtrise de la langue d’enseignement.
 
 Le statut provisoire implique que les conditions de promotion doivent être
 atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
-de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se présenter
-dans une filière présentant des conditions d’accès au moins équivalentes.
+de non-atteinte des conditions, l’élève ne peut pas poursuivre sa formation et
+elle ou il ne peut pas se présenter dans une filière présentant des conditions
+d’accès au moins équivalentes.
 Les conditions d’accès pour les élèves issus d’une école privée suisse sont
 définies dans une directive du département.
 4
 
-Sur décision de la direction de l’école, un élève peut être soumis à un examen
-d’admission.
 5
 
+Sur décision de la direction, un-e élève peut être soumis-e à un examen
+d’admission.
 En principe, les titulaires d’une maturité gymnasiale, d’une maturité
 professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
 gratuitement une voie de maturité professionnelle subséquente. Le service se
@@ -198,19 +200,18 @@ Les auditeurs doivent en principe s'acquitter d'une taxe.
 
 Clause d'âge
 
-Art. 7 L'école se prononce, dans chaque cas, sur l'admission des élèves et
-auditeurs dont l'âge dépasse de plus de deux ans la norme reconnue pour un
-degré scolaire déterminé.
+Art. 77) La direction se prononce, dans chaque cas, sur l'admission des élèves
+et auditrices ou auditeurs dont l'âge dépasse de plus de deux ans la norme
+reconnue pour un degré scolaire déterminé.
 
 Passerelles
 
-Art. 8 1Selon les circonstances, un changement d'orientation ou de voie de
+Art. 88) 1Selon les circonstances, un changement d'orientation ou de voie de
 formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du département et du service des formations
-postobligatoires et de l'orientation (ci-après: le service).
+qu'elles respectent la législation en vigueur.
 3
 
 Tout passage doit recevoir l'aval de la direction. La mise à niveau que le
@@ -221,8 +222,19 @@ Droits et obligations des élèves
 Contrat de
 formation
 
-Art. 9 1Un contrat de formation d'une durée de trois ans est signé entre l'élève,
-ses représentants légaux s'il est mineur, et l'école.
+Art. 99) 1Un contrat de formation d'une durée de trois ans est signé entre
+l’élève, ses représentants légaux si elle ou il est mineur-e, et la direction.
+7)
+8)
+9)
+
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+
+3
+
+414.110.15.3
 2
 
 Toute modification ou prolongation du contrat doit se faire par écrit (avenant au
@@ -230,13 +242,11 @@ contrat de formation).
 3
 
 Le contrat doit être validé par le service.
-3
 
-414.110.15.3
 Fréquentation
 des cours
 
-Art. 10
+Art. 1010)
 
 1
 
@@ -250,7 +260,7 @@ exclusion).
 3
 
 Les modalités de gestion des absences sont fixées dans des dispositions
-arrêtées par la direction de l'école.
+arrêtées par la direction.
 Prise en compte
 des acquis
 
@@ -270,8 +280,8 @@ Le service décide des dispenses en matière d'examen.
 Règlements
 d'école
 
-Art. 12 Les élèves sont en outre soumis aux règlements internes de l'école
-fréquentée.
+Art. 1211) Les élèves sont en outre soumis-es au règlement interne du Centre
+de formation professionnelle neuchâtelois (CPNE).
 
 CHAPITRE 3
 Evaluation du travail scolaire
@@ -304,6 +314,15 @@ d) la décision de promotion.
 Moyenne
 semestrielle
 
+10)
+11)
+
+4
+
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
+
+414.110.15.3
 Art. 15 1Dans chaque branche, la note semestrielle est établie sur l'ensemble
 des résultats obtenus par l'élève au cours du semestre. Elle est exprimée en
 demi-point ou à l'entier.
@@ -314,12 +333,10 @@ conditionnellement et pour ceux qui répètent l'année scolaire.
 Combinaisons
 de moyennes
 
-4
-
-414.110.15.3
 Art. 16 Quand la note semestrielle est une combinaison de moyennes de
 plusieurs disciplines, la moyenne des disciplines correspond à la moyenne
 arithmétique simple.
+
 Moyenne générale Art. 17
 
 1
@@ -373,6 +390,9 @@ arithmétique simple des notes d'école des branches "Finance et comptabilité" 
 
 La branche E&S est pondérée deux fois dans la moyenne et les écarts à 4.0.
 
+5
+
+414.110.15.3
 Conditions
 de promotion
 
@@ -380,10 +400,6 @@ Art. 21 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) Branches CFC:
 – une moyenne générale de 4.0 au moins;
-
-5
-
-414.110.15.3
 – une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 1.0.
 b) Branches MP:
@@ -391,6 +407,7 @@ b) Branches MP:
 – pas plus de 2 moyennes de branche inférieures à 4.0;
 – une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 2.0.
+
 Décision
 
 Art. 22 Sur la base du bulletin semestriel et du préavis du conseil de classe, la
@@ -414,7 +431,7 @@ le cursus de formation à la maturité.
 Répétition d'une
 année
 
-Art. 247) 1La répétition d'une année ne peut intervenir qu'une seule fois durant
+Art. 2412) 1La répétition d'une année ne peut intervenir qu'une seule fois durant
 le cursus de formation, à l'exception de l'année terminale qui peut être répétée
 une fois.
 2
@@ -444,29 +461,28 @@ Art. 26 La direction peut accorder une promotion conditionnelle
 supplémentaire lorsque pour cause de maladie, d'accident ou de circonstances
 particulières les résultats ne répondraient pas aux conditions de promotion.
 
-CHAPITRE 5
-Stage de courte durée
-Objectifs du stage
-de courte durée
-
-Art. 27 1Un stage en entreprise d'une durée de quatre semaines consécutives,
-sauf circonstances particulières, doit être effectué avant le début de la 3e année
-et en-dehors des périodes de cours.
-
-7)
+12)
 
 6
 
 Teneur selon A du 25 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
 
 414.110.15.3
+CHAPITRE 5
+Stage de courte durée
+Objectifs du stage
+de courte durée
+
+Art. 2713) 1Un stage en entreprise d'une durée de quatre semaines
+consécutives, sauf circonstances particulières, doit être effectué avant le début
+de la 3e année et en-dehors des périodes de cours.
 2
 
 Le stage de courte durée a pour objectif de permettre d'acquérir des
 compétences pratiques liées à l'obtention du CFC.
 3
 
-Il est placé sous la responsabilité de l'école.
+Il est placé sous la responsabilité du pôle.
 
 Lieu du stage de
 courte durée
@@ -480,18 +496,17 @@ conditions.
 Contrat de stage
 de courte durée
 
-Art. 29 Un contrat de stage de courte durée est signé entre l'entreprise et la
-personne en formation. Une copie est remise à la direction de l'école.
+Art. 2914) Un contrat de stage de courte durée est signé entre l'entreprise et
+l’élève. Une copie est remise à la direction.
+Sauf circonstances particulières, l’élève qui n'a pas effectué son
+stage dans le délai ne peut poursuivre sa formation. Le contrat de formation
+avec le pôle est rompu.
 
-Rupture de contrat Art. 30
-
-Sauf circonstances particulières, l'élève qui n'a pas effectué son stage
-dans le délai ne peut poursuivre sa formation. Le contrat de formation avec
-l'école est rompu.
+Rupture de contrat Art. 3015)
 
 Directive
 
-Art. 31 L'école fixe les modalités du stage.
+Art. 3116) Le pôle fixe les modalités du stage.
 
 CHAPITRE 6
 Conditions d'obtention du CFC et du certificat de maturité
@@ -555,6 +570,17 @@ ICA
 
 note d'examen et note d'école
 
+13)
+
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
+15) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+16) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+14)
+
+7
+
+414.110.15.3
 - branche 5
 
 E&S1
@@ -579,10 +605,6 @@ et du TIP
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
-
-7
-
-414.110.15.3
 - Français
 
 note d'examen et note d'école
@@ -621,7 +643,7 @@ interdisciplinaire
 
 note d'école (TIB) et note du TIP
 
-Art. 338) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 3317) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
@@ -658,6 +680,15 @@ Note d'examen
 
 Art. 35 1La note d'examen dans les branches CFC est arrondie au demi-point
 ou à l'entier.
+
+17)
+
+8
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016 et A du 25 mai
+2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021
+
+414.110.15.3
 2
 
 La note d'examen dans les branches MP est arrondie pour l'examen oral et écrit
@@ -676,15 +707,6 @@ Seuls les élèves sous contrat de formation sont admis aux examens.
 
 Tout retrait avant ou pendant la session d'examens est considéré comme un
 échec.
-
-8)
-
-8
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016 et A du 25 mai
-2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
-
-414.110.15.3
 3
 
 En cas d'empêchement dû à la maladie ou à un accident, un certificat médical
@@ -696,7 +718,7 @@ Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
 Manquements
 
-Art. 379) 1En cas d'indiscipline ou de manquement grave durant un examen
+Art. 3718) 1En cas d'indiscipline ou de manquement grave durant un examen
 (telles que fraude ou tentative de fraude), dans des branches menant au CFC
 et à la maturité professionnelle, les candidat-e-s sont exclu-e-s des procédures
 de qualification menant aux deux titres. Le renvoi est considéré comme un échec
@@ -708,7 +730,7 @@ procédure de qualification, la note de 1.0 est attribuée à l’épreuve conce
 Note de CFC et
 MP
 
-Art. 3810)
+Art. 3819)
 suit:
 
 1
@@ -743,6 +765,10 @@ arrondie au demi-point ou
 à l'entier pondérée 2 fois
 
 b) partie scolaire:
+
+18)
+19)
+
 - branche 1
 
 Français
@@ -787,13 +813,15 @@ moyenne arrondie au dixième
 moyenne arrondie au demi ou à
 l'entier
 
+Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1er avril 2016
+
+9
+
+414.110.15.3
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
-
-9)
-10)
-
 Français
 
 moyenne arrondie au demi ou à l'entier
@@ -810,12 +838,6 @@ Mathématiques
 
 moyenne arrondie au demi ou à l'entier
 
-Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1er janvier 2021
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
-
-9
-
-414.110.15.3
 Finance et comptabilité
 
 moyenne arrondie au demi ou à l'entier
@@ -877,10 +899,13 @@ note 4.0 inférieure ou égale à 2.0.
 
 Mention
 
+10
+
 Art. 43 La mention "Très bien" est décernée aux candidats obtenant le
 certificat de maturité avec une moyenne générale de 5.5 au moins et la mention
 "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
 
+414.110.15.3
 Articulation CFC et Art. 44 1La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 MP
 qu'elle remplisse les conditions requises pour l'obtenir.
@@ -891,22 +916,19 @@ est remis au moment où le CFC est acquis.
 Répétition de
 l'examen CFC
 
-10
-
-Art. 45
+Art. 4520)
 
 1
 
 L'examen final de CFC peut être répété deux fois.
 
-414.110.15.3
 2
 
 Seules les branches du CFC insuffisantes doivent être répétées.
 
 3
 
-Pour les élèves répétants qui fréquentent l'école durant deux semestres au
+Pour les élèves répétant-e-s qui fréquentent le pôle durant deux semestres au
 moins, seules les nouvelles notes sont prises en compte. Si la note de branche
 "Travaux de projet" est insuffisante et:
 a) si la note "Approfondir et relier" est insuffisante, un des trois modules doit être
@@ -916,8 +938,8 @@ b) si la note "Travail autonome" (TIP) est insuffisante, ce module doit être re
 Pour le calcul de la note de branche, seule la nouvelle note compte.
 4
 
-Pour les élèves qui ne fréquentent plus l'école et/ou la pratique professionnelle
-intégrée, les anciennes notes et les notes de Travaux de projet sont prises en
+Pour les élèves qui ne fréquentent plus le pôle et/ou la pratique professionnelle
+intégrée, les anciennes notes et les notes de "Travaux de projet" sont prises en
 compte.
 5
 
@@ -927,13 +949,8 @@ notes sont prises en compte, en l'occurrence une note de CC-PPI.
 Répétition de
 l'examen MP
 
-Art. 46
-fois.
-
-1
-
-L'examen final de maturité professionnelle peut être répété une seule
-
+Art. 4621) 1L'examen final de maturité professionnelle peut être répété une
+seule fois.
 2
 
 Toutes les branches sont réexaminées à l'exception de celles pour lesquelles
@@ -943,7 +960,7 @@ la note de maturité est de 4.0 au moins.
 Lorsque la note du travail interdisciplinaire est insuffisante:
 
 a) le travail interdisciplinaire centré sur un projet (TIP) doit être remanié s'il est
-jugé insuffisant; l'école définit les modalités au cas par cas ainsi que les
+jugé insuffisant; le pôle définit les modalités au cas par cas ainsi que les
 parties évaluées à remanier;
 b) le travail interdisciplinaire dans les branches (TIB) doit faire l'objet d'un
 examen oral s'il est insuffisant;
@@ -966,24 +983,24 @@ Art. 47 La dispense de suivi de cours et/ou d'examen pour les élèves titulaire
 d'un diplôme international de langue reconnu est régie par une directive interne
 du service.
 
-CHAPITRE 7
-Dispositions finales
-Recours
+20)
+21)
 
-Art. 4811) Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de la formation, de la
-
-11)
-
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 
 11
 
 414.110.15.3
+CHAPITRE 7
+Dispositions finales
+Recours
+
+Art. 4822) Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de la formation, de la
 digitalisation et des sports, selon la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197912).
+administratives (LPJA), du 27 juin 197923).
+
 Entrée en vigueur
 
 Art. 49 1Le présent règlement entre en vigueur dès l'année scolaire 20152016. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
@@ -997,8 +1014,13 @@ règlement.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
 de la législation neuchâteloise.
 
+22)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
 l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
 avec effet immédiat.
-12) RSN 152.130
+23) RSN 152.130
 
 12
