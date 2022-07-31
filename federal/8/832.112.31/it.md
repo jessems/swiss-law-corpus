@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220701-it-xml-2.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220801/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)**[^1]**
 
-del 29 settembre 1995 (Stato 1° luglio 2022)
+del 29 settembre 1995 (Stato 1° agosto 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
