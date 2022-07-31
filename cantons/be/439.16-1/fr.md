@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207874/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Accord intercantonal sur les contributions dans le domaine de la
 formation professionnelle initiale (accord sur les écoles professionnelles,
 AEPr)
-du 22.06.2006 (état au 01.08.2021)
+du 22.06.2006 (état au 01.08.2022)
 
 1 Dispositions générales
 Art. 1
@@ -235,7 +235,7 @@ veiller à la coordination, et
 e
 régler les questions de procédure.
 3
-Le Comité de la CDIP met en place un groupe de travail qui fait office d’or gane de consultation et élabore les propositions soumises à la Conférence des
+Le Comité de la CDIP met en place un groupe de travail qui fait office d’organe de consultation et élabore les propositions soumises à la Conférence des
 cantons signataires.
 4
 
@@ -313,21 +313,10 @@ Sulgeneckstrasse 70
 
 7
 
-Elle est également disponible
-http://www.edk.ch/dyn/14409.php
-
 439.16-1
 
-sur
-
-internet
-
-à
-
-l'adresse
-
-suivante:
-
+Elle est également disponible sur internet à l'adresse suivante: http://
+www.edk.ch/dyn/14409.php
 Art. A1-2 *
 1
 La modification du 30 octobre 2014 de l’annexe à l’AEPr est publiée uniquement sous la forme d’un renvoi.
@@ -385,8 +374,6 @@ Kasernenstrasse 27
 Elle est également disponible
 http://www.edk.ch/dyn/14401.php
 
-Berne, le 22 juin 2006
-
 sur
 
 Internet
@@ -397,14 +384,36 @@ l'adresse
 
 suivante:
 
+Art. A1-5 *
+1
+La modification du 30 octobre 2020 de l'annexe à l'AEPr est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+3000 Berne 22
+Elle
+est
+également
+disponible
+sur
+Internet
+à
+l'adresse
+suivante: http://www.edk.ch > Thèmes > Financement > Ecoles professionnelles
+
+9
+Berne, le 22 juin 2006
+
+439.16-1
 Au nom de la Conférence suisse des
 directeurs cantonaux de l'instruction publique
 Le président: Hans Ulrich Stöckling
 Le secrétaire: Hans Ambühl
 
-9
-
 439.16-1
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -414,6 +423,7 @@ Décision
 30.10.2014
 30.10.2015
 25.10.2019
+30.10.2020
 
 Entrée en vigueur
 01.08.2007
@@ -422,6 +432,7 @@ Entrée en vigueur
 01.08.2016
 01.08.2017
 01.08.2021
+01.08.2022
 
 Elément
 
@@ -435,10 +446,12 @@ Art. A1-1
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 première version
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -449,10 +462,11 @@ introduit
 15-53
 16-008
 21-024
+21-086
+
+11
 
 439.16-1
-
-10
 
 Tableau des modifications par disposition
 Elément
@@ -465,6 +479,7 @@ Art. A1-1
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 22.06.2006
 25.10.2013
@@ -472,6 +487,7 @@ Art. A1-4
 30.10.2014
 30.10.2015
 25.10.2019
+30.10.2020
 
 Entrée en vigueur
 01.08.2007
@@ -480,6 +496,7 @@ Entrée en vigueur
 01.08.2016
 01.08.2017
 01.08.2021
+01.08.2022
 
 Modification
 
@@ -491,6 +508,7 @@ modifié
 introduit
 introduit
 introduit
+introduit
 
 07-78
 15-34
@@ -498,3 +516,4 @@ introduit
 15-53
 16-008
 21-024
+21-086
