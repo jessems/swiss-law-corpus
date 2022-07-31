@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207776/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
 e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei
 der Vorbereitung ihrer Lernenden auf die Schul-, Berufs- und Studienwahl,
 
-1. 10. 21 - 114
+1. 10. 22 - 118
 
 1
 
@@ -129,7 +129,7 @@ schluss auf Sekundarstufe II,
 b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
 c.8 Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
 
-1. 10. 21 - 114
+1. 10. 22 - 118
 
 3
 
@@ -142,8 +142,9 @@ d.8 Personen, bei denen die Stipendienstelle des Kantons oder eines
 e.9 Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung,
 Potenzialabklärung und Laufbahnberatung für Erwachsene über
 40 Jahre (STAPAL)» in Anspruch nehmen,
-f. Personen über 20 Jahre, die eine Beratung im Umfang von höchstens drei Stunden in Anspruch nehmen, wenn sie in den Jahren
-2020 oder 2021 einen vom Bund oder Kanton anerkannten Abschluss auf Sekundarstufe II erworben haben.
+f. Personen über 20 Jahre, die eine Beratung im Umfang von höchstens drei Stunden in Anspruch nehmen, wenn sie in den Jahren 2022
+oder 2023 einen vom Bund oder Kanton anerkannten Abschluss auf
+Sekundarstufe II erworben haben.
 2 Abweichend von Abs. 1 werden Gebühren erhoben von:
 a. Personen gemäss Abs. 1 lit. a–d und f, wenn sie durch ein Regionales
 Arbeitsvermittlungszentrum überwiesen worden sind,
@@ -166,6 +167,15 @@ Auswertung von Tests werden angebrochene Viertelstunden aufgerundet und die Geb�
 3 Meldet sich jemand weniger als 24 Stunden vor einem Beratungstermin oder einem Test ab, wird eine Stunde in Rechnung gestellt.
 4 Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr
 geschuldet.5
+5 Auf die Erhebung von Gebühren kann verzichtet werden, wenn
+jemand wegen Krankheit oder aus anderen wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
+1
+
+OS 69, 55; Begründung siehe ABl 2013-12-06.
+Inkrafttreten: 1. März 2014.
+3 LS 413.31.
+4 LS 413.312.
+2
 
 4
 
@@ -173,16 +183,9 @@ Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
 413.319
 
-5 Auf die Erhebung von Gebühren kann verzichtet werden, wenn
-jemand wegen Krankheit oder aus anderen wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
+5
 
-1
-
-OS 69, 55; Begründung siehe ABl 2013-12-06.
-Inkrafttreten: 1. März 2014.
-3 LS 413.31.
-4 LS 413.312.
-5 Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In
+Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In
 Kraft seit 1. März 2014.
 6 Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In
 Kraft seit 1. Juni 2018.
@@ -192,11 +195,9 @@ In Kraft seit 1. Februar 2019.
 seit 1. Januar 2021.
 9 Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11).
 In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
-10 Fassung gemäss RRB vom 19. Mai 2021 (OS 76, 233; ABl 2021-05-28). In Kraft
-seit 1. August 2021. Diese Änderung gilt bis zum 31. Juli 2022.
-2
-
-1. 10. 21 - 114
+10 Fassung gemäss RRB vom 4. Mai 2022 (OS 77, 343; ABl 2022-05-13). In Kraft
+seit 1. August 2022. Diese Änderung gilt bis zum 31. Dezember 2023.
+1. 10. 22 - 118
 
 5
 
