@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7137/show_as_json"
+version: "2022-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die obligatorische Schule
 
 (Schulgesetz, SchG)
 
-vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2021)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -208,6 +208,8 @@ beschliesst:
 ###### Art. 21 Sonderurlaub
 
 <sup>1</sup> Der Staatsrat erlässt Bestimmungen über die Gewährung von Sonderurlauben für Schulen, Klassen oder Schülerinnen und Schüler.
+
+<sup>2</sup> Nach vorgängiger Benachrichtigung können Eltern ihr Kind ohne Angabe von Gründen vier halbe Schultage pro Schuljahr (Jokertage) nicht zur Schule schicken. Die Bedingungen und Modalitäten werden vom Staatsrat festgelegt.
 
 ###### Art. 22 Lehrpläne und Lehrmittel
 
