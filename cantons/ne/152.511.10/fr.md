@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219714/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/226015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-1er juillet 2022
+1er août 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -1165,26 +1165,20 @@ postobligatoire
 Art. 40b34) La classification des fonctions de l’enseignement postobligatoire est
 la suivante:
 Classes D2 – D1
-directrices et directeurs des lycées cantonaux
-directrice ou directeur général-e du Centre professionnel du littoral neuchâtelois,
-Neuchâtel
-directrice ou directeur général-e du Centre interrégional de formation des
-Montagnes neuchâteloises, La Chaux-de-Fonds
-directrice ou directeur du Centre professionnel des métiers du bâtiment,
-Colombier
+directrice et directeur des lycées cantonaux;
+directrice générale ou directeur général du Centre de formation professionnelle
+neuchâtelois.
 Classes D3 – D2
-directrice ou directeur des écoles du Centre professionnel du littoral
-neuchâtelois, Neuchâtel
-directrice ou directeur des écoles du Centre interrégional de formation des
-Montagnes neuchâteloises, La Chaux-de-Fonds
+directrice ou directeur des pôles de compétences et de formation du Centre de
+formation professionnelle neuchâtelois;
+directrice ou directeur du service informatique du secondaire 2.
 Classes D4 – D3
-directrice ou directeur adjoint-e des lycées cantonaux
-directrice ou directeur adjoint-e des écoles du Centre professionnel du littoral
-neuchâtelois, Neuchâtel
-directrice ou directeur adjoint-e des écoles du Centre interrégional de formation
-des Montagnes neuchâteloises, La Chaux-de-Fonds
-directrice ou directeur adjoint-e du Centre professionnel des métiers du
-bâtiment, Colombier.
+directrice adjointe ou directeur adjoint des lycées cantonaux;
+directrice adjointe ou directeur adjoint des pôles de compétences et de formation
+du Centre de formation professionnelle neuchâtelois;
+directrice adjointe ou directeur adjoint du service informatique du secondaire 2;
+codirectrice ou codirecteur des entités de l’enseignement de la culture générale
+et de l’éducation physique et sportive.
 
 2. de la scolarité
 obligatoire
@@ -1192,6 +1186,15 @@ obligatoire
 Art. 40c35) 1Les membres de direction de la scolarité obligatoire sont répartis
 dans deux fonctions:
 a) directrice ou directeur de centre;
+b) directrice ou directeur adjoint-e de centre.
+2
+
+La collocation des membres de direction de la scolarité obligatoire est définie
+comme suit:
+- directrice ou directeur de centre
+
+Classe S
+
 31)
 
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
@@ -1199,28 +1202,18 @@ Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1er j
 33) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
 par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013 et modifié
-par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du 1er juin 2022
+(FO 2022 N° 22) avec effet au 1er août 2022
 35) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
-par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 32)
 
 13
 
 152.511.10
-b) directrice ou directeur adjoint-e de centre.
-2
-
-La collocation des membres de direction de la scolarité obligatoire est définie
-comme suit:
-
-Cas spéciaux
-
-- directrice ou directeur de centre
-
-Classe S
-
 - directrice ou directeur adjoint-e
 de centre
+Cas spéciaux
 
 Classe P
 
@@ -1269,19 +1262,6 @@ fonctionnaires demeurent dans la même classe de traitement.
 Pour les membres du personnel enseignant, la transposition se fait selon la
 nouvelle grille salariale en tenant compte de la conversion entre les anciennes
 classes de traitement et les nouvelles.
-
-36)
-
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
-par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-37) Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-38) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
-39) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-40) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-
-14
-
-152.511.10
 3
 
 Les fonctionnaires et membres du personnel enseignant dont la décision
@@ -1289,6 +1269,19 @@ d’engagement mentionne un traitement forfaitaire voient leur traitement
 inchangé.
 Art. 41a41) 1Le traitement de base à 100%, sans allocations, sans rétribution
 complémentaire et sans réduction pour absence de titre sera pris comme
+36)
+
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
+par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+37) Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+38) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
+39) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+40) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+41) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+
+14
+
+152.511.10
 référence dans la nouvelle grille et ajusté à l’échelon correspondant à un
 traitement égal ou directement supérieur.
 1bis
@@ -1384,13 +1377,6 @@ En tous les cas, pour le personnel enseignant, le barème de l’article 25, ali
 2 doit être respecté.
 4ter
 
-41)
-
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-
-15
-
-152.511.10
 5
 
 Les fonctionnaires dont le traitement actuel excède le maximum de leur classe
@@ -1403,6 +1389,9 @@ certains échelons entreront en vigueur ultérieurement. Il s’agit des échelo
 E et F et de l’échelon 25 des classes G, H et I.
 6
 
+15
+
+152.511.10
 Titulaires d’un
 Master en
 éducation
@@ -1446,7 +1435,7 @@ et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
 42)
 
 Introduit par A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
-Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 44) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 45) RLN VIII 373
 46) FO 2004 N° 49
