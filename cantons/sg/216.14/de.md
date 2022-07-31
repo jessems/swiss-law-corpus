@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/190907/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 216.14
 
 Studienordnung der Pädagogischen Hochschule St.Gallen*
-vom 11. April 2008 (Stand 1. Juni 2020)
+vom 11. April 2008 (Stand 1. August 2022)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -71,10 +71,13 @@ Art. 2bis*
 
 b) zur Lehrperson der Berufsbildung
 
-Die PHSG bietet folgende Studiengänge zur Lehrperson der Berufsbildung an:
+Die PHSG kann folgende Studiengänge zur Lehrperson der Berufsbildung anbieten:*
 a) Studiengang zur Lehrperson für allgemeinbildenden Unterricht;
 b) Studiengang zur Lehrperson für berufskundlichen Unterricht;
-c) Studiengang zur Lehrperson an höheren Fachschulen.
+c)* Studiengang zur Lehrperson an höheren Fachschulen;
+d)* Studiengang für Berufsbildnerinnen und Berufsbildner in überbetrieblichen
+Kursen und Lehrwerkstätten im Hauptberuf;
+e)* Studiengang zur Lehrperson für Sportunterricht in der beruflichen Grundbildung.
 1
 
 Art. 2ter*
@@ -112,28 +115,27 @@ einen gleichwertigen Hochschulabschluss voraus.
 Art. 4
 1
 
-Aufnahmereglement
-
-Der Rat der Hochschule erlässt ein Aufnahmereglement.
-
-Das Aufnahmereglement regelt:
-a) das Aufnahmeverfahren an die Hochschule;
-b) zusätzliche Zulassungsvoraussetzungen für einzelne Studiengänge;
-c) den Wechsel des Studiengangs;
-2
-
 3
 4
 
 2
 
+Aufnahmereglement
+
+Der Rat der Hochschule erlässt ein Aufnahmereglement.
 Art. 23 GPHSG, sGS 216.0.
 Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale
 Maturität zum Studiengang Kindergarten- und Primarstufe der Pädagogischen Hochschule
 des Kantons St.Gallen vom 23. Oktober 2007, sGS 216.12.
 
 216.14
+Das Aufnahmereglement regelt:
+a) das Aufnahmeverfahren an die Hochschule;
+b) zusätzliche Zulassungsvoraussetzungen für einzelne Studiengänge;
+c) den Wechsel des Studiengangs;
 d) den Übertritt von einer anderen Hochschule in die PHSG.
+2
+
 2. Struktur*
 Art. 5*
 
@@ -181,13 +183,15 @@ b) 4,5 Jahre auf der Master-Stufe.
 1
 
 Art. 9*
+1
 
 Vorzeitige Beendigung des Studiums
 
-1
-
 Der Studiengang wird durch Abmeldung oder Ausschluss vorzeitig beendet.
 
+3
+
+216.14
 2
 
 Die Abmeldung erfolgt schriftlich.
@@ -196,9 +200,6 @@ Die Abmeldung erfolgt schriftlich.
 
 Die Gebühren für das laufende Semester bleiben geschuldet.
 
-3
-
-216.14
 3. Aufbau des Studien- und Prüfungssystems*
 Art. 10
 1
@@ -254,12 +255,12 @@ c) Formen;
 d) Zeitpunkt;
 e) Bewertung;
 f) Promotion;
-g) Rechtspflege.
 2
 
 4
 
 216.14
+g) Rechtspflege.
 Art. 14*
 
 Anrechnung bereits erbrachter Studienleis-tungen
@@ -313,6 +314,9 @@ a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
 b) die Bachelorarbeit angenommen ist.
 1
 
+5
+
+216.14
 Art. 18
 
 d) Masterabschluss Studiengänge Sekundarstufe I
@@ -320,13 +324,10 @@ d) Masterabschluss Studiengänge Sekundarstufe I
 Der Masterabschluss setzt voraus, dass:
 a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
 b) das Schlusspraktikum bestanden ist;
-1
-
-5
-
-216.14
 c)* …
 d) die Masterarbeit angenommen ist.
+1
+
 Art. 19
 
 e) Teildiplome
@@ -375,9 +376,6 @@ d) Module sowie weitere zu erbringende Leistungen mit den zugehörigen ECTSPunkt
 e) Prüfungen und Abschluss.
 2
 
-Das Aufnahmereglement nach Art. 4 dieses Erlasses wird sachgemäss angewendet, soweit das Ausbildungsreglement nach Abs. 1 dieser Bestimmung keine besonderen Regelungen enthält.
-3
-
 5
 
 6
@@ -386,6 +384,8 @@ Art. 46 des Bundesgesetzes über die Berufsbildung (SR 410.10; abgekürzt BBG) b
 bis 49 der eidg V über die Berufsbildung (SR 412.101; abgekürzt BBV).
 
 216.14
+Das Aufnahmereglement nach Art. 4 dieses Erlasses wird sachgemäss angewendet, soweit das Ausbildungsreglement nach Abs. 1 dieser Bestimmung keine besonderen Regelungen enthält.
+3
 
 IV. Akademische Titel*
 Art. 21*
@@ -500,6 +500,10 @@ Art. 1
 Art. 2
 Art. 2
 Art. 2bis
+Art. 2bis, Abs. 1
+Art. 2bis, Abs. 1, c)
+Art. 2bis, Abs. 1, d)
+Art. 2bis, Abs. 1, e)
 Art. 2ter
 Art. 2quater
 Gliederungstitel 2.
@@ -529,10 +533,6 @@ Art. 21
 Art. 21, Abs. 1
 Art. 21, Abs. 1
 Art. 21, Abs. 1, a)
-Art. 21, Abs. 1, a)
-Art. 21, Abs. 1, b)
-Art. 21, Abs. 1, b)
-Art. 22, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -540,6 +540,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -570,10 +574,6 @@ Artikeltitel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 43–113
@@ -582,6 +582,10 @@ nGS-Fundstelle
 45–87
 47–120
 47–120
+2022-003
+2022-003
+2022-003
+2022-003
 47–120
 47–120
 47–120
@@ -616,6 +620,10 @@ Erlassdatum
 29.04.2010
 14.06.2012
 14.06.2012
+09.12.2021
+09.12.2021
+09.12.2021
+09.12.2021
 14.06.2012
 14.06.2012
 14.06.2012
@@ -650,6 +658,10 @@ Vollzugsbeginn
 keine Angabe
 01.09.2012
 01.09.2012
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.09.2012
 01.09.2012
 01.09.2012
@@ -680,31 +692,23 @@ keine Angabe
 2019-066
 2020-062
 2019-066
-2020-062
-2019-066
-2020-062
-2020-062
 
 13.09.2019
 24.06.2020
 13.09.2019
-24.06.2020
-13.09.2019
-24.06.2020
-24.06.2020
 
 01.09.2019
 01.06.2020
 01.09.2019
-01.06.2020
-01.09.2019
-01.06.2020
-01.06.2020
 
 9
 
 216.14
 Bestimmung
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 1, b)
+Art. 21, Abs. 1, b)
+Art. 22, Abs. 1
 Art. 22, Abs. 2
 Art. 23, Abs. 1
 Art. 23, Abs. 1
@@ -721,12 +725,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+2020-062
+2019-066
+2020-062
+2020-062
 2020-062
 2019-066
 2020-062
@@ -741,6 +753,10 @@ Erlassdatum
 24.06.2020
 13.09.2019
 24.06.2020
+24.06.2020
+24.06.2020
+13.09.2019
+24.06.2020
 13.09.2019
 13.09.2019
 29.04.2010
@@ -749,6 +765,10 @@ Erlassdatum
 14.06.2012
 
 Vollzugsbeginn
+01.06.2020
+01.09.2019
+01.06.2020
+01.06.2020
 01.06.2020
 01.09.2019
 01.06.2020
@@ -786,10 +806,6 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 43–113
@@ -818,10 +834,6 @@ nGS-Fundstelle
 47–120
 47–120
 47–120
-47–120
-47–120
-2014-064
-2014-064
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -851,10 +863,6 @@ Erlassdatum
 14.06.2012
 14.06.2012
 14.06.2012
-14.06.2012
-14.06.2012
-18.06.2014
-18.06.2014
 
 10
 
@@ -885,10 +893,6 @@ keine Angabe
 01.09.2012
 01.09.2012
 01.09.2012
-01.09.2012
-01.09.2012
-01.09.2014
-01.09.2014
 
 Bestimmung
 Erlass
@@ -917,13 +921,13 @@ Art. 20ter
 Gliederungstitel 4.
 Art. 21
 Art. 23bis
-Gliederungstitel 5.
-Art. 24
-Art. 13, Abs. 1
-Art. 16, Abs. 1, b)
 
 216.14
 Erlassdatum
+14.06.2012
+14.06.2012
+18.06.2014
+18.06.2014
 18.06.2014
 01.07.2016
 01.07.2016
@@ -931,6 +935,10 @@ Erlassdatum
 13.09.2019
 
 Vollzugsbeginn
+01.09.2012
+01.09.2012
+01.09.2014
+01.09.2014
 01.09.2014
 01.08.2016
 01.08.2016
@@ -938,6 +946,10 @@ Vollzugsbeginn
 01.09.2019
 
 Bestimmung
+Gliederungstitel 5.
+Art. 24
+Art. 13, Abs. 1
+Art. 16, Abs. 1, b)
 Art. 18, Abs. 1, c)
 Art. 7, Abs. 1
 Art. 7, Abs. 2
@@ -957,6 +969,10 @@ Art. 21
 24.06.2020
 24.06.2020
 24.06.2020
+09.12.2021
+09.12.2021
+09.12.2021
+09.12.2021
 
 01.09.2019
 01.09.2019
@@ -971,6 +987,10 @@ Art. 21
 01.06.2020
 01.06.2020
 01.06.2020
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Art. 21, Abs. 1
 Art. 21, Abs. 1, a)
@@ -985,8 +1005,16 @@ Art. 21, Abs. 1, b)
 Art. 22, Abs. 1
 Art. 22, Abs. 2
 Art. 23, Abs. 1
+Art. 2bis, Abs. 1
+Art. 2bis, Abs. 1, c)
+Art. 2bis, Abs. 1, d)
+Art. 2bis, Abs. 1, e)
 
 Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -1005,8 +1033,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
+47–120
+47–120
+2014-064
+2014-064
 2014-064
 2016-087
 2016-087
@@ -1025,5 +1061,9 @@ nGS-Fundstelle
 2020-062
 2020-062
 2020-062
+2022-003
+2022-003
+2022-003
+2022-003
 
 11
