@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219636/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2022 jusqu'au 31.07.2022 (Actuelle)
-Document généré le : 12.07.2022
+Entrée en vigueur dès le 01.08.2022 (Actuelle)
+Document généré le : 28.09.2022
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -1359,15 +1359,15 @@ o.
 
 thanatopracteur Fr. 600.1.
 
-thanatopracteur à titre provisoire Fr. 300.-
-
 p.
+
+thanatopracteur à titre provisoire Fr. 300.-
 
 thérapeute de la psychomotricité Fr. 500.-
 
 Art.4e
 
-Autres autorisations 40, 43
+Autres autorisations 40, 43, 44
 
 1 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 
@@ -1400,26 +1400,23 @@ désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 20
 
 g.
 
-décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les médecins
-soumis à la clause du besoin:
+décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les médecins Fr.
+450.1.
 
-40
-43
-
-1.
-
-1er examen: Fr. 300.-
-
-2.
-
-lors de l'octroi définitif: Fr 450.-
+...
 
 Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
+44 Modifié par le règlement du 21.09.2022 entré en vigueur le 02.05.2022
+40
+43
 
 15
 
+2.
 h.
+
+...
 
 décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les autres
 professionnels de la santé Fr. 450.[J] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
@@ -1717,9 +1714,9 @@ Art. 5
 
 Département de l'économie et du sport 33
 
-4, 14, 21, 33
+4, 14, 21, 33, 41
 
-1 Le Département de l'économie perçoit les émoluments suivants :
+1 Le Département en charge de l'économie perçoit les émoluments suivants :
 
 1.
 
@@ -1780,6 +1777,7 @@ Modifié par le règlement du 29.10.2014 entré en vigueur le 01.11.2014
 Modifié par le règlement du 10.09.2003 entré en vigueur le 01.11.2003
 14 Modifié par le règlement du 28.09.2005 entré en vigueur le 01.11.2005
 21 Modifié par le règlement du 05.07.2006 entré en vigueur le 01.07.2006
+41 Modifié par le règlement du 18.05.2022 entré en vigueur le 01.08.2022
 33
 4
 
@@ -1863,7 +1861,7 @@ Autorisation pour un médecin-vétérinaire de se faire remplacer : Fr. 35.-
 
 27.
 
-Législation de certificats vétérinaires ou d'autres pièces : Fr. 25.le premier certificat vétérinaire ou la première pièce : Fr. 40.les certificats vétérinaires suivants ou les pièces suivantes : Fr. 5.-
+Certificat vétérinaire TRACES : Fr. 154.- à Fr. 231.Certificat vétérinaire (Hors TRACES) : Fr. 55.- à Fr. 135.Pièces complémentaires au certificat : Fr. 5.-
 
 28.
 
@@ -1880,7 +1878,7 @@ animaux ou de contrôles vétérinaires officiels : Fr. 50.- à Fr. 150.-
 
 31.
 
-Autorisation pour mise de bétail : Fr. 50.-
+...
 
 20
 
@@ -1912,9 +1910,6 @@ Autorisation pour manifestation avec des animaux (concours cynologiques, etc.) :
 Contrôle d'importation d'animaux vivants : Fr. 60.- à Fr. 200.-
 
 37.
-
-38.
-
 a.
 
 Expertise des plans de construction ou de rénovation d'un abattoir : Fr. 200.- à Fr. 600.-
@@ -1927,9 +1922,67 @@ c.
 
 Contrôle des conditions d'exploitation d'un abattoir, en cas de non- conformité : Fr. 250.-
 
+38.
+
 Envoi particulier de documentation : Fr. 20.- à Fr. 50.-
 
 39.
+
+Expérimentation animale
+1.
+
+2.
+
+3.
+
+Autorisation de pratiquer des expériences sur animaux (art. 139ss OPAn )
+a.
+
+Nouvelle demande ou renouvellement d'autorisation (degré de gravité 0) : Fr. 350.- à Fr.
+750.-
+
+b.
+
+Nouvelle demande ou renouvellement d'autorisation (degré de gravité 1-3) : Fr. 500.- à Fr.
+1000.-
+
+c.
+
+Demande d'autorisation complémentaire : Fr. 100.- à Fr. 650.-
+
+d.
+
+Supplément pour demande intercantonale : Fr. 50.- à Fr. 300.-
+
+e.
+
+Supplément pour le traitement du dossier en mode délégué dans animex-ch : Fr. 50.- à
+Fr. 150.-
+
+Autorisation d'exploiter une animalerie (art. 122 et 142 OPAn)
+a.
+
+Nouvelle demande ou renouvellement d'autorisation : Fr. 500.- à Fr. 1000.-
+
+b.
+
+Demande d'autorisation complémentaire : Fr. 100.- à Fr. 550.-
+
+c.
+
+Demande de création d'animaux génétiquement modifiés : Fr. 50.- à Fr. 500.-
+
+Décision quant à l'admissibilité des lignées ou souches présentant un phénotype invalidant
+(art. 127 OPAn) : Fr. 50.- à Fr. 500.-
+
+21
+
+4.
+
+Accréditation des directeurs d'expériences et d'animaleries, des expérimentateurs et des
+personnes assumant la garde d'animaux d'expérience (art. 115, 116 et 129 OPAn) : Fr. 80.- à Fr.
+200.-
+
 a.
 
 Autorisation d'expériences sur animaux vivants (durée maximum 3 ans) : Fr. 150.- à Fr. 500.-
@@ -1970,8 +2023,6 @@ ci-dessus peut être prélevé lorsque le service compétent se heurte à des di
 
 d'insolvabilité (RS 837.0)
 
-21
-
 Chapitre VI
 Art. 6
 
@@ -2007,6 +2058,16 @@ Convention avec mention de précarité de construction : Fr. 200.-
 5.
 
 Idem, formule remise aux communes : Fr. 100.-
+
+Modifié par le règlement du 10.08.2005 entré en vigueur le 01.09.2005
+Modifié par le règlement du 30.11.2005 entré en vigueur le 01.01.2006
+20 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
+28 Modifié par le règlement du 16.06.2010 entré en vigueur le 25.06.2010
+30 Modifié par le règlement du 16.03.2011 entré en vigueur le 01.04.2011
+12
+17
+
+22
 
 6.
 
@@ -2055,16 +2116,6 @@ b.
 
 du bord de chaussée à 1,50 m par m² et par semaine : Fr. 6.-
 
-Modifié par le règlement du 10.08.2005 entré en vigueur le 01.09.2005
-Modifié par le règlement du 30.11.2005 entré en vigueur le 01.01.2006
-20 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
-28 Modifié par le règlement du 16.06.2010 entré en vigueur le 25.06.2010
-30 Modifié par le règlement du 16.03.2011 entré en vigueur le 01.04.2011
-12
-17
-
-22
-
 c.
 
 dès 1,50 m du bord de la chaussée par m² et par semaine : Fr. 2.-
@@ -2104,6 +2155,10 @@ b.
 
 Procédés temporaires : Fr. 20.- par m² pour 6 mois
 
+16.
+
+23
+
 a.
 
 examen des plans d'enquête, contrôle des installations existantes et nouvelles : minimum Fr.
@@ -2112,8 +2167,6 @@ examen des plans d'enquête, contrôle des installations existantes et nouvelles
 b.
 
 octroi du permis pour la révision et l'adaptation des réservoirs et conduites : minimum Fr. 150.maximum Fr. 2500.-
-
-16.
 
 17.
 
@@ -2146,18 +2199,6 @@ Département des finances et des relations extérieures 35
 3, 7, 11, 25, 26, 35
 
 1 Le Département des finances perçoit les émoluments suivants :
-
-Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
-Modifié par le règlement du 05.02.2003 entré en vigueur le 01.03.2003
-7
-Modifié par le règlement du 23.06.2004 entré en vigueur le 01.07.2004
-11 Modifié par le règlement du 22.06.2005 entré en vigueur le 01.07.2005
-25 Modifié par le règlement du 20.12.2006 entré en vigueur le 01.03.2007
-26 Modifié par le règlement du 05.11.2008 entré en vigueur le 01.01.2009
-35
-3
-
-23
 
 1.
 
@@ -2194,6 +2235,18 @@ Décision sur recours en matière de Registre foncier : Fr. 90.- à Fr. 900.-
 
 [M] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
+Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 05.02.2003 entré en vigueur le 01.03.2003
+7
+Modifié par le règlement du 23.06.2004 entré en vigueur le 01.07.2004
+11 Modifié par le règlement du 22.06.2005 entré en vigueur le 01.07.2005
+25 Modifié par le règlement du 20.12.2006 entré en vigueur le 01.03.2007
+26 Modifié par le règlement du 05.11.2008 entré en vigueur le 01.01.2009
+35
+3
+
+24
+
 Chapitre VIII
 
 Dispositions en matière de contentieux administratif
@@ -2224,13 +2277,6 @@ démolition, la reconstruction, l'agrandissement, la transformation ou le change
 bâtiment, d'un terrain, d'une installation ou d'un équipement : Fr. 120.- à Fr.10'000.- (selon le temps
 consacré et la complexité du dossier).
 2 ...
-
-15
-
-Modifié par le règlement du 09.11.2005 entré en vigueur le 01.12.2005
-
-24
-
 3 ...
 4 Frais de gestion du dossier et de publication par la Centrale des autorisations en matière
 
@@ -2245,6 +2291,12 @@ Art. 11
 prévue dans le présent règlement, un émolument de Fr. 20.- à Fr. 1860.-.
 
 2 Sont en outre réservés les différents émoluments prévus dans les lois et arrêtés spéciaux.
+
+15
+
+Modifié par le règlement du 09.11.2005 entré en vigueur le 01.12.2005
+
+25
 
 Art. 11a
 
@@ -2282,12 +2334,6 @@ Art. 14
 
 émoluments, frais spéciaux et débours, qui peuvent être perçus en application du présent règlement.
 
-20
-
-Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
-
-25
-
 Art. 15
 
 35
@@ -2307,6 +2353,14 @@ Art. 16
 
 règlement peut être accordée dans les cas d'indigence dûment constatés.
 
+20
+35
+
+Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
+Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
+
+26
+
 Art. 17
 1 Le règlement du 22 novembre 1991 fixant les émoluments en matière administrative est abrogé.
 
@@ -2315,8 +2369,4 @@ Art. 18
 
 2001.
 
-35
-
-Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
-
-26
+27
