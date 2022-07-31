@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.300"
 title: "Verordnung über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207782/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/244907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33562"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Bereitstellung von Praktikums- und
 Ausbildungsplätzen für nichtuniversitäre
 Gesundheitsberufe
-vom 16.06.2021 (Stand 01.08.2021)
+vom 16.06.2021 (Stand 01.08.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -46,8 +46,7 @@ b)
 c)
 d)
 
-Assistent/in Gesundheit und Soziales (AGS) – Eidgenössisches
-Berufsattest (EBA);
+Assistent/in Gesundheit und Soziales (AGS) – Eidgenössisches Berufsattest (EBA);
 Fachfrau/Fachmann Gesundheit (FaGe) – Eidgenössisches Fähigkeitszeugnis (EFZ);
 Pflegefachfrau/Pflegefachmann – Höhere Fachschule (HF);
 Pflegefachfrau/Pflegefachmann – Fachhochschule (Bachelor FH);
@@ -93,7 +92,9 @@ Art. 4
 
 Zuständige Behörden
 
-Das für das Gesundheitswesen und das für das Bildungswesen zuständige Departement arbeiten gemeinsam an der Umsetzung des Gesetzes gemäss den Bestimmungen der vorliegenden Verordnung.
+Das für das Gesundheitswesen und das für das Bildungswesen zuständige
+Departement arbeiten gemeinsam an der Umsetzung des Gesetzes gemäss
+den Bestimmungen der vorliegenden Verordnung.
 1
 
 2 Teilnahme an Aus- und Weiterbildung und Organisation
@@ -101,8 +102,7 @@ Art. 5
 
 Ausbildungspotenzial
 
-Das für das Gesundheitswesen zuständige Departement ermittelt das
-Ausbildungspotential gesamthaft für die in Artikel 3 definierten Institutionen.
+Das für das Gesundheitswesen zuständige Departement ermittelt das Ausbildungspotential gesamthaft für die in Artikel 3 definierten Institutionen.
 1
 
 Die Dienststelle für Gesundheitswesen legt die Anzahl Praktikums- und
@@ -163,30 +163,37 @@ FaGe, FaBe und AGS fest. Die Finanzierung erfolgt durch die Institutionen,
 welche die Lernenden betreuen.
 2
 
-Die Dienststelle für Gesundheitswesen gibt für die Entschädigung von
-Studierenden der Bildungsgänge Transportsanitäter/in und Rettungssanitäter/in HF Empfehlungen ab. Die Finanzierung erfolgt durch die Institutionen,
-welche die Praktikanten betreuen.
+Die Dienststelle für Gesundheitswesen gibt für die Entschädigung von Studierenden der Bildungsgänge Transportsanitäter/in und Rettungssanitäter/in
+HF Empfehlungen ab. Die Finanzierung erfolgt durch die Institutionen, welche die Praktikanten betreuen.
 3
 
 3
 
 811.300
+Art. 9 *
+
+Entschädigung für Studierende der Ausbildung Pflege HF
+
+Die Dienststelle für Hochschulwesen gibt in Zusammenarbeit mit den
+betroffenen Institutionen Empfehlungen zur Entschädigungen der Studierenden der Ausbildung Pflege HF ab. Die Finanzierung erfolgt durch die Institutionen, welche die Studierenden betreuen.
+1
+
 Art. 10
 
 Abgeltung der Institutionen
 
-Die Dienststelle für Hochschulwesen legt die Abgeltung der Institutionen
-für die Betreuung der Praktikanten Bachelor HES-SO Pflege und Bachelor
+Die Dienststelle für Hochschulwesen legt die Abgeltung der Institutionen für
+die Betreuung der Praktikanten Bachelor HES-SO Pflege und Bachelor
 HES-SO Physiotherapie und Ausbildung Pflege HF unter Anwendung der
 geltenden interkantonalen Vereinbarungen und in Zusammenarbeit mit den
-Ausbildungsstätten fest. Sie gewährleistet die Finanzierung inklusive für
-den Lernbereich HF Training und Transfer (LTT).
+Ausbildungsstätten fest. Sie gewährleistet die Finanzierung inklusive für den
+Lernbereich HF Training und Transfer (LTT).
 1
 
 Die Dienststelle für Gesundheitswesen legt die Abgeltung der Institutionen
 für die Betreuung der Praktikanten und Lernenden der FaGe, FaBe, AGS,
-Transportsanitäter/in und Rettungssanitäter/in HF fest. Sie gewährleistet
-die Finanzierung.
+Transportsanitäter/in und Rettungssanitäter/in HF fest. Sie gewährleistet die
+Finanzierung.
 2
 
 Art. 11
@@ -215,18 +222,18 @@ verwendet, die in Artikel 12 des Gesetzes vorgesehen ist. Sie werden proportiona
 gemäss Artikel 7 Absatz 1 des Gesetzes zugewiesen wird, auf die betroffenen Berufe aufgeteilt.
 3
 
+4
+
+811.300
 4 Sanktionen
 Art. 12
 
 Sanktionen
 
-Das für das Gesundheitswesen zuständige Departement ist ermächtigt,
-die in Artikel 15 des Gesetzes vorgesehen Sanktionen auszusprechen.
+Das für das Gesundheitswesen zuständige Departement ist ermächtigt, die
+in Artikel 15 des Gesetzes vorgesehen Sanktionen auszusprechen.
 1
 
-4
-
-811.300
 5 Übergangsbestimmungen
 Art. 13
 
@@ -250,19 +257,24 @@ akademischen Jahres 2022/2023 umgesetzt werden.
 Änderungstabelle - Nach Beschluss
 Beschluss
 16.06.2021
+16.06.2021
 
 6
 
 Inkrafttreten
 01.08.2021
+01.08.2022
 
 Element
 Erlass
+Art. 9
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
+RO/AGS 2021-080
 RO/AGS 2021-080
 
 811.300
@@ -270,17 +282,22 @@ RO/AGS 2021-080
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9
 
 Beschluss
+16.06.2021
 16.06.2021
 
 Inkrafttreten
 01.08.2021
+01.08.2022
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
+RO/AGS 2021-080
 RO/AGS 2021-080
 
 7
