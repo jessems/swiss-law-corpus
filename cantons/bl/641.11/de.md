@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207886/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/232623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 für den Kindergarten und die Primarschule
-Vom 13. Mai 2003 (Stand 1. August 2021)
-
+Vom 13. Mai 2003 (Stand 1. August 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -110,11 +109,11 @@ GS 34.0947
 
 641.11
 
-8
-
 Die Schulen organisieren die wöchentliche Unterrichtszeit von Montagmorgen
 bis und mit Freitagnachmittag. Am Mittwochnachmittag findet in der Regel kein
 Unterricht statt. *
+8
+
 § 6
 Haus- und Absenzenordnung
 1
@@ -194,7 +193,7 @@ ein entsprechendes Gesuch an den Gemeinderat der Wohnortgemeinde. *
 Der Gemeinderat bewilligt das Gesuch, den Kindergarten in der Tagesaufenthaltsgemeinde zu besuchen, sofern: *
 a. * in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des
 Gesetzes über die familienergänzende Kinderbetreuung vom
-21. Mai 20151) zur Verfügung steht,
+21. Mai 20152) zur Verfügung steht,
 *
 b.
 das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
@@ -204,7 +203,7 @@ d. * die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erford
 3
 Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
 Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
-1) SGS 852
+2) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -213,7 +212,6 @@ GS 34.0947
 641.11
 
 5
-4
 
 Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d
 ab. *
@@ -228,6 +226,8 @@ der Schulleitung ihrer Wohnortgemeinde ab. *
 Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
 entrichtet, darf 80 % des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch
 des Kindergartens erhoben wird. *
+4
+
 § 10a * Besuch der Spitalschule
 1
 Kinder, die sich länger als 5 Werktage im Universitätskinderspital beider Basel bzw. länger als 3 Werktage in der Universitären Psychiatrischen Klinik Basel aufhalten, besuchen in der Regel die interne Schule, sofern ihr Gesundheitszustand einen Schulbesuch zulässt.
@@ -273,10 +273,11 @@ GS 34.0947
 641.11
 
 6
-3
 
 Erziehungsberechtigte, deren Kinder eine Privatschule besuchen, richten eine
 entsprechende Mitteilung an die Schulleitung.
+3
+
 § 13 *
 Verzögerter Übertritt in die Primarschule
 1
@@ -305,7 +306,7 @@ ein entsprechendes Gesuch an den Gemeinderat der Wohnortgemeinde. *
 Der Gemeinderat bewilligt das Gesuch, die Primarschule in der Tagesaufenthaltsgemeinde zu besuchen, sofern: *
 a. * in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des
 Gesetzes über die familienergänzende Kinderbetreuung vom
-21. Mai 20151) zur Verfügung steht,
+21. Mai 20153) zur Verfügung steht,
 *
 b.
 das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
@@ -319,7 +320,7 @@ die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
 3
 Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
 Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
-1) SGS 852
+3) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -328,8 +329,6 @@ GS 34.0947
 7
 
 641.11
-
-4
 
 Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d
 ab. *
@@ -344,6 +343,8 @@ der Schulleitung ihrer Wohnortgemeinde ab. *
 Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
 entrichtet, darf 80 % des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch
 der Primarschule erhoben wird. *
+4
+
 § 16a * Besuch der Spitalschule
 1
 Kinder, die sich länger als 5 Werktage im Universitätskinderspital beider Basel bzw. länger als 3 Werktage in der Universitären Psychiatrischen Klinik Basel aufhalten, besuchen in der Regel die interne Schule, sofern ihr Gesundheitszustand einen Schulbesuch zulässt.
@@ -378,7 +379,6 @@ In Einwohnergemeinden mit mehreren Kindergärten oder Primarschulhäusern
 gilt in der Regel das Quartier als Einzugsgebiet.
 2
 Bei der Bildung von Kleinklassen gilt die ganze Gemeinde als Einzugsgebiet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -452,9 +452,9 @@ eine Pensenreduktion vorzunehmen.
 § 24
 Kurs-, Abteilungs- und Klassengrössen
 1
-Im Textilen und Technischen Gestalten sowie im Musikalischen Grundkurs
-beträgt die Mindestzahl 6 und die Höchstzahl 13 Schülerinnen und Schüler pro
-Kurs oder Abteilung. *
+Im Textilen und Technischen Gestalten, im Musikalischen Grundkurs sowie in
+Medien und Informatik ab der 5. Klasse beträgt die Mindestzahl 6 und die
+Höchstzahl 13 Schülerinnen und Schüler pro Kurs oder Abteilung. *
 2
 Sinkt die Klassengrösse bei einstufigen Klassen auf 13 Schülerinnen und
 Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
@@ -551,9 +551,9 @@ auf bis 28 Lektionen.
 
 GS 34.0947
 
-641.11
-
 11
+
+641.11
 
 § 31 *
 Lektionendeputat *
@@ -585,12 +585,14 @@ a.
 b.
 3. und 4. Klasse
 36 Lektionen;
-c.
-5. Klasse
-35 Lektionen;
-d.
-6. Klasse
-34 Lektionen.
+c. * 5. Klasse
+36 Lektionen;
+d. * 6. Klasse
+34 Lektionen;
+d.(2) bei Halbklassen für Medien und Informatik auf Antrag des
+Schulrats an den Gemeinderat und Kostengutsprache durch
+diesen
+35 Lektionen.
 2
 Für mehrstufige Primar- und Kleinklassen gilt die Lektionenzahl der beteiligten Klassenstufe mit dem höchsten Lektionendeputat.
 3
@@ -616,13 +618,6 @@ Falls der kirchliche Religionsunterricht ausserhalb des regulären Stundenplans 
 a.
 mehrstufige Klassen mit 1 Fremdsprache
 1 Lektion;
-b.
-mehrstufige Klassen mit 2 Fremdsprachen
-2 Lektionen.
-§ 33 *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -630,6 +625,26 @@ GS 34.0947
 641.11
 
 12
+b.
+
+mehrstufige Klassen mit 2 Fremdsprachen
+
+2 Lektionen.
+
+§ 32b *
+
+Ressourcierung dringlicher Massnahmen bei erschwerter Klassensituation (SOS-Lektionen)
+1
+Zur Sicherung des Bildungserfolgs bei erschwerten Klassensituationen stehen den Schulleitungen für dringliche, zeitlich befristete Massnahmen insgesamt maximal 1/8 Lektionen pro Klasse zur Verfügung («SOS-Lektionen»).
+2
+Die Schulleitung entscheidet über die Massnahmen im Rahmen der Vorgaben des Schulprogramms. Sie informiert den Schulrat und den Gemeinderat.
+3
+Die Schulleitung berichtet dem Schulrat und dem Amt für Volksschulen per
+Ende Schuljahr über den Einsatz von SOS-Lektionen.
+§ 33 *
+
+…
+
 § 34 *
 
 …
@@ -666,6 +681,13 @@ GS 34.0947
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+13
 § 42 *
 
 …
@@ -686,14 +708,6 @@ GS 34.0947
 § 46 *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-13
-
-641.11
 
 § 47
 Kurse zur Vermittlung heimatlicher Sprache und Kultur
@@ -726,25 +740,6 @@ die Organisation der Schule;
 c.
 die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
 Erziehungsberechtigten, den Behörden und anderen Schulen;
-d.
-die Form der Mitsprache der Schülerinnen und Schüler;
-e.
-die Massnahmen bezüglich Prävention und Gesundheitsförderung;
-f.
-die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
-g.
-die Bereiche und die Durchführung der internen Evaluation;
-h.
-die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
-i.
-das Vorgehen in Konfliktfällen;
-j.
-den Einsatz der finanziellen Mittel;
-k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter;
-l. * das Medienkonzept unter Vorbehalt der Budgetgenehmigung der
-Gemeinde.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -752,6 +747,29 @@ GS 34.0947
 14
 
 641.11
+
+d.
+e.
+f.
+
+die Form der Mitsprache der Schülerinnen und Schüler;
+die Massnahmen bezüglich Prävention und Gesundheitsförderung;
+die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
+die Bereiche und die Durchführung der internen Evaluation;
+die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
+das Vorgehen in Konfliktfällen;
+den Einsatz der finanziellen Mittel;
+die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+und der Gleichstellung der Geschlechter;
+das Medienkonzept unter Vorbehalt der Budgetgenehmigung der
+Gemeinde.
+
+g.
+h.
+i.
+j.
+k. *
+l. *
 
 7.2 Interne Evaluation
 § 49
@@ -782,6 +800,15 @@ durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent 
 4
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+15
+
+641.11
+
 7.3 Externe Evaluation
 § 52
 Zielsetzung
@@ -799,15 +826,6 @@ Schule;
 d.
 die Beschaffung von Steuerungswissen für die Weiterentwicklung des
 kantonalen Bildungssystems.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-15
-
-641.11
-
 § 53
 Inhalt
 1
@@ -836,10 +854,19 @@ Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationst
 3
 Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
 externen Evaluation fest.
-4
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+16
+
+641.11
+
 Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine
 Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
 enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
+4
 
 8 Schulbeteiligte
 8.1 Schülerinnen und Schüler
@@ -853,16 +880,7 @@ Für die Bewilligung von Beurlaubungen sind zuständig:
 a.
 bis zu 1 Tag
 die Klassenlehrerin oder der Klassenlehrer;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-16
-
-641.11
-
 b.
-
 ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von
 Wochenenden oder Ferien
 die Schulleitung;
@@ -888,6 +906,14 @@ Elternabende
 1
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+17
+
+641.11
+
 § 59
 Informationspflicht
 1
@@ -900,21 +926,12 @@ Zusammensetzung des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
 2
 Religionslehrerinnen und -lehrer sowie Lehrbeauftragte, welche Kurse in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-17
-
-641.11
-
 § 61
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a.
-Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung.
+Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
 b.
 Er arbeitet unter der Federführung der Schulleitung das Schulprogramm
 und schulinterne Erlasse aus.
@@ -939,6 +956,14 @@ den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden
 e.
 die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+18
+
+641.11
+
 9 Leitung und Aufsicht
 9.1 Schulleitung
 § 63
@@ -962,16 +987,7 @@ zusammen.
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
 nicht unterrichtenden Schulpersonal in personellen, organisatorischen und
 administrativen Fragen weisungsbefugt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-18
-
-641.11
-
 3
-
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 § 64
 Organisation, Zusammensetzung, Konstituierung
@@ -994,7 +1010,7 @@ a.
 Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
 zu.
 b.
-Sie genehmigt die Stundenpläne,
+Sie genehmigt die Stundenpläne.
 c.
 Sie besucht die Lehrerinnen und Lehrer im Unterricht.
 d.
@@ -1002,27 +1018,6 @@ Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
 die Personalakten.
 e.
 Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
-f.
-Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
-Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
-g.
-Sie führt im Auftrag des Schulrates die interne Evaluation der Schule
-durch.
-h.
-Sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um.
-i.
-Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
-Mentoren bei.
-ibis. * Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
-j.
-Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
-k.
-Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
-in Schulfragen.
-l.
-Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
-von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -1031,9 +1026,29 @@ GS 34.0947
 
 641.11
 
-m.
+f.
 
-Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
+Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
+Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
+g.
+Sie führt im Auftrag des Schulrats die interne Evaluation der Schule
+durch.
+h.
+Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Evaluation um.
+i.
+Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
+Mentoren bei.
+bis *
+i . Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
+j.
+Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
+k.
+Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
+in Schulfragen.
+l.
+Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
+von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
+m. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
 und Anlässen beurlauben.
 n.
 Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
@@ -1058,7 +1073,15 @@ Schulleitungskonferenz
 Die Schulleitungen der Primarstufe sowie die Schulleitungen der Sonderschuleinrichtungen bilden eine Schulleitungskonferenz.
 2
 Die Schulleitungen der Sonderschulen und Einrichtungen der Sonderschulung geniessen ein permanentes Gastrecht.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+20
+
+641.11
+
 Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben:
 a.
 Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
@@ -1080,15 +1103,8 @@ der operativen Unsetzung des Bildungsauftrags.
 b.
 Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
 c.
-Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-20
-
-641.11
+Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zulasten des Kantons zu.
+3
 
 9.2 Schulrat
 § 67
@@ -1110,11 +1126,19 @@ möglich.
 § 69
 Unterrichtsbesuche
 1
-Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer
-Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
+Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 2
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+21
+
+641.11
+
 9.3 Amt für Volksschulen
 § 70
 Aufgaben
@@ -1131,26 +1155,17 @@ c.
 die Bewilligung und Beaufsichtigung der Privatschulen und der privaten
 Schulung auf der Primarstufe;
 d.
-die Beurteilung der Schulleitungen im Unterricht zu Handen des Schulrats;
+die Beurteilung der Schulleitungen im Unterricht zuhanden des Schulrats;
 e.
 das Führen von jährlichen Betriebsgesprächen mit den Schulleitungen;
 f.
 die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals;
 g.
-die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
+die Antragsstellung zu Lehrmitteln und Lehrplänen zuhanden des Bildungsrats;
 h.
 die Koordination der Inhalte der Schulfächer, der fachübergreifenden
 Themen und der überfachlichen Kompetenzen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-21
-
-641.11
-
 i.
-
 die Koordination der kantonalen Leistungstests (Checks) und die Durchführung der Übertrittsprüfung;
 j.
 die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von Schülerinnen und Schülern, insbesondere TimeOut;
@@ -1162,12 +1177,22 @@ m. die Kontrolle der Einhaltung von den kantonalen Regelungen;
 n.
 den Erlass von Reglementen für die Schulen nach Rücksprache mit dem
 Schulträger;
-o. * …
+*
+o.
+…
 p.
 die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung alle 2 Jahre.
 3
 Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
 das Amt für Volksschulen nach Rücksprache mit dem Schulträger. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+22
+
+641.11
 
 10 Disziplinarwesen
 § 71 *
@@ -1186,26 +1211,14 @@ e.
 Aussprache mit den Erziehungsberechtigten;
 f.
 schriftlicher Verweis zuhanden der Erziehungsberechtigten;
-*
-g.
-...
+g. * ...
 h.
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 i.
 Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines
 Schülers.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-22
-
-641.11
-
 2
-
 Eingezogene Gegenstände sind nach dem Ende des Vormittagsunterrichts,
 spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder
 dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
@@ -1224,7 +1237,16 @@ Versetzung in eine andere Klasse;
 d. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
 Wochen für Schülerinnen und Schüler der Primarschule mit gleichzeitiger
 Information der Kindes- und Erwachsenenschutzbehörde.
-§ 72a * Massnahmen des Schulrates
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+23
+
+641.11
+
+§ 72a * Massnahmen des Schulrats
 1
 Der Schulrat kann auf Antrag der Schulleitung für Schülerinnen und Schüler
 der Primarschule einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Dabei gilt:
@@ -1250,14 +1272,6 @@ Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieher
 2
 Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-23
-
 § 72c * Rechtliches Gehör
 1
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 71 Abs. 1 Bst. d–h, § 72 und § 72a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
@@ -1271,22 +1285,35 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Verordnung vom 22. Februar 20001) über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
+Verordnung vom 22. Februar 20004) über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
+4) GS 33.1153
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+24
+
+641.11
+
 b.
-Schulordnung vom 4. Dezember 19842) für die Volksschulen und IVSonderschulen;
-c.
-Reglement vom 14. März 2000 3) über die Bildung von Klassen, Kursen
+
+Schulordnung vom 4. Dezember 19845) für die Volksschulen und IVSonderschulen;
+Reglement vom 14. März 2000 6) über die Bildung von Klassen, Kursen
 und Abteilungen an den Volksschulen (Klassenbildungsreglement);
+Verordnung vom 3. Juli 19737) über die Behandlung von Sprachgebrechen;
+Reglement vom 6. Januar 19398) betreffend die Lehrvikariate;
+Regierungsratverordnung vom 8. Mai 19849) über die Pflichten und Rechte der Kindergarteninspektorin.
+
+c.
 d.
-Verordnung vom 3. Juli 19734) über die Behandlung von Sprachgebrechen;
 e.
-Reglement vom 6. Januar 19395) betreffend die Lehrvikariate;
 f.
-Regierungsratverordnung vom 8. Mai 19846) über die Pflichten und Rechte der Kindergarteninspektorin.
+
 § 73a * Übergangsbestimmung zur Änderung vom 16. August 2011
 1
 Für das Schuljahr 2011/2012 gelten die §§ 8, 9, 13 und 31 in der Fassung
-vom 13. Mai 20037), § 30 in der Fassung vom 10. Januar 20068).
+vom 13. Mai 200310), § 30 in der Fassung vom 10. Januar 200611).
 § 73b * Übergangsbestimmungen zur Änderung vom 25. Oktober 2011
 1
 An Primarschulen (inkl. Kleinklassen) mit umfassenden Blockzeiten beträgt
@@ -1298,34 +1325,7 @@ im Schuljahr 2012/13 in der 4. und 5. Klasse
 b.
 im Schuljahr 2013/14 in der 5. Klasse
 26–27 Lektionen.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-GS 33.1153
-GS 28.776
-GS 33.1187
-GS 25.157
-GS 18.281
-GS 28.547
-GS 34.947
-GS 35.857
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-24
-
-641.11
-
 2
-
 An Primarschulen (inkl. Kleinklassen) ohne umfassende Blockzeiten beträgt
 die
 wöchentliche Unterrichtszeit ohne Religionsunterricht:
@@ -1347,6 +1347,14 @@ im Schuljahr 2013/14 für die 5. Klasse
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
+
+5) GS 28.776
+6) GS 33.1187
+7) GS 25.157
+8) GS 18.281
+9) GS 28.547
+10) GS 34.947
+11) GS 35.857
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3275,6 +3283,46 @@ aufgehoben
 
 GS 2021.058
 
+07.12.2021
+
+01.08.2022
+
+§ 24 Abs. 1
+
+geändert
+
+GS 2021.110
+
+07.12.2021
+
+01.08.2022
+
+§ 32a Abs. 1, lit. c.
+
+geändert
+
+GS 2021.110
+
+07.12.2021
+
+01.08.2022
+
+§ 32a Abs. 1, lit. d.
+
+geändert
+
+GS 2021.110
+
+07.12.2021
+
+01.08.2022
+
+§ 32b
+
+eingefügt
+
+GS 2021.110
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -4091,15 +4139,15 @@ geändert
 
 GS 38.0192
 
-§ 24 Abs. 3
+§ 24 Abs. 1
 
-10.01.2006
+07.12.2021
 
-01.08.2006
+01.08.2022
 
-eingefügt
+geändert
 
-GS 35.857
+GS 2021.110
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4117,6 +4165,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 24 Abs. 3
+
+10.01.2006
+
+01.08.2006
+
+eingefügt
+
+GS 35.857
 
 § 24 Abs. 3
 
@@ -4518,16 +4576,6 @@ eingefügt
 
 GS 38.0192
 
-§ 30 Abs. 1, lit. b.
-
-18.06.2013
-
-01.08.2015
-
-eingefügt
-
-GS 38.0192
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -4544,6 +4592,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 30 Abs. 1, lit. b.
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
 
 § 30 Abs. 2
 
@@ -4684,6 +4742,36 @@ GS 38.0192
 eingefügt
 
 GS 38.0192
+
+§ 32a Abs. 1, lit. c.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.110
+
+§ 32a Abs. 1, lit. d.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.110
+
+§ 32b
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.110
 
 § 33
 
@@ -4915,6 +5003,23 @@ aufgehoben
 
 GS 2021.058
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 43
 
 22.06.2021
@@ -4954,23 +5059,6 @@ GS 2021.058
 aufgehoben
 
 GS 2021.058
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-34
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 47 Abs. 2
 
