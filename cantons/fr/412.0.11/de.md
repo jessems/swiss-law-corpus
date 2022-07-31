@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214718/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/220527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
 
 412.0.11
 Reglement über den Mittelschulunterricht (MSR)
-vom 26.05.2021 (Fassung in Kraft getreten am 01.02.2022)
+vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. Dezember 2018 über den Mittelschulunterricht (MSG);
@@ -998,7 +998,6 @@ c)
 d)
 e)
 f)
-
 g)
 h)
 i)
@@ -1071,7 +1070,8 @@ Mittelschulunterricht – R
 Um den Zugang zu den elektronischen Dienstleistungen im Bildungswesen
 zu erleichtern, dürfen folgende Daten von Schülerinnen und Schülern sowie
 des Lehr- und Verwaltungspersonals an die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragte Föderation der
-Identitätsdienste im Bildungsraum Schweiz bekanntgeben werden:
+Identitätsdienste im Bildungsraum Schweiz zur Bearbeitung bekanntgegeben
+werden:
 a) Vorname und Name,
 b) Geburtsdatum,
 c) Unterrichtssprache,
@@ -1079,7 +1079,7 @@ d) Rolle oder Funktion,
 e) Schule, Bildungsgang, Stufe,
 f)
 Wohnsitzkanton,
-g) technischer Identifikator.
+g) technischer Identifikator (AHVN13).
 3
 Um die Organisation der überbetrieblichen Kurse und Prüfungen des
 betrieblichen Teils der Vollzeit-Handelsmittelschulausbildung zu ermöglichen, können die folgenden Daten an die vom SBFI anerkannten Ausbildungs- und Prüfungsbranchen übermittelt werden:
@@ -1145,7 +1145,6 @@ Sanktionen vorbehalten.
 5
 Die BKAD kann Bestimmungen, namentlich zum obligatorischen Inhalt des
 Internetauftritts und zur Publikation von Personendaten, erlassen.
-
 25
 
 412.0.11
@@ -1307,7 +1306,6 @@ Sie genehmigt die Statuten des Schülerrates.
 Direktionsrat (Art. 56 MSG)
 
 e)
-
 f)
 
 Art. 85
@@ -1339,7 +1337,6 @@ h) Auswahl der Bewerbungen für die Anstellung des Lehrpersonals sowie
 des administrativen und technischen Personals,
 i)
 obligatorische Weiterbildung des Lehrpersonals,
-
 29
 
 412.0.11
@@ -1532,7 +1529,6 @@ oder des Schuldirektors, für einen effizienten Ressourceneinsatz.
 Mittelschulunterricht – R
 
 b)
-
 c)
 d)
 e)
@@ -1583,9 +1579,7 @@ Mittelschulunterricht – R
 
 b)
 c)
-
 d)
-
 e)
 f)
 g)
@@ -1977,6 +1971,7 @@ Beschluss
 04.03.2022
 04.03.2022
 04.03.2022
+14.06.2022
 
 Berührtes Element
 Erlass
@@ -2028,9 +2023,11 @@ Art. 116 Abs. 2
 Art. 116 Abs. 3
 Art. 117 Abs. 1, b)
 Art. 117 Abs. 2
+Art. 71 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -2132,6 +2129,7 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.08.2022
 
 Quelle (ASF seit 2002)
 2021_056
@@ -2183,10 +2181,24 @@ Quelle (ASF seit 2002)
 2022_026
 2022_026
 2022_026
+2022_066
 
 412.0.11
 
 Mittelschulunterricht – R
+Beschluss
+14.06.2022
+
+Berührtes Element
+Art. 71 Abs. 2, g)
+
+Änderungstyp
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2022
+2022_066
+
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -2218,6 +2230,8 @@ Art. 62 Abs. 2
 Art. 68 Abs. 2
 Art. 68 Abs. 3
 Art. 70 Abs. 2
+Art. 71 Abs. 2
+Art. 71 Abs. 2, g)
 Art. 73 Abs. 4
 Art. 74 Abs. 5
 Art. 82 Abs. 1
@@ -2231,21 +2245,9 @@ Art. 101 Abs. 1, c)
 Art. 108 Abs. 1
 Art. 110 Abs. 1
 Art. 111 Abs. 1
-Art. 112 Abs. 1
-Art. 113 Abs. 3
-Art. 113 Abs. 4
-Art. 116 Abs. 2
-Art. 116 Abs. 3
-Art. 117 Abs. 1, b)
-Art. 117 Abs. 2
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2320,13 +2322,8 @@ Beschluss
 04.03.2022
 31.01.2022
 04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
+14.06.2022
+14.06.2022
 04.03.2022
 04.03.2022
 04.03.2022
@@ -2373,13 +2370,8 @@ Inkrafttreten
 01.02.2022
 01.01.2022
 01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
+01.08.2022
+01.08.2022
 01.02.2022
 01.02.2022
 01.02.2022
@@ -2424,13 +2416,8 @@ Quelle (ASF seit 2002)
 2022_026
 2022_010
 2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
+2022_066
+2022_066
 2022_026
 2022_026
 2022_026
@@ -2448,5 +2435,49 @@ Quelle (ASF seit 2002)
 412.0.11
 
 Mittelschulunterricht – R
+Berührtes Element
+Art. 112 Abs. 1
+Art. 113 Abs. 3
+Art. 113 Abs. 4
+Art. 116 Abs. 2
+Art. 116 Abs. 3
+Art. 117 Abs. 1, b)
+Art. 117 Abs. 2
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 45
+
+Inkrafttreten
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026

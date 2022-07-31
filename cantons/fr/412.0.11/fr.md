@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214718/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/220527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
 
 412.0.11
 Règlement sur l'enseignement secondaire supérieur (RESS)
-du 26.05.2021 (version entrée en vigueur le 01.02.2022)
+du 26.05.2021 (version entrée en vigueur le 01.08.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 décembre 2018 sur l'enseignement secondaire supérieur
@@ -559,7 +559,6 @@ Dans ce cas, l'école en informe les parents.
 3
 Les dispositions de l'article 36 ne s'appliquent pas aux parents d'élèves majeurs suivant une voie de formation complémentaire au sens de l'article 13
 LESS.
-
 11
 
 412.0.11
@@ -819,8 +818,8 @@ Art. 55
 Mesures de compensation des désavantages
 1
 L'élève en situation de handicap ou de trouble fonctionnel attesté par un ou
-une spécialiste agréé-e par la DFAC peut bénéficier de mesures de compensation des désavantages sous forme d'aménagements spécifiques en classe et/
-ou de conditions particulières d'exécution d'examen, à la condition qu'il ou
+une spécialiste agréé-e par la DFAC peut bénéficier de mesures de compensation des désavantages sous forme d'aménagements spécifiques en classe
+et/ou de conditions particulières d'exécution d'examen, à la condition qu'il ou
 elle soit en mesure d'atteindre les objectifs des plans d'études.
 2
 Les mesures de compensation des désavantages doivent respecter le principe de proportionnalité et être adaptées à la formation visée.
@@ -1033,9 +1032,9 @@ En vue de garantir la qualité et la cohérence du système éducatif fribourgeo
 de la première année aux directions des écoles du cycle d'orientation dont ils
 sont issus.
 2
-Afin de faciliter l'accès aux services de formation en ligne, les données suivantes concernant les élèves, les enseignants et enseignantes ainsi que le personnel administratif peuvent être transmises à la fédération des services
-d'identité de l'espace suisse de formation, mandatée par la Conférence suisse
-des directeurs cantonaux de l'instruction publique (CDIP):
+Afin de faciliter l'accès aux services de formation en ligne, les données suivantes concernant les élèves, les enseignants et enseignantes ainsi que le personnel administratif peuvent être transmises, pour traitement, à la fédération
+des services d'identité de l'espace suisse de formation, mandatée par la
+Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP):
 a) le prénom et le nom;
 b) la date de naissance;
 c) la langue d'enseignement;
@@ -1043,7 +1042,7 @@ d) le rôle ou la fonction;
 e) l'établissement scolaire, la voie de formation et le degré;
 f)
 le canton de domicile;
-g) l'identificateur technique.
+g) l'identificateur technique (NAVS 13).
 3
 Afin de permettre l'organisation des cours interentreprises et des examens
 de la partie entreprise de la formation commerciale en école à plein temps, les
@@ -1062,7 +1061,6 @@ Enseignement secondaire supérieur – R
 c)
 d)
 e)
-
 f)
 
 les dates de début et de fin du contrat de formation de l'élève;
@@ -1300,7 +1298,6 @@ a) l'orientation stratégique de l'école;
 b) le fonctionnement général de l'école;
 c) les projets pédagogiques;
 d) la mise en œuvre du concept de qualité;
-
 26
 
 412.0.11
@@ -1354,7 +1351,6 @@ e) accompagner, conseiller et qualifier les membres du conseil de direction et d
 f)
 encourager la formation continue et le développement du personnel de
 l'école;
-
 27
 
 412.0.11
@@ -1509,7 +1505,6 @@ ou de la directrice;
 Enseignement secondaire supérieur – R
 
 b)
-
 c)
 d)
 e)
@@ -2156,6 +2151,77 @@ Source (ROF depuis 2002)
 412.0.11
 
 Enseignement secondaire supérieur – R
+Adoption
+
+Elément touché
+
+14.06.2022
+14.06.2022
+
+Art. 71 al. 2
+Art. 71 al. 2, g)
+
+Type de
+modification
+modifié
+modifié
+
+Entrée en
+vigueur
+01.08.2022
+01.08.2022
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.08.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2022
+01.02.2022
+01.08.2022
+01.08.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Source (ROF depuis 2002)
+
+2022_066
+2022_066
+
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -2187,6 +2253,8 @@ Art. 62 al. 2
 Art. 68 al. 2
 Art. 68 al. 3
 Art. 70 al. 2
+Art. 71 al. 2
+Art. 71 al. 2, g)
 Art. 73 al. 4
 Art. 74 al. 5
 Art. 82 al. 1
@@ -2197,28 +2265,10 @@ Art. 94 al. 1, d)
 Art. 95 al. 1, f)
 Art. 96 al. 3
 Art. 101 al. 1, c)
-Art. 108 al. 1
-Art. 110 al. 1
-Art. 111 al. 1
-Art. 112 al. 1
-Art. 113 al. 3
-Art. 113 al. 4
-Art. 116 al. 2
-Art. 116 al. 3
-Art. 117 al. 1, b)
-Art. 117 al. 2
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2290,16 +2340,8 @@ Adoption
 04.03.2022
 31.01.2022
 04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
+14.06.2022
+14.06.2022
 04.03.2022
 04.03.2022
 04.03.2022
@@ -2313,59 +2355,6 @@ Adoption
 
 41
 
-Entrée en
-vigueur
-01.08.2021
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.01.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-
-Source (ROF depuis 2002)
 2021_056
 2022_026
 2022_026
@@ -2395,16 +2384,8 @@ Source (ROF depuis 2002)
 2022_026
 2022_010
 2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
+2022_066
+2022_066
 2022_026
 2022_026
 2022_026
@@ -2419,5 +2400,66 @@ Source (ROF depuis 2002)
 412.0.11
 
 Enseignement secondaire supérieur – R
+Elément touché
+Art. 108 al. 1
+Art. 110 al. 1
+Art. 111 al. 1
+Art. 112 al. 1
+Art. 113 al. 3
+Art. 113 al. 4
+Art. 116 al. 2
+Art. 116 al. 3
+Art. 117 al. 1, b)
+Art. 117 al. 2
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 42
+
+Entrée en
+vigueur
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Source (ROF depuis 2002)
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
