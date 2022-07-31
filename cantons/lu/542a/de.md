@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3622/show_as_json"
+version: "2022-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 01.08.2020)
+vom 29.06.2016 (Stand 01.08.2022)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -30,17 +30,19 @@ beschliesst:
 <sup>1</sup> Das Studienangebot der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern (nachfolgend Fakultät) umfasst:
 
 - a. Bachelorstudiengänge, die in der Regel sechs Semester dauern,
-- b. Masterstudiengänge, die in der Regel vier Semester dauern.
+- b. \* Masterstudiengänge, die in der Regel drei oder vier Semester dauern.
 
-<sup>2</sup> Teilzeitstudien sind möglich.
+<sup>2</sup> … \*
 
 ###### § 2 Studierende
 
-<sup>1</sup> Die Studierendenkategorien sowie die jeweiligen Rechte und Pflichten entsprechen den Vorgaben des Universitätsstatuts[^2] der Universität Luzern §§ 33 bis 35.
+<sup>1</sup> Die Studierendenkategorien sowie die jeweiligen Rechte und Pflichten entsprechen den Vorgaben des Universitätsstatuts[^2] der Universität Luzern, §§ 33–36. \*
 
 ###### § 3 Ergänzende Nebenfachstudien
 
-<sup>1</sup> Zur Ergänzung von Bachelor- und Masterstudienprogrammen anderer Fakultäten können an der Fakultät Nebenfachstudien in einzelnen Fächern absolviert werden.
+<sup>1</sup> Zur Ergänzung von Bachelor- und Masterstudienprogrammen anderer Fakultäten können an der Fakultät Nebenfachstudien (Minor) in einzelnen Fächern absolviert werden. \*
+
+<sup>2</sup> Ein Minor auf Bachelorstufe umfasst 60 Credits. Ein Minor auf Masterebene umfasst 30 Credits. \*
 
 ###### § 4 Doppelstudium und Zweitstudium
 
@@ -78,9 +80,9 @@ beschliesst:
 
 <sup>1</sup> Die Fakultätsversammlung erlässt die Wegleitungen zur Studien- und Prüfungsordnung.
 
-###### § 10 Prüfungsausschuss
+###### § 10 Prüfungsausschuss, Lehr- und Evaluationskommission \*
 
-<sup>1</sup> Dem Prüfungsausschuss obliegt die Organisation und Durchführung von Prüfungen und die Entscheidung in Zulassungsfragen.
+<sup>1</sup> Dem Prüfungsausschuss obliegt die Organisation und Durchführung von Abschlussprüfungen und die Entscheidung in Zulassungsfragen. \*
 
 <sup>2</sup> Er legt die Prüfungsmodalitäten der Aufnahmeprüfung für Personen ohne anerkannte Hochschulzulassung fest.
 
@@ -91,6 +93,8 @@ beschliesst:
 - a. Um Härtefälle zu vermeiden oder Nachteile auszugleichen, kann der Prüfungsausschuss ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
 - b. Dabei ist zu beachten, dass das definitive Nichtbestehen von Lehrveranstaltungen oder des Studiums als solches keinen Härtefall darstellt.
 
+<sup>5</sup> Für die Steuerung von Qualitätssicherungsmassnahmen ist die Lehr- und Evaluationskommission der Fakultät zuständig. \*
+
 # 3 Zulassungs- und Studienvoraussetzungen
 
 ###### § 11 Bachelorstudium
@@ -99,19 +103,19 @@ beschliesst:
 
 ###### § 12 Masterstudium
 
-<sup>1</sup> Zu einem Masterstudium wird nur zugelassen, wer mindestens über einen Bachelorabschluss oder einen äquivalenten Abschluss verfügt.
+<sup>1</sup> Zu einem Masterstudium wird nur zugelassen, wer die Bedingungen der aktuell gültigen Zulassungsrichtlinien erfüllt. \*
 
-<sup>2</sup> Inhaberinnen und Inhaber eines Bachelordiploms in der entsprechenden Studienrichtung haben Anspruch auf Zulassung ohne weitere Bedingungen, wobei sich die Zuordnung zu einer Studienrichtung daran bemisst, dass der entsprechende Anteil der Studienleistungen mindestens 60 Credits beträgt.
+<sup>2</sup> Bei der Zulassung zum Fächerstudiengang gelten die Zulassungsbedingungen für das gewählte Major-Fach. Zum Minor erfolgt die Zulassung ohne die Prüfung von Vorkenntnissen. \*
 
-<sup>3</sup> Von Inhaberinnen und Inhabern von Bachelordiplomen anderer Studienrichtungen kann vor der Zulassung der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
+<sup>3</sup> … \*
 
-<sup>4</sup> Für die Zulassung zu spezialisierten Masterstudiengängen kann die Fakultät zusätzliche, für alle Bewerberinnen und Bewerber identische Bedingungen stellen.
+<sup>4</sup> … \*
 
-<sup>5</sup> In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflagen).
+<sup>5</sup> … \*
 
 ###### § 13 Allgemeines
 
-<sup>1</sup> Zu einem Studiengang wird nicht zugelassen, wer in derselben Studienrichtung an einer anderen Fakultät bzw. Universität des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
+<sup>1</sup> Zu einem Studiengang wird nicht zugelassen, wer in derselben Studienrichtung an der eigenen oder einer anderen Fakultät bzw. Universität des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist. \*
 
 ###### § 14 Sprachkenntnisse
 
@@ -143,9 +147,9 @@ beschliesst:
 
 <sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. \*
 
-###### § 19 Sozialkompetenz und Informationskompetenz
+###### § 19 Informationskompetenz und universitäres Engagement \*
 
-<sup>1</sup> Jeder Bachelorstudiengang beinhaltet den Bereich «Erweiterung der Sozialkompetenz», in dem mindestens 2 und maximal 6 Credits zu erwerben sind. Interfakultäre Studiengänge können von dieser Regelung abweichen. Einzelheiten werden in den Wegleitungen geregelt.
+<sup>1</sup> Jeder Bachelorstudiengang beinhaltet den freiwilligen Bereich «universitäres Engagement», in dem bis zu 6 Credits im Rahmen der freien Studienleistungen erworben werden können. Interfakultäre Studiengänge können von dieser Regelung abweichen. Einzelheiten werden in den Wegleitungen geregelt. \*
 
 <sup>2</sup> Jeder Bachelorstudiengang beinhaltet zudem einen Bereich «Informationskompetenz», der von den Seminarleitungen bzw. Studiengangleitungen in enger Zusammenarbeit mit der Zentral- und Hochschulbibliothek koordiniert wird. Die Durchführung geschieht in geeigneter Form.
 
@@ -157,7 +161,7 @@ beschliesst:
 
 ###### § 21 Grundstrukturen
 
-<sup>1</sup> Die Masterstudiengänge sind als Fächerstudiengänge, integrierte, spezialisierte, fachspezifische, Joint-Degree- oder Double-Degree-Masterstudiengänge angelegt.
+<sup>1</sup> Die Masterstudiengänge sind als Fächerstudiengänge, integrierte, Joint-Degree- oder Double-Degree-Masterstudiengänge angelegt. \*
 
 ###### § 22 Fächerstudiengänge
 
@@ -173,19 +177,9 @@ beschliesst:
 
 <sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. \*
 
-###### § 24 Spezialisierte Studiengänge
+###### § 24 \* …
 
-<sup>1</sup> Die Fakultät kann fächerübergreifend organisierte spezialisierte Studiengänge anbieten.
-
-<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
-
-###### § 25 Fachspezifische Studiengänge
-
-<sup>1</sup> Im Rahmen fachspezifischer Masterstudiengänge können auf einzelne Fachgebiete ausgerichtete Studienprogramme angeboten werden.
-
-<sup>2</sup> Fachspezifische Masterstudiengänge können Studienleistungen in anderen Fächern beinhalten.
-
-<sup>3</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
+###### § 25 \* …
 
 ###### § 26 Joint-Degree- und Double-Degree-Studiengänge
 
@@ -193,9 +187,9 @@ beschliesst:
 
 <sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in jeweils eigenen Verordnungen geregelt.
 
-###### § 27 Sozialkompetenz
+###### § 27 Universitäres Engagement \*
 
-<sup>1</sup> Jeder Masterstudiengang beinhaltet den Bereich «Erweiterung der Sozialkompetenz», in dem mindestens 2 und maximal 6 Credits zu erwerben sind. Interfakultäre Studiengänge können von dieser Regelung abweichen. Einzelheiten werden in den Wegleitungen geregelt. \*
+<sup>1</sup> Jeder Masterstudiengang beinhaltet den freiwilligen Bereich «universitäres Engagement», in dem bis zu 6 Credits im Rahmen der freien Studienleistungen erworben werden können. Interfakultäre Studiengänge können von dieser Regelung abweichen. Einzelheiten werden in den Wegleitungen geregelt. \*
 
 # 6 Studienleistungen, Credits und Prüfungen
 
@@ -215,9 +209,9 @@ beschliesst:
 - b. aktive Teilnahme in den Lehrveranstaltungen mit Leistungskontrolle z.B. durch Referate, Protokolle, Essays sowie
 - c. schriftliche Arbeiten.
 
-<sup>2</sup> Der Prüfungsausschuss entscheidet über die Anrechnung von auswärts erbrachten Studienleistungen.
+<sup>2</sup> Die Studiengangleitung entscheidet über die Anrechnung von auswärts erbrachten Studienleistungen. \*
 
-<sup>3</sup> Es sind nur Studienleistungen für den jeweiligen Abschluss anrechenbar, deren Erwerb nicht mehr als zwölf Jahre zurückliegt.
+<sup>3</sup> … \*
 
 ###### § 30 Zuteilung von Credits
 
@@ -236,7 +230,7 @@ beschliesst:
 - k. Mündliche Masterprüfung: 10 Credits
 - l. Schriftliche Masterprüfung: 5 Credits
 
-<sup>2</sup> Diese Zuteilung gilt für alle Studiengänge der Fakultät, sofern sie nicht in eigenen Verordnungen geregelt sind. Die Creditzuteilung kann bei Studienleistungen (Lehrveranstaltungen, Prüfungen und Abschlussarbeiten), welche in interfakultären Studiengängen an anderen Fakultäten erworben werden, abweichen und ist den Wegleitungen geregelt. \*
+<sup>2</sup> Diese Zuteilung gilt für alle Studiengänge der Fakultät, sofern sie nicht in eigenen Verordnungen geregelt sind. Die Creditzuteilung kann bei einzelnen Studienleistungen (Lehrveranstaltungen, Prüfungen und Abschlussarbeiten) abweichen und ist in den Wegleitungen geregelt. \*
 
 ###### § 31 Leistungsnachweise
 
@@ -289,7 +283,9 @@ beschliesst:
 
 ###### § 35 Studienausschluss
 
-<sup>1</sup> Die Anzahl der Credits für Studienleistungen, die im Wiederholungsversuch nicht bestanden wurden oder aufgrund von Handlungen, die unter § 38 fallen, als nicht bestanden gewertet wurden, darf die Summe von 7 nicht übersteigen. Andernfalls erfolgt der endgültige Ausschluss aus der betreffenden Studienrichtung bzw. dem betreffenden Studiengang.
+<sup>1</sup> Die Anzahl der Credits für Studienleistungen, die im Wiederholungsversuch nicht bestanden wurden oder aufgrund von Handlungen, die unter § 38 fallen, als nicht bestanden gewertet wurden, darf die Summe von 7 nicht übersteigen. Darin eingeschlossen sind auch die Credits, die als Auflagen und Bedingungen im Zusammenhang mit der Zulassung zum Masterstudium vergeben werden. Werden die 7 Credits überschritten, erfolgt der endgültige Ausschluss aus der betreffenden Studienrichtung, den betreffenden Studienrichtungen bzw. dem betreffenden Studiengang. \*
+
+<sup>1<sup>bis</sup></sup> Bei einem Studienausschluss ist ein Weiterstudium an der Universität Luzern in der betroffenen Fachrichtung bzw. in den betroffenen Fachrichtungen weder im Major noch im Minor möglich. \*
 
 <sup>2</sup> Weitere Gründe für einen Studienausschluss sind in den §§ 38 und 42 geregelt.
 
@@ -304,15 +300,15 @@ beschliesst:
 - c. mit anderen Personen Informationen auszutauschen,
 - d. die Ruhe im Raum zu stören.
 
-<sup>2</sup> Unkorrektheiten haben das Nichtbestehen der Prüfung zur Folge.
+<sup>2</sup> Unkorrektheiten haben das Nichtbestehen der Prüfung mit der Note «1» zur Folge. \*
 
 ###### § 37 Schriftliche Arbeiten
 
-<sup>1</sup> Eine nicht bestandene schriftliche Arbeit kann innerhalb von sechs Monaten überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut nicht bestanden, ist die Arbeit endgültig abgelehnt.
+<sup>1</sup> Eine nicht bestandene schriftliche Arbeit kann innerhalb von sechs Monaten überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut nicht bestanden, ist die Arbeit endgültig nicht bestanden. \*
 
 ###### § 38 Plagiate und Ghostwriting
 
-<sup>1</sup> Wird eine Studienleistung nicht in allen Teilen selbständig erbracht, oder werden geistige Leistungen anderer Personen nicht oder nicht ausreichend kenntlich gemacht, wird sie als endgültig nicht bestanden gewertet.
+<sup>1</sup> Wird eine Studienleistung nicht in allen Teilen selbständig erbracht oder werden geistige Leistungen anderer Personen nicht oder nicht ausreichend kenntlich gemacht, wird sie als endgültig nicht bestanden mit der Note «1» gewertet. Auch anderweitige Täuschungen im Rahmen des Studiums können vom Prüfungsausschuss geahndet werden. \*
 
 <sup>2</sup> Bei wiederholter Unkorrektheit oder schwerer Zuwiderhandlung wird die Kandidatin oder der Kandidat von der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig ausgeschlossen.
 
@@ -328,19 +324,19 @@ beschliesst:
 - b. Die Modalitäten des Orientierungsgespräches für die integrierten Studiengänge sind in Wegleitungen geregelt.
 - c. Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen Seminare bzw. Studiengangleitungen.
 
-# 7 Bachelor- und Masterprüfungsverfahren
+# 7 Bachelor- und Masterverfahren \*
 
 ###### § 40 Bachelorverfahren
 
 <sup>1</sup> Funktion: Das Bachelorverfahren bildet den Abschluss des Bachelorstudiums. Es gibt Auskunft darüber, ob alle für den Bachelorabschluss notwendigen inhaltlichen Kenntnisse, methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 
-<sup>2</sup> Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, der mündlichen Bachelorprüfung und der schriftlichen Bachelorprüfung. Die Prüfungsbestandteile für integrierte Studiengänge können in Wegleitungen abweichend geregelt werden. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraums absolviert werden. Die Bachelorarbeit bildet den ersten Teil des Bachelorverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen sind in Wegleitungen geregelt. \*
+<sup>2</sup> Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, der mündlichen Bachelorprüfung und der schriftlichen Bachelorprüfung. Die Prüfungsbestandteile für integrierte Studiengänge können in Wegleitungen abweichend geregelt werden. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen sind in Wegleitungen geregelt. \*
 
 ###### § 41 Masterverfahren
 
 <sup>1</sup> Funktion: Das Masterverfahren bildet den Abschluss des Masterstudiums. Es gibt Auskunft darüber, ob alle für den Masterabschluss notwendigen inhaltlichen Kenntnisse, methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 
-<sup>2</sup> Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, spezialisierte, fachspezifische, Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregelt. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraums absolviert werden. Die Masterarbeit bildet den ersten Teil des Masterverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den Wegleitungen geregelt. \*
+<sup>2</sup> Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregelt. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den Wegleitungen geregelt. \*
 
 ###### § 42 Bestehen, Nichtbestehen und Wiederholung des Verfahrens
 
@@ -352,7 +348,7 @@ beschliesst:
 - b. die mündliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist, oder
 - c. die schriftliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist.
 
-<sup>3</sup> Das Nichtbestehen des Abschlussverfahrens hat zur Folge, dass die Kandidatin oder der Kandidat in der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig abgewiesen wird.
+<sup>3</sup> Das Nichtbestehen des Abschlussverfahrens hat zur Folge, dass die Kandidatin oder der Kandidat in der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig ausgeschlossen wird. \*
 
 ###### § 43 Prüferinnen und Prüfer
 
@@ -372,7 +368,7 @@ beschliesst:
 
 ###### § 45 Gutachterinnen und Gutachter
 
-<sup>1</sup> Als Gutachterinnen bzw. Gutachter für Bachelorarbeiten kommen prüfungsberechtigte Professorinnen und Professoren sowie Dozentinnen und Dozenten der Fakultät mit Habilitation, beziehungsweise äquivalentem Abschluss, oder Promotion in Frage.
+<sup>1</sup> Als Gutachterinnen bzw. Gutachter für Bachelorarbeiten kommen prüfungsberechtigte Professorinnen und Professoren sowie Dozentinnen und Dozenten der Fakultät mit Habilitation, bzw. äquivalentem Abschluss, oder Promotion in Frage. \*
 
 <sup>2</sup> Als Gutachterinnen bzw. Gutachter für Masterarbeiten kommen prüfungsberechtigte Professorinnen und Professoren sowie Dozentinnen und Dozenten der Fakultät mit Habilitation oder äquivalentem Abschluss in Frage.
 
@@ -384,11 +380,16 @@ beschliesst:
 
 <sup>1</sup> Bachelorabschluss:
 
-- a. Bei den Fächerstudiengängen und integrierten Studiengängen Kulturwissenschaften, Gesellschafts- und Kommunikationswissenschaften sowie Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
+- a. \* Bei den Fächerstudiengängen sowie den integrierten Studiengängen Kulturwissenschaften und Gesellschafts- und Kommunikationswissenschaften errechnet sich die Gesamtnote wie folgt:
   -  sechs benotete Seminararbeiten, jeweils einfach gewichtet: 6/20
   -  Bachelorarbeit, zehnfach gewichtet: 10/20
   -  mündliche Bachelorprüfung, zweifach gewichtet: 2/20
   -  schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet: 2/20
+- a<sup>bis</sup>. \* Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
+  -  fünf benotete Seminararbeiten, jeweils einfach gewichtet: 5/19
+  -  Bachelorarbeit, elffach gewichtet: 10/19
+  -  mündliche Bachelorprüfung, zweifach gewichtet: 2/19
+  -  schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet: 2/19
 - b. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 - b<sup>bis</sup>. \* Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt, so errechnet sich die Gesamtnote wie folgt:
   -  vier benotete Seminararbeiten, jeweils einfach gewichtet: 4/20
@@ -429,16 +430,28 @@ beschliesst:
   -  eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
   -  Masterarbeit, zehnfach gewichtet: 10/20
   -  an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
+- b<sup>ter</sup>. \* Beim integrierten Studiengang Global Studies errechnet sich die Gesamtnote wie folgt, je nach Schwerpunktfächern und den Angaben auf dem Anmeldeformular zum Masterabschlussverfahren:
+  -  Beide Schwerpunktfächer sind Fächer der KSF:
+  -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
+  -  eine benotete Forschungsarbeit, zweifach gewichtet: 2⁄20
+  -  Masterarbeit, achtfach gewichtet: 8⁄20
+  -  mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+  -  Masterarbeit im Schwerpunktfach Rechtswissenschaft:
+  -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
+  -  eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+  -  Masterarbeit, vierfach gewichtet: 4/20
+  -  an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
+  -  mündliche Masterprüfung, vierfach gewichtet: 4/20
+  -  Masterprüfung im Schwerpunktfach Rechtswissenschaft:
+  -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
+  -  eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+  -  Masterarbeit, achtfach gewichtet: 8/20
+  -  an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
 - c. Beim integrierten Studiengang Kulturwissenschaften errechnet sich die Gesamtnote wie folgt:
   -  drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6/20
   -  Masterarbeit, zehnfach gewichtet: 10/20
   -  mündliche Masterprüfung, vierfach gewichtet: 4/20
-- d. Beim fachspezifischen Studiengang Soziologie errechnet sich die Gesamtnote wie folgt:
-  -  eine benotete Masterseminararbeit aus dem Modul Methoden oder Theorien, zweifach gewichtet: 2/20
-  -  zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, jeweils einfach gewichtet: 2/20
-  -  eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen Schwerpunktmodul, zweifach gewichtet: 2/20
-  -  Masterarbeit, zehnfach gewichtet: 10/20
-  -  mündliche Masterprüfung, vierfach gewichtet: 4/20
+- d. \* …
 - d<sup>bis</sup>. \* Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote, je nach Wahl der Fächerkombination im Vertiefungsmodul und des gesetzten Schwerpunktes, wie folgt:
   -  Philosophie und Politikwissenschaft (Variante 1 gemäss Wegleitung KSF)
   -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/12
@@ -458,7 +471,7 @@ beschliesst:
   -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
   -  Masterarbeit, zehnfach gewichtet: 10/20
   -  mündliche Masterprüfung (Verteidigung), vierfach gewichtet: 4/20
-- e. Bei spezialisierten, fachspezifischen, Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
+- e. \* Bei Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
 - e<sup>bis</sup>. \* Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt, so errechnet sich die Gesamtnote wie folgt:
   -  zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/21
   -  Masterarbeit, zehnfach gewichtet: 10/21
@@ -513,17 +526,17 @@ beschliesst:
 
 ###### § 53 Übergangsbestimmungen
 
-<sup>1</sup> Vor dem 1. Oktober 2006 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Geisteswissenschaften vom 9. April 2003 weitergeführt und beendet.
+<sup>1</sup> Vor dem 1. Oktober 2006 begonnene Studien werden bis und mit Ende Frühjahrssemester 2024 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Geisteswissenschaften vom 9. April 2003 weitergeführt und beendet. Ab Herbstsemester 2024 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. Zwischen dem 1. Oktober 2006 und dem Frühjahrssemester 2011 begonnene Studien werden bis und mit Ende Frühjahrssemester 2024 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom 29. April 2009 weitergeführt und beendet. Ab Herbstsemester 2024 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. \*
 
-<sup>2</sup> Vor dem 1. August 2011 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom 29. April 2009 weitergeführt und beendet.
+<sup>2</sup> Zwischen dem Herbstsemester 2011 und dem Frühjahrssemester 2012 begonnene Studien werden bis und mit Ende Frühjahrssemester 2024 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom 26. Januar 2011 weitergeführt und beendet. Ab Herbstsemester 2024 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. \*
 
-<sup>3</sup> Vor dem 1. August 2016 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom 26. Januar 2011, inklusive Änderungen vom 25. April 2012, weitergeführt und beendet.
+<sup>3</sup> Zwischen dem Herbstsemester 2012 und dem Frühjahrssemester 2016 begonnene Studien werden bis und mit Ende Frühjahrssemester 2026 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom 26. Januar 2011, inklusive Änderungen vom 25. April 2012, weitergeführt und beendet. Ab Herbstsemester 2026 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. \*
 
-<sup>4</sup> Die Änderung vom 28. Juni 2017 gilt für Studienbeginn ab 1. August 2017. Zulassungen zum Masterstudiengang Philosophy, Politics and Economics sind ab dem 1. August 2018 möglich. \*
+<sup>4</sup> Zwischen dem Herbstsemester 2016 und dem Frühjahrssemester 2022 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät vom 29. Juni 2016, inklusive Änderungen vom 27. März 2019 und 11. Mai 2020, weitergeführt und beendet. \*
 
-<sup>4<sup>bis</sup></sup> Die Änderung vom 27. März 2019 gilt für Studienbeginn ab 1. August 2019. \*
+<sup>4<sup>bis</sup></sup> … \*
 
-<sup>4<sup>ter</sup></sup> Die Änderung vom 15. Mai 2020 gilt für Studienbeginn ab 1. August 2016 und sinngemäss für die früheren Studien- und Prüfungsordnungen gemäss den Übergangsbestimmungen in § 53 dieses Reglements. \*
+<sup>4<sup>ter</sup></sup> … \*
 
 <sup>5</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden. \*
 
@@ -538,28 +551,66 @@ G 2016 127
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 29.06.2016 | 01.08.2016 | Erstfassung | G 2016 127 |
+| § 1 Abs. 1, b. | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 1 Abs. 2 | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
+| § 2 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 3 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 3 Abs. 2 | 30.06.2022 | 01.08.2022 | eingefügt | G 2022-041 |
+| § 10 | 30.06.2022 | 01.08.2022 | Titel geändert | G 2022-041 |
+| § 10 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 10 Abs. 4 | 11.05.2020 | 15.05.2020 | eingefügt | G 2020-036 |
+| § 10 Abs. 5 | 30.06.2022 | 01.08.2022 | eingefügt | G 2022-041 |
+| § 12 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 12 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 12 Abs. 3 | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
+| § 12 Abs. 4 | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
+| § 12 Abs. 5 | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
+| § 13 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 18 Abs. 2 | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
+| § 19 | 30.06.2022 | 01.08.2022 | Titel geändert | G 2022-041 |
+| § 19 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 21 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 23 Abs. 2 | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
+| § 24 | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
+| § 25 | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
+| § 27 | 30.06.2022 | 01.08.2022 | Titel geändert | G 2022-041 |
 | § 27 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 27 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 29 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 29 Abs. 3 | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
 | § 30 Abs. 1, a. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 1, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 1, c. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 1, d. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 30 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 33 | 25.04.2018 | 01.05.2018 | Titel geändert | G 2018-031 |
 | § 33 Abs. 3 | 25.04.2018 | 01.05.2018 | eingefügt | G 2018-031 |
 | § 34 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 34 Abs. 4 | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 35 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 35 Abs. 1<sup>bis</sup> | 30.06.2022 | 01.08.2022 | eingefügt | G 2022-041 |
 | § 35 Abs. 3 | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 36 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 37 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 38 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| Titel 7 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 40 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 40 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 41 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 41 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 42 Abs. 3 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 45 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 46 Abs. 1, a. | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 46 Abs. 1, a., 4. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 1, a<sup>bis</sup>. | 30.06.2022 | 01.08.2022 | eingefügt | G 2022-041 |
 | § 46 Abs. 1, b<sup>bis</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 46 Abs. 1, b<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 46 Abs. 2, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 2, b<sup>bis</sup>. | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
+| § 46 Abs. 2, b<sup>ter</sup>. | 30.06.2022 | 01.08.2022 | eingefügt | G 2022-041 |
 | § 46 Abs. 2, c., 1. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 2, d. | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
 | § 46 Abs. 2, d., 2. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 2, d<sup>bis</sup>. | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
 | § 46 Abs. 2, d<sup>bis</sup>. | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
@@ -578,6 +629,7 @@ G 2016 127
 | § 46 Abs. 2, d<sup>bis</sup>., 3.3. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
 | § 46 Abs. 2, d<sup>bis</sup>., 4. | 06.07.2020 | 01.08.2020 | aufgehoben | G 2020-064 |
 | § 46 Abs. 2, d<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
+| § 46 Abs. 2, e. | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 46 Abs. 2, e<sup>bis</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 46 Abs. 2, e<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 48 | 28.06.2017 | 01.08.2017 | Titel geändert | G 2017-077 |
@@ -586,9 +638,15 @@ G 2016 127
 | § 49 Abs. 1, c. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 49 Abs. 1, d. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 49 Abs. 1, e. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 53 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 53 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
+| § 53 Abs. 3 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 53 Abs. 4 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 53 Abs. 4 | 30.06.2022 | 01.08.2022 | geändert | G 2022-041 |
 | § 53 Abs. 4<sup>bis</sup> | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
+| § 53 Abs. 4<sup>bis</sup> | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
 | § 53 Abs. 4<sup>ter</sup> | 11.05.2020 | 15.05.2020 | eingefügt | G 2020-036 |
+| § 53 Abs. 4<sup>ter</sup> | 30.06.2022 | 01.08.2022 | aufgehoben | G 2022-041 |
 | § 53 Abs. 5 | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -648,6 +706,51 @@ G 2016 127
 | 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.2. | eingefügt | G 2020-064 |
 | 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.3. | eingefügt | G 2020-064 |
 | 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 4. | aufgehoben | G 2020-064 |
+| 30.06.2022 | 01.08.2022 | § 1 Abs. 1, b. | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 1 Abs. 2 | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 2 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 3 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 3 Abs. 2 | eingefügt | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 10 | Titel geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 10 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 10 Abs. 5 | eingefügt | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 12 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 12 Abs. 2 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 12 Abs. 3 | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 12 Abs. 4 | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 12 Abs. 5 | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 13 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 19 | Titel geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 19 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 21 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 24 | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 25 | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 27 | Titel geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 27 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 29 Abs. 2 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 29 Abs. 3 | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 30 Abs. 2 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 35 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 35 Abs. 1<sup>bis</sup> | eingefügt | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 36 Abs. 2 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 37 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 38 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | Titel 7 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 40 Abs. 2 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 41 Abs. 2 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 42 Abs. 3 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 45 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 46 Abs. 1, a. | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 46 Abs. 1, a<sup>bis</sup>. | eingefügt | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 46 Abs. 2, b<sup>ter</sup>. | eingefügt | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 46 Abs. 2, d. | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 46 Abs. 2, e. | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 53 Abs. 1 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 53 Abs. 2 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 53 Abs. 3 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 53 Abs. 4 | geändert | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 53 Abs. 4<sup>bis</sup> | aufgehoben | G 2022-041 |
+| 30.06.2022 | 01.08.2022 | § 53 Abs. 4<sup>ter</sup> | aufgehoben | G 2022-041 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539c
