@@ -1,340 +1,572 @@
 ---
 jurisdiction: "NE"
 number: "414.110.14"
-title: "Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM)"
+title: "Règlement interne du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208731/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/222651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
 
 414.110.14
-7
+5
 septembre
-2007
+2022
 
-Règlement organique
-du Centre interrégional de formation des Montagnes
-neuchâteloises (CIFOM)
+Règlement
+interne du Centre de formation professionnelle
+neuchâtelois
 
-Etat au
-25 mai 2021
+État au
+1er août 2022
 
-La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
-des sports de la République et Canton de Neuchâtel,
-vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
-vu le règlement d'application de la loi sur la formation professionnelle, du 16
-août 20062);
-vu le décret portant sur les établissements scolaires de la formation
-professionnelle, du 22 février 20053);
-vu le règlement général des établissements scolaires de la formation
-professionnelle, du 5 juillet 20074);
-sur la proposition du service de la formation professionnelle et des lycées,
-arrête:
+La conseillère d’État, cheffe du Département de la formation, de la digitalisation
+et des sports,
+vu le règlement général du Centre de formation professionnelle neuchâtelois, du
+22 juin 20221) ;
+vu règlement d'application de la loi sur la formation professionnelle, du 16
+août 20062) ;
+sur la proposition du service des formations postobligatoires et de
+l’orientation,
+arrête :
 
-Application
+Section 1 : Préambule
+But
 
-Article premier 1Le présent règlement a pour but d'organiser et de régir
-l'activité du Centre interrégional de formation des Montagnes neuchâteloises
-(ci-après: CIFOM).
+Article premier Le présent règlement fixe les dispositions régissant
+l’organisation et la vie au sein des unités du centre de formation professionnelle
+neuchâtelois (ci-après : CPNE) dans la mesure où elles ne sont pas contenues
+dans d’autres lois ou règlements.
+
+Champ
+d’application
+
+Art. 2 1Le présent règlement s'applique aux personnes en formation et aux
+membres du personnel du CPNE.
 2
 
-Il résulte des articles 3 et 6 du règlement général des établissements de la
-formation professionnelle.
+Il découle de l'article 8 du règlement général du Centre de formation
+professionnelle neuchâtelois, du 22 juin 2022.
+Mission
+
+Art. 3 1Le CPNE, à travers ses différents pôles et entités, dispense les
+formations définies à l’article 27 du règlement général du CPNE.
+2
+
+La pédagogie appliquée dans les pôles et entités vise à développer des
+compétences professionnelles, méthodologiques, sociales et personnelles qui
+aident la personne en formation à s'insérer dans le monde du travail,
+respectivement la préparent à suivre des filières de formation subséquentes.
+Délégation
+
+Art. 4 La direction générale peut prendre toute disposition utile qui n'est pas
+expressément réservée au Département de la formation, de la digitalisation et
+des sports (ci-après : DFDS) ou au service des formations postobligatoires et de
+l’orientation (ci-après : SFPO).
+
+FO 2022 No 36
+1) RSN 414.110.01
+2) RSN 414.110
+
+1
+
+414.110.14
+Section 2 : Organisation
+CODIP
+
+Art. 5 1La direction du pôle est assurée par la directrice ou le directeur assistée-s d’une directrice ou d’un directeur adjoint-e.
+2
+
+Ils forment, avec la ou le responsable de secrétariat, le comité de direction du
+pôle (ci-après : CODIP) et se réunissent régulièrement ou chaque fois que les
+circonstances l'exigent.
+Coordination de
+formation
+
+Art. 6 La coordinatrice ou le coordinateur de formation est le soutien technique
+et pédagogique de la direction du pôle.
+
+CDP
+
+Art. 7 La direction du pôle réunit le personnel au minimum deux fois par année
+à l’occasion de la conférence du pôle (ci-après : CDP).
+
+Comité de direction Art. 8
+
+Les comités de direction et autres réunions liés à la gouvernance de
+l’établissement sont définis par la direction générale.
+
+Conseils de classe
+
+Art. 9 1Les conseils de classe sont constitués de l’ensemble des enseignante-s d’une classe ; chaque conseil est présidé par un-e membre de la direction
+du pôle et se réunit en principe une fois par semestre.
+2
+
+Il apprécie le bilan du suivi de formation des personnes en formation
+conformément aux règlements de filière et, le cas échéant, se prononce sur leur
+promotion.
 3
 
-Il est applicable aux différentes unités (ci-après: unités) constituant
-l'établissement et à son personnel.
+Un-e psychologue conseiller-ère peut également être appelé-e à y participer à
+titre consultatif.
+Délégué-e-s
 
-TITRE PREMIER
-Structure de l'établissement
-Structure
+Art. 10 1Au début de l'année scolaire, chaque classe appartenant à un pôle de
+compétence désigne un-e délégué-e qui la représente envers le pôle.
+2
 
-Art. 2 Le CIFOM est constitué:
-– d'une direction générale;
-– d'unités de formation;
-– de services coordonnés.
+Les délégué-e-s des classes désignent un-e délégué-e par pôle et par site pour
+être membre du conseil des personnes en formation (ci-après : CPF).
+Colloques EPS et
+ECG
 
-La direction
+Art. 11 1Les codirectrices ou codirecteurs des entités de l’enseignement de la
+culture générale et de l’éducation physique et sportive conduisent les colloques
+de l’enseignement de la culture générale (ci-après : CECG) et de l’éducation
+physique et sportive (ci-après : CEPS).
+2
+
+Les colloques se réunissent régulièrement ou chaque fois que les
+circonstances l'exigent. Le personnel enseignant des branches ECG et EPS y
+participent et une fois par année, lors du colloque cantonal, la directrice ou le
+directeur général-e du CPNE.
+
+Section 3 : Personnel enseignant
+Obligation
 générale
 
-Art. 3 La direction générale est composée:
-a) d'un directeur général;
-b) de services généraux (qui offrent des prestations administratives,
-techniques, à disposition de toutes les unités de formation) comprenant:
-– un administrateur financier;
-FO 2008 No 28
-1) RSN 414.10
-2) RSN 414.110
-3) RSN 414.11
-4) RSN 414.110.01
+Art. 12 Outre leur charge d’enseignement et les tâches prévues dans le
+règlement général d'application de la loi sur le statut de la fonction publique dans
+l'enseignement (RSten), du 21 décembre 20053), les enseignant-e-s assument
+les tâches suivantes :
 
-1
+3)
+
+2
+
+RSN 152.513
 
 414.110.14
-–
-–
-–
-–
-Les unités
+a) adapter leur enseignement à l'évolution technologique et aux modifications
+des programmes ;
+b) garder un niveau de formation compatible avec les exigences de leur
+enseignement ;
+c) contrôler la fréquentation des personnes en formation à leurs cours et relever
+les absences et les retards ;
+d) communiquer les informations relatives aux plans de formation, aux
+programmes d'enseignement, au système de taxation, aux conditions de
+promotion et de réussite, à l'organisation des examens ;
+e) évaluer la progression des personnes en formation, identifier les faiblesses,
+proposer des mesures de soutien et participer à la réalisation de celles-ci ;
+f) participer à la préparation, à la surveillance et à la correction des épreuves
+d'admission, d'examens de fin d'études et de maturités professionnelles ;
+g) communiquer régulièrement les informations nécessaires à l'établissement
+des bulletins scolaires et au suivi des personnes en formation ;
+h) collaborer au bon fonctionnement de la vie de l’établissement, ainsi qu’au
+maintien de l'ordre et de la discipline ;
+i) assister aux séances convoquées par la direction du pôle, notamment les
+CDP, les conseils de classe et les réunions de parents et de formatrices ou
+formateurs en entreprise ;
+j) participer aux activités parascolaires organisées par les unités, lesquelles
+peuvent être déclarées obligatoires par la direction du pôle et la direction
+générale, même si elles dépassent le cadre de l'horaire normal.
+Absences
 
-un responsable ressources humaines;
-un responsable informatique;
-un responsable de l'intendance;
-un responsable qualité.
-
-Art. 45) L'activité pédagogique est répartie en six unités:
-a) Ecole d'arts appliqués (EAA-CIFOM);
-b) Ecole Pierre-Coullery (EPC-CIFOM);
-c) Ecole du secteur tertiaire (ESTER-CIFOM);
-d) Ecole technique (ET-CIFOM);
-e) Centre de formation neuchâtelois pour adultes (CEFNA);
-f) Préapprentissage et transition.
-
-Les services
-coordonnés
-
-Art. 5 Les services coordonnés par la direction générale sont:
-– l'éducation physique et sportive (EPS);
-– l'enseignement de la culture générale (ECG).
-
-TITRE II
-Organisation et compétences
-A. La direction générale
-Compétences du
-directeur général
-
-Art. 6 1Le directeur général élabore la politique générale et assume le
-développement et la gestion de l'institution dans le cadre de la mission définie
-par les autorités.
-A ce titre, il en définit l'organisation et met en œuvre la politique qualité.
-
-2
-3
-
-Il est aussi l'interlocuteur des autorités et des représentants du tissu socioéconomique régional.
-Compétences de
-l'administrateur
-financier
-
-Art. 7 1L'administrateur financier prend en charge la planification et la
-conduite des opérations en lien avec la gestion financière.
+Art. 13 1Lorsqu'un-e membre du personnel enseignant ne se présente pas au
+cours, les personnes en formation contactent sans retard le secrétariat du pôle
+et attendent ses indications.
 2
 
-Il organise le service financier et en assure le bon fonctionnement.
+Si les cours ne peuvent avoir lieu, les personnes en apprentissage dans une
+entreprise se rendent immédiatement à leur travail, dans l'entreprise formatrice
+sauf avis contraire de leur formatrice ou formateur.
+Maîtrise de classe
 
-3
+Art. 14 La maîtresse ou le maître de classe est responsable de la bonne
+marche de sa classe et fait le lien avec la direction du pôle. Elle ou il veille à créer
+un climat favorable à la formation.
 
-Il apporte son concours au directeur général pour assurer le bon
-fonctionnement des services généraux.
-Compétences du
-responsable
-ressources
-humaines,
-secrétaire général
+Section 4 : Personnes en formation
+Inscription
+a) formation duale
 
-Art. 8 1Le responsable ressources humaines prend en charge la planification
-et la conduite du service des ressources humaines.
+Art. 15 1Les personnes en formation professionnelle initiale en voie duale sont
+inscrites aux cours professionnels par leur entreprise formatrice auprès du pôle
+concerné en respectant les procédures propres à chaque filière.
 2
 
-Il apporte son soutien aux directions d'unités dans les tâches liées à la gestion
-du personnel.
-3
+Les personnes en formation, leurs représentants légaux ainsi que les
+entreprises formatrices prennent connaissance des règles de vie du pôle et
+s'engagent à les observer.
+b) autres
+formations
 
-Il apporte son soutien au directeur général pour assurer le bon
-fonctionnement de l'institution en général et des services généraux en
-particulier.
-Compétences du
-responsable
-informatique
-
-Art. 9 1Le responsable informatique répond du bon fonctionnement de
-l'informatique (mise à disposition de matériel et de logiciels).
-5)
-
-2
-
-Teneur selon A du 25 novembre 2014 (FO 2014 N° 50) avec effet rétroactif au 1 er octobre
-2014 et A du 27 avril 2020 (FO 2020 N° 19) avec effet immédiat
-
-414.110.14
-2
-
-Il organise le service informatique en conséquence.
-
-3
-
-Il apporte son soutien aux directions d'unités dans les tâches liées à
-l'informatique.
-4
-
-Il apporte son soutien au directeur général pour assurer le bon
-fonctionnement de l'institution en général.
-Compétences du
-responsable de
-l'intendance
-
-Art. 10 1Le responsable de l'intendance coordonne et assure le suivi de
-l'entretien et de la maintenance des bâtiments.
-2
-
-Il apporte son soutien aux directions d'unités dans les tâches liées à
-l'intendance des bâtiments.
-3
-
-Il apporte son concours au directeur général pour assurer le bon
-fonctionnement de l'institution en général.
-Compétences du
-responsable
-qualité
-
-Art. 11
-qualité.
-
-1
-
-Le responsable qualité coordonne et assure le suivi de l'assurance
-
-2
-
-Il apporte son soutien aux directions d'unités dans les tâches liées au
-management.
-3
-
-Il apporte son soutien au directeur général pour assurer le bon
-fonctionnement de l'institution en général et des services généraux en
-particulier.
-
-B. Les unités
-Organisation des
-unités
-
-Art. 12 1Chaque unité est dirigée par un directeur qui dispose d'un
-secrétariat.
-2
-
-La structure interne, la répartition des attributions et le fonctionnement interne
-de l'unité sont définis dans un règlement.
-Compétences du
-directeur
-
-Art. 13 1Le directeur d'une unité collabore à la politique générale de
-l'établissement et assume le développement et la gestion de l'unité.
-Il définit l'organisation et met en œuvre la politique qualité de l'unité.
-
-2
-3
-
-Il est aussi l'interlocuteur des représentants dans son domaine d'activité du
-tissu socio-économique régional.
-4
-
-Il apporte son concours au directeur général à qui il rend compte de son
-activité.
-
-C. Les organes de direction
-Comité de
-direction
-
-Art. 14 1Le comité de direction est composé du directeur général, des
-directeurs des unités et du responsable ressources humaines.
-2
-
-Il assure la conduite générale de l'institution en définissant et en mettant en
-œuvre la politique générale, la coordination et en développant les synergies
-nécessaires.
-Comité de
-direction
-
-Art. 15 1Le comité de direction élargi comprend le comité de direction et les
-titulaires des fonctions concernés par les thèmes évoqués.
+Art. 16 1La personne en formation s’inscrit auprès du pôle concerné en
+respectant les procédures propres à chaque filière.
 
 3
 
 414.110.14
 2
 
-Il aborde les questions d'ordre général relatives à la conduite de
-l'établissement et constitue une plate-forme d'échanges.
-
-TITRE III
-Acquisition d'appareils et d'outillage
-Acquisition
-d'appareils et
-d'outillage
-
-Art. 16 1Les associations professionnelles peuvent être appelées à participer
-au financement des équipements destinés aux cours pratiques.
-2
-
-Les équipements acquis deviennent propriété de l'institution (Etat de
-Neuchâtel).
+La personne en formation à plein temps signe un contrat de formation avec le
+pôle. Ce contrat précise la profession dans laquelle la personne en formation
+s'est engagée.
 3
 
-La direction doit s'assurer de la couverture financière intégrale de telles
-acquisitions avant de passer commande.
-
-TITRE IV
-Mesures et sanctions
-Envers le
-personnel
-
-Art. 17 1La direction d'une unité est compétente pour prendre les mesures et
-sanctions nécessaires envers son personnel, en raison de prestations
-insuffisantes, de manquements graves ou d'inaptitudes.
-2
-
-Ces mesures sont précédées d'un entretien, qui précise la mesure définie,
-soit une remise à l'ordre, un rappel des tâches ou toute autre mesure
-appropriée.
-3
-
-Si, malgré la sanction prise, aucune amélioration n'est constatée dans un
-délai approprié, la direction de l'unité transmet le dossier à la direction
-générale qui statue.
-Envers les
+Les personnes en formation, ainsi que leurs représentants légaux prennent
+connaissance des règles de vie du pôle et s'engagent à les observer.
+Fichier des
 personnes en
 formation
 
-Art. 18 1Les mesures et sanctions en matière de discipline sont de la
-compétence de la direction de l'unité dont la personne en formation relève.
+Art. 17 1Le secrétariat met à jour les fichiers des personnes en formation. Ces
+fichiers comprennent des indications administratives usuelles notamment celles
+de la fiche cantonale de recensement ainsi que le relevé des résultats scolaires.
 2
 
-Ces mesures et sanctions sont détaillées dans le règlement interne de l'unité.
+Les personnes en formation doivent signaler au secrétariat tout changement de
+domicile ou d'état civil qui intervient dans leur situation personnelle ou dans celle
+de leurs représentants légaux si elles sont mineures.
+Fréquentation des
+cours
 
-Recours
-
-Art. 196) 1Les décisions rendues par la direction d'une unité peuvent faire
-l'objet d'un recours auprès de la direction générale dans un délai de 30 jours.
+Art. 18 1Les personnes en formation sont astreintes à suivre les cours
+auxquels elles sont inscrites, sauf dispense ou certificat médical.
 2
 
-Les décisions rendues par la direction générale peuvent faire l'objet d'un
-recours auprès du Département de la formation, de la digitalisation et des
-sports dans un délai de 30 jours.
+Les manifestations scolaires dépassant le cadre de l'horaire habituel peuvent
+être déclarées obligatoires par la direction du pôle.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19797), s'applique pour le surplus.
+Pour les personnes en formation duale, les justificatifs d'absences doivent être
+contresignés par la formatrice ou le formateur en entreprises auquel les
+absences sont systématiquement signalées.
+Lieux des cours
 
-TITRE V
-Dispositions finales
-Entrée en vigueur
+Art. 19 Les salles, les laboratoires et les ateliers ne sont accessibles aux
+personnes en formation qu'en présence des membres du personnel enseignant.
 
-6)
+Retards et départs
+anticipés
 
-7)
+Art. 20 1Les personnes en formation ne pouvant pas respecter l'horaire des
+cours du fait de contraintes liées à l’utilisation des transports publics adressent
+à la direction du pôle une demande d'autorisation pour retards ou départs
+anticipés.
+Les autorisations sont accordées pour une durée n’excédant jamais l’année
+scolaire en cours.
+2
+
+Congés
+
+Art. 21 1Les congés sont accordés uniquement en cas de force majeure, en
+principe pour les absences pour cause de maladie, d'accident, d’obligation de
+servir ou de décès d'un proche parent.
+2
+
+Pour les mineurs en formation, les demandes de congé doivent être signées par
+leurs représentants légaux.
+3
+
+Pour les personnes en apprentissage qui suivent leur formation en voie duale,
+les demandes de congé ou justificatifs d'absences doivent être contresignés par
+la formatrice ou le formateur en entreprises ; les absences leurs sont
+systématiquement signalées.
+4
+
+Lors de congé, les personnes en formation rattrapent par un travail personnel
+à domicile les cours manqués.
+Outils numériques
 
 4
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
-RSN 152.130
+Art. 22 Pendant les cours, l'utilisation d'outils numériques n’est autorisée que
+dans un cadre pédagogique, selon les consignes de l’enseignant-e et de la
+formatrice ou du formateur ou pour des raisons de compensation des
+désavantages validées.
 
 414.110.14
-Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008.
+Assuranceaccident
+
+Art. 23 1Dans le cadre des formations CFC à plein temps des pôles
+Technologies et Industrie, Arts appliqués, Santé et Social et la passerelle ACP,
+les personnes en formation doivent s’assurer auprès du CPNE. La part
+d’assurance-accident non professionnel de la personne en formation est alors
+facturée à cette dernière.
+2
+
+Les personnes en formation reçoivent une circulaire d'information en début de
+formation.
+Mesures et
+sécurité
+
+Art. 24 La direction générale du CPNE prend toutes les mesures qui découlent
+de l'application des dispositions légales et réglementaires en matière de sécurité
+notamment contre l'incendie, pour la prévention des accidents de travail et
+l'usage de produits toxiques.
+
+Ateliers,
+laboratoires et
+lieux de pratique
+professionnelle
+
+Art. 25 1L'habit de travail, les souliers de sécurité ainsi que le port des
+équipements de protection individuelle adaptés sont obligatoires dans les lieux
+de la pratique professionnelle.
+2
+
+Les machines, outillages et autres appareils ne pourront être utilisés, mis en
+marche ou sous tension qu'après vérification et instructions données par
+l'enseignant-e ou par la formatrice ou le formateur.
+3
+
+Les personnes en formation se conforment également aux règlements et
+prescriptions de sécurité affichés dans les lieux de la pratique professionnelle.
+Effets personnels
+
+Art. 26 Les personnes en formation sont responsables des effets personnels
+qu’elles ou ils déposent à l'intérieur des bâtiments.
+
+Section 5 : Évaluation, notation
+Notes et
+appréciations
+
+Art. 27
+
+1
+
+Les notes ou les appréciations ont pour but principal :
+
+a) d'évaluer le travail de la personne en formation ;
+b) de contrôler l’acquisition des compétences ;
+c) de situer la personne en formation à un moment donné, par rapport aux
+objectifs fixés ;
+d) d'évaluer les progrès.
+2
+
+Elles font partie intégrante de la qualification finale selon les plans de
+formation.
+D’autres systèmes d’appréciation peuvent être utilisés s’ils sont prévus dans
+les plans de formation.
+3
+
+Transmission des
+notes
+
+Art. 28 1Les notes obtenues aux épreuves d'évaluation sont communiquées
+aux personnes en formation conformément à l'arrêté concernant l'accès aux
+prestations du Service de l'enseignement obligatoire et du Service des
+formations postobligatoires et de l'orientation, du 30 octobre 20134). Elles ne
+sont pas disponibles en format papier.
+2
+
+Les enseignant-e-s ont la possibilité de demander à la formatrice ou au
+formateur en entreprise de viser les travaux ou les épreuves d’une personne en
+formation.
+4)
+
+RSN 410.194
 
 5
+
+414.110.14
+Bulletin scolaire
+
+Art. 29 Un bulletin scolaire contenant les résultats est établi à la fin de chaque
+semestre pour les formations professionnelles initiales et est disponible sur le
+Guichet unique (ci-après : GU). Il peut être transmis par courrier, sur demande
+écrite des parties au contrat non inscrites au GU.
+
+Réclamations
+
+Art. 30 Les réclamations éventuelles concernant le bulletin scolaire doivent être
+présentées et justifiées, par écrit à la direction du pôle, dans les 30 jours qui
+suivent la publication du bulletin scolaire sur le GU.
+
+Passage et
+passerelles
+
+Art. 31 1Selon les circonstances, un changement d'orientation ou de voie de
+formation est possible, avec l'aval de la direction du pôle, et pour les formations
+duales, des parties au contrat.
+2
+
+La personne en formation est responsable de la mise à niveau impliquée par le
+transfert.
+3
+
+Des passerelles entre les différentes formations postobligatoires sont
+possibles, dans les limites de la législation en vigueur.
+Cours d’appui
+
+Art. 32 Les personnes en formation professionnelle initiale qui rencontrent des
+difficultés peuvent bénéficier, dans la mesure de leur organisation par les pôles
+et sur une période déterminée, de cours d'appui, mis en place par les pôles et
+les entités concernés
+
+Section 6 : Dispositions financières, relations
+Factures
+
+Art. 33 1Les personnes en formation redevables du paiement de l’écolage, de
+la finance de cours, de la taxe forfaitaire ou d’autres émoluments, reçoivent une
+facture adressée par la direction générale du CPNE.
+2
+
+Elles peuvent demander un échelonnement de paiement de leur frais ou
+solliciter des renseignements s’agissant des bourses d’études auprès du
+secrétariat du pôle.
+Tout défaut de paiement peut entraîner, après avoir fait l’objet d’une
+procédure de rappel, une exclusion des cours.
+3
+
+Auditrices,
+auditeurs et
+candidat-e-s
+
+Art. 34 1Pour être admis aux cours, les candidat-e-s libres et les auditrices ou
+auditeurs s'acquittent de l’émolument fixé par le DFDS.
+2
+
+La directrice ou le directeur du pôle peut, en tout temps, leur retirer le droit
+d'assister aux cours si leur travail ou leur comportement ne donne pas
+satisfaction.
+Accord de
+collaboration
+
+Art. 35 1La directrice ou le directeur général-e peut conclure, dans la limite de
+ses compétences, des accords de collaboration et de partenariat avec d'autres
+institutions de formation.
+2
+
+Pour autant qu'ils s'inscrivent dans la mission générale du CPNE, de tels
+accords peuvent également être conclus avec des entreprises privées, des
+associations professionnelles ou des administrations publiques.
+Communication
+
+6
+
+Art. 36 La politique de communication interne est définie par la direction
+générale du CPNE.
+
+414.110.14
+Section 8 : Discipline
+Principe
+
+Art. 37 Tout manquement aux mesures d'ordre intérieur ou non-respect des
+prescriptions de l’établissement peut faire l'objet d'une sanction.
+
+Comportement
+
+Art. 38 Les règles de comportement dans les bâtiments et lors de
+manifestations scolaires et extra scolaires font l'objet de règlements et directives
+particulières. La personne en formation qui ne respecte pas ces règlements et
+directives encourt les sanctions prévues par le règlement.
+
+Sanctions envers
+les personnes en
+formation
+
+Art. 39 1Les sanctions suivantes peuvent être prises à l'encontre d'une
+personne en formation :
+a) par l'enseignant-e :
+- exclusion momentanée de la leçon ;
+- exigence d'un travail supplémentaire avec information au, à la maître- sse
+de classe ;
+- renvoi de la leçon avec information à la direction du pôle ;
+- renvoi du camp ou voyage d’étude, à charge de la personne en formation,
+avec information à la direction du pôle ainsi qu’au, à la représentant-e
+légal-e pour les mineur-e-s.
+b) par la directrice ou le directeur du pôle :
+- heures de retenue pour accomplir un travail supplémentaire ou des tâches
+d'intérêt général ;
+- avertissement écrit adressé à la personne en formation ou à ses
+représentants légaux si elle est mineure et, cas échéant, à la ou au
+responsable de la formation en entreprise ;
+- mise à pied avec information au service cantonal concerné ;
+- exclusion de la personne en formation avec information à la direction
+générale du CPNE et au service cantonal concerné.
+Une procédure d’exclusion à l'encontre d'une personne en formation duale ne
+peut être ouverte qu'avec l'accord du service cantonal concerné.
+2
+
+3
+
+Les personnes en formation sanctionnées d'une mise à pied sont tenues de
+mettre à jour leurs niveaux de connaissances et peuvent être soumises à
+d'éventuels travaux de rattrapage.
+Épreuves
+d’évaluations
+
+Art. 40 1La personne en formation doit rattraper dès son retour et selon les
+modalités fixées par l’enseignant-e concerné-e l’épreuve à laquelle elle a été
+absente.
+En cas de fraude ou d’absence injustifiée à une épreuve d’évaluation ou de
+rattrapage, la note de 1 est attribuée.
+2
+
+Dégâts
+
+Art. 41 Les personnes en formation sont responsables personnellement des
+dégâts commis dans les locaux ou au matériel mis à leur disposition. L'auteur
+ou les auteurs d'un dégât doivent s'annoncer immédiatement à la maîtresse ou
+au maître de classe ou en aviser le secrétariat.
+
+7
+
+414.110.14
+Surveillance
+
+Art. 42 1Les membres du personnel de l’établissement veille au respect des
+mesures d'ordre intérieur.
+2
+
+Au besoin, elles ou ils saisissent les organes de direction.
+
+Recours
+
+Art. 43 1Les décisions concernant l'application du présent règlement peuvent
+faire l'objet d'un recours dans un délai de 30 jours auprès de la directrice ou du
+directeur général-e du CPNE. La procédure est gratuite.
+2
+
+Les décisions de la directrice ou du directeur général-e du CPNE peuvent faire
+l’objet d’un recours dans un délai de 30 jours auprès du Département de la
+formation, de la digitalisation et des sports.
+3
+
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795),
+s'applique pour le surplus.
+
+Section 9 : Dispositions finales
+Abrogations
+
+Art. 44 Le présent règlement abroge les règlements suivants :
+a) le règlement organique du Centre interrégional de formation des
+Montagnes neuchâteloises (CIFOM), du 7 septembre 20076) ;
+b) le règlement organique du Centre cantonal de formation professionnelle du
+Littoral neuchâtelois (CPLN), du 20 août 20077) ;
+c) le règlement organique du Centre cantonal de formation professionnelle des
+métiers du bâtiment (CPMB), du 20 août 20078).
+
+Entrée en vigueur
+
+Art. 45 1Le présent règlement entre en vigueur avec effet rétroactif le 1er
+août 2022.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5)
+6)
+7)
+8)
+
+8
+
+RSN 152.130
+FO 2008 N° 28
+FO 2008 N° 28
+FO 2008 N° 28
