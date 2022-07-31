@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210622/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 portant introduction à la loi fédérale du 16 décembre 1983 sur
 l'acquisition d'immeubles par des personnes à l'étranger (Li LFAIE)
-du 25.09.1988 (état au 01.12.2021)
+du 25.09.1988 (état au 01.08.2022)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 36 de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE1)),
@@ -272,113 +272,106 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur 3) de la présente loi.
 A1 Annexe 1
 Art. A1-1
 1
-Sont réputées communes à vocation touristique au sens de l'article 7:
-a
+…*
+
 1)
 2)
 3)
 
-District de Bienne
-1. Bienne¹
 RS 211.412.41
 RS 211.412.411
 1. 12. 1988
 
 215.126.1
+2
+
+Sont réputées communes à vocation touristique au sens de l'article 7: *
+
+a
+
+Arrondissement administratif de Berne-Mittelland
+1. Bowil
+2. Guggisberg
+3. Linden
+4. Rüschegg
+Arrondissement administratif du Jura bernois
+1. Belprahon
+2. Plateau de Diesse
+3. Renan
+4. Saint-Imier
+5. Sonceboz-Sombeval
+6. Tramelan
+Arrondissement administratif de Biel/Bienne
+1. Bienne
+Arrondissement administratif de l'Emmental
+1. Huttwil
+2. Lützelflüh
+Arrondissement administratif de Frutigen et du Bas-Simmental
+1. Adelboden
+2. Aeschi bei Spiez
+3. Diemtigen
+4. Frutigen
+5. Kandergrund
+6. Kandersteg
+7. Reichenbach im Kandertal
+Arrondissement administratif d'Interlaken-Oberhasli
+1. Beatenberg
+2. Bönigen
+3. Brienz
+4. Brienzwiler
+5. Därligen
+6. Grindelwald
+7. Gündlischwand
+8. Guttannen
+9. Habkern
+10. Hasliberg
+11. Hofstetten bei Brienz
+12. Innertkirchen
+
 b
 
 c
-
 d
-
 e
-f
-g
 
-District de Courtelary
-1. Renan¹
-2. Saint-Imier¹
-4. Sonceboz-Sombeval
-3. Tramelan¹
-District de Frutigen
-1. Adelboden
-2. Aeschi bei Spiez
-3. * Frutigen
-4. Kandergrund¹
-5. Kandersteg
-6. * Reichenbach
-District d'Interlaken
-1. Beatenberg
-2. * Bönigen
-3. * Brienz
-4. * Brienzwiler
-5. Därligen
-6. * Grindelwald
-7. * Gründlischwand
-8. * Habkern
-9. * Hofstetten bei Brienz
-10. Iseltwald
-11. Lauterbrunnen
-12. * Lütschental
-13 * Niederried
-14. * Oberried
-15. Ringgenberg
-16. * Schwanden
-17. * Saxeten
-18. * Unterseen
-19. * Wilderswil
-District de Konolfingen
-1. Bowil¹
-2. Linden¹
-District de Moutier
-1. Belprahon¹
-District de La Neuveville
-1. Prêles¹
+f
 
 6
 
 7
-h
-i
-
-k
-
-l
-
-m
-n
-o
 
 215.126.1
-District du Bas-Simmental
-1. * Diemtigen
-District de l'Oberhasli
-1. Gadmen
-2. Guttannen¹
-3. Hasliberg
-4. * Innertkirchen
-5. Meiringen
-6. Schattenhalb¹
-District du Haut-Simmental
-1. Boltigen
-2. La Lenk
-3. Zweisimmen
-4. * St.Stephan
-District de Gessenay
-1. Gsteig
-2. Lauenen
-3. Gessenay
-District de Schwarzenbourg
-1. Guggisberg
-2. Rüschegg
-District de Thoune
-1. Hilterfingen¹
-2. Horrenbach-Buchen¹
-District de Trachselwald
-1. Huttwil¹
-2. Lützelflüh
 
-¹ Commune qui a introduit le blocage provisoire des autorisations
+13. Isteltwald
+14. Lauterbrunnen
+15. Lütschental
+16. Meiringen
+17. Niederried bei Interlaken
+18. Oberried am Brienzersee
+19. Ringgenberg
+20. Saxeten
+21. Schattenhalb
+22. Schwanden bei Brienz
+23. Unterseen
+24. Wilderswil
+g
+Arrondissement administratif du Haut-Simmental et de Gessenay
+1
+Boltigen
+2. Gsteig
+3. Lauenen
+4. La Lenk
+5. Gessenay
+6. St. Stephan
+7. Zweisimmen
+h
+Arrondissement administratif de Thoune
+1. Eriz
+2. Hilterfingen
+3. Horrenbach-Buchen
+3
+Les restrictions en vertu de l'article 9 peuvent être consultées sur Internet via
+le lien www.be.ch/acquisition-immeuble. *
 
 Berne, le 25 août 1987
 
@@ -653,6 +646,9 @@ Entrée en vigueur
 17.02.2021
 17.02.2021
 08.03.2021
+04.07.2022
+04.07.2022
+04.07.2022
 
 01.04.2021
 01.04.2021
@@ -666,6 +662,9 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.12.2021
+01.08.2022
+01.08.2022
+01.08.2022
 
 Elément
 
@@ -700,6 +699,9 @@ Art. 15
 Art. 15 al. 1
 Art. 15 al. 2
 Art. 8 al. 2
+Art. A1-1 al. 1
+Art. A1-1 al. 2
+Art. A1-1 al. 3
 
 introduit
 
@@ -743,6 +745,9 @@ titre modifié
 modifié
 modifié
 modifié
+abrogé
+introduit
+introduit
 
 21-016
 21-016
@@ -756,6 +761,9 @@ modifié
 21-016
 21-016
 21-094
+22-065
+22-065
+22-065
 
 215.126.1
 
@@ -800,6 +808,7 @@ Référence ROB
 30.06.1993
 29.10.1997
 17.02.2021
+04.07.2022
 10.11.1998
 
 Entrée en vigueur
@@ -833,6 +842,7 @@ Entrée en vigueur
 01.01.1993
 01.01.1998
 01.04.2021
+01.08.2022
 22.02.1999
 
 Texte législatif
@@ -865,6 +875,7 @@ Art. 15 al. 1
 Art. 15 al. 2
 Art. 15 al. 2
 Art. 15 al. 2
+Art. A1-1 al. 1
 Art. A1-1 al. 1, c,
 3.
 Art. A1-1 al. 1, c,
@@ -906,6 +917,7 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 introduit
 
 1988 d 226 | f 231
@@ -938,6 +950,7 @@ introduit
 1993 d 472 | f 494
 97-94
 21-016
+22-065
 99-9
 
 30.04.2001
@@ -1017,6 +1030,8 @@ Art. A1-1 al. 1, i,
 4.
 Art. A1-1 al. 1, k,
 4.
+Art. A1-1 al. 2
+Art. A1-1 al. 3
 
 introduit
 
@@ -1125,3 +1140,15 @@ introduit
 introduit
 
 97-32
+
+04.07.2022
+04.07.2022
+
+01.08.2022
+01.08.2022
+
+introduit
+introduit
+
+22-065
+22-065

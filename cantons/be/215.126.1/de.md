@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210622/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den
 Erwerb von Grundstücken durch Personen im Ausland (EG BewG)
-vom 25.09.1988 (Stand 01.12.2021)
+vom 25.09.1988 (Stand 01.08.2022)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 36 des Bundesgesetzes vom 16. Dezember 1983 über den
@@ -269,111 +269,102 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 3) dieses Gesetzes.
 A1 Anhang 1
 Art. A1-1
 1
-Als Fremdenverkehrsgemeinden im Sinn von Artikel 7 gelten:
+…*
+2
+
 a
+
 b
 
-c
 2)
 3)
 
-Amtsbezirk Biel
-1. Biel¹
-Amtsbezirk Courtelary
-1. Renan¹
-2. Saint-Imier¹
-4. Sonceboz-Sombeval
-3. Tramelan¹
-Amtsbezirk Frutigen
-1. Adelboden
+Als Fremdenverkehrsgemeinden im Sinn von Artikel 7 gelten: *
+Verwaltungskreis Bern-Mittelland
+1. Bowil
+2. Guggisberg
+3. Linden
+4. Rüschegg
+Verwaltungskreis Berner Jura
+1. Belprahon
 SR 211.412.411
 1. 12. 1988
 
 215.126.1
 
+c
 d
-
 e
-f
-g
-h
-i
 
+f
+
+2. Plateau de Diesse
+3. Renan
+4. Saint-Imier
+5. Sonceboz-Sombeval
+6. Tramelan
+Verwaltungskreis Biel/Bienne
+1. Biel
+Verwaltungskreis Emmental
+1. Huttwil
+2. Lützelflüh
+Verwaltungskreis Frutigen-Niedersimmental
+1. Adelboden
 2. Aeschi bei Spiez
-3. * Frutigen
-4. Kandergrund¹
-5. Kandersteg
-6. * Reichenbach
-Amtsbezirk Interlaken
+3. Diemtigen
+4. Frutigen
+5. Kandergrund
+6. Kandersteg
+7. Reichenbach im Kandertal
+Verwaltungskreis Interlaken-Oberhasli
 1. Beatenberg
-2. * Bönigen
-3. * Brienz
-4. * Brienzwiler
+2. Bönigen
+3. Brienz
+4. Brienzwiler
 5. Därligen
-6. * Grindelwald
-7. * Gündlischwand
-8. * Habkern
-9. * Hofstetten bei Brienz
-10. Iseltwald
-11. Lauterbrunnen
-12. * Lütschental
-13 * Niederried
-14. * Oberried
-15. Ringgenberg
-16. * Saxeten
-17. * Schwanden
-18. * Unterseen
-19. * Wilderswil
-Amtsbezirk Konolfingen
-1. Bowil¹
-2. Linden¹
-Amtsbezirk Moutier
-1. Belprahon¹
-Amtsbezirk La Neuveville
-1. Prêles¹
-Amtsbezirk Niedersimmental
-1. * Diemtigen
-Amtsbezirk Oberhasli
-1. Gadmen
-2. Guttannen¹
-3. Hasliberg
-4. * Innertkirchen
+6. Grindelwald
+7. Gündlischwand
+8. Guttannen
+9. Habkern
+10. Hasliberg
+11. Hofstetten bei Brienz
+12. Innertkirchen
+13. Isteltwald
+14. Lauterbrunnen
+15. Lütschental
+16. Meiringen
+17. Niederried bei Interlaken
+18. Oberried am Brienzersee
+19. Ringgenberg
+20. Saxeten
 
 6
 
 7
 
-k
-
-l
-
-m
-n
-o
-
 215.126.1
-5. Meiringen
-6. Schattenhalb¹
-Amtsbezirk Obersimmental
-1. Boltigen
-2. Lenk
-3. Zweisimmen
-4. * St. Stephan
-Amtsbezirk Saanen
-1. Gsteig
-2. Lauenen
-3. Saanen
-Amtsbezirk Schwarzenburg
-1. Guggisberg
-2. Rüschegg
-Amtsbezirk Thun
-1. Hilterfingen¹
-2. Horrenbach-Buchen¹
-Amtsbezirk Trachselwald
-1. Huttwil¹
-2. Lützelflüh
 
-¹ vorläufig gesperrt
+21. Schattenhalb
+22. Schwanden bei Brienz
+23. Unterseen
+24. Wilderswil
+g
+Verwaltungskreis Obersimmental-Saanen
+1
+Boltigen
+2. Gsteig
+3. Lauenen
+4. Lenk
+5. Saanen
+6. St. Stephan
+7. Zweisimmen
+h
+Verwaltungskreis Thun
+1. Eriz
+2. Hilterfingen
+3. Horrenbach-Buchen
+3
+Einschränkungen gemäss Artikel 9 sind auf Internet verfügbar unter: www.be.ch/grundstueckerwerb. *
 
 Bern, 25. August 1987
 
@@ -651,6 +642,9 @@ Inkrafttreten
 17.02.2021
 17.02.2021
 08.03.2021
+04.07.2022
+04.07.2022
+04.07.2022
 
 01.04.2021
 01.04.2021
@@ -664,6 +658,9 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.12.2021
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Art. A1-1 Abs. 1,
@@ -691,6 +688,9 @@ Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 2
 Art. 8 Abs. 2
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 2
+Art. A1-1 Abs. 3
 
 Änderung
 eingefügt
@@ -732,6 +732,9 @@ Titel geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
 
 21-016
 21-016
@@ -745,6 +748,9 @@ geändert
 21-016
 21-016
 21-094
+22-065
+22-065
+22-065
 
 215.126.1
 
@@ -782,6 +788,7 @@ Art. 15 Abs. 1
 Art. 15 Abs. 2
 Art. 15 Abs. 2
 Art. 15 Abs. 2
+Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1,
 c, 3.
 Art. A1-1 Abs. 1,
@@ -792,8 +799,6 @@ Art. A1-1 Abs. 1,
 d, 3.
 Art. A1-1 Abs. 1,
 d, 4.
-Art. A1-1 Abs. 1,
-d, 6.
 
 Beschluss
 25.09.1988
@@ -826,6 +831,7 @@ Beschluss
 30.06.1993
 29.10.1997
 17.02.2021
+04.07.2022
 10.11.1998
 
 Inkrafttreten
@@ -859,6 +865,7 @@ Inkrafttreten
 01.01.1993
 01.01.1998
 01.04.2021
+01.08.2022
 22.02.1999
 
 Änderung
@@ -892,6 +899,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 
 BAG-Fundstelle
@@ -925,6 +933,7 @@ BAG-Fundstelle
 1993 d 472 | f 494
 97-94
 21-016
+22-065
 99-9
 
 30.04.2001
@@ -959,16 +968,10 @@ geändert
 
 02-56
 
-22.09.1997
-
-26.01.1998
-
-eingefügt
-
-98-1
-
 11
 Element
+Art. A1-1 Abs. 1,
+d, 6.
 Art. A1-1 Abs. 1,
 d, 7.
 Art. A1-1 Abs. 1,
@@ -995,18 +998,28 @@ Art. A1-1 Abs. 1,
 i, 4.
 Art. A1-1 Abs. 1,
 k, 4.
+Art. A1-1 Abs. 2
+Art. A1-1 Abs. 3
 
 215.126.1
 Beschluss
-29.04.2005
+22.09.1997
 
 Inkrafttreten
-25.07.2005
+26.01.1998
 
 Änderung
 eingefügt
 
 BAG-Fundstelle
+98-1
+
+29.04.2005
+
+25.07.2005
+
+eingefügt
+
 05-53
 
 07.11.2000
@@ -1104,3 +1117,15 @@ eingefügt
 eingefügt
 
 97-32
+
+04.07.2022
+04.07.2022
+
+01.08.2022
+01.08.2022
+
+eingefügt
+eingefügt
+
+22-065
+22-065
