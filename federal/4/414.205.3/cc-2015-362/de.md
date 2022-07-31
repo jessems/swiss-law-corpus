@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220101-de-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220801-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 Verordnung des Hochschulrates <br>über die Akkreditierung im Hochschulbereich
 
-(Akkreditierungsverordnung HFKG)**[^1]**
+(Akkreditierungsverordnung HFKG)[^1]
 
-vom 28. Mai 2015 (Stand am 1. Januar 2022)
+vom 28. Mai 2015 (Stand am 1. August 2022)
 
 Der Hochschulrat,
 
 gestützt auf Artikel 30 Absatz 2 des Hochschulförderungs- und <br>-koordinationsgesetzes vom 30. September 2011[^2] (HFKG) <br>und auf Artikel 2 Absatz 2 Buchstabe b Ziffer 1 der Vereinbarung vom 26. Februar 2015[^3] zwischen dem Bund und den Kantonen über die Zusammenarbeit im Hochschulbereich,
 
-verordnet:*[^4]*
+verordnet:[^4]
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -31,7 +31,7 @@ Diese Verordnung[^5] konkretisiert die Voraussetzungen für die institutionelle 
 
 - a. die Voraussetzungen für die Zulassung zum Akkreditierungsverfahren;
 - b. die Voraussetzungen für die institutionelle Akkreditierung und die Programmakkreditierung und die Wirkungen der institutionellen Akkreditierung;
-- c.[^6] das Verfahren der erstmaligen Akkreditierung;
+- c.[^6] das Verfahren der erstmaligen Akkreditierung und der ersten Erneuerung der Akkreditierung;
 - d. die in den Verfahren anzuwendenden Qualitätsstandards.
 
 ###### Art. 2 Studienprogramme
@@ -122,11 +122,11 @@ Studienprogramme akkreditierter Hochschulen oder anderer Institutionen des Hochs
 
 <sup>3</sup> Ist eine pädagogische Hochschule in eine Fachhochschule integriert, so erhält die Fachhochschule das Bezeichnungsrecht für die pädagogische Hochschule im Rahmen der institutionellen Akkreditierung der Fachhochschule.
 
-# 5. Abschnitt: Verfahren der erstmaligen Akkreditierung[^13]
+# 5. Abschnitt: Verfahren der erstmaligen Akkreditierung und der ersten Erneuerung der Akkreditierung[^13]
 
 ###### Art. 8a[^14]
 
-Die Bestimmungen dieses Abschnitts regeln das Verfahren der erstmaligen Akkreditierung.
+Die Bestimmungen dieses Abschnitts regeln das Verfahren der erstmaligen Akkreditierung und der ersten Erneuerung der Akkreditierung.
 
 ###### Art. 9 Allgemeine Bestimmungen
 
@@ -359,15 +359,15 @@ Anhang 2
 [^3]: SR 414.205
 [^4]: Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375).
 [^5]: Ausdruck gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^6]: Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375).
+[^6]: Fassung gemäss Ziff. I der V des Hochschulrats vom 19. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 342).
 [^7]: ECTS = European Credit Transfer System
 [^8]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
 [^9]: Aufgehoben durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5929).
 [^10]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10; 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
 [^11]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
 [^12]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^13]: Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375).
-[^14]: Eingefügt durch Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375).
+[^13]: Fassung gemäss Ziff. I der V des Hochschulrats vom 19. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 342).
+[^14]: Eingefügt durch Ziff. I der V des Hochschulrats vom 23. Nov. 2017 (AS 2017 7375). Fassung gemäss Ziff. I der V des Hochschulrats vom 19. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 342).
 [^15]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
 [^16]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
 [^17]: SR 172.021

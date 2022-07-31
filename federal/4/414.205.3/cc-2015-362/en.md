@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Guidelines of the Higher Education Council of 28 May 2015 for accreditation within the higher education sector (HEdA Accreditation Guidelines)"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220101-en-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220801/en/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220801-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,15 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance <br>of the Higher Education Council on<br>Accreditation within the Higher Education Sector
 
-(HEdA Accreditation Ordinance)**[^1]**
+(HEdA Accreditation Ordinance)[^1]
 
-of 28 May 2015 (Status as of 1 January 2022)
+of 28 May 2015 (Status as of 1 August 2022)
 
 The Higher Education Council,
 
 on the basis of Article 30 paragraph 2 of the Higher Education Act of <br>30 September 2011<sup>[^2]</sup> (HEdA) and Article 2 paragraph 2 letter b number 1 of the Federal-Cantonal Agreement of 26 February 2015[^3] on Cooperation in Higher Education,
 
-ordains:*[^4]*
+ordains:[^4]
 
 # Section 1 General Provisions
 
@@ -33,7 +33,7 @@ This Ordinance[^5] specifies the conditions for institutional accreditation unde
 
 - a. the admission requirements for accreditation procedures;
 - b. the conditions for institutional accreditation and programme accreditation;
-- c.[^6] the procedure for first-time accreditation;
+- c.[^6] the procedure for first-time accreditation, and the first renewal of accreditation;
 - d. the quality standards to be applied in the procedures.
 
 ###### Art. 2 Study programmes
@@ -70,7 +70,6 @@ Higher education institutions or other institutions within the higher education 
 - d. they have a quality assurance system in place (Art. 30 para. 1 let. a HEdA);
 - e. they are compatible with the European Higher Education Area;
 - f. they have infrastructure and staff in Switzerland for teaching, research and services appropriate to their type and profile;
-- [tab]
 - g.[^9] ...
 - h. they have the resources to continue their operations over the long-term (Art. 30 para. 1 let. c HEdA) and have taken measures to ensure that their students can complete a study programme;
 - i. they are legal entities in Switzerland.
@@ -125,11 +124,11 @@ The study programme of an accredited higher education institution or other insti
 
 <sup>3</sup> If a university of teacher education is part of a university of applied sciences, the university of applied sciences is entitled to use the reserved designation for the university of teacher education in the context of institutional accreditation of the university of applied sciences.
 
-# Section 5 Procedure for First-time Accreditation[^13]
+# Section 5 Procedure for First-time Accreditation and the First Renewal of Accreditation[^13]
 
 ###### Art. 8a[^14]
 
-The provisions of this Section set out the procedure for first-time accreditation.
+The provisions of this Section set out the procedure for first-time accreditation and the first renewal of accreditation.
 
 ###### Art. 9 General provisions
 
@@ -215,7 +214,7 @@ The following apply to the composition of the group of experts:
 The Accreditation Council may:
 
 - a. grant accreditation unconditionally;
-- b, grant accreditation subject to conditions;
+- b. grant accreditation subject to conditions;
 - c. refuse accreditation.
 
 <sup>3</sup> It shall, in the context of the accreditation decision, determine the deadline and means of verifying whether the conditions have been met.
@@ -357,20 +356,20 @@ Annex 2
 - 4.1 Managing the study programme shall take into consideration the interests of the relevant interest groups and allow for the necessary developments to be achieved.
 - 4.2 The study programme shall be an integral component of the quality assurance system of the higher education institution or other institution within the higher education sector.
 
-[^1]: Amended by No I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in force since 1 Jan. 2018 (AS 2017 7375).
+[^1]: Amended by No I of the O of the Higher Education Council of 23 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7375).
 [^2]: SR 414.20
 [^3]: SR 414.205
-[^4]: Amended by No I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in force since 1 Jan. 2018 (AS 2017 7375).
-[^5]: Term in accordance with No I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in force since 1 Jan. 2018 (AS 2017 7375). The term is used throughout the entire act.
-[^6]: Amended by No I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in force since 1 Jan. 2018 (AS 2017 7375).
+[^4]: Amended by No I of the O of the Higher Education Council of 23 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7375).
+[^5]: Term in accordance with No I of the O of the Higher Education Council of 23 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7375). The term is used throughout the entire act.
+[^6]: Amended by No I of the O of the Higher Education Council of 19 May 2022, in force since 1 Aug. 2022 (AS 2022 342).
 [^7]: ECTS = European Credit Transfer System
 [^8]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
 [^9]: Repealed by No I of the O of the Higher Education Council of 26 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5929).
 [^10]: [AS 2000 948; 2003 187 Annex No II 3; 2004 2013; 2007 5779 No II 5; 2008 307, 3437 No II 18; 2012 3655 No I 10; 2011 5871. AS 2014 4103 Annex No I 1]
 [^11]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Annex No 37; 2012 3655 No I 11; AS 2014 4103 Annex No I 2]
 [^12]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
-[^13]: Amended by No I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in force since 1 Jan. 2018 (AS 2017 7375).
-[^14]: Inserted by No I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in force since 1 Jan. 2018 (AS 2017 7375).
+[^13]: Amended by No I of the O of the Higher Education Council of 19 May 2022, in force since 1 Aug. 2022 (AS 2022 342).
+[^14]: Inserted by No I of the O of the Higher Education Council of 23 Nov. 2017 (AS 2017 7375). Amended by No I of the O of the Higher Education Council of 19 May 2022, in force since 1 Aug. 2022 (AS 2022 342).
 [^15]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
 [^16]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
 [^17]: SR 172.021
