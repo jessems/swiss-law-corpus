@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7289/show_as_json"
+version: "2022-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'enseignement secondaire supérieur
 
 (RESS)
 
-du 26.05.2021 (version entrée en vigueur le 01.02.2022)
+du 26.05.2021 (version entrée en vigueur le 01.08.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -652,7 +652,7 @@ Arrête:
 
 <sup>1</sup> En vue de garantir la qualité et la cohérence du système éducatif fribourgeois ainsi que pour assurer son pilotage, les notes du bulletin scolaire des élèves peuvent être communiquées à la fin du premier semestre et/ou à la fin de la première année aux directions des écoles du cycle d'orientation dont ils sont issus.
 
-<sup>2</sup> Afin de faciliter l'accès aux services de formation en ligne, les données suivantes concernant les élèves, les enseignants et enseignantes ainsi que le personnel administratif peuvent être transmises à la fédération des services d'identité de l'espace suisse de formation, mandatée par la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP):
+<sup>2</sup> Afin de faciliter l'accès aux services de formation en ligne, les données suivantes concernant les élèves, les enseignants et enseignantes ainsi que le personnel administratif peuvent être transmises, pour traitement, à la fédération des services d'identité de l'espace suisse de formation, mandatée par la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP):
 
 - a) le prénom et le nom;
 - b) la date de naissance;
@@ -660,7 +660,7 @@ Arrête:
 - d) le rôle ou la fonction;
 - e) l'établissement scolaire, la voie de formation et le degré;
 - f) le canton de domicile;
-- g) l'identificateur technique.
+- g) l'identificateur technique (NAVS 13).
 
 <sup>3</sup> Afin de permettre l'organisation des cours interentreprises et des examens de la partie entreprise de la formation commerciale en école à plein temps, les données suivantes peuvent être transmises aux branches de formation et d'examens reconnues par le SEFRI:
 
@@ -1215,6 +1215,8 @@ Arrête:
 | 04.03.2022 | Art. 116 al. 3 | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 117 al. 1, b) | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 117 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 14.06.2022 | Art. 71 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 71 al. 2, g) | modifié | 01.08.2022 | 2022_066 |
 
 # Tableau des modifications – Par article
 
@@ -1249,6 +1251,8 @@ Arrête:
 | Art. 68 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 68 al. 3 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 70 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 71 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 71 al. 2, g) | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 73 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 74 al. 5 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 82 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
