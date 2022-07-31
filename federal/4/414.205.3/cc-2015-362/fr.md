@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Ordonnance du Conseil des hautes écoles du 28 mai 2015 pour l'accréditation dans le domaine des hautes écoles (Ordonnance d'accréditation LEHE)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220101-fr-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220801-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 Ordonnance du Conseil des hautes écoles <br>pour l’accréditation dans le domaine des hautes écoles
 
-(Ordonnance d’accréditation LEHE)**[^1]**
+(Ordonnance d’accréditation LEHE)[^1]
 
-du 28 mai 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 28 mai 2015 (État le 1<sup>er</sup> août 2022)
 
 Le Conseil des hautes écoles,
 
-vu l’art. 30, al. 2, de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^2],<br>vu l’art. 2, al. 2, let. b, ch. 1, de la Convention du 26 février 2015 entre la Confédération et les cantons sur la coopération dans le domaine des hautes écoles[^3],
+vu l’art. 30, al. 2, de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^2], <br>vu l’art. 2, al. 2, let. b, ch. 1, de la Convention du 26 février 2015 entre la Confédération et les cantons sur la coopération dans le domaine des hautes écoles[^3],
 
-arrête:*[^4]*
+arrête:[^4]
 
 # Section 1 Dispositions générales
 
@@ -31,7 +31,7 @@ La présente ordonnance[^5] précise les conditions de l’accréditation instit
 
 - a. les conditions de l’admission à la procédure d’accréditation;
 - b. les conditions pour l’accréditation institutionnelle et l’accréditation de programmes et les effets de l’accréditation institutionnelle;
-- c.[^6] la procédure de l’accréditation initiale;
+- c.[^6] la procédure de l’accréditation initiale et du premier renouvellement de l’accréditation;
 - d. les standards de qualité devant être appliqués dans les procédures.
 
 ###### Art. 2 Programmes d’études
@@ -122,11 +122,11 @@ Les programmes d’études de hautes écoles ou d’autres institutions du domai
 
 <sup>3</sup> Dans le cas d’une haute école pédagogique intégrée dans une haute école spécialisée, la haute école spécialisée reçoit le droit à l’appellation pour la haute école pédagogique dans le cadre de l’accréditation institutionnelle de la haute école spécialisée.
 
-# Section 5 Procédure de l’accréditation initiale[^13]
+# Section 5 <br>Procédure de l’accréditation initiale et du premier renouvellement de l’accréditation [^13]
 
 ###### Art. 8a[^14]
 
-Les dispositions de la présente section règlent la procédure de l’accréditation initiale.
+Les dispositions de la présente section règlent la procédure de l’accréditation initiale et du premier renouvellement de l’accréditation.
 
 ###### Art. 9 Dispositions générales
 
@@ -359,15 +359,15 @@ Annexe 2
 [^3]: RS 414.205
 [^4]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7375).
 [^5]: Nouvelle expression selon le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7375). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7375).
+[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 19 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 342).
 [^7]: ECTS = European Credit Transfer System
 [^8]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
 [^9]: Abrogée par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5929).
 [^10]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
 [^11]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]
 [^12]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^13]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7375).
-[^14]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7375).
+[^13]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 19 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 342).
+[^14]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017 (RO 2017 7375). Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 19 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 342).
 [^15]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
 [^16]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
 [^17]: RS 172.021
