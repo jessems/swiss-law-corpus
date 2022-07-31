@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210599/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 545a
 Studien- und Prüfungsordnung
 der Wirtschaftswissenschaftlichen Fakultät der
 Universität Luzern
-vom 24. Januar 2018 (Stand 1. November 2021)
+vom 24. Januar 2018 (Stand 1. August 2022)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -542,9 +542,9 @@ Nr. 545a
 Studienausschluss
 Die Credits aller nichtbestandenen Studienleistungen (Fehlversuche) werden summiert,
 ausgenommen ist ein Fehlversuch bei der Bachelor- bzw. Masterarbeit. Erreicht die Gesamtsumme aller nicht bestandenen Studienleistungen das Äquivalent von 60 Credits
-(Bachelorstufe) bzw. 30 Credits (Masterstufe), wird die Studentin oder der Student vom
+(Bachelorstufe) bzw. 24 Credits (Masterstufe), wird die Studentin oder der Student vom
 Studium und der bzw. den betreffenden Studienrichtungen endgültig ausgeschlossen.
-Der Ausschluss wird von der Fakultät verfügt.
+Der Ausschluss wird von der Fakultät verfügt. *
 1
 
 2
@@ -763,6 +763,7 @@ Erlass
 § 30 Abs. 2
 § 31 Abs. 1
 § 32 Abs. 1
+§ 35 Abs. 1
 § 37 Abs. 2
 § 38 Abs. 1bis
 § 39 Abs. 1
@@ -797,6 +798,7 @@ Beschlussdatum
 19.12.2018
 20.10.2021
 20.10.2021
+20.10.2021
 19.12.2018
 20.10.2021
 20.10.2021
@@ -827,6 +829,7 @@ Inkrafttreten
 01.04.2020
 01.01.2019
 01.01.2019
+01.08.2022
 01.11.2021
 01.11.2021
 01.01.2019
@@ -848,6 +851,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -891,6 +895,7 @@ G 2020-025
 G 2020-025
 G 2018-106
 G 2018-106
+G 2021-076
 G 2021-076
 G 2021-076
 G 2018-106
@@ -935,6 +940,7 @@ Beschlussdatum
 20.10.2021
 20.10.2021
 20.10.2021
+20.10.2021
 
 Inkrafttreten
 01.08.2018
@@ -962,6 +968,7 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.11.2021
+01.08.2022
 01.11.2021
 01.11.2021
 01.11.2021
@@ -994,6 +1001,7 @@ Erlass
 § 17 Abs. 2
 § 17 Abs. 3
 § 21 Abs. 2, c.
+§ 35 Abs. 1
 § 37 Abs. 2
 § 38 Abs. 1bis
 § 40 Abs. 3
@@ -1027,6 +1035,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -1055,6 +1064,7 @@ G 2020-025
 G 2020-025
 G 2020-025
 G 2020-025
+G 2021-076
 G 2021-076
 G 2021-076
 G 2021-076
