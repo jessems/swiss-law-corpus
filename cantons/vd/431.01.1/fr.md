@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "431.01.1"
 title: "RÈGLEMENT d'application de la loi du 15 septembre 1999 sur la statistique cantonale"
 lang: "fr"
-version: "2022-04-13"
-source: "https://www.lexfind.ch/tolv/219238/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21895"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 13.04.2022 jusqu'au 31.07.2022 (Actuelle)
-Document généré le : 21.06.2022
+Entrée en vigueur dès le 01.08.2022 (Actuelle)
+Document généré le : 01.08.2022
 
 RÈGLEMENT
 431.01.1
@@ -401,7 +401,7 @@ Entrée en vigueur
 
 immédiatement en vigueur.
 
-Annexes 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14
+Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
 1. Enquêtes
 
 Modifié par le règlement du 05.05.2000 entré en vigueur le 05.05.2000
@@ -418,6 +418,8 @@ Modifié par le règlement du 28.04.2004 entré en vigueur le 01.05.2004
 Modifié par le règlement du 25.08.2004 entré en vigueur le 01.09.2004
 8
 Modifié par le règlement du 16.08.2006 entré en vigueur le 16.08.2006
+9
+Modifié par le arrêté du 12.08.2009 entré en vigueur le 01.09.2009
 10 Modifié par le règlement du 12.08.2009 entré en vigueur le 01.09.2009
 11 Modifié par le arrêté du 03.03.2010 entré en vigueur le 01.04.2010
 12 Modifié par le arrêté du 07.09.2011 entré en vigueur le 01.09.2011
@@ -432,13 +434,12 @@ Enquêtes
 
 ANNEXE
 
-Enquêtes réalisées en application des articles 8 et 9
-de la loi sur la statistique cantonale A
+Enquêtes réalisées en application des articles 8 et
+9 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -449,7 +450,7 @@ Objet de l’enquête
 
 Nombre, surfaces et caractéristiques des
 locaux industriels et commerciaux vacants
-par catégorie
+par catégorie.
 
 Type et méthode de l’enquête
 
@@ -488,7 +489,7 @@ But de l’enquête
 
 Suivre l’évolution des surfaces
 commerciales et industrielles vacantes dans
-les communes vaudoises
+les communes vaudoises.
 
 Fiche no 1
 
@@ -508,8 +509,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -522,7 +522,7 @@ Estimation des quantités de déchets
 collectés annuellement par catégorie,
 destinataires et transporteurs,
 caractéristiques diverses relatives à la
-gestion des déchets
+gestion des déchets.
 
 Type et méthode de l’enquête
 
@@ -561,7 +561,7 @@ Coût de l’enquête pour le canton
 But de l’enquête
 
 Connaître les flux de déchets collectés par
-les communes et leur destination finale
+les communes et leur destination finale.
 
 Fiche no 3
 
@@ -574,8 +574,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -587,7 +586,7 @@ Objet de l’enquête
 
 Nombre d’entreprises et de personnes
 occupées par branche d’activité et catégorie
-de personnel
+de personnel.
 
 Type et méthode de l’enquête
 
@@ -625,7 +624,7 @@ But de l’enquête
 
 Suivre l’évolution trimestrielle des emplois
 et des entreprises dans le domaine de la
-construction
+construction.
 
 Fiche no 4
 
@@ -645,8 +644,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -659,7 +657,8 @@ Objet de l’enquête
 
 Relevé de l’établissement de provenance, de
 l’établissement de destination et de la
-localité de domicile des patients hospitalisés
+localité de domicile des patients
+hospitalisés.
 
 Type et méthode de l’enquête
 
@@ -692,7 +691,7 @@ l’organisation des relevés d’informations
 hospitalières.
 Ce relevé complète la statistique médicale
 des hôpitaux, volet de la statistique fédérale
-des établissements de santé
+des établissements de santé.
 
 Coût de l’enquête pour le canton
 
@@ -702,7 +701,7 @@ But de l’enquête
 
 Améliorer l’information sur les flux de
 patients entre les établissements et les
-régions
+régions.
 
 Fiche no 6
 
@@ -715,8 +714,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -729,7 +727,7 @@ les établissements médico-sociaux (EMS).
 Variables relevées : identifiant anonyme,
 date de naissance, sexe, commune dernier
 domicile, provenance, date d’entrée, statut
-du pensionnaire, type de cas, type de séjour
+du pensionnaire, type de cas, type de séjour.
 
 Type et méthode de l’enquête
 
@@ -768,7 +766,7 @@ But de l’enquête
 
 Connaître le nombre et les caractéristiques
 des personnes hébergées dans le canton et
-suivre leur évolution dans le temps
+suivre leur évolution dans le temps.
 
 Fiche no 7
 
@@ -781,8 +779,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -794,7 +791,7 @@ Objet de l’enquête
 Relevé des prestations consommées chaque
 jour par les clients des unités d’accueil
 temporaire, date de naissance du client et sa
-commune de domicile
+commune de domicile.
 
 Type et méthode de l’enquête
 
@@ -836,7 +833,7 @@ Connaître les prestations reçues par les
 personnes fréquentant une unité d’accueil
 temporaire, ainsi que les caractéristiques de
 ces personnes et suivre l’évolution de ce
-mode de prise en charge
+mode de prise en charge.
 
 Fiche no 8
 
@@ -850,8 +847,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -862,7 +858,7 @@ Objet de l’enquête
 
 Effectif de la population résidante suisse
 (Suisses établis et Suisses en séjour) selon le
-sexe et deux groupes d’âge
+sexe et deux groupes d’âge.
 
 Type et méthode de l’enquête
 
@@ -901,7 +897,7 @@ possibilités.
 De même, les communes disposant d’une
 information sur leur population par âge (et
 non pas par groupe d’âge) sont priées de
-fournir cette information
+fournir cette information.
 
 Coût de l’enquête pour le canton
 
@@ -916,7 +912,7 @@ des communes au 31 décembre à des fins
 administratives (calcul des subsides ou
 contributions des communes), à des fins
 descriptives, d’analyse démographique et de
-perspectives démographiques
+perspectives démographiques.
 
 Fiche no 9
 
@@ -929,8 +925,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -941,7 +936,7 @@ Objet de l’enquête
 
 Nombre d’arrivées et de départs de Suisses
 établis par commune selon le sexe, l’âge et
-le type de mouvement
+le type de mouvement.
 
 Type et méthode de l’enquête
 
@@ -983,7 +978,7 @@ canton. Cette statistique est indispensable
 pour estimer la structure par âge de la
 population des communes et du canton et un
 élément important pour l’établissement de
-perspectives démographiques régionalisées
+perspectives démographiques régionalisées.
 
 Fiche no 10
 
@@ -996,8 +991,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 Service de l’enseignement spécialisé (SES)
 
 Définition de l’enquête
@@ -1013,7 +1007,7 @@ Variables relevées: nom, date de naissance,
 sexe, lieu de naissance, nationalité, langue
 maternelle, domicile, type de handicap
 (principal et associé), types d’enseignements
-suivis, types d’enseignements antérieurs
+suivis, types d’enseignements antérieurs.
 
 Type et méthode de l’enquête
 
@@ -1045,7 +1039,7 @@ Dispositions particulières
 Ce recensement complète les résultats
 obtenus par le recensement scolaire géré par
 le DFJ, lequel comprend les classes de
-développement
+développement.
 
 Coût de l’enquête pour le canton
 
@@ -1065,13 +1059,12 @@ Adoptée par le Conseil d’Etat le 07.02.2000
 
 13/31
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 Office cantonal d’orientation scolaire et
 professionnelle (OCOSP)
 
@@ -1088,14 +1081,14 @@ relevées: identifiant d’élève, sexe, date de
 naissance, nationalité, nombre d’années de
 scolarisation en langue française, type de
 scolarité, nombre de stages, solutions à court
-terme, type de formation envisagée
+terme, type de formation envisagée.
 
 Type et méthode de l’enquête
 
 Enquête partielle basée sur un questionnaire
 rempli par les conseillers en orientation à
 partir des dossiers des élèves qu’ils ont
-rencontrés
+rencontrés.
 
 Milieux interrogés
 
@@ -1143,13 +1136,12 @@ et modifiée par règlement du 18.12.2003
 
 15/31
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD) et
 Office cantonal d’orientation scolaire et
 professionnelle (OCOSP)
 
@@ -1166,13 +1158,13 @@ gymnase. Variables relevées: sexe, date de
 naissance, domicile, nationalité, gymnase,
 déroulement des études au gymnase, projet à
 court terme, projet de formation, projet de
-profession
+profession.
 
 Type et méthode de l’enquête
 
 Enquête basée sur un questionnaire rempli
 par les gymnasiens. L’enquête cherche à
-être exhaustive
+être exhaustive.
 
 Milieux interrogés
 
@@ -1223,13 +1215,12 @@ et modifiée par règlement du 18.12.2003
 
 17/31
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -1248,7 +1239,8 @@ l’année, des admissions par transfert interne
 durant l’année, du nombre de sorties durant
 l’année, des sorties par transfert interne
 durant l’année. Relevé du nombre de cas
-ambulatoires (patients traités) durant l’année
+ambulatoires (patients traités) durant
+l’année.
 
 Type et méthode de l’enquête
 
@@ -1283,11 +1275,11 @@ auprès des établissements de santé
 hospitaliers et non hospitaliers. Ce relevé
 complète la statistique administrative des
 hôpitaux, volet de la statistique fédérale des
-établissements de santé
+établissements de santé.
 
 18/31
 
-Coût de l’enquête pour le canton
+Coût de l’enquête
 
 Coût additionnel négligeable
 
@@ -1296,7 +1288,7 @@ But de l’enquête
 Disposer, pour la planification hospitalière,
 de décompte d’activité par division (A, B,
 C) et de données sur le volume des cas
-traités en ambulatoire dans les hôpitaux
+traités en ambulatoire dans les hôpitaux.
 
 Fiche no 14
 
@@ -1341,8 +1333,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -1351,24 +1342,28 @@ en milieu préscolaire et parascolaire
 
 Objet de l’enquête
 
-Données financières des réseaux d’accueil
-de jour. Offre, utilisation, personnel et
-données financières des institutions
-d’accueil collectif de jour. Offre, utilisation
-et données financières des structures de
-coordination de l’accueil familial de jour
+Offre, utilisation et personnel des
+institutions d’accueil collectif de jour.
+Offre et utilisation des structures de
+coordination de l’accueil familial de jour.
+Offre et utilisation des lieux offrant
+uniquement un accueil sur le temps de midi
+qui ne sont pas intégrés à un réseau
+d’accueil de jour (restaurants scolaires) et
+qui sont autorisés et surveillés par les
+communes.
 
 Type et méthode de l’enquête
 
-Enquête exhaustive par questionnaire à
-l’aide d’une application de type Internet
+Enquête exhaustive par questionnaire
+en ligne
 
 Milieux interrogés
 
 Institutions d’accueil collectif de jour des
 enfants, structures de coordination de
-l’accueil familial de jour et réseaux
-d’accueil de jour des enfants
+l’accueil familial de jour et organisateurs
+des restaurants scolaires.
 
 Renseignement
 
@@ -1384,42 +1379,55 @@ Annuelle
 
 Milieu participant à l’enquête
 
-Fondation d’accueil de jour des enfants
-(FAJE), réseaux d’accueil de jour des
-enfants, institutions d’accueil collectif de
-jour des enfants, structures de coordination
-de l’accueil familial de jour
+Fondation pour l’accueil de jour des enfants
+(FAJE), réseaux d’accueil de jour des enfants,
+institutions d’accueil collectif de jour des
+enfants, structures de coordination de
+l’accueil familial de jour et organisateurs des
+restaurants scolaires.
 
 21/31
 
 Dispositions particulières
 
-Le Service de protection de la jeunesse
-(SPJ) fournit chaque année la liste des
+L’Office de l’accueil de jour des enfants
+(OAJE) fournit chaque année la liste des
 institutions d’accueil collectif de jour
-préscolaire et parascolaire au sens de
-l’article 9 LAJE. Les institutions d’accueil
-collectif de jour non subventionnées n’ont
-pas à renseigner les données financières
+préscolaire et parascolaire au sens de l’article
+9 LAJE.
+La FAJE fournit chaque année la liste des
+restaurants scolaires proposant un accueil
+autorisé et surveillé par les communes, au
+sens de l’article 9 LAJE.
 
 Coût de l’enquête pour le canton
 
-25 jours équivalent plein-temps par an
+- 80 jours équivalent plein temps par an
+pour l’enquête auprès des institutions
+d’accueil collectif de jour des enfants et des
+structures de coordination de l’accueil
+familial de jour.
+- 50 jours équivalent plein temps par an
+pour l’enquête auprès des restaurants
+scolaires.
 
 But de l’enquête
 
 Collecter des informations en vue d’évaluer
 les besoins, l’offre et leur adéquation dans le
 domaine de l’accueil de jour des enfants.
-Ceci dans le cadre de la mission de la
-Fondation d’accueil de jour des enfants qui
-vise notamment à coordonner et à favoriser
-le développement de l’offre en matière
-d’accueil de jour
+Cela dans le cadre de la mission de la
+Fondation pour l’accueil de jour des enfants
+qui vise notamment à coordonner et à
+favoriser le développement de l’offre en
+matière d’accueil de jour des enfants.
 
 Fiche no 21
 
 Adoptée par le Conseil d’Etat le 12.08.2009
+Modifiée par l'arrêté ordonnant une enquête
+sur l’accueil de jour des enfants en milieu
+préscolaire et parascolaire du 15.06.2022
 
 22/31
 
@@ -1429,9 +1437,8 @@ de la loi sur la statistique cantonale
 Organe responsable de l’enquête
 
 Service de l’économie, du logement et du
-tourisme (SELT), en collaboration avec le
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+tourisme (SELT), en collaboration avec
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -1457,7 +1464,7 @@ Type et méthode de l’enquête
 Enquête en face à face basée sur un
 questionnaire rempli par les enquêteurs et
 complétée par un questionnaire basé sur une
-application de type Internet
+application de type internet.
 
 Milieux interrogés
 
@@ -1466,7 +1473,7 @@ préalablement sélectionnés
 
 Renseignement
 
-Facultatis
+Facultatif
 
 Date de l’enquête
 
@@ -1481,6 +1488,8 @@ Milieu participant à l’enquête
 
 Destinations touristiques du Canton de
 Vaud, prestataires touristiques
+
+.
 
 23/31
 
@@ -1498,7 +1507,7 @@ Analyser les comportements touristiques et
 l’appréciation de l’offre touristique vaudoise
 par les touristes, afin de mieux répondre à
 l’objectif d’adéquation entre "demande",
-"offre" et "promotion touristiques"
+"offre" et "promotion touristiques".
 
 Fiche no 22
 
@@ -1511,8 +1520,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -1555,7 +1563,7 @@ Dispositions particulières
 
 Le SEVEN fournit chaque année au SCRIS
 les coordonnées des entreprises soumises à
-l’enquête
+l’enquête.
 
 Coût de l’enquête pour le canton
 
@@ -1568,7 +1576,7 @@ la production, la distribution et la fourniture
 d’énergie dans le canton et d’élaborer la
 statistique globale de l’énergie, afin de
 mesurer les effets de la mise en œuvre de la
-politique énergétique cantonale
+politique énergétique cantonale.
 
 Fiche no 23
 
@@ -1581,8 +1589,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -1630,7 +1637,8 @@ Dispositions particulières
 L’anonymat des clients sera assuré lors de la
 transmission des données par le SCRIS au
 Service de la santé publique et au Service
-des assurances sociales et de l’hébergement
+des assurances sociales et de
+l’hébergement.
 
 Coût de l’enquête pour le canton
 
@@ -1647,7 +1655,7 @@ domicile et les prestations de soins et d’aide
 dont celle-ci bénéficie dans le canton, afin
 notamment de mesurer les effets de la mise
 en œuvre de la politique cantonale de soins à
-domicile
+domicile.
 
 Fiche no 24
 
@@ -1660,7 +1668,7 @@ de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Statistique Vaud
+Statistique Vaud (StatVD)
 
 Définition de l’enquête
 
@@ -1711,7 +1719,7 @@ registre cantonal des personnes (RCPers)
 sans en retrancher les noms et prénoms. Cet
 extrait, qui servira de fichier maître pour la
 détermination de l’échantillon, sera détruit
-dès la fin de l’enquête
+dès la fin de l’enquête.
 
 Coût de l’enquête pour le canton
 
@@ -1726,7 +1734,7 @@ ménages avec enfants en matière d’accueil
 de jour préscolaire et parascolaire afin
 d’évaluer les effets de la mise en œuvre de
 la politique cantonale d’accueil de jour et
-d’orienter le développement de l’offre
+d’orienter le développement de l’offre.
 
 Fiche no 25
 
