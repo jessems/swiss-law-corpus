@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2021-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3765/show_as_json"
+version: "2022-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Universität Luzern
 
-vom 12.12.2001 (Stand 01.07.2021)
+vom 12.12.2001 (Stand 01.08.2022)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -63,15 +63,15 @@ beschliesst:
 
 ###### § 5 Weiterbildung
 
-<sup>1</sup> Die Weiterbildung ist eine gesamtuniversitäre Aufgabe und wird in der Form von Nachdiplomstudien, Zertifikats- und Weiterbildungskursen sowie in besonderen Lehrveranstaltungen, die für eine breitere Öffentlichkeit bestimmt sind, angeboten.
+<sup>1</sup> Die Weiterbildung ist eine gesamtuniversitäre Aufgabe und wird in der Form von strukturierten Lehrgängen, Weiterbildungskursen sowie in besonderen Lehrveranstaltungen, die für eine breitere Öffentlichkeit bestimmt sind, angeboten. \*
 
-<sup>2</sup> Sie wird durch die Fakultäten, die Seminare und Institute sowie die weiteren Organisationseinheiten getragen.
+<sup>2</sup> Sie wird durch die Fakultäten, die Departemente, die Seminare und Institute, die Wei- terbildungsakademie sowie die weiteren Organisationseinheiten getragen. \*
 
 <sup>3</sup> Das Weiterbildungsangebot wird durch Studiengebühren, Beiträge Dritter sowie Mittel der Universität finanziert.
 
-<sup>4</sup> Die Fakultäten legen ihr Weiterbildungsangebot, die Voraussetzungen für die Zulassung zu den Weiterbildungsstudien und die Abschlüsse fest.
+<sup>4</sup> Die Trägerschaften legen ihr Weiterbildungsangebot, die Voraussetzungen für die Zulassung zu den Weiterbildungsstudien und die Abschlüsse fest. \*
 
-<sup>5</sup> Das Nähere wird in einem Rahmenreglement für die Weiterbildung sowie in Reglementen für die einzelnen Weiterbildungen festgelegt. \*
+<sup>5</sup> Das Nähere wird in einem Rahmenreglement für die Weiterbildung[^2] sowie in Reglementen für die einzelnen Weiterbildungen festgelegt. \*
 
 ###### § 6 Mitwirkung an anderen Ausbildungen
 
@@ -105,7 +105,7 @@ beschliesst:
 
 ###### § 11 \* Universitätsrat
 
-<sup>1</sup> Der Universitätsrat nimmt als strategisches Führungsorgan und Aufsichtsorgan der Universität Luzern die im Universitätsgesetz vom 17. Januar 2000[^2] und in diesem Statut festgelegten Aufgaben wahr.
+<sup>1</sup> Der Universitätsrat nimmt als strategisches Führungsorgan und Aufsichtsorgan der Universität Luzern die im Universitätsgesetz vom 17. Januar 2000[^3] und in diesem Statut festgelegten Aufgaben wahr.
 
 ###### § 12 Rektorin oder Rektor
 
@@ -230,7 +230,7 @@ Es bestehen folgende Zuständigkeiten: \*
 - c. für die Förderung des wissenschaftlichen Nachwuchses,
 - d. für die Verleihung akademischer Titel und Ehrungen,
 - e. für die Koordination von Dienstleistungen in ihren Wissenschaftsbereichen,
-- f. für die Organisation der Weiterbildung und für das Angebot an Nachdiplomstudien in ihren Wissenschaftsbereichen,
+- f. \* für die inhaltliche Aufsicht und Qualitätssicherung der Weiterbildung in ihren Wissenschaftsbereichen und die Organisation des eigenen Weiterbildungsangebotes,
 - g. für die Pflege der Beziehungen zu anderen Forschungs- und Bildungseinrichtungen.
 
 ###### § 16 \* Dekanin oder Dekan
@@ -364,7 +364,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>1</sup> Die Forschungskommission der Universität Luzern entscheidet über die Zuteilung der Mittel aus dem Forschungsfonds der Universität Luzern. Sie kann sich zu Gesuchen an den Schweizerischen Nationalfonds und an andere Institutionen der Forschungsförderung äussern.
 
-<sup>2</sup> Die Forschungskommission besteht aus mindestens zwölf Mitgliedern, wobei die Fakultäten und Departemente mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
+<sup>2</sup> Die Forschungskommission besteht aus mindestens zwölf Mitgliedern, wobei die Universitätsmanagerin oder der Universitätsmanager, die Fakultäten und Departemente mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
 <sup>3</sup> Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten, der Departemente und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission darf die Dauer von zwölf Jahren nicht überschreiten. \*
 
@@ -378,9 +378,17 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>3</sup> Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten und der Departemente beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. \*
 
+###### § 24a \* Weiterbildungskommission
+
+<sup>1</sup> Die Weiterbildungskommission befasst sich mit Fragen der Weiterbildung. Sie erarbeitet Grundsätze und Strategien für die Weiterbildung an der Universität Luzern. Ihre weiteren Aufgaben werden im Rahmen des Rahmenreglements für die Weiterbildung an der Universität Luzern festgehalten.[^4]
+
+<sup>2</sup> Die Weiterbildungskommission besteht aus mindestens sechs Mitgliedern, wobei die Fakultäten und Departemente je eine Vertretung entsenden. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. Die Leiterin oder der Leiter der Weiterbildungsakademie der Universität Luzern gehört der Kommission mit beratender Stimme an.
+
+<sup>3</sup> Der Senat wählt die Mitglieder der Weiterbildungskommission auf Vorschlag der Fakultäten und der Departemente für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
+
 ###### § 25 Gleichstellungskommission
 
-<sup>1</sup> Die Gleichstellungskommission begleitet und fördert die nachhaltige Verankerung der Chancengleichheit als Querschnittaufgabe im Sinne der Qualitätsentwicklung in allen Aufgabenbereichen der Universität. \*
+<sup>1</sup> Die Gleichstellungskommission begleitet und fördert die nachhaltige Verankerung der Chancengleichheit und der Diversität in ihren verschiedenen Dimensionen als Querschnittaufgabe im Sinne der Qualitätsentwicklung in allen Aufgabenbereichen der Universität. \*
 
 <sup>2</sup> Die Gleichstellungskommission besteht aus mindestens sechs Mitgliedern, wobei die Fakultäten, die Departemente, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte und die Leiterin oder der Leiter des Personaldienstes Einsitz nehmen. Weitere Personen können auf Antrag der Rektorin oder des Rektors zur Wahl vorgeschlagen werden. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
@@ -433,6 +441,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 - a. ordentliche Professorinnen und Professoren: sie betreuen als Inhaberinnen oder Inhaber einer Professur Forschung, Lehre und Dienstleistungen in ihrem Fachgebiet,
 - b. ausserordentliche Professorinnen und Professoren: sie betreuen als Inhaberinnen oder Inhaber einer Professur Forschung, Lehre und Dienstleistungen in ihrem Fachgebiet, ihre Anstellung kann zeitlich befristet werden,
 - c. Titularprofessorinnen und -professoren: sie haben sich während längerer Zeit in Lehre und Forschung in besonderer Weise verdient gemacht, sie nehmen einen Lehr- und Forschungsauftrag wahr oder sind als Lehr- und Forschungsbeauftragte angestellt,
+- c<sup>bis</sup>. \* Professorinnen und Professoren für medizinische Wissenschaften: sie sind an einer mit der Universität Luzern verbundenen Partnerinstitution angestellt, haben sich national und international profiliert und haben an keiner anderen Universität eine hauptamtliche Professur inne; sie nehmen einen Lehrauftrag wahr oder sind als Lehr- und Forschungsbeauftragte an der Universität Luzern angestellt,
 - d. Gastprofessorinnen und -professoren: sie haben als amtierende oder ehemalige Professorinnen und Professoren anderer universitärer Hochschulen einen Lehr- oder Forschungsauftrag an der Universität Luzern; ist ihre Verbindung mit der Universität Luzern auf längere Frist angelegt, so werden sie als ständige Gastprofessorinnen oder Gastprofessoren ernannt,
 - e. Seniorprofessorinnen und -professoren; sie haben als ehemalige Professorinnen und Professoren der Universität Luzern einen ständigen Lehr- oder Forschungsauftrag,
 - f. Assistenzprofessorinnen und -professoren: sie haben eine befristete Anstellung als Lehr- oder Forschungsbeauftragte und befinden sich in einer Qualifizierungsphase für eine akademische Lehr- und Forschungstätigkeit; ihre Anstellung kann mit einer Beförderungsmöglichkeit zur ausserordentlichen oder ordentlichen Professorin oder zum ausserordentlichen oder ordentlichen Professor verbunden werden,
@@ -689,7 +698,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 ###### § 56 Eigenfinanzierung
 
-<sup>1</sup> Die Fakultäten und Institute tragen mit den Einnahmen aus Weiterbildungsangeboten zu ihrer Finanzierung bei.
+<sup>1</sup> Die Fakultäten, Institute und Departemente tragen mit den Einnahmen aus Weiterbildungsangeboten zu ihrer Finanzierung bei. \*
 
 <sup>2</sup> Der Universitätsrat erlässt Richtlinien betreffend den Umgang mit Drittmitteln.
 
@@ -705,7 +714,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 ###### § 58 Vorbehalt abweichender Bestimmungen
 
-<sup>1</sup> Die Fakultäten können in ihren Fakultätsreglementen in einzelnen Bereichen aus triftigen Gründen, insbesondere zur Durchführung von Innovationen im Interesse von Organisation, Lehre und Forschung, von Bestimmungen dieses Statuts abweichen. Sie dürfen den Bestimmungen des Universitätsgesetzes[^3] nicht widersprechen.
+<sup>1</sup> Die Fakultäten können in ihren Fakultätsreglementen in einzelnen Bereichen aus triftigen Gründen, insbesondere zur Durchführung von Innovationen im Interesse von Organisation, Lehre und Forschung, von Bestimmungen dieses Statuts abweichen. Sie dürfen den Bestimmungen des Universitätsgesetzes[^5] nicht widersprechen.
 
 <sup>2</sup> Abweichungen bedürfen der Zustimmung des Senats und des Universitätsrats.
 
@@ -713,7 +722,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 ###### § 59 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Statuten der Hochschule Luzern vom 27. September 1996[^4] werden aufgehoben.
+<sup>1</sup> Die Statuten der Hochschule Luzern vom 27. September 1996[^6] werden aufgehoben.
 
 ###### § 59a \* Übergangsbestimmungen zur Änderung vom 22. Oktober 2020
 
@@ -721,7 +730,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 ###### § 60 Inkrafttreten
 
-<sup>1</sup> Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft.[^5] Es ist zu veröffentlichen.
+<sup>1</sup> Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft.[^7] Es ist zu veröffentlichen.
 
 G 2002 65
 
@@ -731,7 +740,11 @@ G 2002 65
 |---|---|---|---|---|
 | Erlass | 12.12.2001 | 01.10.2001 | Erstfassung | G 2002 65 |
 | § 2 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 5 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
+| § 5 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
+| § 5 Abs. 4 | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
 | § 5 Abs. 5 | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
+| § 5 Abs. 5 | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
 | § 10 Abs. 2 | 06.07.2020 | 01.08.2020 | geändert | G 2020-062 |
 | § 11 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
 | § 12 Abs. 2, a. | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
@@ -787,6 +800,7 @@ G 2002 65
 | § 14a Abs. 3 | 18.01.2017 | 01.03.2017 | aufgehoben | G 2017-015 |
 | § 14a Abs. 4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | Titel 2.2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 15 Abs. 1, f. | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
 | § 16 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
 | § 16 Abs. 2, h. | 22.10.2020 | 01.05.2021 | geändert | G 2020-081 |
 | § 18 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
@@ -801,6 +815,7 @@ G 2002 65
 | § 23 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 23 Abs. 2 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 23 Abs. 2 | 22.10.2020 | 01.05.2021 | geändert | G 2020-081 |
+| § 23 Abs. 2 | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
 | § 23 Abs. 3 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 23 Abs. 3 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 23a | 21.09.2005 | 01.10.2005 | eingefügt | G 2005 319 |
@@ -815,8 +830,10 @@ G 2002 65
 | § 24 Abs. 2 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 24 Abs. 2 | 22.10.2020 | 01.05.2021 | geändert | G 2020-081 |
 | § 24 Abs. 3 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
+| § 24a | 30.06.2022 | 01.08.2022 | eingefügt | G 2022-040 |
 | § 25 Abs. 1 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
 | § 25 Abs. 1 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
+| § 25 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
 | § 25 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 25 Abs. 2 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
 | § 25 Abs. 2 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
@@ -835,6 +852,7 @@ G 2002 65
 | § 26 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 26 Abs. 2 | 22.10.2020 | 01.05.2021 | geändert | G 2020-081 |
 | § 27 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 27 Abs. 1, c<sup>bis</sup>. | 30.06.2022 | 01.08.2022 | eingefügt | G 2022-040 |
 | § 29 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 30 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 31 | 28.01.2009 | 01.08.2009 | geändert | G 2009 37 |
@@ -850,6 +868,7 @@ G 2002 65
 | § 43 Abs. 3 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 48 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 50 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 56 Abs. 1 | 30.06.2022 | 01.08.2022 | geändert | G 2022-040 |
 | § 59a | 22.10.2020 | 01.05.2021 | eingefügt | G 2020-081 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -978,9 +997,21 @@ G 2002 65
 | 24.03.2021 | 01.05.2021 | Titel 2.3a | geändert | G 2021-029 |
 | 24.03.2021 | 01.05.2021 | § 25b | eingefügt | G 2021-029 |
 | 23.06.2021 | 01.07.2021 | § 23a | aufgehoben | G 2021-045 |
+| 30.06.2022 | 01.08.2022 | § 5 Abs. 1 | geändert | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 5 Abs. 2 | geändert | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 5 Abs. 4 | geändert | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 5 Abs. 5 | geändert | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 15 Abs. 1, f. | geändert | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 23 Abs. 2 | geändert | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 24a | eingefügt | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 25 Abs. 1 | geändert | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 27 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2022-040 |
+| 30.06.2022 | 01.08.2022 | § 56 Abs. 1 | geändert | G 2022-040 |
 
 [^1]: SRL Nr. 539
-[^2]: SRL Nr. 539
+[^2]: SRL Nr. 539i
 [^3]: SRL Nr. 539
-[^4]: G 1996 210 (SRL Nr. 540)
-[^5]: Vom Senat genehmigt am 28. Oktober 2002.
+[^4]: SRL Nr. 539i
+[^5]: SRL Nr. 539
+[^6]: G 1996 210 (SRL Nr. 540)
+[^7]: Vom Senat genehmigt am 28. Oktober 2002.
