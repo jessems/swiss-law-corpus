@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207781/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Kanton Zug
 Reglement
 zum Schulgesetz *
 (Schulreglement; SchulR)
-Vom 10. Juni 1992 (Stand 1. August 2021)
+Vom 10. Juni 1992 (Stand 1. August 2022)
 
 Der Bildungsrat des Kantons Zug,
-gestützt auf § 65 Abs. 3 Bst. h und Abs. 3a des Schulgesetzes (SchulG)
-vom 27. September 19901), *
+gestützt auf § 65 Abs. 2 und Abs. 3a Bst. c und d des Schulgesetzes vom
+27. September 19901), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -357,9 +357,10 @@ Individuelle Förderung
 
 1
 
-Total Lek- 26
-tionen mit
-«Individueller
+Total
+26
+Lektionen
+mit «Individueller
 Förderung»
 
 26
@@ -475,18 +476,14 @@ Mathematik
 
 5
 
-Natur und Technik
-
-2
+Natur und Technik 2
 
 4
 
 3
 
-Wirtschaft, Arbeit,
+Wirtschaft, Arbeit, 2
 Haushalt
-
-2
 
 2
 
@@ -525,9 +522,8 @@ Fachbereich
 se
 se
 
-Textiles und Technisches Gestalten
-
-2
+Textiles und Tech- 2
+nisches Gestalten
 
 Wahlfach
 
@@ -703,8 +699,8 @@ hat der Schüler drei Lektionen und in der 3. Klasse sechs Lektionen innerhalb d
 In der 2. Klasse der Sekundarstufe I sind innerhalb des Unterrichtspflichtpensums ausschliesslich kantonale Wahlfächer zu belegen. In der 3. Klasse
 der Sekundarstufe I sind mindestens vier Lektionen mit kantonalen Wahlfächern und maximal zwei Lektionen mit gemeindlichen Wahlfächern innerhalb des Unterrichtspflichtpensums zu belegen.
 4
-Für das kantonale Wahlfachangebot definiert der Kanton die Fachbereiche.
-Die zeitliche Ausgestaltung des einzelnen Wahlfachs ist durch die Gemeinde zu bestimmen.
+Für das kantonale Wahlfachangebot definiert der Kanton die Fachbereiche. Die zeitliche Ausgestaltung des einzelnen Wahlfachs ist durch die
+Gemeinde zu bestimmen.
 5
 Die Gemeinde hat alle kantonalen Wahlfächer anzubieten. Das einzelne
 kantonale Wahlfach ist ab acht Schülern durchzuführen.
@@ -753,24 +749,34 @@ Lernzielanpassungen
 1
 Lernzielanpassungen sind Massnahmen der besonderen Förderung.
 2
-Vorübergehende Lernzielanpassungen können in der Regel für maximal
-zwei Jahre angeordnet werden, dies *
-a) * in einem oder mehreren Fächern:
-1. * als Folge besonderer Ereignisse;
-2. * bei Schülern mit ungenügenden Deutschkenntnissen;
-3. * bei Schülern mit fehlendem Fremdsprachenunterricht vor der
-Wohnsitznahme im Kanton Zug.
-b) * in mehreren Fächern:
-1. * bei Schülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, und gestützt auf die Stellungnahme des Schulpsychologischen Dienstes.
+Vorübergehende Lernzielanpassungen in einem oder mehreren Fächern
+können für maximal zwei Jahre angeordnet werden, dies *
+a) * …
+b) * …
 c) * …
+d) * als Folge besonderer Ereignisse;
+e) * bei Schülern mit ungenügenden Deutschkenntnissen;
+f) * bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
+2a
+Bei Primarschülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, können gestützt auf eine Stellungnahme des
+Schulpsychologischen Dienstes vorübergehende Lernzielanpassungen in
+mehreren Fächern für maximal zwei Jahre angeordnet werden. *
 3
-Überdauernde Lernzielanpassungen in einem oder mehreren Fächern können angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden
-und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig
-der Fall sein wird.
+Bei Teilleistungsstörungen (Lese-Rechtschreib-Störung und Dyskalkulie)
+können überdauernde Lernzielanpassungen in maximal zwei Fächern angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden und die
+mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig der Fall
+sein wird. *
 3a
-Sofern keine Lernbehinderung vorliegt, dürfen überdauernde Lernzielanpassungen, mit Ausnahme bei Vorliegen einer schweren Lese-RechtschreibStörung, in maximal zwei Fächern vorgenommen werden. *
+…*
+3b
+Die Anordnung von überdauernden Lernzielanpassungen in drei und mehr
+Fächern bei einer Lernbehinderung setzt eine Stellungnahme des Schulpsychologischen Dienstes voraus. *
 4
 In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
+
+10
+
+412.112
 § 6aa *
 Abwahl einer Fremdsprache bei grossen Sprachschwierigkeiten
 1
@@ -778,9 +784,6 @@ Bei Werkschülern und Realschülern mit grossen Sprachschwierigkeiten in
 Fremdsprachen entscheidet der Rektor über die Abwahl einer Fremdsprache
 ab der 1. Klasse der Sekundarstufe I nach Anhörung des Lehrpersonenteams, der Erziehungsberechtigten und bei Bedarf des Schülers und der
 Fachpersonen.
-10
-
-412.112
 § 6ab *
 Ersatzangebot
 1
@@ -810,6 +813,10 @@ a) die in der Schule erworbenen Kenntnisse zu festigen;
 b) die Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
 c) * den Erziehungsberechtigten einen Einblick in die schulische Arbeit
 der Kinder zu ermöglichen.
+
+11
+
+412.112
 § 8
 Umfang
 1
@@ -819,10 +826,6 @@ Als obere Grenze für die tägliche Hausaufgabenzeit gilt für jeden Schüler:
 a) 1./2. Klasse: 20 Minuten
 b) 3./4. Klasse: 40 Minuten
 c) 5./6. Klasse: 60 Minuten
-
-11
-
-412.112
 d) Sekundarstufe I: 75 Minuten
 In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern unter Aufsicht des Klassenlehrers.
 3
@@ -853,6 +856,9 @@ der Freitag nach Auffahrt ist schulfrei.
 Das Amt für gemeindliche Schulen ist für die operative Festlegung und
 Kommunikation der Schulferien zuständig, die fünf Jahre im Voraus erfolgen.
 
+12
+
+412.112
 5. Schuldienste
 § 9
 Verkehrsinstruktion
@@ -860,9 +866,6 @@ Verkehrsinstruktion
 Die Verkehrsinstruktion wird von Fachleuten der Polizei während der ordentlichen Unterrichtszeit in Anwesenheit der Lehrperson erteilt.
 2
 Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe zweimal, in der Real- und Sekundarschule einmal zu erfolgen.
-12
-
-412.112
 § 10 *
 
 …
@@ -894,6 +897,9 @@ Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzenkontrolle,
 
 …
 
+13
+
+412.112
 9. … *
 9a. Obligatorische Anlässe der Lehrpersonen *
 § 16 *
@@ -908,9 +914,7 @@ den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
 § 17 *
 
 …
-13
 
-412.112
 § 18 *
 
 …
@@ -929,6 +933,9 @@ den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
 …
 
 11. … *
+
+14
+
 § 22 *
 
 …
@@ -937,6 +944,7 @@ den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
 
 …
 
+412.112
 12. Privatschulen und Privatschulung *
 § 24 *
 Privatschulen *
@@ -951,10 +959,6 @@ c) Anstellung von Lehrpersonen mit einem von der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und Kultur;
 d) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig
 gemacht werden.
-
-14
-
-412.112
 § 25
 Abgabe zugerische Zeugnisse *
 1
@@ -963,10 +967,6 @@ bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbez
 würden. *
 2
 …*
-
-15
-
-412.112
 § 25a *
 Privatschulung
 1
@@ -981,9 +981,15 @@ gemäss den Lehrplänen vorgeschriebenen Lernziele erreicht werden;
 d) Unterrichtserteilung durch Lehrpersonen mit einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten
 Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und
 Kultur;
-e) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig
-gemacht werden;
+
+15
+
+412.112
+e)
 f)
+
+Gewähr, dass die Schüler weder psychologisch noch religiös abhängig
+gemacht werden;
 Nachweis über die Gewährleistung der sozialen Integration der Kinder.
 
 13. Schlussbestimmungen
@@ -1002,6 +1008,7 @@ und Primarschulen im Kanton Zug vom 27. Februar 19914).
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. August 1992 in Kraft. *
+
 1)
 2)
 3)
@@ -1441,6 +1448,17 @@ Beschluss
 07.04.2021
 07.04.2021
 07.04.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 
 Inkrafttreten
 01.08.2019
@@ -1465,6 +1483,17 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 § 3 Abs. 4
@@ -1489,6 +1518,17 @@ Erlasstitel
 Ingress
 Titel 4a.
 § 8a
+Ingress
+§ 6a Abs. 2
+§ 6a Abs. 2, a)
+§ 6a Abs. 2, b)
+§ 6a Abs. 2, d)
+§ 6a Abs. 2, e)
+§ 6a Abs. 2, f)
+§ 6a Abs. 2a
+§ 6a Abs. 3
+§ 6a Abs. 3a
+§ 6a Abs. 3b
 
 Änderung
 aufgehoben
@@ -1512,6 +1552,17 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
 eingefügt
 
 GS Fundstelle
@@ -1537,6 +1588,17 @@ GS 2021/041
 GS 2021/041
 GS 2021/041
 GS 2021/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
 
 19
 
@@ -1547,6 +1609,7 @@ Element
 Erlass
 Erlasstitel
 Erlasstitel
+Ingress
 Ingress
 Ingress
 Ingress
@@ -1579,7 +1642,6 @@ Titel 2.2.2.
 § 4c
 § 4d
 Titel 2.2.3.
-§ 4e
 
 20
 
@@ -1590,6 +1652,7 @@ Beschluss
 09.07.2007
 08.07.2013
 07.04.2021
+01.12.2021
 09.07.2007
 08.07.2013
 09.07.2007
@@ -1619,7 +1682,6 @@ Beschluss
 22.03.2017
 22.03.2017
 22.03.2017
-22.03.2017
 
 Inkrafttreten
 01.08.1992
@@ -1628,6 +1690,7 @@ Inkrafttreten
 01.08.2007
 01.08.2013
 01.08.2021
+01.08.2022
 01.08.2007
 01.08.2013
 01.08.2007
@@ -1650,7 +1713,6 @@ Inkrafttreten
 01.08.2007
 01.08.2013
 01.08.2007
-01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1670,6 +1732,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1688,7 +1751,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1704,6 +1766,7 @@ GS 2021/041
 GS 29, 283
 GS 2013/041
 GS 2021/041
+GS 2022/041
 GS 29, 283
 GS 2013/041
 GS 29, 283
@@ -1733,10 +1796,10 @@ GS 2017/020
 GS 2017/020
 GS 2017/020
 GS 2017/020
-GS 2017/020
 
 412.112
 Element
+§ 4e
 § 4f
 § 4g
 § 4h
@@ -1747,14 +1810,24 @@ Titel 3.
 Titel 3a
 § 6a
 § 6a Abs. 2
+§ 6a Abs. 2
+§ 6a Abs. 2, a)
 § 6a Abs. 2, a)
 § 6a Abs. 2, a), 1.
 § 6a Abs. 2, a), 2.
 § 6a Abs. 2, a), 3.
 § 6a Abs. 2, b)
+§ 6a Abs. 2, b)
 § 6a Abs. 2, b), 1.
 § 6a Abs. 2, c)
+§ 6a Abs. 2, d)
+§ 6a Abs. 2, e)
+§ 6a Abs. 2, f)
+§ 6a Abs. 2a
+§ 6a Abs. 3
 § 6a Abs. 3a
+§ 6a Abs. 3a
+§ 6a Abs. 3b
 § 6aa
 § 6ab
 § 6b
@@ -1765,6 +1838,175 @@ Titel 3a
 Titel 4a.
 § 8a
 § 10
+
+Beschluss
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+09.07.2007
+09.07.2007
+09.07.2007
+08.07.2013
+08.07.2013
+02.12.2015
+01.12.2021
+02.12.2015
+01.12.2021
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+01.12.2021
+02.12.2015
+02.12.2015
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+02.12.2015
+01.12.2021
+01.12.2021
+22.03.2017
+22.03.2017
+08.07.2013
+02.12.2015
+08.07.2013
+08.07.2013
+27.03.1995
+07.04.2021
+07.04.2021
+09.07.2007
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2016
+01.08.2022
+01.08.2016
+01.08.2022
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2022
+01.08.2016
+01.08.2016
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2016
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2013
+01.08.2016
+01.08.2013
+01.08.2013
+01.08.1995
+01.08.2021
+01.08.2021
+01.08.2007
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+
+GS Fundstelle
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 2013/041
+GS 2013/041
+GS 2016/031
+GS 2022/041
+GS 2016/031
+GS 2022/041
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2022/041
+GS 2016/031
+GS 2016/031
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2022/041
+GS 2016/031
+GS 2022/041
+GS 2022/041
+GS 2017/020
+GS 2017/020
+GS 2013/041
+GS 2016/031
+GS 2013/041
+GS 2013/041
+GS 25, 157
+GS 2021/041
+GS 2021/041
+GS 29, 283
+
+21
+
+412.112
+Element
 Titel 6.
 § 11
 § 12
@@ -1776,175 +2018,6 @@ Titel 8.
 § 15 Abs. 1
 Titel 9.
 Titel 9a.
-
-Beschluss
-22.03.2017
-22.03.2017
-22.03.2017
-22.03.2017
-09.07.2007
-09.07.2007
-09.07.2007
-08.07.2013
-08.07.2013
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-22.03.2017
-22.03.2017
-08.07.2013
-02.12.2015
-08.07.2013
-08.07.2013
-27.03.1995
-07.04.2021
-07.04.2021
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-08.07.2013
-08.07.2013
-09.07.2007
-08.07.2013
-09.07.2007
-06.04.2016
-06.04.2016
-
-Inkrafttreten
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2013
-01.08.2013
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2019
-01.08.2019
-01.08.2013
-01.08.2016
-01.08.2013
-01.08.2013
-01.08.1995
-01.08.2021
-01.08.2021
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2013
-01.08.2013
-01.08.2007
-01.08.2013
-01.08.2007
-01.08.2016
-01.08.2016
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-
-GS Fundstelle
-GS 2017/020
-GS 2017/020
-GS 2017/020
-GS 2017/020
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 2013/041
-GS 2013/041
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2017/020
-GS 2017/020
-GS 2013/041
-GS 2016/031
-GS 2013/041
-GS 2013/041
-GS 25, 157
-GS 2021/041
-GS 2021/041
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 2013/041
-GS 2013/041
-GS 29, 283
-GS 2013/041
-GS 29, 283
-GS 2016/015
-GS 2016/015
-
-21
-
-412.112
-Element
 § 16
 § 16 Abs. 1
 § 16a
@@ -1971,6 +2044,17 @@ Titel 12.
 22
 
 Beschluss
+09.07.2007
+09.07.2007
+09.07.2007
+09.07.2007
+08.07.2013
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+06.04.2016
+06.04.2016
 06.04.2016
 09.07.2007
 06.04.2016
@@ -1995,6 +2079,17 @@ Beschluss
 09.07.2007
 
 Inkrafttreten
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2016
+01.08.2016
 01.08.2016
 01.08.2007
 01.08.2016
@@ -2020,6 +2115,17 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
 geändert
 eingefügt
 totalrevidiert
@@ -2043,6 +2149,17 @@ eingefügt
 geändert
 
 GS Fundstelle
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 2013/041
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2016/015
+GS 2016/015
 GS 2016/015
 GS 29, 283
 GS 2016/015
