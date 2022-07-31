@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/543"
 title: "Verordnung vom 17. August 2005 über das Vernehmlassungsverfahren (Vernehmlassungsverordnung, VlV)"
 short: "VlV"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20160401/de/xml/fedlex-data-admin-ch-eli-cc-2005-543-20160401-de-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2005-543-20220801-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Vernehmlassungsverfahren
 
 (Vernehmlassungsverordnung, VlV)
 
-vom 17. August 2005 (Stand am 1. April 2016)
+vom 17. August 2005 (Stand am 1. August 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -44,39 +44,38 @@ Die für die Durchführung von Vernehmlassungen zuständigen Behörden (federfü
 
 <sup>1</sup> Die federführenden Behörden orientieren die Bundeskanzlei über die Planung ihrer Vernehmlassungen; sie nennen ihr zu jedem Vorhaben den Titel in den drei Amtssprachen und die Frist zur Einreichung der Stellungnahmen.
 
-<sup>2</sup> Die Bundeskanzlei sorgt für die zeitliche Koordination der Vernehmlassungen.
+<sup>2</sup> …[^7]
 
-###### Art. 4a[^7] Konsultation der Bundeskanzlei
+###### Art. 4a[^8] Konsultation der Bundeskanzlei
 
 <sup>1</sup> Die federführende Behörde unterbreitet der Bundeskanzlei rechtzeitig vor der Eröffnung des Vernehmlassungsverfahrens die Vernehmlassungsunterlagen zur Konsultation.
 
 <sup>2</sup> Sie konsultiert die Bundeskanzlei auch dann, wenn sie nach Artikel 3*a* VlG auf die Durchführung einer Vernehmlassung verzichten will.
 
-###### Art. 5 Information und Veröffentlichung
+###### Art. 5[^9] Veröffentlichung der geplanten Vernehmlassungen
 
-<sup>1</sup> Die Bundeskanzlei informiert den Bundesrat, die Büros der eidgenössischen Räte, die Kantone, die politischen Parteien und die Medien halbjährlich über die geplanten Vernehmlassungen.
-
-<sup>2</sup> Sie führt in elektronischer Form eine öffentlich zugängliche, laufend aktualisierte Liste der geplanten Vernehmlassungen.[^8]
+Die Bundeskanzlei führt in elektronischer Form eine öffentlich zugängliche, laufend aktualisierte Liste der geplanten Vernehmlassungen.
 
 # 3. Abschnitt: Eröffnung
 
-###### Art. 6[^9] Begründungspflicht
+###### Art. 6[^10] Begründungspflicht
 
 Im Antrag an die eröffnende Behörde ist insbesondere zu begründen:
 
 - a. weshalb das Vernehmlassungsverfahren gestützt auf Artikel 3 Absatz 1 VlG durchgeführt werden muss oder gestützt auf Artikel 3 Absatz 2 VlG durchgeführt werden soll;
 - b. weshalb gegebenenfalls von der Frist nach Artikel 7 Absatz 3 VlG ausnahmsweise abgewichen werden soll.
 
-###### Art. 7[^10] Umfang und Sprache der Vernehmlassungsunterlagen
+###### Art. 7[^11] Umfang und Sprache der Vernehmlassungsunterlagen
 
 <sup>1</sup>
 
 Die Vernehmlassungsunterlagen umfassen:
 
 - a. die Vernehmlassungsvorlage;
-- b. den erläuternden Bericht;
-- c. die Orientierungsschreiben an die Adressaten;
-- d. die Adressatenliste.
+- b. bei einer Erlassänderung: eine übersichtliche Darstellung der geplanten Änderungen im Vergleich zum geltenden Recht;
+- c. den erläuternden Bericht;
+- d. die Orientierungsschreiben an die Adressaten;
+- e. die Adressatenliste.[^12]
 
 <sup>2</sup> Sie sind in den drei Amtssprachen zu erstellen.
 
@@ -87,7 +86,7 @@ Vernehmlassungsvorlage und erläuternder Bericht können in den folgenden Fälle
 - a. bei völkerrechtlichen Verträgen: wenn das Vorhaben dringlich ist;
 - b. bei Vernehmlassungen nach Artikel 3 Absatz 2 VlG: wenn das Vorhaben ausschliesslich von lokaler oder regionaler Bedeutung ist.
 
-###### Art. 8[^11] Erläuternder Bericht
+###### Art. 8[^13] Erläuternder Bericht
 
 <sup>1</sup> Der erläuternde Bericht gibt einen Überblick über die Vorlage und legt ihre Grundzüge und ihre Ziele dar.
 
@@ -104,9 +103,17 @@ Er enthält Ausführungen und wo nötig Fragen an die Adressaten, insbesondere:
 
 <sup>4</sup> Er enthält bei Erlassentwürfen, bei denen mit erheblichen Auswirkungen auf die Vollzugsträger und die weiteren Normadressaten zu rechnen ist, Ausführungen zum voraussichtlichen Inhalt der darauf gestützt zu erlassenden Verordnungen.
 
+<sup>4bis</sup>
+
+Er stellt die wichtigsten verwendeten quantitativen Angaben übersichtlich dar und enthält:
+
+- a. Informationen über deren Quellen;
+- b. Informationen über deren Berechnungen oder Schätzungen;
+- c. eine Einschätzung deren Verlässlichkeit.[^14]
+
 <sup>5</sup> Im Übrigen gelten die Vorgaben für Inhalt und Gliederung von Botschaften des Bundesrates sinngemäss.
 
-###### Art. 9[^12] Orientierungsschreiben an die Adressaten
+###### Art. 9[^15] Orientierungsschreiben an die Adressaten
 
 <sup>1</sup>
 
@@ -120,11 +127,11 @@ Das Orientierungsschreiben an die Adressaten der Vernehmlassung enthält:
 
 <sup>3</sup> Das Orientierungsschreiben an die Kantone wird an die Regierungen adressiert.
 
-###### Art. 10[^13] Adressatenliste (Art. 4 Abs. 2 und 3 VlG)
+###### Art. 10[^16] Adressatenliste (Art. 4 Abs. 2 und 3 VlG)
 
 <sup>1</sup> Die Adressatenliste enthält die ständigen Adressaten gemäss Artikel 4 Absatz 3 VlG sowie die von der federführenden Behörde bestimmten weiteren interessierten Kreise.
 
-<sup>2</sup> Sie enthält keine Verwaltungseinheiten der zentralen und der dezentralen Bundesverwaltung sowie der kantonalen Verwaltungen; ausgenommen sind die im Einzelfall interessierten ausserparlamentarischen Kommissionen nach Anhang 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^14].
+<sup>2</sup> Sie enthält keine Verwaltungseinheiten der zentralen und der dezentralen Bundesverwaltung sowie der kantonalen Verwaltungen; ausgenommen sind die im Einzelfall interessierten ausserparlamentarischen Kommissionen nach Anhang 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^17].
 
 ###### Art. 11 Bundesgericht und andere richterliche Behörden des Bundes
 
@@ -132,13 +139,13 @@ Das Orientierungsschreiben an die Adressaten der Vernehmlassung enthält:
 
 <sup>2</sup> Betrifft eine Vorlage die Stellung, Organisation oder Verwaltung des Bundesgerichtes oder einer anderen richterlichen Behörde des Bundes, werden das Bundesgericht und die andere betroffene richterliche Behörde des Bundes vor der Eröffnung der Vernehmlassung zu einer Stellungnahme im Rahmen einer Anhörung eingeladen. Sie werden in der Vernehmlassung wiederum zur Stellungnahme eingeladen.
 
-###### Art. 12[^15] Information (Art. 5 VlG)
+###### Art. 12[^18] Information (Art. 5 VlG)
 
 <sup>1</sup> Die federführende Behörde informiert die Medien unmittelbar nach dem Beschluss über die Eröffnung.
 
 <sup>2</sup> Die Bundeskanzlei informiert die Büros der eidgenössischen Räte unmittelbar nach dem Beschluss des Bundesrates über die Eröffnung einer Vernehmlassung zu einer Verordnung.
 
-###### Art. 13[^16] Bekanntmachung (Art. 9 Abs. 1 Bst. a VlG)
+###### Art. 13[^19] Bekanntmachung (Art. 9 Abs. 1 Bst. a VlG)
 
 <sup>1</sup> Die Bundeskanzlei gibt die Eröffnung jeder Vernehmlassung nach Artikel 3 Absatz 1 VlG im Bundesblatt bekannt.
 
@@ -146,7 +153,7 @@ Das Orientierungsschreiben an die Adressaten der Vernehmlassung enthält:
 
 # 4. Abschnitt: Durchführung
 
-###### Art. 14[^17] Vernehmlassungsunterlagen (Art. 9 Abs. 1 Bst. a VlG)
+###### Art. 14[^20] Vernehmlassungsunterlagen (Art. 9 Abs. 1 Bst. a VlG)
 
 Die Bundeskanzlei macht die Vernehmlassungsunterlagen unmittelbar nach dem Beschluss über die Eröffnung in elektronischer Form öffentlich zugänglich.
 
@@ -154,15 +161,15 @@ Die Bundeskanzlei macht die Vernehmlassungsunterlagen unmittelbar nach dem Besch
 
 Die Stellungnahmen sind in Papierform oder in elektronischer Form einzureichen.
 
-###### Art. 16[^18] Veröffentlichung der Stellungnahmen (Art. 9 Abs. 1 Bst. b VlG)
+###### Art. 16[^21] Veröffentlichung der Stellungnahmen (Art. 9 Abs. 1 Bst. b VlG)
 
 Die Bundeskanzlei macht nach Ablauf der Vernehmlassungsfrist die Stellungnahmen sowie die Protokolle nach Artikel 7 Absatz 2 VlG öffentlich zugänglich.
 
-###### Art. 17[^19]
+###### Art. 17[^22]
 
 # 5. Abschnitt: Ergebnisse des Vernehmlassungsverfahrens und weiteres Vorgehen
 
-###### Art. 18[^20] Antrag (Art. 8 VlG)
+###### Art. 18[^23] Antrag (Art. 8 VlG)
 
 <sup>1</sup> Im Antrag an die für die Verabschiedung des Vorhabens zuständige Behörde sind die Vernehmlassungsergebnisse zusammenfassend zu gewichten und zu bewerten. Wo es um Fragen der Umsetzung oder des Vollzugs von Bundesrecht geht, werden die Stellungnahmen der Kantone besonders berücksichtigt.
 
@@ -182,7 +189,7 @@ Dem Antrag liegen bei:
 
 <sup>3</sup> Auf Verlangen des Bundesgerichtes wird seine Stellungnahme im Botschaftsentwurf vollständig aufgenommen.
 
-###### Art. 20[^21] Ergebnisbericht (Art. 8 VlG)
+###### Art. 20[^24] Ergebnisbericht (Art. 8 VlG)
 
 <sup>1</sup> Der Ergebnisbericht informiert über die eingereichten Stellungnahmen und fasst deren Inhalte übersichtlich und wertungsfrei zusammen.
 
@@ -190,7 +197,7 @@ Dem Antrag liegen bei:
 
 <sup>3</sup> Die Protokolle zu Sitzungen nach Artikel 7 Absatz 2 VlG sind Bestandteil des Ergebnisberichts.
 
-###### Art. 21[^22] Veröffentlichung und Information
+###### Art. 21[^25] Veröffentlichung und Information
 
 <sup>1</sup> Die Bundeskanzlei macht den Ergebnisbericht unmittelbar nach der Kenntnisnahme durch die eröffnende Behörde in elektronischer Form zugänglich.
 
@@ -198,7 +205,7 @@ Dem Antrag liegen bei:
 
 <sup>3</sup> Die Bundeskanzlei führt in elektronischer Form eine öffentlich zugängliche, laufend aktualisierte Liste der abgeschlossenen Vernehmlassungen.
 
-# 5a. Abschnitt:[^23] Begründung des Verzichts auf eine Vernehmlassung
+# 5a. Abschnitt:[^26] Begründung des Verzichts auf eine Vernehmlassung
 
 ###### Art. 21a
 
@@ -211,7 +218,7 @@ Wurde gestützt auf Artikel 3*a* VlG auf ein Vernehmlassungsverfahren verzichtet
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Juni 1991[^24] über das Vernehmlassungsverfahren wird aufgehoben.
+Die Verordnung vom 17. Juni 1991[^27] über das Vernehmlassungsverfahren wird aufgehoben.
 
 ###### Art. 23 Inkrafttreten
 
@@ -223,21 +230,24 @@ Diese Verordnung tritt am 1. September 2005 in Kraft.
 [^4]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^5]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^6]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^7]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^8]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^9]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^7]: Aufgehoben durch Ziff. I der V vom 22. Juni 2022, mit Wirkung seit 1. Aug. 2022 (AS 2022 379).
+[^8]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^9]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 379).
 [^10]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^11]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^12]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^12]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 379).
 [^13]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^14]: SR 172.010.1
+[^14]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 379).
 [^15]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^16]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^17]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^17]: SR 172.010.1
 [^18]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^19]: Aufgehoben durch Ziff. I der V vom 11. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 929).
+[^19]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^20]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^21]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^22]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^23]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
-[^24]: [AS 1991 1632, 1996 1651 Art. 22]
+[^22]: Aufgehoben durch Ziff. I der V vom 11. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 929).
+[^23]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^24]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^25]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^26]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^27]: [AS 1991 1632; 1996 1651 Art. 22]

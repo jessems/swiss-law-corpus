@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/543"
 title: "Ordinanza del 17 agosto 2005 sulla procedura di consultazione (Ordinanza sulla consultazione, OCo)"
 short: "OCo"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20160401/it/xml/fedlex-data-admin-ch-eli-cc-2005-543-20160401-it-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2005-543-20220801-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla procedura di consultazione
 
 (Ordinanza sulla consultazione, OCo)
 
-del 17 agosto 2005 (Stato 1° aprile 2016)
+del 17 agosto 2005 (Stato 1° agosto 2022)
 
 Il Consiglio federale svizzero,
 
@@ -44,39 +44,38 @@ Le autorità competenti per lo svolgimento di consultazioni (autorità responsab
 
 <sup>1</sup> Le autorità responsabili informano la Cancelleria federale sulla pianificazione delle loro consultazioni; per ogni progetto le comunicano il titolo nelle tre lingue ufficiali e il termine per l’invio dei pareri.
 
-<sup>2</sup> La Cancelleria federale provvede a coordinare le consultazioni sul piano temporale.
+<sup>2</sup> ...[^7]
 
-###### Art. 4a[^7] Esame da parte della Cancelleria federale
+###### Art. 4a[^8] Esame da parte della Cancelleria federale
 
 <sup>1</sup> Prima dell’indizione della procedura di consultazione l’autorità responsabile sottopone per tempo la documentazione alla Cancelleria federale per esame.
 
 <sup>2</sup> Essa sente la Cancelleria federale anche quando intende rinunciare a svolgere una consultazione in virtù dell’articolo 3*a* LCo.
 
-###### Art. 5 Informazione e pubblicazione
+###### Art. 5[^9] Pubblicazione delle consultazioni previste
 
-<sup>1</sup> La Cancelleria federale informa semestralmente il Consiglio federale, gli Uffici dei due Consigli, i Cantoni, i partiti politici e i mezzi d’informazione sulle consultazioni previste.
-
-<sup>2</sup> Essa tiene una lista in forma elettronica delle consultazioni previste, che aggiorna costantemente e rende accessibile al pubblico.[^8]
+La Cancelleria federale tiene una lista in forma elettronica delle consultazioni previste che è aggiornata costantemente e accessibile al pubblico.
 
 # Sezione 3: Indizione
 
-###### Art. 6[^9] Obbligo di motivare
+###### Art. 6[^10] Obbligo di motivare
 
 Nella proposta all’autorità che indice la consultazione occorre indicare in particolare il motivo per cui:
 
 - a. la procedura di consultazione deve essere svolta secondo l’articolo 3 capoverso 1 LCo oppure secondo l’articolo 3 capoverso 2 LCo;
 - b. se del caso, occorre derogare eccezionalmente al termine di cui all’articolo 7 capoverso 3 LCo.
 
-###### Art. 7[^10] Contenuto e lingua della documentazione
+###### Art. 7[^11] Contenuto e lingua della documentazione
 
 <sup>1</sup>
 
 La documentazione comprende:
 
 - a. il progetto da porre in consultazione;
-- b. il rapporto esplicativo;
-- c. le lettere d’informazione ai destinatari;
-- d. l’elenco dei destinatari.
+- b. in caso di modifica di un atto normativo, una presentazione strutturata delle modifiche previste rispetto al diritto vigente;
+- c. il rapporto esplicativo;
+- d. le lettere d’informazione ai destinatari;
+- e. l’elenco dei destinatari.[^12]
 
 <sup>2</sup> Essa deve essere allestita nelle tre lingue ufficiali.
 
@@ -87,7 +86,7 @@ Nei casi seguenti il progetto da porre in consultazione e il rapporto esplicativ
 - a. per i trattati internazionali, se il progetto è urgente;
 - b. per le consultazioni di cui all’articolo 3 capoverso 2 LCo, se il progetto è esclusivamente di importanza locale o regionale.
 
-###### Art. 8[^11] Rapporto esplicativo
+###### Art. 8[^13] Rapporto esplicativo
 
 <sup>1</sup> Il rapporto esplicativo dà una visione d’insieme del progetto e ne spiega i principi e gli obiettivi.
 
@@ -104,9 +103,17 @@ Contiene spiegazioni e, se necessario, domande rivolte ai destinatari, riguardan
 
 <sup>4</sup> Nel caso di progetti di atti normativi che verosimilmente avranno ripercussioni notevoli per gli organi preposti all’esecuzione e altri destinatari della norma, contiene spiegazioni relative al presumibile contenuto delle pertinenti ordinanze da emanare.
 
+<sup>4bis</sup>
+
+Presenta in modo strutturato i principali dati quantitativi utilizzati con informazioni concernenti:
+
+- a. le loro fonti;
+- b. le relative modalità di calcolo o stima;
+- c. la valutazione della loro affidabilità.[^14]
+
 <sup>5</sup> Per il rimanente, si applicano per analogia le direttive sul contenuto e sulla struttura dei messaggi del Consiglio federale.
 
-###### Art. 9[^12] Lettera d’informazione ai destinatari
+###### Art. 9[^15] Lettera d’informazione ai destinatari
 
 <sup>1</sup>
 
@@ -120,11 +127,11 @@ La lettera d’informazione ai destinatari della consultazione indica:
 
 <sup>3</sup> La lettera d’informazione ai Cantoni è indirizzata ai Governi cantonali.
 
-###### Art. 10[^13] Elenco dei destinatari (art. 4 cpv. 2 e 3 LCo)
+###### Art. 10[^16] Elenco dei destinatari (art. 4 cpv. 2 e 3 LCo)
 
 <sup>1</sup> Nell’elenco dei destinatari figurano i destinatari permanenti di cui all’articolo 4 capoverso 3 LCo e le altre cerchie interessate definite dall’autorità responsabile.
 
-<sup>2</sup> Non vi figurano unità dell’Amministrazione federale centrale o decentralizzata né delle amministrazioni cantonali; fanno eccezione le commissioni extraparlamentari di cui all’allegato 2 dell’ordinanza del 25 novembre 1998[^14] sull’organizzazione del Governo e dell’Amministrazione che sono interessate nel singolo caso.
+<sup>2</sup> Non vi figurano unità dell’Amministrazione federale centrale o decentralizzata né delle amministrazioni cantonali; fanno eccezione le commissioni extraparlamentari di cui all’allegato 2 dell’ordinanza del 25 novembre 1998[^17] sull’organizzazione del Governo e dell’Amministrazione che sono interessate nel singolo caso.
 
 ###### Art. 11 Tribunale federale e altre autorità giudiziarie della Confederazione
 
@@ -132,21 +139,21 @@ La lettera d’informazione ai destinatari della consultazione indica:
 
 <sup>2</sup> Sui progetti riguardanti lo statuto, l’organizzazione o l’amministrazione del Tribunale federale o di un’altra autorità giudiziaria della Confederazione, il Tribunale federale e l’altra autorità giudiziaria interessata della Confederazione sono invitati a esprimersi prima dell’indizione della consultazione nell’ambito di un’indagine conoscitiva. Sono nuovamente invitati a esprimere il proprio parere nel corso della consultazione.
 
-###### Art. 12[^15] Informazione (art. 5 LCo)
+###### Art. 12[^18] Informazione (art. 5 LCo)
 
 <sup>1</sup> L’autorità responsabile informa i mezzi di comunicazione immediatamente dopo la decisione di indire una consultazione.
 
 <sup>2</sup> La Cancelleria federale informa gli Uffici delle Camere federali immediatamente dopo la decisione del Consiglio federale di indire una consultazione su un’ordinanza.
 
-###### Art. 13[^16] Annuncio (art. 9 cpv. 1 lett. a LCo)
+###### Art. 13[^19] Annuncio (art. 9 cpv. 1 lett. a LCo)
 
 <sup>1</sup> La Cancelleria federale annuncia nel Foglio federale l’indizione di ogni consultazione di cui all’articolo 3 capoverso 1 LCo.
 
-<sup>2</sup> Essa tiene una lista in forma elettronica delle consultazioni in corso, che aggiorna costantemente e rende accessibile al pubblico.
+<sup>2</sup> Essa tiene una lista in forma elettronica delle consultazioni in corso che è aggiornata costantemente e accessibile al pubblico.[^20]
 
 # Sezione 4: Svolgimento
 
-###### Art. 14[^17] Pubblicazione della documentazione (art. 9 cpv. 1 lett. a LCo)
+###### Art. 14[^21] Pubblicazione della documentazione (art. 9 cpv. 1 lett. a LCo)
 
 La Cancelleria federale rende accessibile al pubblico la documentazione in forma elettronica immediatamente dopo la decisione di indire una consultazione.
 
@@ -154,15 +161,15 @@ La Cancelleria federale rende accessibile al pubblico la documentazione in forma
 
 I pareri sono inoltrati in forma cartacea o in forma elettronica.
 
-###### Art. 16[^18] Pubblicazione dei pareri (art. 9 cpv. 1 LCo)
+###### Art. 16[^22] Pubblicazione dei pareri (art. 9 cpv. 1 LCo)
 
 Scaduto il termine per rispondere, la Cancelleria federale rende accessibili al pubblico i pareri pervenuti e i verbali di cui all’articolo 7 capoverso 2 LCo.
 
-###### Art. 17[^19]
+###### Art. 17[^23]
 
 # Sezione 5: Risultati della procedura di consultazione e seguito
 
-###### Art. 18[^20] Proposta (art. 8 LCo)
+###### Art. 18[^24] Proposta (art. 8 LCo)
 
 <sup>1</sup> Nella proposta all’autorità competente per l’adozione del progetto, i risultati della consultazione sono valutati e ponderati in maniera sintetica. Quando si tratta di questioni riguardanti l’attuazione o l’esecuzione del diritto federale, i pareri espressi dai Cantoni sono tenuti in particolare considerazione.
 
@@ -182,7 +189,7 @@ In allegato alla proposta figurano:
 
 <sup>3</sup> Se il Tribunale federale lo richiede, il suo parere è ripreso integralmente nel progetto di messaggio.
 
-###### Art. 20[^21] Rapporto sui risultati (art. 8 LCo)
+###### Art. 20[^25] Rapporto sui risultati (art. 8 LCo)
 
 <sup>1</sup> Il rapporto sui risultati informa sui pareri pervenuti e ne riassume i contenuti in modo strutturato e senza giudizi di valore.
 
@@ -190,15 +197,15 @@ In allegato alla proposta figurano:
 
 <sup>3</sup> I verbali delle sedute di cui all’articolo 7 capoverso 2 LCo sono parte integrante del rapporto sui risultati.
 
-###### Art. 21[^22] Pubblicazione e informazione
+###### Art. 21[^26] Pubblicazione e informazione
 
 <sup>1</sup> Immediatamente dopo che l’autorità che ha indetto la consultazione ne ha preso atto, la Cancelleria federale rende accessibile il rapporto sui risultati in forma elettronica.
 
 <sup>2</sup> Immediatamente dopo la decisione, l’autorità responsabile informa i partecipanti alla consultazione e i mezzi di comunicazione sulla pubblicazione del rapporto sui risultati.
 
-<sup>3</sup> La Cancelleria federale tiene una lista in forma elettronica delle consultazioni concluse, che aggiorna costantemente e rende accessibile al pubblico.
+<sup>3</sup> La Cancelleria federale tiene una lista in forma elettronica delle consultazioni concluse che è aggiornata costantemente e accessibile al pubblico.[^27]
 
-# Sezione 5a:[^23] Motivazione della rinuncia a una consultazione
+# Sezione 5a:[^28] Motivazione della rinuncia a una consultazione
 
 ###### Art. 21a
 
@@ -211,7 +218,7 @@ Se, fondandosi sull’articolo 3*a* LCo, si è rinunciato a una procedura di con
 
 ###### Art. 22 Diritto previgente: abrogazione
 
-L’ordinanza del 17 giugno 1991[^24] sulla procedura di consultazione è abrogata.
+L’ordinanza del 17 giugno 1991[^29] sulla procedura di consultazione è abrogata.
 
 ###### Art. 23 Entrata in vigore
 
@@ -223,21 +230,26 @@ La presente ordinanza entra in vigore il 1° settembre 2005.
 [^4]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
 [^5]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
 [^6]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^7]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^8]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^9]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^7]: Abrogato dal n. I dell’O del 22 giu. 2022, con effetto dal 1° ago. 2022 (RU 2022 379).
+[^8]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^9]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 379).
 [^10]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
 [^11]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^12]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^12]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 379).
 [^13]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^14]: RS 172.010.1
+[^14]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 379).
 [^15]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
 [^16]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^17]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^17]: RS 172.010.1
 [^18]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^19]: Abrogato dal n. I dell’O dell’11 mar. 2016, con effetto dal 1° apr. 2016 (RU 2016 929).
-[^20]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^19]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^20]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 379).
 [^21]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
 [^22]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^23]: Introdotta dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
-[^24]: [RU 1991 1632, 1996 1651 art. 22]
+[^23]: Abrogato dal n. I dell’O dell’11 mar. 2016, con effetto dal 1° apr. 2016 (RU 2016 929).
+[^24]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^25]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^26]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^27]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 379).
+[^28]: Introdotta dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
+[^29]: [RU 1991 1632, 1996 1651 art. 22]
