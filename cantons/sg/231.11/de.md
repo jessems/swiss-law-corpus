@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.11"
 title: "Berufsbildungsverordnung"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210106/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/238200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14299"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 231.11
 
 Berufsbildungsverordnung
-vom 28. April 2020 (Stand 1. November 2021)
+vom 28. April 2020 (Stand 1. August 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -63,7 +63,6 @@ sGS 231.1; abgekürzt EG-BB.
 nGS 2020-027
 
 (2.)
-
 (2.1.)
 
 231.11
@@ -133,7 +132,7 @@ Art. 8
 
 Berufsbildnerinnen und Berufsbildner in Lehrbetrieben
 
-Das Amt für Berufsbildung sorgt für die Aus- und Weiterbildung von Berufsbildnerinnen und Berufsbildnern in Lehrbetrieben. 4 Es kann Aus- und Weiterbildungen für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben verpflichtend erklären.
+Das Amt für Berufsbildung sorgt für die Aus- und Weiterbildung von Berufsbildnerinnen und Berufsbildnern in Lehrbetrieben.4 Es kann Aus- und Weiterbildungen für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben verpflichtend erklären.
 1
 
 Es kann Organisation und Durchführung von Ausbildungsgängen für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben Dritten übertragen.
@@ -153,9 +152,9 @@ Standorte
 
 Der Kanton führt drei Berufsfachschulen in St.Gallen (Standorte in St.Gallen und
 Rheineck) sowie je eine Berufsfachschule in Rorschach (Standorte in Rorschach
-und Altstätten), Buchs (Standorte in Buchs und Salez), Sargans, Rapperswil-Jona,
-Wattwil (Standorte in Wattwil und Lichtensteig) und Wil-Uzwil (Standorte in
-Wil, Uzwil und Flawil).
+und Altstätten), Buchs-Sargans (Standorte in Buchs, Salez und Sargans),
+Rapperswil-Jona, Wattwil (Standorte in Wattwil und Lichtensteig) und Wil-Uzwil
+(Standorte in Wil, Uzwil und Flawil).*
 1
 
 Art. 10
@@ -585,7 +584,7 @@ Art. 37
 
 b) Qualifikationsverfahren nach Art. 32 der eidgenössischen Berufsbildungsverordnung
 
-Personen ohne Lehrvertrag, die das Qualifikationsverfahren nach Art. 32 der eidgenössischen Berufsbildungsverordnung vom 19. November 2003 8 ablegen wollen,
+Personen ohne Lehrvertrag, die das Qualifikationsverfahren nach Art. 32 der eidgenössischen Berufsbildungsverordnung vom 19. November 20038 ablegen wollen,
 melden sich beim Amt für Berufsbildung schriftlich an.
 1
 
@@ -639,7 +638,7 @@ Art. 41
 Bekanntgabe von Personendaten
 
 Die Lernorte nach Art. 16 Abs. 2 BBG geben einander Personendaten bekannt,
-die zur Erfüllung ihres jeweiligen gesetzlichen Auftrags 10 nötig sind.
+die zur Erfüllung ihres jeweiligen gesetzlichen Auftrags10 nötig sind.
 1
 
 Die Bekanntgabe kann insbesondere betreffen:
@@ -880,6 +879,7 @@ sGS 145.1.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 9, Abs. 1
 Art. 11, Abs. 2
 Gliederungstitel 6.
 Art. 54
@@ -887,6 +887,7 @@ Art. 55
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -894,6 +895,7 @@ eingefügt
 
 nGS-Fundstelle
 2020-027
+2021-079
 2021-079
 2021-079
 2021-079
@@ -905,9 +907,11 @@ Erlassdatum
 28.09.2021
 28.09.2021
 28.09.2021
+28.09.2021
 
 Vollzugsbeginn
 01.06.2020
+01.08.2022
 01.11.2021
 01.11.2021
 01.11.2021
@@ -915,6 +919,7 @@ Vollzugsbeginn
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -922,6 +927,7 @@ eingefügt
 
 nGS-Fundstelle
 2020-027
+2021-079
 2021-079
 2021-079
 2021-079
@@ -934,9 +940,11 @@ Erlassdatum
 28.09.2021
 28.09.2021
 28.09.2021
+28.09.2021
 
 Vollzugsbeginn
 01.06.2020
+01.08.2022
 01.11.2021
 01.11.2021
 01.11.2021
@@ -944,6 +952,7 @@ Vollzugsbeginn
 
 Bestimmung
 Erlass
+Art. 9, Abs. 1
 Art. 11, Abs. 2
 Gliederungstitel 6.
 Art. 54
