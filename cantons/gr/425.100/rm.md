@@ -1,765 +1,623 @@
 ---
 jurisdiction: "GR"
 number: "425.100"
-title: "Verordnung über die Organisation der Bündner Kantonsschule"
+title: "Verordnung über die Organisation der Mittelschulen mit kantonaler Trägerschaft"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47358/rm"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219897/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8889"
 format: "pdf"
 ---
 
 425.100
 
-Ordinaziun davart l'organisaziun da la scola chantunala
-grischuna
-dals 15-03-1971 (versiun dals 01-01-2013)
+Ordinaziun davart l'organisaziun da las scolas medias
+purtadas dal chantun (Ordinaziun davart l'organisaziun da
+las scolas medias, OOSM)
+dals 22-02-2022 (versiun dals 01-08-2022)
 
-sa basond sin l'art. 19 da la lescha davart las scolas medias 1)
-concludida da la regenza ils 15 da mars 1971
+Sa basond sin l'art. 20 al. 1 da la Lescha davart las scolas medias1)
+relaschada da la Regenza ils 22 da favrer 2022
 
-1. Direcziun da la scola
-Art. 1 *
-
-…
-
-Art. 2 *
-
-…
-
-Art. 3 *
-
-…
-
-Art. 4 *
-Cumissiun dal rectorat
+1. Disposiziuns generalas
+Art. 1
+Object
 1
-La cumissiun dal rectorat (direcziun da la scola) maina la scola. Ad ella
-appartegnan la rectura u il rectur, la conrectura u il conrectur e las manadras u ils
-manaders da las partiziuns (prorecturas e prorecturs).
-Art. 5 *
-Incumbensas
+Questa ordinaziun regla per las scolas medias purtadas dal chantun la purschida da
+scolaziun, las prescripziuns per il concept da qualitad sco er las relaziuns
+d'engaschament da la direcziun da la scola e da las persunas d'instrucziun.
+Art. 2
+Concept per segirar la qualitad da la scolaziun
 1
-La cumissiun dal rectorat:
-a) * surveglia la direcziun da la scola e l'instrucziun;
+Il concept per segirar la qualitad da la scolaziun da las scolas medias purtadas dal
+chantun s'orientescha als princips da la «qualitad tras evaluaziun e svilup».
+Art. 3
+Noziuns
+1
+En questa ordinaziun signifitgan:
+a)
+contract cun in pensum variabel: contract d'engaschament, en il qual il
+pensum da lavur vegn fixà cun ina part variabla da maximalmain
+20 pertschient;
 b)
-exequescha l'urden da scola2) en cooperaziun cun las persunas d'instrucziun;
+adattaziuns dals pensums: cumplettaziun dal pensum da norma annual sin basa
+da parts supplementaras da pajament u sin basa da correcturas;
 c)
-regla las dumondas da la disciplina e da la vita generala en scola;
-d)
-concluda davart referats, davart represchentaziuns musicalas e teatralas e
-davart ulteriuras occurrenzas da scola;
-e)
-decida davart la realisaziun d'excursiuns sco er da viadis da scola ed
-approvescha ils plans da viadi da las persunas d'instrucziun da classa;
+supplement da norma: bunificaziun tar lecziuns d'instrucziun e tar singulas
+adattaziuns dals pensums pervia d'ina chargia da lavur pli gronda;
+
 1)
-2)
 
 DG 425.000
-DG 425.110
 
 * tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 425.100
-f) * liquidescha cas disciplinars tenor las disposiziuns da l'urden da scola;
-g)
-decida davart dumondas per relaschar ils daners da scola;
-h) * prepara la tscherna da persunas d'instrucziun.
-2
-A sias commembras ed a ses commembers po la cumissiun dal rectorat surdar
-incumbensas spezialas che n'èn betg circumscrittas en ils artitgels 8 – 10.
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…
-
-Art. 8 *
-Rectura u rectur
-1
-La rectura u il rectur è la manadra responsabla respectivamain il manader
-responsabel da las partiziuns da scola media. Ella u el maina la conferenza da las
-persunas d'instrucziun e rapportescha davart las partiziuns da scola media. *
-2
-Ella u el suttascriva ils attestats finals. *
-3
-A la rectura u al rectur è suttamess il persunal. *
-4
-La rectura u il rectur è per regla obligà d'instruir 5 lecziuns per emna.
-Art. 9 *
-Conrectura u conrectur
-1
-La conrectura u il conrectur è la substituta u il substitut da la rectura u dal rectur;
-ella u el vegn elegì da las scheffas e dals schefs da las partiziuns. Ensemen cun ina
-spezialista u cun in spezialist elavurescha ella u el l'urari da las partiziuns da scola
-media ed administrescha la collecziun da meds d'instrucziun. La conrectura u il
-conrectur è per regla obligà d'instruir 12 lecziuns per emna.
-Art. 10 *
-Manadras e manaders da las partiziuns
-1
-Las singulas partiziuns vegnan tgiradas directamain d'ina manadra u d'in manader
-(prorectura u prorectur) tenor la suandanta structuraziun:
-a)
-gimnasi inferiur;
-b)
-gimnasi;
-c)
-scola media commerziala;
 d)
-scola media spezialisada.
-Art. 11
-
-Incumbensas
-1. en la partiziun
-1
-Las manadras ed ils manaders da las partiziuns mainan las conferenzas parzialas e
-surveglian l'instrucziun en lur partiziun. Ellas ed els èn responsabels per il manaschi
-da las matriclas da notas e per l'emissiun dals attestats. *
-
-2
-
-425.100
-2
-
-En il rom da l'urden da scola1) tractan ellas ed els ils cas disciplinars en lur
-partiziun e surveglian la controlla da las absenzas.
-3
-L'assistenza da las scolaras e dals scolars è chaussa da las manadras e dals
-manaders da las partiziuns, uschenavant che questa incumbensa na po betg vegnir
-ademplida da la persuna d'instrucziun da classa.
-4
-Las manadras ed ils manaders da las partiziuns èn per regla obligads d'instruir
-15 lecziuns per emna.
-Art. 12
-2. en general
-1
-Ultra da l'assistenza da lur partiziuns coopereschan las manadras ed ils manaders
-da las partiziuns tar l'adempliment d'incumbensas generalas da la direcziun da la
-scola sco:
-a)
-survegliar l'urden en ils edifizis da scola;
-b)
-mantegnair e renovar ils edifizis ed il mobigliar;
-c)
-attribuir las hallas da gimnastica ad uniuns e survegliar il manaschi da
-gimnastica che na tutga betg tar l'instrucziun da la scola chantunala;
-d)
-administrar l'archiv, administrar la biblioteca da las persunas;
 e)
-d'instrucziun, far glistas da las obligaziuns finanzialas da las scolaras;
 f)
-e dals scolars e far ils rendaquints dals viadis da scola;
 g)
-communitgar cun la societad d'assicuranza cunter accidents.
+
+pensum da norma: part d'instrucziun inclusiv supplement da norma sco er
+lavurs specificas da l'instrucziun plus eventualas adattaziuns dals pensums
+tenor l'artitgel 22 fin l'artitgel 25;
+dimensiun dals pajaments: dimensiun dals pajaments dals salaris mensils per
+l'onn da scola communitgada da la rectura u dal rectur;
+saldo dals pensums: surpassament u sutpassament dal pensum da lavur annual
+tras la dimensiun dals pajaments communitgada;
+lecziun per emna ed onn: summa dal pensum da norma e da las incumbensas
+supplementaras dividì tras 26 lecziuns d'instrucziun durant 38 emnas
+d'instrucziun en cas d'in pensum da lavur da 100 pertschient.
+
+2. Direcziun da la scola
+2.1. COMMEMBRAS E COMMEMBRAS ED INCUMBENSA
+Art. 4
+
+Commembras e commembers da la direcziun da la scola, grad
+d'occupaziun, registraziun dal temp da lavur
+1
+Parsura da la direcziun da la scola tenor l'artitgel 63 alinea 1 da la Lescha da
+persunal1) è la rectura u il rectur. Ulteriuras commembras e commembers da la
+direcziun da scola èn la substituta u il substitut da la rectura u dal rectur (conrectura
+u conrectur) e per regla almain in'ulteriura persuna (prorectura u prorectur).
 2
-La repartiziun da las singulas incumbensas a las manadras ed als manaders da las
-partiziuns è chaussa da la cumissiun dal rectorat.
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
+Il grad d'occupaziun per la direcziun da la scola sco er la cumposiziun da la
+direcziun da la scola da mintga scola media purtada dal chantun èn reglads en
+l'agiunta 1.
+3
+Las commembras ed ils commembers da la direcziun da la scola endateschan lur
+temp da lavur tenor la legislaziun chantunala dal persunal. Tut las lavurs en connex
+cun l'instrucziun, la represchentaziun da la scola en gruppas da lavur ed en
+cumissiuns (regiunalas e surregiunalas) sco er l'adempliment d'incumbensas per
+l'Uffizi per la furmaziun media-superiura (uffizi) èn parts integralas dal pensum da
+lavur.
+Art. 5
+Incumbensa da la direcziun da la scola
+1
+La direcziun da la scola garantescha la gestiun da la scola, dal persunal e dal
+manaschi.
+2
+Ella fa il concept da qualitad ed elavura – ensemen cun las persunas d'instrucziun –
+il concept per il svilup da la scola e da l'instrucziun, realisescha quests concepts ed
+als repassa periodicamain.
 
 1)
 
-DG 425.110
-
-3
-
-425.100
-2. Persunas d'instrucziun
-Art. 16
-Incumbensas generalas
-1
-Uschenavant ch'i n'existan naginas prescripziuns spezialas, vegn la relaziun da
-servetsch reglada tenor l'ordinaziun chantunala dal persunal 1) e tenor sias
-disposiziuns executivas2). Las persunas d'instrucziun èn obligadas da dar scola tenor
-las finamiras ch'èn fixadas en il plan d'instrucziun ed en l'urari, e quai en moda
-fidada e punctuala. Tar lur incumbensas tutga er l'educaziun generala da las scolaras
-e dals scolars ch'èn confidads ad ellas.
 2
-Las persunas d'instrucziun sustegnan la direcziun da la scola per mantegnair la
-disciplina entaifer ed ordaifer la scola e la rendan enconuschent ils surpassaments da
-l'urden da scola3).
-Art. 17 *
-Dumber da las lecziuns
-1
-Il dumber da las lecziuns per emna na duai per regla betg surpassar 27. Persunas
-d'instrucziun che han accumplì il 58avel onn da vegliadetgna survegnan ina
-distgargia. Medemamain sto il pensum obligatoric da persunas d'instrucziun che ston
-impunder bler temp per preparar e per curreger vegnir reducì adequatamain. Davart
-il dumber precis da las lecziuns obligatoricas e davart la repartiziun da las lecziuns
-annualas decida il departament d'educaziun, cultura e protecziun da l'ambient sin
-proposta da las directuras e dals directurs da las scolas.
-Art. 18 *
-Dispensa, substituziuns, congedis curts
-1
-En cas da malsogna sto la persuna d'instrucziun communitgar quai immediatamain
-a la direcziun da la scola.
-2
-En cas d'absenzas pli lungas da persunas d'instrucziun procura la rectura u il rectur
-per ina substituziun. Mintga persuna d'instrucziun è obligada da surpigliar las
-lecziuns che la èn vegnidas inchargiadas provisoricamain en cas da substituziuns pli
-curtas. *
-3
-La rectura u il rectur po conceder congedis fin a 3 dis. *
-Art. 19
-Tgira e controlla dals meds d'instrucziun
-1
-Mintga persuna d'instrucziun è responsabla per ils apparats, per ils instruments, per
-las ovras d'art, per ils cudeschs e per ils auters meds d'instrucziun ch'ella basegna per
-sia instrucziun.
-2
-Las persunas d'instrucziun da gimnastica han da procurar ch'ils urdains da
-gimnastica vegnan tegnids en salv correctamain e ch'els vegnan reparads.
-
-1)
-2)
-3)
-
-4
 
 DG 170.400
-DG 170.410
-DG 425.110
 
 425.100
-Art. 20
-Notas
-1
-Mintga semester vegnan ils attestats da tut las scolaras e da tut ils scolars inscrits
-en in protocol d'attestat e suttamess ad ina conferenza parziala. Las notas duain esser
-ponderadas bain e na dastgan betg pli vegnir midadas pli tard, cun excepziun da
-sbagls evidents. En tut ils auters cas po mo la conferenza parziala far midadas. En
-quest cas han mo las persunas d'instrucziun che instrueschan la scolara u il scolar il
-dretg da votar. Il medem vala er per ils examens d'admissiun.
-Art. 21
-Controlla da las absenzas
-1
-Mintga persuna d'instrucziun è obligada da manar ina glista precisa da las absenzas
-da tut las classas ch'ella instruescha e da chastiar absenzas che n'èn betg vegnidas
-stgisadas tenor l'urden da scola1).
-Art. 22
-Premissas per l'elecziun
-1
-Per eleger las persunas d'instrucziun da la scola chantunala valan per regla las
-suandantas premissas:
-a)
-per persunas d'instrucziun dals roms scientifics: studis ch'èn vegnids
-terminads ad ina universitad svizra cun il diplom per l'instrucziun superiura; la
-promoziun sco doctoressa u sco docter vegn qualifitgada sco attestat
-supplementar;
-b)
-per persunas d'instrucziun dals roms d'art (chant, musica instrumentala,
-dissegn): diplom sco persuna d'instrucziun da musica d'in conservatori u in
-attestat equivalent d'in institut da musica privat respectivamain in diplom per
-dissegn, scriver e lavurs a maun per scolas medias e superiuras u attestats
-equivalents;
-c)
-per persunas d'instrucziun da religiun: in studi da teologia terminà ed in
-attestat davart ils studis universitars dals roms che ston vegnir instruids
-supplementarmain;
-d)
-per persunas d'instrucziun da gimnastica: diplom da persuna d'instrucziun da
-gimnastica II, cumplettà d'in attestat davart ils studis d'in segund rom;
-e) * …
-Art. 23 *
-Furmaziun supplementara
-1
-La furmaziun supplementara da las persunas d'instrucziun sto vegnir promovida.
-Per frequentar curs ed autras occurrenzas che servan a quest intent vegnan pajadas
-contribuziuns.
+3
 
-1)
+Ella sto tgirar las scolaras ed ils scolars, uschenavant che questa incumbensa na
+vegn betg ademplida da la persuna d'instrucziun da classa. Ultra da la tgira dals
+ressorts che la rectura u il rectur ha attribuì ad ellas ed els, gidan las commembras ed
+ils commembers da la direcziun da la scola en cas da basegn ad ademplir ulteriuras
+incumbensas.
+Art. 6
 
-DG 425.110
+Obligaziun d'instrucziun per las commembras ed ils commembers da
+la direcziun da la scola
+1
+La rectura u il rectur instruescha 2 lecziuns per emna ed onn da scola en la media
+da 4 onns da scola.
+2
+La conrectura u il conrectur instruescha 4 lecziuns per emna ed onn da scola en la
+media da 4 onns da scola.
+3
+La prorectura u il prorectur instruescha 6 lecziuns per emna ed onn da scola en la
+media da 4 onns da scola.
+Art. 7
+
+Reducziun da l'obligaziun d'instrucziun per commembras e
+commembers da la direcziun da la scola per ina durada limitada
+1
+Per refurmas da la furmaziun sin plaun naziunal e chantunal ubain per surpigliar in
+mandat en la suprastanza d'in gremi naziunal dal sectur da las scolas medias po il
+departament conceder a singulas commembras e commembers da la direcziun da la
+scola ina reducziun da l'obligaziun d'instrucziun per ina durada limitada.
+
+2.2. ENGASCHAMENT
+Art. 8
+Comité per chattar candidatas e candidats e proposta
+1
+A chaschun da l'elecziun da las commembras e dals commembers da la direcziun
+da la scola po la scheffa u il schef dal departament nominar in comité per chattar
+candidatas e candidats sco organ consultativ.
+2
+La rectura u il rectur propona al departament sin via uffiziala la nova occupaziun
+da la plazza da la conrectura u dal conrectur sco er da la prorectura u dal prorectur.
+L'uffizi propona al departament la nova occupaziun da la plazza da la rectura u dal
+rectur.
+
+3
+
+425.100
+3. Persunas d'instrucziun
+3.1. INCUMBENSA DA FURMAZIUN
+Art. 9
+Persuna d'instrucziun
+1
+L'incumbensa da furmaziun che las persunas d'instrucziun d'ina scola media
+purtada dal chantun ston ademplir, sa cumpona dal pensum da norma sco er da la
+liquidaziun d'incumbensas supplementaras.
+2
+Il temp che vegn impundì per las incumbensas supplementaras e che surpassa u
+sutpassa 60 respectivamain 120 uras regularas, vegn convertì en lecziuns per emna
+ed onn senza supplement da norma e bunifitgà respectivamain engrevgià al pensum
+da lavur annual.
+3
+Il departament relascha disposiziuns per la part da l'instrucziun dal pensum da
+norma sco er per incumbensas supplementaras obligatoricas e facultativas.
+Art. 10
+Persuna d'instrucziun da classa
+1
+A la persuna d'instrucziun da classa stat a disposiziun ina lecziun singula per emna
+d'instrucziun sco «ura da classa» che vegn fixada en la tavla da lecziuns ed en l'urari
+e che vegn munida cun in plan d'instrucziun.
+2
+La persuna d'instrucziun da classa accumpogna sia classa sin l'occurrenza da classa
+per regla ensemen cun in'ulteriura persuna d'instrucziun.
+
+3.2. ENGASCHAMENT
+Art. 11
+Procedura per engaschar persunas d'instrucziun
+1
+La procedura per engaschar persunas d'instrucziun cuntegna per regla almain ina
+lecziun d'emprova ed il giudicament da tala tras almain in'experta u in expert dal
+rom sco er tras almain ina commembra u in commember da la direcziun da la scola.
+Davart excepziuns decida la rectura u il rectur.
+Art. 12
+Engaschament cun in contract cun in pensum variabel
+1
+A norma dals basegns dal manaschi vegnan persunas d'instrucziun engaschadas per
+ina durada limitada ubain illimitada cun in contract cun in pensum variabel.
+2
+Ils contracts cun in pensum variabel per «engaschaments da durada limitada»
+cumenzan il 1. d'avust e duran fin ils 31 da fanadur. Il termin da disditga importa 1
+mais per l'emprim onn d'engaschament, 4 mais per il segund e per il terz onn
+d'engaschament.
+
+4
+
+425.100
+3
+
+In engaschament cun in contract cun in pensum variabel senza termin final vegn
+designà sco «engaschament da durada illimitada». Contracts cun in pensum variabel
+per in engaschament da durada illimitada cumenzan per regla il 1. d'avust e pon
+vegnir disditgs per ils 31 da schaner u per ils 31 da fanadur. Il termin da disditga
+importa 4 mais.
+Art. 13
+Prolungaziun e modificaziun da l'engaschament
+1
+Senza ina communicaziun cuntraria en scrit tras ina da las parts contractantas fin ils
+31 da mars sa prolunghescha in contract cun in pensum variabel per in
+engaschament da durada limitada automaticamain per in ulteriur onn da scola.
+2
+Sch'ina relaziun da lavur da durada limitada che ha durà tut en tut 3 onns in suenter
+l'auter vegn cuntinuada, sto ella vegnir transfurmada en in engaschament da durada
+illimitada, premess che la scolaziun scientifica necessaria dal rom e per l'instrucziun
+en ina scola media saja vegnida terminada cun success.
+3
+Sche la transfurmaziun en in engaschament da durada illimitada tenor las
+disposiziuns da l'alinea 2 na po betg vegnir realisada, sto la relaziun da contract
+vegnir schliada u sto vegnir inoltrada a l'uffizi ina dumonda motivada per prolungar
+l'engaschament da durada limitada per 1 onn. L'uffizi po permetter maximalmain
+duas giadas ina prolungaziun per 1 onn.
+
+3.3. PENSUM DA LAVUR ANNUAL E PROJECTS DA
+FURMAZIUN SUPPLEMENTARA
+Art. 14
+Pensum da lavur annual
+1
+Il pensum da lavur annual per persunas d'instrucziun cun in engaschament da 100
+pertschient importa 2016 uras da lavur. El vegn calculà sin basa dal saldo dal
+pensum da l'onn da scola precedent, dal pensum da norma sco er da las incumbensas
+supplementaras e cumpiglia 26 lecziuns d'instrucziun a 40 minutas durant 38 emnas
+d'instrucziun en cas d'in pensum da 100 pertschient.
+2
+Il pensum da lavur annual da 100 pertschient cuntegna incumbensas
+supplementaras per incaricas specificas da la scola da 60 uras regularas per persunas
+d'instrucziun spezialisadas II, per persunas d'instrucziun da scola media I en la classa
+da funcziun 20 e per persunas d'instrucziun da scola media II en la classa da
+funcziun 21.
 
 5
 
 425.100
-Art. 24 *
-Lavurs scientificas
+Art. 15
+Fixaziun dal pensum da lavur annual
 1
-Al rapport annual da la scola chantunala pon vegnir agiuntadas publicaziuns da
-lavurs scientificas da persunas d'instrucziun da la scola chantunala. Davart lur
-admissiun decida il departament.
-
-3. Las conferenzas da las persunas d'instrucziun
-Art. 25 *
-
-…
-
-Art. 26 *
-Cumposiziun, convocaziun
-1
-La conferenza consista da tut las persunas d'instrucziun da la scola chantunala
-grischuna.
+La rectura u il rectur fixescha mintga onn il pensum da lavur annual che vala per il
+contract cun in pensum variabel. En cas da roms che han in effect sin la promoziun
+(inclusiv latin I e II) e che vegnan frequentads da main che otg scolaras e scolars po
+la rectura u il rectur reducir – sin basa d'in reglament relaschà da l'uffizi ed en
+divergenza da la tavla da lecziuns – il dumber da lecziuns per emna ed onn che ston
+vegnir pajadas; l'instrucziun per las scolaras ed ils scolars sto dentant avair lieu tenor
+la tavla da lecziuns.
 2
-La conferenza vegn convocada da la rectura u dal rectur per regla almain 10 dis
-avant ch'ella ha lieu, e quai cun inditgar las tractandas. In terz da las persunas
-d'instrucziun po pretender la convocaziun da la conferenza.
+Sch'il pensum da lavur annual vegn midà posteriuramain da la rectura u dal rectur,
+vegn quai fixà posteriuramain cun in'adattaziun dal pensum. En cas d'engaschaments
+da durada limitada na dastga la dimensiun dals pajaments communitgada betg vegnir
+sutpassada.
 3
-La participaziun è obligatorica per tut las persunas d'instrucziun.
-Art. 27
-Incumbensas e cumpetenzas
+En cunvegnientscha cun la persuna d'instrucziun dastga la part variabla fixada en il
+contract vegnir sutpassada u surpassada maximalmain duas giadas ina suenter l'autra
+en connex cun l'attribuziun dal pensum da lavur annual. Silsuenter sto il contract
+vegnir adattà.
+Art. 16
+Approvaziun dal pensum da lavur annual
 1
-La conferenza da las persunas d'instrucziun da la scola chantunala tracta tut las
-fatschentas ch'èn d'ina impurtanza fundamentala per la scola e per las persunas
-d'instrucziun.
+La preschentaziun sinoptica dal pensum da lavur annual da tut las persunas
+d'instrucziun vegn approvada dal departament.
+Art. 17
+Supplement da norma ed adattaziun dals pensums
+1
+Ils supplements da norma èn reglads sco suonda:
+a)
+nagin supplement da norma: gimnastica e sport sco rom fundamental, lavur a
+maun/zambregiar ed economia/lavur/tegnairchasa sco rom fundamental, ura
+da classa, roms facultativs (senza latin I e II, ma inclusiv curs per la
+promoziun da talents), direcziun da las furmaziuns musicalas chor, musica da
+cadettas e cadets, orchester;
+b)
+supplement da norma da 2 lecziuns per emna ed onn: Deutsch/tudestg/tedesco,
+rumantsch e talian sco emprima lingua, matematica ed englais;
+c)
+supplement da norma dad 1 lecziun per emna ed onn: tut ils ulteriurs roms
+d'instrucziun inclusiv latin I e II.
 2
-En connex cun tut las dumondas che pertutgan la scola po ella suttametter
-giavischs e propostas a las autoritads d'educaziun. Propostas che vegnan approvadas
-da la maioritad da las persunas d'instrucziun vegnan transmessas da la rectura u dal
-rectur a las autoritads.
-3
-La conferenza da las persunas d'instrucziun da la scola chantunala ha en spezial las
-suandantas cumpetenzas:
-1.
-ella tracta e propona ils plans d'instrucziun, ils uraris ed ils plans da refurma;
-2.
-ella tracta ils reglaments davart ils examens d'admissiun e davart las
-promoziuns sco er l'urden da scola;
-3.
-ella fixescha ils princips per viadis da scola, per dis da sport e per autras
-occurrenzas da scola;
-4.
-ella tracta l'urden da vacanzas.
-4
-Per preparar questas fatschentas po ella numnar cumissiuns.
-Art. 28
-Conferenzas parzialas
+Adattaziuns dals pensums vegnan concedidas tenor l'artitgel 22 fin l'artitgel 25.
+Art. 18
+Congedi per projects da furmaziun supplementara
 1
-Conferenzas parzialas pon vegnir convocadas sco conferenzas da partiziun, da rom
-u da gruppas da rom, da classa, d'examen, da promoziun e d'attestat sco er per
-discutar davart las scolaras e davart ils scolars la primavaira.
-
+Sin dumonda da la rectura u dal rectur po l'uffizi – suenter avair consultà l'Uffizi da
+persunal – conceder a persunas d'instrucziun che han instruì avant il project da
+furmaziun supplementara dumandà durant almain 10 onns cun in grad d'occupaziun
+dad en media almain 50 pertschient ad ina scola media purtada dal chantun in
+congedi pajà da maximalmain 12 emnas per in project da furmaziun supplementara;
+ina emna da quest congedi sto vegnir prendida ordaifer il temp d'instrucziun.
+2
+L'uffizi relascha in reglament concernent ils projects da furmaziun supplementara.
 6
 
 425.100
-2
+3.4. CLASSIFICAZIUN, SALARISAZIUN E SUBSTITUZIUN
+Art. 19
+Classificaziun
+1
+Las persunas d'instrucziun che han in diplom d'instrucziun tenor il reglament per la
+renconuschientscha da diploms d'instrucziun per l'instrucziun sin il stgalim primar,
+sin il stgalim secundar I ed a las scolas da maturitad vegnan classifitgads sco suonda
+en las classas da funcziun:
+Classa da funcziun
+persuna d'instrucziun spezialisada I
+(scriver sin tastatura)
 
-Las conferenzas da partiziun consistan da tut las persunas d'instrucziun che
-instrueschan en ina partiziun. Ellas vegnan convocadas da las manadras e dals
-manaders da las partiziuns. Ellas prendan posiziun davart dumondas che pertutgan
-sulettamain la partiziun correspundenta.
+15
+
+persuna d'instrucziun spezialisada II
+18
+(persuna d'instrucziun per lavur a maun/
+zambregiar,
+infurmaziun/communicaziun/administra
+ziun ed economia/lavur/tegnairchasa)
+persuna d'instrucziun da scola media I
+
+20
+
+persuna d'instrucziun da scola media II
+
+21
+
+Art. 20
+Midada da la classa da salari
+1
+Per la durada da l'introducziun en la lavur vegnan las persunas d'instrucziun
+classifitgadas ina classa da salari sut la classa da funcziun respectiva (classa
+iniziala); en quest connex vegn il salari entaifer la classa da funcziun fixà da l'uffizi
+sin dumonda da la rectura u dal rectur e suenter avair consultà l'Uffizi da persunal.
+2
+Las persunas d'instrucziun che n'han betg in diplom confurm al stgalim vegnan
+classifitgadas ina classa sut la classa da funcziun.
 3
-Las conferenzas da rom u da gruppas da rom sa cumponan da las persunas
-d'instrucziun d'in rom respectivamain d'ina gruppa da roms. Ellas vegnan
-convocadas da la direcziun da la scola e tractan dumondas da l'instrucziun en il rom
-correspundent respectivamain en la gruppa da roms correspundenta.
-4
-Las conferenzas da classa consistan da tut las persunas d'instrucziun che
-instrueschan en ina classa. Ellas pon vegnir convocadas da la persuna d'instrucziun
-da classa per tractar dumondas che pertutgan la classa u singulas scolaras
-respectivamain singuls scolars.
-5
-Conferenzas d'examen, da promoziun e d'attestat vegnan convocadas da la
-direcziun da la scola. En il rom da l'urden da promoziun 1) decidan ellas davart
-l'admissiun, davart la promoziun e davart la nunpromoziun da scolaras e da scolars.
-Ellas fixeschan las notas da depurtament. Ellas pon formular recumandaziuns per
-mauns dals geniturs. Quai vala confurm al senn er per las discussiuns davart las
-scolaras e davart ils scolars la primavaira.
-Art. 29 *
-
-…
-
-4. Servetsch medicinal da scola, assicuranza cunter accidents
-Art. 30 *
-Servetsch medicinal da scola
+Las persunas d'instrucziun da scola media I e II che han mintgamai cuntanschì il
+predicat «fitg bun» en ils dus ultims giudicaments generals, pon vegnir classifitgadas
+il pli baud suenter 10 onns da servetsch en la classa da salari 21 respectivamain 22.
+L'augment da la classa da salari ha per consequenza ch'i ston vegnir prestadas
+incumbensas supplementaras en la dimensiun da 120 uras regularas en cas d'in grad
+d'occupaziun da 100 pertschient.
+Art. 21
+Substituziun
 1
-Il servetsch medicinal da scola sa drizza tenor las disposiziuns da l'ordinaziun
-davart il servetsch medicinal da scola2).
-Art. 31 *
-Assicuranzas
-1
-L'assicuranza cunter accidents per las persunas d'instrucziun e per il persunal sa
-drizza tenor l'ordinaziun dal persunal3).
-2
-L'assicuranza cunter accidents per scolaras e per scolars è chaussa da las persunas
-cun la tgira genituriala. *
-
-1)
-2)
-3)
-
-DG 425.200 resp. 425.210 (scola chantunala)
-DG 421.800
-ussa lescha dal persunal, DG 170.400, e legislaziun executiva
+Il departament regla las substituziuns e lur salarisaziun.
 
 7
 
 425.100
-5. Disposiziuns finalas
-Art. 32
-Entrada en vigur, aboliziun dal dretg vertent
+3.5. ADATTAZIUNS DALS PENSUMS
+Art. 22
+Examens finals, lavurs en scrit, praticums
 1
-Questa ordinaziun remplazza l'ordinaziun cun il medem titel dals 27 d'october
-19694) ed entra en vigur per il 1. da settember 1971.
+La rectura u il rectur conceda las suandantas adattaziuns dals pensums:
+Pensum da lavur annual: 26 lecziuns
+per emna ed onn
+preparaziun, realisaziun e correctura
+dals examens finals, per examen final a
+bucca respectivamain en scrit
 
-4)
+0,025
+
+tgira da la lavur da maturitad
+0,250
+gimnasiala, da la lavur da maturitad
+spezialisada, da la lavur independenta da
+la scola media spezialisada, da la lavur
+da project interdisciplinara a la scola
+media commerziala u a la scola media
+d'informatica, per lavur
+tgira durant il praticum lung da la scola
+media commerziala u da la scola media
+d'informatica, per praticanta u praticant
+
+0,200
+
+Art. 23
+Congedi per onns da lavur
+1
+Il congedi per onns da lavur vegn mess a quint al pensum d'instrucziun durant
+l'emprim onn ch'el vegn concedì. En connex cun la retratga d'in congedi da
+furmaziun supplementara po il congedi per onns da lavur vegnir cumbinà cun il
+congedi da furmaziun supplementara:
+Pensum da lavur annual: 26 lecziuns
+per emna ed onn
+10 dis congedi per onns da lavur
+inclusiv supplement da norma
+
+1,125
+
+20 dis congedi per onns da lavur
+inclusiv supplement da norma
+
+2,250
+
+Art. 24
+Facilitaziun da vegliadetgna
+1
+Per las persunas d'instrucziun che han cumplenì il 58. onn da vegliadetgna avant il
+1. d'avust sco er per las persunas d'instrucziun che han cumplenì il 61. onn da
+vegliadetgna avant il 1. d'avust vegn concedida ina facilitaziun da vegliadetgna en
+furma d'ina adattaziun dal pensum:
 
 8
 
-CUL 1969, 150
+425.100
+Pensum da lavur annual: 26 lecziuns
+per emna ed onn
+facilitaziun da vegliadetgna a partir dal
+58. onn da vegliadetgna cumplenì
+
+1,500
+
+facilitaziun da vegliadetgna a partir dal
+61. onn da vegliadetgna cumplenì
+
+3,500
+
+2
+
+La facilitaziun da vegliadetgna vegn calculada en moda directproporziunala al
+pensum da lavur annual da la persuna d'instrucziun.
+3
+Il saldo dal pensum da l'ultim onn e l'adattaziun dal pensum per il congedi per onns
+da lavur na vegnan betg resguardads en la calculaziun da la facilitaziun da
+vegliadetgna.
+Art. 25
+Adattaziuns individualas dals pensums
+1
+Sin basa da las pretensiuns dal manaschi da scola po la rectura u il rectur dumandar
+l'uffizi da conceder ulteriuras adattaziuns dals pensums.
+
+4. Conferenzas ed occurrenzas da tut la scola
+Art. 26
+
+Conferenza generala da las persunas d'instrucziun
+1. cumposiziun e convocaziun
+1
+Da la conferenza generala da las persunas d'instrucziun (CGPI) fan part tut las
+persunas d'instrucziun da la scola media purtada dal chantun. La participaziun a la
+CGPI è obligatorica.
+2
+La rectura u il rectur envida tut las persunas d'instrucziun almain 10 dis avant che
+la CGPI ha lieu, inditgond las tractandas. Per semester sto vegnir realisada almain
+ina CGPI.
+3
+La rectura u il rectur sto convocar la CGPI, sche quai vegn pretendì d'almain in terz
+da las persunas d'instrucziun.
+Art. 27
+2. cumpetenzas
+1
+La CGPI:
+a)
+tracta ed approvescha reglaments pedagogics ch'èn d'ina impurtanza generala
+per la scola media purtada dal chantun e per las persunas d'instrucziun;
+b)
+po suttametter propostas a la direcziun da la scola u prender posiziun
+concernent fatschentas che pertutgan la scola media;
+c)
+po delegar duas persunas d'instrucziun en in eventual comité per chattar
+candidatas e candidats per engaschar commembras e commembers da la
+direcziun da la scola tenor l'artitgel 8 alinea 1.
+
+9
+
+425.100
+Art. 28
+Conferenzas parzialas
+1
+Las suandantas conferenzas parzialas pon vegnir convocadas:
+a)
+da la rectura u dal rectur: la conferenza da las parsuras e dals parsuras da las
+secziuns, las conferenzas da notas, da promoziun e d'examens finals;
+b)
+da las commembras e dals commembers da la direcziun da la scola: la
+conferenza da las persunas d'instrucziun da la scola media spezialisada, da la
+scola media commerziala, da la scola media d'informatica e dal gimnasi
+inferiur;
+c)
+da las parsuras e dals parsuras da las secziuns: la conferenza da las singulas
+secziuns;
+d)
+da la persuna d'instrucziun da classa en cunvegnientscha cun la commembra
+cumpetenta u il commember cumpetent da la direcziun da la scola: la
+conferenza da las persunas d'instrucziun d'ina classa.
+Art. 29
+Occurrenzas da tut la scola
+1
+A la scola media stattan a disposiziun maximalmain 2 dis d'instrucziun per
+occurrenzas da tut la scola entaifer in onn da scola. Exceptadas da quai èn
+maximalmain duas emnas tematicas, occurrenzas da classa ed excursiuns specificas.
+2
+Sche l'engaschament en emnas da project, en dis tematics u en dis da bloc surpassa
+u sutpassa il pensum da lavur annual proporziunal per 15 pertschient, relascha la
+rectura u il rectur in reglament che fixescha la cumpensaziun da las lecziuns singulas
+prestadas supplementarmain.
+
+5. Disposiziuns finalas
+Art. 30
+Execuziun
+1
+Per l'execuziun da questa ordinaziun relascha il departament in urden da basa.
+2
+L'execuziun è chaussa da l'uffizi.
+
+10
 
 425.100
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-15-03-1971
-24-02-1975
-24-02-1975
-07-09-1979
-07-09-1979
-16-08-1983
-07-03-1988
-23-04-1991
-11-05-1993
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-09-11-2006
-11-12-2012
+22-02-2022
 
 Entrada en vigur
-01-09-1971
-02-03-1975
-02-03-1975
-01-08-1980
-01-08-1980
-16-08-1983
-01-08-1988
-15-08-1991
-01-08-1993
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-01-2007
-01-01-2013
+01-08-2022
 
 Element
 relasch
-Art. 8
-Art. 18
-Art. 5
-Art. 22 al. 1, e)
-Art. 30
-Art. 17
-Art. 23
-Art. 31
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5 al. 1, a)
-Art. 5 al. 1, f)
-Art. 5 al. 1, h)
-Art. 6
-Art. 7
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 3
-Art. 9
-Art. 10
-Art. 11 al. 1
-Art. 13
-Art. 14
-Art. 15
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 25
-Art. 26
-Art. 29
-Art. 24
-Art. 31 al. 2
 
 Modificaziun
 emprima versiun
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-midada
-midada
-midada
-aboliziun
-aboliziun
-midada
-midada
-midada
-revisiun totala
-revisiun totala
-midada
-aboliziun
-aboliziun
-aboliziun
-midada
-midada
-aboliziun
-revisiun totala
-aboliziun
-revisiun totala
-midada
 
 Publicaziun en la CUL
-1993, 2739
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2006, 4286
--
+2022-011
 
-9
+11
 
 425.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 5 al. 1, a)
-Art. 5 al. 1, f)
-Art. 5 al. 1, h)
-Art. 6
-Art. 7
-Art. 8
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 3
-Art. 9
-Art. 10
-Art. 11 al. 1
-Art. 13
-Art. 14
-Art. 15
-Art. 17
-Art. 18
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 22 al. 1, e)
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 29
-Art. 30
-Art. 31
-Art. 31 al. 2
 
-10
+12
 
 Conclus
-15-03-1971
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-07-09-1979
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-24-02-1975
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-23-08-2005
-07-03-1988
-24-02-1975
-23-08-2005
-23-08-2005
-07-09-1979
-23-04-1991
-09-11-2006
-23-08-2005
-23-08-2005
-23-08-2005
-16-08-1983
-11-05-1993
-11-12-2012
+22-02-2022
 
 Entrada en vigur
-01-09-1971
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-08-1980
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-02-03-1975
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-09-2005
-01-08-1988
-02-03-1975
-01-09-2005
-01-09-2005
-01-08-1980
-15-08-1991
-01-01-2007
-01-09-2005
-01-09-2005
-01-09-2005
-16-08-1983
-01-08-1993
-01-01-2013
+01-08-2022
 
 Modificaziun
 emprima versiun
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-midada
-midada
-midada
-aboliziun
-aboliziun
-revisiun totala
-midada
-midada
-midada
-revisiun totala
-revisiun totala
-midada
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-midada
-midada
-aboliziun
-revisiun totala
-revisiun totala
-aboliziun
-revisiun totala
-aboliziun
-revisiun totala
-revisiun totala
-midada
 
 Publicaziun en la CUL
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2006, 4286
-2005, 2725
-2005, 2725
-2005, 2725
-1993, 2739
--
+2022-011
+
+425.100-A1
+
+Agiunta 1: Disposiziuns per la Scola chantunala grischuna
+(SCG) sco scola media chantunala situada a Cuira (art. 4
+al. 2)
+(Versiun dal 1. d'avust 2022)
+
+1. Purschida da scolaziun
+a) La SCG maina:
+1. in gimnasi da 6 onns ed in gimnasi da 4 onns;
+2. ina scola media spezialisada cun ils champs professiunals sanadad, lavur
+sociala sco er pedagogia ed è il lieu da scola per la maturitad spezialisada en
+lavur sociala;
+3. ina scola media commerziala cun maturitad professiunala.
+b) L'instrucziun en las linguas chantunalas tudestg, rumantsch e talian vegn
+promovida spezialmain. Al gimnasi ston vegnir purschidas scolaziuns da
+maturitad bilingua en las linguas chantunalas tenor las disposiziuns da la
+Cumissiun svizra da maturitad (CSM).
+c) L'instrucziun d'immersiun cun englais po vegnir purschida mo en ils roms
+d'accent ed en ils roms cumplementars.
+
+2. Commembras e commembers da la direcziun da la scola
+a) Commembras e commembers da la direcziun da la SCG èn la rectura u il rectur,
+la conrectura u il conrectur sco er las prorecturas u ils prorecturs.
+b) Il grad d'occupaziun – inclusiv la part d'instrucziun – importa per:
+1. la rectura u il rectur 100 pertschient d'ina plazza:
+2. la conrectura u il conrectur 100 pertschient d'ina plazza:
+3. las prorecturas u ils prorecturs totalmain 300 pertschient d'ina plazza.
+
+3. Tavla da lecziuns e plan d'instrucziun
+a) La tavla da lecziuns ed il plan d'instrucziun da la SCG a Cuira furman la
+referenza per las tavlas da lecziuns e per ils plans d'instrucziun correspundents
+da las ulteriuras scolas medias chantunalas sco er da las scolas medias privatas.
+
+1
+
+425.100-A1
+b) Per realisar al gimnasi ils roms d'accent (senza linguas naziunalas) sco er ils
+roms d'elecziun/roms facultativs da tut las partiziuns èn necessarias almain 12
+annunzias per rom. Per realisar ils roms d'accent en las linguas franzos, talian e
+rumantsch èn necessarias almain 6 annunzias.
+c) Per realisar al gimnasi ils roms cumplementars èn necessarias almain
+14 annunzias per rom.
+
+4. Distgargia per persunas d'instrucziun cun incumbensas
+spezialas
+a) La rectura u il rectur po conceder las suandantas distgargias:
+1. per la planisaziun dals uraris tut en tut maximalmain 7 lecziuns per emna ed
+onn;
+2. per la direcziun dals examens d'admissiun maximalmain 6 lecziuns per emna
+ed onn;
+3. per la direcziun dal manaschi dals stabiliments da sport maximalmain
+7 lecziuns per emna ed onn.
+b) Ulteriuras distgargias sur 1 lecziun per emna ed onn ston vegnir approvadas da
+l'uffizi.
+
+5. Adattaziuns dals pensums
+a) La noziun «adattaziuns dals pensums» vegn duvrada da la SCG mo per in
+pensum da lavur da l'onn da scola current u da l'onn da scola passà che vegn
+midà posteriuramain.
+b) La noziun «incumbensas spezialas» sa referescha a l'indemnisaziun da
+prestaziuns durant il proxim onn da scola.
+
+2
