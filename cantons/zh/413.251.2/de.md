@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.2"
 title: "Promotionsreglement für die Kantonale Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190869/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22731"
 format: "pdf"
 ---
@@ -66,29 +66,20 @@ der Mathematik
 – Biologie
 – Chemie
 
-2 Zudem ist das obligatorische Fach «Einführung in Wirtschaft und
-Recht» promotionsrelevant.
+2 Zudem sind die obligatorischen Fächer Informatik und Einführung
+in Wirtschaft und Recht promotionsrelevant.9
 
 1. 10. 20 - 110
 
 1
 
 413.251.2
-
-Kant. Maturitätsschule für Erwachsene – Promotionsreglement
-
-Zeugnisnoten,
-Ermittlung
-
-3 Alle Promotionsfächer zählen einfach. Falls der Unterricht in den
-beiden naturwissenschaftlichen Schwerpunktfächern durch zwei Lehrkräfte erteilt wird, ist die Zeugnisnote das auf halbe Noten gerundete
-Mittel der Einzelnoten.
-4 Wird in einer Zeugnisperiode das gleiche Fach sowohl als Grundlagenfach wie auch als Schwerpunkt- oder Ergänzungsfach erteilt, so sind
-im Zeugnis die Noten für beide Bereiche getrennt auszuweisen; für die
-Promotion zählt das Mittel aus beiden Noten.
-
 Definitive
 Promotion
+
+Zeugnisperioden
+
+Kant. Maturitätsschule für Erwachsene – Promotionsreglement
 
 § 4. Die Bedingungen für die definitive Promotion sind erfüllt,
 wenn in allen Promotionsfächern, die in der betreffenden Zeugnisperiode unterrichtet wurden,
@@ -97,20 +88,10 @@ nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben
 und
 b. nicht mehr als drei Noten unter 4 erteilt wurden.
-
-Zeugnisperioden
-
 a.
 b.
 
 c.
-
-Erfahrungsnote
-für Maturitätszeugnis
-
-d.
-
-2
 
 § 5.8
 Die Zeugnisperioden sind im Basisjahr das 1. und das 2. Semester.
@@ -127,21 +108,30 @@ Die Zeugnisperioden sind in der Teilzeitschule:
 Die Berechnung der Erfahrungsnote für das Maturitätszeugnis richtet sich nach dem Reglement für die Maturitätsprüfungen an den
 Gymnasien des Kantons Zürich vom 10. März 19984.
 
-Kant. Maturitätsschule für Erwachsene – Promotionsreglement
+Erfahrungsnote
+für Maturitätszeugnis
 
-413.251.2
+d.
+
+Provisorische
+Promotion /
+Nichtpromotion
 
 § 6.8
-Provisorische
-/
-a. Provisorische Promotion im Basisjahr erfolgt frühestens am Ende Promotion
-Nichtpromotion
+a. Provisorische Promotion im Basisjahr erfolgt frühestens am Ende
 des 2. Semesters, wenn die Bedingungen der definitiven Promotion
 nicht erfüllt sind.
 b. Provisorische Promotion/Nichtpromotion in der Vollzeitschule:
 Provisorische Promotion erfolgt, wenn die Bedingungen der definitiven Promotion nicht erfüllt sind. Nichtpromotion erfolgt, wenn nach
 einem Semester Provisorium die Bedingungen der definitiven Promotion nicht erfüllt sind. Ab dem 5. Semester erfolgen keine neuen
 provisorischen Promotionen mehr.
+
+2
+
+Kant. Maturitätsschule für Erwachsene – Promotionsreglement
+
+413.251.2
+
 c. Provisorische Promotion/Nichtpromotion in der Teilzeitschule:
 Provisorische Promotion erfolgt, wenn die Bedingungen der definitiven Promotion nicht erfüllt sind. Nichtpromotion erfolgt, wenn nach
 einem Semester Provisorium die Bedingungen der definitiven Promotion nicht erfüllt sind. Ab dem 6. Semester erfolgen keine neuen
@@ -167,31 +157,23 @@ ten auch die Mitarbeit im Unterricht (mündliche Leistung) angemessen Nachholen
 zu berücksichtigen. Fehlt ein Studierender oder eine Studierende bei von Prüfungen
 einer schriftlichen Arbeit, kann die Lehrperson verlangen, dass diese
 nachgeholt wird.
+§ 10. Die Studierenden haben das Recht, sich vor dem Aufnahme- Orientierung
+oder Promotionskonvent bei den Lehrpersonen über ihren Leistungs- über Leistungsstand zu informieren. Die Lehrpersonen sind verpflichtet, den Studie- stand
+renden vor Semesterende nötigenfalls Anweisungen für die Arbeit im
+folgenden Semester zu geben.
+§ 11.6 Entscheide gegen eine provisorische Promotion oder Nicht- Rekurs
+promotion unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz2 des Kantons Zürich.
+§ 12.6 Die Änderung des Reglements tritt auf das Schuljahr 2008/ Inkrafttreten
+2009 (18. August 2008) in Kraft.
 
 1. 10. 20 - 110
 
 3
 
 413.251.2
+Übergangsbestimmung
 
 Kant. Maturitätsschule für Erwachsene – Promotionsreglement
-
-Orientierung
-über Leistungsstand
-
-§ 10. Die Studierenden haben das Recht, sich vor dem Aufnahmeoder Promotionskonvent bei den Lehrpersonen über ihren Leistungsstand zu informieren. Die Lehrpersonen sind verpflichtet, den Studierenden vor Semesterende nötigenfalls Anweisungen für die Arbeit im
-folgenden Semester zu geben.
-
-Rekurs
-
-§ 11.6 Entscheide gegen eine provisorische Promotion oder Nichtpromotion unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz2 des Kantons Zürich.
-
-Inkrafttreten
-
-§ 12.6 Die Änderung des Reglements tritt auf das Schuljahr 2008/
-2009 (18. August 2008) in Kraft.
-
-Übergangsbestimmung
 
 § 13.6 Für Studierende, die die Ausbildung vor dem Schuljahr 2008/
 2009 begonnen haben, gilt weiterhin das Promotionsreglement für die
@@ -215,6 +197,8 @@ Kraft seit 18. August 2008.
 2020-06-05). In Kraft seit 1. August 2020.
 8 Fassung gemäss Beschluss des Bildungsrates vom 5. Mai 2020 (OS 75, 356; ABl
 2020-06-05). In Kraft seit 1. August 2020.
+9 Fassung gemäss Beschluss des Bildungsrates vom 25. August 2021 (OS 77, 95;
+ABl 2021-09-03). In Kraft seit 1. August 2022.
 2
 
 4
