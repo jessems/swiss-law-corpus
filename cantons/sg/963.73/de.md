@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "963.73"
 title: "Prüfungs- und Bewilligungsreglement für Rechtsanwälte und Rechtsagenten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/963.73/versions/553/show_as_json"
+version: "2022-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/963.73/versions/3374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16027"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Prüfungs- und Bewilligungsreglement für Rechtsanwälte und Rechtsagenten
 
 (PBR)
 
-vom 22.04.1994 (Stand 18.11.2010)
+vom 22.04.1994 (Stand 01.08.2022)
 
 Das Kantonsgericht des Kantons St.Gallen
 
@@ -134,7 +134,7 @@ als Reglement:[^2]
 
 <sup>2</sup> Für die Bearbeitung stehen die einschlägigen Gesetze sowie nach Ermessen des Präsidenten der Prüfungskommission Literatur und Judikatur zur Verfügung.
 
-<sup>3</sup> Die schriftlichen Arbeiten werden von wenigstens fünf Mitgliedern der Prüfungskommission beurteilt.
+<sup>3</sup> Die schriftlichen Arbeiten werden von drei Mitgliedern der Prüfungskommission beurteilt.\*
 
 ###### Art. 14\* Mündlicher Teil
 
@@ -231,6 +231,7 @@ nGS 29–45
 | Art. 6 | geändert | 46–48 | 18.11.2010 | *keine Angabe* |
 | Art. 7 | geändert | 38–115 | 04.04.2003 | *keine Angabe* |
 | Art. 9 | geändert | 38–115 | 04.04.2003 | *keine Angabe* |
+| Art. 13, Abs. 3 | geändert | 2022-039 | 13.06.2022 | 01.08.2022 |
 | Art. 14 | geändert | 38–115 | 04.04.2003 | *keine Angabe* |
 | Art. 15 | aufgehoben | 38–115 | 04.04.2003 | *keine Angabe* |
 | Art. 16 | geändert | 38–115 | 04.04.2003 | *keine Angabe* |
@@ -256,6 +257,7 @@ nGS 29–45
 | 17.06.2008 | *keine Angabe* | Art. 4<sup>bis</sup> | eingefügt | 44–36 |
 | 17.06.2008 | *keine Angabe* | Art. 21 | geändert | 44–36 |
 | 18.11.2010 | *keine Angabe* | Art. 6 | geändert | 46–48 |
+| 13.06.2022 | 01.08.2022 | Art. 13, Abs. 3 | geändert | 2022-039 |
 
 [^1]: sGS 963.70.
 [^2]: Abgekürzt PBR. nGS 29–45. Vom Regierungsrat genehmigt am 25. Mai 1994; in Vollzug ab 1. Juli 1994.
