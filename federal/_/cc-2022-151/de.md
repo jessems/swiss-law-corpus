@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220729/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220729-de-xml-3.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220801-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 29. Juli 2022)
+vom 4. März 2022 (Stand am 1. August 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -639,7 +639,7 @@ Die Errichtung eines Trusts oder einer ähnlichen Rechtsform und die Bereitstell
 - d. juristische Personen, Unternehmen oder Organisationen, die von einer der natürlichen oder juristischen Personen, Unternehmen oder Organisationen nach den Buchstaben a–c kontrolliert werden;
 - e. juristische Personen, Unternehmen oder Organisationen, die für eine natürliche oder juristische Person, ein Unternehmen oder eine Organisation nach den Buchstaben a–d handeln.
 
-<sup>2</sup> …[^93]
+<sup>2</sup> Es ist verboten, als Treuhänder, nomineller Anteilseigner, Geschäftsführer, Sekretär oder in einer ähnlichen Funktion für einen Trust oder ähnliche Rechtsform nach Absatz 1 zu handeln oder dies einer anderen Person zu ermöglichen.[^93]
 
 <sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht, wenn die Begründer oder Begünstigten Schweizer Staatsangehörige oder Staatsangehörige eines EWR-Mitgliedstaates sind oder über einen befristeten oder unbefristeten Aufenthaltstitel in der Schweiz oder einem EWR-Mitgliedstaat verfügen.
 
@@ -649,9 +649,16 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 - a. humanitäre Aktivitäten wie die Durchführung oder die Erleichterung von Hilfsleistungen, einschliesslich der Versorgung mit medizinischen Hilfsgütern und Nahrungsmitteln, des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe oder Evakuierungen;
 - b. zivilgesellschaftliche Aktivitäten zur direkten Förderung der Demokratie, der Menschenrechte oder der Rechtsstaatlichkeit in der Russischen Föderation; oder
-- c. den Betrieb von Trusts oder ähnlichen Rechtsformen, deren Zweck die Verwaltung von Mitteln der beruflichen Vorsorge, Versicherungsverträgen oder Belegschaftsaktienprogrammen oder von gemeinnützigen Organisationen, Amateursportvereinen oder Fonds für Minderjährige oder vulnerable Erwachsene ist.[^94]
+- c.[^94] den Betrieb von Trusts oder ähnlichen Rechtsformen, deren Zweck die Verwaltung von Mitteln der beruflichen Vorsorge, Versicherungsverträgen oder Belegschaftsaktienprogrammen oder von gemeinnützigen Organisationen, Amateursportvereinen oder Fonds für Minderjährige oder vulnerable Erwachsene ist.
 
-###### Art. 28e[^95] Verbote betreffend Dienstleistungen
+<sup>5</sup>
+
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Absatz 2 bewilligen, um die Fortsetzung dieser Dienstleistungen aus den folgenden Gründen zu ermöglichen:
+
+- a. zum Abschluss von Transaktionen, die erforderlich sind für die Beendigung der mit diesem Artikel nicht vereinbaren und vor dem 28. April 2022 abgeschlossenen Verträge, sofern diese Transaktionen vor dem 30. Mai 2022 eingeleitet wurden und bis zum 1. Oktober 2022 abgeschlossen sind;
+- b. aus anderen Gründen als demjenigen nach Buchstabe a, sofern die Dienstleister von den Personen nach Absatz 1 weder direkt noch indirekt Gelder oder wirtschaftliche Ressourcen entgegennehmen, diesen zur Verfügung stellen oder diesen anderweitig Vorteile aus den in einem Trust oder in einer ähnlichen Rechtsform platzierten Vermögenswerten verschaffen.[^95]
+
+###### Art. 28e[^96] Verbote betreffend Dienstleistungen
 
 <sup>1</sup> 1 Die direkte und indirekte Erbringung von Dienstleistungen in den Bereichen Wirtschaftsprüfung, einschliesslich Abschlussprüfung, Buchführung und Steuerberatung, sowie Unternehmens- und Public-Relations-Beratung für die Regierung der Russischen Föderation oder in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen ist verboten.
 
@@ -677,13 +684,13 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^96] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^97] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. für die Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend die Situation in der Ukraine; oder
 - c. zur Wahrung schweizerischer Interessen.
 
-###### Art. 29a[^97] Luftverkehr
+###### Art. 29a[^98] Luftverkehr
 
 <sup>1</sup>
 
@@ -700,20 +707,20 @@ Vom Verbot nach Absatz 1 ausgenommen sind:
 - b. Such- und Rettungsflüge;
 - c. einmalige Rückführungsflüge von geleasten Luftfahrzeugen mit entsprechender Bewilligung des Bundesamtes für Zivilluftfahrt (BAZL);
 - d. Überflüge und Landungen in Notsituationen;
-- e. Flüge ausländischer Militär- und anderer Staatsluftfahrzeuge, die über eine Bewilligung (diplomatic clearance) gemäss Artikel 4 der Verordnung vom 23. März 2005[^98] über die Wahrung der Lufthoheit verfügen.
+- e. Flüge ausländischer Militär- und anderer Staatsluftfahrzeuge, die über eine Bewilligung (diplomatic clearance) gemäss Artikel 4 der Verordnung vom 23. März 2005[^99] über die Wahrung der Lufthoheit verfügen.
 
 <sup>3</sup> Das BAZL kann nach Rücksprache mit den zuständigen Stellen des SECO und des EDA zur Wahrung schweizerischer Interessen oder für andere mit den Zielen dieser Verordnung im Einklang stehende Zwecke weitere Ausnahmen vom Verbot nach Absatz 1 bewilligen.
 
-###### Art. 29b[^99] Verbote betreffend Werbung in bestimmten russischen Medien
+###### Art. 29b[^100] Verbote betreffend Werbung in bestimmten russischen Medien
 
 Es ist verboten, Werbung für Produkte oder Dienstleistungen in Auftrag zu geben oder zu vermitteln, die in Radio- oder Fernsehprogrammen oder anderen elektronischen Inhalten übertragen oder verbreitet wird, die von einer juristischen Person, Organisation oder Einrichtung nach Anhang 25 erstellt oder gesendet werden. Dies gilt unabhängig von der Art der Übertragung oder Verbreitung der Inhalte.
 
 ###### Art. 30 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^100] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^101] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
+Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^101] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^102] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
 
-- a.[^102] juristischen Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung;
-- a<sup>bis</sup>.[^103] juristischen Personen, Unternehmen oder Organisationen, die ausserhalb der Schweiz und des EWR niedergelassen sind und an denen juristische Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung zu über fünfzig Prozent unmittelbar oder mittelbar beteiligt sind.
+- a.[^103] juristischen Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung;
+- a<sup>bis</sup>.[^104] juristischen Personen, Unternehmen oder Organisationen, die ausserhalb der Schweiz und des EWR niedergelassen sind und an denen juristische Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung zu über fünfzig Prozent unmittelbar oder mittelbar beteiligt sind.
 - b. allen anderen russischen natürlichen Personen, Unternehmen oder Organisationen;
 - c. natürlichen Personen, Unternehmen oder Organisationen, die im Namen <br> oder auf Anweisung von natürlichen Personen, Unternehmen oder Organisationen nach den Buchstaben a und b handeln.
 
@@ -721,15 +728,15 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 ###### Art. 31 Vollzug und Kontrolle
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2–6, 9–28*d* und 30.[^104]
+<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2–6, 9–28*d* und 30.[^105]
 
-<sup>1bis</sup> Das Bundesamt für Landwirtschaft überwacht den Vollzug von Artikel 14*c* Absatz 3.[^105]
+<sup>1bis</sup> Das Bundesamt für Landwirtschaft überwacht den Vollzug von Artikel 14*c* Absatz 3.[^106]
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 29.
 
-<sup>2bis</sup> Das BAZL überwacht den Vollzug von Artikel 29*a*.[^106]
+<sup>2bis</sup> Das BAZL überwacht den Vollzug von Artikel 29*a*.[^107]
 
-<sup>2ter</sup> Das Bundesamt für Kommunikation überwacht den Vollzug von Artikel 29*b.*[^107]
+<sup>2ter</sup> Das Bundesamt für Kommunikation überwacht den Vollzug von Artikel 29*b.*[^108]
 
 <sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit.
 
@@ -743,13 +750,13 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 # 6. Abschnitt: Veröffentlichung und Schlussbestimmungen
 
-###### Art. 33[^108] Veröffentlichung
+###### Art. 33[^109] Veröffentlichung
 
 Die Inhalte der Anhänge 1, 2, 8‒15, 23 und 25 werden weder in der Amtlichen Sammlung noch in der Systematischen Sammlung des Bundesrechts veröffentlicht; sie können beim SECO bezogen werden.
 
 ###### Art. 34 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 27. August 2014[^109] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
+Die Verordnung vom 27. August 2014[^110] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
 
 ###### Art. 35 Übergangsbestimmungen
 
@@ -761,45 +768,45 @@ Die Verordnung vom 27. August 2014[^109] über Massnahmen im Zusammenhang mit de
 
 <sup>4</sup> Das SECO bewilligt in Abweichung von den Verboten nach den Artikeln 4 Absätze 1 und 2 sowie 5 Absätze 1 und 2 bis zum 8. Mai 2022 gestellte Gesuche für Tätigkeiten, die für zivile Zwecke und zivile Endempfänger bestimmt sind und auf Verträgen beruhen, die vor dem 5. März 2022 abgeschlossen wurden. Endempfänger nach Anhang 2 sind von dieser Bestimmung erfasst, sofern die beantragten Tätigkeiten ausschliesslich ziviler Natur sind.
 
-<sup>5</sup> Artikel 9 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 28. März 2022 erfüllt sind.[^110]
+<sup>5</sup> Artikel 9 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 28. März 2022 erfüllt sind.[^111]
 
-<sup>6</sup> Artikel 24*a* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 15. Mai 2022 erfüllt sind.[^111]
+<sup>6</sup> Artikel 24*a* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 15. Mai 2022 erfüllt sind.[^112]
 
-<sup>7</sup> Artikel 11 Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. September 2022 erfüllt sind.[^112]
+<sup>7</sup> Artikel 11 Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. September 2022 erfüllt sind.[^113]
 
-<sup>8</sup> Artikel 14*a*Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. Juni 2022 erfüllt sind.[^113]
+<sup>8</sup> Artikel 14*a*Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. Juni 2022 erfüllt sind.[^114]
 
-<sup>9</sup> Artikel 10 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 3. Juni 2022 erfüllt sind.[^114]
+<sup>9</sup> Artikel 10 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 3. Juni 2022 erfüllt sind.[^115]
 
-<sup>10</sup> Artikel 11*a* ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind.[^115]
+<sup>10</sup> Artikel 11*a* ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind.[^116]
 
-<sup>11</sup> Artikel 12 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. August 2022 erfüllt sind.[^116]
+<sup>11</sup> Artikel 12 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. August 2022 erfüllt sind.[^117]
 
-<sup>12</sup> Artikel 14*c*ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind.[^117]
+<sup>12</sup> Artikel 14*c*ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind.[^118]
 
-<sup>13</sup> Artikel 24*a* Absatz 1 ist nicht auf Transaktionen zum Kauf, zur Einfuhr oder zum Transport von Kohle oder anderen festen fossilen Brennstoffen gemäss Anhang 22 in die Schweiz oder in die EWR-Mitgliedstaaten anwendbar, die bis zum 29. August 2022 durchgeführt werden.[^118]
+<sup>13</sup> Artikel 24*a* Absatz 1 ist nicht auf Transaktionen zum Kauf, zur Einfuhr oder zum Transport von Kohle oder anderen festen fossilen Brennstoffen gemäss Anhang 22 in die Schweiz oder in die EWR-Mitgliedstaaten anwendbar, die bis zum 29. August 2022 durchgeführt werden.[^119]
 
-<sup>14</sup> Artikel 28*c* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vertraglich vereinbart wurden und bis zum 29. Oktober 2022 erfüllt sind.[^119]
+<sup>14</sup> Artikel 28*c* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vertraglich vereinbart wurden und bis zum 29. Oktober 2022 erfüllt sind.[^120]
 
 <sup>15</sup>
 
 Artikel 12*a*Absätze 1 und 2 ist nicht anwendbar:
 
 - a. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2709 00, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Dezember 2022 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden;
-- b. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Februar 2023 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden.[^120]
+- b. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Februar 2023 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden.[^121]
 
-<sup>16</sup> Artikel 12*b*Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind.[^121]
+<sup>16</sup> Artikel 12*b*Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind.[^122]
 
 <sup>17</sup>
 
 Artikel 24*a* Absatz 1 ist nicht anwendbar auf:
 
 - a. die Entgegennahme von Zahlungen, die von den Banken, Unternehmen oder Organisationen nach Artikel 24*a*Absatz 1 aufgrund von Verträgen geschuldet werden, die vor dem 15. Mai 2022 ausgeführt wurden;
-- b. Transaktionen, einschliesslich Verkäufe, die für die Abwicklung eines Joint Ventures oder einer ähnlichen Rechtsform, das oder die vor dem 26. März 2022 gegründet wurde und an dem oder der eine Bank, ein Unternehmen oder eine Organisation nach Artikel 24*a*Absatz 1 beteiligt ist, bis zum 1. Oktober 2022 erforderlich sind.[^122]
+- b. Transaktionen, einschliesslich Verkäufe, die für die Abwicklung eines Joint Ventures oder einer ähnlichen Rechtsform, das oder die vor dem 26. März 2022 gegründet wurde und an dem oder der eine Bank, ein Unternehmen oder eine Organisation nach Artikel 24*a*Absatz 1 beteiligt ist, bis zum 1. Oktober 2022 erforderlich sind.[^123]
 
-<sup>18</sup> Artikel 28*d*Absatz 1 ist nicht auf Transaktionen anwendbar, die erforderlich sind, um vor dem 28. April 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*d* nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^123]
+<sup>18</sup> Artikel 28*d*Absatz 1 ist nicht auf Transaktionen anwendbar, die erforderlich sind, um vor dem 28. April 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*d* nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^124]
 
-<sup>19</sup> Artikel 28*e* Absatz 1 ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um vor dem 30. Juni 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^124]
+<sup>19</sup> Artikel 28*e* Absatz 1 ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um vor dem 30. Juni 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^125]
 
 ###### Art. 36 Inkrafttreten
 
@@ -809,13 +816,13 @@ Anhang 1
 
 (Art. 5 Abs. 1 und 2)
 
-# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^125]
+# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^126]
 
 Anhang 2
 
 (Art. 35 Abs. 4)
 
-# Endempfänger nach Art. 35 Abs. 4[^126]
+# Endempfänger nach Art. 35 Abs. 4[^127]
 
 Anhang 3
 
@@ -1093,49 +1100,49 @@ Anhang 8
 
 (Art. 15 Abs. 1 und 4 sowie 29 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^127]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^128]
 
 Anhang 9
 
 (Art. 18 Abs. 1 Bst. a und b sowie 19 Abs. 3 Bst. c)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^128]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^129]
 
 Anhang 10
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^129]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^130]
 
 Anhang 11
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^130]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^131]
 
 Anhang 12
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen<br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^131]
+# Banken und andere Unternehmen<br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^132]
 
 Anhang 13
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^132]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^133]
 
 Anhang 14
 
 (Art. 27)
 
-# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^133]
+# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^134]
 
 Anhang 15
 
 (Art. 24*a* Abs. 1 Bst. a)
 
-# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^134]
+# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^135]
 
 Anhang 16
 
@@ -1762,7 +1769,7 @@ Anhang 23
 
 (Art. 11*a* Abs. 1)
 
-# Güter für die Stärkung der Industrie[^135]
+# Güter für die Stärkung der Industrie[^136]
 
 Anhang 24
 
@@ -1779,7 +1786,7 @@ Anhang 25
 
 (Art. 29*b*)
 
-# Russische Medien[^136]
+# Russische Medien[^137]
 
 [^1]: SR 101
 [^2]: SR 946.231
@@ -1875,37 +1882,37 @@ Anhang 25
 [^92]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr, Abs. 2 seit 29. Mai 2022 (AS 2022 260).
 [^93]: Temporär aufgehoben durch Ziff. I der V vom 29. Juni 2022, mit Wirkung vom 29. Juni 2022 um 18.00 Uhr bis zum 31. Juli 2022 (AS 2022 381).
 [^94]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^95]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^96]: SR 142.204
-[^97]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^98]: SR 748.111.1
-[^99]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^100]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^101]: AS 2014 877, 1003, 1213, 2479
-[^102]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^103]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^104]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^105]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 29. Juli 2022 (AS 2022 260).
-[^106]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^107]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^108]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^109]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^110]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^95]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 381).
+[^96]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^97]: SR 142.204
+[^98]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^99]: SR 748.111.1
+[^100]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^101]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^102]: AS 2014 877, 1003, 1213, 2479
+[^103]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^104]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^105]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^106]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 29. Juli 2022 (AS 2022 260).
+[^107]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^108]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^109]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^110]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
 [^111]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
 [^112]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
 [^113]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
-[^114]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^114]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
 [^115]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^116]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^117]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^118]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^119]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^120]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^121]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^120]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^121]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^122]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^123]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^124]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^125]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^125]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^126]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^127]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^128]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
@@ -1917,3 +1924,4 @@ Anhang 25
 [^134]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^135]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^136]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^137]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
