@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.1"
 title: "Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/120718/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21849"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ zungsfach und die Maturitätsarbeit bilden die Maturitätsfächer.
 3 Das Schwerpunktfach und das Ergänzungsfach werden von der
 Schülerin bzw. vom Schüler aus dem Angebot der Schule gewählt.
 
-1. 10. 11 - 74
+1. 7. 22 - 117
 
 1
 
@@ -134,10 +134,8 @@ chern werden mit ganzen und halben Noten bewertet. 6 ist die höchste,
 § 14.4 1 Die Maturitätsnoten setzen sich aus den Erfahrungsnoten Ermittlung
 und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den der Noten
 Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
-2 Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das
-ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in
-denen das Fach erteilt wurde.6
-1. 10. 11 - 74
+
+1. 7. 22 - 117
 
 3
 
@@ -145,6 +143,11 @@ denen das Fach erteilt wurde.6
 
 Reglement für die Maturitätsprüfungen
 
+2 Erfahrungsnote: In allen Maturitätsfächern wird eine Erfahrungsnote gebildet. Die Erfahrungsnote ist das ungerundete Mittel der Noten
+der letzten beiden Semester, in denen das Fach unterrichtet wurde.
+Wird ein Fach in beiden Semestern des zweitletzten oder in beiden
+Semestern des letzten Schuljahres vor der Maturität unterrichtet, ist
+die Erfahrungsnote die Note aus dem entsprechenden Jahreszeugnis.7
 3 Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten
 für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 4 Prüfungsnote: Für die schriftlichen und mündlichen Prüfungen
@@ -174,23 +177,23 @@ Feststellung von Plagiaten in einer Datenbank erfasst werden.
 oder Hilfsmittel bestätigt wird.
 3 Die Bestimmungen von § 12 gelten sinngemäss.
 
-E. Prüfungsentscheid
-Bedingungen
-für die Erteilung
-des Maturitätsausweises
-
-§ 16.4 Die Maturität ist bestanden, wenn
-a. die Prüfungen in allen Maturitätsfächern abgelegt und die Maturitätsarbeit abgegeben wurden,
-b. in den 12 Maturitätsfächern sowie der Maturitätsarbeit die doppelte
-Summe aller Notenabweichungen von 4 nach unten nicht grösser
-ist als die Summe aller Notenabweichungen von 4 nach oben,
-c. nicht mehr als vier Noten unter 4 erteilt wurden.
 4
 
 Reglement für die Maturitätsprüfungen
 
 413.252.1
 
+E. Prüfungsentscheid
+§ 16.4 Die Maturität ist bestanden, wenn
+Bedingungen
+die Erteilung
+a. die Prüfungen in allen Maturitätsfächern abgelegt und die Maturi- für
+des Maturitätstätsarbeit abgegeben wurden,
+ausweises
+b. in den 12 Maturitätsfächern sowie der Maturitätsarbeit die doppelte
+Summe aller Notenabweichungen von 4 nach unten nicht grösser
+ist als die Summe aller Notenabweichungen von 4 nach oben,
+c. nicht mehr als vier Noten unter 4 erteilt wurden.
 § 17. Der Entscheid über das Bestehen der Maturität wird auf Entscheid
 Antrag der Rektorin oder des Rektors durch die Schulkommission4
 gefällt. Er kann für Einzelfälle, in denen sich der Abschluss einer Kandidatin oder eines Kandidaten verzögert, an die Präsidentin oder den
@@ -210,10 +213,6 @@ b.
 c.
 
 d.
-e.
-f.
-g.
-h.
 
 § 19.4 1 Der Maturitätsausweis enthält:
 Maturitätsdie Aufschrift «Schweizerische Eidgenossenschaft» und «Kanton ausweis
@@ -227,18 +226,8 @@ Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
 Inhaberin oder des Inhabers,
 die Angabe der Zeit, während der die Inhaberin oder der Inhaber
 die Schule besucht hat, mit Datum des Eintritts und des Austritts,
-die Noten der 12 Maturitätsfächer gemäss § 4 und des Faches Sport
-im Grundlagenbereich,
-das Thema und die Note der Maturitätsarbeit,
-gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache,
-die Unterschriften der Rektorin oder des Rektors der Schule und
-der zur Unterzeichnung berechtigten Person der kantonalen Bildungsdirektion4.
-2 Die Bildungsdirektion4 erlässt Ausführungsbestimmungen.
 
-§ 20. Der Maturitätsausweis kann ausser den Noten für die mass- Weitere Fächer
-gebenden Fächer und für Sport noch solche weiterer Fächer enthalten.
-Die Noten werden nach den Bestimmungen von § 14 festgelegt.
-1. 10. 11 - 74
+1. 7. 22 - 117
 
 5
 
@@ -246,7 +235,19 @@ Die Noten werden nach den Bestimmungen von § 14 festgelegt.
 
 Reglement für die Maturitätsprüfungen
 
+e. die Noten der 12 Maturitätsfächer gemäss § 4 und des Faches Sport
+im Grundlagenbereich,
+f. das Thema und die Note der Maturitätsarbeit,
+g. gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache,
+h. die Unterschriften der Rektorin oder des Rektors der Schule und
+der zur Unterzeichnung berechtigten Person der kantonalen Bildungsdirektion4.
+2 Die Bildungsdirektion4 erlässt Ausführungsbestimmungen.
+Weitere Fächer
+
+§ 20. Der Maturitätsausweis kann ausser den Noten für die massgebenden Fächer und für Sport noch solche weiterer Fächer enthalten.
+Die Noten werden nach den Bestimmungen von § 14 festgelegt.
 G. Rechtsmittel
+
 Rekurs
 
 § 21.4 Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und
@@ -268,6 +269,13 @@ der Fassung vom 10. März 1998. § 2 (Zeitpunkt der Prüfungen) sowie
 § 14 Abs. 2 Satz 2 (Einbezug des Jahreszeugnisses im letzten Schuljahr
 in die Bildung der Erfahrungsnote) gelten für alle Schülerinnen und
 Schüler in der Fassung vom 30. August 2010.
+
+6
+
+Reglement für die Maturitätsprüfungen
+
+413.252.1
+
 2 Für die K+S Klassen am Mathematisch-Naturwissenschaftlichen
 Gymnasium Rämibühl Zürich gilt im Schuljahr 2011/2012 weiterhin
 das Reglement für die Maturitätsprüfungen an den Gymnasien des
@@ -282,17 +290,7 @@ Vom Erziehungsrat erlassen.
 3 LS 175.2.
 4 Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 451).
 In Kraft seit 18. August 2008.
-2
-
-6
-
-Reglement für die Maturitätsprüfungen
-
-413.252.1
-
-5
-
-Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME):
+5 Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME):
 – § 2: an der KME am Ende des letzten Semesters der Ausbildung.
 – § 5 Abs. 2: an der KME statt Geschichte, Geographie oder Wirtschaft und
 Recht auch die Ergänzungsfächer Philosophie und Anwendungen der
@@ -302,6 +300,10 @@ Mathematik.
 Lehramtsabteilung der KME vom 10. August 1982.
 6 Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 315;
 ABl 2011, 631). In Kraft seit 22. August 2011.
-1. 10. 11 - 74
+7 Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 282;
+ABl 2022-03-25). In Kraft seit 1. August 2022.
+2
+
+1. 7. 22 - 117
 
 7
