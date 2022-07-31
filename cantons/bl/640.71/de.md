@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung"
 lang: "de"
-version: "2021-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/3038/show_as_json"
+version: "2022-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/3233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Spezielle Förderung, die Sonderschulung und die heilpä
 
 (Verordnung Sonderpädagogik, Vo SoPä)
 
-Vom 22.06.2021 (Stand 01.08.2021)
+Vom 22.06.2021 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -176,11 +176,11 @@ beschliesst:
 <sup>1</sup> Für Integrative Spezielle Förderung steht der Schulleitung ein Lektionen-Pool ISF nach der Anzahl Schülerinnen und Schüler wie folgt zur Verfügung:
 
 - a. Primarstufe: Für je 10 Schülerinnen und Schüler stehen der Schule entsprechend den Vorgaben im Schulprogramm zur Verfügung:
-  -  3 Lektionen Spezielle Förderung, wenn zusätzlich Einführungs- und Kleinklassen (EK und KK) am Schulstandort geführt werden oder in der Regel EK- und KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen Schuljahr 2017/18);
-  -  4,3 Lektionen Spezielle Förderung, wenn keine Einführungs- und Kleinklassen (EK und KK) am Schulstandort geführt werden und in der Regel keine EK- und KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis: Lektionen Schuljahr 2017/18).
+  -  3,9 Lektionen Spezielle Förderung, wenn zusätzlich Einführungs- und Kleinklassen (EK und KK) am Schulstandort geführt werden oder in der Regel EK- und KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen Schuljahr 2021/22);
+  -  5,4 Lektionen Spezielle Förderung, wenn keine Einführungs- und Kleinklassen (EK und KK) am Schulstandort geführt werden und in der Regel keine EK- und KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen Schuljahr 2021/22);
 - b. Sekundarstufe I: Für je 10 Schülerinnen und Schüler der Leistungszüge A und E stehen dem Sekundarschulstandort entsprechend den Vorgaben im Schulprogramm zur Verfügung:
-  -  3,5 Lektionen Spezielle Förderung, wenn zusätzlich Kleinklassen (KK) am Schulstandort geführt werden oder in der Regel KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis: Lektionen Schuljahr 2017/18);
-  -  4,7 Lektionen Spezielle Förderung, wenn keine Kleinklassen (KK) am Schulstandort geführt werden und in der Regel keine KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis: Lektionen Schuljahr 2017/18).
+  -  4,3 Lektionen Spezielle Förderung, wenn zusätzlich Kleinklassen (KK) am Schulstandort geführt werden oder in der Regel KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen Schuljahr 2021/22);
+  -  6,1 Lektionen Spezielle Förderung, wenn keine Kleinklassen (KK) am Schulstandort geführt werden und in der Regel keine KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen Schuljahr 2021/22).
 
 <sup>2</sup> Für Einführungs- und Kleinklassen (EK und KK) stehen Plätze entsprechend dem ausgewiesenen Bedarf gemäss Klassenbildung zur Verfügung. Insgesamt stehen als kantonaler Richtwert 4 % aller Schulplätze gemäss der jeweiligen Berechnungsgrundlage für die Lektionen-Pools zur Verfügung.
 
@@ -228,7 +228,7 @@ beschliesst:
 
 <sup>1</sup> Für die Logopädie steht der Schulleitung am Ort des zuständigen Logopädischen Dienstes ein Lektionen-Pool zur Verfügung.
 
-<sup>2</sup> Der Lektionen-Pool richtet sich nach der Anzahl Schülerinnen und Schüler. Für je 570 Schülerinnen und Schüler der Primarstufe und der Sekundarstufe I stehen dem zuständigen logopädischen Dienst 27 Lektionen zur Verfügung (Datenbasis: Lektionen Schuljahr 2017/18).
+<sup>2</sup> Der Lektionen-Pool richtet sich nach der Anzahl Schülerinnen und Schüler. Für je 570 Schülerinnen und Schüler der Primarstufe und der Sekundarstufe I stehen dem zuständigen logopädischen Dienst 27 Lektionen zur Verfügung (Datenbasis Lektionen Schuljahr 2021/22). \*
 
 <sup>3</sup> Die Schulleitungen melden dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, die budgetierten Lektionen anhand der Vorgaben gemäss Abs. 2.
 
@@ -412,7 +412,7 @@ beschliesst:
 
 <sup>5</sup> Für Schülerinnen und Schüler, die als Selbstzahlende eine Privatschule besuchen, kann das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, bei entsprechender Indikation für die Integrative Sonderschulung bis maximal die durchschnittlichen Kosten für eine Einzelintegration bewilligen.
 
-<sup>6</sup> Für Leistungen der Sonderschulung (ohne stationäre Sonderschulung) stehen für Schülerinnen und Schüler mit einer Behinderung insgesamt als kantonaler Richtwert 2,1 % aller Schulplätze der Primarstufe und der Sekundarstufe I zur Verfügung. Gestützt auf den behinderungsbedingten Bedarf werden zusätzliche Schulplätze zur Verfügung gestellt.
+<sup>6</sup> Für Leistungen der Sonderschulung (ohne stationäre Sonderschulung) stehen für Schülerinnen und Schüler mit einer Behinderung insgesamt als kantonaler Richtwert 2,6 % aller Schulplätze der Primarstufe und der Sekundarstufe I zur Verfügung. Gestützt auf den behinderungsbedingten Bedarf werden zusätzliche Schulplätze zur Verfügung gestellt (Datenbasis Schulplätze Schuljahr 2021/22). \*
 
 <sup>7</sup> Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, überprüft den kantonalen Richtwert alle 5 Jahre. Die Bildungs-, Kultur- und Sportdirektion beantragt dem Regierungsrat bei Bedarf dessen Anpassung.
 
@@ -422,7 +422,7 @@ beschliesst:
 
 <sup>1</sup> Für die Psychomotorik steht dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, als zuweisende Stelle ein Lektionen-Pool zur Verfügung.
 
-<sup>2</sup> Der Lektionen-Pool richtet sich nach der Anzahl Schülerinnen und Schüler. Für je 2'500 Schülerinnen und Schüler der Primarstufe steht dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, ein Lektionen-Pool von 27 Lektionen zur Verfügung (Datenbasis: Lektionen Schuljahr 2017/18).
+<sup>2</sup> Der Lektionen-Pool richtet sich nach der Anzahl Schülerinnen und Schüler. Für je 2'500 Schülerinnen und Schüler der Primarstufe steht dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, ein Lektionen-Pool von 27 Lektionen zur Verfügung (Datenbasis Lektionen Schuljahr 2021/22). \*
 
 <sup>3</sup> Der Lektionen-Pool kann in begründeten Fällen auf Antrag des Fachzentrums für Psychomotorik überschritten werden. Die Bewilligung für die Überschreitung der verfügbaren Ressourcen erteilt das Amt für Volksschulen, Hauptabteilung Sonderpädagogik.
 
@@ -810,12 +810,26 @@ GS 2021.058
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 22.06.2021 | 01.08.2021 | Erlass | Erstfassung | GS 2021.058 |
+| 25.01.2022 | 01.08.2022 | § 14 Abs. 1, Bst. a., 1. | geändert | GS 2022.020 |
+| 25.01.2022 | 01.08.2022 | § 14 Abs. 1, Bst. a., 2. | geändert | GS 2022.020 |
+| 25.01.2022 | 01.08.2022 | § 14 Abs. 1, Bst. b., 1. | geändert | GS 2022.020 |
+| 25.01.2022 | 01.08.2022 | § 14 Abs. 1, Bst. b., 2. | geändert | GS 2022.020 |
+| 25.01.2022 | 01.08.2022 | § 16 Abs. 2 | geändert | GS 2022.020 |
+| 25.01.2022 | 01.08.2022 | § 34 Abs. 6 | geändert | GS 2022.020 |
+| 25.01.2022 | 01.08.2022 | § 35 Abs. 2 | geändert | GS 2022.020 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 22.06.2021 | 01.08.2021 | Erstfassung | GS 2021.058 |
+| § 14 Abs. 1, Bst. a., 1. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
+| § 14 Abs. 1, Bst. a., 2. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
+| § 14 Abs. 1, Bst. b., 1. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
+| § 14 Abs. 1, Bst. b., 2. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
+| § 16 Abs. 2 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
+| § 34 Abs. 6 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
+| § 35 Abs. 2 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 
 [^1]: SGS 100
 [^2]: SGS 640
