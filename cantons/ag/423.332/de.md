@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2739/show_as_json"
+version: "2022-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/3181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2019)
+Vom 19.05.2010 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,21 +57,27 @@ beschliesst:
 
 ###### § 4 Promotionsfächer
 
-<sup>1</sup> Promotionsfächer in allen Klassen sind die Grundlagenfächer gemäss Stundentafel. \*
+<sup>1</sup> Promotionswirksam in allen Klassen sind die Grundlagenfächer gemäss Stundentafel. \*
 
-<sup>2</sup> Promotionsfächer in der 2. und 3. Klasse sind neben den Grundlagenfächern die berufsfeldbezogenen Fächer der einzelnen Ausbildungsbereiche gemäss Stundentafel. \*
+<sup>2</sup> Promotionswirksam in der 2. und 3. Klasse sind neben den Grundlagenfächern gemäss Stundentafel der Berufsfeldunterricht, der sich gemäss § 4a berechnet. \*
 
-<sup>3</sup> Für die Promotion zählt in der 2. Klasse bei den Grundlagenfächern Biologie und Chemie das Mittel der beiden Noten, gebildet aus der Note Chemie des 1. Semesters und der Note Biologie des 2. Semesters.
+<sup>2<sup>bis</sup></sup> Die Zeugnisnoten in den Grundlagenfächern zählen jeweils einfach. Die Zeugnisnote im Berufsfeldunterricht zählt dreifach. \*
 
-<sup>3<sup>bis</sup></sup> Wird zum Grundlagenfach Musik zusätzlich das Fach Instrument gewählt, zählt bei der Promotion das Mittel der beiden Noten. \*
+<sup>3</sup> … \*
 
-<sup>3<sup>ter</sup></sup> Die berufsfeldbezogene Note im Fach Gestaltung wird aus der Note des berufsfeldbezogenen Fachs Gestalterisches Werken und derjenigen des berufsfeldbezogenen Fachs Bildnerisches Gestalten gebildet (Mittel der beiden Noten). \*
+<sup>3<sup>bis</sup></sup> Wird das Grundlagenfach Musik mit Instrument gewählt, zählt bei der Promotion das Mittel der beiden Noten. \*
+
+<sup>3<sup>ter</sup></sup> … \*
 
 <sup>4</sup> … \*
 
-<sup>4<sup>bis</sup></sup> Die Note im Grundlagenfach Bildnerisches Gestalten wird in der 2. und 3. Klasse aus der Note des Fachs Bildnerisches Gestalten und derjenigen des berufsfeldbezogenen Fachs Gestalterisches Werken gebildet (Mittel der beiden Noten). \*
+<sup>4<sup>bis</sup></sup> … \*
 
-<sup>5</sup> Ergibt das Mittel der Noten gemäss Absatz 3, 3<sup>bis</sup>, 3<sup>ter</sup> und 4<sup>bis</sup> einen Viertelswert, wird auf die nächsthöhere halbe oder ganze Note gerundet. \*
+<sup>5</sup> Ergibt das Mittel der Noten gemäss Absatz 3<sup>bis</sup> einen Viertelswert, wird auf die nächsthöhere halbe oder ganze Note gerundet. \*
+
+###### § 4a \* Berufsfeldunterricht
+
+<sup>1</sup> Die Zeugnisnote im Berufsfeldunterricht wird aus dem Mittel der Zeugnisnoten in den berufsfeldbezogenen Fächern gemäss Stundentafel gebildet und auf eine halbe Note gerundet.
 
 ###### § 5 Definitive Aufnahme, Beförderung
 
@@ -96,7 +102,9 @@ beschliesst:
 
 <sup>1</sup> Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
 
-<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
+<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Grundlagenfächer, die Note des Berufsfeldunterrichts und die Noten sämtlicher berufsfeldbezogener Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung. \*
+
+<sup>3</sup> Die Zeugnisnoten werden in ganzen oder halben Noten ausgewiesen. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen. \*
 
 ###### § 9 Zwischenbeurteilung
 
@@ -132,25 +140,35 @@ beschliesst:
 
 <sup>1</sup> Prüfungsfächer sind
 
-- a) die Grundlagenfächer Deutsch, Mathematik, Französisch oder Italienisch oder Englisch,
-- b) zwei Grundlagenfächer aus der Fächergruppe Gesellschaftswissenschaften, Naturwissenschaften, Bildnerisches Gestalten, Musik und Sport. Die Fächer Bildnerisches Gestalten, Musik und Sport schliessen sich gegenseitig aus,
-- c) ein berufsfeldbezogenes Fach aus der Fächergruppe
-  -  Medienkunde und Informatik im Ausbildungsbereich Kommunikation,
-  -  Psychologie/Pädagogik und Naturwissenschaften mit Praktikum im Ausbildungsbereich Gesundheit,
-  -  Psychologie/Pädagogik und Individuum und Gesellschaft im Ausbildungsbereich Soziale Arbeit,
-  -  Psychologie/Pädagogik, Gestalterisches Werken, Bildnerisches Gestalten oder Musik im Ausbildungsbereich Erziehung und Gestaltung.
+- a) \* die Grundlagenfächer Mathematik, Deutsch und wahlweise Französisch, Italienisch oder Englisch,
+- b) \* zwei Grundlagenfächer nach Wahl:
+  -  Informatik und Naturwissenschaften,
+  -  Gesellschaftswissenschaften,
+  -  Musik im Grundlagenfach Musik respektive Musik oder Instrument im Grundlagenfach Musik mit Instrument,
+  -  Bildnerisches und Technisches Gestalten,
+  -  Sport.
+- c) \* ein berufsfeldbezogenes Fach nach Wahl:
+  -  Medienkunde oder Bildnerisches und Technisches Gestalten im Berufsfeld Gestaltung und Kunst,
+  -  Pädagogik/Psychologie oder Informatik und Naturwissenschaften mit Praktikum im Berufsfeld Gesundheit/Naturwissenschaften,
+  -  Pädagogik/Psychologie oder Individuum und Gesellschaft oder Wirtschaft und Recht im Berufsfeld Soziale Arbeit,
+  -  Pädagogik/Psychologie oder Informatik und Naturwissenschaften mit Praktikum, Bildnerisches und Technisches Gestalten oder Musik im Berufsfeld Pädagogik,
+  -  Medienkunde oder Theater/Auftrittskompetenz im Berufsfeld Kommunikation und Information.
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Das Grundlagenfach Musik und das berufsfeldbezogene Fach Musik sowie das Grundlagenfach Bildnerisches Gestalten und das berufsfeldbezogene Fach Bildnerisches Gestalten schliessen sich als Prüfungsfächer gegenseitig aus. \*
+<sup>2<sup>bis</sup></sup> Folgende Prüfungsfächer schliessen sich gegenseitig aus: \*
+
+- a) \* Die Grundlagenfächer Musik, Musik mit Instrument, Bildnerisches und Technisches Gestalten sowie Sport,
+- b) \* das Grundlagenfach Informatik und Naturwissenschaften und das berufsfeldbezogene Fach Informatik und Naturwissenschaften mit Praktikum in den Berufsfeldern Pädagogik und Gesundheit/Naturwissenschaften,
+- c) \* das Grundlagenfach Bildnerisches und Technisches Gestalten und das berufsfeldbezogene Fach Bildnerisches und Technisches Gestalten im Berufsfeld Gestaltung und Kunst.
 
 <sup>3</sup> Die Schülerinnen und Schüler teilen der Schulleitung bis spätestens sechs Monate vor Prüfungsbeginn die Prüfungsfächer ihrer Wahl gemäss Absatz 1 mit.
 
 ###### § 14 Art und Dauer der Prüfungen
 
-<sup>1</sup> Die Prüfungsfächer Deutsch, Französisch, Italienisch sowie Englisch werden schriftlich und mündlich, Mathematik schriftlich, Bildnerisches Gestalten, Sport, Informatik sowie Gestalterisches Werken praktisch und Instrument (im Rahmen des Grundlagenfachs Musik) praktisch-mündlich geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft. \*
+<sup>1</sup> Die Prüfungsfächer Deutsch, Französisch, Italienisch, Englisch und Mathematik werden schriftlich und mündlich, Bildnerisches und Technisches Gestalten, Sport, Theater/Auftrittskompetenz sowie Instrument (im Rahmen des Grundlagenfachs Musik mit Instrument) praktisch geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft. \*
 
-<sup>2</sup> Die schriftlichen sowie die praktischen Prüfungen in den Fächern Bildnerisches Gestalten, Informatik und Gestalterisches Werken dauern drei Stunden. Im Fach Sport wird die Prüfungsdauer, soweit erforderlich, von der Prüfungskommission Fachmittelschule (Prüfungskommission FMS) festgelegt. Die übrigen Prüfungen dauern 15 Minuten. \*
+<sup>2</sup> Die schriftlichen Prüfungen sowie die praktische Prüfung im Fach Bildnerisches und Technisches Gestalten dauern drei Stunden. Im Fach Sport ist die Prüfungsdauer von den Aktivitäten abhängig und beträgt höchstens zwei Stunden (Nettoprüfungszeit). Die übrigen Prüfungen dauern 15 Minuten. \*
 
 ###### § 15 Prüfungsnoten
 
@@ -190,19 +208,25 @@ beschliesst:
 
 ###### § 18 Selbstständige Arbeit
 
-<sup>1</sup> Die Schülerinnen und Schüler müssen im letzten Ausbildungsjahr wahlweise in einer Gruppe oder alleine eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren.
+<sup>1</sup> Die Schülerinnen und Schüler müssen im letzten Ausbildungsjahr wahlweise in einer Gruppe oder alleine eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren. Diese Arbeit muss in der Regel thematisch im eigenen Berufsfeldbereich angesiedelt sein. \*
 
 <sup>2</sup> Die selbstständige Arbeit wird mit einer Note entsprechend § 15 bewertet.
 
 ###### § 19 Abschlussfächer
 
-<sup>1</sup> Abschlussfächer sind die Grundlagenfächer, die berufsfeldbezogenen Fächer der 3. Klasse und die selbstständige Arbeit.
+<sup>1</sup> Abschlussfächer sind \*
+
+- a) \* die Grundlagenfächer Deutsch, Französisch oder Italienisch, Englisch, Mathematik, Informatik und Naturwissenschaften, Gesellschaftswissenschaften, Sport und Musik oder Musik mit Instrument oder Bildnerisches und Technisches Gestalten,
+- b) \* der Berufsfeldunterricht,
+- c) \* die selbstständige Arbeit.
 
 ###### § 20 Abschlussnoten
 
-<sup>1</sup> In den geprüften Fächern wird die Abschlussnote aus dem Mittel von Vorschlags- und Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs.
+<sup>1</sup> In den geprüften Fächern wird die Abschlussnote aus dem Mittel von Vorschlags- und Prüfungsnote gebildet und zählt jeweils einfach. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs. \*
 
-<sup>2</sup> In den prüfungsfreien Fächern wird die Abschlussnote aus der Zeugnisnote des letzten Ausbildungsjahrs gebildet.
+<sup>2</sup> In den prüfungsfreien Fächern entspricht die Abschlussnote der Vorschlagsnote und zählt jeweils einfach. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs. \*
+
+<sup>2<sup>bis</sup></sup> Im Berufsfeldunterricht wird die Abschlussnote aus dem Mittel der Vorschlagsnote und der Prüfungsnote im berufsfeldbezogenen Fach gebildet, wobei die Vorschlagsnote und Prüfungsnote je hälftig zählen. Die Abschlussnote zählt dreifach. \*
 
 <sup>3</sup> Die Bewertung der selbstständigen Arbeit erfolgt aufgrund des Arbeitsprozesses, der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation.
 
@@ -223,7 +247,7 @@ beschliesst:
 
 ###### § 24 Übertritt ans Gymnasium
 
-<sup>1</sup> Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums übertreten. \*
+<sup>1</sup> Schülerinnen und Schüler, die in den Abschlussfächern einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums übertreten. \*
 
 ###### § 25 Wiederholung bei Nichtbestehen, Dispensation
 
@@ -231,7 +255,7 @@ beschliesst:
 
 <sup>2</sup> Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Fächern dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch.
 
-<sup>3</sup> Ist die selbständige Arbeit im ersten Versuch mindestens mit der Note 5 bewertet worden, muss sie nicht wiederholt werden.
+<sup>3</sup> Ist die selbstständige Arbeit im ersten Versuch mindestens mit der Note 5 bewertet worden, muss sie nicht wiederholt werden. \*
 
 <sup>4</sup> Eine dritte Abschlussprüfung ist nicht gestattet.
 
@@ -269,7 +293,7 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler müssen während des Lehrgangs alleine oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren. \*
 
-<sup>2</sup> Bezüglich Ziel und Bewertung gelten die jeweils aktuellen Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik des Vorstands der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK). \*
+<sup>2</sup> Bezüglich Ziel und Bewertung gelten die jeweils aktuellen Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK). \*
 
 ###### § 29 Prüfungsziel, Inhalte und Anforderungen
 
@@ -283,7 +307,7 @@ beschliesst:
 
 <sup>1</sup> Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER[^2] erfolgreich abgeschlossen hat, wird auf Gesuch hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung dispensiert. \*
 
-<sup>2</sup> Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der internationalen Prüfungen gemäss der jeweils aktuellen Evaluationstabelle der Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission berücksichtigt.
+<sup>2</sup> Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der internationalen Prüfungen gemäss der Empfehlung Nr. 11 der Schweizerischen Berufsbildungsämter-Konferenz betreffend die Anrechnung der Fremdsprachendiplome im Zusammenhang mit der Berufsmaturität und der kaufmännischen Grundbildung EFZ vom 24. Mai 2017[^3] berücksichtigt. \*
 
 ###### § 31 Prüfungsfächer
 
@@ -353,7 +377,7 @@ beschliesst:
 
 <sup>4</sup> Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
 
-## 5.2. Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung \*
+## 5.2. Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information sowie Gestaltung und Kunst \*
 
 ### 5.2.1. Praktikum
 
@@ -369,7 +393,7 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler müssen wahlweise alleine oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen, mündlich präsentieren und anschliessend an die Präsentation ein Fachgespräch führen. Vorbehalten bleibt Absatz 2. \*
 
-<sup>2</sup> Bei Absolvierung des Fachmaturitätslehrgangs Kommunikation (Schwerpunkt Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache verfasst und präsentiert werden. Bei Absolvierung des Fachmaturitätslehrgangs Gestaltung muss die Fachmaturitätsarbeit alleine verfasst und präsentiert werden. \*
+<sup>2</sup> Bei Absolvierung des Fachmaturitätslehrgangs Kommunikation und Information (Schwerpunkt Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache verfasst und präsentiert werden. Bei Absolvierung des Fachmaturitätslehrgangs Gestaltung und Kunst muss die Fachmaturitätsarbeit alleine verfasst und präsentiert werden. \*
 
 <sup>3</sup> Die mündliche Präsentation und das Fachgespräch dauern in der Regel 30 Minuten. \*
 
@@ -400,8 +424,8 @@ beschliesst:
 <sup>1</sup> Die Fachmaturität ist bestanden, wenn
 
 - a) die Note der Fachmaturitätsarbeit mindestens 4 beträgt,
-- b) \* das Praktikum, sofern es absolviert werden muss, mindestens mit dem Prädikat «genügend» bewertet oder der Bildungsgang an der Höheren Fachschule Gesundheit und Soziales Aarau respektive das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich absolviert wurde oder im Fachmaturitätslehrgang Kommunikation (Schwerpunkt Angewandte Linguistik) ein international anerkanntes Sprachzertifikat auf mindestens Niveau C1 vorliegt und
-- c) die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Einführungs- und Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
+- b) \* das Praktikum, sofern es absolviert werden muss, mindestens mit dem Prädikat «genügend» bewertet oder der Bildungsgang an der Höheren Fachschule Gesundheit und Soziales Aarau respektive das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich absolviert wurde und
+- c) \* die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Sprachzertifikat, Einführungs- und Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
 
 ## 5.3. Gemeinsame Bestimmungen
 
@@ -418,6 +442,7 @@ beschliesst:
 - a) die Überschrift «Kanton Aargau» und die Bezeichnung der Schule,
 - b) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
 - c) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Absolventin oder des Absolventen,
+- c<sup>bis</sup>) \* die Bezeichnung des Berufsfelds,
 - d) \* die Angabe der Zeit, während der die Absolventin beziehungsweise der Absolvent das Praktikum, den Sprachaufenthalt oder die Sprachaufenthalte, den Fachmaturitätslehrgang Pädagogik beziehungsweise das gestalterische Propädeutikum absolviert hat,
 - e) die Bewertung des Praktikums, sofern es absolviert wurde,
 - f) das Thema und die Bewertung der Fachmaturitätsarbeit,
@@ -431,15 +456,24 @@ beschliesst:
 
 # 6. Übergangs- und Schlussbestimmungen \*
 
-###### § 45a \* Übergangsbestimmungen \*
+###### § 45a \* Übergangsbestimmung zur Änderung vom 9. Mai 2018 \*
 
-<sup>1</sup> Schülerinnen und Schüler, die ihre Ausbildung vor dem oder im Schuljahr 2010/11 begonnen haben, können am Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums übertreten, wenn sie in den Abschlussfächern einen Notendurchschnitt von mindestens 4,5 erreichen. Repetentinnen beziehungsweise Repetenten müssen am Ende des Schuljahrs 2013/14 in den vorerwähnten Fächern jedoch einen Notendurchschnitt von mindestens 5 erreichen, um in die 3. Klasse des Gymnasiums übertreten zu können.
+<sup>1</sup> … \*
 
-<sup>2</sup> Schülerinnen und Schüler, welche die Fachmaturität Pädagogik im Schuljahr 2012/13 nicht bestehen, wiederholen den Fachmaturitätslehrgang und die Fachmaturitätsprüfung nach bisherigem Recht. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Für Schülerinnen und Schüler des Bereichs Erziehung und Gestaltung, die ihre Ausbildung im Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts, sofern sie dies wünschen. \*
 
 <sup>4</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2018/19 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+
+###### § 45b \* Übergangsbestimmung zur Änderung vom 27. Oktober 2021
+
+<sup>1</sup> Für Schülerinnen und Schüler, die den Bildungsgang vor dem Schuljahr 2022/23 begonnen haben, gelten im Zusammenhang mit dem Erwerb des Fachmittelschulausweises die Bestimmungen des bisherigen Rechts.
+
+<sup>2</sup> Im Falle der Repetition gelten für Schülerinnen und Schüler, die den Bildungsgang im Schuljahr 2021/22 begonnen haben, die Bestimmungen des neuen Rechts, wobei die Schülerinnen und Schüler, die den Fachmittelschulabschluss im ersten Versuch nicht bestehen, sich in den folgenden Fächern nicht vom Unterrichtsbesuch und der Prüfung dispensieren lassen können:
+
+- 1. Den Grundlagenfächern Informatik und Naturwissenschaften sowie Bildnerisches und Technisches Gestalten,
+- 2. im Berufsfeld Gesundheit/Naturwissenschaften dem Fach Informatik und Naturwissenschaften mit Praktikum.
 
 ###### § 46 Publikation und Inkrafttreten
 
@@ -519,6 +553,57 @@ Dr. Grünenfelder
 | 09.05.2018 | 01.08.2018 | § 45a Abs. 3 | eingefügt | 2018/4-19 |
 | 09.05.2018 | 01.08.2018 | § 45a Abs. 4 | eingefügt | 2018/4-19 |
 | 15.05.2019 | 01.08.2019 | § 4 Abs. 3<sup>bis</sup> | geändert | 2019/3-15 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 1 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 2 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 3 | aufgehoben | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 3<sup>bis</sup> | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 3<sup>ter</sup> | aufgehoben | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 4<sup>bis</sup> | aufgehoben | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4 Abs. 5 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 4a | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 8 Abs. 2 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 8 Abs. 3 | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. a) | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. b) | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. b), 1. | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. b), 2. | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. b), 3. | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. b), 4. | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. b), 5. | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. c) | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. c), 1. | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. c), 2. | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. c), 3. | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. c), 4. | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 1, lit. c), 5. | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 2<sup>bis</sup> | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 2<sup>bis</sup>, lit. a) | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 2<sup>bis</sup>, lit. b) | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 13 Abs. 2<sup>bis</sup>, lit. c) | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 14 Abs. 1 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 14 Abs. 2 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 18 Abs. 1 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 19 Abs. 1 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 19 Abs. 1, lit. a) | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 19 Abs. 1, lit. b) | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 19 Abs. 1, lit. c) | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 20 Abs. 1 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 20 Abs. 2 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 20 Abs. 2<sup>bis</sup> | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 24 Abs. 1 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 25 Abs. 3 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 28 Abs. 2 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 30 Abs. 2 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | Titel 5.2. | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 39 Abs. 2 | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 43 Abs. 1, lit. b) | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 43 Abs. 1, lit. c) | geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 45 Abs. 2, lit. c<sup>bis</sup>) | eingefügt | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 45a | Titel geändert | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 45a Abs. 1 | aufgehoben | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 45a Abs. 2 | aufgehoben | 2022/10-04 |
+| 27.10.2021 | 01.08.2022 | § 45b | eingefügt | 2022/10-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -527,31 +612,73 @@ Dr. Grünenfelder
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 166 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
 | § 4 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 4 Abs. 1 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 4 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 4 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 4 Abs. 2<sup>bis</sup> | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 4 Abs. 3 | 27.10.2021 | 01.08.2022 | aufgehoben | 2022/10-04 |
 | § 4 Abs. 3<sup>bis</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
 | § 4 Abs. 3<sup>bis</sup> | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
+| § 4 Abs. 3<sup>bis</sup> | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 4 Abs. 3<sup>ter</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 4 Abs. 3<sup>ter</sup> | 27.10.2021 | 01.08.2022 | aufgehoben | 2022/10-04 |
 | § 4 Abs. 4 | 03.05.2017 | 01.08.2017 | geändert | 2017/5-21 |
 | § 4 Abs. 4 | 09.05.2018 | 01.08.2018 | aufgehoben | 2018/4-19 |
 | § 4 Abs. 4<sup>bis</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 4 Abs. 4<sup>bis</sup> | 27.10.2021 | 01.08.2022 | aufgehoben | 2022/10-04 |
 | § 4 Abs. 5 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 4 Abs. 5 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 4a | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 8 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 8 Abs. 3 | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 11 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
+| § 13 Abs. 1, lit. a) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 13 Abs. 1, lit. b) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 13 Abs. 1, lit. b), 1. | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 13 Abs. 1, lit. b), 2. | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 13 Abs. 1, lit. b), 3. | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 13 Abs. 1, lit. b), 4. | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 13 Abs. 1, lit. b), 5. | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 13 Abs. 1, lit. c) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 13 Abs. 1, lit. c), 1. | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 13 Abs. 1, lit. c), 2. | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 13 Abs. 1, lit. c), 3. | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 13 Abs. 1, lit. c), 4. | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 13 Abs. 1, lit. c), 4. | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 13 Abs. 1, lit. c), 5. | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 13 Abs. 2 | 09.05.2018 | 01.08.2018 | aufgehoben | 2018/4-19 |
 | § 13 Abs. 2<sup>bis</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 13 Abs. 2<sup>bis</sup> | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 13 Abs. 2<sup>bis</sup>, lit. a) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 13 Abs. 2<sup>bis</sup>, lit. b) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 13 Abs. 2<sup>bis</sup>, lit. c) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 14 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 14 Abs. 1 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 14 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 14 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 16 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 16 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 17 Abs. 1, lit. c) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 17 Abs. 2, lit. f) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
 | § 17 Abs. 2, lit. g) | 28.10.2015 | 01.08.2016 | eingefügt | 2016/3-03 |
+| § 18 Abs. 1 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 19 Abs. 1 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 19 Abs. 1, lit. a) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 19 Abs. 1, lit. b) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 19 Abs. 1, lit. c) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
+| § 20 Abs. 1 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 20 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 20 Abs. 2<sup>bis</sup> | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 21 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 24 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-33 |
+| § 24 Abs. 1 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 25 Abs. 3 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 28 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 28 Abs. 2 | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
+| § 28 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 29 Abs. 2 | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
 | § 30 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 30 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 31 Abs. 1, lit. d) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 31 Abs. 1, lit. e) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 31 Abs. 1, lit. f) | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
@@ -566,20 +693,30 @@ Dr. Grünenfelder
 | § 35 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 37 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | Titel 5.2. | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| Titel 5.2. | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 39 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 39 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 39 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 39 Abs. 3 | 02.03.2011 | 01.05.2011 | eingefügt | 2011/2-03 |
 | § 40 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 41 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 42 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 43 Abs. 1, lit. b) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 43 Abs. 1, lit. b) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 43 Abs. 1, lit. c) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 45 Abs. 2, lit. c<sup>bis</sup>) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 45 Abs. 2, lit. d) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | Titel 6. | 02.11.2011 | 01.01.2012 | geändert | 2011/6-19 |
 | § 45a | 02.11.2011 | 01.01.2012 | eingefügt | 2011/6-19 |
 | § 45a | 27.03.2013 | 01.08.2013 | Titel geändert | 2013/3-15 |
+| § 45a | 27.10.2021 | 01.08.2022 | Titel geändert | 2022/10-04 |
+| § 45a Abs. 1 | 27.10.2021 | 01.08.2022 | aufgehoben | 2022/10-04 |
 | § 45a Abs. 2 | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
+| § 45a Abs. 2 | 27.10.2021 | 01.08.2022 | aufgehoben | 2022/10-04 |
 | § 45a Abs. 3 | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
 | § 45a Abs. 4 | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 45b | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 
 [^1]: SAR 423.120
 [^2]: Gemeinsamer Europäischer Referenzrahmen
+[^3]: https://edudoc.ch/record/217072/files/empf_fremdsprachendiplome_d.pdf
