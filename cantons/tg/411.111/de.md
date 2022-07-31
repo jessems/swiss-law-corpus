@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "411.111"
-title: "Verordnung des Regierungsrates über die Volksschule"
+title: "Volksschulverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/214341/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
 
 411.111
 
-Verordnung des Regierungsrates über die Volksschule
-(RRV VG)
-vom 11. Dezember 2007 (Stand 1. August 2019)
+Volksschulverordnung * (VSV)
+vom 11. Dezember 2007 (Stand 1. August 2022)
 
 1. Aufsicht und kantonale Leistungen
 1.1. … *
@@ -31,12 +30,13 @@ erteilen.
 Dienstleistungen
 1 Der Kanton berät und unterstützt Lehrpersonen, Schulleitungen, Behörden und deren Mitglieder in berufsbezogenen Fragen und in schulischen Angelegenheiten, namentlich: *
 1.–2. *…
-3. * in Entwicklungs- und Veränderungsprozessen;
-4. * bei schulischen, erzieherischen oder persönlichen Schwierigkeiten von Schülern oder Schülerinnen;
-5. * mit Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen;
-6. * bei der Umsetzung integrativer Massnahmen;
+3. * in Entwicklungs- und Veränderungsprozessen
+4. * bei schulischen, erzieherischen oder persönlichen Schwierigkeiten von Schülern oder Schülerinnen
+5. * mit Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen
+6. * bei der Umsetzung integrativer Massnahmen
 7. * mit Evaluation zur systematischen, ganzheitlichen Rückmeldung von Stärken
-und Schwächen von Schulen;
+und Schwächen von Schulen
+8. * in finanziellen Fragen
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -44,12 +44,11 @@ und Schwächen von Schulen;
 
 411.111
 
-RRV VG
+VSV
 
-8. * in finanziellen Fragen;
-9. * mit Förderung präventiver Massnahmen;
-10. * mit Vermittlung in schulischen Konflikten;
-11. * in Krisensituationen.
+9. * mit Förderung präventiver Massnahmen
+10. * mit Vermittlung in schulischen Konflikten
+11. * in Krisensituationen
 2 Für angeforderte Dienstleistungen, die in zeitlicher oder sachlicher Hinsicht ein
 Grundangebot überschreiten, sind Kostenbeiträge zu erheben. Das Departement legt
 einen Tarif fest.
@@ -83,7 +82,7 @@ ist.
 
 …
 
-RRV VG
+VSV
 
 411.111
 
@@ -96,25 +95,25 @@ Organisation und den Betrieb der Schule sowie die Erfüllung der Schulpflicht de
 Schülerinnen und Schüler. *
 § 7
 Organisationsplanung
-1 In den Schulgemeinden besteht
+1 In den Schulgemeinden besteht:
 1.
-eine klare Zuweisung von Aufgaben und Kompetenzen;
+eine klare Zuweisung von Aufgaben und Kompetenzen
 2.
-eine Planung der Team-, Unterrichts- und Organisationsentwicklung, namentlich der Weiterbildung sowie der pädagogischen Grundsätze;
+eine Planung der Team-, Unterrichts- und Organisationsentwicklung, namentlich der Weiterbildung sowie der pädagogischen Grundsätze
 3.
 eine Schulordnung, die Rechte und Pflichten in den örtlichen Schulbetrieben
-sowie nach Bedarf weitere schulbezogene Pflichten der Schüler und Schülerinnen regelt;
+sowie nach Bedarf weitere schulbezogene Pflichten der Schüler und Schülerinnen regelt
 4.
 eine Regelung der Zusammenarbeit und des Informationsflusses zwischen Behörde, Schulleitungen, Lehrpersonen, Schülern und Schülerinnen sowie den
-Erziehungsberechtigten;
+Erziehungsberechtigten
 5.
 eine Regelung der Aussenkontakte, insbesondere mit kantonalen Stellen und
-Elternräten.
+Elternräten
 § 8
 Personalführung
 1 Die für die Personalführung zuständige Person
-1. * führt jährliche Mitarbeitergespräche;
-2. * besucht den Unterricht;
+1. * führt jährliche Mitarbeitergespräche,
+2. * besucht den Unterricht und
 3.
 führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung durch, für Teilzeitangestellte mit einem Anstellungsgrad von unter 50 %
 mindestens alle drei Jahre.
@@ -128,7 +127,7 @@ einen Ausbildungsnachweis verlangen.
 411.111
 § 9
 
-RRV VG
+VSV
 
 Qualität
 
@@ -172,7 +171,7 @@ Schulbesuche
 
 411.111
 
-RRV VG
+VSV
 
 § 14
 
@@ -180,18 +179,18 @@ Klassengrösse
 
 Pro Abteilung sind folgende Schülerzahlen anzustreben:
 1.
-Kindergarten 20;
+Kindergarten 20
 2.
-Regelklasse 24;
-2a. * Basisstufe 26;
+Regelklasse 24
+2a. * Basisstufe 26
 3.
-Einschulungsklasse 12;
+Einschulungsklasse 12
 4.
-Sonderklasse 11;
+Sonderklasse 11
 5.
-Werken, Textilarbeit, Hauswirtschaftsunterricht an Regelklassen 12;
+Werken, Textilarbeit, Hauswirtschaftsunterricht an Regelklassen 12
 6.
-Werken, Textilarbeit, Hauswirtschaftsunterricht an Sonderklassen 8.
+Werken, Textilarbeit, Hauswirtschaftsunterricht an Sonderklassen 8
 2 Liegen die Schülerzahlen pro Abteilung länger als zwei Jahre mehr als 20 % über
 oder mehr als 40 % unter dem Richtwert, ist eine Genehmigung der Schulaufsicht
 einzuholen.
@@ -223,7 +222,7 @@ der Schule anordnen oder bewilligen.
 411.111
 § 18a *
 
-RRV VG
+VSV
 
 Finanzielle Beiträge
 
@@ -268,7 +267,7 @@ Teilzeitlehrperson.
 
 411.111
 
-RRV VG
+VSV
 
 § 22 *
 
@@ -310,7 +309,7 @@ RB 177.250
 
 411.111
 
-RRV VG
+VSV
 
 § 23b *
 
@@ -346,7 +345,7 @@ oder ohne Niveauführung können sie auch zu anderen Zeitpunkten erfolgen. *
 
 8
 
-RRV VG
+VSV
 
 411.111
 
@@ -357,14 +356,14 @@ Das Departement erlässt ergänzende Bestimmungen zur Promotion und zu Wechseln.
 Hoher Grad an innerer Differenzierung in der Sekundarschule
 1 In der Sekundarschule kann auf eine äussere Typengliederung oder eine Niveauführung verzichtet werden, wenn
 1.
-in jeder Klasse das ganze Leistungsspektrum der Regelschule geführt wird;
+in jeder Klasse das ganze Leistungsspektrum der Regelschule geführt wird,
 2.
 der Unterricht in den Fächern Deutsch, Französisch, Englisch, Mathematik
 und Realien, soweit sie von einem Verzicht betroffen sind, mit mindestens
-zwei Leistungszügen oder einer darüber hinausgehenden Differenzierung geführt wird;
+zwei Leistungszügen oder einer darüber hinausgehenden Differenzierung geführt wird,
 3.
 die Zugehörigkeit zu einem Leistungszug für die in Ziff. 2 genannten Fächer
-mindestens auf jeden Zeugniszeitpunkt hin festgestellt wird;
+mindestens auf jeden Zeugniszeitpunkt hin festgestellt wird und
 4.
 für die ganze Schuleinheit in gleicher Weise auf eine äussere Typengliederung
 oder eine Niveauführung verzichtet wird.
@@ -377,13 +376,13 @@ Förderung
 Angebote der vorschulischen Sprachförderung. *
 2 Die Schulgemeinde erlässt ein Förderkonzept, welches folgende Bereiche regelt: *
 1. * Zielsetzung und Festlegung der sonderpädagogischen Massnahmen von der
-frühen Kindheit bis Ende der Schulpflicht sowie der Massnahmen der Begabtenförderung;
-2. * Umgang mit sonderschulbedürftigen Kindern;
-3. * Verfahren und Zuständigkeiten betreffend Anordnung von Massnahmen;
-4. * Zusammenarbeit aller beteiligten Personen;
-5. * Weiterbildung;
+frühen Kindheit bis Ende der Schulpflicht sowie der Massnahmen der Begabtenförderung
+2. * Umgang mit sonderschulbedürftigen Kindern
+3. * Verfahren und Zuständigkeiten betreffend Anordnung von Massnahmen
+4. * Zusammenarbeit aller beteiligten Personen
+5. * Weiterbildung
 6. * Art und Periodizität der Überprüfung der Wirksamkeit der individuellen
-Massnahmen.
+Massnahmen
 3 Das Förderkonzept ist dem Amt zur Genehmigung vorzulegen. *
 § 29
 Aufgabenhilfe
@@ -394,7 +393,7 @@ und in geeigneten Räumlichkeiten gelöst werden können.
 
 411.111
 
-RRV VG
+VSV
 
 Die Erziehungsberechtigten haben sich an den Kosten der Aufgabenhilfe zu beteiligen, sofern die Schulbehörde nicht anders entscheidet. *
 2
@@ -430,17 +429,17 @@ Sonderklassen
 
 411.111
 
-RRV VG
+VSV
 
 Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der Regelklasse
 verbunden werden.
 2
 
-§ 34a * Integrationskurse
-1 Für fremdsprachige Jugendliche werden an maximal sechs Standorten Integrationskurse 1a angeboten. Die Klassengrösse beträgt mindestens fünf Schüler oder Schülerinnen.
-2 Jugendliche werden ab dem Schuljahr aufgenommen, in dem sie das 13. Altersjahr
-vollenden. Sie besuchen den Kurs spätestens in dem Schuljahr, in dem sie das 16.
-Altersjahr vollenden.
+§ 34a * Integration fremdsprachiger Jugendlicher *
+1 Fremdsprachige Jugendliche werden bis in dem Schuljahr in die Volksschule aufgenommen, in dem sie das 16. Altersjahr vollenden (Stichtag: 31. Juli). Die Beschulung erfolgt entweder im Integrationskurs 1a oder angemessen in der eigenen Schulgemeinde. *
+2 Für fremdsprachige Jugendliche werden an maximal sechs Standorten Integrationskurse 1a angeboten. Es werden Jugendliche ab dem Schuljahr aufgenommen, in dem
+sie das 13. Altersjahr vollenden. Die Klassengrösse beträgt mindestens fünf Schüler
+oder Schülerinnen. *
 3 Der Integrationskurs 1a dauert in der Regel längstens ein Jahr und hat insbesondere
 das Erlernen der deutschen Sprache zum Inhalt.
 4 Das Departement schliesst mit den durchführenden Schulgemeinden Leistungsvereinbarungen ab. Die Angebote stehen auch anderen Schulgemeinden offen, die pro
@@ -459,26 +458,25 @@ ausgesetzt, kann eine Dispensation von einem Fach erfolgen. *
 1bis In den Fremdsprachen entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten oder auf Antrag der Lehrperson nach Rücksprache mit den Erziehungsberechtigten über eine Dispensation. *
 1ter In den übrigen Fällen entscheidet die Schulbehörde oder die Schulleitung mit
 dem Einverständnis der Erziehungsberechtigten. Die Dispensation ist der Schulaufsicht vorgängig zur Kenntnis zu bringen. *
-2 Dispensierte Schüler und Schülerinnen sind durch geeignete Massnahmen zu fördern. *
-3 § 35a Abs. 2 und Abs. 3 gelten sinngemäss.
 
 11
 
 411.111
+
+VSV
+
+Dispensierte Schüler und Schülerinnen sind durch geeignete Massnahmen zu fördern. *
+3 § 35a Abs. 2 und Abs. 3 gelten sinngemäss.
+2
+
 § 36
-
-RRV VG
-
 Arbeitseinsätze
-
-Arbeitseinsätze gelten als pädagogische Massnahme für einzelne Schülerinnen und
+1 Arbeitseinsätze gelten als pädagogische Massnahme für einzelne Schülerinnen und
 Schüler und kommen in der Regel an der Sekundarschule in Frage.
 2 Die Schule begleitet die Arbeitseinsätze und verfolgt die Wirkung der Massnahme
 mit den Erziehungsberechtigten und den Betrieben.
 3 Die Vorgaben des Bundes für Kinder- und Jugendarbeit sind zu beachten.
 4 … *
-1
-
 § 37
 Förderung von Kindern mit besonderen Begabungen *
 1 Der Förderung besonders begabter Kinder ist durch eine individuelle Betreuung
@@ -492,37 +490,37 @@ Begabtenförderung in Sport und Musik
 namentlich folgende Belange regelt:
 1.
 Beitrag des Kantons und Beiträge der Schulortgemeinde, in der das Kind
-wohnt oder sich tatsächlich aufhält;
+wohnt oder sich tatsächlich aufhält
 2.
-Strukturen und Vereinbarungen, welche vorliegen müssen;
+Strukturen und Vereinbarungen, welche vorliegen müssen
 3.
-Bewilligungsvoraussetzungen und -bedingungen;
+Bewilligungsvoraussetzungen und -bedingungen
 4.
-Aufnahmeverfahren und -voraussetzungen;
+Aufnahmeverfahren und -voraussetzungen
 5.
-Maximale Anzahl der Angebote und Plätze.
+Maximale Anzahl der Angebote und Plätze
 2 Das Departement kann auf Ersuchen von Schulgemeinden mit solchen Angeboten
 die Stundentafel anpassen.
-§ 39
-Überspringen einer Klasse
-1 Das Überspringen einer Klasse kann gestattet werden, wenn zu erwarten ist, dass
-die erforderlichen Leistungen leicht erfüllt werden und die soziale sowie emotionale
-Entwicklung gesund erfolgen.
 
 12
 
 411.111
 
-RRV VG
+VSV
 
-§ 40
+§ 39
 
-Repetition
+Überspringen einer Klasse
 
-Repetitionen werden angeordnet, wenn zu erwarten ist, dass mit ihnen Leistungsprobleme oder Rückstände in der persönlichen Entwicklung langfristig beseitigt
-werden.
+Das Überspringen einer Klasse kann gestattet werden, wenn zu erwarten ist, dass
+die erforderlichen Leistungen leicht erfüllt werden und die soziale sowie emotionale
+Entwicklung gesund erfolgen.
 1
 
+§ 40
+Repetition
+1 Repetitionen werden angeordnet, wenn zu erwarten ist, dass mit ihnen Leistungsprobleme oder Rückstände in der persönlichen Entwicklung langfristig beseitigt
+werden.
 § 41 *
 Regelung Kindergarteneintritt
 1 Die Schulgemeinde informiert schriftlich bis zum 1. Januar die Erziehungsberechtigten über den Kindergarteneintritt.
@@ -543,24 +541,22 @@ Beauftragung eines Schularztes oder einer Schulärztin und eines Schulzahnarztes
 oder einer Schulzahnärztin, regelmässige schulärztliche und schulzahnärztliche Untersuchungen sowie den zahnprophylaktischen Unterricht.
 2 Das Departement erlässt eine ergänzende Richtlinie.
 
-6. Religionsunterricht
-§ 43 *
-Religionsunterricht
-1 Der Religionsunterricht als konfessionelle Glaubenslehre wird von den Landeskirchen erteilt und in Zusammenarbeit mit den Schulträgern organisiert. Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten werden.
-
 13
 
 411.111
 
-RRV VG
+VSV
 
-Maximal zwei Lektionen pro Woche können am Vormittag vor oder innerhalb der
+6. Religionsunterricht
+§ 43 *
+Religionsunterricht
+1 Der Religionsunterricht als konfessionelle Glaubenslehre wird von den Landeskirchen erteilt und in Zusammenarbeit mit den Schulträgern organisiert. Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten werden.
+2 Maximal zwei Lektionen pro Woche können am Vormittag vor oder innerhalb der
 Blockzeit oder am Nachmittag in die ordentliche Unterrichtszeit integriert werden.
 Findet der Religionsunterricht während der Blockzeit statt, muss die Betreuung von
 Kindern, die den Religionsunterricht nicht besuchen, durch die Schule sichergestellt
 sein. *
 3 Die Kosten des Religionsunterrichts gehen zu Lasten der Landeskirchen.
-2
 
 7. Private Schulung
 § 44
@@ -582,17 +578,21 @@ Ausbildung erwarten lassen. Die Ankündigung muss die wichtigsten Informationen
 zur Schule enthalten.
 2 Erstbewilligungen werden in der Regel provisorisch erteilt.
 3 Das Departement erlässt eine ergänzende Richtlinie.
-§ 46
-Nicht öffentlicher Unterricht
-1 Der nicht öffentliche Unterricht wird bewilligt, wenn die Bildungsziele des
-Kantons erfüllt werden.
-2 Das Departement erlässt eine ergänzende Richtlinie.
 
 14
 
-RRV VG
-
 411.111
+
+VSV
+
+§ 46
+
+Nicht öffentlicher Unterricht
+
+Der nicht öffentliche Unterricht wird bewilligt, wenn die Bildungsziele des
+Kantons erfüllt werden.
+2 Das Departement erlässt eine ergänzende Richtlinie.
+1
 
 8. Schlussbestimmungen
 § 47
@@ -605,24 +605,18 @@ durch den Versuch als bewilligt. *
 § 48 *
 Übergangsregelung Förderkonzept
 1 Die Schulgemeinden erstellen das Förderkonzept nach § 28 bis spätestens zu Beginn des Schuljahres 2014/2015.
-§ 49
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates über die Volksschule und den Kindergarten
-vom 12. Dezember 1995 wird aufgehoben.
-§ 50
-Inkrafttreten
-1 Das Gesetz über die Volksschule sowie diese Verordnung treten am 1. Januar 2008
-in Kraft.
+§ 49–50 * …
 
 15
 
 411.111
 
-RRV VG
+VSV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Titel 1.1.
 Titel 1.2.
 § 2 Abs. 1
@@ -665,12 +659,12 @@ Titel 1.3.
 § 23a
 § 23b
 § 24 Abs. 1
-§ 24 Abs. 3
 
 16
 
 Beschluss
 11.12.2007
+21.06.2022
 03.05.2016
 03.05.2016
 03.05.2016
@@ -713,10 +707,10 @@ Beschluss
 28.05.2013
 28.05.2013
 03.05.2016
-03.05.2016
 
 Inkrafttreten
 01.01.2008
+01.08.2022
 01.08.2016
 01.08.2016
 01.08.2016
@@ -759,10 +753,10 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.08.2016
-01.08.2016
 
 Änderung
 Erstfassung
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -804,11 +798,11 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 
 Amtsblatt
 ABl. 50/2007
+25/2022
 19/2016
 19/2016
 19/2016
@@ -851,13 +845,13 @@ ABl. 50/2007
 22/2013
 22/2013
 19/2016
-19/2016
 
 411.111
 
-RRV VG
+VSV
 
 Element
+§ 24 Abs. 3
 § 24 Abs. 4
 § 26 Abs. 2
 § 28 Abs. 1bis
@@ -882,6 +876,9 @@ Element
 § 32 Abs. 2
 § 32 Abs. 3
 § 34a
+§ 34a
+§ 34a Abs. 1
+§ 34a Abs. 2
 § 35
 § 35a
 § 35b
@@ -900,12 +897,9 @@ Element
 § 43
 § 43 Abs. 2
 § 47
-§ 47 Abs. 1
-§ 47 Abs. 1, 1.
-§ 47 Abs. 1, 2.
-§ 47 Abs. 1, 3.
 
 Beschluss
+03.05.2016
 06.03.2018
 03.05.2016
 18.06.2019
@@ -930,6 +924,9 @@ Beschluss
 28.05.2013
 28.09.2010
 18.06.2019
+21.06.2022
+21.06.2022
+21.06.2022
 03.05.2016
 03.05.2016
 03.05.2016
@@ -948,12 +945,9 @@ Beschluss
 15.09.2009
 03.05.2016
 28.05.2013
-28.05.2013
-28.05.2013
-28.05.2013
-28.05.2013
 
 Inkrafttreten
+01.08.2016
 01.08.2018
 01.08.2016
 01.08.2019
@@ -978,6 +972,9 @@ Inkrafttreten
 01.01.2014
 01.01.2011
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2016
 01.08.2016
 01.08.2016
@@ -995,61 +992,58 @@ Inkrafttreten
 01.08.2019
 01.01.2010
 01.08.2016
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2014
 
 Änderung
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-Titel geändert
-eingefügt
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 geändert
 geändert
 Titel geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
 
 Amtsblatt
+19/2016
 10/2018
 19/2016
 25/2019
@@ -1074,6 +1068,9 @@ Amtsblatt
 22/2013
 39/2010
 25/2019
+25/2022
+25/2022
+25/2022
 19/2016
 19/2016
 19/2016
@@ -1092,39 +1089,65 @@ Amtsblatt
 38/2009
 19/2016
 22/2013
-22/2013
-22/2013
-22/2013
-22/2013
 
 17
 
 411.111
 Element
+§ 47 Abs. 1
+§ 47 Abs. 1, 1.
+§ 47 Abs. 1, 2.
+§ 47 Abs. 1, 3.
 § 47 Abs. 1, 4.
 § 47 Abs. 2
 § 48
+§ 49
+§ 50
 
 18
 
-RRV VG
+VSV
 
 Beschluss
 28.05.2013
 28.05.2013
+28.05.2013
+28.05.2013
+28.05.2013
+28.05.2013
 28.09.2010
+21.06.2022
+21.06.2022
 
 Inkrafttreten
 01.01.2014
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2011
+01.08.2022
+01.08.2022
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 geändert
+aufgehoben
+aufgehoben
 
 Amtsblatt
 22/2013
 22/2013
+22/2013
+22/2013
+22/2013
+22/2013
 39/2010
+25/2022
+25/2022
