@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190873/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Fr. 1150
 e. Grundstudium Tanz
 Fr. 1000
 
-1. 7. 20 - 109
+1. 7. 22 - 117
 
 1
 
@@ -70,7 +70,7 @@ Sportverband
 § 4 b.5, 10 1 Die Hochschulen sind Mitglied des Akademischen Sportverbandes Zürich (ASVZ).
 2 Die Studierenden der Hochschulen sind berechtigt, das Angebot
 des ASVZ zu nutzen.
-3 Der Beitrag der Studierenden beträgt Fr. 30. Er wird mit der Semestergebühr erhoben.7
+3 Der Beitrag der Studierenden beträgt Fr. 35. Er wird mit der Semestergebühr erhoben.11
 
 Zusätzliche
 Semestergebühren
@@ -148,8 +148,10 @@ In Kraft seit 1. August 2020.
 9 Fassung gemäss RRB vom 4. Dezember 2019 (OS 75, 111; ABl 2019-12-13). In
 Kraft seit 1. August 2020.
 10 Nummerierung gemäss RRB vom 4. Dezember 2019 (OS 75, 111; ABl 201912-13). In Kraft seit 1. August 2020.
+11 Fassung gemäss RRB vom 27. April 2022 (OS 77, 285; ABl 2022-05-06). In Kraft
+seit 1. August 2022.
 2
 
-1. 7. 20 - 109
+1. 7. 22 - 117
 
 3
