@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220701-de-xml-2.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220801/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. Juli 2022)
+vom 29. September 1995 (Stand am 1. August 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -342,7 +342,7 @@ Der Arzt oder die Ärztin darf den Auftrag oder die Anordnung für folgende Höc
 
 <sup>1</sup>
 
-Die Bedarfsermittlung in Pflegeheimen muss sich auf ein Instrument stützen, dass folgende Voraussetzungen erfüllt:
+Die Bedarfsermittlung in Pflegeheimen muss sich auf ein Instrument stützen, das folgende Voraussetzungen erfüllt:
 
 - a. Es grenzt die Leistungen nach Artikel 7 Absatz 2 von anderen Leistungen ab.
 - b. Es stützt sich auf die in Zeitstudien ermittelten tatsächlich erbrachten Leistungen; es gewährleistet, dass der Durchschnitt der tatsächlich erbrachten Leistungen in allen in den Zeitstudien untersuchten Fällen, die es einer Bedarfsstufe zuweist, innerhalb des Minutenbereichs dieser Bedarfsstufe nach Artikel 7*a* Absatz 3 liegt.
@@ -530,7 +530,6 @@ Die Versicherung übernimmt die Kosten für folgende Massnahmen zur Prophylaxe v
 | a. Vitamin-K-Prophylaxe | Bei Neugeborenen (3 Dosen). |
 | b. Vitamin-D-Gabe zur Rachitisprophylaxe | Während des ersten Lebensjahres. |
 | c.[^115] HIV-Postexpositionsprophylaxe | Gemäss den Empfehlungen des BAG vom 24. November 2014 (BAG-Bulletin Nr. 48, 2014)[^116]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
-| [tab] |  |
 | d.[^117] Postexpositionelle passive <br>Immunisierung | Gemäss den Empfehlungen des BAG und der Schweizerischen Kommission für Impffragen (Richtlinien und Empfehlungen «Postexpositionelle passive Immunisierung» vom Oktober 2004)[^118]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
 | e.[^119] Prophylaktische Mastektomie und / oder Adnexektomie | Bei Trägerinnen von Mutationen oder Deletionen im BRCA1- oder BRCA2-Gen |
 | f.[^120] Passive Impfung mit Hepatitis <br>B-Immunglobulin | Bei Neugeborenen HBs-Ag-positiver Mütter. |
@@ -938,7 +937,7 @@ Es entscheidet ohne Konsultation der EAK über:
 
 ###### Art. 31a[^214] Beschleunigtes Aufnahmeverfahren
 
-<sup>1</sup> Hat die Swissmedic die Durchführung eines beschleunigten Zulassungsverfahrens gemäss Artikel 7 der der Arzneimittelverordnung vom 21. September 2018[^215] bewilligt, so führt das BAG ein beschleunigtes Aufnahmeverfahren durch.
+<sup>1</sup> Hat die Swissmedic die Durchführung eines beschleunigten Zulassungsverfahrens gemäss Artikel 7 der Arzneimittelverordnung vom 21. September 2018[^215] bewilligt, so führt das BAG ein beschleunigtes Aufnahmeverfahren durch.
 
 <sup>2</sup> Im beschleunigten Aufnahmeverfahren kann die Zulassungsinhaberin ein Gesuch bis 30 Tage vor der Sitzung der EAK, an der es behandelt werden soll, einreichen.
 

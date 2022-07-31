@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220701-fr-xml-2.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)**[^1]**
 
-du 29 septembre 1995 (Etat le 1<sup>er</sup> juillet 2022)
+du 29 septembre 1995 (Etat le 1<sup>er</sup> août 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -504,7 +504,7 @@ L’assurance prend en charge les coûts des vaccinations prophylactiques suivan
 
 | Mesure | Conditions |
 |---|---|
-| a. Vaccination et rappels contre la diphtérie, le tétanos, la coqueluche, la poliomyélite; vaccination contre la rougeole, les oreillons et la rubéole | Selon le «Plan de vaccination suisse 2020» (Plan de vaccination 2021[^101])[^102] établi par l’Office fédéral de la santé publique (OFSP) et la Commission fédérale pour les vaccinations (CFV). |
+| a. Vaccination et rappels contre la diphtérie, le tétanos, la coqueluche, la poliomyélite; vaccination contre la rougeole, les oreillons et la rubéole | Selon le «Plan de vaccination suisse 2021» (Plan de vaccination 2021[^101])[^102] établi par l’Office fédéral de la santé publique (OFSP) et la Commission fédérale pour les vaccinations (CFV). |
 | b. Vaccination contre *Haemophilus influenzae* | Selon le Plan de vaccination 2021, pour les enfants jusqu’au jour où ils atteignent l’âge de 5 ans. |
 | c. Vaccination contre l’influenza | 1. Vaccination annuelle pour les personnes présentant un risque de complications élevé, selon le Plan de vaccination 2021.2. En cas de menace de pandémie d’influenza ou lors d’une pandémie d’influenza, pour les personnes pour lesquelles l’OFSP recommande une vaccination[^103].<br>Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). |
 | d. Vaccination contre l’hépatite B | Selon le Plan de vaccination 2021. En cas d’indication professionnelle et de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
