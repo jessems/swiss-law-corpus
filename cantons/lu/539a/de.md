@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539a"
 title: "Personalverordnung der Universität Luzern"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189613/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9914"
 format: "pdf"
 ---
@@ -12,12 +12,10 @@ format: "pdf"
 Nr. 539a
 Personalverordnung
 der Universität Luzern
-vom 25. Oktober 2005 (Stand 1. August 2020)
+vom 25. Oktober 2005 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 24 Absatz 2 des Universitätsgesetzes vom 17. Januar 2000 1 und § 2 Absatz
-2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen
-Dienste vom 2. Mai 20052, *
+gestützt auf § 24 Absatz 2 des Universitätsgesetzes vom 17. Januar 2000 1 und § 2 Absatz 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 20052, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -77,7 +75,9 @@ Assistenzprofessorinnen und -professoren werden befristet in einem beiderseits a
 
 2
 
-Bei längeren Abwesenheiten infolge Urlaub oder Krankheit kann das befristete Arbeitsverhältnis in gegenseitigem Einvernehmen um höchstens zwei Jahre verlängert werden.
+Bei längeren Abwesenheiten infolge Urlaub oder Krankheit kann das befristete
+Arbeitsverhältnis in gegenseitigem Einvernehmen um höchstens zwei Jahre verlängert
+werden.
 
 § 6
 
@@ -158,11 +158,12 @@ Nr. 539a
 der Dozierenden und der Lehrbeauftragten *
 § 11a *
 
-Einreihung der Professorinnen und Professoren, der Dozierenden und
-der Lehrbeauftragten
+Einreihung der Professorinnen und Professoren, der Dozierenden und der
+Lehrbeauftragten
 1
-Die Professorinnen und Professoren, die Dozierenden und die Lehrbeauftragten werden
-bei der erstmaligen Einreihung in eine im Anhang in der Funktionsumschreibung angegebene Lohnklasse und in eine Lohnstufe eingereiht.
+Die Professorinnen und Professoren, die Dozierenden und die unbefristet angestellten
+Lehrbeauftragten werden bei der erstmaligen Einreihung in eine im Anhang 1 in der
+Funktionsumschreibung angegebene Lohnklasse und in eine Lohnstufe eingereiht. *
 2
 
 Sind in der Funktionsumschreibung mehrere Lohnklassen angegeben, erfolgt die Einreihung in eine Lohnklasse aufgrund des Fachgebietes und des internen und externen
@@ -172,13 +173,17 @@ Quervergleichs.
 Bei der Einreihung in eine Lohnstufe werden die berufliche Qualifikation und die
 berufliche Stellung sowie die wissenschaftliche Reputation und die Wettbewerbssituation berücksichtigt.
 
-§ 11b *
-
-Funktionszulagen
-Der Rektor oder die Rektorin bleibt in der bisherigen Funktion als Professor oder Professorin eingereiht und erhält während der Amtszeit eine Funktionszulage in der Höhe
-von 25 000 Franken pro Jahr.
+§ 11abis * Entschädigung der Lehrbeauftragten im Nebenamt
 1
 
+Befristet im Nebenamt angestellte Lehrbeauftragte werden pauschal pro Semesterwochenstunde nach dem mit der Lehrveranstaltung verbundenen Aufwand entschädigt. Die
+Pauschalentschädigung wird durch den Universitätsrat in den im Anhang 1 in der Funktionsumschreibung angegebenen Lohnklassen festgesetzt.
+
+§ 11b * Funktionszulagen
+1
+
+Der Rektor oder die Rektorin bleibt in der bisherigen Funktion als Professor oder Professorin eingereiht und erhält während der Amtszeit eine Funktionszulage in der Höhe
+von 25 000 Franken pro Jahr.
 2
 
 Die Dekaninnen und Dekane bleiben in der bisherigen Funktion als Professorinnen und
@@ -198,6 +203,10 @@ Falls der Rektor oder die Rektorin Prorektorinnen und Prorektoren einsetzt, kann
 oder sie je nach Umfang der zusätzlichen Aufgaben eine Funktionszulage zwischen
 5000 und 10 000 Franken gewähren.
 
+Nr. 539a
+
+5
+
 § 11c *
 
 Lohnstufenänderungen
@@ -207,11 +216,6 @@ Lohnstufenänderungen innerhalb der Lohnklasse richten sich nach den jährlichen
 2
 
 Jedes Jahr wird in der Regel ein Anstieg um eine Lohnstufe auf Beginn des Herbstsemesters gewährt. Der Universitätsrat kann davon aus finanziellen oder arbeitsmarktlichen Gründen abweichen.
-
-Nr. 539a
-
-5
-
 3
 
 Einer Person mit besonderen Verdiensten und Leistungen kann der Rektor oder die
@@ -220,13 +224,12 @@ Lohnstufen gewähren. Bei Nichterfüllen der Aufgaben gemäss Funktionsumschreib
 oder langen Abwesenheiten kann der Rektor oder die Rektorin einen Stufenstillstand
 verfügen.
 
-§ 11d *
+§ 11d * Ausserordentliche Zulagen
+1
 
-Ausserordentliche Zulagen
 Ausserordentliche Zulagen zur Gewinnung oder Erhaltung von Personen gemäss § 35
 Absatz 2 des Personalgesetzes4 können ganz oder teilweise in Form von Einkaufsbeiträgen an die Luzerner Pensionskasse ausgerichtet werden. Diese sind auf insgesamt höchstens 100 000 Franken innert fünf Jahren pro Person beschränkt und werden maximal in
 der Höhe der eigenen Einkaufsbeiträge der betreffenden Person ausgerichtet.
-1
 
 § 11e *
 1
@@ -246,6 +249,14 @@ Das wissenschaftliche Personal hat Dienstaltersgeschenke in Form von besoldetem 
 Befristet angestellten Lehrbeauftragten mit nebenamtlichen Arbeitsverhältnissen wird
 das Dienstaltersgeschenk in der Regel in Form von Geld ausgerichtet.
 
+4
+
+SRL Nr. 51
+
+6
+
+Nr. 539a
+
 3.6 Nebentätigkeiten
 § 13
 
@@ -260,18 +271,7 @@ Als Nebentätigkeiten im Sinn dieser Bestimmungen gelten: *
 a. * Leistungen von Professorinnen und Professoren, welche diese ausserhalb ihrer
 universitären Aufgaben in eigenem Namen für Dritte erbringen und welche für
 ihre Tätigkeit an der Universität förderlich sind,
-
-4
-
-SRL Nr. 51
-
-6
-
-Nr. 539a
-
-b. *
-
-Tätigkeiten von Professorinnen und Professoren in Angeboten der Weiterbildung
+b. * Tätigkeiten von Professorinnen und Professoren in Angeboten der Weiterbildung
 der Universität Luzern.
 
 § 14
@@ -318,6 +318,10 @@ der Nebentätigkeiten der Professorinnen und Professoren.
 
 Der Universitätsrat überwacht die Entwicklung.
 
+Nr. 539a
+
+7
+
 § 16
 
 Abgeltung zugunsten der Universität Luzern
@@ -332,10 +336,6 @@ Deklarationspflicht
 Die Professorinnen und Professoren deklarieren der Rektorin oder dem Rektor die ausgeübten Nebentätigkeiten, deren Umfang und die damit verbundene Beanspruchung der
 Infrastruktur der Universität.
 1
-
-Nr. 539a
-
-7
 
 3.7 … *
 § 17a *
@@ -378,6 +378,8 @@ Ingress
 § 11 Abs. 3
 Titel 3.4
 § 11a
+§ 11a Abs. 1
+§ 11abis
 § 11b
 § 11c
 § 11d
@@ -391,6 +393,7 @@ Titel 3.7
 § 17a
 § 17a
 Anhang 1
+Anhang 1
 
 Beschlussdatum
 25.10.2005
@@ -399,6 +402,8 @@ Beschlussdatum
 12.11.2013
 22.11.2011
 22.11.2011
+10.05.2022
+10.05.2022
 22.11.2011
 22.11.2011
 22.11.2011
@@ -412,6 +417,7 @@ Beschlussdatum
 16.12.2008
 16.06.2020
 22.11.2011
+10.05.2022
 
 Inkrafttreten
 01.01.2006
@@ -420,6 +426,8 @@ Inkrafttreten
 01.12.2013
 01.08.2012
 01.08.2012
+01.08.2022
+01.08.2022
 01.08.2012
 01.08.2012
 01.08.2012
@@ -433,6 +441,7 @@ Inkrafttreten
 01.01.2009
 01.08.2020
 01.08.2012
+01.08.2022
 
 Änderung
 Erstfassung
@@ -441,6 +450,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -454,6 +465,7 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+Inhalt geändert
 
 Fundstelle G
 G 2005 368
@@ -462,6 +474,8 @@ G 2013 589
 G 2013 589
 G 2011 334
 G 2011 334
+G 2022-026
+G 2022-026
 G 2011 334
 G 2011 334
 G 2011 334
@@ -475,6 +489,7 @@ G 2020-046
 G 2008 489
 G 2020-046
 G 2011 334
+G 2022-026
 
 Nr. 539a
 
@@ -501,6 +516,9 @@ Beschlussdatum
 16.06.2020
 16.06.2020
 16.06.2020
+10.05.2022
+10.05.2022
+10.05.2022
 
 Inkrafttreten
 01.01.2006
@@ -522,6 +540,9 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Erlass
@@ -543,6 +564,9 @@ Anhang 1
 § 15 Abs. 3bis
 Titel 3.7
 § 17a
+§ 11a Abs. 1
+§ 11abis
+Anhang 1
 
 Änderung
 Erstfassung
@@ -564,6 +588,9 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+Inhalt geändert
 
 Fundstelle G
 G 2005 368
@@ -585,12 +612,15 @@ G 2020-046
 G 2020-046
 G 2020-046
 G 2020-046
+G 2022-026
+G 2022-026
+G 2022-026
 
 Nr. 539a-A1
 
 1
 Anhang 1
-(Stand 01.08.2012)
+(Stand 01.08.2022)
 
 Umschreibung der Funktionen
 1. Ordentliche Professorin/Ordentlicher Professor
@@ -663,7 +693,7 @@ Hochschulabschluss und Doktorat oder gleichwertige Qualifikation im entsprechend
 Forschungs- und Publikationsnachweis sowie ausgeprägtes wissenschaftliches Potenzial
 didaktische Qualifikation im Hochschulbereich
 
-4. Gastprofessorin/Gastprofessor und Lehrbeauftragte
+4. Gastprofessorin/Gastprofessor und unbefristet angestellte Lehrbeauftragte
 Stufe: Berufsbildung, Bachelor- und Masterstufe, Weiterbildung; Lohnklassen 26–31
 Aufgaben:
 –
@@ -690,6 +720,27 @@ und
 
 didaktische Qualifikation im Hochschulbereich
 
+4a. Lehrbeauftragte/Lehrbeauftragter im Nebenamt
+Stufe: Berufsbildung, Bachelor- und Masterstufe; Lohnklassen 26–31
+Aufgaben:
+–
+–
+–
+
+Planen, Vorbereiten, Organisieren, Durchführen und Auswerten der Lehrveranstaltungen
+Beraten und Begleiten der Studierenden
+Mitarbeiten und Examinieren bei Prüfungen
+
+Fachkompetenz:
+–
+
+Universitärer Hochschulabschluss und in der Regel Doktorat oder gleichwertige
+Qualifikation im entsprechenden Lehrgebiet
+
+und
+– Forschungs- und Publikationsnachweis (Ausnahmen sind im Einzelfall möglich)
+und
+– didaktische Qualifikation im Hochschulbereich
 5. Dozierende/Dozierender
 Stufe: Tertiärstufe im nichtuniversitären Bereich; Lohnklassen 26–27
 Aufgaben:
@@ -700,8 +751,15 @@ Lerngruppen auf Diplomstufe und in der Weiterbildung
 – Beurteilen der Studierenden
 – Mitarbeiten und Examinieren bei Prüfungen
 – Zusammenarbeiten mit Dozierenden, Behörden und einschlägigen Organisationen
-– Mitwirken bei der Planung, der Entwicklung und der Evaluation der eigenen Bildungsinstitution (Mitarbeit in Projekten innerhalb der Institution)
-– Evaluieren der eigenen Tätigkeit im Rahmen des universitären Evaluationssystems
+
+4
+–
+–
+
+Nr. 539a-A1
+Mitwirken bei der Planung, der Entwicklung und der Evaluation der eigenen Bildungsinstitution (Mitarbeit in Projekten innerhalb der Institution)
+Evaluieren der eigenen Tätigkeit im Rahmen des universitären Evaluationssystems
+
 Fachkompetenz:
 – Doktorat
 und
