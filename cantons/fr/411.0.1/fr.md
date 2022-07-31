@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/213885/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/220512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Loi sur la scolarité obligatoire (loi scolaire, LS)
-du 09.09.2014 (version entrée en vigueur le 01.08.2021)
+du 09.09.2014 (version entrée en vigueur le 01.08.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -321,6 +321,9 @@ Congés spéciaux
 1
 Le Conseil d'Etat édicte des dispositions sur l'octroi de congés spéciaux à
 des établissements, à des classes ou à des élèves.
+2
+Sur annonce préalable, les parents sont autorisés à ne pas envoyer leur enfant à l'école durant quatre demi-jours de classe par année scolaire (jours «joker») sans présenter de motif. Les conditions et modalités sont fixées par le
+Conseil d'Etat.
 Art. 22
 Plans d'études et moyens d'enseignement
 1
@@ -340,16 +343,17 @@ confessionnel. A cet effet, les Eglises et les communautés religieuses reconnue
 L'Etat peut participer à la rémunération des personnes chargées de l'enseignement religieux confessionnel selon des modalités fixées par convention.
 La convention détermine également le statut de ces personnes, lesquelles
 doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période transitoire expirant le 31 décembre 2041, le candidat ou la candidate retenu-e doit produire en sus un extrait ordinaire de son casier judiciaire.
-3
-Les parents peuvent, sans indication de motifs, déclarer par écrit que leur
-enfant ne suivra pas les cours d'enseignement religieux confessionnel. Les
-élèves âgés de 16 ans révolus peuvent agir par eux-mêmes.
 
 7
 
 411.0.1
 
 Scolarité obligatoire - L
+
+Les parents peuvent, sans indication de motifs, déclarer par écrit que leur
+enfant ne suivra pas les cours d'enseignement religieux confessionnel. Les
+élèves âgés de 16 ans révolus peuvent agir par eux-mêmes.
+3
 
 Art. 24
 Projets pédagogiques
@@ -386,6 +390,13 @@ des limites du cercle scolaire.
 3
 Les communes peuvent, malgré des effectifs d'élèves insuffisants, ouvrir ou
 maintenir des classes avec l'accord de la Direction. Dans ce cas, elles en supportent les frais.
+
+8
+
+411.0.1
+
+Scolarité obligatoire - L
+
 3
 
 Parents
@@ -395,17 +406,9 @@ Définition
 1
 Sont considérées comme parents, au sens de la présente loi, les personnes
 ou la personne qui exercent, directement ou par représentation, l'autorité parentale à l'égard d'un ou d'une élève.
-
-8
-
-411.0.1
-
-Scolarité obligatoire - L
-
+2
 Le père ou la mère qui ne détient pas l'autorité parentale peut, en principe,
 recueillir auprès du corps enseignant des renseignements sur le parcours scolaire de son enfant.
-2
-
 Art. 29
 Séjour et établissement des parents
 1
@@ -436,11 +439,6 @@ consignes du corps enseignant. En cas de conflit, ils peuvent s'adresser aux
 autorités scolaires.
 5
 Les parents sont entendus préalablement à toute décision affectant ou pouvant affecter le statut de leur enfant.
-Art. 31
-Conseil des parents
-1
-Chaque établissement comprend un conseil des parents composé d'une majorité de parents d'élèves (fréquentant l'établissement), du directeur ou de la
-directrice, de personnes représentant les autorités communales et d'une personne au moins représentant le corps enseignant.
 
 9
 
@@ -448,6 +446,12 @@ directrice, de personnes représentant les autorités communales et d'une person
 
 Scolarité obligatoire - L
 
+Art. 31
+Conseil des parents
+1
+Chaque établissement comprend un conseil des parents composé d'une majorité de parents d'élèves (fréquentant l'établissement), du directeur ou de la
+directrice, de personnes représentant les autorités communales et d'une personne au moins représentant le corps enseignant.
+2
 Le conseil des parents sert à l'échange d'informations et au débat de propositions portant sur la collaboration entre l'école et les parents ainsi que sur le
 bien-être des élèves et leurs conditions d'étude. Le conseil est consulté par les
 autorités compétentes dans les affaires scolaires de portée générale en lien
@@ -457,8 +461,6 @@ Lorsqu'il y a plus d'un établissement dans le cercle scolaire au sens de l'arti
 scolaire.
 4
 Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
-2
-
 Art. 32
 Violation des obligations scolaires
 1
@@ -483,6 +485,13 @@ doit subir de discrimination.
 4
 Dans toutes les décisions importantes qui le ou la concernent directement,
 l'avis de l'élève est requis, eu égard à son âge et à sa maturité.
+
+10
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Art. 34
 Obligations des élèves
 1
@@ -491,13 +500,7 @@ cours et des activités scolaires.
 2
 Ils suivent les instructions que le corps enseignant et les autorités scolaires
 leur donnent dans les limites de leurs compétences.
-
-10
-
-411.0.1
-
-Scolarité obligatoire - L
-
+3
 Ils font preuve de respect tant envers le corps enseignant, le personnel de
 l'établissement et les autorités scolaires qu'envers leurs camarades.
 4
@@ -506,8 +509,6 @@ Ils fréquentent l'école dans une tenue correcte et le visage découvert.
 Ils se conforment aux règles édictées par l'établissement.
 6
 Le Conseil d'Etat peut fixer d'autres obligations.
-3
-
 Art. 35
 Mesures de soutien
 1
@@ -540,9 +541,6 @@ Evaluation
 1
 Le travail scolaire est l'objet d'une évaluation régulière, communiquée à
 l'élève et à ses parents.
-2
-Les élèves sont soumis à des tests de référence qui ont pour but de vérifier,
-à différents stades de la scolarité obligatoire, l'atteinte des objectifs d'apprentissage.
 
 11
 
@@ -550,13 +548,16 @@ Les élèves sont soumis à des tests de référence qui ont pour but de vérifi
 
 Scolarité obligatoire - L
 
+Les élèves sont soumis à des tests de référence qui ont pour but de vérifier,
+à différents stades de la scolarité obligatoire, l'atteinte des objectifs d'apprentissage.
+3
 Le Conseil d'Etat édicte des dispositions sur le contenu, les critères et la
 communication de l'évaluation. Il définit également les cas dans lesquels des
 objectifs d'apprentissage particuliers et des règles d'évaluation particulières
 peuvent s'appliquer.
 4
 Le contenu des bulletins scolaires se réfère au plan d'études de la région linguistique concernée.
-3
+2
 
 Art. 38
 Promotion
@@ -1392,7 +1393,6 @@ Art. 99
 Conseil des parents (art. 31)
 1
 Les conseils des parents tels qu'ils sont prévus à l'article 31 doivent être institués au plus tard trois ans suivant l'entrée en vigueur de la présente loi.
-
 28
 
 411.0.1
