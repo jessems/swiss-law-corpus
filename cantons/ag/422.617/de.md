@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.617"
 title: "Verordnung über das Landwirtschaftliche Zentrum Liebegg"
 lang: "de"
-version: "2019-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.617/versions/2703/show_as_json"
+version: "2022-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.617/versions/3160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1590"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Landwirtschaftliche Zentrum Liebegg
 
 (LZLV)
 
-Vom 23.05.2012 (Stand 01.05.2019)
+Vom 23.05.2012 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -106,6 +106,8 @@ beschliesst:
 
 <sup>1</sup> Die Vorgaben des BKS an das LZL betreffend die berufliche Grundbildung in den Bereichen Landwirtschaft, Hauswirtschaft und Ernährung werden in einer mehrjährigen Leistungsvereinbarung festgelegt.
 
+<sup>2</sup> Im Bereich Landwirtschaft gelten der Schullehrplan Allgemeinbildung der Organisation der Arbeitswelt (OdA) AgriAliForm vom 15. Mai 2020 sowie die Wegleitung zum Qualifikationsverfahren Grundbildung im Berufsfeld Landwirtschaft der OdA AgriAliForm vom 24. Oktober 2017[^4]. \*
+
 ## 3<sup>bis</sup>.2. Höhere Berufsbildung \*
 
 ###### § 8c \* Angebot
@@ -177,7 +179,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Nach Möglichkeit werden die kantonalen Gebäude und Anlagen des LZL auch weiteren Nutzerinnen und Nutzern gegen Entrichtung der entsprechenden Gebühr gemäss der Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001[^4] zur Verfügung gestellt. \*
+<sup>3</sup> Nach Möglichkeit werden die kantonalen Gebäude und Anlagen des LZL auch weiteren Nutzerinnen und Nutzern gegen Entrichtung der entsprechenden Gebühr gemäss der Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001[^5] zur Verfügung gestellt. \*
 
 ###### § 11a \* Verpflegung
 
@@ -263,6 +265,7 @@ Grünenfelder
 | 20.03.2019 | 01.05.2019 | § 11 Abs. 3 | geändert | 2019/2-05 |
 | 20.03.2019 | 01.05.2019 | § 11a | eingefügt | 2019/2-05 |
 | 20.03.2019 | 01.05.2019 | § 11b | eingefügt | 2019/2-05 |
+| 15.12.2021 | 01.08.2022 | § 8b Abs. 2 | eingefügt | 2022/05-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -288,6 +291,7 @@ Grünenfelder
 | Titel 3<sup>bis</sup>.1. | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8b | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
+| § 8b Abs. 2 | 15.12.2021 | 01.08.2022 | eingefügt | 2022/05-03 |
 | Titel 3<sup>bis</sup>.2. | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8c | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8d | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
@@ -307,4 +311,5 @@ Grünenfelder
 [^1]: SAR 422.200
 [^2]: SAR 910.200
 [^3]: SAR 661.110
-[^4]: SAR 661.153
+[^4]: Diese Grundlagen können unter www.agri-job.ch abgerufen werden.
+[^5]: SAR 661.153
