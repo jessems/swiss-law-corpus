@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/219102/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/230394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf-layout"
 ---
@@ -83,7 +83,7 @@ Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrplän
 
 Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch, Französisch Block B Mathematik (inkl. Informatik) Block C Natur, Mensch, Gesellschaft Block D Gestalten, Bewegung und Sport, Musik Block E\* konfessioneller Religionsunterricht
 
-<sup>2</sup> Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
+<sup>2</sup> Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
 
 <sup>3</sup> Für jede Klasse gilt eine verbindliche Lektionenzahl. Eine bis zwei Lektionen stehen zur flexiblen Nutzung zur Verfügung. Diese können
 
@@ -92,16 +92,19 @@ Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch
 
 | Block | Fachbereiche | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | 5. Kl. | 6. Kl. |
 |---|---|---|---|---|---|---|---|
-| A | Deutsch Schrift/Tastaturschreiben Medien | 5–6 | 6–7 | 6–7 | 6–7 | 5–6 | 5–6 |
+| A | Deutsch Schrift/Tastaturschreiben Medien | 5–6 | 6–7 | 6–7 | 6–7 |  |  |
+|  | Deutsch Schrift/Tastaturschreiben |  |  |  |  | 5–6 | 5–6 |
 |  | Englisch |  |  | 2 | 2 | 2 | 2 |
 |  | Französisch |  |  |  |  | 2 | 2 |
-| B | Mathematik Informatik | 5–7 | 5–7 | 5–7 | 5–7 | 5–7 | 5–7 |
+| B | Mathematik Informatik | 5–7 | 5–7 | 5–7 | 5–7 |  |  |
+|  | Mathematik |  |  |  |  | 5–6 | 5–6 |
 | C | Natur, Mensch, Gesellschaft | 4–5 | 5–6 | 5–6 | 5–6 | 4–5 | 4–5 |
+|  | Medien und Informatik |  |  |  |  | 1 | 1 |
 | D | Bildnerisches Gestalten | 2 | 2 | 2 | 2 | 2 | 2 |
 |  | Textiles und Technisches Gestalten | 2 | 2 | 2 | 2 | 3 | 3 |
 |  | Bewegung und Sport | 3 | 3 | 3 | 3 | 3 | 3 |
 |  | Musik | 1–2 | 1–2 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Flexible Lektionen |  | 1–2 | 2 | 2 | 2 | 2 | 2 |
+| Flexible Lektionen |  | 1–2 | 2 | 2 | 2 | 1 | 1 |
 | Verbindliche Schülerlektionen pro Woche |  | 23–24 | 26 | 28 | 28 | 29 | 29 |
 
 | E\* | Konfessioneller Religionsunterricht\* | 1 | 2 | 2 | 2 | 2 | 2 |
@@ -250,14 +253,14 @@ Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 [^3]: Abs. 2 in der Fassung vom 2. Juli 2008.
 [^4]: Abs. 1 und 2 in der Fassung vom 26. April 2021.
 [^5]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 3. Dezember 2015.
-[^6]: Abs. 1 und 3 in der Fassung vom 3. Dezember 2015.
+[^6]: Abs. 1 in der Fassung vom 3. Dezember 2015; Abs. 3 in der Fassung vom 26. April 2021.
 [^7]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 24. April 2015; Abs. 3 in der Fassung vom 26. April 2021.
 [^8]: Fassung vom 2. Juli 2008.
 [^9]: Fassung vom 23. September 2016.
 [^10]: Abs. 2 in der Fassung vom 10. Juni 2014.
 [^11]: Berichtigte Fassung vom 23. November 2006; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 1 und 2 in der Fassung vom 3. Dezember 2015.
 [^12]: Fassung vom 24. April 2015.
-[^13]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190), vom 3. Dezember 2015 am 1. August 2017 (§§ 6 und 8) bzw. 1. August 2018 (§ 16, Abl 2017 538), vom 23. September 2016 am 1. August 2018 (Abl 2017 535) und vom 26. April 2021 am 1. August 2021 (§§ 5 und 9, Abl 2021 1347) in Kraft getreten.
+[^13]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190), vom 3. Dezember 2015 am 1. August 2017 (§§ 6 und 8) bzw. 1. August 2018 (§ 16, Abl 2017 538), vom 23. September 2016 am 1. August 2018 (Abl 2017 535) und vom 26. April 2021 am 1. August 2021 (§§ 5 und 9, Abl 2021 1347) bzw. 1. August 2022 (§ 8 Abs. 3) in Kraft getreten.
 [^14]: GS 16-407.
 [^15]: GS 17-763.
 [^16]: GS 18-333.
