@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-02-14"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/3581/show_as_json"
+version: "2022-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/3582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 14.02.2022)
+Vom 17.05.1984 (Stand 01.08.2022)
 
 Das Baselbieter Volk,
 
@@ -116,9 +116,9 @@ gibt sich folgende Verfassung:[^1]
 
 ###### § 10 Eingaben an Behörden
 
-<sup>1</sup> Jeder kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten. Diese antworten innert angemessener Frist.
+<sup>1</sup> Jede Person kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten. Diese antworten innert angemessener Frist. \*
 
-<sup>2</sup> Jeder kann an den Ombudsman gelangen.
+<sup>2</sup> Jede Person kann an die Ombudsperson gelangen. \*
 
 ###### § 11 Rückwirkungsverbot
 
@@ -511,7 +511,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 ###### § 51 Unvereinbarkeit
 
-<sup>1</sup> Die Mitglieder des Landrates und des Regierungsrates, der Ombudsman, die Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören. \*
+<sup>1</sup> Die Mitglieder des Landrats und des Regierungsrats, die Ombudsperson, die Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören. \*
 
 <sup>2</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber der erstinstanzlichen Gerichte, Mitglieder von Behörden selbständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören. \*
 
@@ -635,7 +635,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 - b. übt die Mitwirkungsrechte aus, die den Kantonen in der Bundesverfassung eingeräumt werden,
 - c. entscheidet Kompetenzkonflikte, soweit nicht ein Gericht dafür zuständig ist,
 - d. regelt die vom Kanton ausgerichteten Besoldungen, Pensionen und Ruhegehälter,
-- e. wählt den Regierungspräsidenten und den Vizepräsidenten für ein Jahr sowie die Präsidenten, Vizepräsidenten und die übrigen Mitglieder der kantonalen Gerichte, den Landschreiber, den Ombudsman und die eidgenössischen Geschworenen für eine Amtsperiode,
+- e. \* wählt das Regierungspräsidium und das Vizepräsidium für ein Jahr sowie die Präsidien, Vizepräsidien und übrigen Mitglieder der kantonalen Gerichte, die Landschreiberin oder den Landschreiber sowie die Ombudsperson für eine Amtsperiode,
 - f. verleiht das Kantonsbürgerrecht an Ausländer,
 - g. übt das Recht der Begnadigung und der Amnestieerteilung aus.
 
@@ -839,25 +839,25 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>4</sup> Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte. \*
 
-## 5.5 Ombudsman
+## 5.5 Ombudsperson \*
 
-###### § 88 Stellung und Unabhängigkeit
+###### § 88 Stellung, Unabhängigkeit und Unvereinbarkeit \*
 
-<sup>1</sup> Der Ombudsman wacht über die Rechtmässigkeit, Korrektheit und Zweckmässigkeit der Verwaltung in Kanton und Gemeinden sowie der Justizverfahren.
+<sup>1</sup> Die Ombudsperson wacht über die Rechtmässigkeit und Zweckmässigkeit der Verwaltungshandlungen in Kanton und Gemeinden sowie der Justizverfahren. \*
 
-<sup>2</sup> Er ist nicht an Weisungen anderer Behörden gebunden.
+<sup>2</sup> Die Ombudsperson nimmt ihre Aufgaben unabhängig wahr. Sie ist nicht an Weisungen anderer Behörden gebunden. \*
 
-<sup>3</sup> Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder Gewerbes oder einer leitenden Stellung in einer politischen Partei.
+<sup>3</sup> Unvereinbarkeiten regelt das Gesetz. \*
 
 ###### § 89 Aufgaben
 
-<sup>1</sup> Der Ombudsman gibt seine Ansicht über die von ihm untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
+<sup>1</sup> Die Ombudsperson gibt ihre Ansicht über die untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin. \*
 
-<sup>2</sup> Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
+<sup>2</sup> Die Ombudsperson kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann sie weder ändern noch aufheben. \*
 
-<sup>3</sup> Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter. \*
+<sup>3</sup> Die Ombudsperson ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Sie unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter. \*
 
-<sup>4</sup> Er erstattet dem Landrat mindestens jährlich Bericht.
+<sup>4</sup> Die Ombudsperson erstattet dem Landrat mindestens jährlich Bericht. \*
 
 # 6 Öffentliche Aufgaben
 
@@ -1409,7 +1409,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10649)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/15837)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1537,6 +1537,20 @@ GS 29.276
 | 13.02.2022 | 14.02.2022 | § 30 Abs. 1, Bst. d. | geändert | GS 2022.029 |
 | 13.02.2022 | 14.02.2022 | § 31 Abs. 1, Bst. c. | geändert | GS 2022.029 |
 | 13.02.2022 | 14.02.2022 | Anhang 1 | Inhalt geändert | GS 2022.029 |
+| 15.05.2022 | 01.08.2022 | § 10 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 10 Abs. 2 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 51 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 67 Abs. 1, Bst. e. | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | Titel 5.5 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 | Titel geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 Abs. 2 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 Abs. 3 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 2 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 3 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 4 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | Anhang 1 | Inhalt geändert | GS 2022.063 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1550,6 +1564,8 @@ GS 29.276
 | § 3 Abs. 4 | 15.01.2015 | 01.10.2016 | eingefügt | GS 2016.053 |
 | § 3 Abs. 5 | 15.01.2015 | 01.10.2016 | eingefügt | GS 2016.053 |
 | § 9 Abs. 4, Bst. b. | 12.03.2009 | 01.01.2011 | geändert | GS 37.112 |
+| § 10 Abs. 1 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
+| § 10 Abs. 2 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
 | § 25 Abs. 1, Bst. c. | 22.03.2012 | 01.04.2014 | geändert | GS 38.109 |
 | § 25 Abs. 1, Bst. c. | 25.11.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
 | § 25 Abs. 1, Bst. d. | 25.11.2018 | 01.04.2019 | geändert | GS 2018.069 |
@@ -1589,6 +1605,7 @@ GS 29.276
 | § 49a | 25.09.1997 | 01.04.1998 | eingefügt | GS 32.1032 |
 | § 50 | 25.09.1997 | 01.04.1998 | totalrevidiert | GS 32.1032 |
 | § 51 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.158 |
+| § 51 Abs. 1 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
 | § 51 Abs. 2 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 52 | 02.11.2006 | 01.06.2007 | totalrevidiert | GS 36.107 |
 | § 53 | 25.09.1997 | 01.04.1998 | totalrevidiert | GS 32.1032 |
@@ -1604,6 +1621,7 @@ GS 29.276
 | § 66 Abs. 1, Bst. b. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 66 Abs. 1, Bst. c. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 67 Abs. 1, Bst. a. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 67 Abs. 1, Bst. e. | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
 | § 68 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.098 |
 | § 72 Abs. 2 | 04.03.2018 | 01.11.2018 | geändert | GS 2018.063 |
 | § 73 Abs. 2 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
@@ -1634,7 +1652,16 @@ GS 29.276
 | § 87 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.158 |
 | § 87 Abs. 3 | 22.02.2001 | 01.04.2002 | geändert | GS 34.158 |
 | § 87 Abs. 4 | 22.02.2001 | 01.04.2002 | eingefügt | GS 34.158 |
+| Titel 5.5 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
+| § 88 | 15.05.2022 | 01.08.2022 | Titel geändert | GS 2022.063 |
+| § 88 Abs. 1 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
+| § 88 Abs. 2 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
+| § 88 Abs. 3 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
+| § 89 Abs. 1 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
+| § 89 Abs. 2 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
 | § 89 Abs. 3 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
+| § 89 Abs. 3 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
+| § 89 Abs. 4 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
 | § 106 Abs. 1 | 22.05.2003 | 01.11.2003 | geändert | GS 34.1237 |
 | § 106a | 22.05.2003 | 01.11.2003 | eingefügt | GS 34.1237 |
 | § 106a | 09.02.2014 | 01.03.2014 | Titel geändert | GS 2014.023 |
@@ -1664,6 +1691,7 @@ GS 29.276
 | Anhang 1 | 04.03.2018 | 01.11.2018 | Inhalt geändert | GS 2018.063 |
 | Anhang 1 | 25.11.2018 | 01.04.2019 | Inhalt geändert | GS 2018.069 |
 | Anhang 1 | 13.02.2022 | 14.02.2022 | Inhalt geändert | GS 2022.029 |
+| Anhang 1 | 15.05.2022 | 01.08.2022 | Inhalt geändert | GS 2022.063 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
