@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.300"
 title: "Verordnung über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe"
 lang: "de"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/2926/show_as_json"
+version: "2022-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/2927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe
 
-vom 16.06.2021 (Stand 01.08.2021)
+vom 16.06.2021 (Stand 01.08.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -95,6 +95,10 @@ verordnet:
 
 <sup>3</sup> Die Dienststelle für Gesundheitswesen gibt für die Entschädigung von Studierenden der Bildungsgänge Transportsanitäter/in und Rettungssanitäter/in HF Empfehlungen ab. Die Finanzierung erfolgt durch die Institutionen, welche die Praktikanten betreuen.
 
+###### Art. 9 \* Entschädigung für Studierende der Ausbildung Pflege HF
+
+<sup>1</sup> Die Dienststelle für Hochschulwesen gibt in Zusammenarbeit mit den betroffenen Institutionen Empfehlungen zur Entschädigungen der Studierenden der Ausbildung Pflege HF ab. Die Finanzierung erfolgt durch die Institutionen, welche die Studierenden betreuen.
+
 ###### Art. 10 Abgeltung der Institutionen
 
 <sup>1</sup> Die Dienststelle für Hochschulwesen legt die Abgeltung der Institutionen für die Betreuung der Praktikanten Bachelor HES-SO Pflege und Bachelor HES-SO Physiotherapie und Ausbildung Pflege HF unter Anwendung der geltenden interkantonalen Vereinbarungen und in Zusammenarbeit mit den Ausbildungsstätten fest. Sie gewährleistet die Finanzierung inklusive für den Lernbereich HF Training und Transfer (LTT).
@@ -137,9 +141,11 @@ CSW RO/AGS 2021-080
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 16.06.2021 | 01.08.2021 | Erlass | Erstfassung | RO/AGS 2021-080 |
+| 16.06.2021 | 01.08.2022 | Art. 9 | eingefügt | RO/AGS 2021-080 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.06.2021 | 01.08.2021 | Erstfassung | RO/AGS 2021-080 |
+| Art. 9 | 16.06.2021 | 01.08.2022 | eingefügt | RO/AGS 2021-080 |
