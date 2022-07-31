@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.311.1"
 title: "Règlement concernant l’organisation des études au Lycée cantonal"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207967/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9280"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ formation
 
 Art. 310) La formation dispensée au Lycée cantonal poursuit les objectifs
 fixés aux articles 30 de la loi sur l'enseignement et la formation des
-niveaux secondaire II et tertiaire et sur la formation continue 2) et 5 de
+niveaux secondaire II et tertiaire et sur la formation continue2) et 5 de
 l'ordonnance fédérale sur la reconnaissance des certificats de maturité
 gymnasiale (ORM)1).
 
@@ -147,25 +147,21 @@ disciplines
 obligatoires
 
 Art. 9a20) Les autres disciplines obligatoires sont :
-
-Discipline
-cantonale
-
-Art. 9b20) L'environnement et société est une discipline cantonale.
+ l'informatique;
+ l'économie et le droit;
+ l'éducation physique et sportive.
+Art. 9b20)22)
 
 Règles de choix
 des disciplines
 
 Art. 10 Les possibilités de choix offertes aux élèves sont réglées par les
 conditions suivantes :
-
- l'informatique;
- l'économie et le droit;
- l'éducation physique et sportive.
-
 1.
 …21)
-2.11)19) pour la troisième langue, le choix de l'anglais ou du latin nécessite
+11)19)
+2.
+pour la troisième langue, le choix de l'anglais ou du latin nécessite
 d’avoir suivi les cours dispensés à l'école secondaire dans la
 discipline considérée;
 3.
@@ -217,8 +213,8 @@ Français
 
 Langue 2
 
-Art. 116)11)19) La répartition hebdomadaire des disciplines durant les trois
-années de cursus du Lycée s'établit comme il suit :
+Art. 116)11)19)23) La répartition hebdomadaire des disciplines durant les
+trois années de cursus du Lycée s'établit comme il suit :
 
 Allemand
 Italien
@@ -445,17 +441,6 @@ Travail de maturité
 
 1
 
-Environnement et
-société
-
-0
-
-0
-
-1
-
-1
-
 Education physique et
 sportive
 
@@ -470,6 +455,14 @@ sportive
 Option spécifique
 Option spécifique
 
+Dotation
+
+5 / *5
+
+14 / BC13 /
+PM
+12
+
 Sport
 
 Autres disciplines
@@ -482,14 +475,6 @@ Arts
 Disciplines
 
 Activité physique
-
-Dotation
-
-5 / *5
-
-14 / BC13 /
-PM
-12
 
 32 périodes par année (camps,
 journées et ½ journées de sport)
@@ -619,7 +604,7 @@ Lycée lui-même ou en collaboration avec d’autres établissements.
 
 sont enseignés ni comme discipline fondamentale, ni en option
 spécifique et ni en option complémentaire, à l'exception du théâtre qui
-peut être proposé sous la forme d'atelier préparant un spectacle. 6)
+peut être proposé sous la forme d'atelier préparant un spectacle.6)
 3 L'inscription d'un élève à un cours facultatif l'engage pour toute la
 
 durée du cours ou, pour les cours qui s'étendent sur une année ou plus,
@@ -904,7 +889,7 @@ spécifique,
 l'option
 complémentaire et les autres disciplines obligatoires. Cette moyenne
 est arrondie au demi-point le plus proche. Si la partie décimale de la
-moyenne est 0.25 ou 0.75, on arrondit vers le haut.19)
+moyenne est 0.25 ou 0.75, on arrondit vers le haut. 19)
 2 A la fin de l'année scolaire, un bulletin scolaire annuel indiquant au
 
 minimum toutes les notes de promotion annuelle est remis aux élèves.
@@ -1322,7 +1307,7 @@ RSJU 412.351
 RSJU 412.354
 Nouvelle teneur selon le ch. l du règlement du 11 juillet 2008, en vigueur depuis le
 1er août 2008
-Introduit par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1er août
+Introduit par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1 er août
 2008
 
 19
@@ -1334,7 +1319,7 @@ Abrogé par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1 er
 2008
 9) Nouvelle teneur du préambule selon le ch. l du règlement du 5 juin 2015, en vigueur
 depuis le 1er août 2015
-10) Nouvelle teneur selon le ch. l du règlement du 5 juin 2015, en vigueur depuis le 1 er
+10) Nouvelle teneur selon le ch. l du règlement du 5 juin 2015, en vigueur depuis le 1er
 août 2015
 11) Nouvelle teneur selon le ch. I du règlement du 7 juillet 2016, en vigueur depuis le
 1er août 2016
@@ -1352,8 +1337,11 @@ août 2015
 30 avril 2020
 19) Nouvelle teneur selon le ch. I du règlement du 21 juin 2021, en vigueur depuis le
 1er août 2021
-20) Introduit par le ch. I du règlement du 21 juin 2021, en vigueur depuis le 1er août
+20) Introduit par le ch. I du règlement du 21 juin 2021, en vigueur depuis le 1 er août
 2021
-21) Abrogé par le ch. I du règlement du 21 juin 2021, en vigueur depuis le 1 er août 2021
+21) Abrogé par le ch. I du règlement du 21 juin 2021, en vigueur depuis le 1er août 2021
+22) Abrogé par le ch. I du règlement du 23 mai 2022, en vigueur depuis le 1er août 2022
+23) Nouvelle teneur selon le ch. I du règlement du 23 mai 2022, en vigueur depuis le
+1er août 2022
 
 20
