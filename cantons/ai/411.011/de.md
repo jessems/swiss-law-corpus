@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207842/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/227155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Schulgesetz *
 (StKB SchG)
-vom 16. August 2005 (Stand 1. August 2021)
+vom 16. August 2005 (Stand 1. August 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -46,8 +46,9 @@ Besoldung
 Für die Lehrpersonen gilt die nach Kategorie und Stufen unterteilte Besoldungstabelle. Bei der Festlegung der Besoldungstabelle werden insbesondere das Ausbildungsniveau, die Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit sowie die Besoldungsverhältnisse in den benachbarten Kantonen berücksichtigt. *
 1
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 411.011
 
@@ -109,31 +110,28 @@ Art. 7
 
 411.011
 
-Anrechnung der Dienstjahre
+Anrechnung der Dienstjahre und Stufenanstieg *
 
-Für die Einstufung in die Besoldungstabelle zählen die Jahre der Lehrtätigkeit. Bei Dienstantritt im ersten Schulsemester wird das betreffende Schuljahr voll als Dienstjahr angerechnet. Bei Dienstantritt während des zweiten
-Schulsemesters wird der Rest dieses Schuljahres nicht mehr als Dienstjahr
-angerechnet; erst das nachfolgende Schuljahr gilt als erstes Dienstjahr. *
+Für die Einstufung in die Besoldungstabelle zählen die Jahre der Lehrtätigkeit. Bei unbefristeten Anstellungen werden die während eines Schuljahres
+geleisteten Lehrtätigkeiten unabhängig von Pensenumfang und Dauer als
+Dienstjahre angerechnet. Bei befristeten Anstellungen muss für eine Anrechnung ein Minimalpensum von 200 Jahreslektionen erreicht werden. *
 1
 
 2
 
-Die Stufenerhöhung wird gewährt: *
+…*
 
-a)
-b)
-
-bei einem Pflichtpensum von 31 Lektionen ab 15 Lektionen
-bei einem Pflichtpensum von 29 Lektionen ab 14 Lektionen
-
-Bei tieferen Pensen wird die Stufenerhöhung jedes zweite Jahr gewährt.
-Bei Neuanstellungen werden geleistete Lehrtätigkeiten den Pensen und
-der Dauer entsprechend als Dienstjahre angerechnet. *
+Bei Neuanstellungen werden geleistete Lehrtätigkeiten der Dauer entsprechend als Dienstjahre angerechnet. *
 3
 
 Die Erziehung von Kindern bis zum vollendeten 18. Altersjahr in der Familie und Tätigkeiten in anderen Berufen nach Abschluss der Erstausbildung
-werden zur Hälfte angerechnet. Die beiden Tätigkeiten sind nicht kumulierbar. *
+werden für die Zeit ohne Lehrtätigkeit zur Hälfte angerechnet. Die beiden
+Tätigkeiten sind nicht kumulierbar. *
 4
+
+Nach erfolgter Einstufung wird der Lehrperson ein jährlicher Anstieg in die
+jeweils nächsthöhere Stufe der Besoldungstabelle gewährt. *
+4a
 
 Sind die Leistungen einer Lehrperson ungenügend, kann der Schulrat nach
 Rücksprache mit dem Volksschulamt eine vorgesehene Stufenerhöhung
@@ -167,6 +165,7 @@ zusammengezählt.
 Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit
 wird an die laufende Dienstzeit angerechnet, sofern sie insgesamt
 mindestens ein halbes Jahr ausmacht.
+
 3
 
 411.011
@@ -261,11 +260,6 @@ f)
 20 Wochen
 24 Wochen
 
-Allfällige Taggelder oder Renten sind vom Gehalt abzuziehen.
-
-Art. 14 *
-1
-
 im 1. und 2. Dienstjahr
 ab 3. Dienstjahr
 ab 5. Dienstjahr
@@ -273,11 +267,17 @@ ab 11. Dienstjahr
 ab 15. Dienstjahr
 ab 20. Dienstjahr.
 
+Allfällige Taggelder oder Renten sind vom Gehalt abzuziehen.
+
+Art. 14 *
+
 Mutterschaftsurlaub
 
-Lehrerinnen haben einen bezahlten Mutterschaftsurlaub von 14 Wochen.
+Lehrerinnen haben ab dem Tag der Niederkunft einen bezahlten Mutterschaftsurlaub von 14 Wochen. *
+1
 
-Der Urlaub beginnt mit dem Tag der Niederkunft. Bei längerem Spitalaufenthalt des neu geborenen Kindes kann die Mutter beantragen, dass der Urlaub erst mit der Heimkehr des Kindes beginnt.
+Bei einer Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die Zeit, während welcher die Mutterschaftsversicherung
+zusätzliche Entschädigungen ausrichtet. *
 2
 
 Nach fünf Dienstjahren hat die Lehrerin Anspruch auf Verlängerung des
@@ -290,22 +290,13 @@ Art. 14a * Vaterschaftsurlaub
 
 Den Lehrern wird bei Vaterschaft zwei Wochen bezahlter Urlaub gewährt. *
 
-Art. 14b * Betreuungsurlaub
-Lehrpersonen haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlichen
-Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
-höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
-1
-
 5
 
 411.011
 
 Kanton Appenzell Innerrhoden
 
-Art. 14b(1) *
-
-Betreuungsurlaub
-
+Art. 14b * Betreuungsurlaub
 Lehrpersonen haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlichen
 Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
 höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
@@ -313,7 +304,7 @@ höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
 
 Lehrpersonen, deren Kind wegen Krankheit oder Unfall gesundheitlich
 schwer beeinträchtigt ist und die deshalb Anspruch auf eine Betreuungsentschädigung gemäss dem Erwerbsersatzgesetz des Bundes haben, haben
-Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
+Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen. *
 2
 
 Art. 15
@@ -353,20 +344,19 @@ kein Anspruch auf eine zeitliche Nachgewährung in der Unterrichtszeit.
 
 4
 
+6
+
 Für die Gewährung zusätzlicher Urlaube ist der Schulrat zuständig.
 
+Kanton Appenzell Innerrhoden
 Art. 18
+
+411.011
 
 Lohnfortzahlung im Todesfall
 
 Im Todesfall von Lehrpersonen besteht während dem Sterbemonat Anspruch auf die volle Besoldung. *
 1
-
-6
-
-Kanton Appenzell Innerrhoden
-
-411.011
 
 Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen
 vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf
@@ -405,6 +395,12 @@ Die berufliche Vorsorge richtet sich nach den Bestimmungen über die
 Kantonale Versicherungskasse. Überpensen können nicht versichert werden.
 1
 
+7
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
 B. Arbeitszeit der Lehrpersonen *
 Art. 21 *
 
@@ -421,13 +417,10 @@ c)
 42.5 Stunden pro Woche;
 fünf Wochen Ferien;
 der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
-7
 
-411.011
 Art. 22
 1
 
-Kanton Appenzell Innerrhoden
 Definition
 
 Die Arbeitszeit gliedert sich in zwei Hauptelemente:
@@ -455,7 +448,7 @@ g) *
 h)
 i) *
 
-Kindergartenlehrpersonen: 28 Lektionen à 45 Minuten resp. 26 Lektionen + 1 Lektion Pausenbetreuung und 1 Lektion für Funktion als
+Kindergartenlehrpersonen: 29 Lektionen à 45 Minuten resp. 27 Lektionen + 1 Lektion Pausenbetreuung und 1 Lektion für Funktion als
 Klassenlehrperson
 Handarbeits- u. Hauswirtschaftslehrpersonen Primar: 31 Lektionen à
 45 Minuten
@@ -474,23 +467,20 @@ Die Überwachung der Einhaltung der Unterrichtszeit obliegt dem Schulrat.
 Er befindet über die Kompensation ausgefallener Lektionen.
 2
 
+8
+
+Kanton Appenzell Innerrhoden
 Art. 24
 1
+
+411.011
+
+Unterrichtsfreie Zeit
 
 Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
 
 a)
 b)
-
-8
-
-Unterrichtsfreie Zeit
-
-Unterrichtsplanung: Jahresplanung, Semester- und / oder Quartalsplanung sowie Lektionsplanung;
-Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten,
-Schulreisen, Sporttagen usw.;
-
-Kanton Appenzell Innerrhoden
 c)
 d)
 e)
@@ -498,8 +488,9 @@ f)
 g)
 h) *
 
-411.011
-
+Unterrichtsplanung: Jahresplanung, Semester- und / oder Quartalsplanung sowie Lektionsplanung;
+Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten,
+Schulreisen, Sporttagen usw.;
 Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche, Zusammenarbeit mit den Schulbehörden und den schulischen Diensten;
 Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
 Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
@@ -538,16 +529,16 @@ Eine Weiterbildungsveranstaltung während der Unterrichtszeit ist nur mit
 Bewilligung der Landesschulkommission durchführbar.
 1
 
-Der Schulrat kann eine schulhausinterne Weiterbildung oder eine Weiterbildung für alle Lehrpersonen der Schulgemeinde während der Unterrichtszeit
-ansetzen. Der Schulausfall darf maximal 50% der normalen Unterrichtszeit
-betragen. Er hat dies vorgängig der Landesschulkommission zu melden. *
-2
-
 9
 
 411.011
 
 Kanton Appenzell Innerrhoden
+
+Der Schulrat kann eine schulhausinterne Weiterbildung oder eine Weiterbildung für alle Lehrpersonen der Schulgemeinde während der Unterrichtszeit
+ansetzen. Der Schulausfall darf maximal 50% der normalen Unterrichtszeit
+betragen. Er hat dies vorgängig der Landesschulkommission zu melden. *
+2
 
 Art. 26a * Praktikumsleitung
 Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf
@@ -557,33 +548,60 @@ der vorgängigen Erlaubnis des Volksschulamtes. Der Kanton übernimmt keine Ents
 C. Pensionierung
 Art. 27 *
 
-Pensionierung *
+Beendigung im Pensionsalter *
 
-Das Arbeitsverhältnis gilt mit Ablauf des Schulsemesters, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann der Schulrat das Arbeitsverhältnis um höchstens zwei Jahre verlängern.
+Das Arbeitsverhältnis gilt mit Ablauf des Schulsemesters, in dem das AHVRentenalter erreicht wird, als beendet. *
 1
 
-Unter Wahrung der Kündigungsfrist und der Formalien für eine Kündigung
-kann ab dem vollendeten 60. Altersjahr eine vorzeitige Pensionierung vorgenommen werden; die Meldung wirkt wie ein Kündigung. Der Schulrat kann
-bei einer vorzeitigen Pensionierung eine Einlage in die Versicherungskasse
-leisten. *
+Lehrerinnen können bis spätestens ein Jahr vor Erreichen des Rentenalters mit schriftlicher Erklärung gegenüber dem Schulrat eine Verlängerung
+der Anstellung bis längstens zum Ende des Schulsemesters, in welchem sie
+das 65. Altersjahr beenden, bewirken. *
 2
 
-Er kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gestaffelt abnehmenden Anstellungsumfang bewilligen. *
+Der Schulrat kann auf Antrag eine Verlängerung des Arbeitsverhältnisses
+über das 65. Altersjahr hinaus bewilligen. *
 3
 
-Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
+Die Rentenleistungen bei einer Pensionierung werden durch die Kantonale
+Versicherungskasse geregelt. *
 4
 
+Art. 27a * Vorzeitige Pensionierung
+Unter Wahrung der Kündigungsfrist und der Formalien für eine Kündigung
+kann ab dem vollendeten 60. Altersjahr eine vorzeitige Pensionierung vorgenommen werden. Die Meldung wirkt wie eine Kündigung.
+1
+
+Der Schulrat kann bei einer vorzeitigen Pensionierung eine Einlage in die
+Versicherungskasse leisten.
+2
+
+Er kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gestaffelt abnehmenden Anstellungsumfang bewilligen.
+3
+
 Art. 28 *
+10
 
 …
+
+Kanton Appenzell Innerrhoden
+
+411.011
 
 D. Schlussbestimmungen
 Art. 29 *
 
-Übergang
+Nachprüfung der Stufenerhöhung *
 
-Lehrpersonen erhalten die Treueprämien noch bis Ende 2018 nach bisherigem Recht.
+Die Einstufung von Lehrpersonen, denen der Stufenanstieg in der Vergangenheit wegen zu geringer Pflichtpensen bei einer Schulgemeinde des
+Kantons Appenzell I.Rh. nicht gewährt wurde, wird mit Wirkung ab Beginn
+des Schuljahrs 2022/2023 um die entgangenen Stufenanstiege erhöht,
+höchstens jedoch bis zur obersten Stufe der Besoldungstabelle. *
+1
+
+Art. 29a * Übergangsbestimmung Verlängerung Arbeitsverhältnis
+Lehrerinnen, die am 1. April 2022 im 64. Altersjahr stehen, können beim
+Schulrat ein Gesuch um Verlängerung des Arbeitsverhältnisses bis längstens zum Ende des Schulsemesters, in welchem sie das 65. Altersjahr beenden, stellen. Dieses wird bewilligt, wenn sich die Verlängerung betrieblich
+einrichten lässt.
 1
 
 Art. 30
@@ -593,12 +611,6 @@ Inkrafttreten
 Dieser Beschluss tritt unter Vorbehalt von Abs. 2 dieses Artikels nach Annahme durch die Standeskommission rückwirkend auf den 1. August 2005 in
 Kraft.
 1
-
-10
-
-Kanton Appenzell Innerrhoden
-
-411.011
 
 Art 19 Abs. 2 und 3 dieses Beschlusses treten am 1. Januar 2006 in
 Kraft. *
@@ -1575,7 +1587,7 @@ eingefügt
 
 01.07.2021
 
-Art. 14b(1)
+Art. 14b Abs. 2
 
 eingefügt
 
@@ -1634,6 +1646,216 @@ Anhang 2
 
 Name und Inhalt 2021-20
 geändert
+
+21.12.2021
+
+01.08.2022
+
+Art. 23 Abs. 1, a)
+
+geändert
+
+2021-52
+
+01.02.2022
+
+01.08.2022
+
+Art. 7
+
+Titel geändert
+
+2022-8
+
+01.02.2022
+
+01.08.2022
+
+Art. 7 Abs. 1
+
+geändert
+
+2022-8
+
+01.02.2022
+
+01.08.2022
+
+Art. 7 Abs. 2
+
+aufgehoben
+
+2022-8
+
+01.02.2022
+
+01.08.2022
+
+Art. 7 Abs. 3
+
+geändert
+
+2022-8
+
+01.02.2022
+
+01.08.2022
+
+Art. 29
+
+Titel geändert
+
+2022-8
+
+01.02.2022
+
+01.08.2022
+
+Art. 29 Abs. 1
+
+geändert
+
+2022-8
+
+26.04.2022
+
+01.08.2022
+
+Art. 7 Abs. 1
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.08.2022
+
+Art. 7 Abs. 4
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.08.2022
+
+Art. 7 Abs. 4a
+
+eingefügt
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 14 Abs. 1
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 14 Abs. 2
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 27
+
+Titel geändert
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 27 Abs. 1
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 27 Abs. 2
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 27 Abs. 3
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 27 Abs. 4
+
+geändert
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 27a
+
+eingefügt
+
+2022-45
+
+26.04.2022
+
+01.04.2022
+
+Art. 29a
+
+eingefügt
+
+2022-45
+
+28.06.2022
+
+01.08.2022
+
+Anhang 2
+
+aufgehoben
+
+2022-30
+
+28.06.2022
+
+01.08.2022
+
+Anhang 3
+
+eingefügt
+
+2022-30
 
 15
 
@@ -1862,6 +2084,16 @@ geändert
 
 -
 
+Art. 7
+
+01.02.2022
+
+01.08.2022
+
+Titel geändert
+
+2022-8
+
 Art. 7 Abs. 1
 
 18.09.2018
@@ -1871,6 +2103,26 @@ Art. 7 Abs. 1
 geändert
 
 2019-11
+
+Art. 7 Abs. 1
+
+01.02.2022
+
+01.08.2022
+
+geändert
+
+2022-8
+
+Art. 7 Abs. 1
+
+26.04.2022
+
+01.08.2022
+
+geändert
+
+2022-45
 
 Art. 7 Abs. 2
 
@@ -1882,6 +2134,16 @@ geändert
 
 -
 
+Art. 7 Abs. 2
+
+01.02.2022
+
+01.08.2022
+
+aufgehoben
+
+2022-8
+
 Art. 7 Abs. 3
 
 18.09.2018
@@ -1891,6 +2153,16 @@ Art. 7 Abs. 3
 geändert
 
 2019-11
+
+Art. 7 Abs. 3
+
+01.02.2022
+
+01.08.2022
+
+geändert
+
+2022-8
 
 Art. 7 Abs. 4
 
@@ -1911,6 +2183,41 @@ Art. 7 Abs. 4
 geändert
 
 2019-11
+
+16
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 7 Abs. 4
+
+26.04.2022
+
+01.08.2022
+
+geändert
+
+2022-45
+
+Art. 7 Abs. 4a
+
+26.04.2022
+
+01.08.2022
+
+eingefügt
+
+2022-45
 
 Art. 7 Abs. 5
 
@@ -1961,21 +2268,6 @@ Art. 9
 eingefügt
 
 -
-
-16
-
-411.011
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 9 Abs. 1
 
@@ -2087,6 +2379,26 @@ geändert
 
 -
 
+Art. 14 Abs. 1
+
+26.04.2022
+
+01.04.2022
+
+geändert
+
+2022-45
+
+Art. 14 Abs. 2
+
+26.04.2022
+
+01.04.2022
+
+geändert
+
+2022-45
+
 Art. 14a
 
 06.12.2016
@@ -2117,7 +2429,7 @@ eingefügt
 
 2021-3
 
-Art. 14b(1)
+Art. 14b Abs. 2
 
 16.02.2021
 
@@ -2227,6 +2539,22 @@ geändert
 
 -
 
+17
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 19 Abs. 3
 
 16.02.2016
@@ -2307,6 +2635,16 @@ geändert
 
 -
 
+Art. 23 Abs. 1, a)
+
+21.12.2021
+
+01.08.2022
+
+geändert
+
+2021-52
+
 Art. 23 Abs. 1, b)
 
 16.02.2016
@@ -2316,22 +2654,6 @@ Art. 23 Abs. 1, b)
 geändert
 
 -
-
-17
-
-411.011
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 23 Abs. 1, c)
 
@@ -2493,7 +2815,47 @@ Titel geändert
 
 2021-3
 
+Art. 27
+
+26.04.2022
+
+01.04.2022
+
+Titel geändert
+
+2022-45
+
+Art. 27 Abs. 1
+
+26.04.2022
+
+01.04.2022
+
+geändert
+
+2022-45
+
 Art. 27 Abs. 2
+
+16.02.2021
+
+01.01.2021
+
+geändert
+
+2021-3
+
+Art. 27 Abs. 2
+
+26.04.2022
+
+01.04.2022
+
+geändert
+
+2022-45
+
+Art. 27 Abs. 3
 
 16.02.2021
 
@@ -2505,13 +2867,48 @@ geändert
 
 Art. 27 Abs. 3
 
-16.02.2021
+26.04.2022
 
-01.01.2021
+01.04.2022
 
 geändert
 
-2021-3
+2022-45
+
+Art. 27 Abs. 4
+
+26.04.2022
+
+01.04.2022
+
+geändert
+
+2022-45
+
+Art. 27a
+
+26.04.2022
+
+01.04.2022
+
+eingefügt
+
+2022-45
+
+18
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 28
 
@@ -2572,6 +2969,36 @@ Art. 29
 geändert
 
 -
+
+Art. 29
+
+01.02.2022
+
+01.08.2022
+
+Titel geändert
+
+2022-8
+
+Art. 29 Abs. 1
+
+01.02.2022
+
+01.08.2022
+
+geändert
+
+2022-8
+
+Art. 29a
+
+26.04.2022
+
+01.04.2022
+
+eingefügt
+
+2022-45
 
 Art. 30 Abs. 2
 
@@ -2638,21 +3065,6 @@ eingefügt
 
 2020-21
 
-18
-
-411.011
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Anhang 2
 
 06.07.2021
@@ -2662,6 +3074,26 @@ Anhang 2
 Name und Inhalt 2021-20
 geändert
 
+Anhang 2
+
+28.06.2022
+
+01.08.2022
+
+aufgehoben
+
+2022-30
+
+Anhang 3
+
+28.06.2022
+
+01.08.2022
+
+eingefügt
+
+2022-30
+
 19
 
 Kanton Appenzell Innerrhoden
@@ -2669,11 +3101,11 @@ Kanton Appenzell Innerrhoden
 411.011-A1
 
 Anhang 1: Besoldung der Lehrpersonen für
-das Schuljahr 2021/2022
-(Stand 9. Juni 2021)
+das Schuljahr 2022/2023
+(Stand 28. Juni 2022)
 
-Besoldung der Lehrpersonen für das Schuljahr 2021/2022
-(Entscheid der Schulrätekonferenz vom 9. Juni 2021)
+Besoldung der Lehrpersonen für das Schuljahr 2022/2023
+(Entscheid der Schulrätekonferenz vom 15. Juni 2022)
 Stufe
 1
 2
@@ -2708,70 +3140,70 @@ Stufe
 
 Kindergarten / Primarstufe
 Grundgehalt bei 31 Lektionen
-77’209
-77’209
-79’947
-82’686
-85’390
-88’392
-91’122
-93’715
-96’310
-98’918
-101’513
-105’017
-105’751
-107’377
-109’023
-110’667
-112’295
-113’940
-115’564
-117’211
-117’444
-117’444
-117’444
-117’444
-117’444
-117’444
-117’444
-118’957
-120’468
-122’343
+77’903
+77’903
+80’667
+83’430
+86’159
+89’188
+91’942
+94’559
+97’177
+99’808
+102’427
+105’962
+106’703
+108’344
+110’004
+111’663
+113’305
+114’965
+116’604
+118’266
+118’501
+118’501
+118’501
+118’501
+118’501
+118’501
+118’501
+120’028
+121’553
+123’444
 
 Sekundarstufe I und
 Schulische Heilpädagogik
 Grundgehalt bei 29 Lektionen
-95’362
-95’362
-99’421
-103’465
-107’545
-111’926
-116’000
-119’133
-122’263
-125’362
-128’490
-131’604
-132’634
-133’677
-134’719
-135’747
-136’774
-137’800
-139’854
-139’854
-140’133
-140’133
-140’133
-140’133
-140’133
-140’133
-140’133
-140’944
-141’787
-143’023
+96’221
+96’221
+100’316
+104’396
+108’512
+112’933
+117’044
+120’205
+123’363
+126’490
+129’647
+132’789
+133’828
+134’880
+135’932
+136’969
+138’005
+139’041
+141’112
+141’112
+141’394
+141’394
+141’394
+141’394
+141’394
+141’394
+141’394
+142’213
+143’063
+144’310
 
 1
 
