@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "156.11"
 title: "Verordnung über Schulvergütungen an den Schulen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-01-24"
-source: "https://www.lexfind.ch/tolv/213464/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/227280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3029"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über Schulvergütungen an den Schulen des Kantons
 Basel-Landschaft
-Vom 15. März 2005 (Stand 24. Januar 2022)
-
+Vom 15. März 2005 (Stand 1. August 2022)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeines
@@ -46,7 +45,8 @@ Schülerinnen und Schüler gemäss Schulprogramm der Sekundarschule
 bzw. der berufsbildenden Schule mit dualem Beschulungsauftrag;
 *
 f.
-den pädagogischen ICT-Support (PICTS).
+den pädagogischen ICT-Support (PICTS);
+g. * Laufbahnverantwortliche bzw. Laufbahnverantwortlicher.
 § 2
 Leistungsabgeltung
 1
@@ -121,8 +121,6 @@ GS 35.0478
 
 156.11
 
-7
-
 Können bezahlte Mehrlektionen wegen Arbeitsunfähigkeit infolge Krankheit
 oder Unfalls, sowie während der Dauer eines Einsatzes im Rahmen von öffentlichen Dienstleistungen, sowie während der Dauer vom Arbeitgeber nicht angeordneter Absenzen, nicht geleistet werden, besteht nach einer Abwesenheit
 von 1 Woche kein Anspruch mehr auf Vergütung. Bei Abwesenheit aus den
@@ -132,6 +130,8 @@ Entlastungslektionen können innerhalb des Pensums bei Übernahme von
 anderen Aufgaben innerhalb des Schulbereiches gewährt werden.
 9
 Bei Entlastungen aller Art werden keine Mehrlektionen vergütet. Sie sind zeit lich zu kompensieren.
+7
+
 § 7
 Berechnungen
 1
@@ -216,6 +216,13 @@ Abs. 1 die Klassen mit dem Faktor 0,4 multipliziert.
 3
 Innerhalb der Schulart koordiniert die zuständige Dienststelle die Verteilung
 der pro Jahr budgetierten finanziellen Mittel auf die einzelnen Schulen.
+§ 9b *
+Laufbahnverwantwortliche bzw. Laufbahnverantwortlicher
+1
+Jeder Sekundarschule stehen zugunsten der Laufbahnverantwortlichen für
+Massnahmen zur Sicherung der Anschlüsse der Schülerinnen und Schüler an
+die weiterführenden Ausbildungen der Sekundarstufe II und die Vernetzung mit
+den Lehrstellenanbietern 2 Lektionen zur Verfügung.
 § 10
 Schulpool, Verteilung und Rechenschaft
 1
@@ -223,14 +230,6 @@ Die Schulleitung nimmt die Verteilung der Mittel vor. Der Konvent ist vorgängig
 2
 Die Schulleitung legt gegenüber dem Schulrat jährlich Rechenschaft über die
 Verwendung der Mittel ab.
-§ 11
-Technischer ICT-Support (TICTS) *
-1
-An den Schulen der Sekundarstufe I wird den Schulleitungen für den technischen ICT-Support (TICTS) folgende Vergütung ausgerichtet: *
-a.
-CHF 4'500.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge bis 9 Klassen und mindestens 13 Computern (exklusive Peripheriegeräte);
-b.
-CHF 9'000.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge ab 10 Klassen und mehr als 20 Computern (exklusive Peripheriegeräte).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -240,6 +239,14 @@ GS 35.0478
 
 156.11
 
+§ 11
+Technischer ICT-Support (TICTS) *
+1
+An den Schulen der Sekundarstufe I wird den Schulleitungen für den technischen ICT-Support (TICTS) folgende Vergütung ausgerichtet: *
+a.
+CHF 4'500.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge bis 9 Klassen und mindestens 13 Computern (exklusive Peripheriegeräte);
+b.
+CHF 9'000.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge ab 10 Klassen und mehr als 20 Computern (exklusive Peripheriegeräte).
 § 12
 Gesamtstundenplan
 1
@@ -283,20 +290,6 @@ Betreuung technischer Einrichtungen
 An Schulen der Sekundarstufe II können die Schulleitungen Lehrkräfte beauftragen, die Betreuung technischer Einrichtungen – sofern dies nicht durch
 schuleigenes oder externes Fachpersonal erfolgt – zu übernehmen. Vergütungen oder Entlastungen für diese Aufgaben sind schulindividuell festzulegen
 und dem Schulpool zu belasten oder dem Berufsauftrag anzurechnen.
-2
-An Schulen der Sekundarstufe I, der Primarstufe und des Kindergartens erfolgt die Vergütung oder Entlastung ausschliesslich aus dem Schulpool oder
-wird dem Berufsauftrag angerechnet.
-§ 14
-
-Auslagenersatz für Arbeitswochen, Schullager, Klassenaustausch, Sprachaufenthalt und Bildungsreisen
-1
-Als Auslagenersatz für Arbeitswochen, Klassenaustausch und Sprachaufenthalt, die ausserhalb des eigenen Schulorts durchgeführt werden, wird den
-höchstens 2 Lehrpersonen pro Klasse Auslagenersatz gemäss der Verordnung
-über den Auslagenersatz vom 15. Juni 19991) gewährt.
-2
-Für Schullager wird den Leitern und Leiterinnen (maximal 2 pro Klasse) pro
-Woche und Person CHF 200.– für Unterkunft und Verpflegung vergütet.
-1) SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -306,8 +299,21 @@ GS 35.0478
 
 156.11
 
-3
+An Schulen der Sekundarstufe I, der Primarstufe und des Kindergartens erfolgt die Vergütung oder Entlastung ausschliesslich aus dem Schulpool oder
+wird dem Berufsauftrag angerechnet.
+2
 
+§ 14
+
+Auslagenersatz für Arbeitswochen, Schullager, Klassenaustausch, Sprachaufenthalt und Bildungsreisen
+1
+Als Auslagenersatz für Arbeitswochen, Klassenaustausch und Sprachaufenthalt, die ausserhalb des eigenen Schulorts durchgeführt werden, wird den
+höchstens 2 Lehrpersonen pro Klasse Auslagenersatz gemäss der Verordnung
+über den Auslagenersatz vom 15. Juni 19992) gewährt.
+2
+Für Schullager wird den Leitern und Leiterinnen (maximal 2 pro Klasse) pro
+Woche und Person CHF 200.– für Unterkunft und Verpflegung vergütet.
+3
 Die Schulleitungskonferenzen der Sekundarstufe II legen Kostenobergrenzen
 fest. Für Bildungsreisen wird den höchstens 2 Lehrpersonen pro Klasse Auslagenersatz bis zu maximal CHF 700.– entschädigt.
 § 14a * Auslagenersatz für die Nutzung privater Informatikmittel
@@ -341,6 +347,16 @@ Für den Unterricht an einer Mehrjahrgangsklasse der Primarschule, ausgenommen K
 4–5 Schuljahrgängen 2 Mehrlektionen vergütet.
 2
 Der Anspruch besteht nur dann, wenn die Klasse aus 14 oder mehr Schülerinnen und Schülern besteht.
+2) SGS 153.15
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0478
+
+156.11
+
+7
+
 § 16
 Betreuung
 1
@@ -354,16 +370,7 @@ a.
 ein Sockelbeitrag von 1 Lektion je Sekundarschulstandort bzw. Schulanlage;
 b.
 zusätzliche Lektionen in Abhängigkeit der Anzahl Klassen des Vorjahres.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0478
-
-156.11
-
-7
 4
-
 Die berufsbildenden Schulen erhalten für die Betreuung der in der beruflichen
 Laufbahn gefährdeten Lernenden: *
 a.
@@ -387,10 +394,7 @@ bzw. dem Amt für Berufsbildung und Berufsberatung. *
 
 Expertinnen und Experten, Ressortleitende und Fachschaftsdelegierte *
 
-1
-
 ... *
-2
 ... *
 3
 ... *
@@ -402,21 +406,16 @@ in halben Stunden abzurechnen.
 6
 Die Tätigkeit der Fachexpertinnen und Fachexperten im Bereich der weiterführenden Schulen sowie der Fachschaftsdelegierten an den Gymnasien, die
 im Schuldienst tätig sind, wird entsprechend der Besoldungseinreihung vergütet. Diese Vergütung kann in Entlastung umgewandelt werden. Für die Umwandlung in Unterrichtslektionen ist § 8 massgebend. *
+1
+2
+
 § 18
-Referate
 1
 ... *
 2
 ... *
-3
-... *
-4
-Mitarbeitende des Kantons erhalten keine Vergütung. Teilzeitbeschäftigten im
-kantonalen Dienst, sofern sie nicht im Rahmen ihres Amtsauftrages handeln,
-kann eine solche ausgerichtet werden.
-5
-Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
-Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
+
+Referate
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -426,13 +425,23 @@ GS 35.0478
 
 156.11
 
+... *
+Mitarbeitende des Kantons erhalten keine Vergütung. Teilzeitbeschäftigten im
+kantonalen Dienst, sofern sie nicht im Rahmen ihres Amtsauftrages handeln,
+kann eine solche ausgerichtet werden.
+5
+Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
+Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
+3
+4
+
 4 Weitere Bestimmungen
 § 19
 Ausgleich
 1
 Für die in dieser Verordnung aufgeführten und gestützt auf diese Verordnung
 zur Anwendung kommenden Beträge gilt die im Personaldekret vom
-8. Juni 20001), Anhang II, aufgeführte Lohntabelle 2005 als 100-%-Basis.
+8. Juni 20003), Anhang II, aufgeführte Lohntabelle 2005 als 100-%-Basis.
 2
 Wird die im Personaldekret, Anhang II, aufgeführte Lohntabelle auf den 1. Januar eines Jahres erhöht, erhöhen sich auf den gleichen Zeitpunkt hin auch die
 in dieser Verordnung aufgeführten Beträge um den gleichen Prozentsatz.
@@ -441,19 +450,19 @@ Schlussbestimmungen
 1
 Aufgehoben werden:
 a.
-die Verordnung vom 14. Januar 19922) über Schulvergütungen an den
+die Verordnung vom 14. Januar 19924) über Schulvergütungen an den
 Volksschulen;
 b.
-die Verordnung vom 7. November 19953) über Schulvergütungen an den
+die Verordnung vom 7. November 19955) über Schulvergütungen an den
 weiterführenden Schulen und den Berufsschulen.
 § 21
 Inkraftreten
 1
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-1) SGS 150.1
-2) GS 31.15
-3) GS 32.322
+3) SGS 150.1
+4) GS 31.15
+5) GS 32.322
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -804,6 +813,46 @@ eingefügt
 
 GS 2021.109
 
+07.12.2021
+
+01.08.2022
+
+§ 1 Abs. 2, lit. f.
+
+geändert
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 1 Abs. 2, lit. g.
+
+eingefügt
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 9b
+
+eingefügt
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+Anhang 7
+
+eingefügt
+
+GS 2021.111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -893,6 +942,26 @@ eingefügt
 
 GS 2021.109
 
+§ 1 Abs. 2, lit. f.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.111
+
+§ 1 Abs. 2, lit. g.
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.111
+
 § 7 Abs. 1, lit. b.
 
 01.11.2011
@@ -962,6 +1031,16 @@ GS 2017.009
 eingefügt
 
 GS 2021.109
+
+§ 9b
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.111
 
 § 11
 
@@ -1153,6 +1232,16 @@ eingefügt
 
 GS 2021.109
 
+Anhang 7
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -1337,3 +1426,48 @@ Zu dieser Spezialfunktion besteht eine separate Beschreibung.
 -
 
 2/2
+
+SGS 156.11 – Anhang 7
+
+Berufsauftrag für Lehrpersonen Basel-Landschaft
+Spezialfunktionen
+
+Laufbahnverantwortliche / Laufbahnverantwortlicher
+Vorgesetzte Stelle: Schulleitung
+Im Rahmen der Berufswahlvorbereitung sind verschiedene Aktivitäten vorgesehen, welche
+den Jugendlichen helfen, sich für einen geeigneten beruflichen oder schulischen Weg nach
+der obligatorischen Schulzeit zu entscheiden (Übergang l). Zusammen mit den Erziehungsberechtigten übernehmen die Jugendlichen die Hauptverantwortung bei der Ausbildungswahl.
+Die Lehrpersonen der Sekundarstufe I begleiten den Berufsfindungsprozess innerhalb der
+Klassengemeinschaft. Die/der Laufbahnverantwortliche/r sind für die Begleitung und Koordination der Abläufe der ganzen Schule verantwortlich.
+Zielsetzung
+1. Die Aktivitäten zur Berufswahl sind koordiniert.
+2. Externe Stellen haben eine Ansprechperson im Schulhaus.
+3. Betriebe und Schule bilden ein Netzwerk.
+4. Klassenübergreifende Berufswahlveranstaltungen sind geplant, organisiert und werden
+durchgeführt.
+Aufgaben
+Die Verantwortlichen für die Laufbahn stimmen ihre Funktion mit der Schulleitung ab. Gemeinsam erarbeiten sie ein Pflichtenheft.
+Mögliche Aufgaben:
+- Sie weisen auf die Stationen im Berufswahlfahrplan hin und koordinieren die Abläufe.
+- Sie sind die direkten Ansprechpersonen für die Akteure im Rahmen des Berufsfindungsprozesses (Berufsberatung, ausbildende Betriebe, Berufsfachschulen und weiterführende Schulen).
+- Sie stellen den Prozess im Übertrittsverfahren sicher.
+- Sie beraten und unterstützen die Kolleginnen und Kollegen in Berufswahlfragen.
+- Sie nehmen die Rolle eines Mentors, einer Mentorin in Fragen des Berufswahlunterrichts.
+- wahr (z.B. für Junglehrpersonen).
+- Sie pflegen den Kontakt zur Wirtschaft im Zusammenhang mit der Berufsfindung.
+- Subsidiär beraten sie auf Zuweisung der Klassenlehrperson Schülerinnen und Schüler
+in Laufbahnfragen.
+- Sie planen klassenübergreifende Aktivitäten im Rahmen der Berufswahl.
+Profil
+- Die Verantwortlichen verfügen über vertieftes Fachwissen in Fragen des BO-Unterrichts, des Berufsbildungswesens sowie des Arbeitsmarktes.
+- Sie kennen die Unterstützungsangebote der beruflichen Integration.
+- Sie sind interessiert an wirtschaftlichen Fragen und Fragen der Bildungs- und Arbeitswelt.
+- Sie haben die Fähigkeit, ein Netzwerk aufzubauen und zu pflegen.
+- Sie können bei Fragen konstruktiv unterstützen.
+
+SGS 156.11 – Anhang 7
+
+Rahmenbedingungen
+- Die Laufbahnverantwortlichen werden von der Berufs-, Studien und Laufbahnberatung
+zu Informationsveranstaltungen eingeladen und regelmässig über aktuelle Themen informiert.
+- Die Laufbahnverantwortlichen richten ihre Weiterbildung nach berufsspezifischen Fragen aus.
