@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-02-14"
-source: "https://www.lexfind.ch/tolv/213819/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/230018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Basel-Landschaft
-Vom 17. Mai 1984 (Stand 14. Februar 2022)
-
+Vom 17. Mai 1984 (Stand 1. August 2022)
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition
 und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am
@@ -108,8 +107,6 @@ GS 29.276
 
 100
 
-2
-
 Gewährleistet sind insbesondere:
 a.
 das Recht auf Leben, körperliche und geistige Unversehrtheit und Bewegungsfreiheit,
@@ -136,6 +133,8 @@ wirtschaftliche Betätigung.
 3
 Das Eigentum und vermögenswerte Rechte sind geschützt. Kanton und
 Gemeinden fördern die Bildung von Privateigentum zur Selbstnutzung.
+2
+
 § 7
 Rechtsgleichheit
 1
@@ -159,7 +158,6 @@ Kanton und Gemeinden fördern die Rechtskenntnis und sorgen für die Erteilung u
 Die Parteien haben in allen Fällen Anspruch auf rechtliches Gehör, auf eine
 faire Behandlung und auf einen begründeten, mit einer Rechtsmittelbelehrung
 versehenen Entscheid innert angemessener Frist.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -168,8 +166,6 @@ GS 29.276
 
 100
 
-4
-
 Jeder, dem die Bewegungsfreiheit entzogen wird, hat Anspruch:
 a.
 auf unverzügliche und verständliche Unterrichtung über die Gründe dieser Massnahme und über seine Rechte,
@@ -177,13 +173,14 @@ b. * auf rechtliches Gehör vor einer gesetzlich bestimmten Instanz innert der
 vom Gesetz bezeichneten Frist seit der Festnahme,
 c.
 auf Überprüfung des Freiheitsentzuges durch ein Gericht.
+4
+
 § 10
 Eingaben an Behörden
 1
-Jeder kann ohne Nachteil Petitionen und andere Eingaben an die Behörden
-richten. Diese antworten innert angemessener Frist.
+Jede Person kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten. Diese antworten innert angemessener Frist. *
 2
-Jeder kann an den Ombudsman gelangen.
+Jede Person kann an die Ombudsperson gelangen. *
 § 11
 Rückwirkungsverbot
 1
@@ -329,10 +326,10 @@ GS 29.276
 
 100
 
-2
-
 Jeder Stimmberechtigte hat Anspruch darauf, dass bei Wahlen und Abstimmungen der freie Wille der Gesamtheit der Stimmberechtigten zuverlässig und
 unverfälscht zum Ausdruck gelangen kann.
+2
+
 § 23
 Ausübung
 1
@@ -687,7 +684,6 @@ Die Erlassgeber ordnen den Gemeinden die Aufgaben nach dem Grundsatz
 der Vorrangigkeit der Gemeinde zu (Subsidiarität). Sie tragen nach Möglichkeit
 dem Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen
 (fiskalische Äquivalenz).
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -696,13 +692,13 @@ GS 29.276
 
 100
 
-2
-
 Sie gewähren den Gemeinden grösstmögliche Regelungs- und Vollzugsfreiheit (Gemeindeautonomie) und können für sie unterschiedliche Regelungen
 vorsehen (Variabilität).
 3
 Sie können vorsehen, dass den Gemeinden oder Gemeindeverbünden auf
 deren Begehren kantonale Vollzugsaufgaben übertragen werden.
+2
+
 § 48
 Zusammenarbeit
 1
@@ -764,7 +760,7 @@ Es kann für die Wahl oder Anstellung weitere Voraussetzungen verlangen.
 § 51
 Unvereinbarkeit
 1
-Die Mitglieder des Landrates und des Regierungsrates, der Ombudsman, die
+Die Mitglieder des Landrats und des Regierungsrats, die Ombudsperson, die
 Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber
 des Kantonsgerichts können nur einer dieser Behörden angehören. *
 2
@@ -921,11 +917,11 @@ GS 29.276
 
 100
 
-2
-
 Die erteilte Genehmigung bindet den Landrat und alle angesprochenen Behörden. Abweichungen vom Plan bedürfen einer Planänderung.
 3
 Der Landrat nimmt Kenntnis vom Regierungsprogramm. *
+2
+
 § 66
 Finanzbeschlüsse
 1
@@ -947,10 +943,8 @@ entscheidet Kompetenzkonflikte, soweit nicht ein Gericht dafür zuständig
 ist,
 d.
 regelt die vom Kanton ausgerichteten Besoldungen, Pensionen und Ruhegehälter,
-e.
-wählt den Regierungspräsidenten und den Vizepräsidenten für ein Jahr
-sowie die Präsidenten, Vizepräsidenten und die übrigen Mitglieder der
-kantonalen Gerichte, den Landschreiber, den Ombudsman und die eidgenössischen Geschworenen für eine Amtsperiode,
+e. * wählt das Regierungspräsidium und das Vizepräsidium für ein Jahr sowie
+die Präsidien, Vizepräsidien und übrigen Mitglieder der kantonalen Gerichte, die Landschreiberin oder den Landschreiber sowie die Ombudsperson für eine Amtsperiode,
 f.
 verleiht das Kantonsbürgerrecht an Ausländer,
 g.
@@ -978,10 +972,10 @@ GS 29.276
 
 100
 
-3
-
 Die Mitglieder des Landrates können Fraktionen bilden. An Fraktionen sowie
 an Gruppierungen, die nicht Fraktionsstärke erreichen, können Beiträge ausgerichtet werden.
+3
+
 § 70
 Organisation und Verfahren
 1
@@ -1025,7 +1019,6 @@ Gesetzen und Dekreten vor.
 Er erlässt Verordnungen auf der Grundlage und im Rahmen der Gesetze und
 Staatsverträge, soweit nicht durch Gesetz ausnahmsweise der Landrat zum
 Erlass ausführender Bestimmungen ermächtigt ist.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1034,12 +1027,12 @@ GS 29.276
 
 100
 
-3
-
 Er kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar
 drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen
 Notständen zu begegnen. Solche Verordnungen sind sofort durch den Landrat
 genehmigen zu lassen. Sie fallen spätestens ein Jahr nach Inkrafttreten dahin.
+3
+
 § 75
 Finanzbeschlüsse
 1
@@ -1238,20 +1231,22 @@ Ein Gericht kann in mehrere Kammern gegliedert und für mehrere Gerichtsbarkeite
 Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet dem Landrat jährlich Bericht. *
 4
 Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte. *
-5.5 Ombudsman
+5.5 Ombudsperson *
 § 88
-Stellung und Unabhängigkeit
+Stellung, Unabhängigkeit und Unvereinbarkeit *
 1
-Der Ombudsman wacht über die Rechtmässigkeit, Korrektheit und Zweckmässigkeit der Verwaltung in Kanton und Gemeinden sowie der Justizverfahren.
+Die Ombudsperson wacht über die Rechtmässigkeit und Zweckmässigkeit
+der Verwaltungshandlungen in Kanton und Gemeinden sowie der Justizverfahren. *
 2
-Er ist nicht an Weisungen anderer Behörden gebunden.
+Die Ombudsperson nimmt ihre Aufgaben unabhängig wahr. Sie ist nicht an
+Weisungen anderer Behörden gebunden. *
 3
-Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder
-Gewerbes oder einer leitenden Stellung in einer politischen Partei.
+Unvereinbarkeiten regelt das Gesetz. *
 § 89
 Aufgaben
 1
-Der Ombudsman gibt seine Ansicht über die von ihm untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
+Die Ombudsperson gibt ihre Ansicht über die untersuchten Angelegenheiten
+in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1260,15 +1255,13 @@ GS 29.276
 
 100
 
-2
-
-Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch
-aufheben.
+Die Ombudsperson kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann sie weder ändern noch aufheben. *
 3
-Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden
-Behörden oder Mitarbeiterinnen und Mitarbeiter. *
+Die Ombudsperson ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Sie unterliegt der gleichen Geheimhaltungspflicht wie die
+entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter. *
 4
-Er erstattet dem Landrat mindestens jährlich Bericht.
+Die Ombudsperson erstattet dem Landrat mindestens jährlich Bericht. *
+2
 
 6 Öffentliche Aufgaben
 6.1 Grundsätze
@@ -1300,7 +1293,6 @@ Grundsätze des Schulwesens
 1
 Die Schule sorgt in Verbindung mit den Eltern für eine den Anlagen und den
 Fähigkeiten der Schüler entsprechende Erziehung und Bildung. Das Unterrichtsangebot ist für Schülerinnen und Schüler gleich.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1309,14 +1301,14 @@ GS 29.276
 
 100
 
-2
-
 Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern
 sind von gegenseitiger Achtung der Rechte und der Persönlichkeit getragen.
 3
 Das Gesetz regelt die Mitwirkungsrechte von Eltern, Lehrern und Schülern.
 4
 Das gesamte Schulwesen untersteht der Aufsicht des Kantons.
+2
+
 § 95
 Schulbesuch
 1
@@ -1367,9 +1359,9 @@ GS 29.276
 
 100
 
+Dieser kann nichtstaatliche Schulen inner- und ausserhalb des Kantons unterstützen.
 2
 
-Dieser kann nichtstaatliche Schulen inner- und ausserhalb des Kantons unterstützen.
 § 100
 Ausgleichende Massnahmen
 1
@@ -1524,7 +1516,6 @@ zwischen den Naturkräften und ihrer Erneuerungsfähigkeit einerseits sowie ihre
 2
 Sie schützen den Menschen und seine natürliche Umwelt vor schädlichen
 und lästigen Einwirkungen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1533,12 +1524,12 @@ GS 29.276
 
 100
 
-3
-
 Namentlich sind Erde, Luft und Wasser rein zu halten, die Schönheit und
 Eigenart der Landschaft zu bewahren, die Tier- und Pflanzenwelt mit ausrei chenden Lebensräumen zu schützen und der Lärm einzudämmen.
 4
 Der Kanton fördert die Anwendung umweltgerechter Technologien.
+3
+
 § 113
 Abwässer und Abfälle
 1
@@ -1559,7 +1550,7 @@ Kanton und Gemeinden fördern eine sichere, volkswirtschaftlich optimale und
 umweltgerechte Versorgung mit Energie sowie deren sparsame und wirtschaftliche Verwendung.
 2
 Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen
-Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.1)
+Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.2)
 3
 Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen und nötigenfalls solche Anlagen selbst erstellen und betreiben.
 6.7 Raumordnung und Verkehr
@@ -1569,7 +1560,7 @@ Raumplanung
 Kanton und Gemeinden stellen die geordnete Besiedlung des Landes, die
 zweckmässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
 
-1) Satz 2 unter dem Vorbehalt von Art. 24quinquies der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
+2) Satz 2 unter dem Vorbehalt von Art. 24quinquies der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1578,8 +1569,6 @@ GS 29.276
 30
 
 100
-
-2
 
 Der Kanton erlässt Richtpläne, welche die Planungsziele des Kantons oder
 einer Region darstellen und die Planungsmassnahmen von Kanton und
@@ -1591,6 +1580,8 @@ Die Gemeinden erlassen die Nutzungspläne im Rahmen der Richtplanung.
 Erhebliche Vor- und Nachteile, die durch Planung entstehen, werden im Rah men des Gesetzes angemessen ausgeglichen.
 5
 Die für land- und forstwirtschaftliche Nutzung gesamthaft ausgeschiedene Zonenfläche soll erhalten werden.
+2
+
 § 117
 Mitwirkung bei der Planung
 1
@@ -1685,10 +1676,10 @@ GS 29.276
 
 100
 
-3
-
 Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen ihrer
 Gebietshoheit aus.
+3
+
 § 125
 Wirtschaftspolizeiliche Vorschriften
 1
@@ -1709,7 +1700,7 @@ Kanton und Gemeinden können diese Befugnis selbst wahrnehmen oder Dritten über
 Kantonalbank
 1
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
-§ 127a * Rheinhäfen1)
+§ 127a * Rheinhäfen3)
 1
 Der Kanton unterhält Rheinhäfen. Das Gesetz bestimmt das Hafengebiet und
 dessen Nutzung.
@@ -1727,7 +1718,7 @@ Finanzhaushalt und Finanzplanung
 Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. *
 1bis
 Die Erfolgsrechnung ist mittelfristig auszugleichen. *
-1) In der Volksabstimmung vom 6. Dezember 1992 angenommen; mit Bundesbeschluss vom 14. Dezember 1993
+3) In der Volksabstimmung vom 6. Dezember 1992 angenommen; mit Bundesbeschluss vom 14. Dezember 1993
 gewährleistet (GS 31.539).
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1737,7 +1728,6 @@ GS 29.276
 100
 
 33
-1ter
 
 Unterschreitet das Eigenkapital den im Gesetz genannten Betrag, ist der
 Fehlbetrag mittelfristig zu beseitigen. *
@@ -1747,6 +1737,8 @@ Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte
 Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung
 und in der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie
 auf ihre finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
+1ter
+
 § 130
 Einnahmen
 1
@@ -1796,7 +1788,6 @@ a.
 Einkommens- und Vermögenssteuern von den natürlichen Personen,
 b.
 Ertrags- und Kapitalsteuern von den juristischen Personen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1805,12 +1796,12 @@ GS 29.276
 
 100
 
-2
-
 Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss innerhalb eines gesetzlich begrenzten Rahmens fest.
 3
 Weitere Steuern der Gemeinden bedürfen einer Grundlage in der kantonalen
 Gesetzgebung.
+2
+
 § 133
 Grundsätze der Steuererhebung
 1
@@ -1960,8 +1951,6 @@ GS 29.276
 
 100
 
-2
-
 Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom
 Volk nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
 3
@@ -1970,6 +1959,8 @@ oder zeitlich gestaffelt, vorgelegt werden.
 4
 Wird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision
 als gescheitert.
+2
+
 § 145
 Teilrevision
 1
@@ -1983,12 +1974,12 @@ zur Abstimmung unterbreiten.
 § 146
 Inkrafttreten
 1
-Diese Verfassung tritt nach der Annahme durch das Volk 1) und der Gewährleistung durch die Bundesversammlung 2) am darauffolgenden 1. Januar in
-Kraft3).
+Diese Verfassung tritt nach der Annahme durch das Volk 4) und der Gewährleistung durch die Bundesversammlung 5) am darauffolgenden 1. Januar in
+Kraft6).
 § 147
 Aufhebung bisherigen Rechts
 1
-Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892 4) ist
+Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892 7) ist
 aufgehoben.
 2
 Bestimmungen, welche der vorliegenden Verfassung inhaltlich widersprechen, treten ausser Kraft.
@@ -2001,11 +1992,11 @@ Verfahren zustandegekommen sind, bleiben weiter in Kraft.
 Das Verfahren zur Änderung solcher Bestimmungen richtet sich nach dieser
 Verfassung. Insbesondere können Bestimmungen, die neu der Gesetzesform
 bedürfen, nur auf dem Wege der Gesetzgebung geändert werden.
-1) In der Volksabstimmung vom 4. November 1984 angenommen.
-2) Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24quinquies der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf
+4) In der Volksabstimmung vom 4. November 1984 angenommen.
+5) Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24quinquies der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf
 beruhenden Bundesgesetzgebung (BBI 1986 II 681).
-3) In Kraft seit 1. Januar 1987.
-4) GS 14.177
+6) In Kraft seit 1. Januar 1987.
+7) GS 14.177
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2045,7 +2036,7 @@ Behörden, die durch die Verfassung neu geschaffen werden, sind ohne Verzug zu w
 § 153
 Verfassungsgerichtsbarkeit
 1
-Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen 1).
+Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen 8).
 § 154
 Verfassungsrechtliche Grundlage
 1
@@ -2055,7 +2046,7 @@ Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsm
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung
 mit dem Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als
 endgültig bewilligt.
-1) GS 21.470, SGS 271
+8) GS 21.470, SGS 271
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2078,10 +2069,10 @@ Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 § 157 * Amtsperiode des Verfahrensgerichts in Strafsachen
 1
 Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des
-Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung2) abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das
+Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung9) abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das
 Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
-2) SR 312.0
+9) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3373,6 +3364,146 @@ Inhalt geändert
 
 GS 2022.029
 
+15.05.2022
+
+01.08.2022
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 51 Abs. 1
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 67 Abs. 1, lit. e.
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+Titel 5.5
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 88
+
+Titel geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 88 Abs. 1
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 88 Abs. 2
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 88 Abs. 3
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 89 Abs. 1
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 89 Abs. 2
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 89 Abs. 3
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+§ 89 Abs. 4
+
+geändert
+
+GS 2022.063
+
+15.05.2022
+
+01.08.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -3471,6 +3602,26 @@ GS 2016.053
 geändert
 
 GS 37.112
+
+§ 10 Abs. 1
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
+§ 10 Abs. 2
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
 
 § 25 Abs. 1, lit. c.
 
@@ -3752,6 +3903,23 @@ geändert
 
 GS 38.111
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+45
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 46 Abs. 1bis
 
 22.09.2011
@@ -3771,23 +3939,6 @@ GS 38.111
 eingefügt
 
 GS 2017.091
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-45
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 48 Abs. 1
 
@@ -3878,6 +4029,16 @@ GS 32.1032
 geändert
 
 GS 34.158
+
+§ 51 Abs. 1
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
 
 § 51 Abs. 2
 
@@ -4029,6 +4190,16 @@ geändert
 
 GS 2017.092
 
+§ 67 Abs. 1, lit. e.
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
 § 68 Abs. 1
 
 10.04.2014
@@ -4159,6 +4330,23 @@ geändert
 
 GS 37.1056
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+46
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 81 Abs. 1, lit. b.
 
 25.09.1997
@@ -4198,23 +4386,6 @@ GS 34.158
 geändert
 
 GS 38.109
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-46
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 83 Abs. 1, lit. c.
 
@@ -4346,6 +4517,76 @@ eingefügt
 
 GS 34.158
 
+Titel 5.5
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
+§ 88
+
+15.05.2022
+
+01.08.2022
+
+Titel geändert
+
+GS 2022.063
+
+§ 88 Abs. 1
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
+§ 88 Abs. 2
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
+§ 88 Abs. 3
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
+§ 89 Abs. 1
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
+§ 89 Abs. 2
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
 § 89 Abs. 3
 
 25.09.1997
@@ -4355,6 +4596,26 @@ GS 34.158
 geändert
 
 GS 32.1032
+
+§ 89 Abs. 3
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
+
+§ 89 Abs. 4
+
+15.05.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.063
 
 § 106 Abs. 1
 
@@ -4496,6 +4757,23 @@ eingefügt
 
 GS 2017.092
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+47
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 131 Abs. 1, lit. h.
 
 18.05.2000
@@ -4626,23 +4904,6 @@ Inhalt geändert
 
 GS 2018.063
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-47
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 25.11.2018
@@ -4662,6 +4923,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.029
+
+Anhang 1
+
+15.05.2022
+
+01.08.2022
+
+Inhalt geändert
+
+GS 2022.063
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4699,6 +4970,11 @@ Datum
 GS-Nr.
 
 In Kraft seit Bemerkungen
+
+15.05.2022
+
+2022.063 01.08.2022 2021/702, Anpassung der Bestimmungen über
+die Ombudsperson
 
 13.02.2022
 
@@ -4749,15 +5025,15 @@ Finanzhaushaltsgesetzes
 2016.053
 
 01.10.2016 2014/265, Regio-Kooperationsinitiative, Abstimmung: 14.06.2015
+1/4
+
+Vademecum SGS 100
 
 10.04.2014
 
 2014.098
 
 01.07.2015 2012/018, Teilrevision Landratsgesetz  Konstituierung LRP, Abstimmung: 28.09.2014
-1/4
-
-Vademecum SGS 100
 
 13.02.2014
 
@@ -4833,17 +5109,17 @@ Paare,
 Abstimmung:
 11.03.2007
 
-05.06.2005
-
-35.892
-
-06.06.2005 2004/178, KMU-Förderungsinitiative
-
 Abstimmung:
 
 2/4
 
 Vademecum SGS 100
+
+05.06.2005
+
+35.892
+
+06.06.2005 2004/178, KMU-Förderungsinitiative
 
 22.05.2003
 
