@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.455.1"
 title: "Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/131307/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23353"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ fang von 180 ECTS Credits an:
 – Bachelor of Arts in Sozialwissenschaften,
 – Bachelor of Science in Psychologie.
 
-1. 7. 19 - 105
+1. 7. 22 - 117
 
 1
 
@@ -111,7 +111,7 @@ von mindestens 30 ECTS Credits pro Semester vor.
 3 Ein Modulkatalog wird in geeigneter Weise publiziert.
 § 8. Für die Zulassung zu den Studiengängen ist die Verordnung Zulassung
 über die Zulassung zum Studium an der Universität Zürich (VZS) vom
-27. August 20184 massgebend.
+27. August 20183 massgebend.
 § 9. 1 Bei Vorliegen einer ärztlich bescheinigten Behinderung Studium mit
 oder chronischen Krankheit prüft die Fachstelle Studium und Behin- Behinderung
 derung, ob sich diese auf studienrelevante Aktivitäten auswirkt, und
@@ -134,7 +134,7 @@ Arbeiten
 2 Die Studierenden treten der UZH mit Einreichung einer Arbeit
 das Urheberrecht ab, soweit es für Verwaltungshandlungen wie Plagiatserkennung oder Archivierung notwendig ist.
 
-1. 7. 19 - 105
+1. 7. 22 - 117
 
 3
 
@@ -153,31 +153,7 @@ Plagiatskontrolle
 auf Plagiate unter Einsatz entsprechender Software bearbeitet werden.
 Zu diesem Zweck können geeignete Dienstleister im In- oder Ausland
 beauftragt werden.
-
-Studienzeit und
--gebühren
-
-§ 13.3 1 In den ersten 12 Semestern des Bachelor- wie auch des
-Masterstudiums sind die Studiengebühren gemäss der Verordnung über
-die Studiengebühren an der Universität Zürich5 zu entrichten. Die Zählung beginnt mit dem ersten Semester nach der Immatrikulation an der
-UZH.
-2 Überschreitet die oder der Studierende die Studienzeit gemäss
-Abs. 1 und liegt keine bewilligte Verlängerung nach § 14 vor, verdoppelt sich die Studiengebühr.
-3 Die oder der Studierende erhält am Ende des 11. Semesters nach
-Immatrikulation mit dem Leistungsausweis die Aufforderung, unverzüglich mit der Studienberatung Kontakt aufzunehmen, um einen individuellen Studienplan auszuarbeiten.
-
-Antrag auf
-Verlängerung
-
-§ 14.3 1 Bei Vorliegen von wichtigen Gründen kann die oder der
-Studierende beim Studiendekanat eine Verlängerung der Studienzeit,
-für welche die einfache Studiengebühr zu entrichten ist, um zwei Semester beantragen. Der Antrag ist zu begründen und innerhalb von 30 Tagen
-nach Erhalt des Leistungsausweises einzureichen.
-2 Die Studiendekanin oder der Studiendekan entscheidet in der
-Regel innert 30 Tagen über den Antrag. Sie oder er kann weitere Nachweise anfordern oder Berichte einholen.
-3 Wird kein Antrag eingereicht oder lehnt die Studiendekanin oder
-der Studiendekan den Antrag ab, verdoppelt sich die Studiengebühr.
-4 Anträge auf Verlängerung können mehrfach gestellt werden.
+§§ 13 und 14.4
 
 Informationspflicht
 
@@ -185,28 +161,35 @@ Informationspflicht
 2 Die Studierenden sind verpflichtet, sich über sämtliche studienrelevante Belange, insbesondere über die für sie geltenden Erlasse und
 Fristen, selbstständig zu informieren.
 
+2. Abschnitt: Module und ECTS Credits
+Module
+
+§ 16. 1 Ein Modul ist eine inhaltlich und zeitlich abgeschlossene
+Lerneinheit, die sich aus einer oder mehreren Lehrveranstaltungen zusammensetzt und sich über maximal zwei Semester erstrecken kann.
+2 Das Absolvieren eines Moduls kann von Voraussetzungen abhängig gemacht werden.
+3 Die Zahl der Teilnehmenden eines Moduls kann beschränkt und/
+oder auf eine Zielgruppe eingeschränkt werden.
+
+Modulangaben
+im Vorlesungsverzeichnis
+
+§ 17. Die Module und alle damit zusammenhängenden studienrelevanten Angaben werden ins Vorlesungsverzeichnis aufgenommen.
+
+Modultypen
+
+§ 18. Es wird unterschieden zwischen folgenden Modultypen:
+a. Pflichtmodule: Module, die für alle Studierenden eines Studienprogramms gemäss Studienordnung obligatorisch zu absolvieren sind,
+b. Wahlpflichtmodule: Module, die aus einem vorgegebenen Bereich
+im vorgegebenen Umfang gemäss Studienordnung auszuwählen
+sind,
+c. Wahlmodule: Module, die gemäss Studienordnung aus einem umschriebenen Bereich frei wählbar sind.
+
 4
 
 Rahmenverordnung der Philosophischen Fakultät
 
 415.455.1
 
-2. Abschnitt: Module und ECTS Credits
-§ 16. 1 Ein Modul ist eine inhaltlich und zeitlich abgeschlossene Module
-Lerneinheit, die sich aus einer oder mehreren Lehrveranstaltungen zusammensetzt und sich über maximal zwei Semester erstrecken kann.
-2 Das Absolvieren eines Moduls kann von Voraussetzungen abhängig gemacht werden.
-3 Die Zahl der Teilnehmenden eines Moduls kann beschränkt und/
-oder auf eine Zielgruppe eingeschränkt werden.
-§ 17. Die Module und alle damit zusammenhängenden studien- Modulangaben
-relevanten Angaben werden ins Vorlesungsverzeichnis aufgenommen. im Vorlesungsverzeichnis
-
-§ 18. Es wird unterschieden zwischen folgenden Modultypen:
-Modultypen
-a. Pflichtmodule: Module, die für alle Studierenden eines Studienprogramms gemäss Studienordnung obligatorisch zu absolvieren sind,
-b. Wahlpflichtmodule: Module, die aus einem vorgegebenen Bereich
-im vorgegebenen Umfang gemäss Studienordnung auszuwählen
-sind,
-c. Wahlmodule: Module, die gemäss Studienordnung aus einem umschriebenen Bereich frei wählbar sind.
 § 19. Die Programmdirektorin oder der Programmdirektor be- Modulstimmt für sämtliche Module Modulverantwortliche, die für den Inhalt verantwortliche
 und die Organisation der Module einschliesslich Leistungsnachweis verantwortlich sind.
 § 20. 1 Um ein Modul absolvieren zu können, ist eine fristgerechte An- und
@@ -219,15 +202,6 @@ päischen Kreditpunktesystem (European Credit Transfer and Accumulation System, 
 erwarteten mittleren studentischen Arbeitsaufwand von 30 Stunden.
 2 Jedem Modul wird eine Anzahl von ECTS Credits (in ganzen
 Zahlen) zugewiesen, die dem für das erfolgreiche Absolvieren des Moduls erwarteten mittleren Arbeitsaufwand entspricht.
-
-1. 7. 19 - 105
-
-5
-
-415.455.1
-
-Rahmenverordnung der Philosophischen Fakultät
-
 3 Für die Vergabe von ECTS Credits muss die oder der Studierende
 einen expliziten Leistungsnachweis bestehen. Die Vergabe von ECTS
 Credits auf Basis blosser Anwesenheit ist ausgeschlossen.
@@ -235,8 +209,6 @@ Credits auf Basis blosser Anwesenheit ist ausgeschlossen.
 
 3. Abschnitt: Leistungsnachweise, endgültige Abweisung und Sperre
 A. Leistungsnachweise
-Arten der Leistungsnachweise
-
 –
 –
 –
@@ -246,6 +218,7 @@ Arten der Leistungsnachweise
 –
 
 § 22. Leistungsnachweise sind insbesondere:
+Arten der Leistungsnachweise
 mündliche, schriftliche und/oder praktische Prüfungen,
 schriftliche Arbeiten,
 Referate,
@@ -253,6 +226,14 @@ dokumentierte praktische Arbeit,
 Nachweis von im Selbststudium erbrachten Studienleistungen,
 Portfolio,
 Nachweis von im Rahmen einer E-Learning-Veranstaltung erbrachten Studienleistungen.
+
+1. 7. 22 - 117
+
+5
+
+415.455.1
+
+Rahmenverordnung der Philosophischen Fakultät
 
 Organisation
 und Modalitäten der Leistungsnachweise
@@ -274,17 +255,13 @@ oder dem Modulverantwortlichen mitzuteilen.
 die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist
 grundsätzlich ausgeschlossen.
 
-6
+Verfahren bei
+Verhinderung,
+Abbruch, unentschuldigtem
+Fernbleiben
 
-Rahmenverordnung der Philosophischen Fakultät
-
-415.455.1
-
-§ 25. 1 In jedem Fall ist ein schriftlich begründetes Abmeldungs- Verfahren bei
-gesuch spätestens fünf Arbeitstage nach dem Termin des Leistungs- Verhinderung,
-unentnachweises zusammen mit den entsprechenden Bestätigungen (z.B. Abbruch,
-schuldigtem
-Arztzeugnis) bei der oder dem Modulverantwortlichen einzureichen. Fernbleiben
+§ 25. 1 In jedem Fall ist ein schriftlich begründetes Abmeldungsgesuch spätestens fünf Arbeitstage nach dem Termin des Leistungsnachweises zusammen mit den entsprechenden Bestätigungen (z.B.
+Arztzeugnis) bei der oder dem Modulverantwortlichen einzureichen.
 2 Bei Leistungsnachweisen, die sich über einen längeren Zeitraum
 erstrecken (insbesondere schriftliche Arbeiten), kann vor Ablauf der
 Abgabefrist ein Gesuch um Fristverlängerung gestellt werden.
@@ -292,14 +269,24 @@ Abgabefrist ein Gesuch um Fristverlängerung gestellt werden.
 4 In Zweifelsfällen kann die Studiendekanin oder der Studiendekan eine Vertrauensärztin oder einen Vertrauensarzt einbeziehen.
 5 Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis ohne Abmeldung fern oder reicht sie oder er ein Gesuch verspätet
 ein, gilt der Leistungsnachweis als nicht bestanden.
-§ 26. 1 Leistungsnachweise werden entweder benotet oder mit «be- Leistungsbewertung
-standen» / «nicht bestanden» bewertet.
+
+Leistungsbewertung
+
+§ 26. 1 Leistungsnachweise werden entweder benotet oder mit «bestanden» / «nicht bestanden» bewertet.
 2 Die Benotung der Leistungsnachweise erfolgt auf einer Skala von
 1 bis 6, wobei 6 die beste und 1 die schlechteste Note bezeichnet.
 Grundsätzlich erfolgt die Benotung in Halbnotenschritten, Viertelnoten
 sind zulässig.
+
+6
+
+Rahmenverordnung der Philosophischen Fakultät
+
+415.455.1
+
 3 Der Leistungsnachweis gilt als bestanden, wenn mindestens die
 Note 4 erreicht wurde.
+
 § 27. 1 Je nach Modul kann entweder das ganze Modul oder nur Wiederholung
 der Leistungsnachweis wiederholt werden. Die Studienordnung be- von Modulen
 stimmt die Wiederholungsmodalitäten und legt insbesondere fest, in allgemein
@@ -314,31 +301,15 @@ eines anderen Studienprogramms.
 § 28. 1 Ein nicht bestandenes Pflichtmodul kann einmal wieder- Wiederholung
 von Pflichtholt werden. Eine Substitution ist nicht möglich.
 modulen
-
-1. 7. 19 - 105
-
-7
-
-415.455.1
-
-Rahmenverordnung der Philosophischen Fakultät
-
 2 Wurden alle Wiederholungsmöglichkeiten erfolglos ausgeschöpft,
 so gilt das Pflichtmodul als definitiv nicht bestanden. Es erfolgt eine
 endgültige Abweisung nach § 33 und Sperre nach § 34.
-
-Wiederholung
-von Modulen
-im Wahlpflichtund Wahlbereich
-
-§ 29. 1 Ein nicht bestandenes Wahlpflicht- oder Wahlmodul kann
-einmal wiederholt werden, sofern das Modul erneut angeboten wird.
-2 Substitutionen sind im Rahmen des in der Studienordnung definierten Bereichs möglich.
-
-Unlauteres
-Verhalten
-
-§ 30. 1 Unlauteres Verhalten liegt bei der Vornahme von Betrugshandlungen oder Unredlichkeiten vor. Dazu gehören insbesondere das
+§ 29. 1 Ein nicht bestandenes Wahlpflicht- oder Wahlmodul kann Wiederholung
+einmal wiederholt werden, sofern das Modul erneut angeboten wird. von Modulen
+im Wahlpflicht2 Substitutionen sind im Rahmen des in der Studienordnung defiund Wahlbereich
+nierten Bereichs möglich.
+§ 30. 1 Unlauteres Verhalten liegt bei der Vornahme von Betrugs- Unlauteres
+handlungen oder Unredlichkeiten vor. Dazu gehören insbesondere das Verhalten
 Mitbringen oder die Verwendung unerlaubter Hilfsmittel, die unerlaubte Kommunikation mit Dritten, das Einreichen eines Plagiats oder
 einer schriftlichen Prüfung oder Arbeit, die nicht selbstständig verfasst
 wurde.
@@ -346,6 +317,14 @@ wurde.
 verliehene Grade werden durch die Studiendekanin oder den Studiendekan aberkannt. Sämtliche Dokumente, die nach dem unlauteren Verhalten ausgestellt wurden, werden eingezogen.
 3 Die Studiendekanin oder der Studiendekan beschliesst, ob ein Disziplinarverfahren beantragt wird.
 4 Zur Verhinderung unlauteren Verhaltens kann die Programmdirektorin oder der Programmdirektor vorgängig geeignete Massnahmen treffen.
+
+1. 7. 22 - 117
+
+7
+
+415.455.1
+
+Rahmenverordnung der Philosophischen Fakultät
 
 Akteneinsicht
 in Prüfungsunterlagen
@@ -362,25 +341,29 @@ werden gekennzeichnet.
 2 Der Leistungsausweis wird in deutscher Sprache ausgestellt. Es
 wird eine englische Übersetzung abgegeben.
 
-8
-
-Rahmenverordnung der Philosophischen Fakultät
-
-415.455.1
-
 B. Endgültige Abweisung und Sperre
-§ 33. Ist ein Pflichtmodul nach § 28 definitiv nicht bestanden, ver- Endgültige
-fügt die Studiendekanin oder der Studiendekan eine endgültige Ab- Abweisung
-weisung vom entsprechenden Studienprogramm.
-§ 34. Eine endgültige Abweisung vom Studienprogramm nach § 33 Sperre
+Endgültige
+Abweisung
+
+§ 33. Ist ein Pflichtmodul nach § 28 definitiv nicht bestanden, verfügt die Studiendekanin oder der Studiendekan eine endgültige Abweisung vom entsprechenden Studienprogramm.
+
+Sperre
+
+§ 34. Eine endgültige Abweisung vom Studienprogramm nach § 33
 bewirkt eine Sperre auf allen Studienstufen für das betreffende Studienprogramm und alle nach Massgabe der Fakultät ähnlichen Studienprogramme an der UZH.
 
 4. Abschnitt: Studiengänge
 A. Bachelorstudiengänge
-§ 35. Die Bachelorstudiengänge vermitteln den Studierenden Studienziele
+Studienziele
+
+§ 35. Die Bachelorstudiengänge vermitteln den Studierenden
 Grundlagenwissen und die Fähigkeit zu methodisch-wissenschaftlichem Denken.
-§ 36. 1 Ein Bachelorstudiengang umfasst 180 ECTS Credits. Bei Strukturierung
-einem Vollzeitstudium entspricht dies einer Regelstudienzeit von sechs der Bachelorstudiengänge
+
+Strukturierung
+der Bachelorstudiengänge
+
+§ 36. 1 Ein Bachelorstudiengang umfasst 180 ECTS Credits. Bei
+einem Vollzeitstudium entspricht dies einer Regelstudienzeit von sechs
 Semestern.
 2 Innerhalb der Bachelorstudiengänge sind folgende Umfänge und
 Kombinationen möglich:
@@ -388,6 +371,13 @@ Kombinationen möglich:
 Kombination mit einem Minor-Studienprogramm im Umfang von
 60 ECTS Credits.
 3 Die Studienordnung legt das Angebot und die Kombinationsmöglichkeiten der Studienprogramme fest.
+
+8
+
+Rahmenverordnung der Philosophischen Fakultät
+
+415.455.1
+
 § 37. 1 Während des Bachelorstudiengangs ist im Major-Studien- Bachelorarbeit
 programm eine Bachelorarbeit im Umfang von 15 ECTS Credits zu
 verfassen. Die Bachelorarbeit gilt als Pflichtmodul und wird benotet.
@@ -395,41 +385,21 @@ verfassen. Die Bachelorarbeit gilt als Pflichtmodul und wird benotet.
 verfassen. Die Studienordnung kann Ausnahmen vorsehen.
 3 Die Wiederholung einer ungenügenden Bachelorarbeit richtet
 sich nach § 27 ff.
-
-1. 7. 19 - 105
-
-9
-
-415.455.1
-
-Rahmenverordnung der Philosophischen Fakultät
-
 4 Die Studienordnung regelt die Einzelheiten, insbesondere die Ausarbeitungsmodalitäten, Betreuung und die Begutachtung der Bachelorarbeit.
 5 Gruppenarbeiten sind nicht zugelassen.
-
-Vorziehen von
-Mastermodulen
-
-§ 38. Bachelorstudierende, die mindestens 120 ECTS Credits
-erworben haben, können Mastermodule im Umfang von insgesamt
+§ 38. Bachelorstudierende, die mindestens 120 ECTS Credits Vorziehen von
+erworben haben, können Mastermodule im Umfang von insgesamt Mastermodulen
 30 ECTS Credits vorziehen. Mit der Masterarbeit darf erst im Masterstudiengang begonnen werden.
 
 B. Masterstudiengänge
-Studienziele
-
-§ 39. Die Masterstudiengänge vermitteln den Studierenden vertiefte fachliche Kenntnisse und die Fähigkeit zum selbstständigen wissenschaftlichen und praktischen Arbeiten.
-
-Konsekutive
-und spezialisierte Masterprogramme
-
-§ 40. 1 Die Studienprogramme der Masterstufe sind entweder konsekutiv oder spezialisiert. Es gelten die entsprechenden Bestimmungen der VZS4.
+§ 39. Die Masterstudiengänge vermitteln den Studierenden ver- Studienziele
+tiefte fachliche Kenntnisse und die Fähigkeit zum selbstständigen wissenschaftlichen und praktischen Arbeiten.
+§ 40. 1 Die Studienprogramme der Masterstufe sind entweder kon- Konsekutive
+sekutiv oder spezialisiert. Es gelten die entsprechenden Bestimmun- und spezialisierte Mastergen der VZS3.
+programme
 2 Die Studienordnung regelt die spezifischen Zulassungsvoraussetzungen der spezialisierten Masterstudienprogramme.
-
-Strukturierung
-der Masterstudiengänge
-
-§ 41. 1 Ein Masterstudiengang umfasst 120 ECTS Credits. Bei
-einem Vollzeitstudium entspricht dies einer Regelstudienzeit von vier
+§ 41. 1 Ein Masterstudiengang umfasst 120 ECTS Credits. Bei Strukturierung
+einem Vollzeitstudium entspricht dies einer Regelstudienzeit von vier der Masterstudiengänge
 Semestern.
 2 Innerhalb der Masterstudiengänge sind folgende Umfänge und
 Kombinationen möglich:
@@ -440,31 +410,36 @@ Kombination mit einem Minor-Studienprogramm im Umfang von
 3 Die Studienordnung legt das Angebot und die Kombinationsmöglichkeiten sowie die möglichen Schwerpunkte der Studienprogramme
 fest.
 
+1. 7. 22 - 117
+
+9
+
+415.455.1
 Masterarbeit
+
+Rahmenverordnung der Philosophischen Fakultät
 
 § 42. 1 Während des Masterstudiengangs ist im Major-Studienprogramm eine Masterarbeit im Umfang von 30 ECTS Credits zu
 verfassen. Die Masterarbeit gilt als Pflichtmodul und wird benotet.
 2 Die Masterarbeit ist in deutscher oder englischer Sprache zu verfassen. Die Studienordnung kann Ausnahmen vorsehen.
-
-10
-
-Rahmenverordnung der Philosophischen Fakultät
-
-415.455.1
-
 3 Die Wiederholung einer ungenügenden Masterarbeit richtet sich
 nach § 27 ff.
 4 Die Studienordnung regelt die Einzelheiten, insbesondere die Ausarbeitungsmodalitäten, Betreuung und Begutachtung der Masterarbeit.
 
 C. Anerkennung und Anrechnung
-§ 43. 1 Die Anerkennung ist der Ausweis erbrachter Studienleis- Anerkennung
-und Anrechtungen im Leistungsausweis.
-nung allgemein
+Anerkennung
+und Anrechnung allgemein
+
+§ 43. 1 Die Anerkennung ist der Ausweis erbrachter Studienleistungen im Leistungsausweis.
 2 Die Anrechnung ist die Zuordnung anerkannter Studienleistungen
 zu den im Rahmen eines Studienprogramms zu erbringenden Studienleistungen. Sie erfolgt spätestens nach der Anmeldung zum Studienabschluss mit der Aufnahme in den Academic Record (Abschlusszeugnis).
 3 Es obliegt den Studierenden, die für die Anrechnung notwendigen Unterlagen beizubringen.
-§ 44. 1 Die Anerkennung von an der UZH erbrachten und in Anerkennung
-ECTS Credits dokumentierten Studienleistungen erfolgt automatisch. von Studienleistungen
+
+Anerkennung
+von Studienleistungen
+
+§ 44. 1 Die Anerkennung von an der UZH erbrachten und in
+ECTS Credits dokumentierten Studienleistungen erfolgt automatisch.
 2 Die Anerkennung einer nicht an der UZH erbrachten Studienleistung erfolgt, wenn
 a. sie äquivalent zu der an der UZH zu erbringenden Studienleistung
 ist,
@@ -472,39 +447,33 @@ b. sie nicht bereits an einen Studienabschluss angerechnet worden ist,
 c. es sich nicht um die Bachelor- bzw. Masterarbeit handelt.
 3 Über die Anerkennung entscheidet die Studiendekanin oder der
 Studiendekan.
-§ 45. 1 Anerkannte Studienleistungen sind anrechenbar, wenn
+
 Anrechnung
-den Studiena. sie gemäss Studienordnung an ein Studienprogramm anrechenbar an
-abschluss
+an den Studienabschluss
+
+§ 45. 1 Anerkannte Studienleistungen sind anrechenbar, wenn
+a. sie gemäss Studienordnung an ein Studienprogramm anrechenbar
 sind,
 b. sie äquivalent zu Studienleistungen gemäss lit. a sind.
 2 Nicht anrechenbare Studienleistungen können anerkannt werden.
-3 Vor der Erbringung externer Studienleistungen ist eine Anrechnungsvereinbarung abzuschliessen, sofern nicht Anrechnungsvereinbarungen mit anderen Hochschulen oder allgemeine Anrechnungstabellen bestehen.
 
-1. 7. 19 - 105
-
-11
-
-415.455.1
+10
 
 Rahmenverordnung der Philosophischen Fakultät
 
+415.455.1
+
+3 Vor der Erbringung externer Studienleistungen ist eine Anrechnungsvereinbarung abzuschliessen, sofern nicht Anrechnungsvereinbarungen mit anderen Hochschulen oder allgemeine Anrechnungstabellen bestehen.
 4 Über die Anrechnung entscheidet die Studiendekanin oder der
 Studiendekan.
 
-Anrechnung
-von gleichen
+§ 46. Gleiche oder inhaltlich ähnliche Module bzw. Studienleistun- Anrechnung
+gen können nicht mehrfach angerechnet werden. Über die Ähnlichkeit von gleichen
 oder ähnlichen
-Modulen
-
-§ 46. Gleiche oder inhaltlich ähnliche Module bzw. Studienleistungen können nicht mehrfach angerechnet werden. Über die Ähnlichkeit
 entscheidet die Studiendekanin oder der Studiendekan.
-
-Überzählige
-Module
-
-§ 47. 1 Überzählige Module werden nicht an den Bachelor- bzw.
-Masterabschluss angerechnet. Sie werden jedoch im Academic Record
+Modulen
+§ 47. 1 Überzählige Module werden nicht an den Bachelor- bzw. Überzählige
+Masterabschluss angerechnet. Sie werden jedoch im Academic Record Module
 als nicht angerechnete Leistungen ausgewiesen.
 2 Überzählige Module sind Module, die gemäss der jeweiligen Studienordnung für die Erreichung der für den Studienabschluss im jeweiligen Studienprogramm notwendigen ECTS Credits nicht erforderlich
 sind.
@@ -514,40 +483,41 @@ die von den Studierenden bezeichneten Module an den Studienabschluss
 angerechnet.
 
 D. Studienabschluss
-Anmeldung
-zum Abschluss
-
-§ 48. 1 Die Anmeldung zum Bachelor- bzw. Masterabschluss ist von
-den Studierenden beim Studiendekanat einzureichen. Das Studiendekanat prüft, ob alle Voraussetzungen für den Studienabschluss erfüllt sind.
+§ 48. 1 Die Anmeldung zum Bachelor- bzw. Masterabschluss ist von Anmeldung
+den Studierenden beim Studiendekanat einzureichen. Das Studiendeka- zum Abschluss
+nat prüft, ob alle Voraussetzungen für den Studienabschluss erfüllt sind.
 2 Die Anmeldung zum Studienabschluss kann frühestens für dasjenige Semester vorgenommen werden, nach dessen Ende alle gemäss
 Rahmenverordnung und Studienordnung erforderlichen Voraussetzungen erfüllt sind.
-
-Verleihung des
-Bachelorgrades
-
-§ 49. 1 Der Bachelorgrad wird durch die Fakultät verliehen, wenn
-nach Massgabe der Rahmenverordnung und der Studienordnung 180
+§ 49. 1 Der Bachelorgrad wird durch die Fakultät verliehen, wenn Verleihung des
+nach Massgabe der Rahmenverordnung und der Studienordnung 180 Bachelorgrades
 ECTS Credits erworben worden sind. Davon muss mindestens die
 Hälfte der für das Major-Studienprogramm erforderlichen Studienleistungen (in ECTS Credits) an der Philosophischen Fakultät der UZH
 erbracht worden sein.
 2 Die Verleihung des Grades erfolgt durch die Aushändigung der
 unterzeichneten Diplomurkunde.
+1. 7. 22 - 117
 
-12
-
-Rahmenverordnung der Philosophischen Fakultät
+11
 
 415.455.1
 
-§ 50. 1 Der Mastergrad wird durch die Fakultät verliehen, wenn Verleihung des
-nach Massgabe der Rahmenverordnung und der Studienordnung 120 Mastergrades
+Rahmenverordnung der Philosophischen Fakultät
+
+Verleihung des
+Mastergrades
+
+§ 50. 1 Der Mastergrad wird durch die Fakultät verliehen, wenn
+nach Massgabe der Rahmenverordnung und der Studienordnung 120
 ECTS Credits erworben worden sind. Davon muss mindestens die
 Hälfte der für das Major-Studienprogramm / Mono-Studienprogramm
 erforderlichen Studienleistungen (in ECTS Credits) an der Philosophischen Fakultät der UZH erbracht worden sein.
 2 Die Verleihung des Grades erfolgt durch die Aushändigung der
 unterzeichneten Diplomurkunde.
-§ 51. 1 Der Studienabschluss wird mit einer gewichteten Gesamt- Gewichtete
-note bewertet. Die benoteten Module fliessen mit dem Gewicht ihrer Gesamtnote
+
+Gewichtete
+Gesamtnote
+
+§ 51. 1 Der Studienabschluss wird mit einer gewichteten Gesamtnote bewertet. Die benoteten Module fliessen mit dem Gewicht ihrer
 ECTS Credits in das jeweilige Studienprogramm ein, die Studienprogrammnoten mit dem Gewicht der fixen Studienprogrammgrössen in
 die gewichtete Gesamtnote. Sowohl die Studienprogrammnoten als
 auch die gewichtete Gesamtnote werden mit ungerundeten Ausgangswerten berechnet.
@@ -558,31 +528,35 @@ Nachkommastelle gerundet.
 schlechteste Note bezeichnet. Note 4 oder höher ist für einen erfolgreichen Studienabschluss ausreichend.
 
 E. Abschlussdokumente
-§ 52. Die Absolventinnen und Absolventen erhalten folgende AbschlussAbschlussdokumente: die Diplomurkunde, das Diploma Supplement dokumente
+Abschlussdokumente
+
+§ 52. Die Absolventinnen und Absolventen erhalten folgende
+Abschlussdokumente: die Diplomurkunde, das Diploma Supplement
 und den Academic Record (Abschlusszeugnis).
-§ 53. 1 Die Diplomurkunde trägt das Siegel der Universität und Diplomurkunde
+
+Diplomurkunde
+
+§ 53. 1 Die Diplomurkunde trägt das Siegel der Universität und
 der Fakultät, die Unterschrift der Rektorin oder des Rektors der UZH
 sowie der Dekanin oder des Dekans der Fakultät.
 2 Die Diplomurkunde weist die gewichtete Gesamtnote und, soweit
 vorhanden, die Studienprogrammnoten aus.
 3 Die Diplomurkunde wird in deutscher Sprache ausgefertigt. Mit
 der Diplomurkunde wird eine englische Übersetzung abgegeben.
-§ 54. Das Diploma Supplement ist eine standardisierte Erläute- Diploma
-rung des Studienabschlusses. Es wird in deutscher und englischer Spra- Supplement
-che ausgestellt.
 
-1. 7. 19 - 105
+Diploma
+Supplement
 
-13
+§ 54. Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlusses. Es wird in deutscher und englischer Sprache ausgestellt.
 
-415.455.1
-Academic
-Record
+12
 
 Rahmenverordnung der Philosophischen Fakultät
 
-§ 55. 1 Im Academic Record (Abschlusszeugnis) werden alle an
-den Studienabschluss angerechneten sowie die anerkannten, aber nicht
+415.455.1
+
+§ 55. 1 Im Academic Record (Abschlusszeugnis) werden alle an Academic
+den Studienabschluss angerechneten sowie die anerkannten, aber nicht Record
 an den Studienabschluss angerechneten Studienleistungen mit der jeweiligen Bewertung ausgewiesen; ferner werden die Note und der Titel
 der Bachelor- bzw. der Masterarbeit aufgeführt. Studienleistungen, die
 nicht an der UZH erbracht worden sind, werden entsprechend gekennzeichnet.
@@ -590,19 +564,15 @@ nicht an der UZH erbracht worden sind, werden entsprechend gekennzeichnet.
 wird eine englische Übersetzung abgegeben.
 
 5. Abschnitt: Rechtsschutz
-Rechtsschutz
-
-§ 56. 1 Leistungsausweise gemäss § 32 Abs. 1 unterliegen bezüglich der für die im letzten Semester neu ausgewiesenen Leistungen der
+§ 56. 1 Leistungsausweise gemäss § 32 Abs. 1 unterliegen bezüg- Rechtsschutz
+lich der für die im letzten Semester neu ausgewiesenen Leistungen der
 Einsprache an die Studiendekanin oder den Studiendekan. Alle anderen Verfügungen unterliegen ebenfalls der Einsprache an die Studiendekanin oder den Studiendekan. Die Einsprache ist dem Studiendekanat innerhalb von 30 Tagen nach Empfang des Leistungsausweises bzw.
 der Verfügung schriftlich und begründet einzureichen. Der Einspracheentscheid unterliegt dem Rekurs.
 2 Für den Rekurs zuständig ist die Rekurskommission der Zürcher
 Hochschulen.
 
 6. Abschnitt: Übergangsbestimmungen
-Übergangsbestimmungen
-
-§ 57. 1 Für Studierende, die das Studium an der Philosophischen
-Fakultät vor Inkrafttreten dieser Rahmenverordnung begonnen haben,
+§ 57. 1 Für Studierende, die das Studium an der Philosophischen ÜbergangsFakultät vor Inkrafttreten dieser Rahmenverordnung begonnen haben, bestimmungen
 gilt:
 a. Die Studierenden werden per Herbstsemester 2019 dieser Rahmenverordnung unterstellt und in Studienprogramme gemäss dieser
 Rahmenverordnung überführt.
@@ -614,32 +584,43 @@ alten Curriculums identisch sind.
 die Überführung in Studienprogramme nach dieser RVO verzichten
 und den weiteren Verlauf des Studiums sowie die Modalitäten in allgemeiner Form festlegen oder in individuellen Studienvereinbarungen
 mit den Studierenden festhalten.
-14
+1. 7. 22 - 117
 
-Rahmenverordnung der Philosophischen Fakultät
+13
 
 415.455.1
 
-§ 58. 1 Jede Überführung aus auslaufenden Studienprogrammen Überführung
-erfolgt in vergleichbare oder ähnliche Studienprogramme, die sich in- in Studienprogramme nach
-haltlich und umfangmässig eignen.
+Rahmenverordnung der Philosophischen Fakultät
+
+Überführung
+in Studienprogramme nach
 dieser RVO
+
+§ 58. 1 Jede Überführung aus auslaufenden Studienprogrammen
+erfolgt in vergleichbare oder ähnliche Studienprogramme, die sich inhaltlich und umfangmässig eignen.
 2 Die Überführung aus einzelnen auslaufenden Studienprogrammen in eines oder zwei Studienprogramme sowie die Zusammenfassung oder Aufteilung mehrerer auslaufender Studienprogramme in ein
 oder zwei Studienprogramme gemäss dieser RVO sind zulässig.
 3 Der Verbleib in auslaufenden Studienprogrammen ist nur dann
 zulässig, wenn eine Überführung als nicht vertretbar erscheint. Über
 die Vertretbarkeit entscheidet die Fakultät.
-§ 59. 1 Studienleistungen, die vor dem Herbstsemester 2019 erwor- Anrechnung
-ben wurden, werden soweit möglich vollständig an den Abschluss an- von Leistungen
-gerechnet. Voraussetzung für die Anrechnung ist, dass diese mit der
+
+Anrechnung
+von Leistungen
+
+§ 59. 1 Studienleistungen, die vor dem Herbstsemester 2019 erworben wurden, werden soweit möglich vollständig an den Abschluss angerechnet. Voraussetzung für die Anrechnung ist, dass diese mit der
 jeweils geltenden Studienordnung vereinbar ist.
 2 Studierenden, die vor dem Herbstsemester 2019 ein Modul einmal erfolglos absolviert haben (Fehlversuch), wird dieser Fehlversuch
 erlassen.
 3 Definitiv nicht bestandene Module, definitive Abweisungen sowie
 Sperren bleiben bestehen.
-§ 60. 1 Auslaufende Bachelorstudienprogramme werden per Ende Schliessung der
-Frühlingssemester 2023 und auslaufende Masterstudienprogramme per auslaufenden
-Ende Frühlingssemester 2022 geschlossen. Nach diesem Zeitpunkt ist Studienprogramme
+
+Schliessung der
+auslaufenden
+Studienprogramme
+
+§ 60. 1 Auslaufende Bachelorstudienprogramme werden per Ende
+Frühlingssemester 2023 und auslaufende Masterstudienprogramme per
+Ende Frühlingssemester 2022 geschlossen. Nach diesem Zeitpunkt ist
 ein Abschluss dieser Programme nicht mehr möglich.
 2 Eine Beurlaubung oder Sistierung der Immatrikulation hat keinen Einfluss auf den Zeitpunkt für den letztmöglichen Abschluss auslaufender Studienprogramme.
 
@@ -647,11 +628,9 @@ ein Abschluss dieser Programme nicht mehr möglich.
 
 OS 73, 503; Begründung siehe ABl 2018-09-14.
 Inkrafttreten: 1. August 2019.
-3 Noch nicht in Kraft.
-4 LS 415.31.
-5 LS 415.321.
+3 LS 415.31.
+4 Aufgehoben durch URB vom 28. Februar 2022 (OS 77, 217; ABl 2022-03-18).
+In Kraft seit 1. August 2022.
 2
 
-1. 7. 19 - 105
-
-15
+14
