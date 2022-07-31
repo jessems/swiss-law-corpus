@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.11"
 title: "Berufsbildungsverordnung"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.11/versions/3272/show_as_json"
+version: "2022-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.11/versions/3274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14299"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Berufsbildungsverordnung
 
-vom 28.04.2020 (Stand 01.11.2021)
+vom 28.04.2020 (Stand 01.08.2022)
 
 Die Regierung des Kantons St.Gallen
 
@@ -96,7 +96,7 @@ als Verordnung:[^2]
 
 ###### Art. 9 Standorte
 
-<sup>1</sup> Der Kanton führt drei Berufsfachschulen in St.Gallen (Standorte in St.Gallen und Rheineck) sowie je eine Berufsfachschule in Rorschach (Standorte in Rorschach und Altstätten), Buchs (Standorte in Buchs und Salez), Sargans, Rapperswil-Jona, Wattwil (Standorte in Wattwil und Lichtensteig) und Wil-Uzwil (Standorte in Wil, Uzwil und Flawil).
+<sup>1</sup> Der Kanton führt drei Berufsfachschulen in St.Gallen (Standorte in St.Gallen und Rheineck) sowie je eine Berufsfachschule in Rorschach (Standorte in Rorschach und Altstätten), Buchs-Sargans (Standorte in Buchs, Salez und Sargans), Rapperswil-Jona, Wattwil (Standorte in Wattwil und Lichtensteig) und Wil-Uzwil (Standorte in Wil, Uzwil und Flawil).\*
 
 ###### Art. 10 Auftritt
 
@@ -468,6 +468,7 @@ nGS 2020-027
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-027 | 28.04.2020 | 01.06.2020 |
+| Art. 9, Abs. 1 | geändert | 2021-079 | 28.09.2021 | 01.08.2022 |
 | Art. 11, Abs. 2 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
 | Gliederungstitel 6. | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
 | Art. 54 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
@@ -478,6 +479,7 @@ nGS 2020-027
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 28.04.2020 | 01.06.2020 | Erlass | Grunderlass | 2020-027 |
+| 28.09.2021 | 01.08.2022 | Art. 9, Abs. 1 | geändert | 2021-079 |
 | 28.09.2021 | 01.11.2021 | Art. 11, Abs. 2 | eingefügt | 2021-079 |
 | 28.09.2021 | 01.11.2021 | Gliederungstitel 6. | eingefügt | 2021-079 |
 | 28.09.2021 | 01.11.2021 | Art. 54 | eingefügt | 2021-079 |
