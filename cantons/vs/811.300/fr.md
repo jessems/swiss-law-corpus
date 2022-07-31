@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.300"
 title: "Verordnung über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe"
 lang: "fr"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/2926/show_as_json"
+version: "2022-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/2927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la mise à disposition des places de stage et d’apprentissage pour les professions non universitaires de la santé
 
-du 16.06.2021 (état 01.08.2021)
+du 16.06.2021 (état 01.08.2022)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -95,6 +95,10 @@ ordonne:
 
 <sup>3</sup> Le Service de la santé publique formule des recommandations sur l’indemnisation des étudiants pour les formations de technicien ambulancier et d’ambulancier ES. Le financement est assuré par les institutions accueillant des stagiaires.
 
+###### Art. 9 \* Indemnisation des étudiants pour la formation d'infirmier-ère diplôme ES
+
+<sup>1</sup> Le Service des hautes écoles formule des recommandations concernant l’indemnisation des étudiants pour les formation d'infirmier-ère diplômé-e ES, en collaboration avec les institutions concernées. Le financement est assuré par les institutions accueillant des stagiaires.
+
 ###### Art. 10 Indemnisation des institutions
 
 <sup>1</sup> Le Service des hautes écoles fixe l’indemnisation des institutions pour l’encadrement des stagiaires Bachelor HES-SO en soins infirmiers et Bachelor HES-SO en physiothérapie et infirmier-ère diplômé-e ES, en application des accords intercantonaux en vigueur et en collaboration avec les écoles. Il en assure le financement, y compris pour le domaine de formation ES Training et Transfert (LTT).
@@ -137,9 +141,11 @@ RCV RO/AGS 2021-080
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 16.06.2021 | 01.08.2021 | Acte législatif | première version | RO/AGS 2021-080 |
+| 16.06.2021 | 01.08.2022 | Art. 9 | introduit | RO/AGS 2021-080 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.06.2021 | 01.08.2021 | première version | RO/AGS 2021-080 |
+| Art. 9 | 16.06.2021 | 01.08.2022 | introduit | RO/AGS 2021-080 |
