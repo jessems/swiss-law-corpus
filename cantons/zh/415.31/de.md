@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.31"
 title: "Verordnung über die Zulassung zum Studium an der Universität Zürich"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/415.31-104.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/415.31-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22399"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -65,6 +65,8 @@ Die Universitätsleitung erlässt Ausführungsbestimmungen zu dieser Verordnung.
 ###### § 6 Digitale Infrastruktur
 
 Die UZH stellt eine digitale Infrastruktur zur Verfügung.
+
+<sup>2</sup> Vorbehalten ist § 40 a.[^5]
 
 ###### § 7 Informationen
 
@@ -226,8 +228,8 @@ Zur Zulassung zu allen Fakultäten berechtigen folgende Ausweise:
 
 - a. eidgenössisch bzw. schweizerisch anerkannter gymnasialer Maturitätsausweis,
 - b. Maturitätszeugnis der Eidgenössischen bzw. Schweizerischen Maturitätskommission,
-- c. Bachelordiplom, Masterdiplom, Lizenziat, Diplom, Doktorat einer schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^5],
-- d. Abschlusszeugnis eines mindestens dreijährigen ordentlichen Studiengangs einer Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^5],
+- c. Bachelordiplom, Masterdiplom, Lizenziat, Diplom, Doktorat einer schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^6],
+- d. Abschlusszeugnis eines mindestens dreijährigen ordentlichen Studiengangs einer Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^6],
 - e. eidgenössisches oder vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes liechtensteinisches Berufsmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandene Ergänzungsprüfung,
 - f. gesamtschweizerisch anerkanntes Fachmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandene Ergänzungsprüfung.
 
@@ -250,7 +252,7 @@ Zur Zulassung zu allen Fakultäten berechtigen folgende Ausweise:
 
 - a. ausländisches gymnasiales Reifezeugnis, das hinsichtlich des Ausbildungsziels, des Ausbildungsinhalts und der Ausbildungsdauer einem schweizerischen gymnasialen Maturitätsausweis gemäss § 26 lit. a entspricht,
 - b. Diplom einer staatlich anerkannten ausländischen universitären Hochschule, das von der UZH als gleichwertig zu einem schweizerischen Diplom gemäss § 26 lit. c anerkannt wird,
-- c. bei Staaten, die das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^6] ratifiziert haben, zusätzlich auch:
+- c. bei Staaten, die das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^7] ratifiziert haben, zusätzlich auch:
 - 1. ausländisches gymnasiales Reifezeugnis, bei dem die Voraussetzungen nach lit. a nur teilweise erfüllt sind, ergänzt mit einem Nachweis über mindestens zwei erfolgreich absolvierte Studienjahre (gemäss Regelstudienplan eines Vollzeitstudiums) an einer staatlich anerkannten universitären Hochschule des betreffenden Hochschulbereichs in einer Studienrichtung, die auch an einer schweizerischen Universität angeboten wird,
 - 2. Diplom einer ausländischen Fachhochschule oder Pädagogischen Hochschule, das von der UZH als gleichwertig zu einem schweizerischen Diplom gemäss § 26 lit. d anerkannt wird.
 
@@ -272,10 +274,10 @@ Zur Zulassung zu allen Fakultäten berechtigen folgende Ausweise:
 
 <sup>1</sup> Die Zulassung zu einem Masterstudiengang setzt einen der folgenden Abschlüsse voraus:
 
-- a. Bachelordiplom oder mindestens gleichwertiger Abschluss einer schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^5],
+- a. Bachelordiplom oder mindestens gleichwertiger Abschluss einer schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^6],
 - b. Bachelordiplom oder mindestens gleichwertiger Abschluss einer staatlich anerkannten ausländischen universitären Hochschule,
-- c. Bachelordiplom mit mindestens der Gesamtnote 5 (ungerundet) auf einer Skala von 1 (Minimum) bis 6 (Maximum) einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^5],
-- d. Bachelordiplom mit mindestens einer der Note 5 gemäss lit. c entsprechenden Gesamtnote einer ausländischen Fachhochschule oder Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^6] ratifiziert hat.
+- c. Bachelordiplom mit mindestens der Gesamtnote 5 (ungerundet) auf einer Skala von 1 (Minimum) bis 6 (Maximum) einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^6],
+- d. Bachelordiplom mit mindestens einer der Note 5 gemäss lit. c entsprechenden Gesamtnote einer ausländischen Fachhochschule oder Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^7] ratifiziert hat.
 
 <sup>2</sup> Studienanwärterinnen und Studienanwärter, die an ihrer Hochschule nicht nach einem zweistufigen Studiensystem studieren oder studiert haben und über keinen akademischen Abschluss gemäss Abs. 1 verfügen, können nicht zu einem Masterstudiengang zugelassen werden. Für sie ist, sofern die Voraussetzungen gemäss §§ 26 ff. erfüllt sind, eine Zulassung zum Bachelorstudium möglich.
 
@@ -303,13 +305,13 @@ Zur Zulassung zu allen Fakultäten berechtigen folgende Ausweise:
 
 <sup>1</sup> Die Zulassung zu einem Doktoratsstudium setzt einen der folgenden Abschlüsse voraus:
 
-- a. Masterdiplom oder gleichwertiger Abschluss einer schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^5],
+- a. Masterdiplom oder gleichwertiger Abschluss einer schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^6],
 - b. Masterdiplom oder gleichwertiger Abschluss einer staatlich anerkannten ausländischen universitären Hochschule.
 
 <sup>2</sup> Die Fakultäten können in ihren Promotionsverordnungen vorsehen, dass zusätzlich folgende Abschlüsse die Zulassung zu einem Doktoratsstudium ermöglichen können:
 
-- a. Masterdiplom einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^5],
-- b. Masterdiplom einer ausländischen Fachhochschule oder Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^6] ratifiziert hat.
+- a. Masterdiplom einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^6],
+- b. Masterdiplom einer ausländischen Fachhochschule oder Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^7] ratifiziert hat.
 
 <sup>3</sup> Ein Abschluss eines Weiterbildungsstudiengangs berechtigt nicht zur Zulassung zu einem Doktoratsstudium.
 
@@ -373,6 +375,14 @@ Die Immatrikulation verpflichtet insbesondere,
 - d. die digitale Infrastruktur mindestens alle sieben Tage zu nutzen, um Dokumente bzw. Daten abzurufen,
 - e. die administrativen Vorgänge wie Modulbuchung, Studiengangs- und -programmwechsel und Anmeldung zum Abschluss fristgerecht über die digitale Infrastruktur vorzunehmen.
 
+###### § 40a[^5] Pflicht zur Beibringung von Hilfsmitteln
+
+<sup>1</sup> Die Studierenden sind verpflichtet, die notwendigen Hilfsmittel für ihr Studium beizubringen.
+
+<sup>2</sup> Sie haben insbesondere geeignete elektronische Endgeräte beizubringen und diese mit der notwendigen Hard- und Software auszustatten.
+
+<sup>3</sup> Bei online durchgeführten Lehrveranstaltungen und Leistungsnachweisen ohne Präsenzpflicht sorgen die Studierenden für eine stabile und ausreichend leistungsfähige Internetverbindung.
+
 ###### § 41 Immatrikulationsobligatorium
 
 <sup>1</sup> Studierende haben so lange immatrikuliert zu bleiben, wie sie Leistungen der UZH beanspruchen.
@@ -426,6 +436,16 @@ Die Immatrikulation verpflichtet insbesondere,
 
 <sup>6</sup> Es sind keine Studiengebühren zu entrichten.
 
+###### § 45a[^5] Reguläre und erhöhte Studiengebühren
+
+<sup>1</sup> Studierende auf Bachelor- und Masterstufe haben in den ersten zwölf Semestern der jeweiligen Studienstufe die reguläre Studiengebühr gemäss Verordnung über die Studiengebühren an der Universität Zürich vom 28. Februar 2022[^8] zu entrichten.
+
+<sup>2</sup> Die Zählung beginnt im Semester der erstmaligen Immatrikulation auf der jeweiligen Studienstufe und endet bei Abschluss der Studienstufe. Bei einer Exmatrikulation und einem gewährten Urlaub ruht die Zählung.
+
+<sup>3</sup> Wird die Studiendauer gemäss Abs. 1 überschritten, ist die erhöhte Studiengebühr gemäss Verordnung über die Studiengebühren an der Universität Zürich vom 28. Februar 2022[^8] zu entrichten.
+
+<sup>4</sup> Bei Vorliegen wichtiger Gründe kann auf Antrag eine Verlängerung der Studiendauer, für welche die reguläre Studiengebühr zu entrichten ist, gewährt werden. Verlängerungen können mehrfach gewährt werden.
+
 ###### § 46 Studiengangs- oder Studienprogrammwechsel
 
 Wird ein Studiengangs- oder Studienprogrammwechsel beantragt, findet erneut eine vollumfängliche Zulassungsprüfung statt.
@@ -455,11 +475,12 @@ Studierende können die Exmatrikulation auf Ende eines Semesters beantragen.
 Die Exmatrikulation durch die UZH wird vorgenommen:
 
 - a. nach Beendigung eines Weiterbildungsstudiengangs gemäss § 59, eines besonderen Programms und nach Ablauf eines Mobilitätsaufenthalts von Studierenden anderer Hochschulen,
-- b. als Folge einer endgültigen Abweisung aus einem Studiengang oder Studienprogramm, sofern der oder die betreffende Studierende keinen entsprechenden Wechsel gemäss § 46 beantragt hat,
+- a. <sup>bis9</sup> nach Abschluss eines Bachelor-, Master-, Lehrdiplom- oder Doktoratsstudiengangs, sofern die oder der betreffende Studierende für das Semester, das dem Abschluss folgt, keinen Studiengangs- oder Studienprogrammwechsel gemäss § 46 beantragt hat,
+- b. [^9] als Folge einer endgültigen Abweisung aus einem Studiengang oder Studienprogramm, sofern die oder der betreffende Studierende keinen Studiengangs- oder Studienprogrammwechsel gemäss § 46 beantragt hat,
 - c. als Folge eines von der zuständigen Fakultät verfügten Exmatrikulationsgrunds bei einem Doktoratsstudium, sofern keine Immatrikulation in einem anderen Studiengang vorliegt,
 - d. auf das Ende des vorangegangenen Semesters, sofern die Studiengebühren nicht fristgerecht beglichen wurden,
 - e. als Folge eines von den Disziplinarorganen verfügten Ausschlusses von der UZH,
-- f. als Folge eines Beschlusses der Universitätsleitung gemäss Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich[^7],
+- f. als Folge eines Beschlusses der Universitätsleitung gemäss Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich[^10],
 - g. als Folge eines Beschlusses der Universitätsleitung wegen Studierunfähigkeit.
 
 # 4. Teil: Studierende anderer Hochschulen an der UZH
@@ -583,11 +604,15 @@ Die Gebühren für Auditorinnen und Auditoren richten sich nach der Verordnung �
 
 <sup>4</sup> Diese Verordnung geht den jeweiligen am 1. Februar 2019 gültigen Rahmenverordnungen für das Studium in den Bachelor- und Masterstudiengängen vor. Für die in dieser Verordnung nicht geregelten Bereiche gelten weiterhin die jeweiligen am 1. Februar 2019 gültigen Rahmenverordnungen für das Studium in den Bachelor- und Masterstudiengängen.
 
+<sup>5</sup> Die Zählung gemäss § 45 a Abs. 2 beginnt erstmalig für alle Studierenden zu Beginn des Herbstsemesters 2022 am 1. August 2022.[^5]
+
 [^1]: OS 73, 467; Begründung siehe ABl 2018-09-14.
 [^2]: Inkrafttreten: 1. Februar 2019.
 [^3]: LS 415.456.1.
 [^4]: LS 415.432.
-[^5]: SR 414.20.
-[^6]: SR 0.414.8.
-[^7]: LS 415.116.
+[^5]: Eingefügt durch URB vom 28. Februar 2022 (OS 77, 211; ABl 2022-03-18). In Kraft seit 1. August 2022.
+[^6]: SR 414.20.
+[^7]: SR 0.414.8.
 [^8]: LS 415.321.
+[^9]: Fassung gemäss URB vom 28. Februar 2022 (OS 77, 211; ABl 2022-03-18). In Kraft seit 1. August 2022.
+[^10]: LS 415.116.
