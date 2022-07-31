@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/215518/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -1105,7 +1105,7 @@ recours au Gouvernement. Le placement en internat requiert toutefois
 l'accord des parents.5)33)
 4 Les dispositions du Code civil suisse relatives à l'autorité parentale, au
 
-placement à des fins d'assistance et à la tutelle demeurent réservées. 54)
+placement à des fins d'assistance et à la tutelle demeurent réservées.54)
 Qualification du
 personnel des
 institutions
@@ -3266,7 +3266,7 @@ particulière.
 
 410.111
 
-CHAPITRE II : Service de santé scolaire et service dentaire scolaire19)
+CHAPITRE II : Service de santé scolaire et service dentaire scolaire 19)
 Renvoi
 
 Art. 25819) 1 Le service dentaire scolaire et le service de santé scolaire sont
@@ -3319,8 +3319,7 @@ manière qui leur paraît la plus judicieuse, en regroupant notamment des
 élèves de classes et de degrés différents.
 5 Le Département octroie les crédits annuels de devoirs surveillés en fonction
 
-du nombre de classes du cercle scolaire; il fixe les modalité de rémunération
-des prestations.
+du nombre de classes du cercle scolaire.80)
 6 L'organisation des devoirs surveillés est soumise à la ratification du Service
 
 de l'enseignement.
@@ -3698,7 +3697,7 @@ l'ordonnance sur
 les bourses et
 prêts d'études
 
-Art. 280 L'ordonnance du 3 juillet 1990 sur les bourses et prêts d'études28)
+Art. 280 L'ordonnance du 3 juillet 1990 sur les bourses et prêts d'études 28)
 est modifiée comme il suit :
 Article 8
 …23)
@@ -4113,9 +4112,9 @@ service de santé scolaire, en vigueur depuis le 1er janvier 2001 (RSJU 410.71)
 26) Texte inséré dans ledit règlement
 27) RSJU 415.41
 28) RSJU 416.311
-29) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
+29) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er
 janvier 1999
-30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er janvier
+30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er janvier
 1999
 31) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
 32) Introduit par le ch. l de l'ordonnance du 7 juin 2005, en vigueur depuis le 1 er août 2005
@@ -4149,7 +4148,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 
 1er août 2010
 44) Introduit par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
-45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
+45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1er août 2010
 46) Abrogé
 
 par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
@@ -4161,7 +4160,7 @@ de l'Etat, en vigueur depuis le 1er janvier 2012 (RSJU 173.111)
 49) RSJU 173.461.111
 50) Nouvelle teneur selon le ch. III de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
-51) Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1 er août 2012
+51) Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1er août 2012
 52) Nouvelle teneur selon le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le
 1er août 2012
 53) Introduit par le ch. l de l'ordonnance du 2 octobre 2012, en vigueur depuis le 1 er janvier
@@ -4194,9 +4193,9 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 15 juillet 2019
 68) Nouvelle teneur selon le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le
 1er août 2019
-69) Abrogé(e) par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1er août
+69) Abrogé(e) par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août
 2019
-70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août 2019
+70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1er août 2019
 71) Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2019, en vigueur depuis le
 1er août 2019
 
@@ -4220,6 +4219,8 @@ programme accordés aux enseignants de la scolarité obligatoire, en vigueur dep
 77) Nouvelle teneur selon le ch. I de l'ordonnance du 31 août 2021
 78) Abrogé par le ch. I de l'ordonnance du 31 août 2021
 79) Introduit par le ch. I de l'ordonnance du 31 août 2021
+80) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2022, en vigueur depuis le
+1er août 2022
 
 73
 
