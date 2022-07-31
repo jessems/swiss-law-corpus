@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/219201/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Anstellung der Lehrkräfte (LADV)
-vom 15.06.2007 (Stand 01.03.2022)
+vom 15.06.2007 (Stand 01.08.2022)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 27 Absatz 3 des Gesetzes vom 20. Januar 1993 über die
@@ -356,8 +356,7 @@ Schülers mit einer Behinderung in eine Regelklasse oder in eine besondere Klass
 b * schwierigen Klassenzusammensetzungen,
 c * der Koordination, Organisation, Durchführung und Auswertung des Unterrichts in den Intensivkursen Deutsch bzw. Französisch als Zweitsprache
 nach Artikel 7 der Direktionsverordnung vom 30. August 2008 über die
-besonderen Massnahmen im Kindergarten und in der Volksschule
-(BMDV)1).
+einfachen sonderpädagogischen und unterstützenden Massnahmen Regelschulangebot (MRDV)1).
 2
 In Fällen gemäss Absatz 1 können die Lehrkräfte mit einer Lektion pro Woche
 entlastet werden.
@@ -373,8 +372,8 @@ auf die Lehrkräfte aufgeteilt werden.
 5
 
 Von der Entlastung ausgenommen sind Lehrkräfte, die Spezialunterricht nach
-Artikel 6 und 7 der Verordnung vom 19. September 2007 über die besonderen
-Massnahmen in der Volksschule (BMV)2) erteilen. *
+Artikel 6 und 7 der Verordnung vom 19. September 2007 über die einfachen
+sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR)2) erteilen. *
 
 1)
 2)
@@ -723,6 +722,8 @@ Beschluss
 03.07.2020
 03.07.2020
 30.05.2022
+22.06.2022
+22.06.2022
 
 12
 Inkrafttreten
@@ -756,6 +757,8 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.03.2022
+01.08.2022
+01.08.2022
 
 Element
 Art. 9h
@@ -788,6 +791,8 @@ Art. 10a Abs. 3
 Art. 11 Abs. 5
 Anhang 1
 Anhang 1
+Art. 16a Abs. 1, c
+Art. 16a Abs. 5
 
 Änderung
 eingefügt
@@ -803,9 +808,9 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 Titel geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -820,6 +825,8 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
 
 BAG-Fundstelle
 14-46
@@ -852,6 +859,8 @@ BAG-Fundstelle
 20-067
 20-067
 22-046
+22-052
+22-052
 
 13
 
@@ -1097,6 +1106,8 @@ Art. 16 Abs. 1
 Art. 16a
 Art. 16a Abs. 1, b
 Art. 16a Abs. 1, c
+Art. 16a Abs. 1, c
+Art. 16a Abs. 5
 Art. 16a Abs. 5
 Art. 16b
 Titel 4
@@ -1130,7 +1141,9 @@ Beschluss
 27.06.2008
 02.05.2018
 02.05.2018
+22.06.2022
 02.05.2018
+22.06.2022
 27.06.2008
 17.06.2010
 27.06.2008
@@ -1162,7 +1175,9 @@ Inkrafttreten
 01.08.2008
 01.08.2018
 01.08.2018
+01.08.2022
 01.08.2018
+01.08.2022
 01.08.2008
 01.08.2010
 01.08.2008
@@ -1195,6 +1210,8 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1226,7 +1243,9 @@ BAG-Fundstelle
 08-72
 18-038
 18-038
+22-052
 18-038
+22-052
 08-72
 10-52
 08-72
