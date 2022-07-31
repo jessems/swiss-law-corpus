@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214846/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.01.2022)
+vom 28.05.2008 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -143,8 +143,8 @@ Art. 8
 Normlohnkosten
 1
 Die Normlohnkosten für die Betreuung je Kind und Stunde betragen
-a * 10.55 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-b * 5.28 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+a * 10.59 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+b * 5.30 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 2
 Die Normlohnkosten für eine Betreuungsstunde von Kindern mit besonderen
 Massnahmen oder besonderen Betreuungsanforderungen können bis zum eineinhalbfachen Ansatz von Absatz 1 Buchstabe a betragen. *
@@ -283,8 +283,8 @@ Der Minimalansatz beträgt 0.79 Franken je verrechenbare Betreuungsstunde. *
 
 Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
 
-a * 12.35 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-b * 6.17 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+a * 12.40 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+b * 6.20 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 3
 Bis zu einem massgebenden Einkommen von 43'000 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 160'000 Franken wird der Maximalansatz erhoben. *
 4
@@ -837,6 +837,10 @@ Beschluss
 24.11.2021
 24.11.2021
 24.11.2021
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
 23.02.2022
 23.02.2022
 
@@ -852,6 +856,10 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.01.2022
 01.01.2022
 
@@ -866,6 +874,10 @@ Art. 12 Abs. 4, a
 Art. 12 Abs. 4, b
 Art. 12 Abs. 4, c
 Art. 12 Abs. 5
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
 Titel T2
 Art. T2-1
 
@@ -879,6 +891,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -894,6 +910,10 @@ BAG-Fundstelle
 21-123
 21-123
 21-123
+22-008
+22-008
+22-008
+22-008
 22-015
 22-015
 
@@ -912,6 +932,8 @@ Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
@@ -943,8 +965,6 @@ Art. 12 Abs. 4, b
 Art. 12 Abs. 4, c
 Art. 12 Abs. 5
 Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1
 
 Beschluss
 28.05.2008
@@ -956,6 +976,7 @@ Beschluss
 30.01.2018
 08.02.2019
 03.03.2020
+27.01.2022
 22.04.2009
 18.01.2012
 20.02.2014
@@ -964,6 +985,7 @@ Beschluss
 30.01.2018
 08.02.2019
 03.03.2020
+27.01.2022
 18.01.2012
 18.01.2012
 29.01.2020
@@ -987,8 +1009,6 @@ Beschluss
 24.11.2021
 24.11.2021
 18.01.2012
-03.09.2008
-18.01.2012
 
 Inkrafttreten
 01.08.2008
@@ -1000,6 +1020,7 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2022
 01.08.2009
 01.08.2012
 01.08.2014
@@ -1008,6 +1029,7 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2022
 01.08.2012
 01.08.2012
 01.03.2020
@@ -1031,11 +1053,11 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.08.2012
-01.08.2008
-01.08.2012
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1075,8 +1097,6 @@ eingefügt
 eingefügt
 geändert
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
 08-64
@@ -1088,6 +1108,7 @@ BAG-Fundstelle
 18-022
 19-008
 20-042
+22-008
 09-48
 12-20
 14-30
@@ -1096,6 +1117,7 @@ BAG-Fundstelle
 18-022
 19-008
 20-042
+22-008
 12-20
 12-20
 20-015
@@ -1119,11 +1141,11 @@ BAG-Fundstelle
 21-123
 21-123
 12-20
-08-98
-12-20
 
 13
 Element
+Art. 14 Abs. 1
+Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
@@ -1162,9 +1184,7 @@ Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
-Art. 15 Abs. 2, b
-Art. 15 Abs. 2, b
-Art. 15 Abs. 2, b
+Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
@@ -1172,6 +1192,8 @@ Art. 15 Abs. 2, b
 
 432.211.2
 Beschluss
+03.09.2008
+18.01.2012
 18.01.2012
 20.02.2014
 29.01.2016
@@ -1210,15 +1232,15 @@ Beschluss
 30.01.2018
 08.02.2019
 03.03.2020
+27.01.2022
 22.04.2009
 20.02.2014
 29.01.2016
 06.02.2017
-30.01.2018
-08.02.2019
-03.03.2020
 
 Inkrafttreten
+01.08.2008
+01.08.2012
 01.08.2012
 01.08.2014
 01.08.2016
@@ -1257,19 +1279,13 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2022
 01.08.2009
 01.08.2014
 01.08.2016
 01.08.2017
-01.08.2018
-01.08.2019
-01.08.2020
 
 Änderung
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -1287,6 +1303,10 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1313,6 +1333,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+08-98
+12-20
 12-20
 14-30
 16-015
@@ -1351,16 +1373,18 @@ BAG-Fundstelle
 18-022
 19-008
 20-042
+22-008
 09-48
 14-30
 16-015
 17-016
-18-022
-19-008
-20-042
 
 432.211.2
 Element
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, b
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
@@ -1376,6 +1400,10 @@ Anhang 1
 
 14
 Beschluss
+30.01.2018
+08.02.2019
+03.03.2020
+27.01.2022
 20.02.2014
 29.01.2016
 06.02.2017
@@ -1390,6 +1418,10 @@ Beschluss
 18.01.2012
 
 Inkrafttreten
+01.08.2018
+01.08.2019
+01.08.2020
+01.08.2022
 01.08.2014
 01.08.2016
 01.08.2017
@@ -1411,6 +1443,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1418,6 +1454,10 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+18-022
+19-008
+20-042
+22-008
 14-30
 16-015
 17-016
