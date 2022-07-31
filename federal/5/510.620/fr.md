@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210701-fr-xml-3.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20220801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> juillet 2021)
+du 21 mai 2008 (Etat le 1<sup>er</sup> août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -668,7 +668,7 @@ Annexe 1
 | Protection contre les catastrophes naturelles (autres relevés) | RS *721.100* art. 14 RS *721.100.1* art. 24, 27, al. 1, let. a, d et f RS *921.0* art. 36 RS *921.01* art. 15, al. 1, let. a, et 16, al. 1 | Cantons [OFEV] |  |  | A |  | 81 |
 | Tableaux des aménagements hydro-électriques | RS *721.80* art. 29*a* | OFEN |  |  | A | X | 82 |
 | Zones OCFH | RS *721.821* art. 5 | OFEN |  |  | A | X | 85 |
-| Routes nationales | RS *725.11* art. 11 RS *725.113.11* annexe | OFROU | X |  | A | X | 86 |
+| Routes nationales | RS *725.11* art. 11 FF *2017* 7391<br>annexe | OFROU | X |  | A | X | 86 |
 | Zones réservées des routes nationales | RS *725.11*art. 14 | OFROU |  | X | A | X | 87 |
 | Alignements des routes nationales | RS *725.11*art. 22 | OFROU |  | X | A | X | 88 |
 | Réseau des routes principales | RS *725.116.21* art. 16 et annexe 2 | OFROU | X |  | A |  | 90 |
@@ -678,7 +678,7 @@ Annexe 1
 | Lieux des accidents de la circulation routière | RS 741.57 | OFROU |  |  | B |  | 95 |
 | Zones réservées des installations ferroviaires | RS *742.101*art. 18*n* | OFT |  | X | A | X | 96 |
 | Alignements des installations ferroviaires | RS *742.101*art. 18*q* | OFT |  | X | A | X | 97 |
-| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^30] *<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
+| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^30]*<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
 | Installations à câbles à concession fédérale | RS *743.011* art. 10 | OFT |  |  | A | X | 99 |
 | Restrictions pour la navigation intérieure | RS *747.201* art. 3 | Cantons [OFT] |  |  | A | X | 100 |
 | Plan sectoriel des transports Partie infrastructure des voies navigables | RS *747.219.1* art. 5 RS *700.1* art. 14 ss | OFT [ARE] |  |  | A | X | 101 |
@@ -796,6 +796,7 @@ Annexe 1
 | Installations de transport par conduites: périmètres de protection | RS *746.12* art. 44 | Exploitant d’installation [OFEN] |  |  | A | X | 223 |
 | Emplacement et périmètres de protection des installations de transport par conduites – domaine des installations militaires | RS *746.12* art. 44, 45 | DDPS [OFEN] |  |  | B |  | 224 |
 | Emplacement et périmètres de protection des installations de transport par conduites – domaine des installations militaires protégées au sens de la loi fédérale concernant la protection des ouvrages militaires | RS *510.518*<br>art. 1 RS *746.12* <br>art. 44, 45 | DDPS [OFEN] |  |  | C |  | 225 |
+| Plan sectoriel des transports, partie Transport souterrain de marchandises | RS *749.1*, art. 7 RS *700.1*, art. 14 ss. | OFT [ARE] |  |  | A | X | 226 |
 
 Annexe 2
 

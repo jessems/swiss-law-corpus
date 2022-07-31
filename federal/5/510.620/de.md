@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210701-de-xml-3.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20220801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geoinformation
 
 (Geoinformationsverordnung, GeoIV)
 
-vom 21. Mai 2008 (Stand am 1. Juli 2021)
+vom 21. Mai 2008 (Stand am 1. August 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -487,14 +487,14 @@ Pauschalgebühren werden erhoben für:
 - b.[^20] die Nutzung besonderer Dienste und Leistungen;
 - c. Software;
 - d. Berichte und Studien;
-- e. und f.[^21] ...
+- e. und f.[^21] …
 - g. Änderungen von Einwilligungen und Lizenzen;
 - h. das Verfahren der nachträglichen Einwilligung (Art. 27);
 - i. die Verfügung der Vernichtung oder Einziehung (Art. 33).
 
 <sup>2</sup> Zusätzlich zur Pauschalgebühr können die Bereitstellungskosten und die Transportkosten erhoben werden.[^22]
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> …[^23]
 
 ###### Art. 46a[^24] Gebührentarif
 
@@ -609,7 +609,7 @@ Anhang 1
 | Eidg. Volkszählungen | SR *431.112* <br>Art. 1 ff. | BFS |  |  | B | X | 15 |
 | Bundesinventar <br>der historischen <br>Verkehrswege | SR *451*Art. 5 SR *451.1* Art. 23 <br>Abs. 1 Bst. c SR *451.13* | ASTRA |  |  | A | X | 16 |
 | Inventar der historischen Verkehrswege der Schweiz regional und lokal | SR *451* Art. 5 SR *451.1* Art. 23 Abs. 1 Bst. c SR *172.217.1* <br>Art. 10 Abs. 3 Bst. *a* | Kantone <br>[ASTRA] |  |  | A | X | 17 |
-| Bundesinventar der Landschaften und Naturdenkmäler von nationaler Bedeutung (BLN) | SR *451* Art. 5 SR *451.11**<br>*Art. 1 ff. | BAFU |  |  | A | X | 18 |
+| Bundesinventar der Landschaften und Naturdenkmäler von nationaler Bedeutung (BLN) | SR *451* Art. 5 SR *451.11 <br>*Art. 1 ff. | BAFU |  |  | A | X | 18 |
 | Bundesinventar der Auengebiete von nationaler Bedeutung | SR *451* Art. 18*a* SR *451.31*<br>Art. 1 ff. | BAFU |  |  | A | X | 19 |
 | Bundesinventar der Hoch- und Übergangsmoore von nationaler Bedeutung | SR *451* Art. 18*a* SR *451.32*<br>Art. 1 ff. | BAFU |  |  | A | X | 20 |
 | Bundesinventar der Flachmoore von nationaler Bedeutung | SR *451* Art. 18*a* SR *451.33*<br>Art. 1 ff. | BAFU |  |  | A | X | 21 |
@@ -671,7 +671,7 @@ Anhang 1
 | Schutz vor Naturereignissen (weitere Erhebungen) | SR *721.100* Art. 14 SR *721.100.1* Art. 24, 27 Abs. 1 Bst. a, d und f SR*921.0* Art. 36 SR*921.01* Art. 15 Abs. 1 Bst. a, Art. 16 Abs. 1 | Kantone [BAFU] |  |  | A |  | 81 |
 | Übersicht Wasserkraftanlagen (WASTA) | SR *721.80* <br>Art. 29*a* | BFE |  |  | A | X | 82 |
 | VAEW-Gebiete | SR *721.821* Art. 5 | BFE |  |  | A | X | 85 |
-| Nationalstrassen | SR *725.11* Art. 11 SR *725.113.11* Anhang | ASTRA | X |  | A | X | 86 |
+| Nationalstrassen | SR *725.11* Art. 11 BBl *2017* 7807 Anhang | ASTRA | X |  | A | X | 86 |
 | Projektierungszonen <br>Nationalstrassen | SR *725.11* <br>Art. 14 | ASTRA |  | X | A | X | 87 |
 | Baulinien Nationalstrassen | SR *725.11* <br>Art. 22 | ASTRA |  | X | A | X | 88 |
 | Hauptstrassennetz | SR *725.116.21* Art. 16, Anhang 2 | ASTRA | X |  | A |  | 90 |
@@ -726,7 +726,7 @@ Anhang 1
 | Lärmbelastungskataster für Militärflugplätze | SR *814.41* Art. 37, 45 SR *814.01* Art. 44 | VBS [BAFU] |  |  | A |  | 143 |
 | Lärmbelastungskataster für Haupt- und übrige Strassen | SR *814.41* <br>Art. 37, 45 SR *814.01* Art. 44 | Kantone<br>[BAFU] |  |  | A |  | 144 |
 | Lärmempfindlichkeitsstufen (in Nutzungszonen) | SR *814.41* <br>Art. 43 | Kantone <br>[BAFU] |  | X | A | X | 145 |
-| Verzeichnis der bewilligten Freisetzungsversuche | SR *814.911**<br>*Art. 56 Abs. 1 | BAFU |  |  | A |  | 147 |
+| Verzeichnis der bewilligten Freisetzungsversuche | SR *814.911 <br>*Art. 56 Abs. 1 | BAFU |  |  | A |  | 147 |
 | Landwirtschaftlicher Produktionskataster | SR *910.1* Art. 4 und 178 Abs. 5 SR *912.1* Art. 1 und 5 | BLW |  |  | A | X | 149 |
 | Register Ursprungsbezeichnungen (GUB) und geografische Angaben (GGA) | SR *910.1* Art. 16 SR *910.12* Art. 13 | BLW |  |  | A | X | 150 |
 | Rebbaukataster | SR *910.1* Art. 61, 178 Abs. 5 SR *916.140* Art. 4 | Kantone <br>[BLW] |  |  | A | X | 151 |
@@ -745,13 +745,13 @@ Anhang 1
 | Gefahrenkataster (Ereigniskataster) | SR *921.0* Art. 36 SR *721.100* Art. 6 SR *921.01* Art. 15 Abs. 1 Bst. b SR *721.100.1* Art. 21, 27 Abs. 1 Bst. b | Kantone [BAFU] |  |  | A |  | 167 |
 | Jagdbanngebiete kantonal | SR *922.0*<br>Art. 3, 11 | Kantone <br>[BAFU] |  |  | A | X | 168 |
 | Steinbockkolonien | SR *922.0* Art. 7 Abs. 3 SR *922.27* <br>Art. 1, 2 | BAFU |  |  | A | X | 169 |
-| Bundesinventar der <br>Eidg. Jagdbanngebiete (inkl. Routennetz) | SR *922.0**<br>*Art. 11 SR *922.31*<br>Art. 1 ff | BAFU <br> |  |  | A | X | 170 |
+| Bundesinventar der <br>Eidg. Jagdbanngebiete (inkl. Routennetz) | SR *922.0<br>*Art. 11 SR *922.31*<br>Art. 1 ff | BAFU <br> |  |  | A | X | 170 |
 | Bundesinventar der <br>Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung | SR *922.0*Art. 11 SR *922.32*<br>Art. 1 ff. | BAFU |  |  | A | X | 171 |
 | Vogelreservate kantonal | SR *922.0*Art. 11 Abs. 4 | Kantone <br>[BAFU] |  |  | A | X | 172 |
 | Fischschongebiete | SR *923* Art. 4 Abs. 3 | Kantone <br>[BAFU] |  |  | A | X | 174 |
 | Lärmbelastungskataster <br>für zivile Flugplätze | SR *814.41* <br>Art. 37, 45 SR *814.01* Art. 44 | BAZL <br>[BAFU] |  |  | A |  | 176 |
 | Lärmbelastungskataster für militärische Waffen-, Schiess- und Übungsplätze | SR *814.41* <br>Art. 37, 45 SR *814.01* Art. 44 | VBS <br>[BAFU] |  |  | A |  | 177 |
-| Zonenpläne für die Notfallplanung in der Umgebung der Kernanlagen | SR *732.33**<br>*Art. 3–5, Anhang 2 | ENSI |  |  | A | X | 178 |
+| Zonenpläne für die Notfallplanung in der Umgebung der Kernanlagen | SR *732.33 <br>*Art. 3–5, Anhang 2 | ENSI |  |  | A | X | 178 |
 | Übereinkommen zum Schutz des Kultur- und Naturgutes der Welt (UNESCO-Welterbe Kulturstätten) | SR *0.451.41* | BAK |  |  | A | X | 179 |
 | Statistischer Atlas der Schweiz | SR *510.62* <br>Art. 22 ff. SR *510.626* <br>Art. 23 | BFS |  |  | A |  | 180 |
 | Amtliches Ortschaftenverzeichnis mit Postleitzahl und Perimeter | SR *510.625* <br>Art. 24 | swisstopo |  |  | A | X | 181 |
@@ -760,7 +760,7 @@ Anhang 1
 | Kantonale Ausnahmetransportrouten | SR *741.11* Art. 78 ff. | Kantone [ASTRA] |  |  | A | X | 184 |
 | Rodungen und Rodungsersatz | SR *921.0* <br>Art. 5, 7 SR *921.01* <br>Art. 7, 8 | Kantone <br>[BAFU] |  |  | A |  | 185 |
 | Bundesinventar der Trockenwiesen und ‑weiden von nationaler Bedeutung | SR *451*<br>Art. 18*a* SR *451.37* <br>Art. 1 ff. | BAFU |  |  | A | X | 186 |
-| Pärke von nationaler Bedeutung | SR *451**<br>*Art. 23*e*–23*h* | Kantone <br>[BAFU] |  |  | A |  | 187 |
+| Pärke von nationaler Bedeutung | SR *451<br>*Art. 23*e*–23*h* | Kantone <br>[BAFU] |  |  | A |  | 187 |
 | Kantonales Inventar der Kulturgüter von regionaler und lokaler Bedeutung | SR *520.31* Art. 2 | Kantone <br>[BABS] |  |  | A |  | 188 |
 | Kantonales Inventar der Trockenwiesen und ‑weiden von nationaler, regionaler und lokaler Bedeutung | SR *451*<br>Art. 18*a*, 18*b* SR *451.37* Art. 4 | Kantone <br>[BAFU] |  |  | A | X | 189 |
 | Gewässerraum | SR *814.20* Art. 36*a* SR *814.201* Art. 41*a*, 41*b* | Kantone [BAFU] |  | X | A | X | 190 |
@@ -793,12 +793,13 @@ Anhang 1
 | Projektierungszonen Leitungen mit einer Nennspannung von 220 kV oder höher | SR *734.0* Art. 18 | BFE |  | X | A | X | 217 |
 | Baulinien Starkstromanlagen | SR *734.0* Art. 18*b* | BFE |  | X | A | X | 218 |
 | Elektrische Anlagen mit einer Nennspannung von über 36 kV | SR *734.0* Art. 26*a* | Werksbetreiber<br>[BFE] |  |  | A | X | 219 |
-| Überflutungskarten für Stauanlagen unter Bundesaufsicht | SR *721.101**<br>*Art. 2, 3 <br>Abs. 2, 10, 22, 24 SR *721.101.1* Art. 25 Abs. 1 Bst. a | Werksbetreiber [BFE] |  |  | B |  | 220 |
+| Überflutungskarten für Stauanlagen unter Bundesaufsicht | SR *721.101 <br>*Art. 2, 3 <br>Abs. 2, 10, 22, 24 SR *721.101.1* Art. 25 Abs. 1 Bst. a | Werksbetreiber [BFE] |  |  | B |  | 220 |
 | Elektrizitätsproduktionsanlagen | SR *730.0*Art. 56 Abs. 1 Bst. h SR *730.01* Art. 69*a* | BFE |  |  | A | X | 221 |
 | Rohrleitungsanlagen | SR *746.12* Art. 45 | Werksbetreiber <br>[BFE] |  |  | A | X | 222 |
 | Rohrleitungsanlagen: Schutzbereiche | SR *746.12* Art. 44 | Werksbetreiber <br>[BFE] |  |  | A | X | 223 |
 | Lage und Schutzbereiche von Rohrleitungsanlagen im Bereich militärische Anlagen | SR *746.12* <br>Art. 44, 45 | VBS [BFE] |  |  | B |  | 224 |
 | Lage und Schutzbereiche von Rohrleitungsanlagen im Bereich geschützte militärische Anlagen im Sinne des Bundesgesetzes über den Schutz militärischer Anlagen | SR *510.518*<br>Art. 1 SR *746.12* <br>Art. 44, 45 | VBS [BFE] |  |  | C |  | 225 |
+| Sachplan Verkehr Teil unterirdischer Gütertransport | SR *749.1* Art. 7 SR *700.1* Art. 14 ff. | BAV [ARE] |  |  | A | X | 226 |
 
 Anhang 2
 
@@ -808,7 +809,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^35]
+…[^35]
 
 [^1]: SR 510.62
 [^2]: Fassung gemäss Anhang Ziff. 3 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
