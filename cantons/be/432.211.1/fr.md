@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211483/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'école obligatoire (OEO)
-du 10.01.2013 (état au 01.01.2022)
+du 10.01.2013 (état au 01.08.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 7a, alinéa 2d, 12, alinéas 1 et 2, 12a, alinéa 2, 25, alinéa 3, 26,
@@ -330,7 +330,7 @@ Est réputée période de subventionnement l’année scolaire.
 Art. 19
 Barème de subvention
 1
-Une subvention de 16 francs est octroyée pour chaque élève ayant directement accès au travail social en milieu scolaire.
+Une subvention de 16.05 francs est octroyée pour chaque élève ayant directement accès au travail social en milieu scolaire. *
 2
 
 Si la subvention calculée conformément à l’alinéa 1 dépasse dix pour cent
@@ -1647,6 +1647,7 @@ Décision
 10.11.2021
 10.11.2021
 10.11.2021
+09.06.2022
 
 432.211.1
 Entrée en vigueur
@@ -1671,6 +1672,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2022
 
 Elément
 
@@ -1699,6 +1701,7 @@ Art. 37d
 Art. 37e
 Titre T1
 Art. T1-1
+Art. 19 al. 1
 
 introduit
 introduit
@@ -1721,6 +1724,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 
 21-112
 21-112
@@ -1743,6 +1747,7 @@ introduit
 21-112
 21-112
 21-112
+22-050
 
 432.211.1
 
@@ -1782,6 +1787,7 @@ Titre 8.2
 Art. 15a
 Art. 16 al. 1, a
 Art. 16 al. 1, d
+Art. 19 al. 1
 Art. 19 al. 2
 Art. 19 al. 3
 Art. 20 al. 1
@@ -1793,7 +1799,6 @@ Art. 20c
 Art. 20d
 Art. 20e
 Art. 20e al. 2
-Art. 20f
 
 10.01.2013
 18.12.2019
@@ -1824,6 +1829,7 @@ Art. 20f
 10.11.2021
 10.11.2021
 10.11.2021
+09.06.2022
 10.11.2021
 10.11.2021
 10.11.2021
@@ -1835,7 +1841,6 @@ Art. 20f
 18.12.2019
 18.12.2019
 10.11.2021
-18.12.2019
 
 Entrée en vigueur
 01.08.2013
@@ -1867,6 +1872,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1878,7 +1884,6 @@ Entrée en vigueur
 01.09.2020
 01.09.2020
 01.01.2022
-01.09.2020
 
 Modification
 
@@ -1916,6 +1921,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -1924,7 +1930,6 @@ introduit
 introduit
 introduit
 modifié
-introduit
 
 13-9
 20-004
@@ -1955,6 +1960,7 @@ introduit
 21-112
 21-112
 21-112
+22-050
 21-112
 21-112
 21-112
@@ -1966,7 +1972,6 @@ introduit
 20-004
 20-004
 21-112
-20-004
 
 27
 
@@ -1976,6 +1981,7 @@ Elément
 
 Décision
 
+Art. 20f
 Art. 20f al. 1
 Art. 20g
 Art. 20g al. 1
@@ -2019,8 +2025,8 @@ Art. 31g
 Titre 12.2.3
 Art. 31h
 Art. 31i
-Art. 31k
 
+18.12.2019
 10.11.2021
 18.12.2019
 10.11.2021
@@ -2038,7 +2044,6 @@ Art. 31k
 10.11.2021
 10.11.2021
 18.12.2019
-10.11.2021
 10.11.2021
 10.11.2021
 10.11.2021
@@ -2067,6 +2072,7 @@ Art. 31k
 10.11.2021
 
 Entrée en vigueur
+01.09.2020
 01.01.2022
 01.09.2020
 01.01.2022
@@ -2084,7 +2090,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.09.2020
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2116,6 +2121,7 @@ Modification
 
 Référence ROB
 
+introduit
 modifié
 introduit
 modifié
@@ -2159,8 +2165,8 @@ introduit
 introduit
 introduit
 introduit
-introduit
 
+20-004
 21-112
 20-004
 21-112
@@ -2178,7 +2184,6 @@ introduit
 21-112
 21-112
 20-004
-21-112
 21-112
 21-112
 21-112
@@ -2214,6 +2219,7 @@ Elément
 
 Décision
 
+Art. 31k
 Art. 31l
 Art. 31m
 Art. 31n
@@ -2257,8 +2263,10 @@ Art. T1-1
 10.11.2021
 10.11.2021
 10.11.2021
+10.11.2021
 
 Entrée en vigueur
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2292,6 +2300,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 abrogé
 abrogé
 introduit
@@ -2307,6 +2316,7 @@ introduit
 introduit
 introduit
 
+21-112
 21-112
 21-112
 21-112

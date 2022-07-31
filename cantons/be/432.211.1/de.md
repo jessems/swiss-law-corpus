@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211483/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.1
 
 Volksschulverordnung (VSV)
-vom 10.01.2013 (Stand 01.01.2022)
+vom 10.01.2013 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 7a Absatz 2d, 12 Absätze 1 und 2, 12a Absatz 2, 25 Ab satz 3, 26 Absätze 3 und 4, 27 Absatz 6, 46 Absatz 4, 46a Absatz 3, 47 Absätze 3 und 4, 48 Absatz 3, 49a Absatz 6, 49a1 Absatz 4, 49a2 Absatz 2 Buchsta be b, 49e Absatz 2, 49f Absatz 1, 58 Absatz 7, 60a Absatz 5, 61 Absatz 7
@@ -303,7 +303,7 @@ Als Beitragsperiode gilt das Schuljahr.
 Art. 19
 Beitragsansatz
 1
-Für jede Schülerin und jeden Schüler mit direktem Zugang zur Schulsozialarbeit wird ein Beitrag von 16 Franken gewährt.
+Für jede Schülerin und jeden Schüler mit direktem Zugang zur Schulsozialarbeit wird ein Beitrag von 16.05 Franken gewährt. *
 2
 
 Übersteigt der nach Absatz 1 errechnete Beitrag zehn Prozent der effektiven
@@ -1608,6 +1608,7 @@ Beschluss
 10.11.2021
 10.11.2021
 10.11.2021
+09.06.2022
 
 24
 Inkrafttreten
@@ -1630,6 +1631,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2022
 
 Element
 Art. 31n
@@ -1651,6 +1653,7 @@ Art. 37d
 Art. 37e
 Titel T1
 Art. T1-1
+Art. 19 Abs. 1
 
 Änderung
 eingefügt
@@ -1672,6 +1675,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 21-112
@@ -1693,6 +1697,7 @@ BAG-Fundstelle
 21-112
 21-112
 21-112
+22-050
 
 25
 
@@ -1729,6 +1734,7 @@ Titel 8.2
 Art. 15a
 Art. 16 Abs. 1, a
 Art. 16 Abs. 1, d
+Art. 19 Abs. 1
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 20 Abs. 1
@@ -1741,7 +1747,6 @@ Art. 20d
 Art. 20e
 Art. 20e Abs. 2
 Art. 20f
-Art. 20f Abs. 1
 
 Beschluss
 10.01.2013
@@ -1773,6 +1778,7 @@ Beschluss
 10.11.2021
 10.11.2021
 10.11.2021
+09.06.2022
 10.11.2021
 10.11.2021
 10.11.2021
@@ -1785,7 +1791,6 @@ Beschluss
 18.12.2019
 10.11.2021
 18.12.2019
-10.11.2021
 
 Inkrafttreten
 01.08.2013
@@ -1817,6 +1822,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1829,7 +1835,6 @@ Inkrafttreten
 01.09.2020
 01.01.2022
 01.09.2020
-01.01.2022
 
 Änderung
 Erstfassung
@@ -1864,6 +1869,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1873,7 +1879,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
 13-9
@@ -1905,6 +1910,7 @@ BAG-Fundstelle
 21-112
 21-112
 21-112
+22-050
 21-112
 21-112
 21-112
@@ -1917,10 +1923,10 @@ BAG-Fundstelle
 20-004
 21-112
 20-004
-21-112
 
 432.211.1
 Element
+Art. 20f Abs. 1
 Art. 20g
 Art. 20g Abs. 1
 Art. 24 Abs. 1
@@ -1965,27 +1971,26 @@ Art. 31h
 Art. 31i
 Art. 31k
 Art. 31l
-Art. 31m
 
 26
 Beschluss
-18.12.2019
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
-10.11.2021
 10.11.2021
 18.12.2019
 10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
+18.12.2019
 10.11.2021
 10.11.2021
 10.11.2021
@@ -2016,23 +2021,23 @@ Beschluss
 10.11.2021
 
 Inkrafttreten
-01.09.2020
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
 01.01.2022
 01.09.2020
 01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.09.2020
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2063,6 +2068,7 @@ Inkrafttreten
 01.01.2022
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -2107,26 +2113,25 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 BAG-Fundstelle
-20-004
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
-21-112
 21-112
 20-004
 21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+21-112
+20-004
 21-112
 21-112
 21-112
@@ -2158,6 +2163,7 @@ BAG-Fundstelle
 
 27
 Element
+Art. 31m
 Art. 31n
 Art. 31o
 Art. 31p
@@ -2199,8 +2205,10 @@ Beschluss
 10.11.2021
 10.11.2021
 10.11.2021
+10.11.2021
 
 Inkrafttreten
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2227,6 +2235,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
@@ -2243,6 +2252,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+21-112
 21-112
 21-112
 21-112
