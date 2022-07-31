@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7289/show_as_json"
+version: "2022-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Mittelschulunterricht
 
 (MSR)
 
-vom 26.05.2021 (Fassung in Kraft getreten am 01.02.2022)
+vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -652,7 +652,7 @@ beschliesst:
 
 <sup>1</sup> Um die Qualität und Kohärenz des Freiburger Bildungssystems sowie dessen Steuerung sicherzustellen, können die Daten der Schulzeugnisse der Schülerinnen und Schüler am Ende des ersten Semesters und/oder des ersten Studienjahres den Direktionen der betroffenen Orientierungsschulen bekanntgegeben werden.
 
-<sup>2</sup> Um den Zugang zu den elektronischen Dienstleistungen im Bildungswesen zu erleichtern, dürfen folgende Daten von Schülerinnen und Schülern sowie des Lehr- und Verwaltungspersonals an die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragte Föderation der Identitätsdienste im Bildungsraum Schweiz bekanntgeben werden:
+<sup>2</sup> Um den Zugang zu den elektronischen Dienstleistungen im Bildungswesen zu erleichtern, dürfen folgende Daten von Schülerinnen und Schülern sowie des Lehr- und Verwaltungspersonals an die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragte Föderation der Identitätsdienste im Bildungsraum Schweiz zur Bearbeitung bekanntgegeben werden:
 
 - a) Vorname und Name,
 - b) Geburtsdatum,
@@ -660,7 +660,7 @@ beschliesst:
 - d) Rolle oder Funktion,
 - e) Schule, Bildungsgang, Stufe,
 - f) Wohnsitzkanton,
-- g) technischer Identifikator.
+- g) technischer Identifikator (AHVN13).
 
 <sup>3</sup> Um die Organisation der überbetrieblichen Kurse und Prüfungen des betrieblichen Teils der Vollzeit-Handelsmittelschulausbildung zu ermöglichen, können die folgenden Daten an die vom SBFI anerkannten Ausbildungs- und Prüfungsbranchen übermittelt werden:
 
@@ -1215,6 +1215,8 @@ beschliesst:
 | 04.03.2022 | Art. 116 Abs. 3 | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 117 Abs. 1, b) | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 117 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 14.06.2022 | Art. 71 Abs. 2 | geändert | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 71 Abs. 2, g) | geändert | 01.08.2022 | 2022_066 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1249,6 +1251,8 @@ beschliesst:
 | Art. 68 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 68 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 70 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 71 Abs. 2 | geändert | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 71 Abs. 2, g) | geändert | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 73 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 74 Abs. 5 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 82 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
