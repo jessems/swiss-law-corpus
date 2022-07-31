@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/413.211-110.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/413.211-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Mittelschulverordnung
+Mittelschulverordnung (MSV)[^1]
 
-(vom 26. Januar 2000)[^1]
+(vom 26. Januar 2000)[^2]
 
 Der Regierungsrat beschliesst:
 
@@ -20,19 +20,19 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Mitglieder
 
-<sup>1</sup> Die Bildungsdirektion bestellt für jede kantonale Mittelschule eine Schulkommission. Diese umfasst in der Regel sieben bis elf Mitglieder.[^2]
+<sup>1</sup> Die Bildungsdirektion bestellt für jede kantonale Mittelschule eine Schulkommission. Diese umfasst in der Regel sieben bis elf Mitglieder.[^3]
 
 <sup>2</sup> Der Schulkommission gehören insbesondere Persönlichkeiten aus den Bereichen Wirtschaft, Kultur, Volksschule und Hochschule an.
 
-<sup>3</sup> Das Mittelschul- und Berufsbildungsamt sucht auf Beginn einer Legislatur mittels Ausschreibung in öffentlichen Publikationsorganen und direkter Anfrage Ersatz für ausscheidende Mitglieder. Auf die öffentliche Ausschreibung kann verzichtet werden, wenn im Laufe der Legislatur Vakanzen zu besetzen sind.[^3]
+<sup>3</sup> Das Mittelschul- und Berufsbildungsamt sucht auf Beginn einer Legislatur mittels Ausschreibung in öffentlichen Publikationsorganen und direkter Anfrage Ersatz für ausscheidende Mitglieder. Auf die öffentliche Ausschreibung kann verzichtet werden, wenn im Laufe der Legislatur Vakanzen zu besetzen sind.[^4]
 
 ###### § 2 Präsidium
 
-<sup>1</sup> Die Bildungsdirektion bestimmt die Präsidentin oder den Präsidenten der Schulkommission.[^4]
+<sup>1</sup> Die Bildungsdirektion bestimmt die Präsidentin oder den Präsidenten der Schulkommission.[^5]
 
 <sup>2</sup> Die Schulkommission wählt aus ihrem Kreis eine Vizepräsidentin oder einen Vizepräsidenten.
 
-###### § 3[^3] Präsidentenkonferenz
+###### § 3[^4] Präsidentenkonferenz
 
 <sup>1</sup> Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidentenkonferenz.
 
@@ -60,7 +60,7 @@ Der Regierungsrat beschliesst:
 
 <sup>1</sup> Über die Sitzungen wird ein Protokoll geführt, das insbesondere die Beschlüsse enthält.
 
-<sup>2</sup> Das Protokoll wird den Mitgliedern der Schulkommission, der Schulleitung, der Vertreterin oder dem Vertreter der Lehrerschaft sowie dem Mittelschul- und Berufsbildungsamt zugestellt.[^3]
+<sup>2</sup> Das Protokoll wird den Mitgliedern der Schulkommission, der Schulleitung, der Vertreterin oder dem Vertreter der Lehrerschaft sowie dem Mittelschul- und Berufsbildungsamt zugestellt.[^4]
 
 ###### § 7 Sekretariat
 
@@ -76,9 +76,9 @@ Der Regierungsrat beschliesst:
 
 <sup>2</sup> Der Gesamtkonvent unterbreitet der Schulkommission seinen Antrag, in den weitere Bewerberinnen und Bewerber aufgenommen werden können.
 
-<sup>3</sup> Die Schulkommission stellt dem Mittelschul- und Berufsbildungsamt zuhanden der Bildungsdirektion und des Regierungsrates Antrag auf Ernennung der Mitglieder der Schulleitung. Die Schulkommission würdigt dabei den Antrag des Gesamtkonvents.[^3]
+<sup>3</sup> Die Schulkommission stellt dem Mittelschul- und Berufsbildungsamt zuhanden der Bildungsdirektion und des Regierungsrates Antrag auf Ernennung der Mitglieder der Schulleitung. Die Schulkommission würdigt dabei den Antrag des Gesamtkonvents.[^4]
 
-<sup>4</sup> Bei Erneuerungswahlen werden die Stellen nicht öffentlich ausgeschrieben. Die Schulkommission holt die Stellungnahme des Gesamtkonvents ein und stellt dem Mittelschul- und Berufsbildungsamt zuhanden der Bildungsdirektion und des Regierungsrates Antrag.[^3]
+<sup>4</sup> Bei Erneuerungswahlen werden die Stellen nicht öffentlich ausgeschrieben. Die Schulkommission holt die Stellungnahme des Gesamtkonvents ein und stellt dem Mittelschul- und Berufsbildungsamt zuhanden der Bildungsdirektion und des Regierungsrates Antrag.[^4]
 
 ###### § 9 Rektorin oder Rektor
 
@@ -96,8 +96,8 @@ Der Regierungsrat beschliesst:
 
 <sup>2</sup> Zur Teilnahme mit Antrags- und Stimmrecht sind verpflichtet:
 
-- a. Lehrpersonen mit besonderen Aufgaben gemäss § 3 Abs. 1 lit. c der Mittel- und Berufsschullehrerverordnung[^5],
-- b. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b der Mittel- und Berufsschullehrerverordnung[^5], sofern sie für ein Pensum von mindestens 20% angestellt sind und insgesamt mindestens zwölf Jahreslektionen (Normallektionen) an der Schule unterrichtet haben.
+- a. Lehrpersonen mit besonderen Aufgaben gemäss § 3 Abs. 1 lit. c der Mittel- und Berufsschullehrerverordnung[^6],
+- b. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b der Mittel- und Berufsschullehrerverordnung[^6], sofern sie für ein Pensum von mindestens 20% angestellt sind und insgesamt mindestens zwölf Jahreslektionen (Normallektionen) an der Schule unterrichtet haben.
 
 <sup>3</sup> Die Schulkommission kann für besondere Lehrerkategorien, wie Instrumental- und Sologesangslehrkräfte, Sonderregelungen treffen.
 
@@ -151,7 +151,7 @@ Die Präsidentin oder der Präsident kann für einzelne Geschäfte dem Gesamtkon
 
 ###### § 19 Zusammenarbeit
 
-Eltern volljähriger[^6]
+Eltern volljähriger[^7]
 
 Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schulangelegenheiten informiert, sofern sie für den Unterhalt dieser Schülerinnen und Schüler aufkommen.
 
@@ -163,13 +163,15 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>2</sup> Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann. Massgebend sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
 
-# 6. Absenzen, Dispensationen und Jokertage[^7]
+<sup>3</sup> Über Umteilungen, die das Liceo artistico betreffen, entscheidet die Schulleitung des Liceo artistico insbesondere aufgrund der künstlerischen Eignung der Schülerinnen und Schüler. Die Schulleitung bestimmt die einzureichenden Unterlagen. Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann.[^8]
 
-###### § 21[^8] Geltungsbereich
+# 6. Absenzen, Dispensationen und Jokertage[^9]
+
+###### § 21[^10] Geltungsbereich
 
 §§ 22–35 gelten nicht für die Kantonale Maturitätsschule für Erwachsene.
 
-###### § 22[^8] Absenzen – a. Grundsatz
+###### § 22[^10] Absenzen – a. Grundsatz
 
 <sup>1</sup> Eine Abwesenheit gilt als Absenz, wenn eine Schülerin oder ein Schüler dem Unterricht ganz oder teilweise fernbleibt:
 
@@ -179,7 +181,7 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>2</sup> Als entschuldigt gilt eine Absenz, für welche die Schülerin oder der Schüler einen Entschuldigungsgrund nachweisen kann.
 
-###### § 23[^8] b. Entschuldigungsgründe
+###### § 23[^10] b. Entschuldigungsgründe
 
 <sup>1</sup> Als Entschuldigungsgründe gelten:
 
@@ -189,7 +191,7 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>2</sup> Die Schulleitung kann im Einzelfall weitere besondere Umstände als Entschuldigungsgründe anerkennen.
 
-###### § 24[^8] Dispensationen – a. Grundsatz
+###### § 24[^10] Dispensationen – a. Grundsatz
 
 <sup>1</sup> Möchte eine Schülerin oder ein Schüler dem Unterricht aus vorhersehbaren Gründen fernbleiben, ersucht sie oder er vorgängig um Dispensation.
 
@@ -211,7 +213,7 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>2</sup> Die Schulleitung kann im Einzelfall weitere besondere Umstände als Dispensationsgründe anerkennen.
 
-###### § 26[^7] Gesuch – a. Form
+###### § 26[^9] Gesuch – a. Form
 
 <sup>1</sup> Schülerinnen und Schüler reichen das Gesuch um Entschuldigung einer Absenz oder um Dispensation schriftlich und unterzeichnet der Schulleitung oder der von ihr bezeichneten Stelle ein und legen die von der Schulleitung bezeichneten Unterlagen bei.
 
@@ -219,7 +221,7 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>3</sup> Bis zur Volljährigkeit ist das Gesuch durch die Inhaberin oder den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte zu unterzeichnen.
 
-###### § 27[^7] b. ärztliches Zeugnis
+###### § 27[^9] b. ärztliches Zeugnis
 
 <sup>1</sup> Bleiben Schülerinnen und Schüler dem Unterricht wegen Krankheit oder Unfall fern, reichen sie mit dem Gesuch ein ärztliches Zeugnis ein bei
 
@@ -229,18 +231,18 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>2</sup> Die Schulleitung kann eine Untersuchung bei einer von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt anordnen, wenn begründete Zweifel an der Richtigkeit des ärztlichen Zeugnisses bestehen.
 
-###### § 28[^7] c. Frist
+###### § 28[^9] c. Frist
 
 Schülerinnen und Schüler reichen das Gesuch ein bei
 
 - a. Absenzen, sobald es die Umstände erlauben,
 - b. Dispensationen mindestens 14 Tage im Voraus.
 
-###### § 29[^7] d. Entscheid
+###### § 29[^9] d. Entscheid
 
 Die Schulleitung oder die von ihr bezeichnete Stelle entscheidet über das Gesuch schriftlich.
 
-###### § 30[^7] Jokertage – a. Grundsatz
+###### § 30[^9] Jokertage – a. Grundsatz
 
 <sup>1</sup> Schülerinnen und Schüler können dem Unterricht während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
 
@@ -248,13 +250,13 @@ Die Schulleitung oder die von ihr bezeichnete Stelle entscheidet über das Gesuc
 
 <sup>3</sup> Nicht bezogene Jokertage verfallen am Ende jedes Schuljahres.
 
-###### § 31[^7] b. Mitteilung
+###### § 31[^9] b. Mitteilung
 
 <sup>1</sup> Schülerinnen und Schüler teilen der Schulleitung oder der von ihr bezeichneten Stelle den Bezug eines Jokertages mindestens 14 Tage im Voraus schriftlich mit.
 
 <sup>2</sup> Bis zur Volljährigkeit ist die Mitteilung durch die Inhaberin oder den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte zu unterzeichnen.
 
-###### § 32[^7] c. Sperrtage
+###### § 32[^9] c. Sperrtage
 
 <sup>1</sup> Die Schulleitung kann bestimmen, dass bei besonderen Veranstaltungen wie Sporttagen oder Projektwochen keine Jokertage bezogen werden können.
 
@@ -262,67 +264,69 @@ Die Schulleitung oder die von ihr bezeichnete Stelle entscheidet über das Gesuc
 
 <sup>3</sup> Die Schulleitung teilt die Sperrtage zu Beginn jedes Semesters mit.
 
-###### § 33[^7] d. Ablehnung
+###### § 33[^9] d. Ablehnung
 
 Die Schulleitung oder die von ihr bezeichnete Stelle teilt der Schülerin oder dem Schüler eine Ablehnung schriftlich mit.
 
-###### § 34[^7] Vermerk im Zeugnis
+###### § 34[^9] Vermerk im Zeugnis
 
 Das Zeugnis enthält keine Angaben zu Absenzen, Dispensationen und Jokertagen. Davon ausgenommen ist der Vermerk, dass eine Schülerin oder ein Schüler von einem Fach vollständig dispensiert worden ist.
 
-###### § 35[^7] Nachholen von Unterrichtsstoff und Leistungsbeurteilungen
+###### § 35[^9] Nachholen von Unterrichtsstoff und Leistungsbeurteilungen
 
 <sup>1</sup> Schülerinnen und Schüler, die den Unterricht wegen einer Absenz, einer Dispensation oder eines Jokertages verpassen, holen den versäumten Unterrichtsstoff selbstständig nach.
 
 <sup>2</sup> Sie holen Leistungsbeurteilungen vor oder nach. Die zuständige Lehrperson kann Ausnahmen gewähren.
 
-# 7.[^9] Finanzen
+# 7.[^11] Finanzen
 
-###### § 36[^10][^9] Kostenbeitrag der Gemeinden
+###### § 36[^12][^11] Kostenbeitrag der Gemeinden
 
-<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^11] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
+<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^13] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
 
 <sup>2</sup> Bei der Berechnung der Freigrenze von 5 Prozent werden nur Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen berücksichtigt.
 
 <sup>3</sup> Als in einer Gemeinde wohnhaft gelten Schülerinnen und Schüler, deren tatsächlicher Aufenthaltsort in der Gemeinde ist.
 
-<sup>4</sup> Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei den Mittelschulen, bereinigt um die Abgänge nach der Probezeit.[^2]
+<sup>4</sup> Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei den Mittelschulen, bereinigt um die Abgänge nach der Probezeit.[^3]
 
 <sup>5</sup> Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
 
-###### § 37[^12][^9] Entschädigung
+###### § 37[^14][^11] Entschädigung
 
 Die Bildungsdirektion regelt die Entschädigung für die Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
 
-# 8.[^9] Übergangs- und Schlussbestimmungen
+# 8.[^11] Übergangs- und Schlussbestimmungen
 
-###### § 38[^9] Professortitel
+###### § 38[^11] Professortitel
 
-Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^13] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
+Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^15] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
 
-###### § 39[^9] Zugehörigkeit zum Gesamtkonvent
+###### § 39[^11] Zugehörigkeit zum Gesamtkonvent
 
-Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung[^5] gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
+Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung[^6] gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
 
-###### § 40[^9] Amtszeitbeschränkung
+###### § 40[^11] Amtszeitbeschränkung
 
 Die für die Anwendung der Amtszeitbeschränkung massgebliche Amtszeit beginnt mit dem Frühlingssemester 2000.
 
-###### § 41[^9] Inkrafttreten
+###### § 41[^11] Inkrafttreten
 
 Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 
-[^1]: OS 56, 58.
-[^2]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 257; ABl 2013-06-07). In Kraft seit 19. August 2013.
-[^3]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 230; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^4]: Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
-[^5]: LS 413.111.
-[^6]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^7]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^8]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^9]: Nummerierung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^10]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
-[^11]: LS 413.21.
-[^12]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
-[^13]: Aufgehoben.
-[^14]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^1]: Fassung gemäss RRB vom 3. April 2019 (OS 74, 351; ABl 2019-04-12). In Kraft seit 1. August 2022 (OS 76, 266).
+[^2]: OS 56, 58.
+[^3]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 257; ABl 2013-06-07). In Kraft seit 19. August 2013.
+[^4]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 230; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^5]: Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
+[^6]: LS 413.111.
+[^7]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^8]: Eingefügt durch RRB vom 3. April 2019 (OS 74, 351; ABl 2019-04-12). In Kraft seit 1. August 2022 (OS 76, 266).
+[^9]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^10]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^11]: Nummerierung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^12]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^13]: LS 413.21.
+[^14]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
+[^15]: Aufgehoben.
+[^16]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
