@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/219201/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur le statut du corps enseignant (ODSE)
-du 15.06.2007 (état au 01.03.2022)
+du 15.06.2007 (état au 01.08.2022)
 
 La Direction de l'instruction publique du canton de Berne,
 vu l'article 27, alinéa 3 de la loi du 20 janvier 1993 sur le statut du corps enseignant (LSE)1), l'article 11a, l'article 18, alinéa 4, l'article 29, alinéa 5, l'article 39,
@@ -394,7 +394,8 @@ d’intégration totale ou partielle d’un ou d’une élève présentant un ha
 b * de composition difficile des classes,
 c * de coordination, d'organisation, de conduite et d'évaluation des cours intensifs de français ou d'allemand langue seconde mis en place en vertu
 de l'article 7 de l'ordonnance de Direction du 30 août 2008 régissant les
-mesures pédagogiques particulières à l'école enfantine et à l'école obligatoire (ODMPP)1).
+mesures de pédagogie spécialisée ordinaires et les mesures de soutien
+relevant de l'offre ordinaire de l’école obligatoire (ODMO) 1).
 2
 Dans les cas énoncés à l’alinéa 1, les membres du corps enseignant peuvent
 être déchargés d’une leçon hebdomadaire.
@@ -409,8 +410,11 @@ partagées entre les membres du corps enseignant conformément aux alinéas 2
 et 3.
 5
 
-Les membres du corps enseignant qui dispensent un enseignement spécialisé au sens des articles 6 et 7 de l’ordonnance du 19 septembre 2007 régissant
-les mesures pédagogiques particulières à l’école obligatoire (OMPP) 2) sont exclus de la décharge. *
+Les membres du corps enseignant qui dispensent des mesures de soutien
+spécialisé au sens des articles 6 et 7 de l’ordonnance du 19 septembre 2007
+régissant les mesures de pédagogie spécialisée ordinaires et les mesures de
+soutien relevant de l'offre ordinaire de l’école obligatoire (OMO) 2) sont exclus
+de la décharge. *
 Art. 16b * Décharge du corps enseignant pour les déplacements
 1
 Les membres du corps enseignant de l’école obligatoire et de l’école enfantine visés à l’article 45a OSE dont la charge de travail augmente considérablement du fait que leur engagement les oblige à se déplacer d’un lieu de travail à
@@ -418,20 +422,21 @@ un autre sont déchargés à raison
 a
 b
 c
-d
 1)
 2)
 
 d’une demi-leçon pour 500 à 1500 kilomètres par semestre,
 d’une leçon pour 1501 à 2500 kilomètres par semestre,
 d’une leçon et demie pour 2501 à 3500 kilomètres par semestre et
-de deux leçons à partir de 3501 kilomètres par semestre.
 RSB 432.271.11
 RSB 432.271.1
 
 430.251.1
+d
 
 10
+
+de deux leçons à partir de 3501 kilomètres par semestre.
 
 3.2 Relevé individuel des heures d'enseignement et décharge horaire
 Art. 17
@@ -758,6 +763,8 @@ Décision
 03.07.2020
 03.07.2020
 30.05.2022
+22.06.2022
+22.06.2022
 
 430.251.1
 Entrée en vigueur
@@ -792,6 +799,8 @@ Entrée en vigueur
 01.08.2020
 01.08.2020
 01.03.2022
+01.08.2022
+01.08.2022
 
 Elément
 
@@ -830,6 +839,8 @@ Art. 10a al. 3
 Art. 11 al. 5
 Annexe 1
 Annexe 1
+Art. 16a al. 1, c
+Art. 16a al. 5
 
 introduit
 introduit
@@ -845,9 +856,9 @@ modifié
 modifié
 introduit
 introduit
-modifié
 titre modifié
 modifié
+modifié
 introduit
 modifié
 introduit
@@ -862,6 +873,8 @@ modifié
 modifié
 Contenu modifié
 Contenu modifié
+modifié
+modifié
 
 14-46
 14-46
@@ -894,6 +907,8 @@ Contenu modifié
 20-067
 20-067
 22-046
+22-052
+22-052
 
 430.251.1
 
@@ -1145,6 +1160,8 @@ Art. 16 al. 1
 Art. 16a
 Art. 16a al. 1, b
 Art. 16a al. 1, c
+Art. 16a al. 1, c
+Art. 16a al. 5
 Art. 16a al. 5
 Art. 16b
 Titre 4
@@ -1177,7 +1194,9 @@ Annexe 1
 27.06.2008
 02.05.2018
 02.05.2018
+22.06.2022
 02.05.2018
+22.06.2022
 27.06.2008
 17.06.2010
 27.06.2008
@@ -1210,7 +1229,9 @@ Entrée en vigueur
 01.08.2008
 01.08.2018
 01.08.2018
+01.08.2022
 01.08.2018
+01.08.2022
 01.08.2008
 01.08.2010
 01.08.2008
@@ -1247,6 +1268,8 @@ introduit
 modifié
 introduit
 modifié
+modifié
+modifié
 introduit
 abrogé
 modifié
@@ -1278,7 +1301,9 @@ Contenu modifié
 08-72
 18-038
 18-038
+22-052
 18-038
+22-052
 08-72
 10-52
 08-72
