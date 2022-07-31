@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/219240/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Ende der
 a. bei Erneuerungswahlen mit der Konstituierung des neu gewählten Amtsdauer
 Kantonsrates,
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 1
 
@@ -136,7 +136,7 @@ a. Sitzungsteilnahme
 § 12. Die Kantonsratsmitglieder wahren den parlamentarischen b. parlamentaAnstand. Sie enthalten sich insbesondere beleidigender Äusserungen rischer Anstand
 und stören die Kantonsratsverhandlungen nicht durch ihr Verhalten.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 3
 
@@ -225,7 +225,7 @@ ratspräsidentin oder der abtretende Kantonsratspräsident.
 die Aufgaben der Kantonsratspräsidentin oder des Kantonsratspräsidenten, sofern diese bzw. dieser abwesend ist, im Ausstand steht oder
 zur Sache sprechen will.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 5
 
@@ -316,7 +316,7 @@ tungsdelegation.
 § 25.
 nen ein.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 1
 
@@ -408,7 +408,7 @@ a. Zusammensetzung
 4 Der Kantonsrat leistet den Fraktionen einen Beitrag zur Deckung
 der Kosten ihrer Tätigkeit. Er legt diesen in einer Verordnung fest.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 9
 
@@ -489,7 +489,7 @@ mitglieds
 2 Nach dem Ausscheiden dieses Mitglieds kann bis zur vierten Kantonsratssitzung ein anderes Kantonsratsmitglied dessen Vorstoss oder
 parlamentarische Initiative aufnehmen.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 11
 
@@ -582,7 +582,7 @@ dem nächsten Budget Bericht und stellt Antrag.
 Überweisung
 2 Er kann bis zur letzten Kantonsratssitzung im Juni eine Verlängerung der Frist um sechs Monate beantragen.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 13
 
@@ -666,7 +666,7 @@ Kantonalbank Aufschluss über deren Angelegenheiten.
 3 Anfragen werden innert dreier Monate schriftlich beantwortet.
 4 Mit der schriftlichen Antwort ist das Verfahren beendet.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 15
 
@@ -725,7 +725,7 @@ Kantonsratsgesetz (KRG)
 
 § 66. 1 Vor der Schlussabstimmung unterbreitet die Kommission Kommissionsantrag
 ihren Entwurf der Redaktionskommission.
-2 Die Kommission erstattet dem Kantonsrat Bericht und stellt Antrag. Der Bericht führt aus, welche Anträge des Regierungsrates sie aufgenommen oder abgelehnt hat.
+2 Die Kommission erstattet dem Kantonsrat Bericht und stellt Antrag. Der Bericht richtet sich nach den Vorgaben gemäss § 81 Abs. 1.21
 3 Lehnt die Kommission ihren Entwurf in der Schlussabstimmung ab,
 beantragt sie dem Kantonsrat Ablehnung der parlamentarischen Initiative.
 § 67. Mit der Ablehnung, mit dem Nichteintreten oder mit der Erledigung
@@ -754,7 +754,7 @@ Bericht und Antrag.
 der Kommission
 Antrag innert 50 Tagen nach der vorläufigen Unterstützung.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 17
 
@@ -845,7 +845,7 @@ KV unterstehen,
 d. die finanziellen und personellen Auswirkungen für den Kanton und
 die Gemeinden sowie die Kostendeckung bei der Finanzplanung,
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 19
 
@@ -908,9 +908,9 @@ beiziehen.
 3 Der Regierungsrat kann vor der Schlussabstimmung zu den Ergebnissen der Kommissionsberatung Stellung nehmen. Will er von diesem
 Recht Gebrauch machen, zeigt er dies der Kommission an. Die Kommission zieht die Stellungnahme in Beratung.
 § 86. 1 Die Kommission stellt dem Kantonsrat Antrag und erstat- d. Bericht und
-tet ihm mündlich Bericht. Sie äussert sich im Bericht zu Abweichungen Antrag an den
-Kantonsrat
-vom beim Kantonsrat eingereichten Antrag.
+tet ihm mündlich Bericht. Sie äussert sich in ihrem Bericht zu Abwei- Antrag an den
+chungen vom beim Kantonsrat eingereichten Antrag, insbesondere auch Kantonsrat
+zu den finanziellen Auswirkungen.21
 2 Lehnt die Kommission den Beratungsgegenstand in der Schlussabstimmung ab, beantragt sie dem Kantonsrat Nichteintreten. Sämtliche
 in der Kommission gestellten Anträge fallen dahin.
 3 Anträge, die in der Kommission von der Mehrheit abgelehnt wurden, können als Minderheitsanträge gestellt werden.
@@ -929,7 +929,7 @@ Tritt er nicht ein, ist das Verfahren beendet.
 3 Liegt kein Antrag auf Nichteintreten vor, kann der Kantonsrat auf
 eine Eintretensdebatte verzichten.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 21
 
@@ -1017,7 +1017,7 @@ arbeit
 des Kantons.
 a. Grundsatz
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 23
 
@@ -1100,7 +1100,7 @@ Ziele zu erreichen,
 d. Veränderungen in den Organen,
 e. wesentliche Unterbeteiligungen,
 f. wichtige finanzielle Eckwerte,
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 25
 
@@ -1178,7 +1178,7 @@ rolle eine Parlamentarische Untersuchungskommission zur Ermittlung
 der Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen
 einsetzen.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 27
 
@@ -1277,7 +1277,7 @@ den Kantonsrat erhalten die Personen, die Gegenstand eines Verfahrens
 einer Parlamentarischen Untersuchungskommission bilden, Gelegenheit,
 sich zu den Teilen des Berichtsentwurfs zu äussern, die sie betreffen.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 29
 
@@ -1367,7 +1367,7 @@ Geschäftsleitung eingereicht.
 Schluss, das angezeigte Verhalten erfülle keinen Straftatbestand, kann
 die Geschäftsleitung Nichteintreten beschliessen.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 31
 
@@ -1459,7 +1459,7 @@ oder ihren Wohnsitz ausserhalb der Schweiz hat.
 3 Der Kostenvorschuss beträgt die Höhe der mutmasslichen Gebühren und Verfahrenskosten.
 4 Wird der Kostenvorschuss nicht rechtzeitig geleistet, wird die Eingabe nicht behandelt.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 33
 
@@ -1550,8 +1550,10 @@ Inkrafttreten: 1. Mai 2020 (LS 171.21).
 19 Text siehe OS 74, 387.
 20 Eingefügt durch G vom 27. Januar 2020 (OS 75, 227; ABl 2019-11-08). In Kraft
 seit 1. Mai 2020.
+21 Fassung gemäss G vom 14. März 2022 (OS 77, 315; ABl 2021-07-09). In Kraft
+seit 1. August 2022.
 2
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 35
