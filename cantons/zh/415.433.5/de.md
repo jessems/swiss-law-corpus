@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.433.5"
 title: "Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/415.433.5-109.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/415.433.5-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23467"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -127,23 +127,7 @@ Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung 
 
 Studentische Arbeiten können zum Zweck der Überprüfung auf Plagiate unter Einsatz entsprechender Software bearbeitet werden. Zu diesem Zweck können geeignete Dienstleister im In- oder Ausland beauftragt werden.
 
-###### § 13[^4] Studienzeit und Gebühren
-
-<sup>1</sup> In den ersten 12 Semestern des Bachelor- wie auch des Masterstudiums sind die Studiengebühren gemäss der Verordnung über die Studiengebühren an der Universität Zürich vom 5. März 2012[^5] zu entrichten. Die Zählung beginnt mit dem ersten Semester nach der Immatrikulation an der UZH.
-
-<sup>2</sup> Überschreitet die oder der Studierende die Studienzeit gemäss Abs. 1 und liegt keine bewilligte Verlängerung nach § 14 vor, verdoppelt sich die Studiengebühr gemäss der Verordnung über die Studiengebühren an der Universität Zürich[^5].
-
-<sup>3</sup> Die oder der Studierende erhält am Ende des 11. Semesters nach Immatrikulation mit dem Leistungsausweis die Aufforderung, unverzüglich mit der Studienberatung Kontakt aufzunehmen, um einen individuellen Studienplan auszuarbeiten.
-
-###### § 14[^4] Antrag auf Verlängerung
-
-<sup>1</sup> Bei Vorliegen von wichtigen Gründen kann die oder der Studierende beim Studiendekanat eine Verlängerung der Studienzeit, für welche die einfache Studiengebühr zu entrichten ist, um zwei Semester beantragen. Der Antrag ist zu begründen und innerhalb von 30 Tagen nach Erhalt des Leistungsausweises einzureichen.
-
-<sup>2</sup> Die Studienprogrammdirektorin oder der Studienprogrammdirektor entscheidet in der Regel innert 30 Tagen über den Antrag. Sie oder er kann weitere Nachweise anfordern oder Berichte einholen.
-
-<sup>3</sup> Wird kein Antrag eingereicht oder lehnt die Studienprogrammdirektorin oder der Studienprogrammdirektor den Antrag ab, verdoppelt sich die Studiengebühr gemäss der Verordnung über die Studiengebühren an der Universität Zürich[^5].
-
-<sup>4</sup> Anträge auf Verlängerung können mehrfach gestellt werden.
+§§ 13 und 14.[^4]
 
 ###### § 15 Informationspflicht
 
@@ -205,8 +189,7 @@ Die Studienprogrammdirektorin oder der Studienprogrammdirektor bestimmt für sä
 
 <sup>1</sup> Leistungsnachweise sind insbesondere:
 
-- mündliche und/oder schriftliche und/oder praktische Prüfungen,
-- anwendungsorientierte Prüfungen,
+- mündliche und/oder schriftliche und/oder praktische Prüfungen, – anwendungsorientierte Prüfungen,
 - schriftliche Arbeiten,
 - Referate,
 - Übungen,
@@ -321,9 +304,7 @@ Die Bachelorstudiengänge vermitteln den Studierenden Grundlagenwissen und die F
 
 <sup>1</sup> Ein Bachelorstudiengang umfasst 180 ECTS Credits. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von sechs Semestern.
 
-<sup>2</sup> Innerhalb der Bachelorstudiengänge ist folgender Umfang möglich:
-
-- Mono-Studienprogramm im Umfang von 180 ECTS Credits.
+<sup>2</sup> Innerhalb der Bachelorstudiengänge ist folgender Umfang möglich: – Mono-Studienprogramm im Umfang von 180 ECTS Credits.
 
 <sup>3</sup> Die Studienordnung legt das Angebot sowie mögliche Schwerpunkte der Studienprogramme fest.
 
@@ -495,5 +476,4 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlus
 [^1]: OS 74, 520; Begründung siehe ABl 2019-09-06.
 [^2]: Inkrafttreten: 1. August 2020.
 [^3]: LS 415.31.
-[^4]: Noch nicht in Kraft.
-[^5]: LS 415.321.
+[^4]: Aufgehoben durch URB vom 28. Februar 2022 (OS 77, 216; ABl 2022-03-18). In Kraft seit 1. August 2022.
