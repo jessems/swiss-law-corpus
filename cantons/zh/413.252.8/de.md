@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.8"
 title: "Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2012-08-20"
-source: "https://www.lexfind.ch/tolv/120996/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21894"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ zungsfach und die Maturitätsarbeit bilden die Maturitätsfächer.
 9. Geografie
 10. Bildnerisches Gestalten.
 
-1. 4. 14 - 84
+1. 7. 22 - 117
 
 1
 
@@ -134,7 +134,7 @@ Fächern werden mit ganzen und halben Noten bewertet. 6 ist die höchste,
 und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den der Noten
 Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
-1. 4. 14 - 84
+1. 7. 22 - 117
 
 3
 
@@ -142,9 +142,11 @@ Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
 Liceo artistico – Reglement für die Maturitätsprüfungen
 
-2 Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das
-ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in
-denen das Fach erteilt wurde.6
+2 Erfahrungsnote: In allen Maturitätsfächern wird eine Erfahrungsnote gebildet. Die Erfahrungsnote ist das ungerundete Mittel der Noten
+der letzten beiden Semester, in denen das Fach unterrichtet wurde.
+Wird ein Fach in beiden Semestern des zweitletzten oder in beiden
+Semestern des letzten Schuljahres vor der Maturität unterrichtet, ist
+die Erfahrungsnote die Note aus dem entsprechenden Jahreszeugnis.7
 3 Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten
 für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 4 Prüfungsnote: Für die schriftlichen und mündlichen Prüfungen
@@ -220,7 +222,7 @@ den Erlassen des Bundesrates und der EDK über die Anerkennung
 von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar
 1995 und nach den schweizerisch-italienischen Vereinbarungen»,
 
-1. 4. 14 - 84
+1. 7. 22 - 117
 
 5
 
@@ -289,9 +291,11 @@ In Kraft seit 18. August 2008.
 74). In Kraft seit 23. August 2010.
 6 Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 317;
 ABl 2011, 631). In Kraft seit 20. August 2012.
+7 Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 283;
+ABl 2022-03-25). In Kraft seit 1. August 2022.
 2
 
-1. 4. 14 - 84
+1. 7. 22 - 117
 
 7
 
