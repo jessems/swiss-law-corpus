@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/3337/show_as_json"
+version: "2022-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/3338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Volksschulunterricht
 
 (VVU)
 
-vom 11.06.1996 (Stand 01.08.2021)
+vom 11.06.1996 (Stand 01.08.2022)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -118,7 +118,10 @@ als Verordnung:[^2]
 
 <sup>2</sup> Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der Vereinbarung anerkennen.
 
-<sup>3</sup> Das Schulgeld je Schüler beträgt jährlich Fr. 15'000.–.\*
+<sup>3</sup> Das Schulgeld je Schüler beträgt jährlich:\*
+
+- a)\* für Talentschulen, deren Talente in Regelklassen integriert sind, Fr. 15'000.–;
+- b)\* für Talentschulen mit reinen Talentklassen Fr. 19'000.–.
 
 ###### Art. 11<sup>quater</sup>\* Intellektuelle Hochbegabung
 
@@ -308,6 +311,9 @@ nGS 43–88
 | Art. 11<sup>ter</sup> | geändert | 47-68 | 13.12.2011 | *keine Angabe* |
 | Art. 11<sup>ter</sup>, Abs. 1, b) | geändert | 2018-051 | 19.06.2018 | 01.08.2018 |
 | Art. 11<sup>ter</sup>, Abs. 3 | geändert | 2018-051 | 19.06.2018 | 01.08.2018 |
+| Art. 11<sup>ter</sup>, Abs. 3 | geändert | 2022-020 | 29.03.2022 | 01.08.2022 |
+| Art. 11<sup>ter</sup>, Abs. 3, a) | eingefügt | 2022-020 | 29.03.2022 | 01.08.2022 |
+| Art. 11<sup>ter</sup>, Abs. 3, b) | eingefügt | 2022-020 | 29.03.2022 | 01.08.2022 |
 | Art. 11<sup>quater</sup> | eingefügt | 42-7 | 19.12.2006 | *keine Angabe* |
 | Art. 11<sup>quater</sup> | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 11<sup>quater</sup> | geändert | 47-68 | 13.12.2011 | *keine Angabe* |
@@ -370,6 +376,9 @@ nGS 43–88
 | 29.03.2022 | 01.08.2021 | Art. 4, Abs. 1, a) | aufgehoben | 2022-019 |
 | 29.03.2022 | 01.08.2021 | Art. 4, Abs. 1, b) | aufgehoben | 2022-019 |
 | 29.03.2022 | 01.08.2021 | Art. 4, Abs. 1<sup>bis</sup> | eingefügt | 2022-019 |
+| 29.03.2022 | 01.08.2022 | Art. 11<sup>ter</sup>, Abs. 3 | geändert | 2022-020 |
+| 29.03.2022 | 01.08.2022 | Art. 11<sup>ter</sup>, Abs. 3, a) | eingefügt | 2022-020 |
+| 29.03.2022 | 01.08.2022 | Art. 11<sup>ter</sup>, Abs. 3, b) | eingefügt | 2022-020 |
 
 [^1]: sGS 213.1.
 [^2]: Abgekürzt VVU. nGS 31–73; nGS 40–35; nGS 42–106; nGS 43–88. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl 1996, 1547; in Vollzug ab 1. August 1996.
