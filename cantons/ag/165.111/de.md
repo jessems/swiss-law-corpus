@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/2929/show_as_json"
+version: "2022-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/3249/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personal- und Lohnverordnung
 
 (PLV)
 
-Vom 25.09.2000 (Stand 01.01.2021)
+Vom 25.09.2000 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -251,6 +251,14 @@ beschliesst:
 <sup>3</sup> Ist die Zeitkompensation aus betrieblichen Gründen innerhalb von 12 Monaten nicht möglich, ordnet die Anstellungsbehörde ausnahmsweise die Auszahlung der Überstunden an. Diese berechnet sich auf der Grundlage des individuellen Jahreslohns ohne Zulagen mit einem Zuschlag von 25 %. \*
 
 <sup>4</sup> An Angestellte sowie Beamtinnen und Beamte ab Lohnstufe 16 gemäss Einreihungsplan werden keine Überstunden ausbezahlt.
+
+###### § 27a \* Überstunden infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine
+
+<sup>1</sup> Bei Überstunden, die infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine entstanden sind und bei denen eine Kompensation durch Gewährung von Freizeit nicht möglich ist, kann eine Auszahlung erfolgen.
+
+<sup>2</sup> Dies gilt entgegen der Regelung von § 27 Abs. 4 unabhängig der Lohnstufe für alle Mitarbeitenden, die der Pflicht zur Arbeitszeiterfassung unterstehen.
+
+<sup>3</sup> Die Auszahlung erfolgt jeweils im Kalenderjahr, in welchem die Arbeitsleistung erbracht worden ist.
 
 ###### § 28 Ferienanspruch
 
@@ -549,6 +557,8 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58 treten gestützt auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die Löhne des kantonalen Personals vom 30. November 1999[^21] am 1. November 2000 in Kraft.
 
+<sup>3</sup> § 27a tritt am 1. August 2022 in Kraft und ist befristet bis 30. April 2024. \*
+
 Aarau, 25. September 2000
 
 Regierungsrat Aargau
@@ -646,6 +656,8 @@ Pfirter
 | 16.10.2019 | 01.01.2020 | § 47 Abs. 1 | geändert | 2019/7-09 |
 | 11.11.2020 | 01.01.2021 | § 33 Abs. 1, lit. c) | aufgehoben | 2020/15-19 |
 | 11.11.2020 | 01.01.2021 | § 34b | eingefügt | 2020/15-19 |
+| 02.11.2022 | 01.08.2022 | § 27a | eingefügt | 2022/16-01 |
+| 02.11.2022 | 01.08.2022 | § 59 Abs. 3 | eingefügt | 2022/16-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -680,6 +692,7 @@ Pfirter
 | § 24 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 26a | 09.06.2010 | 01.09.2010 | eingefügt | 2010 S. 203 |
 | § 27 Abs. 3 | 27.02.2002 | 01.04.2002 | geändert | 2002 S. 82 |
+| § 27a | 02.11.2022 | 01.08.2022 | eingefügt | 2022/16-01 |
 | § 28 Abs. 1 | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 28 Abs. 1, lit. b) | 26.11.2008 | 01.01.2009 | geändert | 2008 S. 570 |
 | § 28 Abs. 1, lit. c) | 26.11.2008 | 01.01.2009 | geändert | 2008 S. 570 |
@@ -730,6 +743,7 @@ Pfirter
 | § 52 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 57 Abs. 1, lit. d) | 21.02.2001 | 01.04.2001 | geändert | 2001 S. 37 |
 | § 58a | 21.02.2001 | 01.04.2001 | eingefügt | 2001 S. 37 |
+| § 59 Abs. 3 | 02.11.2022 | 01.08.2022 | eingefügt | 2022/16-01 |
 
 [^1]: SAR 165.100
 [^2]: SAR 165.130
