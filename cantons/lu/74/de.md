@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "74"
 title: "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/74/versions/3606/show_as_json"
+version: "2022-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/74/versions/3946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11354"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Besoldungsordnung<br>für die Lehrpersonen und die Fachpersonen der schulischen 
 
 (BOL)
 
-vom 02.05.2005 (Stand 01.08.2020)
+vom 02.05.2005 (Stand 01.08.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### § 2 \* Funktionsgruppen
 
-<sup>1</sup> Die Lohnklassen, die Funktionen und Schulstufen und die Funktionsgruppen werden einander unter Vorbehalt von Absatz 2 wie folgt zugeordnet:
+<sup>1</sup> Die Lohnklassen, die Funktionen und Schulstufen und die Funktionsgruppen werden einander unter Vorbehalt der Absätze 2 und 3 wie folgt zugeordnet: \*
 
 | Funktionsgruppe | Funktionen und Schulstufen | Lohnklassen |
 |---|---|---|
@@ -86,6 +86,8 @@ beschliesst:
 | E \* | Musikschullehrpersonen kommunale Musikschulen | 18–20 |
 
 <sup>2</sup> An der Universität sind der Rektor oder die Rektorin, die Dekaninnen und Dekane, die Professorinnen und Professoren und die weiteren Dozierenden den Lohnklassen 26–35 zugeordnet. Der Regierungsrat regelt auf Antrag des Universitätsrates das Nähere.
+
+<sup>3</sup> An der Pädagogischen Hochschule Luzern sind der Rektor oder die Rektorin, die Prorektorinnen oder Prorektoren, die Dozierenden mit und ohne Führungsaufgaben, die Lehrpersonen im Hochschuldienst sowie die Instrumentallehrpersonen den Lohnklassen 22–35 zugeordnet. Der Regierungsrat regelt auf Antrag des Rates der Pädagogischen Hochschule Luzern das Nähere. \*
 
 ###### § 3 \* …
 
@@ -116,7 +118,9 @@ K 2005 1122 | G 2005 117
 | Erlass | 02.05.2005 | 01.08.2006 | Erstfassung | K 2005 1122 \| G 2005 117 |
 | § 1 | 12.09.2011 | 01.01.2012 | geändert | G 2011 287 |
 | § 2 | 12.09.2011 | 01.01.2012 | geändert | G 2011 287 |
+| § 2 Abs. 1 | 16.05.2022 | 01.08.2022 | geändert | G 2022-028 |
 | § 2 Abs. 1, Tabelle, "E" | 18.02.2019 | 01.08.2020 | eingefügt | G 2019-018 |
+| § 2 Abs. 3 | 16.05.2022 | 01.08.2022 | eingefügt | G 2022-028 |
 | § 3 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 287 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -128,6 +132,8 @@ K 2005 1122 | G 2005 117
 | 12.09.2011 | 01.01.2012 | § 2 | geändert | G 2011 287 |
 | 12.09.2011 | 01.01.2012 | § 3 | aufgehoben | G 2011 287 |
 | 18.02.2019 | 01.08.2020 | § 2 Abs. 1, Tabelle, "E" | eingefügt | G 2019-018 |
+| 16.05.2022 | 01.08.2022 | § 2 Abs. 1 | geändert | G 2022-028 |
+| 16.05.2022 | 01.08.2022 | § 2 Abs. 3 | eingefügt | G 2022-028 |
 
 [^1]: SRL Nr. 51
 [^2]: GR 2005 611
