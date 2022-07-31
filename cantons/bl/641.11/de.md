@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/3040/show_as_json"
+version: "2022-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/3744/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.08.2021)
+Vom 13.05.2003 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -289,7 +289,7 @@ beschliesst:
 
 ###### § 24 Kurs-, Abteilungs- und Klassengrössen
 
-<sup>1</sup> Im Textilen und Technischen Gestalten sowie im Musikalischen Grundkurs beträgt die Mindestzahl 6 und die Höchstzahl 13 Schülerinnen und Schüler pro Kurs oder Abteilung. \*
+<sup>1</sup> Im Textilen und Technischen Gestalten, im Musikalischen Grundkurs sowie in Medien und Informatik ab der 5. Klasse beträgt die Mindestzahl 6 und die Höchstzahl 13 Schülerinnen und Schüler pro Kurs oder Abteilung. \*
 
 <sup>2</sup> Sinkt die Klassengrösse bei einstufigen Klassen auf 13 Schülerinnen und Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
 
@@ -383,8 +383,9 @@ beschliesst:
 
 - a. 1. und 2. Klasse
 - b. 3. und 4. Klasse
-- c. 5. Klasse
-- d. 6. Klasse
+- c. \* 5. Klasse
+- d. \* 6. Klasse
+- d.(2) bei Halbklassen für Medien und Informatik auf Antrag des Schulrats an den Gemeinderat und Kostengutsprache durch diesen
 
 <sup>2</sup> Für mehrstufige Primar- und Kleinklassen gilt die Lektionenzahl der beteiligten Klassenstufe mit dem höchsten Lektionendeputat.
 
@@ -400,6 +401,14 @@ beschliesst:
 
 - a. mehrstufige Klassen mit 1 Fremdsprache
 - b. mehrstufige Klassen mit 2 Fremdsprachen
+
+###### § 32b \* Ressourcierung dringlicher Massnahmen bei erschwerter Klassensituation (SOS-Lektionen)
+
+<sup>1</sup> Zur Sicherung des Bildungserfolgs bei erschwerten Klassensituationen stehen den Schulleitungen für dringliche, zeitlich befristete Massnahmen insgesamt maximal 1/8 Lektionen pro Klasse zur Verfügung («SOS-Lektionen»).
+
+<sup>2</sup> Die Schulleitung entscheidet über die Massnahmen im Rahmen der Vorgaben des Schulprogramms. Sie informiert den Schulrat und den Gemeinderat.
+
+<sup>3</sup> Die Schulleitung berichtet dem Schulrat und dem Amt für Volksschulen per Ende Schuljahr über den Einsatz von SOS-Lektionen.
 
 ###### § 33 \* …
 
@@ -580,7 +589,7 @@ beschliesst:
 
 <sup>1</sup> Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 
-- a. Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung.
+- a. Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
 - b. Er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus.
 - c. Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
 - d. Er nimmt zu wichtigen Fragen der Schule Stellung.
@@ -630,13 +639,13 @@ beschliesst:
 <sup>1</sup> Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 
 - a. Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu.
-- b. Sie genehmigt die Stundenpläne,
+- b. Sie genehmigt die Stundenpläne.
 - c. Sie besucht die Lehrerinnen und Lehrer im Unterricht.
 - d. Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten.
 - e. Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
 - f. Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
-- g. Sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch.
-- h. Sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um.
+- g. Sie führt im Auftrag des Schulrats die interne Evaluation der Schule durch.
+- h. Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Evaluation um.
 - i. Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei.
 - i<sup>bis</sup>. \* Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
 - j. Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
@@ -670,7 +679,7 @@ beschliesst:
 
 - a. Er orientiert die Schulleitungen über geplante und laufende Aktivitäten und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der operativen Unsetzung des Bildungsauftrags.
 - b. Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
-- c. Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
+- c. Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zulasten des Kantons zu.
 
 ## 9.2 Schulrat
 
@@ -688,7 +697,7 @@ beschliesst:
 
 ###### § 69 Unterrichtsbesuche
 
-<sup>1</sup> Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
+<sup>1</sup> Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 
 <sup>2</sup> Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer Lehrerinnen und Lehrer.
 
@@ -703,10 +712,10 @@ beschliesst:
 - a. die Beratung der Schulräte und Schulleitungen;
 - b. die Genehmigung der Ausnahmen der Klassen- und Kursbildung der Primarstufe;
 - c. die Bewilligung und Beaufsichtigung der Privatschulen und der privaten Schulung auf der Primarstufe;
-- d. die Beurteilung der Schulleitungen im Unterricht zu Handen des Schulrats;
+- d. die Beurteilung der Schulleitungen im Unterricht zuhanden des Schulrats;
 - e. das Führen von jährlichen Betriebsgesprächen mit den Schulleitungen;
 - f. die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals;
-- g. die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
+- g. die Antragsstellung zu Lehrmitteln und Lehrplänen zuhanden des Bildungsrats;
 - h. die Koordination der Inhalte der Schulfächer, der fachübergreifenden Themen und der überfachlichen Kompetenzen;
 - i. die Koordination der kantonalen Leistungstests (Checks) und die Durchführung der Übertrittsprüfung;
 - j. die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von Schülerinnen und Schülern, insbesondere TimeOut;
@@ -748,7 +757,7 @@ beschliesst:
 - c. Versetzung in eine andere Klasse;
 - d. \* Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8 Wochen für Schülerinnen und Schüler der Primarschule mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
 
-###### § 72a \* Massnahmen des Schulrates
+###### § 72a \* Massnahmen des Schulrats
 
 <sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung für Schülerinnen und Schüler der Primarschule einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Dabei gilt:
 
@@ -1003,6 +1012,10 @@ GS 34.0947
 | 22.06.2021 | 01.08.2021 | § 46 | aufgehoben | GS 2021.058 |
 | 22.06.2021 | 01.08.2021 | § 65 Abs. 1, Bst. i<sup>bis</sup>. | eingefügt | GS 2021.058 |
 | 22.06.2021 | 01.08.2021 | § 70 Abs. 2, Bst. o. | aufgehoben | GS 2021.058 |
+| 07.12.2021 | 01.08.2022 | § 24 Abs. 1 | geändert | GS 2021.110 |
+| 07.12.2021 | 01.08.2022 | § 32a Abs. 1, Bst. c. | geändert | GS 2021.110 |
+| 07.12.2021 | 01.08.2022 | § 32a Abs. 1, Bst. d. | geändert | GS 2021.110 |
+| 07.12.2021 | 01.08.2022 | § 32b | eingefügt | GS 2021.110 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1086,6 +1099,7 @@ GS 34.0947
 | § 21 Abs. 2 | 10.01.2006 | 01.08.2006 | geändert | GS 35.857 |
 | § 21 Abs. 3 | 10.01.2006 | 01.08.2006 | aufgehoben | GS 35.857 |
 | § 24 Abs. 1 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
+| § 24 Abs. 1 | 07.12.2021 | 01.08.2022 | geändert | GS 2021.110 |
 | § 24 Abs. 3 | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
 | § 24 Abs. 3 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 24 Abs. 4 | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
@@ -1142,6 +1156,9 @@ GS 34.0947
 | § 32 Abs. 2 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
 | § 32 Abs. 3 | 18.06.2013 | 01.08.2015 | aufgehoben | GS 38.0192 |
 | § 32a | 18.06.2013 | 01.08.2015 | eingefügt | GS 38.0192 |
+| § 32a Abs. 1, Bst. c. | 07.12.2021 | 01.08.2022 | geändert | GS 2021.110 |
+| § 32a Abs. 1, Bst. d. | 07.12.2021 | 01.08.2022 | geändert | GS 2021.110 |
+| § 32b | 07.12.2021 | 01.08.2022 | eingefügt | GS 2021.110 |
 | § 33 | 25.10.2011 | 01.08.2012 | totalrevidiert | GS 37.661 |
 | § 33 | 18.06.2013 | 01.08.2015 | aufgehoben | GS 38.0192 |
 | § 34 | 18.06.2013 | 01.08.2015 | aufgehoben | GS 38.0192 |
