@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/7514/show_as_json"
+version: "2022-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/7573/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement de la loi sur la scolarité obligatoire
 
 (RLS)
 
-du 19.04.2016 (version entrée en vigueur le 01.07.2022)
+du 19.04.2016 (version entrée en vigueur le 01.08.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,13 +37,13 @@ Arrête:
 
 <sup>1</sup> Les communes établissent chaque année la liste des enfants domiciliés sur leur territoire devant commencer l'école obligatoire et en informent les parents concernés jusqu'au 31 janvier.
 
-<sup>2</sup> A la rentrée scolaire, le ou la responsable d'établissement primaire s'assure que l'obligation scolaire est respectée sur la base des informations fournies par les communes.
+<sup>2</sup> A la rentrée scolaire, la direction d'établissement s'assure que l'obligation scolaire est respectée sur la base des informations fournies par les communes.
 
 ###### Art. 2 Dérogation à l'âge d'entrée (art. 6 al. 2 LS)
 
 <sup>1</sup> Les parents peuvent adresser par écrit, jusqu'au 30 mars, une demande à l'inspecteur ou à l'inspectrice scolaire afin de reporter l'âge d'entrée de leur enfant à l'école.
 
-<sup>2</sup> L'inspecteur ou l'inspectrice scolaire s'entretient avec les parents avant d'accorder par écrit la dérogation, dont une copie est adressée au ou à la responsable d'établissement et à la commune de domicile ou de résidence habituelle de l'enfant.
+<sup>2</sup> L'inspecteur ou l'inspectrice scolaire s'entretient avec les parents avant d'accorder par écrit la dérogation, dont une copie est adressée à la direction d'établissement et à la commune de domicile ou de résidence habituelle de l'enfant.
 
 ###### Art. 3 Changement de domicile ou de type d'enseignement (art. 5 al. 1 et 13 LS)
 
@@ -196,7 +196,7 @@ Arrête:
 
 ###### Art. 21 Premier cycle (art. 8 al. 2 LS)
 
-<sup>1</sup> La ou les communes d'un cercle scolaire, sur la proposition du ou de la responsable d'établissement primaire, peuvent décider de réunir les élèves du premier cycle (1–4H) dans une même classe dans la mesure où:
+<sup>1</sup> La ou les communes d'un cercle scolaire, sur la proposition de la direction d'établissement, peuvent décider de réunir les élèves du premier cycle (1–4H) dans une même classe dans la mesure où:
 
 - a) un nombre suffisant d'élèves fréquentera l'enseignement commun sur une période prolongée;
 - b) des locaux appropriés sont disponibles;
@@ -380,6 +380,20 @@ Arrête:
 
 <sup>4</sup> Les parents et les communes sont informés au plus tôt de la mise en congé des élèves.
 
+###### Art. 36a Jours joker (art. 21 al.2 LS)
+
+<sup>1</sup> Les jours joker ne peuvent pas être utilisés le premier jour d'école de l'année scolaire, lors des activités scolaires définies à l'article 33 et durant les jours de tests de référence cantonale, intercantonale ou internationale.
+
+<sup>2</sup> En début d'année scolaire, la direction d'établissement peut déterminer d'autres occasions particulières où un jour joker ne peut pas être pris.
+
+<sup>3</sup> Les jours joker peuvent être cumulés. Les jours joker non utilisés ne peuvent pas être reportés à l'année scolaire suivante.
+
+<sup>4</sup> En cas d'absences non justifiées d'un ou d'une élève, la direction d'établissement peut restreindre ou refuser l'utilisation des jours joker.
+
+<sup>5</sup> Les parents informent l'établissement de la prise d'un jour joker au moins une semaine à l'avance.
+
+<sup>6</sup> Les parents sont responsables des congés qu'ils sollicitent pour leurs enfants et assument le suivi des programmes. A la demande de l'école, les élèves rattrapent la matière et les évaluations manquées.
+
 ###### Art. 37 Congé à un ou une élève (art. 21 LS) – Principes
 
 <sup>1</sup> Un congé peut être octroyé à un ou une élève pour des motifs justifiés. Sont seuls pris en considération les motifs dûment attestés pouvant exceptionnellement l'emporter sur l'obligation de fréquenter l'école tels que:
@@ -389,7 +403,7 @@ Arrête:
 - c) un événement sportif ou artistique d'importance auquel l'élève participe activement;
 - d) à l'école du cycle d'orientation, un stage, un examen ou un autre événement relevant de l'orientation professionnelle s'il ne peut être effectué en dehors du temps scolaire.
 
-<sup>2</sup> Sous réserve d'un motif cité à l'alinéa 1, il n'est pas accordé de congé immédiatement avant ou après les vacances scolaires ou un jour férié.
+<sup>2</sup> …
 
 ###### Art. 38 Congé à un ou une élève (art. 21 LS) – Procédure
 
@@ -563,9 +577,9 @@ Arrête:
 
 ###### Art. 47 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire d) Répartition des classes primaires
 
-<sup>1</sup> Le ou la responsable d'établissement primaire répartit les classes par année d'enseignement en fonction du nombre de classes attribué au cercle scolaire ou à l'établissement. Il ou elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
+<sup>1</sup> La direction d'établissement répartit les classes par année d'enseignement en fonction du nombre de classes attribué au cercle scolaire ou à l'établissement. Elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
 
-<sup>2</sup> Les classes sont attribuées aux enseignants et enseignantes par le ou la responsable d'établissement primaire.
+<sup>2</sup> Les classes sont attribuées aux enseignants et enseignantes par la direction d'établissement.
 
 ###### Art. 48 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation a) Effectifs des types de classes
 
@@ -614,9 +628,9 @@ Arrête:
 
 ###### Art. 50 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation c) Répartition des classes du cycle d'orientation
 
-<sup>1</sup> Le directeur ou la directrice répartit les classes par année d'enseignement en fonction du nombre de classes attribué à l'établissement. Il ou elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
+<sup>1</sup> La direction d'établissement répartit les classes par année d'enseignement en fonction du nombre de classes attribué à l'établissement. Elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
 
-<sup>2</sup> Les classes sont attribuées aux enseignants et enseignantes par le directeur ou la directrice.
+<sup>2</sup> Les classes sont attribuées aux enseignants et enseignantes par la direction d'établissement.
 
 ###### Art. 51 Enseignement par demi-classe
 
@@ -910,13 +924,13 @@ Arrête:
 
 <sup>2</sup> Les indicateurs permettant de prendre une décision de préorientation sont l'avis des enseignants et enseignantes de 8H, les notes du premier semestre de la 8H, l'avis des parents et de l'élève et les résultats obtenus à l'évaluation de préorientation.
 
-<sup>3</sup> Lorsque les trois premiers indicateurs sont concordants, le directeur ou la directrice confirme l'accès de l'élève au type de classe correspondant. En cas de non-concordance, le directeur ou la directrice décide de la préorientation de l'élève en tenant compte des quatre indicateurs.
+<sup>3</sup> Lorsque les trois premiers indicateurs sont concordants, la direction d'établissement confirme l'accès de l'élève au type de classe correspondant. En cas de non-concordance, la direction d'établissement décide de la préorientation de l'élève en tenant compte des quatre indicateurs.
 
 <sup>4</sup> La procédure vise à une préorientation. La perméabilité entre les types de classes constitue une possibilité d'orientation en continu.
 
 <sup>5</sup> La procédure de préorientation est définie par la Direction.
 
-<sup>6</sup> La préorientation des élèves provenant d'autres cantons, de l'étranger ou de l'enseignement privé est décidée par le directeur ou la directrice.
+<sup>6</sup> La préorientation des élèves provenant d'autres cantons, de l'étranger ou de l'enseignement privé est décidée par la direction d'établissement.
 
 ###### Art. 81 Changement de type de classe (art. 9 al. 3 LS)
 
@@ -926,7 +940,7 @@ Arrête:
 
 <sup>3</sup> Le changement vers un type de classe plus exigeant est facilité par une pédagogie de soutien de durée limitée organisée par l'établissement en plus des unités d'enseignement hebdomadaires.
 
-<sup>4</sup> Avant de décider d'un changement de type de classe, le directeur ou la directrice entend l'élève et ses parents et prend l'avis des enseignants et enseignantes concernés.
+<sup>4</sup> Avant de décider d'un changement de type de classe, la direction d'établissement entend l'élève et ses parents et prend l'avis des enseignants et enseignantes concernés.
 
 <sup>5</sup> La Direction fixe les conditions d'un changement de type de classe.
 
@@ -934,7 +948,7 @@ Arrête:
 
 <sup>1</sup> L'orientation continue des élèves est favorisée:
 
-- a) par une concertation régulière entre le directeur ou la directrice, le corps enseignant, les parents et l'élève; d'autres professionnel-le-s intervenant auprès de l'élève peuvent être amenés à collaborer;
+- a) par une concertation régulière entre la direction d'établissement, le corps enseignant, les parents et l'élève; d'autres professionnel-le-s intervenant auprès de l'élève peuvent être amenés à collaborer;
 - b) par une information des élèves et des parents sur les conditions d'un changement de type de classe ainsi que sur les possibilités de formation, de leurs conditions d'accès et des débouchés qu'elles permettent.
 
 ## 4.3 Mesures de soutien (art. 35 LS)
@@ -1033,7 +1047,7 @@ Arrête:
 
 <sup>4</sup> Les parents s'engagent à ce que leur enfant respecte les règles mises en place par la direction d'établissement et à signaler toute situation pouvant provoquer des difficultés particulières.
 
-<sup>5</sup> En cas de résultats scolaires insuffisants ou de comportement insatisfaisant, la direction d'établissement en informe les parents. Si cette mise en garde ne porte aucun effet, la direction d'établissement peut supprimer, temporairement ou définitivement, les mesures après avoir entendu les personnes concernées. Elle en informe le Service du sport.
+<sup>5</sup> En cas de résultats scolaires insuffisants ou de comportement insatisfaisant, la direction d'établissement en informe les parents. Si cette mise en garde ne porte aucun effet, la direction d'établissement peut supprimer, temporairement ou définitivement, les mesures après avoir entendu les personnes concernées.
 
 <sup>6</sup> Les élèves participent, dans la mesure du possible, aux activités scolaires mentionnées à l'article 33.
 
@@ -1155,6 +1169,16 @@ Arrête:
 
 <sup>3</sup> Lorsque l'élève quitte l'école obligatoire pour entrer dans une formation du degré secondaire 2, ses données personnelles nécessaires à la transition sont communiquées d'une direction d'établissement à l'autre.
 
+<sup>4</sup> Afin de faciliter l'accès aux services de formation en ligne, les données suivantes concernant les élèves, les enseignants et enseignantes ainsi que le personnel administratif peuvent être transmises, pour traitement, à la fédération des services d'identité de l'espace suisse de formation, mandatée par la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP):
+
+- a) le prénom et le nom;
+- b) la date de naissance;
+- c) la langue d'enseignement;
+- d) le rôle ou la fonction;
+- e) l'établissement scolaire, la voie de formation et le degré;
+- f) le canton de domicile;
+- g) l'identificateur technique (NAVS 13).
+
 ###### Art. 107 Communication dans un cas d'espèce
 
 <sup>1</sup> Les directions d'établissement peuvent communiquer, dans un cas d'espèce, des données personnelles d'un ou d'une élève, sans le consentement des personnes concernées, si le ou la destinataire exerce une tâche publique qui sert l'intérêt de l'enfant et que les données communiquées lui soient absolument nécessaires pour l'accomplissement de sa fonction.
@@ -1187,23 +1211,23 @@ Arrête:
 
 ## 5.1 Directions d'établissement (art. 50, 51, 54 et 55 LS)
 
-###### Art. 110 Responsables d'établissement primaire et directeurs ou directrices – Statut
+###### Art. 110 Directeurs ou directrices – Statut
 
-<sup>1</sup> Le ou la responsable d'établissement primaire et le directeur ou la directrice sont engagés par la Direction, sur le préavis de l'inspecteur ou de l'inspectrice scolaire et du Service.
+<sup>1</sup> Les directeurs ou les directrices sont engagés par la Direction, sur le préavis de l'inspecteur ou de l'inspectrice scolaire et du Service.
 
 <sup>2</sup> Avant de procéder à l'engagement, la Direction informe les communes concernées de son choix.
 
-<sup>3</sup> Le ou la responsable d'établissement primaire et le directeur ou la directrice sont subordonnés à l'inspecteur ou à l'inspectrice scolaire.
+<sup>3</sup> Les directeurs ou les directrices sont subordonnés à l'inspecteur ou à l'inspectrice scolaire.
 
-###### Art. 111 Responsables d'établissement primaire et directeurs ou directrices – Taux d'activité
+###### Art. 111 Directeurs ou directrices – Taux d'activité
 
-<sup>1</sup> La Direction fixe le taux d'activité des responsables d'établissement primaire et des directeurs et directrices en fonction de la grandeur de l'établissement.
+<sup>1</sup> La Direction fixe le taux d'activité des directeurs et des directrices en fonction de la grandeur de l'établissement.
 
-###### Art. 112 Responsables d'établissement primaire et directeurs ou directrices – Charge publique
+###### Art. 112 Directeurs ou directrices – Charge publique
 
-<sup>1</sup> Les responsables d'établissement primaire et les directeurs et directrices ne peuvent assumer la fonction de conseiller ou conseillère communal-e responsable des écoles dans leur cercle scolaire d'engagement.
+<sup>1</sup> Les directeurs et les directrices ne peuvent assumer la fonction de conseiller ou conseillère communal-e responsable des écoles dans leur cercle scolaire d'engagement.
 
-###### Art. 113 Responsables d'établissement primaire et directeurs ou directrices – Conférences des directions d'établissement
+###### Art. 113 Directeurs ou directrices – Conférences des directions d'établissement
 
 <sup>1</sup> Les conférences des directions d'établissement sont présidées par les inspecteurs et inspectrices scolaires.
 
@@ -1213,7 +1237,7 @@ Arrête:
 
 ###### Art. 114 Adjoints et adjointes de direction – Fonction
 
-<sup>1</sup> Sur décision de la Direction, le ou la responsable d'établissement primaire et le directeur ou la directrice peuvent être secondés par un ou une ou par plusieurs adjoints ou adjointes dans la conduite de l'établissement.
+<sup>1</sup> Sur décision de la Direction, les directeurs ou les directrices peuvent être secondés par un ou une ou par plusieurs adjoints ou adjointes dans la conduite de l'établissement.
 
 <sup>2</sup> Les attributions de l'adjoint ou de l'adjointe sont définies dans un cahier des charges approuvé par la Direction. La direction d'établissement peut leur déléguer des compétences décisionnelles.
 
@@ -1490,8 +1514,8 @@ Arrête:
 
 <sup>1</sup> Les autorités de plainte sont:
 
-- a) le ou la responsable d'établissement primaire ou, au cycle d'orientation, le directeur ou la directrice, lorsque la plainte est portée contre les actes ou les omissions d'un enseignant ou d'une enseignante ou d'un adjoint ou d'une adjointe de direction;
-- b) l'inspecteur ou l'inspectrice scolaire, lorsque la plainte est portée contre les actes ou les omissions d'un ou d'une responsable d'établissement primaire ou d'un directeur ou d'une directrice;
+- a) le directeur ou la directrice, lorsque la plainte est portée contre les actes ou les omissions d'un enseignant ou d'une enseignante ou d'un adjoint ou d'une adjointe de direction;
+- b) l'inspecteur ou l'inspectrice scolaire, lorsque la plainte est portée contre les actes ou les omissions d'un directeur ou d'une directrice;
 - c) le Service, lorsque la plainte est portée contre les actes ou les omissions d'un inspecteur ou d'une inspectrice scolaire.
 
 <sup>2</sup> La Direction est l'autorité de recours contre la décision de l'autorité scolaire qui déclare la plainte irrecevable ou mal fondée ou qui met des frais de procédure à la charge du plaignant ou de la plaignante.
@@ -1657,6 +1681,106 @@ Arrête:
 | 24.09.2019 | Art. 133 al. 5 | modifié | 01.01.2020 | 2019_075 |
 | 24.09.2019 | Art. 139 al. 1 | modifié | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 139 al. 1, a) | modifié | 01.08.2019 | 2019_075 |
+| 14.06.2022 | Art. 1 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 2 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 3 al. 5 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 5 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 5 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 21 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 23 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 25 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 26 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 26 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 27 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 28 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 28 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 31 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 31 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 33 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 33 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 33 al. 5 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 36 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 36a | introduit | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 37 al. 2 | abrogé | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 38 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 38 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 38 al. 5 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 39 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 39a al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 40 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 40 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 42 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 42 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 47 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 47 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 50 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 50 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 52 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 57 al. 8 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 58 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 59 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 65 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 66 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 68 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 71 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 71 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 79 al. 5 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 80 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 80 al. 6 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 81 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 82 al. 1, a) | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 83 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 84 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 90 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 91 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 91 al. 5 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 93 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 93 al. 5 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 95 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 96 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 97 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 98 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 100 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 102 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 104 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 104 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 106 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 106 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 106 al. 4 | introduit | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 107 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 108 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 109 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 109 al. 5 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 110 | titre modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 110 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 110 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 111 | titre modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 111 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 112 | titre modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 112 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 113 | titre modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 113 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 114 | titre modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 114 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 114 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 115 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 115 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 122 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 123 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 123 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 124 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 126 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 128 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 131 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 133 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 133 al. 4 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 139 al. 1, a) | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 147 al. 2 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 147 al. 3 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 148 al. 1 | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 149 al. 1, a) | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 149 al. 1, b) | modifié | 01.08.2022 | 2022_066 |
+| 14.06.2022 | Art. 157 al. 1 | modifié | 01.08.2022 | 2022_066 |
 | 04.07.2022 | Art. 3 al. 2 | modifié | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 93 | titre modifié | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 93 al. 1 | modifié | 01.07.2022 | 2022_087 |
@@ -1667,8 +1791,13 @@ Arrête:
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 19.04.2016 | 01.08.2016 | 2016_061 |
+| Art. 1 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 2 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 3 al. 2 | modifié | 04.07.2022 | 01.07.2022 | 2022_087 |
+| Art. 3 al. 5 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 5 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 5 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 5 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 6 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 6 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 9 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
@@ -1683,22 +1812,49 @@ Arrête:
 | Art. 15 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 16 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 17 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 21 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 23 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 23 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 23 al. 4 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 25 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 26 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 26 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 27 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 28 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 28 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 30 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 31 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 31 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 33 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 33 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 33 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 33 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 al. 5 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 33 al. 6 | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 35 al. 1, c) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 36 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 36a | introduit | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 37 al. 2 | abrogé | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 38 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 38 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 38 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 38 al. 5 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 38a | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 39 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 39a | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 39a al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 40 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 40 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 42 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 42 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 44 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 45 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 45 al. 5, Tableau, "de 6 à 11 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 45 al. 5, Tableau, "de 12 à 22 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 45 al. 5, Tableau, "..." | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 47 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 47 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 48 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 48 al. 1, Tableau, "de 15 à 29 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 48 al. 1, Tableau, "de 30 à 58 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
@@ -1718,32 +1874,100 @@ Arrête:
 | Art. 48 al. 4, Tableau, "de 6 à 11 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 48 al. 4, Tableau, "de 12 à 22 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 48 al. 4, Tableau, "..." | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 50 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 50 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 51 al. 2 | abrogé | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 52 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 57 al. 8 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 58 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 59 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 65 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 66 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 67 al. 2, d) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 68 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 68 al. 1, b) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 71 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 71 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 75 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 79 al. 5 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 80 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 80 al. 6 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 81 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 82 al. 1, a) | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 83 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 84 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 86 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 90 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 90 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 90 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 90 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 91 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 91 al. 5 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 93 | titre modifié | 04.07.2022 | 01.07.2022 | 2022_087 |
 | Art. 93 al. 1 | modifié | 04.07.2022 | 01.07.2022 | 2022_087 |
+| Art. 93 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 93 al. 5 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 93 al. 5 | modifié | 04.07.2022 | 01.07.2022 | 2022_087 |
+| Art. 95 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 96 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 97 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 97 al. 3 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 97 al. 4 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 98 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 98 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 98 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 98 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 100 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 102 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 102 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 104 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 104 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 106 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 106 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 106 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 106 al. 4 | introduit | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 107 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 108 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 108 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 108 al. 4 | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 109 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 109 al. 5 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 110 | titre modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 110 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 110 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 111 | titre modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 111 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 112 | titre modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 112 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 113 | titre modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 113 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 114 | titre modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 114 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 114 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 115 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 115 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 122 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 123 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 123 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 124 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 126 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 127 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 128 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 131 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 133 | titre modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
 | Art. 133 al. 1 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
 | Art. 133 al. 2 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
 | Art. 133 al. 3 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 133 al. 4 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 133 al. 5 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
 | Art. 139 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 139 al. 1, a) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 139 al. 1, a) | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 147 al. 2 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 147 al. 3 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 148 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 149 al. 1, a) | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+| Art. 149 al. 1, b) | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 157 al. 1 | modifié | 18.12.2018 | 01.01.2019 | 2018_127 |
+| Art. 157 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
