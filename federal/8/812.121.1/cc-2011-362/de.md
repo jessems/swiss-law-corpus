@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/362"
 title: "Verordnung vom 25. Mai 2011 über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV)"
 short: "BetmKV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-362-20220101-de-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2011-362-20220801-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Betäubungsmittelkontrolle
 
 (Betäubungsmittelkontrollverordnung, BetmKV)
 
-vom 25. Mai 2011 (Stand am 1. Januar 2022)
+vom 25. Mai 2011 (Stand am 1. August 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 3 Absätze 1 und 2, 9 Absatz 3 und 30 Absätze 1 und 2 <br>des Betäubungsmittelgesetzes vom 3. Oktober 1951[^1] (BetmG),
+gestützt auf die Artikel 3 Absätze 1 und 2, 18*f*Absätze 3 und 4 und 30 Absätze 1 und 2 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^1] (BetmG),[^2]
 
 verordnet:
 
@@ -70,7 +70,7 @@ Es erstellt dazu folgende Verzeichnisse:
 
 <sup>4</sup> Kontrollierte Substanzen der Verzeichnisse a, b und d werden neben ihrem Namen mit ihrer weltweit geltenden Handelsnummer (Global Trade Identification Number, GTIN) aufgenommen.
 
-<sup>5</sup> Bei der Festlegung des Ziellandes richtet sich das EDI nach den Ersuchen gemäss Artikel 12 Absatz 10 des Übereinkommens der Vereinten Nationen vom 20. Dezember 1988[^2] gegen den unerlaubten Verkehr mit Betäubungsmitteln und psychotropen Stoffen und den Regelungen der wichtigsten Handelspartner der Schweiz.
+<sup>5</sup> Bei der Festlegung des Ziellandes richtet sich das EDI nach den Ersuchen gemäss Artikel 12 Absatz 10 des Übereinkommens der Vereinten Nationen vom 20. Dezember 1988[^3] gegen den unerlaubten Verkehr mit Betäubungsmitteln und psychotropen Stoffen und den Regelungen der wichtigsten Handelspartner der Schweiz.
 
 ###### Art. 4 Ausnahmen vom Geltungsbereich und von einzelnen Bestimmungen
 
@@ -85,30 +85,36 @@ Die Bestimmungen dieser Verordnung sind nicht anwendbar auf:
 
 <sup>3</sup> Der Bezug und die Verwendung von kontrollierten Substanzen in Lösung und in einer Konzentration bis 1 mg pro 1 ml zu analytischen Zwecken sind vom 6. Kapitel (Kontrolle) dieser Verordnung ausgenommen.
 
-<sup>4</sup> Für Hilfschemikalien sind nur Artikel 10 sowie, soweit sie die Ausfuhr betreffen, die Bestimmungen des 3. Kapitels und Artikel 57 Absatz 2 anwendbar.[^3]
+<sup>4</sup> Für Hilfschemikalien sind nur Artikel 10 sowie, soweit sie die Ausfuhr betreffen, die Bestimmungen des 3. Kapitels und Artikel 57 Absatz 2 anwendbar.[^4]
 
 <sup>5</sup> Das EDI kann für einzelne kontrollierte Substanzen reduzierte Kontrollmassnahmen vorsehen, wenn dies notwendig ist, um den legalen Handel mit diesen Substanzen nicht übermässig einzuschränken. Der Umfang der Kontrollmassnahmen wird in den entsprechenden Verzeichnissen geregelt.
 
 ## 2. Abschnitt: Bewilligungsbehörden
 
-###### Art. 5 Betriebsbewilligung
+###### Art. 5 Betriebsbewilligungen[^5]
 
 <sup>1</sup>
 
 Die Betriebsbewilligung für den Umgang mit kontrollierten Substanzen der Verzeichnisse a, b, c und f und mit zugelassenen Arzneimitteln, die kontrollierte Substanzen des Verzeichnisses d enthalten, wird erteilt:
 
-- a. Personen und Unternehmen, einschliesslich Mäklerinnen und Mäklern sowie Agentinnen und Agenten, und der Armeeapotheke: vom Schweizerische Heilmittelinstitut (Institut);
+- a. Personen und Unternehmen, einschliesslich Mäklerinnen und Mäklern sowie Agentinnen und Agenten, und der Armeeapotheke: vom Schweizerische Heilmittelinstitut (Swissmedic[^6]);
 - b. Apotheken, Spitälern und wissenschaftliche Instituten sowie kantonalen und kommunalen Behörden: vom Kanton.
 
 <sup>2</sup> Die Betriebsbewilligung für den Umgang mit kontrollierten Substanzen des Verzeichnisses e wird vom EDI erteilt.
+
+<sup>3</sup> Die Betriebsbewilligung für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen der Verzeichnisse a, b und f enthalten, wird von der Swissmedic erteilt.[^7]
 
 ###### Art. 6 Bewilligung für die diacetylmorphingestützte Behandlung
 
 Die Bewilligung für die diacetylmorphingestützte Behandlung wird vom Bundesamt für Gesundheit (BAG) erteilt.
 
+###### Art. 6a[^8] Einzelanbaubewilligung
+
+Die Einzelanbaubewilligung wird von der Swissmedic erteilt.
+
 ###### Art. 7 Ein- und Ausfuhrbewilligung
 
-Die Ein- und Ausfuhrbewilligungen werden vom Institut erteilt.
+Die Ein- und Ausfuhrbewilligungen werden von der Swissmedic erteilt.
 
 ###### Art. 8 Ausnahmebewilligungen für den Umgang <br>mit kontrollierten Substanzen des Verzeichnisses d
 
@@ -128,31 +134,41 @@ Die Bewilligungen für die internationalen und nationalen Organisationen sowie B
 
 <sup>3</sup> Erwecken Umstände den Verdacht eines Missbrauchs, so treffen die verantwortlichen Personen, gegebenenfalls zusammen mit dem betroffenen Berufs- oder Branchenverband oder der verschreibenden Medizinalperson, die notwendigen Abklärungen und benachrichtigen umgehend die für sie zuständige Kontrollbehörde. In einem solchen Fall darf die kontrollierte Substanz nur weitergegeben werden, wenn die Untersuchungen durch die Behörde den Verdacht als unbegründet erscheinen lassen.
 
-<sup>4</sup> Bei begründetem Verdacht eines wesentlichen Missbrauchs informieren die kantonalen Behörden unverzüglich das Institut. Dieses trägt die Informationen zusammen und leitet sie der Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs beim Bundesamt für Polizei (Art. 29*b* BetmG) und dem BAG weiter.
+<sup>4</sup> Bei begründetem Verdacht eines wesentlichen Missbrauchs informieren die kantonalen Behörden unverzüglich die Swissmedic. Dieses trägt die Informationen zusammen und leitet sie der Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs beim Bundesamt für Polizei (Art. 29*b* BetmG) und dem BAG weiter.
 
-# 2. Kapitel: Betriebs- und Anbaubewilligung
+# 2. Kapitel: Betriebsbewilligungen[^9]
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 11 Bewilligungspflicht
+###### Art. 11[^10] Bewilligungspflicht
 
-<sup>1</sup> Wer kontrollierte Substanzen, ausgenommen Hilfschemikalien, herstellen, beziehen, vermitteln, ein- und ausführen, abgeben oder mit diesen Handel treiben will, benötigt vorgängig eine Betriebsbewilligung.
+<sup>1</sup> Wer kontrollierte Substanzen, ausgenommen Hilfschemikalien, herstellen, beziehen, vermitteln, ein- und ausführen, abgeben oder mit diesen Handel treiben will, benötigt eine Betriebsbewilligung für den Umgang mit kontrollierten Substanzen.
 
-<sup>2</sup> Wer Pflanzen oder Pilze, die kontrollierte Substanzen enthalten, anbauen will, benötigt eine Anbaubewilligung.
+<sup>2</sup> Wer Pflanzen oder Pilze, die kontrollierte Substanzen enthalten, anbauen will, benötigt eine Betriebsbewilligung für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten.
 
-<sup>3</sup> Medizinalpersonen benötigen neben ihrer Berufsausübungsbewilligung keine zusätzliche Betriebsbewilligung.
+<sup>3</sup> Medizinalpersonen benötigen neben ihrer Berufsausübungsbewilligung keine zusätzliche Betriebsbewilligung für den Umgang mit kontrollierten Substanzen.
 
-<sup>4</sup> Apotheken benötigen für die einzelfallweise Vermittlung von Arzneimitteln mit kontrollierten Substanzen keine Betriebsbewilligung des Instituts. Bei mehr als neun Vermittlungen pro Kalenderjahr ist eine Betriebsbewilligung erforderlich.
+<sup>4</sup> Apotheken benötigen für die einzelfallweise Vermittlung von Arzneimitteln mit kontrollierten Substanzen keine Betriebsbewilligung der Swissmedic für den Umgang mit kontrollierten Substanzen. Bei mehr als neun Vermittlungen pro Kalenderjahr ist eine Betriebsbewilligung für den Umgang mit kontrollierten Substanzen erforderlich.
 
 ###### Art. 12 Voraussetzungen
 
 <sup>1</sup>
 
-Eine Betriebsbewilligung wird erteilt, wenn die gesuchstellende Person oder das gesuchstellende Unternehmen:
+Eine Betriebsbewilligung für den Umgang mit kontrollierten Substanzen wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:[^11]
 
 - a. im Hauptregister des Handelsregisters eingetragen ist;
 - b. die Lagerung der kontrollierten Substanzen nach Artikel 54 gewährleistet; und
 - c. eine für kontrollierte Substanzen verantwortliche Person bezeichnet, die für die Einhaltung der betäubungsmittelrechtlichen Bestimmungen verantwortlich ist.
+
+<sup>1bis</sup>
+
+Eine Betriebsbewilligung für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
+
+- a. die Voraussetzungen nach Absatz 1 erfüllt; und
+- b.
+  nachweist, dass Massnahmen getroffen wurden, um:
+  - 1. ausreichenden Schutz vor Diebstahl zu gewähren, und
+  - 2. die Verwendung der Pflanzen oder Pilze für andere Zwecke zu verhindern.[^12]
 
 <sup>2</sup>
 
@@ -163,7 +179,7 @@ Das Erfordernis des Handelsregistereintrags gilt nicht für:
 - c. Hochschulen;
 - d. die Organisationen der Vereinten Nationen.
 
-<sup>3</sup> Die Bewilligungen für betäubungsmittelgestützte Behandlungen richten sich nach der Betäubungsmittelsuchtverordnung vom 25. Mai 2011[^4] (BetmSV).
+<sup>3</sup> Die Bewilligungen für betäubungsmittelgestützte Behandlungen richten sich nach der Betäubungsmittelsuchtverordnung vom 25. Mai 2011[^13] (BetmSV).
 
 ###### Art. 13 Anforderungen an die verantwortliche Person
 
@@ -175,24 +191,13 @@ Die verantwortliche Person muss:
 - b. mit der Gesuchstellerin oder dem Gesuchsteller in einem schriftlichen Vertrag die Verantwortlichkeit und Präsenzpflicht regeln, sofern sie nicht selber Gesuchstellerin ist; und
 - c. ihre fachliche Tätigkeit weisungsunabhängig ausüben können.
 
+<sup>1bis</sup> Die für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, verantwortliche Person kann auch über ein Diplom einer universitären Hochschule oder Fachhochschule in den Bereichen Agrar-, Umwelt- oder Forstwissenschaft verfügen.[^14]
+
 <sup>2</sup> Die zuständige Behörde kann Personen als verantwortliche Personen zulassen, die über gleichwertige, an ausländischen Hochschulen erworbene Diplome der genannten Berufe und nachweislich über die nötigen Fachkenntnisse verfügen.
 
-<sup>3</sup> Ist die Betriebsbewilligung auf kontrollierte Substanzen des Verzeichnisses f (Vorläuferstoffe) begrenzt, so kann das Institut als verantwortliche Person Personen zulassen, die über ein Diplom einer Fachhochschule oder einer höheren Fachschule im Bereich der Naturwissenschaften und nachweislich über die nötigen Fachkenntnisse verfügen.
+<sup>3</sup> Ist die Betriebsbewilligung auf kontrollierte Substanzen des Verzeichnisses f (Vorläuferstoffe) begrenzt, so kann die Swissmedic als verantwortliche Person Personen zulassen, die über ein Diplom einer Fachhochschule oder einer höheren Fachschule im Bereich der Naturwissenschaften und nachweislich über die nötigen Fachkenntnisse verfügen.
 
-###### Art. 14 Anbaubewilligung
-
-<sup>1</sup>
-
-Wer Pflanzen oder Pilze, die kontrollierte Substanzen enthalten, anbauen will, erhält eine Anbaubewilligung, wenn sie oder er:
-
-- a. über eine Betriebsbewilligung verfügt; oder
-- b. im Auftrag einer Inhaberin oder eines Inhabers einer Betriebsbewilligung handelt.
-
-<sup>2</sup> Die gesuchstellende Person muss zudem nachweisen, dass ein System vorhanden ist, das ausreichenden Schutz gegen Diebstahl bietet.
-
-<sup>3</sup> Der Vertrag nach Absatz 1 Buchstabe b muss schriftlich abgefasst sein und genaue Angaben über Art und Menge des Anbaus sowie die Verpflichtung der Auftraggeberin oder des Auftraggebers enthalten, die ganze Ernte der beauftragten Person zu übernehmen.
-
-<sup>4</sup> Erfolgt der Anbau direkt durch Personen oder Unternehmen, die über eine Betriebsbewilligung des Instituts verfügen, so kann diese Tätigkeit in der Betriebsbewilligung erwähnt werden.
+###### Art. 14[^15]
 
 ## 2. Abschnitt: Gesuch
 
@@ -200,7 +205,7 @@ Wer Pflanzen oder Pilze, die kontrollierte Substanzen enthalten, anbauen will, e
 
 <sup>1</sup>
 
-Im Gesuch für eine Bewilligung sind folgende Angaben zu machen:
+Im Gesuch für eine Betriebsbewilligung für den Umgang mit kontrollierten Substanzen oder für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, sind folgende Angaben zu machen:[^16]
 
 - a. Name und Vorname beziehungsweise Bezeichnung gemäss Handelsregister, wenn es sich um eine juristische Person handelt, sowie Name, Vorname, Geburtsdatum und Funktion der für die kontrollierten Substanzen verantwortlichen Person;
 - b. Wohn- oder Geschäftssitz und Betriebsstandorte (Adressen);
@@ -218,9 +223,11 @@ Dem Bewilligungsgesuch sind folgende Ausweise beizulegen:
 
 ## 3. Abschnitt: Wirkung und Geltungsdauer
 
-###### Art. 16 Wirkung der Betriebsbewilligung
+###### Art. 16 Wirkung der Betriebsbewilligungen[^17]
 
-Die Betriebsbewilligung ermächtigt deren Inhaberin oder Inhaber zur Abgabe und zur Vermittlung kontrollierter Substanzen an:
+<sup>1</sup>
+
+Die Betriebsbewilligung für den Umgang mit kontrollierten Substanzen ermächtigt deren Inhaberin oder Inhaber zur Abgabe und zur Vermittlung kontrollierter Substanzen an:[^18]
 
 - a. Personen und Unternehmen, die eine Bewilligung nach Artikel 4 Absatz 1 BetmG oder eine Ausnahmebewilligung nach Artikel 8 Absätze 5–8 BetmG besitzen;
 - b. verantwortliche Leiterinnen und Leiter einer Apotheke oder einer Spitalapotheke;
@@ -230,38 +237,52 @@ Die Betriebsbewilligung ermächtigt deren Inhaberin oder Inhaber zur Abgabe und 
 - f. die verantwortliche Person von nationalen oder internationalen Organisationen, die eine Bewilligung nach Artikel 14*a*Absatz 1 BetmG besitzen;
 - g. die verantwortliche Person von Behörden des Bundes, der Kantone und der Gemeinden, die eine Bewilligung gemäss Artikel 14*a*Absatz 1 oder 1<sup>bis</sup> BetmG besitzen.
 
-###### Art. 17 Umfang
+<sup>2</sup>
 
-<sup>1</sup> Die Betriebs- und die Anbaubewilligung lautet auf den Namen der Gesuchstellerin oder des Gesuchstellers und der verantwortlichen Person.
+Die Betriebsbewilligung für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, ermächtigt deren Inhaberin oder Inhaber:
 
-<sup>2</sup> Die Betriebsbewilligung gilt für die in der Bewilligung aufgeführten einzelnen kontrollierten Substanzen oder Verzeichnisse nach Artikel 3.
+- a. zum Bezug von zum Anbau benötigtem Saat- und Pflanzgut;
+- b. zur Abgabe von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, an die im Abnahmevertrag genannte Auftraggeberin oder den im Abnahmevertrag genannten Auftraggeber.[^19]
+
+###### Art. 17[^20] Umfang
+
+<sup>1</sup> Die Betriebsbewilligung für den Umgang mit kontrollierten Substanzen oder für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, lautet auf den Namen der Gesuchstellerin oder des Gesuchstellers und der verantwortlichen Person.
+
+<sup>2</sup> Sie gilt für die in der Bewilligung aufgeführten einzelnen kontrollierten Substanzen oder Verzeichnisse nach Artikel 3.
 
 ###### Art. 18 Geltungsdauer
 
-<sup>1</sup> Eine Bewilligung gilt höchstens fünf Jahre.
+<sup>1</sup> Eine Betriebsbewilligung für den Umgang mit kontrollierten Substanzen oder für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, gilt höchsten fünf Jahre.[^21]
 
 <sup>2</sup> Sie kann auf Antrag für jeweils weitere fünf Jahre erneuert werden. Das Erneuerungsgesuch muss spätestens sechs Monate vor Ablauf der Bewilligungsdauer eingereicht werden.
 
-<sup>3</sup> Vor der Erteilung und vor der Erneuerung einer Bewilligung kann eine Inspektion durchgeführt werden.
+<sup>3</sup> Vor der Erteilung und vor der Erneuerung einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen oder für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, kann eine Inspektion durchgeführt werden.[^22]
 
 <sup>4</sup> Die Behörden der Kantone können in ihrem Zuständigkeitsbereich eine andere Geltungsdauer vorsehen.
 
 ## 4. Abschnitt: Änderungen, Erlöschen und Entzug
 
-###### Art. 19 Meldung von Änderungen
+###### Art. 19[^23] Meldung von Änderungen
 
-Die Inhaberin oder der Inhaber einer Betriebs- oder Anbaubewilligung hat der zuständigen Behörde jede Änderung der Bewilligungsvoraussetzungen sofort zu melden.
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen oder für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, hat der zuständigen Behörde jede Änderung der Bewilligungsvoraussetzungen sofort zu melden.
 
-###### Art. 20 Entzug
+<sup>2</sup> Stellt der Betrieb seine Geschäftstätigkeit ein oder ist von deren Einstellung auszugehen, so muss die verantwortliche Person dies der Swissmedic unverzüglich melden.
+
+###### Art. 20[^24] Entzug
 
 <sup>1</sup>
 
-Die zuständige Behörde entzieht die Bewilligung vorübergehend oder dauernd, wenn:
+Die zuständige Behörde entzieht die Bewilligung, wenn:
 
-- a. die Bewilligungsinhaberin oder der Bewilligungsinhaber oder die verantwortliche Person vorsätzlich oder wiederholt fahrlässig gegen das BetmG oder die dazu gehörenden Verordnungen verstossen hat;
+- a. die Bewilligungsinhaberin oder der Bewilligungsinhaber oder die verantwortliche Person vorsätzlich oder wiederholt fahrlässig gegen das BetmG oder gegen das Heilmittelgesetz vom 15. Dezember 2000[^25] (HMG) verstossen hat;
 - b. die Bewilligungsinhaberin oder der Bewilligungsinhaber dies verlangt.
 
-<sup>2</sup> Sie kann die Bewilligung jederzeit gestützt auf die Artikel 6 und 14*a* Absatz 2 BetmG entziehen.
+<sup>2</sup>
+
+Sie kann die Bewilligung entziehen:
+
+- a. gestützt auf die Artikel 6 und 14*a* Absatz 2 BetmG; oder
+- b. wenn die bewilligten Tätigkeiten während mehr als 24 Monaten nicht ausgeübt wurden.
 
 ###### Art. 21 Vorgehen bei Erlöschen oder Entzug
 
@@ -269,9 +290,68 @@ Die zuständige Behörde entzieht die Bewilligung vorübergehend oder dauernd, w
 
 <sup>2</sup> Vorbehalten bleibt die gerichtliche Verfügung über die Einziehung der Betäubungsmittel.
 
-###### Art. 22 Sistierung
+###### Art. 22[^26] Sistierung
 
-Bei laufenden Untersuchungen gegen eine Gesuchstellerin oder einen Gesuchsteller wegen Widerhandlungen gegen Bestimmungen dieser Verordnung kann das Institut oder die zuständige kantonale Behörde die Bewilligungen bis zur abschliessenden Beurteilung sistieren.
+<sup>1</sup> Bei laufenden Untersuchungen gegen eine Gesuchstellerin oder einen Gesuchsteller wegen Widerhandlungen gegen das BetmG oder gegen das HMG[^27] kann die Swissmedic oder die zuständige Behörde das Bewilligungsverfahren oder die bestehenden Bewilligungen bis zur abschliessenden Beurteilung sistieren.
+
+<sup>2</sup> Ist gegen eine verantwortliche Person ein Strafverfahren wegen Widerhandlungen gegen das BetmG oder gegen das HMG hängig, so kann die Swissmedic oder die zuständige Behörde das Bewilligungsverfahren oder die bestehenden Bewilligungen sistieren.
+
+# 2a. Kapitel:[^28] Einzelanbaubewilligung
+
+###### Art. 22a Bewilligungspflicht
+
+Wer Pflanzen oder Pilze, die kontrollierte Substanzen enthalten, anbauen will, benötigt für jeden Anbau eine Einzelanbaubewilligung.
+
+###### Art. 22b Bewilligungsvoraussetzung
+
+<sup>1</sup>
+
+Die Einzelanbaubewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
+
+- a. über eine Betriebsbewilligung für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, verfügt;
+- b. nachweist, dass bei einem Anbau zu medizinischen Zwecken ein System vorhanden ist, das die Rückverfolgbarkeit der abgegebenen Substanzen und die Qualitätssicherung ermöglicht; und
+- c. einen schriftlichen Abnahmevertrag mit einer Abnehmerin oder einem Abnehmer vorlegt, die oder der über eine Betriebsbewilligung für den Umgang mit kontrollierten Substanzen verfügt.
+
+<sup>2</sup> Der Abnahmevertrag muss genaue Angaben über Art und Menge des Anbaus sowie die Verpflichtung der Auftraggeberin oder des Auftraggebers enthalten, die ganze Ernte der Gesuchstellerin oder des Gesuchstellers zu übernehmen.
+
+###### Art. 22c Gesuch
+
+<sup>1</sup>
+
+Im Gesuch für eine Einzelanbaubewilligung sind folgende Angaben zu machen:
+
+- a. Name und Vorname oder Bezeichnung der Inhaberin oder des Inhabers der Betriebsbewilligung für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten;
+- b. Art des Anbaus;
+- c. anzubauende Sorte;
+- d. genauer Standort und Grösse der Anbaufläche;
+- e. erwarteter Ertrag.
+
+<sup>2</sup> Die Swissmedic stellt die Gesuchsformulare für die Einzelanbaubewilligung zur Verfügung.
+
+###### Art. 22d Umfang
+
+Die Einzelanbaubewilligung wird für einen einmaligen Anbau und längstens für ein Jahr erteilt.
+
+###### Art. 22e Meldepflichten
+
+<sup>1</sup>
+
+Die Inhaberin oder der Inhaber einer Einzelanbaubewilligung muss der Swissmedic jeweils innert einer Frist von höchstens zehn Arbeitstagen folgende Daten melden:
+
+- a. den Anbaubeginn;
+- b. Ereignisse, die einen Einfluss auf den erwarteten Ertrag haben;
+- c. bei der Ernte oder Teilernte: das Erntedatum, die Erntemenge und die erwartete Restmenge;
+- d. das Datum der Übergabe an die Abnehmerin oder den Abnehmer, deren oder dessen Namen und Adresse sowie die übergebene Menge.
+
+<sup>2</sup> Wenn kein Anbau erfolgt, muss die Inhaberin oder der Inhaber einer Einzelanbaubewilligung dies der Swissmedic spätestens zehn Arbeitstage nach Ablauf der Gültigkeit der Einzelanbaubewilligung melden.
+
+###### Art. 22f Übertragbarkeit
+
+Die Einzelanbaubewilligung ist nicht übertragbar.
+
+###### Art. 22g Sistierung
+
+Die Sistierung der Einzelanbaubewilligung richtet sich nach Artikel 22.
 
 # 3. Kapitel: Ein-, Durch- und Ausfuhr, internationaler Handel
 
@@ -290,23 +370,25 @@ Eine Ein- oder Ausfuhrbewilligung wird nicht benötigt:
 
 <sup>3</sup> Für Hilfschemikalien des Verzeichnisses g wird eine Ausfuhrbewilligung nur für Zielländer benötigt.
 
-<sup>4</sup> Das Institut stellt die Gesuchsformulare für die Ein- und die Ausfuhrbewilligung zur Verfügung.
+<sup>4</sup> Die Swissmedic stellt die Gesuchsformulare für die Ein- und die Ausfuhrbewilligung zur Verfügung.
 
 ###### Art. 24 Bewilligungsvoraussetzung
 
 <sup>1</sup>
 
-Das Institut erteilt die Ein- oder Ausfuhrbewilligung nur einer Gesuchstellerin oder einem Gesuchsteller, die oder der über eine der folgenden Bewilligungen verfügt:
+Die Swissmedic erteilt die Ein- oder Ausfuhrbewilligung nur einer Gesuchstellerin oder einem Gesuchsteller, die oder der über eine der folgenden Bewilligungen verfügt:[^29]
 
 - a. eine Bewilligung des Bundesrates nach Artikel 14*a*Absatz 1 BetmG;
 - b. eine Bewilligung des EDI nach Artikel 7 Absatz 1 BetmG;
 - c. eine Ausnahmebewilligung des BAG nach Artikel 8 Absätze 5, 6 und 8 BetmG;
-- d. eine Bewilligung des Instituts nach Artikel 4 BetmG und Artikel 5 dieser Verordnung;
+- d.[^30] eine Bewilligung der Swissmedic nach Artikel 4 BetmG und Artikel 5 Absatz 1 Buchstabe a dieser Verordnung;
 - e. eine Bewilligung des Kantons nach den Artikeln 14 und 14*a* Absatz 1<sup>bis</sup> BetmG.
+
+<sup>1bis</sup> Die Einfuhr von Saat- und Pflanzgut für den Anbau von Pflanzen oder Pilzen, die kontrollierte Substanzen enthalten, wird bewilligt, wenn die Gesuchstellerin oder der Gesuchsteller über eine Betriebsbewilligung für deren Anbau verfügt.[^31]
 
 <sup>2</sup>
 
-Es kann in Einzelfällen eine Ein- oder Ausfuhrbewilligung erteilen an:
+Die Swissmedic kann in Einzelfällen eine Ein- oder Ausfuhrbewilligung erteilen an:[^32]
 
 - a. Apothekerinnen und Apotheker;
 - b. Ärztinnen und Ärzte;
@@ -319,14 +401,14 @@ Es kann in Einzelfällen eine Ein- oder Ausfuhrbewilligung erteilen an:
 
 <sup>2</sup>
 
-Für kontrollierte Substanzen der Verzeichnisse b, f und g kann das Institut generelle Bewilligungen für die Ein- oder Ausfuhr erteilen, sofern:
+Für kontrollierte Substanzen der Verzeichnisse b, f und g kann die Swissmedic generelle Bewilligungen für die Ein- oder Ausfuhr erteilen, sofern:
 
 - a. dies mit den Bestimmungen der von der Schweiz ratifizierten internationalen Abkommen vereinbar ist; und
 - b. das Herkunfts- oder Bestimmungsland solche Bewilligungen akzeptiert.
 
 <sup>3</sup> Die generelle Ein- oder Ausfuhrbewilligung wird für eine bestimmte maximale Menge ausgestellt und gilt nur im Rahmen der Geschäftsbeziehungen zwischen Lieferantin oder Lieferanten und Empfängerin oder Empfänger.
 
-<sup>4</sup> Nicht benützte Ein- und Ausfuhrbewilligungen sind nach Ablauf der Geltungs-dauer ohne Verzug dem Institut zurückzusenden.
+<sup>4</sup> Nicht benützte Ein- und Ausfuhrbewilligungen sind nach Ablauf der Geltungs-dauer ohne Verzug der Swissmedic zurückzusenden.
 
 ###### Art. 26 Übertragbarkeit
 
@@ -342,21 +424,21 @@ Die Sistierung weiterer Bewilligungen richtet sich nach Artikel 22.
 
 ## 2. Abschnitt: Einfuhr
 
-###### Art. 29 Geltungsdauer der Einfuhrbewilligung
+###### Art. 29[^33] Geltungsdauer der Einfuhrbewilligung
 
-Die einmalige Einfuhrbewilligung gilt längstens vier Monate, die generelle Einfuhrbewilligung bis Ende des laufenden Kalenderjahrs.
+Die einmalige Einfuhrbewilligung gilt längstens vier Monate, die generelle Einfuhrbewilligung längstens bis Ende des laufenden Kalenderjahres.
 
 ###### Art. 30 Meldepflicht
 
-<sup>1</sup> Die Inhaberin oder der Inhaber einer einmaligen Einfuhrbewilligung muss dem Institut innert einer Frist von höchstens zehn Arbeitstagen den Eingang der kontrollierten Substanz schriftlich melden. Die Meldung muss die erhaltene Menge, das Einfuhrdatum und die entsprechende Einfuhrbewilligungsnummer des Instituts enthalten.
+<sup>1</sup> Die Inhaberin oder der Inhaber einer einmaligen Einfuhrbewilligung muss der Swissmedic innert einer Frist von höchstens zehn Arbeitstagen den Eingang der kontrollierten Substanz schriftlich melden. Die Meldung muss die erhaltene Menge, das Einfuhrdatum und die entsprechende Einfuhrbewilligungsnummer der Swissmedic enthalten.
 
-<sup>2</sup> Die Inhaberin oder der Inhaber einer generellen Einfuhrbewilligung muss dem Institut spätestens zehn Arbeitstage nach Ende des Kalenderjahrs die Jahresmenge der eingeführten kontrollierten Substanzen melden.
+<sup>2</sup> Die Inhaberin oder der Inhaber einer generellen Einfuhrbewilligung muss der Swissmedic spätestens zehn Arbeitstage nach Ende des Kalenderjahrs die Jahresmenge der eingeführten kontrollierten Substanzen melden.
 
 ###### Art. 31 Ausstellen der Einfuhrbewilligungen
 
-<sup>1</sup> Das Institut übermittelt der Gesuchstellerin oder dem Gesuchsteller so viele Exemplare der einmaligen oder der generellen Einfuhrbewilligung, wie dies zum Belegen des Einfuhrrechts bei der Zollstelle und den zuständigen Behörden des Ausfuhrlandes notwendig ist.
+<sup>1</sup> Die Swissmedic übermittelt der Gesuchstellerin oder dem Gesuchsteller so viele Exemplare der einmaligen oder der generellen Einfuhrbewilligung, wie dies zum Belegen des Einfuhrrechts bei der Zollstelle und den zuständigen Behörden des Ausfuhrlandes notwendig ist.
 
-<sup>2</sup> Es informiert die zuständige Behörde des Ausfuhrlandes mit einem Exemplar der Einfuhrbewilligung.
+<sup>2</sup> Sie informiert die zuständige Behörde des Ausfuhrlandes mit einem Exemplar der Einfuhrbewilligung.
 
 ## 3. Abschnitt: Ausfuhr
 
@@ -366,7 +448,7 @@ Die einmalige Einfuhrbewilligung gilt längstens vier Monate, die generelle Einf
 
 <sup>2</sup> Für die Ausfuhrbewilligung von Hilfschemikalien des Verzeichnisses g muss lediglich ein Nachweis zur berechtigten Einfuhr vorgewiesen werden.
 
-<sup>3</sup> Das Institut kann für humanitäre Nothilfe eine Ausfuhrbewilligung erteilen, auch wenn keine Einfuhrbewilligung vorliegt.
+<sup>3</sup> Die Swissmedic kann für humanitäre Nothilfe eine Ausfuhrbewilligung erteilen, auch wenn keine Einfuhrbewilligung vorliegt.
 
 <sup>4</sup> Im Rahmen humanitärer Nothilfe kann in Notfällen ausnahmsweise die Ausfuhrbewilligung innerhalb von drei Arbeitstagen nach erfolgter Ausfuhr beantragt werden.
 
@@ -378,15 +460,15 @@ Die einmalige Einfuhrbewilligung gilt längstens vier Monate, die generelle Einf
 
 ###### Art. 34 Meldepflicht
 
-<sup>1</sup> Die Inhaberin oder der Inhaber einer einmaligen Ausfuhrbewilligung muss dem Institut innert einer Frist von höchstens zehn Arbeitstagen den Ausgang der kontrollierten Substanz schriftlich melden. Die Meldung muss die ausgeführte Menge, das Ausfuhrdatum und die entsprechende Ausfuhrbewilligungsnummer des Instituts enthalten.
+<sup>1</sup> Die Inhaberin oder der Inhaber einer einmaligen Ausfuhrbewilligung muss der Swissmedic innert einer Frist von höchstens zehn Arbeitstagen den Ausgang der kontrollierten Substanz schriftlich melden. Die Meldung muss die ausgeführte Menge, das Ausfuhrdatum und die entsprechende Ausfuhrbewilligungsnummer der Swissmedic enthalten.
 
-<sup>2</sup> Die Inhaberin oder der Inhaber einer generellen Ausfuhrbewilligung muss dem Institut spätestens zehn Arbeitstage nach Ende des Kalenderjahrs die Jahresmenge der ausgeführten kontrollierten Substanzen melden.
+<sup>2</sup> Die Inhaberin oder der Inhaber einer generellen Ausfuhrbewilligung muss der Swissmedic spätestens zehn Arbeitstage nach Ende des Kalenderjahrs die Jahresmenge der ausgeführten kontrollierten Substanzen melden.
 
 ###### Art. 35 Ausstellen der Ausfuhrbewilligung
 
-<sup>1</sup> Das Institut übermittelt der Gesuchstellerin oder dem Gesuchsteller so viele Exemplare der Ausfuhrbewilligung, wie dies zum Belegen des Ausfuhrrechts bei der Zollstelle notwendig ist.
+<sup>1</sup> Die Swissmedic übermittelt der Gesuchstellerin oder dem Gesuchsteller so viele Exemplare der Ausfuhrbewilligung, wie dies zum Belegen des Ausfuhrrechts bei der Zollstelle notwendig ist.
 
-<sup>2</sup> Es informiert die zuständige Behörde des Bestimmungslandes mit einem Exemplar der Bewilligung.
+<sup>2</sup> Sie informiert die zuständige Behörde des Bestimmungslandes mit einem Exemplar der Bewilligung.
 
 ## 4. Abschnitt: Durchfuhr
 
@@ -402,23 +484,23 @@ Die einmalige Einfuhrbewilligung gilt längstens vier Monate, die generelle Einf
 
 ###### Art. 37 Ort der Ein-, Aus- und Durchfuhr
 
-Kontrollierte Substanzen müssen über die vom Bundesamt für Zoll und Grenzsicherheit (BAZG)[^5] bezeichneten Zollstellen ein-, aus- oder durchgeführt werden.
+Kontrollierte Substanzen müssen über die vom Bundesamt für Zoll und Grenzsicherheit (BAZG)[^34] bezeichneten Zollstellen ein-, aus- oder durchgeführt werden.
 
 ###### Art. 38 Zollveranlagung
 
-<sup>1</sup> Die Zollstelle teilt dem Institut jede Einfuhr oder jede Ausfuhr von kontrollierten Substanzen mit.
+<sup>1</sup> Die Zollstelle teilt der Swissmedic jede Einfuhr oder jede Ausfuhr von kontrollierten Substanzen mit.
 
 <sup>2</sup> Sie bestätigt bei der Einfuhr aufgrund einer einmaligen Einfuhrbewilligung die Einfuhr auf der Einfuhrbewilligung, die die Sendung begleitet, und leitet diese mit der Sendung an die Bewilligungsinhaberin oder den Bewilligungsinhaber weiter.
 
 ###### Art. 39 Kontrolle durch die Zollstelle
 
-<sup>1</sup> Die Zollstellen behalten Sendungen mit kontrollierten Substanzen für die keine Ein- oder Ausfuhrbewilligung vorliegt, zurück und melden sie dem Institut. Ausgenommen sind Sendungen nach Artikel 32 Absätze 3 und 4.
+<sup>1</sup> Die Zollstellen behalten Sendungen mit kontrollierten Substanzen für die keine Ein- oder Ausfuhrbewilligung vorliegt, zurück und melden sie der Swissmedic. Ausgenommen sind Sendungen nach Artikel 32 Absätze 3 und 4.
 
-<sup>2</sup> Das Institut klärt ab, ob eine Einfuhr- oder eine Ausfuhrbewilligung erteilt wurde oder ob die Voraussetzung für eine nachträgliche Beantragung nach Artikel 32 Absatz 4 erfüllt ist.
+<sup>2</sup> Die Swissmedic klärt ab, ob eine Einfuhr- oder eine Ausfuhrbewilligung erteilt wurde oder ob die Voraussetzung für eine nachträgliche Beantragung nach Artikel 32 Absatz 4 erfüllt ist.
 
 <sup>3</sup> Liegt eine gültige Bewilligung vor, ohne dass ein Exemplar davon der Ware beiliegt, wird der Warenführerin oder dem Warenführer eine Frist gesetzt, um dieses beizubringen. Wird es beigebracht, so kann die Ware freigegeben werden.
 
-<sup>4</sup> Kann eine von der Zollstelle zurückbehaltene Sendung nicht freigegeben werden, so entscheidet das Institut über die Beschlagnahmung, die Verwendung und Entsorgung nach Artikel 70 und informiert die zuständige kantonale Behörde.
+<sup>4</sup> Kann eine von der Zollstelle zurückbehaltene Sendung nicht freigegeben werden, so entscheidet die Swissmedic über die Beschlagnahmung, die Verwendung und Entsorgung nach Artikel 70 und informiert die zuständige kantonale Behörde.
 
 ###### Art. 40 Beschlagnahmte kontrollierte Substanzen
 
@@ -434,6 +516,8 @@ Kontrollierte Substanzen müssen über die vom Bundesamt für Zoll und Grenzsich
 
 <sup>1</sup> Kranke Reisende dürfen Arzneimittel mit kontrollierten Substanzen, die sie für ihre Behandlung während höchstens 30 Tagen benötigen und keine Substanz aus dem Verzeichnis d enthalten, ohne Einfuhrbewilligung in die Schweiz einführen.
 
+<sup>1bis</sup> Kranke Reisende aus Staaten, die durch eines der Schengen-Assoziierungsabkommen gebunden sind, dürfen Arzneimittel mit kontrollierten Substanzen, die sie für ihre Behandlung während höchstens 30 Tagen benötigen, ohne Einfuhrbewilligung in die Schweiz einführen, sofern sie über eine Bescheinigung nach Anhang 2 verfügen. Die Schengen-Assoziierungsabkommen sind in Anhang 1 aufgeführt.[^35]
+
 <sup>2</sup> Dauert ihr Aufenthalt länger als 30 Tage, so haben sie sich an eine Ärztin oder einen Arzt, die oder der in der Schweiz zur Berufsausübung zugelassen ist, zu wenden und sich von ihr oder ihm die für die Behandlung notwendigen Arzneimittel verschreiben zu lassen.
 
 ###### Art. 42 Ausfuhr
@@ -448,15 +532,15 @@ Kontrollierte Substanzen müssen über die vom Bundesamt für Zoll und Grenzsich
 
 <sup>5</sup> Die Bescheinigung gilt höchstens für 30 Tage. Für jedes verschriebene Arzneimittel mit kontrollierten Substanzen ist eine gesonderte Bescheinigung erforderlich. Keine Bescheinigung ist erforderlich für Arzneimittel mit kontrollierten Substanzen aus dem Verzeichnis c.
 
-<sup>6</sup> Das Institut stellt das offizielle Formular nach dem Muster im Anhang 2 in elektronischer Form zur Verfügung.
+<sup>6</sup> Die Swissmedic stellt das offizielle Formular nach dem Muster im Anhang 2 in elektronischer Form zur Verfügung.
 
 ###### Art. 43 Ansprechstelle
 
-<sup>1</sup> Das Institut ist die internationale Auskunftsstelle zur Klärung von Fragen im Zusammenhang mit der Ein- und Ausfuhr von Arzneimitteln mit kontrollierten Substanzen im Reiseverkehr.
+<sup>1</sup> Die Swissmedic ist die internationale Auskunftsstelle zur Klärung von Fragen im Zusammenhang mit der Ein- und Ausfuhr von Arzneimitteln mit kontrollierten Substanzen im Reiseverkehr.
 
-<sup>2</sup> Es kann im Einzelfall, soweit erforderlich, Anfragen ausländischer Behörden im Zusammenhang mit Bescheinigungen nach Artikel 42 an die zuständige kantonale Behörde zur weiteren Abklärung weiterleiten. Diese erteilt die erforderlichen Auskünfte diesfalls direkt an die anfragende ausländische Stelle.
+<sup>2</sup> Sie kann im Einzelfall, soweit erforderlich, Anfragen ausländischer Behörden im Zusammenhang mit Bescheinigungen nach Artikel 42 an die zuständige kantonale Behörde zur weiteren Abklärung weiterleiten. Diese erteilt die erforderlichen Auskünfte diesfalls direkt an die anfragende ausländische Stelle.
 
-<sup>3</sup> Die zuständige kantonale Stelle informiert das Institut am Anfang des Jahres über die Anzahl der während dem vergangenen Jahr ausgestellten Bescheinigungen.
+<sup>3</sup> Die zuständige kantonale Stelle informiert die Swissmedic am Anfang des Jahres über die Anzahl der während dem vergangenen Jahr ausgestellten Bescheinigungen.
 
 # 4. Kapitel: Bezug und Verwendung von Betäubungsmitteln durch <br>Medizinalpersonen, Spitäler, Institute, Organisationen und Behörden
 
@@ -464,7 +548,7 @@ Kontrollierte Substanzen müssen über die vom Bundesamt für Zoll und Grenzsich
 
 ###### Art. 44 Erwerb von Arzneimitteln mit kontrollierten Substanzen
 
-<sup>1</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Tierärztinnen und Tierärzte, die ihren Beruf in eigener fachlicher Verantwortung ausüben, können Arzneimittel mit kontrollierten Substanzen von einer Apotheke oder von Personen und Unternehmen mit einer Betriebsbewilligung beziehen. Für die einzelfallweise Vermittlung von Arzneimitteln mit kontrollierten Substanzen gilt Artikel 11 Absatz 4.
+<sup>1</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Tierärztinnen und Tierärzte, die ihren Beruf in eigener fachlicher Verantwortung ausüben, können Arzneimittel mit kontrollierten Substanzen von einer Apotheke oder von Personen und Unternehmen mit einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen beziehen. Für die einzelfallweise Vermittlung von Arzneimitteln mit kontrollierten Substanzen gilt Artikel 11 Absatz 4.[^36]
 
 <sup>2</sup> Sie müssen ihre Bestellung mit der «Global Location Number» (GLN) und ihrem Stempel versehen.
 
@@ -515,7 +599,7 @@ Das Betäubungsmittelrezept muss enthalten:
 
 <sup>4</sup> Das Betäubungsmittelrezept ist von der verschreibenden Ärztin oder dem verschreibenden Arzt zu unterschreiben, und eine Kopie davon ist in der Krankengeschichte der Patientin oder des Patienten aufzubewahren.
 
-<sup>5</sup> Das Institut stellt den Kantonen die amtlichen Formulare für Betäubungsmittelrezepte gegen Entgelt zur Weitergabe an die verschreibungsbefugten Ärztinnen und Ärzte zu.
+<sup>5</sup> Die Swissmedic stellt den Kantonen die amtlichen Formulare für Betäubungsmittelrezepte gegen Entgelt zur Weitergabe an die verschreibungsbefugten Ärztinnen und Ärzte zu.
 
 ###### Art. 48 Einfaches Rezept
 
@@ -532,7 +616,7 @@ In der Meldung nach Artikel 11 Absatz 1<sup>bis</sup> BetmG sind anzugeben:
 - c. die Dosierung;
 - d. die Indikation.
 
-<sup>2</sup> Von dieser Meldepflicht ausgenommen sind Verschreibungen und Anwendungen im Rahmen von freigegebenen klinischen Versuchen nach dem Heilmittelgesetz vom 15. Dezember 2000[^6] (HMG).
+<sup>2</sup> Von dieser Meldepflicht ausgenommen sind Verschreibungen und Anwendungen im Rahmen von freigegebenen klinischen Versuchen nach dem Heilmittelgesetz vom 15. Dezember 2000[^37] (HMG).
 
 ###### Art. 50 Verschreibung und Abgabe für Tiere
 
@@ -550,13 +634,13 @@ In der Meldung nach Artikel 11 Absatz 1<sup>bis</sup> BetmG sind anzugeben:
 - d. die Anzahl behandelter Tiere;
 - e. die Indikation.
 
-<sup>4</sup> Das Institut stellt den Kantonen die Betäubungsmittelrezepte gegen Entgelt zur Weitergabe an die verschreibungsbefugten Tierärztinnen und Tierärzten zu.
+<sup>4</sup> Die Swissmedic stellt den Kantonen die Betäubungsmittelrezepte gegen Entgelt zur Weitergabe an die verschreibungsbefugten Tierärztinnen und Tierärzten zu.
 
 ## 2. Abschnitt: Apothekerinnen und Apotheker
 
 ###### Art. 51 Bezug und Abgabe
 
-<sup>1</sup> Die verantwortlichen Apothekerinnen und Apotheker einer Apotheke oder einer Spitalapotheke dürfen kontrollierte Substanzen nur von Personen und Unternehmen mit einer Betriebsbewilligung und nur mit einer schriftlichen Bestellung beziehen.
+<sup>1</sup> Die verantwortlichen Apothekerinnen und Apotheker einer Apotheke oder einer Spitalapotheke dürfen kontrollierte Substanzen nur von Personen und Unternehmen mit einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen und nur mit einer schriftlichen Bestellung beziehen.[^38]
 
 <sup>2</sup>
 
@@ -607,7 +691,7 @@ Sie benennen eine für die kontrollierten Substanzen verantwortliche Person und 
 
 <sup>3</sup> Die Beschriftung der Arzneimittel mit kontrollierten Substanzen richtet sich nach den heilmittelrechtlichen Bestimmungen. In den Patienteninformationen sind Angaben über die Vorsichtsmassregeln und die Warnvermerke aufzuführen, die für die Sicherheit der Patientinnen und Patienten notwendig sind.
 
-<sup>4</sup> Die für den Handel in der Schweiz bestimmten Packungen verwendungsfertiger Arzneimittel mit kontrollierten Substanzen des Verzeichnisses a und zugelassener Arzneimittel mit kontrollierten Substanzen des Verzeichnisses d sind mit einer Vignette zu versehen. Diese wird vom Institut zur Verfügung gestellt. Anstelle der Vignette kann auch ein Aufdruck angebracht werden, der der Vignette in allen Teilen entspricht.
+<sup>4</sup> Die für den Handel in der Schweiz bestimmten Packungen verwendungsfertiger Arzneimittel mit kontrollierten Substanzen des Verzeichnisses a und zugelassener Arzneimittel mit kontrollierten Substanzen des Verzeichnisses d sind mit einer Vignette zu versehen. Diese wird von der Swissmedic zur Verfügung gestellt. Anstelle der Vignette kann auch ein Aufdruck angebracht werden, der der Vignette in allen Teilen entspricht.
 
 ###### Art. 56 Werbung und Information
 
@@ -627,11 +711,20 @@ Sie benennen eine für die kontrollierten Substanzen verantwortliche Person und 
 
 Die Buchführung nach Artikel 17 BetmG muss für jede kontrollierte Substanz folgende Angaben enthalten:
 
-- a.
+- a.[^39]
   Anbau von kontrollierten Substanzen:
-  - 1. Art der angebauten Stoffe,
-  - 2. Umfang der Anbaufläche,
-  - 3. Art und Menge der gewonnenen kontrollierten Substanz;
+  - 1. Art des Anbaus,
+  - 2. angebaute Sorte,
+  - 3. Art der angebauten Stoffe,
+  - 4. genauer Standort und Grösse der Anbaufläche,
+  - 5. Saat,
+  - 6. Pflege,
+  - 7. Datum der Ernte,
+  - 8. Ertrag,
+  - 9. Verluste,
+  - 10. Entsorgung,
+  - 11. Art und Menge der gewonnenen kontrollierten Substanz,
+  - 12. Abnehmerin oder Abnehmer;
 - b.
   Herstellung:
   - 1. Lager am Jahresanfang,
@@ -670,9 +763,9 @@ Die Buchführung nach Artikel 17 BetmG muss für jede kontrollierte Substanz fol
 
 ###### Art. 58 Jahresabschluss
 
-<sup>1</sup> Die Buchführung muss auf Ende Jahr abgeschlossen und innert Monatsfrist dem Institut eingereicht werden. Das Institut stellt die entsprechenden Formulare zur Verfügung.
+<sup>1</sup> Die Buchführung muss auf Ende Jahr abgeschlossen und der Swissmedic innert Monatsfrist über das von ihr zur Verfügung gestellte Meldesystem eingereicht werden.[^40]
 
-<sup>2</sup> Auf Verlangen sind dem Institut detaillierte Auskünfte über die Angaben nach Absatz 1 zu erteilen.
+<sup>2</sup> Auf Verlangen sind der Swissmedic detaillierte Auskünfte über die Angaben nach Absatz 1 zu erteilen.
 
 ###### Art. 59 Auskunftspflicht
 
@@ -684,7 +777,7 @@ Auf Verlangen der Kantone müssen Inhaberinnen und Inhaber einer Betriebsbewilli
 
 <sup>1</sup>
 
-Im Inlandverkehr müssen die Personen und Unternehmen mit einer Bewilligung einer Bundesbehörde in folgenden Fällen jeden Ausgang von kontrollierten Substanzen der Verzeichnisse a, b, d und e dem Institut melden:
+Im Inlandverkehr müssen die Personen und Unternehmen mit einer Bewilligung einer Bundesbehörde in folgenden Fällen jeden Ausgang von kontrollierten Substanzen der Verzeichnisse a, b, d und e der Swissmedic melden:
 
 - a. die Lieferung von kontrollierten Substanzen an Empfängerinnen oder Empfänger im Inland;
 - b. die Rücksendung von kontrollierten Substanzen und Arzneimitteln mit kontrollierten Substanzen an den Lieferanten;
@@ -692,11 +785,11 @@ Im Inlandverkehr müssen die Personen und Unternehmen mit einer Bewilligung eine
 
 <sup>2</sup> Die Meldung hat bis zum 15. Tag des der Lieferung oder der Sendung folgenden Monats zu erfolgen.
 
-<sup>3</sup> Rücksendungen von kontrollierten Substanzen durch Medizinalpersonen, Apotheken, Spitäler, wissenschaftliche Institute und kantonale und kommunale Behörden an eine Person oder ein Unternehmen nach Artikel 4 BetmG müssen von der Empfängerin oder vom Empfänger der kontrollierten Substanzen dem Institut gemeldet werden.
+<sup>3</sup> Rücksendungen von kontrollierten Substanzen durch Medizinalpersonen, Apotheken, Spitäler, wissenschaftliche Institute und kantonale und kommunale Behörden an eine Person oder ein Unternehmen nach Artikel 4 BetmG müssen der Swissmedic von der Empfängerin oder vom Empfänger der kontrollierten Substanzen gemeldet werden.[^41]
 
 <sup>4</sup> Für jede kontrollierte Substanz sowie für jedes Arzneimittel mit kontrollierten Substanzen (Darreichungsform, Dosierung und Packungsgrösse) ist eine gesonderte Meldung zu erstellen.
 
-<sup>5</sup> Das Institut kann nach Anhörung der Kantone und der interessierten Kreise spezifische Lieferungen von der Meldepflicht vorübergehend oder dauerhaft entbinden, wenn die Kontrolle auf eine andere Art und Weise sichergestellt werden kann.
+<sup>5</sup> Die Swissmedic kann nach Anhörung der Kantone und der interessierten Kreise spezifische Lieferungen von der Meldepflicht vorübergehend oder dauerhaft entbinden, wenn die Kontrolle auf eine andere Art und Weise sichergestellt werden kann.
 
 <sup>6</sup> Inhaberinnen und Inhaber einer Betriebsbewilligung des Kantons melden den Inlandverkehr dem Kanton auf Verlangen.
 
@@ -714,7 +807,7 @@ Die Meldung muss folgende Angaben enthalten:
 
 <sup>2</sup> Die Meldung von magistralen Präparaten, die kontrollierte Substanzen enthalten, muss die GTIN der kontrollierten Substanz enthalten und die Angabe, wie oft die Menge, der die GTIN entspricht, im Präparat enthalten sind.
 
-<sup>3</sup> Sie ist über das vom Institut zur Verfügung gestellte Meldesystem zu erstatten. Das Institut gestattet der zuständigen kantonalen Behörde den direkten Zugang zu diesem System.
+<sup>3</sup> Sie ist über das von der Swissmedic zur Verfügung gestellte Meldesystem zu erstatten. Die Swissmedic gestattet der zuständigen kantonalen Behörde den direkten Zugang zu diesem System.
 
 ###### Art. 62 Belege
 
@@ -748,17 +841,90 @@ Die Meldung muss folgende Angaben enthalten:
 
 <sup>2</sup> Die verantwortliche Person eines wissenschaftlichen Instituts, einer nationalen oder internationalen Organisation, einer Behörde des Bundes, des Kantons oder der Gemeinde muss den Bezug und die Verwendung von kontrollierten Substanzen jederzeit belegen können.
 
-# 7. Kapitel: Vollzug
+## 3. Abschnitt:[^42] Informationssystem über ärztliche Behandlungen mit Betäubungsmitteln des Wirkungstyps Cannabis
 
-## 1. Abschnitt: Institut
+###### Art. 65a Pseudonymisierung
 
-###### Art. 66 Allgemeine Aufgabe
+<sup>1</sup> Ärztinnen und Ärzte, die Personen mit Cannabisarzneimitten behandeln, sind berechtigt, für die Pseudonomysierung der Daten der Patientinnen und Patienten die AHV-Nummer systematisch zu verwenden.
 
-<sup>1</sup> Das Institut vollzieht diese Verordnung, soweit nicht ausdrücklich eine andere Behörde zuständig ist.
+<sup>2</sup> Für jede AHV-Nummer wird mittels einer Einwegverschlüsselung stets das gleiche Pseudonym erstellt.
+
+<sup>3</sup> Die AHV-Nummer darf in Verbindung mit der pseudonymisierten AHV-Nummer (Patientencode) nur von der behandelnden Ärztin oder vom behandelnden Arzt nach Absatz 1 bearbeitet werden.
+
+###### Art. 65b Erfassung von Daten über die ärztlichen Behandlungen mit Betäubungsmitteln des Wirkungstyps Cannabis
+
+<sup>1</sup> Das BAG betreibt ein elektronisches Informationssystem zur Erhebung von Daten über die ärztlichen Behandlungen mit Betäubungsmitteln des Wirkungstyps Cannabis (Cannabisarzneimittel) nach Artikel 8*b* BetmG.
 
 <sup>2</sup>
 
-Es veröffentlicht Listen folgender zum Umgang mit kontrollierten Substanzen Berechtigten:
+Ärztinnen und Ärzte, die Personen mit Cannabisarzneimitten behandeln, müssen folgende Daten im Informationssystem nach Artikel 18*f* BetmG erfassen:
+
+- a.
+  Angaben zur behandelten Person:
+  - 1. Patientencode,
+  - 2. Jahrgang,
+  - 3. Geschlecht,
+  - 4. Gewicht,
+  - 5. Wohnkanton;
+- b.
+  Angaben zur behandelnden Ärztin oder zum behandelnden Arzt:
+  - 1. Vor- und Nachname,
+  - 2. Adresse,
+  - 3. eidgenössische Weiterbildungstitel;
+- c.
+  Angaben zur Behandlung:
+  - 1. Zeitpunkt der Verschreibung,
+  - 2. Vorbehandlung mit Cannabisarzneimitteln und deren Dauer,
+  - 3. Indikation: Diagnose und Symptome,
+  - 4. behandlungsrelevante Nebendiagnosen,
+  - 5. Cannabisarzneimittel: Bezeichnung des Präparats, Darreichungsform, Gesamt-THC- und CBD-Gehalt, Dosierung,
+  - 6. symptomrelevante Begleitmedikation: Bezeichnung des Präparats, Dosierung,
+  - 7. Wirkungen,
+  - 8. Nebenwirkungen der Behandlung,
+  - 9. Symptomveränderung aufgrund der Behandlung,
+  - 10. Behandlungsende: Zeitpunkt und Grund.
+
+<sup>3</sup>
+
+Sie müssen die Daten unmittelbar nach folgenden Zeitpunkten erfassen:
+
+- a. der Erstverschreibung;
+- b. dem ersten sowie dem zweiten Jahr der Behandlung;
+- c. dem Behandlungsende, falls dieses vor Ablauf des zweiten Jahres erfolgt.
+
+###### Art. 65c Systemverantwortung
+
+Das BAG trägt die Verantwortung für das Informationssystem.
+
+###### Art. 65d Zugriffsrechte der Ärztinnen und Ärzte, die Personen mit Cannabisarzneimitteln behandeln
+
+Die zugriffsberechtigten Ärztinnen und Ärzte können die von ihnen erfassten Daten einsehen, ändern und löschen.
+
+###### Art. 65e Aufbewahrung der Daten
+
+<sup>1</sup> Die Daten werden nach Abschluss der Datenerhebung höchstens zehn Jahre im Informationssystem aufbewahrt.
+
+<sup>2</sup> Die Archivierung richtet sich nach der Archivierungsgesetzgebung des Bundes.
+
+###### Art. 65f Statistische Auswertungen
+
+<sup>1</sup> Das BAG veröffentlicht jährlich statistische Auswertungen und Zusammenstellungen, insbesondere zur Indikation sowie zu den Wirkungen und Nebenwirkungen der ärztlichen Behandlungen mit Cannabisarzneimitteln.
+
+<sup>2</sup> Die kantonalen Vollzugsbehörden und die an den Behandlungen beteiligten Ärztinnen und Ärzte können im Informationssystem auf anonymisierte statistische Auswertungen Zugriff haben, die für ihren spezifischen Aufgabenbereich relevant sind.
+
+<sup>3</sup> Auf Anfrage kann das BAG wissenschaftlich qualifizierten Forschungseinrichtungen anonymisierte Auswertungen oder anonymisierte Daten zu Forschungszwecken zur Verfügung stellen.
+
+# 7. Kapitel: Vollzug
+
+## 1. Abschnitt: Swissmedic
+
+###### Art. 66 Allgemeine Aufgabe
+
+<sup>1</sup> Die Swissmedic vollzieht diese Verordnung, soweit nicht ausdrücklich eine andere Behörde zuständig ist.
+
+<sup>2</sup>
+
+Sie veröffentlicht Listen folgender zum Umgang mit kontrollierten Substanzen Berechtigten:
 
 - a. Unternehmen und Personen im Sinne von Artikel 4 Absatz 1 BetmG sowie Vermittlerinnen und Vermittler;
 - b. Apotheken;
@@ -769,19 +935,21 @@ Es veröffentlicht Listen folgender zum Umgang mit kontrollierten Substanzen Ber
 - g. grenzüberschreitend tätigen Rettungsdienste;
 - h. kantonalen und kommunalen Behörden.
 
+<sup>3</sup> Sie übernimmt für Cannabis für medizinische Zwecke gegenüber der Organisation der Vereinten Nationen auf dem Gebiet der Betäubungsmittelkontrolle die Funktion der Nationalen Cannabis-Agentur gemäss Artikel 28 des Einheits-Übereinkommens vom 30. März 1961[^43] über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung.[^44]
+
 ###### Art. 67 Kontrolle
 
-<sup>1</sup> Das Institut kann bei Verdacht auf Unregelmässigkeiten die zuständigen kantonalen Behörden beauftragen, besondere Kontrollen durchzuführen, oder anstelle der zuständigen kantonalen Behörden die Kontrolle der Bewilligungsinhaberin oder Bewilligungsinhaber selber vornehmen, wenn diese sie nicht wahrnehmen können.
+<sup>1</sup> Die Swissmedic kann bei Verdacht auf Unregelmässigkeiten die zuständigen kantonalen Behörden beauftragen, besondere Kontrollen durchzuführen, oder anstelle der zuständigen kantonalen Behörden die Kontrolle der Bewilligungsinhaberin oder Bewilligungsinhaber selber vornehmen, wenn diese sie nicht wahrnehmen können.
 
-<sup>2</sup> Es kontrolliert in Zusammenarbeit mit dem BAZG die Einhaltung der Bestimmungen über die Ein-, Aus- und Durchfuhr von kontrollierten Substanzen.
+<sup>2</sup> Sie kontrolliert in Zusammenarbeit mit dem BAZG die Einhaltung der Bestimmungen über die Ein-, Aus- und Durchfuhr von kontrollierten Substanzen.
 
-<sup>3</sup> Zu Analysezwecken kann es unentgeltlich Muster von Substanzen entnehmen, die der Kontrolle unterliegen könnten. Es stellt der Eigentümerin oder dem Eigentümer eine Quittung aus.
+<sup>3</sup> Zu Analysezwecken kann sie unentgeltlich Muster von Substanzen entnehmen, die der Kontrolle unterliegen könnten. Sie stellt der Eigentümerin oder dem Eigentümer eine Quittung aus.
 
-<sup>4</sup> Es ist jederzeit befugt, die unter Zollüberwachung stehenden kontrollierten Substanzen, insbesondere solcher, die in offenen Zolllagern, Lagern für Massengüter oder Zollfreilagern aufbewahrt werden, zu kontrollieren und bei Unstimmigkeiten Massnahmen zu verfügen. Es kann damit die zuständigen kantonalen Behörden beauftragen.
+<sup>4</sup> Sie ist jederzeit befugt, die unter Zollüberwachung stehenden kontrollierten Substanzen, insbesondere solcher, die in offenen Zolllagern, Lagern für Massengüter oder Zollfreilagern aufbewahrt werden, zu kontrollieren und bei Unstimmigkeiten Massnahmen zu verfügen. Sie kann damit die zuständigen kantonalen Behörden beauftragen.
 
 ###### Art. 68 Schätzungen
 
-Das Institut erstellt die jährlichen Schätzungen über den Bedarf an kontrollierten Substanzen, die die Schweiz in Ausführung der von ihr ratifizierten internationalen Abkommen abgeben muss.
+Die Swissmedic erstellt die jährlichen Schätzungen über den Bedarf an kontrollierten Substanzen, die die Schweiz in Ausführung der von ihr ratifizierten internationalen Abkommen abgeben muss.
 
 ## 2. Abschnitt: Kantone
 
@@ -807,15 +975,15 @@ Das Institut erstellt die jährlichen Schätzungen über den Bedarf an kontrolli
 
 <sup>1</sup> Das EDI vollzieht diese Verordnung in Bezug auf Rohmaterialien und Erzeugnisse mit vermuteter betäubungsmittelähnlicher Wirkung des Verzeichnisses e.
 
-<sup>2</sup> Erscheinen Rohmaterialien und Erzeugnisse mit vermuteter betäubungsmittelähnlicher Wirkung neu auf dem Markt oder besteht der Verdacht, dass bekannte Rohmaterialien und Erzeugnisse betäubungsmittelähnliche Wirkung haben, so nimmt sie das EDI auf Antrag des Instituts ohne Verzug in das Verzeichnis e auf.
+<sup>2</sup> Erscheinen Rohmaterialien und Erzeugnisse mit vermuteter betäubungsmittelähnlicher Wirkung neu auf dem Markt oder besteht der Verdacht, dass bekannte Rohmaterialien und Erzeugnisse betäubungsmittelähnliche Wirkung haben, so nimmt sie das EDI auf Antrag der Swissmedic ohne Verzug in das Verzeichnis e auf.
 
-<sup>3</sup> Es teilt diese Rohmaterialien und Erzeugnisse nach der Prüfung und auf Antrag des Instituts einem anderen Verzeichnis zu oder streicht sie aus dem Betäubungsmittelverzeichnis.
+<sup>3</sup> Es teilt diese Rohmaterialien und Erzeugnisse nach der Prüfung und auf Antrag der Swissmedic einem anderen Verzeichnis zu oder streicht sie aus dem Betäubungsmittelverzeichnis.
 
 ###### Art. 72 BAG
 
 <sup>1</sup> Das BAG vollzieht diese Verordnung in Bezug auf kontrollierte Substanzen des Verzeichnisses d, soweit diese nicht als Wirkstoff eines zugelassenen Arzneimittels dienen.
 
-<sup>2</sup> Es übernimmt gegenüber der Organisation der Vereinten Nationen auf dem Gebiet der Betäubungsmittelkontrolle die Funktion der Nationalen Cannabis-Agentur gemäss Artikel 28 des Einheits-Übereinkommens vom 30. März 1961[^7] über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung.
+<sup>2</sup> Es übernimmt für Cannabis für nicht medizinische Zwecke gegenüber der Organisation der Vereinten Nationen auf dem Gebiet der Betäubungsmittelkontrolle die Funktion der Nationalen Cannabis-Agentur gemäss Artikel 28 des Einheits-Übereinkommens vom 30. März 1961[^45] über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung.[^46]
 
 ## 4. Abschnitt: Zusammenarbeit und Datenübertragung
 
@@ -825,56 +993,92 @@ Die für den Vollzug dieser Verordnung zuständigen Behörden des Bundes und der
 
 ###### Art. 74 Geschäfts- und Aktenaufbewahrungssystem
 
-Das Institut betreibt ein internes Geschäfts- und Aufbewahrungssystem zur Erfassung der Daten im Zusammenhang mit Bewilligungserteilungen und der Entgegennahme von Meldungen. Das System kann auch Daten über administrative und strafrechtliche Verfolgungen enthalten.
+Die Swissmedic betreibt ein internes Geschäfts- und Aufbewahrungssystem zur Erfassung der Daten im Zusammenhang mit Bewilligungserteilungen und der Entgegennahme von Meldungen. Das System kann auch Daten über administrative und strafrechtliche Verfolgungen enthalten.
 
 ###### Art. 75 Datenbearbeitung
 
-<sup>1</sup> Die zuständige kantonale Behörde übermittelt dem Institut die vollständigen Angaben aller Medizinalpersonen, Spitäler und wissenschaftlichen Institute, die zum Bezug, zur Lagerung, Verschreibung, Verwendung oder Abgabe von kontrollierten Substanzen berechtigt sind. Zur Selbstdispensation befugte Ärztinnen und Ärzte werden besonders bezeichnet.
+<sup>1</sup> Die zuständige kantonale Behörde übermittelt der Swissmedic die vollständigen Angaben aller Medizinalpersonen, Spitäler und wissenschaftlichen Institute, die zum Bezug, zur Lagerung, Verschreibung, Verwendung oder Abgabe von kontrollierten Substanzen berechtigt sind. Zur Selbstdispensation befugte Ärztinnen und Ärzte werden besonders bezeichnet.[^47]
 
-<sup>2</sup> Das Institut bestimmt Form und Frist für die Übermittlung der Daten nach Absatz 1.
+<sup>2</sup> Die Swissmedic bestimmt Form und Frist für die Übermittlung der Daten nach Absatz 1.
 
-###### Art. 76 Zusammenarbeit zwischen dem Bundesamt für Polizei <br>und dem Institut
+###### Art. 76 Zusammenarbeit zwischen dem Bundesamt für Polizei <br>und der Swissmedic
 
-<sup>1</sup> Das Institut erteilt dem Bundesamt für Polizei die Auskünfte, die dieses zur Erfüllung seiner Aufgaben im Rahmen der Bekämpfung des illegalen Verkehrs mit kontrollierten Substanzen benötigt.
+<sup>1</sup> Die Swissmedic erteilt dem Bundesamt für Polizei die Auskünfte, die dieses zur Erfüllung seiner Aufgaben im Rahmen der Bekämpfung des illegalen Verkehrs mit kontrollierten Substanzen benötigt.
 
-<sup>2</sup> Das Bundesamt für Polizei informiert das Institut über Feststellungen und Beobachtungen im Zusammenhang mit dem BetmG.
+<sup>2</sup> Das Bundesamt für Polizei informiert die Swissmedic über Feststellungen und Beobachtungen im Zusammenhang mit dem BetmG.
 
-###### Art. 77 Zusammenarbeit zwischen dem EDI und dem Institut
+###### Art. 77 Zusammenarbeit zwischen dem EDI und der Swissmedic
 
-<sup>1</sup> Das EDI und das Institut arbeiten im Rahmen ihrer Kontrollaufgaben zusammen und informieren sich gegenseitig kontinuierlich.
+<sup>1</sup> Das EDI und die Swissmedic arbeiten im Rahmen ihrer Kontrollaufgaben zusammen und informieren sich gegenseitig kontinuierlich.
 
-<sup>2</sup> Das EDI übermittelt dem Institut die vollständigen Angaben aller Bewilligungsinhaberinnen und Bewilligungsinhaber, die kontrollierte Substanzen des Verzeichnisses e beziehen, vermitteln, ein- und ausführen, herstellen, abgeben oder mit diesen Handel treiben dürfen. Es meldet dem Institut jede Änderung.
+<sup>2</sup> Das EDI übermittelt der Swissmedic die vollständigen Angaben aller Bewilligungsinhaberinnen und Bewilligungsinhaber, die kontrollierte Substanzen des Verzeichnisses e beziehen, vermitteln, ein- und ausführen, herstellen, abgeben oder mit diesen Handel treiben dürfen. Es meldet der Swissmedic jede Änderung.
 
-###### Art. 78 Zusammenarbeit zwischen dem BAG und dem Institut
+###### Art. 78 Zusammenarbeit zwischen dem BAG und der Swissmedic
 
-<sup>1</sup> Das BAG und das Institut arbeiten im Rahmen ihrer Kontrollaufgaben zusammen und informieren sich gegenseitig kontinuierlich.
+<sup>1</sup> Das BAG und die Swissmedic arbeiten im Rahmen ihrer Kontrollaufgaben zusammen und informieren sich gegenseitig kontinuierlich.
 
-<sup>2</sup> Das BAG übermittelt dem Institut die vollständigen Angaben aller Bewilligungsinhaberinnen und Bewilligungsinhaber, die kontrollierte Substanzen des Verzeichnisses d beziehen, vermitteln, ein- und ausführen, anbauen, herstellen, abgeben oder mit diesen Handel treiben dürfen. Es meldet dem Institut jede Änderung.
+<sup>2</sup> Das BAG übermittelt der Swissmedic die vollständigen Angaben aller Bewilligungsinhaberinnen und Bewilligungsinhaber, die kontrollierte Substanzen des Verzeichnisses d beziehen, vermitteln, ein- und ausführen, anbauen, herstellen, abgeben oder mit diesen Handel treiben dürfen. Es meldet der Swissmedic jede Änderung.
 
 ###### Art. 79 Internationaler Austausch
 
-<sup>1</sup> Das Institut sorgt dafür, dass die in den internationalen Abkommen verlangten Meldungen den zuständigen Organen innert der vorgeschriebenen Frist erstattet werden.
+<sup>1</sup> Die Swissmedic sorgt dafür, dass die in den internationalen Abkommen verlangten Meldungen den zuständigen Organen innert der vorgeschriebenen Frist erstattet werden.
 
-<sup>2</sup> Es veröffentlicht die nach den ratifizierten internationalen Abkommen verlangten Meldungen und Informationen.
+<sup>2</sup> Sie veröffentlicht die nach den ratifizierten internationalen Abkommen verlangten Meldungen und Informationen.
 
 <sup>3</sup>
 
-Es kann mit Zustimmung folgender Organe und Behörden Dokumente elektronisch bearbeiten, soweit Schutz und Sicherheit der Daten gewährleistet sind:
+Sie kann mit Zustimmung folgender Organe und Behörden Dokumente elektronisch bearbeiten, soweit Schutz und Sicherheit der Daten gewährleistet sind:
 
-- a. des Internationalen Betäubungsmittel-Kontrollorgans (INCB) nach Artikel 1 Absatz 1 Buchstabe a des Einheits-Übereinkommens vom 30. März 1961[^8] über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung;
-- b. des Büros der Vereinten Nationen für Drogen- und Verbrechensbekämpfung (UNODC) nach Artikel 29 der Charta der Vereinten Nationen vom 10. September 2002[^9];
+- a. des Internationalen Betäubungsmittel-Kontrollorgans (INCB) nach Artikel 1 Absatz 1 Buchstabe a des Einheits-Übereinkommens vom 30. März 1961[^48] über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung;
+- b. des Büros der Vereinten Nationen für Drogen- und Verbrechensbekämpfung (UNODC) nach Artikel 29 der Charta der Vereinten Nationen vom 10. September 2002[^49];
 - c. der zuständigen Behörden der betroffenen Länder;
 - d. der Oberzolldirektion.
+
+## 4a. Abschnitt:[^50] Datenbearbeitung
+
+###### Art. 79a Datenbearbeitung
+
+<sup>1</sup>
+
+Das BAG und die Swissmedic können zur Erteilung der Bewilligungen nach den Artikeln 4, 5 und 8 Absätze 5–8 BetmG oder zur Überprüfung von deren Einhaltung folgende Personendaten der Gesuchstellerinnen und Gesuchsteller und der Bewilligungsinhaberinnen und -inhaber bearbeiten:
+
+- a. Daten zur Identität;
+- b. Daten zu Wohn-, Geschäfts- und Betriebsstandorten;
+- c. Daten zu Handelsregistereinträgen;
+- d. Daten zu strafrechtlichen Verfolgungen;
+- e. Daten zu betreibungsrechtlichen Verfahren;
+- f. Daten zur beruflichen Ausbildung und Qualifikation.
+
+<sup>2</sup>
+
+Das BAG kann zur Erteilung von Ausnahmebewilligungen gemäss Artikel 8 Absätze 5–8 BetmG zudem folgende Personendaten bearbeiten:
+
+- a.
+  Daten der Patientinnen und Patienten:
+  - 1. zur Identität,
+  - 2. zur Krankengeschichte, die für die Beurteilung der beschränkten medizinischen Anwendung von verbotenen Betäubungsmitteln relevant sind;
+- b.
+  Daten der behandelnden Ärztinnen und Ärzte:
+  - 1. zur Identität,
+  - 2. zur Weiterbildung.
+
+<sup>3</sup> Das BAG und die Swissmedic stellen sicher, dass nur die mit der Bearbeitung der Bewilligungen nach den Artikeln 4, 5 und 8 Absätze 5–8 BetmG betrauten Personen Zugriff auf die Daten nach den Absätzen 1 und 2 haben.
+
+###### Art. 79b Aufbewahrung der Daten nach Artikel 79a
+
+<sup>1</sup> Die Daten nach Artikel 79*a*werden nach Abschluss der Datenerhebung höchstens zehn Jahre in einem elektronischen Geschäftsverwaltungssystem aufbewahrt.
+
+<sup>2</sup> Die Archivierung richtet sich nach der Archivierungsgesetzgebung des Bundes.
 
 ## 5. Abschnitt: Gebühren
 
 ###### Art. 80
 
-<sup>1</sup> Die Gebühren des Instituts richten sich nach der Heilmittel-Gebührenverordnung vom 22. Juni 2006[^10].
+<sup>1</sup> Die Gebühren der Swissmedic richten sich nach der Verordnung des Schweizerischen Heilmittelinstituts vom 14. September 2018[^51] über seine Gebühren.[^52]
 
-<sup>2</sup> Das Institut kann Organisationen mit humanitärem Charakter, internationale Organisationen und Behörden von der Gebührenpflicht ausnehmen, sofern diese nicht in der Bundesratsbewilligung geregelt wurde.
+<sup>2</sup> Die Swissmedic kann Organisationen mit humanitärem Charakter, internationale Organisationen und Behörden von der Gebührenpflicht ausnehmen, sofern diese nicht in der Bundesratsbewilligung geregelt wurde.
 
-<sup>3</sup> Die Gebühren des EDI und des BAG richten sich nach den Artikeln 38–40 BetmSV[^11].
+<sup>3</sup> Die Gebühren des EDI und des BAG richten sich nach den Artikeln 38–40 BetmSV[^53].
 
 # 8. Kapitel: Nationale und Internationale Organisationen
 
@@ -896,9 +1100,9 @@ Der Bundesrat kann einer nationalen oder internationalen Organisation eine Bewil
 
 ###### Art. 83 Kontrolle
 
-<sup>1</sup> Die nationale oder internationale Organisation, die über eine Bewilligung des Bundesrates verfügt (Art. 14*a* Abs. 1 BetmG), ist verpflichtet, für jedes zugelassene Arzneimittel mit kontrollierten Substanzen gleicher Art und gleicher Dosierung eine besondere Lagerkontrolle im Sinne von Artikel 57 zu führen und dem Institut auf Ende des Jahres ein Inventar nach Artikel 58 abzugeben.
+<sup>1</sup> Die nationale oder internationale Organisation, die über eine Bewilligung des Bundesrates verfügt (Art. 14*a* Abs. 1 BetmG), ist verpflichtet, für jedes zugelassene Arzneimittel mit kontrollierten Substanzen gleicher Art und gleicher Dosierung eine besondere Lagerkontrolle im Sinne von Artikel 57 zu führen und der Swissmedic auf Ende des Jahres ein Inventar nach Artikel 58 abzugeben.
 
-<sup>2</sup> Das Institut überprüft die Richtigkeit dieser Lagerkontrolle. Es ist berechtigt, zu diesem Zweck die Lagerräume zu betreten und die Bestände an Arzneimitteln mit kontrollierten Substanzen zu kontrollieren.
+<sup>2</sup> Die Swissmedic überprüft die Richtigkeit dieser Lagerkontrolle. Sie ist berechtigt, zu diesem Zweck die Lagerräume zu betreten und die Bestände an Arzneimitteln mit kontrollierten Substanzen zu kontrollieren.
 
 # 9. Kapitel: Sanktionen
 
@@ -917,9 +1121,9 @@ Nach Artikel 22 Absatz 1 Buchstabe d BetmG wird bestraft, wer vorsätzlich oder 
 
 ###### Art. 85 Einleitung der Strafverfolgung bei Widerhandlungen
 
-<sup>1</sup> Werden kontrollierte Substanzen von der Zollstelle zurückbehalten (Art. 40 Abs. 1) und ergeben die Abklärungen des Instituts (Art. 40 Abs. 2), dass der Verdacht einer Verletzung der Bestimmungen dieser Verordnung begründet ist oder kann der Nachweis über den rechtmässigen Versand nach dem neuen Bestimmungsland beim Eintritt der kontrollierten Substanzen in das schweizerische Zollgebiet nicht erbracht werden, so übergibt das Institut das Dossier der für die Strafverfolgung von Widerhandlungen zuständigen kantonalen Behörde (Art. 28 BetmG).
+<sup>1</sup> Werden kontrollierte Substanzen von der Zollstelle zurückbehalten (Art. 40 Abs. 1) und ergeben die Abklärungen der Swissmedic (Art. 40 Abs. 2), dass der Verdacht einer Verletzung der Bestimmungen dieser Verordnung begründet ist oder kann der Nachweis über den rechtmässigen Versand nach dem neuen Bestimmungsland beim Eintritt der kontrollierten Substanzen in das schweizerische Zollgebiet nicht erbracht werden, so übergibt die Swissmedic das Dossier der für die Strafverfolgung von Widerhandlungen zuständigen kantonalen Behörde (Art. 28 BetmG).
 
-<sup>2</sup> Bei der Strafverfolgung von Widerhandlungen eingezogene kontrollierte Substanzen (Art. 69 des Strafgesetzbuches[^12]) können einer rechtmässigen Verwendung zugeführt oder nach den Bestimmungen von Artikel 70 entsorgt werden.
+<sup>2</sup> Bei der Strafverfolgung von Widerhandlungen eingezogene kontrollierte Substanzen (Art. 69 des Strafgesetzbuches[^54]) können einer rechtmässigen Verwendung zugeführt oder nach den Bestimmungen von Artikel 70 entsorgt werden.
 
 <sup>3</sup> Der Erlös aus einem allfälligen Verkauf eingezogener kontrollierter Substanzen fällt an die für die Kontrolle zuständige Behörde, es sei denn, er wird durch einen richterlichen Entscheid der früheren Eigentümerin oder dem früheren Eigentümer zugesprochen.
 
@@ -929,25 +1133,29 @@ Nach Artikel 22 Absatz 1 Buchstabe d BetmG wird bestraft, wer vorsätzlich oder 
 
 Die folgenden Verordnungen werden aufgehoben:
 
-- 1. die Betäubungsmittelverordnung vom 29. Mai 1996[^13];
-- 2. die Betäubungsmittelverordnung Swissmedic vom 12. Dezember 1996[^14];
-- 3. die Vorläuferverordnung vom 29. Mai 1996[^15];
-- 4. die Vorläuferverordnung Swissmedic vom 8. November 1996[^16];
-- 5. die Verordnung vom 13. September 1930[^17] über den Verkehr mit Betäubungsmitteln in der Armee;
-- 6. der Bundesratsbeschluss vom 5. Juli 1963[^18] über Betäubungsmittel für das Schweizerische Rote Kreuz;
-- 7. der Bundesratsbeschluss vom 30. Dezember 1953[^19] betreffend Betäubungsmittel für das Internationale Komitee vom Roten Kreuz.
+- 1. die Betäubungsmittelverordnung vom 29. Mai 1996[^55];
+- 2. die Betäubungsmittelverordnung Swissmedic vom 12. Dezember 1996[^56];
+- 3. die Vorläuferverordnung vom 29. Mai 1996[^57];
+- 4. die Vorläuferverordnung Swissmedic vom 8. November 1996[^58];
+- 5. die Verordnung vom 13. September 1930[^59] über den Verkehr mit Betäubungsmitteln in der Armee;
+- 6. der Bundesratsbeschluss vom 5. Juli 1963[^60] über Betäubungsmittel für das Schweizerische Rote Kreuz;
+- 7. der Bundesratsbeschluss vom 30. Dezember 1953[^61] betreffend Betäubungsmittel für das Internationale Komitee vom Roten Kreuz.
 
 ###### Art. 87 Änderungen bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-### …[^20]
+### …[^62]
 
 ###### Art. 88 Übergangsbestimmungen
 
 <sup>1</sup> Das Schweizerische Rote Kreuz und das internationale Komitee vom Roten Kreuz, die beim Inkrafttreten der vorliegenden Verordnung berechtigt sind, Arzneimittel mit kontrollierten Substanzen zu beziehen, aufzubewahren und auszuführen, sind weiterhin berechtigt, dies nach den verpflichtenden Bedingungen dieser Verordnung zu tun. Sie müssen innert zwei Jahren nach Inkrafttreten der Verordnung ein Gesuch nach Artikel 81 einreichen.
 
 <sup>2</sup> Bestehende Bewilligungen, die vor Inkrafttreten dieser Verordnung ausgestellt wurden, bleiben gültig.
+
+###### Art. 88a[^63] Übergangsbestimmung zur Änderung vom 22. Juni 2022
+
+Die Ausnahmebewilligungen des BAG für den Anbau, die Einfuhr, die Herstellung und das Inverkehrbringen von Betäubungsmitteln des Wirkungstyps Cannabis zu medizinischen Zwecken nach Artikel 8 Absatz 5 BetmG in der bisherigen Fassung bleiben bis zum Ablauf der Geltungsdauer, längstens aber noch während 12 Monaten nach Inkrafttreten der Änderung vom 22. Juni 2022, gültig.
 
 ###### Art. 89 Inkrafttreten
 
@@ -957,21 +1165,21 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 Anhang 1
 
-(Art. 42 Abs. 2)
+(Art. 41 Abs. 1<sup>bis</sup> und 42 Abs. 2)
 
 # Schengen-Assoziierungsabkommen
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. das Abkommen vom 26. Oktober 2004[^21] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. das Abkommen vom 26. Oktober 2004[^22] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. das Übereinkommen vom 17. Dezember 2004[^23] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- d. das Abkommen vom 28. April 2005[^24] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- e. das Protokoll vom 28. Februar 2008[^25] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. das Abkommen vom 26. Oktober 2004[^64] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. das Abkommen vom 26. Oktober 2004[^65] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. das Übereinkommen vom 17. Dezember 2004[^66] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- d. das Abkommen vom 28. April 2005[^67] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- e. das Protokoll vom 28. Februar 2008[^68] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Anhang 2
 
-(Art. 42 Abs. 6)
+(Art. 41 Abs. 1<sup>bis</sup> und 42 Abs. 6)
 
 [Bild]
 
@@ -980,27 +1188,70 @@ Rückseite der Bescheinigung
 [Bild]
 
 [^1]: SR 812.121
-[^2]: SR 0.812.121.03
-[^3]: AS 2011 3715
-[^4]: SR 812.121.6
-[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^6]: SR 812.21
-[^7]: SR 0.812.121
-[^8]: SR 0.812.121
-[^9]: SR 0.120
-[^10]: SR 812.214.5
-[^11]: SR 812.121.6
-[^12]: SR 311.0
-[^13]: [AS 1996 1679; 2001 3133; 2004 4037 Ziff. I 1; 2007 1469 Anhang 4 Ziff. 38; 2008 5577,5583]
-[^14]: [AS 1997 273; 2001 3146; 2005 4961; 2010 4099, 5375]
-[^15]: [AS 1996 1705; 2001 3152; 2007 1469 Anhang 4 Ziff. 39]
-[^16]: [AS 1997 211; 2001 3159, 3160; 2005 4839; 2010 1293]
-[^17]: [BS 5 320]
-[^18]: [AS 1963 599]
-[^19]: [AS 1953 1309]
-[^20]: Die Änderungen können unter AS 2011 2561 konsultiert werden.
-[^21]: SR 0.362.31
-[^22]: SR 0.362.1
-[^23]: SR 0.362.32
-[^24]: SR 0.362.33
-[^25]: SR 0.362.311
+[^2]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^3]: SR 0.812.121.03
+[^4]: AS 2011 3715
+[^5]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^6]: Ausdruck gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^7]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^8]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^9]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^10]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^11]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^12]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^13]: SR 812.121.6
+[^14]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^15]: Aufgehoben durch Ziff. I der V vom 22. Juni 2022, mit Wirkung seit 1. Aug. 2022 (AS 2022 386).
+[^16]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^17]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^18]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^19]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^20]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^21]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^22]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^23]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^24]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^25]: SR 812.21
+[^26]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^27]: SR 812.21
+[^28]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^29]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^30]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^31]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^32]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^33]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^35]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^36]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^37]: SR 812.21
+[^38]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^39]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^40]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^41]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^42]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^43]: SR 0.812.121
+[^44]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^45]: SR 0.812.121
+[^46]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^47]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^48]: SR 0.812.121
+[^49]: SR 0.120
+[^50]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^51]: SR 812.214.5
+[^52]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^53]: SR 812.121.6
+[^54]: SR 311.0
+[^55]: [AS 1996 1679; 2001 3133; 2004 4037 Ziff. I 1; 2007 1469 Anhang 4 Ziff. 38; 2008 5577,5583]
+[^56]: [AS 1997 273; 2001 3146; 2005 4961; 2010 4099, 5375]
+[^57]: [AS 1996 1705; 2001 3152; 2007 1469 Anhang 4 Ziff. 39]
+[^58]: [AS 1997 211; 2001 3159, 3160; 2005 4839; 2010 1293]
+[^59]: [BS 5 320]
+[^60]: [AS 1963 599]
+[^61]: [AS 1953 1309]
+[^62]: Die Änderungen können unter AS 2011 2561 konsultiert werden.
+[^63]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 386).
+[^64]: SR 0.362.31
+[^65]: SR 0.362.1
+[^66]: SR 0.362.32
+[^67]: SR 0.362.33
+[^68]: SR 0.362.311
