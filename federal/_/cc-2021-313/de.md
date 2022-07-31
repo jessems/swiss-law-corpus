@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/313"
 title: "Verordnung des SBFI vom 18. Mai 2021 über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220101-de-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220801-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung<br>Detailhandelsassistentin/Detailhandelsassistent<br>mit eidgenössischem Berufsattest (EBA)
 
-vom 18. Mai 2021 (Stand am 1. Januar 2022)
+vom 18. Mai 2021 (Stand am 1. August 2022)
 
 | 71800 | Detailhandelsassistentin EBA / <br>Detailhandelsassistent EBA Assistante du commerce de détail AFP / <br>Assistant du commerce de détail AFP Assistente del commercio al dettaglio CFP |
 |---|---|
@@ -254,12 +254,13 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
   - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
   - 3. die praktische Arbeit erfolgt in der im Lehrvertrag festgelegten Ausbildungs- und Prüfungsbranche nach dem Anhang,
-  - 4. der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit nachstehender Gewichtung:
+  - 4.[^9] der Qualifikationsbereich umfasst für die Ausbildungs- und Prüfungsbranchen (AP) nach dem Anhang die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
 
-| Position | Handlungskompetenzbereiche | Gewichtung |
-|---|---|---|
-| 1 | Gestalten von Kundenbeziehungen Erwerben, Einbringen und Weiterentwickeln von Produkte- und Dienstleistungskenntnissen | 60 % |
-| 2 | Bewirtschaften und Präsentieren von Produkten und Dienstleistungen | 40 % |
+| Position | Handlungskompetenzbereiche | Gewichtung |  |
+|---|---|---|---|
+|  |  | AP <br>Automobil After-Sales<br>Landi<br>Lebensmittel | Übrige AP |
+| 1 | Gestalten von Kundenbeziehungen Erwerben, Einbringen und Weiterentwickeln von Produkte- und Dienstleistungskenntnissen | 50 % | 70 % |
+| 2 | Bewirtschaften und Präsentieren von Produkten und Dienstleistungen | 50 % | 30 % |
 
 - b.
   Berufskenntnisse, im Umfang von 2 Stunden; dafür gilt Folgendes:
@@ -408,7 +409,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 27 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 8. Dezember 2004[^9] über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 8. Dezember 2004[^10] über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 28 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -458,7 +459,8 @@ Anhang
 [^3]: SR 822.115
 [^4]: www.coe.int/fr/web/common-european-framework-reference-languages
 [^5]: SR 412.101.241
-[^6]: Der Rahmenlehrplan vom 27. April 2006 für den allgemeinbildenden Unterricht ist zu finden auf der Website des SBFI unter www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Allgemein bildender Unterricht
+[^6]: Der Rahmenlehrplan vom 27. April 2006 für den allgemeinbildenden Unterricht ist zu finden auf der Website des SBFI unter: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Allgemein bildender Unterricht
 [^7]: Anhang 1 zum Bildungsplan (Art. 10 Abs. 3)
-[^8]: Der Bildungsplan vom 18. Mai 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^9]: [AS 2005 719; 2010 1451; 2011 4453; 2017 4821]
+[^8]: Der Bildungsplan vom 18. Mai 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 17. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 383).
+[^10]: [AS 2005 719; 2010 1451; 2011 4453; 2017 4821]

@@ -3,23 +3,23 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/313"
 title: "Ordonnance du SEFRI du 18 mai 2021 sur la formation professionnelle initiale d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220101-fr-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220801-fr-xml-6.xml"
 format: "akn"
 ---
 
 412.101.220.02
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)
 
-du 18 mai 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 mai 2021 (État le 1<sup>er</sup> août 2022)
 
 | 71800 | Assistante du commerce de détail AFP /<br>Assistant du commerce de détail AFP Detailhandelsassistentin EBA /<br>Detailhandelsassistent EBA Assistente del commercio al dettaglio CFP |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
 
 arrête:
 
@@ -253,12 +253,13 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
   - 3. le travail pratique a lieu dans le cadre de la branche de formation et d’examens inscrite dans le contrat d’apprentissage et figurant dans l’annexe,
-  - 4. le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après:
+  - 4.[^9] dans les branches de formation et d’examens (BFE) figurant dans l’annexe, le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
-|---|---|---|
-| 1 | Gestion des relations avec les clients Acquisition, intégration et développement des connaissances sur les produits et prestations | 60 % |
-| 2 | Gestion et présentation des produits et prestations | 40 % |
+| Point d’appréciation | Domaine de compétences opérationnelles | Pondération |  |
+|---|---|---|---|
+|  |  | BFE <br>After-Sales Automobile<br>Alimentation<br>Landi | Autres BFE |
+| 1 | Gestion des relations avec les clients Acquisition, intégration et développement des connaissances sur les produits et prestations | 50 % | 70 % |
+| 2 | Gestion et présentation des produits et prestations | 50 % | 30 % |
 
 - b.
   connaissances professionnelles d’une durée de 2 heures; les règles suivantes s’appliquent:
@@ -407,7 +408,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 27 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)<sup>[^9]</sup> est abrogée.
+L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)<sup>[^10]</sup> est abrogée.
 
 ###### Art. 28 Dispositions transitoires et première application de dispositions particulières
 
@@ -460,4 +461,5 @@ Annexe
 [^6]: Le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale est disponible sur le site du SEFRI à l’adresse suivante: www.sbfi.admin.ch > Formation > Formation professionnelle initiale > Enseignement de la culture générale
 [^7]: Annexe 1 du plan de formation (art. 10, al. 3)
 [^8]: Le plan de formation du 18 mai 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^9]: [RO 2005 719; 2010 1451; 2011 4453; 2017 4821]
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 17 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 383).
+[^10]: [RO 2005 719; 2010 1451; 2011 4453; 2017 4821]
