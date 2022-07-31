@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.8"
 title: "Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2012-08-20"
-source: "https://zh.odat.ch/cc/413.252.8-084.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/413.252.8-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21894"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -114,7 +114,7 @@ Die Leistungen in den für die Maturität massgeblichen Fächern werden mit ganz
 
 <sup>1</sup> Die Maturitätsnoten setzen sich aus den Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
-<sup>2</sup> Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in denen das Fach erteilt wurde.[^3]
+<sup>2</sup> Erfahrungsnote: In allen Maturitätsfächern wird eine Erfahrungsnote gebildet. Die Erfahrungsnote ist das ungerundete Mittel der Noten der letzten beiden Semester, in denen das Fach unterrichtet wurde. Wird ein Fach in beiden Semestern des zweitletzten oder in beiden Semestern des letzten Schuljahres vor der Maturität unterrichtet, ist die Erfahrungsnote die Note aus dem entsprechenden Jahreszeugnis.[^5]
 
 <sup>3</sup> Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 
@@ -177,7 +177,7 @@ Den Schülerinnen und Schülern, die den Maturitätsanforderungen genügen, wird
 
 <sup>2</sup> Die Bildungsdirektion erlässt Ausführungsbestimmungen.
 
-###### § 21[^5] Italienische Schlussnote
+###### § 21[^6] Italienische Schlussnote
 
 Der zweisprachige Maturitätsausweis enthält überdies die italienische Schlussnote in Hundertsteln gemäss den italienischen Bestimmungen. Die Umrechnung der Punktzahl in die italienische Schlussnote erfolgt aufgrund der Tabelle im Anhang.
 
@@ -189,7 +189,7 @@ Der Maturitätsausweis kann ausser den Noten für die massgebenden Fächer und f
 
 ###### § 23[^4] Rekurs
 
-Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^6] des Kantons Zürich.
+Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^7] des Kantons Zürich.
 
 # H. Schlussbestimmungen[^4]
 
@@ -201,7 +201,7 @@ Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2012/2013 (20. Augu
 
 Für Schülerinnen und Schüler, die 2012/2013 nach nicht bestandener Maturitätsprüfung das letzte Schuljahr wiederholen, gilt mit Ausnahme von § 2 und § 14 Abs. 2 Satz 2 weiterhin das Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich in der Fassung vom 11. August 1998. § 2 (Zeitpunkt der Prüfungen) sowie § 14 Abs. 2 Satz 2 (Einbezug des Jahreszeugnisses im letzten Schuljahr in die Bildung der Erfahrungsnote) gelten für alle Schülerinnen und Schüler in der Fassung vom 30. August 2010.
 
-# Umrechnungstabelle der Punktzahlen nach schweizerischem System in italienische Schlussnoten[^5]
+# Umrechnungstabelle der Punktzahlen nach schweizerischem System in italienische Schlussnoten[^6]
 
 | Punktzahl nach schweizerischem System | Noten in Hundertsteln nach italienischem System |
 |---|---|
@@ -237,5 +237,6 @@ Für Schülerinnen und Schüler, die 2012/2013 nach nicht bestandener Maturität
 [^2]: Vom Erziehungsrat erlassen.
 [^3]: Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 317; ABl 2011, 631). In Kraft seit 20. August 2012.
 [^4]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 454). In Kraft seit 18. August 2008.
-[^5]: Fassung gemäss Beschluss des Bildungsrates vom 15. Februar 2010 (OS 69, 74). In Kraft seit 23. August 2010.
-[^6]: LS 175.2.
+[^5]: Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 283; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^6]: Fassung gemäss Beschluss des Bildungsrates vom 15. Februar 2010 (OS 69, 74). In Kraft seit 23. August 2010.
+[^7]: LS 175.2.
