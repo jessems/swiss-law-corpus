@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2021-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/3055/show_as_json"
+version: "2022-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/3747/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Abschlussprüfungen der Fachmittelschule an den Gymnasien \*
 
-Vom 18.12.2007 (Stand 01.08.2021)
+Vom 18.12.2007 (Stand 01.08.2022)
 
-Der Regierungsrat,
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Bildungsgesetz vom 6. Juni 2002[^2],
 
 beschliesst:
 
@@ -61,11 +61,11 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungskonferenz setzt für jedes Fach, das an der Abschlussprüfung schriftlich geprüft wird, eine Ressortgruppe ein.
 
-<sup>2</sup> Die Ressortgruppe setzt sich aus einer Ressortleitung und aus je 1 Fachschaftsdelegierten pro basellandschaftlichem Fachmittelschul-Standort zusammen.
+<sup>2</sup> Die Ressortgruppe setzt sich aus einer Ressortleitung und aus je 1 Fachschaftsdelegierten pro basellandschaftlichem Fachmittelschulstandort zusammen.
 
 <sup>3</sup> Die Fachschaftsdelegierten werden auf Vorschlag der Fachschaften von der Schulleitung in der Regel auf 2 Jahre ernannt.
 
-<sup>4</sup> Die Ressortleitung obliegt einer Fachperson des entsprechenden Schulfaches, welche über einen Hochschulabschluss sowie über Unterrichtserfahrung im entsprechenden Fach verfügt und nicht an einem basellandschaftlichen Gymnasium tätig ist. Sie wird von der Schulleitungskonferenz für eine Amtsperiode von 4 Jahren ernannt.
+<sup>4</sup> Die Ressortleitung obliegt einer Fachperson des entsprechenden Schulfachs, welche über einen Hochschulabschluss sowie über Unterrichtserfahrung im entsprechenden Fach verfügt und nicht an einem basellandschaftlichen Gymnasium tätig ist. Sie wird von der Schulleitungskonferenz für eine Amtsperiode von 4 Jahren ernannt.
 
 <sup>5</sup> Die Ressortleitung beruft die Sitzungen der Ressortgruppe ein, leitet sie und organisiert die Arbeit der Ressortgruppe und erstattet nach Abschluss der Prüfungen der Schulleitungskonferenz Bericht.
 
@@ -193,6 +193,8 @@ beschliesst:
 
 <sup>3</sup> Eine verspätete Abgabe kann zu einer Reduktion der erreichten Note der schriftlichen Arbeit von bis zu 3 Notenpunkten führen. Schülerinnen und Schüler, die ihre Selbständige Arbeit wegen Krankheit, Unfall oder anderen zwingenden Gründen nicht fristgerecht einreichen können, melden dies unverzüglich der Prüfungsleitung. Diese entscheidet über begründete Ausnahmen und legt den Termin einer späteren Abgabe fest.
 
+<sup>3<sup>bis</sup></sup> Die Nichtabgabe der Selbstständigen Arbeit oder das Nichterscheinen an der mündlichen Präsentation führen zur Remotion am Ende des 2. Schuljahres. \*
+
 <sup>4</sup> Die Schulleitungskonferenz erlässt die Ausführungsbestimmungen zu den Selbständigen Arbeiten.
 
 ###### § 9 Prüfungsinhalte
@@ -318,6 +320,8 @@ beschliesst:
 
 <sup>2</sup> In diesem Fall ist das letzte Schuljahr zu wiederholen, unabhängig davon, ob an der Fachmittelschule schon einmal ein Schuljahr wiederholt worden ist. \*
 
+<sup>3</sup> Wird das 3. Schuljahr nach den Herbstferien freiwillig wiederholt, gilt dies als Nichtbestehen der Abschlussprüfungen. Eine erneute Wiederholung der Prüfungen ist ausgeschlossen. \*
+
 ###### § 23 Nicht massgebliche Fächer
 
 <sup>1</sup> In den bis zum Ende des Unterrichts besuchten Freifächern wird die Erfahrungsnote oder der Vermerk «besucht» im Abschlusszeugnis eingetragen.
@@ -433,7 +437,7 @@ beschliesst:
 
 ###### § 33 Zusätzliche Leistung \*
 
-<sup>1</sup> Als zusätzliche Leistung gilt im Berufsfeld Pädagogik ein einsemestriger Unterricht in allgemeinbildenden Fächern. \*
+<sup>1</sup> Als zusätzliche Leistung gilt im Berufsfeld Pädagogik ein 1-semestriger Unterricht in allgemeinbildenden Fächern. \*
 
 ###### § 34 Fachmaturitätsarbeit
 
@@ -800,6 +804,8 @@ GS 36.0457
 | 29.06.2021 | 01.08.2021 | § 33 | Titel geändert | GS 2021.064 |
 | 29.06.2021 | 01.08.2021 | § 33 Abs. 1 | geändert | GS 2021.064 |
 | 29.06.2021 | 01.08.2021 | § 51b | eingefügt | GS 2021.064 |
+| 28.06.2022 | 01.08.2022 | § 8a Abs. 3<sup>bis</sup> | eingefügt | GS 2022.069 |
+| 28.06.2022 | 01.08.2022 | § 22 Abs. 3 | eingefügt | GS 2022.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -915,6 +921,7 @@ GS 36.0457
 | § 8 Abs. 7 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 8 Abs. 7 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 8a | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 8a Abs. 3<sup>bis</sup> | 28.06.2022 | 01.08.2022 | eingefügt | GS 2022.069 |
 | § 9 Abs. 1 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 9a | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 10 | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.533 |
@@ -943,6 +950,7 @@ GS 36.0457
 | § 20 Abs. 1, Bst. c. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 21 Abs. 1 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 22 Abs. 2 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 22 Abs. 3 | 28.06.2022 | 01.08.2022 | eingefügt | GS 2022.069 |
 | § 23 Abs. 2 | 14.03.2017 | 01.01.2017 | aufgehoben | GS 2017.018 |
 | § 24 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 24 Abs. 1, Bst. d<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
