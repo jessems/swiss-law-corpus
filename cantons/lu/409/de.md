@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195129/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 409
 Verordnung
 über die Sonderschulung
-vom 11. Dezember 2007 (Stand 1. Februar 2021)
+vom 11. Dezember 2007 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999 1,
@@ -24,8 +24,8 @@ beschliesst:
 
 Sonderschulung
 Als Sonderschulung gelten
-a.
-heilpädagogische Früherziehung,
+a. * heilpädagogische Früherziehung sowie Betreuung und Förderung von Kindern mit
+Behinderung in familienergänzenden Betreuungsangeboten (KITAplus),
 b.
 Unterricht und pädagogisch-therapeutische Massnahmen in Sonderschulen,
 c.
@@ -141,9 +141,8 @@ Die Sonderschulung bei Behinderung in den Bereichen Hören und Sehen ist für Le
 
 Sonderschulung bei Behinderung im Bereich Sprachentwicklung *
 Die Sonderschulung bei Behinderung im Bereich Sprachentwicklung ist für Lernende
-bestimmt, die vorübergehend oder dauernd in ihrer mündlichen oder schriftlichen Mitteilungs- und Ausdrucksfähigkeit oder in ihrem Sprachverständnis so beeinträchtigt sind,
-dass sie mit logopädischen Massnahmen im Rahmen der Regelschule nicht ausreichend
-gefördert werden können. *
+bestimmt, die vorübergehend oder dauernd in ihrer mündlichen oder schriftlichen Mitteilungs- und Ausdrucksfähigkeit oder in ihrem Sprachverständnis so beeinträchtigt
+sind, dass sie mit logopädischen Massnahmen im Rahmen der Regelschule nicht ausreichend gefördert werden können. *
 1
 
 § 12 *
@@ -185,7 +184,8 @@ Sonderschulung oder durch Fachdienste privater Einrichtungen beraten und unterst
 § 14a *
 
 Präventive Massnahmen
-Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen oder Klassenassistenzen in Regelklassen, bewilligen. *
+Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle
+Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen oder Klassenassistenzen in Regelklassen, bewilligen. *
 1
 
 § 15
@@ -197,6 +197,10 @@ Sehen werden von der Fachstelle für Früherziehung und Integrative Sonderschulu
 angeboten. *
 1
 
+1bis
+
+Die Fachstelle berät Fachpersonen bei der Betreuung und Förderung von Kindern mit
+Behinderung in familienergänzenden Betreuungsangeboten (KITAplus). *
 2
 
 …*
@@ -264,7 +268,8 @@ Die Fachstelle für Früherziehung und Integrative Sonderschulung bietet heilpä
 
 2
 
-Sie besteht aus dem Heilpädagogischen Früherziehungsdienst, dem Audiopädagogischen Dienst, dem Visiopädagogischen Dienst, dem Fachdienst Autismus und dem Fachdienst Integrative Sonderschulung (Bereich kognitive Entwicklung). *
+Sie besteht aus dem Heilpädagogischen Früherziehungsdienst, dem Audiopädagogischen Dienst, dem Visiopädagogischen Dienst, dem Fachdienst Autismus und dem
+Fachdienst Integrative Sonderschulung (Bereich kognitive Entwicklung). *
 
 4 Abklärung
 § 19
@@ -307,8 +312,9 @@ Die Abklärung im Bereich der Frühförderung wird von heilpädagogischen Frühe
 § 21
 
 Entscheid
-Die Dienststelle Volksschulbildung entscheidet über die Notwendigkeit der Sonderschulung, die Form dieser Schulung und die einzelnen Massnahmen gestützt auf den Abklärungsbericht des schulpsychologischen Dienstes oder des eigenen Fachdienstes. Sie
-teilt die Lernenden einer geeigneten Sonderschule zu. *
+Die Dienststelle Volksschulbildung entscheidet über die Notwendigkeit der Sonderschulung, die Form dieser Schulung und die einzelnen Massnahmen gestützt auf den
+Abklärungsbericht des schulpsychologischen Dienstes oder des eigenen Fachdienstes.
+Sie teilt die Lernenden einer geeigneten Sonderschule zu. *
 1
 
 2
@@ -414,7 +420,8 @@ Durchschnitt eingehalten werden.
 Beim nachobligatorischen Überbrückungsangebot werden 10 Prozent der zur Verfügung stehenden Lektionen abgezogen. *
 5
 
-Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen. *
+Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende pauschal
+zusätzliche Pensen bewilligen. Im Bereich Körper, Motorik, Gesundheit sowie im Bereich Sprachentwicklung kann sie im Einzelfall zusätzliche Pensen bewilligen. *
 
 8
 
@@ -439,8 +446,7 @@ Motorik und Gesundheit, in den Bereichen Hören und Sehen oder im Bereich Sprach
 
 2
 
-Werden zwei behinderte Kinder in einer Regelklasse geschult, so wird die Klassengrösse gemäss Absatz 1 um zwei Lernende gesenkt. Für jedes weitere integrativ geschulte
-Kind wird die Klassengrösse erneut um zwei Lernende gesenkt.
+Werden zwei behinderte Kinder in einer Regelklasse geschult, so wird die Klassengrösse gemäss Absatz 1 um zwei Lernende gesenkt. Für jedes weitere integrativ geschulte Kind wird die Klassengrösse erneut um zwei Lernende gesenkt.
 3
 
 Kann die maximale Klassengrösse nicht eingehalten werden, wird die Lektionenzahl
@@ -534,6 +540,14 @@ Nr. 409
 
 Wird die maximale Klassengrösse überschritten, wird pro Kind eine zusätzliche Lektion abgegolten. Es werden maximal 4 Lektionen entschädigt. *
 
+§ 30b * Beiträge für die familienergänzenden Betreuungsangebote
+1
+
+Kanton und Gemeinden bezahlen je hälftig die behinderungsbedingten Mehrkosten für
+die Betreuung von Kindern in familienergänzenden Betreuungsangeboten (KITAplus)
+sowie die Kosten der Beratung der Fachpersonen in solchen Betreuungsangeboten. Die
+Aufteilung des Gemeindebeitrages richtet sich nach § 29.
+
 § 31 *
 
 Abgeltung für die Sonderschulung in Privatschulen
@@ -568,9 +582,19 @@ Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmunge
 
 2
 
+4
+5
+
 Die Beschwerdefrist beträgt 20 Tage.
 
+SRL Nr. 400a
+SRL Nr. 40
+
+Nr. 409
+
 § 35
+
+11
 
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -580,25 +604,17 @@ b.
 Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 7, wobei § 4 erst per 1. August 2008 aufgehoben wird.
 1
 
-4
-5
-6
-7
-
-SRL Nr. 400a
-SRL Nr. 40
-G 1999 398 (SRL Nr. 409)
-G 1986 269 (SRL Nr. 415)
-
-Nr. 409
-
 § 36
 1
+
+6
+7
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
 
-11
+G 1999 398 (SRL Nr. 409)
+G 1986 269 (SRL Nr. 415)
 
 12
 
@@ -608,6 +624,7 @@ Nr. 409
 Element
 Erlass
 Ingress
+§ 1 Abs. 1, a.
 § 2 Abs. 1, b.
 § 3 Abs. 1
 § 3 Abs. 2
@@ -637,6 +654,7 @@ Ingress
 § 14a Abs. 1
 § 15 Abs. 1
 § 15 Abs. 1
+§ 15 Abs. 1bis
 § 15 Abs. 2
 § 15 Abs. 2
 § 15 Abs. 3
@@ -664,12 +682,11 @@ Ingress
 § 20 Abs. 3
 § 20 Abs. 4
 § 21 Abs. 1
-§ 22 Abs. 1
-§ 22 Abs. 1, a.
 
 Beschlussdatum
 11.12.2007
 27.04.2010
+04.01.2022
 24.05.2011
 15.12.2020
 15.12.2020
@@ -699,6 +716,7 @@ Beschlussdatum
 22.08.2017
 07.09.2012
 15.12.2020
+04.01.2022
 07.09.2012
 22.08.2017
 22.08.2017
@@ -726,12 +744,11 @@ Beschlussdatum
 07.09.2012
 07.09.2012
 01.02.2011
-15.12.2020
-15.12.2020
 
 Inkrafttreten
 01.01.2008
 01.08.2010
+01.08.2022
 01.08.2011
 01.02.2021
 01.02.2021
@@ -761,6 +778,7 @@ Inkrafttreten
 01.09.2017
 01.11.2012
 01.02.2021
+01.08.2022
 01.01.2013
 01.09.2017
 01.09.2017
@@ -788,8 +806,6 @@ Inkrafttreten
 01.11.2012
 01.11.2012
 01.03.2011
-01.02.2021
-01.02.2021
 
 Änderung
 Erstfassung
@@ -797,6 +813,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -823,6 +840,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -845,8 +863,6 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -856,6 +872,7 @@ geändert
 Fundstelle G
 G 2007 506
 G 2010 81
+G 2022-003
 G 2011 166
 G 2020-102
 G 2020-102
@@ -885,6 +902,7 @@ G 2011 72
 G 2017-091
 G 2012 231
 G 2020-102
+G 2022-003
 G 2012 231
 G 2017-091
 G 2017-091
@@ -912,11 +930,11 @@ G 2011 72
 G 2012 231
 G 2012 231
 G 2011 72
-G 2020-102
-G 2020-102
 
 Nr. 409
 Element
+§ 22 Abs. 1
+§ 22 Abs. 1, a.
 § 22 Abs. 1, b.
 § 22 Abs. 1, c.
 § 22 Abs. 1, d.
@@ -952,6 +970,7 @@ Element
 § 23 Abs. 3bis
 § 23 Abs. 4bis
 § 23 Abs. 5
+§ 23 Abs. 5
 Titel 6
 § 24
 § 24 Abs. 1
@@ -966,12 +985,15 @@ Titel 6
 § 30 Abs. 1
 § 30a
 § 30a Abs. 3
+§ 30b
 § 31
 § 32
 § 32 Abs. 1
 
 13
 Beschlussdatum
+15.12.2020
+15.12.2020
 15.12.2020
 15.12.2020
 15.12.2020
@@ -1007,6 +1029,7 @@ Beschlussdatum
 22.08.2017
 22.08.2017
 01.02.2011
+04.01.2022
 24.05.2011
 24.05.2011
 15.12.2020
@@ -1021,11 +1044,14 @@ Beschlussdatum
 24.05.2016
 07.09.2012
 07.09.2012
+04.01.2022
 27.04.2010
 07.09.2012
 15.12.2020
 
 Inkrafttreten
+01.02.2021
+01.02.2021
 01.02.2021
 01.02.2021
 01.02.2021
@@ -1061,6 +1087,7 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.03.2011
+01.08.2022
 01.08.2011
 01.08.2011
 01.02.2021
@@ -1075,11 +1102,14 @@ Inkrafttreten
 01.08.2016
 01.11.2012
 01.08.2013
+01.08.2022
 01.08.2010
 01.11.2012
 01.02.2021
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1123,17 +1153,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
 
 Fundstelle G
+G 2020-102
+G 2020-102
 G 2020-102
 G 2020-102
 G 2020-102
@@ -1169,6 +1203,7 @@ G 2012 231
 G 2017-091
 G 2017-091
 G 2011 72
+G 2022-003
 G 2011 166
 G 2011 166
 G 2020-102
@@ -1183,6 +1218,7 @@ G 2011 166
 G 2016 83
 G 2012 231
 G 2012 231
+G 2022-003
 G 2010 81
 G 2012 231
 G 2020-102
@@ -1556,6 +1592,10 @@ Beschlussdatum
 15.12.2020
 15.12.2020
 15.12.2020
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
 
 15
 Inkrafttreten
@@ -1611,6 +1651,10 @@ Inkrafttreten
 01.02.2021
 01.02.2021
 01.02.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 § 23 Abs. 1, f., 1.
@@ -1665,6 +1709,10 @@ Element
 § 24 Abs. 1
 § 25 Abs. 1
 § 32 Abs. 1
+§ 1 Abs. 1, a.
+§ 15 Abs. 1bis
+§ 23 Abs. 5
+§ 30b
 
 Änderung
 geändert
@@ -1719,6 +1767,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2017-091
@@ -1773,3 +1825,7 @@ G 2020-102
 G 2020-102
 G 2020-102
 G 2020-102
+G 2022-003
+G 2022-003
+G 2022-003
+G 2022-003
