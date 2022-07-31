@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2020-02-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/2770/show_as_json"
+version: "2022-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/3215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion, die Maturitätsprüfung und die Erlangung der
 
 (VPAME)
 
-Vom 07.01.1998 (Stand 01.02.2020)
+Vom 07.01.1998 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,21 +23,35 @@ gestützt auf die §§ 38 und 39 Abs. 2 des Dekrets über die Mittelschulen (Mit
 
 beschliesst:
 
-# 1. Promotion \*
+# 1. Allgemeines und Promotion \*
 
-###### § 1 Zeugnisse und Zwischenbeurteilungen \*
+## 1.1. Allgemeines \*
 
-<sup>1</sup> Die Zeugnisse geben Auskunft über die schriftlichen und mündlichen Leistungen der Studierenden. Sie enthalten den Entscheid über die Beförderung.
+###### § 1 \* … \*
 
-<sup>2</sup> Zeugnisse werden am Ende des Grundkurses sowie am Ende des ersten, zweiten und dritten Jahres des Aufbaukurses ausgestellt.
+###### § 1a \* Geltungsbereich
 
-<sup>3</sup> Bei den Zeugnissen des Aufbaukurses ist das jeweils vorangegangene Ausbildungsjahr für die Beurteilung massgebend.
+<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene (AME).
 
-<sup>4</sup> Am Ende jedes ungeraden Semesters des Aufbaukurses erfolgt eine Zwischenbeurteilung, die der Standortbestimmung der Studierenden dient. Die Zwischenbeurteilung ist nicht beschwerdefähig. \*
+###### § 1b \* Beurteilung
 
-###### § 2 Notenskala
+<sup>1</sup> Die Beurteilung der Studierenden erfolgt lehrplanbezogen und umfasst alle Leistungskomponenten.
 
-<sup>1</sup> Im Zeugnis werden die Leistungen in den einzelnen Fächern in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
+<sup>2</sup> Das Ergebnis der Beurteilung wird in jedem Fach mit einer ganzen oder halben Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
+
+<sup>3</sup> Die Fachlehrpersonen nehmen die Beurteilungen vor.
+
+###### § 1c \* Nachteilsausgleich
+
+<sup>1</sup> Studierende mit Behinderungen, bei denen die damit verbundenen Funktionsstörungen ärztlich beziehungsweise fachpsychologisch nachgewiesen sind, haben Anspruch auf einen angemessenen Nachteilsausgleich.
+
+<sup>2</sup> Die betreffenden Nachweise sind rechtzeitig vor Inanspruchnahme des Nachteilsausgleichs im Hinblick auf Promotionsentscheide und Prüfungen zu erbringen.
+
+<sup>3</sup> Über Art und Umfang der Massnahmen zum Nachteilsausgleich entscheidet im Rahmen von § 1b die Schulleitung.
+
+###### § 2 \* …
+
+## 1.2. Promotion \*
 
 ###### § 3 Promotionsgrundlagen
 
@@ -52,9 +66,11 @@ beschliesst:
 <sup>1</sup> Studierende werden befördert, wenn
 
 - a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
-- b) im Zeugnis am Ende des Grundkurses nicht mehr als zwei ungenügende Noten, bzw. im Zeugnis am Ende des ersten und zweiten Ausbildungsjahres des Aufbaukurses nicht mehr als drei Noten unter 4 oder bei einem Notendurchschnitt von mindestens 4.3 nicht mehr als vier Noten unter 4 erteilt wurden.
+- b) \* im Zeugnis am Ende des Grundkurses nicht mehr als drei Noten unter 4, beziehungsweise im Zeugnis am Ende des ersten und zweiten Ausbildungsjahres des Aufbaukurses nicht mehr als vier Noten unter 4 erteilt wurden.
 
-<sup>2</sup> Über die Beförderung entscheidet die Klassenkonferenz auf Grund der von den Fachlehrkräften eingereichten Fachnoten.
+<sup>1<sup>bis</sup></sup> Liegen wichtige Gründe vor, können Studierende, welche die Voraussetzungen von Absatz 1 nicht erfüllen, befördert werden, wenn ihnen für das Erreichen der Lernziele des entsprechenden Ausbildungsjahres eine günstige Prognose gestellt werden kann. \*
+
+<sup>2</sup> Über die Beförderung entscheidet die Promotionskonferenz auf Grund der von den Fachlehrpersonen eingereichten Fachnoten. \*
 
 ###### § 5 Repetition
 
@@ -64,11 +80,23 @@ beschliesst:
 
 <sup>3</sup> Aus- und Wiedereintritt in das gleiche oder in ein unteres Semester gilt grundsätzlich als Repetition. Über Ausnahmen beim Vorliegen besonderer Umstände entscheidet die Schulleitung. \*
 
-<sup>4</sup> Bei Nichtbestehen der Maturität im ersten Versuch kann das dritte Jahr des Aufbaukurses in jedem Fall repetiert werden.
+<sup>4</sup> … \*
 
-###### § 6 \* Beschwerderecht
+###### § 5a \* Zeugnis
 
-<sup>1</sup> Gegen Promotionsentscheide der Klassenkonferenz kann beim Departement Bildung, Kultur und Sport innert 30 Tagen seit Zustellung schriftlich Beschwerde erhoben werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
+<sup>1</sup> Zeugnisse werden am Ende des Grundkurses sowie am Ende des ersten, zweiten und dritten Jahres des Aufbaukurses ausgestellt.
+
+<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 4 Abs. 1<sup>bis</sup> eine zusätzliche Begründung.
+
+###### § 5b \* Zwischenbeurteilung
+
+<sup>1</sup> Am Ende jedes ungeraden Semesters des Aufbaukurses erfolgt eine Zwischenbeurteilung, die der Standortbestimmung der Studierenden dient.
+
+<sup>2</sup> Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
+
+<sup>3</sup> In den Promotions- beziehungsweise Maturitätsfächern werden den Studierenden die Noten der jeweiligen Beurteilung mitgeteilt.
+
+###### § 6 \* …
 
 ###### § 7 \* …
 
@@ -90,13 +118,13 @@ beschliesst:
 
 <sup>3</sup> Die schriftlichen Prüfungen dauern 4 Stunden, die mündlichen 15 Minuten. \*
 
-<sup>4</sup> Die schriftlichen Prüfungen sind kantonal einheitlich. \*
+<sup>4</sup> Die schriftlichen Prüfungen sind innerhalb der Schule einheitlich. \*
 
 ###### § 11 Prüfungsnoten
 
 <sup>1</sup> Die Ergebnisse der einzelnen schriftlichen und mündlichen Prüfungen sind in ganzen und halben Zahlen anzugeben. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-<sup>2</sup> In Fächern, in denen schriftlich und mündlich geprüft wird, entspricht die Prüfungsnote dem Mittel der beiden Noten.
+<sup>2</sup> In Fächern, in denen schriftlich und mündlich geprüft wird, entspricht die Prüfungsnote dem arithmetischen Mittel der beiden Noten. \*
 
 ###### § 12 Verstösse gegen die Prüfungsordnung \*
 
@@ -265,6 +293,23 @@ Pfirter
 | 15.05.2019 | 01.02.2020 | § 24 Abs. 3 | aufgehoben | 2019/3-16 |
 | 15.05.2019 | 01.02.2020 | § 24 Abs. 4 | aufgehoben | 2019/3-16 |
 | 15.05.2019 | 01.02.2020 | § 24 Abs. 5 | eingefügt | 2019/3-16 |
+| 04.05.2022 | 01.08.2022 | Titel 1. | geändert | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | Titel 1.1. | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 1 | aufgehoben | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 1a | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 1b | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 1c | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 2 | aufgehoben | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | Titel 1.2. | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 4 Abs. 1, lit. b) | geändert | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 4 Abs. 1<sup>bis</sup> | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 4 Abs. 2 | geändert | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 5 Abs. 4 | aufgehoben | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 5a | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 5b | eingefügt | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 6 | aufgehoben | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 10 Abs. 4 | geändert | 2022/12-06 |
+| 04.05.2022 | 01.08.2022 | § 11 Abs. 2 | geändert | 2022/12-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -273,15 +318,30 @@ Pfirter
 | Erlass | 07.01.1998 | 16.02.1998 | Erstfassung | 1998 S. 53 |
 | Ingress | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
 | Titel 1. | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
+| Titel 1. | 04.05.2022 | 01.08.2022 | geändert | 2022/12-06 |
+| Titel 1.1. | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
 | § 1 | 19.05.2010 | 01.08.2010 | Titel geändert | 2010 S. 194 |
+| § 1 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-06 |
 | § 1 Abs. 4 | 19.05.2010 | 01.08.2010 | eingefügt | 2010 S. 194 |
+| § 1a | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
+| § 1b | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
+| § 1c | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
+| § 2 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-06 |
+| Titel 1.2. | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
 | § 3 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
 | § 3 Abs. 1 | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
 | § 3 Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
 | § 3 Abs. 3 | 14.05.2008 | 01.08.2008 | aufgehoben | 2008 S. 167 |
+| § 4 Abs. 1, lit. b) | 04.05.2022 | 01.08.2022 | geändert | 2022/12-06 |
+| § 4 Abs. 1<sup>bis</sup> | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
+| § 4 Abs. 2 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-06 |
 | § 5 Abs. 2 | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
 | § 5 Abs. 3 | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
+| § 5 Abs. 4 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-06 |
+| § 5a | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
+| § 5b | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
 | § 6 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 464 |
+| § 6 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-06 |
 | § 7 | 19.05.2010 | 01.08.2010 | aufgehoben | 2010 S. 194 |
 | § 8 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 73 |
 | § 10 Abs. 1 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-15 |
@@ -289,6 +349,8 @@ Pfirter
 | § 10 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
 | § 10 Abs. 3 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-15 |
 | § 10 Abs. 4 | 02.05.2007 | 01.08.2007 | eingefügt | 2007 S. 73 |
+| § 10 Abs. 4 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-06 |
+| § 11 Abs. 2 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-06 |
 | § 12 | 09.05.2018 | 01.08.2018 | Titel geändert | 2018/4-18 |
 | § 12 Abs. 1 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 73 |
 | § 12 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
