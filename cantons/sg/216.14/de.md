@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/2995/show_as_json"
+version: "2022-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/3316/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung der Pädagogischen Hochschule St.Gallen\*
 
-vom 11.04.2008 (Stand 01.06.2020)
+vom 11.04.2008 (Stand 01.08.2022)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -46,11 +46,13 @@ als Studienordnung:[^2]
 
 ###### Art. 2<sup>bis</sup>\* b) zur Lehrperson der Berufsbildung
 
-<sup>1</sup> Die PHSG bietet folgende Studiengänge zur Lehrperson der Berufsbildung an:
+<sup>1</sup> Die PHSG kann folgende Studiengänge zur Lehrperson der Berufsbildung anbieten:\*
 
 - a) Studiengang zur Lehrperson für allgemeinbildenden Unterricht;
 - b) Studiengang zur Lehrperson für berufskundlichen Unterricht;
-- c) Studiengang zur Lehrperson an höheren Fachschulen.
+- c)\* Studiengang zur Lehrperson an höheren Fachschulen;
+- d)\* Studiengang für Berufsbildnerinnen und Berufsbildner in überbetrieblichen Kursen und Lehrwerkstätten im Hauptberuf;
+- e)\* Studiengang zur Lehrperson für Sportunterricht in der beruflichen Grundbildung.
 
 ###### Art. 2<sup>ter</sup>\* c) Masterstudiengänge
 
@@ -282,6 +284,10 @@ nGS 43–113
 | Art. 2 | geändert | 45–87 | 29.04.2010 | *keine Angabe* |
 | Art. 2 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 2<sup>bis</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
+| Art. 2<sup>bis</sup>, Abs. 1 | geändert | 2022-003 | 09.12.2021 | 01.08.2022 |
+| Art. 2<sup>bis</sup>, Abs. 1, c) | geändert | 2022-003 | 09.12.2021 | 01.08.2022 |
+| Art. 2<sup>bis</sup>, Abs. 1, d) | eingefügt | 2022-003 | 09.12.2021 | 01.08.2022 |
+| Art. 2<sup>bis</sup>, Abs. 1, e) | eingefügt | 2022-003 | 09.12.2021 | 01.08.2022 |
 | Art. 2<sup>ter</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 2<sup>quater</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 2. | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
@@ -377,6 +383,10 @@ nGS 43–113
 | 24.06.2020 | 01.06.2020 | Art. 22, Abs. 1 | geändert | 2020-062 |
 | 24.06.2020 | 01.06.2020 | Art. 22, Abs. 2 | geändert | 2020-062 |
 | 24.06.2020 | 01.06.2020 | Art. 23, Abs. 1 | geändert | 2020-062 |
+| 09.12.2021 | 01.08.2022 | Art. 2<sup>bis</sup>, Abs. 1 | geändert | 2022-003 |
+| 09.12.2021 | 01.08.2022 | Art. 2<sup>bis</sup>, Abs. 1, c) | geändert | 2022-003 |
+| 09.12.2021 | 01.08.2022 | Art. 2<sup>bis</sup>, Abs. 1, d) | eingefügt | 2022-003 |
+| 09.12.2021 | 01.08.2022 | Art. 2<sup>bis</sup>, Abs. 1, e) | eingefügt | 2022-003 |
 
 [^1]: sGS 216.0.
 [^2]: nGS 43–113. Von der Regierung genehmigt am 14. Mai 2008, im Amtsblatt veröffentlicht am 26. Mai 2008, ABl 2008, 2019 ff.; in Vollzug ab 1. September 2007.
