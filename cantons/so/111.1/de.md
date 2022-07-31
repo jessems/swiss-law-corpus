@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2016-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4535/show_as_json"
+version: "2022-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/5327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Solothurn
 
 (KV)
 
-Vom 08.06.1986 (Stand 01.07.2016)
+Vom 08.06.1986 (Stand 01.08.2022)
 
 Das Volk des Kantons Solothurn,
 
@@ -235,7 +235,7 @@ gibt sich folgende Verfassung:
 
 <sup>3</sup> Stimmt das Volk dem Abberufungsbegehren zu, so finden innerhalb von vier Monaten Neuwahlen statt.
 
-## 2.5. Volksbegehren (Initiative und Volksmotion)
+## 2.5. Volksbegehren (Initiative und Volksauftrag)
 
 ###### Art. 29 Inhalt und Form der Initiative
 
@@ -873,9 +873,11 @@ gibt sich folgende Verfassung:
 
 ###### Art. 105 Öffentliche Schulen
 
-<sup>1</sup> Die Einwohnergemeinden errichten und führen die Volksschulen mit Ausnahme der sonderpädagogischen Institutionen; der Kindergarten ist Teil der Volksschule. Der Kanton beteiligt sich an den Kosten.\*
+<sup>1</sup> Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule. Der Kanton beteiligt sich an den Kosten.\*
 
-<sup>2</sup> Der Kanton errichtet und führt sonderpädagogische Institutionen und die übrigen öffentlichen Schulen.\*
+<sup>2</sup> Der Kanton errichtet und führt die sonderpädagogischen Institutionen. Er kann weitere kantonale Angebote auf der Volksschulstufe führen. Das Gesetz regelt die Einzelheiten.\*
+
+<sup>2<sup>bis</sup></sup> Der Kanton errichtet und führt die übrigen öffentlichen Schulen. Das Gesetz regelt deren Aufgaben und Organisation.\*
 
 <sup>3</sup> Alle öffentlichen Schulen stehen unter der Aufsicht des Kantons.
 
@@ -1178,7 +1180,7 @@ Die Volksabstimmung findet innert sechs Monaten nach Einreichung der Volksinitia
 
 <sup>2</sup> Der Regierungsrat kann einzelne Entscheide unter Vorbehalt des Genehmigungsrechtes an den ausserordentlichen Bankrat der Solothurner Kantonalbank delegieren.
 
-Gewähleistungsbeschluss der Bundesversammlung vom 21. September 1987.
+Gewährleistungsbeschluss der Bundesversammlung vom 21. September 1987.
 
 Gewährleistung der Bundesversammlung der Änderungen vom:
 
@@ -1222,7 +1224,9 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 
 18. Mai 2014 am 5. März 2015 (SR), 11. März 2015 (NR);
 
-8. März 2015 am 29. Februar 2016 (SR), 3. März 2016 (NR).
+8. März 2015 am 29. Februar 2016 (SR), 3. März 2016 (NR);
+
+15. Mai 2022 am 27. Februar 2023 (SR), 6. März 2023 (NR).
 
 GS 90, 453
 
@@ -1304,6 +1308,9 @@ GS 90, 453
 | 18.05.2014 | 01.07.2015 | Art. 117 Abs. 1 | geändert | GS 2014, 21 |
 | 18.05.2014 | 01.07.2015 | Art. 117 Abs. 2 | eingefügt | GS 2014, 21 |
 | 08.03.2015 | 01.07.2016 | Art. 132 Abs. 1, m) | eingefügt | GS 2015, 62 |
+| 15.05.2022 | 01.08.2022 | Art. 105 Abs. 1 | geändert | GS 2022, 14 |
+| 15.05.2022 | 01.08.2022 | Art. 105 Abs. 2 | geändert | GS 2022, 14 |
+| 15.05.2022 | 01.08.2022 | Art. 105 Abs. 2<sup>bis</sup> | eingefügt | GS 2022, 14 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1373,7 +1380,10 @@ GS 90, 453
 | Art. 91<sup>bis</sup> | 28.11.2004 | 01.08.2005 | eingefügt | - |
 | Art. 105 Abs. 1 | 26.09.2010 | 01.08.2012 | geändert | GS 105, 196 |
 | Art. 105 Abs. 1 | 14.04.2013 | 01.01.2014 | geändert | GS 2013, 11 |
+| Art. 105 Abs. 1 | 15.05.2022 | 01.08.2022 | geändert | GS 2022, 14 |
 | Art. 105 Abs. 2 | 14.04.2013 | 01.01.2014 | geändert | GS 2013, 11 |
+| Art. 105 Abs. 2 | 15.05.2022 | 01.08.2022 | geändert | GS 2022, 14 |
+| Art. 105 Abs. 2<sup>bis</sup> | 15.05.2022 | 01.08.2022 | eingefügt | GS 2022, 14 |
 | Art. 111 | 26.09.2010 | 01.08.2012 | aufgehoben | GS 105, 196 |
 | Art. 117 Abs. 1 | 18.05.2014 | 01.07.2015 | geändert | GS 2014, 21 |
 | Art. 117 Abs. 2 | 18.05.2014 | 01.07.2015 | eingefügt | GS 2014, 21 |
