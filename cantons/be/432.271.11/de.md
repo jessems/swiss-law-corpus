@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "432.271.11"
-title: "Direktionsverordnung über die besonderen Massnahmen im Kindergarten und in der Volksschule"
+title: "Direktionsverordnung über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/132285/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23562"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 432.271.11
 
 Direktionsverordnung
-über die besonderen Massnahmen im Kindergarten und in der
-Volksschule (BMDV)
-vom 30.08.2008 (Stand 01.08.2018)
+über die einfachen sonderpädagogischen und unterstützenden
+Massnahmen im Regelschulangebot * (MRDV)
+vom 30.08.2008 (Stand 01.08.2022)
 
-Die Erziehungsdirektion,
-gestützt auf Artikel 5 Absatz 3 und Artikel 17 der Verordnung über die besonderen Massnahmen im Kindergarten und in der Volksschule vom 19. September
-2007 (BMV1)),
+Die Bildungs- und Kulturdirektion des Kantons Bern,
+gestützt auf Artikel 5 Absatz 3, Artikel 13 Absatz 2 und Artikel 17 der Verord nung vom 19. September 2007 über die einfachen sonderpädagogischen und
+unterstützenden Massnahmen im Regelschulangebot (VMR) 1), *
 beschliesst:
 
 1 Gegenstand
@@ -28,17 +28,15 @@ Art. 1
 1
 Diese Verordnung regelt:
 a
-b
-c
-d
-e
-f
-
 die individuellen Lernziele,
-die Integration von Schülerinnen und Schülern mit einer Behinderung,
+b * die situative Unterstützung der Regelklasse mit abteilungsweisem Unterricht oder Teamteaching,
+c
 die Integration Fremdsprachiger,
+d
 die Begabtenförderung,
+e
 die Rhythmik,
+f
 die Verwendung der Lektionenpools.
 
 2 Individuelle Lernziele
@@ -50,8 +48,8 @@ werden als zusätzliche Individualisierungsmassnahme in den Regelklassen
 eingesetzt. *
 2
 
-In besonderen Fällen kann der Einsatz individueller Lernziele durch eine weitere besondere Massnahme ergänzt werden.
-
+In besonderen Fällen kann der Einsatz individueller Lernziele durch eine weitere einfache sonderpädagogische oder unterstützende Massnahme ergänzt
+werden. *
 1)
 
 BSG 432.271.1
@@ -64,13 +62,12 @@ BSG 432.213.11
 
 2
 
-3 Integration von Schülerinnen und Schülern mit einer
-Behinderung
+3 Unterstützung der Regelklasse *
 Art. 3
 1
-Zur Unterstützung des vollständigen oder teilweisen Besuchs der Regelklasse
-oder einer besonderen Klasse durch Schülerinnen und Schüler mit einer Behinderung kann das Amt für Kindergarten, Volksschule und Beratung (AKVB) bis
-höchstens vier Lektionen abteilungsweisen Unterricht oder Teamteaching bewilligen.
+Das Amt für Kindergarten, Volksschule und Beratung kann bis höchstens vier
+Lektionen abteilungsweisen Unterricht oder Teamteaching zur Unterstützung
+einer Regelklasse bewilligen, wenn ein besonderer Bedarf situativ gedeckt werden soll. *
 
 4 Integration Fremdsprachiger
 Art. 4
@@ -166,13 +163,10 @@ Die Zulassung erfolgt auf Gesuch der Eltern.
 Die Konferenz der Leiterinnen und Leiter der Erziehungsberatungsstellen legt
 ein einheitliches Abklärungsverfahren fest. Dieses umfasst
 a
-b
 
 die Nomination von ausserordentlich begabten Schülerinnen und Schülern durch Eltern und Lehrkräfte,
-die Selektion der Nominierten durch die kantonale Erziehungsberatung
-oder den Kinder- und Jugendpsychiatrischen Dienst und entsprechende
-Antragstellung.
-
+b * die Selektion der Nominierten durch die kantonale Erziehungsberatung
+und entsprechende Antragstellung.
 Art. 13
 Zulassungsvoraussetzungen
 1
@@ -187,10 +181,10 @@ sie einen IQ von mindestens 130 erreichen.
 Bei Schülerinnen und Schülern, welche im ersten Testverfahren einen IQ von
 mindestens 125 erreichen, wird auf Gesuch der Eltern ein weiterer Test durchgeführt.
 Art. 14
-Überprüfung der Zuweisung
+Überprüfung der Zulassung *
 1
-Die Zuweisung zur Begabtenförderung ist mindestens alle vier Jahre zu überprüfen. Werden die Zulassungsvoraussetzungen weiterhin erfüllt, kann die
-Schülerin oder der Schüler die Begabtenförderung weiter besuchen.
+Die Zulassung zur Begabtenförderung wird überprüft, wenn das Angebot für
+die Schülerin oder den Schüler nicht mehr geeignet erscheint. *
 
 5.3 Angebote zur Begabtenförderung
 Art. 15
@@ -208,15 +202,15 @@ Organisation
 Die Begabtenförderung ist in der Regelklasse so zu organisieren, dass den
 Schülerinnen und Schülern mindestens während einer und höchstens während
 drei Lektionen pro Woche eine zusätzliche Lehrkraft zur Verfügung steht.
+2
+
+Die Begabtenförderung kann ausserhalb der Regelklasse während höchstens
+vier Lektionen pro Woche im Rahmen eines separaten Kurses erfolgen.
 
 5
 
 432.271.11
 
-2
-
-Die Begabtenförderung kann ausserhalb der Regelklasse während höchstens
-vier Lektionen pro Woche im Rahmen eines separaten Kurses erfolgen.
 Art. 17
 Gruppenzusammensetzung
 1
@@ -241,9 +235,8 @@ Führen sie dieses Angebot, steht es Schülerinnen und Schülern offen, welche
 einer zusätzlichen Förderung im musikalisch-rhythmischen Bereich bedürfen.
 4
 
-Rhythmik als Massnahme zur besonderen Förderung ist nicht ein fakultatives
-Unterrichtsangebot im Sinne von Artikel 10 Absatz 2, Artikel 47 Absatz 1 Buchstabe b und Artikel 47 Absatz 2 des Volksschulgesetzes vom 19. März 1992
-(VSG1)).
+Rhythmik als Massnahme zur besonderen Förderung ist kein fakultatives Unterrichtsangebot im Sinne von Artikel 10 Absatz 4, Artikel 47 Absatz 1 Buchstabe b und Artikel 47 Absatz 2 des Volksschulgesetzes vom 19. März 1992
+(VSG)1). *
 
 7 Verwendung der Lektionenpools
 Art. 19
@@ -254,7 +247,8 @@ Angebote zur Begabtenförderung zu verwenden.
 Art. 20
 Besondere Klassen
 1
-Vom Lektionenpool für die übrigen besonderen Massnahmen ist für die Bildung besonderer Klassen ein Anteil von höchstens 50% anzustreben.
+Vom Lektionenpool für die übrigen einfachen sonderpädagogischen und unterstützenden Massnahmen sowie die Integration Fremdsprachiger ist für die
+Bildung besonderer Klassen ein Anteil von höchstens 50% anzustreben. *
 2
 
 Die Klassenlehrerlektionen für die besonderen Klassen sind im zugewiesenen
@@ -269,10 +263,9 @@ BSG 432.210
 6
 
 Art. 21
-Spezialunterricht und Rhythmik
+Spezialunterricht und Rhythmik *
 1
-Vom Lektionenpool für die übrigen besonderen Massnahmen sind zudem zu
-verwenden:
+Vom Lektionenpool für die einfachen sonderpädagogischen und unterstützenden Massnahmen sowie die Integration Fremdsprachiger sind zudem zu verwenden: *
 a
 
 für die integrative Förderung mindestens 13% zuzüglich den nicht ausgeschöpften Anteil für besondere Klassen gemäss Artikel 20 Absatz 1,
@@ -316,22 +309,87 @@ Der Erziehungsdirektor: Pulver
 Beschluss
 30.08.2008
 06.03.2018
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 
 Inkrafttreten
 01.08.2009
 01.08.2018
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Erlass
 Art. 2 Abs. 1
+Erlasstitel
+Ingress
+Art. 1 Abs. 1, b
+Art. 2 Abs. 2
+Titel 3
+Art. 3 Abs. 1
+Art. 12 Abs. 2, b
+Art. 14
+Art. 14 Abs. 1
+Art. 18 Abs. 4
+Art. 20 Abs. 1
+Art. 21
+Art. 21 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
 09-96
 18-033
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
 
 432.271.11
 
@@ -340,20 +398,85 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1, b
 Art. 2 Abs. 1
+Art. 2 Abs. 2
+Titel 3
+Art. 3 Abs. 1
+Art. 12 Abs. 2, b
+Art. 14
+Art. 14 Abs. 1
+Art. 18 Abs. 4
+Art. 20 Abs. 1
+Art. 21
+Art. 21 Abs. 1
 
 Beschluss
 30.08.2008
+22.06.2022
+22.06.2022
+22.06.2022
 06.03.2018
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 
 Inkrafttreten
 01.08.2009
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2018
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 09-96
+22-052
+22-052
+22-052
 18-033
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
+22-052
