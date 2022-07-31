@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2003-747-20200101-it-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2003-747-20220801-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ Ordinanza del Consiglio dei PF<br>sul corpo professorale dei politecnici federal
 
 (Ordinanza sul corpo professorale dei PF)
 
-del 18 settembre 2003 (Stato 1° gennaio 2020)
+del 18 settembre 2003 (Stato 1° agosto 2022)
 
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
 
-visto l’articolo 37 capoverso 3 della legge federale del 24 marzo 2000[^1] sul personale federale (LPers);<br>visto l’articolo 2 dell’ordinanza quadro del 20 dicembre 2000[^2] relativa alla legge sul personale federale (ordinanza quadro LPers);<br>visto l’articolo 40*a* della legge federale del 4 ottobre 1991[^3] sui politecnici federali,
+visto l’articolo 37 capoverso 3 della legge del 24 marzo 2000[^1] <br>sul personale federale (LPers);<br>visto l’articolo 2 dell’ordinanza quadro del 20 dicembre 2000[^2] <br>relativa alla legge sul personale federale (ordinanza quadro LPers);<br>visto l’articolo 17 capoverso 2 della legge federale del 4 ottobre 1991[^3] <br>sui politecnici federali,[^4]
 
 ordina:
 
@@ -37,9 +37,11 @@ La presente ordinanza disciplina i rapporti di lavoro dei seguenti membri del co
 - b. professori straordinari;
 - c. professori assistenti.
 
-<sup>2</sup> L’assunzione di professori in base al diritto privato è retta dal Codice delle obbligazioni (CO)[^4].
+<sup>2</sup> L’assunzione di professori in base al diritto privato è retta dal Codice delle obbligazioni (CO)[^5].
 
-<sup>3</sup> Nel contratto di lavoro di diritto privato vanno menzionate le disposizioni della LPers e della presente ordinanza applicabili per analogia anche ai professori assunti in base al diritto privato. Le disposizioni degli articoli 4–6 (diritti e obblighi) e 16 (stipendio) della presente ordinanza si applicano per analogia ai professori assunti in base al diritto privato*.*[^5]
+<sup>2bis</sup> I contratti di lavoro di diritto privato possono essere conclusi in particolare con professori assunti da un PF a tempo parziale o a tempo determinato e che, presso il PF, non sono tenuti a svolgere tutti i compiti secondo l’articolo 5.[^6]
+
+<sup>3</sup> Nel contratto di lavoro di diritto privato vanno menzionate le disposizioni della LPers e della presente ordinanza applicabili per analogia anche ai professori assunti in base al diritto privato. Le disposizioni degli articoli 4–6 (diritti e obblighi) e 16 (stipendio) della presente ordinanza si applicano per analogia ai professori assunti in base al diritto privato*.*[^7]
 
 ###### Art. 2 Competenze
 
@@ -65,7 +67,7 @@ La presente ordinanza disciplina i rapporti di lavoro dei seguenti membri del co
 
 <sup>3</sup> I professori cooperano alla verifica periodica delle loro prestazioni da parte di commissioni di valutazione.
 
-###### Art. 4a[^6] Valutazione delle prestazioni
+###### Art. 4a[^8] Valutazione delle prestazioni
 
 <sup>1</sup> Le prestazioni dei professori ordinari e straordinari vengono regolarmente valutate. Oggetto della valutazione è l’adempimento dei compiti di cui all’articolo 5.
 
@@ -89,15 +91,34 @@ La presente ordinanza disciplina i rapporti di lavoro dei seguenti membri del co
 
 <sup>5</sup> I professori partecipano all’autogestione del politecnico.
 
-###### Art. 6 Attività esterne al PF
+###### Art. 5a[^9] Conflitti d’interesse e ricusazione
 
-<sup>1</sup> I professori possono svolgere, in nome proprio, per conto proprio e assumendosene la responsabilità, attività professionali non previste dal rapporto di lavoro con il PF, in particolare in qualità di periti, a condizione che questo non comprometta l’adempimento dei loro obblighi derivanti dal rapporto di servizio.
+<sup>1</sup> I professori assolvono i loro compiti indipendentemente dagli interessi personali ed evitano i conflitti fra gli interessi privati e gli interessi dei due PF.
 
-<sup>2</sup> Per poter svolgere attività esterne al PF che richiedono, in totale, un impegno superiore a un giorno lavorativo alla settimana, i professori devono richiedere l’autorizzazione del presidente del PF.
+<sup>2</sup> I professori devono ricusarsi quando la loro imparzialità rischia di essere messa in dubbio a causa di un interesse personale in una determinata questione oppure per altri motivi. L’impressione di parzialità è motivo sufficiente di ricusazione. Valgono i motivi di parzialità di cui all’articolo 53*b* capoverso 2 dell’ordinanza del 15 marzo 2001[^10] sul personale del settore dei PF (OPers PF).
 
-<sup>3</sup> Per essere membri del consiglio d’amministrazione o della direzione di imprese, i professori devono richiedere l’autorizzazione del presidente del PF. L’autorizzazione viene rilasciata se non vi si oppongono interessi del PF.
+<sup>3</sup> I professori del PF uniti in matrimonio, che vivono in un’unione domestica registrata o in concubinato, imparentati o affini devono darne comunicazione al presidente del PF oppure dichiararlo in sede di nomina.
 
-<sup>4</sup> Qualora facciano ricorso a mezzi, laboratori e alla segreteria del PF per attività rimunerate svolte per conto di terzi, i professori devono versare un’indennità al politecnico. Entrambi i PF emanano le prescrizioni necessarie.
+<sup>4</sup> Se si presenta una relazione secondo il capoverso 3, il presidente del PF garantisce che dal punto di vista dell’organizzazione gli interessati non siano direttamente subordinati l’uno all’altro.
+
+<sup>5</sup> In esecuzione dell’articolo 53*a* OPers PF i PF emanano disposizioni sull’impiego del coniuge, del partner registrato e dei parenti dei propri professori; in particolare, possono prevedere che sia escluso un impiego nella stessa unità organizzativa.
+
+###### Art. 6[^11] Occupazioni accessorie
+
+<sup>1</sup> I professori aggiornano costantemente il presidente del PF in merito alle occupazioni accessorie che svolgono al di fuori del loro contratto, a nome proprio, per conto proprio e sotto la propria responsabilità, nonché in merito a eventuali modifiche di tali occupazioni.
+
+<sup>2</sup>
+
+I professori devono disporre di un’autorizzazione preventiva del presidente del PF se:
+
+- a. lo svolgimento dell’attività accessoria, in caso di occupazione a tempo pieno, richiede più di un giorno lavorativo a settimana;
+- b. la natura dell’attività accessoria può generare un conflitto d’interesse con il PF oppure fa prevedere o insorgere un rischio considerevole per la reputazione del PF;
+- c. l’attività accessoria consiste nell’affiliazione a un organo di supervisione o direzione di organizzazioni pubbliche o private; oppure
+- d. lo svolgimento dell’attività accessoria prevede l’utilizzo di strutture del PF, come laboratori, o del suo personale.
+
+<sup>3</sup> Le attività che i professori svolgono su mandato del PF non sono considerate per determinare il tempo concesso (cpv. 2 lett. a).
+
+<sup>4</sup> I professori che per attività accessorie remunerate o non remunerate si avvalgono di strutture del PF come laboratori oppure del suo personale devono indennizzare il PF. I PF emanano le relative disposizioni.
 
 # Sezione 3: Inizio, modifica e risoluzione del rapporto di lavoro
 
@@ -126,13 +147,15 @@ Il contratto di lavoro contiene in particolare:
 - a. la descrizione del campo d’insegnamento e di ricerca;
 - a. l’importo dello stipendio iniziale.
 
-<sup>3</sup> Il contratto di lavoro stabilisce un’eventuale partecipazione del datore di lavoro al riscatto di anni di assicurazione presso la Cassa pensioni della Confederazione (PUBLICA).[^7]
+<sup>3</sup> Il contratto di lavoro stabilisce un’eventuale partecipazione del datore di lavoro al riscatto di anni di assicurazione presso la Cassa pensioni della Confederazione (PUBLICA).[^12]
 
 ###### Art. 9 Durata dell’impiego
 
 <sup>1</sup> I contratti di lavoro con i professori ordinari e straordinari sono stipulati a tempo indeterminato.
 
-<sup>2</sup> I contratti di lavoro con i professori assistenti sono stipulati al massimo per quattro anni. È ammessa un’unica proroga di quattro anni al massimo. In caso di maternità, l’impiego viene prolungato al massimo di un anno.
+<sup>2</sup> I contratti di lavoro con i professori assistenti sono stipulati per quattro anni. Il contratto di assunzione può essere rinnovato fino a raggiungere la durata massima di otto anni.[^13]
+
+<sup>2bis</sup> I periodi di cui al capoverso 2 possono essere prolungati al massimo di un anno, su richiesta, in caso di assenza prolungata dovuta a malattia, infortunio, paternità, adozione o altro motivo rilevante; in caso di maternità il prolungamento massimo è di un anno. I due PF disciplinano i dettagli.[^14]
 
 <sup>3</sup> Non vi è un periodo di prova.
 
@@ -158,15 +181,17 @@ Il contratto di lavoro contiene in particolare:
 
 ###### Art. 13 Risoluzione del rapporto di lavoro da parte del Consiglio dei PF
 
-<sup>1</sup> Su proposta del presidente del PF, il Consiglio dei PF può disdire il rapporto di lavoro di un professore per le ragioni indicate nell’articolo 10 capoverso 3 LPers, rispettando un termine di preavviso di sei mesi.[^8]
+<sup>1</sup> Su proposta del presidente del PF, il Consiglio dei PF può disdire il rapporto di lavoro di un professore per le ragioni indicate nell’articolo 10 capoverso 3 LPers, rispettando un termine di preavviso di sei mesi.[^15]
 
-<sup>2</sup> Prima di presentare la proposta, il presidente del PF istituisce una commissione. Questa valuta l’adeguatezza della disdetta ed esprime una raccomandazione. La commissione è costituita da almeno sei membri, tra cui tre membri non appartenenti al PF. Tre dei sei membri sono proposti dalla Conferenza dei membri del corpo insegnante.
+<sup>1bis</sup> In caso di incapacità al lavoro permanente, totale o parziale dovuta a malattia o infortunio il rapporto di lavoro può essere disdetto al più presto per la fine del periodo di continuazione del pagamento dello stipendio di cui all’articolo 26.[^16]
 
-<sup>3</sup> ...[^9]
+<sup>2</sup> In caso di disdetta ordinaria, prima di presentare la proposta il presidente del PF istituisce una commissione che valuta l’adeguatezza della disdetta ed esprime una raccomandazione. La commissione è costituita da almeno sei membri, tra cui tre membri non appartenenti al PF. Tre dei sei membri sono proposti dalla Conferenza dei membri del corpo insegnante.[^17]
 
-<sup>4</sup> Ai professori che, al momento in cui un licenziamento diventa effettivo, hanno compiuto il 58° anno d’età pur non avendo raggiunto il limite d’età di cui all’articolo 21 della legge del 20 dicembre 1946[^10] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) e sono impiegati da dieci anni nel settore dei PF viene versata una rendita di vecchiaia secondo le disposizioni del regolamento di previdenza del 3 dicembre 2007[^11] della Cassa di previdenza del Settore dei PF per i professori dei PF (RP-PF 2). Questa rendita di vecchiaia è calcolata come una rendita d’invalidità secondo l’articolo 57 RP-PF 2. I PF rimborsano alla Cassa pensioni della Confederazione la parte della rendita scoperta al momento della risoluzione del rapporto di lavoro. La rendita transitoria non è finanziata dal datore di lavoro.[^12]
+<sup>3</sup> ...[^18]
 
-###### Art. 13a[^13] Indennità
+<sup>4</sup> Ai professori che, al momento in cui un licenziamento diventa effettivo, hanno compiuto il 58° anno d’età pur non avendo raggiunto il limite d’età di cui all’articolo 21 della legge del 20 dicembre 1946[^19] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) e sono impiegati da dieci anni nel settore dei PF viene versata una rendita di vecchiaia secondo le disposizioni del regolamento di previdenza del 3 dicembre 2007[^20] della Cassa di previdenza del Settore dei PF per i professori dei PF (RP-PF 2). Questa rendita di vecchiaia è calcolata come una rendita d’invalidità secondo l’articolo 57 RP-PF 2. I PF rimborsano alla Cassa pensioni della Confederazione la parte della rendita scoperta al momento della risoluzione del rapporto di lavoro. La rendita transitoria non è finanziata dal datore di lavoro.[^21]
+
+###### Art. 13a[^22] Indennità
 
 <sup>1</sup> Se il rapporto di lavoro viene disdetto senza colpa da parte del professore, quest’ultimo ha diritto a un’indennità.
 
@@ -190,26 +215,58 @@ Per il calcolo dell’indennità occorre considerare in particolare:
 
 Il professore è pensionato alla fine del mese in cui:
 
-- a. ha raggiunto il limite d’età previsto dall’articolo 21 della legge federale del 20 dicembre 1946[^14] sull’assicurazione per la vecchiaia e per i superstiti (LAVS); o
+- a. ha raggiunto il limite d’età previsto dall’articolo 21 della legge federale del 20 dicembre 1946[^23] sull’assicurazione per la vecchiaia e per i superstiti (LAVS); o
 - b. il rapporto di lavoro viene risolto per invalidità.
 
-<sup>2</sup> Il professore può essere pensionato anticipatamente, a condizione che dopo la risoluzione del rapporto di lavoro abbia diritto ad una rendita di vecchiaia secondo il RP-PF 2[^15].[^16]
+<sup>2</sup> Il professore può essere pensionato anticipatamente, a condizione che dopo la risoluzione del rapporto di lavoro abbia diritto ad una rendita di vecchiaia secondo il RP-PF 2[^24].[^25]
 
-<sup>3</sup> Il professore ed il presidente del PF concordano anticipatamente i tempi e i modi del pensionamento.
+<sup>3</sup> Il pensionamento è possibile alla fine del semestre accademico nel corso del quale è raggiunto il limite d’età di cui all’articolo 17 capoverso 7 oppure capoverso 8 della legge sui PF.[^26]
 
-<sup>4</sup> In casi eccezionali e debitamente motivati, il Consiglio dei PF, su proposta del presidente del PF, può concordare con un professore un’assunzione anche oltre il limite di età previsto dall’articolo 21 LAVS.
+<sup>4</sup> Il PF concorda anticipatamente con i professori i tempi e modi del pensionamento e presenta eventuali proposte al Consiglio dei PF.[^27]
 
 <sup>5</sup> I professori pensionati possono continuare a tenere corsi liberi e a utilizzare le infrastrutture generali del PF. Il presidente del PF può attribuire loro un mandato d’insegnamento e altri mandati nonché, su richiesta, mettere a loro disposizione locali e altre infrastrutture.
 
-###### Art. 15 Mantenimento del titolo di professore
+###### Art. 14a[^28] Assunzione in base al diritto privato dopo il raggiungimento del limite d’età
+
+<sup>1</sup>
+
+In casi debitamente motivati può essere concordata un’assunzione in base al diritto privato dopo il raggiungimento del limite d’età di cui all’articolo 14 capoverso 1 lettera a nei casi in cui non è pregiudicato il rinnovamento e il ringiovanimento del corpo professorale ed è soddisfatta almeno una delle seguenti condizioni:
+
+- a. il professore in questione ha prodotto risultati scientifici eccellenti che lasciano presagire l’acquisizione di fondi importanti provenienti da terzi per la continuazione di un gruppo di ricerca;
+- b. l’impiego oltre il limite d’età è importante per lo svolgimento di mansioni strategiche o istituzionali nel settore dei PF.
+
+<sup>2</sup> Su proposta del presidente del PF, il Consiglio dei PF stabilisce quali professori soddisfano i requisiti di cui al capoverso 1.
+
+<sup>3</sup>
+
+Il contratto di lavoro di diritto privato disciplina almeno:
+
+- a. la durata dell’impiego oltre il limite d’età, che termina di norma al più tardi cinque anni dopo il raggiungimento dell’età ordinaria di pensionamento;
+- b. la possibilità di disdetta anticipata ordinaria per entrambe le parti;
+- c. i diritti e gli obblighi, tenendo conto degli articoli 4–6;
+- d. la rinuncia alla continuazione della previdenza professionale.
+
+<sup>4</sup> Lo stipendio annuo è di 114 279.60 franchi (stato: 1° gennaio 2022) con un grado di occupazione del 100 per cento.
+
+<sup>5</sup> Le direzioni dei due PF disciplinano i dettagli.
+
+###### Art. 14b[^29] Continuazione del rapporto di lavoro di diritto pubblico <br>oltre il limite d’età
+
+<sup>1</sup> In casi eccezionali debitamente motivati e su proposta del presidente del PF, il Consiglio dei PF può concordare con un professore la continuazione del rapporto di lavoro di diritto pubblico oltre il limite d’età di cui all’articolo 14 capoverso 1 lettera a.
+
+<sup>2</sup> Le direzioni dei due PF disciplinano i dettagli.
+
+###### Art. 15 Titolo di professore dopo la conclusione del rapporto di lavoro[^30]
 
 <sup>1</sup> Su proposta del presidente del PF, il Consiglio dei PF decide a seconda del caso se un professore ordinario o straordinario che lascia il PF possa o meno conservare il titolo di professore del PF. La condizione per poter mantenere il titolo è di aver lavorato almeno sei anni per il PF. Se è nell’interesse del PF, il Consiglio dei PF può derogare a questa disposizione.
+
+<sup>1bis</sup> Ai professori ordinari e straordinari che possono continuare a portare il titolo di professore viene conferito il titolo di «Professoressa emerita» o «Professore emerito», oppure «Prof. em.».[^31]
 
 <sup>2</sup> Ai professori assistenti non è permesso conservare il titolo.
 
 # Sezione 4: Stipendio e indennità
 
-###### Art. 16[^17] Stipendio
+###### Art. 16[^32] Stipendio
 
 <sup>1</sup> Al momento dell’assunzione è concordato uno stipendio iniziale compreso tra lo stipendio minimo e quello massimo della categoria cui appartiene il professore.
 
@@ -219,13 +276,13 @@ Gli stipendi minimi e massimi ammontano (stato 1° gennaio 2020):
 
 - a. per i professori ordinari rispettivamente a 216 050 e 284 270 franchi;
 - b. per i professori straordinari rispettivamente a 184 790 e 253 010 franchi;
-- c. per i professori assistenti rispettivamente a 153 494 e 221 714 franchi.[^18]
+- c. per i professori assistenti rispettivamente a 153 494 e 221 714 franchi.[^33]
 
 <sup>3</sup> Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considerazione l’esperienza professionale, le prestazioni fornite in precedenza e la situazione sul mercato del lavoro.
 
 <sup>4</sup> Per assicurarsi la collaborazione di professori ordinari particolarmente rinomati, il Consiglio dei PF può aumentare in singoli casi lo stipendio fino al 115 per cento dello stipendio massimo.
 
-###### Art. 17[^19] Evoluzione dello stipendio
+###### Art. 17[^34] Evoluzione dello stipendio
 
 <sup>1</sup> L’evoluzione dello stipendio dei professori ordinari e straordinari dipende dalla valutazione delle prestazioni di cui all’articolo 4*a*.
 
@@ -242,15 +299,15 @@ Il presidente del PF può aumentare in singoli casi lo stipendio:
 
 <sup>5</sup> Lo stipendio dei professori assistenti aumenta ogni anno di un dodicesimo della differenza tra il salario minimo e quello massimo previsti dall’articolo 16 capoverso 2 lettera c.
 
-###### Art. 18[^20] Adeguamento della scala salariale
+###### Art. 18[^35] Adeguamento della scala salariale e dello stipendio
 
-Per l’adeguamento della scala salariale si applica per analogia l’articolo 28 dell’ordinanza del 15 marzo 2001[^21] sul personale del settore dei PF (OPers PF).
+Per l’adeguamento della scala salariale e dello stipendio secondo l’articolo 14*a* al rincaro o a misure salariali generali vale, per analogia, l’articolo 28 OPers PF[^36].
 
 ###### Art. 19 Indennità di funzione
 
 <sup>1</sup> Il Consiglio dei PF può concedere indennità ai professori che esercitano funzioni con competenze decisionali in seno alla direzione del PF. Le indennità possono ammontare fino al 15 per cento dell’importo massimo di cui all’articolo 16 capoverso 2.
 
-<sup>2</sup> Il presidente del PF può concedere indennità ai professori che hanno compiti supplementari, quali la direzione di unità d’insegnamento e di ricerca, la conduzione di grandi progetti o la presidenza di importanti commissioni.[^22] Le indennità non possono superare l’indennità prevista per la vicepresidenza del PF.
+<sup>2</sup> Il presidente del PF può concedere indennità ai professori che hanno compiti supplementari, quali la direzione di unità d’insegnamento e di ricerca, la conduzione di grandi progetti o la presidenza di importanti commissioni.[^37] Le indennità non possono superare l’indennità prevista per la vicepresidenza del PF.
 
 <sup>3</sup> Le indennità di funzione non sono adeguate al rincaro.
 
@@ -258,7 +315,7 @@ Per l’adeguamento della scala salariale si applica per analogia l’articolo 2
 
 Su proposta del presidente del PF, il Consiglio dei PF concorda lo stipendio e ulteriori prestazioni del datore di lavoro con i professori attivi contemporaneamente in più istituti d’insegnamento, tenendo conto dei loro impegni esterni al PF.
 
-###### Art. 20a[^23] Professori affiliati
+###### Art. 20a[^38] Professori affiliati
 
 <sup>1</sup> Su proposta del presidente del PF e nel quadro di un contratto di collaborazione tra istituzioni ai sensi dell’articolo 3 capoversi 1 e 2 della legge sui PF, il Consiglio dei PF può nominare professori affiliati scienziati svizzeri o stranieri che non lavorano in uno dei due PF ma presso un istituto di ricerca in Svizzera o all’estero.
 
@@ -268,11 +325,15 @@ Su proposta del presidente del PF, il Consiglio dei PF concorda lo stipendio e u
 
 <sup>4</sup> La fine del contratto di collaborazione tra le due istituzioni o la cessazione dei rapporti di lavoro con l’istituzione d’origine pone fine anche ai rapporti di lavoro con il Consiglio dei PF.
 
-###### Art. 21 Rimborso delle spese
+###### Art. 21 Rimborso delle spese e altre prestazioni[^39]
 
-<sup>1</sup> I professori hanno diritto al rimborso delle spese legate all’attività professionale. È applicabile l’ordinanza del Consiglio dei PF dell’11 aprile 2002[^24] sul rimborso delle spese nel settore dei PF.
+<sup>1</sup> I professori hanno diritto al rimborso delle spese legate all’attività professionale. È applicabile l’ordinanza del Consiglio dei PF dell’11 aprile 2002[^40] sul rimborso delle spese nel settore dei PF.
 
-<sup>2</sup> Il PF può rimborsare ai professori appena nominati i costi per il trasporto della mobilia personale, se per motivi professionali si rendesse necessario un trasferimento del domicilio.
+<sup>2</sup> Il PF può rimborsare ai professori i costi derivanti da un cambio di domicilio a seguito di una nomina presso il PF.[^41]
+
+<sup>3</sup> In casi eccezionali debitamente motivati, ai fini del reclutamento il PF può rimborsare adeguatamente le prestazioni supplementari ai professori di nuova nomina.[^42]
+
+<sup>4</sup> Per le prestazioni di cui al capoverso 3 il PF emana le disposizioni di esecuzione relative all’importo, alla durata e ai requisiti necessari.[^43]
 
 ###### Art. 22 Spese di procedura e ripetibili
 
@@ -285,7 +346,7 @@ Il PF rimborsa le spese di procedura e ripetibili ai professori che, a causa del
 
 <sup>2</sup> Fino alla pronuncia della decisione passata in giudicato, il PF si limita a garantire la copertura dei costi.
 
-# Sezione 5: Congedi e assenze
+# Sezione 5: Vacanze, congedi e assenze[^44]
 
 ###### Art. 23 Congedo a fini di ricerca
 
@@ -294,6 +355,12 @@ Il PF rimborsa le spese di procedura e ripetibili ai professori che, a causa del
 <sup>2</sup> Il professore presenta la domanda di congedo al presidente del PF.
 
 <sup>3</sup> La concessione di un congedo a fini di ricerca dipende dalla prestazioni fornite in precedenza e dalla garanzia di trovare un supplente qualificato.
+
+###### Art. 23a[^45] Vacanze e congedi
+
+<sup>1</sup> Il diritto alle vacanze è retto dall’articolo 51 capoversi 1 e 2 OPers PF[^46], il diritto ai congedi dall’articolo 52 capoversi 1 e 2 della medesima ordinanza.
+
+<sup>2</sup> Le vacanze devono essere prese nell’anno civile in cui sorge il diritto alle stesse. Se ciò non fosse possibile per motivi aziendali imperativi oppure per causa di malattia o infortunio, il professore notifica le ferie non godute al servizio del personale e le ritira l’anno successivo.
 
 ###### Art. 24 Congedo non pagato
 
@@ -309,17 +376,23 @@ Se non vi si oppongono interessi del PF, il presidente del PF può concedere a u
 
 ###### Art. 26 Pagamento dello stipendio in caso di malattia e infortunio
 
-<sup>1</sup> In caso di incapacità al lavoro dovuta a malattia o infortunio, i professori hanno diritto al versamento dell’intero stipendio al massimo per 730 giorni.
+<sup>1</sup> In caso di incapacità al lavoro dovuta a malattia o infortunio, i professori hanno diritto al versamento dello stipendio al massimo per 730 giorni, incluse le indennità. Durante 12 mesi è versato l’intero stipendio lordo, in seguito è versato il 90 per cento dello stipendio lordo.[^47]
+
+<sup>1bis</sup> La persona interessata è soggetta all’obbligo di collaborazione secondo l’articolo 36*a* OPers PF[^48]. I certificati medici devono essere inviati al servizio competente del personale.[^49]
 
 <sup>2</sup> Lo stipendio può essere ridotto per le ragioni previste dalla legislazione e dalla giurisprudenza in materia di assicurazione malattie e di assicurazione contro gli infortuni.
 
 <sup>3</sup> Per valutare l’incapacità al lavoro può essere ordinata una visita di controllo presso un medico di fiducia.
 
-<sup>4</sup> Le prestazioni delle assicurazioni sociali obbligatorie vengono conteggiate.
+<sup>4</sup> Le prestazioni delle assicurazioni sociali obbligatorie vengono conteggiate. L’interruzione e la nuova decorrenza del termine per il pagamento dello stipendio sono retti dall’articolo 36*c* OPers PF.[^50]
 
 ###### Art. 27 Pagamento dello stipendio in caso di maternità
 
 In caso di maternità, le professoresse hanno diritto ad un congedo di quattro mesi, durante il quale viene versato loro l’intero stipendio.
+
+###### Art. 27a[^51] Congedo di paternità, congedo per adozione e congedo per l’assistenza a un figlio con gravi problemi di salute
+
+Il congedo e la continuazione del versamento dello stipendio in caso di nascita di uno o più figli propri, di nascita di uno o più figli del partner registrato, di adozione o di assistenza a un figlio con gravi problemi di salute sono retti dagli articoli 37*a* e 37*b* OPers PF[^52].
 
 ###### Art. 28 Pagamento dello stipendio in caso di servizio militare, servizio di protezione civile e servizio civile sostitutivo
 
@@ -337,51 +410,43 @@ In caso di maternità, le professoresse hanno diritto ad un congedo di quattro m
 
 In caso d’invalidità dovuta a infortunio professionale o ad altra malattia professionale equivalente si ha diritto:
 
-- a. al 100 per cento dello stipendio determinante fino al decesso, se l’incapacità al guadagno è totale;
-- b. alla percentuale corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 1981[^25] sull’assicurazione contro gli infortuni, se l’incapacità al guadagno è parziale.
+- a. al 100 per cento dello stipendio determinante, se l’incapacità al guadagno è totale, fino al raggiungimento del limite d’età di cui all’articolo 21 LAVS[^53];
+- b. alla percentuale corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 1981[^54] sull’assicurazione contro gli infortuni, se l’incapacità al guadagno è parziale.[^55]
 
 <sup>2</sup> Le prestazioni delle assicurazioni sociali obbligatorie vengono conteggiate.
 
-###### Art. 30[^26] Pagamento dello stipendio in caso di decesso
+###### Art. 30[^56] Pagamento dello stipendio in caso di decesso
 
-<sup>1</sup> In caso di decesso di un professore, i superstiti ricevono un importo pari a un sesto del salario annuo.
+<sup>1</sup> In caso di decesso i superstiti ricevono un importo pari a un sesto dello stipendio annuo più eventuali assegni secondo gli articoli 31–31*b*.
 
-<sup>2</sup> È considerata superstite anche la persona che ha convissuto ininterrottamente con il defunto nei cinque anni prima del decesso.
+<sup>2</sup> Sono considerati superstiti il coniuge, il partner registrato, i figli minorenni, oppure la persona con la quale il defunto ha convissuto nel periodo precedente al decesso. In assenza di superstiti, sono considerate tali le persone nei confronti delle quali il defunto aveva un obbligo di assistenza.
 
-<sup>3</sup> L’assegno per il sostegno a congiunti previsto dall’articolo 31*b* è versato nella stessa misura.
+###### Art. 31[^57] Diritto all’assegno familiare e a prestazioni integrative
 
-###### Art. 31[^27] Diritto all’assegno familiare
-
-<sup>1</sup> L’assegno familiare è versato fino alla fine del mese in cui il figlio compie il 16° anno d’età.
-
-<sup>2</sup> Per i figli in formazione è versato al massimo fino alla fine del mese in cui compiono il 25° anno d’età.
-
-<sup>3</sup> Per i figli che presentano un’incapacità al guadagno (art. 7 della LF del 6 ott. 2000[^28] sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino alla fine del mese in cui compiono il 20° anno d’età.
-
-<sup>4</sup> L’assegno familiare è adeguato al rincaro.
-
-###### Art. 31a[^29] Prestazioni che integrano l’assegno familiare
-
-<sup>1</sup>
-
-I professori hanno diritto a prestazioni che integrano l’assegno familiare, nella misura in cui questo è inferiore a:
-
-- a. 4519 franchi all’anno per il primo figlio che ha diritto all’assegno;
-- b. 2919 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
-- c. 3298 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità al guadagno.[^30]
+<sup>1</sup> Il diritto agli assegni familiari è retto dall’articolo 3 della legge del 24 marzo 2006[^58] sugli assegni familiari (LAFam).
 
 <sup>2</sup>
 
-L’importo delle prestazioni integrative corrisponde alla differenza tra l’importo di cui al capoverso 1 e gli importi minimi stabiliti nella legge del 24 marzo 2006[^31] sugli assegni familiari (LAFam). Nel calcolo sono aggiunti all’assegno familiare:
+I professori hanno diritto a prestazioni integrative fino a un importo complessivo massimo di:
 
-- a. gli assegni familiari percepiti da altre persone secondo la LAFam per lo stesso figlio;
-- b. gli assegni familiari, gli assegni per i figli, gli assegni di formazione e gli assegni di custodia percepiti ’dal collaboratore o da altre persone presso altri datori di lavoro o un’altra autorità competente per lo stesso figlio.
+- a. 4530 franchi per il primo figlio che ha diritto all’assegno;
+- b. 2922 franchi per ogni ulteriore figlio che ha diritto all’assegno (art. 3 cpv. 1 lett. a LAFam);
+- c. 3300 franchi per ogni ulteriore figlio che ha diritto all’assegno di formazione (art. 3. cpv. 1 lett. b LAFam).
 
-<sup>3</sup> I professori con un grado d’occupazione inferiore al 50 per cento non ricevono le prestazioni integrative.
+<sup>3</sup>
 
-<sup>4</sup> Le prestazioni che integrano l’assegno familiare sono adeguate al rincaro.
+Dalle prestazioni integrative sono detratti i seguenti assegni familiari:
 
-###### Art. 31b[^32] Assegno per il sostegno a congiunti
+- a. gli assegni familiari percepiti da altre persone secondo la LAFam e secondo gli ordinamenti cantonali sugli assegni familiari per lo stesso figlio;
+- b. gli assegni familiari, per i figli, di formazione o di custodia obbligatori e sovraobbligatori fatti valere presso altri datori di lavoro o presso un altro ente per lo stesso figlio.
+
+<sup>4</sup> I professori con un grado d’occupazione inferiore al 50 per cento non ricevono le prestazioni integrative.
+
+<sup>5</sup> Le prestazioni che integrano l’assegno familiare di cui al capoverso 2 sono adeguate al rincaro.
+
+###### Art. 31a[^59]
+
+###### Art. 31b[^60] Assegno per il sostegno a congiunti
 
 <sup>1</sup> La metà dell’importo dell’assegno di cui all’articolo 31*a* capoverso 1 lettera b può essere versata ai professori il cui coniuge o partner registrato è impossibilitato durevolmente a esercitare un’attività lucrativa a causa di una malattia grave.
 
@@ -391,48 +456,48 @@ L’importo delle prestazioni integrative corrisponde alla differenza tra l’im
 
 ###### Art. 32
 
-<sup>1</sup> I professori sono affiliati a PUBLICA conformemente alle disposizioni sulla previdenza professionale della LPers e della legge del 20 dicembre 2006[^33] su PUBLICA.[^34]
+<sup>1</sup> I professori sono affiliati a PUBLICA conformemente alle disposizioni sulla previdenza professionale della LPers e della legge del 20 dicembre 2006[^61] su PUBLICA.[^62]
 
 <sup>2</sup>
 
 I professori devono dichiarare:
 
 - a. le prestazioni d’uscita;
-- b. i prelievi anticipati secondo l’ordinanza del 3 ottobre 1994[^35] sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
-- c. le prestazioni in seguito a divorzio (art. 22 lett. c della L del 17 dic. 1993[^36] sul libero passaggio);
+- b. i prelievi anticipati secondo l’ordinanza del 3 ottobre 1994[^63] sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
+- c. le prestazioni in seguito a divorzio (art. 22 lett. c della L del 17 dic. 1993[^64] sul libero passaggio);
 - d. i diritti acquisiti, in particolare presso istituti di previdenza esteri.
 
-<sup>3</sup> Lo stipendio e le componenti dello stipendio di cui agli articoli 16–19 sono considerati stipendio determinante e assicurati presso PUBLICA nel quadro delle disposizioni regolamentari.[^37]
+<sup>3</sup> Lo stipendio e le componenti dello stipendio di cui agli articoli 16–19 sono considerati stipendio determinante e assicurati presso PUBLICA nel quadro delle disposizioni regolamentari.[^65]
 
-<sup>4</sup> Per il rimanente si applicano le disposizioni del RP-PF 2[^38].[^39]
+<sup>4</sup> Per il rimanente si applicano le disposizioni del RP-PF 2[^66].[^67]
 
-<sup>5</sup> Gli articoli 39*a*, 42*a* e 47*a*OPers PF[^40] si applicano per analogia. L’ammontare della partecipazione del datore di lavoro al finanziamento della rendita transitoria secondo l’allegato 5 OPers PF corrisponde all’aliquota percentuale vigente per il piano dei quadri 2.[^41]
+<sup>5</sup> Gli articoli 42*a* e 47*a* OPers PF[^68] si applicano per analogia. L’ammontare della partecipazione del datore di lavoro al finanziamento della rendita transitoria secondo l’allegato 5 OPers PF corrisponde all’aliquota percentuale vigente per il piano dei quadri 2.[^69]
 
-<sup>6</sup> Entrambi i PF possono stipulare un’assicurazione per i rischi morte e invalidità per i professori ai quali si applica l’articolo 60*b*dell’ordinanza del 18 aprile 1984[^42] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità. I PF regolamentano un’eventuale partecipazione dei professori ai costi dell’assicurazione.[^43]
+<sup>6</sup> Entrambi i PF possono stipulare un’assicurazione per i rischi morte e invalidità per i professori ai quali si applica l’articolo 60*b*dell’ordinanza del 18 aprile 1984[^70] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità. I PF regolamentano un’eventuale partecipazione dei professori ai costi dell’assicurazione.[^71]
 
 # Sezione 8: Protezione dei dati personali e dei dati relativi alla salute
 
 ###### Art. 33
 
-Per la protezione dei dati personali e dei dati relativi alla salute sono applicabili gli articoli 59–61 OPers PF[^44].
+Per la protezione dei dati personali e dei dati relativi alla salute sono applicabili gli articoli 59–61 OPers PF[^72].
 
 # Sezione 9: Disposizioni procedurali
 
 ###### Art. 34 Prescrizione
 
-I termini di prescrizione per diritti derivanti dal rapporto di lavoro sono retti dagli articoli 127 e 128 CO[^45].
+I termini di prescrizione per diritti derivanti dal rapporto di lavoro sono retti dagli articoli 127 e 128 CO[^73].
 
 ###### Art. 35 Ricorsi interni
 
 <sup>1</sup> Contro le decisioni degli organi dei PF può essere interposto ricorso presso la commissione di ricorso dei PF.
 
-<sup>2</sup> Contro le decisioni del Consiglio dei PF e della commissione di ricorso dei PF può essere interposto ricorso al Tribunale amministrativo federale.[^46]
+<sup>2</sup> Contro le decisioni del Consiglio dei PF e della commissione di ricorso dei PF può essere interposto ricorso al Tribunale amministrativo federale.[^74]
 
-<sup>3</sup> La procedura è retta dalla legge federale del 20 dicembre 1968[^47] sulla procedura amministrativa.
+<sup>3</sup> La procedura è retta dalla legge federale del 20 dicembre 1968[^75] sulla procedura amministrativa.
 
-###### Art. 36[^48] Violazione degli obblighi derivanti dal diritto del lavoro
+###### Art. 36[^76] Violazione degli obblighi derivanti dal diritto del lavoro
 
-In caso di violazione degli obblighi derivanti dal diritto del lavoro si applicano gli articoli 58–58*b* OPers PF[^49].
+In caso di violazione degli obblighi derivanti dal diritto del lavoro si applicano gli articoli 58–58*b* OPers PF[^77].
 
 # Sezione 10: Disposizioni transitorie
 
@@ -442,7 +507,7 @@ In caso di violazione degli obblighi derivanti dal diritto del lavoro si applica
 
 <sup>2</sup> Su proposta del presidente del PF, il Consiglio dei PF sottopone entro il 15 gennaio 2004 ai professori ordinari e straordinari e ai professori assistenti un contratto di lavoro in forma scritta, conformemente all’articolo 8 LPers, e fissa un termine di almeno due mesi per la firma.
 
-<sup>3</sup> Se entro il 30 giugno 2004 non si arriva ad un accordo su un contratto di lavoro in forma scritta ai sensi dell’articolo 7, il Consiglio dei PF risolve il rapporto di lavoro prima del 31 dicembre 2004 con effetto a partire al più tardi dal 30 giugno 2005. La risoluzione avviene mediante contratto di disdetta scritto o mediante decisione. L’articolo 13 non si applica.[^50]
+<sup>3</sup> Se entro il 30 giugno 2004 non si arriva ad un accordo su un contratto di lavoro in forma scritta ai sensi dell’articolo 7, il Consiglio dei PF risolve il rapporto di lavoro prima del 31 dicembre 2004 con effetto a partire al più tardi dal 30 giugno 2005. La risoluzione avviene mediante contratto di disdetta scritto o mediante decisione. L’articolo 13 non si applica.[^78]
 
 ###### Art. 38 Mantenimento in vigore del diritto previgente
 
@@ -460,7 +525,7 @@ Per i professori ordinari e straordinari pensionati il 31 marzo 2004, il rapport
 
 Per il calcolo della durata massima consentita dell’impiego dei professori assistenti si tiene conto degli anni di servizio già prestati.
 
-###### Art. 40a[^51] Disposizione transitoria della modifica del 29 giugno 2005
+###### Art. 40a[^79] Disposizione transitoria della modifica del 29 giugno 2005
 
 <sup>1</sup> Il presidente del PF stabilisce la data di applicazione degli articoli 4*a* e 17. Il termine ultimo è il 1° gennaio 2008.
 
@@ -475,51 +540,79 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 [^1]: RS 172.220.1
 [^2]: RS 172.220.11
 [^3]: RS 414.110
-[^4]: RS 220
-[^5]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
-[^6]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-[^7]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
-[^8]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
-[^9]: Abrogato dal n. II dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
-[^10]: RS 831.10
-[^11]: RS 172.220.142.2
-[^12]: Nuovo testo giusta il n. II dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^13]: Introdotto dal n. II dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^14]: RS 831.10
-[^15]: Non pubblicato nella RU (FF 2008 5254).
-[^16]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
-[^17]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-[^18]: Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 12 dic. 2019, approvata dal CF il 19 ago. 2020, in vigore dal 1° gen. 2020 (RU 2020 3617).
-[^19]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-[^20]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-[^21]: RS 172.220.113
-[^22]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-[^23]: Introdotto dal n. I dell’O del Consiglio dei PF dell’8 dic. 2016, approvata dal CF il 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 533).
-[^24]: RS 172.220.113.43
-[^25]: RS 832.20
-[^26]: Nuovo testo giusta il n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^27]: Nuovo testo giusta il n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^28]: RS 830.1
-[^29]: Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^30]: Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 12 dic. 2019, approvata dal CF il 19 ago. 2020, in vigore dal 1° gen. 2020 (RU 2020 3617).
-[^31]: RS 836.2
-[^32]: Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^33]: RS 172.222.1
-[^34]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
-[^35]: RS 831.411
-[^36]: RS 831.42
-[^37]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
-[^38]: RS 172.220.142.2
-[^39]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
-[^40]: RS 172.220.113
-[^41]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
-[^42]: RS 831.441.1
-[^43]: Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^44]: RS 172.220.113
-[^45]: RS 220
-[^46]: Nuovo testo giusta in n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^47]: RS 172.021
-[^48]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-[^49]: RS 172.220.113
-[^50]: RU 2004 725
-[^51]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^4]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^5]: RS 220
+[^6]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^7]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
+[^8]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^9]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^10]: RS 172.220.113
+[^11]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^12]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
+[^13]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^14]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^15]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
+[^16]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^17]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^18]: Abrogato dal n. II dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
+[^19]: RS 831.10
+[^20]: RS 172.220.142.2
+[^21]: Nuovo testo giusta il n. II dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^22]: Introdotto dal n. II dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^23]: RS 831.10
+[^24]: Non pubblicato nella RU (FF 2008 5254).
+[^25]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
+[^26]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^27]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^28]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^29]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^30]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^31]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^32]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^33]: Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 12 dic. 2019, approvata dal CF il 19 ago. 2020, in vigore dal 1° gen. 2020 (RU 2020 3617).
+[^34]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^35]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^36]: RS 172.220.113
+[^37]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^38]: Introdotto dal n. I dell’O del Consiglio dei PF dell’8 dic. 2016, approvata dal CF il 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 533).
+[^39]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^40]: RS 172.220.113.43
+[^41]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^42]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^43]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^44]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^45]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^46]: RS 172.220.113
+[^47]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^48]: RS 172.220.113
+[^49]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^50]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^51]: Introdotto dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^52]: RS 172.220.113
+[^53]: RS 831.10
+[^54]: RS 832.20
+[^55]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^56]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^57]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^58]: RS 836.2
+[^59]: Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009 (RU 2009 809). Abrogato dal n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, con effetto dal 1° ago. 2022 (RU 2022 398).
+[^60]: Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^61]: RS 172.222.1
+[^62]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
+[^63]: RS 831.411
+[^64]: RS 831.42
+[^65]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
+[^66]: RS 172.220.142.2
+[^67]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
+[^68]: RS 172.220.113
+[^69]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2291). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
+[^70]: RS 831.441.1
+[^71]: Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^72]: RS 172.220.113
+[^73]: RS 220
+[^74]: Nuovo testo giusta in n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^75]: RS 172.021
+[^76]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^77]: RS 172.220.113
+[^78]: RU 2004 725
+[^79]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
