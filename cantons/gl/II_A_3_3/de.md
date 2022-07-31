@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2291/show_as_json"
+version: "2022-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.04.2022)
+Vom 21.03.2006 (Stand 01.08.2022)
 
 Der Regierungsrat,
 
@@ -325,7 +325,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - g. Information, Kommunikation und amtliche Publikationen,
 - h. juristische Beratung der Departemente ohne eigenes juristisches Personal,
 - i. Gesetzessammlung,
-- k. Sekretariat Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz,
+- k. \* …
 - l. Koordinationsstelle Statistik,
 - m. Beglaubigungen und Apostillen,
 - n. \* …
@@ -368,7 +368,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - b. Sonderschulung,
 - c. \* Lehrmittelverlag,
 - d. \* Abklärung,
-- e. Beratung für Fremdsprachige,
+- e. \* Integration,
 - f. schulisches Zusatzangebot,
 - g. Berufsbildung und Berufsberatung,
 - h. Mittelschulen,
@@ -380,6 +380,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - o. Ortsbildschutz und Denkmalpflege,
 - p. Archäologie und naturwissenschaftliche Sammlung.
 - q. \* Familienfragen
+- r. \* Fragen der Gleichstellung
 
 ###### Art. A1-4 Departement Bau und Umwelt
 
@@ -472,7 +473,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Gesetzessammlung
   -  Weibeldienst
   -  Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-  -  Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  …
   -  Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 
 ###### Art. A2-2 \* Departement Finanzen und Gesundheit
@@ -514,9 +515,8 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - b. Hauptabteilung Volksschule und Sport
   -  Sport
   -  Sonderpädagogik
-  -  Integration
   -  …
-  -  Familie
+  -  Gesellschaft
   -  Abteilung Volksschule
   -  Aufsicht und Qualitätsmanagement
   -  Lehrmittelverlag
@@ -765,6 +765,12 @@ SBE IX/6 318
 | 15.03.2022 | 01.04.2022 | Art. A2-5 Abs. 1, a., 0.2. | aufgehoben | SBE 2022 11 |
 | 15.03.2022 | 01.04.2022 | Art. A2-5 Abs. 1, a., 0.5. | aufgehoben | SBE 2022 11 |
 | 15.03.2022 | 01.04.2022 | Art. A2-5 Abs. 1, b., 0.2. | geändert | SBE 2022 11 |
+| 29.03.2022 | 01.08.2022 | Art. A1-1 Abs. 1, k. | aufgehoben | SBE 2022 15 |
+| 29.03.2022 | 01.08.2022 | Art. A1-3 Abs. 1, e. | geändert | SBE 2022 15 |
+| 29.03.2022 | 01.08.2022 | Art. A1-3 Abs. 1, r. | eingefügt | SBE 2022 15 |
+| 29.03.2022 | 01.08.2022 | Art. A2-1 Abs. 1, a., 0.10. | aufgehoben | SBE 2022 15 |
+| 29.03.2022 | 01.08.2022 | Art. A2-3 Abs. 1, b., 0.3. | aufgehoben | SBE 2022 15 |
+| 29.03.2022 | 01.08.2022 | Art. A2-3 Abs. 1, b., 0.5. | geändert | SBE 2022 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -775,6 +781,7 @@ SBE IX/6 318
 | Art. 5 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. 24a | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
 | Art. 26 Abs. 4 | 03.02.2015 | 01.04.2015 | eingefügt | SBE 2015 02 |
+| Art. A1-1 Abs. 1, k. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
 | Art. A1-1 Abs. 1, n. | 25.01.2011 | 01.02.2011 | aufgehoben | SBE XII/1 8 |
 | Art. A1-1 Abs. 1, p. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-1 Abs. 1, q. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
@@ -783,12 +790,15 @@ SBE IX/6 318
 | Art. A1-3 Abs. 1, a. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, c. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, d. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
+| Art. A1-3 Abs. 1, e. | 29.03.2022 | 01.08.2022 | geändert | SBE 2022 15 |
 | Art. A1-3 Abs. 1, q. | 02.07.2015 | 01.08.2015 | eingefügt | SBE 2015 25 |
+| Art. A1-3 Abs. 1, r. | 29.03.2022 | 01.08.2022 | eingefügt | SBE 2022 15 |
 | Art. A1-5 Abs. 1, e. | 16.12.2014 | 01.01.2015 | geändert | SBE 2014 69 |
 | Art. A1-5 Abs. 1, f. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
 | Art. A1-6 Abs. 1, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-6 Abs. 1, q. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A2-1 Abs. 1, a., 0.10. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-1 Abs. 1, a., 0.10. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
 | Art. A2-2 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-2 | 10.05.2011 | 01.06.2011 | totalrevidiert | SBE XII/2 122 |
 | Art. A2-2 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
@@ -803,8 +813,10 @@ SBE IX/6 318
 | Art. A2-2 Abs. 1, e. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 22 |
 | Art. A2-3 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-3 Abs. 1, b., 0.3. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
+| Art. A2-3 Abs. 1, b., 0.3. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
 | Art. A2-3 Abs. 1, b., 0.4. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
 | Art. A2-3 Abs. 1, b., 0.5. | 02.07.2015 | 01.08.2015 | eingefügt | SBE 2015 25 |
+| Art. A2-3 Abs. 1, b., 0.5. | 29.03.2022 | 01.08.2022 | geändert | SBE 2022 15 |
 | Art. A2-3 Abs. 1, b., 2.2. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
 | Art. A2-3 Abs. 1, c., 0.1.1. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
 | Art. A2-3 Abs. 1, c., 1. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
