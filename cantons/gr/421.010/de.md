@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207838/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/251659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Verordnung zum Schulgesetz (Schulverordnung)
-Vom 25. September 2012 (Stand 1. August 2021)
+Vom 25. September 2012 (Stand 1. August 2022)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 97 des Gesetzes für die
 Volksschulen des Kantons Graubünden (Schulgesetz)2)
@@ -54,7 +54,7 @@ BR 421.000
 Art. 4
 Eintritt und Besuch Kindergartenstufe
 1
-Der Eintritt in die Kindergartenstufe erfolgt auf Beginn des Schuljahres. Der Kin dergarten ist regelmässig zu besuchen.
+Der Eintritt in die Kindergartenstufe erfolgt auf Beginn des Schuljahres. Der Kindergarten ist regelmässig zu besuchen.
 Art. 5
 Modelle Sekundarstufe I
 1
@@ -65,7 +65,8 @@ verschiedenen kooperativen Modellen führen.
 3
 Das Departement erlässt Richtlinien zu Organisation und Durchlässigkeit.
 
-2.2. SCHULPFLICHT, SCHULORT UND UNENTGELTLICHKEIT
+2.2. SCHULPFLICHT, SCHULORT UND
+UNENTGELTLICHKEIT
 Art. 6
 Schulbesuch in einer anderen Schulträgerschaft
 1
@@ -76,6 +77,22 @@ abgebenden Schulträgerschaft.
 Das Schulgeld und die allfälligen Transportkosten entrichtet in der Regel die abgebende Schulträgerschaft. Die Erziehungsberechtigten haben das Schulgeld und die
 allfälligen Transportkosten zu bezahlen, sofern der Schulbesuch in der anderen
 Schulträgerschaft vorwiegend aus Gründen erfolgt, die in ihren oder des Kindes persönlichen Interessen liegen.
+3
+Kann eine vom Amt angeordnete integrative Sonderschulung aus Gründen, welche
+nicht im persönlichen Interesse der Erziehungsberechtigten oder des Kindes liegen,
+nicht in der Regelschule der zuständigen Schulträgerschaft durchgeführt werden, hat
+das Kind Anspruch auf eine entsprechende Beschulung in der nächstgelegenen geeigneten Schulträgerschaft. *
+4
+Die Voraussetzungen gelten als erfüllt, wenn die Gründe vor der Anordnung der
+Massnahmen durch die Fachstellen des Amts geprüft wurden und wenn für den
+Wechsel ein direkter Zusammenhang mit der Umsetzung der Sonderschulung besteht. *
+5
+Sind die Voraussetzungen gemäss Absatz 4 erfüllt, trägt der Kanton das Schulgeld
+sowie die allfälligen Transportkosten. *
+
+2
+
+421.010
 Art. 7
 Vorverlegung und Aufschub Eintritt in Kindergarten
 1
@@ -89,10 +106,6 @@ Vorverlegung und Aufschub Eintritt in Primarstufe
 Der Schulrat kann die Bewilligung zum vorzeitigen Schuleintritt auf Gesuch hin
 erteilen, sofern ein schulpsychologisches Gutachten vorliegt und gegen eine Zulassung zur Schule keine Bedenken bestehen.
 2
-
-421.010
-2
-
 Der Schulrat kann Kinder nach Anhören der Erziehungsberechtigten in der Schulpflicht zurückstellen, sofern ein schulpsychologisches Gutachten bescheinigt, dass
 die Voraussetzungen für den Schuleintritt gemäss Entwicklungsstand nicht erfüllt
 sind und eine Sonderschulung ausser Betracht fällt.
@@ -116,13 +129,16 @@ Art. 11
 Transport Schülerinnen und Schüler
 1
 Verhältnisse, die den Transport der Schülerinnen und Schüler erfordern, liegen vor,
-wenn diesen nicht zugemutet werden kann, die Schule zu Fuss zu erreichen, insbe sondere wenn:
+wenn diesen nicht zugemutet werden kann, die Schule zu Fuss zu erreichen, insbesondere wenn:
 a)
 der Weg besonders lang oder gefährlich ist;
 b)
 eine Behinderung vorliegt, welche die Bewältigung des Weges ohne Transport
 erheblich beeinträchtigt.
 
+3
+
+421.010
 2.3. PRIVATSCHULEN UND PRIVATUNTERRICHT
 Art. 12
 Unterrichtsberechtigung
@@ -135,12 +151,7 @@ Massnahmen bei ungenügenden Voraussetzungen
 Wenn der Privatunterricht oder der Unterricht an Privatschulen den gesetzlichen
 und lehrplanmässigen Anforderungen oder den Auflagen nicht entspricht, kann das
 Departement den Übertritt in die öffentliche Schule verfügen.
-
-3
-
-421.010
 2
-
 Die Regierung kann die Schliessung von Privatschulen verfügen, sofern diese die
 gesetzlichen Bestimmungen oder Auflagen nicht erfüllen.
 
@@ -158,16 +169,32 @@ a)
 den Schulleitungspersonen die operative Führung der Schule in den Bereichen
 Pädagogik und Sonderpädagogik, Personal, Organisation, Administration und
 Finanzen übertragen wird und die entsprechenden Aufgaben in einem Pflichtenheft festgehalten sind;
-b)
-die Schulleitungspersonen über Berufserfahrung im pädagogischen Bereich
+b) * die Schulleitungspersonen über Berufserfahrung im pädagogischen Bereich
 sowie über eine Zusatzausbildung im Schulleitungsbereich verfügen. Das Amt
-entscheidet über die Äquivalenz von ausserschulischen Berufserfahrungen
-und Ausbildungen;
+entscheidet über die Äquivalenz von Berufs- und Führungserfahrungen sowie
+Ausbildungen;
 c)
 das Beschäftigungspensum einer Schulleitungsperson für die Aufgabenerfüllung mindestens 20 Stellenprozent beträgt. Für die Berechnung des minimalen
 Beschäftigungspensums gelten die Bestimmungen der kantonalen Personalgesetzgebung;
 d)
-die Vorgaben des Departements bezüglich Schnittstellen zu den kantonalen Instanzen eingehalten werden.
+die Vorgaben des Departements bezüglich Schnittstellen zu den kantonalen
+Instanzen eingehalten werden.
+
+4
+
+421.010
+2
+
+Findet die Schulträgerschaft mit den üblichen Bemühungen keine geeignete Schulleitungsperson mit abgeschlossener Zusatzausbildung im Schulleitungsbereich, gelten die Mindestvoraussetzungen im Falle einer Anstellung ebenfalls als erfüllt,
+wenn: *
+a)
+die Schulleitungsperson einen vom Amt anerkannten Lehrgang im Schulleitungsbereich absolviert; und
+b)
+der anerkannte Lehrgang im Schulleitungsbereich innert drei Jahren seit dessen Beginn erfolgreich abgeschlossen wird.
+3
+Beiträge an Schulträgerschaften mit einer Schulleitung gemäss Absatz 2 werden ab
+Beginn des Lehrgangs geleistet. Erfolgt der Abschluss des Lehrgangs nicht innert
+der Frist gemäss Absatz 2 Litera b, sind die geleisteten Beiträge dem Kanton zurückzuerstatten. *
 Art. 16
 Pflichten der Schulleitungen
 1
@@ -178,10 +205,6 @@ Art. 17
 Gemeinsame Schulleitungen
 1
 Für Schulleitungen, die für verschiedene Schulträgerschaften tätig sind, ist vertraglich eine gemeinsame und einheitliche Arbeitszeit- und Kompetenzregelung festzuschreiben.
-
-4
-
-421.010
 Art. 18
 Erhebung statistischer Daten
 1
@@ -211,7 +234,11 @@ a)
 22 Schülerinnen und Schüler bei einer einklassigen Abteilung;
 b)
 18 Schülerinnen und Schüler bei einer zwei- oder dreiklassigen Abteilung.
+5
+
+421.010
 4
+
 Eine Realschulabteilung darf in der Regel nicht mehr zählen als:
 a)
 20 Schülerinnen und Schüler bei einer einklassigen Abteilung;
@@ -237,10 +264,6 @@ d)
 Sekundarschule: 10 Schülerinnen und Schüler
 2
 Die Sekundarstufe I muss gesamthaft mindestens 17 Schülerinnen und Schüler umfassen.
-
-5
-
-421.010
 Art. 21
 
 Anpassung der minimalen und maximalen Abteilungsgrössen, Ausnahmen
@@ -263,6 +286,10 @@ In begründeten Fällen können die Schulträgerschaften maximal fünf Lektionen
 Halbtag vorsehen. *
 2
 Zwischen den Lektionen ist eine Pause von mindestens fünf Minuten vorzusehen.
+
+6
+
+421.010
 Art. 24
 Blockzeit
 1
@@ -287,12 +314,7 @@ Unterrichtsfächer
 1. Primarstufe
 1
 Die Lektionentafel für die Primarstufe umfasst Pflichtfächer. *
-
-6
-
-421.010
 2
-
 Das Fach Religion wird von den Landeskirchen verantwortet und ist als Pflichtfach
 in den Stundenplänen aufzuführen. *
 Art. 27
@@ -320,9 +342,13 @@ Lehrmittel
 2
 Für Lehrmittel, welche voraussichtlich von weniger als 500 Schülerinnen und
 Schülern benutzt werden, können kostengünstigere Lösungen realisiert werden.
+7
+
+421.010
 3
-Die unveränderte Neuauflage von Lehrmitteln verfügt das Amt.
 4
+
+Die unveränderte Neuauflage von Lehrmitteln verfügt das Amt.
 Das Amt bestimmt den Abgabepreis der Lehrmittel.
 
 3.4. ERGÄNZENDE ANGEBOTE
@@ -339,10 +365,6 @@ Die Regierung entscheidet über die Anerkennung einer Sekundarschule als Talscha
 2
 Die Regierung erteilt und entzieht der Talschaftssekundarschule die Bewilligung
 zur Führung der 3. Klasse nach den Bestimmungen des Bundes für Maturitätsschulen.
-
-7
-
-421.010
 Art. 32
 3. Lehrplan
 1
@@ -367,6 +389,9 @@ c)
 Die Absolventinnen und Absolventen einer 3. Klasse haben in der Regel vor
 ihrem Eintritt in die 4. Klasse einer Bündner Mittelschule einen vom Departement zu bestimmenden Intensivsprachkurs Deutsch zu besuchen. Der Kanton
 übernimmt die Kurskosten.
+8
+
+421.010
 Art. 34
 Talentklassen
 1
@@ -382,10 +407,6 @@ und Schüler an. Bei Bedarf bilden sie Einschulungsklassen für fremdsprachige S
 Der Förderunterricht für Fremdsprachige findet in der Regel während der ordentlichen Unterrichtszeit statt.
 3
 Der Unterricht ist in ganzen oder halben Einheiten zu erteilen.
-
-8
-
-421.010
 Art. 36
 
 Besondere Förderung ausländischer Kinder in ihrer Sprache und
@@ -417,6 +438,9 @@ In einer ganzheitlichen Beurteilung von Schülerinnen und Schülern sind im Hinb
 und geistiger Entwicklungsstand angemessen zu berücksichtigen.
 3
 Erziehungsberechtigte sowie Schülerinnen und Schüler werden in die Beurteilungs- und Entscheidungsprozesse stufengerecht mit einbezogen.
+9
+
+421.010
 Art. 39
 Gefährdete Promotion
 1
@@ -430,10 +454,6 @@ des Schuljahres eine Nichtpromotion ausgesprochen werden.
 2
 Der Entscheid betreffend Nichtpromotion wird den Erziehungsberechtigten zusammen mit der Rechtsmittelbelehrung spätestens 20 Tage vor Schuljahresende von der
 zuständigen Klassenlehrperson schriftlich mitgeteilt.
-
-9
-
-421.010
 Art. 41
 Fortsetzung des Schuljahres in unterer Klasse
 1
@@ -454,11 +474,15 @@ Das Amt erlässt Richtlinien zum Übertrittsverfahren.
 Art. 44
 Schulungs- und Förderangebote
 1
-Die Integrative Förderung umfasst die Förderung als Prävention, die Förderung
-ohne Lernzielanpassung und die Förderung mit Lernzielanpassung.
+Die Integrative Förderung umfasst die Förderung als Prävention, die Förderung ohne Lernzielanpassung und die Förderung mit Lernzielanpassung.
 2
 Die pädagogisch-therapeutischen Massnahmen umfassen Logopädie und Psychomotorik-Therapie.
+
+10
+
+421.010
 3
+
 Der Unterricht im Rahmen der Sonderschulung umfasst die Förderung und Schulung von Kindern und Jugendlichen, die dem Unterricht in der Regelschule trotz der
 niederschwelligen Massnahmen mittel- und langfristig nicht zu folgen vermögen.
 4
@@ -471,10 +495,6 @@ Schulpflicht, die Audiopädagogik sowie die Massnahmen bei Sehschädigung.
 6
 Die stationäre Betreuung für Kinder mit erheblichen Behinderungen vor Eintritt in
 den Kindergarten umfasst die Tagesstrukturangebote, den Aufenthalt und die Pflege.
-
-10
-
-421.010
 Art. 45
 Schulungs- und Förderformen
 1
@@ -490,8 +510,7 @@ Gewährleistung des niederschwelligen sonderpädagogischen
 Angebots
 1
 Zur Gewährleistung der niederschwelligen Massnahmen, insbesondere der Förderung der Prävention, sind die Schulträgerschaften gehalten, auf Kindergarten- und
-Primarstufe pro Abteilung während mindestens zwei Unterrichtseinheiten pro Woche
-eine heilpädagogische Fachperson in der Klasse einzusetzen.
+Primarstufe pro Abteilung während mindestens zwei Unterrichtseinheiten pro Woche eine heilpädagogische Fachperson in der Klasse einzusetzen.
 Art. 47
 
 Verfahren sonderpädagogische Massnahmen
@@ -505,6 +524,10 @@ Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch zu überprüfen
 und diese sind gegebenenfalls zu ändern oder zu beenden.
 3
 Die Erziehungsberechtigten sind in das Entscheidungsverfahren betreffend die sonderpädagogischen Massnahmen einzubeziehen.
+
+11
+
+421.010
 Art. 48
 2. Im niederschwelligen Bereich
 1
@@ -524,12 +547,7 @@ Art. 49
 1
 Die sonderpädagogischen Massnahmen im hochschwelligen Bereich werden durch
 das Amt sichergestellt.
-
-11
-
-421.010
 2
-
 Die Anordnung hochschwelliger sonderpädagogischer Massnahmen setzt eine Abklärung durch die Fachstellen des Amtes oder vom Amt beauftragten Dritten voraus.
 Die Anmeldung zur Abklärung hat durch die Erziehungsberechtigten zu erfolgen.
 Art. 50
@@ -558,6 +576,10 @@ a)
 Todesfall: Fr. 10 000
 b)
 Invalidität: Fr. 150 000, 350 Prozent kumulativ
+
+12
+
+421.010
 Art. 53
 Haftpflichtversicherung
 1
@@ -571,9 +593,6 @@ Schulausschluss
 Der Schulrat hat vor dem Entscheid eines Schulausschlusses den Erziehungsberechtigten Gelegenheit zur schriftlichen oder mündlichen Stellungnahme zu geben.
 Er kann darauf verzichten, wenn sofortiges Handeln notwendig ist.
 
-12
-
-421.010
 5. Die Lehrpersonen
 5.1. ANSTELLUNG UND PFLICHTEN
 Art. 55
@@ -600,6 +619,10 @@ Der Weiterbildungsurlaub ist an folgende Bedingungen geknüpft: *
 a) * die Lehrperson besuchte während ihrer bisherigen Tätigkeit auf freiwilliger
 Basis Weiterbildungskurse, die insgesamt mindestens halb so lange wie der
 beantragte Urlaub dauerten;
+
+13
+
+421.010
 b) * der Weiterbildungsurlaub findet in zeitlich zusammenhängender Form und
 grundsätzlich während der Schulzeit statt;
 c) * der Inhalt des Weiterbildungsurlaubs steht in der Regel in engem Zusammenhang mit dem Lehrplan.
@@ -612,10 +635,6 @@ Lehrpersonen mit einem Vollpensum wird ab dem 55. Altersjahr eine Altersentlastu
 gewährt, in dem die Lehrperson das 55. beziehungsweise 60. Altersjahr erfüllt.
 2
 Die Altersentlastung gilt auch für Lehrpersonen, die bei mehreren Schulträgerschaften angestellt sind.
-
-13
-
-421.010
 Art. 60
 Auflösung Arbeitsverhältnis
 1
@@ -636,8 +655,11 @@ analog dem kantonalen Personalrecht festlegen.
 6.1. GRUNDSATZ
 Art. 62 *
 
+14
+
 …
 
+421.010
 6.2. BEITRÄGE DES KANTONS UND DER
 SCHULTRÄGERSCHAFTEN
 Art. 63
@@ -657,9 +679,6 @@ Beitragsberechtigt für das folgende Schuljahr sind Schulträgerschaften, die bi
 Die Schulträgerschaften sind verpflichtet, Änderungen, die für die Beitragsberechtigung von Bedeutung sind, sowie personelle Änderungen in den Schulleitungen innerhalb von 20 Tagen dem Amt zu melden.
 3
 Die Beiträge an die regionalen Schulleitungen werden den einzelnen Schulträgerschaften gemäss deren Schülerzahl ausgerichtet.
-14
-
-421.010
 Art. 65
 
 Zusatzpauschale für Kleinschulen
@@ -677,7 +696,7 @@ b)
 oder das Einzugsgebiet sehr weitläufig ist und die Mehrheit der Schülerinnen
 und Schüler einen langen Schulweg hat.
 3
-Das Departement erstellt jährlich eine Liste der Schulträgerschaften mit abgelege nen Standorten. Für die Erstellung der Liste gilt die Situation Stand Oktober des
+Das Departement erstellt jährlich eine Liste der Schulträgerschaften mit abgelegenen Standorten. Für die Erstellung der Liste gilt die Situation Stand Oktober des
 Vorjahres.
 Art. 66
 2. Berechnung
@@ -685,8 +704,13 @@ Art. 66
 Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen maximal für
 die Primarstufe 4000 Franken und für die Sekundarstufe I 1000 Franken. Massgebend ist die Gesamtschülerzahl pro Standort. *
 2
-Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
+Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz
+gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
 Schülerinnen und Schülern.
+
+15
+
+421.010
 Art. 67
 Zusatzpauschale für Talschaftssekundarschulen
 1
@@ -708,19 +732,15 @@ Kosten für die Stellvertretung.
 2
 Die Beiträge an die Kosten für die Stellvertretungen entsprechen 28 Prozent der
 Anfangsbesoldung einer Lehrperson der entsprechenden Lehrpersonenkategorie. *
-15
-
-421.010
 3
-
 Die Schulträgerschaften kommen für folgende Kosten auf:
 a)
 Entlöhnung der Lehrperson und der Stellvertretung;
 b)
 Reisekosten sowie Kosten für die auswärtige Unterkunft und Verpflegung gemäss einem vom Departement festzulegenden Ansatz.
 4
-Bei der obligatorischen Weiterbildung übernimmt der Kanton zusätzlich die Kosten
-für Kursunterlagen.
+Bei der obligatorischen Weiterbildung übernimmt der Kanton zusätzlich die
+Kosten für Kursunterlagen.
 5
 Obligatorische Weiterbildungskurse fallen in der Regel mindestens zur Hälfte in
 die unterrichtsfreie Zeit. Die Dauer der Stellvertretung wird durch das Departement
@@ -739,7 +759,11 @@ Als Schulweg gilt die Entfernung zwischen dem Wohnort der Schülerinnen und
 Schüler und dem Schulstandort. Das Amt legt die anrechenbare Entfernung zwischen den betreffenden Orten fest. Massgebend ist das Ortschaftenverzeichnis des
 Bundesamtes für Statistik. Grundlage bildet die Schülerzahl- und Wohnortserhebung
 jeweils im September. *
+16
+
+421.010
 3
+
 Die Pauschale beträgt für ein Schuljahr pro Schülerin und Schüler 65 Franken pro
 Kilometer anrechenbarer einfacher Schulweg. *
 
@@ -757,12 +781,8 @@ c)
 Beratung von Lehrpersonen, Schulleitungen und kommunalen Schulbehörden
 in Fragen des Unterrichts, der Schulplanung, der Weiterbildung und des Konfliktmanagements.
 2
-Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben und teilt
-das Kantonsgebiet unter Berücksichtigung der Sprachregionen in Inspektoratsbezirke ein.
-
-16
-
-421.010
+Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben und
+teilt das Kantonsgebiet unter Berücksichtigung der Sprachregionen in Inspektoratsbezirke ein.
 Art. 73
 Schulpsychologischer Dienst, Aufgaben
 1
@@ -790,7 +810,12 @@ Verordnung betreffend Aufnahme von vierjährigen Kindern in den Kindergarten vom
 b)
 Regierungsbeschluss über die Wählbarkeit von Kindergärtnerinnen vom
 8. März 1994;
+
+17
+
+421.010
 c)
+
 Verordnung über die Kindergartenaufsicht im Kanton Graubünden vom
 27. Oktober 1998;
 d)
@@ -811,17 +836,10 @@ j)
 Ausführungsbestimmungen über die Bewilligung und Subventionierung von
 Fortbildungsurlauben der Volksschullehrer vom 19. März 1991;
 k)
-Verordnung über die Promotion an den Volksschulen des Kantons Graubünden
-(Promotionsverordnung) vom 15. Mai 2001;
+Verordnung über die Promotion an den Volksschulen des Kantons Graubünden (Promotionsverordnung) vom 15. Mai 2001;
 l)
 Verordnung über das Übertrittsverfahren in die Volksschul-Oberstufe (Übertrittsverordnung) vom 17. Juni 1996;
-
-17
-
-421.010
-m)
-
-Verordnung über die Subventionierung von Schul- und Schulsportanlagen
+m) Verordnung über die Subventionierung von Schul- und Schulsportanlagen
 (Schulbauverordnung) vom 29. Juni 2010;
 n)
 Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens vom 27. Oktober 1998;
@@ -873,6 +891,12 @@ Beschluss
 11.06.2018
 09.02.2021
 29.06.2021
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
 
 Inkrafttreten
 01.08.2013
@@ -899,6 +923,12 @@ Inkrafttreten
 01.08.2018
 01.03.2021
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Erlass
@@ -925,6 +955,12 @@ Art. 58 Abs. 1, c)
 Art. 69 Abs. 1, a)
 Art. 63 Abs. 2
 Art. 23 Abs. 1bis
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 15 Abs. 1, b)
+Art. 15 Abs. 2
+Art. 15 Abs. 3
 
 Änderung
 Erstfassung
@@ -951,6 +987,12 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2014-037
@@ -976,6 +1018,12 @@ AGS Fundstelle
 2018-007
 2021-006
 2021-024
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
 
 19
 
@@ -984,6 +1032,12 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 15 Abs. 1, b)
+Art. 15 Abs. 2
+Art. 15 Abs. 3
 Art. 23 Abs. 1bis
 Art. 26 Abs. 1
 Art. 26 Abs. 2
@@ -1012,6 +1066,12 @@ Art. 71 Abs. 3
 
 Beschluss
 25.09.2012
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
 29.06.2021
 11.06.2018
 11.06.2018
@@ -1038,6 +1098,12 @@ Beschluss
 
 Inkrafttreten
 01.08.2013
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2018
 01.08.2018
@@ -1065,6 +1131,12 @@ Inkrafttreten
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1089,6 +1161,12 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
 2021-024
 2018-007
 2018-007

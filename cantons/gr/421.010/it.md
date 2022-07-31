@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "it"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207838/it"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/251659/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza relativa alla legge scolastica (Ordinanza
 scolastica)
-del 25 settembre 2012 (stato 1 agosto 2021)
+del 25 settembre 2012 (stato 1 agosto 2022)
 
 emanata dal Governo il 25 settembre 2012
-visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 97 della legge per le scuole
+visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 97 della legge per le scuole
 popolari del Cantone dei Grigioni (legge scolastica)2)
 
 1. Enti scolastici
@@ -31,7 +31,7 @@ Tassa scolastica
 La tassa scolastica e costi di trasporto in caso di collaborazione su base contrattuale
 conformemente all'articolo 5 della legge scolastica sono assunti dal comune di domicilio, se l'ente scolastico non ha adottato una regolamentazione diversa. Non è ammessa una partecipazione ai costi dei titolari dell'autorità parentale.
 2
-La tassa scolastica ammonta al massimo ai costi complessivi per allievo del corri spondente grado.
+La tassa scolastica ammonta al massimo ai costi complessivi per allievo del corrispondente grado.
 3
 In caso di controversie, il Dipartimento decide in merito all'assegnazione e alla tassa scolastica.
 Art. 3
@@ -79,28 +79,38 @@ dell'ente scolastico di origine.
 2
 La tassa scolastica e gli eventuali costi di trasporto vengono di norma assunti
 dall'ente scolastico di origine. Se la scuola viene frequentata presso un altro ente
-scolastico prevalentemente per motivi che rientrano nell'interesse personale dei tito lari dell'autorità parentale o del bambino, la tassa scolastica e gli eventuali costi di
+scolastico prevalentemente per motivi che rientrano nell'interesse personale dei titolari dell'autorità parentale o del bambino, la tassa scolastica e gli eventuali costi di
 trasporto devono essere pagati dai titolari dell'autorità parentale.
+3
+Se un'istruzione scolastica speciale integrativa disposta dall'Ufficio per motivi che
+non rientrano nell'interesse personale dei titolari dell'autorità parentale o del bambino non può essere svolta nella scuola regolare dell'ente scolastico competente, il
+bambino ha diritto a una corrispondente istruzione scolastica presso il più vicino ente scolastico idoneo. *
+4
+Le condizioni sono considerate soddisfatte se i motivi per la disposizione delle misure sono stati esaminati dai servizi specializzati dell'Ufficio e se il cambiamento è
+direttamente correlato all'attuazione dell'istruzione scolastica speciale. *
+5
+Se le condizioni conformemente al capoverso 4 sono soddisfatte, il Cantone si fa
+carico della tassa scolastica nonché di eventuali costi di trasporto. *
+
+2
+
+421.010
 Art. 7
 Anticipazione e differimento dell'accesso alla scuola dell'infanzia
 1
 Gli enti scolastici possono ammettere alla scuola dell'infanzia anche bambini che
 compiranno il quarto anno d'età entro il 31 dicembre dell'anno civile in corso.
 2
-Dopo aver sentito i titolari dell'autorità parentale, il consiglio scolastico può differi re di un anno la frequenza della scuola dell'infanzia, se una perizia psicoscolastica
+Dopo aver sentito i titolari dell'autorità parentale, il consiglio scolastico può differire di un anno la frequenza della scuola dell'infanzia, se una perizia psicoscolastica
 attesta che secondo lo stato di sviluppo le condizioni per un accesso alla scuola
 dell'infanzia non sono soddisfatte e che un'istruzione scolastica speciale non entra in
 considerazione.
-
-2
-
-421.010
 Art. 8
 Anticipazione e differimento dell'accesso al grado elementare
 1
-Su richiesta, il consiglio scolastico può rilasciare l'autorizzazione per l'accesso anticipato alla scuola, se è data una perizia psicoscolastica e se non esistono dubbi ri guardo a un'ammissione alla scuola.
+Su richiesta, il consiglio scolastico può rilasciare l'autorizzazione per l'accesso anticipato alla scuola, se è data una perizia psicoscolastica e se non esistono dubbi riguardo a un'ammissione alla scuola.
 2
-Dopo aver sentito i detentori dell'autorità parentale, il consiglio scolastico può dif ferire l'inizio dell'obbligo scolastico, se una perizia psicoscolastica attesta che secondo lo stato di sviluppo le condizioni per un accesso alla scuola non sono soddisfatte
+Dopo aver sentito i detentori dell'autorità parentale, il consiglio scolastico può differire l'inizio dell'obbligo scolastico, se una perizia psicoscolastica attesta che secondo lo stato di sviluppo le condizioni per un accesso alla scuola non sono soddisfatte
 e che un'istruzione scolastica speciale non entra in considerazione.
 Art. 9
 Frequenza scolastica postobbligatoria
@@ -129,16 +139,15 @@ la strada è particolarmente lunga o pericolosa;
 b)
 vi è un handicap che pregiudica in misura considerevole la possibilità di per correre la strada senza un mezzo di trasporto.
 
+3
+
+421.010
 2.3. SCUOLE PRIVATE E INSEGNAMENTO PRIVATO
 Art. 12
 Autorizzazione all'insegnamento
 1
 Gli insegnanti di scuole private e quelli che impartiscono insegnamento privato devono soddisfare le stesse condizioni valide per gli insegnanti della scuola popolare
 pubblica.
-
-3
-
-421.010
 Art. 13
 Misure in caso di requisiti insufficienti
 1
@@ -162,17 +171,33 @@ a)
 ai membri della direzione scolastica viene delegata la gestione operativa della
 scuola nei settori della pedagogia e della pedagogia specializzata, del personale, dell'organizzazione, dell'amministrazione e delle finanze e se i rispettivi
 compiti sono stabiliti in un mansionario;
-b)
-i membri della direzione scolastica dispongono di esperienza professionale nel
+b) * i membri della direzione scolastica dispongono di esperienza professionale nel
 settore della pedagogia e di una formazione complementare nel settore della
 direzione di scuole. L'Ufficio decide in merito all'equivalenza di esperienze
-professionali e formazioni extrascolastiche;
+professionali e gestionali nonché di formazioni;
 c)
 il volume d'impiego che un direttore scolastico dedica all'adempimento dei
 suoi compiti è almeno del 20 per cento. Per il calcolo del volume d'impiego
 minimo fanno stato le disposizioni della legislazione cantonale sul personale;
 d)
 sono osservate le direttive del Dipartimento concernenti i contatti con le autorità cantonali.
+
+4
+
+421.010
+2
+
+Qualora con gli sforzi usuali l'ente scolastico non trovi un membro della direzione
+scolastica adeguato in possesso di una formazione complementare conclusa nel settore della direzione scolastica, in caso di assunzione le condizioni minime sono considerate soddisfatte anche se: *
+a)
+il membro della direzione scolastica frequenta un ciclo di formazione nel settore della direzione scolastica riconosciuto dall'Ufficio; e
+b)
+il ciclo di formazione nel settore della direzione scolastica riconosciuto viene
+concluso entro tre anni dal suo inizio.
+3
+I contributi a favore degli enti scolastici che dispongono di una direzione scolastica
+conformemente al capoverso 2 vengono versati a partire dall'inizio del ciclo di formazione. Se il ciclo di formazione non viene concluso entro il termine previsto con formemente al capoverso 2 lettera b, i contributi erogati devono essere restituiti al
+Cantone. *
 Art. 16
 Obblighi delle direzioni scolastiche
 1
@@ -184,9 +209,6 @@ Art. 17
 Direzioni scolastiche comuni
 1
 Per le direzioni scolastiche attive per diversi enti scolastici va stabilita contrattualmente una regolamentazione comune e unitaria dell'orario di lavoro e delle competenze.
-4
-
-421.010
 Art. 18
 Rilevamento di dati statistici
 1
@@ -213,6 +235,9 @@ e)
 Una sezione di scuola secondaria non può di norma contare più di:
 a)
 22 allievi in una sezione monoclasse;
+5
+
+421.010
 b)
 18 allievi in una sezione di due o tre classi.
 4
@@ -248,9 +273,6 @@ Adeguamento delle grandezze minime e massime delle sezioni, eccezioni
 Se in una sezione vengono accolti allievi alloglotti, disabili o in altro modo forte mente bisognosi di sostegno, il numero di allievi massimo ammesso va adeguatamente ridotto. Il Dipartimento emana direttive per l'esecuzione.
 2
 Su richiesta dell'ente scolastico, il Dipartimento può rilasciare un'autorizzazione limitata nel tempo per divergere dal numero minimo o massimo di allievi per sezione.
-5
-
-421.010
 Art. 22
 Eventi scolastici particolari
 1
@@ -260,14 +282,18 @@ Lezioni per mezza giornata nel grado elementare
 1
 Nel grado elementare sono ammesse di regola al massimo quattro lezioni per mezza giornata.
 1bis
-In casi motivati gli enti scolastici possono prevedere un massimo di cinque lezio ni per mezza giornata. *
+In casi motivati gli enti scolastici possono prevedere un massimo di cinque lezioni per mezza giornata. *
 2
 Tra le lezioni va prevista una pausa di almeno cinque minuti.
+
+6
+
+421.010
 Art. 24
 Orario fisso
 1
 Durante l'orario fisso si tengono di principio delle lezioni. Inoltre, nell'orario fisso
-possono essere inserite anche altre offerte con collegamento diretto con l'insegna mento quali aiuto nei compiti, formazione musicale di base o lezioni supplementari
+possono essere inserite anche altre offerte con collegamento diretto con l'insegnamento quali aiuto nei compiti, formazione musicale di base o lezioni supplementari
 di educazione fisica.
 2
 Lo svolgimento delle offerte con collegamento diretto con l'insegnamento può anche essere delegato a privati qualificati.
@@ -294,12 +320,7 @@ Art. 27
 2. Grado secondario I
 1
 La griglia oraria per il grado secondario comprende materie obbligatorie e opzionali. *
-
-6
-
-421.010
 2
-
 La materia religione si svolge sotto la responsabilità delle Chiese riconosciute dallo
 Stato e deve figurare quale materia obbligatoria nei piani delle lezioni. *
 3
@@ -316,8 +337,12 @@ Art. 29
 Materiale didattico
 1
 Il Governo decide in merito all'edizione o alla rielaborazione di materiale didattico.
+7
+
+421.010
 2
-Per il materiale didattico che sarà presumibilmente utilizzato da meno di 500 allie vi possono essere realizzate soluzioni più economiche.
+
+Per il materiale didattico che sarà presumibilmente utilizzato da meno di 500 allievi possono essere realizzate soluzioni più economiche.
 3
 La riedizione senza modifiche di materiale didattico viene decisa dall'Ufficio.
 4
@@ -329,7 +354,7 @@ Art. 30
 Scuole secondarie di valle
 1. Organizzazione
 1
-La scuola secondaria di valle comprende al massimo tre classi basate sulla 6a clas se elementare. La 3a classe può essere gestita secondo le disposizioni della Confede razione per le scuole di maturità.
+La scuola secondaria di valle comprende al massimo tre classi basate sulla 6a classe elementare. La 3a classe può essere gestita secondo le disposizioni della Confederazione per le scuole di maturità.
 Art. 31
 2. Riconoscimento
 1
@@ -345,12 +370,7 @@ scuola secondaria. Le divergenze causate dall'insegnamento delle materie special
 devono essere presentate in un piano e richiedono l'approvazione del Dipartimento.
 2
 L'Ufficio può dispensare dalla frequenza di singole materie del programma didattico ordinario della scuola secondaria allievi iscritti a materie particolari.
-
-7
-
-421.010
 3
-
 Se la 3a classe viene gestita secondo le disposizioni della Confederazione per le
 scuole di maturità, vengono applicati per analogia il programma didattico e la griglia
 oraria della Scuola cantonale.
@@ -366,11 +386,17 @@ medie private;
 b)
 gli allievi devono essere preparati in modo che, alla fine della 3a classe, possano di regola accedere a una scuola media grigionese senza dover ripetere un
 anno scolastico;
+
+8
+
+421.010
 c)
+
 prima di accedere alla 4a classe di una scuola media grigionese, coloro che
 hanno assolto la 3a classe devono frequentare di regola un corso intensivo di
 tedesco da stabilirsi da parte del Dipartimento. Il Cantone si assume i costi del
 corso.
+
 Art. 34
 Classi per ragazzi dotati di particolari talenti
 1
@@ -396,10 +422,6 @@ Ai bambini che non sono di nazionalità svizzera ai quali viene impartito un ins
 lezioni ordinarie.
 2
 Gli enti scolastici mettono gratuitamente a disposizione le aule a questo scopo.
-
-8
-
-421.010
 Art. 37
 Offerte time-out
 1
@@ -412,6 +434,9 @@ La permanenza può superare i tre mesi solo in casi eccezionali motivati.
 Per quanto possibile, vanno trasmessi gli stessi contenuti d'insegnamento della
 classe regolare. Si deve mirare al reintegro nella classe regolare.
 
+9
+
+421.010
 3.5. PROMOZIONE E PASSAGGIO
 Art. 38
 Promozione, principi
@@ -446,16 +471,12 @@ Continuazione dell'anno scolastico in una classe inferiore
 Se il livello richiesto risulta evidentemente troppo elevato per un allievo, il consi glio scolastico, con il consenso dei titolari dell'autorità parentale e dell'insegnante di
 classe, può eccezionalmente decidere nel corso del primo semestre un passaggio alla
 classe inferiore.
-
-9
-
-421.010
 Art. 42
 Salto di una classe
 1
 Sulla base di un rapporto dell'insegnante di classe relativo alle prestazioni e allo
 stato di sviluppo di un allievo, il consiglio scolastico può autorizzare la richiesta dei
-titolari dell'autorità parentale per il salto di una classe. In caso di dubbi o se gli inte ressati non riescono ad accordarsi, si può fare capo al Servizio psicologico scolastico.
+titolari dell'autorità parentale per il salto di una classe. In caso di dubbi o se gli interessati non riescono ad accordarsi, si può fare capo al Servizio psicologico scolastico.
 Art. 43
 Procedura di passaggio
 1
@@ -464,7 +485,9 @@ garantire un'assegnazione degli allievi alla scuola di avviamento pratico o alla
 secondaria in base all'idoneità.
 2
 L'Ufficio emana direttive sulla procedura di passaggio.
+10
 
+421.010
 3.6. PROVVEDIMENTI DI PEDAGOGIA SPECIALIZZATA
 Art. 44
 Offerte di istruzione e di sostegno
@@ -495,11 +518,7 @@ principale dell'insegnamento si svolge nella classe regolare.
 Sono considerate parzialmente integrative le forme di istruzione e di sostegno nelle
 quali singole unità d'insegnamento si svolgono fuori della classe regolare in forma di
 lezioni di gruppo o individuali.
-10
-
-421.010
 3
-
 È considerata separativa ogni forma di istruzione e di sostegno nella quale la parte
 principale delle lezioni si svolge fuori della classe regolare.
 Art. 46
@@ -509,6 +528,10 @@ Allo scopo di garantire i provvedimenti a bassa soglia, in particolare la promoz
 della prevenzione, gli enti scolastici sono tenuti a impiegare in classe, a livello di
 scuola dell'infanzia e di scuola elementare, un pedagogista specializzato per almeno
 due unità d'insegnamento settimanali per sezione.
+
+11
+
+421.010
 Art. 47
 
 Procedura per provvedimenti di pedagogia specializzata
@@ -526,7 +549,7 @@ Art. 48
 L'accertamento da parte dei servizi riconosciuti dal Dipartimento nel settore a bassa
 soglia avviene se:
 a)
-vi sono dubbi o se gli interessati non riescono ad accordarsi circa lo svolgi mento di provvedimenti di pedagogia specializzata;
+vi sono dubbi o se gli interessati non riescono ad accordarsi circa lo svolgimento di provvedimenti di pedagogia specializzata;
 b)
 si deve procedere a un adeguamento degli obiettivi di apprendimento;
 c)
@@ -547,9 +570,6 @@ Mandati di prestazioni
 I mandati di prestazioni a istituzioni per l'istruzione scolastica speciale hanno di
 norma una validità di quattro anni. Essi disciplinano in particolare il tipo, la qualità e
 la quantità dell'offerta, le qualifiche del personale, la verifica delle prestazioni fatturate e i principi per l'indennizzo delle prestazioni.
-11
-
-421.010
 Art. 51
 Allievi dotati di particolari talenti
 1
@@ -560,6 +580,9 @@ Per quanto possibile, ai bambini che frequentano simili offerte deve essere conc
 3
 Possono essere riscossi contributi adeguati dai titolari dell'autorità parentale.
 
+12
+
+421.010
 3.7. ASSICURAZIONE
 Art. 52
 Assicurazione contro gli infortuni
@@ -572,7 +595,7 @@ Invalidità fr. 150 000, 350 per cento cumulativo
 Art. 53
 Assicurazione responsabilità civile
 1
-La somma di garanzia per danni a persone e danni materiali deve ammontare com plessivamente almeno a 5 milioni di franchi per sinistro.
+La somma di garanzia per danni a persone e danni materiali deve ammontare complessivamente almeno a 5 milioni di franchi per sinistro.
 
 4. Allievi
 Art. 54
@@ -589,11 +612,7 @@ Diritto all'insegnamento
 1
 Può essere nominato insegnante chi è in possesso di un certificato di capacità conforme al regolamento sulla formazione emanato dalla Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE).
 2
-In caso di certificati di capacità esteri, va presentata all'Ufficio la verifica dell'equi valenza della CDPE.
-
-12
-
-421.010
+In caso di certificati di capacità esteri, va presentata all'Ufficio la verifica dell'equivalenza della CDPE.
 Art. 56
 Corsi di perfezionamento professionale obbligatori
 1
@@ -603,6 +622,9 @@ Corsi di perfezionamento facoltativi
 1
 I corsi di perfezionamento professionale facoltativi si svolgono fuori dall'orario di
 scuola o di scuola dell'infanzia.
+13
+
+421.010
 Art. 58
 Congedo di perfezionamento
 1
@@ -631,9 +653,6 @@ La risoluzione ordinaria del rapporto di lavoro deve avvenire per la fine dell'a
 scolastico. Essa va comunicata per iscritto all'insegnante, rispettivamente all'ente
 scolastico entro la fine del mese di marzo.
 
-13
-
-421.010
 5.2. STIPENDIO
 Art. 61
 Scatto minimo per anzianità di servizio
@@ -645,6 +664,9 @@ ciascuno all'1 per cento dello stipendio iniziale.
 2
 Gli enti scolastici possono anche stabilire per lo sviluppo degli stipendi una regolamentazione analoga a quella del diritto cantonale sul personale.
 
+14
+
+421.010
 6. Finanziamento delle scuole
 6.1. PRINCIPIO
 Art. 62 *
@@ -655,7 +677,7 @@ Art. 62 *
 Art. 63
 Versamento delle forfetarie per la scuola regolare
 1
-Il Cantone versa agli enti scolastici le forfetarie per la scuola regolare per anno sco lastico con almeno un pagamento in acconto e un pagamento a saldo. È determinante
+Il Cantone versa agli enti scolastici le forfetarie per la scuola regolare per anno scolastico con almeno un pagamento in acconto e un pagamento a saldo. È determinante
 il numero di allievi che gli enti scolastici contano il giorno di riferimento del censi mento degli allievi.
 2
 …*
@@ -676,21 +698,21 @@ Forfetaria supplementare per piccole scuole
 1. Ubicazioni discoste
 1
 L'ubicazione è il luogo nel quale viene impartita la maggior parte delle lezioni settimanali di una sezione.
-14
-
-421.010
 2
-
 Un'ubicazione è considerata discosta se:
 a)
 si trova al di fuori di un insediamento chiuso oppure in zona periferica e se a
-una distanza adeguata non si trova un'altra ubicazione con la stessa lingua sco lastica e lo stesso grado scolastico;
+una distanza adeguata non si trova un'altra ubicazione con la stessa lingua scolastica e lo stesso grado scolastico;
 b)
 oppure se il comprensorio è molto vasto e la maggior parte degli allievi deve
 coprire un lungo tragitto per raggiungere la scuola.
 3
 Il Dipartimento allestisce annualmente un elenco degli enti scolastici con ubicazioni discoste. Per l'allestimento dell'elenco fa stato la situazione a ottobre dell'anno
 precedente.
+
+15
+
+421.010
 Art. 66
 2. Calcolo
 1
@@ -727,12 +749,7 @@ costi per la supplenza.
 2
 I contributi ai costi per le supplenze corrispondono al 28 per cento dello stipendio
 iniziale di un insegnante della categoria corrispondente. *
-
-15
-
-421.010
 3
-
 Gli enti scolastici si assumono le seguenti spese:
 a)
 retribuzione dell'insegnante e del supplente;
@@ -743,6 +760,10 @@ In caso di perfezionamento professionale obbligatorio, il Cantone si assume in a
 5
 Di norma, i corsi di perfezionamento obbligatori si svolgono almeno per metà fuori
 dall'orario scolastico. La durata della supplenza viene fissata dal Dipartimento.
+
+16
+
+421.010
 Art. 70
 2. Condizioni per il versamento dei contributi
 1
@@ -754,7 +775,7 @@ Forfetarie per i trasporti di allievi *
 Il Cantone concede agli enti scolastici contributi forfetari per tragitti casa-scuola
 degli allievi di oltre due chilometri. *
 2
-Il tragitto casa-scuola corrisponde alla distanza tra il luogo di domicilio degli allie vi e la sede scolastica. L'Ufficio stabilisce la distanza computabile tra le località in
+Il tragitto casa-scuola corrisponde alla distanza tra il luogo di domicilio degli allievi e la sede scolastica. L'Ufficio stabilisce la distanza computabile tra le località in
 questione. Fa stato l'elenco delle località dell'Ufficio federale di statistica. La base è
 costituita dalla rilevazione del numero di allievi e dei luoghi di domicilio a settembre. *
 3
@@ -775,10 +796,6 @@ consulenza a insegnati, direzioni scolastiche e autorità scolastiche comunali i
 questioni relative all'insegnamento, alla pianificazione scolastica, al perfezionamento professionale e alla gestione dei conflitti.
 2
 L'Ufficio emana direttive sull'organizzazione, i doveri e i compiti e suddivide il territorio cantonale in circondari d'ispezione, tenendo conto delle regioni linguistiche.
-
-16
-
-421.010
 Art. 73
 Servizio psicologico scolastico, compiti
 1
@@ -793,6 +810,9 @@ prevenzione di problemi scolastici, evolutivi ed educativi.
 4
 L'Ufficio emana direttive sull'organizzazione, i doveri e i compiti del Servizio psicologico scolastico e suddivide il territorio cantonale in regioni di consulenza.
 
+17
+
+421.010
 8. Disposizioni finali
 Art. 74
 Abrogazione del diritto previgente
@@ -831,12 +851,7 @@ del 19 marzo 1991;
 k)
 ordinanza sulla promozione nelle scuole popolari del Cantone dei Grigioni
 (ordinanza sulla promozione) del 15 maggio 2001;
-
-17
-
-421.010
 l)
-
 ordinanza sulla procedura di passaggio alla scuola popolare di grado superiore
 (ordinanza sul passaggio) del 17 giugno 1996;
 m) ordinanza sul sovvenzionamento di edifici e impianti sportivi scolastici (ordinanza sulle costruzioni scolastiche) del 29 giugno 2010;
@@ -856,7 +871,12 @@ dell'infanzia e nelle scuole popolari del Cantone dei Grigioni del 25 giugno
 1996;
 r)
 ordinanza sull'istruzione scolastica speciale del 27 novembre 2007.
+
+18
+
+421.010
 2
+
 Se atti normativi vigenti rimandano a disposizioni che vengono sostituite dalla presente ordinanza, trovano applicazione le corrispondenti disposizioni della presente
 ordinanza.
 Art. 75
@@ -864,7 +884,7 @@ Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° agosto 2013.
 
-18
+19
 
 421.010
 
@@ -894,6 +914,14 @@ Decisione
 11.06.2018
 09.02.2021
 29.06.2021
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+
+20
 
 Entrata in vigore
 01.08.2013
@@ -920,6 +948,12 @@ Entrata in vigore
 01.08.2018
 01.03.2021
 01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Elemento
 atto normativo
@@ -946,6 +980,12 @@ Art. 58 cpv. 1, c)
 Art. 69 cpv. 1, a)
 Art. 63 cpv. 2
 Art. 23 cpv. 1bis
+Art. 6 cpv. 3
+Art. 6 cpv. 4
+Art. 6 cpv. 5
+Art. 15 cpv. 1, b)
+Art. 15 cpv. 2
+Art. 15 cpv. 3
 
 Cambiamento
 prima versione
@@ -972,6 +1012,12 @@ introduzione
 modifica
 abrogazione
 introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2014-037
@@ -997,14 +1043,24 @@ Rimando AGS
 2018-007
 2021-006
 2021-024
-
-19
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
 
 421.010
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 6 cpv. 3
+Art. 6 cpv. 4
+Art. 6 cpv. 5
+Art. 15 cpv. 1, b)
+Art. 15 cpv. 2
+Art. 15 cpv. 3
 Art. 23 cpv. 1bis
 Art. 26 cpv. 1
 Art. 26 cpv. 2
@@ -1029,10 +1085,14 @@ Art. 71 cpv. 1
 Art. 71 cpv. 2
 Art. 71 cpv. 3
 
-20
-
 Decisione
 25.09.2012
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
+21.06.2022
 29.06.2021
 11.06.2018
 11.06.2018
@@ -1059,6 +1119,12 @@ Decisione
 
 Entrata in vigore
 01.08.2013
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2018
 01.08.2018
@@ -1086,6 +1152,12 @@ Entrata in vigore
 Cambiamento
 prima versione
 introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
 modifica
 modifica
 modifica
@@ -1110,6 +1182,12 @@ introduzione
 introduzione
 
 Rimando AGS
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
+2022-025
 2021-024
 2018-007
 2018-007
@@ -1133,3 +1211,5 @@ Rimando AGS
 2015-021
 2015-021
 2015-021
+
+21
