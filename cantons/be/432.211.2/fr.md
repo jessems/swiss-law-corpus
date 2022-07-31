@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214846/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.01.2022)
+du 28.05.2008 (état au 01.08.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -145,8 +145,8 @@ Art. 8
 Coûts de traitements normatifs
 1
 Les coûts de traitements normatifs par heure et par enfant se montent à
-a * 10,55 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 5,28 francs pour les modules d’école à journée continue dont le niveau
+a * 10,59 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 5,30 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 2
 Les coûts de traitements normatifs par heure de prise en charge d’enfants nécessitant des mesures pédagogiques particulières ou un encadrement particulier peuvent atteindre jusqu’à une fois et demi le tarif mentionné à l’alinéa 1,
@@ -302,8 +302,8 @@ en charge. *
 Le tarif maximal pouvant être facturé par heure de prise en charge se monte
 
 à
-a * 12,35 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 6,17 francs pour les modules d’école à journée continue dont le niveau
+a * 12,40 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 6,20 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 3
 Le tarif minimal est facturé jusqu’à un revenu déterminant de 43'000 francs; le
@@ -865,6 +865,10 @@ Décision
 24.11.2021
 24.11.2021
 24.11.2021
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
 23.02.2022
 23.02.2022
 
@@ -882,6 +886,10 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.01.2022
 01.01.2022
 
@@ -903,6 +911,10 @@ Art. 12 al. 4, a
 Art. 12 al. 4, b
 Art. 12 al. 4, c
 Art. 12 al. 5
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 15 al. 2, a
+Art. 15 al. 2, b
 Titre T2
 Art. T2-1
 
@@ -918,6 +930,10 @@ introduit
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 
@@ -933,6 +949,10 @@ introduit
 21-123
 21-123
 21-123
+22-008
+22-008
+22-008
+22-008
 22-015
 22-015
 
@@ -954,6 +974,8 @@ Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
+Art. 8 al. 1, a
+Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
@@ -984,8 +1006,6 @@ Art. 12 al. 4, a
 Art. 12 al. 4, b
 Art. 12 al. 4, c
 Art. 12 al. 5
-Art. 14
-Art. 14 al. 1
 
 28.05.2008
 22.04.2009
@@ -996,6 +1016,7 @@ Art. 14 al. 1
 30.01.2018
 08.02.2019
 03.03.2020
+27.01.2022
 22.04.2009
 18.01.2012
 20.02.2014
@@ -1004,6 +1025,7 @@ Art. 14 al. 1
 30.01.2018
 08.02.2019
 03.03.2020
+27.01.2022
 18.01.2012
 18.01.2012
 29.01.2020
@@ -1026,8 +1048,6 @@ Art. 14 al. 1
 24.11.2021
 24.11.2021
 24.11.2021
-18.01.2012
-03.09.2008
 
 Entrée en vigueur
 01.08.2008
@@ -1039,6 +1059,7 @@ Entrée en vigueur
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2022
 01.08.2009
 01.08.2012
 01.08.2014
@@ -1047,6 +1068,7 @@ Entrée en vigueur
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2022
 01.08.2012
 01.08.2012
 01.03.2020
@@ -1069,8 +1091,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.08.2012
-01.08.2008
 
 Modification
 
@@ -1098,15 +1118,17 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-modifié
-modifié
 modifié
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 introduit
 introduit
@@ -1114,8 +1136,6 @@ modifié
 introduit
 introduit
 introduit
-modifié
-titre modifié
 modifié
 
 08-64
@@ -1127,6 +1147,7 @@ modifié
 18-022
 19-008
 20-042
+22-008
 09-48
 12-20
 14-30
@@ -1135,6 +1156,7 @@ modifié
 18-022
 19-008
 20-042
+22-008
 12-20
 12-20
 20-015
@@ -1157,8 +1179,6 @@ modifié
 21-123
 21-123
 21-123
-12-20
-08-98
 
 13
 
@@ -1168,6 +1188,8 @@ Elément
 
 Décision
 
+Art. 14
+Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 14 al. 1, a
@@ -1207,13 +1229,13 @@ Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
-Art. 15 al. 2, b
-Art. 15 al. 2, b
-Art. 15 al. 2, b
+Art. 15 al. 2, a
 Art. 15 al. 2, b
 Art. 15 al. 2, b
 
 18.01.2012
+03.09.2008
+18.01.2012
 18.01.2012
 20.02.2014
 29.01.2016
@@ -1252,14 +1274,14 @@ Art. 15 al. 2, b
 30.01.2018
 08.02.2019
 03.03.2020
+27.01.2022
 22.04.2009
 20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
 
 Entrée en vigueur
 01.08.2012
+01.08.2008
+01.08.2012
 01.08.2012
 01.08.2014
 01.08.2016
@@ -1298,21 +1320,15 @@ Entrée en vigueur
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2022
 01.08.2009
 01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
 
 Modification
 
 Référence ROB
 
-modifié
-introduit
-modifié
-modifié
-modifié
+titre modifié
 modifié
 modifié
 introduit
@@ -1330,6 +1346,10 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -1354,6 +1374,8 @@ modifié
 modifié
 
 12-20
+08-98
+12-20
 12-20
 14-30
 16-015
@@ -1392,11 +1414,9 @@ modifié
 18-022
 19-008
 20-042
+22-008
 09-48
 14-30
-16-015
-17-016
-18-022
 
 432.211.2
 
@@ -1406,6 +1426,10 @@ Elément
 
 Décision
 
+Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 3
@@ -1421,8 +1445,12 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+29.01.2016
+06.02.2017
+30.01.2018
 08.02.2019
 03.03.2020
+27.01.2022
 20.02.2014
 29.01.2016
 06.02.2017
@@ -1437,8 +1465,12 @@ Annexe 1
 18.01.2012
 
 Entrée en vigueur
+01.08.2016
+01.08.2017
+01.08.2018
 01.08.2019
 01.08.2020
+01.08.2022
 01.08.2014
 01.08.2016
 01.08.2017
@@ -1465,14 +1497,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 Contenu modifié
 
+16-015
+17-016
+18-022
 19-008
 20-042
+22-008
 14-30
 16-015
 17-016
