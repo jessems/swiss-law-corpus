@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "152.221.111.2"
-title: "Direktionsverordnung über die Delegation von Befugnissen der Volkswirtschaftsdirektion"
+title: "Direktionsverordnung über die Delegation von Befugnissen der Wirtschafts-, Energie- und Umweltdirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127450/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22764"
 format: "pdf"
 ---
@@ -14,35 +14,25 @@ format: "pdf"
 152.221.111.2
 
 Direktionsverordnung
-über die Delegation von Befugnissen der Volkswirtschaftsdirektion
-(DelDV VOL)
-vom 26.04.2005 (Stand 01.01.2015)
+über die Delegation von Befugnissen der Wirtschafts-, Energie- und
+Umweltdirektion * (DelDV WEU)
+vom 26.04.2005 (Stand 01.08.2022)
 
 Die Volkswirtschaftsdirektion des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
-2004 (PG1)), Artikel 2 Absatz 3, Artikel 14 Absatz 1 Buchstabe b und Artikel 19
-Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV 2)) und Artikel 153
-Absatz 1 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV3)),
+2004 (PG)1), Artikel 2 Absatz 2 und Artikel 14 Absatz 1 Buchstaben a und b der
+Personalverordnung vom 18. Mai 2005 (PV) 2), Artikel 153 Absatz 1 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen
+(FLV)3), Artikel 21 Absatz 1b und Absatz 2 des Gesetzes vom 20. Juni 1995
+über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)4) sowie die Artikel 5 und 6 der Verordnung vom 18. Oktober 1995
+über die Organisation und die Aufgaben der Wirtschafts-, Energie- und Umweltdirektion (Organisationsverordnung WEU, OrV WEU)5), *
 beschliesst:
 
 1 Gegenstand
 Art. 1
 1
-Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Volkswirtschaftsdirektion an ihr unterstellte Organisationseinheiten.
+Diese Verordnung regelt die Delegation von Führungs- und Weisungsbefugnissen sowie von Personalbefugnissen und Ausgabenbefugnissen
+der Wirtschafts-, Energie- und Umweltdirektion an ihr unterstellte Organisationseinheiten. *
 
-2 Personalbefugnisse
-Art. 2
-
-Ernennungen
-1. Regierungsrat
-1
-Der Regierungsrat ernennt die Inhaberinnen und Inhaber der Direktionskaderstellen gemäss Artikel 12 Absatz 1 der Verordnung vom 18. Oktober 1995 über
-die Organisation und die Aufgaben der Volkswirtschaftsdirektion (Organisationsverordnung VOL; OrV VOL4)).
-Art. 3
-2. Generalsekretariat und Ämter
-1
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher ernennen die übrigen Mitarbeiterinnen und Mitarbeiter
-in ihrem Zuständigkeitsbereich.
 1)
 
 BSG 153.01
@@ -50,6 +40,8 @@ BSG 153.011.1
 3)
 BSG 621.1
 4)
+BSG 152.01
+5)
 BSG 152.221.111
 * Änderungstabellen am Schluss des Erlasses
 05-40
@@ -59,60 +51,176 @@ BSG 152.221.111
 
 2
 
-2
+1a Führungs- und Weisungsbefugnisse *
+Art. 1a *
+Führungs- und Weisungsbefugnisse
+1
+Die Generalsekretärin oder der Generalsekretär kann im Auftrag der Direktorin oder des Direktors den Amtsvorsteherinnen und Amtsvorstehern Weisungen erteilen, namentlich
+a
+b
+c
 
-Für die Ernennung folgender Mitarbeiterinnen und Mitarbeiter muss vorgängig
-die Zustimmung der Volkswirtschaftsdirektorin oder des Volkswirtschaftsdirektors eingeholt werden:
+zur Regelung von Geschäftsabläufen von Direktionsgeschäften,
+zur Sicherstellung der Erfüllung von Aufträgen,
+im Rahmen der Leitung von Projekten und Gremien von strategischer Bedeutung gemäss Artikel 7 Absatz 1 Buchstabe l OrV WEU.
+2
+Sie oder er ist im Rahmen von Artikel 7 Absatz 1 OrV WEU bei der Geschäftsabwicklung insbesondere zuständig für
 a
 
-der Volkswirtschaftsdirektorin oder dem Volkswirtschaftsdirektor direkt Unterstellte,
+die Zuteilung und Terminierung von Geschäften, die der Direktion zugewiesen sind, an das verantwortliche Amt oder das Generalsekretariat,
 b
-Abteilungsvorsteherinnen und Abteilungsvorsteher,
-c
-Schuldirektorinnen und Schuldirektoren.
+die Vorprüfung und Visierung aller Geschäfte, die von der Direktorin oder
+dem Direktor unterzeichnet werden, mit Ausnahme der von der Direktorin
+oder dem Direktor bezeichneten Geschäfte.
 3
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher können schriftlich ihre Stellvertreterinnen und Stellvertreter, Abteilungsvorsteherinnen und Abteilungsvorsteher sowie Schuldirektorinnen und Schuldirektoren für die Ernennung ganz oder teilweise zuständig erklären.
-Art. 4
-Weitere Befugnisse
+Die Amtsvorsteherinnen und Amtsvorsteher sind bei der Geschäftsabwicklung
+in ihrem Zuständigkeitsbereich verantwortlich für die unterschriftsreife Vorbereitung der Regierungs- und Grossratsgeschäfte zuhanden des Generalsekretariats. Sind mehrere Ämter fachlich involviert, erledigt das federführende Amt die
+Differenzbereinigung zwischen den Ämtern und legt dies gegenüber dem Generalsekretariat offen.
+Art. 1b *
+Unterschriftsberechtigung und Stellvertretung
 1
-Sieht das Personalrecht in den Bereichen Personalführung und -administration die Zuständigkeit der Direktion vor, wird sie der Generalsekretärin oder dem
-Generalsekretär sowie den Amtsvorsteherinnen und Amtsvorstehern übertragen.
-2
-
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher können ihre Kompetenzen schriftlich ganz oder teilweise an ihre Stellvertreterinnen und Stellvertreter, Abteilungsvorsteherinnen und
-Abteilungsvorsteher sowie Schuldirektorinnen und Schuldirektoren delegieren.
-
-3 Ausgabenbefugnisse
-Art. 5
-Volkswirtschaftsdirektorin oder Volkswirtschaftsdirektor
-1
-Die Volkswirtschaftsdirektorin oder der Volkswirtschaftsdirektor bewilligt neue
-einmalige Ausgaben von 200 001 bis 500 000 Franken.
-Art. 6
-Generalsekretariat und Ämter
-1
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bewilligen
+Die Direktorin oder der Direktor unterzeichnet
 a
-b
-c
-d
 
-neue einmalige Ausgaben bis 200 000 Franken,
-neue wiederkehrende Ausgaben bis 100 000 Franken,
-gebundene einmalige Ausgaben bis 1 Million Franken,
-gebundene wiederkehrende Ausgaben bis 200 000 Franken.
+die von Gesetzes wegen in ihre oder seine Kompetenz fallenden Geschäfte,
+b
+weitere Geschäfte nach Bedarf.
 2
-…*
+Die Stellvertreterin oder der Stellvertreter der Direktorin oder des Direktors
+gemäss Artikel 8 OrG unterzeichnet die Geschäfte der Direktorin oder des Direktors bei Verhinderung.
+3
+
+Die Direktorin oder der Direktor kann die Generalsekretärin oder den Generalsekretär im Einzelfall oder generell für bestimmte Geschäfte zur Unterzeichnung ermächtigen.
 
 3
 
 152.221.111.2
 
+4
+
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bestimmen die Stellvertretung und die weitere Unterschriftsberechtigung in ihrem Zuständigkeitsbereich in ihrem Organisationsreglement.
+
+2 Personalbefugnisse
+Art. 2
+
+Anstellungsbehörde
+1. Regierungsrat *
+1
+Der Regierungsrat ist Anstellungsbehörde im Sinne der Personalgesetzgebung für die Direktionskaderstellen gemäss Artikel 12 Absatz 1 OrV WEU. *
+Art. 3
+2. Generalsekretariat und Ämter
+1
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher sind Anstellungsbehörde für die Arbeitsverhältnisse in
+ihrem Zuständigkeitsbereich. *
+2
+
+Die Begründung, Änderung und Beendigung der Arbeitsverhältnisse folgender Mitarbeiterinnen und Mitarbeiter bedarf der vorgängigen Zustimmung der
+Direktorin oder des Direktors: *
+a* …
+b * Abteilungsleiterinnen und Abteilungsleiter,
+c * Schuldirektorinnen und Schuldirektoren.
+3
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher können die Abteilungsleiterinnen und Abteilungsleiter
+sowie die Schuldirektorinnen und Schuldirektoren schriftlich ganz oder teilweise für die Begründung und die einvernehmliche Änderung von Arbeitsverhältnissen zuständig erklären. *
+4
+
+Die übrigen personalrechtlichen Befugnisse der Anstellungsbehörde, insbesondere die Beendigung von Arbeitsverhältnissen, stehen ausschliesslich der
+Generalsekretärin oder dem Generalsekretär sowie den Amtsvorsteherinnen
+und Amtsvorstehern zu. *
+Art. 3a *
+Weitere Befugnisse im Personalbereich
+1
+Die Direktorin oder der Direktor ist verantwortlich für die Umsetzung der Personalstrategie des Kantons und die strategische Personalplanung für die gesamte Direktion. Zudem ist sie oder er zuständig für
+a
+
+die Erklärung der Anwendbarkeit anderer Arbeitszeitmodelle,
+
+152.221.111.2
+
+4
+
+b
+
+den Entscheid über eine abweichende Festlegung der Warngrenzen gemäss Jahresarbeitszeitreglement,
+c
+die Bewilligung zur Arbeitsleistung ausserhalb der Schweiz.
+2
+Sie oder er kann bei Bedarf in allen anderen personalpolitischen Bereichen
+direktionsweite Weisungen erlassen, soweit dies die Personalgesetzgebung
+zulässt.
+3
+
+Das Generalsekretariat ist insbesondere zuständig für
+
+a
+b
+c
+
+das Controlling über die Zielerreichung der Personalstrategie,
+die Bewirtschaftung des Stellenplans,
+die Information der Zentralen Personalkoordinationsstelle (ZPS) über zu
+besetzende und neu geschaffene Stellen sowie Stellenaufhebungen.
+4
+Die weiteren Befugnisse des Generalsekretariats im Personalbereich werden
+im Organisationsreglement des Generalsekretariats und in einem Einsatzkonzept näher beschrieben.
+Art. 4
+Personalrechtliche Bewilligungen und Anordnungen *
+1
+Die Generalsekretärin oder der Generalsekretär bzw. die Amtsvorsteherinnen
+und Amtsvorsteher sind unter Beachtung der Weisungen der Direktorin oder
+des Direktors für die Erteilung von personalrechtlichen Bewilligungen zuständig, sofern die Personalgesetzgebung nicht die ausschliessliche Zuständigkeit
+der Direktion vorsieht. *
+2
+
+Sie können ihre Befugnisse in ihrem Organisationsreglement an eine ihnen
+unterstellte Organisationseinheit übertragen. *
+3
+
+Für folgende Befugnisse ist eine Delegation gemäss Absatz 2 ausgeschlossen: *
+a
+
+b
+c
+
+die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen von mehr als zehn Arbeitstagen pro Anlass, mit Ausnahme der
+angeordneten Weiterbildungen für Mitarbeitende der Regionalen Arbeitsvermittlungszentren (RAV),
+die Anordnung von Pikettdienst von mehr als 14 Tagen,
+die Bewilligung von unbezahltem Urlaub von mehr als einem Monat.
+
+3 Ausgabenbefugnisse
+Art. 5
+Direktorin oder Direktor *
+1
+Die Direktorin oder der Direktor bewilligt neue einmalige Ausgaben von
+200'001 bis 500'000 Franken. *
+
+5
+
+152.221.111.2
+
+Art. 6
+Generalsekretariat und Ämter
+1
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bewilligen *
+a*
+b*
+c
+d*
+e*
+
+neue einmalige Ausgaben bis 200'000 Franken,
+neue wiederkehrende Ausgaben bis 100'000 Franken,
+gebundene einmalige Ausgaben bis 1 Million Franken,
+gebundene wiederkehrende Ausgaben bis 200'000 Franken,
+einmalige und wiederkehrende Ausgaben des Amtes für Arbeitslosenversicherung (AVA) über 100'000 Franken im Rahmen der zum Vollzug der
+Bundesgesetzgebung delegierten Kompetenzen.
+2
+…*
 3
 
 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher können ihre Ausgabenbefugnisse schriftlich ganz oder
-teilweise an ihre Stellvertreterinnen und Stellvertreter, Abteilungsvorsteherinnen und Abteilungsvorsteher sowie Schuldirektorinnen und Schuldirektoren
-übertragen.
+teilweise an die Abteilungsleiterinnen und Abteilungsleiter, Bereichsleiterinnen
+und Bereichsleiter sowie Schuldirektorinnen und Schuldirektoren übertragen. *
 4
 
 Die delegierten Ausgabenbefugnisse sind umgehend der Finanzkontrolle zu
@@ -135,50 +243,330 @@ Die Volkswirtschaftsdirektorin: Zölch
 
 152.221.111.2
 
-4
+6
 
 Änderungstabelle - nach Beschluss
 Beschluss
 26.04.2005
 13.02.2015
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
 
 Inkrafttreten
 01.07.2005
 01.01.2015
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Erlass
 Art. 6 Abs. 2
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Titel 1a
+Art. 1a
+Art. 1b
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, b
+Art. 3 Abs. 2, c
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 3a
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
+Art. 6 Abs. 3
 
 Änderung
 Erstfassung
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 BAG-Fundstelle
 05-40
 15-22
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
 
-5
+7
 
 152.221.111.2
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Titel 1a
+Art. 1a
+Art. 1b
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, b
+Art. 3 Abs. 2, c
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 3a
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
 Art. 6 Abs. 2
+Art. 6 Abs. 3
 
 Beschluss
 26.04.2005
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
+05.07.2022
 13.02.2015
+05.07.2022
 
 Inkrafttreten
 01.07.2005
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.01.2015
+01.08.2022
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 
 BAG-Fundstelle
 05-40
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
+22-064
 15-22
+22-064
