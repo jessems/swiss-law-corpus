@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "181.17"
-title: "Verordnung über die religionspädagogischen Angebote"
+title: "Verordnung über die religionspädagogischen Module"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/181.17-075.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/181.17-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22209"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die religionspädagogischen Angebote (rpg-Verordnung)
+Verordnung über die religionspädagogischen Module (rpg-Verordnung)[^1]
 
-(vom 30. Januar 2008)[^1]
+(vom 30. Januar 2008)[^2]
 
 Der Kirchenrat,
 
-gestützt auf Art. 87, 89 und 92a Abs. 3 der Kirchenordnung vom 2. Juli 1967[^2],
+gestützt auf Art. 70–80 der Kirchenordnung vom 17. März 2009 (KO)[^3][^1]
 
 beschliesst:
 
@@ -24,13 +24,13 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Verordnung regelt die religionspädagogischen Angebote der Kirchgemeinden gemäss den Bestimmungen der Kirchenordnung und dem Religionspädagogischen Gesamtkonzept rpg.
+Diese Verordnung regelt die religionspädagogischen Module[^1] der Kirchgemeinden gemäss den Bestimmungen der Kirchenordnung und dem Religionspädagogischen Gesamtkonzept rpg.
 
 ###### § 2 Begriffe
 
 In dieser Verordnung bedeuten:
 
-- 1. Angebote: die religionspädagogischen Angebote der Kirchgemeinden im Rahmen des Religionspädagogischen Gesamtkonzeptes rpg,
+- 1. Module[^1]: die religionspädagogischen Module[^1] der Kirchgemeinden im Rahmen des Religionspädagogischen Gesamtkonzeptes rpg,
 - 2. Gesamtkonzept: das Religionspädagogische Gesamtkonzept rpg,
 - 3. Abteilung: die für die Religionspädagogik zuständige Abteilung der Gesamtkirchlichen Dienste der Landeskirche.
 
@@ -42,133 +42,120 @@ Die Kirchgemeinden führen durch ihr religionspädagogisches Handeln Kinder, Jug
 
 Trägerinnen des religionspädagogischen Handelns sind die Kirchgemeinden.
 
-###### § 5 Mitarbeitende – a. Beschäfti-gungsform
+###### § 5[^4]
 
-<sup>1</sup> Personen, die im Rahmen der Angebote tätig sind, werden aufgrund der Beschlüsse der Kirchgemeinde und der Empfehlungen des Kirchenrates von der Kirchenpflege angestellt oder beauftragt. Vorbehalten bleibt die Abordnung von Pfarrerinnen und Pfarrern durch den Kirchenrat.
+###### § 6[^1] Entschädigung
 
-<sup>2</sup> Mit Freiwilligen werden Einsatzvereinbarungen abgeschlossen.
+Die Entschädigung für eine Jahreslektion umfasst alle Vorbereitungs- und Begleitaufgaben im Zusammenhang mit dem religionspädagogischen Grundauftrag. Weitere Aufgaben werden zusätzlich entschädigt.
 
-###### § 6 b. Entschädigung
+###### § 7[^4]
 
-<sup>1</sup> Die Entschädigung der Angestellten und Beauftragten erfolgt aufgrund der Beschlüsse der Kirchgemeinde und gemäss den Empfehlungen des Kirchenrates.
-
-<sup>2</sup> Sie erfolgt in der Regel auf der Grundlage von Jahreslektionen.
-
-<sup>3</sup> Die Entschädigung für eine Lektion beinhaltet alle Vorbereitungs- und Begleitaufgaben im Zusammenhang mit dem katechetischen Grundauftrag.
-
-###### § 7 c. Versicherung
-
-Die Kirchgemeinden gewährleisten Personen, die in den Angeboten tätig sind, Versicherungsschutz bei Unfall und Haftpflicht.
-
-# II. Teil: Angebote
+# II. Teil: Module[^1]
 
 ## 1. Abschnitt: Im Allgemeinen
 
-###### § 8 Bezeichnung
+###### § 8[^1] Bezeichnung
 
-<sup>1</sup> Die Kirchgemeinden führen verbindliche und freiwillige Angebote.
+<sup>1</sup> Die Kirchgemeinden führen verbindliche und freiwillige religionspädagogische Module.
 
-<sup>2</sup> Sie kennzeichnen die Angebote mit einem Namen. Sie beachten dabei und beim Erscheinungsbild der Angebote die Vorgaben der Abteilung.
+<sup>2</sup> Sie kennzeichnen die Module mit einem Namen. Sie beachten dabei und beim Erscheinungsbild der Module die Vorgaben der Landeskirche.
 
-###### § 9 Dimensionen und Schwerpunkte
+###### § 9[^1] Inhalte
 
-<sup>1</sup> Die Kirchgemeinden gestalten die Angebote so, dass die Dimensionen des Feierns, Lernens, Teilens und Gestaltens in einem ausgewogenen Verhältnis zueinander stehen und miteinander verbunden werden.
-
-<sup>2</sup> In der Vorschulzeit liegt der Schwerpunkt beim Feiern, in der Primarschulzeit beim Lernen, in der Konfirmationszeit beim Teilen und bei jungen Erwachsenen beim Gestalten.
+Die Kirchgemeinden gestalten die Module so, dass die Dimensionen des Feierns, Lernens, Teilens und Gestaltens in einem ausgewogenen Verhältnis zueinander stehen und miteinander verbunden werden.
 
 ###### § 10 Form, Zeit und Ort
 
-<sup>1</sup> Die Kirchgemeinden bestimmen im Rahmen dieser Verordnung die Form sowie die zeitliche und räumliche Gestaltung der Angebote.
+<sup>1</sup> Die Kirchgemeinden bestimmen im Rahmen dieser Verordnung die Form sowie die zeitliche und räumliche Gestaltung der Module[^1].
 
-<sup>2</sup> Innerhalb der Kirchgemeinde koordinieren sie ihre verbindlichen und freiwilligen Angebote.
+<sup>2</sup> Innerhalb der Kirchgemeinde koordinieren sie ihre verbindlichen und freiwilligen Module[^1].
 
-###### § 11 Zusammenarbeit
+###### § 11[^1] Zusammenarbeit
 
-<sup>1</sup> Die Kirchgemeinden gestalten ihre Angebote unter Berücksichtigung der örtlichen und regionalen Verhältnisse.
+<sup>1</sup> Die Kirchgemeinden gestalten ihre Module unter Berücksichtigung der örtlichen und regionalen Verhältnisse.
 
-<sup>2</sup> Sie pflegen die Zusammenarbeit in der Gemeinde und über diese hinaus, insbesondere mit benachbarten Kirchgemeinden, Jugendverbänden und anderen gesellschaftlichen Trägern ähnlicher Zielsetzung.
+<sup>2</sup> Sie pflegen die Zusammenarbeit in der Gemeinde und der Region, insbesondere mit Organisationen der Kinder- und Jugendarbeit.
 
 ###### § 12 Freiwillige
 
-Leiterinnen und Leiter eines Angebotes beziehen nach Möglichkeit Freiwillige ein.
+Leiterinnen und Leiter eines Moduls[^1] beziehen nach Möglichkeit Freiwillige ein.
 
 ###### § 13 Gemeindekonzept rpg
 
 <sup>1</sup> Die Kirchgemeinden erlassen im Rahmen der Kirchenordnung, des Gesamtkonzeptes und dieser Verordnung ein Gemeindekonzept rpg.
 
-<sup>2</sup> Das Gemeindekonzept rpg hält insbesondere fest
+<sup>2</sup> Das Gemeindekonzept rpg hält insbesondere fest[^1]
 
-- a. bei den verbindlichen Angeboten die Form sowie die zeitliche und räumliche Gestaltung, den Zeitplan der Einführung und die Handhabung der Verbindlichkeit am Ort,
-- b. bei den freiwilligen Angeboten die inhaltliche Gestaltung und die Schwerpunkte,
+- a. bei den verbindlichen Modulen die Form, die zeitliche und räumliche Gestaltung sowie die Handhabung der Verbindlichkeit am Ort,
+- b. bei den freiwilligen Modulen die inhaltliche Gestaltung und die Schwerpunkte,
 - c. den längerfristigen Bedarf an personellen, sachlichen und finanziellen Mitteln.
 
-## 2. Abschnitt: Verbindliche Angebote
+## 2. Abschnitt: Verbindliche Module[^1]
 
 ### A. Im Allgemeinen
 
 ###### § 14 Gliederung
 
-<sup>1</sup> Das Gesamtkonzept umfasst bis zur Konfirmation fünf verbindliche Angebote. Diese erfolgen in der zweiten, dritten und vierten sowie von der fünften bis siebten Klasse und als Konfirmationsunterricht.
+<sup>1</sup> Das Gesamtkonzept umfasst bis zur Konfirmation fünf verbindliche Module[^1]. Diese erfolgen in der zweiten, dritten und vierten sowie von der fünften bis siebten Klasse und als Konfirmationsunterricht.
 
 <sup>2</sup> Der Konfirmationsunterricht kommt in der Regel im letzten obligatorischen Schuljahr zum Abschluss.
 
-###### § 15 Gestaltung – a. Inhalt und Form
+###### § 15[^1] Gestaltung – a. Inhalt und Form
 
-<sup>1</sup> Grundlage für die inhaltliche Gestaltung der verbindlichen Angebote bilden die durch die Kirchenordnung, das Gesamtkonzept und diese Verordnung vorgegebenen Themen sowie die Arbeitshilfen der Abteilung.
+<sup>1</sup> Grundlage für die inhaltliche Gestaltung der verbindlichen Module bilden die durch die Kirchenordnung, das Gesamtkonzept und diese Verordnung vorgegebenen Themen sowie die Arbeitshilfen der Abteilung.
 
-<sup>2</sup> Die Kirchgemeinden gestalten die verbindlichen Angebote als ein Ganzes. Sie achten auf eine Vielfalt der Formen und Methoden.
+<sup>2</sup> Die Kirchgemeinden gestalten die verbindlichen Module als ein Ganzes und gewährleisten die Übergänge zwischen diesen. Sie achten auf eine Vielfalt der Formen und Methoden.
 
-###### § 16 b. Umfang
+###### § 16[^1] b. Umfang
 
-<sup>1</sup> Die verbindlichen Angebote umfassen insgesamt mindestens 192 Stunden, davon je mindestens 30 Stunden oder 40 Lektionen zu 45 Minuten in der zweiten, dritten und vierten sowie von der fünften bis siebten Klasse. Der Konfirmationsunterricht zählt mindestens 72 Stunden oder 96 Lektionen zu 45 Minuten.
+<sup>1</sup> Die verbindlichen Module umfassen insgesamt mindestens 192 Stunden, in der Regel aufgeteilt in 30 Stunden oder 40 Lektionen zu 45 Minuten in der zweiten, dritten und vierten sowie von der fünften bis siebten Klasse. Der Konfirmationsunterricht zählt mindestens 72 Stunden oder 96 Lektionen zu 45 Minuten.
 
-<sup>2</sup> Ein Halbtag zählt höchstens drei Stunden, ein ganzer Tag höchstens fünf Stunden, eine Lagerwoche von mindestens fünf Tagen höchstens 20 Stunden.
+<sup>2</sup> Ein Halbtag zählt höchstens drei Stunden, ein ganzer Tag höchsten fünf Stunden. Dies gilt auch für Lager.
 
-###### § 17 c. Gruppengrösse
+###### § 17[^1] c. Gruppengrösse
 
-Eine Gruppe zählt in den verbindlichen Angeboten in der Regel
+Eine Gruppe zählt in den verbindlichen Modulen mindestens fünf und höchstens 14 Kinder. Abweichungen regelt die Kirchenpflege.
 
-- a. in der zweiten und dritten Klasse bis 15 Kinder,
-- b. in der vierten und in der fünften bis siebten Klasse sowie im Konfirmationsunterricht bis 20 Kinder oder Jugendliche.
+###### § 18[^1] Zulassung
 
-###### § 18 Zulassung
-
-Voraussetzung für die Zulassung zu einem verbindlichen Angebot bildet der Besuch der vorangehenden verbindlichen Angebote sowie des schulischen Religionsunterrichts.
+Voraussetzung für die Zulassung zu einem verbindlichen Modul bildet der Besuch der vorangehenden verbindlichen Module. Ausnahmen bewilligt die Kirchenpflege.
 
 ###### § 19 Präsenzkontrolle
 
-Die Kirchgemeinden verfügen über eine Präsenzkontrolle betreffend den Besuch der verbindlichen Angebote.
+Die Kirchgemeinden verfügen über eine Präsenzkontrolle betreffend den Besuch der verbindlichen Module[^1].
 
 ###### § 20 Bestätigung
 
-Nach Abschluss eines verbindlichen Angebotes erhalten die Kinder und Jugendlichen eine Bestätigung.
+Nach Abschluss eines verbindlichen Moduls[^1] erhalten die Kinder und Jugendlichen eine Bestätigung.
 
 ###### § 21 Arbeitshilfen
 
-Die Kirchgemeinden stellen die Arbeitshilfen für die verbindlichen Angebote unentgeltlich zur Verfügung.
+Die Kirchgemeinden stellen die Arbeitshilfen für die verbindlichen Module[^1] unentgeltlich zur Verfügung.
 
-### B. Angebote von der zweiten bis siebten Klasse
+### B. Module[^1] von der zweiten bis siebten Klasse
 
-###### § 22 Leitung
+###### § 22[^1] Leitung
 
-Die verbindlichen Angebote in der zweiten bis siebten Klasse werden von Personen mit katechetischer Lehrbefähigung oder mit einer von der Landeskirche als gleichwertig anerkannten Qualifikation geleitet.
+<sup>1</sup> Die verbindlichen Module in der zweiten bis siebten Klasse werden von Personen mit katechetischer Lehrbefähigung oder einer von der Landeskirche als gleichwertig anerkannten Qualifikation geleitet.
+
+<sup>2</sup> Personen, welche die Voraussetzung gemäss Abs. 1 nicht erfüllen, dürfen ausnahmsweise die verbindlichen Module in der zweiten bis siebten Klasse leiten, sofern sie durch eine von der Kirchenpflege bestimmte Fachperson begleitet werden.
 
 ###### § 23 Themen
 
-Themen der verbindlichen Angebote von der zweiten bis siebten Klasse sind:
+Themen der verbindlichen Module von der zweiten bis siebten Klasse sind:[^1]
 
 - a. zweite Klasse: Kirche als Gemeinschaft und Kirche als Haus – Advent, Weihnachten und Kindheit Jesu – Wandergeschichten des Alten Testaments – Schöpfung,
 - b. dritte Klasse: Taufe und Abendmahl – Gebet – Pfingsten – Goldene Regel,
 - c. vierte Klasse: Bibel – Urgeschichten – David – Jesus und die Kirche,
-- d. fünfte bis siebte Klasse: Paulus – Lebensbilder von Christinnen und Christen – Orte der Kirchengeschichte – Einblick in andere Lebenswelten – weltweite Solidarität.
+- d. fünfte bis siebte Klasse: Jeremia – Paulus – Zürcher Reformation – Weltweite Kirche – Lebenswelten – Lebensbilder.
 
 ### C. Konfirmationsunterricht und Konfirmation
 
-###### § 24 Konfirmationsunterricht
+###### § 24[^1] Konfirmationsarbeit
 
-<sup>1</sup> Pfarrerinnen und Pfarrer leiten den Konfirmationsunterricht und verantworten dessen Gestaltung.
+<sup>1</sup> Pfarrerinnen und Pfarrer verantworten die Konfirmationsarbeit.
 
-<sup>2</sup> Sie regen die Jugendlichen zur Auseinandersetzung mit den Themen Schöpfung, Versöhnung und Befreiung an. Sie eröffnen ihnen Raum, den eigenen Glauben auszudrücken und Kirche zu gestalten. Sie begleiten die Jugendlichen auf dem Weg zur religiösen Mündigkeit.
+<sup>2</sup> Die Konfirmationsarbeit regt die Jugendlichen zur Auseinandersetzung mit den Themen Schöpfung, Versöhnung und Befreiung an. Sie eröffnet ihnen Raum, den eigenen Glauben auszudrücken und Kirche zu gestalten. Sie begleitet die Jugendlichen auf dem Weg zur religiösen Mündigkeit.
 
 ###### § 25 Konfirmation – a. Bedeutung
 
@@ -182,51 +169,54 @@ Zur Konfirmation zugelassen ist, wer den Konfirmationsunterricht besucht hat und
 
 Die Konfirmation findet in der Regel an einem Sonntag nach Pfingsten statt.
 
-## 3. Abschnitt: Freiwillige Angebote
+## 3. Abschnitt: Freiwillige Module[^1]
 
 ###### § 28 Grundsatz und Umfang
 
-<sup>1</sup> Die Kirchgemeinden entscheiden im Rahmen der Kirchenordnung, des Gesamtkonzeptes, dieser Verordnung und des Gemeindekonzeptes rpg, welche freiwilligen Angebote sie anbieten.
+<sup>1</sup> Die Kirchgemeinden entscheiden im Rahmen der Kirchenordnung, des Gesamtkonzeptes, dieser Verordnung und des Gemeindekonzeptes rpg, welche freiwilligen Module[^1] sie anbieten.
 
-<sup>2</sup> Sie legen Schwerpunkte, Inhalte und Umfang der freiwilligen Angebote fest.
+<sup>2</sup> Sie legen Schwerpunkte, Inhalte und Umfang der freiwilligen Module[^1] fest.
 
-###### § 29 Ausrichtung und Schwerpunkte
+###### § 29[^1] Ausrichtung und Schwerpunkte
 
-Die freiwilligen Angebote umfassen
+Die freiwilligen Module umfassen
 
-- a. in der Vorschulzeit: Gottesdienste mit Klein und Gross, Projekte zur Entlastung der Familien, Elternbildung, einen an der Taufe orientierten Gemeindeaufbau sowie als Schwerpunkte Familienkirche oder Musik,
-- b. in der Volksschulzeit: offene Kinder- und Jugendarbeit, Förderung der Beziehungsfähigkeit von Heranwachsenden, Möglichkeiten für Kinder und Jugendliche, in der Kirchgemeinde mitzuwirken und eigenen Raum zu gestalten, sowie als Schwerpunkt gemeinsame Wochenenden und Lager,
-- c. nach der Konfirmation: Gelegenheiten für junge Erwachsene, sich am spirituellen und solidarischen Leben der Gemeinde zu beteiligen und in diesem Rahmen eigene Projekte zu realisieren, sowie als Schwerpunkt die Übernahme von Leitungsverantwortung durch junge Erwachsene für Jüngere.
+- a. in der Vorschulzeit: gottesdienstliche Feiern, niederschwellige Familienanlässe für Begegnung und Austausch, intergenerationelle Anlässe sowie als Schwerpunkt erste Begegnungen mit verschiedenen Ausdrucksformen des Glaubens,
+- b. während der obligatorischen Schulzeit: Möglichkeiten für Kinder und Jugendliche, in der Kirchgemeinde mitzuwirken und eigenen Raum zu gestalten, Förderung der Beziehungsfähigkeit sowie als Schwerpunkt gemeinsame Aktivitäten,
+- c. nach der Konfirmation: Partizipationsmöglichkeiten auf allen Ebenen des Gemeindelebens, Handlungsraum für eigene Projekte sowie als Schwerpunkt Leitungsverantwortung für Jüngere.
 
-###### § 30 Begleitung
+###### § 30[^1] Begleitung
 
-<sup>1</sup> Mit der Leitung eines freiwilligen Angebotes können Personen betraut werden, die über die erforderlichen Fähigkeiten verfügen.
+<sup>1</sup> Personen, die freiwillige Module leiten, weisen sich über die erforderlichen Fähigkeiten aus.
 
-<sup>2</sup> Für Leiterinnen und Leiter eines freiwilligen Angebotes, die nicht Angestellte der Kirchgemeinde oder der Landeskirche sind, bezeichnet die Kirchenpflege ein Mitglied des Gemeindekonvents als Begleitperson. Diese unterstützt und fördert die Leiterinnen und Leiter in fachlicher Hinsicht.
+<sup>2</sup> Die Kirchenpflege bezeichnet ein Mitglied des Gemeindekonvents als Begleitperson. Diese unterstützt und fördert die Leiterinnen und Leiter der freiwilligen Module in ihren Aufgaben.
 
 # III. Teil: Zuständigkeiten
 
 ## 1. Abschnitt: Die Kirchenpflege
 
-###### § 31 Zuständigkeit
+###### § 31[^1] Zuständigkeit
 
-Die Kirchenpflege verantwortet die Umsetzung des Gesamtkonzeptes und die Angebote der Kirchgemeinde.
+Die Kirchenpflege verantwortet die Umsetzung des Gesamtkonzeptes.
 
 ###### § 32 Aufgaben
 
-Der Kirchenpflege kommen im Rahmen dieser Verordnung und des Gesamtkonzeptes namentlich folgende Aufgaben zu:
+Der Kirchenpflege kommen im Rahmen dieser Verordnung und des Gesamtkonzeptes namentlich folgende Aufgaben zu[^1]
 
-- a. Erlass eines Gemeindekonzeptes rpg gemäss § 13 dieser Verordnung,
+- a. Erlass eines Gemeindekonzeptes rpg gemäss § 13,
 - b. Bereitstellung der personellen, sachlichen und finanziellen Mittel unter Vorbehalt der Zuständigkeit der Stimmberechtigten,
-- c. Anstellungen und Beauftragungen sowie der Abschluss von Einsatzvereinbarungen mit Freiwilligen,
-- d. Förderung der Aus- und Weiterbildung von Angestellten, Beauftragten und Freiwilligen,
-- e. Genehmigung des Jahresprogrammes der Angebote,
-- f. Aufsicht über die Angebote der Kirchgemeinde, über deren periodische Evaluation und über die etappenweise Umsetzung des Gesamtkonzeptes im Rahmen des Gemeindekonzeptes rpg,
-- g. Einsetzung der rpg-Kommission gemäss § 34 dieser Verordnung, Ernennung ihrer Mitglieder und Bestimmung ihrer Aufgaben.
+- c. Förderung der Aus- und Weiterbildung der in der Religionspädagogik tätigen Personen,
+- d. Genehmigung des Jahresprogrammes,
+- e. Aufsicht über die Umsetzung des Gemeindekonzeptes rpg und über die regelmässige Evaluation der Module der Kirchgemeinde,
+- f. Einsetzung der rpg-Kommission gemäss § 34, Ernennung ihrer Mitglieder und Bestimmung der Aufgaben.
 
-###### § 33 Ressortverantwortung
+###### § 33[^1] Ressortverantwortung
 
-Die Kirchenpflege bezeichnet aus ihrer Mitte ein für die Religionspädagogik zuständiges Mitglied. Dieses koordiniert die Aufgaben der Kirchenpflege im Bereich Religionspädagogik und ist Ansprechperson für die in diesem Bereich tätigen Personen.
+Die Kirchenpflege bezeichnet aus ihrer Mitte ein für die Religionspädagogik zuständiges Mitglied. Diesem kommen insbesondere folgende Aufgaben zu:
+
+- a. Koordination der Aufgaben gemäss § 32,
+- b. Führung der im Bereich der Religionspädagogik tätigen Personen,
+- c. Unterstützung der Leiterinnen und Leiter von Modulen bei Gesprächen mit Sorgeberechtigten.
 
 ## 2. Abschnitt: rpg-Kommission
 
@@ -240,119 +230,102 @@ Die Kirchenpflege bezeichnet aus ihrer Mitte ein für die Religionspädagogik zu
 
 <sup>1</sup> Die rpg-Kommission übernimmt im Rahmen des Gesamtkonzeptes und des Gemeindekonzeptes rpg Aufgaben, welche die Kirchenpflege ihr überträgt.
 
-<sup>2</sup> Sie ist namentlich zuständig für
+<sup>2</sup> Sie ist namentlich zuständig für[^1]
 
-- a. die Gewährleistung einer einheitlichen Handhabung der Verbindlichkeit von Angeboten durch die Leiterinnen und Leiter,
-- b. die Bearbeitung von Fragestellungen, welche die Erfüllung der Verbindlichkeit, die Zulassung zu einem verbindlichen Angebot sowie Massnahmen gemäss §§ 45–47 dieser Verordnung betreffen,
-- c. die Planung, Konzipierung und Koordination des Aufbaus der Angebote in der Kirchgemeinde,
-- d. die Organisation der Erfassung von Kindern und Jugendlichen zwecks Einladung zu den verbindlichen Angeboten.
+- a. die Gewährleistung einer einheitlichen Handhabung der Verbindlichkeit von Modulen durch die Leiterinnen und Leiter,
+- b. die Bearbeitung von Fragestellungen, welche die Erfüllung der Verbindlichkeit, die Zulassung zu einem verbindlichen Modul sowie Massnahmen gemäss §§ 45–47 betreffen,
+- c. die Planung, Konzipierung und Koordination des Aufbaus der Module[^1] in der Kirchgemeinde.
 
 ## 3. Abschnitt: Leiterinnen und Leiter
 
-###### § 36 Leitungspersonen und Aufgaben
+###### § 36[^1] Leitungspersonen und Aufgaben
 
-<sup>1</sup> Leiterinnen und Leiter der verbindlichen und freiwilligen Angebote sind Katechetinnen und Katecheten, Pfarrerinnen und Pfarrer, Sozial-Diakoninnen und Sozial-Diakone sowie Beauftragte oder Freiwillige, denen gemäss § 30 dieser Verordnung eine Begleitperson zugewiesen ist.
+<sup>1</sup> Leiterinnen und Leiter der Module sind Katechetinnen und Katecheten, Pfarrerinnen und Pfarrer, Sozialdiakoninnen und Sozialdiakone sowie Freiwillige.
 
-<sup>2</sup> Den Leiterinnen und Leitern eines Angebotes kommen insbesondere folgende Aufgaben zu:
+<sup>2</sup> Den Leiterinnen und Leitern von Modulen kommen insbesondere folgende Aufgaben zu:
 
-- a. Planung, Ausgestaltung und Durchführung ihres Angebotes in Absprache mit der Kirchenpflege,
-- b. Anleitung und Begleitung der weiteren im Angebot tätigen Personen,
+- a. Planung, Ausgestaltung und Durchführung ihres Moduls in Absprache mit der Kirchenpflege,
+- b. Anleitung und Begleitung der weiteren im Modul tätigen Personen,
 - c. Information der Eltern sowie Einladung der Kinder und Jugendlichen,
-- d. Koordination des Übergangs von einem Angebot in das nachfolgende,
-- e. Führung einer Präsenzkontrolle und schriftliche Bestätigung des Besuchs eines verbindlichen Angebotes.
+- d. Koordination des Übergangs von einem Modul in das nachfolgende,
+- e. Führung einer Präsenzkontrolle und schriftliche Bestätigung des Besuchs eines verbindlichen Moduls.
+
+<sup>3</sup> Die Aufgaben der Freiwilligen werden in einer Einsatzvereinbarung geregelt.
 
 ## 4. Abschnitt: Abteilung
 
 ###### § 37 Aufgaben
 
-Die Abteilung unterstützt die Kirchgemeinden namentlich durch:
+Die Abteilung unterstützt die Kirchgemeinden namentlich durch:[^1]
 
-- a. Aus- und Weiterbildung von Katechetinnen und Katecheten,
+- a. Aus- und Weiterbildungen im Bereich der Religionspädagogik,
 - b. Arbeitshilfen,
-- c. Beratung bei der Integration von Kindern und Jugendlichen mit einer Behinderung in die Angebote in Zusammenarbeit mit dem Pfarramt für Menschen mit cerebraler und geistiger Behinderung,
-- d. Coaching im Praxisjahr und Intervisionsmöglichkeiten,
+- c. Beratung bei der Integration und Inklusion von Kindern und Jugendlichen mit einer Behinderung in die Module in Zusammenarbeit mit der dafür zuständigen Abteilung der Gesamtkirchlichen Dienste,
+- d. Coachings und Intervisionen,
 - e. Entwicklungs- und Konfliktberatung,
 - f. Richtlinien, Wegleitungen und Empfehlungen.
 
 # IV. Teil: Aus- und Weiterbildung von Katechetinnen und Katecheten
 
-###### § 38 Umfang
+###### § 38[^4]
 
-Die Ausbildung zur Katechetin oder zum Katecheten umfasst zwei Grundkurse, je einen Aufbaukurs für die Unterstufe und die Mittelstufe sowie ein Praxisjahr.
+###### § 39[^1] Zulassung
 
-###### § 39 Zulassung
-
-<sup>1</sup> Die Zulassung zu den Ausbildungskursen für Katechetinnen und Katecheten setzt voraus:
+<sup>1</sup> Die Zulassung zur religionspädagogischen Ausbildung setzt voraus:
 
 - a. eine abgeschlossene Berufsausbildung,
-- b. das Interesse an der Mitwirkung in den Angeboten der Kirchgemeinde,
-- c. die Zusicherung einer Kirchenpflege, während des Praxisjahres ein verbindliches Angebot in der Kirchgemeinde leiten zu können.
+- b. landeskirchliche Orientierung,
+- c. Anstellung bei einer Kirchgemeinde für mindestens ein verbindliches Modul.
 
-<sup>2</sup> Bewerberinnen und Bewerber, die bereits über Kompetenzen und Qualifikationen verfügen, die in der Ausbildung vermittelt werden, führen mit den Ausbildungsverantwortlichen ein Gespräch darüber, welche Module zu besuchen sind.
+<sup>2</sup> Bewerberinnen und Bewerber, die bereits über Kompetenzen und Qualifikationen verfügen, die in der Ausbildung vermittelt werden, können insoweit von der Ausbildung dispensiert werden.
 
-###### § 40 Abschluss
+###### § 40[^1] Abschluss
 
-<sup>1</sup> Der Besuch der Grundkurse wird mit einem Ausweis bestätigt.
+Die bestandene Ausbildung führt zur Lehrbefähigung für die entsprechenden Schulstufen mit dem Diplom Unterstufe, Mittelstufe oder Primarstufe.
 
-<sup>2</sup> Die Aufbaukurse für die Unter- und Mittelstufe schliessen mit der provisorischen Stufen-Lehrbefähigung ab. Die definitive Stufen-Lehrbefähigung erhalten Personen, die das Praxisjahr erfolgreich absolviert und die Stufenprüfung bestanden haben. Sie erhalten den Ausweis «Unterstufen-Katechetin», «Unterstufen-Katechet» oder «Mittelstufen-Katechetin», «Mittelstufen-Katechet».
+###### § 41[^5]
 
-<sup>3</sup> Katechetinnen und Katecheten, welche die Stufenprüfung für die Unterstufe und für die Mittelstufe bestanden haben, erhalten den Ausweis «Primarstufen-Katechetin» oder «Primarstufen-Katechet».
-
-###### § 41[^3]
-
-###### § 42 Ausbildungskommission
-
-<sup>1</sup> Die Ausbildungskommission für Katechetinnen und Katecheten setzt sich zusammen aus einem Mitglied des Kirchenrates, der Leiterin oder dem Leiter der Abteilung sowie je einer Person aus den Reihen der für die Ausbildung Verantwortlichen und der Praxiscoaches.
-
-<sup>2</sup> Die Ausbildungskommission ist zuständig für
-
-- a. die Herausgabe von Richtlinien zur Ausbildung, zur Dispensation vom Besuch von Modulen sowie zu Beurteilungen und Prüfungen,
-- b. die Aufsicht über die Bestätigung der Kursbesuche, die Abnahme der Stufenprüfungen und das Coaching während des Praxisjahres,
-- c. die Erteilung der provisorischen und der definitiven Lehrbefähigung.
+###### § 42[^4]
 
 # V. Teil: Visitation
 
-###### § 43 Zuständigkeit
+###### § 43[^1] Zuständigkeit
 
-<sup>1</sup> Das zuständige Mitglied der Kirchenpflege besucht innerhalb von zwei Jahren alle Personen, die ein Angebot leiten.
+<sup>1</sup> Das zuständige Mitglied der Kirchenpflege besucht innerhalb von zwei Jahren alle Personen, die ein Modul leiten.
 
-<sup>2</sup> Die Bezirkskirchenpflege visitiert die Angebote der Kirchgemeinde nach Massgabe der Visitationsverordnung[^4].
+<sup>2</sup> Die Bezirkskirchenpflege visitiert die Module der Kirchgemeinde nach Massgabe der Verordnung über die Aufsicht und Visitation in den Kirchgemeinden.
 
 ###### § 44 Massnahmen
 
-<sup>1</sup> Vernachlässigen Leiterinnen oder Leiter eines Angebotes ihre Aufgaben, führt die Kirchenpflege mit ihnen das Gespräch.
+<sup>1</sup> Vernachlässigen Leiterinnen oder Leiter eines Moduls[^1] ihre Aufgaben, führt die Kirchenpflege mit ihnen das Gespräch.
 
 <sup>2</sup> Bleibt das Gespräch ohne Erfolg, so ergreift die Kirchenpflege die erforderlichen Massnahmen. Liegen diese ausserhalb ihrer Zuständigkeit, gelangt sie an die Bezirkskirchenpflege.
 
 # VI. Teil: Handhabung der Verbindlichkeit
 
-###### § 45 Gespräch
+###### § 45[^1] Gespräch
 
-<sup>1</sup> Sind die Voraussetzungen für die Zulassung zu einem verbindlichen Angebot nicht erfüllt, werden vereinbarte Kompensationen nicht wahrgenommen oder stören Kinder und Jugendliche die Angebote wiederholt, so führt die Leiterin oder der Leiter des Angebotes mit den Kindern und Jugendlichen sowie mit den Eltern das Gespräch.
+<sup>1</sup> Sind die Voraussetzungen für die Zulassung zu einem verbindlichen Modul nicht erfüllt, werden vereinbarte Kompensationen nicht wahrgenommen oder stören Kinder und Jugendliche die Module wiederholt, führt die Leiterin oder der Leiter des Moduls mit den Kindern und Jugendlichen sowie den Sorgeberechtigten das Gespräch.
 
-<sup>2</sup> Führt das Gespräch zu keiner Lösung, so orientiert die Leiterin oder der Leiter des Angebotes das zuständige Mitglied der Kirchenpflege. Dieses unterbreitet die Angelegenheit der rpg-Kommission zuhanden der Kirchenpflege.
+<sup>2</sup> Führt das Gespräch zu keiner Lösung, informiert die Leiterin oder der Leiter des Moduls das zuständige Mitglied der Kirchenpflege. Dieses unterbreitet die Angelegenheit der rpg-Kommission zuhanden der Kirchenpflege.
 
-###### § 46 Ermahnung
+###### § 46[^1] Ermahnung
 
-<sup>1</sup> Spricht die Kirchenpflege eine Ermahnung aus, so stellt sie gleichzeitig weitere Massnahmen in Aussicht, namentlich die befristete oder endgültige Wegweisung aus dem Angebot, die Versetzung oder die Rückstellung um ein Jahr.
+<sup>1</sup> Die Kirchenpflege kann nach Anhörung der Kinder und Jugendlichen sowie der Sorgeberechtigten eine Ermahnung aussprechen.
 
-<sup>2</sup> Die Ermahnung ist nach Anhörung der Kinder und Jugendlichen sowie der Eltern mündlich auszusprechen und schriftlich zu bestätigen.
+<sup>2</sup> Spricht die Kirchenpflege eine Ermahnung aus, stellt sie weitere Massnahmen in Aussicht, namentlich die befristete Wegweisung, die Versetzung oder die Rückstellung um ein Jahr.
+
+<sup>3</sup> Die Ermahnung ist mündlich auszusprechen und schriftlich zu bestätigen.
 
 ###### § 47 Massnahmen
 
-<sup>1</sup> Bleibt die Ermahnung erfolglos, so trifft die Kirchenpflege nach Anhörung der Kinder und Jugendlichen sowie der Eltern die in Aussicht gestellten Massnahmen.
+<sup>1</sup> Bleibt die Ermahnung erfolglos, trifft die Kirchenpflege nach erneuter Anhörung der Kinder und Jugendlichen sowie der Sorgeberechtigten die in Aussicht gestellten Massnahmen.[^1]
 
 <sup>2</sup> Der Beschluss ist zu begründen, mit einer Rechtsmittelbelehrung zu versehen, schriftlich zu eröffnen und in Kopie der Bezirkskirchenpflege zuzustellen.
 
 # VII. Teil: Schlussbestimmungen
 
-###### § 48 Einführung der verbindlichen Angebote
-
-Die Kirchgemeinden führen die verbindlichen Angebote schrittweise ein
-
-- a. für die vierte Klasse bis spätestens zu Beginn des Schuljahres 2008/ 2009,
-- b. für die zweite Klasse bis spätestens zu Beginn des Schuljahres 2012/ 2013,
-- c. für die fünfte bis siebte Klasse bis spätestens zu Beginn des Schuljahres 2015/2016.
+###### § 48[^4]
 
 ###### § 49 Inkrafttreten
 
@@ -360,7 +333,9 @@ Die Kirchgemeinden führen die verbindlichen Angebote schrittweise ein
 
 <sup>2</sup> Diese Verordnung tritt am 1. Mai 2008 in Kraft.
 
-[^1]: OS 63, 169.
-[^2]: Heute: Kirchenordnung vom 17. März 2009 (LS 181.10).
-[^3]: Aufgehoben durch Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011 (OS 66, 680; ABl 2011, 2129). In Kraft seit 1. Januar 2012.
-[^4]: LS 181.43.
+[^1]: Fassung gemäss B vom 16. März 2022 (OS 77, 263; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^2]: OS 63, 169.
+[^3]: Heute: Kirchenordnung vom 17. März 2009 (LS 181.10).
+[^4]: Aufgehoben durch B vom 16. März 2022 (OS 77, 263; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^5]: Aufgehoben durch Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011 (OS 66, 680; ABl 2011, 2129). In Kraft seit 1. Januar 2012.
+[^6]: LS 181.43.
