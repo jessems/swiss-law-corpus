@@ -1,690 +1,691 @@
 ---
 jurisdiction: "VS"
 number: "414.300"
-title: "Studienreglement für die HF-Studiengänge (Höhere Fachschule) für Soziales Wallis"
+title: "Studienreglement über die Studiengänge Höhere Fachschule (HF) Kindheitspädagogik und Arbeitsagogische Leitung der Fachhochschule Westschweiz Valais-Wallis"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/100237/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19564"
 format: "pdf"
 ---
 
 414.300
 
-Studienreglement für die HF-Studiengänge
-(Höhere Fachschule) für Soziales Wallis
-vom 18.12.2013 (Stand 01.09.2013)
+Studienreglement über die Studiengänge
+Höhere Fachschule (HF) Kindheitspädagogik
+und Arbeitsagogische Leitung der
+Fachhochschule Westschweiz Valais-Wallis
+(Reglement HF Soziales)
+vom 11.05.2022 (Stand 01.08.2022)
 
-Der Staatsrat des Kantons Wallis,
-eingesehen Artikel 29 des Bundesgesetzes über die Berufsbildung vom 13.
-Dezember 2002 (BBG);
-eingesehen Artikel 28 der Verordnung über die Berufsbildung vom 19. November 2003 (BBV);
-eingesehen Artikel 7 und 13 und den Anhang 6 der Verordnung des eidgenössischen Departementes für Wirtschaft, Bildung und Forschung (WBF)
-über Mindestvorschriften für die Anerkennung von Bildungsgängen und
-Nachdiplomstudien der höheren Fachschulen vom 11. März 2005;
-auf Vorschlag des Departements für Bildung und Sicherheit,
-verordnet: 1)
+Der Staatsrat des Kantons Wallis
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
+2002 (BBG) und seine Verordnung vom 19. November 2003 (BBV);
+eingesehen die Verordnung des Eidgenössischen Departements für
+Wirtschaft, Bildung und Forschung (WBF) über Mindestvorschriften für die
+Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren
+Fachschulen vom 11. September 2017 (MiVo-HF);
+eingesehen die Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen vom 22. März 2012 (HFSV);
+eingesehen die Rahmenlehrpläne des Staatssekretariats für Bildung, Forschung und Innovation (SBFI), die für die Bildungsgänge der höheren Fachschulen "Kindheitspädagogik HF" und "Arbeitsagogische Leitung HF" gelten;
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG) und seine Verordnung vom 9. Februar
+2011 (VOEGBBG);
+eingesehen das Gesetz über die Fachhochschule Westschweiz Valais-Wallis vom 16. November 2012;
+auf Antrag des für die Bildung zuständigen Departements,
+verordnet:1)
 
+Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann und Frau.
+* Änderungstabellen am Schluss des Erlasses
+1)
+
+1
+
+414.300
 1 Allgemeine Bestimmungen
 Art. 1
 
 Anwendungsbereich
 
-Das vorliegende Reglement legt die Bedingungen bezüglich der Zulassung, der Organisation der Studien, der Regeln für die Prüfungen und die
-Promotion sowie die Stellung der Studierenden der HF-Studiengänge (Höhere Fachschule) Kindererzieher(in) und Werkstattleiter(in) im sozialpädagogischen Bereich der Fachhochschule Wallis für Gesundheit und Soziale
-Arbeit (FHW-GS) fest.
+Das vorliegende Reglement legt die Rahmenbestimmungen für die Ausbildungen fest, die zu den von der Fachhochschule Westschweiz Valais-Wallis
+(nachfolgend: HES-SO Valais-Wallis) verliehenen Titeln "diplomierte Kindheitspädagoge HF" und "diplomierte Leiter Arbeitsagogik HF" führen. Für die
+Organisation der Ausbildungen ist der Fachbereich Soziale Arbeit (nachfolgend: Schule) verantwortlich.
 1
 
-Gegebenenfalls werden die Anwendungsbestimmungen des vorliegenden
-Reglements in Richtlinien festgelegt.
+Es gilt für alle Studierenden und Kandidaten der HES-SO Valais-Wallis, die
+einen Ausbildungstitel der HF-Studiengänge "Kindheitspädagogik HF" oder
+"Leiter Arbeitsagogik HF" anstreben.
 2
 
-1)
+Es regelt insbesondere die Organisation der Ausbildungen, die Promotion
+und die Rechtsmittelwege.
+3
 
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts oder der
-Funktion in gleicher Weise für Mann und Frau.
-* Änderungstabellen am Schluss des Erlasses
+Die Ausführungsbestimmungen zu diesem Reglement werden gegebenenfalls in spezifischen Reglementen präzisiert.
+4
 
-1
-
-414.300
 Art. 2
 
-Form und Dauer des Studiums
+Status der Studierenden
 
-Die Ausbildung wird als Vollzeitstudium absolviert. Sie umfasst die theoretische Ausbildung sowie die Praxisausbildung, welche die Studierenden entweder in Form von Praktika oder durch die Ausübung einer beruflichen Tätigkeit parallel dazu absolvieren. In letzterem Fall ist die vorherige Genehmigung des Arbeitgebers erforderlich.
+Als HF-Studierende gilt, wer in eine der beiden in Artikel 1 Absatz 2 erwähnten Studienrichtungen zugelassen wird, um dort einen Titel zu erwerben.
 1
 
-Die Ausbildung dauert mindestens drei Jahre und höchstens vier Jahre.
-Ausnahmen können in besonderen Fällen auf Vorbescheid des Studiengangsleiters durch das zu diesem Zweck ernannte Direktionsmitglied der
-Fachhochschule Wallis (nachfolgend: die Direktion) bewilligt werden.
+Der Status als Studierende gilt ab dem ersten Tag der Ausbildung und berechtigt zur Ausstellung eines Studierendenausweises, der die Gültigkeitsdauer angibt.
 2
 
-In der Höchstdauer des Studiums sind die in Artikel 25 Absatz 1 vorgesehenen Unterbrüche in Form von Urlauben nicht inbegriffen.
+Die Daten über den Ausbildungsweg jedes Studierenden von der Zulassung bis zum Verlust des Studierendenstatus werden im Informationssystem
+der Schule verwaltet.
 3
 
-2 Zulassungsbedingungen
 Art. 3
-
-Zugang zum Studium
-
-Die Ausbildungen stehen allen Bewerbern offen, welche die im vorliegenden Reglement festgelegten Zulassungsbedingungen erfüllen. Die Bestimmungen der Interkantonalen Fachschulvereinbarung (FSV) bleiben vorbehalten.
 1
 
-Die Zulassungen können je nach Anzahl der verfügbaren theoretischen
-und Praxisausbildungsplätze beschränkt werden.
+Es werden 2 Ausbildungsmodalitäten angeboten:
+
+a)
+
 2
 
-Die Bewerber, welche die Vorlesungen der in Artikel 1 Absatz 1 aufgeführten HF-Studiengänge besuchen möchten, müssen sich innerhalb der vorgegebenen Fristen einschreiben.
+Ausbildungsmodalitäten und -dauer
+
+berufsbegleitende Ausbildung (dual): sie umfasst die theoretische und
+die praktische Ausbildung. Der Studierende absolviert die praktische
+Ausbildung in einer beruflichen Tätigkeit des entsprechenden Berufs
+mit einem Pensum von mindestens 50 Prozent;
+
+414.300
+b)
+
+2
+
+Vollzeitausbildung (mit Praktika): sie umfasst die theoretische und die
+praktische Ausbildung. Die praktische Ausbildung ist in 3 Praktika organisiert, die im entsprechenden Beruf absolviert werden und ein Modul bilden.
+
+Die Ausbildungen dauern:
+
+a)
+
+b)
+
+c)
+
+d)
+
+4 Semester (3'600 Stunden) für Studierende, die mit einem eidgenössischen Fähigkeitszeugnis in diesem Bereich oder einem als gleichwertig anerkannten Titel zugelassen werden;
+6 Semester (5'400 Stunden) für Studierende, die mit einem anderen
+Abschluss der Sekundarstufe II oder einem als gleichwertig anerkannten Titel zugelassen werden;
+zwischen 3 und 4 Semestern (zwischen 2'400 und 3'600 Stunden) für
+Studierende, die mit einer Anerkennung von Bildungsleistungen zugelassen werden;
+2 Semester (1'800 Stunden) für Studierende, die mit einem HF-Diplom
+des Fachbereichs zugelassen werden, einschliesslich des Abschlussqualifikationsprozesses.
+
+Die maximale Studiendauer beträgt 10 Semester für die Ausbildungen von
+6 Semestern, 8 Semester für die Ausbildungen von 4 Semestern und 4 Semester für die Ausbildungen von 2 und 3 Semestern. Diese Dauer umfasst
+nicht die Unterbrechungszeiten, die sich aus den Beurlaubungen nach Artikel 19 ergeben.
 3
 
-Dem vom Bewerber unterzeichneten Einschreibeformular müssen die von
-den Studiengangsleitern festgelegten Dokumente beigelegt werden.
+Ausnahmen können in begründeten Einzelfällen gewährt werden. Über Anträge auf Verlängerung entscheidet die Schuldirektion auf Vorschlag des
+Studiengangleiters.
 4
 
 Art. 4
 1
 
-Zugelassen werden Bewerber, die:
+Unterrichtssprache
 
-a)
-b)
-c)
-2
-
-Zulassung
-
-über ein EFZ oder einen gleichwertigen oder höheren Abschluss verfügen;
-das Auswahlverfahren im Sinne von Artikel 6 erfolgreich durchlaufen
-haben;
-einen Auszug aus ihrem schweizerischen Strafregister vorlegen.
-
-414.300
-Bewerber, die eine ausschliesslich theoretische (schulische) Vorbildung
-haben, werden nur zugelassen, wenn sie zusätzlich eine Berufserfahrung
-gemäss den Bestimmungen von Artikel 9 des vorliegenden Reglements erwerben.
-2
-
-Die Bewerber, welche die Praxisausbildung im Rahmen der Ausübung einer beruflichen Tätigkeit absolvieren, müssen für ihre Zulassung einen
-Arbeitsvertrag (mindestens in Teilzeit) im gewählten Beruf mit einem von
-den Studiengangsleitern anerkannten Arbeitgeber vorlegen.
-3
-
-Nicht französischsprachige Bewerber müssen nachweisen, dass ihre
-Französischkenntnisse dem Niveau B2 des Europäischen Sprachenportfolios entsprechen.
-4
-
-Bewerber, die über 22 Jahre alt sind, können von der Pflicht des Besitzes
-eines EFZ oder eines als gleichwertig anerkannten Titels befreit werden.
-Diese Befreiung erfolgt auf der Grundlage einer Anerkennung und Validierung der Bildungsleistungen, deren Anwendungsbestimmungen in einer
-Richtlinie festgehalten sind.
-5
+Die Unterrichtssprache ist Französisch.
 
 Art. 5
 
-Zugang zum Auswahlverfahren
+Qualität
 
-Das Auswahlverfahren steht den Bewerbern offen, die über ein EFZ oder
-einen als gleichwertig anerkannten Titel verfügen sowie den in Artikel 4 Absatz 5 des vorliegenden Reglements erwähnten Bewerbern.
+Die HF-Studiengänge wenden das Qualitätssystem der HES-SO ValaisWallis an.
 1
 
-Die Absolvierenden des letzten Jahres des EFZ als Fachmann/Fachfrau
-Betreuung können vor Abschluss ihrer Ausbildung zum Auswahlverfahren
-zugelassen werden. In diesem Fall gilt das Auswahlverfahren nur als bestanden, wenn das EFZ später auch bestanden wird.
-2
-
-Art. 6
-1
-
-Inhalt des Auswahlverfahrens
-
-Das Auswahlverfahren umfasst:
-
-a)
-b)
-
-einen von den Studiengängen organisierten Eignungstest;
-ein Probepraktikum im Studienbereich (Vorpraktikum), das nach dem
-bestandenen Eignungstest absolviert wird.
-
-Art. 7
-
-Eignungstest
-
-Der Eignungstest prüft mittels geeigneter Methoden, ob der Bewerber
-über:
-1
-
-a)
-
-die für die Ausübung einer beruflichen Tätigkeit im gewählten Fachbereich erforderlichen Fähigkeiten verfügt;
 3
 
 414.300
-b)
-c)
+2 Zulassung
+Art. 6
 
-die für die Ausübung des Berufs und die Absolvierung der Ausbildung
-notwendige Motivation verfügt;
-die für das Bestehen der Ausbildung und der Prüfungen erforderlichen
-Kompetenzen verfügt, das heisst:
-1.
-Französischkenntnisse in Wort und Schrift,
-2.
-persönliche, zwischenmenschliche und fachliche Kompetenzen
-in den Bereichen Kommunikation, Zusammenarbeit und Reflexion.
+Verfahren
 
-Die Leistungen des Bewerbers werden von einer Jury, die mind. einen
-Vertreter der Berufskreise umfasst, gesamthaft beurteilt. Bei Bedarf kann
-die Jury zusätzliche Informationen verlangen, insbesondere ein ärztliches
-oder psychologisches Gutachten.
+Die Schule legt in einem Ausführungsreglement, welches vom für die Bildung zuständigen Departement des Staates Wallis (nachfolgend: Departement) vorgängig geprüft wird, das Zulassungsverfahren fest.
+1
+
+Das Departement legt, auf Vorschlag der Schule, die Anzahl der Ausbildungsplätze in jedem der beiden Ausbildungsgänge fest.
 2
 
-Der bestandene Eignungstest, der zur Absolvierung des Probepraktikums
-berechtigt, ist während der folgenden zwei Studienjahre gültig.
+3 Organisation der Ausbildungen
+Art. 7
+
+Prinzip
+
+Die Ausbildungsprogramme entsprechen einer Umsetzung der Rahmenlehrpläne (nachfolgend: RLP) auf Stufe der Schule.
+1
+
+Die Ausbildungen sind in Modulen organisiert, die sich an den, im RLP des
+jeweiligen Studiengangs, definierten Kompetenzen orientieren.
+2
+
+Die Ausbildung ist nach dem Prinzip des integrativen Wechsels organisiert,
+der es ermöglicht, Theorie und Praxis miteinander zu verbinden.
 3
 
-Im Fall eines Nichtbestehens kann sich der Bewerber höchstens ein zweites Mal anmelden.
+Die Ausbildungsprogramme werden vom Direktionsrat der Schule beschlossen und den Studierenden vor Beginn ihres Studiums mitgeteilt.
 4
 
 Art. 8
 
-Probepraktikum
+Module
 
-Das Probepraktikum wird in einer bzw. einem von den Studiengängen anerkannten öffentlich-rechtlichen oder privaten Einrichtung oder Dienst absolviert.
+Die Ausbildungen umfassen Module für den Unterricht, die praktische Ausbildung und ein Modul für die Abschlussqualifikation.
 1
 
-Die Dauer des Probepraktikums ist im Rahmenstudienplan des betroffenen Studiengangs festgelegt. Es muss innerhalb von zwei Jahren nach
-dem Eignungstest absolviert werden.
+Für jedes Modul wird eine vom Studiengangsleiter validierte Beschreibung
+erstellt, die den Studierenden spätestens zu Beginn des Moduls mitgeteilt
+wird.
 2
 
-Bewerber, die über ein eidgenössisches Fähigkeitszeugnis (EFZ) als
-Fachmann/Fachfrau Betreuung oder eine Fachmatura Gesundheit oder Soziales verfügen, werden unter gewissen Bedingungen vom Probepraktikum
-dispensiert. Sie müssen insbesondere ein oder mehrere Praktika im
-gewählten Studienbereich absolviert und validiert haben, dessen bzw. deren Dauer der im Rahmenstudienplan des Studiengangs vorgeschriebenen
-Dauer entspricht. Die Bewerber können aufgefordert werden, einen zusätzlichen Praktikumsbericht vorzulegen.
 3
 
-Nach erfolgreicher Absolvierung des Probepraktikums ist das Auswahlverfahren abgeschlossen. Das bestandene Auswahlverfahren ist ab der Validierung des Probepraktikums zwei Jahre lang gültig.
+Eine Modulbeschreibung enthält mindestens:
+
+a)
+b)
+c)
+d)
+e)
 4
 
-Im Fall eines Nichtbestehens kann der Bewerber ein zweites Praktikum
-absolvieren.
-5
-
-4
+die angestrebten Kompetenzen und Prozesse,
+die pädagogischen Ziele und Modalitäten,
+die Lehrinhalte,
+das Semester, in dem das Modul stattfindet und die Dauer des Moduls,
+die Anforderung, dass das Modul besucht werden muss,
 
 414.300
+f)
+g)
+h)
+4
+
+die Modalitäten der Bewertung und Validierung,
+die Modalitäten der Nachprüfungen, sofern diese vorgesehen sind,
+die Modalitäten der Wiederholung.
+
+Die Module können für beide Studiengänge gemeinsam sein.
+
+Ausnahmsweise kann die Schuldirektion nach der Veröffentlichung über
+eine Änderung der Modulbeschreibungen entscheiden. In diesem Fall sorgt
+sie für die Mitteilung an die Studierenden.
+5
+
 Art. 9
 
-Berufserfahrung
+Berufspraxis
 
-Bewerber, die eine ausschliesslich theoretische (schulische) Vorbildung
-haben, müssen eine einjährige Berufserfahrung nachweisen.
+Die Berufspraxis wird durch die geltenden Bestimmungen der Schule
+(nachfolgend: Bestimmungen) und seine 2 Vertragsstufen geregelt:
 1
 
-Diese einjährige Berufserfahrung umfasst das Probepraktikum im Sinne
-von Artikel 8 des vorliegenden Reglements sowie eine zusätzliche Berufserfahrung, die in einem anderen Bereich als dem Sozialbereich erworben
-werden muss.
+a)
+
+b)
+
+die Vereinbarung mit der Partnerinstitution der Berufspraxis, welche
+die Unterschriften der Direktion der Partnerinstitution, des Praxisausbildners, des Studierenden und der Schuldirektion erfordert;
+die pädagogische Dreiervereinbahrung, die die Unterschriften des Praxisausbildners, des Studierenden und des Studiengangleiters der
+Schule erfordert.
+
+Die Praxisausbildungsperioden werden grundsätzlich in den Institutionen
+absolviert, die sich dem System angeschlossen haben.
 2
 
-3 Organisation des Studiums
-Art. 10
-
-Prinzip
-
-Die HF-Studiengänge für Soziales wenden ein QM-System an, das alle
-Verfahren und Richtlinien bezüglich ihres Unterrichtsauftrags umfasst, und
-zwar von der Zulassung der Studierenden bis und mit der Diplomverleihung.
-1
-
-Art. 11
-
-Studienjahr
-
-Der Beginn des Studienjahres wird durch die Direktion der FHW-GS festgelegt.
-1
-
-2
-
-Der Studienplan legt die Dauer des Studienjahres fest.
-
+Während der Dauer der Ausbildung muss der Studierende in seiner beruflichen Praxis von einem qualifizierten Praxisausbildner (PA) betreut werden.
 3
 
-Die Ferienwochen werden von den Leitern der Studiengänge festgelegt.
+Die Berufspraxis umfasst eine pädagogische Aufsicht von 12 Stunden, welche in Ausnahmefällen auf bis zu 16 Stunden ausgedehnt werden kann.
+4
+
+Art. 10
+
+Studienkalender
+
+Der Studienkalender legt insbesondere den Beginn und die Dauer des
+Jahres fest und wird vom Direktionsrat der Schule verabschiedet.
+1
+
+4 Bewertung, Promotion und Zertifizierung
+Art. 11
+
+Bewertung
+
+Die Beurteilung der Module wird durch eine Note von A bis F oder durch
+eine Evaluation erfüllt/nicht erfüllt ausgedrückt.
+1
+
+5
+
+414.300
+2
+
+Bei der Verwendung der Notenskala gilt die folgende Beurteilungsskala:
+
+A
+B
+C
+D
+E
+F
+
+Ausgezeichnet
+Sehr gut
+Gut
+Befriedigend
+Genügend
+Nicht bestanden
 
 Art. 12
 
-Organisation der Ausbildung
+Teilnahme an den Evaluationen
 
-Die Ausbildung beruht auf Unterrichtseinheiten, die auf die Kompetenzen
-ausgerichtet sind, und steht im Einklang mit den in den entsprechenden
-Rahmenstudienplänen vorgesehenen Arbeitsprozessen und Unterrichtsbereichen.
+Die Teilnahme an den Evaluationen ist obligatorisch. Jede Abwesenheit
+muss mit einem ärztlichen Zeugnis oder einem offiziellen Dokument begründet werden.
 1
 
-Die Unterrichtseinheiten beruhen auf einer oder mehreren allgemeinen
-Kompetenzen.
+Bei gerechtfertigter Abwesenheit wird der Studierende zu neuen Evaluationen eingeladen, die an einem von der Studiengangsleitung festgelegten Datum stattfinden.
 2
 
-Die Unterrichtseinheiten können in beiden Studiengängen gemeinsam
-oder nur in einem der beiden Studiengänge angeboten werden.
+Bei unentschuldigter Abwesenheit oder nicht fristgerechter Abgabe der
+Arbeiten wird ein Nichtbestehen verbucht.
 3
 
-Die Studienprogramme werden von den Studiengangsleitern festgelegt
-und von der Direktion genehmigt. Sie entsprechen den Rahmenstudienplänen.
+Art. 13
+
+Nachprüfung
+
+Ein Modul, bei dem die Bewertung der Evaluation F lautet, ist Gegenstand
+einer Nachprüfung, sofern diese in der Modulbeschreibung explizit vorgesehen ist.
+1
+
+Die Modalitäten der Nachprüfung (Zusatzprüfung oder Zusatzarbeit) werden in der Modulbeschreibung präzisiert.
+2
+
+Ein Studierender, der eine Nachprüfung erfolgreich absolviert, erhält für
+das Modul die Bewertung E.
+3
+
+Wenn die Ergebnisse der Nachprüfung ungenügend sind, kann der Studierende das Modul unter den in der Modulbeschreibung genannten Bedingungen wiederholen.
 4
 
 5
 
-414.300
-Art. 13
-
-Ablauf der Ausbildung
-
-Die Ausbildung erfolgt im Wechsel zwischen Ausbildungsperioden am
-Standort des Studiengangs (theoretische Ausbildung) und Ausbildungsperioden an der Praxisausbildungsstätte (Praxisausbildungsperioden).
-1
-
-Die Ausbildung umfasst Unterrichtseinheiten, Praxisausbildungsperioden
-und die Arbeiten in Zusammenhang mit der Diplomprüfung.
-2
+Ein wiederholtes Modul kann nicht Gegenstand einer Nachprüfung sein.
 
 Art. 14
 
-Anerkennung und Validierung von Bildungsleistungen
+Wiederholung
 
-Theoretische Bildungsleistungen, die vor Beginn der Ausbildung oder gegebenenfalls während der Ausbildung erworben wurden und mit den Bildungsleistungen der Studiengänge Kindererzieher/in oder Werkstattleiter/in
-im sozialpädagogischen Bereich gleichwertig sind, können unter den folgenden Bedingungen anerkannt und validiert werden:
+Der Studierende, der ein Modul nicht bestanden hat, muss es baldmöglichst wiederholen.
 1
-
-a)
-
-b)
-
-theoretische Bildungsleistungen, die Gegenstand einer formalen Prüfung waren, müssen an einer höheren Fachschule, einer Hochschule
-für Soziale Arbeit, an einer Universität oder einer vergleichbaren Einrichtung erworben und mit einer Prüfung erfolgreich abgeschlossen
-worden sein;
-andere Bildungsleistungen müssen den in den Beschrieben der Unterrichtseinheiten definierten Kompetenzen und Prozessen entsprechen und entsprechend evaluiert worden sein.
-
-Art. 15
-
-Wechsel der Ausbildungsform oder des Studiengangs
-
-Vorbehaltlich verfügbarer Plätze kann der Studierende einen Wechsel beantragen:
-1
-
-a)
-b)
-
-Wechsel der Ausbildungsform (Studium mit Praktika oder berufsbegleitendes Studium);
-Wechsel des Studiengangs.
-
-In beiden Fällen bleiben die erworbenen Bildungsleistungen gültig, sofern
-sie die neue Ausbildungsform beziehungsweise den neuen Studiengang
-betreffen.
-2
-
-Die Modalitäten für den Wechsel zwischen Ausbildungsformen oder Studiengängen werden von dem Leiter des Studiengangs und der Direktion
-gemeinsam festgelegt.
-3
 
 6
 
 414.300
-Art. 16
-
-Praxisausbildung
-
-Die Organisation der Praxisausbildung ist Gegenstand besonderer Richtlinien.
-1
-
-Die Praxisausbildungsperioden werden im Prinzip an Walliser oder Westschweizer Einrichtungen, die von den Studiengängen anerkannt sind, absolviert.
+Die Modalitäten der Wiederholung werden in der Modulbeschreibung präzisiert.
 2
 
-In der Deutschschweiz, im Tessin oder im Ausland absolvierte Praxisausbildungsperioden müssen die diesbezüglichen in den Rahmenstudienplänen der Studiengänge festgelegten Bedingungen erfüllen.
+Jedes Modul kann nur einmal wiederholt werden. Abbrüche werden als
+Nichtbestehen gewertet.
 3
 
-Art. 17
+Art. 15
+
+Ausschluss aus dem Studiengang
+
+Bei zweimaligem Nichtbestehen eines Moduls, das als obligatorisch für den
+Erwerb des entsprechenden Ausbildungsprofils definiert ist, wird der Studierende vom Studiengang ausgeschlossen.
 1
 
-Unterrichtssprachen
-
-Die Unterrichtssprache ist Französisch.
-
-Die Prüfungen und wichtige Arbeiten können in der vom Studierenden
-gewählten Sprache (Deutsch oder Französisch) absolviert werden, gemäss
-den vom Studiengangsleiter und der Direktion gemeinsam festgelegten Modalitäten.
+Studierende werden ebenfalls vom Studiengang ausgeschlossen, wenn sie
+die für den Erwerb des Titels erforderlichen Module nicht innerhalb der nach
+Artikel 3 festgelegten maximalen Ausbildungsdauer bestanden haben.
 2
 
+Der Entscheid über den Ausschluss wird dem Studierenden von der Schulleitung schriftlich mitsamt Rechtsmittelbelehrung eröffnet.
+3
+
+Art. 16
+
+Promotion
+
+Um von einem Jahr zum anderen promoviert zu werden, muss der Studierende in den Modulen die Bewertung "erfüllt" oder ein Ergebnis zwischen A
+und E erhalten haben.
+1
+
+Art. 17
+
+Titel
+
+Der Studierende, der alle Module und die Berufspraxis in der vorgegebenen Zeit bestanden hat, erhält den Titel, der im RLP seines Studiengangs
+festgelegt ist, d. h:
+1
+
+a)
+b)
+
+"dipl. Kindheitspädagogin HF", "dipl. Kindheitspädagoge HF;
+"dipl. Leiterin Arbeitsagogik HF", "dipl. Leiter Arbeitsagogik HF".
+
+5 Rechte und Pflichten der Studierenden
 Art. 18
 
-Passerelle
+Besuch der Ausbildung und Kurzurlaub
 
-Inhaber eines HF-Diploms im Sozialbereich oder eines verwandten Diploms können eine Passerelle absolvieren, um ein zweites Diplom im Sozialbereich zu erlangen.
-1
-
-Die Bedingungen, die von den Bewerbern für diese Ausbildungen erfüllt
-werden müssen, sind in den jeweiligen Rahmenstudienplänen festgelegt.
-2
-
-4 Evaluation des Wissens und der Kompetenzen, Promotion
-und Diplomverleihung
-Art. 19
-
-Validierung der theoretischen Ausbildung und der Praxisausbildung
-
-Der Inhalt der theoretischen Ausbildung beruht auf fünf Hauptstudienbereichen, die in den jeweiligen Rahmenstudienplänen beschrieben sind, und
-ist auf Unterrichtseinheiten aufgeteilt, die in Form von Vorlesungen, Seminaren, Workshops oder interdisziplinären Sessionen abgehalten werden.
+Die Anforderungen bezüglich den Besuch der Ausbildung sind in den Modulbeschreibungen festgehalten.
 1
 
 7
 
 414.300
-Für jede Unterrichtseinheit wird gemäss den Normen der HF-Studiengänge ein Beschrieb ausgearbeitet. Diese Beschriebe umfassen mindestens
-die angestrebten Kompetenzen und Prozesse, den Inhalt und die pädagogischen Modalitäten sowie die Evaluations- und die Validierungsmodalitäten.
-Dieses Dokument wird den Studierenden spätestens zu Beginn der Unterrichtseinheit ausgeteilt.
+Bei einer Abwesenheit von mehr als 3 aufeinanderfolgenden Tagen aus
+gesundheitlichen Gründen, muss der Studierende innerhalb von 7 Tagen
+nach Beginn des Ausfalls ein ärztliches Zeugnis vorlegen.
 2
 
-Die Validierung der Unterrichtseinheiten erfolgt anhand der beiden folgenden Evaluationen: den ordentlichen Evaluationen, beruhend auf der Präsenz und der aktiven Beteiligung der Studierenden, sowie den formalen
-Evaluationen (Prüfungen).
+Ein ordnungsgemäss begründeter Kurzurlaub kann in Ausnahmefällen
+durch den Studiengangsleiter bewilligt werden.
 3
 
-Die ordentlichen Evaluationen werden als bestanden (genügende Leistungen) oder nicht bestanden (ungenügende Leistungen) beurteilt.
-4
+Art. 19
 
-Die formalen Evaluationen werden mittels einer Notenskala beurteilt. Sie
-werden als bestanden betrachtet, wenn der Studierende eine Note zwischen A (ausgezeichnet) und E (genügend) erhält. Die Note F wird erteilt,
-wenn der Studierende eine umfangreiche Zusatzarbeit leisten muss; sie
-entspricht einem Nichtbestehen.
-5
+Langfristiger Urlaub
 
-In den Richtlinien über die Promotion und die Erlangung des Diploms, welche durch die Studiengansleitern im Einvernehmen mit der Direktion der
-FHW - GS erstellt werden sind die Kriterien der Notenskala sowie für jedes
-Jahr die zu evaluierenden Unterrichtseinheiten und die Grundsätze für die
-Evaluation der Praxisausbildung festgehalten.
-6
+Studierende, die eine Unterbrechung ihrer Ausbildung mit der Absicht planen, diese zu einem späteren Zeitpunkt wiederaufzunehmen, können einen
+Urlaub beantragen. Die Schuldirektion entscheidet über den Antrag.
+1
+
+Ein Urlaub kann für einen Zeitraum von einem Semester oder einem Jahr
+gewährt werden.
+2
+
+Die Gewährung eines Urlaubs kann auf begründetes Gesuch hin verlängert
+werden. Die kumulierte Gesamtdauer der Beurlaubungen darf 2 Jahre nicht
+überschreiten.
+3
 
 Art. 20
 
-Promotion und Erhalt des Diploms
+Einschreibegebühr
 
-Die Richtlinien über die Promotion und die Erlangung des Diploms legen
-die Anforderungen für das Bestehen der einzelnen Studienjahre, die Bedingungen für die Wiederholung, die Zusatzarbeit und das Nichtbestehen sowie die Bedingungen für den Erhalt des Diploms fest, vorbehaltlich besonderer Umstände, die ausdrücklich belegt werden müssen.
+Die Einschreibegebühr ist für jede Neueröffnung eines Bewerbungsdossiers für eine HF-Ausbildung gemäss Artikel 1 des vorliegenden Reglements
+zu entrichten.
 1
 
-Diese Richtlinien definieren ebenfalls die Modalitäten in Zusammenhang
-mit der Information der Studierenden, die ihr Studium wegen eines definitiven Nichtbestehens abbrechen müssen.
 2
+
+Die Höhe der Gebühr beträgt 150 Franken pro Zulassungsverfahren.
+
+3
+
+Dieser Betrag kann nicht zurückerstattet werden.
+
+Die Nichtbezahlung der Einschreibegebühr hat die Ungültigkeit der
+Einschreibung des Kandidaten zur Folge.
+4
 
 Art. 21
 
-Verliehene Titel
+Gebühr für die Abweichung von den Zulassungsvoraussetzungen
 
-Der/die Inhaber/in eines anerkannten Titels ist je nach Studiengang berechtigt, einen der folgenden Titel zu führen:
+Eine Gebühr wird von Kandidaten über 22 Jahren erhoben, die eine Ausnahme von der Anforderung eines EFZ oder eines als gleichwertig erachteten Titels beantragen, um die Gleichwertigkeit zu prüfen.
 1
 
-a)
+Die Höhe der Gebühr beträgt 300 Franken, zusätzlich zur Einschreibegebühr.
+2
+
+3
 
 8
 
-"Dipl. Kindererzieher HF", "Dipl. Kindererzieherin HF";
+Dieser Betrag kann nicht zurückerstattet werden.
 
 414.300
-b)
+Die Nichtbezahlung der Gebühr für die Abweichung von den Zulassungsbedingungen hat die Ungültigkeit der Einschreibung des Kandidaten zur Folge.
+4
 
-"Dipl. Werkstattleiter im sozialpädagogischen Bereich HF", "Dipl.
-Werkstattleiterin im sozialpädagogischen Bereich HF".
-
-5 Studierende
 Art. 22
 
-Gesundheitsschutz
+Studiengebühr
 
-Die Gesundheitsschutzmassnahmen der Studierenden entsprechen den
-kantonalen Normen.
 1
 
-Sie sind Gegenstand besonderer Bestimmungen und befolgen die diesbezüglichen Empfehlungen der Studiengänge.
+Die Studiengebühr wird auf 500 Franken pro Semester festgesetzt.
+
 2
+
+Die Studiengebühr wird nicht zurückerstattet.
+
+Wird die Studiengebühr nicht fristgerecht bezahlt, führt dies zum Abbruch
+der Ausbildung.
+3
+
+Jeder, wegen Nichtbezahlung ausgeschlossene Studierende, ist verpflichtet, seine Schuld im Falle eines neuen Zulassungsgesuchs vorgängig zu begleichen.
+4
 
 Art. 23
 
-Teilnahme am Unterricht
+Beiträge zu den Studienkosten
 
-Die Teilnahme am sogenannten Kontaktunterricht, zu dem die Vorlesungen gehören, sowie an allen anderen von den Studiengängen organisierten
-Lehrveranstaltungen ist obligatorisch.
+Studienkostenbeiträge zur Deckung der folgenden Leistungen werden
+halbjährlich erhoben:
 1
 
-Ein ordnungsgemäss begründeter kurzer Urlaub kann in Ausnahmefällen
-durch den Leiter des Studiengangs bewilligt werden. Bei krankheitsbedingten Absenzen von mehr als drei Tagen muss der Studierende ein ärztliches
-Zeugnis vorlegen.
+a)
+b)
+
+Kursgebühren von 200 Franken (Studienunterlagen), und
+andere Leistungen von 75 Franken (gemäss spezifischem Reglement).
+
+Der Studienbeitrag, der für die von den Ausbildungen erbrachten Leistungen erhoben wird, ist fristgerecht zu entrichten.
 2
 
 Art. 24
 
-Verlängerung der Studiendauer
+Versicherungen
 
-Der Studierende kann in den beiden folgenden Fällen eine Verlängerung
-seiner Studiendauer beantragen:
+Die Studierenden sind dafür verantwortlich, die von der Gesetzgebung verlangten Versicherungen abzuschliessen.
 1
 
-a)
-b)
+Art. 25
 
-wenn Arbeiten aufgrund ihrer Art und der verwendeten Mittel nicht innerhalb der vorgegebenen Frist beendet werden können;
-aus nachweislich belegten Gründen höherer Gewalt.
+Studierendenverband
 
-In diesen Fällen kann die Studiendauer nur um ein Semester verlängert
-werden. Sie darf in keinem Fall fünf Jahre überschreiten. Wird diese Dauer
-überschritten, gilt die Ausbildung als endgültig abgebrochen.
+Die Studierenden können sich zu einem Verband zusammenschliessen.
+Dieser muss für die Gesamtheit der Studierenden repräsentativ sein.
+1
+
+Der Verband wird gegebenenfalls bei Entscheidungen, die das Studium
+und das Leben an der Schule betreffen, in geeigneter Weise konsultiert.
 2
 
-Über das Verlängerungsgesuch, das in Form eines ausführlichen Berichts
-eingereicht werden muss, entscheidet die Direktion auf Vorbescheid des
-Studiengangsleiters.
+Der Verband organisiert sich selbst und arbeitet autonom. Seine Beziehungen zur Schule werden in einer Zusammenarbeitsvereinbarung geregelt.
 3
 
 9
 
 414.300
-Art. 25
-
-Vorübergehende Unterbrechung der Ausbildung
-
-Der Studierende kann aus fundierten und nachweislich belegten Gründen
-eine vorübergehende Unterbrechung der Ausbildung beantragen. Diese
-darf die Höchstdauer von zwei Jahren nicht überschreiten. Wird diese Dauer überschritten, gilt die Ausbildung als endgültig abgebrochen.
-1
-
-Über das Gesuch um eine vorübergehende Unterbrechung der Ausbildung, das in Form eines ausführlichen Berichts eingereicht werden muss,
-entscheidet die Direktion, auf Vorbescheid des Studiengangsleiters.
-2
-
 Art. 26
 
-Gebühren und Beiträge zu den Studienkosten
+Berufs- und Amtsgeheimnis - Persönlichkeitsrechte
 
-Die vom Staatsrat festgelegten Studiengebühren müssen innerhalb von
-45 Tagen nach Beginn des Studienjahres oder des Semesters bezahlt werden.
+Die Studierenden sind zur Wahrung des Berufs- und/oder Amtsgeheimnisses verpflichtet.
 1
 
-Die Beiträge für die Leistungen der Studiengänge müssen innerhalb von
-45 Tagen nach Beginn des Studienjahres oder des Semesters bezahlt werden.
+Die Studierenden sind verpflichtet, die Persönlichkeitsrechte, einschliesslich des Rechts am eigenen Bild und des Rechts auf Ehre der Personen, mit
+denen sie im Rahmen der Ausbildung in Kontakt kommen, zu respektieren.
 2
-
-Falls diese Rechnungen ohne hinreichende Begründung innerhalb der
-festgesetzten Frist nicht bezahlt werden, kann dem Studierenden der Besuch der Vorlesungen verweigert werden.
-3
 
 Art. 27
 
-Versicherungen
+Zugänglichkeit von Dokumenten
 
-Die Studierenden müssen auf ihre Kosten eine Kranken- und Unfallversicherung sowie eine Haftpflichtversicherung abschliessen.
+Die Reglemente, die RLP, die Ausbildungsprogramme, der Studienkalender, die Modulbeschreibungen und das Lehrmaterial werden den Studierenden zugänglich gemacht.
 1
 
+6 Disziplinarische Elemente
 Art. 28
 
-Mitspracherecht und Organisationsfreiheit
+Betrug
 
-Die Studierenden können sich in einem Verband zusammenschliessen,
-der alle Studierenden vertreten muss.
+Jeder Betrug einschliesslich Plagiat oder Betrugsversuch insbesondere bei
+den Evaluationsarbeiten, den Prüfungen und der abschliessenden Qualifikationsarbeit führt zum Nichterwerb des Moduls oder sogar zur Ungültigkeit
+des Titels und kann mit einer der in Artikel 29 vorgesehenen Sanktionen geahndet werden.
 1
 
-Die Studierenden werden in angemessener Weise zu den Entscheidungen
-angehört, die das Studium und das Leben an der Schule betreffen.
+Die Verwendung falscher Titel, Zertifikate oder falscher Informationen
+durch die Studierenden führt zur Annullierung früherer Entscheidungen und
+zum Ausschluss aus dem Studiengang.
 2
 
 Art. 29
 
-Berufsgeheimnis
+Sanktionen
 
-Der Studierende ist an das Berufsgeheimnis gebunden und ist zur Verschwiegenheit verpflichtet.
+Studierende, die gegen die Regeln und Gepflogenheiten verstossen, werden je nach Schweregrad des Verstosses mit folgenden Disziplinarmassnahmen geahndet:
 1
+
+a)
+b)
+c)
+2
+
+Verwarnung;
+vorübergehender Ausschluss;
+Ausschluss aus dem Studiengang.
+
+Vor der Verhängung einer Sanktion ist der Studierende anzuhören.
+
+Die Schuldirektion spricht die Sanktion nach Vormeinung des Studiengangleiters aus.
+3
 
 10
 
 414.300
-Art. 30
-
-Abwesenheit bei Evaluationen
-
-Die Teilnahme an den Evaluationen ist obligatorisch. Für jede Abwesenheit
-muss ein ärztliches Zeugnis oder ein offizielles Dokument vorgelegt werden.
-1
-
-Bei entschuldigtem Fernbleiben muss der Studierende an einem vom
-Leiter des Studiengangs festgelegten Datum Nachprüfungen ablegen.
-2
-
-Bei ungerechtfertigter Abwesenheit oder wenn die Arbeiten nicht innerhalb
-der vorgegebenen Fristen eingereicht werden, erhält der Studierende die
-Note F.
-3
-
-Art. 31
-
-Betrug
-
-Die Studierenden werden vor jeder Prüfung über die erlaubten Hilfsmittel
-informiert. Die Benutzung von unerlaubten Hilfsmitteln wird bestraft.
-1
-
-Der Dozent, der einen Studierenden beim Betrug ertappt, muss augenblicklich mündlich intervenieren. Solange die Sanktion nicht ausgesprochen
-ist, kann der Studierende die Prüfungen fortsetzen.
-2
-
-Im Fall eines Betrugs muss der Dozent den Leiter des Studiengangs informieren, der die Sanktion ausspricht.
-3
-
-Jeder Betrug (einschliesslich Plagiats oder Betrugsversuchs) im Rahmen
-von Evaluationsarbeiten, Prüfungen sowie der Diplomarbeit hat die Nichtvergabe der entsprechenden Noten, den Nichterhalt oder die Ungültigkeitserklärung des Diploms zur Folge.
+Der Entscheid wird dem Studierenden schriftlich mitsamt Rechtsmittelbelehrung eröffnet.
 4
 
-Art. 32
+7 Abschluss des Studiums und Rechtsmittelwege
+Art. 30
 
-Pflichten und Sanktionen
+Abbruch
 
-Der Studierende muss sich an die QM-Richtlinien und -Prozeduren seines
-Studiengangs halten. Er hat mit den Gegenständen, Geräten und Werkzeugen, die ihm im Rahmen der praktischen Arbeiten zur Verfügung gestellt
-werden, sorgfältig umzugehen. Er ist für alle an Ausrüstung und Räumen
-verursachten Schäden verantwortlich.
+Als Studiumsabbrecher gilt ein Studierender, der seine Absicht schriftlich
+gegenüber der Schule bekundet:
 1
 
-Der Studierende, der gegen die Vorschriften verstösst oder dem grobes
-Verschulden nachgewiesen werden kann, wird je nach Grad des Verschuldens oder des Verstosses mit einer der folgenden Disziplinarmassnahmen
-belegt:
+a)
+
+b)
+
+wird der Abbruch spätestens innerhalb der ersten 2 Wochen des Semesters mitgeteilt, wird das Semester nicht an die Studiendauer angerechnet;
+wird der Abbruch nach den ersten 2 Wochen des Semesters mitgeteilt,
+wird das Semester angerechnet.
+
+Als Studiumsabbrecher gilt ein Studierender, der trotz einer an die letzte
+bekannte Adresse gesandten Mahnung, nicht innerhalb der festgelegten
+Fristen an den Kursen oder an den Evaluationen teilnimmt.
 2
+
+3
+
+Jedes abgebrochene Modul ist Gegenstand einer Benotung.
+
+Ein Studierender, der seine Ausbildung abgebrochen hat, kann diese ohne
+Karenzfristen wiederaufnehmen, unter Vorbehalt des Entscheids gemäss Artikel 32 Absatz 2 und des erfolgreichen Abschlusses des gesamten Zulassungsverfahrens. Im Falle einer Zulassung kann der Studierende einen Antrag auf Anerkennung von Studienleistungen gemäss den im spezifischen
+Reglement beschriebenen Modalitäten stellen.
+4
+
+Art. 31
+1
+
+Abschluss des Studiums
+
+Als abgeschlossen gilt das Studium für den Studierenden, welcher:
 
 a)
 b)
 c)
+d)
+e)
 
-Verweis;
-vorübergehender Ausschluss aus den Vorlesungen;
-endgültiger Ausschluss aus dem Studiengang.
+den Titel erworben hat;
+wegen Misserfolgs ausgeschlossen wird;
+infolge Disziplinarmassnahmen ausgeschlossen wird;
+die Kursgebühren und Beiträge zu den Studienkosten nach zwei Mahnungen nicht bezahlt hat;
+die Ausbildung abgebrochen hat.
+
 11
 
 414.300
-Sanktionen werden von der Direktion auf Vorbescheid des Studiengangsleiters ausgesprochen.
-3
-
-Bevor eine Sanktion ausgesprochen wird, muss der Studierende angehört
-werden.
-4
-
-5
-
-Der Beschluss wird dem Studierenden schriftlich mitgeteilt.
-
-6 Schlussbestimmungen
-Art. 33
-
-Rechtsmittel
-
-Gegen die gestützt auf das vorliegende Reglement erlassenen Verfügungen kann innert 30 Tagen nach deren Eröffnung beim Staatsrat Beschwerde eingelegt werden.
-1
-
-Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976
-(VVRG).
+Der Entscheid über den Abschluss des Studiums zieht in den unter den
+Buchstaben b und c von Absatz 1 dieses Artikels genannten Fällen, ein Verbot der Wiederaufnahme des Studiums in dem Studiengang während eines
+Zeitraums von 3 Jahren nach sich. Im Falle einer Disziplinarstrafe, die ein
+schweres Vergehen darstellt und/oder eines gerichtlichen Entscheids kann
+das Verbot der Wiederaufnahme des Studiums von der Schuldirektion über
+die vorgesehene Dauer hinaus verlängert werden. Was die Buchstaben d
+und e betrifft, so wird die Situation von Fall zu Fall geprüft.
 2
 
+Der Entscheid über den Abschluss des Studiums hat die sofortige Ungültigkeit des Studierendenausweises zur Folge.
 3
 
-Folgende Verfügungen können Gegenstand einer Beschwerde sein:
+Nach dem Entscheid über den Studienabschluss stellt die Schule dem Studierenden ein Zeugnis mit den Evaluationen zu.
+4
 
-a)
-b)
-c)
+Nach einem zweiten Misserfolg im gleichen Studiengang ist eine erneute
+Zulassung ausgeschlossen.
+5
 
-d)
+Im Falle einer Wiederaufnahme der Ausbildung ist der Studierende verpflichtet, sich einem neuen Zulassungsverfahren zu unterziehen.
+6
 
-definitiver Abbruch der Ausbildung;
-endgültiger Ausschluss aus dem Studiengang;
-Abbruch der Ausbildung infolge längerer oder wiederholter Absenzen
-sowie der Überschreitung der Fristen für eine Verschiebung oder
-einen vorübergehenden Unterbruch. Dieser Entscheid wird von dem
-Studiengangsleiter und der Direktion gemeinsam mitgeteilt;
-Verweigerung des Titels.
+Art. 32
 
-Art. 34
+Rechtsmittelwege
+
+Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
+1
+
+Die Studierenden können innerhalb von 30 Tagen nach Kenntnisnahme
+des Entscheids bei der Schuldirektion Einsprache erheben.
+2
+
+Gegen den Einspracheentscheid der Schuldirektion kann innert 30 Tagen
+nach Kenntnisnahme beim Staatsrat Beschwerde erhoben werden.
+3
+
+8 Schlussbestimmungen
+Art. 33
 
 Übergangsbestimmungen
 
-Alle bei Inkrafttreten des vorliegenden Reglements laufenden Verfahren
-bleiben dem alten Reglement unterstellt.
+Studierende, die ihre Ausbildung in den Studiengängen HF Soziales vor
+dem 1. August 2022 begonnen haben, bleiben dem Studienreglement für die
+HF-Studiengänge (Höhere Fachschule) für Soziales Wallis vom 18. Dezember 2013 und dem Beschluss vom 30. Oktober 2013 betreffend die Studiengebühren, die von den Studierenden der HF-Studiengänge (Höhere Fachschule) für Soziales im Wallis erhoben werden, unterstellt.
 1
-
-Im Falle eines Nichtbestehens der theoretischen Ausbildung oder der Praxisausbildung werden die Modalitäten bezüglich der Wiederholung des Unterrichts, insbesondere die Unterrichtsformen, von den Leitern der Studiengänge im Rahmen der Richtlinien über die Promotion und die Erlangung
-des Diploms festgelegt.
-2
 
 12
-
-414.300
-Art. 35
-
-Inkrafttreten
-
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt auf
-Beginn des Studienjahrs 2013-2014 in Kraft.
-1
-
-Das vorliegende Reglement ist auf alle Neustudierenden und auf die Studierenden in Ausbildung der betreffenden Lehrgänge anwendbar.
-2
-
-13
 
 414.300
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-18.12.2013
-
-14
+11.05.2022
 
 Inkrafttreten
-01.09.2013
+01.08.2022
 
 Element
 Erlass
@@ -693,7 +694,9 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-BO/Abl. 52/2013
+RO/AGS 2022-035
+
+13
 
 414.300
 
@@ -701,16 +704,16 @@ BO/Abl. 52/2013
 Element
 Erlass
 
+14
+
 Beschluss
-18.12.2013
+11.05.2022
 
 Inkrafttreten
-01.09.2013
+01.08.2022
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-BO/Abl. 52/2013
-
-15
+RO/AGS 2022-035
