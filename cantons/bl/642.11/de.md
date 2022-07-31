@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/208609/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2021)
-
+Vom 13. Mai 2003 (Stand 1. August 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -171,12 +170,15 @@ GS 34.0968
 4
 b. *
 c. *
+d. *
 
 in der Hauswirtschaft sowie in den Fächern Textiles und Technisches Gestalten mindestens 8 und höchstens 13 Schülerinnen und Schüler;
-in den Wahlpflichtfächern (ausser Textiles und Technisches Gestalten)
-mindestens 10 und höchstens 24 Schülerinnen und Schüler.
-
-2
+in den Wahlpflichtfächern (ausser Textiles und Technisches Gestalten
+und Leistungszug A der 3. Klasse) mindestens 10 und höchstens 24
+Schülerinnen und Schüler;
+in den Wahlpflichtfächern Leistungszug A der 3. Klasse besteht für Französisch und Englisch der Anspruch der Schülerinnen und Schüler auf
+Durchführung der Kurse. Bei 5 Schülerinnen und Schülern und weniger
+kann die Schulleitung bei gleichbleibenden Lernzielen eine Pensenreduktion auf jeweils 2 vornehmen.
 
 …*
 Aus besonderen Gründen kann die Schulleitung in Absprache mit dem Amt
@@ -200,6 +202,7 @@ Kursen geführt werden.
 7
 Der Besuch von Wahlpflichtangeboten als nichtbenotetes Freifach kann für
 motivierte Schülerinnen und Schüler mit entsprechendem Potential des gleichen oder eines anderen Anforderungsniveaus angeboten werden. *
+2
 3
 
 § 11a *
@@ -211,15 +214,8 @@ motivierte Schülerinnen und Schüler mit entsprechendem Potential des gleichen 
 Der Schule steht pro Klasse ein Deputat an Lehrpersonenlektionen für den
 Unterricht einschliesslich des Wahlpflichtfachunterrichtes, des Ergänzenden
 Angebots sowie der Spezialfunktion für Klassenlehrpersonen zur Verfügung:
-a.
-1. bis 3. Klasse
-42 Lektionen;
-b.
-1. bis 3. Kleinklasse oder Mehrjahrgangskleinklasse
-38 Lektionen.
-2
-Das Amt für Volksschulen kann auf Antrag der Schulleitung für jeden Leistungszug A, E und P eines Jahrgangs ohne Parallelklasse 2 bis 4 Zusatzlektionen bewilligen.
-
+a. * 1. bis 3. Klasse
+43 1/3 Lektionen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -227,6 +223,14 @@ GS 34.0968
 642.11
 
 5
+b. *
+c. *
+
+1. bis 3. Kleinklasse oder Mehrjahrgangskleinklasse
+39 Lektionen;
+3. Klasse für den Leistungszug A zusätzlich 1 Lektion für das Wahlpflichtfach.
+2
+Das Amt für Volksschulen kann auf Antrag der Schulleitung für jeden Leistungszug A, E und P eines Jahrgangs ohne Parallelklasse 2 bis 4 Zusatzlektionen bewilligen.
 § 12 *
 
 …
@@ -267,6 +271,15 @@ Bei Zuweisungen an einen anderen als den üblichen Sekundarschulstandort
 innerhalb oder ausserhalb des Schulkreises hört das Amt für Volksschulen die
 Erziehungsberechtigten vorgängig an und teilt ihnen seinen Entscheid mittels
 Verfügung mit. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+6
+
+642.11
+
 § 13a *
 
 Zuweisungen ausserhalb des Klassenbildungsprozesses gemäss § 13
@@ -277,16 +290,7 @@ gerichtet wurde, über die Zuweisung von Schülerinnen und Schülern in eine
 Klasse:
 a.
 am eigenen Standort;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-6
-
-642.11
-
 b.
-
 in Absprache mit der betroffenen Schulleitung an einen Schulstandort innerhalb des eigenen Sekundarschulkreises.
 2
 Sie kann dem Amt für Volksschulen in Rücksprache mit der betroffenen
@@ -320,13 +324,6 @@ auf Kostenbeteiligung.
 c.
 Bei allen übrigen Schülerinnen und Schülern entscheidet das Amt für
 Volksschulen auf Gesuch über den Anspruch auf Kostenbeteiligung.
-3
-Stehen für den Schulweg keine öffentlichen Verkehrsmittel zur Verfügung
-oder ist der Anteil des Schulwegs bis zur nächstgelegenen Haltestelle des öffentlichen Verkehrs nicht zumutbar, entscheidet das Amt für Volksschulen über
-alternative Transportmöglichkeiten oder eine Entschädigung für diese.
-4
-Werden Erziehungsberechtigte für den Transport ihrer Kinder durch Nutzung
-des privaten Fahrzeugs beigezogen, beträgt die Entschädigung pro beitragsberechtigtem Kilometer CHF 0.70.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -335,6 +332,27 @@ GS 34.0968
 642.11
 
 7
+
+Stehen für den Schulweg keine öffentlichen Verkehrsmittel zur Verfügung
+oder ist der Anteil des Schulwegs bis zur nächstgelegenen Haltestelle des öffentlichen Verkehrs nicht zumutbar, entscheidet das Amt für Volksschulen über
+alternative Transportmöglichkeiten oder eine Entschädigung für diese.
+4
+Werden Erziehungsberechtigte für den Transport ihrer Kinder durch Nutzung
+des privaten Fahrzeugs beigezogen, beträgt die Entschädigung pro beitragsberechtigtem Kilometer CHF 0.70.
+3
+
+§ 13c *
+
+Ressourcierung dringlicher Massnahmen bei erschwerter Klassensituation (SOS-Lektionen)
+1
+Zur Sicherung des Bildungserfolgs bei erschwerten Klassensituationen stehen den Schulleitungen für dringliche, zeitlich befristete Massnahmen insgesamt maximal 1/3 Lektion pro Klasse Leistungszüge A und E zur Verfügung
+(«SOS-Lektionen»).
+2
+Die Schulleitung entscheidet über die Massnahmen im Rahmen des Schulprogramms.
+3
+Die Schulleitung berichtet dem Schulrat und dem Amt für Volksschulen per
+Ende Schuljahr über den Einsatz von SOS-Lektionen.
+
 3 Massnahmen zur kulturellen Identität *
 3.1 … *
 § 14 *
@@ -363,6 +381,13 @@ GS 34.0968
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+8
 § 20 *
 
 …
@@ -392,14 +417,6 @@ GS 34.0968
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-8
-
-642.11
-
 § 27
 Kurse zur Vermittlung heimatlicher Sprache und Kultur
 1
@@ -427,28 +444,6 @@ a.
 das pädagogische Konzept der Schule;
 b.
 die Organisation der Schule;
-c.
-die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
-Erziehungsberechtigten, den Behörden und anderen Schulen;
-d.
-die Form der Mitsprache der Schülerinnen und Schüler;
-e.
-die Massnahmen bezüglich Prävention und Gesundheitsförderung;
-f.
-die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
-g.
-die Bereiche und die Durchführung der internen Evaluation;
-h.
-die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
-i.
-das Vorgehen in Konfliktfällen;
-j.
-den Einsatz der finanziellen Mittel;
-k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter;
-l. * das Medienkonzept;
-m. * das Konzept über die Laufbahn inkl. der Betreuung von in der schulischen bzw. beruflichen Laufbahn gefährdeten Schülerinnen und Schüler.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -456,6 +451,33 @@ GS 34.0968
 9
 
 642.11
+
+c.
+
+die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
+Erziehungsberechtigten, den Behörden und anderen Schulen;
+die Form der Mitsprache der Schülerinnen und Schüler;
+die Massnahmen bezüglich Prävention und Gesundheitsförderung;
+die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
+die Bereiche und die Durchführung der internen Evaluation;
+die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
+das Vorgehen in Konfliktfällen;
+den Einsatz der finanziellen Mittel;
+die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+und der Gleichstellung der Geschlechter;
+das Medienkonzept;
+das Konzept über die Laufbahn inkl. der Betreuung von in der schulischen bzw. beruflichen Laufbahn gefährdeten Schülerinnen und Schüler.
+
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k. *
+l. *
+m. *
 
 4.2 Interne Evaluation
 § 29
@@ -483,9 +505,19 @@ Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
 3
 Das System der internen Evaluation wird im Rahmen des Schulprogramms
 durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
-4
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+10
+
+642.11
+
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
+4
+
 4.3 Externe Evaluation
 § 32
 Zielsetzung
@@ -503,15 +535,6 @@ Schule;
 d.
 die Beschaffung von Steuerungswissen für die Weiterentwicklung des
 kantonalen Bildungssystems.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-10
-
-642.11
-
 § 33
 Inhalt
 1
@@ -540,10 +563,18 @@ Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationst
 3
 Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
 externen Evaluation fest.
-4
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+11
+
+642.11
+
 Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amts für Volksschulen einen Bericht, der seine
 Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
 enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
+4
 
 5 Schulbeteiligte
 5.1 Schülerinnen und Schüler
@@ -556,16 +587,7 @@ Gründe vorliegen.
 Für die Bewilligung von Beurlaubungen sind zuständig:
 a.
 die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-11
-
-642.11
-
 b.
-
 die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung
 von Wochenenden oder Ferien;
 c.
@@ -589,6 +611,14 @@ Elternabende
 1
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+12
+
+642.11
+
 § 39
 Informationspflicht
 1
@@ -602,15 +632,6 @@ Kosten, jedoch maximal CHF 16.– pro Tag. *
 …*
 3
 Für obligatorische 1-tägige Exkursionen werden keine Kostenbeiträge erhoben.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-12
-
-642.11
-
 5.3 Lehrerinnen und Lehrer
 § 40
 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
@@ -647,7 +668,15 @@ c.
 die Leitung und das Protokoll;
 d.
 den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+13
 e.
+
 die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
 
 6 Leitung und Aufsicht
@@ -661,16 +690,7 @@ Sie sind für die pädagogischen, personellen, organisatorischen und
 administrativen Belange ihrer Schulen zuständig.
 b.
 Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-13
-
-642.11
-
 c.
-
 Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
 Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
 d.
@@ -708,7 +728,16 @@ b.
 Sie genehmigt die Stundenpläne.
 c.
 Sie besucht die Lehrerinnen und Lehrer im Unterricht.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+14
+
+642.11
+
 d.
+
 Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
 die Personalakten.
 e.
@@ -724,15 +753,6 @@ Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Eval
 i.
 Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
 Mentoren bei.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-14
-
-642.11
-
 ibis. * Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
 j.
 Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
@@ -755,19 +775,23 @@ p.
 Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
 q.
 Sie leitet das Sekretariat der Schule.
-*
-r.
-Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
+r. * Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
-*
-s.
-Sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
+s. * Sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 § 45a * Jährliche Finanzkompetenz
 1
 Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens
 CHF 1'000.– pro Schule zulasten des Kantons.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+15
+
+642.11
+
 § 46 *
 Schulleitungskonferenz
 1
@@ -781,16 +805,7 @@ Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
 Sekundarschule betreffenden Erlassen Stellung.
 b.
 Sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-15
-
-642.11
-
 c.
-
 Sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
 der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird,
 wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
@@ -827,15 +842,6 @@ möglich.
 Unterrichtsbesuche
 1
 Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchführen.
-2
-Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
-Lehrerinnen und Lehrer.
-§ 50
-Jährliche Finanzkompetenz
-1
-Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000.–
-zulasten des Kantons.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -844,6 +850,15 @@ GS 34.0968
 
 642.11
 
+Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
+Lehrerinnen und Lehrer.
+2
+
+§ 50
+Jährliche Finanzkompetenz
+1
+Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000.–
+zulasten des Kantons.
 6.3 Amt für Volksschulen
 § 51
 Aufgaben
@@ -883,15 +898,6 @@ die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von
 m. die Sicherstellung des Angebots BerufsWegBereitung (BWB) auf der Sekundarstufe I;
 n.
 die Einsetzung der Fachpersonen und Mentorinnen und Mentoren auf Antrag der Schulleitung sowie der Expertinnen und Experten für die Begleitung von Sachgeschäften;
-o.
-die Sicherstellung und Begleitung von Prozess-, Themen- und Betriebsevaluationen;
-p.
-die Kontrolle der Einhaltung von den kantonalen Regelungen;
-q.
-den Erlass von Reglementen für die Schulen nach Rücksprache mit dem
-Schulträger;
-r. * …
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -900,8 +906,16 @@ GS 34.0968
 
 642.11
 
-s.
+o.
 
+die Sicherstellung und Begleitung von Prozess-, Themen- und Betriebsevaluationen;
+p.
+die Kontrolle der Einhaltung von den kantonalen Regelungen;
+q.
+den Erlass von Reglementen für die Schulen nach Rücksprache mit dem
+Schulträger;
+r. * …
+s.
 die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung.
 3
 Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
@@ -924,9 +938,7 @@ e.
 Aussprache mit den Erziehungsberechtigten;
 f.
 schriftlicher Verweis zuhanden der Erziehungsberechtigten;
-*
-g.
-...
+g. * ...
 h.
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
@@ -941,15 +953,6 @@ dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände b
 Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
 des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren
 Schülers verlangen. Die Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass eine solche gerechtfertigt ist.
-§ 53 *
-Massnahmen der Schulleitung
-1
-Die Schulleitung kann folgende Massnahmen ergreifen:
-a.
-zusätzliche Arbeit in der schulfreien Zeit;
-b.
-befristeter Ausschluss von einzelnen Schulfächern;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -958,17 +961,21 @@ GS 34.0968
 
 642.11
 
+§ 53 *
+Massnahmen der Schulleitung
+1
+Die Schulleitung kann folgende Massnahmen ergreifen:
+a.
+zusätzliche Arbeit in der schulfreien Zeit;
+b.
+befristeter Ausschluss von einzelnen Schulfächern;
 c.
-
 Schulausschluss bis zu 10 Schultagen, wobei die Schulleitung für die
 Dauer des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt;
-Versetzung in eine andere Klasse;
-Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
-Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
-
 d.
-e. *
-
+Versetzung in eine andere Klasse;
+e. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
+Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
 § 53a * Massnahmen des Schulrates
 1
 Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Zur Sicherstellung der angemessenen
@@ -990,12 +997,6 @@ Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss §
 Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des
 Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
 
-8 Übergangsbestimmungen
-§ 54
-Spezielle Förderung an der Sekundarschule
-1
-Bis zur Einführung des 2-jährigen Werkjahres wird das Werkjahr im 9. Schuljahr geführt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -1003,11 +1004,16 @@ GS 34.0968
 642.11
 
 19
-2
+8 Übergangsbestimmungen
 
+§ 54
+Spezielle Förderung an der Sekundarschule
+1
+Bis zur Einführung des 2-jährigen Werkjahres wird das Werkjahr im 9. Schuljahr geführt.
+2
 Bis zur Einführung des 2-jährigen Werkjahres werden die Schülerinnen und
 Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer
-Stelle mit Integrativer Schulung in Regelklassen gefördert. 1)
+Stelle mit Integrativer Schulung in Regelklassen gefördert. 2)
 § 54a *
 
 …
@@ -1023,21 +1029,21 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Regierungsratsverordnung vom 16. April 1963 2) über die Aufsicht und das
+Regierungsratsverordnung vom 16. April 1963 3) über die Aufsicht und das
 Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
 b.
-Regierungsratsverordnung vom 4. Dezember 1984 3) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+Regierungsratsverordnung vom 4. Dezember 1984 4) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
 c.
-Verordnung vom 28. August 20014) über das Werkjahr.
+Verordnung vom 28. August 20015) über das Werkjahr.
 § 56
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-1)
 2)
 3)
 4)
+5)
 
 Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 GS 22.426, SGS 647.22
@@ -1052,8 +1058,8 @@ GS 34.0968
 
 20
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1450,7 +1456,7 @@ GS 34.0968
 642.11
 
 21
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1877,7 +1883,7 @@ GS 34.0968
 642.11
 
 22
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2137,6 +2143,66 @@ Inhalt geändert
 
 GS 2021.076
 
+07.12.2021
+
+01.08.2022
+
+§ 11 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 11 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 11b Abs. 1, lit. a.
+
+geändert
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 11b Abs. 1, lit. b.
+
+geändert
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 11b Abs. 1, lit. c.
+
+eingefügt
+
+GS 2021.111
+
+07.12.2021
+
+01.08.2022
+
+§ 13c
+
+eingefügt
+
+GS 2021.111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -2148,7 +2214,7 @@ GS 34.0968
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2366,6 +2432,26 @@ eingefügt
 
 GS 2014.017
 
+§ 11 Abs. 1, lit. c.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.111
+
+§ 11 Abs. 1, lit. d.
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.111
+
 § 11 Abs. 2
 
 18.02.2014
@@ -2516,6 +2602,23 @@ aufgehoben
 
 GS 2014.017
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+24
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 11a Abs. 2, lit. e.
 
 18.02.2014
@@ -2536,23 +2639,6 @@ aufgehoben
 
 GS 2014.017
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-24
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 11b
 
 23.05.2017
@@ -2562,6 +2648,36 @@ Publiziert mit
 eingefügt
 
 GS 2017.029
+
+§ 11b Abs. 1, lit. a.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.111
+
+§ 11b Abs. 1, lit. b.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.111
+
+§ 11b Abs. 1, lit. c.
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.111
 
 § 12
 
@@ -2662,6 +2778,16 @@ GS 2017.019
 eingefügt
 
 GS 2020.054
+
+§ 13c
+
+07.12.2021
+
+01.08.2022
+
+eingefügt
+
+GS 2021.111
 
 Titel 3
 
@@ -2903,6 +3029,23 @@ aufgehoben
 
 GS 35.290
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+25
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 28 Abs. 2, lit. k.
 
 22.12.2015
@@ -2962,23 +3105,6 @@ GS 38.255
 geändert
 
 GS 2018.065
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 39a Abs. 2
 
