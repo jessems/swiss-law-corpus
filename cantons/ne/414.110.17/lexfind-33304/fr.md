@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.17"
 title: "Règlement concernant le Cours de maturité et de sensibilisation à la profession de l’Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208646/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33304"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ interrégional de formation des Montagnes neuchâteloises
 (Ester-CIFOM)
 
 Etat au
-25 mai 2021
+1er août 2022
 
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
 vu l'ordonnance sur la formation professionnelle, du 19 novembre 20032);
@@ -305,6 +305,16 @@ Durée du projet
 Art. 20 Le CMS est prévu pour une durée d'un an. Il débute à la rentrée scolaire
 2012-2013.
 
+Disposition
+transitoire
+
+Art. 20a13) 1Pour la rentrée scolaire 2022-2023, le Cours de maturité et de
+sensibilisation à la profession est dispensé au sein du pôle Santé et Social (ciaprès : pôle) du Centre de formation professionnelle neuchâtelois (ci-après :
+CPNE). Les élèves sont soumis-es au règlement interne du CPNE.
+2
+
+Dès la rentrée 2023-2024, la filière est supprimée; les élèves qui suivent le
+cours durant l’année scolaire 2022-2023, n’ont pas la possibilité de le répéter.
 Entrée en vigueur
 
 Art. 21
@@ -316,5 +326,9 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2012-2013.
 2
 
 Il sera publié dans la Feuille officielle.
+
+13)
+
+Introduit par A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
 
 5
