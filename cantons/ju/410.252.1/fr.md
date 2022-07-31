@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "410.252.1"
-title: "Ordonnance concernant le programme horaire des enseignants de la scolarité obligatoire"
+title: "Ordonnance concernant le programme horaire du personnel de la scolarité obligatoire"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206401/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 410.252.1
 
 Ordonnance
-concernant le programme horaire des enseignants de la
-scolarité obligatoire5)
+concernant le programme horaire du personnel de la
+scolarité obligatoire5)14)
 du 13 juin 2006
 
 Le Gouvernement de la République et Canton du Jura,
@@ -24,8 +24,8 @@ arrête :
 Champ
 d'application
 
-Article premier6) La présente ordonnance concerne le programme horaire
-des enseignants de l'école obligatoire.
+Article premier6)15) La présente ordonnance concerne le programme horaire
+du personnel de la scolarité obligatoire.
 
 Terminologie
 
@@ -125,7 +125,23 @@ par jour au maximum. Dans des cas spéciaux, le Service de l'enseignement
 peut, sur demande, autoriser des dérogations de durée limitée.
 2 …7)
 
-Art. 912)
+Educateurs et
+auxiliaires de vie
+scolaire
+
+Art. 912)16) 1 Pour les éducateurs et les auxiliaires de vie scolaire, le
+programme hebdomadaire à plein temps correspond à celui des enseignants
+au sens de l'article 5.
+2 Puisqu'ils n'effectuent pas l'ensemble des tâches associées à la fonction,
+
+les éducateurs et auxiliaires de vie scolaire engagés à la période voient leur
+temps de travail réduit de 40 %.
+Devoirs
+surveillés
+
+Art. 9a16) Une leçon de devoirs surveillés équivaut à une demi-leçon
+d'enseignement au sens de l'article 5.
+
 Allégement pour
 raison d'âge
 a) dès 50 ans
@@ -155,15 +171,15 @@ Art. 10b9) Le solde du crédit annuel exprimé en leçons existant au moment
 de l'entrée en vigueur des articles 10 et 10a est reporté dans le décompte
 des fluctuations au sens de l'article 6.
 
+3
+
+410.252.1
+
 Clause
 abrogatoire
 
 Art. 11 L'ordonnance du 6 décembre 1978 fixant le nombre des leçons
 obligatoires des enseignants est abrogée.
-
-3
-
-410.252.1
 
 Entrée en
 vigueur
@@ -302,5 +318,10 @@ l'administration cantonale du 27 avril 2016, en vigueur depuis le 1er août 2016
 programme accordés aux enseignants de la scolarité obligatoire, en vigueur depuis le
 1er août 2020 (RSJU 410.252.3)
 13) Introduit par le ch. I de l'ordonnance du 30 mars 2021, en vigueur depuis le 1 er mai 2021
+14) Nouvelle teneur du titre selon le ch. I de l'ordonnance du 21 juin 2022, en vigueur depuis
+le 1er août 2022
+15) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2022, en vigueur depuis le
+1er août 2022
+16) Introduit par le ch. I de l'ordonnance du 21 juin 2022, en vigueur depuis le 1 er août 2022
 
 6
