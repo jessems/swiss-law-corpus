@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/215106/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.03.2022)
+vom 13.11.2013 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -153,7 +153,7 @@ Die Unterstützung einer Kulturinstitution erfolgt durch alle Gemeinden der Regi
 Art. 10
 Kulturinstitutionen, Standortgemeinde, Teilregionen
 1
-Der Anhang bezeichnet für jede Region
+Der Anhang 1 bezeichnet für jede Region *
 a
 
 die Kulturinstitutionen, die mit Betriebsbeiträgen des Kantons und der
@@ -164,7 +164,7 @@ c
 allfällige Teilregionen und die den einzelnen Teilregionen angehörenden
 Gemeinden.
 2
-Ist die Region in Teilregionen unterteilt, bezeichnet der Anhang die Kulturinstitutionen und deren Standortgemeinden für jede Teilregion.
+Ist die Region in Teilregionen unterteilt, bezeichnet der Anhang 1 die Kulturinstitutionen und deren Standortgemeinden für jede Teilregion. *
 1)
 2)
 
@@ -827,14 +827,38 @@ dem 1. Januar 2021 nach den Bestimmungen der kantonalen Kulturförderungsgesetzg
 Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund dieser Änderung werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich nach
 Artikel 29b FILAG angerechnet.
 
-A1 Anhang 1: zu Artikel 10 *
-Art. A1-1 * Region Biel/Bienne-Seeland-Jura Bernois
+T3 Übergangsbestimmung der Änderung vom 08.06.2022 *
+Art. T3-1 *
 1
-Zur Region Biel/Bienne-Seeland-Jura Bernois gehören die Gemeinden nach
-Anhang 1 Ziffer 1 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)1). Sie ist unterteilt in zwei Teilregionen.
+Die Betriebsbeiträge an die Kulturinstitutionen nach Artikel A1-1 Absatz 5
+Buchstabe b sowie nach Artikel A1-4 Absatz 2 Buchstabe b und n werden bis
+am 31. Dezember 2023 nach den Bestimmungen des bisherigen Rechts ausgerichtet.
 2
 
+Die Betriebsbeiträge an die Kulturinstitutionen nach Artikel A1-1 Absatz 4
+Buchstabe k und Absatz 5 Buchstabe c sowie nach Artikel A1-4 Absatz 2
+Buchstabe q bis t werden ab dem 1. Januar 2024 nach den Bestimmungen dieser Änderung ausgerichtet.
+3
+
+Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund dieser Änderung werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich nach
+Artikel 29b FILAG angerechnet.
+
+A1 Anhang 1: zu Artikel 10 *
+Art. A1-1 * Region Biel/Bienne-Seeland-Jura bernois *
+1
+Zur Region Biel/Bienne-Seeland-Jura bernois gehören die Gemeinden nach
+Artikel A1-1 Absatz 2 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)1). Sie ist unterteilt in zwei Teilregionen. *
+2
+
+1)
+
 Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
+
+BSG 170.211
+
+17
+
+423.411.1
 
 Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen,
 Epsach, Erlach, Leubringen, Finsterhennen, Gals, Gampelen, Grossaffoltern,
@@ -852,22 +876,13 @@ Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortéber
 Péry-La Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan
 (BE), Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE),
 Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse, Villeret. *
-
-1)
-
-BSG 170.211
-
-17
-
-423.411.1
-
 4
 
-Folgende Kulturinstitutionen werden in der gesamten Region Biel/BienneSeeland-Jura Bernois unterstützt: *
-a
+Folgende Kulturinstitutionen werden in der gesamten Region Biel/BienneSeeland-Jura bernois unterstützt: *
+a*
 b*
 c
-d
+d*
 e*
 f*
 g*
@@ -881,17 +896,22 @@ Photoforum Pasquart (Standortgemeinde Biel/Bienne),
 La Grenouille - Theaterzentrum junges Publikum Biel / Centre théâtre jeune public Bienne (Standortgemeinde Biel/Bienne),
 h
 Bieler Fototage (Standortgemeinde Biel/Bienne),
-i
-Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne).
+i * Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne),
+k * KartellCulturel (Standortgemeinde Biel/Bienne, Nidau).
 5
 Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Seeland unterstützt:
 a
-b
-
 Kulturfabrik KUFA (Standortgemeinde Lyss),
-Kultur Kreuz Nidau (Standortgemeinde Nidau).
+b* …
+c * Centre Albert Anker (Standortgemeinde Ins).
+
+423.411.1
+
+18
+
 6
-Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura Bernois unterstützt:
+
+Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura bernois unterstützt: *
 a
 b
 c
@@ -899,11 +919,6 @@ d
 e
 f
 g
-h
-i
-k
-l
-m
 
 Centre de culture et de loisirs (Standortgemeinde Saint-Imier),
 Centre culturel de la Prévôté (Standortgemeinde Moutier),
@@ -912,22 +927,19 @@ Centre culturel Le Royal (Standortgemeinde Tavannes),
 Zeitschrift «Intervalles» (Standortgemeinde Plateau de Diesse),
 Musée de St-Imier (Standortgemeinde Saint-Imier),
 Musée d'Art et d'Histoire de la Neuveville (Standortgemeinde La Neuveville),
-Musée du Tour automatique et d'Histoire de Moutier (Standortgemeinde
+h * Musée du Tour automatique et d'Histoire de Moutier (Standortgemeinde
 Moutier),
-Regionalbibliothek St-Imier (Standortgemeinde Saint-Imier),
+i * Regionalbibliothek St-Imier (Standortgemeinde Saint-Imier),
+k
 Regionalbibliothek Moutier (Standortgemeinde Moutier),
+l
 Regionalbibliothek Tavannes (Standortgemeinde Tavannes),
-Regionalbibliothek La Neuveville (Standortgemeinde La Neuveville).
-
+m Regionalbibliothek La Neuveville (Standortgemeinde La Neuveville).
 Art. A1-2 * Region Oberaargau
 1
-Zur Region Oberaargau gehören die Gemeinden nach Anhang 1 Ziffer 2
-RKV.
-
-423.411.1
+Zur Region Oberaargau gehören die Gemeinden nach Artikel A1-2 Absatz 2
+RKV. *
 2
-
-18
 
 Folgende Kulturinstitutionen werden in der Region Oberaargau unterstützt:
 
@@ -945,7 +957,8 @@ Kulturzentrum Chrämerhuus (Standortgemeinde Langenthal).
 
 Art. A1-3 * Region Emmental
 1
-Zur Region Emmental gehören die Gemeinden nach Anhang 1 Ziffer 3 RKV.
+Zur Region Emmental gehören die Gemeinden nach Artikel A1-3 Absatz 2
+RKV. *
 2
 
 Folgende Kulturinstitutionen werden in der Region Emmental unterstützt:
@@ -966,21 +979,25 @@ Regionalmuseum Chüechlihus (Standortgemeinde Langnau),
 Museum Franz Gertsch (Standortgemeinde Burgdorf),
 Gotthelf Zentrum Emmental Lützelflüh (Standortgemeinde Lützelflüh).
 
+19
+
+423.411.1
+
 Art. A1-4 * Region Bern-Mittelland
 1
-Zur Region Bern-Mittelland gehören die Gemeinden nach Anhang 1 Ziffer 4
-RKV.
+Zur Region Bern-Mittelland gehören die Gemeinden nach Artikel A1-4 Absatz
+2 RKV. *
 2
 
 Folgende Kulturinstitutionen werden in der Region Bern-Mittelland unterstützt:
 
 a
-b
+b*
 c
 d
-e
-f
-g
+e*
+f*
+g*
 h
 i
 k
@@ -989,30 +1006,35 @@ m
 n*
 o*
 p*
+q*
+r*
+s*
+t*
 
 BeJazz (Standortgemeinde Köniz),
-Berner Kammerorchester (Standortgemeinde Bern),
+…
 Bernisches Historisches Museum (Standortgemeinde Bern),
 Buskers Bern (Standortgemeinde Bern),
-CAMERATA BERN (Standortgemeinde Bern),
-DAS Theater an der Effingerstrasse (Standortgemeinde Bern),
-Konzert Theater Bern (Standortgemeinde Bern),
+Camerata Bern (Standortgemeinde Bern),
+Das Theater an der Effingerstrasse (Standortgemeinde Bern),
+Bühnen Bern (Standortgemeinde Bern),
 Kornhausbibliothek (Standortgemeinde Bern),
 Kornhausforum (Standortgemeinde Bern),
 Kulturhof Schloss Köniz (Standortgemeinde Köniz),
 La Cappella (Standortgemeinde Bern),
 Mühle Hunziken (Standortgemeinde Rubigen),
-Reberhaus Bolligen (Standortgemeinde Bolligen),
+…
 Swiss Jazz Orchestra (Standortgemeinde Bern),
-Schloss Jegenstorf (Standortgemeinde Jegenstorf).
-
-19
-
-423.411.1
+Museum Schloss Jegenstorf (Standortgemeinde Jegenstorf),
+Bären Buchsi (Standortgemeinde Münchenbuchsee),
+Heitere Fahne (Standortgemeinde Bern, Köniz),
+Berner Puppen Theater (Standortgemeinde Bern),
+Kulturfabrikbiglen (Standortgemeinde Biglen, Jaberg, Konolfingen, Landiswil, Muri bei Bern, Oberdiessbach, Oberthal).
 
 Art. A1-5 * Region Thun Oberland-West
 1
-Zur Region Thun Oberland-West gehören die Gemeinden nach Anhang 1 Ziffer 5 RKV. Sie ist unterteilt in drei Teilregionen.
+Zur Region Thun Oberland-West gehören die Gemeinden nach Artikel A1-5
+Absatz 2 RKV. Sie ist unterteilt in drei Teilregionen. *
 2
 
 Zur Teilregion Thun gehören folgende Gemeinden:
@@ -1022,6 +1044,10 @@ Wattenwil, Zwieselberg. *
 3
 
 Zur Teilregion Frutigen-Niedersimmental gehören folgende Gemeinden:
+
+423.411.1
+
+20
 
 Adelboden, Aeschi bei Spiez, Därstetten, Diemtigen, Erlenbach im Simmental,
 Frutigen, Kandergrund, Kandersteg, Krattigen, Oberwil im Simmental, Reichenbach im Kandertal, Spiez, Wimmis.
@@ -1069,14 +1095,10 @@ Gstaad Menuhin Festival (Standortgemeinde Saanen),
 Sommets musicaux de Gstaad (Standortgemeinde Saanen),
 Jazz Tage Lenk (Standortgemeinde Lenk).
 
-423.411.1
-
-20
-
 Art. A1-6 * Region Oberland-Ost
 1
-Zur Region Oberland-Ost gehören die Gemeinden nach Anhang 1 Ziffer 6
-RKV.
+Zur Region Oberland-Ost gehören die Gemeinden nach Artikel A1-6 Absatz 2
+RKV. *
 2
 
 Folgende Kulturinstitutionen werden in der Region Oberland-Ost unterstützt:
@@ -1093,15 +1115,17 @@ Musikfestwoche Meiringen (Standortgemeinde Meiringen),
 Stiftung Holzbildhauerei Brienz (Standortgemeinde Brienz),
 Bödeli Bibliothek Interlaken (Standortgemeinde Interlaken, Matten, Unterseen).
 
+21
 Bern, 13. November 2013
 
+423.411.1
 Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
 
-21
-
 423.411.1
+
+22
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1320,9 +1344,9 @@ geändert
 
 20-001
 
-423.411.1
+23
 
-22
+423.411.1
 
 Beschluss
 27.11.2019
@@ -1368,6 +1392,14 @@ Inkrafttreten
 02.02.2022
 02.02.2022
 02.02.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
 
 01.01.2021
 01.11.2021
@@ -1391,6 +1423,24 @@ Inkrafttreten
 01.03.2022
 01.03.2022
 01.03.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+08.06.2022
+
+01.08.2022
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
 
 Element
 Art. A1-3 Abs. 2,
@@ -1425,6 +1475,20 @@ Art. 16 Abs. 2a
 Art. 16 Abs. 3
 Art. 38 Abs. 3
 Art. 38 Abs. 4, b
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Titel T3
+Art. T3-1
+Art. A1-1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 4
+Art. A1-1 Abs. 4,
+a
+Art. A1-1 Abs. 4,
+d
+Art. A1-1 Abs. 4, i
+Art. A1-1 Abs. 4,
+k
 
 Änderung
 geändert
@@ -1470,6 +1534,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 
 20-133
 21-067
@@ -1493,8 +1565,190 @@ geändert
 22-010
 22-010
 22-010
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
+22-048
 
-23
+geändert
+
+22-048
+
+geändert
+eingefügt
+
+22-048
+22-048
+
+423.411.1
+
+24
+
+Beschluss
+08.06.2022
+
+Inkrafttreten
+01.08.2022
+
+08.06.2022
+
+01.08.2022
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+08.06.2022
+
+01.08.2022
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+08.06.2022
+
+01.08.2022
+
+08.06.2022
+
+01.08.2022
+
+08.06.2022
+
+01.08.2022
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+08.06.2022
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+
+Element
+Art. A1-1 Abs. 5,
+b
+Art. A1-1 Abs. 5,
+c
+Art. A1-1 Abs. 6
+Art. A1-1 Abs. 6,
+h
+Art. A1-1 Abs. 6, i
+Art. A1-2 Abs. 1
+Art. A1-3 Abs. 1
+Art. A1-4 Abs. 1
+Art. A1-4 Abs. 2,
+b
+Art. A1-4 Abs. 2,
+e
+Art. A1-4 Abs. 2, f
+Art. A1-4 Abs. 2,
+g
+Art. A1-4 Abs. 2,
+n
+Art. A1-4 Abs. 2,
+p
+Art. A1-4 Abs. 2,
+q
+Art. A1-4 Abs. 2, r
+Art. A1-4 Abs. 2,
+s
+Art. A1-4 Abs. 2, t
+Art. A1-5 Abs. 1
+Art. A1-6 Abs. 1
+
+Änderung
+aufgehoben
+
+BAG-Fundstelle
+22-048
+
+eingefügt
+
+22-048
+
+geändert
+geändert
+
+22-048
+22-048
+
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+22-048
+22-048
+22-048
+22-048
+22-048
+
+geändert
+
+22-048
+
+geändert
+geändert
+
+22-048
+22-048
+
+aufgehoben
+
+22-048
+
+geändert
+
+22-048
+
+eingefügt
+
+22-048
+
+eingefügt
+eingefügt
+
+22-048
+22-048
+
+eingefügt
+geändert
+geändert
+
+22-048
+22-048
+22-048
+
+25
 
 423.411.1
 
@@ -1503,6 +1757,8 @@ Element
 Erlass
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, e
+Art. 10 Abs. 1
+Art. 10 Abs. 2
 Art. 16 Abs. 2, a
 Art. 16 Abs. 2, a
 Art. 16 Abs. 2, b
@@ -1535,18 +1791,18 @@ Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
 Titel A1
 Titel A1
 Art. A1-1
-Art. A1-1
-Art. A1-1 Abs. 2
-Art. A1-1 Abs. 3
-Art. A1-1 Abs. 4
 
 Beschluss
 13.11.2013
 27.11.2019
 27.11.2019
+08.06.2022
+08.06.2022
 06.12.2017
 02.02.2022
 06.12.2017
@@ -1579,18 +1835,18 @@ Beschluss
 23.05.2018
 27.11.2019
 27.11.2019
+08.06.2022
+08.06.2022
 14.05.2014
 09.09.2015
 17.09.2014
-09.09.2015
-28.10.2015
-12.11.2014
-27.11.2019
 
 Inkrafttreten
 01.01.2014
 01.04.2020
 01.04.2020
+01.08.2022
+01.08.2022
 01.03.2018
 01.03.2022
 01.03.2018
@@ -1623,13 +1879,11 @@ Inkrafttreten
 01.07.2018
 01.04.2020
 01.04.2020
+01.08.2022
+01.08.2022
 01.07.2014
 01.11.2015
 01.12.2014
-01.11.2015
-01.01.2016
-01.01.2015
-01.04.2020
 
 Änderung
 Erstfassung
@@ -1640,21 +1894,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -1663,6 +1902,25 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1670,15 +1928,13 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 13-103
 20-001
 20-001
+22-048
+22-048
 18-003
 22-010
 18-003
@@ -1711,25 +1967,47 @@ BAG-Fundstelle
 18-041
 20-001
 20-001
+22-048
+22-048
 14-50
 15-63
 14-83
-15-63
-15-89
-14-111
-20-001
 
 423.411.1
 Element
+Art. A1-1
+Art. A1-1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 2
+Art. A1-1 Abs. 3
+Art. A1-1 Abs. 4
+Art. A1-1 Abs. 4
+Art. A1-1 Abs. 4,
+a
 Art. A1-1 Abs. 4,
 b
+Art. A1-1 Abs. 4,
+d
 Art. A1-1 Abs. 4,
 e
 Art. A1-1 Abs. 4, f
 Art. A1-1 Abs. 4,
 g
+Art. A1-1 Abs. 4, i
+Art. A1-1 Abs. 4,
+k
+Art. A1-1 Abs. 5,
+b
+Art. A1-1 Abs. 5,
+c
+Art. A1-1 Abs. 6
+Art. A1-1 Abs. 6,
+h
+Art. A1-1 Abs. 6, i
 Art. A1-2
+Art. A1-2 Abs. 1
 Art. A1-3
+Art. A1-3 Abs. 1
 Art. A1-3 Abs. 2,
 c
 Art. A1-3 Abs. 2,
@@ -1740,67 +2018,153 @@ g
 Art. A1-4
 Art. A1-4
 Art. A1-4
+Art. A1-4 Abs. 1
 Art. A1-4 Abs. 2,
-n
-Art. A1-4 Abs. 2,
-o
-Art. A1-4 Abs. 2,
-p
-Art. A1-5
-Art. A1-5 Abs. 2
-Art. A1-6
-Art. A1-6 Abs. 2,
-d
-Art. A1-6 Abs. 2,
-e
+b
 
-24
+26
 Beschluss
+09.09.2015
+08.06.2022
+08.06.2022
+28.10.2015
+12.11.2014
 27.11.2019
+08.06.2022
+08.06.2022
 
 Inkrafttreten
+01.11.2015
+01.08.2022
+01.08.2022
+01.01.2016
+01.01.2015
 01.04.2020
+01.08.2022
+01.08.2022
 
 Änderung
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
-20-001
-
-27.11.2019
-
-01.04.2020
-
-geändert
-
-20-001
-
-27.11.2019
-27.11.2019
-
-01.04.2020
-01.04.2020
-
-geändert
-geändert
-
-20-001
-20-001
-
-09.09.2015
-09.09.2015
-27.11.2019
-
-01.11.2015
-01.11.2015
-01.04.2020
-
-geändert
-geändert
-geändert
-
 15-63
+22-048
+22-048
+15-89
+14-111
+20-001
+22-048
+22-048
+
+27.11.2019
+
+01.04.2020
+
+geändert
+
+20-001
+
+08.06.2022
+
+01.08.2022
+
+geändert
+
+22-048
+
+27.11.2019
+
+01.04.2020
+
+geändert
+
+20-001
+
+27.11.2019
+27.11.2019
+
+01.04.2020
+01.04.2020
+
+geändert
+geändert
+
+20-001
+20-001
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+geändert
+eingefügt
+
+22-048
+22-048
+
+08.06.2022
+
+01.08.2022
+
+aufgehoben
+
+22-048
+
+08.06.2022
+
+01.08.2022
+
+eingefügt
+
+22-048
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+geändert
+geändert
+
+22-048
+22-048
+
+08.06.2022
+09.09.2015
+08.06.2022
+09.09.2015
+08.06.2022
+27.11.2019
+
+01.08.2022
+01.11.2015
+01.08.2022
+01.11.2015
+01.08.2022
+01.04.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-048
 15-63
+22-048
+15-63
+22-048
 20-001
 
 27.11.2019
@@ -1826,22 +2190,100 @@ eingefügt
 14.05.2014
 17.09.2014
 09.09.2015
-23.05.2018
+08.06.2022
+08.06.2022
 
 01.07.2014
 01.12.2014
 01.11.2015
-01.07.2018
+01.08.2022
+01.08.2022
 
 eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 
 14-50
 14-83
 15-63
+22-048
+22-048
+
+27
+Element
+Art. A1-4 Abs. 2,
+e
+Art. A1-4 Abs. 2, f
+Art. A1-4 Abs. 2,
+g
+Art. A1-4 Abs. 2,
+n
+Art. A1-4 Abs. 2,
+n
+Art. A1-4 Abs. 2,
+o
+Art. A1-4 Abs. 2,
+p
+Art. A1-4 Abs. 2,
+p
+Art. A1-4 Abs. 2,
+q
+Art. A1-4 Abs. 2, r
+Art. A1-4 Abs. 2,
+s
+Art. A1-4 Abs. 2, t
+Art. A1-5
+Art. A1-5 Abs. 1
+Art. A1-5 Abs. 2
+Art. A1-6
+Art. A1-6 Abs. 1
+Art. A1-6 Abs. 2,
+d
+Art. A1-6 Abs. 2,
+e
+
+423.411.1
+Beschluss
+08.06.2022
+
+Inkrafttreten
+01.08.2022
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-048
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+geändert
+geändert
+
+22-048
+22-048
+
+23.05.2018
+
+01.07.2018
+
+geändert
+
 18-041
+
+08.06.2022
+
+01.08.2022
+
+aufgehoben
+
+22-048
 
 23.05.2018
 
@@ -1859,24 +2301,64 @@ eingefügt
 
 18-041
 
+08.06.2022
+
+01.08.2022
+
+geändert
+
+22-048
+
+08.06.2022
+
+01.08.2022
+
+eingefügt
+
+22-048
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+eingefügt
+eingefügt
+
+22-048
+22-048
+
+08.06.2022
 09.09.2015
+08.06.2022
 27.11.2019
 09.09.2015
+08.06.2022
 27.11.2019
 
+01.08.2022
 01.11.2015
+01.08.2022
 01.04.2020
 01.11.2015
+01.08.2022
 01.04.2020
 
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 
+22-048
 15-63
+22-048
 20-001
 15-63
+22-048
 20-001
 
 27.11.2019
