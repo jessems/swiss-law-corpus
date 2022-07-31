@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20161001/it/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20161001-it-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20220801/it/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20220801-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’esame dell’impatto sull’ambiente
 
 (OEIA)
 
-del 19 ottobre 1988 (Stato 1° ottobre 2016)
+del 19 ottobre 1988 (Stato 1° agosto 2022)
 
 Il Consiglio federale svizzero,
 
@@ -278,7 +278,7 @@ Se accerta che la realizzazione del progetto implica una delle seguenti autorizz
 
 ###### Art. 23 Modificazione del diritto vigente
 
-### ..[^41]
+...[^41]
 
 ###### Art. 24[^42] Disposizione transitoria della modifica del 17 agosto 2016
 
@@ -290,7 +290,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1989.
 
 Allegato
 
-(art. 1, 2, 5, 6, 10, 12, 12*a*, 12*b*, 13 e 14)
+(art. 1, 2, 5, 6, 10, 12, 12*a*, 12*b*, 13, 14)
 
 # Impianti sottoposti all’esame e procedura decisiva
 
@@ -332,17 +332,23 @@ Allegato
 | <sup>a)</sup>Se la procedura d’approvazione dei piani e la procedura d’approvazione del regolamento d’esercizio sono svolte congiuntamente o se viene svolta una sola procedura, lo stesso vale anche per l’EIA. |  |  |
 | <sup>b)</sup>Sono considerati movimenti di volo ogni atterraggio e ogni decollo; le manovre di riattaccata contano come due movimenti di volo. |  |  |
 
+### 15 Sistemi di trasporto merci sotterranei
+
+| N. | Tipo d’impianto | Procedura |
+|---|---|---|
+| 15.1 | Impianti intercantonali per il trasporto merci sotterraneo | *Esame plurifase* 1<sup>a</sup> fase:<br>il Consiglio federale adotta il piano settoriale dei trasporti, parte Trasporto merci sotterraneo (art. 21 cpv. 1 O del 28 giu. 2000[^48] sulla pianificazione del territorio) 2<sup>a</sup> fase: <br>l’autorità competente approva i piani (art. 9 cpv. 1 LF del 17. dic. 2021[^49] sul trasporto di merci sotterraneo) |
+
 ## 2 Energia
 
 ### 21 Produzione d’energia
 
 | N. | Tipo d’impianto<sup>a)</sup> | Procedura |
 |---|---|---|
-| 21.1 | Impianti per l’impiego dell’energia nucleare, per l’estrazione, la produzione, l’utilizzazione, il trattamento e il deposito di materiali radioattivi | Esame plurifase 1<sup>a</sup> fase:<br>procedura per il rilascio dell’autorizzazione di massima (art. 12 segg. LF del 21 mar. 2003[^48] sull’energia nucleare) 2<sup>a</sup> fase:<br>Procedura per il rilascio della licenza di costruzione (art. 15 segg.LF del 21 mar. 2003 sull’energia nucleare) |
+| 21.1 | Impianti per l’impiego dell’energia nucleare, per l’estrazione, la produzione, l’utilizzazione, il trattamento e il deposito di materiali radioattivi | Esame plurifase 1<sup>a</sup> fase:<br>procedura per il rilascio dell’autorizzazione di massima (art. 12 segg. LF del 21 mar. 2003[^50] sull’energia nucleare) 2<sup>a</sup> fase:<br>Procedura per il rilascio della licenza di costruzione (art. 15 segg.LF del 21 mar. 2003 sull’energia nucleare) |
 | 21.2 | *) Impianto termico per la produzione di energia, con una potenza di combustione o di pirolisi a. superiore a 50 MWth in caso di vettori energetici fossilib. superiore a 20 MWth in caso di vettori energetici rinnovabilic. superiore a 20 MWth in caso di vettori energetici combinati (fossili e rinnovabili) | Determinata dal diritto cantonale |
 | 21.2*a* | Impianto di fermentazione con una capacità di trattamento superiore a 5000 t di sostrato (sostanza fresca) all’anno | Determinata dal diritto cantonale |
 | 21.3 | Centrale idroelettrica a bacino d’accumulazione, centrale idroelettrica a filo d’acqua nonché centrale elettrica ad accumulazione / pompaggio con una potenza installata superiore a 3 MW |  |
-|  | su corsi d’acqua internazionali nonché su sezioni di corsi d’acqua che si trovano in più Cantoni e per le quali i Cantoni non riescono a intendersi sulla concessione dei diritti d’acqua | Procedura per il rilascio della concessione e per l’approvazione dei piani (art. 38 cpv. 2 e 3 nonché art. 62 LF del 22 dic. 1916[^49] sull’utilizzazione delle forze idriche, LUFI) |
+|  | su corsi d’acqua internazionali nonché su sezioni di corsi d’acqua che si trovano in più Cantoni e per le quali i Cantoni non riescono a intendersi sulla concessione dei diritti d’acqua | Procedura per il rilascio della concessione e per l’approvazione dei piani (art. 38 cpv. 2 e 3 nonché art. 62 LF del 22 dic. 1916[^51] sull’utilizzazione delle forze idriche, LUFI) |
 |  | *) sugli altri corsi d’acqua | Procedura per il rilascio della concessione (art. 38 cpv. 1 e 2 LUFI) o altra procedura conforme al diritto cantonale, qualora a una comunità il diritto d’utilizzazione sia accordato sotto una forma diversa da quella della concessione (art. 3 cpv. 2 LUFI). Nel caso in cui i Cantoni prevedano una procedura a due fasi: 2<sup>a</sup> fase: determinata dal diritto cantonale |
 | 21.4 | Impianto geotermico (compresi gli impianti che sfruttano il calore delle acque sotterranee) di più di 5 MWth | Determinata dal diritto cantonale |
 | 21.5 | … |  |
@@ -356,8 +362,8 @@ Allegato
 
 | N. | Tipo d’impianto | Procedura |
 |---|---|---|
-| 22.1 | Condotta ai sensi dell’articolo 1 della legge del 4 ott. 1963[^50] sugli impianti di trasporto in condotta (LITC), per la quale è necessaria una procedura ordinaria di approvazione dei piani | L’autorità di vigilanza approva i piani (art. 2 cpv. 1 LITC) |
-| 22.2 | Linea aerea ad alta tensione o cavo interrato ad alta tensione, dimensionati per tensioni pari a 220 kV e più | L’autorità competente approva i piani (art. 16 cpv. 1 della LF del 24 giu. 1902[^51] sugli impianti elettrici) |
+| 22.1 | Condotta ai sensi dell’articolo 1 della legge del 4 ott. 1963[^52] sugli impianti di trasporto in condotta (LITC), per la quale è necessaria una procedura ordinaria di approvazione dei piani | L’autorità di vigilanza approva i piani (art. 2 cpv. 1 LITC) |
+| 22.2 | Linea aerea ad alta tensione o cavo interrato ad alta tensione, dimensionati per tensioni pari a 220 kV e più | L’autorità competente approva i piani (art. 16 cpv. 1 della LF del 24 giu. 1902[^53] sugli impianti elettrici) |
 | 22.3 | Serbatoi per il deposito di gas, combustibili o carburanti, con una capacità superiore a 50 000 m<sup>3</sup> di gas o 5000 m<sup>3</sup> di liquido in condizioni normali | Determinata dal diritto cantonale |
 
 ## 3 Costruzioni idrauliche
@@ -386,7 +392,7 @@ Allegato
 
 | N. | Tipo d’impianto | Procedura |
 |---|---|---|
-| 50.1 | Piazza d’armi, di tiro e d’esercitazione dell’esercito | Il Dipartimento federale della difesa, della protezione della popolazione e dello sport approva i piani (art. 126 cpv. 1 della legge militare del 3 feb. 1995[^52]) |
+| 50.1 | Piazza d’armi, di tiro e d’esercitazione dell’esercito | Il Dipartimento federale della difesa, della protezione della popolazione e dello sport approva i piani (art. 126 cpv. 1 della legge militare del 3 feb. 1995[^54]) |
 | 50.2 | Centro logistico | Il Dipartimento federale della difesa, della protezione della popolazione e dello sport approva i piani (art. 126 cpv. 1 della legge militare del 3 feb. 1995) |
 | 50.3 | Aerodromi militari | Il Dipartimento federale della difesa, della protezione della popolazione e dello sport approva i piani (art. 126 cpv. 1 della legge militare del 3 feb. 1995) |
 | 50.4 | Impianti e opere dell’esercito assimilabili a impianti descritti nel presente allegato | Il Dipartimento federale della difesa, della protezione della popolazione e dello sport approva i piani (art. 126 cpv. 1 della legge militare del 3 feb. 1995) |
@@ -395,7 +401,7 @@ Allegato
 
 | N. | Tipo d’impianto | Procedura |
 |---|---|---|
-| 60.1 | Impianto a fune soggetto a concessione federale | Approvazione dei piani (art. 3 cpv. 1 della legge del 23 giu. 2006[^53] sugli impianti a fune) |
+| 60.1 | Impianto a fune soggetto a concessione federale | Approvazione dei piani (art. 3 cpv. 1 della legge del 23 giu. 2006[^55] sugli impianti a fune) |
 | 60.2 | Sciovie per la valorizzazione di nuove zone o per il collegamento di regioni sciistiche | Determinata dal diritto cantonale |
 | 60.3 | Modificazioni del terreno superiori a 5000 m<sup>2</sup> per impianti sciistici | Determinata dal diritto cantonale |
 | 60.4 | Impianto d’innevamento con superficie innevabile superiore a 50 000 m<sup>2</sup> | Determinata dal diritto cantonale |
@@ -443,10 +449,10 @@ Allegato
 | 80.1 | Migliorie fondiarie integrali:a. migliorie fondiarie integrali superiori a 400 hab. migliorie fondiarie integrali con irrigazione o drenaggio di terre agricole superiori a 20 ha o modificazioni del terreno superiori a 5 hac. progetti di bonifica agraria generale superiori a 400 ha | Determinata dal diritto cantonale |
 | 80.2 | Progetti di allacciamento forestale di più di 400 ha | Determinata dal diritto cantonale |
 | 80.3 | Cava di ghiaia, sabbia o pietre e altre aziende d’estrazione di materiali non destinati alla produzione di energia, con un volume globale asportabile superiore a 300 000 m<sup>3</sup> | Determinata dal diritto cantonale |
-| 80.4 | Impianto per l’allevamento di bestiame da reddito agricolo se la capacità complessiva dell’esercizio supera 125 unità di bestiame grosso (UBG). Sono eccettuate le stalle per alpeggio. Gli animali che consumano foraggio grezzo sono calcolati in base a mezzo coefficiente UBG conformemente all’ordinanza del 7 dicembre 1998[^54] sulla terminologia agricola | Determinata dal diritto cantonale |
+| 80.4 | Impianto per l’allevamento di bestiame da reddito agricolo se la capacità complessiva dell’esercizio supera 125 unità di bestiame grosso (UBG). Sono eccettuate le stalle per alpeggio. Gli animali che consumano foraggio grezzo sono calcolati in base a mezzo coefficiente UBG conformemente all’ordinanza del 7 dicembre 1998[^56] sulla terminologia agricola | Determinata dal diritto cantonale |
 | 80.5 | Centro commerciale e mercato specializzato con superficie di vendita superiore a 7500 m<sup>2</sup> | Determinata dal diritto cantonale |
 | 80.6 | Piazza per il trasbordo di merci e centro di distribuzione, con superficie di deposito superiore a 20 000 m<sup>2</sup> o volume di deposito superiore a 120 000 m<sup>3</sup> | Determinata dal diritto cantonale |
-| 80.7 | Impianti di radiocomunicazioni fissi[^55] (soltanto impianti di trasmissione) con una potenza irradiata pari o superiore a 500 kW | Determinata dal diritto cantonale |
+| 80.7 | Impianti di radiocomunicazioni fissi[^57] (soltanto impianti di trasmissione) con una potenza irradiata pari o superiore a 500 kW | Determinata dal diritto cantonale |
 | 80.8 | ... |  |
 | 80.9 | Impianti di captazione o di ravvenamento delle acque sotterranee con un volume annuo di acqua estratta o alimentata pari o superiore a 10 milioni di m<sup>3</sup> | Determinata dal diritto cantonale |
 
@@ -470,7 +476,7 @@ Allegato
 [^18]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 [^19]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 [^20]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
-[^21]: Nuovo testo giusta il n. 6 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^21]: Nuovo testo giusta l’all. n. 6 all’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
 [^22]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 [^23]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 [^24]: Introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261). Abrogato dal n. I dell’O del 19 set. 2008, con effetto dal 1° dic. 2008 (RU 2008 4621).
@@ -491,17 +497,19 @@ Allegato
 [^39]: RS 814.01
 [^40]: Nuovo testo giusta il n. I 12 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 [^41]: Le mod. possono essere consultate alla RU 1988 1931.
-[^42]: Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ago. 2016, in vigore dal 1° ott. 2016 (RU 2016 3215).
+[^42]: Nuovo testo giusta l’all. n. II 2 all’O del 17 ago. 2016, in vigore dal 1° ott. 2016 (RU 2016 3215).
 [^43]: RS 725.11
 [^44]: RS 725.116.2
 [^45]: RS 742.101
 [^46]: RS 747.201
 [^47]: RS 748.0
-[^48]: RS 732.1
-[^49]: RS 721.80
-[^50]: RS 746.1
-[^51]: RS 734.0
-[^52]: RS 510.10
-[^53]: RS 743.01
-[^54]: RS 910.91
-[^55]: Per le definizioni vedi l’art. 2 dell’O del 25 nov. 2015 sugli impianti di telecomunicazione(RS 784.101.2).
+[^48]: RS 700.1
+[^49]: RS 749.1
+[^50]: RS 732.1
+[^51]: RS 721.80
+[^52]: RS 746.1
+[^53]: RS 734.0
+[^54]: RS 510.10
+[^55]: RS 743.01
+[^56]: RS 910.91
+[^57]: Per le definizioni vedi l’art. 2 dell’O del 25 nov. 2015 sugli impianti di telecomunicazione(RS 784.101.2).

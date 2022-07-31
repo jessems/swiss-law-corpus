@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20161001/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20161001-fr-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20220801-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>relative à l’étude de l’impact sur l’environnement
 
 (OEIE)
 
-du 19 octobre 1988 (Etat le 1<sup>er</sup> octobre 2016)
+du 19 octobre 1988 (Etat le 1<sup>er</sup> août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -38,7 +38,7 @@ Les installations mentionnées en annexe sont soumises à une étude de l’impa
 
 La modification d’une installation mentionnée dans l’annexe de la présente ordonnance est soumise à une EIE si:
 
-- a. elle consiste en une transformation ou un agrandissement considérables de l’installation, ou si elle change notablement son mode d’exploitation; et
+- a. elle consiste en une transformation ou un agrandissement considérables de l’installation, ou si elle change notablement son mode d’exploitation, et
 - b. elle doit être autorisée dans le cadre de la procédure qui serait décisive s’il s’agissait de construire l’installation (art. 5).
 
 <sup>2</sup>
@@ -128,7 +128,7 @@ Quiconque demande un permis de construire ou de modifier une installation («req
 L’enquête préliminaire, le cahier des charges et le rapport d’impact sont établis conformément aux directives d’aide à l’exécution édictées par l’OFEV lorsque:[^14]
 
 - a. l’EIE est effectuée par une autorité fédérale;
-- b.[^15] le rapport d’impact concerne une installation pour laquelle l’annexe prévoit que l’OFEV doit être consulté; ou
+- b.[^15] le rapport d’impact concerne une installation pour laquelle l’annexe prévoit que l’OFEV doit être consulté, ou
 - c. le service spécialisé de la protection de l’environnement du canton n’a pas édicté de directives propres.
 
 <sup>2</sup> Dans tous les autres cas, l’enquête préliminaire, le cahier des charges et le rapport d’impact sont établis conformément aux directives d’aide à l’exécution édictées par le service spécialisé de la protection de l’environnement du canton.[^16]
@@ -163,7 +163,7 @@ Le requérant remet le rapport d’impact et les autres documents à l’autorit
 
 <sup>3</sup> S’il s’agit d’un projet pour lequel l’annexe prévoit que l’OFEV doit être consulté, celui-ci dispose de deux mois pour évaluer si l’installation prévue est conforme aux prescriptions sur la protection de l’environnement.
 
-###### Art. 13 Evaluation du rapport d’impact
+###### Art. 13 Évaluation du rapport d’impact
 
 <sup>1</sup> Le service spécialisé de la protection de l’environnement examine à la lumière des directives qu’il a édictées si les indications contenues dans le rapport d’impact sont complètes et exactes.
 
@@ -215,7 +215,7 @@ Elle décide notamment:
 
 ## Section 2 Appréciation du projet et décision finale
 
-###### Art. 17 Eléments nécessaires à l’appréciation du projet
+###### Art. 17 Éléments nécessaires à l’appréciation du projet
 
 L’autorité compétente apprécie la compatibilité du projet avec l’environnement en se fondant sur les éléments suivants:
 
@@ -226,7 +226,7 @@ L’autorité compétente apprécie la compatibilité du projet avec l’environ
 - e. résultats des enquêtes (si l’autorité compétente en a effectué ou a fait effectuer);
 - f. avis exprimés par des tierces personnes, des commissions, des organisations ou des autorités, pour autant qu’ils apportent des éléments utiles au déroulement de l’EIE.
 
-###### Art. 17a[^29] Elimination des divergences au cours de la procédure fédérale
+###### Art. 17a[^29] Élimination des divergences au cours de la procédure fédérale
 
 Si l’autorité fédérale compétente est en désaccord avec l’évaluation de l’OFEV dans le cadre de la procédure décisive, l’art. 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^30] est applicable à l’élimination des divergences.
 
@@ -301,9 +301,9 @@ Annexe
 | N<sup>o</sup> | Type d’installation<sup>a</sup> | Procédure décisive |
 |---|---|---|
 | 11.1 | Routes nationales | EIE par étapes 1<sup>re</sup> étape: le Conseil fédéral demande aux Chambres d’approuver le tracé général et le type de route nationale à construire (art. 11 LF du 8 mars 1960 sur les routes nationales[^46]) 2<sup>e</sup> étape: le Conseil fédéral approuve le projet général (art. 20 LF du 8 mars1960 sur les routes nationales) 3<sup>e</sup> étape: approbation des plans par le département fédéral de l’environnement, des transports, de l’énergie et de la communication (art. 26, al. 1, LF du 8 mars 1960 sur les routes nationales) |
-| 11.2 | *<sup>)</sup> Routes principales aménagées avec l’aide de la Confédération (art. 12 LF du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et de la redevance autoroutière[^47]) | A déterminer par le droit cantonal |
-| 11.3 | Autres routes à grand débit et autres routes principales (RGD et RP) | A déterminer par le droit cantonal |
-| 11.4 | Parcs de stationnement (terrain ou bâtiment) pour plus de 500 voitures | A déterminer par le droit cantonal |
+| 11.2 | *<sup>)</sup> Routes principales aménagées avec l’aide de la Confédération (art. 12 LF du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et de la redevance autoroutière[^47]) | À déterminer par le droit cantonal |
+| 11.3 | Autres routes à grand débit et autres routes principales (RGD et RP) | À déterminer par le droit cantonal |
+| 11.4 | Parcs de stationnement (terrain ou bâtiment) pour plus de 500 voitures | À déterminer par le droit cantonal |
 | <sup>a</sup>Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
 
 ### 12 Trafic ferroviaire
@@ -318,8 +318,8 @@ Annexe
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
 | 13.1 | Installations portuaires pour les bateaux des entreprises publiques de navigation | Procédure d’approbation des plans par l’Office fédéral des transports (art. 8, al. 1, LF du 3 oct. 1975 sur la navigation intérieure[^49]) |
-| 13.2 | Ports industriels avec installations fixes de chargement et de déchargement | A déterminer par le droit cantonal |
-| 13.3 | Ports de plaisance avec plus de 100 places d’amarrage dans les lacs ou plus de 50 places d’amarrage dans les cours d’eau | A déterminer par le droit cantonal |
+| 13.2 | Ports industriels avec installations fixes de chargement et de déchargement | À déterminer par le droit cantonal |
+| 13.3 | Ports de plaisance avec plus de 100 places d’amarrage dans les lacs ou plus de 50 places d’amarrage dans les cours d’eau | À déterminer par le droit cantonal |
 | 13.4 | Voies navigables | EIE par étapes 1<sup>re</sup> étape: approbation du projet général par le Conseil fédéral 2<sup>e</sup> étape: projet de détail |
 
 ### 14 Navigation aérienne
@@ -332,61 +332,67 @@ Annexe
 | <sup>a</sup>Lorsque la procédure d’approbation des plans est menée conjointement avec la procédure d’approbation du règlement d’exploitation ou lorsqu’une seule procédure est menée, il en va de même pour l’EIE. |  |  |
 | <sup>b</sup>Par mouvement, on entend chaque atterrissage et chaque décollage; les procédures atterrissage-décollage immédiat comptent pour deux mouvements. |  |  |
 
-## 2 Energie
+### 15 Systèmes de transport souterrain de marchandises
+
+| N<sup>o</sup> | Type d’installation | Procédure décisive |
+|---|---|---|
+| 15.1 | Installations transcantonales de transport souterrain de marchandises | *EIE par étapes* 1<sup>re</sup> étape:<br>Adoption du Plan sectoriel des transports, partie Transport souterrain de marchandises par le Conseil fédéral (art. 21, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire[^51]) 2<sup>e</sup> étape:<br>Approbation des plans par l’autorité d’approbation (art. 9, al. 1, de la loi fédérale du 17 décembre 2021 sur le transport souterrain de marchandises[^52]) |
+
+## 2 Énergie
 
 ### 21 Production d’énergie
 
 | N<sup>o</sup> | Type d’installation<sup>a</sup> | Procédure décisive |
 |---|---|---|
-| 21.1 | Equipements destinés à l’utilisation d’énergie nucléaire, à la production, à l’emploi, au traitement et au stockage de matières nucléaires | EIE par étapes 1<sup>re</sup> étape: procédure d’autorisation générale (art. 12 ss loi du 21 mars 2003 sur l’énergie nucléaire[^51]) 2<sup>e</sup> étape: procédure d’autorisation de construire (art. 15 ss loi du 21 mars 2003 sur l’énergie nucléaire) |
-| 21.2 | *) Installations destinées à la production d’énergie d’une puissance thermique ou pyrolytique a. supérieure à 50 MWth pour les énergies fossiles b. supérieure à 20 MWth pour les énergies renouvelablesc. supérieure à 20 MWth pour les énergies combinées (fossiles et renouvelables) | A déterminer par le droit cantonal |
-| 21.2*a* | Installations de fermentation d’une capacité de traitement supérieure à 5000 t de substrat (substance fraîche) par an | A déterminer par le droit cantonal |
+| 21.1 | Équipements destinés à l’utilisation d’énergie nucléaire, à la production, à l’emploi, au traitement et au stockage de matières nucléaires | EIE par étapes 1<sup>re</sup> étape: procédure d’autorisation générale (art. 12 ss loi du 21 mars 2003 sur l’énergie nucléaire[^53]) 2<sup>e</sup> étape: procédure d’autorisation de construire (art. 15 ss loi du 21 mars 2003 sur l’énergie nucléaire) |
+| 21.2 | *) Installations destinées à la production d’énergie d’une puissance thermique ou pyrolytique a. supérieure à 50 MWth pour les énergies fossiles b. supérieure à 20 MWth pour les énergies renouvelablesc. supérieure à 20 MWth pour les énergies combinées (fossiles et renouvelables) | À déterminer par le droit cantonal |
+| 21.2*a* | Installations de fermentation d’une capacité de traitement supérieure à 5000 t de substrat (substance fraîche) par an | À déterminer par le droit cantonal |
 | 21.3 | Centrales à accumulation et centrales au fil de l’eau ainsi que centrales à pompage-turbinage d’une puissance installée supérieure à 3 MW |  |
-|  | a. sur des cours d’eau internationaux ou sur des sections de cours d’eau qui traversent plusieurs cantons lorsque les cantons ne peuvent pas s’entendre sur l’octroi des droits d’eau | Procédure d’octroi de la concession et d’approbation des plans (art. 38, al. 2 et 3, et 62, LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques, LFH[^52]) |
+|  | a. sur des cours d’eau internationaux ou sur des sections de cours d’eau qui traversent plusieurs cantons lorsque les cantons ne peuvent pas s’entendre sur l’octroi des droits d’eau | Procédure d’octroi de la concession et d’approbation des plans (art. 38, al. 2 et 3, et 62, LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques, LFH[^54]) |
 |  | b. *) sur les autres cours d’eau | Procédure d’octroi de la concession (art. 38, al. 1 et 2, LFH) ou autre procédure en vertu du droit cantonal, lorsque le droit d’utilisation est accordé à une communauté sous une autre forme que celle de la concession (art. 3, al. 2, LFH). Dans la mesure où les cantons prévoient une procédure en deux étapes: 2<sup>e</sup> étape: à déterminer par le droit cantonal |
-| 21.4 | Installations géothermiques (y compris celles qui exploitent la chaleur des eaux souterraines) d’une puissance supérieure à 5 MWth | A déterminer par le droit cantonal |
+| 21.4 | Installations géothermiques (y compris celles qui exploitent la chaleur des eaux souterraines) d’une puissance supérieure à 5 MWth | À déterminer par le droit cantonal |
 | 21.5 | … |  |
-| 21.6 | *) Raffineries de pétrole et de gaz | A déterminer par le droit cantonal |
-| 21.7 | Installations destinées à l’extraction du pétrole, du gaz naturel ou du charbon | A déterminer par le droit cantonal |
-| 21.8 | Installations d’exploitation de l’énergie éolienne d’une puissance installée supérieure à 5 MW | A déterminer par le droit cantonal |
-| 21.9 | Installations photovoltaïques d’une puissance installée supérieure à 5 MW, qui ne sont pas fixées sur des bâtiments | A déterminer par le droit cantonal |
+| 21.6 | *) Raffineries de pétrole et de gaz | À déterminer par le droit cantonal |
+| 21.7 | Installations destinées à l’extraction du pétrole, du gaz naturel ou du charbon | À déterminer par le droit cantonal |
+| 21.8 | Installations d’exploitation de l’énergie éolienne d’une puissance installée supérieure à 5 MW | À déterminer par le droit cantonal |
+| 21.9 | Installations photovoltaïques d’une puissance installée supérieure à 5 MW, qui ne sont pas fixées sur des bâtiments | À déterminer par le droit cantonal |
 | <sup>a</sup>Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
 
 ### 22 Transport et stockage d’énergie
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 22.1 | Conduites au sens de l’art. 1 de la LF du 4 oct. 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (LITC)[^53] pour lesquelles une approbation des plans ordinaire est nécessaire | Approbation des plans par l’autorité de surveillance (art. 2, al. 1, LITC) |
-| 22.2 | Lignes aériennes à haute tension et câbles à haute tension enterrés, dimensionnés pour 220 kV ou plus | Approbation des plans par l’autorité d’approbation (art. 16, al. 1, loi du 24 juin 1902 sur les installations électriques[^54]) |
-| 22.3 | Réservoirs destinés au stockage de gaz, de combustible ou de carburants, d’une capacité supérieure, en conditions normales, à 50 000 m<sup>3</sup> de gaz ou 5000 m<sup>3</sup> de liquide | A déterminer par le droit cantonal |
+| 22.1 | Conduites au sens de l’art. 1 de la LF du 4 oct. 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (LITC)[^55] pour lesquelles une approbation des plans ordinaire est nécessaire | Approbation des plans par l’autorité de surveillance (art. 2, al. 1, LITC) |
+| 22.2 | Lignes aériennes à haute tension et câbles à haute tension enterrés, dimensionnés pour 220 kV ou plus | Approbation des plans par l’autorité d’approbation (art. 16, al. 1, loi du 24 juin 1902 sur les installations électriques[^56]) |
+| 22.3 | Réservoirs destinés au stockage de gaz, de combustible ou de carburants, d’une capacité supérieure, en conditions normales, à 50 000 m<sup>3</sup> de gaz ou 5000 m<sup>3</sup> de liquide | À déterminer par le droit cantonal |
 
 ## 3 Constructions hydrauliques
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 30.1 | Ouvrages de régularisation du niveau ou de l’écoulement des eaux de lacs naturels d’une superficie moyenne supérieure à 3 km<sup>2</sup>, et prescriptions relatives au fonctionnement | A déterminer par le droit cantonal |
-| 30.2 | Mesures d’aménagement hydraulique, telles que: endiguements, corrections, construction d’installations de rétention des matériaux charriés ou des crues, lorsque le devis excède 10 millions de francs | A déterminer par le droit cantonal |
-| 30.3 | Déchargements de plus de 10 000 m<sup>3</sup> de matériaux dans des lacs | A déterminer par le droit cantonal |
-| 30.4 | Extraction de plus de 50 000 m<sup>3</sup> par an de gravier, de sable ou d’autres matériaux de lacs, de cours d’eau ou de nappes d’eau souterraines (sauf extraction ponctuelle pour des raisons de prévention des crues) | A déterminer par le droit cantonal |
+| 30.1 | Ouvrages de régularisation du niveau ou de l’écoulement des eaux de lacs naturels d’une superficie moyenne supérieure à 3 km<sup>2</sup>, et prescriptions relatives au fonctionnement | À déterminer par le droit cantonal |
+| 30.2 | Mesures d’aménagement hydraulique, telles que: endiguements, corrections, construction d’installations de rétention des matériaux charriés ou des crues, lorsque le devis excède 10 millions de francs | À déterminer par le droit cantonal |
+| 30.3 | Déchargements de plus de 10 000 m<sup>3</sup> de matériaux dans des lacs | À déterminer par le droit cantonal |
+| 30.4 | Extraction de plus de 50 000 m<sup>3</sup> par an de gravier, de sable ou d’autres matériaux de lacs, de cours d’eau ou de nappes d’eau souterraines (sauf extraction ponctuelle pour des raisons de prévention des crues) | À déterminer par le droit cantonal |
 
-## 4 Elimination des déchets
+## 4 Élimination des déchets
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
 | 40.1 40.2 | Dépôts en couches géologiques profondes pour déchets radioactifs Installations nucléaires pour l’entreposage d’éléments combustibles usés ainsi que pour le conditionnement ou l’entreposage de déchets radioactifs | EIE par étapes: 1<sup>re</sup> étape: procédure d’autorisation générale (art. 12 ss. loi du 21 mars 2003 sur l’énergie nucléaire) 2<sup>e</sup> étape: procédure d’autorisation de construire (art. 15 ss. loi du 21 mars 2003 sur l’énergie nucléaire) |
 | 40.3 | … |  |
-| 40.4 | Décharges des types A et B ayant un volume de décharge de plus de 500 000 m<sup>3</sup> | A déterminer par le droit cantonal |
+| 40.4 | Décharges des types A et B ayant un volume de décharge de plus de 500 000 m<sup>3</sup> | À déterminer par le droit cantonal |
 | 40.5 | Décharges des types C, D et E | À déterminer par le droit cantonal |
 | 40.6 | … |  |
-| 40.7 | Installations de traitement des <br>déchets:a. installations destinées au tri ou au traitement physique de plus de 10 000 t de déchets par anb. installations destinées au traitement biologique de plus de 5000 t de déchets par anc. installations destinées au traitement thermique ou chimique de plus de 1000 t de déchets par an | A déterminer par le droit cantonal |
-| 40.8 | Entrepôts provisoires pour plus de 5000 t de déchets spéciaux | A déterminer par le droit cantonal |
-| 40.9 | Installations d’épuration des eaux usées d’une capacité supérieure à 20 000 équivalents-habitants | A déterminer par le droit cantonal |
+| 40.7 | Installations de traitement des <br>déchets:a. installations destinées au tri ou au traitement physique de plus de 10 000 t de déchets par anb. installations destinées au traitement biologique de plus de 5000 t de déchets par anc. installations destinées au traitement thermique ou chimique de plus de 1000 t de déchets par an | À déterminer par le droit cantonal |
+| 40.8 | Entrepôts provisoires pour plus de 5000 t de déchets spéciaux | À déterminer par le droit cantonal |
+| 40.9 | Installations d’épuration des eaux usées d’une capacité supérieure à 20 000 équivalents-habitants | À déterminer par le droit cantonal |
 
 ## 5 Constructions et installations militaires
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 50.1 | Places d’armes, places de tir et places d’exercice appartenant à l’armée | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire[^55]) |
+| 50.1 | Places d’armes, places de tir et places d’exercice appartenant à l’armée | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire[^57]) |
 | 50.2 | Centres logistiques | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire) |
 | 50.3 | Aérodromes militaires | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire) |
 | 50.4 | Installations appartenant à l’armée et qui sont assimilables à l’un des types d’installation mentionnés dans la présente annexe | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire) |
@@ -395,60 +401,60 @@ Annexe
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 60.1 | Installations à câbles soumises à concession fédérale | Approbation des plans (art. 3, al. 1, loi du 23 juin 2006 sur les installations à câbles[^56]) |
-| 60.2 | Téléskis pour mettre en valeur de nouvelles zones ou relier entre eux différents domaines de sports d’hiver | A déterminer par le droit cantonal |
-| 60.3 | Modifications de terrain supérieures à 5000 m<sup>2</sup> pour des installations de sports d’hiver | A déterminer par le droit cantonal |
-| 60.4 | Canons à neige, si la surface destinée à être enneigée est supérieure à 50 000 m<sup>2</sup> | A déterminer par le droit cantonal |
-| 60.5 | Stades comprenant des tribunes fixes pour plus de 20 000 spectateurs | A déterminer par le droit cantonal |
-| 60.6 | Parcs d’attractions d’une superficie supérieure à 75 000 m<sup>2</sup> ou d’une capacité de plus de 4000 visiteurs par jour | A déterminer par le droit cantonal |
-| 60.7 | Terrains de golf de neuf trous et plus | A déterminer par le droit cantonal |
-| 60.8 | Pistes pour véhicules motorisés destinées à des manifestations sportives | A déterminer par le droit cantonal |
+| 60.1 | Installations à câbles soumises à concession fédérale | Approbation des plans (art. 3, al. 1, loi du 23 juin 2006 sur les installations à câbles[^58]) |
+| 60.2 | Téléskis pour mettre en valeur de nouvelles zones ou relier entre eux différents domaines de sports d’hiver | À déterminer par le droit cantonal |
+| 60.3 | Modifications de terrain supérieures à 5000 m<sup>2</sup> pour des installations de sports d’hiver | À déterminer par le droit cantonal |
+| 60.4 | Canons à neige, si la surface destinée à être enneigée est supérieure à 50 000 m<sup>2</sup> | À déterminer par le droit cantonal |
+| 60.5 | Stades comprenant des tribunes fixes pour plus de 20 000 spectateurs | À déterminer par le droit cantonal |
+| 60.6 | Parcs d’attractions d’une superficie supérieure à 75 000 m<sup>2</sup> ou d’une capacité de plus de 4000 visiteurs par jour | À déterminer par le droit cantonal |
+| 60.7 | Terrains de golf de neuf trous et plus | À déterminer par le droit cantonal |
+| 60.8 | Pistes pour véhicules motorisés destinées à des manifestations sportives | À déterminer par le droit cantonal |
 
 ## 7 Industrie
 
 | N<sup>o</sup> | Type d’installation<sup>a</sup> | Procédure décisive |
 |---|---|---|
-| 70.1 | * Usines d’aluminium | A déterminer par le droit cantonal |
-| 70.2 | Aciéries | A déterminer par le droit cantonal |
-| 70.3 | Usines de métaux non ferreux | A déterminer par le droit cantonal |
-| 70.4 | Installations destinées au prétraitement et à la fonte de ferraille et de vieux métaux | A déterminer par le droit cantonal |
-| 70.5 | Installations d’une surface d’exploitation supérieure à 5000 m<sup>2</sup> ou d’une capacité de production supérieure à 1000 t par an pour la synthèse de produits chimiques | A déterminer par le droit cantonal |
-| 70.5*a* | Installations d’une capacité de production supérieure à 100 t par an pour la synthèse de substances actives de produits phytosanitaires, de biocides et de médicaments | A déterminer par le droit cantonal |
-| 70.6 | Installations d’une surface d’exploitation supérieure à 5000 m<sup>2</sup> ou d’une capacité de production supérieure à 10 000 t par an pour la transformation de produits chimiques selon les types d’installation n<sup>o</sup> 70.5 et 70.5*a* | A déterminer par le droit cantonal |
+| 70.1 | * Usines d’aluminium | À déterminer par le droit cantonal |
+| 70.2 | Aciéries | À déterminer par le droit cantonal |
+| 70.3 | Usines de métaux non ferreux | À déterminer par le droit cantonal |
+| 70.4 | Installations destinées au prétraitement et à la fonte de ferraille et de vieux métaux | À déterminer par le droit cantonal |
+| 70.5 | Installations d’une surface d’exploitation supérieure à 5000 m<sup>2</sup> ou d’une capacité de production supérieure à 1000 t par an pour la synthèse de produits chimiques | À déterminer par le droit cantonal |
+| 70.5*a* | Installations d’une capacité de production supérieure à 100 t par an pour la synthèse de substances actives de produits phytosanitaires, de biocides et de médicaments | À déterminer par le droit cantonal |
+| 70.6 | Installations d’une surface d’exploitation supérieure à 5000 m<sup>2</sup> ou d’une capacité de production supérieure à 10 000 t par an pour la transformation de produits chimiques selon les types d’installation n<sup>o</sup> 70.5 et 70.5*a* | À déterminer par le droit cantonal |
 | 70.6*a* | … |  |
-| 70.7 | Entrepôts destinés au stockage des produits chimiques, d’une capacité utile supérieure à 1000 t | A déterminer par le droit cantonal |
-| 70.8 | Fabriques d’explosifs et fabriques de munitions | A déterminer par le droit cantonal |
+| 70.7 | Entrepôts destinés au stockage des produits chimiques, d’une capacité utile supérieure à 1000 t | À déterminer par le droit cantonal |
+| 70.8 | Fabriques d’explosifs et fabriques de munitions | À déterminer par le droit cantonal |
 | 70.9 | … |  |
-| 70.10 | Cimenteries | A déterminer par le droit cantonal |
-| 70.10*a* | Unités de fabrication de revêtement d’une capacité de production supérieure à 20 000 t par an | A déterminer par le droit cantonal |
-| 70.11 | Installations destinées à la fabrication du verre, y compris celles destinées à la fabrication de fibres de verre, avec une capacité de fusion supérieure à 20 t par jour | A déterminer par le droit cantonal |
-| 70.12 | Fabriques de cellulose d’une capacité de production supérieure à 50 000 t par an | A déterminer par le droit cantonal |
-| 70.13 | Installations industrielles destinées à la fabrication de papier et de carton, avec une capacité de production supérieure à 20 t par jour | A déterminer par le droit cantonal |
-| 70.14 | Usines fabriquant des panneaux d’aggloméré | A déterminer par le droit cantonal |
-| 70.15 | Installations de traitement de surface de métaux et de matières plastiques utilisant un procédé électrolytique ou chimique, lorsque le volume des cuves affecté au traitement est supérieur à 30 m<sup>3</sup> | A déterminer par le droit cantonal |
-| 70.16 | Installations destinées à la production de chaux dans des fours rotatifs ou dans d’autres fours, avec une capacité de production supérieure à 50 t par jour | A déterminer par le droit cantonal |
-| 70.17 | Installations destinées à la fusion de matières minérales, y compris celles destinées à la production de fibres minérales, avec une capacité de fusion supérieure à 20 t par jour | A déterminer par le droit cantonal |
-| 70.18 | Installations destinées à la fabrication de produits céramiques par cuisson, avec une capacité de production supérieure à 75 t par jour ou une capacité de four supérieure à 4 m<sup>3</sup> et une densité d’enfournement supérieure à 300 kg/m<sup>3</sup> par four | A déterminer par le droit cantonal |
-| 70.19 | Installations destinées au prétraitement ou à la teinture de fibres ou de textiles, avec une capacité de traitement supérieure à 10 t par jour | A déterminer par le droit cantonal |
-| 70.20 | Installations destinées au traitement de surface de matières, d’objets ou de produits à l’aide de solvants organiques, avec une capacité de consommation de solvants supérieure à 150 kg par heure ou à 200 t par an | A déterminer par le droit cantonal |
-| 70.21 | Abattoirs, boucheries en gros et autres exploitations destinées à la fabrication de produits alimentaires à partir de matières premières animales (autres que le lait) d’une capacité de production de produits finis supérieure à 30 t par jour | A déterminer par le droit cantonal |
-| 70.22 | Installations destinées à la fabrication de produits alimentaires à partir de matières premières végétales, avec une capacité de production de produits finis supérieure à 300 t par jour (valeur moyenne sur une base trimestrielle) | A déterminer par le droit cantonal |
-| 70.23 | Installations de traitement et de transformation du lait, pouvant recevoir plus de 200 t de lait par jour (valeur moyenne sur une base annuelle) | A déterminer par le droit cantonal |
+| 70.10 | Cimenteries | À déterminer par le droit cantonal |
+| 70.10*a* | Unités de fabrication de revêtement d’une capacité de production supérieure à 20 000 t par an | À déterminer par le droit cantonal |
+| 70.11 | Installations destinées à la fabrication du verre, y compris celles destinées à la fabrication de fibres de verre, avec une capacité de fusion supérieure à 20 t par jour | À déterminer par le droit cantonal |
+| 70.12 | Fabriques de cellulose d’une capacité de production supérieure à 50 000 t par an | À déterminer par le droit cantonal |
+| 70.13 | Installations industrielles destinées à la fabrication de papier et de carton, avec une capacité de production supérieure à 20 t par jour | À déterminer par le droit cantonal |
+| 70.14 | Usines fabriquant des panneaux d’aggloméré | À déterminer par le droit cantonal |
+| 70.15 | Installations de traitement de surface de métaux et de matières plastiques utilisant un procédé électrolytique ou chimique, lorsque le volume des cuves affecté au traitement est supérieur à 30 m<sup>3</sup> | À déterminer par le droit cantonal |
+| 70.16 | Installations destinées à la production de chaux dans des fours rotatifs ou dans d’autres fours, avec une capacité de production supérieure à 50 t par jour | À déterminer par le droit cantonal |
+| 70.17 | Installations destinées à la fusion de matières minérales, y compris celles destinées à la production de fibres minérales, avec une capacité de fusion supérieure à 20 t par jour | À déterminer par le droit cantonal |
+| 70.18 | Installations destinées à la fabrication de produits céramiques par cuisson, avec une capacité de production supérieure à 75 t par jour ou une capacité de four supérieure à 4 m<sup>3</sup> et une densité d’enfournement supérieure à 300 kg/m<sup>3</sup> par four | À déterminer par le droit cantonal |
+| 70.19 | Installations destinées au prétraitement ou à la teinture de fibres ou de textiles, avec une capacité de traitement supérieure à 10 t par jour | À déterminer par le droit cantonal |
+| 70.20 | Installations destinées au traitement de surface de matières, d’objets ou de produits à l’aide de solvants organiques, avec une capacité de consommation de solvants supérieure à 150 kg par heure ou à 200 t par an | À déterminer par le droit cantonal |
+| 70.21 | Abattoirs, boucheries en gros et autres exploitations destinées à la fabrication de produits alimentaires à partir de matières premières animales (autres que le lait) d’une capacité de production de produits finis supérieure à 30 t par jour | À déterminer par le droit cantonal |
+| 70.22 | Installations destinées à la fabrication de produits alimentaires à partir de matières premières végétales, avec une capacité de production de produits finis supérieure à 300 t par jour (valeur moyenne sur une base trimestrielle) | À déterminer par le droit cantonal |
+| 70.23 | Installations de traitement et de transformation du lait, pouvant recevoir plus de 200 t de lait par jour (valeur moyenne sur une base annuelle) | À déterminer par le droit cantonal |
 | <sup>a</sup>Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
 
 ## 8 Autres installations
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 80.1 | Améliorations foncières intégrales:a. améliorations foncières intégrales de plus de 400 hab. améliorations foncières intégrales avec irrigation ou drainage de terres agricoles d’une superficie supérieure à 20 ha, ou modifications de terrain supérieures à 5 hac. projets généraux de desserte agricole concernant une zone supérieure à 400 ha | A déterminer par le droit cantonal |
-| 80.2 | Projets de desserte forestière concernant une zone supérieure à 400 ha | A déterminer par le droit cantonal |
-| 80.3 | Gravières, sablières, carrières et autres exploitations d’extraction de matériaux non utilisés à des productions d’énergie, d’un volume global d’exploitation supérieur à 300 000 m<sup>3</sup> | A déterminer par le droit cantonal |
-| 80.4 | Installations destinées à l’élevage d’animaux de rente, lorsque la capacité de l’exploitation (étables d’alpage exceptées) est supérieure à 125 unités de gros bétail (UGB). Selon l’ordonnance sur la terminologie agricole, le coefficient de conversion en UGB des animaux consommant des fourrages grossiers est de 0,5 (O du 7 déc. 1998 sur la terminologie agricole[^57]). | A déterminer par le droit cantonal |
-| 80.5 | Centres commerciaux et magasins spécialisés d’une surface de vente supérieure à 7500 m<sup>2</sup> | A déterminer par le droit cantonal |
-| 80.6 | Places de transbordement des marchandises et centres de distribution disposant d’une surface de stockage des marchandises supérieure à 20 000 m<sup>2</sup> ou d’un volume de stockage supérieurà 120 000 m<sup>3</sup> | A déterminer par le droit cantonal |
-| 80.7 | Installations fixes de radiocommunication[^58] (uniquement les équipements de transmission) d’une puissance de 500 kW ou plus | A déterminer par le droit cantonal |
+| 80.1 | Améliorations foncières intégrales:a. améliorations foncières intégrales de plus de 400 hab. améliorations foncières intégrales avec irrigation ou drainage de terres agricoles d’une superficie supérieure à 20 ha, ou modifications de terrain supérieures à 5 hac. projets généraux de desserte agricole concernant une zone supérieure à 400 ha | À déterminer par le droit cantonal |
+| 80.2 | Projets de desserte forestière concernant une zone supérieure à 400 ha | À déterminer par le droit cantonal |
+| 80.3 | Gravières, sablières, carrières et autres exploitations d’extraction de matériaux non utilisés à des productions d’énergie, d’un volume global d’exploitation supérieur à 300 000 m<sup>3</sup> | À déterminer par le droit cantonal |
+| 80.4 | Installations destinées à l’élevage d’animaux de rente, lorsque la capacité de l’exploitation (étables d’alpage exceptées) est supérieure à 125 unités de gros bétail (UGB). Selon l’ordonnance sur la terminologie agricole, le coefficient de conversion en UGB des animaux consommant des fourrages grossiers est de 0,5 (O du 7 déc. 1998 sur la terminologie agricole[^59]). | À déterminer par le droit cantonal |
+| 80.5 | Centres commerciaux et magasins spécialisés d’une surface de vente supérieure à 7500 m<sup>2</sup> | À déterminer par le droit cantonal |
+| 80.6 | Places de transbordement des marchandises et centres de distribution disposant d’une surface de stockage des marchandises supérieure à 20 000 m<sup>2</sup> ou d’un volume de stockage supérieurà 120 000 m<sup>3</sup> | À déterminer par le droit cantonal |
+| 80.7 | Installations fixes de radiocommunication[^60] (uniquement les équipements de transmission) d’une puissance de 500 kW ou plus | À déterminer par le droit cantonal |
 | 80.8 | … |  |
-| 80.9 | Dispositifs de captage ou installations d’alimentation artificielle des eaux souterraines lorsque le volume annuel de captage ou d’alimentation atteint ou dépasse 10 millions de m<sup>3</sup> | A déterminer par le droit cantonal |
+| 80.9 | Dispositifs de captage ou installations d’alimentation artificielle des eaux souterraines lorsque le volume annuel de captage ou d’alimentation atteint ou dépasse 10 millions de m<sup>3</sup> | À déterminer par le droit cantonal |
 
 [^1]: RS 814.01
 [^2]: RS 0.814.06
@@ -470,7 +476,7 @@ Annexe
 [^18]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4621).
 [^19]: Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4621).
 [^20]: Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4621).
-[^21]: Nouvelle teneur selon le ch. 6 de l'annexe à l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^21]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4621).
 [^23]: Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4621).
 [^24]: Introduit par le ch. I de l’O du 5 sept. 1995 (RO 1995 4261). Abrogé par le ch. I de l’O du 19 sept. 2008, avec effet au 1er déc. 2008 (RO 2008 4621).
@@ -494,17 +500,19 @@ Annexe
 [^42]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995 (RO 1995 4261).
 [^43]: Nouvelle teneur selon le ch. I 12 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^44]: La mod. peut être consultée au RO 1988 1931.
-[^45]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 17 août 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 3215).
+[^45]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 17 août 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 3215).
 [^46]: RS 725.11
 [^47]: RS 725.116.2
 [^48]: RS 742.101
 [^49]: RS 747.201
 [^50]: RS 748.0
-[^51]: RS 732.1
-[^52]: RS 721.80
-[^53]: RS 746.1
-[^54]: RS 734.0
-[^55]: RS 510.10
-[^56]: RS 743.01
-[^57]: RS 910.91
-[^58]: Pour les définitions, voir l’art. 2 de l’O du 25 nov. 2015 sur les installations de télécommunication (RS 784.101.2).
+[^51]: RS 700.1
+[^52]: RS 749.1
+[^53]: RS 732.1
+[^54]: RS 721.80
+[^55]: RS 746.1
+[^56]: RS 734.0
+[^57]: RS 510.10
+[^58]: RS 743.01
+[^59]: RS 910.91
+[^60]: Pour les définitions, voir l’art. 2 de l’O du 25 nov. 2015 sur les installations de télécommunication (RS 784.101.2).
