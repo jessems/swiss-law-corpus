@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/2733/show_as_json"
+version: "2022-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/3211/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion und die Maturität an den Mittelschulen
 
 (Maturitätsverordnung)
 
-Vom 23.06.1999 (Stand 01.08.2019)
+Vom 23.06.1999 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>2</sup> Promotionsentscheide sind die definitive Aufnahme nach der Probezeit, die Beförderung, die Nichtbeförderung und die Entlassung aus der Schule. Sie basieren auf den Beurteilungen gemäss § 2.
 
-<sup>3</sup> Promotionsentscheide werden am Ende der Probezeit und am Ende des 1., 2. und 3. Schuljahrs sowie im Lehrgang für Spitzensportlerinnen oder Spitzensportler am Ende des 4. Schuljahrs getroffen. Beurteilungsperiode ist die Probezeit beziehungsweise das jeweils vorausgegangene Schuljahr. \*
+<sup>3</sup> Promotionsentscheide werden am Ende der Probezeit und am Ende des 1., 2. und 3. Schuljahrs sowie im Lehrgang für Leistungssportlerinnen und -sportler am Ende des 4. Schuljahrs getroffen. Beurteilungsperiode ist die Probezeit beziehungsweise das jeweils vorausgegangene Schuljahr. \*
 
 ###### § 5 Promotionsfächer
 
@@ -76,17 +76,17 @@ beschliesst:
 
 <sup>4</sup> Die Zeugnisnote im Grundlagen-, im Schwerpunkt- und im Ergänzungsfach Musik wird aus dem Mittel der Note des Musikunterrichts und der Note des Instrumentalunterrichts gebildet. Ergibt das Mittel der Noten einen Viertelswert, wird bei der Zeugnisnote auf die nächsthöhere halbe oder ganze Zahl gerundet. \*
 
-###### § 5a \* Promotionsfächer im Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler
+###### § 5a \* Promotionsfächer im Lehrgang für Leistungssportlerinnen und -sportler \*
 
 <sup>1</sup> Promotionsfächer bis Ende der 2. Klasse sind:
 
-- a) \* die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik, Bildnerisches Gestalten, Chemie (nur in der 2. Klasse), Biologie, Geografie, die obligatorischen Fächer Einführung in Wirtschaft und Recht (nur in der 1. Klasse) sowie Informatik, und
+- a) \* die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik, Bildnerisches Gestalten, Chemie, Biologie (nur in der 2. Klasse), Geografie (nur in der 2. Klasse) sowie das obligatorische Fach Einführung in Wirtschaft und Recht (nur in der 1. Klasse), und
 - b) das Akzentfach.
 
 <sup>2</sup> Promotionsfächer in der 3. Klasse sind:
 
-- a) die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik, Bildnerisches Gestalten, Chemie, Biologie, Physik, Geschichte, und
-- b) das Akzentfach.
+- a) \* die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik, Biologie, Physik, Geschichte, Geografie und das obligatorische Fach Informatik.
+- b) \* …
 
 <sup>3</sup> Promotionsfächer in der 4. Klasse sind:
 
@@ -99,7 +99,7 @@ beschliesst:
 <sup>1</sup> Schülerinnen und Schüler werden nach der Probezeit definitiv aufgenommen beziehungsweise am Ende des Schuljahrs in die nächsthöhere Klasse befördert, wenn in den Promotionsfächern \*
 
 - a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
-- b) nicht mehr als 4 Noten unter 4 erzielt wurden.
+- b) \* nicht mehr als 4 Noten beziehungsweise im Falle der Schülerinnen und Schüler im Lehrgang für Leistungssportlerinnen und -sportler nicht mehr als 3 Noten unter 4 erzielt wurden.
 
 <sup>2</sup> Liegen wichtige Gründe vor, können Schülerinnen und Schüler, welche die Voraussetzungen von Absatz 1 nicht erfüllen, definitiv aufgenommen beziehungsweise befördert werden, wenn ihnen für das Erreichen der Lernziele der entsprechenden Klasse eine günstige Prognose gestellt werden kann. \*
 
@@ -115,7 +115,7 @@ beschliesst:
 
 ###### § 9 Zeugnis
 
-<sup>1</sup> Zeugnisse werden an den Promotionsterminen und am Ende des 4. beziehungsweise des 5. Schuljahrs (Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler) ausgestellt. \*
+<sup>1</sup> Zeugnisse werden an den Promotionsterminen und am Ende des 4. beziehungsweise des 5. Schuljahrs (Lehrgang für Leistungssportlerinnen und -sportler) ausgestellt. \*
 
 <sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 6 Abs. 2 eine zusätzliche Begründung.
 
@@ -261,7 +261,7 @@ beschliesst:
 
 <sup>2</sup> In den prüfungsfreien Fächern entspricht die Maturitätsnote der Zeugnisnote in der letzten Klasse, in der das betreffende Fach unterrichtet wird. \*
 
-<sup>3</sup> Im Grundlagenfach Geografie ist das Mittel der Noten der letzten zwei Klassen, in denen das Fach unterrichtet wird, massgebend. Bei Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule besucht haben, ist die Note der 3. Klasse massgebend. Bei Schülerinnen und Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren, entspricht die Maturitätsnote der Zeugnisnote der letzten Klasse, in der das Fach unterrichtet wird. \*
+<sup>3</sup> Im Grundlagenfach Geografie ist das Mittel der Noten der letzten zwei Klassen, in denen das Fach unterrichtet wird, massgebend. Bei Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule besucht haben, ist die Note der 3. Klasse massgebend. Bei Schülerinnen und Schülern, die den Lehrgang für Leistungssportlerinnen und -sportler absolvieren, entspricht die Maturitätsnote der Zeugnisnote der letzten Klasse, in der das Fach unterrichtet wird. \*
 
 <sup>4</sup> Die Bewertung der Maturaarbeit erfolgt aufgrund des Arbeitsprozesses, der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation. \*
 
@@ -282,7 +282,7 @@ beschliesst:
 
 ###### § 27 Wiederholung bei Nichtbestehen, Dispensation
 
-<sup>1</sup> Schülerinnen und Schüler, welche die Maturität im ersten Versuch nicht bestehen, müssen bei einem zweiten Versuch das letzte Schuljahr und die Maturitätsprüfung wiederholen. Schülerinnen und Schüler des Lehrgangs für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren das Repetitionsjahr in einer 4. Regelklasse. \*
+<sup>1</sup> Schülerinnen und Schüler, welche die Maturität im ersten Versuch nicht bestehen, müssen bei einem zweiten Versuch das letzte Schuljahr und die Maturitätsprüfung wiederholen. Schülerinnen und Schüler des Lehrgangs für Leistungssportlerinnen und -sportler absolvieren das Repetitionsjahr in einer 4. Regelklasse. \*
 
 <sup>2</sup> Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Maturitätsfächern und Fachbereichen dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch. \*
 
@@ -309,7 +309,7 @@ beschliesst:
 <sup>3</sup> Zusätzlich werden im Maturitätsausweis folgende Noten aufgeführt: \*
 
 - a) \* …
-- b) \* die Note im obligatorischen Fach Sport (ausser bei Schülerinnen und Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolviert haben);
+- b) \* die Note im obligatorischen Fach Sport (ausser bei Schülerinnen und Schülern, die den Lehrgang für Leistungssportlerinnen und -sportler absolviert haben);
 - c) die Note im obligatorischen Fach Englisch, sofern dieses nicht Maturitätsfach ist;
 - d) die Noten in den Freifächern Französisch, Italienisch und Griechisch, sofern sie bis zur Maturität besucht wurden.
 
@@ -343,9 +343,11 @@ beschliesst:
 
 <sup>7</sup> … \*
 
-<sup>8</sup> Bei Schülerinnen und Schülern, die ihre Maturitätsprüfung in den Jahren 2014 bis und mit 2016 beziehungsweise im Lehrgang für Spitzensportlerinnen und Spitzensportler bis und mit 2017 ablegen, richtet sich die Bildung der Maturitätsnote in den Grundlagenfächern Chemie und Geografie nach bisherigem Recht. \*
+<sup>8</sup> … \*
 
-<sup>9</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2016/17 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. Für Repetentinnen und Repetenten, die im Schuljahr 2017/18 die 2. Klasse wiederholen, ist die Note im Fach Informatik nicht promotionswirksam. \*
+<sup>9</sup> … \*
+
+<sup>10</sup> Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und -sportler vor dem Schuljahr 2022/23 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. Im Falle der Repetition gelten für Schülerinnen und Schüler, die den Lehrgang im Schuljahr 2021/22 begonnen haben, die Bestimmungen des neuen Rechts. Falls während oder nach der Repetition keine Zeugnisnoten erlangt werden, aus denen Maturitätsnoten gemäss § 23 gebildet werden können, sind die Zeugnisnoten des letzten Schuljahrs massgebend, in dem die betroffenen Fächer vor der Repetition belegt wurden. \*
 
 ###### § 32 Publikation und Inkrafttreten
 
@@ -451,6 +453,19 @@ Pfirter
 | 09.05.2018 | 01.08.2018 | § 17 Abs. 1 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 17 Abs. 2 | geändert | 2018/4-18 |
 | 15.05.2019 | 01.08.2019 | § 27 Abs. 2<sup>bis</sup> | geändert | 2019/3-14 |
+| 04.05.2022 | 01.08.2022 | § 4 Abs. 3 | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 5a | Titel geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 5a Abs. 1, lit. a) | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 5a Abs. 2, lit. a) | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 5a Abs. 2, lit. b) | aufgehoben | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 6 Abs. 1, lit. b) | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 9 Abs. 1 | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 23 Abs. 3 | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 27 Abs. 1 | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 28 Abs. 3, lit. b) | geändert | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 31 Abs. 8 | aufgehoben | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 31 Abs. 9 | aufgehoben | 2022/12-05 |
+| 04.05.2022 | 01.08.2022 | § 31 Abs. 10 | eingefügt | 2022/12-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -463,6 +478,7 @@ Pfirter
 | § 3a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
 | § 4 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 4 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 4 Abs. 3 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
 | § 5 Abs. 1, lit. a) | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 5 Abs. 1, lit. a) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
 | § 5 Abs. 1, lit. a) | 03.05.2017 | 01.08.2017 | geändert | 2017/5-21 |
@@ -471,10 +487,16 @@ Pfirter
 | § 5 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 5 Abs. 4 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-21 |
 | § 5a | 19.05.2010 | 01.08.2010 | eingefügt | 2010 S. 152 |
+| § 5a | 04.05.2022 | 01.08.2022 | Titel geändert | 2022/12-05 |
 | § 5a Abs. 1, lit. a) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
+| § 5a Abs. 1, lit. a) | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
+| § 5a Abs. 2, lit. a) | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
+| § 5a Abs. 2, lit. b) | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-05 |
 | § 6 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 6 Abs. 1, lit. b) | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
 | § 6 Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 9 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 9 Abs. 1 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
 | § 10 Abs. 1 | 13.02.2008 | 01.08.2008 | geändert | 2008 S. 101 |
 | § 10 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 11 | 19.05.2010 | 01.08.2010 | totalrevidiert | 2010 S. 152 |
@@ -507,6 +529,7 @@ Pfirter
 | § 23 Abs. 2 | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 23 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 23 Abs. 3 | 11.05.2011 | 01.08.2013 | geändert | 2013/1-05 |
+| § 23 Abs. 3 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
 | § 23 Abs. 4 | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 23 Abs. 5 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 158 |
 | § 24 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 67 |
@@ -514,6 +537,7 @@ Pfirter
 | § 25 | 14.05.2008 | 01.08.2008 | totalrevidiert | 2008 S. 158 |
 | § 26 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 67 |
 | § 27 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 27 Abs. 1 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
 | § 27 Abs. 2 | 16.04.2003 | 01.07.2003 | geändert | 2003 S. 129 |
 | § 27 Abs. 2<sup>bis</sup> | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 27 Abs. 2<sup>bis</sup> | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
@@ -525,6 +549,7 @@ Pfirter
 | § 28 Abs. 3 | 16.04.2003 | 01.07.2003 | eingefügt | 2003 S. 129 |
 | § 28 Abs. 3, lit. a) | 14.05.2008 | 01.08.2008 | aufgehoben | 2008 S. 158 |
 | § 28 Abs. 3, lit. b) | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 28 Abs. 3, lit. b) | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
 | § 29 Abs. 2 | 16.04.2003 | 01.07.2003 | eingefügt | 2003 S. 129 |
 | § 31 Abs. 1 | 14.05.2008 | 01.08.2008 | aufgehoben | 2008 S. 158 |
 | § 31 Abs. 2 | 14.05.2008 | 01.08.2008 | aufgehoben | 2008 S. 158 |
@@ -537,7 +562,10 @@ Pfirter
 | § 31 Abs. 7 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 158 |
 | § 31 Abs. 7 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 31 Abs. 8 | 11.05.2011 | 01.08.2013 | eingefügt | 2013/1-05 |
+| § 31 Abs. 8 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-05 |
 | § 31 Abs. 9 | 28.10.2015 | 01.08.2016 | eingefügt | 2016/3-03 |
+| § 31 Abs. 9 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-05 |
+| § 31 Abs. 10 | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-05 |
 
 [^1]: SAR 423.120
 [^2]: AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41; 1995 S. 1
