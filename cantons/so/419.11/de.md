@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "419.11"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2017-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/419.11/versions/4609/show_as_json"
+version: "2022-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/419.11/versions/5221/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Ausbildungsbeiträge
 
 (Stipendiengesetz)
 
-Vom 30.06.1985 (Stand 01.08.2017)
+Vom 30.06.1985 (Stand 01.08.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -129,20 +129,22 @@ Leben Kinder von beitragsberechtigten Personen in deren Haushalt, wird der Höch
 - f) Änderung des Zivilstandes;
 - g) Abschluss oder Abbruch des Studiums.
 
-<sup>2</sup> Weitere Ausbildungsbeiträge können gekürzt oder verweigert werden, wenn der Bewerber diese Meldepflicht missachtet.
+<sup>2</sup> Ändern sich die massgebenden Verhältnisse, werden die Berechtigung und die Höhe der bewilligten Ausbildungsbeiträge überprüft und die Beitragsverfügung angepasst.\*
 
-###### § 11 Pflicht zur Rückerstattung von Ausbildungsbeiträgen
+###### § 11 Rückerstattung von Ausbildungsbeiträgen\*
 
-<sup>1</sup> Ausbildungsbeiträge sind mit Zins zurückzuerstatten, und auf weitere Beitragsgesuche wird nicht eingetreten, wenn der Empfänger
+<sup>1</sup> Erhaltene Stipendien und empfangene Darlehen müssen zurückerstattet beziehungsweise vorzeitig zurückbezahlt werden,\*
 
-- a) die Beiträge durch unwahre Angaben oder Verheimlichung von Tatsachen erwirkt hat oder
-- b) die Beiträge nicht für die im Gesuch genannte Ausbildung verwendet.
+- a)\* wenn die Beiträge durch unwahre Angaben oder durch die Verheimlichung von Tatsachen erwirkt wurden;
+- b)\* wenn die Beiträge zweckwidrig verwendet wurden;
+- c)\* bei einem Verstoss gegen die Meldepflicht gemäss § 10 (ganz oder teilweise) oder
+- d)\* bei einem Abbruch der Ausbildung aus eigenem Verschulden (ganz oder teilweise).
 
-<sup>2</sup> Beitragsempfänger, die ihre Ausbildung aus eigenem Verschulden vor dem Abschluss aufgeben, können verpflichtet werden, empfangene Stipendien ganz oder teilweise zurückzuerstatten.
+<sup>2</sup> Sind in der laufenden Ausbildungsperiode weitere Ausbildungsbeiträge auszubezahlen oder besteht in den nächsten Ausbildungsperioden ein Anspruch auf Ausbildungsbeiträge, werden zurückzuerstattende Ausbildungsbeiträge mit diesen Ansprüchen verrechnet.\*
 
-<sup>3</sup> Stipendien, die für die Zeit nach Abschluss der Ausbildung ausgerichtet wurden, sind mit Zins zurückzuerstatten.
+<sup>3</sup> Der Rückerstattungsanspruch verjährt fünf Jahre nach Kenntnis des Rückerstattungsgrundes, spätestens aber zehn Jahre nach Auszahlung der Ausbildungsbeiträge. Ergibt sich der Rückerstattungsanspruch aus einer strafbaren Handlung, für welche das Strafrecht eine längere Verjährungsfrist festsetzt, so gilt diese Frist auch für die Rückerstattung.\*
 
-<sup>4</sup> Die strafrechtlichen Bestimmungen bleiben vorbehalten.
+<sup>4</sup> …\*
 
 ###### § 12\* …
 
@@ -226,6 +228,16 @@ GS 90, 81
 | 07.03.2017 | 01.08.2017 | § 12 | aufgehoben | GS 2017, 8 |
 | 07.03.2017 | 01.08.2017 | § 13 Abs. 1 | geändert | GS 2017, 8 |
 | 07.03.2017 | 01.08.2017 | § 18<sup>bis</sup> | eingefügt | GS 2017, 8 |
+| 10.11.2021 | 01.08.2022 | § 10 Abs. 2 | geändert | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 | Sachüberschrift geändert | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 1 | geändert | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 1, a) | geändert | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 1, b) | geändert | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 1, c) | eingefügt | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 1, d) | eingefügt | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 2 | geändert | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 3 | geändert | GS 2021, 54 |
+| 10.11.2021 | 01.08.2022 | § 11 Abs. 4 | aufgehoben | GS 2021, 54 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -251,6 +263,16 @@ GS 90, 81
 | § 9 Abs. 2 | 11.03.2008 | 01.08.2008 | geändert | - |
 | § 9 Abs. 3 | 11.03.2008 | 01.08.2008 | geändert | - |
 | § 9 Abs. 5 | 11.03.2008 | 01.08.2008 | geändert | - |
+| § 10 Abs. 2 | 10.11.2021 | 01.08.2022 | geändert | GS 2021, 54 |
+| § 11 | 10.11.2021 | 01.08.2022 | Sachüberschrift geändert | GS 2021, 54 |
+| § 11 Abs. 1 | 10.11.2021 | 01.08.2022 | geändert | GS 2021, 54 |
+| § 11 Abs. 1, a) | 10.11.2021 | 01.08.2022 | geändert | GS 2021, 54 |
+| § 11 Abs. 1, b) | 10.11.2021 | 01.08.2022 | geändert | GS 2021, 54 |
+| § 11 Abs. 1, c) | 10.11.2021 | 01.08.2022 | eingefügt | GS 2021, 54 |
+| § 11 Abs. 1, d) | 10.11.2021 | 01.08.2022 | eingefügt | GS 2021, 54 |
+| § 11 Abs. 2 | 10.11.2021 | 01.08.2022 | geändert | GS 2021, 54 |
+| § 11 Abs. 3 | 10.11.2021 | 01.08.2022 | geändert | GS 2021, 54 |
+| § 11 Abs. 4 | 10.11.2021 | 01.08.2022 | aufgehoben | GS 2021, 54 |
 | § 12 | 07.03.2017 | 01.08.2017 | aufgehoben | GS 2017, 8 |
 | § 13 Abs. 1 | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
 | § 18<sup>bis</sup> | 07.03.2017 | 01.08.2017 | eingefügt | GS 2017, 8 |
