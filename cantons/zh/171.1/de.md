@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2020-05-01"
-source: "https://zh.odat.ch/cc/171.1-117.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/171.1-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -596,7 +596,7 @@ Der Kantonsrat stellt innert sechs Monaten fest, ob die Initiative von mindesten
 
 <sup>1</sup> Vor der Schlussabstimmung unterbreitet die Kommission ihren Entwurf der Redaktionskommission.
 
-<sup>2</sup> Die Kommission erstattet dem Kantonsrat Bericht und stellt Antrag. Der Bericht führt aus, welche Anträge des Regierungsrates sie aufgenommen oder abgelehnt hat.
+<sup>2</sup> Die Kommission erstattet dem Kantonsrat Bericht und stellt Antrag. Der Bericht richtet sich nach den Vorgaben gemäss § 81 Abs. 1.[^10]
 
 <sup>3</sup> Lehnt die Kommission ihren Entwurf in der Schlussabstimmung ab, beantragt sie dem Kantonsrat Ablehnung der parlamentarischen Initiative.
 
@@ -614,7 +614,7 @@ Beschliesst der Kantonsrat aufgrund einer parlamentarischen Initiative, eine Sta
 
 ###### § 69 Einreichung
 
-<sup>1</sup> Eine parlamentarische Initiative auf Ergreifen eines fakultativen Referendums gegen einen eidgenössischen Erlass gemäss Art. 141 BV[^10] ist spätestens am zweiten Montag nach der Publikation des Erlasses im Bundesblatt einzureichen.
+<sup>1</sup> Eine parlamentarische Initiative auf Ergreifen eines fakultativen Referendums gegen einen eidgenössischen Erlass gemäss Art. 141 BV[^11] ist spätestens am zweiten Montag nach der Publikation des Erlasses im Bundesblatt einzureichen.
 
 <sup>2</sup> Der Kantonsrat teilt dem Regierungsrat den Eingang der Initiative umgehend mit.
 
@@ -640,7 +640,7 @@ Bei zeitlicher Dringlichkeit kann die Geschäftsleitung andere Fristen und Termi
 
 ###### § 74 Antrag des Regierungsrates
 
-<sup>1</sup> Bis spätestens am vierten Montag nach der Publikation eines Erlasses gemäss Art. 141[^10] BV im Bundesblatt erstattet der Regierungsrat dem Kantonsrat Bericht und stellt Antrag auf Ergreifen eines fakultativen Referendums.
+<sup>1</sup> Bis spätestens am vierten Montag nach der Publikation eines Erlasses gemäss Art. 141[^11] BV im Bundesblatt erstattet der Regierungsrat dem Kantonsrat Bericht und stellt Antrag auf Ergreifen eines fakultativen Referendums.
 
 <sup>2</sup> Die Geschäftsleitung überweist den Beratungsgegenstand einer Kommission zu Bericht und Antrag.
 
@@ -748,7 +748,7 @@ Das parlamentarische Verfahren beginnt mit der Einreichung der Beratungsgegenst�
 
 ###### § 86 d. Bericht und Antrag an den Kantonsrat
 
-<sup>1</sup> Die Kommission stellt dem Kantonsrat Antrag und erstattet ihm mündlich Bericht. Sie äussert sich im Bericht zu Abweichungen vom beim Kantonsrat eingereichten Antrag.
+<sup>1</sup> Die Kommission stellt dem Kantonsrat Antrag und erstattet ihm mündlich Bericht. Sie äussert sich in ihrem Bericht zu Abweichungen vom beim Kantonsrat eingereichten Antrag, insbesondere auch zu den finanziellen Auswirkungen.[^10]
 
 <sup>2</sup> Lehnt die Kommission den Beratungsgegenstand in der Schlussabstimmung ab, beantragt sie dem Kantonsrat Nichteintreten. Sämtliche in der Kommission gestellten Anträge fallen dahin.
 
@@ -861,7 +861,7 @@ Die Sachkommissionen können zu Vorhaben der interkantonalen und internationalen
 
 ###### § 100 d. Konsultation
 
-<sup>1</sup> Vor der Erteilung eines Verhandlungsmandats für Verträge oder für die Mitwirkung in interkantonalen Gremien nach § 7a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^11] konsultiert der Regierungsrat die Sachkommission, wenn
+<sup>1</sup> Vor der Erteilung eines Verhandlungsmandats für Verträge oder für die Mitwirkung in interkantonalen Gremien nach § 7a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^12] konsultiert der Regierungsrat die Sachkommission, wenn
 
 - a. der Vertrag der Genehmigung des Kantonsrates untersteht,
 - b. der Entscheid Verfassungs- oder Gesetzesrang oder den Rang einer gesetzesvertretenden Verordnung nach Art. 32 lit. b und Art. 33 Abs. 1 lit. b KV hat.
@@ -1030,8 +1030,8 @@ Die Untersuchungskommission kann
 
 <sup>3</sup> Im Übrigen gelten sinngemäss die Bestimmungen der
 
-- a. Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^12] für Sachverhaltsermittlungen gemäss § 119 lit. a und b,
-- b. Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^13] für Sachverhaltsermittlungen gemäss § 119 lit. d.
+- a. Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^13] für Sachverhaltsermittlungen gemäss § 119 lit. a und b,
+- b. Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^14] für Sachverhaltsermittlungen gemäss § 119 lit. d.
 
 ###### § 121 Rechte der Betroffenen
 
@@ -1105,7 +1105,7 @@ Folgende Wahlen werden im geheimen Verfahren durchgeführt:
 
 ###### § 129 Verweisung
 
-Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, finden die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^14] sinngemäss Anwendung.
+Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, finden die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^15] sinngemäss Anwendung.
 
 ###### § 130 Begnadigung
 
@@ -1181,7 +1181,7 @@ Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, 
 
 ###### § 138 c. Haftungsansprüche
 
-<sup>1</sup> Der Kantonsrat kann Schadenersatz- oder Rückgriffsansprüche des Kantons gestützt auf das Haftungsgesetz vom 14. September 1969[^15], das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 19. Juni 1983[^16] oder das Kantonalbankgesetz vom 28. September 1997[^17] geltend machen.
+<sup>1</sup> Der Kantonsrat kann Schadenersatz- oder Rückgriffsansprüche des Kantons gestützt auf das Haftungsgesetz vom 14. September 1969[^16], das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 19. Juni 1983[^17] oder das Kantonalbankgesetz vom 28. September 1997[^18] geltend machen.
 
 <sup>2</sup> Die Aufsichtskommission trifft die erforderlichen Abklärungen. Sie kann im Einvernehmen mit dem zuständigen Mitglied des Regierungsrates eine Fachperson der kantonalen Verwaltung zur Beratung beiziehen. Sie holt eine Stellungnahme der Behörde oder des Organs ein, gegen dessen Mitglied sich der Schadenersatzanspruch richtet.
 
@@ -1227,12 +1227,12 @@ Der Kantonsrat erlässt die ausführenden Bestimmungen zu diesem Gesetz.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über die politischen Rechte vom 1. September 2003[^18]: . . .[^19]
-- b. Gesetz über die Information und den Datenschutz vom 12. Februar 2007[^6]: . . .[^19]
-- c. Publikationsgesetz vom 30. November 2015[^7]: . . .[^19]
-- d. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^14]: . . .[^19]
-- e. Finanzkontrollgesetz vom 30. Oktober 2000[^20]: . . .[^19]
-- f. Kantonalbankgesetz vom 28. September 1997[^17]: . . .[^19]
+- a. Gesetz über die politischen Rechte vom 1. September 2003[^19]: . . .[^20]
+- b. Gesetz über die Information und den Datenschutz vom 12. Februar 2007[^6]: . . .[^20]
+- c. Publikationsgesetz vom 30. November 2015[^7]: . . .[^20]
+- d. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^15]: . . .[^20]
+- e. Finanzkontrollgesetz vom 30. Oktober 2000[^21]: . . .[^20]
+- f. Kantonalbankgesetz vom 28. September 1997[^18]: . . .[^20]
 
 ###### § 144 Aufhebung bisherigen Rechts
 
@@ -1259,14 +1259,15 @@ Das Kantonsratsgesetz vom 5. April 1981 wird aufgehoben.
 [^7]: LS 170.5.
 [^8]: LS 611.
 [^9]: LS 101.
-[^10]: SR 101.
-[^11]: LS 172.1.
-[^12]: SR 272.
-[^13]: SR 312.0.
-[^14]: LS 175.2.
-[^15]: LS 170.1.
-[^16]: LS 732.1.
-[^17]: LS 951.1.
-[^18]: LS 161.
-[^19]: Text siehe OS 74, 387.
-[^20]: LS 614.
+[^10]: Fassung gemäss G vom 14. März 2022 (OS 77, 315; ABl 2021-07-09). In Kraft seit 1. August 2022.
+[^11]: SR 101.
+[^12]: LS 172.1.
+[^13]: SR 272.
+[^14]: SR 312.0.
+[^15]: LS 175.2.
+[^16]: LS 170.1.
+[^17]: LS 732.1.
+[^18]: LS 951.1.
+[^19]: LS 161.
+[^20]: Text siehe OS 74, 387.
+[^21]: LS 614.
