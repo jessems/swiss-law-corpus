@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/314"
 title: "Verordnung des SBFI vom 18. Mai 2021 über die berufliche Grundbildung Detailhandelsfachfrau/Detailhandelsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-314-20220101-de-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2021-314-20220801-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Detailhandelsfachfrau/Detailhandelsfachmann<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 18. Mai 2021 (Stand am 1. Januar 2022)
+vom 18. Mai 2021 (Stand am 1. August 2022)
 
 | 71900 | Detailhandelsfachfrau EFZ / <br>Detailhandelsfachmann EFZ Gestionnaire du commerce de détail CFC Impiegata del commercio al dettaglio AFC / <br>Impiegato del commercio al dettaglio AFC |
 |---|---|
@@ -288,13 +288,14 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
   - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
   - 3. die praktische Arbeit erfolgt in der im Lehrvertrag festgelegten Ausbildungs- und Prüfungsbranche nach dem Anhang,
-  - 4. der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche, wobei alle gleich gewichtet werden:
+  - 4.[^9] Der Qualifikationsbereich umfasst für die Ausbildungs- und Prüfungsbranchen (AP) nach dem Anhang die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
 
-| Position | Handlungskompetenzbereiche |
-|---|---|
-| 1 | Gestalten von Kundenbeziehungen Erwerben, Einbringen und Weiterentwickeln von Produkte- und Dienstleistungskenntnissen |
-| 2 | Bewirtschaften und Präsentieren von Produkten und Dienstleistungen |
-| 3 | Gestalten von Einkaufserlebnissen oder Betreuen von Online-Shops |
+| Position | Handlungskompetenzbereiche | Gewichtung |  |
+|---|---|---|---|
+|  |  | AP <br>Automobil After-Sales<br>Landi<br>Lebensmittel | Übrige AP |
+| 1 | Gestalten von Kundenbeziehungen Erwerben, Einbringen und Weiterentwickeln von Produkte- und Dienstleistungskenntnissen | 35 % | 50 % |
+| 2 | Bewirtschaften und Präsentieren von Produkten und Dienstleistungen | 35 % | 20 % |
+| 3 | Gestalten von Einkaufserlebnissen oder Betreuen von Online-Shops | 30 % | 30 % |
 
 - b.
   Berufskenntnisse, im Umfang von 2 Stunden; dafür gilt Folgendes:
@@ -442,7 +443,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 27 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 8. Dezember 2004<sup>[^9]</sup> über die berufliche Grundbildung Detailhandelsfachfrau/Detailhandelsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 8. Dezember 2004<sup>[^10]</sup> über die berufliche Grundbildung Detailhandelsfachfrau/Detailhandelsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 28 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -492,7 +493,8 @@ Anhang
 [^3]: SR 822.115
 [^4]: www.coe.int/fr/web/common-european-framework-reference-languages
 [^5]: SR 412.101.241
-[^6]: Der Rahmenlehrplan vom 27. April 2006 für den allgemeinbildenden Unterricht ist zu finden auf der Website des SBFI unter www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Allgemein bildender Unterricht
+[^6]: Der Rahmenlehrplan vom 27. April 2006 für den allgemeinbildenden Unterricht ist zu finden auf der Website des SBFI unter: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Allgemein bildender Unterricht
 [^7]: Anhang 1 zum Bildungsplan (Art. 10 Abs. 3)
-[^8]: Der Bildungsplan vom 18. Mai. 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^9]: [AS 2005 721; 2010 1453; 2011 4455; 2017 4827]
+[^8]: Der Bildungsplan vom 18. Mai. 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 17. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 384).
+[^10]: [AS 2005 721; 2010 1453; 2011 4455; 2017 4827]
