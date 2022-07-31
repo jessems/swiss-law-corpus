@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2022-01-24"
-source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/3155/show_as_json"
+version: "2022-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/3159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Berufsauftrag und die Arbeitszeit von Lehrpersonen
 
-Vom 15.03.2005 (Stand 24.01.2022)
+Vom 15.03.2005 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -54,7 +54,8 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 - c. Bibliotheks- / Mediotheksbetreuerin / Bibliotheks- / Mediotheksbetreuer;
 - d. Materialverantwortliche / Materialverantwortlicher;
 - e. \* Konventsleitung;
-- f. \* pädagogischer ICT-Support (PICTS).
+- f. \* pädagogischer ICT-Support (PICTS);
+- g. \* Laufbahnverantwortliche / Laufbahnverantwortlicher.
 
 <sup>3</sup> Die Bildungs-, Kultur- und Sportdirektion kann weitere Spezialfunktionen definieren, sofern die Aufgaben folgende Kriterien erfüllen:
 
@@ -167,6 +168,8 @@ GS 35.0491
 | 07.12.2021 | 24.01.2022 | § 3 Abs. 2, Bst. b. | geändert | GS 2021.109 |
 | 07.12.2021 | 24.01.2022 | § 3 Abs. 2, Bst. e. | geändert | GS 2021.109 |
 | 07.12.2021 | 24.01.2022 | § 3 Abs. 2, Bst. f. | eingefügt | GS 2021.109 |
+| 07.12.2021 | 01.08.2022 | § 3 Abs. 2, Bst. f. | geändert | GS 2021.111 |
+| 07.12.2021 | 01.08.2022 | § 3 Abs. 2, Bst. g. | eingefügt | GS 2021.111 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -179,6 +182,8 @@ GS 35.0491
 | § 3 Abs. 2, Bst. b. | 07.12.2021 | 24.01.2022 | geändert | GS 2021.109 |
 | § 3 Abs. 2, Bst. e. | 07.12.2021 | 24.01.2022 | geändert | GS 2021.109 |
 | § 3 Abs. 2, Bst. f. | 07.12.2021 | 24.01.2022 | eingefügt | GS 2021.109 |
+| § 3 Abs. 2, Bst. f. | 07.12.2021 | 01.08.2022 | geändert | GS 2021.111 |
+| § 3 Abs. 2, Bst. g. | 07.12.2021 | 01.08.2022 | eingefügt | GS 2021.111 |
 | § 3 Abs. 5 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
 | § 4 Abs. 3 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
 | § 6 | 18.06.2013 | 01.08.2013 | totalrevidiert | GS 38.196 |
