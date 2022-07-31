@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202045/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles moyennes (OEM)
-du 07.11.2007 (état au 01.11.2020)
+du 07.11.2007 (état au 01.08.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) 1),
@@ -117,14 +117,16 @@ musique.
 L’offre de formation comprend en outre des formations gymnasiales qui
 a
 b
-c
-d
 
 conduisent à une maturité bilingue français-allemand;
 conduisent à une maturité bilingue allemand-anglais, pour autant que
 celles-ci n’entraînent pas la division de classes;
+c
 soutiennent des talents particuliers ou
+d
 sont spécifiquement axées sur les besoins des adultes.
+2a
+L’offre d’options spécifiques peut être réduite pour les formations gymnasiales qui conduisent à une maturité bilingue, soutiennent des talents particuliers ou sont spécifiquement axées sur les besoins des adultes. *
 
 3
 
@@ -172,13 +174,9 @@ Collaboration entre le secondaire I et le secondaire II
 1
 Les gymnases cantonaux veillent à partager leurs expériences avec les
 écoles du degré secondaire I, notamment en ce qui concerne *
-a*
-b*
-c*
-
-la procédure d’admission et
-les conditions de passage.
-…
+a * la procédure d’admission et
+b * les conditions de passage.
+c* …
 
 433.121
 
@@ -384,9 +382,8 @@ est intégrée dans une formation tertiaire, sa durée dépend du plan d’étud
 l’institution tertiaire dispensant cette formation. *
 4
 
-La direction d’école peut prolonger, selon les cas, jusqu’à six ans la durée des
-formations en école de culture générale pour les élèves possédant des talents
-particuliers.
+La direction d’école peut prolonger, selon les cas, jusqu’à six ans la durée
+des formations en école de culture générale pour les élèves possédant des talents particuliers.
 Art. 19
 Mesures de soutien
 1
@@ -462,12 +459,11 @@ formation professionnelle peut, pour de justes motifs, décider de répartitions
 dérogeant à ce principe. *
 3
 
-Sont en particulier considérés comme de justes motifs
-
 a
 b
 c
 
+Sont en particulier considérés comme de justes motifs
 l’optimisation de l’organisation de l’école,
 les locaux disponibles dans l’école ou
 l’intérêt d’équilibrer les effectifs de classe.
@@ -483,13 +479,12 @@ générale (CCECG)
 Art. 25
 Composition, organisation
 1
-La CCECG se compose de
-a*
-b*
-
-des experts principaux et des expertes principales;
-d’un membre de la commission scolaire de chaque école de culture générale;
-c * d’autres membres pouvant établir et entretenir les contacts avec les institutions tertiaires qui accueilleront les élèves après la fin de la formation.
+La CCECG se compose *
+a * des experts principaux et des expertes principales et
+b* …
+c * d’autres membres, en particulier pour établir et entretenir les contacts
+avec les institutions de formation tertiaires qui accueilleront les élèves à
+l’issue de leur formation.
 2
 La Direction de l’instruction publique et de la culture nomme les membres et
 désigne le président ou la présidente. Au surplus, la commission se constitue
@@ -783,9 +778,7 @@ l’article 89 de l’ordonnance du 28 mars 2007 sur le statut du corps enseigna
 
 Elle assume en outre les tâches suivantes:
 
-a*
-
-conclusion de la convention de prestations avec l’Office des écoles
+a * conclusion de la convention de prestations avec l’Office des écoles
 moyennes et de la formation professionnelle;
 b
 décisions d’admission et de promotion;
@@ -823,7 +816,7 @@ conférences des directions de gymnase régionales.
 2
 
 La Conférence des directions de gymnase se dote d’un règlement interne.
-Celui-ci est approuvé par l’Office des écoles moyennes et de la formation professionnelle. *
+Celui-ci est approuvé par l’Office des écoles moyennes et de la formation pro fessionnelle. *
 
 1)
 
@@ -1409,8 +1402,9 @@ cantonal entrent dans le cadre des ressources autorisées. *
 Art. 70
 Prestataires cantonaux
 1
-Le canton assume les coûts de l’offre de prestations après déduction des subventions d’autres cantons, des taxes de scolarité et de cours ainsi que d’autres
-recettes.
+Le canton assume les coûts de l’offre de prestations après déduction des
+subventions d’autres cantons, des taxes de scolarité et de cours ainsi que
+d’autres recettes.
 Art. 71
 Cantines et internats
 1
@@ -1474,14 +1468,14 @@ La taille du pool destiné aux tâches spéciales dépend du pool de direction.
 
 Le pool destiné aux tâches spéciales est augmenté *
 
-a*
-
-pour rétribuer le maître ou la maîtresse de classe, du pourcentage de degré d’occupation équivalant à une leçon par classe;
-b * pour rétribuer des tâches liées
-1. à l'encadrement d'élèves en stage dans le cadre de la filière de maturité spécialisée,
-2. à la promotion des talents particuliers ou
-3. à l'intégration des élèves allophones et des élèves en situation de
-handicap.
+a * pour rétribuer le maître ou la maîtresse de classe, du pourcentage de degré d’occupation équivalant à une leçon par classe;
+b * pour rétribuer
+1. * des tâches liées à l'encadrement d'élèves en stage dans le cadre de
+la filière de maturité spécialisée,
+2. * des tâches liées à la promotion des talents particuliers,
+3. * des tâches liées à l'intégration des élèves allophones et des élèves
+en situation de handicap ou
+4. * des tâches qui concernent toute l'école.
 4
 …*
 Art. 74
@@ -1527,13 +1521,9 @@ Taxes de scolarité et de cours
 1
 Les taxes afférentes aux formations gymnasiales qui soutiennent des talents
 particuliers s’élèvent à
-a*
-b*
-c*
-
-750 francs par semestre pour les cours de musique;
-250 francs par semestre pour les cours de théâtre;
-250 francs par semestre pour les cours d’arts visuels et d'arts appliqués
+a * 750 francs par semestre pour les cours de musique;
+b * 250 francs par semestre pour les cours de théâtre;
+c * 250 francs par semestre pour les cours d’arts visuels et d'arts appliqués
 dispensés durant la première année de la formation gymnasiale;
 d * 750 francs pour les cours d’arts visuels et d'arts appliqués dispensés à
 partir de la deuxième année de la formation gymnasiale.
@@ -1549,12 +1539,9 @@ professionnelle et maturité spécialisée – hautes écoles universitaires) s�
 Les taxes pour d’autres formations spéciales s’élèvent à
 
 a
-b*
-c*
-
 1600 francs par semestre pour les cours préparatoires en arts visuels,
-…
-1600 francs le premier semestre pour les cours préparatoires donnant accès aux filières de hautes écoles spécialisées dans les domaines de la
+b* …
+c * 1600 francs le premier semestre pour les cours préparatoires donnant accès aux filières de hautes écoles spécialisées dans les domaines de la
 technique et des technologies de l’information, de l’architecture ainsi que
 de la construction et de la planification,
 
@@ -1562,9 +1549,7 @@ de la construction et de la planification,
 
 433.121
 
-d*
-
-500 francs le cours pour les cours préparatoires donnant accès aux filières francophones de hautes écoles spécialisées dans le domaine de la
+d * 500 francs le cours pour les cours préparatoires donnant accès aux filières francophones de hautes écoles spécialisées dans le domaine de la
 santé.
 5
 Les taxes de scolarité et de cours sont exigibles au début du semestre. Dans
@@ -1616,9 +1601,7 @@ RSB 154.21
 
 30
 
-d*
-
-du président ou de la présidente ainsi que des membres de la Commission gymnase – haute école et des commissions scolaires, et
+d * du président ou de la présidente ainsi que des membres de la Commission gymnase – haute école et des commissions scolaires, et
 e
 du président ou de la présidente de la Conférence des directions de gymnase et de la Conférence des directions d’école de culture générale.
 2
@@ -1642,9 +1625,7 @@ aux frais. Cette garantie de participation peut également être donnée par les
 L’écolage est conforme aux tarifs fixés dans la Convention scolaire régionale
 du 23 novembre 2007 concernant l’accueil réciproque d’élèves et le versement
 de contributions (CSR 2009)1) si
-a*
-
-aucune convention sur des contributions réciproques en matière d’écolage n’existe avec le canton concerné ou si
+a * aucune convention sur des contributions réciproques en matière d’écolage n’existe avec le canton concerné ou si
 b * l’écolage est pris en charge par les élèves, leurs parents ou des tiers.
 3
 Les dates déterminantes pour la facturation sont le 15 novembre pour la première moitié du montant et le 15 mai pour le solde.
@@ -1941,7 +1922,12 @@ La dernière volée de l'école de commerce du Gymnasium Thun entame sa
 formation à la rentrée scolaire 2018.
 2
 
-Les élèves qui commencent leur formation à l'école de commerce du Gymnasium Thun à la rentrée scolaire 2018 et qui, par la suite, doivent refaire une année terminent leur formation à la Wirtschaftsmittelschule Bern.
+Les élèves qui commencent leur formation à l'école de commerce du Gymnasium Thun à la rentrée scolaire 2018 et qui, par la suite, doivent refaire une an née terminent leur formation à la Wirtschaftsmittelschule Bern.
+
+T5 Disposition transitoire de la modification du 22.06.2022 *
+Art. T5-1 *
+1
+La modification de l'article 25 s'applique à partir du 1 er janvier 2023.
 
 A1 Annexe 1 aux articles 32, alinéa 3 et 44, alinéa 2 *
 Art. A1-1 * Ecoles moyennes cantonales, formations délivrées, communessièges (art. 32, al. 3)
@@ -1988,19 +1974,6 @@ nasiale, formation
 en école de
 culture générale *
 
-Bienne-Seeland
-
-Gymnasium BielSeeland
-
-Formation gymBienne
-nasiale, formation
-en école de
-culture générale,
-formation en
-école de commerce au sens de
-l'article 63
-OFOP *
-
 Münchenbuchsee
 
 Classes décentralisées
@@ -2015,11 +1988,25 @@ Ecoles
 
 Formations
 
+Bienne-Seeland
+
+Gymnasium BielSeeland
+
+Formation gymBienne
+nasiale, formation
+en école de
+culture générale,
+formation en
+école de commerce au sens de
+l'article 63
+OFOP *
+
 Bienne-Jura bernois
 
-Gymnase français Formation gymBienne
-de Bienne
-nasiale, formation
+Gymnase de
+Formation gymBienne
+Bienne et du Jura nasiale, formation
+bernois *
 en école de
 culture générale,
 formation en
@@ -2034,7 +2021,8 @@ nasiale
 Communessièges
 
 Classes décentralisées
-Moutier
+
+*
 
 Berthoud
 
@@ -2067,35 +2055,28 @@ moyennes cantonales:
 a
 b
 c
-d*
-e*
-f*
-g*
-h
 
 une commission scolaire de neuf membres pour le Gymnasium Kirchenfeld;
 une commission scolaire de neuf membres pour le Gymnasium Neufeld;
 une commission scolaire de sept membres pour le Gymnasium Hofwil;
-une commission scolaire de neuf membres pour le Gymnasium Lerbermatt;
-une commission scolaire de neuf membres pour le Gymnasium Biel-Seeland;
-…
-une commission scolaire de neuf membres pour le Gymnase français de
-Bienne;
-une commission scolaire de sept membres pour le Gymnasium Burgdorf;
 
 433.121
-i
-k*
-l*
-m
 
 38
 
+d * une commission scolaire de neuf membres pour le Gymnasium Lerbermatt;
+e * une commission scolaire de neuf membres pour le Gymnasium Biel-Seeland;
+f* …
+g * une commission scolaire de neuf membres pour le Gymnase de Bienne et
+du Jura bernois;
+h
+une commission scolaire de sept membres pour le Gymnasium Burgdorf;
+i
 une commission scolaire de cinq membres pour le Gymnasium Oberaargau, complétée par d'autres personnes pour les affaires relatives au
 centre de formation du degré secondaire II, Langenthal;
-une commission scolaire de sept membres pour le Gymnasium Thun;
-…
-une commission scolaire de sept membres pour le Gymnasium Interlaken.
+k * une commission scolaire de sept membres pour le Gymnasium Thun;
+l* …
+m une commission scolaire de sept membres pour le Gymnasium Interlaken.
 
 Berne, le 7 novembre 2007
 
@@ -2267,8 +2248,8 @@ modifié
 modifié
 abrogé
 abrogé
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -2678,9 +2659,13 @@ Art. 88 al. 1, f
 Titre T3
 Art. T3-1
 Titre A1
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Ecoles"
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" /
+"Ecoles"
 
 modifié
 modifié
@@ -2821,13 +2806,9 @@ Entrée en vigueur
 16.09.2020
 16.09.2020
 16.09.2020
-16.09.2020
-16.09.2020
 
-07.05.2020
 01.08.2020
-01.11.2020
-01.11.2020
+07.05.2020
 01.11.2020
 01.11.2020
 01.11.2020
@@ -2838,13 +2819,17 @@ Modification
 
 Référence ROB
 
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
-Art. A1-1 al. 1, Tableau, "BienneSeeland" / "Formations"
-Art. A1-1 al. 1, Tableau, "BienneJura bernois" /
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BienneSeeland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BienneJura bernois" /
 "Formations"
-Art. A1-1 al. 1, Tableau, "Emmental-Haute-Argovie" / "Formations"
-Art. A1-1 al. 1, Tableau, "Oberland"
-/ "Formations"
+Art. A1-1 al. 1,
+Tableau, "Emmental-Haute-Argovie" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "Oberland" / "Formations"
 Art. A1-2 al. 1, d
 Art. 69 al. 2
 Art. 72 al. 3
@@ -2860,15 +2845,13 @@ Art. 35 al. 1, d
 Art. 44 al. 2
 Titre T4
 Art. T4-1
-Art. A1-1 al. 1, Tableau, "Oberland"
-/ "Formations"
+Art. A1-1 al. 1,
+Tableau, "Oberland" / "Formations"
 Art. 88 al. 2
 Art. 88 al. 2
 Art. 3 al. 2
 Art. 5 al. 4
 Art. 6 al. 1
-Art. 8 al. 1
-Art. 9 al. 3
 
 modifié
 
@@ -2924,18 +2907,14 @@ modifié
 18-059
 18-059
 
-introduit
 abrogé
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
 
 20-047
 20-047
-20-098
-20-098
 20-098
 20-098
 20-098
@@ -3040,6 +3019,8 @@ Modification
 
 Référence ROB
 
+Art. 8 al. 1
+Art. 9 al. 3
 Art. 10 al. 2
 Art. 11 al. 2
 Art. 12 al. 1
@@ -3082,8 +3063,6 @@ Art. 43 al. 1
 Art. 43 al. 3
 Art. 44 al. 3
 Art. 45 al. 2, b
-Art. 45 al. 2, c
-Art. 54 al. 1
 
 modifié
 modifié
@@ -3177,29 +3156,46 @@ modifié
 
 433.121
 Décision
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
 
 44
+
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
 Entrée en vigueur
 01.11.2020
 01.11.2020
@@ -3222,6 +3218,29 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.11.2020
+01.11.2020
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
 
 Elément
 
@@ -3229,6 +3248,8 @@ Modification
 
 Référence ROB
 
+Art. 45 al. 2, c
+Art. 54 al. 1
 Art. 58 al. 1
 Art. 58 al. 3
 Art. 59 al. 1
@@ -3250,6 +3271,25 @@ Art. 84 al. 2
 Art. 84 al. 3
 Art. 85 al. 1
 Art. 88 al. 1
+Art. 4 al. 2a
+Art. 25 al. 1
+Art. 25 al. 1, a
+Art. 25 al. 1, b
+Art. 25 al. 1, c
+Art. 73 al. 3, b
+Art. 73 al. 3, b, 1.
+Art. 73 al. 3, b, 2.
+Art. 73 al. 3, b, 3.
+Art. 73 al. 3, b, 4.
+Titre T5
+Art. T5-1
+Art. A1-1 al. 1,
+Tableau, "BienneJura bernois" /
+"Ecoles"
+Art. A1-1 al. 1,
+Tableau, "BienneJura bernois" /
+"Classes décentralisées"
+Art. A1-2 al. 1, g
 
 modifié
 modifié
@@ -3272,6 +3312,21 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 
 20-098
 20-098
@@ -3294,6 +3349,29 @@ modifié
 20-098
 20-098
 20-098
+20-098
+20-098
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+
+modifié
+
+22-057
+
+modifié
+
+22-057
 
 45
 
@@ -3311,6 +3389,7 @@ Art. 2 al. 2
 Art. 3
 Art. 3 al. 2
 Art. 4
+Art. 4 al. 2a
 Art. 4 al. 3
 Art. 5 al. 1
 Art. 5 al. 3
@@ -3344,7 +3423,6 @@ Art. 17 al. 2
 Art. 17 al. 2
 Art. 17 al. 3
 Art. 17 al. 3
-Art. 17 al. 4
 
 07.11.2007
 21.09.2011
@@ -3353,6 +3431,7 @@ Art. 17 al. 4
 10.01.2013
 16.09.2020
 21.05.2014
+22.06.2022
 15.02.2017
 15.02.2017
 15.02.2017
@@ -3385,7 +3464,6 @@ Art. 17 al. 4
 15.02.2017
 16.09.2020
 21.05.2014
-16.09.2020
 16.09.2020
 
 Entrée en vigueur
@@ -3396,6 +3474,7 @@ Entrée en vigueur
 01.08.2013
 01.11.2020
 01.08.2014
+01.08.2022
 01.08.2017
 01.08.2017
 01.08.2017
@@ -3428,7 +3507,6 @@ Entrée en vigueur
 01.08.2017
 01.11.2020
 01.08.2014
-01.11.2020
 01.11.2020
 
 Modification
@@ -3442,6 +3520,7 @@ modifié
 titre modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -3462,7 +3541,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 modifié
 modifié
 modifié
@@ -3484,6 +3562,7 @@ modifié
 13-9
 20-098
 14-52
+22-057
 17-010
 17-010
 17-010
@@ -3517,7 +3596,6 @@ modifié
 20-098
 14-52
 20-098
-20-098
 
 433.121
 
@@ -3527,6 +3605,7 @@ Elément
 
 Décision
 
+Art. 17 al. 4
 Art. 18 al. 1
 Art. 18 al. 2
 Art. 18 al. 2
@@ -3546,8 +3625,12 @@ Art. 22
 Art. 22 al. 2
 Art. 23 al. 2
 Art. 24 al. 1
+Art. 25 al. 1
+Art. 25 al. 1, a
 Art. 25 al. 1, a
 Art. 25 al. 1, b
+Art. 25 al. 1, b
+Art. 25 al. 1, c
 Art. 25 al. 1, c
 Art. 25 al. 2
 Art. 25 al. 3
@@ -3566,12 +3649,8 @@ Art. 28 al. 5
 Titre 4
 Art. 29
 Art. 29 al. 1
-Art. 29 al. 2
-Art. 29 al. 2
-Art. 29 al. 3
-Art. 29 al. 4
-Art. 30 al. 1
 
+16.09.2020
 06.05.2015
 07.05.2008
 06.05.2015
@@ -3591,9 +3670,13 @@ Art. 30 al. 1
 16.09.2020
 16.09.2020
 16.09.2020
+22.06.2022
 21.09.2011
+22.06.2022
 21.09.2011
+22.06.2022
 21.09.2011
+22.06.2022
 16.09.2020
 16.09.2020
 16.09.2020
@@ -3611,13 +3694,9 @@ Art. 30 al. 1
 10.01.2013
 15.02.2017
 15.02.2017
-15.02.2017
-16.09.2020
-15.02.2017
-15.02.2017
-15.02.2017
 
 Entrée en vigueur
+01.11.2020
 01.08.2015
 01.08.2008
 01.08.2015
@@ -3637,9 +3716,13 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.08.2022
 01.01.2012
+01.08.2022
 01.01.2012
+01.08.2022
 01.01.2012
+01.08.2022
 01.11.2020
 01.11.2020
 01.11.2020
@@ -3657,11 +3740,6 @@ Entrée en vigueur
 01.08.2013
 01.08.2017
 01.08.2017
-01.08.2017
-01.11.2020
-01.08.2017
-01.08.2017
-01.08.2017
 
 Modification
 
@@ -3670,13 +3748,6 @@ Référence ROB
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 modifié
@@ -3684,6 +3755,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -3704,14 +3778,19 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
+20-098
 15-42
 08-57
 15-42
@@ -3731,9 +3810,13 @@ modifié
 20-098
 20-098
 20-098
+22-057
 11-108
+22-057
 11-108
+22-057
 11-108
+22-057
 20-098
 20-098
 20-098
@@ -3751,11 +3834,6 @@ modifié
 13-9
 17-010
 17-010
-17-010
-20-098
-17-010
-17-010
-17-010
 
 47
 
@@ -3765,6 +3843,11 @@ Elément
 
 Décision
 
+Art. 29 al. 2
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 29 al. 4
+Art. 30 al. 1
 Art. 30 al. 3
 Art. 31 al. 1
 Art. 32 al. 3
@@ -3804,12 +3887,12 @@ Art. 58 al. 2, e
 Art. 58 al. 2, f
 Art. 58 al. 3
 Art. 59 al. 1
-Art. 60 al. 1
-Art. 62 al. 3
-Art. 62 al. 4
-Art. 62 al. 5
-Art. 63
 
+15.02.2017
+16.09.2020
+15.02.2017
+15.02.2017
+15.02.2017
 16.09.2020
 16.09.2020
 22.08.2018
@@ -3849,13 +3932,13 @@ Art. 63
 21.05.2014
 16.09.2020
 16.09.2020
-16.09.2020
-16.09.2020
-21.09.2011
-21.09.2011
-21.09.2011
 
 Entrée en vigueur
+01.08.2017
+01.11.2020
+01.08.2017
+01.08.2017
+01.08.2017
 01.11.2020
 01.11.2020
 01.10.2018
@@ -3895,16 +3978,16 @@ Entrée en vigueur
 01.08.2014
 01.11.2020
 01.11.2020
-01.11.2020
-01.11.2020
-01.01.2012
-01.01.2012
-01.01.2012
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3944,12 +4027,12 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
 
+17-010
+20-098
+17-010
+17-010
+17-010
 20-098
 20-098
 18-059
@@ -3989,11 +4072,6 @@ modifié
 14-52
 20-098
 20-098
-20-098
-20-098
-11-108
-11-108
-11-108
 
 433.121
 
@@ -4003,6 +4081,11 @@ Elément
 
 Décision
 
+Art. 60 al. 1
+Art. 62 al. 3
+Art. 62 al. 4
+Art. 62 al. 5
+Art. 63
 Art. 63
 Art. 63 al. 1
 Art. 64 al. 3
@@ -4020,6 +4103,11 @@ Art. 73
 Art. 73 al. 3
 Art. 73 al. 3, a
 Art. 73 al. 3, b
+Art. 73 al. 3, b
+Art. 73 al. 3, b, 1.
+Art. 73 al. 3, b, 2.
+Art. 73 al. 3, b, 3.
+Art. 73 al. 3, b, 4.
 Art. 73 al. 4
 Art. 73 al. 4
 Art. 74
@@ -4037,63 +4125,58 @@ Art. 76 al. 2
 Art. 77
 Art. 77 al. 1, a
 Art. 77 al. 1, b
-Art. 77 al. 1, c
-Art. 77 al. 1, d
-Art. 77 al. 3
-Art. 77 al. 3
-Art. 77 al. 4, b
-Art. 77 al. 4, c
-Art. 77 al. 4, c
-Art. 77 al. 4, d
-Art. 81 al. 1
-Art. 81 al. 1, d
 
+16.09.2020
+16.09.2020
 21.09.2011
-16.09.2020
-21.05.2014
-16.09.2020
-16.09.2020
-15.02.2017
-16.09.2020
-16.09.2020
-16.09.2020
-05.07.2017
-16.09.2020
-05.07.2017
-21.05.2014
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-05.07.2017
-05.07.2017
-21.05.2014
-05.07.2017
-05.07.2017
-16.09.2020
-21.05.2014
-21.05.2014
-05.07.2017
-21.05.2014
-05.07.2017
-05.07.2017
-16.09.2020
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-07.05.2008
-15.02.2017
-15.02.2017
-17.06.2009
+21.09.2011
 21.09.2011
 21.09.2011
 16.09.2020
+21.05.2014
 16.09.2020
+16.09.2020
+15.02.2017
+16.09.2020
+16.09.2020
+16.09.2020
+05.07.2017
+16.09.2020
+05.07.2017
+21.05.2014
+21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+15.02.2017
+05.07.2017
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+16.09.2020
+21.05.2014
+21.05.2014
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+16.09.2020
+21.05.2014
+15.02.2017
+15.02.2017
 
 Entrée en vigueur
+01.11.2020
+01.11.2020
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.11.2020
 01.08.2014
@@ -4111,6 +4194,11 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2017
 01.08.2017
 01.08.2017
@@ -4128,22 +4216,17 @@ Entrée en vigueur
 01.08.2014
 01.08.2017
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2008
-01.08.2017
-01.08.2017
-01.08.2009
-01.01.2012
-01.01.2012
-01.11.2020
-01.11.2020
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+abrogé
+abrogé
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -4161,6 +4244,11 @@ modifié
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 abrogé
 titre modifié
 modifié
@@ -4173,65 +4261,55 @@ titre modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
 modifié
 modifié
 modifié
 modifié
 
+20-098
+20-098
 11-108
-20-098
-14-52
-20-098
-20-098
-17-010
-20-098
-20-098
-20-098
-17-036
-20-098
-17-036
-14-52
-14-52
-17-010
-17-010
-17-010
-17-010
-17-036
-17-036
-14-52
-17-036
-17-036
-20-098
-14-52
-14-52
-17-036
-14-52
-17-036
-17-036
-20-098
-14-52
-17-010
-17-010
-17-010
-17-010
-08-57
-17-010
-17-010
-09-69
+11-108
 11-108
 11-108
 20-098
+14-52
 20-098
+20-098
+17-010
+20-098
+20-098
+20-098
+17-036
+20-098
+17-036
+14-52
+14-52
+17-010
+17-010
+17-010
+22-057
+22-057
+22-057
+22-057
+22-057
+17-010
+17-036
+17-036
+14-52
+17-036
+17-036
+20-098
+14-52
+14-52
+17-036
+14-52
+17-036
+17-036
+20-098
+14-52
+17-010
+17-010
 
 49
 
@@ -4245,6 +4323,16 @@ Modification
 
 Référence ROB
 
+15.02.2017
+15.02.2017
+07.05.2008
+15.02.2017
+15.02.2017
+17.06.2009
+21.09.2011
+21.09.2011
+16.09.2020
+16.09.2020
 21.05.2014
 21.05.2014
 21.05.2014
@@ -4267,11 +4355,23 @@ Référence ROB
 15.02.2017
 22.08.2018
 22.08.2018
+22.06.2022
+22.06.2022
 15.02.2017
 21.05.2014
 15.02.2017
 
 Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2008
+01.08.2017
+01.08.2017
+01.08.2009
+01.01.2012
+01.01.2012
+01.11.2020
+01.11.2020
 01.08.2014
 01.08.2014
 01.08.2014
@@ -4294,10 +4394,22 @@ Entrée en vigueur
 01.08.2017
 01.10.2018
 01.10.2018
+01.08.2022
+01.08.2022
 01.08.2017
 01.08.2014
 01.08.2017
 
+Art. 77 al. 1, c
+Art. 77 al. 1, d
+Art. 77 al. 3
+Art. 77 al. 3
+Art. 77 al. 4, b
+Art. 77 al. 4, c
+Art. 77 al. 4, c
+Art. 77 al. 4, d
+Art. 81 al. 1
+Art. 81 al. 1, d
 Art. 82 al. 1
 Art. 82 al. 2, a
 Art. 82 al. 2, b
@@ -4320,14 +4432,25 @@ Titre T3
 Art. T3-1
 Titre T4
 Art. T4-1
+Titre T5
+Art. T5-1
 Titre A1
 Art. A1-1
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Ecoles"
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
-Art. A1-1 al. 1, Tableau, "BienneSeeland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
 
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4350,10 +4473,22 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 modifié
 modifié
 modifié
 
+17-010
+17-010
+08-57
+17-010
+17-010
+09-69
+11-108
+11-108
+20-098
+20-098
 14-52
 14-52
 14-52
@@ -4376,32 +4511,10 @@ modifié
 17-010
 18-059
 18-059
+22-057
+22-057
 17-010
 14-52
-17-010
-
-15.02.2017
-
-01.08.2017
-
-modifié
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-modifié
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-modifié
-
 17-010
 
 15.02.2017
@@ -4429,16 +4542,32 @@ Référence ROB
 Entrée en vigueur
 01.08.2017
 
-Art. A1-1 al. 1, Tableau, "BienneJura bernois" /
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" /
+"Ecoles"
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BienneSeeland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BienneJura bernois" /
+"Ecoles"
+Art. A1-1 al. 1,
+Tableau, "BienneJura bernois" /
 "Formations"
-Art. A1-1 al. 1, Tableau, "Emmental-Haute-Argovie" / "Formations"
-Art. A1-1 al. 1, Tableau, "Oberland"
-/ "Formations"
-Art. A1-1 al. 1, Tableau, "Oberland"
-/ "Formations"
+Art. A1-1 al. 1,
+Tableau, "BienneJura bernois" /
+"Classes décentralisées"
+Art. A1-1 al. 1,
+Tableau, "Emmental-Haute-Argovie" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "Oberland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "Oberland" / "Formations"
 Art. A1-2 al. 1, d
 Art. A1-2 al. 1, e
 Art. A1-2 al. 1, f
+Art. A1-2 al. 1, g
 Art. A1-2 al. 1, g
 Art. A1-2 al. 1, k
 Art. A1-2 al. 1, l
@@ -4446,6 +4575,46 @@ Art. A1-2 al. 1, l
 modifié
 
 17-010
+
+15.02.2017
+
+01.08.2017
+
+modifié
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+modifié
+
+17-010
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-057
+
+15.02.2017
+
+01.08.2017
+
+modifié
+
+17-010
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-057
 
 15.02.2017
 
@@ -4475,6 +4644,7 @@ modifié
 21.05.2014
 21.05.2014
 21.05.2014
+22.06.2022
 21.05.2014
 21.05.2014
 
@@ -4482,12 +4652,14 @@ modifié
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2022
 01.08.2014
 01.08.2014
 
 modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 abrogé
@@ -4496,5 +4668,6 @@ abrogé
 14-52
 14-52
 14-52
+22-057
 14-52
 14-52

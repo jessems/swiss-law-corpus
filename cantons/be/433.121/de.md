@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202045/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121
 
 Mittelschulverordnung (MiSV)
-vom 07.11.2007 (Stand 01.11.2020)
+vom 07.11.2007 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG 1)),
@@ -122,6 +122,10 @@ spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind.
 
 433.121
 
+2a
+
+Bei gymnasialen Bildungsgängen, die zu einer zweisprachigen Maturität führen, besondere Begabungen unterstützen oder spezifisch auf die Bedürfnisse
+Erwachsener ausgerichtet sind, kann das Angebot an Schwerpunktfächern reduziert sein. *
 3
 
 Gymnasiale Bildungsgänge, die besondere Begabungen unterstützen, dauern
@@ -160,13 +164,9 @@ Zusammenarbeit zwischen den Sekundarstufen I und II
 1
 Die kantonalen Gymnasien sorgen für den Erfahrungsaustausch mit den
 Schulen der Sekundarstufe I, insbesondere über *
-a*
-b*
-c*
-
-das Aufnahmeverfahren und
-die Übertrittspensen.
-…
+a * das Aufnahmeverfahren und
+b * die Übertrittspensen.
+c* …
 
 433.121
 
@@ -197,7 +197,6 @@ Für die Aufnahme in gymnasiale Bildungsgänge werden Altersgrenzen festgelegt. 
 2
 
 Die Bildungs- und Kulturdirektion regelt die Altersgrenzen durch Verordnung. *
-
 3
 
 …*
@@ -205,8 +204,7 @@ Die Bildungs- und Kulturdirektion regelt die Altersgrenzen durch Verordnung. *
 Art. 11
 Schulungsort
 1
-Die Schülerinnen und Schüler besuchen grundsätzlich das bei der Anmeldung
-gewählte Gymnasium.
+Die Schülerinnen und Schüler besuchen grundsätzlich das bei der Anmeldung gewählte Gymnasium.
 2
 
 Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann
@@ -237,10 +235,8 @@ Zusammensetzung, Organisation
 1
 Die KMK setzt sich zusammen aus
 a
-b*
-
 den Hauptexpertinnen und Hauptexperten der Prüfungsfächer und
-weiteren Mitgliedern, insbesondere zur Vernetzung mit anderen Bildungsgängen der Sekundarstufe II und mit Hochschulstudiengängen ohne entsprechende Maturitätsfächer.
+b * weiteren Mitgliedern, insbesondere zur Vernetzung mit anderen Bildungsgängen der Sekundarstufe II und mit Hochschulstudiengängen ohne entsprechende Maturitätsfächer.
 2
 Die Bildungs- und Kulturdirektion ernennt die Mitglieder und bestimmt die Präsidentin oder den Präsidenten. Im Übrigen konstituiert sich die Kommission
 selbst. *
@@ -348,7 +344,7 @@ Art. 18
 Bildungsangebot
 1
 Die Fachmittelschulbildungsgänge werden mit Ausrichtung auf die Berufsfelder in den Bereichen Gesundheit, Soziale Arbeit und Pädagogik oder deren
-Kombination gemäss dem Reglement vom 12. Juni 2003 über die Anerkennung der Abschlüsse von Fachmittelschulen1) angeboten. *
+Kombination gemäss dem Reglement vom 12. Juni 2003 über die Anerkennung der Abschlüsse von Fachmittelschulen2) angeboten. *
 2
 
 Sie schliessen an den Unterricht in der Volksschule an und dauern bis zum
@@ -380,7 +376,7 @@ Art. 20
 Erlass der Lehrpläne
 1
 Die Bildungs- und Kulturdirektion erlässt die Lehrpläne für die Fachmittelschulbildungsgänge. *
-1)
+2)
 
 BSG 439.181.1
 
@@ -419,7 +415,6 @@ festgelegt.
 2
 
 Die Bildungs- und Kulturdirektion regelt die Altersgrenzen durch Verordnung. *
-
 Art. 23
 Schulungsort
 1
@@ -440,28 +435,24 @@ die Optimierung der Schulorganisation,
 der verfügbare Schulraum oder
 das Interesse an ausgeglichenen Klassenbeständen.
 
+9
+
+433.121
+
 Art. 24
 Promotionen
 1
 Die Bildungs- und Kulturdirektion regelt die Promotionen durch Verordnung. *
 
-9
-
-433.121
-
 3.2 Kantonale Prüfungskommission Fachmittelschulen (KPFMS)
 Art. 25
 Zusammensetzung, Organisation
 1
-Die KPFMS setzt sich zusammen aus
-a*
-b*
-c*
-
-den Hauptexpertinnen und Hauptexperten,
-je einem Mitglied der Schulkommission pro Fachmittelschule,
-weiteren Mitgliedern, die eine Vernetzung mit den abnehmenden tertiären
-Institutionen ermöglichen.
+Die KPFMS setzt sich zusammen aus *
+a * den Hauptexpertinnen und Hauptexperten und
+b* …
+c * weiteren Mitgliedern, insbesondere zur Vernetzung mit den abnehmenden
+tertiären Bildungsinstitutionen.
 2
 Die Bildungs- und Kulturdirektion ernennt die Mitglieder und bestimmt die Präsidentin oder den Präsidenten. Im Übrigen konstituiert sich die Kommission
 selbst. *
@@ -493,15 +484,16 @@ Aufnahme in tertiäre Ausbildungen und die Anerkennung von Fachmittelschulabschl
 5
 
 Die KPFMS kann Anträge an das Mittelschul- und Berufsbildungsamt stellen. *
+
+433.121
+
+10
+
 6
 
 Sie entscheidet über das Bestehen oder Nichtbestehen der Abschlussprüfungen der Fachmittelschulbildungsgänge und stellt die entsprechenden Ausweise
 oder Zeugnisse aus.
-
-433.121
 7
-
-10
 
 …*
 
@@ -542,6 +534,11 @@ oder mündlich geprüft.
 Die Prüfungen werden in allen Fächern am Ende des letzten Schuljahrs des
 Fachmittelschulbildungsgangs durchgeführt. Die Bildungs- und Kulturdirektion
 kann durch Verordnung für Bildungsgänge mit besonderen Aufgaben angepasste Regelungen treffen. *
+
+11
+
+433.121
+
 3
 
 Für die Fachmittelschulausweis- und die Fachmaturitätsprüfungen gelten die
@@ -551,14 +548,6 @@ Bestehensnormen nach Artikel 13 und 17 des Reglements vom 12. Juni 2003
 
 Die Bildungs- und Kulturdirektion regelt die Fachmittelschulausweis- und
 Fachmaturitätsprüfungen durch Verordnung. *
-1)
-
-BSG 439.181.1
-
-11
-
-433.121
-
 5
 
 Alle Bestimmungen über die Fachmittelschulausweis- und Fachmaturitätsprüfungen gelten auch für die Bildungsgänge privater Anbieter mit anerkannten
@@ -593,6 +582,15 @@ Vorbereitung auf bestimmte Hochschulstudiengänge
 1
 Zur Vorbereitung auf den Eintritt in Hochschulstudiengänge in den Bereichen
 Gestaltung und Kunst sowie Musik werden Vorbereitungskurse angeboten. *
+
+1)
+
+BSG 439.181.1
+
+433.121
+
+12
+
 2
 
 Zur Vorbereitung auf den Eintritt in Fachhochschulstudiengänge in den Bereichen Technik und Informationstechnologie, Architektur-, Bau- und Planungswesen sowie Gesundheit können Vorbereitungskurse angeboten werden, falls die
@@ -602,11 +600,6 @@ stellen kann.
 
 Das Mittelschul- und Berufsbildungsamt entscheidet über die notwendigen
 Angebote. *
-
-433.121
-
-12
-
 Art. 31
 2. Zuständigkeiten
 1
@@ -648,6 +641,11 @@ Die jährliche Unterrichtszeit an den Mittelschulen beträgt 39 Schulwochen.
 
 Der Unterricht findet im letzten Jahr des gymnasialen Bildungsgangs bis zu
 den Abschlussprüfungen, mindestens jedoch während 32 Schulwochen statt. *
+
+13
+
+433.121
+
 3
 
 Im Verlauf der Ausbildung kann die Schulleitung höchstens vier Wochen der
@@ -655,11 +653,6 @@ Schulferien für besondere Ausbildungsteile vorsehen und für obligatorisch erkl
 4
 
 Diese Unterrichtszeit gilt auch für Bildungsgänge privater Anbieter mit anerkanntem Abschluss, sofern sie Beiträge erhalten.
-
-13
-
-433.121
-
 Art. 35
 Schulreglement
 1
@@ -706,23 +699,20 @@ Art. 38
 Die Schulleitung ist verantwortlich für die Leitung der Schule gemäss Artikel
 89 der Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte
 (LAV)1). *
-2
-
-Sie hat zudem folgende Aufgaben:
-
-a*
-b
 1)
-
-Abschluss der Leistungsvereinbarung mit dem Mittelschul- und Berufsbildungsamt,
-Verfügen von Aufnahme- und Promotionsentscheiden,
 
 BSG 430 251.0
 
 433.121
+2
 
 14
 
+Sie hat zudem folgende Aufgaben:
+
+a * Abschluss der Leistungsvereinbarung mit dem Mittelschul- und Berufsbildungsamt,
+b
+Verfügen von Aufnahme- und Promotionsentscheiden,
 b1 * Verfügen von individuellen Lernzielen für Fremdsprachige und Nachteilsausgleichsmassnahmen für Schülerinnen und Schüler mit einer Behinderung,
 c
 Verfügen von Disziplinarentscheiden,
@@ -763,22 +753,21 @@ in Lehrplan- und Lehrmittelfragen.
 2
 Die Konferenz der Schulleitungen der Gymnasien
 a
-b
-c*
 
 sorgt für die Organisation der Aufnahmeverfahren,
-sorgt für eine einheitliche Umsetzung und beantragt Änderungen der
-kantonalen Lehrpläne,
-kann bei der Bildungs- und Kulturdirektion die obligatorische Verwendung
-von Lehrmitteln für das erste Jahr des gymnasialen Bildungsgangs im
-deutschsprachigen Kantonsteil beantragen,
 
 15
 
 433.121
 
-d
+b
 
+sorgt für eine einheitliche Umsetzung und beantragt Änderungen der
+kantonalen Lehrpläne,
+c * kann bei der Bildungs- und Kulturdirektion die obligatorische Verwendung
+von Lehrmitteln für das erste Jahr des gymnasialen Bildungsgangs im
+deutschsprachigen Kantonsteil beantragen,
+d
 unterstützt die allgemeine Koordination im Bereich der gymnasialen Bildungsgänge,
 e * pflegt die Kontakte zur kantonalen Maturitätskommission und die Kontakte
 an der Nahtstelle zur Sekundarstufe I und
@@ -858,19 +847,17 @@ Art. 45
 Die Schulkommission unterstützt Schulleitung und Lehrerschaft bei der Weiterentwicklung der Schule.
 2
 
-Die Schulkommission
-
 a
-b*
-c*
-d
-e
+
+Die Schulkommission
 
 berät die Schulleitung in der strategischen Ausrichtung sowie der regionalen Verankerung der Schule und kann ihr in diesen Bereichen Anträge
 stellen,
-erlässt das Schulreglement und unterbreitet es der Bildungs- und Kulturdirektion zur Genehmigung,
-beantragt dem Mittelschul- und Berufsbildungsamt die Anstellung der gesamtverantwortlichen Schulleitungsmitglieder nach der kantonalen Lehreranstellungsgesetzgebung,
+b * erlässt das Schulreglement und unterbreitet es der Bildungs- und Kulturdirektion zur Genehmigung,
+c * beantragt dem Mittelschul- und Berufsbildungsamt die Anstellung der gesamtverantwortlichen Schulleitungsmitglieder nach der kantonalen Lehreranstellungsgesetzgebung,
+d
 verfügt Disziplinarmassnahmen gemäss Artikel 44 Absatz 4 MiSG und
+e
 vermittelt im Falle von Konflikten zwischen Schulleitung und Lehrkräften
 oder zwischen Schulleitung und Schülerinnen und Schülern.
 
@@ -1377,14 +1364,13 @@ des Schulleitungspools.
 
 Der Pool für Spezialaufgaben wird erhöht *
 
-a*
-
-zur Abgeltung der Klassenleitung um die je einer Lektion pro Klasse entsprechenden Beschäftigungsgradprozente,
+a * zur Abgeltung der Klassenleitung um die je einer Lektion pro Klasse entsprechenden Beschäftigungsgradprozente,
 b * zur Abgeltung von Aufgaben in den Bereichen
-1. Betreuung von Schülerinnen und Schülern in Praktika im Rahmen
+1. * Betreuung von Schülerinnen und Schülern in Praktika im Rahmen
 von Fachmaturitätsbildungsgängen,
-2. Begabtenförderung sowie
-3. Integration von Fremdsprachigen und von Menschen mit einer Behinderung.
+2. * Begabtenförderung,
+3. * Integration von Fremdsprachigen und von Menschen mit einer Behinderung sowie
+4. * Wahrnehmung von schulübergreifenden Aufgaben.
 4
 …*
 Art. 74
@@ -1425,13 +1411,9 @@ Art. 77 *
 Schul- und Kursgebühren
 1
 Die Gebühren für die gymnasialen Bildungsgänge, die besondere Begabungen unterstützen, betragen pro Semester
-a*
-b*
-c*
-
-für Musik 750 Franken,
-für Theater 250 Franken,
-für Gestaltung und Kunst im ersten Jahr des gymnasialen Bildungsgangs
+a * für Musik 750 Franken,
+b * für Theater 250 Franken,
+c * für Gestaltung und Kunst im ersten Jahr des gymnasialen Bildungsgangs
 250 Franken,
 d * für Gestaltung und Kunst ab dem zweiten Jahr des gymnasialen Bildungsgangs 750 Franken.
 2
@@ -1448,12 +1430,9 @@ von Berufsmaturitätszeugnissen und von Fachmaturitätszeugnissen (Passerelle Be
 Die Gebühren für weitere spezielle Bildungsgänge betragen
 
 a
-b*
-c*
-
 für Vorbereitungskurse Gestalten 1600 Franken pro Semester,
-…
-für Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen
+b* …
+c * für Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen
 Technik und Informationstechnologie, Architektur, Bau- und Planungswesen 1600 Franken im ersten Semester,
 d * für Vorbereitungskurse auf französischsprachige Fachhochschulstudiengänge im Bereich Gesundheit 500 Franken für den ganzen Kurs.
 5
@@ -1480,9 +1459,7 @@ GebV1)) festgesetzt.
 2
 
 Die Prüfungsgebühr wird zurückerstattet, wenn sich die Kandidatin oder der
-Kandidat bis spätestens 14 Tage vor Beginn der schriftlichen Prüfung, aufgrund
-eines ärztlichen Zeugnisses oder aus andern wichtigen Gründen, abgemeldet
-hat.
+Kandidat bis spätestens 14 Tage vor Beginn der schriftlichen Prüfung, aufgrund eines ärztlichen Zeugnisses oder aus andern wichtigen Gründen, abgemeldet hat.
 Art. 80
 Weitere Gebühren
 1
@@ -1531,9 +1508,7 @@ die Schülerinnen und Schüler, die Eltern oder Dritte Kostengutsprache leisten.
 2
 
 Das Schulgeld richtet sich nach den Tarifen des Regionalen Schulabkommens vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 20091)) ,falls
-a*
-
-mit dem betreffenden Kanton keine Vereinbarung über gegenseitige
+a * mit dem betreffenden Kanton keine Vereinbarung über gegenseitige
 Schulgeldbeiträge besteht oder
 b * die Schülerinnen und Schüler, deren Eltern oder Dritte das Schulgeld
 übernehmen.
@@ -1644,8 +1619,7 @@ a
 die Aufnahme in gymnasiale Bildungsgänge sowie Eignungsabklärung,
 Promotionen und Wiederholungsmöglichkeiten,
 b
-die Aufnahme in Fachmittelschulbildungsgänge sowie Eignungsabklärung,
-Promotionen und Wiederholungsmöglichkeiten,
+die Aufnahme in Fachmittelschulbildungsgänge sowie Eignungsabklärung, Promotionen und Wiederholungsmöglichkeiten,
 c
 die Aufnahme in weitere allgemein bildende Bildungsgänge mit anerkannten Abschlüssen und in spezielle Bildungsgänge, die auf den Eintritt in bestimmte Hochschulstudiengänge vorbereiten und die Abschlussverfahren,
 d
@@ -1821,11 +1795,21 @@ Schülerinnen und Schüler, die im Schuljahr 2018/19 in den Handelsmittelschulbi
 Ausbildungsjahr wiederholen müssen, beenden ihre Ausbildung an der
 Wirtschaftsmittelschule Bern.
 
+T5 Übergangsbestimmung der Änderung vom 22.06.2022 *
+Art. T5-1 *
+1
+Die Änderung von Artikel 25 ist ab 1. Januar 2023 anwendbar.
+
 A1 Anhang 1 zu den Artikeln 32 Absatz 3 und 44 Absatz 2 *
 Art. A1-1 * Kantonale Mittelschulen, geführte Bildungsgänge, Standortgemeinden (Art. 32 Abs. 3)
 1
 Im Kanton besteht folgende regionale Aufteilung der kantonalen Mittelschulen
 und der angebotenen Bildungsgänge:
+
+433.121
+
+34
+
 Region
 
 Schule
@@ -1842,17 +1826,6 @@ Gymnasium Kirchenfeld
 Gymnasialer Bildungsgang
 
 Bern
-
-433.121
-Region
-
-34
-Schule
-
-Bildungsgänge
-
-Standortgemein- Filialklassen
-de
 
 Gymnasium Neufeld
 
@@ -1878,8 +1851,10 @@ BerV *
 
 Bienne-Jura Bernois
 
-Gymnase français Gymnasialer Bil- Biel
-de Bienne
+Gymnase de Bienne et du Jura
+bernois *
+
+Gymnasialer Bil- Biel
 dungsgang, Fachmittelschulbildungsgang, Handelsmittelschulbildungsgang gemäss Artikel 63
 BerV *
 
@@ -1893,11 +1868,6 @@ EmmentalOberaargau
 Gymnasium
 Oberaargau
 
-Oberland
-
-Gymnasium Thun Gymnasialer Bil- Thun
-dungsgang, Fachmittelschulbildungsgang *
-
 Münchenbuchsee
 
 Burgdorf
@@ -1905,7 +1875,7 @@ Burgdorf
 Gymnasialer Bil- Langenthal
 dungsgang, Fachmittelschulbildungsgang *
 
-Moutier
+*
 
 35
 
@@ -1917,11 +1887,16 @@ Schule
 
 Bildungsgänge
 
+Oberland
+
+Gymnasium Thun Gymnasialer Bil- Thun
+dungsgang, Fachmittelschulbildungsgang *
 Gymnasium Inter- Gymnasialer Billaken
 dungsgang
 
 Standortgemein- Filialklassen
 de
+
 Interlaken
 
 Saanen
@@ -1931,46 +1906,40 @@ Art. A1-2 Schulkommissionen (Art. 44 Abs. 2)
 Für die kantonalen Mittelschulen werden die folgenden Schulkommissionen
 eingesetzt:
 a
-b
-c
-d*
-e*
-f*
-g*
-h
-i
-k*
-l*
-m
 
 eine neun Mitglieder zählende Schulkommission für das Gymnasium Kirchenfeld,
+b
 eine neun Mitglieder zählende Schulkommission für das Gymnasium Neufeld,
+c
 eine sieben Mitglieder zählende Schulkommission für das Gymnasium
 Hofwil,
-eine neun Mitglieder zählende Schulkommission für das Gymnasium Lerbermatt,
-eine neun Mitglieder zählende Schulkommission für das Gymnasium BielSeeland,
-…
-eine neun Mitglieder zählende Schulkommission für das Gymnasium
-français de Bienne,
+d * eine neun Mitglieder zählende Schulkommission für das Gymnasium Lerbermatt,
+e * eine neun Mitglieder zählende Schulkommission für das Gymnasium BielSeeland,
+f* …
+g * eine neun Mitglieder zählende Schulkommission für das Gymnase de Bienne et du Jura bernois,
+h
 eine sieben Mitglieder zählende Schulkommission für das Gymnasium
 Burgdorf,
+i
 eine fünf Mitglieder zählende Schulkommission für das Gymnasium
 Oberaargau, die für die Belange des Bildungszentrums Sekundarstufe II,
 Langenthal, durch weitere Personen ergänzt wird,
-eine sieben Mitglieder zählende Schulkommission für das Gymnasium
+k * eine sieben Mitglieder zählende Schulkommission für das Gymnasium
 Thun,
-…
-eine sieben Mitglieder zählende Schulkommission für das Gymnasium Interlaken.
+l* …
+m eine sieben Mitglieder zählende Schulkommission für das Gymnasium Interlaken.
 
+433.121
 Bern, 7. November 2007
 
+36
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
-433.121
+37
 
-36
+433.121
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2131,8 +2100,8 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2193,7 +2162,10 @@ BAG-Fundstelle
 14-52
 14-52
 
-37
+433.121
+
+38
+
 Beschluss
 21.05.2014
 21.05.2014
@@ -2213,35 +2185,7 @@ Beschluss
 21.05.2014
 21.05.2014
 21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
-06.05.2015
-06.05.2015
-06.05.2015
-06.05.2015
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
 
-433.121
 Inkrafttreten
 01.08.2014
 01.08.2014
@@ -2261,17 +2205,44 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+
+21.05.2014
+21.05.2014
+
 01.08.2014
 01.08.2014
+
+21.05.2014
+
 01.08.2014
+
+21.05.2014
+06.05.2015
+06.05.2015
+06.05.2015
+06.05.2015
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+
 01.08.2014
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -2307,10 +2278,13 @@ Art. 82 Abs. 2, b
 Titel T2
 Art. T2-1
 Art. A1-1
-Art. A1-2 Abs. 1, e
+Art. A1-2 Abs. 1,
+e
 Art. A1-2 Abs. 1, f
-Art. A1-2 Abs. 1, g
-Art. A1-2 Abs. 1, k
+Art. A1-2 Abs. 1,
+g
+Art. A1-2 Abs. 1,
+k
 Art. A1-2 Abs. 1, l
 Art. 18 Abs. 1
 Art. 18 Abs. 2
@@ -2332,9 +2306,6 @@ Art. 8 Abs. 1
 Art. 14 Abs. 8
 Art. 17 Abs. 2
 Art. 18 Abs. 3
-Art. 19 Abs. 1
-Art. 21 Abs. 3
-Art. 26 Abs. 3
 
 Änderung
 geändert
@@ -2353,33 +2324,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -2402,9 +2346,39 @@ BAG-Fundstelle
 14-52
 14-52
 14-52
+
+aufgehoben
+geändert
+
 14-52
 14-52
+
+geändert
+
 14-52
+
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
 14-52
 15-42
 15-42
@@ -2426,15 +2400,15 @@ BAG-Fundstelle
 17-010
 17-010
 17-010
-17-010
-17-010
-17-010
+
+39
 
 433.121
 
-38
-
 Beschluss
+15.02.2017
+15.02.2017
+15.02.2017
 15.02.2017
 15.02.2017
 15.02.2017
@@ -2497,9 +2471,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-
-15.02.2017
-
+01.08.2017
+01.08.2017
 01.08.2017
 
 15.02.2017
@@ -2515,6 +2488,9 @@ Inkrafttreten
 01.08.2017
 
 Element
+Art. 19 Abs. 1
+Art. 21 Abs. 3
+Art. 26 Abs. 3
 Art. 26 Abs. 9
 Art. 29
 Art. 29 Abs. 1
@@ -2553,10 +2529,11 @@ Tabelle, "" /
 "Schule"
 Art. A1-1 Abs. 1,
 Tabelle, "" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "BielSeeland" / "Bildungsgänge"
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -2619,9 +2596,8 @@ BAG-Fundstelle
 17-010
 17-010
 17-010
-
-geändert
-
+17-010
+17-010
 17-010
 
 geändert
@@ -2635,10 +2611,10 @@ geändert
 geändert
 
 17-010
-
-39
 
 433.121
+
+40
 
 Beschluss
 15.02.2017
@@ -2655,6 +2631,13 @@ Inkrafttreten
 01.08.2017
 
 15.02.2017
+
+01.08.2017
+
+15.02.2017
+
+01.08.2017
+
 05.07.2017
 05.07.2017
 05.07.2017
@@ -2671,7 +2654,6 @@ Inkrafttreten
 22.08.2018
 22.08.2018
 
-01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -2698,19 +2680,9 @@ Inkrafttreten
 16.09.2020
 16.09.2020
 16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
 
-07.05.2020
 01.08.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
+07.05.2020
 01.11.2020
 01.11.2020
 01.11.2020
@@ -2722,6 +2694,8 @@ Inkrafttreten
 
 Element
 Art. A1-1 Abs. 1,
+Tabelle, "BielSeeland" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
 Tabelle, "BienneJura Bernois" /
 "Bildungsgänge"
 Art. A1-1 Abs. 1,
@@ -2729,7 +2703,8 @@ Tabelle, "Emmental-Oberaargau" /
 "Bildungsgänge"
 Art. A1-1 Abs. 1,
 Tabelle, "Oberland" / "Bildungsgänge"
-Art. A1-2 Abs. 1, d
+Art. A1-2 Abs. 1,
+d
 Art. 69 Abs. 2
 Art. 72 Abs. 3
 Art. 73 Abs. 4
@@ -2756,11 +2731,6 @@ Art. 9 Abs. 3
 Art. 10 Abs. 2
 Art. 11 Abs. 2
 Art. 12 Abs. 1
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Art. 13 Abs. 4
-Art. 14 Abs. 4
-Art. 14 Abs. 5
 
 Änderung
 geändert
@@ -2777,46 +2747,47 @@ geändert
 17-010
 
 geändert
-eingefügt
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
+
+17-010
+
 geändert
 
 17-010
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-18-059
-18-059
-18-059
-18-059
-18-059
-18-059
 
 eingefügt
 aufgehoben
+aufgehoben
+Titel geändert
 geändert
+eingefügt
+Titel geändert
 geändert
+eingefügt
 geändert
+aufgehoben
 geändert
+eingefügt
+eingefügt
 geändert
+
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -2836,13 +2807,8 @@ geändert
 20-098
 20-098
 20-098
-20-098
-20-098
-20-098
-20-098
-20-098
 
-433.121
+41
 Beschluss
 16.09.2020
 16.09.2020
@@ -2890,7 +2856,7 @@ Beschluss
 16.09.2020
 16.09.2020
 
-40
+433.121
 Inkrafttreten
 01.11.2020
 01.11.2020
@@ -2939,6 +2905,11 @@ Inkrafttreten
 01.11.2020
 
 Element
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 14 Abs. 4
+Art. 14 Abs. 5
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 4
@@ -2979,11 +2950,6 @@ Art. 58 Abs. 1
 Art. 58 Abs. 3
 Art. 59 Abs. 1
 Art. 60 Abs. 1
-Art. 62 Abs. 3
-Art. 63 Abs. 1
-Art. 64 Abs. 4
-Art. 65 Abs. 1
-Art. 68 Abs. 1
 
 Änderung
 geändert
@@ -3066,78 +3032,6 @@ BAG-Fundstelle
 20-098
 20-098
 20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-20-098
-
-41
-Beschluss
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-
-433.121
-Inkrafttreten
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-
-Element
-Art. 68 Abs. 3
-Art. 69 Abs. 1
-Art. 72 Abs. 2
-Art. 74 Abs. 2
-Art. 76 Abs. 2
-Art. 81 Abs. 1
-Art. 81 Abs. 1, d
-Art. 84 Abs. 1
-Art. 84 Abs. 2
-Art. 84 Abs. 3
-Art. 85 Abs. 1
-Art. 88 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
 20-098
 20-098
 20-098
@@ -3155,6 +3049,213 @@ BAG-Fundstelle
 
 42
 
+Beschluss
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+Element
+Art. 62 Abs. 3
+Art. 63 Abs. 1
+Art. 64 Abs. 4
+Art. 65 Abs. 1
+Art. 68 Abs. 1
+Art. 68 Abs. 3
+Art. 69 Abs. 1
+Art. 72 Abs. 2
+Art. 74 Abs. 2
+Art. 76 Abs. 2
+Art. 81 Abs. 1
+Art. 81 Abs. 1, d
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 84 Abs. 3
+Art. 85 Abs. 1
+Art. 88 Abs. 1
+Art. 4 Abs. 2a
+Art. 25 Abs. 1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
+Art. 73 Abs. 3, b
+Art. 73 Abs. 3, b,
+1.
+Art. 73 Abs. 3, b,
+2.
+Art. 73 Abs. 3, b,
+3.
+Art. 73 Abs. 3, b,
+4.
+Titel T5
+Art. T5-1
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Schule"
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Filialklassen"
+Art. A1-2 Abs. 1,
+g
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+22-057
+
+geändert
+
+22-057
+
+geändert
+
+22-057
+
+eingefügt
+
+22-057
+
+eingefügt
+eingefügt
+geändert
+
+22-057
+22-057
+22-057
+
+geändert
+
+22-057
+
+geändert
+
+22-057
+
+43
+
+433.121
+
 Änderungstabelle - nach Artikel
 Element
 Erlass
@@ -3164,6 +3265,7 @@ Art. 2 Abs. 2
 Art. 3
 Art. 3 Abs. 2
 Art. 4
+Art. 4 Abs. 2a
 Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 5 Abs. 3
@@ -3198,7 +3300,6 @@ Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 3
 Art. 17 Abs. 4
-Art. 18 Abs. 1
 
 Beschluss
 07.11.2007
@@ -3208,6 +3309,7 @@ Beschluss
 10.01.2013
 16.09.2020
 21.05.2014
+22.06.2022
 15.02.2017
 15.02.2017
 15.02.2017
@@ -3242,7 +3344,6 @@ Beschluss
 21.05.2014
 16.09.2020
 16.09.2020
-06.05.2015
 
 Inkrafttreten
 01.08.2008
@@ -3252,6 +3353,7 @@ Inkrafttreten
 01.08.2013
 01.11.2020
 01.08.2014
+01.08.2022
 01.08.2017
 01.08.2017
 01.08.2017
@@ -3286,7 +3388,6 @@ Inkrafttreten
 01.08.2014
 01.11.2020
 01.11.2020
-01.08.2015
 
 Änderung
 Erstfassung
@@ -3296,6 +3397,7 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3316,7 +3418,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -3340,6 +3441,7 @@ BAG-Fundstelle
 13-9
 20-098
 14-52
+22-057
 17-010
 17-010
 17-010
@@ -3374,10 +3476,10 @@ BAG-Fundstelle
 14-52
 20-098
 20-098
-15-42
 
-43
+433.121
 Element
+Art. 18 Abs. 1
 Art. 18 Abs. 2
 Art. 18 Abs. 2
 Art. 18 Abs. 3
@@ -3396,8 +3498,12 @@ Art. 22
 Art. 22 Abs. 2
 Art. 23 Abs. 2
 Art. 24 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 1, a
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, b
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
 Art. 25 Abs. 1, c
 Art. 25 Abs. 2
 Art. 25 Abs. 3
@@ -3418,14 +3524,10 @@ Art. 29
 Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 29 Abs. 2
-Art. 29 Abs. 3
-Art. 29 Abs. 4
-Art. 30 Abs. 1
-Art. 30 Abs. 3
-Art. 31 Abs. 1
 
-433.121
+44
 Beschluss
+06.05.2015
 07.05.2008
 06.05.2015
 07.05.2008
@@ -3444,9 +3546,13 @@ Beschluss
 16.09.2020
 16.09.2020
 16.09.2020
+22.06.2022
 21.09.2011
+22.06.2022
 21.09.2011
+22.06.2022
 21.09.2011
+22.06.2022
 16.09.2020
 16.09.2020
 16.09.2020
@@ -3466,13 +3572,9 @@ Beschluss
 15.02.2017
 15.02.2017
 16.09.2020
-15.02.2017
-15.02.2017
-15.02.2017
-16.09.2020
-16.09.2020
 
 Inkrafttreten
+01.08.2015
 01.08.2008
 01.08.2015
 01.08.2008
@@ -3491,9 +3593,13 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.08.2022
 01.01.2012
+01.08.2022
 01.01.2012
+01.08.2022
 01.01.2012
+01.08.2022
 01.11.2020
 01.11.2020
 01.11.2020
@@ -3513,22 +3619,10 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.11.2020
-01.08.2017
-01.08.2017
-01.08.2017
-01.11.2020
-01.11.2020
 
 Änderung
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
@@ -3538,7 +3632,19 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -3560,13 +3666,9 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+15-42
 08-57
 15-42
 08-57
@@ -3585,9 +3687,13 @@ BAG-Fundstelle
 20-098
 20-098
 20-098
+22-057
 11-108
+22-057
 11-108
+22-057
 11-108
+22-057
 20-098
 20-098
 20-098
@@ -3607,14 +3713,14 @@ BAG-Fundstelle
 17-010
 17-010
 20-098
-17-010
-17-010
-17-010
-20-098
-20-098
 
-433.121
+45
 Element
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 30 Abs. 1
+Art. 30 Abs. 3
+Art. 31 Abs. 1
 Art. 32 Abs. 3
 Art. 33 Abs. 1
 Art. 34 Abs. 2
@@ -3655,14 +3761,14 @@ Art. 59 Abs. 1
 Art. 60 Abs. 1
 Art. 62 Abs. 3
 Art. 62 Abs. 4
-Art. 62 Abs. 5
-Art. 63
-Art. 63
-Art. 63 Abs. 1
-Art. 64 Abs. 3
 
-44
+433.121
 Beschluss
+15.02.2017
+15.02.2017
+15.02.2017
+16.09.2020
+16.09.2020
 22.08.2018
 16.09.2020
 21.09.2011
@@ -3703,13 +3809,13 @@ Beschluss
 16.09.2020
 16.09.2020
 21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-16.09.2020
-21.05.2014
 
 Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
+01.11.2020
+01.11.2020
 01.10.2018
 01.11.2020
 01.01.2012
@@ -3750,11 +3856,6 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.11.2020
-01.08.2014
 
 Änderung
 geändert
@@ -3763,6 +3864,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3797,13 +3903,13 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
+17-010
+17-010
+17-010
+20-098
+20-098
 18-059
 20-098
 11-108
@@ -3844,14 +3950,14 @@ BAG-Fundstelle
 20-098
 20-098
 11-108
-11-108
-11-108
-11-108
-20-098
-14-52
 
-45
+433.121
 Element
+Art. 62 Abs. 5
+Art. 63
+Art. 63
+Art. 63 Abs. 1
+Art. 64 Abs. 3
 Art. 64 Abs. 4
 Art. 65 Abs. 1
 Art. 67 Abs. 1, g1
@@ -3866,6 +3972,15 @@ Art. 73
 Art. 73 Abs. 3
 Art. 73 Abs. 3, a
 Art. 73 Abs. 3, b
+Art. 73 Abs. 3, b
+Art. 73 Abs. 3, b,
+1.
+Art. 73 Abs. 3, b,
+2.
+Art. 73 Abs. 3, b,
+3.
+Art. 73 Abs. 3, b,
+4.
 Art. 73 Abs. 4
 Art. 73 Abs. 4
 Art. 74
@@ -3883,6 +3998,198 @@ Art. 76 Abs. 2
 Art. 77
 Art. 77 Abs. 1, a
 Art. 77 Abs. 1, b
+
+46
+Beschluss
+21.09.2011
+21.09.2011
+21.09.2011
+16.09.2020
+21.05.2014
+16.09.2020
+16.09.2020
+15.02.2017
+16.09.2020
+16.09.2020
+16.09.2020
+05.07.2017
+16.09.2020
+05.07.2017
+21.05.2014
+21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+22.06.2022
+22.06.2022
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.11.2020
+01.08.2014
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2017
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2022
+01.08.2022
+
+Änderung
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+11-108
+11-108
+11-108
+20-098
+14-52
+20-098
+20-098
+17-010
+20-098
+20-098
+20-098
+17-036
+20-098
+17-036
+14-52
+14-52
+17-010
+17-010
+17-010
+22-057
+22-057
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-057
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-057
+
+22.06.2022
+
+01.08.2022
+
+eingefügt
+
+22-057
+
+15.02.2017
+05.07.2017
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+16.09.2020
+21.05.2014
+21.05.2014
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+16.09.2020
+21.05.2014
+15.02.2017
+15.02.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2015
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2015
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2014
+01.08.2017
+01.08.2017
+
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+17-010
+17-036
+17-036
+14-52
+17-036
+17-036
+20-098
+14-52
+14-52
+17-036
+14-52
+17-036
+17-036
+20-098
+14-52
+17-010
+17-010
+
+47
+Element
 Art. 77 Abs. 1, c
 Art. 77 Abs. 1, d
 Art. 77 Abs. 3
@@ -3897,198 +4204,6 @@ Art. 82 Abs. 1
 Art. 82 Abs. 2, a
 Art. 82 Abs. 2, b
 Art. 83 Abs. 1
-
-433.121
-Beschluss
-16.09.2020
-16.09.2020
-15.02.2017
-16.09.2020
-16.09.2020
-16.09.2020
-05.07.2017
-16.09.2020
-05.07.2017
-21.05.2014
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-05.07.2017
-05.07.2017
-21.05.2014
-05.07.2017
-05.07.2017
-16.09.2020
-21.05.2014
-21.05.2014
-05.07.2017
-21.05.2014
-05.07.2017
-05.07.2017
-16.09.2020
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-07.05.2008
-15.02.2017
-15.02.2017
-17.06.2009
-21.09.2011
-21.09.2011
-16.09.2020
-16.09.2020
-21.05.2014
-21.05.2014
-21.05.2014
-21.09.2011
-
-Inkrafttreten
-01.11.2020
-01.11.2020
-01.08.2017
-01.11.2020
-01.11.2020
-01.11.2020
-01.08.2017
-01.11.2020
-01.08.2017
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2015
-01.08.2017
-01.08.2017
-01.11.2020
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2015
-01.08.2017
-01.08.2017
-01.11.2020
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2008
-01.08.2017
-01.08.2017
-01.08.2009
-01.01.2012
-01.01.2012
-01.11.2020
-01.11.2020
-01.08.2014
-01.08.2014
-01.08.2014
-01.01.2012
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-20-098
-20-098
-17-010
-20-098
-20-098
-20-098
-17-036
-20-098
-17-036
-14-52
-14-52
-17-010
-17-010
-17-010
-17-010
-17-036
-17-036
-14-52
-17-036
-17-036
-20-098
-14-52
-14-52
-17-036
-14-52
-17-036
-17-036
-20-098
-14-52
-17-010
-17-010
-17-010
-17-010
-08-57
-17-010
-17-010
-09-69
-11-108
-11-108
-20-098
-20-098
-14-52
-14-52
-14-52
-11-108
-
-433.121
-Element
 Art. 84 Abs. 1
 Art. 84 Abs. 2
 Art. 84 Abs. 2
@@ -4107,6 +4222,8 @@ Titel T3
 Art. T3-1
 Titel T4
 Art. T4-1
+Titel T5
+Art. T5-1
 Titel A1
 Art. A1-1
 Art. A1-1 Abs. 1,
@@ -4116,19 +4233,23 @@ Tabelle, "" / "Bildungsgänge"
 Art. A1-1 Abs. 1,
 Tabelle, "" /
 "Schule"
-Art. A1-1 Abs. 1,
-Tabelle, "" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "BielSeeland" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "BienneJura Bernois" /
-"Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "Emmental-Oberaargau" /
-"Bildungsgänge"
 
-46
+433.121
 Beschluss
+15.02.2017
+15.02.2017
+07.05.2008
+15.02.2017
+15.02.2017
+17.06.2009
+21.09.2011
+21.09.2011
+16.09.2020
+16.09.2020
+21.05.2014
+21.05.2014
+21.05.2014
+21.09.2011
 16.09.2020
 21.09.2011
 15.02.2017
@@ -4147,11 +4268,27 @@ Beschluss
 15.02.2017
 22.08.2018
 22.08.2018
+22.06.2022
+22.06.2022
 15.02.2017
 21.05.2014
 15.02.2017
 
 Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2008
+01.08.2017
+01.08.2017
+01.08.2009
+01.01.2012
+01.01.2012
+01.11.2020
+01.11.2020
+01.08.2014
+01.08.2014
+01.08.2014
+01.01.2012
 01.11.2020
 01.01.2012
 01.08.2017
@@ -4170,11 +4307,27 @@ Inkrafttreten
 01.08.2017
 01.10.2018
 01.10.2018
+01.08.2022
+01.08.2022
 01.08.2017
 01.08.2014
 01.08.2017
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4193,11 +4346,27 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+17-010
+17-010
+08-57
+17-010
+17-010
+09-69
+11-108
+11-108
+20-098
+20-098
+14-52
+14-52
+14-52
+11-108
 20-098
 11-108
 17-010
@@ -4216,6 +4385,8 @@ BAG-Fundstelle
 17-010
 18-059
 18-059
+22-057
+22-057
 17-010
 14-52
 17-010
@@ -4235,53 +4406,43 @@ geändert
 geändert
 
 17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-47
-Element
-Art. A1-1 Abs. 1,
-Tabelle, "Oberland" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "Oberland" / "Bildungsgänge"
-Art. A1-2 Abs. 1, d
-Art. A1-2 Abs. 1, e
-Art. A1-2 Abs. 1, f
-Art. A1-2 Abs. 1, g
-Art. A1-2 Abs. 1, k
-Art. A1-2 Abs. 1, l
 
 433.121
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "BielSeeland" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Schule"
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Filialklassen"
+Art. A1-1 Abs. 1,
+Tabelle, "Emmental-Oberaargau" /
+"Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Oberland" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Oberland" / "Bildungsgänge"
+Art. A1-2 Abs. 1,
+d
+Art. A1-2 Abs. 1,
+e
+Art. A1-2 Abs. 1, f
+Art. A1-2 Abs. 1,
+g
+Art. A1-2 Abs. 1,
+g
+Art. A1-2 Abs. 1,
+k
+Art. A1-2 Abs. 1, l
+
+48
 Beschluss
 15.02.2017
 
@@ -4294,6 +4455,54 @@ geändert
 BAG-Fundstelle
 17-010
 
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-057
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-057
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
 22.08.2018
 
 01.10.2018
@@ -4303,29 +4512,53 @@ geändert
 18-059
 
 15.02.2017
-21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
 
 01.08.2017
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
 
 geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
 
 17-010
+
+21.05.2014
+
+01.08.2014
+
+geändert
+
+14-52
+
+21.05.2014
+21.05.2014
+
+01.08.2014
+01.08.2014
+
+aufgehoben
+geändert
+
 14-52
 14-52
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-057
+
+21.05.2014
+
+01.08.2014
+
+geändert
+
 14-52
-14-52
+
+21.05.2014
+
+01.08.2014
+
+aufgehoben
+
 14-52
