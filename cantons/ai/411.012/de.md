@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213067/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Landesschulkommissionsbeschluss zum
 Schulgesetz *
 (LSKB SchG)
-vom 18. Mai 2005 (Stand 1. Januar 2022)
+vom 18. Mai 2005 (Stand 1. August 2022)
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG) sowie
 Art. 6 Abs. 2 und 3 des Finanzausgleichsgesetzes vom 28. April 2002
@@ -1901,14 +1901,14 @@ Art. 71 *
 
 Die Unterrichtspräsenz im Kindergarten beträgt:
 
-a)
-b)
+a) *
+b) *
 2
 
 Unterrichtszeiten für Vollzeitkindergärten
 
-Im ersten Jahr des Kindergartens 15 bis 18 Lektionen pro Woche;
-Im zweiten Jahr des Kindergartens 22 bis 24 Lektionen pro Woche.
+Im ersten Jahr des Kindergartens 17 Lektionen pro Woche;
+Im zweiten Jahr des Kindergartens 24 Lektionen pro Woche.
 
 Eine Wochenlektion dauert 45 Minuten.
 
@@ -1916,10 +1916,14 @@ Art. 72 *
 
 Blockzeiten
 
-Die Schulgemeinden sind verpflichtet, an drei Vormittagen oder an zwei
-Vormittagen und einem Nachmittag pro Woche den Unterricht in Blockzeiten
-durchzuführen. *
+Die Schulgemeinden sind verpflichtet, den Unterricht im zweiten Jahr des
+Kindergartens und in der Primarschule (inkl. Einführungs-, Vorschul- und
+Kleinklassen) in Blockzeiten durchzuführen. *
 1
+
+Blockzeiten bedeuten das Verweilen der Schülerinnen und Schüler an den
+Vormittagen von Montag bis Freitag zu je vier Lektionen in der Schule. *
+2
 
 33
 
@@ -1927,13 +1931,8 @@ durchzuführen. *
 
 Kanton Appenzell Innerrhoden
 
-Der Unterricht in den Kindergärten und den Primarklassen sowie den
-Klein-, Vorschul- und Einführungsklassen hat zum gleichen Zeitpunkt zu beginnen und zu enden. *
-2
-
-3
-
-Die Blockzeiten gelten nicht für das erste Kindergartenjahr. *
+Für das freiwillige erste Kindergartenjahr findet der Unterricht an drei Vormittagen und zwei Nachmittagen statt. *
+4
 
 Art. 73 *
 
@@ -1976,18 +1975,16 @@ Lehrmittelverzeichnis
 Das Lehrmittelverzeichnis enthält die obligatorischen und fakultativen Lehrmittel.
 1
 
-34
-
-Kanton Appenzell Innerrhoden
 Art. 77 *
-
-411.012
 
 Lehrmittel ausserhalb des Lehrmittelverzeichnisses
 
 Nicht auf der Lehrmittelliste aufgeführte Lehrmittel können von den Lehrpersonen für die Unterrichtsgestaltung eingesetzt werden. Von einem Einsatz als Klassensatz ist abzusehen. *
 1
 
+34
+
+Kanton Appenzell Innerrhoden
 2
 
 …*
@@ -2001,6 +1998,8 @@ Nicht auf der Lehrmittelliste aufgeführte Lehrmittel können von den Lehrperson
 …*
 
 Art. 78 *
+
+411.012
 
 Bestellwesen
 
@@ -2047,24 +2046,21 @@ lang zu verwenden.
 Sorgfaltspflicht:
 a)
 b) *
+c)
 
 Die Schüler sind verpflichtet, zu den ihnen übergebenen Lehrmitteln
 Sorge zu tragen.
 Es ist den Schülern untersagt, in den Büchern irgendwelche Zeichnungen oder Notizen anzubringen.
-
-35
-
-411.012
-c)
-
-Kanton Appenzell Innerrhoden
-
 Mutwillig beschmutzte oder beschädigte sowie verloren gegangene
 Lehrmittel, die vor Ablauf der Gebrauchsdauer ausgewechselt werden müssen, sind durch die Schüler oder deren gesetzliche Vertreter
 auf eigene Kosten zu ersetzen.
 
+35
+
+411.012
 Art. 80 *
 
+Kanton Appenzell Innerrhoden
 Verrechnung
 
 Das Volksschulamt stellt den Schulgemeinden Rechnung über die ausgeführten Lieferungen. *
@@ -2102,18 +2098,13 @@ b)
 c)
 d)
 
-36
-
 des Schülers bzw. des Inhabers der elterlichen Sorge,
 der Klassenlehrperson bei obligatorischen Berufswahlpraktika während der Schulzeit,
 der Berufsberatungsperson im Rahmen des Case Management
 Berufsbildung oder
 des Lehrbetriebes.
 
-Kanton Appenzell Innerrhoden
 Art. 83 *
-
-411.012
 
 Mindestalter und Höchstdauer
 
@@ -2121,7 +2112,12 @@ Gemäss Art. 11 lit. b der Verordnung 5 zum Arbeitsgesetz dürfen schulpflichtig
 Die Dauer eines einzelnen Berufswahlpraktikums ist auf zwei Wochen begrenzt.
 1
 
+36
+
+Kanton Appenzell Innerrhoden
 Art. 84 *
+
+411.012
 
 Durchführung
 
@@ -7843,7 +7839,82 @@ geändert
 
 2021-51
 
+16.12.2021
+
+01.08.2022
+
+Art. 71 Abs. 1, a)
+
+geändert
+
+2021-53
+
+16.12.2021
+
+01.08.2022
+
+Art. 71 Abs. 1, b)
+
+geändert
+
+2021-53
+
+16.12.2021
+
+01.08.2022
+
+Art. 72 Abs. 1
+
+geändert
+
+2021-53
+
+16.12.2021
+
+01.08.2022
+
+Art. 72 Abs. 2
+
+geändert
+
+2021-53
+
 60
+
+411.012
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+16.12.2021
+
+01.08.2022
+
+Art. 72 Abs. 3
+
+geändert
+
+2021-53
+
+16.12.2021
+
+01.08.2022
+
+Art. 72 Abs. 4
+
+eingefügt
+
+2021-53
+
+61
 
 411.012
 
@@ -8170,12 +8241,11 @@ geändert
 
 ---
 
-61
+62
 
 411.012
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -8526,11 +8596,12 @@ geändert
 
 ---
 
-62
+63
 
 411.012
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -8881,12 +8952,11 @@ Titel geändert
 
 ---
 
-63
+64
 
 411.012
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -9237,11 +9307,12 @@ geändert
 
 ---
 
-64
+65
 
 411.012
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -9592,12 +9663,11 @@ aufgehoben
 
 ---
 
-65
+66
 
 411.012
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -9948,11 +10018,12 @@ geändert
 
 ---
 
-66
+67
 
 411.012
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -10303,12 +10374,11 @@ geändert
 
 ---
 
-67
+68
 
 411.012
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -10659,11 +10729,12 @@ aufgehoben
 
 ---
 
-68
+69
 
 411.012
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -11014,12 +11085,11 @@ geändert
 
 ---
 
-69
+70
 
 411.012
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -11370,11 +11440,12 @@ geändert
 
 ---
 
-70
+71
 
 411.012
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -11675,6 +11746,26 @@ geändert
 
 -
 
+Art. 71 Abs. 1, a)
+
+16.12.2021
+
+01.08.2022
+
+geändert
+
+2021-53
+
+Art. 71 Abs. 1, b)
+
+16.12.2021
+
+01.08.2022
+
+geändert
+
+2021-53
+
 Art. 72
 
 07.12.2005
@@ -11695,6 +11786,31 @@ geändert
 
 ---
 
+Art. 72 Abs. 1
+
+16.12.2021
+
+01.08.2022
+
+geändert
+
+2021-53
+
+72
+
+411.012
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 72 Abs. 2
 
 19.12.2018
@@ -11704,6 +11820,16 @@ Art. 72 Abs. 2
 geändert
 
 ---
+
+Art. 72 Abs. 2
+
+16.12.2021
+
+01.08.2022
+
+geändert
+
+2021-53
 
 Art. 72 Abs. 3
 
@@ -11715,6 +11841,26 @@ geändert
 
 ---
 
+Art. 72 Abs. 3
+
+16.12.2021
+
+01.08.2022
+
+geändert
+
+2021-53
+
+Art. 72 Abs. 4
+
+16.12.2021
+
+01.08.2022
+
+eingefügt
+
+2021-53
+
 Art. 73
 
 07.12.2005
@@ -11724,22 +11870,6 @@ Art. 73
 geändert
 
 -
-
-71
-
-411.012
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 73 Abs. 1
 
@@ -12021,6 +12151,22 @@ geändert
 
 -
 
+73
+
+411.012
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 83
 
 21.01.2015
@@ -12080,21 +12226,6 @@ Art. 86
 geändert
 
 -
-
-72
-
-411.012
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 86
 
@@ -12376,6 +12507,21 @@ geändert
 
 -
 
+74
+
+411.012
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 95
 
 07.12.2005
@@ -12435,22 +12581,6 @@ Art. 95 Abs. 1, e)
 geändert
 
 ---
-
-73
-
-411.012
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 96
 
@@ -12732,6 +12862,22 @@ geändert
 
 ---
 
+75
+
+411.012
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 107 Abs. 1, a)
 
 19.12.2018
@@ -12791,21 +12937,6 @@ Art. 108
 eingefügt
 
 -
-
-74
-
-411.012
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 108
 
@@ -13079,6 +13210,21 @@ aufgehoben
 
 ---
 
+76
+
+411.012
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Titel A2.
 
 17.12.2014
@@ -13099,4 +13245,4 @@ aufgehoben
 
 -
 
-75
+77
