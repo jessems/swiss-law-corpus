@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/314"
 title: "Ordinanza della SEFRI del 18 maggio 2021 sulla formazione professionale di base Impiegata del commercio al dettaglio AFC / Impiegato del commercio al dettaglio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-314-20220101-it-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2021-314-20220801-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Impiegata del commercio al dettaglio AFC / Impiegato del commercio al dettaglio con attestato federale di capacità (AFC)
 
-del 18 maggio 2021 (Stato 1° gennaio 2022)
+del 18 maggio 2021 (Stato 1° agosto 2022) (Stato 1° agosto 2022)
 
 | 71900 | Impiegata del commercio al dettaglio AFC /<br>Impiegato del commercio al dettaglio AFC Detailhandelsfachfrau EFZ /<br>Detailhandelsfachmann EFZ Gestionnaire du commerce de détail CFC |
 |---|---|
@@ -289,13 +289,14 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
   - 3. il lavoro pratico si svolge nel ramo di formazione e d’esame indicato nel contratto di tirocinio e riportato nell’allegato,
-  - 4. il campo di qualificazione comprende i campi di competenze operative sottoelencati, tutti con la medesima ponderazione:
+  - 4.[^9] per i rami di formazione e d’esame (RFE) riportati nell’allegato il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
 
-| Voce | Campi di competenze operative |
-|---|---|
-| 1 | Creazione e organizzazione delle relazioni con il cliente Acquisizione, introduzione e ulteriore sviluppo di conoscenze su prodotti e servizi |
-| 2 | Gestione e presentazione di prodotti e servizi |
-| 3 | Creazione di esperienze di acquisto oppure Gestione di negozi online |
+| Voce | Campi di competenze operative | Ponderazione |  |
+|---|---|---|---|
+|  |  | RFE <br>After-Sales Automobile<br>Alimentari<br>Landi | Altri RFE |
+| 1 | Creazione e organizzazione delle relazioni con il cliente Acquisizione, introduzione e ulteriore sviluppo di conoscenze su prodotti e servizi | 35 % | 50 % |
+| 2 | Gestione e presentazione di prodotti e servizi | 35 % | 20 % |
+| 3 | Creazione di esperienze di acquisto oppure Gestione di negozi online | 30 % | 30 % |
 
 - b.
   «conoscenze professionali», della durata di due ore; vale quanto segue:
@@ -447,7 +448,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 27 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^9]</sup> sulla formazione professionale di base Impiegato del commercio al dettaglio con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^10]</sup> sulla formazione professionale di base Impiegato del commercio al dettaglio con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 28 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -500,4 +501,5 @@ Allegato
 [^6]: Il programma quadro del 27 aprile 2006 per l’insegnamento della cultura generale è disponibile sul sito SEFRI: www.sefri.admin.ch > Formazione > Formazione professionale di base > Insegnamento della cultura generale
 [^7]: Allegato 1 al piano di formazione (art. 10 cpv. 3)
 [^8]: Il piano del 18 maggio 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^9]: [RU 2005 721; 2010 1453; 2011 4455; 2017 4827]
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 17 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 384).
+[^10]: [RU 2005 721; 2010 1453; 2011 4455; 2017 4827]
