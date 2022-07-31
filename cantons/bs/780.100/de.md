@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218973/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/235998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz
 
 Umweltschutzgesetz Basel-Stadt
 (USG BS)
-Vom 13. März 1991 (Stand 1. Juni 2022)
+Vom 13. März 1991 (Stand 1. August 2022)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 1), auf Antrag seiner
 Kommission,
@@ -246,7 +246,7 @@ Das mit Lärm vorbelastete Gebiet soll möglichst klein gehalten werden.
 Die Zuordnung wird vom Grossen Rat, für die Landgemeinden vom Einwohnerrat bzw. von der
 Gemeindeversammlung unter Ausschluss des Referendums genehmigt. Die entsprechenden Beschlüsse der Landgemeinden unterliegen der Genehmigung durch den Regierungsrat.
 4
-Gegen einen Beschluss des Grossen Rates gemäss Abs. 3 kann Rekurs beim Verwaltungsgericht er hoben werden.
+Gegen einen Beschluss des Grossen Rates gemäss Abs. 3 kann Rekurs beim Verwaltungsgericht erhoben werden.
 5
 Im Zusammenhang mit der Nutzungsplanung erfolgt die Zuweisung in dem für die Nutzungsplanung
 massgeblichen Verfahren.
@@ -358,8 +358,14 @@ Die vom Bund dem Kanton Basel-Stadt jährlich überwiesenen kantonalen LSVA-Ante
 
 2. Monitoring 21)
 § 13 a 22)
+
+…
+
 3. Massnahmen 23)
 § 13 b 24)
+
+…
+
 4. Rollender privater Motorfahrzeugverkehr 25)
 § 14 26)
 
@@ -426,16 +432,22 @@ Massnahmen in geeigneter Weise mitwirken kann.
 
 Parkplätze auf öffentlichem Grund
 
-Der Kanton und die Landgemeinden fördern die Nutzung energieeffizienter Verkehrsmittel und stellen nach Möglichkeit genügend Parkflächen für motorisierte und nicht-motorisierte Zweiräder zur
-Verfügung. 28)
+Der Kanton und die Gemeinden Bettingen und Riehen fördern die Nutzung umweltfreundlicher Verkehrsmittel und Fortbewegungsarten und stellen dafür nach Möglichkeit genügend Parkflächen für
+motorisierte und nicht-motorisierte Zweiräder zur Verfügung. 28)
 1bis
-Der Kanton und die Landgemeinden sorgen dafür, dass an geeigneten Orten, insbesondere bei Verwaltungsgebäuden, Schulen und Haltestellen öffentlicher Verkehrsmittel, eine angemessene Anzahl
-wenn möglich gedeckter Veloabstellplätze eingerichtet werden. 29)
+Der Kanton und die Gemeinden Bettingen und Riehen sorgen dafür, dass an allen stark frequentierten Orten sowie an weiteren geeigneten Orten, insbesondere Verwaltungsgebäuden, Schulen und Haltestellen öffentlicher Verkehrsmittel, eine angemessene Anzahl wenn möglich gedeckter Veloabstell plätze eingerichtet werden. 29)
 1ter
-Zweiräder parkieren auf Allmend kostenlos. 30)
+Parkplätze auf öffentlichem Grund werden zeitlich und monetär bewirtschaftet. Die Gebührenhöhe
+orientiert sich dabei an der Kostenwahrheit und am Verursachendenprinzip. Sie wird regelmässig
+überprüft. Für umweltfreundliche Verkehrsmittel und Fortbewegungsarten kann davon abgewichen
+werden. Zweiräder parkieren auf öffentlichem Grund kostenlos. 30)
 2
 Das zeitlich unbeschränkte Parkieren privater Motorfahrzeuge auf öffentlichem Grund ist bevorzugt
-Behinderten, Anwohnerinnen, Anwohnern und gleichermassen Betroffenen zu ermöglichen.
+Behinderten, Anwohnenden, ansässigen Geschäftsbetrieben und gleichermassen Betroffenen zu ermöglichen. Als gleichermassen Betroffene gelten Anwohnende, welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton Basel-Stadt zu immatrikulieren (z.B.
+Wochenaufenthalterinnen und -aufenthalter). 31)
+2bis
+Der Kanton und die Gemeinden Bettingen und Riehen sorgen für eine Verlagerung von Parkplätzen
+vom öffentlichem Strassenraum auf Privatgelände. 32)
 3
 Die Beachtung von Parkverboten ist durch bauliche Massnahmen zu unterstützen, soweit dadurch:
 a)
@@ -452,31 +464,12 @@ Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei d
 Massnahmen in geeigneter Weise mitwirken kann.
 4
 
-§ 16a 31)
+§ 16a 33)
 
 Lademöglichkeiten für Elektroautos
 
 Der Kanton sorgt dafür, dass eine genügende Anzahl öffentlich zugänglicher Parkplätze mit La demöglichkeiten für Elektroautos ausgerüstet ist. Er kann diese Aufgabe an Dritte übertragen.
 1
-
-§ 17
-
-Finanzielle Unterstützung von Autoparkgaragen 32)
-
-Jede finanzielle Unterstützung des Baus und Betriebs von Autoparkgaragen durch den Kanton oder
-die Gemeinden Bettingen oder Riehen ist verboten. 33)
-2
-Dieses Verbot gilt nicht für:
-a)
-Park-and-Ride-Anlagen nach § 19;
-b)
-Quartierparkgaragen, welche ausschliesslich Anwohnerinnen, Anwohnern und gleichermassen Betroffenen zur Verfügung stehen, sofern nach deren Erstellung an anderen Orten
-gleich viele Parkplätze aufgehoben werden.
-1
-
-Der Regierungsrat kann Ausnahmen von der Kompensationspflicht gemäss Abs. 2 lit. b in jenen
-Quartieren bewilligen, in denen der Mangel an Privatparkplätzen ausgewiesen ist.
-3
 
 27)
 28)
@@ -487,20 +480,38 @@ Quartieren bewilligen, in denen der Mangel an Privatparkplätzen ausgewiesen ist
 33)
 
 5. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Ge schäftsnr. 08.2004).
-Fassung vom 20. September 2017, in Kraft seit 23. August 2018 (KB 15.11.2017)
-Eingefügt am 20. September 2017, in Kraft seit 23. August 2018 (KB 15.11.2017)
-Eingefügt am 20. September 2017, in Kraft seit 23. August 2018 (KB 15.11.2017)
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
 Eingefügt am 14. April 2021, in Kraft seit 1. Juni 2022 (KB 17.04.2021)
-§ 17 Titel in der Fassung von § 23 Ziff. 10 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-§ 17 Abs. 1 in der Fassung von § 23 Ziff. 10 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
 
 6
 
 Umweltschutzgesetz
 
-§ 18
+§ 17
 
 780.100
+
+Finanzielle Unterstützung von Parkierungsanlagen 34)
+
+Jede finanzielle Unterstützung des Baus und Betriebs von Parkierungsanlagen für motorisierte Privatfahrzeuge durch den Kanton oder die Gemeinden Bettingen oder Riehen ist verboten. 35)
+2
+Dieses Verbot gilt nicht für:
+a)
+Park-and-Ride-Anlagen nach § 19;
+36)
+b)
+Anwohnendenparkplätze in Quartierparkings nach § 19bis.
+1
+
+3
+
+… 37)
+
+§ 18
 
 Parkieren von Motorfahrzeugen auf Staatsarealen
 
@@ -537,32 +548,42 @@ fraglichen Areal befindet.
 
 Die zuständige Behörde erhebt von den Benützerinnen und Benützern mit Bewilligung gemäss Abs.
 2 lit. e ein Entgelt. Entgelte können ebenfalls erhoben werden von Benützerinnen und Benützern mit
-Bewilligung gemäss Abs. 2 lit. c, d und f. 34)
+Bewilligung gemäss Abs. 2 lit. c, d und f. 38)
 3
 
-§ 19 35)
+§ 19 39)
 
-Park-and-Ride-Anlagen
+Park-and-Ride- und Bike-and-Ride-Anlagen 40)
 
-Park-and-Ride-Anlagen im Sinne dieses Gesetzes sind Parkgaragen oder Parkplatzanlagen für motorisierte Privatfahrzeuge oder für Velos, welche aufgrund ihres Standortes in der Nähe von geeigneten
-Haltestellen öffentlicher Verkehrsmittel vor allem den Fahrgästen dieser Verkehrsmittel dienen.
-2
-Der Kanton fördert aktiv die Erstellung von Park-and-Ride-Anlagen in Verbindung mit dem nationalen oder internationalen Eisenbahnnetz oder mit peripheren Stationen öffentlicher Nahverkehrsmittel.
-Er fördert ferner die Bereitstellung zusätzlicher Abstellflächen, die während Messen und anderer ausserordentlicher Anlässe als Park-and-Ride-Anlagen benützt werden können.
-3
-In Zusammenarbeit mit den Nachbarkantonen sowie den elsässischen und badischen Behörden fördert der Kanton mit geeigneten Mitteln auch ausserhalb des Kantonsgebietes die Erstellung von Parkand-Ride-Anlagen, die geeignet sind, für Fahrten von auswärts ins Kantonsgebiet den Modalsplit zugunsten des öffentlichen Verkehrs zu verbessern.
-4
-Der Kanton setzt sich ein für eine Gestaltung der Parkgebühren, welche die Attraktivität der Parkand-Ride-Anlagen insbesondere für die Pendlerinnen und Pendler mit Arbeitsplatz in Basel sicherstellt. Einzelheiten werden auf dem Verordnungswege geregelt.
-5
-Mit 80% der Bruttoeinnahmen der Pendlerparkkarten und der Besucherparkkarten wird ein Fonds gespiesen, aus dessen Mitteln Parkierungsanlagen und Massnahmen zugunsten eines umweltverträglichen Pendlerverkehrs mitfinanziert werden können. Einzelheiten werden auf dem Verordnungswege
-geregelt. Der Grosse Rat kann zusätzliche Mittel für diesen Fonds bewilligen.
+Park-and-Ride-Anlagen im Sinne dieses Gesetzes sind Parkierungsanlagen, welche aufgrund ihres
+Standortes in der Nähe von geeigneten Haltestellen öffentlicher Verkehrsmittel vor allem den Fahrgästen dieser Verkehrsmittel dienen. 41)
+1bis
+Der Kanton fördert aktiv die Erstellung von Bike-and-Ride-Anlagen an allen wichtigen Haltestellen
+des öffentlichen Verkehrs in der Agglomeration Basel. Er arbeitet hierzu eng mit den benachbarten
+Kantonen und Gemeinden sowie den elsässischen und badischen Behörden zusammen. Er setzt sich
+für attraktive und gebührenfreie Anlagen ein, die geeignet sind, den Modalsplit zugunsten des öffentlichen Verkehrs im Kanton zu verbessern, auch beim Pendlerverkehr von und nach ausserhalb des
+Kantonsgebiets. 42)
 1
 
 34)
 35)
+36)
+37)
+38)
+39)
+40)
+41)
+42)
 
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Aufgehoben am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
 § 18 Abs. 3: Zweiter Satz beigefügt durch GRB vom 7. 6. 1995 (wirksam seit 23. 7. 1995).
 § 19 in der Fassung des GRB vom 21. 9. 2011 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.0492. Gegenvorschlag zur Volksinitiative "Ja zu regionalen Park-and-Ride-Anlagen").
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
 
 7
 
@@ -570,8 +591,86 @@ Umweltschutzgesetz
 
 780.100
 
-IV. Nichtionisierende Strahlung 36)
-§ 19 a 37)
+Der Kanton fördert aktiv die Erstellung von Park-and-Ride-Anlagen in Verbindung mit dem nationalen oder internationalen Eisenbahnnetz oder mit peripheren Stationen öffentlicher Nahverkehrsmittel.
+Er fördert ferner die Bereitstellung zusätzlicher Abstellflächen, die während Messen und anderer ausserordentlicher Anlässe als Park-and-Ride-Anlagen benützt werden können.
+3
+In Zusammenarbeit mit den Nachbarkantonen sowie den elsässischen und badischen Behörden fördert der Kanton mit geeigneten Mitteln auch ausserhalb des Kantonsgebietes die Erstellung von Parkand-Ride-Anlagen, die geeignet sind, für Fahrten von auswärts ins Kantonsgebiet den Modalsplit zugunsten des öffentlichen Verkehrs zu verbessern.
+4
+Der Kanton setzt sich ein für eine Gestaltung der Parkgebühren, welche die Attraktivität der Parkand-Ride-Anlagen insbesondere für die Pendlerinnen und Pendler mit Arbeitsplatz in Basel sicherstellt. Einzelheiten werden auf dem Verordnungswege geregelt.
+5
+… 43)
+2
+
+§ 19bis 44)
+
+Quartierparkings
+
+Quartierparkings im Sinne dieses Gesetzes sind in der Regel unterirdische Anlagen, die nicht unmit telbar einer Nutzung zugeordnet sind, sondern die eine im öffentlichen Strassenraum bereits vorhandene Parkplatznachfrage aufnehmen. Teile davon können dem Quartier auch als Mobilitätsplattform im
+Sinne von § 13 Abs. 5 lit. d und Abs. 8 dienen.
+2
+Quartierparkings können separat oder in Kombination mit einer anderweitigen Parkierungsanlage erstellt werden.
+3
+Öffentlich zugängliche Quartierparkings sind mit Parkgebühren zu bewirtschaften und rund um die
+Uhr zugänglich zu halten.
+4
+Quartierparkings dürfen nur erstellt werden, sofern im Umfeld der Anlage bis zu einer Distanz von
+rund 500 Metern 95% der neu erstellen Parkplätze im öffentlichen Strassenraum aufgehoben werden.
+5
+In Quartieren mit einer hohen Parkplatzauslastung darf der Bereich für die Kompensation der Parkplätze auf 1’000 Meter ausgeweitet werden. Der Rhein gilt dabei jedoch als Grenze.
+6
+Die Umwandlung von Parkplätzen der blauen Zone in gebührenpflichtige Kurzzeitparkplätze oder
+gelb markierte Spezialparkplätze kann teilweise an die Kompensationspflicht angerechnet werden.
+7
+Ist die Parkplatzbilanz der öffentlichen Parkplätze im Umkreis von 500 Metern um das neue Quartierparking in den letzten 2 Jahren vor der Baueingabe negativ, kann dieser Parkplatzsaldo an die
+Kompensationspflicht angerechnet werden. Die Kompensation muss in der Regel spätestens 1 Jahr
+nach der Inbetriebnahme des Quartierparkings abgeschlossen sein.
+8
+Der Regierungsrat legt in einer Verordnung die Gebiete mit einer hohen Parkplatzauslastung fest. Er
+orientiert sich dabei an einer Parkplatzauslastung von 90% als Grenze zwischen einer normalen und
+einer hohen Parkplatzauslastung. Dieser Plan ist mindestens alle 5 Jahre zu prüfen und bei Bedarf anzupassen.
+1
+
+§ 19ter 45)
+
+Mobilitätsfonds
+
+Aus 80% der Bruttoeinnahmen der Parkkarten für Pendlerinnen und Pendler und der Parkkarten für
+Besucherinnen und Besucher sowie aus 20% der Bruttoeinnahmen der Parkkarten für Anwohnerinnen
+und Anwohner wird ein Fonds für die im Abs. 2 genannten Verwendungszwecke gespeist. Der Grosse
+Rat kann zusätzliche Mittel für diesen Fonds bewilligen.
+2
+Mit den Mitteln des Fonds können Projekte initiiert und die Planungs-, Investitions- und Betriebskosten von Massnahmen zugunsten einer umweltfreundliche Mobilität und Parkplatznachfragereduktion
+in Basel-Stadt gemäss § 13 Abs. 1 - 3 und 8 mitfinanziert werden. Subsidiär können die Fondsmittel
+auch für die Mitfinanzierung von Park-and-Ride- und Bike-and-Ride-Anlagen gemäss § 19 und Anwohnendenparkplätze in Quartierparkings gemäss § 19bis verwendet werden.
+1
+
+43)
+44)
+45)
+
+Aufgehoben am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
+
+8
+
+Umweltschutzgesetz
+
+780.100
+
+Der Kanton sichert mittels durchsetzbaren Vereinbarungen die Rückzahlung des Mitfinanzierungsanteils, sollte der Grund für die Mitfinanzierung nachträglich wegfallen.
+4
+Die Mittel können auch für Projekte ausserhalb des Kantons Basel-Stadt verwendet werden, sofern
+diese Projekte zu einer umweltfreundlichen Mobilität gemäss § 13 Abs. 1 - 3 und 8 im Kanton beitragen.
+5
+Ausgaben zu Lasten des Mobilitätsfonds über einem Betrag von 1.5 Mio. Franken werden durch den
+Grossen Rat bewilligt. Für Projekte ausserhalb des Kantons Basel-Stadt übernimmt der Fonds maximal die Hälfte der Gesamtkosten.
+6
+Einzelheiten werden auf dem Verordnungsweg geregelt.
+3
+
+IV. Nichtionisierende Strahlung 46)
+§ 19 a 47)
 
 Kontrolle von Sendeanlagen
 
@@ -582,7 +681,7 @@ in erster Linie Anlagen, die bei der Abnahmemessung den Anlagegrenzwert zu 80% o
 Die Kosten für die Kontrollen sind vom Inhaber oder von der Inhaberin einer Anlage zu tragen.
 1
 
-§ 19 b 38)
+§ 19 b 48)
 
 Immissionsüberwachung durch den Kanton
 
@@ -590,15 +689,15 @@ Die zuständige Behörde überwacht den Stand und die Entwicklung der Immissione
 Grossen Rat jährlich darüber.
 1
 
-§ 19c 39)
+§ 19c 49)
 
 Gesundheitsschutz
 
-Der Kanton wirkt im Rahmen seiner Möglichkeiten auf eine optimale Koordination der Mobilfunkstandorte hin, mit dem Ziel die Immissionen durch nichtionisierende Strahlung im Sinne des vorsorglichen Gesundheitsschutzes möglichst gering zu halten.
+Der Kanton wirkt im Rahmen seiner Möglichkeiten auf eine optimale Koordination der Mobilfunk standorte hin, mit dem Ziel die Immissionen durch nichtionisierende Strahlung im Sinne des vorsorglichen Gesundheitsschutzes möglichst gering zu halten.
 1
 
 D. Abfälle
-D.I. Allgemeine Bestimmungen 40)
+D.I. Allgemeine Bestimmungen 50)
 § 20
 
 Grundsätze
@@ -612,36 +711,22 @@ Nicht wiederverwertbare Abfälle müssen umweltverträglich beseitigt werden.
 1
 2
 
-§ 20a 41)
+§ 20a 51)
 
-Sauberkeit und Abfallvermeidung 42)
+Sauberkeit und Abfallvermeidung 52)
 
 Wer im öffentlichen Raum in der Stadt Basel Getränke und Esswaren zum unmittelbaren Verzehr
-verkauft, muss Mehrweggeschirr verwenden. 43)
-1bis
-Wer auf privatem Grund im Rahmen einer öffentlichen Veranstaltung mit mehr als 500 Personen
-über die gesamte Veranstaltungsdauer Getränke und Esswaren zum unmittelbaren Verzehr verkauft,
-muss Mehrweggeschirr verwenden. 44)
-1ter
-Für die Abgabe von Getränken und Esswaren zum unmittelbaren Verzehr in Gebäuden und auf
-Grundstücken, die im Eigentum des Kantons stehen oder vom Kanton genutzt werden, muss Mehrweggeschirr verwendet werden. Für Gebäude und Grundstücke, die vom Kanton an Private vermietet
-oder verpachtet wurden, gilt Abs. 1bis sinngemäss. 45)
-2
-Von der Regelung gemäss Abs. 1 ausgenommen sind die drei Fasnachtstage sowie der Verkauf von
-Esswaren an der Herbstmesse. 46)
+verkauft, muss Mehrweggeschirr verwenden. 53)
 1
 
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-44)
-45)
 46)
+47)
+48)
+49)
+50)
+51)
+52)
+53)
 
 Titel IV. eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
 § 19a eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
@@ -651,17 +736,25 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstab
 § 20a eingefügt durch GRB vom 12. 11. 2014 (wirskam seit 28. 12. 2014; Geschäftsnr. 14.0248).
 Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
 Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
 
-8
+9
 
 Umweltschutzgesetz
 
 780.100
 
-Der Regierungsrat kann insbesondere in folgenden Fällen Ausnahmen von der Mehrweggeschirrpflicht vorsehen: 47)
+Wer auf privatem Grund im Rahmen einer öffentlichen Veranstaltung mit mehr als 500 Personen
+über die gesamte Veranstaltungsdauer Getränke und Esswaren zum unmittelbaren Verzehr verkauft,
+muss Mehrweggeschirr verwenden. 54)
+1ter
+Für die Abgabe von Getränken und Esswaren zum unmittelbaren Verzehr in Gebäuden und auf
+Grundstücken, die im Eigentum des Kantons stehen oder vom Kanton genutzt werden, muss Mehrweggeschirr verwendet werden. Für Gebäude und Grundstücke, die vom Kanton an Private vermietet
+oder verpachtet wurden, gilt Abs. 1bis sinngemäss. 55)
+2
+Von der Regelung gemäss Abs. 1 ausgenommen sind die drei Fasnachtstage sowie der Verkauf von
+Esswaren an der Herbstmesse. 56)
+2bis
+Der Regierungsrat kann insbesondere in folgenden Fällen Ausnahmen von der Mehrweggeschirrpflicht vorsehen: 57)
 a)
 bei Verwendung von rezyklierbaren Einweggebinden (PET-und Glasflaschen, AluDosen) für Getränke, wenn ein Abfallkonzept vorliegt und ein Pfandsystem oder ein geeignetes Sammelsystem den Rücklauf der Gebinde und die Rückführung der Wertstoffe
 in hohem Masse sicherstellt;
@@ -669,15 +762,15 @@ b)
 bei Getränken oder Esswaren, bei denen eine Abgabe in Mehrweggeschirr unverhältnismässig erscheint;
 c)
 bei Verkäufen an Kleinstveranstaltungen wie z.B. an kleinen Strassenfesten.
-2bis
+1bis
 
-… 48)
-Wer regelmässig Getränke oder Esswaren in Einwegverpackung zum unmittelbaren Verzehr verkauft, muss während der Öffnungszeiten vor der Verkaufsstelle Abfalleimer aufstellen und die Abfälle
-auf eigene Kosten entsorgen. 49)
-5
-Die Einwohnergemeinden erlassen für ihr Gebiet mit Abs. 1 bis Abs. 4 vergleichbare Bestimmungen. 50)
-3
+… 58)
 4
+Wer regelmässig Getränke oder Esswaren in Einwegverpackung zum unmittelbaren Verzehr verkauft, muss während der Öffnungszeiten vor der Verkaufsstelle Abfalleimer aufstellen und die Abfälle
+auf eigene Kosten entsorgen. 59)
+5
+Die Einwohnergemeinden erlassen für ihr Gebiet mit Abs. 1 bis Abs. 4 vergleichbare Bestimmungen. 60)
+3
 
 § 21
 
@@ -707,9 +800,32 @@ Im Stadtgebiet werden Siedlungsabfälle vom Kanton, im Gebiet der Landgemeinden 
 Gemeinden gesammelt und zu den Abfallanlagen oder zu den vom Kanton bezeichneten Sammelstellen transportiert.
 2
 Kanton und Landgemeinden sorgen dafür, dass wiederverwertbare Abfälle separat gesammelt werden.
-3
-… 51)
 1
+
+54)
+55)
+56)
+57)
+58)
+59)
+60)
+
+Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Aufgehoben am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+
+10
+
+Umweltschutzgesetz
+3
+
+780.100
+
+… 61)
 
 § 24
 
@@ -725,25 +841,7 @@ oder sich daran beteiligen. Sie geben dabei kleineren Anlagen in unmittelbarer N
 1
 2
 
-47)
-48)
-49)
-50)
-51)
-
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Aufgehoben am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-§ 23 Abs. 3 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-
-9
-
-Umweltschutzgesetz
-
 § 25
-
-780.100
 
 Beseitigung von Sonderabfällen aus Haushaltungen und aus dem Kleingewerbe
 
@@ -788,8 +886,18 @@ Es ist verboten, Abfälle liegenzulassen, wegzuwerfen oder an Orten zu lagern, d
 2
 An Abfallanlagen dürfen keine Abfälle abgegeben werden, die den Bestand, den Betrieb, die Leistungsfähigkeit oder die Umweltverträglichkeit dieser Anlagen beeinträchtigen.
 3
-Abfälle dürfen ohne Bewilligung nicht verbrannt werden. Der Regierungsrat kann für organische Abfälle aus Feld, Wald und Garten, die unter den gegebenen Umständen nicht kompostiert werden kön nen, Ausnahmen zulassen.
+Abfälle dürfen ohne Bewilligung nicht verbrannt werden. Der Regierungsrat kann für organische Abfälle aus Feld, Wald und Garten, die unter den gegebenen Umständen nicht kompostiert werden können, Ausnahmen zulassen.
 1
+
+61)
+
+§ 23 Abs. 3 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
+
+11
+
+Umweltschutzgesetz
+
+780.100
 
 D.III. Abfallanlagen
 § 29
@@ -797,7 +905,7 @@ D.III. Abfallanlagen
 Bewilligungspflicht
 
 Die Baubewilligung für eine Abfallanlage wird nur erteilt, wenn in der Region ein Bedürfnis für die
-Anlage besteht. 52)
+Anlage besteht. 62)
 2
 Für die folgenden Anlagen ist eine Betriebsbewilligung der zuständigen Behörde nötig:
 a)
@@ -811,16 +919,6 @@ Abfallverbrennungsanlagen;
 e)
 Deponien.
 1
-
-52)
-
-§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausge legt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizeri schen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
-
-10
-
-Umweltschutzgesetz
-
-780.100
 
 Die Betriebsbewilligung wird erteilt, wenn die Betreiberin oder der Betreiber Gewähr für eine umweltverträgliche Ausführung ihrer Tätigkeiten bieten, d. h. wenn insbesondere
 a)
@@ -864,45 +962,44 @@ In begründeten Fällen kann die zuständige Behörde anordnen, dass einzelne Ab
 Sonderabfälle, bestimmten Abfallanlagen zugeführt werden müssen.
 3
 
-§ 32 53)
+§ 32 63)
 
-Kosten
+…
 
 D.IV. Aufsicht
 § 33
 Die zuständige Behörde beaufsichtigt die Massnahmen zur Abfallvermeidung sowie die Wiederverwertung und die Beseitigung der Abfälle.
-2
-Sie kann verlangen, dass die Inhaberin oder der Inhaber der Abfälle in einem Bericht nachweist, dass
-die Entsorgung keine schädlichen oder lästigen Auswirkungen auf die Umwelt hat.
 1
 
-D.V. Finanzierung 54)
-§ 33 a 55)
+62)
+
+63)
+
+§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausge legt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizeri schen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
+§ 32 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
+
+12
+
+Umweltschutzgesetz
+
+780.100
+
+Sie kann verlangen, dass die Inhaberin oder der Inhaber der Abfälle in einem Bericht nachweist, dass
+die Entsorgung keine schädlichen oder lästigen Auswirkungen auf die Umwelt hat.
+2
+
+D.V. Finanzierung 64)
+§ 33 a 65)
 Kanton und Gemeinden decken ihre Kosten für die Entsorgung von Abfällen durch Gebühren der
 Verursacherinnen und Verursacher.
 2
 Verteilungsmassstab sind die zu entsorgenden Abfallmengen, soweit sie sich leicht feststellen lassen
 und soweit sie die Kosten bestimmen. Der Gebührentarif kann Ausnahmen zulassen. Die übrigen
 Kosten können nach anderen dem Grundsatz der Äquivalenz entsprechenden Massstäben verteilt werden.
-1
-
-53)
-54)
-55)
-
-§ 32 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-Titel V eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-§ 33a eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998):
-
-11
-
-Umweltschutzgesetz
-
-780.100
-
+3
 Soweit kostendeckende und verursachergerechte Abgaben die umweltverträgliche Entsorgung der
 Siedlungsabfälle gefährden würden, sind andere Arten der Finanzierung zulässig.
-3
+1
 
 E. Belastungen des Bodens
 § 34
@@ -952,7 +1049,19 @@ Betriebsrechnung zur Folge haben, finanziell abgelten. Dazu gehören insbesonder
 Einführung des biologischen Landbaus.
 1
 
+64)
+65)
+
+Titel V eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
+§ 33a eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998):
+
+13
+
+Umweltschutzgesetz
+
 § 37
+
+780.100
 
 Verunreinigter Aushub
 
@@ -971,13 +1080,7 @@ Schneeräumung, Bekämpfung von Glatteis
 Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation verboten ist.
 1
 
-12
-
-Umweltschutzgesetz
-
 § 39
-
-780.100
 
 Altlasten und Bodensanierung
 
@@ -1038,9 +1141,16 @@ Handelsprodukten im Stichprobenverfahren durch Analysen.
 3
 Sie kontrolliert, ob Abnehmerinnen und Abnehmer genügend informiert werden über Art und Ausmass der Umweltgefährdung bei Verwendung und Beseitigung solcher Handelsprodukte (Etiketten,
 Gebrauchsanweisungen, Sicherheitsdatenblätter, Werbung).
-4
-Sie überwacht die Einhaltung der Sorgfaltspflichten bezüglich des Umgangs mit umweltgefährdenden Stoffen in den Betrieben, im Handel und in der kantonalen Verwaltung. Sie kann dem Regierungs rat den Erlass entsprechender Richtlinien beantragen.
 1
+
+14
+
+Umweltschutzgesetz
+
+780.100
+
+Sie überwacht die Einhaltung der Sorgfaltspflichten bezüglich des Umgangs mit umweltgefährdenden Stoffen in den Betrieben, im Handel und in der kantonalen Verwaltung. Sie kann dem Regierungsrat den Erlass entsprechender Richtlinien beantragen.
+4
 
 § 42
 
@@ -1051,13 +1161,7 @@ den Departementen und zwischen den Verwaltungseinheiten sowie die durchgehende B
 Umweltschutzerlasse in allen öffentlichen Betrieben sicher.
 1
 
-13
-
-Umweltschutzgesetz
-
-§ 42a 56)
-
-780.100
+§ 42a 66)
 
 Polizeiliche Kompetenzen Amt für Umwelt und Energie
 
@@ -1099,9 +1203,9 @@ Sie sorgen dafür, dass Fragen des Umweltschutzes in die Lehrpläne der Schulen 
 Forschung und Entwicklung
 
 Der Kanton fördert die Forschung im Bereich des Umweltschutzes mit Beiträgen oder mit anderen
-Massnahmen. Er kann von sich aus oder zusammen mit anderen öffentlichen oder privaten Institutionen Forschungsarbeiten in Auftrag geben.
+Massnahmen. Er kann von sich aus oder zusammen mit anderen öffentlichen oder privaten Institutio nen Forschungsarbeiten in Auftrag geben.
 2
-Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur Entlastung der Umwelt und insbesondere zur Abfallvermeidung führen, mit Beiträgen oder anderen Massnahmen unter stützen.
+Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur Entlastung der Umwelt und insbesondere zur Abfallvermeidung führen, mit Beiträgen oder anderen Massnahmen unterstützen.
 1
 
 § 46
@@ -1120,7 +1224,17 @@ Im Rahmen der Umweltverträglichkeitsprüfung prüfen die Umweltschutzfachstelle
 auch, ob die geplante Anlage den kantonalen Vorschriften über den Umweltschutz entspricht.
 1
 
+66)
+
+§ 42a eingefügt durch GRB vom 12. 11. 2014 (wirksam seit 28. 12. 2014; Geschäftsnr. 14.0248).
+
+15
+
+Umweltschutzgesetz
+
 § 48
+
+780.100
 
 Beschwerderecht der Umweltschutzorganisationen
 
@@ -1128,25 +1242,15 @@ Private Organisationen, die ihren Sitz im Kanton Basel-Stadt oder Basel-Landscha
 statutengemäss seit mindestens zehn Jahren dem Umweltschutz widmen, sind bei Verfügungen kantonaler Behörden über die Planung, Errichtung oder Änderung von Anlagen, für die eine Umweltverträglichkeitsprüfung nötig ist, beschwerdeberechtigt.
 1
 
-§ 49 57)
-56)
-57)
+§ 49 67)
 
-Sachverständigenkommission
-
-§ 42a eingefügt durch GRB vom 12. 11. 2014 (wirksam seit 28. 12. 2014; Geschäftsnr. 14.0248).
-§ 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
-
-14
-
-Umweltschutzgesetz
+…
 
 § 50
-1
-
-780.100
 
 Selbstverpflichtung des Kantons und der Landgemeinden
+
+1
 
 Der Kanton und die Landgemeinden sowie ihre Anstalten und Betriebe
 a)
@@ -1188,7 +1292,7 @@ die mittel- und langfristigen Ziele der Umweltpolitik.
 Der Regierungsrat berichtet in den Vorlagen an den Grossen Rat jeweils auch über die Bedeutung eines Vorhabens für die Umwelt.
 2
 
-§ 51a 58)
+§ 51a 68)
 
 Strafbestimmungen
 
@@ -1211,44 +1315,46 @@ g)
 Abfälle auf eine verbotene Art beseitigt;
 h)
 eine Abfallanlage ohne Bewilligung betreibt oder über den Betrieb und seine Auswirkungen nicht ordentlich berichtet;
-i)
-Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfallanlage zuführt;
-j)
-Böden wiederholt oder in schwerwiegender Weise schädigt;
-k)
-die vorgeschriebenen Bodenuntersuchungen nicht durchführt;
-l)
-gegen die Bestimmungen über die Untersuchung, Meldung und Behandlung von verunreinigtem Aushub verstösst;
-m)
-vorschriftswidrig Auftaumittel verwendet.
 1
 
-2
+67)
+68)
 
-Versuch und Gehilfenschaft sind strafbar.
-
-58)
-
+§ 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
 Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
 
-15
+16
 
 Umweltschutzgesetz
 
+i)
+j)
+k)
+l)
+m)
+
 780.100
 
+Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfallanlage zuführt;
+Böden wiederholt oder in schwerwiegender Weise schädigt;
+die vorgeschriebenen Bodenuntersuchungen nicht durchführt;
+gegen die Bestimmungen über die Untersuchung, Meldung und Behandlung von verunreinigtem Aushub verstösst;
+vorschriftswidrig Auftaumittel verwendet.
+
+Versuch und Gehilfenschaft sind strafbar.
 Vorsätzliche Übertretungen werden mit Busse bis zu Fr. 40'000 bestraft, fahrlässige Übertretungen
 mit Busse bis zu Fr. 10'000. Die urteilende Behörde ist nicht an diesen Betrag gebunden, wenn die Täterin oder der Täter aus Gewinnsucht handelt.
 4
 Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht (VStrR) vom 22. März 1974 finden
 auf Übertretungen nach diesem Gesetz sinngemäss Anwendung.
+2
 3
 
 G. Änderung bisherigen Rechts
 § 52
 1
 
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 59) wird wie folgt geändert:
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 69) wird wie folgt geändert:
 
 § 53
 1
@@ -1257,7 +1363,7 @@ Strafbestimmungen
 
 Hochbautengesetz
 
-Das Hochbautengesetz (HBG) vom 11. Mai 1939 60) wird wie folgt geändert:
+Das Hochbautengesetz (HBG) vom 11. Mai 1939 70) wird wie folgt geändert:
 
 H. Schlussbestimmung
 § 54
@@ -1268,15 +1374,15 @@ Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten zum En
 und biologische Verseuchung» nicht zurückgezogen wird. Wird das Initiativbegehren zurückgezogen,
 so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum.
 2
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 61)
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 71)
 1
 
-59)
-60)
-61)
+69)
+70)
+71)
 
 SG 253.100. Diese Änderung wird hier nicht abgedruckt.
 SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
 § 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu § 29 Abs. 1. Wirksam seit 1. 1. 1992.
 
-16
+17
