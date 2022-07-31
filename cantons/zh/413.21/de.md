@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211946/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ a. im
 Schülern.
 Allgemeinen
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 1
 
@@ -146,7 +146,7 @@ Gründen.
 § 7. 1 Die Schulleitung ist für die pädagogische, administrative und Stellung und
 finanzielle Führung der Schule verantwortlich und vertritt die Schule Aufgaben
 nach aussen.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 3
 
@@ -227,7 +227,7 @@ verbunden werden.
 Unterrichtsberechtigung der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und jener Instanz, die das Lehrdiplom ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 5
 
@@ -260,9 +260,9 @@ zu bestimmen.
 C. Schülerinnen und Schüler
 Aufnahme
 
-§ 14.8 Der Regierungsrat legt die Bedingungen für die Aufnahme
-in die Mittelschulen fest. Die definitive Aufnahme ist vom Bestehen
-einer Prüfung und einer Probezeit abhängig.
+§ 14.24 Der Regierungsrat legt die Bedingungen für die Aufnahme
+in die Mittelschulen fest. Die Vorleistungen der Schülerinnen und Schüler werden dabei angemessen berücksichtigt. Die definitive Aufnahme
+ist vom Bestehen einer Prüfung und einer Probezeit abhängig.
 
 Promotion
 
@@ -324,7 +324,7 @@ oder fünf Wochentage mit schulfreiem Samstag verteilen.
 freier Wahl an eine Schule angemeldet werden. Bei Überbelegung oder
 bei mangelnder Auslastung einer Schule kann die für das Bildungswesen zuständige Direktion Umteilungen vornehmen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 7
 
@@ -412,7 +412,7 @@ der in einer Gemeinde wohnhaften Schülerinnen und Schüler des
 3 Die Beiträge sollen mittelfristig die Hälfte der Kosten für die
 Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.11
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 9
 
@@ -491,7 +491,7 @@ Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung e
 § 38.12 Nichtstaatliche Mittelschulen, die kantonal anerkannte Aus- Aufsicht
 bildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 11
 
@@ -581,7 +581,7 @@ seit 1. August 2016.
 71, 463; ABl 2016-10-14).
 2
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 13
 
@@ -603,5 +603,7 @@ seit 1. August 2020.
 22 Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021
 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
 23 Eingefügt durch G über die Spitalschulen auf der Sekundarstufe II vom 2. September 2019 (OS 76, 564; ABl 2018-07-13). In Kraft seit 1. Januar 2022.
+24 Fassung gemäss G vom 27. April 2015 (OS 74, 350; ABl 2014-10-10). In Kraft
+seit 1. August 2022 (OS 76, 265).
 
 14
