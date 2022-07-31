@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/314"
 title: "Ordonnance du SEFRI du 18 mai 2021 sur la formation professionnelle initiale de gestionnaire du commerce de détail avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-314-20220101-fr-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-314-20220801-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de gestionnaire du commerce de détail<br>avec certificat fédéral de capacité (CFC)
 
-du 18 mai 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 mai 2021 (État le 1<sup>er</sup> août 2022)
 
 | 71900 | Gestionnaire du commerce de détail CFC Detailhandelsfachfrau EFZ / <br>Detailhandelsfachmann EFZ Impiegata del commercio al dettaglio AFC / <br>Impiegato del commercio al dettaglio AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
 
 arrête:
 
@@ -288,13 +288,14 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
   - 3. le travail pratique a lieu dans le cadre de la branche de formation et d’examens inscrite dans le contrat d’apprentissage et figurant dans l’annexe,
-  - 4. le domaine de qualification porte sur les domaines de compétences opérationnelles de pondération identique ci-après:
+  - 4.[^9] dans les branches de formation et d’examens (BFE) figurant dans l’annexe, le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
-| Point d’appréciation | Domaine de compétences opérationnelles |
-|---|---|
-| 1 | Gestion des relations avec les clients Acquisition, intégration et développement des connaissances sur les produits et prestations |
-| 2 | Gestion et présentation des produits et prestations |
-| 3 | Conception et réalisation d’expériences d’achat ou Gestion de magasins en ligne |
+| Point d’appréciation | Domaine de compétences opérationnelles | Pondération |  |
+|---|---|---|---|
+|  |  | BFE <br>After-Sales Automobile<br>Alimentation<br>Landi | Autres BFE |
+| 1 | Gestion des relations avec les clients Acquisition, intégration et développement des connaissances sur les produits et prestations | 35 % | 50 % |
+| 2 | Gestion et présentation des produits et prestations | 35 % | 20 % |
+| 3 | Conception et réalisation d’expériences d’achat ou Gestion de magasins en ligne | 30 % | 30 % |
 
 - b.
   connaissances professionnelles d’une durée de 2 heures; les règles suivantes s’appliquent:
@@ -446,7 +447,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 27 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de gestionnaire du commerce de détail avec certificat fédéral de capacité (CFC)<sup>[^9]</sup> est abrogée.
+L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de gestionnaire du commerce de détail avec certificat fédéral de capacité (CFC)<sup>[^10]</sup> est abrogée.
 
 ###### Art. 28 Dispositions transitoires et première application <br>de dispositions particulières
 
@@ -499,4 +500,5 @@ Annexe
 [^6]: Le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale est disponible sur le site du SEFRI à l’adresse suivante: www.sbfi.admin.ch > Formation > Formation professionnelle initiale > Enseignement de la culture générale
 [^7]: Annexe 1 du plan de formation (art. 10, al. 3)
 [^8]: Le plan de formation du 18 mai 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^9]: [RO 2005 721;2010 1453; 2011 4455; 2017 4827]
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 17 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 384).
+[^10]: [RO 2005 721;2010 1453; 2011 4455; 2017 4827]
