@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/219665/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/227322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. Januar 2022)
-
+Vom 13. Mai 2003 (Stand 1. August 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -172,13 +171,14 @@ GS 34.1027
 647.12
 
 4
-6
 
 Schulleitungsmitglieder, die neben der Unterrichtstätigkeit zu weniger als
 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum
 in das für die entsprechende Funktion der Schulleitung vorgesehene Lohnband
 und für das Unterrichtspensum in das ihrer Lehrerinnen- und Lehrerfunktion
 entsprechende Lohnband eingereiht. *
+6
+
 § 7
 Rückkehr in die Lehrtätigkeit
 1
@@ -226,7 +226,6 @@ GS 34.1027
 647.12
 
 5
-2quater
 
 Bei einem Leitungsmodell mit Rektorat ist diese Funktion mit mindestens
 60 % und maximal 100 % zu besetzen. Vorbehalten bleiben Stellenkombinationen der Rektoratsfunktion mit der kommunalen Zuständigkeit für Bildung. Bei
@@ -238,6 +237,8 @@ beziehungsweise von Amtes wegen durch die Gemeinde überprüft und bei Bedarf an
 4
 Die Schulleitungsaufgaben werden spätestens alle 4 Jahre vom Amt für
 Volksschulen überprüft. *
+2quater
+
 § 10 *
 
 …
@@ -274,14 +275,15 @@ Einwohnerzahl auf die Gemeinden verteilt. *
 1
 Den Schulen der Sekundarstufe I stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
-a.
-Aesch, Frenkendorf, Oberwil und Waldenburgertal
-je 160 %;
-b.
-Allschwil, Binningen, Gelternkinden, Laufen-Zwingen, Muttenz, Pratteln, Reinach und Therwil
-je 190 %;
+a. * Birsfelden und Reigoldswil
+je 135 %;
+b. * Aesch, Frenkendorf und Waldenburgertal
+je 170 %;
+*
 c.
-Arlesheim-Münchenstein
+Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
+je 200 %;
+d. * Laufen-Zwingen
 210 %;
 * Änderungstabellen am Schluss des Erlasses
 
@@ -290,16 +292,17 @@ GS 34.1027
 647.12
 
 6
-d.
-e.
-f.
 
-Birsfelden und Reigoldswil
-je 130 %;
+e. * Allschwil, Binningen und Muttenz
+je 225 %;
+f. * Arlesheim-Münchenstein
+235 %;
+g. * Sissach
+255 %;
+*
+h.
 Liestal
-270 %;
-Sissach
-240 %.
+295 %.
 1bis
 Bei einem Leitungsmodell mit Rektorat ist diese Funktion mit mindestens
 60 % und maximal 100 % zu besetzen. Bei Co-Rektoraten können maximal
@@ -311,6 +314,12 @@ sich in der Funktion als Lehrperson darüber hinaus Mehrlektionen weder anrechne
 3
 Für die Mitglieder des Vorstands der Schulleitungskonferenz Sekundarstufe I
 stehen insgesamt 50 Stellenprozente zur Verfügung. *
+4
+Die Leitungszeit wird alle 4 Jahre vom Amt für Volksschulen überprüft und bei
+Bedarf angepasst. *
+5
+Die Schulleitungsaufgaben werden spätestens alle 4 Jahre vom Amt für
+Volksschulen überprüft. *
 § 13b *
 
 …
@@ -333,24 +342,13 @@ Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
 a. * Berufsfachschulen für Gesundheit Münchenstein
 240 %;
-bis *
-a . Berufsbildungszentrum Baselland
+abis. * Berufsbildungszentrum Baselland
 480 %;
 b. * Berufsbildungszentrum Baselland für die Führung der Höheren Fachschule für Informations- und Kommunikationstechnologie (hf ict)
 30 %;
 c.
 Gymnasien Muttenz, Münchenstein, Oberwil
 je 295 %;
-d.
-Gymnasium Liestal
-365 %;
-e.
-Gymnasium Laufental-Thierstein
-225 %;
-*
-f.
-Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) für die besonderen Schulleitungsaufgaben
-100 %.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -359,8 +357,17 @@ GS 34.1027
 
 647.12
 
-1bis
+d.
+e.
+f. *
 
+Gymnasium Liestal
+365 %;
+Gymnasium Laufental-Thierstein
+225 %;
+Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) für die besonderen Schulleitungsaufgaben
+100 %.
+1bis
 Die Funktion der Rektorin oder des Rektors ist mit mindestens 60 % und
 maximal 100 % zu besetzen. *
 1ter
@@ -377,10 +384,10 @@ oder im administrativen Bereich eingesetzt werden. *
 Lohneinreihung
 1
 Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien sind
-der nicht umschriebenen MU 712.06 gemäss Anhang I der Personalverordnung1) zugewiesen. *
+der nicht umschriebenen MU 712.06 gemäss Anhang I der Personalverordnung2) zugewiesen. *
 2
 Die Konrektorinnen und Konrektoren sind der MU 711.08 gemäss Anhang I
-der Personalverordnung2) zugewiesen. *
+der Personalverordnung3) zugewiesen. *
 3.3 Musikschulen
 § 18 *
 Auftrag
@@ -395,14 +402,9 @@ Kantons und 5 % zulasten der Trägerschaft.
 2
 Die Kosten im Vorjahr zulasten der Trägerschaft werden nach Massgabe der
 Einwohnerzahl auf die Gemeinden verteilt.
-§ 19 *
-Lohneinreihung
-1
-Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
-werden je nach Ausbildung in das Lohnband 10 oder 11 eingereiht. *
 
-1) SGS 150.11
 2) SGS 150.11
+3) SGS 150.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -411,6 +413,12 @@ GS 34.1027
 8
 
 647.12
+
+§ 19 *
+Lohneinreihung
+1
+Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
+werden je nach Ausbildung in das Lohnband 10 oder 11 eingereiht. *
 
 4 Aufgaben
 § 20
@@ -457,7 +465,17 @@ der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
 o.
 sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+9
+
+647.12
+
 p.
+
 sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Ab rechnung der Schule und führt die Budgetkontrolle;
 q.
 sie leitet das Sekretariat der Schule;
@@ -466,13 +484,6 @@ sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen ergänzt werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-9
-
-647.12
 
 5 Unterrichtsbesuche
 § 21
@@ -504,6 +515,15 @@ Die Eindrücke von den Unterrichtsbesuchen werden durch die Fachpersonen
 zuhanden der Schulleitung, der Lehrerinnen und Lehrer und deren Personalakten schriftlich festgehalten.
 4
 Die für die Schulart zuständige Dienststelle erlässt über den Unterrichtsbesuch von Fachpersonen Richtlinien und sorgt für deren Aus- und Weiterbildung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+10
+
 § 23
 Unterrichtsbesuche durch Mitglieder des Schulrates
 1
@@ -513,13 +533,6 @@ Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-10
 6 Mitarbeiterinnen- und Mitarbeitergespräch
 6.1 Durchführung *
 § 24 *
@@ -561,12 +574,6 @@ Schulleitung
 1
 Das Mitarbeiterinnen- und Mitarbeitergespräch mit den Mitgliedern der Schulleitung wird von der Präsidentin oder dem Präsidenten oder einer Delegation
 des Schulrates durchgeführt.
-2
-Beim Leitungsmodell mit Rektorat wird das Mitarbeiterinnen- und Mitarbeitergespräch mit den Konrektorinnen resp. den Konrektoren durch die Rektorin
-resp. den Rektor geführt. *
-3
-Dabei wird auf die Führungskompetenz der Schulleitungsmitglieder und bei
-gleichzeitiger Unterrichtstätigkeit auf die Beurteilung ihres Unterrichts eingegangen. Der Schulrat, die Rektorin oder der Rektor ohne pädagogische Ausbildung können für die Beurteilung der Unterrichtstätigkeit eine Fachperson beiziehen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -575,6 +582,14 @@ GS 34.1027
 647.12
 
 11
+
+Beim Leitungsmodell mit Rektorat wird das Mitarbeiterinnen- und Mitarbeitergespräch mit den Konrektorinnen resp. den Konrektoren durch die Rektorin
+resp. den Rektor geführt. *
+3
+Dabei wird auf die Führungskompetenz der Schulleitungsmitglieder und bei
+gleichzeitiger Unterrichtstätigkeit auf die Beurteilung ihres Unterrichts eingegangen. Der Schulrat, die Rektorin oder der Rektor ohne pädagogische Ausbildung können für die Beurteilung der Unterrichtstätigkeit eine Fachperson beiziehen. *
+2
+
 6.3 Konfliktfälle
 § 32 *
 
@@ -607,14 +622,6 @@ c. * …
 4
 Der Umfang der anrechenbaren Arbeitszeit wird alle 2 Schuljahre durch das
 Amt für Volksschulen auf den 1. August überprüft und ist bei veränderten Ver hältnissen anzupassen.
-§ 32c * Sekundarstufe I
-1
-Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Sekundarstufe I Sekretärinnen und Sekretäre ein.
-2
-Die Lohnzahlung erfolgt durch den Kanton.
-3
-Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in das Lohnband und die Zuweisung zu einer Position im Lohnband vor. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -623,23 +630,33 @@ GS 34.1027
 
 647.12
 
+§ 32c * Sekundarstufe I
+1
+Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Sekundarstufe I Sekretärinnen und Sekretäre ein.
+2
+Die Lohnzahlung erfolgt durch den Kanton.
+3
+Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in das Lohnband und die Zuweisung zu einer Position im Lohnband vor. *
 § 32d * Stellenplan der Sekundarstufe I *
 1
 Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: *
-a. * Aesch, Frenkendorf, Oberwil und Waldenburgertal
+a. * Birsfelden und Reigoldswil
+je 50 %;
+b. * Aesch, Frenkendorf und Waldenburgertal
 je 70 %;
-b. * Allschwil, Binningen, Gelterkinden, Laufen-Zwingen, Muttenz, Pratteln, Reinach und Therwil
+*
+c.
+Gelterkinden, Laufen-Zwingen, Oberwil, Pratteln, Reinach
+und Therwil
 je 90 %;
-c. * Arlesheim-Münchenstein
-100 %;
 *
 d.
-Birsfelden und Reigoldswil
-je 50 %;
-e. * Liestal
-120 %;
-f. * Sissach
-110 %.
+Allschwil, Arlesheim-Münchenstein, Binningen und Muttenz
+je 100 %;
+e. * Sissach
+110 %;
+f. * Liestal
+120 %.
 2
 …*
 3
@@ -657,17 +674,25 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Verordnung vom 17. Juli 2001 1) über die zeitliche und finanzielle Abgeltung der Tätigkeit als Mitglied einer Schulleitung im Volksschulbereich;
+Verordnung vom 17. Juli 2001 4) über die zeitliche und finanzielle Abgeltung der Tätigkeit als Mitglied einer Schulleitung im Volksschulbereich;
 b.
-Regierungsratsverordnung vom 2. Dezember 19802) über die Pflichten
+Regierungsratsverordnung vom 2. Dezember 19805) über die Pflichten
 und Rechte der Schulleiter an den Volksschulen.
+4) GS 34.232
+5) GS 27.615
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+13
+
+647.12
+
 § 34
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
-
-1) GS 34.232
-2) GS 27.615
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -675,7 +700,7 @@ GS 34.1027
 
 647.12
 
-13
+14
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1074,7 +1099,7 @@ GS 34.1027
 
 647.12
 
-14
+15
 Beschluss
 
 Inkraft seit
@@ -1501,7 +1526,7 @@ GS 34.1027
 
 647.12
 
-15
+16
 Beschluss
 
 Inkraft seit
@@ -1928,7 +1953,7 @@ GS 34.1027
 
 647.12
 
-16
+17
 Beschluss
 
 Inkraft seit
@@ -2355,7 +2380,7 @@ GS 34.1027
 
 647.12
 
-17
+18
 Beschluss
 
 Inkraft seit
@@ -2406,13 +2431,173 @@ geändert
 
 GS 2021.118
 
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. a.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. b.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. c.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. d.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. e.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. f.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. g.
+
+eingefügt
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 1, lit. h.
+
+eingefügt
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 4
+
+eingefügt
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 13a Abs. 5
+
+eingefügt
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 32d Abs. 1, lit. a.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 32d Abs. 1, lit. b.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 32d Abs. 1, lit. c.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 32d Abs. 1, lit. d.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 32d Abs. 1, lit. e.
+
+geändert
+
+GS 2022.015
+
+18.01.2022
+
+01.08.2022
+
+§ 32d Abs. 1, lit. f.
+
+geändert
+
+GS 2022.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
 647.12
 
-18
+19
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2811,7 +2996,7 @@ GS 34.1027
 
 647.12
 
-19
+20
 Element
 
 Beschluss
@@ -3238,7 +3423,7 @@ GS 34.1027
 
 647.12
 
-20
+21
 Element
 
 Beschluss
@@ -3289,6 +3474,86 @@ eingefügt
 
 GS 2017.025
 
+§ 13a Abs. 1, lit. a.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
+§ 13a Abs. 1, lit. b.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
+§ 13a Abs. 1, lit. c.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
+§ 13a Abs. 1, lit. d.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
+§ 13a Abs. 1, lit. e.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
+§ 13a Abs. 1, lit. f.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
+§ 13a Abs. 1, lit. g.
+
+18.01.2022
+
+01.08.2022
+
+eingefügt
+
+GS 2022.015
+
+§ 13a Abs. 1, lit. h.
+
+18.01.2022
+
+01.08.2022
+
+eingefügt
+
+GS 2022.015
+
 § 13a Abs. 1bis
 
 21.09.2021
@@ -3318,6 +3583,26 @@ GS 2021.081
 eingefügt
 
 GS 2020.012
+
+§ 13a Abs. 4
+
+18.01.2022
+
+01.08.2022
+
+eingefügt
+
+GS 2022.015
+
+§ 13a Abs. 5
+
+18.01.2022
+
+01.08.2022
+
+eingefügt
+
+GS 2022.015
 
 § 13b
 
@@ -3559,6 +3844,23 @@ eingefügt
 
 GS 2020.012
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+22
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 19
 
 09.02.2010
@@ -3658,23 +3960,6 @@ GS 2020.087
 aufgehoben
 
 GS 2020.087
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 28
 
@@ -3986,6 +4271,23 @@ geändert
 
 GS 2017.025
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+23
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32d Abs. 1, lit. a.
 
 04.04.2017
@@ -3995,6 +4297,16 @@ GS 2017.025
 eingefügt
 
 GS 2017.025
+
+§ 32d Abs. 1, lit. a.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
 
 § 32d Abs. 1, lit. b.
 
@@ -4006,6 +4318,16 @@ eingefügt
 
 GS 2017.025
 
+§ 32d Abs. 1, lit. b.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
 § 32d Abs. 1, lit. c.
 
 04.04.2017
@@ -4015,6 +4337,16 @@ GS 2017.025
 eingefügt
 
 GS 2017.025
+
+§ 32d Abs. 1, lit. c.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
 
 § 32d Abs. 1, lit. d.
 
@@ -4026,7 +4358,37 @@ eingefügt
 
 GS 2017.025
 
+§ 32d Abs. 1, lit. d.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
 § 32d Abs. 1, lit. e.
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 32d Abs. 1, lit. e.
+
+18.01.2022
+
+01.08.2022
+
+geändert
+
+GS 2022.015
+
+§ 32d Abs. 1, lit. f.
 
 04.04.2017
 
@@ -4038,13 +4400,13 @@ GS 2017.025
 
 § 32d Abs. 1, lit. f.
 
-04.04.2017
+18.01.2022
 
-01.08.2017
+01.08.2022
 
-eingefügt
+geändert
 
-GS 2017.025
+GS 2022.015
 
 § 32d Abs. 2
 
@@ -4085,23 +4447,6 @@ GS 2017.025
 eingefügt
 
 GS 37.1118
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-22
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 32e Abs. 1
 
