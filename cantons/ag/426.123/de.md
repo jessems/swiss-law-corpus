@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "426.123"
 title: "Verordnung über das gestalterische Propädeutikum"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/193699/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1800"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das gestalterische Propädeutikum
-Vom 3. Mai 2017 (Stand 1. Mai 2020)
+Vom 3. Mai 2017 (Stand 1. August 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 2 und 5 des Schulgesetzes vom 17. März 1981 1), § 50 des
@@ -26,8 +26,7 @@ beschliesst:
 § 1
 Ausbildungsziel
 1
-Das gestalterische Propädeutikum bezweckt, Schülerinnen und Schülern des Fachmaturitätslehrgangs Gestaltung den Zugang an Hochschulen für Gestaltung und
-Kunst zu ermöglichen.
+Das gestalterische Propädeutikum bezweckt, Schülerinnen und Schülern des Fachmaturitätslehrgangs Gestaltung und Kunst den Zugang an Hochschulen für Gestaltung und Kunst zu ermöglichen. *
 § 2
 Form und Dauer
 1
@@ -56,7 +55,8 @@ SAR 661.110
 § 4
 Aufnahme
 1
-In das gestalterische Propädeutikum wird aufgenommen, wer über einen Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung verfügt und das zweistufige Aufnahmeverfahren erfolgreich durchlaufen hat.
+In das gestalterische Propädeutikum wird aufgenommen, wer über einen Fachmittelschulausweis im Berufsfeld Gestaltung und Kunst verfügt und das zweistufige
+Aufnahmeverfahren erfolgreich durchlaufen hat. *
 § 5
 Zweistufiges Aufnahmeverfahren
 1
@@ -155,6 +155,10 @@ Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnu
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2017 in Kraft.
+§ 17 * Übergangsbestimmung
+1
+Schülerinnen und Schüler, die den Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung im Schuljahr 2021/22 oder zuvor erworben haben, werden in
+das gestalterische Propädeutikum aufgenommen, wenn sie das zweistufige Aufnahmeverfahren erfolgreich durchlaufen haben.
 
 Aarau, 3. Mai 2017
 
@@ -175,18 +179,33 @@ SAR 422.211
 Änderungstabelle - Nach Beschluss
 Beschluss
 18.03.2020
+27.10.2021
+27.10.2021
+27.10.2021
 
 Inkrafttreten
 01.05.2020
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 § 3 Abs. 1
+§ 1 Abs. 1
+§ 4 Abs. 1
+§ 17
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2020/5-09
+2022/10-04
+2022/10-04
+2022/10-04
 
 5
 
@@ -194,21 +213,36 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1
 § 3 Abs. 1
+§ 4 Abs. 1
+§ 17
 
 6
 
 Beschluss
+27.10.2021
 18.03.2020
+27.10.2021
+27.10.2021
 
 Inkrafttreten
+01.08.2022
 01.05.2020
+01.08.2022
+01.08.2022
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
+2022/10-04
 2020/5-09
+2022/10-04
+2022/10-04
 
 423.123
 Anhang 1 (Stand 1. August 2017)
