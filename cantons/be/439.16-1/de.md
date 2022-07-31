@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207874/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten
 in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)
-vom 22.06.2006 (Stand 01.08.2021)
+vom 22.06.2006 (Stand 01.08.2022)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -94,15 +94,17 @@ e
 
 Als Wohnsitzkanton von Lernenden gilt
 der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im
-Ausland wohnen oder die elternlos im Ausland wohnen: bei mehreren Heimatkantonen gilt das zuletzt erworbene Bürgerrecht, vorbehalten bleibt litera d,
+Ausland wohnen oder die elternlos im Ausland wohnen: bei mehreren
+Heimatkantonen gilt das zuletzt erworbene Bürgerrecht, vorbehalten bleibt
+litera d,
 der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen, vorbehalten bleibt litera d,
 der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen
 und Ausländer, die elternlos sind oder deren Eltern im Ausland wohnen,
 vorbehalten bleibt litera d,
 der Kanton, in dem mündige Lernende mindestens zwei Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die
 Führung eines Familienhaushaltes und das Leisten von Militärdienst,
-in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz
-der Eltern befindet beziehungsweise der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
+in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz der Eltern befindet beziehungsweise der Sitz der zuletzt zuständigen
+Vormundschaftsbehörde.
 
 2 Beiträge
 Art. 5
@@ -223,7 +225,9 @@ durch die Vereinbarungskantone nach Massgabe der Bevölkerungszahl zu tragen. Si
 Art. 9
 Schiedsinstanz
 1
-Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein Schiedsgericht eingesetzt.
+Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung
+ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein
+Schiedsgericht eingesetzt.
 
 5
 
@@ -319,6 +323,21 @@ Mittelschul- und Berufsbildungsamt
 Kasernenstrasse 27
 3000 Bern 22
 Sie ist auch auf Internet verfügbar unter: http://www.edk.ch/dyn/14354.php
+Art. A1-5 *
+1
+Die Änderung vom 30. Oktober 2020 des Anhangs zur BFSV wird nur in Form
+eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+
+439.16-1
+
+8
+
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter: http://www.edk.ch > Themen > Bildungsfinanzierung > Berufsfachschulen
 
 Bern, 22. Juni 2006
 
@@ -327,9 +346,9 @@ der kantonalen Erziehungsdirektoren
 Der Präsident: Hans Ulrich Stöckling
 Der Generalsekretär: Hans Ambühl
 
-439.16-1
+9
 
-8
+439.16-1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -339,6 +358,7 @@ Beschluss
 30.10.2014
 30.10.2015
 25.10.2019
+30.10.2020
 
 Inkrafttreten
 01.08.2007
@@ -347,6 +367,7 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2021
+01.08.2022
 
 Element
 Erlass
@@ -355,11 +376,13 @@ Art. A1-1
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -371,10 +394,11 @@ BAG-Fundstelle
 15-53
 16-008
 21-024
-
-9
+21-086
 
 439.16-1
+
+10
 
 Änderungstabelle - nach Artikel
 Element
@@ -384,6 +408,7 @@ Art. A1-1
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 Beschluss
 22.06.2006
@@ -392,6 +417,7 @@ Beschluss
 30.10.2014
 30.10.2015
 25.10.2019
+30.10.2020
 
 Inkrafttreten
 01.08.2007
@@ -400,11 +426,13 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2021
+01.08.2022
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -416,3 +444,4 @@ BAG-Fundstelle
 15-53
 16-008
 21-024
+21-086
