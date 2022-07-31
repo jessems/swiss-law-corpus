@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/208624/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/231082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über
 die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
-vom 01.07.2015 (Stand 01.08.2021)
+vom 01.07.2015 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Bern, der Staatsrat des Kantons Neuenburg,
 die Regierung des Kantons Jura,
@@ -77,9 +77,9 @@ beschränken.
 3
 
 Die Personen in Ausbildung unterstehen der Schulgesetzgebung des Ausbildungskantons, namentlich was die Versetzung, den Ausschluss und die Ausbildungsgebühren betrifft.
+In Bezug auf Stipendien und andere Studienförderungsmassnahmen unterstehen die Personen in Ausbildung der Gesetzgebung ihres Wohnsitzkantons.
 4
 
-In Bezug auf Stipendien und andere Studienförderungsmassnahmen unterstehen die Personen in Ausbildung der Gesetzgebung ihres Wohnsitzkantons.
 Art. 3
 Gründe
 1
@@ -157,11 +157,11 @@ pro Semester, Modul oder Lektion
 
 4
 
-3
-
 Die im Anhang festgelegten Beiträge werden bis spätestens am 31. Mai für
 das folgende Schuljahr von den betreffenden Departementsvorsteherinnen und
 Departementsvorstehern überarbeitet und angepasst.
+3
+
 Art. 6
 
 Behandlung von Personen in Ausbildung ohne Bewilligung zum
@@ -180,10 +180,10 @@ Vollzugskommission
 1
 Eine aus drei bis sechs Mitgliedern bestehende Kommission überwacht den
 Vollzug dieser Vereinbarung.
-2
-
 Die Kommissionsmitglieder werden zu gleichen Teilen von den zuständigen
 Ämtern und Stellen der Vereinbarungskantone bezeichnet.
+2
+
 3
 
 a
@@ -273,7 +273,6 @@ Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
 Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Projets > Fréquentation d’une école extracantonale > Conventions sur les écolages
-
 Art. A1-2 *
 1
 Die Änderung vom 5. April 2017 des Anhangs zur BEJUNE-Vereinbarung
@@ -318,7 +317,6 @@ Sulgeneckstrasse 70
 8
 
 Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles > Fréquentation d’une école extracantonale > Conventions sur les contributions aux frais d'enseignement
-
 Art. A1-5 *
 1
 Die Änderung vom 12./16./17. Februar 2020 des Anhangs zur BEJUNE-Vereinbarung wird nur in Form eines Verweises veröffentlicht.
@@ -346,7 +344,21 @@ Postfach
 
 Er ist auch auf Internet verfügbar unter: http://www.bkd.be.ch > Mittelschule >
 Ausserkantonaler Schulbesuch > BEJUNE-Vereinbarung
+Art. A1-7 *
+1
+Die Änderung vom 29. August / 20. September / 13. Oktober 2022 des Anhangs zur BEJUNE-Vereinbarung wird nur in Form eines Verweises veröffentlicht.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+Postfach
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter: http://www.bkd.be.ch > E-Services &
+Dienstleistungen > Finanzierung ausserkantonaler Schulbesuch > Ausserkantonaler Schulbesuch Gymnasium und Fachmittelschule > BEJUNE-Vereinbarung
 
+439.15-1
+
+10
 Neuenburg, 6. Juli 2015
 Im Namen des Staatsrates
 Die Präsidentin: Monika Maire-Hefti
@@ -360,9 +372,9 @@ Im Namen des Regierungsrates
 Der Präsident: Hans-Jürg Käser
 Der Staatsschreiber: Christoph Auer
 
-439.15-1
+11
 
-10
+439.15-1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -373,6 +385,7 @@ Beschluss
 17.02.2020
 17.02.2020
 26.04.2021
+13.10.2022
 
 Inkrafttreten
 01.08.2015
@@ -382,6 +395,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2021
+01.08.2022
 
 Element
 Erlass
@@ -391,9 +405,11 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-6
+Art. A1-7
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -409,10 +425,11 @@ BAG-Fundstelle
 20-045
 20-045
 21-051
-
-11
+23-038
 
 439.15-1
+
+12
 
 Änderungstabelle - nach Artikel
 Element
@@ -423,6 +440,7 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-6
+Art. A1-7
 
 Beschluss
 01.07.2015
@@ -432,6 +450,7 @@ Beschluss
 17.02.2020
 17.02.2020
 26.04.2021
+13.10.2022
 
 Inkrafttreten
 01.08.2015
@@ -441,9 +460,11 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2021
+01.08.2022
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -459,3 +480,4 @@ BAG-Fundstelle
 20-045
 20-045
 21-051
+23-038
