@@ -1,532 +1,482 @@
 ---
 jurisdiction: "NE"
 number: "414.212"
-title: "Règlement concernant les formations ES offertes par l'ESNE dans les domaines technique, économie d'entreprise et informatique de gestion"
+title: "Règlement concernant les formations ES dans les domaines technique, économie d’entreprise et informatique de gestion"
 lang: "fr"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/57683/fr"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/221260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10917"
 format: "pdf"
 ---
 
 414.212
-18
-décembre
-2009
+8
+juillet
+2022
 
 Règlement
-concernant les formations ES offertes par l'ESNE dans les
-domaines technique, économie d'entreprise et
-informatique de gestion
+concernant les formations ES dans les domaines
+technique, économie d’entreprise et informatique de
+gestion
 
-Etat au
-er
-1 février 2016
+État au
+1er août 2022
 
-Le Département de l'éducation, de la culture et des sports de la République et
-Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
-vu la loi cantonale sur la formation professionnelle, du 22 février 20052);
-vu le règlement de l'Ecole supérieure du canton de Neuchâtel (ESNE), du
-2 juillet 20083);
-vu l'ordonnance du DFE concernant les conditions minimales de
-reconnaissance des filières de formation et des études postdiplômes des
-écoles supérieures, du 11 mars 20054);
-sur la proposition du service de la formation professionnelle et des lycées,
-arrête:
+La conseillère d’État, cheffe du Département de la formation, de la digitalisation
+et des sports,
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
+20021) ;
+vu l’ordonnance du DEFR concernant les conditions minimales de
+reconnaissance des filières de formation et des études postdiplômes des écoles
+supérieures, du 11 septembre 20172) ;
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20053) ;
+vu le règlement d'application de la loi sur la formation professionnelle, du 16 août
+20064) ;
+vu le décret portant sur les établissements scolaires de la formation
+professionnelle, du 22 février 2005 ;
+vu le règlement général du Centre de formation professionnelle neuchâtelois, du
+22 juin 20225) ;
+sur la proposition du service des formations postobligatoires et de l’orientation,
+arrête :
 
-CHAPITRE PREMIER
-Dispositions générales
+Section 1 : Dispositions générales
 Champ
-d'application
+d’application
 
 Article premier Le présent règlement fixe les modalités d'admission,
 d'évaluation et d'obtention du diplôme ES et des études postdiplômes EPD-ES
-délivrés par les filières supérieures (ES) des domaines technique, d'économie
-d'entreprise et d'informatique de gestion.
+délivrés par les filières supérieures (ES) des domaines technique, économie
+d'entreprise et informatique de gestion.
 
 Organes de
 pilotage
 
-Art. 2 La gestion des filières est assurée par les responsables de filière (ciaprès: la direction) au sens du règlement de l'Ecole supérieure du canton de
-Neuchâtel (ESNE).
+Art. 2 La gestion des formations est assurée par le pôle Technologies et
+Industrie du Centre de formation professionnelle neuchâtelois (CPNE-TI).
 
-CHAPITRE 2
-Admission
+Section 2 : Admission
 Inscription
 
 Art. 3 La demande d'inscription sur formule ad hoc, accompagnée des pièces
-justificatives, doit être adressée à la direction dans les délais fixés par celle-ci.
+justificatives, doit être adressée à la direction du pôle (ci-après : direction) dans
+les délais fixés par celle-ci.
 
-Conditions
-d'admission
-
-Art. 4 1Les conditions d'admission sont définies conformément aux plans
-d'études cadres (ci-après: PEC) approuvés par l'OFFT.
-
-o
-
-FO 2009 N 52
-1)
-RS 412.10
-2)
-RSN 414.10
-3)
-RSN 414.211.5
-4)
-RS 412.101.61
+FO 2022 No 30
+1) RS 412.10
+2) RS 412.101.61
+3) RSN 414.10
+4) RSN 414.110
+5) RSN 412.110.01
 
 1
 
 414.212
-2
+Conditions
+d’admission
 
-La direction statue sur l'inscription des étudiants ne remplissant pas
-complètement les conditions d'admission.
+Art. 4 Les conditions d'admission sont définies selon les plans d'études cadres
+(ci-après : PEC) approuvés par le SEFRI.
+
 Décision
-d'admission
+d’admission
 
-Art. 5 La direction concernée décide de l'admission sur la base des dossiers
-d'inscription. Elle peut soumettre les candidats à des épreuves d'évaluation
-et/ou à une période probatoire de six mois.
+Art. 5 La direction décide de l'admission sur la base des dossiers d'inscription.
+Elle peut soumettre les candidat-e-s à une période probatoire précisée dans un
+référentiel.
 
-Capacité d'accueil
+Capacité d’accueil
 
-Art. 6 La direction décide des mesures adéquates et prend les mesures
-nécessaires si le nombre des candidats est insuffisant ou affine la sélection
-des candidats, si leur nombre dépasse la capacité d'accueil.
+Art. 6 La direction décide des mesures à prendre si le nombre minimum requis
+de candidat-e-s est insuffisant ou effectue une sélection si leur nombre dépasse
+la capacité d’accueil. Les critères de sélection sont définis dans une directive du
+pôle.
 
-CHAPITRE 3
-Organisation scolaire
-Fréquentation des
+Section 3 : Organisation scolaire
+Obligation de
+fréquenter les
 cours
 
-Art. 7 1Les étudiants ont l'obligation de fréquenter tous les cours constitutifs
-des modules prévus au plan de formation.
+Art. 7 1La fréquentation des cours et la participation aux projets ou à toute autre
+activité prévue par le programme d’enseignement sont obligatoires pour toutes
+les personnes en formation.
 2
 
-Les étudiants pouvant justifier de connaissances étendues dans une ou
-plusieurs matières figurant au plan de formation peuvent être mis au bénéfice
-de dispenses accordées par la direction.
+Les personnes en formation pouvant justifier de connaissances étendues dans
+une ou plusieurs branches figurant au programme d’enseignement peuvent être
+mises au bénéfice de dispenses accordées par la direction.
+Les personnes en formation au bénéfice d’une dispense de cours pour une ou
+plusieurs branches ont néanmoins l’obligation de subir les épreuves
+d’évaluation.
 3
 
-Les étudiants au bénéfice d'une dispense de cours pour une ou plusieurs
-matières ont néanmoins l'obligation de subir les épreuves d'évaluation.
-Mesures
+Statut
+
+Art. 8 Les personnes en formation sont soumises au règlement interne du
+Centre de formation professionnelle neuchâtelois (ci-après : CPNE).
+
+Absence,
+exclusion et
+mesures
 disciplinaires
 
-Art. 8 En cas d'absences trop importantes, d'un comportement inadapté au
-déroulement de la formation ou de manque d'assiduité, la direction adresse un
-avertissement aux intéressés. En cas de récidive, elle peut prononcer
-l'exclusion.
-
-CHAPITRE 4
-Organisation de la formation
-Lieu des cours
-
-Art. 9 1En principe, les cours ont lieu dans les établissements de la formation
-professionnelle du canton.
-2
-
-Ils peuvent être dispensés dans d'autres établissements si l'organisation
-scolaire ou les objectifs de formation le nécessitent.
-Forme et durée de
-la formation
-
-Art. 10
+Art. 9
 
 1
 
-La formation conduisant aux diplômes ES se déroule soit:
+Toutes les absences doivent être justifiées par écrit.
 
-a) en emploi;
-b) à plein temps.
 2
 
-Pour chaque filière la durée normale des études est fixée dans le plan de
-formation.
+Les absences de plus de trois jours pour raison médicale doivent être justifiées
+par un certificat médical remis dans le délai d’une semaine à compter du premier
+jour d’absence.
+3
+
+Une ou plusieurs absences injustifiées peuvent entrainer une sanction
+disciplinaire pouvant aller jusqu’à l’exclusion définitive.
+
+Section 4 : Organisation de la formation
+Lieu des cours
+
+Art. 10 Les cours peuvent être dispensés sur différents sites si l'organisation
+scolaire ou les objectifs de formation le nécessitent.
+
+Forme et durée de
+la formation
+
+Art. 11 1La formation conduisant aux diplômes ES se déroule soit à plein temps
+soit en emploi.
+2
+
+Pour chaque filière, la durée normale des études est fixée dans le PEC.
+
 3
 
 La totalité de la filière, travail de diplôme inclus, doit être accomplie dans un
-délai maximum de deux fois la durée normale des études mentionnées à
-l'alinéa précédent.
+délai maximum de deux fois la durée normale des études mentionnées à l'alinéa
+précédent.
 Forme de
-l'enseignement
+l’enseignement
 
-Art. 11
 2
+
+Art. 12
 
 1
 
 L'enseignement est dispensé sur la base d'une structure modulaire.
 
-Le module est une unité d'enseignement menant à une ou plusieurs
-compétences opérationnelles mesurables. Le module est composé d'une ou
-plusieurs matières.
+414.212
 2
 
-414.212
+Le module est une unité d'enseignement menant à une ou plusieurs
+compétences opérationnelles mesurables. Le module est composé d’une ou
+plusieurs branches.
 3
 
 Toutes les méthodes d'enseignement sont possibles dans un module.
 
-Plan de formation
-
-Art. 12 Un plan de formation définit pour chaque filière, respectivement pour
-chaque spécialisation, la durée normale des études, les modules enseignés et
-précise pour chacun d'eux la dotation horaire.
-
 Programme
-d'enseignement
+d’enseignement
 
-Art. 13 1Sur la base du plan de formation, la direction établit un programme
-d'enseignement spécifique à chaque filière, respectivement pour chaque
-spécialisation.
+Art. 13 1Chaque filière dispose d'un programme d’enseignement qui satisfait
+aux exigences du PEC de la formation correspondante et de l’ordonnance du
+DEFR concernant les conditions minimales de reconnaissance des filières de
+formation et des études postdiplômes des écoles supérieures, du 11 septembre
+2017. Ce programme précise le nombre et la nature des modules qui leur sont
+affectés ainsi que les unités d'enseignement.
 2
 
-Le programme d'enseignement définit dans quel ordre les modules doivent
-être suivis ainsi que les objectifs opérationnels, les pré-requis et la forme des
-épreuves de contrôle des objectifs de chaque module.
-3
+Le programme d'enseignement est réexaminé périodiquement et est adapté
+afin de suivre les évolutions de la profession et de la formation. Une fois adapté,
+le programme d'enseignement est applicable immédiatement à toutes les
+personnes en formation.
+Référentiel
 
-Le programme d'enseignement est réexaminé périodiquement et peut être
-adapté afin de suivre les évolutions de la profession et de la formation. Une
-fois adapté, le programme d'enseignement est applicable immédiatement à
-tous les étudiants.
+Art. 14 Chaque module fait l'objet d'un descriptif dans un référentiel. Celui-ci
+précise, notamment, les prérequis, les objectifs du module, les branches, les
+unités d'enseignement et leur contenu, les modalités de réalisation et
+d'évaluation ainsi que les conditions de réussite et de remédiation.
 
-CHAPITRE 5
-Procédures de qualification
+Section 5 : Procédures de qualification
 But
 
-Art. 14 1Le contrôle des objectifs du module (ci-après: COM) a pour but de
-s'assurer que les étudiants ont acquis les compétences opérationnelles
-requises.
-2
+Art. 15 L’évaluation des connaissances et des compétences a pour but de
+s'assurer que les personnes en formation ont acquis les compétences
+opérationnelles requises.
 
-Le COM est constitué d'une ou plusieurs épreuves (ci-après: épreuves de
-COM).
 Organisation
 
-Art. 15 1Les modalités des épreuves de COM figurent dans les programmes
-d'enseignement.
+Art. 16 1Les modalités d'évaluation des modules et des unités d’enseignement,
+notamment la forme, par exemple examen, contrôle continu ou projets, ainsi que
+la pondération pour déterminer la note finale du module à partir des évaluations
+des unités d'enseignement sont précisées dans les référentiels.
 2
 
-Les épreuves de COM peuvent se dérouler en dehors des heures habituelles
-de cours.
-Inscription aux
-épreuves de COM
-
-Art. 16 Les étudiants qui suivent le module sont inscrits d'office aux épreuves
-de COM. Les autres étudiants doivent s'inscrire au moins 10 jours avant la
-date des épreuves de COM.
-
-Evaluation et
-réussite des
-modules
-
-Art. 17 1L'évaluation d'un module s'opère sur la base de l'échelle fédérale des
-notes. Seules les demi-notes sont admises. Une note égale ou supérieure à
-4.0 traduit un résultat suffisant.
-2
-
-Les modalités d'évaluation et de réussite des modules sont décrites dans les
-programmes d'enseignement.
+En principe, les évaluations sont annoncées et planifiées. Des contrôles non
+annoncés peuvent être effectués pour autant que le référentiel le précise.
+Le pôle communique les modalités d’évaluation et de remédiation par voie de
+directive.
 3
 
-Pour les étudiants qui peuvent se prévaloir de formations reconnues et
-certifiées au niveau fédéral, la direction peut accorder une équivalence avec le
-module considéré.
-Admission aux
-épreuves de COM
+Notes
 
-Art. 18 Pour être admis à se présenter aux épreuves de COM, les étudiants
-doivent avoir suivi la totalité des cours prévus dans le programme
-d'enseignement. Cependant, pour des raisons valables (entre autres: maladie,
-accident, obligation militaire ou, pour les étudiants en emploi, obligations
+Art. 17
+
+1
+
+Les évaluations sont sanctionnées par des notes.
+
+2
+
+L'échelle de notes utilise des notes de 1 à 6. La meilleure note est 6, la plus
+mauvaise est 1. Les notes inférieures à 4 sanctionnent des compétences
+démontrées insuffisantes.
+3
+
+Pour toute absence à une évaluation annoncée, la note de 1.0 est attribuée.
+Cette note est remplacée par la note de l’épreuve de rattrapage le cas échéant.
+4
+
+Toutes les moyennes sont calculées au centième de point et arrondies au
+dixième supérieur à partir de cinq centièmes.
+Épreuve
+d’évaluation
+
+Art. 18 1Les modules sont acquis lorsque les conditions de réussite fixées dans
+le référentiel sont remplies.
+2
+
+Un module réussi ne peut pas être répété.
 
 3
 
 414.212
-professionnelles) un maximum de 20% d'absences aux cours prévus dans le
-module peut être toléré par la direction.
-Expertise de
-module
+3
 
-Art. 19 1Pour chaque module, la direction désigne un ou des experts,
-membres du corps enseignant, ou externes à la filière.
+Un relevé des résultats obtenus est mis à disposition des personnes en
+formation à la fin de chaque année scolaire.
+4
+
+Pour les personnes en formation qui peuvent se prévaloir de formations
+reconnues et certifiées au niveau fédéral, la direction peut accorder une
+équivalence avec le module considéré.
+Répétition et
+rattrapage
+
+Art. 19 1Les personnes en formation qui n'ont pas acquis un module doivent
+se représenter à toutes les évaluations du module.
 2
 
-Les experts sont responsables de la préparation et de la correction des
-épreuves de COM.
+Un module non acquis peut être répété une seule fois pour autant que la durée
+totale des études s'inscrive dans la limite maximale définie à l'article 10 du
+présent règlement.
+En cas d’absence à une évaluation pour juste motif, il incombe à la personne
+en formation de se renseigner auprès de la direction afin de connaître les
+modalités pour passer l’évaluation. Dans ce cas, la note de 1.0 est supprimée.
+La nouvelle évaluation peut avoir lieu en dehors du cadre horaire ordinaire.
+3
+
+4
+
+Si un module qui doit être répété ne peut être organisé à nouveau pendant
+l’année scolaire considérée, la direction organise au moins une évaluation du
+module. Dans ce cas, une participation financière couvrant les frais
+supplémentaires à charge du pôle peut être perçue auprès de la personne en
+formation.
+Sanction
+
+Art. 20 Toute fraude, tentative de fraude, tricherie ou plagiat à une évaluation,
+entraine la note de 1.0 à l’épreuve.
+
+Échec définitif
+
+Art. 21 Le deuxième échec à l’évaluation d'un module entraine l'échec définitif
+et l'exclusion de la formation.
+
+Travail de diplôme
+
+Art. 22 Le travail de diplôme doit prouver que les personnes en formation sont
+capables d’appliquer les compétences acquises durant l’ensemble de la
+formation.
+
+Admission
+
+Art. 23 1Pour être admises à la session du travail de diplôme, les personnes
+en formation doivent avoir accompli la totalité de la formation et pouvoir se
+prévaloir de l'acquisition de tous les modules compris dans le programme
+d’enseignement, à l'exception des modules de langues.
+L’obtention d’un certificat officiel attestant un niveau reconnu, par le cadre
+commun de référence pour les langues et délivré par un prestataire admis par
+le pôle, peut être remis dans la limite du temps fixé à l’article 10.
+2
+
+Modalités
+
+Art. 24 1Le sujet du travail de diplôme est déterminé en accord avec la direction
+qui le valide en apposant sa signature sur le cahier des charges.
+2
+
+Le cahier des charges précise entre autres le travail à réaliser, la durée
+accordée pour effectuer le travail de diplôme, la forme, la structure du contenu,
+les modalités de suivi et d'évaluation ainsi que la date de restitution du travail.
+3
+
+La direction désigne une directrice ou un directeur de travail qui supervise le
+travail de diplôme ; une fois le travail déposé, elle ou il organise sa soutenance.
+4
+
+Les personnes en formation ne peuvent revendiquer aucun droit personnel (de
+propriété, d'auteur, etc.) sur leur travail de diplôme; celui-ci reste propriété du
+
+4
+
+414.212
+pôle ou, le cas échéant, de l'entreprise qui a proposé le sujet du travail de
+diplôme. Les personnes en formation, le pôle et l'entreprise respecteront la
+confidentialité du travail de diplôme, de son contenu et des savoir et savoir-faire
+spécifiques y relatifs.
+Expertise
+
+Art. 25 1En plus de la directrice ou du directeur de travail, la direction désigne
+un-e expert-e de la pratique professionnelle, qui évaluent le travail de diplôme.
+2
+
+Elles ou ils assurent la correction des rapports écrits et assistent aux
+soutenances de diplôme.
 3
 
 La direction valide les résultats.
 
-Répétition de
-module
-
-Art. 20 1Les étudiants qui n'ont pas acquis un module doivent se représenter
-à toutes les épreuves de COM constitutives du module.
-2
-
-Un module non acquis peut être répété une seule fois pour autant que la
-durée totale des études s'inscrive dans la limite maximale définie à l'article 10
-du présent règlement.
-3
-
-Le deuxième échec d'un module entraîne l'échec définitif et l'exclusion de la
-formation.
-4
-
-La direction n'est pas tenue d'organiser des épreuves de COM spécifiques
-pour ces étudiants. Si elle les organise, une taxe est perçue.
-Exclusion d'une
-épreuve de COM
-
-Art. 21 Les étudiants qui utilisent des moyens non autorisés lors d'une
-épreuve ou qui en perturbent le bon déroulement sont exclus de l'épreuve de
-COM sur décision de la direction. Dans ce cas, le module est considéré
-comme non acquis.
-
-Absence à une
-épreuve de COM
-
-Art. 22 Les étudiants empêchés de se présenter à une épreuve de COM
-doivent fournir un justificatif à la direction. Dans ce cas, le COM n'est pas
-considéré comme échec et ils peuvent se présenter selon les conditions fixées
-par l'article 18 du présent règlement.
-
-Relevé
-d'acquisition de
-modules
-
-Art. 23 La direction délivre périodiquement un relevé d'acquisition des
-modules.
-
-But du travail de
-diplôme
-
-Art. 24 Le travail de diplôme doit prouver que les étudiants sont capables
-d'appliquer les compétences acquises durant l'ensemble de la formation.
-
-Admission
-
-Art. 25 Pour être admis à la session du travail de diplôme, les étudiants
-doivent avoir accompli la totalité de la formation et pouvoir se prévaloir de
-l'acquisition de tous les modules compris dans le plan de formation, à
-l'exception des modules de langues pour lesquels l'obtention d'un certificat
-officiel peut intervenir ultérieurement. Le cas échéant, le titre ne sera délivré
-qu'une fois tous les modules acquis.
-
-Inscription
-
-Art. 26
-
-1
-
-Les étudiants réguliers sont inscrits d'office au travail de diplôme.
-
-2
-
-Les autres étudiants doivent adresser leur demande à la direction qui
-statuera.
-Modalités
-
-4
-
-Art. 27
-
-1
-
-Le sujet est déterminé en accord avec la direction.
-
-414.212
-2
-
-La direction désigne un directeur de travail (ci-après: expert interne).
-
-3
-
-Les directives relatives à la réalisation du travail de diplôme sont
-communiquées aux étudiants avec la confirmation de leur inscription. Elles
-précisent entre autres la durée accordée pour effectuer le travail de diplôme, la
-forme, la structure du contenu, les modalités de suivi et d'évaluation ainsi que
-la date de restitution du travail.
-4
-
-La rédaction du rapport du travail de diplôme se déroule en dehors des
-dotations horaires réservées à la formation.
-5
-
-Une fois le travail déposé, la direction organise la défense du travail de
-diplôme par l'étudiante ou l'étudiant devant le jury d'examen.
-6
-
-Les étudiants ne peuvent revendiquer aucun droit personnel (de propriété,
-d'auteur, etc.) sur leur travail de diplôme; celui-ci reste propriété de l'école ou,
-le cas échéant, de l'entreprise qui a proposé le sujet du travail de diplôme. Les
-diplômants, l'école et l'entreprise respecteront la confidentialité du travail de
-diplôme, de son contenu et des savoir et savoir-faire spécifiques y relatifs.
-Expertise
-
-Art. 28 1En plus du directeur de travail, la direction peut désigner un ou des
-experts internes, membres du corps enseignant et un ou des experts externes
-à la filière.
-2
-
-Les experts sont responsables de l'évaluation des travaux de diplôme. Ils
-assurent la correction des rapports écrits et assistent aux défenses de
-diplôme.
-3
-
-Les experts constituent le jury d'examen qui, sous la présidence de la
-direction, valide les résultats.
 Conditions de
 réussite
 
-Art. 29 1L'évaluation du travail de diplôme s'opère sur la base de l'échelle
-fédérale des notes. Seules les demi-notes sont admises.
+Art. 26 1L'échelle de notes utilise des notes de 1 à 6. La meilleure note est 6,
+la plus mauvaise est 1. Les notes inférieures à 4 sanctionnent des compétences
+démontrées insuffisantes. Seules les demi-notes sont admises.
 2
 
-Le travail de diplôme est réussi si la note finale est de 4.0 au moins.
+La note du travail du diplôme est arrondie au dixième, en tenant compte du
+centième le plus proche.
+Remédiation
 
-3
-
-Un travail non rendu à la date fixée est considéré comme échec.
+Art. 27 Le travail de diplôme peut faire l’objet d’une remédiation aux conditions
+fixées par une directive du pôle.
 
 Répétition du
 travail de diplôme
 
-Art. 30 1Les étudiants qui n'ont pas obtenu une note suffisante peuvent
-effectuer un nouveau travail de diplôme selon des modalités fixées par la
-direction.
+Art. 28 1Les personnes en formation qui n'ont pas obtenu une note finale
+suffisante peuvent effectuer un nouveau travail de diplôme, selon des modalités
+fixées par la direction.
 2
 
-Le travail de diplôme ne peut être répété qu'une seule fois.
-
+Le travail de diplôme non acquis peut être répété une seule fois pour autant
+que la durée totale des études s'inscrive dans la limite maximale définie à l'article
+10 du présent règlement.
 3
 
-Une participation financière est demandée aux étudiants pour la couverture
-des frais additionnels.
+Une participation financière peut être demandée aux personnes en formation,
+pour la couverture des frais additionnels.
 Empêchement
 
-Art. 31 1Les étudiants empêchés d'effectuer et de présenter leur travail dans
-les délais donnés ou de se présenter à leur défense doivent fournir un
-justificatif.
+Art. 29 1Les personnes en formation empêchées d'effectuer et de présenter
+leur travail dans les délais donnés ou de se présenter à leur défense doivent
+fournir un justificatif.
 2
 
 Dans ce cas, la direction examine et détermine les modalités accordées aux
-étudiants pour terminer leur travail de diplôme, le cas échéant fixe une
-nouvelle date pour la défense.
+personnes en formation pour terminer leur travail de diplôme, le cas échéant fixe
+une nouvelle date pour la défense.
 3
 
-La direction peut exiger des étudiants de recommencer leur travail de diplôme
-sur un autre sujet.
+La direction peut exiger des personnes en formation de recommencer leur
+travail de diplôme sur un autre sujet.
 4
 
-Une participation financière peut être demandée aux étudiants pour la
-couverture des frais additionnels.
+Une participation financière peut être demandée aux personnes en formation
+pour la couverture des frais additionnels.
+Fraude et plagiat
+
+Art. 30 1En cas de manquements tels que fraude, tentative de fraude ou plagiat
+dans le travail de diplôme, la direction peut prononcer l’une des mesures
+suivantes :
+a) l’exclusion de la session ;
+b) le refus de l’octroi du titre visé, en cas de manquements répétés.
+Les personnes en formation exclues de la session selon l’alinéa 1, lettre a,
+peuvent se représenter en déposant un nouveau sujet de travail de diplôme
+2
+
 5
 
 414.212
-Exclusion de la
-session
+dans le cadre fixé à l’article 30 du présent règlement, l’exclusion de la session
+valant échec.
 
-Art. 32 1Les étudiants doivent attester par écrit qu'ils sont les auteurs de leur
-travail de diplôme et que celui-ci relève bien d'une prestation personnelle. S'il
-devait apparaître que leurs déclarations sont fausses, le travail de diplôme
-n'est pas évalué et l'exclusion est prononcée par la direction.
-2
-
-Les étudiants exclus peuvent se représenter en déposant un nouveau sujet de
-travail de diplôme selon les dispositions fixées à l'article 30 du présent
-règlement, l'exclusion de la session valant échec.
-
-CHAPITRE 6
-Titres obtenus
+Section 6 : Titres obtenus
 Diplôme
 
-Art. 33 Les étudiants qui ont rempli toutes les conditions de réussite reçoivent
-un diplôme qui les autorise à porter le titre officiel selon la législation suisse.
+Art. 31 Les personnes en formation qui ont rempli toutes les conditions de
+réussite reçoivent un diplôme qui les autorise à porter le titre officiel selon la
+législation suisse.
 
 Spécialisation
 
-Art. 34 Le titre est complété de la mention de la spécialisation.
+Art. 32 Le titre est complété de la mention de la spécialisation.
 
-CHAPITRE 7
-Dispositions financières
+Section 7 : Dispositions financières
 Frais
 
-Art. 35 Les frais suivants sont à la charge des étudiants durant toute la durée
-des études:
-a) écolage;
-b) matériel d'enseignement et polycopiés;
-c) logement et nourriture;
-d) frais de déplacement et autres frais.
+Art. 33 Les frais suivants sont facturés, semestriellement, aux personnes en
+formation, durant toute la durée des études :
+a) écolage ;
+b) taxe forfaitaire.
 
-CHAPITRE 8
-Dispositions finales
+Section 8 : Dispositions finales
 Recours
 
-Art. 365) 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours dans les trente jours, en deux exemplaires, auprès du
-Département de l'éducation et de la famille.
+Art. 34 1Les décisions prises en application du présent règlement peuvent faire
+l'objet d'un recours dans les trente jours, en deux exemplaires, auprès du
+Département de la formation, de la digitalisation et des sports.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19796), s'applique pour le surplus.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796),
+s'applique pour le surplus.
 Abrogation
 
-Art. 37 Le présent règlement abroge les dispositions suivantes:
-– le règlement concernant les filières de formation dispensées par les écoles
-supérieures, du 11 juillet 20027);
-– les directives d'application du règlement concernant les filières de formation
-dispensées par les écoles supérieures, du 16 juin 2003;
+Art. 35 Le présent règlement abroge le règlement concernant les formations
+ES offertes par l'ESNE dans les domaines technique, économie d'entreprise et
+informatique de gestion, du 18 décembre 20097).
 
-5)
+Disposition
+transitoire
+
+Art. 36 À titre transitoire et en dérogation aux articles 16, alinéa 4 et 29, alinéa
+3, les personnes qui ont débuté leur formation avant août 2021 verront leur
+moyenne d’évaluation ou de travail de diplôme arrondie, selon le règlement en
+vigueur au moment de leur entrée en formation, si cela leur est plus favorable.
+
+Entrée en vigueur
+
+Art. 37
+
+1
+
+Le présent règlement entre en vigueur le 1er août 2022.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
 6)
 7)
 
 6
 
-er
-
-Teneur selon A du 25 janvier 2016 (FO 2016 N° 5) avec effet au 1 février 2016
 RSN 152.130
-FO 2002 N° 52
-
-414.212
-– l'arrêté de modification des directives d'application du règlement concernant
-les filières de formation dispensées par les écoles supérieures, du 30 mars
-2006;
-– le règlement et les directives d'application de la formation à plein temps de
-technicien-ne ET dispensées par le secteur supérieur de l'ET (règlement
-CEP du 25 septembre 2002 et directives CEP du 12 juin 2003);
-– le règlement organique de l'Ecole supérieure neuchâteloise d'informatique
-de gestion, du 13 décembre 19958);
-– le règlement organique de l'Ecole supérieure d'économie, du 11 janvier
-19999);
-– le règlement concernant la formation de technicien-ne dipl. ES, filière
-microtechnique, du 10 juillet 200810).
-Entrée en vigueur
-
-Art. 38 1Le présent règlement entre en vigueur au début de la rentrée scolaire
-2009-2010 pour tous les étudiants.
-2
-
-Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
-législation neuchâteloise
-
-8)
-
-FO 1995 N° 97
-FO 1999 N° 4
-10)
-FO 2008 N° 35
-9)
-
-7
+FO 2009 N° 52
