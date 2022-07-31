@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20211206/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20211206-it-xml-1.xml"
+version: "2022-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20220801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli elenchi degli stupefacenti, delle sostanze psicotrope
 
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
 
-del 30 maggio 2011 (Stato 6 dicembre 2021) (Stato 6 dicembre 2021)
+del 30 maggio 2011 (Stato 1° agosto 2022) (Stato 1° agosto 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -64,9 +64,7 @@ Sono considerati precursori e coadiuvanti chimici secondo l’articolo 2*a* LStu
 
 La paglia di papavero (capsule, teste e steli di papavero) che non è destinata alla fabbricazione di stupefacenti può essere importata o esportata unicamente con l’autorizzazione dell’Istituto. La sua commercializzazione in Svizzera non richiede un’autorizzazione.
 
-###### Art. 4 Semi di canapa
-
-I semi di canapa secondo l’allegato 4 dell’ordinanza del 7 dicembre 1998[^3] sul catalogo delle varietà e il catalogo comune delle varietà dell’Unione europea[^4] sono esclusi dalle disposizioni relative alle sostanze controllate.
+###### Art. 4[^3]
 
 ###### Art. 5 Precursori
 
@@ -160,13 +158,20 @@ Allegato 1
 | **butobarbitale** | 7611746239000 | b |
 | **butylone**vedere sotto 2-metilamino-1-(3,4-metilenediossifenil)butan-1-one | 7611746990994 | d |
 | **camazepam** | 7611746172000 | b |
-| **canapa <br>**piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno a 1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno a 1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno a 1,0 % | 7611746999522 | d |
-| **canapa, estratto**vedere sotto canapa | 7611746999515 | d |
-| **canapa, olio**vedere sotto canapa | 7611746999485 | d |
-| **canapa, resina** (hashish) | 7611746999508 | d |
-| **canapa, semi<br>**per piante di canapa con una concentrazione media di THC totale pari almeno a 1,0 % | 7611746999522 | d |
-| **canapa, talee<br>**per piante di canapa con una concentrazione media di THC totale pari almeno a 1,0 % | 7611746999522 | d |
-| **canapa, tintura**vedere sotto canapa | 7611746999492 | d |
+| **Canapa <br>**Piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alla canapa per scopi medici) | 7611746999522 | d |
+| **Canapa per scopi medici<br>**Piante di canapa o parti delle stesse per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa, estratto per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946335 | a |
+| **Canapa, estratto<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’estratto di canapa per scopi medici) | 7611746999515 | d |
+| **Canapa, olio****per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946342 | a |
+| **Canapa, olio<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’olio di canapa per scopi medici) | 7611746999485 | d |
+| **Canapa, resina (hashish)<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla resina di canapa per scopi medici) | 7611746999508 | d |
+| **Canapa, resina (hashish)****per scopi medici<br>**vedere sotto Canapa per scopi medici | 7611746946434 | a |
+| **Canapa, semi****destinati alla coltivazione <br>per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa, Semi<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Canapa, talee****destinate alla coltivazione per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Semi di canapa<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Canapa, tintura per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946298 | a |
+| **Canapa, tintura<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla tintura di canapa per scopi medici) | 7611746999492 | d |
 | **cannabis**vedere sotto canapa |  | d |
 | **carfentanil** | 7611746958161 | a |
 | **catha edulis, foglie**(foglie della pianta di kath) | 7611746999270 | d |
@@ -196,7 +201,7 @@ Allegato 1
 | **cocaina, tinture** | 7611746999454 | a |
 | **cocaina** | 7611746021001 | a |
 | **codeina***(fatte salve le disposizioni applicabili ai prep**a**rati contenenti codeina)* | 7611746022008 | a |
-| I preparati contenenti **codeina** sono esclusi parzialmente dalle misure di controllo quando contengono una o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di codeina, calcolata come base, non supera i 100 mg per unità di somministrazione o la concentrazione non è superiore al 2,5 % nelle forme non divise. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018[^5] sui medicamenti). |  | c |
+| I preparati contenenti **codeina** sono esclusi parzialmente dalle misure di controllo quando contengono una o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di codeina, calcolata come base, non supera i 100 mg per unità di somministrazione o la concentrazione non è superiore al 2,5 % nelle forme non divise. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018[^4] sui medicamenti). |  | c |
 | **codeina-N-ossido** | 7611746023005 | a |
 | **codossima** | 7611746024002 | a |
 | **conocybe**vedere sotto funghi allucinogeni | 7611746370000 | d |
@@ -269,7 +274,8 @@ Allegato 1
 | **DOC****,**1-(4-cloro-2,5-dimetossifenil)propan-2-amina, 2,5-dimetossi-4-cloranfetamina, 4-cloro-2,5-DMA | 7611746943228 | d |
 | **DOET**vedere sotto 2,5-dimetossi-4-etilanfetamina | 7611746138006 | d |
 | **DOM**(STP)**<br>**vedere sotto 2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
-| **dronabinolo**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo | 7611746155010 | d |
+| **Dronabinolo per scopi medici<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo per scopi medici | 7611746946380 | a |
+| **Dronabinolo <br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo (fatte salve le disposizioni applicabili al dronabinolo per scopi medici) | 7611746155010 | d |
 | **drotebanolo** | 7611746040002 | a |
 | **ecgonina e suoi esteri e derivati trasformabili in ecgonina e cocaina** | 7611746041009 | a |
 | **efedrone**vedere sotto metcatinone | 7611746331001 | d |
@@ -543,13 +549,15 @@ Allegato 1
 | **tebacone** | 7611746113003 | a |
 | **tebaina** | 7611746114000 | a |
 | **temazepam** | 7611746220008 | b |
-| **tenanfetamina**vedere sotto 3,4-metilendiossianfetamina | 7611746459002 | d |
 | **tenociclidina**(TCP) | 7611746154006 | d |
 | **tetrabamato** | 7611746998358 | b |
-| **(-)-trans-delta-9-tetraidrocannabinolo <br>**(dronabinolo, [-]trans-Δ<sup>9</sup>-THC) | 7611746155010 | d |
-| **tetraidrocannabinolo** (THC) tutti gli isomeri e loro varianti stereochimiche salvo (-)trans-Δ<sup>9</sup>-THC | 7611746155003 | d |
+| **(-)-trans-delta-9-tetraidrocannabinolo per scopi <br>medici**(dronabinolo, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
+| **(-)-trans-delta-9-tetraidrocannabinolo** (dronabinolo, <br>[-]-trans-Δ<sup>9</sup>-THC) (fatte salve le disposizioni applicabili al (-)-trans-delta-9-tetraidrocannabinolo per scopi medici) | 7611746155010 | d |
+| **Tetraidrocannabinolo (THC) per scopi medici<br>**tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC | 7611746946427 | a |
+| **Tetraidrocannabinolo (THC)**<br>tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC (fatte salve le disposizioni applicabili al tetraidrocannabinolo (THC) per scopi medici) | 7611746155003 | d |
 | **Tetraidrofuranilfentanil****,** N-(1-fenetilpiperidin-4-il)-N-fenil-tetraidrofurano-2-carbossammide | 7611746941217 | d |
 | **tetrazepam** | 7611746221005 | b |
+| **tenanfetamina**vedere sotto 3,4-metilendiossianfetamina | 7611746459002 | d |
 | **TFMPP**vedere sotto trifluorometilfenilpiperazina | 7611746991014 | d |
 | **1-[1-(2-tienil)-cicloesil]-piperidina <br>**vedere sotto tenociclidina | 7611746154006 | d |
 | **tilidina**[(±)-isomero; trans] | 7611746116004 | a |
@@ -604,6 +612,13 @@ Allegato 2
 | **betaprodina** | 7611746015000 | a |
 | **bezitramide** | 7611746016007 | a |
 | **buprenorfina** | 7611746017004 | a |
+| **Canapa per scopi medici<br>**Piante di canapa o parti delle stesse per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati per scopi medici <br>e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % <br>o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa, estratto per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946335 | a |
+| **Canapa, olio****per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946342 | a |
+| **Canapa, resina (hashish)****per scopi medici<br>**vedere sotto Canapa per scopi medici | 7611746946434 | a |
+| **Canapa, semi****destinati alla coltivazione <br>per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa, talee****destinate alla coltivazione per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa, tintura per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946298 | a |
 | **carfentanil** | 7611746958161 | a |
 | **cetobemidone** | 7611746058007 | a |
 | **clonitazene** | 7611746019008 | a |
@@ -626,13 +641,14 @@ Allegato 2
 | **diidrocodeinone** vedere sotto idrocodone | 7611746051008 | a |
 | **diidroetorfina** | 7611746260004 | a |
 | **diidromorfina** | 7611746033004 | a |
+| **6-dimetilamino-4,4-difenil-3-eptanone <br>**vedere sotto metadone | 7611746064008 | a |
 | **diidromorfinone** vedere sotto idromorfone | 7611746053002 | a |
 | **dimefeptanolo** | 7611746035008 | a |
 | **dimenoxadolo** | 7611746034001 | a |
-| **6-dimetilamino-4,4-difenil-3-eptanone <br>**vedere sotto metadone | 7611746064008 | a |
 | **dimetiltiambutene** | 7611746030003 | a |
 | **diossafetilbutirrato** | 7611746037002 | a |
 | **dipipanone** | 7611746039006 | a |
+| **Dronabinolo per scopi medici<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo per scopi medici | 7611746946380 | a |
 | **drotebanolo** | 7611746040002 | a |
 | **ecgonina e suoi esteri e derivati trasformabili in ecgonina e cocaina** | 7611746041009 | a |
 | **etilmetiltiambutene** | 7611746042006 | a |
@@ -741,6 +757,8 @@ Allegato 2
 | **tapentadolo** | 7611746990888 | a |
 | **tebacone** | 7611746113003 | a |
 | **tebaina** | 7611746114000 | a |
+| **(-)-trans-delta-9-tetraidrocannabinolo per scopi <br>medici**(dronabinolo, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
+| **Tetraidrocannabinolo (THC) per scopi medici**<br>tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC | 7611746946427 | a |
 | **tilidina**[(±)-isomero; trans] | 7611746116004 | a |
 | **tiofentanile** | 7611746115007 | a |
 | **trimeperidina** | 7611746117001 | a |
@@ -884,13 +902,13 @@ Allegato 5
 | **1-butil-3-(1-naftoil)indolo**vedere sotto JWH-073 | 7611746990901 | d |
 | **butirfentanile,** butanoil fentanile, N-fenil-N-(1-(2-feniletil)-4-piperidinil)-butanammide | 7611746958673 | d |
 | **butylone**vedere sotto 2-metilamino-1-(3,4-metilenediossifenil)butan-1-one | 7611746990994 | d |
-| **canapa <br>**piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno a 1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno a 1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno a 1,0 %. | 7611746999522 | d |
-| **canapa, estratto**vedere sotto canapa | 7611746999515 | d |
-| **canapa, olio**vedere sotto canapa | 7611746999485 | d |
-| **canapa, resina** (hashish) | 7611746999508 | d |
-| **canapa, semi<br>**per piante di canapa con una concentrazione media di THC totale pari almeno a 1,0% | 7611746999522 | d |
-| **canapa, talee<br>**per piante di canapa con una concentrazione media di THC totale pari almeno a 1,0 % | 7611746999522 | d |
-| **canapa, tintura**vedere sotto canapa | 7611746999492 | d |
+| **Canapa <br>**Piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alla canapa per scopi medici) | 7611746999522 | d |
+| **Canapa, estratto<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’estratto di canapa per scopi medici) | 7611746999515 | d |
+| **Canapa, olio<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’olio di canapa per scopi medici) | 7611746999485 | d |
+| **Canapa, resina (hashish)<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla resina di canapa per scopi medici) | 7611746999508 | d |
+| **Canapa, semi<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Canapa, talee<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alle talee di canapa destinate alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Canapa, tintura<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla tintura di canapa per scopi medici) | 7611746999492 | d |
 | **cannabis**vedere sotto canapa | 7611746999522 | d |
 | **catha edulis, foglie**(foglie della pianta di kath) | 7611746999270 | d |
 | **catinone** | 7611746134008 | d |
@@ -951,7 +969,7 @@ Allegato 5
 | **DOB** vedere sotto 4-brom-2,5-dimetossianfetamina | 7611746137009 | d |
 | **DOET**vedere sotto 2,5-dimetossi-4-etilanfetamina | 7611746138006 | d |
 | **DOM**(STP)vedere sotto <br>2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
-| **dronabinolo**vedere sotto <br>(-)-trans-delta-9-tetraidrocannabinolo | 7611746155010 | d |
+| **Dronabinolo <br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo (fatte salve le disposizioni applicabili al dronabinolo per scopi medici) | 7611746155010 | d |
 | **efedrone**vedere sotto metcatinone | 7611746331001 | d |
 | **eroina**(diacetilmorfina/dimorfina) | 7611746050001 | d |
 | **1-esil-3-(1-naftoil)indolo**vedere sotto JWH-019 | 7611746990918 | d |
@@ -978,7 +996,6 @@ Allegato 5
 | **funghi allucinogeni dei generi conocybe, panaeolus, psilocybe e stropharia** | 7611746370000 | d |
 | **Furanilfentanil****,**N-fenil-N-[1-(2-feniletil)piperidina-4-il]furano-2-carbossammide | 7611746941187 | d |
 | **etriptamina** | 7611746227007 | d |
-| **hashish**vedere sotto canapa, resina | 7611746999508 | d |
 | **ibogaina** | 7611746235002 | d |
 | **1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo[b,d]pirano**vedere sotto dimetileptiltetraidrocannabinolo | 7611746141006 | d |
 | **1-idrossi-3-n-esil-7,8,9,10-tetraidro-6,6,9-trimetil-6H-benzo[b,d]pirano**vedere sotto paraesile | 7611746149002 | d |
@@ -1062,8 +1079,8 @@ Allegato 5
 | **TCP**vedere sotto tenociclidina | 7611746154006 | d |
 | **tenanfetamina**vedere sotto 3,4-metilendiossianfetamina | 7611746459002 | d |
 | **tenociclidina**(TCP) | 7611746154006 | d |
-| **(-)-trans-delta-9-tetraidrocannabinolo <br>**(dronabinolo, [-]trans-Δ<sup>9</sup>-THC) | 7611746155010 | d |
-| **tetraidrocannabinolo** (THC) tutti gli isomeri e loro varianti stereochimiche salvo (-)trans-Δ<sup>9</sup>-THC | 7611746155003 | d |
+| **(-)-trans-delta-9-tetraidrocannabinolo** (dronabinolo, <br>[-]-trans-Δ<sup>9</sup>-THC) (fatte salve le disposizioni applicabili al (-)-trans-delta-9-tetraidrocannabinolo per scopi medici) | 7611746155010 | d |
+| **Tetraidrocannabinolo (THC)**<br>tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC (fatte salve le disposizioni applicabili al tetraidrocannabinolo (THC) per scopi medici) | 7611746155003 | d |
 | **Tetraidrofuranilfentanil****,** N-(1-fenetilpiperidin-4-il)-N-fenil-tetraidrofurano-2-carbossammide | 7611746941217 | d |
 | **TFMPP**vedere sotto trifluorometilfenilpiperazina | 7611746991014 | d |
 | **1-[1-(2-tienil)-cicloesil]-piperidina**vedere sotto tenociclidina | 7611746154006 | d |
@@ -1088,7 +1105,7 @@ Allegato 6
 
 | Numero | Designazione |
 |---|---|
-| 1 | Catinoni Qualsiasi sostanza (tranne bupropione, catinone, amfepramone, pirovalerone o le sostanze controllate degli elenchi a, b, d, f nonché g) la cui struttura deriva dal 2-amino-1-fenil-1-propanone con una o più delle seguenti modifiche:– per sostituzione, di qualsiasi portata, nell’anello fenilico con gruppi alchilici, alcossi, alchilenediossi, aloalchili o alogenuri, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nell’anello fenilico, da uno o più sostituenti univalenti di altro tipo;– per sostituzione sulla posizione 3 con un sostituente alchilico;– per sostituzione sull’atomo di azoto con gruppi alchilici o dialchilici oppure per inclusione dell’atomo di azoto in una struttura ciclica. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i catinoni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del <br>25 maggio 2011[^6] sul controllo degli stupefacenti. Queste aziende non <br>necessitano di un’autorizzazione di importazione o di esportazione per <br>quantitativi fino a 100 g. |
+| 1 | Catinoni Qualsiasi sostanza (tranne bupropione, catinone, amfepramone, pirovalerone o le sostanze controllate degli elenchi a, b, d, f nonché g) la cui struttura deriva dal 2-amino-1-fenil-1-propanone con una o più delle seguenti modifiche:– per sostituzione, di qualsiasi portata, nell’anello fenilico con gruppi alchilici, alcossi, alchilenediossi, aloalchili o alogenuri, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nell’anello fenilico, da uno o più sostituenti univalenti di altro tipo;– per sostituzione sulla posizione 3 con un sostituente alchilico;– per sostituzione sull’atomo di azoto con gruppi alchilici o dialchilici oppure per inclusione dell’atomo di azoto in una struttura ciclica. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i catinoni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del <br>25 maggio 2011[^5] sul controllo degli stupefacenti. Queste aziende non <br>necessitano di un’autorizzazione di importazione o di esportazione per <br>quantitativi fino a 100 g. |
 | 2 | Naftilpirovaleroni Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) la cui struttura deriva dal 2-aminopropan-1-one per sostituzione sulla posizione 1 con qualsiasi sistema ad anello monociclico o policiclico coniugato (che non sia un sistema ad anello fenilico o alchilenediossifenilico), indipendentemente dal fatto che il composto sia ulteriormente modificato in uno dei seguenti modi:– per sostituzione, di qualsiasi portata, nel sistema ad anello con gruppi alchilici, alcossi, aloalchili o alogenuri, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nel sistema ad anello, da uno o più sostituenti univalenti di altro tipo;– per sostituzione sulla posizione 3 con un sostituente alchilico;– per sostituzione sull’atomo di azoto del gruppo 2-amino con gruppi alchilici o dialchilici oppure per inclusione dell’atomo di azoto del gruppo 2-amino in una struttura ciclica. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftilpirovaleroni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
 | 3 | … |
 | 4 | Naftoilpirroli Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) la cui struttura deriva dal 3-(1-naftoil)pirrolo per sostituzione sull’atomo di azoto dell’anello pirrolico con gruppi alchilici, alchenilici, cicloalchilmetilici, cicloalchiletilici o 2-(4-morfolinil)etilici, indipendentemente da ulteriori sostituzioni, di qualsiasi portata, sull’anello pirrolico o sull’anello naftilico. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftoilpirroli sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
@@ -1389,45 +1406,45 @@ Allegato 7
 
 | Numero | Designazione |
 |---|---|
-| 1 | anidride acetica da 100 kg Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
-| 2 | acido N-acetilantranilico |
-| 3 | alfa-fenilacetoacetonitrile (APAAN) |
-| 4 | acido antranilico |
-| 5 | efedrina |
-| 6 | ergometrina |
-| 7 | ergotamina |
-| 8 | isosafrolo |
-| 9 | potassio permanganato da 5 kg Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
-| 10 | acido lisergico |
-| 11 | (3,4-metilendiossifenil)-2-propanone (MDP2P) |
-| 12 | norefedrina |
-| 13 | acido fenilacetico |
-| 14 | fenilpropanolamina (dl-norefedrina) |
-| 15 | fenil-2-propanone (P2P, BMK) |
-| 16 | piperidina |
-| 17 | piperonale |
-| 18 | pseudoefedrina |
-| 19 | safrolo |
-| 20 | olio di sassafrasso |
-| 21 | N-fenetil-4-piperidone (NPP) |
-| 22 | 4-aminofenil-N-fenetilpiperidina (4-ANPP) |
-| 23 | 3-osso-2-fenilbutanammide (APAA, alfa-fenilacetoacetamide) |
-| 24 | metilestere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico |
-| 25 | acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico |
+| 1 | **anidride acetica da 100 kg** Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
+| 2 | **acido N-acetilantranilico** |
+| 3 | **alfa-fenilacetoacetonitrile (APAAN)** |
+| 4 | **acido antranilico** |
+| 5 | **efedrina** |
+| 6 | **ergometrina** |
+| 7 | **ergotamina** |
+| 8 | **isosafrolo** |
+| 9 | **potassio permanganato da 5 kg** Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
+| 10 | **acido lisergico** |
+| 11 | **(3,4-metilendiossifenil)-2-propanone (MDP2P)** |
+| 12 | **norefedrina** |
+| 13 | **acido fenilacetico** |
+| 14 | **fenilpropanolamina (dl-norefedrina)** |
+| 15 | **fenil-2-propanone (P2P, BMK)** |
+| 16 | **piperidina** |
+| 17 | **piperonale** |
+| 18 | **pseudoefedrina** |
+| 19 | **safrolo** |
+| 20 | **olio di sassafrasso** |
+| 21 | **N-fenetil-4-piperidone (NPP)** |
+| 22 | **4-aminofenil-N-fenetilpiperidina (4-ANPP)** |
+| 23 | **3-osso-2-fenilbutanammide (APAA, alfa-fenilacetoacetamide)** |
+| 24 | **metilestere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico** |
+| 25 | **acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico** |
 | 26 | **Metil-alfa-fenilacetoacetato (metil-alfa-fenilacetoacetato, MAPA, <br>metil-3-osso-2-fenilbutanoato)** |
-| 100 | preparati contenenti pseudoefedrina Sono esclusi dalle misure di controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di pseudoefedrina, calcolata come base, che non supera i 50 mg per unità di somministrazione. |
-| 101 | preparati contenenti efedrina Sono esclusi dal controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di efedrina, calcolata come base, che non supera i 15 mg per unità di somministrazione, o non è superiore ai 10 mg/ml nelle forme non divise. |
-| 102 | cloroefedrina Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 103 | cloropseudoefedrina Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 100 | **preparati contenenti pseudoefedrina** Sono esclusi dalle misure di controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di pseudoefedrina, calcolata come base, che non supera i 50 mg per unità di somministrazione. |
+| 101 | **preparati contenenti efedrina** Sono esclusi dal controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di efedrina, calcolata come base, che non supera i 15 mg per unità di somministrazione, o non è superiore ai 10 mg/ml nelle forme non divise. |
+| 102 | **cloroefedrina** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 103 | **cloropseudoefedrina** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 104 | ... |
-| 105 | acido fenil-2-idrossipropansolfonico Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 106 | estere dell’acido fenilacetico da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 107 | acido 2-metil-3-fenilossirancarbonico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 108 | acido 3-metil-3-fenilossirancarbonico e i suoi esteri da 100 g |
+| 105 | **acido fenil-2-idrossipropansolfonico** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 106 | **estere dell****’****acido fenilacetico da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 107 | **acido 2-metil-3-fenilossirancarbonico e i suoi esteri da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 108 | **acido 3-metil-3-fenilossirancarbonico e i suoi esteri da 100 g** |
 |  | Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 109 | Estere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico da 100g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 110 | acido N-alchil-N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 111 | acido N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 109 | **Estere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico da 100g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 110 | **acido N-alchil-N-[3****’****,4****’****-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 111 | **acido N-[3****’****,4****’****-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 112 | **Olivetolo (5-pentilbenzen-1,3-diolo)** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 
 Allegato 8
@@ -1436,7 +1453,7 @@ Allegato 8
 
 # Elenco g: Coadiuvanti chimici
 
-I Paesi bersaglio[^7] sono tutti i Paesi del mondo
+I Paesi bersaglio[^6] sono tutti i Paesi del mondo
 
 **acido cloridrico da 100 kg**
 
@@ -1479,8 +1496,7 @@ I Paesi bersaglio sono:
 
 [^1]: RS 812.121.1
 [^2]: RS 812.121
-[^3]: [RU 1999 429, 2000 626, 2004 2711, 2012 2835. RU 2013 1947 art. 2]. Vedi ora l’O del 12 giu. 2013 sulle varietà (RS 916.151.6).
-[^4]: Catalogo comune delle varietà delle specie di piante agricole, ventinovesima edizione integrale, nella versione GU C 337 A del 14.12.2010, pag. 1.
-[^5]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019. Di detto adeguamento è tenuto conto in tutto il presente teso.
-[^6]: RS 812.121.1
-[^7]: Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
+[^3]: Abrogato dal n. I dell’O del DFI del 22 giu. 2022, con effetto dal 1° ago. 2022 (RU 2022 387).
+[^4]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019. Di detto adeguamento è tenuto conto in tutto il presente teso.
+[^5]: RS 812.121.1
+[^6]: Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
