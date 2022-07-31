@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.414"
 title: "Studien- und Prüfungsreglement des Masterstudiengangs in Fachdidaktik Medien und Informatik"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/86305/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/230391/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17556"
 format: "pdf-layout"
 ---
@@ -29,9 +29,7 @@ beschliesst:
 
 <sup>3</sup> Es gilt für die allgemeinen Belange des Studiengangs und für die Module, die von der PHSZ verantwortet werden. Für die Module, die an den anderen Trägerinstitutionen durchgeführt werden, gelten die jeweiligen Bestimmungen dieser Institutionen.
 
-###### § 2 Sprachliche Gleichbehandlung
-
-Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Männer und Frauen.
+###### § 2[^3]
 
 # II. Zulassung und Anmeldung
 
@@ -53,15 +51,15 @@ Je nach Vorbildung (Abschlüsse gemäss § 3) können von der Studiengangsleitun
 
 Alle Bewerbende verfügen über einen guten Leumund. Die Zulassung kann wegen strafrechtlicher Vergehen verweigert werden.
 
-###### § 6 Zulassungs- und Aufnahmeentscheid
+###### § 6[^4] Zulassungs- und Aufnahmeentscheid
 
 <sup>1</sup> Der Lenkungsausschuss zum Masterstudiengang beschliesst über die Zulassung.
 
-<sup>2</sup> Über die Aufnahme entscheidet der Rektor der Pädagogischen Hochschule Schwyz.
+<sup>2</sup> Über die Aufnahme entscheidet die Rektorin oder der Rektor der Pädagogischen Hochschule Schwyz (PHSZ).
 
-<sup>3</sup> In Bezug auf die Anerkennung ausländischer Ausbildungsabschlüsse gelten das Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse der EDK vom 27. Oktober 2006 und die Empfehlungen der CRUS zur Bewertung ausländischer Reifezeugnisse vom 7. September 2007.
+<sup>3</sup> In Bezug auf die Anerkennung ausländischer Ausbildungsabschlüsse gelten das Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse der EDK vom 27. Oktober 2006 und die Empfehlungen von swissuniversities zur Bewertung ausländischer Reifezeugnisse.
 
-###### § 7 Anmeldeverfahren
+###### § 7[^5] Anmeldeverfahren
 
 <sup>1</sup> Bewerbende haben sich bei der Pädagogischen Hochschule Schwyz mittels Anmeldeformular innerhalb der publizierten Anmeldefrist anzumelden.
 
@@ -69,13 +67,14 @@ Alle Bewerbende verfügen über einen guten Leumund. Die Zulassung kann wegen st
 
 - a) Motivationsschreiben;
 - b) Lebenslauf mit vollständiger Darstellung des bisherigen Bildungsgangs und der beruflichen Tätigkeiten und Foto;
-- c) Nachweise über die erworbenen Ausbildungsabschlüsse.
+- c) Nachweise über die erworbenen Ausbildungsabschlüsse;
+- d) Exmatrikulationsbestätigung, falls die oder der Bewerbende bereits an einer Hochschule eingeschrieben war.
 
 <sup>3</sup> In begründeten Fällen kann ein ärztliches Zeugnis verlangt werden.
 
-<sup>4</sup> Neben der allgemeinen Anmeldung für den Studiengang ist für jedes Modul eine Anmeldung erforderlich. Diese erfolgt zentral an der PHSZ und wird an die zuständigen Institutionen weitergeleitet.
+<sup>4</sup> Neben der allgemeinen Anmeldung für den Studiengang ist für jedes Modul eine Anmeldung erforderlich. Die Anmeldungen erfolgen je nach Modul zentral über die PHSZ oder durch die Studierenden selbst an der betreffenden Hochschule.
 
-<sup>5</sup> Die Abmeldemodalitäten für die Module richten sich nach den Bestimmungen derjenigen Hochschule, die das Modul anbietet. Die Abmeldung erfolgt zentral an der PHSZ und hat innerhalb der publizierten Abmeldefrist zu erfolgen.
+<sup>5</sup> Die Abmeldemodalitäten für die Module richten sich nach den Bestimmungen derjenigen Hochschule, die das Modul anbietet. Die Abmeldung für den Studiengang erfolgt zentral an der PHSZ und hat innerhalb der publizierten Abmeldefrist zu erfolgen.
 
 # III. Studiengang
 
@@ -83,44 +82,44 @@ Alle Bewerbende verfügen über einen guten Leumund. Die Zulassung kann wegen st
 
 Der Masterstudiengang gliedert sich in drei Studienbereiche:
 
-- - Fachdidaktische Studien;
-- - Fachwissenschaftliche Studien bestehend aus den zwei Teilbereichen Medien- und Kommunikationswissenschaft und Informatik;
-- - Erziehungswissenschaftliche Studien.
+- – Fachdidaktische Studien;
+- – Fachwissenschaftliche Studien bestehend aus den zwei Teilbereichen Medien- und Kommunikationswissenschaft und Informatik;
+- – Erziehungswissenschaftliche Studien.
 
 ###### § 9 European Credit Transfer System (ECTS)
 
 <sup>1</sup> Alle Ausbildungsteile werden gemäss dem European Credit Transfer System mittels Credit Points (CP) erfasst.
 
-<sup>2</sup> Ein CP entspricht einer Studienleistung von 25-30 Arbeitsstunden.
+<sup>2</sup> Ein CP entspricht einer Studienleistung von 25 bis 30 Arbeitsstunden.
 
 <sup>3</sup> Die Anzahl CP bzw. der zeitliche Aufwand pro Ausbildungsteil wird im Studienplan bzw. Ausbildungsplan ausgewiesen.
 
 <sup>4</sup> CP werden erfasst, wenn die für ein Modul definierte Modulprüfung als mindestens genügend bzw. erfüllt bewertet worden ist.
 
-###### § 10 Umfang und Dauer
+###### § 10[^6] Umfang und Dauer
 
 <sup>1</sup> Der Masterstudiengang umfasst mindestens 90 CP.
 
 <sup>2</sup> Je nach Vorbildung sind zusätzlich bis zu 60 CP an Ergänzungsleistungen (Auflagen) zu erbringen.
 
-<sup>3</sup> Der Masterstudiengang ist berufsbegleitend angelegt und dauert mindestens 6 Semester (exklusive Auflagen). Auf Antrag und je nach Ausbildungsangebot kann die Programmleitung eine Verkürzung oder Verlängerung der Studiendauer bewilligen. Das Studium kann maximal auf 12 Semester verlängert werden (exklusive Auflagen).
+<sup>3</sup> Der Masterstudiengang ist berufsbegleitend angelegt und dauert mindestens 6 Semester (exklusive Auflagen). Das Studium kann maximal auf 12 Semester verlängert werden (inklusive Auflagen). Die Prorektorin oder der Prorektor Ausbildung PHSZ kann in begründeten Fällen (Studienunterbruch wegen Krankheit oder Unfall etc.) Ausnahmen bewilligen.
 
-<sup>4</sup> Müssen Auflagen erfüllt werden, kann sich die gesamte Studiendauer auf maximal 16 Semester verlängern.
+<sup>4</sup> Studierende können sich vom Studiengang beurlauben lassen, dabei zählen die Semester während der Beurlaubung zur gesamten Studiendauer von 12 Semestern.
+
+<sup>5</sup> Bei einer Exmatrikulation zählen die Semester nicht zur gesamten Studiendauer, dafür muss bei einer späteren erneuten Immatrikulation das Zulassungsverfahren wieder durchlaufen werden.
 
 ###### § 11 Anrechnung von Studienleistungen
 
 Die Studierenden können bei der Zulassung zum Studiengang die Anerkennung ihrer auf Tertiärniveau bereits erbrachten Studienleistungen beantragen. Die Programmleitung des Masterstudiengangs entscheidet, unter Einbezug der Studiengangs- und Bereichsleitungen, über die Anerkennung dieser Leistungen und den Erlass oder die Substitution von entsprechenden Studienanteilen.
 
-###### § 12 Studienplan und Ausbildungsplan
+###### § 12[^7] Studienplan und Ausbildungsplan
 
 <sup>1</sup> Der Studienplan definiert die Inhalte und Ziele der Ausbildungsbereiche und -module und enthält den Ausbildungsplan.
 
 <sup>2</sup> Der Ausbildungsplan beinhaltet
 
 - a) die Liste der Ausbildungsmodule;
-- b) die Anzahl Credit Points pro Modul;
-- c) die Präsenzlektionen pro Modul;
-- d) die Dauer der praktischen Ausbildung.
+- b) die Anzahl Credit Points pro Modul.
 
 <sup>3</sup> Der Studienplan und der Ausbildungsplan werden vom Lenkungsausschuss erstellt und vom Hochschulrat der PHSZ verabschiedet.
 
@@ -152,7 +151,7 @@ Der Lenkungsausschuss erstellt für die Praktische Ausbildung separate Richtlini
 
 <sup>1</sup> Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), Noten unter 4 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
 
-<sup>2</sup> In ausgewählten Modulen können die Leistungen der Studierenden auch mit „erfüllt/nicht erfüllt“ beurteilt werden.
+<sup>2</sup> In ausgewählten Modulen können die Leistungen der Studierenden auch mit «erfüllt/nicht erfüllt» beurteilt werden.
 
 <sup>3</sup> Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
 
@@ -166,21 +165,27 @@ Der Lenkungsausschuss erstellt für die Praktische Ausbildung separate Richtlini
 
 <sup>2</sup> Das Mittel der Noten wird nach der nächsten halben oder ganzen Zahl gerundet. Ist der Bruchteil des Mittels eine Viertelnote, wird aufgerundet.
 
-<sup>3</sup> Jedes Modul muss mindestens die Note 4 oder ein „erfüllt“ ausweisen. Kompensationen sind nicht möglich. Für die Wiederholung ungenügender Module gelten die in § 20 aufgeführten Bedingungen.
+<sup>3</sup> Jedes Modul muss mindestens die Note 4 oder ein «erfüllt» ausweisen. Kompensationen sind nicht möglich. Für die Wiederholung ungenügender Module gelten die in § 20 aufgeführten Bedingungen.
 
 <sup>4</sup> Noten angerechneter Vorleistungen werden in der Gesamtnote nicht berücksichtigt.
 
-###### § 17 Masterarbeit
+###### § 17[^8] Masterarbeit
 
-<sup>1</sup> Die Studierenden müssen eine eigenständige schriftliche Masterarbeit im Umfang von 30 CP erstellen und präsentieren.
+<sup>1</sup> Die Studierenden müssen eine eigenständige schriftliche Masterarbeit im Umfang von 30 CP erstellen.
 
 <sup>2</sup> Sie muss für den Studienabschluss fristgerecht eingereicht und mindestens mit der Note 4 bewertet sein.
 
-<sup>3</sup> Die Anmeldung zur Masterarbeit ist zweimal pro Jahr möglich. Die Termine werden von der PHSZ festgelegt und kommuniziert. Die Arbeit ist innerhalb von zwölf Monaten ab Anmeldung abzugeben.
+<sup>3</sup> Die Anmeldung zur Masterarbeit ist einmal pro Jahr möglich. Die Arbeit ist bis zu dem durch die Studiengangsleitung gesetzten Abgabetermin einzureichen.
 
 <sup>4</sup> Wird die Masterarbeit ohne Vorliegen schwerwiegenden Gründe, namentlich Krankheit oder Unfall, nicht innert der festgelegten Frist eingereicht, gilt sie als nicht bestanden und muss auf den nächstmöglichen Abgabetermin eingereicht werden.
 
-<sup>5</sup> Die Masterarbeit kann einmal wiederholt werden.
+<sup>5</sup> Bei Vorliegen schwerwiegender Gründe, namentlich Krankheit oder Unfall, kann der Abgabezeitpunkt der Masterarbeit einmalig verlängert werden. Die Modalitäten dazu sind im Leitfaden zur Masterarbeit geregelt.
+
+<sup>6</sup> Die Masterarbeit kann einmal wiederholt werden.
+
+<sup>7</sup> Die Urheberrechte an studentischen Arbeiten stehen grundsätzlich den Studierenden zu.
+
+<sup>8</sup> Weitere Bestimmungen sind im Leitfaden Masterarbeit in Fachdidaktik Medien und Informatik festgehalten.
 
 ###### § 18 Studienabschluss und Diplomierung
 
@@ -204,13 +209,15 @@ Der Lenkungsausschuss erstellt für die Praktische Ausbildung separate Richtlini
 
 <sup>3</sup> Bei der Einreichung von schriftlichen Arbeiten und der Masterarbeit haben die Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie bestätigen, dass sie die Arbeit selbstständig, nur mit den angegebenen Quellen, den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlich gemacht haben.
 
-###### § 20 Modulwiederholung
+###### § 20[^9] Modulwiederholung
 
 <sup>1</sup> Eine ungenügende Modulprüfung kann maximal zweimal wiederholt werden. Die Wiederholung ist zum nächstmöglichen Zeitpunkt zu absolvieren.
 
-<sup>2</sup> Bestandene Modulprüfungen können nicht wiederholt werden.
+<sup>2</sup> Eine Wiederholung kann sein: eine Nachbesserung, eine vollständige Prüfungswiederholung oder eine vollständige Prüfungswiederholung mit erneutem Modulbesuch. Über die Modalitäten der Wiederholung entscheiden die Dozierenden des jeweiligen Moduls.
 
-<sup>3</sup> Vorbehalten bleibt § 14 Abs. 5.
+<sup>3</sup> Bestandene Modulprüfungen können nicht wiederholt werden.
+
+<sup>4</sup> Vorbehalten bleibt § 14 Abs. 5.
 
 ###### § 21 Ausschluss
 
@@ -228,7 +235,7 @@ Die Studiengebühren betragen gemäss Verordnung über die PHSZ:
 |---|---|
 | b) Studiensemestergebühr | Fr. 650.-- |
 
-###### § 23 Weitere Gebühren
+###### § 23[^10] Weitere Gebühren
 
 <sup>1</sup> Es gelten folgende weitere Gebühren für den Masterstudiengang:
 
@@ -237,17 +244,17 @@ Die Studiengebühren betragen gemäss Verordnung über die PHSZ:
 | b) Ausstellung des Diploms | Fr. 220.-- |
 | c) Ausstellung von Duplikaten | Fr. 200.-- |
 
-<sup>2</sup> Geleistete Gebühren werden bei Abbruch des Studienganges in der Regel nicht zurückerstattet. Eine Beurlaubung berechtigt nicht zur Reduktion von Gebühren. Bei einem Studienunterbruch sind keine Gebühren geschuldet. Bei Wiederaufnahme des Studiums nach mehr als einjährigem Unterbruch wird die Einschreibegebühr erneut erhoben.
+<sup>2</sup> Geleistete Gebühren werden bei Abbruch des Studienganges in der Regel nicht zurückerstattet. Bei einer Beurlaubung sind die Studiengebühren weiterhin zu entrichten. Bei Studienunterbruch mit Exmatrikulation sind keine Gebühren geschuldet. Bei Wiederaufnahme des Studiums nach Exmatrikulation werden die Einschreibegebühren erneut erhoben.
 
 <sup>3</sup> Weitere allfällig anfallende Gebühren werden von jeder Trägerinstitution in Rechnung gestellt.
 
-###### § 24 Zahlungspflicht, Erlass von Gebühren
+###### § 24[^11] Zahlungspflicht, Erlass von Gebühren
 
 <sup>1</sup> Die Bezahlung der Einschreibe- und Studiengebühr ist Voraussetzung für die Aufnahme in das Studium.
 
 <sup>2</sup> Die Bezahlung der Prüfungsgebühren ist Voraussetzung für die Zulassung zur entsprechenden Prüfung.
 
-<sup>3</sup> In Härtefällen kann der Rektor der PHSZ die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
+<sup>3</sup> In Härtefällen kann die Rektorin oder der Rektor PHSZ die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
 
 # VI. Disziplinarordnung
 
@@ -273,35 +280,47 @@ Disziplinarverstösse sind Verstösse gegen Erlasse, Weisungen und Richtlinien d
 
 <sup>2</sup> Beim Besuch von Modulen der anderen Trägerinstitutionen bleibt deren Disziplinarrecht vorbehalten.
 
-###### § 27 Verfahren
+###### § 27[^12] Verfahren
 
 <sup>1</sup> Dozierende sind befugt, Disziplinarmassnahmen gemäss § 26 Bst. a anzuordnen.
 
-<sup>2</sup> Der Prorektor Ausbildung der PHSZ kann Disziplinarmassnahmen gemäss § 26 Bst. a bis b verfügen.
+<sup>2</sup> Die Prorektorin Ausbildung oder der Prorektor Ausbildung PHSZ kann Disziplinarmassnahmen gemäss § 26 Bst. a bis b verfügen.
 
-<sup>3</sup> Der Rektor der PHSZ kann Disziplinarmassnahmen gemäss § 26 Bst. a bis e verfügen.
+<sup>3</sup> Die Rektorin oder der Rektor PHSZ kann Disziplinarmassnahmen gemäss § 26 Bst. a bis e verfügen.
 
 # VII. Verfahrens- und Schlussbestimmungen
 
-###### § 28 Rechtspflege
+###### § 28[^13] Rechtspflege
 
-<sup>1</sup> Gegen Entscheide der Programmleitung, des Prorektors Ausbildung oder des Lenkungsausschusses des Masterstudienganges kann innert zehn Tagen schriftlich und begründet Beschwerde beim Rektor der PHSZ erhoben werden.
+<sup>1</sup> Gegen Entscheide der Programmleitung, der Prorektorin Ausbildung oder des Prorektors Ausbildung PHSZ oder des Lenkungsausschusses des Masterstudiengangs kann innert zehn Tagen schriftlich und begründet Beschwerde bei der Rektorin oder beim Rektor der PHSZ erhoben werden.
 
-<sup>2</sup> Entscheide des Rektors PHSZ können an den Hochschulrat der PHSZ und dessen Entscheide an den Regierungsrat des Kantons Schwyz weitergezogen werden. Verfahren und Rechtsmittel richten sich im Weiteren nach dem Verwaltungsrechtspflegegesetz[^3].
+<sup>2</sup> Entscheide der Rektorin oder des Rektors PHSZ können an den Hochschulrat der PHSZ und dessen Entscheide an den Regierungsrat des Kantons Schwyz weitergezogen werden. Verfahren und Rechtsmittel richten sich im Weiteren nach dem Verwaltungsrechtspflegegesetz[^14].
 
 <sup>3</sup> Bei Verfügungen der anderen Trägerinstitutionen sind deren Bestimmungen zum Rechtsmittelverfahren anwendbar.
 
-###### § 29 Vollzug
+###### § 29[^15] Vollzug
 
-Der Rektor der PHSZ erlässt auf Antrag des Lenkungsausschusses die für den Vollzug notwendigen Weisungen und Richtlinien.
+Die Rektorin oder der Rektor PHSZ erlässt auf Antrag des Lenkungsausschusses die für den Vollzug notwendigen Weisungen und Richtlinien.
 
 ###### § 30 Inkrafttreten
 
 <sup>1</sup> Dieses Reglement wird im Amtsblatt des Kantons Schwyz veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es tritt per 1. März 2018 in Kraft.[^4]
+<sup>2</sup> Es tritt per 1. März 2018 in Kraft.[^16]
 
-[^1]: GS 25-20.
+[^1]: GS 25-20 mit Änderungen vom 7. Juli 2022 (GS 26-87).
 [^2]: SRSZ 631.410.
-[^3]: SRSZ 234.110.
-[^4]: Abl 2018 440.
+[^3]: Aufgehoben am 7. Juli 2022.
+[^4]: Abs. 2 und 3 in der Fassung vom 7. Juli 2022.
+[^5]: Abs. 2 Bst. d neu eingefügt am, Abs. 4 und 5 in der Fassung vom 7. Juli 2022.
+[^6]: Abs. 3 und 4 in der Fassung vom, Abs. 5 neu eingefügt am 7. Juli 2022.
+[^7]: Abs. 2 Bst. c und d aufgehoben am 7. Juli 2022.
+[^8]: Abs. 1, 3 und 5 in der Fassung vom und Abs. 6 bis 8 neu eingefügt am 7. Juli 2022.
+[^9]: Abs. 2 und 3 in der Fassung vom, Abs. 4 neu eingefügt am 7. Juli 2022.
+[^10]: Abs. 2 in der Fassung vom 7. Juli 2022.
+[^11]: Abs. 3 in der Fassung vom 7. Juli 2022.
+[^12]: Abs. 2 und 3 in der Fassung vom 7. Juli 2022.
+[^13]: Abs. 1 und 2 in der Fassung vom 7. Juli 2022.
+[^14]: SRSZ 234.110.
+[^15]: Fassung vom 7. Juli 2022.
+[^16]: Abl 2018 440; Änderungen vom 7. Juli 2022 am 1. August 2022 (Abl 2022 1940) in Kraft getreten.
