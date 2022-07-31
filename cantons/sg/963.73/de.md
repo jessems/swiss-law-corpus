@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "963.73"
 title: "Prüfungs- und Bewilligungsreglement für Rechtsanwälte und Rechtsagenten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/185082/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16027"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Prüfungs- und Bewilligungsreglement für Rechtsanwälte und
 Rechtsagenten
-vom 22. April 1994 (Stand 18. November 2010)
+vom 22. April 1994 (Stand 1. August 2022)
 
 Das Kantonsgericht des Kantons St.Gallen
 erlässt
@@ -232,7 +232,8 @@ Für die Bearbeitung stehen die einschlägigen Gesetze sowie nach Ermessen des
 Präsidenten der Prüfungskommission Literatur und Judikatur zur Verfügung.
 2
 
-Die schriftlichen Arbeiten werden von wenigstens fünf Mitgliedern der Prüfungskommission beurteilt.
+Die schriftlichen Arbeiten werden von drei Mitgliedern der Prüfungskommission
+beurteilt.*
 3
 
 Art. 14*
@@ -406,6 +407,7 @@ Art. 4bis
 Art. 6
 Art. 7
 Art. 9
+Art. 13, Abs. 3
 Art. 14
 Art. 15
 Art. 16
@@ -423,6 +425,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -438,6 +441,7 @@ nGS-Fundstelle
 46–48
 38–115
 38–115
+2022-039
 38–115
 38–115
 38–115
@@ -454,6 +458,7 @@ Erlassdatum
 18.11.2010
 04.04.2003
 04.04.2003
+13.06.2022
 04.04.2003
 04.04.2003
 04.04.2003
@@ -470,6 +475,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2022
 keine Angabe
 keine Angabe
 keine Angabe
@@ -492,6 +498,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
 29–45
@@ -508,6 +515,7 @@ nGS-Fundstelle
 44–36
 44–36
 46–48
+2022-039
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -525,6 +533,7 @@ Erlassdatum
 17.06.2008
 17.06.2008
 18.11.2010
+13.06.2022
 
 Vollzugsbeginn
 01.07.1994
@@ -541,6 +550,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2022
 
 Bestimmung
 Erlass
@@ -557,5 +567,6 @@ Art. 20
 Art. 4bis
 Art. 21
 Art. 6
+Art. 13, Abs. 3
 
 7
