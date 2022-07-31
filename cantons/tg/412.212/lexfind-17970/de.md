@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.212"
 title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214091/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/237294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "pdf"
 ---
@@ -13,19 +13,19 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die berufliche
 Grundbildung (BbG)
-vom 25. November 2014 (Stand 1. Januar 2022)
+vom 25. November 2014 (Stand 1. August 2022)
 
 1. Unterricht an den Berufsfachschulen
 § 1
 Zulassung zum Unterricht
-1 Zum Pflichtunterricht, zu Freikursen und zu Stützkursen wird zugelassen, wer:
+1 Zum Pflichtunterricht, zu Freikursen und zu Stützkursen wird zugelassen, wer
 1.
-aufgrund eines gültigen Lehrvertrages einen Beruf mit anerkanntem Abschluss erlernt;
+aufgrund eines gültigen Lehrvertrages einen Beruf mit anerkanntem Abschluss erlernt,
 2.
 von einem anderen Kanton einer kantonalen Berufsfachschule zugewiesen
-wird;
+wird,
 3.
-sich auf die Wiederholung eines Abschlusses vorbereitet;
+sich auf die Wiederholung eines Abschlusses vorbereitet oder
 4.
 sich mit Bewilligung des Amtes auf einen Abschluss nach Art. 32 der Verordnung des Bundesrates über die Berufsbildung1) vorbereitet.
 2 Frei- und Stützkurse können an der Stammschule oder an einer anderen kantonalen
@@ -50,15 +50,12 @@ SR 412.101
 1
 
 412.212
-§ 4
-1
 
 BbG
 
+§ 4
 Unterrichtsdauer
-
-Eine Unterrichtslektion dauert 45 Minuten.
-
+1 Eine Unterrichtslektion dauert 45 Minuten.
 § 5
 Stundenpläne; Lehrmittel
 1 Die Stundenpläne berücksichtigen die Vorgaben von Bund und Kanton.
@@ -84,18 +81,18 @@ Zeugnis
 1 Am Ende des Semesters wird ein Zeugnis abgegeben.
 2 Darin werden eingetragen:
 1.
-Noten für die Leistungen in den Fächern nach Bildungsplan;
+Noten für die Leistungen in den Fächern nach Bildungsplan
 2.
-Noten für die Leistungen der Freikurse;
+Noten für die Leistungen der Freikurse
 3.
-Unentschuldigte und entschuldigte Absenzen in Lektionen.
+Unentschuldigte und entschuldigte Absenzen in Lektionen
 3 Das Zeugnis ist von den Lernenden, bei Unmündigen von der gesetzlichen Vertretung, sowie von den für die Ausbildung verantwortlichen Personen zu unterschreiben.
 § 9
 Absenzen
 1 Als Entschuldigungsgründe für Absenzen werden nur triftige Gründe anerkannt,
 insbesondere:
 1.
-Erfüllung gesetzlicher Pflichten;
+Erfüllung gesetzlicher Pflichten
 
 2
 
@@ -108,36 +105,36 @@ BbG
 4.
 5.
 
-Krankheit und Unfall, welche den Schulbesuch ausschliessen;
+Krankheit und Unfall, welche den Schulbesuch ausschliessen
 Notfallarbeiten im Ausbildungsbetrieb, wenn das übrige Personal ebenfalls
-dafür eingesetzt wird;
-Betriebsferien bis maximal zwei Wochen;
-ausserschulische Jugendarbeit im Rahmen von Art. 329e OR1).
+dafür eingesetzt wird
+Betriebsferien bis maximal zwei Wochen
+ausserschulische Jugendarbeit im Rahmen von Art. 329e OR1)
 
 § 10
 Disziplinarmassnahmen
 1 Lehrpersonen können Lernende, welche den Unterricht oder den Schulbetrieb stören, Anordnungen nicht Folge leisten, sich nicht an die Schulordnung halten oder
 unentschuldigt dem Unterricht fern bleiben, disziplinarisch bestrafen und insbesondere folgende Strafen und Massnahmen anordnen: *
-1. * Beschaffung fehlender Unterlagen;
-2. * zusätzliche Aufgaben;
-3. * Wegnahme von den Unterricht störenden Gegenständen für die Dauer des Unterrichts;
-4. * Ausschluss vom laufenden Unterricht;
-5. * Geldbussen bis Fr. 50.
+1. * Beschaffung fehlender Unterlagen
+2. * zusätzliche Aufgaben
+3. * Wegnahme von den Unterricht störenden Gegenständen für die Dauer des Unterrichts
+4. * Ausschluss vom laufenden Unterricht
+5. * Geldbussen bis Fr. 50
 1bis Nach Anordnung einer Geldbusse gemäss Abs. 1 Ziff. 5 erlässt der Rektor oder
 die Rektorin auf Verlangen einen anfechtbaren Entscheid. *
 2 Der Rektor oder die Rektorin kann folgende Disziplinarmassnahmen unter gleichzeitiger Mitteilung an die Lehrvertragsparteien verhängen: *
-1. * schriftlicher Verweis;
+1. * schriftlicher Verweis
 2. * vorübergehende Wegweisung aus Unterricht, Freifächern, Exkursionen oder
-Schulanlässen;
+Schulanlässen
 3. * …
 4.
-Geldbussen bis Fr. 200;
+Geldbussen bis Fr. 200
 5.
-letzte Warnung (Ultimatum);
+letzte Warnung (Ultimatum)
 6.
-Antrag beim Amt auf Auflösung des Ausbildungsverhältnisses;
+Antrag beim Amt auf Auflösung des Ausbildungsverhältnisses
 7.
-endgültige Wegweisung von der Schule nach erfolgter Auflösung des Ausbildungsverhältnisses.
+endgültige Wegweisung von der Schule nach erfolgter Auflösung des Ausbildungsverhältnisses
 3 Disziplinarmassnahmen können miteinander verbunden werden.
 4 Der Antrag auf Auflösung des Ausbildungsverhältnisses und die endgültige Wegweisung setzen ein Ultimatum voraus, ausser wenn die Beschulung nicht mehr zumutbar oder möglich ist oder eine letzte Warnung zwecklos ist.
 
@@ -171,9 +168,9 @@ Qualitätssicherung und -förderung
 1 Zur Sicherung und Förderung der Ausbildungsqualität werden den Ausbildungsbetrieben geeignete Instrumente zugänglich gemacht.
 2 Der Einsatz solcher Instrumente und die Kontrolle des Einsatzes können namentlich in Betrieben angeordnet werden,
 1.
-die erstmalig ausbilden;
+die erstmalig ausbilden,
 2.
-deren betriebliche und personelle Verhältnisse wesentlich geändert haben;
+deren betriebliche und personelle Verhältnisse wesentlich geändert haben oder
 3.
 in denen Mängel in der Ausbildung festgestellt worden sind.
 3 Unter den gleichen Voraussetzungen können Zwischenprüfungen angeordnet werden.
@@ -191,21 +188,16 @@ Ausbildung und in Qualitätsfragen durch Beratung unterstützt.
 BbG
 
 § 15
-
 Überbetriebliche Kurse
-
-Die Organisationen der Arbeitswelt bieten überbetriebliche Kurse an. Bestehen für
+1 Die Organisationen der Arbeitswelt bieten überbetriebliche Kurse an. Bestehen für
 Berufe keine Organisationen der Arbeitswelt oder andere Organe, welche überbetriebliche Kurse organisieren, veranlasst das Amt in Zusammenarbeit mit den betreffenden Ausbildungsbetrieben die Durchführung von überbetrieblichen Kursen oder
 gleichwertigen Angeboten.
 2 Nichtmitglieder dürfen für überbetriebliche Kurse höher belastet werden als Mitglieder. Die Mehrbelastung darf höchstens dem allgemeinen Mitgliederbeitrag entsprechen. Bei Streitigkeiten entscheidet das Amt.
 3 Die Anbieter überbetrieblicher Kurse bestimmen eine Kurskommission, die für die
 Qualität der Kurse zuständig ist.
-1
-
 § 16
 Zielerreichung
-1 Lernende sind verpflichtet, alles zu tun, um ihr Bildungsziel zu erreichen. Sie ha ben die Anweisungen der Bildungsverantwortlichen zu befolgen und die ihnen
-übertragenen Arbeiten gewissenhaft auszuführen.
+1 Lernende sind verpflichtet, alles zu tun, um ihr Bildungsziel zu erreichen. Sie haben die Anweisungen der Bildungsverantwortlichen zu befolgen und die ihnen übertragenen Arbeiten gewissenhaft auszuführen.
 § 17
 Unterstützung Lernender
 1 Bei Gefährdung des Bildungserfolgs sorgt die Lehraufsicht für die Koordination
@@ -273,15 +265,13 @@ Chefexperten und Chefexpertinnen *
 
 6
 
-412.212
-
 BbG
 
+412.212
+
 § 21
-
 Prüfungsexperten und Prüfungsexpertinnen *
-
-Als Prüfungsexpertinnen und Prüfungsexperten sind erfahrene und gelernte Berufsleute, vorzugsweise mit Erfahrung als Berufsbildnerinnen oder Berufsbildner, einzusetzen, die einen Basiskurs für Prüfungsexpertinnen und Prüfungsexperten besucht
+1 Als Prüfungsexpertinnen und Prüfungsexperten sind erfahrene und gelernte Berufsleute, vorzugsweise mit Erfahrung als Berufsbildnerinnen oder Berufsbildner, einzusetzen, die einen Basiskurs für Prüfungsexpertinnen und Prüfungsexperten besucht
 oder sich zum Besuch eines solchen verpflichtet haben. *
 2 In den in der Verantwortung der Berufsfachschulen stehenden schulischen Prüfungsfächern des Qualifikationsverfahrens sind in erster Linie Lehrpersonen für die
 Prüfungsausarbeitung, Prüfungsabnahme, Korrektur und Bewertung einzusetzen. *
@@ -289,14 +279,13 @@ Prüfungsausarbeitung, Prüfungsabnahme, Korrektur und Bewertung einzusetzen. *
 Lehrpersonen dieser Fächer nach Rücksprache mit dem Rektor oder der Rektorin an
 den Prüfungen eingesetzt werden, namentlich bei der Erstellung der Prüfungsaufgaben, der Prüfungsabnahme und der Korrektur. *
 4 Ihre Aufgaben richten sich nach dem entsprechenden Handbuch des Eidgenössischen Hochschulinstituts für Berufsbildung. *
-1
-
 § 22
 Expertenkurse
 1 Prüfungsexpertinnen und Prüfungsexperten sind verpflichtet, Aus- und Weiterbildungskurse zu besuchen. *
 2 Fehlen Aus- oder Weiterbildungskurse des Bundes für Prüfungsexpertinnen und
-Prüfungsexperten, kann die jeweilige Kommission gemäss § 19a die zuständige Organisation der Arbeitswelt dazu anhalten, solche durchzuführen. Das Kursprogramm
-bedarf der Genehmigung durch die Kommission gemäss § 19a und des Amtes. *
+Prüfungsexperten, kann die jeweilige Kommission gemäss § 19a die zuständige
+Organisation der Arbeitswelt dazu anhalten, solche durchzuführen. Das Kursprogramm bedarf der Genehmigung durch die Kommission gemäss § 19a und des
+Amtes. *
 3 Das Amt legt die Kursentschädigungen fest.
 § 23
 Prüfungsaufgebot
@@ -307,24 +296,20 @@ Anmeldung und Zulassung zur Abschlussprüfung
 1 Das Amt regelt das Anmeldeverfahren und entscheidet über die Zulassung zur Prüfung.
 2 Im Rahmen der Bundesvorschriften bestimmt es, in welchen Fächern jemand von
 der Prüfung befreit ist oder wo besondere Nachteilsausgleiche gewährt werden.
-§ 25
-Verhinderung
-1 Wer aus wichtigen Gründen nicht zu einer Prüfung antreten oder diese nicht zu
-Ende führen kann, hat die zuständige Prüfungsleitung umgehend zu informieren und
-den Grund der Verhinderung zu belegen.
 
 7
 
 412.212
-§ 26
 
 BbG
 
+§ 25
+Verhinderung
+1 Wer aus wichtigen Gründen nicht zu einer Prüfung antreten oder diese nicht zu Ende führen kann, hat die zuständige Prüfungsleitung umgehend zu informieren und
+den Grund der Verhinderung zu belegen.
+§ 26
 Zutritt zu den Prüfungen
-
-Ausser den Mitgliedern der zuständigen Kommission gemäss § 19a haben nur Vertreter oder Vertreterinnen von Bund und Kanton Zutritt zu den Prüfungen. *
-1
-
+1 Ausser den Mitgliedern der zuständigen Kommission gemäss § 19a haben nur Vertreter oder Vertreterinnen von Bund und Kanton Zutritt zu den Prüfungen. *
 § 27
 Prüfungsmaterial und Raumkosten
 1 Der Ausbildungsbetrieb stellt das erforderliche Arbeitsmaterial unentgeltlich zur
@@ -340,12 +325,19 @@ Eidgenössischen Hochschule für Berufsbildung, die der Genehmigung durch die
 Prüfungskommission Thurgau bedarf. *
 § 30
 Unerlaubte Hilfsmittel
-1 Wer unerlaubte Hilfsmittel an einer Prüfung verwendet oder sich anderweitig unerlaubte Vorteile verschafft, wird bei dieser Prüfung mit der Note 1 bewertet. In be sonders leichten Fällen kann die Prüfung mit einem Notenabzug bewertet werden.
+1 Wer unerlaubte Hilfsmittel an einer Prüfung verwendet oder sich anderweitig unerlaubte Vorteile verschafft, wird bei dieser Prüfung mit der Note 1 bewertet. In besonders leichten Fällen kann die Prüfung mit einem Notenabzug bewertet werden.
 Vorbehalten bleibt die Ergreifung von disziplinarischen Massnahmen.
 § 31
 Einsicht in die Prüfungsunterlagen
 1 Die Prüfungskandidaten und -kandidatinnen sowie die Ausbildungsverantwortlichen der Ausbildungsbetriebe können nach Eröffnung der Prüfungsnoten Einsicht in
 die Prüfungsunterlagen nehmen.
+
+8
+
+BbG
+
+412.212
+
 § 32
 Teilprüfungen
 1 Für Teilprüfungen und deren Repetition im Sinne des Bundesgesetzes gelten die
@@ -353,24 +345,13 @@ Bestimmungen über das Qualifikationsverfahren sinngemäss.
 2 Bei Ausbildungsgängen mit verkürzter Ausbildungsdauer bestimmt das Amt den
 Zeitpunkt der Teilprüfung.
 3 Die Vorschriften über das Qualifikationsverfahren gelten sinngemäss.
-
-8
-
-412.212
-
-BbG
-
 § 33
-
 Ausweis und Auszeichnung
-
-Das Eidgenössische Fähigkeitszeugnis und das Eidgenössische Berufsattest werden
+1 Das Eidgenössische Fähigkeitszeugnis und das Eidgenössische Berufsattest werden
 vom Amt, der Notenausweis von der Kommission gemäss § 19a ausgestellt. *
 2 Eine vorherige Mitteilung der Noten an die Prüfungskandidaten und -kandidatinnen oder die Ausbildungsbetriebe ist ausgeschlossen
 3 Wer das Qualifikationsverfahren mit vorzüglichen Leistungen besteht, erhält eine
 besondere Auszeichnung durch das Departement.
-1
-
 § 34
 Unterstützung bei der Validierung
 1 Das Amt bietet die Möglichkeit der Validierung von Kenntnissen und Fähigkeiten
@@ -392,29 +373,28 @@ Berufsbildner wird ein vom Amt festgelegter Beitrag ausgerichtet. *
 § 37
 Schulkosten kantonaler Schulen
 1 Der Kanton trägt die Kosten der eigenen Berufsfachschulen.
-2 Für den Besuch von Lehrwerkstätten werden Gebühren erhoben.
-3 Die Lernenden tragen die Kosten für Prüfungen, zu denen sie nicht oder nicht zeitig erscheinen, sowie für ihre persönlichen Belange, insbesondere für das Schulmaterial, die Lehrmittel, den Schulweg sowie für Exkursionen, Studienwochen und
-Sprachzertifikate.
 
 9
 
 412.212
-§ 38
 
 BbG
 
-Beiträge an die Kosten überbetrieblicher Kurse
+Für den Besuch von Lehrwerkstätten werden Gebühren erhoben.
+Die Lernenden tragen die Kosten für Prüfungen, zu denen sie nicht oder nicht zeitig erscheinen, sowie für ihre persönlichen Belange, insbesondere für das Schulmaterial, die Lehrmittel, den Schulweg sowie für Exkursionen, Studienwochen und
+Sprachzertifikate.
+2
+3
 
-Der Kanton leistet Beiträge an die Durchführung überbetrieblicher Kurse. Diese
+§ 38
+Beiträge an die Kosten überbetrieblicher Kurse
+1 Der Kanton leistet Beiträge an die Durchführung überbetrieblicher Kurse. Diese
 umfassen den Beitrag gemäss den geltenden interkantonalen Grundsätzen der
 Schweizerischen Berufsbildungsämter-Konferenz (SBBK).
-2 Auf Antrag leistet der Kanton bei ausgewiesenem Infrastrukturbedarf, bei generell
-hohen Infrastrukturkosten oder sonstigen ausgewiesenen besonderen Bedürfnissen
-oder Leistungen zusätzliche Beiträge bis höchstens 100 % der von der SBBK vorge sehenen Teilnehmertagpauschalen.
+2 Für überbetriebliche Kurse, die im Kanton durchgeführt werden, leistet der Kanton
+zusätzlich einen Beitrag in der gleichen Höhe wie der Beitrag gemäss Abs. 1. *
 3 Das Departement erlässt die notwendigen Richtlinien.
 4 Das Amt schliesst Leistungsvereinbarungen mit den Anbietern ab.
-1
-
 § 39
 Ausbildungen mit ausserkantonalem Bezug
 1 Der Kanton zahlt die Kosten für die bewilligten oder angeordneten Besuche ausserkantonaler Schulen und Angebote nach Massgabe interkantonaler Vereinbarungen.
@@ -480,6 +460,7 @@ Erlass
 § 33 Abs. 1
 § 36 Abs. 1
 § 36 Abs. 2
+§ 38 Abs. 2
 
 Beschluss
 25.11.2014
@@ -521,6 +502,7 @@ Beschluss
 30.06.2020
 21.12.2021
 21.12.2021
+30.06.2020
 
 Inkrafttreten
 01.01.2015
@@ -562,6 +544,7 @@ Inkrafttreten
 01.08.2020
 01.01.2022
 01.01.2022
+01.08.2022
 
 Änderung
 Erstfassung
@@ -603,6 +586,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Amtsblatt
 48/2014
@@ -644,5 +628,6 @@ Amtsblatt
 27/2020
 51/2021
 51/2021
+27/2020
 
 11
