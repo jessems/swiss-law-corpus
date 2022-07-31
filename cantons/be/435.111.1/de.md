@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215107/de"
+version: "2022-08-01"
+source: "https://www.lexfind.ch/tolv/219837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 01.04.2022)
+vom 06.04.2006 (Stand 01.08.2022)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
@@ -609,11 +609,10 @@ Prüfungsfreie Aufnahme für Kandidatinnen und Kandidaten aus
 dem deutschsprachigen Kantonsteil *
 1
 Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen,
-wer *
+wer in einer öffentlichen Schule des deutschsprachigen Kantonsteils *
 a * das erste Jahr des gymnasialen Bildungsgangs besucht oder
 b * am Ende des ersten Semesters des dritten Schuljahrs der Sekundarstufe
-I bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und
-Lernverhalten in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick auf den Unterricht an einer HMS als geeignet beurteilt wird.
+I bezüglich der fachlichen sowie der methodischen und personalen Kompetenzen in den Fächern Deutsch, Französisch, Mathematik und NaturMensch-Gesellschaft im Hinblick auf den Unterricht an einer HMS als geeignet beurteilt wird.
 2
 Die zuständige Behörde der Volksschule beurteilt die Eignung für den Besuch
 einer HMS und entscheidet mit Verfügung über die Aufnahme. *
@@ -639,8 +638,9 @@ Prüfungsfreie Aufnahme für Kandidatinnen und Kandidaten aus
 dem französischsprachigen Kantonsteil
 1
 Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen,
-wer am Ende des ersten Semesters des dritten Schuljahrs der Sekundarstufe I
-in einer öffentlichen Schule in den Fächern Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erreicht: *
+wer in der Beurteilung am Ende des ersten Semesters des dritten Jahrs der
+Sekundarstufe I einer öffentliche Schule des französischsprachigen Kantonsteils in den Fächern Französisch, Deutsch und Mathematik folgende Punktzahl
+erreicht *
 1. Niveau AAA:
 11,0 Punkte
 2. Niveau AAB:
@@ -693,12 +693,6 @@ Erste Landessprache *
 
 -
 
-Zweite Landessprache *
-
-45 Minuten
-
-5 Minuten
-
 435.111.1
 
 14
@@ -708,6 +702,12 @@ Fach
 Prüfungsdauer schriftlich
 
 Prüfungsdauer mündlich
+
+Zweite Landessprache *
+
+45 Minuten
+
+5 Minuten
 
 Mathematik *
 
@@ -848,23 +848,22 @@ Art. 33k * Aufnahme
 In eine IMS wird aufgenommen, wer *
 a * das erste Jahr des gymnasialen Bildungsgangs besucht und ein genügendes Zeugnis vorweist oder
 b * am Ende des ersten Semesters des dritten Schuljahrs der Sekundarstufe
-I bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und
-Lernverhalten in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick auf den Unterricht an einer IMS von der
+I bezüglich der fachlichen sowie der methodischen und personalen Kompetenzen in den Fächern Deutsch, Französisch, Mathematik und NaturMensch-Gesellschaft im Hinblick auf den Unterricht an einer IMS von der
 zuständigen Behörde der Volksschule als geeignet beurteilt wird, wobei
-sich die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung für den Besuch des gymnasialen Bildungsgangs gemäss Mittelschulgesetzgebung richtet und
+sich die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlungen für den Besuch des gymnasialen Bildungsgangs richtet und
 c
 die Eignungsprüfung bestanden hat.
 2
 Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, absolviert eine Aufnahme- und eine Eignungsprüfung.
+3
+
+Für Lernende aus Privatschulen gilt das Empfehlungsverfahren gemäss Absatz 1 Buchstabe b, falls sie zum Zeitpunkt der Anmeldung mindestens während den drei vorangehenden Semestern die betreffende Privatschule besucht
+haben.
 
 17
 
 435.111.1
 
-3
-
-Für Lernende aus Privatschulen gilt das Empfehlungsverfahren gemäss Absatz 1 Buchstabe b, falls sie zum Zeitpunkt der Anmeldung mindestens während den drei vorangehenden Semestern die betreffende Privatschule besucht
-haben.
 Art. 33l * Altersgrenzen
 1
 An eine IMS wird nur zugelassen, wer bis zum 30. April des Jahres, in dem er
@@ -928,16 +927,16 @@ Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Prüfungsnoten m
 
 Die Notengewichtung richtet sich nach den Bestimmungen für die Aufnahme
 in die BM-Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft. *
-
-435.111.1
-
-18
-
 Art. 33o * Prüfungsstoff
 1
 Der Prüfungsstoff für die Aufnahme- und die Eignungsprüfung richtet sich
 nach dem Sekundarschulniveau des Lehrplans für die Sekundarstufe I. Er wird
 zu Beginn des Schuljahres im Amtlichen Schulblatt bekannt gegeben. *
+
+435.111.1
+
+18
+
 Art. 33p * Aufnahme
 1
 Die Schulleitung entscheidet mit Verfügung über die Aufnahme und eröffnet
@@ -986,20 +985,18 @@ i * Technik und Umwelt.
 2
 Die Promotion ins nächste Semester setzt voraus, dass
 a
+b
+c
 
 der Durchschnitt aller für die Promotion zählenden Noten mindestens 4,0
 beträgt, wobei das Fach Informatik für den Durchschnitt doppelt zählt,
+höchstens zwei Fachnoten ungenügend sind und
+die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
+Wert von 2,0 nicht übersteigt.
 
 19
 
 435.111.1
-
-b
-c
-
-höchstens zwei Fachnoten ungenügend sind und
-die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
-Wert von 2,0 nicht übersteigt.
 
 Art. 33s *
 
@@ -1050,11 +1047,12 @@ einen FMS-Bildungsgang aufgenommen worden ist,
 20
 
 b * im deutschsprachigen Kantonsteil am Ende des ersten Semesters des
-dritten Schuljahrs der Sekundarstufe I bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den Fächern
-Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick
-auf den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich die
-Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung für
-den Besuch des gymnasialen Bildungsgangs gemäss Mittelschulgesetzgebung richtet,
+dritten Schuljahrs der Sekundarstufe I bezüglich der fachlichen sowie der
+methodischen und personalen Kompetenzen in den Fächern Deutsch,
+Französisch, Mathematik und Natur-Mensch-Gesellschaft im Hinblick auf
+den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich die
+Beurteilung sinngemäss nach den Bestimmungen für die Empfehlungen
+für den Besuch des gymnasialen Bildungsgangs richtet,
 b1 * definitiv in den Bildungsgang Deutsch-Französisch der Gymnasien der
 Regionen Biel-Seeland und Bienne-Jura bernois aufgenommen worden
 ist,
@@ -1096,16 +1094,18 @@ Art. 35b *
 Prüfungsfreie Aufnahme in eine HMS mit BM im französischsprachigen Kantonsteil
 1
 Prüfungsfrei in eine dreijährige HMS mit BM im französischsprachigen
-Kantonsteil wird aufgenommen, wer die Promotionsbedingungen der „section
-préparant aux écoles de maturité (section p)“ am Ende des ersten Semesters
-des dritten Schuljahrs der Sekundarstufe I in einer öffentlichen Schule erfüllt. *
+Kantonsteil wird aufgenommen, wer im dritten Schuljahr der Sekundarstufe I
+die „section préparant aux écoles de maturité (section p)“ besucht, und in der
+Beurteilung am Ende des ersten Semesters einer öffentliche Schule in den Fächern Französisch, Deutsch und Mathematik keine ungenügende Note aufweist und folgende Punktzahl erreicht: *
+1 * Niveau AAA:
+12,0 Punkte
+2 * Niveau AAB:
+12,0 Punkte
 2
-
 Prüfungsfrei in eine vierjährige HMS mit BM im französischsprachigen
-Kantonsteil wird aufgenommen, wer am Ende des ersten Semesters des dritten
-Schuljahrs der Sekundarstufe I in einer öffentlichen Schule in den Fächern
-Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erreicht
-hat: *
+Kantonsteil wird aufgenommen, wer in der Beurteilung am Ende des ersten Semesters des dritten Schuljahrs der Sekundarstufe I in einer öffentlichen Schule
+in den Fächern Französisch, Deutsch und Mathematik mindestens folgende
+Punktzahl erreicht: *
 1. Niveau AAA:
 12,0 Punkte
 2. Niveau AAB:
@@ -1134,6 +1134,10 @@ nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das erste 
 
 In begründeten Fällen kann die Schulleitung Ausnahmen bewilligen.
 
+435.111.1
+
+22
+
 Art. 36
 Prüfungsfreie Aufnahme aus Privatschulen
 1
@@ -1143,11 +1147,6 @@ für den Besuch der BM zum prüfungsfreien Übertritt empfehlen, wenn die Voraus
 
 Zum Zeitpunkt der Beurteilung muss die Schülerin bzw. der Schüler mindestens während den drei vorangehenden Semestern die betreffende Privatschule
 besucht haben.
-
-435.111.1
-
-22
-
 Art. 37
 
 Aufnahmeprüfung
@@ -1187,6 +1186,11 @@ Schulblatt publiziert.
 
 Die Schulen stellen die Gleichwertigkeit ihrer Prüfungen in Form und Inhalt
 untereinander sicher. *
+
+23
+
+435.111.1
+
 Art. 39 *
 3. Prüfungsart
 1
@@ -1206,16 +1210,6 @@ Erste Landessprache *
 75 Minuten
 
 -
-
-23
-
-435.111.1
-
-Fach
-
-Prüfungsdauer schriftlich *
-
-Prüfungsdauer mündlich *
 
 Zweite Landessprache *
 
@@ -1298,6 +1292,21 @@ Wirtschaft
 
 …
 
+435.111.1
+BM-Ausrichtung
+
+24
+1. Landessprache
+
+2. Landessprache
+
+Englisch
+
+Mathematik
+
+Zeichnen /
+Gestalten *
+
 Wirtschaft und 1
 Dienstleistungen Typ
 Dienstleistungen
@@ -1336,10 +1345,6 @@ und Soziales
 
 …
 
-435.111.1
-
-24
-
 Art. 42 *
 6. Bestehensnorm
 1
@@ -1371,6 +1376,10 @@ Der Aufnahmeentscheid aufgrund einer Prüfung oder des Empfehlungsverfahrens ber
 a * in eine HMS mit BM im direkt folgenden Schuljahr und
 b * in eine BM 1 in den folgenden zwei Jahren.
 
+25
+
+435.111.1
+
 2.6.2 Aufnahme in die Berufsmaturitätsschule für gelernte Berufsleute
 (BM 2) *
 Art. 46 *
@@ -1386,11 +1395,6 @@ so zählt die Note des vierten Semesters. *
 
 In eine BM 2 der übrigen Typen wird prüfungsfrei aufgenommen, wer ein EAZertifikat besitzt oder die Bedingungen gemäss Absatz 1 erfüllt. Vorbehalten
 bleibt die Eignungsprüfung für die BM-Ausrichtung Gestaltung und Kunst. *
-
-25
-
-435.111.1
-
 3
 
 Die prüfungsfreie Aufnahme ist innerhalb von drei Jahren ab Erwerb der Berechtigung zum prüfungsfreien Eintritt möglich.
@@ -1449,6 +1453,22 @@ Lebensmittel
 –
 
 …
+
+435.111.1
+
+26
+
+BM-Ausrichtung
+
+1. Landessprache
+
+2. Landessprache
+
+Englisch
+
+Mathematik Wirtschaft Zeichnen /
+und Gesell- Gestalten *
+schaft
 
 Wirtschaft
 und Dienstleistungen
@@ -1517,10 +1537,6 @@ und Soziales
 
 Für die Aufnahmeprüfung gilt Artikel 42. *
 
-435.111.1
-
-26
-
 4
 
 Kandidatinnen und Kandidaten, die nicht länger als zehn Jahre in der
@@ -1551,6 +1567,15 @@ zweite Landessprache
 60 Minuten
 
 45 Minuten
+
+27
+
+435.111.1
+
+Fach
+
+Prüfungsdauer Ausrichtung übrige Ausrichtungen *
+Wirtschaft und Dienstleistungen, Typ Wirtschaft *
 
 Englisch
 
@@ -1588,11 +1613,6 @@ Die Aufnahme in eine BM erfolgt immer provisorisch für ein Semester. *
 2
 
 Im Übrigen richtet sich das Verfahren nach den Bestimmungen für die Aufnahme in die BM 1. *
-
-27
-
-435.111.1
-
 Art. 49a * Aufnahmeverfahren bei zu grosser Nachfrage
 1
 Wenn die Nachfrage nach Ausbildungsplätzen in den Bildungsgängen, die zu
@@ -1609,6 +1629,14 @@ Art. 50 *
 Für die Promotion an der BM 1 gelten die Bestimmungen von Artikel 17 Absatz 4 und 5 Buchstabe a der Verordnung des Bundesrates vom 24. Juni 2009
 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung,
 BMV)1). *
+1)
+
+SR 412.103.1
+
+435.111.1
+
+28
+
 2
 
 Die Promotionsfächer sind im Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18. Dezember 2012 für die
@@ -1634,19 +1662,7 @@ Zulassung
 Zur Berufsmaturitätsprüfung wird zugelassen, wer
 a * an der BM 2 bis zum Notenschluss in jedem Fach mindestens 80 Prozent
 des Unterrichts besucht und
-1)
-2)
-
-SR 412.103.1
-https://www.sbfi.admin.ch/sbfi/de/home/themen/bildungsraum-schweiz/maturitaet/
-berufsmaturitaet.html
-
-435.111.1
-
-28
-
 b
-
 eine bewertbare interdisziplinäre Projektarbeit (IDPA) fristgerecht abgeliefert hat.
 2
 Die Schulleitung entscheidet mit Verfügung. Sie kann aus wichtigen Gründen
@@ -1661,6 +1677,15 @@ Art. 53 *
 Prüfungsfächer und – dauer, Öffentlichkeit
 1
 Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen Berufsmaturitätsrichtungen sowie über die mehrsprachige Berufsmaturität finden sich im RLP-BM. *
+2)
+
+https://www.sbfi.admin.ch/sbfi/de/home/themen/bildungsraum-schweiz/maturitaet/
+berufsmaturitaet.html
+
+29
+
+435.111.1
+
 2
 
 Die Prüfungen sind nicht öffentlich. Für die IDPA kann die Schulleitung eine
@@ -1692,10 +1717,6 @@ Art. 58 *
 
 …
 
-29
-
-435.111.1
-
 Art. 59
 Aufbewahrungsfristen *
 1
@@ -1706,13 +1727,18 @@ von der Schule aufbewahrt, mindestens aber ein Jahr. *
 2
 
 Die Berufsmaturitätszeugnisse und Notenausweise werden unbefristet aufbewahrt. *
-Art. 59a * Berufsmaturitätsausweise
+Art. 59a * Nachträglich erneut ausgestellte Ausweise *
 1
-Abhanden gekommene Berufsmaturitätszeugnisse oder Notenausweise werden durch ein Duplikat mit Unterschrift der Vorsteherin oder des Vorstehers der
-Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts ersetzt. *
+Müssen Berufsmaturitätszeugnisse oder Notenausweise nachträglich erneut
+ausgestellt werden, bestätigt die Vorsteherin oder der Vorsteher der Abteilung
+Berufsfachschulen die Richtigkeit des neu ausgestellten Dokuments. *
 Art. 60 *
 
 …
+
+435.111.1
+
+30
 
 Art. 61
 
@@ -1747,10 +1773,6 @@ Art. 64
 Die Berufsfachschulen stellen Aufgaben für die Aufnahmeprüfungen den vorbereitenden Schulen nach der Prüfung zur Verfügung und orientieren diese
 nach dem ersten Semester über die Leistungen der aus ihren Klassen übergetretenen Schülerinnen und Schüler. *
 
-435.111.1
-
-30
-
 2.8 Qualifikationsverfahren und Ausweise
 2.8.1 Qualifikationsverfahren
 Art. 65
@@ -1763,7 +1785,13 @@ führt das Sekretariat der Kantonalen Prüfungskommission,
 b * organisiert und koordiniert die Qualifikationsverfahren in Zusammenarbeit
 mit der Chefexpertin oder dem Chefexperten der Prüfungsgruppen und
 den betroffenen Berufsfachschulen,
+
+31
+
+435.111.1
+
 c
+
 stellt den Ausbildungsbetrieben sowie den Kandidatinnen und Kandidaten
 ohne Lehrvertrag das Prüfungsaufgebot zu oder überwacht die Aufgebote
 der Chefexpertin oder des Chefexperten und erstellt das Kandidatenverzeichnis und
@@ -1789,11 +1817,6 @@ Art. 67
 Expertin, Experte
 1
 Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder des Chefexperten und der Prüfungsleitung.
-
-31
-
-435.111.1
-
 2
 
 Die Expertin oder der Experte hält ihre bzw. seine Feststellungen betreffend
@@ -1812,6 +1835,11 @@ Art. 69
 Schriftliche Prüfung
 1
 Die schriftliche Prüfung ist von zwei Expertinnen oder Experten zu bewerten.
+
+435.111.1
+
+32
+
 Art. 70 *
 
 Qualifikationsverfahren in der Allgemeinbildung
@@ -1838,14 +1866,8 @@ Art. 70c * 4. Schlussprüfung
 1
 Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten
 Dauer abzulegen.
-1)
-
-SR 412.101.241
-
-435.111.1
 Art. 70d–70i *
 
-32
 …
 
 2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
@@ -1864,7 +1886,14 @@ Eine allfällige Lehrzeit im gleichen Berufsfeld wird als Berufspraxis angemesse
 In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich geleisteten Beschäftigungsgrad als Berufspraxis angerechnet.
 4
 
+1)
+
 …*
+SR 412.101.241
+
+33
+
+435.111.1
 
 Art. 72 *
 Allgemeine Zulassungsvoraussetzungen
@@ -1894,11 +1923,6 @@ und wirtschaftliche Unabhängigkeit des Angebots gewährleisten,
 b * richten sich vorwiegend an Bewohnerinnen und Bewohner des Kantons,
 c
 werden in der Regel öffentlich ausgeschrieben und sind allgemein zugänglich,
-
-33
-
-435.111.1
-
 d * dauern mindestens sechs Stunden oder entsprechend der festgelegten
 Mindestdauer und
 e * dauern pro Tag höchstens acht Stunden.
@@ -1912,6 +1936,10 @@ für die Belange des geförderten Angebots einzusetzen. Die Anbieterorganisation
 Art. 75 *
 
 …
+
+435.111.1
+
+34
 
 Art. 76
 
@@ -1948,11 +1976,7 @@ Die Abteilung Weiterbildung und Höhere Berufsbildung des Mittelschul- und
 Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag
 je Kursstunde kann um 40 Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung
 beinhalten. *
-
-435.111.1
 4
-
-34
 
 …*
 
@@ -1963,12 +1987,18 @@ Themenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstabe d BerV
 Veranstaltungen, die sich auf die nachfolgenden Sachgebiete und Inhalte beziehen, sind beitragsberechtigt:
 a
 b
+c
 
 Alters-, Generationen-, Jugend- und Familienfragen,
 Grundwissen in Alltagsgestaltung (Haushaltführung, Konsum, Gesundheit),
-c
 Vereinbarkeit der Lebens- und Arbeitswelten (work-life-balance),
+
+35
+
+435.111.1
+
 d
+
 gesellschaftlicher Wandel und seine Auswirkungen (Technologie,
 Wirtschaft, Migration, Werte und Normen),
 e * Angebote, die zum interkulturellen Austausch und zur kulturellen Identität
@@ -1999,11 +2029,6 @@ Die Abteilung Weiterbildung und Höhere Berufsbildung des Mittelschul- und
 Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag
 je Kursstunde kann um 40 Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung
 beinhalten. *
-
-35
-
-435.111.1
-
 Art. 78
 
 Beiträge an Massnahmen zum Ausgleich regionaler Unterschiede
@@ -2031,6 +2056,17 @@ Themenspezifische Angebote
 1 × 80% der KG
 
 3 × 80% der KG
+
+435.111.1
+
+36
+
+Anzahl Kursteilnehmende
+
+Zielgruppenspezifische
+Angebote
+
+Themenspezifische Angebote
 
 8
 
@@ -2062,28 +2098,29 @@ An Institutionen und Fachgruppen aus Organisationen, die in der Weiterbildung t�
 2
 
 a
-b
-c
-d
 
 Es sind folgende Bedingungen einzuhalten:
+
 Die Beratungsperson erhält ihren Auftrag von der zu beratenden Gruppierung. Letztere handelt mit der Beratungsperson Ziele, Inhalte, Vorgehensweise, Termine und Beratungshonorar aus.
+b
 Am Beratungsprozess beteiligt sind mindestens sechs Personen (exklusive Beratungsperson).
+c
 Die Dauer der Beratung ist auf maximal 20 Stunden begrenzt (inklusive
 Vorgespräch).
+d
 Ein Abbruch der Beratung setzt eine Auswertung zwischen Ratsuchenden
 und Beratungsperson voraus.
-
-435.111.1
-
-36
-
 e * Die Abteilung Weiterbildung und Höhere Berufsbildung des Mittelschulund Berufsbildungsamts wird bei der Abrechnung über das Ergebnis der
 Beratung, nicht aber über den Beratungsprozess informiert.
 3
 Der Beitrag beträgt 80 Prozent der Honorarkosten der Beratung bis zu einem
 Maximalbeitrag von 150 Franken pro Beratungsstunde sowie die Fahrspesen
 bis zur Höhe der öffentlichen Verkehrsmittel 2. Klasse.
+
+37
+
+435.111.1
+
 Art. 80
 2. Beiträge an die Publikation eines regionalen Kursprogramms
 1
@@ -2113,11 +2150,6 @@ beträgt 10,5×21 cm (entspricht Format A 6/5). *
 
 Es können Beiträge an die Publikation regionaler Kursprogramme im Internet
 ausgerichtet werden.
-
-37
-
-435.111.1
-
 Art. 81
 3. Beiträge an weitere begleitende Massnahmen *
 1
@@ -2126,6 +2158,11 @@ wie Bildungsberatung, Entwicklungsarbeiten sowie Sensibilisierungskampagnen. *
 2
 
 Die Beiträge werden situationsbezogen gemäss Artikel 131 Absatz 1 Buchstabe d BerV bewilligt.
+
+435.111.1
+
+38
+
 Art. 81a * Priorisierung
 1
 Reichen die vorhandenen Kredite nicht für alle Beitragsgesuche aus, so erfolgt eine Priorisierung nach den Kriterien
@@ -2169,9 +2206,9 @@ die Beratung von Kundengruppen, die durch die regionalen Arbeitsvermittlungen (R
 denen entsprechende vertragliche Abmachungen vorliegen,
 weitere Dienstleistungen im Auftrag Dritter.
 
-435.111.1
+39
 
-38
+435.111.1
 
 5 Übertragung an private Anbieter
 5.1 Ausschreibungsverfahren
@@ -2227,9 +2264,9 @@ m2-Zahlen und Angabe der lichten Höhe je Raum.
 
 BSG 731.2
 
-39
-
 435.111.1
+
+40
 
 Art. 87
 Spesen der Lehrkräfte
@@ -2285,9 +2322,9 @@ Franken für die genutzten privaten Informatikmittel pro elektronisch durchgefü
 
 Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen.
 
-435.111.1
+41
 
-40
+435.111.1
 
 3
 
@@ -2333,9 +2370,9 @@ Franken zuzüglich eines Sockelbeitrags von zwei Franken. Die massgebende
 Prüfungsdauer richtet sich nach dem RLP-BM. Pro Schule wird mindestens die
 Entschädigung für acht Prüfungen ausgerichtet. *
 
-41
-
 435.111.1
+
+42
 
 2
 
@@ -2378,9 +2415,9 @@ solche geführt wird.
 Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
 Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
 
-435.111.1
+43
 
-42
+435.111.1
 
 Art. 95
 5. Übrige Entschädigungen
@@ -2426,9 +2463,9 @@ Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel
 Die übrigen Bestimmungen der Direktionsverordnung treten auf den 1. Juni
 2006 in Kraft.
 
-43
-
 435.111.1
+
+44
 
 T1 Übergangsbestimmungen der Änderung vom 27.05.2011 *
 Art. T1-1 *
@@ -2472,11 +2509,12 @@ a
 mit bis zu 65 Franken bei einem Kursleitenden und mindestens acht
 Teilnehmenden,
 
+45
+
 435.111.1
 b
 c
 
-44
 mit bis zu 115 Franken bei zwei Kursleitenden und mindestens 16
 Teilnehmenden,
 mit bis zu 165 Franken bei drei Kursleitenden und mindestens 24
@@ -2518,9 +2556,9 @@ Die definitiven Beiträge an die Weiterbildungsangebote des Kursjahres 2020
 gemäss Artikel 76 berechnen sich aufgrund der jeweils geltenden Prozentsätze
 an die Gesamtkosten. Die Höchstbeträge je Kursstunde finden keine Anwendung.
 
-45
-
 435.111.1
+
+46
 
 2
 
@@ -2576,9 +2614,9 @@ des geltenden Prozentsatzes an die Kosten. Die Pauschalbeiträge je Kursstunde f
 Das zugesicherte Kostendach für einen im Zeitpunkt der Inkraftsetzung dieser
 Änderung gewährten Beitrag bleibt unverändert bestehen.
 
-435.111.1
+47
 
-46
+435.111.1
 
 T7 Übergangsbestimmungen der Änderung vom 25.02.2022 *
 Art. T7-1 * Beiträge an zielgruppen- und themenspezifische Weiterbildungsangebote im Kursjahr 2022
@@ -2609,9 +2647,9 @@ Bern, 6. April 2006
 
 Der Erziehungsdirektor: Annoni
 
-47
-
 435.111.1
+
+48
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2834,7 +2872,7 @@ BAG-Fundstelle
 11-87
 11-87
 
-435.111.1
+49
 Beschluss
 27.05.2011
 27.05.2011
@@ -2882,7 +2920,7 @@ Beschluss
 18.06.2013
 18.06.2013
 
-48
+435.111.1
 Inkrafttreten
 01.08.2011
 01.08.2011
@@ -3071,7 +3109,7 @@ BAG-Fundstelle
 13-57
 13-57
 
-49
+435.111.1
 Beschluss
 18.06.2013
 18.06.2013
@@ -3119,7 +3157,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-435.111.1
+50
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3308,7 +3346,7 @@ BAG-Fundstelle
 15-8
 15-8
 
-435.111.1
+51
 Beschluss
 12.12.2014
 12.12.2014
@@ -3356,7 +3394,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-50
+435.111.1
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -3545,9 +3583,9 @@ BAG-Fundstelle
 15-8
 15-8
 
-51
-
 435.111.1
+
+52
 
 Beschluss
 12.12.2014
@@ -3784,7 +3822,7 @@ geändert
 16-066
 16-066
 
-435.111.1
+53
 Beschluss
 20.10.2016
 20.10.2016
@@ -3832,7 +3870,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-52
+435.111.1
 Inkrafttreten
 01.11.2016
 01.11.2016
@@ -4021,7 +4059,7 @@ BAG-Fundstelle
 17-034
 17-034
 
-53
+435.111.1
 Beschluss
 30.06.2017
 30.06.2017
@@ -4069,7 +4107,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-435.111.1
+54
 Inkrafttreten
 01.08.2017
 01.08.2017
@@ -4258,9 +4296,9 @@ BAG-Fundstelle
 17-034
 17-034
 
-435.111.1
+55
 
-54
+435.111.1
 
 Beschluss
 30.06.2017
@@ -4466,9 +4504,9 @@ aufgehoben
 17-034
 18-014
 
-55
-
 435.111.1
+
+56
 
 Beschluss
 06.02.2018
@@ -4671,7 +4709,7 @@ geändert
 18-014
 19-007
 
-435.111.1
+57
 Beschluss
 25.01.2019
 25.01.2019
@@ -4719,7 +4757,7 @@ Beschluss
 25.01.2019
 25.01.2019
 
-56
+435.111.1
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -4908,7 +4946,7 @@ BAG-Fundstelle
 19-007
 19-007
 
-57
+435.111.1
 Beschluss
 25.01.2019
 25.01.2019
@@ -4956,7 +4994,7 @@ Beschluss
 30.03.2021
 30.03.2021
 
-435.111.1
+58
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -4970,8 +5008,8 @@ Inkrafttreten
 20.05.2020
 20.05.2020
 20.05.2020
-01.08.2020
 01.06.2020
+01.08.2020
 01.05.2021
 01.05.2021
 01.05.2021
@@ -5064,8 +5102,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -5145,7 +5183,7 @@ BAG-Fundstelle
 21-032
 21-032
 
-435.111.1
+59
 Beschluss
 30.03.2021
 30.03.2021
@@ -5169,8 +5207,19 @@ Beschluss
 30.11.2021
 25.02.2022
 25.02.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 
-58
+435.111.1
 Inkrafttreten
 01.05.2021
 01.05.2021
@@ -5194,6 +5243,17 @@ Inkrafttreten
 01.01.2022
 01.04.2022
 01.04.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 
 Element
 Art. 93 Abs. 5
@@ -5218,6 +5278,17 @@ Titel T6a
 Art. T6a-1
 Titel T7
 Art. T7-1
+Art. 22 Abs. 1
+Art. 22 Abs. 1, b
+Art. 22a Abs. 1
+Art. 33k Abs. 1, b
+Art. 35 Abs. 1, b
+Art. 35b Abs. 1
+Art. 35b Abs. 1, 1
+Art. 35b Abs. 1, 2
+Art. 35b Abs. 2
+Art. 59a
+Art. 59a Abs. 1
 
 Änderung
 geändert
@@ -5242,6 +5313,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 21-032
@@ -5266,10 +5348,21 @@ BAG-Fundstelle
 22-030
 22-021
 22-021
-
-59
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 
 435.111.1
+
+60
 
 Änderungstabelle - nach Artikel
 Element
@@ -5492,7 +5585,7 @@ BAG-Fundstelle
 19-007
 15-39
 
-435.111.1
+61
 Element
 Art. 3 Abs. 2
 Art. 3 Abs. 3
@@ -5540,7 +5633,7 @@ Art. 4d Abs. 2
 Art. 4d Abs. 2, a
 Art. 4d Abs. 2, b
 
-60
+435.111.1
 Beschluss
 20.10.2016
 01.05.2015
@@ -5729,7 +5822,7 @@ BAG-Fundstelle
 22-030
 22-030
 
-61
+435.111.1
 Element
 Art. 4d Abs. 2, c
 Art. 4d Abs. 2, c
@@ -5777,7 +5870,7 @@ Art. 9 Abs. 5
 Art. 10 Abs. 2
 Art. 10a
 
-435.111.1
+62
 Beschluss
 20.10.2016
 30.11.2021
@@ -5966,7 +6059,7 @@ BAG-Fundstelle
 21-032
 08-65
 
-435.111.1
+63
 Element
 Art. 11 Abs. 3
 Art. 11 Abs. 3
@@ -6007,14 +6100,14 @@ Art. 21e Abs. 3
 Titel 2.4
 Art. 22
 Art. 22 Abs. 1
+Art. 22 Abs. 1
 Art. 22 Abs. 1, a
+Art. 22 Abs. 1, b
 Art. 22 Abs. 1, b
 Art. 22 Abs. 2
 Art. 22 Abs. 3
-Art. 22 Abs. 3
-Art. 22 Abs. 4
 
-62
+435.111.1
 Beschluss
 30.06.2017
 30.03.2021
@@ -6055,12 +6148,12 @@ Beschluss
 12.12.2014
 12.12.2014
 30.06.2017
+22.06.2022
 30.06.2017
 30.06.2017
+22.06.2022
 30.06.2017
 27.05.2008
-30.06.2017
-30.06.2017
 
 Inkrafttreten
 01.08.2017
@@ -6102,12 +6195,12 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.08.2017
+01.08.2022
 01.08.2017
 01.08.2017
+01.08.2022
 01.08.2017
 01.08.2008
-01.08.2017
-01.08.2017
 
 Änderung
 geändert
@@ -6196,16 +6289,19 @@ BAG-Fundstelle
 15-8
 15-8
 17-034
+22-061
 17-034
 17-034
+22-061
 17-034
 08-65
-17-034
-17-034
 
-63
+435.111.1
 Element
+Art. 22 Abs. 3
+Art. 22 Abs. 4
 Art. 22a
+Art. 22a Abs. 1
 Art. 22a Abs. 1
 Art. 22b
 Art. 23
@@ -6247,14 +6343,14 @@ Titel 2.4.3
 Art. 33a
 Art. 33b
 Art. 33c
-Art. 33d
-Art. 33e
-Art. 33f
 
-435.111.1
+64
 Beschluss
+30.06.2017
+30.06.2017
 12.12.2014
 30.06.2017
+22.06.2022
 12.12.2014
 12.12.2014
 12.12.2014
@@ -6265,8 +6361,11 @@ Beschluss
 06.02.2018
 
 Inkrafttreten
+01.08.2017
+01.08.2017
 01.01.2015
 01.08.2017
+01.08.2022
 01.01.2015
 01.01.2015
 01.01.2015
@@ -6279,6 +6378,9 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -6289,8 +6391,11 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+17-034
+17-034
 15-8
 17-034
+22-061
 15-8
 15-8
 15-8
@@ -6337,9 +6442,6 @@ eingefügt
 18.06.2013
 27.05.2011
 27.05.2011
-18.06.2013
-18.06.2013
-18.06.2013
 18.06.2013
 18.06.2013
 18.06.2013
@@ -6370,9 +6472,6 @@ eingefügt
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
 
 eingefügt
 geändert
@@ -6395,9 +6494,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6428,12 +6524,12 @@ aufgehoben
 13-57
 13-57
 13-57
-13-57
-13-57
-13-57
 
-435.111.1
+65
 Element
+Art. 33d
+Art. 33e
+Art. 33f
 Art. 33g
 Art. 33h
 Art. 33i
@@ -6441,6 +6537,7 @@ Titel 2.4a
 Art. 33k
 Art. 33k Abs. 1
 Art. 33k Abs. 1, a
+Art. 33k Abs. 1, b
 Art. 33k Abs. 1, b
 Art. 33l
 Art. 33m
@@ -6475,21 +6572,21 @@ Art. 35 Abs. 1, a
 Art. 35 Abs. 1, a
 Art. 35 Abs. 1, a
 Art. 35 Abs. 1, b
-Art. 35 Abs. 1, b
-Art. 35 Abs. 1, b1
-Art. 35 Abs. 1, b1
-Art. 35 Abs. 1, c
 
-64
+435.111.1
 Beschluss
 18.06.2013
 18.06.2013
 18.06.2013
 18.06.2013
 18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
 30.06.2017
 30.06.2017
 30.06.2017
+22.06.2022
 18.06.2013
 18.06.2013
 12.12.2014
@@ -6523,20 +6620,20 @@ Beschluss
 30.06.2017
 25.01.2019
 27.05.2008
-30.06.2017
-30.06.2017
-25.01.2019
-27.05.2008
 
 Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2013
 01.08.2013
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2022
 01.08.2013
 01.08.2013
 01.01.2015
@@ -6570,17 +6667,17 @@ Inkrafttreten
 01.08.2017
 01.03.2019
 01.08.2008
-01.08.2017
-01.08.2017
-01.03.2019
-01.08.2008
 
 Änderung
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -6617,10 +6714,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
 13-57
@@ -6628,9 +6721,13 @@ BAG-Fundstelle
 13-57
 13-57
 13-57
+13-57
+13-57
+13-57
 17-034
 17-034
 17-034
+22-061
 13-57
 13-57
 15-8
@@ -6664,13 +6761,14 @@ BAG-Fundstelle
 17-034
 19-007
 08-65
-17-034
-17-034
-19-007
-08-65
 
-65
+435.111.1
 Element
+Art. 35 Abs. 1, b
+Art. 35 Abs. 1, b
+Art. 35 Abs. 1, b1
+Art. 35 Abs. 1, b1
+Art. 35 Abs. 1, c
 Art. 35 Abs. 2
 Art. 35 Abs. 2
 Art. 35 Abs. 3
@@ -6682,6 +6780,10 @@ Art. 35a Abs. 1
 Art. 35a Abs. 2
 Art. 35b
 Art. 35b Abs. 1
+Art. 35b Abs. 1
+Art. 35b Abs. 1, 1
+Art. 35b Abs. 1, 2
+Art. 35b Abs. 2
 Art. 35b Abs. 2
 Art. 35c
 Art. 36 Abs. 1
@@ -6704,19 +6806,14 @@ Landessprache"
 Art. 40 Abs. 1,
 Tabelle, "Prüfungsdauer
 schriftlich"
-Art. 40 Abs. 1,
-Tabelle, "Prüfungsdauer
-mündlich"
-Art. 40 Abs. 1,
-Tabelle, "Zweite
-Landessprache"
-Art. 40 Abs. 1a
-Art. 40 Abs. 1a
-Art. 40 Abs. 2
-Art. 41
 
-435.111.1
+66
 Beschluss
+30.06.2017
+22.06.2022
+30.06.2017
+25.01.2019
+27.05.2008
 12.12.2014
 30.06.2017
 12.12.2014
@@ -6728,7 +6825,11 @@ Beschluss
 30.06.2017
 12.12.2014
 30.06.2017
+22.06.2022
+22.06.2022
+22.06.2022
 30.06.2017
+22.06.2022
 25.01.2019
 12.12.2014
 12.12.2014
@@ -6747,6 +6848,11 @@ Beschluss
 06.02.2018
 
 Inkrafttreten
+01.08.2017
+01.08.2022
+01.08.2017
+01.03.2019
+01.08.2008
 01.01.2015
 01.08.2017
 01.01.2015
@@ -6758,7 +6864,11 @@ Inkrafttreten
 01.08.2017
 01.01.2015
 01.08.2017
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2017
+01.08.2022
 01.03.2019
 01.01.2015
 01.01.2015
@@ -6779,6 +6889,11 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6786,6 +6901,10 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -6807,6 +6926,11 @@ geändert
 umbenannt
 
 BAG-Fundstelle
+17-034
+22-061
+17-034
+19-007
+08-65
 15-8
 17-034
 15-8
@@ -6818,7 +6942,11 @@ BAG-Fundstelle
 17-034
 15-8
 17-034
+22-061
+22-061
+22-061
 17-034
+22-061
 19-007
 15-8
 15-8
@@ -6844,44 +6972,18 @@ umbenannt
 
 18-014
 
-06.02.2018
-
-01.02.2018
-
-eingefügt
-
-18-014
-
-06.02.2018
-
-01.02.2018
-
-umbenannt
-
-18-014
-
-06.02.2018
-25.01.2019
-30.06.2017
-12.12.2014
-
-01.02.2018
-01.03.2019
-01.08.2017
-01.01.2015
-
-eingefügt
-geändert
-geändert
-geändert
-
-18-014
-19-007
-17-034
-15-8
-
-435.111.1
+67
 Element
+Art. 40 Abs. 1,
+Tabelle, "Prüfungsdauer
+mündlich"
+Art. 40 Abs. 1,
+Tabelle, "Zweite
+Landessprache"
+Art. 40 Abs. 1a
+Art. 40 Abs. 1a
+Art. 40 Abs. 2
+Art. 41
 Art. 41 Abs. 1,
 Tabelle, "Zeichnen / Gestalten"
 Art. 42
@@ -6912,30 +7014,50 @@ Art. 47 Abs. 4
 Art. 47 Abs. 5
 Art. 47a
 Art. 47a Abs. 1
-Art. 47a Abs. 1,
-Tabelle, "Prüfungsdauer Ausrichtung
-Wirtschaft und
-Dienstleistungen,
-Typ Wirtschaft"
-Art. 47a Abs. 1,
-Tabelle, "übrige
-Ausrichtungen"
-Art. 47a Abs. 2
-Art. 48 Abs. 2
-Art. 49 Abs. 1
-Art. 49 Abs. 2
 
-66
+435.111.1
 Beschluss
-30.06.2017
+06.02.2018
 
 Inkrafttreten
-01.08.2017
+01.02.2018
 
 Änderung
-aufgehoben
+eingefügt
 
 BAG-Fundstelle
+18-014
+
+06.02.2018
+
+01.02.2018
+
+umbenannt
+
+18-014
+
+06.02.2018
+25.01.2019
+30.06.2017
+12.12.2014
+30.06.2017
+
+01.02.2018
+01.03.2019
+01.08.2017
+01.01.2015
+01.08.2017
+
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+
+18-014
+19-007
+17-034
+15-8
 17-034
 
 12.12.2014
@@ -7032,7 +7154,6 @@ aufgehoben
 06.02.2018
 12.12.2014
 30.06.2017
-30.06.2017
 
 01.04.2007
 01.08.2017
@@ -7040,7 +7161,6 @@ aufgehoben
 01.02.2018
 01.01.2015
 01.08.2017
-01.08.2017
 
 eingefügt
 geändert
@@ -7048,7 +7168,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-umbenannt
 
 07-38
 17-034
@@ -7056,38 +7175,21 @@ umbenannt
 18-014
 15-8
 17-034
-17-034
 
-30.06.2017
-
-01.08.2017
-
-umbenannt
-
-17-034
-
-30.06.2017
-06.03.2007
-12.12.2014
-12.12.2014
-
-01.08.2017
-01.04.2007
-01.01.2015
-01.01.2015
-
-geändert
-aufgehoben
-geändert
-geändert
-
-17-034
-07-38
-15-8
-15-8
-
-67
+435.111.1
 Element
+Art. 47a Abs. 1,
+Tabelle, "Prüfungsdauer Ausrichtung
+Wirtschaft und
+Dienstleistungen,
+Typ Wirtschaft"
+Art. 47a Abs. 1,
+Tabelle, "übrige
+Ausrichtungen"
+Art. 47a Abs. 2
+Art. 48 Abs. 2
+Art. 49 Abs. 1
+Art. 49 Abs. 2
 Art. 49a
 Art. 50
 Art. 50 Abs. 1
@@ -7120,22 +7222,32 @@ Art. 59 Abs. 2, a
 Art. 59 Abs. 2, a
 Art. 59 Abs. 2, b
 Art. 59 Abs. 2, b
-Art. 59 Abs. 2, c
-Art. 59 Abs. 2, c
-Art. 59a
-Art. 59a Abs. 1
-Art. 60
-Art. 62
-Art. 62
-Art. 62 Abs. 1
-Art. 63 Abs. 1
-Art. 63 Abs. 2
-Art. 63 Abs. 3
-Art. 64 Abs. 1
-Art. 65 Abs. 1
 
-435.111.1
+68
 Beschluss
+30.06.2017
+
+Inkrafttreten
+01.08.2017
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+17-034
+
+30.06.2017
+
+01.08.2017
+
+umbenannt
+
+17-034
+
+30.06.2017
+06.03.2007
+12.12.2014
+12.12.2014
 30.06.2017
 12.12.2014
 06.02.2018
@@ -7168,21 +7280,11 @@ Beschluss
 25.01.2019
 06.02.2018
 25.01.2019
-06.02.2018
-25.01.2019
-30.06.2017
-30.03.2021
-12.12.2014
-12.12.2014
-30.06.2017
-30.06.2017
-12.12.2014
-30.06.2017
-12.12.2014
-06.02.2018
-30.03.2021
 
-Inkrafttreten
+01.08.2017
+01.04.2007
+01.01.2015
+01.01.2015
 01.08.2017
 01.01.2015
 01.02.2018
@@ -7215,21 +7317,11 @@ Inkrafttreten
 01.03.2019
 01.02.2018
 01.03.2019
-01.02.2018
-01.03.2019
-01.08.2017
-01.05.2021
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.02.2018
-01.05.2021
 
-Änderung
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -7262,21 +7354,11 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 
-BAG-Fundstelle
+17-034
+07-38
+15-8
+15-8
 17-034
 15-8
 18-014
@@ -7309,22 +7391,24 @@ BAG-Fundstelle
 19-007
 18-014
 19-007
-18-014
-19-007
-17-034
-21-032
-15-8
-15-8
-17-034
-17-034
-15-8
-17-034
-15-8
-18-014
-21-032
 
-435.111.1
+69
 Element
+Art. 59 Abs. 2, c
+Art. 59 Abs. 2, c
+Art. 59a
+Art. 59a
+Art. 59a Abs. 1
+Art. 59a Abs. 1
+Art. 60
+Art. 62
+Art. 62
+Art. 62 Abs. 1
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 3
+Art. 64 Abs. 1
+Art. 65 Abs. 1
 Art. 65 Abs. 1, b
 Art. 65 Abs. 1, d
 Art. 66 Abs. 1, a
@@ -7355,6 +7439,198 @@ Art. 73 Abs. 1
 Art. 74
 Art. 74 Abs. 1, b
 Art. 74 Abs. 1, d
+
+435.111.1
+Beschluss
+06.02.2018
+25.01.2019
+30.06.2017
+22.06.2022
+30.03.2021
+22.06.2022
+12.12.2014
+12.12.2014
+30.06.2017
+30.06.2017
+12.12.2014
+30.06.2017
+12.12.2014
+06.02.2018
+30.03.2021
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+25.01.2019
+30.03.2021
+18.06.2013
+30.03.2021
+30.03.2021
+
+Inkrafttreten
+01.02.2018
+01.03.2019
+01.08.2017
+01.08.2022
+01.05.2021
+01.08.2022
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.02.2018
+01.05.2021
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.03.2019
+01.05.2021
+01.01.2014
+01.05.2021
+01.05.2021
+
+Änderung
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-014
+19-007
+17-034
+22-061
+21-032
+22-061
+15-8
+15-8
+17-034
+17-034
+15-8
+17-034
+15-8
+18-014
+21-032
+15-8
+11-87
+15-8
+11-87
+15-8
+11-87
+11-87
+11-87
+11-87
+15-8
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+15-8
+15-8
+11-87
+11-87
+15-8
+15-8
+19-007
+21-032
+13-57
+21-032
+21-032
+
+435.111.1
+Element
 Art. 74 Abs. 1, e
 Art. 74 Abs. 2
 Art. 74 Abs. 2
@@ -7370,198 +7646,6 @@ Art. 76 Abs. 3
 Art. 76 Abs. 3
 Art. 76 Abs. 4
 Art. 77 Abs. 1, e
-
-68
-Beschluss
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-12.12.2014
-27.05.2011
-27.05.2011
-12.12.2014
-12.12.2014
-25.01.2019
-30.03.2021
-18.06.2013
-30.03.2021
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-18.06.2013
-15.01.2008
-30.06.2017
-18.06.2013
-30.06.2017
-18.06.2013
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-18.06.2013
-30.03.2021
-
-Inkrafttreten
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.01.2015
-01.08.2011
-01.08.2011
-01.01.2015
-01.01.2015
-01.03.2019
-01.05.2021
-01.01.2014
-01.05.2021
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.01.2014
-01.03.2008
-01.08.2017
-01.01.2014
-01.08.2017
-01.01.2014
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.01.2014
-01.05.2021
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-15-8
-11-87
-15-8
-11-87
-15-8
-11-87
-11-87
-11-87
-11-87
-15-8
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-15-8
-15-8
-11-87
-11-87
-15-8
-15-8
-19-007
-21-032
-13-57
-21-032
-21-032
-21-032
-19-007
-21-032
-13-57
-08-13
-17-034
-13-57
-17-034
-13-57
-21-032
-21-032
-19-007
-21-032
-13-57
-21-032
-
-69
-Element
 Art. 77 Abs. 2
 Art. 77 Abs. 2, a
 Art. 77 Abs. 2, b
@@ -7592,24 +7676,24 @@ Titel 6.3
 Art. 90
 Art. 90
 Art. 91 Abs. 1
-Art. 91 Abs. 1a
-Art. 92 Abs. 1
-Art. 92 Abs. 2
-Art. 92 Abs. 3
-Art. 92 Abs. 4
-Art. 92a
-Art. 93 Abs. 1
-Art. 93 Abs. 1
-Art. 93 Abs. 2
-Art. 93 Abs. 3
-Art. 93 Abs. 3
-Art. 93 Abs. 5
-Art. 93 Abs. 5
-Art. 93a
-Art. 93a
 
-435.111.1
+70
 Beschluss
+30.03.2021
+25.01.2019
+30.03.2021
+18.06.2013
+15.01.2008
+30.06.2017
+18.06.2013
+30.06.2017
+18.06.2013
+30.03.2021
+30.03.2021
+25.01.2019
+30.03.2021
+18.06.2013
+30.03.2021
 18.06.2013
 30.03.2021
 30.03.2021
@@ -7630,6 +7714,21 @@ Beschluss
 12.12.2014
 
 Inkrafttreten
+01.05.2021
+01.03.2019
+01.05.2021
+01.01.2014
+01.03.2008
+01.08.2017
+01.01.2014
+01.08.2017
+01.01.2014
+01.05.2021
+01.05.2021
+01.03.2019
+01.05.2021
+01.01.2014
+01.05.2021
 01.01.2014
 01.05.2021
 01.05.2021
@@ -7653,6 +7752,21 @@ Inkrafttreten
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -7670,135 +7784,105 @@ geändert
 geändert
 
 BAG-Fundstelle
-13-57
-21-032
-21-032
 21-032
 19-007
 21-032
-11-87
-19-007
-21-032
-11-87
-11-87
 13-57
-13-57
-13-57
-11-87
-13-57
-13-57
-15-8
-
-27.05.2011
-30.03.2021
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-06.02.2018
-12.12.2014
-06.02.2018
-04.12.2019
-25.01.2019
-04.12.2019
-01.05.2015
-01.05.2015
-01.05.2015
-25.01.2019
-12.12.2014
-27.05.2015
-27.05.2015
-18.06.2013
-27.05.2015
-30.06.2017
-30.03.2021
-09.07.2020
-09.07.2020
-
-01.08.2011
-01.05.2021
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.02.2018
-01.01.2015
-01.02.2018
-01.01.2020
-01.03.2019
-01.01.2020
-01.07.2015
-01.07.2015
-01.07.2015
-01.03.2019
-01.01.2015
-01.01.2016
-01.01.2016
-01.08.2013
-01.01.2016
-01.08.2017
-01.05.2021
-01.06.2020
-01.08.2020
-
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-
-11-87
-21-032
-11-87
-11-87
-11-87
-11-87
-15-8
-18-014
-15-8
-18-014
-19-085
-19-007
-19-085
-15-39
-15-39
-15-39
-19-007
-15-8
-15-47
-15-47
-13-57
-15-47
+08-13
 17-034
+13-57
+17-034
+13-57
 21-032
-20-070
-20-070
+21-032
+19-007
+21-032
+13-57
+21-032
+13-57
+21-032
+21-032
+21-032
+19-007
+21-032
+11-87
+19-007
+21-032
+11-87
+11-87
+13-57
+13-57
+13-57
+11-87
+13-57
+13-57
+15-8
 
-435.111.1
+27.05.2011
+30.03.2021
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+06.02.2018
+12.12.2014
+06.02.2018
+04.12.2019
+
+01.08.2011
+01.05.2021
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.02.2018
+01.01.2015
+01.02.2018
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+11-87
+21-032
+11-87
+11-87
+11-87
+11-87
+15-8
+18-014
+15-8
+18-014
+19-085
+
+71
 Element
+Art. 91 Abs. 1a
+Art. 92 Abs. 1
+Art. 92 Abs. 2
+Art. 92 Abs. 3
+Art. 92 Abs. 4
+Art. 92a
+Art. 93 Abs. 1
+Art. 93 Abs. 1
+Art. 93 Abs. 2
+Art. 93 Abs. 3
+Art. 93 Abs. 3
+Art. 93 Abs. 5
+Art. 93 Abs. 5
+Art. 93a
+Art. 93a
 Art. 95 Abs. 2
 Titel T1
 Art. T1-1
@@ -7822,8 +7906,23 @@ Anhang 2
 Anhang 2
 Anhang 3
 
-70
+435.111.1
 Beschluss
+25.01.2019
+04.12.2019
+01.05.2015
+01.05.2015
+01.05.2015
+25.01.2019
+12.12.2014
+27.05.2015
+27.05.2015
+18.06.2013
+27.05.2015
+30.06.2017
+30.03.2021
+09.07.2020
+09.07.2020
 25.01.2019
 27.05.2011
 27.05.2011
@@ -7849,6 +7948,21 @@ Beschluss
 
 Inkrafttreten
 01.03.2019
+01.01.2020
+01.07.2015
+01.07.2015
+01.07.2015
+01.03.2019
+01.01.2015
+01.01.2016
+01.01.2016
+01.08.2013
+01.01.2016
+01.08.2017
+01.05.2021
+01.06.2020
+01.08.2020
+01.03.2019
 01.08.2011
 01.08.2011
 01.08.2013
@@ -7873,6 +7987,21 @@ Inkrafttreten
 
 Änderung
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -7896,6 +8025,21 @@ Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+19-007
+19-085
+15-39
+15-39
+15-39
+19-007
+15-8
+15-47
+15-47
+13-57
+15-47
+17-034
+21-032
+20-070
+20-070
 19-007
 11-87
 11-87
