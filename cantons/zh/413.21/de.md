@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/413.21-115.html"
+version: "2022-08-01"
+source: "https://zh.odat.ch/cc/413.21-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -196,9 +196,9 @@ Die Lehrperson hat das Recht, im Rahmen des Lehrplans, der Konventsbeschlüsse, 
 
 ## C. Schülerinnen und Schüler
 
-###### § 14[^4] Aufnahme
+###### § 14[^13] Aufnahme
 
-Der Regierungsrat legt die Bedingungen für die Aufnahme in die Mittelschulen fest. Die definitive Aufnahme ist vom Bestehen einer Prüfung und einer Probezeit abhängig.
+Der Regierungsrat legt die Bedingungen für die Aufnahme in die Mittelschulen fest. Die Vorleistungen der Schülerinnen und Schüler werden dabei angemessen berücksichtigt. Die definitive Aufnahme ist vom Bestehen einer Prüfung und einer Probezeit abhängig.
 
 ###### § 15[^4] Promotion
 
@@ -214,7 +214,7 @@ Die Leistungen der Schülerinnen und Schüler werden in Zeugnissen mit Noten bew
 
 <sup>1</sup> Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
 
-<sup>2</sup> Die Verordnung regelt das Absenzenwesen, die Gewährung von Jokertagen und die Dispensation vom Unterricht.[^13]
+<sup>2</sup> Die Verordnung regelt das Absenzenwesen, die Gewährung von Jokertagen und die Dispensation vom Unterricht.[^14]
 
 ###### § 18 Schulgemeinschaft
 
@@ -264,7 +264,7 @@ Die Schülerinnen und Schüler können grundsätzlich nach freier Wahl an eine S
 
 <sup>2</sup> Der Unterricht besteht aus obligatorischen und fakultativen Fächern. Er umfasst zudem besondere Unterrichtsformen und Veranstaltungen wie Fachwochen, Studientage, Exkursionen und Schulreisen.
 
-###### § 26a[^14] Spitalschulen
+###### § 26a[^15] Spitalschulen
 
 <sup>1</sup> Die von der für das Bildungswesen zuständigen Direktion bezeichneten Spitäler und Kliniken im Sinne der Gesundheitsgesetzgebung können für Mittelschülerinnen und Mittelschüler Unterricht anbieten.
 
@@ -274,7 +274,7 @@ Die Schülerinnen und Schüler können grundsätzlich nach freier Wahl an eine S
 
 <sup>1</sup> Der Bildungsrat erlässt auf Antrag der Schulkommission den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
 
-<sup>2</sup> Für Schülerinnen und Schüler, die im Anschluss an die Primarschule in eine kantonale Mittelschule aufgenommen wurden, findet in der 1. oder 2. Klasse eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltsführung, Werken und Nähen in der Form eines dreiwöchigen Internatskurses statt.[^15]
+<sup>2</sup> Für Schülerinnen und Schüler, die im Anschluss an die Primarschule in eine kantonale Mittelschule aufgenommen wurden, findet in der 1. oder 2. Klasse eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltsführung, Werken und Nähen in der Form eines dreiwöchigen Internatskurses statt.[^16]
 
 <sup>3</sup> Das Freifachangebot wird von der Schulleitung bestimmt.
 
@@ -290,7 +290,7 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>2</sup> Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen den Mittelschulen und übernimmt Koordinationsaufgaben.
 
-###### § 30a[^16] Mitwirkung der Lehrerschaft
+###### § 30a[^17] Mitwirkung der Lehrerschaft
 
 <sup>1</sup> Die an einer Mittelschule unterrichtenden Lehrpersonen bilden die Lehrpersonenkonferenz der Mittelschulen. Diese führt höchstens zwei Versammlungen jährlich während der Unterrichtszeit durch.
 
@@ -301,9 +301,9 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 - 1. zu Änderungen wesentlicher gesetzlicher Grundlagen,
 - 2. zu neuen Schulkonzepten.
 
-## F. Ausgleich behinderungsbedingter Erschwernisse[^17]
+## F. Ausgleich behinderungsbedingter Erschwernisse[^18]
 
-###### § 30b[^17]
+###### § 30b[^18]
 
 <sup>1</sup> Der Kanton trägt die Kosten zum Ausgleich behinderungsbedingter Erschwernisse für Schülerinnen und Schüler kantonaler Mittelschulen mit Wohnsitz im Kanton Zürich für:
 
@@ -315,17 +315,17 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>3</sup> Über die Finanzierung von Massnahmen mit Kostenfolge entscheidet die für das Bildungswesen zuständige Direktion. Über Massnahmen ohne Kostenfolge und über die Verwendung von Hilfsmitteln entscheidet die Schulleitung.
 
-## G.[^18] Finanzen
+## G.[^19] Finanzen
 
 ###### § 31 Finanzierung
 
 <sup>1</sup> Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert finanziert.
 
-<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^19]
+<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^20]
 
-<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^19]
+<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^20]
 
-###### § 31a[^14] Spitalschulen
+###### § 31a[^15] Spitalschulen
 
 <sup>1</sup> Der Kanton trägt die Unterrichtskosten für die Spitalschulen gemäss § 26 a für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich, die
 
@@ -380,7 +380,7 @@ Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligun
 
 <sup>3</sup> Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr erfüllt sind.
 
-###### § 37[^20] Finanzielle Leistungen
+###### § 37[^21] Finanzielle Leistungen
 
 <sup>1</sup> Der Kanton kann an nichtstaatliche Mittelschulen mit schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
 
@@ -388,7 +388,7 @@ Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligun
 
 <sup>3</sup> Die für das Bildungswesen zuständige Direktion verfügt die Höhe der Subvention und legt die Auflagen fest. Sie erhält Einblick in die Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
 
-###### § 38[^20] Aufsicht
+###### § 38[^21] Aufsicht
 
 Nichtstaatliche Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
 
@@ -400,7 +400,7 @@ Nichtstaatliche Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse an
 
 # 4. Teil: Rechtspflege
 
-###### § 39[^21] Rechtspflege
+###### § 39[^22] Rechtspflege
 
 <sup>1</sup> Entscheide der Schulorgane kantonaler Mittelschulen unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem Rekurs an die für das Bildungswesen zuständige Direktion.
 
@@ -427,10 +427,10 @@ Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze aufgehoben:
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^22]
-- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^22]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^23]
+- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^23]
 
-###### § 43[^19] Übergangsbestimmung
+###### § 43[^20] Übergangsbestimmung
 
 Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 
@@ -446,14 +446,15 @@ Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 [^10]: LS 413.211.
 [^11]: Eingefügt durch G vom 3. Februar 2014 (OS 69, 309; ABl 2013-07-05). In Kraft seit 1. August 2014.
 [^12]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-[^13]: Eingefügt durch G vom 16. April 2018 (OS 75, 348; ABl 2017-05-26). In Kraft seit 1. August 2020.
-[^14]: Eingefügt durch G über die Spitalschulen auf der Sekundarstufe II vom 2. September 2019 (OS 76, 564; ABl 2018-07-13). In Kraft seit 1. Januar 2022.
-[^15]: Fassung gemäss G vom 27. August 2012 (OS 71, 170; ABl 2011, 1302). In Kraft seit 1. August 2016.
-[^16]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^17]: Eingefügt durch G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
-[^18]: Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
-[^19]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^20]: In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^21]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^22]: Text siehe OS 55, 432.
-[^23]: LS 177.10.
+[^13]: Fassung gemäss G vom 27. April 2015 (OS 74, 350; ABl 2014-10-10). In Kraft seit 1. August 2022 (OS 76, 265).
+[^14]: Eingefügt durch G vom 16. April 2018 (OS 75, 348; ABl 2017-05-26). In Kraft seit 1. August 2020.
+[^15]: Eingefügt durch G über die Spitalschulen auf der Sekundarstufe II vom 2. September 2019 (OS 76, 564; ABl 2018-07-13). In Kraft seit 1. Januar 2022.
+[^16]: Fassung gemäss G vom 27. August 2012 (OS 71, 170; ABl 2011, 1302). In Kraft seit 1. August 2016.
+[^17]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^18]: Eingefügt durch G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
+[^19]: Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
+[^20]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^21]: In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^22]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^23]: Text siehe OS 55, 432.
+[^24]: LS 177.10.
