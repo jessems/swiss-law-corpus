@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2022-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220525/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220525-it-xml-2.xml"
+version: "2022-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220803/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220803-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 25 maggio 2022)
+dell’11 novembre 2015 (Stato 3 agosto 2022)
 
 Il Consiglio federale svizzero,
 
@@ -477,13 +477,13 @@ Allegato 5
 
 (art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b, 14 e 14*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^31]
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^31].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^32].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^32].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite.
 
 Allegato 6
 
@@ -527,7 +527,7 @@ Allegato 7
 [^28]: RS 946.202.1
 [^29]: RS 514.511
 [^30]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^31]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
-[^32]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^33]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
-[^34]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^31]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^32]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
+[^33]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^34]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
