@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2022-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220202/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220202-fr-xml-1.xml"
+version: "2022-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220803/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220803-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la durée du travail et du repos des conducteurs professionnel
 
 (Ordonnance sur les chauffeurs, OTR 1)
 
-du 19 juin 1995 (Etat le 2 février 2022)
+du 19 juin 1995 (Etat le 3 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -623,7 +623,7 @@ Sera puni de l’amende quiconque enfreint les dispositions sur le contrôle (ar
 
 <sup>3</sup> L’Office fédéral des routes détermine la forme et l’aspect des cartes de tachygraphe en accord avec les prescriptions internationales et les diffuse.[^140]
 
-<sup>4</sup> L’OFDF est compétent pour délivrer, retirer et déclarer non valables les cartes d’entreprises.[^141]
+<sup>4</sup> L’OFDF est compétent pour délivrer, retirer et déclarer non valables les cartes d’atelier.[^141]
 
 <sup>5</sup> L’Office fédéral des routes est compétent pour délivrer, retirer et déclarer non valables les cartes de conducteur et les cartes d’entreprises.[^142]
 
@@ -781,7 +781,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 [^138]: Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 1796).
 [^139]: Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 1796).
 [^140]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^141]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^141]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689). Erratum du 3 aôut 2022 (RO 2022 434).
 [^142]: Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
 [^143]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3239).
 [^144]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 335).
