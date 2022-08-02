@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2022-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220525/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220525-fr-xml-2.xml"
+version: "2022-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220803/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220803-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 25 mai 2022)
+du 11 novembre 2015 (État le 3 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -476,13 +476,13 @@ Annexe 5
 
 (art. 7, al. 1, 10, al. 1 et 2, 11, let. b, 14 et 14*a*)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^31]
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^31].
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^32].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^32].
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies.
 
 Annexe 6
 
@@ -526,7 +526,7 @@ Annexe 7
 [^28]: RS 946.202.1
 [^29]: RS 514.511
 [^30]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^31]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
-[^32]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^33]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^34]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^31]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^32]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
+[^33]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^34]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
