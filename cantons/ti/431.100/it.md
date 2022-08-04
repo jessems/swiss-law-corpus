@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.100"
 title: "Legge sugli aiuti allo studio"
 lang: "it"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218988/it"
+version: "2022-08-05"
+source: "https://www.lexfind.ch/tolv/219981/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21909"
 format: "pdf"
 ---
@@ -225,9 +225,9 @@ Limiti
 1Le borse di studio possono essere concesse a richiedenti che, nel corso dell’anno civile
 Art. 14
 d’inizio della formazione per la quale è richiesto il sostegno allo studio, non hanno ancora compiuto
-o non compiono il quarantesimo anno d’età.
+o non compiono il cinquantacinquesimo anno d’età.4
 2Le borse di studio per i richiedenti che seguono un master sono convertite in prestiti almeno in
-misura di un quarto ma fino a un massimo di un terzo. 4
+misura di un quarto ma fino a un massimo di un terzo. 5
 Condizioni particolari
 Art. 15
 Per le formazioni di grado terziario, il salario netto del richiedente che eccede fr. 6’000.–
@@ -243,7 +243,7 @@ b) un secondo ciclo di studio;
 c) la preparazione di un dottorato;
 d) i corsi postuniversitari;
 e) integrare o supplire la borsa di studio;
-f) i richiedenti che iniziano la formazione dopo il quarantesimo anno d’età.
+f) i richiedenti che iniziano la formazione dopo il cinquantacinquesimo anno d’età.6
 3Nello stanziamento del prestito di studio sono presi in considerazione la situazione economica
 personale e della famiglia, le spese da sostenere ed il credito annuo disponibile.
 4Il prestito di studio sommato con la borsa di studio o altra entrata certa non può superare i costi di
@@ -251,17 +251,20 @@ formazione riconosciuti ai sensi della presente legge e la tassa scolastica ecce
 massimo riconosciuto per studi all’estero meno l’eventuale importo a disposizione della famiglia per
 il finanziamento dell’istruzione dei figli. Il regolamento può prevedere eccezioni.
 Condizioni
+
+Cpv. modificato dalla L 30.5.2022; in vigore dal 5.8.2022 - BU 2022, 199.
+Cpv. modificato dalla L 25.6.2019; in vigore dal 1.6.2020 - BU 2019, 311.
+6 Lett. modificata dalla L 30.5.2022; in vigore dal 5.8.2022 - BU 2022, 199.
+4
+5
+
+4
+
+431.100
 1Il prestito di studio è concesso per un massimo di tre anni oltre la durata minima prevista
 Art. 17
 per l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o comportare
 una formazione di pari grado una sola volta.
-4
-
-4
-
-Cpv. modificato dalla L 25.6.2019; in vigore dal 1.6.2020 - BU 2019, 311.
-
-431.100
 2Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
 fr. 50’000.– per l’assolvimento dell’intera formazione. Di regola l’importo annuo non supera i fr.
 10’000.–.
@@ -284,7 +287,7 @@ sette anni, prorogabili fino a dieci per motivi giustificati, la restituzione de
 3A contare dal 1° gennaio dell’anno successivo alla conclusione o all’interruzione degli studi:
 a) i primi due anni sono esenti da interesse;
 b) dal terzo anno viene conteggiato un interesse sull’importo ancora scoperto al tasso d’interesse
-di ritardo per l’ammontare delle imposte ancora scoperte definito dal Consiglio di Stato.5
+di ritardo per l’ammontare delle imposte ancora scoperte definito dal Consiglio di Stato.7
 4Un periodo di tre anni consecutivi fuori corso viene considerato al pari di un’interruzione degli studi.
 5Il reddito percepito durante la formazione può comportare l’inizio del rimborso del prestito di studio.
 6Nel caso di oggettive difficoltà economiche, il prestito di studio può essere trasformato in borsa di
@@ -295,12 +298,10 @@ Sostegni della formazione professionale
 Sezione 1
 In generale
 Limite d’età
-1I sostegni della formazione professionale possono essere concessi a richiedenti che,
-Art. 19
+Art. 198 1I sostegni della formazione professionale possono essere concessi a richiedenti che,
 nel corso dell’anno civile d’inizio della formazione per la quale è richiesto il sostegno, non hanno
-ancora compiuto o non compiono il quarantesimo anno d’età.
-2Fanno eccezione i richiedenti che non hanno ancora compiuto 50 anni e che possono dimostrare
-di non aver potuto iniziare prima la formazione per ragioni familiari o per motivi giustificati.
+ancora compiuto o non compiono il cinquantacinquesimo anno d’età.
+2…
 Sezione 2
 Assegno di tirocinio
 Principi
@@ -316,20 +317,21 @@ secondo.
 ai costi dello studio.
 Sezione 3
 Assegno di riqualificazione professionale
-Principi
-
-5
+7
+8
 
 Lett. modificata dalla L 13.12.2018; in vigore dal 5.2.2019 - BU 2019, 36.
+Art. modificato dalla L 30.5.2022; in vigore dal 5.8.2022 - BU 2022, 199.
 5
 
 431.100
+
+Principi
 1L’assegno di riqualificazione è concesso annualmente ai richiedenti che hanno maturato
 Art. 22
 almeno due anni di esperienza lavorativa prima dell’inizio della nuova formazione.
 2Quattro anni d’attività professionale possono essere considerati al pari di un primo attestato
 federale di capacità.
-
 Condizioni particolari
 1L’assegno di riqualificazione può essere concesso sino alla copertura dei costi generali
 Art. 23
@@ -384,12 +386,12 @@ Art. 27
 criteri previsti al capitolo secondo.
 2Il salario netto del richiedente che eccede fr. 6’000.– annui viene computato quale suo contributo
 ai costi dello studio.
-Sezione 3
-Aiuto al perfezionamento professionale
+
 6
 
 431.100
-
+Sezione 3
+Aiuto al perfezionamento professionale
 Principi
 1L’aiuto al perfezionamento professionale può essere concesso per una qualifica
 Art. 28
@@ -440,46 +442,46 @@ allo stage ed il certificato d’esame conseguito.
 5La mancata trasmissione della documentazione richiesta comporta la restituzione immediata del
 prestito.
 Limite d’età
-Art. 31
-L’aiuto al perfezionamento linguistico può essere concesso a richiedenti che nel corso
-dell’anno civile d’inizio della formazione non hanno ancora compiuto o non compiano il
-cinquantesimo anno d’età.
+Art. 319 L’aiuto al perfezionamento linguistico può essere concesso a richiedenti che nel corso
+dell’anno civile d’inizio della formazione non hanno ancora compiuto o non compiono il
+cinquantacinquesimo anno d’età.
 Condizioni particolari
+9
+
+Art. modificato dalla L 30.5.2022; in vigore dal 5.8.2022 - BU 2022, 199.
+7
+
+431.100
 1L’importo massimo del prestito corrisponde alla sola tassa del corso, conteggiata quale
 Art. 32
 unico costo nel calcolo, considerando tuttavia il limite della spesa media previsto per un corso
 equivalente.
-
-7
-
-431.100
-2Della
-
-possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
+2Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
 convivente, si tiene conto in misura analoga a quanto previsto al capitolo secondo.
 3Il prestito è concesso in ragione di un importo minimo di fr. 1’000.– fino ad un massimo di fr.
 15’000.– per l’assolvimento di uno o più corsi linguistici.
 4Il prestito concesso a un richiedente minorenne deve essere approvato dai genitori e comporta per
 essi un impegno solidale di restituzione.
+
 Scambio individuale di allievi
-Art. 32a6 L’allievo che partecipa ad uno scambio individuale di allievi tra Cantoni per
+Art. 32a10 L’allievo che partecipa ad uno scambio individuale di allievi tra Cantoni per
 l’apprendimento del tedesco o del francese organizzato dal servizio di cui all’art. 71 della legge della
 scuola del 1° febbraio 1990 ha diritto alla copertura della metà dei costi di alloggio alle condizioni
 definite dal regolamento.
-Sezione 57
+Sezione 511
 Assegno di formazione terziaria sociosanitaria
 Principi
-Art. 32b8 1L’assegno di formazione terziaria sociosanitaria è concesso annualmente per
+Art. 32b12 1L’assegno di formazione terziaria sociosanitaria è concesso annualmente per
 consentire la frequenza scolastica nelle scuole del settore sociosanitario e delle cure
 infermieristiche.
 2È applicabile per analogia l’art. 13.
 3L’elenco delle formazioni riconosciute è stabilito dal Consiglio di Stato.
 Limite d’età
-Art. 32c9 L’assegno di formazione terziaria sociosanitaria può essere concesso a richiedenti che
+Art. 32c13 L’assegno di formazione terziaria sociosanitaria può essere concesso a richiedenti che
 nel corso dell’anno civile d’inizio della formazione non hanno ancora compiuto o non compiono il
-sessantaduesimo anno d’età.
+cinquantacinquesimo anno d’età.
 Condizioni particolari
-Art. 32d10 1L’assegno di formazione terziaria sociosanitaria può essere concesso sino alla
+Art. 32d14 1L’assegno di formazione terziaria sociosanitaria può essere concesso sino alla
 copertura dei costi generali e dei costi della formazione, calcolati secondo i seguenti criteri in deroga
 a quanto disposto dal capitolo secondo:
 a) minimo vitale, secondo modalità definite dal regolamento;
@@ -500,26 +502,28 @@ convivente, si tiene conto in misura analoga a quanto previsto nel capitolo seco
 Capitolo sesto
 Procedura
 Dipartimento competente
+
+Art. introdotto dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 147.
+Sezione introdotta dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+12 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+13 Art. modificato dalla L 30.5.2022; in vigore dal 5.8.2022 - BU 2022, 199; precedente modifica: BU 2022,
+116.
+14 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+10
+11
+
+8
+
+431.100
 1Le decisioni in materia di concessione, revoca, trasformazione e restituzione di aiuti allo
 Art. 33
 studio, abbandono di crediti, accertamento e modalità di rimborso, competono al Dipartimento
 designato dal Consiglio di Stato.
 2Una commissione consultiva nominata dal Dipartimento assiste le istanze competenti nell’esame
 di casi particolari ed esercita il controllo generale sulle finalità e sull’efficacia degli aiuti allo studio.
-Art. introdotto dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 147.
-Sezione introdotta dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
-8 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
-9 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
-10 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
-6
-7
-
-8
-
-431.100
 3Le unità amministrative cantonali competenti, gli istituti e gli organi scolastici collaborano per
-
 informare i possibili richiedenti e le loro famiglie.
+
 Richiesta
 1La richiesta di aiuto allo studio è presentata mediante un formulario secondo modalità
 Art. 34
@@ -573,14 +577,14 @@ un termine di 15 giorni.
 3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 4Ai ricorsi è applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 Riesame
+9
+
+431.100
 Art. 40
 Una decisione anteriore cresciuta in giudicato è sottoposta a riesame qualora il
 richiedente sia venuto a conoscenza di fatti nuovi rilevanti che non potevano essere prodotti in
 precedenza.
 Capitolo settimo
-9
-
-431.100
 Disposizioni finali
 Disposizioni esecutive
 Art. 41
@@ -594,10 +598,10 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 43
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore.11
+2Il Consiglio di Stato ne fissa l’entrata in vigore.15
 Pubblicata nel BU 2015, 184.
 
-11
+15
 
 10
 
