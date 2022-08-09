@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Verordnung des BLV vom 6. August 2021 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2022-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220716/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220716-de-xml-2.xml"
+version: "2022-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220810/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220810-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen gegen die Verschleppung <br>der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen
 
-vom 6. August 2021 (Stand am 16. Juli 2022)
+vom 6. August 2021 (Stand am 10. August 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -95,11 +95,11 @@ Anhang
 
 ## 1 Sperrzonen nach der Durchführungsverordnung (EU) 2021/605
 
-Die Mitgliedstaaten der EU und die dort geltenden Sperrzonen nach Artikel 2 Absatz 1 Buchstabe a sind in der folgenden Durchführungsverordnung festgelegt:
+Die Mitgliedstaaten der EU und die dort geltenden Sperrzonen nach Artikel 2 Absatz 1 Buchstabe a sind in die folgende Durchführungsverordnung festgelegt:
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsverordnung (EU) 2021/605 | Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/946, ABl. L 164 vom 20.6.2022, S. 23 |
+| Durchführungsverordnung (EU) 2021/605 | Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/1325, ABl. L 200 vom 29.7.2022, S. 109 |
 
 Im Anhang I des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des Virus der Afrikanischen Schweinepest in die folgenden drei Teile eingeteilt:
 
@@ -157,7 +157,13 @@ In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang I Teil III 
 
 Bulgarien
 
+Deutschland
+
 Italien
+
+Lettland
+
+Litauen
 
 Polen
 
@@ -167,28 +173,34 @@ Slowakei
 
 ## 2 Andere infizierte Zonen
 
-Die Mitgliedstaaten der EU sowie die infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687[^14], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in den folgenden Durchführungsbeschlüssen festgelegt:
+Die Mitgliedstaaten der EU sowie die infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687[^14], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind im folgenden Durchführungsbeschluss festgelegt:
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
 |---|---|
 | Durchführungsbeschluss (EU) 2022/920 | Durchführungsbeschluss (EU) 2022/920 der Kommission vom 13. Juni 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Italien, Fassung gemäss ABl. L 159 vom 14.6.2022, S. 90 |
-| Durchführungsbeschluss (EU) 2022/1189 | Durchführungsbeschluss (EU) 2022/1189 der Kommission vom 8. Juli 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Deutschland, Fassung gemäss ABl. L 184 vom 11.7.2022, S. 66 |
 
 In folgenden Mitgliedstaaten der EU bestehen solche infizierten Zonen:
-
-Deutschland
 
 Italien
 
 ## 3 Andere Sperrzonen
 
-Es gibt keine Mitgliedstaaten der EU mit Sperrzonen nach der Delegierten Verordnung (EU) 2020/687, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+Die Mitgliedstaaten der EU sowie die anderen Sperrzonen nach der Delegierten Verordnung (EU) 2020/687[^15], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in den folgenden Durchführungsbeschlüssen festgelegt:
+
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
+|---|---|
+| Durchführungsbeschluss (EU) 2022/921 | Durchführungsbeschluss (EU) 2022/921 der Kommission vom 13. Juni 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Deutschland, Fassung gemäss ABl. L 159 vom 14.6.2022, S. 94 |
+| Durchführungsbeschluss (EU) 2022/1189 | Durchführungsbeschluss (EU) 2022/1189 der Kommission vom 8. Juli 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Deutschland, Fassung gemäss ABl. L 184 vom 11.7.2022, S. 66 |
+
+In folgenden Mitgliedstaaten der EU bestehen solche Sperrzonen:
+
+Deutschland
 
 [^1]: SR 916.40
 [^2]: SR 916.443.11
 [^3]: SR 817.190
-[^4]: Fassung gemäss Ziff. I der V des BLV vom 30. Juni 2022, in Kraft seit 2. Juli 2022 (AS 2022 390).
-[^5]: Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/946, ABl. L 164 vom 20.6.2022, S. 23.
+[^4]: Fassung gemäss Ziff. I der V des BLV vom 8. Aug. 2022, in Kraft seit 10. Aug. 2022 (AS 2022 439).
+[^5]: Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/1325, ABl. L 200 vom 29.7.2022, S. 109.
 [^6]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
 [^7]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
 [^8]: Fassung gemäss Ziff. I der V des BLV vom 14. Jan. 2022, in Kraft seit 15. Jan. 2022 (AS 2022 9).
@@ -198,3 +210,4 @@ Es gibt keine Mitgliedstaaten der EU mit Sperrzonen nach der Delegierten Verordn
 [^12]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
 [^13]: [AS 2017 7647; 2018 2327, 3455, 3901; 2020 6405; 2021 200]
 [^14]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^15]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
