@@ -1,26 +1,26 @@
 ---
 jurisdiction: "NE"
 number: "414.113.2"
-title: "Arrêté fixant les montants des prestations dues par le fonds d’encouragement à la formation professionnelle initiale en mode dual pour l’année scolaire 2021-2022"
+title: "Arrêté fixant les montants des prestations dues par le fonds d’encouragement à la formation professionnelle initiale en mode dual pour l’année scolaire 2022-2023"
 lang: "fr"
-version: "2021-08-16"
-source: "https://www.lexfind.ch/tolv/208660/fr"
+version: "2022-08-15"
+source: "https://www.lexfind.ch/tolv/221263/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32308"
 format: "pdf"
 ---
 
 414.113.2
-30
-novembre
-2020
+6
+décembre
+2021
 
 Arrêté
 fixant les montants des prestations dues par le fonds
 d’encouragement à la formation professionnelle initiale en
-mode dual pour l’année scolaire 2021-2022
+mode dual pour l’année scolaire 2022-2023
 
 État en
-août 2021
+août 2022
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi instituant un fonds d’encouragement à la formation professionnelle
@@ -34,7 +34,7 @@ arrête :
 Article premier Les montants des prestations aux entreprises et institutions
 formatrices, prévues aux articles 14 et 15 de la loi instituant un fonds
 d’encouragement à la formation professionnelle initiale en mode dual (LFFD),
-du 27 mars 2019, sont fixés comme suit pour l’année scolaire 2021-2022 :
+du 27 mars 2019, sont fixés comme suit pour l’année scolaire 2022-2023 :
 a) pour
 les
 formations
@@ -43,9 +43,17 @@ CFC,
 dessinateurconstructeur/dessinatrice-constructrice
 industriel-le
 CFC,
-dessinateur/dessinatrice en construction microtechnique CFC, électronicienne CFC, informaticien-ne CFC, médiamaticien-ne CFC, polymécanicien-ne
-CFC, mécanicien-ne de production CFC, micromécanicien-ne CFC,
-horloger/horlogère de production CFC, horloger/horlogère CFC et qualiticienne en microtechnique CFC : 6'000 francs ;
+dessinateur/dessinatrice en construction microtechnique CFC, électronicienne CFC, informaticien-ne CFC, informaticien-ne d’entreprise CFC,
+opérateur/opératrice en informatique CFC, médiamaticien-ne CFC,
+polymécanicien-ne
+CFC,
+mécanicien-ne
+de
+production
+CFC,
+micromécanicien-ne CFC, horloger/horlogère de production CFC,
+horloger/horlogère CFC et qualiticien-ne en microtechnique CFC :
+6'000 francs ;
 b) pour les formations d’employé-e de commerce CFC et d’assistant-e de
 bureau AFP : 3'000 francs ;
 c) pour les formations d’assistant socio-éducatif/assistante socio-éducative
@@ -55,24 +63,24 @@ e) prestation complémentaire pour les maturités professionnelles intégrées :
 1'300 francs.
 Art. 2 L’arrêté fixant les montants des prestations dues par le fonds
 d’encouragement à la formation professionnelle initiale en mode dual pour
-l’année scolaire 2020-2021, du 7 janvier 20203), est abrogé.
-Art. 3
+l’année scolaire 2021-2022, du 30 novembre 20203), est abrogé.
 
-1
-
-Le présent arrêté entre en vigueur à la rentrée scolaire 2021-2022.
-
-FO 2020 No 49
+FO 2021 No 49
 1) RSN 414.113
 2) RSN 414.113.0
-3) FO 2020 N° 2
+3) FO 2020 N° 49
 
 1
 
 414.113.2
+Art. 3
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
-législation neuchâteloise.
+1
+
+Le présent arrêté entre en vigueur à la rentrée scolaire 2022-2023.
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 2
