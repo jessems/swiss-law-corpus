@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.211"
 title: "Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214805/de"
+version: "2022-08-15"
+source: "https://www.lexfind.ch/tolv/237260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18141"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung der Katholischen Synode betreffend die
 Besoldungen, Taggelder und Entschädigungen
 (Besoldungsverordnung)
-vom 13. Dezember 2001 (Stand 1. Januar 2022)
+vom 13. Dezember 2001 (Stand 15. August 2022)
 
 1. Grundlagen
 § 1
@@ -117,16 +117,12 @@ sowie die psychische und körperliche Belastung.
 
 Besoldungsverordnung
 
-§ 7
-
 188.211
 
+§ 7
 Zuordnung
-
-Für die Zuordnung der einzelnen Stellen gemäss Einreihungsplan ist auf landeskirchlicher Ebene der Kirchenrat zuständig.
+1 Für die Zuordnung der einzelnen Stellen gemäss Einreihungsplan ist auf landeskirchlicher Ebene der Kirchenrat zuständig.
 2 Für die Zuordnung auf Kirchgemeindeebene liegt die Zuständigkeit bei der Kirchenvorsteherschaft.
-1
-
 § 8
 Neuzuordnung bestehender Stellen
 1 Hat sich der Schwierigkeitsgrad einer Stelle derart verändert, dass sich eine Neuzuordnung rechtfertigt, so nimmt die Exekutive (der Kirchenrat beziehungsweise die
@@ -158,20 +154,17 @@ liegen.
 3
 
 188.211
-§ 13
 
 Besoldungsverordnung
 
+§ 13
 4. Qualifikationsstufen
-
-Ergibt die Qualifikation eines Stelleninhabers, der das zweite Maximum erreicht
+1 Ergibt die Qualifikation eines Stelleninhabers, der das zweite Maximum erreicht
 hat, lang andauernde, sehr gute Leistungen, so kann die Exekutive einen weiteren
 Anstieg um höchstens zwei gleichgrosse Stufen bis auf 139 % des Minimums der
 Besoldungsklasse gewähren.
 2 Der Aufstieg in die erste Qualifikationsstufe kann frühestens zwei Jahre nach dem
 Erreichen des zweiten Maximums erfolgen, derjenige in die zweite Qualifikationsstufe frühestens zwei Jahre nach dem Erreichen der ersten.
-1
-
 § 14
 Einweisung durch die Exekutive
 1 Die Exekutive entscheidet darüber, in welche Stufe jemand eingewiesen wird. Dabei stellt sie ab auf Fähigkeiten, Kenntnisse, bisherige Tätigkeit und Alter.
@@ -200,15 +193,11 @@ Leistungsabzug bis zu 8 % der Grundbesoldung (§ 19) vorgenommen werden.
 
 Besoldungsverordnung
 
-§ 19
-
 188.211
 
+§ 19
 Grundbesoldung
-
-Als Grundbesoldung gilt die nach Besoldungsklasse und Stufe ausgerichtete Besoldung.
-1
-
+1 Als Grundbesoldung gilt die nach Besoldungsklasse und Stufe ausgerichtete Besoldung.
 § 20
 Sozialzulagen: 1. Familienzulage
 1 Die Familienzulage richtet sich nach der jeweiligen Regelung für das Staatspersonal (Besoldungsverordnung1)).
@@ -297,7 +286,7 @@ in Ferien umwandeln.
 
 § 31
 Besoldung bei Militärdienst
-1 Die Angestellten haben Anspruch auf die volle Besoldung während des obligatorischen Militärdienstes. Die Exekutive kann Fälle besonders regeln, in denen die Dau er der Abwesenheit im Vergleich zur Dauer des Dienstverhältnisses unverhältnismässig wird.
+1 Die Angestellten haben Anspruch auf die volle Besoldung während des obligatorischen Militärdienstes. Die Exekutive kann Fälle besonders regeln, in denen die Dauer der Abwesenheit im Vergleich zur Dauer des Dienstverhältnisses unverhältnismässig wird.
 2 Dem Militärdienst gleichgestellt ist der zivile Ersatzdienst und der Zivilschutzdienst.
 3 Leistungen der Erwerbsersatzordnung fallen an den Arbeitgeber.
 4 Die Besoldung bei freiwilligem Militärdienst etc. ist gesondert zu regeln.
@@ -342,7 +331,7 @@ teilweise in die ordentliche Arbeitszeit fällt, bedarf einer Bewilligung der Ex
 keinen Anspruch auf zusätzliche Vergütung.
 § 38
 Ruhetage
-1 Die gesetzlichen Ruhetage sind diejenigen gemäss kantonaler Gesetzgebung. Fallen Ruhetage in die Ferien, erfolgt die Kompensation nach kantonalem Recht 1).
+1 Die gesetzlichen Ruhetage sind diejenigen gemäss kantonaler Gesetzgebung. Fallen Ruhetage in die Ferien, erfolgt die Kompensation nach kantonalem Recht1).
 § 39
 Freie Tage
 1 Zuständig für die Bewilligung von Freitagen oder Urlaub sowie Kompensationstagen ist die Exekutive.
@@ -370,19 +359,15 @@ RB 177.112
 
 Besoldungsverordnung
 
-§ 41
-
 188.211
 
+§ 41
 Fortbildung
-
-Die Arbeitnehmer haben sich regelmässig fortzubilden.
-Die Kosten für obligatorische Fortbildungskurse trägt der Arbeitgeber.
+1 Die Arbeitnehmer haben sich regelmässig fortzubilden.
+2 Die Kosten für obligatorische Fortbildungskurse trägt der Arbeitgeber.
 3 Die Fortbildung dient der Erweiterung der Fachkenntnisse.
 4 An Weiterbildungskosten, die keinen direkten Bezug zur Aufgabe oder zum
 Arbeitsbereich haben, kann sich der Arbeitgeber nach freiem Ermessen beteiligen.
-1
-2
 
 2.4. Leistungen bei Unfall und Krankheit
 § 42
@@ -391,7 +376,7 @@ Krankenversicherung
 des Arbeitnehmers (Krankenkasse).
 § 43
 Unfallversicherung
-1 Der Arbeitgeber versichert die Arbeitnehmer gegen Unfall gemäss den Vorschriften des Bundesgesetzes über die Unfallversicherung 1). Die Prämien für die NBUVersicherung werden zur Hälfte vom Arbeitgeber übernommen.
+1 Der Arbeitgeber versichert die Arbeitnehmer gegen Unfall gemäss den Vorschriften des Bundesgesetzes über die Unfallversicherung1). Die Prämien für die NBUVersicherung werden zur Hälfte vom Arbeitgeber übernommen.
 § 44
 Besoldung bei Krankheit und Unfall im ersten Jahr
 1 Bei Arbeitsunfähigkeit infolge Krankheit oder Unfall wird dem Arbeitnehmer vor
@@ -455,17 +440,14 @@ der Niederkunft.
 
 Besoldungsverordnung
 
-§ 47
-
 188.211
 
+§ 47
 Wiederherstellung, Härtefälle
-
-Bewirkt ein Rückfall im Zusammenhang mit einer Krankheit oder einem Unfall erneut eine Arbeitsunfähigkeit, wird der Anspruch auf Lohnfortzahlung anteilsmässig
+1 Bewirkt ein Rückfall im Zusammenhang mit einer Krankheit oder einem Unfall erneut eine Arbeitsunfähigkeit, wird der Anspruch auf Lohnfortzahlung anteilsmässig
 wiederhergestellt, wenn die volle Arbeitsleistung während mindestens eines Monates erfolgt ist.
 2 Bei einer teilweisen Wiederaufnahme der Arbeit findet eine anteilsmässige Wiederherstellung statt, wenn die Arbeitsleistung während mindestens sechs Monaten
 zusammenhängend und mit gleich bleibender oder steigender Arbeitsfähigkeit erfolgt.
-1
 
 3. Zwingende und nichtzwingende Bestimmungen
 § 48
@@ -497,19 +479,16 @@ RB 188.26
 11
 
 188.211
-§ 52
 
 Besoldungsverordnung
 
+§ 52
 Lohnfortzahlung im Krankheitsfall
-
-Die Verwaltungskommission der Pensionskasse der Katholischen Landeskirche
+1 Die Verwaltungskommission der Pensionskasse der Katholischen Landeskirche
 überprüft jährlich im Rahmen der Besoldungsmeldungen, ob die Kirchgemeinden im
 Sinne von § 44 ff. für die Lohnfortzahlung im Krankheitsfalle versichert sind und
 bei welcher Versicherung. Sie ist befugt, wenn nötig entsprechende Weisungen zu
 erlassen oder den Kirchenrat zu orientieren.
-1
-
 § 53
 Neuzuordnung Besitzstandwahrung
 1 Die Exekutiven nehmen die Neuzuordnung aller bestehenden Stellen vor sowie die
@@ -537,20 +516,26 @@ Erlass
 § 40 Abs. 1
 Anhang 4
 Anhang 4
-Anhang 6
+Anhang 5
 
 Beschluss
 13.12.2001
 30.06.2008
 28.10.2015
 25.11.2021
-28.10.2015
+13.06.2022
 
 Inkrafttreten
 01.01.2002
 01.01.2009
 01.08.2016
 01.01.2022
+15.08.2022
+
+Anhang 6
+
+28.10.2015
+
 01.08.2016
 
 Änderung
@@ -558,12 +543,15 @@ Erstfassung
 geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 
 Amtsblatt
 3/2002
 29/2008
 -50/2021
+26/2022
 --
 
 13
@@ -852,67 +840,64 @@ Besoldungsverordnung
 188.211
 
 Anhang 5
-Besoldungen, Sitzungsgelder und Entschädigungen des
-Kirchenrates sowie der Kapitelsdekane (Stand 1. Januar
-2002)
+Besoldungen und Entschädigungen des Kirchenrates und
+der richterlichen Behörden (Stand 13. Juni 2022)
 § 1
-Besoldung
+Kirchenrat
 1
-Der Präsident des Kirchenrates, die Kirchenräte sowie der Aktuar des Kirchenrates
-erhalten eine feste Besoldung nach Massgabe des minimalen Beschäftigungsgrades.
-Er wird von der Budgetkommission auf Antrag des Kirchenrates festgelegt.
+Die Mitglieder des Kirchenrats erhalten eine feste Besoldung nach Massgabe des im
+jeweiligen Aufgabenbereichs ausgewiesenen Beschäftigungsgrads. Die Finanzkommission legt auf Antrag des Kirchenrats die Summe der Beschäftigungsgrade aller
+Mitglieder fest. Der Kirchenrat teilt diese Summe im Verhältnis zur Arbeitsbelastung
+auf seine Mitglieder auf.
 2
-Bei der Festlegung der Besoldung nach Massgabe des Beschäftigungsgrades ist
-vom zweiten Maximum der obersten Besoldungsklasse auszugehen, wobei die Basisbesoldung für die Kirchenräte 115 %, für den Präsident des Kirchenrates 120 %
-und für den Aktuar des Kirchenrates 110 % des zweiten Maximums der obersten
-Besoldung beträgt.
+Die Besoldung basiert auf dem zweiten Maximum der obersten Besoldungsklasse.
 3
-Die Besoldungen für die Quästoren und Revisoren gemäss § 26 KOG 1) werden
-vom Kirchenrat festgelegt.
+Die Bestimmungen von § 20 bis § 50 gelten sinngemäss
 4
-Die Bestimmungen der § 20 bis § 50 gelten sinngemäss.
+Zusätzlich erhalten die Mitglieder des Kirchenrats Reisespesen für den Arbeitsweg
+vergütet. Die Vergütung richtet sich nach dem Spesenreglement 1).
 § 2
-Sitzungsgelder
-1
-Die Sitzungsgelder des Kirchenrates für die zusätzlichen Belastungen betragen:
-1.
-pro Stunde
-Fr. 55
-2.
-halber Tag
-Fr. 220
-3.
-ganzer Tag
-Fr. 330
-§ 3
-Übrige Funktionäre
-1
-Die Entschädigungen an die übrigen Funktionäre betragen:
-1.
-Mitglieder der Prüfungskommission für Theologen
-halber Tag
-ganzer Tag
 
-Fr. 160
-Fr. 220
+Richterliche Behörden
 
-1) RB 188.21
+1
+Die Mitglieder der Schlichtungsstelle und der Rekurskommission werden für ihre
+Tätigkeit im Stundenlohn entschädigt.
+2
+Der Stundenlohn wird basierend auf dem zweiten Maximum der obersten Besoldungsklasse plus 10 % geteilt durch 1877 Stunden errechnet.
+3
+Die Mitglieder sowie Sekretäre und Sekretärinnen der richterlichen Behörden, die
+über eine juristische Ausbildung gemäss § 42 Abs. 2 und § 45 Abs. 2 des Gesetzes der
+Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau
+(LKG) 2) verfügen, können bis zum Zweifachen des Stundenansatzes gemäss Abs. 2
+entschädigt werden.
+4
+Die Mitglieder der richterlichen Behörden sowie die Sekretäre und Sekretärinnen
+erhalten die Reisespesen vergütet. Die Vergütung richtet sich nach dem Spesenreglement.
+
+1)
+
+Abrufbar unter: https://www.kath-tg.ch/sites/default/files/website_content/kathlktg/Landeskirche/Rechtssammlung/Landeskirchl.%20Recht/Personal/Spesen/4%20%20Spesenreglement.pdf.
+2)
+RB 188.22
 
 1
 
 188.211
-2.
-
-2
+§ 3
 
 Besoldungsverordnung
 
-Kapitelsdekane
-für Verrichtungen in ihrer Funktion als Dekan und für Verrichtungen im Auftrage des Kirchenrates, insbesondere bei Amtsübergaben
-halber Tag
-Fr. 220
-ganzer Tag
-Fr. 330
+Experten und Expertinnen sowie Delegierte
+
+Experten und Expertinnen, die vom Kirchenrat oder von einer richterlichen Behörde beigezogen werden, werden im Stundenlohn gemäss § 2 Abs. 2 entschädigt.
+2
+Delegierte des Kirchenrats erhalten für die Ausübung ihres Mandats ein Sitzungsgeld
+gemäss den Ansätzen für Mitglieder von Synodalkommissionen (§ 1 Abs. 1 Ziff. 1
+lit. b Anhang 4 Besoldungsverordnung).
+1
+
+2
 
 Besoldungsverordnung
 
