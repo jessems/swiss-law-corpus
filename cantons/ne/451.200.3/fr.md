@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.3"
 title: "Règlement définissant les écolages et les émoluments du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2021-09-10"
-source: "https://www.lexfind.ch/tolv/210238/fr"
+version: "2022-08-15"
+source: "https://www.lexfind.ch/tolv/221282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12081"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ définissant les écolages et les émoluments du
 Conservatoire de musique neuchâtelois
 
 Etat au
-10 septembre 2021
+15 août 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 4 de la loi sur le Conservatoire de musique neuchâtelois (LCMN), du
@@ -413,6 +413,8 @@ Teneur selon A du 8 septembre 2021 (FO 2021 N° 36) avec effet au 10 septembre 2
 
 5
 
+451.200.3
+
 Supérieur
 
 EI 90' + EC
@@ -678,6 +680,8 @@ Carte multicours pour les adultes (45 min)
 
 7
 
+451.200.3
+
 Canton
 
 Hors canton
@@ -708,3 +712,365 @@ cours collectif
 8
 
 50.-
+
+451.200.3
+B.
+Annexe au règlement définissant les écolages et les émoluments du
+Conservatoire de musique neuchâtelois11)
+
+CHAPITRE PREMIER
+Ecolages de base (en francs et par semestre)
+Cursus école de musique
+Forfait Jeunes années*
+
+Initiation parent-enfant
+collectif (3 ans)
+Initiation musicale collectif
+(4 à 6 ans 1ère – 3ème
+année primaire)
+Initiation instrumentale
+collectif (4 à 6 ans)
+Préparatoire instrumental
+(4 à 6 ans)
+
+Dès 3 ans
+Canton
+
+Hors canton
+
+IPE 45’
+
+151.-
+
+297.-
+
+IM 45’ +
+EC
+
+151.-
+
+297.-
+
+II 45’ + EC
+
+151.-
+
+297.-
+
+EI 30’ + EC
+
+417.-
+
+1'464.-
+
+* L’âge est calculé au 31 juillet
+
+Forfait Classique /
+Jazz’n’Roll*
+
+Dès 7 ans,
+4ème
+primaire
+(selon âge
+défini dans le
+règlement des
+études)
+
+A partir
+de 30
+ans et
+plus
+Canton
+
+Elémentaire
+/ Moyen
+
+EI 30' + SO
+45’ + EC
+
+558.-
+
+1'776.-
+
+Elémentaire
+/ Moyen
+Secondaire
+I/
+Secondaire
+II
+Secondaire
+I/
+Secondaire
+II
+
+EI 45' + SO
+45’ + EC
+
+780.-
+
+2'500.-
+
+EI 45' + SO
+60’ + EC
+
+800.-
+
+2'560.-
+
+EI 60' + SO
+60’ + EC
+
+1'021.-
+
+3'285.-
+
+EI 60' + SO
+60’+ EC
+
+1'021.-
+
+Terminal
+
+11)
+
+Hors
+canton
+
+1'836.-
+
+3'285.-
+
+Introduit par A du 8 septembre 2021 (FO 2021 N° 36) avec effet au 15 août 2022
+
+9
+
+451.200.3
+
+Supérieur
+
+EI 60' + EC
+
+900.-
+
+1'620.-
+
+2'912.-
+
+Supérieur
+
+EI 90' + EC
+
+1'343.-
+
+2'419.-
+
+4'361.-
+
+Formation vocale initiale (8-12 ans)*
+
+Formation vocale
+initiale collectif
+
+FV 45’+ So + EC
+
+Canton
+
+Hors canton
+
+382.-/200.-**
+
+724.-
+
+**En plus, en cas d’inscription à un cours individuel
+Solfège à la carte (dès 7 ans)*
+Elémentaire / Moyen
+
+SO 45' + EC
+
+200.-
+
+Secondaire / Terminal –
+Jazz’n’Roll
+
+SO 60' + EC
+
+250.-
+
+SO 60’
+
+50.- par module
+
+Secondaire / Terminal - Modules
+De 18 à 29
+ans
+
+Formation aux adultes*
+
+À partir 30
+ans et plus
+
+Canton
+
+Pour tous
+les âges
+Hors canton
+
+Libre 30
+
+EI 30'+ EC
+
+548.-
+
+825.-
+
+1'464.-
+
+Libre 45
+
+EI 45' + EC
+
+815.-
+
+1'222.-
+
+2'188.-
+
+Libre 60
+
+EI 60' + EC
+
+1'081.-
+
+1'625.-
+
+2'912.-
+
+À partir de
+30 ans et
+plus
+
+Pour tous
+les âges
+
+Cours collectifs
+instrumentaux
+(groupes de 2 à 4 élèves –
+écolage non compris dans
+le forfait)*
+
+Jusqu'à
+17 ans
+
+De 18 à
+29 ans
+
+Hors
+canton
+
+Canton
+Musique de chambre –
+15’ par personne
+Ukulélé – 15’ par
+personne
+
+201.-
+
+241.-
+
+362.-
+
+724.-
+
+Ensembles, orchestres et chœurs
+Inclus dans le forfait pour les élèves inscrits à un cours individuel ou de solfège à la carte
+
+Ensembles et chœurs
+10
+
+201.-
+
+451.200.3
+
+Formation préprofessionnelle
+
+Formation complète
+
+Canton
+
+Hors canton***
+
+2’012.-
+
+24'144.-
+
+***Les étudiant-e-s hors canton ayant été accepté-e-s en formation PP bénéficient du tarif
+
+cantonal
+
+Cursus ACMN et AAAJU
+(selon les modalités définies par voie de concordat avec l’ACMN et l’AAAJU)
+
+Elémentaire et Moyen
+
+EI 30 min + SO 45’ + EC
+
+400.-
+
+Essai
+Bon pour une leçon de 30 minutes
+
+40.-
+
+Carte multicours pour les jeunes (30 min) / Cours instrumentaux et
+chant, individuels
+Canton
+
+Hors canton
+
+5 cours
+
+201.-
+
+402.-
+
+10 cours
+
+392.-
+
+795.-
+
+Carte multicours pour les adultes (45 min)
+Canton
+
+Hors canton
+
+5 cours
+
+402.-
+
+905.-
+
+10 cours
+
+785.-
+
+1'710.-
+
+CHAPITRE 2
+Emoluments (en francs)
+Immatriculation
+Inscription aux examens finaux des degrés terminal,
+supérieur et préprofessionnel
+
+50.-
+
+Désinscription tardive aux examens
+Délivrance d’un titre
+
+11
+
+451.200.3
+
+Immatriculation dans un nouveau cours collectif
+
+12
