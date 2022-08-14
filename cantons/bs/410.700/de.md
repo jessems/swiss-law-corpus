@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.700"
 title: "Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen"
 lang: "de"
-version: "2021-08-16"
-source: "https://www.lexfind.ch/tolv/223317/de"
+version: "2022-08-15"
+source: "https://www.lexfind.ch/tolv/223561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5172"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Schulen
 (Schullaufbahnverordnung, SLV)
 1)
 
-Vom 11. September 2012 (Stand 16. August 2021)
+Vom 11. September 2012 (Stand 15. August 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. a und b des Schulgesetzes vom 4. April 1929 2), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -2502,3 +2502,64 @@ Schulleitung nach schriftlicher Verwarnung die Versetzung in eine Klasse der all
 anordnen.
 
 1
+
+Schullaufbahnverordnung
+
+Anhang IV 410.700
+
+Anhang IV zur Schullaufbahnverordnung betreffend die Umsetzung der
+Motion Sandra Bothe und Konsorten betreffend «Lernbrücken für
+Lernlücken zum Ausgleich der Nachteile aufgrund der Corona-Schuljahre»
+(befristet bis am 29. Juni 2024) 1)
+§ 1.
+
+Verbleib im Leistungszug mit höheren Anforderungen nach dem 1. Semester der 1.
+Sekundarschulklasse in den Schuljahren 2022/23 und 2023/24:
+
+1
+
+Schülerinnen und Schüler der 1. Sekundarschulklasse der Schuljahre 2022/23 und 2023/24,
+die nach dem 1. Semester die Voraussetzungen für den Wechsel in einen Leistungszug mit tieferen
+Anforderungen gemäss § 63 SLV erfüllen, können bis Ende des Schuljahres im Leistungszug mit
+höheren Anforderungen verbleiben.
+2
+In das Zeugnis wird «Verbleib im Leistungszug gemäss Anhang IV zur Schullaufbahnverordnung»
+eingetragen.
+§ 2.
+
+Beförderung in der 1. Klasse des Gymnasiums oder der FMS im Schuljahr 2022/23
+
+1
+
+Für die Schülerinnen und Schüler der 1. Klasse des Gymnasiums oder der FMS, die auf Beginn
+desSchuljahres 2022/23 gemäss § 67 Abs. 1 oder Abs. 3 SLV provisorisch übergetreten sind, gelten für
+die Beförderung die Bestimmungen für definitiv in das Gymnasium oder die FMS übergetretene
+Schülerinnen und Schüler.
+2
+In das Zeugnis nach dem 1. Semester des Schuljahres 2022/23 in der FMS und am Ende des Schuljahres
+2022/23 im Gymnasium wird «Beförderung gemäss Anhang IV zur Schullaufbahnverordnung»
+eingetragen.
+§ 3.
+
+Definitiver Übertritt in das Gymnasium oder die FMS auf Beginn des Schuljahres 2023/24
+
+1
+
+Schülerinnen und Schüler der 3. Sekundarschulklasse des Schuljahres 2022/23, die in einem der beiden
+Zeugnisse die Berechtigung für den Übertritt nach den §§ 69 oder 70 erreichen, können auf Beginn des
+Schuljahres 2023/24 definitiv in das Gymnasium oder die FMS übertreten.
+2
+In das Zeugnis am Ende des Schuljahres 2022/23 wird «Berechtigung für den definitiven Übertritt
+gemäss Anhang IV zur Schullaufbahnverordnung» eingetragen.
+3
+Schülerinnen und Schüler der 3. Sekundarschulklasse des Schuljahres 2022/23, welche die freiwillige
+Aufnahmeprüfung nach § 57b Abs. 2 des Schulgesetzes bestanden haben, können auf Beginn des
+Schuljahres 2023/24 definitiv in das Gymnasium oder die FMS übertreten.
+4
+Im Entscheid über das Bestehen der freiwilligen Aufnahmeprüfung erfolgt der Hinweis «Berechtigung
+für den definitiven Übertritt gemäss Anhang IV zur Schullaufbahnverordnung».
+
+1)
+
+Eingefügt am 13. Dezember 2022, rückwirkend in Kraft ab 15. August 2022, befristet bis 29. Juni 2024
+(KB 17.12.2022)
