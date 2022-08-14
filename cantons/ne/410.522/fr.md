@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.522"
 title: "Arrêté concernant l'évaluation des apprentissages de l'élève dans le cycle 1"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/213407/fr"
+version: "2022-08-15"
+source: "https://www.lexfind.ch/tolv/221265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12387"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Arrêté
 concernant l'évaluation des apprentissages de l'élève
 dans le cycle 1
 
-Etat au
-25 mai 2021
+Etat en
+août 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -112,14 +112,15 @@ parents.
 
 Codes-principe
 
-Art. 7 A partir de la 3e année, les disciplines suivantes font l’objet d’un code de
-fin d’année inscrit dans le bulletin annuel:
+Art. 77) A partir de la 3e année, les disciplines suivantes font l’objet d’un code
+de fin d’année inscrit dans le bulletin annuel:
 a) français;
 b) mathématiques;
 c) sciences de la nature;
 d) sciences humaines et sociales;
 e) arts;
-f) corps et mouvement.
+f) corps et mouvement;
+g) médias, science informatique et usages en 3e année uniquement.
 
 Codes en fin de 3e Art. 8 1En fin de 3e année, la progression des apprentissages de l’élève fait
 année – évaluation
@@ -134,17 +135,12 @@ A: progresse facilement dans ses apprentissages;
 B: progresse dans ses apprentissages de manière satisfaisante;
 C: progresse dans ses apprentissages avec un peu de difficulté;
 D: progresse dans ses apprentissages avec beaucoup de difficulté.
-Codes en fin de 4e Art. 9 1En fin de 4e année, les apprentissages de l’élève font l’objet de codes
-année – évaluation sous forme de lettres A, B, C ou D qui ont une valeur certificative.
-certificative
-
-Ils signifient que les apprentissages de l’élève:
-
-2
 
 5)
 
 6)
+
+7)
 
 2
 
@@ -154,8 +150,17 @@ les attributions et l'organisation des départements et de la chancellerie d'Ét
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
 immédiat.
+Teneur selon A du 17 août 2022 (FO 2022 N° 33) avec effet au début de l’année scolaire 20222023
 
 410.522
+Codes en fin de 4e Art. 9 1En fin de 4e année, les apprentissages de l’élève font l’objet de codes
+année – évaluation sous forme de lettres A, B, C ou D qui ont une valeur certificative.
+certificative
+
+Ils signifient que les apprentissages de l’élève:
+
+2
+
 A: dépassent les attentes de fin de cycle;
 B: répondent aux attentes de fin de cycle;
 C: répondent dans leur majeure partie aux attentes de fin de cycle;
@@ -164,7 +169,7 @@ D: ne répondent pas aux attentes de fin de cycle.
 besoins éducatifs
 particuliers
 
-Art. 107) Pour l’élève ayant des besoins éducatifs particuliers, les membres du
+Art. 108) Pour l’élève ayant des besoins éducatifs particuliers, les membres du
 corps enseignant-e et de direction concernés doivent tenir compte, dans
 l'évaluation de ses apprentissages, des éventuelles mesures d'adaptation dont
 il bénéficie selon les dispositions cantonales en vigueur.
@@ -224,21 +229,16 @@ Le code D en français ou en mathématiques entraîne la non-promotion.
 Décision de
 promotion ou de
 non-promotion
-
-Art. 158) 1Au terme du cycle 1, l’autorité scolaire compétente décide, sur
-proposition de l'enseignant-e, de la promotion ou de la non-promotion des
-élèves.
-
-7)
-
 8)
 
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 
 3
 
 410.522
+Art. 159) 1Au terme du cycle 1, l’autorité scolaire compétente décide, sur
+proposition de l'enseignant-e, de la promotion ou de la non-promotion des
+élèves.
 Avant toute décision de non-promotion, l’enseignant-e prend contact avec les
 représentants légaux et les avise de la situation au cours d’un entretien
 personnel.
@@ -248,7 +248,7 @@ Décision de
 promotion par
 dérogation
 
-Art. 169) 1Au terme du cycle 1, en dérogation des conditions de promotion
+Art. 1610) 1Au terme du cycle 1, en dérogation des conditions de promotion
 précitées, une promotion par dérogation peut être décidée dans les cas
 particuliers suivants:
 a) un élève non francophone scolarisé dans le canton depuis une durée
@@ -280,7 +280,7 @@ Communication avec les parents
 Séance des
 parents
 
-Art. 1810) 1Une séance de parents est organisée avant les vacances
+Art. 1811) 1Une séance de parents est organisée avant les vacances
 d'automne.
 2
 
@@ -293,9 +293,19 @@ d'évaluation:
 principe et
 organisation
 
-Art. 1911) 1L’enseignant-e rencontre les parents de l’élève au moins une fois
+Art. 1912) 1L’enseignant-e rencontre les parents de l’élève au moins une fois
 par année, en principe entre les mois de janvier et de mai, afin de les informer
 de l’état de la progression des apprentissages de leur enfant.
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+10) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+11) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
+12) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
+9)
+
+4
+
+410.522
 Pour expliquer la progression des apprentissages, l’enseignant-e se
 base:
 2
@@ -303,22 +313,13 @@ base:
 a) en 1ère année, sur les traces significatives des progressions des
 apprentissages récoltées et le document officiel « Activités et
 apprentissages»;
-
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-10) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
-11) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
-9)
-
-4
-
-410.522
 b) de la 2e à la 4e année, sur les traces significatives des progressions des
 apprentissages récoltées et sur les documents officiels «Activités et
 apprentissages» et «Evaluation-bilan».
 Documents
 officiels
 
-Art. 2012) 1Afin d’harmoniser la forme de l’évaluation et sa communication, le
+Art. 2013) 1Afin d’harmoniser la forme de l’évaluation et sa communication, le
 service édite les supports cantonaux que sont le document "Activités et
 apprentissages", le document "Evaluation-bilan" et le bulletin scolaire contenant
 les documents de fin d’année.
@@ -330,7 +331,7 @@ l’utilisation est obligatoire.
 
 Leur forme et leur structure sont définies par le service.
 
-Art. 2113)
+Art. 2114)
 Art. 22 1Le bulletin scolaire est remis à l'élève lors de son entrée dans l'école
 publique neuchâteloise.
 2
@@ -356,20 +357,24 @@ peuvent être insérés dans le bulletin scolaire.
 
 CHAPITRE 6
 Dispositions transitoires et finales
-Art. 2314)
+Art. 2315)
 Entrée en vigueur
 et publication
 
 Art. 24 1Le présent arrêté entre en vigueur à la rentrée d'août de l'année
 scolaire 2014-2015.
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+14) Abrogé par A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+15) Abrogé par A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+13)
+
+5
+
+410.522
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-13) Abrogé par A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-14) Abrogé par A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-12)
-
-5
+6
