@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.524"
 title: "Arrêté concernant le cycle 2 et l’évaluation des apprentissages de l’élève dans les années 5 à 7 de la scolarité obligatoire"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/215583/fr"
+version: "2022-08-15"
+source: "https://www.lexfind.ch/tolv/222653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12454"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Arrêté
 concernant le cycle 2 et l’évaluation des apprentissages
 de l’élève dans les années 5 à 7 de la scolarité obligatoire 1)
 
-Etat au
-25 mai 2021
+Etat en
+août 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
@@ -125,7 +125,8 @@ g) géographie (GEO);
 h) arts visuels (AVI);
 i) musique (MUS);
 j) activités créatrices et manuelles (ACM);
-k) éducation physique (EPH).
+k) éducation physique (EPH)
+l) médias, science informatique et usages (MIU) en 7e année uniquement.
 3
 
 L'autorité scolaire communale ou intercommunale, d'entente avec le service,
@@ -147,12 +148,11 @@ digitalisation et des sports organise des épreuves de référence qui contribue
 
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017, A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
+et A du 17 août 2022 (FO 2022 N° 33) avec effet au début de l’année scolaire 2022-20223
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
 
 410.524
 entre autres moyens, à mesurer l'acquisition de connaissances et de
@@ -219,12 +219,13 @@ moins une fois par année, entre les mois de février et de mai, afin de les
 informer, en s'appuyant sur le classeur et le bilan, de l'état de la progression des
 apprentissages de l’élève.
 
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+10) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 11) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 12) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 13) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
 14) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-10)
 
 3
 
@@ -235,7 +236,7 @@ Réforme du cycle
 2
 
 Art. 1515) 1Les dispositions spécifiques régissant l’organisation, les modalités
-d’appréciation du travail des élèves et les critères de promotion de la 8e anée.
+d’appréciation du travail des élèves et les critères de promotion de la 8e année.
 
 Entrée en vigueur
 et publication
