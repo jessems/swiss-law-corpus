@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Convenzione del 9 settembre 2021 sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera"
 lang: "it"
-version: "2022-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220221/it/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220221-it-xml-1.xml"
+version: "2022-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220816/it/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220816-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Convenzione<br>sul coordinamento della sicurezza sociale <br>tra il Regno Unito 
 
 Conclusa il 9 settembre 2021<br>Applicata provvisoriamente mediante scambio di note il 1° novembre 2021
 
-(Stato 21 febbraio 2022)
+(Stato 16 agosto 2022)
 
 La Confederazione Svizzera («Svizzera») <br>e <br>il Regno Unito di Gran Bretagna e Irlanda del Nord («Regno Unito»)<br>(insieme «gli Stati» e singolarmente «lo Stato»),
 
@@ -133,7 +133,7 @@ In deroga al paragrafo 3, il Regno Unito applica le disposizioni della presente 
 
 <sup>(1)</sup> La presente convenzione si applica alle persone che soggiornano legalmente in Svizzera o nel Regno Unito.
 
-<sup>(2)</sup> Il paragrafo 1 lascia impregiudicati i diritti a prestazioni in denaro relativi a precedenti periodi di soggiorno legale delle persone di cui all’articolo 2.
+<sup>(2)</sup> Il paragrafo 1 del presente articolo lascia impregiudicati i diritti a prestazioni in denaro relativi a precedenti periodi di soggiorno legale delle persone di cui all’articolo 2.[^3]
 
 ###### Art. 4 Situazioni transfrontaliere
 
@@ -244,7 +244,7 @@ Fatti salvi gli articoli 14–17:
 
 <sup>(5)</sup> Un’attività svolta dagli equipaggi di condotta e di cabina addetti a servizi di trasporto aereo passeggeri o merci è considerata un’attività svolta nello Stato in cui è situata la base di servizio.
 
-- (6) (a) I familiari che risiedono o dimorano con una persona soggetta alla legislazione di uno Stato a seguito dell’applicazione dell’articolo 14 paragrafo 3 lettera b o dell’articolo 17 sono anch’essi soggetti alla legislazione di tale Stato.
+- (6) (a)[^4] I familiari che risiedono o dimorano con una persona soggetta alla legislazione di uno Stato a seguito dell’applicazione del paragrafo 3 lettera b, dell’articolo 14 o dell’articolo 17 sono anch’essi soggetti alla legislazione di tale Stato.
 - (b) La lettera a non si applica ai familiari che esercitano un’attività subordinata o autonoma oppure sono pubblici dipendenti.
 
 ###### Art. 14 Lavoratori distaccati
@@ -813,7 +813,7 @@ Gli allegati (incluse le appendici) costituiscono parte integrante della present
 
 # Titolo V: Disposizioni transitorie e finali
 
-###### Art. 72[^3] Entrata in vigore
+###### Art. 72[^5] Entrata in vigore
 
 La presente convenzione entra in vigore il primo giorno del terzo mese successivo alla data di ricevimento dell’ultima delle notifiche scritte degli Stati secondo cui essi soddisfano tutti i requisiti legali e costituzionali per l’entrata in vigore della presente convenzione.
 
@@ -856,7 +856,7 @@ Per determinare il diritto a prestazioni ai sensi della presente convenzione, oc
 
 ###### Art. 77 Relazioni con la convenzione del 1968
 
-<sup>(1)</sup> La convenzione del 1968[^4] tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Svizzera («Convenzione del 1968») continua ad applicarsi all’Isola di Man, a Jersey, Guernsey, Alderney, Herm e Jethou.
+<sup>(1)</sup> La convenzione del 1968[^6] tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Svizzera («Convenzione del 1968») continua ad applicarsi all’Isola di Man, a Jersey, Guernsey, Alderney, Herm e Jethou.
 
 <sup>(2)</sup> Fatto salvo il paragrafo 3, la convenzione del 1968 cessa di applicarsi, dalla data di entrata in vigore della presente convenzione, all’Inghilterra, alla Scozia, al Galles e all’Irlanda del Nord.
 
@@ -1112,7 +1112,7 @@ Regno Unito
 
 Svizzera
 
-- (a) Le prestazioni complementari (legge federale del 6 ottobre 2006[^5] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità) e le prestazioni analoghe previste dalle legislazioni cantonali.
+- (a) Le prestazioni complementari (legge federale del 6 ottobre 2006[^7] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità) e le prestazioni analoghe previste dalle legislazioni cantonali.
 - (b) Le prestazioni non contributive di tipo misto in caso di disoccupazione, previste dalle legislazioni cantonali.
 
 ## Parte 2 Prestazioni per l’assistenza a lungo termine (art. 6 par. 4 lett. d)
@@ -1129,7 +1129,7 @@ Regno Unito
 
 Svizzera
 
-Gli assegni per grandi invalidi previsti dalla legge federale svizzera del 19 giugno 1959[^6] sull’assicurazione per l’invalidità (LAI) e dalla legge federale del 20 dicembre 1946[^7] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’8 ottobre 1999[^8].
+Gli assegni per grandi invalidi previsti dalla legge federale svizzera del 19 giugno 1959[^8] sull’assicurazione per l’invalidità (LAI) e dalla legge federale del 20 dicembre 1946[^9] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’8 ottobre 1999[^10].
 
 ## Parte 3 Pagamenti collegati a un settore di sicurezza sociale elencato all’articolo 6 paragrafo 1 che sono erogati per coprire le spese di riscaldamento durante la stagione fredda (art. 6 par. 4 lett. f)
 
@@ -1187,7 +1187,7 @@ Regno Unito
 - (3) (a) Ai fini del calcolo del fattore di reddito per determinare il diritto alle prestazioni previste dalla legislazione del Regno Unito, per ogni settimana di occupazione in qualità di lavoratore subordinato in base alla legislazione svizzera, iniziata nel corso dell’anno fiscale di riferimento ai sensi della legislazione del Regno Unito, si considera che l’interessato abbia versato contributi come lavoratore subordinato o abbia percepito redditi che hanno dato luogo al pagamento di contributi, sulla base di redditi equivalenti a due terzi del limite più elevato dei redditi relativi all’anno fiscale.
 - (b)
   Ai fini dell’articolo 49 paragrafo 1 lettera b della presente convenzione, qualora:
-  - (i) in un anno fiscale a decorrere dal 6 aprile 1975, un lavoratore subordinato abbia maturato periodi di assicurazione, occupazione o residenza esclusivamente in Svizzera e, a norma del punto 1 del presente paragrafo, quell’anno risulti conteggiato ai sensi della legislazione del Regno Unito per l’applicazione dell’articolo 49 paragrafo 1 lettera b punto i della presente convenzione, l’interessato è considerato assicurato per 52 settimane in quell’anno in Svizzera;
+  - (i) in un anno fiscale a decorrere dal 6 aprile 1975, un lavoratore subordinato abbia maturato periodi di assicurazione, occupazione o residenza esclusivamente in Svizzera e, a norma della lettera a del presente paragrafo, quell’anno risulti conteggiato ai sensi della legislazione del Regno Unito per l’applicazione dell’articolo 49 paragrafo 1 lettera b punto i della presente Convenzione, l’interessato è considerato assicurato per 52 settimane in quell’anno in Svizzera;
   - (ii) un anno fiscale a decorrere dal 6 aprile 1975 non sia conteggiato ai sensi della legislazione del Regno Unito per l’applicazione dell’articolo 49 paragrafo 1 lettera b punto i della presente convenzione, non si tiene conto dei periodi di assicurazione, occupazione o residenza maturati in quell’anno.
 - (c) Ai fini della conversione di un fattore di reddito in periodi di assicurazione, il fattore di reddito ottenuto durante l’anno fiscale in questione ai sensi della legislazione del Regno Unito è diviso per il limite di reddito inferiore fissato per tale anno fiscale. Il risultato è espresso con un numero intero, tralasciando i decimali. La cifra così ottenuta è considerata rappresentare il numero di settimane di assicurazione maturate ai sensi della legislazione del Regno Unito durante tale anno, restando inteso che tale cifra non può superare il numero di settimane durante le quali, nel corso di tale anno, l’interessato è stato soggetto a detta legislazione.
 - (d) Sebbene il percepimento dell’assegno di genitore vedovo o dell’assegno per il lutto (aliquota più alta) sia subordinato al diritto a prestazioni familiari del Regno Unito, la persona che soddisfa tutti gli altri criteri di ammissibilità e che avrebbe diritto a percepire assegni familiari britannici se essa, o il figlio in questione, risiedesse nel Regno Unito, potrà richiedere l’assegno di genitore vedovo o l’assegno per il lutto (aliquota più alta) in conformità della presente convenzione, nonostante il fatto che la prestazione per figli a carico del Regno Unito sia esclusa dall’ambito di applicazione della presente convenzione a norma dell’articolo 6 paragrafo 4 lettera g.
@@ -1196,7 +1196,7 @@ Svizzera
 
 - (1) (a) L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti come anche l’articolo 1 della legge federale sull’assicurazione per l’invalidità, che disciplinano l’assicurazione facoltativa per questi ambiti assicurativi per i cittadini svizzeri che risiedono in uno Stato membro dell’Unione europea o dell’Associazione europea di libero scambio, si applicano ai cittadini svizzeri e ai cittadini di uno Stato membro dell’Unione europea, allorché tali persone dichiarino la loro adesione all’assicurazione facoltativa entro e non oltre un anno a decorrere dal giorno in cui esse hanno cessato di essere assicurate nell’ambito dell’assicurazione svizzera per la vecchiaia, i superstiti e l’invalidità dopo un periodo assicurativo ininterrotto di almeno cinque anni.
 - (b) Quando una persona cessa di essere assicurata nell’ambito dell’assicurazione svizzera per la vecchiaia, i superstiti e l’invalidità dopo un periodo assicurativo ininterrotto di almeno cinque anni, essa ha diritto a continuare l’assicurazione con l’accordo del datore di lavoro qualora essa lavori nel Regno Unito per conto di un datore di lavoro in Svizzera, e qualora essa ne faccia domanda entro un termine di sei mesi a decorrere dal giorno in cui ha cessato di essere assicurata.
-- (c) Se in virtù dell’articolo 13 paragrafo 6 la legislazione svizzera è applicabile al coniuge e ai figli, questi sono assicurati nell’ambito dell’assicurazione svizzera per la vecchiaia, i superstiti e l’invalidità.
+- (c) Se in virtù dell’articolo 13 paragrafo 6 della presente Convenzione la legislazione svizzera è applicabile al coniuge e ai figli, questi sono assicurati nell’ambito dell’assicurazione svizzera per la vecchiaia, i superstiti e l’invalidità.
 
 (2) Le disposizioni giuridiche svizzere che disciplinano l’assicurazione malattie obbligatoria si applicano alle persone soggette alle disposizioni giuridiche svizzere in virtù del titolo II della presente convenzione e alle persone per le quali la Svizzera è lo Stato competente secondo gli articoli 27 e 28 della presente convenzione, anche se esse non sono residenti in Svizzera.
 
@@ -1208,9 +1208,11 @@ I cittadini del Regno Unito hanno diritto, alle stesse condizioni dei cittadini 
 
 [^1]: RS 0.142.301
 [^2]: RS 0.142.40
-[^3]: La correzione del 21 feb. 2022 concerne soltanto il testo francese (RU 2022 108).
-[^4]: RS 0.831.109.367.1
-[^5]: RS 831.30
-[^6]: RS 831.20
-[^7]: RS 831.10
-[^8]: RU 2002 701
+[^3]: Correzione del 16 ago. 2022 (RU 2022 450).
+[^4]: Correzione del 16 ago. 2022 (RU 2022 450).
+[^5]: La correzione del 21 feb. 2022 concerne soltanto il testo francese (RU 2022 108).
+[^6]: RS 0.831.109.367.1
+[^7]: RS 831.30
+[^8]: RS 831.20
+[^9]: RS 831.10
+[^10]: RU 2002 701

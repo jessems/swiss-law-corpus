@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Abkommen vom 9. September 2021 zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland"
 lang: "de"
-version: "2022-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220221/de/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220221-de-xml-1.xml"
+version: "2022-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220816/de/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220816-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Abkommen <br>zur Koordinierung der sozialen Sicherheit zwischen der Schweizerisc
 
 Abgeschlossen am 9. September 2021 <br>Provisorisch angewendet durch Notenaustausch ab 1. November 2021
 
-(Stand am 21. Februar 2022)
+(Stand am 16. August 2022)
 
 Die Schweizerische Eidgenossenschaft («Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(«Vereinigtes Königreich») (zusammen «die Staaten» und einzeln «der Staat»)
 
@@ -31,8 +31,6 @@ sind wie folgt übereingekommen:
 # Titel I: Allgemeine Bestimmungen
 
 ###### Art. 1 Begriffsbestimmungen
-
-<sup>(1)</sup>
 
 Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
 
@@ -66,7 +64,7 @@ Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
 - q) «Versicherter» in Bezug auf den Geltungsbereich von Titel III Kapitel 1 und 3, jede Person, die unter Berücksichtigung der Bestimmungen dieses Abkommens die für einen Leistungsanspruch nach den Rechtsvorschriften des gemäss Titel II zuständigen Staates vorgesehenen Voraussetzungen erfüllt;
 - r) «Rechtmässiger Aufenthalt» Wohnort oder Aufenthalt in Übereinstimmung mit den Immigrationsbestimmungen des betreffenden Staates;
 - s) «Rechtsvorschriften» für jeden Staat die Gesetze, Verordnungen und sonstigen Rechtsvorschriften sowie alle anderen Durchführungsvorschriften in Bezug auf den Geltungsbereich dieses Abkommens nach Artikel 6; ausgenommen sind Vertragsbestimmungen, die nicht der Erfüllung einer Versicherungspflicht dienen, die sich aus den unter diesem Buchstaben genannten Rechts- und Verwaltungsvorschriften ergibt, oder die Gegenstand einer Entscheidung der öffentlichen Stellen waren, die sie verbindlich vorschreibt oder deren Anwendungsbereich erweitert, sofern der betreffende Staat eine entsprechende Erklärung abgibt, die dem Gemischten Verwaltungsausschuss mitgeteilt wird;
-- t) «Verbindungsstelle» eine von einer zuständigen Behörde für einen oder mehrere der in Artikel 6 genannte Zweige der sozialen Sicherheit bezeichnete Stelle, die Anfragen und Verwaltungshilfeersuchen für die Zwecke der Durchführung dieses Abkommens beantwortet und die die ihr nach Titel IV des Anhangs 1 zugewiesenen Aufgaben zu erfüllen hat;
+- t)[^1] «Verbindungsstelle» eine von einer zuständigen Behörde für einen oder mehrere der in Artikel 6 dieses Abkommens genannte Zweige der sozialen Sicherheit bezeichnete Stelle, die Anfragen und Verwaltungshilfeersuchen für die Zwecke der Durchführung dieses Abkommens beantwortet und die die ihr nach Titel IV des Anhangs 1 zugewiesenen Aufgaben zu erfüllen hat;
 - u) «Sachleistungen bei Pflegebedürftigkeit» eine Sach- oder Geldleistung, die dazu dient, den Pflegebedürfnissen einer Person Rechnung zu tragen, die aufgrund einer Beeinträchtigung erhebliche Unterstützung benötigt, einschliesslich, aber nicht beschränkt auf Unterstützung durch eine oder mehrere andere Personen, um grundlegende Tätigkeiten des täglichen Lebens über einen längeren Zeitraum auszuüben, um ihre persönliche Autonomie zu unterstützen; dies umfasst auch Leistungen, die einer Person, die diese Unterstützung leistet, zum selben Zweck gewährt werden:
 - v)
   «Familienangehöriger»:
@@ -81,7 +79,7 @@ Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
 - aa) «Versicherungszeiten» die Beitragszeiten, Beschäftigungszeiten oder Zeiten einer selbstständigen Erwerbstätigkeit, die nach den Rechtsvorschriften, nach denen sie zurückgelegt worden sind oder als zurückgelegt gelten, als Versicherungszeiten bestimmt oder anerkannt sind, sowie alle gleichgestellten Zeiten, soweit sie nach diesen Rechtsvorschriften als den Versicherungszeiten gleichwertig anerkannt sind;
 - bb) «Wohnzeiten» die Zeiten, die nach den Rechtsvorschriften, nach denen sie zurückgelegt worden sind oder als zurückgelegt gelten, als solche bestimmt oder anerkannt sind;
 - cc) «personenbezogene Daten» alle Daten, die eine identifizierte oder identifizierbare natürliche Person betreffen oder sich auf sie beziehen;
-- dd) «Flüchtling» eine Person im Sinne des Artikels 1 des am 28. Juli 1951[^1] in Genf unterzeichneten Abkommens über die Rechtsstellung der Flüchtlinge;
+- dd) «Flüchtling» eine Person im Sinne des Artikels 1 des am 28. Juli 1951[^2] in Genf unterzeichneten Abkommens über die Rechtsstellung der Flüchtlinge;
 - ee) «eingetragener Sitz oder Niederlassung» den satzungsmässigen Sitz oder die Niederlassung, an dem/der die wesentlichen Entscheidungen des Unternehmens getroffen und die Handlungen zu dessen zentraler Verwaltung vorgenommen werden;
 - ff) «Wohnort» (ausser in Artikel 3) den Ort des gewöhnlichen Aufenthalts einer Person;
 - gg) «besondere beitragsunabhängige Geldleistungen» die beitragsunabhängigen Geldleistungen,
@@ -91,7 +89,7 @@ Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
     - (B) allein dem besonderen Schutz des Behinderten zu dienen, der eng mit dem sozialen Umfeld dieser Person in dem betreffenden Staat verknüpft ist, und
   - (ii) deren Finanzierung ausschliesslich durch obligatorische Steuern zur Deckung der allgemeinen öffentlichen Ausgaben erfolgt und deren Gewährung und Berechnung nicht von Beiträgen hinsichtlich der Leistungsempfänger abhängen. Jedoch sind Leistungen, die zusätzlich zu einer beitragsabhängigen Leistung gewährt werden, nicht allein aus diesem Grund als beitragsabhängige Leistungen zu betrachten;
 - (hh) «Sondersystem für Beamte» jedes System der sozialen Sicherheit, das sich von dem allgemeinen System der sozialen Sicherheit, das auf die Arbeitnehmer des betreffenden Staates anwendbar ist, unterscheidet und das für alle oder bestimmte Gruppen von Beamten unmittelbar gilt;
-- (ii) «Staatenloser» eine Person im Sinne des Artikels 1 des am 28. September 1954[^2] in New York unterzeichneten Abkommens über die Rechtsstellung der Staatenlosen;
+- (ii) «Staatenloser» eine Person im Sinne des Artikels 1 des am 28. September 1954[^3] in New York unterzeichneten Abkommens über die Rechtsstellung der Staatenlosen;
 - (jj) «Aufenthalt» den vorübergehenden Aufenthalt;
 - (kk) «Schweizer Staatsangehöriger» ein Schweizer Bürger gemäss der Bundesverfassung der Schweizerischen Eidgenossenschaft;
 - (ll) «Staatsangehöriger des Vereinigten Königreichs»
@@ -133,7 +131,7 @@ Ungeachtet des Absatzes 3 wendet das Vereinigte Königreich die Bestimmungen die
 
 <sup>(1)</sup> Dieses Abkommen gilt für Personen, die sich rechtmässig in der Schweiz oder im Vereinigten Königreich aufhalten.
 
-<sup>(2)</sup> Absatz 1 berührt nicht die Ansprüche auf Geldleistungen, die sich auf frühere Zeiten rechtmässigen Aufenthalts von Personen beziehen, die unter Artikel 2 fallen.
+<sup>(2)</sup> Absatz 1 dieses Artikels berührt nicht die Ansprüche auf Geldleistungen, die sich auf frühere Zeiten rechtmässigen Aufenthalts von Personen beziehen, die unter Artikel 2 fallen.[^4]
 
 ###### Art. 4 Grenzüberschreitende Situationen
 
@@ -197,7 +195,7 @@ Diese Bestimmung gilt nicht in Bezug auf die schweizerischen Rechtsvorschriften 
 - b) die Alters-, Hinterlassenen- und Invalidenversicherung von schweizerischen Staatsangehörigen, die im Dienste der Eidgenossenschaft oder einer Organisation im Sinne des Artikels 1*a* Absatz 1 Buchstabe (c) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung im Ausland tätig sind;
 - c) die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung für Schweizer Angestellte einer Organisation im Sinne des Artikels 1*a* Absatz 4 Buchstabe (b) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
 
-###### Art. 9 Angestellte von Seefahrtsunternehmen Gleichbehandlung von Leistungen, Einkünften, Sachverhalten oder Ereignissen
+###### Art. 9 Gleichbehandlung von Leistungen, Einkünften, Sachverhalten oder Ereignissen[^5]
 
 Sofern in diesem Abkommen nichts anderes bestimmt ist, gewährleisten die Staaten die Anwendung des Grundsatzes der Gleichbehandlung von Leistungen, Einkünften, Sachverhalten oder Ereignissen wie folgt:
 
@@ -225,7 +223,7 @@ Sofern nichts anderes bestimmt ist, wird aufgrund dieses Abkommens ein Anspruch 
 
 # Titel II: Bestimmung des anwendbaren Rechts
 
-###### Art. 13 Familienangehörige
+###### Art. 13 Allgemeine Regelung[^6]
 
 <sup>(1)</sup> Personen, für die dieses Abkommen gilt, unterliegen den Rechtsvorschriften nur eines Staates. Welche Rechtsvorschriften dies sind, bestimmt sich nach diesem Titel.
 
@@ -514,9 +512,9 @@ Soweit dies in den Rechtsvorschriften des Staates, der die Leistung bei Invalidi
 
 ###### Art. 47 Allgemeine Bestimmungen
 
-<sup>(1)</sup> Wird ein Leistungsantrag gestellt, so stellen die zuständigen Träger die Leistungsansprüche nach den Rechtsvorschriften aller Staaten fest, die für die betreffende Person galten, es sei denn, die betreffende Person beantragt ausdrücklich, die Feststellung der nach den Rechtsvorschriften eines oder beider Staaten erworbenen Ansprüche auf Leistungen bei Alter aufzuschieben.
+<sup>(1)</sup> Wird ein Leistungsantrag gestellt, so stellen die zuständigen Träger die Leistungsansprüche nach den Rechtsvorschriften der Staaten fest, die für die betreffende Person galten, es sei denn, die betreffende Person beantragt ausdrücklich, die Feststellung der nach den Rechtsvorschriften eines oder beider Staaten erworbenen Ansprüche auf Leistungen bei Alter aufzuschieben.[^7]
 
-<sup>(2)</sup> Erfüllt die betreffende Person zu einem bestimmten Zeitpunkt nicht oder nicht mehr die Voraussetzungen für die Leistungsgewährung nach den Rechtsvorschriften aller Staaten, die für sie galten, so lassen die Träger, nach deren Rechtsvorschriften die Voraussetzungen erfüllt sind, bei der Berechnung nach Artikel 49 Absatz 1 Buchstabe (a) oder (b) die Zeiten, die nach den Rechtsvorschriften zurückgelegt wurden, deren Voraussetzungen nicht oder nicht mehr erfüllt sind, unberücksichtigt, wenn diese Berücksichtigung zu einem niedrigeren Leistungsbetrag führt.
+<sup>(2)</sup> Erfüllt die betreffende Person zu einem bestimmten Zeitpunkt nicht oder nicht mehr die Voraussetzungen für die Leistungsgewährung nach den Rechtsvorschriften der Staaten, die für sie galten, so lassen die Träger, nach deren Rechtsvorschriften die Voraussetzungen erfüllt sind, bei der Berechnung nach Artikel 49 Absatz 1 Buchstabe (a) oder (b) die Zeiten, die nach den Rechtsvorschriften zurückgelegt wurden, deren Voraussetzungen nicht oder nicht mehr erfüllt sind, unberücksichtigt, wenn diese Berücksichtigung zu einem niedrigeren Leistungsbetrag führt.[^8]
 
 <sup>(3)</sup> Hat die betreffende Person ausdrücklich beantragt, die Feststellung von Leistungen bei Alter aufzuschieben, so gilt Absatz 2 entsprechend.
 
@@ -807,7 +805,7 @@ Die Anhänge (Anlagen eingeschlossen) sind integrierende Bestandteile dieses Abk
 
 # Titel V: Übergangs- und Schlussbestimmungen
 
-###### Art. 72[^3] Inkrafttreten
+###### Art. 72[^9] Inkrafttreten
 
 Dieses Abkommen tritt am ersten Tag des dritten Monats in Kraft, der auf den Eingang der schriftlichen Notifikation des letzten der beiden Staaten folgt, dass sie alle gesetzlichen und verfassungsrechtlichen Voraussetzungen für das Inkrafttreten dieses Abkommens erfüllen.
 
@@ -850,7 +848,7 @@ Für die Feststellung des Leistungsanspruchs nach diesem Abkommen wird auch Folg
 
 ###### Art. 77 Verhältnis zum Abkommen von 1968
 
-<sup>(1)</sup> Das Abkommen zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit aus dem Jahr 1968[^4] (Abkommen von 1968) gilt weiterhin für die Inseln Man, Jersey, Guernsey, Alderney, Herm und Jethou.
+<sup>(1)</sup> Das Abkommen zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit aus dem Jahr 1968[^10] (Abkommen von 1968) gilt weiterhin für die Inseln Man, Jersey, Guernsey, Alderney, Herm und Jethou.
 
 <sup>(2)</sup> Ab dem Zeitpunkt des Inkrafttretens dieses Abkommens ist das Abkommen von 1968 für England, Schottland, Wales und Nordirland nicht mehr anzuwenden, vorbehaltlich des Absatzes 3.
 
@@ -977,7 +975,8 @@ Ungeachtet anderer Bestimmungen dieses Abkommens werden in Fällen, in denen die
 Besteht eine Meinungsverschiedenheit zwischen den Trägern der Staaten über die Feststellung des Wohnorts einer Person, für die dieses Abkommen gilt, so ermitteln diese Träger im gegenseitigen Einvernehmen den Mittelpunkt der Interessen dieser Person und stützen sich dabei auf eine Gesamtbewertung aller vorliegenden Angaben zu den einschlägigen Fakten, wozu gegebenenfalls die Folgenden gehören können:
 
 - a) Dauer und Kontinuität des Aufenthalts im Gebiet der Staaten;
-- b) die Situation der Person, einschliesslich
+- b)
+  die Situation der Person, einschliesslich:
   - (i) der Art und der spezifischen Merkmale jeglicher ausgeübten Tätigkeit, insbesondere des Ortes, an dem eine solche Tätigkeit in der Regel ausgeübt wird, der Dauerhaftigkeit der Tätigkeit und der Dauer jedes Arbeitsvertrags,
   - (ii) die familiären Verhältnisse und familiären Bindungen der Person,
   - (iii) der Ausübung einer nicht bezahlten Tätigkeit,
@@ -1059,7 +1058,7 @@ Der Mindestdauer, in der die Person ihre Tätigkeit bereits ausgeübt haben muss
 
 <sup>(6)</sup> Für die Zwecke des Artikels 15 dieses Abkommens unterliegen Mitglieder von Flug- oder Kabinenbesatzungen, die gewöhnlich Leistungen im Zusammenhang mit Fluggästen oder Luftfracht in beiden Staaten erbringen, den Rechtsvorschriften des Staats, in dem sich ihre Heimatbasis gemäss der Definition in Artikel 1 dieses Abkommens befindet.
 
-<sup>(7)</sup> Für die Bestimmung der anzuwendenden Rechtsvorschriften nach Artikel 15 werden marginale Tätigkeiten nicht berücksichtigt. Artikel 15 dieses Anhangs gilt für alle Fälle nach diesem Artikel.
+<sup>(7)</sup> Für die Bestimmung der anzuwendenden Rechtsvorschriften nach Artikel 15 dieses Abkommens werden marginale Tätigkeiten nicht berücksichtigt. Artikel 15 dieses Anhangs gilt für alle Fälle nach diesem Artikel.
 
 <sup>(8)</sup> Bei der Anwendung von Artikel 15 Absatz 3 bezieht sich «eine Person, die gewöhnlich in beiden Staaten eine selbstständige Erwerbstätigkeit ausübt» auf eine Person, die gleichzeitig oder abwechselnd eine oder mehrere gesonderte selbstständige Tätigkeiten in diesen Staaten ausübt, und zwar unabhängig von der Art dieser Tätigkeiten.
 
@@ -1291,49 +1290,168 @@ Verfahren bei Aufenthalt in einem anderen als dem zuständigen Staat
 
 ### Kapitel 2: Leistungen bei Arbeitsunfällen und Berufskrankheiten
 
-Anspruch auf Sach- und Geldleistungen bei Wohnort oder Aufenthalt im nicht zuständigen Staat(1)Für die Anwendung von Artikel 36 dieses Abkommens gelten die Verfahren nach Artikel 21 bis Artikel 24 dieses Anhangs entsprechend.(2)Gewährt ein Träger des Aufenthalts- oder Wohnstaats besondere Sachleistungen in Verbindung mit einem Arbeitsunfall oder einer Berufskrankheit nach den innerstaatlichen Rechtsvorschriften des Aufenthalts- oder Wohnstaates, so teilt er dies unverzüglich dem zuständigen Träger mit.
+###### Art. 25 Anspruch auf Sach- und Geldleistungen bei Wohnort oder Aufenthalt im nicht zuständigen Staat
 
-Verfahren bei Arbeitsunfällen oder Berufskrankheiten, <br>die im nicht zuständigen Staat eintreten(1)Ein Arbeitsunfall, der im nicht zuständigen Staat eintritt, oder eine Berufskrankheit, die dort erstmals ärztlich festgestellt wird, ist nach den Rechtsvorschriften des zuständigen Staates zu melden oder anzuzeigen, wenn die Meldung oder Anzeige nach den einzelstaatlichen Rechtsvorschriften vorgesehen ist; etwaige andere gesetzliche Bestimmungen, die im Gebiet des Staates gelten, in dem der Arbeitsunfall eintrat oder die Berufskrankheit erstmals ärztlich festgestellt wurde, und die in einem solchen Fall weiterhin anzuwenden sind, werden hierdurch nicht berührt. Die Meldung oder Anzeige ist an den zuständigen Träger zu richten.(2)Der Träger des Staates, in dessen Gebiet der Arbeitsunfall eingetreten ist oder die Berufskrankheit erstmals ärztlich festgestellt wurde, übermittelt dem zuständigen Träger die im Gebiet dieses Staates ausgestellten ärztlichen Bescheinigungen.(3)Sind bei einem Unfall auf dem Weg zu oder von der Arbeit im Gebiet des nicht zuständigen Staates Nachforschungen im Gebiet des erstgenannten Staates erforderlich, um einen Anspruch auf entsprechende Leistungen festzustellen, so kann der zuständige Träger zu diesem Zweck eine Person benennen, wovon er die Behörden des betreffenden Staates unterrichtet. Die Träger arbeiten zusammen, um alle einschlägigen Informationen zu bewerten und in die Protokolle und alle sonstigen Unterlagen über den Unfall Einsicht zu nehmen.(4)Nach Beendigung der Behandlung wird auf Anfrage des zuständigen Trägers ein ausführlicher Bericht mit den ärztlichen Bescheinigungen über die Dauerfolgen des Unfalls oder der Krankheit, insbesondere über den derzeitigen Zustand der verletzten Person sowie über die Heilung oder die Konsolidierung der Schäden, übersandt. Die Honorare hierfür werden vom Träger des Wohn- oder Aufenthaltsorts nach dem Tarif dieses Trägers zulasten des zuständigen Trägers gezahlt.(5)Auf Ersuchen des Trägers des Wohn- oder Aufenthaltsorts unterrichtet der zuständige Träger diesen gegebenenfalls von der Entscheidung, in der der Tag der Heilung oder der Konsolidierung der Schäden festgelegt wird, sowie gegebenenfalls von der Entscheidung über die Gewährung einer Rente.
+<sup>(1)</sup> Für die Anwendung von Artikel 36 dieses Abkommens gelten die Verfahren nach Artikel 21 bis Artikel 24 dieses Anhangs entsprechend.
 
-Streitigkeiten hinsichtlich des beruflichen Charakters eines Unfalls oder einer Krankheit(1)Bestreitet der zuständige Träger die Anwendung der Rechtsvorschriften über Arbeitsunfälle oder Berufskrankheiten nach Artikel 36 Absatz 2 dieses Abkommens, so teilt er dies unverzüglich dem Träger des Wohn- oder Aufenthaltsorts mit, der die Sachleistungen gewährt hat; diese Sachleistungen gelten sodann als Leistungen der Krankenversicherung.(2)Ist zu dieser Frage eine endgültige Entscheidung ergangen, so teilt der zuständige Träger dies unverzüglich dem Träger des Wohn- oder Aufenthaltsorts mit, der die Sachleistungen gewährt hat.Wird kein Arbeitsunfall bzw. keine Berufskrankheit festgestellt, so werden die Sachleistungen weiterhin als Leistungen der Krankenversicherung gewährt, sofern die betreffende Person Anspruch darauf hat.Wird ein Arbeitsunfall oder eine Berufskrankheit festgestellt, so gelten die der betreffenden Person gewährten Sachleistungen der Krankenversicherung als Leistungen aufgrund eines Arbeitsunfalls oder einer Berufskrankheit ab dem Tag, an dem der Arbeitsunfall eingetreten ist oder die Berufskrankheit erstmals ärztlich festgestellt wurde.(3)Artikel 6 Absatz 6 dieses Anhangs gilt sinngemäss.
+<sup>(2)</sup> Gewährt ein Träger des Aufenthalts- oder Wohnstaats besondere Sachleistungen in Verbindung mit einem Arbeitsunfall oder einer Berufskrankheit nach den innerstaatlichen Rechtsvorschriften des Aufenthalts- oder Wohnstaates, so teilt er dies unverzüglich dem zuständigen Träger mit.
 
-Verfahren bei einer in beiden Staaten ausgeübten Tätigkeit, die eine Berufskrankheit verursachen kann(1)In dem in Artikel 38 dieses Abkommens genannten Fall wird die Meldung oder Anzeige der Berufskrankheit dem für Berufskrankheiten zuständigen Träger des letzten Staates übermittelt, nach dessen Rechtsvorschriften die betroffene Person eine Tätigkeit ausgeübt hat, die diese Krankheit wahrscheinlich verursachen kann.Stellt der Träger, an den die Meldung oder Anzeige übermittelt wurde, fest, dass zuletzt nach den Rechtsvorschriften des anderen Staates eine Tätigkeit ausgeübt worden ist, die die betreffende Berufskrankheit verursachen kann, so übermittelt er die Meldung oder Anzeige und alle beigefügten Unterlagen dem entsprechenden Träger dieses Staates.(2)Stellt der Träger des Staates, nach dessen Rechtsvorschriften die betroffene Person zuletzt eine Tätigkeit ausgeübt hat, die die betreffende Berufskrankheit verursachen kann, fest, dass der Betroffene oder seine Hinterbliebenen die Voraussetzungen dieser Rechtsvorschriften nicht erfüllen, z. B. weil die betroffene Person in diesem Staat nie eine Tätigkeit ausgeübt hat, die die Berufskrankheit verursacht hat, oder weil dieser Staat nicht anerkennt, dass es sich um eine Berufskrankheit handelt, so übermittelt dieser Träger die Meldung oder Anzeige und alle beigefügten Unterlagen, einschliesslich der ärztlichen Feststellungen und Gutachten, die der erste Träger veranlasst hat, unverzüglich dem Träger des Staates, nach dessen Rechtsvorschriften die betroffene Person zuvor eine Tätigkeit ausgeübt hat, die die betreffende Berufskrankheit verursachen kann.
+###### Art. 26 Verfahren bei Arbeitsunfällen oder Berufskrankheiten, <br>die im nicht zuständigen Staat eintreten
 
-Informationsaustausch zwischen Trägern und Zahlung von Vorschüssen bei Einlegung eines Rechtsbehelfs gegen eine ablehnende Entscheidung(1)Im Fall eines Rechtsbehelfs gegen eine ablehnende Entscheidung des Trägers eines Staates, nach dessen Rechtsvorschriften der Betroffene eine Tätigkeit ausgeübt hat, die die betreffende Berufskrankheit verursachen kann, hat dieser Träger den Träger, dem die Meldung oder Anzeige nach dem Verfahren des Artikels 28 Absatz 2 dieses Anhangs übermittelt wurde, hiervon zu unterrichten und ihn später, wenn eine endgültige Entscheidung ergangen ist, entsprechend zu informieren.(2)Besteht ein Leistungsanspruch nach den Rechtsvorschriften, die der Träger, dem die Meldung oder Anzeige übermittelt wurde, anwendet, so zahlt dieser Träger Vorschüsse, deren Höhe gegebenenfalls nach Anhörung des Trägers, gegen dessen Entscheidung der Rechtsbehelf eingelegt wurde, festgelegt wird, wobei darauf zu achten ist, dass zu viel gezahlte Beträge vermieden werden. Der letztgenannte Träger erstattet die gezahlten Vorschüsse, wenn er aufgrund der Entscheidung über den Rechtsbehelf die Leistungen zu gewähren hat. Die Vorschüsse werden dann nach dem Verfahren der Artikel 53 und 54 dieses Anhangs von den Leistungen einbehalten, auf die die betreffende Person Anspruch hat.(3)Artikel 6 Absatz 6 dieses Anhangs gilt sinngemäss
+<sup>(1)</sup> Ein Arbeitsunfall, der im nicht zuständigen Staat eintritt, oder eine Berufskrankheit, die dort erstmals ärztlich festgestellt wird, ist nach den Rechtsvorschriften des zuständigen Staates zu melden oder anzuzeigen, wenn die Meldung oder Anzeige nach den einzelstaatlichen Rechtsvorschriften vorgesehen ist; etwaige andere gesetzliche Bestimmungen, die im Gebiet des Staates gelten, in dem der Arbeitsunfall eintrat oder die Berufskrankheit erstmals ärztlich festgestellt wurde, und die in einem solchen Fall weiterhin anzuwenden sind, werden hierdurch nicht berührt. Die Meldung oder Anzeige ist an den zuständigen Träger zu richten.
 
-Verschlimmerung einer BerufskrankheitIn den in Artikel 39 dieses Abkommens genannten Fällen hat der Antragsteller dem Träger des Staates, bei dem er Leistungsansprüche geltend macht, Informationen über die früher wegen der betreffenden Berufskrankheit gewährten Leistungen zu erteilen. Dieser Träger kann bei jedem Träger, der früher zuständig gewesen ist, die Informationen einholen, die er für erforderlich hält
+<sup>(2)</sup> Der Träger des Staates, in dessen Gebiet der Arbeitsunfall eingetreten ist oder die Berufskrankheit erstmals ärztlich festgestellt wurde, übermittelt dem zuständigen Träger die im Gebiet dieses Staates ausgestellten ärztlichen Bescheinigungen.
 
-Bemessung des Grades der Erwerbsminderung im Fall früherer oder späterer Arbeitsunfälle oder BerufskrankheitenWurde eine früher oder später eingetretene Erwerbsminderung durch einen Unfall verursacht, der eintrat, als für die betreffende Person die Rechtsvorschriften eines Staates galten, die nicht nach dem Ursprung der Erwerbsminderung unterscheiden, so hat der zuständige Träger oder die von der zuständigen Behörde des betreffenden Staates bezeichnete Stelle:a) auf Verlangen des zuständigen Trägers des anderen Staates Angaben über den Grad der früher oder später eingetretenen Erwerbsminderung zu machen sowie nach Möglichkeit Auskünfte zu erteilen, anhand deren festgestellt werden kann, ob die Erwerbsminderung Folge eines Arbeitsunfalls im Sinne der vom Träger des anderen Staates anzuwendenden Rechtsvorschriften ist;b) für die Begründung des Anspruchs und die Festsetzung des Leistungsbetrags nach den von ihm anzuwendenden Rechtsvorschriften den durch diese früheren oder späteren Fälle verursachten Grad der Erwerbsminderung zu berücksichtigen.
+<sup>(3)</sup> Sind bei einem Unfall auf dem Weg zu oder von der Arbeit im Gebiet des nicht zuständigen Staates Nachforschungen im Gebiet des erstgenannten Staates erforderlich, um einen Anspruch auf entsprechende Leistungen festzustellen, so kann der zuständige Träger zu diesem Zweck eine Person benennen, wovon er die Behörden des betreffenden Staates unterrichtet. Die Träger arbeiten zusammen, um alle einschlägigen Informationen zu bewerten und in die Protokolle und alle sonstigen Unterlagen über den Unfall Einsicht zu nehmen.
 
-Einreichung und Bearbeitung von Anträgen auf Renten oder Zulagen zu RentenBetroffene oder deren Hinterbliebene haben für den Bezug einer Rente oder einer Zulage zu einer Rente nach den Rechtsvorschriften des anderen Staates als dem, in dem sie wohnen, gegebenenfalls einen Antrag entweder beim zuständigen Träger zu stellen oder beim Träger des Wohnorts, der ihn sodann an den zuständigen Träger weiterleitet.Der Antrag muss die Informationen enthalten, die gemäss den vom zuständigen Träger anzuwendenden Rechtsvorschriften erforderlich sind.
+<sup>(4)</sup> Nach Beendigung der Behandlung wird auf Anfrage des zuständigen Trägers ein ausführlicher Bericht mit den ärztlichen Bescheinigungen über die Dauerfolgen des Unfalls oder der Krankheit, insbesondere über den derzeitigen Zustand der verletzten Person sowie über die Heilung oder die Konsolidierung der Schäden, übersandt. Die Honorare hierfür werden vom Träger des Wohn- oder Aufenthaltsorts nach dem Tarif dieses Trägers zulasten des zuständigen Trägers gezahlt.
+
+<sup>(5)</sup> Auf Ersuchen des Trägers des Wohn- oder Aufenthaltsorts unterrichtet der zuständige Träger diesen gegebenenfalls von der Entscheidung, in der der Tag der Heilung oder der Konsolidierung der Schäden festgelegt wird, sowie gegebenenfalls von der Entscheidung über die Gewährung einer Rente.
+
+###### Art. 27 Streitigkeiten hinsichtlich des beruflichen Charakters eines Unfalls oder einer Krankheit
+
+<sup>(1)</sup> Bestreitet der zuständige Träger die Anwendung der Rechtsvorschriften über Arbeitsunfälle oder Berufskrankheiten nach Artikel 36 Absatz 2 dieses Abkommens, so teilt er dies unverzüglich dem Träger des Wohn- oder Aufenthaltsorts mit, der die Sachleistungen gewährt hat; diese Sachleistungen gelten sodann als Leistungen der Krankenversicherung.
+
+<sup>(2)</sup> Ist zu dieser Frage eine endgültige Entscheidung ergangen, so teilt der zuständige Träger dies unverzüglich dem Träger des Wohn- oder Aufenthaltsorts mit, der die Sachleistungen gewährt hat.
+
+Wird kein Arbeitsunfall bzw. keine Berufskrankheit festgestellt, so werden die Sachleistungen weiterhin als Leistungen der Krankenversicherung gewährt, sofern die betreffende Person Anspruch darauf hat.
+
+Wird ein Arbeitsunfall oder eine Berufskrankheit festgestellt, so gelten die der betreffenden Person gewährten Sachleistungen der Krankenversicherung als Leistungen aufgrund eines Arbeitsunfalls oder einer Berufskrankheit ab dem Tag, an dem der Arbeitsunfall eingetreten ist oder die Berufskrankheit erstmals ärztlich festgestellt wurde.
+
+<sup>(3)</sup> Artikel 6 Absatz 6 dieses Anhangs gilt sinngemäss.
+
+###### Art. 28 Verfahren bei einer in beiden Staaten ausgeübten Tätigkeit, die eine Berufskrankheit verursachen kann
+
+<sup>(1)</sup> In dem in Artikel 38 dieses Abkommens genannten Fall wird die Meldung oder Anzeige der Berufskrankheit dem für Berufskrankheiten zuständigen Träger des letzten Staates übermittelt, nach dessen Rechtsvorschriften die betroffene Person eine Tätigkeit ausgeübt hat, die diese Krankheit wahrscheinlich verursachen kann.
+
+Stellt der Träger, an den die Meldung oder Anzeige übermittelt wurde, fest, dass zuletzt nach den Rechtsvorschriften des anderen Staates eine Tätigkeit ausgeübt worden ist, die die betreffende Berufskrankheit verursachen kann, so übermittelt er die Meldung oder Anzeige und alle beigefügten Unterlagen dem entsprechenden Träger dieses Staates.
+
+<sup>(2)</sup> Stellt der Träger des Staates, nach dessen Rechtsvorschriften die betroffene Person zuletzt eine Tätigkeit ausgeübt hat, die die betreffende Berufskrankheit verursachen kann, fest, dass der Betroffene oder seine Hinterbliebenen die Voraussetzungen dieser Rechtsvorschriften nicht erfüllen, z. B. weil die betroffene Person in diesem Staat nie eine Tätigkeit ausgeübt hat, die die Berufskrankheit verursacht hat, oder weil dieser Staat nicht anerkennt, dass es sich um eine Berufskrankheit handelt, so übermittelt dieser Träger die Meldung oder Anzeige und alle beigefügten Unterlagen, einschliesslich der ärztlichen Feststellungen und Gutachten, die der erste Träger veranlasst hat, unverzüglich dem Träger des Staates, nach dessen Rechtsvorschriften die betroffene Person zuvor eine Tätigkeit ausgeübt hat, die die betreffende Berufskrankheit verursachen kann.
+
+###### Art. 29 Informationsaustausch zwischen Trägern und Zahlung von Vorschüssen bei Einlegung eines Rechtsbehelfs gegen eine ablehnende Entscheidung
+
+<sup>(1)</sup> Im Fall eines Rechtsbehelfs gegen eine ablehnende Entscheidung des Trägers eines Staates, nach dessen Rechtsvorschriften der Betroffene eine Tätigkeit ausgeübt hat, die die betreffende Berufskrankheit verursachen kann, hat dieser Träger den Träger, dem die Meldung oder Anzeige nach dem Verfahren des Artikels 28 Absatz 2 dieses Anhangs übermittelt wurde, hiervon zu unterrichten und ihn später, wenn eine endgültige Entscheidung ergangen ist, entsprechend zu informieren.
+
+<sup>(2)</sup> Besteht ein Leistungsanspruch nach den Rechtsvorschriften, die der Träger, dem die Meldung oder Anzeige übermittelt wurde, anwendet, so zahlt dieser Träger Vorschüsse, deren Höhe gegebenenfalls nach Anhörung des Trägers, gegen dessen Entscheidung der Rechtsbehelf eingelegt wurde, festgelegt wird, wobei darauf zu achten ist, dass zu viel gezahlte Beträge vermieden werden. Der letztgenannte Träger erstattet die gezahlten Vorschüsse, wenn er aufgrund der Entscheidung über den Rechtsbehelf die Leistungen zu gewähren hat. Die Vorschüsse werden dann nach dem Verfahren der Artikel 53 und 54 dieses Anhangs von den Leistungen einbehalten, auf die die betreffende Person Anspruch hat.
+
+<sup>(3)</sup> Artikel 6 Absatz 6 dieses Anhangs gilt sinngemäss
+
+###### Art. 30 Verschlimmerung einer Berufskrankheit
+
+In den in Artikel 39 dieses Abkommens genannten Fällen hat der Antragsteller dem Träger des Staates, bei dem er Leistungsansprüche geltend macht, Informationen über die früher wegen der betreffenden Berufskrankheit gewährten Leistungen zu erteilen. Dieser Träger kann bei jedem Träger, der früher zuständig gewesen ist, die Informationen einholen, die er für erforderlich hält
+
+###### Art. 31 Bemessung des Grades der Erwerbsminderung im Fall früherer oder späterer Arbeitsunfälle oder Berufskrankheiten
+
+Wurde eine früher oder später eingetretene Erwerbsminderung durch einen Unfall verursacht, der eintrat, als für die betreffende Person die Rechtsvorschriften eines Staates galten, die nicht nach dem Ursprung der Erwerbsminderung unterscheiden, so hat der zuständige Träger oder die von der zuständigen Behörde des betreffenden Staates bezeichnete Stelle:
+
+- a) auf Verlangen des zuständigen Trägers des anderen Staates Angaben über den Grad der früher oder später eingetretenen Erwerbsminderung zu machen sowie nach Möglichkeit Auskünfte zu erteilen, anhand deren festgestellt werden kann, ob die Erwerbsminderung Folge eines Arbeitsunfalls im Sinne der vom Träger des anderen Staates anzuwendenden Rechtsvorschriften ist;
+- b) für die Begründung des Anspruchs und die Festsetzung des Leistungsbetrags nach den von ihm anzuwendenden Rechtsvorschriften den durch diese früheren oder späteren Fälle verursachten Grad der Erwerbsminderung zu berücksichtigen.
+
+###### Art. 32 Einreichung und Bearbeitung von Anträgen auf Renten oder Zulagen zu Renten
+
+Betroffene oder deren Hinterbliebene haben für den Bezug einer Rente oder einer Zulage zu einer Rente nach den Rechtsvorschriften des anderen Staates als dem, in dem sie wohnen, gegebenenfalls einen Antrag entweder beim zuständigen Träger zu stellen oder beim Träger des Wohnorts, der ihn sodann an den zuständigen Träger weiterleitet.
+
+Der Antrag muss die Informationen enthalten, die gemäss den vom zuständigen Träger anzuwendenden Rechtsvorschriften erforderlich sind.
 
 ### Kapitel 3: Sterbegeld
 
-Antrag auf SterbegeldFür die Anwendung der Artikel 42 und Artikel 43 dieses Abkommens ist der Antrag auf Sterbegeld entweder beim zuständigen Träger zu stellen oder beim Träger des Wohnorts des Antragstellers, der ihn an den zuständigen Träger weiterleitet.Der Antrag muss die Informationen enthalten, die gemäss den vom zuständigen Träger anzuwendenden Rechtsvorschriften erforderlich sind.
+###### Art. 33 Antrag auf Sterbegeld
+
+Für die Anwendung der Artikel 42 und Artikel 43 dieses Abkommens ist der Antrag auf Sterbegeld entweder beim zuständigen Träger zu stellen oder beim Träger des Wohnorts des Antragstellers, der ihn an den zuständigen Träger weiterleitet.
+
+Der Antrag muss die Informationen enthalten, die gemäss den vom zuständigen Träger anzuwendenden Rechtsvorschriften erforderlich sind.
 
 ### Kapitel 4: Leistungen bei Invalidität, Alters- und Hinterbliebenenrenten
 
-Ergänzende Vorschriften für die Berechnung der Leistungen(1)Für die Berechnung des theoretischen Betrags und des tatsächlichen Leistungsbetrags gemäss Artikel 49 Absatz 1 Buchstabe (b) dieses Abkommens gelten die Bestimmungen des Artikels 11 Absätze 3, 4, 5 und 6 dieses Anhangs.(2)Wurden Zeiten der freiwilligen Versicherung oder freiwilligen Weiterversicherung nach Artikel 11 Absatz 3 dieses Anhangs nicht berücksichtigt, so berechnet der Träger des Staates, nach dessen Rechtsvorschriften diese Zeiten zurückgelegt wurden, den Betrag, der diesen Zeiten nach den von ihm anzuwendenden Rechtsvorschriften entspricht. Der nach Artikel 49 Absatz 1 Buchstabe (b) dieses Abkommens berechnete tatsächliche Leistungsbetrag wird um den Betrag erhöht, der den Zeiten der freiwilligen Versicherung oder freiwilligen Weiterversicherung entspricht.(3)Der Träger des Staates berechnet nach den von ihm anzuwendenden Rechtsvorschriften den Betrag, der für Zeiten der freiwilligen Versicherung oder freiwilligen Weiterversicherung zu entrichten ist und nach Artikel 50 Absatz 3 Buchstabe (c) dieses Abkommens nicht den Kürzungs-, Ruhens- oder Entziehungsbestimmungen des anderen Staates unterliegt.Ist es dem zuständigen Träger aufgrund der von ihm anzuwendenden Rechtsvorschriften nicht möglich, diesen Betrag direkt zu bestimmen, weil die betreffenden Rechtsvorschriften den Versicherungszeiten unterschiedliche Werte zuordnen, so kann ein fiktiver Betrag festgelegt werden. Der Gemischte Verwaltungsausschuss legt die Modalitäten für die Bestimmung dieses fiktiven Betrags fest.
+###### Art. 34 Ergänzende Vorschriften für die Berechnung der Leistungen
 
-Einreichung von Anträgen auf Alters- und Hinterbliebenenrente(1)Der Antragsteller reicht einen entsprechenden Antrag beim Träger seines Wohnorts oder beim Träger des Staates ein, dessen Rechtsvorschriften für ihn galten. Galten für die betreffende Person zu keinem Zeitpunkt die Rechtsvorschriften, die der Träger ihres Wohnorts anwendet, so leitet dieser Träger den Antrag an den Träger des Staates weiter, dessen Rechtsvorschriften für sie galten.(2)Der Zeitpunkt der Antragstellung ist für die beteiligten Träger verbindlich.
+<sup>(1)</sup> Für die Berechnung des theoretischen Betrags und des tatsächlichen Leistungsbetrags gemäss Artikel 49 Absatz 1 Buchstabe (b) dieses Abkommens gelten die Bestimmungen des Artikels 11 Absätze 3, 4, 5 und 6 dieses Anhangs.
 
-Angaben und Unterlagen zu Leistungsanträgen(1)Der Antrag ist vom Antragsteller nach den Rechtsvorschriften zu stellen, die der in Artikel 35 Absatz 1 dieses Anhangs genannte Träger anwendet, und unter Beifügung der in diesen Rechtsvorschriften geforderten Nachweise. Der Antragsteller hat insbesondere alle verfügbaren einschlägigen Informationen und Nachweise über Zeiten einer Versicherung (Träger, Versicherungsnummern), einer Beschäftigung (Arbeitgeber) oder einer selbstständigen Erwerbstätigkeit (Art und Ort der Tätigkeit) und eines Wohnorts (Adressen) einzureichen, die gegebenenfalls nach anderen Rechtsvorschriften zurückgelegt wurden, sowie die Dauer dieser Zeiten anzugeben.(2)Beantragt der Antragsteller gemäss Artikel 47 Absatz 1 dieses Abkommens, dass die Feststellung von Leistungen bei Alter nach den Rechtsvorschriften eines Staates aufgeschoben wird, so hat er dies in seinem Antrag zu erklären und anzugeben, nach welchen Rechtsvorschriften er den Aufschub beantragt. Um dem Antragsteller die Ausübung dieses Rechts zu ermöglichen, teilen die beteiligten Träger ihm auf Verlangen alle ihnen vorliegenden Informationen mit, damit er die Folgen von gleichzeitigen oder nachfolgenden Feststellungen der ihm zustehenden Leistungen abschätzen kann.(3)Zieht der Antragsteller einen Antrag auf Leistungen zurück, die nach den Rechtsvorschriften eines Staates vorgesehen sind, so gilt diese Rücknahme nicht als gleichzeitige Rücknahme von Anträgen auf Leistungen nach den Rechtsvorschriften des anderen Staates.
+<sup>(2)</sup> Wurden Zeiten der freiwilligen Versicherung oder freiwilligen Weiterversicherung nach Artikel 11 Absatz 3 dieses Anhangs nicht berücksichtigt, so berechnet der Träger des Staates, nach dessen Rechtsvorschriften diese Zeiten zurückgelegt wurden, den Betrag, der diesen Zeiten nach den von ihm anzuwendenden Rechtsvorschriften entspricht. Der nach Artikel 49 Absatz 1 Buchstabe (b) dieses Abkommens berechnete tatsächliche Leistungsbetrag wird um den Betrag erhöht, der den Zeiten der freiwilligen Versicherung oder freiwilligen Weiterversicherung entspricht.
 
-Bearbeitung der Anträge durch die beteiligten TrägerKontakt-TrägerDer Träger, an den der Leistungsantrag nach Artikel 35 Absatz 1 dieses Anhangs gerichtet oder weitergeleitet wird, wird nachstehend als «Kontakt-Träger» bezeichnet. Der Träger des Wohnorts wird nicht als Kontakt-Träger bezeichnet, wenn für die betreffende Person zu keinem Zeitpunkt die von diesem Träger angewandten Rechtsvorschriften galten.Zusätzlich zur Bearbeitung des Leistungsantrags nach den von ihm angewandten Rechtsvorschriften fördert dieser Träger in seiner Eigenschaft als Kontakt-Träger den Austausch von Daten, die Mitteilung von Entscheidungen und die für die Bearbeitung des Antrags durch die beteiligten Träger erforderlichen Vorgänge und übermittelt dem Antragsteller auf Verlangen alle Angaben, die die Aspekte der Bearbeitung im Rahmen dieses Abkommens betreffen, und hält ihn über den Stand der Bearbeitung seines Antrags auf dem Laufenden.Bearbeitung von Anträgen auf Alters- und Hinterbliebenenrente (2)Der Kontakt-Träger übermittelt die Leistungsanträge und alle ihm vorliegenden Dokumente sowie gegebenenfalls die vom Antragsteller vorgelegten einschlägigen Dokumente unverzüglich den Träger des anderen Staates, damit diese gleichzeitig mit der Bearbeitung dieses Antrags beginnen können. Der Kontakt-Träger teilt dem Träger des anderen Staates die Versicherungs- oder Wohnzeiten mit, die nach den von ihm anzuwendenden Rechtsvorschriften zurückgelegt worden sind. Er gibt ferner an, welche Dokumente zu einem späteren Zeitpunkt einzureichen sind, und ergänzt den Antrag so bald wie möglich.(3)Der Träger des anderen Staates teilt dem Kontakt-Träger so bald wie möglich die Versicherungs- oder Wohnzeiten mit, die nach den von ihm anzuwendenden Rechtsvorschriften zurückgelegt worden sind.(4)Der Träger des anderen Staates berechnet den Leistungsbetrag nach Artikel 49 dieses Abkommens und teilt dem Kontakt-Träger seine Entscheidung, den Leistungsbetrag und alle für die Zwecke der Artikel 50 bis 52 dieses Abkommens erforderlichen Angaben mit.(5)Stellt ein Träger auf der Grundlage der Angaben nach den Absätzen 2 und 3 des vorliegenden Artikels fest, dass Artikel 54 Absatz 2 oder 3 dieses Abkommens anzuwenden ist, so unterrichtet er hiervon den Kontakt-Träger.(6)Ungeachtet des Artikels 2 Absatz 1 dieses Abkommens teilt der schweizerische Träger dem Kontakt-Träger des Vereinigten Königreichs auch die Versicherungszeiten mit, die nach den schweizerischen Rechtsvorschriften zurückgelegt wurden, für die Anwendung dieses Abkommens durch das Vereinigte Königreich auf:a) eine Person, die aufgrund ihrer Staatsangehörigkeit nicht in den Geltungsbereich dieses Abkommens fällt, wie es die Schweiz nach Artikel 2 Absatz 1 dieses Abkommens anwendet; undb) die Familienangehörigen einer in Buchstabe (a) beschriebenen Person.
+<sup>(3)</sup> Der Träger des Staates berechnet nach den von ihm anzuwendenden Rechtsvorschriften den Betrag, der für Zeiten der freiwilligen Versicherung oder freiwilligen Weiterversicherung zu entrichten ist und nach Artikel 50 Absatz 3 Buchstabe (c) dieses Abkommens nicht den Kürzungs-, Ruhens- oder Entziehungsbestimmungen des anderen Staates unterliegt.
 
-die Familienangehörigen einer in Buchstabe (a) beschriebenen Person.Jeder Träger teilt dem Antragsteller die von ihm nach den von ihm anzuwendenden Rechtsvorschriften getroffene Entscheidung mit. In jeder Entscheidung werden die zur Verfügung stehenden Rechtsbehelfe und Rechtsbehelfsfristen angegeben.
+Ist es dem zuständigen Träger aufgrund der von ihm anzuwendenden Rechtsvorschriften nicht möglich, diesen Betrag direkt zu bestimmen, weil die betreffenden Rechtsvorschriften den Versicherungszeiten unterschiedliche Werte zuordnen, so kann ein fiktiver Betrag festgelegt werden. Der Gemischte Verwaltungsausschuss legt die Modalitäten für die Bestimmung dieses fiktiven Betrags fest.
 
-Vorläufige Zahlungen und Vorschüsse(1)Stellt ein Träger bei der Bearbeitung eines Leistungsantrags fest, dass der Antragsteller nach den von ihm anzuwendenden Rechtsvorschriften Anspruch auf eine autonome Leistung nach Artikel 49 Absatz 1 Buchstabe (a) dieses Abkommens hat, so zahlt er diese Leistung ungeachtet des Artikels 6 Absätze 7 und 8 dieses Anhangs unverzüglich aus. Diese Zahlung ist als vorläufige Zahlung anzusehen, wenn sich das Ergebnis der Bearbeitung des Antrags auf den gewährten Betrag auswirken könnte.(2)Geht aus den verfügbaren Angaben hervor, dass der Antragsteller Anspruch auf eine Zahlung eines Trägers nach Artikel 49 Absatz 1 Buchstabe (b) dieses Abkommens hat, so zahlt dieser Träger ihm einen Vorschuss, dessen Höhe weitestgehend dem Betrag entspricht, der aufgrund des Artikels 49 Absatz 1 Buchstabe (b) dieses Abkommens wahrscheinlich festgestellt wird.(3)Jeder nach Absatz 1 oder 2 zur Zahlung der vorläufigen Leistungen oder eines Vorschusses verpflichtete Träger unterrichtet hiervon unverzüglich den Antragsteller, wobei er diesen ausdrücklich auf den vorläufigen Charakter dieser Massnahme und auf alle verfügbaren Rechtsbehelfe nach seinen Rechtsvorschriften aufmerksam macht.
+###### Art. 35 Einreichung von Anträgen auf Alters- und Hinterbliebenenrente
 
-Neuberechnung der Leistungen(1)Bei einer Neuberechnung der Leistungen nach Artikel 47 Absatz 4 und Artikel 55 Absatz 1 dieses Abkommens, gilt Artikel 39 dieses Anhangs entsprechend.(2)Bei Neuberechnung, Entzug oder Ruhen der Leistung informiert der Träger, der die entsprechende Entscheidung getroffen hat, unverzüglich die betreffende Person und unterrichtet jeden Träger, dem gegenüber die betreffende Person einen Anspruch hat.
+<sup>(1)</sup> Der Antragsteller reicht einen entsprechenden Antrag beim Träger seines Wohnorts oder beim Träger des Staates ein, dessen Rechtsvorschriften für ihn galten. Galten für die betreffende Person zu keinem Zeitpunkt die Rechtsvorschriften, die der Träger ihres Wohnorts anwendet, so leitet dieser Träger den Antrag an den Träger des Staates weiter, dessen Rechtsvorschriften für sie galten.
 
-Massnahmen zur beschleunigten Berechnung der Rente(1)Um die Bearbeitung von Anträgen und die Zahlung von Leistungen zu erleichtern und zu beschleunigen, müssen die Träger, deren Rechtsvorschriften eine Person unterlegen hat:a) die Elemente zur Identifizierung von Personen, die von einer anwendbaren einzelstaatlichen Rechtsordnung zu der anderen wechseln, mit den Trägern des anderen Staates austauschen oder diesen zur Verfügung stellen und gemeinsam dafür Sorge tragen, dass diese Identifizierungselemente aufbewahrt werden und miteinander übereinstimmen, oder – in Ermangelung dessen – den betreffenden Personen die Mittel für einen direkten Zugang zu ihren Identifizierungselementen zur Verfügung stellen;b) rechtzeitig vor Eintreten des Mindestalters für den Beginn eines Rentenanspruchs oder vor einem durch nationale Rechtsvorschriften festzulegenden Alter Informationen (zurückgelegte Zeiten oder sonstige wichtige Elemente) über die Rentenansprüche von Personen, die von einer anwendbaren Rechtsordnung zur anderen gewechselt haben, mit der betreffenden Person und den Trägern des anderen Staates austauschen oder diesen zur Verfügung stellen oder – in Ermangelung dessen – diesen Personen mitteilen, wie sie sich über ihre künftigen Leistungsansprüche informieren können, oder ihnen entsprechende Mittel zur Verfügung stellen.(2)Für die Anwendung von Absatz 1 bestimmen die Staaten über den Gemischten Verwaltungsausschuss die Informationen, die auszutauschen oder zur Verfügung zu stellen sind, und legt die geeigneten Verfahren fest; dabei berücksichtigt sie die Merkmale, die administrative und technische Organisation und die technischen Mittel, die den einzelstaatlichen Rentensystemen zur Verfügung stehen.
+<sup>(2)</sup> Der Zeitpunkt der Antragstellung ist für die beteiligten Träger verbindlich.
 
-Bemessung des Grades der InvaliditätFür die Feststellung des Grades der Invalidität kann jeder Träger den Antragsteller entsprechend seinen Rechtsvorschriften von einem Arzt oder einem anderen Experten seiner Wahl untersuchen lassen. Der Träger eines Staates berücksichtigt jedoch die vom anderen Träger erhaltenen ärztlichen Unterlagen und Berichte sowie die verwaltungsmässigen Auskünfte ebenso, als wären sie in seinem eigenen Hoheitsgebiet erstellt worden.
+###### Art. 36 Angaben und Unterlagen zu Leistungsanträgen
+
+<sup>(1)</sup> Der Antrag ist vom Antragsteller nach den Rechtsvorschriften zu stellen, die der in Artikel 35 Absatz 1 dieses Anhangs genannte Träger anwendet, und unter Beifügung der in diesen Rechtsvorschriften geforderten Nachweise. Der Antragsteller hat insbesondere alle verfügbaren einschlägigen Informationen und Nachweise über Zeiten einer Versicherung (Träger, Versicherungsnummern), einer Beschäftigung (Arbeitgeber) oder einer selbstständigen Erwerbstätigkeit (Art und Ort der Tätigkeit) und eines Wohnorts (Adressen) einzureichen, die gegebenenfalls nach anderen Rechtsvorschriften zurückgelegt wurden, sowie die Dauer dieser Zeiten anzugeben.
+
+<sup>(2)</sup> Beantragt der Antragsteller gemäss Artikel 47 Absatz 1 dieses Abkommens, dass die Feststellung von Leistungen bei Alter nach den Rechtsvorschriften eines Staates aufgeschoben wird, so hat er dies in seinem Antrag zu erklären und anzugeben, nach welchen Rechtsvorschriften er den Aufschub beantragt. Um dem Antragsteller die Ausübung dieses Rechts zu ermöglichen, teilen die beteiligten Träger ihm auf Verlangen alle ihnen vorliegenden Informationen mit, damit er die Folgen von gleichzeitigen oder nachfolgenden Feststellungen der ihm zustehenden Leistungen abschätzen kann.
+
+<sup>(3)</sup> Zieht der Antragsteller einen Antrag auf Leistungen zurück, die nach den Rechtsvorschriften eines Staates vorgesehen sind, so gilt diese Rücknahme nicht als gleichzeitige Rücknahme von Anträgen auf Leistungen nach den Rechtsvorschriften des anderen Staates.
+
+###### Art. 37 Bearbeitung der Anträge durch die beteiligten Träger
+
+Kontakt-Träger
+
+Der Träger, an den der Leistungsantrag nach Artikel 35 Absatz 1 dieses Anhangs gerichtet oder weitergeleitet wird, wird nachstehend als «Kontakt-Träger» bezeichnet. Der Träger des Wohnorts wird nicht als Kontakt-Träger bezeichnet, wenn für die betreffende Person zu keinem Zeitpunkt die von diesem Träger angewandten Rechtsvorschriften galten.
+
+Zusätzlich zur Bearbeitung des Leistungsantrags nach den von ihm angewandten Rechtsvorschriften fördert dieser Träger in seiner Eigenschaft als Kontakt-Träger den Austausch von Daten, die Mitteilung von Entscheidungen und die für die Bearbeitung des Antrags durch die beteiligten Träger erforderlichen Vorgänge und übermittelt dem Antragsteller auf Verlangen alle Angaben, die die Aspekte der Bearbeitung im Rahmen dieses Abkommens betreffen, und hält ihn über den Stand der Bearbeitung seines Antrags auf dem Laufenden.
+
+Bearbeitung von Anträgen auf Alters- und Hinterbliebenenrente
+
+<sup>(2)</sup> Der Kontakt-Träger übermittelt die Leistungsanträge und alle ihm vorliegenden Dokumente sowie gegebenenfalls die vom Antragsteller vorgelegten einschlägigen Dokumente unverzüglich den Träger des anderen Staates, damit diese gleichzeitig mit der Bearbeitung dieses Antrags beginnen können. Der Kontakt-Träger teilt dem Träger des anderen Staates die Versicherungs- oder Wohnzeiten mit, die nach den von ihm anzuwendenden Rechtsvorschriften zurückgelegt worden sind. Er gibt ferner an, welche Dokumente zu einem späteren Zeitpunkt einzureichen sind, und ergänzt den Antrag so bald wie möglich.
+
+<sup>(3)</sup> Der Träger des anderen Staates teilt dem Kontakt-Träger so bald wie möglich die Versicherungs- oder Wohnzeiten mit, die nach den von ihm anzuwendenden Rechtsvorschriften zurückgelegt worden sind.
+
+<sup>(4)</sup> Der Träger des anderen Staates berechnet den Leistungsbetrag nach Artikel 49 dieses Abkommens und teilt dem Kontakt-Träger seine Entscheidung, den Leistungsbetrag und alle für die Zwecke der Artikel 50 bis 52 dieses Abkommens erforderlichen Angaben mit.
+
+<sup>(5)</sup> Stellt ein Träger auf der Grundlage der Angaben nach den Absätzen 2 und 3 des vorliegenden Artikels fest, dass Artikel 54 Absatz 2 oder 3 dieses Abkommens anzuwenden ist, so unterrichtet er hiervon den Kontakt-Träger.
+
+<sup>(6)</sup>
+
+Ungeachtet des Artikels 2 Absatz 1 dieses Abkommens teilt der schweizerische Träger dem Kontakt-Träger des Vereinigten Königreichs auch die Versicherungszeiten mit, die nach den schweizerischen Rechtsvorschriften zurückgelegt wurden, für die Anwendung dieses Abkommens durch das Vereinigte Königreich auf:
+
+- a) eine Person, die aufgrund ihrer Staatsangehörigkeit nicht in den Geltungsbereich dieses Abkommens fällt, wie es die Schweiz nach Artikel 2 Absatz 1 dieses Abkommens anwendet; und
+- b) die Familienangehörigen einer in Buchstabe (a) beschriebenen Person.
+
+###### Art. 38 die Familienangehörigen einer in Buchstabe (a) beschriebenen Person.
+
+Jeder Träger teilt dem Antragsteller die von ihm nach den von ihm anzuwendenden Rechtsvorschriften getroffene Entscheidung mit. In jeder Entscheidung werden die zur Verfügung stehenden Rechtsbehelfe und Rechtsbehelfsfristen angegeben.
+
+###### Art. 39 Vorläufige Zahlungen und Vorschüsse
+
+<sup>(1)</sup> Stellt ein Träger bei der Bearbeitung eines Leistungsantrags fest, dass der Antragsteller nach den von ihm anzuwendenden Rechtsvorschriften Anspruch auf eine autonome Leistung nach Artikel 49 Absatz 1 Buchstabe (a) dieses Abkommens hat, so zahlt er diese Leistung ungeachtet des Artikels 6 Absätze 7 und 8 dieses Anhangs unverzüglich aus. Diese Zahlung ist als vorläufige Zahlung anzusehen, wenn sich das Ergebnis der Bearbeitung des Antrags auf den gewährten Betrag auswirken könnte.
+
+<sup>(2)</sup> Geht aus den verfügbaren Angaben hervor, dass der Antragsteller Anspruch auf eine Zahlung eines Trägers nach Artikel 49 Absatz 1 Buchstabe (b) dieses Abkommens hat, so zahlt dieser Träger ihm einen Vorschuss, dessen Höhe weitestgehend dem Betrag entspricht, der aufgrund des Artikels 49 Absatz 1 Buchstabe (b) dieses Abkommens wahrscheinlich festgestellt wird.
+
+<sup>(3)</sup> Jeder nach Absatz 1 oder 2 zur Zahlung der vorläufigen Leistungen oder eines Vorschusses verpflichtete Träger unterrichtet hiervon unverzüglich den Antragsteller, wobei er diesen ausdrücklich auf den vorläufigen Charakter dieser Massnahme und auf alle verfügbaren Rechtsbehelfe nach seinen Rechtsvorschriften aufmerksam macht.
+
+###### Art. 40 Neuberechnung der Leistungen
+
+<sup>(1)</sup> Bei einer Neuberechnung der Leistungen nach Artikel 47 Absatz 4 und Artikel 55 Absatz 1 dieses Abkommens, gilt Artikel 39 dieses Anhangs entsprechend.
+
+<sup>(2)</sup> Bei Neuberechnung, Entzug oder Ruhen der Leistung informiert der Träger, der die entsprechende Entscheidung getroffen hat, unverzüglich die betreffende Person und unterrichtet jeden Träger, dem gegenüber die betreffende Person einen Anspruch hat.
+
+###### Art. 41 Massnahmen zur beschleunigten Berechnung der Rente
+
+<sup>(1)</sup>
+
+Um die Bearbeitung von Anträgen und die Zahlung von Leistungen zu erleichtern und zu beschleunigen, müssen die Träger, deren Rechtsvorschriften eine Person unterlegen hat:
+
+- a) die Elemente zur Identifizierung von Personen, die von einer anwendbaren einzelstaatlichen Rechtsordnung zu der anderen wechseln, mit den Trägern des anderen Staates austauschen oder diesen zur Verfügung stellen und gemeinsam dafür Sorge tragen, dass diese Identifizierungselemente aufbewahrt werden und miteinander übereinstimmen, oder – in Ermangelung dessen – den betreffenden Personen die Mittel für einen direkten Zugang zu ihren Identifizierungselementen zur Verfügung stellen;
+- b) rechtzeitig vor Eintreten des Mindestalters für den Beginn eines Rentenanspruchs oder vor einem durch nationale Rechtsvorschriften festzulegenden Alter Informationen (zurückgelegte Zeiten oder sonstige wichtige Elemente) über die Rentenansprüche von Personen, die von einer anwendbaren Rechtsordnung zur anderen gewechselt haben, mit der betreffenden Person und den Trägern des anderen Staates austauschen oder diesen zur Verfügung stellen oder – in Ermangelung dessen – diesen Personen mitteilen, wie sie sich über ihre künftigen Leistungsansprüche informieren können, oder ihnen entsprechende Mittel zur Verfügung stellen.
+
+<sup>(2)</sup> Für die Anwendung von Absatz 1 bestimmen die Staaten über den Gemischten Verwaltungsausschuss die Informationen, die auszutauschen oder zur Verfügung zu stellen sind, und legt die geeigneten Verfahren fest; dabei berücksichtigt sie die Merkmale, die administrative und technische Organisation und die technischen Mittel, die den einzelstaatlichen Rentensystemen zur Verfügung stehen.
+
+###### Art. 42 Bemessung des Grades der Invalidität
+
+Für die Feststellung des Grades der Invalidität kann jeder Träger den Antragsteller entsprechend seinen Rechtsvorschriften von einem Arzt oder einem anderen Experten seiner Wahl untersuchen lassen. Der Träger eines Staates berücksichtigt jedoch die vom anderen Träger erhaltenen ärztlichen Unterlagen und Berichte sowie die verwaltungsmässigen Auskünfte ebenso, als wären sie in seinem eigenen Hoheitsgebiet erstellt worden.
 
 ### Kapitel 5: Leistungen bei Arbeitslosigkeit
 
-Zusammenrechnung der Zeiten und Berechnung der Leistungen(1)Artikel 11 Absatz 1 dieses Anhangs gilt für Artikel 56 dieses Abkommens entsprechend. Unbeschadet der daneben fortbestehenden Pflichten der beteiligten Träger kann die betroffene Person dem zuständigen Träger ein Dokument vorlegen, das von dem Träger des Staates ausgestellt wurde, dessen Rechtsvorschriften die betroffene Person während ihrer letzten Beschäftigung oder selbstständigen Erwerbstätigkeit unterlag, und in dem die Zeiten bescheinigt sind, die nach diesen Rechtsvorschriften zurückgelegt wurden.(2)Bei der Anwendung von Artikel 57 dieses Abkommens berücksichtigt der zuständige Träger eines Staates, nach dessen Rechtsvorschriften sich die Höhe der Leistungen nach der Zahl der Familienangehörigen richtet, auch die Familienangehörigen des Betroffenen, die im anderen Staat wohnen, als ob sie im zuständigen Staat wohnten. Dies gilt jedoch nicht, wenn in dem Staat, in dem die Familienangehörigen wohnen, eine andere Person Anspruch auf Leistungen bei Arbeitslosigkeit hat, bei deren Berechnung die Familienangehörigen berücksichtigt werden.
+###### Art. 43 Zusammenrechnung der Zeiten und Berechnung der Leistungen
+
+<sup>(1)</sup> Artikel 11 Absatz 1 dieses Anhangs gilt für Artikel 56 dieses Abkommens entsprechend. Unbeschadet der daneben fortbestehenden Pflichten der beteiligten Träger kann die betroffene Person dem zuständigen Träger ein Dokument vorlegen, das von dem Träger des Staates ausgestellt wurde, dessen Rechtsvorschriften die betroffene Person während ihrer letzten Beschäftigung oder selbstständigen Erwerbstätigkeit unterlag, und in dem die Zeiten bescheinigt sind, die nach diesen Rechtsvorschriften zurückgelegt wurden.
+
+<sup>(2)</sup> Bei der Anwendung von Artikel 57 dieses Abkommens berücksichtigt der zuständige Träger eines Staates, nach dessen Rechtsvorschriften sich die Höhe der Leistungen nach der Zahl der Familienangehörigen richtet, auch die Familienangehörigen des Betroffenen, die im anderen Staat wohnen, als ob sie im zuständigen Staat wohnten. Dies gilt jedoch nicht, wenn in dem Staat, in dem die Familienangehörigen wohnen, eine andere Person Anspruch auf Leistungen bei Arbeitslosigkeit hat, bei deren Berechnung die Familienangehörigen berücksichtigt werden.
 
 ## Titel IV: Finanzvorschriften
 
@@ -1604,13 +1722,39 @@ Verjährungsfristen werden wie folgt geregelt:
 
 ## Titel V: Sonstige Vorschriften, Übergangs- und Schlussbestimmungen
 
-Ärztliche Gutachten und verwaltungsmässige Kontrollen(1)Unbeschadet sonstiger Vorschriften gilt Folgendes: Hält sich ein Antragsteller oder ein Leistungsempfänger oder dessen Familienangehöriger vorübergehend im Hoheitsgebiet eines anderen als des Staates auf, in dem sich der leistungspflichtige Träger befindet, oder wohnt er dort, so wird eine ärztliche Untersuchung auf Ersuchen dieses Trägers durch den Träger des Aufenthalts- oder Wohnorts des Berechtigten entsprechend dem von diesem Träger anzuwendenden gesetzlich vorgeschriebenen Verfahren vorgenommen.Der leistungspflichtige Träger teilt dem Träger des Aufenthalts- oder Wohnorts mit, welche besonderen Voraussetzungen erforderlichenfalls zu erfüllen und welche Aspekte in dem ärztlichen Gutachten zu berücksichtigen sind.(2)Der Träger des Aufenthalts- oder Wohnorts erstattet dem leistungspflichtigen Träger, der um das ärztliche Gutachten ersucht hat, Bericht. Der leistungspflichtige Träger ist an die Feststellungen des Trägers des Aufenthalts- oder Wohnorts gebunden.Dem leistungspflichtigen Träger steht es frei, den Leistungsberechtigten durch einen Arzt seiner Wahl untersuchen zu lassen. Allerdings kann der Berechtigte nur dann aufgefordert werden, sich in den Staat des leistungspflichtigen Trägers zu begeben, wenn der Berechtigte diese Reise ohne Gefahr für die Gesundheit des Berechtigten absolvieren kann und der leistungspflichtige Träger die damit verbundenen Reise- und Aufenthaltskosten übernimmt.(3)Hält sich ein Antragsteller oder Leistungsempfänger oder ein Familienangehöriger dieser Person im Gebiet eines anderen als des Staates auf, in dem sich der leistungspflichtige Träger befindet, oder wohnt er dort, so wird die verwaltungsmässige Kontrolle auf Ersuchen dieses Trägers vom Träger des Aufenthalts- oder Wohnorts des Berechtigten durchgeführt.Absatz 2 gilt auch in diesem Fall.(4)In Abweichung vom Grundsatz der kostenfreien gegenseitigen Amtshilfe nach Artikel 58 Absatz 3 dieses Abkommens werden die Kosten, die im Zusammenhang mit den in diesem Artikel aufgeführten Kontrollen tatsächlich entstanden sind, dem Träger, der mit der Durchführung der Kontrolle beauftragt wurde, vom leistungspflichtigen Träger, der diese Kontrollen angefordert hatte, erstattet.
+###### Art. 67 Ärztliche Gutachten und verwaltungsmässige Kontrollen
 
-Mitteilungen(1)Die Staaten teilen dem Gemischten Verwaltungsausschuss die Kontaktadressen der Stellen und Einrichtungen im Sinne von Artikel 1 dieses Abkommens sowie der gemäss diesem Anhang bezeichneten Träger mit.(2)Die Stellen nach Absatz 1 müssen über eine elektronische Identität in Form eines Identifizierungscodes und über eine elektronische Anschrift verfügen.(3)Der Gemischte Verwaltungsausschuss vereinbart Aufbau, Inhalt und Verfahren im Einzelnen, einschliesslich des gemeinsamen Formats und des Musters für die Mitteilung der Kontaktadressen nach Absatz 1.(4)Die Staaten gewährleisten die ständige Aktualisierung der Informationen nach Absatz 1.
+<sup>(1)</sup> Unbeschadet sonstiger Vorschriften gilt Folgendes: Hält sich ein Antragsteller oder ein Leistungsempfänger oder dessen Familienangehöriger vorübergehend im Hoheitsgebiet eines anderen als des Staates auf, in dem sich der leistungspflichtige Träger befindet, oder wohnt er dort, so wird eine ärztliche Untersuchung auf Ersuchen dieses Trägers durch den Träger des Aufenthalts- oder Wohnorts des Berechtigten entsprechend dem von diesem Träger anzuwendenden gesetzlich vorgeschriebenen Verfahren vorgenommen.
 
-WährungsumrechnungFür die Zwecke dieses Abkommens und dieses Anhangs ist der Wechselkurs zwischen zwei Währungen der vom Gemischten Verwaltungsausschuss vereinbarte Referenzkurs. Der für die Bestimmung des Wechselkurses zu berücksichtigende Zeitpunkt wird vom Gemeinsamen Verwaltungsausschuss vereinbart und in den Verwaltungsvereinbarungen festgelegt.
+Der leistungspflichtige Träger teilt dem Träger des Aufenthalts- oder Wohnorts mit, welche besonderen Voraussetzungen erforderlichenfalls zu erfüllen und welche Aspekte in dem ärztlichen Gutachten zu berücksichtigen sind.
 
-Vorläufige Bestimmungen für Formulare und DokumenteWährend einer Übergangszeit, deren Enddatum vom Gemischten Verwaltungsausschuss festgelegt wird, gelten alle von den zuständigen Trägern ausgestellten Formulare und Dokumente in dem unmittelbar vor Inkrafttreten dieses Abkommens verwendeten Format für die Zwecke der Durchführung dieses Abkommens und werden gegebenenfalls weiterhin für den Informationsaustausch zwischen den zuständigen Trägern verwendet. Alle Formulare und Dokumente, die vor und während dieser Übergangszeit ausgestellt wurden, sind bis zu ihrem Ablauf oder ihrer Annullierung gültig.
+<sup>(2)</sup> Der Träger des Aufenthalts- oder Wohnorts erstattet dem leistungspflichtigen Träger, der um das ärztliche Gutachten ersucht hat, Bericht. Der leistungspflichtige Träger ist an die Feststellungen des Trägers des Aufenthalts- oder Wohnorts gebunden.
+
+Dem leistungspflichtigen Träger steht es frei, den Leistungsberechtigten durch einen Arzt seiner Wahl untersuchen zu lassen. Allerdings kann der Berechtigte nur dann aufgefordert werden, sich in den Staat des leistungspflichtigen Trägers zu begeben, wenn der Berechtigte diese Reise ohne Gefahr für die Gesundheit des Berechtigten absolvieren kann und der leistungspflichtige Träger die damit verbundenen Reise- und Aufenthaltskosten übernimmt.
+
+<sup>(3)</sup> Hält sich ein Antragsteller oder Leistungsempfänger oder ein Familienangehöriger dieser Person im Gebiet eines anderen als des Staates auf, in dem sich der leistungspflichtige Träger befindet, oder wohnt er dort, so wird die verwaltungsmässige Kontrolle auf Ersuchen dieses Trägers vom Träger des Aufenthalts- oder Wohnorts des Berechtigten durchgeführt.
+
+Absatz 2 gilt auch in diesem Fall.
+
+<sup>(4)</sup> In Abweichung vom Grundsatz der kostenfreien gegenseitigen Amtshilfe nach Artikel 58 Absatz 3 dieses Abkommens werden die Kosten, die im Zusammenhang mit den in diesem Artikel aufgeführten Kontrollen tatsächlich entstanden sind, dem Träger, der mit der Durchführung der Kontrolle beauftragt wurde, vom leistungspflichtigen Träger, der diese Kontrollen angefordert hatte, erstattet.
+
+###### Art. 68 Mitteilungen
+
+<sup>(1)</sup> Die Staaten teilen dem Gemischten Verwaltungsausschuss die Kontaktadressen der Stellen und Einrichtungen im Sinne von Artikel 1 dieses Abkommens sowie der gemäss diesem Anhang bezeichneten Träger mit.
+
+<sup>(2)</sup> Die Stellen nach Absatz 1 müssen über eine elektronische Identität in Form eines Identifizierungscodes und über eine elektronische Anschrift verfügen.
+
+<sup>(3)</sup> Der Gemischte Verwaltungsausschuss vereinbart Aufbau, Inhalt und Verfahren im Einzelnen, einschliesslich des gemeinsamen Formats und des Musters für die Mitteilung der Kontaktadressen nach Absatz 1.
+
+<sup>(4)</sup> Die Staaten gewährleisten die ständige Aktualisierung der Informationen nach Absatz 1.
+
+###### Art. 69 Währungsumrechnung
+
+Für die Zwecke dieses Abkommens und dieses Anhangs ist der Wechselkurs zwischen zwei Währungen der vom Gemischten Verwaltungsausschuss vereinbarte Referenzkurs. Der für die Bestimmung des Wechselkurses zu berücksichtigende Zeitpunkt wird vom Gemeinsamen Verwaltungsausschuss vereinbart und in den Verwaltungsvereinbarungen festgelegt.
+
+###### Art. 70 Vorläufige Bestimmungen für Formulare und Dokumente
+
+Während einer Übergangszeit, deren Enddatum vom Gemischten Verwaltungsausschuss festgelegt wird, gelten alle von den zuständigen Trägern ausgestellten Formulare und Dokumente in dem unmittelbar vor Inkrafttreten dieses Abkommens verwendeten Format für die Zwecke der Durchführung dieses Abkommens und werden gegebenenfalls weiterhin für den Informationsaustausch zwischen den zuständigen Trägern verwendet. Alle Formulare und Dokumente, die vor und während dieser Übergangszeit ausgestellt wurden, sind bis zu ihrem Ablauf oder ihrer Annullierung gültig.
 
 Anlage 1
 
@@ -1649,7 +1793,7 @@ Vereinigtes Königreich
 
 Schweiz
 
-- a) Ergänzungsleistungen (Bundesgesetz vom 6. Oktober 2006[^5] über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
+- a) Ergänzungsleistungen (Bundesgesetz vom 6. Oktober 2006[^11] über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
 - b) Beitragsunabhängige Mischleistungen bei Arbeitslosigkeit nach kantonalen Rechtsvorschriften.
 
 ## Teil 2: Leistungen bei Pflegebedürftigkeit (Artikel 6 Absatz 4 Buchstabe d)
@@ -1666,7 +1810,7 @@ Vereinigtes Königreich
 
 Schweiz
 
-Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959[^6] über die Invalidenversicherung (IVG) und des Bundesgesetzes vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung (AHVG) in der geänderten Fassung vom 8. Oktober 1999[^8].
+Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959[^12] über die Invalidenversicherung (IVG) und des Bundesgesetzes vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung (AHVG) in der geänderten Fassung vom 8. Oktober 1999[^14].
 
 ## Teil 3: Zahlungen, die mit einem Zweig der sozialen Sicherheit verbunden sind, der in Artikel 6 Absatz 1 aufgeführt ist, und die zur Deckung der Heizkosten bei kaltem Wetter erbracht werden (Artikel 6 Absatz 4 Buchstabe f)
 
@@ -1724,7 +1868,7 @@ Vereinigtes Königreich
 - (3) a) Bei der Berechnung des Entgeltfaktors (earnings factor) zur Feststellung des Leistungsanspruchs nach den Rechtsvorschriften des Vereinigten Königreichs wird für jede nach den Rechtsvorschriften der Schweiz zurückgelegte Woche der Erwerbstätigkeit als Arbeitnehmer, die im betreffenden Einkommensteuerjahr im Sinne der Rechtsvorschriften des Vereinigten Königreichs begonnen hat, die betreffende Person so angesehen, als habe sie auf der Grundlage eines Entgelts in Höhe von zwei Dritteln der Entgeltobergrenze für das betreffende Jahr als Arbeitnehmer (employed earner) Beiträge entrichtet oder als habe sie ein entsprechendes Erwerbseinkommen, für das Beiträge gezahlt wurden.
 - b)
   Für die Zwecke von Artikel 49 Absatz 1 Buchstabe (b) dieses Abkommens gilt Folgendes:
-  - (i) hat eine als Arbeitnehmer beschäftigte Person in einem Einkommensteuerjahr, das am oder nach dem 6. April 1975 beginnt, Versicherungs-, Beschäftigungs- oder Wohnzeiten ausschliesslich in der Schweiz zurückgelegt und führt die Anwendung von Ziffer 1 dieses Absatzes dazu, dass dieses Jahr für die Anwendung des Artikels 49 Absatz 1 Buchstabe (b) Ziffer (i) dieses Abkommens als anspruchswirksames Jahr im Sinne der Rechtsvorschriften des Vereinigten Königreichs zählt, so wird davon ausgegangen, dass sie in diesem Jahr 52 Wochen lang in der Schweiz versichert gewesen ist;
+  - (i) hat eine als Arbeitnehmer beschäftigte Person in einem Einkommensteuerjahr, das am oder nach dem 6. April 1975 beginnt, Versicherungs-, Beschäftigungs- oder Wohnzeiten ausschliesslich in der Schweiz zurückgelegt und führt die Anwendung von Ziffer 3(a) dieses Absatzes dazu, dass dieses Jahr für die Anwendung des Artikels 49 Absatz 1 Buchstabe (b) Ziffer (i) dieses Abkommens als anspruchswirksames Jahr im Sinne der Rechtsvorschriften des Vereinigten Königreichs zählt, so wird davon ausgegangen, dass sie in diesem Jahr 52 Wochen lang in der Schweiz versichert gewesen ist;
   - (ii) zählt ein am oder nach dem 6. April 1975 beginnendes Einkommensteuerjahr für die Anwendung des Artikels 49 Absatz 1 Buchstabe (b) Ziffer (i)dieses Abkommens nicht als anspruchwirksames Jahr im Sinne der Rechtsvorschriften des Vereinigten Königreichs, werden in diesem Jahr zurückgelegte Versicherungs-, Beschäftigungs- oder Wohnzeiten ausser Acht gelassen.
 - c) Für die Umrechnung eines Entgeltfaktors in Versicherungszeiten wird der Entgeltfaktor, der während des betreffenden Einkommensteuerjahres im Sinne der Rechtsvorschriften des Vereinigten Königreichs erreicht worden ist, durch die für das betreffende Steuerjahr festgesetzte Entgeltuntergrenze geteilt. Das Ergebnis wird als ganze Zahl ausgedrückt; Stellen hinter dem Komma bleiben unberücksichtigt. Die so errechnete Zahl gilt als Anzahl der nach den Rechtsvorschriften des Vereinigten Königreichs während dieses Steuerjahres zurückgelegten Versicherungswochen; diese Zahl darf jedoch nicht höher als die Anzahl der Wochen sein, während welcher die genannten Rechtsvorschriften in diesem Steuerjahr für die Person gegolten haben.
 - d) Ist der Bezug der Zulage für verwitwete Eltern oder Trauergeld (höhere Rate) von einem Anspruch auf britisches Kindergeld abhängig, so wird eine Person, die alle anderen Anspruchsvoraussetzungen erfüllt und Anspruch auf britisches Kindergeld hätte, wenn sie oder das betreffende Kind im Vereinigten Königreich wohnhaft wäre, nicht daran gehindert, die Zulage für verwitwete Eltern oder das Trauergeld (höhere Rate) in Übereinstimmung mit diesem Abkommen zu beantragen, ungeachtet der Tatsache, dass das britische Kindergeld nach Artikel 6 Absatz 4 Buchstabe (g) vom sachlichen Anwendungsbereich dieses Abkommens ausgeschlossen ist.
@@ -1733,7 +1877,7 @@ Schweiz
 
 - (1) a) Artikel 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung sowie Artikel 1 des Bundesgesetzes über die Invalidenversicherung, welche die freiwillige Versicherung in diesen Versicherungszweigen für schweizerische Staatsangehörige regeln, die nicht in einem Mitgliedstaat der Europäischen Union oder in einem Staat der Europäischen Freihandelsassoziation wohnen, sind anwendbar auf schweizerische Staatsangehörige und Staatsangehörige eines Mitgliedstaats der Europäischen Union, wenn diese spätestens ein Jahr nach dem Tag, ab dem sie nach einer ununterbrochenen Versicherungszeit von mindestens fünf Jahren nicht mehr in der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung versichert sind, ihren Beitritt zur freiwilligen Versicherung erklären.
 - b) Ist eine Person nach einer ununterbrochenen Versicherungszeit von mindestens fünf Jahren nicht mehr in der Alters-, Hinterlassenen- und Invalidenversicherung versichert, ist sie berechtigt, die Versicherung mit Zustimmung des Arbeitgebers weiterzuführen, wenn sie ausserhalb des Vereinigten Königreichs für einen Arbeitgeber in der Schweiz tätig ist und den Antrag innerhalb von sechs Monaten nach Beendigung des Versicherungsverhältnisses stellt.
-- c) Gelten in Anwendung von Artikel 13 Absatz 6 die schweizerischen Rechtsvorschriften für den Ehegatten und die Kinder, so sind diese in der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung versichert.
+- c) Gelten in Anwendung von Artikel 13 Absatz 6 dieses Abkommens die schweizerischen Rechtsvorschriften für den Ehegatten und die Kinder, so sind diese in der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung versichert.
 
 (2) Den schweizerischen Rechtsvorschriften über die Krankenversicherungspflicht unterliegen Personen, die nach Titel II des Abkommens den schweizerischen Rechtsvorschriften unterstellt sind, sowie Personen, für die nach den Artikeln 27 und 28 des Abkommens die Schweiz der zuständige Staat ist, auch wenn sie nicht in der Schweiz wohnen.
 
@@ -1743,11 +1887,17 @@ Schweiz
 
 Staatsangehörige des Vereinigtes Königreichs haben unter denselben Voraussetzungen wie schweizerische Staatsangehörige Anspruch auf eine schweizerische ausserordentliche Hinterlassenen-, Invaliden- oder Altersrente, die an die Stelle einer Invaliden- oder Hinterlassenenrente tritt, wenn sie unmittelbar vor dem Zeitpunkt, ab dem sie die Rente beantragen, mindestens fünf Jahre lang ununterbrochen in der Schweiz gewohnt haben. Zeiten, in denen die betreffenden Personen von der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung befreit sind, werden nicht berücksichtigt. Wohnzeiten in der Schweiz gelten nicht als unterbrochen, wenn die Schweiz für höchstens drei Monate pro Kalenderjahr verlassen wird. In Ausnahmefällen kann der Zeitraum von drei Monaten verlängert werden.
 
-[^1]: SR 0.142.301
-[^2]: SR 0.142.40
-[^3]: Die Berichtigung vom 21. Febr. 2022 betrifft nur den französischen Text (AS 2022 108).
-[^4]: SR 0.831.109.367.1
-[^5]: SR 831.30
-[^6]: SR 831.20
-[^7]: SR 831.10
-[^8]: AS 2002 701
+[^1]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^2]: SR 0.142.301
+[^3]: SR 0.142.40
+[^4]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^5]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^6]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^7]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^8]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^9]: Die Berichtigung vom 21. Febr. 2022 betrifft nur den französischen Text (AS 2022 108).
+[^10]: SR 0.831.109.367.1
+[^11]: SR 831.30
+[^12]: SR 831.20
+[^13]: SR 831.10
+[^14]: AS 2002 701
