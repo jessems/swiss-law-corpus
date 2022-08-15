@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/755"
 title: "Durchführungsabkommen vom 18. Oktober 2021 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und Georgien"
 lang: "de"
-version: "2021-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/755/20211217/de/xml/fedlex-data-admin-ch-eli-cc-2021-755-20211217-de-xml-1.xml"
+version: "2022-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/755/20220816/de/xml/fedlex-data-admin-ch-eli-cc-2021-755-20220816-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Durchführungsabkommen <br>zum Übereinkommen von Paris <br>zwischen der Schweiz
 
 Abgeschlossen am 18. Oktober 2021<br>In Kraft getreten am 17. Dezember 2021
 
-(Stand am 17. Dezember 2021)
+(Stand am 16. August 2022)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>Georgien <br>nachfolgend als «Parteien» bezeichnet,
 
@@ -50,7 +50,7 @@ Die Schweizerische Eidgenossenschaft <br>und <br>Georgien <br>nachfolgend als «
 
 sind wie folgt übereingekommen:
 
-###### Art. 1 Allgemeine Begriffsbestimmungen
+###### Art. 1 Allgemeine Begriffsbestimmungen[^3]
 
 Im Sinne dieses Abkommens gelten die folgenden Begriffsbestimmungen:
 
@@ -275,3 +275,4 @@ Geschehen in Bern, am 18. Oktober 2021, in zwei Urschriften in Deutsch, Englisch
 
 [^1]: SR 0.120
 [^2]: SR 0.814.012
+[^3]: Die Berichtigung vom 16. Aug. 2022 betrifft nur den französischen Text (AS 2022 449).

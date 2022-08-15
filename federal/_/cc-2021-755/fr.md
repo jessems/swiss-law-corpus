@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/755"
 title: "Accord de mise en œuvre du 18 octobre 2021 de mise en œuvre de l’Accord de Paris entre la Confédération suisse et la Géorgie"
 lang: "fr"
-version: "2021-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/755/20211217/fr/xml/fedlex-data-admin-ch-eli-cc-2021-755-20211217-fr-xml-1.xml"
+version: "2022-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/755/20220816/fr/xml/fedlex-data-admin-ch-eli-cc-2021-755-20220816-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accord <br>de mise en œuvre de l’Accord de Paris <br>entre la Confédération
 
 Conclu le 18 octobre 2021<br>Entré en vigueur le 17 décembre 2021
 
-(Etat le 17 décembre 2021)
+(Etat le 16 août 2022)
 
 La Confédération suisse <br>et <br>la Géorgie,<br>ci-après dénommées «les Parties»,
 
@@ -50,7 +50,7 @@ La Confédération suisse <br>et <br>la Géorgie,<br>ci-après dénommées «les
 
 ont convenu de ce qui suit:
 
-###### Art. 1 Titre médian
+###### Art. 1 Définitions générales[^3]
 
 Aux fins du présent Accord, les définitions énoncées ci-après sont applicables:
 
@@ -275,3 +275,4 @@ Fait à Berne, le 18 octobre 2021, en double exemplaire, en anglais, en géorgie
 
 [^1]: RS 0.120
 [^2]: RS 0.814.012
+[^3]: Erratum du 16 août 2022 (RO 2022 449).
