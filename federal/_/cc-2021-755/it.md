@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/755"
 title: "Accordo relativo all’attuazione del 18 ottobre 2021 relativo all’attuazione dell’Accordo di Parigi tra la Confederazione Svizzera e la Georgia"
 lang: "it"
-version: "2021-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/755/20211217/it/xml/fedlex-data-admin-ch-eli-cc-2021-755-20211217-it-xml-1.xml"
+version: "2022-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/755/20220816/it/xml/fedlex-data-admin-ch-eli-cc-2021-755-20220816-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accordo <br>relativo all’attuazione dell’Accordo di Parigi<br>tra la Confede
 
 Concluso il 18 ottobre 2021<br>Entrato in vigore il 17 dicembre 2021
 
-(Stato 17 dicembre 2021)
+(Stato 16 agosto 2022)
 
 La Confederazione Svizzera <br>e <br>la Georgia, <br>di seguito denominate «Parti»,
 
@@ -50,7 +50,7 @@ La Confederazione Svizzera <br>e <br>la Georgia, <br>di seguito denominate «Par
 
 hanno convenuto quanto segue:
 
-###### Art. 1 Definizioni generali
+###### Art. 1 Definizioni generali[^3]
 
 Ai fini del presente Accordo si applicano le seguenti definizioni:
 
@@ -275,3 +275,4 @@ Fatto a Berna, il 18 ottobre 2021, in due originali in lingua inglese, georgiana
 
 [^1]: RS 0.120
 [^2]: RS 0.814.012
+[^3]: La correzione del 16 ago. 2022 concerne soltanto il testo francese (RU 2022 449).
