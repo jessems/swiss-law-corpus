@@ -4,20 +4,22 @@ sr: "0.211.112.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/538_557_554"
 title: "Convenzione del 10 settembre 1964 concernente le decisioni di rettificazione degli atti dello stato civile (con All.)"
 lang: "it"
-version: "2013-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/538_557_554/20130405/it/xml/fedlex-data-admin-ch-eli-cc-1966-538_557_554-20130405-it-xml-1.xml"
+version: "2022-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/538_557_554/20220817/it/xml/fedlex-data-admin-ch-eli-cc-1966-538_557_554-20220817-it-xml-5.xml"
 format: "akn"
 ---
 
 0.211.112.14
 
-Traduzione*[^1]*
+RU **1966** 554
+
+Traduzione
 
 Convenzione<br>concernente le decisioni di rettificazione<br>degli atti dello stato civile
 
 Conchiusa a Parigi il 10 settembre 1964<br>Istrumento di ratificazione depositato dalla Svizzera il 7 marzo 1966<br>Entrata in vigore per la Svizzera il 6 aprile 1966
 
-(Stato 5 aprile 2013)
+(Stato 17 agosto 2022)
 
 La Repubblica d’Austria, il Regno di Belgio, la Repubblica Francese, la Repubblica Federale di Germania, il Regno di Grecia, la Repubblica Italiana, il Granducato di Lussemburgo, il Regno dei Paesi Bassi, la Confederazione Svizzera e la Repubblica Turca, membri della Commissione Internazionale dello Stato Civile,
 
@@ -119,9 +121,9 @@ Lussemburgo: il Ministero della Giustizia
 
 Paesi Bassi: il Ministero della Giustizia
 
-Spagna: il Ministro della Giustizia[^2]
+Spagna: il Ministro della Giustizia[^1]
 
-Svizzera: l’Ufficio federale di giustizia, Settore Infostar (SIS), a Berna[^3]
+Svizzera: l’Ufficio federale di giustizia, Settore Infostar (SIS), a Berna[^2]
 
 Turchia: il Ministero della Giustizia
 
@@ -145,27 +147,25 @@ Lussemburgo: il tribunale di circondario
 
 Paesi Bassi: il tribunale di circondario
 
-Spagna: i Tribunali di prima istanza e la Direzione generale dei registri e del notariato[^4]
+Spagna: i Tribunali di prima istanza e la Direzione generale dei registri e del notariato[^3]
 
 Svizzera: le autorità cantonali di vigilanza sullo stato civile
 
 Turchia: il tribunale
 
-Campo d’applicazione il 5 aprile 2013
+Campo d’applicazione il 17 agosto 2022
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Francia | 19 luglio | 1983 | 18 agosto | 1983 |
 | Germania | 25 giugno | 1969 | 25 luglio | 1969 |
 | Lussemburgo | 20 ottobre | 1965 | 6 aprile | 1966 |
-| Paesi Bassi | 21 aprile | 1972 | 21 maggio | 1972 |
-| Aruba | 21 aprile | 1972 | 21 maggio | 1972 |
+| Paesi Bassi <sup>a</sup> | 21 aprile | 1972 | 21 maggio | 1972 |
 | Spagna | 22 novembre | 1976 A | 22 dicembre | 1976 |
-| Suriname | 21 aprile | 1972 | 21 maggio | 1972 |
 | Svizzera | 7 marzo | 1966 | 6 aprile | 1966 |
 | Turchia | 25 luglio | 1967 | 24 agosto | 1967 |
+| <sup>a</sup> Per il Regno in Europa.[tab] |  |  |  |  |
 
-[^1]: RU 1966 554 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1977 1410
-[^3]: RU 2013 1075
-[^4]: RU 1977 1410
+[^1]: RU 1977 1410
+[^2]: RU 2013 1075
+[^3]: RU 1977 1410
