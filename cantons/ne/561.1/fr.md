@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.1"
 title: "Loi sur la police"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/213457/fr"
+version: "2022-08-17"
+source: "https://www.lexfind.ch/tolv/227037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10914"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la police (LPol)
 
 Etat au
-1er décembre 2021
+17 août 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre b, et 92, alinéa 1, de la Constitution de la
@@ -389,23 +389,29 @@ Sécurité de l’Etat
 Art. 26a9) 1Le Groupe renseignements de la police neuchâteloise est l’autorité
 cantonale d’exécution au sens de l’article 9 de la loi fédérale sur le
 renseignement (LRens), du 25 septembre 201510).
-
-Compétences du
-Conseil d'Etat
-
-Art. 27 Le Conseil d'Etat arrête les modalités d'application du présent chapitre.
+La police neuchâteloise est l’autorité cantonale d’exécution au sens de l’article
+6 de la loi fédérale instituant des mesures visant au maintien de la sûreté
+intérieure (LMSI), du 21 mars 199711).
+2
 
 7)
 
-Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
 Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-9) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+9) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021 et modifié
+par L du 29 juin 2022 (FO 2022 N° 27) avec effet au 17 août 2022
 10) RS 121
+11) RS 120
 8)
 
 5
 
 561.1
+Compétences du
+Conseil d'Etat
+
+Art. 27 Le Conseil d'Etat arrête les modalités d'application du présent chapitre.
+
 CHAPITRE 3
 Compétences et rôle des communes
 Compétences
@@ -456,7 +462,7 @@ agents de sécurité
 publique
 communaux
 
-Art. 3011) 1Les agents de sécurité publique communaux sont notamment
+Art. 3012) 1Les agents de sécurité publique communaux sont notamment
 compétents pour:
 a) dénoncer les contraventions à la loi fédérale sur les amendes d’ordre, du 18
 mars 2016, celles relevant des règlements communaux et des lois cantonales
@@ -465,15 +471,15 @@ procureur général. Ils ont alors le statut d'agent de police judiciaire et peu
 procéder à l'appréhension du contrevenant au sens de l'article 215 CPP;
 b) exécuter des tâches relatives à la police de circulation;
 c) accomplir des tâches administratives;
-d) veiller à l'entretien du lien social.
 
-11)
+12)
 
 6
 
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
 561.1
+d) veiller à l'entretien du lien social.
 2Ils accomplissent, en outre, certaines tâches de police judiciaire autorisées par
 
 le commandant de la police neuchâteloise et pour lesquelles ils ont reçu une
@@ -509,7 +515,7 @@ l'article 85 de la présente loi.
 
 Amendes d’ordre
 
-Art. 3412) 1Le montant des amendes d’ordres infligées et dénoncées par des
+Art. 3413) 1Le montant des amendes d’ordres infligées et dénoncées par des
 agents de sécurité publique ou d’autres fonctionnaires communaux, en
 application de la loi fédérale sur les amendes d’ordre, revient aux communes,
 déduction faite d’une part de 25% correspondant aux frais de recouvrement et
@@ -535,17 +541,17 @@ particulière.
 
 A défaut, l'intervention de la police neuchâteloise sera facturée à la commune
 conformément à l'arrêté fixant le tarif des émoluments de la police
-neuchâteloise, du 18 décembre 201313).
+neuchâteloise, du 18 décembre 201314).
 Compétences du
 Conseil d'Etat
 
 Art. 36 Le Conseil d'Etat édicte les modalités d'application relatives au présent
 chapitre.
 
-12)
 13)
+14)
 
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 RSN 561.11
 
 7
@@ -781,7 +787,7 @@ ainsi que les frais liés à la réalisation des objets sont couverts par le pro
 
 La restitution de l'objet ou du produit de la réalisation est effectuée après
 déduction des frais mentionnés au précédent alinéa.
-Privation de liberté Art. 5614)
+Privation de liberté Art. 5615)
 
 1
 
@@ -789,7 +795,7 @@ L'officier de police judiciaire peut ordonner la privation de liberté
 d'une personne dans les locaux de police:
 a) lorsque la protection de la personne ou d'autrui contre un danger sérieux
 menaçant sa vie ou son intégrité physique ou psychique l'exige, en particulier
-14)
+15)
 
 10
 
@@ -821,7 +827,7 @@ Mesures
 d’éloignement
 i) généralités
 
-Art. 5715)
+Art. 5716)
 lorsque:
 
 La police neuchâteloise peut ordonner l’éloignement de personnes
@@ -848,7 +854,7 @@ applicable.
 ii) expulsion du
 logement
 
-Art. 57a16) 1Lorsque l’une des conditions de l’article 57, alinéa 1, lettre a ou d,
+Art. 57a17) 1Lorsque l’une des conditions de l’article 57, alinéa 1, lettre a ou d,
 est réalisée, l’officier de police judiciaire peut expulser des personnes d’un
 logement et de ses environs immédiats, pour une durée de 30 jours au plus.
 2
@@ -859,24 +865,24 @@ logement les effets personnels nécessaires pour la durée de l'interdiction.
 iii) interdiction de
 périmètre
 
-Art. 57b17) Lorsque l’une des conditions de l’article 57, alinéa 1, est réalisée,
+Art. 57b18) Lorsque l’une des conditions de l’article 57, alinéa 1, est réalisée,
 l’officier de police judiciaire peut interdire à une ou plusieurs personnes l’accès
 à certains locaux ou lieux pour une durée de 30 jours au plus.
 
 iv) éloignement
 temporaire
 
-15)
-
-Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-17) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 16)
+
+Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+18) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+17)
 
 11
 
 561.1
-Art. 57c18) 1Lorsque l’une des conditions de l’article 57, alinéa 1, est réalisée,
+Art. 57c19) 1Lorsque l’une des conditions de l’article 57, alinéa 1, est réalisée,
 l’agent de police peut éloigner immédiatement une ou plusieurs personnes d’un
 lieu ou d’un périmètre déterminé ou lui-leur en interdire l’accès.
 2
@@ -886,7 +892,7 @@ ordonnée par un officier de police judiciaire peut s’étendre jusqu’à un m
 de 12 heures.
 b) Modalités
 
-Art. 5819) 1L'officier communique par écrit à la personne expulsée ou interdite
+Art. 5820) 1L'officier communique par écrit à la personne expulsée ou interdite
 la durée de la mesure, ainsi que les locaux et lieux concernés par l'interdiction,
 et la menace de la peine prévue par l'article 292 du code pénal suisse en cas
 d'insoumission à une décision de l'autorité.
@@ -922,7 +928,7 @@ utile au Tribunal des mesures de contrainte pour approbation, dans les 24
 heures.
 d) Prolongation
 
-Art. 6020) 1S'il s'avère que la nécessité de la mesure se prolongera
+Art. 6021) 1S'il s'avère que la nécessité de la mesure se prolongera
 vraisemblablement au-delà de la durée pour laquelle elle a été prise ou au-delà
 de la durée qui est de sa compétence, l'officier de police judiciaire en demande
 la prolongation au Tribunal des mesures de contrainte.
@@ -942,12 +948,12 @@ orale, le Tribunal des mesures de contraintes la convoque sans formalité
 particulières. Si la personne ne se présente pas à l'audience, le Tribunal des
 mesures de contraintes statue sur la base du dossier.
 
-18)
-
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-Teneur selon L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017
-20) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 19)
+
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+Teneur selon L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
+21) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+20)
 
 12
 
@@ -961,7 +967,7 @@ s'appliquent par analogie.
 La décision du Tribunal des mesures de contrainte peut faire l'objet d'un recours
 à l'Autorité de recours en matière pénale laquelle applique la procédure prévue
 par le CPP en matière de recours.
-Art. 6221)
+Art. 6222)
 Accès aux lieux
 privés
 
@@ -981,7 +987,7 @@ discrète ou
 contrôle ciblé
 
 Art. 65 La police neuchâteloise peut, selon les conditions prévues aux articles
-33 et 34 de l’ordonnance N-SIS22), signaler dans le système d'informations de
+33 et 34 de l’ordonnance N-SIS23), signaler dans le système d'informations de
 Schengen (SIS) des personnes et des objets aux fins de surveillance discrète
 ou de contrôle ciblé.
 
@@ -1023,10 +1029,10 @@ l'autorisation du ministère public.
 
 Au surplus, les articles 141 et 283 CPP s'appliquent par analogie.
 
-21)
 22)
+23)
 
-Abrogé par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+Abrogé par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 Ordonnance sur la partie nationale du Système d’information Schengen (N-SIS) et sur le
 bureau SIRENE (Ordonnance N-SIS) du 8 mars 2013 ; RS 362.0
 
@@ -1038,7 +1044,7 @@ mesures
 techniques de
 surveillance
 
-Art. 6923) 1Dans le cadre d'une observation préventive, les agents de la police
+Art. 6924) 1Dans le cadre d'une observation préventive, les agents de la police
 neuchâteloise peuvent utiliser dans les lieux librement accessibles au public des
 dispositifs techniques aux fins:
 a) d'écouter ou d'enregistrer des conversations;
@@ -1066,8 +1072,8 @@ les motifs.
 5
 
 Au surplus, les articles 276 à 278 et 281, alinéas 1 à 3, du code de procédure
-pénale suisse24) s’appliquent.
-Levée du dispositif Art. 69a25) 1La police neuchâteloise lève immédiatement l’observation par un
+pénale suisse25) s’appliquent.
+Levée du dispositif Art. 69a26) 1La police neuchâteloise lève immédiatement l’observation par un
 de localisation
 dispositif technique de localisation dans les cas suivants:
 
@@ -1079,7 +1085,7 @@ levée de la surveillance au Tribunal des mesures de contrainte.
 
 Communication
 
-Art. 69b26) 1Au terme de son enquête, la police neuchâteloise communique à
+Art. 69b27) 1Au terme de son enquête, la police neuchâteloise communique à
 la personne qui a été observée, les motifs, le mode et la durée de la surveillance.
 Avec l’accord du tribunal des mesures de contrainte, il est possible de différer
 la communication ou d’y renoncer aux conditions suivantes:
@@ -1098,13 +1104,13 @@ conditions suivantes:
 a) elle dispose de soupçons concrets laissant présumer qu'un crime ou un délit
 pourrait être commis et que;
 
-23)
+24)
 
 Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 RS 272
-25) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-26) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-24)
+26) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+27) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+25)
 
 14
 
@@ -1164,8 +1170,8 @@ Statut du personnel
 Section 1: Généralités
 Statut
 
-Art. 7327) 1Les membres de la police neuchâteloise sont soumis à la loi sur le
-statut de la fonction publique, du 28 juin 199528), sous réserve des conditions
+Art. 7328) 1Les membres de la police neuchâteloise sont soumis à la loi sur le
+statut de la fonction publique, du 28 juin 199529), sous réserve des conditions
 particulières fixées par le Conseil d'Etat.
 2
 
@@ -1178,8 +1184,8 @@ prévoyance particulier.
 Qualités
 judiciaires
 
-27)
 28)
+29)
 
 Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 RSN 152.510
@@ -1187,7 +1193,7 @@ RSN 152.510
 15
 
 561.1
-Art. 7429) 1Les agents de police et les assistants de sécurité publique ont le
+Art. 7430) 1Les agents de police et les assistants de sécurité publique ont le
 statut d’agents de police judiciaire dans la limite des compétences qui leur sont
 données par la loi.
 2
@@ -1203,7 +1209,7 @@ Conditions
 d'admission et
 formation
 
-Art. 7530) 1Seuls peuvent être nommés agents de police ou assistants de
+Art. 7531) 1Seuls peuvent être nommés agents de police ou assistants de
 sécurité publique les personnes qui:
 a) sont de nationalité suisse ou détentrices du permis d’établissement;
 b) sont âgées de 18 ans révolus;
@@ -1250,16 +1256,16 @@ Le chef du département procède à leur assermentation, en principe avant leur
 entrée en fonction.
 Port de l'uniforme
 
-29)
 30)
+31)
 
 16
 
-Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
 Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 
 561.1
-Art. 7831) 1Les gendarmes portent l'uniforme. Le commandant règle les
+Art. 7832) 1Les gendarmes portent l'uniforme. Le commandant règle les
 exceptions.
 2
 
@@ -1281,7 +1287,7 @@ armes à feu dans un règlement sanctionné par le Conseil d’Etat publié dans
 Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 3
 
-Port de l’arme hors Art. 79a32)
+Port de l’arme hors Art. 79a33)
 service
 
 Les agents de police suisses présents sur le territoire neuchâtelois
@@ -1299,7 +1305,7 @@ Atteignabilité et
 disponibilité hors
 service
 
-Art. 8133) 1Les collaborateurs de la police neuchâteloise désignés par le
+Art. 8134) 1Les collaborateurs de la police neuchâteloise désignés par le
 commandant sont atteignables en dehors de leurs heures de service, sauf
 lorsqu’ils sont en vacances, afin de pouvoir répondre de leur disponibilité en cas
 d’événements extraordinaires.
@@ -1332,19 +1338,19 @@ toujours être assurées.
 Le port de l'armement, ainsi que l'utilisation des véhicules de service, sont
 interdits dans le cadre de l'exercice des droits de grève et de manifestation.
 
-31)
-
-Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-33) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 32)
+
+Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+34) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+33)
 
 17
 
 561.1
 Visite médicale
 
-Art. 8434) 1En cas de doute sur l’état de santé des officiers de police judiciaire,
+Art. 8435) 1En cas de doute sur l’état de santé des officiers de police judiciaire,
 des agents de police, des opérateurs et des assistants de sécurité publique qui
 pourrait mettre en péril la marche du service, le commandant de la police
 neuchâteloise peut les astreindre à un examen médical auprès d’un médecin
@@ -1407,12 +1413,12 @@ Champs
 d’application et
 droit applicable
 
-Art. 8935) 1Le présent chapitre règle le traitement des données personnelles
+Art. 8936) 1Le présent chapitre règle le traitement des données personnelles
 effectué par la police neuchâteloise (ci-après: les données de police) dans le
 cadre de ses missions découlant de l’article 5.
 
-34)
 35)
+36)
 
 18
 
@@ -1431,7 +1437,7 @@ s'appliquent pour le surplus.
 Définition des
 données de police
 
-Art. 9036)
+Art. 9037)
 
 1
 
@@ -1469,7 +1475,7 @@ données personnelles, leur modification, leur effacement ou leur destruction,
 leur divulgation ou un accès non autorisé à ces données.
 Principe et finalité
 
-Art. 9137)
+Art. 9138)
 
 1
 
@@ -1490,8 +1496,8 @@ personnel.
 La police neuchâteloise peut traiter les données récoltées indépendamment
 des buts pour lesquels elles ont été collectées ceci dans la mesure nécessaire
 à la conduite de ses procédures ou de ses enquêtes.
-36)
 37)
+38)
 
 Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
@@ -1502,7 +1508,7 @@ Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 20
 Systèmes
 d'information
 
-Art. 9238) 1La police neuchâteloise exploite des systèmes d'information relatifs
+Art. 9239) 1La police neuchâteloise exploite des systèmes d'information relatifs
 à ses missions légales, soit notamment:
 1. celles relevant de ses tâches de sécurité publique:
 a) la résolution des problèmes de sécurité locaux (police de proximité au
@@ -1548,13 +1554,13 @@ Registre des
 activités de
 traitement
 
-Art. 92a39) 1La police neuchâteloise tient un registre de ses activités de
+Art. 92a40) 1La police neuchâteloise tient un registre de ses activités de
 traitement. Il contient au minimum les indications suivantes:
 a) le nom de l’institution;
 b) la finalité du traitement;
 
-38)
 39)
+40)
 
 20
 
@@ -1578,7 +1584,7 @@ effectuées pour son compte ainsi que les mesures visant à assurer la sécurit�
 des données et de l’information.
 Confidentialité
 
-Art. 92b40) 1Un caractère confidentiel peut être accordé aux activités de
+Art. 92b41) 1Un caractère confidentiel peut être accordé aux activités de
 traitement et aux fichiers comportant des informations de nature à
 compromettre, entraver ou mettre en péril les activités de la police, en particulier:
 a) le déroulement d’enquêtes de police judiciaire;
@@ -1593,7 +1599,7 @@ Délégué à la
 protection des
 données
 
-Art. 92c41) 1La police neuchâteloise désigne un délégué à la protection des
+Art. 92c42) 1La police neuchâteloise désigne un délégué à la protection des
 données (ci-après: le délégué) au sein de son institution.
 2
 
@@ -1611,7 +1617,7 @@ Section 2: Communication des données
 Communication
 des données
 
-Art. 9342) 1La police neuchâteloise est habilitée à transférer des données de
+Art. 9343) 1La police neuchâteloise est habilitée à transférer des données de
 police à toute autorité fédérale, cantonale, communale ou étrangère pour autant
 qu'une base légale le prévoit ou que la communication soit nécessaire à
 l'accomplissement des tâches légales du destinataire.
@@ -1619,12 +1625,12 @@ Elle peut communiquer des informations à des tiers justifiant d’un intérêt
 légitime, avec l’autorisation du commandant de la police neuchâteloise, si une
 2
 
-40)
+41)
 
 Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-42) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-41)
+43) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+42)
 
 21
 
@@ -1663,7 +1669,7 @@ Si la communication est limitée, suspendue ou refusée, l'intéressé peut
 s'adresser à l'autorité de surveillance selon la procédure prévue par les règles
 cantonales sur la protection des données.
 Echange de
-Art. 9643) 1La police neuchâteloise peut échanger avec des autorités ou des
+Art. 9644) 1La police neuchâteloise peut échanger avec des autorités ou des
 données à des fins tiers privés justifiant d'un intérêt légitime toutes les données, y compris les
 de prévention et
 données fiscales, nécessaires à prévenir la commission d'infractions graves ou
@@ -1681,7 +1687,7 @@ d'infraction ont disparus.
 Protocole de
 confidentialité
 
-Art. 96a44) Le destinataire d’une donnée de police ou l’entité qui traite
+Art. 96a45) Le destinataire d’une donnée de police ou l’entité qui traite
 conjointement des données de police s'engage, par écrit, auprès de la police à
 respecter les prescriptions cantonales en matière de protection des données, en
 particulier à ne pas divulguer les données transmises et à prendre toutes les
@@ -1690,7 +1696,7 @@ mesures pour empêcher une utilisation contraire au but prévu.
 Droit d'accès aux
 données de police
 
-Art. 9745) 1En dehors de la procédure pénale, les droits d'accès des particuliers
+Art. 9746) 1En dehors de la procédure pénale, les droits d'accès des particuliers
 aux données de police les concernant sont exercés selon les règles cantonales
 sur la protection des données, sauf dispositions contraires de la présente loi.
 2
@@ -1699,17 +1705,17 @@ Le commandant de la police neuchâteloise fixe par voie de directive la
 procédure et les modalités d’accès aux données de police.
 Rectification
 
-43)
+44)
 
 Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-45) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-44)
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+46) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+45)
 
 22
 
 561.1
-Art. 97a46) 1Le droit à la rectification des données de police s’effectue
+Art. 97a47) 1Le droit à la rectification des données de police s’effectue
 conformément à la CPDT-JUNE.
 2
 
@@ -1718,7 +1724,7 @@ informe les autorités ou les tiers concernés de la rectification apportée.
 Limitation du droit
 d'accès
 
-Art. 9847) 1Outre les motifs prévus par les règles cantonales sur la protection
+Art. 9848) 1Outre les motifs prévus par les règles cantonales sur la protection
 des données, l'accès aux données de police est refusé ou restreint à l'égard du
 particulier qui en fait la demande lorsque cela est nécessaire pour:
 a) préserver le déroulement d'enquêtes, de recherches ou de procédures
@@ -1754,7 +1760,7 @@ Section 3: Enregistrements et vidéosurveillance
 Enregistrement
 des appels
 
-Art. 10048) 1La police neuchâteloise peut enregistrer, à des fins probatoires, de
+Art. 10049) 1La police neuchâteloise peut enregistrer, à des fins probatoires, de
 compréhension, de formation, ou de contrôle qualité, les appels entrants et
 sortants gérés par la CNU ainsi que les communications POLYCOM.
 2
@@ -1765,7 +1771,7 @@ Surveillance des
 bâtiments et
 équipements
 
-Art. 10149) 1La police neuchâteloise peut procéder à la surveillance audio ou
+Art. 10150) 1La police neuchâteloise peut procéder à la surveillance audio ou
 vidéo de l'intérieur et des abords de ses bâtiments, des locaux hébergeant ses
 équipements techniques, ainsi que de ses véhicules de service.
 2
@@ -1774,13 +1780,13 @@ Cette surveillance vise à:
 
 a) prévenir et constater les atteintes contre les biens et les personnes;
 
-46)
+47)
 
 Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-48) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 49) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-47)
+50) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+48)
 
 23
 
@@ -1798,7 +1804,7 @@ systèmes de vidéosurveillance.
 Surveillance de
 l’espace public
 
-Art. 101a50) La police neuchâteloise peut procéder à la surveillance audio ou
+Art. 101a51) La police neuchâteloise peut procéder à la surveillance audio ou
 vidéo de lieux accessibles au public, y compris les routes et les infrastructures
 routières:
 a) pour prévenir et constater les atteintes contre les personnes et les biens;
@@ -1816,21 +1822,21 @@ Recherches
 automatisées de
 véhicules
 
-Art. 101b51) La police neuchâteloise peut recourir à des appareils
+Art. 101b52) La police neuchâteloise peut recourir à des appareils
 automatiques de reconnaissance de plaques de véhicules afin de déceler dans
 le trafic routier des véhicules ou des personnes recherchés ou signalés.
 
 Moyens de
 surveillance
 
-Art. 101c52) Pour les différents modes de surveillance de la présente section,
+Art. 101c53) Pour les différents modes de surveillance de la présente section,
 la police neuchâteloise peut, selon les circonstances, recourir à l’utilisation de
 systèmes de surveillance ou appareils automatiques fixes ou mobiles, aériens
 ou non.
 
 Utilisation
 
-Art. 101d53) 1Les données recueillies par le biais des systèmes et appareils de
+Art. 101d54) 1Les données recueillies par le biais des systèmes et appareils de
 surveillance de la présente section sont analysées et utilisées à des fins:
 a) d’identification de personnes ou de véhicules;
 b) de localisation de personnes, d’objets ou de véhicules recherchés;
@@ -1841,13 +1847,13 @@ e) d’enquêtes, analyse criminelle ou situationnelle;
 f) de comparaison avec d’autres bases de données policières tels que les
 systèmes policiers de recherches informatisées de personnes ou d’objets, les
 différentes listes ou mandats de recherche;
-50)
-
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-52) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-53) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 51)
+
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+53) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+54) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+52)
 
 24
 
@@ -1859,14 +1865,14 @@ A ces fins, le commandant de la police communique les images enregistrées
 aux autorités compétentes.
 Enregistrement
 
-Art. 101e54) Les images et sons recueillis par le biais des systèmes de
+Art. 101e55) Les images et sons recueillis par le biais des systèmes de
 surveillance et appareils automatiques de la présente section peuvent être
 visionnés, écoutés en temps réel ou enregistrés en vue d’une consultation
 ultérieure.
 
 Information
 
-Art. 101f55) 1Dans la mesure du possible, l’existence de l’installation de
+Art. 101f56) 1Dans la mesure du possible, l’existence de l’installation de
 vidéosurveillance est annoncée ou rendue visible.
 2
 
@@ -1879,7 +1885,7 @@ La recherche automatisée de véhicules ou de personnes n’est pas annoncée.
 Durée de
 conservation
 
-Art. 101g56) 1Les images de vidéosurveillance peuvent être conservées de 96
+Art. 101g57) 1Les images de vidéosurveillance peuvent être conservées de 96
 heures jusqu’à 4 mois en fonction des circonstances et du but de l’utilisation.
 2
 
@@ -1892,7 +1898,7 @@ la présente section sont effacées ou détruites immédiatement, au plus tard 3
 jours après.
 Consultation
 
-Art. 10257)
+Art. 10258)
 données.
 
 1
@@ -1912,7 +1918,7 @@ données et de transparence.
 Modalités
 d’exécution
 
-Art. 10358) 1Le Conseil d'Etat définit les modalités d’exécution de la présente
+Art. 10359) 1Le Conseil d'Etat définit les modalités d’exécution de la présente
 section, notamment le catalogue des données saisies dans les différents
 systèmes ou appareils de surveillance, le stockage des données, ainsi que la
 procédure de suppression.
@@ -1925,14 +1931,14 @@ et appareils de surveillance de la présente section.
 
 Abrogé.
 
-54)
-
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-56) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-57) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-58) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 55)
+
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+57) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+58) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+59) Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+56)
 
 25
 
@@ -1954,7 +1960,7 @@ police en tenant compte de la nature des données et du but de la conservation.
 Effacement des
 données de police
 
-Art. 10559) 1Les données qui ne sont plus nécessaires à l'accomplissement des
+Art. 10560) 1Les données qui ne sont plus nécessaires à l'accomplissement des
 tâches de la police neuchâteloise sont effacées.
 2
 
@@ -1997,7 +2003,7 @@ Art. 106
 A l'échéance du délai de conservation, les données de police sont:
 
 a) versées aux archives de l'Etat selon les prescriptions de la loi sur l'archivage
-(LArch), du 22 février 201160) ou;
+(LArch), du 22 février 201161) ou;
 b) détruites.
 2
 
@@ -2013,12 +2019,12 @@ La prolongation est admise notamment:
 a) lorsque la conservation des données échues demeure nécessaire pour la
 prévention ou la poursuite d'infractions graves;
 
-59)
 60)
+61)
 
 26
 
-Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+Teneur selon L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 RSN 442.20
 
 561.1
@@ -2029,11 +2035,11 @@ d'ordre scientifiques, didactiques ou statistiques.
 Le commandant de la police neuchâteloise informe le Conseil d'Etat des
 décisions de prolongation.
 
-Section 5 : Sécurité des données et de l’information61)
+Section 5 : Sécurité des données et de l’information62)
 Sécurité des
 données
 
-Art. 106a62) 1En tenant compte des moyens et développements
+Art. 106a63) 1En tenant compte des moyens et développements
 technologiques à disposition, la police prend les mesures techniques et
 organisationnelles propres à:
 a) éviter toute atteinte illégitime à l'endroit des personnes dont elle traite les
@@ -2050,7 +2056,7 @@ Sécurité des
 systèmes
 d’information
 
-Art. 106b63) L’accès aux bases de données de la police neuchâteloise
+Art. 106b64) L’accès aux bases de données de la police neuchâteloise
 s’effectue par authentification à travers un système d’identification de
 l’utilisateur.
 
@@ -2059,7 +2065,7 @@ violations de la
 sécurité des
 données
 
-Art. 106c64) 1La police neuchâteloise annonce au préposé cantonal à la
+Art. 106c65) 1La police neuchâteloise annonce au préposé cantonal à la
 protection des données et à la transparence les violations de la sécurité des
 données qui comportent vraisemblablement un risque élevé pour la personnalité
 ou les droits fondamentaux des personnes.
@@ -2078,18 +2084,18 @@ atteinte concrète à la personne concernée ont été prises;
 c) la communication requiert des efforts disproportionnés; dans ce cas, elle peut
 s’effectuer sous la forme d’une publication.
 
-61)
-
-Introduite par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-63) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-64) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
 62)
+
+Introduite par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+64) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+65) Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
+63)
 
 27
 
 561.1
-CHAPITRE 9A65)
+CHAPITRE 9A66)
 Transparence
 Transparence /
 Limitation du droit
@@ -2097,7 +2103,7 @@ d’accès aux
 documents
 officiels
 
-Art. 106d66) Les documents officiels comportant des informations de nature à
+Art. 106d67) Les documents officiels comportant des informations de nature à
 compromettre les activités de la police selon l’article 92b sont secrets au sens
 des règles de transparence de la CPDT-JUNE.
 
@@ -2108,7 +2114,7 @@ Responsabilité
 Art. 107 L'Etat répond du dommage causé par les organes de la police
 neuchâteloise dans l'exercice de leurs fonctions, selon les dispositions de la loi
 sur la responsabilité des collectivités publiques et de leurs agents, du 26 juin
-198967).
+198968).
 
 Assistance de tiers Art. 108
 
@@ -2160,12 +2166,12 @@ privées ou publiques.
 
 La formation peut être dispensée en commun avec la police neuchâteloise.
 
-65)
+66)
 
 Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
-Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1er décembre 2021
-67) RSN 150.10
-66)
+Introduit par L du 31 août 2021 (FO 2021 N° 37) avec effet au 1 er décembre 2021
+68) RSN 150.10
+67)
 
 28
 
@@ -2238,12 +2244,12 @@ Abrogation et
 modification du
 droit en vigueur
 
-Art. 119 La loi sur la police neuchâteloise, du 20 février 200768), est abrogée.
+Art. 119 La loi sur la police neuchâteloise, du 20 février 200769), est abrogée.
 2
 
 La modification du droit en vigueur figure en annexe.
 
-68)
+69)
 
 FO 2007 N° 15
 
@@ -2275,59 +2281,59 @@ Abrogation et modification du droit en vigueur
 
 I
 Sont abrogés:
-1. La loi sur la police neuchâteloise (LPol), du 20 février 200769).
+1. La loi sur la police neuchâteloise (LPol), du 20 février 200770).
 2. Le décret instituant des pensions en faveur des agents de la police cantonale
 et du service des ponts et chaussées nommés avant le 1er janvier 1926, du
-21 décembre 195470).
+21 décembre 195471).
 
 II
 Le droit en vigueur est modifié comme suit:
-1. Loi sur les sépultures (inhumations gratuites), du 10 juillet 189471)
-Art. 1072)
+1. Loi sur les sépultures (inhumations gratuites), du 10 juillet 189472)
+Art. 1073)
 2. Décret fixant les coefficients de l'impôt cantonal direct et de l'impôt
 communal direct dus par les personnes physiques, du 2 décembre
-201373)
-Article premier, al. 2 et 3 (nouveau)74)
-Art. 2, al. 2, 3 (nouveau), 4 et 575)
+201374)
+Article premier, al. 2 et 3 (nouveau)75)
+Art. 2, al. 2, 3 (nouveau), 4 et 576)
 3. Décret fixant les coefficients de l'impôt cantonal et communal sur le
-bénéfice et le capital des personnes morales, du 2 décembre 201376)
-Article premier, al. 2 et 3 (nouveau)77)
-Art 2, al. 2 et 3 (nouveau)78)
+bénéfice et le capital des personnes morales, du 2 décembre 201377)
+Article premier, al. 2 et 3 (nouveau)78)
+Art 2, al. 2 et 3 (nouveau)79)
 
-69)
+70)
 
 FO 2007 N° 15
 RLN II 562
-71) RSN 565.1
-72) Texte inséré dans ladite L
-73) RSN 631.00
-74) Texte inséré dans ladite L
+72) RSN 565.1
+73) Texte inséré dans ladite L
+74) RSN 631.00
 75) Texte inséré dans ladite L
-76) RSN 631.00.1
-77) Texte inséré dans ladite L
+76) Texte inséré dans ladite L
+77) RSN 631.00.1
 78) Texte inséré dans ladite L
-70)
+79) Texte inséré dans ladite L
+71)
 
 31
 
 561.1
 4. Loi d'introduction de la loi fédérale sur la surveillance de la
 correspondance par poste et télécommunication (LI-LSCPT), du 3
-septembre 200879)
-Art. 2, note marginale, alinéa unique80)
-5. Loi sur la faune sauvage (LFS), du 7 février 199581)
-Art. 58, let. d82)
-6. Loi sur la faune aquatique (LFAq), du 26 août 199683)
-Art. 41, let. c84)
+septembre 200880)
+Art. 2, note marginale, alinéa unique81)
+5. Loi sur la faune sauvage (LFS), du 7 février 199582)
+Art. 58, let. d83)
+6. Loi sur la faune aquatique (LFAq), du 26 août 199684)
+Art. 41, let. c85)
 
-79)
+80)
 
 RSN 780
 Texte inséré dans ladite L
-81) RSN 922.10
-82) Texte inséré dans ladite L
-83) RSN 923.10
-84) Texte inséré dans ladite L
-80)
+82) RSN 922.10
+83) Texte inséré dans ladite L
+84) RSN 923.10
+85) Texte inséré dans ladite L
+81)
 
 32
