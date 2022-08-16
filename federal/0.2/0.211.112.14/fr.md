@@ -4,8 +4,8 @@ sr: "0.211.112.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/538_557_554"
 title: "Convention du 10 septembre 1964 relative aux décisions de rectification d'actes de l'état civil (avec annexes)"
 lang: "fr"
-version: "2013-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/538_557_554/20130405/fr/xml/fedlex-data-admin-ch-eli-cc-1966-538_557_554-20130405-fr-xml-1.xml"
+version: "2022-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/538_557_554/20220817/fr/xml/fedlex-data-admin-ch-eli-cc-1966-538_557_554-20220817-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Convention<br>relative aux décisions de rectification<br>d’actes de l’état
 
 Conclue à Paris le 10 septembre 1964<br>Instrument de ratification déposé par la Suisse le 7 mars 1966<br>Entrée en vigueur pour la Suisse le 6 avril 1966
 
-(Etat le 5 avril 2013)
+(État le 17 août 2022)
 
 La République Fédérale d’Allemagne, la République d’Autriche, le Royaume de Belgique, la République Française, le Royaume de Grèce, la République Italienne, le Grand‑Duché de Luxembourg, le Royaume des Pays‑Bas, la Confédération Suisse et la République Turque, membres de la Commission Internationale de l’Etat Civil,
 
@@ -133,21 +133,19 @@ Annexe II
 | Suisse: | Les autorités cantonales de surveillance en matière d’état civil |
 | Turquie: | Le tribunal |
 
-## Champ d’application de la convention le 5 avril 2013[^4]
+Champ d’application le 17 août 2022
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 25 juin | 1969 | 25 juillet | 1969 |
 | Espagne | 22 novembre | 1976 A | 22 décembre | 1976 |
 | France | 19 juillet | 1983 | 18 août | 1983 |
 | Luxembourg | 20 octobre | 1965 | 6 avril | 1966 |
-| Pays-Bas | 21 avril | 1972 | 21 mai | 1972 |
-| Aruba | 21 avril | 1972 | 21 mai | 1972 |
+| Pays-Bas <sup>a</sup> | 21 avril | 1972 | 21 mai | 1972 |
 | Suisse | 7 mars | 1966 | 6 avril | 1966 |
-| Surinam | 21 avril | 1972 | 21 mai | 1972 |
 | Turquie | 25 juillet | 1967 | 24 août | 1967 |
+| <sup>a</sup> Pour le Royaume en Europe.[tab] |  |  |  |  |
 
 [^1]: RO 1977 1412
 [^2]: RO 2013 1075
 [^3]: RO 1977 1412
-[^4]: RO 2013 1075. Une version du champ d’application mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
