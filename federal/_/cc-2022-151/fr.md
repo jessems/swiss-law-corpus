@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2022-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220803/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220803-fr-xml-2.xml"
+version: "2022-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220817/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220817-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (Etat le 3 août 2022)
+du 4 mars 2022 (Etat le 17 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1968,7 +1968,7 @@ Annexe 27
 [^130]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^131]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^132]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^133]: Le contenu de la présente annexe n’est publié ni au RO ni au RS. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/436 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^133]: Le contenu de la présente annexe n’est publié ni au RO ni au RS. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/451 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^134]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^135]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^136]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
