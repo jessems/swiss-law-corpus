@@ -4,8 +4,8 @@ sr: "0.211.112.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/538_557_554"
 title: "Übereinkommen vom 10. September 1964 betreffend die Entscheidungen über die Berichtigung von Einträgen in Personenstandsbüchern (Zivilstandsregistern) (mit Anhängen)"
 lang: "de"
-version: "2013-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/538_557_554/20130405/de/xml/fedlex-data-admin-ch-eli-cc-1966-538_557_554-20130405-de-xml-1.xml"
+version: "2022-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/538_557_554/20220817/de/xml/fedlex-data-admin-ch-eli-cc-1966-538_557_554-20220817-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,23 +13,23 @@ format: "akn"
 
 AS **1966** 538
 
-[^1]1 [^2]2 [^3]3 Übersetzung
+Übersetzung
 
-Übereinkommen <br>betreffend die Entscheidungen über die Berichtigung <br>von Einträgen in Personenstandsbüchern <br>(Zivilstandsregistern)*
+Übereinkommen <br>betreffend die Entscheidungen über die Berichtigung <br>von Einträgen in Personenstandsbüchern <br>(Zivilstandsregistern)[^1]*
 
 Abgeschlossen in Paris am 10. September 1964 <br>Schweizerische Ratifikationsurkunde hinterlegt am 7. März 1966 <br>In Kraft getreten für die Schweiz am 6. April 1966
 
-(Stand am 5. April 2013)
+(Stand am 17. August 2022)
 
 Die Bundesrepublik Deutschland, die Republik Österreich, das Königreich Belgien, die Französische Republik, das Königreich Griechenland, die Italienische Republik, das Grossherzogtum Luxemburg, das Königreich der Niederlande, <br>die Schweizerische Eidgenossenschaft und die Türkische Republik, Mitglieder der Internationalen Kommission für das Zivilstandswesen,
 
-in dem Wunsche, die Wirksamkeit und die Vollziehung der Entscheidungen über die Berichtigung von Einträgen in Personenstandsbüchern** auf ihren Hoheitsgebieten sicherzustellen,
+in dem Wunsche, die Wirksamkeit und die Vollziehung der Entscheidungen über die Berichtigung von Einträgen in Personenstandsbüchern**[^2]**** auf ihren Hoheitsgebieten sicherzustellen,
 
 haben folgendes vereinbart:
 
 ###### Art. 1
 
-Im Sinne dieses Übereinkommens bedeutet der Begriff «Entscheidung über die Berichtigung» jede Entscheidung einer zuständigen Behörde, welche die Berichtigung eines Eintrags in einem Personenstandsbuch*** anordnet; ausgenommen sind Entscheidungen, die den Personenstand oder das Recht zur Führung einer Adelsbezeichnung oder eines Ehrentitels betreffen.
+Im Sinne dieses Übereinkommens bedeutet der Begriff «Entscheidung über die Berichtigung» jede Entscheidung einer zuständigen Behörde, welche die Berichtigung eines Eintrags in einem Personenstandsbuch**[^3]***** anordnet; ausgenommen sind Entscheidungen, die den Personenstand oder das Recht zur Führung einer Adelsbezeichnung oder eines Ehrentitels betreffen.
 
 ###### Art. 2
 
@@ -41,7 +41,7 @@ Zu diesem Zwecke hat die zuständige Behörde des Staates, in dem die Entscheidu
 
 ###### Art. 3
 
-ist eine Entscheidung über die Berichtigung eines Eintrags in einem Personenstandsbuch[^4]* von der zuständigen Behörde eines Vertragsstaates erlassen worden, so werden, falls der Eintrag in das Personenstandsbuch* eines anderen Vertragsstaates übertragen oder darin vermerkt worden ist, auch diese Übertragungen oder diese Vermerke berichtigt; es genügt hierzu die Vorlegung einer Ausfertigung der Entscheidung über die Berichtigung und einer Abschrift des berichtigten Eintrags.
+ist eine Entscheidung über die Berichtigung eines Eintrags in einem Personenstandsbuch**[^4]*** von der zuständigen Behörde eines Vertragsstaates erlassen worden, so werden, falls der Eintrag in das Personenstandsbuch* eines anderen Vertragsstaates übertragen oder darin vermerkt worden ist, auch diese Übertragungen oder diese Vermerke berichtigt; es genügt hierzu die Vorlegung einer Ausfertigung der Entscheidung über die Berichtigung und einer Abschrift des berichtigten Eintrags.
 
 ###### Art. 4
 
@@ -135,24 +135,23 @@ Anhang II
 | Spanien: | Die erstinstanzlichen Gerichte und die Generaldirektion der Register und des Notars[^7] |
 | Türkei: | Das Gericht |
 
-Geltungsbereich am 5. April 2013
+Geltungsbereich am 17. August 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Deutschland | 25. Juni | 1969 | 25. Juli | 1969 |
 | Frankreich | 19. Juli | 1983 | 18. August | 1983 |
 | Luxemburg | 20. Oktober | 1965 | 6. April | 1966 |
-| Niederlande | 21. April | 1972 | 21. Mai | 1972 |
-| Aruba | 21. April | 1972 | 21. Mai | 1972 |
+| Niederlande <sup>a</sup> | 21. April | 1972 | 21. Mai | 1972 |
 | Schweiz | 7. März | 1966 | 6. April | 1966 |
 | Spanien | 22. November | 1976 B | 22. Dezember | 1976 |
-| Surinam | 21. April | 1972 | 21. Mai | 1972 |
 | Türkei | 25. Juli | 1967 | 24. August | 1967 |
+| <sup>a</sup> Für das Königreich in Europa.[tab] |  |  |  |  |
 
-[^1]: *** Schweizerische Fassung: Zivilstandsregistern (Personenstandsbüchern)
-[^2]: *** Schweizerische Fassung: Zivilstandsregistern
-[^3]: *** Schweizerische Fassung: Zivilstandsregister
-[^4]: * Schweizerische Fassung: Zivilstandsregister
+[^1]: * Schweizerische Fassung: Zivilstandsregistern (Personenstandsbüchern)
+[^2]: ** Schweizerische Fassung: Zivilstandsregistern
+[^3]: *** Schweizerische Fassung: Zivilstandsregistern
+[^4]: * Schweizerische Fassung: Zivilstandsregistern
 [^5]: AS 2013 1075
 [^6]: AS 1977 1412
 [^7]: AS 1977 1412
