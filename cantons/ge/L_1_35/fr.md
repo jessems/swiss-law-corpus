@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/218839/fr"
+version: "2022-08-20"
+source: "https://www.lexfind.ch/tolv/220635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 20 août 2022
 
 Loi générale sur les zones de
 développement
@@ -54,7 +54,7 @@ e) pour des projets de constructions ou installations conformes au 1 er prix d�
 d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges
 accepté par le département du territoire(49) (ci-après : département).
 3 Les conditions fixées par les autorisations de construire délivrées en application de l'alinéa précédent peuvent
-notamment fixer tout ou partie des éléments visés à l'article 3, alinéas 1 et 3, de la présente loi. (40)
+notamment fixer tout ou partie des éléments visés à l'article 3, alinéas 1 et 3, de la présente loi.(40)
 4 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-AcaciasVernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, dans le
 secteur dit le quartier « Praille-Acacias-Vernets », selon le plan N° 29712A, visé à l'article 1 de celle-ci.(31)
 Art. 2A(35) Indices de densité et indices d’utilisation du sol
@@ -90,7 +90,7 @@ Plans localisés de quartier
 Contenu
 1 Les plans localisés de quartier prévoient notamment :
 a) l’implantation à l’intérieur d’une aire d’implantation d’une surface supérieure d’au plus le double de celle
-d’implantation, le gabarit et la destination des bâtiments à construire;(40)
+d’implantation, le gabarit et la destination des bâtiments à construire; (40)
 b) les espaces libres, privés ou publics, notamment les places, promenades, espaces verts et places de jeux
 pour enfants;
 c) les terrains réservés aux équipements publics autres que ceux visés à l’alinéa 3 et leur éventuelle cession
@@ -102,7 +102,7 @@ garages souterrains, ainsi que les secteurs d’accès aux places de parcage et 
 f) un concept énergétique territorial au sens de l'article 6, alinéa 12, de la loi sur l'énergie, du 18 septembre
 1986;(28)
 g) un tableau et schéma de répartition et localisation des droits à bâtir, auquel seul peut se substituer celui
-résultant d’un éventuel accord ultérieur de tous les propriétaires concernés et du département(49), l’indice
+résultant d’un éventuel accord ultérieur de tous les propriétaires concernés et du département (49), l’indice
 d’utilisation du sol et l’indice de densité.(40)
 2 Dans les grands périmètres, les plans localisés de quartier peuvent en outre prévoir un ou plusieurs souspérimètres où seuls sont fixés la surface brute de plancher et les droits à bâtir des terrains concernés. Ce ou
 ces sous-périmètres sont réservés à l’adoption ultérieure de plans localisés de quartier couvrant un ou plusieurs
@@ -220,7 +220,7 @@ délai de paiement de la taxe d’équipement est différé jusqu’au rembourse
 Art. 4(10) Règlement de quartier
 1 Les plans localisés de quartier sont accompagnés d’un règlement de quartier qui détermine notamment :
 a) les modalités selon lesquelles les espaces libres prévus par le plan sont, soit incorporés aux parcelles sur
-lesquelles les immeubles sont construits, soit cédés gratuitement à la commune si elle en fait la demande;(43)
+lesquelles les immeubles sont construits, soit cédés gratuitement à la commune si elle en fait la demande; (43)
 b) les garanties (notamment servitudes, engagements financiers, cessions fiduciaires de droits à bâtir) fixées
 dans chaque cas particulier pour assurer la réalisation de l’ensemble et, le cas échéant, les remaniements
 parcellaires nécessaires.(43)
@@ -239,7 +239,7 @@ sous-périmètre peuvent être soumis à l’obligation d’une cession fiduciai
 celui-ci de les rétrocéder aux mêmes conditions au cédant initial si celui-ci, ou son successeur, démontre être
 en mesure de poursuivre lui-même ou par l’intermédiaire d’un tiers leur réalisation ou, à défaut, de les céder à
 des tiers au prix maximal admis par l’Etat dans les plans financiers, le prix de vente étant rétrocédé au cédant
-initial ou à ses successeurs ou à toute autre personne qu'il aurait désigné.(43)
+initial ou à ses successeurs ou à toute autre personne qu'il aurait désigné. (43)
 Art. 4A(50) Catégories de logements
 Proportions de catégories de logements à réaliser
 1 Dans les périmètres sis en zone de développement, les logements à réaliser comportent, en principe,
@@ -253,12 +253,12 @@ Objectifs complémentaires
 Source SILGENEVE PUBLIC, 4
 
 rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
-2 Dans chaque périmètre, soit, selon les cas, à l'échelle du plan localisé de quartier, du plan de zone ou de la
+2 Dans chaque périmètre, soit, selon les cas, à l’échelle du plan localisé de quartier, du plan de zone ou de la
 
-région considérée, la moitié du programme de logements visé à l'alinéa 1, lettre a, doit en principe être
-constituée de logements HBM au sens de l'article 16 de la loi générale sur le logement et la protection des
+région considérée, la moitié du programme de logements visé à l’alinéa 1, lettre a, doit en principe être
+constituée de logements HBM au sens de l’article 16 de la loi générale sur le logement et la protection des
 locataires, du 4 décembre 1977; par ailleurs, le programme doit comporter en principe au minimum un
-cinquième de logements en PPE (ZD PPE).
+cinquième de logements en PPE en pleine propriété.(52)
 Dérogations
 3 Si les circonstances l'exigent, par exemple lorsque le projet ne comporte qu'une seule allée de logements, le
 département peut accepter de déroger aux proportions énoncées dans le présent article. En principe, dans de
@@ -325,7 +325,7 @@ intervient en cours de construction doit être signalée et faire, le cas éché
 une durée de 10 ans dès la date d’entrée moyenne dans les logements ou locaux, selon les modalités prévues
 au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977.
-Art. 5A(14) Elaboration du projet de plan localisé de quartier par le département (49)
+Art. 5A(14) Elaboration du projet de plan localisé de quartier par le département(49)
 1 Le projet de plan localisé de quartier est élaboré par le département (49) de sa propre initiative ou sur demande
 du Conseil d’Etat ou d’une commune; il est mis au point par le département (49), en collaboration avec la
 commune, et la commission d’urbanisme et les particuliers intéressés à développer le périmètre, sur la base
@@ -345,6 +345,8 @@ Proposition du Grand Conseil
 localisé de quartier, conformément à l’alinéa 1 et en liaison avec les propriétaires concernés. Dans un délai de
 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement du canton, le
 département(49) est tenu d’engager la procédure d’adoption prévue à l’article 6.(21)
+Art. 6(16)
+
 Procédure d’adoption
 Enquête publique
 1 Le projet de plan localisé de quartier est soumis à une enquête publique d’au moins 30 jours annoncée par
@@ -364,7 +366,7 @@ Observations
 3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au
 département(49) et adresser à ce dernier ses observations.(45)
 Préavis communal
-4 Simultanément à l’ouverture de l’enquête publique, le département(49) transmet à la commune le projet de plan
+4 Simultanément à l’ouverture de l’enquête publique, le département (49) transmet à la commune le projet de plan
 pour qu’il soit porté à l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département (49) transmet en
 principe dans un délai de 60 jours, à la commune les observations reçues. L’autorité municipale doit
 communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence
@@ -373,8 +375,6 @@ vaut approbation sans réserve.(45)
 des propriétaires concernés et lorsque le périmètre du projet de plan localisé de quartier est compris dans celui
 d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le
 département(49) transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil
-Art. 6(16)
-
 Source SILGENEVE PUBLIC, 6
 
 rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
@@ -405,11 +405,11 @@ a) application de l'alinéa 11(46);
 b) ouverture d’une nouvelle procédure d’opposition, ou
 c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans
 l’hypothèse visée à l’alinéa 13(46), dernière phrase.
-L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (45)
+L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.(45)
 11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend
 la rejeter, il en saisit préalablement le Grand Conseil qui statue sur celle-ci en principe dans un délai de 90 jours
 à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier
-le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 10.(45)
+le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 10. (45)
 Recours
 12 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur
 l’aménagement du territoire, du 4 juin 1987.(45)
@@ -428,7 +428,7 @@ réservé.(45)
 Effets généraux
 15 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux
 prévus.(45)
-16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (45)
+16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat.(45)
 Art. 6A(14) Déclaration d’utilité publique
 Afin d’éviter les effets de servitudes de restriction à bâtir, le Grand Conseil peut déclarer d’utilité publique la
 réalisation d’un plan localisé de quartier pour autant qu’au moins 60% des surfaces de plancher, réalisables
@@ -440,7 +440,7 @@ Source SILGENEVE PUBLIC, 7
 rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
 Art. 7(43) Recours
 Les modalités de recours prévues par les articles 145, 146 et 149 de la loi sur les constructions et les
-installations diverses, du 14 avril 1988, sont applicables aux décisions du département(49), prises sur la base de
+installations diverses, du 14 avril 1988, sont applicables aux décisions du département (49), prises sur la base de
 la présente loi, ainsi qu’à celles du Fonds, prises sur la base de l’article 3A de la présente loi.
 Art. 8(2)
 Restrictions de droit public
@@ -484,7 +484,7 @@ Modifications du 23 janvier 2015
 
 quartier adoptés ou aux projets de plans localisés de quartier mis à l’enquête publique avant cette date.(40)
 Modifications du 1er septembre 2016
-6 Les modifications apportées par la loi 11783 modifiant la loi générale sur les zones de développement, du 1 er
+6 Les modifications apportées par la loi 11783 modifiant la loi générale sur les zones de développement, du 1er
 septembre 2016, s’appliquent à toutes les autorisations de construire délivrées après leur entrée en vigueur,
 ainsi qu’aux autorisations déjà délivrées et dont la taxe demeure due, sous réserve du montant de ladite taxe. (43)
 7 Les montants perçus au titre de la taxe d’équipement avant l’entrée en vigueur de la modification du 1 er
@@ -697,6 +697,7 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 6/6, 6/13, 7)
 50. n. : 12/8; n.t. : 4A
 51. n. : 12/9; n.t. : 2/1b
+52. n.t. : 4A/2
 
 11.11.2013
 
@@ -748,8 +749,10 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 
 28.08.2020
 01.10.2020
+20.05.2022
 
 01.01.2021
 28.11.2020
+20.08.2022
 
 Source SILGENEVE PUBLIC, 10
