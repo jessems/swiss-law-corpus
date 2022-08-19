@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/218458/fr"
+version: "2022-08-20"
+source: "https://www.lexfind.ch/tolv/220742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31475"
 format: "pdf"
 ---
 
-rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir ...
+rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire ...
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 20 août 2022
 
 Loi concernant le traitement et la
 retraite des magistrats du
@@ -57,24 +57,25 @@ a) 5% de la classe 32, position 10, à l’exclusion du 13e salaire, pour les pr
 b) 3% de la classe 32, position 10, à l’exclusion du 13e salaire, pour les premiers procureurs et les viceprésidents de juridiction;
 c) 5% de la classe 32, position 10, à l’exclusion du 13e salaire, pour les juges de la Cour de justice.
 2 L’indemnité prévue à l’alinéa 1, lettre c, est cumulée, le cas échéant, avec celles des lettres a et b.
-Indemnités aux juges de la Cour d’appel du pouvoir judiciaire, aux juges suppléants et aux
-juges assesseurs
+Art. 4
+
+Indemnités aux juges de la Cour d’appel du pouvoir judiciaire, aux juges suppléants, aux
+juges assesseurs et aux procureurs extraordinaires(1)
 Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
 a) les juges de la Cour d’appel du pouvoir judiciaire;
 b) les juges suppléants;
-c) les juges assesseurs.
-Art. 4
+c) les juges assesseurs;
+d) les procureurs extraordinaires.(1)
 
 Titre II
+Art. 5
 
 Indemnité en cas de non-réelection
-
-Art. 5
 Principe
-1 Le magistrat qui n'est pas réélu a droit à une indemnité de départ.
 Source SILGENEVE PUBLIC, 1
 
-rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir ...
+rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire ...
+1 Le magistrat qui n'est pas réélu a droit à une indemnité de départ.
 2 Il en va de même :
 
 a) si le magistrat renonce à se porter candidat alors que le conseil supérieur de la magistrature a préavisé
@@ -145,14 +146,12 @@ Montant mensuel
 maximale AVS, réparti sur le nombre de mois choisi.
 3 En vue du calcul du montant mensuel de la rente, le magistrat informe la commission de gestion du pouvoir
 judiciaire de la période pendant laquelle il désire toucher la rente-pont AVS.
-Art. 12
-
-Versement et adaptation de la rente-pont AVS
 Source SILGENEVE PUBLIC, 2
 
-rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir ...
+rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire ...
+Art. 12
+Versement et adaptation de la rente-pont AVS
 1 Les rentes provisoires sont versées mensuellement dès la fin du droit au traitement ou le début de la retraite
-
 anticipée partielle.
 2 La rente-pont AVS suit l'adaptation de la rente maximale AVS.
 3 Son versement cesse au plus tard à l’âge ordinaire de la retraite selon la loi fédérale sur l’assurance-vieillesse
@@ -220,10 +219,10 @@ Prévoyance professionnelle
 Art. 17
 Caisse de prévoyance de l’Etat de Genève
 1 Les magistrats sont assurés auprès de la Caisse de prévoyance de l’Etat de Genève (ci-après : la Caisse).
-2 Le traitement défini à l’article 2 de la présente loi constitue le traitement déterminant auprès de la Caisse.
 Source SILGENEVE PUBLIC, 3
 
-rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir ...
+rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire ...
+2 Le traitement défini à l’article 2 de la présente loi constitue le traitement déterminant auprès de la Caisse.
 
 Titre V
 
@@ -244,7 +243,7 @@ ainsi que les prestations de sortie pour l’effectif présent au 31 mai 2014.
 a demandé le différé des versements avant le 31 mai 2014, au plus tard jusqu’à l’âge réglementaire de la retraite
 auprès de la Caisse. La pension différée ne peut être servie au plus tôt qu’à partir de l’âge de 58 ans révolus,
 avec réduction de la pension de 1% de son montant pour chaque année ou fraction d’année de différence entre
-l’âge du bénéficiaire à la date d’ouverture de la pension et l’âge de 60 ans révolus
+l’âge du bénéficiaire à la date d’ouverture de la pension et l’âge de 60 ans révolus.
 Art. 19
 Transfert d’actifs par l’Etat de Genève
 1 L’Etat de Genève transfère, à la date-valeur du 1er juin 2014, des actifs correspondant à 80% du total des
@@ -289,12 +288,12 @@ divorce ou d’accession à la propriété du logement, le montant de la garanti
 part retirée.
 8 En cas de droit à des prestations en faveur d’un enfant de retraité de la Caisse, celles-ci sont prises en compte
 pour réduire le montant garanti, tant qu’elles sont dues par la Caisse.
-9 La présente garantie ne fait pas naître un droit à une pension de retraite avant l’âge minimum de la retraite
-anticipée selon le règlement général de la Caisse.
 Source SILGENEVE PUBLIC, 4
 
-rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir ...
+rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire ...
+9 La présente garantie ne fait pas naître un droit à une pension de retraite avant l’âge minimum de la retraite
 
+anticipée selon le règlement général de la Caisse.
 Art. 23
 Garantie des droits acquis et prestations de sortie
 1 La durée d'assurance reconnue dans le nouveau plan à la date du changement de plan est obtenue par le
@@ -344,7 +343,7 @@ complément fixe. Il en va de même pour le calcul des possibilités de rachat.
 Caisse pour les pensions en cours de versement.
 Art. 25
 Complément pour non-réduction de la pension en cas de retraite anticipée
-1 Afin d’atténuer la baisse de prestations induite par l’application du nouveau plan de prévoyance dès le 1 er juin
+1 Afin d’atténuer la baisse de prestations induite par l’application du nouveau plan de prévoyance dès le 1er juin
 2014, les assurés présents dans l’effectif de la Caisse de prévoyance des magistrats du pouvoir judiciaire au
 31 mai 2014 et âgés de 48 ans révolus au 1er juin 2014 ont droit à un complément pour non-réduction de la
 pension en cas de retraite anticipée avant l’âge de 64 ans.
@@ -352,14 +351,14 @@ pension en cas de retraite anticipée avant l’âge de 64 ans.
 sur les pensions versées par la Caisse en cas de départ avant l’âge de 64 ans.
 3 Le montant de ce complément est calculé en fonction de la pension théorique de leur retraite acquise le 31
 mai 2014 au sens de l’article 24, alinéa 4.
-4 Le montant du complément est de 5% de la pension acquise selon l’alinéa 3, par année d’anticipation avant
-l’âge-pivot de la retraite de la Caisse; le montant du complément est plafonné au maximum à 20% de ladite
-pension acquise.
 Source SILGENEVE PUBLIC, 5
 
-rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir ...
-5 Le complément pour non-réduction de la pension est accordé par la Caisse, moyennant versement préalable
+rsGE E 2 40: Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire ...
+4 Le montant du complément est de 5% de la pension acquise selon l’alinéa 3, par année d’anticipation avant
 
+l’âge-pivot de la retraite de la Caisse; le montant du complément est plafonné au maximum à 20% de ladite
+pension acquise.
+5 Le complément pour non-réduction de la pension est accordé par la Caisse, moyennant versement préalable
 par l’Etat d’une prime unique correspondant à la valeur actuelle de ce complément, calculé selon les bases
 techniques de la Caisse.
 6 Le droit au complément pour non-réduction de la pension ne naît qu’à l’ouverture du droit aux prestations
@@ -372,7 +371,8 @@ Caisse pour les pensions en cours de versement.
 retraite à 68% du traitement assuré de la Caisse, après cumul des pensions dues.
 Art. 26
 Augmentation progressive des cotisations
-Dès le 1er juin 2014, la cotisation prélevée sur le traitement cotisant est augmentée progressivement,
+er
+Dès le 1 juin 2014, la cotisation prélevée sur le traitement cotisant est augmentée progressivement,
 conformément aux articles 30 et 67, alinéa 1, de la loi instituant la Caisse de prévoyance de l’Etat de Genève,
 du 14 septembre 2012.
 
@@ -396,7 +396,8 @@ Intitulé
 L concernant le traitement et la
 retraite des magistrats du
 pouvoir judiciaire
-Modification : néant
+Modifications :
+1. n. : 4/d; n.t. : 4 (note)
 
 Date
 d'adoption
@@ -407,5 +408,9 @@ vigueur
 29.11.2013
 
 01.06.2014
+
+20.05.2022
+
+20.08.2022
 
 Source SILGENEVE PUBLIC, 6
