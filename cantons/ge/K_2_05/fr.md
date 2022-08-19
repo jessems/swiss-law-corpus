@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2020-10-31"
-source: "https://www.lexfind.ch/tolv/218799/fr"
+version: "2022-08-20"
+source: "https://www.lexfind.ch/tolv/220719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 octobre 2020
+Dernières modifications au 20 août 2022
 
 Loi sur les établissements
 publics médicaux
@@ -77,7 +77,7 @@ rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 4 Le montant du cofinancement des prestations de soins dû par l’Etat au sens de la loi fédérale sur l’assurance-
 
 maladie, du 18 mars 1994, dépend du nombre de prestations effectuées et ne peut être déterminé à l’avance.
-Il fait l’objet d’une facturation séparée des établissements à l’Etat. (45)
+Il fait l’objet d’une facturation séparée des établissements à l’Etat.(45)
 Art. 3(8)
 Fonctionnement des établissements
 1 Les établissements dispensent des soins hospitaliers et peuvent avoir une activité destinée à des malades
@@ -108,7 +108,7 @@ Statut juridique
 1 Les établissements mentionnés à l’article 1 forment un établissement de droit public doté de la personnalité
 juridique.(41)
 2 Les tarifs relatifs aux prestations de soins, la nomination et la révocation du directeur général, le règlement
-des services médicaux et le statut du personnel doivent être approuvés par le Conseil d’Etat. (42)
+des services médicaux et le statut du personnel doivent être approuvés par le Conseil d’Etat.(42)
 Art. 6(42) Organes
 Les organes des établissements sont définis par la loi sur l’organisation des institutions de droit public, du 22
 septembre 2017, et comportent un bureau du conseil d’administration.
@@ -125,21 +125,24 @@ f) il nomme et révoque les fonctionnaires des établissements;
 g) d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée,
 ordonne toutes études et tous actes que requièrent la bonne administration des établissements et le
 développement de son activité;
-h) il négocie et adopte les conventions avec les caisses-maladie, ainsi que les autres tarifs;
+h) il veille à ce que la direction générale négocie et adopte les conventions avec les caisses-maladie, ainsi
+que les autres tarifs, au mieux des intérêts institutionnels;(46)
 i) il décide des opérations d’acquisition et d’aliénation d’actions, parts sociales, participations ou obligations;
 j) il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement des
 établissements.
 [Art. 7A, 8](42)
-Art. 9(25) Secret de fonction
-1 Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de
-fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par
-l’article 321 du code pénal.(41)
+Art. 9(25)
+
+Secret de fonction
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
-2 Le
+1 Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de
 
-secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs
+fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par
+l’article 321 du code pénal suisse, du 21 décembre 1937.(41)
+2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs
 fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données
 personnelles(35), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et
@@ -149,18 +152,19 @@ soins et à leur facturation.
 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être
 entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs
 fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction
-générale, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue.(41)
-6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé
-de sanctions disciplinaires.
+générale, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. (41)
+6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre
+1937, sans préjudice du prononcé de sanctions disciplinaires.
 7 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août
 2009, est réservé.(32)
 8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal
-est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier,
-le Conseil d’Etat.
+suisse, du 21 décembre 1937, est le conseil d’administration des établissements, soit pour lui son président, et,
+en ce qui concerne ce dernier, le Conseil d’Etat.
 9 L’accès des personnes soignées dans les établissements aux dossiers et fichiers contenant des informations
-qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006. (41)
+qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006.(41)
 Art. 9A(30) Secret professionnel
-Les dispositions d’application de l’article 321 du code pénal sont réglées dans la loi sur la santé, du 7 avril 2006.
+Les dispositions d’application de l’article 321 du code pénal suisse, du 21 décembre 1937, sont réglées dans
+la loi sur la santé, du 7 avril 2006.
 
 Chapitre III
 
@@ -193,15 +197,15 @@ public, soit à un médecin privé autorisé à pratiquer dans le canton.
 Art. 11B(22) Répartition des honoraires
 1 Les bénéficiaires de la pratique privée participent aux charges d’exploitation des établissements à raison d’un
 montant s’élevant à 40% au plus des honoraires encaissés.(41)
-2 Du solde des honoraires encaissés, les établissements peuvent prélever un montant supplémentaire, affecté
-au soutien et au développement de leurs activités médicales et de recherche, ainsi qu’à la rétribution d’activités
-cliniques particulières. Ils peuvent constituer à cette fin des fonds gérés de façon décentralisée dans leurs
-départements ou leurs services.(41)
 Source SILGENEVE PUBLIC, 3
 
 rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
-3 L’affectation d’une partie des recettes de la pratique privée aux activités visées à l’alinéa 2 s’effectue pour
+2 Du solde des honoraires encaissés, les établissements peuvent prélever un montant supplémentaire, affecté
 
+au soutien et au développement de leurs activités médicales et de recherche, ainsi qu’à la rétribution d’activités
+cliniques particulières. Ils peuvent constituer à cette fin des fonds gérés de façon décentralisée dans leurs
+départements ou leurs services.(41)
+3 L’affectation d’une partie des recettes de la pratique privée aux activités visées à l’alinéa 2 s’effectue pour
 chaque période annuelle selon un taux progressif calculé par tranche d’honoraires encaissés. Ce taux, qui
 s’élève au départ à 10%, peut atteindre, par tranche de 100 000 francs, 80% au maximum pour la tranche
 d’honoraires supérieure à 700 000 francs.
@@ -273,13 +277,13 @@ Chapitre I
 Dispositions spéciales
 (41)
 
+Source SILGENEVE PUBLIC, 4
+
+rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 Art. 18(19) But
 Les établissements reçoivent :(41)
 a) les personnes malades;
 b) les personnes victimes d’accidents;
-Source SILGENEVE PUBLIC, 4
-
-rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 c) les personnes enceintes;
 d) les personnes atteintes d’affections mentales;
 e) les personnes atteintes de maladies chroniques;
@@ -311,6 +315,9 @@ conseil d’administration.
 3 Après consultation du collège des professeurs-chefs de services, le directeur médical est choisi parmi les
 professeurs ordinaires chefs de services.
 4 Les membres du comité de direction assistent avec voix consultative aux séances du conseil d’administration.
+5 En dérogation à l’alinéa 4, le conseil d’administration, sur proposition de son président, peut cependant décider
+que certaines séances ou parties de séances se tiennent hors la présence de tout ou partie des membres du
+comité de direction.(46)
 Art. 21(19) Responsabilité médicale
 La responsabilité des questions médicales incombe, sous l’autorité du directeur médical, aux médecins chefs
 de services.
@@ -318,27 +325,26 @@ Art. 21A(19) Chefs des départements médicaux
 1 Les départements médicaux sont dirigés par des professeurs ordinaires de la faculté de médecine, nommés
 par le conseil d’administration. Dans la règle, les chefs des départements médicaux sont les responsables de
 départements de la faculté de médecine.
-2 (26)
-
 Comités de gestion
-3 Les chefs des départements médicaux sont responsables de la bonne marche médicale, administrative et
-
+2 Les chefs des départements médicaux sont responsables de la bonne marche médicale, administrative et
 financière des services de leur département. Ils sont assistés par :
 a) un membre du conseil d’administration;
 b) le responsable des soins;
 c) le responsable de l’administration;
-d) un membre du personnel élu.
+d) le responsable des ressources humaines;
+e) un membre du personnel élu.(46)
 Art. 21B(41) Médecins chefs de service
+Source SILGENEVE PUBLIC, 5
+
+rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 1 Les médecins chefs de service sont engagés par le conseil d’administration des établissements et le recteur
+
 de l’Université de Genève. Le règlement sur la collaboration hospitalo-universitaire et le statut du corps
 professoral, du 19 janvier 2011, règle leur statut.
 2 A titre exceptionnel, le conseil d’administration des établissements peut procéder seul à la nomination d’un
 chef de service hospitalier n’exerçant pas simultanément une fonction professorale lorsque, d’une part, la
 spécificité et le bon fonctionnement d’un service médical le requièrent et que, d’autres part, l’Université de
 Genève n’envisage pas la création d’un poste professoral.
-Source SILGENEVE PUBLIC, 5
-
-rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 Art. 21C(36) Services d’appui
 1 Les services d’appui assurent les prestations nécessaires au fonctionnement des départements médicaux.
 2 Ils sont placés sous l’autorité de la direction générale au sens de l’article 20A, alinéa 1.
@@ -376,9 +382,9 @@ Titre III
 
 Titre IV
 
-Dispositions finales et transitoires
-
 (9)
+
+Dispositions finales et transitoires
 
 [Art. 38, 39](19)
 Art. 40(9) Entrée en vigueur
@@ -403,6 +409,9 @@ Réforme des hôpitaux publics et universitaires genevois
 5 Le Conseil d’Etat dépose, avant le 30 septembre 2017, un rapport d’évaluation des Hôpitaux universitaires de
 Genève portant sur les missions, la gouvernance, la structure, l’organisation, l’articulation entre les domaines
 hospitaliers et académiques, la médecine hautement spécialisée, les partenariats avec les prestataires privés,
+Source SILGENEVE PUBLIC, 6
+
+rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 la place dans le réseau socio-sanitaire genevois, les relations intercantonales et le financement. Cette
 évaluation s’appuiera notamment sur des comparaisons nationales et internationales.
 
@@ -410,21 +419,9 @@ RSG
 K 2 05
 
 Intitulé
+
 L sur les établissements publics
 médicaux
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-19.09.1980
-
-01.01.1981
-Source SILGENEVE PUBLIC, 6
-
-rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
 a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa
 promulgation
@@ -474,12 +471,16 @@ titre III (36-37), 38-39
 n.t. : 10A, 17A/1c, 17C/1, 17C/6;
 a. : 11A/4
 25. n.t. : 9
-26. n. : 21A bis; a. : 21A/2
-27. n.t. : 6/4
-28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
-n.t. : 20/1a
-29. n.t. : rectification selon 7C/1, B 2 05
-(17B)
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+19.09.1980
+
+01.01.1981
 
 17.12.1981
 21.01.1982
@@ -502,9 +503,9 @@ n.t. : 20/1a
 
 01.01.1986
 01.07.1987
-
 01.01.1988
 31.12.1989
+
 15.09.1988
 
 12.11.1988
@@ -546,22 +547,17 @@ n.t. : 20/1a
 01.09.2001
 
 05.10.2001
-25.10.2002
-18.03.2005
-15.12.2005
 
 01.03.2002
-01.01.2003
-14.05.2005
-14.02.2006
-
-28.02.2006
-
-28.02.2006
-
 Source SILGENEVE PUBLIC, 7
 
 rsGE K 2 05: Loi sur les établissements publics médicaux(a) (LEPM)
+26. n. : 21A bis; a. : 21A/2
+27. n.t. : 6/4
+28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
+n.t. : 20/1a
+29. n.t. : rectification selon 7C/1, B 2 05
+(17B)
 30. n. : 9A;
 n.t. : 9/1, 9/9, 10A, 17;
 a. : chap. VIII, 17A-17E
@@ -600,6 +596,19 @@ a. : 2A/3 (d. : 2A/4 >> 2A/3)
 44. n.t. : rectification selon 7C/1, B 2 05
 (12/2b)
 45. n. : 2A/4; n.t. : 2A/2 phr. 2
+46. n. : 20A/5, 21A/2; n.t. : 7/h; a. : 21A/3
+
+25.10.2002
+18.03.2005
+15.12.2005
+
+01.01.2003
+14.05.2005
+14.02.2006
+
+28.02.2006
+
+28.02.2006
 
 07.04.2006
 
@@ -650,7 +659,9 @@ a. : 2A/3 (d. : 2A/4 >> 2A/3)
 04.09.2018
 
 28.08.2020
+19.05.2022
 
 31.10.2020
+20.08.2022
 
 Source SILGENEVE PUBLIC, 8
