@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 5 40"
 title: "Loi concernant la Fondation de prévoyance en faveur du personnel des Transports publics genevois"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/218258/fr"
+version: "2022-08-20"
+source: "https://www.lexfind.ch/tolv/220631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31947"
 format: "pdf"
 ---
 
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2020
+Dernières modifications au 20 août 2022
 
 Loi concernant la Fondation de
 prévoyance en faveur du
@@ -76,8 +76,7 @@ externes);
 c) la Fondation.
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
-
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
 Art. 8
 Entreprises liées économiquement aux TPG et convention d’affiliation
 1 Les entreprises liées économiquement aux TPG sont les personnes morales de droit public ou de droit privé
@@ -89,21 +88,20 @@ de la Fondation, de l’entreprise concernée et de son personnel ou de sa repr�
 conclusion d’une telle convention. Lorsque l’institution externe est une institution de droit public, l’agrément par
 le Grand Conseil n’est pas requis.
 4 La validité de la résiliation de la convention par l’entreprise concernée présuppose l’accord de son personnel
-ou de sa représentation, ainsi que la sortie des membres salariés et des pensionnés qui doivent être repris par
-une autre institution de prévoyance.
+ou de sa représentation, ainsi que la sortie des assurés qui doivent être repris par une autre institution de
+prévoyance.(3)
 Art. 9
 Garantie de l’Etat
 1 L’Etat de Genève garantit la couverture des prestations suivantes :
 a) prestations de vieillesse, de risque et de sortie;
-b) prestations de sortie dues à l’effectif des membres salariés sortants en cas de liquidation partielle;
-c) découverts techniques affectant l’effectif des membres salariés et pensionnés restants en cas de liquidation
-partielle.
+b) prestations de sortie dues à l’effectif des assurés sortants en cas de liquidation partielle;
+c) découverts techniques affectant l’effectif des assurés restants en cas de liquidation partielle. (3)
 2 La garantie s’étend à la part des engagements pour les prestations qui ne sont pas entièrement financées en
 capitalisation sur la base des taux de couverture initiaux visés par l’article 72a, alinéa 1, lettre b, de la loi
 fédérale.
-3 La garantie s’étend aux effectifs des membres salariés des entreprises externes dont l’affiliation a été agréée,
-en particulier lorsque l’obligation de financement en cas de liquidation partielle conduirait l’entreprise externe à
-l’insolvabilité.
+3 La garantie s’étend aux effectifs des salariés des entreprises externes dont l’affiliation a été agréée, en
+particulier lorsque l’obligation de financement en cas de liquidation partielle conduirait l’entreprise externe à
+l’insolvabilité.(3)
 4 La garantie est subsidiaire à l’obligation de la Fondation de prendre toutes les mesures nécessaires pour
 maintenir son équilibre financier.
 Art. 10
@@ -111,66 +109,65 @@ Liquidation partielle
 1 La Fondation dispose d’un règlement de liquidation partielle, approuvé par l’autorité de surveillance.
 2 Ce règlement fixe les obligations de financement du découvert actuariel en capitalisation intégrale par
 l’employeur, lors de la liquidation partielle, notamment en cas de fin d’affiliation d’une entreprise externe.
-3 Des obligations spécifiques moindres peuvent être fixées en cas de transfert collectif de membres salariés et
-pensionnés à une autre institution de prévoyance de droit public.
+3 Des obligations spécifiques moindres peuvent être fixées en cas de transfert collectif des assurés à une autre
+institution de prévoyance de droit public.(3)
 
 Chapitre III
 
 Assurés et ayants droit
 
-Art. 11
-Assurance des membres salariés
-1 L’assurance par la Fondation est obligatoire pour tous les membres salariés du personnel des employeurs
-affiliés.
+Art. 11(3) Assurance des salariés
+1 L’assurance par la Fondation est obligatoire pour tous les salariés des employeurs affiliés.
 2 Le règlement de la Fondation définit les catégories de personnes qui, pour des motifs particuliers, sont
-admises ou exclues de l’assurance, notamment en raison d’un engagement pour une durée limitée dans le
-temps.
-3 La Fondation ne pratique pas l’assurance facultative prévue par la loi fédérale.
-4 Les ayants droits sont définis dans le règlement général de la Fondation. (2)
+admises ou exclues de l’assurance.
+3 La Fondation ne pratique pas l’assurance facultative au sens des articles 44 à 47 de la loi fédérale. La
+Fondation définit les conditions du maintien d’assurance selon l’article 47a de la loi fédérale.
+4 Les ayants droit sont définis dans le règlement général de la Fondation.
 [Art. 12, 13](2)
 Art. 14
 Début et fin de l’assurance
 1 L’assurance commence en même temps que les rapports de service.
-2 Les membres salariés âgés de plus de 23 ans révolus sont assurés pour la retraite et contre les risques de
-décès et d’invalidité. Auparavant, l’assurance s’étend uniquement à la couverture des risques de décès et
-d’invalidité.
-3 L’affiliation à la Fondation prend fin le jour où cessent, sous réserve de l’article 26a de la loi fédérale, les
-rapports de service, pour une cause autre que l’invalidité ou la retraite.
+2 L’assurance concernant les risques de décès et d’invalidité débute le 1 er janvier qui suit la date à laquelle les
+assurés ont eu 17 ans. Les salariés âgés de plus de 23 ans révolus sont assurés pour la retraite et contre les
+risques de décès et d’invalidité.(3)
+3 L’affiliation à la Fondation prend fin, sous réserve des articles 26a et 47a de la loi fédérale, le jour où cessent
+les rapports de service, pour une cause autre que l’invalidité, le décès ou la retraite ou lorsque les conditions
+d’affiliation ne sont plus remplies.(3)
 4 Durant un mois après la fin des rapports avec la Fondation et à défaut d’entrer dans une autre institution de
-prévoyance, le membre salarié demeure assuré pour les risques de décès et d’invalidité.
+prévoyance, le salarié demeure assuré pour les risques de décès et d’invalidité.(3)
 
 Chapitre IV
+Art. 15
 
 Salaires
+
+Salaire déterminant
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
-
-Art. 15
-Salaire déterminant
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
 1 Le salaire déterminant est le salaire annuel de base de l’échelle des traitements du personnel des TPG ou
+
 celui défini par les employeurs affiliés.
-2 En cas de multi-activités du membre salarié pour le compte d’un ou plusieurs employeurs affiliés à la
-Fondation, le salaire déterminant correspond à la somme des salaires déterminants annoncés pour chaque
-activité.
+2 En cas de multi-activités du salarié pour le compte d’un ou plusieurs employeurs affiliés à la Fondation, le
+salaire déterminant correspond à la somme des salaires déterminants annoncés pour chaque activité.(3)
 3 Le taux d’activité est annoncé par l’employeur.
 Art. 16
 Salaire cotisant
-1 Le salaire cotisant sert de base au calcul des cotisations des membres salariés et de l’employeur.
-2 Le salaire cotisant annuel des membres salariés est égal au salaire déterminant annuel, diminué d’une
-déduction de coordination avec l’assurance fédérale vieillesse et survivants (ci-après : AVS).
+1 Le salaire cotisant sert de base au calcul des cotisations des salariés et de l’employeur. (3)
+2 Le salaire cotisant annuel des salariés est égal au salaire déterminant annuel, diminué d’une déduction de
+coordination avec l’assurance fédérale vieillesse et survivants (ci-après : AVS).(3)
 3 Le salaire cotisant annuel ne peut excéder 10 fois le montant annuel maximum de la rente AVS.
 4 La détermination du traitement cotisant se fait sur une base annuelle.
 Art. 17
 Déduction de coordination
-1 La déduction de coordination des membres salariés est égale au montant annuel maximum de la rente AVS,
-augmenté de 16⅔%. Entre 2 adaptations ou révisions de rentes AVS, la déduction de coordination peut être
-adaptée par le comité de la Fondation en même temps que le salaire déterminant, en fonction de l’évolution de
-l’échelle des traitements des TPG.
+1 La déduction de coordination des salariés est égale au montant annuel maximum de la rente AVS, augmenté
+de 16⅔%. Entre deux adaptations ou révisions de rentes AVS, la déduction de coordination peut être adaptée
+par le comité de la Fondation en même temps que le salaire déterminant, en fonction de l’évolution de l’échelle
+des traitements des TPG.(3)
 2 La déduction de coordination est multipliée par le taux d’activité effectif.
-3 Le membre salarié demeure au bénéfice de son précédent salaire cotisant aussi longtemps qu’une
-augmentation de la déduction de coordination n’est pas compensée par une hausse du salaire déterminant; la
-comparaison s’effectue sur la base d’un taux d’activité constant.
+3 Le salarié demeure au bénéfice de son précédent salaire cotisant aussi longtemps qu’une augmentation de
+la déduction de coordination n’est pas compensée par une hausse du salaire déterminant; la comparaison
+s’effectue sur la base d’un taux d’activité constant.(3)
 Art. 18
 Salaire coordonné au sens de la loi fédérale
 Le salaire coordonné au sens de la loi fédérale sert de base pour la tenue des comptes individuels de vieillesse.
@@ -212,28 +209,25 @@ c) les prestations d’entrée;
 d) le rendement de ses biens;
 e) les dons et les legs.
 Art. 24
-
 Système financier
-Source SILGENEVE PUBLIC, 3
-
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
 1 La Fondation applique un système de capitalisation partielle, avec l’approbation de l’autorité de surveillance.
 2 Il a pour but de maintenir la fortune de prévoyance de la Fondation à un niveau lui permettant, conformément
-
 aux articles 72a, 72b et 72e de la loi fédérale :
-a) de couvrir intégralement les engagements pris envers les bénéficiaires de pensions;
+Source SILGENEVE PUBLIC, 3
+
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
+a) de couvrir intégralement les engagements pris envers les bénéficiaires de rente;
 b) de maintenir les taux de couverture au moins à leur valeur initiale pour l’ensemble des engagements de
-l’institution de prévoyance, ainsi que pour les engagements envers les membres salariés jusqu’à la
-capitalisation complète;
-c) le financement intégral de toute augmentation des prestations par la capitalisation.
+l’institution de prévoyance, ainsi que pour les engagements envers les assurés jusqu’à la capitalisation
+complète;
+c) le financement intégral de toute augmentation des prestations par la capitalisation. (3)
 3 Si les taux de couverture intermédiaires prescrits à la lettre c des dispositions transitoires de la modification
 du 17 décembre 2010 de la loi fédérale, soit 60% à partir du 1 er janvier 2020 et 75% à partir du 1er janvier 2030,
 ne sont pas atteints, l’Etat de Genève s’acquitte d’un intérêt égal au taux minimum selon l’article 15, alinéa 2,
 de la loi fédérale sur la part du découvert inférieur au palier.
 4 Le plan de financement de la Fondation selon la capitalisation partielle doit permettre de maintenir un taux de
-couverture des engagements totaux pris envers les membres pensionnés et les membres salariés d’au moins
-75%. Le degré de couverture doit progressivement évoluer avec pour objectif d’atteindre 80% au plus tard dès
-le 1er janvier 2052.(2)
+couverture des engagements totaux pris envers les assurés d’au moins 75%. Le degré de couverture doit
+progressivement évoluer avec pour objectif d’atteindre 80% au plus tard dès le 1 er janvier 2052.(3)
 Art. 25
 Equilibre financier
 1 La fortune de prévoyance est égale à l’ensemble des actifs à la date du bilan et à la valeur du marché, diminué
@@ -242,9 +236,9 @@ de l’ensemble des passifs exigibles. Les comptes indiquent le taux de couvertu
 égale au niveau fixé par l’article 24, alinéa 2, lettres a et b, et alinéa 4. Elle est en équilibre financier à long
 terme si son plan de financement est conforme à l’article 27, alinéa 1.(2)
 3 Les capitaux de prévoyance et provisions techniques y relatives devant être financés par capitalisation sont
-égaux au montant des engagements de prévoyance envers les bénéficiaires de pensions, majoré du montant
-des engagements de prévoyance envers les membres salariés multiplié par le taux de couverture de ces
-derniers à sa valeur initiale.
+égaux au montant des engagements de prévoyance envers les bénéficiaires de rente, majoré du montant des
+engagements de prévoyance envers les assurés, multiplié par le taux de couverture de ces derniers à sa valeur
+initiale.(3)
 4 Les capitaux de prévoyance et provisions techniques y relatives devant être financés par capitalisation sont
 en tous les cas au moins égaux à l’ensemble des engagements de prévoyance multiplié par le taux de
 couverture global fixé à l’article 24, alinéa 4.(2)
@@ -262,9 +256,9 @@ fédérale.(2)
 professionnelle, la Fondation doit en informer le Conseil d’Etat et l’autorité de surveillance dans les 3 mois. La
 Fondation établit également dans les meilleurs délais un rapport fixant le catalogue des mesures envisageables
 pour rétablir l’équilibre. Ce rapport est adressé, avec le préavis de l’expert en prévoyance professionnelle, à
-l’autorité de surveillance et au Conseil d’Etat qui en informe le Grand Conseil. (2)
-3 La Fondation décide des mesures à prendre pour rétablir l’équilibre à long terme et informe les employeurs,
-les membres salariés et les bénéficiaires de pensions du déséquilibre, de ses causes et des mesures prises. (2)
+l’autorité de surveillance et au Conseil d’Etat qui en informe le Grand Conseil.(2)
+3 La Fondation décide des mesures à prendre pour rétablir l’équilibre à long terme et informe les employeurs
+ainsi que les assurés du déséquilibre, de ses causes et des mesures prises.(3)
 Art. 28(2)
 Art. 29
 Mesures en cas de découvert temporaire
@@ -274,39 +268,38 @@ atteint.(2)
 2 En cas de découvert temporaire, la Fondation prend les mesures d’assainissement nécessaires dans le but
 de résorber le découvert dans un délai approprié, sur la base d’un rapport de l’expert en prévoyance
 professionnelle. La Fondation peut notamment prélever une cotisation temporaire maximale de 1% des salaires
-cotisants, prise en charge à raison de moitié par l’employeur et de moitié par le membre salarié, pendant une
-durée de 4 ans consécutifs au maximum.(2)
-Source SILGENEVE PUBLIC, 4
-
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
+cotisants, prise en charge à raison de moitié par l’employeur et de moitié par le salarié, pendant une durée de
+4 ans consécutifs au maximum.(3)
 3 Les autres mesures d’assainissement possibles sont précisées par règlement de la Fondation. Dans tous les
-
 cas, elles doivent être proportionnelles et adaptées au degré de couverture et s’inscrire dans un concept global
 équilibré.
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
 4 Le rapport de l’expert en prévoyance professionnelle se fonde sur un calcul prospectif spécifique. Il est effectué
+
 sur la base du découvert établi par le bilan technique à l’échéance de l’exercice annuel considéré. Il mesure
 l’effet attendu des mesures envisagées par la Fondation en vue du rétablissement de l’équilibre financier sur la
 période d’assainissement retenue.
 5 La Fondation informe le Conseil d’Etat, qui en informe le Grand Conseil, l’autorité de surveillance, les autres
-employeurs, les membres salariés et les bénéficiaires de pensions du découvert, de ses causes et des mesures
-prises.
+employeurs, les assurés du découvert, de ses causes et des mesures prises. (3)
 
 Section 2
 
 Cotisations, rachats, remboursements et prestations d’entrée
 
-Art. 30
-Cotisations annuelles
-1 Le taux de la cotisation annuelle est fixé à 31% du salaire cotisant pour les membres salariés de plus de 23
-ans révolus et à 3% pour les membres salariés de moins de 23 ans révolus.
-2 Pour les membres salariés de plus de 23 ans révolus, la cotisation annuelle à la charge du membre salarié
-est de 9,5% du salaire cotisant et celle à la charge de l’employeur de 21,5% du salaire cotisant.
-3 Pour les membres salariés de moins de 23 ans révolus, la cotisation annuelle à la charge du membre salarié
-est de 1% du salaire cotisant et celle à la charge de l’employeur de 2% du salaire cotisant.
+Art. 30(3) Cotisations annuelles
+1 Le taux de la cotisation annuelle est fixé à 31% du salaire cotisant pour les salariés de plus de 23 ans révolus
+et à 3% pour les salariés de moins de 23 ans révolus.
+2 Pour les salariés de plus de 23 ans révolus, la cotisation annuelle à la charge du salarié est de 9,5% du salaire
+cotisant et celle à la charge de l’employeur de 21,5% du salaire cotisant.
+3 Pour les salariés de moins de 23 ans révolus, la cotisation annuelle à la charge du salarié est de 1% du salaire
+cotisant et celle à la charge de l’employeur de 2% du salaire cotisant.
 Art. 31
 Perception des cotisations et autres prélèvements
-1 La cotisation annuelle est perçue tant que le membre salarié est en fonction. Elle cesse de l’être en cas
-d’invalidité, de retraite ou de décès, mais au plus tard au premier jour du mois qui suit l’âge terme de la retraite. (2)
+1 La cotisation annuelle est perçue tant que le salarié est en fonction. Elle cesse de l’être en cas d’invalidité, de
+retraite ou de décès, mais au plus tard au premier jour du mois qui suit l’âge terme de la retraite.(3)
 2 La cotisation est prélevée par l’employeur et versée par ce dernier à la Fondation.
 3 La perception des cotisations annuelles et des autres prélèvements périodiques s’effectue 12 fois par an.
 [Art. 32, 33, 34](2)
@@ -338,23 +331,22 @@ permettant à la Fondation d’atteindre un degré de couverture de 75% et de co
 de valeur partielle équivalente à 5% de degré de couverture.
 2 Le montant prévu à l’alinéa 1 est calculé sur la base des comptes audités de la Fondation au 31 décembre
 qui précède l’entrée en vigueur de la modification du 30 août 2019, en prenant en compte les engagements
-envers les membres actifs et les membres pensionnés calculés au taux d’intérêt technique de 2,25%.
+envers les actifs et les bénéficiaires de rente calculés au taux d’intérêt technique de 2,25%. (3)
 3 Le versement est effectué au plus tard le 31 décembre suivant l’entrée en vigueur de la modification du 30
 août 2019.
 Art. 36B(2) Prêt de la Fondation à l’Etat de Genève
 1 La Fondation octroie à l’Etat de Genève un prêt à long terme d’un montant équivalent à celui prévu à l’article
 36A, alinéa 1.
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
 2 Le prêt est remboursé par l’Etat de Genève, par annuité fixe, sur une durée de 33 ans. D’entente entre la
-
 Fondation et l’Etat de Genève après l’entrée en vigueur de la convention de prêt, cette durée peut être réduite
 ou prolongée mais au maximum pour une durée de 40 ans.
 3 Le taux d’intérêt du prêt est fixé conformément aux exigences de la loi fédérale mais au minimum au taux
 d’intérêt technique de 2,25% augmenté de 0,5%, soit un total de 2,75%.
 4 Les intérêts sont dus dès la date d’entrée en vigueur de la modification du 30 août 2019.
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
+
 Art. 36C(2) Traitement comptable
 1 Au 31 décembre suivant l’entrée en vigueur de la modification du 30 août 2019, le Conseil d’Etat inscrit au
 passif du bilan de l’Etat de Genève un engagement de prévoyance dans les fonds étrangers et, en contrepartie,
@@ -406,7 +398,7 @@ premier tour et à la majorité relative si un deuxième tour est nécessaire, p
 Art. 41
 Présidence et vice-présidence
 1 Le comité est présidé en alternance par un membre du comité représentant l’employeur ou par un membre
-du comité représentant les membres salariés. Le changement intervient à mi-mandat.
+du comité représentant les salariés. Le changement intervient à mi-mandat.(3)
 2 L’un ou l’autre sont en fonction pour la durée du mandat.
 Art. 42
 Compétences
@@ -420,15 +412,15 @@ des excédents de financement;
 b) décider de l’indexation des pensions;
 c) édicter et modifier les règlements;
 d) établir et approuver les comptes annuels;
-Source SILGENEVE PUBLIC, 6
-
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
 e) définir le taux technique et les autres bases techniques;
 f) définir l’organisation, en particulier l’administration;
 g) organiser la comptabilité;
 h) garantir l’information des assurés;
 i) conclure les conventions d’affiliation avec les institutions externes;
 j) nommer et révoquer l’expert en matière de prévoyance professionnelle et l’organe de révision;
+Source SILGENEVE PUBLIC, 6
+
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
 k) engager, nommer et révoquer le directeur;
 l) fixer le statut du personnel de l’administration de la Fondation;
 m) définir les objectifs et principes en matière d’administration de la fortune, d’exécution du processus de
@@ -492,19 +484,18 @@ Incompatibilité
 1 Les membres du comité qui siègent dans un organe d’une entreprise à but lucratif traitant directement ou
 indirectement avec la Fondation sont tenus d’en informer le comité.
 2 Le comité décide si ce mandat ou cet engagement est compatible avec la fonction de membre du comité.
-Source SILGENEVE PUBLIC, 7
-
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
 3 En cas d’incompatibilité, le comité avise l’autorité ou l’organe compétent pour la désignation d’une personne
-
 remplaçante.
 Art. 48
 Intégrité, loyauté et récusation
 1 Les personnes chargées de gérer ou d’administrer la Fondation ou sa fortune doivent jouir d’une bonne
 réputation et offrir toutes les garanties d’une activité irréprochable. Elles sont tenues de respecter le devoir de
-diligence fiduciaire et de servir les intérêts des membres salariés de la Fondation dans l’accomplissement de
-leurs tâches. A cette fin, elles veillent à ce que leurs situations personnelle et professionnelle n’entraînent aucun
-conflit d’intérêts.
+diligence fiduciaire et de servir les intérêts des assurés de la Fondation dans l’accomplissement de leurs tâches.
+Source SILGENEVE PUBLIC, 7
+
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
+A cette fin, elles veillent à ce que leurs situations personnelle et professionnelle n’entraînent aucun conflit
+d’intérêts.(3)
 2 Les règles de récusation selon la loi sur la procédure administrative, du 12 septembre 1985, sont applicables
 par analogie aux membres du comité et de l’administration.
 3 Si la Fondation passe des actes juridiques avec des personnes proches, ceux-ci doivent se conformer aux
@@ -520,7 +511,7 @@ Secret de fonction
 1 Les membres du comité, des commissions et de l’administration, ainsi que l’organe de contrôle et l’expert en
 prévoyance professionnelle sont soumis au secret de fonction.
 2 L’autorité supérieure habilitée à lever le secret de fonction est le Conseil d’Etat, soit pour lui, soit pour le
-conseiller d’Etat chargé du département des finances et des ressources humaines(1). Demeurent réservés les
+conseiller d’Etat chargé du département des finances et des ressources humaines (1). Demeurent réservés les
 articles 86 et suivants de la loi fédérale.
 3 Les membres du comité, les personnes chargées de la gestion et de l’administration, ainsi que l’organe de
 révision et l’expert en prévoyance professionnelle répondent du dommage qu’ils causent à la Fondation
@@ -562,8 +553,17 @@ Disposition transitoire
 Les membres du comité de la Fondation restent en fonction jusqu’au prochain renouvellement.
 
 RSG
+B 5 40
 
 Intitulé
+
+L concernant la Fondation de
+prévoyance en faveur du
+personnel des Transports
+publics genevois
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05
+(49/2)
 
 Date
 d'adoption
@@ -571,31 +571,34 @@ d'adoption
 Entrée en
 vigueur
 
-Source SILGENEVE PUBLIC, 8
-
-rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des ...
-B 5 40
-
-L concernant la Fondation de
-prévoyance en faveur du personnel
-des Transports publics genevois
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (49/2)
-2. n. : 11/4, section 4 du chap. VI, 36A, 36B,
-36C;
-n.t. : 24/4, 25/2, 25/4, 27/1, 29/1, 29/2, 31/1,
-46/c;
-a. : 12, 13, 21, 26, 27/2, 27/5 (d. : 27/3-4 >>
-27/2-3), 28, 31/4, 32, 33, 34
-
 29.11.2013
 
 01.01.2014
 
 04.09.2018
-30.08.2019
 
 04.09.2018
+
+Source SILGENEVE PUBLIC, 8
+
+rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
+2. n. : 11/4, section 4 du chap. VI, 36A,
+36B, 36C;
+n.t. : 24/4, 25/2, 25/4, 27/1, 29/1, 29/2,
+31/1, 46/c;
+a. : 12, 13, 21, 26, 27/2, 27/5 (d. : 27/3-4
+>> 27/2-3), 28, 31/4, 32, 33, 34
+3. n.t. : 8/4, 9/1, 9/3, 10/3, 11, 14/2, 14/3,
+14/4, 15/2, 16/1, 16/2, 17/1, 17/3, 24/2,
+24/4, 25/3, 27/3, 29/2, 29/5, 30, 31/1,
+36A/2, 41/1, 48/1
+
+30.08.2019
+
 01.01.2020
+
+20.05.2022
+
+20.08.2022
 
 Source SILGENEVE PUBLIC, 9
