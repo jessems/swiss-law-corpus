@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220701-it-xml-5.xml"
+version: "2022-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 1° luglio 2022)
+del 4 giugno 2021 (Stato 22 agosto 2022)
 
 Il Consiglio federale svizzero,
 
@@ -627,11 +627,12 @@ Allegato 2
   - b. Nei casi indicati nella lettera a numeri 1 e 2, tra il prelievo del campione e la vaccinazione devono essere trascorsi almeno 28 giorni.
 - 3.1.3 Le dosi di vaccino sono parimenti equiparate a una vaccinazione di richiamo se sono state somministrate a persone immunosoppresse al di fuori degli schemi di vaccinazione secondo la presente ordinanza al fine di ottenere un’immunizzazione di base efficace.
 - 3.2 Vaccini che prevedono un’unica dose
-- 3.2.1 Il numero 3.2 si applica al seguente vaccino autorizzato da Swissmedic:
+- 3.2.1 Il numero 3.2 si applica ai seguenti vaccini:
 
 | Nome(i) del prodotto | Fabbricante |
 |---|---|
 | COVID-19 Vaccine Janssen | Johnson&Johnson |
+| Convidecia (Ad5.CoV2‑S) | CanSino |
 
 - 3.2.2
   Indicazione della completezza in caso di immunizzazione di base:
@@ -646,13 +647,14 @@ Allegato 2
 
 | Nome(i) del prodotto | Fabbricante |
 |---|---|
-| Comirnaty (BNT162b2) | Pfizer/BioNTech |
-| Spikevax (mRNA-1273) | Moderna |
-| Vaxzevria (ChAdOx1 nCoV-19) | AstraZeneca |
-| Nuvaxovid (NVX-CoV2373) | Novavax |
-| BIBP P-CoV | Sinopharm Wuhan/Sinopharm Beijing |
+| Comirnaty <br>(BNT162b2) | Pfizer/BioNTech |
+| Spikevax <br>(mRNA-1273) | Moderna |
+| Vaxzevria <br>(ChAdOx1 nCoV-19) | AstraZeneca |
+| Nuvaxovid <br>(NVX-CoV2373) | Novavax |
+| BIBP P-CoV | Sinopharm Wuhan/Sinopharm <br>Beijing |
 | CoronaVac | Sinovac |
-| Bharat Biotech Covaxin | Indian Council for Medical Research |
+| Bharat Biotech <br>Covaxin | Indian Council for Medical <br>Research |
+| Valneva (VLA 2001) | Valneva |
 
 - 3.3.2
   Indicazione della completezza in caso di immunizzazione di base:
@@ -763,12 +765,14 @@ Allegato 5
   - – Albania
   - – Andorra
   - – Armenia
+  - – Bahrein
   - – Benin
   - – Capo Verde
   - – El Salvador
   - – Georgia
   - – Isole Färöer
   - – Israele
+  - – Kosovo
   - – Macedonia del Nord
   - – Marocco
   - – Moldova
@@ -778,8 +782,8 @@ Allegato 5
   - – Regno Unito
   - – San Marino
   - – Santa Sede (Città del Vaticano)
-  - – Seicelle
   - – Serbia
+  - – Seychelles
   - – Thailandia
   - – Turchia
   - – Ucraina
@@ -796,9 +800,15 @@ Allegato 5
 - 2.3
   Sono riconosciuti i certificati di vaccinazione che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi dagli Stati e dalle regioni seguenti:
   - – Colombia
+  - – Ecuador
+  - – Filippine
   - – Giordania
   - – Indonesia
   - – Libano
+  - – Madagascar
+  - – Oman
+  - – Perù
+  - – Repubblica di Corea
   - – Tunisia
 - 2.4 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
 

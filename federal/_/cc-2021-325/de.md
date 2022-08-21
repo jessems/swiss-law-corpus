@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220701-de-xml-5.xml"
+version: "2022-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 1. Juli 2022)
+vom 4. Juni 2021 (Stand am 22. August 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -37,7 +37,7 @@ Diese Verordnung regelt:
 - b. die Vorgaben zur Überprüfung dieser Zertifikate;
 - c. die Anerkennung entsprechender ausländischer Zertifikate;
 - d. die vom Bund betriebenen Informationssysteme im Zusammenhang mit diesen Zertifikaten;
-- e. die vom Bund angebotenen Apps für die Zertifikatsinhaberinnen und -inhaber und für die Prüfenden;
+- e. die vom Bund angebotenen Apps für die Zertifikatsinhaberinnen und ‑inhaber und für die Prüfenden;
 - f. die Aufgaben der Kantone im Zusammenhang mit der Ausstellung und dem Widerruf der Zertifikate;
 - g.[^3] die Auferlegung von Kosten an antragsstellende Personen.
 
@@ -627,12 +627,13 @@ Anhang 2
     - 3. positive Analyse auf Sars-CoV-2-Antikörper.
   - b. Zwischen der Probeentnahme und der Impfung müssen in den Fällen von Buchstabe a Ziffern 1 und 2 mindestens 28 Tage vergangen sein.
 - 3.1.3 Impfdosen zählen auch als Auffrischimpfung, wenn sie immunsupprimierten Personen über die Impfprogramme nach dieser Verordnung hinaus zur Erzielung einer wirksamen Grundimmunisierung verabreicht wurden.
-- 3.2 Ein-Dosen-Impfstoff
-- 3.2.1 Ziffer 3.2 gilt für den folgenden durch Swissmedic zugelassenen Impfstoff:
+- 3.2 Ein-Dosen-Impfstoffe
+- 3.2.1 Ziffer 3.2 gilt für die folgenden Impfstoffe:
 
 | Produktename(n) | Hersteller |
 |---|---|
 | COVID-19 Vaccine Janssen | Johnson&Johnson |
+| Convidecia (Ad5.CoV2‑S) | CanSino |
 
 - 3.2.2
   Angabe der Vollständigkeit bei der Grundimmunisierung:
@@ -651,9 +652,10 @@ Anhang 2
 | Spikevax (mRNA-1273) | Moderna |
 | Vaxzevria (ChAdOx1 nCoV-19) | AstraZeneca |
 | Nuvaxovid (NVX-CoV2373) | Novavax |
-| BIBP P-CoV | Sinopharm Wuhan/Sinopharm Beijing |
+| BIBP P-CoV | Sinopharm Wuhan/Sinopharm <br>Beijing |
 | CoronaVac | Sinovac |
-| Bharat Biotech Covaxin | Indian Council for Medical Research |
+| Bharat Biotech Covaxin | Indian Council for Medical <br>Research |
+| Valneva (VLA 2001) | Valneva |
 
 - 3.3.2
   Angabe der Vollständigkeit bei der Grundimmunisierung:
@@ -760,10 +762,11 @@ Anhang 5
 ## 2 Weitere anerkannte Zertifikate
 
 - 2.1
-  Anerkannt sind die Impf-, Genesungs-, und Testzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von den folgenden Staaten und Regionen ausgestellt wurden:
+  Anerkannt sind die Impf-, Genesungs-, und Testzertifikate, die in Überein-stimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von den folgenden Staaten und Regionen ausgestellt wurden:
   - – Albanien
   - – Andorra
   - – Armenien
+  - – Bahrain
   - – Benin
   - – Cabo Verde
   - – El Salvador
@@ -771,6 +774,7 @@ Anhang 5
   - – Georgien
   - – Heiliger Stuhl (Vatikanstadt)
   - – Israel
+  - – Kosovo
   - – Marokko
   - – Moldova
   - – Monaco
@@ -796,12 +800,19 @@ Anhang 5
   - – Vereinigte Arabische Emirate
 - 2.3
   Anerkannt sind die Impfzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von den folgenden Staaten und Regionen ausgestellt wurden:
+  - – Ecuador
   - – Indonesien
   - – Jordanien
   - – Kolumbien
+  - – Republik Korea
   - – Libanon
+  - – Madagaskar
+  - – Oman
+  - – Peru
+  - – Philippinen
   - – Tunesien
 - 2.4 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
+- [tab]
 
 Anhang 6
 

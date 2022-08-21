@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220701-en-xml-2.xml"
+version: "2022-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 1 July 2022)
+of 4 June 2021 (Status as of 22 August 2022)
 
 The Swiss Federal Council,
 
@@ -632,11 +632,12 @@ Annex 2
   - b. In the cases specified in letter a numbers 1 and 2, at least 28 days must have elapsed between taking the sample and administering the vaccine.
 - 3.1.3 Vaccine doses also count as booster vaccinations if they are administered to immunosuppressed persons outside the vaccination programmes in accordance with this Ordinance in order to achieve effective basic immunisation.
 - 3.2 Single-dose vaccines
-- 3.2.1 Number 3.2 applies to the following vaccine authorised by Swissmedic:
+- 3.2.1 Number 3.2 applies to the following vaccines:
 
 | Product name(s) | Manufacturer |
 |---|---|
 | Janssen COVID-19 vaccine | Johnson&Johnson |
+| Convidecia (Ad5.CoV2‑S) | CanSino |
 
 - 3.2.2
   Indication of level of vaccination in the case of basic immunisation:
@@ -658,6 +659,7 @@ Annex 2
 | BIBP P-CoV | Sinopharm Wuhan /Sinopharm Beijing |
 | CoronaVac | Sinovac |
 | Bharat Biotech Covaxin | Indian Council for Medical Research |
+| Valneva (VLA 2001) | Valneva |
 
 - 3.3.2
   Indication of level of vaccination in the case of basic immunisation:
@@ -768,6 +770,7 @@ Annex 5
 - – Albania
 - – Andorra
 - – Armenia
+- – Bahrain
 - – Benin
 - – Cape Verde
 - – El Salvador
@@ -775,6 +778,7 @@ Annex 5
 - – Georgia
 - – Holy See (Vatican)
 - – Israel
+- – Kosovo
 - – Morocco
 - – Moldova
 - – Monaco
@@ -802,9 +806,15 @@ Annex 5
 - 2.3
   Vaccination certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following states and regions are recognised:
   - – Colombia
+  - – Ecuador
   - – Indonesia
   - – Jordan
+  - – Republic of Korea
   - – Lebanon
+  - – Madagascar
+  - – Oman
+  - – Peru
+  - – Philippines
   - – Tunisia
 - 2.4 Vaccination certificates are only recognised if they have been issued for vaccinations with a vaccine that meets the requirements of number 1.2.
 
