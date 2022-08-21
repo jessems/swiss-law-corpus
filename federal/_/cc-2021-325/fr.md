@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220701-fr-xml-5.xml"
+version: "2022-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 1<sup>er</sup> juillet 2022)
+du 4 juin 2021 (Etat le 22 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -628,13 +628,14 @@ Annexe 2
   - b. pour les cas visés à la let. a, ch. 1 et 2, l’écart entre le prélèvement de l’échantillon et la vaccination est d’au moins 28 jours.
 - 3.1.3 Les doses de vaccin comptent aussi comme rappel lorsqu’elles sont administrées à des personnes immunosupprimées en dehors des programmes de vaccination visés dans cette ordonnance dans le but d’obtenir une primovaccination efficace.
 
-3.2 Vaccin à une dose
+3.2 Vaccins à une dose
 
-- 3.2.1 Le ch. 3.2. s’applique au vaccin suivant autorisé par Swissmedic:
+- 3.2.1 Le ch. 3.2 s’applique aux vaccins suivants:
 
 | Nom(s) du/des produit(s) | Fabricant |
 |---|---|
 | COVID-19 Vaccine Janssen | Johnson&Johnson |
+| Convidecia (Ad5.CoV2-S) | CanSino |
 
 - 3.2.2
   Indication du caractère complet d’une primovaccination:
@@ -657,6 +658,7 @@ Annexe 2
 | BIBP P-CoV | Sinopharm Wuhan/Sinopharm Beijing |
 | CoronaVac | Sinovac |
 | Bharat Biotech Covaxin | Indian Council for Medical Research |
+| Valneva (VLA 2001) | Valneva |
 
 - 3.3.2
   Indication du caractère complet d’une primovaccination:
@@ -768,16 +770,18 @@ Annexe 5
 ## 2 Autres certificats reconnus
 
 - 2.1
-  Sont reconnus les certificats de vaccination, de guérison ou de test qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par les États et les régions suivants:
+  Sont reconnus les certificats de vaccination, de guérison et de test qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par les États et les régions suivants:
   - – Albanie
   - – Andorre
   - – Arménie
+  - – Bahreïn
   - – Bénin
   - – Cabo Verde
   - – El Salvador
   - – Géorgie
   - – Îles Féroé
   - – Israël
+  - – Kosovo
   - – Macédoine du Nord
   - – Maroc
   - – Moldova
@@ -805,9 +809,15 @@ Annexe 5
 - 2.3
   Sont reconnus les certificats de vaccination qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par les États et les régions suivants:
   - – Colombie
+  - – Équateur
   - – Indonésie
   - – Jordanie
   - – Liban
+  - – Madagascar
+  - – Oman
+  - – Pérou
+  - – Philippines
+  - – République de Corée
   - – Tunisie
 - 2.4 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
 
