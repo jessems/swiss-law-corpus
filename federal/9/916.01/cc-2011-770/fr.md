@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220801-fr-xml-2.xml"
+version: "2022-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220822/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220822-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (Etat le 1<sup>er</sup> août 2022)
+du 26 octobre 2011 (Etat le 22 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1623,7 +1623,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 0708.9010 | Groupe 1 | 408.00 | [14-6] |
 | 0709.9991 | Groupe 3 | 37.00 | [14-6] |
 | 0712.9070 | Groupe 3 | 37.00 | [14-6] |
-| **0713.1011** | **39.00** | **39.00** | **[14-1.1] [14-6]** |
+| 0713.1011 | 39.00 | 39.00 | [14-1.1] [14-6] |
 | 0713.1012 | Groupe 1 |  | non soumis au régime du PGI |
 | 0713.1091 | Groupe 1 | 39.00 | [14-6] |
 | 0713.2011 | Groupe 1 | 39.00 | [14-6] |
@@ -1692,11 +1692,11 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1002.9031 | Groupe 3 |  | [14-5] [14-6] |
 | 1002.9039 | Groupe 3 | 37.00 | [14-6] |
 | 1002.9040 | Groupe 3 |  | non soumis au régime du PGI |
-| **1003.1000** | **78.00** | **78.00** | **[14 1.2] pour le semis, non soumis au régime du PGI** |
+| 1003.1000 | 78.00 | 78.00 | [14 1.2] pour le semis, non soumis au régime du PGI |
 | 1003.9020 | Groupe 3 |  | [14-6] |
 | 1003.9030 | Groupe 3 |  | non soumis au régime du PGI |
 | 1003.9051 | Groupe 3 |  | [14-5] [14-6] |
-| **1003.9059** | **36.00** | **36.00** | **[14-1.3] [14-6]** |
+| 1003.9059 | 36.00 | 36.00 | [14-1.3] [14-6] |
 | 1003.9060 | Groupe 3 |  | non soumis au régime du PGI |
 | 1004.1000 | Groupe 2 | 86.00 | pour le semis, non soumis au régime du PGI |
 | 1004.9031 | Groupe 3 |  | [14-5] [14-6] |
@@ -1786,7 +1786,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1108.1912 | Groupe 11 | 41.00 | [14-6] |
 | 1108.1992 | Groupe 11 | 41.00 | [14-6] |
 | 1108.2020 | Groupe 11 | 36.00 | [14-6] |
-| **1201.9010** | **50.00** | **50.00** | **[14-1.4]****[14-6]** |
+| 1201.9010 | 50.00 | 50.00 | [14-1.4] [14-6] |
 | 1201.9021 | Groupe 4 |  | [14-6] |
 | 1201.9023 | Groupe 4 |  | [14-6] |
 | 1201.9024 | Groupe 4 |  | [14-6] |
@@ -1929,11 +1929,11 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1212.9920 | Groupe 5 | 40.00 | [14-6] |
 | 1213.0091 | Groupe 5 | 10.00 | non soumis au régime du PGI |
 | 1213.0099 | Groupe 5 | 14.00 | [14-6] |
-| **1214.1010** | **32.00** | **32.00** | **[14-1.5]****[14-6]** |
+| 1214.1010 | 32.00 | 32.00 | [14-1.5] [14-6] |
 | 1214.9011 | Groupe 5 | 25.00 | non soumis au régime du PGI |
 | 1214.9019 | Groupe 5 | 33.00 | [14-6] |
 | 1404.9010 | Groupe 5 | 35.00 | [14-6] |
-| **1501.1011** | **60.00** | **60.00** | **[14-1.6]****[14-6]** |
+| 1501.1011 | 60.00 | 60.00 | [14-1.6] [14-6] |
 | 1501.1019 | Groupe 6 | 60.00 | [14-6] |
 | 1501.2011 | Groupe 6 | 60.00 | [14-6] |
 | 1501.2019 | Groupe 6 | 60.00 | [14-6] |
@@ -2003,7 +2003,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1518.0011 | Groupe 6 | 62.00 | [14-6] |
 | 1518.0081 | Groupe 6 | 56.00 | [14-6] |
 | 1518.0093 | Groupe 6 | 61.00 | [14-6] |
-| **1702.3021** | **40.00** | **40.00** | **[14-1.7] [14-6]** |
+| 1702.3021 | 40.00 | 40.00 | [14-1.7] [14-6] |
 | 1702.3033 | Groupe 7 | 40.00 | [14-6] |
 | 1702.4011 | Groupe 7 | 40.00 | [14-6] |
 | 1702.6022 | Groupe 7 | 34.00 | [14-6] |
@@ -2012,7 +2012,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1802.0010 | Groupe 5 | 22.00 | [14-6] |
 | 1905.9021 | Groupe 11 | 47.00 | [14-6] |
 | 2102.1091 | Groupe 8 | 49.00 | [14-6] |
-| **2102.2011** | **49.00** | **49.00** | **[14-1.8] [14-6]** |
+| 2102.2011 | 49.00 | 49.00 | [14-1.8] [14-6] |
 | 2102.2021 | Groupe 8 | 52.00 | [14-6] |
 | 2103.3011 | Groupe 4 | 28.00 | [14-6] |
 | 2301.1011 | Groupe 9 | 61.00 | [14-6] |
@@ -2023,12 +2023,12 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 2302.4030 | Groupe 11 | 35.00 | [14-6] |
 | 2302.4091 | Groupe 11 | 35.00 | [14-6] |
 | 2302.5010 | Groupe 11 | 30.00 | [14-6] |
-| **2303.1011** | **59.00** | **59.00** | **[14-1.9] [14-6]** |
+| 2303.1011 | 59.00 | 59.00 | [14-1.9] [14-6] |
 | 2303.1012 | Groupe 9 | 28.00 | [14-6] |
 | 2303.1018 | Groupe 9 | 51.00 | [14-6] |
 | 2303.2010 | Groupe 9 | 34.00 | [14-6] |
 | 2303.3010 | Groupe 9 | 34.00 | [14-6] |
-| **2304.0010** | **45.00** | **45.00** | **[14-1.10]****[14-6]** |
+| 2304.0010 | 45.00 | 45.00 | [14-1.10] [14-6] |
 | 2305.0010 | Groupe 10 | 47.00 | [14-6] |
 | 2306.1010 | Groupe 10 | 34.00 | [14-6] |
 | 2306.2010 | Groupe 10 | 31.00 | [14-6] |
@@ -2049,7 +2049,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 2309.9081 | [14-4] |  | [14-6] |
 | 2309.9082 | [14-4] |  | [14-6] |
 | 2309.9089 | [14-4] |  | [14-6] |
-| **3505.1010** | **41.00** | **41.00** | **[14-1.11] [14-6]** |
+| 3505.1010 | 41.00 | 41.00 | [14-1.11] [14-6] |
 | 3505.2010 | Groupe 11 | 51.00 | [14-6] |
 | 3809.1010 | Groupe 11 | 41.00 | [14-6] |
 | 3823.1110 | Groupe 6 | 64.00 | [14-6] |
@@ -2141,7 +2141,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Dispositions spécifiques: la répartition des contingents tarifaires est réglée aux art. 28 à 33 et la détermination des droits de douane pour les numéros tarifaires concernés aux art. 4 et 6. Les numéros tarifaires du chap. 12 du tarif douanier ne sont soumis à aucune disposition spécifique.
 
-**[1] Seuls les droits de douanes qui dérogent au tarif général sont indiqués. <br>Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+**[1]****Seuls les droits de douanes qui dérogent au tarif général sont indiqués.****<br>Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
 
 [15-1] Le droit de douane est fixé selon l’art. 6.
 
@@ -2675,8 +2675,8 @@ Annexe 3
 | 06.3 | Produits de charcuterie, y compris coppa, jambon en vessie et jambon saumoné | **3148** |
 |  | Compris dans le contingent préférentiel 301 de 3715 t net selon l’ordonnance du 18 juin 2008 sur le libre échange 1 |  |
 | 06.4 | Autre viande d’animaux, nourris principalement à base d’aliments concentrés: | **48 681** |
-|  | de volaille, y compris volaille en conserves et abats de volaille | **42 200<br>[2]** |
-|  | de porc, y compris pâté, granulés pour la fabrication de soupes et porcs de boucherie provenant des zones franches | **6481<br>[2]** |
+|  | de volaille, y compris volaille en conserves et abats de volaille | **42 200****<br>[2]** |
+|  | de porc, y compris pâté, granulés pour la fabrication de soupes et porcs de boucherie provenant des zones franches | **6481****<br>[2]** |
 | **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras. L’importation à partir de zones franches conformément au règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
 | **[2]****Quantité indicative** |  |  |
 
@@ -2686,7 +2686,7 @@ Annexe 3
 |---|---|---|
 | 07 | Lait et produits laitiers des sous-chapitres 0401 à 0406 du tarif général [2], en équivalents lait dont: | 527 000 |
 |  |  | (litres par jour) |
-| 07.1 | Lait provenant des zones franches | **62 128<br>**[3] |
+| 07.1 | Lait provenant des zones franches | **62 128****<br>**[3] |
 |  |  | (tonnes) |
 | 07.2 | Poudre de lait | **300** |
 | 07.3 | Divers produits laitiers | **210** |
@@ -2694,7 +2694,8 @@ Annexe 3
 | 07.4.1 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 15 février et jusqu’au 31 décembre | <br>1000 |
 | 07.4.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> avril et jusqu’au 31 décembre | <br>2000 |
 | 07.4.3 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> juillet et jusqu’au 31 décembre | **<br>1000** |
-| 07.5 | «Contingent de fontal» | **2624<br>**[4] |
+| 07.4.4 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 22 août et jusqu’au 31 décembre | **1000** |
+| 07.5 | «Contingent de fontal» | **2624****<br>**[4] |
 | 07.6 | Autres produits laitiers | **[5]** |
 | 08 | Caséine | 697<br>**[5]** |
 | **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras.** |  |  |
@@ -2728,19 +2729,19 @@ Annexe 3
 | Numéro du <br>contingent tarifaire | Désignation de la marchandise | Contingent tarifaire (en tonnes) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| **14** | **Pommes de terre et produits à base de pommes de terre, en équivalents de pommes de terre, dont:** | **<br>23 750** |
-| **14.1** | **Pommes de terre de semence** | **4000** |
-| **14.1.1** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****janvier au 31 décembre 2022** | **3000** |
-| **14.2** | **Pommes de terre destinées à la transformation** | **9250** |
-| **14.2.1** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****janvier au 30 juin 2022** | **25 000** |
-| **14.2.2** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****mars au 30 juin 2022** | **20 000** |
-| **14.3** | **Pommes de terre de table** | **6500** |
-| **14.3.1** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****mars au 15 juillet 2022** | **20 000** |
-| **14.3.2** | **Augmentation temporaire du contingent tarifaire partiel pour 2022: du 15 mai au 31 juillet 2022** | **5000** |
-| **14.4** | **Produits de pommes de terre, dont** | **4000** |
-| **14.4.1** | **C****atégorie de marchandises produits semi-finis** | **1500** |
-| **14.4.2** | **C****atégorie de marchandises produits finis** | **2500** |
-| **[1]**Les indications qui dérogent au tarif général sont imprimées en caractères gras. <br>**L’importation à partir de zones franches conformément au règlement****22 décembre****1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
+| 14 | Pommes de terre et produits à base de pommes de terre, en équivalents de pommes de terre, dont: | **<br>23 750** |
+| 14.1 | Pommes de terre de semence | **4000** |
+| 14.1.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> janvier au 31 décembre 2022 | 3000 |
+| 14.2 | Pommes de terre destinées à la transformation | **9250** |
+| 14.2.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> janvier au 30 juin 2022 | 25 000 |
+| 14.2.2 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 30 juin 2022 | **20 000** |
+| 14.3 | Pommes de terre de table | **6500** |
+| 14.3.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 15 juillet 2022 | **20 000** |
+| 14.3.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: du 15 mai au 31 juillet 2022 | **5000** |
+| 14.4 | Produits de pommes de terre, dont | **4000** |
+| 14.4.1 | Catégorie de marchandises produits semi-finis | **1500** |
+| 14.4.2 | Catégorie de marchandises produits finis | **2500** |
+| **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras.****<br>****L’importation à partir de zones franches conformément au règlement****22 décembre****1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
 
 ## 8. Marché des légumes frais
 
