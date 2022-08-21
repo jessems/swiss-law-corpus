@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220801-de-xml-2.xml"
+version: "2022-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220822/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220822-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. August 2022)
+vom 26. Oktober 2011 (Stand am 22. August 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1139,7 +1139,7 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
 
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
-- **[1]** Aufgeführt sind vom Generaltarif abweichende Zollansätze. **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.** **<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 - [8-1] Auf eine Regelung zur Verteilung des Zollkontingents Nr. 13 wird verzichtet, jede Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 12 VEAGOG [SR *916.121.10*]).
 
 | Tarifnummer | Zollansatz je 100 kg brutto **[1]**(CHF) |  | Zollkontingent (Nr.) [8-1] |
@@ -1167,7 +1167,7 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften wie die Aufteilung des Kontingents und die Verteilung der Teilzollkontingente sind in den Artikeln 36*a*–42 geregelt. In der Spalte «Warenkategorie und Ergänzungen» ist die Unterteilung des Teilzollkontingents Nr. 14.4 nach Artikel 37 Absatz 2 angegeben.
 
-- **[1]** Aufgeführt sind vom Generaltarif abweichende Zollansätze. **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.** **<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 - [9-1] Der Zollansatz ist in der Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR *632.111.722.1*) festgelegt.
 - [9-2] Nicht betroffen von den marktordnungsspezifischen Vorschriften.
 
@@ -1573,7 +1573,7 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR *916.121.10*) geregelt. Die Tarifnummer 0808.4011 ist von den Regelungen der VEAGOG nicht betroffen [13-1].
 
-**[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+**[1]****Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz<br>je 100 kg brutto<br>**[1]**(CHF) |  | Anzahl kg brutto <br>ohne GEB-Pflicht | Zollkontingent (Nr.) | Ergänzungen |
 |---|---|---|---|---|---|
@@ -1644,7 +1644,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 0708.9010 | Gruppe 1 | 40.00 | [14-6] |
 | 0709.9991 | Gruppe 3 | 37.00 | [14-6] |
 | 0712.9070 | Gruppe 3 | 37.00 | [14-6] |
-| **0713.1011** | **39.00** | **39.00** | **[14-1.1] [14-6]** |
+| 0713.1011 | 39.00 | 39.00 | [14-1.1] [14-6] |
 | 0713.1012 | Gruppe 1 |  | keine GEB-Pflicht |
 | 0713.1091 | Gruppe 1 | 39.00 | [14-6] |
 | 0713.2011 | Gruppe 1 | 39.00 | [14-6] |
@@ -1713,11 +1713,11 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1002.9031 | Gruppe 3 |  | [14-5] [14-6] |
 | 1002.9039 | Gruppe 3 | 37.00 | [14-6] |
 | 1002.9040 | Gruppe 3 |  | keine GEB-Pflicht |
-| **1003.1000** | **78.00** | **78.00** | **[14 1.2] zur Aussaat, keine GEB-Pflicht** |
+| 1003.1000 | 78.00 | 78.00 | [14 1.2] zur Aussaat, keine GEB-Pflicht |
 | 1003.9020 | Gruppe 3 |  | [14-6] |
 | 1003.9030 | Gruppe 3 |  | keine GEB-Pflicht |
 | 1003.9051 | Gruppe 3 |  | [14-5] [14-6] |
-| **1003.9059** | **36.00** | **36.00** | **[14-1.3] [14-6]** |
+| 1003.9059 | 36.00 | 36.00 | [14-1.3] [14-6] |
 | 1003.9060 | Gruppe 3 |  | keine GEB-Pflicht |
 | 1004.1000 | Gruppe 2 | 86.00 | zur Aussaat, <br>keine GEB-Pflicht |
 | 1004.9031 | Gruppe 3 |  | [14-5] [14-6] |
@@ -1807,7 +1807,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1108.1912 | Gruppe 11 | 41.00 | [14-6] |
 | 1108.1992 | Gruppe 11 | 41.00 | [14-6] |
 | 1108.2020 | Gruppe 11 | 36.00 | [14-6] |
-| **1201.9010** | **50.00** | **50.00** | **[14-1.4]****[14-6]** |
+| 1201.9010 | 50.00 | 50.00 | [14-1.4] [14-6] |
 | 1201.9021 | Gruppe 4 |  | [14-6] |
 | 1201.9023 | Gruppe 4 |  | [14-6] |
 | 1201.9024 | Gruppe 4 |  | [14-6] |
@@ -1950,11 +1950,11 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1212.9920 | Gruppe 5 | 40.00 | [14-6] |
 | 1213.0091 | Gruppe 5 | 10.00 | keine GEB-Pflicht |
 | 1213.0099 | Gruppe 5 | 14.00 | [14-6] |
-| **1214.1010** | **32.00** | **32.00** | **[14-1.5]****[14-6]** |
+| 1214.1010 | 32.00 | 32.00 | [14-1.5] [14-6] |
 | 1214.9011 | Gruppe 5 | 25.00 | keine GEB-Pflicht |
 | 1214.9019 | Gruppe 5 | 33.00 | [14-6] |
 | 1404.9010 | Gruppe 5 | 35.00 | [14-6] |
-| **1501.1011** | **60.00** | **60.00** | **[14-1.6]****[14-6]** |
+| 1501.1011 | 60.00 | 60.00 | [14-1.6] [14-6] |
 | 1501.1019 | Gruppe 6 | 60.00 | [14-6] |
 | 1501.2011 | Gruppe 6 | 60.00 | [14-6] |
 | 1501.2019 | Gruppe 6 | 60.00 | [14-6] |
@@ -2024,7 +2024,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1518.0011 | Gruppe 6 | 62.00 | [14-6] |
 | 1518.0081 | Gruppe 6 | 56.00 | [14-6] |
 | 1518.0093 | Gruppe 6 | 61.00 | [14-6] |
-| **1702.3021** | **40.00** | **40.00** | **[14-1.7] [14-6]** |
+| 1702.3021 | 40.00 | 40.00 | [14-1.7] [14-6] |
 | 1702.3033 | Gruppe 7 | 40.00 | [14-6] |
 | 1702.4011 | Gruppe 7 | 40.00 | [14-6] |
 | 1702.6022 | Gruppe 7 | 34.00 | [14-6] |
@@ -2033,7 +2033,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1802.0010 | Gruppe 5 | 22.00 | [14-6] |
 | 1905.9021 | Gruppe 11 | 47.00 | [14-6] |
 | 2102.1091 | Gruppe 8 | 49.00 | [14-6] |
-| **2102.2011** | **49.00** | **49.00** | **[14-1.8] [14-6]** |
+| 2102.2011 | 49.00 | 49.00 | [14-1.8] [14-6] |
 | 2102.2021 | Gruppe 8 | 52.00 | [14-6] |
 | 2103.3011 | Gruppe 4 | 28.00 | [14-6] |
 | 2301.1011 | Gruppe 9 | 61.00 | [14-6] |
@@ -2044,12 +2044,12 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 2302.4030 | Gruppe 11 | 35.00 | [14-6] |
 | 2302.4091 | Gruppe 11 | 35.00 | [14-6] |
 | 2302.5010 | Gruppe 11 | 30.00 | [14-6] |
-| **2303.1011** | **59.00** | **59.00** | **[14-1.9] [14-6]** |
+| 2303.1011 | 59.00 | 59.00 | [14-1.9] [14-6] |
 | 2303.1012 | Gruppe 9 | 28.00 | [14-6] |
 | 2303.1018 | Gruppe 9 | 51.00 | [14-6] |
 | 2303.2010 | Gruppe 9 | 34.00 | [14-6] |
 | 2303.3010 | Gruppe 9 | 34.00 | [14-6] |
-| **2304.0010** | **45.00** | **45.00** | **[14-1.10]****[14-6]** |
+| 2304.0010 | 45.00 | 45.00 | [14-1.10] [14-6] |
 | 2305.0010 | Gruppe 10 | 47.00 | [14-6] |
 | 2306.1010 | Gruppe 10 | 34.00 | [14-6] |
 | 2306.2010 | Gruppe 10 | 31.00 | [14-6] |
@@ -2070,7 +2070,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 2309.9081 | [14-4] |  | [14-6] |
 | 2309.9082 | [14-4] |  | [14-6] |
 | 2309.9089 | [14-4] |  | [14-6] |
-| **3505.1010** | **41.00** | **41.00** | **[14-1.11] [14-6]** |
+| 3505.1010 | 41.00 | 41.00 | [14-1.11] [14-6] |
 | 3505.2010 | Gruppe 11 | 51.00 | [14-6] |
 | 3809.1010 | Gruppe 11 | 41.00 | [14-6] |
 | 3823.1110 | Gruppe 6 | 64.00 | [14-6] |
@@ -2162,7 +2162,7 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln 28–33 und die Festlegung der Zollansätze der betroffenen Tarifnummern in Artikel 4 beziehungsweise in Artikel 6 geregelt. Für die Tarifnummern aus dem 12. Kapitel des Zolltarifs bestehen keine spezifischen Vorschriften.
 
-**[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+**[1]****Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 [15-1] Der Zollansatz wird nach Artikel 6 festgelegt.
 
@@ -2271,7 +2271,7 @@ Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln
 
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB nach den Bestimmungen des LVG (SR *531*) erforderlich, wenn sie zu Speisezwecken dienen. Ausnahmen sind in der 3. Spalte vermerkt.
 
-[1] **Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+[1] **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz je 100 kg brutto<br>**[1]**(CHF) |  | Ergänzungen |
 |---|---|---|---|
@@ -2699,9 +2699,9 @@ Anhang 3
 | 06.3 | Wurstwaren, einschliesslich Coppa,<br>Blasen- und Lachsschinken | **<br>3148** |
 |  | Inbegriffen im präferenziellen Zollkontingent 301 von <br>3715 t netto gemäss Freihandelsverordnung 1 vom 18. Juni 2008 |  |
 | 06.4 | Übriges Fleisch vorwiegend auf der Basis <br>von Kraftfutter produziert: | **<br>48 681** |
-|  | von Geflügel, inklusive Geflügelkonserven und<br>Schlachtnebenprodukte von Geflügel | **<br>42 200<br>[2]** |
-|  | vom Schwein, inklusive Pâté und Fleischgranulat <br>zur Suppenherstellung sowie Schlachtschweine <br>aus den Freizonen | **<br><br>6481<br>[2]** |
-| **[1]**Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus <br>Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der <br>**Erzeugnisse der Freizonen in die Schweiz (SR*****0.631.256.934.953*****) werden nicht <br>****an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
+|  | von Geflügel, inklusive Geflügelkonserven und<br>Schlachtnebenprodukte von Geflügel | **<br>42 200****<br>[2]** |
+|  | vom Schwein, inklusive Pâté und Fleischgranulat <br>zur Suppenherstellung sowie Schlachtschweine <br>aus den Freizonen | **<br>****<br>6481****<br>[2]** |
+| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus****<br>****Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der****<br>****Erzeugnisse der Freizonen in die Schweiz (SR*****0.631.256.934.953*****) werden nicht****<br>****an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
 | **[2]****Richtmenge** |  |  |
 
 ## 4. Marktordnungen Milch und Milchprodukte sowie Kasein
@@ -2721,6 +2721,7 @@ Anhang 3
 | 07.4.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 15. Februar bis 31. Dezember 2022 | <br>1000 |
 | 07.4.2 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. April bis 31. Dezember 2022 | <br>2000 |
 | 07.4.3 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. Juli bis 31. Dezember 2022 | **1000** |
+| 07.4.4 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 22. August bis 31. Dezember 2022 | 1000 |
 | 07.5 | «Fontalkontingent» | **2624** |
 |  |  | [4] |
 | 07.6 | Übrige Milchprodukte | **[5]** |
@@ -2739,7 +2740,7 @@ Anhang 3
 |  |  | [2] |
 | 11 | Eiprodukte andere | 6866 |
 |  |  | [2] |
-| **[1]**Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus <br>Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der <br>**Erzeugnisse der Freizonen in die Schweiz (SR*****0.631.256.934.953*****) werden nicht <br>****an die zu verteilende Kontingentsmenge angerechnet.****[2]****Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
+| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus****<br>****Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der****<br>****Erzeugnisse der Freizonen in die Schweiz (SR*****0.631.256.934.953*****) werden nicht****<br>****an die zu verteilende Kontingentsmenge angerechnet.****[2]****Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
 
 ## 6. Marktordnung Schnittblumen
 
@@ -2754,18 +2755,18 @@ Anhang 3
 | Nummer des Zollkontingents | Erzeugnis | Umfang des Zollkontingents (Tonnen) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| **14** | **Kartoffeln und Kartoffelprodukte, in Kartoffeläquivalenten, davon:** | **23 750** |
-| **14.1** | **Saatkartoffeln** | **4000** |
-| **14.1.1** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 31. Dezember 2022** | **3000** |
-| **14.2** | **Veredelungskartoffeln** | **9250** |
-| **14.2.1** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 30. Juni 2022** | **25 000** |
-| **14.2.2** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 30. Juni 2022** | **20 000** |
-| **14.3** | **Speisekartoffeln** | **6500** |
-| **14.3.1** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 15. Juli 2022** | **20 000** |
-| **14.3.2** | **Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 15. Mai bis 31. Juli 2022** | **5000** |
-| **14.4** | **Kartoffelprodukte, davon:** | **4000** |
-| **14.4.1** | **Warenkategorie Halbfabrikate** | **1500** |
-| **14.4.2** | **Warenkategorie Fertigprodukte** | **2500** |
+| 14 | Kartoffeln und Kartoffelprodukte, in Kartoffeläquivalenten, davon: | **23 750** |
+| 14.1 | Saatkartoffeln | **4000** |
+| 14.1.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 31. Dezember 2022 | 3000 |
+| 14.2 | Veredelungskartoffeln | **9250** |
+| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 30. Juni 2022 | 25 000 |
+| 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 30. Juni 2022 | **20 000** |
+| 14.3 | Speisekartoffeln | **6500** |
+| 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 15. Juli 2022 | **20 000** |
+| 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 15. Mai bis 31. Juli 2022 | **5000** |
+| 14.4 | Kartoffelprodukte, davon: | **4000** |
+| 14.4.1 | Warenkategorie Halbfabrikate | **1500** |
+| 14.4.2 | Warenkategorie Fertigprodukte | **2500** |
 | **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
 
 ## 8. Marktordnung Frisches Gemüse
@@ -2775,7 +2776,7 @@ Anhang 3
 |  |  | **[1]** |
 | 15 | Gemüse | 166 076 |
 |  |  | **[2]** |
-| [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus <br>Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der <br>Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht <br>an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich.** |  |  |
+| [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus****<br>Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der****<br>Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht****<br>an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich.** |  |  |
 
 ## 9. Marktordnung Tiefkühlgemüse
 
@@ -2794,7 +2795,7 @@ Anhang 3
 |  |  | **[2]** |
 | 19 | Andere Früchte, frisch | 13 360 |
 |  |  | **[2]** [3] |
-| [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus <br>Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der <br>Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht <br>an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich**[tab]**[3] Ohne Produkte zur industriellen Weiterverarbeitung** |  |  |
+| [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus****<br>Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der****<br>Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht****<br>an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich**[tab]**[3] Ohne Produkte zur industriellen Weiterverarbeitung** |  |  |
 
 ## 11. Marktordnung Mostobst und Obstprodukte
 
@@ -2816,7 +2817,7 @@ Anhang 3
 | 27.2 | Vorübergehende Erhöhung des Zollkontingents für 2022 | 20 000 |
 | 28 | Grobgetreide zur menschlichen Ernährung | 70 000 |
 |  |  | **[2]** |
-| [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen<br>nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
+| [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen****<br>nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
 
 ## 13. Marktordnung Wein, Traubensaft und ‑most
 
