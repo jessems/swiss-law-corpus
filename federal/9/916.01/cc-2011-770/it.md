@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220801-it-xml-2.xml"
+version: "2022-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220822/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220822-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° agosto 2022)
+del 26 ottobre 2011 (Stato 22 agosto 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1627,7 +1627,7 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 0708.9010 | Gruppo 1 | 40.00 | [14-6] |
 | 0709.9991 | Gruppo 3 | 37.00 | [14-6] |
 | 0712.9070 | Gruppo 3 | 37.00 | [14-6] |
-| **0713.1011** | **39.00** | **39.00** | **[14-1.1] [14-6]** |
+| 0713.1011 | 39.00 | 39.00 | [14-1.1] [14-6] |
 | 0713.1012 | Gruppo 1 |  | PGI non necessario |
 | 0713.1091 | Gruppo 1 | 39.00 | [14-6] |
 | 0713.2011 | Gruppo 1 | 39.00 | [14-6] |
@@ -1696,11 +1696,11 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 1002.9031 | Gruppo 3 |  | [14-5] [14-6] |
 | 1002.9039 | Gruppo 3 | 37.00 | [14-6] |
 | 1002.9040 | Gruppo 3 |  | PGI non necessario |
-| **1003.1000** | **78.00** | **78.00** | **[14 1.2] Da semina, <br>PGI non necessario** |
+| 1003.1000 | 78.00 | 78.00 | [14 1.2] Da semina, <br>PGI non necessario |
 | 1003.9020 | Gruppo 3 |  | [14-6] |
 | 1003.9030 | Gruppo 3 |  | PGI non necessario |
 | 1003.9051 | Gruppo 3 |  | [14-5] [14-6] |
-| **1003.9059** | **36.00** | **36.00** | **[14-1.3] [14-6]** |
+| 1003.9059 | 36.00 | 36.00 | [14-1.3] [14-6] |
 | 1003.9060 | Gruppo 3 |  | PGI non necessario |
 | 1004.1000 | Gruppo 2 | 86.00 | Da semina, <br>PGI non necessario |
 | 1004.9031 | Gruppo 3 |  | [14-5] [14-6] |
@@ -1790,7 +1790,7 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 1108.1912 | Gruppo 11 | 41.00 | [14-6] |
 | 1108.1992 | Gruppo 11 | 41.00 | [14-6] |
 | 1108.2020 | Gruppo 11 | 36.00 | [14-6] |
-| **1201.9010** | **50.00** | **50.00** | **[14-1.4]****[14-6]** |
+| 1201.9010 | 50.00 | 50.00 | [14-1.4] [14-6] |
 | 1201.9021 | Gruppo 4 |  | [14-6] |
 | 1201.9023 | Gruppo 4 |  | [14-6] |
 | 1201.9024 | Gruppo 4 |  | [14-6] |
@@ -1933,11 +1933,11 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 1212.9920 | Gruppo 5 | 40.00 | [14-6] |
 | 1213.0091 | Gruppo 5 | 10.00 | PGI non necessario |
 | 1213.0099 | Gruppo 5 | 14.00 | [14-6] |
-| **1214.1010** | **32.00** | **32.00** | **[14-1.5]****[14-6]** |
+| 1214.1010 | 32.00 | 32.00 | [14-1.5] [14-6] |
 | 1214.9011 | Gruppo 5 | 25.00 | PGI non necessario |
 | 1214.9019 | Gruppo 5 | 33.00 | [14-6] |
 | 1404.9010 | Gruppo 5 | 35.00 | [14-6] |
-| **1501.1011** | **60.00** | **60.00** | **[14-1.6]****[14-6]** |
+| 1501.1011 | 60.00 | 60.00 | [14-1.6] [14-6] |
 | 1501.1019 | Gruppo 6 | 60.00 | [14-6] |
 | 1501.2011 | Gruppo 6 | 60.00 | [14-6] |
 | 1501.2019 | Gruppo 6 | 60.00 | [14-6] |
@@ -2007,7 +2007,7 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 1518.0011 | Gruppo 6 | 62.00 | [14-6] |
 | 1518.0081 | Gruppo 6 | 56.00 | [14-6] |
 | 1518.0093 | Gruppo 6 | 61.00 | [14-6] |
-| **1702.3021** | **40.00** | **40.00** | **[14-1.7] [14-6]** |
+| 1702.3021 | 40.00 | 40.00 | [14-1.7] [14-6] |
 | 1702.3033 | Gruppo 7 | 40.00 | [14-6] |
 | 1702.4011 | Gruppo 7 | 40.00 | [14-6] |
 | 1702.6022 | Gruppo 7 | 34.00 | [14-6] |
@@ -2016,7 +2016,7 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 1802.0010 | Gruppo 5 | 22.00 | [14-6] |
 | 1905.9021 | Gruppo 11 | 47.00 | [14-6] |
 | 2102.1091 | Gruppo 8 | 49.00 | [14-6] |
-| **2102.2011** | **49.00** | **49.00** | **[14-1.8] [14-6]** |
+| 2102.2011 | 49.00 | 49.00 | [14-1.8] [14-6] |
 | 2102.2021 | Gruppo 8 | 52.00 | [14-6] |
 | 2103.3011 | Gruppo 4 | 28.00 | [14-6] |
 | 2301.1011 | Gruppo 9 | 61.00 | [14-6] |
@@ -2027,12 +2027,12 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 2302.4030 | Gruppo 11 | 35.00 | [14-6] |
 | 2302.4091 | Gruppo 11 | 35.00 | [14-6] |
 | 2302.5010 | Gruppo 11 | 30.00 | [14-6] |
-| **2303.1011** | **59.00** | **59.00** | **[14-1.9] [14-6]** |
+| 2303.1011 | 59.00 | 59.00 | [14-1.9] [14-6] |
 | 2303.1012 | Gruppo 9 | 28.00 | [14-6] |
 | 2303.1018 | Gruppo 9 | 51.00 | [14-6] |
 | 2303.2010 | Gruppo 9 | 34.00 | [14-6] |
 | 2303.3010 | Gruppo 9 | 34.00 | [14-6] |
-| **2304.0010** | **45.00** | **45.00** | **[14-1.10]****[14-6]** |
+| 2304.0010 | 45.00 | 45.00 | [14-1.10] [14-6] |
 | 2305.0010 | Gruppo 10 | 47.00 | [14-6] |
 | 2306.1010 | Gruppo 10 | 34.00 | [14-6] |
 | 2306.2010 | Gruppo 10 | 31.00 | [14-6] |
@@ -2053,7 +2053,7 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 2309.9081 | [14-4] |  | [14-6] |
 | 2309.9082 | [14-4] |  | [14-6] |
 | 2309.9089 | [14-4] |  | [14-6] |
-| **3505.1010** | **41.00** | **41.00** | **[14-1.11] [14-6]** |
+| 3505.1010 | 41.00 | 41.00 | [14-1.11] [14-6] |
 | 3505.2010 | Gruppo 11 | 51.00 | [14-6] |
 | 3809.1010 | Gruppo 11 | 41.00 | [14-6] |
 | 3823.1110 | Gruppo 6 | 64.00 | [14-6] |
@@ -2145,7 +2145,7 @@ Le importazioni nel traffico turistico sono disciplinate dall’articolo 47.
 
 Prescrizioni specifiche: la ripartizione dei contingenti doganali è disciplinata agli articoli 28 a 33 e il calcolo delle aliquote di dazio delle voci di tariffa in questione è disciplinato all’articolo 4 o 6. Per le voci di tariffa del capitolo 12 della tariffa doganale non vi sono prescrizioni specifiche.
 
-**[1] Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
+**[1]****Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
 [15-1] L’aliquota di dazio è stabilita secondo l’articolo 6.
 
@@ -2683,7 +2683,7 @@ Allegato 3
 | 06.4 | Altra carne prodotta prevalentemente sulla base di foraggio concentrato: | **<br>48 681** |
 |  | di pollame, comprese le conserve di pollame <br>e le frattaglie di pollame | **<br>42 200** |
 |  |  | **[2]** |
-|  | di maiale, compresi pâté e granulato di carne per la fabbricazione di minestre nonché suini da macello provenienti dalle zone franche | **<br><br>6481** |
+|  | di maiale, compresi pâté e granulato di carne per la fabbricazione di minestre nonché suini da macello provenienti dalle zone franche | **<br>****<br>6481** |
 |  |  | **[2]** |
 | **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
 | **[2]****Quantità indicativa.** |  |  |
@@ -2705,6 +2705,7 @@ Allegato 3
 | 07.4.1 | Aumento temporaneo del contingente <br>doganale parziale per il 2022: <br>dal 15 febbraio fino al 31 dicembre 2022 | <br>1000 |
 | 07.4.2 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 1° aprile fino al 31 dicembre 2022 | <br>2000 |
 | 07.4.3 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 1° luglio fino al 31 dicembre 2022 | <br>1000 |
+| 07.4.4 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 22 agosto fino al 31 dicembre 2022 | <br>1000 |
 | 07.5 | «Contingente Fontal» | **2624** |
 | 07.6 | Altri latticini | **[5]** |
 | 08 | Caseina | 697<br>**[5]** |
@@ -2742,18 +2743,18 @@ Allegato 3
 | Contingente<br>doganale n. | Prodotto | Volume del contingente doganale (tonnellate) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| **14** | **Patate e prodotti a base di patate, in equivalenti di patate, di cui:** | **23 750** |
-| **14.1** | **Patate da semina** | **4000** |
-| **14.1.1** | **Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 1° gennaio al 31 dicembre 2022** | **3000** |
-| **14.2** | **Patate destinate alla valorizzazione** | **9250** |
-| **14.2.1** | **Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° gennaio al 30 giugno 2022** | **25 000** |
-| **14.2.2** | **Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 1° marzo al 30 giugno 2022** | **20 000** |
-| **14.3** | **Patate da tavola** | **6500** |
-| **14.3.1** | **Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° marzo al 15 luglio 2022** | **20 000** |
-| **14.3.2** | **Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 15 maggio al 31 luglio 2022** | **5000** |
-| **14.4** | **Prodotti a base di patate, di cui:** | **4000** |
-| **14.4.1** | **Categoria di merce prodotti semilavorati** | **1500** |
-| **14.4.2** | **Categoria di merce prodotti finiti** | **2500** |
+| 14 | Patate e prodotti a base di patate, in equivalenti di patate, di cui: | **23 750** |
+| 14.1 | Patate da semina | **4000** |
+| 14.1.1 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 1° gennaio al 31 dicembre 2022 | 3000 |
+| 14.2 | Patate destinate alla valorizzazione | **9250** |
+| 14.2.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° gennaio al 30 giugno 2022 | **25 000** |
+| 14.2.2 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 1° marzo al 30 giugno 2022 | **20 000** |
+| 14.3 | Patate da tavola | **6500** |
+| 14.3.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° marzo al 15 luglio 2022 | **20 000** |
+| 14.3.2 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 15 maggio al 31 luglio 2022 | 5000 |
+| 14.4 | Prodotti a base di patate, di cui: | **4000** |
+| 14.4.1 | Categoria di merce prodotti semilavorati | **1500** |
+| 14.4.2 | Categoria di merce prodotti finiti | **2500** |
 | **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non sono computate sul contingente da ripartire.** |  |  |
 
 ## 8. Disciplinamento del mercato: ortaggi o legumi freschi
