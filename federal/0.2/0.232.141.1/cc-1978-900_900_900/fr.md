@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Traité de coopération du 19 juin 1970 en matière de brevets (PCT)"
 short: "PCT"
 lang: "fr"
-version: "2019-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20190628/fr/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20190628-fr-xml-1.xml"
+version: "2022-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20220823/fr/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20220823-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 14 septembre 1977
 
 Entré en vigueur pour la Suisse le 24 janvier 1978
 
-(Etat le 28 juin 2019)
+(État le 23 août 2022)
 
 Les États contractants,
 
@@ -894,7 +894,7 @@ Fait à Washington le dix‑neuf juin mil neuf cent soixante‑dix.
 
 (Suivent les signatures)
 
-Champ d’application le 28 juin 2019
+Champ d’application le 23 août 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -921,9 +921,10 @@ Champ d’application le 28 juin 2019
 | Brunéi | 24 avril | 2012 A | 24 juillet | 2012 |
 | Bulgarie | 21 février | 1984 A | 21 mai | 1984 |
 | Burkina Faso | 21 décembre | 1988 A | 21 mars | 1989 |
-| Cambodge | 8 septembre | 2016 A | 8 décembre | 2016 |
+| Cambodge* | 8 septembre | 2016 A | 8 décembre | 2016 |
 | Cameroun | 15 mars | 1973 A | 24 janvier | 1978 |
 | Canada | 2 octobre | 1989 | 2 janvier | 1990 |
+| Cap-Vert | 6 avril | 2022 A | 6 juillet | 2022 |
 | Chili* | 2 mars | 2009 A | 2 juin | 2009 |
 | Chine <sup>a</sup> | 1<sup>er</sup>octobre | 1993 A | 1<sup>er</sup>janvier | 1994 |
 | [tab]Hong Kong | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
@@ -966,10 +967,12 @@ Champ d’application le 28 juin 2019
 | Inde* | 7 septembre | 1998 A | 7 décembre | 1998 |
 | Indonésie* | 5 juin | 1997 A | 5 septembre | 1997 |
 | Iran* | 4 juillet | 2013 | 4 octobre | 2013 |
+| Iraq | 31 janvier | 2022 A | 30 avril | 2022 |
 | Irlande | 1<sup>er</sup> mai | 1992 | 1<sup>er</sup> août | 1992 |
 | Islande | 23 décembre | 1994 A | 23 mars | 1995 |
 | Israël | 1<sup>er</sup> mars | 1996 | 1<sup>er</sup> juin | 1996 |
 | Italie | 28 décembre | 1984 | 28 mars | 1985 |
+| Jamaïque | 10 novembre | 2021 A | 10 février | 2022 |
 | Japon | 1<sup>er</sup> juillet | 1978 | 1<sup>er</sup> octobre | 1978 |
 | Jordanie | 9 mars | 2017 A | 9 juin | 2017 |
 | Kazakhstan* | 16 février | 1993 S | 25 décembre | 1991 |
@@ -1024,13 +1027,16 @@ Champ d’application le 28 juin 2019
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 23 avril | 1979 | 23 juillet | 1979 |
 | Royaume-Uni* | 24 octobre | 1977 | 24 janvier | 1978 |
-| [tab] Ile de Man | 27 juillet | 1983 | 29 octobre | 1983 |
+| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey | 23 décembre | 2020 | 23 mars | 2021 |
+| [tab] Île de Man | 27 juillet | 1983 | 29 octobre | 1983 |
 | Russie* | 29 décembre | 1977 | 29 mars | 1978 |
 | Rwanda | 31 mai | 2011 A | 31 août | 2011 |
-| Sainte-Lucie* | 30 mai | 1996 A | 30 août | 1996 |
 | Saint-Kitts-et-Nevis | 27 juillet | 2005 A | 27 octobre | 2005 |
 | Saint-Marin | 14 septembre | 2004 A | 14 décembre | 2004 |
 | Saint-Vincent-et-les Grenadines | 6 mai | 2002 A | 6 août | 2002 |
+| Sainte-Lucie* | 30 mai | 1996 A | 30 août | 1996 |
+| Samoa* | 2 octobre | 2019 A | 2 janvier | 2020 |
 | Sao Tomé-et-Principe | 3 avril | 2008 A | 3 juillet | 2008 |
 | Sénégal | 8 mars | 1972 | 24 janvier | 1978 |
 | Serbie | 1<sup>er</sup> novembre | 1996 | 1<sup>er</sup> février | 1997 |
@@ -1057,7 +1063,7 @@ Champ d’application le 28 juin 2019
 | Vietnam | 10 décembre | 1992 A | 10 mars | 1993 |
 | Zambie | 15 août | 2001 A | 15 novembre | 2001 |
 | Zimbabwe | 11 mars | 1997 A | 11 juin | 1997 |
-| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Le traité ne s’applique pas à Macao. |  |  |  |  |
+| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle(OMPI): www.wipo.int/treaties/fr/registration/pct/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le traité ne s’applique pas à Macao. |  |  |  |  |
 
 [^1]: Art. 1 ch. 2 de l’AF du 29 nov. 1976 (RO 1977 1709)
 [^2]: RS 0.232.01/.04
