@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT)"
 short: "PCT"
 lang: "de"
-version: "2019-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20190628/de/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20190628-de-xml-1.xml"
+version: "2022-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20220823/de/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20220823-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 AS **1978** 900; BBl **1976** II 1
 
-Amtlicher deutscher Text*[^1]*
+Amtlicher deutscher Text[^1]
 
 Vertrag <br>über die internationale Zusammenarbeit <br>auf dem Gebiet des Patentwesens
 
@@ -22,7 +22,7 @@ Vertrag <br>über die internationale Zusammenarbeit <br>auf dem Gebiet des Paten
 
 Abgeschlossen in Washington am 19. Juni 1970 <br>Von der Bundesversammlung genehmigt am 29. November 1976[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1977 <br>In Kraft getreten für die Schweiz am 24. Januar 1978
 
-(Stand am 28. Juni 2019)
+(Stand am 23. August 2022)
 
 Die Vertragsstaaten,
 
@@ -895,7 +895,7 @@ Geschehen in Washington am neunzehnten Juni tausendneunhundertsiebzig.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. Juni 2019
+Geltungsbereich am 23. August 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -949,16 +949,19 @@ Geltungsbereich am 28. Juni 2019
 | Honduras | 20. März | 2006 B | 20. Juni | 2006 |
 | Indien* | 7. September | 1998 B | 7. Dezember | 1998 |
 | Indonesien* | 5. Juni | 1997 B | 5. September | 1997 |
+| Irak | 31. Januar | 2022 B | 30. April | 2022 |
 | Iran* | 4. Juli | 2013 | 4. Oktober | 2013 |
 | Irland | 1. Mai | 1992 | 1. August | 1992 |
 | Island | 23. Dezember | 1994 B | 23. März | 1995 |
 | Israel | 1. März | 1996 | 1. Juni | 1996 |
 | Italien | 28. Dezember | 1984 | 28. März | 1985 |
+| Jamaika | 10. November | 2021 B | 10. Februar | 2022 |
 | Japan | 1. Juli | 1978 | 1. Oktober | 1978 |
 | Jordanien | 9. März | 2017 B | 9. Juni | 2017 |
 | Kambodscha* | 8. September | 2016 B | 8. Dezember | 2016 |
 | Kamerun | 15. März | 1973 B | 24. Januar | 1978 |
 | Kanada | 2. Oktober | 1989 | 2. Januar | 1990 |
+| Kap Verde | 6. April | 2022 B | 6. Juli | 2022 |
 | Kasachstan* | 16. Februar | 1993 N | 25. Dezember | 1991 |
 | Katar* | 3. Mai | 2011 B | 3. August | 2011 |
 | Kenia | 8. März | 1994 B | 8. Juni | 1994 |
@@ -1016,6 +1019,7 @@ Geltungsbereich am 28. Juni 2019
 | Rumänien* | 23. April | 1979 | 23. Juli | 1979 |
 | Russland* | 29. Dezember | 1977 | 29. März | 1978 |
 | Sambia | 15. August | 2001 B | 15. November | 2001 |
+| Samoa* | 2. Oktober | 2019 B | 2. Januar | 2020 |
 | San Marino | 14. September | 2004 B | 14. Dezember | 2004 |
 | São Tomé und Príncipe | 3. April | 2008 B | 3. Juli | 2008 |
 | Saudi-Arabien | 3. Mai | 2013 B | 3. August | 2013 |
@@ -1054,11 +1058,13 @@ Geltungsbereich am 28. Juni 2019
 | Vereinigte Arabische Emirate | 10. Dezember | 1998 B | 10. März | 1999 |
 | Vereinigte Staaten* | 26. November | 1975 | 24. Januar | 1978 |
 | Vereinigtes Königreich* | 24. Oktober | 1977 | 24. Februar | 1978 |
+| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Guernsey | 23. Dezember | 2020 | 23. März | 2021 |
 | Insel Man | 27. Juli | 1983 | 29. Oktober | 1983 |
 | Vietnam | 10. Dezember | 1992 B | 10. März | 1993 |
 | Zentralafrikanische Republik | 15. September | 1971 B | 24. Januar | 1978 |
 | Zypern | 1. Januar | 1998 B | 1. April | 1998 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup>Dieser Vertrag gilt nicht für Macau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertrag gilt nicht für Macau. |  |  |  |  |
 
 [^1]: Amtliche deutsche Übersetzung nach Art. 67 Abs. 1 Bst. b des Vertrages. Der nachstehende Wortlaut des Vertrages weicht in verschiedenen Punkten geringfügig ab von der mit der Botschaft veröffentlichten Fassung (BBl 1976 I 137–275), die noch nicht amtlich bereinigt war. Wie die parlamentarische Redaktionskommission festgestellt hat, sind die Unterschiede rein redaktioneller Natur.
 [^2]: Art. 1 Ziff. 2 des BB vom 29. Nov. 1976 (AS 1977 1709)
