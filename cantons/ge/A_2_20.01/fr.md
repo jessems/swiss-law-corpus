@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2022-07-06"
-source: "https://www.lexfind.ch/tolv/219583/fr"
+version: "2022-08-24"
+source: "https://www.lexfind.ch/tolv/220655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 juillet 2022
+Dernières modifications au 24 août 2022
 
 Règlement sur les commissions
 officielles
@@ -96,12 +96,12 @@ r) la commission de taxation des agents d'affaires;
 s) la commission de taxation des agents intermédiaires;
 t) la commission de surveillance des agents en fonds de commerce;
 u) la commission consultative en matière de planification hospitalière; (58)
-v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;(58)
+v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée; (58)
 w) la commission de coordination du réseau de soins;(58)
 x) la commission consultative en matière d'addictions;(58)
 y) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(58)
-z) la commission consultative chargée d’évaluer les formations des psychologues; (58)
+z) la commission consultative chargée d’évaluer les formations des psychologues;(58)
 aa) la commission de surveillance des professions de la santé et des droits des patients; (58)
 bb) la commission chargée de statuer sur les demandes de levée du secret professionnel; (58)
 cc) la commission de surveillance en matière d’assistance au suicide;(58)
@@ -133,7 +133,7 @@ m) la commission des monuments, de la nature et des sites;
 n) la commission cantonale de nomenclature;
 o) la commission de gestion globale des déchets;
 p) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
-q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog;(61)
+q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog; (61)
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
@@ -155,7 +155,8 @@ Art. 6(44) Département des infrastructures
 Dépendent du département des infrastructures :
 a) le conseil des déplacements;
 b) le conseil du transport privé professionnel de marchandises;
-c) la commission consultative instituée par le règlement sur la passation des marchés publics.
+c) la commission consultative instituée par le règlement sur la passation des marchés publics;
+d) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (63)
 Art. 7(49) Département de l’économie et de l’emploi(58)
 Dépendent du département de l’économie et de l’emploi :(58)
 a) le conseil stratégique de la promotion économique;
@@ -197,13 +198,13 @@ Procédure en général
 2 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les
 informations requises par la loi. Un curriculum vitae doit permettre à l’autorité d’apprécier les compétences du
 candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
-3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
-défaut, la candidature est radiée.
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
+3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
 
+défaut, la candidature est radiée.
+4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
 issues des milieux professionnels ou associatifs, l’entité concernée propose son ou ses représentants au sein
 de la commission.
 5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes,
@@ -262,12 +263,11 @@ suivante.
 fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des
 pièces nécessaires.
-Art. 18A(52) Recours à la vidéoconférence
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+Art. 18A(52) Recours à la vidéoconférence
 1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
-
 consentent ou que de justes motifs le commandent, notamment en cas d’urgence ou d’épidémie.
 2 Le président apprécie l’existence de justes motifs.
 Art. 19
@@ -350,7 +350,7 @@ sont rémunérés à raison de 200 francs par heure.(25)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
 12 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée. (45)
+commission au secrétariat général du département auquel la commission est rattachée.(45)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -360,7 +360,7 @@ base d’un décompte détaillé dûment établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect
 du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (48).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12(48).
 Art. 26
 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont
@@ -675,11 +675,14 @@ Source SILGENEVE PUBLIC, 8
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 61. n.t. : 5/q
 62. n.t. : 3/b
+63. n. : 6/d
 
 15.12.2021
 29.06.2022
+17.08.2022
 
 22.12.2021
 06.07.2022
+24.08.2022
 
 Source SILGENEVE PUBLIC, 9
