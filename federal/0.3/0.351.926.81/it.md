@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Accordo del 26 ottobre 2004 di cooperazione fra la Confederazione Svizzera, da un lato, e la Comunità europea e i suoi Stati membri dall'altro, per lottare contro la frode e ogni altra attività illecita che leda i loro interessi finanziari (con Atto finale)"
 lang: "it"
-version: "2018-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20180710/it/xml/fedlex-data-admin-ch-eli-cc-2009-211-20180710-it-xml-1.xml"
+version: "2022-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20220825/it/xml/fedlex-data-admin-ch-eli-cc-2009-211-20220825-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Testo originale
 
 Accordo<br>di cooperazione fra la Confederazione Svizzera, da un lato,<br>e la Comunità europea e i suoi Stati membri dall’altro,<br>per lottare contro la frode e ogni altra attività illecita<br>che leda i loro interessi finanziari
 
-Concluso il 26 ottobre 2004
+Concluso il 26 ottobre 2004<br>Approvato dall’Assemblea federale il 17 dicembre 2004[^1]<br>Applicato provvisoriamente dall’8 aprile 2009[^2]
 
-Approvato dall’Assemblea federale il 17 dicembre 2004[^1]
-
-Applicato provvisoriamente dall’8 aprile 2009[^2]
-
-(Stato 10 luglio 2018)
+(Stato 25 agosto 2022)
 
 La Confederazione Svizzera,
 
@@ -670,7 +666,7 @@ La Commissione europea comunicherà, entro il momento della firma dell’accordo
 | Finlandia | 15.01.2009 | 15.04.2009 |
 | Francia | 12.04.2007 | 08.04.2009 |
 | Germania | 29.09.2008 | 09.04.2009 |
-| Grecia |  |  |
+| Grecia | 23.06.2011 |  |
 | Irlanda |  |  |
 | Italia | 20.04.2010 |  |
 | Lettonia | 09.06.2005 |  |
@@ -694,4 +690,4 @@ La Commissione europea comunicherà, entro il momento della firma dell’accordo
 [^3]: RS 0.632.401.02
 [^4]: RS 0.351.1
 [^5]: RS 0.311.53
-[^6]: RU 2018 2815
+[^6]: RU 2018 2815. Correzione del 25 ago. 2022 (RU 2022 465).
