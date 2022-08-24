@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.400"
 title: "Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt"
 lang: "de"
-version: "2017-01-15"
-source: "https://www.lexfind.ch/tolv/185994/de"
+version: "2022-08-25"
+source: "https://www.lexfind.ch/tolv/240239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2978"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Abt. Gleichstellung und -kommission: Verordnung
 
 Verordnung betreffend die Abteilung Gleichstellung von Frauen und
 Männern und die Gleichstellungskommission Basel-Stadt
-Vom 25. September 2012 (Stand 15. Januar 2017)
+Vom 25. September 2012 (Stand 25. August 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf §§ 22 und 23 des Einführungsgesetzes zum Bundesgesetz über die Gleichstellung von
 Frau und Mann (EG GlG) vom 26. Juni 1996 1),
@@ -24,7 +24,7 @@ beschliesst:
 I. Ingress und Organisation
 § 1
 Zur Verwirklichung der Gleichstellung von Frauen und Männern im Sinne von Art. 8 Abs. 3 der
-Bundesverfassung und § 9 der Kantonsverfassung wird eine Fachstelle für Gleichstellungsfragen ge schaffen.
+Bundesverfassung und § 9 der Kantonsverfassung wird eine Fachstelle für Gleichstellungsfragen geschaffen.
 2
 Sie ist eine Abteilung des Präsidialdepartements (Abteilung Gleichstellung von Frauen und Männern). Im Rahmen der regierungsrätlichen Weisungsbefugnis arbeitet sie fachlich selbständig.
 3
@@ -39,21 +39,29 @@ von Frauen und Männern in allen Lebensbereichen ein.
 2
 Sie hat namentlich folgende Aufgaben:
 a)
-Sie entwickelt Massnahmen und Projekte zur Förderung der tatsächlichen Gleichstellung von
-Frauen und Männern im Kanton Basel-Stadt und erarbeitet Vorschläge zuhanden des Regierungsrates und beantragt ihm entsprechende Erlasse.
-b) Sie überprüft kantonale Erlasse und Massnahmen auf ihre Vereinbarkeit mit Art. 8 Abs. 3 der
-Bundesverfassung und § 9 der Kantonsverfassung. Zu diesem Zwecke wird sie von den Departementen über alle Sachgeschäfte, Gesetzes- und Verordnungsvorlagen, die gleichstellungsrelevant und in Ausarbeitung sind, informiert.
+Sie entwickelt Massnahmen und Projekte zur Förderung der tatsächlichen Gleichstellung
+von Frauen und Männern im Kanton Basel-Stadt und erarbeitet Vorschläge zuhanden des
+Regierungsrates und beantragt ihm entsprechende Erlasse.
+b)
+Sie überprüft kantonale Erlasse und Massnahmen auf ihre Vereinbarkeit mit Art. 8 Abs. 3
+der Bundesverfassung und § 9 der Kantonsverfassung. Zu diesem Zwecke wird sie von
+den Departementen über alle Sachgeschäfte, Gesetzes- und Verordnungsvorlagen, die
+gleichstellungsrelevant und in Ausarbeitung sind, informiert.
 c)
-Sie fördert den Miteinbezug der Gleichstellungsperspektive in alle Politikbereiche der Verwaltung und unterstützt die zuständigen Stellen bei der Vorbereitung und Umsetzung von
-gleichstellungsrelevanten Massnahmen, Projekten und Erlassen.
-d) Sie berät Private und Institutionen ausserhalb der Verwaltung in gleichstellungsrelevanten
-Fragen, vermittelt und stellt insbesondere im Kontakt mit privaten Arbeitgebenden ihre Sachkompetenz zur Erarbeitung zweckdienlicher Gleichstellungsmassnahmen zur Verfügung.
+Sie fördert den Miteinbezug der Gleichstellungsperspektive in alle Politikbereiche der
+Verwaltung und unterstützt die zuständigen Stellen bei der Vorbereitung und Umsetzung
+von gleichstellungsrelevanten Massnahmen, Projekten und Erlassen.
+d)
+Sie berät Private und Institutionen ausserhalb der Verwaltung in gleichstellungsrelevanten
+Fragen, vermittelt und stellt insbesondere im Kontakt mit privaten Arbeitgebenden ihre
+Sachkompetenz zur Erarbeitung zweckdienlicher Gleichstellungsmassnahmen zur Verfügung.
 e)
 Sie leistet die ihr sachdienlich erscheinende Öffentlichkeitsarbeit.
 f)
-Stellt sie im öffentlichen oder privaten Bereich die Gleichstellung hindernde Praktiken fest,
-so vermittelt sie und versucht auf geeignetem Wege Abhilfe zu schaffen.
-g) Im Gerichts- und Verwaltungsverfahren steht sie zur Erstellung von Expertisen zur Verfügung.
+Stellt sie im öffentlichen oder privaten Bereich die Gleichstellung hindernde Praktiken
+fest, so vermittelt sie und versucht auf geeignetem Wege Abhilfe zu schaffen.
+g)
+Im Gerichts- und Verwaltungsverfahren steht sie zur Erstellung von Expertisen zur Verfügung.
 1
 
 1)
@@ -65,6 +73,15 @@ SG 140.100.
 Abt. Gleichstellung und -kommission: Verordnung
 
 153.400
+
+§ 2a *
+Die Abteilung Gleichstellung von Frauen und Männern ist zuständig für die Kontrolle der Einhaltung
+der Lohngleichheit von Frauen und Männern bei Beschaffungen der Departemente und bei Staatsbeiträgen gemäss dem Staatsbeitragsgesetz (StBG) vom 11. Dezember 2013. Sie kann Dritte mit der
+Durchführung von Kontrollen beauftragen.
+2
+Sie kann Anforderungen für den Nachweis zur Einhaltung der Lohngleichheit von Frauen und Männern bei der Vergabe von Staatsbeiträgen definieren, insbesondere das zu verwendende Instrument.
+Die Anforderungen sind vom Regierungsrat zu genehmigen.
+1
 
 III. Arbeitsmittel und Finanzen
 § 3
@@ -100,7 +117,7 @@ Zum Voranbringen der tatsächlichen Chancengleichheit von Frauen und Männern in
 
 Aufgaben
 
-Die Gleichstellungskommission steht der Abteilung Gleichstellung von Frauen und Männern bei deren Aufgabenerfüllung mit ihrem Fachwissen unterstützend zur Seite. 2)
+Die Gleichstellungskommission steht der Abteilung Gleichstellung von Frauen und Männern bei deren Aufgabenerfüllung mit ihrem Fachwissen unterstützend zur Seite. *
 2
 Sie greift gleichstellungsrelevante Anliegen auf.
 3
@@ -108,46 +125,32 @@ Sie fördert private Aktivitäten im Bereich der Chancengleichheit von Frauen un
 4
 Sie leistet Öffentlichkeitsarbeit zur Sensibilisierung in Gleichstellungsfragen.
 5
-Die Gleichstellungskommission kann Publikationen erstellen, Informationsveranstaltungen durchführen und Expertisen in Auftrag geben. 3)
+Die Gleichstellungskommission kann Publikationen erstellen, Informationsveranstaltungen durchführen und Expertisen in Auftrag geben. *
 1
 
 § 7
 
 Organisation
 
-Die Gleichstellungskommission konstituiert sich mit Ausnahme des Präsidiums und des Vize-Präsidiums selbst. 4)
+Die Gleichstellungskommission konstituiert sich mit Ausnahme des Präsidiums und des Vize-Präsidiums selbst. *
 1
-
-§ 8
-
-Zusammensetzung und Wahl 5)
-
-Der Regierungsrat wählt die 9 Mitglieder sowie das Präsidium und das Vize-Präsidium der Gleich stellungskommission für eine Amtsdauer von vier Jahren. Bei der Zusammensetzung wird darauf geachtet, dass sich die Mitglieder hinsichtlich beruflicher Fachausrichtung ergänzen und über Sachkompetenz in Gleichstellungsfragen verfügen. 6)
-2
-Vor einer neuen Amtsperiode können die Sitze der Gleichstellungskommission öffentlich ausge schrieben werden. Das zuständige Departement unterbreitet dem Regierungsrat Wahlvorschläge. 7)
-1
-
-2)
-3)
-4)
-5)
-6)
-7)
-
-Fassung vom 10. Januar 2017, wirksam seit 15. Januar 2017 (KB 14.01.2017)
-Fassung vom 10. Januar 2017, wirksam seit 15. Januar 2017 (KB 14.01.2017)
-Fassung vom 10. Januar 2017, wirksam seit 15. Januar 2017 (KB 14.01.2017)
-Fassung vom 10. Januar 2017, wirksam seit 15. Januar 2017 (KB 14.01.2017)
-Fassung vom 10. Januar 2017, wirksam seit 15. Januar 2017 (KB 14.01.2017)
-Fassung vom 10. Januar 2017, wirksam seit 15. Januar 2017 (KB 14.01.2017)
 
 2
 
 Abt. Gleichstellung und -kommission: Verordnung
 
-§ 9
+§ 8
 
 153.400
+
+Zusammensetzung und Wahl *
+
+Der Regierungsrat wählt die 9 Mitglieder sowie das Präsidium und das Vize-Präsidium der Gleich stellungskommission für eine Amtsdauer von vier Jahren. Bei der Zusammensetzung wird darauf geachtet, dass sich die Mitglieder hinsichtlich beruflicher Fachausrichtung ergänzen und über Sachkompetenz in Gleichstellungsfragen verfügen. *
+2
+Vor einer neuen Amtsperiode können die Sitze der Gleichstellungskommission öffentlich ausgeschrieben werden. Das zuständige Departement unterbreitet dem Regierungsrat Wahlvorschläge. *
+1
+
+§ 9
 
 Administrative Angliederung
 
@@ -162,7 +165,7 @@ Gleichstellung von Frauen und Männern erledigt.
 Zusammenarbeit mit der Abteilung Gleichstellung von Frauen und Männern
 
 Die Gleichstellungskommission koordiniert sich bei der Erfüllung ihrer Aufgaben mit der Abteilung
-Gleichstellung von Frauen und Männern. 8)
+Gleichstellung von Frauen und Männern. *
 2
 Die Leitung der Abteilung Gleichstellung von Frauen und Männern nimmt mit beratender Stimme an
 den Sitzungen der Gleichstellungskommission teil.
@@ -172,8 +175,218 @@ Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. Oktober 2012 wirksam. Auf den gleichen Zeit punkt wird die Verordnung betreffend das Gleichstellungsbüro und den Frauenrat Basel-Stadt vom 11.
 Juni 1991 aufgehoben.
 
-8)
-
-Fassung vom 10. Januar 2017, wirksam seit 15. Januar 2017 (KB 14.01.2017)
-
 3
+
+153.400
+
+Abt. Gleichstellung und -kommission: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+25.09.2012
+
+01.10.2012
+
+Erlass
+
+Erstfassung
+
+KB 29.09.2012
+
+10.01.2017
+
+15.01.2017
+
+§ 6 Abs. 1
+
+geändert
+
+KB 14.01.2017
+
+10.01.2017
+
+15.01.2017
+
+§ 6 Abs. 5
+
+geändert
+
+KB 14.01.2017
+
+10.01.2017
+
+15.01.2017
+
+§ 7 Abs. 1
+
+geändert
+
+KB 14.01.2017
+
+10.01.2017
+
+15.01.2017
+
+§8
+
+Titel geändert
+
+KB 14.01.2017
+
+10.01.2017
+
+15.01.2017
+
+§ 8 Abs. 1
+
+geändert
+
+KB 14.01.2017
+
+10.01.2017
+
+15.01.2017
+
+§ 8 Abs. 2
+
+geändert
+
+KB 14.01.2017
+
+10.01.2017
+
+15.01.2017
+
+§ 10 Abs. 1
+
+geändert
+
+KB 14.01.2017
+
+16.08.2022
+
+25.08.2022
+
+§ 2a
+
+eingefügt
+
+KB 20.08.2022
+
+4
+
+153.400
+
+Abt. Gleichstellung und -kommission: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+25.09.2012
+
+01.10.2012
+
+Erstfassung
+
+KB 29.09.2012
+
+§ 2a
+
+16.08.2022
+
+25.08.2022
+
+eingefügt
+
+KB 20.08.2022
+
+§ 6 Abs. 1
+
+10.01.2017
+
+15.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 6 Abs. 5
+
+10.01.2017
+
+15.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 7 Abs. 1
+
+10.01.2017
+
+15.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§8
+
+10.01.2017
+
+15.01.2017
+
+Titel geändert
+
+KB 14.01.2017
+
+§ 8 Abs. 1
+
+10.01.2017
+
+15.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 8 Abs. 2
+
+10.01.2017
+
+15.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 10 Abs. 1
+
+10.01.2017
+
+15.01.2017
+
+geändert
+
+KB 14.01.2017
+
+5
