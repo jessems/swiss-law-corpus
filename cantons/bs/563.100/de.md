@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.100"
 title: "Gesetz über das Gastgewerbe"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.100/versions/4746/show_as_json"
+version: "2022-08-25"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.100/versions/5613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gastgewerbe
 
 (Gastgewerbegesetz)
 
-Vom 15. September 2004 (Stand 1. Januar 2020)
+Vom 15. September 2004 (Stand 25. August 2022)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -276,7 +276,7 @@ beschliesst:
 
 ###### § 35 Gästekontrolle
 
-<sup>1</sup> Die Beherbergungsbetriebe sind verpflichtet, für ihre Gäste einen Meldeschein vollständig und wahrheitsgetreu auszufüllen oder von diesen ausfüllen zu lassen. Die Meldescheine sind täglich der Polizei zur Verfügung zu halten.
+<sup>1</sup> Die Beherbergungsbetriebe sind verpflichtet, die Meldedaten ihrer Gäste vollständig und wahrheitsgetreu täglich im dafür vorgesehenen Meldesystem zu erfassen. \*
 
 ###### § 36 Allgemeine Öffnungszeiten
 
@@ -410,6 +410,7 @@ KB 18.09.2004
 | 18.09.2019 | 01.01.2020 | § 21 Abs. 2 | aufgehoben | KB 21.09.2019 |
 | 18.09.2019 | 01.01.2020 | § 28 Abs. 2, lit. a) | geändert | KB 21.09.2019 |
 | 18.09.2019 | 01.01.2020 | § 29 Abs. 2 | geändert | KB 21.09.2019 |
+| 23.06.2022 | 25.08.2022 | § 35 Abs. 1 | geändert | KB 25.06.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -456,6 +457,7 @@ KB 18.09.2004
 | § 29 Abs. 2 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
 | § 30 Abs. 1 | 07.12.2016 | 24.08.2017 | geändert | KB 10.12.2016 |
 | § 34 | 28.09.2008 | 01.04.2010 | totalrevidiert | - |
+| § 35 Abs. 1 | 23.06.2022 | 25.08.2022 | geändert | KB 25.06.2022 |
 
 [^1]: SG 253.100.
 [^2]: Angenommen in der Volksabstimmung vom 27. 2. 2005.
