@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Abkommen vom 26. Oktober 2004 über die Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits zur Bekämpfung von Betrug und sonstigen rechtswidrigen Handlungen, die ihre finanziellen Interessen beeinträchtigen (mit Schlussakte)"
 lang: "de"
-version: "2018-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20180710/de/xml/fedlex-data-admin-ch-eli-cc-2009-211-20180710-de-xml-1.xml"
+version: "2022-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20220825/de/xml/fedlex-data-admin-ch-eli-cc-2009-211-20220825-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen<br>über die Zusammenarbeit zwischen der Schweizerischen <br>Eidgenosse
 
 Abgeschlossen am 26. Oktober 2004 <br>Von der Bundesversammlung genehmigt am 17. Dezember 2004[^1] <br>Provisorisch angewendet ab 8. April 2009[^2]
 
-(Stand am 10. Juli 2018)
+(Stand am 25. August 2022)
 
 Die Schweizerische Eidgenossenschaft
 
@@ -618,7 +618,7 @@ Die Europäische Kommission wird spätestens zum Zeitpunkt der Unterzeichnung de
 | Estland | 03.03.2005 | 06.01.2011 |
 | Finnland | 15.01.2009 | 15.04.2009 |
 | Frankreich | 12.04.2007 | 08.04.2009 |
-| Griechenland |  |  |
+| Griechenland | 23.06.2011 |  |
 | Irland |  |  |
 | Italien | 20.04.2010 |  |
 | Kroatien | 08.08.2017 | 06.11.2017 |
@@ -653,4 +653,4 @@ Die Europäische Kommission wird spätestens zum Zeitpunkt der Unterzeichnung de
 [^10]: Schweizerischer Sprachgebrauch: «Geldwäscherei».
 [^11]: Schweizerischer Sprachgebrauch: «Geldwäscherei».
 [^12]: Schweizerischer Sprachgebrauch: «Einvernahme».
-[^13]: AS 2018 2815
+[^13]: AS 2018 2815. Berichtigung vom 25. Aug. 2022 (AS 2022 465).
