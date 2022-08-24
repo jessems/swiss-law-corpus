@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.400"
 title: "Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt"
 lang: "de"
-version: "2017-01-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.400/versions/4001/show_as_json"
+version: "2022-08-25"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.400/versions/5605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2978"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt
 
-Vom 25. September 2012 (Stand 15. Januar 2017)
+Vom 25. September 2012 (Stand 25. August 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -46,6 +46,12 @@ beschliesst:
 - e) Sie leistet die ihr sachdienlich erscheinende Öffentlichkeitsarbeit.
 - f) Stellt sie im öffentlichen oder privaten Bereich die Gleichstellung hindernde Praktiken fest, so vermittelt sie und versucht auf geeignetem Wege Abhilfe zu schaffen.
 - g) Im Gerichts- und Verwaltungsverfahren steht sie zur Erstellung von Expertisen zur Verfügung.
+
+###### § 2a \*
+
+<sup>1</sup> Die Abteilung Gleichstellung von Frauen und Männern ist zuständig für die Kontrolle der Einhaltung der Lohngleichheit von Frauen und Männern bei Beschaffungen der Departemente und bei Staatsbeiträgen gemäss dem Staatsbeitragsgesetz (StBG) vom 11. Dezember 2013. Sie kann Dritte mit der Durchführung von Kontrollen beauftragen.
+
+<sup>2</sup> Sie kann Anforderungen für den Nachweis zur Einhaltung der Lohngleichheit von Frauen und Männern bei der Vergabe von Staatsbeiträgen definieren, insbesondere das zu verwendende Instrument. Die Anforderungen sind vom Regierungsrat zu genehmigen.
 
 # III. Arbeitsmittel und Finanzen
 
@@ -121,12 +127,14 @@ KB 29.09.2012
 | 10.01.2017 | 15.01.2017 | § 8 Abs. 1 | geändert | KB 14.01.2017 |
 | 10.01.2017 | 15.01.2017 | § 8 Abs. 2 | geändert | KB 14.01.2017 |
 | 10.01.2017 | 15.01.2017 | § 10 Abs. 1 | geändert | KB 14.01.2017 |
+| 16.08.2022 | 25.08.2022 | § 2a | eingefügt | KB 20.08.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.09.2012 | 01.10.2012 | Erstfassung | KB 29.09.2012 |
+| § 2a | 16.08.2022 | 25.08.2022 | eingefügt | KB 20.08.2022 |
 | § 6 Abs. 1 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
 | § 6 Abs. 5 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
 | § 7 Abs. 1 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
