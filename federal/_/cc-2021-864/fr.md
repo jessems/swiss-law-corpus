@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/864"
 title: "Ordonnance du 3 décembre 2021 sur l’encouragement des activités extrascolaires des enfants et des jeunes (Ordonnance sur l’encouragement de l’enfance et de la jeunesse, OEEJ)"
 short: "OEEJ"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-864-20220101-fr-xml-2.xml"
+version: "2022-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20220826/fr/xml/fedlex-data-admin-ch-eli-cc-2021-864-20220826-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’encouragement des activités extrascolaires <br>des enfant
 
 (Ordonnance sur l’encouragement de l’enfance et de la jeunesse, OEEJ)
 
-du 3 décembre 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 3 décembre 2021 (État le 26 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -654,7 +654,7 @@ Description des mesures et instruments de communication: nombre, nature et types
 
 Points: 0 – 3
 
-Pondération: 7
+Pondération: 5
 
 Description des possibilités de participation ouvertes aux enfants et aux jeunes au sein de l’organisme (participation aux décisions des organes de l’association, à l’élaboration d’offres, etc.). Présentation des programmes, stratégies et activités en la matière.
 
@@ -753,7 +753,7 @@ Définition: Nombre total de moniteurs présents lors d’activités et dans des
 
 | 0 à | 19 | moniteurs | 0 point |
 |---|---|---|---|
-| 20 à | 69 | moniteurs | 1 point |
+| 20 à | 49 | moniteurs | 1 point |
 | 50 à | 149 | moniteurs | 2 points |
 | plus de | 149 | moniteurs | 3 points |
 
@@ -889,7 +889,7 @@ Pondération: 1
 
 Définition: Activité de l’organisme dans les régions linguistiques
 
-*Une organisation active uniquement au Tessin ou dans les Grisons n’obtient aucun point.*
+*Une organisation active uniquement au Tessin ou dans les Grisons* *n’obtient aucun point.*
 
 | À l’échelle d’une région linguistique <br>(art. 1, let. a, OEEJ) | 0 point |
 |---|---|
