@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/864"
 title: "Verordnung vom 3. Dezember 2021 über die Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen (Kinder- und Jugendförderungsverordnung, KJFV)"
 short: "KJFV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-864-20220101-de-xml-2.xml"
+version: "2022-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20220826/de/xml/fedlex-data-admin-ch-eli-cc-2021-864-20220826-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Förderung der ausserschulischen Arbeit <br>mit Kindern
 
 (Kinder- und Jugendförderungsverordnung, KJFV)
 
-vom 3. Dezember 2021 (Stand am 1. Januar 2022)
+vom 3. Dezember 2021 (Stand am 26. August 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -753,7 +753,7 @@ Gewichtung: 1
 
 | 0 – | 19 | Betreuer/innen | 0 Punkte |
 |---|---|---|---|
-| 10 – | 49 | Betreuer/innen | 1 Punkt |
+| 20 – | 49 | Betreuer/innen | 1 Punkt |
 | 50 – | 149 | Betreuer/innen | 2 Punkte |
 | mehr als | 149 | Betreuer/innen | 3 Punkte |
 
