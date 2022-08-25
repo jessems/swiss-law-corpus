@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/763"
 title: "Ordonnance du 6 novembre 2019 sur les établissements financiers (OEFin)"
 short: "OEFin"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-763-20210801-fr-xml-1.xml"
+version: "2022-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20220826/fr/xml/fedlex-data-admin-ch-eli-cc-2019-763-20220826-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les établissements financiers
 
 (OEFin)
 
-du 6 novembre 2019 (Etat le 1<sup>er</sup> août 2021)
+du 6 novembre 2019 (Etat le 26 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1064,7 +1064,7 @@ Est considéré comme un établissement financier étranger toute entreprise org
 - b. fait figurer dans la raison sociale, dans la description de son but social ou dans des documents professionnels les termes mentionnés à l’art. 13, al. 2, LEFin ou un terme ayant la même signification, ou qui
 - c. exerce en qualité d’établissement financier au sens de l’art. 2, al. 1, LEFin.
 
-<sup>2</sup> Si la direction effective de l’établissement financier étranger se situe en Suisse ou si ce dernier exerce son activité exclusivement ou de manière prépondérante en Suisse ou depuis la Suisse, l'établissement financier doit être organisé selon le droit suisse et il est soumis aux dispositions légales applicables aux établissements financiers étrangers.
+<sup>2</sup> Si la direction effective de l’établissement financier étranger se situe en Suisse ou si ce dernier exerce son activité exclusivement ou de manière prépondérante en Suisse ou depuis la Suisse, l’établissement financier doit être organisé selon le droit suisse et il est soumis aux dispositions légales applicables aux établissements financiers suisses.[^35]
 
 ###### Art. 77 Obligation d’obtenir une autorisation et conditions d’autorisation (art. 52, al. 1, et 53 LEFin)
 
@@ -1083,7 +1083,7 @@ L’établissement financier étranger doit:
 
 La succursale doit:
 
-- a. respecter les dispositions de la LSFin[^35] si elle fournit les services financiers visés à l’art. 3, let. c, LSFin;
+- a. respecter les dispositions de la LSFin[^36] si elle fournit les services financiers visés à l’art. 3, let. c, LSFin;
 - b. remplir les conditions fixées à l’art. 20 LEFin dans les cas d’établissements financiers étrangers qui gèrent des valeurs patrimoniales ou exercent une activité de trustee (art. 52, al. 1, let. a, LEFin);
 - c.
   être soumise à une surveillance:
@@ -1148,18 +1148,18 @@ La société d’audit remet son rapport:
 
 L’établissement financier étranger qui souhaite dissoudre une succursale en demande préalablement l’autorisation à la FINMA.
 
-## Section 6[^36] Représentations (art. 58, al. 1 et 2, et 59 LEFin)
+## Section 6[^37] Représentations (art. 58, al. 1 et 2, et 59 LEFin)
 
 ###### Art. 82
 
 <sup>1</sup>
 
-La représentation d’un établissement financier étranger qui fournit des services financiers visés à l’art. 3, let. c, LSFin[^37] doit:
+La représentation d’un établissement financier étranger qui fournit des services financiers visés à l’art. 3, let. c, LSFin[^38] doit:
 
 - a. respecter les dispositions de la LSFin;
 - b. inscrire ses conseillers à la clientèle dans le registre des conseillers prévu à l’art. 28 LSFin lorsque les services qu’ils fournissent en Suisse ne sont pas exclusivement destinés à des clients professionnels ou à des clients institutionnels au sens de l’art. 4 LSFin.
 
-<sup>2</sup> L’interdiction visée à l’art. 58, al. 2, LEFin[^38] d’établir une représentation en Suisse pour une direction de fonds étrangère s’applique exclusivement aux activités de représentation afférentes à la direction et à l’administration de fonds de placement.
+<sup>2</sup> L’interdiction visée à l’art. 58, al. 2, LEFin[^39] d’établir une représentation en Suisse pour une direction de fonds étrangère s’applique exclusivement aux activités de représentation afférentes à la direction et à l’administration de fonds de placement.
 
 # Chapitre 3 Surveillance
 
@@ -1178,13 +1178,13 @@ La représentation d’un établissement financier étranger qui fournit des ser
 L’organisme de surveillance contrôle de manière continue si les assujettis, en particulier:
 
 - a. satisfont aux exigences de la LEFin;
-- b. respectent les obligations inscrites dans la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^39];
-- c. respectent les obligations inscrites dans la LSFin[^40] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
-- d respectent les obligations inscrites dans la LPCC[^41] s’ils exercent des activités soumises à la LPCC.
+- b. respectent les obligations inscrites dans la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^40];
+- c. respectent les obligations inscrites dans la LSFin[^41] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
+- d respectent les obligations inscrites dans la LPCC[^42] s’ils exercent des activités soumises à la LPCC.
 
 <sup>2</sup> La FINMA fixe des prescriptions en matière d’audit et de surveillance à l’intention des organismes de surveillance. Elle leur prescrit en particulier un système d’évaluation des risques ainsi que des exigences minimales relatives au modèle de surveillance. Elle consulte au préalable les organismes de surveillance.
 
-<sup>3</sup> Les travaux d’audit et leurs résultats doivent être consignés dans les rapports d’audit. Ces rapports doivent être rédigés dans une langue officielle. Les exceptions liées aux sociétés d’audit au sens de l’art. 43*k* LFINMA[^42] requièrent l’accord de l’organisme de surveillance.
+<sup>3</sup> Les travaux d’audit et leurs résultats doivent être consignés dans les rapports d’audit. Ces rapports doivent être rédigés dans une langue officielle. Les exceptions liées aux sociétés d’audit au sens de l’art. 43*k* LFINMA[^43] requièrent l’accord de l’organisme de surveillance.
 
 <sup>4</sup> S’il surveille un établissement financier dont l’activité requiert une autorisation d’un niveau plus élevé dès lors qu’elle dépasse les seuils, l’organisme de surveillance contrôle le respect de ce seuil et, en cas de dépassement, en informe la FINMA et l’établissement financier.
 
@@ -1198,7 +1198,7 @@ La FINMA et les organismes de surveillance coordonnent leurs activités de surve
 
 S’il n’effectue pas lui-même les audits des assujettis, l’organisme de surveillance doit s’assurer:
 
-- a. que la société d’audit à laquelle il a recours est mandatée correctement et agréée conformément à l’art. 43*k* LFINMA[^43];
+- a. que la société d’audit à laquelle il a recours est mandatée correctement et agréée conformément à l’art. 43*k* LFINMA[^44];
 - b. que la société d’audit à laquelle il a recours respecte les prescriptions de la FINMA;
 - c. que les domaines d’audit ainsi que l’étendue des audits de l’évaluation des risques sont conformes à son propre modèle de surveillance, et
 - d. que la société d’audit à laquelle il a recours l’informe immédiatement de toute irrégularité.
@@ -1222,9 +1222,9 @@ S’il n’effectue pas lui-même les audits des assujettis, l’organisme de su
 La société d’audit contrôle si les assujettis, en particulier:
 
 - a. satisfont aux exigences de la LEFin;
-- b. respectent les obligations inscrites dans la LBA[^44];
-- c. respectent les obligations inscrites dans la LSFin[^45] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
-- d. respectent les obligations inscrites dans la LPCC[^46] s’ils exercent des activités soumises à la LPCC.
+- b. respectent les obligations inscrites dans la LBA[^45];
+- c. respectent les obligations inscrites dans la LSFin[^46] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
+- d. respectent les obligations inscrites dans la LPCC[^47] s’ils exercent des activités soumises à la LPCC.
 
 <sup>2</sup> Les assujettis pour lesquels la société d’audit dépose une analyse des risques annuelle sont exemptés de l’obligation d’établir un rapport sur la conformité de leurs activités selon l’art. 63, al. 3, LEFin.
 
@@ -1236,7 +1236,7 @@ Les sociétés d’audit des assujettis qui coopèrent en vertu des art. 14, 27 
 
 ###### Art. 90
 
-L’art. 24 LB[^47] s’applique par analogie aux directions de fonds et aux maisons de titres.
+L’art. 24 LB[^48] s’applique par analogie aux directions de fonds et aux maisons de titres.
 
 # Chapitre 4 Dispositions finales
 
@@ -1248,7 +1248,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>1</sup>
 
-Les gestionnaires de fortune et les trustees qui, jusqu’à l’entrée en vigueur de la LEFin, étaient directement soumis à la surveillance de la FINMA en tant qu’intermédiaires financiers au sens de la LBA[^48] ne sont plus tenus de s’affilier à un organisme d’autorégulation au sens de l’art. 24 LBA si, dans l’année suivant l’entrée en vigueur de la LEFin, ils:
+Les gestionnaires de fortune et les trustees qui, jusqu’à l’entrée en vigueur de la LEFin, étaient directement soumis à la surveillance de la FINMA en tant qu’intermédiaires financiers au sens de la LBA[^49] ne sont plus tenus de s’affilier à un organisme d’autorégulation au sens de l’art. 24 LBA si, dans l’année suivant l’entrée en vigueur de la LEFin, ils:
 
 - a. reçoivent l’approbation d’un organisme de surveillance qu’ils peuvent lui être assujettis conformément à l’art. 7, al. 2, LEFin, et qu’ils
 - b. déposent une demande d’autorisation auprès de la FINMA.
@@ -1264,7 +1264,7 @@ Ils présentent un rapport sur la conformité de leurs activités avec les presc
 
 <sup>1</sup> L’art. 5, al. 2, LEFin ne s’applique pas aux établissements financiers déjà inscrits au registre du commerce au moment de l’entrée en vigueur de la LEFin.
 
-<sup>2</sup> Les établissements financiers qui fournissent des services financiers au sens de la LSFin[^49] sont tenus de s’affilier à l’organe de médiation compétent pour eux dans les six mois à compter du moment où le Département fédéral des finances a reconnu ou institué cet organe conformément à l’art. 84 LSFin. Le délai est respecté avec le dépôt de la demande.
+<sup>2</sup> Les établissements financiers qui fournissent des services financiers au sens de la LSFin[^50] sont tenus de s’affilier à l’organe de médiation compétent pour eux dans les six mois à compter du moment où le Département fédéral des finances a reconnu ou institué cet organe conformément à l’art. 84 LSFin. Le délai est respecté avec le dépôt de la demande.
 
 <sup>3</sup> Les établissements financiers ayant leur siège à l’étranger et qui, du fait qu’ils ont une succursale ou une représentation en Suisse, disposent déjà d’une autorisation ne doivent pas demander de nouvelle autorisation. Ils doivent satisfaire aux exigences légales dans le délai d’un an à compter de leur entrée en vigueur.
 
@@ -1272,7 +1272,7 @@ Ils présentent un rapport sur la conformité de leurs activités avec les presc
 
 <sup>5</sup> L’art. 77, al. 3, ne s’applique pas aux succursales déjà inscrites au registre du commerce au moment de l’entrée en vigueur de la LEFin.
 
-<sup>6</sup> Les dispenses que la FINMA a accordées aux gestionnaires de placements collectifs sur la base de l’art. 18, al. 3, LPCC[^50] dans sa version du 28 septembre 2012[^51] sont toujours valables dans le cadre de l’art. 7 de la présente ordonnance.
+<sup>6</sup> Les dispenses que la FINMA a accordées aux gestionnaires de placements collectifs sur la base de l’art. 18, al. 3, LPCC[^51] dans sa version du 28 septembre 2012[^52] sont toujours valables dans le cadre de l’art. 7 de la présente ordonnance.
 
 ###### Art. 94 Entrée en vigueur
 
@@ -1286,13 +1286,13 @@ Annexe 1
 
 I
 
-L’ordonnance du 2 décembre 1996 sur les bourses[^52] est abrogée.
+L’ordonnance du 2 décembre 1996 sur les bourses[^53] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^53]
+...[^54]
 
 [^1]: RS 954.1
 [^2]: RS 210
@@ -1328,22 +1328,23 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^32]: RS 952.02
 [^33]: Nouvelle expression selon le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^34]: RS 958.1
-[^35]: RS 950.1
-[^36]: Nouvelle teneur selon le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
-[^37]: RS 950.1
-[^38]: RS 954.1
-[^39]: RS 955.0
-[^40]: RS 950.1
-[^41]: RS 951.31
-[^42]: RS 956.1
+[^35]: Erratum du 26 août 2022 (RO 2022 470).
+[^36]: RS 950.1
+[^37]: Nouvelle teneur selon le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^38]: RS 950.1
+[^39]: RS 954.1
+[^40]: RS 955.0
+[^41]: RS 950.1
+[^42]: RS 951.31
 [^43]: RS 956.1
-[^44]: RS 955.0
-[^45]: RS 950.1
-[^46]: RS 951.31
-[^47]: RS 952.0
-[^48]: RS 955.0
-[^49]: RS 950.1
-[^50]: SR 951.31
-[^51]: RO 2013 585
-[^52]: [RO 1997 85 2044 art. 2, 2004 2781, 2005 4849 ch. III, 2006 4307 annexe 7 ch. 2, 2008 5363 annexe ch. 9, 2012 5441 annexe 6 ch. 3, 2013 1111, 2014 1269 annexe 2 ch. 6 2321 annexe 4 ch. 2 4295 annexe ch. 4, 2015 5413 annexe 1 ch. 12, 2017 3715 ch. III]
-[^53]: Les mod. peuvent être consultées au RO 2019 4633.
+[^44]: RS 956.1
+[^45]: RS 955.0
+[^46]: RS 950.1
+[^47]: RS 951.31
+[^48]: RS 952.0
+[^49]: RS 955.0
+[^50]: RS 950.1
+[^51]: SR 951.31
+[^52]: RO 2013 585
+[^53]: [RO 1997 85 2044 art. 2, 2004 2781, 2005 4849 ch. III, 2006 4307 annexe 7 ch. 2, 2008 5363 annexe ch. 9, 2012 5441 annexe 6 ch. 3, 2013 1111, 2014 1269 annexe 2 ch. 6 2321 annexe 4 ch. 2 4295 annexe ch. 4, 2015 5413 annexe 1 ch. 12, 2017 3715 ch. III]
+[^54]: Les mod. peuvent être consultées au RO 2019 4633.

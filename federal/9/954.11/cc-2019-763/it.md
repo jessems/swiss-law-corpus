@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/763"
 title: "Ordinanza del 6 novembre 2019 sugli istituti finanziari (OIsFi)"
 short: "OIsFi"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2019-763-20210801-it-xml-1.xml"
+version: "2022-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20220826/it/xml/fedlex-data-admin-ch-eli-cc-2019-763-20220826-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli istituti finanziari
 
 (OIsFi)
 
-del 6 novembre 2019 (Stato 1° agosto 2021) (Stato 1° agosto 2021)
+del 6 novembre 2019 (Stato 26 agosto 2022) (Stato 26 agosto 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1063,7 +1063,7 @@ Sono considerate istituti finanziari esteri tutte le imprese organizzate secondo
 - b. nella ragione sociale, nella descrizione dello scopo sociale o in documenti aziendali utilizzano espressioni di cui all’articolo 13 capoverso 2 LIsFi o un’espressione di significato analogo; o
 - c. operano quali istituti finanziari ai sensi dell’articolo 2 capoverso 1 LIsFi.
 
-<sup>2</sup> Se la sua direzione effettiva si trova in Svizzera o se i suoi affari si svolgono essenzialmente o prevalentemente in Svizzera o a partire dalla Svizzera, l’istituto finanziario deve essere organizzato secondo il diritto svizzero e sottostà alle disposizioni relative agli istituti finanziari svizzeri.
+<sup>2</sup> Se la sua direzione effettiva si trova in Svizzera o se i suoi affari si svolgono essenzialmente o prevalentemente in Svizzera o a partire dalla Svizzera, l’istituto finanziario deve essere organizzato secondo il diritto svizzero e sottostà alle disposizioni relative agli istituti finanziari svizzeri.[^35]
 
 ###### Art. 77 Obbligo e condizioni di autorizzazione (art. 52 cpv. 1 e 53 LIsFi)
 
@@ -1082,7 +1082,7 @@ L’istituto finanziario estero deve:
 
 La succursale deve:
 
-- a. osservare le disposizioni della LSerFi[^35], se fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi;
+- a. osservare le disposizioni della LSerFi[^36], se fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi;
 - b. adempiere le condizioni secondo l’articolo 20 LIsFi nel caso degli istituti finanziari esteri che gestiscono valori mobiliari o svolgono l’attività di trustee (art. 52 cpv. 1 lett. a LIsFi);
 - c.
   essere sottoposta a una vigilanza:
@@ -1147,18 +1147,18 @@ La società di audit trasmette il suo rapporto:
 
 Prima di procedere alla scioglimento di una succursale, l’istituto finanziario estero richiede l’approvazione della FINMA.
 
-# Sezione 6:[^36] Rappresentanze (art. 58 cpv. 1 e 2 nonché 59 LIsFi)
+# Sezione 6:[^37] Rappresentanze (art. 58 cpv. 1 e 2 nonché 59 LIsFi)
 
 ###### Art. 82
 
 <sup>1</sup>
 
-La rappresentanza di un istituto finanziario estero che fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi[^37] deve:
+La rappresentanza di un istituto finanziario estero che fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi[^38] deve:
 
 - a. osservare le disposizioni della LSerFi;
 - b. provvedere all’iscrizione dei suoi consulenti alla clientela in un registro dei consulenti ai sensi dell’articolo 28 LSerFi se questi non forniscono i propri servizi in Svizzera esclusivamente a clienti professionali o istituzionali secondo l’articolo 4 LSerFi.
 
-<sup>2</sup> Il divieto di costituire una rappresentanza di una direzione dei fondi estera conformemente all’articolo 58 capoverso 2 LIsFi[^38] è applicabile esclusivamente in caso di attività di rappresentanza riferite alla direzione e all’amministrazione di fondi d’investimento.
+<sup>2</sup> Il divieto di costituire una rappresentanza di una direzione dei fondi estera conformemente all’articolo 58 capoverso 2 LIsFi[^39] è applicabile esclusivamente in caso di attività di rappresentanza riferite alla direzione e all’amministrazione di fondi d’investimento.
 
 # Capitolo 3: Vigilanza
 
@@ -1177,13 +1177,13 @@ La rappresentanza di un istituto finanziario estero che fornisce servizi finanzi
 L’organismo di vigilanza verifica in modo continuato se gli assoggettati alla sua vigilanza, in particolare:
 
 - a. adempiono i requisiti definiti nella LIsFi;
-- b. adempiono gli obblighi secondo la legge del 10 ottobre 1997[^39] sul riciclaggio di denaro (LRD);
-- c. adempiono gli obblighi secondo la LSerFi[^40], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
-- d. adempiono gli obblighi secondo la LICol[^41], se svolgono attività ad essa sottoposte.
+- b. adempiono gli obblighi secondo la legge del 10 ottobre 1997[^40] sul riciclaggio di denaro (LRD);
+- c. adempiono gli obblighi secondo la LSerFi[^41], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
+- d. adempiono gli obblighi secondo la LICol[^42], se svolgono attività ad essa sottoposte.
 
 <sup>2</sup> La FINMA emana per gli organismi di vigilanza prescrizioni concernenti la verifica e la vigilanza. In particolare prescrive agli organismi di vigilanza un sistema di valutazione dei rischi e requisiti minimi per il piano di vigilanza. Essa li consulta previamente.
 
-<sup>3</sup> Le attività di verifica e i relativi risultati devono essere esposti in rapporti di audit. I rapporti di audit devono essere redatti in una lingua ufficiale. Eventuali eccezioni previste da società di audit secondo l’articolo 43*k* LFINMA[^42] necessitano dell’approvazione dell’organismo di vigilanza.
+<sup>3</sup> Le attività di verifica e i relativi risultati devono essere esposti in rapporti di audit. I rapporti di audit devono essere redatti in una lingua ufficiale. Eventuali eccezioni previste da società di audit secondo l’articolo 43*k* LFINMA[^43] necessitano dell’approvazione dell’organismo di vigilanza.
 
 <sup>4</sup> Se vigila su un istituto finanziario la cui attività necessita di un’autorizzazione più ampia in caso di superamento dei valori soglia, l’organismo di vigilanza controlla che questi valori vengano rispettati ed eventualmente notifica il loro superamento alla FINMA e all’istituto finanziario.
 
@@ -1197,7 +1197,7 @@ Nel caso dei gestori patrimoniali e dei trustee la FINMA e gli organismi di vigi
 
 Se non effettua direttamente la verifica degli assoggettati, l’organismo di vigilanza si assicura che:
 
-- a. la società di audit a cui ricorre sia incaricata correttamente e abilitata secondo l’articolo 43*k* LFINMA[^43];
+- a. la società di audit a cui ricorre sia incaricata correttamente e abilitata secondo l’articolo 43*k* LFINMA[^44];
 - b. la società di audit a cui ricorre attui le prescrizioni della FINMA;
 - c. l’ambito e il grado di approfondimento della verifica corrispondano alla valutazione dei rischi contenuta nel suo piano di vigilanza; e
 - d. la società di audit a cui ricorre lo informi immediatamente riguardo a irregolarità.
@@ -1221,9 +1221,9 @@ Se non effettua direttamente la verifica degli assoggettati, l’organismo di vi
 La società di audit verifica se gli assoggettati alla vigilanza, in particolare:
 
 - a. adempiono i requisiti definiti nella LIsFi;
-- b. adempiono gli obblighi secondo la LRD[^44];
-- c. adempiono gli obblighi secondo la LSerFi[^45], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
-- d. adempiono gli obblighi secondo la LICol[^46], se svolgono attività ad essa sottoposte.
+- b. adempiono gli obblighi secondo la LRD[^45];
+- c. adempiono gli obblighi secondo la LSerFi[^46], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
+- d. adempiono gli obblighi secondo la LICol[^47], se svolgono attività ad essa sottoposte.
 
 <sup>2</sup> Gli assoggettati alla vigilanza per i quali la società di audit presenta annualmente un’analisi dei rischi sono esonerati dall’obbligo di presentare un rapporto sulla conformità della loro attività secondo l’articolo 63 capoverso 3 LIsFi.
 
@@ -1237,7 +1237,7 @@ Le società di audit di assoggettati alla vigilanza che cooperano ai sensi degli
 
 ###### Art. 90
 
-L’articolo 24 LBCR[^47] si applica per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
+L’articolo 24 LBCR[^48] si applica per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
 
 # Capitolo 4: Disposizioni finali
 
@@ -1249,7 +1249,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>1</sup>
 
-I gestori patrimoniali e i trustee che fino all’entrata in vigore della LIsFi sono stati assoggettati alla vigilanza della FINMA in qualità di intermediari finanziari direttamente sottoposti secondo la LRD[^48] non devono più affiliarsi a un organismo di autodisciplina conformemente all’articolo 24 LRD se entro un anno dall’entrata in vigore della LIsFi:
+I gestori patrimoniali e i trustee che fino all’entrata in vigore della LIsFi sono stati assoggettati alla vigilanza della FINMA in qualità di intermediari finanziari direttamente sottoposti secondo la LRD[^49] non devono più affiliarsi a un organismo di autodisciplina conformemente all’articolo 24 LRD se entro un anno dall’entrata in vigore della LIsFi:
 
 - a. ottengono da un organismo di vigilanza la conferma dell’assoggettamento secondo l’articolo 7 capoverso 2 LIsFi; e
 - b. presentano una richiesta di autorizzazione alla FINMA.
@@ -1265,7 +1265,7 @@ Presentano un rapporto sulla conformità della loro attività alle disposizioni 
 
 <sup>1</sup> L’articolo 5 capoverso 2 LIsFi non si applica agli istituti finanziari che, al momento dell’entrata in vigore della LIsFi, sono già iscritti nel registro di commercio.
 
-<sup>2</sup> Gli istituti finanziari che forniscono servizi finanziari secondo la LSerFi[^49] devono affiliarsi a un organo di mediazione al più tardi sei mesi dopo che il Dipartimento federale delle finanze ha riconosciuto o istituito per essi un organo di mediazione secondo l’articolo 84 LSerFi. Il termine è osservato con la presentazione della richiesta.
+<sup>2</sup> Gli istituti finanziari che forniscono servizi finanziari secondo la LSerFi[^50] devono affiliarsi a un organo di mediazione al più tardi sei mesi dopo che il Dipartimento federale delle finanze ha riconosciuto o istituito per essi un organo di mediazione secondo l’articolo 84 LSerFi. Il termine è osservato con la presentazione della richiesta.
 
 <sup>3</sup> Gli istituti finanziari con sede all’estero, che a causa di una succursale o di una rappresentanza in Svizzera dispongono già di un’autorizzazione, non devono presentare una nuova richiesta di autorizzazione. Devono adempiere i requisiti legali entro un anno dall’entrata in vigore.
 
@@ -1273,7 +1273,7 @@ Presentano un rapporto sulla conformità della loro attività alle disposizioni 
 
 <sup>5</sup> L’articolo 77 capoverso 3 non si applica alle succursali che, al momento dell’entrata in vigore della LIsFi, sono già iscritte nel registro di commercio.
 
-<sup>6</sup> Le esenzioni che la FINMA ha concesso in virtù dell’articolo 18 capoverso 3 LICol[^50] nella versione del 28 settembre 2012[^51] ai gestori patrimoniali di investimenti collettivi di capitale continuano a essere applicate nell’ambito dell’articolo 7 della presente ordinanza.
+<sup>6</sup> Le esenzioni che la FINMA ha concesso in virtù dell’articolo 18 capoverso 3 LICol[^51] nella versione del 28 settembre 2012[^52] ai gestori patrimoniali di investimenti collettivi di capitale continuano a essere applicate nell’ambito dell’articolo 7 della presente ordinanza.
 
 ###### Art. 94 Entrata in vigore
 
@@ -1287,13 +1287,13 @@ Allegato 1
 
 I
 
-L’ordinanza del 2 dicembre 1996[^52] sulle borse è abrogata.
+L’ordinanza del 2 dicembre 1996[^53] sulle borse è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^53]
+...[^54]
 
 [^1]: RS 954.1
 [^2]: RS 210
@@ -1329,22 +1329,23 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^32]: RS 952.02
 [^33]: Nuova espr. giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^34]: RS 958.1
-[^35]: RS 950.1
-[^36]: Nuovo testo giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^37]: RS 950.1
-[^38]: RS 954.1
-[^39]: RS 955.0
-[^40]: RS 950.1
-[^41]: RS 951.31
-[^42]: RS 956.1
+[^35]: La correzione del 26 ago. 2022 concerne soltanto il testo francese (RU 2022 470).
+[^36]: RS 950.1
+[^37]: Nuovo testo giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^38]: RS 950.1
+[^39]: RS 954.1
+[^40]: RS 955.0
+[^41]: RS 950.1
+[^42]: RS 951.31
 [^43]: RS 956.1
-[^44]: RS 955.0
-[^45]: RS 950.1
-[^46]: RS 951.31
-[^47]: RS 952.0
-[^48]: RS 955.0
-[^49]: RS 950.1
-[^50]: RS 951.31
-[^51]: RU 2013 585
-[^52]: [RU 1997 85 2044 art. 2, 2004 2781, 2005 4849 n. III, 2006 4307 all. 7 n. 2, 2008 5363 all. n. 9, 2012 5441 all. 6 n. 3, 2013 1111, 2014 1269 all. 2 n. 6 2321 all. 4 n. 2 4295 all. n. 4, 2015 5413 all. 1 n. 12, 2017 3715 n. III]
-[^53]: Le mod. possono essere consultate alla RU 2019 4633.
+[^44]: RS 956.1
+[^45]: RS 955.0
+[^46]: RS 950.1
+[^47]: RS 951.31
+[^48]: RS 952.0
+[^49]: RS 955.0
+[^50]: RS 950.1
+[^51]: RS 951.31
+[^52]: RU 2013 585
+[^53]: [RU 1997 85 2044 art. 2, 2004 2781, 2005 4849 n. III, 2006 4307 all. 7 n. 2, 2008 5363 all. n. 9, 2012 5441 all. 6 n. 3, 2013 1111, 2014 1269 all. 2 n. 6 2321 all. 4 n. 2 4295 all. n. 4, 2015 5413 all. 1 n. 12, 2017 3715 n. III]
+[^54]: Le mod. possono essere consultate alla RU 2019 4633.
