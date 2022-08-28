@@ -4,8 +4,8 @@ sr: "0.231.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/263"
 title: "Traité de Beijing du 24 juin 2012 sur les interprétations et exécutions audiovisuelles (avec Décl.)"
 lang: "fr"
-version: "2021-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20210628/fr/xml/fedlex-data-admin-ch-eli-cc-2020-263-20210628-fr-xml-3.xml"
+version: "2022-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20220829/fr/xml/fedlex-data-admin-ch-eli-cc-2020-263-20220829-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 février 2020
 
 Entré en vigueur pour la Suisse le 11 mai 2020
 
-(Etat le 28 juin 2021)
+(État le 29 août 2022)
 
 Les Parties contractantes,
 
@@ -291,7 +291,7 @@ Déclaration commune concernant l’art. 16
 
 La déclaration commune concernant l’art. 12 (sur les obligations relatives à l’information sur le régime des droits) du WCT est applicable mutatis mutandis à l’art. 16 (sur les obligations relatives à l’information sur le régime des droits) du traité.
 
-# Champ d’application le 28 juin 2021[^7]
+Champ d’application le 29 août 2022
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -315,11 +315,16 @@ La déclaration commune concernant l’art. 12 (sur les obligations relatives à
 | Îles Marshall | 8 février | 2019 A | 28 avril | 2020 |
 | Indonésie | 28 janvier | 2020 | 28 avril | 2020 |
 | Japon<sup>*</sup> | 10 juin | 2014 A | 28 avril | 2020 |
-| Kenya | 12 septembre | 2019 | 28 avril | 2020 |
+| Kenya | 15 novembre | 2019 | 28 avril | 2020 |
 | Kiribati | 22 mars | 2021 A | 22 juin | 2021 |
+| Liechtenstein | 22 septembre | 2021 A | 22 décembre | 2021 |
 | Mali | 23 octobre | 2018 | 28 avril | 2020 |
+| Maroc | 22 avril | 2022 | 22 juillet | 2022 |
+| Mexique* | 7 juillet | 2022 | 7 octobre | 2022 |
 | Moldova | 4 septembre | 2015 | 28 avril | 2020 |
 | Nigéria | 4 octobre | 2017 A | 28 avril | 2020 |
+| Ouganda | 28 janvier | 2022 | 28 avril | 2022 |
+| Panama | 23 mars | 2022 A | 23 juin | 2022 |
 | Pérou<sup>*</sup> | 27 septembre | 2018 | 28 avril | 2020 |
 | Philippines | 28 avril | 2021 A | 28 juillet | 2021 |
 | Qatar | 3 juillet | 2015 | 28 avril | 2020 |
@@ -337,13 +342,13 @@ La déclaration commune concernant l’art. 12 (sur les obligations relatives à
 | Tunisie | 21 juillet | 2016 | 28 avril | 2020 |
 | Vanuatu | 6 mai | 2020 A | 6 août | 2020 |
 | Zimbabwe | 12 septembre | 2019 | 28 avril | 2020 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-# Déclaration
+Déclaration
 
-## Suisse
+# Suisse
 
-Conformément à l’art. 11.2) et 3), la Suisse accorde, en lieu et place du droit exclusif d'autorisation visé à l'art. 11, al. 1, et conformément à l'art. 35 de la loi suisse du 9 octobre 1992 sur le droit d'auteur[^8], un droit à rémunération soumis à la gestion collective et au principe de réciprocité pour la diffusion, la retransmission ou la réception publique d'une fixation audio-visuelle lorsque celle-ci est faite à partir d'une fixation audiovisuelle disponible sur le marché.
+Conformément à l’art. 11.2) et 3), la Suisse accorde, en lieu et place du droit exclusif d'autorisation visé à l'art. 11, al. 1, et conformément à l'art. 35 de la loi suisse du 9 octobre 1992 sur le droit d'auteur[^7], un droit à rémunération soumis à la gestion collective et au principe de réciprocité pour la diffusion, la retransmission ou la réception publique d'une fixation audio-visuelle lorsque celle-ci est faite à partir d'une fixation audiovisuelle disponible sur le marché.
 
 [^1]: RO 2020 1359
 [^2]: RS 0.230
@@ -351,5 +356,4 @@ Conformément à l’art. 11.2) et 3), la Suisse accorde, en lieu et place du dr
 [^4]: RS 0.231.171
 [^5]: RS 0.632.20, Annexe 1C
 [^6]: RS 0.231.151
-[^7]: RO 2020 1361; 2021 421. Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: (https://fedlex.admin.ch/fr/Treaty).
-[^8]: RS 231.1
+[^7]: RS 231.1
