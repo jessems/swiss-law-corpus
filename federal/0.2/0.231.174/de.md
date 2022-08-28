@@ -4,8 +4,8 @@ sr: "0.231.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/263"
 title: "Vertrag von Peking vom 24. Juni 2012 über den Schutz von audiovisuellen Darbietungen (mit Erkl.)"
 lang: "de"
-version: "2021-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20210628/de/xml/fedlex-data-admin-ch-eli-cc-2020-263-20210628-de-xml-3.xml"
+version: "2022-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20220829/de/xml/fedlex-data-admin-ch-eli-cc-2020-263-20220829-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2020
 
 In Kraft getreten für die Schweiz am 11. Mai 2020
 
-(Stand am 28. Juni 2021)
+(Stand am 29. August 2022)
 
 Die Vertragsparteien,
 
@@ -289,9 +289,9 @@ Der Ausdruck «technische Vorkehrungen von denen ausübende Künstler Gebrauch m
 
 Zu Art. 16
 
-Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags (WCT) gilt *mut**a**tis mutandis* auch für Artikel 16 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) dieses Vertrags.
+Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags (WCT) gilt *mutatis mutandis* auch für Artikel 16 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) dieses Vertrags.
 
-Geltungsbereich am 28. Juni 2021
+Geltungsbereich am 29. August 2022
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -312,15 +312,19 @@ Geltungsbereich am 28. Juni 2021
 | Japan* | 10. Juni | 2014 B | 28. April | 2020 |
 | Kambodscha | 27. März | 2019 B | 28. April | 2020 |
 | Katar | 3. Juli | 2015 | 28. April | 2020 |
-| Kenia | 12. September | 2019 | 28. April | 2020 |
+| Kenia | 15. November | 2019 | 28. April | 2020 |
 | Kiribati | 22. März | 2021 B | 22. Juni | 2021 |
 | Komoren | 25. Januar | 2021 B | 25. April | 2021 |
 | Korea (Nord-) | 22. April | 2020 B | 22. Juli | 2020 |
 | Korea (Süd-) | 19. Februar | 2016 | 28. April | 2020 |
+| Liechtenstein | 22. September | 2021 B | 22. Dezember | 2021 |
 | Mali | 23. Oktober | 2018 | 28. April | 2020 |
+| Marokko | 22. April | 2022 | 22. Juli | 2022 |
 | Marshallinseln | 8. Februar | 2019 B | 28. April | 2020 |
+| Mexiko* | 7. Juli | 2022 | 7. Oktober | 2022 |
 | Moldau | 4. September | 2015 | 28. April | 2020 |
 | Nigeria | 4. Oktober | 2017 B | 28. April | 2020 |
+| Panama | 23. März | 2022 B | 23. Juni | 2022 |
 | Peru* | 27. September | 2018 | 28. April | 2020 |
 | Philippinen | 28. April | 2021 B | 28. Juli | 2021 |
 | Russland | 19. Oktober | 2015 B | 28. April | 2020 |
@@ -334,12 +338,13 @@ Geltungsbereich am 28. Juni 2021
 | Togo | 20. Januar | 2021 | 20. April | 2021 |
 | Trinidad und Tobago | 4. Oktober | 2019 B | 28. April | 2020 |
 | Tunesien | 21. Juli | 2016 | 28. April | 2020 |
+| Uganda | 28. Januar | 2022 | 28. April | 2022 |
 | Vanuatu | 6. Mai | 2020 B | 6. August | 2020 |
 | Vereinigte Arabische Emirate | 15. Oktober | 2014 B | 28. April | 2020 |
 | Zentralafrikanische Republik | 19. August | 2020 | 19. November | 2020 |
 
 - * Vorbehalte und Erklärungen.
-- Die Vorbehalte und Erklärungen, mit Ausnahme diejenigen der Schweiz, werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+- Die Vorbehalte und Erklärungen, mit Ausnahme jener der Schweiz, werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärung
 
