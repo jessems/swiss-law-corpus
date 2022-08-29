@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2021-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20211006/it/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20211006-it-xml-1.xml"
+version: "2022-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20220830/it/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20220830-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Trattato di Budapest <br>sul riconoscimento internazionale <br>del deposito dei microrganismi ai fini della procedura <br>in materia di brevetti
 
-Conchiuso a Budapest il 28 aprile 1977
+Conchiuso a Budapest il 28 aprile 1977<br>Approvato dall’Assemblea federale il 10 marzo 1981[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981<br>Entrato in vigore per la Svizzera il 19 agosto 1981
 
-Approvato dall’Assemblea federale il 10 marzo 1981[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981
-
-Entrato in vigore per la Svizzera il 19 agosto 1981
-
-(Stato 6 ottobre 2021)
+(Stato 30 agosto 2022))
 
 # Disposizioni introduttive
 
@@ -288,7 +282,7 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 ottobre 2021
+Campo d’applicazione il 30 agosto 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -328,9 +322,10 @@ Campo d’applicazione il 6 ottobre 2021
 | Giappone | 19 maggio | 1980 A | 19 agosto | 1980 |
 | Giordania | 14 agosto | 2008 A | 14 novembre | 2008 |
 | Grecia | 30 luglio | 1993 A | 30 ottobre | 1993 |
-| Guatemala | 14 giugno | 2006 A | 14 ottobre | 2006 |
+| Guatemala | 14 luglio | 2006 A | 14 ottobre | 2006 |
 | Honduras | 20 marzo | 2006 A | 20 giugno | 2006 |
 | India | 17 settembre | 2001 A | 17 dicembre | 2001 |
+| Indonesia | 13 luglio | 2022 A | 13 ottobre | 2022 |
 | Irlanda | 15 settembre | 1999 A | 15 dicembre | 1999 |
 | Islanda | 23 dicembre | 1994 A | 23 marzo | 1995 |
 | Israele | 26 gennaio | 1996 A | 26 aprile | 1996 |
@@ -342,6 +337,7 @@ Campo d’applicazione il 6 ottobre 2021
 | Lituania | 9 febbraio | 1998 A | 9 maggio | 1998 |
 | Lussemburgo | 29 aprile | 2010 | 29 luglio | 2010 |
 | Macedonia del Nord | 30 maggio | 2002 A | 30 agosto | 2002 |
+| Malaysia | 31 marzo | 2022 A | 30 giugno | 2022 |
 | Marocco | 20 aprile | 2011 A | 20 luglio | 2011 |
 | Messico | 21 dicembre | 2000 A | 21 marzo | 2001 |
 | Moldova | 14 febbraio | 1994 S | 25 dicembre | 1991 |
@@ -350,14 +346,14 @@ Campo d’applicazione il 6 ottobre 2021
 | Nicaragua | 10 maggio | 2006 A | 10 agosto | 2006 |
 | Norvegia | 1° ottobre | 1985 | 1° gennaio | 1986 |
 | Nuova Zelanda* | 17 dicembre | 2018 A | 17 marzo | 2019 |
-| Oman | 16 giugno | 2007 A | 16 ottobre | 2007 |
+| Oman | 16 luglio | 2007 A | 16 ottobre | 2007 |
 | [tab]Organisation eurasienne des brevets (OEAB)* | 5 gennaio | 2000 | 5 aprile | 2000 |
 | [tab]Organisation européenne des brevets (OEB)* | 26 agosto | 1980 | 26 novembre | 1980 |
 | [tab]Organisation régionale africaine de la propriété intellectuelle (ARIPO)* | 10 agosto | 1998 | 10 novembre | 1998 |
 | Paesi Bassi | 2 aprile | 1987 | 2 luglio | 1987 |
 | Aruba | 2 aprile | 1987 | 2 luglio | 1987 |
 | Curaçao | 2 aprile | 1987 | 2 luglio | 1987 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 2 aprile | 1987 | 2 luglio | 1987 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 2 aprile | 1987 | 2 luglio | 1987 |
 | Sint Maarten | 2 aprile | 1987 | 2 luglio | 1987 |
 | Panama | 7 giugno | 2012 A | 7 settembre | 2012 |
 | Perù | 20 ottobre | 2008 A | 20 gennaio | 2009 |
@@ -365,9 +361,9 @@ Campo d’applicazione il 6 ottobre 2021
 | Portogallo | 16 luglio | 1997 A | 16 ottobre | 1997 |
 | Qatar | 6 dicembre | 2013 A | 6 marzo | 2014 |
 | Regno Unito | 29 settembre | 1980 | 29 dicembre | 1980 |
-| Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
-| Guernesey | 1° ottobre | 2020 | 1° gennaio | 2021 |
-| Man, Isola di | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Gibilterra | 1° gennaio | 2021 | 1° gennaio | 2021 |
+| Guernesey | 1° gennaio | 2021 | 1° gennaio | 2021 |
+| Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 25 giugno | 1999 A | 25 settembre | 1999 |
 | Russia | 22 gennaio | 1981 | 22 aprile | 1981 |
 | Serbia | 25 novembre | 1993 A | 25 febbraio | 1994 |
