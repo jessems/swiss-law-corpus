@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.03"
 title: "Règlement relatif à la caisse cantonale genevoise de chômage"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218682/fr"
+version: "2022-08-30"
+source: "https://www.lexfind.ch/tolv/222727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31892"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 2 20.03: Règlement relatif à la caisse cantonale genevoise de chômage 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 30 août 2022
 
 Règlement relatif à la caisse
 cantonale genevoise de chômage
@@ -65,8 +65,8 @@ personnel de l'administration cantonale, du pouvoir judiciaire et des établisse
 d’administration par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et
 des établissements publics médicaux, du 4 décembre 1997. Le directeur de la caisse exerce celles qui sont
 dévolues au directeur général.(3)
-3 En matière de prévoyance professionnelle, le personnel de la caisse est affilié à la caisse de prévoyance du
-personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève.
+3 En matière de prévoyance professionnelle, le personnel de la caisse est affilié à la Caisse de prévoyance de
+l’Etat de Genève(7).
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 2 20.03: Règlement relatif à la caisse cantonale genevoise de chômage (RCCGC)
@@ -157,6 +157,7 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 
 27.07.2011
 
@@ -171,11 +172,13 @@ Modifications :
 04.09.2018
 14.05.2019
 31.08.2021
+30.08.2022
 
 01.06.2014
 20.01.2016
 04.09.2018
 14.05.2019
 31.08.2021
+30.08.2022
 
 Source SILGENEVE PUBLIC, 3
