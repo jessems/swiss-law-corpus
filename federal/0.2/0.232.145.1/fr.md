@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets"
 lang: "fr"
-version: "2021-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20211006/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20211006-fr-xml-1.xml"
+version: "2022-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20220830/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20220830-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 19 mai 1981
 
 Entré en vigueur pour la Suisse le 19 août 1981
 
-(Etat le 6 octobre 2021)
+(État le 30 août 2022)
 
 # Dispositions introductives
 
@@ -290,7 +290,7 @@ Fait à Budapest, le vingt‑huit avril mil neuf cent soixante‑dix‑sept.
 
 (Suivent les signatures)
 
-Champ d’application le 6 octobre 2021
+Champ d’application le 30 août 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -328,10 +328,11 @@ Champ d’application le 6 octobre 2021
 | France | 21 février | 1980 | 19 août | 1980 |
 | Géorgie | 30 mai | 2005 A | 30 septembre | 2005 |
 | Grèce | 30 juillet | 1993 A | 30 octobre | 1993 |
-| Guatemala | 14 juin | 2006 A | 14 octobre | 2006 |
+| Guatemala | 14 juillet | 2006 A | 14 octobre | 2006 |
 | Honduras | 20 mars | 2006 A | 20 juin | 2006 |
 | Hongrie | 11 juillet | 1978 | 19 août | 1980 |
 | Inde | 17 septembre | 2001 A | 17 décembre | 2001 |
+| Indonésie | 13 juillet | 2022 A | 13 octobre | 2022 |
 | Irlande | 15 septembre | 1999 A | 15 décembre | 1999 |
 | Islande | 23 décembre | 1994 A | 23 mars | 1995 |
 | Israël | 26 janvier | 1996 A | 26 avril | 1996 |
@@ -345,6 +346,7 @@ Champ d’application le 6 octobre 2021
 | Lituanie | 9 février | 1998 A | 9 mai | 1998 |
 | Luxembourg | 29 avril | 2010 | 29 juillet | 2010 |
 | Macédoine du Nord | 30 mai | 2002 A | 30 août | 2002 |
+| Malaisie | 31 mars | 2022 A | 30 juin | 2022 |
 | Maroc | 20 avril | 2011 A | 20 juillet | 2011 |
 | Mexique | 21 décembre | 2000 A | 21 mars | 2001 |
 | Moldova | 14 février | 1994 S | 25 décembre | 1991 |
@@ -353,7 +355,7 @@ Champ d’application le 6 octobre 2021
 | Nicaragua | 10 mai | 2006 A | 10 août | 2006 |
 | Norvège | 1<sup>er</sup> octobre | 1985 | 1<sup>er</sup> janvier | 1986 |
 | Nouvelle-Zélande* | 17 décembre | 2018 A | 17 mars | 2019 |
-| Oman | 16 juin | 2007 A | 16 octobre | 2007 |
+| Oman | 16 juillet | 2007 A | 16 octobre | 2007 |
 | Organisation eurasienne des <br> brevets (OEAB)* | 5 janvier | 2000 | 5 avril | 2000 |
 | Organisation européenne des <br> brevets (OEB)* | 26 août | 1980 | 26 novembre | 1980 |
 | Organisation régionale africaine de la propriété industrielle (ARIPO)* | 10 août | 1998 | 10 novembre | 1998 |
@@ -373,9 +375,9 @@ Champ d’application le 6 octobre 2021
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 25 juin | 1999 A | 25 septembre | 1999 |
 | Royaume-Uni | 29 septembre | 1980 | 29 décembre | 1980 |
-| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
-| Guernesey | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
-| Île de Man | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Gibraltar | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
+| Île de Man | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Russie | 22 janvier | 1981 | 22 avril | 1981 |
 | Serbie | 25 novembre | 1993 A | 25 février | 1994 |
 | Singapour | 23 novembre | 1994 A | 23 février | 1995 |

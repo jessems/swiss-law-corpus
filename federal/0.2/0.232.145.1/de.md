@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2021-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20211006/de/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20211006-de-xml-1.xml"
+version: "2022-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20220830/de/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20220830-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1981** 1262; BBl **1980** III 321
 
-Amtlicher deutscher Text*[^1]*
+Amtlicher deutscher Text[^1]
 
 Budapester Vertrag <br>über die internationale Anerkennung <br>der Hinterlegung von Mikroorganismen <br>für die Zwecke von Patentverfahren
 
 Abgeschlossen in Budapest am 28. April 1977 <br>Von der Bundesversammlung genehmigt am 10. März 1981[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981 <br>In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 6. Oktober 2021)
+(Stand am 30. August 2022)
 
 # Einleitende Bestimmungen
 
@@ -282,7 +282,7 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Oktober 2021
+Geltungsbereich am 30. August 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -306,15 +306,16 @@ Geltungsbereich am 6. Oktober 2021
 | Dominikanische Republik | 3. April | 2007 B | 3. Juli | 2007 |
 | El Salvador | 17. Mai | 2006 B | 17. August | 2006 |
 | Estland | 14. Juni | 1996 B | 14. September | 1996 |
-| Eurasische Patentorganisation (EAPO)* | 5. Januar | 2000 | 5. April | 2000 |
-| Europäische Patentorganisation (EPO)* | 26. August | 1980 | 26. November | 1980 |
+| Eurasische Patentorganisation <br>(EAPO)* | 5. Januar | 2000 | 5. April | 2000 |
+| Europäische Patentorganisation <br>(EPO)* | 26. August | 1980 | 26. November | 1980 |
 | Finnland | 1. Juni | 1985 | 1. September | 1985 |
 | Frankreich | 21. Februar | 1980 | 19. August | 1980 |
 | Georgien | 30. Mai | 2005 B | 30. September | 2005 |
 | Griechenland | 30. Juli | 1993 B | 30. Oktober | 1993 |
-| Guatemala | 14. Juni | 2006 B | 14. Oktober | 2006 |
+| Guatemala | 14. Juli | 2006 B | 14. Oktober | 2006 |
 | Honduras | 20. März | 2006 B | 20. Juni | 2006 |
 | Indien | 17. September | 2001 B | 17. Dezember | 2001 |
+| Indonesien | 13. Juli | 2022 B | 13. Oktober | 2022 |
 | Irland | 15. September | 1999 B | 15. Dezember | 1999 |
 | Island | 23. Dezember | 1994 B | 23. März | 1995 |
 | Israel | 26. Januar | 1996 B | 26. April | 1996 |
@@ -334,6 +335,7 @@ Geltungsbereich am 6. Oktober 2021
 | Liechtenstein | 19. Mai | 1981 B | 19. August | 1981 |
 | Litauen | 9. Februar | 1998 B | 9. Mai | 1998 |
 | Luxemburg | 29. April | 2010 | 29. Juli | 2010 |
+| Malaysia | 31. März | 2022 B | 30. Juni | 2022 |
 | Marokko | 20. April | 2011 B | 20. Juli | 2011 |
 | Mexiko | 21. Dezember | 2000 B | 21. März | 2001 |
 | Moldau | 14. Februar | 1994 N | 25. Dezember | 1991 |
@@ -348,7 +350,7 @@ Geltungsbereich am 6. Oktober 2021
 | Sint Maarten | 2. April | 1987 | 2. Juli | 1987 |
 | Nordmazedonien | 30. Mai | 2002 B | 30. August | 2002 |
 | Norwegen | 1. Oktober | 1985 | 1. Januar | 1986 |
-| Oman | 16. Juni | 2007 B | 16. Oktober | 2007 |
+| Oman | 16. Juli | 2007 B | 16. Oktober | 2007 |
 | Österreich | 26. Januar | 1984 | 26. April | 1984 |
 | Panama | 7. Juni | 2012 B | 7. September | 2012 |
 | Peru | 20. Oktober | 2008 B | 20. Januar | 2009 |
@@ -377,9 +379,9 @@ Geltungsbereich am 6. Oktober 2021
 | Vereinigte Arabische Emirate | 17. Februar | 2021 B | 17. Mai | 2021 |
 | Vereinigte Staaten | 24. September | 1979 | 19. August | 1980 |
 | Vereinigtes Königreich | 29. September | 1980 | 29. Dezember | 1980 |
-| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
-| Guernsey | 1. Oktober | 2020 | 1. Januar | 2021 |
-| Insel Man | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Gibraltar | 1. Januar | 2021 | 1. Januar | 2021 |
+| Guernsey | 1. Januar | 2021 | 1. Januar | 2021 |
+| Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
 | Vietnam | 1. März | 2021 B | 1. Juni | 2021 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
