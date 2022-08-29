@@ -1,127 +1,123 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2020"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2021"
 lang: "fr"
-version: "2021-08-24"
-source: "https://www.lexfind.ch/tolv/220336/fr"
+version: "2022-08-30"
+source: "https://www.lexfind.ch/tolv/221528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
-Ordonnance indiquant les effectifs au 31 décembre 2020
+Ordonnance indiquant les effectifs au 31 décembre 2021
 de la population dite légale des communes du canton
 de Fribourg
-du 24.08.2021 (version entrée en vigueur le 24.08.2021)
+du 30.08.2022 (version entrée en vigueur le 30.08.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 6 al. 1 de la loi du 7 février 2006 sur la statistique cantonale
 (LStat);
 Vu l'ordonnance du 16 août 2011 relative à la population dite légale;
-Sur la proposition de la Direction de l'économie et de l'emploi,
+Sur la proposition de la Direction de l'économie, de l'emploi et de la formation professionnelle,
 
 Arrête:
 Art. 1
 1
-Les effectifs au 31 décembre 2020 de la population dite légale des communes du canton de Fribourg sont publiés dans l'Annexe 1.
+Les effectifs au 31 décembre 2021 de la population dite légale des communes du canton de Fribourg sont publiés dans l'Annexe 1.
 A1
 
-ANNEXE 1 – Population dite légale au 31 décembre 2020 (art. 1)
+ANNEXE 1 – Population dite légale au 31 décembre 2021 (art. 1)
 
-Art. A1-1 DISTRICT DE LA SARINE – 28 communes
+Art. A1-1 DISTRICT DE LA SARINE – 26 communes
 1
 La population dite légale des communes du district de la Sarine est la suivante:
 Communes
 
 Population dite légale
 
-Arconciel
-
-1'044
-
 Autigny
 
-782
+788
 
 Avry
 
-1'911
+1909
 
 Belfaux
 
-3'342
+3356
+
+Bois-d'Amont
+
+2315
 
 La Brillaz
 
-2'080
+2110
 
 Chénens
 
-843
+838
 
 Corminbœuf
 
-2'794
+2873
 
 Cottens
 
-1'482
-
-Ependes
-
-1'118
+1494
 
 1
 
-Effectifs de la population au 31 décembre 2020 – O
+Effectifs de la population au 31 décembre 2021 – O
 Communes
 
 Population dite légale
 
 Ferpicloz
 
-267
+259
 
 Fribourg/Freiburg
 
-37'953
+37'555
 
 Gibloux
 
-7'622
+7677
 
 Givisiez
 
-3'143
+3172
 
 Granges-Paccot
 
-3'839
+3837
 
 Grolley
 
-2'043
+2098
 
 Hauterive
 
-2'597
+2686
 
 Marly
 
-8'222
+8299
 
 Matran
 
-1'584
+1637
 
 Le Mouret
 
-3'148
+3194
 
 Neyruz
 
-2'757
+2805
 
 Pierrafortscha
 
@@ -129,125 +125,113 @@ Pierrafortscha
 
 Ponthaux
 
-779
+767
 
 Prez
 
-2'345
-
-Senèdes
-
-150
+2412
 
 La Sonnaz
 
-1'233
+1318
 
 Treyvaux
 
-1'466
+1534
 
 Villars-sur-Glâne
 
-12'219
+12'297
 
 Villarsel-sur-Marly
 
-75
+71
 
 TOTAL
 
-106'995
+107'458
 
 111.13
 
-Art. A1-2 DISTRICT DE LA SINGINE – 17 communes
+Art. A1-2 DISTRICT DE LA SINGINE – 15 communes
 1
 La population dite légale des communes du district de la Singine est la suivante:
 Communes
 
 Population dite légale
 
-Alterswil
-
-2'046
-
 Bösingen
 
-3'421
+3398
 
 Brünisried
 
-670
+679
 
 Düdingen
 
-8'300
+8580
 
 Giffers
 
-1'664
+1684
 
 Heitenried
 
-1'395
+1427
 
 Plaffeien
 
-3'613
+3597
 
 Plasselb
 
-1'010
+1026
+
+Rechthalten
+
+1113
+
+St. Silvester
+
+989
 
 2
 
 111.13
 
-Effectifs de la population au 31 décembre 2020 – O
+Effectifs de la population au 31 décembre 2021 – O
 Communes
 
 Population dite légale
 
-Rechthalten
-
-1'106
-
-St. Antoni
-
-2'065
-
-St. Silvester
-
-952
-
 St. Ursen
 
-1'365
+1404
 
 Schmitten
 
-4'166
+4179
 
 Tafers
 
-3'532
+7719
 
 Tentlingen
 
-1'348
+1348
 
 Ueberstorf
 
-2'382
+2400
 
 Wünnewil-Flamatt
 
-5'559
+5592
 
 TOTAL
 
-44'594
+45'135
 
 Art. A1-3 DISTRICT DE LA GRUYÈRE – 25 communes
 1
@@ -258,116 +242,116 @@ Population dite légale
 
 Bas-Intyamon
 
-1'555
+1596
 
 Botterens
 
-670
+712
 
 Broc
 
-2'647
+2716
 
 Bulle
 
-24'412
+25'070
 
 Châtel-sur-Montsalvens
 
-317
+328
 
 Corbières
 
-919
+982
 
 Crésuz
 
-415
+431
 
 Echarlens
 
-847
+862
 
 Grandvillard
 
-845
+869
 
 Gruyères
 
-2'205
+2241
 
 Hauteville
 
-678
+676
 
 Haut-Intyamon
 
-1'588
+1653
 
 Jaun
 
-633
+644
 
 Marsens
 
-2'034
+2051
 
 Morlon
 
-643
+649
 
 Le Pâquier
 
-1'338
+1364
 
 Pont-en-Ogoz
 
-1'951
+1939
 
 Pont-la-Ville
 
-609
+622
+
+Riaz
+
+2871
+
+La Roche
+
+1801
+
+Sâles
+
+1442
 
 3
 
 111.13
 
-Effectifs de la population au 31 décembre 2020 – O
+Effectifs de la population au 31 décembre 2021 – O
 Communes
 
 Population dite légale
 
-Riaz
-
-2'815
-
-La Roche
-
-1'821
-
-Sâles
-
-1'452
-
 Sorens
 
-1'105
+1106
 
 Val-de-Charmey
 
-2'548
+2587
 
 Vaulruz
 
-1'085
+1089
 
 Vuadens
 
-2'472
+2487
 
 TOTAL
 
-57'604
+58'788
 
 Art. A1-4 DISTRICT DU LAC – 17 communes
 1
@@ -378,81 +362,75 @@ Population dite légale
 
 Courgevaux
 
-1'438
+1405
 
 Courtepin
 
-5'503
+5514
 
 Cressier
 
-1'015
+1015
 
 Fräschels
 
-456
+451
 
 Galmiz
 
-749
+763
 
 Gempenach
 
-314
+306
 
 Greng
 
-178
+173
 
 Gurmels
 
-4'487
+4491
 
 Kerzers
 
-5'037
+5160
 
 Kleinbösingen
 
-699
+705
 
 Meyriez
 
-590
+578
 
 Misery-Courtion
 
-2'225
+2276
 
 Mont-Vully
 
-4'123
+4344
 
 Muntelier
 
-976
+957
 
 Murten/Morat
 
-8'244
+8251
 
 Ried bei Kerzers
 
-1'229
+1224
 
 Ulmiz
 
-432
+437
 
 TOTAL
 
-37'695
-
-4
-
-111.13
-
-Effectifs de la population au 31 décembre 2020 – O
+38'050
 
 Art. A1-5 DISTRICT DE LA GLÂNE – 18 communes
 1
@@ -463,81 +441,89 @@ Population dite légale
 
 Auboranges
 
-293
+289
+4
+
+111.13
+
+Effectifs de la population au 31 décembre 2021 – O
+Communes
+
+Population dite légale
 
 Billens-Hennens
 
-791
+848
 
 Chapelle
 
-320
+337
 
 Le Châtelard
 
-349
+346
 
 Châtonnaye
 
-858
+866
 
 Ecublens
 
-356
+370
 
 Grangettes
 
-218
+219
 
 Massonnens
 
-548
+570
 
 Mézières
 
-1'062
+1075
 
 Montet
 
-444
+471
 
 Romont
 
-5'417
+5458
 
 Rue
 
-1'537
+1525
 
 Siviriez
 
-2'346
+2475
 
 Torny
 
-988
+1061
 
 Ursy
 
-3'299
-
-Villorsonnens
-
-1'483
-
-Vuisternens-devant-Romont
-
-2'338
+3392
 
 Villaz
 
-2'310
+2305
+
+Villorsonnens
+
+1534
+
+Vuisternens-devant-Romont
+
+2361
 
 TOTAL
 
-24'957
+25'502
 
-Art. A1-6 DISTRICT DE LA BROYE – 19 communes
+Art. A1-6 DISTRICT DE LA BROYE – 18 communes
 1
 La population dite légale des communes du district de la Broye est la sui vante:
 Communes
@@ -546,92 +532,88 @@ Population dite légale
 
 Belmont-Broye
 
-5'635
+5757
 
 Châtillon
 
-520
-
-Cheiry
-
-396
+513
 
 Cheyres-Châbles
 
-2'320
+2392
 
 Cugy
 
-1'847
+1874
 
 Delley-Portalban
 
-1'222
+1262
+
+Estavayer
+
+10'086
+
+Fétigny
+
+1147
+
+Gletterens
+
+1093
+
+Lully
+
+1203
+
+Ménières
+
+438
 
 5
 
-Effectifs de la population au 31 décembre 2020 – O
+111.13
+
+Effectifs de la population au 31 décembre 2021 – O
 Communes
 
 Population dite légale
 
-Estavayer
-
-9'988
-
-Fétigny
-
-1'080
-
-Gletterens
-
-1'094
-
-Lully
-
-1'156
-
-Ménières
-
-427
-
 Montagny
 
-2'712
+2865
 
 Les Montets
 
-1'535
+1556
 
 Nuvilly
 
-471
+456
 
 Prévondavaux
 
-83
+94
 
 Saint-Aubin
 
-1'886
+1864
 
 Sévaz
 
-318
+319
 
 Surpierre
 
-747
+1206
 
 Vallon
 
-464
+490
 
 TOTAL
 
-33'901
-
-111.13
+34'615
 
 Art. A1-7 DISTRICT DE LA VEVEYSE – 9 communes
 1
@@ -642,132 +624,146 @@ Population dite légale
 
 Attalens
 
-3'580
+3611
 
 Bossonnens
 
-1'501
+1555
 
 Châtel-Saint-Denis
 
-7'449
+7785
 
 Le Flon
 
-1'223
+1223
 
 Granges
 
-854
+885
 
 Remaufens
 
-1'212
+1261
 
 Saint-Martin
 
-1'026
+1018
 
 Semsales
 
-1'426
+1469
 
 La Verrerie
 
-1'301
+1310
 
 TOTAL
 
-19'572
+20'117
 
-Art. A1-8 RÉCAPITULATION GÉNÉRALE – 136 communes
+Art. A1-8 RÉCAPITULATION GÉNÉRALE – 128 communes
 1
 La population dite légale du canton de Fribourg, par district, est la suivante:
-
-6
-
-111.13
-
-Effectifs de la population au 31 décembre 2020 – O
 Districts
 
 Population dite légale
 
 District de la Sarine
 
-106'995
+107'458
 
 District de la Singine
 
-44'594
+45'135
 
 District de la Gruyère
 
-57'604
+58'788
 
 District du Lac
 
-37'695
+38'050
 
 District de la Glâne
 
-24'957
+25'502
+6
+
+111.13
+
+Effectifs de la population au 31 décembre 2021 – O
+Districts
+
+Population dite légale
 
 District de la Broye
 
-33'901
+34'615
 
 District de la Veveyse
 
-19'572
+20'117
 
 CANTON DE FRIBOURG
 
-325'318
+329'665
 
 7
 
 111.13
 
-Effectifs de la population au 31 décembre 2020 – O
+Effectifs de la population au 31 décembre 2021 – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-24.08.2021
+30.08.2022
+27.09.2022
 
 Acte
+Art. A1-4 al. 1, Tableau, "Cressier" /
+"Population dite légale"
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
-24.08.2021
+30.08.2022
+30.08.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-24.08.2021
+30.08.2022
+30.08.2022
 
 Source (ROF depuis 2002)
 
-2021_096
+2022_094
+2022_103
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. A1-4 al. 1, Tableau, "Cressier" /
+"Population dite légale"
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
-24.08.2021
+30.08.2022
+27.09.2022
 
 8
 
-2021_096
+2022_094
+2022_103

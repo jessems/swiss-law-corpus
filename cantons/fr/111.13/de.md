@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2020"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2021"
 lang: "de"
-version: "2021-08-24"
-source: "https://www.lexfind.ch/tolv/220336/de"
+version: "2022-08-30"
+source: "https://www.lexfind.ch/tolv/221528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
@@ -12,119 +12,115 @@ format: "pdf"
 111.13
 Verordnung über den Bestand der zivilrechtlichen
 Bevölkerung der Gemeinden im Kanton Freiburg
-am 31. Dezember 2020
-vom 24.08.2021 (Fassung in Kraft getreten am 24.08.2021)
+am 31. Dezember 2021
+vom 30.08.2022 (Fassung in Kraft getreten am 30.08.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 1 des Gesetzes vom 7. Februar 2006 über die
 kantonale Statistik (StatG);
 gestützt auf die Verordnung vom 16. August 2011 über die zivilrechtliche
 Bevölkerung;
-auf Antrag der Volkswirtschaftsdirektion,
+auf Antrag der Volkswirtschafts- und Berufsbildungsdirektion,
 
 beschliesst:
 Art. 1
 1
 Der Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton
-Freiburg am 31. Dezember 2020 wird im Anhang 1 veröffentlicht.
+Freiburg am 31. Dezember 2021 wird im Anhang 1 veröffentlicht.
 A1
 
-ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2020
+ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2021
 (Art. 1)
 
-Art. A1-1 SAANEBEZIRK – 28 Gemeinden
+Art. A1-1 SAANEBEZIRK – 26 Gemeinden
 1
 Die zivilrechtliche Bevölkerung der Gemeinden des Saanebezirks beträgt:
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-Arconciel
-
-1'044
-
 Autigny
 
-782
+788
 
 Avry
 
-1'911
+1909
 
 Belfaux
 
-3'342
+3356
+
+Bois-d'Amont
+
+2315
 
 La Brillaz
 
-2'080
+2110
 
 Chénens
 
-843
+838
 
 Corminbœuf
 
-2'794
+2873
 
 Cottens
 
-1'482
+1494
 
 1
 
-Bestand der Bevölkerung am 31. Dezember 2020 – V
+Bestand der Bevölkerung am 31. Dezember 2021 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-Ependes
-
-1'118
-
 Ferpicloz
 
-267
+259
 
 Fribourg/Freiburg
 
-37'953
+37'555
 
 Gibloux
 
-7'622
+7677
 
 Givisiez
 
-3'143
+3172
 
 Granges-Paccot
 
-3'839
+3837
 
 Grolley
 
-2'043
+2098
 
 Hauterive
 
-2'597
+2686
 
 Marly
 
-8'222
+8299
 
 Matran
 
-1'584
+1637
 
 Le Mouret
 
-3'148
+3194
 
 Neyruz
 
-2'757
+2805
 
 Pierrafortscha
 
@@ -132,122 +128,110 @@ Pierrafortscha
 
 Ponthaux
 
-779
+767
 
 Prez
 
-2'345
-
-Senèdes
-
-150
+2412
 
 La Sonnaz
 
-1'233
+1318
 
 Treyvaux
 
-1'466
+1534
 
 Villars-sur-Glâne
 
-12'219
+12'297
 
 Villarsel-sur-Marly
 
-75
+71
 
 TOTAL
 
-106'995
+107'458
 
 111.13
 
-Art. A1-2 SENSEBEZIRK – 17 Gemeinden
+Art. A1-2 SENSEBEZIRK – 15 Gemeinden
 1
 Die zivilrechtliche Bevölkerung der Gemeinden des Sensebezirks beträgt:
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-Alterswil
-
-2'046
-
 Bösingen
 
-3'421
+3398
 
 Brünisried
 
-670
+679
 
 Düdingen
 
-8'300
+8580
 
 Giffers
 
-1'664
+1684
 
 Heitenried
 
-1'395
+1427
 
 Plaffeien
 
-3'613
+3597
 
 Plasselb
 
-1'010
+1026
+
+Rechthalten
+
+1113
+
+St. Silvester
+
+989
+
+St. Ursen
+
+1404
 2
 
-Bestand der Bevölkerung am 31. Dezember 2020 – V
+Bestand der Bevölkerung am 31. Dezember 2021 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-Rechthalten
-
-1'106
-
-St. Antoni
-
-2'065
-
-St. Silvester
-
-952
-
-St. Ursen
-
-1'365
-
 Schmitten
 
-4'166
+4179
 
 Tafers
 
-3'532
+7719
 
 Tentlingen
 
-1'348
+1348
 
 Ueberstorf
 
-2'382
+2400
 
 Wünnewil-Flamatt
 
-5'559
+5592
 
 TOTAL
 
-44'594
+45'135
 
 111.13
 
@@ -260,113 +244,113 @@ Zivilrechtliche Bevölkerung
 
 Bas-Intyamon
 
-1'555
+1596
 
 Botterens
 
-670
+712
 
 Broc
 
-2'647
+2716
 
 Bulle
 
-24'412
+25'070
 
 Châtel-sur-Montsalvens
 
-317
+328
 
 Corbières
 
-919
+982
 
 Crésuz
 
-415
+431
 
 Echarlens
 
-847
+862
 
 Grandvillard
 
-845
+869
 
 Gruyères
 
-2'205
+2241
 
 Hauteville
 
-678
+676
 
 Haut-Intyamon
 
-1'588
+1653
 
 Jaun
 
-633
+644
 
 Marsens
 
-2'034
+2051
 
 Morlon
 
-643
+649
 
 Le Pâquier
 
-1'338
+1364
 
 Pont-en-Ogoz
 
-1'951
+1939
 
 Pont-la-Ville
 
-609
+622
 
 Riaz
 
-2'815
+2871
+
+La Roche
+
+1801
+
+Sâles
+
+1442
+
+Sorens
+
+1106
+
+Val-de-Charmey
+
+2587
 3
 
-Bestand der Bevölkerung am 31. Dezember 2020 – V
+Bestand der Bevölkerung am 31. Dezember 2021 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-La Roche
-
-1'821
-
-Sâles
-
-1'452
-
-Sorens
-
-1'105
-
-Val-de-Charmey
-
-2'548
-
 Vaulruz
 
-1'085
+1089
 
 Vuadens
 
-2'472
+2487
 
 TOTAL
 
-57'604
+58'788
 
 111.13
 
@@ -379,166 +363,168 @@ Zivilrechtliche Bevölkerung
 
 Courgevaux
 
-1'438
+1405
 
 Courtepin
 
-5'503
+5514
 
 Cressier
 
-1'015
+1015
 
 Fräschels
 
-456
+451
 
 Galmiz
 
-749
+763
 
 Gempenach
 
-314
+306
 
 Greng
 
-178
+173
 
 Gurmels
 
-4'487
+4491
 
 Kerzers
 
-5'037
+5160
 
 Kleinbösingen
 
-699
+705
 
 Meyriez
 
-590
+578
 
 Misery-Courtion
 
-2'225
+2276
 
 Mont-Vully
 
-4'123
+4344
 
 Muntelier
 
-976
+957
 
 Murten/Morat
 
-8'244
+8251
 
 Ried bei Kerzers
 
-1'229
+1224
 
 Ulmiz
 
-432
+437
 
 TOTAL
 
-37'695
+38'050
 
 Art. A1-5 GLANEBEZIRK – 18 Gemeinden
 1
 Die zivilrechtliche Bevölkerung der Gemeinden des Glanebezirks beträgt:
-
-4
-
-Bestand der Bevölkerung am 31. Dezember 2020 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Auboranges
 
-293
+289
 
 Billens-Hennens
 
-791
+848
 
 Chapelle
 
-320
+337
 
 Le Châtelard
 
-349
+346
+4
+
+Bestand der Bevölkerung am 31. Dezember 2021 – V
+Gemeinden
+
+Zivilrechtliche Bevölkerung
 
 Châtonnaye
 
-858
+866
 
 Ecublens
 
-356
+370
 
 Grangettes
 
-218
+219
 
 Massonnens
 
-548
+570
 
 Mézières
 
-1'062
+1075
 
 Montet
 
-444
+471
 
 Romont
 
-5'417
+5458
 
 Rue
 
-1'537
+1525
 
 Siviriez
 
-2'346
+2475
 
 Torny
 
-988
+1061
 
 Ursy
 
-3'299
-
-Villorsonnens
-
-1'483
-
-Vuisternens-devant-Romont
-
-2'338
+3392
 
 Villaz
 
-2'310
+2305
+
+Villorsonnens
+
+1534
+
+Vuisternens-devant-Romont
+
+2361
 
 TOTAL
 
-24'957
+25'502
 
 111.13
 
-Art. A1-6 BROYEBEZIRK – 19 Gemeinden
+Art. A1-6 BROYEBEZIRK – 18 Gemeinden
 1
 Die zivilrechtliche Bevölkerung der Gemeinden des Broyebezirks beträgt:
 Gemeinden
@@ -547,89 +533,85 @@ Zivilrechtliche Bevölkerung
 
 Belmont-Broye
 
-5'635
+5757
 
 Châtillon
 
-520
-
-Cheiry
-
-396
+513
 
 Cheyres-Châbles
 
-2'320
+2392
 
 Cugy
 
-1'847
+1874
 
 Delley-Portalban
 
-1'222
+1262
 
 Estavayer
 
-9'988
+10'086
 
 Fétigny
 
-1'080
+1147
 
 Gletterens
 
-1'094
+1093
 
 Lully
 
-1'156
+1203
+
+Ménières
+
+438
+
+Montagny
+
+2865
+
+Les Montets
+
+1556
+
+Nuvilly
+
+456
+
+Prévondavaux
+
+94
 5
 
-Bestand der Bevölkerung am 31. Dezember 2020 – V
+Bestand der Bevölkerung am 31. Dezember 2021 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-Ménières
-
-427
-
-Montagny
-
-2'712
-
-Les Montets
-
-1'535
-
-Nuvilly
-
-471
-
-Prévondavaux
-
-83
-
 Saint-Aubin
 
-1'886
+1864
 
 Sévaz
 
-318
+319
 
 Surpierre
 
-747
+1206
 
 Vallon
 
-464
+490
 
 TOTAL
 
-33'901
+34'615
 
 111.13
 
@@ -642,45 +624,45 @@ Zivilrechtliche Bevölkerung
 
 Attalens
 
-3'580
+3611
 
 Bossonnens
 
-1'501
+1555
 
 Châtel-Saint-Denis
 
-7'449
+7785
 
 Le Flon
 
-1'223
+1223
 
 Granges
 
-854
+885
 
 Remaufens
 
-1'212
+1261
 
 Saint-Martin
 
-1'026
+1018
 
 Semsales
 
-1'426
+1469
 
 La Verrerie
 
-1'301
+1310
 
 TOTAL
 
-19'572
+20'117
 
-Art. A1-8 ZUSAMMENSTELLUNG – 136 Gemeinden
+Art. A1-8 ZUSAMMENSTELLUNG – 128 Gemeinden
 1
 Die zivilrechtliche Bevölkerung des Kantons Freiburg nach Bezirk beträgt:
 Bezirke
@@ -689,76 +671,80 @@ Zivilrechtliche Bevölkerung
 
 Saanebezirk
 
-106'995
+107'458
 
 Sensebezirk
 
-44'594
+45'135
 
 Greyerzbezirk
 
-57'604
+58'788
 
 Seebezirk
 
-37'695
-6
-
-Bestand der Bevölkerung am 31. Dezember 2020 – V
-Bezirke
-
-Zivilrechtliche Bevölkerung
+38'050
 
 Glanebezirk
 
-24'957
+25'502
 
 Broyebezirk
 
-33'901
+34'615
 
 Vivisbachbezirk
 
-19'572
+20'117
 
 KANTON FREIBURG
 
-325'318
+329'665
 
-7
+6
 
-111.13
-
-Bestand der Bevölkerung am 31. Dezember 2020 – V
+Bestand der Bevölkerung am 31. Dezember 2021 – V
 
 111.13
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-24.08.2021
+30.08.2022
+27.09.2022
 
 Berührtes Element
 Erlass
+Art. A1-4 Abs. 1, Tabelle, "Cressier" /
+"Zivilrechtliche Bevölkerung"
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
-24.08.2021
-2021_096
+30.08.2022
+2022_094
+30.08.2022
+2022_103
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. A1-4 Abs. 1, Tabelle, "Cressier" /
+"Zivilrechtliche Bevölkerung"
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
-24.08.2021
+30.08.2022
+27.09.2022
 
-8
+7
 
 Inkrafttreten Quelle (ASF seit 2002)
-24.08.2021
-2021_096
+30.08.2022
+2022_094
+30.08.2022
+2022_103
