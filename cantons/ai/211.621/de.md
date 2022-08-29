@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.621"
 title: "Standeskommissionsbeschluss über den Zugriff auf Grundbuchdaten"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211406/de"
+version: "2022-08-30"
+source: "https://www.lexfind.ch/tolv/244340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33678"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über den
 Zugriff auf Grundbuchdaten
 (StKB Grundbuchdaten)
-vom 21. Dezember 2021 (Stand 1. Januar 2022)
+vom 21. Dezember 2021 (Stand 30. August 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 37 Abs. 2 und Art. 37c der Verordnung über das Grundbuch
 vom 31. Oktober 2005 (VGB),
@@ -94,10 +94,12 @@ Liegenschaftssoftware greifen, die sie zur Erfüllung ihrer Aufgaben benötigen:
 
 a)
 b)
+c) *
 Art. 5
 
 Amt für Umwelt
 Amt für Wirtschaft
+Landesbauamt
 Meldung von Handänderungen
 
 Die für das Grundbuch zuständigen Stellen melden erfolgte Handänderungen ohne Angabe des Kaufpreises an folgende Stellen:
@@ -120,17 +122,17 @@ Stellen:
 2
 
 a)
-b)
 2
 
 kantonale Steuerverwaltung
-Schatzungsamt
 
 Kanton Appenzell Innerrhoden
+b)
 Art. 6
 
 211.621
 
+Schatzungsamt
 Meldepflicht bei Änderungen
 
 Die zugriffsberechtigten Stellen melden dem Grundbuch- und Erbschaftsamt Appenzell umgehend Änderungen wie Austritte von Benutzerinnen und
@@ -141,9 +143,7 @@ Art. 7
 
 Publikation im Internet
 
-Das Amt für Geoinformation macht die nach der Bundesgesetzgebung
-ohne Interessennachweis öffentlich zugänglichen Daten des Hauptbuchs im
-Internet zugänglich. Das Erwerbsdatum wird nicht veröffentlicht.
+Das Amt für Geoinformation macht die nach der Bundesgesetzgebung ohne Interessennachweis öffentlich zugänglichen Daten des Hauptbuchs im Internet zugänglich. Das Erwerbsdatum wird nicht veröffentlicht.
 1
 
 Die Daten dürfen nur grundstücksbezogen abgerufen werden können. Innert kurzer Zeit wiederholte, grundstücksbezogene Anfragen unabhängig
@@ -185,6 +185,16 @@ Erstfassung
 
 2021-47
 
+30.08.2022
+
+30.08.2022
+
+Art. 4 Abs. 1, c)
+
+eingefügt
+
+2022-32
+
 4
 
 211.621
@@ -211,5 +221,15 @@ Erlass
 Erstfassung
 
 2021-47
+
+Art. 4 Abs. 1, c)
+
+30.08.2022
+
+30.08.2022
+
+eingefügt
+
+2022-32
 
 5
