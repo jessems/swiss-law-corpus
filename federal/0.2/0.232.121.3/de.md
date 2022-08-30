@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Abkommen von Locarno vom 8. Oktober 1968 zur Errichtung einer Internationalen Klassifikation für gewerbliche Muster und Modelle"
 lang: "de"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20200714/de/xml/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20200714-de-xml-1.xml"
+version: "2022-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20220831/de/xml/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20220831-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen von Locarno <br>zur Errichtung einer Internationalen Klassifikation <br
 
 Abgeschlossen in Locarno am 8. Oktober 1968 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1970[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1971 <br>In Kraft getreten für die Schweiz am 27. April 1971
 
-(Stand am 14. Juli 2020)
+(Stand am 31. August 2022)
 
 ###### Art. 1 Errichtung eines besonderen Verbandes; Annahme einer <br>Internationalen Klassifikation
 
@@ -230,7 +230,7 @@ Angenommen von der Konferenz von Locarno am 7. Oktober 1968
 
 5) Die Reise- und Aufenthaltskosten der Mitglieder des vorläufigen Ausschusses gehen zu Lasten der von ihnen vertretenen Länder.
 
-Geltungsbereich am 14. Juli 2020
+Geltungsbereich am 31. August 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -243,11 +243,11 @@ Geltungsbereich am 14. Juli 2020
 | Bosnien und Herzegowina | 2. Juni | 1993 N | 1. März | 1992 |
 | Bulgarien | 27. November | 2000 B | 27. Februar | 2001 |
 | China | 17. Juni | 1996 B | 19. September | 1996 |
-| Dänemark* | 27. Januar | 1971 | 27. April | 1971 |
+| Dänemark <sup>a</sup> | 27. Januar | 1971 | 27. April | 1971 |
 | Deutschland | 25. Juli | 1990 | 25. Oktober | 1990 |
 | Estland | 31. Juli | 1996 B | 31. Oktober | 1996 |
 | Finnland | 15. Februar | 1972 | 16. Mai | 1972 |
-| Frankreich | 11. August | 1975 | 13. September | 1975 |
+| Frankreich | 11. Juni | 1975 | 13. September | 1975 |
 | Französisch Guyana | 11. Juni | 1975 | 13. September | 1975 |
 | Französisch Polynesien | 11. Juni | 1975 | 13. September | 1975 |
 | Französische Süd- und <br> Antarktisgebiete | 11. Juni | 1975 | 13. September | 1975 |
@@ -259,6 +259,7 @@ Geltungsbereich am 14. Juli 2020
 | Wallis und Futuna | 11. Juni | 1975 | 13. September | 1975 |
 | Griechenland | 4. Juni | 1999 B | 4. September | 1999 |
 | Guinea | 5. August | 1996 B | 5. November | 1996 |
+| Indien | 7. Juni | 2019 B | 7. September | 2019 |
 | Iran | 12. April | 2018 | 12. Juli | 2018 |
 | Irland | 9. Juli | 1970 B | 27. April | 1971 |
 | Island | 23. Dezember | 1994 B | 9. April | 1995 |
@@ -272,6 +273,7 @@ Geltungsbereich am 14. Juli 2020
 | Kuba | 9. Juli | 1998 B | 9. Oktober | 1998 |
 | Lettland | 14. Januar | 2005 B | 14. April | 2005 |
 | Malawi | 24. Juli | 1995 B | 24. Oktober | 1995 |
+| Marokko | 22. April | 2022 | 22. Juli | 2022 |
 | Mexiko | 26. Oktober | 2000 B | 26. Januar | 2001 |
 | Moldau | 1. September | 1997 B | 1. Dezember | 1997 |
 | Mongolei | 16. März | 2001 B | 16. Juni | 2001 |
@@ -281,12 +283,16 @@ Geltungsbereich am 14. Juli 2020
 | Nordmazedonien | 23. Juli | 1993 N | 8. September | 1991 |
 | Norwegen | 27. Januar | 1971 | 27. April | 1971 |
 | Österreich | 22. Juni | 1990 | 26. September | 1990 |
+| Paraguay | 31. Mai | 2021 B | 31. August | 2021 |
+| Peru* | 18. Juli | 2022 B | 18. Oktober | 2022 |
 | Polen | 22. Oktober | 2013 B | 22. Januar | 2014 |
 | Rumänien | 31. März | 1998 B | 30. Juni | 1998 |
 | Russland* | 8. September | 1972 | 15. Dezember | 1972 |
+| Saudi-Arabien | 3. September | 2020 B | 3. Dezember | 2020 |
 | Schweden | 7. Juli | 1970 | 27. April | 1971 |
 | Schweiz | 27. Januar | 1971 | 27. April | 1971 |
 | Serbien | 14. Juni | 2001 N | 27. April | 1992 |
+| Singapur | 19. Dezember | 2019 B | 19. März | 2020 |
 | Slowakei | 30. Dezember | 1992 N | 1. Januar | 1993 |
 | Slowenien | 12. Juni | 1992 N | 25. Juni | 1991 |
 | Spanien | 10. August | 1973 | 17. November | 1973 |
@@ -300,7 +306,8 @@ Geltungsbereich am 14. Juli 2020
 | Uruguay | 19. Oktober | 1999 B | 19. Januar | 2000 |
 | Usbekistan | 19. April | 2006 B | 19. Juli | 2006 |
 | Vereinigtes Königreich | 21. Juli | 2003 B | 21. Oktober | 2003 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Insel Man | 23. Dezember | 2020 | 23. März | 2021 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges <br>Eigentum: www.wipo.int/ > Français > Sources d’information > Traités administrés par l’OMPI > Classification eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für die Färöer. |  |  |  |  |
 
 [^1]: AS 1971 377
 [^2]: SR 0.230
