@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/183"
 title: "Verordnung vom 27. Februar 2019 zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (V-NISSG)"
 short: "V-NISSG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220101-de-xml-1.xml"
+version: "2022-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220831/de/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220831-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtion
 
 (V-NISSG)
 
-vom 27. Februar 2019 (Stand am 1. Januar 2022)
+vom 27. Februar 2019 (Stand am 31. August 2022)
 
 Der Schweizerische Bundesrat,
 

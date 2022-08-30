@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/183"
 title: "Ordinanza del 27 febbraio 2019 concernente la legge federale sulla protezione dai pericoli delle radiazioni non ionizzanti e degli stimoli sonori (O-LRNIS)"
 short: "O-LRNIS"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220101-it-xml-1.xml"
+version: "2022-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220831/it/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220831-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la legge federale sulla protezione dai pericoli delle r
 
 (O-LRNIS)
 
-del 27 febbraio 2019 (Stato 1° gennaio 2022)
+del 27 febbraio 2019 (Stato 31 agosto 2022)
 
 Il Consiglio federale svizzero,
 

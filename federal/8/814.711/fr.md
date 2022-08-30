@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/183"
 title: "Ordonnance du 27 février 2019 relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (O-LRNIS)"
 short: "O-LRNIS"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220101-fr-xml-1.xml"
+version: "2022-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220831/fr/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220831-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi fédérale sur la protection<br>contre les dang
 
 (O-LRNIS)
 
-du 27 février 2019 (Etat le 1<sup>er</sup> janvier 2022)
+du 27 février 2019 (Etat le 31 août 2022)
 
 Le Conseil fédéral suisse,
 
@@ -651,7 +651,7 @@ Quiconque organise des manifestations avec des sons qui ne sont pas amplifiés p
   Si le lieu de mesure diffère du lieu de détermination, les immissions doivent être calculées par rapport à ce dernier. On notera:
   - a. que la différence de niveau sonore entre le lieu de mesure et le lieu de détermination est calculée à l’aide d’un signal défini à bande large (bruit rose/simulation de bruit à l’aide d’un programme selon la norme IEC‑60268-1:1985[^17], «Équipements pour systèmes électroacoustiques – Partie 1: Généralités») ou d’une autre méthode de calcul équivalente;
   - b. que le lieu de détermination et la différence de niveau sonore, de même que la méthode, doivent être fixés par écrit;
-  - c. que la valeur limite applicable à la manifestation est réputée respectée lors des mesures au lieu de détermination si la valeur de mesure au lieu de mesure majorée de la différence de niveau sonore est inférieure ou égale à la valeur limite.
+  - c. que la valeur limite applicable à la manifestation est réputée respectée si la valeur de mesure au lieu de mesure majorée de la différence de niveau sonore est inférieure ou égale à la valeur limite.
 
 ### 5.2 Instruments de mesure
 
