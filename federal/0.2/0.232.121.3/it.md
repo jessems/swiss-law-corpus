@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Accordo di Locarno dell'8 ottobre 1968 istitutivo di una classificazione internazionale per i disegni e modelli industriali"
 lang: "it"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20200714/it/xml/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20200714-it-xml-1.xml"
+version: "2022-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20220831/it/xml/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20220831-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Istrumento di ratificazione depositato il 27 gennaio 1971
 
 Entrato in vigore per la Svizzera il 27 aprile 1971
 
-(Stato 14 luglio 2020)
+(Stato 31 agosto 2022)
 
 ###### Art. 1 Costituzione di una Unione particolare; adozione di una classificazione internazionale
 
@@ -237,11 +237,12 @@ Adottata dalla Conferenza di Locarno il 7 ottobre 1968
 
 5) Le spese di viaggio e di soggiorno dei membri del Comitato provvisorio sono a carico dei paesi che essi rappresentano.
 
-Campo d’applicazione il 14 luglio 2020
+Campo d’applicazione il 31 agosto 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 16 ottobre | 2018 A | 16 gennaio | 2019 |
+| Arabia Saudita | 3 settembre | 2020 A | 3 dicembre | 2020 |
 | Argentina | 9 febbraio | 2009 A | 9 maggio | 2009 |
 | Armenia | 13 aprile | 0207 A | 13 luglio | 2007 |
 | Austria | 22 giugno | 1990 | 26 settembre | 1990 |
@@ -256,10 +257,11 @@ Campo d’applicazione il 14 luglio 2020
 | Corea del Sud | 17 gennaio | 2011 A | 17 aprile | 2011 |
 | Croazia | 28 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba | 9 luglio | 1998 A | 9 ottobre | 1998 |
+| Danimarca <sup>a</sup> | 27 gennaio | 1971 | 27 aprile | 1971 |
 | Danimarca<sup>*</sup> | 27 gennaio | 1971 | 27 aprile | 1971 |
 | Estonia | 31 luglio | 1996 A | 31 ottobre | 1996 |
 | Finlandia | 15 febbraio | 1972 | 16 maggio | 1972 |
-| Francia | 11 agosto | 1975 | 13 settembre | 1975 |
+| Francia | 11 giugno | 1975 | 13 settembre | 1975 |
 | Guadalupa | 11 giugno | 1975 | 13 settembre | 1975 |
 | Guayana francese | 11 giugno | 1975 | 13 settembre | 1975 |
 | Isole Wallis e Futuna | 11 giugno | 1975 | 13 settembre | 1975 |
@@ -268,11 +270,12 @@ Campo d’applicazione il 14 luglio 2020
 | Polinesia francese | 11 giugno | 1975 | 13 settembre | 1975 |
 | Riunione | 11 giugno | 1975 | 13 settembre | 1975 |
 | St. Pierre e Miquelon | 11 giugno | 1975 | 13 settembre | 1975 |
-| Territori Australi e Antartici Francesi | 11 giugno | 1975 | 13 settembre | 1975 |
+| Territori Australi e <br> Antartici Francesi | 11 giugno | 1975 | 13 settembre | 1975 |
 | Germania | 25 luglio | 1990 | 25 ottobre | 1990 |
 | Giappone | 24 giugno | 2014 A | 24 settembre | 2014 |
 | Grecia | 4 giugno | 1999 A | 4 settembre | 1999 |
 | Guinea | 5 agosto | 1996 A | 5 novembre | 1996 |
+| India | 7 giugno | 2019 A | 7 settembre | 2019 |
 | Iran | 12 aprile | 2018 | 12 luglio | 2018 |
 | Irlanda | 9 luglio | 1970 A | 27 aprile | 1971 |
 | Islanda | 23 dicembre | 1994 A | 9 aprile | 1995 |
@@ -282,6 +285,7 @@ Campo d’applicazione il 14 luglio 2020
 | Lettonia | 14 gennaio | 2005 A | 14 aprile | 2005 |
 | Macedonia del Nord | 23 luglio | 1993 S | 8 settembre | 1991 |
 | Malawi | 24 luglio | 1995 A | 24 ottobre | 1995 |
+| Marocco | 22 aprile | 2022 | 22 luglio | 2022 |
 | Messico | 26 ottobre | 2000 A | 26 gennaio | 2001 |
 | Moldova | 1° settembre | 1997 A | 1° dicembre | 1997 |
 | Mongolia | 16 marzo | 2001 A | 16 giugno | 2001 |
@@ -289,11 +293,15 @@ Campo d’applicazione il 14 luglio 2020
 | Norvegia | 27 gennaio | 1971 | 27 aprile | 1971 |
 | Paesi Bassi | 23 dicembre | 1976 | 30 marzo | 1977 |
 | Aruba | 8 novembre | 1986 | 8 novembre | 1986 |
+| Paraguay | 31 maggio | 2021 A | 31 agosto | 2021 |
+| Perù* | 18 luglio | 2022 A | 18 ottobre | 2022 |
 | Polonia | 22 ottobre | 2013 A | 22 gennaio | 2014 |
 | Regno Unito | 21 luglio | 2003 A | 21 ottobre | 2003 |
+| Isola di Man | 23 dicembre | 2020 | 23 marzo | 2021 |
 | Romania | 31 marzo | 1998 A | 30 giugno | 1998 |
 | Russia<sup>*</sup> | 8 settembre | 1972 | 15 dicembre | 1972 |
 | Serbia | 14 giugno | 2001 S | 27 aprile | 1992 |
+| Singapore | 19 dicembre | 2019 A | 19 marzo | 2020 |
 | Slovacchia | 30 dicembre | 1992 S | 1° gennaio | 1993 |
 | Slovenia | 12 giugno | 1992 S | 25 giugno | 1991 |
 | Spagna | 10 agosto | 1973 | 17 novembre | 1973 |
@@ -307,7 +315,7 @@ Campo d’applicazione il 14 luglio 2020
 | Ungheria | 28 settembre | 1973 | 1° gennaio | 1974 |
 | Uruguay | 19 ottobre | 1999 A | 19 gennaio | 2000 |
 | Uzbekistan | 19 aprile | 2006 A | 19 luglio | 2006 |
-| * Riserve e dichiarazioni. <br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet <br>dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/ > Français > Sources d’information > Traités administrés par l’OMPI > Classification, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> L’Acc. non si applica alle Isole Faroe. |  |  |  |  |
 
 [^1]: RU 1971 377
 [^2]: RS 0.230
