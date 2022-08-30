@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 5 22.05"
 title: "Règlement d’application de l’article 23 de la loi instituant la Caisse de prévoyance de l’Etat de Genève"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/218254/fr"
+version: "2022-08-31"
+source: "https://www.lexfind.ch/tolv/220775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31943"
 format: "pdf"
 ---
 
-rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituant la Caisse ...
+rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituant la Caisse de ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2020
+Dernières modifications au 31 août 2022
 
 Règlement d’application de
 l’article 23 de la loi instituant la
@@ -69,7 +69,7 @@ L’évaluation des fonctions présentant un caractère de pénibilité physique
 l’initiative de l’office du personnel de l’Etat, des autres employeurs affiliés ou de la commission technique.
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituant la Caisse ...
+rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituant la Caisse de ...
 
 Art. 7
 Modifications ultérieures
@@ -82,74 +82,80 @@ Art. 9
 Disposition transitoire
 Le présent règlement ne déploie aucun effet avant la mise en œuvre du nouveau plan de prestations de la
 Caisse de prévoyance de l’Etat de Genève selon l’article 65 de la loi.
-Annexe : Liste des activités à pénibilité physique(5)
-Agent – PI
-Agent autorité aviation (Aéroport)
-Agent de détention / appointé
-Agent d'entretien spécialisation espaces extérieurs et voirie
-(Aéroport)
-Agent d'entretien spécialisation horticulture (Aéroport)
-Agent d'exploitation centre de contrôle
-Agent d'exploitation EUR (secteur EUR/entretien réseau primaire)
-Agent d'intervention (exploitation Aïre)
-Agent de piste polyvalent
-Agent propreté et hygiène
-Agent sécurité et surveillance
+Annexe : Liste des activités à pénibilité physique(6)
+Agente et agent – PI
+Agente et agent autorité aviation (Aéroport)
+Agente et agent de détention / appointée et appointé
+Agente et agent d’entretien spécialisation espaces extérieurs et
+voirie (Aéroport)
+Agente et agent d’entretien spécialisation horticulture (Aéroport)
+Agente et agent d’exploitation centre de contrôle
+Agente et agent d'exploitation EUR (secteur EUR/entretien réseau
+primaire)
+Agente et agent d'intervention (exploitation Aïre)
+Agente et agent de piste polyvalent
+Agente et agent propreté et hygiène
+Agente et agent sécurité et surveillance
 Aide à domicile
 Aide en soins et accompagnement
-Aide familial
-Aide hospitalier
-Aide-soignant
-Ambulancier
-Animalier
-Appointé – PI
-Appointé ambulancier (Aéroport)
-Appointé sapeur-pompier professionnel (Aéroport)
-Assistant de vol – ambulancier
-Assistant en soins et santé communautaire
-Assistant sécurité publique 3
-Assistant sécurité publique 4
-Assistant technique stérilisation
-Buandier / blanchisseur
-Cantonnier
-Caporal – PI
+Aide familiale et aide familial
+Aide hospitalière et aide hospitalier
+Aide-soignante et aide-soignant
+Ambulancière et ambulancier
+Animalière et animalier
+Appointée et appointé – PI
+Appointée ambulancière et appointé ambulancier (Aéroport)
+Appointée sapeuse-pompière professionnelle et appointé sapeurpompier professionnel (Aéroport)
+Assistante de vol – ambulancière et assistant de vol – ambulancier
+Assistante et assistant en soins et santé communautaire
+Assistante et assistant sécurité publique 3
+Assistante et assistant sécurité publique 4
+Assistante et assistant technique stérilisation
+Buandière / blanchisseuse et buandier / blanchisseur
+Cantonnière et cantonnier
+Caporale et caporal – PI
 Cardiomobiliste
-Chargé de conduite et d'exploitation, niv. I (exploitation Aïre et
-St-Jean)
-Chargé de conduite et d'exploitation, niv. II (exploitation Aïre)
-Chauffeur ambulancier
-Chauffeur poids lourds
-Chef de groupe assistant de sécurité publique 3
-Chef d'équipe entretien (Aéroport)
+Chargée et chargé de conduite et d'exploitation, niv. I (exploitation
+Aïre et St-Jean)
+Chargée et chargé de conduite et d'exploitation, niv. II (exploitation
+Aïre)
+Chauffeuse ambulancière et chauffeur ambulancier
+Chauffeuse et chauffeur poids lourds
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituant la Caisse ...
-Chef d'équipe horticole (Aéroport)
-Conducteur balayeuse/gros engins
-Conducteur de pont roulant (exploitation)
-Cuisinier
-Forestier-bûcheron
-Gardien de fourrière
-Gardien principal
-Gardien principal adjoint
-Horticulteur / jardinier
-Infirmier assistant
-Infirmier diplômé
-Infirmier spécialisé
-Mécanicien sur véhicules
+rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituant la Caisse de ...
+Cheffe et chef de groupe assistante et assistant de sécurité
+publique 3
+Cheffe et chef de groupe des gardes de l'environnement
+Cheffe et chef d'équipe entretien (Aéroport)
+Cheffe et chef d'équipe horticole (Aéroport)
+Conductrice et conducteur balayeuse/gros engins
+Conductrice et conducteur de pont roulant (exploitation)
+Cuisinière et cuisinier
+Forestière-bûcheronne et forestier-bûcheron
+Garde de l'environnement
+Gardienne et gardien de fourrière
+Gardienne principale et gardien principal
+Gardienne principale adjointe et gardien principal adjoint
+Horticultrice / jardinière et horticulteur / jardinier
+Infirmière assistante et infirmier assistant
+Infirmière diplômée et infirmier diplômé
+Infirmière spécialisée et infirmier spécialisé
+Mécanicienne et mécanicien sur véhicules
 Nurse
-Pâtissier / boulanger
+Pâtissière / boulangère et pâtissier / boulanger
 Peintre en signalisation routière
-Peseur-caissier
-Préparateur en pathologie
-Sage-femme diplômée
-Sapeur-pompier professionnel (Aéroport)
-Sergent – PI
-Sous-chef (détention)
-Sous-chef section feu
-Technicien en radiologie médicale
-Transporteur brancardier
-Transporteur distributeur
+Peseuse-caissière et peseur-caissier
+Préparatrice et préparateur en pathologie
+Sage-femme diplômée et homme sage-femme diplômé
+Sapeuse-pompière professionnelle et sapeur-pompier
+professionnel (Aéroport)
+Sergente et sergent – PI
+Sous-cheffe et sous-chef (détention)
+Sous-cheffe et sous-chef section feu
+Technicienne et technicien en radiologie médicale
+Transporteuse brancardière et transporteur brancardier
+Transporteuse distributrice et transporteur distributeur
 
 RSG
 
@@ -164,6 +170,7 @@ Modifications :
 3. n.t. : annexe
 4. n.t. : annexe
 5. n.t. : annexe
+6. n.t. : annexe
 
 Date
 d'adoption
@@ -180,11 +187,13 @@ vigueur
 15.06.2016
 21.06.2017
 24.06.2020
+24.08.2022
 
 01.01.2014
 30.07.2014
 22.06.2016
 28.06.2017
 01.07.2020
+31.08.2022
 
 Source SILGENEVE PUBLIC, 3
