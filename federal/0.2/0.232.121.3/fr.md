@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels"
 lang: "fr"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20200714/fr/xml/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20200714-fr-xml-1.xml"
+version: "2022-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20220831/fr/xml/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20220831-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 27 janvier 1971
 
 Entré en vigueur pour la Suisse le 27 avril 1971
 
-(Etat le 14 juillet 2020)
+(État le 31 août 2022)
 
 ###### Art. 1 Constitution d’une Union particulière; adoption d’une classification internationale
 
@@ -236,12 +236,13 @@ Adoptée par la Conférence de Locarno le 7 octobre 1968
 
 5) Les frais de voyage et de séjour des membres du Comité provisoire sont à la charge des pays qu’ils représentent.
 
-Champ d’application le 14 juillet 2020
+Champ d’application le 31 août 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 16 octobre | 2018 A | 16 janvier | 2019 |
 | Allemagne | 25 juillet | 1990 | 25 octobre | 1990 |
+| Arabie Saoudite | 3 septembre | 2020 A | 3 décembre | 2020 |
 | Argentine | 9 février | 2009 A | 9 mai | 2009 |
 | Arménie | 13 avril | 2007 A | 13 juillet | 2007 |
 | Autriche | 22 juin | 1990 | 26 septembre | 1990 |
@@ -255,11 +256,11 @@ Champ d’application le 14 juillet 2020
 | Corée (Sud) | 17 janvier | 2011 A | 17 avril | 2011 |
 | Croatie | 28 juillet | 1992 S | 8 octobre | 1991 |
 | Cuba | 9 juillet | 1998 A | 9 octobre | 1998 |
-| Danemark* | 27 janvier | 1971 | 27 avril | 1971 |
+| Danemark <sup>a</sup> | 27 janvier | 1971 | 27 avril | 1971 |
 | Espagne | 10 août | 1973 | 17 novembre | 1973 |
 | Estonie | 31 juillet | 1996 A | 31 octobre | 1996 |
 | Finlande | 15 février | 1972 | 16 mai | 1972 |
-| France | 11 août | 1975 | 13 septembre | 1975 |
+| France | 11 juin | 1975 | 13 septembre | 1975 |
 | Guadeloupe | 11 juin | 1975 | 13 septembre | 1975 |
 | Guyana (française) | 11 juin | 1975 | 13 septembre | 1975 |
 | Îles de Wallis-et-Futuna | 11 juin | 1975 | 13 septembre | 1975 |
@@ -272,6 +273,7 @@ Champ d’application le 14 juillet 2020
 | Grèce | 4 juin | 1999 A | 4 septembre | 1999 |
 | Guinée | 5 août | 1996 A | 5 novembre | 1996 |
 | Hongrie | 28 septembre | 1973 | 1<sup>er</sup> janvier | 1974 |
+| Inde | 7 juin | 2019 A | 7 septembre | 2019 |
 | Iran | 12 avril | 2018 | 12 juillet | 2018 |
 | Irlande | 9 juillet | 1970 A | 27 avril | 1971 |
 | Islande | 23 décembre | 1994 A | 9 avril | 1995 |
@@ -282,20 +284,25 @@ Champ d’application le 14 juillet 2020
 | Lettonie | 14 janvier | 2005 A | 14 avril | 2005 |
 | Macédoine du Nord | 23 juillet | 1993 S | 8 septembre | 1991 |
 | Malawi | 24 juillet | 1995 A | 24 octobre | 1995 |
+| Maroc | 22 avril | 2022 | 22 juillet | 2022 |
 | Mexique | 26 octobre | 2000 A | 26 janvier | 2001 |
 | Moldova | 1<sup>er</sup> septembre | 1997 A | 1<sup>er</sup> décembre | 1997 |
 | Mongolie | 16 mars | 2001 A | 16 juin | 2001 |
 | Monténégro | 4 décembre | 2006 S | 3 juin | 2006 |
 | Norvège | 27 janvier | 1971 | 27 avril | 1971 |
 | Ouzbékistan | 19 avril | 2006 A | 19 juillet | 2006 |
+| Paraguay | 31 mai | 2021 A | 31 août | 2021 |
 | Pays-Bas | 23 décembre | 1976 | 30 mars | 1977 |
 | Aruba | 8 novembre | 1986 | 8 novembre | 1986 |
+| Pérou* | 18 juillet | 2022 A | 18 octobre | 2022 |
 | Pologne | 22 octobre | 2013 A | 22 janvier | 2014 |
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 31 mars | 1998 A | 30 juin | 1998 |
 | Royaume-Uni | 21 juillet | 2003 A | 21 octobre | 2003 |
+| Île de Man | 23 décembre | 2020 | 23 mars | 2021 |
 | Russie* | 8 septembre | 1972 | 15 décembre | 1972 |
 | Serbie | 14 juin | 2001 S | 27 avril | 1992 |
+| Singapour | 19 décembre | 2019 A | 19 mars | 2020 |
 | Slovaquie | 30 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 12 juin | 1992 S | 25 juin | 1991 |
 | Suède | 7 juillet | 1970 | 27 avril | 1971 |
@@ -306,7 +313,7 @@ Champ d’application le 14 juillet 2020
 | Turquie | 31 août | 1998 A | 30 novembre | 1998 |
 | Ukraine | 7 avril | 2009 A | 7 juillet | 2009 |
 | Uruguay | 19 octobre | 1999 A | 19 janvier | 2000 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/ > Français > Sources d’information > Traités administrés par l’OMPI > Classification, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’arrangement ne s’applique pas aux Îles Féroé. |  |  |  |  |
 
 [^1]: RO 1971 377
 [^2]: RS 0.230
