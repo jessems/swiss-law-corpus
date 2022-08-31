@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20190901/de/xml/fedlex-data-admin-ch-eli-cc-2004-653-20190901-de-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2004-653-20220901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne <br>über das Bachelor- und das Masterstudium
 
 (Ausbildungsverordnung ETHL)
 
-vom 14. Juni 2004 (Stand am 1. September 2019)
+vom 14. Juni 2004 (Stand am 1. September 2022)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 
@@ -44,7 +44,7 @@ Die ETHL verleiht in ihren Lehrgebieten (Sektionen oder Lehrgebieten) die folgen
 - a. Bachelor;
 - b. Master.
 
-<sup>2</sup> Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der Inhaberin. Sie ist unterschrieben vom Präsidenten oder von der Präsidentin der ETHL, vom Vizepräsidenten oder von der Vizepräsidentin für Ausbildung und vom Vorsteher oder der Vorsteherin der Sektion. Sie wird ergänzt durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und – für den Master – die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematische Ausrichtung.[^4]
+<sup>2</sup> Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der Inhaberin. Sie ist unterschrieben vom Präsidenten oder von der Präsidentin der ETHL, vom Vizepräsidenten oder von der Vizepräsidentin für akademische Angelegenheiten und vom Vorsteher oder von der Vorsteherin der Sektion. Sie wird ergänzt durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und für den Master die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematische Ausrichtung.[^4]
 
 <sup>3</sup> …[^5]
 
@@ -182,18 +182,18 @@ Anhang I
 | Master of Science MSc | Molekulare und biologische Chemie Molecular and Biological Chemistry | Chemiker/in (Dipl. Chem. ETH) |
 | Master of Science MSc | Chemieingenieurwesen und Biotechnologie Chemical Engineering and Biotechnology | Chemieingenieur/in (Dipl. Chem.-Ing. ETH) |
 | Bachelor of Science BSc | Mathematik Mathematics |  |
-| Master of Science MSc* | Mathematik Mathematics | Mathematiker/in (Dipl. Math. ETH) |
+| Master of Science MSc <sup>a</sup> | Mathematik Mathematics | Mathematiker/in (Dipl. Math. ETH) |
 | Master of Science MSc | Mathematische Wissenschaften Applied Mathematics | Mathematikingenieur/in (Dipl. Math.-Ing. ETH) |
-| Master of Science MSc EPF Lausanne – HEP Vaud** | Mathematikdidaktik Mathematics for education | Mathematikdidaktiker/in (Dipl. Math.-Did. ETH-PH) |
+| Master of Science MSc | Statistik Statistics | Statistiker/in (Dipl. Stat. ETH) |
 | Master of Science MSc | Rechnergestützte Wissenschaften Computational Science and Engineering | Ingenieur/in in rechnergestützten Wissenschaften (Dipl. Rechnerwiss.-Ing. ETH) |
 | Bachelor of Science BSc | Physik Physics |  |
 | Master of Science MSc | Physik Physics | Physiker/in (Dipl. Phys. ETH) |
 | Master of Science MSc | Physik-Wissenschaften Applied Physics | Physikingenieur/in (Dipl. Phys.-Ing. ETH) |
-| Master of Science MSc EPF Lausanne – ETH Zürich | Kerntechnik Nuclear Engineering | Kerntechnikingenieur/in (Dipl. Kerntech.-Ing. ETH) |
+| Master of Science MSc EPF Lausanne – ETH Zürich | Kerntechnik Nuclear Engineering | Kerntechnikingenieur/in (Dipl. Kerntech.-Ing. EPF-ETH) |
+| Master of Science MSc | Quantum-Wissenschaften und Ingenieurwesen Quantum Science and Engineering | Ingenieur/in im Bereich Quantum-Wissenschaften (Dipl. Quant.-Ing. ETH) |
 | Bachelor of Science BSc | Elektrotechnik Electrical and Electronic Engineering |  |
-| Master of Science MSc*** | Elektrotechnik Electrical and Electronic Engineering | Elektroingenieur/in (Dipl. El.-Ing. ETH) |
-| Master of Science MSc** | Energiemanagement und Nachhaltigkeit Energy management and Sustainability | Ingenieur/in im Bereich Energiemanagement und Nachhaltigkeit (Dipl. Ener.-Manag.-Nachh.-Ing. ETH) |
-| Master of Science MSc | Energiewissenschaft und ‑technologie Energy Science and Technology | Energieingenieur/in (Dipl. Energie-Ing. ETH) |
+| Master of Science MSc <sup>b</sup> | Elektrotechnik Electrical and Electronic Engineering | Elektroingenieur/in (Dipl. El.-Ing. ETH) |
+| Master of Science MSc | Energiewissenschaften und ‑technologie Energy Science and Technology | Energieingenieur/in (Dipl. Energie-Ing. ETH) |
 | Bachelor of Science BSc | Maschineningenieurwesen Mechanical Engineering |  |
 | Master of Science MSc | Maschineningenieurwesen Mechanical Engineering | Maschineningenieur/in (Dipl. Masch.-Ing. ETH) |
 | Bachelor of Science BSc | Mikrotechnik Microengineering |  |
@@ -203,18 +203,18 @@ Anhang I
 | Master of Science MSc | Werkstoffe Materials Science and Engineering | Werkstoffingenieur/in (Dipl. Werkstoff-Ing. ETH) |
 | Bachelor of Science BSc | Informatik Computer Science |  |
 | Master of Science MSc | Informatik Computer Science | Informatikingenieur/in (Dipl. Informatik-Ing. ETH) |
-| Master of Science MSc EPF Lausanne – ETH Zürich | Informatik – Cyber <br>Security Computer Science – <br>Cyber Security | Ingenieur/in im Bereich Cyber Security (Dipl. Cyber-Sec.-Ing. ETH) |
+| Master of Science MSc EPF Lausanne – ETH Zürich | Informatik – Cybersicherheit Computer Science – Cyber Security | Ingenieur/in im Bereich Cybersicherheit (Dipl. Cybersich.-Ing. EPF-ETH) |
 | Bachelor of Science BSc | Kommunikationssysteme Communication Systems |  |
 | Master of Science MSc | Kommunikationssysteme Communication Systems | Kommunikationssystemingenieur/in (Dipl. Kom.-Syst.-Ing. ETH) |
-| Master of Science MSc | Data Science | Datascienceingenieur/in (Dipl. Datasc-Ing. ETH) |
+| Master of Science MSc | Data Science | Datascience-Ingenieur/in (Dipl. Datasc.-Ing. ETH) |
 | Bachelor of Science BSc | Lebenswissenschafteningenieurwesen Life Sciences Engineering |  |
 | Master of Science MSc | Lebenswissenschafteningenieurwesen Life Sciences Engineering | Ingenieur/in in Lebenswissenschaften (Dipl. Lebenswiss.-Ing. ETH) |
-| Master of Science MSc** | Lebenswissenschaften und Technologie Life Sciences and Technology | Ingenieur/in in Lebenswissenschaften und Technologie (Dipl. Lebenswiss. & Technol.-Ing. ETH) |
-| Master of Science MSc** | Bioingenieurwesen Bioengineering | Ingenieur/in Bioingenieurwesen (Dipl. Bio.-Ing. ETH) |
+| Master of Science MSc | Neuro-X | Ingenieur/in im Bereich Neuro-X (Dipl. Neuro-X.-Ing. ETH) |
 | Master of Science MSc | Finanzingenieurwesen Financial Engineering | Ingenieur/in im Bereich Finanzen (Dipl. Finanz-Ing. ETH) |
 | Master of Science MSc | Management, Technologie und Unternehmensführung Management, Technology and Entrepreneurship | Ingenieur/in im Bereich Management, Technologie und Unternehmensführung (Dipl. Manag.-Techn.-Ing. ETH) |
+| Master of Science MSc <sup>c</sup> ETH Lausanne – Universität Lausanne - IMD | Nachhaltiges Management und Technologie Sustainable Management and Technology | Ingenieur/in im Bereich Nachhaltiges Management und Technologie (Dipl. Nachhalt.-Manag.-Tech.-Ing. ETH-UNIL-IMD) |
 | Master of Science MSc | Digitale Geisteswissenschaften Digital Humanities | Ingenieur/in in digitalen Geisteswissenschaften (Dipl. Digit.-Hum.-Ing. ETH) |
-| * Master zu 90 ECTS-Kreditpunkten (Masterstufe im Umfang von 60 Kreditpunkten); die anderen Master umfassen 120 Kreditpunkte (Masterstufe im Umfang von 90 Kreditpunkten).** Dieser Master wird aufgehoben und nimmt keine neuen Kandidatinnen/Kandidaten mehr auf.*** Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in integrierten Systemen» beinhaltet; der Studiengang führt zum Master of Science in Elektrotechnik und wird gemeinsam mit dem Politecnico di Torino und dem Institut polytechnique de Grenoble vergeben. |  |  |
+| a Master zu 90 ECTS-Kreditpunkten (Masterstufe im Umfang von 60 Kreditpunkten); die anderen Master umfassen 120 Kreditpunkte (Masterstufe im Umfang von 90 Kreditpunkten).b Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in integrierten Systemen» bietet; der Studiengang führt zum Master of Science in Elektrotechnik und wird gemeinsam mit dem Politecnico di Torino und dem Institut polytechnique de Grenoble vergeben.c Master-Abschluss der gemeinsam mit der Universität Lausanne und dem International Institute for Management Development ab dem 1. September 2021 vergeben wird. |  |  |
 
 Anhang II
 
@@ -229,7 +229,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^1]: SR 414.110.37
 [^2]: SR 414.110.422.3
 [^3]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit 23. Okt. 2006 (AS 2006 3307).
-[^4]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3975).
+[^4]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 28. Juli 2022, in Kraft seit 1. Sept. 2022 (AS 2022 441).
 [^5]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
 [^6]: SR 414.132.2
 [^7]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).

@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20190901/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20190901-it-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20220901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla formazione che porta al bachelor e al master<br>presso il Pol
 
 (Ordinanza sulla formazione al PFL)
 
-del 14 giugno 2004 (Stato 1° settembre 2019) (Stato 1° settembre 2019)
+del 14 giugno 2004 (Stato 1° settembre 2022) (Stato 1° settembre 2022)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 
@@ -44,9 +44,9 @@ Nei suoi campi di studio (sezioni o campi) il PFL rilascia i titoli seguenti:[^3
 - a. il bachelor;
 - b. il master.
 
-<sup>2</sup> I titoli sono muniti del sigillo del PFL e recano il nome del titolare. Sono firmati dal presidente del PFL, dal vicepresidente per l’educazione del PFL e dal direttore di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo. Nei titoli è indicato il campo di studio e, per il master, la designazione professionale del titolare come pure un eventuale indirizzo particolare.[^4]
+<sup>2</sup> I titoli sono muniti del sigillo del PFL e recano il nome del titolare. Sono firmati dal presidente del PFL, dal vicepresidente per gli affari accademici e dal direttore di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo. Nei titoli è indicato il campo di studio e, per il master, la designazione professionale del titolare come pure un eventuale indirizzo particolare [^4]
 
-<sup>3</sup> …[^5]
+<sup>3</sup> ...[^5]
 
 <sup>4</sup> I titolari di un diploma del PFL (art. 15 cpv. 1) sono autorizzati a qualificarsi come titolari di un master del PFL (allegato I).
 
@@ -81,7 +81,7 @@ Il bachelor del PFL si suddivide in due tappe formative:
 - a. il ciclo propedeutico;
 - b. il ciclo bachelor.
 
-<sup>2</sup> …[^11]
+<sup>2</sup> ...[^11]
 
 ###### Art. 7 Ciclo propedeutico
 
@@ -114,7 +114,7 @@ Il master si suddivide in due tappe formative:
 - a. il ciclo master;
 - b. il progetto di master.
 
-<sup>2</sup> …[^16]
+<sup>2</sup> ...[^16]
 
 ###### Art. 10 Ciclo master
 
@@ -170,7 +170,7 @@ Allegato I
 
 # Titoli e designazioni professionali
 
-| Bachelor e master | Sezione/Campo | Designazione professionale del titolare del master |
+| Bachelor e master | Sezione/Campo | Designazione professionale <br>del titolare del master |
 |---|---|---|
 | Bachelor of Science BSc | Architettura Architecture |  |
 | Master of Science MSc | Architettura Architecture | Architetto (arch. dipl. PF) |
@@ -182,17 +182,17 @@ Allegato I
 | Master of Science MSc | Chimica molecolare e biologica Molecular and Biological Chemistry | Chimico (chim. dipl. PF) |
 | Master of Science MSc | Ingegneria chimica e biotecnologie Chemical Engineering and Biotechnology | Ingegnere chimico (ing. chim. dipl. PF) |
 | Bachelor of Science BSc | Matematica Mathematics |  |
-| Master of Science MSc* | Matematica Mathematics | Matematico (mat. dipl. PF) |
+| Master of Science MSc<sup>a</sup> | Matematica Mathematics | Matematico (mat. dipl. PF) |
 | Master of Science MSc | Ingegneria matematica Applied Mathematics | Ingegnere matematico (ing. mat. dipl. PF) |
-| Master of Science MSc** PF Losanna – HEP Vaud | Matematica per l’insegnamento Mathematics for education | Matematico per l’insegnamento (mat. ins. dipl. PF-HEP) |
-| Master of Science MSc | Scienze e ingegneria computazionali Computational Science and Engineering | Ingegnere in scienze computazionali (ing. sc. comput. dipl. PF) |
+| Master of Science MSc | Statistica<br>Statistics | Statistico<br>(stat. dipl. PF) |
+| Master of Science MSc | Scienza e ingegneria computazionali Computational Science and Engineering | Ingegnere in scienza computazionale (ing. sc. comput. dipl. PF) |
 | Bachelor of Science BSc | Fisica Physics |  |
 | Master of Science MSc | Fisica Physics | Fisico (fis. dipl. PF) |
 | Master of Science MSc | Ingegneria fisica Applied Physics | Ingegnere fisico (ing. fis. dipl. PF) |
-| Master of Science MSc PF Losanna – PF Zurigo | Ingegneria nucleare Nuclear Engineering | Ingegnere nucleare (ing. nucl. dipl. PF) |
+| Master of Science MSc PF Losanna – PF Zurigo | Ingegneria nucleare Nuclear Engineering | Ingegnere nucleare (ing. nucl. dipl. PFL-PFZ) |
+| Master of Science MSc | Scienza e ingegneria quantistiche<br>Quantum Science and Engineering | Ingegnere in scienza quantistica<br>(ing. quant. dipl. PF) |
 | Bachelor of Science BSc | Ingegneria elettrica e elettronica Electrical and Electronic Engineering |  |
-| Master of Science MSc*** | Ingegneria elettrica e elettronica Electrical and Electronic Engineering | Ingegnere elettronico (ing. el. dipl. PF) |
-| Master of Science MSc** | Gestione dell’energia e sostenibilità Energy management and Sustainability | Ingegnere in gestione dell’energia e sostenibilità (ing. ener. gest. sost. dipl. PF) |
+| Master of Science MSc<sup>b</sup> | Ingegneria elettrica e elettronica Electrical and Electronic Engineering | Ingegnere elettronico (ing. el. dipl. PF) |
 | Master of Science MSc | Scienza e tecnologie dell’energia Energy Science and Technology | Ingegnere in energia (ing. ener. dipl. PF) |
 | Bachelor of Science BSc | Ingegneria meccanica Mechanical Engineering |  |
 | Master of Science MSc | Ingegneria meccanica Mechanical Engineering | Ingegnere meccanico (ing. mecc. dipl. PF) |
@@ -203,18 +203,18 @@ Allegato I
 | Master of Science MSc | Scienza e ingegneria dei materiali Materials Science and Engineering | Ingegnere in scienza dei materiali (ing. sc. mat. dipl. PF) |
 | Bachelor of Science BSc | Informatica Computer Science |  |
 | Master of Science MSc | Informatica Computer Science | Ingegnere informatico (ing. inf. dipl. PF) |
-| Master of Science MSc PF Losanna – PF Zurigo | Informatica – Cibersicurezza Computer Science – Cyber Security | Ingegnere in cibersicurezza (ing. cibersic. dipl. PF) |
+| Master of Science MSc PF Losanna – PF Zurigo | Informatica – Cibersicurezza Computer Science –Cyber Security | Ingegnere in cibersicurezza (ing. cibersic. dipl. PFL‑PFZ) |
 | Bachelor of Science BSc | Sistemi di comunicazione Communication Systems |  |
 | Master of Science MSc | Sistemi di comunicazione Communication Systems | Ingegnere in sistemi di comunicazione (ing. sist. com. dipl. PF) |
 | Master of Science MSc | Data Science | Ingegnere in data science (ing. data sc. dipl. PF) |
 | Bachelor of Science BSc | Ingegneria delle scienze della vita Life Sciences Engineering |  |
 | Master of Science MSc | Ingegneria delle scienze della vita Life Sciences Engineering | Ingegnere in scienze della vita (ing. sc. della vita dipl. PF) |
-| Master of Science MSc** | Scienze e tecnologie della vita Life Sciences and Technology | Ingegnere in scienze e tecnologie della vita (ing. sc. e tecn. della vita dipl. PF) |
-| Master of Science MSc** | Bioingegneria Bioengineering | Ingegnere in bioingegneria (ing. bioing. dipl. PF) |
+| Master of Science MSc | Neuro-X | Ingegnere in neuro-X<br>(neuro-X-ing. dipl. PF) |
 | Master of Science MSc | Ingegneria finanziaria Financial Engineering | Ingegnere finanziario (ing. fin. dipl. PF) |
 | Master of Science MSc | Gestione, tecnologia e imprenditoria Management, Technology and Entrepreneurship | Ingegnere in gestione, tecnologia e imprenditoria (ing. gest. tecn. imp. dipl. PF) |
+| Master of Science MSc<sup>c</sup> PF Losanna – Università di Losanna – IMD | Gestione sostenibile e tecnologia Sustainable Management and Technology | Ingegnere in gestione sostenibile e tecnologia (ing. manag. sust. dipl. <br>PFL-UNIL-IMD) |
 | Master of Science MSc | Informatica umanistica Digital Humanities | Ingegnere in informatica umanistica (ing. inf. uman. dipl. PF) |
-| * per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120 crediti (per il ciclo master 90 crediti).** master che sta finendo e che non accetta più nuovi candidati.*** master che offre anche un percorso di formazione specialistica in micro e nanotecnologie per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e elettronica conferito in comune con il Politecnico di Torino e l’Institut polytechnique de Grenoble. |  |  |
+| a Per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120 crediti (per il ciclo master 90 crediti) b Master che offre anche un percorso di formazione specialistica in micro e nanotecnologie per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e elettronica conferito in comune con il Politecnico di Torino e l’Institut polytechnique de Grenoblec Master conferito in comune con l’Università di Losanna e l’International Institute for Management Development, a partire dal 1° settembre 2021 |  |  |
 
 Allegato II
 
@@ -224,12 +224,12 @@ Allegato II
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^21]
+...[^21]
 
 [^1]: RS 414.110.37
 [^2]: RS 414.110.422.3
 [^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal 23 ott. 2006 (RU 2006 3307).
-[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2017, in vigore dal 1° set. 2017 (RU 2017 3975).
+[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 28 lug. 2022, in vigore dal 1° set. 2022 (RU 2022 441).
 [^5]: Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
 [^6]: RS 414.132.2
 [^7]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
