@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.422.4"
 title: "Reglement zum Joint Degree Masterstudiengang Fachdidaktik Künste an der Pädagogischen Hochschule Zürich und der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-02-01"
-source: "https://zh.odat.ch/cc/414.422.4-100.html"
+version: "2022-09-01"
+source: "https://zh.odat.ch/cc/414.422.4-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24069"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ Dieses Reglement regelt den spezialisierten Joint Degree Masterstudiengang Fachd
 
 ###### § 2 Trägerschaft
 
-<sup>1</sup> Die PHZH und die ZHdK sind gemeinsam Träger des Studiengangs, wobei der Studiengang administrativ dem Prorektorat Ausbildung der PHZH angegliedert ist. Leading House ist die PHZH.
+<sup>1</sup> Die PHZH und die ZHdK sind gemeinsam Träger des Studiengangs, wobei der Studiengang administrativ der Abteilung Master Fachdidaktik des Prorektorats Ausbildung der PHZH angegliedert ist. Leading House ist die PHZH.[^4]
 
 <sup>2</sup> Einzelheiten zu Trägerschaft und Gremien sind in einer gemeinsamen Vereinbarung geregelt.
 
@@ -40,9 +40,9 @@ Der Studiengang hat das Ziel, die Studierenden für den Unterricht an pädagogis
 
 Die PHZH und die ZHdK verleihen für einen erfolgreich absolvierten Studiengang gemeinsam den akademischen Titel «Master of Arts PHZH ZHdK in Fachdidaktik Bildnerisches Gestalten» bzw. «Master of Arts PHZH ZHdK in Fachdidaktik Musik». Die englische Übersetzung lautet «Master of Arts PHZH ZHdK in Fine Arts and Design Education» bzw. «Master of Arts PHZH ZHdK in Music Education».
 
-###### § 5 Studienplan
+###### § 5[^4] Studienplan
 
-Die PHZH und die ZHdK erlassen je einen identischen Studienplan für den Studiengang, worin die vorliegenden Regelungen zu den Zulassungsbedingungen, zum Zulassungsverfahren, zu den Anforderungen für den Masterabschluss, den Modalitäten der Prüfungen und Leistungsnachweise sowie zur Vergabe von Kreditpunkten nach dem Europäischen Kreditpunktetransfer- und Akkumulierungssystem (European Credit Transfer and Accumulation System, ECTS) ausgeführt werden.
+Die PHZH und die ZHdK erlassen je einen identischen Studienplan für den Studiengang, worin die vorliegenden Regelungen zu den Zulassungsbedingungen, dem Zulassungsverfahren, den Anforderungen für den Masterabschluss, den Modalitäten der Leistungsnachweise sowie der Vergabe von Kreditpunkten nach dem Europäischen Kreditpunktetransfer- und Akkumulierungssystem (European Credit Transfer and Accumulation System [ECTS]) ausgeführt werden.
 
 ###### § 6 Lenkungsausschuss
 
@@ -64,7 +64,7 @@ Die PHZH und die ZHdK erlassen je einen identischen Studienplan für den Studien
 
 <sup>1</sup> Die Prorektorin oder der Prorektor des Prorektorats Ausbildung der PHZH bezeichnet in Absprache mit der ZHdK eine Studiengangleitung.
 
-<sup>2</sup> Die Studiengangleitung ist verantwortlich für die operationelle Führung des Studiengangs und vertritt ihn nach aussen.
+<sup>2</sup> Die Studiengangleitung ist verantwortlich für die operative Führung des Studiengangs und vertritt ihn nach aussen.[^4]
 
 <sup>3</sup> Die Aufgaben der Studiengangleitung sind namentlich:
 
@@ -78,7 +78,7 @@ Die PHZH und die ZHdK erlassen je einen identischen Studienplan für den Studien
 
 ###### § 8 Studiengebühren
 
-Die Studiengebühren richten sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^4] und der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich[^5].
+Die Studiengebühren richten sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^5] und der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich[^6].
 
 # B. Zulassung
 
@@ -86,27 +86,33 @@ Die Studiengebühren richten sich nach der Verordnung über die Studiengebühren
 
 Die Bewerbung zur Zulassung erfolgt bei der PHZH. Die PHZH publiziert die Anmeldeformalitäten und legt fest, welche Dokumente der Bewerbung beizulegen sind.
 
-###### § 10 Fachliche Voraussetzungen
+###### § 10[^4] Fachliche Voraussetzungen
 
-<sup>1</sup> Die Zulassung zum Studium setzt einen der folgenden schweizerischen Abschlüsse voraus:
+<sup>1</sup> Die Zulassung zum Studium mit dem Profil Bildnerisches Gestalten setzt einen der folgenden schweizerischen Abschlüsse voraus:
 
-- a. einen Bachelor- oder Masterabschluss einer Fachhochschule in einer der Studienrichtungen Musik, Bildende Kunst, Produkt- und Industriedesign, Vermittlung in Kunst und Design oder Visuelle Kommunikation,
-- b. einen Bachelor- oder Masterabschluss einer pädagogischen Hochschule mit Musik oder Bildnerischem Gestalten im Profil,
+- a. einen Bachelor- oder Masterabschluss einer Pädagogischen Hochschule mit Bildnerischem Gestalten im Profil,
+- b. einen Bachelor- oder Masterabschluss einer Fachhochschule in einer der Studienrichtungen Bildende Kunst, Vermittlung in Kunst und Design oder Visuelle Kommunikation oder
 - c. einen universitären Bachelor- oder Masterabschluss in Erziehungswissenschaft.
 
-<sup>2</sup> Eine Zulassung ist auch mit einem den oben genannten Abschlüssen gleichwertigen schweizerischen oder ausländischen Abschluss möglich.
+<sup>2</sup> Die Zulassung zum Studium mit dem Profil Musik setzt einen der folgenden schweizerischen Abschlüsse voraus:
 
-<sup>3</sup> Über die Zulassung entscheidet der Lenkungsausschuss.
+- a. einen Bachelor- oder Masterabschluss einer Pädagogischen Hochschule mit Musik im Profil,
+- b. einen Bachelor- oder Masterabschluss einer Fachhochschule in der Studienrichtung Musik oder
+- c. einen universitären Bachelor- oder Masterabschluss in Erziehungswissenschaft.
 
-<sup>4</sup> Die Zulassung zum Studium gilt unter der Bedingung, dass der Masterstudiengang zustande kommt. Der Entscheid über die Durchführung des Studiengangs wird durch die Prorektorin oder den Prorektor des Prorektorats Ausbildung der PHZH gefällt.
+<sup>3</sup> Eine Zulassung ist auch mit einem den oben genannten Abschlüssen gleichwertigen schweizerischen oder ausländischen Abschluss möglich.
 
-<sup>5</sup> In begründeten Ausnahmefällen kann nach positivem Zulassungsentscheid der Studienbeginn für das dem Zulassungsverfahren folgende Jahr vereinbart werden.
+<sup>4</sup> Über die Zulassung entscheidet der Lenkungsausschuss.
+
+<sup>5</sup> Die Zulassung zum Studium gilt unter der Bedingung, dass der Masterstudiengang zustande kommt. Der Entscheid über die Durchführung des Studiengangs wird durch die Prorektorin oder den Prorektor des Prorektorats Ausbildung der PHZH gefällt.
+
+<sup>6</sup> In begründeten Ausnahmefällen kann nach positivem Zulassungsentscheid der Studienbeginn für das dem Zulassungsverfahren folgende Jahr vereinbart werden.
 
 ###### § 11 Zulassungshindernisse
 
 Wer an der PHZH, der ZHdK oder an einer anderen Hochschule in einem gleichen oder gleichartigen Studiengang endgültig abgewiesen worden ist, wird nicht zugelassen.
 
-###### § 12 Auflagen
+###### § 12[^4] Auflagen
 
 <sup>1</sup> Je nach Vorbildung sind ergänzende Studienleistungen im Umfang von bis zu 60 Kreditpunkten zu erbringen. Diese werden als Auflagen im individuellen Studienprogramm festgelegt.
 
@@ -114,22 +120,27 @@ Wer an der PHZH, der ZHdK oder an einer anderen Hochschule in einem gleichen ode
 
 <sup>3</sup> Durch Auflagen entstehende Kosten gehen zulasten der Studentin oder des Studenten und sind gesondert nach Massgabe der für die beanspruchten Angebote geltenden Gebührenregelung abzugelten.
 
-<sup>4</sup> Die Auflagen sind bis Ende des ersten Studienjahres vollständig zu erfüllen.
+<sup>4</sup> Mit den Modulen des Masterstudiums darf erst begonnen werden, wenn mindestens 45 Kreditpunkte an künstlerisch-gestalterischen bzw. musikalischen Grundlagen nachgewiesen werden können. Die restlichen Auflagen können parallel zum Masterstudium erarbeitet werden.
 
-###### § 13 Verfahren zur Festlegung der Auflagen
+<sup>5</sup> Die Auflagen müssen vor Beginn der Masterarbeit vollständig erfüllt sein.
 
-<sup>1</sup> Die Studiengangleitung bestimmt für jedes Profil eine zweiköpfige Prüfungskommission für das Verfahren zur Festlegung der Auflagen, bestehend aus Mitgliedern des Lenkungsausschusses und/oder Dozierenden des Studiengangs.
+###### § 13[^4] Verfahren zur Festlegung der Auflagen
 
-<sup>2</sup> Das Verfahren zur Festlegung der Auflagen für das Profil Musik enthält ein individuelles Aufnahmegespräch mit der Prüfungskommission und eine praktische Prüfung. Dazu hat die Kandidatin oder der Kandidat vorgängig eine Dokumentation ihrer bzw. seiner künstlerischen Arbeit einzureichen.
+<sup>1</sup> Die Studiengangleitung bestimmt für jedes Profil eine zweiköpfige Prüfungskommission für das Verfahren zur Festlegung der Auflagen, bestehend aus Mitgliedern des Lenkungsausschusses.
 
-<sup>3</sup> Die praktische Prüfung für das Profil Musik besteht aus den folgenden Teilen:
+<sup>2</sup> Das Verfahren zur Festlegung der Auflagen für das Profil Bildnerisches Gestalten besteht aus den folgenden Schritten:
 
-- a. künstlerisch-musikalische Performance,
-- b. musikalische Anleitung einer Gruppe in einer didaktischen Sequenz.
+- a. Die Prüfungskommission beurteilt gestalterische Arbeiten der Kandidatin oder des Kandidaten.
+- b. Auf der Grundlage dieser Beurteilung formuliert die Prüfungskommission einen Vorschlag zuhanden des Lenkungsausschusses für die Art und den Umfang der individuellen künstlerisch-gestalterischen Auflagen.
+- c. Der Lenkungsausschuss legt auf der Grundlage des Vorschlags der Prüfungskommission die Art und den Umfang der individuellen künstlerisch-gestalterischen Auflagen fest.
 
-<sup>4</sup> Das Verfahren zur Festlegung der Auflagen für das Profil Bildnerisches Gestalten enthält ein individuelles Aufnahmegespräch mit der Prüfungskommission und eine Beurteilung der gestalterischen Arbeit der Kandidatin oder des Kandidaten durch die Prüfungskommission. Dazu hat die Kandidatin oder der Kandidat vorgängig eine Dokumentation der künstlerischen Arbeit sowie Arbeitsproben einzureichen.
+<sup>3</sup> Das Verfahren zur Festlegung der Auflagen für das Profil Musik besteht aus den folgenden Schritten:
 
-<sup>5</sup> Die Beurteilung erfolgt insbesondere nach Massgabe folgender Kriterien:
+- a. Die Prüfungskommission beurteilt eine musikalische Performance der Kandidatin oder des Kandidaten.
+- b. Auf der Grundlage dieser Beurteilung formuliert die Prüfungskommission einen Vorschlag zuhanden des Lenkungsausschusses für die Art und den Umfang der individuellen musikalisch-künstlerischen Auflagen.
+- c. Der Lenkungsausschuss legt auf der Grundlage des Vorschlags der Prüfungskommission die Art und den Umfang der individuellen musikalisch-künstlerischen Auflagen fest.
+
+<sup>4</sup> Die Beurteilung erfolgt insbesondere nach Massgabe folgender Kriterien:
 
 - a. künstlerisches Potenzial,
 - b. konzeptionelle Fähigkeiten,
@@ -151,13 +162,13 @@ Studierende, die nach diesem Reglement studieren, müssen an der PHZH immatrikul
 
 <sup>1</sup> Der Studiengang besteht aus den Ausbildungsbereichen Fachdidaktik, Erziehungswissenschaft und Berufspraxis.
 
-<sup>2</sup> Im Rahmen der Berufspraxis sind drei Unterrichtspraktika und ein begleitendes Seminar, in den übrigen Ausbildungsbereichen Module zu absolvieren.
+<sup>2</sup> ...[^7]
 
 ###### § 17 Masterarbeit
 
-<sup>1</sup> Der Studiengang umfasst eine Masterarbeit im Umfang von 30 Kreditpunkten. Sie ist eine wissenschaftliche, durch die Studentin oder den Studenten selbstständig abzufassende Arbeit, die ein Thema der Fachdidaktik Künste behandelt.
+<sup>1</sup> Der Studiengang umfasst eine Masterarbeit im Umfang von 30 Kreditpunkten. Sie ist eine wissenschaftliche, durch die Studentin oder den Studenten selbstständig abzufassende Arbeit, die ein Thema der Fachdidaktik Bildnerisches Gestalten bzw. Fachdidaktik Musik behandelt.[^4]
 
-<sup>2</sup> Die Masterarbeit wird durch eine am Studiengang Fachdidaktik Künste beteiligte Dozentin oder einen beteiligten Dozenten der PHZH oder der ZHdK betreut.
+<sup>2</sup> Die Masterarbeit wird durch eine Dozentin oder einen Dozenten der ZHdK, der PHZH oder einer anderen Pädagogischen Hochschule betreut.[^4]
 
 <sup>3</sup> Die Frist für das Verfassen der Masterarbeit beträgt zwölf Monate. In begründeten Fällen kann der Lenkungsausschuss die Frist verlängern.
 
@@ -179,7 +190,7 @@ Noten werden einmal im Semester erwahrt.
 
 <sup>2</sup> Eine aufgrund unredlichen Verhaltens erwirkte Zulassung wird durch den Lenkungsausschuss widerrufen. Er entscheidet über die Folgen für die erworbenen Kreditpunkte.
 
-<sup>3</sup> Bei unredlichem Verhalten während des Studiums erklärt die Rektorin oder der Rektor der PHZH den betroffenen Leistungsnachweis oder die Masterarbeit für ungültig. Damit gilt der entsprechende Leistungsnachweis oder die Masterarbeit als nicht bestanden. Gleichzeitig entscheidet die Rektorin oder der Rektor aufgrund der Angaben des Lenkungsausschusses über die Einleitung eines Disziplinarverfahrens. Dieses richtet sich nach der Verordnung zum Fachhochschulgesetz[^6].
+<sup>3</sup> Bei unredlichem Verhalten während des Studiums erklärt die Rektorin oder der Rektor der PHZH den betroffenen Leistungsnachweis oder die Masterarbeit für ungültig. Damit gilt der entsprechende Leistungsnachweis oder die Masterarbeit als nicht bestanden. Gleichzeitig entscheidet die Rektorin oder der Rektor aufgrund der Angaben des Lenkungsausschusses über die Einleitung eines Disziplinarverfahrens. Dieses richtet sich nach der Verordnung zum Fachhochschulgesetz[^8].
 
 <sup>4</sup> Wurde ein Mastertitel aufgrund unredlichen Verhaltens bereits erteilt, wird dieser durch den Lenkungsausschuss für ungültig erklärt. Bereits ausgestellte Urkunden werden eingezogen.
 
@@ -187,7 +198,7 @@ Noten werden einmal im Semester erwahrt.
 
 <sup>1</sup> Verfügungen und Beschlüsse im Zusammenhang mit dem Studiengang ergehen durch die Rektorin oder den Rektor der PHZH, die Prorektorin oder den Prorektor Ausbildung der PHZH, die Studiengangleitung oder den Lenkungsausschuss.
 
-<sup>2</sup> Sie können nach Massgabe des Verwaltungsrechtspflegegesetzes[^7] bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
+<sup>2</sup> Sie können nach Massgabe des Verwaltungsrechtspflegegesetzes[^9] bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
 
 # D. Module (Lerneinheiten), Leistungsnachweise und Kreditpunkte
 
@@ -229,7 +240,7 @@ Die Studierenden werden zu einem Modul zugelassen, sofern sie für das betreffen
 
 ###### § 29 Bestehen und Wiederholung
 
-<sup>1</sup> Ein Modul gilt als bestanden, wenn der dazugehörige Leistungsnachweis auf der Notenskala 1 bis 6 mit einer genügenden Note oder mit «bestanden» bewertet worden ist. Noten unter 4 sind ungenügend. Halbe und Viertelnoten sind zulässig. Kreditpunkte werden vollständig oder nicht vergeben.
+<sup>1</sup> Ein Modul gilt als bestanden, wenn der dazugehörige Leistungsnachweis auf der Notenskala 1 bis 6 mit einer genügenden Note oder mit «bestanden» bewertet worden ist. Noten unter 4 sind ungenügend. Halbe Noten sind zulässig. Kreditpunkte werden vollständig oder nicht vergeben.[^4]
 
 <sup>2</sup> Nicht bestandene Module können einmal wiederholt werden. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden, kann es mit Wiederholungsmöglichkeit einmal durch ein anderes Modul ersetzt werden.
 
@@ -251,19 +262,15 @@ Die Studierenden werden zu einem Modul zugelassen, sofern sie für das betreffen
 
 Der Titel «Master of Arts PHZH ZHdK in Fachdidaktik Bildnerisches Gestalten» bzw. «Master of Arts PHZH ZHdK in Fachdidaktik Musik» wird verliehen, wenn alle reglementarischen Bedingungen erfüllt sind.
 
-###### § 32 Gesamtnote
+###### § 32[^7]
 
-<sup>1</sup> Die Gesamtnote ergibt sich aus dem nach Kreditpunkten gewichteten Mittel aller für den Masterabschluss erforderlichen, benoteten Module. Sie wird auf Viertelnoten gerundet.
+###### § 33[^4] Datenabschrift
 
-<sup>2</sup> Noten angerechneter Vorleistungen werden in der Gesamtnote nicht berücksichtigt.
+<sup>1</sup> Die Datenabschrift gilt als Ausweis über den bestandenen Masterabschluss.
 
-###### § 33 Notenausweis
+<sup>2</sup> In der Datenabschrift werden die Ergebnisse sämtlicher für den Masterabschluss angerechneten Module aufgeführt. Ferner werden mit entsprechender Kennzeichnung alle an der PHZH und der ZHdK bestandenen, aber nicht für den Masterabschluss angerechneten Module ausgewiesen.
 
-<sup>1</sup> Der Notenausweis gilt als Ausweis über den bestandenen Masterabschluss. Die Aushändigung erfolgt nach der Erwahrung der Gesamtnote.
-
-<sup>2</sup> Im Notenausweis werden die Ergebnisse sämtlicher für den Masterabschluss angerechneten Module, die Lehranteile der beteiligten Hochschulen inhaltlich und umfangmässig in ECTS-Punkten sowie die dabei erzielte Gesamtnote aufgeführt. Ferner werden mit entsprechender Kennzeichnung alle an der PHZH und der ZHdK bestandenen, aber nicht für den Masterabschluss angerechneten Module ausgewiesen.
-
-<sup>3</sup> Der Notenausweis wird in deutscher Sprache ausgestellt, auf Gesuch wird mit dem Notenausweis eine englische Übersetzung ausgehändigt.
+<sup>3</sup> Die Datenabschrift wird in deutscher und englischer Sprache ausgestellt.
 
 ###### § 34 Diplomurkunde
 
@@ -282,10 +289,17 @@ Der Titel «Master of Arts PHZH ZHdK in Fachdidaktik Bildnerisches Gestalten» b
 
 <sup>2</sup> Der Diplomzusatz wird in deutscher und englischer Sprache ausgestellt.
 
+###### § 36[^10] Übergangsbestimmung zur Änderung vom 31. Mai 2022
+
+Für Studierende, die das Studium vor dem Herbstsemester 2022/2023 aufgenommen haben, gilt das bisherige Recht.
+
 [^1]: OS 73, 101; Begründung siehe ABl 2017-12-29.
 [^2]: Inkrafttreten: 1. Februar 2018.
 [^3]: LS 414.10.
-[^4]: LS 414.20.
-[^5]: LS 414.410.5.
-[^6]: LS 414.101.
-[^7]: LS 175.2.
+[^4]: Fassung gemäss B vom 31. Mai 2022 (OS 77, 357; ABl 2022-06-24). In Kraft seit 1. September 2022.
+[^5]: LS 414.20.
+[^6]: LS 414.410.5.
+[^7]: Aufgehoben durch B vom 31. Mai 2022 (OS 77, 357; ABl 2022-06-24). In Kraft seit 1. September 2022.
+[^8]: LS 414.101.
+[^9]: LS 175.2.
+[^10]: Eingefügt durch B vom 31. Mai 2022 (OS 77, 357; ABl 2022-06-24). In Kraft seit 1. September 2022.
