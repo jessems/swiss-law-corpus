@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.300"
 title: "Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/97367/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/243829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19137"
 format: "pdf"
 ---
@@ -14,15 +14,15 @@ format: "pdf"
 Ordonnance
 concernant la loi sur l'hébergement, la
 restauration et le commerce de détail de
-boissons alcoolisées
-du 03.11.2004 (état 01.01.2005)
+boissons alcoolisées *
+(OHR)
+du 03.11.2004 (état 01.09.2022)
 
 Le Conseil d'Etat du Canton du Valais
-vu les articles 6 alinéa 3, 8 alinéa 2, 17, 20 alinéa 2, 23 alinéa 3, 25 alinéa
-4, 28, 29 alinéa 3 et 34 alinéa 3 de la loi sur l'hébergement, la restauration
-et le commerce de détail de boissons alcoolisées du 8 avril 2004;
-sur la proposition du Département de l'économie, des institutions et de la
-sécurité,
+vu les articles 6 alinéa 3, 8 alinéa 2, 17, 20 alinéa 2, 23 alinéa 3, 25 alinéa 4,
+28, 29 alinéa 3 et 34 alinéa 3 de la loi sur l'hébergement, la restauration et le
+commerce de détail de boissons alcoolisées du 8 avril 2004;
+sur la proposition du Département de l'économie, des institutions et de la sécurité,
 ordonne:
 
 1 Dispositions générales
@@ -53,69 +53,75 @@ prestations de service ayant pour conséquence l'obtention d'un revenu, sans ég
 935.300
 b)
 
-c)
-
-d)
-e)
-f)
-
 offre occasionnelle de mets et de boissons: toute offre limitée dans le
-temps, notamment à l'occasion d'une manifestation sportive, culturelle ou sociale sans caractère répétitif. L'offre régulière, hebdomadaire, mensuelle ou saisonnière n'est pas considérée comme occasionnelle;
-hébergement: tout logement d'hôtes liés par un contrat d'hébergement contre rémunération et fourniture de prestations hôtelières, indépendamment du genre et du lieu d'hébergement;
-prestation hôtelière: l'offre, au minimum, d'un service régulier de la
-chambre ou le service du petitdéjeuner;
+temps, notamment à l'occasion d'une manifestation sportive, culturelle
+ou sociale sans caractère répétitif. L'offre régulière, hebdomadaire,
+mensuelle ou saisonnière n'est pas considérée comme occasionnelle;
+c)
+hébergement: tout logement d'hôtes liés par un contrat d'hébergement
+contre rémunération et fourniture de prestations hôtelières, indépendamment du genre et du lieu d'hébergement;
+d) * prestation hôtelière: l'offre directe ou par le biais d’un tiers, au minimum, d'un service régulier de la chambre ou le service du petit-déjeuner;
+e)
 hébergement de faible importance: une capacité d'hébergement pour
 six hôtes au maximum;
-emplacements de camping: toute offre d'emplacements à destination
-notamment de tentes, caravanes et mobilhomes. Les emplacements
-de camping résidentiels ne sont pas considérés comme tels.
-
+f) * emplacements de camping: toute offre d'emplacements à destination
+notamment de tentes, caravanes et mobilhomes. Les places de stationnement mises à disposition par les communes ainsi que les emplacements de camping résidentiels ne sont pas considérés comme tels;
+g) * personne physique responsable de l’exploitation: toute personne physique à qui l’autorité compétente est susceptible de délivrer une autorisation d’exploiter et qui remplit l’une des conditions suivantes:
+1.
+l’exploitant exerce son activité sous le couvert du statut d’indépendant au sens du droit des assurances sociales,
+2.
+l’exploitant exerce son activité sous le couvert d’une personne
+morale et dispose d’un pouvoir décisionnel déterminant au sein
+de celle-ci, notamment de par son inscription au registre du commerce en qualité d’administrateur ou d’associé gérant,
+3.
+l’exploitant exerce une activité salariée, en tant que gérant, pour
+le compte d’une personne morale, et est au front dans l'exploitation.
 Art. 3
 
-Etablissements à caractère médical, social, éducatif ou religieux
+Etablissements à caractère sanitaire, social, éducatif ou religieux *
 
-L'offre d'hébergement, de mets, de boissons avec ou sans alcool dans
-des établissements à caractère médical, social, éducatif ou religieux n'est
-pas soumise à la loi, pour autant que l'accès soit exclusivement réservé à
-leurs patients et résidents.
+L'offre d'hébergement, de mets, de boissons avec ou sans alcool dans des
+établissements à caractère sanitaire, social, éducatif ou religieux n'est pas
+soumise à la loi, pour autant que l'accès soit exclusivement réservé à leurs
+patients et résidents ainsi qu’à leurs visites. *
 1
 
+2
+
+935.300
 Art. 4
 
 Réfectoires du personnel, des cantines d'entreprises et de
 chantiers
 
-L'offre de mets et/ou de boissons avec ou sans alcool dans des réfectoires du personnel, des cantines d'entreprises ou de chantiers n'est pas
-soumise à la loi, pour autant que l'accès soit exclusivement réservé au personnel et aux employés.
+L'offre de mets et/ou de boissons avec ou sans alcool dans des réfectoires
+du personnel, des cantines d'entreprises ou de chantiers n'est pas soumise
+à la loi, pour autant que l'accès soit exclusivement réservé au personnel et
+aux employés.
 1
 
 Art. 5
 
-Emplacements gérés par des associations sportives, culturelles ou sociales non assujetties à la TVA
+Emplacements gérés par des associations sportives, culturelles
+ou sociales non assujetties à la TVA
 
-L'offre de mets et/ou de boissons avec ou sans alcool servis à des tiers
-dans des emplacements gérés par des associations sportives, culturelles
-ou sociales n'est pas soumise à la loi, pour autant que:
+L'offre de mets et/ou de boissons avec ou sans alcool servis dans des emplacements gérés par des associations sportives, culturelles ou sociales
+n'est pas soumise à la loi, pour autant que: *
 1
 
 a)
 
-2
+b)
 
 l'offre se fasse exclusivement en lien avec une manifestation ou une
 activité organisée par l'association, pour son propre compte et en accord avec le but de l'association, et
-
-935.300
-b)
-
 l'association ne soit pas assujettie à la TVA.
 
 L'obligation d'assujettissement à la TVA se détermine conformément aux
 prescriptions de la loi fédérale régissant la taxe sur la valeur ajoutée.
 2
 
-Les communes fixent dans leur règlement les heures d'ouverture et de
-fermeture de ces emplacements.
+Les communes fixent dans leur règlement les heures d'ouverture et de fermeture de ces emplacements.
 3
 
 Art. 6
@@ -129,13 +135,19 @@ les boissons proposés.
 
 Art. 7
 
-Bulletin officiel
+Transmission des données à des fins de statistique *
 
-Sont tenues de s'abonner au Bulletin officiel et de le mettre à disposition
-de la clientèle les titulaires d'une autorisation d'exploiter offrant de façon
-permanente des mets et/ou des boissons avec ou sans alcool à consommer sur place.
+Les données susceptibles de faire l’objet d’une transmission à des fins de
+statistique au sens de la loi sont notamment les suivantes: *
 1
 
+a) * la catégorie d’offre exercée à titre commercial;
+b) * le chiffre d’affaires réalisé;
+c) * les données relatives au contrôle des hôtes.
+
+3
+
+935.300
 2 Dispositions concernant l'hébergement et la restauration
 2.1 Délivrance de l'autorisation d'exploiter
 Art. 8
@@ -151,26 +163,25 @@ conseil municipal au moyen de la formule mise à disposition par le Service.
 La demande d'autorisation d'exploiter comprend:
 
 a)
-b)
-c)
-
-d)
-
 la formule officielle dûment remplie et signée par le requérant;
-un extrait du casier judiciaire délivré dans le mois précédent le dépôt
+b) * un extrait du casier judiciaire délivré dans le mois précédent le dépôt
 de la demande;
-un extrait du registre du commerce délivré dans les trois mois précédant le dépôt de la demande, si le requérant est inscrit au registre du
-commerce ou s'il travaille pour une société ayant l'obligation d'être
-inscrite au registre du commerce;
-l'attestation d'examen ou celle de reconnaissance de la formation ou
-de l'expérience professionnelle délivrée par le département compétent.
-3
-
-935.300
+c) * un extrait du registre du commerce délivré dans les 3 mois précédant
+le dépôt de la demande, si le requérant est inscrit au registre du commerce ou s'il travaille pour une société ayant l'obligation d'être inscrite
+au registre du commerce;
+d) * l'attestation d'examen ou celle de reconnaissance de la formation ou
+de l'expérience professionnelle délivrée par le département compétent;
+e) * un extrait du registre des poursuites de l’office des poursuites et
+faillites du domicile du requérant, délivré dans les 3 mois précédant la
+demande, attestant que le requérant ne fait pas l’objet d’un acte de défaut de biens impayé pour les 5 années précédentes. Si le domicile du
+requérant se situe hors canton ou a été situé hors canton au cours des
+5 années précédentes, la demande doit être accompagnée d’un extrait
+du registre des poursuites de chaque office des poursuites et faillites
+compétent;
+f) * un certificat de capacité pour l’exercice des droits civils, délivré dans
+les 3 mois précédant le dépôt de la demande.
 Art. 9
 1
-
-Forme de l'autorisation d'exploiter
 
 L'autorisation formelle d'exploiter contient:
 
@@ -178,16 +189,24 @@ a)
 b)
 c)
 d)
+
+4
+
+Forme de l'autorisation d'exploiter
+
+la dénomination de son titulaire;
+la dénomination de l'éventuel employeur pour lequel le titulaire assure
+l'exploitation;
+la détermination et la description des locaux, emplacements, enseigne
+et prestations proposées à la clientèle;
+la fixation des heures d'ouverture et de fermeture;
+
+935.300
 e)
 f)
 g)
 h)
 
-la dénomination de son titulaire;
-la dénomination de l'éventuel employeur pour lequel le titulaire assure
-l'exploitation;
-la détermination et la description des locaux, emplacements, enseigne et prestations proposées à la clientèle;
-la fixation des heures d'ouverture et de fermeture;
 la fixation de charges ou conditions;
 sa durée, si l'offre est occasionnelle;
 le montant de l'émolument et son débiteur;
@@ -206,12 +225,11 @@ Un examen obligatoire écrit est régulièrement organisé dans chacune des
 deux langues officielles.
 1
 
-Le Conseil d'Etat, la commission de formation et de formation continue
-(ci-après: la commission) entendue, nomme les experts à l'examen obligatoire.
+Le Conseil d'Etat, la commission de formation et de formation continue (ciaprès: la commission) entendue, nomme les experts à l'examen obligatoire.
 2
 
-Les objectifs, le contenu et la durée de l'examen obligatoire sont définis
-par la commission et soumis au Conseil d'Etat pour approbation.
+Les objectifs, le contenu et la durée de l'examen obligatoire sont définis par
+la commission et soumis au Conseil d'Etat pour approbation.
 3
 
 Le Conseil d'Etat délègue l'organisation de l'examen obligatoire et des
@@ -232,9 +250,6 @@ Le candidat à l'examen obligatoire doit avoir 18 ans révolus.
 Il doit avoir acquitté la taxe d'examen pour pouvoir prendre part à ce dernier.
 2
 
-4
-
-935.300
 Art. 12
 1
 
@@ -248,17 +263,19 @@ b)
 les personnes offrant occasionnellement des mets et des boissons;
 les personnes offrant de l'hébergement de faible importance.
 
-En sont également dispensées les personnes au bénéfice d'une attestation de reconnaissance de la formation ou de l'expérience professionnelle.
-Demeurent réservées les dispositions concernant la reconnaissance des
-formations et expériences professionnelles.
+En sont également dispensées les personnes au bénéfice d'une attestation
+de reconnaissance de la formation ou de l'expérience professionnelle. Demeurent réservées les dispositions concernant la reconnaissance des formations et expériences professionnelles.
 2
 
+5
+
+935.300
 Art. 13
 
 Notes
 
-Toute prestation du candidat dans le cadre de l'examen obligatoire est appréciée au moyen d'une note sur une échelle de 1 (la plus mauvaise) à 6
-(la meilleure). Les notes attribuées peuvent être fractionnées.
+Toute prestation du candidat dans le cadre de l'examen obligatoire est appréciée au moyen d'une note sur une échelle de 1 (la plus mauvaise) à 6 (la
+meilleure). Les notes attribuées peuvent être fractionnées.
 1
 
 Les notes égales ou supérieures à 4 expriment des résultats suffisants,
@@ -277,7 +294,8 @@ En cas de réussite à l'examen obligatoire, le département compétent délivre
 2
 
 Le candidat en échec ne peut répéter l'examen obligatoire qu'une seule
-fois. Il doit subir un nouvel examen pour chaque module où il n'a pas obtenu la note minimale de 4.
+fois. Il doit subir un nouvel examen pour chaque module où il n'a pas obtenu
+la note minimale de 4.
 3
 
 Le résultat de l'examen obligatoire peut être contesté par un recours auprès du Conseil d'Etat dans les 30 jours dès sa communication et dans les
@@ -285,29 +303,30 @@ formes prévues par la loi sur la procédure et la juridiction administratives.
 4
 
 Art. 15
+1
 
 Cours préparatoires et exercices pratiques
 
 Des cours préparatoires facultatifs sont dispensés sous forme de modules.
-1
 
 Des exercices pratiques facultatifs sont organisés pour faciliter l'apprentissage en vue de l'examen obligatoire.
 2
 
-5
-
-935.300
-L'inscription à ces cours et exercices se fait auprès de l'organisateur.
-L'inscription devient définitive une fois la taxe d'inscription et les frais d'écolage acquittés.
+L'inscription à ces cours et exercices se fait auprès de l'organisateur. L'inscription devient définitive une fois la taxe d'inscription et les frais d'écolage
+acquittés.
 3
 
 Art. 16
 
 Finances
 
-Le Conseil d'Etat fixe par arrêté les taxes d'inscription et les frais d'écolage, la commission entendue.
+Le Conseil d'Etat fixe par arrêté les taxes d'inscription et les frais d'écolage,
+la commission entendue.
 1
 
+6
+
+935.300
 2.3 Formation continue
 Art. 17
 
@@ -316,9 +335,9 @@ Offre de formation continue ponctuelle
 Des cours de formation continue ponctuelle sont organisés périodiquement.
 1
 
-Tous les titulaires d'une autorisation d'exploiter soumise à redevance annuelle ainsi que leurs employés ont le droit, si les moyens du fonds canto nal pour la formation et la formation continue (ci-après: le fonds cantonal)
-le permettent, de fréquenter gratuitement les cours proposés, sous réserve
-du paiement d'une finance d'inscription.
+Tous les titulaires d'une autorisation d'exploiter soumise à redevance annuelle ainsi que leurs employés ont le droit, si les moyens du fonds cantonal
+pour la formation et la formation continue (ci-après: le fonds cantonal) le permettent, de fréquenter gratuitement les cours proposés, sous réserve du
+paiement d'une finance d'inscription.
 2
 
 La fréquentation d'un cours de formation continue ponctuelle aboutit à la
@@ -332,8 +351,7 @@ Offre de formation continue spécialisée
 Des cours de formation continue spécialisée sont organisés périodiquement.
 1
 
-Tous les titulaires d'une autorisation d'exploiter soumise à redevance annuelle ont le droit, si les moyens du fonds cantonal le permettent, de fréquenter gratuitement les cours proposés, sous réserve du paiement d'une
-finance d'inscription.
+Tous les titulaires d'une autorisation d'exploiter soumise à redevance annuelle ont le droit, si les moyens du fonds cantonal le permettent, de fré quenter gratuitement les cours proposés, sous réserve du paiement d'une finance d'inscription.
 2
 
 La fréquentation d'un cours de formation continue spécialisée aboutit à
@@ -344,18 +362,18 @@ Art. 19
 
 Formation continue et assurance qualité
 
-L'organisateur doit assurer un système de formation continue permettant
-la consolidation des connaissances acquises lors de l'examen obligatoire et
+L'organisateur doit assurer un système de formation continue permettant la
+consolidation des connaissances acquises lors de l'examen obligatoire et
 aboutissant à la délivrance d'un brevet ou diplôme.
 1
 
-6
-
-935.300
 Les exigences, le controlling ainsi que l'assurance qualité sont réglés dans
 le mandat de prestations.
 2
 
+7
+
+935.300
 3 Commission et fonds cantonal pour la formation et la
 formation continue
 Art. 20
@@ -385,7 +403,8 @@ c)
 
 au fonctionnement et aux activités de la commission;
 aux cours de formation et formation continue;
-aux mesures particulières et actions spécifiques projetées, notamment pour la relève professionnelle.
+aux mesures particulières et actions spécifiques projetées, notamment
+pour la relève professionnelle.
 
 Le budget est soumis au Conseil d'Etat pour approbation.
 
@@ -399,11 +418,12 @@ Le Service est chargé de la gestion comptable du fonds cantonal conformément a
 Il exécute les ordres de paiement auxquels sont jointes les décisions d'engagement et les pièces utiles.
 2
 
-Il fait rapport périodiquement ou sur demande de la gestion comptable à
-la commission et transmet les comptes et le rapport de gestion annuellement au chef du département compétent.
+Il fait rapport périodiquement ou sur demande de la gestion comptable à la
+commission et transmet les comptes et le rapport de gestion annuellement
+au chef du département compétent.
 3
 
-7
+8
 
 935.300
 4 Commerce de détail de boissons alcoolisées
@@ -412,14 +432,12 @@ Art. 23
 Autorisation pour le commerce de détail
 
 Sont considérés comme commerces de détail de boissons alcoolisées les
-producteurs d'eaux-de-vie, les commerces de vins et liqueurs, les pharmacies et drogueries, les commerces possédant un assortiment de denrées
-alimentaires comprenant également des boissons sans alcool ainsi que les
+producteurs d'eaux-de-vie, les commerces de vins et liqueurs, les pharmacies et drogueries, les commerces possédant un assortiment de denrées alimentaires comprenant également des boissons sans alcool ainsi que les
 commerces analogues.
 1
 
-L'autorisation pour le commerce de détail de boissons alcoolisées donne
-le droit à son titulaire de vendre à l'emporter et/ou de livrer des boissons
-fermentées et/ou des boissons distillées.
+L'autorisation pour le commerce de détail de boissons alcoolisées donne le
+droit à son titulaire de vendre à l'emporter et/ou de livrer des boissons fermentées et/ou des boissons distillées.
 2
 
 Art. 24
@@ -436,8 +454,8 @@ Exception à l'obligation d'autorisation
 
 Font exception à l'obligation d'autorisation pour le commerce de détail les
 producteurs de boissons fermentées qui vendent exclusivement le produit
-de leur récolte. La vente est exclusivement autorisée dans les locaux de
-leur exploitation.
+de leur récolte. La vente est exclusivement autorisée dans les locaux de leur
+exploitation.
 1
 
 Art. 26
@@ -458,11 +476,12 @@ de vendre des boissons alcoolisées autrement qu'en récipients fermés;
 d'installer des tables ou des chaises à l'intérieur du commerce et aux
 alentours de celui-ci.
 
-Demeurent réservées les dispositions de la loi fédérale sur l'alcool, de la
-loi fédérale sur le commerce itinérant, de l'ordonnance fédérale sur les denrées alimentaires et de la loi cantonale concernant l'ouverture des magasins.
+Demeurent réservées les dispositions de la loi fédérale sur l'alcool, de la loi
+fédérale sur le commerce itinérant, de l'ordonnance fédérale sur les denrées
+alimentaires et de la loi cantonale concernant l'ouverture des magasins.
 2
 
-8
+9
 
 935.300
 5 Emolument de délivrance et redevance annuelle
@@ -474,8 +493,9 @@ L'émolument de délivrance de l'autorisation se détermine d'après les frais
 et dépenses effectifs liés à l'examen de la demande.
 1
 
-Pour l'offre occasionnelle de mets et de boissons, la commune prélève
-une taxe unique proportionnelle à la durée de la manifestation, mais au minimum de 50 francs par manifestation.
+Pour l'offre occasionnelle de mets et de boissons, la commune prélève une
+taxe unique proportionnelle à la durée de la manifestation, mais au minimum
+de 50 francs par manifestation.
 2
 
 Art. 28
@@ -485,8 +505,8 @@ Fixation, notification, échéance et encaissement de la redevance annuelle
 
 La redevance annuelle est fixée et encaissée par le Service.
 
-Elle est prélevée pour la durée effective de l'autorisation et notifiée au titulaire de l'autorisation avec indication des voies et délais de recours.
-Chaque autorisation fait l'objet d'une taxation distincte.
+Elle est prélevée pour la durée effective de l'autorisation et notifiée au titulaire de l'autorisation avec indication des voies et délais de recours. Chaque
+autorisation fait l'objet d'une taxation distincte.
 2
 
 La redevance annuelle est échue au 30 septembre. Elle doit être payée
@@ -497,13 +517,12 @@ Art. 29
 
 Mode de calcul de la redevance annuelle
 
-Le chiffre d'affaires à prendre en compte pour le calcul de la redevance
-annuelle est celui réalisé durant l'année précédente (TVA et taxe de séjour
-déduites).
+Le chiffre d'affaires à prendre en compte pour le calcul de la redevance annuelle est celui réalisé durant l'année précédente (TVA et taxe de séjour déduites).
 1
 
-Le titulaire de l'autorisation d'exploiter doit communiquer le chiffre d'affaires annuel pour le 31 mars au plus tard à la commune, au moyen de la
-formule officielle. Les communes doivent transmettre au Service les formules remplies pour le 31 mai au plus tard.
+Le titulaire de l'autorisation d'exploiter doit communiquer le chiffre d'affaires
+annuel pour le 31 mars au plus tard à la commune, au moyen de la formule
+officielle. Les communes doivent transmettre au Service les formules remplies pour le 31 mai au plus tard.
 2
 
 Le titulaire de l'autorisation pour le commerce de détail de boissons alcoolisées doit communiquer le chiffre d'affaires annuel pour le 31 mars au plus
@@ -519,12 +538,12 @@ le chiffre d'affaires réalisé durant l'année de délivrance pour le 31 mars d
 l'année suivante au plus tard.
 1
 
-9
+10
 
 935.300
 Ce chiffre d'affaires sert au calcul de la redevance annuelle définitive de
-l'année de délivrance. Ce même chiffre, une fois annualisé, sert au calcul
-de la redevance annuelle provisoire de l'année de déclaration.
+l'année de délivrance. Ce même chiffre, une fois annualisé, sert au calcul de
+la redevance annuelle provisoire de l'année de déclaration.
 2
 
 Le chiffre d'affaires réalisé durant l'année de déclaration et communiqué
@@ -543,9 +562,8 @@ Si les renseignements ne sont pas fournis dans le délai imparti, un ultime
 délai est accordé au titulaire de l'autorisation pour remettre les renseignements.
 2
 
-En cas de non-respect de ce délai, il est procédé à une taxation d'office.
-La taxation se fait en tenant compte du chiffre d'affaires réalisé l'année précédente majoré de 5 pour cent et des frais pour le travail administratif de
-l'autorité.
+En cas de non-respect de ce délai, il est procédé à une taxation d'office. La
+taxation se fait en tenant compte du chiffre d'affaires réalisé l'année précédente majoré de 5 pour cent et des frais pour le travail administratif de l'autorité.
 3
 
 La taxation d'office équivaut à un jugement au sens de l'article 80 de la loi
@@ -574,53 +592,28 @@ la détermination de l'enseigne;
 la description des prestations proposées à la clientèle;
 les heures d'ouverture et de fermeture sollicitées.
 
-La publication pour le commerce de détail de boissons alcoolisées ne
-comporte que les indications des lettres a, c, d et e.
+La publication pour le commerce de détail de boissons alcoolisées ne comporte que les indications des lettres a, c, d et e.
 2
 
-10
+Art. 33 *
+
+…
+11
 
 935.300
-Art. 33
+Art. 34 *
 
-Patentes et autorisations délivrées sous l'ancien droit
+…
 
-Les patentes et autorisations délivrées sous l'ancien droit restent valables
-jusqu'à ce que l'autorité compétente ait délivré une autorisation au sens du
-nouveau droit.
-1
+Art. 35 *
 
-L'autorité compétente dispose d'un délai de six mois, dès l'entrée en vigueur de la loi, pour procéder à cette adaptation.
-2
-
-Les titulaires d'une autorisation délivrée sous l'ancien droit disposent d'un
-délai d'une année, dès l'entrée en vigueur de la loi, pour remplir les conditions liées à la personne prévues à l'article 6 alinéa 2 de la loi.
-3
-
-Les procédures de renouvellement, de taxation et de facturation pendantes lors de l'entrée en vigueur du nouveau droit sont traitées selon l'ancien droit.
-4
-
-Art. 34
-
-Nouveaux assujettis
-
-Les personnes qui offraient déjà de l'hébergement, des mets ou des boissons avec ou sans alcool et qui entrent dans le champ d'application du
-nouveau droit disposent d'un délai de six mois, dès l'entrée en vigueur du
-nouveau droit, pour se conformer aux prescriptions de celui-ci.
-1
-
-Art. 35
-
-Fonds cantonal de l'hôtellerie et de la restauration
-
-La fortune du fonds cantonal de l'hôtellerie et de la restauration au 31 décembre 2004 est transférée dans le fonds cantonal pour la formation et la
-formation continue au sens de la nouvelle loi.
-1
+…
 
 Art. 36
-1
 
 Abrogation
+
+1
 
 La présente ordonnance abroge:
 
@@ -638,9 +631,6 @@ camping du 9 mai 2001;
 l'ordonnance sur le Fonds cantonal de l'hôtellerie et de la restauration
 du 10 décembre 1997.
 
-11
-
-935.300
 Art. 37
 
 Publication et entrée en vigueur
@@ -653,26 +643,99 @@ La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueu
 935.300
 
 Tableau des modifications par date de décision
-Décision
-03.11.2004
+Adoption
 
-Entrée en
-vigueur
-01.01.2005
+Entrée en vigueur Elément
 
-Elément
+03.11.2004 01.01.2005
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
+22.06.2022 01.09.2022
 
 Modification
 
-Source publication
-
+Source
+publication
 Acte législatif
-
-première
-version
-
-RO/AGS 2004 f 265,
-383 | d 276, 291
+première version RO/AGS 2004 f
+265, 383 | d 276,
+291
+Titre de l'acte législatif modifié
+RO/AGS 2022045
+Art. 2 al. 1, d)
+modifié
+RO/AGS 2022045
+Art. 2 al. 1, f)
+modifié
+RO/AGS 2022045
+Art. 2 al. 1, g)
+introduit
+RO/AGS 2022045
+Art. 3
+titre modifié
+RO/AGS 2022045
+Art. 3 al. 1
+modifié
+RO/AGS 2022045
+Art. 5 al. 1
+modifié
+RO/AGS 2022045
+Art. 7
+titre modifié
+RO/AGS 2022045
+Art. 7 al. 1
+modifié
+RO/AGS 2022045
+Art. 7 al. 1, a)
+introduit
+RO/AGS 2022045
+Art. 7 al. 1, b)
+introduit
+RO/AGS 2022045
+Art. 7 al. 1, c)
+introduit
+RO/AGS 2022045
+Art. 8 al. 2, b)
+modifié
+RO/AGS 2022045
+Art. 8 al. 2, c)
+modifié
+RO/AGS 2022045
+Art. 8 al. 2, d)
+modifié
+RO/AGS 2022045
+Art. 8 al. 2, e)
+introduit
+RO/AGS 2022045
+Art. 8 al. 2, f)
+introduit
+RO/AGS 2022045
+Art. 33
+abrogé
+RO/AGS 2022045
+Art. 34
+abrogé
+RO/AGS 2022045
+Art. 35
+abrogé
+RO/AGS 2022045
 
 13
 
@@ -681,24 +744,135 @@ RO/AGS 2004 f 265,
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
+
+Entrée en vigueur Modification
 
 Acte législatif
 
-03.11.2004
+03.11.2004 01.01.2005
+
+Titre de l'acte législatif 22.06.2022 01.09.2022
+Art. 2 al. 1, d)
+
+22.06.2022 01.09.2022
+
+Art. 2 al. 1, f)
+
+22.06.2022 01.09.2022
+
+Art. 2 al. 1, g)
+
+22.06.2022 01.09.2022
+
+Art. 3
+
+22.06.2022 01.09.2022
+
+Art. 3 al. 1
+
+22.06.2022 01.09.2022
+
+Art. 5 al. 1
+
+22.06.2022 01.09.2022
+
+Art. 7
+
+22.06.2022 01.09.2022
+
+Art. 7 al. 1
+
+22.06.2022 01.09.2022
+
+Art. 7 al. 1, a)
+
+22.06.2022 01.09.2022
+
+Art. 7 al. 1, b)
+
+22.06.2022 01.09.2022
+
+Art. 7 al. 1, c)
+
+22.06.2022 01.09.2022
+
+Art. 8 al. 2, b)
+
+22.06.2022 01.09.2022
+
+Art. 8 al. 2, c)
+
+22.06.2022 01.09.2022
+
+Art. 8 al. 2, d)
+
+22.06.2022 01.09.2022
+
+Art. 8 al. 2, e)
+
+22.06.2022 01.09.2022
+
+Art. 8 al. 2, f)
+
+22.06.2022 01.09.2022
+
+Art. 33
+
+22.06.2022 01.09.2022
+
+Art. 34
+
+22.06.2022 01.09.2022
+
+Art. 35
+
+22.06.2022 01.09.2022
 
 14
 
-Entrée en
-vigueur
-01.01.2005
-
-Modification
-
-Source publication
-
-première
-version
-
-RO/AGS 2004 f 265,
-383 | d 276, 291
+Source
+publication
+première version RO/AGS 2004 f
+265, 383 | d 276,
+291
+modifié
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+introduit
+RO/AGS 2022045
+titre modifié
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+titre modifié
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+introduit
+RO/AGS 2022045
+introduit
+RO/AGS 2022045
+introduit
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+modifié
+RO/AGS 2022045
+introduit
+RO/AGS 2022045
+introduit
+RO/AGS 2022045
+abrogé
+RO/AGS 2022045
+abrogé
+RO/AGS 2022045
+abrogé
+RO/AGS 2022045
