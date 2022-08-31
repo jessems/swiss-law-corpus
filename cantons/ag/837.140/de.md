@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.140"
 title: "Dekret zur Prämienverbilligung"
 lang: "de"
-version: "2021-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.140/versions/3019/show_as_json"
+version: "2022-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.140/versions/3232/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1771"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zur Prämienverbilligung
 
 (DPV)
 
-Vom 13.12.2016 (Stand 01.09.2021)
+Vom 13.12.2016 (Stand 01.09.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Kantonsbeitrag
 
-<sup>1</sup> Der Kantonsbeitrag gemäss § 4 Abs. 3 KVGG für das Jahr 2022 beträgt Fr. 142,2 Mio. \*
+<sup>1</sup> Der Kantonsbeitrag gemäss § 4 Abs. 3 KVGG für das Jahr 2023 beträgt Fr. 150,2 Mio. \*
 
 ###### § 2 Inkrafttreten
 
@@ -52,6 +52,7 @@ Ommerli
 | 25.06.2019 | 01.08.2019 | § 1 Abs. 1 | geändert | 2019/4-02 |
 | 23.06.2020 | 01.09.2020 | § 1 Abs. 1 | geändert | 2020/12-03 |
 | 08.06.2021 | 01.09.2021 | § 1 Abs. 1 | geändert | 2021/09-04 |
+| 28.06.2022 | 01.09.2022 | § 1 Abs. 1 | geändert | 2022/13-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -62,5 +63,6 @@ Ommerli
 | § 1 Abs. 1 | 25.06.2019 | 01.08.2019 | geändert | 2019/4-02 |
 | § 1 Abs. 1 | 23.06.2020 | 01.09.2020 | geändert | 2020/12-03 |
 | § 1 Abs. 1 | 08.06.2021 | 01.09.2021 | geändert | 2021/09-04 |
+| § 1 Abs. 1 | 28.06.2022 | 01.09.2022 | geändert | 2022/13-02 |
 
 [^1]: SAR 837.200
