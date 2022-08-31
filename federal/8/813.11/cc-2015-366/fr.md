@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordonnance du 5 juin 2015 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2022-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220505/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220505-fr-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les substances et<br>les préparations da
 
 (Ordonnance sur les produits chimiques, OChim)
 
-du 5 juin 2015 (Etat le 5 mai 2022)
+du 5 juin 2015 (État le 1<sup>er</sup> septembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1484,8 +1484,8 @@ Les annexes I à VII du règlement UE-CLP[^178] s’appliquent à la classificat
 Les essais visant à déterminer les propriétés des substances et des préparations doivent être réalisés:
 
 - a. selon les méthodes d’essai définies dans le règlement (CE) n<sup>o</sup> 440/2008[^179];
-- b. selon les Lignes directrices de l’OCDE relatives aux essais de produits chimiques (*OECD Guidelines for the Testings of Chemicals*) dans leur version du 14 juin 2021[^180], ou
-- c. selon les méthodes d’essai du manuel d’épreuves et de critères des Nations Unies de classification des dangers physiques (*UN Manual of Tests and Criteria*)[^181].
+- b. selon les Lignes directrices de l’OCDE relatives aux essais de produits chimiques (*OECD Guidelines for the Testings of Chemicals*) dans la version du 30 juin 2022[^180], ou
+- c. selon les méthodes d’essai du manuel d’épreuves et de critères des Nations Unies de classification des dangers physiques (*UN Manual of Tests and**Criteria*)[^181].
 
 ## 3 Exigences relatives à la fiche de données de sécurité
 
@@ -1539,11 +1539,15 @@ Les substances qui sont listées dans le règlement (UE) 2020/217[^193] (14<sup>
 
 Les substances qui sont listées dans le règlement (UE) 2021/849[^195] (17<sup>e</sup> ATP), ainsi que les préparations qui en contiennent, dont la classification et l’étiquetage ne remplissent pas les exigences dudit règlement, peuvent être remises jusqu’au 16 décembre 2022.
 
+## 13 Disposition transitoire de la modification du 9 août 2022
+
+Les substances qui sont listées dans le règlement délégué (UE) 2022/692[^196] (18<sup>e</sup> ATP), ainsi que les préparations qui en contiennent, dont la classification et l’étiquetage ne remplissent pas les exigences dudit règlement, peuvent être remises jusqu’au 30 novembre 2023.
+
 Annexe 3
 
 (art. 5, al. 2 et 3, 19, let. c et d, 70, al. 1, et 84, let. b)
 
-# Liste des substances extrêmement préoccupantes («liste des substances candidates»)[^196]
+# Liste des substances extrêmement préoccupantes («liste des substances candidates»)[^197]
 
 Annexe 4
 
@@ -1557,17 +1561,17 @@ Annexe 4
 
 1.2 Les informations requises aux ch. 7 à 10 dépendent de la quantité mise sur le marché.
 
-1.3 Lors de renvois aux annexes VII à XI du règlement UE-REACH[^197], les exigences relatives aux nanomatériaux et aux nanoformes ne sont pas appliquées.
+1.3 Lors de renvois aux annexes VII à XI du règlement UE-REACH[^198], les exigences relatives aux nanomatériaux et aux nanoformes ne sont pas appliquées.
 
 ## 2 Informations générales sur le notifiant
 
-1.1 Il y a lieu d’indiquer l’identité du notifiant, en particulier:
+2.1 Il y a lieu d’indiquer l’identité du notifiant, en particulier:
 
 - a. son nom, adresse, numéro de téléphone et adresse électronique;
 - b. la personne de contact;
 - c. le cas échéant, la situation géographique des sites de production du notifiant;
 
-1.2 En sus, si le notifiant est représentant exclusif, il y a lieu de fournir:
+2.2 En sus, si le notifiant est représentant exclusif, il y a lieu de fournir:
 
 - a. les nom et adresse du fabricant étranger;
 - b. la situation géographique des sites de production;
@@ -1597,7 +1601,7 @@ Il y a lieu de fournir les informations suivantes:
 
 Il y a lieu d’indiquer:
 
-- a. la classification de la substance conformément à l’art. 6, al. 1, pour toutes les classes et catégories de danger du règlement UE-CLP[^198]; si aucune classification n’est donnée pour une classe de danger ou une différenciation d’une classe de danger, il convient d’en indiquer les raisons;
+- a. la classification de la substance conformément à l’art. 6, al. 1, pour toutes les classes et catégories de danger du règlement UE-CLP[^199]; si aucune classification n’est donnée pour une classe de danger ou une différenciation d’une classe de danger, il convient d’en indiquer les raisons;
 - b. l’étiquetage de la substance selon les dispositions de l’art. 10;
 - c. les éventuelles limites de concentration spécifiques résultant de l’application de l’art. 10 du règlement UE-CLP.
 
@@ -1677,14 +1681,14 @@ Annexe 5
 
 # Substances et préparations des groupes 1 et 2
 
-## 1 Substances et préparations étiquetées selon<br>le règlement UE-CLP[^199]
+## 1 Substances et préparations étiquetées selon<br>le règlement UE-CLP[^200]
 
 ### 1.1 Groupe 1
 
-| a. | [Bild] en relation avec | H300[^200]: Mortel en cas d’ingestion, ou H310: Mortel par contact cutané, ou H330: Mortel par inhalation, ou combinaison des mentions de dangers ci-dessus. |
+| a. | [Bild] en relation avec | H300[^201]: Mortel en cas d’ingestion, ou H310: Mortel par contact cutané, ou H330: Mortel par inhalation, ou combinaison des mentions de dangers ci-dessus. |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Substances et préparations selon l’annexe 1.10 ORRChim[^201] étiquetées avec: |  |
+| c. | Substances et préparations selon l’annexe 1.10 ORRChim[^202] étiquetées avec: |  |
 |  | [Bild] en relation avec | H340: Peut induire des anomalies génétiques, ou H350: Peut provoquer le cancer (*par inhalation*), ou H360: Peut nuire à la fertilité ou au fœtus |
 
 ### 1.2 Groupe 2
@@ -1702,7 +1706,7 @@ Annexe 5
 
 ### 2.1 Groupe 1
 
-| a. | [Bild] en relation avec | R28[^202]: Très toxique en cas d’ingestion, ou R27: Très toxique par contact avec la peau, ou R26: Très toxique par inhalation, ou combinaison des phrases R ci-dessus. |
+| a. | [Bild] en relation avec | R28[^203]: Très toxique en cas d’ingestion, ou R27: Très toxique par contact avec la peau, ou R26: Très toxique par inhalation, ou combinaison des phrases R ci-dessus. |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Substances et préparations selon l’annexe 1.10 ORRChim étiquetées avec: |  |
@@ -1727,13 +1731,17 @@ Annexe 6
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^203]
+...[^204]
 
 Annexe 7
 
 (art. 26, al. 1, let. j, et 84, let. d)
 
-# Liste des nouvelles substances non soumises à l’obligation de notifier<sup>[^204]</sup>
+# Liste des nouvelles substances non soumises à l’obligation de notifier<sup>[^205]</sup>
+
+## Disposition transitoire de la modification du 9 août 2022
+
+Les substances «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» et «FSM-004Y» supprimées de l’annexe 7[^206] par la modification du 9 août 2022 peuvent encore être mises sur le marché sans notification au plus tard jusqu’au 31 décembre 2023.
 
 [^1]: RS 455
 [^2]: RS 813.1
@@ -1912,10 +1920,10 @@ Annexe 7
 [^175]: RS 814.82
 [^176]: RS 814.012
 [^177]: RS 941.20
-[^178]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2021/849, JO L 188 du 28.5.2021, p. 27
+[^178]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2022/692, JO L 129 du 3.5.2022, p. 1
 [^179]: Règlement (CE) no 440/2008 de la Commission du 30 mai 2008 établissant des méthodes d’essai conformément au règlement (CE) no 1907/2006 du Parlement européen et du Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), JO L 142 du 31.5.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1390, JO L 247 du 26.9.2019, p. 1.
-[^180]: Les lignes directrices de l’OCDE relatives aux essais de produits chimiques peuvent être consultées gratuitement à l’adresse suivante: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en.
-[^181]: Le manuel (seventh revised edition 2019), peut être consulté gratuitement sur le site de l’ONU à l’adresse suivante: www.unece.org/trans/danger/publi/manual/rev7/manrev7-files_e.html.
+[^180]: Les lignes directrices de l’OCDE relatives aux essais de produits chimiques peuvent être consultées gratuitement à l’adresse suivante: www.oecd.org/fr/securitechimique/essais/lignesdirectricesdelocdepourlesessaisdeproduitschimiques.html.
+[^181]: Le manuel (seventh revised edition 2019 et amendement 1 2021), peut être consulté gratuitement sur le site de l’ONU à l’adresse suivante: www.unece.org/trans/danger/publi/manual/rev7/manrev7-files_e.html.
 [^182]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2020/878, JO L 203 du 26.6.2020, p. 28.
 [^183]: Règlement (UE) no 286/2011 de la Commission du 10 mars 2011 modifiant, aux fins de son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, version du JO L 83 du 30.3.2011, p. 1.
 [^184]: Règlement (UE) no 487/2013 de la Commission du 8 mai 2013 modifiant, aux fins de son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, version du JO L 149 du 1.6.2013, p. 1.
@@ -1930,12 +1938,14 @@ Annexe 7
 [^193]: Règlement délégué (UE) 2020/217 de la Commission du 4 octobre 2019 modifiant, aux fins de son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges et corrigeant le règlement (UE) 2017/776 de la Commission, version du JO L 44 du 18.2.2020, p. 1.
 [^194]: Règlement délégué (UE) 2020/1182 de la Commission du 19 mai 2020 modifiant, aux fins de son adaptation au progrès technique et scientifique, l’annexe VI, partie 3, du règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, version du JO L 261 du 11.8.2020, p. 2.
 [^195]: Règlement délégué (UE) 2021/849 de la Commission du 11 mars 2021 modifiant, aux fins de son adaptation au progrès technique et scientifique, l’annexe VI, partie 3, du règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, version du JO L 188 du 28.5.2021, p. 27
-[^196]: Le contenu de la liste des substances candidates n’est pas publié dans le RO. La liste peut être consultée gratuitement à l’adresse www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits chimiques. Elle est applicable dans sa teneur du 1er février 2022 et contient 219 substances et groupes de substances.
-[^197]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2021/979, JO L 216 du 18.6.2021, p. 121.
-[^198]: Voir note relative à l’annexe 2, ch. 1.
-[^199]: Voir note relative à l’art. 2, al. 4.
-[^200]: Le numéro de la phrase H n’a pas besoin de figurer sur l’étiquette.
-[^201]: RS 814.81
-[^202]: Le numéro de la phrase R n’a pas besoin de figurer sur l’étiquette.
-[^203]: Les mod. peuvent être consultées au RO 2015 1903.
-[^204]: La liste des substances non soumises à l’obligation de notifier n’est pas publiée dans le RO. Elle peut être consultée gratuitement à l’adresse www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits chimiques. Elle est applicable dans sa teneur du 1er mai 2022. et contient 3 substances.
+[^196]: Règlement délégué (UE) 2022/692 de la Commission du 16 février 2022 modifiant, aux fins de son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, version du JO L 129 du 3.5.2022, p. 1.
+[^197]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/444 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste des substances candidates a effet dans la version du 1er septembre 2022 et contient 223 substances et groupes de substances.
+[^198]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2022/477, JO L 98 du 25.3.2022, p. 38.
+[^199]: Voir note relative à l’annexe 2, ch. 1.
+[^200]: Voir note relative à l’art. 2, al. 4.
+[^201]: Le numéro de la phrase H n’a pas besoin de figurer sur l’étiquette.
+[^202]: RS 814.81
+[^203]: Le numéro de la phrase R n’a pas besoin de figurer sur l’étiquette.
+[^204]: Les mod. peuvent être consultées au RO 2015 1903.
+[^205]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/444 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste des nouvelles substances non soumises à l’obligation de notifier a effet dans la version du 1er septembre 2022 et contient 0 substance.
+[^206]: La liste pouvait être consultée gratuitement selon l’ancien droit à l’adresse www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits chimiques. Jusqu’à l’entrée en vigueur de la modification du 9 août 2022, elle a eu effet dans la version du 1er mai 2022 et contenait 3 substances.
