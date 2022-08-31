@@ -1,19 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "413.224"
-title: "Verordnung des Regierungsrates über die Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen"
+title: "Verordnung über die Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/214371/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/227462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18537"
 format: "pdf"
 ---
 
 413.224
 
-Verordnung des Regierungsrates über die Ausbildung an
-der Pädagogischen Maturitätsschule Kreuzlingen *
-vom 22. Oktober 1996 (Stand 1. August 2020)
+Verordnung über die Ausbildung an der Pädagogischen
+Maturitätsschule Kreuzlingen *
+vom 22. Oktober 1996 (Stand 1. September 2022)
 
 1. Ausbildung *
 § 1
@@ -53,7 +53,7 @@ Geographie
 15. * Wirtschaft und Recht
 16. Sport
 17. Allgemeine Didaktik
-18. * Praktikum 3. Klasse inklusive Tagespraxis
+18. * Praktikum dritte Klasse inklusive Tagespraxis
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -63,19 +63,20 @@ Geographie
 
 RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 
-19. * Praktikum 4. Klasse
+19. * Praktikum vierte Klasse
 20. * Informatik
 21. * Schwerpunktfach
 22. * Ergänzungsfach
 2 … *
-3 Den Schülerinnen und Schülern der 1. und 2. Klasse wird am Ende jedes Semesters
-ein Zeugnis abgegeben, den Schülerinnen und Schülern der 3. und 4. Klasse nur auf
-Ende des Schuljahres. *
-4 Der Konvent entscheidet im 1. und 2. Schuljahr am Ende eines Semesters aufgrund
-der Zeugnisnoten in den Promotionsfächern, ob eine Schülerin oder ein Schüler in
-das nächste Semester befördert werden kann. Im 3. und 4. Schuljahr erfolgt eine
-Jahrespromotion. Für provisorisch beförderte Schülerinnen und Schüler wird in der
-3. und 4. Klasse am Ende des ersten Semesters ein Zwischenzeugnis erstellt. *
+3 Den Schülerinnen und Schülern der ersten und zweiten Klasse wird am Ende jedes
+Semesters ein Zeugnis abgegeben, den Schülerinnen und Schülern der dritten und
+vierten Klasse nur auf Ende des Schuljahrs. *
+4 Der Konvent entscheidet im ersten und zweiten Schuljahr am Ende eines Semesters
+aufgrund der Zeugnisnoten in den Promotionsfächern, ob eine Schülerin oder ein
+Schüler in das nächste Semester befördert werden kann. Im dritten und vierten
+Schuljahr erfolgt eine Jahrespromotion. Für provisorisch beförderte Schülerinnen
+und Schüler wird in der dritten und vierten Klasse am Ende des ersten Semesters ein
+Zwischenzeugnis erstellt. *
 § 3
 Bewertung
 1 Die Leistungen werden in jedem Fach wie folgt bewertet:
@@ -116,9 +117,8 @@ RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 Nichtpromotion, Repetition
 
 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zuletzt besuchte Klasse wiederholen. An der Pädagogischen Maturitätsschule kann nur einmal repetiert werden. *
-2 Eine Schülerin oder ein Schüler der 1. Klasse wird am Ende des ersten Semesters
-von der Schule gewiesen, wenn in den für die Promotion massgebenden Fächern
-mehr als vier Noten unter 4 vorliegen.
+2 Eine Schülerin oder ein Schüler der ersten Klasse wird am Ende des ersten Semes ters von der Schule gewiesen, wenn in den für die Promotion massgebenden Fächern
+mehr als vier Noten unter 4 vorliegen. Eine Repetition ist nicht möglich. *
 1
 
 § 7
@@ -134,7 +134,7 @@ Promotionsentscheid
 2. Maturitätsprüfung
 § 9
 Organisation
-1 Die Maturitätsprüfung wird am Ende der 4. Klasse durchgeführt.
+1 Die Maturitätsprüfung wird am Ende der vierten Klasse durchgeführt. *
 2 Die Prüfung steht unter der Leitung des Rektorats und wird in der Regel von Lehrpersonen abgenommen, welche die Schülerinnen und Schüler in den Prüfungsfächern unterrichtet haben. *
 3 Das Amt für Mittel- und Hochschulen ernennt auf Vorschlag der Schulleitung die
 Expertinnen und Experten. Diese überwachen die mündlichen Prüfungen und wirken
@@ -211,12 +211,12 @@ Biologie oder Physik
 schriftlich und mündlich
 5.
 Schwerpunktfach
-schriftlich oder praktisch.
+schriftlich oder praktisch
 2 Die Schülerinnen und Schüler können wählen, ob sie im Schwerpunktfach in
 Zeichnen oder Werken oder Musik/Instrument beziehungsweise in Pädagogik/
 Psychologie oder Philosophie geprüft werden.
-3 Der Rektor oder die Rektorin entscheidet nach Absprache mit den Fachgruppen, ob
-die Schülerinnen oder Schüler in Biologie oder Physik geprüft werden.
+3 Die Rektorin oder der Rektor entscheidet nach Absprache mit den Fachgruppen, ob
+die Schülerinnen und Schüler in Biologie oder Physik geprüft werden. *
 
 4
 
@@ -243,7 +243,7 @@ Prüfungsnote
 Note errechnet.
 § 16 *
 Erfahrungsnote
-1 Die Erfahrungsnote ist die Zeugnisnote des letzten Ausbildungsjahres im betreffenden Fach beziehungsweise in der betreffenden Fächergruppe gemäss § 11.
+1 Die Erfahrungsnote ist die Zeugnisnote des letzten Ausbildungsjahrs im betreffenden Fach beziehungsweise in der betreffenden Fächergruppe gemäss § 11. *
 2 Die Erfahrungsnote im Schwerpunktfach errechnet sich aus dem Durchschnitt der
 letzten Zeugnisnoten der Fächer Zeichnen, Werken, Musik und Instrument beziehungsweise Pädagogik/Psychologie und Philosophie.
 3 Die Erfahrungsnote im Ergänzungsfach ist die letzte Zeugnisnote im Fach Zeichnen, Werken, Musik/Instrument, Pädagogik/Psychologie, Sport oder Physik. *
@@ -251,7 +251,8 @@ letzten Zeugnisnoten der Fächer Zeichnen, Werken, Musik und Instrument beziehun
 Maturitätsnote
 1 In den Prüfungsfächern ist die Maturitätsnote der auf halbe Noten gerundete
 Durchschnitt von Erfahrungsnote und Prüfungsnote. In den übrigen Fächern und Fächergruppen ist die auf halbe Noten gerundete Erfahrungsnote auch Maturitätsnote.
-2 Die Maturitätsnote im Grundlagenfach Bildnerisches Gestalten und Musik errechnet sich aus dem Durchschnitt der Zeugnisnoten dieser Fächergruppe in der 2. Klasse.
+2 Die Maturitätsnote im Grundlagenfach Bildnerisches Gestalten und Musik errechnet sich aus dem Durchschnitt der Zeugnisnoten dieser Fächergruppe in der zweiten
+Klasse. *
 3 Zwischenrundungen bei Erfahrungs- und Prüfungsnoten sind ausgeschlossen.
 4 Die Note der Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftlichen
 Arbeit und ihrer Präsentation erteilt. *
@@ -297,7 +298,8 @@ der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Janua
 
 3. Berufliche Grundausbildung *
 § 21a * Berufliche Grundausbildung
-1 Die Inhalte der beruflichen Grundausbildung entsprechen jenen des ersten Studienjahres an der Pädagogischen Hochschule Thurgau (Basisstudium).
+1 Die berufliche Grundausbildung entspricht jener der Pädagogischen Hochschule
+Thurgau (PHTG) im ersten Studienjahr (Basisstudium). *
 
 1)
 
@@ -311,59 +313,69 @@ RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 
 Die berufliche Grundausbildung umfasst insbesondere folgende Elemente:
 1.
-Berufspraktische Ausbildung;
+Berufspraktische Ausbildung
 2.
-Abklärung der Berufseignung;
+Abklärung der Berufseignung
 3.
-Sonderwochen mit beruflicher Ausrichtung;
-4. * Anteile Maturitätsfächer mit beruflicher Ausrichtung;
+Sonderwochen mit beruflicher Ausrichtung
+4. * Anteile Maturitätsfächer mit beruflicher Ausrichtung
 5.
-Anteile kantonaler Fächer mit beruflicher Ausrichtung.
+Anteile kantonaler Fächer mit beruflicher Ausrichtung
 2
 
 § 21b * Berufseignung
 1 In der dritten und vierten Klasse wird die Berufseignung der Schülerinnen und
 Schüler abgeklärt, insbesondere in den folgenden überfachlichen Bereichen:
 1.
-Kommunikation;
+Kommunikation
 2.
-Reflexion;
+Reflexion
 3.
-Lern- und Arbeitsverhalten;
+Lern- und Arbeitsverhalten
 4.
-Belastbarkeit;
-5. * Sprachkompetenz Deutsch.
-2 Während der Zeit der Abklärung wird die Schülerin oder der Schüler in der Berufspraxis durch einen Mentor oder eine Mentorin begleitet.
-3 Die Schulleitung erlässt ein Pflichtenheft für Mentorinnen und Mentoren.
+Belastbarkeit
+5. * Sprachkompetenz Deutsch
+2 Während der Zeit der Abklärung wird die Schülerin oder der Schüler in der Berufspraxis durch eine Mentorin oder einen Mentor begleitet. *
+3 Die Schulleitung erlässt ein Pflichtenheft für alle in der Berufsbildung involvierten
+Personen. *
+4 Sie erlässt ergänzende Richtlinien. *
 § 21c *
 Abklärung
-1 Die Beurteilung der Eignungsvoraussetzungen erfolgt im Rahmen der berufspraktischen Ausbildung und anhand von zwei Standortbestimmungen.
-2 Die Schülerin oder der Schüler nimmt für jede Standortbestimmung eine Selbsteinschätzung vor. *
+1 Die Beurteilung der Eignungsvoraussetzungen erfolgt im Rahmen der berufspraktischen Ausbildung und anhand von zwei Standortbestimmungen, die sich aus folgenden Elementen zusammensetzen: *
+1. * Selbsteinschätzung der Schülerin oder des Schülers
+2. * Beurteilung durch die Praxislehrperson
+3. * Einschätzung durch eine Mentorin oder einen Mentor
+4. * Einschätzung durch die Fachlehrpersonen, die die Schülerin oder den Schüler
+unterrichten
+2 Das Prorektorat Berufsbildung koordiniert die Standortbestimmung und wertet sie
+aus. *
 3 Ergeben sich während der Abklärung Zweifel an der Berufseignung oder steht die
-Nichteignung zumindest in Teilen fest, kann die Schulleitung Massnahmen anordnen, so namentlich die Wiederholung eines Praktikums, das Absolvieren praktischer
-Übungen oder Massnahmen bezüglich der Sprachkompetenz Deutsch. *
+Nichteignung zumindest in Teilen fest, kann die Schulleitung Massnahmen anordnen. Namentlich kann sie das Absolvieren praktischer Übungen oder Massnahmen
+bezüglich der Sprachkompetenz Deutsch sowie die Wiederholung eines Praktikums
+im Zeitraum zwischen Abschluss der Matura und Studienbeginn an der PHTG verlangen. *
 4 Es können vertiefte Abklärungen getroffen und weitere Beurteilungspersonen beigezogen werden. Die Schülerin oder der Schüler ist zur Mitarbeit verpflichtet.
-§ 21d * Entscheid
-1 Am Ende des vierten Schuljahres entscheidet die Schulleitung darüber, ob die
-berufliche Grundausbildung erfolgreich absolviert wurde.
-2 Als erfolgreich absolviert gilt sie, wenn
-1.
-die Maturitätsausbildung bestanden ist und
-2. * von den Jahresnoten der dritten und vierten Klasse in den Fächern Allgemeine
-Didaktik, im Praktikum der 3. Klasse inklusive Tagespraxis und im Praktikum
-der 4. Klasse höchstens eine ungenügend ist und
 
 7
 
 413.224
+§ 21d *
 
 RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 
+Entscheid
+
+Die Schulleitung entscheidet darüber, ob die berufliche Grundausbildung erfolgreich absolviert wurde. Sie stellt eine Bescheinigung aus. *
+2 Als erfolgreich absolviert gilt sie, wenn
+1.
+die Maturitätsausbildung bestanden ist und
+2. * von den Jahresnoten der dritten und vierten Klasse in den Fächern Allgemeine
+Didaktik, im Praktikum der dritten Klasse inklusive Tagespraxis und im Praktikum der vierten Klasse höchstens eine ungenügend ist und
 3.
 die Berufseignung als gegeben festgestellt wurde.
 3 Lassen fehlende Ausbildungsteile eine vollständige Beurteilung der Berufseignung
 nicht zu, kann der Entscheid bis zum Nachweis des erfolgreichen Absolvierens der
 Teile ausgesetzt werden.
+1
 
 4. Besondere Bestimmungen für den Kunst- und Sportlehrgang *
 § 22 *
@@ -401,27 +413,27 @@ Geographie
 § 23 *
 Bewertung der Leistungen im Spezialgebiet
 1 Die Leistungen im Spezialgebiet werden mit erfüllt oder nicht erfüllt bewertet.
-§ 24 *
-Abbruch der Ausbildung
-1 Wer den Spezialunterricht an einer Partnerinstitution wegen gescheiterter Promotion oder aus anderen Gründen nach Massgabe ihrer Bestimmungen nicht mehr besuchen darf, muss die Ausbildung im Kunst- und Sportlehrgang abbrechen.
-2 Ein Übertritt in den regulären Unterricht der Pädagogischen Maturitätsschule ist
-möglich, wenn die Voraussetzungen nach dieser Verordnung erfüllt sind.
 
 8
 
 RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 
-§ 25 *
+§ 24 *
 
 413.224
 
-Schwerpunktfächer
+Abbruch der Ausbildung
 
-In Abweichung zu § 11 Abs. 3 sind die Schwerpunktfächer entweder Musik oder
-Bildnerisches Gestalten oder Pädagogik/Psychologie und Philosophie, sofern das
-Spezialgebiet Sport ist.
+Wer den Spezialunterricht an einer Partnerinstitution wegen gescheiterter Promotion oder aus anderen Gründen nach Massgabe ihrer Bestimmungen nicht mehr besuchen darf, muss die Ausbildung im Kunst- und Sportlehrgang abbrechen.
+2 Ein Übertritt in den regulären Unterricht der Pädagogischen Maturitätsschule ist
+möglich, wenn die Voraussetzungen nach dieser Verordnung erfüllt sind.
 1
 
+§ 25 *
+Schwerpunktfächer
+1 In Abweichung zu § 11 Abs. 3 sind die Schwerpunktfächer entweder Musik oder
+Bildnerisches Gestalten oder Pädagogik/Psychologie und Philosophie, sofern das
+Spezialgebiet Sport ist.
 § 25a * Ergänzungsfächer
 1 In Abweichung zu § 11 Abs. 4 ist auch Philosophie als Ergänzungsfach möglich.
 § 26 *
@@ -441,6 +453,12 @@ Maturitätszeugnis
 Berufliche Grundausbildung
 1 Die Bestimmungen der § 21a bis 21d gelten nicht für die Absolventinnen und Absolventen des Kunst- und Sportlehrgangs.
 
+9
+
+413.224
+
+RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
+
 5. Übergangs- und Schlussbestimmungen
 § 30 *
 Übergangsbestimmung
@@ -450,17 +468,18 @@ und Schüler. *
 2–3 … *
 § 31 *
 
+10
+
 …
 
-9
+RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 
 413.224
-
-RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 Erlasstitel
 Titel 1.
@@ -474,18 +493,24 @@ Titel 1a.
 § 2 Abs. 1, 14.
 § 2 Abs. 1, 15.
 § 2 Abs. 1, 18.
+§ 2 Abs. 1, 18.
+§ 2 Abs. 1, 19.
 § 2 Abs. 1, 19.
 § 2 Abs. 1, 20.
 § 2 Abs. 1, 21.
 § 2 Abs. 1, 22.
 § 2 Abs. 2
 § 2 Abs. 3
+§ 2 Abs. 3
+§ 2 Abs. 4
 § 2 Abs. 4
 § 4 Abs. 1, 1.
 § 4 Abs. 1, 2.
 § 4 Abs. 1, 2.
 §5
 § 6 Abs. 1
+§ 6 Abs. 2
+§ 9 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
 § 10 Abs. 1
@@ -497,20 +522,12 @@ Titel 1a.
 § 11 Abs. 5
 § 12
 § 12 Abs. 1, 2.
-§ 13 Abs. 1
-§ 14 Abs. 1
-§ 16
-§ 16 Abs. 3
-§ 17 Abs. 4
-§ 18 Abs. 1
-§ 19
-
-10
 
 Beschluss
 22.10.1996
 15.03.2005
 25.06.2019
+30.08.2022
 25.06.2019
 25.06.2019
 25.06.2019
@@ -522,18 +539,24 @@ Beschluss
 26.06.2012
 25.06.2019
 25.06.2019
+30.08.2022
+25.06.2019
+30.08.2022
 25.06.2019
 25.06.2019
 25.06.2019
 25.06.2019
 25.06.2019
+30.08.2022
 25.06.2019
-25.06.2019
+30.08.2022
 25.06.2019
 12.02.2008
 25.06.2019
 09.08.2004
 09.08.2004
+30.08.2022
+30.08.2022
 12.04.2011
 12.02.2008
 02.03.2004
@@ -545,18 +568,12 @@ Beschluss
 26.06.2012
 12.02.2008
 25.06.2019
-12.04.2011
-12.04.2011
-12.02.2008
-26.06.2012
-12.02.2008
-12.02.2008
-12.02.2008
 
 Inkrafttreten
 01.08.1997
 01.08.2005
 01.08.2020
+01.09.2022
 01.08.2020
 01.08.2020
 01.08.2020
@@ -568,18 +585,24 @@ Inkrafttreten
 01.08.2012
 01.08.2020
 01.08.2020
+01.09.2022
+01.08.2020
+01.09.2022
 01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
+01.09.2022
 01.08.2020
-01.08.2020
+01.09.2022
 01.08.2020
 01.08.2008
 01.08.2020
 14.08.2004
 14.08.2004
+01.09.2022
+01.09.2022
 01.08.2011
 01.08.2008
 01.06.2004
@@ -591,19 +614,13 @@ Inkrafttreten
 01.08.2012
 01.08.2008
 01.08.2020
-01.08.2011
-01.08.2011
-01.08.2008
-01.08.2012
-01.08.2008
-01.08.2008
-01.08.2008
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -615,33 +632,32 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 
@@ -649,6 +665,7 @@ Amtsblatt
 keine Angabe
 11/2005
 26/2019
+35/2022
 26/2019
 26/2019
 26/2019
@@ -660,18 +677,24 @@ keine Angabe
 26/2012
 26/2019
 26/2019
+35/2022
+26/2019
+35/2022
 26/2019
 26/2019
 26/2019
 26/2019
 26/2019
+35/2022
 26/2019
-26/2019
+35/2022
 26/2019
 7/2008
 26/2019
 32/2004
 32/2004
+35/2022
+35/2022
 15/2011
 7/2008
 10/2004
@@ -683,17 +706,21 @@ keine Angabe
 26/2012
 7/2008
 26/2019
-15/2011
-15/2011
-7/2008
-26/2012
-7/2008
-7/2008
-7/2008
 
-RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
+11
 
+413.224
 Element
+§ 12 Abs. 3
+§ 13 Abs. 1
+§ 14 Abs. 1
+§ 16
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 17 Abs. 2
+§ 17 Abs. 4
+§ 18 Abs. 1
+§ 19
 § 21 Abs. 1
 § 21 Abs. 2
 § 21 Abs. 2, 1.
@@ -703,13 +730,26 @@ Element
 § 21 Abs. 3
 Titel 3.
 § 21a
+§ 21a Abs. 1
 § 21a Abs. 2, 4.
 § 21b
 § 21b Abs. 1, 5.
+§ 21b Abs. 2
+§ 21b Abs. 3
+§ 21b Abs. 4
 § 21c
+§ 21c Abs. 1
+§ 21c Abs. 1, 1.
+§ 21c Abs. 1, 2.
+§ 21c Abs. 1, 3.
+§ 21c Abs. 1, 4.
+§ 21c Abs. 2
 § 21c Abs. 2
 § 21c Abs. 3
+§ 21c Abs. 3
 § 21d
+§ 21d Abs. 1
+§ 21d Abs. 2, 2.
 § 21d Abs. 2, 2.
 Titel 4.
 § 22
@@ -717,6 +757,206 @@ Titel 4.
 § 22 Abs. 1, 15.
 § 22 Abs. 1, 16.
 § 22 Abs. 1, 17.
+
+12
+
+RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
+
+Beschluss
+30.08.2022
+12.04.2011
+12.04.2011
+12.02.2008
+30.08.2022
+26.06.2012
+30.08.2022
+12.02.2008
+12.02.2008
+12.02.2008
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+12.02.2008
+15.03.2005
+15.03.2005
+30.08.2022
+25.06.2019
+15.03.2005
+12.04.2011
+30.08.2022
+30.08.2022
+30.08.2022
+15.03.2005
+30.08.2022
+30.08.2022
+30.08.2022
+30.08.2022
+30.08.2022
+25.06.2019
+30.08.2022
+12.04.2011
+30.08.2022
+15.03.2005
+30.08.2022
+25.06.2019
+30.08.2022
+12.02.2008
+12.02.2008
+26.06.2012
+25.06.2019
+25.06.2019
+25.06.2019
+
+Inkrafttreten
+01.09.2022
+01.08.2011
+01.08.2011
+01.08.2008
+01.09.2022
+01.08.2012
+01.09.2022
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.2008
+01.08.2005
+01.08.2005
+01.09.2022
+01.08.2020
+01.08.2005
+01.08.2011
+01.09.2022
+01.09.2022
+01.09.2022
+01.08.2005
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.08.2020
+01.09.2022
+01.08.2011
+01.09.2022
+01.08.2005
+01.09.2022
+01.08.2020
+01.09.2022
+01.08.2008
+01.08.2008
+01.08.2012
+01.08.2020
+01.08.2020
+01.08.2020
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+Amtsblatt
+35/2022
+15/2011
+15/2011
+7/2008
+35/2022
+26/2012
+35/2022
+7/2008
+7/2008
+7/2008
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+7/2008
+11/2005
+11/2005
+35/2022
+26/2019
+11/2005
+15/2011
+35/2022
+35/2022
+35/2022
+11/2005
+35/2022
+35/2022
+35/2022
+35/2022
+35/2022
+26/2019
+35/2022
+15/2011
+35/2022
+11/2005
+35/2022
+26/2019
+35/2022
+7/2008
+7/2008
+26/2012
+26/2019
+26/2019
+26/2019
+
+RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
+
+Element
 § 22 Abs. 1, 18.
 § 22 Abs. 1, 19.
 § 22 Abs. 1, 20.
@@ -740,29 +980,6 @@ Beschluss
 25.06.2019
 25.06.2019
 25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-12.02.2008
-15.03.2005
-15.03.2005
-25.06.2019
-15.03.2005
-12.04.2011
-15.03.2005
-25.06.2019
-12.04.2011
-15.03.2005
-25.06.2019
-12.02.2008
-12.02.2008
-26.06.2012
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
 12.02.2008
 12.02.2008
 12.02.2008
@@ -780,29 +997,6 @@ Beschluss
 25.06.2019
 
 Inkrafttreten
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.01.2008
-01.08.2005
-01.08.2005
-01.08.2020
-01.08.2005
-01.08.2011
-01.08.2005
-01.08.2020
-01.08.2011
-01.08.2005
-01.08.2020
-01.08.2008
-01.08.2008
-01.08.2012
-01.08.2020
-01.08.2020
-01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
@@ -832,120 +1026,12 @@ Anhang 2
 01.08.2020
 
 Anhang 3
-
-23.02.2016
-
-01.08.2016
-
-Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Name und Inhalt
-geändert
-eingefügt
-Name und Inhalt
-geändert
-eingefügt
-
-413.224
-
-Amtsblatt
-26/2019
-26/2019
-26/2019
-26/2019
-26/2019
-26/2019
-7/2008
-11/2005
-11/2005
-26/2019
-11/2005
-15/2011
-11/2005
-26/2019
-15/2011
-11/2005
-26/2019
-7/2008
-7/2008
-26/2012
-26/2019
-26/2019
-26/2019
-26/2019
-26/2019
-26/2019
-7/2008
-7/2008
-7/2008
-26/2012
-7/2008
-7/2008
-7/2008
-7/2008
-7/2008
-26/2019
-26/2019
-26/2019
-26/2019
-10/2016
-26/2019
-10/2016
-26/2019
-10/2016
-
-11
-
-413.224
-
-RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
-
-Element
 Anhang 3
 
-Beschluss
+23.02.2016
 25.06.2019
 
-Inkrafttreten
+01.08.2016
 01.08.2020
 
 Anhang 4
@@ -957,19 +1043,65 @@ Anhang 4
 01.08.2016
 01.08.2020
 
-12
-
 Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Name und Inhalt
+geändert
+eingefügt
+Name und Inhalt
+geändert
+eingefügt
 Name und Inhalt
 geändert
 eingefügt
 Name und Inhalt
 geändert
 
+413.224
+
 Amtsblatt
+26/2019
+26/2019
+26/2019
+7/2008
+7/2008
+7/2008
+26/2012
+7/2008
+7/2008
+7/2008
+7/2008
+7/2008
+26/2019
+26/2019
+26/2019
 26/2019
 10/2016
 26/2019
+10/2016
+26/2019
+10/2016
+26/2019
+10/2016
+26/2019
+
+13
 
 RRV Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen
 
