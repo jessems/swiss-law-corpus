@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211645/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/221574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Beschluss über die Einreihung der Funktionen des
 Staatspersonals
-vom 19.11.1990 (Fassung in Kraft getreten am 01.01.2022)
+vom 19.11.1990 (Fassung in Kraft getreten am 01.09.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987 über
@@ -410,6 +410,8 @@ Beschluss
 26.05.2021
 07.12.2021
 14.12.2021
+23.08.2022
+04.10.2022
 
 Berührtes Element
 Anhang 1
@@ -437,8 +439,12 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Änderungstyp
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -491,6 +497,8 @@ Inkrafttreten
 01.08.2021
 01.01.2022
 01.01.2022
+01.09.2022
+01.09.2022
 
 Quelle (ASF seit 2002)
 2014_058
@@ -518,6 +526,8 @@ Quelle (ASF seit 2002)
 2021_056
 2021_171
 2021_186
+2022_090
+2022_104
 
 Inkrafttreten
 01.01.1991
@@ -538,8 +548,6 @@ Inkrafttreten
 01.10.2000
 01.07.2001
 01.06.2001
-01.09.2001
-01.01.2002
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 502 / d 510
@@ -560,8 +568,6 @@ BL/AGS 2000 f 89 / d 93
 BL/AGS 2000 f 630 / d 606
 BL/AGS 2001 f 207 / d 212
 BL/AGS 2001 f 223 / d 226
-BL/AGS 2001 f 245 / d 248
-2002_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -569,8 +575,6 @@ Erlass
 Art. 4
 Art. 5
 Art. 8
-Anhang 1
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -605,8 +609,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 Beschluss
 19.11.1990
@@ -627,8 +629,6 @@ Beschluss
 03.10.2000
 24.04.2001
 01.05.2001
-29.05.2001
-04.02.2002
 
 5
 
@@ -744,6 +744,8 @@ Inhalt geändert
 Inhalt geändert
 
 Beschluss
+29.05.2001
+04.02.2002
 14.11.2002
 17.12.2002
 18.02.2003
@@ -794,12 +796,12 @@ Beschluss
 20.11.2018
 30.04.2019
 04.07.2019
-16.06.2020
-29.06.2020
 
 6
 
 Inkrafttreten
+01.09.2001
+01.01.2002
 01.01.2003
 01.01.2003
 01.01.2003
@@ -850,10 +852,10 @@ Inkrafttreten
 01.12.2018
 01.03.2019
 01.07.2019
-01.08.2020
-01.08.2020
 
 Quelle (ASF seit 2002)
+BL/AGS 2001 f 245 / d 248
+2002_018
 2002_120
 2003_024
 2003_041
@@ -904,8 +906,6 @@ Quelle (ASF seit 2002)
 2018_109
 2019_028
 2019_063
-2020_078
-2020_084
 
 122.72.21
 
@@ -914,28 +914,48 @@ Berührtes Element
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 
 Änderungstyp
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Beschluss
+16.06.2020
+29.06.2020
 26.05.2021
 07.12.2021
 14.12.2021
+23.08.2022
+04.10.2022
 
 7
 
 Inkrafttreten
+01.08.2020
+01.08.2020
 01.08.2021
 01.01.2022
 01.01.2022
+01.09.2022
+01.09.2022
 
 Quelle (ASF seit 2002)
+2020_078
+2020_084
 2021_056
 2021_171
 2021_186
+2022_090
+2022_104
 
 Staatspersonal, Einreihung der Funktionen – B
 
@@ -947,16 +967,12 @@ Einreihung der Funktionen des Personals des Staates Freiburg (Art. 2)
 INHALTSVERZEICHNIS
 1 00
 1 10
+1 20
+1 30
 
 Verwaltung
 Allgemeine Verwaltung
-
-1 20
-
 Übersetzung
-
-1 30
-
 Buchhaltung – Kasse – Finanzkontrolle
 
 1 40
@@ -964,19 +980,15 @@ Buchhaltung – Kasse – Finanzkontrolle
 Einschätzung – Kontrolle – Revision
 
 1 45
-
-Grundbuch (GB)
-
 1 50
 
+Grundbuch (GB)
 Staatsarchiv – Bibliotheken – Mediatheken
 
 1 55
-
-Regionale Arbeitsvermittlungszentren
-
 1 60
 
+Regionale Arbeitsvermittlungszentren
 Kantonale Sozialversicherungsanstalt (KSVA)
 
 2 00
@@ -986,11 +998,9 @@ Justiz – Polizei – Gefängnis
 Justiz
 
 2 20
-
-Gendarmerie
-
 2 30
 
+Gendarmerie
 Kriminalpolizei
 
 2 35
@@ -998,18 +1008,16 @@ Kriminalpolizei
 Stabsdienste
 
 2 40
+…
 
 Freiburger Strafanstalt (FRSA)
 
-…
 3 00
 3 10
+3 20
 
 Unterrichtswesen
 Kindergärten und Primarschulen
-
-3 20
-
 Orientierungsschulen (OS)
 
 3 30
@@ -1017,48 +1025,38 @@ Orientierungsschulen (OS)
 Schulen für berufliche Grundbildung
 
 3 35
-
-Höhere Fachschulen HF
-
 3 40
 
+Höhere Fachschulen HF
 Fachhochschulen (HSW-FR, HSA-FR, HTA-FR, HfG-FR)
 
 3 45
-
-Pädagogische Hochschule Freiburg (HEP-PH FR)
-
 3 47
 
+Pädagogische Hochschule Freiburg (HEP-PH FR)
 …
 1
 
 Staatspersonal, Einreihung der Funktionen – B
 
 3 50
-
-Mittelschulen
-
 3 60
 
+Mittelschulen
 Berater – Schulinspektoren – Schuldirektoren
 
 3 70
-
-Konservatorium
-
 3 80
 
+Konservatorium
 Universität (Uni)
 
 4 00
 4 10
+4 15
 
 Handwerk und Betrieb
 Handwerk
-
-4 15
-
 Magaziner
 
 4 20
@@ -1066,27 +1064,21 @@ Magaziner
 Hauswirtschaftspersonal
 
 4 25
-
-Gebäudeunterhalt
-
 4 30
 
+Gebäudeunterhalt
 Strassenunterhalt
 
 4 35
-
-Archäologie
-
 4 40
 
+Archäologie
 Aufsicht
 
 4 45
-
-Forstwesen
-
 4 50
 
+Forstwesen
 Küchenpersonal
 
 4 55
@@ -1099,16 +1091,12 @@ Zeughaus (ZGH)
 
 5 00
 5 10
+5 20
+5 25
 
 Technisch-wissenschaftlicher Bereich
 Allgemeiner technisch-wissenschaftlicher Bereich
-
-5 20
-
 Museum – Denkmalpflege
-
-5 25
-
 Archäologie
 
 5 30
@@ -1116,19 +1104,15 @@ Archäologie
 Forstwesen
 
 5 35
-
-Laboratorium
-
 5 37
 
+Laboratorium
 Veterinäramt
 
 5 40
-
-Zivilschutz (ZS)
-
 5 50
 
+Zivilschutz (ZS)
 Grangeneuve
 
 5 55
@@ -1151,31 +1135,23 @@ Spitalexternes Personal
 Staatspersonal, Einreihung der Funktionen – B
 
 6 20
-
-Schulzahnpflege
-
 6 30
 
+Schulzahnpflege
 Spitalpersonal
 
 6 31
-
-Ärzte
-
 6 32
 
+Ärzte
 Apotheker – Chemiker
 
 6 33
-
-Pflegepersonal
-
 6 34
-
-Medizinisch-technisches und therapeutisches Personal
-
 6 35
 
+Pflegepersonal
+Medizinisch-technisches und therapeutisches Personal
 Betriebs- und Hauswirtschaftspersonal
 
 122.72.21
@@ -1185,9 +1161,7 @@ Abkürzungen
 AAFR
 Amt für Archäologie
 ASS
-
 Amt für Strassenverkehr und Schifffahrt
-
 BBT
 
 Bundesamt für Berufsbildung und Technologie
@@ -1261,11 +1235,9 @@ KL
 Klasse gemäss Gehaltsskala des Staatspersonals
 
 KSTV
-
-Kantonale Steuerverwaltung
-
 KSVA
 
+Kantonale Steuerverwaltung
 Kantonale Sozialversicherungsanstalt
 3
 
@@ -1274,11 +1246,9 @@ Kantonale Sozialversicherungsanstalt
 Staatspersonal, Einreihung der Funktionen – B
 
 KUB
-
-Kantons- und Universitätsbibliothek
-
 LW
 
+Kantons- und Universitätsbibliothek
 Lehrwerkstätten
 
 OS
@@ -1314,11 +1284,9 @@ VSB
 Vereinigung Schweizerischer Bibliothekare
 
 ZGH
-
-Kantonales Zeughaus
-
 ZS
 
+Kantonales Zeughaus
 Zivilschutz
 
 
@@ -1334,18 +1302,14 @@ Funktionen :
 KL
 
 1 00
-
-Verwaltung
-
 1 10
 
+Verwaltung
 Allgemeine Verwaltung
 
 010
 
 Bürogehilfe/in
-
-03–05
 
 030
 
@@ -1390,20 +1354,18 @@ Direktionsassistent/in
 b
 
 150
-
-Verwaltungsangestellte/r
-
-08–10
-
-a
-
 170
 
+Verwaltungsangestellte/r
 Verwaltungssachbearbeiter/in
 
+08–10
 12–14
 
 a
+a
+
+03–05
 
 4
 
@@ -1414,15 +1376,12 @@ Funktionen :
 
 KL
 
-180
-
-Höhere Verwaltungssachbearbeiterin/
-Höherer Verwaltungssachbearbeiter
-
 16–18
 
 190
 
+Höhere Verwaltungssachbearbeiterin/
+Höherer Verwaltungssachbearbeiter
 Dipl. Verwaltungssachbearbeiter/in
 
 18–20
@@ -1499,15 +1458,14 @@ Amtsvorsteher/in
 
 410
 
-Wissenschaftliche
-Mitarbeiterin/Wissenschaftlicher Mitarbeiter
-
 20–24
 
 b
 
 430
 
+Wissenschaftliche
+Mitarbeiterin/Wissenschaftlicher Mitarbeiter
 Jurist/in
 
 20–24
@@ -1528,43 +1486,39 @@ Adjunkt/in des Dienstchefs
 
 16–26
 
+180
+
 510
-
-Adjunkt/in des Direktors *
-
-23–26
-
 530
-
-Adjunkt/in des Verwalters *
-
 550
-
-...
-Stellvertretende Dienstchefin/
-Stellvertretender Dienstchef
-
 570
 590
+
+Adjunkt/in des Direktors*
 
 b
 
 23–26
 
-Stellvertretende/r Direktor/in *
+Adjunkt/in des Verwalters*
+
+23–26
+
+...
+Stellvertretende Dienstchefin/
+Stellvertretender Dienstchef
 
 25–32
+
+Stellvertretende/r Direktor/in*
+
 27–30
 
 610
-
-Stellvertretende/r Verwalter/in *
-
 630
 
+Stellvertretende/r Verwalter/in*
 Grundbuchverwalter/in
-
-24–30
 
 650
 
@@ -1580,27 +1534,25 @@ Juristische/r Berater/in
 
 690
 
-Wirtschaftswissenschaftliche/r Berater/in
-
-26–30
+Wirtschaftswissenschaftliche/r
 
 710
-
-Dienstchef/in
-
-24–36
-
 720
 
+Dienstchef/in
 Direktor/in einer kulturellen Institution
-
-28–30
-
 5
+
+Berater/in
 
 a
 
 27–30
+24–30
+
+26–30
+24–36
+28–30
 
 a
 
@@ -1611,45 +1563,43 @@ Funktionen :
 
 KL
 
-725
-
-Stellvertretende/r Direktor/in einer kulturellen 25–28
-Institution
+25–28
 
 730
 
+Stellvertretende/r Direktor/in einer kulturellen
+Institution
 Generalsekretär/in
-
-750
-
-Direktor/in *
 
 34
 
 a
+
+750
+
+Direktor/in *
 
 28–36
 
 a
 
 770
-
-Verwalter/in *
-
 790
-
-Vizeoberamtmann
-
 810
 
+Verwalter/in*
+Vizeoberamtmann
 …
 
+30–34
+25–28
+
+a
+
 1 20
-
-Übersetzung
-
 010
 
+Übersetzung
 Dolmetscher/in
 
 18
@@ -1762,21 +1712,15 @@ Hauptsteuerkontrolleur/in
 16–17
 
 110
-
-Hilfsrevisor/in
-
-14–16
-
 130
 
+Hilfsrevisor/in
 Revisor/in
 
+14–16
 19–23
 
-30–34
-25–28
-
-a
+725
 
 * Für die Anstalten gemäss Artikel 2 StPR.
 
@@ -1800,15 +1744,12 @@ KL
 …
 
 170
-
-Sektorchef–Adjunkt/in KSTV
-
-20–25
-
 190
 
+Sektorchef–Adjunkt/in KSTV
 Sektorchef/in KSTV
 
+20–25
 24–27
 
 210
@@ -1849,15 +1790,14 @@ Archivgehilfe/in
 
 070
 
-Fachfrau/Fachmann Information
-und Dokumentation
-
 08–10
 
 a
 
 090
 
+Fachfrau/Fachmann Information
+und Dokumentation
 …
 
 110
@@ -1954,11 +1894,9 @@ Berufs- und Eingliederungsberater/in
 Justiz – Polizei – Gefängnis
 
 2 10
-
-Justiz
-
 010
 
+Justiz
 Substitut/in beim Betreibungsamt
 7
 
@@ -1984,15 +1922,12 @@ Weibel/in beim Betreibungsamt
 14
 
 030
-
-Substitut/in beim Handelsregisteramt
-
-12–16
-
 040
 
+Substitut/in beim Handelsregisteramt
 Weibel/in-Sektorchef/in beim Betreibungsamt
 
+12–16
 15
 
 050
@@ -2021,22 +1956,18 @@ a
 
 110
 
-Gerichtsschreiber/in
-Gerichtsbehörden
-
-erstinstanzlicher 21–24
+21–24
 
 a
 
-120
-
-Chefgerichtsschreiber/in
-Gerichtsbehörden
-
-erstinstanzlicher 25–27
-
 130
 
+Gerichtsschreiber/in
+erstinstanzlicher
+Gerichtsbehörden
+Chefgerichtsschreiber/in
+erstinstanzlicher
+Gerichtsbehörden
 Gerichtsschreiber/in beim Kantonsgericht
 
 150
@@ -2092,67 +2023,67 @@ Richter
 Gendarmerie
 
 010
-
-Gefangenenbegleiter/in
-
-10–12
-
 020
 
+Gefangenenbegleiter/in
 Chef/in Gefangenenbegleiter/in
 
-15
-
-030
-
-Polizeihostess
-
 10–12
+15
 
 a
 
+030
 050
 
+Polizeihostess
 Polizist/in
 
+10–12
 16
 
 a
+a
+
+120
 
 23–24
 
 28–29
 beim 26–29
 
-Richterin/erstinstanzlicher 33
+Richterin/erstinstanzlicher
 
 8
 
-a
+25–27
+
+33
 
 122.72.21
 
 Staatspersonal, Einreihung der Funktionen – B
+
+070
+090
+210
+230
+290
+410
+430
+
 Funktionen :
 
 KL
 
-070
-
 Spezialisierter Polizeibeamter/
 Spezialisierte Polizeibeamtin
-
-17
-
-090
-
 Postenchef/in
 
+17
 16
 
 a
-
-210
 
 Gruppenchef/in
 
@@ -2160,35 +2091,25 @@ Gruppenchef/in
 
 a
 
-230
-
 Spezialisierter Polizei-Unteroffizier/
 Spezialisierte Polizei-Unteroffizierin
 Stellvertretender Sektionschef/
 Stellvertretende Sektionschefin
 
-290
-
 20–22
 21
-
-410
 
 Sektionschef/in
 
 23–24
 
-430
+440
 
 Spezialisierter Polizei-Offizier/
 Spezialisierte Polizei-Offizierin
-
-24–26
-
-440
-
 Stv. Chef/in der Verkehrspolizei
 
+24–26
 24–25
 
 450
@@ -2204,22 +2125,19 @@ Stv. Chef/in Regionalzentrum
 24–25
 
 470
+490
 
 Chef/in Regionalzentrum
 
 26–28
 
-490
+510
 
 Stellvertretender Korps-Chef/
 Stellvertretende Korps-Chefin
-
-29
-
-510
-
 Korps-Chef/in
 
+29
 30–32
 
 2 30
@@ -2227,68 +2145,49 @@ Korps-Chef/in
 Kriminalpolizei
 
 010
-
-17
-
 070
 
 Inspektor/in
 Spezialisierter Polizeibeamter/
 Spezialisierte Polizeibeamtin
-
-210
-
 Gruppenchef/in
 
+17
 18–20
-
-230
 
 Spezialisierter Polizei-Unteroffizier/
 Spezialisierte Polizei-Unteroffizierin
 
 20–22
 
+210
+230
 290
+410
+430
+470
+490
+510
 
 Stellvertretender Brigadenchef/
 Stellvertretende Brigadenchefin
-
-21
-
-410
-
-23–24
-
-430
-
 Brigadenchef/in
 Spezialisierter Polizei-Offizier/
 Spezialisierte Polizei-Offizierin
-
-470
-
 Sektorchef/in
-
-26–28
-
-490
-
 Stellvertretender Korps-Chef/
 Stellvertretende Korps-Chefin
-
-29
-
-510
-
 Korps-Chef/in
-
-30–32
 9
 
 17
 
+21
+23–24
 24–26
+26–28
+29
+30–32
 
 a
 
@@ -2301,67 +2200,48 @@ a
 Staatspersonal, Einreihung der Funktionen – B
 Funktionen :
 
+2 35
+070
+210
+230
+290
+410
+430
+
 KL
 
-2 35
-
 Stabsdienste
-
-070
-
 Spezialisierter Polizeibeamter/
 Spezialisierte Polizeibeamtin
-
-17
-
-210
-
 Gruppenchef/in
-
-18–20
-
-230
-
 Spezialisierter Polizei-Unteroffizier/
 Spezialisierte Polizei-Unteroffizierin
 Stellvertretender Sektionschef/
 Stellvertretende Sektionschefin
 
-290
-
+17
+18–20
 20–22
 21
-
-410
 
 Sektionschef/in
 
 22–23
 
-430
-
 Spezialisierter Polizei-Offizier/
 Spezialisierte Polizei-Offizierin
-
-24–26
-
-470
-
 Sektorchef/in
 
 24–26
-
-490
-
-Stellvertretender Chef Stabsdienste
-Stellvertretende Chefin Stabsdienste
-
-27
+24–26
 
 510
 
+Stellvertretender Chef Stabsdienste
+Stellvertretende Chefin Stabsdienste
 Chef/in Stabsdienste
 
+27
 29–31
 
 2 40
@@ -2435,20 +2315,19 @@ Lehrer/in für technisches Gestalten
 a
 
 050
-
-Primarlehrer/in 3H–8H
-
-18
-
-a
-
 070
 
+Primarlehrer/in 3H–8H
 Sonder- und Förderklassenlehrer/in
 
+18
 22
 
+a
 b
+
+470
+490
 
 a
 
@@ -2462,18 +2341,19 @@ a
 Staatspersonal, Einreihung der Funktionen – B
 Funktionen :
 
-KL
-
 110
 
-Stellvertretende
-Schulleiter
-
-Schulleiterin/Stellvertretender 20
+KL
 
 120
 
+Stellvertretende
+Schulleiter
 Schulleiter/in
+
+Schulleiterin/Stellvertretender
+
+20
 
 3 20
 
@@ -2509,11 +2389,13 @@ b
 
 150
 
-Stellvertretende Orientierungsschuldirektorin/ 24
-Stellvertretender Orientierungsschuldirektor
+24
 
 160
 
+Stellvertretende
+Orientierungsschuldirektorin/
+Stellvertretender Orientierungsschuldirektor
 Orientierungsschuldirektor/in
 
 3 30
@@ -2525,9 +2407,6 @@ Schulen für berufliche Grundbildung
 …
 
 030
-
-Berufsfachschullehrer/in
-
 070
 
 24
@@ -2537,29 +2416,38 @@ a
 
 a
 
+Berufsfachschullehrer/in
+
 22–25
 
 b
+
+25–27
+
 a
 
-110
+30
 
-Abteilungsvorsteher/in BS
-25–27
-Direktor /in einer Schule der beruflichen 30
-Grundbildung
+a
 
 3 35
 
+Abteilungsvorsteher/in BS
+Direktor /in einer Schule der beruflichen
+Grundbildung
 Höhere Fachschulen (HF)
 
 030
 
 Lehrer/in HF
 
+22–25
+
 050
 
 …
+
+110
 
 090
 
@@ -2569,6 +2457,8 @@ Abteilungsvorsteher/in LW
 
 Fachhochschulen (HSW-FR, HSA-FR, HTA-FR,
 HfG-FR)
+
+26
 
 010
 
@@ -2600,25 +2490,19 @@ Lehrbeauftragte/r FH
 25
 
 130
-
-Dozent/in FH
-
-25
-
 150
 
+Dozent/in FH
 Assistenzprofessor/in FH
 
 25
+25
 
-a
-
-22–25
-26
-
-Mitarbeiterin/Technischer 17–20
+Mitarbeiterin/Technischer
 
 11
+
+17–20
 
 122.72.21
 
@@ -2629,24 +2513,30 @@ KL
 
 170
 
-Assoziierte Professorin/Assoziierter Professor 26–27
+Assoziierte Professorin/Assoziierter Professor
 FH
+
+26–27
 
 190
 
-Ordentliche Professorin/Ordentlicher Professor 28
+Ordentliche Professorin/Ordentlicher Professor
 FH
-+ Entschä-
+
+28
 
 3 45
 
-*) s. Reglement der HES-SO//FR über den
-Zugang zur Funktion Ordentliche Professorin/Ordentlicher Professor FH für den
+*) s. Reglement der HES-SO//FR über den Zugang
+zur
+Funktion
+Ordentliche
+Professorin/Ordentlicher Professor FH für den
 Lehrkörper der Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
 Pädagogische Hochschule Freiburg (HEP-PH
 FR))
 
-digung *)
++ Entschädigung *)
 
 040
 
@@ -2684,16 +2574,19 @@ Assistenzprofessor/in PH
 
 170
 
-Assoziierte Professorin/Assoziierter Professor 26–27
+Assoziierte Professorin/Assoziierter Professor
 PH
+
+26–27
 
 190
 
-Ordentliche Professorin/Ordentlicher Professor 28
-PH
+28
 
 3 47
 
+Ordentliche Professorin/Ordentlicher Professor
+PH
 …
 
 080
@@ -2766,11 +2659,9 @@ Pädagogische Beraterin/Pädagogischer Berater
 21
 
 030
-
-…
-
 050
 
+…
 …
 
 070
@@ -2916,21 +2807,10 @@ Handwerk
 …
 
 030
-
-Spezialhandwerker/in
-
-04–06
-
-a
-
 050
 
+Spezialhandwerker/in
 Qualifizierte/r Handwerker/in
-
-08–10
-
-a
-
 13
 
 a
@@ -2938,6 +2818,12 @@ a
 a
 
 25
+
+04–06
+08–10
+
+a
+a
 
 122.72.21
 
@@ -2953,14 +2839,12 @@ Vorarbeiter/in
 13–15
 
 090
-
-Werkstattchef/in
-
-13–15
-
 4 15
 
+Werkstattchef/in
 Magaziner
+
+13–15
 
 010
 
@@ -3124,18 +3008,15 @@ a
 Aufsicht
 
 010
-
-Wildhüter/in-Fischereiaufseher/in
-
-14–15
-
-a
-
 020
 
+Wildhüter/in-Fischereiaufseher/in
 Aufseher/in in den Naturschutzgebieten
 
+14–15
 13–14
+
+a
 
 14
 
@@ -3157,11 +3038,9 @@ Museumsaufseher/in
 a
 
 050
-
-…
-
 4 45
 
+…
 Forstwesen
 
 010
@@ -3174,27 +3053,27 @@ a
 
 030
 
-Qualifizierte
-Forstwart
-
-Forstwartin/Qualifizierter 10
+10
 
 a
 
-050
-
-Spezialisierte
-Forstwart
-
-Forstwartin/Spezialisierter 11
+11
 
 a
 
 070
 
+Qualifizierte
+Forstwartin/Qualifizierter
+Forstwart
+Spezialisierte
+Forstwartin/Spezialisierter
+Forstwart
 Equipenchef/in (Forstwart/in)
 
 12
+
+a
 
 090
 
@@ -3301,8 +3180,9 @@ Zeichner/in
 070
 
 Naturwissenschaftliche
-10–11
 Präparatorin/Naturwissenschaftlicher Präparator
+
+10–11
 
 080
 
@@ -3311,20 +3191,17 @@ Human Präparator/in
 10–13
 
 090
-
-Technische/r Assistent/in
-
-12–14
-
 110
 
+Technische/r Assistent/in
 Technische/r Sachbearbeiter/in
 
 12–14
+12–14
+
+050
 
 15
-
-a
 
 a
 
@@ -3344,15 +3221,12 @@ Höhere/r technische/r Sachbearbeiter/in
 16–18
 
 150
-
-Dipl. Bauführer/in
-
-16–18
-
 170
 
+Dipl. Bauführer/in
 Technische/r Chef/in
 
+16–18
 16–18
 
 190
@@ -3390,33 +3264,27 @@ Dipl. technische/r Sachbearbeiter/in A
 a
 
 250
-
-Adjunkt/in
-Dienstes
-
 270
 
+Adjunkt/in des Leiters eines technischen 16–22
+Dienstes
 Leiter/in eines technischen Dienstes
-
 18–24
 
 290
 
 Sektionschef/in FH – Sektorchef/in FH
 
-20–24
-
 310
 
 …
 
 330
-
-Sektionschef/in
-ETH/HS
-
 5 15
 
+Sektionschef/in
+ETH/HS –
+ETH/HS
 Fahrzeug- und Führerprüfungen
 
 010
@@ -3487,32 +3355,20 @@ Wissenschaftlicher Assistent AAFR
 18–20
 
 050
+5 30
 
 Sektorchef/in AAFR
+Forstwesen
 
 22–24
 
-5 30
-
-Forstwesen
-
 020
-
-des
-
-Leiters
-
-eines
-
-ETH/HS
-
-–
 
 16
 
 b
 
-technischen 16–22
+20–24
 
 Sektorchef/in 24–28
 
@@ -3535,14 +3391,12 @@ Förster/in
 15–16
 
 030
-
-Kreisforstingenieur/in
-
-28
-
 5 35
 
+Kreisforstingenieur/in
 Laboratorium
+
+28
 
 010
 
@@ -3596,15 +3450,14 @@ a
 
 140
 
-Kantonale Lebensmittelinspektorin/
-Kantonaler Lebensmittelinspektor
-
 18–20
 
 a
 
 150
 
+Kantonale Lebensmittelinspektorin/
+Kantonaler Lebensmittelinspektor
 Laborchef/in HTL
 
 20–24
@@ -3620,13 +3473,11 @@ Laborchef/in ETH/HS
 Veterinäramt
 
 020
-
-Amtliche
-Fachassistentin/Amtlicher 12–14
-Fachassistent Fleischuntersuchung
-
 030
 
+Amtliche
+Fachassistentin/Amtlicher
+Fachassistent Fleischuntersuchung
 Amtliche Tierärztin/Amtlicher Tierarzt
 
 22–24
@@ -3673,27 +3524,28 @@ Hauswirtschaftlicher Berater
 
 030
 050
+070
 
 Vorsteher/in
 der
 Hauswirtschaftsschule
-
-070
-
 ...
 
+12–14
+
 14–16
+
+landwirtschaftlichen
+
+17
+
+a
 
 b
 
 09–15
 16–18
-
-landwirtschaftlichen 19
-
-17
-
-a
+19
 
 a
 
@@ -3711,28 +3563,21 @@ Käsereiinspektor/in
 16–20
 
 110
-
-Werkstattmeister/in Grangeneuve
-
-19
-
 130
 
+Werkstattmeister/in Grangeneuve
 Chef/in des Gemüsebaus Grangeneuve
 
+19
 20
 
 150
+170
 
 Stellvertretende
 Betriebsleiterin
 Stellvertretender Betriebsleiter Grangeneuve
-
-170
-
 Betriebsleiter/in Grangeneuve
-
-17–21
 
 190
 
@@ -3742,21 +3587,24 @@ Techniker/in Grangeneuve
 
 210
 
-Höhere technische Mitarbeiterin / Höherer 15–18
+Höhere technische Mitarbeiterin / Höherer
 technischer Mitarbeiter Grangeneuve
-
-230
-
-18–23
-
-a
-
-250
-
 Ingenieur/in Grangeneuve
 Wissenschaftliche
 Mitarbeiterin/Wissenschaftlicher Mitarbeiter
 Grangeneuve
+
+15–18
+
+230
+250
+
+/ 15–19
+17–21
+
+18–23
+
+a
 
 20–25
 
@@ -3776,8 +3624,10 @@ Stationschef/in Grangeneuve
 
 310
 
-Stellvertretende Direktorin / Stellvertretender 31
+Stellvertretende Direktorin / Stellvertretender
 Direktor Grangeneuve
+
+31
 
 5 55
 
@@ -3854,19 +3704,14 @@ ICT-System-Administrator/in
 12–17
 
 050
-
-Applikations-Manager/in
-
-16–21
-
 060
 
+Applikations-Manager/in
 ICT-Service-Manager/in
 
+16–21
 19–21
 18
-
-/ 15–19
 
 122.72.21
 
@@ -3880,11 +3725,9 @@ KL
 …
 
 090
-
-…
-
 110
 
+…
 ICT-Test-Analytiker/in
 
 14–18
@@ -3951,6 +3794,8 @@ Projektleiter/in
 
 …
 
+20–24
+
 310
 
 ICT-Qualitätsmanager/in
@@ -4003,6 +3848,10 @@ Sektorchef/in ITA
 
 ...
 
+21–25
+
+18–24
+
 490
 
 Adjunkt/in des Sektionschefs ITA
@@ -4010,23 +3859,13 @@ Adjunkt/in des Sektionschefs ITA
 24–26
 
 510
-
-Sektionschef/in ITA
-
-27–28
-
 510
 
 Sektionschef/in ITA
+Sektionschef/in ITA
 
 27–28
-
-20–24
-
-21–25
-
-18–24
-
+27–28
 19
 
 122.72.21
@@ -4041,11 +3880,9 @@ KL
 Spital– und Sozialwesen
 
 6 10
-
-Spitalexternes Personal
-
 010
 
+Spitalexternes Personal
 Studentenheimbetreuer/in
 
 10
@@ -4209,11 +4046,9 @@ Dentalhygieniker/in
 Spitalpersonal
 
 6 31
-
-Ärzte
-
 010
 
+Ärzte
 Arzt/Ärztin im Vollamt
 
 27–31
@@ -4227,15 +4062,12 @@ Funktionen :
 
 KL
 
-040
-
-Chefarzt-Vizedirektor/
-Chefärztin-Vizedirektorin
-
 34–35
 
 6 32
 
+Chefarzt-Vizedirektor/
+Chefärztin-Vizedirektorin
 Apotheker – Chemiker
 
 010
@@ -4314,15 +4146,14 @@ Assistent/in Gesundheit und Soziales
 
 090
 
-Krankenpfleger/in FA SRK
-mit Sonderausbildung
-
 11
 
 a
 
 110
 
+Krankenpfleger/in FA SRK
+mit Sonderausbildung
 Hebamme/Entbindungspfleger
 
 17
@@ -4346,16 +4177,13 @@ Pflegefachfrau/fachmann
 a
 
 170
-
-Pflegefachfrau/fachmann mit Fachausbildung
-Stellvertretende Stationsleiterin/
-Stellvertretender Stationsleiter
+180
 
 18–19
+20
 
 a
-
-210
+a
 
 19–21
 
@@ -4363,6 +4191,10 @@ a
 
 230
 
+Pflegefachfrau/fachmann mit Fachausbildung
+Dipl. Pflegeexpertin/dipl. Pflegeexperte NDS HF
+Stellvertretende Stationsleiterin/
+Stellvertretender Stationsleiter
 Stationsleiter/in
 
 21–23
@@ -4392,14 +4224,17 @@ a
 290
 
 Leiter/in Spitalhygiene
-
-17–18
-
-310
-
 Stellvertretende
 Pflege/Stellvertretender
 Leiter Pflege einer Klinik/Abteilung
+
+17–18
+
+040
+
+210
+
+310
 
 21
 
@@ -4414,15 +4249,12 @@ Funktionen :
 
 KL
 
-330
-
-Leiterin Pflege/Leiter Pflege
-einer Klinik/Abteilung
-
 23–25
 
 380
 
+Leiterin Pflege/Leiter Pflege
+einer Klinik/Abteilung
 Leiter/in Pflegedienst eines FSN-Standorts
 
 25–29
@@ -4434,12 +4266,10 @@ Leiter/in des Pflegedienstes
 27–29
 
 6 34
+010
 
 Medizinisch–technisches und therapeutisches
 Personal
-
-010
-
 Beschäftigungshilfe
 
 06–07
@@ -4460,20 +4290,20 @@ a
 
 050
 
+11
+
 a
 
-060
+06–07
 
-Pharmaassistent/in
-11
-Technische Assistentin/Technischer Assistent 06–07
-im OP
+a
 
 070
 
+Pharmaassistent/in
+Technische Assistentin/Technischer Assistent
+im OP
 Pathologiegehilfe/in
-
-06–09
 
 090
 
@@ -4508,28 +4338,16 @@ Medizinischer Praxisassistent
 
 170
 
-Medizinische
-Laborantin/Medizinischer 13–14
-Laborant
-Biomedizinische Analytikerin/
-15–16
-Biomedizinischer Analytiker
-
-180
-
-a
-
-a
-
-a
-
-a
+13–14
 
 190
 
+Medizinische
+Laborantin/Medizinischer
+Laborant
+Biomedizinische Analytikerin/
+Biomedizinischer Analytiker
 Masseur/euse
-
-12
 
 210
 
@@ -4557,32 +4375,43 @@ a
 
 Technische Operationsfachfrau/
 Technischer Operationsfachmann
+Röntgentechniker/in
 
 16
 
 a
 
-270
-
-Röntgentechniker/in
-
 17
 
 a
 
-310
-
-Techniker/in-Therapeut/in mit Fachausbildung
-
-18–19
-
 330
 
-Adjunkt/in der Chefin/des Chefs
+060
+
+180
+
+270
+310
+330
+
+a
+
+06–09
+
+a
+
+15–16
+12
+
+Techniker/in-Therapeut/in mit Fachausbildung
+18–19
+Adjunkt/in
+der Chefin/des Chefs eines 18–21
 medizinisch-technischen Sektors
 22
 
-eines 18–21
+a
 
 a
 
@@ -4600,11 +4429,9 @@ Chef/in eines medizinisch-technischen Sektors
 20–23
 
 370
-
-…
-
 6 35
 
+…
 Betriebs– und Hauswirtschaftspersonal
 
 010
@@ -4638,15 +4465,12 @@ Hausbeamtin
 19–20
 
 110
-
-Betriebsleiter/in
-
-16–20
-
 130
 
+Betriebsleiter/in
 Technische/r Vizedirektor/in
 
+16–20
 27–29
 
 23

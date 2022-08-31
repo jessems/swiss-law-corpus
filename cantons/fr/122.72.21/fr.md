@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211645/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/221574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Arrêté concernant la classification des fonctions du
 personnel de l'Etat
-du 19.11.1990 (version entrée en vigueur le 01.01.2022)
+du 19.11.1990 (version entrée en vigueur le 01.09.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 4, 13 et 14 de la loi du 26 février 1987 sur les traitements du
@@ -413,7 +413,11 @@ Elément touché
 26.05.2021
 07.12.2021
 14.12.2021
+23.08.2022
+04.10.2022
 
+Annexe 1
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -443,6 +447,8 @@ Annexe 1
 
 Type de
 modification
+contenu modifié
+contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
@@ -498,6 +504,8 @@ vigueur
 01.08.2021
 01.01.2022
 01.01.2022
+01.09.2022
+01.09.2022
 
 Source (ROF depuis 2002)
 
@@ -518,8 +526,6 @@ vigueur
 01.01.1999
 01.03.2000
 01.04.2000
-01.10.2000
-01.07.2001
 
 Source (ROF depuis 2002)
 
@@ -549,6 +555,8 @@ Source (ROF depuis 2002)
 2021_056
 2021_171
 2021_186
+2022_090
+2022_104
 
 Tableau des modifications – Par article
 Elément touché
@@ -556,8 +564,6 @@ Acte
 Art. 4
 Art. 5
 Art. 8
-Annexe 1
-Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -587,8 +593,6 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
-contenu modifié
-contenu modifié
 
 Adoption
 19.11.1990
@@ -606,8 +610,6 @@ Adoption
 29.06.1999
 07.02.2000
 20.03.2000
-03.10.2000
-24.04.2001
 
 5
 
@@ -626,8 +628,6 @@ BL/AGS 1998 f 630 / d 639
 BL/AGS 1999 f 239 / d 242
 BL/AGS 2000 f 33 / d 36
 BL/AGS 2000 f 89 / d 93
-BL/AGS 2000 f 630 / d 606
-BL/AGS 2001 f 207 / d 212
 
 122.72.21
 
@@ -740,6 +740,8 @@ contenu modifié
 contenu modifié
 
 Adoption
+03.10.2000
+24.04.2001
 01.05.2001
 29.05.2001
 04.02.2002
@@ -789,13 +791,13 @@ Adoption
 29.08.2017
 05.12.2017
 19.12.2017
-25.09.2018
-20.11.2018
 
 6
 
 Entrée en
 vigueur
+01.10.2000
+01.07.2001
 01.06.2001
 01.09.2001
 01.01.2002
@@ -845,10 +847,10 @@ vigueur
 01.07.2017
 01.01.2018
 01.01.2018
-01.03.2019
-01.12.2018
 
 Source (ROF depuis 2002)
+BL/AGS 2000 f 630 / d 606
+BL/AGS 2001 f 207 / d 212
 BL/AGS 2001 f 223 / d 226
 BL/AGS 2001 f 245 / d 248
 2002_018
@@ -898,13 +900,15 @@ BL/AGS 2001 f 245 / d 248
 2017_073
 2017_107
 2017_124
-2018_081
-2018_109
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 Elément touché
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -922,8 +926,14 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
 
 Adoption
+25.09.2018
+20.11.2018
 30.04.2019
 04.07.2019
 16.06.2020
@@ -931,11 +941,15 @@ Adoption
 26.05.2021
 07.12.2021
 14.12.2021
+23.08.2022
+04.10.2022
 
 7
 
 Entrée en
 vigueur
+01.03.2019
+01.12.2018
 01.03.2019
 01.07.2019
 01.08.2020
@@ -943,8 +957,12 @@ vigueur
 01.08.2021
 01.01.2022
 01.01.2022
+01.09.2022
+01.09.2022
 
 Source (ROF depuis 2002)
+2018_081
+2018_109
 2019_028
 2019_063
 2020_078
@@ -952,6 +970,8 @@ Source (ROF depuis 2002)
 2021_056
 2021_171
 2021_186
+2022_090
+2022_104
 
 Personnel de l'Etat, classification des fonctions – A
 
@@ -4326,9 +4346,15 @@ m
 
 Infirmier/ière spécialisé/e
 
-18–19
+18 – 19
 
 m
+
+180
+
+Expert/e en soins diplômé/e EPD ES
+
+20
 
 210
 
@@ -4339,6 +4365,7 @@ secteur
 
 19–21
 
+m
 m
 
 21–23
@@ -4457,12 +4484,6 @@ Moniteur/trice d’atelier
 
 10–12
 
-110
-
-Moniteur/trice socioprofessionnel/elle
-
-10–12
-
 médico-technique
 
 21
@@ -4478,6 +4499,12 @@ Personnel de l'Etat, classification des fonctions – A
 Fonctions :
 
 CL
+
+110
+
+Moniteur/trice socioprofessionnel/elle
+
+10–12
 
 130
 
