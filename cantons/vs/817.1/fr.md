@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "817.1"
 title: "Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände"
 lang: "fr"
-version: "2016-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/817.1/versions/2093/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/817.1/versions/3027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19300"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>concernant l'application de la loi fédérale sur les denrées alimentaires et les objets usuels
 
-du 21.05.1996 (état 01.06.2016)
+du 21.05.1996 (état 01.09.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -107,6 +107,10 @@ ordonne:
 <sup>3</sup> Il peut avoir recours à des spécialistes pour des études particulières. \*
 
 <sup>4</sup> Le Service cantonal des contributions communique gratuitement, sur demande, au Service cantonal de la consommation et des affaires vétérinaires tout renseignement nécessaire à l'accomplissement de ses tâches. S'il suppose qu'une infraction à la législation sur les denrées alimentaires et les objets usuels a été commise, il la lui signale spontanément. \*
+
+<sup>5</sup> Dans les domaines relevant de la loi sur l’hébergement, la restauration et le commerce de détail de boissons alcoolisées, le service en charge de la consommation et des affaires vétérinaires, les conseils municipaux ainsi que le service en charge de l’industrie, du commerce et du travail échangent toutes données utiles. \*
+
+<sup>6</sup> Les règles applicables en matière de protection des données sont réservées. \*
 
 # 3 Formation
 
@@ -228,6 +232,8 @@ RCV RO/AGS 1996 f 183 | d 189
 | 12.05.2016 | 01.06.2016 | Art. 8 al. 2 | modifié | BO/Abl. 24/2016 |
 | 12.05.2016 | 01.06.2016 | Art. 8 al. 3 | modifié | BO/Abl. 24/2016 |
 | 12.05.2016 | 01.06.2016 | Art. 8 al. 4 | modifié | BO/Abl. 24/2016 |
+| 12.05.2016 | 01.09.2022 | Art. 8 al. 5 | introduit | RO/AGS 2022-032, 2022-033 |
+| 12.05.2016 | 01.09.2022 | Art. 8 al. 6 | introduit | RO/AGS 2022-032, 2022-033 |
 
 # Tableau des modifications par disposition
 
@@ -253,6 +259,8 @@ RCV RO/AGS 1996 f 183 | d 189
 | Art. 8 al. 2 | 12.05.2016 | 01.06.2016 | modifié | BO/Abl. 24/2016 |
 | Art. 8 al. 3 | 12.05.2016 | 01.06.2016 | modifié | BO/Abl. 24/2016 |
 | Art. 8 al. 4 | 12.05.2016 | 01.06.2016 | modifié | BO/Abl. 24/2016 |
+| Art. 8 al. 5 | 12.05.2016 | 01.09.2022 | introduit | RO/AGS 2022-032, 2022-033 |
+| Art. 8 al. 6 | 12.05.2016 | 01.09.2022 | introduit | RO/AGS 2022-032, 2022-033 |
 | Art. 11 al. 1 | 13.11.2008 | 01.01.2009 | modifié | BO/Abl. 50/2008 |
 | Art. 11 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011 |
 | Art. 11 al. 2 | 13.11.2008 | 01.01.2009 | abrogé | BO/Abl. 50/2008 |
