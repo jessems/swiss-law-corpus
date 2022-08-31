@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215426/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/236247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'intérieur et de la
 justice * (Ordonnance d'organisation DIJ, OO DIJ)
-du 18.10.1995 (état au 01.05.2022)
+du 18.10.1995 (état au 01.09.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -142,7 +142,8 @@ e–g *
 …
 h * Commission des allocations familiales,
 i * Commission de géoinformation,
-k * Commission de nomenclature.
+k * Commission de nomenclature,
+l * Commissions des institutions résidentielles pédagogiques cantonales.
 2
 …*
 3
@@ -305,7 +306,7 @@ i
 prépare la législation dans son domaine;2)
 k
 s'occupe, dans son domaine d'activité, de la planification des tâches et
-des ressources, de leur exécution et des rapports y relatifs; 3)
+des ressources, de leur exécution et des rapports y relatifs;3)
 1)
 2)
 3)
@@ -355,7 +356,7 @@ accomplit les tâches que la législation sur l’aide au recouvrement et les
 avances de contributions d’entretien attribue à la Direction;
 h * assume le rôle d’autorité centrale cantonale en matière d’adoptions internationales conformément à la loi fédérale du 22 juin 2001 relative à la
 Convention de La Haye sur l’adoption et aux mesures de protection de
-l’enfant en cas d’adoption internationale (LF-CLaH) 5);
+l’enfant en cas d’adoption internationale (LF-CLaH)5);
 i
 est responsable de l’octroi d’autorisations d’accueillir des enfants en vue
 de leur adoption;
@@ -407,7 +408,7 @@ a
 instruit les recours à l'intention du Conseil-exécutif et de la Direction;
 b * prépare en collaboration avec les services concernés les décisions de la
 Direction sur les prétentions contestées qui sont dirigées contre le canton
-et concernent des dommages-intérêts ou une indemnité à titre de répara tion morale (art. 104 de la loi du 16 septembre 2004 sur le personnel
+et concernent des dommages-intérêts ou une indemnité à titre de réparation morale (art. 104 de la loi du 16 septembre 2004 sur le personnel
 [LPers]2));
 b1 * prépare les décisions de la Direction qui sont nécessaires dans le domaine des unités administratives décentralisées et de l'Office du registre
 du commerce pour autant que cette activité ne relève pas du domaine
@@ -452,8 +453,8 @@ L'Office des assurances sociales *
 a–c *
 …
 d * met en œuvre le régime de l'assurance-maladie obligatoire selon l'article
-6 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) 1) et
-la réduction des primes des caisses-maladie selon l'article 65 LAMal; 2)
+6 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)1) et
+la réduction des primes des caisses-maladie selon l'article 65 LAMal;2)
 e* …
 f
 prépare les affaires relevant des assurances sociales à l'intention de la Direction;3)
@@ -461,7 +462,7 @@ g
 prépare la législation dans son domaine;4)
 h
 s'occupe, dans son domaine d'activité, de la planification des tâches et
-des ressources, de leur exécution et des rapports y relatifs; 5)
+des ressources, de leur exécution et des rapports y relatifs;5)
 
 1)
 2)
@@ -559,7 +560,7 @@ reçoit les déclarations d’adoption de la législation du nouveau domicile
 faites en conformité des articles 52 ss de la loi fédérale du 18 décembre
 1987 sur le droit international privé (LDIP)2);
 garde en dépôt le registre des régimes matrimoniaux clos le 31 décembre
-1987 conformément à l’article 10e du titre final du Code civil suisse (CC) 3)
+1987 conformément à l’article 10e du titre final du Code civil suisse (CC)3)
 et garantit le droit de le consulter;
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs.
@@ -621,7 +622,7 @@ Art. T1-2 * Transfert des rapports de travail au 1er janvier 2023 sans changemen
 A partir du 1er janvier 2023, les rapports de travail des collaboratrices et collaborateurs du Foyer d'éducation Lory, du CPSKK et du FSCC sont transférés
 sans modifications sur le fond, pour autant que ni l'autorité d'engagement, ni le
 descriptif de poste et ni le lieu de travail ne changent. Les soldes de l’horaire
-de travail annualisé, les soldes de vacances et les soldes du compte épargnetemps sont transférés en dérogation aux articles 136c, 150 et 160c de l’ordon nance du 18 mai 2005 sur le personnel (OPers)1). Le traitement n'est adapté
+de travail annualisé, les soldes de vacances et les soldes du compte épargnetemps sont transférés en dérogation aux articles 136c, 150 et 160c de l’ordonnance du 18 mai 2005 sur le personnel (OPers)1). Le traitement n'est adapté
 que sur la base des progressions générale et individuelle du traitement.
 
 1)
@@ -666,8 +667,8 @@ Art. T1-4 * Transfert des rapports de travail des membres du corps enseignant
 1
 Le transfert des rapports de travail des membres du corps enseignant du
 Foyer d'éducation Lory, de la Station cantonale d’observation de Bolligen, du
-CPSKK et du FSCC dans le régime des rapports de travail conformes à la lé gislation sur le statut du corps enseignant est régi par les articles T3-1 et T3-2
-de l'ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 1).
+CPSKK et du FSCC dans le régime des rapports de travail conformes à la législation sur le statut du corps enseignant est régi par les articles T3-1 et T3-2
+de l'ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE)1).
 Art. T1-5 * Droit applicable
 1
 Les modifications de l'article 13a, alinéa 1, lettre l et de l'alinéa 2, ainsi que de
@@ -1633,6 +1634,8 @@ Décision
 06.04.2022
 06.04.2022
 06.04.2022
+29.06.2022
+29.06.2022
 
 152.221.131
 Entrée en vigueur
@@ -1655,6 +1658,8 @@ Entrée en vigueur
 01.05.2022
 01.05.2022
 01.05.2022
+01.09.2022
+01.09.2022
 
 Elément
 
@@ -1681,6 +1686,8 @@ Art. T1-2
 Art. T1-3
 Art. T1-4
 Art. T1-5
+Art. 5 al. 1, k
+Art. 5 al. 1, l
 
 modifié
 modifié
@@ -1701,6 +1708,8 @@ introduit
 introduit
 introduit
 introduit
+modifié
+introduit
 
 21-119
 21-119
@@ -1721,6 +1730,8 @@ introduit
 22-037
 22-037
 22-037
+22-067
+22-067
 
 152.221.131
 
@@ -1974,6 +1985,8 @@ Art. 5 al. 1, h
 Art. 5 al. 1, h
 Art. 5 al. 1, i
 Art. 5 al. 1, k
+Art. 5 al. 1, k
+Art. 5 al. 1, l
 Art. 5 al. 2
 Art. 5 al. 3
 Art. 6 al. 2, b
@@ -1995,8 +2008,6 @@ Art. 9 al. 1
 Art. 9 al. 2, a
 Art. 9 al. 2, b
 Art. 9 al. 2, d
-Art. 9 al. 2, e
-Art. 9 al. 2, f
 
 24.03.2021
 23.10.2019
@@ -2019,6 +2030,8 @@ Art. 9 al. 2, f
 23.10.2019
 23.10.2019
 23.10.2019
+29.06.2022
+29.06.2022
 16.11.2011
 23.10.2019
 08.11.2017
@@ -2035,8 +2048,6 @@ Art. 9 al. 2, f
 24.11.2021
 08.11.2017
 24.11.2021
-23.10.2019
-23.10.2019
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2065,6 +2076,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.09.2022
+01.09.2022
 01.03.2012
 01.01.2020
 01.01.2018
@@ -2081,8 +2094,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2018
 01.01.2022
-01.01.2020
-01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2114,6 +2125,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+introduit
 abrogé
 modifié
 modifié
@@ -2135,8 +2148,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
 
 21-028
 19-062
@@ -2159,6 +2170,8 @@ introduit
 19-062
 19-062
 19-062
+22-067
+22-067
 12-2
 19-062
 17-053
@@ -2180,8 +2193,6 @@ introduit
 19-062
 19-062
 19-062
-19-062
-19-062
 
 152.221.131
 
@@ -2191,6 +2202,8 @@ Elément
 
 Décision
 
+Art. 9 al. 2, e
+Art. 9 al. 2, f
 Art. 10
 Art. 10
 Art. 10
@@ -2233,9 +2246,9 @@ Art. 13 al. 1, e
 Art. 13 al. 1, g
 Art. 13 al. 1, g
 Art. 13 al. 1, g1
-Art. 13 al. 1, g2
-Art. 13 al. 1, k
 
+23.10.2019
+23.10.2019
 23.10.2019
 24.03.2021
 24.11.2021
@@ -2278,10 +2291,10 @@ Art. 13 al. 1, k
 24.10.2012
 08.11.2017
 08.11.2017
-08.11.2017
-19.02.2014
 
 Entrée en vigueur
+01.01.2020
+01.01.2020
 01.01.2020
 01.07.2021
 01.01.2022
@@ -2324,13 +2337,13 @@ Entrée en vigueur
 01.01.2013
 01.01.2018
 01.01.2018
-01.01.2018
-01.03.2014
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
 titre modifié
 titre modifié
 abrogé
@@ -2373,9 +2386,9 @@ abrogé
 modifié
 modifié
 introduit
-introduit
-modifié
 
+19-062
+19-062
 19-062
 21-028
 21-119
@@ -2418,8 +2431,6 @@ modifié
 12-97
 17-053
 17-053
-17-053
-14-28
 
 23
 
@@ -2429,6 +2440,8 @@ Elément
 
 Décision
 
+Art. 13 al. 1, g2
+Art. 13 al. 1, k
 Art. 13 al. 1, k
 Art. 13 al. 1, n
 Art. 13 al. 1, o
@@ -2471,9 +2484,9 @@ Art. 17 al. 1, b
 Art. 17 al. 1, b
 Art. 17 al. 1, c
 Art. 17 al. 1, d
-Art. 17 al. 1, d
-Art. 17 al. 1, e
 
+08.11.2017
+19.02.2014
 13.12.2017
 24.10.2012
 24.10.2012
@@ -2516,10 +2529,10 @@ Art. 17 al. 1, e
 23.10.2019
 23.10.2019
 23.10.2019
-24.11.2021
-22.10.2008
 
 Entrée en vigueur
+01.01.2018
+01.03.2014
 01.01.2018
 01.01.2013
 01.01.2013
@@ -2562,13 +2575,13 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2022
-01.01.2009
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
 abrogé
 abrogé
 abrogé
@@ -2611,9 +2624,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
 
+17-053
+14-28
 17-069
 12-97
 12-97
@@ -2656,8 +2669,6 @@ abrogé
 19-062
 19-062
 19-062
-21-119
-08-119
 
 152.221.131
 
@@ -2667,6 +2678,8 @@ Elément
 
 Décision
 
+Art. 17 al. 1, d
+Art. 17 al. 1, e
 Art. 17 al. 1, f
 Art. 17 al. 1, g
 Art. 17 al. 1a
@@ -2683,6 +2696,8 @@ Art. T1-5
 Annexe 1
 Annexe 1
 
+24.11.2021
+22.10.2008
 19.02.2014
 23.10.2019
 08.11.2017
@@ -2700,6 +2715,8 @@ Annexe 1
 08.11.2017
 
 Entrée en vigueur
+01.01.2022
+01.01.2009
 01.03.2014
 01.01.2020
 01.01.2018
@@ -2732,6 +2749,8 @@ Modification
 
 Référence ROB
 
+modifié
+abrogé
 abrogé
 abrogé
 introduit
@@ -2752,6 +2771,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+21-119
+08-119
 14-28
 19-062
 17-053

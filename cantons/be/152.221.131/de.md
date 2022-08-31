@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215426/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/236247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Direktion für Inneres und
 Justiz * (Organisationsverordnung DIJ, OrV DIJ)
-vom 18.10.1995 (Stand 01.05.2022)
+vom 18.10.1995 (Stand 01.09.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b , Artikel 25 Absatz 2a, Artikel 25a Absatz 2 und Artikel 50 Absatz 1 Buchstabe b des Gesetzes vom 20. Juni 1995
@@ -136,7 +136,8 @@ e–g *
 …
 h * die Familienzulagenkommission,
 i * die Kommission für Geoinformation,
-k * die Nomenklaturkommission.
+k * die Nomenklaturkommission,
+l * die Einrichtungskommissionen der kantonalen stationären und pädagogischen Einrichtungen.
 2
 …*
 3
@@ -152,17 +153,17 @@ Direktorin oder Direktor
 Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht
 durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat,
 einem Amt oder einer anderen Organisationseinheit übertragen ist.
+
+152.221.131
+
+4
+
 2
 
 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen, insbesondere
 a
 
 die Gliederung des Generalsekretariats und der Ämter in Stäbe und Abteilungen,
-
-152.221.131
-
-4
-
 b * die Zuweisung der einzelnen Aufgabenbereiche an die Ämter,
 c
 die Vertretungsbefugnisse und Unterschriftenberechtigung,
@@ -197,18 +198,18 @@ Das Generalsekretariat
 a * berät und unterstützt die Direktorin oder den Direktor bei der Erfüllung ihrer bzw. seiner Aufgaben;
 b * koordiniert die Tätigkeit innerhalb der Direktion, namentlich auch die Gesetzgebung und das Mitberichtsverfahren, und legt für alle Geschäfte die
 Federführung fest;
-c
-prüft alle Vorlagen und Anträge, welche die Ämter der Direktion unterbreiten, sofern die Geschäftsordnung nichts anderes bestimmt;
-d
-sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller
-Fragen, die für die Direktion von grundsätzlicher Bedeutung sind;
 
 5
 
 152.221.131
 
-e
+c
 
+prüft alle Vorlagen und Anträge, welche die Ämter der Direktion unterbreiten, sofern die Geschäftsordnung nichts anderes bestimmt;
+d
+sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller
+Fragen, die für die Direktion von grundsätzlicher Bedeutung sind;
+e
 behandelt alle Geschäfte, für die kein Amt innerhalb der Direktion zuständig ist, oder weist sie einem Amt zu;
 f
 koordiniert die Information der Öffentlichkeit über die Tätigkeit der Direktion;
@@ -254,14 +255,15 @@ Sie oder er
 
 a * bereitet sämtliche Geschäfte in kirchlichen und religiösen Angelegenheiten vor, soweit dafür nicht ein anderes Amt zuständig ist;
 b * ist verfügende kantonale Behörde in kirchlichen und religiösen Angelegenheiten, soweit die Beschwerde an die Direktion offensteht;
-c
-ist die Verbindungsstelle zwischen den Landeskirchen und den kantonalen Behörden und Verwaltungsstellen;
-d * bearbeitet Grundsatzfragen aus dem Verhältnis zwischen Staat und Kirchen bzw. anderen Religionsgemeinschaften;
 
 152.221.131
 
 6
 
+c
+
+ist die Verbindungsstelle zwischen den Landeskirchen und den kantonalen Behörden und Verwaltungsstellen;
+d * bearbeitet Grundsatzfragen aus dem Verhältnis zwischen Staat und Kirchen bzw. anderen Religionsgemeinschaften;
 e * bereitet die Gesetzgebung in ihrem oder seinem Aufgabenbereich vor;
 f * besorgt die Planung, den Vollzug und das Berichtswesen in ihrem oder
 seinem Bereich betreffend Aufgaben und Mittel.
@@ -290,10 +292,9 @@ g * führt das Sekretariat der Kommission zur Pflege der Orts- und Landschaftsbi
 h * erfüllt die Aufgaben im Bereich der Pärke von nationaler Bedeutung und
 des Weltnaturerbes, soweit sie nicht einer anderen Verwaltungsstelle zugewiesen sind;
 i
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor; 3)
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor;3)
 k
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;4)
-
 1)
 2)
 3)
@@ -326,7 +327,7 @@ a
 der internationalen Kindesentführungen und der Vollstreckungsbehörde
 im Bereich der Kindesrückführung gemäss dem Bundesgesetz vom 21.
 Dezember 2007 über internationale Kindesentführung und die Haager
-Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) 3);
+Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)3);
 b
 sichert die zweckmässige Zusammenarbeit der Behörden und Stellen auf
 dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts
@@ -347,7 +348,7 @@ g
 übernimmt die der Direktion durch die Gesetzgebung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen zugewiesenen Aufgaben;
 h * übernimmt die Aufgaben der kantonalen Zentralen Behörde auf dem Gebiet der internationalen Adoptionen gemäss dem Bundesgesetz vom 22.
 Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen
-zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) 5);
+zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)5);
 i
 ist zuständig für die Bewilligung zur Aufnahme von Pflegekindern zur späteren Adoption;
 1)
@@ -446,7 +447,7 @@ f
 bereitet die Geschäfte im Bereich Sozialversicherung für die Direktion
 vor;3)
 g
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor; 4)
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor;4)
 h
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;5)
 
@@ -606,7 +607,7 @@ Art. T1-3 * Überführung der Arbeitsverhältnisse auf den 1. Januar 2023 mit
 1
 Ändert auf den 1. Januar 2023 die Anstellungsbehörde, die Stellenbeschreibung oder der Arbeitsort, so werden die entsprechenden Arbeitsverhältnisse
 des ZSHKK, des SHE und des Jugendheims Lory auf diesen Zeitpunkt angepasst. Die Jahresarbeitszeit-, Ferien- und Langzeitkontoguthaben werden in
-Abweichung von den Artikeln 136c, 150 und 160c PV übertragen. Für das Ge halt gelten nach den Anpassungen aufgrund des generellen und des individuellen Gehaltsaufstiegs die Absätze 3 und 4.
+Abweichung von den Artikeln 136c, 150 und 160c PV übertragen. Für das Gehalt gelten nach den Anpassungen aufgrund des generellen und des individuellen Gehaltsaufstiegs die Absätze 3 und 4.
 2
 
 Zuständig für die Anpassungen auf den 1. Januar 2023 sind:
@@ -628,9 +629,8 @@ Ist mit der Anpassung eines Arbeitsverhältnisses eine Höhereinreihung verbunde
 Ist mit der Anpassung des Arbeitsverhältnisses eine Tiefereinreihung verbunden, so richtet sich das Verfahren nach den Grundsätzen von Artikel 43 PV.
 Art. T1-4 * Überführung der Arbeitsverhältnisse der Lehrkräfte
 1
-Die Überführung der Arbeitsverhältnisse der Lehrkräfte des Jugendheims
-Lory, der Kantonalen Beobachtungsstation Bolligen, des ZSHKK und des SHE
-in ein Anstellungsverhältnis nach der Gesetzgebung über die Anstellung der
+Die Überführung der Arbeitsverhältnisse der Lehrkräfte des Jugendheims Lory, der Kantonalen Beobachtungsstation Bolligen, des ZSHKK und des SHE in
+ein Anstellungsverhältnis nach der Gesetzgebung über die Anstellung der
 Lehrkräfte richtet sich nach den Artikeln T3-1 und T3-2 der Verordnung vom
 28. März 2007 über die Anstellung der Lehrkräfte (LAV)1).
 Art. T1-5 * Anwendbares Recht
@@ -1602,6 +1602,8 @@ Beschluss
 06.04.2022
 06.04.2022
 06.04.2022
+29.06.2022
+29.06.2022
 
 152.221.131
 Inkrafttreten
@@ -1619,6 +1621,8 @@ Inkrafttreten
 01.05.2022
 01.05.2022
 01.05.2022
+01.09.2022
+01.09.2022
 
 Element
 Art. 13
@@ -1635,6 +1639,8 @@ Art. T1-2
 Art. T1-3
 Art. T1-4
 Art. T1-5
+Art. 5 Abs. 1, k
+Art. 5 Abs. 1, l
 
 Änderung
 aufgehoben
@@ -1650,6 +1656,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -1667,6 +1675,8 @@ BAG-Fundstelle
 22-037
 22-037
 22-037
+22-067
+22-067
 
 152.221.131
 
@@ -1914,6 +1924,8 @@ Art. 5 Abs. 1, h
 Art. 5 Abs. 1, h
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, k
+Art. 5 Abs. 1, k
+Art. 5 Abs. 1, l
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 6 Abs. 2, b
@@ -1938,8 +1950,6 @@ Art. 9 Abs. 2, d
 Art. 9 Abs. 2, e
 Art. 9 Abs. 2, f
 Art. 10
-Art. 10
-Art. 10
 
 152.221.131
 Beschluss
@@ -1962,6 +1972,8 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+29.06.2022
+29.06.2022
 16.11.2011
 23.10.2019
 08.11.2017
@@ -1986,8 +1998,6 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
-24.03.2021
-24.11.2021
 
 Inkrafttreten
 01.01.2013
@@ -2009,6 +2019,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.09.2022
+01.09.2022
 01.03.2012
 01.01.2020
 01.01.2018
@@ -2033,8 +2045,6 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.07.2021
-01.01.2022
 
 Änderung
 geändert
@@ -2056,6 +2066,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -2080,8 +2092,6 @@ geändert
 geändert
 eingefügt
 Titel geändert
-Titel geändert
-aufgehoben
 
 BAG-Fundstelle
 12-97
@@ -2103,6 +2113,8 @@ BAG-Fundstelle
 19-062
 19-062
 19-062
+22-067
+22-067
 12-2
 19-062
 17-053
@@ -2127,11 +2139,11 @@ BAG-Fundstelle
 19-062
 19-062
 19-062
-21-028
-21-119
 
 152.221.131
 Element
+Art. 10
+Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1, a
@@ -2175,11 +2187,11 @@ Art. 13 Abs. 1, g2
 Art. 13 Abs. 1, k
 Art. 13 Abs. 1, k
 Art. 13 Abs. 1, n
-Art. 13 Abs. 1, o
-Art. 13 Abs. 1, p
 
 22
 Beschluss
+24.03.2021
+24.11.2021
 08.11.2017
 23.10.2019
 23.10.2019
@@ -2223,10 +2235,10 @@ Beschluss
 19.02.2014
 13.12.2017
 24.10.2012
-24.10.2012
-08.04.2009
 
 Inkrafttreten
+01.07.2021
+01.01.2022
 01.01.2018
 01.01.2020
 01.01.2020
@@ -2270,10 +2282,10 @@ Inkrafttreten
 01.03.2014
 01.01.2018
 01.01.2013
-01.01.2013
-01.07.2009
 
 Änderung
+Titel geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -2317,10 +2329,10 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
+21-028
+21-119
 17-053
 19-062
 19-062
@@ -2364,11 +2376,11 @@ BAG-Fundstelle
 14-28
 17-069
 12-97
-12-97
-09-47
 
 23
 Element
+Art. 13 Abs. 1, o
+Art. 13 Abs. 1, p
 Art. 13 Abs. 1, q
 Art. 13 Abs. 1, q
 Art. 13a
@@ -2412,11 +2424,11 @@ Art. 17 Abs. 1, e
 Art. 17 Abs. 1, f
 Art. 17 Abs. 1, g
 Art. 17 Abs. 1a
-Art. 17 Abs. 1a
-Art. 17 Abs. 1a
 
 152.221.131
 Beschluss
+24.10.2012
+08.04.2009
 16.11.2011
 13.12.2017
 24.11.2021
@@ -2460,10 +2472,10 @@ Beschluss
 19.02.2014
 23.10.2019
 08.11.2017
-23.10.2019
-24.03.2021
 
 Inkrafttreten
+01.01.2013
+01.07.2009
 01.03.2012
 01.01.2018
 01.01.2022
@@ -2507,10 +2519,10 @@ Inkrafttreten
 01.03.2014
 01.01.2020
 01.01.2018
-01.01.2020
-01.07.2021
 
 Änderung
+aufgehoben
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -2554,10 +2566,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
+12-97
+09-47
 12-2
 17-069
 21-119
@@ -2601,14 +2613,14 @@ BAG-Fundstelle
 14-28
 19-062
 17-053
-19-062
-21-028
 
 152.221.131
 
 24
 
 Element
+Art. 17 Abs. 1a
+Art. 17 Abs. 1a
 Art. 17 Abs. 1a, a
 Art. 17 Abs. 1a, b
 Titel T1
@@ -2621,6 +2633,8 @@ Anhang 1
 Anhang 1
 
 Beschluss
+23.10.2019
+24.03.2021
 24.03.2021
 24.03.2021
 06.04.2022
@@ -2633,6 +2647,8 @@ Beschluss
 08.11.2017
 
 Inkrafttreten
+01.01.2020
+01.07.2021
 01.07.2021
 01.07.2021
 01.05.2022
@@ -2657,6 +2673,8 @@ Anhang 1
 01.01.2022
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2673,6 +2691,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+19-062
+21-028
 21-028
 21-028
 22-037
