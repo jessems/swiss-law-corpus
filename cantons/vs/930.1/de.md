@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "930.1"
 title: "Gesetz über die Gewerbepolizei"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/930.1/versions/2476/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/930.1/versions/3028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19011"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Gewerbepolizei
 
-vom 08.02.2007 (Stand 01.01.2019)
+vom 08.02.2007 (Stand 01.09.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -23,8 +23,6 @@ eingesehen das Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001;
 
 eingesehen das Bundesgesetz über den Binnenmarkt vom 6. Oktober 1995 (BGBM);
 
-eingesehen das Bundesgesetz über Glücksspiele und Spielbanken vom 18. Dezember 1998 (SBG);
-
 eingesehen das Bundesgesetz über Filmproduktion und Filmkultur vom 14. Dezember 2001 (FiG);
 
 eingesehen das Bundesgesetz gegen den unlauteren Wettbewerb vom 19. Dezember 1986 (UWG);
@@ -33,7 +31,9 @@ eingesehen die Bundesverordnung über die Bekanntgabe von Preisen vom 11. Dezemb
 
 eingesehen das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 24. März 1998 (EGZGB);
 
-eingesehen das Ausführungsgesetz zum Bundesgesetz über Glücksspiele und Spielbanken vom 6. Februar 2001;
+eingesehen das Ausführungsgesetz zum Bundesgesetz über Geldspiele vom 11. November 2020 (AGBGS);
+
+eingesehen das kantonale Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken vom 8. April 2004 (GBB);
 
 auf Antrag des Staatsrates, \*
 
@@ -134,6 +134,29 @@ verordnet:
 
 <sup>2</sup> Das Recht zur Kontrolle dieser Belege ist vorbehalten.
 
+###### Art. 6f \* Aktivität als Vermieter
+
+<sup>1</sup> Jede natürliche oder juristische Person, die zu touristischen Zwecken eine Beherbergung gegen Entgelt, jedoch ohne hotelmässige Leistungen vermietet oder untervermietet, muss sich bei der Gemeindebehörde des Ortes, an dem sich die Unterkunft befindet, anmelden und ihr die für die Führung des Vermieterregisters erforderlichen Daten zur Verfügung stellen.
+
+<sup>2</sup> Die entgeltliche Bereitstellung der gesamten Wohnung oder eines Teils davon ab mindestens einer Übernachtung stellt eine Vermietung oder Untervermietung von Wohnraum zu touristischen Zwecken im Sinne des vorliegenden Gesetzes dar.
+
+<sup>3</sup> Artikel 15 GBB betreffend die Gästekontrolle gilt sinngemäss für Unterkünfte, die zur entgeltlichen touristischen Beherbergung, jedoch ohne hotelmässige Leistungen genutzt werden.
+
+###### Art. 6g \* Vermieterregister
+
+<sup>1</sup> Die Gemeindebehörden führen ein Register der natürlichen und juristischen Personen, die auf ihrem Gebiet Unterkünfte zu touristischen Zwecken vermieten oder untervermieten.
+
+<sup>2</sup> Das Register enthält für jeden Vermieter folgende Angaben:
+
+- a) wenn der Vermieter eine natürliche Person ist: Name, Vorname, Geburtsdatum und Adresse des Hauptwohnsitzes;
+- b) wenn der Vermieter eine juristische Person ist: Geschäftsbezeichnung und Geschäftssitz;
+- c) die genaue Adresse und Lage der Unterkünfte;
+- d) die Aufnahmekapazität der vermieteten oder untervermieteten Unterkunft.
+
+<sup>3</sup> Die erfassten Daten sind den kommunalen und kantonalen Behörden für polizeiliche oder steuerliche Kontrollzwecke sowie zu statistischen Zwecken zugänglich.
+
+<sup>4</sup> Die geltenden Datenschutzbestimmungen bleiben vorbehalten.
+
 # 3 Apparate, Warenautomaten, diverse Spiele und Wettbewerbe
 
 ###### Art. 7 Definitionen
@@ -198,7 +221,7 @@ verordnet:
 
 ###### Art. 14 Persönliche und betriebliche Voraussetzungen
 
-<sup>1</sup> Wer eine Bewilligung beantragt, muss einen guten Leumund nachweisen. Es darf insbesondere innerhalb der letzten zwei Jahre vor der Gesuchseinreichung keine strafrechtliche Verurteilung wegen eines Verbrechens, eines Vergehens oder einer Übertretung vorliegen, welche eine Gefahr für den Betrieb eines Spielsalons oder einer ähnlichen Einrichtung darstellen kann.
+<sup>1</sup> Gegen den Gesuchsteller darf keine strafrechtliche Verurteilung wegen eines Verbrechens, eines Vergehens oder einer Übertretung vorliegen, die beim Betrieb eines Spielsalons oder einer ähnlichen Einrichtung eine Gefahr darstellen kann. \*
 
 <sup>2</sup> Die in der Bewilligung festgelegten Räumlichkeiten haben insbesondere den Bestimmungen über die Raumplanung, das Bauwesen und den Umweltschutz zu entsprechen.
 
@@ -381,6 +404,10 @@ CSW RO/AGS 2007 f 118, 494 | d 119, 506
 | 14.06.2018 | 01.01.2019 | Art. 28 Abs. 2 | geändert | RO/AGS 2018-068, 2018-069 |
 | 14.06.2018 | 01.01.2019 | Titel T1 | eingefügt | RO/AGS 2018-068, 2018-069 |
 | 14.06.2018 | 01.01.2019 | Art. T1-1 | eingefügt | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.09.2022 | Ingress | geändert | RO/AGS 2022-032, 2022-033 |
+| 14.06.2018 | 01.09.2022 | Art. 6f | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 14.06.2018 | 01.09.2022 | Art. 6g | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 14.06.2018 | 01.09.2022 | Art. 14 Abs. 1 | geändert | RO/AGS 2022-032, 2022-033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -388,15 +415,19 @@ CSW RO/AGS 2007 f 118, 494 | d 119, 506
 |---|---|---|---|---|
 | Erlass | 08.02.2007 | 01.01.2008 | Erstfassung | RO/AGS 2007 f 118, 494 \| d 119, 506 |
 | Ingress | 14.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-068, 2018-069 |
+| Ingress | 14.06.2018 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
 | Art. 4 Abs. 5 | 14.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-068, 2018-069 |
 | Art. 6a | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
 | Art. 6b | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
 | Art. 6c | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
 | Art. 6d | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
 | Art. 6e | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
+| Art. 6f | 14.06.2018 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 6g | 14.06.2018 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | Art. 9 Abs. 1, c) | 14.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-068, 2018-069 |
 | Art. 9 Abs. 1, d) | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
 | Art. 9 Abs. 1, e) | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
+| Art. 14 Abs. 1 | 14.06.2018 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
 | Art. 18 Abs. 3 | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |
 | Art. 22 Abs. 1 | 14.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-068, 2018-069 |
 | Art. 22 Abs. 1<sup>bis</sup> | 14.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-068, 2018-069 |

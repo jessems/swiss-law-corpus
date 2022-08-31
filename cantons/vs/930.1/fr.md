@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "930.1"
 title: "Gesetz über die Gewerbepolizei"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/930.1/versions/2476/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/930.1/versions/3028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19011"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur la police du commerce
 
-du 08.02.2007 (état 01.01.2019)
+du 08.02.2007 (état 01.09.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -23,8 +23,6 @@ vu la loi fédérale sur le commerce itinérant du 23 mars 2001;
 
 vu la loi fédérale sur le marché intérieur du 6 octobre 1995 (LMI);
 
-vu la loi fédérale sur les jeux de hasard et les maisons de jeu du 18 décembre 1998 (LMJ);
-
 vu la loi fédérale sur la culture et la production cinématographiques du 14 décembre 2001 (LCin);
 
 vu la loi fédérale contre la concurrence déloyale du 19 décembre 1986 (LCD);
@@ -33,7 +31,9 @@ vu l’ordonnance fédérale sur l'indication des prix du 11 décembre 1978 (OIP
 
 vu la loi d'application du code civil suisse du 24 mars 1998 (LACC);
 
-vu la loi d'application de la loi fédérale sur les jeux de hasard et les maisons de jeu du 6 février 2001;
+vu la loi d'application de la loi fédérale sur les jeux d'argent du 11 novembre 2020 (LALJAr);
+
+vu la loi cantonale sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées du 8 avril 2004 (LHR);
 
 sur la proposition du Conseil d'Etat, \*
 
@@ -134,6 +134,29 @@ ordonne:
 
 <sup>2</sup> Est réservé le droit de contrôler ces pièces.
 
+###### Art. 6f \* Activité de loueur
+
+<sup>1</sup> Toute personne physique ou morale qui met en location ou en sous-location un hébergement à des fins touristiques, contre rémunération et sans prestation hôtelière doit s’annoncer auprès de l’autorité communale du lieu de situation de l'hébergement et lui communiquer les données nécessaires à la tenue du registre des loueurs.
+
+<sup>2</sup> Constitue une location ou une sous-location d’un hébergement à des fins touristiques, au sens de la présente loi, la mise à disposition de tout ou partie d’un hébergement contre rémunération, à compter d’une nuitée au minimum.
+
+<sup>3</sup> L’article 15 de la LHR relatif au contrôle des hôtes est applicable par analogie aux hébergements affectés à l’hébergement touristique, contre rémunération et sans prestation hôtelière.
+
+###### Art. 6g \* Registre des loueurs
+
+<sup>1</sup> Les autorités communales tiennent un registre répertoriant les personnes physiques ou morales mettant en location ou en sous-location un hébergement à des fins touristiques situé sur leur territoire.
+
+<sup>2</sup> Pour chaque loueur, le registre contient les données suivantes:
+
+- a) si le loueur est une personne physique, son nom, prénom, date de naissance et adresse du domicile principal;
+- b) si le loueur est une personne morale, sa raison de commerce et son siège social;
+- c) l'adresse et la localisation précises des hébergements;
+- d) la capacité d'accueil de l'hébergement loué ou sous-loué.
+
+<sup>3</sup> Les données enregistrées sont accessibles aux autorités communales et cantonales à des fins de contrôles de police ou fiscaux, ainsi qu’à des fins de statistique.
+
+<sup>4</sup> Les règles applicables en matière de protection des données sont réservées.
+
 # 3 Appareils, distributeurs de marchandises, jeux et concours divers
 
 ###### Art. 7 Définitions
@@ -198,7 +221,7 @@ ordonne:
 
 ###### Art. 14 Conditions personnelles et d'exploitation
 
-<sup>1</sup> Le requérant de l'autorisation doit attester de bonnes moeurs. Il ne doit notamment pas avoir fait l'objet, dans les deux ans précédant le dépôt de sa demande, d'une condamnation pénale en raison d'un crime, d'un délit ou d'une contravention susceptible de présenter un danger dans l'exploitation d'un salon de jeux ou d'une installation similaire.
+<sup>1</sup> Le requérant de l'autorisation ne doit pas avoir fait l'objet d'une condamnation pénale en raison d'un crime, d'un délit ou d'une contravention susceptible de présenter un danger dans l'exploitation d'un salon de jeux ou d'une installation similaire. \*
 
 <sup>2</sup> Les locaux désignés par l'autorisation doivent notamment être conformes aux prescriptions en matière d'aménagement du territoire, de construction et de protection de l'environnement.
 
@@ -381,6 +404,10 @@ RCV RO/AGS 2007 f 118, 494 | d 119, 506
 | 14.06.2018 | 01.01.2019 | Art. 28 al. 2 | modifié | RO/AGS 2018-068, 2018-069 |
 | 14.06.2018 | 01.01.2019 | Titre T1 | introduit | RO/AGS 2018-068, 2018-069 |
 | 14.06.2018 | 01.01.2019 | Art. T1-1 | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.09.2022 | Préambule | modifié | RO/AGS 2022-032, 2022-033 |
+| 14.06.2018 | 01.09.2022 | Art. 6f | introduit | RO/AGS 2022-032, 2022-033 |
+| 14.06.2018 | 01.09.2022 | Art. 6g | introduit | RO/AGS 2022-032, 2022-033 |
+| 14.06.2018 | 01.09.2022 | Art. 14 al. 1 | modifié | RO/AGS 2022-032, 2022-033 |
 
 # Tableau des modifications par disposition
 
@@ -388,15 +415,19 @@ RCV RO/AGS 2007 f 118, 494 | d 119, 506
 |---|---|---|---|---|
 | Acte législatif | 08.02.2007 | 01.01.2008 | première version | RO/AGS 2007 f 118, 494 \| d 119, 506 |
 | Préambule | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
+| Préambule | 14.06.2018 | 01.09.2022 | modifié | RO/AGS 2022-032, 2022-033 |
 | Art. 4 al. 5 | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
 | Art. 6a | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
 | Art. 6b | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
 | Art. 6c | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
 | Art. 6d | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
 | Art. 6e | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 6f | 14.06.2018 | 01.09.2022 | introduit | RO/AGS 2022-032, 2022-033 |
+| Art. 6g | 14.06.2018 | 01.09.2022 | introduit | RO/AGS 2022-032, 2022-033 |
 | Art. 9 al. 1, c) | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
 | Art. 9 al. 1, d) | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
 | Art. 9 al. 1, e) | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 14 al. 1 | 14.06.2018 | 01.09.2022 | modifié | RO/AGS 2022-032, 2022-033 |
 | Art. 18 al. 3 | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
 | Art. 22 al. 1 | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
 | Art. 22 al. 1<sup>bis</sup> | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
