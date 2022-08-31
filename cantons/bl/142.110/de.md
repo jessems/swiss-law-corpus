@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.110"
 title: "Reglement zur Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2022-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.110/versions/3325/show_as_json"
+version: "2022-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.110/versions/3409/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33927"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zur Dienstordnung der Finanz- und Kirchendirektion
 
 (RDO FKD)
 
-Vom 10.05.2022 (Stand 01.06.2022)
+Vom 10.05.2022 (Stand 01.09.2022)
 
 Der Vorsteher der Finanz- und Kirchendirektion des Kantons Basel-Landschaft,
 
@@ -39,26 +39,26 @@ beschliesst:
 
 ###### § 3 Zuständigkeit für den Vertragsabschluss
 
-<sup>1</sup> Verträge, die Ausgaben bis CHF 500.– beinhalten, werden von der kostenstellen- resp. projektverantwortlichen Person abgeschlossen.
+<sup>1</sup> Verträge bis zu einem Vertragswert von CHF 500.– werden von der kostenstellen- resp. projektverantwortlichen Person abgeschlossen. \*
 
-<sup>2</sup> Verträge, die Ausgaben bis CHF 50'000.– beinhalten, werden abgeschlossen von:
+<sup>2</sup> Verträge bis zu einem Vertragswert von CHF 50'000.– werden abgeschlossen von: \*
 
 - a. der Dienststellenleiterin oder dem Dienststellenleiter und
 - b. der kostenstellen- resp. projektverantwortlichen Person.
 
-<sup>3</sup> Verträge, die Ausgaben bis CHF 100'000.– beinhalten, sind zu unterzeichnen von:
+<sup>3</sup> Verträge bis zu einem Vertragswert von CHF 100'000.– werden abgeschlossen von: \*
 
 - a. der Generalsekretärin oder dem Generalsekretär und
 - b. der Dienststellenleiterin oder dem Dienststellenleiter.
 
 <sup>4</sup> Bei Verträgen, die die Generalsekretärin oder der Generalsekretär im Sinne von Abs. 3 Bst. b unterzeichnet, ist die Unterschrift der Direktionsvorsteherin oder des Direktionsvorstehers erforderlich.
 
-<sup>5</sup> Verträge, die Ausgaben über CHF 100'000.– beinhalten oder den Kanton einem erhöhten Risiko aussetzen (z. B. Rahmenverträge), sind zu unterzeichnen von:
+<sup>5</sup> Verträge mit einem Vertragswert von über CHF 100'000.–, oder welche den Kanton einem erhöhten Risiko aussetzen (z. B. Rahmenverträge), sind zu unterzeichnen von: \*
 
 - a. der Direktionsvorsteherin oder dem Direktionsvorsteher und
 - b. der Dienststellenleiterin oder dem Dienststellenleiter.
 
-<sup>6</sup> Die Ausgabenhöhe, insbesondere bei wiederkehrenden Ausgaben oder beim Abschluss mehrerer Verträge, wird gemäss der Verordnung zum Beschaffungsgesetz (Beschaffungsverordnung) vom 25. Januar 2000[^7] berechnet.
+<sup>6</sup> Der Vertragswert, insbesondere bei wiederkehrenden Kosten oder beim Abschluss mehrerer Verträge, wird gemäss der Verordnung zum Beschaffungsgesetz (Beschaffungsverordnung) vom 25. Januar 2000[^7] berechnet. \*
 
 ###### § 4 Abweichende Regelungen zur Kompetenzdelegation
 
@@ -78,11 +78,11 @@ beschliesst:
 
 ###### § 6 Dokumentation und Aufbewahrung
 
-<sup>1</sup> Die Dienststellen führen eine Liste der in ihrem Verantwortungsbereich abgeschlossenen Verträge, die Ausgaben über CHF 500.– beinhalten oder den Kanton einem erhöhten Risiko aussetzen (z. B. Rahmenverträge), und übermitteln diese quartalsweise an die Assistenz der Direktionsvorsteherin oder des Direktionsvorstehers.
+<sup>1</sup> Die Dienststellen führen eine Liste der in ihrem Verantwortungsbereich abgeschlossenen Verträge, welche einen Vertragswert von über CHF 500.– aufweisen oder welche den Kanton einem erhöhten Risiko aussetzen (z. B. Rahmenverträge), und übermitteln diese quartalsweise an die Assistenz der Direktionsvorsteherin oder des Direktionsvorstehers. \*
 
 <sup>2</sup> Die Dienststellen bewahren die Verträge gemäss Abs. 1 gesetzeskonform an zentraler Stelle auf.
 
-<sup>3</sup> Die Dienststellen übermitteln der Assistenz der Direktionsvorsteherin oder des Direktionsvorstehers zur Aufbewahrung eine elektronische und durchsuchbare Kopie aller Verträge, die Ausgaben über CHF 50'000.– beinhalten oder den Kanton einem erhöhten Risiko aussetzen (z. B. Rahmenverträge), einschliesslich aller Anpassungen.
+<sup>3</sup> Die Dienststellen übermitteln der Assistenz der Direktionsvorsteherin oder des Direktionsvorstehers zur Aufbewahrung eine elektronische und durchsuchbare Kopie aller Verträge, welche einen Vertragswert von über CHF 50'000.– aufweisen oder welche den Kanton einem erhöhten Risiko aussetzen (z. B. Rahmenverträge), einschliesslich aller Anpassungen. \*
 
 ###### § 7 Meldung von Beratungsverträgen an die Direktionsvorsteherin oder den Direktionsvorsteher
 
@@ -103,12 +103,26 @@ GS 2022.052
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.05.2022 | 01.06.2022 | Erlass | Erstfassung | GS 2022.052 |
+| 25.08.2022 | 01.09.2022 | § 3 Abs. 1 | geändert | GS 2022.073 |
+| 25.08.2022 | 01.09.2022 | § 3 Abs. 2 | geändert | GS 2022.073 |
+| 25.08.2022 | 01.09.2022 | § 3 Abs. 3 | geändert | GS 2022.073 |
+| 25.08.2022 | 01.09.2022 | § 3 Abs. 5 | geändert | GS 2022.073 |
+| 25.08.2022 | 01.09.2022 | § 3 Abs. 6 | geändert | GS 2022.073 |
+| 25.08.2022 | 01.09.2022 | § 6 Abs. 1 | geändert | GS 2022.073 |
+| 25.08.2022 | 01.09.2022 | § 6 Abs. 3 | geändert | GS 2022.073 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.05.2022 | 01.06.2022 | Erstfassung | GS 2022.052 |
+| § 3 Abs. 1 | 25.08.2022 | 01.09.2022 | geändert | GS 2022.073 |
+| § 3 Abs. 2 | 25.08.2022 | 01.09.2022 | geändert | GS 2022.073 |
+| § 3 Abs. 3 | 25.08.2022 | 01.09.2022 | geändert | GS 2022.073 |
+| § 3 Abs. 5 | 25.08.2022 | 01.09.2022 | geändert | GS 2022.073 |
+| § 3 Abs. 6 | 25.08.2022 | 01.09.2022 | geändert | GS 2022.073 |
+| § 6 Abs. 1 | 25.08.2022 | 01.09.2022 | geändert | GS 2022.073 |
+| § 6 Abs. 3 | 25.08.2022 | 01.09.2022 | geändert | GS 2022.073 |
 
 [^1]: SGS 142.11
 [^2]: SGS 310
