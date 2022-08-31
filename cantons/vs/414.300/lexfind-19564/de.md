@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.300"
 title: "Studienreglement über die Studiengänge Höhere Fachschule (HF) Kindheitspädagogik und Arbeitsagogische Leitung der Fachhochschule Westschweiz Valais-Wallis"
 lang: "de"
-version: "2022-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.300/versions/3032/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.300/versions/3196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement über die Studiengänge Höhere Fachschule (HF) Kindheitspädag
 
 (Reglement HF Soziales)
 
-vom 11.05.2022 (Stand 01.08.2022)
+vom 11.05.2022 (Stand 01.09.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -57,7 +57,7 @@ verordnet:[^1]
 
 ###### Art. 3 Ausbildungsmodalitäten und -dauer
 
-<sup>1</sup> Es werden 2 Ausbildungsmodalitäten angeboten:
+<sup>1</sup> Es werden 2 Ausbildungsmodalitäten angeboten: \*
 
 - a) berufsbegleitende Ausbildung (dual): sie umfasst die theoretische und die praktische Ausbildung. Der Studierende absolviert die praktische Ausbildung in einer beruflichen Tätigkeit des entsprechenden Berufs mit einem Pensum von mindestens 50 Prozent;
 - b) Vollzeitausbildung (mit Praktika): sie umfasst die theoretische und die praktische Ausbildung. Die praktische Ausbildung ist in 3 Praktika organisiert, die im entsprechenden Beruf absolviert werden und ein Modul bilden.
@@ -249,6 +249,12 @@ verordnet:[^1]
 
 <sup>4</sup> Jeder, wegen Nichtbezahlung ausgeschlossene Studierende, ist verpflichtet, seine Schuld im Falle eines neuen Zulassungsgesuchs vorgängig zu begleichen.
 
+###### Art. 22a \*
+
+<sup>1</sup> Die Studierenden, die nicht den Kriterien des Wohnortes in einem zahlungspflichtigen Kanton gemäss der interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) vom 22. März 2012 entsprechen, entrichten neben der ordentlichen Studiengebühr im Sinne von Artikel 22 des vorliegenden Reglements zwecks Kostendeckung eine zusätzliche Gebühr pro Semester, welche sich auf einen Drittel des sich in Kraft befindenden HFSV-Beitrages pro Semester beläuft.
+
+<sup>2</sup> Diese zusätzliche Studiengebühr wird zu Beginn jedes Semesters in Rechnung gestellt. Die Leitung der Schule kann eine Staffelung der Zahlungsfristen gewähren.
+
 ###### Art. 23 Beiträge zu den Studienkosten
 
 <sup>1</sup> Studienkostenbeiträge zur Deckung der folgenden Leistungen werden halbjährlich erhoben:
@@ -358,11 +364,15 @@ CSW RO/AGS 2022-035
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 11.05.2022 | 01.08.2022 | Erlass | Erstfassung | RO/AGS 2022-035 |
+| 08.03.2023 | 01.09.2022 | Art. 3 Abs. 1 | geändert | RO/AGS 2023-032 |
+| 08.03.2023 | 01.09.2022 | Art. 22a | eingefügt | RO/AGS 2023-032 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 11.05.2022 | 01.08.2022 | Erstfassung | RO/AGS 2022-035 |
+| Art. 3 Abs. 1 | 08.03.2023 | 01.09.2022 | geändert | RO/AGS 2023-032 |
+| Art. 22a | 08.03.2023 | 01.09.2022 | eingefügt | RO/AGS 2023-032 |
 
 [^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.

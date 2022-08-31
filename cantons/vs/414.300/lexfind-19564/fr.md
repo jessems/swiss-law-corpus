@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.300"
 title: "Studienreglement über die Studiengänge Höhere Fachschule (HF) Kindheitspädagogik und Arbeitsagogische Leitung der Fachhochschule Westschweiz Valais-Wallis"
 lang: "fr"
-version: "2022-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.300/versions/3032/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.300/versions/3196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>d'études concernant les filières école supérieure (ES) éducat
 
 (Règlement ES Social)
 
-du 11.05.2022 (état 01.08.2022)
+du 11.05.2022 (état 01.09.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -57,7 +57,7 @@ ordonne:[^1]
 
 ###### Art. 3 Modalités et durée de la formation
 
-<sup>1</sup> 2 modalités de formation sont proposées:
+<sup>1</sup> Deux modalités de formation sont proposées: \*
 
 - a) formation en cours d’emploi (dual): elle inclut la formation théorique et la formation pratique. L’étudiant effectue la formation pratique dans une activité professionnelle de la profession correspondante à un taux de 50 pour cent minimum;
 - b) formation à plein temps (avec stages): elle inclut la formation théorique et la formation pratique. La formation pratique est organisée en 3 stages effectués dans la profession correspondante et formant un module.
@@ -249,6 +249,12 @@ ordonne:[^1]
 
 <sup>4</sup> Tout étudiant exclu pour défaut de paiement est tenu de s'acquitter au préalable de sa dette en cas de nouvelle demande d'admission.
 
+###### Art. 22a \* Taxe d’études supplémentaire
+
+<sup>1</sup> Les étudiants ne répondant pas aux critères du domicile dans un canton débiteur au sens de l’AES s’acquittent, en sus de la taxe ordinaire au sens de l’article 22 du présent règlement, d’une taxe supplémentaire par semestre destinée à couvrir les coûts qui s’élève au tiers (1/3) de la contribution AES en vigueur.
+
+<sup>2</sup> Cette taxe d’études supplémentaire est facturée au début de chaque semestre. Des aménagements peuvent être accordés par la direction de l'école en matière de délais de paiement.
+
 ###### Art. 23 Contributions aux frais d'études
 
 <sup>1</sup> Des contributions aux frais d’études destinées à couvrir les prestations suivantes sont perçues semestriellement:
@@ -358,11 +364,15 @@ RCV RO/AGS 2022-035
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 11.05.2022 | 01.08.2022 | Acte législatif | première version | RO/AGS 2022-035 |
+| 08.03.2023 | 01.09.2022 | Art. 3 al. 1 | modifié | RO/AGS 2023-032 |
+| 08.03.2023 | 01.09.2022 | Art. 22a | introduit | RO/AGS 2023-032 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 11.05.2022 | 01.08.2022 | première version | RO/AGS 2022-035 |
+| Art. 3 al. 1 | 08.03.2023 | 01.09.2022 | modifié | RO/AGS 2023-032 |
+| Art. 22a | 08.03.2023 | 01.09.2022 | introduit | RO/AGS 2023-032 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut et de fonction vise indifféremment l'homme ou la femme.
