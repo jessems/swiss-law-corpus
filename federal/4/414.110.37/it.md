@@ -4,8 +4,8 @@ sr: "414.110.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/17"
 title: "Ordinanza del Consiglio dei PF del 13 novembre 2003 sui Politecnici federali di Zurigo e Losanna (Ordinanza PFZ-PFL)"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20090501/it/xml/fedlex-data-admin-ch-eli-cc-2004-17-20090501-it-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2004-17-20220901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del Consiglio dei PF<br>sui Politecnici federali di Zurigo e Losanna
 
 (Ordinanza PFZ-PFL)
 
-del 13 novembre 2003 (Stato 1° maggio 2009)
+del 13 novembre 2003 (Stato 1° settembre 2022)
 
 Il Consiglio dei PF,
 
@@ -62,7 +62,7 @@ Le denominazioni dei collaboratori accademici attivi nell’insegnamento e nella
 
 ###### Art. 5 Collaboratori scientifici con funzioni direttive, collaboratori scientifici superiori
 
-Le direzioni possono nominare collaboratori scientifici con funzioni direttive (*ma**î**tre d’enseignement et de recherche*) e collaboratori scientifici superiori persone che si distinguono per il loro percorso accademico ad alto livello e che forniscono prestazioni particolarmente qualificate nell’insegnamento e nella ricerca.
+Le direzioni possono nominare collaboratori scientifici con funzioni direttive (*maître d’enseignement et de recherche*) e collaboratori scientifici superiori persone che si distinguono per il loro percorso accademico ad alto livello e che forniscono prestazioni particolarmente qualificate nell’insegnamento e nella ricerca.
 
 ###### Art. 6 Collaboratori scientifici
 
@@ -88,6 +88,8 @@ I collaboratori amministrativi e tecnici svolgono compiti di supporto nel campo 
 
 <sup>2</sup> I direttori degli istituti di ricerca possono proporre ai PF la nomina a professore titolare di persone attive nei loro istituti e che al tempo stesso rivestono una delle funzioni elencate al capoverso 1 in un PF.
 
+<sup>3</sup> I professori titolari che hanno svolto la loro attività in un PF fino al pensionamento o fino al ritiro per invalidità mantengono il proprio titolo con l’aggiunta di «emerito» o dell’abbreviazione «em.».[^2]
+
 ###### Art. 10 Liberi docenti
 
 <sup>1</sup> Può conseguire l’abilitazione quale libero docente chi da prova di un’attitudine particolare per l’insegnamento e la ricerca. Egli riceve dal PF la *venia legendi* che lo autorizza a tenere corsi liberi in un determinato campo d’insegnamento.
@@ -96,7 +98,17 @@ I collaboratori amministrativi e tecnici svolgono compiti di supporto nel campo 
 
 <sup>3</sup> I PF disciplinano la procedura per il rilascio e la revoca della *venia legendi*.
 
-<sup>4</sup> I PF possono versare ai liberi docenti un onorario per i corsi tenuti; i mandati d’insegnamento sono retti dalle disposizioni dell’articolo 17*a* della legge sui PF.[^2]
+<sup>4</sup> I PF possono versare ai liberi docenti un onorario per i corsi tenuti; i mandati d’insegnamento sono retti dalle disposizioni dell’articolo 17*a* della legge sui PF.[^3]
+
+###### Art. 10a[^4] Professors of practice
+
+<sup>1</sup> I PF possono proporre al Consiglio dei PF di conferire il titolo di «professor of practice» a persone esterne che hanno un’ampia esperienza professionale e si sono distinte nel loro campo specifico. I PF assegnano loro incarichi d’insegnamento secondo l’articolo 17*a* della legge sui PF.
+
+<sup>2</sup> Il Consiglio dei PF conferisce il titolo di «professor of practice» per la durata dell’attività presso il PF.
+
+<sup>3</sup> I professors of practice svolgono un’attività d’insegnamento. Se le circostanze, in particolare la situazione giuridica e il campo d’insegnamento, lo consentono, possono partecipare a progetti di ricerca.
+
+<sup>4</sup> Non possono assumere la direzione di tesi di dottorato. Gli altri compiti che svolgono in quest’ambito richiedono l’approvazione del dipartimento o della facoltà competente del PF.
 
 ###### Art. 11 Incaricati dei corsi
 
@@ -104,7 +116,7 @@ I collaboratori amministrativi e tecnici svolgono compiti di supporto nel campo 
 
 <sup>2</sup> Essi conferiscono i mandati d’insegnamento per ogni semestre.
 
-<sup>3</sup> ...[^3]
+<sup>3</sup> ...[^5]
 
 ###### Art. 12 Professori invitati, docenti ospiti
 
@@ -114,9 +126,9 @@ I collaboratori amministrativi e tecnici svolgono compiti di supporto nel campo 
 
 <sup>3</sup> I PF possono indennizzarli per le attività svolte. Nel fissare l’indennità va considerata la retribuzione versata dalla scuola universitaria o dall’istituto di provenienza dell’ospite.
 
-<sup>4</sup> I mandati d’insegnamento sono retti dalle disposizioni dell’articolo 17*a* della legge sui PF.[^4]
+<sup>4</sup> I mandati d’insegnamento sono retti dalle disposizioni dell’articolo 17*a* della legge sui PF.[^6]
 
-###### Art. 13[^5]
+###### Art. 13[^7]
 
 ###### Art. 14 Dottorandi
 
@@ -149,6 +161,7 @@ Per esercitare i loro diritti di partecipazione i membri dei PF formano i gruppi
   - 5. collaboratori scientifici con funzioni direttive,
   - 6. professori titolari,
   - 7. liberi docenti,
+  - 7<sup>bis</sup>.[^8] professors of practice,
   - 8. incaricati dei corsi,
   - 9. professori invitati,
   - 10. docenti ospiti;
@@ -191,7 +204,7 @@ Per esercitare i loro diritti di partecipazione i membri dei PF formano i gruppi
 
 ###### Art. 21 Collaborazione con le associazioni del personale
 
-Per le questioni riguardanti il personale, i PF collaborano con le associazioni del personale. La collaborazione si basa sugli accordi giusta l’articolo 13 dell’ordinanza del 15 marzo 2001[^6] sul personale del settore dei politecnici federali.
+Per le questioni riguardanti il personale, i PF collaborano con le associazioni del personale. La collaborazione si basa sugli accordi giusta l’articolo 13 dell’ordinanza del 15 marzo 2001[^9] sul personale del settore dei politecnici federali.
 
 # Sezione 5: Insegnamento e ricerca
 
@@ -266,14 +279,18 @@ Allegato
 | collaboratore scientifico | wissenschaftlicher Mitarbeiter/<br>wissenschaftliche Mitarbeiterin | collaborateur scientifique | scientist |
 | assistente | Assistent/Assistentin | assistant | assistant |
 | professore titolare | Titularprofessor/<br>Titularprofessorin | professeur titulaire | adjunct professor |
-| libero docente | Privatdozent/Privatdozentin | privatdocent | privat docent |
+| libero docente | Privatdozent/Privatdozentin | privat-docent | privat docent |
+| professor of practice | Professor of Practice | *professor of**<br>practice* | professor of practice |
 | incaricato di corsi | Lehrbeauftragter/<br>Lehrbeauftragte | chargé de cours | lecturer |
 | professore invitato | Gastprofessor/Gastprofessorin | professeur invité | visiting professor |
 | docente ospite | Gastdozent/Gastdozentin | hôte académique | guest lecturer |
 
 [^1]: RS 414.110
-[^2]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 marz. 2009, in vigore dal 1° mag. 2009 (RU 2009 1145).
-[^3]: Abrogato dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, con effetto dal 1° mag. 2009 (RU 2009 1145).
-[^4]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, in vigore dal 1° mag. 2009 (RU 2009 1145).
+[^2]: Introdotto dal n. I dell’O del Consiglio dei PF del 19 mag. 2022, in vigore dal 1° set. 2022 (RU 2022 419).
+[^3]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 mar. 2009, in vigore dal 1° mag. 2009 (RU 2009 1145).
+[^4]: Introdotto dal n. I dell’O del Consiglio dei PF del 19 mag. 2022, in vigore dal 1° set. 2022 (RU 2022 419).
 [^5]: Abrogato dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, con effetto dal 1° mag. 2009 (RU 2009 1145).
-[^6]: RS 172.220.113
+[^6]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, in vigore dal 1° mag. 2009 (RU 2009 1145).
+[^7]: Abrogato dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, con effetto dal 1° mag. 2009 (RU 2009 1145).
+[^8]: Introdotto dal n. I dell’O del Consiglio dei PF del 19 mag. 2022, in vigore dal 1° set. 2022 (RU 2022 419).
+[^9]: RS 172.220.113
