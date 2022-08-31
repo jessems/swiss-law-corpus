@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.1"
 title: "Gesetz über den Tourismus"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.1/versions/2630/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.1/versions/3029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19274"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur le tourisme
 
-du 09.02.1996 (état 01.01.2015)
+du 09.02.1996 (état 01.09.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -374,7 +374,7 @@ ordonne:
 
 <sup>1</sup> Celui qui héberge des hôtes a l'obligation de tenir à jour un registre des nuitées à des fins de statistique.
 
-<sup>2</sup> Les collectivités publiques, les personnes physiques et morales sont tenues de communiquer à l'autorité cantonale compétente, sur requête, tout renseignement utile à l'analyse de la branche du tourisme.
+<sup>2</sup> Les administrations publiques, les collectivités publiques, les personnes physiques et morales sont tenues de communiquer à l'autorité cantonale compétente, sur requête, tout renseignement utile à l'analyse de la branche du tourisme. \*
 
 ###### Art. 40a \* Appellation
 
@@ -514,6 +514,7 @@ RCV RO/AGS 1996 f 131, 506 | d 135, 514
 | 08.05.2014 | 01.01.2015 | Art. 40a | introduit | BO/Abl. 22/2014, 51/2014 |
 | 08.05.2014 | 01.01.2015 | Titre T1 | introduit | BO/Abl. 22/2014, 51/2014 |
 | 08.05.2014 | 01.01.2015 | Art. T1-1 | introduit | BO/Abl. 22/2014, 51/2014 |
+| 08.05.2014 | 01.09.2022 | Art. 40 al. 2 | modifié | RO/AGS 2022-032, 2022-033 |
 
 # Tableau des modifications par disposition
 
@@ -577,6 +578,7 @@ RCV RO/AGS 1996 f 131, 506 | d 135, 514
 | Art. 37 | 11.10.2007 | 01.05.2008 | abrogé | RO/AGS 2008 f 15, 420 \| d 15, 429 |
 | Art. 38 | 11.10.2007 | 01.05.2008 | abrogé | RO/AGS 2008 f 15, 420 \| d 15, 429 |
 | Art. 39 | 11.10.2007 | 01.05.2008 | abrogé | RO/AGS 2008 f 15, 420 \| d 15, 429 |
+| Art. 40 al. 2 | 08.05.2014 | 01.09.2022 | modifié | RO/AGS 2022-032, 2022-033 |
 | Art. 40a | 08.05.2014 | 01.01.2015 | introduit | BO/Abl. 22/2014, 51/2014 |
 | Titre T1 | 08.05.2014 | 01.01.2015 | introduit | BO/Abl. 22/2014, 51/2014 |
 | Art. T1-1 | 08.05.2014 | 01.01.2015 | introduit | BO/Abl. 22/2014, 51/2014 |
