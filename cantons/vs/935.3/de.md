@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.3"
 title: "Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.3/versions/2622/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.3/versions/3030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19184"
 format: "lexwork"
 ---
@@ -15,17 +15,17 @@ Gesetz<br>über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholi
 
 (GBB)
 
-vom 08.04.2004 (Stand 01.01.2018)
+vom 08.04.2004 (Stand 01.09.2022)
 
 Der Grosse Rat des Kantons Wallis
 
 eingesehen die Artikel 27 und 105 der Bundesverfassung;
 
-eingesehen die Artikel 41ff. des Bundesgesetzes über die gebrannten Wasser vom 21. Juni 1932 (Alkoholgesetz);
+eingesehen die Artikel 41 folgende des Bundesgesetzes über die gebrannten Wasser vom 21. Juni 1932 (Alkoholgesetz, AlkG);
 
 eingesehen die Artikel 15, 31 und 42 Absatz 1 der Kantonsverfassung;
 
-auf Antrag des Staatsrates,
+auf Antrag des Staatsrates, \*
 
 verordnet:
 
@@ -59,11 +59,11 @@ verordnet:
 
 <sup>2</sup> Nicht den Bestimmungen des vorliegenden Gesetzes unterstehen:
 
-- a) jede Form der Beherbergung ohne jegliche hotelmässige Leistung;
-- b) das Angebot der Beherbergung, von Speisen, von alkoholischen oder alkoholfreien Getränken an Patienten und Bewohner von Anstalten mit medizinischem, sozialem, erzieherischem oder religiösem Charakter;
+- a) \* die Formen der Beherbergung ohne jegliche hotelmässige Leistung, die den Bestimmungen des Gesetzes über die Gewerbepolizei unterworfen sind;
+- b) \* das Angebot der Beherbergung, von Speisen, von alkoholischen oder alkoholfreien Getränken an Patienten und Bewohner von Gesundheits-, Sozial-, Erziehungs- und Religionseinrichtungen sowie deren Besucher;
 - c) das ausschliesslich für Angestellte bestimmte Angebot von Speisen und/oder alkoholischen oder alkoholfreien Getränken in Personal-, Betriebs- und Baustellenkantinen;
 - d) der Handel mit alkoholischen Getränken, der einer eidgenössischen Bewilligungspflicht unterliegt oder welcher durch Bundesrecht von der Bewilligungspflicht befreit ist;
-- e) das Angebot von Speisen und/oder alkoholischen oder alkoholfreien Getränken für Dritte in Räumlichkeiten, die von nicht mehrwertsteuerpflichtigen Sport-, Kultur- oder Sozialvereinen geführt werden.
+- e) \* das Angebot von Speisen und/oder alkoholischen oder alkoholfreien Getränken in Räumlichkeiten, die von nicht mehrwertsteuerpflichtigen Sport-, Kultur- oder Sozialvereinen geführt werden.
 
 # 2 Bestimmungen über die Beherbergung und Bewirtung
 
@@ -75,7 +75,7 @@ verordnet:
 
 <sup>2</sup> Die Betriebsbewilligung wird der für die Betriebsführung verantwortlichen natürlichen Person erteilt, sofern die Voraussetzungen betreffend Räumlichkeiten und Plätze und die persönlichen Voraussetzungen erfüllt sind. Diese Betriebsbewilligung ist persönlich und nicht übertragbar.
 
-<sup>3</sup> Die Betriebsbewilligung ist bei jeder Inbetrieb- und Wiederinbetriebnahme der Räumlichkeiten und Plätze sowie jeder Änderung der rechtskräftigen Betriebsbewilligung einzuholen. Bei Wiederinbetriebnahme von Räumlichkeiten und Plätzen oder bei Änderung einer rechtskräftigen Betriebsbewilligung kann nur in Bezug auf den Grund, der zu einem neuen Bewilligungsverfahren geführt hat, Einsprache erhoben werden. \*
+<sup>3</sup> Die Betriebsbewilligung ist bei jeder Inbetrieb- und Wiederinbetriebnahme der Räumlichkeiten und Örtlichkeiten sowie jeder Änderung der rechtskräftigen Betriebsbewilligung einzuholen. \*
 
 ###### Art. 5 Voraussetzungen betreffend Räumlichkeiten und Plätze
 
@@ -83,9 +83,13 @@ verordnet:
 
 ###### Art. 6 Persönliche Voraussetzungen
 
-<sup>1</sup> Der Gesuchsteller der Betriebsbewilligung muss einen guten Leumund nachweisen. Es darf insbesondere innerhalb der letzten zwei Jahre vor der Gesuchseinreichung keine strafrechtliche Verurteilung wegen eines Verbrechens, eines Vergehens oder einer Übertretung vorliegen, welche eine Gefahr in der Ausübung der Beherbergung und Bewirtung darstellen kann.
+<sup>1</sup> Die Betriebsbewilligung wird dem Gesuchsteller erteilt, der: \*
 
-<sup>2</sup> Der Gesuchsteller muss:
+- a) \* keine strafrechtliche Verurteilung wegen eines Verbrechens, eines Vergehens oder einer Übertretung gegen ihn vorliegen hat, die eine Gefahr für die Ausübung der Beherbergung und Bewirtung darstellen kann;
+- b) \* keine Verlustscheine aufzuweisen hat;
+- c) \* handlungsfähig ist.
+
+<sup>2</sup> Der Gesuchsteller muss ausserdem: \*
 
 - a) die obligatorische Prüfung der grundlegenden Kenntnisse bestanden haben oder;
 - b) über eine anerkannte Berufsausbildung oder Berufserfahrung verfügen.
@@ -93,6 +97,12 @@ verordnet:
 <sup>3</sup> Der Staatsrat legt in der Verordnung die Ausnahmen bezüglich dieser Bedingungen fest.
 
 <sup>4</sup> Die persönlichen Vorsaussetzungen finden keine Anwendung auf das gelegentliche Angebot von Speisen und Getränken sowie auf das Angebot der Beherbergung von geringer Bedeutung.
+
+###### Art. 6a \* Tod des Inhabers der Betriebsbewilligung
+
+<sup>1</sup> Im Falle des Todes des Inhabers der Betriebsbewilligung kann der Gemeinderat einen Erben bevollmächtigen, den Betrieb weiterzuführen, bis ein neuer Inhaber der Betriebsbewilligung gefunden wird, höchstens aber für 2 Jahre.
+
+<sup>2</sup> Das Bewilligungsgesuch um Weiterführung des Betriebs muss innert 3 Monaten nach dem Tod des Inhabers schriftlich an den Gemeinderat gerichtet werden.
 
 ###### Art. 7 Entzug der Betriebsbewilligung und Schliessung
 
@@ -102,7 +112,9 @@ verordnet:
 
 <sup>3</sup> Alle Räumlichkeiten und Plätze mit einem dem vorliegenden Gesetz unterstellten Angebot, welche über keine rechtskräftige Betriebsbewilligung verfügen, sind vom Gemeinderat von Amtes wegen zu schliessen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+<sup>4</sup> Artikel 6a des vorliegenden Gesetzes bleibt vorbehalten. \*
+
+<sup>5</sup> Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege bleiben vorbehalten. \*
 
 ## 2.2 Obligatorische Prüfung, Ausbildung, Weiterbildung und Anerkennung
 
@@ -160,24 +172,19 @@ verordnet:
 
 ###### Art. 15 Gästekontrolle
 
-<sup>1</sup> Der Inhaber einer Betriebsbewilligung, welcher Gäste beherbergt, hat diese einen von der Kantonspolizei gelieferten oder anerkannten Meldeschein ausfüllen zu lassen. Er hat zudem ein Kontrollregister seiner Gäste zu führen.
+<sup>1</sup> Der Inhaber einer Betriebsbewilligung, der Gäste beherbergt, muss diese ein von der Kantonspolizei genehmigtes Ankunftsformular ausfüllen lassen. Darüber hinaus muss er ein Kontrollregister über seine Gäste führen. \*
 
-<sup>2</sup> Jeder Gast ist verpflichtet, den Meldeschein wahrheitsgetreu auszufüllen, zu unterschreiben und sich über seine Identität mittels eines amtlichen Dokuments auszuweisen. Bei der Beherbergung von Gruppen (Kongressen, Versammlungen usw.) genügt es, dass sich der Gruppenverantwortliche einträgt und eine Liste mit den Namen und Vornamen der übrigen Gruppenmitglieder abgibt.
+<sup>2</sup> Jeder Gast muss sich mit einem amtlichen Dokument ausweisen. Bei der Beherbergung von Gruppen (Kongresse, Versammlungen usw.) reicht es, wenn sich der Gruppenverantwortliche registriert und eine Liste mit den Namen und Vornamen der anderen Gruppenmitglieder bereitstellt. \*
 
-<sup>3</sup> Die Kantonspolizei, welche ein Einsichtsrecht in das Kontrollregister der Gäste besitzt, hat die Meldescheine regelmässig einzusammeln und deren Originale aufzubewahren.
+<sup>3</sup> Die Kantonspolizei hat ein Einsichtsrecht in das Gästekontrollregister und ist berechtigt, in den Polizeisystemen Überprüfungen durchzuführen. \*
 
-<sup>4</sup> Sofern der Inhaber einer Betriebsbewilligung die Gästedaten elektronisch erfasst, ist die Kantonspolizei befugt: \*
+<sup>3<sup>bis</sup></sup> Der Inhaber einer Betriebsbewilligung muss der Kantonspolizei auf Verlangen die zur Identifikation von Personen erforderlichen Angaben zur Gefahrenabwehr, zur Strafverfolgung und zur Vollstreckung von Strafurteilen übermitteln. \*
 
-- a) die zur Identifikation von Personen erforderlichen Angaben zur Gefahrenabwehr, zur Strafverfolgung und zur Vollstreckung von Strafurteilen elektronisch abzurufen;
-- b) die Angaben automatisch und systematisch in den polizeilichen Systemen zu überprüfen.
+<sup>4</sup> … \*
 
-###### Art. 16 Nichtraucherzonen
+###### Art. 16 \* …
 
-<sup>1</sup> Die in der Betriebsbewilligung festgelegten Räumlichkeiten und Plätze müssen entsprechend dem Bedarf und den Möglichkeiten über Nichtraucherzonen verfügen.
-
-###### Art. 17 Amtsblatt
-
-<sup>1</sup> Der Staatsrat bestimmt in der Verordnung die Inhaber einer Betriebsbewilligung, welche verpflichtet sind, das kantonale Amtsblatt zu abonnieren und aufzulegen.
+###### Art. 17 \* …
 
 ## 2.4 Gebühr und Abgabe
 
@@ -270,7 +277,9 @@ verordnet:
 <sup>2</sup> Zusammen mit dem Gesuch um Erteilung einer Betriebsbewilligung im Sinne von Kapitel 2 des vorliegenden Gesetzes sind folgende Dokumente einzureichen:
 
 - a) ein Strafregisterauszug, ausgestellt innerhalb des der Gesuchseinreichung vorangehenden Monats;
-- b) ein Handelsregisterauszug, ausgestellt innerhalb der letzten drei der Gesuchseinreichung vorangehenden Monate, sofern der Gesuchsteller im Handelregister eingetragen oder für eine ins Handelsregister eintragungspflichtige Gesellschaft tätig ist.
+- b) \* ein innerhalb der letzten 3 Monate vor der Gesuchstellung ausgestellter Handelsregisterauszug, wenn der Gesuchsteller im Handelsregister eingetragen ist oder für eine eintragungspflichtige Gesellschaft arbeitet;
+- c) \* ein innerhalb der letzten 3 Monate vor der Gesuchstellung ausgestellter Betreibungsregisterauszug des Betreibungs- und Konkursamtes des Wohnsitzes des Gesuchstellers, der belegt, dass der Gesuchsteller für die letzten 5 Jahre keine Verlustscheine aufzuweisen hat. Falls der Wohnsitz des Gesuchstellers ausserhalb des Kantons liegt oder in den letzten 5 Jahren ausserhalb des Kantons lag, so ist dem Gesuch ein Betreibungsregisterauszug des jeweils zuständigen Betreibungs- und Konkursamtes beizulegen;
+- d) \* ein innerhalb der letzten 3 Monate vor der Gesuchstellung ausgestelltes Handlungsfähigkeitszeugnis.
 
 <sup>3</sup> Jedes Gesuch um Erteilung einer Bewilligung im Sinne des vorliegenden Gesetzes ist durch die zuständige Behörde im kantonalen Amtsblatt und in der betreffenden Gemeinde zu veröffentlichen. Davon ausgenommen ist das Gesuch für das gelegentliche Angebot von Speisen und Getränken.
 
@@ -300,7 +309,17 @@ verordnet:
 
 <sup>2</sup> In den Kompetenzbereichen des Departements ist die zuständige kantonale Dienststelle Strafbehörde.
 
-# 6 Übergangs- und Schlussbestimmungen
+# 6 Verschiedene Bestimmungen \*
+
+###### Art. 33a \* Übermittlung von Daten für statistische Zwecke
+
+<sup>1</sup> Die öffentliche Verwaltung, das öffentliche Gemeinwesen, natürliche und juristische Personen sind verpflichtet, den zuständigen Behörden auf Anfrage alle nützlichen Informationen im Zusammenhang mit den Branchen Beherbergung, Bewirtung und Kleinhandel mit alkoholischen Getränken für die Analyse zu statistischen Zwecken zukommen zu lassen.
+
+<sup>2</sup> Der Staatsrat regelt die Einzelheiten in der Verordnung.
+
+<sup>3</sup> Die geltenden Datenschutzbestimmungen bleiben vorbehalten.
+
+# 7 Übergangs- und Schlussbestimmungen \*
 
 ###### Art. 34 Anwendbares Recht
 
@@ -326,6 +345,12 @@ verordnet:
 
 <sup>1</sup> Die bei Inkrafttreten des vorliegenden Rechtserlasses bei den Gemeindebehörden hängigen Bewilligungsverfahren sind nach neuem Recht zu behandeln.
 
+# T2 Übergangsbestimmung der Änderung vom 19. November 2021 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Bewilligungen, die unter dem bisherigen Recht ausgestellt worden sind, bleiben ab Inkrafttreten des vorliegenden Rechtserlasses während eines Jahres dem alten Recht unterstellt. Nach Ablauf dieser Frist finden die Bedingungen des neuen Rechts Anwendung.
+
 CSW BO/Abl. 19/2004
 
 # Änderungstabelle - Nach Beschluss
@@ -340,16 +365,72 @@ CSW BO/Abl. 19/2004
 | 12.05.2016 | 01.01.2017 | Art. T1-1 | eingefügt | BO/Abl. 24/2016, 50/2016 |
 | 10.11.2016 | 01.01.2018 | Art. 23 Abs. 1 | geändert | BO/Abl. 49/2016, 34/2017 |
 | 11.11.2016 | 01.01.2018 | Art. 15 Abs. 4 | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| 11.11.2016 | 01.09.2022 | Ingress | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 3 Abs. 2, a) | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 3 Abs. 2, b) | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 3 Abs. 2, e) | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 4 Abs. 3 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 6 Abs. 1 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 6 Abs. 1, a) | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 6 Abs. 1, b) | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 6 Abs. 1, c) | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 6 Abs. 2 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 6a | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 7 Abs. 4 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 7 Abs. 5 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 15 Abs. 1 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 15 Abs. 2 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 15 Abs. 3 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 15 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 15 Abs. 4 | aufgehoben | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 16 | aufgehoben | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 17 | aufgehoben | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 30 Abs. 2, b) | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 30 Abs. 2, c) | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 30 Abs. 2, d) | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Titel 6 | geändert | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. 33a | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Titel 7 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Titel T2 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 11.11.2016 | 01.09.2022 | Art. T2-1 | eingefügt | RO/AGS 2022-032, 2022-033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 08.04.2004 | 01.01.2005 | Erstfassung | BO/Abl. 19/2004 |
+| Ingress | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 3 Abs. 2, a) | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 3 Abs. 2, b) | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 3 Abs. 2, e) | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
 | Art. 4 Abs. 3 | 12.05.2016 | 01.01.2017 | geändert | BO/Abl. 24/2016, 50/2016 |
+| Art. 4 Abs. 3 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 6 Abs. 1 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 6 Abs. 1, a) | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 6 Abs. 1, b) | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 6 Abs. 1, c) | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 6 Abs. 2 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 6a | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 7 Abs. 4 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 7 Abs. 5 | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 15 Abs. 1 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 15 Abs. 2 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 15 Abs. 3 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 15 Abs. 3<sup>bis</sup> | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | Art. 15 Abs. 4 | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| Art. 15 Abs. 4 | 11.11.2016 | 01.09.2022 | aufgehoben | RO/AGS 2022-032, 2022-033 |
+| Art. 16 | 11.11.2016 | 01.09.2022 | aufgehoben | RO/AGS 2022-032, 2022-033 |
+| Art. 17 | 11.11.2016 | 01.09.2022 | aufgehoben | RO/AGS 2022-032, 2022-033 |
 | Art. 23 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
 | Art. 23 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 30 Abs. 2, b) | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 30 Abs. 2, c) | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 30 Abs. 2, d) | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | Art. 30 Abs. 4 | 12.11.2009 | 01.01.2010 | geändert | BO/Abl. 1/2010 |
+| Titel 6 | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
+| Art. 33a | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Titel 7 | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | Titel T1 | 12.05.2016 | 01.01.2017 | eingefügt | BO/Abl. 24/2016, 50/2016 |
 | Art. T1-1 | 12.05.2016 | 01.01.2017 | eingefügt | BO/Abl. 24/2016, 50/2016 |
+| Titel T2 | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. T2-1 | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
