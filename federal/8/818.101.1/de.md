@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220701-de-xml-4.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 1. Juli 2022)
+vom 29. April 2015 (Stand am 1. September 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -822,6 +822,83 @@ Die Vergütung des einheitlichen Buchwerts der Arzneimittel nach Absatz 3 und de
 
 <sup>6</sup> Die gemeinsame Einrichtung stellt dem BAG quartalsweise ihre Verwaltungskosten für ihre Tätigkeit als Versicherer nach Artikel 64*e* Absatz 5 Buchstabe c nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
 
+###### Art. 64g[^29] Übernahme der Kosten von Affenpockenimpfungen
+
+<sup>1</sup>
+
+Der Bund übernimmt die Kosten von Affenpockenimpfungen, die gemäss den Empfehlungen des BAG und der Eidgenössischen Kommission für Impffragen vom 1. September 2022[^30] bei folgenden Personen durchgeführt werden:
+
+- a. Personen, die nach Artikel 3 KVG[^31] versichert sind;
+- b. Personen, die nach dem MVG[^32] gegen Krankheit versichert sind;
+- c.
+  Personen, die weder nach Artikel 3 KVG noch nach dem MVG gegen Krankheit versichert sind, die aber einer der folgenden Personenkategorien angehören:
+  - 1. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben,
+  - 2. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
+
+<sup>2</sup>
+
+Er übernimmt die Kosten nur, wenn die Leistungserbringer:
+
+- a. vom Kanton mit der Durchführung von Affenpockenimpfungen beauftragt worden sind; und
+- b. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
+
+<sup>3</sup> Er übernimmt für jede Impfung nach Absatz 1 eine Pauschale von 40 Franken.
+
+<sup>4</sup> Mit dem Betrag nach Absatz 3 sind sämtliche Leistungen im Zusammenhang mit der Impfung abgegolten.
+
+<sup>5</sup> Die Leistungserbringer dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
+
+###### Art. 64h[^33] Verfahren zur Übernahme der Kosten von Affenpockenimpfungen
+
+<sup>1</sup>
+
+Die Leistungserbringer senden der zuständigen kantonalen Behörde jeweils per Ende März, Juni, September und Dezember eine Sammelrechnung für die von ihnen in den vergangenen drei Monaten durchgeführten Impfungen nach Artikel 64*g*Absatz 1. Die Rechnung muss enthalten:
+
+- a. die Anzahl der im Rechnungszeitraum durchgeführten Impfungen;
+- b. die Impfpauschale pro durchgeführte Impfung;
+- c. den Gesamtbetrag für alle durchgeführten Impfungen.
+
+<sup>2</sup> Die Rechnung darf nur Leistungen im Zusammenhang mit den Impfungen beinhalten. Die Übermittlung erfolgt elektronisch.
+
+<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton verteilten Impfdosen, prüft sie auf ihre Vollständigkeit und sendet sie nach erfolgter Vergütung der Leistungserbringer innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an das BAG.
+
+<sup>4</sup> Der Bund bezahlt den Kantonen innerhalb von 20 Arbeitstagen nach Eingang der Rechnung pro durchgeführte Impfung die Pauschale nach Artikel 64*g* Absatz 3.
+
+###### Art. 64i[^34] Übernahme der Kosten von Arzneimitteln zur ambulanten oder stationären Behandlung von Affenpocken
+
+<sup>1</sup>
+
+Der Bund übernimmt die Kosten der in Anhang 2 Ziffer 1 aufgeführten Arzneimittel, wenn:
+
+- a. die Voraussetzungen nach Anhang 2 Ziffer 2 erfüllt sind; und
+- b. die Leistungserbringer vom Kanton mit der Durchführung der Behandlung und der Abgabe eines solchen Arzneimittels beauftragt worden sind.
+
+<sup>2</sup>
+
+Das EDI kann weitere Arzneimittel in Anhang 2 Ziffer 1 aufnehmen, sofern sie folgende Voraussetzungen erfüllen:
+
+- a. Sie werden zur ambulanten oder stationären Behandlung von Affenpocken eingesetzt.
+- b. Sie sind nicht auf der Spezialitätenliste nach dem KVG[^35] aufgeführt.
+- c. Der Bund hat zur Sicherstellung der Versorgung der Bevölkerung mit diesen Arzneimitteln mit der Zulassungsinhaberin einen Vertrag abgeschlossen.
+
+<sup>3</sup> Bei der Abgabe eines Arzneimittels durch eine Apothekerin oder einen Apotheker, die oder der als Leistungserbringer nach dem KVG zugelassen ist, übernimmt der Bund 24 Franken für die mit der Abgabe verbundenen Aufwände.
+
+###### Art. 64j[^36] Verfahren zur Übernahme der Kosten für die Abgabe von Arzneimitteln gegen Affenpocken durch Apothekerinnen und Apotheker
+
+<sup>1</sup>
+
+Die Apothekerinnen und Apotheker senden der zuständigen kantonalen Behörde jeweils per Ende März, Juni, September und Dezember eine Sammelrechnung für die von ihnen in den vergangenen drei Monaten erfolgten Abgaben nach Artikel 64*i*Absatz 3. Die Rechnung muss enthalten:
+
+- a. die Anzahl der im Rechnungszeitraum erfolgte Abgaben;
+- b. die Pauschale pro erfolgte Abgabe;
+- c. den Gesamtbetrag für alle erfolgten Abgaben.
+
+<sup>2</sup> Die Rechnung darf nur Leistungen im Zusammenhang mit den Abgaben beinhalten. Die Übermittlung erfolgt elektronisch.
+
+<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton erfolgten Abgaben, prüft sie auf ihre Vollständigkeit und sendet sie nach erfolgter Vergütung der Apothekerinnen und Apotheker innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an das BAG.
+
+<sup>4</sup> Der Bund bezahlt den Kantonen den geschuldeten Betrag innerhalb von 20 Arbeitstagen nach Eingang der Rechnungen nach Absatz 3.
+
 ## 3. Abschnitt: Warenverkehr
 
 ###### Art. 65
@@ -836,7 +913,7 @@ Um die grenzüberschreitende Verbreitung einer Krankheit zu verhindern, kann das
 
 <sup>2</sup> Die Vorschriften sind zeitlich zu befristen.
 
-<sup>3</sup> Das EDI kann die Kantone oder das Bundesamt für Zoll und Grenzsicherheit[^29] mit dem Vollzug der Massnahmen beauftragen.
+<sup>3</sup> Das EDI kann die Kantone oder das Bundesamt für Zoll und Grenzsicherheit[^37] mit dem Vollzug der Massnahmen beauftragen.
 
 <sup>4</sup> Das Bundesamt für Zoll und Grenzsicherheit erteilt dem BAG auf Verlangen Auskunft über alle Tatsachen, die für den Vollzug der Massnahmen nach Absatz 1 wesentlich sind. Sie gewährt dem BAG Einsicht in die Akten und informiert es umgehend über die bei der Ein-, Durch- oder Ausfuhr beobachteten Vorkommnisse.
 
@@ -882,7 +959,7 @@ Die zuständige kantonale Behörde kann bei einer besonderen Gefährdung der öf
 
 <sup>1</sup> Der Leichentransport vom Ausland in die Schweiz oder durch die Schweiz richtet sich nach den internationalen Abkommen über die Leichenbeförderung, denen die Schweiz beigetreten ist.
 
-<sup>2</sup> Leichentransporte aus Ländern, mit denen die Schweiz kein Abkommen nach Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen Abkommens vom 10. Februar 1937[^30] über Leichenbeförderung. Dabei muss der in Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser Vertretung ausgestellt werden.
+<sup>2</sup> Leichentransporte aus Ländern, mit denen die Schweiz kein Abkommen nach Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen Abkommens vom 10. Februar 1937[^38] über Leichenbeförderung. Dabei muss der in Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser Vertretung ausgestellt werden.
 
 ###### Art. 72 Leichentransport ins Ausland
 
@@ -929,7 +1006,7 @@ Dem Gesuch müssen beigelegt werden:
 
 Wer als Kantonsärztin oder als Kantonsarzt Aufgaben nach dem Epidemiengesetz ausübt, muss verfügen über:
 
-- a. ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem MedBG[^31]; und
+- a. ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem MedBG[^39]; und
 - b. einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare Weiterbildung.
 
 ###### Art. 78 Pflichten
@@ -1057,7 +1134,7 @@ Das Informationssystem besteht aus:
 - a. dem System «Meldungen»;
 - b. dem Modul «Kontaktmanagement».
 
-<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^32] über die militärischen Informationssysteme integriert.
+<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^40] über die militärischen Informationssysteme integriert.
 
 <sup>3</sup> Das System «Meldungen» enthält die Daten zu den meldepflichtigen Beobachtungen.
 
@@ -1109,7 +1186,7 @@ Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzungen
 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das System «Meldungen»:
 
 - a. die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
-- a<sup>bis</sup>.[^33] …
+- a<sup>bis</sup>.[^41] …
 - b. im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen, erfassen, mutieren und löschen.
@@ -1138,7 +1215,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 ###### Art. 96 Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^34] zum Bundesgesetz über den Datenschutz.
+Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^42] zum Bundesgesetz über den Datenschutz.
 
 ###### Art. 97 Protokollierung
 
@@ -1210,7 +1287,7 @@ Die Kantone überwachen die Einhaltung:
 
 <sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^35] erfüllt werden.
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^43] erfüllt werden.
 
 ###### Art. 104 Berichterstattung
 
@@ -1249,15 +1326,15 @@ Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusam
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 20. November 2002[^36] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-- 2. Influenza-Pandemieverordnung vom 27. April 2005[^37];
-- 3. Verordnung vom 17. Juni 1974[^38] über den Grenzsanitätsdienst;
-- 4. Verordnung des EDI vom 9. Dezember 2005[^39] über grenzsanitätsdienstliche Massnahmen;
-- 5. Verordnung des EDI vom 15. Dezember 2003[^40] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-- 6. Verordnung vom 22. Dezember 1976[^41] über die kostenlosen Impfungen;
-- 7. Melde-Verordnung vom 13. Januar 1999[^42];
-- 8. Verordnung vom 2. Dezember 1985[^43] über Beiträge an die Bekämpfung von Krankheiten;
-- 9. Verordnung vom 17. Juni 1974[^44] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+- 1. Verordnung vom 20. November 2002[^44] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^45];
+- 3. Verordnung vom 17. Juni 1974[^46] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^47] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^48] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^49] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^50];
+- 8. Verordnung vom 2. Dezember 1985[^51] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^52] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
 ###### Art. 108 Übergangsbestimmungen
 
@@ -1265,11 +1342,15 @@ Folgende Verordnungen werden aufgehoben:
 
 <sup>2</sup> Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten dieser Verordnung gültig.
 
+###### Art. 108a[^53] Übergangsbestimmung zur Änderung vom 24. August 2022
+
+Die Sammelrechnungen nach den Artikeln 64*h* Absatz 1 und 64*j* Absatz 1 sind der zuständigen kantonalen Behörde erstmals per Ende Dezember 2022 zu senden.
+
 ###### Art. 109 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-Anhang
+Anhang 1
 
 (Art. 64*e* Abs. 1 und 2)
 
@@ -1289,7 +1370,7 @@ Anhang
     - 1. innerhalb der zugelassenen Indikation, oder
     - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten zu den aktuellen besorgniserregenden Sars-CoV-2-Varianten («Variant of Concern», VOC).
 - 3.
-  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^45]:
+  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^54]:
   - a.
     verordnet werden:
     - 1. Ärztinnen und Ärzte,
@@ -1299,6 +1380,26 @@ Anhang
     - 1. Ärztinnen und Ärzte,
     - 2. Apothekerinnen und Apotheker,
     - 3. Spitäler.
+
+Anhang 2
+
+(Art. 64*i* Abs. 1 und 2)
+
+# Arzneimittel zur ambulanten oder stationären Behandlung von Affenpocken
+
+- 1. Der Bund übernimmt die Kosten für folgende Arzneimittel, die zur ambulanten oder stationären Behandlung von Affenpocken eingesetzt werden:
+
+| Arzneimittel |
+|---|
+| Tecovirimat |
+
+- 2.
+  Er übernimmt die Kosten nur bei Personen, die:
+  - a. symptomatisch sind; und
+  - b.
+    wie folgt behandelt werden:
+    - 1. innerhalb der zugelassenen Indikation, oder
+    - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten.
 
 [^1]: SR 818.101
 [^2]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
@@ -1328,20 +1429,29 @@ Anhang
 [^26]: SR 832.12
 [^27]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
 [^28]: SR 832.10
-[^29]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^30]: SR 0.818.61
-[^31]: SR 811.11
-[^32]: SR 510.911
-[^33]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
-[^34]: SR 235.11
-[^35]: SR 0.818.103
-[^36]: [AS 2002 3902]
-[^37]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
-[^38]: [AS 1974 1102; 2003 4837]
-[^39]: [AS 2005 6643]
-[^40]: [AS 2003 4839; 2009 2805]
-[^41]: [AS 1976 2820]
-[^42]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
-[^43]: [AS 1985 1997; 2006 4705 Ziff. II 83]
-[^44]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
-[^45]: SR 832.10
+[^29]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^30]: Die Empfehlungen sind abrufbar unter: www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Affenpocken.
+[^31]: SR 832.10
+[^32]: SR 833.1
+[^33]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^34]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^35]: SR 832.10
+[^36]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^37]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^38]: SR 0.818.61
+[^39]: SR 811.11
+[^40]: SR 510.911
+[^41]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
+[^42]: SR 235.11
+[^43]: SR 0.818.103
+[^44]: [AS 2002 3902]
+[^45]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
+[^46]: [AS 1974 1102; 2003 4837]
+[^47]: [AS 2005 6643]
+[^48]: [AS 2003 4839; 2009 2805]
+[^49]: [AS 1976 2820]
+[^50]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
+[^51]: [AS 1985 1997; 2006 4705 Ziff. II 83]
+[^52]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
+[^53]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^54]: SR 832.10

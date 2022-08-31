@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220701-fr-xml-4.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la lutte contre les maladies transmissibles de l’homme
 
 (Ordonnance sur les épidémies, OEp)
 
-du 29 avril 2015 (Etat le 1<sup>er</sup> juillet 2022)
+du 29 avril 2015 (État le 1<sup>er</sup> septembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -826,6 +826,83 @@ La rémunération de la valeur comptable unique du médicament visée à l’al.
 
 <sup>6</sup> Tous les 3 mois, l’institution commune facture à l’OFSP ses frais administratifs liés à son activité en tant qu’assureur au sens de l’art. 64*e*, al. 5, let. c, sur la base de ses coûts effectifs. Le tarif horaire est de 95 francs et comprend les coûts liés aux salaires, aux prestations sociales et aux infrastructures. S’agissant des dépenses qui ne sont pas incluses dans les frais administratifs concernant d’éventuels révisions, modifications du système et intérêts négatifs, les coûts effectifs sont remboursés.
 
+###### Art. 64g[^29] Prise en charge des coûts des vaccinations contre la variole du singe
+
+<sup>1</sup>
+
+La Confédération prend en charge les coûts des vaccinations contre la variole du singe qui sont effectuées conformément aux recommandations du 1<sup>er</sup> septembre 2022 de l’OFSP et de la Commission fédérale pour les vaccinations[^30] pour les personnes suivantes:
+
+- a. les personnes qui sont assurées conformément à l’art. 3 LAMal[^31];
+- b. les personnes qui sont assurées contre les maladies conformément à la LAM[^32];
+- c.
+  les personnes qui ne sont assurées contre les maladies ni conformément à l’art. 3 LAMal, ni conformément à la LAM, mais qui font partie de l’une des catégories de personnes suivantes:
+  - 1. les personnes qui ont leur domicile ou leur résidence habituelle en Suisse,
+  - 2. les personnes qui exercent une activité lucrative en tant que frontaliers en Suisse.
+
+<sup>2</sup>
+
+Elle prend en charge les coûts uniquement si les fournisseurs de prestations:
+
+- a. sont mandatés par le canton pour effectuer les vaccinations contre la variole du singe, et
+- b. remplissent les exigences du canton concernant l’utilisation du logiciel indiqué pour la prise de rendez-vous, la saisie des données, la documentation et l’élaboration du rapport en vue du monitorage de la vaccination.
+
+<sup>3</sup> Elle prend en charge un forfait de 40 francs par vaccination effectuée au titre de l’al. 1.
+
+<sup>4</sup> Le montant visé à l’al. 3 couvre l’ensemble des prestations liées à la vaccination.
+
+<sup>5</sup> Les fournisseurs de prestations ne peuvent facturer aux personnes vaccinées d’autres frais en lien avec la vaccination.
+
+###### Art. 64h[^33] Procédure pour la prise en charge des coûts des vaccinations contre la variole du singe
+
+<sup>1</sup>
+
+Pour la fin des mois de mars, juin, septembre et décembre, les fournisseurs de prestations transmettent à l’autorité cantonale compétente une facture groupée pour l’ensemble des vaccinations effectuées au cours des trois mois précédents au titre de l’art. 64*g*, al. 1. La facture doit indiquer:
+
+- a. le nombre de vaccinations effectuées durant la période de facturation;
+- b. le coût forfaitaire par vaccination;
+- c. le coût total de toutes les vaccinations effectuées.
+
+<sup>2</sup> La facture ne doit contenir que les prestations liées aux vaccinations. Elle est transmise par voie électronique.
+
+<sup>3</sup> L’autorité cantonale compétente contrôle la plausibilité des factures en fonction des doses de vaccin distribuées dans le canton, vérifie qu’elles sont complètes et, après rémunération des fournisseurs de prestations, les envoie par voie électronique à l’OFSP dans les 10 premiers jours ouvrables du mois suivant la période de décompte.
+
+<sup>4</sup> Dans un délai de 20 jours ouvrables à compter de la réception de la facture, la Confédération verse aux cantons le montant forfaitaire prévu à l’art. 64*g*, al. 3, en fonction du nombre de vaccinations effectuées.
+
+###### Art. 64i[^34] Prise en charge des coûts des médicaments pour le traitement ambulatoire ou stationnaire de la variole du singe
+
+<sup>1</sup>
+
+La Confédération prend en charge les coûts des médicaments figurant à l’annexe 2, ch. 1, si:
+
+- a. les conditions visées à l’annexe 2, ch. 2, sont remplies, et
+- b. les fournisseurs de prestations sont mandatés par le canton pour la réalisation du traitement et la remise des médicaments contre la variole du singe.
+
+<sup>2</sup>
+
+Le DFI peut ajouter d’autres médicaments à l’annexe 2, ch. 1, dès lors qu’ils remplissent les conditions suivantes:
+
+- a. ils sont utilisés pour le traitement ambulatoire ou stationnaire de la variole du singe;
+- b. ils ne figurent pas sur la liste des spécialités au sens de la LAMal[^35];
+- c. la Confédération a conclu un contrat avec les titulaires de l’autorisation pour garantir un approvisionnement suffisant de la population pour ces médicaments.
+
+<sup>3</sup> Lorsque le médicament est remis par un pharmacien admis comme fournisseur de prestations au sens de la LAMal, la Confédération prend en charge 24 francs pour les frais liés à la remise du médicament.
+
+###### Art. 64j[^36] Procédure pour la prise en charge des coûts de remise des médicaments contre la variole du singe par les pharmaciens
+
+<sup>1</sup>
+
+Pour la fin des mois de mars, juin, septembre et décembre, les pharmaciens transmettent à l’autorité cantonale compétente une facture groupée pour l’ensemble des remises effectuées au cours des trois mois précédents au titre de l’art. 64*i*, al. 3. La facture doit indiquer:
+
+- a. le nombre de remises effectuées durant la période de facturation;
+- b. le coût forfaitaire par remise;
+- c. le coût total de toutes les remises effectuées.
+
+<sup>2</sup> La facture ne doit contenir que les prestations liées aux remises. Elle est transmise par voie électronique.
+
+<sup>3</sup> L’autorité cantonale compétente contrôle la plausibilité des factures en fonction des remises effectuées dans le canton, vérifie qu’elles sont complètes et, après rémunération des pharmaciens, les envoie par voie électronique à l’OFSP dans les 10 premiers jours ouvrables du mois suivant la période de décompte.
+
+<sup>4</sup> Dans un délai de 20 jours ouvrables à compter de la réception des factures visées à l’al. 3, la Confédération verse aux cantons le montant dû.
+
 ## Section 3 Transport de marchandises
 
 ###### Art. 65
@@ -840,7 +917,7 @@ Pour empêcher la propagation transfrontalière d’une maladie, le DFI peut:
 
 <sup>2</sup> Les prescriptions doivent être limitées dans le temps.
 
-<sup>3</sup> Le DFI peut confier l’exécution des mesures aux cantons ou à l’Office fédéral de la douane et de la sécurité des frontières[^29].
+<sup>3</sup> Le DFI peut confier l’exécution des mesures aux cantons ou à l’Office fédéral de la douane et de la sécurité des frontières[^37].
 
 <sup>4</sup> À la demande de l’OFSP, l’Office fédéral de la douane et de la sécurité des frontières lui fournit des renseignements sur tous les faits importants pour l’exécution des mesures visées à l’al. 1. Il permet à l’OFSP de consulter les dossiers et l’informe sans délai des incidents observés durant l’importation, le transit ou l’exportation.
 
@@ -886,7 +963,7 @@ En cas de risque particulier pour la santé publique, l’autorité cantonale co
 
 <sup>1</sup> Le transport de cadavres de l’étranger en Suisse ou via la Suisse a lieu conformément aux conventions internationales sur le transport des cadavres auxquelles la Suisse a adhéré.
 
-<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^30] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
+<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^38] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
 
 ###### Art. 72 Transport de cadavres vers l’étranger
 
@@ -935,7 +1012,7 @@ La requête doit être accompagnée des pièces suivantes:
 
 Toute personne qui exerce la charge de médecin cantonal dans le cadre des tâches prévues par la loi sur les épidémies doit disposer:
 
-- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^31], et
+- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^39], et
 - b. d’un titre postgrade fédéral, d’un titre postgrade étranger reconnu selon la LPMéd ou d’une formation postgrade équivalente.
 
 ###### Art. 78 Obligations
@@ -1063,7 +1140,7 @@ Le système d’information se compose:
 - a. du système «déclarations»;
 - b. du module «gestion des contacts».
 
-<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^32].
+<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^40].
 
 <sup>3</sup> Le système «déclarations» contient les données relatives aux observations soumises à déclaration.
 
@@ -1113,7 +1190,7 @@ La saisie des données selon l’al. 1 s’effectue uniquement si les conditions
 Les personnes suivantes ont accès au système «déclarations» lorsque cela est nécessaire à l’accomplissement de leurs tâches selon la LEp:
 
 - a. collaborateurs de la division Maladies transmissibles de l’OFSP;
-- a<sup>bis</sup>.[^33] …
+- a<sup>bis</sup>.[^41] …
 - b. accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux.
 
 <sup>2</sup> Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et effacer des données dans le système «déclarations».
@@ -1142,7 +1219,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 ###### Art. 96 Sécurité des données
 
-La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^34].
+La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^42].
 
 ###### Art. 97 Journalisation
 
@@ -1214,7 +1291,7 @@ Les cantons veillent au respect des dispositions suivantes:
 
 <sup>1</sup> Les autorités d’exécution cantonales et fédérales collaborent dans la mesure de leurs compétences respectives, en particulier dans les domaines suivants: la préparation, l’information, le dépistage et la surveillance des maladies, les mesures visant le transport international de personnes et la coopération internationale.
 
-<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^35].
+<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^43].
 
 ###### Art. 104 Rapports
 
@@ -1253,15 +1330,15 @@ L’OFSP collabore avec les autorités fédérales et cantonales compétentes po
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^36];
-- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^37];
-- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^38];
-- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^39];
-- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^40];
-- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^41];
-- 7. ordonnance du 13 janvier 1999 sur la déclaration[^42];
-- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^43];
-- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^44].
+- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^44];
+- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^45];
+- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^46];
+- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^47];
+- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^48];
+- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^49];
+- 7. ordonnance du 13 janvier 1999 sur la déclaration[^50];
+- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^51];
+- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^52].
 
 ###### Art. 108 Dispositions transitoires
 
@@ -1269,11 +1346,15 @@ Les ordonnances suivantes sont abrogées:
 
 <sup>2</sup> Les autorisations de vaccination contre la fièvre jaune restent valables jusqu’à leur échéance, mais elles expirent au plus tard deux ans après l’entrée en vigueur de la présente ordonnance.
 
+###### Art. 108a[^53] Disposition transitoire relative à la modification du 24 août 2022
+
+Les factures groupées visées aux art. 64*h*, al. 1, et 64*j*, al. 1, doivent être transmises à l’autorité cantonale compétente pour la première fois à la fin décembre 2022.
+
 ###### Art. 109 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 
-Annexe
+Annexe 1
 
 (art. 64*e*, al. 1 et 2)
 
@@ -1296,7 +1377,7 @@ Annexe
 - 3.
   Elle prend en charge les coûts uniquement dans les cas suivants:
   - a.
-    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^45] suivants:
+    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^54] suivants:
     - 1. médecins,
     - 2. hôpitaux;
   - b.
@@ -1304,6 +1385,27 @@ Annexe
     - 1. médecins,
     - 2. pharmaciens,
     - 3. hôpitaux.
+
+Annexe 2
+
+(art. 64*i*, al. 1 et 2)
+
+# Médicaments pour le traitement ambulatoire ou stationnaire de la variole du singe
+
+- 1. La Confédération prend en charge les coûts pour les médicaments suivants utilisés pour le traitement ambulatoire ou stationnaire de la variole du singe:
+
+| Médicaments |
+|---|
+| Tecovirimat |
+
+- 2.
+  Elle prend en charge les coûts uniquement:
+  - a. pour les personnes qui sont symptomatiques, et
+  - b.
+    qui sont traitées:
+    - 1. dans le cadre de l’indication autorisée, ou
+    - 2. avant l’autorisation, mais selon les recommandations des sociétés médicales responsables et compte tenu des données épidémiologiques.
+    - [tab]
 
 [^1]: RS 818.101
 [^2]: Nouvelle teneur selon le ch. III 2 de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
@@ -1333,20 +1435,29 @@ Annexe
 [^26]: RS 832.12
 [^27]: Introduit par le ch. I de l’O du 16 fév. 2022 (Prise en charge des coûts des médicaments utilisés pour le traitement du COVID-19), en vigueur depuis le 17 fév. 2022 (RO 2022 95).
 [^28]: RS 832.10
-[^29]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^30]: RS 0.818.61
-[^31]: RS 811.11
-[^32]: RS 510.911
-[^33]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur jusqu’au 30 juin 2022 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
-[^34]: RS 235.11
-[^35]: RS 0.818.103
-[^36]: [RO 2002 3902]
-[^37]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
-[^38]: [RO 1974 1103; 2003 4837]
-[^39]: [RO 2005 6643]
-[^40]: [RO 2003 4839; 2009 2805]
-[^41]: [RO 1976 2820]
-[^42]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
-[^43]: [RO 1985 1997; 2006 4705 ch. II 83]
-[^44]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
-[^45]: RS 832.10
+[^29]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
+[^30]: Les recommandations sont disponibles à l’adresse: www.ofsp.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Variole du singe.
+[^31]: RS 832.10
+[^32]: RS 833.1
+[^33]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
+[^34]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
+[^35]: RS 832.10
+[^36]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
+[^37]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^38]: RS 0.818.61
+[^39]: RS 811.11
+[^40]: RS 510.911
+[^41]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur jusqu’au 30 juin 2022 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
+[^42]: RS 235.11
+[^43]: RS 0.818.103
+[^44]: [RO 2002 3902]
+[^45]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
+[^46]: [RO 1974 1103; 2003 4837]
+[^47]: [RO 2005 6643]
+[^48]: [RO 2003 4839; 2009 2805]
+[^49]: [RO 1976 2820]
+[^50]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
+[^51]: [RO 1985 1997; 2006 4705 ch. II 83]
+[^52]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
+[^53]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
+[^54]: RS 832.10
