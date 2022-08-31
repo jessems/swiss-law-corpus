@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "817.1"
 title: "Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2016-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/817.1/versions/2093/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/817.1/versions/3027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19300"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände
 
-vom 21.05.1996 (Stand 01.06.2016)
+vom 21.05.1996 (Stand 01.09.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -107,6 +107,10 @@ verordnet:
 <sup>3</sup> Sie kann für spezielle Studien Experten beauftragen. \*
 
 <sup>4</sup> Die kantonale Steuerverwaltung erteilt der Dienststelle für Verbraucherschutz und Veterinärwesen auf Ersuchen hin kostenlos die zum Vollzug ihrer Aufgaben erforderlichen Auskünfte. Vermutet sie, dass ein Verstoss gegen die Gesetzgebung über Lebensmittel und Gebrauchsgegenstände vorliegt, informiert sie diese Dienststelle von sich aus. \*
+
+<sup>5</sup> In den Bereichen, die unter das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken fallen, tauschen die für Verbraucherschutz und Veterinärwesen zuständige Dienststelle, die Gemeinderäte und die für Industrie, Handel und Arbeit zuständige Dienststelle alle sachdienlichen Daten aus. \*
+
+<sup>6</sup> Die geltenden Datenschutzbestimmungen bleiben vorbehalten. \*
 
 # 3 Ausbildung
 
@@ -228,6 +232,8 @@ CSW RO/AGS 1996 f 183 | d 189
 | 12.05.2016 | 01.06.2016 | Art. 8 Abs. 2 | geändert | BO/Abl. 24/2016 |
 | 12.05.2016 | 01.06.2016 | Art. 8 Abs. 3 | geändert | BO/Abl. 24/2016 |
 | 12.05.2016 | 01.06.2016 | Art. 8 Abs. 4 | geändert | BO/Abl. 24/2016 |
+| 12.05.2016 | 01.09.2022 | Art. 8 Abs. 5 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 12.05.2016 | 01.09.2022 | Art. 8 Abs. 6 | eingefügt | RO/AGS 2022-032, 2022-033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -253,6 +259,8 @@ CSW RO/AGS 1996 f 183 | d 189
 | Art. 8 Abs. 2 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
 | Art. 8 Abs. 3 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
 | Art. 8 Abs. 4 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
+| Art. 8 Abs. 5 | 12.05.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 8 Abs. 6 | 12.05.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | Art. 11 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
 | Art. 11 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
 | Art. 11 Abs. 2 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
