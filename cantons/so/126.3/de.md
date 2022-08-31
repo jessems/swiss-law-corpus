@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219927/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220819/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2022)
+vom 25. Oktober 2004 (Stand 1. September 2022)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2176,25 +2176,26 @@ der Reise und die Reisezeiten müssen angegeben und besondere Auslagen,
 soweit sie im GAV nicht ausdrücklich geregelt sind, schriftlich begründet
 werden. Die Belege sind beizulegen.
 2
-Die Finanzkontrolle prüft die Rechnungen und weist diese zurück, wenn
-sie den vorgängigen Bestimmungen nicht entsprechen.
+Die Dienststellen prüfen die Rechnungen und weisen diese zurück, wenn
+sie den vorgängigen Bestimmungen nicht entsprechen.2)
 § 159. Stellungnahme zu Anständen
 Zu Anständen, die sich aus der Anwendung der vorgängigen Bestimmungen ergeben, nimmt das Finanzdepartement, nach Anhören des betroffenen Amtes, Stellung.
 2.2. Entschädigung für Dienstfahrten
 § 160. Grundsatz
-Für Dienstfahrten sind die öffentlichen Verkehrsmittel zu benützen, sofern dies nicht zu einem wesentlichen Zeitverlust führt.2)
+1
+Für Dienstfahrten sind die öffentlichen Verkehrsmittel zu benützen, sofern dies nicht zu einem wesentlichen Zeitverlust führt.3)
 2
 Ist die Benützung des privaten Motorfahrzeuges unumgänglich, werden
 die effektiv gefahrenen Kilometer entschädigt. Massgebend ist die Distanz
-1
-
 )
 )
-
+3
+)
 1
 2
 
 § 157 Absatz 1 aufgehoben am 12. März 2013.
+§ 158 Absatz 2 Fassung vom 30. August 2022.
 § 160 Absatz 1 Fassung vom 12. März 2013.
 
 45
@@ -2266,8 +2267,9 @@ c) Summe der seit Jahresbeginn gefahrenen Kilometer;
 d) Reiseziel und Gegenstand der Rechnungsstellung;
 e) Zeit der Abreise und der Rückkehr.
 2
-Die Finanzkontrolle prüft die Rechnungen und weist sie zurück, wenn sie
-den vorgängigen Bestimmungen widersprechen.
+Die Dienststellen prüfen die Rechnungen und weisen sie zurück, wenn sie
+den vorgängigen Bestimmungen widersprechen.1)
+
 2.3. Entschädigung für Telefonkosten
 § 166. Grundsatz
 Arbeitnehmende, die dienstliche Telefongespräche von einem Telefonapparat ausserhalb der Verwaltung aus führen müssen, haben Anspruch auf
@@ -2275,7 +2277,7 @@ Entschädigung der effektiv anfallenden Gesprächstaxen.
 § 167. Verfahren
 Die Entschädigung für die Gesprächstaxen wird mit besonderem Formular
 geltend gemacht.
-2.4. Private Benützung von Dienstfahrzeugen1)
+2.4. Private Benützung von Dienstfahrzeugen2)
 167bis. Geltungsbereich
 Die Regelung für die Benützung staatlicher Fahrzeuge zu privaten Zwecken gilt für alle Benützer von Dienstfahrzeugen
 167ter. Poolfahrzeuge und persönlich zugeteilte Fahrzeuge
@@ -2285,36 +2287,52 @@ für dienstliche Fahrten zur Verfügung (Poolfahrzeuge).
 Wenn es für die Erfüllung der dienstlichen Aufgabe unerlässlich ist, können Fahrzeuge in begründeten Ausnahmefällen einer bestimmten Person
 zur regelmässigen Benützung zugewiesen werden. Die Zuweisung bedarf
 der Zustimmung des zuständigen Departementes.
+3
+Mitarbeitende mit persönlich zugewiesenen Fahrzeugen können je nach
+Ausrüstung von der Dienststelle verpflichtet werden, das Fahrzeug auf
+dem selbst bewohnten Grundstück in einer Garage oder einem Unterstand
+unterzubringen. Mitarbeitende mit Wohnung in einer Überbauung können zur Unterbringung in der zur Überbauung gehörenden, nicht öffentlich zugänglichen und nur der definierten Mieter- oder Eigentümerschaft
+zur Verfügung stehenden Garage verpflichtet werden. Im begründeten
+Einzelfall kann der Amtschef der Unterbringung in einer anderen nicht
+öffentlich zugänglichen Garage zustimmen, sofern sie sich in der Nachbarschaft des Mitarbeitenden befindet.3)
 1
 
+)
+)
+3
+)
+1
+2
+
+§ 165 Absatz 2 Fassung vom 30. August 2022.
+Kapitel 2.4. §§ 167bis-167sexies eingefügt am 12. März 2007.
+§ 167ter Absatz 3 eingefügt am 30. August 2022.
+
+47
+
+126.3
+Als monatliche Entschädigung für die Unterbringung werden ausgerichtet:
+a) Für Garagenplätze im privaten Eigentum: 120 Franken;
+b) Für Unterstände im privatem Eigentum: 80 Franken;
+c) Bei Zumietung eines Garagenplatzes: die effektive Miete. Der Mietvertrag muss vor Abschluss durch die Dienststelle genehmigt werden.1)
+
+4
+
 167quater. Private Fahrten
+1
 Dienstfahrzeuge können ausnahmsweise gegen Entschädigung für private Fahrten benützt werden, sofern das Fahrzeug nicht anderweitig zu
 dienstlichen Zwecken zur Verfügung stehen muss.
 2
 Als private Fahrten gelten alle Fahrten, die ausserhalb der dienstlichen
 Tätigkeit erfolgen.
-1
-
 167quinquies. Entschädigungspflicht
 Die Entschädigung für Privatfahrten mit persönlich zugeteilten Fahrzeugen beträgt pro Kilometer 45 Rappen. Für die privaten Fahrten ist zudem
 auf eigene Kosten eine Vollkaskoversicherung abzuschliessen.
-
-1
-
-)
-
-1
-
-Kapitel 2.4. §§ 167bis-167sexies eingefügt am 12. März 2007.
-
-47
-
-126.3
+2
 Die Entschädigung für Privatfahrten mit Poolfahrzeugen beträgt pro
 Kilometer 60 Rappen. Die Kosten für Schäden auf privaten Fahrten sowie
 allfällige Selbstbehalte bei Beanspruchung der vom Kanton abgeschlossenen Haftpflichtversicherung hat der Fahrzeugführer oder die Fahrzeugführerin voll zu übernehmen.
-
-2
+1
 
 167sexies. Fahrtenkontrolle und Meldepflicht
 Private und dienstliche Fahrten sind für jedes Fahrzeug in einem Fahrtenkontrollheft aufzuführen.
@@ -2334,7 +2352,17 @@ Dienstjahren: 20 Arbeitstage.
 2
 Zur Berechnung des Urlaubsanspruchs ist das durchschnittliche Pensum
 der letzten fünf Jahre massgebend.
-3
+1
+
+)
+
+1
+
+48
+
+§ 167ter Absatz 4 eingefügt am 30. August 2022.
+
+126.3
 Wer im Jahre 2005 mindestens 16 aber weniger als 20 Dienstjahre aufweist, hat Anspruch auf die in diesem Vertrag bei der Vollendung von 15
 Dienstjahren vorgesehene Treueprämie. Wer Urlaub bezieht, hat den Zeitpunkt des Urlaubs mit dem oder der zuständigen Vorgesetzten zu vereinbaren. Der Anspruch auf den Bezug des Urlaubs verfällt am Ende des 20.
 Dienstjahres.
@@ -2342,7 +2370,7 @@ Dienstjahres.
 Wer im Jahre 2005 20 Dienstjahre vollendet, hat Anspruch auf 20 Tage
 Urlaub. Der Urlaub ist mit dem oder der zuständigen Vorgesetzten zu vereinbaren. Der Anspruch auf den Bezug des Urlaubs verfällt am Ende des
 24. Dienstjahres.
-1
+3
 
 § 169. Bezug
 Der Urlaub kann ganz oder teilweise auf die nachfolgenden Jahre übertragen werden.
@@ -2351,12 +2379,9 @@ Er muss bis zur Entstehung des nächsten Urlaubsanspruchs bezogen werden.
 3
 Erkrankt oder verunfallt der oder die Arbeitnehmende vor oder während
 dem Dienstaltersurlaub, kann der restliche Urlaub nachbezogen werden.
+Der Anstellungsbehörde ist unverzüglich ein Arztzeugnis über die Arbeitsunfähigkeit zuzustellen.1)
 1
 
-48
-
-126.3
-Der Anstellungsbehörde ist unverzüglich ein Arztzeugnis über die Arbeitsunfähigkeit zuzustellen.1)
 § 170. Austritt wegen Invalidität oder Alter
 Scheiden Arbeitnehmende wegen Invalidität oder Alter aus, so haben sie
 Anspruch auf bezahlten Urlaub in folgendem Umfang:
@@ -2378,32 +2403,38 @@ Für Arbeitnehmende mit einem Teilpensum wird der Anspruch anteilmässig gekürz
 3
 Zur Berechnung des Geschenkwertes ist das durchschnittliche Pensum der
 letzten fünf Jahre massgebend.
-3.3. Umwandlung von Urlaub in Geld
-§ 172. Anspruch
-Die Arbeitnehmenden können den bezahlten Urlaub ganz oder teilweise
-in Geld umwandeln lassen.
-2
-Der Amtschef oder die Amtschefin meldet die Auszahlung der Anstellungsbehörde.
-1
 
-d. Leistungen bei Krankheit, Unfall, Militärdienst, Mutterschaft
-und Vaterschaft2)
-
-)
 )
 
 1
-2
 
 § 169 Absatz 3 angefügt am 12. März 2007.
-Kapitelüberschrift Fassung vom 15. Dezember 2020.
 
 49
 
 126.3
+3.3. Umwandlung von Urlaub in Geld
+§ 172. Anspruch
+1
+Die Arbeitnehmenden können den bezahlten Urlaub ganz oder teilweise
+in Geld umwandeln lassen.
+2
+Der Amtschef oder die Amtschefin meldet die Auszahlung der Anstellungsbehörde.
+
+d. Leistungen bei Krankheit, Unfall, Militärdienst, Mutterschaft
+und Vaterschaft1)
+
+)
+
+1
+
+50
+
+Kapitelüberschrift Fassung vom 15. Dezember 2020.
+
+126.3
 1. Krankheit und Unfall
 § 173.1) Vorgehen bei Krankheit und Unfall
-1
 Bei Arbeitsverhinderung ist der oder die Vorgesetzte unverzüglich zu
 benachrichtigen.
 2
@@ -2415,6 +2446,8 @@ Die Anstellungsbehörde kann zur Überprüfung der medizinischen Gründe und des
 4
 Bei längerer Krankheit muss dem oder der Vorgesetzten monatlich ein
 Zeugnis beigebracht werden.
+1
+
 § 174. Lohnfortzahlung im unbefristeten Anstellungsverhältnis (§ 47 StPG)
 Die Arbeitnehmenden haben bei Krankheit und Unfall Anspruch auf den
 vollen Lohn:2)
@@ -2454,14 +2487,14 @@ hat.
 1
 2
 
-50
-
 § 173 Absatz 2-4 Fassung vom 9. Mai 2016.
 § 174 Absatz 1 Einleitungssatz Fassung vom 25. Juni 2018.
 § 174 Absatz 1 Buchstabe b Fassung vom 8. Juni 2010.
 § 174 Absatz 1 Buchstabe c aufgehoben am 29. Oktober 2013.
 § 174 Absatz 1bis eingefügt am 29. Oktober 2013.
 § 174 Absatz 3 Fassung vom 25. Juni 2018.
+
+51
 
 126.3
 5
@@ -2513,13 +2546,13 @@ Arbeitnehmenden gegenüber einer staatlichen Sozialversicherung, einer
 1
 2
 
+52
+
 § 176 Absatz 1 Einleitungssatz Fassung vom 25. Juni 2018.
 § 176 Absatz 1 Buchstabe d angefügt am 8. Juni 2010.
 § 176 Absatz 1bis eingefügt am 29. Oktober 2013.
 § 176 Absatz 3bis Fassung vom 25. Juni 2018.
 § 176 Absatz 4 Fassung vom 29. Oktober 2013.
-
-51
 
 126.3
 vom Kanton mitfinanzierten Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über.
@@ -2568,12 +2601,12 @@ oder der Vertrauensärztin des Unfall- oder Krankentaggeldversicherers
 1
 2
 
-52
-
 § 177 Fassung vom 29. Oktober 2013.
 § 177 Absatz 1 Fassung vom 25. Juni 2018.
 § 177 Absatz 3 Fassung vom 7. Juni 2022.
 § 177bis eingefügt am 9. Mai 2016.
+
+53
 
 126.3
 Auskünfte zu erteilen, die für die Abklärung von Leistungsansprüchen
@@ -2624,14 +2657,14 @@ Massgebend ist das Bundesgesetz vom 20. März 1981 über die Unfallversicherung 
 1
 2
 
+54
+
 § 178 Fassung vom 9. Mai 2016.
 § 179 aufgehoben am 9. Mai 2016.
 § 179bis aufgehoben am 9. Mai 2016.
 § 180 aufgehoben am 9. Mai 2016.
 §§ 181 und 182 aufgehoben am 29. Oktober 2013.
 § 183 Fassung vom 29. Oktober 2013.
-
-53
 
 126.3
 2
@@ -2675,9 +2708,9 @@ eingeteilt sind.
 
 1
 
-54
-
 § 185 Absatz 4 angefügt am 3. Dezember 2007.
+
+55
 
 126.3
 4. Mutterschafts- und Vaterschaftsurlaub1)
@@ -2735,14 +2768,14 @@ e) wenn die Vaterschaft aberkannt wird.
 1
 2
 
+56
+
 Titel Fassung vom 15. Dezember 2020.
 Sachüberschrift Fassung vom 15. Dezember 2020.
 § 190 Absatz 1 Fassung vom 4. November 2008.
 § 190 Absatz 2 Fassung vom 6. Dezember 2005.
 § 190 Absatz 2bis Fassung vom 15. Dezember 2020.
 § 190bis eingefügt am 15. Dezember 2020.
-
-55
 
 126.3
 Bei wechselndem Beschäftigungsgrad (Stundenlohn) richtet sich der Lohn
@@ -2799,11 +2832,11 @@ von höchstens drei weiteren Monatslöhnen gewähren.
 1
 2
 
-56
-
 § 191 Fassung vom 6. Dezember 2005.
 Sachüberschrift Fassung vom 15. Dezember 2020.
 § 191bis eingefügt am 15. Dezember 2020.
+
+57
 
 126.3
 e. Aus- und Weiterbildung1)
@@ -2844,8 +2877,7 @@ Sozialversicherungen), kann der oder die Arbeitnehmende durch schriftliche Verei
 Leistungen des Arbeitgebers anteilmässig zurückzuzahlen, sofern er oder
 sie die Verpflichtungsdauer von höchstens drei Jahren seit Abschluss der
 Aus- oder Weiterbildung aus einem der folgenden Gründe nicht einhält:
-a) die Beendigung des Anstellungsverhältnisses wurde durch ihn oder sie
-selbst veranlasst;
+
 )
 )
 3
@@ -2859,6 +2891,8 @@ selbst veranlasst;
 1
 2
 
+58
+
 Titel Fassung vom 9. Mai 2011.
 § 194 Absatz 2 Fassung vom 9. Mai 2011.
 § 194 Absatz 3 aufgehoben am 9. Mai 2011.
@@ -2866,9 +2900,9 @@ Titel Fassung vom 9. Mai 2011.
 § 196 Absatz 1 Fassung vom 9. Mai 2011.
 § 196 Absatz 3 Fassung vom 9. Mai 2011.
 
-57
-
 126.3
+a) die Beendigung des Anstellungsverhältnisses wurde durch ihn oder sie
+selbst veranlasst;
 b) die Aus- oder Weiterbildung wurde selbstverschuldet abgebrochen.1)
 2
 Bei vom Arbeitgeber angeordneter Aus- oder Weiterbildung besteht
@@ -2911,13 +2945,14 @@ den Monaten März oder April durchgeführt.
 1
 2
 
-58
-
 § 197 Absatz 1 Fassung vom 9. Mai 2011.
 § 197 Absatz 2 Fassung vom 9. Mai 2011.
 
+59
+
 126.3
 § 199. Ausnahmen von der Mitarbeiter- und Mitarbeiterinnenbeurteilung
+1
 Von der Beurteilung ausgeschlossen sind folgende Funktionen:
 a) Oberrichter und Oberrichterin;
 b) Amtsgerichtspräsident und Amtsgerichtspräsidentin;
@@ -2928,8 +2963,6 @@ e) Lehrpersonen der Volksschule;1)
 …2)
 3
 Arbeitnehmende, die von der Mitarbeiter- und Mitarbeiterinnenbeurteilung ausgeschlossen sind, haben keinen Anspruch auf einen Leistungszuschlag.
-1
-
 § 199bis.3) Mitarbeitendenbeurteilung der Berufs- und Mittelschullehrpersonen
 Die Mitarbeitendenbeurteilung der Berufs- und Mittelschullehrpersonen
 ist Teil eines Konzeptes zur Personalführung und Qualitätssicherung und
@@ -2958,7 +2991,6 @@ ein Zeugnis verlangen, das sich über die Art und Dauer des Anstellungsverhältn
 2
 Das Arbeitszeugnis wird uncodiert und transparent ausgestellt und als
 uncodiertes Zeugnis gekennzeichnet.
-
 )
 )
 3
@@ -2966,11 +2998,11 @@ uncodiertes Zeugnis gekennzeichnet.
 1
 2
 
+60
+
 § 199 Absatz 1 Buchstabe e Fassung vom 26. Juni 2012.
 § 199 Absatz 2 aufgehoben am 4. Juni 2013.
 § 199bis eingefügt am 4. Juni 2013.
-
-59
 
 126.3
 § 202. Arbeitsbestätigung
@@ -3011,11 +3043,11 @@ der prozentuale Anteil durch lineare Interpolation bestimmt. Die Interpolation i
 1
 2
 
-60
-
 § 203 Fassung vom 7. Juni 2016.
 § 204 Fassung vom 7. Juni 2016.
 § 205 Fassung vom 17. Februar 2015.
+
+61
 
 126.3
 E. Verantwortlichkeit, Rechtsbeistand,
@@ -3062,9 +3094,9 @@ Das Verfahren richtet sich sinngemäss nach den Vorschriften des Verantwortlichk
 
 1
 
-§ 207 Absatz 3bis eingefügt am 8. Juni 2010.
+62
 
-61
+§ 207 Absatz 3bis eingefügt am 8. Juni 2010.
 
 126.3
 F. Gesundheits- und Persönlichkeitsschutz
@@ -3105,7 +3137,7 @@ seitens der belästigten Person unerwünscht ist, wenn die belästigende
 Person weiss oder wissen müsste, dass dieses Verhalten als unerwünscht
 empfunden wird.
 
-62
+63
 
 126.3
 § 212. Beispiele
@@ -3149,7 +3181,7 @@ kontaktieren (informelles Verfahren) bzw. eine Anzeige einzureichen
 2
 Aus dem Unterlassen der empfohlenen Massnahmen dürfen den belästigten Personen keinerlei Nachteile erwachsen.
 
-63
+64
 
 126.3
 3. Folgen sexueller Belästigung
@@ -3187,7 +3219,7 @@ b) Sanktionen wegen missbräuchlicher Ausübung der Rechte.
 Alle Arbeitnehmenden, die direkt oder indirekt von einer sexuellen Belästigung betroffen sind oder davon wissen, haben Anspruch auf kostenlose Beratung und Unterstützung durch speziell bezeichnete und ausgebildete Vertrauenspersonen in folgenden Bereichen:
 a) Verwaltung;
 b) Gerichte;
-64
+65
 
 126.3
 c) Kantonspolizei;
@@ -3231,7 +3263,6 @@ b) ein gemeinsames Gespräch mit allen Beteiligten, insbesondere mit den
 Vorgesetzten, verlangen;
 c) bei Bedarf externe Fachpersonen beiziehen. Sofern dies Kosten zur Folge
 hat, ist eine vorgängige Absprache mit dem Personalamt notwendig;
-d) vorsorgliche Massnahmen beantragen.
 1
 
 )
@@ -3240,15 +3271,16 @@ d) vorsorgliche Massnahmen beantragen.
 1
 2
 
+66
+
 § 219 Absatz 1 Buchstabe f Fassung vom 26. Juni 2012.
 § 219 Absatz 2 Buchstabe e Fassung vom 26. Juni 2012.
 
-65
-
 126.3
-5
-
+d) vorsorgliche Massnahmen beantragen.
 Die Schweigepflicht geht allfälligen anderen Pflichten vor.
+
+5
 
 5. Formelles Verfahren (Anzeige)
 § 221. Anzeigerecht und Anträge
@@ -3289,17 +3321,17 @@ Die Untersuchung ist in der Regel innert sechs Monaten nach Eingang der
 Anzeige abzuschliessen.
 1
 
-66
+67
 
 126.3
 § 223. Beschluss des Regierungsrates
+1
 Gestützt auf den Untersuchungsbericht fasst der Regierungsrat einen
 Beschluss, in welchem er über die von der anzeigenden Person gestellten
 Anträge entscheidet. Gegenüber der angezeigten Person kann er personalrechtliche Massnahmen anordnen. Möglich ist auch die Anordnung von
 Führungs- oder organisatorischen Massnahmen.
 2
 Der Beschluss ist nach § 237 GAV anfechtbar.
-1
 
 H. Schutz vor Mobbing
 1. Allgemeine Bestimmungen
@@ -3327,7 +3359,7 @@ Unterstellten, von Einzelpersonen oder Gruppen ausgehen.
 Mobbing verletzt die Würde der betroffenen Person und beeinträchtigt
 die Arbeitsleistung.
 
-67
+68
 
 126.3
 § 226. Beispiele
@@ -3369,7 +3401,7 @@ kontaktieren (informelles Verfahren) bzw. eine Anzeige einzureichen
 2
 Aus dem Unterlassen der empfohlenen Massnahmen dürfen den betroffenen Personen keinerlei Nachteile erwachsen.
 
-68
+69
 
 126.3
 § 229. Rechte der von Mobbing betroffenen Personen
@@ -3419,10 +3451,10 @@ c) der Spitaldirektionen für die einzelnen Spitäler;
 1
 2
 
+70
+
 § 231 Absatz 2 Buchstaben a und b Fassung vom 30. April 2019.
 § 232 Absatz 1 Buchstabe f Fassung vom 26. Juni 2012.
-
-69
 
 126.3
 d) der Schulleitungen für die kantonalen Schulen;
@@ -3465,6 +3497,7 @@ Die Schweigepflicht geht allfälligen anderen Pflichten vor.
 Von Mobbing betroffene Personen haben das Recht, innerhalb von drei
 Monaten seit der letzten als Mobbing empfundenen Handlung bei der
 Anstellungsbehörde oder beim Personalamt und für Arbeitnehmende des
+
 )
 )
 3
@@ -3472,11 +3505,11 @@ Anstellungsbehörde oder beim Personalamt und für Arbeitnehmende des
 1
 2
 
-70
-
 § 232 Absatz 2 Buchstabe e Fassung vom 26. Juni 2012.
 § 233 Absatz 4 Buchstabe c Fassung vom 30. April 2019.
 § 233 Absatz 4 Buchstabe d Fassung vom 30. April 2019.
+
+71
 
 126.3
 Spitals beim Personaldienst des Spitals schriftlich Anzeige zu erstatten. Die
@@ -3520,7 +3553,6 @@ Personalamt beziehungsweise dem Personaldienst des Spitals mit, ob das
 Verfahren
 a) abgebrochen wurde und aus welchen Gründen;
 b) eine Einigung zustande gekommen ist und was diese beinhaltet;
-c) oder ob keine Einigung zustande gekommen ist.
 1
 
 ) § 234 Absatz 1 Fassung vom 30. April 2019.
@@ -3530,14 +3562,15 @@ c) oder ob keine Einigung zustande gekommen ist.
 1
 2
 
-71
+72
 
 126.3
-7
+c) oder ob keine Einigung zustande gekommen ist.
 Scheitert das Mediationsverfahren, kann die anzeigende Person innert 30
 Tagen beim Personalamt die Einsetzung einer Untersuchungskommission
 verlangen. Musste das Mediationsverfahren abgebrochen werden, weil die
 anzeigende Person nicht aktiv teilgenommen hat, so besteht keine Möglichkeit, die Einsetzung einer Untersuchungskommission zu verlangen.
+7
 
 § 235. Administrative Untersuchung
 1
@@ -3577,7 +3610,7 @@ Der Beschluss ist nach § 237 GAV anfechtbar.
 1
 2
 
-72
+73
 
 126.3
 I. Rechtsschutz
@@ -3597,7 +3630,7 @@ Regierungsrat sind kostenlos.
 (§ 48 Abs. 1 Bst. a GO)
 In vermögensrechtlichen Streitigkeiten kann Klage beim Verwaltungsgericht erhoben werden (§ 48 Abs. 1 Bst. a GO).
 
-73
+74
 
 126.3
 NB AT Anhang 1
@@ -3656,8 +3689,6 @@ LK
 )
 1
 2
-
-74
 
 - Oberrichter/in (max. LK 31)
 - Staatsschreiber/in (max. LK
@@ -3728,6 +3759,8 @@ Fassung vom 20. Juni 2011.
 LK 26 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Fassung vom 20. Juni 2011.
 
+75
+
 126.3
 LK
 
@@ -3779,6 +3812,8 @@ LK 22
 )
 1
 2
+
+76
 
 - Abteilungsleiter/in I
 - Amtschreiber/in2)
@@ -3840,8 +3875,6 @@ an höherer Fachschule8)
 
 80'833
 
-76'997
-
 LK 25 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Eingefügt am 22. April 2008.
 Fassung vom 20. Juni 2011.
@@ -3851,7 +3884,7 @@ Fassung vom 20. Juni 2011.
 Eingefügt am 4. November 2008.
 Fassung vom 20. Juni 2011.
 
-75
+76'997
 
 126.3
 LK
@@ -3941,16 +3974,7 @@ LK
 1
 2
 
-76
-
 -
-
-Aufgehoben am 4. November 2008.
-Fassung vom 20. Juni 2011.
-Aufgehoben am 4. November 2008.
-Fassung vom 20. Juni 2011.
-Fassung vom 20. Juni 2011.
-Aufgehoben am 20. Juni 2011.
 
 - Berufsfachschullehrperson
 - Mittelschullehrperson
@@ -3977,13 +4001,22 @@ an Berufsfachschule
 - Lehrbeauftragte/r
 an Mittelschule5)
 
-- …6)
-
 73'321
 
 69'804
 
 66'445
+
+- …6)
+
+Aufgehoben am 4. November 2008.
+Fassung vom 20. Juni 2011.
+Aufgehoben am 4. November 2008.
+Fassung vom 20. Juni 2011.
+Fassung vom 20. Juni 2011.
+Aufgehoben am 20. Juni 2011.
+
+77
 
 126.3
 LK
@@ -4110,6 +4143,13 @@ leitender Stellung II
 1
 2
 
+78
+
+Fassung vom 20. Juni 2011.
+Fassung vom 20. Juni 2011.
+Fassung vom 20. Juni 2011.
+Fassung vom 20. Juni 2011.
+
 - Lehrbeauftragte/r
 an Berufsfachschule
 - Lehrbeauftragte/r
@@ -4122,13 +4162,6 @@ an Volksschule4)
 57'280
 
 54'522
-
-Fassung vom 20. Juni 2011.
-Fassung vom 20. Juni 2011.
-Fassung vom 20. Juni 2011.
-Fassung vom 20. Juni 2011.
-
-77
 
 126.3
 LK
@@ -4236,11 +4269,6 @@ LK 11
 1
 2
 
-78
-
-Fassung vom 20. Juni 2011.
-Fassung vom 20. Juni 2011.
-
 - Med.-techn. Mitarb. II
 - Med.-therap. Mitarb. II
 - Spitalmitarbeiter/in I
@@ -4252,6 +4280,11 @@ Fassung vom 20. Juni 2011.
 47'103
 
 44'908
+
+Fassung vom 20. Juni 2011.
+Fassung vom 20. Juni 2011.
+
+79
 
 126.3
 LK
@@ -4292,6 +4325,8 @@ LK 6
 )
 
 1
+
+80
 
 - Admin. Sachbearbeiter/in
 III
@@ -4336,6 +4371,8 @@ II
 - Verwaltungsmitarbeiter/in
 II
 
+Fassung vom 20. Juni 2011.
+
 - Med.-techn. Mitarb. II
 - Med.-therap. Mitarb. II
 - Spitalmitarbeiter/in I
@@ -4362,10 +4399,6 @@ an Volksschule1)
 - Spitalmitarbeiter/in II
 
 35'859
-
-Fassung vom 20. Juni 2011.
-
-79
 
 126.3
 LK
@@ -4451,7 +4484,7 @@ LK 2
 
 LK 1
 
-80
+81
 
 126.3
 § 240. Ausnahmen
@@ -4485,17 +4518,15 @@ Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016 gilt der Erfahrungszuschl
 
 3
 
+82
+
 § 242 Sachüberschrift Fassung vom 26. Juni 2012.
 § 243 Fassung vom 11. August 2015.
 § 244 Fassung vom 24. Oktober 2016.
 
-81
-
 1
 
 )
-
-82
 
 1
 2
@@ -4791,6 +4822,8 @@ Die AHV-Ersatzrente berechnet sich wie folgt: Jahresbruttolohn inkl. 13 Monatslo
 
 § 245 Fassung vom 24. Oktober 2016.
 
+83
+
 126.3
 Normative Bestimmungen,
 Besonderer Teil: I. Spitäler (NB BT Spitäler)
@@ -4820,10 +4853,10 @@ findet keine Anwendung für Oberärztinnen und -ärzte sowie Spitalfachärztinne
 1
 2
 
+84
+
 Titel B Fassung vom 19. Juni 2018.
 § 248bis eingefügt am 19. Juni 2018.
-
-83
 
 126.3
 C. Inhalt des Anstellungsverhältnisses
@@ -4861,7 +4894,7 @@ empfohlene Sollarbeitszeit gemäss § 249 Spitäler GAV um mehr als 100
 Stunden übersteigt. Der per Stichtag nicht ausbezahlte Teil des Gleitzeitsaldos verfällt während der Dauer der Anstellung nicht.
 1
 
-84
+85
 
 126.3
 Am Ende des Anstellungsverhältnisses ist ein negativer oder positiver
@@ -4909,7 +4942,7 @@ Klinikpool die vollen Kosten. Im Fachbereich Psychiatrie ist die subsidiäre
 Finanzierung durch allgemeine Mittel des Spitals möglich, wenn die Direktion dem zustimmt.
 4
 § 196 (Kostenübernahme) und § 197 (Rückzahlungsvereinbarung) GAV
-finden keine Anwendung, wenn es um die zur Erlangung und Weiterfüh85
+finden keine Anwendung, wenn es um die zur Erlangung und Weiterfüh86
 
 126.3
 rung der FMH-Fachtitel notwendige Supervision, Weiter- und Fortbildung
@@ -4954,14 +4987,14 @@ erbracht hat.6)
 2
 3
 
-86
-
 § 255 Fassung vom 11. August 2015.
 § 255 Absatz 2 Fassung vom 24. Oktober 2016.
 § 256 Fassung vom 11. August 2015.
 § 256bis eingefügt am 8. Juni 2010.
 S 257 aufgehoben am 15. Dezember 2020.
 § 258 Absatz 1 Fassung vom 8. Mai 2012.
+
+87
 
 126.3
 Befristet angestellten Assistenz- und Oberärztinnen und -ärzten wird der
@@ -4997,10 +5030,10 @@ nach dem Allgemeinen Teil der Normativen Bestimmungen.
 1
 2
 
+88
+
 § 258 Absatz 3 angefügt am 8. Mai 2012.
 § 258 Absatz 4 angefügt am 8. Mai 2012.
-
-87
 
 126.3
 c. Pensionskasse
@@ -5025,10 +5058,10 @@ Die durchschnittliche wöchentliche Arbeitszeit der Chefärztinnen und
 1
 2
 
-88
-
 Titel e Fassung vom 8. Juni 2010.
 § 263 Fassung vom 8. Juni 2010.
+
+89
 
 126.3
 Normative Bestimmungen
@@ -5040,8 +5073,10 @@ gegenüber dem Allgemeinen Teil für das Anstellungsverhältnis der Korpsangehö
 
 B. Auflösung des Arbeitsverhältnisses
 § 265. Polizeischule: Kündigung und Austritt
-Das Kommando kann das Anstellungsverhältnis eines Polizeianwärters bei
-Pflichtverletzung und bei ungenügenden Leistungen auf Ende eines Monats kündigen. Die Kündigungsfrist beträgt einen Monat.
+Während der Grundausbildung und im Praxisjahr kann das Kommando das
+Anstellungsverhältnis eines Polizeianwärters oder einer Polizeianwärterin
+bei Pflichtverletzung und bei ungenügenden Leistungen auf Ende eines
+Monats kündigen. Die Kündigungsfrist beträgt einen Monat.1)
 
 C. Inhalt des Arbeitsverhältnisses
 1. Pflichten
@@ -5055,18 +5090,26 @@ sowie bei Bestechungsversuchen.
 § 267. Wohnsitz (§ 16 Gesetz über die Kantonspolizei; KapoG; BGS 511.11)
 Aus dienstlichen Gründen kann das Kommando die Wohnsitznahme am
 Dienstort oder in der Nähe des Dienstortes vorschreiben. Einzelheiten regelt ein Dienstbefehl.
-§ 268. Telefon (§ 17 KapoG)
-Korpsangehörige sind verpflichtet, auf eigene Kosten einen privaten Telefonanschluss zu unterhalten (fix oder mobile).
-89
+
+)
+
+1
+
+90
+
+§ 265 Fassung vom 30. August 2022.
 
 126.3
+§ 268. Telefon (§ 17 KapoG)
+Korpsangehörige sind verpflichtet, auf eigene Kosten einen privaten Telefonanschluss zu unterhalten (fix oder mobile).
 § 269. Uniform / Legitimation (§ 18 KapoG)
-1
 Der Polizeidienst wird unter Vorbehalt der Spezialgesetzgebung grundsätzlich in Uniform ausgeübt. Das Kommando kann weitere Ausnahmen
 vorsehen.
 2
 Bei Amtshandlungen gilt die Uniform als Ausweis. Korpsangehörige in
 Zivil haben sich auf Verlangen auszuweisen.
+1
+
 § 270. Qualifikation
 1
 Die Korpsangehörigen werden vom Kommando periodisch qualifiziert.
@@ -5076,18 +5119,21 @@ Zur Ermittlung des Leistungszuschlages wird das im Dienstbefehl umschriebene Qua
 b. Aus- und Weiterbildung1)
 § 271. Beitrag an die Ausbildungskosten (§ 12 KapoG)
 1
-Der Regierungsrat kann die Bezahlung eines Teils der Ausbildungskosten
-fordern, wenn
-a) ein Polizeianwärter aus der Polizeischule austritt oder entlassen wird;
-b) ein Korpsangehöriger den Dienst bei der Kantonspolizei innerhalb von
-5 Jahren nach Abschluss der Polizeischule beendet.
+Das zuständige Departement kann die Rückzahlung eines Teils der Ausbildungskosten fordern, wenn2)
+a) der Polizeianwärter oder die Polizeianwärterin die Polizeiausbildung
+abbricht oder entlassen wird;
+b) der Polizist oder die Polizistin den Dienst bei der Kantonspolizei inne
+halb von vier Jahren nach Bestehen der eidgenössischen Berufsprüfung
+beendet;
+c) der Polizeiliche Sicherheitsassistent oder die Polizeiliche Sicherheitsassistentin den Dienst bei der Kantonspolizei innerhalb von vier Jahren
+nach Erhalt des Zertifikats beendet.
 2
-In den Anstellungsbedingungen legt der Regierungsrat den Höchstbetrag
-des rückzahlbaren Teils der Ausbildungskosten fest.
+In den Anstellungsbedingungen legt der Regierungsrat den Höchstbetrag des rückzahlbaren Teils der Ausbildungskosten fest.
 3
-Bei Austritt oder Entlassung aus der Polizeischule richtet sich die Rückzahlung nach der Dauer des Besuchs der Polizeischule.
+Bei Abbruch der Polizeiausbildung oder bei Entlassung richtet sich die
+Rückzahlung nach der Dauer der absolvierten Ausbildung.3)
 4
-Bei Beendigung des Dienstes vor Ablauf von 5 Jahren ist für jeden fehlenden Monat 1/60 zurückzuzahlen.
+Bei Beendigung des Dienstes vor Ablauf von vier Jahren ist für jeden fehlenden Monat 1/48 zurückzuzahlen.4)
 § 272. Weiterbildung der Korpsangehörigen
 Das Kommando fördert die Weiterbildung der Korpsangehörigen auf allen
 Stufen. Es kann Kurse und Vorträge veranstalten oder Korpsangehörige
@@ -5096,23 +5142,30 @@ Der Regierungsrat kann den Besuch solcher Veranstaltungen im Ausland
 bewilligen.
 
 )
-
+)
+)
+4
+)
 1
-
-90
+2
+3
 
 Titel Fassung vom 9. Mai 2011.
+§ 271 Absatz 1 Fassung vom 30. August 2022.
+§ 271 Absatz 3 Fassung vom 30. August 2022.
+§ 271 Absatz 4 Fassung vom 30. August 2022.
+
+91
 
 126.3
 2. Rechte
 a. Arbeitsgeräte und Material
 1. Arbeitsgeräte
-1.1. Allgemein
+1.1. …1)
 § 273. Ausrüstungsgegenstände
 Die von den Korpsangehörigen gefassten persönlichen Ausrüstungsgegenstände bleiben Eigentum des Kantons und dürfen grundsätzlich nur zu
 dienstlichen Zwecken verwendet werden. Das Kommando erlässt Weisungen.
 § 274. Uniformen
-1
 Der Kanton rüstet die Angehörigen des Polizeikorps beim Eintritt in das
 Korps unentgeltlich mit den zur Dienstausübung nötigen persönlichen
 Uniformstücken aus.
@@ -5130,28 +5183,47 @@ Der Kanton sorgt für den Ersatz oder die Reparatur der persönlichen
 Uniformstücke, welche im Dienst beschädigt werden (§ 289 GAV).
 6
 Die persönlichen Uniformstücke sind beim Austritt, ausgenommen bei
-der Pensionierung, in gutem Zustand zurückzugeben.
-1.2. Benützung eines Dienstfahrzeuges für private Zwecke
-§ 275. ...1)
-§ 276.2) Benützung der persönlich zugeteilten Dienstfahrzeuge durch die
+der Pensionierung, in gutem Zustand zurückzugeben. Uniformstücke die
+mit "Polizei" gekennzeichnet sind, müssen in jedem Fall zurückgegeben
+werden.2)
+1
+
+1.2. …3)
+§ 275. ...4)
+§ 276.5) Benützung der persönlich zugeteilten Dienstfahrzeuge durch die
 Polizei-Offiziere
 Für die Polizei-Offiziere gelten die Fahrten mit Dienstfahrzeugen zwischen
 Wohn- und Arbeitsort als Dienstfahrten.
-§§ 277. - 278. ...3)
 
 )
 )
 )
-
+4
+)
+5
+)
 1
 2
 3
 
+92
+
+Titel aufgehoben am 30. August 2022.
+§ 274 Absatz 6 Fassung vom 30. August 2022.
+Titel aufgehoben am 30. August 2022.
 § 275 aufgehoben am 12. März 2007.
 § 276 Fassung vom 12. März 2007.
+
+126.3
+§§ 277. - 278. ...1)
+
+)
+
+1
+
 §§ 277-278 aufgehoben am 12. März 2007.
 
-91
+93
 
 126.3
 § 279. Versicherungspflicht
@@ -5183,8 +5255,8 @@ melden, welche Korpsangehörigen im vergangenen Kalenderjahr mehr als
 
 bbis. Frei-Tage1)
 § 281bis.2) Frei-Tage
-1
-Die Angehörigen des Polizeikorps haben Anspruch auf jährlich 104 FreiTage.
+c) 1 Die Angehörigen des Polizeikorps haben Anspruch auf jährlich 104
+Frei-Tage.
 2
 Ausser den Ferien und ordentlichen Frei-Tagen haben die Korpsangehörigen zudem Anspruch auf 10 ausserordentliche Frei-Tage pro Kalenderjahr,
 als Ersatz für die gesetzlichen Feiertage.
@@ -5195,7 +5267,7 @@ als Ersatz für die gesetzlichen Feiertage.
 1
 2
 
-92
+94
 
 Titel bbis eingefügt am 8. Juni 2010.
 § 281bis eingefügt am 8. Juni 2010.
@@ -5222,11 +5294,20 @@ c. Löhne und Lohnnebenleistungen
 § 282. Lohn
 Der nach Anhang 1 zum Allgemeinen Teil (§ 239 GAV) festgesetzte Lohn
 wird für eine wöchentliche Arbeitszeit, die jener des übrigen Staatspersonals entspricht, ausgerichtet.
-§ 283. Einstiegslohn für Polizistinnen und Polizisten nach absolvierter
-Polizeianwärterschule
-Die Anfangsentlöhnung für Polizistinnen und Polizisten nach abgeschlossener Polizeianwärter-Ausbildung wird in der Besoldungsklasse 12 mindestens auf der Stufe E 4 festgesetzt. Erfahrungen aus früheren Tätigkeiten
-werden bei der Einstufung innerhalb der Besoldungsklasse 12 angemessen
-angerechnet.
+§ 283. Einstiegslohn während und nach Abschluss der zweijährigen
+Ausbildung1)
+1
+Während der schulischen Grundausbildung wird der Einstiegslohn in der
+Lohnklasse 11 auf der Erfahrungsstufe 00 festgesetzt.
+2
+Während des Praxisjahres wird der Einstiegslohn in der Lohnklasse 12
+mindestens auf der Erfahrungsstufe 2 festgesetzt. Erfahrungen aus früheren Tätigkeiten werden bei der Einstufung innerhalb der Lohnkasse 12
+angemessen angerechnet.
+3
+Der Einstiegslohn für Polizistinnen und Polizisten nach abgeschlossener
+zweijähriger Ausbildung wird in der Lohnklasse 12 mindestens auf der
+Erfahrungsstufe 4 festgesetzt. Erfahrungen aus früheren Tätigkeiten und
+das Praxisjahr werden bei der Einstufung innerhalb der Lohnklasse 12 angemessen angerechnet.
 2. Inkonveniente Dienste
 § 284. Zeitzuschlag für Wochenendarbeit
 Für die Arbeit zwischen 6.00 Uhr und 23.00 Uhr an Samstagen, Sonntagen
@@ -5236,6 +5317,15 @@ Stunde.
 Die Korpsangehörigen erhalten die Geldzulage nach § 144 GAV für die
 Arbeit zwischen 20.00 Uhr und 06.00 Uhr sowie an Samstagen, Sonntagen
 und Feiertagen von 06.00 bis 20.00 Uhr.
+)
+
+1
+
+§ 283 Fassung vom 30. August 2022.
+
+95
+
+126.3
 § 286. Zeitzuschlag für Spezialdienste
 1
 Als Spezialdienste gelten Einsätze, bei denen aus betrieblichen Gründen
@@ -5245,9 +5335,6 @@ in der Regel mindestens 6, höchstens 10 Stunden.
 2
 Der Zeitzuschlag beträgt 10% pro Stunde, zusätzlich zum Zeitzuschlag
 für Nacht-, Wochenend- und Feiertagsarbeit.
-93
-
-126.3
 3. Lohnnebenleistungen
 § 287. Nachtdienst
 Für einen Nachtdienst wird dem Korpsangehörigen eine Hauptmahlzeit
@@ -5279,28 +5366,35 @@ Wohnort als Arbeitszeit. Es kann kein zusätzlicher Wegbonus geltend gemacht wer
 1
 
 § 292. Anschaffung und Haltung von Diensthunden
-Die Halter von einsatzfähigen Diensthunden erhalten jährlich eine Entschädigung von 2500 Franken. Das Kommando setzt die Bezugsberechtigung fest.
+Die Halter von einsatzfähigen Diensthunden erhalten jährlich eine Entschädigung von 3'000 Franken. Das Kommando setzt die Bezugsberechtigung fest. Während der Ausbildungszeit des Junghundes und bis zur Er1
+
+96
+
+126.3
+langung seiner Einsatzfähigkeit als Diensthund erhalten die Halter jährlich
+eine Entschädigung von 1'800 Franken.1)
 2
 Nach Absolvierung und Bestehen der geforderten Hundeprüfung meldet
 der technische Leiter dem Kommando auf dem Dienstweg die Einsatzbereitschaft neu ausgebildeter Tiere. Nach erfolgter Meldung werden dem
 Hundeführer, auf Antrag und unter Berücksichtigung der marktüblichen
 Preise, 2/3 der Anschaffungskosten des Hundes (max. 1000 Franken) rückvergütet.
-1
-
-94
-
-126.3
-d. Beförderungsbestimmungen1)
+3
+Das Kommando kommt für die Kosten der tiermedizinischen Behandlung
+auf, die aufgrund einer im Einsatz oder in einem angeordneten Training
+erlittenen Verletzung nötig ist. Das Kommando kommt zu zwei Drittel für
+die Kosten der tiermedizinischen Behandlung auf, die als Folge eines ausserdienstlichen Ereignisses (Verletzung oder Krankheit) zur Wiederherstellung der Einsatzfähigkeit des Diensthundes nötig ist.2)
+d. Beförderungsbestimmungen3)
 § 292bis. Mannschaft
 1
 Für die Beförderungen sind folgende Voraussetzungen zu erfüllen:
-- Polizist
-Bestehen der Polizeischule.
+- Polizist4)
+Bestehen der eidgenössischen Berufsprüfung "Polizist 1" eidgenössischer
+Fachausweis
 - Gefreiter
 a) 4 Dienstjahre;
 b) gute Qualifikationen;
 c) Bestehen eines Weiterbildungskurses I;
-d) 3 bestandene Fitnesstests.2)
+d) 3 bestandene Fitnesstests.5)
 - Korporal
 a) 5 Dienstjahre als Gefreiter;
 b) gute Qualifikationen;
@@ -5309,17 +5403,41 @@ d) 4 bestandene Fitnesstests.
 - Wachtmeister
 a) 5 Dienstjahre als Korporal;
 b) gute Qualifikationen;
-c) Bestehen eines Weiterbildungskurses III;
+c) …6)
 d) 2 Dienstjahre in einer anderen Abteilung, einem anderen Bezirk oder
 einem anderen Polizeikorps. Diese Voraussetzung wird bei einem
 Sprachaufenthalt in einem fremdsprachigen Kanton bereits nach 1
 Jahr erfüllt;
 e) 4 bestandene Fitnesstests in 5 Jahren.
+)
+)
+)
+4
+)
+5
+)
+6
+)
+1
+2
+3
+
+§ 292 Absatz 1 Fassung vom 30. August 2022.
+§ 292 Absatz 3 eingefügt am 30. August 2022.
+Abschnitt d mit §§ 292bis-292quater eingefügt am 26. September 2006.
+§ 292bis Absatz 1 erstes Lemma Fassung vom 30. August 2022.
+§ 292bis Buchstabe d Fassung vom 12. August 2014.
+§ 292bis Absatz 1 viertes Lemma Buchstabe c aufgehoben am 30. August 2022.
+
+97
+
+126.3
 2
 Die fehlenden Beförderungsvoraussetzungen können wie folgt kompensiert werden:
 - Fitnesstests durch 1 zusätzliches Dienstjahr.
 - Diensteinsatz in einer anderen Abteilung, einem anderen Bezirk oder
 einem anderen Korps durch 3 zusätzliche Dienstjahre.
+
 § 292ter. Kader- oder Sachbearbeiterfunktion
 1
 Für eine Kommandierung in eine Kader- oder Sachbearbeiterfunktion
@@ -5330,19 +5448,7 @@ c) 5 Jahre Zugehörigkeit zu einer Sondergruppe (ausgenommen Korpsangehörige, d
 2
 Soweit es die Umstände erfordern, kann eine Kommandierung in Ausnahmefällen auch dann erfolgen, wenn eine oder mehrere Voraussetzungen erst nachträglich erfüllt werden. Die in diesen Fällen notwendigen
 Auflagen und Bedingungen werden in der Kommandierung festgelegt.
-
-)
-)
-
-1
-2
-
-Abschnitt d mit §§ 292bis-292quater eingefügt am 26. September 2006.
-§ 292bis Buchstabe d Fassung vom 12. August 2014.
-
-95
-
-126.3
+3
 Für die Beförderung zum Feldweibel mit Sachbearbeiterfunktion müssen
 ausserdem folgende Voraussetzungen erfüllt sein:
 a) 6 Dienstjahre als Wachtmeister mbA;
@@ -5366,8 +5472,6 @@ Mit der Übernahme der Kader- und Sachbearbeiterfunktion erfolgt die
 Einreihung nach § 239 GAV in die der Stelle zugewiesenen Lohnklasse. Die
 Gradierung erfolgt nach Ablauf der Probezeit von 6 Monaten. Bei einer
 Kommandierung in eine tiefere Funktionsstufe erfolgt eine sofortige Entlöhnungs- und Gradanpassung bezogen auf die neue Funktion.1)
-3
-
 § 292quater. Beförderungspraxis
 1
 Die Einreihung der kommandierten Korpsangehörigen richtet sich nach
@@ -5376,7 +5480,15 @@ der Vollzugsverordnung zur Verordnung des Kantonsrates über die Besoldungen des
 2
 Das Polizeikommando nimmt bei erfüllten Beförderungsbedingungen die
 Gradierung vor.
+)
 
+1
+
+98
+
+§ 292ter Absatz 8 Fassung vom 30. April 2019.
+
+126.3
 D. Verantwortlichkeit, Rechtsbeistand,
 administrative Untersuchung
 § 293. Rechtsbeistand
@@ -5384,13 +5496,7 @@ Der Kanton gewährt den Korpsangehörigen unentgeltlich Rechtsbeistand
 nach § 207 GAV sowie in den Fällen, in denen ihr Verhalten beanstandet
 wird.
 
-)
-
-1
-
-96
-
-§ 292ter Absatz 8 Fassung vom 30. April 2019.
+99
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5431,10 +5537,10 @@ pro Jahr Anspruch auf eine Kleiderentschädigung von 200 Franken.2)
 1
 2
 
+100
+
 § 297 aufgehoben am 5. Juni 2018.
 § 299 Absatz 2 Fassung vom 5. Juni 2018.
-
-97
 
 126.3
 § 299. Verpflegungsentschädigung
@@ -5468,13 +5574,13 @@ Die Entschädigung bei einem Einsatz aus Pikett richtet sich nach
 2
 3
 
-98
-
 § 300 Absatz 1 Fassung vom 5. Juni 2018.
 § 301 aufgehoben am 5. Juni 2018.
 § 302 aufgehoben am 5. Juni 2018.
 § 303 aufgehoben am 5. Juni 2018.
 § 304 aufgehoben am 5. Juni 2018.
+
+101
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5515,11 +5621,11 @@ Die viermonatige Kündigungsfrist gilt beidseitig.3)
 2
 3
 
+102
+
 § 307 Sachüberschrift Fassung vom 18. August 2015.
 § 307 Absatz 1 Fassung vom 18. August 2015.
 § 307 Absatz 3 angefügt am 18. August 2015.
-
-99
 
 126.3
 C. Inhalt des Anstellungsverhältnisses
@@ -5557,12 +5663,12 @@ Für die Altersentlastung gelten sinngemäss die Bestimmungen im Besonderen Teil
 2
 3
 
-100
-
 § 309 aufgehoben am 18. August 2015.
 § 310 Absatz 2 Fassung vom 18. August 2015.
 § 310 Absatz 3 Fassung vom 18. August 2015.
 § 310 Absatz 4 aufgehoben am 18. August 2015.
+
+103
 
 126.3
 2. Ferien
@@ -5615,11 +5721,11 @@ Gründe Ausnahmen gewähren.
 2
 3
 
+104
+
 § 311 Fassung vom 18. August 2015.
 § 312 aufgehoben am 18. August 2015.
 § 314 Absatz 1 Satz 1 Fassung vom 9. Mai 2011.
-
-101
 
 126.3
 b. Stellvertretung
@@ -5653,12 +5759,12 @@ V. …3)
 2
 3
 
-102
-
 § 317 Fassung vom 18. August 2015.
 § 318 aufgehoben am 18. August 2015.
 Teil V aufgehoben am 8. Mai 2012.
 §§ 319 – 323 aufgehoben am 8. Mai 2012.
+
+105
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5701,9 +5807,9 @@ Ausbildungsstand festgesetzt.
 
 1
 
-§ 327 Fassung vom 8. Mai 2012.
+106
 
-103
+§ 327 Fassung vom 8. Mai 2012.
 
 126.3
 C. Rechtspraktikanten
@@ -5726,10 +5832,10 @@ Pauschalentschädigung nach Buchstabe a.
 1
 2
 
-104
-
 § 328 Buchstabe a Fassung vom 4. Dezember 2018.
 § 328 Buchstabe d Fassung vom 15. Dezember 2020.
+
+107
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5778,10 +5884,10 @@ b) dem Obergerichtsweibel:
 1
 2
 
+108
+
 § 329bis eingefügt am 3. Dezember 2007.
 § 330 Absatz 1 Buchstabe e angefügt am 25. Januar 2016.
-
-105
 
 126.3
 § 332. Verpflegungsentschädigung für spezielle Funktionen
@@ -5810,10 +5916,10 @@ sowie an ihre Stellvertreter und Stellvertreterinnen (BGS 123.425).
 1
 2
 
-106
-
 § 332bis eingefügt am 3. Dezember 2007.
 § 335 Buchstabe a aufgehoben am 8. Juni 2010.
+
+109
 
 126.3
 Normative Bestimmungen, Besonderer Teil
@@ -5862,12 +5968,12 @@ zwei Jahre sichergestellt ist, wird im unbefristeten Vertrag der gesicherte
 2
 3
 
+110
+
 Titel VIII Fassung vom 26. Juni 2012.
 § 336 erster Satz Fassung vom 26. Juni 2012.
 § 337bis eingefügt am 20. Juni 2011.
 § 338 Fassung vom 12. August 2014.
-
-107
 
 126.3
 Pensenteil (Sockelpensum) und ein darüber hinausgehender Pensenrahmen von höchstens drei Lektionen (Maximalpensum) für den nicht gesicherten Pensenteil festgelegt.
@@ -5911,12 +6017,12 @@ c) zwei Monate vor Ende des Mutterschaftsurlaubes.
 )
 2
 
-108
-
 § 338bis eingefügt am 12. August 2014.
 § 338bis Absatz 1 aufgehoben am 28. April 2020.
 § 338bis Absatz 1bis eingefügt am 28. April 2020.
 § 339 Fassung vom 17. Februar 2015.
+
+111
 
 126.3
 E. Inhalt des Anstellungsverhältnisses
@@ -5964,12 +6070,12 @@ Absatz 2 Buchstabe b verpflichtet werden.3)
 2
 3
 
+112
+
 § 341 Fassung vom 9. Mai 2011.
 § 342 Fassung vom 9. Mai 2011.
 § 342 Absatz 2 Fassung vom 26. Juni 2012.
 § 342 Absatz 3 aufgehoben am 9. Mai 2011.
-
-109
 
 126.3
 § 342bis.1) Umgestaltung des Anstellungsverhältnisses
@@ -6018,10 +6124,10 @@ direkt vorgesetzten Schulbehörde und bei den einzelnen Lehrpersonen.
 1
 2
 
-110
-
 § 342bis eingefügt am 25. Juni 2018.
 § 344 Absatz 2 Fassung vom 15. Dezember 2020.
+
+113
 
 126.3
 § 348. Nicht vorhersehbare Unterrichtsausfälle
@@ -6075,14 +6181,14 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 2
 3
 
+114
+
 § 347 aufgehoben am 9. Mai 2011.
 § 348 Absatz 2 aufgehoben am 12. Januar 2016.
 Titel Fassung vom 9. Mai 2011.
 § 349 Fassung vom 9. Mai 2011.
 § 349 Absatz 1 Fassung vom 26. Juni 2012.
 § 350 Fassung vom 9. Mai 2011.
-
-111
 
 126.3
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen
@@ -6131,10 +6237,10 @@ Ein Teilpensum beträgt in der Regel mindestens 10 Lektionen.
 1
 2
 
-112
-
 § 352 Absatz 4 angefügt am 26. August 2013.
 § 353 aufgehoben am 26. Juni 2012.
+
+115
 
 126.3
 § 356.1) Unterrichtspensum der Lehrpersonen des zusätzlichen
@@ -6186,6 +6292,8 @@ Die Altersentlastung für Lehrpersonen ohne Schulleitungsfunktion beträgt 3 Lek
 2
 3
 
+116
+
 § 356 Fassung vom 20. Juni 2011.
 § 357 Fassung vom 26. Juni 2012.
 § 358 Absatz 1 Fassung vom 9. Mai 2011.
@@ -6193,8 +6301,6 @@ Die Altersentlastung für Lehrpersonen ohne Schulleitungsfunktion beträgt 3 Lek
 § 359 Fassung vom 4. Juni 2013.
 § 360 Fassung vom 4. Juni 2013.
 § 360 Absatz 1 Fassung vom 4. Dezember 2018.
-
-113
 
 126.3
 2
@@ -6241,12 +6347,12 @@ Lohnes. Arbeitgeber und Arbeitnehmende haben weiterhin die vollen Beiträge an d
 2
 3
 
-114
-
 § 360 Absatz 2 Einleitungssatz Fassung vom 4. Dezember 2018.
 § 362 Fassung vom 4. Juni 2013.
 § 364 Absatz 1 Fassung vom 26. Juni 2012.
 § 364 Absatz 2 Fassung vom 26. Juni 2012.
+
+117
 
 126.3
 b. Löhne, Lohnnebenleistungen und Treueprämie
@@ -6285,9 +6391,9 @@ zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werde
 
 1
 
-§ 371 Fassung vom 20. Juni 2011.
+118
 
-115
+§ 371 Fassung vom 20. Juni 2011.
 
 126.3
 Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
@@ -6331,10 +6437,10 @@ berücksichtigt.
 1
 2
 
-116
-
 § 374 aufgehoben am 26. Juni 2012.
 § 376 Fassung vom 20. Juni 2011.
+
+119
 
 126.3
 1bis
@@ -6375,9 +6481,9 @@ Die Entschädigung für Zusatzstunden, die vor dem 1. Februar 2005 geleistet wor
 
 1
 
-§ 378 Absatz 1bis eingefügt am 8. Mai 2012.
+120
 
-117
+§ 378 Absatz 1bis eingefügt am 8. Mai 2012.
 
 126.3
 § 383bis.1) Übergangsbestimmung zur Änderung vom 20. Juni 2011
@@ -6399,10 +6505,10 @@ pro Woche gewährt.
 1
 2
 
-118
-
 § 383bis eingefügt am 20. Juni 2011.
 § 383ter eingefügt am 26. Juni 2012.
+
+121
 
 126.3
 Anhang 1: Lohn
@@ -6452,12 +6558,12 @@ Berufsausbildung oder Maturität
 2
 3
 
+122
+
 § 384 Fassung vom 20. Juni 2011.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
 § 384 Absatz 1 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
-
-119
 
 126.3
 Lehrpersonen und Lehrbeauftragte für den sonder- bzw. heilpädagogischen Unterricht werden wie folgt eingereiht:1)
@@ -6516,14 +6622,14 @@ Ein-
 2
 3
 
-120
-
 § 384 Absatz 2 Fassung vom 21. Dezember 2021.
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.3.
+
+123
 
 126.3
 
@@ -6568,14 +6674,6 @@ Lehrbeauftragte2)
 
 4
 
-)
-)
-)
-
-1
-2
-3
-
 Kantonales Kindergärtnerinnendiplom
 
 17
@@ -6593,15 +6691,24 @@ oder Studierende
 Berufsausbildung oder Maturität
 
 12
-9
 
 …3)
+
+)
+)
+)
+
+1
+2
+3
+
+124
 
 EDK Rechtssammlung 4.2.2.3.
 § 384 Absatz 3 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
 § 384 Absatz 4 aufgehoben am 26. Juni 2012.
 
-121
+9
 
 126.3
 5
@@ -6664,12 +6771,12 @@ und die Teuerungszulage.
 2
 3
 
-122
-
 EDK Rechtssammlung 4.2.2.3.
 § 384 Absatz 5 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
 EDK Rechtssammlung 4.2.2.5.
 § 385 Fassung vom 20. Juni 2011.
+
+125
 
 126.3
 2
@@ -6694,13 +6801,13 @@ b. …3)
 2
 3
 
+126
+
 Titel aufgehoben am 20. Juni 2011.
 §§ 386 – 392 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 393 - 394 aufgehoben am 20. Juni 2011.
 § 395 aufgehoben am 3. Dezember 2007.
-
-123
 
 126.3
 Anhang 2: Lohnnebenleistungen
@@ -6744,10 +6851,10 @@ und Beratung angemessene Entschädigungen festsetzen.
 1
 2
 
-124
-
 § 399 Fassung vom 26. Juni 2012.
 § 400 aufgehoben am 3. Dezember 2007.
+
+127
 
 126.3
 Anhang 3: Weitere Regelungen
@@ -6769,12 +6876,12 @@ e) ...4)
 2
 3
 
+128
+
 § 401 Buchstabe a aufgehoben am 8. Juni 2010.
 § 401 Buchstabe c aufgehoben am 8. Juni 2010.
 § 401 Buchstabe d aufgehoben am 3. Dezember 2007.
 § 401 Buchstabe e aufgehoben am 9. Mai 2011.
-
-125
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6821,11 +6928,11 @@ Unterrichtstätigkeit an einer Mittelschule und dem Bestehen eines schulinternen
 1
 2
 
-126
-
 § 402 bis eingefügt am 17. Februar 2015.
 § 403 Fassung vom 20. Juni 2011.
 § 404 Fassung vom 20. Juni 2011.
+
+129
 
 126.3
 Soweit das Pensum oder ein Teil davon voraussichtlich nicht für mehr als
@@ -6870,11 +6977,11 @@ Volksschule angelegten Prozess fort und legt Grundlagen für weitere Entwicklung
 1
 2
 
+130
+
 § 404bis eingefügt am 20. Juni 2011.
 § 405 Fassung vom 17. Februar 2015.
 § 406 Fassung vom 9. Mai 2011.
-
-127
 
 126.3
 Die Lehrpersonen sind verantwortlich für das Fach und den Unterricht,
@@ -6919,9 +7026,9 @@ in der Schulentwicklung;
 
 1
 
-128
-
 § 406bis eingefügt am 9. Mai 2011.
+
+131
 
 126.3
 - Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbil-
@@ -6978,6 +7085,8 @@ Dauer vom Departement für Bildung und Kultur gewährt.
 3
 4
 
+132
+
 Die Aufhebung von § 406bis Absatz 2 Buchstabe b viertes Lemma vom 26. August 2013 (Inkrafttreten 1. August 2014) wurde mit RRB Nr. 2014/570 vom
 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch
 nicht in Kraft. Inkrafttreten gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018
@@ -6986,8 +7095,6 @@ am 1. August 2019.
 § 407 Absatz 3 angefügt am 9. Mai 2011.
 § 407 Absatz 4 angefügt am 9. Mai 2011.
 § 407bis eingefügt am 25. Juni 2018.
-
-129
 
 126.3
 Diese Regelung gilt nicht für den Mutterschafts- und Vaterschaftsurlaub.1)
@@ -7035,10 +7142,10 @@ Die jährliche Gesamtarbeitsleistung der Lehrpersonen entspricht grundsätzlich 
 1
 2
 
-130
-
 § 409 Absatz 2 Fassung vom 15. Dezember 2020.
 § 412bis eingefügt am 9. Mai 2011.
+
+133
 
 126.3
 zit festgesetzt. Die zeitliche Mehrbelastung wird in der unterrichtsfreien
@@ -7097,6 +7204,8 @@ angesetzt werden.
 
 5
 
+134
+
 Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
 Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
 § 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
@@ -7106,8 +7215,6 @@ Die Änderung von § 413 Absatz 4 eingefügt am 26. August 2013 (Inkrafttreten
 1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft. Inkrafttreten
 gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018 am 1. August 2019.
 § 313bis eingefügt am 9. Mai 2011.
-
-131
 
 126.3
 1b. Weiterbildung1)
@@ -7160,14 +7267,14 @@ Lehrpersonen, die eine Intensivweiterbildung absolvieren, sind verpflichtet, der
 2
 3
 
-132
-
 Titel eingefügt am 9. Mai 2011.
 § 414 Fassung vom 20. Juni 2011.
 § 414bis eingefügt am 9. Mai 2011.
 § 414ter eingefügt am 9. Mai 2011.
 § 414quater eingefügt am 9. Mai 2011.
 § 414quinquies eingefügt am 9. Mai 2011.
+
+135
 
 126.3
 2. Urlaub
@@ -7222,13 +7329,13 @@ b) für ein Pensum von 14–18.5 Lektionen: 2 Lektionen pro Woche;
 2
 3
 
+136
+
 § 415 Absatz 3 Fassung vom 15. Dezember 2020.
 § 417 Fassung vom 4. Juni 2013.
 § 418 Fassung vom 4. Juni 2013.
 § 418 Absatz 1 Fassung vom 4. Dezember 2018.
 § 418 Absatz 1bis eingefügt am 4. Dezember 2018.
-
-133
 
 126.3
 c) für ein Pensum von 9.5–13.5 Lektionen: 1 Lektion pro Woche.
@@ -7274,9 +7381,9 @@ Lohnes. Arbeitgeber und Arbeitnehmer haben weiterhin die vollen Beiträge an die
 
 1
 
-134
-
 § 420 Fassung vom 4. Juni 2013.
+
+137
 
 126.3
 b. Löhne und Lohnnebenleistungen
@@ -7317,9 +7424,9 @@ möglich ist, werden die Zusatzlektionen entschädigt.
 
 1
 
-§ 425 Fassung vom 20. Juni 2011.
+138
 
-135
+§ 425 Fassung vom 20. Juni 2011.
 
 126.3
 § 430.1) Entschädigung für Zusatzlektionen
@@ -7357,13 +7464,13 @@ in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 2
 3
 
-136
-
 § 430 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 432 – 437 aufgehoben am 20. Juni 2011.
 § 438 Fassung vom 20. Juni 2011.
 § 439bis eingefügt am 8. Mai 2012.
+
+139
 
 126.3
 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
@@ -7390,10 +7497,10 @@ dem neuen Lohn entspricht.
 1
 2
 
+140
+
 § 440bis eingefügt am 20. Juni 2011.
 § 440ter eingefügt am 17. Februar 2015.
-
-137
 
 126.3
 Anhang 1: Lohn
@@ -7446,8 +7553,6 @@ Anhang 2: …6)
 2
 3
 
-138
-
 § 441 aufgehoben am 20. Juni 2011.
 § 442 Fassung vom 17. Februar 2015.
 § 443 Fassung vom 20. Juni 2011.
@@ -7456,6 +7561,8 @@ Anhang 2: …6)
 Anhang 2 aufgehoben am 20. Juni 2011.
 §§ 445 und 446 aufgehoben am 20. Juni 2011.
 § 447 aufgehoben am 9. Mai 2011.
+
+141
 
 126.3
 Anhang 3: Einzelregelungen
@@ -7485,10 +7592,10 @@ Anhang 4: …1)
 1
 2
 
+142
+
 Anhang 4 aufgehoben am 9. Mai 2011.
 § 451 aufgehoben am 9. Mai 2011.
-
-139
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7535,11 +7642,11 @@ wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen
 2
 3
 
-140
-
 § 452 Fassung vom 9. Mai 2011.
 § 453 Fassung vom 20. Juni 2011.
 § 454 Fassung vom 20. Juni 2011.
+
+143
 
 126.3
 § 454bis.1) Befristete Anstellung
@@ -7592,12 +7699,12 @@ sich durch eine hohe Professionalität aus.4)
 1
 2
 
+144
+
 § 454bis eingefügt am 20. Juni 2011.
 § 455 Fassung vom 17. Februar 2015.
 § 456 Sachüberschrift Fassung vom 9. Mai 2011.
 § 456 Absatz 3 Fassung vom 9. Mai 2011.
-
-141
 
 126.3
 Die gewissenhafte Erfüllung der Pflichten allein vermag den Lehrerfolg
@@ -7643,13 +7750,13 @@ e) Übernahme von besonderen Aufgaben in Absprache mit der Schulleitung wie Schu
 2
 3
 
-142
-
 § 456 Absatz 5 Fassung vom 9. Mai 2011.
 § 456 Absatz 6 Fassung vom 9. Mai 2011.
 § 456 Absatz 7 Fassung vom 9. Mai 2011.
 § 456 Absatz 8 aufgehoben am 9. Mai 2011.
 § 456bis eingefügt am 9. Mai 2011.
+
+145
 
 126.3
 § 457. Pflichten bei Teilzeitbeschäftigung
@@ -7699,12 +7806,12 @@ verursachen, vorbehältlich anderslautender eidgenössischer oder kantona)
 2
 3
 
+146
+
 § 457 Absatz 1 Fassung vom 9. Mai 2011.
 § 457 Absatz 2 aufgehoben am 9. Mai 2011.
 § 457bis eingefügt am 25. Juni 2018.
 § 459 Absatz 2 Fassung vom 15. Dezember 2020.
-
-143
 
 126.3
 ler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Der Direktor
@@ -7751,9 +7858,9 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 
 1
 
-144
-
 § 463bis eingefügt am 9. Mai 2011.
+
+147
 
 126.3
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen,
@@ -7805,6 +7912,8 @@ Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, d
 
 7
 
+148
+
 § 464 Fassung vom 22. April 2008.
 § 464 Absatz 1 Fassung vom 20. Juni 2011.
 § 464 Absatz 2 Fassung vom 20. Juni 2011.
@@ -7814,8 +7923,6 @@ Die Änderung von § 464 Absatz 5 eingefügt am 26. August 2013 (Inkrafttreten
 1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft. Inkrafttreten
 gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018 am 1. August 2019.
 § 465 Sachüberschrift Fassung vom 20. Juni 2011.
-
-145
 
 126.3
 2. Urlaub
@@ -7862,9 +7969,9 @@ Schuldienstes im Kanton Solothurn zu beziehen.
 
 1
 
-146
-
 § 466 Absatz 3 Fassung vom 15. Dezember 2020.
+
+149
 
 126.3
 6
@@ -7895,13 +8002,14 @@ Kultur festgelegt.
 3
 Dem Bericht sind Ausweise über besuchte Kurse usw. beizulegen.
 § 473. Rückerstattung der Stellvertretungskosten
-1
 Sofern die Lehrperson nach ihrem Urlaub nicht weitere drei Jahre im
 Dienst einer solothurnischen Berufsschule verbleibt, hat sie die durch ihre
 Abwesenheit entstandenen Stellvertretungskosten anteilmässig zurückzuerstatten.
 2
 Liegen besondere Gründe vor, so kann das Departement für Bildung und
 Kultur eine abweichende Regelung treffen.
+1
+
 3. Altersentlastung
 § 474.1) Anspruch
 Lehrpersonen ab dem 58. Altersjahr haben Anspruch auf Altersentlastung, wenn ihr Gesamtpensum umgerechnet mindestens 80 und höchstens
@@ -7919,9 +8027,9 @@ Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
 
 1
 
-§ 474 Fassung vom 4. Juni 2013.
+150
 
-147
+§ 474 Fassung vom 4. Juni 2013.
 
 126.3
 5
@@ -7974,12 +8082,12 @@ Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektione
 2
 3
 
-148
-
 § 475 Fassung vom 4. Juni 2013.
 § 475 Absatz 1 Fassung vom 4. Dezember 2018.
 § 475 Absatz 1bis eingefügt am 4. Dezember 2018.
 § 477 Fassung vom 4. Juni 2013.
+
+151
 
 126.3
 2
@@ -8017,9 +8125,9 @@ Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 
 1
 
-§ 482 Fassung vom 20. Juni 2011.
+152
 
-149
+§ 482 Fassung vom 20. Juni 2011.
 
 126.3
 2. Zusatzlektionen
@@ -8059,13 +8167,13 @@ Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen s
 2
 3
 
-150
-
 § 487 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
 Titel 4. eingefügt am 8. Mai 2012.
 § 494bis eingefügt am 8. Mai 2012.
+
+153
 
 126.3
 E. Schlussbestimmungen
@@ -8088,9 +8196,9 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 1
 
-§ 496bis eingefügt am 20. Juni 2011.
+154
 
-151
+§ 496bis eingefügt am 20. Juni 2011.
 
 126.3
 Anhang 1: Lohn
@@ -8138,12 +8246,12 @@ die Einreihung nach Absatz 1. Eine Höhereinreihung als in die maximale
 2
 3
 
-152
-
 § 497 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 § 498 Fassung vom 20. Juni 2011.
 § 499 Fassung vom 20. Juni 2011.
+
+155
 
 126.3
 Lohnklasse für Lehrpersonen der entsprechenden Berufsschulstufe ist nicht
@@ -8171,12 +8279,12 @@ c. …3)
 2
 3
 
+156
+
 Titel aufgehoben am 20. Juni 2011.
 § 500 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 501 und 502 aufgehoben am 20. Juni 2011.
-
-153
 
 126.3
 Anhang 2: Einzelregelungen
@@ -8218,12 +8326,12 @@ Mentorate errichten.
 2
 3
 
-154
-
 § 503 aufgehoben am 20. Juni 2011.
 Titel Fassung vom 22. April 2014.
 § 505 Fassung vom 22. April 2014.
 Sachüberschrift Fassung vom 22. April 2014.
+
+157
 
 126.3
 Wo die besonderen Umstände es erfordern, kann auch einer bereits im
@@ -8261,7 +8369,7 @@ oder die betreffende Mentorin während der Dauer der Stundenentlastung
 für andere Betreuungsaufgaben einsetzen.
 1
 
-155
+158
 
 126.3
 § 514. Entschädigung
@@ -8297,12 +8405,12 @@ Anhang 3: …3)
 2
 3
 
-156
-
 Titel c aufgehoben am 22. April 2008.
 §§ 516-518 aufgehoben am 22. April 2008.
 Anhang 3 aufgehoben am 9. Mai 2011.
 § 519 aufgehoben am 9. Mai 2011.
+
+159
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -8318,19 +8426,17 @@ A. ...2)
 2
 3
 
+160
+
 Titel XI aufgehoben am 8. Juni 2010.
 Titel A aufgehoben am 8. Juni 2010.
 §§ 520 - 521 aufgehoben am 8. Juni 2010.
-
-157
 
 126.3
 Inkrafttreten GAV am 1. Januar 2005 (§ 21).1)
 )
 
 1
-
-158
 
 Inkrafttreten der Änderungen vom:
 - 6. Dezember 2005 am 1. Juli 2005;
@@ -8388,4 +8494,11 @@ Bst. d);
 - 5. Juli 2021 am 1. August 2021;
 - 21. Dezember 2021 am 1. Februar 2022;
 - 31. Mai 2022 am 1. August 2022;
-- 7. Juni 2022 am 1. August 2022.
+- 7. Juni 2022 am 1. August 2022;
+
+161
+
+126.3
+- 30. August 2022 am 1. September 2022.
+
+162
