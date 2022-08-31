@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219851/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'école obligatoire (OEO)
-du 10.01.2013 (état au 01.08.2022)
+du 10.01.2013 (état au 01.09.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 7a, alinéa 2d, 12, alinéas 1 et 2, 12a, alinéa 2, 25, alinéa 3, 26,
@@ -44,25 +44,23 @@ c–n *
 Art. 2
 1
 Les parents inscrivent leur enfant à l’école enfantine dans le délai publié officiellement par l’autorité compétente.
-1)
-
 RSB 432.210
 RSB 439.38
 3)
 RSB 620.0
 * Tableaux des modifications à la fin du document
 13-9
+1)
 2)
 
 432.211.1
 
 2
 
-2
-
 S’ils souhaitent que leur enfant entre à l’école enfantine un an plus tard, les
 parents communiquent ce choix à l’autorité compétente lors de l’inscription. La
 direction d’école leur propose un entretien préalable.
+2
 
 3 Programme réduit de la première année d’école enfantine
 Art. 3
@@ -72,11 +70,11 @@ lors de la première année d’école enfantine.
 2
 
 Le programme peut être réduit au maximum d’un tiers du temps d’enseignement dispensé.
-3
-
 Les parents souhaitant que leur enfant suive un programme réduit lors de la
 première année d’école enfantine le communiquent à l’autorité compétente lors
 de l’inscription.
+3
+
 4
 
 La direction d’école statue sur l’organisation et la mise en oeuvre du programme réduit de la première année d’école enfantine.
@@ -110,12 +108,11 @@ statue sur l’admission définitive de l’élève.
 
 432.211.1
 
-2
-
 Les élèves qui viennent d’une école privée et qui souhaitent être admis dans
 une classe secondaire doivent satisfaire aux exigences de la procédure d’admission spéciale adaptée à leur situation. Au terme d’une période probatoire
 d’au moins un semestre, la direction d’école statue sur l’admission définitive de
 l’élève.
+2
 
 5…*
 Art. 7 *
@@ -149,11 +146,11 @@ d’utilisation.
 Les installations sportives et les agrès dont elles sont pourvues doivent être
 mis à la disposition des écoles à journée continue et des écoles du degré secondaire II. En règle générale, ils doivent pouvoir être utilisés également par le
 public en dehors des heures de classe.
-3
-
 La commune statue sur l’utilisation des installations scolaires à des fins non
 scolaires. Elle précise les conditions liées à l’utilisation de ces installations
 dans l’intérêt de l’école.
+3
+
 4
 
 En règle générale, les locaux et installations scolaires subventionnés sont mis
@@ -193,29 +190,29 @@ Droit à l’octroi de subventions
 1
 Le canton peut verser aux communes des subventions pour financer les frais
 de transport d’élèves si les communes peuvent prouver que les trajets scolaires sont excessifs pour plus de 10 pour cent des élèves.
-2
-
 Est réputé trajet scolaire le trajet à parcourir entre le lieu de résidence de
 l’élève et son lieu de scolarisation habituel.
+2
+
 3
 
 Est réputé lieu de scolarisation habituel le lieu scolaire situé à l’intérieur ou en
 dehors de la commune qui se rapproche le plus du lieu de résidence de l’élève.
-4
-
 N’est pas réputé trajet scolaire le trajet devant être effectué par l’élève entre
 deux lieux scolaires pendant les heures d’enseignement.
+4
+
 5
 
 Si seule une partie du trajet scolaire d’un élève ou d’une élève pendant une
 semaine d’école est excessive, seule la part du trajet excessive est prise en
 compte dans le pourcentage défini à l’alinéa 1.
-6
-
 L’évaluation des conditions topographiques et de la structure de l’habitat
 d’une commune s’effectue par application analogique des articles 12 et 13 de
 l’ordonnance du 22 août 2001 sur la péréquation financière et la compensation
 des charges (OPFC)1).
+6
+
 1)
 
 RSB 631.111
@@ -260,11 +257,10 @@ Les communes déposent leur demande de subvention pour l’année scolaire
 écoulée, au plus tard le 30 septembre, auprès de l’Office de l’école obligatoire
 et du conseil. Les demandes déposées en retard ne peuvent pas être prises en
 considération. *
-2
-
 En règle générale, les subventions allouées au financement des frais de
 transport d’élèves sont versées avant la fin de l’année civile durant laquelle
 l’année scolaire prend fin.
+2
 
 8.2 Travail social en milieu scolaire *
 Art. 15a * Définition et tâches
@@ -276,9 +272,9 @@ corps enseignant et aux directions d’école.
 
 6
 
+Les travailleurs et travailleuses sociaux en milieu scolaire assument en particulier les tâches suivantes:
 2
 
-Les travailleurs et travailleuses sociaux en milieu scolaire assument en particulier les tâches suivantes:
 a
 b
 c
@@ -336,12 +332,12 @@ Une subvention de 16.05 francs est octroyée pour chaque élève ayant directeme
 Si la subvention calculée conformément à l’alinéa 1 dépasse dix pour cent
 des coûts de traitement effectifs, la commune n’a droit qu’à une subvention
 correspondant à dix pour cent des coûts de traitement effectifs. *
-3
-
 La Direction de l’instruction publique et de la culture peut adapter le montant
 de la subvention visée à l’alinéa 1 proportionnellement à l’augmentation des
 traitements fixée par le Conseil-exécutif pour le personnel de l’administration
 cantonale. *
+3
+
 Art. 20
 Demande, versement des subventions
 1
@@ -354,10 +350,9 @@ considération. *
 En règle générale, les subventions allouées au financement du travail social
 en milieu scolaire sont versées avant la fin de l’année civile durant laquelle
 l’année scolaire prend fin.
-3
-
 La Direction de l’instruction publique et de la culture est seule compétente
 pour autoriser les dépenses relatives aux subventions. *
+3
 
 8.3 Prise en charge durant les vacances scolaires *
 Art. 20a * Droit aux subventions
@@ -373,20 +368,19 @@ Les communes garantissent la qualité de prise en charge.
 
 Les structures assurant la prise en charge des enfants sont dirigées par une
 personne ayant achevé une formation pédagogique ou sociopédagogique.
-3
-
 La prise en charge des enfants est assurée par des personnes disposant des
 aptitudes et de l’expérience nécessaires dans la prise en charge d’enfants.
+3
 
 432.211.1
 
 8
 
-4
-
 Le nombre d’enfants par personne assurant la prise en charge est déterminé
 de sorte à pouvoir garantir une prise en charge adaptée. Ce faisant, les points
 suivants doivent en particulier être pris en compte:
+4
+
 a
 b
 c
@@ -444,11 +438,10 @@ l’école obligatoire et du conseil. *
 
 432.211.1
 
-2
-
 En règle générale, les subventions allouées au financement de la prise en
 charge des enfants durant les vacances scolaires sont versées avant la fin de
 l’année civile durant laquelle la période de subventionnement a pris fin.
+2
 
 9 Ecole cantonale de langue française
 Art. 21
@@ -521,13 +514,19 @@ Commission scolaire
 1
 La commission scolaire se compose de sept membres, deux d’entre eux étant
 nommés par la Confédération. Les autres membres sont nommés par la Direction de l’instruction publique et de la culture. *
-2
-
 La commission scolaire se constitue elle-même. Elle désigne le président ou
 la présidente ainsi que le vice-président ou la viceprésidente.
+2
+
 3
 
 La direction d’école participe aux séances de la commission scolaire. Elle dispose d’une voix consultative et d’un droit de proposition.
+Art. 24a * Indemnisation des membres de la commission scolaire
+1
+La présidente ou le président et les membres de la commission scolaire perçoivent des indemnités journalières et un dédommagement de leurs frais
+conformément à l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des membres des commissions cantonales 1).
+La présidente ou le président se voit en outre verser une indemnité supplémentaire de 900 francs par an.
+2
 
 10 Pilotage, compétences et information
 10.1 Pilotage
@@ -549,6 +548,13 @@ Art. 26
 Formation et formation continue des autorités communales *
 1
 L’Office de l’école obligatoire et du conseil veille à la formation et à la forma tion continue des autorités communales, en particulier des commissions scolaires. *
+1)
+
+RSB 152.256
+
+11
+
+432.211.1
 
 10.2 Direction de l’instruction publique et de la culture *
 Art. 27
@@ -556,16 +562,11 @@ Ordonnances de Direction
 1
 La Direction de l’instruction publique et de la culture règle par voie d’ordonnance de Direction: *
 a
-b
 
 les plans d’études pour les établissements germanophones de la scolarité
 obligatoire (art. 12, al. 1 et 2 LEO),
+b
 les parties complémentaires des plans d’études nécessaires pour les établissements francophones de la scolarité obligatoire (art. 12a, al. 2 LEO),
-
-11
-
-432.211.1
-
 b1 * les dérogations aux dispositions de la loi sur l’école obligatoire pour les
 enfants en âge scolaire qui relèvent du domaine de l’asile et des réfugiés
 et qui sont scolarisés dans des classes supplémentaires ou qui bénéficient d’autres mesures d’ordre scolaire (art. 17a, al. 4 LEO),
@@ -596,17 +597,24 @@ Compétences décisionnelles, service compétent
 1
 L’Office de l’école obligatoire et du conseil est le service compétent de la Direction de l’instruction publique et de la culture pour *
 a
+b
+c*
+d
 
 affecter les élèves à l’enseignement secondaire ou mettre en place un tel
 enseignement (art. 7, al. 3 LEO);
-b
 statuer sur une réglementation différente de l’enseignement religieux et
 sur la mise à disposition de locaux pour cet enseignement (art. 16, al. 2 et
 3 LEO);
-c* …
-d
+…
 approuver le cycle élémentaire et la Basisstufe (art. 46a, al. 2 LEO);
+
+432.211.1
+
+12
+
 e
+
 approuver les décisions visées à l’article 47, alinéa 1 LEO (art. 47, al. 3
 LEO);
 f
@@ -617,13 +625,7 @@ des communes qui ont droit à des subventions (art. 49a, al. 3 LEO);
 g1 * statuer sur les demandes de subvention des communes concernant la
 prise en charge des enfants durant les vacances scolaires (art. 49a2, al. 3
 LEO);
-
-432.211.1
-
-12
-
 h
-
 constater et analyser le nombre de places de formation nécessaires (art.
 49i, al. 1 LEO);
 i
@@ -652,20 +654,21 @@ les compétences définies à l’alinéa 1 pour la partie francophone du canton
 
 Les inspections scolaires régionales sont les services compétents de la Direction de l’instruction publique et de la culture pour *
 a
+b
 
 mettre en place et supprimer des cours d’approfondissement (art. 47, al. 6
 LEO);
-b
 autoriser l’instruction privée (art. 71 LEO).
-4
-La Section des écoles moyennes de l’Office des écoles moyennes et de la
-formation professionnelle est l’autorité compétente pour délivrer les autorisations aux élèves bernois qui souhaitent fréquenter une filière de formation publique, située en dehors du canton, correspondant à l’enseignement gymnasial
-de 9e année ou une filière de formation publique ou privée, située en dehors ou
-dans le canton, destinée aux élèves surdoués. *
 
 13
 
 432.211.1
+
+La Section des écoles moyennes de l’Office des écoles moyennes et de la
+formation professionnelle est l’autorité compétente pour délivrer les autorisations aux élèves bernois qui souhaitent fréquenter une filière de formation publique, située en dehors du canton, correspondant à l’enseignement gymnasial
+de 9e année ou une filière de formation publique ou privée, située en dehors ou
+dans le canton, destinée aux élèves surdoués. *
+4
 
 11 Fréquentation intercantonale d’établissements de la scolarité
 obligatoire
@@ -696,10 +699,15 @@ Art. 31a * Compétence et conditions
 1
 L’Office de l’école obligatoire et du conseil délivre les garanties de prise en
 charge des frais prévues à l’article 7a, alinéa 1 LEO et les autorisations prévues à l’article 7a, alinéa 2 LEO dans la limite des places disponibles.
-2
+
+432.211.1
+
+14
 
 Une garantie de prise en charge des frais ou une autorisation est délivrée aux
 élèves lorsque
+2
+
 a
 b
 
@@ -707,10 +715,6 @@ la filière de formation visée permet de mieux concilier formation scolaire et
 encouragement du talent que la filière de formation proposée à l’école publique ordinaire;
 l’élève dispose d’une attestation délivrée par un organe qualifié et fait
 montre d’une motivation élevée.
-
-432.211.1
-
-14
 
 Art. 31b * Meilleure conciliation
 1
@@ -722,9 +726,9 @@ Pour déterminer si la formation spécifique ou le programme d’encouragement
 particulier permet de considérablement mieux concilier formation scolaire et
 encouragement du talent que la formation proposée à l’école publique ordinaire, les répercussions sur les conditions de vie de l’élève font l’objet d’un
 examen.
+Les répercussions sur les conditions de vie de l’élève sont en particulier évaluées sur la base d’une comparaison des deux filières de formation en matière
 3
 
-Les répercussions sur les conditions de vie de l’élève sont en particulier évaluées sur la base d’une comparaison des deux filières de formation en matière
 a
 b
 c
@@ -752,18 +756,17 @@ Art. 31d * Dépôt des demandes
 1
 Les demandes d’admission aux formations et programmes destinés à l’encouragement des talents doivent être soumises à l’Office de l’école obligatoire
 et du conseil au plus tard le 15 février.
-2
-
 Les documents qui ne sont pas encore disponibles à ce moment-là peuvent
 être remis ultérieurement.
-3
-
-Dans des cas justifiés, en particulier si l’élève arrive de l’étranger ou d’un
-autre canton, la demande peut être soumise ultérieurement.
+2
 
 15
 
 432.211.1
+
+Dans des cas justifiés, en particulier si l’élève arrive de l’étranger ou d’un
+autre canton, la demande peut être soumise ultérieurement.
+3
 
 12.2 Attestation délivrée par un organe qualifié *
 12.2.1 Reconnaissance de l’attestation délivrée par un organe qualifié *
@@ -895,10 +898,10 @@ membres sont présents.
 
 La commission spécialisée prend les décisions à la majorité des votants. Le
 président ou la présidente vote et, en cas d’égalité des voix, tranche.
-3
-
 La commission spécialisée peut arrêter des décisions par voie de circulation
 si tous ses membres approuvent cette procédure.
+3
+
 Art. 31o * Secrétariat
 1
 L’Office de l’école obligatoire et du conseil assure le secrétariat de la commission spécialisée.
@@ -910,10 +913,9 @@ droit de proposition.
 Art. 31p * Constitution
 1
 La commission spécialisée se constitue elle-même dans le cadre des prescriptions énoncées dans la présente ordonnance.
-2
-
 Elle peut édicter pour son organisation un règlement qui doit être approuvé
 par la Direction de l’instruction publique et de la culture.
+2
 
 432.211.1
 
@@ -988,18 +990,18 @@ Art. 35a * Nombre minimal d’élèves
 1
 Une autorisation de gérer une école privée est requise lorsqu’au moins dix
 élèves reçoivent un enseignement dans le cadre d’une structure scolaire.
-2
-
 Une autorisation de gérer une école privée peut être délivrée lorsqu’entre cinq
 et neuf élèves reçoivent un enseignement dans le cadre d’une structure scolaire.
+2
+
 3
 
 Aucune autorisation de gérer une école privée n’est délivrée lorsque moins de
 cinq élèves reçoivent un enseignement dans le cadre d’une structure scolaire.
-4
-
 Si le nombre d’élèves d’une école privée autorisée passe en dessous de cinq,
 l’autorisation de gérer l’école privée est retirée.
+4
+
 Art. 35b * Procédure de demande
 1
 Dans sa demande d’autorisation, l’école privée doit montrer comment elle a
@@ -1042,10 +1044,10 @@ coûts des interventions hautement spécialisées de psychomotricité, des inter
 2
 
 Les interventions hautement spécialisées de psychomotricité sont des thérapies de haute intensité qui sont fournies par des spécialistes hautement qualifiés.
-3
-
 Les interventions hautement spécialisées de logopédie sont des thérapies reposant sur un diagnostic. Elles sont fournies par des spécialistes hautement
 qualifiés en présence du diagnostic correspondant.
+3
+
 4
 
 La Direction de l’instruction publique et de la culture fixe par voie d’ordonnance les diagnostics motivant le droit aux subventions, l’intensité requise et le
@@ -1055,10 +1057,9 @@ Art. 37c * Octroi des subventions
 Les subventions sont octroyées lorsque les besoins en matière d’interventions hautement spécialisées de psychomotricité, d’interventions hautement
 spécialisées de logopédie ou de soutien pédagogique spécialisé sont attestés
 et sont d’une étendue comparable à une mesure de pédagogie spécialisée renforcée.
-2
-
 De plus, elles ne sont octroyées que dans la mesure où l’élève concerné ou
 des tiers ne doivent pas prendre en charge les coûts.
+2
 
 21
 
@@ -1648,6 +1649,7 @@ Décision
 10.11.2021
 10.11.2021
 09.06.2022
+29.06.2022
 
 432.211.1
 Entrée en vigueur
@@ -1673,6 +1675,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.08.2022
+01.09.2022
 
 Elément
 
@@ -1702,6 +1705,7 @@ Art. 37e
 Titre T1
 Art. T1-1
 Art. 19 al. 1
+Art. 24a
 
 introduit
 introduit
@@ -1725,6 +1729,7 @@ introduit
 introduit
 introduit
 modifié
+introduit
 
 21-112
 21-112
@@ -1748,6 +1753,7 @@ modifié
 21-112
 21-112
 22-050
+22-067
 
 432.211.1
 
@@ -1986,6 +1992,7 @@ Art. 20f al. 1
 Art. 20g
 Art. 20g al. 1
 Art. 24 al. 1
+Art. 24a
 Art. 25 al. 1
 Art. 26
 Art. 26 al. 1
@@ -2024,13 +2031,13 @@ Titre 12.2.2
 Art. 31g
 Titre 12.2.3
 Art. 31h
-Art. 31i
 
 18.12.2019
 10.11.2021
 18.12.2019
 10.11.2021
 10.11.2021
+29.06.2022
 10.11.2021
 10.11.2021
 10.11.2021
@@ -2044,7 +2051,6 @@ Art. 31i
 10.11.2021
 10.11.2021
 18.12.2019
-10.11.2021
 10.11.2021
 10.11.2021
 10.11.2021
@@ -2077,6 +2083,7 @@ Entrée en vigueur
 01.09.2020
 01.01.2022
 01.01.2022
+01.09.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2090,7 +2097,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.09.2020
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2126,6 +2132,7 @@ modifié
 introduit
 modifié
 modifié
+introduit
 modifié
 titre modifié
 modifié
@@ -2164,13 +2171,13 @@ introduit
 introduit
 introduit
 introduit
-introduit
 
 20-004
 21-112
 20-004
 21-112
 21-112
+22-067
 21-112
 21-112
 21-112
@@ -2184,7 +2191,6 @@ introduit
 21-112
 21-112
 20-004
-21-112
 21-112
 21-112
 21-112
@@ -2219,6 +2225,7 @@ Elément
 
 Décision
 
+Art. 31i
 Art. 31k
 Art. 31l
 Art. 31m
@@ -2264,8 +2271,10 @@ Art. T1-1
 10.11.2021
 10.11.2021
 10.11.2021
+10.11.2021
 
 Entrée en vigueur
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2301,6 +2310,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 abrogé
 abrogé
 introduit
@@ -2316,6 +2326,7 @@ introduit
 introduit
 introduit
 
+21-112
 21-112
 21-112
 21-112
