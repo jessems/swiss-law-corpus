@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "935.300"
 title: "Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "fr"
-version: "2005-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/2237/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/3042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19137"
 format: "lexwork"
 ---
 
 935.300
 
-Ordonnance<br>concernant la loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées
+Ordonnance<br>concernant la loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées \*
 
-du 03.11.2004 (état 01.01.2005)
+(OHR)
+
+du 03.11.2004 (état 01.09.2022)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -36,13 +38,17 @@ ordonne:
 - a) offre à titre commercial: toute offre permanente ou occasionnelle de prestations de service ayant pour conséquence l'obtention d'un revenu, sans égard à la forme juridique d'exploitation choisie. La dégustation exclusivement gratuite n'est pas une offre à titre commercial;
 - b) offre occasionnelle de mets et de boissons: toute offre limitée dans le temps, notamment à l'occasion d'une manifestation sportive, culturelle ou sociale sans caractère répétitif. L'offre régulière, hebdomadaire, mensuelle ou saisonnière n'est pas considérée comme occasionnelle;
 - c) hébergement: tout logement d'hôtes liés par un contrat d'hébergement contre rémunération et fourniture de prestations hôtelières, indépendamment du genre et du lieu d'hébergement;
-- d) prestation hôtelière: l'offre, au minimum, d'un service régulier de la chambre ou le service du petitdéjeuner;
+- d) \* prestation hôtelière: l'offre directe ou par le biais d’un tiers, au minimum, d'un service régulier de la chambre ou le service du petit-déjeuner;
 - e) hébergement de faible importance: une capacité d'hébergement pour six hôtes au maximum;
-- f) emplacements de camping: toute offre d'emplacements à destination notamment de tentes, caravanes et mobilhomes. Les emplacements de camping résidentiels ne sont pas considérés comme tels.
+- f) \* emplacements de camping: toute offre d'emplacements à destination notamment de tentes, caravanes et mobilhomes. Les places de stationnement mises à disposition par les communes ainsi que les emplacements de camping résidentiels ne sont pas considérés comme tels;
+- g) \* personne physique responsable de l’exploitation: toute personne physique à qui l’autorité compétente est susceptible de délivrer une autorisation d’exploiter et qui remplit l’une des conditions suivantes:
+  -  l’exploitant exerce son activité sous le couvert du statut d’indépendant au sens du droit des assurances sociales,
+  -  l’exploitant exerce son activité sous le couvert d’une personne morale et dispose d’un pouvoir décisionnel déterminant au sein de celle-ci, notamment de par son inscription au registre du commerce en qualité d’administrateur ou d’associé gérant,
+  -  l’exploitant exerce une activité salariée, en tant que gérant, pour le compte d’une personne morale, et est au front dans l'exploitation.
 
-###### Art. 3 Etablissements à caractère médical, social, éducatif ou religieux
+###### Art. 3 Etablissements à caractère sanitaire, social, éducatif ou religieux \*
 
-<sup>1</sup> L'offre d'hébergement, de mets, de boissons avec ou sans alcool dans des établissements à caractère médical, social, éducatif ou religieux n'est pas soumise à la loi, pour autant que l'accès soit exclusivement réservé à leurs patients et résidents.
+<sup>1</sup> L'offre d'hébergement, de mets, de boissons avec ou sans alcool dans des établissements à caractère sanitaire, social, éducatif ou religieux n'est pas soumise à la loi, pour autant que l'accès soit exclusivement réservé à leurs patients et résidents ainsi qu’à leurs visites. \*
 
 ###### Art. 4 Réfectoires du personnel, des cantines d'entreprises et de chantiers
 
@@ -50,7 +56,7 @@ ordonne:
 
 ###### Art. 5 Emplacements gérés par des associations sportives, culturelles ou sociales non assujetties à la TVA
 
-<sup>1</sup> L'offre de mets et/ou de boissons avec ou sans alcool servis à des tiers dans des emplacements gérés par des associations sportives, culturelles ou sociales n'est pas soumise à la loi, pour autant que:
+<sup>1</sup> L'offre de mets et/ou de boissons avec ou sans alcool servis dans des emplacements gérés par des associations sportives, culturelles ou sociales n'est pas soumise à la loi, pour autant que: \*
 
 - a) l'offre se fasse exclusivement en lien avec une manifestation ou une activité organisée par l'association, pour son propre compte et en accord avec le but de l'association, et
 - b) l'association ne soit pas assujettie à la TVA.
@@ -63,9 +69,13 @@ ordonne:
 
 <sup>1</sup> Il est interdit aux établissements, réfectoires, cantines et emplacements des articles 3, 4 et 5 de faire de la publicité pour l'hébergement, les mets et les boissons proposés.
 
-###### Art. 7 Bulletin officiel
+###### Art. 7 Transmission des données à des fins de statistique \*
 
-<sup>1</sup> Sont tenues de s'abonner au Bulletin officiel et de le mettre à disposition de la clientèle les titulaires d'une autorisation d'exploiter offrant de façon permanente des mets et/ou des boissons avec ou sans alcool à consommer sur place.
+<sup>1</sup> Les données susceptibles de faire l’objet d’une transmission à des fins de statistique au sens de la loi sont notamment les suivantes: \*
+
+- a) \* la catégorie d’offre exercée à titre commercial;
+- b) \* le chiffre d’affaires réalisé;
+- c) \* les données relatives au contrôle des hôtes.
 
 # 2 Dispositions concernant l'hébergement et la restauration
 
@@ -78,9 +88,11 @@ ordonne:
 <sup>2</sup> La demande d'autorisation d'exploiter comprend:
 
 - a) la formule officielle dûment remplie et signée par le requérant;
-- b) un extrait du casier judiciaire délivré dans le mois précédent le dépôt de la demande;
-- c) un extrait du registre du commerce délivré dans les trois mois précédant le dépôt de la demande, si le requérant est inscrit au registre du commerce ou s'il travaille pour une société ayant l'obligation d'être inscrite au registre du commerce;
-- d) l'attestation d'examen ou celle de reconnaissance de la formation ou de l'expérience professionnelle délivrée par le département compétent.
+- b) \* un extrait du casier judiciaire délivré dans le mois précédent le dépôt de la demande;
+- c) \* un extrait du registre du commerce délivré dans les 3 mois précédant le dépôt de la demande, si le requérant est inscrit au registre du commerce ou s'il travaille pour une société ayant l'obligation d'être inscrite au registre du commerce;
+- d) \* l'attestation d'examen ou celle de reconnaissance de la formation ou de l'expérience professionnelle délivrée par le département compétent;
+- e) \* un extrait du registre des poursuites de l’office des poursuites et faillites du domicile du requérant, délivré dans les 3 mois précédant la demande, attestant que le requérant ne fait pas l’objet d’un acte de défaut de biens impayé pour les 5 années précédentes. Si le domicile du requérant se situe hors canton ou a été situé hors canton au cours des 5 années précédentes, la demande doit être accompagnée d’un extrait du registre des poursuites de chaque office des poursuites et faillites compétent;
+- f) \* un certificat de capacité pour l’exercice des droits civils, délivré dans les 3 mois précédant le dépôt de la demande.
 
 ###### Art. 9 Forme de l'autorisation d'exploiter
 
@@ -288,23 +300,11 @@ ordonne:
 
 <sup>2</sup> La publication pour le commerce de détail de boissons alcoolisées ne comporte que les indications des lettres a, c, d et e.
 
-###### Art. 33 Patentes et autorisations délivrées sous l'ancien droit
+###### Art. 33 \* …
 
-<sup>1</sup> Les patentes et autorisations délivrées sous l'ancien droit restent valables jusqu'à ce que l'autorité compétente ait délivré une autorisation au sens du nouveau droit.
+###### Art. 34 \* …
 
-<sup>2</sup> L'autorité compétente dispose d'un délai de six mois, dès l'entrée en vigueur de la loi, pour procéder à cette adaptation.
-
-<sup>3</sup> Les titulaires d'une autorisation délivrée sous l'ancien droit disposent d'un délai d'une année, dès l'entrée en vigueur de la loi, pour remplir les conditions liées à la personne prévues à l'article 6 alinéa 2 de la loi.
-
-<sup>4</sup> Les procédures de renouvellement, de taxation et de facturation pendantes lors de l'entrée en vigueur du nouveau droit sont traitées selon l'ancien droit.
-
-###### Art. 34 Nouveaux assujettis
-
-<sup>1</sup> Les personnes qui offraient déjà de l'hébergement, des mets ou des boissons avec ou sans alcool et qui entrent dans le champ d'application du nouveau droit disposent d'un délai de six mois, dès l'entrée en vigueur du nouveau droit, pour se conformer aux prescriptions de celui-ci.
-
-###### Art. 35 Fonds cantonal de l'hôtellerie et de la restauration
-
-<sup>1</sup> La fortune du fonds cantonal de l'hôtellerie et de la restauration au 31 décembre 2004 est transférée dans le fonds cantonal pour la formation et la formation continue au sens de la nouvelle loi.
+###### Art. 35 \* …
 
 ###### Art. 36 Abrogation
 
@@ -326,9 +326,49 @@ RCV RO/AGS 2004 f 265, 383 | d 276, 291
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 03.11.2004 | 01.01.2005 | Acte législatif | première version | RO/AGS 2004 f 265, 383 \| d 276, 291 |
+| 22.06.2022 | 01.09.2022 | Titre de l'acte législatif | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 al. 1, d) | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 al. 1, f) | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 al. 1, g) | introduit | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 3 | titre modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 3 al. 1 | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 5 al. 1 | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 | titre modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 al. 1 | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 al. 1, a) | introduit | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 al. 1, b) | introduit | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 al. 1, c) | introduit | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 al. 2, b) | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 al. 2, c) | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 al. 2, d) | modifié | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 al. 2, e) | introduit | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 al. 2, f) | introduit | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 33 | abrogé | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 34 | abrogé | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 35 | abrogé | RO/AGS 2022-045 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 03.11.2004 | 01.01.2005 | première version | RO/AGS 2004 f 265, 383 \| d 276, 291 |
+| Titre de l'acte législatif | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 2 al. 1, d) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 2 al. 1, f) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 2 al. 1, g) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
+| Art. 3 | 22.06.2022 | 01.09.2022 | titre modifié | RO/AGS 2022-045 |
+| Art. 3 al. 1 | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 5 al. 1 | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 7 | 22.06.2022 | 01.09.2022 | titre modifié | RO/AGS 2022-045 |
+| Art. 7 al. 1 | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 7 al. 1, a) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
+| Art. 7 al. 1, b) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
+| Art. 7 al. 1, c) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
+| Art. 8 al. 2, b) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 8 al. 2, c) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 8 al. 2, d) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Art. 8 al. 2, e) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
+| Art. 8 al. 2, f) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
+| Art. 33 | 22.06.2022 | 01.09.2022 | abrogé | RO/AGS 2022-045 |
+| Art. 34 | 22.06.2022 | 01.09.2022 | abrogé | RO/AGS 2022-045 |
+| Art. 35 | 22.06.2022 | 01.09.2022 | abrogé | RO/AGS 2022-045 |

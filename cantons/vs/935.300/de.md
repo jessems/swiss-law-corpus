@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "935.300"
 title: "Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "de"
-version: "2005-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/2237/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/3042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19137"
 format: "lexwork"
 ---
 
 935.300
 
-Verordnung<br>betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken
+Verordnung<br>betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken \*
 
-vom 03.11.2004 (Stand 01.01.2005)
+(VBB)
+
+vom 03.11.2004 (Stand 01.09.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -36,13 +38,17 @@ verordnet:
 - a) gewerbsmässigem Angebot: jedes dauernde oder gelegentliche Angebot von Dienstleistungen, welches unabhängig von der gewählten rechtlichen Betriebsform eine Einnahme zur Folge hat. Die ausschliesslich unentgeltliche Degustation gilt nicht als gewerbsmässiges Angebot;
 - b) gelegentlichem Angebot von Speisen und Getränken: jedes zeitlich befristete Angebot, insbesondere anlässlich einer sportlichen, kulturellen oder sozialen Veranstaltung ohne Wiederholungscharakter. Das regelmässige, wöchentliche, monatliche oder saisonale Angebot gilt nicht als gelegentlich;
 - c) Beherbergung: jede Aufnahme von Gästen gegen Bezahlung und Erbringung von hotelmässigen Leistungen mittels Beherbergungsvertrag, unabhängig von Art und Ort der Beherbergung;
-- d) hotelmässiger Leistung: mindestens das Angebot eines regelmässigen Zimmerdienstes oder das Servieren des Frühstücks;
+- d) \* hotelmässiger Leistung: direktes Angebot oder Angebot über Dritte mindestens eines regelmässigen Zimmerdienstes oder des Servierens von Frühstück;
 - e) Beherbergung von geringer Bedeutung: eine Beherbergungskapazität von maximal sechs Gästen;
-- f) Plätzen für Camping: jedes Angebot von Plätzen, insbesondere für Zelte, Wohnwagen und mobile. Die Dauerplätze für Camping gelten nicht als solche.
+- f) \* Plätzen für Camping: jedes Angebot von Plätzen, insbesondere für Zelte, Wohnwagen und Mobilhomes. Die von der Gemeinde zur Verfügung gestellten Standplätze sowie die Dauerplätze für Camping gelten nicht als solche;
+- g) \* einer für die Betriebsführung verantwortlichen, natürlichen Person: jede natürliche Person, die handlungsfähig ist, der die zuständige Behörde eine Betriebsbewilligung ausstellen kann und die eine der folgenden Bedingungen erfüllt:
+  -  der Betreiber übt seine Tätigkeit als Selbstständigerwerbender im Sinne des Sozialversicherungsrechts aus,
+  -  der Betreiber übt seine Tätigkeit als juristische Person aus und verfügt innerhalb dieser juristischen Person, insbesondere aufgrund seiner Eintragung im Handelsregister als Verwaltungsrat oder Gesellschafter, über die entscheidende Befugnis,
+  -  der Betreiber übt eine unselbstständige Erwerbstätigkeit als Geschäftsführer einer juristischen Person aus und muss im Betrieb selber anwesend sein.
 
-###### Art. 3 Anstalten mit medizinischem, sozialem, erzieherischem oder religiösem Charakter
+###### Art. 3 Anstalten mit gesundheitlichem, sozialem, erzieherischem oder religiösem Charakter \*
 
-<sup>1</sup> Das Angebot der Beherbergung, von Speisen, von alkoholischen oder alkoholfreien Getränken in Anstalten mit medizinischem, sozialem, erzieherischem oder religiösem Charakter untersteht nicht dem Gesetz, sofern der Zugang ausschliesslich ihren Patienten und Bewohnern vorbehalten ist.
+<sup>1</sup> Das Angebot der Beherbergung, von Speisen, von alkoholischen oder alkoholfreien Getränken in Anstalten mit gesundheitlichem, sozialem, erzieherischem oder religiösem Charakter untersteht nicht dem Gesetz, sofern der Zugang ausschliesslich ihren Patienten und Bewohnern sowie deren Familien vorbehalten ist. \*
 
 ###### Art. 4 Personal-, Betriebs- und Baustellenkantinen
 
@@ -50,7 +56,7 @@ verordnet:
 
 ###### Art. 5 Räumlichkeiten, die von nicht mehrwertsteuerpflichtigen Sport-, Kultur-, oder Sozialvereinen geführt werden
 
-<sup>1</sup> Das Angebot von Speisen und/oder von alkoholischen oder alkoholfreien Getränken für Dritte in Räumlichkeiten, die von Sport-, Kultur-, oder Sozialvereinen geführt werden, untersteht nicht dem Gesetz, sofern:
+<sup>1</sup> Das Angebot von Speisen und/oder von alkoholischen oder alkoholfreien Getränken in Räumlichkeiten, die von Sport-, Kultur-, oder Sozialvereinen geführt werden, untersteht nicht dem Gesetz, sofern: \*
 
 - a) das Angebot ausschliesslich im Zusammenhang mit einer durch den Verein organisierten Veranstaltung oder Tätigkeit auf eigene Rechnung und in Übereinstimmung mit dem Vereinszweck erfolgt; und
 - b) der Verein nicht der MwSt. unterliegt.
@@ -63,9 +69,13 @@ verordnet:
 
 <sup>1</sup> Den Anstalten, Kantinen und Räumlichkeiten gemäss Artikel 3, 4 und 5 ist es untersagt, Werbung für die angebotene Beherbergung, die angebotenen Speisen und Getränke zu machen.
 
-###### Art. 7 Amtsblatt
+###### Art. 7 Übermittlung von Daten für statistische Zwecke \*
 
-<sup>1</sup> Die Inhaber einer Betriebsbewilligung, welche dauernd Speisen und/oder alkoholische oder alkoholfreie Getränke zum Genuss vor Ort anbieten, sind verpflichtet das Amtsblatt zu abonnieren und dieses der Kundschaft zur Verfügung zu stellen.
+<sup>1</sup> Die Daten, die für statistische Zwecke im Sinne des Gesetzes übermittelt werden können, sind insbesondere folgende: \*
+
+- a) \* Kategorie des gewerbsmässigen Angebots;
+- b) \* erzielter Umsatz;
+- c) \* Daten in Zusammenhang mit der Gästekontrolle.
 
 # 2 Bestimmungen betreffend die Beherbergung und die Bewirtung
 
@@ -78,9 +88,11 @@ verordnet:
 <sup>2</sup> Das Betriebsbewilligungsgesuch beinhaltet:
 
 - a) das vom Gesuchsteller vollständig ausgefüllte und unterzeichnete offizielle Formular;
-- b) ein Strafregisterauszug, ausgestellt innerhalb des der Gesuchseinreichung vorangehenden Monats;
-- c) ein Handelsregisterauszug, ausgestellt innerhalb der letzten drei der Gesuchseinreichung vorangehenden Monate, sofern der Gesuchsteller im Handelregister eingetragen oder für eine ins Handelsregister eintragungspflichtige Gesellschaft tätig ist;
-- d) die durch das zuständige Departement erteilte Prüfungsbestätigung oder Bestätigung einer anerkannten Berufsausbildung oder Berufserfahrung.
+- b) \* einen Strafregisterauszug, ausgestellt innerhalb des der Gesuchseinreichung vorangehenden Monats;
+- c) \* einen Handelsregisterauszug, ausgestellt innerhalb der letzten 3 der Gesuchseinreichung vorangehenden Monate, sofern der Gesuchsteller im Handelsregister eingetragen oder für eine im Handelsregister eintragungspflichtige Gesellschaft tätig ist;
+- d) \* die Prüfungsbescheinigung oder die Bescheinigung der Anerkennung der Ausbildung oder der Berufserfahrung, die vom zuständigen Departement ausgestellt wurde;
+- e) \* einen innerhalb der letzten 3 Monate vor der Gesuchseinreichung ausgestellten Betreibungsregisterauszug des Betreibungs- und Konkursamtes des Wohnsitzes des Gesuchstellers, der belegt, dass der Gesuchsteller für die letzten 5 Jahre keine unbezahlten Verlustscheine aufzuweisen hat. Falls der Wohnsitz des Gesuchstellers ausserhalb des Kantons liegt oder in den letzten 5 Jahren ausserhalb des Kantons lag, so ist dem Gesuch ein Betreibungsregisterauszug des jeweils zuständigen Betreibungs- und Konkursamtes beizulegen;
+- f) \* ein innerhalb der letzten 3 Monate vor der Gesuchseinreichung ausgestelltes Handlungsfähigkeitszeugnis.
 
 ###### Art. 9 Form der Betriebsbewilligung
 
@@ -288,23 +300,11 @@ verordnet:
 
 <sup>2</sup> Die Veröffentlichung für den Kleinhandel mit alkoholischen Getränken enthält ausschliesslich die Angaben der Buchstaben a, c, d und e.
 
-###### Art. 33 Nach altem Recht erteilte Patente und Bewilligungen
+###### Art. 33 \* …
 
-<sup>1</sup> Die nach altem Recht erteilten Patente und Bewilligungen bleiben solange gültig, bis die zuständige Behörde eine Bewilligung im Sinne des neuen Rechts erteilt hat.
+###### Art. 34 \* …
 
-<sup>2</sup> Die zuständige Behörde verfügt ab Inkrafttreten des Gesetzes über eine Frist von sechs Monaten, um diese Anpassung vorzunehmen.
-
-<sup>3</sup> Die Inhaber einer nach altem Recht erteilten Bewilligung verfügen ab Inkrafttreten des Gesetzes über eine Frist von einem Jahr, um die in Artikel 6 Absatz 2 des Gesetzes vorgesehenen persönlichen Voraussetzungen zu erfüllen.
-
-<sup>4</sup> Die bei Inkrafttreten des neuen Rechts hängigen Verfahren betreffend Erneuerung, Veranlagung und Rechnungstellung werden nach altem Recht behandelt.
-
-###### Art. 34 Neu Unterstellte
-
-<sup>1</sup> Personen, welche bereits Beherbergung, Speisen oder alkoholische oder alkoholfreie Getränke angeboten haben und unter den Geltungsbereich des neuen Rechts fallen, verfügen ab Inkrafttreten des neuen Gesetzes über eine Frist von sechs Monaten, um sich diesen Bestimmungen anzupassen.
-
-###### Art. 35 Kantonaler Gastgewerbefonds
-
-<sup>1</sup> Das Vermögen des kantonalen Gastgewerbefonds per 31. Dezember 2004 wird in den kantonalen Fonds für die Aus- und Weiterbildung übertragen.
+###### Art. 35 \* …
 
 ###### Art. 36 Aufhebung
 
@@ -326,9 +326,49 @@ CSW RO/AGS 2004 f 265, 383 | d 276, 291
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 03.11.2004 | 01.01.2005 | Erlass | Erstfassung | RO/AGS 2004 f 265, 383 \| d 276, 291 |
+| 22.06.2022 | 01.09.2022 | Erlasstitel | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 Abs. 1, g) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 3 | Titel geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 3 Abs. 1 | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 5 Abs. 1 | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 | Titel geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1 | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1, a) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1, b) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1, c) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, b) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, c) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, d) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, e) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, f) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 33 | aufgehoben | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 34 | aufgehoben | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 35 | aufgehoben | RO/AGS 2022-045 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 03.11.2004 | 01.01.2005 | Erstfassung | RO/AGS 2004 f 265, 383 \| d 276, 291 |
+| Erlasstitel | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 2 Abs. 1, d) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 2 Abs. 1, f) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 2 Abs. 1, g) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 3 | 22.06.2022 | 01.09.2022 | Titel geändert | RO/AGS 2022-045 |
+| Art. 3 Abs. 1 | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 5 Abs. 1 | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 7 | 22.06.2022 | 01.09.2022 | Titel geändert | RO/AGS 2022-045 |
+| Art. 7 Abs. 1 | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 7 Abs. 1, a) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 7 Abs. 1, b) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 7 Abs. 1, c) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, b) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, c) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, d) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, e) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, f) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 33 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
+| Art. 34 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
+| Art. 35 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
