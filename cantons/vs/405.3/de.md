@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.3"
 title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/94893/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/244685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ format: "pdf"
 
 Gesetz
 über die Besoldung des Personals der
-obligatorischen Schulzeit und der allgemeinen
-Mittelschule und Berufsfachschule
+obligatorischen Schulzeit und der
+allgemeinen Mittelschule und
+Berufsfachschule
 (GBOS)
-vom 14.09.2011 (Stand 01.01.2020)
+vom 14.09.2011 (Stand 01.09.2022)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der
@@ -32,8 +33,8 @@ Art. 1
 
 Geltungsbereich
 
-Das vorliegende Gesetz regelt, unter Vorbehalt von Sonderbestimmungen, die Besoldung des Lehrpersonals der obligatorischen Schulzeit und
-der allgemeinen Mittelschule und Berufsfachschule.
+Das vorliegende Gesetz regelt, unter Vorbehalt von Sonderbestimmungen,
+die Besoldung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule.
 1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -45,22 +46,22 @@ Art. 2
 
 Jährliches Gehalt
 
-Das jährliche Gehalt des dem vorliegenden Gesetz unterstellten Personals, das über die von der Gesetzgebung verlangten Titel und/oder Diplome
-verfügt, entspricht der Besoldungstabelle der Funktionen, die integrierender
-Bestandteil des vorliegenden Gesetzes ist (Anhang 1).
+Das jährliche Gehalt des dem vorliegenden Gesetz unterstellten Personals,
+das über die von der Gesetzgebung verlangten Titel und/oder Diplome verfügt, entspricht der Besoldungstabelle der Funktionen, die integrierender Bestandteil des vorliegenden Gesetzes ist (Anhang 1).
 1
 
 Das Gehalt des in Kapitel 3 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule
-(nachstehend: Gesetz über das Lehrpersonal) genannten Personals und
-das Gehalt der Lehrpersonen, welche die im vorangehenden Absatz erwähnten Bedingungen nicht erfüllen, wird durch die Verordnung geregelt.
+(nachstehend: Gesetz über das Lehrpersonal) genannten Personals und das
+Gehalt der Lehrpersonen, welche die im vorangehenden Absatz erwähnten
+Bedingungen nicht erfüllen, wird durch die Verordnung geregelt.
 2
 
 Art. 3
 
 Anspruch
 
-Das Lehrpersonal hat Anspruch auf ein Gehalt. Mit Ausnahme des dreizehnten Monatslohns wird dieses am Monatsende ausbezahlt und setzt
-sich zusammen aus:
+Das Lehrpersonal hat Anspruch auf ein Gehalt. Mit Ausnahme des dreizehnten Monatslohns wird dieses am Monatsende ausbezahlt und setzt sich
+zusammen aus:
 1
 
 a)
@@ -82,20 +83,7 @@ endet mit dem Tag der Auflösung des Dienstverhältnisses.
 
 Art. 3a *
 
-Besoldung in den ersten zwölf Monaten der Unterrichtstätigkeit
-
-Bei der ersten Anstellung einer Lehrperson in einer öffentlichen Schule
-des Kantons wird die Anfangsbesoldung in den ersten zwölf Monaten um
-fünf Prozent reduziert.
-1
-
-2
-
-Die Erfahrungsanteile werden in diesem ersten Unterrichtsjahr erworben.
-
-3
-
-Stellvertretungen sind von dieser Massnahme nicht betroffen.
+…
 
 Art. 4
 
@@ -105,9 +93,6 @@ Der gleichzeitige Bezug mehrerer Gehälter ist untersagt. Vorbehalten bleiben di
 zusätzliche Aufgaben.
 1
 
-2
-
-405.3
 Art. 5
 
 Besoldungstabelle - Arbeitsmarkt
@@ -117,13 +102,17 @@ Situation des Kantons es erlaubt, kann der Staatsrat auf dem Verordnungsweg die 
 höchstens fünf Prozent erhöhen.
 1
 
+2
+
+405.3
 Art. 6
 
 Erfahrungsanteile
 
 Die Differenz zwischen dem Minimum und dem Maximum der Besoldung
 beträgt 24 Erfahrungsanteile, wovon die ersten 14 je 2.5 Prozent und die
-nachfolgenden zehn je ein Prozent ausmachen, wobei Absatz 4 vorbehalten bleibt.
+nachfolgenden zehn je ein Prozent ausmachen, wobei Absatz 4 vorbehalten
+bleibt.
 1
 
 2
@@ -144,8 +133,10 @@ Art. 7
 Erfahrungsanteile - Tätigkeiten ausserhalb des Kantons - Frühere Tätigkeiten
 
 Für neu angestellte Lehrpersonen werden die Unterrichtsjahre und andere
-berufliche Tätigkeiten, die dem erzieherischen Bereich zuzuordnen sind
-oder mit Bezug zum Unterrichtsbereich / zur Lehrtätigkeit ausgeführt wurden, angerechnet. Das mit der Erziehung beauftragte Departement (nachstehend: Departement) setzt die Anzahl anfänglicher Erfahrungsanteile entsprechend der Verordnung fest. Die betroffene Lehrperson hat ihre früheren beruflichen Tätigkeiten nachzuweisen.
+berufliche Tätigkeiten, die dem erzieherischen Bereich zuzuordnen sind oder
+mit Bezug zum Unterrichtsbereich / zur Lehrtätigkeit ausgeführt wurden,
+angerechnet. Das mit der Erziehung beauftragte Departement (nachstehend: Departement) setzt die Anzahl anfänglicher Erfahrungsanteile entsprechend der Verordnung fest. Die betroffene Lehrperson hat ihre früheren
+beruflichen Tätigkeiten nachzuweisen.
 1
 
 Art. 8
@@ -156,13 +147,10 @@ Zusätzlich zur jährlichen Besoldung hat das Lehrpersonal Anrecht auf
 einen dreizehnten Monatslohn.
 1
 
-Dieser entspricht einem Zwölftel der jährlichen Grundbesoldung, erhöht
-um die Erfahrungsanteile. Er wird im Dezember ausbezahlt.
+Dieser entspricht einem Zwölftel der jährlichen Grundbesoldung, erhöht um
+die Erfahrungsanteile. Er wird im Dezember ausbezahlt.
 2
 
-3
-
-405.3
 Art. 9
 
 Bestimmungen des Gesetzes betreffend die Besoldung der
@@ -178,21 +166,22 @@ c)
 Familienzulagen;
 Sozialzulage für erwerbsunfähige Kinder;
 Teuerungszulage.
+3
 
+405.3
 Art. 10
 
 Anerkennung der Dienstjahre
 
-Der Staat Wallis anerkennt die Diensttreue seiner Lehrpersonen durch
-materielle und/oder immaterielle Massnahmen. Der Staatsrat legt die Zuständigkeiten und Modalitäten für die Gewährung einer solchen Anerkennung der Diensttreue auf dem Verordnungsweg fest.
+Der Staat Wallis anerkennt die Diensttreue seiner Lehrpersonen durch materielle und/oder immaterielle Massnahmen. Der Staatsrat legt die Zuständigkeiten und Modalitäten für die Gewährung einer solchen Anerkennung
+der Diensttreue auf dem Verordnungsweg fest.
 1
 
 Art. 11
 
 Haftpflichtversicherung und Unfallversicherungsgesetz (UVG)
 
-Der Staat versichert das Lehrpersonal mit einer genügenden Deckung gegen berufliche Haftpflicht. Die Bezahlung der Prämie geht zu Lasten der
-Versicherten.
+Der Staat versichert das Lehrpersonal mit einer genügenden Deckung gegen berufliche Haftpflicht. Die Bezahlung der Prämie geht zu Lasten der Versicherten.
 1
 
 Der Staat versichert die Lehrpersonen gegen Unfallrisiken im Sinne des
@@ -217,21 +206,20 @@ besteht aus dem Grundgehalt und den allfälligen Erfahrungsanteilen. Der
 13. Monatslohn ist nicht versichert.
 1
 
-4
-
-405.3
-Das massgebende Jahresgehalt der nicht monatlich entlöhnten Lehrpersonen besteht aus dem ausbezahlten Bruttogehalt. Der 13. Monatslohn
-und allfällige Gratifikationen sind nicht versichert.
+Das massgebende Jahresgehalt der nicht monatlich entlöhnten Lehrpersonen besteht aus dem ausbezahlten Bruttogehalt. Der 13. Monatslohn und
+allfällige Gratifikationen sind nicht versichert.
 2
 
 Art. 12b * Versichertes Gehalt
-Das versicherte Gehalt entspricht dem massgebenden Gehalt abzüglich
-eines Koordinationsbetrages.
+Das versicherte Gehalt entspricht dem massgebenden Gehalt abzüglich eines Koordinationsbetrages.
 1
 
 Der Koordinationsbetrag entspricht 15 Prozent des massgebenden Gehaltes.
 2
 
+4
+
+405.3
 Das versicherte Gehalt dient als Basis für die Festlegung der Beiträge und
 Leistungen. Für die nicht monatlich entlöhnten Lehrpersonen werden die
 Beiträge auf Basis des ausbezahlten Bruttogehalts abzüglich eines Koordinationsbetrages von 15 Prozent berechnet. Für letztere entspricht das versicherte Jahresgehalt der Kumulation der ausbezahlten Bruttogehälter der
@@ -239,11 +227,12 @@ letzten 12 Monate, abzüglich des Koordinationsfaktors. Diese Bestimmung
 findet analoge Anwendung auf die variablen Bestandteile des Gehalts.
 3
 
-Das versicherte Gehalt wird an jede Änderung des massgebenden Gehalts angepasst.
+Das versicherte Gehalt wird an jede Änderung des massgebenden Gehalts
+angepasst.
 4
 
-Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen auf
-dem Verordnungswege.
+Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen auf dem
+Verordnungswege.
 5
 
 Art. 12c * Referenzrentenalter
@@ -263,9 +252,6 @@ Der Staatsrat legt in einer Verordnung fest, ab welchem Zeitpunkt das
 Lehrpersonal frühestens bei seiner beruflichen Vorsorgeeinrichtung versichert werden kann.
 1
 
-5
-
-405.3
 Art. 12f *
 
 Finanzierung der Vorsorge
@@ -273,15 +259,15 @@ Finanzierung der Vorsorge
 Die Arbeitgeberbeiträge für die Altersvorsorge, die Risikoversicherung und
 die Deckung der administrativen Kosten der PKWAL machen insgesamt
 mindestens 13 Prozent und höchstens 15,5 Prozent der versicherbaren
-Lohnsumme aus. Ihre Höhe richtet sich nach den 57 Prozent der Finanzierung der Beiträge zulasten des Staates Wallis, der Risikostruktur und der
-Altersstruktur der Lehrpersonen, den langfristigen Ertragsaussichten, der
-Änderung des technischen Zinssatzes und des Umwandlungssatzes sowie
-der Wirtschaftslage des Staates Wallis.
+Lohnsumme aus. Ihre Höhe richtet sich nach den 57 Prozent der Finanzierung der Beiträge zulasten des Staates Wallis, der Risikostruktur und der Altersstruktur der Lehrpersonen, den langfristigen Ertragsaussichten, der Änderung des technischen Zinssatzes und des Umwandlungssatzes sowie der
+Wirtschaftslage des Staates Wallis.
 1
 
+5
+
+405.3
 Die Versicherten der OPK erhalten die Möglichkeit, aus mindestens drei
-verschiedenen Sparmodellen auszuwählen. Durch höhere Sparbeiträge
-können sie ihre Altersgutschriften verbessern. Die zusätzlichen Sparbeiträge gehen ausschliesslich zu Lasten des Arbeitnehmers.
+verschiedenen Sparmodellen auszuwählen. Durch höhere Sparbeiträge können sie ihre Altersgutschriften verbessern. Die zusätzlichen Sparbeiträge gehen ausschliesslich zu Lasten des Arbeitnehmers.
 2
 
 Art. 12g * AHV-Überbrückungsrenten und ihre Finanzierung
@@ -290,8 +276,8 @@ wird, ist eine AHV-Überbrückungsrente vorgesehen.
 1
 
 Der maximale globale Grenzbetrag der AHV-Überbrückungsrente, der für
-den Finanzierungsanteil des Arbeitgebers im Sinne von Absatz 3 massgebend ist, entspricht bei einer Mitgliedschaftsdauer von mindestens 20
-Jahren bei der PKWAL für alle Lehrpersonen 3 jährlichen maximalen AHVRenten.
+den Finanzierungsanteil des Arbeitgebers im Sinne von Absatz 3 massgebend ist, entspricht bei einer Mitgliedschaftsdauer von mindestens 20 Jahren
+bei der PKWAL für alle Lehrpersonen 3 jährlichen maximalen AHV-Renten.
 2
 
 Innerhalb dieser Begrenzung wird die Finanzierung der AHV-Überbrückungsrente paritätisch zu je 50 Prozent durch den Arbeitgeber und 50
@@ -307,15 +293,13 @@ Der Staatsrat sieht auf dem Verordnungsweg die Möglichkeit und die Bedingungen,
 ab Beginn des flexiblen Rentenalters, auf Gesuch hin die Anzahl wöchentlicher Unterrichtslektionen um 20 Prozent, höchstens aber um sechs wöchentliche Unterrichtslektionen, herabsetzen kann.
 1
 
-Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur Folge.
+Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung
+zur Folge.
 2
 
-6
-
-405.3
-Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrads die Bezahlung der Arbeitgeber- und Arbeitnehmerbeiträge an die
-berufliche Vorsorge, um das versicherte Gehalt auf dem früheren Stand
-beizubehalten.
+Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrads
+die Bezahlung der Arbeitgeber- und Arbeitnehmerbeiträge an die berufliche
+Vorsorge, um das versicherte Gehalt auf dem früheren Stand beizubehalten.
 3
 
 Art. 13b * Herabsetzung des Beschäftigungsgrads ohne Gehaltskürzung
@@ -323,6 +307,9 @@ Der Staatsrat kann in der Verordnung die Bedingungen, insbesondere die
 maximale Dauer, festlegen, die es den Lehrpersonen erlauben, den Beschäftigungsgrad ohne Gehaltskürzung herabzusetzen.
 1
 
+6
+
+405.3
 Art. 13c * Kapitalabfindung
 Der Staatsrat kann auf dem Verordnungsweg die Auszahlung einer Kapitalabfindung an Lehrpersonen bei vorzeitiger Pensionierung beschliessen.
 1
@@ -335,12 +322,10 @@ Art. 14
 
 Klassifikationskommission - Zusammensetzung und Auftrag
 
-Eine Klassifikationskommission wird alle vier Jahre vom Staatsrat auf Anhören der interessierten Kreise ernannt. Der Staatsrat bezeichnet den
-Kommissionspräsidenten.
+Eine Klassifikationskommission wird alle vier Jahre vom Staatsrat auf Anhören der interessierten Kreise ernannt. Der Staatsrat bezeichnet den Kommissionspräsidenten.
 1
 
-Die Kommission besteht aus sieben Mitgliedern und setzt sich wie folgt
-zusammen:
+Die Kommission besteht aus sieben Mitgliedern und setzt sich wie folgt zusammen:
 2
 
 a)
@@ -351,7 +336,8 @@ e)
 
 zwei Mitglieder des Departements;
 ein Mitglied der Dienststelle für Personal und Organisation;
-zwei Mitglieder des Zentralverbands der Magistraten, der Lehrerschaft und des Personals des Staates Wallis;
+zwei Mitglieder des Zentralverbands der Magistraten, der Lehrerschaft
+und des Personals des Staates Wallis;
 ein Mitglied der Finanzkommission des Grossen Rates;
 ein Mitglied der Geschäftsprüfungskommission des Grossen Rates.
 
@@ -362,9 +348,6 @@ Ein Vertreter der Kantonalen Finanzverwaltung amtet als Mitglied mit beratender 
 
 Das Sekretariat der Kommission wird vom Departement geführt.
 
-7
-
-405.3
 Die Kommission überwacht die Entwicklung der verschiedenen Lehrerkategorien in Bezug auf:
 5
 
@@ -383,15 +366,18 @@ und der Kategorien, die nicht in der Lohntabelle aufgeführt sind.
 Die Kommission unterbreitet ihre Vorschläge zur Änderung der Besoldungstabelle dem Staatsrat, der sie prüft und dem Grossen Rat unterbreitet.
 7
 
+7
+
+405.3
 1.1.4 Besoldung bei Krankheit, Unfall, Mutterschaft, Adoption,
 obligatorischer Dienstpflicht und im Todesfall *
 Art. 15
 
 Besoldung bei Krankheit, Unfall, Mutterschaft, Adoption, obligatorischer Dienstpflicht
 
-Eine Lehrperson, die wegen Mutterschaft, Krankheit, Berufs- und Nichtberufsunfall sowie obligatorischer Dienstpflicht ihren Beruf nicht ausüben
-kann, wird nach den gleichen Bestimmungen entschädigt wie das Personal
-der Kantonsverwaltung.
+Eine Lehrperson, die wegen Mutterschaft, Krankheit, Berufs- und Nichtberufsunfall sowie obligatorischer Dienstpflicht ihren Beruf nicht ausüben kann,
+wird nach den gleichen Bestimmungen entschädigt wie das Personal der
+Kantonsverwaltung.
 1
 
 Einer Lehrperson, die ein Kind hinsichtlich Adoption aufnimmt, wird ein Urlaub zur Adoption gewährt.
@@ -417,11 +403,8 @@ laufenden Monats fortgesetzt.
 
 Art. 17 *
 
-8
-
 …
 
-405.3
 Art. 18 *
 
 …
@@ -435,14 +418,16 @@ Art. 20
 
 Öffentliches Amt
 
-Die Lehrperson, die ein öffentliches Amt bekleidet, hat Anrecht auf
-Sonderurlaub.
+Die Lehrperson, die ein öffentliches Amt bekleidet, hat Anrecht auf Sonderurlaub.
 1
 
 Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer
 Ernennung bildet.
 2
 
+8
+
+405.3
 Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches Arbeitsvolumen erfordert, wird durch die Anstellungsbehörde eine angemessene Herabsetzung des Wochenpensums mit entsprechender Gehaltskürzung vorgenommen.
 3
 
@@ -450,8 +435,7 @@ Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches Arbeitsvolumen 
 
 In besonderen Fällen entscheidet der Staatsrat von Fall zu Fall.
 
-Der Staatsrat regelt die Einzelheiten zur Anwendung der vorgenannten
-Bestimmungen in Richtlinien.
+Der Staatsrat regelt die Einzelheiten zur Anwendung der vorgenannten Bestimmungen in Richtlinien.
 5
 
 Art. 21
@@ -473,6 +457,10 @@ Die Jahresarbeitszeit teilt sich wie folgt auf:
 
 a)
 
+b)
+
+c)
+
 Bildung - Erziehung:
 1.
 Unterrichtszeit - Unterricht in Anwesenheit der Schüler und Erziehung,
@@ -480,14 +468,6 @@ Unterrichtszeit - Unterricht in Anwesenheit der Schüler und Erziehung,
 Vor- und Nachbearbeitungszeit,
 3.
 Zeit für den Abschluss und die Planung des Schuljahres;
-
-9
-
-405.3
-b)
-
-c)
-
 Zusammenarbeit und verschiedene Aufgaben:
 1.
 Zeit für die Zusammenarbeit mit den verschiedenen Partnern,
@@ -501,13 +481,15 @@ Art. 23
 
 Dauer des Unterrichtsjahrs
 
-Die Dauer des Unterrichtsjahrs beträgt 38 effektive Unterrichtswochen;
-vorbehalten bleiben die speziellen Bestimmungen der Berufsfachschulen.
+Die Dauer des Unterrichtsjahrs beträgt 38 effektive Unterrichtswochen; vorbehalten bleiben die speziellen Bestimmungen der Berufsfachschulen.
 1
 
 Die Lehrpersonen stehen den Schuldirektionen in der Woche nach Schulschluss und in der Woche vor Schulbeginn zur Verfügung.
 2
 
+9
+
+405.3
 3
 
 Die Ferien werden in der Verordnung festgelegt.
@@ -534,8 +516,6 @@ a)
 
 b)
 
-10
-
 das vollständige Mandat in den drei vom Gesetz über das Lehrpersonal vorgesehenen Tätigkeitsbereichen erfüllen, namentlich:
 1.
 Bildung - Erziehung,
@@ -543,22 +523,23 @@ Bildung - Erziehung,
 Zusammenarbeit und verschiedenen Aufgaben,
 3.
 Weiterbildung;
-die Bedingungen im Zusammenhang mit den in den Artikeln 29, 30,
-32 und 34 vorgesehenen Anzahl Unterrichtslektionen erfüllen.
+die Bedingungen im Zusammenhang mit den in den Artikeln 29, 30, 32
+und 34 vorgesehenen Anzahl Unterrichtslektionen erfüllen.
 
-405.3
 Art. 26
 
 Mögliche Kürzung der Unterrichtszeit für Spezialaufgaben *
 
-Die Lehrpersonen, die vom Departement festgelegte Spezialaufgaben,
-insbesondere die Klassenlehrerfunktion, ausführen, können eine Reduktion
-der Anzahl wöchentlicher Unterrichtslektionen erhalten. *
+Die Lehrpersonen, die vom Departement festgelegte Spezialaufgaben, insbesondere die Klassenlehrerfunktion, ausführen, können eine Reduktion der
+Anzahl wöchentlicher Unterrichtslektionen erhalten. *
 1
 
 Die Spezialaufgaben und die Anzahl Lektionen, die dafür abgezogen werden, sind in der Verordnung festgelegt.
 2
 
+10
+
+405.3
 Art. 27
 
 Mögliche Kürzung der Unterrichtszeit für Lehrpersonen, die mit
@@ -566,18 +547,18 @@ einer besonderen pädagogischen Funktion beauftragt sind *
 
 Die Lehrpersonen, die eine vom Departement festgelegte besondere
 pädagogische Funktion ausüben, können eine Reduktion der Anzahl wöchentlicher Unterrichtslektionen erhalten, ohne dass dies einen Einfluss auf
-ihre Besoldung hat. Diese Lektionen werden auf der gleichen Grundlage
-wie die Unterrichtslektionen entschädigt. *
+ihre Besoldung hat. Diese Lektionen werden auf der gleichen Grundlage wie
+die Unterrichtslektionen entschädigt. *
 1
 
 Die besonderen pädagogischen Funktionen und die Anzahl Lektionen, die
 dafür abgezogen oder entsprechend entschädigt werden, sind in der Verordnung festgelegt.
 2
 
-Im Falle einer zeitlichen Befristung dieses Mandats nehmen die Lehrpersonen mit einer besonderen pädagogischen Funktion bei der Rückkehr zur
-ihrer gewohnten Tätigkeit den ursprünglichen Beschäftigungsgrad wieder
-auf, den sie vor Mandatsantritt innehatten. Falls die Lehrpersonen ihre
-Funktion während der Abwesenheit teilweise reduzieren oder ganz aufgeben, werden sie ihren Kollegen gleichgestellt.
+Im Falle einer zeitlichen Befristung dieses Mandats nehmen die Lehrpersonen mit einer besonderen pädagogischen Funktion bei der Rückkehr zur ihrer gewohnten Tätigkeit den ursprünglichen Beschäftigungsgrad wieder auf,
+den sie vor Mandatsantritt innehatten. Falls die Lehrpersonen ihre Funktion
+während der Abwesenheit teilweise reduzieren oder ganz aufgeben, werden
+sie ihren Kollegen gleichgestellt.
 3
 
 Art. 28
@@ -596,14 +577,14 @@ Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 33
 wöchentlichen Unterrichtslektionen. *
 1
 
+Lehrpersonen, deren wöchentlicher Stundenplan über jenem der Schüler
+liegt (Kindergarten, 1.-2. Primarschule), müssen Zusatztätigkeiten wahrnehmen, die ihnen von der Schuldirektion anvertraut werden, um eine Äquivalenz der Unterrichtszeit in Anwesenheit der Schüler zu erlangen. Falls eine
+Lehrperson auf die Zusatztätigkeiten verzichtet, wird ihr Gehalt entsprechend gekürzt.
+2
+
 11
 
 405.3
-Lehrpersonen, deren wöchentlicher Stundenplan über jenem der Schüler
-liegt (Kindergarten, 1.-2. Primarschule), müssen Zusatztätigkeiten wahrnehmen, die ihnen von der Schuldirektion anvertraut werden, um eine Äquivalenz der Unterrichtszeit in Anwesenheit der Schüler zu erlangen. Falls
-eine Lehrperson auf die Zusatztätigkeiten verzichtet, wird ihr Gehalt entsprechend gekürzt.
-2
-
 2.3 Sekundarstufe I
 Art. 30
 
@@ -624,8 +605,7 @@ Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die Besoldung
 
 Der Mehrjahresdurchschnitt muss innerhalb der drei folgenden Schuljahre
 wieder hergestellt werden. Die Abweichungen von diesem Durchschnitt, die
-von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine
-finanzielle Entschädigung.
+von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine finanzielle Entschädigung.
 2
 
 In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung des Mehrjahresdurchschnitts bewilligen.
@@ -636,15 +616,13 @@ Art. 32
 
 Anzahl Unterrichtslektionen
 
-Die Unterrichtszeit in Anwesenheit der Schüler entspricht 23 wöchentlichen Unterrichtslektionen.
+Die Unterrichtszeit in Anwesenheit der Schüler entspricht 23 wöchentlichen
+Unterrichtslektionen.
 1
 
 Für die Sportlehrer entspricht die Unterrichtszeit in Anwesenheit der Schüler 26 wöchentlichen Unterrichtslektionen. *
 2
 
-12
-
-405.3
 Art. 33
 
 Mehrjahresdurchschnitt
@@ -654,10 +632,12 @@ für eine diplomierte vollamtliche Lehrperson die Herabsetzung oder die Erhöhun
 Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die Besoldung hat.
 1
 
+12
+
+405.3
 Der Mehrjahresdurchschnitt muss innerhalb der drei folgenden Schuljahre
 wieder hergestellt werden. Die Abweichungen von diesem Durchschnitt, die
-von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine
-finanzielle Entschädigung.
+von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine finanzielle Entschädigung.
 2
 
 In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung des Mehrjahresdurchschnitts bewilligen.
@@ -668,7 +648,8 @@ Art. 34
 
 Anzahl Unterrichtslektionen
 
-Die Unterrichtszeit in Anwesenheit der Schüler entspricht 23 wöchentlichen Unterrichtslektionen.
+Die Unterrichtszeit in Anwesenheit der Schüler entspricht 23 wöchentlichen
+Unterrichtslektionen.
 1
 
 Für die Sportlehrer oder Lehrpersonen ähnlicher Fächer entspricht die Unterrichtszeit in Anwesenheit der Schüler 26 wöchentlichen Unterrichtslektionen. *
@@ -685,16 +666,12 @@ Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die Besoldung
 
 Der Mehrjahresdurchschnitt muss innerhalb der drei folgenden Schuljahre
 wieder hergestellt werden. Die Abweichungen von diesem Durchschnitt, die
-von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine
-finanzielle Entschädigung.
+von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine finanzielle Entschädigung.
 2
 
 In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung des Mehrjahresdurchschnitts bewilligen.
 3
 
-13
-
-405.3
 Art. 36
 
 Teilbesoldung
@@ -706,6 +683,9 @@ Die betroffenen Berufsfachschullehrpersonen werden proportional zu ihrer
 wöchentlichen Unterrichtszeit entlöhnt.
 2
 
+13
+
+405.3
 Art. 37
 
 Besoldung pro Unterrichtslektion
@@ -714,8 +694,8 @@ Im Rahmen von einzelnen Einsätzen an einer Berufsfachschule hat der
 Lehrbeauftragte Anrecht auf Besoldung pro Unterrichtslektion.
 1
 
-Die Ansätze sind in den Ausführungsbestimmungen des Staatsrates fest gelegt und richten sich nach der Ausbildung und der bisherigen Tätigkeit
-des Lehrbeauftragten.
+Die Ansätze sind in den Ausführungsbestimmungen des Staatsrates festgelegt und richten sich nach der Ausbildung und der bisherigen Tätigkeit des
+Lehrbeauftragten.
 2
 
 Die Besoldung pro Unterrichtslektion kann auch monatlich berechnet werden und am Ende des Jahres wird eine definitive Abrechnung erstellt.
@@ -746,9 +726,6 @@ Tagen nach abgeschlossener obligatorischer oder freiwilliger Dienstpflicht
 die Meldekarte für Lohnausfallentschädigung zustellen.
 2
 
-14
-
-405.3
 Art. 40
 
 Arztzeugnis
@@ -764,6 +741,9 @@ Bei Bedarf kann die zuständige Dienststelle des Departements im gleichen
 Sinn intervenieren.
 2
 
+14
+
+405.3
 Bei längerer Abwesenheit muss die Lehrperson alle drei Monate ein neues
 ärztliches Zeugnis vorweisen.
 3
@@ -786,7 +766,8 @@ Besoldung
 
 Für seine Direktionsaufgaben wird der Schuldirektor (gegebenenfalls der
 Verantwortliche des Schulzentrums) von den Gemeinden entschädigt und
-für seine pädagogischen Aufgaben gemäss der Verordnung des Staatsrates subventioniert.
+für seine pädagogischen Aufgaben gemäss der Verordnung des Staatsrates
+subventioniert.
 1
 
 Für seine Unterrichtslektionen und Stellvertretungen wird die Besoldung
@@ -802,12 +783,8 @@ Die Berechnung der Schuldirektionszeit setzt sich aus mehreren Kriterien
 Betreuung der Kinder mit Stützunterricht und/oder Schülerhilfe usw.) zusammen.
 1
 
-15
-
-405.3
 Die Verordnung über die Schuldirektionen legt die Modalitäten betreffend
-die personellen Ressourcen fest, die für die pädagogischen und
-administrativen Aufgaben nötig sind.
+die personellen Ressourcen fest, die für die pädagogischen und administrativen Aufgaben nötig sind.
 2
 
 Art. 44
@@ -818,43 +795,45 @@ Die Gemeinden oder Gemeindeverbände müssen die Infrastruktur, die
 administrativen und logistischen Ressourcen gemäss den in der entsprechenden Verordnung definierten Bedingungen zur Verfügung stellen.
 1
 
+15
+
+405.3
 4 Schuldirektion der allgemeinen Mittelschulen und
 Berufsfachschulen
 Art. 45
+1
 
 Besoldung der Schuldirektoren der allgemeinen Mittelschulen
 und der Berufsfachschulen
 
 Der Besoldungsanspruch wird gemäss der Besoldungstabelle angewendet.
-1
 
 5 Schulinspektoren
 Art. 46
+1
 
 Inspektoren der obligatorischen Schulzeit, der allgemeinen Mittelschulen und der Berufsfachschulen
 
 Der Besoldungsanspruch wird gemäss der Besoldungstabelle angewendet.
-1
 
 6 Schlussbestimmungen
 Art. 47
 
 Aufhebung
 
-Das vorliegende Gesetz hebt alle gegenteiligen kantonalen Bestimmungen auf, insbesondere das Gesetz über die Besoldung des Lehrpersonals
-der Primar-, Orientierungs- und Mittelschulen vom 12. November 1982.
+Das vorliegende Gesetz hebt alle gegenteiligen kantonalen Bestimmungen
+auf, insbesondere das Gesetz über die Besoldung des Lehrpersonals der
+Primar-, Orientierungs- und Mittelschulen vom 12. November 1982.
 1
 
 Art. 48
-1
-
-16
 
 Übergangsbestimmungen
 
+1
+
 Das vorliegende Gesetz tritt auf das Schuljahr 2012-2013 in Kraft.
 
-405.3
 2
 
 …*
@@ -863,9 +842,18 @@ Das Inkrafttreten der Artikel 32 und 34 wird spätestens auf Anfang des
 Schuljahres 2015-2016 festgelegt.
 3
 
-Die Besoldungstabelle für das Lehrpersonal der Sekundarstufe I muss
-spätestens Ende des Schuljahres 2013-2014 überprüft werden.
+Die Besoldungstabelle für das Lehrpersonal der Sekundarstufe I muss spätestens Ende des Schuljahres 2013-2014 überprüft werden.
 4
+
+16
+
+405.3
+T1 Übergangsbestimmung von der Änderung vom 12. Mai
+2022 *
+Art. T1-1 *
+Sieht eine Anstellungsverfügung oder ein Entscheid über einen Funktionswechsel, der eine Lohnerhöhung des Lehrpersonals für das Schuljahr
+2022/2023 zur Folge hat, eine Kürzung des Anfangslohns im Sinne von Artikel 3a des vorliegenden Gesetzes vor, so wird diese Kürzung mit dem Inkrafttreten der Änderung vom 12. Mai 2022 hinfällig.
+1
 
 A1 Anhang 1 zu Artikel 2
 Art. A1-1
@@ -878,11 +866,7 @@ Stufe
 
 Diplome
 
-Primarstufe
-
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
@@ -890,21 +874,18 @@ Jahreslohn
 inkl. 13. Monatslohn
 (max. 145%)
 
-Pädagogi16
-sches Diplom
-Kindergarten,
-Primarstufe
-oder höhere
-Stufe
+Primarstufe Pädagogisches
+Diplom Kindergarten, Primarstufe oder höhere Stufe
+
+16
 
 Fr. 76'380
 
 Fr. 110'751
 
-Primarstufe
-
-Diplom für
-den Unterricht TG/TW
+Primarstufe Diplom für den
+Unterricht TG/
+TW
 
 22
 
@@ -912,28 +893,21 @@ Fr. 68'713
 
 Fr. 99'634
 
-Primarstufe
-
-ohne
-32
-pädagogische Ausbildung (Kindergarten- oder
-Primarschulunterricht)
+Primarstufe ohne pädagogi- 32
+sche Ausbildung
+(Kindergartenoder Primarschulunterricht)
 
 Fr. 64'081
 
 Fr. 92'918
 
-Primarstufe
-
-ohne
-pädagogische Ausbildung
+Primarstufe ohne pädagogi- 23
+sche Ausbildung
 (TG/TW)
 
 Fr. 57'694
 
 Fr. 83'656
-
-23
 
 17
 
@@ -942,9 +916,7 @@ Stufe
 
 Diplome
 
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
@@ -952,11 +924,7 @@ Jahreslohn
 inkl. 13. Monatslohn
 (max. 145%)
 
-Primarstufe
-
-Kantonales
-Diplom in
-schulischer
+Primarstufe Kantonales Diplom in schulischer
 Heilpädagogik
 
 17
@@ -965,63 +933,11 @@ Fr. 80'158
 
 Fr. 116'229
 
-Primarstufe
-
-Diplom EDK 17
-in schulischer
+Primarstufe Diplom EDK in
+schulischer
 Heilpädagogik
 
-Fr. 89'984
-
-Fr. 130'477
-
-Diplome
-
-Lohnklasse
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
-
-Sekundarstu- Universitärer
-fe 1 (OS)
-Bachelor mit
-Unterrichtsfach
-
-14
-
-Fr. 89'984
-
-Fr. 130'477
-
-Sekundarstu- Bachelor FH
-fe 1 (OS)
-mit Unterrichtsfach
-
-14
-
-Fr. 89'984
-
-Fr. 130'477
-
-Sekundarstu- Eidgenössife 1 (OS)
-scher Fachausweis
-
-14
-
-Fr. 89'984
-
-Fr. 130'477
-
-Sekundarstu- Eidgenössife 1 (OS)
-sches Fähigkeitszeugnis
-eines Konservatoriums
-
-14
+17
 
 Fr. 89'984
 
@@ -1031,16 +947,7 @@ Fr. 130'477
 
 Stufe
 
-18
-
-405.3
-Stufe
-
-Diplome
-
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
@@ -1048,8 +955,64 @@ Jahreslohn
 inkl. 13. Monatslohn
 (max. 145%)
 
-Sekundarstu- Bachelor FH 14
-fe 1 (OS)
+Sekundarstufe Universitärer
+1 (OS)
+Bachelor mit
+Unterrichtsfach
+
+14
+
+Fr. 89'984
+
+Fr. 130'477
+
+Sekundarstufe Bachelor FH
+1 (OS)
+mit Unterrichtsfach
+
+14
+
+Fr. 89'984
+
+Fr. 130'477
+
+Sekundarstufe Eidgenössi1 (OS)
+scher Fachausweis
+
+14
+
+Fr. 89'984
+
+Fr. 130'477
+
+Sekundarstufe Eidgenössi14
+1 (OS)
+sches Fähigkeitszeugnis
+eines Konservatoriums
+
+Fr. 89'984
+
+Fr. 130'477
+
+18
+
+Diplome
+
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(max. 145%)
+
+Sekundarstufe Bachelor FH 14
+1 (OS)
 in einem
 Fach und
 Lehrdiplom in
@@ -1060,8 +1023,8 @@ Fr. 89'984
 
 Fr. 130'477
 
-Sekundarstu- Diplom EDK 14
-fe 1 (OS)
+Sekundarstufe Diplom EDK 14
+1 (OS)
 in schulischer
 Heilpädagogik
 
@@ -1069,8 +1032,8 @@ Fr. 89'984
 
 Fr. 130'477
 
-Sekundarstu- Kantonales
-fe 1 (OS)
+Sekundarstufe Kantonales
+1 (OS)
 Diplom in
 schulischer
 Heilpädagogik
@@ -1081,21 +1044,21 @@ Fr. 80'158
 
 Fr. 116'229
 
-Sekundarstu- Kantonales
-17
-fe 1 (OS)
+Sekundarstufe Kantonales
+1 (OS)
 Diplom
-HW/Werken/
-Bildende
-Künste/Musik
-mit pädagogischer Ausbildung
+HW/
+Werken/Bildende Künste/Musik mit
+pädagogischer Ausbildung
+
+17
 
 Fr. 80'158
 
 Fr. 116'229
 
-Sekundarstu- Universitärer
-fe 1 (OS)
+Sekundarstufe Universitärer
+1 (OS)
 Bachelor mit
 Unterrichtsfach
 
@@ -1105,8 +1068,8 @@ Fr. 78'277
 
 Fr. 113'502
 
-Sekundarstu- Bachelor FH
-fe 1 (OS)
+Sekundarstufe Bachelor FH
+1 (OS)
 mit Unterrichtsfach
 
 15
@@ -1122,9 +1085,7 @@ Stufe
 
 Diplome
 
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
@@ -1138,8 +1099,8 @@ Fr. 78'277
 
 Fr. 113'502
 
-Sekundarstu- Berufsqualifi- 15
-fe 1 (OS)
+Sekundarstufe Berufsqualifi- 15
+1 (OS)
 zierendes Diplom eines
 Konservatoriums ohne
 pädagogische Ausbildung
@@ -1148,53 +1109,46 @@ Fr. 78'277
 
 Fr. 113'502
 
-Sekundarstu- Pädagogi15
-fe 1 (OS)
+Sekundarstufe Pädagogi1 (OS)
 sche Ausbildung Primarstufe (und
 Anmeldebestätigung bei
 fehlender
 akademischer Ausbildung)
 
+15
+
 Fr. 78'277
 
 Fr. 113'502
 
-Sekundarstu- Universitärer 15
-fe 1 (OS)
-Bachelor
-ohne Unterrichtsfach mit
+Sekundarstufe Universitärer 15
+1 (OS)
+Bachelor ohne Unterrichtsfach mit
 pädagogischer Ausbildung
 
 Fr. 78'277
 
 Fr. 113'502
 
-Sekundarstu- Universitärer
-fe 1 (OS)
-Bachelor
-ohne Unterrichtsfach
-ohne
-pädagogische Ausbildung
+Sekundarstufe Universitärer 19
+1 (OS)
+Bachelor ohne Unterrichtsfach ohne pädagogische Ausbildung
 
 Fr. 73'780
 
 Fr. 106'981
 
-Sekundarstu- Eidgenössife 1 (OS)
+Sekundarstufe Eidgenössi1 (OS)
 scher Fachausweis
 
 20
-
-19
 
 405.3
 Stufe
 
 Diplome
 
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
@@ -1202,8 +1156,8 @@ Jahreslohn
 inkl. 13. Monatslohn
 (max. 145%)
 
-Sekundarstu- Ohne akade- 19
-fe 1 (OS)
+Sekundarstufe Ohne akade- 19
+1 (OS)
 misches Diplom oder
 tiefere Ausbildung als universitärer Bachelor mit
 pädagogischer Ausbildung
@@ -1212,16 +1166,14 @@ Fr. 73'780
 
 Fr. 106'981
 
-Sekundarstu- Ohne akade- 21
-fe 1 (OS)
+Sekundarstufe Ohne akade- 21
+1 (OS)
 misches Diplom oder
-tiefere Ausbildung als universitärer Bachelor für
-den Unterricht in den
-Fächern
+tiefere Ausbildung als universitärer Bachelor für den
+Unterricht in
+den Fächern
 Handarbeit
-oder Hauswirtschaft
-ohne
-pädagogische Ausbildung
+oder Hauswirtschaft ohne pädagogische Ausbildung
 
 Fr. 66'113
 
@@ -1229,16 +1181,11 @@ Fr. 95'864
 
 3
 
-21
-
-405.3
 Stufe
 
 Diplome
 
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
@@ -1255,9 +1202,16 @@ Unterrichtsfach
 
 9
 
+Fr. 151'949
+
 Fr. 104'792
 
-Fr. 151'949
+21
+
+405.3
+Stufe
+
+Diplome
 
 Allgemeine
 Mittelschule
@@ -1321,38 +1275,46 @@ Mittelschule
 
 Eidgenössischer Fachausweis
 
+10
+
+Fr. 87'963
+
+Fr. 127'547
+
+Allgemeine
+Mittelschule
+
+Universitärer
+Bachelor/Bachelor FH
+
+10
+
 Fr. 87'963
 
 Fr. 127'547
 
 22
 
-10
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
 
 405.3
 Stufe
 
 Diplome
 
-Allgemeine
-Mittelschule
-
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
 Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
-
-Universitärer 10
-Bachelor/Bachelor FH
-
-Fr. 87'963
-
-Fr. 127'547
 
 Allgemeine
 Mittelschule
@@ -1393,8 +1355,10 @@ Fr. 116'229
 Allgemeine
 Mittelschule
 
-Universitärer 12
+Universitärer
 Bachelor/Bachelor FH
+
+12
 
 Fr. 80'158
 
@@ -1405,33 +1369,14 @@ Mittelschule
 
 Lehrdiplom
 12
-Sekundarstufe (LDS)
-ohne
-pädagogische Ausbildung
+Sekundarstufe (LDS) ohne pädagogische Ausbildung
 
 Fr. 80'158
 
 Fr. 116'229
 
-23
-
-405.3
-Stufe
-
-Diplome
-
 Allgemeine
 Mittelschule
-
-Lohnklasse
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
 
 Ohne Diplom 13
 oder tiefere
@@ -1443,13 +1388,16 @@ Fr. 66'113
 
 Fr. 95'864
 
+23
+
+405.3
+4
+
 Stufe
 
 Diplome
 
-Lohnklasse
-
-Jahreslohn
+Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
 
@@ -1489,30 +1437,11 @@ Fr. 96'057
 
 Fr. 139'283
 
-4
-
-24
-
-405.3
-Stufe
-
-Diplome
-
 Berufsfachschule
 
-Lohnklasse
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
-
 Diplom höhe- 6
-rer Fachschule (HF)
-mit pädagogischer Ausbildung
+rer Fachschule (HF) mit
+pädagogischer Ausbildung
 
 Fr. 89'984
 
@@ -1523,11 +1452,22 @@ Berufsfachschule
 Eidgenössischer Fachausweis mit
 pädagogischer Ausbildung
 
-6
-
 Fr. 89'984
 
 Fr. 130'477
+
+24
+
+6
+
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
 
 Berufsfachschule
 
@@ -1537,67 +1477,56 @@ mit pädagogischer Ausbildung
 
 Fr. 82'081
 
-Fr. 119'018
-
-Diplome
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
 Jahreslohn
 inkl. 13. Monatslohn
 (max. 145%)
+Fr. 119'018
 
-DirektionsPädagogi30
-und/oder Auf- scher Berater
-sichtsfunktion des Sonderschulwesens
+5
+
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Direktionsund/oder Aufsichtsfunktion
+
+Pädagogi30
+scher Berater
+des Sonderschulwesens
 
 Fr. 98'171
 
 Fr. 142'347
 
-DirektionsSchulinspekund/oder Auf- tor der oblisichtsfunktion gatorischen
+Direktionsund/oder Aufsichtsfunktion
+
+Schulinspek- 29
+tor der obligatorischen
 Schulzeit
 
 Fr. 104'792
 
 Fr. 151'949
 
-5
+Direktionsund/oder Aufsichtsfunktion
 
-Stufe
-
-Lohnklasse
-
-29
-
-25
-
-405.3
-Stufe
-
-Diplome
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
-
-DirektionsSchulinspek- 28
-und/oder Auf- tor der Allgesichtsfunktion meinen Mittelschule und
+Schulinspek- 28
+tor der Allgemeinen Mittelschule und
 Berufsfachschule
 
 Fr. 119'408
 
 Fr. 173'141
 
-DirektionsDirektor einer 28
-und/oder Auf- Allgemeinen
-sichtsfunktion Mittelschule
+Direktionsund/oder Aufsichtsfunktion
+
+Direktor einer 28
+Allgemeinen
+Mittelschule
 oder einer
 Berufsfachschule
 
@@ -1605,20 +1534,27 @@ Fr. 119'408
 
 Fr. 173'141
 
-DirektionsSektionschef
-und/oder Auf- einer Berufssichtsfunktion fachschule
+Direktionsund/oder Aufsichtsfunktion
+
+Sektionschef
+einer Berufsfachschule
 
 Fr. 107'099
 
 Fr. 155'294
 
+2
+
+Jahreslohn
+inkl. 13. Monatslohn
+(max. 145%)
+
+25
+
+405.3
 Referenz Jahr 2010
 
 26
-
-Lohnklasse
-
-2
 
 405.3
 
@@ -1635,6 +1571,38 @@ Beschluss
 16.12.2014
 16.12.2014
 10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+12.05.2022
+12.05.2022
+12.05.2022
 
 Inkrafttreten
 01.09.2012
@@ -1648,6 +1616,38 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.09.2022
+01.09.2022
+01.09.2022
 
 Element
 Erlass
@@ -1661,6 +1661,38 @@ Art. 34 Abs. 2
 Art. 29 Abs. 1
 Art. 48 Abs. 2
 Art. 3a
+Art. 26
+Art. 26 Abs. 1
+Art. 27
+Art. 27 Abs. 1
+Art. 29 Abs. 1
+Art. 32 Abs. 2
+Art. 34 Abs. 2
+Art. 48 Abs. 2
+Titel 1.1.1
+Titel 1.1.2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
+Art. 13
+Art. 13a
+Art. 13b
+Art. 13c
+Titel 1.1.3
+Titel 1.1.4
+Art. 17
+Art. 18
+Art. 19
+Titel 1.1.5
+Art. 3a
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -1674,166 +1706,38 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
-
-10.11.2016
-
-01.01.2018
-
-Art. 26
-
 Titel geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 26 Abs. 1
-
 geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 27
-
 Titel geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 27 Abs. 1
-
 geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 29 Abs. 1
-
 geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 32 Abs. 2
-
 eingefügt
-
-10.11.2016
-
-01.01.2018
-
-Art. 34 Abs. 2
-
 eingefügt
-
-10.11.2016
-
-01.01.2018
-
-Art. 48 Abs. 2
-
 aufgehoben
-
-14.12.2018
-
-01.01.2020
-
-Titel 1.1.1
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Titel 1.1.2
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12 Abs. 1
-
 geändert
-
-14.12.2018
-
-01.01.2020
-
-Art. 12 Abs. 2
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12a
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12b
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12c
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12d
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12e
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12f
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 12g
-
 eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 13
-
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 38/2011
@@ -1846,149 +1750,41 @@ BO/Abl. 15/2014
 BO/Abl. 15/2014
 BO/Abl. 4/2015
 BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2022-069
+RO/AGS 2022-069
+RO/AGS 2022-069
 
 27
-
-405.3
-Beschluss
-14.12.2018
-
-Inkrafttreten
-01.01.2020
-
-Element
-Art. 13a
-
-Änderung
-eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 13b
-
-eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 13c
-
-eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Titel 1.1.3
-
-eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Titel 1.1.4
-
-eingefügt
-
-14.12.2018
-
-01.01.2020
-
-Art. 17
-
-aufgehoben
-
-14.12.2018
-
-01.01.2020
-
-Art. 18
-
-aufgehoben
-
-14.12.2018
-
-01.01.2020
-
-Art. 19
-
-aufgehoben
-
-14.12.2018
-
-01.01.2020
-
-Titel 1.1.5
-
-eingefügt
-
-28
-
-Quelle Publikation
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
 
 405.3
 
@@ -1996,366 +1792,226 @@ RO/AGS 2019-105,
 Element
 Erlass
 Titel 1.1.1
+Art. 3a
+Art. 3a
+Art. 3a
+Titel 1.1.2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
+Art. 13
+Art. 13a
+Art. 13b
+Art. 13c
+Titel 1.1.3
+Titel 1.1.4
+Art. 17
+Art. 18
+Art. 19
+Titel 1.1.5
+Art. 26
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 1
+Art. 27
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 32 Abs. 2
+Art. 32 Abs. 2
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 48 Abs. 2
+Art. 48 Abs. 2
+Titel T1
+Art. T1-1
+
+28
 
 Beschluss
 14.09.2011
 14.12.2018
+12.03.2014
+10.11.2016
+12.05.2022
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+12.03.2014
+10.11.2016
+12.03.2014
+10.11.2016
+12.03.2014
+10.11.2016
+12.03.2014
+10.11.2016
+16.12.2014
+10.11.2016
+12.03.2014
+10.11.2016
+12.03.2014
+10.11.2016
+16.12.2014
+10.11.2016
+12.05.2022
+12.05.2022
 
 Inkrafttreten
 01.09.2012
 01.01.2020
+01.09.2015
+01.01.2018
+01.09.2022
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.09.2015
+01.01.2018
+01.09.2015
+01.01.2018
+01.09.2015
+01.01.2018
+01.09.2015
+01.01.2018
+01.01.2015
+01.01.2018
+01.09.2015
+01.01.2018
+01.09.2015
+01.01.2018
+01.01.2015
+01.01.2018
+01.09.2022
+01.09.2022
 
 Änderung
 Erstfassung
 eingefügt
-
-Art. 3a
-Art. 3a
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
 eingefügt
 eingefügt
-
-Titel 1.1.2
-
-14.12.2018
-
-01.01.2020
-
+aufgehoben
 eingefügt
-
-Art. 12 Abs. 1
-
-14.12.2018
-
-01.01.2020
-
 geändert
-
-Art. 12 Abs. 2
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 12a
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 12b
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 12c
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 12d
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 12e
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 12f
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 12g
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 13
-
-14.12.2018
-
-01.01.2020
-
 aufgehoben
-
-Art. 13a
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 13b
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 13c
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Titel 1.1.3
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Titel 1.1.4
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 17
-
-14.12.2018
-
-01.01.2020
-
 aufgehoben
-
-Art. 18
-
-14.12.2018
-
-01.01.2020
-
 aufgehoben
-
-Art. 19
-
-14.12.2018
-
-01.01.2020
-
 aufgehoben
-
-Titel 1.1.5
-
-14.12.2018
-
-01.01.2020
-
 eingefügt
-
-Art. 26
-Art. 26
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
 Titel geändert
 Titel geändert
-
-Art. 26 Abs. 1
-Art. 26 Abs. 1
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
 geändert
 geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 38/2011
-RO/AGS 2019-105,
-2019-106
+RO/AGS 2019-105, 2019-106
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2022-069
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-
-29
-
-405.3
-Element
-Art. 27
-Art. 27
-
-Beschluss
-12.03.2014
-10.11.2016
-
-Inkrafttreten
-01.09.2015
-01.01.2018
-
-Änderung
-Titel geändert
-Titel geändert
-
-Art. 27 Abs. 1
-Art. 27 Abs. 1
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 29 Abs. 1
-Art. 29 Abs. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 32 Abs. 2
-Art. 32 Abs. 2
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
-eingefügt
-eingefügt
-
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
-eingefügt
-eingefügt
-
-Art. 48 Abs. 2
-Art. 48 Abs. 2
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-aufgehoben
-aufgehoben
-
-30
-
-Quelle Publikation
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2022-069
+RO/AGS 2022-069
