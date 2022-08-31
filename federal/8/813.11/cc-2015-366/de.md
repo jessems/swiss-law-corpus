@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2022-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220505/de/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220505-de-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz vor gefährlichen Stoffen und <br>Zubereitungen
 
 (Chemikalienverordnung, ChemV)
 
-vom 5. Juni 2015 (Stand am 5. Mai 2022)
+vom 5. Juni 2015 (Stand am 1. September 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1484,8 +1484,8 @@ Für die Einstufung, Kennzeichnung und Verpackung von Stoffen und Zubereitungen 
 Zur Bestimmung der Eigenschaften von Stoffen und Zubereitungen sind Prüfungen durchzuführen:
 
 - a. nach den Prüfmethoden, die in der Verordnung (EG) Nr. 440/2008[^172] festgelegt sind;
-- b. nach den OECD-Testrichtlinien für Chemikalien (OECD Guidelines for the Testing of Chemicals) in der Fassung vom 14. Juni 2021[^173]; oder
-- c. nach den Prüfmethoden, die im Handbuch der UNO über Prüfungen und Kriterien zur Bestimmung physikalischer Gefahren (UN Manual of Tests and Criteria)[^174] festgelegt sind;
+- b. nach den OECD-Testrichtlinien für Chemikalien (OECD Guidelines for the Testing of Chemicals) in der Fassung vom 30. Juni 2022[^173]; oder
+- c. nach den Prüfmethoden, die im Handbuch der UNO über Prüfungen und Kriterien zur Bestimmung physikalischer Gefahren (UN Manual of Tests and Criteria)[^174] festgelegt sind.
 
 ## 3 Anforderungen an das Sicherheitsdatenblatt
 
@@ -1539,11 +1539,15 @@ Stoffe, die in der Verordnung (EU) 2020/217[^186] (sog. 14. ATP) aufgelistet sin
 
 Stoffe, die in der Verordnung (EU) 2021/849[^188] (sog. 17. ATP) aufgelistet sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen, bis zum 16. Dezember 2022 abgegeben werden.
 
+## 13 Übergangsbestimmung zur Änderung vom 9. August 2022
+
+Stoffe, die in der delegierten Verordnung (EU) 2022/692[^189] (sog. 18. ATP) aufgelistet sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen, bis zum 30. November 2023 abgegeben werden.
+
 Anhang 3
 
 (Art. 5 Abs. 2 und 3, 19 Bst. c und d, 70 Abs. 1 und 84 Bst. b)
 
-# Liste der besonders besorgniserregenden Stoffe (Kandidatenliste)[^189]
+# Liste der besonders besorgniserregenden Stoffe (Kandidatenliste)[^190]
 
 Anhang 4
 
@@ -1557,7 +1561,7 @@ Anhang 4
 
 1.2 Ob die Angaben nach den Ziffern 7–10 erforderlich sind, hängt von der in Verkehr gebrachten Menge ab.
 
-1.3 Bei Verweisen auf die Anhänge VII–XI der EU-REACH-Verordnung[^190] müssen die Anforderungen bezüglich Nanomaterialien und Nanoformen nicht erfüllt werden.
+1.3 Bei Verweisen auf die Anhänge VII–XI der EU-REACH-Verordnung[^191] müssen die Anforderungen bezüglich Nanomaterialien und Nanoformen nicht erfüllt werden.
 
 ## 2 Allgemeine Angaben über die Anmelderin
 
@@ -1597,7 +1601,7 @@ Es sind folgende Angaben zu liefern:
 
 Anzugeben sind:
 
-- a. die Einstufung des Stoffs nach Artikel 6 Absatz 1 für alle Gefahrenklassen und -kategorien der EU-CLP-Verordnung[^191]; wurde für eine Gefahrenklasse oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
+- a. die Einstufung des Stoffs nach Artikel 6 Absatz 1 für alle Gefahrenklassen und -kategorien der EU-CLP-Verordnung[^192]; wurde für eine Gefahrenklasse oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
 - b. die Kennzeichnung des Stoffs gemäss Artikel 10;
 - c. die allfälligen spezifischen Konzentrationsgrenzwerte, die sich aus der Anwendung von Artikel 10 der EU-CLP-Verordnung ergeben.
 
@@ -1677,14 +1681,14 @@ Anhang 5
 
 # Stoffe und Zubereitungen der Gruppen 1 und 2
 
-## 1 Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung[^192] gekennzeichnet sind
+## 1 Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung[^193] gekennzeichnet sind
 
 ### 1.1 Gruppe 1
 
-| a. | [Bild] in Verbindung mit | H300[^193]: Lebensgefahr bei Verschlucken, oder H310: Lebensgefahr bei Hautkontakt, oder H330: Lebensgefahr bei Einatmen, oder Kombinationen der obgenannten Gefahrenhinweise |
+| a. | [Bild] in Verbindung mit | H300[^194]: Lebensgefahr bei Verschlucken, oder H310: Lebensgefahr bei Hautkontakt, oder H330: Lebensgefahr bei Einatmen, oder Kombinationen der obgenannten Gefahrenhinweise |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV[^194] gekennzeichnet mit: |  |
+| c. | Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV[^195] gekennzeichnet mit: |  |
 |  | [Bild] in Verbindung mit | H340: Kann genetische Defekte verursachen, oder H350: Kann (*beim Einatmen*) Krebs erzeugen, oder H360: Kann die Fruchtbarkeit beeinträchtigen /<br>Kann das Kind im Mutterleib schädigen |
 
 ### 1.2 Gruppe 2
@@ -1702,7 +1706,7 @@ Anhang 5
 
 ### 2.1 Gruppe 1
 
-| a. | [Bild] in Verbindung mit | R28[^195]: Sehr giftig beim Verschlucken, oder R27: Sehr giftig bei Berührung mit der Haut, oder R26: Sehr giftig beim Einatmen, oder Kombinationen der obgenannten R-Sätze |
+| a. | [Bild] in Verbindung mit | R28[^196]: Sehr giftig beim Verschlucken, oder R27: Sehr giftig bei Berührung mit der Haut, oder R26: Sehr giftig beim Einatmen, oder Kombinationen der obgenannten R-Sätze |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Stoffe und Zubereitungen gemäss Anhang 1.10 ChemRRV gekennzeichnet mit: |  |
@@ -1727,13 +1731,17 @@ Anhang 6
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^196]
+…[^197]
 
 Anhang 7
 
 (Art. 26 Abs. 1 Bst. j und 84 Bst. d)
 
-# Liste der neuen Stoffe, <br>für die keine Anmeldung erforderlich ist<sup>[^197]</sup>
+# Liste der neuen Stoffe, <br>für die keine Anmeldung erforderlich ist<sup>[^198]</sup>
+
+## Übergangsbestimmung vom 9. August 2022
+
+Die Stoffe «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» und «FSM-004Y», die mit der Änderung vom 9. August 2022 aus Anhang 7[^199] gestrichen werden, dürfen noch bis zum 31. Dezember 2023 ohne Anmeldung in Verkehr gebracht werden.
 
 [^1]: SR 455
 [^2]: SR 813.1
@@ -1905,10 +1913,10 @@ Anhang 7
 [^168]: SR 814.82
 [^169]: SR 814.012
 [^170]: SR 941.20
-[^171]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2021/849, ABl. L 188 vom 28.5.2021, S. 27.
+[^171]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2022/692, ABl. L 129 vom 3.5.2022, S. 1.
 [^172]: Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1390, ABl. L 247 vom 26.9.2019, S. 1.
-[^173]: Die OECD-Testrichtlinien für Chemikalien können im Internet bei der OECD kostenlos abgerufen werden unter: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en
-[^174]: Das Handbuch (seventh revised edition 2019) kann im Internet bei der UNO kostenlos abgerufen werden unter: www.unece.org/trans/danger/publi/manual/rev7/manrev7-files_e.html.
+[^173]: Die OECD-Testrichtlinien für Chemikalien können im Internet bei der OECD kostenlos abgerufen werden unter: www.oecd.org/chemicalsafety/testing/oecdguidelinesforthetestingofchemicals.html.
+[^174]: Das Handbuch (seventh revised edition 2019 und amendment 1 2021) kann im Internet bei der UNO kostenlos abgerufen werden unter: www.unece.org/trans/danger/publi/manual/rev7/manrev7-files_e.html.
 [^175]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch die Verordnung (EU) 2020/878, ABl. L 203 vom 26.6.2020, S. 28.
 [^176]: Verordnung (EU) Nr. 286/2011 der Kommission vom 10. März 2011 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 83 vom 30.3.2011, S. 1.
 [^177]: Verordnung (EU) Nr. 487/2013 der Kommission vom 8. Mai 2013 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 149 vom 1.6.2013, S. 1.
@@ -1923,12 +1931,14 @@ Anhang 7
 [^186]: Delegierte Verordnung (EU) 2020/217 der Kommission vom 4. Oktober 2019 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, ABl. L 44 vom 18.2.2020, S. 1.
 [^187]: Delegierte Verordnung (EU) 2020/1182 der Kommission vom 19. Mai 2020 zur Änderung des Anhangs VI Teil 3 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 261 vom 11.8.2020, S. 2.
 [^188]: Delegierte Verordnung (EU) 2021/849 der Kommission vom 11. März 2021 zur Änderung des Anhangs VI Teil 3 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 188 vom 28.5.2021, S. 27.
-[^189]: Der Inhalt der Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung vom 1. Februar 2022 und enthält 219 Stoffe und Stoffgruppen.
-[^190]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2021/979, ABl. L 216 vom 18.6.2021, S. 121.
-[^191]: Siehe Fussnote zu Anhang 2 Ziff. 1.
-[^192]: Siehe Fussnote zu Art. 2 Abs. 4.
-[^193]: Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
-[^194]: SR 814.81
-[^195]: Die Nummer des R-Satzes muss nicht in der Kennzeichnung erscheinen.
-[^196]: Die Änderungen können unter AS 2015 1903 konsultiert werden.
-[^197]: Der Inhalt der Liste der nicht anmeldepflichtigen neuen Stoffe wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung vom 1. Mai 2022 und enthält 3 Stoffe.
+[^189]: Delegierte Verordnung (EU) 2022/692 der Kommission vom 16. Februar 2022 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 129 vom 3.5.2022, S. 1.
+[^190]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/444 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Kandidatenliste gilt in der Fassung vom 1. Sept. 2022 und enthält 223 Stoffe und Stoffgruppen.
+[^191]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2022/477, ABl. L 98 vom 25.3.2022, S. 38.
+[^192]: Siehe Fussnote zu Anhang 2 Ziff. 1.
+[^193]: Siehe Fussnote zu Art. 2 Abs. 4.
+[^194]: Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
+[^195]: SR 814.81
+[^196]: Die Nummer des R-Satzes muss nicht in der Kennzeichnung erscheinen.
+[^197]: Die Änderungen können unter AS 2015 1903 konsultiert werden.
+[^198]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/444 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Liste der nicht anmeldepflichtigen Stoffe gilt in der Fassung vom 1. Sept. 2022 und enthält 0 Stoffe.
+[^199]: Der Inhalt der Liste konnte gemäss bisherigem Recht kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Bis zum Inkrafttreten der Änderung vom 9. August 2022 galt sie in der Fassung vom 1. Mai 2022 und enthielt die 3 genannten Stoffe.
