@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/211090/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/221549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. November 2021)
+vom 20. Dezember 2011 (Stand 1. September 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -112,9 +112,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -152,6 +154,7 @@ nGS-Fundstelle
 2021-024
 2021-044
 2021-087
+2022-050
 
 Erlassdatum
 20.12.2011
@@ -172,6 +175,7 @@ Erlassdatum
 26.01.2021
 25.05.2021
 19.10.2021
+23.08.2022
 
 Vollzugsbeginn
 01.01.2012
@@ -192,10 +196,10 @@ Vollzugsbeginn
 01.02.2021
 01.07.2021
 01.11.2021
+01.09.2022
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -229,7 +233,6 @@ nGS-Fundstelle
 2019-080
 2020-006
 2021-024
-2021-044
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -249,7 +252,6 @@ Erlassdatum
 29.10.2019
 03.03.2020
 26.01.2021
-25.05.2021
 
 Vollzugsbeginn
 01.01.2012
@@ -268,11 +270,9 @@ Vollzugsbeginn
 01.01.2020
 01.05.2020
 01.02.2021
-01.07.2021
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -292,15 +292,32 @@ Anhang 1
 3
 
 381.181
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
+25.05.2021
 19.10.2021
-01.11.2021
-Anhang 1
+23.08.2022
 
 4
 
-Änderungstyp nGS-Fundstelle
-Inhalt geändert 2021-087
+Vollzugsbeginn
+01.07.2021
+01.11.2021
+01.09.2022
+
+Bestimmung
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2021-044
+2021-087
+2022-050
 
 381.181
 Anhang
@@ -357,10 +374,8 @@ Kursana Residenz
 obvita Wohnen im Seniorenalter
 1.221
 Pflegeheim St.Otmar
-1.23
-Riederenholz, Wohnheim für Betagte
-1.2410
-Verein Altersheime Sömmerli
+1.2310
+…
 1
 2
 3
@@ -412,8 +427,7 @@ St.Gallen
 St.Gallen
 St.Gallen
 St.Gallen
-St.Gallen
-St.Gallen
+…
 
 15
 108
@@ -425,8 +439,7 @@ St.Gallen
 64
 60
 93
-25
-117
+…
 
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
@@ -437,22 +450,23 @@ Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
-Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 
 381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-1.251
+1.241
+1.252
 1.26
-1.27 2
-1.283
-1.294
-1.305
-1.311
-1.326
-1.337
-1.347
+1.27 3
+1.284
+1.295
+1.306
+1.312
+1.327
+1.338
+1.348
 
 1
 2
@@ -461,6 +475,7 @@ Nr.
 5
 6
 7
+8
 
 Name der Einrichtung
 
@@ -468,6 +483,7 @@ Standort
 
 Plätze
 
+Verein Altersheime Sömmerli
 Wienerberg Wohn- und Pflegehaus
 Alterszentrum Kappelhof
 Casa Solaris
@@ -482,6 +498,7 @@ zum Betrieb von Wohnmöglichkeiten
 für Körperbehinderte
 
 St.Gallen
+St.Gallen
 Wittenbach
 Gossau
 St.Gallen
@@ -492,6 +509,7 @@ Abtwil
 Wittenbach
 St.Gallen
 
+117
 75
 100
 32
@@ -500,16 +518,17 @@ St.Gallen
 52
 131
 78
-40
-33
+41
+36
 
+Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
-Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 
 381.181
 Nr.
@@ -603,9 +622,9 @@ Alters- und Pflegeheim Hof Haslach
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
-3.07
-Alters- und Pflegeheim Rheinauen
-3.08
+3.077
+Zentrum Rheinauen
+3.087
 Altersheim Feldhof
 3.09
 Altersheim Geserhus Rebstein-Marbach
@@ -626,6 +645,7 @@ Verein RHYBOOT
 4
 5
 6
+7
 
 Standort
 
@@ -652,8 +672,8 @@ Altstätten
 60
 48
 42
-43
-69
+78
+74
 48
 24
 26
@@ -667,6 +687,7 @@ Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 
 381.181
 Nr.
@@ -765,8 +786,7 @@ Vilters-Wangs
 Novellas Generationenhaus
 …
 5.128
-2
-5.13
+5.132
 Tertianum Blumenaupark
 
 Standort
@@ -830,15 +850,15 @@ Name der Einrichtung
 Alters- und Pflegeheim Aeschen
 Altersheim Tschächli
 6.02 1
-Pension Mürtschen
+Pflegezentren Eschenbach «Mürtschen»
 6.03 2
 6.043
 …
-6.054
+6.052
 Alterszentrum Sonnhalde
 6.06
 Altersheim Bürgerspital Rapperswil
-6.07
+6.072
 RaJoVita Pflegewohnung Porthof
 …
 6.085
@@ -855,11 +875,11 @@ Alters- und Pflegezentrum Kreuzstift
 6.148
 Pension Obersee
 6.152
-Altersheim Berg
+Pflegezentren Eschenbach «Berg»
 6.16
 Altersheim Städtli
-6.17
-Pflegezentrum Linthgebiet
+6.1711
+…
 6.18 8
 Tertianum Wismetpark
 6.19
@@ -881,6 +901,7 @@ Porthof AG
 8
 9
 10
+11
 
 Standort
 
@@ -900,7 +921,7 @@ Schänis
 Schmerikon
 St.Gallenkappel
 Uznach
-Uznach
+…
 Weesen
 Weesen
 Gommiswald
@@ -908,7 +929,7 @@ Jona
 Rapperswil-Jona
 
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
@@ -917,16 +938,17 @@ Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 Eingefügt durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 
 Plätze
 
 22
 26
-50
+42
 …
-60
+64
 41
-8
+10
 …
 70
 69
@@ -936,7 +958,7 @@ Plätze
 57
 32
 32
-75
+…
 43
 13
 66
@@ -956,7 +978,7 @@ Im Horb, Wohnen im Alter
 Seniorenheim Neckertal
 7.03
 Seniorenzentrum Solino
-7.04
+7.043
 Alters- und Pflegeheime Ebnat-Kappel
 7.05 3
 Tertianum Rosenau
@@ -1001,7 +1023,7 @@ Alt St.Johann
 Brunnadern
 Bütschwil
 Ebnat-Kappel
-Kirchberg
+Bazenheid
 Kirchberg
 Lichtensteig
 …
@@ -1016,8 +1038,8 @@ Wattwil
 35
 68
 103
-117
-71
+106
+75
 80
 20
 …
@@ -1025,7 +1047,7 @@ Wattwil
 
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
-Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
