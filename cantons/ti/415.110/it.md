@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.110"
 title: "Regolamento delle scuole professionali"
 lang: "it"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/215521/it"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220781/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19834"
 format: "pdf"
 ---
@@ -451,30 +451,37 @@ Retribuzione nel settore sociosanitario
 Art. 29b24 1Le persone in formazione che frequentano scuole specializzate superiori del settore
 sociosanitario percepiscono dalla scuola le indennità mensili definite dal Consiglio di Stato.
 2Il Cantone recupera dagli istituti di formazione pratica il salario riconosciuto alle persone in
-formazione durante i periodi di formazione pratica.
+formazione di cui al cpv. 1 durante i periodi di formazione pratica.
 3La persona in formazione che intende interrompere la formazione è tenuta a rispettare un termine
 di preavviso di un mese per la fine di un mese. Il versamento dell’indennità viene sospeso
 immediatamente.
-4La persona in formazione è tenuta ad osservare il segreto professionale e d’ufficio anche quando
+4Le persone in formazione che frequentano la Scuola specializzata per le professioni sanitarie e
+sociali percepiscono dalle aziende, dagli istituti o dalle organizzazioni terze presso i quali svolgono
+periodi di formazione pratica (stage pratici) le indennità mensili definite dal Consiglio di Stato.
+5La persona in formazione è tenuta ad osservare il segreto professionale e d’ufficio anche quando
 termina o abbandona la formazione pratica e la scuola.
-Capitolo secondo
-Attività didattica e valutazione
-Programmazione dell’insegnamento
-1Ogni docente ha l’obbligo di programmare il proprio insegnamento e di esporre il proprio
-Art. 30
-piano alle persone in formazione all’inizio dell’anno scolastico.
-
+6La Sezione della formazione sanitaria e sociale, tramite l’unità di coordinamento stage
+sociosanitari, coordina la gestione amministrativa delle indennità e della fatturazione agli enti di
+formazione di cui al cpv. 2, in collaborazione con le scuole e l'Ufficio degli stipendi e delle
+assicurazioni.
 Art. introdotto dal R 8.7.2020; in vigore dal 1.8.2020 - BU 2020, 229.
 Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
-24 Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
+24 Art. modificato dal R 11.5.2022; in vigore dal 1.9.2022 - BU 2022, 127; precedente modifica: BU 2016,
+346.
 22
 23
 
 7
 
 415.110
-2In qualsiasi momento dell’anno scolastico il docente deve essere in grado di documentare lo stato
 
+Capitolo secondo
+Attività didattica e valutazione
+Programmazione dell’insegnamento
+1Ogni docente ha l’obbligo di programmare il proprio insegnamento e di esporre il proprio
+Art. 30
+piano alle persone in formazione all’inizio dell’anno scolastico.
+2In qualsiasi momento dell’anno scolastico il docente deve essere in grado di documentare lo stato
 raggiunto nello svolgimento del programma, nonché gli elementi di valutazione di cui dispone.
 Coordinamento dell’insegnamento
 1Allo scopo di coordinare l’attività didattica fra i docenti della stessa disciplina, vengono
@@ -523,12 +530,6 @@ contesto interdisciplinare o di formazione pratica integrata.
 decisione relativa alla promozione sono registrate dalla scuola.
 7La pagella viene controfirmata dalla persona in formazione, se maggiorenne, o dal detentore
 dell’autorità parentale e, dove richiesto, dal datore di lavoro.
-8Duplicati della pagella sono rilasciati dal Dipartimento previa istanza scritta dietro pagamento di
-una tassa di fr. 50.–.
-TITOLO IV
-Studi professionali
-Capitolo primo
-Generalità
 
 25
 26
@@ -539,6 +540,13 @@ Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
 
 415.110
+8Duplicati della pagella sono rilasciati dal Dipartimento previa istanza scritta dietro pagamento di
+una tassa di fr. 50.–.
+
+TITOLO IV
+Studi professionali
+Capitolo primo
+Generalità
 Regolamenti degli studi
 1Le norme inerenti ai percorsi formativi di base e superiori non contemplate dal presente
 Art. 34
@@ -589,24 +597,22 @@ federali e cantonali applicabili.
 della maturità professionale del 1° luglio 2015.
 3Per l’ammissione al primo anno delle scuole a tempo pieno è richiesta di regola la licenza di scuola
 media.
+27
+28
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+9
+
+415.110
 4In caso di necessità la sezione della formazione di riferimento, sentito il collegio dei direttori, può
+
 limitare il numero massimo di persone in formazione in determinati curricoli e disporre eventuali
 esami di idoneità o di graduatoria.29
 5Possono inoltre essere pretesi una media qualificata e particolari requisiti di idoneità indicati nei
 regolamenti degli studi; in difetto della media qualificata le scuole possono prevedere esami
 integrativi e/o attitudinali anch’essi precisati nei regolamenti degli studi.
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-29 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-27
-28
-
-9
-
-415.110
 6Gli esami di ammissione finalizzati ad allestire eventuali graduatorie sono organizzati, di regola,
-
 prima dell’inizio dell’anno scolastico.
 Ammissioni particolari e cambiamenti di percorso formativo
 1La Divisione, sulla base del preavviso della direzione di istituto, decide la riduzione della
@@ -654,6 +660,17 @@ di istituto a fungere da autorità d’esame.
 4Le procedure di qualificazione si svolgono, di regola, alla fine della formazione, nel periodo fissato
 dall’autorità d’esame, dove possibile in modo coordinato e uniforme; la Divisione può autorizzare,
 se opportuno e conforme ai piani cantonali di formazione, esami finali anticipati.
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+31 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+32 Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
+29
+30
+
+10
+
+415.110
 Titoli rilasciati
 1Il Dipartimento rilascia gratuitamente i certificati di formazione pratica, gli attestati
 Art. 43
@@ -662,18 +679,8 @@ di maturità specializzata. Su richiesta e dietro pagamento di una tassa di fr. 
 rilasciati in forma calligrafica degli attestati cantonali che ne confermano il conseguimento.
 2Nei percorsi che lo prevedono, l’istituto rilascia certificazioni supplementari che attestano la
 frequenza della formazione organizzata dalla scuola stessa.
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-32 Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
-30
-31
-
-10
-
-415.110
 3Duplicati sono rilasciati dal Dipartimento previa istanza scritta dietro pagamento di una tassa di fr.
 50.–.
-
 Capitolo terzo
 Scuole specializzate superiori
 Istituzione di cicli diformazione
@@ -724,5 +731,4 @@ il 1° agosto 2015.
 o gruppi di scuole, ma al massimo fino al 31 luglio 2016, è applicabile a titolo suppletivo il diritto
 previgente, sempre che non sia in contrasto con il presente regolamento.
 Pubblicato nel BU 2015, 384.
-
 11
