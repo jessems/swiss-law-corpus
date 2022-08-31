@@ -1,345 +1,226 @@
 ---
 jurisdiction: "VS"
 number: "916.403"
-title: "Beschluss betreffend der Interventionsmannschaften in Fällen hochansteckender Seuchen"
+title: "Beschluss über die Interventionsmannschaft in Fällen hochansteckender Seuchen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/97338/de"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.403/versions/3070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19132"
-format: "pdf"
+format: "lexwork"
 ---
 
 916.403
 
-Beschluss
-betreffend der Interventionsmannschaften in
-Fällen hochansteckender Seuchen
-vom 16.05.2001 (Stand 01.01.2016)
+Beschluss<br>über die Interventionsmannschaft in Fällen hochansteckender Seuchen \*
+
+vom 16.05.2001 (Stand 01.09.2022)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Tierseuchengesetz vom 1. Juli 1966;
-eingesehen die Tierseuchenverordnung vom 27. Juni 1995;
+
+eingesehen das Tierseuchengesetz vom 1. Juli 1966 (TSG);
+
+eingesehen die Tierseuchenverordnung vom 27. Juni 1995 (TSV);
+
 eingesehen die Artikel 57 Absatz 3 und 58 der Kantonsverfassung;
-eingesehen die kantonale Vollziehungsverordnung vom 11. Juni 1969 zum
-Bundesgesetz über die Bekämpfung von Tierseuchen vom 1. Juli 1966 und
-zur Verordnung vom 15. Dezember 1967;
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+
+eingesehen das Ausführungsgesetz zum eidgenössischen Tierseuchengesetz vom 13. November 2008;
+
+auf Antrag des für das Veterinärwesen zuständigen Departements, \*
+
 beschliesst:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Dieser Beschluss regelt die Modalitäten der Organisation und Entschädigung der Mitglieder von Interventionsmannschaften in Fällen hochansteckender Seuchen.
-1
+<sup>1</sup> Dieser Beschluss regelt die Modalitäten der Organisation und Entschädigung der Mitglieder der Interventionsmannschaft in Fällen hochansteckender Seuchen. \*
 
-1 Organisation
-Art. 2
+# 1 Organisation
 
-Behörden
+###### Art. 2 Behörden
 
-Das mit dem Veterinärwesen betraute Departement (nachfolgend: das
-Department) ist die Aufsichtsbehörde der Interventionsmannschaften. *
-1
+<sup>1</sup> Das für das Veterinärwesen zuständige Departement (nachfolgend: das Departement) ist die Aufsichtsbehörde der Interventionsmannschaft. \*
 
-Die Interventionsmannschaften unterstehen der Leitung des Kantonstierarztes.
-2
+<sup>2</sup> Die Interventionsmannschaft untersteht der Leitung des Kantonstierarztes. \*
 
-Im Falle hochansteckender Seuchen ist der Kantonstierarzt berechtigt,
-alle Dringlichkeitsmassnahmen zu ergreifen, die er für angemessen einstuft.
-3
+<sup>3</sup> Im Falle hochansteckender Seuchen ist der Kantonstierarzt berechtigt, alle Dringlichkeitsmassnahmen zu ergreifen, die er für angemessen einstuft.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Interventionsmannschaft \*
 
-1
+<sup>1</sup> Verteilt auf dem gesamten Kantonsgebiet wird eine Interventionsmannschaft errichtet. Bei Bedarf kann der Beizug von Mannschaften aus anderen Kantonen angefordert werden. \*
 
-916.403
-Art. 3
+<sup>2</sup> Die Interventionsmannschaft wird in der Ausübung ihrer Tätigkeit durch Polizeibeamte sowie durch die Zivilschutz- und Feuerwehrleute der betroffenen Gemeinden unterstützt. \*
 
-Interventionsmannschaften
+<sup>3</sup> In Ausübung ihrer Funktion haben die Organe der Seuchenpolizei, die Polizeibeamten und die Mitglieder der Interventionsmannschaft die in Artikel 8 des Tierseuchengesetzes (TSG) vorgesehenen Kompetenzen. \*
 
-Verteilt auf dem gesamten Kantonsgebiet werden mindestens zwei Interventionsmannschaften errichtet. Bei Bedarf kann der Beizug von Mannschaften aus anderen Kantonen angefordert werden.
-1
+###### Art. 4 Mitglieder
 
-Die Interventionsmannschaften werden in der Ausübung ihrer Tätigkeit
-durch Polizeibeamte sowie durch die Zivilschutz- und Feuerwehrleute der
-betroffenen Gemeinden unterstützt.
-2
+<sup>1</sup> Die Mannschaftsmitglieder können ihre Aufgabe ab dem 18. Altersjahr und dies bis zum vollendeten 65. Alterjahr erfüllen, sofern ihre physische Verfassung und ihre Gesundheit es erlauben. \*
 
-In Ausübung ihrer Funktion haben die Organe der Seuchenpolizei, die Polizeibeamten und die Mitglieder der Interventionsmannschaften die in Artikel
-8 der Tierseuchengesetzes vorgesehenen Kompetenzen.
-3
+<sup>2</sup> … \*
 
-Art. 4
+<sup>3</sup> Die Mitglieder dieser Mannschaft werden durch den Departementsvorsteher ernannt. \*
 
-Mitglieder
+<sup>4</sup> Mit dem Ziel einen Mindestbestand zu sichern, oder im Bedarfsfall kann der Departementsvorsteher von Amtes wegen Mitglieder bestimmen oder das Einsatzteam mit Personen aus geeigneten Berufskategorien (Metzger, Schlachthofarbeiter, usw.) erweitern, mit denen der Kantonstierarzt vorgängig einen Leistungsauftrag vereinbaren kann. \*
 
-Die Mannschaftsmitglieder können ihre Aufgabe ab dem 18. Altersjahr und
-dies bis zum vollendeten 65. Alterjahr erfüllen, sofern ihre physische Verfassung und ihre Gesundheit es erlauben.
-1
+<sup>5</sup> Die Mitglieder der Interventionsmannschaft können durch den Departementsvorsteher von ihrer Aufgabe befreit werden, sofern ein schriftliches Gesuch mit ausreichender Begründung und mindestens 3 Monate vorgängig beim kantonalen Veterinäramt (nachfolgend: Amt) eingereicht worden ist. \*
 
-2
+<sup>6</sup> Jedes Mannschaftsmitglied, welches seine Aufgabe nicht zur Zufriedenheit erfüllt, kann ohne vorgängige Anhörung durch den Departementsvorsteher ihrer Funktion enthoben werden. \*
 
-Sie müssen im Kanton wohnansässig sein.
+###### Art. 5 Zusammensetzung
 
-Die Mitglieder dieser Mannschaften werden durch den Departementsvorsteher ernannt.
-3
+<sup>1</sup> Im Allgemeinen setzt sich die Mannschaft aus etwa 10 Personen zusammen, nämlich dem Mannschaftsleiter, mindestens einem amtlichen Tierarzt und Personen mit Kenntnissen im Umgang mit Tieren und der Desinfektion von Anlagen. \*
 
-Mit dem Ziel einen Minimalbestand zu sichern, kann der Departementsvorsteher von Amtes wegen Mitglieder bestimmen, die sich in entsprechenden Berufskategorien (Metzger, Abdecker, Schlachthofangestellte, usw.)
-befinden.
-4
+<sup>2</sup> Im Interventionsfalle kann der Kantonstierarzt auch Aushilfspersonal beiziehen. Es handelt sich vorerst um die Tierhalter und sein Personal, wenn dies nicht ausreicht, stellen die zuständigen öffentlichen Körperschaften Personal zur Verfügung.
 
-Die Mitglieder der Interventionsmannschaften können durch den Departementsvorsteher von ihrer Aufgabe befreit werden, sofern ein schriftliches
-Gesuch mit ausreichender Begründung und mindestens drei Monate vorgängig bei der kantonalen Veterinärdienststelle (nachfolgend: Dienststelle)
-eingereicht worden ist.
-5
+###### Art. 6 Ausrüstung
 
-Jedes Mannschaftsmitglied, welche ihre Aufgabe nicht zur Zufriedenheit
-erfüllen, kann ohne vorgängige Anhörung durch den Departementsvorsteher ihrer Funktion enthoben werden.
-6
+<sup>1</sup> Das Amt ist damit beauftragt, die Interventionsausrüstung gemäss den Weisungen des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV) zu beschaffen. \*
 
-Art. 5
+<sup>2</sup> Das Amt kann mit anderen Kantonen zusammenarbeiten, um gemeinsam die Beschaffung der vorgenannten Ausrüstung vorzunehmen. Es kann auch mit anderen staatlichen Stellen in Bezug auf die Nutzung der Ausrüstung zusammenarbeiten. \*
 
-Zusammensetzung
+###### Art. 7 Kompetenzen
 
-Im Allgemeinen setzt sich jede Mannschaft aus mindestens zwölf Personen zusammen, nämlich der Mannschaftsleiter, ein offizieller Veterinär, vier
-mit der Tötung von Tieren vertrauten Personen, vier mit dem Umgang mit
-Tieren vertrauten Hilfspersonen und zwei in der Desinfektion von Anlagen
-spezialisierte Personen.
-1
+<sup>1</sup> Im Falle einer hochansteckenden Seuche sind die Aufgaben und Kompetenzen des Kantonstierarztes, der amtlichen Tierärzte, der Mannschaftsleiter, der übrigen Mitglieder der Interventionsmannschaft und der Hilfspersonen in der Seuchenverordnung (TSV) geregelt. \*
 
-2
+# 2 Ausbildung
 
-916.403
-Im Interventionsfalle kann der Kantonstierarzt auch Aushilfspersonal beiziehen. Es handelt sich vorerst um die Tierhalter und sein Personal, wenn
-dies nicht ausreicht, stellen die zuständigen öffentlichen Körperschaften
-Personal zur Verfügung.
-2
+###### Art. 8 Organisation
 
-Art. 6
+<sup>1</sup> Der Kantonstierarzt organisiert in Zusammenarbeit mit dem Mannschaftsleiter die Instruktionskurse und die praktischen Übungen für die Mitglieder der Interventionsmannschaft und der amtlichen Tierärzte. \*
 
-Ausrüstung
+<sup>2</sup> Er kann mit den Veterinärdiensten anderer Kantone zusammenarbeiten.
 
-Die Dienststelle ist damit beauftragt, die Interventionsausrüstung gemäss
-den Weisungen des Bundesamtes für Veterinärwesen zu beschaffen.
-1
+<sup>3</sup> Die Teilnahme an den Kursen und Übungen ist obligatorisch.
 
-Die Dienststelle kann mit anderen Kantonen zusammenarbeiten, um
-gemeinsam die Beschaffung die vorgenannte Ausrüstung vorzunehmen.
-2
+###### Art. 9 Kurs und Übungen
 
-Art. 7
+<sup>1</sup> Es werden namentlich Demonstrationen und Trainings in der Handhabung der verschiedenen Zubehörgeräte der Interventionsmannschaft vorgenommen.
 
-Kompetenzen
+<sup>2</sup> Im weiteren werden die Instruktionen bezüglich dem Unterhalt der Ausrüstung und der zu ergreifenden Massnahmen im Falle hochansteckender Seuchen (eigentliche Intervention in einem verseuchten Betrieb) geübt.
 
-Im Falle einer hochansteckenden Seuche sind die Aufgaben und Kompetenzen des Kantonstierarztes, der offiziellen Tierärzte, der Mannschaftsleiter, der übrigen Mitglieder der Interventionsmannschaft und der Hilfspersonen in der Seuchenverordnung vom 27. Juni 1995 geregelt.
-1
+###### Art. 10 Kosten
 
-2 Ausbildung
-Art. 8
+<sup>1</sup> Die durch die Ausbildung der Interventionsmannschaft verursachten Kosten werden durch den Staat getragen.
 
-Organisation
+# 3 Mobilisation und Präventivmassnahmen
 
-Der Kantonstierarzt organisiert in Zusammenarbeit mit den Mannschaftsleiter die Instruktionskurse und die praktischen Übungen für die Mitglieder
-der Interventionsmannschaft und der offiziellen Tierärzte.
-1
+###### Art. 11 Im Seuchenfalle und bei praktischen Übungen
 
-2
+<sup>1</sup> Im Falle hochansteckender Seuchen müssen die Mitglieder der Interventionsmannschaft auf Befehl des Kantonstierarztes sofort mobilisierbar sein und ihm zur Verfügung stehen, ausser in Krankheits- oder Unfallfällen oder anderer wichtiger Gründe. \*
 
-Er kann mit den Veterinärdiensten anderer Kantone zusammenarbeiten.
+<sup>2</sup> Die vorgenannte Bestimmung findet ebenfalls Anwendung für die praktischen Übungen während der Ausbildung gemäss dem 3. Kapitel.
 
-3
+<sup>3</sup> Die Arbeitgeber der Mitglieder der Interventionsmannschaft dürfen sich der Mobilisation ihrer Arbeitnehmer nicht widersetzen, ausser es würden wichtige Gründe vorliegen. \*
 
-Die Teilnahme an den Kursen und Übungen ist obligatorisch.
+###### Art. 12 Präventivmassnahmen
 
-Art. 9
+<sup>1</sup> Jede Person, welche sich an einer Intervention gegen eine hochansteckende Seuche beteiligt hat, darf während 3 Tagen nach der Intervention keinen Kontakt zu Betrieben mit ansteckbarem Vieh haben. \*
 
-Kurs und Übungen
+# 4 Entschädigung
 
-Es werden namentlich Demonstrationen und Trainings in der Handhabung
-der verschiedenen Zubehörgeräte der Interventionsmannschaft vorgenommen.
-1
+###### Art. 13 Grundsatz
 
-Im weiteren werden die Instruktionen bezüglich dem Unterhalt der Ausrüstung und der zu ergreifenden Massnahmen im Falle hochansteckender
-Seuchen (eigentliche Intervention in einem verseuchten Betrieb) geübt.
-2
+<sup>1</sup> Die Mitglieder der Interventionsmannschaft welche nicht der Kantonsverwaltung angehören, werden gemäss dem Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen entschädigt. \*
 
-3
+<sup>2</sup> Sofern ein Mitglied der Interventionsmannschaft nicht ein Selbständigerwerbender ist, wird der Entschädigungsbetrag direkt an den Arbeitgeber des Mitglieds der Interventionsmannschaft mit dem Auftrag ausbezahlt, es seinem Arbeitnehmer auszubezahlen.
 
-916.403
-Art. 10
+<sup>3</sup> Die Modalitäten der Entschädigungszahlung werden in einem Vertrag zwischen der Dienststelle und dem Arbeitgeber geregelt. \*
 
-Kosten
+<sup>4</sup> Die Entschädigungstarife können durch das Departement in speziellen Einzelfällen erhöht werden, wenn der Arbeitgeber den Nachweis erbringt, dass die Lohnkosten zu seinen Lasten höher als der Entschädigungsbetrag ausfallen. \*
 
-Die durch die Ausbildung der Interventionsmannschaft verursachten
-Kosten werden durch den Staat getragen.
-1
+###### Art. 14 Reise- und Essensentschädigung
 
-3 Mobilisation und Präventivmassnahmen
-Art. 11
-
-Im Seuchenfalle und bei praktischen Übungen
-
-Im Falle hochansteckender Seuchen müssen die Mitglieder der Interventionsmannschaft auf Befehl des Kantonstierarztes sofort mobilisierbar sein
-und ihm zur Verfügung stehen, ausser in Krankheits- oder Unfallfällen oder
-anderer wichtiger Gründe.
-1
-
-Die vorgenannte Bestimmung findet ebenfalls Anwendung für die praktischen Übungen während der Ausbildung gemäss dem 3. Kapitel.
-2
-
-Die Arbeitgeber der Mitglieder der Interventionsmannschaften dürfen sich
-der Mobilisation ihrer Arbeitnehmer nicht widersetzen, ausser es würden
-wichtige Gründe vorliegen.
-3
-
-Art. 12
-
-Präventivmassnahmen
-
-Jede Person, welche sich an einer Intervention gegen eine hochansteckende Seuche beteiligt hat, darf während drei Tagen nach der Intervention
-keinen Kontakt zu Betrieben mit ansteckbarem Vieh haben.
-1
-
-4 Entschädigung
-Art. 13
-
-Grundsatz
-
-Die Mitglieder der Interventionsmannschaft werden gemäss dem Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen vom 10. Februar 2010 entschädigt. *
-1
-
-Sofern ein Mitglied der Interventionsmannschaft nicht ein Selbständigerwerbender ist, wird der Entschädigungsbetrag direkt an den Arbeitgeber
-des Mitglieds der Interventionsmannschaft mit dem Auftrag ausbezahlt, es
-seinem Arbeitnehmer auszubezahlen.
-2
-
-Die Modalitäten der Entschädigungszahlung werden in einem Vertrag zwischen der Dienststelle und dem Arbeitgeber geregelt.
-3
-
-4
-
-916.403
-Die Entschädigungstarife können durch das Departement in speziellen
-Einzelfällen erhöht werden, wenn der Arbeitgeber den Nachweis erbringt,
-dass die Lohnkosten zu seinen Lasten höher als der Entschädigungsbetrag
-ausfällt.
-4
-
-Art. 14
-
-Reise- und Essensentschädigung
-
-Die Mitglieder der Interventionsmannschaft und die Hilfspersonen werden
-persönlich für ihre Reisekosten in der Höhe von 70 Rappen pro Kilometer
-und für jede Mahlzeit mit einem Betrag von 18 Franken entschädigt.
-1
-
-Art. 15
-
-Offizielle Veterinär
-
-Der beigezogene offizielle Veterinär im Falle einer hochansteckenden
-Seuche wird gemäss dem Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen vom 10. Februar 2010 welcher den Tarif
-für die auszuzahlenden Entschädigungen an Tierärzte bei Seuchenbekämpfung festlegt, entschädigt. *
-1
-
-Art. 16
-
-Fehlende Entschädigung
-
-Der Tierhalter der beschlagnahmten Tiere, sein Personal und das Personal der betroffenen öffentlichen Körperschaft werden für ihre Hilfeleistungen
-nicht entschädigt.
-1
-
-Die kantonalen Beamten werden für ihre Leistungen im Rahmen der Intervention und während der Ausbildungskurse nicht speziell entschädigt.
-2
-
-Art. 17
-
-Inkrafttreten
-
-Dieser Beschluss wird im Amtsblatt veröffentlicht und tritt am 18. Mai 2001
-in Kraft.
-1
-
-5
-
-916.403
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.05.2001
-
-Inkrafttreten
-18.05.2001
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-13.11.2008
-26.08.2015
-26.08.2015
-
-01.01.2009
-01.01.2016
-01.01.2016
-
-Art. 2 Abs. 1
-Art. 13 Abs. 1
-Art. 15 Abs. 1
-
-geändert
-geändert
-geändert
-
-6
-
-Quelle Publikation
-RO/AGS 2001 f 330 | d
-335
-BO/Abl. 50/2008
-BO/Abl. 36/2015
-BO/Abl. 36/2015
-
-916.403
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-16.05.2001
-
-Inkrafttreten
-18.05.2001
-
-Änderung
-Erstfassung
-
-Art. 2 Abs. 1
-Art. 13 Abs. 1
-Art. 15 Abs. 1
-
-13.11.2008
-26.08.2015
-26.08.2015
-
-01.01.2009
-01.01.2016
-01.01.2016
-
-geändert
-geändert
-geändert
-
-Quelle Publikation
-RO/AGS 2001 f 330 | d
-335
-BO/Abl. 50/2008
-BO/Abl. 36/2015
-BO/Abl. 36/2015
-
-7
+<sup>1</sup> Die Mitglieder der Interventionsmannschaft und die Hilfspersonen werden persönlich für ihre Reise- und Verpflegungskosten gemäss den in der Verordnung über Reisekostenvergütungen festgelegten Sätzen entschädigt. \*
+
+###### Art. 15 Amtstierarzt \*
+
+<sup>1</sup> Der im Falle einer hochansteckenden Tierseuche erforderliche amtliche Tierarzt wird gemäss dem Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen, das den Tarif für die auszuzahlenden Entschädigungen an Tierärzte für die Bekämpfung von Tierseuchen festlegt, entschädigt. \*
+
+###### Art. 16 Fehlende Entschädigung
+
+<sup>1</sup> Der Tierhalter der beschlagnahmten Tiere, sein Personal und das Personal der betroffenen öffentlichen Körperschaft werden für ihre Hilfeleistungen nicht entschädigt.
+
+<sup>2</sup> Die Mitarbeiter des Staates Wallis werden für ihre Leistungen im Rahmen der Intervention und während der Ausbildungskurse nicht speziell entschädigt. \*
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und tritt am 18. Mai 2001 in Kraft.
+
+CSW RO/AGS 2001 f 330 | d 335
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 16.05.2001 | 18.05.2001 | Erlass | Erstfassung | RO/AGS 2001 f 330 \| d 335 |
+| 13.11.2008 | 01.01.2009 | Art. 2 Abs. 1 | geändert | BO/Abl. 50/2008 |
+| 26.08.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | BO/Abl. 36/2015 |
+| 26.08.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | BO/Abl. 36/2015 |
+| 14.09.2022 | 01.09.2022 | Erlasstitel | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Ingress | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 1 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 2 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 2 Abs. 2 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 3 | Titel geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 3 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 3 Abs. 2 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 3 Abs. 3 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 4 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 4 Abs. 2 | aufgehoben | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 4 Abs. 3 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 4 Abs. 4 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 4 Abs. 5 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 4 Abs. 6 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 5 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 6 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 6 Abs. 2 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 7 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 8 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 11 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 11 Abs. 3 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 12 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 13 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 13 Abs. 3 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 13 Abs. 4 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 14 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 15 | Titel geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 15 Abs. 1 | geändert | RO/AGS 2022-067 |
+| 14.09.2022 | 01.09.2022 | Art. 16 Abs. 2 | geändert | RO/AGS 2022-067 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 16.05.2001 | 18.05.2001 | Erstfassung | RO/AGS 2001 f 330 \| d 335 |
+| Erlasstitel | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Ingress | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 1 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 2 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 2 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 2 Abs. 2 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 3 | 14.09.2022 | 01.09.2022 | Titel geändert | RO/AGS 2022-067 |
+| Art. 3 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 3 Abs. 2 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 3 Abs. 3 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 4 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 4 Abs. 2 | 14.09.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-067 |
+| Art. 4 Abs. 3 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 4 Abs. 4 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 4 Abs. 5 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 4 Abs. 6 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 5 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 6 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 6 Abs. 2 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 7 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 8 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 11 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 11 Abs. 3 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 12 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 13 Abs. 1 | 26.08.2015 | 01.01.2016 | geändert | BO/Abl. 36/2015 |
+| Art. 13 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 13 Abs. 3 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 13 Abs. 4 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 14 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 15 | 14.09.2022 | 01.09.2022 | Titel geändert | RO/AGS 2022-067 |
+| Art. 15 Abs. 1 | 26.08.2015 | 01.01.2016 | geändert | BO/Abl. 36/2015 |
+| Art. 15 Abs. 1 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
+| Art. 16 Abs. 2 | 14.09.2022 | 01.09.2022 | geändert | RO/AGS 2022-067 |
