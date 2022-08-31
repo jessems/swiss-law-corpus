@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.211"
 title: "Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2021-08-30"
-source: "https://www.lexfind.ch/tolv/209911/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1733"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz zum Bundesgesetz über die
 Krankenversicherung (V KVGG)
-Vom 16. März 2016 (Stand 30. August 2021)
+Vom 16. März 2016 (Stand 1. September 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 1, 6 Abs. 5, 9 Abs. 3 lit. a, 10 Abs. 5, 13 Abs. 3, 17 Abs. 5,
@@ -182,10 +182,14 @@ nachweisen kann, dass sie sich bemüht hat, die Schulden zu tilgen,
 b)
 nachweisen kann, dass die Vornahme von medizinischen Massnahmen mit an
 Sicherheit grenzender Wahrscheinlichkeit zum Erhalt oder zur Wiedererlangung der Erwerbsfähigkeit führt,
-c)
-trotz nachweislichem Anspruch freiwillig auf Sozialhilfe verzichtet, oder
-d)
-nachweisen kann, dass die Betreibung ungerechtfertigt war.
+c) * trotz nachweislichem Anspruch freiwillig auf Sozialhilfe verzichtet,
+d) * nachweisen kann, dass die Betreibung ungerechtfertigt war,
+e) * schriftlich begründen beziehungsweise mittels Arztzeugnis nachweisen kann,
+dass eine chronische Erkrankung vorliegt, die unbehandelt zu einer schweren
+Einschränkung der Lebensqualität oder sogar zum Tod führt,
+f) * schriftlich begründen beziehungsweise mittels Arztzeugnis nachweisen kann,
+dass eine chronische Erkrankung vorliegt, die unbehandelt ansteckend ist, oder
+g) * mittels Arztzeugnis nachweisen kann, dass eine Schwangerschaft vorliegt.
 § 13
 Verlustscheine: Finanzierung und Zahlungsverkehr
 1 Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden schnellstmöglich nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen
@@ -196,8 +200,7 @@ Datenaustausch zwischen der SVA Aargau und den Gemeinden
 durch die Anwendung eines Webportals zu übermitteln.
 2 Der Zugriff auf das Webportal erfolgt durch ein mehrstufiges Login gemäss den
 Vorgaben der SVA Aargau.
-3
-Für die Meldung der Sozialhilfebeziehenden gemäss § 31 Abs. 1 KVGG gilt:
+3 Für die Meldung der Sozialhilfebeziehenden gemäss § 31 Abs. 1 KVGG gilt:
 a)
 Für die SVA Aargau ist erst erkennbar, dass eine betriebene Person Sozialhilfe
 bezieht, wenn beim Abgleich gemäss § 25 Abs. 2 KVGG eine Übereinstimmung resultiert,
@@ -205,12 +208,6 @@ b)
 für die Gemeinden ist erst ersichtlich, dass eine Sozialhilfe beziehende Person
 betrieben wurde, wenn eine Betreibungsmeldung gemäss § 20 KVGG eingeht.
 
-4. Übergangs- und Schlussbestimmungen
-§ 14a * Geltendmachung der Differenzkosten gemäss § 17 Abs. 3 KVGG
-1 Für das Jahr 2017 besteht seitens der Gemeinden ein einmaliges Anrecht auf Rückerstattung für Personen, die vor dem 1. Oktober 2016 Sozialhilfe bezogen haben.
-Diese ausserordentliche Rückerstattung basiert auf den folgenden hypothetischen
-Richtprämien: Erwachsene Fr. 4'077.–, junge Erwachsene Fr. 3'861.– und Kinder
-Fr. 900.–.
 1)
 
 Tritt am 1. Januar des Folgejahres des Inkrafttretens des Gesetzes über den Ausgleich der
@@ -219,6 +216,12 @@ Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft
 5
 
 837.211
+4. Übergangs- und Schlussbestimmungen
+§ 14a * Geltendmachung der Differenzkosten gemäss § 17 Abs. 3 KVGG
+1 Für das Jahr 2017 besteht seitens der Gemeinden ein einmaliges Anrecht auf Rückerstattung für Personen, die vor dem 1. Oktober 2016 Sozialhilfe bezogen haben.
+Diese ausserordentliche Rückerstattung basiert auf den folgenden hypothetischen
+Richtprämien: Erwachsene Fr. 4'077.–, junge Erwachsene Fr. 3'861.– und Kinder
+Fr. 900.–.
 § 15
 Publikation und Inkrafttreten
 1 Diese Verordnung tritt, unter Vorbehalt des gleichzeitigen Inkrafttretens des KVGG,
@@ -241,8 +244,8 @@ Inkrafttreten: 1. Juli 2016 (mit Ausnahme von § 13)
 6
 
 837.211
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 16.03.2016
 15.02.2017
 15.02.2017
@@ -261,6 +264,12 @@ Beschluss
 12.08.2020
 12.08.2020
 18.08.2021
+24.08.2022
+24.08.2022
+24.08.2022
+24.08.2022
+24.08.2022
+24.08.2022
 
 Inkrafttreten
 01.01.2018
@@ -281,6 +290,12 @@ Inkrafttreten
 01.09.2020
 01.09.2020
 30.08.2021
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
 
 Element
 § 13 Abs. 1
@@ -300,6 +315,12 @@ Anhang 01
 Anhang 01
 § 13 Abs. 1
 Anhang 01
+Anhang 01
+§ 12 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. d)
+§ 12 Abs. 1, lit. e)
+§ 12 Abs. 1, lit. f)
+§ 12 Abs. 1, lit. g)
 Anhang 01
 
 Änderung
@@ -321,6 +342,12 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 2016/3-21
@@ -341,6 +368,12 @@ AGS Fundstelle
 2020/12-04
 2020/12-04
 2021/12-21
+2022/14-01
+2022/14-01
+2022/14-01
+2022/14-01
+2022/14-01
+2022/14-01
 
 7
 
@@ -356,6 +389,11 @@ Element
 § 9 Abs. 1
 § 11a
 § 11a Abs. 1
+§ 12 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. d)
+§ 12 Abs. 1, lit. e)
+§ 12 Abs. 1, lit. f)
+§ 12 Abs. 1, lit. g)
 § 13 Abs. 1
 § 13 Abs. 1
 § 14a
@@ -365,10 +403,11 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
 
 8
 
-Beschluss
+Beschlussdatum
 15.02.2017
 15.02.2017
 15.02.2017
@@ -378,6 +417,11 @@ Beschluss
 15.02.2017
 15.02.2017
 15.02.2017
+24.08.2022
+24.08.2022
+24.08.2022
+24.08.2022
+24.08.2022
 16.03.2016
 12.08.2020
 15.02.2017
@@ -387,6 +431,7 @@ Beschluss
 21.08.2019
 12.08.2020
 18.08.2021
+24.08.2022
 
 Inkrafttreten
 15.03.2017
@@ -398,6 +443,11 @@ Inkrafttreten
 15.03.2017
 15.03.2017
 15.03.2017
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
 01.01.2018
 01.09.2020
 15.03.2017
@@ -407,6 +457,7 @@ Inkrafttreten
 02.09.2019
 01.09.2020
 30.08.2021
+01.09.2022
 
 Änderung
 geändert
@@ -421,6 +472,12 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -438,6 +495,11 @@ AGS Fundstelle
 2017/2-01
 2017/2-01
 2017/4-13
+2022/14-01
+2022/14-01
+2022/14-01
+2022/14-01
+2022/14-01
 2016/3-21
 2020/12-04
 2017/2-01
@@ -447,19 +509,20 @@ AGS Fundstelle
 2019/6-05
 2020/12-04
 2021/12-21
+2022/14-01
 
 837.211
-Anhang 1 (Stand 30. August 2021)
+Anhang 1 (Stand 1. September 2022)
 
 Berechnungselemente für die Verteilung der
-Prämienverbilligung 2022
+Prämienverbilligung 2023
 
 Richtprämien
 Die Richtprämien gemäss § 5 KVGG und § 3 Abs. 1 der Verordnung zum Gesetz
 zum Bundesgesetz über die Krankenversicherung (V KVGG) betragen:
 a) für Erwachsene: Fr. 4'830.–,
-b) für junge Erwachsene: Fr. 3'680.–,
-c) für Kinder: Fr. 1’110.–.
+b) für junge Erwachsene: Fr. 3'470.–,
+c) für Kinder: Fr. 1’130.–.
 
 Einkommensabzüge
 Die Einkommensabzüge gemäss § 5 KVGG betragen:
