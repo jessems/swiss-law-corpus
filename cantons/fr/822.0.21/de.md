@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/220325/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/221318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
 
 822.0.21
 Verordnung über die Liste der Spitäler und Geburtshäuser
-vom 31.03.2015 (Fassung in Kraft getreten am 01.01.2017)
+vom 31.03.2015 (Fassung in Kraft getreten am 01.09.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung, namentlich die Artikel 39 und 41;
@@ -89,7 +89,8 @@ a) Freiburger Netzwerk für psychische Gesundheit (FNPG);
 b) freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
 Murten und Billens;
 c) Privatklinik Meiringen, Meiringen;
-d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup.
+d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup;
+e) Universitäre Psychiatrische Dienste Bern (UPD), Bern.
 2
 Der Umfang der Leistungsaufträge wird in Anhang 3 definiert.
 
@@ -127,41 +128,75 @@ Liste der Spitäler und Geburtshäuser – V
 Beschluss
 31.03.2015
 05.12.2016
+30.08.2022
+30.08.2022
+30.08.2022
 
 Berührtes Element
 Erlass
 Anhang 1
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
+Anhang 3
 
 Änderungstyp
 Grunderlass
 Inhalt geändert
+geändert
+eingefügt
+Inhalt geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.04.2015
-2015_033
 01.01.2017
+01.09.2022
+01.09.2022
+01.09.2022
+
+Quelle (ASF seit 2002)
+2015_033
 2016_156
+2022_093
+2022_093
+2022_093
+
+Inkrafttreten
+01.04.2015
+01.09.2022
+01.09.2022
+01.01.2017
+01.09.2022
+
+Quelle (ASF seit 2002)
+2015_033
+2022_093
+2022_093
+2016_156
+2022_093
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
 Anhang 1
+Anhang 3
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 
 Beschluss
 31.03.2015
+30.08.2022
+30.08.2022
 05.12.2016
+30.08.2022
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.04.2015
-2015_033
-01.01.2017
-2016_156
 
 822.0.21
 
@@ -1081,11 +1116,14 @@ Privatklinik Meiringen
 
 eHnv
 
-Kinder- und Jugendpsychiatrie
-(0–17 Jahre)
+UPD Bern
+
+Kinder- und Jugendpsychiatrie (0–17 Jahre)
 
 Anorexie-Bulimie
 Versorgung
+
+Kinder- und Jugendpsychiatrie (0–18 Jahre)
 
 Erwachsenenpsychiatrie
 (18–64 Jahre)
