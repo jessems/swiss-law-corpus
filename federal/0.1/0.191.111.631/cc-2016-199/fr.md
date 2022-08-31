@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accord du 3 décembre 2015 entre le Conseil fédéral suisse et le Gouvernement de la République d'Autriche sur la coopération en matière d'affaires consulaires (avec annexes)"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2016-199-20210801-fr-xml-2.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-199-20220901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,11 @@ Traduction
 
 Accord<br>entre le Conseil fédéral suisse et le Gouvernement de la République d’Autriche sur la coopération en matière d’affaires consulaires
 
-Conclu le 3 décembre 2015<br>Entré en vigueur par échange de notes le 1<sup>er</sup> avril 2016
+Conclu le 3 décembre 2015
 
-(État le 1<sup>er</sup> août 2021)
+Entré en vigueur par échange de notes le 1<sup>er</sup> avril 2016
+
+(Etat le 1<sup>er</sup> septembre 2022)
 
 Le Conseil fédéral suisse, <br>représenté par le Chef du Département fédéral des affaires étrangères, <br>et <br>le Gouvernement de la République d’Autriche, <br>représenté par le Ministre fédéral pour l’Europe, l’intégration et les affaires étrangères,
 
@@ -218,20 +220,20 @@ Annexe II
 
 ## A) Prise en charge par l’Autriche
 
-|  | Représentation par l’Ambassade | Représentation par CoH | Représentation <br>ad-hoc/d’urgence |
+|  | Représentation par l’Ambassade | Représentation par CoH | Représentation ad-hoc/<br>d’urgence |
 |---|---|---|---|
-| Europe |  | Crète (Grèce) Madère (Portugal) Parikia (Grèce) | Chisinau (Moldavie) |
-| Afrique |  | Banjul (Gambie) | São Tomé <br>(São Tomé-et-Príncipe) |
-| Amérique |  | Scarborough (Tobago) Basseterre (Saint-Christophe et Niévès) |  |
+| Europe |  | Crète (Grèce) Parikia (Grèce) Volos (Grèce) | Chisinau (Moldavie) |
+| Afrique |  | Banjul (Gambie) São Tomé <br>(São Tomé-et-Príncipe) |  |
+| Amérique |  | Scarborough (Tobago) |  |
 
 ## B) Prise en charge par la Suisse
 
-|  | Représentation par l’Ambassade | Représentation par Consul honoraire | Ad-hoc/représentation <br>d’urgence |
+|  | Représentation par l’Ambassade | Représentation <br>par Consul honoraire | Ad-hoc/représentation d’urgence |
 |---|---|---|---|
-| Afrique | Dar-es-Salaam (Tanzanie) | Bissau (Guinée-Bissau) Freetown (Sierra Leone) Monrovia (Liberia) | Praia (Cabo Verde) |
+| Afrique |  | Bissau (Guinée-Bissau) Freetown (Sierra Leone) Monrovia (Liberia) Douala (Cameroun) | Praia (Cabo Verde) |
 | Amérique |  |  | San José (Costa Rica) Port-d’Espagne (Trinité) Maracaibo (Venezuela) Caracas (Venezuela) |
 | Asie |  |  | Bali (Indonésie) |
-| Océanie |  | Apia (Samoa) Papeete (Tahiti) Suva (Fidji) | Wellington (Nouvelle-Zélande) |
+| Océanie |  | Apia (Samoa) Papeete (Tahiti) Suva (Fidji) | Wellington <br>(Nouvelle-Zélande) |
 
 [^1]: RS 0.191.02
 [^2]: [RO 1980 593]
