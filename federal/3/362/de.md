@@ -4,8 +4,8 @@ sr: "362"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/112"
 title: "Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20081212/de/xml/fedlex-data-admin-ch-eli-cc-2008-112-20081212-de-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2008-112-20220901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesbeschluss <br>über die Genehmigung und die Umsetzung der <br>bilateralen Abkommen zwischen der Schweiz und der EU <br>über die Assoziierung an Schengen und an Dublin
 
-vom 17. Dezember 2004 (Stand am 12. Dezember 2008)
+vom 17. Dezember 2004 (Stand am 1. September 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,6 +36,8 @@ Es werden genehmigt:
 
 <sup>3</sup> Das Grenzwachtkorps erfüllt Sicherheitsaufgaben in Zusammenarbeit mit der Polizei der Kantone und des Bundes. Die kantonale Polizeihoheit bleibt dabei gewahrt. Das Grenzwachtkorps behält mindestens den Bestand vom 31. Dezember 2003.
 
+<sup>3bis</sup> Die von der Schweiz an die Agentur für die Europäische Grenz- und Küstenwache zur Verfügung gestellten personellen Ressourcen dürfen nicht zu Lasten des nationalen Grenzschutzes gehen.[^8]
+
 <sup>4</sup> Der Bundesrat wird ermächtigt, die in Absatz 1 genannten Abkommen zu ratifizieren.
 
 ###### Art. 2
@@ -49,7 +51,7 @@ Der Bundesrat wird ermächtigt, in Ergänzung zu den in Artikel 1 Absatz 1 genan
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^8]
+…[^9]
 
 ###### Art. 4
 
@@ -57,7 +59,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten der in Artikel 3 aufgeführten Bundesgesetze.
 
-Datum des Inkrafttretens: <br>Art. 3 Ziff. 7 und 8: 1. März 2008[^9] <br>Art. 3 Ziff. 4 (Art. 355*c*-355*e*): 1. Juni 2008[^10]<br>Übrige Bestimmungen: 12. Dezember 2008[^11]
+Datum des Inkrafttretens: <br>Art. 3 Ziff. 7 und 8: 1. März 2008[^10] <br>Art. 3 Ziff. 4 (Art. 355*c*–355*e*): 1. Juni 2008[^11]<br>Übrige Bestimmungen: 12. Dezember 2008[^12]
 
 [^1]: SR 101
 [^2]: BBl 2004 5965
@@ -66,7 +68,8 @@ Datum des Inkrafttretens: <br>Art. 3 Ziff. 7 und 8: 1. März 2008[^9] <br>Art. 3
 [^5]: SR 0.362.32
 [^6]: SR 0.362.1
 [^7]: SR 138.1
-[^8]: Die Änderungen können unter AS 2008 447 konsultiert werden.
-[^9]: BRB vom 13. Febr. 2008 (AS 2008 479)
-[^10]: V vom 7. Mai 2008 (AS 2008 2227)
-[^11]: V vom 26. November 2008 (AS 2008 5405)
+[^8]: Eingefügt durch Anhang Ziff. 2 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^9]: Die Änderungen können unter AS 2008 447 konsultiert werden.
+[^10]: BRB vom 13. Febr. 2008 (AS 2008 479)
+[^11]: V vom 7. Mai 2008 (AS 2008 2227)
+[^12]: V vom 26. November 2008 (AS 2008 5405)

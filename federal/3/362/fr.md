@@ -4,8 +4,8 @@ sr: "362"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/112"
 title: "Arrêté fédéral du 17 décembre 2004 portant approbation et mise en uvre des accords bilatéraux d'association à l'Espace Schengen et à l'Espace Dublin"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20081212/fr/xml/fedlex-data-admin-ch-eli-cc-2008-112-20081212-fr-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-112-20220901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Arrêté fédéral <br>portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin
 
-du 17 décembre 2004 (Etat le 12 décembre 2008)
+du 17 décembre 2004 (État le 1<sup>er</sup> septembre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -36,6 +36,8 @@ Sont approuvés:
 
 <sup>3</sup> Le Corps des gardes-frontière accomplit des tâches de sécurité en collaboration avec les polices cantonales et la police fédérale, la souveraineté policière des cantons étant préservée. Le Corps des gardes-frontière dispose d’un effectif au moins égal à celui du 31 décembre 2003.
 
+<sup>3bis</sup> La mise à la disposition de l’Agence européenne de garde-frontières et de garde-côtes, par la Suisse, de ressources en personnel ne doit pas se faire au détriment de la protection nationale aux frontières.[^8]
+
 <sup>4</sup> Le Conseil fédéral est autorisé à ratifier les accords énumérés à l’al. 1.
 
 ###### Art. 2
@@ -49,7 +51,7 @@ Le Conseil fédéral est habilité à conclure, en complément des accords menti
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-…[^8]
+…[^9]
 
 ###### Art. 4
 
@@ -57,7 +59,7 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur des lois fédérales mentionnées à l’art. 3.
 
-Date de l’entrée en vigueur <br>Art. 3, ch. 7 et 8: 1<sup>er</sup> mars 2008[^9] <br>Art. 3 ch. 4, art. 355*c* à 355*e*: 1<sup>er</sup> juin 2008[^10] <br>Les autres modifications législatives: 12 décembre 2008[^11]
+Date de l’entrée en vigueur <br>Art. 3, ch. 7 et 8: 1<sup>er</sup> mars 2008[^10] <br>Art. 3 ch. 4, art. 355*c* à 355*e*: 1<sup>er</sup> juin 2008[^11] <br>Les autres modifications législatives: 12 décembre 2008[^12]
 
 [^1]: RS 101
 [^2]: FF 2004 5593
@@ -66,7 +68,8 @@ Date de l’entrée en vigueur <br>Art. 3, ch. 7 et 8: 1<sup>er</sup> mars 2008[
 [^5]: RS 0.362.32
 [^6]: RS 0.362.1
 [^7]: RS 138.1
-[^8]: Les mod. peuvent être consultées au RO 2008 447.
-[^9]: ACF du 13 fév. 2008 (RO 2008 479)
-[^10]: O du 7 mai 2008 (RO 2008 2227)
-[^11]: O du 26 nov. 2008 (RO 2008 5405 art. 1)
+[^8]: Introduit par l’annexe ch. 2 de l’AF du 1er oct. 2021 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2019/1896 relatif au corps européen de garde-frontières et de garde-côtes, en vigueur depuis le 1er sept. 2022 (RO 2022 462; FF 2020 6893).
+[^9]: Les mod. peuvent être consultées au RO 2008 447.
+[^10]: ACF du 13 fév. 2008 (RO 2008 479)
+[^11]: O du 7 mai 2008 (RO 2008 2227)
+[^12]: O du 26 nov. 2008 (RO 2008 5405 art. 1)
