@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2022-01-20"
-source: "https://www.lexfind.ch/tolv/213358/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 20. Januar 2022)
+vom 4. Januar 2011 (Stand 1. September 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -204,7 +204,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
-Anhang 3
+Anhang 2
 Anhang 3
 Anhang 3
 Anhang 3
@@ -310,6 +310,7 @@ Vollzugsbeginn
 2020-122
 2021-012
 2021-050
+2022-041
 2013-001
 2016-025
 2016-056
@@ -325,7 +326,6 @@ Vollzugsbeginn
 2020-017
 2020-028
 2020-054
-2020-084
 
 05.12.2017
 05.12.2017
@@ -341,6 +341,7 @@ Vollzugsbeginn
 15.12.2020
 16.02.2021
 15.06.2021
+28.06.2022
 11.06.2013
 15.12.2015
 19.04.2016
@@ -356,7 +357,6 @@ Vollzugsbeginn
 24.03.2020
 05.05.2020
 23.06.2020
-13.10.2020
 
 01.01.2018
 01.01.2018
@@ -372,6 +372,7 @@ Vollzugsbeginn
 01.01.2021
 18.02.2021
 01.07.2021
+01.09.2022
 01.07.2013
 01.01.2016
 01.05.2016
@@ -387,10 +388,10 @@ Vollzugsbeginn
 01.06.2020
 16.03.2020
 17.03.2020
-01.01.2021
 
 141.41
 Bestimmung
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -443,6 +444,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -463,6 +465,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2020-084
 2020-100
 2021-049
 2021-085
@@ -482,6 +485,7 @@ nGS-Fundstelle
 2021-066
 
 Erlassdatum
+13.10.2020
 08.12.2020
 15.06.2021
 16.11.2021
@@ -501,6 +505,7 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+01.01.2021
 01.01.2021
 21.06.2021
 01.12.2021
@@ -578,23 +583,19 @@ Erlassdatum
 04.01.2011
 11.06.2013
 08.10.2013
-03.12.2013
 
 Vollzugsbeginn
 01.02.2011
 01.07.2013
 01.11.2013
-01.01.2014
 
 Bestimmung
 Erlass
 Anhang 3
 Anhang 7
-Anhang 2
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -602,12 +603,12 @@ nGS-Fundstelle
 46–2
 2013-001
 2013-016
-2014-020
 
 5
 
 141.41
 Erlassdatum
+03.12.2013
 09.12.2014
 09.12.2014
 27.01.2015
@@ -631,6 +632,7 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.01.2014
 01.01.2015
 01.01.2015
 01.01.2015
@@ -654,6 +656,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 5
@@ -705,7 +708,6 @@ Art. 6
 16.04.2019
 18.06.2019
 18.06.2019
-03.12.2019
 
 01.01.2018
 01.01.2018
@@ -724,7 +726,6 @@ Art. 6
 01.06.2019
 01.08.2019
 01.08.2019
-01.01.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -743,7 +744,6 @@ Anhang 3
 Anhang 7
 Anhang 3
 Anhang 3
-Anhang 8
 
 6
 
@@ -765,16 +765,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -792,8 +792,9 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
-2015-041
+2014-020
 2015-042
+2015-041
 2015-019
 2015-020
 2016-001
@@ -819,8 +820,8 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
-2018-017
 2018-001
+2018-017
 2018-001
 2018-001
 2018-001
@@ -833,10 +834,10 @@ nGS-Fundstelle
 2019-036
 2019-048
 2019-047
-2019-089
 
 141.41
 Erlassdatum
+03.12.2019
 10.12.2019
 07.01.2020
 24.03.2020
@@ -860,6 +861,7 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+01.01.2020
 01.02.2020
 01.01.2020
 01.06.2020
@@ -883,6 +885,7 @@ Vollzugsbeginn
 01.10.2021
 
 Bestimmung
+Anhang 8
 Anhang 6
 Anhang 7
 Anhang 3
@@ -910,20 +913,24 @@ Anhang 6
 09.11.2021
 16.11.2021
 18.01.2022
+28.06.2022
 
 01.08.2021
 01.10.2021
 01.01.2022
 01.12.2021
 20.01.2022
+01.09.2022
 
 Anhang 5
 Anhang 8
 Anhang 6
 Anhang 3
 Anhang 8
+Anhang 2
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -950,8 +957,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2019-089
 2019-102
 2020-004
 2020-017
@@ -978,6 +987,7 @@ nGS-Fundstelle
 2021-084
 2021-085
 2022-005
+2022-041
 
 7
 
@@ -1225,8 +1235,7 @@ Arbeit
 1
 sGS 140.1.
 2	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-3	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+3	Geändert durch Abschnitt II des Nachtrags zur V über die Arbeitslosenversicherung und Arbeitsvermittlung vom 28. Juni 2022, nGS 2022-041 (sGS 361.11)
 
 141.41
 Angelegenheit
@@ -1777,51 +1786,57 @@ Umschreibung
 Grundlage
 
 Vollzug der Arbeitslosenversicherung
+und der öffentlichen
+Arbeitsvermittlung
 
 Eidgenössische
 und kantonale
 Gesetzgebung
 über die Arbeitslosenversicherung
+und die öffent­liche
+Arbeitsvermittlung
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
 – Leiterin oder
-Leiter der
-Hauptabteilung
-Arbeitslosenversicherung
+Leiter und
+Mitarbeiterin
+oder Mitarbeiter
+der Hauptabteilung Arbeitslosenversicherung
+– Leiterin oder
+Leiter und
+Mitarbeiterin
+oder Mitarbeiter
+der Abteilung
+kantonale Amtsstelle (KAST)
 – Leiterin oder
 Leiter und Mitarbeiterin oder
 Mitarbeiter der
-Abteilung RAVKoordination
-einschliesslich
-Leiterin oder
-Leiter und Mitarbeiterin oder
-Mitarbeiter des
-Bereichs Kurzarbeit / Schlechtwetter
-– Leiterin oder
-Leiter und Mitarbeiterin oder
-Mitarbeiter
-der Abteilung
-Logistik arbeitsmarktlicher
+Logistikstelle
+arbeitsmarktliche
 Massnahmen
+(LAM)
 – Leiterin oder
-Leiter und Personalberaterin oder
-Personalberater
-der regionalen
-Arbeitsvermittlungszentren
+Leiter und
+Mitarbeiterin
+oder Mitarbeiter
+des regionalen
+Arbeitsvermittlungszentrums
+(RAV)
 – Leiterin oder
 Leiter und Mitarbeiterin oder
 Mitarbeiter der
 Abteilung Arbeitslosenkasse
 – Leiterin oder
-Leiter und Mitarbeiterin oder
-Mitarbeiter des
-Rechtsdienstes
+Leiter und
+Mitarbeiterin
+oder Mitarbeiter
+des Arbeitgeberservices (AGS)
 
-15	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+15	Geändert durch Abschnitt II des Nachtrags zur V über die Arbeitslosenversicherung und
+Arbeitsvermittlung vom 28. Juni 2022, nGS 2022-041 (sGS 361.11).
 
 141.41
 Angelegenheit
@@ -1844,13 +1859,17 @@ und Arbeit
 (als kantonale
 Amtsstelle)
 
-Vollzug der Arbeitslosenversicherung:
+Vollzug der Arbeitslosenversicherung
+und der öffentlichen
+Arbeitsvermittlung:
 Vertragsabschluss
 
 Eidgenössische
 und kantonale
 Gesetzgebung über
-die Arbeitslosenversicherung
+die Arbeitslosenversicherung und
+die öffent­liche
+Arbeits­vermittlung
 
 Amtsleiterin oder
 Amtsleiter, Leiterin
@@ -1858,10 +1877,12 @@ oder Leiter der
 Hauptabteilung
 Arbeitslosenversicherung und
 Leiterin oder Leiter
-des Rechtsdienstes:
-kollektiv zu zweien
+der Logistikstelle
+für arbeitsmarktliche Massnahmen
+(LAM) kollektiv zu
+zweien
 
-VD.B.02.0317 Amt für
+VD.B.02.0316 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1878,15 +1899,7 @@ den Personal­
 verleih
 
 Leiterin oder Leiter
-sowie juristische
-Mitarbeiterinnen
-und Mitarbeiter
-des Rechtsdienstes
-sowie Sachbear­
-beiterinnen und
-Sachbearbeiter der
-Bewilligungsstelle
-für private Ver­mittler
+und Mitarbeiterinnen und Mitarbeiter des Arbeitgeberservices (AGS)
 
 VD.B.03.01
 
@@ -1921,7 +1934,7 @@ Regionalförsterin
 oder
 Regionalförster
 
-VD.B.04.0118 Landwirtschaftsamt
+VD.B.04.0117 Landwirtschaftsamt
 
 Vollzug der
 Direktzahlungsverordnung
@@ -1933,7 +1946,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.0218 Landwirtschaftsamt
+VD.B.04.0217 Landwirtschaftsamt
 
 Vollzug der Einzelkulturbeitrags­
 verordnung
@@ -1945,7 +1958,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.0319 …
+VD.B.04.0318 …
 
 …
 
@@ -1953,11 +1966,9 @@ VD.B.04.0319 …
 
 …
 
-16	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-17 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-18	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-19	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+16	Geändert durch Abschnitt II des Nachtrags zur V über die Arbeitslosenversicherung und Arbeitsvermittlung vom 28. Juni 2022, nGS 2022-041 (sGS 361.11).
+17	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+18	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1969,7 +1980,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-VD.B.04.0420 Landwirtschaftsamt
+VD.B.04.0419 Landwirtschaftsamt
 
 Vollzug der Landwirtschaftlichen
 Begriffsverordnung
@@ -2065,7 +2076,7 @@ oder Sachbearbeiter des Bereichs
 landwirtschaftliche
 Pacht
 
-VD.B.04.0921 Landwirtschaftsamt
+VD.B.04.0920 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Bodenverbesserungen
@@ -2084,8 +2095,8 @@ Nr.
 Zuständige
 Dienststelle
 
+19	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 20	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -2102,7 +2113,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.04.1022 Landwirtschaftsamt
+VD.B.04.1021 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Landwirtschaftliche Gebäude
@@ -2115,7 +2126,7 @@ Art. 42 der eidgenössischen Strukturverbesserungsverordnung
 Landwirtschaftliche Kreditgenossenschaft des
 Kantons St.Gallen
 
-VD.B.04.1122 Landwirtschaftsamt
+VD.B.04.1121 Landwirtschaftsamt
 
 Vollzug des
 Pflanzenschutzes
@@ -2136,7 +2147,7 @@ Leiter der
 Fachstelle für
 Pflanzenschutz
 
-VD.B.04.1222 Landwirtschaftsamt
+VD.B.04.1221 Landwirtschaftsamt
 
 Vollzug des Pflanzenschutzes im Bereich
 Landwirtschaft und
@@ -2176,7 +2187,7 @@ für Weinbau
 
 Landwirtschaftsamt
 
-22	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -2235,7 +2246,7 @@ des Amtes für
 Natur, Jagd und
 Fischerei
 
-VD.B.05.0223 Amt für Natur,
+VD.B.05.0222 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2259,7 +2270,7 @@ für Natur, Jagd und
 Fischerei
 
 VD.B.05.02.01 Amt für Natur,
-24
+23
 Jagd und
 Fischerei
 
@@ -2279,9 +2290,9 @@ sowie kantonale
 Fischereiaufseherinnen und
 Fischereiaufseher
 
-23	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+22	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-24	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+23	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Angelegenheit
@@ -2298,7 +2309,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.05.0325 Amt für Natur,
+VD.B.05.0324 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2327,7 +2338,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.0426 Amt für Natur,
+VD.B.05.0425 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2349,7 +2360,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.0527 Amt für Natur,
+VD.B.05.0526 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2364,7 +2375,7 @@ Baugesetz
 Leiterin oder Leiter
 Kantonsforstamt
 
-VD.B.05.0627 Amt für Natur,
+VD.B.05.0626 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2379,11 +2390,11 @@ der Abteilung
 Natur und
 Landschaft
 
-25	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+24	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-26	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+25	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-27 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+26 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Anhang
