@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinance of 18 May 2005 on the Placing on the Market and Handling of Biocidal Products (Ordinance on Biocidal Products, OBP)"
 short: "OBP"
 lang: "en"
-version: "2022-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220505/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220505-en-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220901/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220901-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Placing on the Market and Handling of Biocidal Products
 
 (Ordinance on Biocidal Products, OBP)
 
-of 18 May 2005 (Status as of 5 May 2022)
+of 18 May 2005 (Status as of 1 September 2022)
 
 The Swiss Federal Council,
 
@@ -1761,28 +1761,28 @@ Annex 10
 
 These product types exclude cleaning products that are not intended to have a biocidal effect, including washing liquids, powders and similar products.
 
-*Product type 1:*Human hygiene biocidal products
+*Product type 1:* Human hygiene biocidal products
 
 Products in this group are biocidal products used for human hygiene purposes, applied on or in contact with human skin or scalps for the primary purpose of disinfecting the skin or scalp.
 
-*Product type 2:*Disinfectants and algaecides not intended for direct application to humans or animals
+*Product type 2:* Disinfectants and algaecides not intended for direct application to humans or animals
 
 - a. Products used for the disinfection of surfaces, materials, equipment and furniture which are not used for direct contact with food or feeding stuffs. Usage areas include, *inter alia*, swimming pools, aquariums, bathing and other waters; air conditioning systems; and walls and floors in private, public, and industrial areas and in other areas for professional activities.
 - b. Products used for disinfection of air, water not used for human or animal consumption, chemical toilets, waste water, hospital waste and soil.
 - c. Products used as algaecides for treatment of swimming pools, aquariums and other waters and for remedial treatment of construction materials.
 - d. Products used to be incorporated in textiles, tissues, masks, paints and other objects or materials with the purpose of producing treated articles with disinfecting properties.
 
-*Product type 3:*Veterinary hygiene biocidal products
+*Product type 3:* Veterinary hygiene biocidal products
 
 - a. Products used for veterinary hygiene purposes such as disinfectants, disinfecting soaps, oral or corporal hygiene products or with antimicrobial function.
 - b. Products used to disinfect the materials and surfaces associated with the housing or transportation of animals.
 
-*Product type 4:*Food and feed area biocidal products
+*Product type 4:* Food and feed area biocidal products
 
 - a. Products used for the disinfection of equipment, containers, consumption utensils, surfaces or pipework associated with the production, transport, storage or consumption of food or feed or drinks (including drinking water) for humans and animals.
 - b. Products used to be incorporated into materials which may enter into contact with food.
 
-*Product type 5:*Drinking water disinfectants
+*Product type 5:* Drinking water disinfectants
 
 Products used for the disinfection of drinking water for both humans and animals.
 
@@ -1790,65 +1790,65 @@ Products used for the disinfection of drinking water for both humans and animals
 
 Unless otherwise stated, these product types include only products to prevent microbial and algal development.
 
-*Product type 6:*Preservatives for products during storage
+*Product type 6:* Preservatives for products during storage
 
 - a. Products used for the preservation of manufactured products, other than foodstuffs, feedingstuffs, cosmetics, medicinal products or medical devices, by the control of microbial deterioration to ensure their shelf life.
 - b. Products used as preservatives for the storage or use of rodenticide, insecticide or other baits.
 
-*Product type 7:*Film preservatives
+*Product type 7:* Film preservatives
 
 Products used for the preservation of films or coatings by the control of microbial deterioration or algal growth in order to protect the initial properties of the surface of materials or objects such as paints, plastics, sealants, wall adhesives, binders, papers and art works.
 
-*Product type 8:*Wood preservatives
+*Product type 8:* Wood preservatives
 
 Products used for the preservation of wood, from and including the sawmill stage, or wood products by the control of wood-destroying or wood-disfiguring organisms, including insects.
 
 This product-type includes both preventive and curative products.
 
-*Product type 9:*Fibre, leather, rubber and polymerised materials preservatives
+*Product type 9:* Fibre, leather, rubber and polymerised materials preservatives
 
 - a. Products used for the preservation of fibrous or polymerised materials, such as leather, rubber or paper or textile products by the control of microbiological deterioration.
 - b. This product type includes substances which antagonise the settlement of microorganisms on the surface of materials and therefore hamper or prevent the development of odour or offer other kinds of benefits.
 
-*Product type 10:*Construction material preservatives
+*Product type 10:* Construction material preservatives
 
 Products used for preservation of masonry, composite materials or other construction materials other than wood by the control of microbiological and algal attack.
 
-*Product type 11:*Preservatives for liquid-cooling and processing systems
+*Product type 11:* Preservatives for liquid-cooling and processing systems
 
 Products used for the preservation of water or other liquids used in cooling and processing systems by the control of harmful organisms such as microbes, algae and mussels. Products used for the disinfection of drinking water or of water for swimming pools are not included in this product type.
 
-*Product type 12:*Slimicides
+*Product type 12:* Slimicides
 
 Products used for the prevention or control of slime growth on materials, equipment and structures, used in industrial processes, e.g. on wood or paper pulp, porous sand strata in oil extraction.
 
-*Product type 13:*Working or cutting fluid preservatives
+*Product type 13:* Working or cutting fluid preservatives
 
 Products to control microbial deterioration in fluids used for working or cutting metal, glass or other materials.
 
 ## Main group 3:Pest control
 
-*Product type 14:*Rodenticides
+*Product type 14:* Rodenticides
 
 Products used for the control of mice, rats or other rodents, by means other than repulsion or attraction.
 
-*Product type 15:*Avicides
+*Product type 15:* Avicides
 
 Products used for the control of birds, by means other than repulsion or attraction.
 
-*Product type 16:*Molluscicides, vermicides and products to control other invertebrates
+*Product type 16:* Molluscicides, vermicides and products to control other invertebrates
 
 Products used for the control of molluscs, worms and invertebrates not covered by other product-types, by means other than repulsion or attraction.
 
-*Product type 17:*Piscicides
+*Product type 17:* Piscicides
 
 Products used for the control of fish, by means other than repulsion or attraction.
 
-*Product type 18:*Insecticides, acaricides and products to control other arthropods
+*Product type 18:* Insecticides, acaricides and products to control other arthropods
 
 Products used for the control of arthropods (e.g. insects, arachnids and crustaceans), by means other than repulsion or attraction.
 
-*Product type 19:*Repellents and attractants
+*Product type 19:* Repellents and attractants
 
 Products used to control harmful organisms (invertebrates such as fleas; vertebrates such as birds, fish and rodents), by repelling or attracting, including those that are used for human or veterinary hygiene either directly on the skin or indirectly in the environment of humans or animals.
 
@@ -1858,11 +1858,11 @@ Products used for the control of vertebrates other than those already covered by
 
 ## Main group 4:Other biocidal products
 
-*Product type 21:*Antifouling products
+*Product type 21:* Antifouling products
 
 Products used to control the growth and settlement of fouling organisms (microbes and higher forms of plant or animal species) on vessels, aquaculture equipment or other structures used in water.
 
-*Product type 22:*Embalming and taxidermist fluids
+*Product type 22:* Embalming and taxidermist fluids
 
 Products used for the disinfection and preservation of human or animal corpses, or parts thereof.
 
@@ -2123,7 +2123,7 @@ Products used for the disinfection and preservation of human or animal corpses, 
 [^255]: Inserted by Annex No 1 of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
 [^256]: SR 813.11
 [^257]: The list of active substances suitable for the simplified procedure is not published in the Official Compilation. The list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 1. The version of 1 Sept. 2021 applies.
-[^258]: The Union list of approved active substances is not published in the Official Compilation. The Union list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 2. The version of 1 Feb. 2022 applies.
+[^258]: This Annex is not published in either the AS or the SR. Its content is available at: https://fedlex.data.admin.ch/eli/oc/2022/445 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The Union list of approved active substances applies in its version of 1 Sept. 2022.
 [^259]: See footnote to Art. 1b para. 3.
 [^260]: SR 814.600
 [^261]: SR 814.610
