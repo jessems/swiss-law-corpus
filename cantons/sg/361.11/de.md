@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "361.11"
 title: "Verordnung über Arbeitslosenversicherung und Arbeitsvermittlung"
 lang: "de"
-version: "2018-11-14"
-source: "https://www.lexfind.ch/tolv/77371/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15518"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Arbeitslosenversicherung und Arbeitsvermittlung
-vom 29. September 2009 (Stand 14. November 2018)
+vom 29. September 2009 (Stand 1. September 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -29,16 +29,15 @@ Art. 1*
 
 Amt für Wirtschaft und Arbeit
 
-Das Amt für Wirtschaft und Arbeit vollzieht die Gesetzgebung über Arbeitslosenversicherung und Arbeitsvermittlung3, soweit kein anderes Vollzugsorgan zuständig ist.
+Das Amt für Wirtschaft und Arbeit vollzieht das Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni
+19823 sowie das Bundesgesetz über die Arbeitsvermittlung und den Personalverleih vom 6. Oktober 19894, soweit kein anderes Vollzugsorgan zuständig ist.*
 1
 
-Es handelt in ausserordentlichen Situationen für das regionale Arbeitsvermittlungszentrum, insbesondere wenn dieses überlastet ist oder dessen Verfügungen
-angefochten werden.
+Es handelt in ausserordentlichen Situationen für das regionale Arbeitsvermittlungszentrum, insbesondere bei Verfahren betreffend den Ausschluss von der öffentlichen Arbeitsvermittlung.*
 2
 
+Es ist kantonale Koordinationsstelle für die interinstitutionelle Zusammenarbeit.5*
 3
-
-Es ist kantonale Koordinationsstelle für die interinstitutionelle Zusammenarbeit. 4
 
 Art. 2*
 
@@ -46,67 +45,84 @@ Art. 2*
 
 1
 
-Die öffentliche Arbeitslosenkasse vollzieht die Aufgaben nach dem Bundesrecht. 5
-
-2
-
-Sie ist dem Amt für Wirtschaft und Arbeit unterstellt.
+Die öffentliche Arbeitslosenkasse vollzieht die Aufgaben nach dem Bundesrecht. 6
 
 1
 2
-3
-4
-5
 
 sGS 361.0.
 nGS 44–110. Im Amtsblatt veröffentlicht am 19. Oktober 2009, ABl 2009, 2879 ff.; in Vollzug
 ab 1. November 2009.
-SR 823.1 ff. und 837.0 ff.; sGS 361.0.
+SR 837.0; abgekürzt AVIG.
+SR 823.11.
 Art. 35 a des BG über die Arbeitsvermittlung und den Personalverleih, SR 823.11; Art. 68bis
-des BG über die Invalidenversicherung, SR 831.20; Art. 85 f. des BG über die obligatorische
-Arbeitslosenversicherung und die Insolvenzentschädigung, SR 837.0 (AVIG).
+des BG über die Invalidenversicherung, SR 831.20; Art. 85 f. AVIG.
 Art. 81 AVIG.
+
+3
+4
+5
+6
 
 nGS 44–110
 
 361.11
-Art. 3
-
-Regionale Arbeitsvermittlungszentren
-a) Grundsatz
-
-1
-
-Der Kanton führt die regionalen Arbeitsvermittlungszentren.
-
 2
 
-Standorte und Einzugsgebiet werden im Anhang zu diesem Erlass aufgeführt.*
+Sie ist dem Amt für Wirtschaft und Arbeit unterstellt.
 
-In besonderen Fällen können Stellensuchende vorübergehend einem bestimmten
-regionalen Arbeitsvermittlungszentrum zugewiesen werden, auch wenn ihre
-Wohnsitzgemeinde nicht in dessen Einzugsgebiet liegt.*
+Art. 3
+
+Regionales Arbeitsvermittlungszentrum
+a) Grundsatz*
+
+Der Kanton führt ein regionales Arbeitsvermittlungszentrum mit verschiedenen
+Standorten.*
+1
+
+Standorte und Einzugsgebiet werden im Anhang zu diesem Erlass aufgeführt. Die
+oder der Stellensuchende ist dem Standort zugewiesen, in dessen Einzugsgebiet
+ihre oder seine Wohnsitzgemeinde liegt.*
+2
+
+In besonderen Fällen können Stellensuchende vorübergehend einem anderen
+Standort zugewiesen werden.*
 3
 
 Art. 4
 
 b) Aufgaben
 
-Das regionale Arbeitsvermittlungszentrum:
-a) sucht offene Stellen und pflegt den Kontakt zu den Arbeitgebern;
-b) weist den Stellensuchenden Stellen zu;
-c) leitet arbeitsmarktliche Massnahmen ein;
-d) erteilt Arbeitslosen Weisungen;
-e) verfügt Einstellungen in der Anspruchsberechtigung;
-f) betreibt eine Auskunftsstelle der öffentlichen Arbeitslosenkasse;
-g) überprüft die Vermittlungsfähigkeit von Arbeitslosen;
-h) entscheidet Fälle, die der kantonalen Amtsstelle von den Kassen unterbreitet
-werden;
-i) bewilligt arbeitsmarktliche Massnahmen nach Bundesrecht. 6
+Das regionale Arbeitsvermittlungszentrum vollzieht
+Art. 85 Abs. 1 Bst. a, b, c, f und k AVIG.*
+a)* …
+b)* …
+c)* …
+d)* …
+e)* …
+f)* …
+g)* …
+h)* …
+i)* …
 1
 
-Das regionale Arbeitsvermittlungszentrum kann nicht-hoheitliche Aufgaben Privaten übertragen.
 2
+
+die
+
+Aufgaben
+
+nach
+
+…*
+
+Es klärt die Versicherten über ihre Rechte und Pflichten auf, die sich aus den
+Aufgaben nach Abs. 1 dieser Bestimmung ergeben.*
+3
+
+4
+
+Es bewirtschaftet das Anmeldeverfahren zur Stellenvermittlung.*
 
 Art. 5
 
@@ -120,22 +136,19 @@ Der Kommission gehören an:
 a)* vier Vertreter der Arbeitgeberorganisationen;
 b)* vier Vertreter der Arbeitnehmerorganisationen;
 c)* vier Vertreter des Kantons;
-d) je ein Vertreter der öffentlichen Arbeitslosenkasse und der kantonalen Berufsbildungsbehörde mit beratender Stimme.
 2
 
-Die Leiterin oder der Leiter des Amtes für Wirtschaft und Arbeit übt den Vorsitz
-aus.*
-3
-
-6
 7
 
 2
 
-Art. 59 bis 71 d AVIG.
 Art. 85 d AVIG.
 
 361.11
+d) je ein Vertreter der öffentlichen Arbeitslosenkasse und der kantonalen Berufsbildungsbehörde mit beratender Stimme.
+Die Leiterin oder der Leiter des Amtes für Wirtschaft und Arbeit übt den Vorsitz
+aus.*
+3
 
 II. Arbeitgeberinnen und Arbeitgeber
 Art. 6*
@@ -183,6 +196,13 @@ a) die Projekte nicht nach Bundesrecht beitragsberechtigt sind;
 b) die bundesrechtlichen Beiträge die tatsächlichen Kosten nicht decken.
 2
 
+8
+
+Art. 53 der eidgV über die Arbeitsvermittlung und den Personalverleih, SR 823.111.
+
+3
+
+361.11
 Anrechenbar sind die für die Durchführung des Projekts unumgänglichen und
 dem Grundsatz des sparsamen Mitteleinsatzes entsprechenden Kosten.
 3
@@ -194,13 +214,6 @@ Beitragsgesuch
 Das Beitragsgesuch wird dem Amt für Wirtschaft und Arbeit vor der Durchführung der Massnahme eingereicht.
 1
 
-8
-
-Art. 53 der eidgV über die Arbeitsvermittlung und den Personalverleih, SR 823.111.
-
-3
-
-361.11
 2
 
 Das Amt für Wirtschaft und Arbeit bezeichnet die erforderlichen Unterlagen.
@@ -246,9 +259,29 @@ nGS 36–86 (sGS 361.13).
 Bestimmung
 Erlass
 Art. 1
+Art. 1, Abs. 1
+Art. 1, Abs. 2
+Art. 1, Abs. 3
 Art. 2
+Art. 3
+Art. 3, Abs. 1
+Art. 3, Abs. 2
 Art. 3, Abs. 2
 Art. 3, Abs. 3
+Art. 3, Abs. 3
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 4, Abs. 1, e)
+Art. 4, Abs. 1, f)
+Art. 4, Abs. 1, g)
+Art. 4, Abs. 1, h)
+Art. 4, Abs. 1, i)
+Art. 4, Abs. 2
+Art. 4, Abs. 3
+Art. 4, Abs. 4
 Art. 5, Abs. 2, a)
 Art. 5, Abs. 2, b)
 Art. 5, Abs. 2, c)
@@ -257,12 +290,33 @@ Art. 6
 Art. 9
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 geändert
 geändert
@@ -272,27 +326,79 @@ geändert
 geändert
 Name und Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 44–110
 48–60
+2022-041
+2022-041
+2022-041
 48–60
-2018-022
-2018-022
-2016-067
-2016-067
-2016-067
-48–60
-48–60
-48–60
-2018-022
+2022-041
 
 Erlassdatum
 29.09.2009
 22.01.2013
+28.06.2022
+28.06.2022
+28.06.2022
 22.01.2013
+28.06.2022
+
+Vollzugsbeginn
+01.11.2009
+01.01.2013
+01.09.2022
+01.09.2022
+01.09.2022
+01.01.2013
+01.09.2022
+
+2022-041
+2018-022
+2022-041
+2018-022
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2016-067
+2016-067
+2016-067
+48–60
+48–60
+48–60
+2018-022
+
+28.06.2022
 12.12.2017
+28.06.2022
 12.12.2017
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 03.05.2016
 03.05.2016
 03.05.2016
@@ -301,12 +407,24 @@ Erlassdatum
 22.01.2013
 12.12.2017
 
-Vollzugsbeginn
-01.11.2009
-01.01.2013
-01.01.2013
+01.09.2022
 01.01.2018
+01.09.2022
 01.01.2018
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
 01.06.2016
 01.06.2016
 01.06.2016
@@ -316,11 +434,17 @@ Vollzugsbeginn
 01.01.2018
 
 2018-065
+2022-041
 
 04.09.2018
+28.06.2022
 
 14.11.2018
+01.09.2022
 
+5
+
+361.11
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 29.09.2009
@@ -365,10 +489,78 @@ Art. 3, Abs. 3
 Anhang 1
 
 04.09.2018
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 14.11.2018
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
 
 Anhang 1
+Art. 1, Abs. 1
+Art. 1, Abs. 2
+Art. 1, Abs. 3
+Art. 3
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 3, Abs. 3
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 4, Abs. 1, e)
+Art. 4, Abs. 1, f)
+Art. 4, Abs. 1, g)
+Art. 4, Abs. 1, h)
+Art. 4, Abs. 1, i)
+Art. 4, Abs. 2
+Art. 4, Abs. 3
+Art. 4, Abs. 4
+Anhang 1
+
+6
 
 Änderungstyp
 Grunderlass
@@ -383,6 +575,27 @@ geändert
 geändert
 eingefügt
 Name und Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 Inhalt geändert
 
 nGS-Fundstelle
@@ -399,48 +612,65 @@ nGS-Fundstelle
 2018-022
 2018-022
 2018-065
-
-5
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
 
 361.11
 Anhang
 
-Regionale Arbeitsvermittlungszentren (RAV):
+Regionales Arbeitsvermittlungszentrum:
 Standorte und Einzugsgebiet 1
-Standort RAV1
+Standort
 
 Einzugsgebiet
 Politische Gemeinden
 
-RAV St.Gallen
+St.Gallen
 
 St.Gallen, Wittenbach, Häggenschwil, Muolen, Mörschwil,
 Goldach, Steinach, Berg, Tübach, Untereggen, Eggersriet,
 Gossau, Andwil, Waldkirch, Gaiserwald
 
-RAV Heerbrugg
+Heerbrugg
 
 Rorschacherberg, Rorschach, Thal, Rheineck, St.Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein,
 Marbach, Altstätten, Eichberg, Oberriet, Rüthi
 
-RAV Sargans
+Sargans
 
 Sennwald, Gams, Grabs, Buchs, Sevelen, Wartau, Sargans,
 Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt, Quarten
 
-RAV Rapperswil-Jona
+Rapperswil-Jona
 
 Amden, Weesen, Schänis, Benken, Kaltbrunn, Gommiswald, Uznach, Schmerikon, Rapperswil-Jona, Eschenbach
 
-RAV Wil2
+Wil
 
 Kirchberg, Jonschwil, Oberuzwil, Uzwil, Flawil, Wil, Zuzwil, Oberbüren, Niederbüren, Niederhelfenschwil
 
-RAV Wattwil1
+Wattwil
 
 Wildhaus-Alt St.Johann, Nesslau, Ebnat-Kappel, Wattwil,
 Lichtensteig, Oberhelfenschwil, Neckertal, Hemberg, Bütschwil-Ganterschwil, Lütisburg, Mosnang, Degersheim
 
-1	Geändert durch II. Nachtrag vom 12. Dezember 2017, nGS 2018-022.
-2
-Geändert durch III. Nachtrag vom 4. September 2018, nGS 2018-065.
+1	Geändert durch IV. Nachtrag vom 28. Juni 2022, nGS 2022-041.
