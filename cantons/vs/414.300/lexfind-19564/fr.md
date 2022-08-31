@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.300"
 title: "Studienreglement über die Studiengänge Höhere Fachschule (HF) Kindheitspädagogik und Arbeitsagogische Leitung der Fachhochschule Westschweiz Valais-Wallis"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219761/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/244638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19564"
 format: "pdf"
 ---
@@ -18,16 +18,15 @@ maîtrise socioprofessionnelle de la Haute
 Ecole Spécialisée de Suisse occidentale
 Valais-Wallis
 (Règlement ES Social)
-du 11.05.2022 (état 01.08.2022)
+du 11.05.2022 (état 01.09.2022)
 
 Le Conseil d'Etat du canton du Valais
-vu la loi fédérale sur la formation professionnelle du 13 décembre 2002
-(LFPr) et son ordonnance du 19 novembre 2003 (OFPr);
+vu la loi fédérale sur la formation professionnelle du 13 décembre 2002 (LFPr) et son ordonnance du 19 novembre 2003 (OFPr);
 vu l’ordonnance du département fédéral de l'économie, de la formation et de
 la recherche (DEFR) concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures du 11 septembre 2017 (OCM-ES);
 vu l’Accord intercantonal sur les contributions dans le domaine des écoles
 supérieures du 22 mars 2012 (AES);
-vu les plans d’études cadre du Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) applicables pour les filières de formation
+vu les plans d’études cadre du Secrétariat d’État à la formation, à la re cherche et à l’innovation (SEFRI) applicables pour les filières de formation
 des écoles supérieures "Education de l’enfance ES" et "Maîtrise socioprofessionnelle ES";
 vu la loi d'application de la loi fédérale sur la formation professionnelle du 13
 juin 2008 (LALFPr) et son ordonnance du 9 février 2011 (OLALFPr);
@@ -85,7 +84,7 @@ admission à la perte du statut d’étudiant sont gérées par le système d’
 Art. 3
 1
 
-2 modalités de formation sont proposées:
+Deux modalités de formation sont proposées: *
 
 a)
 
@@ -346,7 +345,7 @@ Exclusion de la filière
 En cas de double échec à un module défini comme obligatoire pour acquérir le profil de formation correspondant, l’étudiant est exclu de la filière.
 1
 
-L’étudiant est également exclu de la filière lorsqu’il n’a pas validé les modules nécessaires à l’obtention du titre dans la durée maximale de la formation fixée selon l’article 3.
+L’étudiant est également exclu de la filière lorsqu’il n’a pas validé les modules nécessaires à l’obtention du titre dans la durée maximale de la forma tion fixée selon l’article 3.
 2
 
 La décision d’exclusion est communiquée par la direction de l’école à l’étudiant par écrit avec mention des voies de droit.
@@ -400,7 +399,7 @@ Congé de longue durée
 L’étudiant qui envisage d’interrompre sa formation avec l’intention de la reprendre ultérieurement peut demander un congé. La direction de l’école statue.
 1
 
-Un congé peut être accordé pour une période d’un semestre ou d’une année.
+Un congé peut être accordé pour une période d’un semestre ou d’une an née.
 2
 
 L’octroi d’un congé est renouvelable sur demande motivée. La durée totale
@@ -435,7 +434,7 @@ Art. 21
 
 Taxe pour la dérogation aux conditions d'admission
 
-Une taxe est perçue auprès des candidats âgés de plus de 22 ans qui demandent une dérogation à l'exigence d'un CFC ou d'un titre jugé équivalent
+Une taxe est perçue auprès des candidats âgés de plus de 22 ans qui de mandent une dérogation à l'exigence d'un CFC ou d'un titre jugé équivalent
 en vue d’examiner l’équivalence.
 1
 
@@ -470,6 +469,19 @@ Tout étudiant exclu pour défaut de paiement est tenu de s'acquitter au
 préalable de sa dette en cas de nouvelle demande d'admission.
 4
 
+Art. 22a * Taxe d’études supplémentaire
+Les étudiants ne répondant pas aux critères du domicile dans un canton
+débiteur au sens de l’AES s’acquittent, en sus de la taxe ordinaire au sens
+de l’article 22 du présent règlement, d’une taxe supplémentaire par semestre destinée à couvrir les coûts qui s’élève au tiers (1/3) de la contribution AES en vigueur.
+1
+
+8
+
+414.300
+Cette taxe d’études supplémentaire est facturée au début de chaque semestre. Des aménagements peuvent être accordés par la direction de
+l'école en matière de délais de paiement.
+2
+
 Art. 23
 
 Contributions aux frais d'études
@@ -487,9 +499,6 @@ Le montant de la contribution aux frais d’études perçue pour les prestations
 fournies par les formations doit être acquitté dans les délais impartis.
 2
 
-8
-
-414.300
 Art. 24
 
 Assurances
@@ -534,6 +543,9 @@ d’études, les descriptifs de modules et le matériel pédagogique sont rendus
 accessibles aux étudiants.
 1
 
+9
+
+414.300
 6 Eléments disciplinaires
 Art. 28
 
@@ -544,12 +556,9 @@ les travaux d’évaluation, les examens et le travail de qualification finale, 
 l’objet d’une des sanctions prévues à l’article 29.
 1
 
-L’usage de faux titres, de certificats ou de fausses informations par les étudiants entraîne l’annulation des décisions antérieures et l’exclusion de la filière.
+L’usage de faux titres, de certificats ou de fausses informations par les étu diants entraîne l’annulation des décisions antérieures et l’exclusion de la filière.
 2
 
-9
-
-414.300
 Art. 29
 
 Sanctions
@@ -589,11 +598,14 @@ a)
 
 b)
 
+10
+
 si l’abandon est communiqué au plus tard dans les 2 premières semaines du semestre, le semestre n’est pas comptabilisé dans la durée
 des études;
 si l’abandon est communiqué au-delà des 2 premières semaines du
 semestre, le semestre est comptabilisé.
 
+414.300
 Est réputé avoir abandonné sa formation l’étudiant qui ne participe pas aux
 cours ou aux évaluations dans les délais fixés malgré une mise en demeure
 envoyée à la dernière adresse connue.
@@ -607,9 +619,6 @@ Un étudiant ayant abandonné sa formation peut la recommencer, sans délais de 
 de la réussite du processus d’admission complet. En cas d’admission, l’étudiant peut faire une demande de validation d’acquis selon les modalités décrites dans le règlement spécifique.
 4
 
-10
-
-414.300
 Art. 31
 1
 
@@ -654,6 +663,9 @@ En cas de reprise de la formation, l’étudiant est astreint à se conformer à
 une nouvelle procédure d’admission.
 6
 
+11
+
+414.300
 Art. 32
 
 Voies de droit
@@ -671,9 +683,6 @@ faire l’objet d’un recours au Conseil d’Etat dans les 30 jours à compter 
 notification.
 3
 
-11
-
-414.300
 8 Dispositions finales
 Art. 33
 
@@ -690,25 +699,30 @@ cantonal concernant les taxes et contributions à charge des étudiants des fili
 414.300
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 11.05.2022
+08.03.2023
+08.03.2023
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2022
+01.09.2022
+01.09.2022
 
 Elément
+Acte législatif
+Art. 3 al. 1
+Art. 22a
 
 Modification
+première version
+modifié
+introduit
 
 Source publication
-
-Acte législatif
-
-première
-version
-
 RO/AGS 2022-035
+RO/AGS 2023-032
+RO/AGS 2023-032
 
 13
 
@@ -716,24 +730,28 @@ RO/AGS 2022-035
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-11.05.2022
+Art. 3 al. 1
+Art. 22a
 
 14
 
-Entrée en
-vigueur
+Adoption
+11.05.2022
+08.03.2023
+08.03.2023
+
+Entrée en vigueur
 01.08.2022
+01.09.2022
+01.09.2022
 
 Modification
+première version
+modifié
+introduit
 
 Source publication
-
-première
-version
-
 RO/AGS 2022-035
+RO/AGS 2023-032
+RO/AGS 2023-032

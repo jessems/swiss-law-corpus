@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.300"
 title: "Studienreglement über die Studiengänge Höhere Fachschule (HF) Kindheitspädagogik und Arbeitsagogische Leitung der Fachhochschule Westschweiz Valais-Wallis"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219761/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/244638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19564"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Höhere Fachschule (HF) Kindheitspädagogik
 und Arbeitsagogische Leitung der
 Fachhochschule Westschweiz Valais-Wallis
 (Reglement HF Soziales)
-vom 11.05.2022 (Stand 01.08.2022)
+vom 11.05.2022 (Stand 01.09.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
@@ -67,7 +67,7 @@ Art. 2
 
 Status der Studierenden
 
-Als HF-Studierende gilt, wer in eine der beiden in Artikel 1 Absatz 2 erwähnten Studienrichtungen zugelassen wird, um dort einen Titel zu erwerben.
+Als HF-Studierende gilt, wer in eine der beiden in Artikel 1 Absatz 2 er wähnten Studienrichtungen zugelassen wird, um dort einen Titel zu erwerben.
 1
 
 Der Status als Studierende gilt ab dem ersten Tag der Ausbildung und berechtigt zur Ausstellung eines Studierendenausweises, der die Gültigkeitsdauer angibt.
@@ -80,7 +80,7 @@ der Schule verwaltet.
 Art. 3
 1
 
-Es werden 2 Ausbildungsmodalitäten angeboten:
+Es werden 2 Ausbildungsmodalitäten angeboten: *
 
 a)
 
@@ -120,7 +120,7 @@ Studierende, die mit einer Anerkennung von Bildungsleistungen zugelassen werden;
 des Fachbereichs zugelassen werden, einschliesslich des Abschlussqualifikationsprozesses.
 
 Die maximale Studiendauer beträgt 10 Semester für die Ausbildungen von
-6 Semestern, 8 Semester für die Ausbildungen von 4 Semestern und 4 Semester für die Ausbildungen von 2 und 3 Semestern. Diese Dauer umfasst
+6 Semestern, 8 Semester für die Ausbildungen von 4 Semestern und 4 Se mester für die Ausbildungen von 2 und 3 Semestern. Diese Dauer umfasst
 nicht die Unterbrechungszeiten, die sich aus den Beurlaubungen nach Artikel 19 ergeben.
 3
 
@@ -216,8 +216,7 @@ die Modalitäten der Wiederholung.
 
 Die Module können für beide Studiengänge gemeinsam sein.
 
-Ausnahmsweise kann die Schuldirektion nach der Veröffentlichung über
-eine Änderung der Modulbeschreibungen entscheiden. In diesem Fall sorgt
+Ausnahmsweise kann die Schuldirektion nach der Veröffentlichung über eine Änderung der Modulbeschreibungen entscheiden. In diesem Fall sorgt
 sie für die Mitteilung an die Studierenden.
 5
 
@@ -261,8 +260,7 @@ Art. 11
 
 Bewertung
 
-Die Beurteilung der Module wird durch eine Note von A bis F oder durch
-eine Evaluation erfüllt/nicht erfüllt ausgedrückt.
+Die Beurteilung der Module wird durch eine Note von A bis F oder durch eine Evaluation erfüllt/nicht erfüllt ausgedrückt.
 1
 
 5
@@ -474,6 +472,16 @@ der Ausbildung.
 Jeder, wegen Nichtbezahlung ausgeschlossene Studierende, ist verpflichtet, seine Schuld im Falle eines neuen Zulassungsgesuchs vorgängig zu begleichen.
 4
 
+Art. 22a *
+Die Studierenden, die nicht den Kriterien des Wohnortes in einem zahlungspflichtigen Kanton gemäss der interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) vom 22. März
+2012 entsprechen, entrichten neben der ordentlichen Studiengebühr im Sinne von Artikel 22 des vorliegenden Reglements zwecks Kostendeckung eine
+zusätzliche Gebühr pro Semester, welche sich auf einen Drittel des sich in
+Kraft befindenden HFSV-Beitrages pro Semester beläuft.
+1
+
+Diese zusätzliche Studiengebühr wird zu Beginn jedes Semesters in Rechnung gestellt. Die Leitung der Schule kann eine Staffelung der Zahlungsfristen gewähren.
+2
+
 Art. 23
 
 Beiträge zu den Studienkosten
@@ -491,6 +499,9 @@ andere Leistungen von 75 Franken (gemäss spezifischem Reglement).
 Der Studienbeitrag, der für die von den Ausbildungen erbrachten Leistungen erhoben wird, ist fristgerecht zu entrichten.
 2
 
+9
+
+414.300
 Art. 24
 
 Versicherungen
@@ -513,9 +524,6 @@ und das Leben an der Schule betreffen, in geeigneter Weise konsultiert.
 Der Verband organisiert sich selbst und arbeitet autonom. Seine Beziehungen zur Schule werden in einer Zusammenarbeitsvereinbarung geregelt.
 3
 
-9
-
-414.300
 Art. 26
 
 Berufs- und Amtsgeheimnis - Persönlichkeitsrechte
@@ -549,6 +557,9 @@ durch die Studierenden führt zur Annullierung früherer Entscheidungen und
 zum Ausschluss aus dem Studiengang.
 2
 
+10
+
+414.300
 Art. 29
 
 Sanktionen
@@ -570,9 +581,6 @@ Vor der Verhängung einer Sanktion ist der Studierende anzuhören.
 Die Schuldirektion spricht die Sanktion nach Vormeinung des Studiengangleiters aus.
 3
 
-10
-
-414.300
 Der Entscheid wird dem Studierenden schriftlich mitsamt Rechtsmittelbelehrung eröffnet.
 4
 
@@ -607,6 +615,9 @@ Karenzfristen wiederaufnehmen, unter Vorbehalt des Entscheids gemäss Artikel 32
 Reglement beschriebenen Modalitäten stellen.
 4
 
+11
+
+414.300
 Art. 31
 1
 
@@ -626,9 +637,6 @@ infolge Disziplinarmassnahmen ausgeschlossen wird;
 die Kursgebühren und Beiträge zu den Studienkosten nach zwei Mahnungen nicht bezahlt hat;
 die Ausbildung abgebrochen hat.
 
-11
-
-414.300
 Der Entscheid über den Abschluss des Studiums zieht in den unter den
 Buchstaben b und c von Absatz 1 dieses Artikels genannten Fällen, ein Verbot der Wiederaufnahme des Studiums in dem Studiengang während eines
 Zeitraums von 3 Jahren nach sich. Im Falle einer Disziplinarstrafe, die ein
@@ -666,6 +674,9 @@ Gegen den Einspracheentscheid der Schuldirektion kann innert 30 Tagen
 nach Kenntnisnahme beim Staatsrat Beschwerde erhoben werden.
 3
 
+12
+
+414.300
 8 Schlussbestimmungen
 Art. 33
 
@@ -676,44 +687,64 @@ dem 1. August 2022 begonnen haben, bleiben dem Studienreglement für die
 HF-Studiengänge (Höhere Fachschule) für Soziales Wallis vom 18. Dezember 2013 und dem Beschluss vom 30. Oktober 2013 betreffend die Studiengebühren, die von den Studierenden der HF-Studiengänge (Höhere Fachschule) für Soziales im Wallis erhoben werden, unterstellt.
 1
 
-12
+13
 
 414.300
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.05.2022
+08.03.2023
+08.03.2023
+
+14
 
 Inkrafttreten
 01.08.2022
+01.09.2022
+01.09.2022
 
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 22a
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2022-035
-
-13
+RO/AGS 2023-032
+RO/AGS 2023-032
 
 414.300
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-14
+Art. 3 Abs. 1
+Art. 22a
 
 Beschluss
 11.05.2022
+08.03.2023
+08.03.2023
 
 Inkrafttreten
 01.08.2022
+01.09.2022
+01.09.2022
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2022-035
+RO/AGS 2023-032
+RO/AGS 2023-032
+
+15
