@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215341/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/237813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "pdf"
 ---
 
 121.1
 Kantonsratsgesetz
-Vom 24. September 1989 (Stand 1. Januar 2022)
+Vom 24. September 1989 (Stand 1. September 2022)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 69 der Kantonsverfassung vom 8. Juni 1986 nach
@@ -30,13 +30,11 @@ Die Amtsdauer des Kantonsrates beginnt mit seiner Konstituierung und
 endet mit der Konstituierung des neuen Kantonsrates.
 § 2
 Konstituierung
+1
 Nach der Gesamterneuerung wird der Kantonsrat von der Staatskanzlei
 zur konstituierenden Sitzung einberufen.
 2
-Das älteste bisherige Mitglied führt bis zur Wahl des Präsidenten den
-Vorsitz.
-1
-
+Das älteste bisherige Mitglied führt bis zur Wahl des Präsidenten den Vorsitz.
 § 3*
 
 …
@@ -49,45 +47,104 @@ Der Kantonsrat versammelt sich auf Einladung seines Präsidenten oder
 wenn 17 Mitglieder oder der Regierungsrat es verlangen.
 § 5
 Beratungs- und Beschlussfähigkeit
+1
 Zur gültigen Beratung und Beschlussfassung muss die absolute Mehrheit
-der Mitglieder anwesend sein.
-
-1
-
-§ 6
-Regierungsrat und Staatsschreiber
-Die Mitglieder des Regierungsrates und der Staatsschreiber nehmen an
-den Sitzungen des Kantonsrates teil.
-1
+der Mitglieder anwesend sein. Als anwesend gilt, wer sich entweder vor
+Ort befindet oder via Fernteilnahme gemäss § 5bis teilnimmt.*
 
 GS 91, 464
 
 1
 
 121.1
-Die Mitglieder des Regierungsrates haben beratende Stimme und können
-zu einer in Beratung stehenden Sache Anträge stellen. Der Staatsschreiber
-hat für Geschäfte, welche die Staatskanzlei betreffen, die gleichen Befugnisse.
+§ 5bis*
+
+Teilnahme an Debatten und Abstimmungen im Pandemiefall und
+in Krisensituationen
+1
+Die Ratsleitung kann für einzelne Kantonsratssitzungen zulassen, dass
+Ratsmitglieder via Fernteilnahme an Debatten und Abstimmungen teilnehmen können, sofern
+a)
+eine Pandemie laut Bundesrecht oder eine vergleichbare Krisensituation im Sinne einer Katastrophe oder Notlage gemäss Bevölkerungsund Zivilschutzgesetz1) vorliegt und
+b)
+den betroffenen Ratsmitgliedern nachgewiesenermassen eine Anwesenheit vor Ort an der Sitzung infolge höherer Gewalt oder aus
+anderen unverschuldeten Gründen nicht möglich ist.
+2
+Als unverschuldeter Grund im Sinne von Absatz 1 gilt
+a)
+eine behördlich verfügte Quarantäne oder Isolation;
+b)
+ein ärztliches Attest, wonach eine Anwesenheit vor Ort ein Risiko für
+die betroffene Person oder andere darstellt;
+c)
+das Fehlen eines aufgrund eines Schutzkonzepts allenfalls vorgeschriebenen Impf- oder Testnachweises;
+d)
+eine Verhinderung an der Teilnahme aus logistischen oder organisatorischen Gründen, die auf das interessierende Ereignis zurückzuführen sind.
+3
+Über die Möglichkeit zur Fernteilnahme beschliesst die Ratsleitung spätestens 5 Tage vor Beginn der jeweiligen Session. Ein solcher Beschluss umfasst alle Sitzungen der betreffenden Session.
+4
+Ratsmitglieder, die via Fernteilnahme an der Sitzung teilnehmen wollen,
+haben bis spätestens um 12.00 Uhr am Vortag der Sitzung ein begründetes
+Gesuch bei den Parlamentsdiensten einzureichen. Über das Gesuch und das
+Vorliegen der Voraussetzungen nach Absatz 2 entscheidet das Kantonsratspräsidium. Über erteilte Bewilligungen wird bei Sitzungsbeginn informiert.
+5
+Der Ratssekretär oder die Ratssekretärin sowie ein Stimmenzähler oder
+eine Stimmenzählerin prüfen und protokollieren vor Sitzungsbeginn und
+vor jeder Abstimmung mittels Video-Authentifizierung die Identität der via
+Fernteilnahme abstimmenden Ratsmitglieder.
+6
+Debatten und Abstimmungen werden nicht wiederholt, wenn aus technischen Gründen Wortmeldungen, Stimmabgaben oder eine Video-Authentifizierung via Fernteilnahme nicht möglich sind.
+§ 5ter*
+
+Sitzungen von kantonsrätlichen Kommissionen per Videokonferenz und Zirkularbeschlüsse
+1
+Sitzungen der Kommissionen des Kantonsrats erfolgen grundsätzlich mit
+physischer Präsenz der Ratsmitglieder, d.h. mit Anwesenheit am Sitzungsort.
+2
+Ausnahmsweise können Sitzungen per Videokonferenz durchgeführt
+oder die Beschlüsse auf dem Zirkularweg gefasst werden, sofern
+a)
+die Ratsleitung aufgrund einer Pandemie laut Bundesrecht oder einer vergleichbaren Krisensituation Beschlüsse per Videokonferenz
+oder auf dem Zirkularweg für einen bestimmten Zeitraum erlaubt;
+
+1)
 
 2
 
+SR 520.1.
+
+121.1
+b)
+
+2/3 der Kommissionsmitglieder die Durchführung per Videokonferenz oder Zirkularbeschluss verlangen und nur höchstens drei Geschäfte zu behandeln sind, die sich zudem für eine solche Beschlussfassung eignen;
+c)
+die Beschlussfassung dringlich ist.
+3
+Die Ratsleitung kann die Anforderungen an die zu nutzenden Informatikplattformen definieren.
+§ 6
+Regierungsrat und Staatsschreiber
+1
+Die Mitglieder des Regierungsrates und der Staatsschreiber nehmen an
+den Sitzungen des Kantonsrates teil.
+2
+Die Mitglieder des Regierungsrates haben beratende Stimme und können
+zu einer in Beratung stehenden Sache Anträge stellen. Der Staatsschreiber
+hat für Geschäfte, welche die Staatskanzlei betreffen, die gleichen Befugnisse.
 § 6bis* Obergerichtspräsident
+1
 Der Obergerichtspräsident vertritt im Kantonsrat den Voranschlag, die
 Rechnung und den Rechenschaftsbericht der Gerichte.
 2
 Er hat beratende Stimme und kann Anträge stellen.
-1
-
 § 7
 Öffentlichkeit
+1
 Die Beratungen und Beschlussfassungen des Kantonsrates sind öffentlich,
 soweit der Kantonsrat zur Wahrung schützenswerter privater oder wichtiger öffentlicher Interessen nichts anderes beschliesst. Der Präsident kann
 zur Wahrung schützenswerter privater oder wichtiger öffentlicher Interessen die Ratsmitglieder anweisen, bei der Beratung und Beschlussfassung
 die Personalien, insbesondere Namen betroffener Personen, nicht zu erwähnen.*
 2
 Im Kantonsratssaal sind Bild- und Tonaufnahmen der Kantonsratsverhandlungen mit Bewilligung des Präsidenten zulässig.*
-1
-
 § 7bis* Publikation
 1
 Die öffentlichen Beratungen und Beschlussfassungen werden in Echtzeit
@@ -104,13 +161,15 @@ Die zur Beratung gelangenden Vorlagen und zugehörigen Akten werden
 im Internet publiziert und den Medienvertretern zugestellt, soweit keine
 schützenswerten privaten oder wichtigen öffentlichen Interessen entgegenstehen. Im Streitfall entscheidet die Ratsleitung.
 
+3
+
+121.1
 3. Organisation
 § 8
 1. Präsidium
 1
 Der Kantonsrat wählt einen Präsidenten und zwei Vizepräsidenten auf
-die Dauer eines Kalenderjahres. Der Präsident und die Vizepräsidenten
-bilden zusammen das Kantonsratspräsidium.*
+die Dauer eines Kalenderjahres. Der Präsident und die Vizepräsidenten bilden zusammen das Kantonsratspräsidium.*
 2
 Der Präsident leitet die Verhandlungen, wacht über die Einhaltung der
 Geschäftsordnung und sorgt für Ruhe und Ordnung im Ratssaal.
@@ -118,17 +177,12 @@ Geschäftsordnung und sorgt für Ruhe und Ordnung im Ratssaal.
 Er bestimmt die Sessionsgeschäfte und ihre Reihenfolge.
 4
 Er sorgt dafür, dass Geschäfte, die dem Regierungsrat oder einer Kommission überwiesen worden sind, beförderlich behandelt werden.
-2
-
-121.1
-
+5
 Das Kantonsratspräsidium ist für die personelle Führung des Ratssekretärs
 gemäss § 11 und strategische Führung der Parlamentsdienste verantwortlich.*
 6
 Der Präsident konsultiert seine beiden Vizepräsidenten bei allen wichtigen Präsidialentscheiden. Der 1. Vizepräsident übernimmt den Vorsitz der
 Sitzungen der Ratsleitung.*
-5
-
 § 9
 
 2. Ratsleitung1)
@@ -138,11 +192,11 @@ Die Ratsleitung besteht aus dem Präsidenten, zwei Vizepräsidenten und
 den Fraktionspräsidenten.
 § 10
 Aufgaben
+1
 Die Ratsleitung
 a)
 vertritt den Kantonsrat nach aussen;
-b)*
-legt die proportionale Verteilung der Sitze in den Kommissionen
+b)* legt die proportionale Verteilung der Sitze in den Kommissionen
 und die Zuteilung der Kommissionspräsidien an die Fraktionen fest.
 Mitglieder, die keiner Fraktion angehören, haben keinen Anspruch
 auf Kommissionssitze;
@@ -156,16 +210,20 @@ f)
 genehmigt die Verhandlungsprotokolle des Rates;
 g)
 erledigt weitere ihm vom Rat übertragene Aufgaben;
-h)*
-entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom
+h)* entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom
 27. September 1992.
 i)*
 ist ermächtigt, Verträge im Sinne von § 45quater Absatz 2 abzuschliessen.
 2
-Die Ratsleitung ist ermächtigt, Vernehmlassungen zu Beschwerden in
-öffentlich-rechtlichen Angelegenheiten bzw. zu subsidiären Verfassungsbeschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hierfür Auftrag und Vollmacht zu erteilen.*
-1
+Die Ratsleitung ist ermächtigt, Vernehmlassungen zu Beschwerden in öffentlich-rechtlichen Angelegenheiten bzw. zu subsidiären Verfassungsbeschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hierfür Auftrag und Vollmacht zu
+erteilen.*
+1)
 
+4
+
+Bezeichnung im ganzen Erlass gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
+
+121.1
 § 11
 
 3. Ratsdienste
@@ -178,24 +236,14 @@ Der Ratssekretär erhält seine Aufträge vom Kantonsratspräsidium.*
 Das Kantonsratspräsidium regelt im Pflichtenheft eine parlamentsdienstinterne Stellvertretung des Ratssekretärs.*
 § 12
 Aufgaben
-Der Ratssekretär leitet die Parlamentsdienste.*
-
 1
-
-1)
-
-Bezeichnung im ganzen Erlass gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
-
-3
-
-121.1
+Der Ratssekretär leitet die Parlamentsdienste.*
+2
 Die Parlamentsdienste unterstützen und beraten den Ratspräsidenten,
 die Ratsleitung, die Kommissionen, die einzelnen Ratsmitglieder und die
 Fraktionen in ihrer parlamentarischen Arbeit.*
 3
 Das Kantonsratspräsidium legt Einzelheiten im Pflichtenheft des Ratssekretärs sowie im Leistungsauftrag der Parlamentsdienste fest.*
-2
-
 § 13
 b) Übrige Dienste
 1
@@ -206,16 +254,9 @@ b)
 Weibeldienst in den Ratssitzungen;
 c)
 Protokolldienst;
-d)*
-Rechtsberatungs- und Dokumentationsdienst;
+d)* Rechtsberatungs- und Dokumentationsdienst;
 e)*
-Fachdienst
-wirkungsorientierte
-Verwaltungsführung
-Fachdienst).
-
-(WoV-
-
+Fachdienst wirkungsorientierte Verwaltungsführung (WoV-Fachdienst).
 § 14
 4. Fraktionen
 1
@@ -230,14 +271,13 @@ sich nach ihrer Grösse.
 Die Fraktionen werden für ihre Tätigkeit finanziell unterstützt.
 § 15
 5. Parlamentarische Gruppen
+1
 Ratsmitglieder können sich nach Sach- oder Interessengesichtspunkten zu
 parlamentarischen Gruppen zusammenschliessen. Die Mitgliederlisten sind
 öffentlich.
 2
 Die parlamentarischen Gruppen erhalten soweit möglich administrative
 Arbeitserleichterungen, wenn die Mitgliedschaft jederzeit allen Parlamentariern offensteht.
-1
-
 § 16
 
 6. Kommissionen
@@ -248,18 +288,18 @@ treffen die notwendigen Abklärungen, erstatten dem Kantonsrat Bericht
 und stellen Antrag.
 2
 Der zuständige Departementsvorsteher nimmt in der Regel an den Kommissionssitzungen teil. Er hat das Antragsrecht.
-3
-Soweit die Kommission nichts anderes beschliesst, kann sich der Departementsvorsteher von seinen Sachbearbeitern begleiten lassen und aussenstehende Sachverständige beiziehen. Diese haben beratende Stimme.
-§ 17
-Sitzungsgeheimnis
-Die Kommissionssitzungen sind in der Regel nicht öffentlich.
 
-1
-
-4
+5
 
 121.1
+Soweit die Kommission nichts anderes beschliesst, kann sich der Departementsvorsteher von seinen Sachbearbeitern begleiten lassen und aus-senstehende Sachverständige beiziehen. Diese haben beratende Stimme.
+3
 
+§ 17
+Sitzungsgeheimnis
+1
+Die Kommissionssitzungen sind in der Regel nicht öffentlich.
+2
 Soweit eine Kommission zur Wahrung schützenswerter privater oder
 wichtiger öffentlicher Interessen nichts anderes beschliesst, kann jedes
 Ratsmitglied als Zuhörer an den Kommissionssitzungen mit Ausnahme der
@@ -268,12 +308,9 @@ Aufsichtskommissionen nach § 20 und der parlamentarischen Untersuchungskommissi
 3
 Die Kommissionsmitglieder und Zuhörer dürfen sich unter Wahrung des
 Amtsgeheimnisses in den Fraktionen und im Kantonsrat über die Kommissionsverhandlungen äussern.
-2
-
 § 18* Information der Bevölkerung
-Die Kommissionen informieren die Bevölkerung über die Beratungsergebnisse, die von allgemeinem Interesse sind.
 1
-
+Die Kommissionen informieren die Bevölkerung über die Beratungsergebnisse, die von allgemeinem Interesse sind.
 § 19
 b) ständige Kommissionen
 1
@@ -295,10 +332,9 @@ Die Mitgliederzahl und die Aufgaben der Aufsichtskommissionen richten
 sich nach §§ 46 ff. dieses Gesetzes und den zugehörigen Ausführungsvorschriften.
 § 21
 d) Spezialkommissionen
-Die Ratsleitung kann nach Bedarf Spezialkommissionen einsetzen. Sie
-bestimmt ihre Mitgliederzahl und ihre Aufgaben. Wahlbehörde ist der
-Kantonsrat.
 1
+Die Ratsleitung kann nach Bedarf Spezialkommissionen einsetzen. Sie bestimmt ihre Mitgliederzahl und ihre Aufgaben. Wahlbehörde ist der
+Kantonsrat.
 
 4. Rechte und Pflichten der Ratsmitglieder
 § 22
@@ -313,25 +349,23 @@ c)
 parlamentarische Vorstösse einzureichen;
 d)
 Wahlvorschläge einzureichen;
-e)
-zur Abwehr eines Angriffes gegen sich selbst oder seine Fraktion
-eine kurze persönliche Erklärung abzugeben.
-§ 23
-2. Stimmfreiheit
-Die Ratsmitglieder können nicht zur Stimmabgabe verhalten werden. Sie
-stimmen ohne Instruktionen.
-1
-
-5
+6
 
 121.1
+e)
+
+zur Abwehr eines Angriffes gegen sich selbst oder seine Fraktion eine kurze persönliche Erklärung abzugeben.
+
+§ 23
+2. Stimmfreiheit
+1
+Die Ratsmitglieder können nicht zur Stimmabgabe verhalten werden. Sie
+stimmen ohne Instruktionen.
 § 24
 3. Teilnahmepflicht
+1
 Die Ratsmitglieder sind verpflichtet, an den Sitzungen des Kantonsrates
 und seiner Kommissionen, denen sie angehören, teilzunehmen.
-
-1
-
 § 25
 
 4. Offenlegung der Interessenbindungen
@@ -349,18 +383,19 @@ d)
 die Mitwirkung in ständigen Kommissionen und andern Organen
 des Kantons und des Bundes;
 e)*
-die Tätigkeit als Gemeindepräsident, Gemeindeverwalter oder Gemeindeschreiber.
+die Tätigkeit als Gemeindepräsident, Gemeindeverwalter oder
+Gemeindeschreiber.
 2
 Änderungen sind zu Beginn jedes Kalenderjahres anzugeben.
 § 26
 Sammlung der Angaben
+1
 Die Parlamentsdienste1) sammeln die Angaben der Ratsmitglieder.
 2
 Die Parlamentsdienste sorgen dafür, dass die Angaben öffentlich zugänglich sind; diese sowie Angaben zur Parteizugehörigkeit und zur Erreichbarkeit der Mitglieder des Kantonsrats können auch in elektronischer Form
 publiziert werden.*
-1
-
 § 26bis* Folgen der Unvereinbarkeit
+1
 Tritt Unvereinbarkeit des Kantonsratsmandats ein und will die betroffene
 Person am Kantonsratsmandat festhalten, hat sie eine Kopie der Kündigung der anderen Tätigkeit auf den nächstmöglichen ordentlichen Termin
 einzureichen, die bis spätestens einen Tag vor ihrer Vereidigung eingetroffen sein muss.
@@ -368,37 +403,34 @@ einzureichen, die bis spätestens einen Tag vor ihrer Vereidigung eingetroffen s
 Bestreitet die betroffene Person die Unvereinbarkeit und stellt die zuständige Behörde das Vorliegen einer solchen fest, hat die betroffene Person innert vier Tagen eine Kündigung der anderen Tätigkeit auf den
 nächstmöglichen ordentlichen Termin einzureichen, wenn sie am Kantonsratsmandat festhalten will. Das Kantonsratsmandat darf bis zum Entscheid
 der zuständigen Behörde über den Bestand der Unvereinbarkeit nicht ausgeübt werden.
-3
-Liegt das Kündigungsschreiben nicht fristgerecht vor, wird Verzicht auf
-das Kantonsratsmandat angenommen und das Verfahren zur Bestimmung
-eines Nachfolgers oder einer Nachfolgerin eingeleitet.
-1
-
-§ 27* 5. Ausstandspflicht
-Ratsmitglieder treten in den Ausstand, wenn sie vom Geschäft individuell
-in eigener Sache betroffen sind.
-1
 
 1)
 
-6
-
 Bezeichnung im ganzen Erlass vom 3. September 2003 WoV-Kommission.
 
-121.1
+7
 
+121.1
+Liegt das Kündigungsschreiben nicht fristgerecht vor, wird Verzicht auf
+das Kantonsratsmandat angenommen und das Verfahren zur Bestimmung
+eines Nachfolgers oder einer Nachfolgerin eingeleitet.
+3
+
+§ 27* 5. Ausstandspflicht
+1
+Ratsmitglieder treten in den Ausstand, wenn sie vom Geschäft individuell
+in eigener Sache betroffen sind.
+2
 In Beschwerdeverfahren treten Ratsmitglieder überdies in den Ausstand,
 wenn sie als Mitglied eines Organes oder Beauftragter einer Partei mit der
 Angelegenheit bereits befasst waren.
 3
-Muss ein Ratsmitglied in den Ausstand treten, kann es weder in der vorberatenden Kommission noch im Ratsplenum mitberaten oder mitentscheiden. Es muss den Saal vor der Behandlung des betreffenden Geschäfts
-verlassen.
+Muss ein Ratsmitglied in den Ausstand treten, kann es weder in der vorberatenden Kommission noch im Ratsplenum mitberaten oder mitentscheiden. Es muss den Saal vor der Behandlung des betreffenden Geschäfts verlassen.
 4
 Im Streitfall entscheidet der Kantonsrat bzw. die vorberatende Kommission unter Ausschluss der Betroffenen.
-2
-
 § 28
 6. Entschädigungen
+1
 Die Ratsmitglieder erhalten eine jährliche Grundentschädigung. Für die
 Teilnahme an den Sitzungen des Kantonsrates und seiner Organe erhalten
 die Ratsmitglieder überdies ein Taggeld sowie Spesenvergütungen. Der
@@ -412,7 +444,6 @@ Aufwendungen erwachsen, erhalten eine angemessene Entschädigung.
 Die Ratsleitung entscheidet endgültig über entsprechende Anträge.*
 4
 Das Geschäftsreglement regelt die Einzelheiten.
-1
 
 5. Informationsrechte
 § 29
@@ -422,29 +453,29 @@ Akteneinsicht
 1
 Jedes Ratsmitglied kann Einsicht nehmen in:
 a)
-Akten, auf welche die Beratungsunterlagen des Regierungsrates
-Bezug nehmen;
+Akten, auf welche die Beratungsunterlagen des Regierungsrates Bezug nehmen;
 b)
 Akten, die bei der Vorbereitung von Rechtsetzungs- oder Finanzvorlagen in der kantonalen Verwaltung erstellt worden sind;
 c)
 Gutachten, statistische Erhebungen und verwaltungsinterne Untersuchungen über generelle Fragen des Vollzugs in einem bestimmten
 Aufgabenbereich;
-d)*
-generelle Weisungen über den Vollzug bestimmter Erlasse;
+d)* generelle Weisungen über den Vollzug bestimmter Erlasse;
 e)*
 öffentliche Regierungsratsbeschlüsse; bei nicht öffentlichen Regierungsratsbeschlüssen entscheidet die Staatskanzlei, ob der Entscheid
 durch Abdecken, Anonymisierung oder Weglassen gewisser Stellen
 öffentlich gemacht werden kann.
-2
+
+8
+
+121.1
 Vom Einsichtsrecht ausgeschlossen sind Akten, aus denen die Stellungnahme der einzelnen Departementsvorsteher zu einem bestimmten Geschäft unmittelbar hervorgehen.
 3
 Bestehen über den Umfang des Akteneinsichtsrechts Meinungsverschiedenheiten, entscheidet die Ratsleitung nach Anhören des Regierungsrates.
+2
 
-7
-
-121.1
 § 30
 Auskünfte
+1
 Jedes Ratsmitglied kann:
 a)
 bei der Staatskanzlei und den Departementen Rechtsauskünfte einholen;
@@ -452,9 +483,8 @@ b)
 bei den zuständigen Amtsvorstehern Sachauskünfte über die Verwaltungstätigkeit einholen.
 2
 Über Sachverhalte, die dem Amtsgeheimnis unterstehen, werden keine
-Auskünfte erteilt. Bestehen Meinungsverschiedenheiten, ob eine gewünschte Auskunft dem Amtsgeheimnis untersteht, entscheidet der zuständige Departementsvorsteher.
-1
-
+Auskünfte erteilt. Bestehen Meinungsverschiedenheiten, ob eine
+gewünschte Auskunft dem Amtsgeheimnis untersteht, entscheidet der zuständige Departementsvorsteher.
 § 31
 
 2. Kommissionen
@@ -470,8 +500,7 @@ im Einverständnis mit dem zuständigen Departementsvorsteher
 Sachbearbeiter der Verwaltung zum Geschäft befragen;
 c)
 Besichtigungen vornehmen;
-d)*
-im Einvernehmen mit der Ratsleitung aussenstehende Sachverständige beiziehen;
+d)* im Einvernehmen mit der Ratsleitung aussenstehende Sachverständige beiziehen;
 e)*
 in alle Regierungsratsbeschlüsse Einsicht nehmen, die ihren Sachbereich betreffen.
 2
@@ -481,8 +510,7 @@ zur Erfüllung ihres Auftrages benötigen.
 Die Präsidenten der Aufsichtskommissionen und der parlamentarischen
 Untersuchungskommissionen können alle Regierungsratsbeschlüsse zu
 Themen, die sie in der Kommission zur Sprache bringen wollen, verlangen.
-Sie müssen die gewünschten Regierungsratsbeschlüsse zumindest dem
-Gegenstand nach bezeichnen. Allgemein formulierte Sammelanfragen sind
+Sie müssen die gewünschten Regierungsratsbeschlüsse zumindest dem Gegenstand nach bezeichnen. Allgemein formulierte Sammelanfragen sind
 nicht zulässig.*
 3
 Der Departementsvorsteher kann an der Befragung von Beamten seines
@@ -496,23 +524,19 @@ ergänzende Auskünfte erteilen.
 
 …
 
+9
+
+121.1
 § 34* c) Amtsgeheimnis*
 1
 Kommissionsmitglieder, andere Teilnehmer an Kommissionssitzungen
-oder von der Kommission beauftragte Sachverständige sind an das Amtsgeheimnis gebunden, soweit sie Kenntnis von Äusserungen oder Akten
-erhalten, die dem Amtsgeheimnis unterstehen.*
+oder von der Kommission beauftragte Sachverständige sind an das Amtsgeheimnis gebunden, soweit sie Kenntnis von Äusserungen oder Akten erhalten, die dem Amtsgeheimnis unterstehen.*
 2
 Für die Erteilung von Auskünften an parlamentarische Kommissionen im
 Rahmen dieses Gesetzes müssen Behördemitglieder und Staatsbedienstete
 nicht vom Amtsgeheimnis entbunden werden.*
-
-8
-
-121.1
-
-Behördemitglieder und Staatsbedienstete teilen den Kommissionsmitgliedern mit, welche Informationen dem Amtsgeheimnis unterstehen.*
-
 3
+Behördemitglieder und Staatsbedienstete teilen den Kommissionsmitgliedern mit, welche Informationen dem Amtsgeheimnis unterstehen.*
 
 6. Verhandlungsgegenstände
 § 35*
@@ -523,10 +547,8 @@ Auftrag
 Mit einem Auftrag wird der Regierungsrat aufgefordert, einen Gegenstand zu prüfen, selber eine Massnahme zu treffen oder den Kantonsrat in
 der Ausübung seiner Befugnisse zu unterstützen. In ratseigenen Angelegenheiten richtet sich der Auftrag an die Ratsleitung.
 2
-Im Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist
-gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu
-erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März
-überwiesen worden sind.
+Im Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft
+zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März überwiesen worden sind.
 3
 Bei Massnahmen, die in seinem eigenen Zuständigkeitsbereich liegen,
 kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.
@@ -536,13 +558,13 @@ kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.
 
 § 37
 Interpellation
+1
 Die Interpellation ist die Aufforderung an den Regierungsrat, über einen
 kantonale Interessen betreffenden Gegenstand Auskunft zu erteilen.
 2
 Interpellationen sind vom Regierungsrat bis zur nächsten Session schriftlich zu beantworten und werden in der Regel in dieser Session traktandiert.*
-1
-
 § 37bis* Dringliche Vorstösse
+1
 Auf Antrag des Urhebers kann der Kantonsrat mit Zustimmung von zwei
 Dritteln der anwesenden Mitglieder einen Vorstoss dringlich erklären.
 2
@@ -550,25 +572,24 @@ Dringlich erklärte Aufträge werden in der nächsten auf die Einreichung
 und Begründung folgenden Session behandelt.
 3
 Dringlich erklärte Interpellationen werden in der gleichen Session behandelt, in der sie eingereicht werden.
-1
-
 § 38
 Kleine Anfrage
+1
 Die Kleine Anfrage ist eine schriftlich eingereichte und vom Regierungsrat schriftlich oder mündlich zu beantwortende Interpellation. Eine mündliche Begründung ist ausgeschlossen. Eine Diskussion findet nicht statt.
-2
-Kleine Anfragen werden in der Regel bis zur nächsten Session beantwortet.
-1
-
-§ 38bis* Politischer Indikator
-Auf Antrag einer zuständigen Kommission legt der Kantonsrat für ausgewählte Produktegruppen Ziele fest, zu denen der Regierungsrat politisch bedeutsame Leistungs- oder Wirkungsindikatoren zu bestimmen hat.
-2
-Die zuständige Kommission genehmigt die vom Regierungsrat vorgeschlagene Umschreibung politischer Indikatoren.
-1
-
-9
+10
 
 121.1
+Kleine Anfragen werden in der Regel bis zur nächsten Session beantwortet.
+2
+
+§ 38bis* Politischer Indikator
+1
+Auf Antrag einer zuständigen Kommission legt der Kantonsrat für ausgewählte Produktegruppen Ziele fest, zu denen der Regierungsrat politisch
+bedeutsame Leistungs- oder Wirkungsindikatoren zu bestimmen hat.
+2
+Die zuständige Kommission genehmigt die vom Regierungsrat vorgeschlagene Umschreibung politischer Indikatoren.
 § 38ter* Parlamentarische Initiative
+1
 Mit einer parlamentarischen Initiative kann dem Kantonsrat beantragt
 werden,
 a)
@@ -578,42 +599,40 @@ eine Bestimmung zu erlassen, die den Inhalt eines nicht erfüllten
 Auftrages oder Planungsbeschlusses regelt. Die Initiative kann frühestens ein Jahr nach Ablauf der Erfüllungsfrist eingereicht werden.
 2
 Die Initiative ist als ausgearbeiteter Entwurf einzureichen.
-1
-
 § 38quater* Detaillierung des Globalbudgets
+1
 Wird ein Auftrag, der mit dem Voranschlag eines bestimmten Jahres zu
-erfüllen ist, auch mit der Botschaft für das darauffolgende Jahr nicht erfüllt, so kann der Kantonsrat für einzelne Produkte eine Saldovorgabe
-beschliessen und Leistungsaufträge erteilen.
+erfüllen ist, auch mit der Botschaft für das darauffolgende Jahr nicht erfüllt, so kann der Kantonsrat für einzelne Produkte eine Saldovorgabe beschliessen und Leistungsaufträge erteilen.
 2
 Die erhöhte Detaillierung gilt nur für die Geltungsdauer des betreffenden Voranschlages.
-1
-
 § 39*
 
 …
 
 § 40
 2. Sachvorlagen, Gesetzesentwürfe*
-Der Kantonsrat kann beschliessen, einen Gesetzesentwurf zweimal zu
-beraten.
+1
+Der Kantonsrat kann beschliessen, einen Gesetzesentwurf zweimal zu beraten.
 2
 Er sorgt, soweit möglich, für eine geringe Regelungsdichte der Erlasse
 und eine geringe administrative Belastung von Privatpersonen und Organisationen.*
-1
-
 § 40bis* Beschlüsse über nicht gebundene Ausgaben
 1
-Beschlüssen über nicht gebundene Ausgaben (Verpflichtungs- und Voranschlagskredite) muss die Mehrheit der Mitglieder des Kantonsrates zustimmen. Wird beim Ausgabenbeschluss das nötige Quorum nicht erreicht,
-gilt das Geschäft ohne formelle Schlussabstimmung als abgelehnt.
+Beschlüssen über nicht gebundene Ausgaben (Verpflichtungs- und Voranschlagskredite) muss die Mehrheit der Mitglieder des Kantonsrates zustimmen. Wird beim Ausgabenbeschluss das nötige Quorum nicht erreicht, gilt
+das Geschäft ohne formelle Schlussabstimmung als abgelehnt.
 § 41
 Volksinitiativen
+1
 Ist eine Volksinitiative in Form der ausgearbeiteten Vorlage zustandegekommen, unterbreitet der Regierungsrat dem Kantonsrat Botschaft und
 Entwurf
 a)
 innert 6 Monaten nach der Einreichung, wenn er keinen Gegenvorschlag gegenüberstellen will;
 b)
 innert 12 Monaten, wenn er einen Gegenvorschlag ausarbeitet.
-2
+
+11
+
+121.1
 Ist eine Volksinitiative in der Form der Anregung zustandegekommen,
 unterbreitet der Regierungsrat dem Kantonsrat innert 6 Monaten seit der
 Einreichung Botschaft und Entwurf auf Zustimmung oder Ablehnung.
@@ -623,11 +642,7 @@ entsprechenden Entwurf. Er kann einen Gegenvorschlag mitunterbreiten.
 3
 Der Kantonsrat kann jederzeit verlangen, dass der Regierungsrat einen
 Gegenvorschlag ausarbeitet.
-1
-
-10
-
-121.1
+2
 
 § 42
 Anforderungen an Botschaften des Regierungsrates
@@ -672,29 +687,27 @@ oder der Mehrheit einer Kommission geändert werden, wenn die Zielsetzung gewahr
 sinngemäss anwendbar.
 § 44
 4. Verordnungsveto
+1
 Hat der Regierungsrat eine Verordnung oder Verordnungsänderung beschlossen, stellt er den Text den Ratsmitgliedern zu.
-2
+
+12
+
+121.1
 Innert 60 Tagen seit Beschlussdatum kann jedes Ratsmitglied gegen die
-Verordnung oder Verordnungsänderung schriftlich Einspruch erheben.
-Findet in dieser Zeit keine Session statt, verlängert sich die Einspruchsfrist
-bis zum letzten Tag der nächsten Session. Der Einspruch ist kurz zu begründen.*
+Verordnung oder Verordnungsänderung schriftlich Einspruch erheben. Findet in dieser Zeit keine Session statt, verlängert sich die Einspruchsfrist bis
+zum letzten Tag der nächsten Session. Der Einspruch ist kurz zu begründen.*
 3
 Erheben mindestens 17 Ratsmitglieder Einspruch, entscheidet der Rat
 über die Bestätigung des Einspruchs in der Regel in der nächsten Session.*
 4
 Die Absätze 1-3 gelten sinngemäss auch für Verordnungen und Geschäftsreglemente der Gerichte.
-1
+2
 
 § 45
 5. Beschwerden
+1
 Beschwerden, die an den Kantonsrat gerichtet sind, weist die Ratsleitung
 zur Vorbehandlung und Antragstellung einer Kommission zu.
-
-1
-
-11
-
-121.1
 2
 Das Geschäftsreglement regelt das Verfahren. Der Kantonsrat prüft den
 angefochtenen Entscheid frei.
@@ -705,8 +718,8 @@ Heisst der Kantonsrat die Beschwerde gut, weist er die Sache zur Neubeurteilung 
 5
 Weist der Kantonsrat die Beschwerde ab, begründet die Kommission den
 Entscheid aufgrund der Verhandlungen und eröffnet ihn den Parteien.
-
 § 45bis* 6. Weitere Verhandlungsgegenstände
+1
 Für die Befugnisse des Kantonsrates bezogen auf:
 a)
 Legislaturplan;
@@ -722,8 +735,6 @@ f)
 Geschäftsbericht
 gelten die Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung.
 
-1
-
 6bis Planung und Steuerung*
 § 45ter* Rollende Vorlagenplanung
 1
@@ -733,6 +744,9 @@ April und 1. Oktober über alle laufenden und geplanten Rechtsetzungsprojekte.
 Die Information umfasst die Termine der wichtigsten Verfahrensschritte
 sowie Erläuterungen zu allfälligen Verzögerungen.
 
+13
+
+121.1
 6ter Grenzüberschreitende Zusammenarbeit und
 Staatsverträge*
 § 45quater* Grenzüberschreitende Zusammenarbeit
@@ -743,17 +757,13 @@ zu Grundsatzfragen und bei politisch wichtigen Entscheiden mit.
 Er kann mit anderen Parlamenten Verträge abschliessen, die der gemeinsamen Interessenvertretung oder koordinierten Stellungnahme bei der
 Schaffung von interkantonalem Recht dienen.
 § 45quinquies* Rolle der Kommissionen
+1
 Die Kommissionen verfolgen in ihren Sachbereichen die Entwicklung der
 interkantonalen und internationalen Zusammenarbeit des Kantons.
 2
 Sie wirken bei der Willensbildung mit, indem sie Stellungnahmen zuhanden des Regierungsrates beschliessen.
-1
-
-12
-
-121.1
-
-§ 45sexies* Information der Kommissionen über Staatsverträge
+§ 45sexies*
+Information der Kommissionen über Staatsverträge
 1
 Der Regierungsrat informiert die zuständige Kommission laufend über
 Vorhaben der interkantonalen und internationalen Zusammenarbeit.
@@ -761,6 +771,7 @@ Vorhaben der interkantonalen und internationalen Zusammenarbeit.
 Die Kommission erhält vom Regierungsrat auf Anfrage weitere Auskünfte
 und kann Einsicht nehmen in die Protokolle und Vertragsentwürfe.
 § 45septies* Konsultation des Kantonsrates
+1
 Ab Aufnahme von Verhandlungen über den Abschluss von interkantonalen Verträgen oder die Mitwirkung in interkantonalen Gremien konsultiert
 der Regierungsrat die zuständige Kommission des Kantonsrates, wenn
 a)
@@ -772,9 +783,8 @@ gesetzesvertretenden Verordnung hat.
 Die Kommission kann eine Konsultation verlangen, wenn sie die Voraussetzungen von Absatz 1 als erfüllt betrachtet.
 3
 Nach der Konsultation informiert der Regierungsrat die Kommission laufend über den Verlauf der Verhandlungen und hört sie vor wichtigen Verhandlungsschritten an.
-1
-
-§ 45octies* Amtsgeheimnis
+§ 45octies*
+Amtsgeheimnis
 1
 Konsultation und Information gemäss den Bestimmungen dieses Kapitels
 unterstehen dem Amtsgeheimnis; § 34 ist anwendbar.
@@ -785,7 +795,9 @@ unterstehen dem Amtsgeheimnis; § 34 ist anwendbar.
 1
 Die Geschäftsprüfungskommission überwacht die Geschäftsführung der
 gesamten Verwaltung, einschliesslich der andern Träger öffentlicher Aufgaben nach Artikel 85 der Kantonsverfassung. Sie prüft deren Geschäftsberichte, erstattet dem Kantonsrat darüber Bericht und stellt Antrag.
-1bis
+14
+
+121.1
 Die Pensionskasse Kanton Solothurn unterliegt nicht der Aufsicht der
 Geschäftsprüfungskommission.*
 2
@@ -793,6 +805,8 @@ Die Geschäftsprüfungskommission führt in den Dienststellen, die ihrer
 Oberaufsicht unterstehen, regelmässig Inspektionen durch (§ 50). sie kann
 dazu Ausschüsse bilden. Sie kann dem Kantonsrat über ihre Feststellungen
 jederzeit Bericht erstatten und Antrag stellen.
+1bis
+
 § 47
 2. Finanzaufsicht, Finanzkommission
 1
@@ -800,12 +814,7 @@ Die Finanzkommission überwacht den gesamten Finanzhaushalt, einschliesslich der
 und Stiftungen des kantonalen Rechts. Sie berät insbesondere den Voranschlag, die Nachtragskredite, die Staatsrechnung und die Finanzplanung.
 Über ihre Feststellungen kann sie dem Kantonsrat jederzeit Bericht erstatten und Antrag stellen.
 1bis
-Die Pensionskasse Kanton Solothurn unterliegt nicht der Aufsicht der
-Finanzkommission.*
-
-13
-
-121.1
+Die Pensionskasse Kanton Solothurn unterliegt nicht der Aufsicht der Finanzkommission.*
 2
 Beschliesst die Ratsleitung nichts anderes, überprüft und begutachtet die
 Finanzkommission alle Vorlagen und Geschäfte auf ihre finanzielle Tragweite, ihre Wirtschaftlichkeit und Einordnung in die Finanzplanung und in
@@ -813,13 +822,11 @@ den gesamten Finanzhaushalt. Sie stellt dem Kantonsrat Antrag.
 3
 Der Kantonsrat kann der Finanzkommission durch Verordnung weitere
 Aufgaben übertragen.
-
 § 47bis* Aussenstehende Revisionsorgane
+1
 Die Finanzkommission kann aussenstehende Revisionsorgane beiziehen.
 2
 Die Berichte der Revisionsorgane sind dem Regierungsrat und der Finanzkontrolle zuzustellen.
-1
-
 § 48* Finanzkontrolle
 1
 Die Stellung und Aufgaben der Finanzkontrolle richten sich nach der Gesetzgebung über die wirkungsorientierte Verwaltungsführung.
@@ -832,6 +839,7 @@ Behörden des Kantons. Sie prüft insbesondere deren Geschäftsberichte.
 Sie kann dem Kantonsrat über ihre Feststellungen jederzeit Bericht erstatten und Antrag stellen.
 § 50
 4. Gemeinsame Bestimmungen, Inspektionen
+1
 Die Aufsichtskommissionen können zur Erfüllung ihrer Aufgaben Inspektionen durchführen. Eine Inspektion ist dem zuständigen Departementsvorsteher in der Regel anzukündigen.
 2
 Stellt eine Aufsichtskommission Mängel in der Geschäftsführung fest oder
@@ -840,48 +848,44 @@ dem Departementsvorsteher Gelegenheit zur Stellungnahme.
 3
 Durch Nachkontrollen prüft sie, ob die festgestellten Mängel behoben
 und ihre Empfehlungen verwirklicht worden sind.
-4
+
+15
+
+121.1
 Die Aufsichtskommission kann Teile einer Inspektion an Sachverständige
 übertragen. Soweit zur Erfüllung des Auftrags erforderlich, kann die Aufsichtskommission den Sachverständigen jene Informationsrechte gewähren, die der Kommission selber zustehen. Die Berichte der Sachverständigen sind dem Regierungsrat und, soweit deren Aufgabenkreis betroffen
 ist, der Finanzkontrolle zuzustellen.*
-1
+4
 
 § 51
 Gegenseitige Orientierung
+1
 Die Aufsichtskommissionen unterrichten einander über Feststellungen,
 die ihre Tätigkeitsbereiche berühren.
-1
-
 § 52
 5. Parlamentarische Untersuchungskommissionen, Grundsatz
 1
-Bedürfen Vorkommnisse von grosser Tragweite in kantonalen Vollzugsorganen der besonderen Klärung durch den Kantonsrat, kann er zur Ermittlung der Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen eine Untersuchungskommission einsetzen. Der Regierungsrat
-ist vorher anzuhören.
+Bedürfen Vorkommnisse von grosser Tragweite in kantonalen Vollzugsorganen der besonderen Klärung durch den Kantonsrat, kann er zur Ermittlung der Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen eine Untersuchungskommission einsetzen. Der Regierungsrat ist vorher anzuhören.
 2
 Die Untersuchungskommission trifft nach Massgabe ihres Auftrages die
 erforderlichen verfahrensmässigen und personellen Vorkehren.
-14
-
-121.1
-
+3
 Solange die Untersuchung andauert, sind die Kommissionsmitglieder und
 die übrigen Teilnehmer der Kommissionssitzungen nicht befugt, über die
 Verhandlungen oder die vorläufigen Erkenntnisse Aussagen zu machen.
 4
 Die parlamentarische Untersuchungskommission kann Auskunftspersonen
-befragen und Zeugen einvernehmen sowie die Herausgabe von Akten
-verlangen. Sie kann von Behörden und Dienststellen sowie von Behördemitgliedern, Staatsbediensteten und Privatpersonen schriftliche und mündliche Auskünfte einholen.*
+befragen und Zeugen einvernehmen sowie die Herausgabe von Akten verlangen. Sie kann von Behörden und Dienststellen sowie von Behördemitgliedern, Staatsbediensteten und Privatpersonen schriftliche und mündliche Auskünfte einholen.*
 5
 Soweit keine besonderen Vorschriften über die Beweiserhebung bestehen, gelten sinngemäss die Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen.*
 6
 Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von Akten verweigert oder die Schweigepflicht gemäss Absatz 3 verletzt, wird
 nach Artikel 292 des schweizerischen Strafgesetzbuches bestraft.*
-3
-
 § 52bis* Unmittelbar Betroffene
 1
 Die Untersuchungskommission stellt fest, welche Personen durch die Untersuchung in ihren Interessen unmittelbar betroffen sind. Sobald feststeht, dass sie unmittelbar betroffen sind, werden sie darüber informiert.
 § 53* Rechte der unmittelbar Betroffenen
+1
 Durch die Untersuchung in ihren Interessen unmittelbar betroffene Personen haben das Recht
 a)
 den Befragungen von Auskunftspersonen und Zeugen beizuwohnen;
@@ -893,15 +897,19 @@ d)
 in die Akten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen;
 e)
 sich durch einen Berater begleiten zu lassen.
-2
+
+16
+
+121.1
 Die Untersuchungskommission kann ihnen die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es im Interesse der
 laufenden Untersuchung oder zum Schutz anderer Personen unerlässlich
 ist. Auf die betreffenden Beweismittel darf nur dann abgestellt werden,
 wenn ihr wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen
 Gelegenheit geboten worden ist, sich dazu zu äussern.
-1
+2
 
 § 53bis* Auskunftspersonen und Zeugen
+1
 Vor jeder Befragung ist festzustellen, ob sich die Person als Auskunftsperson, Zeuge oder Sachverständiger zu äussern hat.
 2
 Wer als Auskunftsperson oder als Zeuge vor die Kommission geladen
@@ -913,30 +921,25 @@ Zeugnisverweigerung gelten sinngemäss die Bestimmungen des Gesetzes
 als Auskunftsperson befragt werden.
 4
 Auskunftspersonen und Zeugen sind auf die gesetzlichen Aussageverweigerungsgründe aufmerksam zu machen.
-1
-
-15
-
-121.1
 § 53ter* Beizug von Beratern
+1
 Wer von der Untersuchung unmittelbar betroffen ist, kann für das gesamte Verfahren oder für einzelne Sitzungen einen Berater beiziehen.
 2
 Der Berater kann seinen Mandanten zu Sitzungen begleiten, Ergänzungsfragen und Beweisanträge stellen sowie zusammen mit dem Mandanten in
 die Akten der Kommission Einsicht nehmen. Weitere Rechte hat er nicht.
-1
-
 § 54* Abschluss der Untersuchung
+1
 Nach Abschluss der Ermittlungen und vor der Berichterstattung an den
 Kantonsrat ist den Personen, denen gegenüber Vorwürfe erhoben werden,
-Einsicht in die entsprechenden Abschnitte des Berichtsentwurfes zu gewähren.
+Einsicht in die entsprechenden Abschnitte des Berichtsentwurfes zu
+gewähren.
 2
 Sie erhalten Gelegenheit, sich dazu innert angemessener Frist mündlich
 oder schriftlich vor der Untersuchungskommission zu äussern.
 3
 Der wesentliche Inhalt der Stellungnahmen muss im Bericht wiedergegeben werden.
-1
-
 § 54bis* Stellung des Regierungsrates
+1
 Der Regierungsrat hat das Recht, den Befragungen von Auskunftspersonen und Zeugen beizuwohnen und Ergänzungsfragen zu stellen sowie in
 die Akten der Untersuchungskommission Einsicht zu nehmen und Beweismittel zu beantragen. § 53 Absatz 2 gilt sinngemäss.
 2
@@ -949,9 +952,11 @@ Er bezeichnet ein Mitglied aus seiner Mitte als Vertreter gegenüber der
 Untersuchungskommission. Dieses kann seinerseits für die Teilnahme an
 Befragungen und für die Akteneinsicht eine geeignete Verbindungsperson
 beauftragen.
-1
+17
 
+121.1
 § 54ter* 6. Disziplinaruntersuchungen
+1
 Der Kantonsrat kann auf Antrag seiner Ratsleitung beschliessen, ein Disziplinarverfahren zu eröffnen.
 2
 Beschliesst der Rat, das Disziplinarverfahren sei zu eröffnen, setzt er zur
@@ -960,19 +965,12 @@ Vertretern aller Fraktionen oder aus unabhängigen Experten zusammen.
 3
 Die Kommission hat dem Kantonsrat Bericht zu erstatten und Anträge zu
 unterbreiten. Das Verfahren richtet sich nach §§ 22 ff. des Verantwortlichkeitsgesetzes.
-1
 
 8. Schlussbestimmungen
 § 55
 Ausführungsvorschriften
 1
-Der Kantonsrat erlässt die Ausführungsvorschriften, insbesondere ein
-Geschäftsreglement.
-
-16
-
-121.1
-
+Der Kantonsrat erlässt die Ausführungsvorschriften, insbesondere ein Geschäftsreglement.
 § 56
 Aufhebung und Änderung bisherigen Rechts
 1
@@ -982,10 +980,9 @@ Die Artikel 24, 26, 27 und 28 der Kantonsverfassung vom 23. Oktober
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 § 57
 Genehmigung durch Bundesbehörden
+1
 Die Änderung von § 24 litera a des Verantwortlichkeitsgesetzes (§ 56 lit. f
 dieses Gesetzes) bedarf der Genehmigung der Bundesversammlung.
-1
-
 § 58
 Inkrafttreten
 1
@@ -993,7 +990,7 @@ Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Kantonsrat bestimmt
 Inkrafttreten am 1. Januar 1990, § 28, § 56 lit. b bezüglich § 45 StPG und §
 56 lit. f am 1. Januar 1992.
 
-17
+18
 
 121.1
 * Änderungstabelle - Nach Beschluss
@@ -1109,6 +1106,7 @@ Element
 12.12.2012
 12.12.2012
 12.12.2012
+12.12.2012
 
 01.01.2005
 01.01.2005
@@ -1126,6 +1124,7 @@ Element
 12.12.2012
 12.12.2012
 12.12.2012
+07.05.2013
 07.05.2013
 07.05.2013
 07.05.2013
@@ -1149,8 +1148,7 @@ Element
 § 10 Abs. 1, i)
 § 13 Abs. 1, d)
 § 13 Abs. 1, e)
-
-18
+§ 29 Abs. 1, d)
 
 Änderung
 geändert
@@ -1202,6 +1200,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 9, 2011
@@ -1212,10 +1211,12 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
+GS 2012, 83
+
+19
 
 121.1
 Beschluss
-12.12.2012
 12.12.2012
 12.12.2012
 12.12.2012
@@ -1232,10 +1233,8 @@ Inkrafttreten
 07.05.2013
 07.05.2013
 07.05.2013
-07.05.2013
 
 Element
-§ 29 Abs. 1, d)
 § 29 Abs. 1, e)
 § 31 Abs. 1, d)
 § 31 Abs. 1, e)
@@ -1271,6 +1270,9 @@ Element
 15.12.2021
 15.12.2021
 15.12.2021
+28.06.2022
+28.06.2022
+28.06.2022
 
 07.05.2013
 07.05.2013
@@ -1299,6 +1301,9 @@ Element
 01.01.2022
 01.01.2022
 01.01.2022
+01.09.2022
+01.09.2022
+01.09.2022
 
 § 34 Abs. 1
 § 34 Abs. 2
@@ -1327,9 +1332,13 @@ Titel 6ter
 § 12 Abs. 1
 § 12 Abs. 2
 § 12 Abs. 3
+§ 5 Abs. 1
+§ 5bis
+§ 5ter
+
+20
 
 Änderung
-geändert
 eingefügt
 geändert
 eingefügt
@@ -1365,9 +1374,11 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
-GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
@@ -1402,14 +1413,18 @@ GS 2021, 66
 GS 2021, 66
 GS 2021, 66
 GS 2021, 66
-
-19
+GS 2022, 23
+GS 2022, 23
+GS 2022, 23
 
 121.1
 * Änderungstabelle - Nach Artikel
 Element
 §3
 §4
+§ 5 Abs. 1
+§ 5bis
+§ 5ter
 § 6bis
 § 7 Abs. 1
 § 7 Abs. 1
@@ -1454,6 +1469,9 @@ Element
 Beschluss
 02.02.2005
 19.06.2002
+28.06.2022
+28.06.2022
+28.06.2022
 23.06.2004
 21.02.2001
 12.12.2012
@@ -1498,6 +1516,9 @@ Beschluss
 Inkrafttreten
 01.05.2005
 03.05.2005
+01.09.2022
+01.09.2022
+01.09.2022
 01.08.2005
 01.01.2003
 12.12.2012
@@ -1543,28 +1564,23 @@ Inkrafttreten
 § 34 Abs. 2
 § 34 Abs. 3
 § 35
-§ 36
-§ 37 Abs. 2
 
 12.12.2012
 12.12.2012
 12.12.2012
 03.09.2003
-03.09.2003
-12.12.2012
 
 07.05.2013
 07.05.2013
 07.05.2013
 01.01.2005
-01.01.2005
-07.05.2013
-
-20
 
 Änderung
 aufgehoben
 totalrevidiert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1610,10 +1626,11 @@ geändert
 eingefügt
 eingefügt
 totalrevidiert
-aufgehoben
-geändert
 
 GS Fundstelle
+GS 2022, 23
+GS 2022, 23
+GS 2022, 23
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
@@ -1643,10 +1660,14 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
-GS 2012, 83
+-
+
+21
 
 121.1
 Element
+§ 36
+§ 37 Abs. 2
 § 37bis
 § 38bis
 § 38ter
@@ -1655,6 +1676,8 @@ Element
 § 40
 
 Beschluss
+03.09.2003
+12.12.2012
 12.12.2012
 03.09.2003
 03.09.2003
@@ -1663,6 +1686,8 @@ Beschluss
 03.09.2003
 
 Inkrafttreten
+01.01.2005
+07.05.2013
 07.05.2013
 01.01.2005
 01.01.2005
@@ -1760,7 +1785,11 @@ Titel 6ter
 15.06.2001
 15.06.2001
 
+22
+
 Änderung
+aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1800,6 +1829,7 @@ eingefügt
 
 GS Fundstelle
 GS 2012, 83
+GS 2012, 83
 GS 2016, 17
 GS 2012, 83
 GS 2012, 83
@@ -1813,5 +1843,3 @@ GS 2012, 83
 GS 2017, 19
 GS 2017, 19
 -
-
-21
