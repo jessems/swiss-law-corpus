@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219383/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ für die Mitglieder der Kommissionen des Regierungsrates und seiner
 Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des
 Regierungsrates.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 1
 
@@ -135,7 +135,7 @@ die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
 der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
 Zuständigkeit zur Einreihung bis Lohnklasse 23.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 3
 
@@ -233,7 +233,7 @@ Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 4 Angestellten in der ersten Leistungsklasse, die mit mindestens
 «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen
 gewährt werden.20
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 5
 
@@ -329,7 +329,7 @@ Höchstlohn gewähren.
 § 28.22 1 Für treue Tätigkeit im Dienst des Kantons wird den An- Dienstaltersgestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je geschenk
 15 Arbeitstage bezahlter Urlaub als Dienstaltersgeschenk gewährt.
 Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 7
 
@@ -410,7 +410,7 @@ Vergütungen nach § 31 ausgerichtet.
 § 36.11
 § 37.14
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 9
 
@@ -463,10 +463,11 @@ Personalverordnung (PVO)
 
 D. Teuerungszulagen, Reallohnerhöhung16, Familienzulagen13
 1. Teuerungszulagen
-§ 42.16 1 Der Regierungsrat setzt jeweils gemäss dem Stand des Grundsatz
-Landesindexes der Konsumentenpreise vom September die Teuerungs- und Vollzug
-zulage auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt
-dabei angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.
+§ 42. 1 Der Regierungsrat setzt die Teuerungszulage jeweils ge- Grundsatz
+mäss dem Stand des Landesindexes der Konsumentenpreise vom August und Vollzug
+auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt dabei
+angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für
+den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.26
 2 Über die Teuerungszulage hinaus kann der Regierungsrat eine
 Reallohnerhöhung gewähren, wenn dies aufgrund der Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich
 oder aufgrund reduzierter Teuerungszulagen der Vorjahre als angemessen erscheint.
@@ -491,7 +492,7 @@ Finanzdirektion.
 3 Die ständigen Verhandlungspartner werden vor dem Erlass oder
 der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 11
 
@@ -580,7 +581,7 @@ der Personalverbände mit beratender Stimme zur Sitzung beiziehen.
 Bereich soweit erforderlich ergänzende Bestimmungen, insbesondere Bestimmungen
 hinsichtlich der Grösse und Zusammensetzung sowie des Wahlverfahrens.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 13
 
@@ -636,6 +637,13 @@ Personalverordnung (PVO)
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum
 Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits entstanden, bleiben bestehen.
 
+Übergangsbestimmungen zur Änderung vom 16. März 2022
+(OS 77, 395)
+I. Bei Anstellungsverhältnissen, die vor Inkrafttreten der Änderung aufgelöst werden, beurteilt sich die Abfindung nach dem bisherigen Recht.
+II. Auf Rückstufungen, die vor Inkrafttreten der Änderung eingeleitet wurden, bleibt das bisherige Recht anwendbar.
+III. Im Jahr des Inkrafttretens der Änderung wird für die Bemessung der Teuerungszulage auf die Veränderung des Stands des Landesindexes der Konsumentenpreise zwischen September des Vorjahres und
+August des aktuellen Jahres abgestellt.
+
 1
 
 OS 55, 196.
@@ -647,7 +655,19 @@ LS 177.10.
 7 SR 822.14.
 8 SR 836.2.
 9 Genehmigt am 22. März 1999.
-10 Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
+2
+
+1. 10. 22 - 118
+
+15
+
+177.11
+
+10
+
+Personalverordnung (PVO)
+
+Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
 2005.
 11 Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
 2005.
@@ -665,19 +685,7 @@ seit 1. Januar 2010.
 Kraft seit 1. Januar 2011.
 18 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
 Kraft seit 1. Juli 2011.
-2
-
-1. 7. 22 - 117
-
-15
-
-177.11
-
-19
-
-Personalverordnung (PVO)
-
-Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
+19 Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
 In Kraft seit 1. Januar 2012.
 20 Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In
 Kraft seit 1. Januar 2014.
@@ -690,6 +698,8 @@ Kraft seit 1. Januar 2022.
 In Kraft seit 1. Juli 2022.
 25 Fassung gemäss RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04).
 In Kraft seit 1. Juli 2022.
+26 Fassung gemäss RRB vom 16. März 2022 (OS 77, 395; ABl 2022-03-25). In Kraft
+seit 1. September 2022.
 
 16
 
@@ -798,6 +808,6 @@ Maximum (LS 29)
 * In Lohnklasse 28 entspricht das Maximum der LS 27.
 ** In Lohnklasse 29 entspricht das Maximum der LS 25.
 
-1. 7. 22 - 117
+1. 10. 22 - 118
 
 17
