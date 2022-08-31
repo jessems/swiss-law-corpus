@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219851/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.1
 
 Volksschulverordnung (VSV)
-vom 10.01.2013 (Stand 01.08.2022)
+vom 10.01.2013 (Stand 01.09.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 7a Absatz 2d, 12 Absätze 1 und 2, 12a Absatz 2, 25 Ab satz 3, 26 Absätze 3 und 4, 27 Absatz 6, 46 Absatz 4, 46a Absatz 3, 47 Absätze 3 und 4, 48 Absatz 3, 49a Absatz 6, 49a1 Absatz 4, 49a2 Absatz 2 Buchsta be b, 49e Absatz 2, 49f Absatz 1, 58 Absatz 7, 60a Absatz 5, 61 Absatz 7
@@ -37,14 +37,13 @@ b1 * die Gewährung von Beiträgen an Schülerinnen und Schülern in Privatschul
 c–n *
 …
 
-1)
-
 BSG 432.210
 BSG 439.38
 3)
 BSG 620.0
 * Änderungstabellen am Schluss des Erlasses
 13-9
+1)
 2)
 
 432.211.1
@@ -65,17 +64,16 @@ Art. 3
 1
 Die Eltern sind berechtigt, ihr Kind während des ersten Kindergartenjahres
 den Kindergarten mit einem reduzierten Pensum besuchen zu lassen.
+Das Pensum kann höchstens um einen Drittel der angebotenen Unterrichtszeit reduziert werden.
 2
 
-Das Pensum kann höchstens um einen Drittel der angebotenen Unterrichtszeit reduziert werden.
 3
 
 Wollen die Eltern ihr Kind während des ersten Kindergartenjahres den Kindergarten mit einem reduzierten Pensum besuchen lassen, melden sie dies der
 zuständigen Behörde bei der Anmeldung.
-4
-
 Die Schulleitung entscheidet über die Organisation und die Umsetzung des
 reduzierten Pensums im ersten Kindergartenjahr.
+4
 
 4 Schulwechsel von Schülerinnen und Schülern
 Art. 4
@@ -132,10 +130,10 @@ Benutzung
 Das Hausrecht über die Schulanlagen wird durch die Gemeinde ausgeübt.
 Die Gemeinde beaufsichtigt die Schul- und Schulsportanlagen sowie deren
 Ausrüstung. Sie achtet darauf, dass die schulische Benützung Vorrang hat.
-2
-
 Die Sportanlagen und die nötigen Geräte sind auch den Tagesschulen und
 den Schulen der Sekundarstufe II sowie ausserhalb der Unterrichtszeit grundsätzlich auch der Öffentlichkeit zur Verfügung zu stellen.
+2
+
 3
 
 Die Gemeinde entscheidet über die schulfremde Benützung der Schulanlagen, wobei die im Interesse des Schulbetriebs nötigen Benützungsbeschränkungen zu umschreiben sind.
@@ -144,10 +142,10 @@ Die Gemeinde entscheidet über die schulfremde Benützung der Schulanlagen, wobe
 
 4
 
-4
-
 Für vom Kanton anerkannte Weiterbildung für die Lehrkräfte sind subventionierte Schulräume und -anlagen grundsätzlich unentgeltlich zur Verfügung zu
 stellen.
+4
+
 Art. 10
 Minimalvorschriften für Schul- und Sportanlagen
 1
@@ -178,28 +176,27 @@ mehr als zehn Prozent der Schülerinnen und Schüler unzumutbar ist.
 
 Als Schulweg gilt der Weg vom Aufenthaltsort einer Schülerin oder eines
 Schülers bis zum Hauptschulort.
-3
-
 Als Hauptschulort gilt der Schulstandort, der innerhalb oder ausserhalb der
 Gemeinde am nächsten zum Aufenthaltsort einer Schülerin oder eines Schülers liegt.
+3
+
 4
 
 Nicht als Schulweg gelten die während der Unterrichtszeit zurückzulegenden
 Wege der Schülerinnen und Schüler zwischen zwei verschiedenen Schulstandorten.
-5
-
 Ist der Schulweg einer Schülerin oder eines Schülers innerhalb einer Schulwoche teilweise zumutbar, ist nur der unzumutbare Anteil in die Berechnung
 nach Absatz 1 mit einzubeziehen.
+5
 
 5
 
 432.211.1
 
-6
-
 Die Beurteilung der topographischen Verhältnisse und der Siedlungsstruktur
 einer Gemeinde erfolgt sinngemäss nach Artikel 12 und 13 der Verordnung
 vom 22. August 2001 über den Finanz- und Lastenausgleich (FILAV 1)).
+6
+
 Art. 12
 Beitragsbemessung
 1
@@ -232,10 +229,9 @@ Gesuch, Auszahlung der Beiträge
 1
 Die Gemeinden haben das Gesuch für das abgeschlossene Schuljahr bis am
 30. September beim Amt für Kindergarten, Volksschule und Beratung einzureichen. Verspätet eingereichte Gesuche können nicht mehr berücksichtigt werden. *
-2
-
 Die Beiträge für Schülertransportkosten werden in der Regel bis Ende des
 Kalenderjahres ausbezahlt, in dem das Schuljahr zu Ende gegangen ist.
+2
 
 1)
 
@@ -288,9 +284,8 @@ Beitragsbemessung
 1
 Der Beitrag bemisst sich nach der Anzahl der Schülerinnen und Schüler mit
 direktem Zugang zum Angebot der Schulsozialarbeit der Gemeinde.
-2
-
 Die Ermittlung der Anzahl Schülerinnen und Schüler erfolgt aufgrund der Basis zur Erfassung der Schülerzahlen vom 15. September des Vorjahres.
+2
 
 7
 
@@ -309,11 +304,11 @@ Für jede Schülerin und jeden Schüler mit direktem Zugang zur Schulsozialarbei
 Übersteigt der nach Absatz 1 errechnete Beitrag zehn Prozent der effektiven
 Lohnkosten, hat die Gemeinde lediglich Anspruch auf einen Beitrag von zehn
 Prozent der effektiven Lohnkosten. *
-3
-
 Die Bildungs- und Kulturdirektion kann den Beitrag nach Absatz 1 im Umfang
 der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der
 Gehälter anpassen. *
+3
+
 Art. 20
 Gesuch, Auszahlung der Beiträge
 1
@@ -323,9 +318,8 @@ September beim Amt für Kindergarten, Volksschule und Beratung einzureichen. Ver
 
 Die Beiträge für Schulsozialarbeitskosten werden in der Regel bis Ende des
 Kalenderjahres ausbezahlt, in dem das Schuljahr zu Ende gegangen ist.
-3
-
 Die Bildungs- und Kulturdirektion bewilligt die Ausgaben für die Beiträge abschliessend. *
+3
 
 8.3 Betreuung während der Ferienzeit *
 Art. 20a * Beitragsberechtigung
@@ -340,19 +334,18 @@ Die Gemeinden gewährleisten die Qualität der Betreuung.
 
 Die Leitung der Betreuung ist durch eine Person mit abgeschlossener
 pädagogischer oder sozialpädagogischer Ausbildung wahrzunehmen.
-3
-
 Die Betreuung der Kinder hat durch Personen zu erfolgen, die über die notwendige Eignung und Erfahrung im Umgang mit Kindern verfügen.
+3
 
 432.211.1
 
 8
 
-4
-
 Die Anzahl der Kinder pro Betreuungsperson ist so zu wählen, dass eine
 angemessene Betreuung sichergestellt werden kann. Zu berücksichtigen sind
 insbesondere
+4
+
 a
 b
 c
@@ -408,11 +401,10 @@ einzureichen. *
 
 432.211.1
 
-2
-
 Die Beiträge für die Betreuung während der Ferienzeit werden in der Regel
 bis Ende des Kalenderjahres ausbezahlt, in dem die Beitragsperiode zu Ende
 gegangen ist.
+2
 
 9 Kantonale Schule französischer Sprache
 Art. 21
@@ -488,14 +480,22 @@ Schulkommission
 1
 Die Schulkommission besteht aus sieben Mitgliedern, wovon zwei vom Bund
 ernannt werden. Die übrigen Mitglieder werden durch die Bildungs- und Kulturdirektion ernannt. *
-2
-
 Die Schulkommission konstituiert sich selbst. Sie bestimmt das Präsidium und
 das Vizepräsidium.
+2
+
 3
 
 Die Schulleitung nimmt mit beratender Stimme und mit Antragsrecht an den
 Sitzungen der Schulkommission teil.
+Art. 24a * Entschädigung der Schulkommission
+1
+Der Präsidentin oder dem Präsidenten der Schulkommission sowie den Mitgliedern werden die Taggelder und Spesen nach der Verordnung vom 2. Juli
+1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher
+Kommissionen1) ausgerichtet.
+Der Präsidentin oder dem Präsidenten wird zusätzlich eine Entschädigung
+von 900 Franken pro Jahr ausgerichtet.
+2
 
 10 Steuerung, Zuständigkeiten und Information
 10.1 Steuerung
@@ -518,6 +518,13 @@ Aus- und Weiterbildung der Gemeindebehörde *
 1
 Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und
 Weiterbildung der Gemeindebehörde, insbesondere der Schulkommissionen. *
+1)
+
+BSG 152.256
+
+11
+
+432.211.1
 
 10.2 Bildungs- und Kulturdirektion *
 Art. 27
@@ -525,17 +532,12 @@ Direktionsverordnungen
 1
 Die Bildungs- und Kulturdirektion regelt durch Direktionsverordnung *
 a
-b
 
 die Lehrpläne für die deutschsprachigen Volksschulen (Art. 12 Abs. 1 und
 2 VSG),
+b
 die notwendigen zusätzlichen Lehrplanteile für die französischsprachigen
 Volksschulen (Art. 12a Abs. 2 VSG),
-
-11
-
-432.211.1
-
 b1 * die Abweichungen von den Bestimmungen des Volksschulgesetzes für
 schulpflichtige Kinder aus dem Asyl- und Flüchtlingsbereich in zusätzlichen Klassen oder anderen schulischen Massnahmen (Art. 17a Abs. 4
 VSG),
@@ -567,18 +569,25 @@ Verfügungsbefugnisse, zuständige Stelle
 Das Amt für Kindergarten, Volksschule und Beratung ist die zuständige Stelle
 der Bildungs- und Kulturdirektion für *
 a
+b
+c*
+d
 
 die Zuweisung zum Sekundarschulunterricht oder die Einführung eines
 entsprechenden Unterrichtsangebots (Art. 7 Abs. 3 VSG),
-b
 die Entscheide über eine andere Ordnung des kirchlichen Unterrichts und
 über das Zurverfügungstellen von Schulräumen für kirchlichen Unterricht
 (Art. 16 Abs. 2 und 3 VSG),
-c* …
-d
+…
 die Genehmigung der Basisstufe und des cycle élémentaire (Art. 46a Abs.
 2 VSG),
+
+432.211.1
+
+12
+
 e
+
 die Genehmigung der Beschlüsse gemäss Artikel 47 Absatz 1 VSG (Art.
 47 Abs. 3 VSG),
 f
@@ -587,13 +596,7 @@ g
 den Erlass von Verfügungen über die Erhöhung der Beiträge und die Ausweitung des Kreises der berechtigten Gemeinden (Art. 49a Abs. 3 VSG),
 g1 * die Verfügung der Beiträge an die einzelnen Gemeinden für die Kosten
 der Betreuung während der Ferienzeit (Art. 49a2 Abs. 3 VSG),
-
-432.211.1
-
-12
-
 h
-
 die Erhebung und Analyse des Bedarfs an Ausbildungsplätzen (Art. 49i
 Abs. 1 VSG),
 i
@@ -625,12 +628,13 @@ b
 
 die Einführung und Aufhebung von Förderunterricht (Art. 47 Abs. 6 VSG),
 die Bewilligung von Privatunterricht (Art. 71 VSG).
-4
-Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts ist Bewilligungsbehörde für bernische Schülerinnen und Schüler, die einen dem gymnasialen Unterricht im 9. Schuljahr entsprechenden ausserkantonalen öffentlichen Ausbildungsgang oder einen ausserkantonalen oder innerkantonalen öffentlichen oder privaten Ausbildungsgang für Hochbegabte besuchen wollen. *
 
 13
 
 432.211.1
+
+Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts ist Bewilligungsbehörde für bernische Schülerinnen und Schüler, die einen dem gymnasialen Unterricht im 9. Schuljahr entsprechenden ausserkantonalen öffentlichen Ausbildungsgang oder einen ausserkantonalen oder innerkantonalen öffentlichen oder privaten Ausbildungsgang für Hochbegabte besuchen wollen. *
+4
 
 11 Interkantonaler Volksschulbesuch
 Art. 30
@@ -661,10 +665,15 @@ Art. 31a * Zuständigkeit und Voraussetzungen
 Das Amt für Kindergarten, Volksschule und Beratung erteilt im Rahmen der
 verfügbaren Plätze die Kostengutsprache gemäss Artikel 7a Absatz 1 VSG und
 die Bewilligung gemäss Artikel 7a Absatz 2 VSG.
-2
+
+432.211.1
+
+14
 
 Eine Kostengutsprache bzw. eine Bewilligung wird der Schülerin oder dem
 Schüler erteilt, wenn
+2
+
 a
 b
 
@@ -672,10 +681,6 @@ die schulische Ausbildung und die Talentförderung durch den Besuch des
 angestrebten Ausbildungsgangs besser vereinbar sind als durch den Besuch der ordentlichen öffentlichen Schule,
 sie oder er eine qualifizierte Bestätigung ihres oder seines Talents und
 eine hohe Motivation vorweist.
-
-432.211.1
-
-14
 
 Art. 31b * Bessere Vereinbarkeit
 1
@@ -687,9 +692,9 @@ Ausbildung und Talentförderung wird die Auswirkung auf die persönlichen
 Lebensumstände der Schülerin oder des Schülers aufgrund des Besuchs des
 Förderprogramms oder des Ausbildungsgangs im Vergleich zum Besuch der
 ordentlichen öffentlichen Schule geprüft.
+Die Auswirkung auf die persönlichen Lebensumstände wird insbesondere gemessen anhand einer Gegenüberstellung der jeweiligen
 3
 
-Die Auswirkung auf die persönlichen Lebensumstände wird insbesondere gemessen anhand einer Gegenüberstellung der jeweiligen
 a
 b
 c
@@ -715,13 +720,16 @@ Art. 31d * Gesucheinreichung
 1
 Das Gesuch um Aufnahme in die Talentförderung ist bis spätestens 15. Februar beim Amt für Kindergarten, Volksschule und Beratung einzureichen.
 2
+3
 
 Noch nicht vorhandene Unterlagen können nachgereicht werden.
 
-3
-
 In begründeten Fällen, insbesondere bei Zuzug aus dem Ausland oder einem
 anderen Kanton, kann das Gesuch nachträglich eingereicht werden.
+
+15
+
+432.211.1
 
 12.2 Qualifizierte Bestätigung *
 12.2.1 Anerkennung als qualifizierte Bestätigung *
@@ -732,21 +740,15 @@ Besuch eines ausserkantonalen oder eines privaten spezifischstrukturierten Ausbi
 Für den Besuch eines ausserkantonalen oder privaten spezifisch-strukturierten Ausbildungsgangs für Hochbegabte wird als qualifizierte Bestätigung des
 Talents anerkannt
 a
-
-eine Swiss Olympic Talent Card (SOTC) National oder Regional,
-
-15
-
-432.211.1
-
 b
 
+c
+
+eine Swiss Olympic Talent Card (SOTC) National oder Regional,
 ein Empfehlungsschreiben mit Bestätigung des zuständigen Sportverbands über die nationale oder regionale Kaderzugehörigkeit, wenn in der
 jeweiligen Sportart oder in der Alterskategorie der Schülerin oder des
 Schülers keine SOTC ausgestellt wird,
 eine Talentkarte der Fachkommission im musischen Bereich.
-
-c
 
 Art. 31f *
 
@@ -768,6 +770,10 @@ eine prognostisch-integrative und systematische Einschätzung des Sportverbands 
 wenn die oder der kantonale Beauftragte für Leistungssport diese bestätigt,
 eine Talentkarte der Fachkommission im musischen Bereich.
 
+432.211.1
+
+16
+
 12.2.2 Ausstellung der qualifizierten Bestätigung im musischen
 Bereich *
 Art. 31g *
@@ -781,10 +787,6 @@ c
 einen hohen künstlerischen Kompetenzstand aufweisen,
 sich stark für die entsprechende Ausbildung im künstlerischen Bereich engagieren und
 in ein Monitoring eingebunden sind, das regelmässig Potenzial und Weiterentwicklung überprüft und dabei künstlerische Kompetenzen, Persönlichkeitsfaktoren und Umfeld einbezieht.
-
-432.211.1
-
-16
 
 12.2.3 Fachkommission im musischen Bereich *
 Art. 31h * Zuständigkeit
@@ -823,12 +825,18 @@ Die Fachkommission setzt sich zusammen aus Vertretungen
 a
 b
 c
-d
-e
 
 des Verbands Bernischer Musikschulen,
 der PreColleges,
 der Hochschulen,
+
+17
+
+432.211.1
+
+d
+e
+
 der Kunst- und Sportschulen,
 weiterer Institutionen.
 4
@@ -844,18 +852,13 @@ Art. 31m * Ernennung
 1
 Die Bildungs- und Kulturdirektion ernennt die Mitglieder der Fachkommission
 und deren Präsidentin oder Präsidenten.
-
-17
-
-432.211.1
-
 Art. 31n * Beschlussfähigkeit, Beschlüsse
 1
 Die Fachkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-2
-
 Sie beschliesst mit der Mehrheit der Stimmenden. Die Präsidentin oder der
 Präsident stimmt mit und gibt im Fall der Stimmengleichheit den Stichentscheid.
+2
+
 3
 
 Die Fachkommission kann Beschlüsse auf dem Zirkulationsweg fassen, wenn
@@ -864,10 +867,10 @@ Art. 31o * Sekretariat
 1
 Das Amt für Kindergarten, Volksschule und Beratung führt das Sekretariat der
 Fachkommission.
-2
-
 Die Mitarbeiterin oder der Mitarbeiter des Amts, die oder der für das Sekretariat verantwortlich ist, nimmt mit beratender Stimme und Antragsrecht an den
 Sitzungen der Fachkommission teil.
+2
+
 Art. 31p * Konstituierung
 1
 Die Fachkommission konstituiert sich im Rahmen der Vorgaben dieser Verordnung selbst.
@@ -875,6 +878,11 @@ Die Fachkommission konstituiert sich im Rahmen der Vorgaben dieser Verordnung se
 
 Sie kann für ihre Organisation ein Reglement erlassen. Dieses unterliegt der
 Genehmigung durch die Bildungs- und Kulturdirektion.
+
+432.211.1
+
+18
+
 Art. 31q * Entschädigungen
 1
 Die Mitglieder der Fachkommission haben Anspruch auf ein Taggeld und eine
@@ -887,14 +895,6 @@ Die Präsidentin oder der Präsident der Fachkommission erhält für die Funktio
 Das Amt für Kindergarten, Volksschule und Beratung kann Mitgliedern der
 Fachkommission mit aufwendigen Aufgaben zusätzlich zum Taggeld eine
 Jahresentschädigung ausrichten.
-
-1)
-
-BSG 152.256
-
-432.211.1
-
-18
 
 13 Erziehungsberatung
 Art. 32
@@ -928,7 +928,15 @@ Unentgeltlichkeit
 Dienstleistungen gemäss Artikel 32 Absatz 2 Buchstabe a sind unentgeltlich.
 2
 
+1)
+
 …*
+
+BSG 152.256
+
+19
+
+432.211.1
 
 Art. 35
 
@@ -946,21 +954,16 @@ Art. 35a * Mindestanzahl Schülerinnen und Schüler
 1
 Werden mindestens zehn Schülerinnen und Schüler in einer schulischen
 Struktur unterrichtet, ist eine Bewilligung zum Führen einer Privatschule erforderlich.
-2
-
 Werden zwischen fünf bis neun Schülerinnen und Schüler in einer schulischen Struktur unterrichtet, kann eine Bewilligung zum Führen einer Privatschule erteilt werden.
-
-19
-
-432.211.1
+2
 
 3
 
 Werden weniger als fünf Schülerinnen und Schüler in einer schulischen Struktur unterrichtet, wird keine Bewilligung erteilt.
-4
-
 Fällt die Schülerzahl einer bewilligten Privatschule unter fünf Schülerinnen
 und Schüler, so wird die Bewilligung entzogen.
+4
+
 Art. 35b * Gesuchverfahren
 1
 Im Gesuch um die Bewilligung hat die Privatschule aufzuzeigen, wie sie ihre
@@ -976,6 +979,10 @@ Gewährung von Beiträgen
 Eine nachhaltige Nachfrage für die Gewährung von Beiträgen liegt vor, wenn
 die Privatschule von mindestens 100 Schülerinnen und Schülern besucht und
 seit mindestens 20 Jahren geführt wird.
+
+432.211.1
+
+20
 
 14a Beiträge an Privatschulen *
 Art. 37a * Zuständigkeit
@@ -1001,15 +1008,10 @@ Psychomotorik, hochspezialisierte Logopädie und heilpädagogische Unterstützun
 
 Die hochspezialisierte Psychomotorik ist ein Behandlungsverfahren mit hoher
 Intensität, das von einer hoch spezialisierten Fachperson erbracht wird.
-
-432.211.1
-
-20
-
-3
-
 Die hochspezialisierte Logopädie ist ein diagnosespezifisches Behandlungsverfahren. Sie wird durch hoch spezialisierte Fachpersonen erbracht und
 kommt bei entsprechender Diagnose zur Anwendung.
+3
+
 4
 
 Die Bildungs- und Kulturdirektion regelt die anspruchsbegründenden Diagnosen, den Umfang der Intensität sowie des Kostenbeitrags durch Verordnung.
@@ -1018,16 +1020,20 @@ Art. 37c * Beitragsgewährung
 Der Kostenbeitrag wird gewährt, wenn der Bedarf an hochspezialisierter
 Psychomotorik, an hochspezialisierter Logopädie oder an Heilpädagogik im
 Umfang einer verstärkten sonderpädagogischen Massnahme ausgewiesen ist.
-2
-
 Er wird zudem nur gewährt, soweit nicht die betroffene Schülerin oder der
 betroffene Schüler selbst oder Dritte für die Kosten aufkommen müssen.
+2
+
 Art. 37d * Bedarfsabklärung
 1
 Die kantonale Erziehungsberatungsstelle klärt den Bedarf ab.
 2
 
 Sie kann für die Abklärung eine Fachstelle beiziehen.
+
+21
+
+432.211.1
 
 Art. 37e * Bestimmung des Kostenbeitrags
 1
@@ -1054,19 +1060,14 @@ Art. 38
 1
 Folgende Erlasse werden geändert:
 1.
-
-1)
+2.
+3.
+4.
+5.
+6.
 
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
 ERZ1)):
-BSG 152.221.181
-
-21
-
-432.211.1
-
-2.
-
 Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte
 (LAV2)):
 Verordnung vom 19. September 2007 über die besonderen Massnahmen
@@ -1076,23 +1077,35 @@ Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und d
 Verordnung vom 13. April 2005 über die deutschsprachige Pädagogische
 Hochschule (PHV6)):
 
-3.
-4.
-5.
-6.
-
 Art. 39
 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-3.
-4.
+1)
+2)
+3)
+4)
+5)
+6)
 
 Schulgeldverordnung vom 25. Juni 2008 (SGV) (BSG 430.171.1),
 Verordnung vom 24. März 2010 über die Erziehungsberatung (EBV) (BSG
 431.13),
+BSG 152.221.181
+BSG 430.251.0
+BSG 432.271.1
+BSG 433.121
+BSG 435.111
+BSG 436.911
+
+432.211.1
+3.
+4.
+
+22
+
 Kindergartenverordnung vom 30. Januar 1985 (KGV) (BSG 432.111),
 Volksschulverordnung vom 28. Mai 2008 (VSV) (BSG 432.211.1).
 
@@ -1109,25 +1122,13 @@ Zwischen der Bildungs- und Kulturdirektion und den Mitarbeitenden der Patientens
 
 Bern, 10. Januar 2013
 
-2)
-3)
-4)
-5)
-6)
-
-BSG 430.251.0
-BSG 432.271.1
-BSG 433.121
-BSG 435.111
-BSG 436.911
-
 Im Namen des Regierungsrates
 Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
 
-432.211.1
+23
 
-22
+432.211.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1350,7 +1351,7 @@ BAG-Fundstelle
 21-112
 21-112
 
-23
+432.211.1
 Beschluss
 10.11.2021
 10.11.2021
@@ -1398,7 +1399,7 @@ Beschluss
 10.11.2021
 10.11.2021
 
-432.211.1
+24
 Inkrafttreten
 01.01.2022
 01.01.2022
@@ -1587,7 +1588,7 @@ BAG-Fundstelle
 21-112
 21-112
 
-432.211.1
+25
 Beschluss
 10.11.2021
 10.11.2021
@@ -1609,8 +1610,9 @@ Beschluss
 10.11.2021
 10.11.2021
 09.06.2022
+29.06.2022
 
-24
+432.211.1
 Inkrafttreten
 01.01.2022
 01.01.2022
@@ -1632,6 +1634,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.08.2022
+01.09.2022
 
 Element
 Art. 31n
@@ -1654,6 +1657,7 @@ Art. 37e
 Titel T1
 Art. T1-1
 Art. 19 Abs. 1
+Art. 24a
 
 Änderung
 eingefügt
@@ -1676,6 +1680,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 BAG-Fundstelle
 21-112
@@ -1698,10 +1703,11 @@ BAG-Fundstelle
 21-112
 21-112
 22-050
-
-25
+22-067
 
 432.211.1
+
+26
 
 Änderungstabelle - nach Artikel
 Element
@@ -1924,12 +1930,13 @@ BAG-Fundstelle
 21-112
 20-004
 
-432.211.1
+27
 Element
 Art. 20f Abs. 1
 Art. 20g
 Art. 20g Abs. 1
 Art. 24 Abs. 1
+Art. 24a
 Art. 25 Abs. 1
 Art. 26
 Art. 26 Abs. 1
@@ -1970,14 +1977,14 @@ Titel 12.2.3
 Art. 31h
 Art. 31i
 Art. 31k
-Art. 31l
 
-26
+432.211.1
 Beschluss
 10.11.2021
 18.12.2019
 10.11.2021
 10.11.2021
+29.06.2022
 10.11.2021
 10.11.2021
 10.11.2021
@@ -1991,7 +1998,6 @@ Beschluss
 10.11.2021
 10.11.2021
 18.12.2019
-10.11.2021
 10.11.2021
 10.11.2021
 10.11.2021
@@ -2025,6 +2031,7 @@ Inkrafttreten
 01.09.2020
 01.01.2022
 01.01.2022
+01.09.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2065,13 +2072,13 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
 
 Änderung
 geändert
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -2112,13 +2119,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 BAG-Fundstelle
 21-112
 20-004
 21-112
 21-112
+22-067
 21-112
 21-112
 21-112
@@ -2159,10 +2166,10 @@ BAG-Fundstelle
 21-112
 21-112
 21-112
-21-112
 
-27
+432.211.1
 Element
+Art. 31l
 Art. 31m
 Art. 31n
 Art. 31o
@@ -2184,8 +2191,9 @@ Art. 37e
 Titel T1
 Art. T1-1
 
-432.211.1
+28
 Beschluss
+10.11.2021
 10.11.2021
 10.11.2021
 10.11.2021
@@ -2228,8 +2236,10 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2022
 
 Änderung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2252,6 +2262,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+21-112
 21-112
 21-112
 21-112
