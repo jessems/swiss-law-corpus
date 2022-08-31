@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.0"
 title: "Loi sur l'action sociale"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200562/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/221271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10370"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'action sociale (LASoc)1)
 
 Etat au
-1er janvier 2021
+1er septembre 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes dans
@@ -57,10 +57,10 @@ Art. 43)
 
 1
 
-L'aide sociale peut prendre la forme :
+L'aide sociale peut prendre la forme:
 
 a) d'une aide personnelle, notamment l'écoute, l'information et le conseil, au
-besoin l'intervention auprès d'autres organismes ;
+besoin l'intervention auprès d'autres organismes;
 b) d'une aide matérielle allouée sous forme pécuniaire ou en nature.
 Le type d’aide est déterminé en fonction du but à atteindre et de la situation
 personnelle de l'intéressé.
@@ -72,7 +72,7 @@ décédées.
 
 1)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 FO 1996 No 49
 2) RS 851.1
 3) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
@@ -157,7 +157,7 @@ ainsi que des organisations concernées.
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RS 211.231
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 
 831.0
@@ -201,7 +201,7 @@ autorités d’action
 sociale
 1. Généralités
 
-Art. 12a8) 1Le Conseil d’État nomme au début de chaque période
+Art. 12a8) 1Le Conseil d’Etat nomme au début de chaque période
 administrative un conseil des autorités d'action sociale chargé d'analyser
 l'évolution des prestations et des coûts liés aux domaines de la prévoyance
 sociale qui font l'objet d'une harmonisation de la prise en charge des dépenses
@@ -224,18 +224,22 @@ professionnelle;
 g) indemnités financières aux organismes du social ambulatoire privé qui sont
 au bénéfice d'un contrat de prestations passé avec le département
 compétent;
-h) allocations familiales versées aux personnes sans activité lucrative.
-2. Composition
+h) allocations familiales versées aux personnes sans activité lucrative;
 
 8)
 
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
-L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015, modifié par
+L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021 et A du 28 juin 2022 (FO
+2022 N° 27) avec effet au 1er septembre 2022
 
 3
 
 831.0
-Art. 12b9) 1Le conseil des autorités d'action sociale est composé de la cheffe
+i) frais d’exécution selon la loi fédérale sur les prestations transitoires pour les
+chômeurs âgés (LPtra), du 19 juin 20209).
+2. Composition
+
+Art. 12b10) 1Le conseil des autorités d'action sociale est composé de la cheffe
 ou du chef du département en charge de l'action sociale et d’une conseillère ou
 d'un conseiller communal pour chacune des régions desservie par un guichet
 social régional reconnu, sur proposition des communes.
@@ -245,7 +249,7 @@ Il est présidé par la cheffe ou le chef de département.
 
 3. Compétences
 
-Art. 12c10)
+Art. 12c11)
 
 1
 
@@ -267,7 +271,7 @@ bénéficient de l'aide sociale prévue par la présente loi.
 
 Moyens
 
-Art. 1411) 1Pour accomplir leurs tâches, les communes disposent d'un service
+Art. 1412) 1Pour accomplir leurs tâches, les communes disposent d'un service
 social doté des personnels qualifiés nécessaires.
 2
 
@@ -275,7 +279,7 @@ Un service social doit englober un bassin de population suffisant.
 
 Collaboration
 
-Art. 1512) 1Les communes peuvent se regrouper, par le biais de syndicats
+Art. 1513) 1Les communes peuvent se regrouper, par le biais de syndicats
 intercommunaux ou de conventions, pour créer des services sociaux régionaux.
 2
 
@@ -285,7 +289,7 @@ Commission
 sociale régionale
 a) composition
 
-Art. 15a13) 1Les communes qui se regroupent par convention se dotent d'une
+Art. 15a14) 1Les communes qui se regroupent par convention se dotent d'une
 commission sociale régionale, composée de trois à neuf membres.
 Les regroupements comprenant au moins une commune dotée d’un exécutif
 professionnel peuvent être dispensés de cette obligation par le Conseil d'Etat.
@@ -296,31 +300,33 @@ professionnel peuvent être dispensés de cette obligation par le Conseil d'Etat
 Les conseillers communaux et conseillères communales responsables des
 affaires sociales se réunissent en assemblée pour désigner les membres de la
 commission. Ceux-ci sont choisis en son sein.
+
+9)
+
+RS 837.2
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
+L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+11) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
+L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+12) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et L
+du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+13) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
+modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+14) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+10)
+
+4
+
+831.0
 4
 
 Participent à titre consultatif aux séances de la commission:
 
 a) le-la responsable du service social régional;
 b) un-une représentant-e du service spécialisé de l'Etat.
-
-9)
-
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
-L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-10) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
-L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-11) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-12) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-13) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-
-4
-
-831.0
 b) compétences
 
-Art. 15b14) 1La commission est l'autorité d'aide sociale pour le compte et au
+Art. 15b15) 1La commission est l'autorité d'aide sociale pour le compte et au
 nom des communes regroupées.
 2
 
@@ -366,14 +372,21 @@ Aide sociale
 Section 1: Autorités d'aide sociale
 Personnes
 Art. 20 1L'aide sociale aux personnes dans le besoin, domiciliées dans le
-domiciliées dans le
-canton, incombe à la commune de domicile.
+domiciliées dans le canton, incombe à la commune de domicile.
 canton
 2
 
 Par domicile, on entend le domicile d'assistance au sens de la loi fédérale sur
 la compétence en matière d'assistance des personnes dans le besoin (loi
 fédérale en matière d'assistance, LAS), du 24 juin 1977.
+
+15)
+
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+
+5
+
+831.0
 Personnes sans
 domicile
 d'assistance
@@ -383,18 +396,12 @@ d'assistance et qui se trouvent dans le canton incombe à l'Etat.
 
 Cas d'urgence
 
-14)
-
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-
-5
-
-831.0
 Art. 22 Dans les cas d'urgence, l'aide sociale immédiate est apportée par la
 commune sur le territoire de laquelle le besoin d'aide s'est manifesté.
+
 Délégation
 
-Art. 22a15) 1L'Etat peut déléguer, par contrat, à des institutions privées le
+Art. 22a16) 1L'Etat peut déléguer, par contrat, à des institutions privées le
 mandat d'apporter l'aide sociale nécessaire à certains groupes de personnes,
 notamment celles soumises à la législation en matière d'asile.
 Les institutions privées mandatées ont la qualité d’autorité d’aide sociale.
@@ -403,8 +410,8 @@ Les institutions privées mandatées ont la qualité d’autorité d’aide soci
 
 Références
 
-Art. 22b16) La loi sur l’harmonisation et la coordination des prestations sociales
-(LHaCoPS), du 23 février 200517), s’applique notamment à la procédure, à
+Art. 22b17) La loi sur l’harmonisation et la coordination des prestations sociales
+(LHaCoPS), du 23 février 200518), s’applique notamment à la procédure, à
 l’instruction et à l’échange d’informations.
 
 Substitution
@@ -418,7 +425,7 @@ Les frais incombent à la commune défaillante.
 Section 2: Devoirs généraux des autorités
 En général
 
-Art. 2418) 1L'autorité tenue à l'aide sociale fournit à la personne dans le besoin
+Art. 2419) 1L'autorité tenue à l'aide sociale fournit à la personne dans le besoin
 l'aide personnelle ou/et matérielle nécessaire.
 2
 
@@ -453,6 +460,17 @@ le consentement de l'intéressé ou de son représentant légal.
 
 Ils ne peuvent disposer de sa succession sans le consentement des héritiers.
 
+16)
+
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et
+modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+17) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+18) RSN 831.4
+19) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+
+6
+
+831.0
 3
 
 Demeurent réservées les dispositions relatives aux prestations d'assurances
@@ -460,18 +478,7 @@ versées aux autorités d'aide sociale.
 Devoir de réserve
 et de discrétion
 
-15)
-
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-16) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-17) RSN 831.4
-18) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-
-6
-
-831.0
-Art. 2819) 1Les membres des autorités et les personnes chargées de l'aide
+Art. 2820) 1Les membres des autorités et les personnes chargées de l'aide
 sociale sont tenus à un devoir général de réserve et de discrétion.
 2
 
@@ -487,7 +494,7 @@ est nécessaire à l’exécution de leur tâche. Ces collectivités sont désig
 le Conseil d’État, après consultation du conseil des autorités d’action sociale.
 Signalement
 
-Art. 2920) L'autorité tenue à l'aide sociale signale sans délai à l'Autorité de
+Art. 2921) L'autorité tenue à l'aide sociale signale sans délai à l'Autorité de
 protection de l'enfant et de l'adulte ou au juge tout fait pouvant motiver une
 intervention.
 
@@ -512,7 +519,7 @@ renseigner
 a) personne
 demandeuse
 
-Art. 3221) 1La personne qui sollicite une aide matérielle est tenue de renseigner
+Art. 3222) 1La personne qui sollicite une aide matérielle est tenue de renseigner
 l'autorité, respectivement le guichet social régional, sur sa situation personnelle
 et financière de manière complète et de produire les documents nécessaires.
 2
@@ -527,7 +534,7 @@ b) communes et
 services de
 l'Etat
 
-Art. 3322) 1Les communes et les services de l'Etat sont tenus de fournir
+Art. 3323) 1Les communes et les services de l'Etat sont tenus de fournir
 gratuitement aux autorités d'aide sociale les renseignements nécessaires.
 2
 
@@ -540,36 +547,35 @@ d'aide sociale et prend les mesures commandées par les circonstances.
 
 Modification de
 l'aide
+20)
 
-Art. 35 L'autorité d'aide sociale ne peut réduire ou supprimer l'aide ou en
-modifier la nature sans avoir entendu le bénéficiaire.
-
-Gratuité
-
-Art. 36 La procédure d'aide sociale est gratuite.
-19)
-
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
-21) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014 et L du 24
+22) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014 et L du 24
 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-22) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-20)
+23) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+21)
 
 7
 
 831.0
-Section 4: Aide personnelle et matérielle23)
+Art. 35 L'autorité d'aide sociale ne peut réduire ou supprimer l'aide ou en
+modifier la nature sans avoir entendu le bénéficiaire.
+Gratuité
+
+Art. 36 La procédure d'aide sociale est gratuite.
+
+Section 4: Aide personnelle et matérielle24)
 Aide personnelle
 
-Art. 36a24) L’aide personnelle est octroyée sous forme de conseil,
+Art. 36a25) L’aide personnelle est octroyée sous forme de conseil,
 d’encadrement et d’information. Elle intervient sous forme d’entretiens
 individuels ou collectifs.
 
 Aide matérielle
 
-Art. 3725)
+Art. 3726)
 
 1
 
@@ -605,7 +611,7 @@ officielle.
 L'admission doit être notifiée immédiatement à l'autorité d'aide sociale
 compétente.
 
-Section 5: Devoirs d'information et contrôles26)
+Section 5: Devoirs d'information et contrôles27)
 Devoir de l'autorité Art. 41
 
 1
@@ -623,7 +629,7 @@ obligations qui lui incombent.
 Devoir du
 bénéficiaire
 
-Art. 4227) 1Le bénéficiaire est tenu de signaler sans retard à l'autorité d'aide
+Art. 4228) 1Le bénéficiaire est tenu de signaler sans retard à l'autorité d'aide
 sociale, respectivement au guichet social régional, tout changement dans sa
 situation pouvant entraîner la modification de l'aide.
 2
@@ -631,24 +637,21 @@ situation pouvant entraîner la modification de l'aide.
 Il doit également signaler tout changement de lieu de séjour ou de domicile.
 
 Contrôles
-
-Art. 42a28) 1Les autorités d’aide sociale, par le service, peuvent charger le
-service désigné par le Conseil d'Etat d'effectuer des contrôles portant sur les
-conditions d'octroi de l’aide matérielle, sur la conformité de l'utilisation des
-
-23)
-
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-25) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-26) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-27) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-28) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 24)
+
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+26) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+27) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
+28) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+25)
 
 8
 
 831.0
+Art. 42a29) 1Les autorités d’aide sociale, par le service, peuvent charger le
+service désigné par le Conseil d'Etat d'effectuer des contrôles portant sur les
+conditions d'octroi de l’aide matérielle, sur la conformité de l'utilisation des
 prestations d’aide sociale ou sur les conditions d’un remboursement de l’aide
 fournie au sens de la présente loi.
 Les autorités d’aide sociale et le service chargé des contrôles procèdent à des
@@ -670,7 +673,7 @@ Le Conseil d'Etat arrête les conditions et les modalités d'exécution des
 contrôles.
 Suspension
 
-Art. 42b29) 1L’autorité d’aide sociale peut suspendre ou modifier l’aide lorsque
+Art. 42b30) 1L’autorité d’aide sociale peut suspendre ou modifier l’aide lorsque
 les contrôles effectués révèlent que les conditions d’octroi ne sont pas réunies
 et qu’ils donnent lieu à une dénonciation pénale.
 Les conditions d’indigence doivent impérativement ne plus être réunies pour
@@ -692,7 +695,7 @@ moins à l’aide d’urgence.
 Section 6: Remboursement
 Conditions
 
-Art. 4330) 1L'aide matérielle fournie aux personnes
+Art. 4331) 1L'aide matérielle fournie aux personnes
 remboursable que dans l’une des situations suivantes:
 
 majeures
@@ -715,21 +718,19 @@ Les modalités de restitution sont fixées en tenant compte des capacités
 économiques du bénéficiaire.
 Avances
 
-Art. 43a31) L'aide matérielle versée à titre d'avances dans l'attente de
-prestations d'assurances sociales ou d’autres prestations financières est
-remboursable dès que celles-ci sont accordées.
-
 29)
 
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-31) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+31) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 30)
 
 9
 
 831.0
+Art. 43a32) L'aide matérielle versée à titre d'avances dans l'attente de
+prestations d'assurances sociales ou d’autres prestations financières est
+remboursable dès que celles-ci sont accordées.
 Intérêt
 
 Art. 44 La dette à rembourser ne produit pas d'intérêts, sauf si l'aide a été
@@ -740,7 +741,7 @@ conjoints,
 concubins et
 partenaires
 
-Art. 4532) 1Les conjoints, les concubins stables et les partenaires enregistrés
+Art. 4533) 1Les conjoints, les concubins stables et les partenaires enregistrés
 sont solidairement responsables du remboursement de la dette contractée
 durant la vie commune.
 2
@@ -765,7 +766,7 @@ défunt dans la mesure où ils tirent profit de la succession.
 
 Compétence
 
-Art. 4833)
+Art. 4834)
 
 1
 
@@ -781,7 +782,7 @@ Abrogé.
 
 Décision
 
-Art. 4934) 1Lorsqu'elle estime que les conditions de remboursement sont
+Art. 4935) 1Lorsqu'elle estime que les conditions de remboursement sont
 réalisées, l'autorité compétente fait valoir son droit auprès du débiteur.
 2
 
@@ -793,33 +794,32 @@ La décision entrée en force est assimilée à un jugement exécutoire au sens 
 l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 Prescription
 
-Art. 5035) 1Le droit au remboursement se prescrit par deux ans à partir du jour
+Art. 5036) 1Le droit au remboursement se prescrit par deux ans à partir du jour
 où l’autorité compétente a eu connaissance de son droit, mais au plus tard par
 dix ans après le jour où l’aide matérielle a pris fin.
 Si le droit au remboursement naît d’un acte punissable pour lequel le droit pénal
 prévoit un délai de prescription plus long, ce délai est déterminant.
 2
 
-Section 7: Participation
-Principe
-
-Art. 5136) 1Les personnes tenues de fournir des aliments conformément aux
-articles 328 et 329 du code civil suisse (CCS)37), ainsi que les parents tenus à
 32)
 
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 24 juin 2020 (FO 2020 N° 28)
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
+modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+33) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 24 juin 2020 (FO 2020 N° 28)
 avec effet au 1er janvier 2021
-33) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
+34) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
 du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-34) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 35) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-36) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 6
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
-37) RS 210
+36) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 
 10
 
 831.0
+Section 7: Participation
+Principe
+
+Art. 5137) 1Les personnes tenues de fournir des aliments conformément aux
+articles 328 et 329 du code civil suisse (CCS)38), ainsi que les parents tenus à
 l'obligation d'entretien selon les articles 276 ss CCS, doivent participer à la prise
 en charge de l'aide matérielle accordée au bénéficiaire.
 2
@@ -859,7 +859,7 @@ Le service assure la coordination nécessaire.
 Contrat
 a) contenu
 
-Art. 5438) 1La participation au programme d'insertion fait l'objet d'un contrat
+Art. 5439) 1La participation au programme d'insertion fait l'objet d'un contrat
 auquel sont parties notamment l'autorité d'aide sociale et le bénéficiaire.
 2
 
@@ -884,21 +884,20 @@ capacité de travail et leur autonomie sociale.
 
 L'autorité d'aide sociale peut prendre en considération des projets d'insertion
 particuliers proposés par les bénéficiaires.
-c) prestations
+37)
 
-Art. 5639) 1Pendant la durée du contrat, l'autorité d'aide sociale verse au
-bénéficiaire les prestations arrêtées par le Conseil d'Etat.
-
-38)
-39)
-
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 6
+novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
+38) RS 210
+39) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 
 11
 
 831.0
+c) prestations
+
+Art. 5640) 1Pendant la durée du contrat, l'autorité d'aide sociale verse au
+bénéficiaire les prestations arrêtées par le Conseil d'Etat.
 2
 
 Ces prestations sont au moins équivalentes au montant maximum de l'aide
@@ -935,13 +934,13 @@ Résiliation
 
 Art. 59 Si le bénéficiaire ne remplit pas ses obligations ou s'en révèle incapable
 et qu'une révision s'avère impossible, l'autorité d'aide sociale met fin au contrat.
-Art. 6040)
+Art. 6041)
 
 CHAPITRE 5
 Répartition des dépenses
 Principe
 
-Art. 6141) Font l'objet d'une répartition entre l'Etat et les communes:
+Art. 6142) Font l'objet d'une répartition entre l'Etat et les communes:
 a) les dépenses nettes de l'aide matérielle accordée par les autorités d'aide
 sociale;
 b) les frais de personnel des services sociaux;
@@ -951,7 +950,7 @@ de prestations.
 
 Exceptions
 
-Art. 6242) Ne font pas l'objet de la répartition:
+Art. 6243) Ne font pas l'objet de la répartition:
 a) l'aide matérielle qui ne correspond manifestement pas aux conditions,
 directives ou principes applicables dans le canton;
 b) l'aide matérielle dont l'annonce au service par l'autorité d'aide sociale n'a
@@ -959,7 +958,21 @@ manifestement pas respecté le délai ou la forme prévus par les dispositions
 d'application;
 c) les frais de personnel des services sociaux qui ne correspondent pas aux
 critères d'organisation définis par la loi et les dispositions d'application;
+
+40)
+
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et L
+du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+41) Abrogé par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+42) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et L
+du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+43) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+
+12
+
+831.0
 d) les frais administratifs des autorités d'aide sociale.
+1
 
 Dépenses
 soumises à la
@@ -967,30 +980,19 @@ répartition
 
 Art. 63
 
-40)
+Décompte annuel
 
-1
+Art. 64 1L'Etat et les communes établissent chaque année le montant de leurs
+dépenses nettes à répartir.
 
 Le service détermine les dépenses soumises à la répartition.
 
-Abrogé par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
-42) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-41)
-
-12
-
-831.0
 2
 
 En cas de désaccord entre le service et une commune, le litige est porté devant
 le département. Les décisions de ce dernier peuvent faire l'objet d'un recours au
 Conseil d'Etat.
-Décompte annuel
 
-Art. 64 1L'Etat et les communes établissent chaque année le montant de leurs
-dépenses nettes à répartir.
 2
 
 Les montants sont additionnés.
@@ -998,7 +1000,7 @@ Les montants sont additionnés.
 Répartition avec
 l'Etat
 
-Art. 6543) 1La somme totale des dépenses nettes de l'aide matérielle accordée
+Art. 6544) 1La somme totale des dépenses nettes de l'aide matérielle accordée
 par les autorités d'aide sociale du canton, le financement des programmes
 d'insertion et les contributions au sens de l'article 19 sont supportés à raison de
 60% par l'Etat et de 40% par l'ensemble des communes.
@@ -1009,13 +1011,13 @@ par l'Etat et de 60% par l'ensemble des communes.
 Répartition entre
 les communes
 
-Art. 6644) 1La part incombant aux communes est répartie entre elles en fonction
+Art. 6645) 1La part incombant aux communes est répartie entre elles en fonction
 de la population.
 2
 
 Pour les calculs, sont pris en considération les chiffres du dernier recensement
 cantonal.
-Art. 6745)
+Art. 6746)
 Bonification
 
 Art. 68 1Si la quote-part incombant à une commune est inférieure au montant
@@ -1030,31 +1032,30 @@ Art. 69 L'Etat peut verser des avances aux communes dont les dépenses
 d'aide matérielle grèvent trop lourdement la trésorerie courante.
 
 CHAPITRE 6
-Système d’information46)
+Système d’information47)
 Généralités
 
-Art. 69a47) 1Les données nécessaires à l'application de l'aide sociale
+Art. 69a48) 1Les données nécessaires à l'application de l'aide sociale
 neuchâteloise sont gérées dans une base centralisée de données.
 2
 
 La base centralisée traite, pour les prestations requises et octroyées au sens
 de la présente loi, les données des personnes prises en considération, les
-charges, revenus et fortune à prendre en compte pour le ménage ainsi que les
-autres données nécessaires pour l'examen du droit et le calcul des prestations.
-
-43)
+44)
 
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 24 janvier 2006 (FO 2006 N° 9) avec
 effet rétroactif au 1er janvier 2006 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er
 janvier 2015
-44) Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-45) Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-46) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-47) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+45) Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+46) Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+47) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+48) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 
 13
 
 831.0
+charges, revenus et fortune à prendre en compte pour le ménage ainsi que les
+autres données nécessaires pour l'examen du droit et le calcul des prestations.
 3
 
 Elle traite les prestations accordées ou refusées et indique, le cas échéant, le
@@ -1071,7 +1072,7 @@ Traitement des
 données et droits
 d’accès
 
-Art. 69b48) 1Les services sociaux régionaux, les institutions privées auxquelles
+Art. 69b49) 1Les services sociaux régionaux, les institutions privées auxquelles
 l’État a délégué le mandat d’apporter l’aide sociale et le service échangent en
 ligne, par l'intermédiaire de la base centralisée, les données mentionnées à
 l'article 69a qui leur sont nécessaires. Ils enregistrent ces données dans la base
@@ -1115,24 +1116,24 @@ f) leur archivage et leur destruction.
 Pour le surplus, la Convention intercantonale relative à la protection des
 données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDTJUNE), du 9 mai 2012, s'applique.
 
-48)
+49)
 
 14
 
 Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 
 831.0
-CHAPITRE 749)
+CHAPITRE 750)
 Voies de droit et disposition pénale
 Procédure
 
 Art. 70 Sous réserve des dispositions particulières prévues par la présente loi,
 la procédure est régie par la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197950).
+(LPJA), du 27 juin 197951).
 
 Recours
 
-Art. 7151) 1Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un
+Art. 7152) 1Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un
 recours au département, puis au Tribunal cantonal.
 2
 
@@ -1146,7 +1147,7 @@ d'Etat.
 
 Contraventions
 
-Art. 7352)
+Art. 7353)
 
 1
 
@@ -1165,11 +1166,11 @@ La tentative et la complicité sont punissables.
 
 Procédure pénale
 
-Art. 73a53) L’autorité d’aide sociale a qualité de partie, avec tous les droits
+Art. 73a54) L’autorité d’aide sociale a qualité de partie, avec tous les droits
 rattachés à cette qualité, dans toute procédure pénale traitant d’infractions liées
 à des prestations d’aide sociale touchées indûment.
 
-CHAPITRE 854)
+CHAPITRE 855)
 Dispositions d'exécution, transitoires et finales
 Dispositions
 d'exécution
@@ -1180,7 +1181,7 @@ présente loi.
 Service social
 communal
 
-Art. 7555)
+Art. 7556)
 
 Dispositions
 transitoires
@@ -1191,17 +1192,17 @@ l'entrée en vigueur de la présente loi sont maintenues, à moins qu'elles ne s
 contraires aux dispositions nouvelles. Dans ce cas, elles doivent être adaptées
 sans délai.
 
-49)
+50)
 
 Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 RSN 152.130
-51) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-52) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+52) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+53) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
 45) avec effet au 1er janvier 2011
-53) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 54) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-55) Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-50)
+55) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+56) Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+51)
 
 15
 
@@ -1218,7 +1219,7 @@ Toutefois les décisions de remboursement prises avant l'entrée en vigueur de
 la présente loi sont maintenues.
 Abrogation
 
-Art. 78 La loi sur l'assistance publique, du 2 février 196556), est abrogée.
+Art. 78 La loi sur l'assistance publique, du 2 février 196557), est abrogée.
 
 Référendum et
 entrée en vigueur
@@ -1237,18 +1238,18 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 4 septembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-Disposition transitoire à la modification du 24 janvier 200657)
+Disposition transitoire à la modification du 24 janvier 200658)
 Les communes disposent d'un délai de deux ans dès l'entrée en vigueur de la
 modification du 24 janvier 2006 pour organiser leur action sociale selon le
 nouveau droit.
 
-56)
 57)
+58)
 
 16
 
 RLN III 522
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 
 831.0
 TABLE DES MATIERES
