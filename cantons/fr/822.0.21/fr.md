@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/220325/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/221318/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 822.0.21
 Ordonnance fixant la liste des hôpitaux et des maisons de
 naissance
-du 31.03.2015 (version entrée en vigueur le 01.01.2017)
+du 31.03.2015 (version entrée en vigueur le 01.09.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie, notamment les
@@ -84,7 +84,8 @@ a) Réseau fribourgeois de soins en santé mentale (RFSM);
 b) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
 Morat et Billens;
 c) Privatklinik Meiringen, Meiringen;
-d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup.
+d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup;
+e) Universitäre Psychiatrische Dienste Bern (UPD) AG, Berne.
 2
 L'étendue des mandats de prestations est définie à l'annexe 3.
 
@@ -127,50 +128,80 @@ Elément touché
 
 31.03.2015
 05.12.2016
+30.08.2022
+30.08.2022
+30.08.2022
 
 Acte
 Annexe 1
+Art. 5 al. 1, d)
+Art. 5 al. 1, e)
+Annexe 3
 
 Type de
 modification
 acte de base
+contenu modifié
+modifié
+introduit
 contenu modifié
 
 Entrée en
 vigueur
 01.04.2015
 01.01.2017
+01.09.2022
+01.09.2022
+01.09.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.04.2015
+01.09.2022
+01.09.2022
 01.01.2017
+01.09.2022
 
 Source (ROF depuis 2002)
 
 2015_033
 2016_156
+2022_093
+2022_093
+2022_093
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 1, d)
+Art. 5 al. 1, e)
 Annexe 1
+Annexe 3
 
 Type de
 modification
 acte de base
+modifié
+introduit
+contenu modifié
 contenu modifié
 
 Adoption
 31.03.2015
+30.08.2022
+30.08.2022
 05.12.2016
+30.08.2022
 
 4
 
 2015_033
+2022_093
+2022_093
 2016_156
+2022_093
 
 822.0.21
 
@@ -1131,7 +1162,7 @@ réadaptation
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 ANNEXE 3
 Liste de mandats de prestations pour la psychiatrie (art. 5 al. 2)
@@ -1143,11 +1174,16 @@ Privatklinik Meiringen
 
 eHnv
 
+UPD Berne
+
 Pédopsychiatrie
 (0–17 ans)
 
 Prise en charge
 anorexie–boulimie
+
+Pédopsychiatrie
+(0–18 ans)
 
 Psychiatrie adulte
 (18–64 ans)
