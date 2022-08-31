@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.1"
 title: "Gesetz über den Tourismus"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.1/versions/2630/show_as_json"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.1/versions/3029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19274"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Tourismus
 
-vom 09.02.1996 (Stand 01.01.2015)
+vom 09.02.1996 (Stand 01.09.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -374,7 +374,7 @@ verordnet:
 
 <sup>1</sup> Wer Gäste beherbergt ist verpflichtet, für statistische Zwecke ein Logiernächteregister zu führen.
 
-<sup>2</sup> Die öffentlichen Körperschaften, die natürlichen und juristischen Personen sind auf Anfrage hin verpflichtet, der zuständigen kantonalen Behörde alle für die Analyse der Tourismusbranche notwendigen Auskünfte zu erteilen.
+<sup>2</sup> Die öffentliche Verwaltung, die öffentlichen Körperschaften, die natürlichen und juristischen Personen sind auf Anfrage hin verpflichtet, der zuständigen kantonalen Behörde alle für die Analyse der Tourismusbranche notwendigen Auskünfte zu erteilen. \*
 
 ###### Art. 40a \* Bezeichnung
 
@@ -514,6 +514,7 @@ CSW RO/AGS 1996 f 131, 506 | d 135, 514
 | 08.05.2014 | 01.01.2015 | Art. 40a | eingefügt | BO/Abl. 22/2014, 51/2014 |
 | 08.05.2014 | 01.01.2015 | Titel T1 | eingefügt | BO/Abl. 22/2014, 51/2014 |
 | 08.05.2014 | 01.01.2015 | Art. T1-1 | eingefügt | BO/Abl. 22/2014, 51/2014 |
+| 08.05.2014 | 01.09.2022 | Art. 40 Abs. 2 | geändert | RO/AGS 2022-032, 2022-033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -577,6 +578,7 @@ CSW RO/AGS 1996 f 131, 506 | d 135, 514
 | Art. 37 | 11.10.2007 | 01.05.2008 | aufgehoben | RO/AGS 2008 f 15, 420 \| d 15, 429 |
 | Art. 38 | 11.10.2007 | 01.05.2008 | aufgehoben | RO/AGS 2008 f 15, 420 \| d 15, 429 |
 | Art. 39 | 11.10.2007 | 01.05.2008 | aufgehoben | RO/AGS 2008 f 15, 420 \| d 15, 429 |
+| Art. 40 Abs. 2 | 08.05.2014 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
 | Art. 40a | 08.05.2014 | 01.01.2015 | eingefügt | BO/Abl. 22/2014, 51/2014 |
 | Titel T1 | 08.05.2014 | 01.01.2015 | eingefügt | BO/Abl. 22/2014, 51/2014 |
 | Art. T1-1 | 08.05.2014 | 01.01.2015 | eingefügt | BO/Abl. 22/2014, 51/2014 |
