@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220501-de-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 1. Mai 2022)
+vom 26. Mai 2016 (Stand am 1. September 2022)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -110,6 +110,10 @@ Die Verordnung des Bundesamts für Kommunikation vom 14. Juni 2002[^12] über Fe
 
 Handmobiltelefone mit fortgeschrittenen Rechenfähigkeiten, die der zusätzlichen grundlegenden Anforderung gemäss Artikel 7 Absatz 3 Buchstabe g FAV in Verbindung mit Anhang 1 Ziffer 6 nicht entsprechen, dürfen bis zum 16. März 2022 in Verkehr gebracht werden.
 
+###### Art. 10b[^14] Übergangsbestimmung zur Änderung vom 21. Juli 2022
+
+Funkanlagen, die den zusätzlichen grundlegenden Anforderungen nach Artikel 7 Absatz 3 Buchstaben d–f FAV in Verbindung mit Anhang 1 Ziffern 7–9 unterliegen, diese aber nicht erfüllen, dürfen bis zum 31. Juli 2024 in Verkehr gebracht werden.
+
 ###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 13. Juni 2016 in Kraft.
@@ -120,20 +124,24 @@ Anhang 1
 
 # Anwendbare zusätzliche grundlegende Anforderungen nach Artikel 7 Absatz 3 FAV und die betreffenden Funkanlagen
 
-| Ch. | Betreffende Funkanlagen | Anwendbare zusätzliche grundlegende Anforderungen | Referenz/Quelle |
+| Ziff. | Funkanlagen | Anwendbare zusätzliche grundlegende Anforderungen | Referenz/Quelle |
 |---|---|---|---|
-| 1 | Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2000/637/EG der Kommission vom 22. September 2000 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e) der Richtlinie 1999/5/EG auf Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen Fassung gemäss ABl. L 269 vom 21.10.2000, S. 50 |
-| 2 | Seefunkanlagen, die auf nicht dem Internationalen Übereinkommen vom 1. November 1974[^14] zum Schutz des menschlichen Lebens auf See (SOLAS-Übereinkommen) unterliegenden Schiffen zwecks Teilnahme am weltweiten Seenot‑ und Sicherheitsfunksystem (GMDSS) bestimmt sind | Art. 7 Abs. 3 Bst. g FAV | Beschluss 2013/638/EU der Kommission vom 12. August 2013 über grundlegende Anforderungen an Seefunkanlagen, die auf nicht dem SOLAS-Übereinkommen unterliegenden Schiffen eingesetzt werden und am weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen sollen Fassung gemäss ABl. L 296 vom 7.11.2013, S. 22 |
-| 3 | Lawinenverschüttetensuchgeräte mit einer Betriebsfrequenz von 457 kHz | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2001/148/EG der Kommission vom 21. Februar 2001 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e) der Richtlinie 1999/5/EG auf Lawinenverschüttetensuchgeräte Fassung gemäss ABl. L 55 vom 24.02.2001, S. 65 |
-| 4 | Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS), die auf nicht dem SOLAS‑Übereinkommen unterliegenden Schiffen installiert sind | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2005/53/EG der Kommission vom 25. Januar 2005 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e) der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS) Fassung gemäss ABl. L 22 vom 26.01.2005, S. 14 |
-| 5 | Cospas-Sarsat-Ortungsbaken (406 MHz) | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2005/631/EG der Kommission vom 29. August 2005 über grundlegende Anforderungen in Sinne der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates zur Sicherstellung des Zugangs von Cospas-Sarsat-Ortungsbaken zu Notfalldiensten Fassung gemäss ABl. L 225 vom 31.8.2005, S. 28 |
-| 6 | Handmobiltelefone mit fortgeschrittenen Rechenfähigkeiten | Art. 7, Abs. 3, Bst. g FAV | Delegierte Verordnung (EU) 2019/320 der Kommission vom 12. Dezember 2018 zur Ergänzung der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates hinsichtlich der Anwendung der in Artikel 3 Absatz 3 Buchstabe g der Richtlinie genannten grundlegenden Anforderungen zur Gewährleistung der Anruferstandortbestimmung bei Notrufen über Mobilgeräte Fassung gemäss ABl. L 55 vom 25.2.2019, S. 1 |
+| 1 | Funkanlagen, die der regionalen Vereinbarung vom 18. April 2012[^15] über den Binnenschifffahrtsfunk unterliegen | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2000/637/EG[^16] |
+| 2 | Seefunkanlagen, die auf nicht dem internationalen Übereinkommen vom 1. November 1974[^17] zum Schutz des menschlichen Lebens auf See (SOLAS-Übereinkommen) unterliegenden Schiffen zwecks Teilnahme am weltweiten Seenot‑ und Sicherheitsfunksystem (GMDSS) bestimmt sind | Art. 7 Abs. 3 Bst. g FAV | Beschluss 2013/638/EU[^18] |
+| 3 | Lawinenverschüttetensuchgeräte mit einer Betriebsfrequenz von 457 kHz | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2001/148/EG[^19] |
+| 4 | Funkanlagen des automatischen Schiffs-identifizierungssystems (AIS), die auf nicht dem SOLAS‑Übereinkommen unterliegenden Schiffen installiert sind | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2005/53/EG[^20] |
+| 5 | Cospas-Sarsat-Ortungsbaken<br>(406 MHz) | Art. 7 Abs. 3 Bst. g FAV | Entscheidung 2005/631/EG[^21] |
+| 6 | Handmobiltelefone mit fortgeschrittenen Rechenfähigkeiten | Art. 7 Abs. 3 Bst. g FAV | Delegierte Verordnung (EU) 2019/320[^22] |
+| 7 | Funkanlagen, die direkt oder indirekt mit dem Internet verbunden sind. Ausgenommen sind:– Medizinprodukte nach Art. 2 Abs. 1 der Verordnung (EU) 2017/745[^23], die eine Funkanlage enthalten;– In-vitro-Diagnostika nach Art. 2 Abs. 2 der Verordnung (EU) 2017/746[^24], die eine Funkanlage enthalten. | Art. 7 Abs. 3 Bst. d FAV | Delegierte Verordnung (EU) 2022/30[^25] |
+| 8 | Folgende Funkanlagen, sofern diese personenbezogene Daten verarbeiten können: | Art. 7 Abs. 3 Bst. e FAV | Delegierte Verordnung (EU) 2022/30[^26] |
+|  | – mit dem Internet verbundene Funkanlagen;– Funkanlagen, die ausschliesslich für die Kinderbetreuung konzipiert oder bestimmt sind;– Spielzeug nach der Verordnung des EDI vom 15. August 2012[^27] über die Sicherheit von Spielzeug, die eine Funkanlage enthalten;– Funkanlagen, die ausschliesslich oder nicht ausschliesslich dazu konzipiert oder bestimmt sind, an Folgendem getragen, festgeschnallt oder befestigt zu werden:– einem Teil des menschlichen Körpers, einschliesslich Kopf, Hals, Rumpf, Arme, Hände, Beine und Füsse,– an von Menschen getragenen Kleidungsstücken, einschliesslich Kopfbedeckungen, Handschuhen und Schuhen. Ausgenommen sind:– Medizinprodukte nach Art. 2 Abs. 1 der Verordnung (EU) 2017/745[^28], die eine Funkanlage enthalten;– In-vitro-Diagnostika nach Art. 2 Abs. 2 der Verordnung (EU) 2017/746[^29], die eine Funkanlage enthalten;– Funkanlagen betreffend die Flugsicherheit nach der Verordnung (EU) 2018/1139[^30];– Funkanlagen in Fahrzeugen nach der Verordnung vom 19. Juni 1995[^31] über die technischen Anforderungen an Strassenfahrzeuge;– Mautsysteme mit Funkanlagen nach Art. 2 Abs. 10 der Richtlinie (EU) 2019/520[^32], die eine Funkanlage enthalten. |  |  |
+| 9 | Mit dem Internet verbundene Funkanlagen, welche die Übertragung von Geld, monetären Werten oder sogar virtuellen Währungen gemäss der Definition nach Artikel 2 Buchstabe d der Richtlinie (EU) 2019/713[^33] ermöglichen. Ausgenommen sind:– Medizinprodukte nach Art. 2 Abs. 1 der Verordnung (EU) 2017/745[^34], die eine Funkanlage enthalten;– In-vitro-Diagnostika nach Art. 2 Abs. 2 der Verordnung (EU) 2017/746[^35], die eine Funkanlage enthalten;– Funkanlagen betreffend die Flugsicherheit nach der Verordnung (EU) 2018/1139[^36];– Funkanlagen in Fahrzeugen nach der Verordnung vom 19. Juni 1995[^37] über die technischen Anforderungen an Strassenfahrzeuge;– Mautsysteme mit Funkanlagen nach Art. 2 Abs. 10 der Richtlinie (EU) 2019/520[^38], die eine Funkanlage enthalten. | Art. 7 Abs. 3 Bst. f FAV | Delegierte Verordnung (EU) 2022/30[^39] |
 
 Anhang 2
 
 (Art. 2 Abs. 1)
 
-# Anwendbare technische Vorschriften nach Artikel 3 Absatz 1 FAV für Schnittstellen<sup>[^15]</sup>
+# Anwendbare technische Vorschriften nach Artikel 3 Absatz 1 FAV für Schnittstellen<sup>[^40]</sup>
 
 | Nr. | Titel der technischen Anforderung | Ausgabe |
 |---|---|---|
@@ -146,7 +154,7 @@ Anhang 2
 | RIR0201 | Terrestrische Rundfunksender | 16 |
 | RIR0203 | Funkanwendungen für Programmerstellung und bei Veranstaltungen (PMSE) | 21 |
 | RIR0301 | Punkt-zu-Multipunkt-Richtfunkanlagen | 11 |
-| RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 28 |
+| RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 29 |
 | RIR0501 | Digitale zellulare Telefonie | 18 |
 | RIR0503 | Drahtlose Telefone | 9 |
 | RIR0504 | Funkanlagen für Notfalldienste | 11 |
@@ -173,7 +181,7 @@ Anhang 2
 | RIR1009 | Drahtlose Mikrofonanlagen | 25 |
 | RIR1010 | Breitband-Datenübertragungssysteme | 18 |
 | RIR1011 | Hochfrequenz-Identifikationsanlagen (RFID) | 12 |
-| RIR1012 | Transport- und Verkehrstelematik (TTT) | 15 |
+| RIR1012 | Transport- und Verkehrstelematik (TTT) | 16 |
 | RIR1013 | Drahtlose Audioanlagen | 16 |
 | RIR1021 | Fernsteuern, Fernmessen und Datenübertragung mit höheren Leistungen | 12 |
 | RIR1023 | Ultra-Breitband-Anwendungen (UWB) | 11 |
@@ -189,7 +197,7 @@ Anhang 3
 
 | Anlagen/Anlagentypen | Vorschrift |
 |---|---|
-| UHF PMR mit einer Bandbreite von 25 kHz (Die Bandbreite von 25 kHz im UHF-Frequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt[^16]) | Ohne entsprechende Konzession ist das Betreiben seit dem 1. Januar 2008 nicht mehr erlaubt. |
+| UHF PMR mit einer Bandbreite von 25 kHz (Die Bandbreite von 25 kHz im UHF-Frequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt[^41]) | Ohne entsprechende Konzession ist das Betreiben seit dem 1. Januar 2008 nicht mehr erlaubt. |
 
 Anhang 4
 
@@ -199,7 +207,7 @@ Anhang 4
 
 ## 1 Zulassungsgesuch
 
-- 1.1 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden, muss dem BAKOM ein Gesuch mit dem entsprechenden Formular[^17] und den erforderlichen Unterlagen und Informationen einreichen.
+- 1.1 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden, muss dem BAKOM ein Gesuch mit dem entsprechenden Formular[^42] und den erforderlichen Unterlagen und Informationen einreichen.
 - 1.2 Die Prüfberichte (Art. 14 Abs. 4 Bst. h FAV) betreffend die Anforderungen an die elektromagnetische Verträglichkeit und die Nutzung des Frequenzspektrums (Art. 26 Abs. 3 FAV) müssen von einer anerkannten Prüfstelle nach Artikel 17 FAV ausgestellt werden.
 - 1.3 Gesuchstellerinnen und Gesuchsteller, die sich auf den Prüfbericht oder die Zulassung von Dritten stützen, müssen nachweisen, dass die Funkanlage mit der ursprünglich geprüften oder zugelassenen Funkanlage in allen Punkten übereinstimmt.
 
@@ -211,7 +219,7 @@ Anhang 4
 ## 3 Meldepflicht
 
 - 3.1 Zulassungsinhaberinnen und -inhaber müssen dem BAKOM eine Änderung der Kennzeichnung (Art. 18 Abs. 4 FAV), der Firmenbezeichnung oder der Adresse vorgängig melden; wird eine juristische Person aufgelöst, so muss dies dem BAKOM ebenfalls vorgängig gemeldet werden.
-- 3.2 Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular[^18] melden. Das BAKOM entscheidet so rasch wie möglich, ob die geplanten Änderungen eine neue Zulassung erfordern.
+- 3.2 Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular[^43] melden. Das BAKOM entscheidet so rasch wie möglich, ob die geplanten Änderungen eine neue Zulassung erfordern.
 
 ## 4 Dauer der Zulassung
 
@@ -233,7 +241,7 @@ Anhang 5
 
 (Art. 4 Abs. 2 und Art. 6)
 
-# Verschiedene technische und administrative Vorschriften[^19]
+# Verschiedene technische und administrative Vorschriften[^44]
 
 | Nr. | Titel der technischen Anforderung | Ausgabe |
 |---|---|---|
@@ -258,7 +266,7 @@ Anhang 6
 
 <sup>4</sup> Für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 FAV trägt, enthält es neben oder unter dem Symbol gemäss Absatz 2 die Abkürzung der Staaten in denen Betriebsbeschränkungen vorhanden sind.
 
-<sup>5</sup> Die Abkürzungen der Staaten gemäss Absatz 4 sind im Anhang II der Durchführungsverordnung (EU) 2017/1354[^20]; sie werden ergänzt durch die folgenden Staaten:
+<sup>5</sup> Die Abkürzungen der Staaten gemäss Absatz 4 sind im Anhang II der Durchführungsverordnung (EU) 2017/1354[^45]; sie werden ergänzt durch die folgenden Staaten:
 
 - a. Schweiz: CH;
 - b. Liechtenstein: LI;
@@ -290,10 +298,35 @@ Anhang 6
 [^11]: Fassung gemäss Ziff. I der V des BAKOM vom 5. Juli 2021, in Kraft seit 1. Sept. 2021 (AS 2021 475).
 [^12]: [AS 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
 [^13]: Eingefügt durch Ziff. I der V des BAKOM vom 12. Nov. 2019 (AS 2019 4241). Fassung gemäss Ziff. I der V des BAKOM vom 27. Juli 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3563).
-[^14]: SR 0.747.363.33
-[^15]: Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
-[^16]: Siehe Anhang 2.
-[^17]: Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
-[^18]: Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
-[^19]: Die technischen und administrativen Vorschriften können kostenlos bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
-[^20]: Durchführungsverordnung (EU) 2017/1354 der Kommission vom 20. Juli 2017 zur Festlegung der Aufmachung von Informationen gemäss Artikel 10 Absatz 10 der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 190 vom 21.7.2017, S. 7.
+[^14]: Eingefügt durch Ziff. I der V des BAKOM vom 21. Juli 2022, in Kraft seit 1. Sept. 2022 (AS 2022 437).
+[^15]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter www.rainwat.bipt.be > Arrangement abgerufen werden.
+[^16]: 2000/637/EG: Entscheidung der Kommission vom 22. September 2000 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG auf Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 50.
+[^17]: SR 0.747.363.33
+[^18]: 2013/638/EU: Beschluss der Kommission vom 12. August 2013 über grundlegende Anforderungen an Seefunkanlagen, die auf nicht dem SOLAS-Übereinkommen unterliegenden Schiffen eingesetzt werden und am weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen sollen, Fassung gemäss ABl. L 296 vom 7.11.2013, S. 22.
+[^19]: 2001/148/EG: Entscheidung der Kommission vom 21. Februar 2001 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG auf Lawinenverschüttetensuchgeräte, Fassung gemäss ABl. L 55 vom 24.02.2001, S. 65.
+[^20]: 2005/53/EG: Entscheidung der Kommission vom 25. Januar 2005 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS), Fassung gemäss ABl. L 22 vom 26.01.2005, S. 14.
+[^21]: 2005/631/EG: Entscheidung der Kommission vom 29. August 2005 über grundlegende Anforderungen in Sinne der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates zur Sicherstellung des Zugangs von Cospas-Sarsat-Ortungsbaken zu Notfalldiensten, Fassung gemäss ABl. L 225 vom 31.8.2005, S. 28.
+[^22]: Delegierte Verordnung (EU) 2019/320 der Kommission vom 12. Dezember 2018 zur Ergänzung der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates hinsichtlich der Anwendung der in Artikel 3 Absatz 3 Buchstabe g der Richtlinie genannten grundlegenden Anforderungen zur Gewährleistung der Anruferstandortbestimmung bei Notrufen über Mobilgeräte, Fassung gemäss ABl. L 55 vom 25.2.2019, S. 1.
+[^23]: Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates, ABl. L 117 vom 5.5.2017, S. 1; zuletzt geändert durch die Verordnung (EU) 2020/561, ABl. L 130 vom 24.4.2020, S. 18.
+[^24]: Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission, ABl. L 117 vom 5.5.2017, S. 176; zuletzt geändert durch die Verordnung (EU) 2022/112, ABl. L 19 vom 28.1.2022, S. 3.
+[^25]: Delegierte Verordnung (EU) 2022/30 der Kommission vom 29. Oktober 2021 zur Ergänzung der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates im Hinblick auf die Anwendung der grundlegenden Anforderungen, auf die in Artikel 3 Absatz 3 Buchstaben d, e und f der Richtlinie Bezug genommen wird, Fassung gemäss ABl. L 7 vom 12.1.2022, S. 6.
+[^26]: Siehe Fussnote zu Ziff. 7
+[^27]: SR 817.023.11
+[^28]: Siehe Fussnote zu Ziff. 7
+[^29]: Siehe Fussnote zu Ziff. 7
+[^30]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, in der für die Schweiz verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (SR 0.748.127.192.68).
+[^31]: SR 741.41
+[^32]: Richtlinie (EU) 2019/520 des Europäischen Parlaments und des Rates vom 19. März 2019 über die Interoperabilität elektronischer Mautsysteme und die Erleichterung des grenzüberschreitenden Informationsaustauschs über die Nichtzahlung von Strassenbenutzungsgebühren in der Union; zuletzt geändert durch die Richtlinie (EU) 2022/362, ABl. L 69 vom 4.3.2022, S. 1.
+[^33]: Richtlinie (EU) 2019/713 des Europäischen Parlaments und des Rates vom 17. April 2019 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, Fassung gemäss ABl. L 123 vom 10.5.2019, S. 18.
+[^34]: Siehe Fussnote zu Ziff. 7
+[^35]: Siehe Fussnote zu Ziff. 7
+[^36]: Siehe Fussnote zu Ziff. 8
+[^37]: Siehe Fussnote zu Ziff. 8
+[^38]: Siehe Fussnote zu Ziff. 8
+[^39]: Siehe Fussnote zu Ziff. 7
+[^40]: Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
+[^41]: Siehe Anhang 2.
+[^42]: Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
+[^43]: Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
+[^44]: Die technischen und administrativen Vorschriften können kostenlos bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
+[^45]: Durchführungsverordnung (EU) 2017/1354 der Kommission vom 20. Juli 2017 zur Festlegung der Aufmachung von Informationen gemäss Artikel 10 Absatz 10 der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 190 vom 21.7.2017, S. 7.
