@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "421.100"
 title: "Legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli istituti di ricerca"
 lang: "it"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206706/it"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220779/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22915"
 format: "pdf"
 ---
 
 421.100
-
 Legge
 sull’Università della Svizzera italiana, sulla Scuola universitaria
 professionale della Svizzera italiana e sugli istituti di ricerca1
@@ -124,8 +123,7 @@ b) si esprime sul grado di raggiungimento degli obiettivi della politica univers
 verificando in particolare il rispetto dei contratti di prestazioni.
 2A tale proposito, la Commissione di controllo allestisce rapporti specifici all’attenzione della
 Commissione speciale scolastica.
-3Il Consiglio di Stato informa annualmente la Commissione di controllo sugli esiti della vigilanza
-diretta, come pure ogniqualvolta essa ne faccia esplicita richiesta. La Commissione può esigere in
+
 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU 2002,
 247; BU 2006, 14; BU 2006, 134; BU 2009, 201; BU 2010, 279; BU 2014, 107.
 9 Lett. modificata dalla L 11.12.2017; in vigore dal 1.3.2018 - BU 2018, 59.
@@ -136,8 +134,11 @@ Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; preced
 2
 
 421.100
+3Il Consiglio di Stato informa annualmente la Commissione di controllo sugli esiti della vigilanza
+diretta, come pure ogniqualvolta essa ne faccia esplicita richiesta. La Commissione può esigere in
 ogni tempo dal Consiglio di Stato, dall’Amministrazione e dai competenti organi di USI e SUPSI le
 spiegazioni e i documenti che le occorrono per l’assolvimento dei suoi compiti.
+
 Libertà di insegnamento e di ricerca12
 Art. 4
 È garantita la libertà di insegnamento e di ricerca.
@@ -182,9 +183,6 @@ SUPSI e i direttori di dipartimento sono sentiti senza diritto di voto su questi
 loro attività.
 3bisI membri nominati dal Consiglio di Stato dei consigli dell’USI e della SUPSI possono rimanere in
 carica per un periodo massimo di 12 anni.
-4I membri designati dal Consiglio di Stato non possono svolgere attività presso l’USI o la SUPSI.
-5Ogni consiglio adotta un proprio regolamento interno di funzionamento.
-Consigli di facoltà o di dipartimento
 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
 Art. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
 14 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
@@ -204,6 +202,10 @@ Art. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
 3
 
 421.100
+4I membri designati dal Consiglio di Stato non possono svolgere attività presso l’USI o la SUPSI.
+5Ogni consiglio adotta un proprio regolamento interno di funzionamento.
+
+Consigli di facoltà o di dipartimento
 1Gli statuti dell’USI e della SUPSI definiscono la composizione e le competenze dei
 Art. 921
 rispettivi consigli di facoltà o di dipartimento.
@@ -211,7 +213,6 @@ rispettivi consigli di facoltà o di dipartimento.
 del corpo intermedio, del restante personale e degli studenti alla gestione e allo sviluppo della facoltà
 o dipartimento. A tale scopo essi sono composti di rappresentanti di queste componenti eletti dai
 rispettivi corpi.
-
 Rapporti con docenti, ricercatori e dipendenti
 Art. 1022 1I rapporti dell’USI, della SUPSI e degli istituti loro affiliati con i docenti, i ricercatori e gli
 altri dipendenti sono retti dal diritto privato. Si applica il Codice delle obbligazioni. È garantita la
@@ -249,27 +250,28 @@ accordi internazionali e intercantonali;
 b) per tenere conto della capienza di strutture e sussidi didattici, oltre la quale sarebbe
 compromessa la qualità dell’insegnamento;
 c) per mantenere ragionevoli proporzioni tra utenti di diversa provenienza.
-Art. 11a
+Condizioni particolari per studi sanitari
 
-…26
-
-Affiliazione di istituzioni create da terzi27
-a) Affiliazione
-21 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU 2002,
+Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU 2002,
 247; BU 2006, 14.
 22 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
 14.
 23 Art. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
 24 Cpv. introdotto dalla L 21.2.2018; in vigore dal 1.7.2018 - BU 2018, 137.
 25 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
-26 Art. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2014,
-107.
-27 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente
-modifica: BU 2015, 9.
+21
 
 4
 
 421.100
+Art. 11a26 1Gli studenti dei corsi di laurea triennali (bachelor) in cure infermieristiche, in ergoterapia
+e in fisioterapia della SUPSI ricevono, nei casi di particolare interesse pubblico, la stessa
+retribuzione stabilita dal Consiglio di Stato per gli studenti delle Scuole sanitarie e sociali gestite
+dalla Divisione della formazione professionale del Cantone.
+2Gli aspetti amministrativi legati al versamento delle indennità sono assicurati dai servizi competenti
+dell’Amministrazione cantonale.
+Affiliazione di istituzioni create da terzi27
+a) Affiliazione
 Art. 1228 1Facoltà, dipartimenti o istituti retti e finanziati da terzi possono essere affiliati all’USI o
 alla SUPSI se:
 a) soddisfano i principi della presente legge e si inseriscono nella politica universitaria cantonale;
@@ -303,18 +305,12 @@ c) dalla Facoltà di comunicazione, cultura e società;34
 d) dalla Facoltà di scienze informatiche e dall’affiliato Istituto Ricerche Solari;35
 e) dalla Facoltà di scienze biomediche e dagli affiliati Istituto di ricerca in biomedicina e Istituto
 oncologico di ricerca.36
-2La SUPSI è costituita di dipartimenti con cicli di studio nei settori:37
-a) della costruzione e del territorio;
-b) dell’informatica, dell’elettronica e delle tecnologie di produzione;
-c) dell’arte applicata;
-d) dell’economia;
-e) del lavoro sociale;
-f) del teatro;38
-g) della musica;39
-h) delle formazioni sanitarie;40
-i)
-della formazione dei docenti (Alta scuola pedagogica).41
-Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
+
+Art. reintrodotto dalla L 23.2.2022; in vigore dal 1.9.2022 - BU 2022, 115; precedenti modifiche: BU
+2014, 107; BU 2016, 251.
+27 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente
+modifica: BU 2015, 9.
+28 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
 14.
 29 Cpv. introdotto dalla L 24.11.2014; in vigore dal 1.2.2015 - BU 2015, 9.
 30 Cpv. introdotto dalla L 24.11.2014; in vigore dal 1.2.2015 - BU 2015, 9.
@@ -326,18 +322,24 @@ Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; preced
 35 Lett. modificata dalla L 18.2.2020; in vigore dal 1.1.2021 - BU 2020, 147.
 36 Cpv. modificato dalla L 10.10.2016; in vigore dal 1.1.2017 - BU 2016, 484; precedenti modifiche: BU
 2010, 208; BU 2015, 9.
-37 Cpv. introdotto dalla lett. a) alla lett. e) dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
-38 Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 161.
-39 Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 162.
-40 Lett. introdotta dalla L 19.6.2006; in vigore dal 18.8.2006 - BU 2006, 297 e 309.
-41 Lett. introdotta dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 201.
-28
+26
 
 5
 
 421.100
-3Per il settore della formazione dei docenti, i rapporti con le scuole del territorio e con gli uffici
+2La SUPSI è costituita di dipartimenti con cicli di studio nei settori:37
 
+a) della costruzione e del territorio;
+b) dell’informatica, dell’elettronica e delle tecnologie di produzione;
+c) dell’arte applicata;
+d) dell’economia;
+e) del lavoro sociale;
+f) del teatro;38
+g) della musica;39
+h) delle formazioni sanitarie;40
+i)
+della formazione dei docenti (Alta scuola pedagogica).41
+3Per il settore della formazione dei docenti, i rapporti con le scuole del territorio e con gli uffici
 scolastici sono retti da un’apposita Convenzione stipulata fra il Dipartimento competente e la SUPSI.
 La Convenzione stabilisce le modalità di cooperazione negli ambiti seguenti:
 a) svolgimento delle pratiche professionali e della parte applicativa della formazione;
@@ -374,6 +376,25 @@ erogano titoli accademici, specificandone lo status di accreditamento.
 10In caso di abuso della denominazione sono applicabili le sanzioni penali previste dalla legge
 federale. L’azione penale compete al Ministero pubblico.47
 Proprietà intellettuale
+Cpv. introdotto dalla lett. a) alla lett. e) dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
+Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 161.
+39 Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 162.
+40 Lett. introdotta dalla L 19.6.2006; in vigore dal 18.8.2006 - BU 2006, 297 e 309.
+41 Lett. introdotta dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 201.
+42 Cpv. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU
+2009, 201.
+43 Art. modificato dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107; precedenti modifiche: BU
+2002, 247; BU 2006, 14; BU 2009, 27.
+44 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
+45 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
+46 Cpv. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
+47 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
+37
+38
+
+6
+
+421.100
 Art. 14a48 1L’USI e la SUPSI sono titolari dei diritti di proprietà intellettuali di tutte le creazioni
 intellettuali tecniche e di risultati di ricerca ottenuti da dipendenti nell’esercizio della loro attività.
 2L’USI e la SUPSI prendono provvedimenti per valorizzare i risultati delle ricerche, segnatamente
@@ -386,25 +407,9 @@ i dettagli.
 Art. 15
 
 …49
-
-Cpv. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU
-2009, 201.
-43 Art. modificato dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107; precedenti modifiche: BU
-2002, 247; BU 2006, 14; BU 2009, 27.
-44 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
-45 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
-46 Cpv. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
-47 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
-48 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
-14.
-49 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14 e 134.
-42
-
-6
-
-421.100
 TITOLO II50
 Istituti di ricerca
+
 Istituti di ricerca51
 Art. 1652 1Nell’ambito della politica universitaria il Cantone promuove la ricerca scientifica in
 discipline non presenti all’USI o alla SUPSI sostenendo istituti pubblici o privati di riconosciuta
@@ -432,20 +437,10 @@ Ricorso al Tribunale cantonale amministrativo
 Art. 1857 1È data facoltà di ricorso al Tribunale cantonale amministrativo:
 a) contro tutte le decisioni rese dal Consiglio di Stato in applicazione della legge e del
 regolamento;
-b) contro le decisioni relative ai rapporti con gli studenti, gli uditori e gli altri utenti, ivi comprese
-quelle sull’ammissione agli studi e le immatricolazioni, emanate in ultima istanza secondo gli
-statuti o i regolamenti interni dagli organi o dalle autorità dell’USI e della SUPSI.
-2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
-3In materia di voti e promozioni e in genere di valutazioni delle prestazioni di studenti e uditori, il
-ricorso deve essere presentato entro 30 giorni dall’intimazione della decisione impugnata e i termini
-stabiliti dalla legge o fissati dal giudice non sono sospesi dalle ferie giudiziarie.
-Art. 19
-Art. 20
-
-...58
-...59
-
-Titolo modificato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedente modifica: BU
+Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
+14.
+49 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14 e 134.
+50 Titolo modificato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedente modifica: BU
 1997, 223.
 51 Nota marginale modificata dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedente
 modifica: BU 1997, 223.
@@ -458,20 +453,29 @@ modifica: BU 1997, 223.
 56 Titolo introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
 57 Art. reintrodotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU
 1997, 223; BU 2002, 247; BU 2006, 14; BU 2006, 134.
-58 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
-223; BU 2002, 247.
-59 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; introdotto dalla L 11.3.1997: BU
-1997, 223.
-50
+48
 
 7
 
 421.100
+b)
+
+contro le decisioni relative ai rapporti con gli studenti, gli uditori e gli altri utenti, ivi comprese
+quelle sull’ammissione agli studi e le immatricolazioni, emanate in ultima istanza secondo gli
+statuti o i regolamenti interni dagli organi o dalle autorità dell’USI e della SUPSI.
+2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
+3In materia di voti e promozioni e in genere di valutazioni delle prestazioni di studenti e uditori, il
+ricorso deve essere presentato entro 30 giorni dall’intimazione della decisione impugnata e i termini
+stabiliti dalla legge o fissati dal giudice non sono sospesi dalle ferie giudiziarie.
+Art. 19
+Art. 20
 Art. 21
 Art. 22-25
 Art. 26
 Art. 26a
 
+...58
+...59
 ...60
 ...61
 ...62
@@ -494,6 +498,10 @@ Pubblicata nel BU 1995, 545.
 
 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
 223; BU 2002, 247.
+59 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; introdotto dalla L 11.3.1997: BU
+1997, 223.
+60 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
+223; BU 2002, 247.
 61 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; introdotto dalla L 11.3.1997: BU
 1997, 223.
 62 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
@@ -505,6 +513,6 @@ Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; preceden
 107.
 66 Art. modificato dalla L 11.3.1997; in vigore dal 1.5.1997 - BU 1997, 223.
 67 Entrata in vigore: 10 novembre 1995 - BU 1995, 545.
-60
+58
 
 8
