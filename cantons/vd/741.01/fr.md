@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "741.01"
 title: "LOI sur la circulation routière"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/805954fb-0c67-442f-bf99-c3d6bd0a4a65/html"
+version: "2022-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/741.01?id=24abb07d-5f46-4e6b-9c55-1836787a51ae"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20467"
 format: "portal-html"
 ---
@@ -153,6 +153,14 @@ décrète
 
 <sup>1</sup> Les assistants de sécurité publique sont compétents pour constater et dénoncer les contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités, ainsi que pour appliquer la procédure d'amendes d'ordre pour ces contraventions.
 
+<sup>2</sup> En outre, sous l'autorité d'un corps de police, ils peuvent, selon les dispositions des lois fédérales, constater et dénoncer des infractions à la limitation de vitesse en tant qu'opérateur radar.
+
+<sup>3</sup> Les tâches de l'opérateur radar sont les suivantes :
+
+- a. mettre en place l'installation;
+- b. surveiller son bon fonctionnement;
+- c. procéder au retrait de l'installation en fin d'utilisation.
+
 # Chapitre III Autorités de répression
 
 ###### Art. 13 Dispositions générales[^30]
@@ -230,7 +238,7 @@ décrète
 - 1. par les policiers de la police cantonale sur tout le territoire cantonal ;
 - 2. par les policiers de la police communale dans les limites de leurs compétences territoriales définies par l'article 12.
 
-<sup>2</sup> La procédure d'amendes d'ordre peut en outre être appliquée par des assistants de sécurité publique pour les contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités dans les communes qui en disposent.
+<sup>2</sup> La procédure d'amendes d'ordre peut en outre être appliquée par des assistants de sécurité publique, dans les communes qui en disposent, pour les contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités ainsi que pour les infractions à la limitation de vitesse constatées par radar.
 
 ###### Art. 25 b) Répartition des amendes d'ordre ; dénonciation[^43]
 
@@ -310,7 +318,7 @@ décrète
 [^39]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^40]: Historique: Modif. 10 du 06.05.2008 (Abrogation Art. 22; entrée en vigueur au 01.01.2009)
 [^41]: Historique: Modif. 10 du 06.05.2008 (Abrogation Art. 23; entrée en vigueur au 01.01.2009)
-[^42]: Historique: Modif. 7 du 20.06.1994 (Modification Al. 2; entrée en vigueur au 01.09.1994) / Modif. 13 du 13.09.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012) / Modif. 17 du 24.05.2022 (Introduction Art. 12b, Al. 2-3; entrée en vigueur au 01.09.2022; Modification Al. 2; entrée en vigueur au 01.09.2022)
+[^42]: Historique: Modif. 7 du 20.06.1994 (Modification Al. 2; entrée en vigueur au 01.09.1994) / Modif. 13 du 13.09.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012) / Modif. 17 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 01.09.2022)
 [^43]: Historique: Modif. 7 du 20.06.1994 (Modification Art. 25; entrée en vigueur au 01.09.1994) / Modif. 13 du 13.09.2011 (Abrogation Al. 1; entrée en vigueur au 01.01.2012; Modification Al. 2; entrée en vigueur au 01.01.2012)
 [^44]: Historique: Modif. 3 du 26.05.1986 (Introduction Art. 26a; entrée en vigueur au 29.07.1986)
 [^45]: Historique: Modif. 10 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 14 du 26.11.2013 (Modification Al. 1; entrée en vigueur au 01.03.2014)
