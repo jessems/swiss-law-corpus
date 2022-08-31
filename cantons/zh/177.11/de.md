@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://zh.odat.ch/cc/177.11-117.html"
+version: "2022-09-01"
+source: "https://zh.odat.ch/cc/177.11-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -329,9 +329,9 @@ Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern s
 
 ### 1. Teuerungszulagen
 
-###### § 42[^8] Grundsatz und Vollzug
+###### § 42 Grundsatz und Vollzug
 
-<sup>1</sup> Der Regierungsrat setzt jeweils gemäss dem Stand des Landesindexes der Konsumentenpreise vom September die Teuerungszulage auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt dabei angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.
+<sup>1</sup> Der Regierungsrat setzt die Teuerungszulage jeweils gemäss dem Stand des Landesindexes der Konsumentenpreise vom August auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt dabei angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.[^16]
 
 <sup>2</sup> Über die Teuerungszulage hinaus kann der Regierungsrat eine Reallohnerhöhung gewähren, wenn dies aufgrund der Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich oder aufgrund reduzierter Teuerungszulagen der Vorjahre als angemessen erscheint.
 
@@ -343,13 +343,13 @@ Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern s
 
 ###### § 43[^15] Massgebendes Recht
 
-Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^16] und dem hierzu erlassenen kantonalen Einführungsrecht[^17].
+Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^17] und dem hierzu erlassenen kantonalen Einführungsrecht[^18].
 
 ###### § 44[^12]
 
 ## E. Mitsprache
 
-###### § 45[^18] Anerkennung und Mitsprache der Personalverbände
+###### § 45[^19] Anerkennung und Mitsprache der Personalverbände
 
 <sup>1</sup> Der Regierungsrat anerkennt Personalverbände als ständige Verhandlungspartner in personalpolitischen Fragen, sofern sie eigene Rechtspersönlichkeit haben, repräsentativ sind und sich loyal verhalten.
 
@@ -413,11 +413,11 @@ Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Fa
 
 Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit erforderlich ergänzende Bestimmungen, insbesondere hinsichtlich der Grösse und Zusammensetzung sowie des Wahlverfahrens.
 
-###### § 51[^18] Besondere Informations- und Mitwirkungsrechte
+###### § 51[^19] Besondere Informations- und Mitwirkungsrechte
 
-Die besonderen Informations- und Mitwirkungsrechte des Personals und der Personalausschüsse in Fragen der Arbeitssicherheit und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern, bei der Schliessung von Ämtern oder Teilen davon sowie beim Anschluss an eine Einrichtung der beruflichen Vorsorge und bei der Auflösung eines Anschlussvertrages richten sich nach dem Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben[^19].
+Die besonderen Informations- und Mitwirkungsrechte des Personals und der Personalausschüsse in Fragen der Arbeitssicherheit und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern, bei der Schliessung von Ämtern oder Teilen davon sowie beim Anschluss an eine Einrichtung der beruflichen Vorsorge und bei der Auflösung eines Anschlussvertrages richten sich nach dem Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben[^20].
 
-###### § 51a[^20] Austausch mit dem Personal
+###### § 51a[^21] Austausch mit dem Personal
 
 <sup>1</sup> Die ständigen Verhandlungspartner erhalten für den Austausch mit dem Personal Zutritt zu kantonalen Verwaltungs- und Betriebsgebäuden sowie zu kantonalen Mittel- und Berufsfachschulen. Der Regierungsrat regelt die Einzelheiten.
 
@@ -435,7 +435,7 @@ Die besonderen Informations- und Mitwirkungsrechte des Personals und der Persona
 
 ###### § 53 Inkrafttreten, Aufhebung früheren Rechts
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^21] am 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^22] am 1. Juli 1999 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung über das Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege vom 15. Mai 1991 aufgehoben.
 
@@ -445,7 +445,15 @@ Die besonderen Informations- und Mitwirkungsrechte des Personals und der Persona
 
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits entstanden, bleiben bestehen.
 
-# Anhang[^22]
+# Übergangsbestimmungen zur Änderung vom 16. März 2022
+
+(OS 77, 395)
+
+- I. Bei Anstellungsverhältnissen, die vor Inkrafttreten der Änderung aufgelöst werden, beurteilt sich die Abfindung nach dem bisherigen Recht.
+- II. Auf Rückstufungen, die vor Inkrafttreten der Änderung eingeleitet wurden, bleibt das bisherige Recht anwendbar.
+- III. Im Jahr des Inkrafttretens der Änderung wird für die Bemessung der Teuerungszulage auf die Veränderung des Stands des Landesindexes der Konsumentenpreise zwischen September des Vorjahres und August des aktuellen Jahres abgestellt.
+
+# Anhang[^23]
 
 ## Mindest- und Höchstbeträge der Lohnklassen
 
@@ -500,13 +508,14 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 [^13]: SR 151.1.
 [^14]: Redaktionell berichtigt.
 [^15]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
-[^16]: SR 836.2.
-[^17]: LS 836.1, LS 836.11.
-[^18]: Fassung gemäss RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04). In Kraft seit 1. Juli 2022.
-[^19]: SR 822.14.
-[^20]: Eingefügt durch RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04). In Kraft seit 1. Juli 2022.
-[^21]: Genehmigt am 22. März 1999.
-[^22]: Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 2; ABl 2021-11-05). In Kraft seit 1. Januar 2022.
-[^23]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^24]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^25]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^16]: Fassung gemäss RRB vom 16. März 2022 (OS 77, 395; ABl 2022-03-25). In Kraft seit 1. September 2022.
+[^17]: SR 836.2.
+[^18]: LS 836.1, LS 836.11.
+[^19]: Fassung gemäss RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04). In Kraft seit 1. Juli 2022.
+[^20]: SR 822.14.
+[^21]: Eingefügt durch RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04). In Kraft seit 1. Juli 2022.
+[^22]: Genehmigt am 22. März 1999.
+[^23]: Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 2; ABl 2021-11-05). In Kraft seit 1. Januar 2022.
+[^24]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^25]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^26]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
