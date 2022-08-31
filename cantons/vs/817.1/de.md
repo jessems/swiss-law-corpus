@@ -3,677 +3,268 @@ jurisdiction: "VS"
 number: "817.1"
 title: "Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/98526/de"
+version: "2022-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/817.1/versions/3027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19300"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.1
 
-Gesetz
-betreffend die Anwendung des
-Bundesgesetzes über Lebensmittel und
-Gebrauchsgegenstände
-vom 21.05.1996 (Stand 01.06.2016)
+Gesetz<br>betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände
+
+vom 21.05.1996 (Stand 01.09.2022)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (LMG);
-eingesehen den Milchwirtschaftsbeschluss vom 16. Dezember 1988 (MWB
-1988);
-eingesehen die Artikel 31 Absatz 3 Buchstabe a, 42 Absatz 2, 54 und 58
-der Kantonsverfassung;
+
+eingesehen den Milchwirtschaftsbeschluss vom 16. Dezember 1988 (MWB 1988);
+
+eingesehen die Artikel 31 Absatz 3 Buchstabe a, 42 Absatz 2, 54 und 58 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Zweck und Geltungsbereich
-Art. 1
+# 1 Zweck und Geltungsbereich
 
-Zweck
+###### Art. 1 Zweck
 
-Das vorliegende Gesetz bestimmt die Anwendungsmodalitäten des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992. *
-1
+<sup>1</sup> Das vorliegende Gesetz bestimmt die Anwendungsmodalitäten des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992. \*
 
-2 Organisation
-Art. 2
+# 2 Organisation
 
-Staatsrat
+###### Art. 2 Staatsrat
 
-Der Staatsrat ergreift die notwendigen Massnahmen zur Ausführung dieses Gesetzes sowie diejenigen, die das Bundesgesetz den Kantonen überträgt.
-1
+<sup>1</sup> Der Staatsrat ergreift die notwendigen Massnahmen zur Ausführung dieses Gesetzes sowie diejenigen, die das Bundesgesetz den Kantonen überträgt.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1<sup>bis</sup></sup> Er ernennt einen Kantonschemiker, einen Kantonstierarzt sowie die notwendige Anzahl Lebensmittelinspektoren und -kontrolleure, amtlicher Tierärzte und amtlicher Fachassistenten. \*
 
-1
+<sup>2</sup> Er regelt die Zusammenarbeit zwischen dem Kantonschemiker, dem Kantonstierarzt und der mit der Landwirtschaft beauftragten Dienststelle. \*
 
-817.1
-Er ernennt einen Kantonschemiker, einen Kantonstierarzt sowie die notwendige Anzahl Lebensmittelinspektoren und -kontrolleure, amtlicher
-Tierärzte und amtlicher Fachassistenten. *
-1bis
+<sup>3</sup> Er übt die Oberaufsicht, unter Vorbehalt des Bundesrechtes, aus.
 
-Er regelt die Zusammenarbeit zwischen dem Kantonschemiker, dem
-Kantonstierarzt und der mit der Landwirtschaft beauftragten Dienststelle. *
-2
+###### Art. 2a \* Statut
 
-3
+<sup>1</sup> Das Statut des Kantonschemikers, des Kantonstierarztes, der Lebensmittelinspektoren und -kontrolleure sowie der amtlichen Tierärzte und amtlichen Fachassistenten wird durch das Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis geregelt.
 
-Er übt die Oberaufsicht, unter Vorbehalt des Bundesrechtes, aus.
+###### Art. 3 Kantonschemiker
 
-Art. 2a *
+<sup>1</sup> Der Kantonschemiker leitet, unter Vorbehalt der Kompetenzen des Kantonstierarztes, die Kontrolle der Lebensmittel. \*
 
-Statut
+<sup>2</sup> Er versieht insbesondere folgende Aufgaben:
 
-Das Statut des Kantonschemikers, des Kantonstierarztes, der Lebensmittelinspektoren und -kontrolleure sowie der amtlichen Tierärzte und amtlichen Fachassistenten wird durch das Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis geregelt.
-1
+- a) er leitet das kantonale Laboratorium und koordiniert die Tätigkeit der Lebensmittelinspektoren und Lebensmittelkontrolleure;
+- b) er führt Kontrollen durch (Inspektionen, Probenerhebungen, Untersuchungen und Beanstandungen) im Sinne von Artikel 24 und folgende LMG;
+- c) er trifft die in den Artikeln 28 bis 31 LMG vorgeschriebenen Massnahmen;
+- d) er sorgt für die Ausbildung der Lebensmittelinspektoren und Lebensmittelkontrolleure und organisiert die Prüfungen zum Erwerb von Bescheinigungen und Fähigkeitsausweisen;
+- e) er informiert die Öffentlichkeit und empfiehlt der Bevölkerung, wie sie sich verhalten soll, wenn die Gesundheit einer unbestimmten Zahl von Konsumenten gefährdet ist;
+- f) er kann mittels dem kantonalem Laboratorium Analysen auf Anfrage des Kantonstierarztes, der öffentlichen Hand oder Dritter durchführen.
 
-Art. 3
+###### Art. 4 Kantonstierarzt
 
-Kantonschemiker
+<sup>1</sup> Der Kantonstierarzt leitet die Kontrolle im Bereich der Haltung und Schlachtung der Tiere. \*
 
-Der Kantonschemiker leitet, unter Vorbehalt der Kompetenzen des
-Kantonstierarztes, die Kontrolle der Lebensmittel. *
-1
+<sup>2</sup> Wenn die Schlachtung und die Fleischverarbeitung in denselben Gebäulichkeiten vorgenommen werden, obliegt die Kontrolle der Fleischverarbeitung dem Kantonstierarzt.
 
-2
+<sup>3</sup> Er versieht in seinem Tätigkeitsbereich die Aufgaben von Artikel 3 Absatz 3.
 
-Er versieht insbesondere folgende Aufgaben:
+<sup>4</sup> Er versieht die in Artikel 54 der Bundesverordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005 (VSFK) vorgeschriebenen Aufgaben. \*
 
-a)
-b)
+<sup>5</sup> Er koordiniert die Tätigkeit der amtlichen Tierärzte und amtlichen Fachassistenten. \*
 
-c)
-d)
+###### Art. 5 Inspektoren und Kontrolleure
 
-e)
+<sup>1</sup> Die Lebensmittelinspektoren und -kontrolleure, die amtlichen Tierärzte und amtlichen Fachassistenten führen die Kontrollaufgaben aus, die ihnen vom Kantonschemiker beziehungsweise vom Kantonstierarzt übertragen werden. \*
 
-f)
+<sup>2</sup> Sie treffen die von den Artikeln 28 bis 30 LMG vorgeschriebenen Massnahmen und teilen ihre Entscheide unverzüglich dem Kantonschemiker beziehungsweise dem Kantonstierarzt mit.
 
-er leitet das kantonale Laboratorium und koordiniert die Tätigkeit der
-Lebensmittelinspektoren und Lebensmittelkontrolleure;
-er führt Kontrollen durch (Inspektionen, Probenerhebungen, Untersuchungen und Beanstandungen) im Sinne von Artikel 24 und folgende
-LMG;
-er trifft die in den Artikeln 28 bis 31 LMG vorgeschriebenen Massnahmen;
-er sorgt für die Ausbildung der Lebensmittelinspektoren und Lebensmittelkontrolleure und organisiert die Prüfungen zum Erwerb von Bescheinigungen und Fähigkeitsausweisen;
-er informiert die Öffentlichkeit und empfiehlt der Bevölkerung, wie sie
-sich verhalten soll, wenn die Gesundheit einer unbestimmten Zahl
-von Konsumenten gefährdet ist;
-er kann mittels dem kantonalem Laboratorium Analysen auf Anfrage
-des Kantonstierarztes, der öffentlichen Hand oder Dritter durchführen.
+<sup>3</sup> In der Ausübung ihrer Funktion haben die Ausführungsorgane der Kontrolle der Lebensmittel und Gebrauchsgegenstände die Eigenschaft von Beamten der gerichtlichen Polizei.
 
-Art. 4
+###### Art. 6 Gemeinden
 
-Kantonstierarzt
+<sup>1</sup> Die Gemeinden können einen amtlichen Pilzkontrolleur ernennen. \*
 
-Der Kantonstierarzt leitet die Kontrolle im Bereich der Haltung und
-Schlachtung der Tiere. *
-1
+<sup>2</sup> … \*
 
-2
+<sup>3</sup> … \*
 
-817.1
-Wenn die Schlachtung und die Fleischverarbeitung in denselben Gebäulichkeiten vorgenommen werden, obliegt die Kontrolle der Fleischverarbeitung dem Kantonstierarzt.
-2
+<sup>4</sup> … \*
 
-Er versieht in seinem Tätigkeitsbereich die Aufgaben von Artikel 3 Absatz
-3.
-3
+<sup>5</sup> … \*
 
-Er versieht die in Artikel 54 der Bundesverordnung über das Schlachten
-und die Fleischkontrolle vom 23. November 2005 (VSFK) vorgeschriebenen
-Aufgaben. *
-4
+<sup>6</sup> Die öffentliche Ausschreibung von neuen Betrieben sowie die baulichen Veränderungen müssen ohne Verzug dem Kantonschemiker gemeldet werden.
 
-Er koordiniert die Tätigkeit der amtlichen Tierärzte und amtlichen Fachassistenten. *
-5
+###### Art. 7 \* …
 
-Art. 5
+###### Art. 8 Koordination
 
-Inspektoren und Kontrolleure
+<sup>1</sup> Die Dienststelle für Verbraucherschutz und Veterinärwesen arbeitet in den Bereichen Epidemiologie und Ernährung mit der Dienststelle für Gesundheitswesen zusammen. \*
 
-Die Lebensmittelinspektoren und -kontrolleure, die amtlichen Tierärzte
-und amtlichen Fachassistenten führen die Kontrollaufgaben aus, die ihnen
-vom Kantonschemiker beziehungsweise vom Kantonstierarzt übertragen
-werden. *
-1
+<sup>2</sup> Sie arbeitet namentlich in den Bereichen AOC, AOP und IGP mit der kantonalen Dienststelle für Landwirtschaft zusammen. \*
 
-Sie treffen die von den Artikeln 28 bis 30 LMG vorgeschriebenen Massnahmen und teilen ihre Entscheide unverzüglich dem Kantonschemiker beziehungsweise dem Kantonstierarzt mit.
-2
+<sup>3</sup> Sie kann für spezielle Studien Experten beauftragen. \*
 
-In der Ausübung ihrer Funktion haben die Ausführungsorgane der Kontrolle der Lebensmittel und Gebrauchsgegenstände die Eigenschaft von Beamten der gerichtlichen Polizei.
-3
+<sup>4</sup> Die kantonale Steuerverwaltung erteilt der Dienststelle für Verbraucherschutz und Veterinärwesen auf Ersuchen hin kostenlos die zum Vollzug ihrer Aufgaben erforderlichen Auskünfte. Vermutet sie, dass ein Verstoss gegen die Gesetzgebung über Lebensmittel und Gebrauchsgegenstände vorliegt, informiert sie diese Dienststelle von sich aus. \*
 
-Art. 6
+<sup>5</sup> In den Bereichen, die unter das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken fallen, tauschen die für Verbraucherschutz und Veterinärwesen zuständige Dienststelle, die Gemeinderäte und die für Industrie, Handel und Arbeit zuständige Dienststelle alle sachdienlichen Daten aus. \*
 
-Gemeinden
+<sup>6</sup> Die geltenden Datenschutzbestimmungen bleiben vorbehalten. \*
 
-1
+# 3 Ausbildung
 
-Die Gemeinden können einen amtlichen Pilzkontrolleur ernennen. *
+###### Art. 9 Qualifikation der Kontrolleure
 
-2
+<sup>1</sup> Unter Vorbehalt von Bundesrecht bestimmt das zuständige Departement den erforderlichen Ausbildungsstand derjenigen Personen, die mit der Kontrolle der Lebensmittel, der Gebrauchsgegenstände und des Fleisches beauftragt sind.
 
-…*
+###### Art. 10 Ausbildung und Weiterbildung
 
-3
+<sup>1</sup> Das zuständige Departement stellt die Aus- und Weiterbildung der Personen, die mit der Kontrolle der Lebensmittel, der Gebrauchsgegenstände und des Fleisches beauftragt sind, sicher. Es definiert die Natur und die Dauer der Weiterbildungskurse. Der Kursbesuch ist im Prinzip obligatorisch.
 
-…*
+<sup>2</sup> Die Organisation der Bildungskurse erfolgt zu Lasten des Staates. Er kann gemeinsam Kurse mit anderen Kantonen oder Organisationen durchführen.
 
-4
+# 4 Finanzierung
 
-…*
+###### Art. 11 Kostenverteilung
 
-5
+<sup>1</sup> Die Kosten werden vom Staat getragen, wenn die Lebensmittelkontrollen zu keinen Beanstandungen Anlass geben. \*
 
-…*
+<sup>2</sup> Führen die Lebensmittelkontrollen zu Beanstandungen, sind die Kosten vom kontrollierten Unternehmen oder vom kontrollierten Betrieb zu tragen. \*
 
-Die öffentliche Ausschreibung von neuen Betrieben sowie die baulichen
-Veränderungen müssen ohne Verzug dem Kantonschemiker gemeldet werden.
-6
+<sup>3</sup> … \*
 
-Art. 7 *
+<sup>4</sup> … \*
 
-…
+###### Art. 12 Gebühren
 
-3
+<sup>1</sup> Für Inspektionen, Kontrollen, Dienstleistungen und Bewilligungen gemäss Artikel 45 Absatz 2 LMG sowie für Untersuchungen auf Anfrage Dritter werden Gebühren erhoben.
 
-817.1
-Art. 8
+<sup>2</sup> Die Gebühren werden fakturiert gemäss den für die amtliche Lebensmittelkontrolle festgelegten Tarif des Verbandes der Kantonschemiker der Schweiz.
 
-Koordination
+<sup>3</sup> Der Staatsrat legt die Gebühren für die Schlachttier- und Fleischuntersuchung gemäss dem vorgegebenen Rahmen von Artikel 63 VSFK fest. \*
 
-Die Dienststelle für Verbraucherschutz und Veterinärwesen arbeitet in den
-Bereichen Epidemiologie und Ernährung mit der Dienststelle für Gesundheitswesen zusammen. *
-1
+# 5 Rechtsmittel
 
-Sie arbeitet namentlich in den Bereichen AOC, AOP und IGP mit der
-kantonalen Dienststelle für Landwirtschaft zusammen. *
-2
+###### Art. 13 Einsprache
 
-3
+<sup>1</sup> Gegen Verfügungen betreffend Beanstandung einer Ware (Art. 28 LMG), andere Beanstandungen (Art. 29 LMG) oder Anordnung von vorsorglichen Massnahmen (Art. 30 LMG) kann schriftlich Einsprache bei der Verfügungsinstanz erhoben werden.
 
-Sie kann für spezielle Studien Experten beauftragen. *
+<sup>2</sup> Die Einsprachefrist beträgt fünf Tage.
 
-Die kantonale Steuerverwaltung erteilt der Dienststelle für Verbraucherschutz und Veterinärwesen auf Ersuchen hin kostenlos die zum Vollzug ihrer Aufgaben erforderlichen Auskünfte. Vermutet sie, dass ein Verstoss gegen die Gesetzgebung über Lebensmittel und Gebrauchsgegenstände vorliegt, informiert sie diese Dienststelle von sich aus. *
-4
+<sup>3</sup> Der Einsprecher trägt die Untersuchungskosten, falls das Ergebnis zu seinen Ungunsten ausfällt.
 
-3 Ausbildung
-Art. 9
+###### Art. 14 Beschwerde
 
-Qualifikation der Kontrolleure
+<sup>1</sup> Die Einspracheentscheide der Vollzugsorgane können mittels Beschwerde beim Staatsrat und anschliessend beim Kantonsgericht angefochten werden.
 
-Unter Vorbehalt von Bundesrecht bestimmt das zuständige Departement
-den erforderlichen Ausbildungsstand derjenigen Personen, die mit der
-Kontrolle der Lebensmittel, der Gebrauchsgegenstände und des Fleisches
-beauftragt sind.
-1
+<sup>2</sup> In Abweichung des Artikels 46 VVRG beträgt die Beschwerdefrist:
 
-Art. 10
+- a) fünf Tage, falls es sich um eine Verfügung im Zusammenhang mit Tierinspektionen vor oder nach der Schlachtung handelt (Art. 26, 28 und 30 LMG);
+- b) zehn Tage, falls es sich um eine Verfügung im Zusammenhang mit der Lebensmittelkontrolle handelt (Art. 24 und 28 bis 30 LMG).
 
-Ausbildung und Weiterbildung
+###### Art. 15 Aufschiebende Wirkung
 
-Das zuständige Departement stellt die Aus- und Weiterbildung der Personen, die mit der Kontrolle der Lebensmittel, der Gebrauchsgegenstände
-und des Fleisches beauftragt sind, sicher. Es definiert die Natur und die
-Dauer der Weiterbildungskurse. Der Kursbesuch ist im Prinzip obligatorisch.
-1
+<sup>1</sup> Grundsätzlich hat die Einsprache und die Beschwerde gegen Verfügungen in Anwendung des LMG keine aufschiebende Wirkung zur Folge.
 
-Die Organisation der Bildungskurse erfolgt zu Lasten des Staates. Er
-kann gemeinsam Kurse mit anderen Kantonen oder Organisationen durchführen.
-2
+<sup>2</sup> Falls die Verfügungs- oder Beschwerdeinstanz der Beschwerde aufschiebende Wirkung erteilt, kann sie von Amtes wegen vorsorgliche Massnahmen ergreifen.
 
-4
+# 6 Massnahmen und Sanktionen
 
-817.1
-4 Finanzierung
-Art. 11
+###### Art. 16 Dringlichkeitsmassnahmen
 
-Kostenverteilung
+<sup>1</sup> Die Gemeinden ergreifen sofort die notwendigen Dringlichkeitsmassnahmen zum Schutze der Gesundheit des Konsumenten, namentlich im Falle von schwerwiegenden Verstössen gegen die Anforderungen der Lebensmittelhygiene, von Verseuchung oder bei Handel mit verdorbener Ware.
 
-Die Kosten werden vom Staat getragen, wenn die Lebensmittelkontrollen
-zu keinen Beanstandungen Anlass geben. *
-1
+###### Art. 17 Sofortige Schliessung von Betrieben
 
-Führen die Lebensmittelkontrollen zu Beanstandungen, sind die Kosten
-vom kontrollierten Unternehmen oder vom kontrollierten Betrieb zu tragen. *
-2
+<sup>1</sup> Der Kantonschemiker ist zuständig für die sofortige Schliessung von Geschäften und Unternehmen im Bereiche Lebensmittel und Gebrauchsgegenstände sowie den Gastwirtschaftsbetrieben, wenn Bedingungen vorherrschen, die eine unmittelbare und grosse Gefährdung der öffentlichen Gesundheit darstellen.
 
-3
+<sup>2</sup> Der Kantonstierarzt ist zuständig für die sofortige Schliessung von Schlachtanlagen, falls die Bedingungen gemäss Absatz 1 erfüllt sind.
 
-…*
+###### Art. 18 Strafanzeige
 
-4
+<sup>1</sup> Die zuständige Vollzugsbehörde zeigt der Strafverfolgungsbehörde Widerhandlungen gegen die Vorschriften des Lebensmittelrechts an.
 
-…*
+<sup>2</sup> In besonders leichten Fällen kann die Vollzugsbehörde auf eine Strafanzeige verzichten und den Verantwortlichen verwarnen. In diesem Fall entfällt jede weitere Strafe.
 
-Art. 12
+# 7 Schlussbestimmungen
 
-Gebühren
+###### Art. 19 Aufhebung bestehenden Rechts
 
-Für Inspektionen, Kontrollen, Dienstleistungen und Bewilligungen gemäss
-Artikel 45 Absatz 2 LMG sowie für Untersuchungen auf Anfrage Dritter werden Gebühren erhoben.
-1
+<sup>1</sup> Ab seinem Inkrafttreten hebt dieses Gesetz das Dekret vom 13. Mai 1966 betreffend die Vollziehung des Bundesgesetzes vom 8. Dezember 1905 und seine Verordnungen über den Verkehr mit Lebensmitteln und Gebrauchsgegenstände auf.
 
-Die Gebühren werden fakturiert gemäss den für die amtliche Lebensmittelkontrolle festgelegten Tarif des Verbandes der Kantonschemiker der
-Schweiz.
-2
+###### Art. 20 Inkraftsetzung
 
-Der Staatsrat legt die Gebühren für die Schlachttier- und Fleischuntersuchung gemäss dem vorgegebenen Rahmen von Artikel 63 VSFK fest. *
-3
+<sup>1</sup> Das vorliegende Gesetz wird zum Vollzug des Bundesrechts erlassen und unterliegt nicht der Volksabstimmung.
 
-5 Rechtsmittel
-Art. 13
+<sup>2</sup> Dieses Gesetz tritt mit Veröffentlichung im Amtsblatt in Kraft.
 
-Einsprache
+CSW RO/AGS 1996 f 183 | d 189
 
-Gegen Verfügungen betreffend Beanstandung einer Ware (Art. 28 LMG),
-andere Beanstandungen (Art. 29 LMG) oder Anordnung von vorsorglichen
-Massnahmen (Art. 30 LMG) kann schriftlich Einsprache bei der Verfügungsinstanz erhoben werden.
-1
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 21.05.1996 | 01.09.1996 | Erlass | Erstfassung | RO/AGS 1996 f 183 \| d 189 |
+| 13.11.2008 | 01.01.2009 | Art. 1 Abs. 1 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 2 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 2 Abs. 2 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 2a | eingefügt | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 3 Abs. 1 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 4 Abs. 1 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 4 Abs. 4 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 4 Abs. 5 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 5 Abs. 1 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 6 Abs. 1 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 6 Abs. 2 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 6 Abs. 3 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 6 Abs. 4 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 6 Abs. 5 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 7 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 11 Abs. 1 | geändert | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 11 Abs. 2 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 11 Abs. 3 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 11 Abs. 4 | aufgehoben | BO/Abl. 50/2008 |
+| 13.11.2008 | 01.01.2009 | Art. 12 Abs. 3 | geändert | BO/Abl. 50/2008 |
+| 15.09.2011 | 01.01.2012 | Art. 11 Abs. 1 | geändert | BO/Abl. 38/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 11 Abs. 2 | geändert | BO/Abl. 38/2011 |
+| 12.05.2016 | 01.06.2016 | Art. 8 Abs. 1 | geändert | BO/Abl. 24/2016 |
+| 12.05.2016 | 01.06.2016 | Art. 8 Abs. 2 | geändert | BO/Abl. 24/2016 |
+| 12.05.2016 | 01.06.2016 | Art. 8 Abs. 3 | geändert | BO/Abl. 24/2016 |
+| 12.05.2016 | 01.06.2016 | Art. 8 Abs. 4 | geändert | BO/Abl. 24/2016 |
+| 12.05.2016 | 01.09.2022 | Art. 8 Abs. 5 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 12.05.2016 | 01.09.2022 | Art. 8 Abs. 6 | eingefügt | RO/AGS 2022-032, 2022-033 |
 
-Die Einsprachefrist beträgt fünf Tage.
+# Änderungstabelle - Nach Artikel
 
-Der Einsprecher trägt die Untersuchungskosten, falls das Ergebnis zu seinen Ungunsten ausfällt.
-3
-
-5
-
-817.1
-Art. 14
-
-Beschwerde
-
-Die Einspracheentscheide der Vollzugsorgane können mittels Beschwerde
-beim Staatsrat und anschliessend beim Kantonsgericht angefochten werden.
-1
-
-2
-
-In Abweichung des Artikels 46 VVRG beträgt die Beschwerdefrist:
-
-a)
-
-b)
-
-fünf Tage, falls es sich um eine Verfügung im Zusammenhang mit Tierinspektionen vor oder nach der Schlachtung handelt (Art. 26, 28 und
-30 LMG);
-zehn Tage, falls es sich um eine Verfügung im Zusammenhang mit
-der Lebensmittelkontrolle handelt (Art. 24 und 28 bis 30 LMG).
-
-Art. 15
-
-Aufschiebende Wirkung
-
-Grundsätzlich hat die Einsprache und die Beschwerde gegen Verfügungen in Anwendung des LMG keine aufschiebende Wirkung zur Folge.
-1
-
-Falls die Verfügungs- oder Beschwerdeinstanz der Beschwerde aufschiebende Wirkung erteilt, kann sie von Amtes wegen vorsorgliche Massnahmen ergreifen.
-2
-
-6 Massnahmen und Sanktionen
-Art. 16
-
-Dringlichkeitsmassnahmen
-
-Die Gemeinden ergreifen sofort die notwendigen Dringlichkeitsmassnahmen zum Schutze der Gesundheit des Konsumenten, namentlich im Falle
-von schwerwiegenden Verstössen gegen die Anforderungen der Lebensmittelhygiene, von Verseuchung oder bei Handel mit verdorbener Ware.
-1
-
-Art. 17
-
-Sofortige Schliessung von Betrieben
-
-Der Kantonschemiker ist zuständig für die sofortige Schliessung von Geschäften und Unternehmen im Bereiche Lebensmittel und Gebrauchsgegenstände sowie den Gastwirtschaftsbetrieben, wenn Bedingungen vorherrschen, die eine unmittelbare und grosse Gefährdung der öffentlichen
-Gesundheit darstellen.
-1
-
-Der Kantonstierarzt ist zuständig für die sofortige Schliessung von
-Schlachtanlagen, falls die Bedingungen gemäss Absatz 1 erfüllt sind.
-2
-
-6
-
-817.1
-Art. 18
-
-Strafanzeige
-
-Die zuständige Vollzugsbehörde zeigt der Strafverfolgungsbehörde Widerhandlungen gegen die Vorschriften des Lebensmittelrechts an.
-1
-
-In besonders leichten Fällen kann die Vollzugsbehörde auf eine Strafanzeige verzichten und den Verantwortlichen verwarnen. In diesem Fall entfällt jede weitere Strafe.
-2
-
-7 Schlussbestimmungen
-Art. 19
-
-Aufhebung bestehenden Rechts
-
-Ab seinem Inkrafttreten hebt dieses Gesetz das Dekret vom 13. Mai 1966
-betreffend die Vollziehung des Bundesgesetzes vom 8. Dezember 1905
-und seine Verordnungen über den Verkehr mit Lebensmitteln und Gebrauchsgegenstände auf.
-1
-
-Art. 20
-
-Inkraftsetzung
-
-Das vorliegende Gesetz wird zum Vollzug des Bundesrechts erlassen und
-unterliegt nicht der Volksabstimmung.
-1
-
-2
-
-Dieses Gesetz tritt mit Veröffentlichung im Amtsblatt in Kraft.
-
-7
-
-817.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-21.05.1996
-
-Inkrafttreten
-01.09.1996
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-15.09.2011
-15.09.2011
-12.05.2016
-12.05.2016
-12.05.2016
-12.05.2016
-
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2012
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-Art. 1 Abs. 1
-Art. 2 Abs. 1bis
-Art. 2 Abs. 2
-Art. 2a
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 6 Abs. 5
-Art. 7
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 12 Abs. 3
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-8
-
-Quelle Publikation
-RO/AGS 1996 f 183 | d
-189
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 24/2016
-BO/Abl. 24/2016
-BO/Abl. 24/2016
-BO/Abl. 24/2016
-
-817.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-21.05.1996
-
-Inkrafttreten
-01.09.1996
-
-Änderung
-Erstfassung
-
-Art. 1 Abs. 1
-Art. 2 Abs. 1bis
-Art. 2 Abs. 2
-Art. 2a
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 6 Abs. 5
-Art. 7
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 12 Abs. 3
-
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-13.11.2008
-12.05.2016
-12.05.2016
-12.05.2016
-12.05.2016
-13.11.2008
-15.09.2011
-13.11.2008
-15.09.2011
-13.11.2008
-13.11.2008
-13.11.2008
-
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
-
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-
-Quelle Publikation
-RO/AGS 1996 f 183 | d
-189
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 24/2016
-BO/Abl. 24/2016
-BO/Abl. 24/2016
-BO/Abl. 24/2016
-BO/Abl. 50/2008
-BO/Abl. 38/2011
-BO/Abl. 50/2008
-BO/Abl. 38/2011
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-BO/Abl. 50/2008
-
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 21.05.1996 | 01.09.1996 | Erstfassung | RO/AGS 1996 f 183 \| d 189 |
+| Art. 1 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 2 Abs. 1<sup>bis</sup> | 13.11.2008 | 01.01.2009 | eingefügt | BO/Abl. 50/2008 |
+| Art. 2 Abs. 2 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 2a | 13.11.2008 | 01.01.2009 | eingefügt | BO/Abl. 50/2008 |
+| Art. 3 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 4 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 4 Abs. 4 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 4 Abs. 5 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 5 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 6 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 6 Abs. 2 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 6 Abs. 3 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 6 Abs. 4 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 6 Abs. 5 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 7 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 8 Abs. 1 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
+| Art. 8 Abs. 2 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
+| Art. 8 Abs. 3 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
+| Art. 8 Abs. 4 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
+| Art. 8 Abs. 5 | 12.05.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 8 Abs. 6 | 12.05.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| Art. 11 Abs. 1 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
+| Art. 11 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
+| Art. 11 Abs. 2 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 11 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
+| Art. 11 Abs. 3 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 11 Abs. 4 | 13.11.2008 | 01.01.2009 | aufgehoben | BO/Abl. 50/2008 |
+| Art. 12 Abs. 3 | 13.11.2008 | 01.01.2009 | geändert | BO/Abl. 50/2008 |
