@@ -4,8 +4,8 @@ sr: "414.110.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/17"
 title: "Verordnung des ETH-Rates vom 13. November 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (ETHZ-ETHL-Verordnung)"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20090501/de/xml/fedlex-data-admin-ch-eli-cc-2004-17-20090501-de-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2004-17-20220901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des ETH-Rates<br>über die Eidgenössischen Technischen Hochschulen <
 
 (ETHZ-ETHL-Verordnung)
 
-vom 13. November 2003 (Stand am 1. Mai 2009)
+vom 13. November 2003 (Stand am 1. September 2022)
 
 Der ETH-Rat,
 
@@ -88,6 +88,8 @@ Administrative und technische Mitarbeiter und Mitarbeiterinnen führen unterstü
 
 <sup>2</sup> Die Direktoren oder Direktorinnen der Forschungsanstalten können den ETH Nominierungen von Personen vorschlagen, die an ihren Anstalten tätig sind und zugleich an einer ETH eine in Absatz 1 erwähnte Funktion innehaben.
 
+<sup>3</sup> Titularprofessorinnen und Titularprofessoren, die bis zum Altersrücktritt oder bis zum Rücktritt infolge Invalidität an einer ETH tätig waren, führen den Titel mit dem Zusatz «im Ruhestand» oder dem abgekürzten Zusatz «em.» weiter.[^2]
+
 ###### Art. 10 Privatdozenten und Privatdozentinnen
 
 <sup>1</sup> Wer sich über besondere Eignung in Lehre und Forschung ausweist, kann sich als Privatdozent oder Privatdozentin habilitieren. Er oder sie erhält von der ETH die Venia Legendi, die dazu berechtigt, in einem bestimmten Unterrichtsgebiet freie Lehrveranstaltungen zu halten.
@@ -96,7 +98,17 @@ Administrative und technische Mitarbeiter und Mitarbeiterinnen führen unterstü
 
 <sup>3</sup> Die ETH regeln das Verfahren zur Erteilung und zum Entzug der Venia Legendi.
 
-<sup>4</sup> Die ETH können den Privatdozenten und Privatdozentinnen für ihre Lehrveranstaltungen ein Honorar ausrichten; für Lehraufträge gelten die Bestimmungen von Artikel 17*a* ETH-Gesetz.[^2]
+<sup>4</sup> Die ETH können den Privatdozenten und Privatdozentinnen für ihre Lehrveranstaltungen ein Honorar ausrichten; für Lehraufträge gelten die Bestimmungen von Artikel 17*a* ETH-Gesetz.[^3]
+
+###### Art. 10a[^4] Professors of Practice
+
+<sup>1</sup> Die ETH können dem ETH-Rat beantragen, externen Personen, die über eine breite berufliche Erfahrung verfügen und sich in ihrem Fachgebiet besonders ausgezeichnet haben, den Titel «Professor of Practice» zu verleihen. Die ETH erteilen ihnen Lehraufträge nach Artikel 17*a* des ETH-Gesetzes.
+
+<sup>2</sup> Der ETH-Rat verleiht den Titel «Professor of Practice» für die Dauer der Tätigkeit an der ETH.
+
+<sup>3</sup> Die Professors of Practice sind in der Lehre tätig. Sofern es die Umstände, insbesondere die Rechtslage und das Lehrgebiet, zulassen, können sie an Forschungsvorhaben mitwirken.
+
+<sup>4</sup> Sie können nicht die Leitung von Doktorarbeiten übernehmen. Weitere Aufgaben, die sie in diesem Bereich wahrnehmen, bedürfen der Genehmigung des zuständigen Departements oder der zuständigen Fakultät der ETH.
 
 ###### Art. 11 Lehrbeauftragte
 
@@ -104,7 +116,7 @@ Administrative und technische Mitarbeiter und Mitarbeiterinnen führen unterstü
 
 <sup>2</sup> Sie erteilen die Lehraufträge für jedes Semester.
 
-<sup>3</sup> ...[^3]
+<sup>3</sup> …[^5]
 
 ###### Art. 12 Gastprofessoren und Gastprofessorinnen, Gastdozenten und Gastdozentinnen
 
@@ -114,9 +126,9 @@ Administrative und technische Mitarbeiter und Mitarbeiterinnen führen unterstü
 
 <sup>3</sup> Die ETH können sie für ihre Tätigkeit entschädigen. Bei der Festsetzung der Entschädigung sind die Bezüge an der Hochschule oder sonstigen Arbeitsstelle des Gastes zu berücksichtigen.
 
-<sup>4</sup> Für Lehraufträge gelten die Bestimmungen von Artikel 17*a* ETH-Gesetz.[^4]
+<sup>4</sup> Für Lehraufträge gelten die Bestimmungen von Artikel 17*a* ETH-Gesetz.[^6]
 
-###### Art. 13[^5]
+###### Art. 13[^7]
 
 ###### Art. 14 Doktoranden und Doktorandinnen
 
@@ -149,6 +161,7 @@ Zur Wahrnehmung ihrer Mitwirkungsrechte an den ETH bilden die folgenden Hochschu
   - 5. die leitenden wissenschaftlichen Mitarbeiter und Mitarbeiterinnen,
   - 6. die Titularprofessoren und Titularprofessorinnen,
   - 7. die Privatdozenten und Privatdozentinnen,
+  - 7<sup>bis</sup>.[^8] die Professors of Practice,
   - 8. die Lehrbeauftragten,
   - 9. die Gastprofessoren und Gastprofessorinnen,
   - 10. die Gastdozenten und Gastdozentinnen;
@@ -191,7 +204,7 @@ Zur Wahrnehmung ihrer Mitwirkungsrechte an den ETH bilden die folgenden Hochschu
 
 ###### Art. 21 Zusammenarbeit mit Personalverbänden
 
-Die ETH arbeiten in Personalfragen mit den Personalverbänden zusammen. Die Zusammenarbeit richtet sich nach den Vereinbarungen gemäss Artikel 13 der Personalverordnung ETH-Bereich vom 15. März 2001[^6].
+Die ETH arbeiten in Personalfragen mit den Personalverbänden zusammen. Die Zusammenarbeit richtet sich nach den Vereinbarungen gemäss Artikel 13 der Personalverordnung ETH-Bereich vom 15. März 2001[^9].
 
 # 5. Abschnitt: Lehre und Forschung
 
@@ -266,14 +279,18 @@ Anhang
 | wissenschaftlicher Mitarbeiter/<br>wissenschaftliche Mitarbeiterin | collaborateur scientifique | collaboratore scientifico/collaboratrice scientifica | scientist |
 | Assistent/Assistentin | assistant | Assistente | assistant |
 | Titularprofessor/<br>Titularprofessorin | professeur titulaire | professore titolare/<br>professoressa titolare | adjunct professor |
-| Privatdozent/Privatdozentin | privatdocent | libero docente/libera docente | privat docent |
+| Privatdozent/Privatdozentin | privat-docent | libero docente/libera docente | privat docent |
+| Professor of Practice | *professor**<br>of practice* | professor <br>of practice | professor <br>of practice |
 | Lehrbeauftragter/Lehrbeauftragte | chargé de cours | incaricato di corsi/<br>incaricata di corsi | lecturer |
 | Gastprofessor/Gastprofessorin | professeur invité | professore invitato/<br>professoressa invitata | visiting professor |
 | Gastdozent/Gastdozentin | hôte académique | docente ospite | guest lecturer |
 
 [^1]: SR 414.110
-[^2]: Fassung gemäss Ziff. I der V des ETH-Rats vom 11. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1145).
-[^3]: Aufgehoben durch Ziff. I der V des ETH-Rats vom 11. März 2009, mit Wirkung seit 1. Mai 2009 (AS 2009 1145).
-[^4]: Eingefügt durch Ziff. I der V des ETH-Rats vom 11. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1145).
+[^2]: Eingefügt durch Ziff. I der V des ETH-Rats vom 19. Mai 2022, in Kraft seit 1. Sept. 2022 (AS 2022 419).
+[^3]: Fassung gemäss Ziff. I der V des ETH-Rats vom 11. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1145).
+[^4]: Eingefügt durch Ziff. I der V des ETH-Rats vom 19. Mai 2022, in Kraft seit 1. Sept. 2022 (AS 2022 419).
 [^5]: Aufgehoben durch Ziff. I der V des ETH-Rats vom 11. März 2009, mit Wirkung seit 1. Mai 2009 (AS 2009 1145).
-[^6]: SR 172.220.113
+[^6]: Eingefügt durch Ziff. I der V des ETH-Rats vom 11. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1145).
+[^7]: Aufgehoben durch Ziff. I der V des ETH-Rats vom 11. März 2009, mit Wirkung seit 1. Mai 2009 (AS 2009 1145).
+[^8]: Eingefügt durch Ziff. I der V des ETH-Rats vom 19. Mai 2022, in Kraft seit 1. Sept. 2022 (AS 2022 419).
+[^9]: SR 172.220.113
