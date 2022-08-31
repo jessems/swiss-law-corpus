@@ -4,8 +4,8 @@ sr: "414.110.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/17"
 title: "Ordonnance du Conseil des EPF du 13 novembre 2003 sur les écoles polytechniques fédérales de Zurich et de Lausanne (Ordonnance sur l'EPFZ et l'EPFL)"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20090501/fr/xml/fedlex-data-admin-ch-eli-cc-2004-17-20090501-fr-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-17-20220901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du Conseil des EPF<br>sur les écoles polytechniques fédérales de Z
 
 (Ordonnance sur l’EPFZ et l’EPFL)
 
-du 13 novembre 2003 (Etat le 1<sup>er</sup> mai 2009)
+du 13 novembre 2003 (État le 1<sup>er</sup> septembre 2022)
 
 Le Conseil des EPF,
 
@@ -68,7 +68,7 @@ La direction de l’école peut nommer maître d’enseignement et de recherche 
 
 <sup>1</sup> Les collaborateurs scientifiques doivent être titulaires d’un diplôme d’une haute école.
 
-<sup>2</sup> <sup>2</sup> Ils travaillent dans la recherche et l’enseignement.
+<sup>2<sup>2</sup></sup> Ils travaillent dans la recherche et l’enseignement.
 
 ###### Art. 7 Collaborateurs administratifs et techniques
 
@@ -88,6 +88,8 @@ Les collaborateurs administratifs et techniques effectuent des tâches de soutie
 
 <sup>2</sup> Les directeurs des établissements de recherche peuvent proposer aux écoles la candidature de personnes employées dans leur établissement et qui exercent en même temps l’une des fonctions mentionnées à l’al. 1 dans une école.
 
+<sup>3</sup> Les professeurs titulaires qui étaient employés dans une EPF jusqu’à leur départ à la retraite ou jusqu’à leur départ pour cause d’invalidité conservent leur titre avec l’ajout «honoraire» ou l’abréviation «hon.».[^2]
+
 ###### Art. 10 Privat-docents
 
 <sup>1</sup> Quiconque fait preuve d’une aptitude particulière à l’enseignement et à la recherche peut obtenir son habilitation comme privat-docent. L’école lui décerne la venia legendi qui lui permet de dispenser librement des cours dans un domaine déterminé.
@@ -96,7 +98,17 @@ Les collaborateurs administratifs et techniques effectuent des tâches de soutie
 
 <sup>3</sup> Les écoles règlent la procédure de remise et de retrait de la venia legendi.
 
-<sup>4</sup> Des honoraires peuvent être versés aux privat-docents pour l’enseignement dispensé; les mandats d’enseignement sont régis par les dispositions de l’art. 17*a* de la loi sur les EPF.[^2]
+<sup>4</sup> Des honoraires peuvent être versés aux privat-docents pour l’enseignement dispensé; les mandats d’enseignement sont régis par les dispositions de l’art. 17*a* de la loi sur les EPF.[^3]
+
+###### Art. 10a[^4] Professors of practice
+
+<sup>1</sup> Les EPF peuvent proposer au Conseil des EPF d’octroyer le titre de *professor of practice* à des personnes externes qui disposent d’une vaste expérience professionnelle et se sont particulièrement distinguées dans leur domaine de spécialité. Les EPF leur délivrent des mandats d’enseignement en vertu de l’art. 17*a* de la loi sur les EPF.
+
+<sup>2</sup> Le Conseil des EPF attribue le titre de *professor of practice* pour la durée de l’activité au sein de l’EPF.
+
+<sup>3</sup> Les *professors of practice* assument une tâche d’enseignement. Si les circonstances, notamment la situation juridique et le domaine d’enseignement, le permettent, ils peuvent participer à des projets de recherche.
+
+<sup>4</sup> Ils ne peuvent pas assumer la direction de thèses de doctorat. Toute autre tâche dans ce domaine requiert l’autorisation du département compétent ou de la faculté compétente de l’EPF concernée.
 
 ###### Art. 11 Chargés de cours
 
@@ -104,7 +116,7 @@ Les collaborateurs administratifs et techniques effectuent des tâches de soutie
 
 <sup>2</sup> Les écoles délivrent les charges de cours pour chaque semestre.
 
-<sup>3</sup> ...[^3]
+<sup>3</sup> ...[^5]
 
 ###### Art. 12 Professeurs invités, hôtes académiques
 
@@ -114,15 +126,15 @@ Les collaborateurs administratifs et techniques effectuent des tâches de soutie
 
 <sup>3</sup> Les écoles peuvent rétribuer leur activité. La rétribution tient compte de leur rémunération dans leur institution ou leur emploi habituel.
 
-<sup>4</sup> Les mandats d’enseignement sont régis par les dispositions de l’art. 17*a* de la loi sur les EPF.[^4]
+<sup>4</sup> Les mandats d’enseignement sont régis par les dispositions de l’art. 17*a* de la loi sur les EPF.[^6]
 
-###### Art. 13[^5]
+###### Art. 13[^7]
 
 ###### Art. 14 Candidats au doctorat
 
 Les candidats au doctorat doivent être inscrits dans une école, afin d’acquérir un doctorat en relation avec une filière d’étude.
 
-###### Art. 15 Etudiants et auditeurs
+###### Art. 15 Étudiants et auditeurs
 
 <sup>1</sup> Les étudiants sont inscrits dans une école en vue d’obtenir un diplôme EPF, un diplôme fédéral, un titre de bachelor ou de master ou un certificat dans le cadre d’une filière d’études, d’un échange ou d’une postformation.
 
@@ -149,6 +161,7 @@ Afin d’exercer leurs droits de participation, les personnes suivantes relevant
   - 5. les maîtres d’enseignement et de recherche,
   - 6. les professeurs titulaires,
   - 7. les privat-docents,
+  - 7<sup>bis</sup>.[^8] les *professors of practice,*
   - 8. les chargés de cours,
   - 9. les professeurs invités,
   - 10. ainsi que les hôtes académiques;
@@ -173,7 +186,7 @@ Afin d’exercer leurs droits de participation, les personnes suivantes relevant
 
 <sup>3</sup> L’assemblée d’école se donne un règlement interne et nomme son président, ainsi que ses organes.
 
-###### Art. 19 Etendue de la participation
+###### Art. 19 Étendue de la participation
 
 <sup>1</sup> Le Conseil des EPF et la direction de l’école consultent les groupes de personnes relevant de l’école et l’assemblée d’école, ainsi que les unités d’enseignement et de recherche concernées, avant de prendre des décisions d’intérêt général concernant l’école.
 
@@ -191,7 +204,7 @@ Afin d’exercer leurs droits de participation, les personnes suivantes relevant
 
 ###### Art. 21 Collaboration avec les associations de personnel
 
-Les écoles travaillent en collaboration avec les associations de personnel pour affaires concernant le personnel. La collaboration se fonde sur une convention au sens de l’art. 13 de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^6].
+Les écoles travaillent en collaboration avec les associations de personnel pour affaires concernant le personnel. La collaboration se fonde sur une convention au sens de l’art. 13 de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^9].
 
 # Section 5 Enseignement et recherche
 
@@ -267,13 +280,17 @@ Annexe
 | Assistent/ Assistentin | assistant | Assistente | assistant |
 | Titularprofessor/ Titularprofessorin | professeur titulaire | professore titolare/ professoressa titolare | adjunct professor |
 | Privatdozent/ Privatdozentin | privat-docent | libero docente/ libera docente | privat docent |
+| Professor of Practice | *professor of practice* | professor of practice | professor of practice |
 | Lehrbeauftragter/ Lehrbeauftragte | chargé de cours | incaricato di corsi/ incaricata di corsi | lecturer |
 | Gastprofessor/ Gastprofessorin | professeur invité | professore invitato/ professoressa invitata | visiting professor |
 | Gastdozent/ Gastdozentin | hôte académique | docente ospite | guest lecturer |
 
 [^1]: RS 414.110
-[^2]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1145).
-[^3]: Abrogé par le ch. I de l’O du Conseil des EPF du 11 mars 2009, avec effet au 1er mai 2009 (RO 2009 1145).
-[^4]: Introduit par le ch. I de l’O du Conseil des EPF du 11 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1145).
+[^2]: Introduit par le ch. I de l’O du Conseil des EPF du 19 mai 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 419).
+[^3]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1145).
+[^4]: Introduit par le ch. I de l’O du Conseil des EPF du 19 mai 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 419).
 [^5]: Abrogé par le ch. I de l’O du Conseil des EPF du 11 mars 2009, avec effet au 1er mai 2009 (RO 2009 1145).
-[^6]: RS 172.220.113
+[^6]: Introduit par le ch. I de l’O du Conseil des EPF du 11 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1145).
+[^7]: Abrogé par le ch. I de l’O du Conseil des EPF du 11 mars 2009, avec effet au 1er mai 2009 (RO 2009 1145).
+[^8]: Introduit par le ch. I de l’O du Conseil des EPF du 19 mai 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 419).
+[^9]: RS 172.220.113
