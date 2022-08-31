@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220501-fr-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (Etat le 1<sup>er</sup> mai 2022)
+du 26 mai 2016 (Etat le 1<sup>er</sup> septembre 2022)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -110,6 +110,10 @@ L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur l
 
 Les téléphones portables possédant des capacités informatiques avancées et ne respectant pas l’exigence essentielle additionnelle de l’art. 7, al. 3, let. g, OIT en relation avec l’annexe 1, ch. 6, peuvent être mis sur le marché jusqu’au 16 mars 2022.
 
+###### Art. 10b[^14] Disposition transitoire relative à la modification du 21 juillet 2022
+
+Les installations de radiocommunication qui sont soumises aux exigences essentielles additionnelles de l’art. 7, al. 3, let. d à f, OIT en relation avec l’annexe 1, ch. 7 à 9, et qui ne respectent pas ces exigences peuvent être mises sur le marché jusqu’au 31 juillet 2024.
+
 ###### Art. 11 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 13 juin 2016.
@@ -120,20 +124,24 @@ Annexe 1
 
 # Exigences essentielles additionnelles applicables visées à l’art. 7, al. 3, OIT et installations de radiocommunication concernées
 
-| Ch. | Installations de radiocommunication concernées | Exigence(s) essentielle(s) additionnelle(s) applicable(s) | Référence/source |
+| Ch. | Installations de radiocommunication | Exigence(s) essentielle(s) additionnelle(s) applicable(s) | Référence/source |
 |---|---|---|---|
-| 1 | Installations de radiocommunication soumises à l’arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure | art. 7, al. 3, let. g, OIT | Décision 2000/637/CE de la Commission du 22 septembre 2000 relative à l’application de l’art. 3, par. 3, pt e), de la directive 1999/5/CE aux équipements hertziens soumis à l’accord régional relatif aux services radiotéléphoniques dans la navigation intérieure Version du JO L 269 du 21.10.2000, p. 50 |
-| 2 | Installations de radiocommunications marines destinées à être utilisées à bord des navires non soumis à la Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer (convention SOLAS)[^14], en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM) | art. 7, al. 3, let. g, OIT | Décision 2013/638/UE de la Commission du 12 août 2013 concernant les exigences essentielles relatives aux équipements hertziens marins destinés à être utilisés à bord des navires non soumis à la convention SOLAS en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM) Version du JO L 296 du 7.11.2013, p. 22 |
-| 3 | Balises d’avalanche avec une fréquence de travail de 457 kHz | art. 7, al. 3, let. g, OIT | Décision 2001/148/CE de la Commission du 21 février 2001 concernant l’application de l’art. 3, par. 3, pt e), de la directive 1999/5/CE sur les balises d’avalanche Version du JO L 55 du 24.2.2001, p. 65 |
-| 4 | Équipements hertziens destinés à équiper des navires non-SOLAS et à participer au système d’identification automatique (AIS) | art. 7, al. 3, let. g, OIT | Décision 2005/53/CE de la Commission du 25 janvier 2005 relative à l’application de l’art. 3, par. 3, pt e), de la directive 1999/5/CE du Parlement européen et du Conseil aux équipements hertziens destinés à participer au système d’identification automatique (*Automatic Identification System:* AIS) Version du JO L22 du 26.1.2005, p. 14 |
-| 5 | Balises de localisation Cospas-Sarsat (406 MHz) | art. 7, al. 3, let. g, OIT | Décision 2005/631/CE de la Commission du 29 août 2005 concernant les exigences essentielles visées par la directive 1999/5/CE du Parlement européen et du Conseil assurant l’accès des services d’urgence aux balises de localisation Cospas-Sarsat Version du JO L 225 du 31.8.2005, p. 28 |
-| 6 | Téléphones portables possédant des capacités informatiques avancées | art. 7, al. 3, let. g, OIT | Règlement délégué (UE) 2019/320 de la Commission du 12 décembre 2018 complétant la directive 2014/53/UE du Parlement européen et du Conseil en ce qui concerne l’application des exigences essentielles visées à l’art. 3, par. 3, pt g), de ladite directive afin d’assurer la localisation de l’appelant dans les communications d’urgence provenant d’appareils mobiles Version du JO L 55 du 25.2.2019, p. 1 |
+| 1 | Installations de radiocommunication soumises à l’Accord régional du 18 avril 2012 relatif aux services radiotéléphoniques dans la navigation intérieure[^15] | art. 7, al. 3, let. g, OIT | Décision 2000/637/CE[^16] |
+| 2 | Installations de radiocommunication marines destinées à être utilisées à bord des navires non soumis à la Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer (convention SOLAS)[^17], en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM) | art. 7, al. 3, let. g, OIT | Décision 2013/638/UE[^18] |
+| 3 | Balises d’avalanche avec une fréquence de travail de 457 kHz | art. 7, al. 3, let. g, OIT | Décision 2001/148/CE[^19] |
+| 4 | Equipements hertziens destinés à équiper des navires non-SOLAS et à participer au système d’identification automatique (AIS) | art. 7, al. 3, let. g, OIT | Décision 2005/53/CE[^20] |
+| 5 | Balises de localisation Cospas-Sarsat (406 MHz) | art. 7, al. 3, let. g, OIT | Décision 2005/631/CE[^21] |
+| 6 | Téléphones portables possédant des capacités informatiques avancées | art. 7, al. 3, let. g, OIT | Règlement délégué (UE) 2019/320[^22] |
+| 7 | Installations de radiocommunication connectées directement ou indirectement à l’internet Font exception:– les dispositifs médicaux selon l’art. 2, point 1), du règlement (UE) 2017/745[^23] intégrant une installation de radiocommunication;– les dispositifs médicaux de diagnostic in vitro selon l’art. 2, point 2), du règlement (UE) 2017/746[^24] intégrant une installation de radiocommunication. | art. 7, al. 3, let. d, OIT | Règlement délégué (UE) 2022/30[^25] |
+| 8 | Installations de radiocommunication suivantes si elles sont capables de procéder au traitement de données à caractère personnel: | art. 7, al. 3, let. e, OIT | Règlement délégué (UE) 2022/30[^26] |
+|  | – installations de radiocommunication connectées à l’internet;– installations de radiocommunication conçues pour la garde d’enfants ou destinées exclusivement à celle-ci;– jouets selon l’ordonnance du DFI du 15 août 2012 sur la sécurité des jouets[^27] intégrant des installations de radiocommunication;– installations de radiocommunication conçues pour ou destinées à, exclusivement ou non, être portées, attachées ou suspendues sur:– toute partie du corps, y compris la tête, le cou, le torse, les bras, les mains, les jambes et les pieds,– tout vêtement porté par des êtres humains, y compris les vêtements couvrant la tête, les mains et les pieds. Font exception:– les dispositifs médicaux selon l’art. 2, point 1), du règlement (UE) 2017/745[^28] intégrant une installation de radiocommunication;– les dispositifs médicaux de diagnostic in vitro selon l’art. 2, point 2), du règlement (UE) 2017/746[^29] intégrant une installation de radiocommunication;– les installations de radiocommunication pour la sécurité aérienne selon le règlement (UE) 2018/1139[^30];– les installations de radiocommunication dans des véhicules selon l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les <br>véhicules routiers[^31];– les systèmes de télépéage routier selon l’art. 2, point 10), de la directive (UE) 2019/520[^32] intégrant une installation de radiocommunication. |  |  |
+| 9 | Installations de radiocommunication connectées à l’internet permettant de transférer de l’argent, de la valeur monétaire, voire une monnaie virtuelle telle que définie à l’art. 2, point d), de la directive (UE) 2019/713[^33] Font exception:– les dispositifs médicaux selon l’art. 2, point 1), du règlement (UE) 2017/745[^34] intégrant une installation de radiocommunication;– les dispositifs médicaux de diagnostic in vitro selon l’art. 2, point 2), du règlement (UE) 2017/746[^35] intégrant une installation de radiocommunication;– les installations de radiocommunication pour la sécurité aérienne selon le règlement (UE) 2018/1139[^36];– les installations de radiocommunication dans des véhicules selon l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers[^37];– les systèmes de télépéage routier intégrant une installation de radiocommunication selon l’art. 2, point 10), de la directive (UE) 2019/520[^38]. | art. 7, al. 3, let. f,<br>OIT | Règlement délégué (UE) 2022/30[^39] |
 
 Annexe 2
 
 (art. 2, al. 1)
 
-# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT[^15]
+# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT<sup>[^40]</sup>
 
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
@@ -146,7 +154,7 @@ Annexe 2
 | RIR0201 | Émetteurs de radiodiffusion terrestre | 16 |
 | RIR0203 | Services pour réalisation de programmes et d’événements spéciaux (PMSE) | 21 |
 | RIR0301 | Faisceaux hertziens point à multipoint | 11 |
-| RIR0302 | Faisceaux hertziens point à point | 28 |
+| RIR0302 | Faisceaux hertziens point à point | 29 |
 | RIR0501 | Téléphonie digitale cellulaire | 18 |
 | RIR0503 | Téléphones sans fil | 9 |
 | RIR0504 | Équipements radio pour services d’urgence | 11 |
@@ -173,7 +181,7 @@ Annexe 2
 | RIR1009 | Microphones sans fil | 25 |
 | RIR1010 | Systèmes de transmission de données à large bande | 18 |
 | RIR1011 | Identification par fréquence radio (RFID) | 12 |
-| RIR1012 | Télématique des transports et du trafic (TTT) | 15 |
+| RIR1012 | Télématique des transports et du trafic (TTT) | 16 |
 | RIR1013 | Applications audio sans fil | 16 |
 | RIR1021 | Télécommande, transmission de données et télémétrie à puissance élevée | 12 |
 | RIR1023 | Applications à bande ultra large (UWB) | 11 |
@@ -189,7 +197,7 @@ Annexe 3
 
 | Installations/types d’installations | Prescription |
 |---|---|
-| UHF PMR avec une largeur de bande de 25 kHz (Suppression de la largeur de bande de 25 kHz dans les fréquences UHF suite à la modification de la RIR 0507[^16]) | Sous réserve d’une concession appropriée, l’exploitation n’est plus autorisée depuis le 1<sup>er</sup> janvier 2008. |
+| UHF PMR avec une largeur de bande de 25 kHz (Suppression de la largeur de bande de 25 kHz dans les fréquences UHF suite à la modification de la RIR 0507[^41]) | Sous réserve d’une concession appropriée, l’exploitation n’est plus autorisée depuis le 1<sup>er</sup> janvier 2008. |
 
 Annexe 4
 
@@ -199,7 +207,7 @@ Annexe 4
 
 ## 1 Demande d’homologation
 
-- 1.1 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc[^17], accompagnée des documents et informations nécessaires à l’homologation.
+- 1.1 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc[^42], accompagnée des documents et informations nécessaires à l’homologation.
 - 1.2 Les rapports d’essais (art. 14, al. 4, let. h, OIT) concernant les exigences en matière de compatibilité électromagnétique et d’utilisation du spectre des fréquences (art. 26, al. 3, OIT) doivent être établis par un laboratoire d’essai reconnu conformément à l’art. 17 OIT.
 - 1.3 Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de radiocommunication est en tous points identique à celle qui a été essayée ou homologuée initialement.
 
@@ -211,7 +219,7 @@ Annexe 4
 ## 3 Obligation d’aviser
 
 - 3.1 Le titulaire du certificat d’homologation est tenu d’aviser préalablement l’OFCOM lorsqu’il veut modifier la caractérisation (art. 18, al. 4, OIT) ou changer de raison sociale ou d’adresse, ou, dans le cas d’une personne morale, lorsqu’elle va être dissoute.
-- 3.2 Il doit également aviser l’OFCOM de toute modification technique qu’il envisage d’apporter à l’installation au moyen de la formule ad hoc[^18]. L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
+- 3.2 Il doit également aviser l’OFCOM de toute modification technique qu’il envisage d’apporter à l’installation au moyen de la formule ad hoc[^43]. L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
 ## 4 Durée de l’homologation
 
@@ -233,7 +241,7 @@ Annexe 5
 
 (art. 4, al. 2, et 6)
 
-# Prescriptions techniques et administratives diverses[^19]
+# Prescriptions techniques et administratives diverses[^44]
 
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
@@ -258,7 +266,7 @@ Annexe 6
 
 <sup>4</sup> Pour une installation de radiocommunication portant la marque étrangère de con-formité selon l’annexe 1, ch. 2, OIT, il mentionne, en dessous ou à côté du symbole figurant à l’al. 2, les abréviations des pays dans lesquels existent des restrictions d’exploitation.
 
-<sup>5</sup> Les abréviations prévues à l’al. 4 sont établies à l’annexe II du règlement d’exécution (UE) 2017/1354[^20], complétée pour les pays suivants:
+<sup>5</sup> Les abréviations prévues à l’al. 4 sont établies à l’annexe II du règlement d’exécution (UE) 2017/1354[^45], complétée pour les pays suivants:
 
 - a. Suisse: CH;
 - b. Liechtenstein: LI;
@@ -288,12 +296,37 @@ Annexe 6
 [^9]: RS 784.104
 [^10]: RS 784.106
 [^11]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 juil. 2021, en vigueur depuis le 1er sept. 2021 (RO 2021 475).
-[^12]: [RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649 4129, 2014 919 4357, 2015 2771 4977]
+[^12]: [RO 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
 [^13]: Introduit par le ch. I de l’O de l’OFCOM du 12 nov. 2019 (RO 2019 4241). Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 27 juil. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3563).
-[^14]: RS 0.747.363.33
-[^15]: Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques d’interface (RIR).
-[^16]: Voir annexe 2.
-[^17]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
-[^18]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
-[^19]: Ces prescriptions techniques et administratives peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Autres prescriptions.
-[^20]: Règlement d’exécution (UE) 2017/1354 de la Commission du 20 juillet 2017 précisant comment présenter les informations prévues à l’art. 10, par. 10, de la directive 2014/53/UE du Parlement européen et du Conseil, version du JO L 190 du 21.7.2017, p. 7.
+[^14]: Introduit par le ch. I de l’O de l’OFCOM du 21 juil. 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 437).
+[^15]: Le texte de l’accord peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consulté gratuitement à l’adresse Internet suivante: www.rainwat.bipt.be
+[^16]: 2000/637/CE: Décision de la Commission du 22 septembre 2000 relative à l’application de l’art. 3, par. 3, point e), de la directive 1999/5/CE aux équipements hertziens soumis à l’Accord régional relatif aux services radiotéléphoniques dans la navigation intérieure, version du JO L 269 du 21.10.2000, p. 50.
+[^17]: RS 0.747.363.33
+[^18]: 2013/638/UE: Décision de la Commission du 12 août 2013 concernant les exigences essentielles relatives aux équipements hertziens marins destinés à être utilisés à bord des navires non soumis à la convention SOLAS en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM), version du JO L 296 du 7.11.2013, p. 22.
+[^19]: 2001/148/CE: Décision de la Commission du 21 février 2001 concernant l’application de l’art. 3, par. 3, point e), de la directive 1999/5/CE sur les balises d’avalanche, version du JO L 55 du 24.2.2001, p. 65.
+[^20]: 2005/53/CE: Décision de la Commission du 25 janvier 2005 relative à l’application de l’art. 3, par. 3, point e), de la directive 1999/5/CE du Parlement européen et du Conseil aux équipements hertziens destinés à participer au système d’identification automatique (Automatic Identification System: AIS), version du JO L 22 du 26.1.2005, p. 14.
+[^21]: 2005/631/CE: Décision de la Commission du 29 août 2005 concernant les exigences essentielles visées par la directive 1999/5/CE du Parlement européen et du Conseil assurant l’accès des services d’urgence aux balises de localisation Cospas-Sarsat, version du JO L 225 du 31.8.2005, p. 28.
+[^22]: Règlement délégué (UE) 2019/320 de la Commission du 12 décembre 2018 complétant la directive 2014/53/UE du Parlement européen et du Conseil en ce qui concerne l’application des exigences essentielles visées à l’art. 3, par. 3, point g), de ladite directive afin d’assurer la localisation de l’appelant dans les communications d’urgence provenant d’appareils mobiles, version du JO L 55 du 25.2.2019, p. 1.
+[^23]: Règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE) no 178/2002 et le règlement (CE) no 1223/2009 et abrogeant les directives du Conseil 90/385/CEE et 93/42/CEE, JO L 117 du 5.5.2017, p. 1; modifié en dernier lieu par le règlement (UE) 2020/561, JO L 130 du 24.4.2020, p. 18.
+[^24]: Règlement (UE) 2017/746 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux de diagnostic in vitro et abrogeant la directive 98/79/CE et la décision 2010/227/UE de la Commission, JO L 117 du 5.5.2017, p. 176; modifié en dernier lieu par le règlement (UE) 2022/112, JO L 19 du 28.1.2022, p. 3.
+[^25]: Règlement délégué (UE) 2022/30 de la Commission du 29 octobre 2021 complétant la directive 2014/53/UE du Parlement européen et du Conseil en ce qui concerne l’application des exigences essentielles visées à l’art. 3, par. 3, points d), e) et f), de cette directive, version du JO L 7 du 12.1.2022, p. 6.
+[^26]: Voir note de bas de page relative au ch. 7
+[^27]: RS 817.023.11
+[^28]: Voir note de bas de page relative au ch. 7
+[^29]: Voir note de bas de page relative au ch. 7
+[^30]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, dans la version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+[^31]: RS 741.41
+[^32]: Directive (UE) 2019/520 du Parlement européen et du Conseil du 19 mars 2019 concernant l’interopérabilité des systèmes de télépéage routier et facilitant l’échange transfrontière d’informations relatives au défaut de paiement des redevances routières dans l’Union, JO L 91 du 29.3.2019, p. 45; modifiée en dernier lieu par la directive (UE) 2022/362, JO L 69 du 4.3.2022, p. 1.
+[^33]: Directive (UE) 2019/713 du Parlement européen et du Conseil du 17 avril 2019 concernant la lutte contre la fraude et la contrefaçon des moyens de paiement autres que les espèces et remplaçant la décision-cadre 2001/413/JAI du Conseil, version du JO L 123 du 10.5.2019, p. 18.
+[^34]: Voir note de bas de page relative au ch. 7
+[^35]: Voir note de bas de page relative au ch. 7
+[^36]: Voir note de bas de page relative au ch. 8
+[^37]: Voir note de bas de page relative au ch. 8
+[^38]: Voir note de bas de page relative au ch. 8
+[^39]: Voir note de bas de page relative au ch. 7
+[^40]: Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques d’interface (RIR).
+[^41]: Voir annexe 2.
+[^42]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+[^43]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+[^44]: Ces prescriptions techniques et administratives peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Autres prescriptions.
+[^45]: Règlement d’exécution (UE) 2017/1354 de la Commission du 20 juillet 2017 précisant comment présenter les informations prévues à l’art. 10, par. 10, de la directive 2014/53/UE du Parlement européen et du Conseil, version du JO L 190 du 21.7.2017, p. 7.
