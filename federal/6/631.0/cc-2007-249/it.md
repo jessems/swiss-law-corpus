@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Legge del 18 marzo 2005 sulle dogane (LD)"
 short: "LD"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-249-20220101-it-xml-1.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2007-249-20220901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge sulle dogane
 
 (LD)
 
-del 18 marzo 2005 (Stato 1° gennaio 2022)
+del 18 marzo 2005 (Stato 1° settembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1163,6 +1163,12 @@ Il Consiglio federale è autorizzato a:
 - b. concordare con le autorità estere competenti l’impiego di agenti di collegamento dell’UDSC;
 - c. disciplinare l’estensione dei compiti previsti al capoverso 4.[^48]
 
+###### Art. 92a[^49] Competenza per gli impieghi in Svizzera
+
+<sup>1</sup> Il Consiglio federale è competente per l’approvazione degli impieghi non armati alle frontiere esterne dello spazio Schengen in Svizzera di esperti esteri in materia di protezione delle frontiere, della durata massima di sei mesi, convenuti annualmente con l’Agenzia europea della guardia di frontiera e costiera.
+
+<sup>2</sup> L’Assemblea federale è competente per l’approvazione degli impieghi di durata superiore a sei mesi o armati. In casi urgenti il Consiglio federale può chiedere a posteriori l’approvazione dell’Assemblea federale. Consulta previamente le Commissioni della politica estera e quelle della politica di sicurezza delle due Camere e i Cantoni interessati.
+
 ###### Art. 93 Cassa di previdenza del personale doganale
 
 <sup>1</sup> L’UDSC gestisce una cassa di previdenza per il suo personale.
@@ -1179,17 +1185,17 @@ L’UDSC esegue la legislazione doganale e i trattati internazionali la cui esec
 
 <sup>1</sup> L’UDSC collabora all’esecuzione di disposti federali di natura non doganale, per quanto questi disposti lo prevedano.
 
-<sup>1bis</sup> Nell’ambito dei propri compiti, esso sostiene la lotta contro il riciclaggio di denaro e contro il finanziamento del terrorismo.[^49]
+<sup>1bis</sup> Nell’ambito dei propri compiti, esso sostiene la lotta contro il riciclaggio di denaro e contro il finanziamento del terrorismo.[^50]
 
 <sup>2</sup> Se i tributi sono a destinazione vincolata, l’UDSC deduce dal provento lordo le proprie spese di riscossione.
 
-###### Art. 96 Compiti di sicurezza[^50]
+###### Art. 96 Compiti di sicurezza[^51]
 
-<sup>1</sup> Nel quadro dei propri compiti di natura doganale e non doganale, nell’area di confine l’UDSC svolge anche compiti di sicurezza per contribuire alla sicurezza interna del Paese e alla protezione della popolazione. Queste attività sono coordinate con quelle della polizia federale e cantonale.[^51]
+<sup>1</sup> Nel quadro dei propri compiti di natura doganale e non doganale, nell’area di confine l’UDSC svolge anche compiti di sicurezza per contribuire alla sicurezza interna del Paese e alla protezione della popolazione. Queste attività sono coordinate con quelle della polizia federale e cantonale.[^52]
 
 <sup>2</sup> Sono salvaguardate le competenze delle autorità penali nonché della polizia federale e cantonale. Rimane salvo l’articolo 97.
 
-###### Art. 97[^52] Assunzione di compiti di polizia cantonale
+###### Art. 97[^53] Assunzione di compiti di polizia cantonale
 
 <sup>1</sup> Il DFF può concludere con un Cantone, su richiesta di quest’ultimo, un accordo sulla base del quale l’UDSC è autorizzato ad adempiere compiti di polizia che sono in relazione con l’esecuzione di disposti federali di natura non doganale e che la legislazione della Confederazione ha delegato ai Cantoni.
 
@@ -1221,13 +1227,13 @@ Per l’adempimento dei compiti che le sono assegnati, in particolare per garant
 - d. ricercare persone e cose nell’area di confine;
 - e. controllare l’area di confine.
 
-<sup>1bis</sup> Sempreché la presente legge non contenga norme speciali, è applicabile la legge del 20 marzo 2008[^53] sulla coercizione.[^54]
+<sup>1bis</sup> Sempreché la presente legge non contenga norme speciali, è applicabile la legge del 20 marzo 2008[^54] sulla coercizione.[^55]
 
-<sup>2</sup> ...[^55]
+<sup>2</sup> ...[^56]
 
 ###### Art. 101 Intercettazione e tastamento
 
-<sup>1</sup> L’UDSC può intercettare e interrogare una persona se le circostanze lasciano presumere che essa possa fornire indicazioni utili all’adempimento di un compito che incombe all’UDSC[^56].
+<sup>1</sup> L’UDSC può intercettare e interrogare una persona se le circostanze lasciano presumere che essa possa fornire indicazioni utili all’adempimento di un compito che incombe all’UDSC[^57].
 
 <sup>2</sup>
 
@@ -1260,7 +1266,7 @@ L’UDSC può accertare l’identità di una persona fotografandola o rilevandon
 
 <sup>2</sup> Il Consiglio federale determina i dati biometrici che possono essere rilevati.
 
-###### Art. 104[^57] Messa al sicuro provvisoria, restituzione e confisca
+###### Art. 104[^58] Messa al sicuro provvisoria, restituzione e confisca
 
 <sup>1</sup>
 
@@ -1271,15 +1277,15 @@ L’UDSC può mettere provvisoriamente al sicuro oggetti e valori patrimoniali, 
 
 <sup>2</sup> Esso consegna immediatamente all’autorità competente gli oggetti e i valori patrimoniali. Detta autorità decide se ordinare un sequestro.
 
-<sup>3</sup> Se l’autorità competente non ordina il sequestro, l’UDSC restituisce all’avente diritto gli oggetti e i valori patrimoniali posti sotto la sua custodia. Qualora l’avente diritto o il suo luogo di soggiorno sia sconosciuto, si applica per analogia l’articolo 92 DPA[^58].
+<sup>3</sup> Se l’autorità competente non ordina il sequestro, l’UDSC restituisce all’avente diritto gli oggetti e i valori patrimoniali posti sotto la sua custodia. Qualora l’avente diritto o il suo luogo di soggiorno sia sconosciuto, si applica per analogia l’articolo 92 DPA[^59].
 
-<sup>4</sup> L’UDSC può ordinare la confisca indipendente di oggetti e valori patrimoniali di cui agli articoli 69 e 70 del Codice penale[^59]. La procedura è retta dall’articolo 66 DPA.
+<sup>4</sup> L’UDSC può ordinare la confisca indipendente di oggetti e valori patrimoniali di cui agli articoli 69 e 70 del Codice penale[^60]. La procedura è retta dall’articolo 66 DPA.
 
 ###### Art. 105 Scorta al posto e fermo
 
 <sup>1</sup> L’UDSC può scortare al posto a fini di controllo una persona sospettata di aver commesso o di essere potenzialmente in procinto di commettere gravi infrazioni. Esso può sporgere denuncia all’autorità competente.
 
-<sup>2</sup> In caso di pericolo nel ritardo o di resistenza, l’UDSC può mettere in stato di fermo la persona scortata al posto secondo l’articolo 19 DPA[^60].
+<sup>2</sup> In caso di pericolo nel ritardo o di resistenza, l’UDSC può mettere in stato di fermo la persona scortata al posto secondo l’articolo 19 DPA[^61].
 
 <sup>3</sup> Esso consegna immediatamente la persona fermata all’autorità competente.
 
@@ -1287,7 +1293,7 @@ L’UDSC può mettere provvisoriamente al sicuro oggetti e valori patrimoniali, 
 
 <sup>1</sup>
 
-Il personale del Corpo delle guardie di confine può far uso delle armi di cui all’articolo 4 capoverso 1 della legge del 20 giugno 1997[^61] sulle armi o di altri mezzi di autodifesa e coattivi che necessita per l’adempimento del suo mandato:
+Il personale del Corpo delle guardie di confine può far uso delle armi di cui all’articolo 4 capoverso 1 della legge del 20 giugno 1997[^62] sulle armi o di altri mezzi di autodifesa e coattivi che necessita per l’adempimento del suo mandato:
 
 - a. in caso di legittima difesa;
 - b. in stato di necessità; o
@@ -1306,7 +1312,7 @@ Il Consiglio federale disciplina:
 
 <sup>2</sup> A fini di controllo è pure autorizzato a perquisire recinti e costruzioni situati sulla riva di acque confinarie, eccettuate le abitazioni.
 
-<sup>3</sup> Alla perquisizione di abitazioni e altri locali come pure di immobili cintati e attigui a una casa o di costruzioni si applicano le condizioni di cui all’articolo 48 DPA[^62].
+<sup>3</sup> Alla perquisizione di abitazioni e altri locali come pure di immobili cintati e attigui a una casa o di costruzioni si applicano le condizioni di cui all’articolo 48 DPA[^63].
 
 ###### Art. 108 Impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza
 
@@ -1346,27 +1352,27 @@ L’UDSC può gestire sistemi d’informazione, segnatamente per:
 - g. svolgere e analizzare l’esecuzione dei disposti federali di natura non doganale;
 - h. svolgere e analizzare attività nell’ambito della lotta alla criminalità.
 
-<sup>2bis</sup> I sistemi d’informazione con dati personali, compresi dati degni di particolare protezione, sono disciplinati negli articoli 110*a*–110*f*.[^63]
+<sup>2bis</sup> I sistemi d’informazione con dati personali, compresi dati degni di particolare protezione, sono disciplinati negli articoli 110*a*–110*f*.[^64]
 
 <sup>3</sup>
 
-Il Consiglio federale disciplina:[^64]
+Il Consiglio federale disciplina:[^65]
 
 - a. l’organizzazione e la gestione dei sistemi d’informazione;
 - b. i cataloghi dei dati da registrare;
-- c.[^65] la ripresa in un sistema d’informazione dell’UDSC di dati provenienti da altri sistemi d’informazione della Confederazione nel quadro dell’articolo 111 capoverso 1;
+- c.[^66] la ripresa in un sistema d’informazione dell’UDSC di dati provenienti da altri sistemi d’informazione della Confederazione nel quadro dell’articolo 111 capoverso 1;
 - d. il diritto di elaborazione dei dati;
-- d<sup>bis</sup>.[^66] l’acquisizione e la comunicazione dei dati nel quadro degli articoli 112 e 113;
+- d<sup>bis</sup>.[^67] l’acquisizione e la comunicazione dei dati nel quadro degli articoli 112 e 113;
 - e. la durata di conservazione dei dati;
 - f. l’archiviazione e la distruzione dei dati.
 
-###### Art. 110a[^67] Sistema d’informazione in materia penale
+###### Art. 110a[^68] Sistema d’informazione in materia penale
 
 <sup>1</sup> L’UDSC gestisce un sistema d’informazione per il perseguimento e il giudizio di casi penali nonché per il trattamento di domande di assistenza amministrativa e giudiziaria.
 
 <sup>2</sup>
 
-Il sistema d’informazione serve all’esecuzione della presente legge, del DPA[^68] e della legge federale del 20 marzo 1981[^69] sull’assistenza internazionale in materia penale, in particolare per:
+Il sistema d’informazione serve all’esecuzione della presente legge, del DPA[^69] e della legge federale del 20 marzo 1981[^70] sull’assistenza internazionale in materia penale, in particolare per:
 
 - a. l’accertamento e il perseguimento di reati;
 - b. la concessione dell’assistenza giudiziaria e amministrativa nazionale e internazionale;
@@ -1379,13 +1385,13 @@ Il sistema d’informazione serve all’esecuzione della presente legge, del DPA
 Nel sistema d’informazione possono essere elaborati i seguenti dati personali degni di particolare protezione:
 
 - a. indicazioni necessarie per identificare, localizzare e contattare una persona;
-- b. indicazioni concernenti l’appartenenza religiosa, nonché profili della personalità ai sensi dell’articolo 3 lettera d della legge federale del 19 giugno 1992[^70] sulla protezione dei dati, sempre che ciò sia eccezionalmente necessario per il perseguimento penale;
+- b. indicazioni concernenti l’appartenenza religiosa, nonché profili della personalità ai sensi dell’articolo 3 lettera d della legge federale del 19 giugno 1992[^71] sulla protezione dei dati, sempre che ciò sia eccezionalmente necessario per il perseguimento penale;
 - c. indicazioni su sospetti di infrazione;
 - d. indicazioni su elementi oggettivi di reato, nonché su oggetti e mezzi di prova sequestrati;
 - e. indicazioni sullo svolgimento di procedimenti penali e di procedure di assistenza giudiziaria e amministrativa;
 - f. indicazioni sulla riscossione e sull’assicurazione di tributi, multe e pene.
 
-###### Art. 110b[^71] Sistema d’informazione per la gestione dei risultati dei controlli doganali
+###### Art. 110b[^72] Sistema d’informazione per la gestione dei risultati dei controlli doganali
 
 <sup>1</sup> L’UDSC gestisce un sistema d’informazione per la gestione dei risultati dei controlli doganali.
 
@@ -1406,7 +1412,7 @@ Nel sistema d’informazione possono essere elaborati i seguenti dati personali 
 - c. indicazioni sulle misure di diritto amministrativo ordinate o che devono eventualmente essere adottate;
 - d. informazioni circa un eventuale procedimento penale avviato sulla scorta del controllo doganale.
 
-###### Art. 110c[^72] Sistema d’informazione per l’elaborazione di analisi dei rischi
+###### Art. 110c[^73] Sistema d’informazione per l’elaborazione di analisi dei rischi
 
 <sup>1</sup> Il Centro di situazione e analisi dell’UDSC gestisce un sistema d’informazione per l’elaborazione di analisi dei rischi.
 
@@ -1430,7 +1436,7 @@ Nel sistema d’informazione possono essere elaborati i seguenti dati personali 
 
 <sup>4</sup> I risultati delle analisi dei rischi possono essere resi accessibili alle persone autorizzate sul sito Intranet dell’UDSC.
 
-###### Art. 110d[^73] Sistema d’informazione per il sostegno alla conduzione
+###### Art. 110d[^74] Sistema d’informazione per il sostegno alla conduzione
 
 <sup>1</sup> L’UDSC gestisce un sistema d’informazione per il sostegno alla conduzione.
 
@@ -1444,7 +1450,7 @@ Nel sistema d’informazione possono essere elaborati i seguenti dati personali,
 - b. indicazioni sugli eventi trattati dalle centrali d’intervento;
 - c. indicazioni sulle risorse dell’UDSC e delle autorità coinvolte.
 
-###### Art. 110e[^74] Sistema d’informazione per la documentazione delle attività del Corpo delle guardie di confine
+###### Art. 110e[^75] Sistema d’informazione per la documentazione delle attività del Corpo delle guardie di confine
 
 <sup>1</sup> L’UDSC gestisce un sistema d’informazione per la documentazione delle attività del Corpo delle guardie di confine e per l’elaborazione di statistiche e analisi dei rischi.
 
@@ -1463,14 +1469,14 @@ Nel sistema d’informazione possono essere elaborati i seguenti dati personali 
 Le seguenti persone hanno accesso, mediante procedura di richiamo, ai dati di cui al capoverso 2 lettere a–c:
 
 - a.
-  i collaboratori di fedpol competenti per:[^75]
+  i collaboratori di fedpol competenti per:[^76]
   - 1. la lotta contro la criminalità, in particolare contro i reati il cui perseguimento è di competenza della Confederazione,
   - 2. la lotta contro il riciclaggio di denaro e il finanziamento del terrorismo;
-- b. i collaboratori della Segreteria di Stato della migrazione competenti per l’esecuzione della legge federale del 16 dicembre 2005[^76] sugli stranieri e la loro integrazione[^77] e della legge del 26 giugno 1998[^78] sull’asilo.
+- b. i collaboratori della Segreteria di Stato della migrazione competenti per l’esecuzione della legge federale del 16 dicembre 2005[^77] sugli stranieri e la loro integrazione[^78] e della legge del 26 giugno 1998[^79] sull’asilo.
 
 <sup>4</sup> Nel quadro degli accordi di cui all’articolo 97 è possibile concedere l’accesso, mediante procedura di richiamo, ai dati di cui al capoverso 2 lettere a–c ai collaboratori delle autorità cantonali di polizia competenti per la lotta contro la criminalità.
 
-###### Art. 110f[^79] Sistema d’informazione per telecamere, videoregistratori e altri apparecchi di sorveglianza
+###### Art. 110f[^80] Sistema d’informazione per telecamere, videoregistratori e altri apparecchi di sorveglianza
 
 <sup>1</sup> L’UDSC gestisce un sistema d’informazione per la gestione di registrazioni effettuate in virtù degli articoli 108 o 128*a*.
 
@@ -1484,13 +1490,13 @@ Nel sistema d’informazione possono essere elaborati in particolare i dati rela
 - d. persone, merci e oggetti che si trovano in depositi franchi doganali o in locali in cui vi sono valori;
 - e. persone e veicoli osservati in segreto secondo l’articolo 128*a*.
 
-###### Art. 110g[^80] Interfacce
+###### Art. 110g[^81] Interfacce
 
 <sup>1</sup> I sistemi d’informazione di cui agli articoli 110*a*–110*f* possono essere collegati tra loro e con altri sistemi d’informazione dell’UDSC in maniera tale da consentire agli utenti che dispongono dei diritti d’accesso di verificare con un’unica interrogazione se una determinata persona od organizzazione è registrata in un sistema d’informazione.
 
 <sup>2</sup> Il collegamento dei sistemi d’informazione di cui agli articoli 110*a*–110*f* con altri sistemi d’informazione dell’Amministrazione federale ai quali l’UDSC ha accesso è possibile soltanto se la legislazione relativa a tali altri sistemi lo prevede.
 
-###### Art. 110h[^81] Piattaforme di analisi
+###### Art. 110h[^82] Piattaforme di analisi
 
 <sup>1</sup> Per i sistemi d’informazione dell’UDSC è possibile realizzare piattaforme di analisi. Una piattaforma di analisi si compone di una piattaforma di analisi sommaria e di una piattaforma di analisi dettagliata.
 
@@ -1514,7 +1520,7 @@ Possono in particolare essere comunicati i seguenti dati e connessioni di dati, 
 
 - a. indicazioni concernenti l’identità di persone;
 - b. indicazioni concernenti gli assoggettamenti a tributi;
-- c.[^82] indicazioni concernenti procedimenti amministrativi e penali pendenti o conclusi, nonché sanzioni amministrative e penali rientranti nelle competenze dell’UDSC;
+- c.[^83] indicazioni concernenti procedimenti amministrativi e penali pendenti o conclusi, nonché sanzioni amministrative e penali rientranti nelle competenze dell’UDSC;
 - d indicazioni concernenti l’introduzione, l’importazione e l’esportazione di merci;
 - e. indicazioni concernenti reati commessi o la cui commissione è potenzialmente imminente, comprese le infrazioni a disposti federali di natura non doganale;
 - f. indicazioni concernenti passaggi del confine;
@@ -1532,29 +1538,29 @@ L’UDSC può rendere accessibili alle autorità menzionate qui appresso i segue
 
 <sup>5</sup> Il Consiglio federale disciplina i particolari, segnatamente lo scopo e il contenuto della comunicazione di dati.
 
-<sup>6</sup> I dati comunicati devono essere utilizzati esclusivamente in modo conforme allo scopo previsto. Essi non possono essere trasmessi a terzi senza il consenso dell’UDSC. È fatto salvo l’articolo 6 capoverso 1 della legge federale del 19 giugno 1992[^83] sulla protezione dei dati.
+<sup>6</sup> I dati comunicati devono essere utilizzati esclusivamente in modo conforme allo scopo previsto. Essi non possono essere trasmessi a terzi senza il consenso dell’UDSC. È fatto salvo l’articolo 6 capoverso 1 della legge federale del 19 giugno 1992[^84] sulla protezione dei dati.
 
 ###### Art. 113 Comunicazione di dati ad autorità estere
 
 L’UDSC può comunicare dati, inclusi i dati personali degni di particolare protezione e i profili della personalità, ad autorità di altri Stati nonché ad organizzazioni sopranazionali o internazionali (autorità estere) in singoli casi o mediante procedura di richiamo, sempre che un trattato internazionale lo preveda.
 
-## Capitolo 2: Assistenza amministrativa tra autorità svizzere[^84]
+## Capitolo 2: Assistenza amministrativa tra autorità svizzere[^85]
 
-###### Art. 114 ...[^85]
+###### Art. 114 ...[^86]
 
 <sup>1</sup> L’UDSC e altre autorità svizzere si prestano vicendevolmente assistenza amministrativa nell’adempimento dei loro compiti e collaborano mutualmente.
 
 <sup>2</sup> Le autorità svizzere comunicano all’UDSC dati, inclusi i dati personali degni di particolare protezione e i profili della personalità, sempre che ciò sia necessario per l’esecuzione dei disposti ch’esso deve applicare.
 
-## Capitolo 3: Assistenza amministrativa internazionale[^86]
+## Capitolo 3: Assistenza amministrativa internazionale[^87]
 
-###### Art. 115[^87] Oggetto e campo d’applicazione
+###### Art. 115[^88] Oggetto e campo d’applicazione
 
 <sup>1</sup> Nell’ambito delle proprie competenze, l’UDSC può prestare a richiesta assistenza amministrativa alle autorità estere nell’esecuzione dei loro compiti, segnatamente per garantire la corretta applicazione del diritto doganale, nonché per prevenire, scoprire e perseguire infrazioni contro il diritto doganale, sempre che ciò sia previsto da un trattato internazionale.
 
 <sup>2</sup> Ove un trattato internazionale lo preveda, esso può concedere l’assistenza amministrativa anche d’ufficio.
 
-###### Art. 115a[^88] Competenza
+###### Art. 115a[^89] Competenza
 
 <sup>1</sup> L’UDSC esegue l’assistenza amministrativa in base alle domande estere e presenta le domande svizzere.
 
@@ -1562,17 +1568,17 @@ L’UDSC può comunicare dati, inclusi i dati personali degni di particolare pro
 
 <sup>3</sup> Se l’autorità competente non è in grado di eseguire i provvedimenti richiesti, l’UDSC esegue l’assistenza amministrativa con l’ausilio dell’autorità competente.
 
-###### Art. 115b[^89] Domanda
+###### Art. 115b[^90] Domanda
 
 <sup>1</sup> La domanda di uno Stato estero deve essere presentata per scritto in una lingua ufficiale svizzera o in inglese e contenere le indicazioni previste nel trattato internazionale.
 
 <sup>2</sup> Se queste condizioni non sono soddisfatte, l’autorità competente lo comunica per scritto all’autorità richiedente, dandole la possibilità di completare per scritto la domanda.
 
-###### Art. 115c[^90] Provvedimenti ammessi
+###### Art. 115c[^91] Provvedimenti ammessi
 
 Ai fini della produzione di informazioni, documentazione, oggetti o valori patrimoniali sono ammessi unicamente i provvedimenti previsti dal diritto svizzero e che possono essere applicati nell’ambito del diritto doganale o dei disposti federali di natura non doganale.
 
-###### Art. 115d[^91] Obbligo di collaborazione
+###### Art. 115d[^92] Obbligo di collaborazione
 
 <sup>1</sup> Nell’ambito dell’articolo 115*c* l’UDSC può obbligare la persona interessata dalla domanda a collaborare ed esigere in particolare da essa informazioni, dati e documenti.
 
@@ -1580,17 +1586,17 @@ Ai fini della produzione di informazioni, documentazione, oggetti o valori patri
 
 <sup>3</sup> Se la persona interessata rifiuta di collaborare o di deporre, l’UDSC emana una decisione sull’obbligo di collaborare e di produrre informazioni, dati e documenti.
 
-###### Art. 115e[^92] Provvedimenti coercitivi
+###### Art. 115e[^93] Provvedimenti coercitivi
 
 <sup>1</sup> Provvedimenti coercitivi possono essere ordinati se il diritto svizzero o il diritto internazionale ne prevede l’esecuzione.
 
-<sup>2</sup> Gli articoli 45–60 DPA[^93] sono applicabili.
+<sup>2</sup> Gli articoli 45–60 DPA[^94] sono applicabili.
 
-###### Art. 115f[^94] Diritto di partecipazione
+###### Art. 115f[^95] Diritto di partecipazione
 
 Se è stata obbligata a collaborare conformemente all’articolo 115*d* o se sono stati ordinati provvedimenti coercitivi conformemente all’articolo 115*e*, la persona interessata dalla domanda può partecipare alla procedura e consultare gli atti.
 
-###### Art. 115g[^95] Procedura semplificata
+###### Art. 115g[^96] Procedura semplificata
 
 <sup>1</sup> Se acconsente a trasmettere all’autorità richiedente informazioni, documentazione, oggetti o valori patrimoniali, la persona interessata dalla domanda ne informa per scritto l’autorità competente. Il consenso è irrevocabile.
 
@@ -1598,23 +1604,23 @@ Se è stata obbligata a collaborare conformemente all’articolo 115*d* o se son
 
 <sup>3</sup> Se il consenso riguarda soltanto una parte delle informazioni, della documentazione, degli oggetti o dei valori patrimoniali, alla parte rimanente si applica la procedura ordinaria.
 
-###### Art. 115h[^96] Procedura ordinaria
+###### Art. 115h[^97] Procedura ordinaria
 
 <sup>1</sup> L’autorità competente notifica alla persona interessata dalla domanda una decisione finale in cui motiva l’assistenza amministrativa e determina l’entità delle informazioni, della documentazione, degli oggetti o dei valori patrimoniali da trasmettere.
 
 <sup>2</sup> Le informazioni, la documentazione, gli oggetti o i valori patrimoniali presumibilmente irrilevanti non possono essere trasmessi. L’autorità competente li rimuove o li rende irriconoscibili.
 
-###### Art. 115i[^97] Rimedi giuridici
+###### Art. 115i[^98] Rimedi giuridici
 
 <sup>1</sup> Le decisioni incidentali, comprese le decisioni relative ai provvedimenti coercitivi, sono immediatamente esecutive. Esse non possono essere impugnate separatamente.
 
 <sup>2</sup> Le decisioni incidentali che, a causa del sequestro o del blocco di valori patrimoniali e di oggetti di valore, provocano un pregiudizio immediato o non più riparabile possono essere impugnate separatamente.
 
-<sup>3</sup> Contro le decisioni incidentali di cui al capoverso 2 e la decisione finale può essere interposto ricorso al Tribunale amministrativo federale; quest’ultimo decide in via definitiva. La legittimazione a ricorrere è retta dall’articolo 48 della legge federale del 20 dicembre 1968[^98] sulla procedura amministrativa.
+<sup>3</sup> Contro le decisioni incidentali di cui al capoverso 2 e la decisione finale può essere interposto ricorso al Tribunale amministrativo federale; quest’ultimo decide in via definitiva. La legittimazione a ricorrere è retta dall’articolo 48 della legge federale del 20 dicembre 1968[^99] sulla procedura amministrativa.
 
 # Titolo settimo: Protezione giuridica
 
-###### Art. 116[^99]
+###### Art. 116[^100]
 
 <sup>1</sup> Contro le decisioni degli uffici doganali è ammissibile il ricorso presso le direzioni di circondario.
 
@@ -1622,7 +1628,7 @@ Se è stata obbligata a collaborare conformemente all’articolo 115*d* o se son
 
 <sup>2</sup> Nelle procedure davanti al Tribunale amministrativo federale e dinanzi al Tribunale federale, l’UDSC è rappresentato dalla Direzione generale delle dogane.
 
-<sup>3</sup> Il termine di ricorso di prima istanza contro l’imposizione è di 60 giorni a contare dall’allestimento della decisione d’imposizione.[^100]
+<sup>3</sup> Il termine di ricorso di prima istanza contro l’imposizione è di 60 giorni a contare dall’allestimento della decisione d’imposizione.[^101]
 
 <sup>4</sup> Per il rimanente, la procedura di ricorso è retta dalle disposizioni generali della procedura federale.
 
@@ -1647,7 +1653,7 @@ Sono infrazioni doganali:
 - a. omettendo di dichiarare la merce, occultandola, dichiarandola inesattamente o in qualsiasi altro modo sottrae tutti o parte dei tributi doganali; oppure
 - b. procaccia altrimenti a sé o a un terzo un profitto doganale indebito.
 
-<sup>2</sup> È fatto salvo l’articolo 14 DPA[^101].
+<sup>2</sup> È fatto salvo l’articolo 14 DPA[^102].
 
 <sup>3</sup> In caso di circostanze aggravanti, l’importo massimo della multa comminata è aumentato della metà. Può inoltre essere pronunciata una pena detentiva fino a un anno.
 
@@ -1706,11 +1712,11 @@ Sono circostanze aggravanti:
 
 ###### Art. 125 Infrazioni commesse nell’azienda
 
-Se la multa applicabile non supera i 100 000 franchi e l’individuazione delle persone punibili in virtù dell’articolo 6 DPA[^102] implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’azienda (art. 7 DPA) al pagamento della multa.
+Se la multa applicabile non supera i 100 000 franchi e l’individuazione delle persone punibili in virtù dell’articolo 6 DPA[^103] implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’azienda (art. 7 DPA) al pagamento della multa.
 
-###### Art. 126 Concorso di infrazioni[^103]
+###### Art. 126 Concorso di infrazioni[^104]
 
-<sup>1</sup> Se una fattispecie costituisce in pari tempo una frode o una messa in pericolo del dazio e una ricettazione doganale[^104], si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
+<sup>1</sup> Se una fattispecie costituisce in pari tempo una frode o una messa in pericolo del dazio e una ricettazione doganale[^105], si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
 
 <sup>2</sup> Se una fattispecie costituisce in pari tempo un’infrazione doganale e un’altra infrazione il cui perseguimento incombe all’UDSC, si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
 
@@ -1725,15 +1731,15 @@ Sempre che non sia adempita la fattispecie legale di un’infrazione doganale, �
 
 <sup>2</sup> L’inosservanza di un ordine verbale del personale dell’UDSC o di un ordine impartito mediante segnali o tavole è punita con la multa sino a 2000 franchi. L’ordine impartito non deve necessariamente comminare la pena prevista nel presente articolo.
 
-<sup>3</sup> È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale[^105].
+<sup>3</sup> È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale[^106].
 
 ###### Art. 128 Azione penale
 
-<sup>1</sup> Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA[^106].
+<sup>1</sup> Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA[^107].
 
 <sup>2</sup> L’UDSC è l’autorità competente per il perseguimento e il giudizio.
 
-###### Art. 128a[^107] Osservazione
+###### Art. 128a[^108] Osservazione
 
 <sup>1</sup>
 
@@ -1755,7 +1761,7 @@ La comunicazione è differita o tralasciata se:
 
 ###### Art. 129 Prescrizione dell’azione penale
 
-La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA[^108] si applica a tutte le infrazioni doganali.
+La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA[^109] si applica a tutte le infrazioni doganali.
 
 # Titolo nono: Disposizioni finali
 
@@ -1765,7 +1771,7 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge.
 
 ###### Art. 131 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> La legge del 1° ottobre 1925[^109] sulle dogane è abrogata.
+<sup>1</sup> La legge del 1° ottobre 1925[^110] sulle dogane è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata in allegato.
 
@@ -1775,7 +1781,7 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge.
 
 <sup>2</sup> Le autorizzazioni e gli accordi esistenti al momento dell’entrata in vigore della presente legge rimangono validi per un periodo massimo di due anni.
 
-<sup>3</sup> A contare dall’entrata in vigore della presente legge i depositi doganali a tenore degli articoli 42 e 46*a* della legge federale del 1° ottobre 1925[^110] sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due anni.
+<sup>3</sup> A contare dall’entrata in vigore della presente legge i depositi doganali a tenore degli articoli 42 e 46*a* della legge federale del 1° ottobre 1925[^111] sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due anni.
 
 <sup>4</sup> Le fideiussioni doganali esistenti al momento dell’entrata in vigore della presente legge rimangono valide; si applica il nuovo diritto.
 
@@ -1783,9 +1789,9 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge.
 
 <sup>6</sup> I ricorsi contro decisioni su ricorso pronunciate dalle direzioni di circondario, pendenti presso la Direzione generale delle dogane al momento dell’entrata in vigore della presente legge, sono decisi dalla Direzione medesima.
 
-<sup>7</sup> ...[^111]
+<sup>7</sup> ...[^112]
 
-###### Art. 132a[^112] Disposizione transitoria della modifica del 18 marzo 2016
+###### Art. 132a[^113] Disposizione transitoria della modifica del 18 marzo 2016
 
 Le persone di cui all’articolo 91*a* che al momento dell’entrata in vigore della modifica del 18 marzo 2016 sono già assunte devono prestare giuramento entro un anno dall’entrata in vigore di tale modifica. Il giuramento può essere sostituito dalla promessa solenne.
 
@@ -1795,7 +1801,7 @@ Le persone di cui all’articolo 91*a* che al momento dell’entrata in vigore d
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2007[^113]
+Data dell’entrata in vigore: 1° maggio 2007[^114]
 
 Allegato
 
@@ -1803,7 +1809,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^114]
+...[^115]
 
 [^1]: RS 101
 [^2]: FF 2004 485
@@ -1853,69 +1859,70 @@ Allegato
 [^46]: Introdotto dall’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di note tra la Svizzera e la Comunità europea relativi al recepimento del regolamento FRONTEX e del regolamento RABIT (RU 2009 4583; FF 2008 1225). Nuovo testo giusta il n. 3 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
 [^47]: Introdotto dal n. 3 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
 [^48]: Introdotto dal n. 3 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
-[^49]: Introdotto dal n. I 5 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^50]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^49]: Introdotto dall’all. n. 3 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
+[^50]: Introdotto dal n. I 5 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
 [^51]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^52]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^53]: RS 364
-[^54]: Introdotto dal n. 5 dell’all. alla L del 20 mar. 2008 sulla coercizone, in vigore dal 1° gen. 2009 (RU 2008 5463; FF 2006 2327).
-[^55]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^56]: Nuova espr. giusta il n. I 16 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^57]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^58]: RS 313.0
-[^59]: RS 311.0
-[^60]: RS 313.0
-[^61]: RS 514.54
-[^62]: RS 313.0
-[^63]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^64]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^53]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^54]: RS 364
+[^55]: Introdotto dal n. 5 dell’all. alla L del 20 mar. 2008 sulla coercizone, in vigore dal 1° gen. 2009 (RU 2008 5463; FF 2006 2327).
+[^56]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^57]: Nuova espr. giusta il n. I 16 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^58]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^59]: RS 313.0
+[^60]: RS 311.0
+[^61]: RS 313.0
+[^62]: RS 514.54
+[^63]: RS 313.0
+[^64]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^65]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^66]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^67]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^68]: RS 313.0
-[^69]: RS 351.1
-[^70]: RS 235.1
-[^71]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^66]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^67]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^68]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^69]: RS 313.0
+[^70]: RS 351.1
+[^71]: RS 235.1
 [^72]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^73]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^74]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^75]: Nuovo testo giusta il n. 3 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
-[^76]: RS 142.20
-[^77]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
-[^78]: RS 142.31
-[^79]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^75]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^76]: Nuovo testo giusta il n. 3 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
+[^77]: RS 142.20
+[^78]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
+[^79]: RS 142.31
 [^80]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^81]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^82]: Nuovo testo giusta il n. I 16 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^83]: RS 235.1
-[^84]: Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^85]: Abrogata dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, con effetto dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^86]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^87]: Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^88]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^82]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^83]: Nuovo testo giusta il n. I 16 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^84]: RS 235.1
+[^85]: Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^86]: Abrogata dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, con effetto dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^87]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^88]: Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^89]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^90]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^91]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^92]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^93]: RS 313.0
-[^94]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^93]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^94]: RS 313.0
 [^95]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^96]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^97]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^98]: RS 172.021
-[^99]: Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^100]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^101]: RS 313.0
+[^98]: Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^99]: RS 172.021
+[^100]: Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^101]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^102]: RS 313.0
-[^103]: Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore dal 1° lug. 2007 (RU 2007 2895; FF 2005 5045).
-[^104]: Corretto: Infrazione dei divieti.
-[^105]: RS 311.0
-[^106]: RS 313.0
-[^107]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^108]: RS 313.0
-[^109]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50]
-[^110]: [CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2]
-[^111]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^112]: Introdotto dal n. I della L del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^113]: DCF del 4 apr. 2007.
-[^114]: Le mod. possono essere consultate alla RU 2007 1411.
+[^103]: RS 313.0
+[^104]: Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore dal 1° lug. 2007 (RU 2007 2895; FF 2005 5045).
+[^105]: Corretto: Infrazione dei divieti.
+[^106]: RS 311.0
+[^107]: RS 313.0
+[^108]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^109]: RS 313.0
+[^110]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50]
+[^111]: [CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2]
+[^112]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^113]: Introdotto dal n. I della L del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^114]: DCF del 4 apr. 2007.
+[^115]: Le mod. possono essere consultate alla RU 2007 1411.
