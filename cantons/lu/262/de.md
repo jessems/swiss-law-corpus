@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/213945/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/237028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10472"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ zum Gesetz über die Organisation der Gerichte und
 Behörden in Zivil-, Straf- und
 verwaltungsgerichtlichen Verfahren
 (Justizverordnung, JusV)
-vom 26. März 2013 (Stand 1. September 2021)
+vom 26. März 2013 (Stand 1. September 2022)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1,
-56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 1,
+56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 20101,
 § 38a Absatz 2 des Enteignungsgesetzes vom 29. Juni 19702, § 20 Absatz 3 des Archivgesetzes vom 16. Juni 20033 und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 20104, *
 beschliesst:
 
@@ -1029,7 +1029,7 @@ Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden. *
 Verhältnis Richterinnen und Richter–Gerichtsschreiberinnen
 und Gerichtsschreiber
 1
-Das Verhältnis der Stellenprozente zwischen Richterstellen (ohne Einrechnung der Abteilungspräsidentinnen und -präsidenten) und Gerichtsschreiberstellen soll an den Bezirksgerichten grundsätzlich 1:1 betragen.
+An den Bezirksgerichten wird ein Verhältnis der Stellenprozente zwischen Richterstellen und Gerichtsschreiberstellen von 1:1 angestrebt. *
 2
 
 Die Gruppe erstinstanzliche Gerichte kann Abweichungen von bis zu 50 Stellenprozenten pro Gericht selbständig vornehmen. Sie hat dabei die Budgetlimiten zu beachten.
@@ -1976,7 +1976,7 @@ Verfahren rechtskräftig abgeschlossen hat.
 Begriff
 Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf
 Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)17, Artikel 14 Ziffer 1 des Internationalen Pakts über
-bürgerliche und politische Rechte vom 18. September 1992 (IPBPR) 18, Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
+bürgerliche und politische Rechte vom 18. September 1992 (IPBPR)18, Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
 18. April 1999 (BV)19 sowie auf eidgenössisches oder kantonales Verfahrensrecht eine
 mündliche Verhandlung durchzuführen ist und die Öffentlichkeit nicht im Einklang mit
 diesen Bestimmungen ausgeschlossen wird.
@@ -2273,6 +2273,7 @@ Ingress
 § 60 Abs. 5
 § 60 Abs. 5
 § 61 Abs. 3
+§ 62 Abs. 1
 § 69 Abs. 2bis
 § 73 Abs. 2
 § 73 Abs. 3
@@ -2310,6 +2311,7 @@ Beschlussdatum
 12.10.2015
 06.12.2017
 06.12.2017
+10.05.2022
 12.10.2015
 04.09.2013
 12.10.2015
@@ -2347,6 +2349,7 @@ Inkrafttreten
 01.01.2016
 01.01.2019
 01.01.2019
+01.09.2022
 01.01.2016
 01.01.2015
 01.01.2016
@@ -2380,6 +2383,7 @@ aufgehoben
 aufgehoben
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2421,6 +2425,7 @@ G 2021-037
 G 2015 245
 G 2018-027
 G 2018-027
+G 2022-031
 G 2015 245
 G 2013 441
 G 2015 245
@@ -2480,6 +2485,7 @@ Beschlussdatum
 03.05.2021
 03.05.2021
 03.05.2021
+10.05.2022
 
 Inkrafttreten
 01.06.2013
@@ -2517,6 +2523,7 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+01.09.2022
 
 Element
 Erlass
@@ -2554,6 +2561,7 @@ Ingress
 § 10 Abs. 2
 § 12
 § 12 Abs. 2
+§ 62 Abs. 1
 
 Änderung
 Erstfassung
@@ -2590,6 +2598,7 @@ aufgehoben
 aufgehoben
 eingefügt
 Titel geändert
+geändert
 geändert
 
 Fundstelle G
@@ -2628,3 +2637,4 @@ G 2021-037
 G 2021-037
 G 2021-037
 G 2021-037
+G 2022-031
