@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.01"
 title: "Loi sanitaire"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199250/fr"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/221404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9106"
 format: "pdf"
 ---
@@ -95,10 +95,13 @@ utilisation adéquate.
 2 La mise à disposition d'appareils publics de bronzage à des mineurs
 
 est interdite.
-Vente de tabacs
-aux mineurs
+Vente de tabac
+aux personnes
+mineures
 
-Art. 6b38) La vente des produits du tabac aux mineurs est interdite.
+Art. 6b38)50) La vente et la remise de produits du tabac, de cigarettes
+électroniques ou produits similaires aux personnes mineures est
+interdite.
 
 2
 
@@ -119,9 +122,8 @@ b)46) de développer à un niveau global des activités de prévention et
 de promotion de la santé;
 c)
 d’inciter chacun à assumer sa responsabilité personnelle.
-3 Le Département de la formation, de la culture et des sports
+3 Le Département de la formation, de la culture et des sports insère
 
-insère
 l’éducation à la santé dans les programmes de la scolarité obligatoire,
 ainsi que dans ceux des différentes divisions du Service de la formation
 postobligatoire.46)
@@ -1463,7 +1465,7 @@ péréquation financière, en vigueur depuis le 1er janvier 2005. Nouvelle teneu
 le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er mars 2005
 23) Abrogé par le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1 er mars 2005
 24) Nouvelle teneur selon le ch. XlX de la loi du 22 novembre 2006 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier
 2007
 25) Introduit par la section 1 de la loi du 20 décembre 2006 sur les droits des patients, en
 vigueur depuis le 1er avril 2007 (RSJU 810.02)
@@ -1476,14 +1478,14 @@ décembre 2007
 29) Nouvelle teneur selon le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1 er
 décembre 2007
 30) RS 235.154
-31) Abrogée par le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1 er
+31) Abrogée par le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1er
 décembre 2007
 32) Introduit par l'article 43 de la loi du 16 juin 2010 sur l'organisation gérontologique, en
 vigueur depuis le 1er janvier 2011 (RSJU 810.41)
 33) Nouvelle teneur selon l'article 61, alinéa 1, de la loi du 26 octobre 2011 sur les
 établissements hospitaliers, en vigueur depuis le 1er janvier 2012 (RSJU 810.11)
 34) Nouvelle dénomination selon l'article 19, lettre a, du décret d'organisation du
-Gouvernement et de l'administration cantonale, en vigueur depuis le 1er août 2011
+Gouvernement et de l'administration cantonale, en vigueur depuis le 1 er août 2011
 (RSJU 172.111)
 35) Nouvelle teneur selon le ch. XX de la loi du 23 mai 2012 portant modification des
 actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
@@ -1497,7 +1499,7 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 810.01
 
 37) RS 210
-38) Introduit par le ch. I de la loi du 26 septembre 2012, en vigueur depuis le 1er janvier
+38) Introduit par le ch. I de la loi du 26 septembre 2012, en vigueur depuis le 1 er janvier
 
 2013
 39) Abrogée par le ch. l de la loi du 27 novembre 2013, en vigueur depuis le 1 er mars
@@ -1506,14 +1508,14 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 40) Nouvelle teneur selon le ch. l de la loi du 27 novembre 2013, en vigueur depuis le
 
 1er mars 2014
-41) Introduit(e) par le ch. l de la loi du 27 novembre 2013, en vigueur depuis le 1 er mars
+41) Introduit(e) par le ch. l de la loi du 27 novembre 2013, en vigueur depuis le 1er mars
 
 2014
 42) RS 811.11
 43) Nouvelle teneur selon le ch. I de la loi du 2 septembre 2020, en vigueur depuis le
 
 1er janvier 2020
-44) Abrogé par le ch. I de la loi du 2 septembre 2020, en vigueur depuis le 1 er janvier
+44) Abrogé par le ch. I de la loi du 2 septembre 2020, en vigueur depuis le 1er janvier
 
 2020
 45) Introduit par le ch. I de la loi du 2 septembre 2020, en vigueur depuis le 1 er janvier
@@ -1529,5 +1531,9 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 49) Nouvelle teneur selon le ch. I de la loi du 2 septembre 2020, en vigueur depuis le
 
 1er janvier 2021
+teneur selon le ch. I de la loi du 22 juin 2022, en vigueur depuis le
+1er septembre 2022
+
+50) Nouvelle
 
 28
