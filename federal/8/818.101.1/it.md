@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220701-it-xml-4.xml"
+version: "2022-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
+del 29 aprile 2015 (Stato 1° settembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -818,6 +818,82 @@ La rimunerazione del valore contabile uniforme del medicamento di cui al capover
 
 <sup>6</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative per la sua attività di assicuratore secondo l’articolo 64*e* capoverso 5 lettera c secondo l’onere. La tariffa oraria ammonta a 95 franchi e comprende le spese salariali, i contributi sociali e le spese infrastrutturali. Per le spese non incluse nelle spese amministrative per eventuali revisioni, adattamenti dei sistemi e interessi negativi sono rimunerati i costi effettivi.
 
+###### Art. 64g[^29] Assunzione dei costi delle vaccinazioni contro il vaiolo delle scimmie
+
+<sup>1</sup>
+
+La Confederazione assume i costi delle vaccinazioni contro il vaiolo delle scimmie effettuate sulle seguenti persone conformemente alle raccomandazioni dell’UFSP e della Commissione federale per le vaccinazioni del 1° settembre 2022[^30]:
+
+- a. persone assicurate secondo l’articolo 3 LAMal[^31];
+- b. persone assicurate contro le malattie secondo la LAM[^32];
+- c.
+  persone non assicurate secondo l’articolo 3 LAMal né assicurate contro le malattie secondo la LAM, che però appartengono a una delle seguenti categorie:
+  - 1. persone che hanno domicilio o dimora abituale in Svizzera,
+  - 2. persone che esercitano un’attività lucrativa in Svizzera come frontalieri.
+
+<sup>2</sup>
+
+Assume i costi soltanto se i fornitori di prestazioni:
+
+- a. sono stati incaricati dal Cantone di effettuare vaccinazioni contro il vaiolo delle scimmie; e
+- b. adempiono le prescrizioni del Cantone sull’impiego del software prescritto per la fissazione degli appuntamenti, la registrazione dei dati, la documentazione e la stesura dei rapporti per il monitoraggio della vaccinazione.
+
+<sup>3</sup> Per ogni vaccinazione effettuata secondo il capoverso 1, la Confederazione assume un importo forfettario di 40 franchi.
+
+<sup>4</sup> Con l’importo di cui al capoverso 3 sono indennizzate tutte le prestazioni fornite in relazione alla vaccinazione.
+
+<sup>5</sup> I fornitori di prestazioni non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
+
+###### Art. 64h[^33] Procedura per l’assunzione dei costi delle vaccinazioni contro il vaiolo delle scimmie
+
+<sup>1</sup>
+
+Alla fine dei mesi di marzo, giugno, settembre e dicembre, i fornitori di prestazioni inviano all’autorità cantonale competente una fattura collettiva per le vaccinazioni che hanno effettuato nei tre mesi precedenti secondo l’articolo 64*g* capoverso 1. Sulla fattura devono essere indicati:
+
+- a. il numero di vaccinazioni effettuate nel periodo di fatturazione;
+- b. l’importo forfettario per ogni vaccinazione effettuata;
+- c. l’importo complessivo di tutte le vaccinazioni effettuate.
+
+<sup>2</sup> La fattura può comprendere soltanto le prestazioni fornite in relazione alle vaccinazioni. Deve essere trasmessa per via elettronica.
+
+<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle dosi di vaccino distribuite nel Cantone, ne verifica la completezza e, dopo averle saldate, le trasmette per via elettronica all’UFSP entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
+
+<sup>4</sup> La Confederazione versa ai Cantoni, entro 20 giorni lavorativi dal ricevimento della fattura, l’importo forfettario di cui all’articolo 64*g* capoverso 3 per ogni vaccinazione effettuata.
+
+###### Art. 64i[^34] Assunzione dei costi dei medicamenti impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie
+
+<sup>1</sup> La Confederazione assume i costi dei medicamenti di cui all’allegato 2 numero 1 soltanto se:
+
+sono adempiute le condizioni di cui all’allegato 2 numero 1; e
+
+i fornitori di prestazioni sono stati incaricati dal Cantone di effettuare il trattamento e di consegnare il medicamento.
+
+<sup>2</sup>
+
+Il DFI può inserire ulteriori medicamenti nell’allegato 2 numero 1, purché siano adempiute le seguenti condizioni:
+
+- a. sono impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie;
+- b. non figurano nell’elenco delle specialità secondo la LAMal[^35];
+- c. al fine di garantire l’approvvigionamento della popolazione con questi medicamenti, la Confederazione ha stipulato un contratto con il titolare dell’omologazione.
+
+<sup>3</sup> In caso di consegna di un medicamento da parte di un farmacista autorizzato quale fornitore di prestazioni secondo la LAMal, la Confederazione assume 24 franchi per gli oneri associati alla consegna.
+
+###### Art. 64j[^36] Procedura per l’assunzione dei costi per la consegna di un medicamento contro il vaiolo delle scimmie da parte dei farmacisti
+
+<sup>1</sup>
+
+Alla fine dei mesi di marzo, giugno, settembre e dicembre, i farmacisti inviano all’autorità cantonale competente una fattura collettiva per le consegne che hanno effettuato nei tre mesi precedenti secondo l’articolo 64*i*capoverso 3. Sulla fattura devono essere indicati:
+
+- a. il numero di consegne effettuate nel periodo di fatturazione;
+- b. l’importo forfettario per ogni consegna effettuata;
+- c. l’importo complessivo di tutte le consegne effettuate.
+
+<sup>2</sup> La fattura può comprendere soltanto le prestazioni fornite in relazione alle consegne. Deve essere trasmessa per via elettronica.
+
+<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle consegne effettuate nel Cantone, ne verifica la completezza e, dopo averle saldate, le trasmette per via elettronica all’UFSP entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
+
+<sup>4</sup> La Confederazione versa ai Cantoni l’importo dovuto entro 20 giorni lavorativi dal ricevimento delle fatture di cui al capoverso 3.
+
 ## Sezione 3: Trasporto di merci
 
 ###### Art. 65
@@ -832,7 +908,7 @@ Per impedire la propagazione transfrontaliera di una malattia l’UFSP può in p
 
 <sup>2</sup> Le disposizioni devono avere una durata limitata.
 
-<sup>3</sup> Il DFI può incaricare i Cantoni o l’Ufficio federale della dogana e della sicurezza dei confini[^29] di eseguire i provvedimenti.
+<sup>3</sup> Il DFI può incaricare i Cantoni o l’Ufficio federale della dogana e della sicurezza dei confini[^37] di eseguire i provvedimenti.
 
 <sup>4</sup> L’Ufficio federale della dogana e della sicurezza dei confini fornisce all’UFSP, su richiesta, informazioni su tutte le circostanze determinanti per l’attuazione dei provvedimenti di cui al capoverso 1. Consente all’UFSP di consultare gli atti e lo mette immediatamente al corrente di fatti osservati al momento dell’importazione, del transito o dell’esportazione di merci.
 
@@ -878,7 +954,7 @@ In presenza di un particolare pericolo per la salute pubblica la competente auto
 
 <sup>1</sup> Il trasporto di cadaveri dall’estero in Svizzera o attraverso la Svizzera avviene conformemente alle convenzioni internazionali sul trasporto di cadaveri cui la Svizzera ha aderito.
 
-<sup>2</sup> Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del 10 febbraio 1937[^30] concernente il trasporto dei cadaveri è applicabile ai trasporti dei cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di passo.
+<sup>2</sup> Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del 10 febbraio 1937[^38] concernente il trasporto dei cadaveri è applicabile ai trasporti dei cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di passo.
 
 ###### Art. 72 Trasporto di cadaveri all’estero
 
@@ -925,7 +1001,7 @@ Alla domanda devono essere allegati:
 
 Chi funge da medico cantonale secondo la legge sulle epidemie deve possedere:
 
-- a. un diploma federale o estero riconosciuto di medico secondo la LPMed[^31]; e
+- a. un diploma federale o estero riconosciuto di medico secondo la LPMed[^39]; e
 - b. un titolo federale o estero riconosciuto di perfezionamento secondo la LPMed o un perfezionamento equivalente.
 
 ###### Art. 78 Obblighi
@@ -1053,7 +1129,7 @@ Il sistema d’informazione si compone:
 - a. del sistema «dichiarazioni»;
 - b. del modulo «gestione dei contatti».
 
-<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^32] sui sistemi d’informazione militari.
+<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^40] sui sistemi d’informazione militari.
 
 <sup>3</sup> Il sistema «dichiarazioni» contiene i dati sulle osservazioni soggette all’obbligo di dichiarazione.
 
@@ -1105,7 +1181,7 @@ La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti 
 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al sistema «dichiarazioni»:
 
 - a. i collaboratori della divisione Malattie trasmissibili dell’UFSP;
-- a<sup>bis</sup>.[^33] ...
+- a<sup>bis</sup>.[^41] ...
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel sistema «dichiarazioni».
@@ -1134,7 +1210,7 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 ###### Art. 96 Sicurezza dei dati
 
-Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^34] relativa alla legge federale sulla protezione dei dati.
+Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^42] relativa alla legge federale sulla protezione dei dati.
 
 ###### Art. 97 Verbalizzazione
 
@@ -1206,7 +1282,7 @@ I Cantoni sorvegliano l’osservanza:
 
 <sup>1</sup> Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro competenze, in particolare negli ambiti della preparazione, dell’informazione, dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto internazionale di viaggiatori e della collaborazione internazionale.
 
-<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^35].
+<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^43].
 
 ###### Art. 104 Rapporto
 
@@ -1245,15 +1321,15 @@ L’UFSP collabora con le competenti autorità della Confederazione e dei Canton
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 20 novembre 2002[^36] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
-- 2. ordinanza del 27 aprile 2005[^37] sulla pandemia d’influenza;
-- 3. ordinanza del 17 giugno 1974[^38] concernente il Servizio sanitario di confine;
-- 4. ordinanza del DFI del 9 dicembre 2005[^39] concernente i provvedimenti del Servizio sanitario di confine;
-- 5. ordinanza del DFI del 15 dicembre 2003[^40] per impedire l’introduzione di malattie infettive emergenti;
-- 6. ordinanza del 22 dicembre 1976[^41] sulle vaccinazioni gratuite;
-- 7. ordinanza del 13 gennaio 1999[^42] sulla dichiarazione;
-- 8. ordinanza del 2 dicembre 1985[^43] concernente l’assegnazione di sussidi per la lotta contro le malattie;
-- 9. ordinanza del 17 giugno 1974[^44] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
+- 1. ordinanza del 20 novembre 2002[^44] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 2. ordinanza del 27 aprile 2005[^45] sulla pandemia d’influenza;
+- 3. ordinanza del 17 giugno 1974[^46] concernente il Servizio sanitario di confine;
+- 4. ordinanza del DFI del 9 dicembre 2005[^47] concernente i provvedimenti del Servizio sanitario di confine;
+- 5. ordinanza del DFI del 15 dicembre 2003[^48] per impedire l’introduzione di malattie infettive emergenti;
+- 6. ordinanza del 22 dicembre 1976[^49] sulle vaccinazioni gratuite;
+- 7. ordinanza del 13 gennaio 1999[^50] sulla dichiarazione;
+- 8. ordinanza del 2 dicembre 1985[^51] concernente l’assegnazione di sussidi per la lotta contro le malattie;
+- 9. ordinanza del 17 giugno 1974[^52] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
 
 ###### Art. 108 Disposizioni transitorie
 
@@ -1261,11 +1337,15 @@ Sono abrogate le seguenti ordinanze:
 
 <sup>2</sup> Le precedenti autorizzazioni a eseguire vaccinazioni contro la febbre gialla rimangono valide fino alla scadenza, tuttavia al massimo due anni dall’entrata in vigore della presente ordinanza.
 
+###### Art. 108a[^53] Disposizioni transitorie relative alla modifica del 24 agosto 2022
+
+Le fatture collettive di cui all’articolo 64*h* capoverso 1 e 64*j* capoverso 1 devono essere trasmesse per la prima volta alle autorità cantonali competenti entro la fine di dicembre 2022.
+
 ###### Art. 109 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-Allegato
+Allegato 1
 
 (art. 64*e* cpv. 1 e 2)
 
@@ -1289,7 +1369,7 @@ Allegato
 - 3.
   Assume i costi soltanto se i medicamenti sono:
   - a.
-    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^45]:
+    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^54]:
     - 1. medici,
     - 2. ospedali;
   - b.
@@ -1297,6 +1377,26 @@ Allegato
     - 1. medici,
     - 2. farmacisti,
     - 3. ospedali.
+
+Allegato 2
+
+(art. 64*i* cpv. 1 e 2)
+
+# Medicamenti impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie
+
+- 1. La Confederazione assume i costi per i seguenti medicamenti impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie:
+
+| Medicamento |
+|---|
+| Tecovirimat |
+
+- 2.
+  Assume i costi dei medicamenti soltanto per le persone che:
+  - a. sono sintomatiche; e
+  - b.
+    sono trattate come segue:
+    - 1. nel quadro dell’indicazione omologata, o
+    - 2. prima dell’omologazione del medicamento, ma applicando le raccomandazioni delle società specializzate responsabili e tenendo conto dei dati epidemiologici.
 
 [^1]: RS 818.101
 [^2]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
@@ -1326,20 +1426,29 @@ Allegato
 [^26]: RS 832.12
 [^27]: Introdotto dal n. I dell’O del 16 feb. 2022 (Assunzione dei costi dei medicamenti COVID-19), in vigore dal 17 feb. 2022 (RU 2022 95).
 [^28]: RS 832.10
-[^29]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
-[^30]: RS 0.818.61
-[^31]: RS 811.11
-[^32]: RS 510.911
-[^33]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore fino al 30 giu. 2022 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
-[^34]: RS 235.11
-[^35]: RS 0.818.103
-[^36]: [RU 2002 3902]
-[^37]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
-[^38]: [RU 1974 1103, 2003 4837]
-[^39]: [RU 2005 6643]
-[^40]: [RU 2003 4839, 2009 2805]
-[^41]: [RU 1976 2820]
-[^42]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
-[^43]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
-[^44]: [RU 1974 1106, 1991 370 all. n. 12]
-[^45]: RS 832.10
+[^29]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^30]: Le raccomandazioni sono disponibili alla pagina web seguente: www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Vaiolo delle scimmie.
+[^31]: RS 832.10
+[^32]: RS 833.1
+[^33]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^34]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^35]: RS 832.10
+[^36]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
+[^38]: RS 0.818.61
+[^39]: RS 811.11
+[^40]: RS 510.911
+[^41]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore fino al 30 giu. 2022 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
+[^42]: RS 235.11
+[^43]: RS 0.818.103
+[^44]: [RU 2002 3902]
+[^45]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
+[^46]: [RU 1974 1103, 2003 4837]
+[^47]: [RU 2005 6643]
+[^48]: [RU 2003 4839, 2009 2805]
+[^49]: [RU 1976 2820]
+[^50]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
+[^51]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
+[^52]: [RU 1974 1106, 1991 370 all. n. 12]
+[^53]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^54]: RS 832.10
