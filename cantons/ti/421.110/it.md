@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "421.110"
 title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli istituti di ricerca"
 lang: "it"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209084/it"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/220780/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
 
 421.110
-
 Regolamento
 della legge sull’Università della Svizzera italiana, sulla Scuola universitaria
 professionale della Svizzera italiana e sugli istituti di ricerca
@@ -34,8 +33,8 @@ italiana sono tenute a presentare al Consiglio di Stato la richiesta di autorizz
 laurea bachelor e master che prevedono più di 1/3 dei crediti ECTS erogati in lingue diverse
 dall’italiano. Il Consiglio di Stato risponde entro due mesi dalla richiesta.
 Capitolo secondo
-Università della Svizzera italiana (USI) e Scuola universitaria professionale
-della Svizzera italiana (SUPSI)
+Università della Svizzera italiana (USI) e Scuola universitaria professionale della Svizzera
+italiana (SUPSI)
 Politica universitaria
 1Il Consiglio di Stato, tramite il Dipartimento, cura gli interessi del Ticino come Cantone
 Art. 2
@@ -60,6 +59,7 @@ membri e coordina le linee strategiche della politica universitaria cantonale, n
 competenze e dell’autonomia dei rispettivi organi decisionali.
 2La Divisione della cultura e degli studi universitari (di seguito DCSU) ne assume i compiti di
 segretariato.
+Condizioni particolari per studi sanitari
 
 1
 
@@ -67,12 +67,21 @@ Art. introdotto dal R 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278.
 1
 
 421.110
-Art. 3a
-
-…2
+Art. 3a2 1Le persone in formazione che frequentano corsi di laurea triennali (bachelor) in cure
+infermieristiche, ergoterapia e fisioterapia della SUPSI percepiscono dal Cantone le indennità
+mensili definite dal Consiglio di Stato.
+2Il Cantone recupera dagli istituti di formazione pratica il salario riconosciuto alle persone in
+formazione di cui al cpv. 1 durante i periodi di formazione pratica.
+3L’Unità di coordinamento stage sociosanitari della Divisione della formazione professionale
+coordina la gestione amministrativa delle indennità e della fatturazione agli enti di formazione, in
+collaborazione con la SUPSI e l'Ufficio degli stipendi e delle assicurazioni.
+4La persona in formazione che intende interrompere la formazione è tenuta a rispettare un termine
+di preavviso di un mese per la fine di un mese. Il versamento dell’indennità viene sospeso
+immediatamente.
+5La persona in formazione è tenuta ad osservare il segreto professionale e d’ufficio anche quando
+termina o abbandona la formazione pratica e la SUPSI.
 Capitolo terzo
 Affiliazione e associazione di enti terzi3
-
 Procedura di affiliazione
 Art. 3b4 1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
 in prima istanza dal Consiglio dell’USI o dal Consiglio della SUPSI. In tale procedura il consiglio
@@ -106,7 +115,23 @@ c) ateneo;
 d) politecnico (sostantivo e aggettivo);
 e) alta scuola (o altre accezioni corrispondenti ai termini «Hochschule» oppure «haute école»);
 f) facoltà;
-g) …7
+
+Art. reintrodotto dal R 11.5.2022; in vigore dal 1.9.2022 - BU 2022, 127; precedenti modifiche: BU 2016,
+340 e 415; BU 2021, 278.
+3 Capitolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+4 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU 2016,
+340.
+5 Art. introdotto dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415.
+6 Capitolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+2
+
+2
+
+421.110
+g)
+
+…7
+
 Effetti dell’autorizzazione
 1È vietato usare le denominazioni tutelate senza autorizzazione da parte delle scuole e
 Art. 5
@@ -119,20 +144,6 @@ a) nella definizione principale;
 b) nelle definizioni secondarie;
 c) nel testo che definisce lo scopo nell’iscrizione a Registro di commercio;
 d) negli atti ufficiali e nella comunicazione a terzi (pubblicazioni, internet ecc.).
-Art. abrogato dal R 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278; precedenti modifiche: BU 2016,
-340 e 415.
-3 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-4 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU 2016,
-340.
-5 Art. introdotto dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415.
-6 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-7 Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
-2
-
-2
-
-421.110
-
 Autorizzazione provvisoria
 1L’autorizzazione provvisoria è concessa dal Consiglio di Stato quando l’autorità di
 Art. 6
@@ -179,10 +190,22 @@ Elenco delle scuole e degli istituti
 1L’elenco aggiornato delle scuole e degli istituti accreditati o in via di accreditamento è
 Art. 11
 pubblicato sul sito Internet dell’amministrazione cantonale.
+7
+
+Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
+3
+
+421.110
 2L’elenco menziona:
-a) la denominazione e la sede;
-b) lo status dell’autorizzazione;
-c) lo status di accreditamento istituzionale.
+
+a)
+b)
+c)
+
+la denominazione e la sede;
+lo status dell’autorizzazione;
+lo status di accreditamento istituzionale.
+
 Vigilanza
 Art. 12
 Il Dipartimento vigila affinché siano rispettate le prescrizioni in materia di protezione delle
@@ -194,10 +217,6 @@ status di accreditamento;
 c) chiede alle scuole o agli istituti l’immediata rettifica delle informazioni non chiare, errate o
 ingannevoli fornite a terzi;
 d) segnala all’autorità penale i casi di cui all’art. 14 cpv. 10 della legge.
-3
-
-421.110
-
 Capitolo quinto
 Istituti di ricerca8
 Modalità per i contributi
@@ -232,10 +251,25 @@ intercantonale sulle università e dall’accordo intercantonale sulle scuole un
 in vigore, nonché quelli agli organi intercantonali previsti dall’accordo intercantonale nel settore delle
 scuole universitarie svizzere e dalla convenzione tra la Confederazione e i cantoni sulla
 cooperazione nel settore universitario in vigore, avvengono su autorizzazione dell’Ufficio del
+Capitolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+Cpv. abrogato dal R 14.10.2020; in vigore dal 16.10.2020 - BU 2020, 304.
+10 Capitolo abrogato dal R 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278; precedente modifica: BU
+2016, 340.
+11 Art. abrogato dal 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278.
+12 Capitolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80; precedente modifica: BU 2016,
+340.
+13 Art. modificato dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 281; precedente modifica: BU 2017,
+80.
+8
+9
+
+4
+
+421.110
 controlling e degli studi universitari della Divisione della cultura e degli studi universitari del
 Dipartimento.
-Capitolo ottavo
-Norme finali14
+Capitolo ottavo14
+Norme finali
 Abrogazione
 Art. 17
 Il regolamento della legge sull’Università della Svizzera italiana, sulla Scuola
@@ -245,24 +279,11 @@ Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra immediatamente in vigore.15
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-Cpv. abrogato dal R 14.10.2020; in vigore dal 16.10.2020 - BU 2020, 304.
-10 Titolo abrogato dal R 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278; precedente modifica: BU 2016,
-340.
-11 Art. abrogato dal 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278.
-12 Titolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80; precedente modifica: BU 2016,
-340.
-13 Art. modificato dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 281; precedente modifica: BU 2017,
-80.
-14 Capitolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80.
-15 Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
-8
-9
-
-4
-
-421.110
-
 Pubblicato nel BU 2014, 109.
 
+14
+15
+
+Capitolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80.
+Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
 5
