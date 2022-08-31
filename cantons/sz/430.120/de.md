@@ -1,95 +1,72 @@
 ---
 jurisdiction: "SZ"
 number: "430.120"
-title: "Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
+title: "Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB)"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81459/de"
+version: "2022-09-01"
+source: "https://www.lexfind.ch/tolv/230387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16527"
 format: "pdf"
 ---
 
 430.120
-Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zur Interkantonalen
-Vereinbarung über das öffentliche Beschaffungswesen 1
-(Vom 17. Dezember 2003)
-
+Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das
+öffentliche Beschaffungswesen (IVöB) 1
+(Vom 16. Februar 2022)
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 42 der Kantonsverfassung,2 nach Einsicht in den Bericht des
-Regierungsrates,
-
+gestützt auf § 49 Abs. 1 Bst. c der Kantonsverfassung (KV)2, nach Einsicht in
+Bericht und Vorlage des Regierungsrates,
 beschliesst:
 §1
 Der Kanton Schwyz tritt der Interkantonalen Vereinbarung über das öffentliche
-Beschaffungswesen vom 25. November 1994/15. März 2001 (IVöB) bei.
+Beschaffungswesen vom 15. November 2019 (IVöB) bei.
 §2
-Personenbezeichnungen beziehen sich in gleicher Weise auf Frauen und Männer.
+Die Beschwerde gegen Verfügungen der Auftraggeber ist ab dem für das Einladungsverfahren massgebenden Auftragswert zulässig.
 §3
-Das Verwaltungsgericht beurteilt:
-a) Beschwerden gegen Verfügungen von Auftraggebern, die gestützt auf die
-Interkantonale Vereinbarung über das öffentliche Beschaffungswesen Aufträge vergeben (Art. 15 Abs. 1 und 1bis IVöB);
-b) Beschwerden gegen Sanktionen im Sinne von § 6 dieses Beschlusses;
-c) Klagen betreffend den Ersatz von Aufwendungen, die Anbietern im Zusammenhang mit einem Vergabe- oder Rechtsmittelverfahren entstanden sind;
-d) Klagen betreffend Ersatz des aus der Erteilung der aufschiebenden Wirkung
-entstandenen Schadens (Art. 17 Abs. 4 IVöB).
-§43
-Der Kantonsrat regelt durch Verordnung die weiteren Ausführungsbestimmungen
-zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen.
+Zusätzlich zu den in Art. 29 Abs. 1 IVöB genannten Zuschlagskriterien können,
+unter Beachtung der internationalen Verpflichtungen der Schweiz, die unterschiedliches Preisniveaus in den Ländern berücksichtigt werden, in welchen die
+Leistung erbracht wird.
+§4
+Allen Anbietern wird unmittelbar nach der Offertöffnung auf Verlangen Einsicht in
+das Protokoll gewährt.
 §5
-1
+Der Auftraggeber veröffentlicht Zuschläge, die ausserhalb des Staatsvertragsbereichs freihändig gemäss Art. 21 Abs. 2 IVöB erteilt wurden.
+§6
+1 Der Auftraggeber ist die für den Vollzug der Art. 28 Abs. 1 und 45 Abs. 1 – 3
 
-Die Auftraggeber haften für Schaden, den sie durch eine Verfügung verursacht
-haben, deren Rechtswidrigkeit von der Beschwerdeinstanz festgestellt worden
-ist.
-2
-Die Haftung nach Abs. 1 beschränkt sich auf Aufwendungen, die dem Anbieter
-im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen
-sind.
-3
-Im Übrigen gilt das Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970.4
-SRSZ 1.1.2015
+IVöB zuständige Stelle.
+2 Zuständig für den Entzug oder die Rückforderung der finanziellen Beiträge ge-
+
+mäss Art. 45 Abs. 5 IVöB ist jene Behörde, welche die Beiträge gesprochen hat.
+3 Das Baudepartement ist für die Erstellung der Statistik gemäss Art. 50 IVöB
+zuständig.
+SRSZ 1.2.2023
 
 1
 
 430.120
-§6
-1
+4 Der Regierungsrat ist die kantonale Aufsichtsinstanz gemäss Art. 62 Abs. 1 und
 
-Auftraggeber ahnden schwerwiegende Widerhandlungen gegen die Vergabebestimmungen durch Verwarnung, Entzug des erteilten Auftrages oder Ausschluss
-von künftigen Vergaben für die Dauer bis zu fünf Jahren.
-2
-Die Geltendmachung eines vermögensrechtlichen Schadens oder die Strafverfolgung bleiben vorbehalten.
+2 IVöB. Er ist auch die zuständige Instanz für die Anordnung von Sanktionen gegenüber Auftraggebern gemäss Art. 45 Abs. 4 IVöB.
+5 Der Regierungsrat wird ermächtigt, Änderungen der Vereinbarung, soweit sie von
+untergeordneter Bedeutung sind, zu ratifizieren.
+6 Im Übrigen sorgt der Regierungsrat für den einheitlichen Vollzug der Vereinbarung.
 §7
-Auf den Zeitpunkt des Inkrafttretens dieses Beschlusses werden aufgehoben:
-a) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 6. März
-1996;5
-b) Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung) vom 6. Februar 1976.6
+Mit dem Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 20193 werden aufgehoben:
+a) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 17. Dezember
+20034;
+b) Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. Dezember 20045.
 §8
-1
+1 Dieser Beschluss unterliegt dem Referendum gemäss §§ 34 oder 35 KV.
+2 Er wird mit dem Vereinbarungstext im Amtsblatt veröffentlicht und nach Inkraft-
 
-Dieser Beschluss wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
-2
-Der Regierungsrat wird ermächtigt, den Beitritt zur Vereinbarung an das Interkantonale Organ zu erklären.
-3
-Dieser Beschluss wird mit dem Vereinbarungstext im Amtsblatt veröffentlicht
-und nach Inkrafttreten7 in die Gesetzsammlung aufgenommen.
+treten in die Gesetzsammlung aufgenommen.6
 
-1
-
-Abl 2003 2097 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80av).
-2
-SRSZ 100.000.
-3
-Fassung vom 25. September 2013.
-4
-SRSZ 140.100.
-5
-GS 19-99.
-6
-GS 16-745.
-7
-Am 1. März 2005 in Kraft getreten (Abl 2005 146); Änderungen vom 25. September am 1.
-Januar 2014 (Abl 2013 2851) in Kraft getreten.
+1 GS 26-69.
+2 SRSZ 100.100.
+3 SRSZ 430.120.1.
+4 GS 20-480.
+5 GS 20-626.
+6 1. September 2022 (Abl 2022 1507).
 
 2
