@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "810.251"
 title: "Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/810.251/versions/1766/show_as_json"
+version: "2022-09-03"
+source: "https://ai.clex.ch/api/de/texts_of_law/810.251/versions/2115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1474"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung
 
 (StKB Gesundheitsversorgung)
 
-vom 17.12.2019 (Stand 01.01.2020)
+vom 17.12.2019 (Stand 03.09.2022)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -92,6 +92,14 @@ beschliesst:
 
 <sup>2</sup> Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des ausländischen Diploms oder Weiterbildungstitels.
 
+<sup>3</sup> Das Departement kann für Ärztinnen oder Ärzte der Humanmedizin, die unter fachlicher Verantwortung im stationären Bereich arbeiten, aber die mit Abs. 1 lit. a erwähnten Voraussetzungen nicht erfüllen, ausnahmsweise eine Anstellung bewilligen, wenn andernfalls eine relevante Gesundheitsleistung im Kanton nicht angeboten würde und die Person unter Berücksichtigung der Arbeitssituation Gewähr bietet für eine qualitativ gute Leistungserbringung. Die Person muss namentlich \*
+
+- a) über eine grosse ärztliche Erfahrung im betreffenden Fachbereich verfügen,
+- b) fachlich auf einem guten Stand sein und
+- c) sehr gute Kenntnisse des schweizerischen Gesundheitswesens und der deutschen Sprache haben.
+
+Die Ausnahmebewilligung kann mit Auflagen und Bedingungen verbunden werden.
+
 ###### Art. 8 Bewilligungseinschränkung und -entzug
 
 <sup>1</sup> Die Bewilligung wird eingeschränkt oder entzogen,
@@ -147,9 +155,11 @@ cGS 2019-56
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 17.12.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-56 |
+| 30.08.2022 | 03.09.2022 | Art. 7 Abs. 3 | eingefügt | 2022-33 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 17.12.2019 | 01.01.2020 | Erstfassung | 2019-56 |
+| Art. 7 Abs. 3 | 30.08.2022 | 03.09.2022 | eingefügt | 2022-33 |
