@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordinanza dell’USAV del 15 ottobre 2021 che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall'Irlanda nel Nord"
 lang: "it"
-version: "2022-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220809/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220809-it-xml-2.xml"
+version: "2022-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220903/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220903-it-xml-2.xml"
 format: "akn"
 ---
 
 916.443.102.1
 
-Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’introduzione <br>dell’influenza aviaria da taluni Stati membri <br>dell’Unione europea**[^1]**
+Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’introduzione <br>dell’influenza aviaria da taluni Stati membri <br>dell’Unione europea[^1]
 
-del 15 ottobre 2021 (Stato 9 agosto 2022)
+del 15 ottobre 2021 (Stato 3 settembre 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -66,13 +66,11 @@ Gli Stati membri dell’UE interessati nonché le relative zone soggette a restr
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20.4.2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2022/1351, GU L 203 del 3.8.2022, pag. 3. |
+| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20.4.2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2022/1433, GU L 223 del 29.8.2022, pag. 1. |
 
 ## 2 Stati membri dell’UE interessati
 
 Nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni:
-
-Danimarca
 
 Francia
 
@@ -80,7 +78,9 @@ Germania
 
 Paesi Bassi
 
-Polonia
+Portogallo
+
+Spagna
 
 [^1]: Nuovo testo giusta il n. I dell’O dell’USAV del 7 apr. 2022, in vigore dal 9 apr. 2022 (RU 2022 224).
 [^2]: RS 916.40
