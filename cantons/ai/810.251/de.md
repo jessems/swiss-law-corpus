@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "810.251"
 title: "Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/5547/de"
+version: "2022-09-03"
+source: "https://www.lexfind.ch/tolv/244199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1474"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss betreffend
 Einrichtungen der Gesundheitsversorgung
 (StKB Gesundheitsversorgung)
-vom 17. Dezember 2019 (Stand 1. Januar 2020)
+vom 17. Dezember 2019 (Stand 3. September 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 26 Abs. 2 des Gesundheitsgesetzes vom 26. April 1998 und
 Art. 11 Abs. 2 sowie Art. 12 Abs. 3 der Verordnung zum Gesundheitsgesetz
@@ -174,6 +174,32 @@ Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössische
 ausländischen Diploms oder Weiterbildungstitels.
 2
 
+Das Departement kann für Ärztinnen oder Ärzte der Humanmedizin, die
+unter fachlicher Verantwortung im stationären Bereich arbeiten, aber die mit
+Abs. 1 lit. a erwähnten Voraussetzungen nicht erfüllen, ausnahmsweise eine
+Anstellung bewilligen, wenn andernfalls eine relevante Gesundheitsleistung
+im Kanton nicht angeboten würde und die Person unter Berücksichtigung
+der Arbeitssituation Gewähr bietet für eine qualitativ gute Leistungserbringung. Die Person muss namentlich *
+3
+
+a)
+
+über eine grosse ärztliche Erfahrung im betreffenden Fachbereich
+verfügen,
+3
+
+810.251
+b)
+c)
+
+Kanton Appenzell Innerrhoden
+
+fachlich auf einem guten Stand sein und
+sehr gute Kenntnisse des schweizerischen Gesundheitswesens und
+der deutschen Sprache haben.
+
+Die Ausnahmebewilligung kann mit Auflagen und Bedingungen verbunden
+werden.
 Art. 8
 1
 
@@ -183,27 +209,19 @@ Die Bewilligung wird eingeschränkt oder entzogen,
 
 a)
 b)
-
-wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
-bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen gegen gesundheitsrechtliche Pflichten oder Berufspflichten;
-
-3
-
-810.251
 c)
 d)
 e)
 
-Kanton Appenzell Innerrhoden
+Art. 9
 
+wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
+bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen gegen gesundheitsrechtliche Pflichten oder Berufspflichten;
 wegen wiederholter missbräuchlicher Rechnungsstellung gegenüber
 Patientinnen und Patienten oder deren Kostenträgerinnen und
 Kostenträgern;
 bei schwerwiegenden Mängeln in der Organisation oder der angebotenen Leistungen;
 bei Missachtung von Auflagen oder Bedingungen, die im Zusammenhang mit der Bewilligung verfügt wurden.
-
-Art. 9
-
 Patientendokumentation
 
 Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende
@@ -229,7 +247,12 @@ Sozialdepartement gegen eine Gebühr zur Aufbewahrung übergeben werden. Die Geb
 Betrieb zu tragen.
 5
 
+4
+
+Kanton Appenzell Innerrhoden
 Art. 10
+
+810.251
 
 Pflichten gegenüber der Aufsichtsbehörde
 
@@ -239,13 +262,8 @@ Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen
 Auskünfte zu erteilen.
 1
 
-4
-
-Kanton Appenzell Innerrhoden
 Art. 11
 1
-
-810.251
 
 Mitteilungspflicht
 
@@ -315,6 +333,16 @@ Erstfassung
 
 2019-56
 
+30.08.2022
+
+03.09.2022
+
+Art. 7 Abs. 3
+
+eingefügt
+
+2022-33
+
 6
 
 810.251
@@ -341,5 +369,15 @@ Erlass
 Erstfassung
 
 2019-56
+
+Art. 7 Abs. 3
+
+30.08.2022
+
+03.09.2022
+
+eingefügt
+
+2022-33
 
 7
