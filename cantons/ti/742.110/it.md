@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "742.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico"
 lang: "it"
-version: "2019-08-23"
-source: "https://www.lexfind.ch/tolv/130241/it"
+version: "2022-09-06"
+source: "https://www.lexfind.ch/tolv/221227/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23150"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ c) Funzionamento
 Art. 4
 2Il CTC si riunisce di regola 4 volte all’anno.
 3Le modalità di funzionamento interno sono disciplinate dal CTC con un apposito regolamento.
-4Per il resto si applicano le disposizioni del Regolamento concernente le commissioni, i gruppi di
+4Per il resto si applicano le disposizioni del regolamento concernente le commissioni, i gruppi di
 lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato, del 6 maggio 2008.
 Comprensori dei gestori di rete
 a) Principi
@@ -62,34 +62,37 @@ sono specificati nell’allegato.
 2008 ed è pure indicato nell’allegato.
 3I comprensori di distribuzione sono aggiornati in funzione dei cambiamenti approvati nei rapporti di
 gestione delle reti.
-
 b) Eccezioni
+Art. 6
+Sul territorio dei Comuni, delle frazioni o del comprensorio speciale di AET indicati
+nell’allegato, l’obbligo di garantire l’allacciamento per il relativo gestore di rete non sussiste per:
 1
 
 Art. modificato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 1
 
 742.110
-Art. 6
-Sul territorio dei Comuni, delle frazioni o del comprensorio speciale di AET indicati
-nell’allegato, l’obbligo di garantire l’allacciamento per il relativo gestore di rete non sussiste per:
-a. singoli consumatori finali e imprese generatrici di energia elettrica serviti da un altro gestore in
-virtù di accordi particolari,
-b. singoli consumatori finali e imprese generatrici di energia elettrica per i quali viene sancito
+a.
+b.
+
+singoli consumatori finali e imprese generatrici di energia elettrica serviti da un altro gestore in
+virtù di accordi particolari;
+singoli consumatori finali e imprese generatrici di energia elettrica per i quali viene sancito
 l’obbligo di allacciamento a carico di un altro gestore fuori dal proprio comprensorio.
+
 Fuori comprensorio
 Art. 7
 La ponderazione globale degli interessi necessaria per stabilire l’obbligo di allacciamento
 per il gestore di rete al di fuori del proprio comprensorio tiene conto in particolare:
-a. della fattibilità tecnica di altri possibili allacciamenti,
-b. dell’utilizzo razionale delle infrastrutture esistenti,
+a. della fattibilità tecnica di altri possibili allacciamenti;
+b. dell’utilizzo razionale delle infrastrutture esistenti;
 c. della sostenibilità economica per le possibili varianti.
 Fuori delle zone edificabili
 Art. 8
 La valutazione dei giustificati motivi per definire la ripartizione dei costi di allacciamento
 tiene conto in particolare:
-a. della situazione degli allacciamenti preesistenti,
-b. della necessità di potenziamento della rete di allacciamento esistente,
+a. della situazione degli allacciamenti preesistenti;
+b. della necessità di potenziamento della rete di allacciamento esistente;
 c. della richiesta di ampliamento della rete esistente e di allacciamento per nuovi consumatori.
 Art. 9
 
@@ -124,6 +127,7 @@ energia elettrica loro fatturata eccedente gli 8 GWh/annui.
 2Il quantitativo di energia elettrica fatturata ai fini del calcolo del fattore di addossamento relativo
 all’anno successivo di fatturazione è determinato sulla base dei dati dell’anno di riferimento del cpv.
 1, sottraendo al quantitativo globale di elettricità fatturata le eccedenze superiori a 8 GWh.
+Computo della tassa ai consumatori finali
 Art. abrogato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Nota marginale modificata dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 4 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
@@ -138,8 +142,6 @@ Nota marginale modificata dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 58
 2
 
 742.110
-
-Computo della tassa ai consumatori finali
 Art. 10d8 1Il fattore di addossamento è calcolato dividendo l’importo totale della tassa di cui all’art.
 10b per il quantitativo di energia elettrica fatturata secondo l’art. 10c cpv. 2, tenuto debitamente conto
 di un fattore di correzione in funzione delle fluttuazioni annuali quantitative.
@@ -170,10 +172,9 @@ Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra immediatamente in vigore.13
-
 Allegato14
-Conformemente all’articolo 5 del Regolamento di applicazione della (LA-LAEl), i gestori di rete ed i
-relativi comprensori sono i seguenti:
+Conformemente all’articolo 5 del presente regolamento, i gestori di rete ed i relativi comprensori
+sono i seguenti:
 Gestore di rete
 AGE sa Chiasso
 Azienda Elettrica Comunale Airolo (AECA)
@@ -193,6 +194,11 @@ Bedigliora, Bioggio, Bissone, Breggia, Brusino Arsizio,
 Cademario, Cadempino, Canobbio, Caslano, Castel San
 Pietro, Coldrerio, Collina d’Oro, Comano, Croglio, Cureglia,
 Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso,
+Manno, Melide, Mendrisio (solo frazioni di Besazio, Capolago,
+Meride e Tremona), Mezzovico-Vira, Miglieglia, Monteceneri,
+Monteggio, Morcote, Muzzano, Neggio, Novaggio, Novazzano,
+Origlio, Paradiso, Ponte Capriasca, Ponte Tresa, Porza, Pura,
+Riva San Vitale, Savosa, Sessa, Sorengo, Torricella-Taverne,
 
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
@@ -200,9 +206,9 @@ Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
 11 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
 12 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
 587.
-13 Entrata in vigore: 30 novembre 2010; BU 2016, 499.
-14 Allegato modificato dal R 21.8.2019; in vigore dal 23.8.2019 - BU 2019; 303 precedenti modifiche: BU
-2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93; BU 2016, 185; BU 2016, 266; BU 2018, 109.
+13 Entrata in vigore: 30 novembre 2010; BU 2010, 497.
+14 Allegato modificato dal R 24.8.2022; in vigore dal 6.9.2022 - BU 2022; 219 precedenti modifiche: BU
+2013, 587; BU 2014, 389 e 464; BU 2016, 93, 185 e 266; BU 2018, 109; BU 2019, 303.
 8
 9
 
@@ -222,13 +228,7 @@ Pubblicato nel BU 2010, 497.
 
 4
 
-Manno, Maroggia, Melano, Melide, Mendrisio (solo frazioni di
-Besazio, Capolago, Meride e Tremona), Mezzovico, Miglieglia,
-Monteceneri, Monteggio, Morcote, Muzzano, Neggio,
-Novaggio, Novazzano, Origlio, Paradiso, Ponte Capriasca,
-Ponte Tresa, Porza, Pura, Riva San Vitale, Rovio, Savosa,
-Sessa, Sorengo, Torricella-Taverne, Vernate, Vezia, Vico
-Morcote
+Val Mara, Vernate, Vezia, Vico Morcote
 Mendrisio (escluse frazioni di Besazio, Capolago, Meride e
 Tremona)
 Arbedo-Castione, Bellinzona, Cadenazzo, Lumino,
@@ -236,13 +236,14 @@ Sant’Antonino
 Stabio
 Faido
 Acquarossa, Avegno-Gordevio, Biasca, Blenio, Bodio, Bosco
-Gurin, Brione s/Minusio, Brione Verzasca, Brissago, Campo
-V.M., Centovalli, Cerentino, Cevio, Corippo, Cugnasco-Gerra,
-Dalpe, Frasco, Gambarogno, Giornico, Gordola, Lavertezzo,
-Lavizzara, Linescio, Locarno, Losone, Maggia, Mergoscia,
-Minusio, Muralto, Onsernone, Orselina, Personico, Pollegio,
-Prato Leventina, Quinto, Riviera, Ronco s/Ascona, Serravalle,
-Sonogno, Tenero-Contra, Terre di Pedemonte, Vogorno
+Gurin, Brione sopra Minusio, Brione Verzasca, Brissago,
+Campo (Vallemaggia), Centovalli, Cerentino, Cevio, Corippo,
+Cugnasco Gerra, Dalpe, Frasco, Gambarogno, Giornico,
+Gordola, Lavertezzo, Lavizzara, Linescio, Locarno, Losone,
+Maggia, Mergoscia, Minusio, Muralto, Onsernone, Orselina,
+Personico, Pollegio, Prato Leventina, Quinto, Riviera, Ronco
+sopra Ascona, Serravalle, Sonogno, Tenero-Contra, Terre di
+Pedemonte, Vogorno
 Il comprensorio speciale di AET è quello stabilito dall’art. 4 cpv.
 2 e 3 della legge e comprende in particolare:
 – ex rete USTRA (Strade nazionali)
