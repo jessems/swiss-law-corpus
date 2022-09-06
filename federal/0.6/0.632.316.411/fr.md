@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
-title: "Accord de libre-échange du 14 juillet 2010 entre la République du Pérou et les Etats de l'AELE (avec annexes)"
+title: "Accord de libre-échange du 14 juillet 2010 entre la République du Pérou et les États de l'AELE (avec annexes)"
 lang: "fr"
-version: "2019-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20191106/fr/xml/fedlex-data-admin-ch-eli-cc-2011-392-20191106-fr-xml-1.xml"
+version: "2022-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20220907/fr/xml/fedlex-data-admin-ch-eli-cc-2011-392-20220907-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord de libre-échange <br>entre la République du Pérou et les États de l�
 
 Conclu à Reykjavik le 24 juin 2010 et à Lima le 14 juillet 2010 <br>Approuvé par l’Assemblée fédérale le 14 avril 2011[^1] <br>Instrument de ratification suisse déposé le 29 avril 2011 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2011
 
-(Etat le 6 novembre 2019)
+(État le 7 septembre 2022)
 
 *Préambule*
 
@@ -228,11 +228,11 @@ Les Parties entendent que l’al. 1 interdit à une Partie d’adopter ou de mai
 
 ###### Art. 2.11 Traitement national
 
-Sous réserve des dispositions de l’Annexe IX (Produits remanufacturés), les Parties appliquent le traitement national conformément à l’art. III du GATT de 1994[^18], y compris ses notes interprétatives, qui sont incorporés au présent Accord et en font partie intégrante *mutatis muta**n**dis*.
+Sous réserve des dispositions de l’Annexe IX (Produits remanufacturés), les Parties appliquent le traitement national conformément à l’art. III du GATT de 1994[^18], y compris ses notes interprétatives, qui sont incorporés au présent Accord et en font partie intégrante *mutatis mutandis*.
 
 ###### Art. 2.12 Entreprises commerciales étatiques
 
-Les droits et obligations des Parties quant aux entreprises commerciales étatiques sont régis par l’art. XVII du GATT de 1994[^19] et le Mémorandum d’accord sur l’interprétation de l’art. XVII du GATT de 1994[^20] qui sont incorporés au présent Accord dont ils font partie intégrante *mutatis muta**n**dis*.
+Les droits et obligations des Parties quant aux entreprises commerciales étatiques sont régis par l’art. XVII du GATT de 1994[^19] et le Mémorandum d’accord sur l’interprétation de l’art. XVII du GATT de 1994[^20] qui sont incorporés au présent Accord dont ils font partie intégrante *mutatis mutandis*.
 
 ###### Art. 2.13 Mesures sanitaires et phytosanitaires
 
@@ -261,7 +261,7 @@ Les Parties instituent par le présent Accord un forum pour les experts SPS. Ce 
 
 ###### Art. 2.14 Réglementations techniques
 
-<sup>1.</sup> Les droits et obligations des Parties concernant les réglementations techniques, les normes et l’évaluation de la conformité sont régis par l’Accord sur les obstacles techniques au commerce[^22] de l’OMC (ci-après dénommé «Accord OTC»), lequel est incorporé au présent Accord et en fait partie intégrante *mut**a**tis mutandis*.
+<sup>1.</sup> Les droits et obligations des Parties concernant les réglementations techniques, les normes et l’évaluation de la conformité sont régis par l’Accord sur les obstacles techniques au commerce[^22] de l’OMC (ci-après dénommé «Accord OTC»), lequel est incorporé au présent Accord et en fait partie intégrante *mutatis mutandis*.
 
 <sup>2.</sup>
 
@@ -366,11 +366,11 @@ Toute mesure de sauvegarde provisoire expire au plus tard au terme d’une péri
 
 ###### Art. 2.19 Exceptions générales
 
-Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions générales sont régis par l’art. XX du GATT de 1994[^30], qui est incorporé au présent Accord et en fait partie intégrante *mutatis muta**n**dis*.
+Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions générales sont régis par l’art. XX du GATT de 1994[^30], qui est incorporé au présent Accord et en fait partie intégrante *mutatis mutandis*.
 
 ###### Art. 2.20 Exceptions concernant la sécurité
 
-Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions en matière de sécurité sont régis par l’art. XXI du GATT de 1994[^31], qui est incorporé au présent Accord et en fait partie intégrante *mutatis muta**n**dis*.
+Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions en matière de sécurité sont régis par l’art. XXI du GATT de 1994[^31], qui est incorporé au présent Accord et en fait partie intégrante *mutatis mutandis*.
 
 # Chapitre 3 Produits agricoles transformés
 
@@ -498,7 +498,7 @@ Les dispositions du présent chapitre s’appliquent sans préjudice des droits 
 
 ###### Art. 5.8 Exception
 
-L’exception visée à l’art. XIV, let. d, de l’AGCS[^36] est incorporée au présent chapitre et en fait partie intégrante *mutatis muta**n**dis*.
+L’exception visée à l’art. XIV, let. d, de l’AGCS[^36] est incorporée au présent chapitre et en fait partie intégrante *mutatis mutandis*.
 
 ###### Art. 5.9 Réexamen
 
@@ -707,7 +707,7 @@ Les Parties peuvent disposer que les autorités judiciaires soient habilitées, 
 
 <sup>1.</sup> Les Parties reconnaissent qu’il importe de promouvoir la recherche, le développement technologique et l’innovation, de diffuser l’information technologique et de construire et renforcer leurs capacités technologiques; elles chercheront à coopérer dans ces domaines en tenant compte de leurs ressources.
 
-<sup>2.</sup> La coopération entre le Pérou et la Confédération suisse dans les domaines mentionnés peut se fonder en particulier sur les lettres d’intention respectives du 28 décembre 2006 entre le Secrétariat d’État à l’éducation et à la recherche du Département fédéral de l’intérieur[^65] de la Confédération suisse et le *Consejo Naci**o**nal de Ciencia, Tecnología e Innovación Tecnológ**i**ca* (CONCYTEC).
+<sup>2.</sup> La coopération entre le Pérou et la Confédération suisse dans les domaines mentionnés peut se fonder en particulier sur les lettres d’intention respectives du 28 décembre 2006 entre le Secrétariat d’État à l’éducation et à la recherche du Département fédéral de l’intérieur[^65] de la Confédération suisse et le *Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica* (CONCYTEC).
 
 <sup>3.</sup> En conséquence, le Pérou et la Confédération suisse peuvent rechercher et encourager les opportunités de coopérer au sens du présent article pour s’engager, le moment venu, dans des projets de recherche scientifique collaborative. Les entités mentionnées à l’al. 2, qui assureront le rôle de points de contact pour faciliter le développement de projets collaboratifs, réexamineront périodiquement le statut de cette collaboration par des moyens mutuellement convenus.
 
@@ -1001,7 +1001,7 @@ Si une entité adjudicatrice entend recourir à la procédure de l’appel d’o
   pour des livraisons supplémentaires, par le fournisseur initial, de biens ou des services qui n’étaient pas inclus dans l’appel d’offres public initial, si le changement de fournisseur pour de tels biens et services:
   - (i) n’est pas réalisable pour des raisons économiques ou techniques telles que les exigences d’interchangeabilité, d’interfonctionnalité avec l’équipement existant, de logiciel, de services ou d’installations fournies dans le cadre du marché initial, et
   - (ii) que ce changement entraînerait des inconvénients sensibles ou une duplication substantielle des coûts de l’entité adjudicatrice;
-- (a) dans la mesure où cela est strictement nécessaire, lorsque, pour des raisons d’urgence extrême dues à des événements imprévisibles pour l’entité adjudicatrice, les biens ou les services ne peuvent être obtenus à temps en passant par un appel d’offres ouvert ou sélectif;
+- dans la mesure où cela est strictement nécessaire, lorsque, pour des raisons d’urgence extrême dues à des événements imprévisibles pour l’entité adjudicatrice, les biens ou les services ne peuvent être obtenus à temps en passant par un appel d’offres ouvert ou sélectif;
 - (e) pour les achats sur le marché des matières premières;
 - (f) si une entité adjudicatrice acquiert des prototypes ou un premier bien ou service développés à sa demande dans le cadre et la perspective d’un contrat particulier de recherche, d’expérience, d’étude ou de développement original;
 - (g) pour les achats réalisés à des conditions exceptionnellement avantageuses, qui ne surviennent qu’à très court terme dans les cas de dispositions inhabituelles comme celles liées à une liquidation, un séquestre, une mise aux enchères publique ou une faillite, mais non pas pour les achats de routine auprès de fournisseurs réguliers, ou
@@ -1810,9 +1810,9 @@ Liste des annexes
 [^3]: RS 0.632.20
 [^4]: RS 0.820.1
 [^5]: RS 0.632.20, annexe 1A.1
-[^6]: RS 0.632.20, annexe 1.B
+[^6]: RS 0.632.20, annexe 1B
 [^7]: RS 0.632.20, annexe 1A.1
-[^8]: RS 0.632.20, annexe 1.B
+[^8]: RS 0.632.20, annexe 1B
 [^9]: RS 0.632.20
 [^10]: RS 0.631.112.514
 [^11]: Il est entendu que les mesures fiscales ne comprennent pas: les droits de douane sur les importations ou les mesures énumérées à l’art. 2.2 (Définitions), let. (b) (ii) et (iii).
@@ -1838,13 +1838,13 @@ Liste des annexes
 [^31]: RS 0.632.20, annexe 1A.1
 [^32]: RS 0.632.20, annexe 1A.3
 [^33]: RS 0.632.20, annexe 1A.3
-[^34]: RS 0.632.20, annexe 1.B
+[^34]: RS 0.632.20, annexe 1B
 [^35]: Aux fins du présent article et de l’Annexe X (Reconnaissance des qualifications des fournisseurs de services), «fournisseur de services» signifie toute personne qui fournit ou cherche à fournir un service.
-[^36]: RS 0.632.20, annexe 1.B
+[^36]: RS 0.632.20, annexe 1B
 [^37]: Aux fins des al. 3 et 4, la «protection» englobera les questions concernant l’existence, l’acquisition, la portée, le maintien des droits de propriété intellectuelle et les moyens de les faire respecter ainsi que les questions concernant l’exercice des droits de propriété intellectuelle dont le présent chapitre traite expressément.
-[^38]: RS 0.632.20, annexe 1.C
-[^39]: RS 0.632.20, annexe 1.C
-[^40]: RS 0.632.20, annexe 1.C
+[^38]: RS 0.632.20, annexe 1C
+[^39]: RS 0.632.20, annexe 1C
+[^40]: RS 0.632.20, annexe 1C
 [^41]: RS 0.230
 [^42]: RS 0.232.04
 [^43]: RS0.231.15
@@ -1862,16 +1862,16 @@ Liste des annexes
 [^55]: RS 0.232.112.7
 [^56]: Pour plus de certitude: si l’une ou l’autre des Parties prévoit, dans sa législation nationale, des dispositions en vue de protéger les appellations d’origine, rien dans le présent Accord n’exigera leur modification.
 [^57]: RS 0.232.04
-[^58]: RS 0.632.20, annexe 1.C
-[^59]: RS 0.632.20, annexe 1.C
+[^58]: RS 0.632.20, annexe 1C
+[^59]: RS 0.632.20, annexe 1C
 [^60]: Aux fins du présent alinéa, «nouveau produit chimique agricole» signifie un produit qui contient une entité chimique qui n’a pas encore fait l’objet d’une autorisation sur le territoire de la Partie. Si une Partie doit définir «entité chimique nouvelle pour des produits pharmaceutiques» dans sa législation nationale aux fins de mettre en œuvre le présent Accord, elle prend en compte les normes internationales qui prévalent avant même l’entrée en vigueur du présent Accord.
 [^61]: WT/MIN(01)/DEC/2.
-[^62]: RS 0.632.20, annexe 1.C
-[^63]: RS 0.632.20, annexe 1.C
+[^62]: RS 0.632.20, annexe 1C
+[^63]: RS 0.632.20, annexe 1C
 [^64]: Pour plus de certitude: la présente disposition ne s’applique pas si elle entre en conflit avec des garanties constitutionnelles ou légales.
 [^65]: Actuellement: Secrétariat d’Etat à la formation, à la recherche et à l’innovation du Département fédéral de l’économie, de la formation et de la recherche (voir RO 2012 3631).
 [^66]: Pour plus de certitude: le présent chapitre ne s’applique pas aux acquisitions de services bancaires ou financiers, ni aux services spécialisés concernant l’endettement public ou la gestion de la dette publique.
 [^67]: RS 0.632.20
 [^68]: RS 0.632.20, annexe 2
 [^69]: Les affaires urgentes comprennent les marchandises (produits agricoles et industriels, poisson) et les services qui perdent rapidement leur qualité ou leurs propriétés courantes; elles comprennent les denrées périssables et les services dont la valeur commerciale disparaît une fois échu un certain délai.
-[^70]: Corrections selon la note du Ministère royal norvégien des affaires étrangères du 6 nov. 2019 (RO 2020 355).
+[^70]: Corrections selon la note du Ministère royal norvégien des affaires étrangères des 6 nov. 2019 et 4 mai 2022 (RO 2020 355; 2022 494).

@@ -4,8 +4,8 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Freihandelsabkommen vom 14. Juli 2010 zwischen der Republik Peru und den EFTA-Staaten (mit Anhängen)"
 lang: "de"
-version: "2019-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20191106/de/xml/fedlex-data-admin-ch-eli-cc-2011-392-20191106-de-xml-1.xml"
+version: "2022-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20220907/de/xml/fedlex-data-admin-ch-eli-cc-2011-392-20220907-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Freihandelsabkommen <br>zwischen der Republik Peru und den EFTA-Staaten
 
 Abgeschlossen in Reykjavik am 24. Juni 2010 und in Lima am 14. Juli 2010 <br>Von der Bundesversammlung genehmigt am 14. April 2011[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. April 2011 <br>Für die Schweiz in Kraft getreten am 1. Juli 2011
 
-(Stand am 6. November 2019)
+(Stand am 7. September 2022)
 
 *Präambel*
 
@@ -498,7 +498,7 @@ Die Bestimmungen dieses Kapitels werden unbeschadet der Rechte und Pflichten der
 
 ###### Art. 5.8 Ausnahme
 
-Die Ausnahme nach Artikel XIV Buchstabe (d) GATS[^36] wird hiermit *mutatis m**u**tandis* zum Bestandteil dieses Kapitels erklärt.
+Die Ausnahme nach Artikel XIV Buchstabe (d) GATS[^36] wird hiermit *mutatis mutandis* zum Bestandteil dieses Kapitels erklärt.
 
 ###### Art. 5.9 Überprüfung
 
@@ -559,7 +559,7 @@ Die Vertragsparteien dieses Abkommens, die nicht einem oder mehreren der untenst
 Die Vertragsparteien dieses Abkommens, die nicht einem oder mehreren der untenstehenden Abkommen angehören, ratifizieren die folgenden multilateralen Abkommen innert Jahresfrist nach Inkrafttreten dieses Abkommens oder treten ihnen bis zu diesem Zeitpunkt bei:
 
 - (a) WIPO-Vertrag vom 20. Dezember 1996[^49] über Darbietungen und Tonträger (WPPT, *WIPO Performances and Phonograms Treaty*); und
-- (b) WIPO-Urheberrechtsvertrag vom 20. Dezember 1996[^50] (WCT, *WIPO Cop**y**right Treaty*).
+- (b) WIPO-Urheberrechtsvertrag vom 20. Dezember 1996[^50] (WCT, *WIPO Copyright Treaty*).
 
 <sup>4.</sup> Die Vertragsparteien unternehmen möglichst rasch die erforderlichen Schritte, um den zuständigen nationalen Behörden der Vertragsparteien den Beitritt zur Genfer Akte (1999) des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle[^51] und zum Protokoll vom 27. Juni 1989[^52] zum Madrider Abkommen über die internationale Registrierung von Marken zur Annahme vorzulegen.
 
@@ -707,7 +707,7 @@ Die Vertragsparteien können vorsehen, dass die Justizbehörden in Zivil- und Ve
 
 <sup>1.</sup> Die Vertragsparteien anerkennen die Bedeutung der Förderung von Forschung, technologischer Entwicklung und Innovation, der Verbreitung technologischer Information und der Errichtung und Stärkung ihrer technologischen Fähigkeiten und suchen unter Berücksichtigung ihrer Ressourcen die Zusammenarbeit auf solchen Gebieten.
 
-<sup>2.</sup> Zwischen Peru und der Schweiz kann die Zusammenarbeit auf diesen Gebieten insbesondere auf den jeweiligen Absichtserklärungen zwischen dem Staatssekretariat für Bildung und Forschung des Eidgenössischen Departements des Innern[^65] der Schweizerischen Eidgenossenschaft und dem *Consejo Nacional de Ciencia, Tecn**o**logía e Innovación Tecnológ**i**ca* (CONCYTEC) vom 28. Dezember 2006 beruhen.
+<sup>2.</sup> Zwischen Peru und der Schweiz kann die Zusammenarbeit auf diesen Gebieten insbesondere auf den jeweiligen Absichtserklärungen zwischen dem Staatssekretariat für Bildung und Forschung des Eidgenössischen Departements des Innern[^65] der Schweizerischen Eidgenossenschaft und dem *Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica* (CONCYTEC) vom 28. Dezember 2006 beruhen.
 
 <sup>3.</sup> Entsprechend können Peru und die Schweiz Gelegenheit zur Zusammenarbeit nach diesem Artikel suchen und fördern und sich, wo geeignet, an gemeinschaftlichen wissenschaftlichen Forschungsprojekten beteiligen. Die Ämter nach Absatz 2 dienen als Ansprechstellen zur Vereinfachung der Entwicklung von gemeinschaftlichen Projekten und überprüfen regelmässig den Stand solcher Zusammenarbeit durch gemeinsam vereinbarte Mittel.
 
@@ -1818,9 +1818,9 @@ Inhaltsverzeichnis
 [^3]: SR 0.632.20
 [^4]: SR 0.820.1
 [^5]: SR 0.632.20, Anhang 1A.1
-[^6]: SR 0.632.20, Anhang 1.B
+[^6]: SR 0.632.20, Anhang 1B
 [^7]: SR 0.632.20, Anhang 1A.1
-[^8]: SR 0.632.20, Anhang 1.B
+[^8]: SR 0.632.20, Anhang 1B
 [^9]: SR 0.632.20
 [^10]: SR 0.631.112.514
 [^11]: Es herrscht Einigkeit darüber, dass von fiskalischen Massnahmen nicht eingeschlossen warden: Einfuhrzölle oder -massnahmen nach Art. 2.2. Bst. (b) Ziff. (ii) und (iii) (Begriffsbestimmungen).
@@ -1846,13 +1846,13 @@ Inhaltsverzeichnis
 [^31]: SR 0.632.20, Anhang 1A.1
 [^32]: SR 0.632.20, Anhang 1A.3
 [^33]: SR 0.632.20, Anhang 1A.3
-[^34]: SR 0.632.20, Anhang 1.B
+[^34]: SR 0.632.20, Anhang 1B
 [^35]: Für den Zweck dieses Artikels und des Anhangs X (Anerkennung der Qualifikationen von Dienstleistungserbringern) bedeutet «Dienstleistungserbringer» eine Person, die eine Dienstleistung erbringt oder zu erbringen sucht.
-[^36]: SR 0.632.20, Anhang 1.B
+[^36]: SR 0.632.20, Anhang 1B
 [^37]: Im Sinne der Abs. 3 und 4 schliesst «Schutz» die Angelegenheiten ein, welche die Verfügbarkeit, den Erwerb, den Umfang, die Aufrechterhaltung und die Durchsetzung der Rechte an Geistigem Eigentum betreffen, sowie diejenigen Angelegenheiten, welche die Ausübung der in diesem Kapitel ausdrücklich behandelten Rechte an Geistigem Eigentum betreffen.
-[^38]: SR 0.632.20, Anhang 1.C
-[^39]: SR 0.632.20, Anhang 1.C
-[^40]: SR 0.632.20, Anhang 1.C
+[^38]: SR 0.632.20, Anhang 1C
+[^39]: SR 0.632.20, Anhang 1C
+[^40]: SR 0.632.20, Anhang 1C
 [^41]: SR 0.230
 [^42]: SR 0.232.04
 [^43]: SR0.231.15
@@ -1870,17 +1870,17 @@ Inhaltsverzeichnis
 [^55]: SR 0.232.112.7
 [^56]: Der Bestimmtheit halber: Hat eine Vertragspartei in ihren innerstaatlichen Rechtsvorschriften den Schutz von Ursprungsbezeichnungen vorgesehen, so verlangt dieses Abkommen keine Änderung daran.
 [^57]: SR 0.232.04
-[^58]: SR 0.632.20, Anhang 1.C
-[^59]: SR 0.632.20, Anhang 1.C
+[^58]: SR 0.632.20, Anhang 1C
+[^59]: SR 0.632.20, Anhang 1C
 [^60]: Für die Zwecke dieses Absatzes bedeutet ein «neues agrochemisches Erzeugnis» ein Erzeugnis, das einen chemischen Stoff enthält, der im Hoheitsgebiet der Vertragspartei nicht vorgängig zugelassen worden ist. Muss eine Vertragspartei zur Umsetzung dieses Abkommens den Begriff «neuer chemischer Stoff» für Arzneimittel in ihrem innerstaatlichen Recht bestimmen, so berücksichtigt sie die international vorherrschenden Normen und erledigt dies vor Inkrafttreten dieses Abkommens.
 [^61]: WT/MIN(01)/DEC/2.
-[^62]: SR 0.632.20, Anhang 1.C
-[^63]: SR 0.632.20, Anhang 1.C
+[^62]: SR 0.632.20, Anhang 1C
+[^63]: SR 0.632.20, Anhang 1C
 [^64]: Der Bestimmtheit halber: Diese Bestimmung gilt nicht, wenn sie im Widerspruch zu verfassungsrechtlichen oder gesetzlichen Garantien steht.
 [^65]: Heute: dem Staatsekretariat für Bildung, Forschung und Innovation des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (siehe AS 2012 3631).
 [^66]: Der Bestimmtheit halber: Dieses Kapitel gilt nicht für die Beschaffung von Bank- oder Finanzdienstleistungen oder für spezialisierte Dienste im Zusammenhang mit dem Eingehen öffentlicher Schulden oder staatlicher Schuldenverwaltung.
 [^67]: SR 0.632.20
 [^68]: SR 0.632.20, Anhang 2
 [^69]: Dringliche Angelegenheiten schliessen Waren (Landwirtschaft, Fische und Industrie) und Dienstleistungen ein, die ihre Qualität oder ihren momentanen Zustand rasch verlieren. Dringliche Angelegenheiten schliessen jene verderblichen Waren und Dienstleistungen ein, die nach Ablauf eines gewissen Zeitpunktes ihren Handelswert verlieren.
-[^70]: Berichtigung gemäss Note des Königlich Norwegischen Aussenministeriums vom 6. Nov. 2019 (AS 2020 355).
+[^70]: Berichtigung gemäss Noten des Königlich Norwegischen Aussenministeriums vom 6. Nov. 2019 und 4. Mai 2022 (AS 2020 355; 2022 494).
 [^71]: Die Anhänge, Protokolle und Beschlüsse des Gemischten Ausschusses sind weder in der AS noch in der SR veröffentlicht (AS 2020 829). Sie können in englischer Originalsprache beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern bezogen werden und ist auf der Internet-Seite des EFTA-Sekretariates: www.efta.int/free-trade/free-trade-agreements/peru/
