@@ -4,8 +4,8 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Accordo di libero scambio del 14 luglio 2010 tra la Repubblica del Perù e gli Stati dell'AELS (con all.)"
 lang: "it"
-version: "2019-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20191106/it/xml/fedlex-data-admin-ch-eli-cc-2011-392-20191106-it-xml-1.xml"
+version: "2022-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20220907/it/xml/fedlex-data-admin-ch-eli-cc-2011-392-20220907-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo di libero scambio <br>tra la Repubblica del Perù e gli Stati dell’AELS
 
-Concluso a Reykjavik il 24 giugno 2010 e a Lima il 14 luglio 2010
+Concluso a Reykjavik il 24 giugno 2010 e a Lima il 14 luglio 2010 <br>Approvato dall’Assemblea federale il 14 aprile 2011[^1]<br>Strumento di ratifica svizzero depositato il 29 aprile 2011<br>Entrato in vigore per la Svizzera il 1° luglio 2011
 
-Approvato dall’Assemblea federale il 14 aprile 2011[^1]
-
-Strumento di ratifica svizzero depositato il 29 aprile 2011
-
-Entrato in vigore per la Svizzera il 1° luglio 2011
-
-(Stato 6 novembre 2014)
+(Stato 7 settembre 2022)
 
 *Preambolo*
 
@@ -41,7 +35,7 @@ dall’altra, ogni singolo Stato denominato singolarmente «Parte» o collettiva
 
 decisi a rafforzare gli speciali legami di amicizia e cooperazione fra le loro nazioni e desiderosi, mediante la rimozione degli ostacoli al commercio, di contribuire allo sviluppo armonioso e all’espansione del commercio mondiale e di fornire un catalizzatore per una più vasta cooperazione internazionale, in particolare tra Europa e America del Sud;
 
-considerando gli importanti collegamenti esistenti tra il Perù e gli Stati dell’AELS, in particolare la Dichiarazione comune di cooperazione (*Joint Declaration on Co**o**peration*) firmata a Berna il 24 aprile 2006 e desiderando rafforzare tali collegamenti mediante l’istituzione di una zona di libero scambio e instaurando a tal fine rapporti stretti e duraturi;
+considerando gli importanti collegamenti esistenti tra il Perù e gli Stati dell’AELS, in particolare la Dichiarazione comune di cooperazione (*Joint Declaration on Cooperation*) firmata a Berna il 24 aprile 2006 e desiderando rafforzare tali collegamenti mediante l’istituzione di una zona di libero scambio e instaurando a tal fine rapporti stretti e duraturi;
 
 riaffermando il loro impegno per la democrazia, lo stato di diritto, i diritti dell’uomo e le libertà fondamentali nel rispetto dei loro obblighi di diritto internazionale, inclusi i principi stabiliti dallo Statuto delle Nazioni Unite[^2] e dalla Dichiarazione universale dei diritti dell’uomo;
 
@@ -94,11 +88,11 @@ Il presente Accordo non si applica al territorio delle Isole Svalbard, fatta ecc
 
 Le disposizioni del presente Accordo non devono pregiudicare i diritti e gli obblighi delle Parti derivanti dall’Accordo dell’OMC[^9], da altri accordi negoziati in virtù di quest’ultimo e da qualsiasi altro accordo internazionale di cui sono firmatarie.
 
-## rt. 1.5Relazioni economiche e commerciali disciplinate <br>dal presente Accordo
+###### rt. 1.5Relazioni economiche e commerciali disciplinate <br>dal presente Accordo
 
-1. Le disposizioni del presente Accordo si applicano alle relazioni economiche e commerciali tra ogni singolo Stato dell’AELS, da una parte, e il Perù dall’altra, ma non alle relazioni commerciali tra i singoli Stati dell’AELS, salvo il presente Accordo disponga diversamente.
+<sup>1.</sup> Le disposizioni del presente Accordo si applicano alle relazioni economiche e commerciali tra ogni singolo Stato dell’AELS, da una parte, e il Perù dall’altra, ma non alle relazioni commerciali tra i singoli Stati dell’AELS, salvo il presente Accordo disponga diversamente.
 
-2. In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923[^10] tra la Confederazione Svizzera e il Principato del Liechtenstein, la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
+<sup>2.</sup> In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923[^10] tra la Confederazione Svizzera e il Principato del Liechtenstein, la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
 
 ###### Art. 1.6 Governo centrale, regionale e locale
 
@@ -211,7 +205,7 @@ Nessuna Parte può adottare o mantenere un dazio, una tassa o altro onere all’
 
 ###### Art. 2.9 Restrizioni all’importazione e all’esportazione
 
-<sup>1.</sup> Negli scambi tra le Parti non vengono istituite o mantenute proibizioni o restrizioni diverse da dazi, tasse o altri oneri resi effettivi mediante quote, licenze di importazione o di esportazione conformemente all’articolo XI del GATT 1994[^15], che è inserito nel presente Accordo e ne costituisce parte integrante, *mutatis muta**n**dis.*
+<sup>1.</sup> Negli scambi tra le Parti non vengono istituite o mantenute proibizioni o restrizioni diverse da dazi, tasse o altri oneri resi effettivi mediante quote, licenze di importazione o di esportazione conformemente all’articolo XI del GATT 1994[^15], che è inserito nel presente Accordo e ne costituisce parte integrante, *mutatis mutandis.*
 
 <sup>2.</sup>
 
@@ -376,7 +370,7 @@ Ai fini del presente capitolo, i diritti e gli obblighi delle Parti per quanto r
 
 ###### Art. 2.20 Eccezioni relative alla sicurezza
 
-Ai fini del presente capitolo, i diritti e gli obblighi delle Parti per quanto riguarda le eccezioni relative alla sicurezza sono disciplinati dall’articolo XXI del GATT 1994[^31], che è inserito nel presente Accordo e ne costituisce parte integrante, *mutatis muta**n**dis.*
+Ai fini del presente capitolo, i diritti e gli obblighi delle Parti per quanto riguarda le eccezioni relative alla sicurezza sono disciplinati dall’articolo XXI del GATT 1994[^31], che è inserito nel presente Accordo e ne costituisce parte integrante, *mutatis mutandis.*
 
 # Capitolo 3 Prodotti agricoli trasformati
 
@@ -713,7 +707,7 @@ Le Parti possono prevedere che, nei procedimenti civili e amministrativi, le aut
 
 <sup>1.</sup> Le Parti riconoscono l’importanza di promuovere la ricerca, lo sviluppo tecnologico e l’innovazione, di diffondere informazioni tecnologiche, nonché di costruire e di rafforzare le loro capacità tecnologiche e cercheranno di collaborare in tali aree, tenendo conto delle loro risorse.
 
-<sup>2.</sup> La cooperazione tra il Perù e la Svizzera nei campi menzionati nel paragrafo 1 può basarsi, in particolare, sulle rispettive lettere d’intenti del 28 dicembre 2006 tra la Segreteria di Stato per l’educazione e la ricerca del Dipartimento federale <br>dell’interno[^65] della Confederazione Svizzera e il *Consejo Nacional de Ciencia, Tecn**o**logía e Innovación Tecnológica* (CONCYTEC).
+<sup>2.</sup> La cooperazione tra il Perù e la Svizzera nei campi menzionati nel paragrafo 1 può basarsi, in particolare, sulle rispettive lettere d’intenti del 28 dicembre 2006 tra la Segreteria di Stato per l’educazione e la ricerca del Dipartimento federale <br>dell’interno[^65] della Confederazione Svizzera e il *Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica* (CONCYTEC).
 
 <sup>3.</sup> Di conseguenza, il Perù e la Svizzera possono cercare e promuovere possibilità di cooperazione in virtù del presente articolo e, ove opportuno, impegnarsi in progetti di ricerca scientifica collaborativa. Gli uffici menzionati nel paragrafo 2 fungono da punti di contatto per favorire lo sviluppo di progetti collaborativi e rivedono periodicamente lo status di tale collaborazione con mezzi stabiliti di comune accordo.
 
@@ -1820,42 +1814,42 @@ Indice
 [^2]: RS 0.120
 [^3]: RS 0.632.20
 [^4]: RS 0.820.1
-[^5]: RS 0.632.20, All. 1A.1
-[^6]: RS 0.632.20, All. 1.B
-[^7]: RS 0.632.20, All. 1A.1
-[^8]: RS 0.632.20, All. 1.B
+[^5]: RS 0.632.20, Allegato 1A.1
+[^6]: RS 0.632.20, Allegato 1B
+[^7]: RS 0.632.20, Allegato 1A.1
+[^8]: RS 0.632.20, Allegato 1B
 [^9]: RS 0.632.20
 [^10]: RS 0.631.112.514
 [^11]: È inteso che le misure fiscali non includono: i dazi doganali sulle importazioni o le misure elencate nell’art. 2.2. (Definizioni), lett. (b) (ii) e (iii).
-[^12]: RS 0.632.20, All. 1A.1
+[^12]: RS 0.632.20, Allegato 1A.1
 [^13]: RS 0.632.11
-[^14]: RS 0.632.20, All. 1A.1
-[^15]: RS 0.632.20, All. 1A.1
-[^16]: RS 0.632.20, All. 1A.12
-[^17]: RS 0.632.20, All. 1A.1
-[^18]: RS 0.632.20, All. 1A.1
-[^19]: RS 0.632.20, All. 1A.1
-[^20]: RS 0.632.20, All. 1A.1.b
-[^21]: RS 0.632.20, All. 1A.4
-[^22]: RS 0.632.20, All. 1A.6
-[^23]: RS 0.632.20, All. 1A.1
-[^24]: RS 0.632.20, All. 1A.13
-[^25]: RS 0.632.20, All. 1A.1
-[^26]: RS 0.632.20, All. 1A.8
-[^27]: RS 0.632.20, All. 1A.1
-[^28]: RS 0.632.20, All. 1A.14
-[^29]: RS 0.632.20, All. 1A.14
-[^30]: RS 0.632.20, All. 1A.1
-[^31]: RS 0.632.20, All. 1A.1
-[^32]: RS 0.632.20, All. 1A.3
-[^33]: RS 0.632.20, All. 1A.3
-[^34]: RS 0.632.20, All. 1.B
+[^14]: RS 0.632.20, Allegato 1A.1
+[^15]: RS 0.632.20, Allegato 1A.1
+[^16]: RS 0.632.20, Allegato 1A.12
+[^17]: RS 0.632.20, Allegato 1A.1
+[^18]: RS 0.632.20, Allegato 1A.1
+[^19]: RS 0.632.20, Allegato 1A.1
+[^20]: RS 0.632.20, Allegato 1A.1.b
+[^21]: RS 0.632.20, Allegato 1A.4
+[^22]: RS 0.632.20, Allegato 1A.6
+[^23]: RS 0.632.20, Allegato 1A.1
+[^24]: RS 0.632.20, Allegato 1A.13
+[^25]: RS 0.632.20, Allegato 1A.1
+[^26]: RS 0.632.20, Allegato 1A.8
+[^27]: RS 0.632.20, Allegato 1A.1
+[^28]: RS 0.632.20, Allegato 1A.14
+[^29]: RS 0.632.20, Allegato 1A.14
+[^30]: RS 0.632.20, Allegato 1A.1
+[^31]: RS 0.632.20, Allegato 1A.1
+[^32]: RS 0.632.20, Allegato 1A.3
+[^33]: RS 0.632.20, Allegato 1A.3
+[^34]: RS 0.632.20, Allegato 1B
 [^35]: Ai fini del presente art. e dell’all. X (Riconoscimento delle qualifiche dei fornitori di servizi), per «fornitore di servizi» si intende qualsiasi persona che fornisce o che cerca di fornire un servizio.
-[^36]: RS 0.632.20, All. 1.B
+[^36]: RS 0.632.20, Allegato 1B
 [^37]: Ai fini dei par. 3 e 4 il termine «protezione» include questioni che riguardano la disponibilità, l’acquisizione, la portata, il mantenimento e la tutela dei diritti di proprietà intellettuale, nonché i problemi inerenti all’esercizio dei diritti di proprietà intellettuale specificatamente disciplinati nel presente capitolo.
-[^38]: RS 0.632.20, All. 1.C
-[^39]: RS 0.632.20, All. 1.C
-[^40]: RS 0.632.20, All. 1.C
+[^38]: RS 0.632.20, Allegato 1C
+[^39]: RS 0.632.20, Allegato 1C
+[^40]: RS 0.632.20, Allegato 1C
 [^41]: RS 0.230
 [^42]: RS 0.232.04
 [^43]: RS0.231.15
@@ -1873,17 +1867,17 @@ Indice
 [^55]: RS 0.232.112.7
 [^56]: Per maggiore certezza, se una Parte ha previsto la protezione delle denominazioni di origine nella sua legislazione nazionale, nessuna disposizione del presente Acc. chiede di modificarla.
 [^57]: RS 0.232.04
-[^58]: RS 0.632.20, All. 1.C
-[^59]: RS 0.632.20, All. 1.C
+[^58]: RS 0.632.20, Allegato 1C
+[^59]: RS 0.632.20, Allegato 1C
 [^60]: Ai fini del presente par., per «nuovo prodotto chimico per l’agricoltura» si intende un prodotto che contiene una sostanza chimica non ancora approvata sul territorio della Parte. Se per mettere in atto il presente Acc. una Parte deve definire una «nuova sostanza chimica per prodotti farmaceutici» nella propria legislazione nazionale, tale Parte tiene debito conto delle norme internazionali vigenti e lo fa prima dell’entrata in vigore del presente Acc.
 [^61]: WT/MIN(01)/DEC/2.
-[^62]: RS 0.632.20, All. 1.C
-[^63]: RS 0.632.20, All. 1.C
+[^62]: RS 0.632.20, Allegato 1C
+[^63]: RS 0.632.20, Allegato 1C
 [^64]: Per maggiore certezza, la presente disposizione non si applica se in conflitto con le garanzie costituzionali o legali.
 [^65]: Ora: Segreteria di Stato per la formazione, la ricerca e l’innovazione del Dipartimento federale dell’economia, della formazione e della ricerca (vedi RU 2012 3631).
 [^66]: Per maggiore certezza, il presente capitolo non si applica all’aggiudicazione di servizi bancari, finanziari o specializzati relativi all’indebitamento pubblico o alla gestione del debito pubblico.
 [^67]: RS 0.632.20
-[^68]: RS 0.632.20, All. 2
+[^68]: RS 0.632.20, Allegato 2
 [^69]: Per questioni urgenti si intendono prodotti (agricoli, ittici e industriali) e servizi che perdono la propria qualità o le proprie caratteristiche dopo un breve periodo di tempo. Le questioni urgenti includono i prodotti o servizi deperibili che perdono il proprio valore commerciale oltre un certo periodo di tempo.
-[^70]: Correzione giusta la nota del Ministero reale norvegese degli affari esteri del 6 novembre 2019 (RU 2020 355).
+[^70]: Correzione giusta le note del Ministero reale norvegese degli affari esteri del 6 nov. 2019 e del 4 mag. 2022 (RU 2020 355; 2022 494).
 [^71]: Questi all. e prot. non sono pubblicati né nella RU né nella RS (RU 2020 829). Possono essere ottenuti in inglese presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile in Internet sul sito del Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements/peru/jcds.aspx
