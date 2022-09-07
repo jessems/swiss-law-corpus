@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.100"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.100/versions/4355/show_as_json"
+version: "2022-09-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.100/versions/6226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4424"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Zivilstandsverordnung
 
-Vom 5. Dezember 2017 (Stand 1. Januar 2018)
+Vom 5. Dezember 2017 (Stand 8. September 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -47,13 +47,13 @@ beschliesst:
 
 <sup>1</sup> Das Zivilstandsamt legt die Geschäftszeiten fest und macht sie bekannt.
 
-<sup>2</sup> Die Geschäftszeiten für die Durchführung von Trauungen und Eintragungen von Partnerschaften in Riehen und Bettingen werden im Einvernehmen mit der jeweiligen Gemeinde festgelegt.
+<sup>2</sup> Die Geschäftszeiten für die Durchführung von Trauungen und zeremoniellen Umwandlungen der eingetragenen Partnerschaft in eine Ehe in Bettingen und Riehen werden im Einvernehmen mit der jeweiligen Gemeinde festgelegt. \*
 
 ###### § 7 Trauungen
 
-<sup>1</sup> In Basel finden Trauungen und Begründungen der eingetragenen Partnerschaften am Sitz des Zivilstandsamtes statt.
+<sup>1</sup> In Basel finden Trauungen und zeremonielle Umwandlungen der eingetragenen Partnerschaft in eine Ehe am Sitz des Zivilstandsamtes oder in den von der Aufsichtsbehörde gemäss der eidgenössischen Zivilstandsverordnung (Art. 1a Abs. 4 ZStV) bewilligten ausserordentlichen Traulokalen statt. \*
 
-<sup>2</sup> In den Gemeinden Riehen und Bettingen finden Trauungen und Begründungen der eingetragenen Partnerschaften in den von der jeweiligen Gemeinde zur Verfügung gestellten und von der Aufsichtsbehörde bewilligten Räumlichkeiten statt.
+<sup>2</sup> In den Gemeinden Bettingen und Riehen finden Trauungen und zeremonielle Umwandlungen der eingetragenen Partnerschaft in eine Ehe in den von der jeweiligen Gemeinde zur Verfügung gestellten und von der Aufsichtsbehörde bewilligten Räumlichkeiten statt. \*
 
 # II. Teil: Behördliche Informations- und Mitwirkungspflicht
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### § 11 Beschwerde
 
-<sup>1</sup> Gegen Verfügungen des Zivilstandsamtes und Bevölkerungsamtes kann beim Justiz- und Sicherheitsdepartement Beschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen des Zivilstandsamtes und des Bevölkerungsamtes kann beim Justiz- und Sicherheitsdepartement Beschwerde geführt werden. \*
 
 <sup>2</sup> Das Bevölkerungsamt lässt sich bei Beschwerden gegen Verfügungen des Zivilstandsamtes vernehmen.
 
@@ -96,12 +96,20 @@ KB 09.12.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 09.12.2017 |
+| 28.06.2022 | 08.09.2022 | § 6 Abs. 2 | geändert | KB 03.09.2022 |
+| 28.06.2022 | 08.09.2022 | § 7 Abs. 1 | geändert | KB 03.09.2022 |
+| 28.06.2022 | 08.09.2022 | § 7 Abs. 2 | geändert | KB 03.09.2022 |
+| 28.06.2022 | 08.09.2022 | § 11 Abs. 1 | geändert | KB 03.09.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2017 | 01.01.2018 | Erstfassung | KB 09.12.2017 |
+| § 6 Abs. 2 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
+| § 7 Abs. 1 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
+| § 7 Abs. 2 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
+| § 11 Abs. 1 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
 
 [^1]: SR 211.112.2.
 [^2]: SG 211.100.
