@@ -3,143 +3,113 @@ jurisdiction: "BS"
 number: "212.100"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/186089/de"
+version: "2022-09-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.100/versions/6226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4424"
-format: "pdf"
+format: "lexwork"
 ---
-
-Zivilstandsverordnung
 
 212.100
 
 Kantonale Zivilstandsverordnung
-Vom 5. Dezember 2017 (Stand 1. Januar 2018)
+
+Vom 5. Dezember 2017 (Stand 8. September 2022)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf die eidgenössische Zivilstandsverordnung (ZStV) vom 28. April 2004 1) sowie auf §§ 6
-Abs. 1, 10 und 15 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom
-27. April 1911 2), unter Verweis auf seine Erläuterungen Nr. P171866,
+
+gestützt auf die eidgenössische Zivilstandsverordnung (ZStV) vom 28. April 2004[^1] sowie auf §§ 6 Abs. 1, 10 und 15 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911[^2], unter Verweis auf seine Erläuterungen Nr. P171866,
+
 beschliesst:
 
-I. Teil: Organisation
-§ 1
-1
+# I. Teil: Organisation
 
-Amtssitz
+###### § 1 Amtssitz
 
-Der Kanton Basel-Stadt bildet den Zivilstandskreis Basel-Stadt mit Sitz in Basel.
+<sup>1</sup> Der Kanton Basel-Stadt bildet den Zivilstandskreis Basel-Stadt mit Sitz in Basel.
 
-§ 2
-1
+###### § 2 Amtssprache
 
-Amtssprache
+<sup>1</sup> Amtssprache ist die deutsche Sprache.
 
-Amtssprache ist die deutsche Sprache.
+###### § 3 Zivilstandsbehörden
 
-§ 3
+<sup>1</sup> Zivilstandsbehörden sind das Bevölkerungsamt des Justiz- und Sicherheitsdepartements als kantonale Aufsichtsbehörde und das Zivilstandsamt Basel-Stadt.
 
-Zivilstandsbehörden
+###### § 4 Aufsichtsbehörde
 
-Zivilstandsbehörden sind das Bevölkerungsamt des Justiz- und Sicherheitsdepartements als kantonale
-Aufsichtsbehörde und das Zivilstandsamt Basel-Stadt.
-1
+<sup>1</sup> Das Bevölkerungsamt nimmt die Aufgaben wahr, die der Aufsichtsbehörde durch das Schweizerische Zivilgesetzbuch vom 10. Dezember 1907 (Art. 45 ZGB) und die eidgenössische Zivilstandsverordnung übertragen sind (Art. 84 ff. ZStV).
 
-§ 4
+###### § 5 Namensänderungen
 
-Aufsichtsbehörde
+<sup>1</sup> Das Bevölkerungsamt ist gestützt auf Art. 30 ZGB i.V.m. § 6 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches zuständig für Namensänderungen.
 
-Das Bevölkerungsamt nimmt die Aufgaben wahr, die der Aufsichtsbehörde durch das Schweizerische Zivilgesetzbuch vom 10. Dezember 1907 (Art. 45 ZGB) und die eidgenössische Zivilstandsver ordnung übertragen sind (Art. 84 ff. ZStV).
-1
+###### § 6 Geschäftszeiten
 
-§ 5
+<sup>1</sup> Das Zivilstandsamt legt die Geschäftszeiten fest und macht sie bekannt.
 
-Namensänderungen
+<sup>2</sup> Die Geschäftszeiten für die Durchführung von Trauungen und zeremoniellen Umwandlungen der eingetragenen Partnerschaft in eine Ehe in Bettingen und Riehen werden im Einvernehmen mit der jeweiligen Gemeinde festgelegt. \*
 
-Das Bevölkerungsamt ist gestützt auf Art. 30 ZGB i.V.m. § 6 Abs. 1 des Gesetzes betreffend die Ein führung des Schweizerischen Zivilgesetzbuches zuständig für Namensänderungen.
-1
+###### § 7 Trauungen
 
-§ 6
+<sup>1</sup> In Basel finden Trauungen und zeremonielle Umwandlungen der eingetragenen Partnerschaft in eine Ehe am Sitz des Zivilstandsamtes oder in den von der Aufsichtsbehörde gemäss der eidgenössischen Zivilstandsverordnung (Art. 1a Abs. 4 ZStV) bewilligten ausserordentlichen Traulokalen statt. \*
 
-Geschäftszeiten
+<sup>2</sup> In den Gemeinden Bettingen und Riehen finden Trauungen und zeremonielle Umwandlungen der eingetragenen Partnerschaft in eine Ehe in den von der jeweiligen Gemeinde zur Verfügung gestellten und von der Aufsichtsbehörde bewilligten Räumlichkeiten statt. \*
 
-Das Zivilstandsamt legt die Geschäftszeiten fest und macht sie bekannt.
-Die Geschäftszeiten für die Durchführung von Trauungen und Eintragungen von Partnerschaften in
-Riehen und Bettingen werden im Einvernehmen mit der jeweiligen Gemeinde festgelegt.
-1
-2
+# II. Teil: Behördliche Informations- und Mitwirkungspflicht
 
-§ 7
+###### § 8 Entscheide
 
-Trauungen
+<sup>1</sup> Die Gerichte und Verwaltungsbehörden stellen inländische Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen in Anwendung von Art. 43 Abs. 3 ZStV direkt dem Zivilstandsamt zu.
 
-In Basel finden Trauungen und Begründungen der eingetragenen Partnerschaften am Sitz des Zivil standsamtes statt.
-2
-In den Gemeinden Riehen und Bettingen finden Trauungen und Begründungen der eingetragenen
-Partnerschaften in den von der jeweiligen Gemeinde zur Verfügung gestellten und von der Aufsichtsbehörde bewilligten Räumlichkeiten statt.
-1
+###### § 9 Mitteilungen
 
-1)
-2)
+<sup>1</sup> Das Zivilstandsamt gibt Todesfälle, die Kantonseinwohnerinnen und Kantonseinwohner betreffen und dem Zivilstandsamt gemeldet werden unter Beifügung der bei der Anzeige des Todes von den Angehörigen gemachten Angaben über die gesetzlichen Erbinnen und Erben, dem Erbschaftsamt bekannt.
 
-SR 211.112.2.
-SG 211.100.
+<sup>2</sup> Auf Verlangen übermittelt das Zivilstandsamt den Bürgergemeinden Listen ihrer Bürgerinnen und Bürger.
 
-1
+###### § 10 Findelkind
 
-Zivilstandsverordnung
+<sup>1</sup> Wer im Kantonsgebiet ein Kind unbekannter Abstammung findet, hat umgehend die Kantonspolizei oder die Kindes- und Erwachsenenschutzbehörde (KESB) zu benachrichtigen. Wird die Kantonspolizei über den Fund benachrichtigt, so verständigt sie unverzüglich die KESB.
 
-212.100
+<sup>2</sup> Kann die Herkunft des Kindes nicht ermittelt werden, macht die KESB Meldung an das Justiz- und Sicherheitsdepartement.
 
-II. Teil: Behördliche Informations- und Mitwirkungspflicht
-§ 8
+<sup>3</sup> Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartementes erteilt dem Kind einen Namen. Diese Verfügung fällt dahin, sofern der angeborene Familienname oder der von der berechtigten Person erteilte Vorname ermittelt wird.
 
-Entscheide
+<sup>4</sup> Der Regierungsrat stellt auf Antrag des Justiz- und Sicherheitsdepartementes das Bürgerrecht der Fundgemeinde fest.
 
-Die Gerichte und Verwaltungsbehörden stellen inländische Gerichtsurteile, Verwaltungsverfügungen
-und Einbürgerungen in Anwendung von Art. 43 Abs. 3 ZStV direkt dem Zivilstandsamt zu.
-1
+# III. Teil: Rechtsweg
 
-§ 9
+###### § 11 Beschwerde
 
-Mitteilungen
+<sup>1</sup> Gegen Verfügungen des Zivilstandsamtes und des Bevölkerungsamtes kann beim Justiz- und Sicherheitsdepartement Beschwerde geführt werden. \*
 
-Das Zivilstandsamt gibt Todesfälle, die Kantonseinwohnerinnen und Kantonseinwohner betreffen
-und dem Zivilstandsamt gemeldet werden unter Beifügung der bei der Anzeige des Todes von den
-Angehörigen gemachten Angaben über die gesetzlichen Erbinnen und Erben, dem Erbschaftsamt bekannt.
-2
-Auf Verlangen übermittelt das Zivilstandsamt den Bürgergemeinden Listen ihrer Bürgerinnen und
-Bürger.
-1
+<sup>2</sup> Das Bevölkerungsamt lässt sich bei Beschwerden gegen Verfügungen des Zivilstandsamtes vernehmen.
 
-§ 10
+*Schlussbestimmung*
 
-Findelkind
+Diese Verordnung ist zu publizieren; sie tritt unter Vorbehalt der Genehmigung des Bundes am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt wird die Kantonale Zivilstandsverordnung vom 23. November 2004 aufgehoben.
 
-Wer im Kantonsgebiet ein Kind unbekannter Abstammung findet, hat umgehend die Kantonspolizei
-oder die Kindes- und Erwachsenenschutzbehörde (KESB) zu benachrichtigen. Wird die Kantonspolizei über den Fund benachrichtigt, so verständigt sie unverzüglich die KESB.
-2
-Kann die Herkunft des Kindes nicht ermittelt werden, macht die KESB Meldung an das Justiz- und
-Sicherheitsdepartement.
-3
-Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartementes erteilt dem Kind einen
-Namen. Diese Verfügung fällt dahin, sofern der angeborene Familienname oder der von der berechtig ten Person erteilte Vorname ermittelt wird.
-4
-Der Regierungsrat stellt auf Antrag des Justiz- und Sicherheitsdepartementes das Bürgerrecht der
-Fundgemeinde fest.
-1
+KB 09.12.2017
 
-III. Teil: Rechtsweg
-§ 11
+# Änderungstabelle - Nach Beschluss
 
-Beschwerde
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 09.12.2017 |
+| 28.06.2022 | 08.09.2022 | § 6 Abs. 2 | geändert | KB 03.09.2022 |
+| 28.06.2022 | 08.09.2022 | § 7 Abs. 1 | geändert | KB 03.09.2022 |
+| 28.06.2022 | 08.09.2022 | § 7 Abs. 2 | geändert | KB 03.09.2022 |
+| 28.06.2022 | 08.09.2022 | § 11 Abs. 1 | geändert | KB 03.09.2022 |
 
-Gegen Verfügungen des Zivilstandsamtes und Bevölkerungsamtes kann beim Justiz- und Sicherheitsdepartement Beschwerde geführt werden.
-2
-Das Bevölkerungsamt lässt sich bei Beschwerden gegen Verfügungen des Zivilstandsamtes verneh men.
-1
+# Änderungstabelle - Nach Artikel
 
-Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie tritt unter Vorbehalt der Genehmigung des Bundes am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt wird die Kantonale Zivilstandsverordnung vom 23.
-November 2004 aufgehoben.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.12.2017 | 01.01.2018 | Erstfassung | KB 09.12.2017 |
+| § 6 Abs. 2 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
+| § 7 Abs. 1 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
+| § 7 Abs. 2 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
+| § 11 Abs. 1 | 28.06.2022 | 08.09.2022 | geändert | KB 03.09.2022 |
 
-2
+[^1]: SR 211.112.2.
+[^2]: SG 211.100.
