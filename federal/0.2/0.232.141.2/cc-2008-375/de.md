@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Patentrechtsvertrag vom 1. Juni 2000"
 lang: "de"
-version: "2019-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20190405/de/xml/fedlex-data-admin-ch-eli-cc-2008-375-20190405-de-xml-1.xml"
+version: "2022-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20220914/de/xml/fedlex-data-admin-ch-eli-cc-2008-375-20220914-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 5. April 2019)
+(Stand am 14. September 2022)
 
 ###### Art. 1 Abkürzungen
 
@@ -314,7 +314,7 @@ Wird ein nach Artikel 6 Absatz 5 erforderliches Exemplar einer früheren Anmeldu
 - 2. a) Keine Bestimmung dieses Vertrags darf von den gegenseitigen Verpflichtungen der Vertragsparteien nach der Pariser Verbandsübereinkunft abweichen.
 - b) Keine Verpflichtung dieses Vertrags darf die Rechte der Anmelder und Patentinhaber nach der Pariser Verbandsübereinkunft beeinträchtigen.
 
-###### Art. 16 Wirkung von Revisionen und Änderungen des Vertrags über<br>die internationale Zusammenarbeit auf dem Gebiet des Patentwesens
+###### Art. 16 Wirkung von Revisionen und Änderungen des Vertrags über <br>die internationale Zusammenarbeit auf dem Gebiet des Patentwesens
 
 <sup>1.</sup> Vorbehaltlich des Absatzes 2 gilt jede Revision oder Änderung des Vertrags über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens nach dem 2. Juni 2000, die mit den Bestimmungen dieses Vertrags vereinbar ist, für die Zwecke dieses Vertrags und der Ausführungsordnung, wenn die Versammlung dies im Einzelfall mit drei Vierteln der abgegebenen Stimmen beschliesst.
 
@@ -451,12 +451,13 @@ Dieser Vertrag liegt nach seiner Annahme ein Jahr lang am Sitz der Organisation 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. April 2019
+Geltungsbereich am 14. September 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 17. Februar | 2010 | 17. Mai | 2010 |
-| Armenien | 17. Juni | 2013 | 17. September | 2013 |
+| Antigua und Barbuda | 25. März | 2019 B | 25. Juni | 2019 |
+| Armenien | 17. Juni | 2013 B | 17. September | 2013 |
 | Australien | 16. Dezember | 2008 B | 16. März | 2009 |
 | Bahrain | 15. September | 2005 B | 15. Dezember | 2005 |
 | Belarus | 21. Juli | 2016 B | 21. Oktober | 2016 |
@@ -467,7 +468,8 @@ Geltungsbereich am 5. April 2019
 | Frankreich | 5. Oktober | 2009 | 5. Januar | 2010 |
 | Irland | 27. Februar | 2012 | 27. Mai | 2012 |
 | Japan | 11. März | 2016 B | 11. Juni | 2016 |
-| Kasachstan | 19. Juli | 2011 B | 19. Oktober | 2011 |
+| Kanada | 30. Juli | 2019 | 30. Oktober | 2019 |
+| Kasachstan* | 19. Juli | 2011 B | 19. Oktober | 2011 |
 | Kirgisistan | 24. April | 2002 | 28. April | 2005 |
 | Korea (Nord-) | 22. Mai | 2018 | 22. August | 2018 |
 | Kroatien | 20. Dezember | 2004 | 28. April | 2005 |
@@ -489,16 +491,18 @@ Geltungsbereich am 5. April 2019
 | Saudi-Arabien | 3. Mai | 2013 B | 3. August | 2013 |
 | Schweden | 27. September | 2007 | 27. Dezember | 2007 |
 | Schweiz | 31. März | 2008 | 1. Juli | 2008 |
-| Serbien | 20. Mai | 2010 | 20. August | 2010 |
+| Serbien | 20. Mai | 2010 B | 20. August | 2010 |
 | Slowakei | 16. Juli | 2002 B | 28. April | 2005 |
 | Slowenien | 8. Mai | 2002 | 28. April | 2005 |
-| Spanien | 6. August | 2014 | 6. November | 2013 |
+| Spanien | 6. August | 2013 | 6. November | 2013 |
+| Turkmenistan | 19. April | 2021 B | 19. Juli | 2021 |
 | Ukraine | 31. März | 2003 B | 28. April | 2005 |
 | Ungarn | 12. Dezember | 2007 | 12. März | 2008 |
 | Usbekistan | 19. April | 2006 B | 19. Juli | 2006 |
 | Vereinigtes Königreich | 22. Dezember | 2005 | 22. März | 2006 |
 | Insel Man | 22. Dezember | 2005 | 22. März | 2006 |
 | Vereinigte Staaten | 18. September | 2013 | 18. Dezember | 2013 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden[tab] |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 22. Juni 2007 (AS 2008 2677)
 [^2]: SR 0.232.04
