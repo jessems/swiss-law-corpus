@@ -4,8 +4,8 @@ sr: "0.451.431.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/122"
 title: "Zusatzprotokoll von Nagoya/Kuala Lumpur vom 15. Oktober 2010 über Haftung und Wiedergutmachung zum Protokoll von Cartagena über die biologische Sicherheit"
 lang: "de"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20200129/de/xml/fedlex-data-admin-ch-eli-cc-2018-122-20200129-de-xml-1.xml"
+version: "2022-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20220914/de/xml/fedlex-data-admin-ch-eli-cc-2018-122-20220914-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ AS **2018** 883; BBl **2013** 6685
 
 Zusatzprotokoll von Nagoya/Kuala Lumpur<br>über Haftung und Wiedergutmachung zum Protokoll <br>von Cartagena über die biologische Sicherheit
 
-Abgeschlossen in Nagoya am 15. Oktober 2010
+Abgeschlossen in Nagoya am 15. Oktober 2010<br>Von der Bundesversammlung genehmigt am 20. Juni 2014[^1]<br>Ratifikationsurkunde von der Schweiz hinterlegt am 27. Oktober 2014<br>In Kraft getreten für die Schweiz am 5. März 2018
 
-Von der Bundesversammlung genehmigt am 20. Juni 2014[^1]
-
-Ratifikationsurkunde von der Schweiz hinterlegt am 27. Oktober 2014
-
-In Kraft getreten für die Schweiz am 5. März 2018
-
-(Stand am 29. Januar 2020)
+(Stand am 14. September 2022)
 
 Die Vertragsparteien dieses Zusatzprotokolls,
 
@@ -261,11 +255,12 @@ Geschehen zu Nagoya am 15. Oktober 2010.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. Januar 2020
+Geltungsbereich am 14. September 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 29. Januar | 2013 B | 5. März | 2018 |
+| Belgien | 15. Juli | 2022 | 13. Oktober | 2022 |
 | Bulgarien | 6. Dezember | 2012 | 5. März | 2018 |
 | Burkina Faso | 4. Oktober | 2013 B | 5. März | 2018 |
 | Deutschland | 27. August | 2013 | 5. März | 2018 |
@@ -281,6 +276,7 @@ Geltungsbereich am 29. Januar 2020
 | Italien | 9. April | 2019 | 8. Juli | 2019 |
 | Japan | 5. Dezember | 2017 | 5. März | 2018 |
 | Kambodscha | 30. August | 2013 B | 5. März | 2018 |
+| Kolumbien | 14. April | 2020 | 13. Juli | 2020 |
 | Kongo (Brazzaville) | 16. Mai | 2016 B | 5. März | 2018 |
 | Kongo (Kinshasa) | 4. Oktober | 2017 B | 5. März | 2018 |
 | Korea (Nord-) | 1. Oktober | 2019 B | 30. Dezember | 2019 |
@@ -294,8 +290,11 @@ Geltungsbereich am 29. Januar 2020
 | Mexiko | 26. September | 2012 | 5. März | 2018 |
 | Moldau | 30. Juli | 2018 | 28. Oktober | 2018 |
 | Mongolei | 21. Mai | 2013 | 5. März | 2018 |
+| Nigeria | 29. Juni | 2022 | 27. September | 2022 |
 | Niederlande <sup>b</sup> | 30. Dezember | 2013 | 5. März | 2018 |
 | Norwegen | 1. November | 2012 B | 5. März | 2018 |
+| Österreich | 20. Mai | 2021 | 18. August | 2021 |
+| Peru | 9. September | 2022 | 8. Dezember | 2022 |
 | Rumänien | 4. Oktober | 2013 | 5. März | 2018 |
 | Schweden | 12. Oktober | 2012 | 5. März | 2018 |
 | Schweiz | 27. Oktober | 2014 | 5. März | 2018 |
@@ -312,7 +311,7 @@ Geltungsbereich am 29. Januar 2020
 | Vereinigtes Königreich | 17. März | 2015 | 5. März | 2018 |
 | Vietnam | 23. April | 2014 B | 5. März | 2018 |
 | Zentralafrikanische Republik | 15. Juni | 2017 | 5. März | 2018 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Das Protokoll gilt für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br> http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Das Protokoll gilt für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2018 881
 [^2]: SR 0.451.431
