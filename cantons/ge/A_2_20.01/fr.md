@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2022-08-24"
-source: "https://www.lexfind.ch/tolv/220655/fr"
+version: "2022-09-14"
+source: "https://www.lexfind.ch/tolv/221350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 août 2022
+Dernières modifications au 14 septembre 2022
 
 Règlement sur les commissions
 officielles
@@ -143,8 +143,8 @@ t) la commission des ports;
 u) la commission de la pêche;
 v) la commission foncière agricole;
 w) la commission d'affermage agricole;
-x) la commission d'attribution du fonds de promotion agricole;
-y) la commission d'attribution du fonds de compensation agricole;
+x) la commission consultative pour l'agriculture;(64)
+y) la commission des améliorations structurelles;(64)
 z) la commission consultative d'experts du cadastre viticole;
 aa) la commission de dégustation des AOC;
 bb) la commission de dégustation chargée de procéder à la contre-expertise;
@@ -156,7 +156,7 @@ Dépendent du département des infrastructures :
 a) le conseil des déplacements;
 b) le conseil du transport privé professionnel de marchandises;
 c) la commission consultative instituée par le règlement sur la passation des marchés publics;
-d) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (63)
+d) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire.(63)
 Art. 7(49) Département de l’économie et de l’emploi(58)
 Dépendent du département de l’économie et de l’emploi :(58)
 a) le conseil stratégique de la promotion économique;
@@ -676,13 +676,16 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 61. n.t. : 5/q
 62. n.t. : 3/b
 63. n. : 6/d
+64. n.t. : 5/x, 5/y
 
 15.12.2021
 29.06.2022
 17.08.2022
+07.09.2022
 
 22.12.2021
 06.07.2022
 24.08.2022
+14.09.2022
 
 Source SILGENEVE PUBLIC, 9
