@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.451.431.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/122"
-title: "Protocole additionnel de Nagoya  Kuala Lumpur du 15 octobre 2010 sur la responsabilité et la réparation relatif au Protocole de Cartagena sur la prévention des risques biotechnologiques"
+title: "Protocole additionnel de Nagoya - Kuala Lumpur du 15 octobre 2010 sur la responsabilité et la réparation relatif au Protocole de Cartagena sur la prévention des risques biotechnologiques"
 lang: "fr"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20200129/fr/xml/fedlex-data-admin-ch-eli-cc-2018-122-20200129-fr-xml-1.xml"
+version: "2022-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20220914/fr/xml/fedlex-data-admin-ch-eli-cc-2018-122-20220914-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Protocole additionnel de Nagoya – Kuala Lumpur<br>sur la responsabilité et la réparation relatif<br>au Protocole de Cartagena sur la prévention<br>des risques biotechnologiques
 
-Conclu à Nagoya le 15 octobre 2010
+Conclu à Nagoya le 15 octobre 2010<br>Approuvé par l’Assemblée fédérale le 20 juillet 2014[^1]<br>Instrument de ratification déposé par la Suisse le 27 octobre 2014<br>Entré en vigueur pour la Suisse le 5 mars 2018
 
-Approuvé par l’Assemblée fédérale le 20 juillet 2014[^1]
-
-Instrument de ratification déposé par la Suisse le 27 octobre 2014
-
-Entré en vigueur pour la Suisse le 5 mars 2018
-
-(Etat le 29 janvier 2020)
+(État le 14 septembre 2022)
 
 Les Parties au présent Protocole additionnel,
 
@@ -261,15 +255,18 @@ Fait à Nagoya le quinzième jour du mois d’octobre de l’an deux mil dix.
 
 (Suivent les signatures)
 
-Champ d’application le 29 janvier 2020
+Champ d’application le 14 septembre 2022
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 29 janvier | 2013 A | 5 mars | 2018 |
 | Allemagne | 27 août | 2013 | 5 mars | 2018 |
+| Autriche | 20 mai | 2021 | 18 août | 2021 |
+| Belgique | 15 juillet | 2022 | 13 octobre | 2022 |
 | Bulgarie | 6 décembre | 2012 | 5 mars | 2018 |
 | Burkina Faso | 4 octobre | 2013 A | 5 mars | 2018 |
 | Cambodge | 30 août | 2013 A | 5 mars | 2018 |
+| Colombie | 14 avril | 2020 | 13 juillet | 2020 |
 | Congo (Brazzaville) | 16 mai | 2016 A | 5 mars | 2018 |
 | Congo (Kinshasa) | 4 octobre | 2017 A | 5 mars | 2018 |
 | Corée (Nord) | 1<sup>er</sup> octobre | 2019 A | 30 décembre | 2019 |
@@ -296,9 +293,11 @@ Champ d’application le 29 janvier 2020
 | Mexique | 26 septembre | 2012 | 5 mars | 2018 |
 | Moldova | 30 juillet | 2018 | 28 octobre | 2018 |
 | Mongolie | 21 mai | 2013 | 5 mars | 2018 |
+| Nigéria | 29 juin | 2022 | 27 septembre | 2022 |
 | Norvège | 1<sup>er</sup> novembre | 2012 A | 5 mars | 2018 |
 | Ouganda | 25 juin | 2014 A | 5 mars | 2018 |
 | Pays-Bas <sup>b</sup> | 30 décembre | 2013 | 5 mars | 2018 |
+| Pérou | 9 septembre | 2022 | 8 décembre | 2022 |
 | Roumanie | 4 octobre | 2013 | 5 mars | 2018 |
 | Royaume-Uni | 17 mars | 2015 | 5 mars | 2018 |
 | République centrafricaine | 15 juin | 2017 | 5 mars | 2018 |
@@ -312,7 +311,7 @@ Champ d’application le 29 janvier 2020
 | Union européenne* | 21 mars | 2013 | 5 mars | 2018 |
 | Venezuela | 10 octobre | 2018 A | 8 janvier | 2019 |
 | Vietnam | 23 avril | 2014 A | 5 mars | 2018 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique ni au Groënland ni aux îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique ni au Groënland ni aux îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2018 881
 [^2]: RS 0.451.431

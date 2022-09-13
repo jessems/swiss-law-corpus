@@ -4,8 +4,8 @@ sr: "0.451.431.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/122"
 title: "Protocollo addizionale di Nagoya-Kuala Lumpur del 15 ottobre 2010 in materia di responsabilità e risarcimenti al Protocollo di Cartagena sulla biosicurezza"
 lang: "it"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20200129/it/xml/fedlex-data-admin-ch-eli-cc-2018-122-20200129-it-xml-1.xml"
+version: "2022-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20220914/it/xml/fedlex-data-admin-ch-eli-cc-2018-122-20220914-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ RU **2018**883; FF **2013** 5743
 
 Protocollo addizionale di Nagoya-Kuala Lumpur<br>in materia di responsabilità e risarcimenti al Protocollo<br>di Cartagena sulla biosicurezza
 
-Concluso a Nagoya il 15 ottobre 2010
+Concluso a Nagoya il 15 ottobre 2010<br>Approvato dall’Assemblea federale il 20 giugno 2014[^1]<br>Ratificato tramite strumento depositato dalla Svizzera il 27 ottobre 2014<br>Entrato in vigore per la Svizzera il 5 marzo 2018
 
-Approvato dall’Assemblea federale il 20 giugno 2014[^1]
-
-Ratificato tramite strumento depositato dalla Svizzera il 27 ottobre 2014
-
-Entrato in vigore per la Svizzera il 5 marzo 2018
-
-(Stato 29 gennaio 2020)
+(Stato 14 settembre 2022)
 
 Le Parti contraenti del presente Protocollo addizionale,
 
@@ -261,14 +255,17 @@ Fatto a Nagoya addì 15 ottobre 2010.
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 gennaio 2020
+Campo d’applicazione il 14 settembre 2022
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 29 gennaio | 2013 A | 5 marzo | 2018 |
+| Austria | 20 maggio | 2021 | 18 agosto | 2021 |
+| Belgio | 15 luglio | 2022 | 13 ottobre | 2022 |
 | Bulgaria | 6 dicembre | 2012 | 5 marzo | 2018 |
 | Burkina Faso | 4 ottobre | 2013 A | 5 marzo | 2018 |
 | Cambogia | 30 agosto | 2013 A | 5 marzo | 2018 |
+| Colombia | 14 aprile | 2020 | 13 luglio | 2020 |
 | Congo (Brazzaville) | 16 maggio | 2016 A | 5 marzo | 2018 |
 | Congo (Kinshasa) | 4 ottobre | 2017 A | 5 marzo | 2018 |
 | Corea del Nord | 1° ottobre | 2019 A | 30 dicembre | 2019 |
@@ -294,8 +291,10 @@ Campo d’applicazione il 29 gennaio 2020
 | Messico | 26 settembre | 2012 | 5 marzo | 2018 |
 | Moldova | 30 luglio | 2018 | 28 ottobre | 2018 |
 | Mongolia | 21 maggio | 2013 | 5 marzo | 2018 |
+| Nigeria | 29 giugno | 2022 | 27 settembre | 2022 |
 | Norvegia | 1o novembre | 2012 A | 5 marzo | 2018 |
 | Paesi Bassi <sup>b</sup> | 30 dicembre | 2013 | 5 marzo | 2018 |
+| Perù | 9 settembre | 2022 | 8 dicembre | 2022 |
 | Regno Unito | 17 marzo | 2015 | 5 marzo | 2018 |
 | Repubblica Ceca | 13 febbraio | 2012 | 5 marzo | 2018 |
 | Repubblica Centrafricana | 15 giugno | 2017 | 5 marzo | 2018 |
@@ -312,7 +311,7 @@ Campo d’applicazione il 29 gennaio 2020
 | Unione europea* | 21 marzo | 2013 | 5 marzo | 2018 |
 | Venezuela | 10 ottobre | 2018 A | 8 gennaio | 2019 |
 | Vietnam | 23 aprile | 2014 A | 5 marzo | 2018 |
-| * Riserve e dichiarazioniLe riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non vale né per la Groenlandia né per le Isole Faroe.<sup>b</sup> Il Prot. vale per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org , oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non vale né per la Groenlandia né per le Isole Faroe.<sup>b</sup> Il Prot. vale per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2018 881
 [^2]: RS 0.451.431
