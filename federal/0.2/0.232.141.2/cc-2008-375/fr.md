@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets"
 lang: "fr"
-version: "2019-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20190405/fr/xml/fedlex-data-admin-ch-eli-cc-2008-375-20190405-fr-xml-1.xml"
+version: "2022-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20220914/fr/xml/fedlex-data-admin-ch-eli-cc-2008-375-20220914-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 31 mars 2008
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2008
 
-(Etat le 5 avril 2019)
+(État le 14 septembre 2022)
 
 ###### Art. 1 Expressions abrégées
 
@@ -448,21 +448,23 @@ Le présent traité reste ouvert à la signature au siège de l’Organisation p
 
 (Suivent les signatures)
 
-Champ d’application le 5 avril 2019
+Champ d’application le 14 septembre 2022
 
 | Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 17 février | 2010 | 17 mai | 2010 |
+| Antigua-et-Barbuda | 25 mars | 2019 A | 25 juin | 2019 |
 | Arabie Saoudite | 3 mai | 2013 A | 3 août | 2013 |
-| Arménie | 17 juin | 2013 | 17 septembre | 2013 |
+| Arménie | 17 juin | 2013 A | 17 septembre | 2013 |
 | Australie | 16 décembre | 2008 A | 16 mars | 2009 |
 | Bahreïn | 15 septembre | 2005 A | 15 décembre | 2005 |
 | Bélarus | 21 juillet | 2016 A | 21 octobre | 2016 |
 | Bosnie et Herzégovine | 9 février | 2012 A | 9 mai | 2012 |
+| Canada | 30 juillet | 2019 | 30 octobre | 2019 |
 | Corée (Nord) | 22 mai | 2018 | 22 août | 2018 |
 | Croatie | 20 décembre | 2004 | 28 avril | 2005 |
 | Danemark | 16 mars | 2004 | 28 avril | 2005 |
-| Espagne | 6 août | 2014 | 6 novembre | 2013 |
+| Espagne | 6 août | 2013 | 6 novembre | 2013 |
 | Estonie | 14 avril | 2003 | 28 avril | 2005 |
 | Etats-Unis | 18 septembre | 2013 | 18 décembre | 2013 |
 | Finlande | 6 décembre | 2005 A | 6 mars | 2006 |
@@ -470,7 +472,7 @@ Champ d’application le 5 avril 2019
 | Hongrie | 12 décembre | 2007 | 12 mars | 2008 |
 | Irlande | 27 février | 2012 | 27 mai | 2012 |
 | Japon | 11 mars | 2016 A | 11 juin | 2016 |
-| Kazakhstan | 19 juillet | 2011 A | 19 octobre | 2011 |
+| Kazakhstan* | 19 juillet | 2011 A | 19 octobre | 2011 |
 | Kirghizistan | 24 avril | 2002 | 28 avril | 2005 |
 | Lettonie | 12 mars | 2010 | 12 juin | 2010 |
 | Libéria | 4 octobre | 2016 | 4 janvier | 2017 |
@@ -488,14 +490,16 @@ Champ d’application le 5 avril 2019
 | Sint Maarten | 27 septembre | 2010 | 27 décembre | 2010 |
 | Roumanie | 28 janvier | 2005 | 28 avril | 2005 |
 | Royaume-Uni | 22 décembre | 2005 | 22 mars | 2006 |
-| Ile de Man | 22 décembre | 2005 | 22 mars | 2006 |
+| Île de Man | 22 décembre | 2005 | 22 mars | 2006 |
 | Russie | 12 mai | 2009 A | 12 août | 2009 |
-| Serbie | 20 mai | 2010 | 20 août | 2010 |
+| Serbie | 20 mai | 2010 A | 20 août | 2010 |
 | Slovaquie | 16 juillet | 2002 A | 28 avril | 2005 |
 | Slovénie | 8 mai | 2002 | 28 avril | 2005 |
 | Suède | 27 septembre | 2007 | 27 décembre | 2007 |
-| Suisse | 31 mars | 2008 | 1<sup>er</sup> juillet | 2008 |
+| Suisse | 31 mars | 2008 | 1<sup>e</sup><sup>r</sup> juillet | 2008 |
+| Turkménistan | 19 avril | 2021 A | 19 juillet | 2021 |
 | Ukraine | 31 mars | 2003 A | 28 avril | 2005 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 22 juin 2007 (RO 2008 2677).
 [^2]: RS 0.232.04

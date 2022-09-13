@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Trattato del 1° giugno 2000 sul diritto dei brevetti"
 lang: "it"
-version: "2019-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20190405/it/xml/fedlex-data-admin-ch-eli-cc-2008-375-20190405-it-xml-1.xml"
+version: "2022-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20220914/it/xml/fedlex-data-admin-ch-eli-cc-2008-375-20220914-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,13 +19,9 @@ Trattato sul diritto dei brevetti
 
 Concluso a Ginevra 1° giugno 2000
 
-Approvato dall’Assemblea federale il 22 giugno 2007[^1]
+Approvato dall’Assemblea federale il 22 giugno 2007[^1]<br>Strumento di ratificazione depositato dalla Svizzera il 31 marzo 2008<br>Entrato in vigore per la Svizzera il 1° luglio 2008
 
-Strumento di ratificazione depositato dalla Svizzera il 31 marzo 2008
-
-Entrato in vigore per la Svizzera il 1° luglio 2008
-
-(Stato 5 aprile 2019)
+(Stato 14 settembre 2022)
 
 ###### Art. 1 Espressioni abbreviate
 
@@ -448,17 +444,19 @@ Il presente trattato rimane aperto alla firma presso la sede dell’Organizzazio
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 aprile 2019
+Campo d’applicazione il 14 settembre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 17 febbraio | 2010 | 17 maggio | 2010 |
+| Antigua e Barbuda | 25 marzo | 2019 A | 25 giugno | 2019 |
 | Arabia Saudita | 3 maggio | 2013 A | 3 agosto | 2013 |
-| Armenia | 17 giugno | 2013 | 17 settembre | 2013 |
+| Armenia | 17 giugno | 2013 A | 17 settembre | 2013 |
 | Australia | 16 dicembre | 2008 A | 16 marzo | 2009 |
 | Bahrein | 15 settembre | 2005 A | 15 dicembre | 2005 |
 | Belarus | 21 luglio | 2016 A | 21 ottobre | 2016 |
 | Bosnia ed Erzegovina | 9 febbraio | 2012 A | 9 maggio | 2012 |
+| Canada | 30 luglio | 2019 | 30 ottobre | 2019 |
 | Corea del Nord | 22 maggio | 2018 | 22 agosto | 2018 |
 | Croazia | 20 dicembre | 2004 | 28 aprile | 2005 |
 | Danimarca | 16 marzo | 2004 | 28 aprile | 2005 |
@@ -467,7 +465,7 @@ Campo d’applicazione il 5 aprile 2019
 | Francia | 5 ottobre | 2009 | 5 gennaio | 2010 |
 | Giappone | 11 marzo | 2016 A | 11 giugno | 2016 |
 | Irlanda | 27 febbraio | 2012 | 27 maggio | 2012 |
-| Kazakistan | 19 luglio | 2011 A | 19 ottobre | 2011 |
+| Kazakstan* | 19 luglio | 2011 A | 19 ottobre | 2011 |
 | Kirghizistan | 24 aprile | 2002 | 28 aprile | 2005 |
 | Lettonia | 12 marzo | 2010 | 12 giugno | 2010 |
 | Liberia | 4 ottobre | 2016 | 4 gennaio | 2017 |
@@ -480,22 +478,24 @@ Campo d’applicazione il 5 aprile 2019
 | Oman | 16 luglio | 2007 A | 16 ottobre | 2007 |
 | Paesi Bassi | 27 settembre | 2010 | 27 dicembre | 2010 |
 | Curaçao | 27 settembre | 2010 | 27 dicembre | 2010 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 27 settembre | 2010 | 27 dicembre | 2010 |
+| Parte caraibica<br> (Bonaire, Sant’Eustachio e Saba) | 27 settembre | 2010 | 27 dicembre | 2010 |
 | Sint Maarten | 27 settembre | 2010 | 27 dicembre | 2010 |
 | Regno Unito | 22 dicembre | 2005 | 22 marzo | 2006 |
 | Isola di Man | 22 dicembre | 2005 | 22 marzo | 2006 |
 | Romania | 28 gennaio | 2005 | 28 aprile | 2005 |
 | Russia | 12 maggio | 2009 A | 12 agosto | 2009 |
-| Serbia | 20 maggio | 2010 | 20 agosto | 2010 |
+| Serbia | 20 maggio | 2010 A | 20 agosto | 2010 |
 | Slovacchia | 16 luglio | 2002 A | 28 aprile | 2005 |
 | Slovenia | 8 maggio | 2002 | 28 aprile | 2005 |
-| Spagna | 6 agosto | 2014 | 6 novembre | 2013 |
+| Spagna | 6 agosto | 2013 | 6 novembre | 2013 |
 | Stati Uniti | 18 settembre | 2013 | 18 dicembre | 2013 |
 | Svezia | 27 settembre | 2007 | 27 dicembre | 2007 |
 | Svizzera | 31 marzo | 2008 | 1° luglio | 2008 |
+| Turkmenistan | 19 aprile | 2021 A | 19 luglio | 2021 |
 | Ucraina | 31 marzo | 2003 A | 28 aprile | 2005 |
 | Ungheria | 12 dicembre | 2007 | 12 marzo | 2008 |
 | Uzbekistan | 19 aprile | 2006 A | 19 luglio | 2006 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): https://www.wipo.int/treaties/fr/ip/plt/# > Français > Savoirs > Traités administrés par l’OMPI o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 22 giu. 2008 (RU 2008 2677).
 [^2]: RS 0.232.04
