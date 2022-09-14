@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2022-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220228/de/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220228-de-xml-1.xml"
+version: "2022-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220915/de/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220915-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Sperrung von Vermögenswerten<br>im Zusammenhang mit der
 
 (Ukraine-Verordnung)
 
-vom 25. Mai 2016 (Stand am 28. Februar 2022)
+vom 25. Mai 2016 (Stand am 15. September 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -64,8 +64,6 @@ Anhang
 *Mykola (Nikolai) Yanovych AZAROV (geboren als Nikolai Yanovich Pakhlo),* geboren am 17. Dezember 1947, Premierminister bis Januar 2014
 
 *Yuriy IVANYUSHCHENKO,* geboren am 21. Februar 1959, Mitglied des Parlaments, enger Vertrauter von Viktor Yanukovych
-
-*Oleksander Viktorovych KLYMENKO,* geboren am 16. November 1980, ehemaliger Minister für Einnahmen und Steuern
 
 *Oleksandr (Aleksandr) Viktorovych YANUKOVYCH,* geboren am 10. Juli 1973, Sohn des ehemaligen Präsidenten, Geschäftsmann
 
