@@ -4,46 +4,52 @@ sr: "0.631.242.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/301_301_301"
 title: "Convention du 20 mai 1987 relative à la simplification des formalités dans les échanges de marchandises (avec annexes)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/301_301_301/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-301_301_301-20070101-fr-xml-1.xml"
+version: "2022-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/301_301_301/20220915/fr/xml/fedlex-data-admin-ch-eli-cc-1988-301_301_301-20220915-fr-xml-4.xml"
 format: "akn"
 ---
 
-(Etat le 1<sup>er</sup> janvier 2007)0.631.242.03Nicht löschen bitte "[^1] " !!
-
 0.631.242.03
+
+RO **2016** 4693; FF **2014** 437
 
 Texte original
 
 Convention<br>relative à la simplification des formalités<br>dans les échanges de marchandises
 
-Conclue le 20 mai 1987<br>Approuvée par l’Assemblée fédérale le 8 octobre 1987[^2]<br>Instrument de ratification déposé par la Suisse le 28 octobre 1987<br>Entrée en vigueur le 1<sup>er</sup> janvier 1988
+Conclue le 20 mai 1987
 
-(Etat le 1<sup>er</sup> janvier 2007)
+Approuvée par l’Assemblée fédérale le 8 octobre 1987[^1]
 
-La République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède et la Confédération suisse, ci‑après dénommés «pays de l’AELE», et la Communauté Economique Européenne, ci‑après dénommée «Communauté»,
+Instrument de ratification déposé par la Suisse le 28 octobre 1987
 
-Considérant les accords de libre échange conclus entre la Communauté et chacun des pays de l’AELE,
+Entrée en vigueur le 1<sup>er</sup> janvier 1988
 
-Considérant la déclaration commune visant la création d’un espace économique europeen adoptée par les ministres des pays de l’AELE et des Etats membres de la Communauté et par la Commission des Communautés Européennes, à Luxembourg, le 9 avril 1984, et tenant notamment compte de la simplification des formalités aux frontières et des règles d’origine,
+(État le 15 septembre 2022)
 
-Considérant que, dans le cadre des mesures visant à renforcer le marché intérieur, la Communauté a décidé d’instaurer un document administratif unique pour les échanges intracommunautaires à partir du 1<sup>er</sup> janvier 1988,
+La République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède et la Confédération suisse, ci‑après dénommés «pays de l’AELE», et la Communauté Économique Européenne, ci‑après dénommée «Communauté»,
 
-Considérant qu’il y a lieu de simplifier aussi les formalités dans les échanges de marchandises entre la Communauté et les pays de l’AELE eux-mêmes, notamment par la mise en place d’un document administratif unique,
+considérant les accords de libre échange conclus entre la Communauté et chacun des pays de l’AELE,
 
-Considérant qu’aucune disposition de la présente convention ne peut être interprétée comme exonérant les parties contractantes des obligations contractées dans le cadre d’autres accords internationaux,
+considérant la déclaration commune visant la création d’un espace économique europeen adoptée par les ministres des pays de l’AELE et des États membres de la Communauté et par la Commission des Communautés Européennes, à Luxembourg, le 9 avril 1984, et tenant notamment compte de la simplification des formalités aux frontières et des règles d’origine,
 
-Ont décidé de conclure la présente convention:
+considérant que, dans le cadre des mesures visant à renforcer le marché intérieur, la Communauté a décidé d’instaurer un document administratif unique pour les échanges intracommunautaires à partir du 1<sup>er</sup> janvier 1988,
+
+considérant qu’il y a lieu de simplifier aussi les formalités dans les échanges de marchandises entre la Communauté et les pays de l’AELE eux-mêmes, notamment par la mise en place d’un document administratif unique,
+
+considérant qu’aucune disposition de la présente convention ne peut être interprétée comme exonérant les parties contractantes des obligations contractées dans le cadre d’autres accords internationaux,
+
+ont décidé de conclure la présente convention:<br>
 
 # Généralités
 
-###### Art. 1[^3]
+###### Art. 1[^2]
 
 <sup>1.</sup> La présente convention fixe les mesures visant à simplifier les formalités dans les échanges de marchandises entre les parties contractantes, en particulier par l’introduction d’un document administratif unique, ci‑après dénommé «document unique», à utiliser pour tout régime à l’exportation et à l’importation et pour un régime de transit commun, ci‑après dénommé «transit», applicable aux échanges entre les parties contractantes indépendamment de l’espèce et de l’origine des marchandises.
 
 <sup>2.</sup> Aux fins de la présente convention, on entend par «pays tiers» tout pays qui n’est pas partie contractante à la présente convention.
 
-<sup>3.</sup> A partir de la date à laquelle l’adhésion d’un pays en tant que nouvelle partie contractante prend effet conformément à l’art. 11<sup>bis</sup>, toute référence aux pays de l’AELE faite dans la convention s’applique mutatis mutandis à ce pays, et ce aux seules fins de la présente convention.
+<sup>3.</sup> À partir de la date à laquelle l’adhésion d’un pays en tant que nouvelle partie contractante prend effet conformément à l’art. 11<sup>bis</sup>, toute référence aux pays de l’AELE faite dans la convention s’applique mutatis mutandis à ce pays, et ce aux seules fins de la présente convention.
 
 ###### Art. 2
 
@@ -136,7 +142,7 @@ Dans les cas visés à l’art. 7, les autorités compétentes s’assurent auta
 
 ###### Art. 11
 
-<sup>1.</sup> La commission mixte est responsable de l’administration et de la bonne exécution de la présente convention. A cet effet, elle est informée régulièrement par les parties contractantes de l’expérience acquise dans l’application de la convention, formule des recommandations et, dans les cas prévus au par. 3, arrête des décisions.
+<sup>1.</sup> La commission mixte est responsable de l’administration et de la bonne exécution de la présente convention. À cet effet, elle est informée régulièrement par les parties contractantes de l’expérience acquise dans l’application de la convention, formule des recommandations et, dans les cas prévus au par. 3, arrête des décisions.
 
 <sup>2.</sup>
 
@@ -145,21 +151,21 @@ La commission mixte recommande notamment:
 - [tab] a) les amendements à apporter à la présente convention;
 - [tab] b) toute autre mesure en vue de son application.
 
-<sup>3.</sup> La commission mixte adopte, par voie de décision, les modifications à apporter aux annexes de la présente convention, les facilités visées à l’art. 4, par. 3, dernier tiret, et les invitations à adresser à des pays tiers, au sens de l’art. 1, par. 2, en vue de leur adhésion à la présente convention conformément à l’art. 11<sup>bis</sup>. Les parties contractantes donnent effet à ces décisions, à l’exception des invitations à adresser à des pays tiers, conformément à leur propre législation[^4].
+<sup>3.</sup> La commission mixte adopte, par voie de décision, les modifications à apporter aux annexes de la présente convention, les facilités visées à l’art. 4, par. 3, dernier tiret, et les invitations à adresser à des pays tiers, au sens de l’art. 1, par. 2, en vue de leur adhésion à la présente convention conformément à l’art. 11<sup>bis</sup>. Les parties contractantes donnent effet à ces décisions, à l’exception des invitations à adresser à des pays tiers, conformément à leur propre législation[^3].
 
 <sup>4.</sup> Si le représentant d’une partie contractante au sein de la commission mixte a accepté une décision sous réserve de l’accomplissement d’exigences constitutionnelles, cette décision entre en vigueur, si elle ne contient pas de date spécifique, le premier jour du deuxième mois suivant la notification de la levée de la réserve.
 
-<sup>5.</sup> Les décisions de la commission mixte visées au par. 3 invitant des pays tiers à adhérer à la présente convention sont transmises au Secrétariat général du Conseil des Communautés européennes, qui les communique aux pays tiers concernés avec un texte de la convention en vigueur à cette date[^5].
+<sup>5.</sup> Les décisions de la commission mixte visées au par. 3 invitant des pays tiers à adhérer à la présente convention sont transmises au Secrétariat général du Conseil des Communautés européennes, qui les communique aux pays tiers concernés avec un texte de la convention en vigueur à cette date[^4].
 
-<sup>6.</sup> A partir de la date visée au par. 5, les pays tiers concernés peuvent être représentés par des observateurs au sein de la commission mixte, des sous‑comités et des groupes de travail[^6].
+<sup>6.</sup> À partir de la date visée au par. 5, les pays tiers concernés peuvent être représentés par des observateurs au sein de la commission mixte, des sous‑comités et des groupes de travail[^5].
 
-# Adhésion des pays tiers<sup>[^7]</sup>
+# Adhésion des pays tiers<sup>[^6]</sup>
 
-###### Art. 11 <sup>bi</sup><sup>s</sup>[^8]
+###### Art. 11 <sup>bi</sup><sup>s</sup>[^7]
 
 <sup>1.</sup> Tout pays tiers auquel une invitation est adressée à cet effet par le dépositaire de la convention, sur décision de la commission mixte, peut devenir partie contractante à la présente convention.
 
-<sup>2.</sup> Le pays tiers invité devient partie contractante à la présente convention en déposant un instrument d’adhésion auprès du Secrétariat général du Conseil des Communautés européennes. A cet instrument est jointe une traduction de la convention dans la ou les langues officielles du pays tiers adhérent.
+<sup>2.</sup> Le pays tiers invité devient partie contractante à la présente convention en déposant un instrument d’adhésion auprès du Secrétariat général du Conseil des Communautés européennes. À cet instrument est jointe une traduction de la convention dans la ou les langues officielles du pays tiers adhérent.
 
 <sup>3.</sup> L’adhésion prend effet le premier jour du deuxième mois qui suit le dépôt de l’instrument d’adhésion.
 
@@ -187,7 +193,7 @@ Les annexes de la présente convention font partie intégrante de celle‑ci.
 
 1. La présente convention s’applique, d’une part, aux territoires où le traité instituant la Communauté économique européenne est d’application et dans les conditions prévues par ledit traité et, d’autre part, aux territoires des pays de l’AELE.
 
-2. La présente convention étend ses effets à la Principauté de Liechtenstein aussi longtemps que celle‑ci est liée à la Confédération suisse par un traité d’union douanière[^9].
+2. La présente convention étend ses effets à la Principauté de Liechtenstein aussi longtemps que celle‑ci est liée à la Confédération suisse par un traité d’union douanière[^8].
 
 ###### Art. 16
 
@@ -211,7 +217,7 @@ Fait à Interlaken, le vingt mai mil neuf cent quatre‑vingt sept.
 
 Annexe 1
 
-# [^10]+ Modèles[^11] de formulaires cités à l’art. 2 de la Convention
+# [^9]+ Modèles[^10] de formulaires cités à l’art. 2 de la Convention
 
 La présente annexe contient:
 
@@ -485,7 +491,7 @@ Il s’agit des cas où l’intéressé ne souhaite pas utiliser une liasse comp
 
 Diverses combinaisons sont donc possibles en cas d’utilisation fractionnée, les numéros des exemplaires à utiliser étant ceux déjà cités au point 1.
 
-A titre d’exemple, les combinaisons ci‑après sont possibles:
+À titre d’exemple, les combinaisons ci‑après sont possibles:
 
 - – exportation seule: exemplaires n<sup>os</sup> 1, 2 et 3,
 - – exportation + transit: exemplaires n<sup>os</sup> 1, 2, 3, 4, 5 et 7,
@@ -683,7 +689,7 @@ Case à usage facultatif pour les parties contractantes. Indiquer, le cas éché
 
 Case n<sup>o</sup> 28: Données financières et bancaires
 
-Case à usage facultatif pour les parties contractantes (transfert des devises relatif à l’opération considérée). Eléments concernant les formalités et les modalités financières ainsi que les références bancaires.
+Case à usage facultatif pour les parties contractantes (transfert des devises relatif à l’opération considérée). Éléments concernant les formalités et les modalités financières ainsi que les références bancaires.
 
 Case n<sup>o</sup> 29: Bureau de sortie
 
@@ -740,7 +746,7 @@ Case à usage facultatif pour les parties contractantes (références des docume
 
 Case n<sup>o</sup> 41: Unités supplémentaires
 
-A utiliser en tant que de besoin conformément aux indications de la nomenclature des marchandises. Indiquer, pour l’article correspondant, la quantité exprimée dans l’unité prévue dans la nomenclature des marchandises.
+À utiliser en tant que de besoin conformément aux indications de la nomenclature des marchandises. Indiquer, pour l’article correspondant, la quantité exprimée dans l’unité prévue dans la nomenclature des marchandises.
 
 Case n<sup>o</sup> 44: Mentions spéciales; documents produits; certificats et autorisation
 
@@ -862,7 +868,7 @@ Case n<sup>o</sup> 11: Pays de transaction/de production
 
 Case à usage facultatif pour les parties contractantes, selon leurs besoins.
 
-Case n<sup>o</sup> 12: Eléments de la valeur
+Case n<sup>o</sup> 12: Éléments de la valeur
 
 Case à usage facultatif pour les parties contractantes (éléments nécessaires pour le calcul de la valeur en douane, fiscale ou statistique).
 
@@ -1002,7 +1008,7 @@ Case à usage facultatif pour les parties contractantes (références de la déc
 
 Case n<sup>o</sup> 41: Unités supplémentaires
 
-A remplir, en tant que de besoin, conformément aux indications de la nomenclature des marchandises. Indiquer, pour l’article correspondant, la quantité exprimée dans l’unité prévue dans la nomenclature des marchandises.
+À remplir, en tant que de besoin, conformément aux indications de la nomenclature des marchandises. Indiquer, pour l’article correspondant, la quantité exprimée dans l’unité prévue dans la nomenclature des marchandises.
 
 Case n<sup>o</sup> 42: Prix de l’article
 
@@ -1073,7 +1079,7 @@ Utiliser le symbole EU pour:
 
 Troisième subdivision:
 
-A utiliser seulement lorsque le formulaire doit être utilisé à des fins de transit.
+À utiliser seulement lorsque le formulaire doit être utilisé à des fins de transit.
 
 Case n<sup>o</sup> 19: Conteneur
 
@@ -1114,16 +1120,30 @@ Dans la Communauté, indiquer les huit chiffres de la nomenclature intégrée. D
 
 Autres subdivisions:
 
-A remplir selon tout autre code spécifique en usage dans la partie contractante concernée (indication à apporter immédiatement après la première subdivision).
+À remplir selon tout autre code spécifique en usage dans la partie contractante concernée (indication à apporter immédiatement après la première subdivision).<br>
 
-[^1]: RO 1988 301; FF 1987 II 1459
-[^2]: Art. 1er al. 1 let. a de l’AF du 8 oct. 1987 (RO 1988 300).
+Champ d’application le 15 septembre 2022
+
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Islande | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Macédoine du Nord | 28 mai | 2015 A | 1<sup>er</sup> juillet | 2015 |
+| Norvège <sup>a</sup> | 31 juillet | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Royaume-Uni | 30 janvier | 2019 A | 1<sup>er</sup> janvier | 2021 |
+| Serbie | 9 décembre | 2015 A | 1<sup>er</sup> février | 2016 |
+| Suisse <sup>a</sup> | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Turquie | 25 octobre | 2012 A | 1<sup>er</sup> décembre | 2012 |
+| Ukraine* | 31 août | 2022 A | 1<sup>er</sup> octobre | 2022 |
+| Union européenne (UE) | 15 juin | 1987 | 1<sup>er</sup> janvier | 1988 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Union européenne: www.consilium.europa.eu/ > fr > Documents et publications > Effectuer une recherche dans la base de données des Traités et Accords ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Membre de l’AELE. |  |  |  |  |
+
+[^1]: Art. 1er al. 1 let. a de l’AF du 8 oct. 1987 (RO 1988 300).
+[^2]: Nouvelle teneur selon l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
 [^3]: Nouvelle teneur selon l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
-[^4]: Nouvelle teneur selon l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
+[^4]: Introduit par l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
 [^5]: Introduit par l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
 [^6]: Introduit par l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
 [^7]: Introduit par l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
-[^8]: Introduit par l’ac. du 25 sept. 1995, approuvé par l’Ass. féd. le 22 mars 1995 et en vigueur depuis le 1er juillet 1994 (RO 1996 1049 1960 1048; FF 1995 II 1).
-[^9]: RS 0.631.112.514
-[^10]:
-[^11]: Les modèles n’étant pas publiés dans le RO, ne figurent pas non plus dans le présent recueil. Ils peuvent être commandés auprès de la Direction générale des douanes, Monbijoustrasse 40, 3003 Berne, http://www.ezv.admin.ch/dienstleistungen/shop/00010/index.html?lang=fr
+[^8]: RS 0.631.112.514
+[^9]:
+[^10]: Les modèles n’étant pas publiés dans le RO, ne figurent pas non plus dans le présent recueil. Ils peuvent être commandés auprès de la Direction générale des douanes, Monbijoustrasse 40, 3003 Berne, http://www.ezv.admin.ch/dienstleistungen/shop/00010/index.html?lang=fr

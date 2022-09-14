@@ -4,8 +4,8 @@ sr: "0.631.242.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/301_301_301"
 title: "Übereinkommen vom 20. Mai 1987 zur Vereinfachung der Förmlichkeiten im Warenverkehr (mit Anhängen)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/301_301_301/20070101/de/xml/fedlex-data-admin-ch-eli-cc-1988-301_301_301-20070101-de-xml-1.xml"
+version: "2022-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/301_301_301/20220915/de/xml/fedlex-data-admin-ch-eli-cc-1988-301_301_301-20220915-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1988** 301; BBl **1987** II 1437
 
 Originaltext
 
-Übereinkommen <br>zur Vereinfachung der Förmlichkeiten <br>im Warenverkehr**<sup>[^1]</sup>**
+Übereinkommen <br>zur Vereinfachung der Förmlichkeiten <br>im Warenverkehr<sup>[^1]</sup>
 
 Abgeschlossen am 20. Mai 1987 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987 <br>In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Januar 2007)
+(Stand am 15. September 2022)
 
 Die Republik Finnland, die Republik Island, das Königreich Norwegen, <br>die Republik Österreich, das Königreich Schweden und die Schweizerische <br>Eidgenossenschaft, nachstehend «EFTA‑Länder» genannt, und die Europäische Wirtschaftsgemeinschaft, nachstehend «Gemeinschaft» genannt,
 
@@ -1129,6 +1129,21 @@ Weitere Unterteilungen:
 Auszufüllen nach Massgabe etwaiger spezifischer Codes der Vertragsparteien.
 
 (Die Angabe sollte unmittelbar hinter der ersten Unterteilung beginnen.)
+
+Geltungsbereich am 15. September 2022
+
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Europäische Union (EU) | 15. Juni | 1987 | 1. Januar | 1988 |
+| Island <sup>a</sup> | 28. Oktober | 1987 | 1. Januar | 1988 |
+| Nordmazedonien | 28. Mai | 2015 B | 1. Juli | 2015 |
+| Norwegen <sup>a</sup> | 31. Juli | 1987 | 1. Januar | 1988 |
+| Schweiz <sup>a</sup> | 28. Oktober | 1987 | 1. Januar | 1988 |
+| Serbien | 9. Dezember | 2015 B | 1. Februar | 2016 |
+| Türkei | 25. Oktober | 2012 B | 1. Dezember | 2012 |
+| Ukraine* | 31. August | 2022 B | 1. Oktober | 2022 |
+| Vereinigtes Königreich | 30. Januar | 2019 B | 1. Januar | 2021 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische Text kann kann auf der Internetseite des Rates der Europäischen Union: https://www.consilium.europa.eu/de/documents-publications/treaties-agreements/agreement/?id=1987015&DocLanguage=en eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Mitglied der EFTA. |  |  |  |  |
 
 [^1]: Das Übereink. umfasste ursprünglich folgende Vertragsparteien: Europäische Wirtschaftsgemeinschaft, Republik Österreich, Republik Finnland, Republik Island, Königreich Norwegen, Königreich Schweden und Schweizerische Eidgenossenschaft. Die Republik Österreich, die Republik Finnland und das Königreich Schweden sind am 1. Jan. 1995 den Europäischen Gemeinschaften beigetreten und sind seither nicht mehr selbständige Vertragsparteien des Übereink.
 [^2]: Art. 1 Abs. 1 Bst. a des BB vom 8. Okt. 1987 (AS 1988 300).

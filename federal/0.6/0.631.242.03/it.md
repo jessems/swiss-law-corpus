@@ -4,8 +4,8 @@ sr: "0.631.242.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/301_301_301"
 title: "Convenzione del 20 maggio 1987 relativa alla semplificazione delle formalità negli scambi di merci (con All.)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/301_301_301/20070101/it/xml/fedlex-data-admin-ch-eli-cc-1988-301_301_301-20070101-it-xml-1.xml"
+version: "2022-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/301_301_301/20220915/it/xml/fedlex-data-admin-ch-eli-cc-1988-301_301_301-20220915-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ RU **1988**301; FF **1987**II 1218
 
 Testo originale
 
-Convenzione<br>relativa alla semplificazione delle formalità<br>negli scambi di merci**[^1]**
+Convenzione<br>relativa alla semplificazione delle formalità<br>negli scambi di merci[^1]
 
-Conclusa il 20 maggio 1987
+Conclusa il 20 maggio 1987<br>Approvata dall’Assemblea federale l’8 ottobre 1987[^2]<br>Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987<br>Entrata in vigore il 1° gennaio 1988
 
-Approvata dall’Assemblea federale l’8 ottobre 1987[^2]
-
-Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
-
-Entrata in vigore il 1° gennaio 1988
-
-(Stato 1° gennaio 2007)
+(Stato 15 settembre 2022)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda, il Regno di Norvegia, il Regno di Svezia e la Confederazione Svizzera (qui di seguito denominati «Paesi dell’AELS») e la Comunità Economica Europea (qui di seguito denominata «Comunità»),
 
@@ -1129,13 +1123,28 @@ Altre suddivisioni
 
 Da completare conformemente ad eventuali altri codici specifici delle parti contraenti (da riportare iniziando immediatamente dopo la prima suddivisione).
 
+Campo d’applicazione il 15 settembre 2022
+
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Islanda <sup>a</sup> | 28 ottobre | 1987 | 1° gennaio | 1988 |
+| Macedonia del Nord | 28 maggio | 2015 A | 1° luglio | 2015 |
+| Norvegia <sup>a</sup> | 31 luglio | 1987 | 1° gennaio | 1988 |
+| Regno Unito | 30 gennaio | 2019 A | 1° gennaio | 2021 |
+| Serbia | 9 dicembre | 2015 A | 1° febbraio | 2016 |
+| Svizzera <sup>a</sup> | 28 ottobre | 1987 | 1° gennaio | 1988 |
+| Turchia | 25 ottobre | 2012 A | 1° dicembre | 2012 |
+| Ucraina* | 31 agosto | 2022 A | 1° ottobre | 2022 |
+| Unione europea (UE) | 15 giugno | 1987 | 1° gennaio | 1988 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Consiglio dell’Unione europea: https://www.consilium.europa.eu/it/documents-publications/treaties-agreements/agreement/?id=1987015&DocLanguage=en oppure essere richiesto alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Membro dell’AELS. |  |  |  |  |
+
 [^1]: La Conv. concerneva originariamente le seguenti Parti contraenti: Comunità economica europea, Repubblica d’Austria, Repubblica di Finlandia, Repubblica d’Islanda, Regno di Norvegia, Regno di Svezia e Confederazione Svizzera. Il 1° gen. 1995, la Repubblica d’Austria, la Repubblica di Finlandia e il Regno di Svezia hanno aderito alle Comunità europee e da tale data non sono più Parti contraenti autonome della Convenzione.
 [^2]: Art. 1 cpv. 1 lett. a del DF dell’8 ott. 1987 (RU 1988 300).
-[^3]: Nuovo testo giusta l’Acc. del 25 set. 1995, approvato dall’Assemblea federale il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
-[^4]: Nuovo testo giusta l’Acc. del 25 set. 1995, approvato dall’Assemblea federale il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
-[^5]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’Assemblea federale il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
-[^6]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’Assemblea federale il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
-[^7]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’Assemblea federale il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
-[^8]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’Assemblea federale il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
+[^3]: Nuovo testo giusta l’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
+[^4]: Nuovo testo giusta l’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
+[^5]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
+[^6]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
+[^7]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
+[^8]: Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal 1° lug. 1994 (RU 1996 1049 1960 1048; FF 1995 II 1).
 [^9]: RS 0.631.112.514
 [^10]: Questi moduli non sono pubblicati nella RU. Possono essere ottenuti presso la Direzione generale delle dogane, sezione Materiale e stampati, Monbijoustrasse 40, 3003 Berna, http://www.ezv.admin.ch/dienstleistungen/shop/00010/index.html?lang=it
