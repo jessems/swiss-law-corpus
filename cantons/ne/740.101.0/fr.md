@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.101.0"
 title: "Règlement d’exécution de la loi sur l’approvisionnement en électricité"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200555/fr"
+version: "2022-09-15"
+source: "https://www.lexfind.ch/tolv/222649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12506"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi sur l’approvisionnement en électricité
 (RELAEL)
 
 État au
-1er janvier 2021
+15 septembre 2022
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'approvisionnement en électricité (LApEI), du 23 mars
@@ -70,8 +70,6 @@ FO 2017 Nos 42 et 47
 Section 3 : Aires de desserte et gestionnaires
 Principe
 
-Cas particuliers
-
 Art. 55) Après consultation de la commune, du gestionnaire de réseau et le cas
 échéant du propriétaire de réseau concernés, le département décide de la
 répartition des aires de desserte suivante :
@@ -81,42 +79,42 @@ Communes :
 
 Eli10 SA
 
-Boudry, Cortaillod, Le Landeron,
+Boudry,
+Cortaillod,
+Le
+Landeron,
 Milvignes (localités d'Auvernier et de
 Bôle), Saint-Blaise
 
 Groupe E SA
 
-Brot-Plamboz, Neuchâtel (localités
-de Corcelles-Cormondrèche et
-Valangin), Cornaux, Cressier,
-Enges, La Brévine, La Chaux-duMilieu, La Côte-aux-Fées, La
-Grande-Béroche, La Sagne, La
-Tène, Le Cerneux-Péquignot, Les
-Ponts-de-Martel, Les Verrières,
-Lignières, Milvignes (localité de
-Colombier), Rochefort, Val-de-Ruz,
-Val-de-Travers
+Brot-Plamboz, Cornaux, Cressier, Enges,
+La Brévine, La Chaux-du-Milieu, La Côteaux-Fées, La Grande-Béroche, La Sagne,
+La Tène, Le Cerneux-Péquignot, Les
+Ponts-de-Martel, Les Verrières, Lignières,
+Milvignes
+(localité
+de
+Colombier),
+Neuchâtel (localités de
+CorcellesCormondrèche et Valangin), Rochefort,
+Val-de-Ruz, Val-de-Travers
 
-Société des forces électriques de La
-Goule SA
+Société des forces électriques Le Locle (localité des Brenets)
+de La Goule SA
 
-Les Brenets
+Cas particuliers
 
 SI La Neuveville
 
 Une petite partie isolée du Landeron
 
-SI Peseux
-
-Neuchâtel (localité de Peseux)
-
 Viteos SA
 
-Hauterive, La Chaux-de-Fonds, Le
-Locle, Les Planchettes, Neuchâtel
-(localité de Neuchâtel), une partie
-du Cerneux-Péquignot
+Hauterive, La Chaux-de-Fonds, Le Locle
+(localité du Locle), Les Planchettes,
+Neuchâtel (localités de Neuchâtel et
+Peseux), une partie du CerneuxPéquignot
 
 Art. 6 1En raison de circonstances techniques ou locales particulières qui
 rendent l'approvisionnement difficile sans frais excessifs, un gestionnaire peut
@@ -136,15 +134,6 @@ représentation
 
 Art. 7 1Le service répertorie les aires de desserte et les cas particuliers, à
 l'aides des données fournies par les communes et leur gestionnaire.
-
-5)
-
-2
-
-Teneur selon A du 28 novembre 2018 (FO 2018 N° 48) avec effet au 1 er janvier 2019 et A du
-3 février 2021 (FO 2021 N° 5) avec effet au 1 er janvier 2021
-
-740.101.0
 2
 
 Il transmet au service de la géomatique et du registre foncier les données
@@ -153,6 +142,15 @@ d’information du territoire neuchâtelois (SITN).
 Contrat de
 prestations
 
+5)
+
+2
+
+Teneur selon A du 28 novembre 2018 (FO 2018 N° 48) avec effet au 1 er janvier 2019, A du 3
+février 2021 (FO 2021 N° 5) avec effet au 1 er janvier 2021 et A du 14 septembre 2022 (FO
+2022 N° 37) avec effet au 15 septembre 2022
+
+740.101.0
 Art. 8 1Les communes peuvent conclure avec le gestionnaire un contrat de
 prestations qui porte uniquement sur les éléments que l’éventuel contrat conclu
 entre le département et le gestionnaire (art. 10 LAEL) ne traite pas.
@@ -210,13 +208,12 @@ facturées qui leur reviennent respectivement, conformément aux dispositions de
 la loi.
 
 Section 5 : Exonération des consommateurs conventionnés
-Principe et période Art. 14
+Principe et période Art. 14 1Les consommateurs conventionnés
 d'exonération
-
-1
-
-Les consommateurs conventionnés peuvent, sur requête, être
 exonérés de la redevance cantonale.
+
+peuvent, sur requête, être
+
 2
 
 L'exonération est valable tant que la convention d'objectifs est valide.
@@ -226,14 +223,14 @@ Conditions
 Art. 15 L’exonération est soumise aux conditions cumulatives suivantes :
 a) le consommateur conventionné doit avoir déposé une convention d'objectifs
 valide auprès des autorités fédérales compétentes ;
-
-3
-
-740.101.0
 b) il autorise le service à obtenir de la commune, du gestionnaire, de l'agence
 mandatée pour la gestion de la convention d'objectifs et des Offices fédéraux
 compétents tout renseignement sur sa consommation d'électricité pour les
 sites concernés par l'exonération ;
+
+3
+
+740.101.0
 c) il dépose une requête auprès du service, accompagnée des preuves
 permettant de vérifier le respect des conditions visées aux lettres a et b cidessus.
 Examen et
@@ -293,10 +290,6 @@ a) par le gestionnaire lorsqu'il est une entité juridiquement indépendante de 
 commune ;
 b) par la commune lorsque le gestionnaire est un service communal relevant de
 son administration.
-
-4
-
-740.101.0
 2
 
 Les litiges relatifs aux redevances cantonale et communale sont soumis au droit
@@ -305,6 +298,9 @@ public.
 
 Toute personne qui entend contester une redevance :
 
+4
+
+740.101.0
 a) cantonale à vocation énergétique dépose une opposition écrite et
 sommairement motivée, dans les trente jours dès réception de la facture,
 auprès du service ;
@@ -362,13 +358,6 @@ consommateurs conventionnés de l’une, de l’autre ou des deux redevances.
 
 Le Conseil communal est compétent pour le surplus.
 
-6)
-
-RSN 152.130
-
-5
-
-740.101.0
 3
 
 Le service publie, avec l'appui du service des communes, un modèle de
@@ -376,6 +365,13 @@ règlement communal sur la distribution de l'électricité. Il adopte au besoin 
 directives nécessaires à la mise en œuvre de la loi sur l'approvisionnement en
 électricité.
 
+6)
+
+RSN 152.130
+
+5
+
+740.101.0
 Dispositions
 transitoires
 
