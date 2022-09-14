@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/72"
 title: "Ordinanza del 20 gennaio 2021 sulle misure per la partecipazione della Svizzera ai programmi dell’Unione europea nel settore della ricerca e dell’innovazione (OMPRI)"
 short: "OMPRI"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/72/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2021-72-20210301-it-xml-1.xml"
+version: "2022-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/72/20220915/it/xml/fedlex-data-admin-ch-eli-cc-2021-72-20220915-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle misure per la partecipazione della Svizzera <br>ai programmi 
 
 (OMPRI)
 
-del 20 gennaio 2021 (Stato 1° marzo 2021)
+del 20 gennaio 2021 (Stato 15 settembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -44,7 +44,6 @@ La presente ordinanza disciplina le misure per la partecipazione della Svizzera:
 Disciplina le misure per la partecipazione della Svizzera alle attività di cui al capoverso 1:
 
 - a. come Stato associato ai programmi dell’UE per la ricerca e l’innovazione (sezione 2); oppure
-- [tab] (sezione 2); oppure
 - b. come Stato terzo o come Stato parzialmente associato (sezione 3).
 
 <sup>3</sup> Disciplina inoltre, nell’articolo 17, la competenza di concludere trattati internazionali di portata limitata per quanto riguarda la partecipazione della Svizzera ai settori di cui al capoverso 1.
@@ -100,7 +99,7 @@ I partecipanti di cui al capoverso 1 sono:
 
 <sup>1</sup>
 
-Se le attività di cui all’articolo 1 capoverso 1 presuppongono la concessione di sussidi statali ai partecipanti, la SEFRI e l’Agenzia svizzera per la promozione dell’innovazione (Innosuisse) possono versare sussidi per la partecipazione a tali attività o per la loro preparazione a:
+Se le attività di cui all’articolo 1 capoverso 1 presuppongono la concessione di sussidi nazionali ai partecipanti, la SEFRI e l’Agenzia svizzera per la promozione dell’innovazione (Innosuisse) possono versare sussidi per la partecipazione a tali attività o per la loro preparazione a:[^4]
 
 - a. centri di ricerca universitari, centri di ricerca extrauniversitari a scopo non lucrativo e altre istituzioni a scopo non lucrativo;
 - b. imprese nell’ambito dell’articolo 29 capoverso 1 lettera e LPRI.
@@ -136,7 +135,7 @@ Per le imprese nonché per le istituzioni e i centri di ricerca extrauniversitar
 
 ###### Art. 8 Gestione centralizzata dei sussidi
 
-<sup>1</sup> Se per un’attività di cui all’articolo 1 capoverso 1 a livello europeo è prevista una gestione centralizzata di tutti i contributi finanziari, la SEFRI e Innosuisse possono versare i sussidi statali di cui all’articolo 6 capoverso 1 al canale di promozione comune impiegato per il finanziamento dell’attività.
+<sup>1</sup> Se per un’attività di cui all’articolo 1 capoverso 1 a livello europeo è prevista una gestione centralizzata di tutti i contributi finanziari, la SEFRI e Innosuisse possono versare i sussidi nazionali di cui all’articolo 6 capoverso 1 al canale di promozione comune impiegato per il finanziamento dell’attività.[^5]
 
 <sup>2</sup> I sussidi di cui al capoverso 1 servono per coprire la quota della Svizzera dei costi di progetto finanziati attraverso il canale di promozione comune della rispettiva attività.
 
@@ -152,47 +151,50 @@ Per le imprese nonché per le istituzioni e i centri di ricerca extrauniversitar
 
 # Sezione 3: Misure nell’ambito della partecipazione della Svizzera come Stato terzo o come Stato parzialmente associato
 
-###### Art. 10 Sussidi per la partecipazione a singoli progetti
+###### Art. 10[^6] Sussidi per la partecipazione a singoli progetti
 
-Se la Svizzera è ammessa a partecipare alle attività di cui all’articolo 1 capoverso 1 in qualità di Stato terzo o di Stato parzialmente associato, la SEFRI e Innosuisse possono concedere sussidi per la partecipazione a singoli progetti concernenti le attività di cui all’articolo 1 capoverso 1.
+Se la Svizzera è ammessa a partecipare alle attività di cui all’articolo 1 capoverso 1 in qualità di Stato terzo o di Stato parzialmente associato, la SEFRI e Innosuisse possono concedere sussidi per la partecipazione a singoli progetti concernenti le attività di cui all’articolo 1 capoverso 1. Questa norma si applica sia ai progetti con un solo partecipante sia a quelli con più partecipanti (progetti individuali e progetti collaborativi).
 
-###### Art. 11 Requisiti per l’ottenimento dei sussidi
+###### Art. 11[^7] Requisiti per l’ottenimento dei sussidi
 
-<sup>1</sup>
+<sup>1</sup> Per i progetti che la Commissione europea, l’ente di promozione incaricato dalla Commissione europea, l’ente responsabile dell’attività o un altro organo responsabile della valutazione dei progetti considera finanziabili, su richiesta la SEFRI e Innosuisse possono concedere sussidi per la partecipazione a singoli progetti.
 
-Su richiesta la SEFRI e Innosuisse possono concedere sussidi per la partecipazione a singoli progetti a:
+<sup>2</sup>
+
+I partecipanti devono essere:
 
 - a. centri di ricerca universitari, centri di ricerca extrauniversitari a scopo non lucrativo e altre istituzioni a scopo non lucrativo;
 - b. imprese nell’ambito dell’articolo 29 capoverso 1 lettera e LPRI.
 
-<sup>2</sup>
+<sup>3</sup>
 
 I sussidi per la partecipazione a singoli progetti possono essere composti dalle quote che sarebbero concesse in caso di associazione della Svizzera ai programmi dell’UE per la ricerca e l’innovazione:
 
 - a. dall’UE;
 - b. dalla SEFRI o da Innosuisse secondo gli articoli 6 e 8.
 
-<sup>3</sup>
-
-I sussidi possono essere concessi a progetti che:
-
-- a. si svolgono nell’ambito di un contratto tra il richiedente e la Commissione europea, l’ente di promozione incaricato dalla Commissione europea o l’ente responsabile dell’attività; e
-- b. non sono finanziati in via eccezionale dall’UE attraverso i suoi programmi per la ricerca e l’innovazione.
-
 <sup>4</sup>
 
-Per i progetti che la Commissione europea, l’ente di promozione incaricato dalla Commissione europea, l’ente responsabile dell’attività o un altro organo responsabile della valutazione dei progetti considera finanziabili possono essere concessi sussidi anche senza un contratto ai sensi del capoverso 3 lettera a se:
+I sussidi per la partecipazione a progetti collaborativi possono essere concessi:
 
-- a. dopo la valutazione del progetto lo status della Svizzera passa da Stato associato o parzialmente associato a Stato terzo e a causa di questo cambiamento non è stipulato un contratto ai sensi del capoverso 3 lettera a;
-- b. il contratto ai sensi del capoverso 3 lettera a perde la sua validità perché durante la partecipazione della Svizzera come Stato terzo un progetto in corso è trasferito a un’istituzione svizzera da uno Stato membro dell’UE o da uno Stato associato; oppure
-- c. la partecipazione alle attività non richiede un contratto ai sensi del capoverso 3 lettera a.
+- a. se il richiedente è designato come partner associato o partner di progetto nel contratto tra il coordinatore di progetto e la Commissione europea, l’ente di promozione incaricato dalla Commissione europea o l’ente responsabile dell’attività; oppure
+- b. in assenza di un contratto ai sensi della lettera a se, in casi eccezionali, la partecipazione alle attività non richiede tale contratto.
 
 <sup>5</sup>
 
-I sussidi ai partner di progetto svizzeri per la partecipazione a singoli progetti possono esse concessi soltanto se i costi di progetto effettivi sono sostenuti in Svizzera. I costi che non sono sostenuti in Svizzera sono assunti soltanto se si tratta di costi:
+I sussidi per i progetti individuali possono essere concessi se:
 
-- a. nell’ambito di subcontratti per lavori che non possono essere eseguiti in Svizzera; o
+- a. dopo la presentazione del progetto lo status della Svizzera passa da Stato associato o parzialmente associato a Stato terzo e a causa di questo cambiamento non è stipulato un contratto; oppure
+- b. durante la partecipazione della Svizzera come Stato terzo, un progetto di uno Stato membro dell’UE o di uno Stato associato è trasferito in Svizzera.
+
+<sup>6</sup>
+
+I sussidi per la partecipazione a singoli progetti possono essere concessi soltanto se i costi di progetto effettivi sono sostenuti in Svizzera. I costi che non sono sostenuti in Svizzera sono assunti soltanto se si tratta di costi:
+
+- a. nell’ambito di subcontratti per lavori che non possono essere eseguiti in Svizzera; oppure
 - b. derivanti dall’utilizzo necessario di infrastrutture di ricerca al di fuori della Svizzera.
+
+<sup>7</sup> I sussidi per la partecipazione a singoli progetti possono essere concessi soltanto se il progetto individuale o la partecipazione a un progetto collaborativo non sono finanziati in via eccezionale dall’UE mediante i suoi programmi per la ricerca e l’innovazione.
 
 ###### Art. 12 Calcolo dei sussidi
 
@@ -206,26 +208,41 @@ La quota di sussidio che sarebbe concessa dall’UE in caso di associazione dell
 
 <sup>2</sup> Per il calcolo delle spese per il personale e dei costi overhead si applica l’articolo 7.
 
-<sup>3</sup> La SEFRI e Innosuisse possono ridurre la durata dei sussidi e l’importo dei sussidi richiesti.
+<sup>3</sup> La quota di sussidio che sarebbe concessa dalla SEFRI o da Innosuisse secondo l’articolo 6 in caso di associazione della Svizzera ai programmi dell’UE per la ricerca e l’innovazione è disciplinata dagli articoli 6–8. Il sussidio può essere versato anche a un canale di promozione comune secondo l’articolo 8.[^8]
 
-<sup>4</sup>
+<sup>4</sup> La SEFRI e Innosuisse possono ridurre la durata dei sussidi e l’importo dei sussidi richiesti.[^9]
 
-I sussidi di cui al capoverso 1 non superano i costi di progetto per i partecipanti svizzeri previsti dal contratto con la Commissione europea, con l’ente di promozione incaricato dalla Commissione europea o con l’ente promotore dell’attività considerando segnatamente:
+<sup>5</sup> a <sup>7</sup> ...[^10]
 
-- a. il tasso di rimborso stabilito nel contratto;
-- b. un’eventuale riduzione, da parte della Commissione europea, dell’ente di promozione incaricato dalla Commissione europea o dell’ente promotore dell’attività del sussidio richiesto da tutti partner al momento della presentazione del progetto.
+###### Art. 12a[^11] Calcolo dei sussidi per i progetti collaborativi
 
-<sup>5</sup> Per le attività senza contratto di cui all’articolo 11 capoverso 4 lettera c la quota si basa sui capoversi 1 e 2.
+<sup>1</sup>
 
-<sup>6</sup> La quota di sussidio che sarebbe concessa dalla SEFRI o da Innosuisse secondo l’articolo 6 in caso di associazione della Svizzera ai programmi dell’UE per la ricerca e l’innovazione si basa sugli articoli 6, 7 e 8. Può comprendere sussidi versati in un canale di promozione comune secondo l’articolo 8.
+Per i progetti collaborativi i sussidi di cui all’articolo 12 non possono eccedere i costi di progetto previsti per il partecipante svizzero che sono riportati:
 
-<sup>7</sup>
+- a. nel contratto tra il coordinatore di progetto e la Commissione europea, l’ente di promozione incaricato dalla Commissione europea o l’ente responsabile dell’attività; oppure
+- b. nella presentazione del progetto che è stata valutata dalla Commissione europea, dall’ente di promozione incaricato dalla Commissione europea, dall’ente responsabile dell’attività o da un altro organo responsabile della valutazione dei progetti.
 
-Se le domande presentate o previste superano i fondi disponibili, il Dipartimento federale dell’economia, della formazione e della ricerca definisce un ordine di priorità. Tale ordine si basa sui criteri seguenti:
+<sup>2</sup>
 
-- a. rinuncia al finanziamento di singole attività o singoli parti di programma;
+Per determinare l’importo massimo del sussidio si considerano segnatamente:
+
+- a. il tasso di rimborso stabilito nel contratto tra il coordinatore di progetto e la Commissione europea, l’ente di promozione incaricato dalla Commissione europea o l’ente responsabile dell’attività;
+- b. un’eventuale riduzione, da parte della Commissione europea, dell’ente di promozione incaricato dalla Commissione europea o dell’ente responsabile dell’attività, del sussidio richiesto da tutti i partner di progetto al momento della presentazione del progetto.
+
+<sup>3</sup> Per i progetti i cui costi a carico del partecipante svizzero non sono, eccezionalmente, riportati nei documenti di cui al capoverso 1 lettera a o b, i sussidi sono disciplinati dall’articolo 12.
+
+###### Art. 12b[^12] Calcolo dei sussidi per i progetti individuali
+
+Per i progetti individuali i sussidi di cui all’articolo 12 non possono eccedere i costi di progetto previsti nella presentazione del progetto che è stata valutata dalla Commissione europea, dall’ente di promozione incaricato dalla Commissione europea, dall’ente responsabile dell’attività o da un altro organo responsabile della valutazione dei progetti. Occorre tenere conto di eventuali riduzioni richieste nel rapporto di valutazione.
+
+###### Art. 12c[^13] Ordine di priorità
+
+Se i sussidi richiesti nelle domande presentate o previste superano i fondi disponibili, il Dipartimento federale dell’economia, della formazione e della ricerca definisce un ordine di priorità. Tale ordine si basa sui criteri seguenti:
+
+- a. rinuncia al finanziamento di singole attività o singole parti di programma;
 - b. rinuncia alla concessione della quota di sussidio che sarebbe versata dalla SEFRI o da Innosuisse secondo gli articoli 6 e 8 in caso di associazione della Svizzera ai programmi dell’UE per la ricerca e l’innovazione;
-- c. riduzione percentuale dei costi di progetto, segnatamente dei costi overhead;
+- c. riduzione percentuale dei costi di cui all’articolo 12 capoverso 1, segnatamente dei costi overhead;
 - d. preferenza per le domande dei centri di ricerca universitari, dei centri di ricerca extrauniversitari a scopo non lucrativo e di altre istituzioni a scopo non lucrativo;
 - e. preferenza per le domande delle PMI rispetto a quelle di altre imprese.
 
@@ -239,9 +256,9 @@ Se le domande presentate o previste superano i fondi disponibili, il Dipartiment
 
 <sup>4</sup> I sussidi sono concessi mediante decisioni o nell’ambito di contratti.
 
-###### Art. 14 Sussidi agli enti responsabili di attività
+###### Art. 14[^14] Sussidi agli enti responsabili di attività
 
-La SEFRI può concedere sussidi agli enti responsabili di attività ai sensi dell’articolo 1 capoverso 1 per la copertura della partecipazione della Svizzera ai costi amministrativi e di coordinamento che sono rimborsati dall’UE in caso di associazione della Svizzera ai programmi dell’UE per la ricerca e l’innovazione.
+La SEFRI e Innosuisse possono concedere sussidi agli enti responsabili di attività ai sensi dell’articolo 1 capoverso 1 per la copertura della partecipazione della Svizzera ai costi amministrativi e di coordinamento rimborsati dall’UE in caso di associazione della Svizzera ai programmi dell’UE per la ricerca e l’innovazione.
 
 ###### Art. 15 Altre misure
 
@@ -249,15 +266,17 @@ Gli articoli 3, 4, 5 e 9 si applicano anche quando la Svizzera è ammessa a part
 
 # Sezione 4: Diritto applicabile
 
-###### Art. 16
+###### Art. 16[^15]
 
-Le domande di sussidi sono valutate secondo il diritto in base allo status di partecipazione della Svizzera al momento della firma del contratto tra il richiedente e la Commissione europea, l’ente di promozione incaricato dalla Commissione europea, l’ente responsabile dell’attività o un altro ente responsabile della firma del contratto.
+<sup>1</sup> Le domande di sussidi sono valutate secondo il diritto conforme allo status di partecipazione della Svizzera al momento della firma dei contratti relativi al bando pertinente da parte della Commissione europea, dell’ente di promozione incaricato dalla Commissione europea, dell’ente responsabile dell’attività o di un altro ente responsabile della firma dei contratti. È fatto salvo il capoverso 2.
+
+<sup>2</sup> Se, dopo la presentazione della domanda, lo status della Svizzera passa da Stato non associato a Stato associato e, nonostante tale cambiamento, l’UE non concede alcun sussidio ai partecipanti svizzeri, si applica la sezione 3.
 
 # Sezione 5: Competenza di concludere trattati internazionali
 
 ###### Art. 17
 
-<sup>1</sup> Ai fini della partecipazione svizzera a programmi, iniziative e progetti secondo l’articolo 1 capoverso 1 il dipartimento competente è autorizzato a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^4] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Ai fini della partecipazione svizzera a programmi, iniziative e progetti secondo l’articolo 1 capoverso 1 il dipartimento competente è autorizzato a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^16] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Può delegare tale competenza a un ufficio federale.
 
@@ -265,7 +284,7 @@ Le domande di sussidi sono valutate secondo il diritto in base allo status di pa
 
 ###### Art. 18 Abrogazione di un altro atto normativo
 
-L’ordinanza del 12 settembre 2014[^5] sulle misure per la partecipazione della Svizzera ai programmi quadro dell’Unione europea nel settore della ricerca e dell’innovazione è abrogata.
+L’ordinanza del 12 settembre 2014[^17] sulle misure per la partecipazione della Svizzera ai programmi quadro dell’Unione europea nel settore della ricerca e dell’innovazione è abrogata.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -278,6 +297,10 @@ Il diritto anteriore rimane applicabile:
 - a. per promozioni avviate dalla SEFRI o da Innosuisse prima dell’entrata in vigore della presente ordinanza;
 - b. per aggiunte a contratti o a decisioni concernenti promozioni secondo la lettera a, effettuate dopo l’entrata in vigore della presente ordinanza.
 
+###### Art. 19a[^18] Disposizione transitoria della modifica del 17 agosto 2022
+
+Per il calcolo dei sussidi relativi alle promozioni avviate dalla SEFRI o da Innosuisse prima dell’entrata in vigore della presente modifica si applica il diritto in vigore al momento della stipula del contratto.
+
 ###### Art. 20 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2021.
@@ -285,5 +308,18 @@ La presente ordinanza entra in vigore il 1° marzo 2021.
 [^1]: RS 420.1
 [^2]: ITER = International Thermonuclear Experimental Reactor; www.iter.org
 [^3]: ERC = European Research Council (Consiglio europeo della ricerca)
-[^4]: RS 172.010
-[^5]: [RU 2014 2979; 2017 6029, 6607 all. n. 4; 2018 1275]
+[^4]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^5]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^6]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^7]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^8]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^9]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^10]: Abrogati dal n. I dell’O del 17 ago. 2022, con effetto dal 15 set. 2022 (RU 2022 474).
+[^11]: Introdotto dal n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^12]: Introdotto dal n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^13]: Introdotto dal n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^14]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^15]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
+[^16]: RS 172.010
+[^17]: [RU 2014 2979; 2017 6029, 6607 all. n. 4; 2018 1275]
+[^18]: Introdotto dal n. I dell’O del 17 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 474).
