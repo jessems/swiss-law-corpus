@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2022-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220228/fr/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220228-fr-xml-1.xml"
+version: "2022-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220915/fr/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220915-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>de blocage de valeurs patrimoniales dans le contexte de l’Ukrain
 
 (O-Ukraine)
 
-du 25 mai 2016 (Etat le 28 février 2022)
+du 25 mai 2016 (État le 15 septembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -64,8 +64,6 @@ Annexe
 *Mykola (Nikolai) Yanovych AZAROV (né Nikolai Yanovich Pakhlo),* né le 17 décembre 1947, Premier Ministre jusqu’en janvier 2014
 
 *Yuriy IVANYUSHCHENKO,* né le 21 février 1959, parlementaire, proche de Viktor Yanukovych
-
-*Oleksander Viktorovych KLYMENKO,* né le 16 novembre 1980, ancien Ministre des recettes et des impôts
 
 *Oleksandr (Aleksandr) Viktorovych YANUKOVYCH,* né le 10 juillet 1973, fils de l’ancien Président, homme d’affaires
 
