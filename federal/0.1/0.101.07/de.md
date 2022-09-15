@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protokoll Nr. 7 vom 22. November 1984 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten"
 lang: "de"
-version: "2019-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20190920/de/xml/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20190920-de-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20220916/de/xml/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20220916-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll Nr. 7 <br>zur Konvention zum Schutz der Menschenrechte <br>und Grundfr
 
 Abgeschlossen in Strassburg am 22. November 1984 <br>Von der Bundesversammlung genehmigt am 20. März 1987[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. Februar 1988 <br>In Kraft getreten für die Schweiz am 1. November 1988 <br>Geändert durch das Protokoll Nr. 11 vom 11. Mai 1994[^2]
 
-(Stand am 20. September 2019)
+(Stand am 16. September 2022)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen –
 
@@ -29,7 +29,9 @@ haben folgendes vereinbart:
 
 ###### Art. 1 Verfahrensrechtliche Schutzvorschriften in Bezug <br>auf die Ausweisung ausländischer Personen
 
-<sup>(1)</sup> Eine ausländische Person, die sich rechtmässig im Hoheitsgebiet eines Staates aufhält, darf aus diesem nur aufgrund einer rechtmässig ergangenen Entscheidung ausgewiesen werden; ihr muss gestattet werden,
+<sup>(1)</sup>
+
+Eine ausländische Person, die sich rechtmässig im Hoheitsgebiet eines Staates aufhält, darf aus diesem nur aufgrund einer rechtmässig ergangenen Entscheidung ausgewiesen werden; ihr muss gestattet werden:
 
 - a) Gründe vorzubringen, die gegen ihre Ausweisung sprechen,
 - b) ihren Fall prüfen zu lassen und
@@ -89,7 +91,7 @@ Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konve
 
 ###### Art. 10 Aufgaben des Verwahrers
 
-Der Generalsekretär des Europarats notifiziert allen Mitgliedstaaten des Europarats
+Der Generalsekretär des Europarats notifiziert allen Mitgliedstaaten des Europarats:
 
 - a) jede Unterzeichnung;
 - b) jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
@@ -102,7 +104,7 @@ Geschehen zu Strassburg am 22. November 1984 in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. September 2019
+Geltungsbereich am 16. September 2022
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -138,7 +140,6 @@ Geltungsbereich am 20. September 2019
 | Polen | 4. Dezember | 2002 | 1. März | 2003 |
 | Portugal* | 20. Dezember | 2004 | 1. März | 2005 |
 | Rumänien <sup>a</sup> | 20. Juni | 1994 | 1. September | 1994 |
-| Russland | 5. Mai | 1998 | 1. August | 1998 |
 | San Marino* <sup>a</sup> | 22. März | 1989 | 1. Juni | 1989 |
 | Schweden* <sup>a</sup> | 8. November | 1985 | 1. November | 1988 |
 | Schweiz* <sup>a</sup> | 24. Februar | 1988 | 1. November | 1988 |
@@ -151,7 +152,7 @@ Geltungsbereich am 20. September 2019
 | Ukraine <sup>a</sup> | 11. September | 1997 | 1. Dezember | 1997 |
 | Ungarn <sup>a</sup> | 5. November | 1992 | 1. Februar | 1993 |
 | Zypern | 15. September | 2000 | 1. Dezember | 2000 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup>Bis zum Inkrafttreten des Prot. Nr. 11 (SR **0.101.09**) am 1. Nov. 1998 dehnt dieser Staat die Anerkennung der Individualbeschwerde und der obligatorischen Gerichtsbarkeit des Gerichtshofes (Art. 34 und 46 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten – SR **0.101**) auf die Art. 1–5 des Prot. Nr. 7 aus.<sup>b</sup>18.03.1992: Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechische und Slowakische Föderative Republik. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Bis zum Inkrafttreten des Prot. Nr. 11 (SR **0.101.09**) am 1. Nov. 1998 dehnt dieser Staat die Anerkennung der Individualbeschwerde und der obligatorischen Gerichtsbarkeit des Gerichtshofes (Art. 34 und 46 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten – SR **0.101**) auf die Art. 1–5 des Prot. Nr. 7 aus.<sup>b</sup> 18.03.1992: Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechische und Slowakische Föderative Republik. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -166,7 +167,7 @@ Vorbehalt zu Art. 5:
 Die Anwendung der Bestimmungen des Artikels 5 des 7. Zusatzprotokolls nach Inkrafttreten der revidierten Bestimmungen des Zivilgesetzbuches vom 5. Oktober 1984[^6] erfolgt unter Vorbehalt einerseits der Regelung betreffend den Familiennamen (Art. 160 ZGB[^7] und Art. 8*a*SchlT ZGB) und anderseits der Regelung des Erwerbs des Bürgerrechtes (Art. 161, 134 Abs. 1, 149 Abs. 1 ZGB und Art. 8*b*SchlT ZGB). Artikel 5 findet weiter Anwendung unter Vorbehalt gewisser Übergangsbestimmungen des Ehegüterrechts (Art. 9, 9*a*, 9*c*, 9*d*, 9*e*, 10 und 10*a*SchlT ZGB).
 
 [^1]: AS 1988 1596
-[^2]: Siehe SR 0.101.09 Art. 2 Ziff. 7
+[^2]: Siehe SR 0.101.09 Art. 2 Ziff. 7.
 [^3]: SR 0.101
 [^4]: Art. 1 Abs. 1 des BB vom 20. März 1987 (AS 1988 1596).
 [^5]: SR 101

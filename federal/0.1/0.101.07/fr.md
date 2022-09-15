@@ -4,30 +4,22 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protocole n<sup>o</sup> 7 du 22 novembre 1984 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
 lang: "fr"
-version: "2019-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20190920/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20190920-fr-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20220916/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20220916-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.101.07
 
-RO **1988** 1598; FF **1986** II 605
+<sup></sup> RO **1988** 1598; FF **1986** II 605
 
 Texte original
 
 Protocole n<sup>o</sup> 7<br>à la Convention de sauvegarde des droits de l’homme<br>et des libertés fondamentales
 
-Conclu à Strasbourg le 22 novembre 1984
+Conclu à Strasbourg le 22 novembre 1984<br>Approuvé par l’Assemblée fédérale le 20 mars 1987[^1]<br>Instrument de ratification déposé par la Suisse le 24 février 1988<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 1988<br>Amendé par le Protocole n<sup>o</sup> 11 du 11 mai 1994[^2]
 
-Approuvé par l’Assemblée fédérale le 20 mars 1987[^1]
-
-Instrument de ratification déposé par la Suisse le 24 février 1988
-
-Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 1988
-
-Amendé par le Protocole n<sup>o</sup> 11 du 11 mai 1994[^2]
-
-(Etat le 20 septembre 2019)
+(État le 16 septembre 2022)
 
 Les États membres du Conseil de l’Europe, signataires du présent Protocole,
 
@@ -112,9 +104,9 @@ Fait à Strasbourg, le 22 novembre 1984, en français et en anglais, les deux te
 
 (Suivent les signatures)
 
-Champ d’application le 20 septembre 2019
+Champ d’application le 16 septembre 2022
 
-| États parties | Ratification Succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie <sup>a</sup> | 2 octobre | 1996 | 1<sup>er</sup> janvier | 1997 |
 | Andorre | 6 mai | 2008 | 1<sup>er</sup> août | 2008 |
@@ -127,7 +119,7 @@ Champ d’application le 20 septembre 2019
 | Chypre | 15 septembre | 2000 | 1<sup>er</sup> décembre | 2000 |
 | Croatie <sup>a</sup> | 5 novembre | 1997 | 1<sup>er</sup> février | 1998 |
 | Danemark* <sup>a</sup> | 18 août | 1988 | 1<sup>er</sup> novembre | 1988 |
-| [tab] Îles Féroé* <sup>a</sup> | 2 septembre | 1994 | 2 septembre | 1994 |
+| Îles Féroé* <sup>a</sup> | 2 septembre | 1994 | 2 septembre | 1994 |
 | Espagne* | 16 septembre | 2009 | 1<sup>er</sup> décembre | 2009 |
 | Estonie <sup>a</sup> | 16 avril | 1996 | 1<sup>er</sup> juillet | 1996 |
 | Finlande <sup>a</sup> | 10 mai | 1990 | 1<sup>er</sup> août | 1990 |
@@ -152,7 +144,6 @@ Champ d’application le 20 septembre 2019
 | Portugal* | 20 décembre | 2004 | 1<sup>er</sup> mars | 2005 |
 | République tchèque <sup>a b</sup> | 18 mars | 1992 | 1<sup>er</sup> janvier | 1993 |
 | Roumanie <sup>a</sup> | 20 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
-| Russie | 5 mai | 1998 | 1<sup>er</sup> août | 1998 |
 | Saint-Marin* <sup>a</sup> | 22 mars | 1989 | 1<sup>er</sup> juin | 1989 |
 | Serbie | 3 mars | 2004 | 1<sup>er</sup> juin | 2004 |
 | Slovaquie <sup>a b</sup> | 18 mars | 1992 | 1<sup>er</sup> janvier | 1993 |
@@ -161,7 +152,7 @@ Champ d’application le 20 septembre 2019
 | Suisse* <sup>a</sup> | 24 février | 1988 | 1<sup>er</sup> novembre | 1988 |
 | Turquie | 2 mai | 2016 | 1<sup>er</sup> août | 2016 |
 | Ukraine <sup>a</sup> | 11 septembre | 1997 | 1<sup>er</sup> décembre | 1997 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités <br>internationaux, 3003 Berne.<sup>a</sup>Cet État étend aux art. 1 à 5 du Prot. n<sup>o</sup> 7 la reconnaissance du droit de recours individuel et de la juridiction obligatoire de la Cour (art. 34 et 46 de la Conv. de sauvegarde des droits de l’homme et des libertés fondamentales – RS **0.101**) jusqu’à l’entrée en vigueur du Prot. <br>n<sup>o</sup> 11 (RS **0.101.09**) le 1<sup>er</sup> nov. 1998.<sup>b</sup>18.03.1992: date du dépôt de l’instrument de ratification par la République fédérative tchèque et slovaque. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités <br>internationaux, 3003 Berne.<sup>a</sup> Cet État étend aux art. 1 à 5 du Prot. n<sup>o</sup> 7 la reconnaissance du droit de recours individuel et de la juridiction obligatoire de la Cour (art. 34 et 46 de la Conv. de sauvegarde des droits de l’homme et des libertés fondamentales – RS **0.101**) jusqu’à l’entrée en vigueur du Prot. <br>n<sup>o</sup> 11 (RS **0.101.09**) le 1<sup>er</sup> nov. 1998.<sup>b</sup> 18.03.1992: date du dépôt de l’instrument de ratification par la République fédérative tchèque et slovaque. |  |  |  |  |
 
 Réserves
 
@@ -176,7 +167,7 @@ Réserve portant sur l’art. 5:
 Après l’entrée en vigueur des dispositions révisées du code civil suisse du 5 octobre 1984[^6], les dispositions de l’art. 5 du Protocole additionnel n<sup>o</sup> 7 seront appliquées sous réserve, d’une part, des dispositions du droit fédéral relatives au nom de famille (art. 160 CC[^7] et 8*a* tit. fin., CC) et, d’autre part, de celles relatives à l’acquisition du droit de cité (art. 161, 134, al. 1, 149, al. 1, CC et 8*b* tit. fin., CC). En outre, sont réservées certaines dispositions du droit transitoire relatives au régime matrimonial (art. 9, 9*a*, 9*c*, 9*d*, 9*e*, 10 et 10*a* tit. fin., CC).
 
 [^1]: RO 1988 1596
-[^2]: Voir RS 0.101.09 art. 2 ch. 7
+[^2]: Voir RS 0.101.09 art. 2 ch. 7.
 [^3]: RS 0.101
 [^4]: Art. 1 al. 1 de l’AF du 20 mars 1987 (RO 1988 1596).
 [^5]: RS 101

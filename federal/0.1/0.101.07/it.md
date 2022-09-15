@@ -4,30 +4,22 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protocollo n. 7 del 22 novembre 1984 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali"
 lang: "it"
-version: "2019-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20190920/it/xml/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20190920-it-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20220916/it/xml/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20220916-it-xml-6.xml"
 format: "akn"
 ---
 
 0.101.07
 
-RU **1988** 1598; FF **1986** II 417
+<sup></sup>RU **1988** 1598; FF **1986** II 417
 
 Traduzione
 
 Protocollo n. 7<br>alla Convenzione per la salvaguardia<br>dei diritti dell’uomo e delle libertà fondamentali
 
-Concluso a Strasburgo il 22 novembre 1984
+Concluso a Strasburgo il 22 novembre 1984<br>Approvato dall’Assemblea federale il 20 marzo 1987[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 24 febbraio 1988<br>Entrato in vigore per la Svizzera il 1° novembre 1988<br>Emendato dal Protocollo n. 11 dell’11 maggio 1994[^2]
 
-Approvato dall’Assemblea federale il 20 marzo 1987[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 24 febbraio 1988
-
-Entrato in vigore per la Svizzera il 1° novembre 1988
-
-Emendato dal Protocollo n. 11 dell’11 maggio 1994[^2]
-
-(Stato 20 settembre 2019)
+(Stato 16 settembre 2022)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 
@@ -112,7 +104,7 @@ Fatto a Strasburgo il 22 novembre 1984 in lingua francese ed inglese, ambedue i 
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 settembre 2019
+Campo d’applicazione il 16 settembre 2022
 
 | Stati partecipanti | Ratifica<br>Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -150,7 +142,6 @@ Campo d’applicazione il 20 settembre 2019
 | Portogallo* | 20 dicembre | 2004 | 1° marzo | 2005 |
 | Repubblica Ceca <sup>a</sup><sup>b</sup> | 18 marzo | 1992 | 1° gennaio | 1993 |
 | Romania<sup>a</sup> | 20 giugno | 1994 | 1° settembre | 1994 |
-| Russia | 5 maggio | 1998 | 1° agosto | 1998 |
 | San Marino* <sup>a</sup> | 22 marzo | 1989 | 1° giugno | 1989 |
 | Serbia | 3 marzo | 2004 | 1° giugno | 2004 |
 | Slovacchia <sup>a</sup><sup>b</sup> | 18 marzo | 1992 | 1° gennaio | 1993 |
@@ -161,24 +152,22 @@ Campo d’applicazione il 20 settembre 2019
 | Turchia | 2 maggio | 2016 | 1° agosto | 2016 |
 | Ucraina <sup>a</sup> | 11 settembre | 1997 | 1° dicembre | 1997 |
 | Ungheria <sup>a</sup> | 5 novembre | 1992 | 1° febbraio | 1993 |
-| * | Riserve e dichiarazioni. Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Questo Stato estende agli art. 1 a 5 del Prot. n. 7 il riconoscimento del diritto di domanda individuale e della giurisdizione obbligatoria della Corte (art. 34 e 46 della Conv. per la Salvaguardia dei diritti dell’uomo e delle libertà fondamentali - RS **0.101**) fino all’entrata in vigore del Prot. n. 11 (RS **0.101.09**) il 1° nov. 1998. |  |  |  |
-| <sup>b</sup> | 18.03.1992: Data di deposito dello strumento di ratificazione della Repubblica federativa ceca e slovacca. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato estende agli art. 1 a 5 del Prot. n. 7 il riconoscimento del diritto di domanda individuale e della giurisdizione obbligatoria della Corte (art. 34 e 46 della Conv. per la Salvaguardia dei diritti dell’uomo e delle libertà fondamentali - RS **0.101**) fino all’entrata in vigore del Prot. n. 11 (RS **0.101.09**) il 1° nov. 1998.<sup>b</sup> 18.03.1992: Data di deposito dello strumento di ratificazione della Repubblica federativa ceca e slovacca. |  |  |  |  |
 
 Riserve
 
 **Svizzera**[^4]
 
-*Riserva relativa all’articolo 1:*
+Riserva relativa all’articolo 1:
 
 Qualora l’espulsione avvenga su decisione del Consiglio federale basata sull’articolo 70 della Costituzione federale[^5] per minaccia alla sicurezza interna od esterna della Svizzera, alla persona espulsa non saranno garantiti i diritti enunciati al capoverso 1 neppure dopo l’esecuzione dell’espulsione.
 
-*Riserva relativa all’articolo 5:*
+Riserva relativa all’articolo 5:
 
 Dopo l’entrata in vigore delle disposizioni rivedute del Codice civile svizzero del 5 ottobre 1984[^6], le disposizioni dell’articolo 5 del Protocollo addizionale n<sup>o</sup> 7 saranno applicate con riserva, da un lato, delle disposizioni di diritto federale concernenti il cognome coniugale (art. 160 CC[^7] e 8*a*tit. fin. CC) e, d’altro lato, di quelle concernenti l’acquisto della cittadinanza (art. 161, 134 cpv. 1, 149 cpv. 1 CC e 8*b*tit. fin. CC). Inoltre sono riservate talune disposizioni del diritto transitorio relative al regime matrimoniale (art. 9, 9*a*, 9*c*, 9*d*, 9*e*, 10 e 10*a*tit. fin. CC).
 
 [^1]: RU 1988 1596
-[^2]: Vedi RS 0.101.09 art. 2 n. 7
+[^2]: Vedi RS 0.101.09 art. 2 n. 7.
 [^3]: RS 0.101
 [^4]: Art. 1 cpv. 1 del DF del 20 mar. 1987 (RU 1988 1596).
 [^5]: RS 101
