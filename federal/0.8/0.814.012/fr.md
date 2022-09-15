@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accord de Paris du 12 décembre 2015 (Accord sur le climat)"
 lang: "fr"
-version: "2021-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20210223/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20210223-fr-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20220916/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20220916-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ RO **2017** 5735; FF **2017** 300
 
 Accord de Paris
 
-(Accord sur le climat)**<sup>[^1]</sup>**
+(Accord sur le climat)<sup>[^1]</sup>
 
 Conclu à Paris le 12 décembre 2015
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 6 octobre 2017
 
 Entré en vigueur pour la Suisse le 5 novembre 2017
 
-(Etat le 23 février 2021)
+(État le 16 septembre 2022)
 
 Les Parties au présent Accord,
 
@@ -454,7 +454,7 @@ Fait à Paris le douze décembre deux mille quinze.
 
 (Suivent les signatures)
 
-Champ d’application le 23 février 2021
+Champ d’application le 16 septembre 2022
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -542,6 +542,7 @@ Champ d’application le 23 février 2021
 | Îles Salomon* | 21 septembre | 2016 | 4 novembre | 2016 |
 | Inde* | 2 octobre | 2016 | 4 novembre | 2016 |
 | Indonésie | 31 octobre | 2016 | 30 novembre | 2016 |
+| Iraq | 1<sup>er</sup> novembre | 2021 | 1<sup>er</sup> décembre | 2021 |
 | Irlande | 4 novembre | 2016 | 4 décembre | 2016 |
 | Islande | 21 septembre | 2016 | 4 novembre | 2016 |
 | Israël* | 22 novembre | 2016 | 22 décembre | 2016 |
@@ -609,10 +610,12 @@ Champ d’application le 23 février 2021
 | République tchèque | 5 octobre | 2017 | 4 novembre | 2017 |
 | Roumanie | 1<sup>er</sup> juin | 2017 | 1<sup>er</sup> juillet | 2017 |
 | Royaume-Uni | 18 novembre | 2016 | 18 décembre | 2016 |
+| Jersey | 29 avril | 2022 | 29 avril | 2022 |
 | Russie* | 7 octobre | 2019 | 6 novembre | 2019 |
 | Rwanda | 6 octobre | 2016 | 5 novembre | 2016 |
 | Saint-Kitts-et-Nevis | 22 avril | 2016 | 4 novembre | 2016 |
 | Saint-Marin | 26 septembre | 2018 | 26 octobre | 2018 |
+| Saint-Siège* | 4 septembre | 2022 A | 4 octobre | 2022 |
 | Saint-Vincent-et-les Grenadines | 29 juin | 2016 | 4 novembre | 2016 |
 | Sainte-Lucie | 22 avril | 2016 | 4 novembre | 2016 |
 | Samoa | 22 avril | 2016 | 4 novembre | 2016 |
@@ -626,6 +629,7 @@ Champ d’application le 23 février 2021
 | Slovénie | 16 décembre | 2016 | 15 janvier | 2017 |
 | Somalie | 22 avril | 2016 | 4 novembre | 2016 |
 | Soudan | 2 août | 2017 | 1<sup>er</sup> septembre | 2017 |
+| Soudan du Sud | 23 février | 2021 | 25 mars | 2021 |
 | Sri Lanka | 21 septembre | 2016 | 4 novembre | 2016 |
 | Suisse | 6 octobre | 2017 | 5 novembre | 2017 |
 | Suède | 13 octobre | 2016 | 12 novembre | 2016 |
@@ -641,6 +645,7 @@ Champ d’application le 23 février 2021
 | Trinité-et-Tobago | 22 février | 2018 | 24 mars | 2018 |
 | Tunisie | 10 février | 2017 | 12 mars | 2017 |
 | Turkménistan | 20 octobre | 2016 | 19 novembre | 2016 |
+| Turquie* | 11 octobre | 2021 | 10 novembre | 2021 |
 | Tuvalu* | 22 avril | 2016 | 4 novembre | 2016 |
 | Ukraine | 19 septembre | 2016 | 4 novembre | 2016 |
 | Union européenne* | 5 octobre | 2016 | 4 novembre | 2016 |
