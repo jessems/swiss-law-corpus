@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)"
 short: "CEDH"
 lang: "fr"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220201-fr-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220916/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220916-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ RO **1974** 2151; FF **1974** I 1020
 
 Texte original
 
-Convention <br>de sauvegarde des droits de l’homme <br>et des libertés fondamentales**[^1]**
+Convention <br>de sauvegarde des droits de l’homme <br>et des libertés fondamentales[^1]
 
 Conclue à Rome le 4 novembre 1950 <br>Approuvée par l’Assemblée fédérale le 3 octobre 1974[^2] <br>Instrument de ratification déposé par la Suisse le 28 novembre 1974 <br>Entrée en vigueur pour la Suisse le 28 novembre 1974
 
-(Etat le 1<sup>er</sup> février 2022)
+(État le 16 septembre 2022)
 
 Les Gouvernements signataires,<br>membres du Conseil de l’Europe,
 
@@ -216,7 +216,7 @@ La Cour se compose d’un nombre de juges égal à celui des Hautes Parties cont
 
 ###### Art. 25[^9] Assemblée plénière[^10]
 
-La Cour réunie en Assemblée plénière
+La Cour réunie en Assemblée plénière:
 
 - a) élit, pour une durée de trois ans, son président et un ou deux vice-présidents; ils sont rééligibles;
 - b) constitue des Chambres pour une période déterminée;
@@ -296,7 +296,9 @@ La Cour peut être saisie d’une requête par toute personne physique, toute or
 
 <sup>1.</sup> La Cour ne peut être saisie qu’après l’épuisement des voies de recours internes, tel qu’il est entendu selon les principes de droit international généralement reconnus, et dans un délai de quatre[^22] mois à partir de la date de la décision interne définitive.
 
-<sup>2.</sup> La Cour ne retient aucune requête individuelle introduite en application de l’art. 34, lorsque
+<sup>2.</sup>
+
+La Cour ne retient aucune requête individuelle introduite en application de l’art. 34, lorsque:
 
 - a) elle est anonyme, ou
 - b) elle est essentiellement la même qu’une requête précédemment examinée par la Cour ou déjà soumise à une autre instance internationale d’enquête ou de règlement, et si elle ne contient pas de faits nouveaux.
@@ -320,7 +322,9 @@ La Cour déclare irrecevable toute requête individuelle introduite en applicati
 
 ###### Art. 37 Radiation
 
-<sup>1.</sup> À tout moment de la procédure, la Cour peut décider de rayer une requête du rôle lorsque les circonstances permettent de conclure
+<sup>1.</sup>
+
+À tout moment de la procédure, la Cour peut décider de rayer une requête du rôle lorsque les circonstances permettent de conclure:
 
 - a) que le requérant n’entend plus la maintenir, ou
 - b) que le litige a été résolu, ou
@@ -370,7 +374,9 @@ Les arrêts des Chambres deviennent définitifs conformément aux dispositions d
 
 <sup>1.</sup> L’arrêt de la Grande Chambre est définitif.
 
-<sup>2.</sup> L’arrêt d’une Chambre devient définitif
+<sup>2.</sup>
+
+L’arrêt d’une Chambre devient définitif:
 
 - a) lorsque les parties déclarent qu’elles ne demanderont pas le renvoi de l’affaire devant la Grande Chambre, ou
 - b) trois mois après la date de l’arrêt, si le renvoi de l’affaire devant la Grande Chambre n’a pas été demandé, ou
@@ -474,17 +480,17 @@ Les Hautes Parties contractantes renoncent réciproquement, sauf compromis spéc
 
 <sup>2.</sup> L’Union européenne peut adhérer à la présente Convention.[^32]
 
-3.[^33] La présente Convention entrera en vigueur après le dépôt de dix instruments de ratification.
+<sup>3.</sup> La présente Convention entrera en vigueur après le dépôt de dix instruments de ratification.[^33]
 
-4.[^34] Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
+<sup>4.</sup> Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.[^34]
 
-5.[^35] Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
+<sup>5.</sup> Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.[^35]
 
 Fait à Rome, le 4 novembre 1950, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera des copies certifiées conformes à tous les signataires.
 
 (Suivent les signatures)
 
-Champ d’application le 23 février 2012
+Champ d’application le 16 septembre 2022
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -514,36 +520,36 @@ Champ d’application le 23 février 2012
 | Liechtenstein* | 8 septembre | 1982 | 8 septembre | 1982 |
 | Lituanie | 20 juin | 1995 | 20 juin | 1995 |
 | Luxembourg | 3 septembre | 1953 | 3 septembre | 1953 |
-| Macédoine | 10 avril | 1997 | 10 avril | 1997 |
+| Macédoine du Nord | 10 avril | 1997 | 10 avril | 1997 |
 | Malte* | 23 janvier | 1967 | 23 janvier | 1967 |
 | Moldova* | 12 septembre | 1997 | 12 septembre | 1997 |
 | Monaco* | 30 novembre | 2005 | 30 novembre | 2005 |
-| Monténégro<sup>a</sup> | 3 mars | 2004 | 6 juin | 2006 |
+| Monténégro <sup>a</sup> | 3 mars | 2004 | 6 juin | 2006 |
 | Norvège | 15 janvier | 1952 | 3 septembre | 1953 |
 | Pays-Bas | 31 août | 1954 | 31 août | 1954 |
-| [tab]Curaçao<sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
-| [tab]Partie caraïbe (Bonaire, <br>Sint Eustatius et Saba)<sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
-| [tab]Sint Maarten<sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
+| Aruba <sup>b</sup> | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
+| Curaçao <sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) <sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
+| Sint Maarten <sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
 | Pologne | 19 janvier | 1993 | 19 janvier | 1993 |
 | Portugal* | 9 novembre | 1978 | 9 novembre | 1978 |
+| République tchèque* | 18 mars | 1992 | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 20 juin | 1994 | 20 juin | 1994 |
 | Royaume-Uni* | 8 mars | 1951 | 3 septembre | 1953 |
-| [tab]Akrotiri et Dhekelia<sup>*</sup> <sup>c</sup> | 1<sup>er</sup> avril | 2004 | 1<sup>er</sup> mai | 2004 |
-| [tab]Anguilla<sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Bermudes <sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Géorgie du Sud et Îles Sandwich du Sud <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Gibraltar <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Guernesey<sup>f</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Île de Man<sup>g</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Îles Cayman<sup>f</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Îles Falkland<sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Îles Turques et Caïques<sup>h</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Îles Vierges britanniques<sup>i</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Jersey<sup>j</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Montserrat<sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Sainte-Hélène et dépendances (Ascension et Tristan da <br>Cunha)<sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| République tchèque* | 18 mars | 1992 | 1<sup>er</sup> janvier | 1993 |
-| Russie* | 5 mai | 1998 | 5 mai | 1998 |
+| Akrotiri et Dhekelia<sup>*</sup> <sup>c</sup> | 1<sup>er</sup> avril | 2004 | 1<sup>er</sup> mai | 2004 |
+| Anguilla <sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Bermudes <sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Géorgie du Sud et Îles Sandwich<br> du Sud <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Gibraltar <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Guernesey <sup>f</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Île de Man <sup>g</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Îles Cayman <sup>f</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Îles Falkland <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Îles Turques et Caïques <sup>h</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Îles Vierges britanniques <sup>i</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Jersey <sup>j</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Montserrat <sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| Sainte-Hélène et dépendances<br> Ascension et Tristan da <br> Cunha) <sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
 | Saint-Marin* | 22 mars | 1989 | 22 mars | 1989 |
 | Serbie | 3 mars | 2004 | 3 mars | 2004 |
 | Slovaquie* | 18 mars | 1992 | 1<sup>er</sup> janvier | 1993 |
@@ -552,9 +558,9 @@ Champ d’application le 23 février 2012
 | Suisse | 28 novembre | 1974 | 28 novembre | 1974 |
 | Turquie | 18 mai | 1954 | 18 mai | 1954 |
 | Ukraine* | 11 septembre | 1997 | 11 septembre | 1997 |
-| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès la Direction du droit international public (DDIP), Section des traités internationaux, <br>3003 Berne.<sup>a</sup> Le 9 mai 2007 lors de sa 994<sup>e</sup> bis session le Comité des ministres du Conseil de l’Europe a décidé de considérer Monténegro comme État partie à cette Convention à partir du 6 juin 2006. Les signature et ratification sont celles de la «Serbie et Monténegro».<sup>b</sup> Renouvellement de la déclaration d’application au titre de l’art. 56.c Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> mai 2004.d Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 22 nov. 2010.e Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2006.f Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 23 fév. 2006.g Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> juin 2003.h Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 oct. 2009.i Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 25 sept. 2009.<sup>j</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2001. |  |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès la Direction du droit international public (DDIP), Section des traités internationaux, <br>3003 Berne.<sup>a</sup> Le 9 mai 2007 lors de sa 994<sup>e</sup> bis session le Comité des ministres du Conseil de l’Europe a décidé de considérer Monténegro comme État partie à cette Convention à partir du 6 juin 2006. Les signature et ratification sont celles de la «Serbie et Monténegro».<sup>b</sup> Renouvellement de la déclaration d’application au titre de l’art. 56.<sup>c</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> mai 2004.<sup>d</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 22 nov. 2010.<sup>e</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2006.<sup>f</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 23 fév. 2006.<sup>g</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> juin 2003.<sup>h</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 oct. 2009.<sup>i</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 25 sept. 2009.<sup>j</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2001. |  |  |  |  |
 
-[^1]: Les Am. du 13 mai 2004 (RS 0.101.094; RO 2009 3067) et du 24 juin 2013 (RS 0.101.95; RO 2021 461) ont été insérés dans le Prot. Ces Am. ne régissent que les rapports entre les États les ayant ratifiés. Voir par conséquent leurs champs d’application dans les textes RS cités entre parenthèse.
+[^1]: Les Am. du 13 mai 2004 (RS 0.101.094; RO 2009 3067) et du 24 juin 2013 (RS 0.101.095; RO 2021 461) ont été insérés dans le Prot. Ces Am. ne régissent que les rapports entre les États les ayant ratifiés. Voir par conséquent leurs champs d’application dans les textes RS cités entre parenthèse.
 [^2]: Art. 1 al. 1 let. a de l’AF du 3 oct. 1974 (RO 1974 2148)
 [^3]: Considérant introduit par l’art. 1 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et en vigueur pour la Suisse depuis le 1er août 2021 (RO 2021 461; FF 2015 2137).
 [^4]: Nouvelle teneur selon l’art. 1 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).

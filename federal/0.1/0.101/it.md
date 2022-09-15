@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)"
 short: "CEDU"
 lang: "it"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220201-it-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220916/it/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220916-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,11 @@ RU **1974** 2151; FF **1974** I 1008
 
 Traduzione
 
-Convenzione per la salvaguardia dei diritti <br>dell’uomo e delle libertà fondamentali**[^1]**
+Convenzione per la salvaguardia dei diritti <br>dell’uomo e delle libertà fondamentali[^1]
 
-Conchiusa a Roma il 4 novembre 1950
+Conchiusa a Roma il 4 novembre 1950<br>Approvata dall’Assemblea federale il 3 ottobre 1974[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 28 novembre 1974<br>Entrata in vigore per la Svizzera il 28 novembre 1974
 
-Approvata dall’Assemblea federale il 3 ottobre 1974[^2]
-
-Istrumento di ratificazione depositato dalla Svizzera il 28 novembre 1974
-
-Entrata in vigore per la Svizzera il 28 novembre 1974
-
-(Stato 1° febbraio 2022)
+(Stato 16 settembre 2022)
 
 I Governi firmatari, Membri del Consiglio dell’Europa,
 
@@ -496,7 +490,7 @@ Fatto a Roma, il 4 novembre 1950 in francese e in inglese, le due versioni facen
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 23 febbraio 2012
+Campo d’applicazione il 16 settembre 2022
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -525,15 +519,16 @@ Campo d’applicazione il 23 febbraio 2012
 | Liechtenstein<sup>*</sup> | 8 settembre | 1982 | 8 settembre | 1982 |
 | Lituania | 20 giugno | 1995 | 20 giugno | 1995 |
 | Lussemburgo | 3 settembre | 1953 | 3 settembre | 1953 |
-| Macedonia | 10 aprile | 1997 | 10 aprile | 1997 |
+| Macedonia del Nord | 10 aprile | 1997 | 10 aprile | 1997 |
 | Malta<sup>*</sup> | 23 gennaio | 1967 | 23 gennaio | 1967 |
 | Moldova<sup>*</sup> | 12 settembre | 1997 | 12 settembre | 1997 |
 | Monaco<sup>*</sup> | 30 novembre | 2005 | 30 novembre | 2005 |
 | Montenegro <sup>a</sup> | 3 marzo | 2004 | 6 giugno | 2006 |
 | Norvegia | 15 gennaio | 1952 | 3 settembre | 1953 |
 | Paesi Bassi | 31 agosto | 1954 | 31 agosto | 1954 |
+| [tab]Aruba <sup>b</sup> | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | [tab]Curaçao <sup>b</sup> | 1° dicembre | 1955 | 31 dicembre | 1955 |
-| [tab]Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>b</sup> | 1° dicembre | 1955 | 31 dicembre | 1955 |
+| [tab]Parte caraibica (Bonaire, Sant’Eustachio e Saba) <sup>e</sup> | 1° dicembre | 1955 | 31 dicembre | 1955 |
 | [tab]Sint Maarten <sup>b</sup> | 1° dicembre | 1955 | 31 dicembre | 1955 |
 | Polonia | 19 gennaio | 1993 | 19 gennaio | 1993 |
 | Portogallo<sup>*</sup> | 9 novembre | 1978 | 9 novembre | 1978 |
@@ -551,9 +546,8 @@ Campo d’applicazione il 23 febbraio 2012
 | [tab]IsoleVergini britanniche <sup>i</sup> | 23 ottobre | 1953 | 23 novembre | 1953 |
 | [tab]Jersey <sup>j</sup> | 23 ottobre | 1953 | 23 novembre | 1953 |
 | [tab]Montserrat <sup>d</sup> | 23 ottobre | 1953 | 23 novembre | 1953 |
-| [tab]Sant’Elena e dipendenze <br>(Ascension e Tristan <br>da Cunha)<sup>d</sup> | 23 ottobre | 1953 | 23 novembre | 1953 |
+| [tab]Sant’Elena e dipendenze <br>(Ascension e Tristan <br>da Cunha) <sup>d</sup> | 23 ottobre | 1953 | 23 novembre | 1953 |
 | Romania | 20 giugno | 1994 | 20 giugno | 1994 |
-| Russia<sup>*</sup> | 5 maggio | 1998 | 5 maggio | 1998 |
 | San Marino<sup>*</sup> | 22 marzo | 1989 | 22 marzo | 1989 |
 | Serbia | 3 marzo | 2004 | 3 marzo | 2004 |
 | Slovacchia<sup>*</sup> | 18 marzo | 1992 | 1° gennaio | 1993 |
@@ -566,13 +560,13 @@ Campo d’applicazione il 23 febbraio 2012
 | Ungheria | 5 novembre | 1992 | 5 novembre | 1992 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Il 9 mag. 2007 nella sua 994 (bis) sessione il comitato dei Ministri del Consiglio di Europa a deciso considerare il Montenegro come Stato parte a questa Conv. con effetto dal 6 giu. 2006. Le firma e ratificazione sono quelle della «Serbia e Montenegro». |  |  |  |  |
-| <sup>b</sup> Dichiarazione d'applicazione giusta l'art. 56. |  |  |  |  |
-| <sup>c</sup>Dichiarazione d'accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 1° mag. 2004. |  |  |  |  |
-| <sup>d</sup>Dichiarazione d'accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 22 nov. 2010. |  |  |  |  |
-| e Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 14 gen. 2006. |  |  |  |  |
-| <sup>f</sup>Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 23 feb. 2006. |  |  |  |  |
-| <sup>g</sup>Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 1° giu. 2003. |  |  |  |  |
-| <sup>h</sup>Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 14 ott. 2009. |  |  |  |  |
+| <sup>b</sup> Dichiarazione d’applicazione giusta l'art. 56. |  |  |  |  |
+| <sup>c</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 1° mag. 2004. |  |  |  |  |
+| <sup>d</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 22 nov. 2010. |  |  |  |  |
+| <sup>e</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 14 gen. 2006. |  |  |  |  |
+| <sup>f</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 23 feb. 2006. |  |  |  |  |
+| <sup>g</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 1° giu. 2003. |  |  |  |  |
+| <sup>h</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 14 ott. 2009. |  |  |  |  |
 | <sup>i</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56, dal 25 set. 2009. |  |  |  |  |
 | <sup>j</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 14 gen. 2001. |  |  |  |  |
 
