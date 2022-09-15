@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Internationales Übereinkommen vom 20. Dezember 2006 zum Schutz aller Personen vor dem Verschwindenlassen"
 lang: "de"
-version: "2021-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20210906/de/xml/fedlex-data-admin-ch-eli-cc-2016-757-20210906-de-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20220916/de/xml/fedlex-data-admin-ch-eli-cc-2016-757-20220916-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 2. Dezember 2016
 
 In Kraft getreten für die Schweiz am 1. Januar 2017
 
-(Stand am 6. September 2021)
+(Stand am 16. September 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -487,7 +487,7 @@ Dieses Übereinkommen lässt die Bestimmungen des humanitären Völkerrechts ein
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. September 2021
+Geltungsbereich am 16. September 2022
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -503,6 +503,7 @@ Geltungsbereich am 6. September 2021
 | Burkina Faso | 3. Dezember | 2009 | 23. Dezember | 2010 |
 | Chile | 8. Dezember | 2009 | 23. Dezember | 2010 |
 | Costa Rica | 16. Februar | 2012 | 17. März | 2012 |
+| Dänemark <sup>a</sup> | 13. Januar | 2022 | 12. Februar | 2022 |
 | Deutschland* ** | 24. September | 2009 | 23. Dezember | 2010 |
 | Dominica | 13. Mai | 2019 B | 12. Juni | 2019 |
 | Ecuador | 20. Oktober | 2009 | 23. Dezember | 2010 |
@@ -518,9 +519,11 @@ Geltungsbereich am 6. September 2021
 | Kambodscha | 27. Juni | 2013 B | 27. Juli | 2013 |
 | Kasachstan | 27. Februar | 2009 B | 23. Dezember | 2010 |
 | Kolumbien | 11. Juli | 2012 | 10. August | 2012 |
+| Kroatien | 31. Januar | 2022 | 2. März | 2022 |
 | Kuba* | 2. Februar | 2009 | 23. Dezember | 2010 |
 | Lesotho | 6. Dezember | 2013 | 5. Januar | 2014 |
 | Litauen | 14. August | 2013 | 13. September | 2013 |
+| Luxemburg | 1. April | 2022 | 1. Mai | 2022 |
 | Malawi | 14. Juli | 2017 B | 13. August | 2017 |
 | Mali | 1. Juli | 2009 | 23. Dezember | 2010 |
 | Malta | 27. März | 2015 | 26. April | 2015 |
@@ -531,7 +534,7 @@ Geltungsbereich am 6. September 2021
 | Montenegro | 20. September | 2011 | 20. Oktober | 2011 |
 | Niederlande** | 23. März | 2011 | 22. April | 2011 |
 | Aruba | 21. Dezember | 2017 | 21. Dezember | 2017 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 23. März | 2011 | 22. April | 2011 |
+| Karibische Gebiete <br> (Bonaire, Sint Eustatius und Saba) | 23. März | 2011 | 22. April | 2011 |
 | Niger | 24. Juli | 2015 | 23. August | 2015 |
 | Nigeria | 27. Juli | 2009 B | 23. Dezember | 2010 |
 | Norwegen* | 22. August | 2019 | 21. September | 2019 |
@@ -548,6 +551,7 @@ Geltungsbereich am 6. September 2021
 | Serbien | 18. Mai | 2011 | 17. Juni | 2011 |
 | Seychellen | 18. Januar | 2017 B | 17. Februar | 2017 |
 | Slowakei | 15. Dezember | 2014 | 14. Januar | 2015 |
+| Slowenien | 15. Dezember | 2021 | 14. Januar | 2022 |
 | Spanien | 24. September | 2009 | 23. Dezember | 2010 |
 | Sri Lanka | 25. Mai | 2016 | 24. Juni | 2016 |
 | Sudan* | 10. August | 2021 B | 9. September | 2021 |
@@ -557,7 +561,7 @@ Geltungsbereich am 6. September 2021
 | Ukraine* | 14. August | 2015 B | 13. September | 2015 |
 | Uruguay | 4. März | 2009 | 23. Dezember | 2010 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 B | 10. November | 2016 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
 Erklärungen
 
@@ -569,7 +573,7 @@ Erklärungen
 
 # Staaten, die nach Artikel 31 und 32 des Übereinkommens erklärt haben, die Zuständigkeit des Ausschusses zur Entgegennahme und Prüfung von Mitteilungen anzuerkennen
 
-| Albanien Argentinien Belgien Bosnien und Herzegowina Chile Deutschland Ecuador Frankreich Japan (Art. 32) Litauen Mali Mexiko (Art. 31) Montenegro | Niederlande und Karibische Gebiete <br> (Bonaire, Sint Eustatius und Saba) Österreich Peru (Art. 31) Portugal Schweiz Serbien Slowakei Spanien Sri Lanka (Art. 32) Tschechische Republik Ukraine Uruguay |
+| Albanien Argentinien Belgien Bosnien und Herzegowina Chile Deutschland Ecuador Frankreich Japan (Art. 32) Kolumbien (Art. 31) Kroatien Litauen Mali Mexiko (Art. 31) Montenegro | Niederlande und Karibische Gebiete <br> (Bonaire, Sint Eustatius und Saba) Österreich Peru (Art. 31) Portugal Schweiz Serbien Slowakei Slowenien Spanien Sri Lanka (Art. 32) Tschechische Republik Ukraine Uruguay |
 |---|---|
 
 [^1]: AS 2016 4687
