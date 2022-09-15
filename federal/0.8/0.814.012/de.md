@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen)"
 lang: "de"
-version: "2021-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20210223/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20210223-de-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20220916/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20220916-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 6. Oktober 2017
 
 In Kraft getreten für die Schweiz am 5. November 2017
 
-(Stand am 23. Februar 2021)
+(Stand am 16. September 2022)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -453,7 +453,7 @@ Geschehen zu Paris am 12. Dezember 2015.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2021
+Geltungsbereich am 16. September 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -518,9 +518,11 @@ Geltungsbereich am 23. Februar 2021
 | Guinea-Bissau | 22. Oktober | 2018 | 21. November | 2018 |
 | Guyana | 20. Mai | 2016 | 4. November | 2016 |
 | Haiti | 31. Juli | 2017 | 30. August | 2017 |
+| Heiliger Stuhl* | 4. September | 2022 B | 4. Oktober | 2022 |
 | Honduras | 21. September | 2016 | 4. November | 2016 |
 | Indien* | 2. Oktober | 2016 | 4. November | 2016 |
 | Indonesien | 31. Oktober | 2016 | 30. November | 2016 |
+| Irak | 1. November | 2021 | 1. Dezember | 2021 |
 | Irland | 4. November | 2016 | 4. Dezember | 2016 |
 | Island | 21. September | 2016 | 4. November | 2016 |
 | Israel* | 22. November | 2016 | 22. Dezember | 2016 |
@@ -622,6 +624,7 @@ Geltungsbereich am 23. Februar 2021
 | St. Vincent und die Grenadinen | 29. Juni | 2016 | 4. November | 2016 |
 | Südafrika | 1. November | 2016 | 1. Dezember | 2016 |
 | Sudan | 2. August | 2017 | 1. September | 2017 |
+| Südsudan | 23. Februar | 2021 | 25. März | 2021 |
 | Suriname | 13. Februar | 2019 | 15. März | 2019 |
 | Syrien | 13. November | 2017 B | 13. Dezember | 2017 |
 | Tadschikistan | 22. März | 2017 | 21. April | 2017 |
@@ -634,6 +637,7 @@ Geltungsbereich am 23. Februar 2021
 | Tschad | 12. Januar | 2017 | 11. Februar | 2017 |
 | Tschechische Republik | 5. Oktober | 2017 | 4. November | 2017 |
 | Tunesien | 10. Februar | 2017 | 12. März | 2017 |
+| Türkei* | 11. Oktober | 2021 | 10. November | 2021 |
 | Turkmenistan | 20. Oktober | 2016 | 19. November | 2016 |
 | Tuvalu* | 22. April | 2016 | 4. November | 2016 |
 | Uganda | 21. September | 2016 | 4. November | 2016 |
@@ -646,10 +650,11 @@ Geltungsbereich am 23. Februar 2021
 | Vereinigte Arabische Emirate | 21. September | 2016 | 4. November | 2016 |
 | Vereinigte Staaten | 20. Januar | 2021 | 19. Februar | 2021 |
 | Vereinigtes Königreich | 18. November | 2016 | 18. Dezember | 2016 |
+| Jersey | 29. April | 2022 | 29. April | 2022 |
 | Vietnam | 3. November | 2016 | 3. Dezember | 2016 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 | 10. November | 2016 |
 | Zypern | 4. Januar | 2017 | 3. Februar | 2017 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Groenland.<sup>b</sup> Das Abkommen gilt nicht für Tokelau.<sup>c</sup> Für den europäischen Teil der Niederlande. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Grönland.<sup>b</sup> Das Abkommen gilt nicht für Tokelau.<sup>c</sup> Für den europäischen Teil der Niederlande. |  |  |  |  |
 
 [^1]: Amtliche deutsche Übersetzung des Originaltexts.
 [^2]: Berichtigung vom 8. Dez. 2020 (AS 2020 5373).
