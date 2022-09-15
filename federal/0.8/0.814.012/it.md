@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima)"
 lang: "it"
-version: "2021-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20210223/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20210223-it-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20220916/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20220916-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,17 +17,11 @@ RU **2017** 5735; FF **2017** 265
 
 Accordo di Parigi
 
-(Accordo sul clima)**[^1]**
+(Accordo sul clima)[^1]
 
-Concluso a Parigi il 12 dicembre 2015
+Concluso a Parigi il 12 dicembre 2015<br>Approvato dall’Assemblea federale il 16 giugno 2017[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 6 ottobre 2017<br>Entrato in vigore per la Svizzera il 5 novembre 2017
 
-Approvato dall’Assemblea federale il 16 giugno 2017[^2]
-
-Ratificato con strumenti depositati dalla Svizzera il 6 ottobre 2017
-
-Entrato in vigore per la Svizzera il 5 novembre 2017
-
-(Stato 23 febbraio 2021)
+(Stato 16 settembre 2022)
 
 Le Parti del presente Accordo,
 
@@ -453,9 +447,9 @@ Fatto a Parigi, il 12 dicembre 2015.
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 febbraio 2021
+Campo d’applicazione il 16 settembre 2022
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 15 febbraio | 2017 | 17 marzo | 2017 |
 | Albania | 21 settembre | 2016 | 4 novembre | 2016 |
@@ -539,6 +533,7 @@ Campo d’applicazione il 23 febbraio 2021
 | Honduras | 21 settembre | 2016 | 4 novembre | 2016 |
 | India* | 2 ottobre | 2016 | 4 novembre | 2016 |
 | Indonesia | 31 ottobre | 2016 | 30 novembre | 2016 |
+| Iraq | 1° novembre | 2021 | 1° dicembre | 2021 |
 | Irlanda | 4 novembre | 2016 | 4 dicembre | 2016 |
 | Islanda | 21 settembre | 2016 | 4 novembre | 2016 |
 | Isole Cook* | 1° settembre | 2016 | 4 novembre | 2016 |
@@ -599,6 +594,7 @@ Campo d’applicazione il 23 febbraio 2021
 | Portogallo | 5 ottobre | 2016 | 4 novembre | 2016 |
 | Qatar | 23 giugno | 2017 | 23 luglio | 2017 |
 | Regno Unito | 18 novembre | 2016 | 18 dicembre | 2016 |
+| Jersey | 29 aprile | 2022 | 29 aprile | 2022 |
 | Repubblica Ceca | 5 ottobre | 2017 | 4 novembre | 2017 |
 | Repubblica Centrafricana | 11 ottobre | 2016 | 10 novembre | 2016 |
 | Repubblica Dominicana | 21 settembre | 2017 | 21 ottobre | 2017 |
@@ -610,6 +606,7 @@ Campo d’applicazione il 23 febbraio 2021
 | Saint Vincent e Grenadine | 29 giugno | 2016 | 4 novembre | 2016 |
 | Samoa | 22 aprile | 2016 | 4 novembre | 2016 |
 | San Marino | 26 settembre | 2018 | 26 ottobre | 2018 |
+| Santa Sede* | 4 settembre | 2022 A | 4 ottobre | 2022 |
 | São Tomé e Príncipe | 2 novembre | 2016 | 2 dicembre | 2016 |
 | Seicelle | 29 aprile | 2016 | 4 novembre | 2016 |
 | Senegal | 21 settembre | 2016 | 4 novembre | 2016 |
@@ -625,6 +622,7 @@ Campo d’applicazione il 23 febbraio 2021
 | Stati Uniti | 20 gennaio | 2021 | 19 febbraio | 2021 |
 | Sudafrica | 1° novembre | 2016 | 1° dicembre | 2016 |
 | Sudan | 2 agosto | 2017 | 1° settembre | 2017 |
+| Sudan del Sud | 23 febbraio | 2021 | 25 marzo | 2021 |
 | Suriname | 13 febbraio | 2019 | 15 marzo | 2019 |
 | Svezia | 13 ottobre | 2016 | 12 novembre | 2016 |
 | Svizzera | 6 ottobre | 2017 | 5 novembre | 2017 |
@@ -636,6 +634,7 @@ Campo d’applicazione il 23 febbraio 2021
 | Tonga | 21 settembre | 2016 | 4 novembre | 2016 |
 | Trinidad e Tobago | 22 febbraio | 2018 | 24 marzo | 2018 |
 | Tunisia | 10 febbraio | 2017 | 12 marzo | 2017 |
+| Turchia* | 11 ottobre | 2021 | 10 novembre | 2021 |
 | Turkmenistan | 20 ottobre | 2016 | 19 novembre | 2016 |
 | Tuvalu* | 22 aprile | 2016 | 4 novembre | 2016 |
 | Ucraina | 19 settembre | 2016 | 4 novembre | 2016 |
@@ -649,7 +648,7 @@ Campo d’applicazione il 23 febbraio 2021
 | Vietnam | 3 novembre | 2016 | 3 dicembre | 2016 |
 | Zambia | 9 dicembre | 2016 | 8 gennaio | 2017 |
 | Zimbabwe | 7 agosto | 2017 | 6 settembre | 2017 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> L’Acc. non si applica alla Groenlandia. |  |  |  |  |
 | <sup>b</sup> L’Acc. si applica a Tokelau. |  |  |  |  |
 | <sup>c</sup> Per il territorio europeo dei Paesi Bassi. |  |  |  |  |
