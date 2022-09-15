@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)"
 short: "EMRK"
 lang: "de"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220201/de/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220201-de-xml-1.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220916/de/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220916-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 AS **1974** 2151; BBl **1974** I 1035
 
-Übersetzung aus dem englischen und französischen Originaltext*[^1]*
+Übersetzung aus dem englischen und französischen Originaltext[^1]
 
-Konvention <br>zum Schutze der Menschenrechte <br>und Grundfreiheiten**[^2]**
+Konvention <br>zum Schutze der Menschenrechte <br>und Grundfreiheiten[^2]
 
 Abgeschlossen in Rom am 4. November 1950
 
@@ -26,7 +26,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 28. November 1974
 
 In Kraft getreten für die Schweiz am 28. November 1974
 
-(Stand am 1. Februar 2022)
+(Stand am 16. September 2022)
 
 Die Unterzeichnerregierungen, Mitglieder des Europarats –
 
@@ -54,7 +54,9 @@ Die Hohen Vertragsparteien sichern allen ihrer Hoheitsgewalt unterstehenden Pers
 
 <sup>(1)</sup> Das Recht jedes Menschen auf Leben wird gesetzlich geschützt. Niemand darf absichtlich getötet werden, ausser durch Vollstreckung eines Todesurteils, das ein Gericht wegen eines Verbrechens verhängt hat, für das die Todesstrafe gesetzlich vorgesehen ist.
 
-<sup>(2)</sup> Eine Tötung wird nicht als Verletzung dieses Artikels betrachtet, wenn sie durch eine Gewaltanwendung verursacht wird, die unbedingt erforderlich ist, um
+<sup>(2)</sup>
+
+Eine Tötung wird nicht als Verletzung dieses Artikels betrachtet, wenn sie durch eine Gewaltanwendung verursacht wird, die unbedingt erforderlich ist, um:
 
 - a) jemanden gegen rechtswidrige Gewalt zu verteidigen;
 - b) jemanden rechtmässig festzunehmen oder jemanden, dem die Freiheit rechtmässig entzogen ist, an der Flucht zu hindern;
@@ -70,7 +72,9 @@ Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Beha
 
 <sup>(2)</sup> Niemand darf gezwungen werden, Zwangs‑ oder Pflichtarbeit zu verrichten.
 
-<sup>(3)</sup> Nicht als Zwangs‑ oder Pflichtarbeit im Sinne dieses Artikels gilt
+<sup>(3)</sup>
+
+Nicht als Zwangs‑ oder Pflichtarbeit im Sinne dieses Artikels gilt:
 
 - a) eine Arbeit, die üblicherweise von einer Person verlangt wird, der unter den Voraussetzungen des Artikels 5 die Freiheit entzogen oder die bedingt entlassen worden ist;
 - b) eine Dienstleistung militärischer Art oder eine Dienstleistung, die an die Stelle des im Rahmen der Wehrpflicht zu leistenden Dienstes tritt, in Ländern, wo die Dienstverweigerung aus Gewissensgründen anerkannt ist;
@@ -200,7 +204,7 @@ Die Zahl der Richter des Gerichtshofs entspricht derjenigen der Hohen Vertragspa
 
 <sup>(1)</sup> Die Richter werden von der Parlamentarischen Versammlung für jede Hohe Vertragspartei mit der Mehrheit der abgegebenen Stimmen aus einer Liste von drei Kandidaten gewählt, die von der Hohen Vertragspartei vorgeschlagen werden.
 
-<sup>(2)</sup> ...[^8]
+<sup>(2)</sup> …[^8]
 
 ###### Art. 23[^9] Amtszeit und Entlassung
 
@@ -218,7 +222,7 @@ Die Zahl der Richter des Gerichtshofs entspricht derjenigen der Hohen Vertragspa
 
 ###### Art. 25[^11] Plenum[^12]
 
-Das Plenum des Gerichtshofs
+Das Plenum des Gerichtshofs:
 
 - a) wählt seinen Präsidenten und einen oder zwei Vizepräsidenten für drei Jahre; ihre Wiederwahl ist zulässig;
 - b) bildet Kammern für einen bestimmten Zeitraum;
@@ -266,11 +270,11 @@ Ein Ausschuss, der mit einer nach Artikel 34 erhobenen Beschwerde befasst wird, 
 
 <sup>(2)</sup> Eine Kammer entscheidet über die Zulässigkeit und Begründetheit der nach Artikel 33 erhobenen Staatenbeschwerden. Die Entscheidung über die Zulässigkeit ergeht gesondert, sofern der Gerichtshof in Ausnahmefällen nicht anders entscheidet.[^18]
 
-<sup>(3)</sup> ...[^19]
+<sup>(3)</sup> …[^19]
 
 ###### Art. 30 Abgabe der Rechtssache an die Grosse Kammer
 
-Wirft eine bei einer Kammer anhängige Rechtssache eine schwerwiegende Frage der Auslegung dieser Konvention oder der Protokolle dazu auf oder kann die Entscheidung einer ihr vorliegenden Frage zu einer Abweichung von einem früheren Urteil des Gerichtshofs führen, so kann die Kammer diese Sache jederzeit, bevor sie ihr Urteil gefällt hat, an die Grosse Kammer abgeben, ...[^20].
+Wirft eine bei einer Kammer anhängige Rechtssache eine schwerwiegende Frage der Auslegung dieser Konvention oder der Protokolle dazu auf oder kann die Entscheidung einer ihr vorliegenden Frage zu einer Abweichung von einem früheren Urteil des Gerichtshofs führen, so kann die Kammer diese Sache jederzeit, bevor sie ihr Urteil gefällt hat, an die Grosse Kammer abgeben, …[^20].
 
 ###### Art. 31 Befugnisse der Grossen Kammer
 
@@ -298,7 +302,9 @@ Der Gerichtshof kann von jeder natürlichen Person, nichtstaatlichen Organisatio
 
 <sup>(1)</sup> Der Gerichtshof kann sich mit einer Angelegenheit erst nach Erschöpfung aller innerstaatlichen Rechtsbehelfe in Übereinstimmung mit den allgemein anerkannten Grundsätzen des Völkerrechts und nur innerhalb einer Frist von vier[^24] Monaten nach der endgültigen innerstaatlichen Entscheidung befassen.
 
-<sup>(2)</sup> Der Gerichtshof befasst sich nicht mit einer nach Artikel 34 erhobenen Individualbeschwerde, die
+<sup>(2)</sup>
+
+Der Gerichtshof befasst sich nicht mit einer nach Artikel 34 erhobenen Individualbeschwerde, die:
 
 - a) anonym ist oder
 - b) im Wesentlichen mit einer schon vorher vom Gerichtshof geprüften Beschwerde übereinstimmt oder schon einer anderen internationalen Untersuchungs‑ oder Vergleichsinstanz unterbreitet worden ist und keine neuen Tatsachen enthält.
@@ -308,7 +314,7 @@ Der Gerichtshof kann von jeder natürlichen Person, nichtstaatlichen Organisatio
 Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für unzulässig:
 
 - a) wenn er sie für unvereinbar mit dieser Konvention oder den Protokollen dazu, für offensichtlich unbegründet oder für missbräuchlich hält; oder
-- b)[^25] wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine Prüfung der Begründetheit der Beschwerde, ...[^26].
+- b)[^25] wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine Prüfung der Begründetheit der Beschwerde, …[^26].
 
 <sup>(4)</sup> Der Gerichtshof weist eine Beschwerde zurück, die er nach diesem Artikel für unzulässig hält. Er kann dies in jedem Stadium des Verfahrens tun.
 
@@ -322,7 +328,9 @@ Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für
 
 ###### Art. 37 Streichung von Beschwerden
 
-<sup>(1)</sup> Der Gerichtshof kann jederzeit während des Verfahrens entscheiden, eine Beschwerde in seinem Register zu streichen, wenn die Umstände Grund zur Annahme geben, dass
+<sup>(1)</sup>
+
+Der Gerichtshof kann jederzeit während des Verfahrens entscheiden, eine Beschwerde in seinem Register zu streichen, wenn die Umstände Grund zur Annahme geben, dass:
 
 - a) der Beschwerdeführer seine Beschwerde nicht weiterzuverfolgen beabsichtigt,
 - b) die Streitigkeit einer Lösung zugeführt worden ist oder
@@ -372,7 +380,9 @@ Urteile der Kammern werden nach Massgabe des Artikels 44 Absatz 2 endgültig.
 
 <sup>(1)</sup> Das Urteil der Grossen Kammer ist endgültig.
 
-<sup>(2)</sup> Das Urteil einer Kammer wird endgültig,
+<sup>(2)</sup>
+
+Das Urteil einer Kammer wird endgültig:
 
 - a) wenn die Parteien erklären, dass sie die Verweisung der Rechtssache an die Grosse Kammer nicht beantragen werden,
 - b) drei Monate nach dem Datum des Urteils, wenn nicht die Verweisung der Rechtssache an die Grosse Kammer beantragt worden ist, oder
@@ -486,7 +496,7 @@ Geschehen zu Rom am 4. November 1950 in englischer und französischer Sprache, w
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2012
+Geltungsbereich am 16. September 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -517,6 +527,7 @@ Geltungsbereich am 23. Februar 2012
 | Monaco* | 30. November | 2005 | 30. November | 2005 |
 | Montenegro <sup>a</sup> | 3. März | 2004 | 6. Juni | 2006 |
 | Niederlande | 31. August | 1954 | 31. August | 1954 |
+| Aruba <sup>b</sup> | 1. Januar | 1986 | 1. Januar | 1986 |
 | Curaçao <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
 | Sint Maarten <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
@@ -526,7 +537,6 @@ Geltungsbereich am 23. Februar 2012
 | Polen | 19. Januar | 1993 | 19. Januar | 1993 |
 | Portugal* | 9. November | 1978 | 9. November | 1978 |
 | Rumänien | 20. Juni | 1994 | 20. Juni | 1994 |
-| Russland* | 5. Mai | 1998 | 5. Mai | 1998 |
 | San Marino* | 22. März | 1989 | 22. März | 1989 |
 | Schweden | 4. Februar | 1952 | 3. September | 1953 |
 | Schweiz | 28. November | 1974 | 28. November | 1974 |
@@ -557,12 +567,12 @@ Geltungsbereich am 23. Februar 2012
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Der Ministerrat des Europarats hat anlässlich seiner 994(bis) Sitzung vom 9. Mai 2007 beschlossen, Montenegro mit Wirkung ab 6. Juni 2006 als Vertragspartei dieses Übereinkommens zu betrachten. Das Datum der Unterzeichnung und der Ratifikation ist jenes von «Serbien und Montenegro». |  |  |  |  |
 | <sup>b</sup> Anwendungserklärung nach Art. 56. |  |  |  |  |
-| <sup>c</sup>Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 1. Mai 2004. |  |  |  |  |
-| <sup>d</sup>Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 22. Nov. 2010. |  |  |  |  |
-| e Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 25. Sept. 2009. |  |  |  |  |
-| <sup>f</sup>Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 14. Jan. 2006. |  |  |  |  |
-| <sup>g</sup>Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 23. Febr. 2006. |  |  |  |  |
-| <sup>h</sup>Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 1. Juni 2003. |  |  |  |  |
+| <sup>c</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 1. Mai 2004. |  |  |  |  |
+| <sup>d</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 22. Nov. 2010. |  |  |  |  |
+| <sup>e</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 25. Sept. 2009. |  |  |  |  |
+| <sup>f</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 14. Jan. 2006. |  |  |  |  |
+| <sup>g</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 23. Febr. 2006. |  |  |  |  |
+| <sup>h</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 1. Juni 2003. |  |  |  |  |
 | <sup>i</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 14. Jan. 2001. |  |  |  |  |
 | <sup>j</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 14. Okt. 2009. |  |  |  |  |
 
