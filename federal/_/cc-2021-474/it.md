@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Ordinanza dell’USAV del 6 agosto 2021 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell’Unione europea, Islanda e Norvegia"
 lang: "it"
-version: "2022-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220903/it/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220903-it-xml-2.xml"
+version: "2022-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220916/it/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220916-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce provvedimenti contro la propagazione della <br>peste suina africana nel traffico con Stati membri dell’Unione europea, Islanda e Norvegia
 
-del 6 agosto 2021 (Stato 3 settembre 2022) (Stato 3 settembre 2022)
+del 6 agosto 2021 (Stato 16 settembre 2022) (Stato 16 settembre 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -98,7 +98,7 @@ Gli Stati membri dell’UE e le relative zone soggette a restrizioni secondo l�
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Regolamento <br>di esecuzione (UE) 2021/605 | Regolamento di esecuzione (UE) 2021/605 della Commissione, del 7 aprile 2021, che stabilisce misure speciali di controllo della peste suina africana, GU L 129 del 15.4.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2022/1413, GU L 217 del 22.8.2022, pag. 6 |
+| Regolamento <br>di esecuzione (UE) 2021/605 | Regolamento di esecuzione (UE) 2021/605 della Commissione, del 7 aprile 2021, che stabilisce misure speciali di controllo della peste suina africana, GU L 129 del 15.4.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2022/1460, GU L 229 del 5.9.2022, pag. 27 |
 
 Nell’allegato I del regolamento di esecuzione sopra citato, determinate zone negli Stati membri interessati sono suddivise in base al rischio di introduzione della peste suina africana nelle tre parti seguenti:
 
@@ -172,15 +172,7 @@ Slovacchia
 
 ## 2 Altre zone infette
 
-Gli Stati membri dell’UE nonché le zone infette secondo il regolamento delegato (UE) 2020/687[^14] ubicate al di fuori delle zone di cui al numero 1 sono stabiliti nella seguente decisione di esecuzione:
-
-| Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
-|---|---|
-| Decisione di esecuzione (UE) 2022/920 | Decisione di esecuzione (UE) 2022/920 della Commissione del 13 giugno 2022 relativa ad alcune misure di emergenza contro la peste suina africana in Italia, versione della GU L 159 del 14.6.2022, pag. 90 |
-
-Nei seguenti Stati membri dell’UE vi sono tali zone soggette a restrizioni:
-
-Italia
+Non vi sono Stati membri dell’UE con zone infette secondo il regolamento delegato (UE) 2020/687[^14] ubicate al di fuori delle zone di cui al numero 1.
 
 ## 3 Altre zone soggette a restrizioni
 
@@ -188,7 +180,6 @@ Gli Stati membri dell’UE nonché le zone soggette a restrizioni secondo il reg
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2022/921 | Decisione di esecuzione (UE) 2022/921 della Commissione del 13 giugno 2022 relativa ad alcune misure di emergenza contro la peste suina africana in Germania, versione della GU L 159 del 14.6.2022, pag. 94 |
 | Decisione di esecuzione (UE) 2022/1189 | Decisione di esecuzione (UE) 2022/1189 della Commissione, dell’8 luglio 2022, relativa ad alcune misure di emergenza contro la peste suina africana in Germania, versione della GU L 184 dell’11.7.2022, pag. 66 |
 
 Nei seguenti Stati membri dell’UE vi sono tali zone soggette a restrizioni:
@@ -198,8 +189,8 @@ Germania
 [^1]: RS 916.40
 [^2]: RS 916.443.11
 [^3]: RS 817.190
-[^4]: Nuovo testo giusta il n. I dell’O dell’USAV del 1° set. 2022, in vigore dal 3 set. 2022 (RU 2022 484).
-[^5]: Regolamento di esecuzione (UE) 2021/605 della Commissione del 7 aprile 2021 che stabilisce misure speciali di controllo della peste suina africana, GU L 129 del 15.4.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2022/1413, GU L 217 del 22.8.2022, pag. 6.
+[^4]: Nuovo testo giusta il n. I dell’O dell’USAV del 14 set. 2022, in vigore dal 16 set. 2022 (RU 2022 507).
+[^5]: Regolamento di esecuzione (UE) 2021/605 della Commissione del 7 aprile 2021 che stabilisce misure speciali di controllo della peste suina africana, GU L 129 del 15.4.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2022/1460, GU L 229 del 5.9.2022, pag. 27.
 [^6]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate; modificato dal regolamento delegato (UE) 2021/1140, GU L 247 del 13.7.2021, pag. 50
 [^7]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a.
 [^8]: Nuovo testo giusta il n. I dell’O dell’USAV del 14 gen. 2022, in vigore dal 15 gen. 2022 (RU 2022 9).
