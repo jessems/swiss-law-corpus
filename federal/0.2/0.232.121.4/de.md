@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2020-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20200828/de/xml/fedlex-data-admin-ch-eli-cc-2004-98-20200828-de-xml-1.xml"
+version: "2022-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20220920/de/xml/fedlex-data-admin-ch-eli-cc-2004-98-20220920-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 28. August 2020)
+(Stand am 20. September 2022)
 
 # Einleitende Bestimmungen
 
@@ -179,7 +179,7 @@ Jeder Angehörige eines Staats, der Vertragspartei ist, oder eines Mitgliedsstaa
 - i) wenn keine der in der internationalen Anmeldung bestimmten Vertragsparteien eine Erklärung nach Absatz 1 abgegeben hat, bei Ablauf der vorgeschriebenen Frist,
 - ii) wenn eine der in der internationalen Anmeldung bestimmten Vertragsparteien eine Erklärung nach Absatz 1 Buchstabe a abgegeben hat, bei Ablauf der in dieser Erklärung angegebenen Frist oder, sofern es mehr als eine bestimmte Vertragspartei gibt, bei Ablauf des kürzesten Zeitraums, der in den Erklärungen der Vertragsparteien angegeben ist.
 
-3) [*Handhabung von Gesuchen um Aufschub, bei denen ein Aufschub nach gelte**n**dem Recht nicht möglich ist*] Ist der Aufschub der Veröffentlichung beantragt worden und hat eine der in der internationalen Anmeldung bestimmten Vertragsparteien eine Erklärung nach Absatz 1 Buchstabe b abgegeben, wonach ein Aufschub der Veröffentlichung nach ihrem Recht nicht möglich ist,
+3) [*Handhabung von Gesuchen um Aufschub, bei denen ein Aufschub nach gelten**dem Recht nicht möglich ist*] Ist der Aufschub der Veröffentlichung beantragt worden und hat eine der in der internationalen Anmeldung bestimmten Vertragsparteien eine Erklärung nach Absatz 1 Buchstabe b abgegeben, wonach ein Aufschub der Veröffentlichung nach ihrem Recht nicht möglich ist,
 
 - i) so unterrichtet das Internationale Büro vorbehaltlich Ziffer ii den Anmelder hierüber; nimmt der Anmelder die Bestimmung dieser Vertragspartei nicht innerhalb der vorgeschriebenen Frist schriftlich zurück, so lässt das Internationale Büro das Gesuch um Aufschub der Veröffentlichung ausser acht;
 - ii) so lässt das Internationale Büro die Bestimmung dieser Vertragspartei ausser Acht und unterrichtet den Anmelder hierüber, wenn die internationale Anmeldung anstelle von Abbildungen des gewerblichen Musters oder Modells Exemplare des Musters enthält.
@@ -364,9 +364,9 @@ Die Vertragsparteien sind Mitglieder derselben Union wie die Staaten, die Vertra
 
 2) [*Generaldirektor*] Der Generaldirektor ist der höchste Beamte der Union und vertritt sie.
 
-3) [*Sonstige Sitzungen, die nicht im Rahmen von Tagungen der Versammlung stat**t**finden*] Alle von der Versammlung gebildeten Ausschüsse oder Arbeitsgruppen sowie alle anderen Sitzungen, in denen Angelegenheiten behandelt werden, die die Union betreffen, werden vom Generaldirektor einberufen.
+3) [*Sonstige Sitzungen, die nicht im Rahmen von Tagungen der Versammlung stattfinden*] Alle von der Versammlung gebildeten Ausschüsse oder Arbeitsgruppen sowie alle anderen Sitzungen, in denen Angelegenheiten behandelt werden, die die Union betreffen, werden vom Generaldirektor einberufen.
 
-4) [*Rolle des Internationalen Büros in der Versammlung und bei sonstigen Sitzu**n**gen*]
+4) [*Rolle des Internationalen Büros in der Versammlung und bei sonstigen Sitzun**gen*]
 
 - a) Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne Stimmrecht an allen Sitzungen der Versammlung und aller etwa von ihr gebildeten Ausschüsse oder Arbeitsgruppen teil sowie an allen sonstigen vom Generaldirektor unter der Schirmherrschaft des Verbands einberufenen Sitzungen.
 - b) Der Generaldirektor oder ein von ihm bestimmter Mitarbeiter ist von Amtes wegen Sekretär der Versammlung sowie der Ausschüsse, Arbeitsgruppen oder sonstiger in Buchstabe a genannter Sitzungen.
@@ -426,7 +426,7 @@ Die Vertragsparteien sind Mitglieder derselben Union wie die Staaten, die Vertra
 - b) Damit künftig das Erfordernis der Einstimmigkeit oder einer Mehrheit von vier Fünfteln für die Änderung einer Bestimmung, der Ausführungsordnung wegfällt, ist Einstimmigkeit erforderlich.
 - c) Um eine Bestimmung der Ausführungsordnung künftig dem Erfordernis der Einstimmigkeit oder einer Mehrheit von vier Fünfteln für deren Änderung zu unterstellen, ist eine Mehrheit von vier Fünfteln erforderlich.
 
-3) [*Mangelnde Übereinstimmung zwischen diesem Abkommen und der Ausfü**h**rungsordnung*] Im Falle mangelnder Übereinstimmung zwischen den Bestimmungen diese Abkommens und den Regeln der Ausführungsordnung haben die Bestimmungen des Abkommens Vorrang.
+3) [*Mangelnde Übereinstimmung zwischen diesem Abkommen und der Ausfüh**rungsordnung*] Im Falle mangelnder Übereinstimmung zwischen den Bestimmungen diese Abkommens und den Regeln der Ausführungsordnung haben die Bestimmungen des Abkommens Vorrang.
 
 # Kapitel III Revision und Änderung
 
@@ -506,7 +506,7 @@ Vorbehalte zu diesem Abkommen sind nicht gestattet.
 
 1) [*Beziehungen zwischen Staaten, die gleichzeitig diesem Abkommen und dem Abkommen in den Fassungen von 1934 oder 1960 angehören*] Die Staaten, die gleichzeitig diesem Abkommen und dem Abkommen in der Fassung von 1934 oder der Fassung von 1960 angehören, sind in ihren gegenseitigen Beziehungen allein durch dieses Abkommen gebunden. Diese Staaten sind jedoch in ihren gegenseitigen Beziehungen verpflichtet, die Bestimmungen in der Fassung von 1934 oder der Fassung von 1960 anzuwenden, wenn die Muster oder Modelle beim Internationalen Büro vor dem Zeitpunkt hinterlegt worden sind, an dem dieses Abkommen für die gegenseitigen Beziehungen verbindlich geworden ist.
 
-2) [*Beziehungen zwischen Staaten, die gleichzeitig diesem Abkommen und dem A**b**kommen in den Fassungen von 1934 oder 1960 angehören und Staaten, die dem Abkommen in den Fassungen von 1934 oder 1960 und nicht diesem Abkommen a**n**gehören*]
+2) [*Beziehungen zwischen Staaten, die gleichzeitig diesem Abkommen und dem Abkommen in den Fassungen von 1934 oder 1960 angehören und Staaten, die dem Abkommen in den Fassungen von 1934 oder 1960 und nicht diesem Abkommen angehören*]
 
 - a) Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen in der Fassung von 1934 angehört, ist in seinen Beziehungen zu Staaten, die nur dem Abkommen in der Fassung von 1934 angehören, aber weder diesem Abkommen noch dem Abkommen in der Fassung von 1960, weiterhin an die Bestimmungen des Abkommens von 1934 gebunden.
 - b) Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen in der Fassung von 1960 angehört, ist in seinen Beziehungen zu Staaten, die nur dem Abkommen in der Fassung von 1960 und nicht diesem Abkommen angehören, weiterhin an die Bestimmungen des Abkommens von 1960 gebunden.
@@ -532,7 +532,7 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. August 2020
+Geltungsbereich am 20. September 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -540,18 +540,20 @@ Geltungsbereich am 28. August 2020
 | Albanien | 19. Februar | 2007 B | 19. Mai | 2007 |
 | Armenien | 13. April | 2007 B | 13. Juli | 2007 |
 | Aserbaidschan | 8. September | 2010 B | 8. Dezember | 2010 |
+| Belarus | 19. April | 2021 B | 19. Juli | 2021 |
 | Belgien* | 7. Juni | 2013 | 18. Dezember | 2018 |
 | Belize | 9. November | 2018 B | 9. Februar | 2019 |
 | Bosnien und Herzegowina | 24. September | 2008 B | 24. Dezember | 2008 |
 | Botsuana | 5. September | 2006 B | 5. Dezember | 2006 |
 | Brunei | 24. September | 2013 B | 24. Dezember | 2013 |
 | Bulgarien | 7. Juli | 2008 | 7. Oktober | 2008 |
+| China <sup>a</sup> | 5. Februar | 2022 B | 5. Mai | 2022 |
 | Dänemark | 9. September | 2008 | 9. Dezember | 2008 |
 | Färöer | 13. Januar | 2016 | 13. April | 2016 |
 | Grönland | 11. Oktober | 2010 | 11. Januar | 2011 |
 | Deutschland | 13. November | 2009 | 13. Februar | 2010 |
 | Estland | 21. März | 2002 | 23. Dezember | 2003 |
-| Europäische Union | 24. September | 2007 B | 1. Januar | 2008 |
+| Europäische Union (EU) | 24. September | 2007 B | 1. Januar | 2008 |
 | Finnland | 1. Februar | 2011 B | 1. Mai | 2011 |
 | Frankreich | 18. Dezember | 2006 | 18. März | 2007 |
 | Überseeische Departemente <br> und Gebiete | 18. Dezember | 2006 | 18. März | 2007 |
@@ -559,6 +561,7 @@ Geltungsbereich am 28. August 2020
 | Ghana | 16. Juni | 2008 B | 16. September | 2008 |
 | Island | 6. Juli | 2001 B | 23. Dezember | 2003 |
 | Israel | 3. Oktober | 2019 B | 3. Januar | 2020 |
+| Jamaika | 10. November | 2021 B | 10. Februar | 2022 |
 | Japan | 13. Februar | 2015 B | 13. Mai | 2015 |
 | Kambodscha | 25. November | 2016 B | 25. Februar | 2017 |
 | Kanada | 16. Juli | 2018 B | 5. November | 2018 |
@@ -570,6 +573,7 @@ Geltungsbereich am 28. August 2020
 | Liechtenstein* | 11. August | 2003 B | 23. Dezember | 2003 |
 | Litauen | 26. Juni | 2008 B | 26. September | 2008 |
 | Luxemburg* | 3. September | 2013 B | 18. Dezember | 2018 |
+| Marokko | 22. April | 2022 B | 22. Juli | 2022 |
 | Mexiko | 6. März | 2020 B | 6. Juni | 2020 |
 | Moldau* | 19. Dezember | 2001 | 23. Dezember | 2003 |
 | Monaco | 9. März | 2011 | 9. Juni | 2011 |
@@ -602,10 +606,12 @@ Geltungsbereich am 28. August 2020
 | Ukraine | 28. Mai | 2002 B | 23. Dezember | 2003 |
 | Ungarn | 1. Februar | 2004 | 1. Mai | 2004 |
 | Vereinigtes Königreich | 13. März | 2018 | 13. Juni | 2018 |
+| Guernsey | 23. Dezember | 2020 | 23. März | 2021 |
 | Insel Man | 13. März | 2018 | 13. Juni | 2018 |
 | Vereinigte Staaten | 13. Februar | 2015 | 13. Mai | 2015 |
+| Vietnam | 30. September | 2019 B | 30. Dezember | 2019 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Die Genfer Akte gilt nicht für Hongkong und Macao. |  |  |  |  |
 
 [^1]: AS 2004 839
 [^2]: SR 0.232.121.2
