@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.1"
 title: "Règlement d’études et d’examens des Bachelors of Science de la Faculté des sciences économiques"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213418/fr"
+version: "2022-09-20"
+source: "https://www.lexfind.ch/tolv/222654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12038"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’études et d’examens des Bachelors of Science de la Faculté des
 sciences économiques
 
 État au
-1er janvier 2022
+20 septembre 2022
 
 Le Conseil de faculté de la Faculté des sciences économiques,
 vu les articles 32, alinéa 2, et 71, alinéa 2, de la loi sur l’Université (LUNE), du 2
@@ -266,27 +266,49 @@ L’inscription est alors caduque pour tous les examens de la session.
 2
 
 Absence pour
-Art. 144) 1Passé le délai fixé à l'article 13, la personne candidate ne peut se
-justes motifs avant retirer que pour un juste motif (par exemple maladie, accident, décès d'un
-le premier examen
+justes motifs à un
+examen de
+session ou à un
+mode alternatif
 
-proche), moyennant une requête écrite. Celle-ci doit être adressée au doyen au
-plus tard dans les trois jours qui suivent l’apparition du cas de force majeure,
-accompagnée des justificatifs nécessaires.
+Art. 144) 1Passé le délai fixé à l'article 13, toute absence à un examen de
+session doit être justifiée par écrit, dans un délai de trois jours et accompagnée
+des moyens de preuve, auprès de la doyenne ou doyen, sous peine d’échec à
+l’évaluation. Seuls des justes motifs (tels que par exemple maladie, accident,
+décès d'un proche), peuvent être admis.
+Lorsque le motif d’absence est admis, l'inscription à l’examen est réputée
+caduque pour le ou les examens auxquels la personne concernée ne s'est pas
+présentée. Celle-ci peut toutefois se présenter aux examens ultérieurs de la
+session.
 2
 
-La doyenne ou le doyen décide dans les trois jours, mais au plus tard la veille
-du premier examen de la personne concernée, si l’absence pour justes motifs
-est admise ou non.
-Lorsque l’absence pour justes motifs est admise, l'inscription à tous les
-examens de la session est caduque.
+Par dérogation aux alinéas 1 et 2, l’absence pour de justes motifs à un mode
+alternatif d’évaluation est régie par les dispositions du plan d’études relatives au
+mode alternatif concerné.
 3
 
-Si, en revanche, l’absence pour justes motifs n'est pas admise, l'inscription est
-valable et la personne concernée doit se présenter aux examens. À défaut, elle
-est réputée avoir échoué.
+Lorsque le motif d’absence n’est pas admis, un échec est notifié pour chaque
+examen ou mode alternatif auquel la personne concernée ne s’est pas
+présentée. Cela ne l'empêche pas de se présenter aux examens ultérieurs de
+la session.
 4
 
+3)
+4)
+
+4
+
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022 et A du
+22 février 2022 (FO 2022 N° 36) avec effet à la rentrée académique 2022-2023, soit le 20
+septembre 2022
+
+416.331.1
+5
+
+Le retrait aux examens et évaluations pour des enseignements suivis dans une
+autre faculté ou université est régi par les dispositions propres à la faculté ou à
+l’université qui les dispense.
 Absence pour
 Art. 155) 1Lorsque la personne candidate se retire après avoir déjà passé un
 justes motifs après ou plusieurs examens, les notes obtenues pour chaque examen passé sont
@@ -294,17 +316,6 @@ le début de la
 maintenues, que l’absence pour justes motifs soit admise ou non.
 session
 
-3)
-4)
-5)
-
-4
-
-Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-
-416.331.1
 Lorsque l’absence pour justes motifs n'est pas admise ou que la personne
 concernée ne se présente pas, sans un juste motif, à un ou plusieurs examens,
 elle est réputée avoir échoué aux examens auxquels elle ne s'est pas présentée.
@@ -365,6 +376,13 @@ professeure ou du professeur concerné-e, elle ou il peut s’exprimer dans une
 autre langue de la Confédération ou en anglais.
 2
 
+5)
+
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+
+5
+
+416.331.1
 3
 
 Les examens se déroulent sous la surveillance d'un membre du corps
@@ -380,16 +398,13 @@ Conditions de
 réussite de la 1ère
 année
 
-Art. 19 1L’étudiante ou l’étudiant doit avoir acquis tous les crédits ECTS des
-enseignements des 1er et 2e semestres, avant de pouvoir faire valider les crédits
-ECTS relatifs aux 3e semestre et aux suivants. Toutefois l’étudiante ou l’étudiant
-
-5
-
-416.331.1
-qui en fait la demande par écrit peut être autorisé-e par le décanat à poursuivre
-en deuxième année si elle ou il a acquis les crédits de trois modules et a obtenu
-au moins une note suffisante dans chacun des autres modules.
+Art. 196) 1L’étudiante ou l’étudiant du bachelor en sciences économiques doit
+avoir acquis tous les crédits ECTS des enseignements des 1er et 2e semestres,
+avant de pouvoir faire valider les crédits ECTS relatifs au 3e semestre et aux
+suivants. Toutefois l’étudiante ou l’étudiant qui en fait la demande par écrit peut
+être autorisé-e par le décanat à poursuivre en deuxième année si elle ou il a
+acquis les crédits de trois modules et a obtenu au moins une note suffisante
+dans chacun des autres modules.
 2
 
 Les crédits ECTS relatifs aux 1er et 2e semestres doivent être acquis dans un
@@ -399,6 +414,21 @@ prolonger ce délai.
 Tous les autres crédits doivent être acquis dans le délai prévu à l’article 6,
 alinéa 2.
 3
+
+Conditions de
+Art. 19a7) L’étudiante ou l’étudiant des bachelors en économie et sport ou en
+réussite de la 1ère management et sport doit avoir acquis tous les crédits ECTS des enseignements
+année des
+des 1er et 2e semestres en sciences économiques, avant de pouvoir faire valider
+bachelors en
+économie et sport les crédits ECTS relatifs aux 3e semestre de sciences économiques et aux
+et en management suivants. Toutefois l’étudiante ou l’étudiant qui en fait la demande par écrit peut
+et sport
+
+être autorisé-e par le décanat à poursuivre en deuxième année si elle ou il a
+acquis les crédits ECTS au moins dans l’un des deux modules de sciences
+économiques et a obtenu au moins une note suffisante dans tous les modules
+de sciences économiques.
 
 Conditions de
 Art. 20 1Toute évaluation dont la note est inférieure à 3 entraîne un échec et
@@ -424,6 +454,16 @@ est pondérée par les crédits ECTS et calculée au centième près. La
 compensation entre modules n’est pas possible.
 5
 
+6)
+
+7)
+
+6
+
+Teneur selon A du 22 février 2022 (FO 2022 N° 36) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
+Introduit par A du 22 février 2022 (FO 2022 N° 36) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
+
+416.331.1
 Conditions de
 réussite des
 modules à option
@@ -466,12 +506,8 @@ leur propre chef les notes décernées.
 Communication
 des résultats
 
-6
-
 Art. 23 1Les résultats des examens ne sont pas communiqués avant la fin de
 la session.
-
-416.331.1
 2
 
 Chaque étudiante ou étudiant reçoit la communication de ses résultats par voie
@@ -495,9 +531,38 @@ Toutefois, la mention ne peut pas être délivrée à la personne candidate qui 
 obtenu, sur l’ensemble de son cursus d’études, plus de deux notes insuffisantes
 (ou appréciation « échec ») pour le Bachelor et ce indépendamment du fait que
 la note ait été repassée ou compensée.
+Mention bilingue
+
+Art. 24a8) 1La mention bilingue du diplôme de Bachelor concerne
+exclusivement les études menées en français et en anglais aux conditions
+précisées dans le présent article.
+
+8)
+
+Introduit par A du 22 février 2022 (FO 2022 N° 36) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
+
+7
+
+416.331.1
+L’étudiante ou l’étudiant qui remplit les conditions cumulatives suivantes obtient
+la mention bilingue du diplôme de Bachelor :
+2
+
+a) obtenir les 180 crédits ECTS requis par le programme d’études suivi ;
+b) obtenir au moins 48 crédits ECTS des études de bachelor dans la langue
+anglaise ;
+c) obtenir une attestation de langue anglaise auprès du Centre de langues de
+l’Université de Neuchâtel (CdL), au plus tard deux semaines avant la fin des
+cours du dernier semestre du cursus de bachelor de l’étudiante ou l’étudiant
+concerné-e. Des compétences de niveau équivalent au B2 sont exigées pour
+l'attestation du CdL.
+Les crédits ECTS acquis dans le cadre de la mobilité ou de la rédaction d’un
+mémoire de bachelor/rapport de stage dans la langue anglaise sont reconnus.
+3
+
 Échec simple
 
-Art. 256) Subit un échec à un examen d’une session la personne candidate :
+Art. 259) Subit un échec à un examen d’une session la personne candidate :
 a) qui, inscrite, ne s'est pas présentée à l'examen et dont le retrait n'a pas été
 admis par la doyenne ou le doyen ;
 b) qui a obtenu, à une évaluation, une note inférieure à 4, sous réserve de
@@ -538,23 +603,22 @@ de recours
 
 Art. 27 1La notification des résultats se fait par voie électronique à la fin de
 chaque session et vaut décision.
-
-6)
-
-Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-
-7
-
-416.331.1
 Les autres mesures prises en application du présent règlement font l’objet
 d’une décision du décanat, lesquelles et sont considérées comme des décisions
 de faculté au sens des articles 98 et 99 de la LUNE.
 2
 
+9)
+
+8
+
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+
+416.331.1
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19797).
+et la juridiction administratives (LPJA), du 27 juin 197910).
 Les décisions d’élimination de pilier ou de cursus sont communiquées par
 courrier postal recommandé, accompagné du relevé de notes.
 4
@@ -564,7 +628,7 @@ Entrée en vigueur
 Art. 28 1Le présent règlement entre en vigueur au début de l’année
 académique 2020-2021, soit le 14 septembre 2020.
 Il abroge et remplace le règlement d’études et d’examens du Bachelor en
-sciences économiques du 29 mai 20138).
+sciences économiques du 29 mai 201311).
 2
 
 3
@@ -587,12 +651,12 @@ du module à option.
 
 Approuvé par le rectorat le 6 juillet 2020
 
-8
-
-7)
+10)
 
 RSN 152.130
 
-8)
+11)
 
 FO 2013 N° 35
+
+9
