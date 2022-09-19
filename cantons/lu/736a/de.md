@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2022-06-17"
-source: "https://www.lexfind.ch/tolv/219207/de"
+version: "2022-09-20"
+source: "https://www.lexfind.ch/tolv/221609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 17. Juni 2022)
+vom 4. Juli 2017 (Stand 20. September 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -21,10 +21,10 @@ und auf § 69 Absatz 2 der Planungs- und Bauverordnung vom 29. Oktober 20132,
 beschliesst:
 
 Ziff. 1
-1
-
 In den folgenden Gemeinden gelten die §§ 23–25, 27, 28, 75 Absätze 1 und 2, 112a
 Absatz 1, 120–126, 130, 132, 138 und 139 des Planungs- und Baugesetzes3 gemäss Änderung vom 17. Juni 2013 sowie die §§ 11–18 und 34–36 der Planungs- und Bauverordnung4 vom 29. Oktober 2013, während die älteren Bestimmungen gemäss den Anhängen 1 der beiden Erlasse nicht mehr gelten:
+1
+
 Gemeinde
 
 Beschlussfassung Gemeinde
@@ -95,6 +95,7 @@ Römerswil *
 Ettiswil *
 Buttisholz *
 Dierikon *
+Roggliswil *
 
 4. März 2018
 9. März 2018
@@ -112,6 +113,7 @@ Dierikon *
 12. Oktober 2021
 13. Juni 2021
 13. Dezember 2021
+15. Februar 2022
 
 3. Juli 2018
 19. März 2019
@@ -129,6 +131,7 @@ Dierikon *
 8. Februar 2022
 31. Mai 2022
 17. Juni 2022
+20. September 2022
 
 Nr. 736a
 
@@ -181,6 +184,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Buttisholz"
 Ziff. 1 Abs. 1, Tabelle,
 "Dierikon"
+Ziff. 1 Abs. 1, Tabelle,
+"Roggliswil"
 
 21.11.2017
 
@@ -319,6 +324,14 @@ G 2022-033
 eingefügt
 
 G 2022-036
+
+20.09.2022
+
+20.09.2022
+
+eingefügt
+
+G 2022-050
 
 4
 
@@ -467,6 +480,14 @@ G 2022-033
 
 17.06.2022
 
+eingefügt
+
+G 2022-036
+
+20.09.2022
+
+20.09.2022
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -501,6 +522,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Buttisholz"
 Ziff. 1 Abs. 1, Tabelle,
 "Dierikon"
+Ziff. 1 Abs. 1, Tabelle,
+"Roggliswil"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -508,4 +531,4 @@ G 2017-103
 
 eingefügt
 
-G 2022-036
+G 2022-050
