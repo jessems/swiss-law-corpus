@@ -4,14 +4,14 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2020-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20200828/it/xml/fedlex-data-admin-ch-eli-cc-2004-98-20200828-it-xml-1.xml"
+version: "2022-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20220920/it/xml/fedlex-data-admin-ch-eli-cc-2004-98-20220920-it-xml-3.xml"
 format: "akn"
 ---
 
 0.232.121.4
 
-RU **2004** 841; FF **2000** 2432
+<sup></sup>RU **2004** 841; FF **2000** 2432
 
 Traduzione
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 28 agosto 2020)
+(Stato 20 settembre 2022)
 
 # Disposizioni preliminari
 
@@ -169,7 +169,7 @@ Ai sensi del presente Atto si intende per:
 
 ###### Art. 11 Differimento della pubblicazione
 
-1) [*Disposizioni legislative delle Parti contraenti relative al differimento della pubbl**i**cazione*]
+1) [*Disposizioni legislative delle Parti contraenti relative al differimento della pubblicazione*]
 
 - a) Qualora il diritto di una Parte contraente preveda il differimento della pubblicazione di un disegno o modello industriale per un periodo più breve di quello prescritto, tale Parte contraente notifica al Direttore generale, mediante una dichiarazione, il periodo da essa autorizzato.
 - b) Qualora il diritto di una Parte contraente non preveda il differimento della pubblicazione di un disegno o modello industriale, tale Parte contraente notifica il fatto al Direttore generale, mediante una dichiarazione.
@@ -179,12 +179,12 @@ Ai sensi del presente Atto si intende per:
 - i) se nessuna delle Parti contraenti designate nella domanda internazionale ha presentato una dichiarazione giusta il capoverso 1), allo scadere del periodo prescritto, oppure,
 - ii) se una delle Parti contraenti designate nella domanda internazionale ha presentato una dichiarazione giusta il capoverso 1)a), allo scadere del periodo notificato in tale dichiarazione o, se più Parti contraenti hanno presentato una tale dichiarazione, allo scadere del periodo più breve notificato nelle loro dichiarazioni.
 
-3) [*Trattamento delle domande di differimento della pubblicazione quando il diff**e**rimento non è possibile in virtù del diritto applicabile*] Qualora sia stata chiesto il differimento della pubblicazione e una delle Parti contraenti designate nella domanda internazionale abbia presentato, in virtù del capoverso 1)b), una dichiarazione in base alla quale il suo diritto non contempla il differimento della pubblicazione,
+3) [*Trattamento delle domande di differimento della pubblicazione quando il differimento non è possibile in virtù del diritto applicabile*] Qualora sia stata chiesto il differimento della pubblicazione e una delle Parti contraenti designate nella domanda internazionale abbia presentato, in virtù del capoverso 1)b), una dichiarazione in base alla quale il suo diritto non contempla il differimento della pubblicazione,
 
 - i) fatto salvo il punto ii), l’Ufficio internazionale notifica il fatto al depositario; se, entro il termine prescritto, il depositario non comunica per scritto all’Ufficio internazionale il ritiro della designazione di detta Parte contraente, l’Ufficio internazionale ignora la richiesta di differimento della pubblicazione;
 - ii) se, invece di raffigurazioni del disegno o del modello industriale sono allegati alla domanda internazionale campioni del disegno, l’Ufficio internazionale ignora la designazione di detta Parte contraente e notifica il fatto al depositario.
 
-4) [*Richiesta di pubblicazione anticipata della registrazione internazionale o di a**u**torizzazione speciale a prendere visione di tale registrazione*]
+4) [*Richiesta di pubblicazione anticipata della registrazione internazionale o di autorizzazione speciale a prendere visione di tale registrazione*]
 
 - a) Durante il periodo di differimento applicabile in virtù del capoverso 2), il titolare può in ogni momento chiedere la pubblicazione di uno, di più o della totalità dei disegni o modelli industriali oggetto della registrazione internazionale; in tal caso il periodo di differimento della pubblicazione di tale o tali disegni o modelli industriali è considerato scaduto al momento in cui detta richiesta perviene all’Ufficio internazionale.
 - b) Durante il periodo di differimento applicabile in virtù del capoverso 2), il titolare può anche chiedere all’Ufficio internazionale, in ogni momento, di fornire a un terzo che ha designato un estratto di uno, di più o della totalità dei disegni o modelli industriali oggetto della registrazione internazionale o di autorizzare detto terzo a prendere visione di tale o tali disegni o modelli industriali.
@@ -227,7 +227,7 @@ Ai sensi del presente Atto si intende per:
 
 1) [*Effetti identici a quelli di una domanda secondo il diritto applicabile*] A partire dalla data della registrazione internazionale, la registrazione internazionale produce in ogni Parte contraente designata almeno gli stessi effetti di una domanda regolarmente depositata al fine dell’ottenimento della protezione del disegno o modello industriale giusta il diritto di ciascuna di tali Parti contraenti.
 
-2) [*Effetti identici a quelli della concessione della protezione secondo il diritto a**p**plicabile*]
+2) [*Effetti identici a quelli della concessione della protezione secondo il diritto applicabile*]
 
 - a) In ogni Parte contraente designata il cui ufficio non ha notificato un rifiuto giusta l’articolo 12, la registrazione internazionale produce gli stessi effetti della concessione della protezione del disegno o modello industriale giusta il diritto di ciascuna di tali Parti contraenti, al più tardi alla data di scadenza del termine per la notifica di un rifiuto oppure, se una Parte contraente ha presentato una dichiarazione in tal senso in virtù del regolamento d’esecuzione, al più tardi al momento precisato in tale dichiarazione.
 - b) Se l’ufficio di una Parte contraente designata ha notificato un rifiuto e in seguito ha ritirato in parte o totalmente tale rifiuto, la registrazione internazionale produce in tale Parte contraente, nella misura in cui il rifiuto è stato ritirato, gli stessi effetti della concessione della protezione del disegno o modello industriale giusta il diritto di tale Parte contraente, al più tardi a partire dalla data del ritiro del rifiuto.
@@ -535,7 +535,7 @@ Il Direttore generale è il depositario del presente Atto.
 
 (Seguono le firme)
 
-Campo d’applicazione il 28 agosto 2020
+Campo d’applicazione il 20 settembre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -544,12 +544,14 @@ Campo d’applicazione il 28 agosto 2020
 | Azerbaigian | 8 settembre | 2010 A | 8 dicembre | 2010 |
 | Belgio* | 7 giugno | 2013 | 18 dicembre | 2018 |
 | Belize | 9 novembre | 2018 A | 9 febbraio | 2019 |
+| Bielorussia | 19 aprile | 2021 A | 19 luglio | 2021 |
 | Bosnia ed Erzegovina | 24 settembre | 2008 A | 24 dicembre | 2008 |
 | Botswana | 5 settembre | 2006 A | 5 dicembre | 2006 |
 | Brunei | 24 settembre | 2013 A | 24 dicembre | 2013 |
 | Bulgaria | 7 luglio | 2008 | 7 ottobre | 2008 |
 | Cambogia | 25 novembre | 2016 A | 25 febbraio | 2017 |
 | Canada | 16 luglio | 2018 A | 5 novembre | 2018 |
+| Cina <sup>a</sup> | 5 febbraio | 2022 A | 5 maggio | 2022 |
 | Corea del Nord | 13 giugno | 2016 A | 13 settembre | 2016 |
 | Corea del Sud | 31 marzo | 2014 A | 1° luglio | 2014 |
 | Croazia | 12 gennaio | 2004 | 12 aprile | 2004 |
@@ -560,10 +562,11 @@ Campo d’applicazione il 28 agosto 2020
 | Estonia | 21 marzo | 2002 | 23 dicembre | 2003 |
 | Finlandia | 1° febbraio | 2011 A | 1° maggio | 2011 |
 | Francia |  |  |  |  |
-| Dipartimenti e territori d’oltre mare | 18 dicembre | 2006 | 18 marzo | 2007 |
+| Dipartimenti e territori <br> d’oltre mare | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Georgia | 6 maggio | 2003 | 23 dicembre | 2003 |
 | Germania | 13 novembre | 2009 | 13 febbraio | 2010 |
 | Ghana | 16 giugno | 2008 A | 16 settembre | 2008 |
+| Giamaica | 10 novembre | 2021 A | 10 febbraio | 2022 |
 | Giappone | 13 febbraio | 2015 A | 13 maggio | 2015 |
 | Islanda | 6 luglio | 2001 A | 23 dicembre | 2003 |
 | Israele | 3 ottobre | 2019 A | 3 gennaio | 2020 |
@@ -573,6 +576,7 @@ Campo d’applicazione il 28 agosto 2020
 | Lituania | 26 giugno | 2008 A | 26 settembre | 2008 |
 | Lussemburgo* | 3 settembre | 2013 A | 18 dicembre | 2018 |
 | Macedonia del Nord | 22 dicembre | 2005 A | 22 marzo | 2006 |
+| Marocco | 22 aprile | 2022 A | 22 luglio | 2022 |
 | Messico | 6 marzo | 2020 A | 6 giugno | 2020 |
 | Moldova* | 19 dicembre | 2001 | 23 dicembre | 2003 |
 | Monaco | 9 marzo | 2011 | 9 giugno | 2011 |
@@ -585,6 +589,7 @@ Campo d’applicazione il 28 agosto 2020
 | Paesi Bassi* | 18 settembre | 2018 | 18 dicembre | 2018 |
 | Polonia | 2 aprile | 2009 A | 2 luglio | 2009 |
 | Regno Unito | 13 marzo | 2018 | 13 giugno | 2018 |
+| Guernesey | 23 dicembre | 2020 | 23 marzo | 2021 |
 | Man, Isola di | 13 marzo | 2018 | 13 giugno | 2018 |
 | Romania | 11 maggio | 2001 | 23 dicembre | 2003 |
 | Ruanda | 31 maggio | 2011 A | 31 agosto | 2011 |
@@ -606,8 +611,9 @@ Campo d’applicazione il 28 agosto 2020
 | Turkmenistan | 16 dicembre | 2015 A | 16 marzo | 2016 |
 | Ucraina | 28 maggio | 2002 A | 23 dicembre | 2003 |
 | Ungheria | 1° febbraio | 2004 | 1° maggio | 2004 |
-| Unione europea | 24 settembre | 2007 A | 1° gennaio | 2008 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| Unione europea (UE) | 24 settembre | 2007 A | 1° gennaio | 2008 |
+| Vietnam | 30 settembre | 2019 A | 30 dicembre | 2019 |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. <sup>a</sup> L’Atto di Ginevra non si applica a Hong Kong e Macao. |  |  |  |  |
 
 [^1]: RU 2004 839
 [^2]: RS 0.232.121.2
