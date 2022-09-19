@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2020-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20200828/fr/xml/fedlex-data-admin-ch-eli-cc-2004-98-20200828-fr-xml-1.xml"
+version: "2022-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20220920/fr/xml/fedlex-data-admin-ch-eli-cc-2004-98-20220920-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 septembre 2002
 
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 28 août 2020)
+(État le 20 septembre 2022)
 
 # Dispositions liminaires
 
@@ -184,7 +184,7 @@ Est habilité à déposer une demande internationale tout ressortissant d’un �
 - i) sous réserve du point ii), le Bureau international notifie ce fait au déposant; si, dans le délai prescrit, le déposant n’avise pas, par écrit, le Bureau international du retrait de la désignation de ladite Partie contractante, le Bureau international ne tient pas compte de la demande d’ajournement de la publication;
 - ii) si, au lieu de contenir des reproductions du dessin ou modèle industriel, la demande internationale était accompagnée de spécimens du dessin ou modèle industriel, le Bureau international ne tient pas compte de la désignation de ladite Partie contractante et notifie ce fait au déposant.
 
-4) *[Requête en publication anticipée de l’enregistrement international ou en auto**r**i**sation spéciale d’accès à celui-ci]*
+4) *[Requête en publication anticipée de l’enregistrement international ou en auto**risation spéciale d’accès à celui-ci]*
 
 - a) Pendant la période d’ajournement applicable en vertu de l’al. 2), le titulaire peut, à tout moment, requérir la publication d’un, de plusieurs ou de la totalité des dessins ou modèles industriels qui font l’objet de l’enregistrement international; dans ce cas, la période d’ajournement pour ce ou ces dessins ou modèles industriels est considérée comme ayant expiré à la date de la réception de cette requête par le Bureau international.
 - b) Pendant la période d’ajournement applicable en vertu de l’al. 2), le titulaire peut aussi, à tout moment, demander au Bureau international de fournir à un tiers qu’il a désigné un extrait d’un, de plusieurs ou de la totalité des dessins ou modèles industriels faisant l’objet de l’enregistrement international, ou d’autoriser à ce tiers l’accès à ce ou ces dessins ou modèles industriels.
@@ -227,7 +227,7 @@ Est habilité à déposer une demande internationale tout ressortissant d’un �
 
 1) [*Effets identiques à ceux d’une demande selon la législation applicable*] À compter de la date de l’enregistrement international, l’enregistrement international produit dans chaque Partie contractante désignée au moins les mêmes effets qu’une demande régulièrement déposée en vue de l’obtention de la protection du dessin ou modèle industriel en vertu de la législation de cette Partie contractante.
 
-2) [*Effets identiques à ceux de l’octroi d’une protection selon la législation appl**i**cable*]
+2) [*Effets identiques à ceux de l’octroi d’une protection selon la législation appli**cable*]
 
 - a) Dans chaque Partie contractante désignée dont l’office n’a pas communiqué de refus conformément à l’art. 12, l’enregistrement international produit les mêmes effets que l’octroi de la protection du dessin ou modèle industriel en vertu de la législation de cette Partie contractante, au plus tard à compter de la date d’expiration du délai pendant lequel elle peut communiquer un refus ou, lorsqu’une Partie contractante a fait une déclaration à cet égard en vertu du règlement d’exécution, au plus tard au moment précisé dans cette déclaration.
 - b) Lorsque l’office d’une Partie contractante désignée a communiqué un refus et a ultérieurement retiré ce refus, partiellement ou totalement, l’enregistrement international produit dans cette Partie contractante, dans la mesure où le refus est retiré, les mêmes effets que l’octroi de la protection du dessin ou modèle industriel en vertu de la législation de ladite Partie contractante, au plus tard à compter de la date à laquelle le refus a été retiré.
@@ -533,7 +533,7 @@ Le Directeur général est le dépositaire du présent Acte.
 
 (Suivent les signatures)
 
-Champ d’application le 28 août 2020
+Champ d’application le 20 septembre 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -541,6 +541,7 @@ Champ d’application le 28 août 2020
 | Allemagne | 13 novembre | 2009 | 13 février | 2010 |
 | Arménie | 13 avril | 2007 A | 13 juillet | 2007 |
 | Azerbaïdjan | 8 septembre | 2010 A | 8 décembre | 2010 |
+| Bélarus | 19 avril | 2021 A | 19 juillet | 2021 |
 | Belgique* | 7 juin | 2013 | 18 décembre | 2018 |
 | Belize | 9 novembre | 2018 A | 9 février | 2019 |
 | Bosnie et Herzégovine | 24 septembre | 2008 A | 24 décembre | 2008 |
@@ -549,6 +550,7 @@ Champ d’application le 28 août 2020
 | Bulgarie | 7 juillet | 2008 | 7 octobre | 2008 |
 | Cambodge | 25 novembre | 2016 A | 25 février | 2017 |
 | Canada | 16 juillet | 2018 A | 5 novembre | 2018 |
+| Chine <sup>a</sup> | 5 février | 2022 A | 5 mai | 2022 |
 | Corée (Nord) | 13 juin | 2016 A | 13 septembre | 2016 |
 | Corée (Sud) | 31 mars | 2014 A | 1<sup>er</sup> juillet | 2014 |
 | Croatie | 12 janvier | 2004 | 12 avril | 2004 |
@@ -567,6 +569,7 @@ Champ d’application le 28 août 2020
 | Hongrie | 1<sup>er</sup> février | 2004 | 1<sup>er</sup> mai | 2004 |
 | Islande | 6 juillet | 2001 A | 23 décembre | 2003 |
 | Israël | 3 octobre | 2019 A | 3 janvier | 2020 |
+| Jamaïque | 10 novembre | 2021 A | 10 février | 2022 |
 | Japon | 13 février | 2015 A | 13 mai | 2015 |
 | Kirghizistan | 17 février | 2003 A | 23 décembre | 2003 |
 | Lettonie | 26 avril | 2005 | 26 juillet | 2005 |
@@ -574,6 +577,7 @@ Champ d’application le 28 août 2020
 | Lituanie | 26 juin | 2008 A | 26 septembre | 2008 |
 | Luxembourg* | 3 septembre | 2013 A | 18 décembre | 2018 |
 | Macédoine du Nord | 22 décembre | 2005 A | 22 mars | 2006 |
+| Maroc | 22 avril | 2022 A | 22 juillet | 2022 |
 | Mexique | 6 mars | 2020 A | 6 juin | 2020 |
 | Moldova* | 19 décembre | 2001 | 23 décembre | 2003 |
 | Monaco | 9 mars | 2011 | 9 juin | 2011 |
@@ -587,6 +591,7 @@ Champ d’application le 28 août 2020
 | Pologne | 2 avril | 2009 A | 2 juillet | 2009 |
 | Roumanie | 11 mai | 2001 | 23 décembre | 2003 |
 | Royaume-Uni | 13 mars | 2018 | 13 juin | 2018 |
+| Guernesey | 23 décembre | 2020 | 23 mars | 2021 |
 | Île de Man | 13 mars | 2018 | 13 juin | 2018 |
 | Russie | 30 novembre | 2017 | 28 février | 2018 |
 | Rwanda | 31 mai | 2011 A | 31 août | 2011 |
@@ -604,8 +609,9 @@ Champ d’application le 28 août 2020
 | Turkménistan | 16 décembre | 2015 A | 16 mars | 2016 |
 | Turquie | 1<sup>er</sup> octobre | 2004 | 1<sup>er</sup> janvier | 2005 |
 | Ukraine | 28 mai | 2002 A | 23 décembre | 2003 |
-| Union européenne | 24 septembre | 2007 A | 1<sup>er</sup> janvier | 2008 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Union européenne (UE) | 24 septembre | 2007 A | 1<sup>er</sup> janvier | 2008 |
+| Vietnam | 30 septembre | 2019 A | 30 décembre | 2019 |
+| <sup>a</sup> L’acte de Genève ne s’applique pas à Hong Kong et Macao.* Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2004 839
 [^2]: RS 0.232.121.2
