@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Constitution de la République et canton du Tessin, du 14 décembre 1997"
 lang: "fr"
-version: "2021-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20210921/fr/xml/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20210921-fr-xml-1.xml"
+version: "2022-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20220922/fr/xml/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20220922-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>de la République et Canton du Tessin
 
-du 14 décembre 1997 (Etat le 3 septembre 2021)[^2]
+du 14 décembre 1997 (État le 22 septembre 2022)[^2]
 
 **Préambule**
 
@@ -205,7 +205,8 @@ Le canton prend des mesures pour que:
 - j) aucun citoyen de son territoire ne soit licencié par suite d’une décision discriminatoire impliquant le remplacement de travailleurs indigènes par des travailleurs étrangers (effet de substitution) ou ne doive accepter de réduction substantielle de son salaire en raison d’un afflux indifférencié de main‑d’œuvre étrangère (sous‑enchère salariale);
 - k) une saine complémentarité professionnelle soit favorisée entre travailleurs suisses et travailleurs étrangers;
 - l) toute personne qui a besoin d’aide pour raison d’âge, d’infirmité, de maladie ou de handicap puisse bénéficier des soins nécessaires et disposer d’un soutien suffisant;
-- m) l’environnement naturel soit protégé des atteintes nuisibles et soit préservé pour les générations futures.[^10]
+- m) l’environnement naturel soit protégé des atteintes nuisibles et soit préservé pour les générations futures;
+- n)[^10] le principe de la souveraineté alimentaire est respecté en termes d’accès aux denrées alimentaires pour une alimentation variée, d’utilisation durable du territoire et du droit des citoyens à pouvoir décider de leur propre système d’alimentation et de production.[^11]
 
 <sup>2</sup> Le canton facilite l’information et en assure le pluralisme; il encourage l’expression artistique et la recherche scientifique.
 
@@ -219,7 +220,7 @@ Le canton prend des mesures pour que:
 
 <sup>2</sup> Le canton encourage la collaboration et la solidarité entre les communes et favorise un développement équilibré entre les différentes régions.
 
-<sup>3</sup> Dans l’accomplissement de leurs tâches publiques, le canton et les communes fournissent solidairement leur contribution afin de garantir à la population une offre adaptée de service public, en particulier en matière de structures scolaires et de prestations sociales et sanitaires.[^11]
+<sup>3</sup> Dans l’accomplissement de leurs tâches publiques, le canton et les communes fournissent solidairement leur contribution afin de garantir à la population une offre adaptée de service public, en particulier en matière de structures scolaires et de prestations sociales et sanitaires.[^12]
 
 ## Commune
 
@@ -269,13 +270,13 @@ Le canton prend des mesures pour que:
 
 ###### Art. 20
 
-<sup>1</sup> Les communes ne peuvent ni fusionner avec d’autres communes ni se diviser sans le consentement de leurs citoyens et sans l’approbation du Grand Conseil.[^12]
+<sup>1</sup> Les communes ne peuvent ni fusionner avec d’autres communes ni se diviser sans le consentement de leurs citoyens et sans l’approbation du Grand Conseil.[^13]
 
 <sup>2</sup> Le canton favorise la fusion des communes.
 
-<sup>3</sup> Le Grand Conseil peut décider de la fusion et de la séparation de communes aux conditions prévues par la loi.[^13]
+<sup>3</sup> Le Grand Conseil peut décider de la fusion et de la séparation de communes aux conditions prévues par la loi.[^14]
 
-<sup>4</sup> Les communes conviennent directement des modifications de leurs frontières et des cessions de territoire de peu d’importance, sous réserve de la ratification du Conseil d’État.[^14]
+<sup>4</sup> Les communes conviennent directement des modifications de leurs frontières et des cessions de territoire de peu d’importance, sous réserve de la ratification du Conseil d’État.[^15]
 
 ## Districts
 
@@ -337,7 +338,7 @@ Le canton reconnaît le rôle social des syndicats et des organisations économi
 
 <sup>1</sup> Le droit de vote est le droit de participer aux votations et aux élections cantonales et communales.
 
-<sup>2</sup> II inclut le droit de signer les demandes d’initiative, de référendum, de révocation du Conseil d’État et de révocation de la Municipalité.[^15]
+<sup>2</sup> II inclut le droit de signer les demandes d’initiative, de référendum, de révocation du Conseil d’État et de révocation de la Municipalité.[^16]
 
 <sup>3</sup> Le droit de vote s’exerce au lieu du domicile, sous réserve des exceptions prévues par la loi.
 
@@ -355,15 +356,15 @@ Le canton reconnaît le rôle social des syndicats et des organisations économi
 
 ### 4. Inéligibilité et révocation
 
-###### Art. 29a[^16]
+###### Art. 29a[^17]
 
 <sup>1</sup> Est inéligible comme membre du Grand Conseil ou du Conseil d’État ou comme membre ou membre suppléant de la Municipalité le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.
 
 <sup>2</sup> Il est mis un terme à la charge du membre qui ne remplit pas les conditions d’éligibilité.
 
-### 5. Tessinois de l’étranger[^17]
+### 5. Tessinois de l’étranger[^18]
 
-###### Art. 30[^18]
+###### Art. 30[^19]
 
 La loi définit les cas dans lesquels les citoyens tessinois de l’étranger acquièrent les droits politiques et règle l’exercice de ces droits.
 
@@ -397,7 +398,7 @@ La participation aux votations et aux élections est un devoir civique.
 
 <sup>2</sup> L’exercice du droit de vote doit être facilité.
 
-# Titre V<sup>bis</sup>[^19] Régime financier
+# Titre V<sup>bis</sup>[^20] Régime financier
 
 ## Principes
 
@@ -425,7 +426,7 @@ La participation aux votations et aux élections est un devoir civique.
 
 <sup>6</sup> Pour augmenter le coefficient d’impôt cantonal, le Grand Conseil doit obtenir la majorité qualifiée des deux tiers des votants.
 
-# Titre VI Élections, initiative populaire, référendum et révocation[^20]
+# Titre VI Élections, initiative populaire, référendum et révocation[^21]
 
 ## Élections par le peuple
 
@@ -441,7 +442,7 @@ Sont élus par le peuple, en une circonscription unique formée par le canton:
 - d. les députés au Conseil des États;
 - e. les députés au Conseil national.
 
-<sup>2</sup> Le juge de paix est élu par le peuple dans la circonscription électorale correspondant à sa juridiction; est inéligible le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.[^21]
+<sup>2</sup> Le juge de paix est élu par le peuple dans la circonscription électorale correspondant à sa juridiction; est inéligible le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.[^22]
 
 <sup>3</sup>
 
@@ -466,7 +467,7 @@ Sont élus par le Grand Conseil:
 - e. les présidents et les membres des Tribunaux des expropriations;
 - f. le juge des mineurs;
 - g. les membres du Conseil de la magistrature qu’il lui appartient d’élire;
-- h.[^22] les jurés cantonaux.
+- h.[^23] les jurés cantonaux.
 
 <sup>2</sup> Pour les fonctions prévues au 1<sup>er</sup> alinéa, lettres a à f, l’élection a lieu après leur mise au concours et après qu’une commission d’experts indépendants, nommée par le Grand Conseil, a examiné les nouvelles candidatures et donné son préavis.
 
@@ -480,7 +481,7 @@ Sont élus par le Grand Conseil:
 
 <sup>2</sup> La demande d’initiative propose au Grand Conseil l’acceptation, l’élaboration, la modification ou l’abrogation d’une loi ou d’un décret législatif.
 
-<sup>3</sup> La récolte des signatures doit se faire dans les 100 jours suivant la date de la publication de la demande d’initiative dans la Feuille officielle.[^23]
+<sup>3</sup> La récolte des signatures doit se faire dans les 100 jours suivant la date de la publication de la demande d’initiative dans la Feuille officielle.[^24]
 
 ### 2. Recevabilité
 
@@ -494,9 +495,9 @@ Si le nombre de signatures est atteint, le Grand Conseil examine à titre préli
 
 <sup>1</sup> La demande d’initiative populaire peut être présentée sous la forme d’un projet rédigé ou d’une proposition conçue en termes généraux.
 
-<sup>2</sup> Dans le second cas, le Grand Conseil doit élaborer un projet allant dans le sens de la demande.[^24]
+<sup>2</sup> Dans le second cas, le Grand Conseil doit élaborer un projet allant dans le sens de la demande.[^25]
 
-<sup>2bis</sup> Dans les deux cas, le projet est soumis au vote populaire si la demande n’est pas approuvée par le Grand Conseil.[^25]
+<sup>2bis</sup> Dans les deux cas, le projet est soumis au vote populaire si la demande n’est pas approuvée par le Grand Conseil.[^26]
 
 <sup>3</sup> Le Grand Conseil peut soumettre simultanément un contre-projet sur la même matière. Dans tous les cas, la demande d’initiative peut être retirée.
 
@@ -518,11 +519,19 @@ Si le Grand Conseil oppose un contre-projet à la demande d’initiative dévoie
 
 ###### Art. 42
 
-Sont soumis au vote du peuple, si 7000 citoyens ayant le droit de vote ou un cinquième des communes le demandent dans <br>les 60 jours suivant leur publication dans la Feuille officielle:[^26]
+Sont soumis au vote du peuple, si 7000 citoyens ayant le droit de vote ou un cinquième des communes le demandent dans <br>les 60 jours suivant leur publication dans la Feuille officielle:[^27]
 
 - a. les lois et les décrets législatifs à caractère obligatoire général;
 - b. les actes qui impliquent une dépense unique supérieure à 1 000 000 de francs ou une dépense annuelle supérieure à 250 000 francs prévue pour une période d’au moins quatre ans;
 - c. les actes d’adhésion à une convention de droit public à caractère législatif.
+
+## Référendum financier obligatoire
+
+###### Art. 42a[^28]
+
+<sup>1</sup> Immédiatement après le vote final sur un acte qui implique une dépense unique supérieure à 30 000 000 de francs ou une dépense annuelle supérieure à 6 000 000 de francs prévue pour une période d’au moins quatre ans, le Grand Conseil soumet la dépense au référendum obligatoire si un tiers des députés présents y est favorable et que la décision est prise par 25 députés au moins.
+
+<sup>2</sup> La loi en réglemente les modalités.
 
 ## Clause d’urgence
 
@@ -544,7 +553,7 @@ Sont soumis au vote du peuple, si 7000 citoyens ayant le droit de vote ou un cin
 
 ## Révocation de la Municipalité
 
-###### Art. 44a[^27]
+###### Art. 44a[^29]
 
 <sup>1</sup> Les personnes ayant le droit de vote en matière communale peuvent présenter au Conseil d’État une demande de révocation de la Municipalité.
 
@@ -554,7 +563,7 @@ Sont soumis au vote du peuple, si 7000 citoyens ayant le droit de vote ou un cin
 
 ## Procédure
 
-###### Art. 45[^28]
+###### Art. 45[^30]
 
 La loi fixe la procédure en matière de votations et d’élections, d’initiative, de référendum, de révocation du Conseil d’État et de révocation de la Municipalité.
 
@@ -566,7 +575,7 @@ La loi fixe la procédure en matière de votations et d’élections, d’initia
 
 <sup>2</sup> La votation populaire doit en tout cas avoir lieu dans les deux ans suivant la publication de l’aboutissement de la demande d’initiative dans la Feuille officielle.
 
-<sup>3</sup> La votation sur la révocation de la Municipalité a lieu dans les soixante jours suivant la publication officielle, dans la commune, de l’aboutissement de la demande de révocation.[^29]
+<sup>3</sup> La votation sur la révocation de la Municipalité a lieu dans les soixante jours suivant la publication officielle, dans la commune, de l’aboutissement de la demande de révocation.[^31]
 
 # Titre VII Rapports avec la Confédération, les cantons et les pays limitrophes
 
@@ -584,23 +593,23 @@ La loi fixe la procédure en matière de votations et d’élections, d’initia
 
 <sup>1</sup> Les députés au Conseil des États sont élus tous les quatre ans, en même temps que les députés au Conseil national, à la majorité absolue au premier tour.
 
-<sup>2</sup> Est inéligible le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.[^30]
+<sup>2</sup> Est inéligible le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.[^32]
 
-## Coopération transfrontalière et principe de la norme minimale[^31]
+## Coopération transfrontalière et principe de la norme minimale[^33]
 
 ###### Art. 49
 
 <sup>1</sup> Le canton facilite et encourage la coopération transfrontalière.
 
-<sup>2</sup> Si l’État étranger limite sur son territoire, par des règlements internes ou des dispositifs dissuasifs, l’application de traités internationaux qu’il a conclus avec la Confédération, le canton appliquera les mêmes normes minimales, en vertu du principe de la réciprocité.[^32]
+<sup>2</sup> Si l’État étranger limite sur son territoire, par des règlements internes ou des dispositifs dissuasifs, l’application de traités internationaux qu’il a conclus avec la Confédération, le canton appliquera les mêmes normes minimales, en vertu du principe de la réciprocité.[^34]
 
-## Mandat aux autorités et lutte contre la sous‑enchère salariale[^33]
+## Mandat aux autorités et lutte contre la sous‑enchère salariale[^35]
 
 ###### Art. 50
 
 <sup>1</sup> Dans les rapports avec la Confédération, les autres cantons et les pays limitrophes, les autorités doivent encourager et protéger l’identité, l’autonomie, les buts sociaux et l’intérêt économique du canton.
 
-<sup>2</sup> Dans les rapports avec les pays limitrophes, les autorités gèrent le marché du travail en tenant compte des besoins des personnes vivant sur le territoire du canton, en favorisant une saine complémentarité professionnels entre les travailleurs suisses et les travailleurs étrangers et en évitant le remplacement de la main-d’œuvre indigène par la main‑d’œuvre étrangère (effet de substitution) et la sous‑enchère salariale.[^34]
+<sup>2</sup> Dans les rapports avec les pays limitrophes, les autorités gèrent le marché du travail en tenant compte des besoins des personnes vivant sur le territoire du canton, en favorisant une saine complémentarité professionnels entre les travailleurs suisses et les travailleurs étrangers et en évitant le remplacement de la main-d’œuvre indigène par la main‑d’œuvre étrangère (effet de substitution) et la sous‑enchère salariale.[^36]
 
 # Titre VIII Autorités
 
@@ -628,7 +637,7 @@ La loi règle l’organisation des trois pouvoirs et les rapports entre le Grand
 
 ###### Art. 54
 
-<sup>1</sup> Nul ne peut être simultanément Conseiller d’État, député au Grand Conseil ou magistrat de l’ordre judiciaire cantonal ou fédéral.[^35]
+<sup>1</sup> Nul ne peut être simultanément Conseiller d’État, député au Grand Conseil ou magistrat de l’ordre judiciaire cantonal ou fédéral.[^37]
 
 <sup>2</sup> Les Conseillers d’État et les magistrats de l’ordre judiciaire ne peuvent être simultanément membres du Conseil des États ou du Conseil national, ni membres d’une Municipalité. Les Conseillers d’État ne peuvent en outre pas être membres d’un Conseil communal.
 
@@ -687,11 +696,11 @@ Le Grand Conseil:
 - i. autorise ou ratifie l’aliénation et la concession des biens cantonaux, pour autant que la loi ne délègue pas ces compétences au Conseil d’État;
 - 1. fixe la rémunération des magistrats et des employés de la fonction publique;
 - m. procède aux nominations qui lui sont attribuées par la constitution et par les lois;
-- n.[^36] met un terme à la charge du membre du Grand Conseil ou du Conseil d’État qui ne remplit pas les conditions d’éligibilité;
+- n.[^38] met un terme à la charge du membre du Grand Conseil ou du Conseil d’État qui ne remplit pas les conditions d’éligibilité;
 - o. exerce le droit d’amnistie et le droit de grâce;
 - p. exerce les tâches juridictionnelles qui lui sont attribuées par la loi;
 - q. approuve les conventions de droit public à caractère législatif et celles qui comportent une dépense soumise à référendum;
-- r.[^37] exerce les droits d’initiative et de référendum que la Constitution fédérale attribue au canton.
+- r.[^39] exerce les droits d’initiative et de référendum que la Constitution fédérale attribue au canton.
 
 <sup>2</sup> Chaque membre du Grand Conseil a le droit d’initiative en matière de révision partielle de la constitution et en matière législative.
 
@@ -760,7 +769,7 @@ Les sièges non encore attribués sont répartis en divisant le nombre de suffra
 
 5 La loi règle les modalités de l’élection dans le cas d’une vacance survenue au cours de la période administrative, en particulier si un groupe ne propose pas de successeur lorsque la liste des candidats est épuisée.
 
-###### Art. 67[^38]
+###### Art. 67[^40]
 
 ### Séances
 
@@ -872,7 +881,7 @@ La justice administrative est rendue par:
 - b. le Tribunal des assurances;
 - c. le Tribunal fiscal;
 - d. le Tribunal des expropriations.
-- e.[^39] …
+- e.[^41] …
 
 <sup>2</sup> Les décisions de première instance peuvent être prises par des autorités administratives.
 
@@ -902,7 +911,7 @@ La loi règle l’organisation judiciaire, les compétences, les procédures et 
 
 ###### Art. 81
 
-<sup>1</sup> La durée du mandat des magistrats est de dix ans.[^40]
+<sup>1</sup> La durée du mandat des magistrats est de dix ans.[^42]
 
 <sup>2</sup> Les juges de paix sont élus selon le système majoritaire dans les circonscriptions uninominales et selon le système proportionnel dans les autres.
 
@@ -916,7 +925,7 @@ La loi règle l’organisation judiciaire, les compétences, les procédures et 
 
 <sup>1</sup> La constitution peut être révisée en tout temps, totalement ou partiellement.
 
-<sup>2</sup> Les projets de révision totale proposés par le Conseil d’État et le Grand Conseil peuvent contenir au maximum deux variantes par <br>objet.[^41]
+<sup>2</sup> Les projets de révision totale proposés par le Conseil d’État et le Grand Conseil peuvent contenir au maximum deux variantes par <br>objet.[^43]
 
 <sup>3</sup> Toute révision de la constitution doit être acceptée en votation populaire.
 
@@ -934,7 +943,7 @@ La révision totale de la constitution peut être demandée par:
 - b. le Grand Conseil à la majorité de ses membres;
 - c. dix mille citoyens ayant le droit de vote.
 
-<sup>2</sup> La récolte des signatures doit avoir lieu dans les 100 jours suivant la publication de la demande d’initiative dans la Feuille officielle.[^42]
+<sup>2</sup> La récolte des signatures doit avoir lieu dans les 100 jours suivant la publication de la demande d’initiative dans la Feuille officielle.[^44]
 
 ### 2. Procédure
 
@@ -944,15 +953,15 @@ La révision totale de la constitution peut être demandée par:
 
 <sup>2</sup> La demande d’initiative populaire tendant à la révision totale peut être retirée jusqu’au moment où a lieu la votation préliminaire.
 
-<sup>3</sup> L’Assemblée constituante est élue dans un délai de six mois, selon les règles prévues pour l’élection du Grand Conseil; elle comprend le même nombre de députés que le Grand Conseil et reste en charge pendant cinq ans au maximum.[^43]
+<sup>3</sup> L’Assemblée constituante est élue dans un délai de six mois, selon les règles prévues pour l’élection du Grand Conseil; elle comprend le même nombre de députés que le Grand Conseil et reste en charge pendant cinq ans au maximum.[^45]
 
 <sup>4</sup> Le Conseil d’État et le Grand Conseil appliquent la procédure prévue pour la législation cantonale.
 
 ## Révision partielle:
 
-### 1. Proposition[^44]
+### 1. Proposition[^46]
 
-### 2. ...
+### 2. …
 
 ###### Art. 85
 
@@ -962,7 +971,7 @@ La révision totale de la constitution peut être demandée par:
 
 <sup>3</sup> La révision partielle doit se limiter à un domaine de réglementation qui forme une unité; elle peut porter sur plusieurs dispositions.
 
-<sup>4</sup> La récolte des signatures doit se faire dans les 100 jours suivant la publication de la demande d’initiative dans la Feuille officielle.[^45]
+<sup>4</sup> La récolte des signatures doit se faire dans les 100 jours suivant la publication de la demande d’initiative dans la Feuille officielle.[^47]
 
 ### 3. Recevabilité
 
@@ -994,7 +1003,7 @@ Si le Grand Conseil oppose un contre-projet à la demande d’initiative populai
 
 <sup>1</sup> Dans le cas d’une révision totale, l’autorité désignée doit préparer le projet dans les cinq ans suivant la publication des résultats de la votation préliminaire dans la Feuille officielle.
 
-<sup>2</sup> Dans le cas d’une révision partielle, le Grand Conseil doit conclure les délibérations dans les 18 mois suivant la publication de l’aboutissement de la demande d’initiative populaire dans la Feuille officielle ou suivant la présentation du message du Conseil d’État.[^46]
+<sup>2</sup> Dans le cas d’une révision partielle, le Grand Conseil doit conclure les délibérations dans les 18 mois suivant la publication de l’aboutissement de la demande d’initiative populaire dans la Feuille officielle ou suivant la présentation du message du Conseil d’État.[^48]
 
 ## Votations
 
@@ -1046,11 +1055,11 @@ L’ancien droit régit la durée du mandat des autorités et des magistrats, ai
 
 ## Disposition transitoire ad art. 9a
 
-###### Art 96[^47]
+###### Art 96[^49]
 
 L’art. 9*a* entre en vigueur en même temps que la loi d’application.
 
-# Disposition transitoire[^48]
+# Disposition transitoire[^50]
 
 Les modifications de lois rendues nécessaires par le nouvel art. 13, al. 3, et la modification de l’art. 14, al. 1, let. a, de la constitution entrent en vigueur au plus tard le 1<sup>er</sup> janvier 2016.
 
@@ -1465,12 +1474,14 @@ Référendum
 - [tab] – dépense soumise à 59<sup>1q</sup>
 - [tab] – droit d’initiative 17<sup>4</sup>, 28<sup>2,</sup>59<sup>1r</sup>
 - [tab] – facultatif 42, 45, 94
+- [tab] – financier obligatoire 42*a*
 - [tab] – votation sur 46
 
 Régime financier
 
 - [tab] – frein à l’endettement34<sup>ter</sup>
 - [tab] – principes 34<sup>bis</sup>
+- [tab] – référendum financier obligatoire 42*a*
 
 Religion 7<sup>1</sup>, 24
 
@@ -1548,7 +1559,7 @@ Votation/s - Vote
 
 Cf. aussi Élections, Initiative/s, Référendum
 
-[^1]: Texte original italien.
+[^1]: Le texte original est publié, sous le même chiffre, dans l’édition italienne du présent recueil.
 [^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
 [^3]: RS 101
 [^4]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
@@ -1557,42 +1568,44 @@ Cf. aussi Élections, Initiative/s, Référendum
 [^7]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
 [^8]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
 [^9]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
-[^10]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
-[^11]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er nov.2017. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 4, 3849).
-[^12]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
-[^13]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1, ch. 5, 2725).
-[^14]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
-[^15]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^16]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^10]: Acceptée en votation populaire du 13 juin 2021, en vigueur depuis le 1er oct. 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 4 al. 1, 1203).
+[^11]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
+[^12]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er nov.2017. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 4, 3849).
+[^13]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^14]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1, ch. 5, 2725).
+[^15]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^16]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
 [^17]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^18]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^19]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2014. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^20]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^21]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^22]: Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
-[^23]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^24]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 1er avr. 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
+[^18]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^19]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
+[^20]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2014. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^21]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^22]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^23]: Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^24]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
 [^25]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 1er avr. 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^26]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^27]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^28]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^26]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 1er avr. 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
+[^27]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
+[^28]: Accepté en votation populaire du 26 sept. 2021, en vigueur depuis le 18 fév. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 4 al. 2, 1203).
 [^29]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^30]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^31]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
-[^32]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
+[^30]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^31]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^32]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
 [^33]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
 [^34]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
-[^35]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^36]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^37]: Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
-[^38]: Abrogé en votation populaire du 9 fév. 2014, avec effet au 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^39]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 14 juil. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
-[^40]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
-[^41]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^42]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^43]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^35]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
+[^36]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2; 2017 5481).
+[^37]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^38]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^39]: Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^40]: Abrogé en votation populaire du 9 fév. 2014, avec effet au 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^41]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 14 juil. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^42]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^43]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
 [^44]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^45]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
-[^46]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
-[^47]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
-[^48]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383).
+[^45]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^46]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
+[^47]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2, 139).
+[^48]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5, 2725).
+[^49]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8; 2014 8899).
+[^50]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383).
