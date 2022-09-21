@@ -4,8 +4,8 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872"
 lang: "it"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20190322/it/xml/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20190322-it-xml-1.xml"
+version: "2022-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20220922/it/xml/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20220922-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>del Cantone di Appenzello Interno
 
-del 24 novembre 1872 (Stato 22 marzo 2019)[^2]
+del 24 novembre 1872 (Stato 22 settembre 2022)[^2]
 
 # Sezione I: Disposizioni generali
 
@@ -25,7 +25,7 @@ del 24 novembre 1872 (Stato 22 marzo 2019)[^2]
 
 <sup>2</sup> Il Popolo si dà la propria Costituzione, decide circa l’accettazione o la reiezione delle leggi e partecipa alle elezioni che competono alla Landsgemeinde.
 
-<sup>3</sup> Il Gran Consiglio emana mediante ordinanza le disposizioni necessarie.[^3]
+<sup>3</sup> In tutte le votazioni popolari e consiliari decide la maggioranza assoluta dei votanti. I Distretti e i Comuni hanno facoltà di sostituire al voto palese nell’Assemblea comunale il voto segreto alle urne. L’introduzione del voto alle urne è decisa a scrutinio segreto. Il Gran Consiglio emana mediante ordinanza le disposizioni necessarie.[^3]
 
 ###### Art. 2
 
@@ -367,7 +367,7 @@ Non possono far parte simultaneamente del Consiglio di Stato o di un tribunale:
 
 <sup>6</sup> I membri uscenti del Gran Consiglio devono essere sostituiti appena possibile. Il neoeletto subentra per il resto della legislatura.
 
-<sup>7</sup> I Distretti possono fissare a quattro anni al massimo la durata delle funzioni dei consiglieri distrettuali, dei membri del tribunale distrettuale, dei conciliatori e dei loro supplenti.[^70]
+<sup>7</sup> I Distretti possono fissare a quattro anni al massimo la durata delle funzioni dei consiglieri distrettuali, dei membri del tribunale distrettuale e dei conciliatori.[^70]
 
 <sup>8</sup> ...[^71]
 
@@ -393,17 +393,19 @@ Il presidente distrettuale, il suo vice e i consiglieri distrettuali provvedono 
 
 # Sezione VI[^75]: Autorità giudiziarie
 
-###### Art. 38
+###### Art. 38[^76]
 
-In ogni Distretto vi è un Ufficio di conciliazione. L’Assemblea distrettuale nomina per un biennio il conciliatore e il suo supplente. Non sono eleggibili i membri del Consiglio di Stato, i membri dei tribunali e le persone che, a titolo professionale, rappresentano le parti. I particolari circa l’organizzazione e la gestione dell’Ufficio e circa le funzioni del conciliatore come organo della giustizia sono specificati nella legislazione.
+In ogni Distretto vi è un Ufficio di conciliazione. L’Assemblea distrettuale nomina il conciliatore. I particolari circa l’organizzazione, la gestione dell’Ufficio e le funzioni del conciliatore come organo della giustizia sono specificati nella legislazione.
 
-###### Art. 39[^76]
+###### Art. 39[^77]
 
 <sup>1</sup> Il Tribunale distrettuale funge da tribunale di primo grado per le cause civili e penali sottoposte alla sua giurisdizione in virtù della legislazione.
 
-<sup>2</sup> La legislazione disciplina la formazione di sezioni speciali per la trattazione delle diverse cause.
+<sup>2</sup> Il Tribunale distrettuale è composto del presidente e dei giudici eletti dall’Assemblea distrettuale. Il Gran Consiglio può concludere un concordato intercantonale concernente l’impiego dei giudici dei provvedimenti coercitivi.[^78]
 
-###### Art. 40[^77]
+<sup>3</sup> L’organizzazione del Tribunale distrettuale è stabilita dalla legge.[^79]
+
+###### Art. 40[^80]
 
 <sup>1</sup> In quanto tribunale civile e penale, il Tribunale cantonale è giurisdizione di appello contro le sentenze dei tribunali distrettuali.
 
@@ -411,21 +413,23 @@ In ogni Distretto vi è un Ufficio di conciliazione. L’Assemblea distrettuale 
 
 <sup>3</sup> L’organizzazione del Tribunale cantonale è disciplinata dalla legge.
 
-###### Art. 41 e 42[^78]
+###### Art. 41 e 42[^81]
 
 ###### Art. 43
 
-<sup>1</sup> Se la legislazione non dispone altrimenti, le udienze dei tribunali e la pronuncia della sentenza sono pubbliche.[^79]
+<sup>1</sup> Se la legislazione non dispone altrimenti, le udienze dei tribunali e la pronuncia della sentenza sono pubbliche.[^82]
 
 <sup>2</sup> Il quorum nei tribunali è determinato dalla legislazione.
 
 <sup>3</sup> La legislazione disciplina altresì la tenuta dei processi verbali e il servizio di cancelleria.
 
-###### Art. 44
+###### Art. 44[^83]
 
-<sup>1</sup> I membri dei tribunali non possono far parte simultaneamente di un’altra autorità giudiziaria ordinaria nel Cantone.
+<sup>1</sup> I membri dei tribunali non possono far parte simultaneamente di più di un’autorità giudiziaria nel Cantone.
 
-<sup>2</sup> I membri del Consiglio di Stato, del Gran Consiglio e dei Consigli distrettuali non possono far parte di un tribunale. [^80]
+<sup>2</sup> I membri del Consiglio di Stato, del Gran Consiglio e dei Consigli distrettuali non possono far parte delle autorità giudiziarie del Cantone.
+
+<sup>3</sup> Non può essere eletto giudice di conciliazione chi a titolo professionale rappresenta le parti.
 
 ###### Art. 45
 
@@ -437,25 +441,25 @@ In ogni Distretto vi è un Ufficio di conciliazione. L’Assemblea distrettuale 
 
 ###### Art. 46
 
-<sup>1</sup> Le parrocchie e i Comuni scolastici sono composti di persone che hanno capacità di voto secondo l’articolo 16.[^81]
+<sup>1</sup> Le parrocchie e i Comuni scolastici sono composti di persone che hanno capacità di voto secondo l’articolo 16.[^84]
 
-<sup>2</sup> Tali persone si riuniscono annualmente in assemblea ordinaria; si riuniscono in assemblea straordinaria su convocazione del Consiglio parrocchiale o scolastico.[^82]
+<sup>2</sup> Tali persone si riuniscono annualmente in assemblea ordinaria; si riuniscono in assemblea straordinaria su convocazione del Consiglio parrocchiale o scolastico.[^85]
 
-<sup>3</sup> Esse eleggono il Consiglio parrocchiale e il Consiglio scolastico.[^83]
+<sup>3</sup> Esse eleggono il Consiglio parrocchiale e il Consiglio scolastico.[^86]
 
-<sup>4</sup> Il Consiglio parrocchiale e il Consiglio scolastico constano di cinque a nove membri.[^84]
+<sup>4</sup> Il Consiglio parrocchiale e il Consiglio scolastico constano di cinque a nove membri.[^87]
 
-<sup>5</sup> Le parrocchie prendono atto del rapporto annuale sulla gestione finanziaria delle loro amministrazioni. Decidono, senza intaccare i fondi, circa la copertura delle spese che non possano essere finanziate con gli introiti, nonché circa la realizzazione di opere edili di una certa importanza.[^85]
+<sup>5</sup> Le parrocchie prendono atto del rapporto annuale sulla gestione finanziaria delle loro amministrazioni. Decidono, senza intaccare i fondi, circa la copertura delle spese che non possano essere finanziate con gli introiti, nonché circa la realizzazione di opere edili di una certa importanza.[^88]
 
-<sup>6</sup> Mediante concordato con un altro Cantone può essere convenuto che gli abitanti dei due Cantoni che professino la religione cattolica romana o evangelica riformata siano riconosciuti da parrocchie dell’altro Cantone come membri a pieno titolo, con tutti i pertinenti diritti e doveri. [^86]
+<sup>6</sup> Mediante concordato con un altro Cantone può essere convenuto che gli abitanti dei due Cantoni che professino la religione cattolica romana o evangelica riformata siano riconosciuti da parrocchie dell’altro Cantone come membri a pieno titolo, con tutti i pertinenti diritti e doveri. [^89]
 
 ###### Art. 47
 
-Il Consiglio parrocchiale e il Consiglio scolastico dirigono le amministrazioni loro subordinate, curando in particolare di promuoverne debitamente le finalità.[^87]
+Il Consiglio parrocchiale e il Consiglio scolastico dirigono le amministrazioni loro subordinate, curando in particolare di promuoverne debitamente le finalità.[^90]
 
 # Sezione VIII: Revisione della Costituzione
 
-###### Art. 48[^88]
+###### Art. 48[^91]
 
 <sup>1</sup> La presente Costituzione può essere riveduta in ogni tempo, totalmente o parzialmente.
 
@@ -473,13 +477,13 @@ Il Consiglio parrocchiale e il Consiglio scolastico dirigono le amministrazioni 
 
 <sup>1</sup> La presente Costituzione entra in vigore alla Landsgemeinde ordinaria di domenica 27 aprile 1873.
 
-<sup>2</sup> Tutte le leggi e ordinanze e tutti gli altri atti cantonali contenenti norme di diritto di obbligatorietà generale devono essere pubblicati nelle Raccolte delle leggi. Gli atti che non vi figuravano il 1° luglio 1992 sono considerati abrogati.[^89]
+<sup>2</sup> Tutte le leggi e ordinanze e tutti gli altri atti cantonali contenenti norme di diritto di obbligatorietà generale devono essere pubblicati nelle Raccolte delle leggi. Gli atti che non vi figuravano il 1° luglio 1992 sono considerati abrogati.[^92]
 
-...[^90]
+...[^93]
 
-###### Art. 2[^91]
+###### Art. 2[^94]
 
-###### Art. 3[^92]
+###### Art. 3[^95]
 
 # Indice delle materie
 
@@ -767,6 +771,7 @@ Gestione finanziaria 46
 
 Giudice/i
 
+- [tab] – di conciliazione 44
 - [tab] – garanzia del giudice naturale 6
 
 **Gran Consiglio**22 ss
@@ -907,7 +912,9 @@ Nomine
 Organizzazione/i
 
 - [tab] – organizzazione
-  - [tab] – del Tribunale cantonale 40
+  - [tab] – del Tribunale
+  - – cantonale 40
+  - – distrettuale 39
   - [tab] – dell’Ufficio di conciliazione 38
   - [tab] – della giustizia amministrativa 45
   - [tab] – civile 45
@@ -1088,9 +1095,9 @@ Voto
 - [tab] – voto consultivo 25
 - [tab]
 
-[^1]: Dal testo originale tedesco.
+[^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
 [^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
-[^3]: Accettato dalla Landsgemeinde del 28 apr. 2013, in vigore dal 28 apr. 2013. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 6 lett. a, 2015 6231).
+[^3]: Per accettato dalla Landsgemeinde del 28 apr. 2013, in vigore dal 28 apr. 2013. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 6 lett. a, 2015 6231).
 [^4]: Accettato dalla Landsgemeinde del 30 apr. 2000, in vigore dal 30 apr. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 5, 2000 4567).
 [^5]: Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 [^6]: Accettato dalla Landsgemeinde del 24 apr. 1960, in vigore dal 24 apr. 1960. Garanzia dell’AF del 29 giu. 1960 (FF 1960 II 224 4 ediz. ted. 225 4 ediz. franc.).
@@ -1157,26 +1164,29 @@ Voto
 [^67]: Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 [^68]: Accettato dalla Landsgemeinde del 29 apr. 2012, in vigore dal 29 apr. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 3 195).
 [^69]: Accettato dalla Landsgemeinde del 29 apr. 2012, in vigore dal 29 apr. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 3 195).
-[^70]: Accettato dalla Landsgemeinde del 29 apr. 2012, in vigore dal 29 apr. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 3 195).
+[^70]: Accettato dalla Landsgemeinde del 9 mag. 2021, in vigore dal 1° giu. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 3, 1203).
 [^71]: Accettato dalla Landsgemeinde del 29 apr. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 6, 2007 6913). Abrogato dalla Landsgemeinde del 29 apr. 2012, con effetto dal 29 apr. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 3 195).
 [^72]: Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
 [^73]: Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 [^74]: Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 [^75]: Accettato dalla Landsgemeinde del 24 apr. 1949, in vigore dal 24 apr. 1949. Garanzia dell’AF del 29 set. 1949 (FF 1949 II 587 353 ediz. ted. 591 353 ediz. franc.).
-[^76]: Accettato dalla Landsgemeinde del 24 apr. 2005, in vigore dal 24 apr. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 3, 2609).
-[^77]: Accettato dalla Landsgemeinde del 26 apr. 1998, in vigore dal 26 apr. 1998. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 5, 2000 4567).
-[^78]: Abrogati dalla Landsgemeinde del 26 apr. 1998, con effetto dal 26 apr. 1998. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 5, 2000 4567).
-[^79]: Accettato dalla Landsgemeinde del 27 apr. 1986, in vigore dal 27 apr. 1986. Garanzia dell’AF del 18 giu. 1987 (FF 1987 II 808 art. 1 n. 3, I 1).
-[^80]: Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
-[^81]: Accettato dalla Landsgemeinde del 29 apr. 1979, in vigore dal 29 apr. 1979. Garanzia dell’AF del 13 dic. 1979 (FF 1979 III 1111 art. 1 n. 2 821).
-[^82]: Accettato dalla Landsgemeinde del 29 apr. 1979, in vigore dal 29 apr. 1979. Garanzia dell’AF del 13 dic. 1979 (FF 1979 III 1111 art. 1 n. 2 821).
-[^83]: Accettato dalla Landsgemeinde del 29 apr. 2007, in vigore dal 29 apr. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 6, 2007 6913).
-[^84]: Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
-[^85]: Originario cpv. 2.
-[^86]: Originario cpv. 3. Accettato dalla Landsgemeinde del 27 apr. 2008, in vigore dal 27 apr. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167art. 1 n. 2931).
-[^87]: Originario cpv. 1. Il tenore dell’originario cpv. 2 è stato abrogato dalla Landsgemeinde del 25 apr. 2004, con effetto dal 25 apr. 2004. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
-[^88]: Accettato dalla Landsgemeinde del 25 apr. 1982, in vigore dal 25 apr. 1982. Garanzia dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 3 721).
-[^89]: Originario cpv. 3. Accettato dalla Landsgemeinde del 25 apr. 1993, in vigore dal 25 apr. 1993. Garanzia dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 2, 1993 IV 409). L’originario cpv. 2 è stato abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
-[^90]: L’originario cpv. 4 è stato abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
-[^91]: Accettato dalla Landsgemeinde del 1° mag 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 2, 2012 7501). Abrogato dalla Dec. del Consiglio di Stato del 12 mag. 2015, dopo esecuzione.
-[^92]: Accettato dalla Landsgemeinde del 29 apr. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 3 in vigore dal). Abrogato dalla Dec. del Consiglio di Stato del 18 ago. 2014, dopo esecuzione.
+[^76]: Accettato dalla Landsgemeinde del 9 mag. 2021, in vigore dal 1° giu. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 3, 1203).
+[^77]: Accettato dalla Landsgemeinde del 24 apr. 2005, in vigore dal 24 apr. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 3, 2609).
+[^78]: Accettato dalla Landsgemeinde del 9 mag. 2021, in vigore dal 1° giu. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 3, 1203).
+[^79]: Accettato dalla Landsgemeinde del 9 mag. 2021, in vigore dal 1° giu. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 3, 1203).
+[^80]: Accettato dalla Landsgemeinde del 26 apr. 1998, in vigore dal 26 apr. 1998. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 5, 2000 4567).
+[^81]: Abrogati dalla Landsgemeinde del 26 apr. 1998, con effetto dal 26 apr. 1998. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 5, 2000 4567).
+[^82]: Accettato dalla Landsgemeinde del 27 apr. 1986, in vigore dal 27 apr. 1986. Garanzia dell’AF del 18 giu. 1987 (FF 1987 II 808 art. 1 n. 3, I 1).
+[^83]: Accettato dalla Landsgemeinde del 9 mag. 2021, in vigore dal 1° giu. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 3, 1203).
+[^84]: Accettato dalla Landsgemeinde del 29 apr. 1979, in vigore dal 29 apr. 1979. Garanzia dell’AF del 13 dic. 1979 (FF 1979 III 1111 art. 1 n. 2 821).
+[^85]: Accettato dalla Landsgemeinde del 29 apr. 1979, in vigore dal 29 apr. 1979. Garanzia dell’AF del 13 dic. 1979 (FF 1979 III 1111 art. 1 n. 2 821).
+[^86]: Accettato dalla Landsgemeinde del 29 apr. 2007, in vigore dal 29 apr. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 6, 2007 6913).
+[^87]: Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
+[^88]: Originario cpv. 2.
+[^89]: Originario cpv. 3. Accettato dalla Landsgemeinde del 27 apr. 2008, in vigore dal 27 apr. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167art. 1 n. 2931).
+[^90]: Originario cpv. 1. Il tenore dell’originario cpv. 2 è stato abrogato dalla Landsgemeinde del 25 apr. 2004, con effetto dal 25 apr. 2004. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
+[^91]: Accettato dalla Landsgemeinde del 25 apr. 1982, in vigore dal 25 apr. 1982. Garanzia dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 3 721).
+[^92]: Originario cpv. 3. Accettato dalla Landsgemeinde del 25 apr. 1993, in vigore dal 25 apr. 1993. Garanzia dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 2, 1993 IV 409). L’originario cpv. 2 è stato abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
+[^93]: L’originario cpv. 4 è stato abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
+[^94]: Accettato dalla Landsgemeinde del 1° mag 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 2, 2012 7501). Abrogato dalla Dec. del Consiglio di Stato del 12 mag. 2015, dopo esecuzione.
+[^95]: Accettato dalla Landsgemeinde del 29 apr. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 3 in vigore dal). Abrogato dalla Dec. del Consiglio di Stato del 18 ago. 2014, dopo esecuzione.

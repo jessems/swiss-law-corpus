@@ -4,8 +4,8 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872"
 lang: "de"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20190322/de/xml/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20190322-de-xml-1.xml"
+version: "2022-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20220922/de/xml/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20220922-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung<br>für den Eidgenössischen Stand Appenzell I. Rh.
 
-vom 24. Wintermonat 1872 (Stand am 22. März 2019)[^1]
+vom 24. Wintermonat 1872 (Stand am 22. September 2022)[^1]
 
 # I. Abschnitt: Allgemeine Bestimmungen
 
@@ -23,7 +23,7 @@ vom 24. Wintermonat 1872 (Stand am 22. März 2019)[^1]
 
 <sup>2</sup> Das Volk gibt sich seine Verfassung, entscheidet über Annahme oder Verwerfung der Gesetze und nimmt die der Landsgemeinde zustehenden Wahlen vor.
 
-<sup>3</sup> Der Grosse Rat regelt das Erforderliche durch Verordnung.[^2]
+<sup>3</sup> Bei allen Volks- und Ratsabstimmungen entscheidet die absolute Mehrheit der Stimmenden. Den Bezirken und Gemeinden steht es frei, die offene Abstimmung an der Gemeindeversammlung durch geheime Abstimmung an der Urne zu ersetzen. Der Entscheid über die Einführung der Urnenabstimmung hat im geheimen Verfahren zu erfolgen. Der Grosse Rat regelt das Erforderliche durch Verordnung.[^2]
 
 ###### Art. 2
 
@@ -364,7 +364,7 @@ In die Standeskommission und die Gerichte können nicht zugleich Einsitz nehmen:
 
 <sup>6</sup> Ausscheidende Mitglieder des Grossen Rates sind sobald als möglich zu ersetzen. Das neu gewählte Mitglied tritt in die Amtsdauer des ausscheidenden Mitgliedes ein.
 
-<sup>7</sup> Die Bezirke können für die Wahl der Bezirksräte, der Mitglieder des Bezirksgerichts und der Vermittler sowie deren Stellvertreter eine höchstens vierjährige Amtsdauer beschliessen.[^69]
+<sup>7</sup> Die Bezirke können für die Wahl der Bezirksräte, der Mitglieder des Bezirksgerichts und der Vermittler eine höchstens vierjährige Amtsdauer beschliessen.[^69]
 
 <sup>8</sup> …[^70]
 
@@ -390,17 +390,19 @@ Hauptleute und Räte sorgen für die Ausführung der hoheitlichen Verfügungen, 
 
 # VI. Abschnitt:[^74] Richterliche Behörden
 
-###### Art. 38
+###### Art. 38[^75]
 
-In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksversammlung wählt für eine Amtsdauer von zwei Jahren einen Vermittler und einen Stellvertreter. Nicht wählbar sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Parteivertreter. Das Nähere über Organisation, Geschäftsführung und Funktion des Vermittlers als Organ der Rechtspflege wird durch die Gesetzgebung bestimmt.
+In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksgemeinde wählt einen Vermittler. Das Nähere über Organisation, Geschäftsführung und Funktion des Vermittlers als Organ der Rechtspflege wird durch die Gesetzgebung bestimmt.
 
-###### Art. 39[^75]
+###### Art. 39[^76]
 
 <sup>1</sup> Das Bezirksgericht ist das Gericht erster Instanz in den seiner Beurteilung unterstellten Straf- und Zivilsachen nach Massgabe der Gesetzgebung.
 
-<sup>2</sup> Die Bildung von besonderen Abteilungen zur Erledigung der Geschäfte wird durch die Gesetzgebung geordnet.
+<sup>2</sup> Dem Bezirksgericht gehören neben dem Präsidenten die von den Bezirksgemeinden gewählten Richter an. Für den Einsatz von Zwangsmassnahmenrichtern kann der Grosse Rat eine interkantonale Vereinbarung abschliessen.[^77]
 
-###### Art. 40[^76]
+<sup>3</sup> Die Organisation des Bezirksgerichts wird durch das Gesetz bestimmt.[^78]
+
+###### Art. 40[^79]
 
 <sup>1</sup> Das Kantonsgericht ist als Zivil- und Strafgericht Berufungsinstanz gegen Erkenntnisse der Bezirksgerichte.
 
@@ -408,21 +410,23 @@ In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksversammlung wählt für
 
 <sup>3</sup> Die Organisation des Kantonsgerichts wird durch das Gesetz bestimmt.
 
-###### Art. 41 und 42[^77]
+###### Art. 41 und 42[^80]
 
 ###### Art. 43
 
-<sup>1</sup> Die Verhandlungen der Gerichte und die Urteilseröffnung sind öffentlich, soweit die Gesetzgebung nichts anderes bestimmt.[^78]
+<sup>1</sup> Die Verhandlungen der Gerichte und die Urteilseröffnung sind öffentlich, soweit die Gesetzgebung nichts anderes bestimmt.[^81]
 
 <sup>2</sup> Die Beschlussfähigkeit der Gerichte wird durch die Gesetzgebung geregelt.
 
 <sup>3</sup> Die Protokollführung und der Kanzleidienst bei den Gerichten werden durch die Gesetzgebung geregelt.
 
-###### Art. 44
+###### Art. 44[^82]
 
-<sup>1</sup> Die Mitglieder der Gerichte dürfen nicht gleichzeitig mehr als einer ordentlichen Gerichtsbehörde im Kanton angehören.
+<sup>1</sup> Die Mitglieder der Gerichte dürfen nicht gleichzeitig mehr als einer richterlichen Behörde im Kanton angehören.
 
-<sup>2</sup> Die Mitglieder der Standeskommission, des Grossen Rates sowie die Bezirksräte können den Gerichten nicht angehören.[^79]
+<sup>2</sup> Die Mitglieder der Standeskommission, des Grossen Rates sowie die Bezirksräte können keiner richterlichen Behörde im Kanton angehören.
+
+<sup>3</sup> Berufsmässige Parteivertreter sind als Vermittler nicht wählbar.
 
 ###### Art. 45
 
@@ -434,25 +438,25 @@ In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksversammlung wählt für
 
 ###### Art. 46
 
-<sup>1</sup> Die Kirch- und Schulgemeinden bestehen aus den nach Artikel 16 Stimmfähigen.[^80]
+<sup>1</sup> Die Kirch- und Schulgemeinden bestehen aus den nach Artikel 16 Stimmfähigen.[^83]
 
-<sup>2</sup> Sie versammeln sich ordentlicherweise einmal im Jahr; ausserordentlicherweise auf Einberufung ihrer Kirchen- und Schulräte hin.[^81]
+<sup>2</sup> Sie versammeln sich ordentlicherweise einmal im Jahr; ausserordentlicherweise auf Einberufung ihrer Kirchen- und Schulräte hin.[^84]
 
-<sup>3</sup> Sie wählen die Kirchen- und Schulräte.[^82]
+<sup>3</sup> Sie wählen die Kirchen- und Schulräte.[^85]
 
-<sup>4</sup> Die Kirchen- und Schulräte bestehen aus fünf bis neun Mitgliedern.[^83]
+<sup>4</sup> Die Kirchen- und Schulräte bestehen aus fünf bis neun Mitgliedern.[^86]
 
-<sup>5</sup> Die Kirchgemeinden nehmen einen Jahresbericht über die Rechnungsführung ihrer Verwaltungen entgegen. Sie bestimmen ohne Angriff der Fonds über die Deckung der Ausgaben, welche aus den Einnahmen nicht bestritten werden können, ebenso über die Vornahme von wichtigeren Bauten.[^84]
+<sup>5</sup> Die Kirchgemeinden nehmen einen Jahresbericht über die Rechnungsführung ihrer Verwaltungen entgegen. Sie bestimmen ohne Angriff der Fonds über die Deckung der Ausgaben, welche aus den Einnahmen nicht bestritten werden können, ebenso über die Vornahme von wichtigeren Bauten.[^87]
 
-<sup>6</sup> Durch Konkordat mit einem anderen Kanton kann bestimmt werden, dass die Einwohner der beiden Kantone, welche sich zur römisch-katholischen bzw. zur evangelisch-reformierten Konfession bekennen, von Kirchgemeinden im anderen Kanton als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen anerkannt werden.[^85]
+<sup>6</sup> Durch Konkordat mit einem anderen Kanton kann bestimmt werden, dass die Einwohner der beiden Kantone, welche sich zur römisch-katholischen bzw. zur evangelisch-reformierten Konfession bekennen, von Kirchgemeinden im anderen Kanton als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen anerkannt werden.[^88]
 
 ###### Art. 47
 
-Den Kirchen- und Schulräten steht die Leitung der ihnen anheim gestellten Verwaltungen zu, besonders die gedeihliche Förderung der in diesen liegenden Zwecke.[^86]
+Den Kirchen- und Schulräten steht die Leitung der ihnen anheim gestellten Verwaltungen zu, besonders die gedeihliche Förderung der in diesen liegenden Zwecke.[^89]
 
 # VIII. Abschnitt: Abänderung der Verfassung
 
-###### Art. 48[^87]
+###### Art. 48[^90]
 
 <sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise abgeändert werden.
 
@@ -470,13 +474,13 @@ Den Kirchen- und Schulräten steht die Leitung der ihnen anheim gestellten Verwa
 
 <sup>1</sup> Vorliegende Verfassung tritt an der ordentlichen Landsgemeinde 1873, sonntags, den 27. April, in Kraft.
 
-<sup>2</sup> Alle kantonalen Gesetze, Verordnungen und weiteren Erlasse mit rechtssetzendem allgemeinverbindlichem Inhalt sind in die Gesetzessammlungen aufzunehmen. Sie gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.[^88]
+<sup>2</sup> Alle kantonalen Gesetze, Verordnungen und weiteren Erlasse mit rechtssetzendem allgemeinverbindlichem Inhalt sind in die Gesetzessammlungen aufzunehmen. Sie gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.[^91]
 
-…[^89]
+…[^92]
 
-###### Art. 2[^90]
+###### Art. 2[^93]
 
-###### Art. 3[^91]
+###### Art. 3[^94]
 
 # Sachregister
 
@@ -968,93 +972,96 @@ Wahlen
 **Zwangsabtretung** 4
 
 [^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-[^2]: Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
-[^3]: Angenommen an der Landsgemeinde vom 30. April 2000, in Kraft seit 30. April 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
-[^4]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^5]: Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
-[^6]: Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
-[^7]: Aufgehoben an der Landsgemeinde vom 24. April 1960, mit Wirkung seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
-[^8]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^9]: Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^10]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
-[^11]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-[^12]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-[^13]: Angenommen an der Landsgemeinde vom 29. April 2018, in Kraft seit 1. Mai 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 6, 2018 7741).
-[^14]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-[^15]: Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
-[^16]: Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
+[^2]: Vierter Satz angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a; 2015 7615).
+[^3]: Angenommen an der Landsgemeinde vom 30. April 2000, in Kraft seit 30. April 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5; 2000 5255).
+[^4]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^5]: Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224, 4).
+[^6]: Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224, 4).
+[^7]: Aufgehoben an der Landsgemeinde vom 24. April 1960, mit Wirkung seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224, 4).
+[^8]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^9]: Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^10]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587, 353).
+[^11]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3, 765).
+[^12]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3, 765).
+[^13]: Angenommen an der Landsgemeinde vom 29. April 2018, in Kraft seit 1. Mai 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 6; 2018 7741).
+[^14]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3, 765).
+[^15]: Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7; 2014 9091).
+[^16]: Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7; 2014 9091).
 [^17]: Aufgehoben an der Landsgemeinde vom 30. April 1995, mit Wirkung seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-[^18]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^18]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
 [^19]: Aufgehoben an der Landsgemeinde vom 30. April 1995, mit Wirkung seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
 [^20]: Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-[^21]: Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 4, 2003 8087).
-[^22]: Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^23]: Angenommen an der Landsgemeinde vom 25. April 2004, in Kraft seit 25. April 2004. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^24]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^21]: Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 4; 2003 8087).
+[^22]: Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^23]: Angenommen an der Landsgemeinde vom 25. April 2004, in Kraft seit 25. April 2004. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^24]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
 [^25]: Angenommen an der Landsgemeinde vom 25. April 1993, in Kraft seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465).
-[^26]: Angenommen an der Landsgemeinde vom 26. April 1992, in Kraft seit 26. April 1992. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 8 II 180).
-[^27]: Angenommen an der Landsgemeinde vom 30. April 2017, in Kraft seit 30. April 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 3 1207).
-[^28]: Angenommen an der Landsgemeinde vom 26. April 2015, in Kraft seit 26. April 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. b, 2015 7615).
-[^29]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^30]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^31]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^32]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
+[^26]: Angenommen an der Landsgemeinde vom 26. April 1992, in Kraft seit 26. April 1992. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 8, II 180).
+[^27]: Angenommen an der Landsgemeinde vom 30. April 2017, in Kraft seit 30. April 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 3, 1207).
+[^28]: Angenommen an der Landsgemeinde vom 26. April 2015, in Kraft seit 26. April 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. b; 2015 7615).
+[^29]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^30]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^31]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^32]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6; 2007 7663).
 [^33]: Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-[^34]: Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^35]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^34]: Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^35]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
 [^36]: Ursprünglich Ziff. 2. Die ursprüngliche Ziff. 1 wurde aufgehoben an der Landsgemeinde vom 25. April 1993, mit Wirkung seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465).
 [^37]: Ursprünglich Ziff. 3.
-[^38]: Angenommen an der Landsgemeinde vom 1. Mai 2011, in Kraft seit 1. Mai 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513).
-[^39]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^40]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^41]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^42]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^43]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^44]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
-[^45]: Ursprünglich Abs. 2. Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
+[^38]: Angenommen an der Landsgemeinde vom 1. Mai 2011, in Kraft seit 1. Mai 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2; 2012 8513).
+[^39]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^40]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^41]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^42]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^43]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^44]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6; 2007 7663).
+[^45]: Ursprünglich Abs. 2. Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a; 2015 7615).
 [^46]: SR 101
-[^47]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^48]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^49]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^50]: Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
-[^51]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^52]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^53]: Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3 2813).
-[^54]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^55]: Angenommen an der Landsgemeinde vom 25. April 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513).
+[^47]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^48]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^49]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^50]: Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a; 2015 7615).
+[^51]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^52]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^53]: Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3, 2813).
+[^54]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^55]: Angenommen an der Landsgemeinde vom 25. April 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2; 2012 8513).
 [^56]: Ursprünglich Abs. 8. Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301). Der ursprüngliche Abs. 7 wurde aufgehoben durch Art. 209 Ziff. 1 des Einführungsgesetzes vom 30. April 1911 zum ZGB.
-[^57]: Ursprünglich Abs. 9. Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
-[^58]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
-[^59]: Angenommen an der Landsgemeinde vom 30. April 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 4 629).
-[^60]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
+[^57]: Ursprünglich Abs. 9. Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587, 353).
+[^58]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6; 2007 7663).
+[^59]: Angenommen an der Landsgemeinde vom 30. April 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 4, 629).
+[^60]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587, 353).
 [^61]: Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-[^62]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^63]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^64]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^65]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^66]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^67]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
-[^68]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
-[^69]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
-[^70]: Angenommen an der Landsgemeinde vom 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663). Aufgehoben an der Landsgemeinde vom 29. April 2012, mit Wirkung seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
+[^62]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^63]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^64]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^65]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3, I 969).
+[^66]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3; 2004 5629).
+[^67]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 195).
+[^68]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 195).
+[^69]: Angenommen an der Landsgemeinde vom 9. Mai 2021, in Kraft seit 1. Juni 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 3, 1203).
+[^70]: Angenommen an der Landsgemeinde vom 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6; 2007 7663). Aufgehoben an der Landsgemeinde vom 29. April 2012, mit Wirkung seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 195).
 [^71]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
 [^72]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
 [^73]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
 [^74]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
-[^75]: Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3 2813).
-[^76]: Angenommen an der Landsgemeinde vom 26. April 1998, in Kraft seit 26. April 1998. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
-[^77]: Aufgehoben an der Landsgemeinde vom 26. April 1998, mit Wirkung seit 26. April 1998. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
-[^78]: Angenommen an der Landsgemeinde vom 27. April 1986, in Kraft seit 27. April 1986. Gewährleistungsbeschluss vom 18. Juni 1987 (BBl 1987 II 964 Art. 1 Ziff. 3, I 1).
-[^79]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-[^80]: Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979. Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
-[^81]: Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979. Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
-[^82]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
-[^83]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^84]: Ursprünglich Abs. 2.
-[^85]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2008, in Kraft seit 27. April 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 2 1191).
-[^86]: Ursprünglich Abs. 1. Der Inhalt des ursprünglichen Abs. 2 wurde aufgehoben an der Landsgemeinde vom 25. April 2004, mit Wirkung seit 25. April 2004. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^87]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-[^88]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 25. April 1993, in Kraft seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465). Der ursprüngliche Abs. 2 wurde aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^89]: Der ursprüngliche Abs. 4 wurde aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-[^90]: Angenommen an der Landsgemeinde vom 1. Mai 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513). Nach Vollzug aufgehoben durch Beschluss der Standeskommission vom 12. Mai 2015.
-[^91]: Angenommen an der Landsgemeinde vom 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195). Nach Vollzug aufgehoben durch Beschluss der Standeskommission vom 18. Aug. 2014.
+[^75]: Angenommen an der Landsgemeinde vom 9. Mai 2021, in Kraft seit 1. Juni 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 3, 1203).
+[^76]: Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3 2813).
+[^77]: Angenommen an der Landsgemeinde vom 9. Mai 2021, in Kraft seit 1. Juni 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 3, 1203).
+[^78]: Angenommen an der Landsgemeinde vom 9. Mai 2021, in Kraft seit 1. Juni 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 3, 1203).
+[^79]: Angenommen an der Landsgemeinde vom 26. April 1998, in Kraft seit 26. April 1998. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
+[^80]: Aufgehoben an der Landsgemeinde vom 26. April 1998, mit Wirkung seit 26. April 1998. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
+[^81]: Angenommen an der Landsgemeinde vom 27. April 1986, in Kraft seit 27. April 1986. Gewährleistungsbeschluss vom 18. Juni 1987 (BBl 1987 II 964 Art. 1 Ziff. 3, I 1).
+[^82]: Angenommen an der Landsgemeinde vom 9. Mai 2021, in Kraft seit 1. Juni 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 3, 1203).
+[^83]: Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979. Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
+[^84]: Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979. Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
+[^85]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
+[^86]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^87]: Ursprünglich Abs. 2.
+[^88]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2008, in Kraft seit 27. April 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 2 1191).
+[^89]: Ursprünglich Abs. 1. Der Inhalt des ursprünglichen Abs. 2 wurde aufgehoben an der Landsgemeinde vom 25. April 2004, mit Wirkung seit 25. April 2004. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^90]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
+[^91]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 25. April 1993, in Kraft seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465). Der ursprüngliche Abs. 2 wurde aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^92]: Der ursprüngliche Abs. 4 wurde aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^93]: Angenommen an der Landsgemeinde vom 1. Mai 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513). Nach Vollzug aufgehoben durch Beschluss der Standeskommission vom 12. Mai 2015.
+[^94]: Angenommen an der Landsgemeinde vom 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195). Nach Vollzug aufgehoben durch Beschluss der Standeskommission vom 18. Aug. 2014.
