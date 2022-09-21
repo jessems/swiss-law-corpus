@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Verfassung des Kantons Bern, vom 6. Juni 1993 (KV)"
 short: "KV"
 lang: "de"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20150311/de/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20150311-de-xml-1.xml"
+version: "2022-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20220922/de/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20220922-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verfassung<br>des Kantons Bern
 
-vom 6. Juni 1993 (Stand am 11. März 2015)[^1]
+vom 6. Juni 1993 (Stand am 22. September 2022)[^1]
 
 In der Absicht, Freiheit und Recht zu schützen und ein Gemeinwesen zu gestalten, in dem alle in Verantwortung gegenüber der Schöpfung zusammenleben,
 
@@ -342,7 +342,7 @@ Kanton und Gemeinden setzen sich zum Ziel, dass:
 
 # 3 Öffentliche Aufgaben
 
-## 3.1 Umwelt-, Landschafts- und Heimatschutz
+## 3.1 Umwelt-, Klima-, Landschafts- und Heimatschutz[^11]
 
 ### Umweltschutz
 
@@ -358,11 +358,23 @@ Kanton und Gemeinden setzen sich zum Ziel, dass:
 
 <sup>5</sup> Kosten für Umweltschutzmassnahmen sind in der Regel nach dem Verursacherprinzip zu tragen.
 
+### Klimaschutz
+
+###### Art. 31a[^12]
+
+<sup>1</sup> Kanton und Gemeinden setzen sich aktiv für die Begrenzung der Klimaveränderung und deren nachteiliger Auswirkungen ein.
+
+<sup>2</sup> Sie leisten im Rahmen ihrer Kompetenzen den erforderlichen Beitrag zur Erreichung der Klimaneutralität bis 2050 und stärken die Fähigkeit zur Anpassung an die nachteiligen Auswirkungen der Klimaveränderung.
+
+<sup>3</sup> Die Massnahmen zum Klimaschutz sind insgesamt auf eine Stärkung der Volkswirtschaft auszurichten sowie umwelt- und sozialverträglich auszugestalten. Sie beinhalten namentlich Instrumente der Innovations- und Technologieförderung.
+
+<sup>4</sup> Kanton und Gemeinden richten die öffentlichen Finanzflüsse insgesamt auf eine klimaneutrale und gegenüber der Klimaveränderung widerstandsfähige Entwicklung aus.
+
 ### Landschafts-<br>und Heimatschutz
 
 ###### Art. 32
 
-Kanton und Gemeinden treffen in Zusammenarbeit mit privaten Organisationen Massnahmen für die Erhaltung schützenswerter Landschafts- und Ortsbilder sowie der Naturdenkmäler und Kulturgüter
+Kanton und Gemeinden treffen in Zusammenarbeit mit privaten Organisationen Massnahmen für die Erhaltung schützenswerter Landschafts- und Ortsbilder sowie der Naturdenkmäler und Kulturgüter.
 
 ## 3.2 Raum- und Bauordnung
 
@@ -668,7 +680,7 @@ Obligatorisch unterliegen der Volksabstimmung:
 - c. interkantonale und internationale Verträge, die mit der Verfassung nicht vereinbar sind;
 - d. Änderungen des Kantonsgebietes, ausgenommen Grenzkorrekturen.
 
-<sup>2</sup> Vorlagen, die der fakultativen Volksabstimmung unterliegen, werden der obligatorischen Volksabstimmung unterstellt, wenn 100 Mitglieder des Grossen Rates es verlangen.[^11]
+<sup>2</sup> Vorlagen, die der fakultativen Volksabstimmung unterliegen, werden der obligatorischen Volksabstimmung unterstellt, wenn 100 Mitglieder des Grossen Rates es verlangen.[^13]
 
 ### Fakultative Volksabstimmung
 
@@ -683,7 +695,7 @@ Ferner unterliegen der Volksabstimmung, wenn das Referendum zustande gekommen is
 - c. Ausgabenbeschlüsse des Grossen Rates, sofern sie einmalige Ausgaben über zwei Millionen Franken oder wiederkehrende Ausgaben über 400 000 Franken betreffen;
 - d. Konzessionsbeschlüsse des Grossen Rates;
 - e. Grundsatzbeschlüsse des Grossen Rates;
-- f.[^12] weitere Sachbeschlüsse des Grossen Rates, wenn das Gesetz es vorschreibt sowie wenn der Grosse Rat oder 70 seiner Mitglieder es verlangen. Nicht referendumsfähig sind Wahlen, Justizgeschäfte, der Geschäftsbericht und der Voranschlag.
+- f.[^14] weitere Sachbeschlüsse des Grossen Rates, wenn das Gesetz es vorschreibt sowie wenn der Grosse Rat oder 70 seiner Mitglieder es verlangen. Nicht referendumsfähig sind Wahlen, Justizgeschäfte, der Geschäftsbericht und der Voranschlag.
 
 <sup>2</sup> Das Referendum ist zustande gekommen, wenn innert drei Monaten seit Publikation der Vorlage 10 000 Stimmberechtigte die Volksabstimmung über den Gegenstand verlangen.
 
@@ -751,7 +763,7 @@ Dem Grossen Rat dürfen nicht gleichzeitig angehören:
 
 - a. die Mitglieder des Regierungsrates;
 - b. die Mitglieder der kantonalen richterlichen Behörden;
-- c.[^13] das Personal der zentralen und der dezentralen kantonalen Verwaltung;
+- c.[^15] das Personal der zentralen und der dezentralen kantonalen Verwaltung;
 - d. weitere Personen, sofern das Gesetz es vorsieht.
 
 <sup>2</sup> Wer Mitglied einer kantonalen richterlichen Behörde ist, darf nicht gleichzeitig dem Regierungsrat oder der kantonalen Verwaltung angehören.
@@ -800,7 +812,7 @@ Die Behörden müssen über ihre Tätigkeit ausreichend informieren.
 
 ### Mitglieder, Amtsdauer
 
-###### Art. 72[^14]
+###### Art. 72[^16]
 
 Der Grosse Rat besteht aus 160 Mitgliedern, die für eine vierjährige Amtsdauer gewählt werden.
 
@@ -810,11 +822,11 @@ Der Grosse Rat besteht aus 160 Mitgliedern, die für eine vierjährige Amtsdauer
 
 <sup>1</sup> Der Grosse Rat wird im Verhältniswahlverfahren gewählt.
 
-<sup>2</sup> Das Gesetz bezeichnet die Wahlkreise.[^15]
+<sup>2</sup> Das Gesetz bezeichnet die Wahlkreise.[^17]
 
-<sup>3</sup> Die Mandate werden entsprechend der Einwohnerzahl den Wahlkreisen zugeordnet. Dem Wahlkreis Berner Jura werden zwölf Mandate garantiert. Es ist eine angemessene Vertretung der französischsprachigen Minderheit des Wahlkreises Biel-Seeland sicherzustellen.[^16]
+<sup>3</sup> Die Mandate werden entsprechend der Einwohnerzahl den Wahlkreisen zugeordnet. Dem Wahlkreis Berner Jura werden zwölf Mandate garantiert. Es ist eine angemessene Vertretung der französischsprachigen Minderheit des Wahlkreises Biel-Seeland sicherzustellen.[^18]
 
-<sup>4</sup> Die Sitzverteilung an die Listen richtet sich nach den in den Wahlkreisen erzielten Parteistimmen.[^17]
+<sup>4</sup> Die Sitzverteilung an die Listen richtet sich nach den in den Wahlkreisen erzielten Parteistimmen.[^19]
 
 ### Rechtsetzung
 
@@ -829,7 +841,7 @@ Der Grosse Rat besteht aus 160 Mitgliedern, die für eine vierjährige Amtsdauer
 
 ### Planung
 
-###### Art. 75[^18]
+###### Art. 75[^20]
 
 Der Grosse Rat behandelt den Bericht über die Richtlinien der Regierungspolitik, den Aufgaben- und Finanzplan sowie weitere grundlegende Pläne in einzelnen Aufgabenbereichen.
 
@@ -840,7 +852,7 @@ Der Grosse Rat behandelt den Bericht über die Richtlinien der Regierungspolitik
 Der Grosse Rat beschliesst über:
 
 - a. den Voranschlag;
-- b.[^19] den Geschäftsbericht;
+- b.[^21] den Geschäftsbericht;
 - c. die Steueranlage;
 - d. den Rahmen einer Neuverschjuldung;
 - e. Ausgaben, soweit sie nicht in die Zuständigkeit des Regierungsrates fallen.
@@ -877,11 +889,11 @@ Der Grosse Rat beaufsichtigt die Regierung und die Geschäftsführung der oberst
 Der Grosse Rat:
 
 - a. berät und beschliesst über alle Gegenstände, die der Volksabstimmung unterliegen;
-- b. übt die von der Bundesverfassung[^20] den Kantonen eingeräumten Mitwirkungsrechte aus;
+- b. übt die von der Bundesverfassung[^22] den Kantonen eingeräumten Mitwirkungsrechte aus;
 - c. kann bei Vernehmlassungen an Bundesbehörden Stellung nehmen;
 - d. entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen Behörden;
 - e. beschliesst über Amnestie und Begnadigungen;
-- f.[^21] …
+- f.[^23] …
 - g. erfüllt weitere Aufgaben, die ihm durch Verfassung oder Gesetzgebung übertragen werden.
 
 <sup>2</sup> Das Gesetz überträgt die Kompetenz zur Verleihung, Änderung, Erneuerung und Übertragung von wichtigen Konzessionen dem Grossen Rat.
@@ -989,7 +1001,7 @@ Der Regierungsrat bestimmt unter Vorbehalt der Zuständigkeiten des Grossen Rate
 
 ###### Art. 89
 
-<sup>1</sup> Der Regierungsrat erstellt den Aufgaben- und Finanzplan und verabschiedet den Voranschlag und den Geschäftsbericht zuhanden des Grossen Rates.[^22]
+<sup>1</sup> Der Regierungsrat erstellt den Aufgaben- und Finanzplan und verabschiedet den Voranschlag und den Geschäftsbericht zuhanden des Grossen Rates.[^24]
 
 <sup>2</sup>
 
@@ -1038,7 +1050,7 @@ Der Regierungsrat kann ohne gesetzliche Grundlage Massnahmen ergreifen, um einge
 
 ### Bezirksverwaltung
 
-###### Art. 93[^23]
+###### Art. 93[^25]
 
 <sup>1</sup> Die Verwaltungsregionen und die Verwaltungskreise sind die ordentlichen dezentralen Verwaltungseinheiten des Kantons. Sie werden durch das Gesetz bezeichnet.
 
@@ -1095,7 +1107,7 @@ Durch Gesetz kann eine kantonale Ombudsstelle geschaffen werden.
 
 <sup>2</sup> Die Gerichtsverhandlungen sind öffentlich. Die Urteile sind schriftlich zu begründen. Das Gesetz bezeichnet die Ausnahmen.
 
-<sup>3</sup> Das Gesetz regelt die Zuständigkeit der Gerichte.[^24]
+<sup>3</sup> Das Gesetz regelt die Zuständigkeit der Gerichte.[^26]
 
 ### Zivilgerichte
 
@@ -1119,7 +1131,7 @@ Die Zivilgerichtsbarkeit wird ausgeübt durch:
 Die Strafgerichtsbarkeit wird ausgeübt durch:
 
 - a. die Gerichtspräsidentinnen und Gerichtspräsidenten;
-- b.[^25] die Kreisgerichte oder die regionalen Kollegialgerichte;
+- b.[^27] die Kreisgerichte oder die regionalen Kollegialgerichte;
 - c. die Jugendgerichte;
 - d. das Wirtschaftsstrafgericht;
 - e. das Obergericht.
@@ -1148,23 +1160,23 @@ Die Strafgerichtsbarkeit wird ausgeübt durch:
 
 <sup>4</sup> Alle Aufgaben sind periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre finanziellen Auswirkungen und deren Tragbarkeit zu überprüfen.
 
-## Schuldenbremse für die laufende Rechnung [^26]
+## Schuldenbremse für die laufende Rechnung [^28]
 
-###### Art. 101a[^27]
+###### Art. 101a[^29]
 
 <sup>1</sup> Der Voranschlag darf keinen Aufwandüberschuss ausweisen.
 
-<sup>2</sup> Ein Aufwandüberschuss des Geschäftsberichts wird dem Voranschlag des übernächsten Jahres belastet, soweit er nicht durch Eigenkapital gedeckt ist.[^28]
+<sup>2</sup> Ein Aufwandüberschuss des Geschäftsberichts wird dem Voranschlag des übernächsten Jahres belastet, soweit er nicht durch Eigenkapital gedeckt ist.[^30]
 
-<sup>3</sup> Der Grosse Rat kann bei der Verabschiedung des Voranschlags von Absatz 1 abweichen, wenn mindestens drei Fünftel seiner Mitglieder es beschliessen. Bei der Genehmigung des Geschäftsberichts ist Absatz 2 im Umfang des im Voranschlag beschlossenen Aufwandüberschusses nicht anwendbar. Der Fehlbetrag ist innert vier Jahren abzutragen.[^29]
+<sup>3</sup> Der Grosse Rat kann bei der Verabschiedung des Voranschlags von Absatz 1 abweichen, wenn mindestens drei Fünftel seiner Mitglieder es beschliessen. Bei der Genehmigung des Geschäftsberichts ist Absatz 2 im Umfang des im Voranschlag beschlossenen Aufwandüberschusses nicht anwendbar. Der Fehlbetrag ist innert vier Jahren abzutragen.[^31]
 
-<sup>4</sup> Der Grosse Rat kann bei der Genehmigung des Geschäftsberichts von Absatz 2 in einem festzulegenden Umfang abweichen, wenn mindestens drei Fünftel seiner Mitglieder es beschliessen. Ein Fehlbetrag ist innert vier Jahren abzutragen.[^30]
+<sup>4</sup> Der Grosse Rat kann bei der Genehmigung des Geschäftsberichts von Absatz 2 in einem festzulegenden Umfang abweichen, wenn mindestens drei Fünftel seiner Mitglieder es beschliessen. Ein Fehlbetrag ist innert vier Jahren abzutragen.[^32]
 
-<sup>5</sup> Buchgewinne und Abschreibungen auf Anlagen des Finanzvermögens werden für die Anwendung der Absätze 1 und 2 nicht berücksichtigt.[^31]
+<sup>5</sup> Buchgewinne und Abschreibungen auf Anlagen des Finanzvermögens werden für die Anwendung der Absätze 1 und 2 nicht berücksichtigt.[^33]
 
 ## Schuldenbremse für die Investitionsrechnung
 
-###### Art. 101b[^32]
+###### Art. 101b[^34]
 
 <sup>1</sup> Der Selbstfinanzierungsgrad der Nettoinvestitionen hat mittelfristig mindestens 100 Prozent zu betragen.
 
@@ -1178,7 +1190,7 @@ Die Strafgerichtsbarkeit wird ausgeübt durch:
 
 ## Steuererhöhungsbremse
 
-###### Art. 101c[^33]
+###### Art. 101c[^35]
 
 Jede Erhöhung der Steueranlage durch den Grossen Rat, die gesamthaft zu mehr Steuereinnahmen des Kantons führt, bedarf der Zustimmung der Mehrheit seiner Mitglieder.
 
@@ -1262,13 +1274,13 @@ Der Kanton Bern kennt folgende Gemeindearten:
 
 <sup>1</sup> Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
 
-<sup>2</sup> Der Regierungsrat genehmigt die Bildung, Aufhebung oder Veränderung des Gebiets sowie den Zusammenschluss von Gemeinden, wenn die betroffenen Gemeinden zugestimmt haben. Lehnt er die Genehmigung ab, entscheidet der Grosse Rat.[^34]
+<sup>2</sup> Der Regierungsrat genehmigt die Bildung, Aufhebung oder Veränderung des Gebiets sowie den Zusammenschluss von Gemeinden, wenn die betroffenen Gemeinden zugestimmt haben. Lehnt er die Genehmigung ab, entscheidet der Grosse Rat.[^36]
 
-<sup>3</sup> Der Grosse Rat kann den Zusammenschluss von Gemeinden gegen ihren Willen anordnen, wenn es überwiegende kommunale, regionale oder kantonale Interessen erfordern. Die betroffenen Gemeinden sind vorher anzuhören.[^35]
+<sup>3</sup> Der Grosse Rat kann den Zusammenschluss von Gemeinden gegen ihren Willen anordnen, wenn es überwiegende kommunale, regionale oder kantonale Interessen erfordern. Die betroffenen Gemeinden sind vorher anzuhören.[^37]
 
-<sup>4</sup> Das Gesetz regelt das Nähere, insbesondere die Voraussetzungen und das Verfahren für die Anordnung eines Zusammenschlusses von Gemeinden gegen ihrenWillen.[^36]
+<sup>4</sup> Das Gesetz regelt das Nähere, insbesondere die Voraussetzungen und das Verfahren für die Anordnung eines Zusammenschlusses von Gemeinden gegen ihrenWillen.[^38]
 
-<sup>5</sup> Der Kanton fördert den Zusammenschluss von Gemeinden.[^37]
+<sup>5</sup> Der Kanton fördert den Zusammenschluss von Gemeinden.[^39]
 
 ### Gemeindeautonomie
 
@@ -1292,7 +1304,7 @@ Der Kanton Bern kennt folgende Gemeindearten:
 
 ### Regionale Zusammenarbeit
 
-###### Art. 110a[^38]
+###### Art. 110a[^40]
 
 <sup>1</sup> Der Kanton sieht besondere gemeinderechtliche Körperschaften für die verbindliche regionale Zusammenarbeit der Gemeinden vor.
 
@@ -1330,7 +1342,7 @@ Der Kanton Bern kennt folgende Gemeindearten:
 
 <sup>2</sup> Sie können weitere Steuern erheben, soweit das Gesetz dies vorsieht.
 
-<sup>3</sup> Durch einen Finanzausgleich ist die Steuerkraft der Einwohnergemeinden auszugleichen, und es sind ausgewogene Verhältnisse in der Steuerbelastung anzustreben. In den gesetzlich vorgesehenen Fällen können Leistungen aus dem Finanzausgleich gekürzt oder verweigert werden.[^39]
+<sup>3</sup> Durch einen Finanzausgleich ist die Steuerkraft der Einwohnergemeinden auszugleichen, und es sind ausgewogene Verhältnisse in der Steuerbelastung anzustreben. In den gesetzlich vorgesehenen Fällen können Leistungen aus dem Finanzausgleich gekürzt oder verweigert werden.[^41]
 
 #### Stimmrecht
 
@@ -2171,9 +2183,11 @@ Justizbehörden
 
 **Kirchgemeinden** 125
 
+**Klimaschutz** 31*a*
+
 **Koalitionsfreiheit** 19
 
-Kollusionsgefahr 25
+**Kollusionsgefahr** 25
 
 **Kommissionen** 81
 
@@ -2612,6 +2626,8 @@ Stimmrecht
 
 **Suchtbekämpfung** 41
 
+**Technologieförderung** 31*a*<sup>3</sup>
+
 Teilrevision der Verfassung
 
 - – Initiative 58
@@ -2903,41 +2919,43 @@ Zusammenarbeit
 **Zweckverbände** 110
 
 [^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-[^2]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^3]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^4]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^5]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
+[^2]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^3]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^4]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^5]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
 [^6]: Ursprünglich Abs. 3.
 [^7]: Ursprünglich Abs. 4.
-[^8]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 11. Dez. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 1, 2014 9091).
-[^9]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 11. Dez. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 1, 2014 9091).
-[^10]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 11. Dez. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 1, 2014 9091).
-[^11]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Juni 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1 3388).
-[^12]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^13]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^14]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1 3388).
-[^15]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1 3388).
-[^16]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1 3388).
-[^17]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 1 5961).
-[^18]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^19]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^20]: SR 101
-[^21]: Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 1. Juni 2006. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 1 629).
-[^22]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^23]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^24]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^25]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^26]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^27]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 1. Mai 2002. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 1, 2002 6686).
-[^28]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^29]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^30]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^31]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^32]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^33]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1, 2008 6053).
-[^34]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2 3723).
-[^35]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2 3723).
-[^36]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2 3723).
-[^37]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2 3723).
-[^38]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1 1417).
-[^39]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2 3723).
+[^8]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 11. Dez. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 1; 2014 9091).
+[^9]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 11. Dez. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 1; 2014 9091).
+[^10]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 11. Dez. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 1; 2014 9091).
+[^11]: Angenommen in der Volksabstimmung vom 26. Sept. 2021, in Kraft seit 26. Sept. 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 1, 1203).
+[^12]: Angenommen in der Volksabstimmung vom 26. Sept. 2021, in Kraft seit 26. Sept. 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 1, 1203).
+[^13]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Juni 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
+[^14]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^15]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^16]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
+[^17]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
+[^18]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
+[^19]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 1, 5961).
+[^20]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^21]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^22]: SR 101
+[^23]: Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 1. Juni 2006. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 1, 629).
+[^24]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^25]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^26]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^27]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^28]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^29]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 1. Mai 2002. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 1; 2002 6686).
+[^30]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^31]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^32]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^33]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^34]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^35]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^36]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
+[^37]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
+[^38]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
+[^39]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
+[^40]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^41]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Constitution du canton de Berne, du 6 juin 1993 (ConstC)"
 short: "ConstC"
 lang: "fr"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20150311/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20150311-fr-xml-1.xml"
+version: "2022-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20220922/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20220922-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Constitution<br>du canton de Berne
 
-du 6 juin 1993 (Etat le 11 mars 2015)[^1]
+du 6 juin 1993 (État le 22 septembre 2022)[^1]
 
 Dans l’intention de protéger la liberté et le droit et d’aménager une collectivité dans laquelle tous vivent solidairement et sont conscients de leur responsabilité envers la création,
 
@@ -26,15 +26,15 @@ le peuple bernois se donne la Constitution suivante:
 
 ###### Art. 1
 
-<sup>1</sup> Le canton de Berne est un Etat de droit libéral, démocratique et social.
+<sup>1</sup> Le canton de Berne est un État de droit libéral, démocratique et social.
 
-<sup>2</sup> Le pouvoir de l’Etat appartient au peuple. Il est exercé par le corps électoral et les autorités.
+<sup>2</sup> Le pouvoir de l’État appartient au peuple. Il est exercé par le corps électoral et les autorités.
 
 ## Rapport avec la Confédération et les autres cantons
 
 ###### Art. 2
 
-<sup>1</sup> Le canton de Berne est l’un des Etats de la Confédération suisse.
+<sup>1</sup> Le canton de Berne est l’un des États de la Confédération suisse.
 
 <sup>2</sup> Il coopère avec la Confédération et les autres cantons et se considère comme un lien entre la Suisse romande et la Suisse alémanique.
 
@@ -54,7 +54,7 @@ le peuple bernois se donne la Constitution suivante:
 
 <sup>1</sup> Il est tenu compte des besoins des minorités linguistiques, culturelles et régionales.
 
-<sup>2</sup> A cet effet, des compétences particulières peuvent être attribuées à ces minorités.
+<sup>2</sup> À cet effet, des compétences particulières peuvent être attribuées à ces minorités.
 
 ## Jura bernois
 
@@ -127,7 +127,7 @@ Le droit de cité est notamment refusé à quiconque:
 
 La dignité humaine sera respectée et protégée.
 
-### Egalité de droit
+### Égalité de droit
 
 ###### Art. 10
 
@@ -342,7 +342,7 @@ Le canton et les communes se fixent les buts suivants:
 
 # 3 Tâches publiques
 
-## 3.1 Protection de l’environnement, du paysage et <br>du patrimoine
+## 3.1 Protection de l’environnement, du climat, du paysage et du patrimoine[^11]
 
 ### Protection de l’environnement
 
@@ -357,6 +357,18 @@ Le canton et les communes se fixent les buts suivants:
 <sup>4</sup> Le canton et les communes protègent la faune et la flore ainsi que leurs biotopes.
 
 <sup>5</sup> Les coûts des mesures de protection de l’environnement sont en règle générale mis à la charge des personnes qui les ont rendues nécessaires.
+
+### Protection du climat
+
+###### Art. 31a[^12]
+
+<sup>1</sup> Le canton et les communes s’engagent activement à circonscrire le changement climatique et ses effets néfastes.
+
+<sup>2</sup> Ils font le nécessaire dans le cadre de leurs attributions pour atteindre la neutralité climatique d’ici à 2050 et renforcent la capacité d’adaptation aux effets néfastes du changement climatique.
+
+<sup>3</sup> Les mesures de protection du climat visent dans l’ensemble un renforcement de l’économie et doivent être acceptables tant sous l’angle social que sous celui de l’environnement. Elles prévoient notamment des instruments de promotion de l’innovation et de la technologie.
+
+<sup>4</sup> Le canton et les communes orientent dans l’ensemble les flux financiers publics vers un développement neutre du point de vue climatique et résilient au changement climatique.
 
 ### Protection du paysage et du patrimoine
 
@@ -398,7 +410,7 @@ Le canton et les communes prennent, en collaboration avec des organisations priv
 
 <sup>3</sup> Ils s’emploient à promouvoir une utilisation rationnelle et économe de l’eau et de l’énergie.
 
-### Epuration des eaux usées et traitement des déchets
+### Épuration des eaux usées et traitement des déchets
 
 ###### Art. 36
 
@@ -466,7 +478,7 @@ Le canton et les communes prennent des mesures afin de conserver des logements �
 
 <sup>2</sup> Le canton et les communes secondent les parents dans l’éducation et la formation de leurs enfants.
 
-### Ecoles
+### Écoles
 
 ###### Art. 43
 
@@ -522,7 +534,7 @@ Le dimanche et les jours fériés reconnus par la loi sont des jours de repos pu
 
 Le canton et les communes soutiennent l’organisation judicieuse des loisirs et les mesures en faveur du sport et du délassement.
 
-## 3.10 Economie
+## 3.10 Économie
 
 ### Généralités
 
@@ -583,9 +595,9 @@ Le canton exploite une banque afin d’encourager le développement économique 
 
 <sup>2</sup> La loi règle le droit de vote des Suisses et Suissesses de l’étranger et l’exclusion du droit de vote pour cause d’interdiction ou d’incapacité de discernement.
 
-## 4.2 Elections
+## 4.2 Élections
 
-### Elections
+### Élections
 
 ###### Art. 56
 
@@ -596,9 +608,9 @@ Le peuple élit:
 - a. le Grand Conseil;
 - b. le Conseil-exécutif;
 - c. les membres bernois du Conseil national;
-- d. les membres bernois du Conseil des Etats.
+- d. les membres bernois du Conseil des États.
 
-<sup>2</sup> Les membres bernois du Conseil des Etats sont élus en même temps que ceux du Conseil national et pour la même période. L’élection a lieu selon le mode majoritaire.
+<sup>2</sup> Les membres bernois du Conseil des États sont élus en même temps que ceux du Conseil national et pour la même période. L’élection a lieu selon le mode majoritaire.
 
 ### Renouvellement général anticipé
 
@@ -668,7 +680,7 @@ Sont obligatoirement soumis au vote populaire:
 - c. les traités intercantonaux et les traités internationaux qui dérogent à la Constitution;
 - d. les modifications du territoire cantonal, à l’exception des rectifications de frontière.
 
-<sup>2</sup> 100 membres du Grand Conseil peuvent décider que le corps électoral se prononcera obligatoirement sur un projet soumis à la votation facultative.[^11]
+<sup>2</sup> 100 membres du Grand Conseil peuvent décider que le corps électoral se prononcera obligatoirement sur un projet soumis à la votation facultative.[^13]
 
 ### Votation facultative
 
@@ -683,7 +695,7 @@ Sont en outre soumis au vote populaire, lorsque celui-ci est demandé:
 - c. les décisions par lesquelles le Grand Conseil arrête des dépenses uniques supérieures à deux millions de francs ou des dépenses périodiques supérieures à 400 000 francs;
 - d. les arrêtés du Grand Conseil relatifs à une concession;
 - e. les arrêtés de principe;
-- f.[^12] d’autres arrêtés du Grand Conseil qui ne portent pas sur une question de procédure, si la loi le prescrit ou si le Grand Conseil ou 70 de ses membres le décident. Les élections, les affaires judiciaires, le rapport de gestion et le budget sont exclus.
+- f.[^14] d’autres arrêtés du Grand Conseil qui ne portent pas sur une question de procédure, si la loi le prescrit ou si le Grand Conseil ou 70 de ses membres le décident. Les élections, les affaires judiciaires, le rapport de gestion et le budget sont exclus.
 
 <sup>2</sup> La demande de vote populaire doit être signée par 10 000 citoyens et citoyennes dans les trois mois qui suivent la publication du projet.
 
@@ -725,17 +737,17 @@ Sont en outre soumis au vote populaire, lorsque celui-ci est demandé:
 
 ###### Art. 66
 
-<sup>1</sup> Les autorités sont organisées selon le principe de la séparation des pouvoirs. Aucune autorité n’a le droit d’user de la puissance de l’Etat sans contrôle et de manière illimitée.
+<sup>1</sup> Les autorités sont organisées selon le principe de la séparation des pouvoirs. Aucune autorité n’a le droit d’user de la puissance de l’État sans contrôle et de manière illimitée.
 
 <sup>2</sup> Quiconque assume une tâche publique est soumis à la Constitution et à la législation.
 
 <sup>3</sup> Les autorités de justice n’appliquent pas les actes normatifs cantonaux qui violent le droit supérieur.
 
-### Eligibilité, rapports de service
+### Éligibilité, rapports de service
 
 ###### Art. 67
 
-<sup>1</sup> Les citoyens et citoyennes sont éligibles au Grand Conseil, au Conseil-exécutif, au Conseil des Etats et aux autorités judiciaires cantonales, pour autant que la Constitution ou la loi ne prévoit pas de conditions supplémentaires.
+<sup>1</sup> Les citoyens et citoyennes sont éligibles au Grand Conseil, au Conseil-exécutif, au Conseil des États et aux autorités judiciaires cantonales, pour autant que la Constitution ou la loi ne prévoit pas de conditions supplémentaires.
 
 <sup>2</sup> La loi règle les conditions d’éligibilité des membres des autres autorités et les conditions de nomination du personnel de l’administration cantonale.
 
@@ -751,7 +763,7 @@ Ne peuvent être simultanément membres du Grand Conseil:
 
 - a. les membres du Conseil-exécutif;
 - b. les membres des autorités judiciaires cantonales;
-- c.[^13] le personnel de l’administration centrale et de l’administration décentralisée du canton;
+- c.[^15] le personnel de l’administration centrale et de l’administration décentralisée du canton;
 - d. les personnes assumant d’autres fonctions déclarées incompatibles par la loi.
 
 <sup>2</sup> Les membres d’une autorité judiciaire cantonale ne peuvent pas simultanément être membres du Conseil-exécutif, ni appartenir à l’administration cantonale.
@@ -800,21 +812,21 @@ Les autorités sont tenues de donner au public une information suffisante sur le
 
 ### Composition, législature
 
-###### Art. 72[^14]
+###### Art. 72[^16]
 
 Le Grand Conseil se compose de 160 membres élus pour une durée de quatre ans.
 
-### Election
+### Élection
 
 ###### Art. 73
 
 <sup>1</sup> Le Grand Conseil est élu selon le mode proportionnel.
 
-<sup>2</sup> La loi fixe le découpage des cercles électoraux.[^15]
+<sup>2</sup> La loi fixe le découpage des cercles électoraux.[^17]
 
-<sup>3</sup> Les mandats sont attribués aux cercles électoraux proportionnellement au nombre d’habitants. Douze mandats sont garantis au cercle électoral du Jura bernois. Une représentation équitable doit être garantie à la minorité de langue française du cercle électoral de Bienne-Seeland.[^16]
+<sup>3</sup> Les mandats sont attribués aux cercles électoraux proportionnellement au nombre d’habitants. Douze mandats sont garantis au cercle électoral du Jura bernois. Une représentation équitable doit être garantie à la minorité de langue française du cercle électoral de Bienne-Seeland.[^18]
 
-<sup>4</sup> Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles électoraux.[^17]
+<sup>4</sup> Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles électoraux.[^19]
 
 ### Compétences législatives
 
@@ -831,7 +843,7 @@ Le Grand Conseil approuve:
 
 ### Planification
 
-###### Art. 75[^18]
+###### Art. 75[^20]
 
 Le Grand Conseil traite le programme gouvernemental de législature, le plan intégré «mission-financement» et d’autres plans fondamentaux concernant des domaines particuliers.
 
@@ -842,7 +854,7 @@ Le Grand Conseil traite le programme gouvernemental de législature, le plan int
 Le Grand Conseil arrête:
 
 - a. le budget;
-- b.[^19] le rapport de gestion;
+- b.[^21] le rapport de gestion;
 - c. la quotité de l’impôt;
 - d. le cadre d’un nouvel endettement;
 - e. les dépenses qui ne sont pas de la compétence du Conseil-exécutif.
@@ -857,7 +869,7 @@ Le Grand Conseil élit:
 
 - a. le président ou la présidente du Grand Conseil;
 - b. le président ou la présidente du Conseil-exécutif;
-- c. le chancelier ou la chancelière d’Etat;
+- c. le chancelier ou la chancelière d’État;
 - d. le président ou la présidente de la Cour suprême et celui ou celle du Tribunal administratif;
 - e. les autres membres des tribunaux, dans la mesure où cette compétence n’est pas attribuée au corps électoral;
 - f. le procureur général ou la procureure générale.
@@ -883,7 +895,7 @@ Le Grand Conseil:
 - c. peut donner son avis lors de consultations fédérales;
 - d. statue sur les conflits de compétence qui surgissent entre les autorités suprêmes du canton;
 - e. accorde l’amnistie et la grâce;
-- f. [^20] …
+- f. [^22] …
 - g. remplit toutes les autres tâches qui lui incombent en vertu de la Constitution ou de la législation.
 
 <sup>2</sup> La loi attribue au Grand Conseil la compétence d’octroyer, modifier, renouveler et transférer d’importantes concessions.
@@ -940,7 +952,7 @@ Le Grand Conseil:
 
 <sup>2</sup> Un siège est garanti au Jura bernois. Est éligible tout citoyen et toute citoyenne de langue française qui réside dans le district de Courtelary, de Moutier ou de La Neuveville.
 
-### Election et durée de fonction
+### Élection et durée de fonction
 
 ###### Art. 85
 
@@ -991,7 +1003,7 @@ Le Conseil-exécutif fixe les buts de l’activité étatique sous réserve des 
 
 ###### Art. 89
 
-<sup>1</sup> Le Conseil-exécutif élabore le plan intégré ‹mission-financement› et arrête le budget et le rapport de gestion à l’intention du Grand Conseil.[^21]
+<sup>1</sup> Le Conseil-exécutif élabore le plan intégré ‹mission-financement› et arrête le budget et le rapport de gestion à l’intention du Grand Conseil.[^23]
 
 <sup>2</sup>
 
@@ -1034,11 +1046,11 @@ Le Conseil-exécutif peut, sans base légale, prendre des mesures afin de parer 
 
 <sup>1</sup> L’administration centrale du canton est divisée en Directions.
 
-<sup>2</sup> La Chancellerie d’Etat sert d’état-major au Grand Conseil et au Conseil-exécutif et assure les rapports entre ces deux autorités.
+<sup>2</sup> La Chancellerie d’État sert d’état-major au Grand Conseil et au Conseil-exécutif et assure les rapports entre ces deux autorités.
 
 <sup>3</sup> Une proportion équitable du personnel doit être de langue française.
 
-###### Art. 93[^22]
+###### Art. 93[^24]
 
 <sup>1</sup> Les régions administratives et les arrondissements administratifs sont les unités administratives décentralisées ordinaires du canton. Ils sont désignés par la loi.
 
@@ -1095,7 +1107,7 @@ La loi peut créer un service cantonal de médiation.
 
 <sup>2</sup> Les débats devant les tribunaux sont publics. Les jugements des tribunaux sont motivés par écrit. La loi règle les exceptions.
 
-<sup>3</sup> La loi règle la compétence des tribunaux.[^23]
+<sup>3</sup> La loi règle la compétence des tribunaux.[^25]
 
 ### Juridiction civile
 
@@ -1119,7 +1131,7 @@ La juridiction civile est exercée par:
 La juridiction pénale est exercée par:
 
 - a. les présidents et présidentes des tribunaux;
-- b.[^24] les tribunaux d’arrondissement ou les tribunaux collégiaux régionaux;
+- b.[^26] les tribunaux d’arrondissement ou les tribunaux collégiaux régionaux;
 - c. les tribunaux des mineurs;
 - d. le Tribunal pénal économique;
 - e. la Cour suprême.
@@ -1148,23 +1160,23 @@ La juridiction pénale est exercée par:
 
 <sup>4</sup> Chaque tâche sera périodiquement contrôlée afin de vérifier si elle est encore nécessaire et utile et si la charge financière qu’elle occasionne reste supportable.
 
-## Frein à l’endettement appliqué au compte de fonctionnement[^25]
+## Frein à l’endettement appliqué au compte de fonctionnement[^27]
 
-###### Art. 101a[^26]
+###### Art. 101a[^28]
 
 <sup>1</sup> Le budget ne peut présenter d’excédent de charges.
 
-<sup>2</sup> L’excédent de charges du rapport de gestion est reporté au budget du deuxième exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.[^27]
+<sup>2</sup> L’excédent de charges du rapport de gestion est reporté au budget du deuxième exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.[^29]
 
-<sup>3</sup> Lors de l’adoption du budget, le Grand Conseil peut déroger à l’al. 1, si trois cinquièmes au moins de ses membres le décident. Lors de l’approbation du rapport de gestion, l’al. 2 n’est pas applicable au montant de l’excédent de charges fixé dans le budget. Le découvert doit être amorti dans les quatre ans.[^28]
+<sup>3</sup> Lors de l’adoption du budget, le Grand Conseil peut déroger à l’al. 1, si trois cinquièmes au moins de ses membres le décident. Lors de l’approbation du rapport de gestion, l’al. 2 n’est pas applicable au montant de l’excédent de charges fixé dans le budget. Le découvert doit être amorti dans les quatre ans.[^30]
 
-<sup>4</sup> Lors de l’approbation du rapport de gestion, le Grand Conseil peut déroger à l’al. 2, dans une mesure à déterminer, si trois cinquièmes au moins de ses membres le décident. Le découvert doit être amorti dans les quatre ans.[^29]
+<sup>4</sup> Lors de l’approbation du rapport de gestion, le Grand Conseil peut déroger à l’al. 2, dans une mesure à déterminer, si trois cinquièmes au moins de ses membres le décident. Le découvert doit être amorti dans les quatre ans.[^31]
 
-<sup>5</sup> Les gains comptables et les amortissements réalisés sur les placements du patrimoine financier ne sont pas pris en compte dans l’application des al. 1 et 2.[^30]
+<sup>5</sup> Les gains comptables et les amortissements réalisés sur les placements du patrimoine financier ne sont pas pris en compte dans l’application des al. 1 et 2.[^32]
 
 ## Frein à l’endettement appliqué au compte des investissements
 
-###### Art. 101b[^31]
+###### Art. 101b[^33]
 
 <sup>1</sup> Le degré d’autofinancement de l’investissement net doit être de 100 pour cent au moins à moyen terme.
 
@@ -1178,7 +1190,7 @@ La juridiction pénale est exercée par:
 
 ## Frein à l’augmentation des impôts
 
-###### Art. 101c[^32]
+###### Art. 101c[^34]
 
 Toute augmentation de la quotité d’impôt par le Grand Conseil qui induit globalement un accroissement des recettes fiscales du canton nécessite l’approbation de la majorité des membres du Grand Conseil.
 
@@ -1262,13 +1274,13 @@ Le canton de Berne connaît les types de communes suivants:
 
 <sup>1</sup> L’existence, le territoire et les biens des communes sont garantis.
 
-<sup>2</sup> Le Conseil-exécutif approuve la création, la suppression ou la modification du territoire de communes, ainsi que les fusions adoptées par les communes concernées. S’il refuse de donner son approbation, le Grand Conseil tranche.[^33]
+<sup>2</sup> Le Conseil-exécutif approuve la création, la suppression ou la modification du territoire de communes, ainsi que les fusions adoptées par les communes concernées. S’il refuse de donner son approbation, le Grand Conseil tranche.[^35]
 
-<sup>3</sup> Le Grand Conseil peut ordonner la fusion de communes contre leur volonté lorsque des intérêts communaux, régionaux ou cantonaux prépondérants l’exigent. Les communes concernées sont entendues au préalable.[^34]
+<sup>3</sup> Le Grand Conseil peut ordonner la fusion de communes contre leur volonté lorsque des intérêts communaux, régionaux ou cantonaux prépondérants l’exigent. Les communes concernées sont entendues au préalable.[^36]
 
-<sup>4</sup> La loi règle les détails, en particulier les conditions et la procédure à respecter pour ordonner une fusion de communes contre leur volonté.[^35]
+<sup>4</sup> La loi règle les détails, en particulier les conditions et la procédure à respecter pour ordonner une fusion de communes contre leur volonté.[^37]
 
-<sup>5</sup> Le canton encourage les fusions de communes.[^36]
+<sup>5</sup> Le canton encourage les fusions de communes.[^38]
 
 ### Autonomie
 
@@ -1292,7 +1304,7 @@ Le canton de Berne connaît les types de communes suivants:
 
 ### Coopération régionale
 
-###### Art. 110a[^37]
+###### Art. 110a[^39]
 
 <sup>1</sup> Le canton prévoit des collectivités de droit communal particulières en vue de la coopération régionale des communes sur une base contraignante.
 
@@ -1330,7 +1342,7 @@ Le canton de Berne connaît les types de communes suivants:
 
 <sup>2</sup> Elles peuvent prélever d’autres impôts pour autant que la loi le prévoit.
 
-<sup>3</sup> La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre les communes municipales et tend à équilibrer la charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées.[^38]
+<sup>3</sup> La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre les communes municipales et tend à équilibrer la charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées.[^40]
 
 #### Droit de vote
 
@@ -1338,7 +1350,7 @@ Le canton de Berne connaît les types de communes suivants:
 
 Le droit de vote appartient à toute personne qui a le droit de vote en matière cantonale et qui réside dans la commune depuis trois mois au moins.
 
-#### Elections
+#### Élections
 
 ###### Art. 115
 
@@ -1392,15 +1404,15 @@ Le droit de vote appartient à toute personne qui a le droit de vote en matière
 
 <sup>3</sup> Elle administre les biens bourgeois conformément à leur destination.
 
-# 8 Eglises nationales et autres communautés religieuses
+# 8 Églises nationales et autres communautés religieuses
 
-## 8.1 Eglises nationales
+## 8.1 Églises nationales
 
 ### Généralités
 
 ###### Art. 121
 
-<sup>1</sup> L’Eglise réformée évangélique, l’Eglise catholique romaine et l’Eglise catholique chrétienne sont les Eglises nationales reconnues par le canton.
+<sup>1</sup> L’Église réformée évangélique, l’Église catholique romaine et l’Église catholique chrétienne sont les Églises nationales reconnues par le canton.
 
 <sup>2</sup> Elles sont des collectivités publiques dotées de la personnalité juridique.
 
@@ -1408,7 +1420,7 @@ Le droit de vote appartient à toute personne qui a le droit de vote en matière
 
 ###### Art. 122
 
-<sup>1</sup> Les Eglises nationales règlent librement leurs affaires intérieures dans les limites du droit cantonal.
+<sup>1</sup> Les Églises nationales règlent librement leurs affaires intérieures dans les limites du droit cantonal.
 
 <sup>2</sup> Elles règlent le droit de vote de leurs membres en matière ecclésiale et paroissiale.
 
@@ -1418,7 +1430,7 @@ Le droit de vote appartient à toute personne qui a le droit de vote en matière
 
 ###### Art. 123
 
-<sup>1</sup> Les Eglises nationales désignent démocratiquement leurs autorités.
+<sup>1</sup> Les Églises nationales désignent démocratiquement leurs autorités.
 
 <sup>2</sup> Elles sont organisées en paroisses.
 
@@ -1428,15 +1440,15 @@ Le droit de vote appartient à toute personne qui a le droit de vote en matière
 
 ###### Art. 124
 
-<sup>1</sup> L’appartenance à une Eglise nationale est déterminée par les statuts de celle-ci.
+<sup>1</sup> L’appartenance à une Église nationale est déterminée par les statuts de celle-ci.
 
-<sup>2</sup> La sortie de l’Eglise est possible en tout temps par une déclaration écrite.
+<sup>2</sup> La sortie de l’Église est possible en tout temps par une déclaration écrite.
 
 ### Paroisses
 
 ###### Art. 125
 
-<sup>1</sup> Chaque paroisse se compose des personnes domiciliées sur son territoire qui sont membres de l’Eglise nationale à laquelle elle se rattache.
+<sup>1</sup> Chaque paroisse se compose des personnes domiciliées sur son territoire qui sont membres de l’Église nationale à laquelle elle se rattache.
 
 <sup>2</sup> Chaque paroisse élit ses ecclésiastiques.
 
@@ -1516,7 +1528,7 @@ La demande de révision partielle tend à modifier une disposition constitutionn
 
 <sup>4</sup> Le serment et la promesse solennelle restent régis par l’art. 113 de l’ancienne Constitution jusqu’à l’édiction d’une réglementation légale.
 
-## Ediction du nouveau droit
+## Édiction du nouveau droit
 
 ###### Art. 133
 
@@ -1540,7 +1552,7 @@ La demande de révision partielle tend à modifier une disposition constitutionn
 
 <sup>2</sup> Cette disposition entre en vigueur aussitôt que la séparation aura été approuvée par la Confédération lors d’un vote populaire.
 
-Index des matières
+# Index des matières
 
 Les chiffres renvoient aux articles de la Constitution.
 
@@ -1632,12 +1644,12 @@ Attribution de tâches publiques
 Autonomie
 
 - – communes 109
-- – Eglises nationales 122
+- – Églises nationales 122
 
 **Autorités** 66–100
 
 - – langues 6
-- – pouvoir de l’Etat 1
+- – pouvoir de l’État 1
 - – réalisation des droits fondamentaux 27
 - – réponse aux pétitions 20
 - – respect des droits fondamentaux 27
@@ -1722,20 +1734,22 @@ Cercles électoraux
 - – élection des membres du Grand <br> Conseil 73
 - – cf. groupements de cercles électoraux
 
-Chancelier/chancelière d’Etat
+Chancelier/chancelière d’État
 
-**Chancellerie d’Etat** 92
+**Chancellerie d’État** 92
 
 - – élection 77
 
-**Coalition**liberté 23
+**Climat,** protection 31*a*
+
+**Coalition,**liberté 23
 
 Collectivités publiques
 
 - – communes 107
 - – de droit communal 110*a*
 - – syndicats de communes 110
-- – Eglises nationales 121
+- – Églises nationales 121
 - – autres 95
 
 **Collusion**danger 25
@@ -1810,7 +1824,7 @@ Conscience
 
 - – liberté de conscience et de croyance 14
 
-Conseil des Etats
+Conseil des États
 
 - – élection populaire 56
 - – éligibilité 67
@@ -1864,7 +1878,7 @@ Coopération
   - – avec les autres cantons 2
   - – avec la Confédération 2
   - – avec les autres régions d’Europe 54
-  - – avec d’autres Etats 54
+  - – avec d’autres États 54
 - – entre communes 110
 - – régionale 110*a*
 
@@ -1976,7 +1990,7 @@ Droit de consulter
 Droit de proposition
 
 - – du Conseil-exécutif au Grand Conseil 83
-- – des Eglises nationales 122
+- – des Églises nationales 122
 - – du Jura bernois 5
 
 **Droit supérieur**introduction en cas d’urgence 88
@@ -1987,7 +2001,7 @@ Droit de vote
   - – Suisses de l’étranger 55
 - – collectivités 110*a*
 - – communes municipales 114
-- – Eglises nationales 122
+- – Églises nationales 122
 
 **Droits fondamentaux** 9–28
 
@@ -1998,7 +2012,7 @@ Droits de l’homme
 
 Droits de participation
 
-- – des Eglises nationales 122
+- – des Églises nationales 122
 - – du Jura bernois 5
 - – des minorités 4
 - – au sein de syndicats de communes 110
@@ -2018,7 +2032,7 @@ Droits de participation
   - – élections 115
   - – initiatives 117
   - – votations 116
-- – Eglises nationales
+- – Églises nationales
   - – droit de vote 122
   - – élections 123, 125
 
@@ -2030,11 +2044,11 @@ Eaux
 
 **Ecclésiastiques** élection 125
 
-**Ecoles privées** 43
+**Écoles privées** 43
 
 - – liberté de l’enseignement 21
 
-**Economie** 50
+**Économie** 50
 
 - – agriculture et sylviculture 51
 - – aide et coopération internationales 54
@@ -2044,23 +2058,23 @@ Eaux
 
 **Effet horizontal** 27
 
-Egalité des chances
+Égalité des chances
 
 - – dans la formation 30, 45
 - – égalité de droit 10
   - – en droit fiscal 104
 
-**Eglises nationales** 121–125
+**Églises nationales** 121–125
 
 - – cf. aussi religion
 
-Elections
+Élections
 
 - – par le Conseil-exécutif 87
 - – par le Grand Conseil 77
 - – par le peuple
   - – au niveau cantonal
-  - – Conseil des Etats 56
+  - – Conseil des États 56
   - – Conseil-exécutif 56, 57
   - – Conseil national 56
   - – Grand Conseil 56, 57
@@ -2070,14 +2084,14 @@ Elections
   - – au niveau des arrondissements administratifs
   - – préfets 93
   - – autres autorités 93
-- – au sein des Eglises nationales 123, 125
+- – au sein des Églises nationales 123, 125
   - – cf. aussi procédure électorale
 
-**Elections en vue d’un renouvellement général anticipé** 57
+**Élections en vue d’un renouvellement général anticipé** 57
 
-**Eligibilité** 67
+**Éligibilité** 67
 
-**Emoluments**cf. contributions publiques
+**Émoluments**cf. contributions publiques
 
 **Employés**cf. personnel
 
@@ -2092,7 +2106,7 @@ Encadrement
 - – compatibilité avec une activité professionnelle 39
 - – des enfants 29, 30
 
-**Energie**approvisionnement 35
+**Énergie**approvisionnement 35
 
 **Enfants** 29, 30
 
@@ -2123,13 +2137,13 @@ Encadrement
 - – liberté économique 23
 - – liberté personnelle 10
 
-**Etablissement** liberté 16
+**Établissement** liberté 16
 
-**Etablissements publics** 95
+**Établissements publics** 95
 
-**Etat de droit** 1
+**État de droit** 1
 
-Etrangers/étrangères
+Étrangers/étrangères
 
 - – champ d’application des droits fondamentaux 27
 
@@ -2360,7 +2374,7 @@ Juridiction
 Liberté
 
 - – préambule
-- – Etat de droit libéral 1
+- – État de droit libéral 1
 - – cf. droits fondamentaux
 - – cf. aussi privation de liberté
 
@@ -2483,7 +2497,7 @@ Organisations chargées de tâches publiques
 Période de fonction
 
 - – en général
-  - – Conseil des Etats 56
+  - – Conseil des États 56
   - – Conseil-exécutif 85
   - – Grand Conseil 72
 - – en cas de renouvellement général <br> anticipé 57
@@ -2512,7 +2526,7 @@ Planification
 
 **Police**cf. autorités de police
 
-**Pouvoir de l’Etat** 1
+**Pouvoir de l’État** 1
 
 - – séparation des pouvoirs 66
 
@@ -2567,7 +2581,7 @@ Privés
 
 Procédure électorale
 
-- – Conseil des Etats 56
+- – Conseil des États 56
 - – Conseil-exécutif 85
 - – Grand Conseil 73
 
@@ -2610,22 +2624,17 @@ Procédures de consultation
 
 Protection
 
+- – de la bonne foi 11
+- – du climat 31*a*
+- – des données personnelles 18
+- – des eaux 36
 - – des enfants 29
+- – de l’environnement 31
 - – juridique 26
   - – cf. aussi garanties procédurales
+- – du patrimoine 32
+- – du paysage 32
 - – sociale cf. sécurité sociale
-
-**Protection de la bonne foi** 11
-
-**Protection des données personnelles** 18
-
-**Protection des eaux** 36
-
-**Protection de l’environnement** 31
-
-**Protection du patrimoine** 32
-
-**Protection du paysage** 32
 
 Publicité
 
@@ -2668,7 +2677,7 @@ Régime financier
 
 - – du canton 101–106
 - – des communes 111
-- – des Eglises nationales 123
+- – des Églises nationales 123
 
 Régions
 
@@ -2684,7 +2693,7 @@ Religion
 - – interdiction des discriminations 10
 - – neutralité confessionnelle de l’enseignement 43
 - – liberté de conscience et de croyance 14
-- – cf. aussi Eglises nationales, communautés religieuses
+- – cf. aussi Églises nationales, communautés religieuses
 
 **Renouvellement général anticipé** 57
 
@@ -2790,7 +2799,7 @@ Situations extraordinaires
 
 **Solidarité** 8
 
-**Sortie d’une Eglise nationale** 124
+**Sortie d’une Église nationale** 124
 
 **Souveraineté du peuple** 1
 
@@ -2818,14 +2827,14 @@ Surveillance
 
 Syndicats
 
-- – obligation de neutralité de l’Etat 39
+- – obligation de neutralité de l’État 39
 - – liberté 19, 23
 
 **Syndicats de communes** 110
 
 Système majoritaire
 
-- – élection du Conseil des Etats 86
+- – élection du Conseil des États 86
 - – élection du Conseil-exécutif 85
 
 Système proportionnel
@@ -2926,31 +2935,33 @@ Variantes
 [^8]: Accepté en votation populaire du 24 nov. 2013, en vigueur depuis le 11 déc. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 1, 2014 8899).
 [^9]: Accepté en votation populaire du 24 nov. 2013, en vigueur depuis le 11 déc. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 1, 2014 8899).
 [^10]: Accepté en votation populaire du 24 nov. 2013, en vigueur depuis le 11 déc. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 1, 2014 8899).
-[^11]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er juin 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
-[^12]: Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^13]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^14]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
-[^15]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
+[^11]: Accepté en votation populaire du 26 sept. 2021, en vigueur depuis le 26 sept. 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 1, 1203).
+[^12]: Accepté en votation populaire du 26 sept. 2021, en vigueur depuis le 26 sept. 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 1, 1203).
+[^13]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er juin 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
+[^14]: Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^15]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
 [^16]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
-[^17]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 1 5361)
-[^18]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^19]: Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^20]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 1er juin 2006. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 1 581).
-[^21]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^22]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^23]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^24]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^25]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^26]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 1, 2002 6213).
+[^17]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
+[^18]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
+[^19]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 1 5361)
+[^20]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^21]: Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^22]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 1er juin 2006. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 1 581).
+[^23]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^24]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^25]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^26]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
 [^27]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^28]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^28]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 1, 2002 6213).
 [^29]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^30]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^31]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^32]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^33]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
-[^34]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
+[^33]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^34]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^35]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
 [^36]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
-[^37]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^37]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
 [^38]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
+[^39]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^40]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
