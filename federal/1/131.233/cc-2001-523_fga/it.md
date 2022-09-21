@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Costituzione della Repubblica e Cantone di Neuchâtel, del 24 settembre 2000"
 lang: "it"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2001-523_fga-20220316-it-xml-1.xml"
+version: "2022-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20220922/it/xml/fedlex-data-admin-ch-eli-cc-2001-523_fga-20220922-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>della Repubblica e Cantone di Neuchâtel
 
-del 24 settembre 2000 (Stato 16 marzo 2022)[^2]
+del 24 settembre 2000 (Stato 22 settembre 2022) (Stato 22 settembre 2022)
 
 Il Popolo del Cantone di Neuchâtel,
 
@@ -39,7 +39,7 @@ si è dato la presente Costituzione:
 
 <sup>3</sup> Il Cantone di Neuchâtel è uno degli Stati della Confederazione Svizzera. Comprende il territorio che gli è garantito dalla Costituzione federale.
 
-<sup>4</sup> Il Cantone è suddiviso in Comuni.[^3]
+<sup>4</sup> Il Cantone è suddiviso in Comuni.[^2]
 
 ## Capitale <br>del Cantone
 
@@ -80,7 +80,7 @@ Nei limiti delle loro competenze e a complemento dell’iniziativa e della respo
 - i. la politica dell’alloggio;
 - j. la protezione e il risanamento dell’ambiente, nonché la tutela del paesaggio e del patrimonio naturale e culturale;
 - k. la pianificazione del territorio, l’urbanistica e la polizia delle costruzioni;
-- l.[^4] l’approvvigionamento idrico ed energetico sufficiente, diversificato, sicuro ed economico, la gestione parsimoniosa delle risorse non rinnovabili favorendo i risparmi energetici, nonché l’incentivazione dell’utilizza-zione delle risorse indigene e rinnovabili;
+- l.[^3] l’approvvigionamento idrico ed energetico sufficiente, diversificato, sicuro ed economico, la gestione parsimoniosa delle risorse non rinnovabili favorendo i risparmi energetici, nonché l’incentivazione dell’utilizza-zione delle risorse indigene e rinnovabili;
 - m. la politica dei trasporti e delle comunicazioni, in particolare l’incentivazione dei trasporti pubblici;
 - n. la promozione della cultura e delle arti;
 - o. il sostegno delle scienze e della ricerca;
@@ -91,7 +91,7 @@ Nei limiti delle loro competenze e a complemento dell’iniziativa e della respo
 
 ## Energia eolica
 
-###### Art. 5a[^5]
+###### Art. 5a[^4]
 
 <sup>1</sup> Gli impianti eolici sono autorizzati al massimo in cinque siti.
 
@@ -99,7 +99,7 @@ Nei limiti delle loro competenze e a complemento dell’iniziativa e della respo
 
 ## Trasporti
 
-###### Art. 5b[^6]
+###### Art. 5b[^5]
 
 <sup>1</sup> La manutenzione e lo sviluppo dell’infrastruttura di trasporto sono dettati da una politica globale di mobilità pianificata sul lungo termine.
 
@@ -356,7 +356,7 @@ Nei limiti delle loro competenze e a complemento dell’iniziativa e della respo
 
 ### Salario minimo
 
-###### Art. 34a[^7]
+###### Art. 34a[^6]
 
 Lo Stato istituisce un salario minimo cantonale in tutti gli ambiti dell’attività economica, tenendo conto dei diversi settori economici nonché dei salari stabiliti nei contratti collettivi di lavoro, affinché chiunque eserciti un’attività lucrativa dipendente disponga di un salario che gli garantisca condizioni di vita dignitose.
 
@@ -400,17 +400,17 @@ Gli aventi diritto di voto eleggono i membri del Gran Consiglio e i membri del C
 
 <sup>1</sup> Gli aventi diritto di voto eleggono la deputazione del Cantone al Consiglio degli Stati.
 
-<sup>2</sup> Il circondario elettorale è il Cantone. L’elezione si svolge secondo il sistema proporzionale. Sono eleggibili gli aventi diritto di voto di cittadinanza svizzera.[^8]
+<sup>2</sup> Il circondario elettorale è il Cantone. L’elezione si svolge secondo il sistema proporzionale. Sono eleggibili gli aventi diritto di voto di cittadinanza svizzera.[^7]
 
-<sup>3</sup> L’elezione si svolge simultaneamente a quella della deputazione al Consiglio nazionale.[^9]
+<sup>3</sup> L’elezione si svolge simultaneamente a quella della deputazione al Consiglio nazionale.[^8]
 
-<sup>4</sup> La legge disciplina la procedura elettorale.[^10]
+<sup>4</sup> La legge disciplina la procedura elettorale.[^9]
 
 ## Iniziativa <br>popolare
 
 ###### Art. 40
 
-<sup>1</sup> L’iniziativa popolare può essere proposta da almeno 4500 aventi diritto di voto le cui firme devono essere raccolte in un termine di sei mesi.[^11]
+<sup>1</sup> L’iniziativa popolare può essere proposta da almeno 4500 aventi diritto di voto le cui firme devono essere raccolte in un termine di sei mesi.[^10]
 
 <sup>2</sup> L’iniziativa è indirizzata al Gran Consiglio. Può chiedere l’emanazione, la modifica o l’abrogazione di un atto del Gran Consiglio sottostante a referendum popolare facoltativo in virtù dell’articolo 42 capoverso 3 lettere a–c.
 
@@ -428,9 +428,9 @@ Cento aventi diritto di voto possono indirizzare una mozione al Gran Consiglio. 
 
 ###### Art. 42
 
-<sup>1</sup> La facoltà di chiedere la votazione popolare spetta a 4500 aventi diritto di voto le cui firme devono essere raccolte entro 90 giorni dalla pubblicazione dell’atto contestato.[^12]
+<sup>1</sup> La facoltà di chiedere la votazione popolare spetta a 4500 aventi diritto di voto le cui firme devono essere raccolte entro 90 giorni dalla pubblicazione dell’atto contestato.[^11]
 
-<sup>2</sup> La domanda di votazione popolare dev’essere oggetto di un annuncio preliminare entro 20 giorni dalla pubblicazione dell’atto contestato; la legge disciplina la procedura d’annuncio.[^13]
+<sup>2</sup> La domanda di votazione popolare dev’essere oggetto di un annuncio preliminare entro 20 giorni dalla pubblicazione dell’atto contestato; la legge disciplina la procedura d’annuncio.[^12]
 
 <sup>3</sup>
 
@@ -442,9 +442,9 @@ La domanda di votazione popolare può concernere uno dei seguenti atti del Gran 
 - d. pareri che il Gran Consiglio dà all’autorità federale in merito all’installazione di un impianto nucleare;
 - e. decreti d’approvazione di trattati internazionali o intercantonali il cui contenuto equivalga a uno degli atti menzionati nelle lettere a e b;
 - f. decreti d’approvazione di concordati conclusi con le Chiese e con altre comunità religiose riconosciute;
-- g.[^14] altri atti del Gran Consiglio, se 30 dei suoi membri lo richiedono. [^15]
+- g.[^13] altri atti del Gran Consiglio, se 30 dei suoi membri lo richiedono. [^14]
 
-<sup>4</sup> Sono tuttavia esclusi dal referendum il bilancio di previsione, i conti, le elezioni, l’amnistia, la grazia, le decisioni di natura giurisdizionale e le decisioni procedurali.[^16]
+<sup>4</sup> Sono tuttavia esclusi dal referendum il bilancio di previsione, i conti, le elezioni, l’amnistia, la grazia, le decisioni di natura giurisdizionale e le decisioni procedurali.[^15]
 
 ## Clausola d’urgenza
 
@@ -520,7 +520,7 @@ Sono eleggibili a membri delle autorità cantonali gli aventi diritto di voto di
 
 ### Destituzione
 
-###### Art. 50a[^17]
+###### Art. 50a[^16]
 
 La legge può prevedere la destituzione dei membri del Consiglio di Stato e delle autorità giudiziarie, nonché lo scioglimento del Consiglio di Stato. Ne disciplina la procedura e le condizioni.
 
@@ -538,9 +538,9 @@ Le autorità cantonali sono tenute a dare al pubblico informazioni sufficienti s
 
 ###### Art. 52
 
-<sup>1</sup> Il potere legislativo è attribuito a un Gran Consiglio di 100 membri.[^18]
+<sup>1</sup> Il potere legislativo è attribuito a un Gran Consiglio di 100 membri.[^17]
 
-<sup>2</sup> Il Gran Consiglio è eletto dal Popolo secondo il sistema proporzionale. Il Cantone è il circondario elettorale. La legge assicura un’equa rappresentanza delle diverse regioni del Cantone.[^19]
+<sup>2</sup> Il Gran Consiglio è eletto dal Popolo secondo il sistema proporzionale. Il Cantone è il circondario elettorale. La legge assicura un’equa rappresentanza delle diverse regioni del Cantone.[^18]
 
 <sup>3</sup> La legge può organizzare una supplenza in vista della sostituzione dei membri impediti.
 
@@ -580,11 +580,11 @@ Il Gran Consiglio adotta le leggi.
 
 <sup>2</sup> Esso decide le spese e autorizza gli acquisti e le alienazioni del demanio pubblico, salvi i casi di competenza esclusiva del Consiglio di Stato.
 
-<sup>3</sup> Le leggi e i decreti che comportino nuove spese importanti per il Cantone oppure una diminuzione o un aumento importanti del gettito fiscale cantonale richiedono l’approvazione della maggioranza dei tre quinti dei membri del Gran Consiglio. La legge definisce le nozioni di nuova spesa importante, nonché di diminuzione e di aumento importanti del gettito fiscale.[^20]
+<sup>3</sup> Le leggi e i decreti che comportino nuove spese importanti per il Cantone oppure una diminuzione o un aumento importanti del gettito fiscale cantonale richiedono l’approvazione della maggioranza dei tre quinti dei membri del Gran Consiglio. La legge definisce le nozioni di nuova spesa importante, nonché di diminuzione e di aumento importanti del gettito fiscale.[^19]
 
-<sup>3bis</sup> L’approvazione della maggioranza dei tre quinti dei membri del Gran Consiglio è richiesta anche per leggi e decreti che permettono al Cantone di realizzare economie importanti e sono adottati nell’ottica di rispettare le disposizioni previste dalla legge in materia di limite dell’indebitamento. La legge definisce la nozione di economia importante.[^21]
+<sup>3bis</sup> L’approvazione della maggioranza dei tre quinti dei membri del Gran Consiglio è richiesta anche per leggi e decreti che permettono al Cantone di realizzare economie importanti e sono adottati nell’ottica di rispettare le disposizioni previste dalla legge in materia di limite dell’indebitamento. La legge definisce la nozione di economia importante.[^20]
 
-<sup>4</sup> La stessa maggioranza è richiesta per la delibera di qualsiasi budget annuo che deroghi alle disposizioni previste dalla legge in materia di limite dell’indebitamento.[^22]
+<sup>4</sup> La stessa maggioranza è richiesta per la delibera di qualsiasi budget annuo che deroghi alle disposizioni previste dalla legge in materia di limite dell’indebitamento.[^21]
 
 #### Pianificazione
 
@@ -594,7 +594,7 @@ Il Gran Consiglio esercita le competenze pianificatorie attribuitegli dalla legg
 
 #### Alta vigilanza
 
-###### Art. 59[^23]
+###### Art. 59[^22]
 
 <sup>1</sup> Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio di Stato e dell’amministrazione.
 
@@ -633,7 +633,7 @@ Il Gran Consiglio:
 
 <sup>1</sup> Il Gran Consiglio si riunisce di diritto quattro volte all’anno. La legge può prevedere altre sessioni.
 
-<sup>2</sup> Il Gran Consiglio si riunisce parimenti su richiesta di 30 dei suoi membri o su invito del Consiglio di Stato.[^24]
+<sup>2</sup> Il Gran Consiglio si riunisce parimenti su richiesta di 30 dei suoi membri o su invito del Consiglio di Stato.[^23]
 
 #### Organi
 
@@ -643,7 +643,7 @@ Il Gran Consiglio:
 
 <sup>2</sup> I membri del Gran Consiglio possono organizzarsi in gruppi parlamentari.
 
-<sup>3</sup> Il Gran Consiglio istituisce al suo interno, proporzionalmente alla forza numerica dei gruppi, commissioni incaricate in particolare di preparare le deliberazioni.
+<sup>3</sup> Il Gran Consiglio istituisce al suo interno commissioni incaricate in particolare di preparare le deliberazioni; la legge ne disciplina il quadro istituzionale.[^24]
 
 #### Iniziativa
 
@@ -799,11 +799,13 @@ La Cancelleria dello Stato assiste il Consiglio di Stato nell’esercizio delle 
 
 <sup>2</sup> Con la raccomandazione, il Gran Consiglio può invitare il Consiglio di Stato a prendere un provvedimento che rientri nella competenza normativa del medesimo. La proposta di raccomandazione dev’essere firmata da almeno 17 membri del Gran Consiglio.[^25]
 
-### Partecipazione del Consiglio di Stato alle sedute del Gran Consiglio e delle sue <br>commissioni
+### Partecipazione del Consiglio di Stato alle sedute del <br>Gran Consiglio e dei suoi organi
 
-###### Art. 82
+###### Art. 82[^26]
 
-I membri del Consiglio di Stato possono partecipare alle sedute del Gran Consiglio e a quelle delle commissioni parlamentari, prendervi la parola e fare proposte.
+<sup>1</sup> I membri del Consiglio di Stato possono partecipare alle sedute del Gran Consiglio, prendervi la parola e fare proposte nella misura prevista dalla legge.
+
+<sup>2</sup> La partecipazione dei membri del Consiglio di Stato alle sedute degli organi del Gran Consiglio e i suoi limiti sono disciplinati dalla legge.
 
 ## Capitolo 5: Autorità giudiziarie
 
@@ -815,7 +817,7 @@ I membri del Consiglio di Stato possono partecipare alle sedute del Gran Consigl
 
 <sup>2</sup> Le controversie civili, penali e amministrative sono giudicate da tribunali.
 
-<sup>3</sup> La legge disciplina la vigilanza sulle autorità giudiziarie.[^26]
+<sup>3</sup> La legge disciplina la vigilanza sulle autorità giudiziarie.[^27]
 
 ### Magistrati dell’ordine giudiziario
 
@@ -837,9 +839,11 @@ Le udienze dei tribunali sono pubbliche. Le sentenze devono essere motivate per 
 
 I tribunali applicano il diritto federale e il diritto cantonale. Non danno attuazione alle disposizioni legislative o regolamentari contrarie al diritto di rango superiore. Sono fatte salve le norme del diritto federale relative all’applicazione delle leggi federali.
 
-# Titolo quinto: Comuni[^27]
+<br>
 
-###### Art. 87e 88[^28]
+# Titolo quinto: Comuni[^28]
+
+###### Art. 87e 88[^29]
 
 ## Compiti
 
@@ -905,9 +909,9 @@ L’autonomia dei Comuni è garantita nei limiti della legislazione cantonale.
 
 <sup>4</sup> Per il Municipio, il Comune decide se l’elezione è fatta dal Popolo o dal Consiglio comunale e stabilisce il sistema elettorale.
 
-<sup>5</sup> La legge determina il corpo elettorale comunale e disciplina la procedura elettorale, nonché quanto attiene all’iniziativa e al referendum popolari.
+<sup>5</sup> La legge determina il corpo elettorale comunale e disciplina la procedura elettorale, nonché quanto attiene all’iniziativa, al referendum e alla mozione popolari.[^30]
 
-<sup>6</sup> La legge può prevedere la destituzione dei membri del Consiglio comunale. Ne disciplina la procedura e le condizioni.[^29]
+<sup>6</sup> La legge può prevedere la destituzione dei membri del Consiglio comunale. Ne disciplina la procedura e le condizioni.[^31]
 
 ## Vigilanza <br>dello Stato
 
@@ -1028,17 +1032,17 @@ Sono abrogati:
 
 <sup>1</sup> La presente Costituzione è sottoposta al voto del Popolo.
 
-<sup>2</sup> Il Gran Consiglio ne determina l’entrata in vigore.[^30]
+<sup>2</sup> Il Gran Consiglio ne determina l’entrata in vigore.[^32]
 
-# Disposizione transitoria della modifica del <br>26 settembre 2010 [^31]
+# Disposizione transitoria della modifica del <br>26 settembre 2010 [^33]
 
 L’elezione della deputazione del Cantone al Consiglio degli Stati si svolge secondo il sistema proporzionale simultaneamente alla prossima elezione del Consiglio nazionale.
 
-# Disposizione transitoria della modifica del 27 marzo 2017[^32]
+# Disposizione transitoria della modifica del 27 marzo 2017[^34]
 
 Le modifiche del 27 marzo 2017 si applicano per la prima volta all’elezione generale del Gran Consiglio del 2021.
 
-# Disposizioni transitorie della modifica del 3 dicembre 2015[^33]
+# Disposizioni transitorie della modifica del 3 dicembre 2015[^35]
 
 <sup>1</sup> Al fine di avviare senza indugio la realizzazione di un collegamento ferroviario diretto tra Neuchâtel e La Chaux-de-Fonds nel quadro globale del progetto RER di Neuchâtel, in caso di decisione favorevole da parte della Confederazione sull’assunzione dell’onere finanziario per questa infrastruttura, lo Stato di Neuchâtel, o una società finanziaria da esso incaricata, è autorizzato a contrarre un mutuo e ad assumere l’onere degli interessi passivi.
 
@@ -1760,35 +1764,37 @@ Voto
 - [tab] v. anche Elezioni, Iniziativa, Referendum
 
 [^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: La presente pubblicazione si basa sulle mod. contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
-[^3]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
-[^4]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 1; 2021 2904).
-[^5]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 14; 2021 2904).
-[^6]: Accettato nella votazione popolare del 28 feb. 2016, in vigore dal 1° mar. 2016. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 3; 2021 2904).
-[^7]: Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 6; 2012 7501).
+[^2]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^3]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 1; 2021 2904).
+[^4]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 14; 2021 2904).
+[^5]: Accettato nella votazione popolare del 28 feb. 2016, in vigore dal 1° mar. 2016. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 3; 2021 2904).
+[^6]: Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 6; 2012 7501).
+[^7]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
 [^8]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
 [^9]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
-[^10]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
+[^10]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 15 ago. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
 [^11]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 15 ago. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
 [^12]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 15 ago. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
-[^13]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 15 ago. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
-[^14]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
-[^15]: Originario cpv. 2
-[^16]: Originario cpv. 3.
-[^17]: Accettato nella votazione popolare del 30 nov. 2014, in vigore dal 30 nov. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 2; 2021 2904).
-[^18]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
-[^19]: Secondo e terzo per. accettati nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
-[^20]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
-[^21]: Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° set. 2012. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 6 3267).
-[^22]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
-[^23]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
-[^24]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^13]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^14]: Originario cpv. 2
+[^15]: Originario cpv. 3.
+[^16]: Accettato nella votazione popolare del 30 nov. 2014, in vigore dal 30 nov. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 2; 2021 2904).
+[^17]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^18]: Secondo e terzo per. accettati nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^19]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
+[^20]: Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° set. 2012. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 6 3267).
+[^21]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
+[^22]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
+[^23]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^24]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 25 mar. 2013. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 5 cpv. 1, 1203).
 [^25]: Per. accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
-[^26]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 5 1187).
-[^27]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
-[^28]: Abrogati nella votazione popolare del 24 set. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
-[^29]: Accettato nella votazione popolare del 30 nov. 2014, in vigore dal 30 nov. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 2; 2021 2904).
-[^30]: Entrata in vigore il 1° gen. 2002 (D del Gran Consiglio del 19 giu. 2001).
-[^31]: Accettata nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
-[^32]: Accettata nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 4 3161).
-[^33]: Accettato nella votazione popolare del 28 feb. 2016, in vigore dal 1° mar. 2016. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 3; 2021 2904).
+[^26]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 25 mar. 2013. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 5 cpv. 1, 1203).
+[^27]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 5 1187).
+[^28]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^29]: Abrogati nella votazione popolare del 24 set. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 5 3161).
+[^30]: Accettato nella votazione popolare del 30 nov. 2014, in vigore dal 30 nov. 2014. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 5 cpv. 2, 1203).
+[^31]: Accettato nella votazione popolare del 30 nov. 2014, in vigore dal 30 nov. 2014. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 2; 2021 2904).
+[^32]: Entrata in vigore il 1° gen. 2002 (D del Gran Consiglio del 19 giu. 2001).
+[^33]: Accettata nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
+[^34]: Accettata nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 4 3161).
+[^35]: Accettato nella votazione popolare del 28 feb. 2016, in vigore dal 1° mar. 2016. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 3 cpv. 3; 2021 2904).
