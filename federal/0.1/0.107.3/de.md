@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Fakultativprotokoll vom 19. Dezember 2011 zum Übereinkommen über die Rechte des Kindes betreffend ein Mitteilungsverfahren"
 lang: "de"
-version: "2020-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20200813/de/xml/fedlex-data-admin-ch-eli-cc-2017-330-20200813-de-xml-1.xml"
+version: "2022-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20220923/de/xml/fedlex-data-admin-ch-eli-cc-2017-330-20220923-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 24. April 2017
 
 In Kraft getreten für die Schweiz am 24. Juli 2017
 
-(Stand am 13. August 2020)
+(Stand am 23. September 2022)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -252,13 +252,14 @@ Der Generalsekretär unterrichtet alle Staaten von:
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 13. August 2020
+Geltungsbereich am 23. September 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien* | 29. Mai | 2013 | 14. April | 2014 |
 | Andorra | 25. September | 2014 | 25. Dezember | 2014 |
 | Argentinien | 14. April | 2015 | 14. Juli | 2015 |
+| Armenien | 24. März | 2021 | 24. Juni | 2021 |
 | Belgien* | 30. Mai | 2014 | 30. August | 2014 |
 | Benin | 19. August | 2019 | 19. November | 2019 |
 | Bolivien | 2. April | 2013 B | 14. April | 2014 |
@@ -284,25 +285,27 @@ Geltungsbereich am 13. August 2020
 | Monaco* | 24. September | 2014 B | 24. Dezember | 2014 |
 | Mongolei | 28. September | 2015 | 28. Dezember | 2015 |
 | Montenegro | 24. September | 2013 | 14. April | 2014 |
+| Neuseeland <sup>b</sup> | 22. September | 2022 | 22. Dezember | 2022 |
 | Palästina | 10. April | 2019 B | 10. Juli | 2019 |
 | Panama | 16. Februar | 2017 B | 16. Mai | 2017 |
 | Paraguay | 20. Januar | 2017 | 20. April | 2017 |
 | Peru | 6. Januar | 2016 | 6. April | 2016 |
 | Portugal* | 24. September | 2013 | 14. April | 2014 |
 | Samoa | 29. April | 2016 B | 29. Juli | 2016 |
-| San Marino | 26. September | 2018 B | 26. Dezember | 2018 |
+| San Marino* | 26. September | 2018 B | 26. Dezember | 2018 |
 | Schweiz* | 24. April | 2017 B | 24. Juli | 2017 |
+| Seychellen | 7. Juni | 2021 | 7. September | 2021 |
 | Slowakei* | 3. Dezember | 2013 | 14. April | 2014 |
-| Slowenien<sup>*</sup> | 25. Mai | 2018 | 25. August | 2018 |
+| Slowenien* | 25. Mai | 2018 | 25. August | 2018 |
 | Spanien | 3. Juni | 2013 | 14. April | 2014 |
 | Thailand | 25. September | 2012 | 14. April | 2014 |
-| Türkei<sup>*</sup> | 26. Dezember | 2017 | 26. März | 2018 |
+| Türkei* | 26. Dezember | 2017 | 26. März | 2018 |
 | Tschechische Republik* | 2. Dezember | 2015 | 2. März | 2016 |
 | Tunesien | 14. Dezember | 2018 B | 14. März | 2019 |
 | Ukraine* | 2. September | 2016 | 2. Dezember | 2016 |
 | Uruguay | 23. Februar | 2015 | 23. Mai | 2015 |
 | Zypern** | 11. September | 2017 | 11. Oktober | 2017 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Fakultativprotokoll gilt nicht für Grönland und die Färöer. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Fakultativprotokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Das Fakultativprotokoll gilt nicht für Tokelau. |  |  |  |  |
 
 Erklärung
 
