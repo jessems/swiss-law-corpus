@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocole facultatif du 19 décembre 2011 à la Convention relative aux droits de l'enfant établissant une procédure de présentation de communications"
 lang: "fr"
-version: "2020-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20200813/fr/xml/fedlex-data-admin-ch-eli-cc-2017-330-20200813-fr-xml-1.xml"
+version: "2022-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20220923/fr/xml/fedlex-data-admin-ch-eli-cc-2017-330-20220923-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 24 avril 2017
 
 Entré en vigueur pour la Suisse le 24 juillet 2017
 
-(Etat le 13 août 2020)
+(État le 23 septembre 2022)
 
 Les États parties au présent Protocole,
 
@@ -252,20 +252,21 @@ Le Secrétaire général informe tous les États:
 
 *(Suivent les signatures)*
 
-Champ d’application le 13 août 2020
+Champ d’application le 23 septembre 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Albanie<sup>*</sup> | 29 mai | 2013 | 14 avril | 2014 |
-| Allemagne<sup>*</sup> | 28 février | 2013 | 14 avril | 2014 |
+| Albanie* | 29 mai | 2013 | 14 avril | 2014 |
+| Allemagne* | 28 février | 2013 | 14 avril | 2014 |
 | Andorre | 25 septembre | 2014 | 25 décembre | 2014 |
 | Argentine | 14 avril | 2015 | 14 juillet | 2015 |
-| Belgique<sup>*</sup> | 30 mai | 2014 | 30 août | 2014 |
+| Arménie | 24 mars | 2021 | 24 juin | 2021 |
+| Belgique* | 30 mai | 2014 | 30 août | 2014 |
 | Bénin | 19 août | 2019 | 19 novembre | 2019 |
 | Bolivie | 2 avril | 2013 A | 14 avril | 2014 |
 | Bosnie et Herzégovine | 17 mai | 2018 | 17 août | 2018 |
 | Brésil | 29 septembre | 2017 | 29 décembre | 2017 |
-| Chili<sup>*</sup> | 1<sup>er</sup> septembre | 2015 | 1<sup>er</sup> décembre | 2015 |
+| Chili* | 1<sup>er</sup> septembre | 2015 | 1<sup>er</sup> décembre | 2015 |
 | Chypre** | 11 septembre | 2017 | 11 octobre | 2017 |
 | Costa Rica | 14 janvier | 2014 | 14 avril | 2014 |
 | Croatie | 18 avril | 2017 | 18 juillet | 2017 |
@@ -273,36 +274,38 @@ Champ d’application le 13 août 2020
 | El Salvador | 9 février | 2015 | 9 mai | 2015 |
 | Équateur | 19 septembre | 2018 | 19 décembre | 2018 |
 | Espagne | 3 juin | 2013 | 14 avril | 2014 |
-| Finlande<sup>*</sup> | 12 novembre | 2015 | 12 février | 2016 |
+| Finlande* | 12 novembre | 2015 | 12 février | 2016 |
 | France | 7 janvier | 2016 | 7 avril | 2016 |
 | Gabon | 25 septembre | 2012 A | 14 avril | 2014 |
 | Géorgie | 19 septembre | 2016 A | 19 décembre | 2016 |
 | Îles Marshall | 29 janvier | 2019 A | 29 avril | 2019 |
 | Irlande | 24 septembre | 2014 | 24 décembre | 2014 |
-| Italie<sup>*</sup> | 4 février | 2016 | 4 mai | 2016 |
-| Liechtenstein<sup>*</sup> | 25 janvier | 2017 | 25 avril | 2017 |
+| Italie* | 4 février | 2016 | 4 mai | 2016 |
+| Liechtenstein* | 25 janvier | 2017 | 25 avril | 2017 |
 | Luxembourg | 12 février | 2016 | 12 mai | 2016 |
 | Maldives | 27 septembre | 2019 | 27 décembre | 2019 |
-| Monaco<sup>*</sup> | 24 septembre | 2014 A | 24 décembre | 2014 |
+| Monaco* | 24 septembre | 2014 A | 24 décembre | 2014 |
 | Mongolie | 28 septembre | 2015 | 28 décembre | 2015 |
 | Monténégro | 24 septembre | 2013 | 14 avril | 2014 |
+| Nouvelle-Zélande <sup>b</sup> | 22 septembre | 2022 | 22 décembre | 2022 |
 | Palestine | 10 avril | 2019 A | 10 juillet | 2019 |
 | Panama | 16 février | 2017 A | 16 mai | 2017 |
 | Paraguay | 20 janvier | 2017 | 20 avril | 2017 |
-| Portugal<sup>*</sup> | 24 septembre | 2013 | 14 avril | 2014 |
+| Portugal* | 24 septembre | 2013 | 14 avril | 2014 |
 | Pérou | 6 janvier | 2016 | 6 avril | 2016 |
-| République tchèque<sup>*</sup> | 2 décembre | 2015 | 2 mars | 2016 |
-| Saint-Marin | 26 septembre | 2018 A | 26 décembre | 2018 |
+| République tchèque* | 2 décembre | 2015 | 2 mars | 2016 |
+| Saint-Marin* | 26 septembre | 2018 A | 26 décembre | 2018 |
 | Samoa | 29 avril | 2016 A | 29 juillet | 2016 |
-| Slovaquie<sup>*</sup> | 3 décembre | 2013 | 14 avril | 2014 |
-| Slovénie<sup>*</sup> | 25 mai | 2018 | 25 août | 2018 |
-| Suisse<sup>*</sup> | 24 avril | 2017 A | 24 juillet | 2017 |
+| Seychelles | 7 juin | 2021 | 7 septembre | 2021 |
+| Slovaquie* | 3 décembre | 2013 | 14 avril | 2014 |
+| Slovénie* | 25 mai | 2018 | 25 août | 2018 |
+| Suisse* | 24 avril | 2017 A | 24 juillet | 2017 |
 | Thaïlande | 25 septembre | 2012 | 14 avril | 2014 |
 | Tunisie | 14 décembre | 2018 A | 14 mars | 2019 |
-| Turquie<sup>*</sup> | 26 décembre | 2017 | 26 mars | 2018 |
-| Ukraine<sup>*</sup> | 2 septembre | 2016 | 2 décembre | 2016 |
+| Turquie* | 26 décembre | 2017 | 26 mars | 2018 |
+| Ukraine* | 2 septembre | 2016 | 2 décembre | 2016 |
 | Uruguay | 23 février | 2015 | 23 mai | 2015 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole facultatif ne s’applique pas au Groenland et aux îles Féroé. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole facultatif ne s’applique pas au Groenland et aux îles Féroé.<sup>b</sup> Le Protocole facultatif ne s’applique pas au Tokélaou. |  |  |  |  |
 
 Déclaration
 

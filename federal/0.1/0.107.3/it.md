@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocollo facoltativo del 19 dicembre 2011 alla Convenzione sui diritti del fanciullo che istituisce una procedura per la presentazione di comunicazioni"
 lang: "it"
-version: "2020-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20200813/it/xml/fedlex-data-admin-ch-eli-cc-2017-330-20200813-it-xml-1.xml"
+version: "2022-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20220923/it/xml/fedlex-data-admin-ch-eli-cc-2017-330-20220923-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di adesione depositato dalla Svizzera il 24 aprile 2017
 
 Entrato in vigore per la Svizzera il 24 luglio 2017
 
-(Stato 13 agosto 2020)
+(Stato 23 settembre 2022)
 
 Gli Stati parte al presente Protocollo,
 
@@ -252,13 +252,14 @@ II Segretario generale informa tutti gli Stati parte in merito:
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 13 agosto 2020
+Campo d’applicazione il 23 settembre 2022
 
 | Stati parte | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania* | 29 maggio | 2013 | 14 aprile | 2014 |
 | Andorra | 25 settembre | 2014 | 25 dicembre | 2014 |
 | Argentina | 14 aprile | 2015 | 14 luglio | 2015 |
+| Armenia | 24 marzo | 2021 | 24 giugno | 2021 |
 | Belgio* | 30 maggio | 2014 | 30 agosto | 2014 |
 | Benin | 19 agosto | 2019 | 19 novembre | 2019 |
 | Bolivia | 2 aprile | 2013 A | 14 aprile | 2014 |
@@ -277,7 +278,7 @@ Campo d’applicazione il 13 agosto 2020
 | Georgia | 19 settembre | 2016 A | 19 dicembre | 2016 |
 | Germania* | 28 febbraio | 2013 | 14 aprile | 2014 |
 | Irlanda | 24 settembre | 2014 | 24 dicembre | 2014 |
-| Italia<sup>*</sup> | 4 febbraio | 2016 | 4 maggio | 2016 |
+| Italia* | 4 febbraio | 2016 | 4 maggio | 2016 |
 | Liechtenstein* | 25 gennaio | 2017 | 25 aprile | 2017 |
 | Lussemburgo | 12 febbraio | 2016 | 12 maggio | 2016 |
 | Maldive | 27 settembre | 2019 | 27 dicembre | 2019 |
@@ -285,6 +286,7 @@ Campo d’applicazione il 13 agosto 2020
 | Monaco* | 24 settembre | 2014 A | 24 dicembre | 2014 |
 | Mongolia | 28 settembre | 2015 | 28 dicembre | 2015 |
 | Montenegro | 24 settembre | 2013 | 14 aprile | 2014 |
+| Nuova Zelanda <sup>b</sup> | 22 settembre | 2022 | 22 dicembre | 2022 |
 | Palestina | 10 aprile | 2019 A | 10 luglio | 2019 |
 | Panama | 16 febbraio | 2017 A | 16 maggio | 2017 |
 | Paraguay | 20 gennaio | 2017 | 20 aprile | 2017 |
@@ -292,7 +294,8 @@ Campo d’applicazione il 13 agosto 2020
 | Portogallo* | 24 settembre | 2013 | 14 aprile | 2014 |
 | Repubblica Ceca* | 2 dicembre | 2015 | 2 marzo | 2016 |
 | Samoa | 29 aprile | 2016 A | 29 luglio | 2016 |
-| San Marino | 26 settembre | 2018 A | 26 dicembre | 2018 |
+| San Marino* | 26 settembre | 2018 A | 26 dicembre | 2018 |
+| Seychelles | 7 giugno | 2021 | 7 settembre | 2021 |
 | Slovacchia* | 3 dicembre | 2013 | 14 aprile | 2014 |
 | Slovenia* | 25 maggio | 2018 | 25 agosto | 2018 |
 | Spagna | 3 giugno | 2013 | 14 aprile | 2014 |
@@ -302,7 +305,7 @@ Campo d’applicazione il 13 agosto 2020
 | Turchia* | 26 dicembre | 2017 | 26 marzo | 2018 |
 | Ucraina* | 2 settembre | 2016 | 2 dicembre | 2016 |
 | Uruguay | 23 febbraio | 2015 | 23 maggio | 2015 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la <br>Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. facoltativo non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. facoltativo non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> Il Protocollo facoltativo non si applica a Tokelau. |  |  |  |  |
 
 Dichiarazione
 
