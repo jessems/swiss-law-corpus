@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220101-de-xml-1.xml"
+version: "2022-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220924/de/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220924-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die wirtschaftliche Landesversorgung
 
 (Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Januar 2022)
+vom 17. Juni 2016 (Stand am 24. September 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -631,7 +631,12 @@ Anhang 1
 
 Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erklären:
 
-- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^16].
+- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^16];
+- 2. die Artikel 2, 8 Absatz 2 und 22 des Raumplanungsgesetzes vom 22. Juni 1979[^17];
+- 3. Artikel 10*a* des Umweltschutzgesetzes vom 7. Oktober 1983[^18];
+- 4. Artikel 16 Absatz 1 des Elektrizitätsgesetzes vom 24. Juni 1902[^19];
+- 5. die Artikel 7 und 8 des Arbeitsgesetzes vom 13. März 1964[^20];
+- 6. Artikel 2 Absatz 1 des Rohrleitungsgesetzes vom 4. Oktober 1963[^21].
 
 Anhang 2
 
@@ -641,13 +646,13 @@ Anhang 2
 
 I
 
-Das Landesversorgungsgesetz vom 8. Oktober 1982[^17] wird aufgehoben.
+Das Landesversorgungsgesetz vom 8. Oktober 1982[^22] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^18]
+…[^23]
 
 [^1]: SR 101
 [^2]: BBl 2014 7119
@@ -665,5 +670,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^14]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^15]: BRB vom 10. Mai 2017
 [^16]: SR 741.01
-[^17]: [AS 1983 931, 1992 288 Anhang Ziff. 24, 1995 1018 1794, 1996 3371 Anhang 2 Ziff. 1, 2001 1439, 2006 2197 Anhang Ziff. 48, 2010 1881 Anhang 1 Ziff. II 18, 2012 3655 Ziff. I 15]
-[^18]: Die Änderung kann unter AS 2017 3097 konsultiert werden.
+[^17]: SR 700
+[^18]: SR 814.01
+[^19]: SR 734.0
+[^20]: SR 822.11
+[^21]: SR 746.1
+[^22]: [AS 1983 931; 1992 288 Anhang Ziff. 24; 1995 1018, 1794; 1996 3371 Anhang 2 Ziff. 1; 2001 1439; 2006 2197 Anhang Ziff. 48; 2010 1881 Anhang 1 Ziff. II 18; 2012 3655 Ziff. I 15]
+[^23]: Die Änderung kann unter AS 2017 3097 konsultiert werden.

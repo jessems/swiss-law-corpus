@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220101-it-xml-1.xml"
+version: "2022-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220924/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220924-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’approvvigionamento economico del Paese
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 17 giugno 2016 (Stato 24 settembre 2022) (Stato 24 settembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -631,7 +631,12 @@ Allegato 1
 
 Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti disposizioni:
 
-- 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^16] sulla circolazione stradale.
+- 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^16] sulla circolazione stradale;
+- 2. gli articoli 2, 8 capoverso 2 e 22 della legge del 22 giugno 1979[^17] sulla pianificazione del territorio;
+- 3. l’articolo 10*a* della legge del 7 ottobre 1983[^18] sulla protezione dell’ambiente;
+- 4. l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^19] sugli impianti elettrici;
+- 5. gli articoli 7 e 8 della legge del 13 marzo 1964[^20] sul lavoro;
+- 6. l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^21] sugli impianti di trasporto in condotta.
 
 Allegato 2
 
@@ -641,13 +646,13 @@ Allegato 2
 
 I
 
-La legge dell’8 ottobre 1982[^17] sull’approvvigionamento del Paese è abrogata.
+La legge dell’8 ottobre 1982[^22] sull’approvvigionamento del Paese è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## ...[^18]
+## ...[^23]
 
 [^1]: RS 101
 [^2]: FF 2014 6105
@@ -665,5 +670,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^15]: DCF del 10 mag. 2017.
 [^16]: RS 741.01
-[^17]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
-[^18]: Le mod. possono essere consultate alla RU 2017 3097.
+[^17]: RS 700
+[^18]: RS 814.01
+[^19]: RS 734.0
+[^20]: RS 822.11
+[^21]: RS 746.1
+[^22]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
+[^23]: Le mod. possono essere consultate alla RU 2017 3097.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220101-en-xml-1.xml"
+version: "2022-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220924/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220924-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on National Economic Supply
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 January 2022)
+of 17 June 2016 (Status as of 24 September 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -634,7 +634,12 @@ Annex 1
 
 The Federal Council may declare the following provisions to be temporarily inapplicable:
 
-- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^16].
+- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^16];
+- 2. Articles 2, 8 paragraph 2 and 22 of the Spatial Planning Act of 22 June 1979[^17];
+- 3. Article 10*a* of the Environmental Protection Act of 7 October 1983[^18];
+- 4. Article 16 paragraph 1 of the Electricity Act of 24 June 1902[^19];
+- 5. Articles 7 and 8 of the Employment Act of 13 March 1964[^20];
+- 6. Article 2 paragraph 1 of the Pipelines Act of 4 October 1963[^21].
 
 Annex 2
 
@@ -644,13 +649,13 @@ Annex 2
 
 I
 
-The National Economic Supply Act of 8 October 1982[^17] is repealed.
+The National Economic Supply Act of 8 October 1982[^22] is repealed.
 
 II
 
 The following legislation is amended as follows:
 
-…[^18]
+…[^23]
 
 [^1]: SR 101
 [^2]: BBl 2014 7119
@@ -668,5 +673,10 @@ The following legislation is amended as follows:
 [^14]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
 [^15]: FCD of 10 May 2017.
 [^16]: SR 741.01
-[^17]: [AS 1983 931, 1992 288 Annex No 24, 1995 1018 1794, 1996 3371 Annex 2 No 1, 2001 1439, 2006 2197 Annex No 48, 2010 1881 Annex 1 No II 18, 2012 3655 No I 15]
-[^18]: The amendment may be consulted under AS 2017 3097.
+[^17]: SR 700
+[^18]: SR 814.01
+[^19]: SR 734.0
+[^20]: SR 822.11
+[^21]: SR 746.1
+[^22]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15]
+[^23]: The amendment may be consulted under AS 2017 3097.
