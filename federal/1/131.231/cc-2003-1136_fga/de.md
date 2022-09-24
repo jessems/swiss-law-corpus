@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Verfassung des Kantons Waadt, vom 14. April 2003"
 lang: "de"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20200311/de/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20200311-de-xml-10.xml"
+version: "2022-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20220925/de/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20220925-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Waadt
 
-vom 14. April 2003 (Stand am 11. März 2020)[^2]
+vom 14. April 2003 (Stand am 25. September 2022)[^2]
 
 Im Bestreben, die Entfaltung des Einzelnen in einer harmonischen Gesellschaft <br>zu fördern,
 
@@ -508,7 +508,7 @@ Der Staat kann als gemeinnützig anerkannte private Einrichtungen, welche den st
 
 <sup>5</sup> Das Gesetz legt die geschützten Gebiete und Regionen fest.
 
-### Schutz des Lavaux
+### Schutz des <br>Lavaux
 
 ###### Art. 52a[^3]
 
@@ -933,7 +933,7 @@ Die Behörden umfassen:
 
 ###### Art. 90
 
-<sup>1</sup> Das Amt als Mitglied des Grossen Rates, des Staatsrates, einer Gerichtsbehörde und des Rechnungshofes sowie das Amt der Ombudsperson sind unvereinbar. Das Gesetz kann für nichtständige Mitglieder einer Gerichtsbehörde Ausnahmen vorsehen.
+<sup>1</sup> Das Amt als Mitglied des Grossen Rates, des Staatsrates, einer Gerichtsbehörde, der Staatsanwaltschaft und des Rechnungshofes sowie das Amt der Ombudsperson sind unvereinbar. Das Gesetz kann für nichtständige Mitglieder einer Gerichtsbehörde Ausnahmen vorsehen.[^10]
 
 <sup>2</sup> Die Mitglieder des Staatsrates dürfen kein anderes bezahltes öffentliches oder privates Amt ausüben noch den eidgenössischen Räten angehören. Vorbehalten bleiben die auf Grund einer Delegation wahrgenommenen Ämter.
 
@@ -1089,7 +1089,8 @@ Der Grosse Rat wählt:
 - b. die Richter des Kantonsgerichts;
 - c. die Mitglieder des Rechnungshofs;
 - d. die Ombudsperson;
-- e.[^10] den Generalstaatsanwalt.
+- e.[^11] den Generalstaatsanwalt und die Generalstaatsanwaltstellvertreter;
+- f.[^12] die Mitglieder des Justizrats.
 
 <sup>2</sup> Er ernennt die Mitglieder der in den Artikeln 131 und 166 vorgesehenen Wahlvorbereitungskommission.
 
@@ -1097,7 +1098,7 @@ Der Grosse Rat wählt:
 
 ###### Art. 107
 
-<sup>1</sup> Der Grosse Rat übt die Oberaufsicht über die Tätigkeit des Staatsrates sowie über die Geschäftsführung des Kantonsgerichts aus. Die Unabhängigkeit der richterlichen Tätigkeit bleibt vorbehalten.
+<sup>1</sup> Der Grosse Rat übt die Oberaufsicht über die Tätigkeit des Staatsrates, über diejenige des Justizrats sowie, mittels des Letzteren, über die Geschäftsführung des Kantonsgerichts und der Staatsanwaltschaft aus. Die Unabhängigkeit der Rechtsprechung bleibt vorbehalten.[^13]
 
 <sup>2</sup> Er nimmt jährlich zur Geschäftsführung des Staates Stellung.
 
@@ -1109,7 +1110,7 @@ Der Grosse Rat wählt:
 
 <sup>1</sup> Der Grosse Rat entscheidet über die staatliche Beteiligung an juristischen Personen.
 
-<sup>2</sup> Das Gesetz sieht Ausnahmen vor.[^11]
+<sup>2</sup> Das Gesetz sieht Ausnahmen vor.[^14]
 
 #### Sonstige <br>Befugnisse
 
@@ -1160,7 +1161,7 @@ Der Staatsrat ist die oberste vollziehende Behörde des Kantons.
 
 <sup>1</sup> Der Staatsrat setzt sich aus sieben Mitgliedern zusammen, die für <br>eine Dauer von fünf Jahren gewählt werden.
 
-<sup>2</sup> Leere Sitze werden innerhalb von neunzig Tagen neu besetzt, ausser wenn in den nächsten sechs Monaten Gesamterneuerungswahlen stattfinden.[^12]
+<sup>2</sup> Leere Sitze werden innerhalb von neunzig Tagen neu besetzt, ausser wenn in den nächsten sechs Monaten Gesamterneuerungswahlen stattfinden.[^15]
 
 #### Wahlmodus
 
@@ -1260,21 +1261,11 @@ Der Staatsrat ist für die öffentliche Ordnung und Sicherheit verantwortlich.
 
 <sup>2</sup> Das Gesetz legt das Verfahren für die Bestätigung durch den Grossen Rat fest.
 
-### V. Abschnitt: Staatsanwaltschaft
+### V. Abschnitt: …
 
-#### Staatsanwaltschaft
+###### Art. 125a[^16]
 
-###### Art. 125a[^13]
-
-<sup>1</sup> Die Staatsanwaltschaft führt die Strafuntersuchung und erhebt Anklage.
-
-<sup>2</sup> In der Ausübung ihrer gesetzlichen Pflichten ist sie unabhängig.
-
-<sup>3</sup> Sie ist administrativ dem Staatsrat unterstellt.
-
-<sup>4</sup> Das Gesetz regelt ihre Organisation, ihre Funktionen und ihre Zuständigkeiten.
-
-## IV. Kapitel: Gerichte
+## IV. Kapitel: Gerichte und Staatsanwaltschaft[^17]
 
 ### I. Abschnitt: Allgemeine Grundsätze
 
@@ -1282,25 +1273,25 @@ Der Staatsrat ist für die öffentliche Ordnung und Sicherheit verantwortlich.
 
 ###### Art. 126
 
-<sup>1</sup> Die Unabhängigkeit der Gerichte ist gewährleistet.
+<sup>1</sup> Die Unabhängigkeit der Gerichte und der Staatsanwaltschaft ist gewährleistet.[^18]
 
-<sup>2</sup> Die Richter üben ihr richterliches Amt auf unabhängige und unparteiliche Weise aus.
+<sup>2</sup> Die Richter und die Amtsträger der Staatsanwaltschaft üben ihre rechtlichen Funktionen auf unabhängige und unparteiliche Weise aus.[^19]
 
 <sup>3</sup> Sie dürfen neben ihrem richterlichen Amt keine Tätigkeit ausüben, die ihre Unabhängigkeit beeinträchtigen oder den Anschein von Voreingenommenheit erwecken kann. Die Bestimmungen über die Zusammensetzung der paritätisch besetzten Gerichte bleiben vorbehalten.
 
-#### Organisation des Gerichtswesens, Verbot von Ausnahmegerichten
+#### Organisation des Gerichtswesens, Verbot der Ausnahmegerichtsbarkeit
 
-###### Art. 127
+###### Art. 127[^20]
 
-<sup>1</sup> Das Gesetz legt Anzahl, Organisation und Zuständigkeit der Gerichte fest.
+<sup>1</sup> Das Gesetz legt Anzahl, Organisation und Zuständigkeit der Gerichte und der Staatsanwaltschaft fest.
 
-<sup>2</sup> Es dürfen keine Ausnahmegerichte eingesetzt werden, auch nicht unter anderer Bezeichnung.
+<sup>2</sup> Es darf keine Ausnahmegerichtsbarkeit eingeführt werden, unter welcher Bezeichnung auch immer.
 
 #### Rasches Handeln und hohe Qualität der Justiz
 
 ###### Art. 128
 
-Der Grosse Rat gewährt den Gerichtsbehörden ausreichende Mittel, damit rasches Handeln und hohe Qualität der Justiz gewährleistet sind.
+Der Grosse Rat gewährt den Gerichtsbehörden und der Staatsanwaltschaft ausreichende Mittel, damit rasches Handeln und hohe Qualität der Justiz gewährleistet sind.[^21]
 
 #### Doppelter <br>Instanzenzug
 
@@ -1309,6 +1300,14 @@ Der Grosse Rat gewährt den Gerichtsbehörden ausreichende Mittel, damit rasches
 <sup>1</sup> Jeder zivil- oder strafrechtliche Gerichtsentscheid kann bei einer zweiten kantonalen Instanz angefochten werden.
 
 <sup>2</sup> Das Gesetz sorgt dafür, dass nicht mehr als zwei kantonale Gerichtsinstanzen materiell über Streitigkeiten zu befinden haben.
+
+#### Oberaufsicht
+
+###### Art. 129a[^22]
+
+<sup>1</sup> Unter Vorbehalt ihrer justiziellen Unabhängigkeit unterstehen das Kantonsgericht und die Staatsanwaltschaft der Oberaufsicht des Grossen Rates.
+
+<sup>2</sup> Die Oberaufsicht wird mittels des Justizrats ausgeübt.
 
 ### II. Abschnitt: Kantonsgericht
 
@@ -1322,13 +1321,15 @@ Das Kantonsgericht ist die oberste Gerichtsbehörde des Kantons.
 
 ###### Art. 131
 
-<sup>1</sup> Die Richter und die Ersatzrichter des Kantonsgerichts werden vom Grossen Rat gestützt auf eine Stellungnahme der Wahlvorbereitungskommission für die Dauer von fünf Jahren ab 1. Januar des Jahres, das auf die Gesamterneuerung des Grossen Rates folgt, gewählt.[^14]
+<sup>1</sup> Die Richter und die Ersatzrichter des Kantonsgerichts werden vom Grossen Rat gestützt auf die Stellungnahme des Justizrats und einer Wahlvorbereitungskommission gewählt.[^23]
 
-<sup>2</sup> Die Kommission wird vom Grossen Rat ernannt. Sie setzt sich aus Abgeordneten und aus unabhängigen Experten zusammen.
+<sup>2</sup> Die Kommission wird vom Grossen Rat ernannt. Sie setzt sich aus Abgeordneten zusammen.[^24]
 
 <sup>3</sup> Die Auswahl der Kandidaten für das Kantonsgericht richtet sich im Wesentlichen nach ihrer juristischen Ausbildung und ihrer Erfahrung. Der Grosse Rat achtet ausserdem auf eine ausgewogene Vertretung der unterschiedlichen politischen Meinungsrichtungen.
 
-<sup>4</sup> Das Gesetz regelt die Wahl der beisitzenden Richter der verwaltungsrechtlichen und öffentlich-rechtlichen Abteilung sowie der sozialversicherungsrechtlichen Abteilung des Kantonsgerichts.[^15]
+<sup>4</sup> Das Gesetz regelt die Wahl der beisitzenden Richter der verwaltungsrechtlichen und öffentlich-rechtlichen Abteilung sowie der sozialversicherungsrechtlichen Abteilung des Kantonsgerichts.[^25]
+
+<sup>5</sup> Die Richter und die Ersatzrichter des Kantonsgerichts werden für die Dauer von fünf Jahren ab 1. Januar des dritten Jahrs, das auf die Gesamterneuerung des Grossen Rates folgt, gewählt.[^26]
 
 #### Organisation und Autonomie
 
@@ -1336,7 +1337,7 @@ Das Kantonsgericht ist die oberste Gerichtsbehörde des Kantons.
 
 <sup>1</sup> Das Kantonsgericht ist organisatorisch, administrativ und finanziell im Rahmen des vom Grossen Rat verabschiedeten Voranschlags selbstständig.
 
-<sup>2</sup> Es unterbreitet dem Grossen Rat, durch Vermittlung des Staatsrates, jedes Jahr den Voranschlag, den Geschäftsbericht und die Rechnung.
+<sup>2</sup> Es unterbreitet dem Grossen Rat, durch Vermittlung des Staatsrates, jedes Jahr den Voranschlag und die Rechnung.[^27]
 
 #### Befugnisse
 
@@ -1362,11 +1363,7 @@ Als Verwaltungsbehörde hat das Kantonsgericht:
 
 Die Richter des Kantonsgerichts können in den Urteilen und Entscheiden Minderheitsmeinungen äussern.
 
-#### Oberaufsicht
-
-###### Art. 135
-
-Abgesehen von der Unabhängigkeit der Rechtsprechung untersteht das Kantonsgericht der Oberaufsicht des Grossen Rates.
+###### Art. 135[^28]
 
 ### III. Abschnitt: Verfassungsgericht
 
@@ -1383,6 +1380,44 @@ Es:
 - c. entscheidet über Zuständigkeitskonflikte unter Behörden.
 
 <sup>3</sup> Seine Entscheide werden veröffentlicht.
+
+### IV. Abschnitt:[^29] Staatsanwaltschaft
+
+#### Befugnisse
+
+###### Art. 136a
+
+<sup>1</sup> Die Staatsanwaltschaft führt die Strafuntersuchung und erhebt Anklage.
+
+<sup>2</sup> In der Ausübung ihrer gesetzlichen Pflichten ist sie unabhängig.
+
+#### Organisation und Autonomie
+
+###### Art. 136b
+
+<sup>1</sup> Die Staatsanwaltschaft ist organisatorisch, administrativ und finanziell im Rahmen des vom Grossen Rat verabschiedeten Voranschlags selbstständig.
+
+<sup>2</sup> Sie unterbreitet dem Grossen Rat, durch Vermittlung des Staatsrates, jedes Jahr den Voranschlag und die Rechnung.
+
+#### Wahl des Generalstaatsanwalts und der Generalstaatsanwaltstellvertreter
+
+###### Art. 136c
+
+Auf die Wahl des Generalstaatsanwalts und der Generalstaatsanwaltstellvertreter ist Artikel 131 sinngemäss anwendbar
+
+### V. Abschnitt:[^30] Justizrat
+
+#### Justizrat
+
+###### Art. 136d
+
+<sup>1</sup> Der Justizrat nimmt die Aufsicht über das Kantonsgericht und die Staatsanwaltschaft sowie über ihre Amtsträger wahr, unter Beachtung ihrer justiziellen Unabhängigkeit und ihrer Selbstständigkeit.
+
+<sup>2</sup> Er erstattet dem Grossen Rat Bericht über seine Tätigkeit.
+
+<sup>3</sup> Im Übrigen legt das Gesetz dessen Zusammensetzung, Organisation und Befugnisse fest.
+
+<sup>4</sup> Das Gesetz kann Funktionen des Justizrats auf eine interkantonale Instanz übertragen.
 
 # VI. Titel: Gemeinden und Bezirke
 
@@ -1443,7 +1478,7 @@ Die Gemeinden unterstehen der Aufsicht des Staates; dieser achtet darauf, dass i
 
 <sup>1</sup>
 
-Stimmberechtigt in Gemeindeangelegenheiten sind, sofern sie das 18. Altersjahr zurückgelegt haben und nicht durch eine umfassende Beistandschaft oder durch einen Vorsorgeauftrag wegen dauernder Urteilsunfähigkeit geschützt sind:[^16]
+Stimmberechtigt in Gemeindeangelegenheiten sind, sofern sie das 18. Altersjahr zurückgelegt haben und nicht durch eine umfassende Beistandschaft oder durch einen Vorsorgeauftrag wegen dauernder Urteilsunfähigkeit geschützt sind:[^31]
 
 - a. die in der Gemeinde wohnhaften Schweizerinnen und Schweizer;
 - b. die in der Gemeinde wohnhaften Ausländerinnen und Ausländer, die seit mindestens zehn Jahren mit Bewilligung in der Schweiz leben und seit mindestens drei Jahren im Kanton wohnhaft sind.
@@ -1472,7 +1507,7 @@ Stimmberechtigt in Gemeindeangelegenheiten sind, sofern sie das 18. Altersjahr z
 
 <sup>2</sup> Sie werden grundsätzlich nach dem Verhältniswahlverfahren gewählt; das in Artikel 93 Absatz 4 vorgesehene Quorum ist anwendbar.
 
-<sup>3</sup> In Gemeinden von weniger als 3000 Einwohnerinnen und Einwohnern kann das Gemeindereglement die Mehrheitswahl vorsehen.[^17]
+<sup>3</sup> In Gemeinden von weniger als 3000 Einwohnerinnen und Einwohnern kann das Gemeindereglement die Mehrheitswahl vorsehen.[^32]
 
 ##### Zusammensetzung des <br>Generalrates
 
@@ -1549,7 +1584,7 @@ Die Gemeindeexekutive setzt sich aus mindestens drei Mitgliedern zusammen, darun
 
 <sup>4</sup> Ohne die Zustimmung der Stimmberechtigten der einzelnen betroffenen Gemeinden darf kein Zusammenschluss erfolgen. Die Abstimmungen finden gleichzeitig statt.
 
-<sup>5</sup> In Abweichung von den Artikeln 144 und 148 kann die Dauer der Mandate der Mitglieder des Gemeinderates und der Exekutiven der betroffenen Gemeinden ohne Wahlgang bis zum Inkrafttreten einer Gemeindefusion verlängert werden, wenn diese innerhalb von sechs Monaten nach Beendigung dieser Gemeindemandate stattfindet.[^18]
+<sup>5</sup> In Abweichung von den Artikeln 144 und 148 kann die Dauer der Mandate der Mitglieder des Gemeinderates und der Exekutiven der betroffenen Gemeinden ohne Wahlgang bis zum Inkrafttreten einer Gemeindefusion verlängert werden, wenn diese innerhalb von sechs Monaten nach Beendigung dieser Gemeindemandate stattfindet.[^33]
 
 #### Initiativrecht und Verfahren
 
@@ -1591,7 +1626,7 @@ Bei Bedarf und unter den vom Gesetz vorgesehenen Voraussetzungen kann der Staat 
 
 <sup>2</sup> Der Gemeindeverband verfügt über eine beratende und eine vollziehende Behörde. Die beratende Behörde wird von den gesetzgebenden Behörden der Mitgliedsgemeinden und die vollziehende Behörde von der beratenden Behörde gewählt.
 
-<sup>3</sup> <sup></sup>Der Gemeindeverband nimmt die ihm von den Mitgliedsgemeinden übertragenen Aufgaben wahr. Diese Aufgaben werden aus Gemeindebeiträgen finanziert.
+<sup>3<sup></sup></sup> Der Gemeindeverband nimmt die ihm von den Mitgliedsgemeinden übertragenen Aufgaben wahr. Diese Aufgaben werden aus Gemeindebeiträgen finanziert.
 
 <sup>4</sup> Eine Gemeinde kann nur einem Gemeindeverband angehören; die Beteiligung an anderen Formen der Zusammenarbeit bleibt möglich.
 
@@ -1675,7 +1710,7 @@ Jede Ausgabe muss auf einer gesetzlichen Grundlage beruhen.
 
 <sup>2</sup> Massnahmen, die Änderungen auf Gesetzesstufe erfordern, werden den Stimmberechtigten zur Abstimmung unterbreitet. In der Abstimmung wird jeder beantragten Gesetzesänderung gegenübergestellt, um wie viel die direkte Kantonssteuer erhöht werden müsste, um die gleiche Wirkung zu erzielen.
 
-## II. Kapitel:[^19] Aufsicht und Kontrolle der Finanzen
+## II. Kapitel:[^34] Aufsicht und Kontrolle der Finanzen
 
 ###### Art. 166
 
@@ -1819,7 +1854,7 @@ Die für die Erneuerung der Behörden erforderliche Vollzugsgesetzgebung muss in
 
 <sup>3</sup> Bis zum Inkrafttreten der neuen Gebietsaufteilung des Kantons (Artikel 179 Ziffer 5) entsprechen die Wahlkreise denjenigen, die in den Artikeln 45 und 45*a* des Gesetzes vom 16. Mai 1989 über die Ausübung der politischen Rechte in der Fassung vom 8. Juni 1997 bezeichnet worden sind. Jeder Bezirk verfügt über mindestens zwei Sitze.
 
-<sup>4</sup> Die Amtsdauer der Richter und der Ersatzrichter des Kantonsgerichts und des Verwaltungsgerichts wird bis zum 31. Dezember 2007 verlängert.[^20]
+<sup>4</sup> Die Amtsdauer der Richter und der Ersatzrichter des Kantonsgerichts und des Verwaltungsgerichts wird bis zum 31. Dezember 2007 verlängert.[^35]
 
 ## Einzelne <br>Übergangsbestimmungen
 
@@ -1837,7 +1872,7 @@ Die kantonale Mutterschaftsversicherung tritt spätestens drei Jahre nach Inkraf
 
 Die Vollzugsgesetzgebung zum VI. Titel *Gemeinden und Bezirke* muss innerhalb von zwei Jahren ab Inkrafttreten dieser Verfassung verabschiedet werden.
 
-#### 3<sup>bis</sup>.[^21] Zu Art. 129
+#### 3<sup>bis</sup>.[^36] Zu Art. 129
 
 Die nach Artikel 129 der Verfassung des Kantons Waadt erforderliche Ausführungsgesetzgebung muss spätestens bei Ablauf der in Artikel 130 des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht vorgesehenen Frist zur Anpassung der kantonalen Bestimmungen in Zivil- und Strafsachen erlassen sein.
 
@@ -1853,7 +1888,7 @@ Innerhalb von zehn Jahren ab Inkrafttreten dieser Verfassung beantragt der Staat
 
 Bis zum Inkrafttreten des neuen Finanzgesetzes bleibt Artikel 48 Absätze 2–4 der Verfassung vom 1. März 1885 in Kraft.
 
-#### 7.[^22] ...
+#### 7.[^37]…
 
 #### Zu Art. 13 und 14 der Verfassung vom 1. März 1885
 
@@ -1862,6 +1897,12 @@ Stellung und Rechte der öffentlichen Kassen mit Kultusverpflichtungen der evang
 #### Zu Art. 81 der Verfassung vom 1. März 1885
 
 Die auf Artikel 81 der Verfassung vom 1. März 1885 beruhenden Gewohnheitsrechte der Bürgergemeinden bleiben, der Schiedsgerichtsbarkeit des Staatsrates unterstellt, vorbehalten. Die von der Aufhebung dieses Artikels betroffenen Personen werden durch amtliche Mitteilung benachrichtigt.
+
+## Übergangsbestimmung zur Teilrevision vom 25. September 2022
+
+###### Art. 179a[^38]
+
+Die Amtszeit der Kantonsrichter sowie diejenige des Generalstaatsanwalts wird bis zum 31. Dezember 2024 verlängert.
 
 ## Initiativen und Referenden
 
@@ -1891,7 +1932,7 @@ Amt, öffentliches
   - – Gemeindeexekutive, Gemeindepräsident / -präsidentin 148, 151<sup>5</sup>
   - – Generalrat, Gemeinderat 144, 151<sup>5</sup>
   - – Grosser Rat 92
-  - – Kantons-, Sozialversicherungs- und Verwaltungsgericht 131
+  - – Kantons-, Sozialversicherungs- und Verwaltungsgericht 131, 179*a*
   - – Staatsrat 113
 - – Unvereinbarkeiten 90
 - – Wählbarkeit 75
@@ -1927,7 +1968,8 @@ Behörden
   - – Gerichtsbehörden 126–136
   - – Grosser Rat 91–111
   - – Grundsätze 89, 90
-  - – Staatsanwaltschaft 125a
+  - – Justizrat 106<sup>1f</sup>, 107<sup>1</sup>, 129*a*<sup>2</sup>, 131, 136*d*–136*c*
+  - – Staatsanwaltschaft 106<sup>1e</sup>, 107<sup>1</sup>, 126–130, 136*a*–136*c*, 179*a*
   - – Staatsrat 112–125
 - – Gemeindebehörden 137–150
 - – Gewaltenteilung s. Gewaltenteilung
@@ -2082,6 +2124,7 @@ Grosser Rat
 - – Unvereinbarkeiten 90
 - – Wählbarkeit 75
 - – Wahl des Rechnungshofs 166<sup>3</sup>
+- – Wahlen 106
 
 Handelsbetriebe und Gewerbe
 
@@ -2112,6 +2155,10 @@ Initiative
     - – Totalrevision 173
   - – Gesetzgebung 78
   - – Gültigkeit 80
+
+Justizrat 106<sup>1f</sup>, 107<sup>1</sup>, 129*a*<sup>2</sup>, 131, 136*d*–136*c*
+
+- – Unvereinbarkeiten 90
 
 Kanton
 
@@ -2162,10 +2209,12 @@ Oberaufsicht
 - – durch den Gemeinde- oder Generalrat
   - – Gemeindeexekutive 146
 - – durch den Grossen Rat
-  - – Kantonsverwaltung 105<sup>3</sup>, 107
-  - – Gerichtskörper 107
+  - – Gerichtskörper und Staatsanwaltschaft 107, 129*a*
   - – Gewaltenteilung 89
-- – durch den Staats
+  - – Justizrat 107
+  - – Kantonsverwaltung 105<sup>3</sup>, 107
+- – durch den Justizrat 136*d*
+- – durch den Staat
   - – Gemeinden 140
 - – durch den Staatsrat
   - – Leitung der Kantonsverwaltung 123
@@ -2173,6 +2222,10 @@ Oberaufsicht
 Öffentlichkeit
 
 - – der Sitzungen des Grossen Rats 96
+
+Ombudsperson 43, 106<sup>1d</sup>
+
+- – Unvereinbarkeiten 90
 
 Passivrauchen, Schutz vor 65*a*
 
@@ -2193,6 +2246,7 @@ Rechnungshof
 
 - – Funktion und Aufgaben 166<sup>2</sup>
 - – Wahl der Mitglieder 106<sup>1c</sup>, 166<sup>3</sup>
+- – Unvereinbarkeiten 90
 
 Rechte
 
@@ -2313,7 +2367,9 @@ Staat
   - – Grundsatz 167
   - – Mittel zur Zielerreichung 119
 
-Staatsanwaltschaft 125*a,*106<sup>1e</sup>
+Staatsanwaltschaft 106<sup>1e</sup>, 107<sup>1</sup>, 126–130, 136*a*–136*c*, 179*a*
+
+- – Unvereinbarkeiten 90
 
 Staatsrat
 
@@ -2449,7 +2505,7 @@ Wohnung
 Zukunftsforschung 72
 
 [^1]: Der Text ind der französischen Originalsprache findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleis-tungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleis-tungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
 [^3]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
 [^4]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
 [^5]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 3 147).
@@ -2457,16 +2513,32 @@ Zukunftsforschung 72
 [^7]: Angenommen in der Volksabstimmung vom 25. Nov. 2012, in Kraft seit 25. Nov. 2012. Gewährleistungsbeschluss der BVers vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 7 3723).
 [^8]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
 [^9]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
-[^10]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
-[^11]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
-[^12]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
-[^13]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+[^10]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^11]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^12]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^13]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
 [^14]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
-[^15]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
-[^16]: Angenommen in der Volksabstimmung vom 25. Nov. 2012, in Kraft seit 25. Nov. 2012. Gewährleistungsbeschluss der BVers vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 7 3723).
-[^17]: Angenommen in der Volksabstimmung vom 4. Sept. 2011, in Kraft seit 4. Sept. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 5, 2012 8513).
-[^18]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 26. Sept. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 6, 2011 8041).
-[^19]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
-[^20]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
-[^21]: Angenommen in der Volksabstimmung vom 21. Okt. 2007, in Kraft seit 21. Okt. 2007. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
-[^22]: Aufgehoben in der Volksabstimmung vom 9. Juni 2013, mit Wirkung seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
+[^15]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
+[^16]: Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901). Aufgehoben in der Volksabstimmung vom 25. Sept. 2022, mit Wirkung seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^17]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^18]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^19]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^20]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^21]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^22]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^23]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^24]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^25]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
+[^26]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^27]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^28]: Aufgehoben in der Volksabstimmung vom 25. Sept. 2022, mit Wirkung seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^29]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^30]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
+[^31]: Angenommen in der Volksabstimmung vom 25. Nov. 2012, in Kraft seit 25. Nov. 2012. Gewährleistungsbeschluss der BVers vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 7 3723).
+[^32]: Angenommen in der Volksabstimmung vom 4. Sept. 2011, in Kraft seit 4. Sept. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 5, 2012 8513).
+[^33]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 26. Sept. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 6, 2011 8041).
+[^34]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
+[^35]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
+[^36]: Angenommen in der Volksabstimmung vom 21. Okt. 2007, in Kraft seit 21. Okt. 2007. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
+[^37]: Aufgehoben in der Volksabstimmung vom 9. Juni 2013, mit Wirkung seit 10. Juni 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 9, 2014 9091).
+[^38]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 25. Sept. 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 7, 1495).
