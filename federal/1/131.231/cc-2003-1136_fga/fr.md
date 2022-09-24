@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Constitution du Canton de Vaud, du 14 avril 2003"
 lang: "fr"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20200311-fr-xml-10.xml"
+version: "2022-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20220925/fr/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20220925-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Constitution<br>du Canton de Vaud
 
-du 14 avril 2003 (Etat le 11 mars 2020)[^1]
+du 14 avril 2003 (État le 25 septembre 2022)[^1]
 
 Pour favoriser l’épanouissement de chacun dans une société harmonieuse <br>qui respecte la Création comme berceau des générations à venir, <br>soit ouverte au monde et s’y sente unie, <br>mesure sa force au soin qu’elle prend du plus faible de ses membres, <br>et conçoive l’État comme l’expression de sa volonté,
 
@@ -925,7 +925,7 @@ Elles comprennent:
 
 ###### Art. 90
 
-<sup>1</sup> Les fonctions de membres du Grand Conseil, du Conseil d’État, d’une autorité judiciaire et de la Cour des comptes ainsi que celle de médiatrice ou médiateur sont incompatibles. La loi peut prévoir des exceptions pour les membres non permanents d’une autorité judiciaire.
+<sup>1</sup> Les fonctions de membres du Grand Conseil, du Conseil d’État, d’une autorité judiciaire, du Ministère public et de la Cour des comptes ainsi que celle de médiatrice ou médiateur sont incompatibles. La loi peut prévoir des exceptions pour les membres non permanents d’une autorité judiciaire.[^9]
 
 <sup>2</sup> Les membres du Conseil d’État ne peuvent exercer aucune autre fonction officielle ou privée lucrative, ni siéger aux Chambres fédérales. Les fonctions exercées au titre d’une délégation sont réservées.
 
@@ -1081,7 +1081,8 @@ Le Grand Conseil élit:
 - b. les juges du Tribunal cantonal;
 - c. les membres de la Cour des comptes;
 - d. la médiatrice ou le médiateur administratif;
-- e.[^9] le procureur général.
+- e.[^10] le procureur général et les procureurs généraux adjoints;
+- f.[^11] les membres du Conseil de la magistrature.
 
 <sup>2</sup> Il désigne les membres de la commission de présentation judiciaire prévue aux art. 131 et 166.
 
@@ -1089,7 +1090,7 @@ Le Grand Conseil élit:
 
 ###### Art. 107
 
-<sup>1</sup> Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil d’État, ainsi que sur la gestion du Tribunal cantonal. L’indépendance des jugements est réservée.
+<sup>1</sup> Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil d’État, sur celle du Conseil de la magistrature, ainsi qu’au travers de ce dernier, sur la gestion du Tribunal cantonal et du Ministère public. L’indépendance des jugements est réservée.[^12]
 
 <sup>2</sup> Il se prononce annuellement sur la gestion de l’État.
 
@@ -1101,7 +1102,7 @@ Le Grand Conseil élit:
 
 <sup>1</sup> Le Grand Conseil décide de la participation de l’État aux personnes morales.
 
-<sup>2</sup> La loi prévoit des exceptions.[^10]
+<sup>2</sup> La loi prévoit des exceptions.[^13]
 
 #### Autres <br>compétences
 
@@ -1152,7 +1153,7 @@ Le Conseil d’État est l’autorité exécutive supérieure du Canton.
 
 <sup>1</sup> Le Conseil d’État se compose de sept membres élus pour une durée de cinq ans.
 
-<sup>2</sup> Tout siège vacant est repourvu dans les nonante jours, à moins que l’élection générale n’intervienne dans les six mois.[^11]
+<sup>2</sup> Tout siège vacant est repourvu dans les nonante jours, à moins que l’élection générale n’intervienne dans les six mois.[^14]
 
 #### Mode d’élection
 
@@ -1252,21 +1253,11 @@ Le Conseil d’État répond de la sécurité et de l’ordre publics.
 
 <sup>2</sup> La loi fixe la procédure de ratification par le Grand Conseil.
 
-### Section V Ministère public
+### Section V …
 
-#### Ministère<br>public
+###### Art. 125a[^15]
 
-###### Art. 125a[^12]
-
-<sup>1</sup> Le Ministère public est l’autorité chargée de mener l’instruction pénale et de soutenir l’accusation.
-
-<sup>2</sup> Il jouit d’une totale indépendance dans l’exercice de ses tâches légales.
-
-<sup>3</sup> Il est rattaché administrativement au Conseil d’État.
-
-<sup>4</sup> La loi régit son organisation, son fonctionnement et ses compétences.
-
-## Chapitre IV Tribunaux
+## Chapitre IV Tribunaux et Ministère public[^16]
 
 ### Section I Principes généraux
 
@@ -1274,25 +1265,25 @@ Le Conseil d’État répond de la sécurité et de l’ordre publics.
 
 ###### Art. 126
 
-<sup>1</sup> L’indépendance des tribunaux est garantie.
+<sup>1</sup> L’indépendance des tribunaux et du Ministère public est garantie.[^17]
 
-<sup>2</sup> Les juges exercent les fonctions judiciaires d’une manière indépendante et impartiale.
+<sup>2</sup> Les juges et les magistrats du Ministère public exercent les fonctions judiciaires d’une manière indépendante et impartiale.[^18]
 
 <sup>3</sup> Ils ne peuvent pas exercer, en sus de leur fonction judiciaire, une activité de nature à gêner leur indépendance ou à créer une apparence de partialité. Les règles relatives à la composition des tribunaux paritaires sont réservées.
 
-#### Organisation <br>judiciaire, <br>interdiction <br>des tribunaux d’exception
+#### Organisation judiciaire, interdiction des juridictions d’exception
 
-###### Art. 127
+###### Art. 127[^19]
 
-<sup>1</sup> La loi détermine le nombre, l’organisation et les compétences des tribunaux.
+<sup>1</sup> La loi détermine le nombre, l’organisation et les compétences des tribunaux et du Ministère public.
 
-<sup>2</sup> Il ne peut être instauré de tribunaux d’exception, sous quelque dénomination que ce soit.
+<sup>2</sup> Il ne peut être instauré de juridictions d’exception, sous quelque dénomination que ce soit.
 
 #### Célérité et qualité de la justice
 
 ###### Art. 128
 
-Le Grand Conseil accorde aux autorités judiciaires des moyens suffisants pour garantir la célérité et la qualité de la justice.
+Le Grand Conseil accorde aux autorités judiciaires et au Ministère public des moyens suffisants pour garantir la célérité et la qualité de la justice.[^20]
 
 #### Double instance
 
@@ -1301,6 +1292,14 @@ Le Grand Conseil accorde aux autorités judiciaires des moyens suffisants pour g
 <sup>1</sup> Toute décision judiciaire en matière civile ou pénale peut être portée devant une seconde instance au niveau cantonal.
 
 <sup>2</sup> La loi veille à ce qu’il n’y ait pas plus de deux instances judiciaires cantonales à trancher le fond des litiges.
+
+#### Haute surveillance
+
+###### Art. 129a[^21]
+
+<sup>1</sup> Sauf l’indépendance juridictionnelle, le Tribunal cantonal et le Ministère Public sont placés sous la haute surveillance du Grand Conseil.
+
+<sup>2</sup> La Haute surveillance s’exerce au travers du Conseil de la magistrature.
 
 ### Section II Tribunal Cantonal
 
@@ -1314,13 +1313,15 @@ Le Tribunal cantonal est l’autorité judiciaire supérieure du Canton.
 
 ###### Art. 131
 
-<sup>1</sup> Les juges et les juges suppléants du Tribunal cantonal sont élus par le Grand Conseil pour une durée de cinq ans à compter du 1<sup>er</sup> janvier de l’année qui suit le renouvellement du Grand Conseil, sur préavis d’une commission de présentation.[^13]
+<sup>1</sup> Les juges et les juges suppléants du Tribunal cantonal sont élus par le Grand Conseil, sur préavis du Conseil de la magistrature et d’une commission de présentation.[^22]
 
-<sup>2</sup> Cette commission est désignée par le Grand Conseil. Elle est composée de députés et d’experts indépendants.
+<sup>2</sup> Cette commission est désignée par le Grand Conseil. Elle est composée de députés.[^23]
 
 <sup>3</sup> Le choix des candidats au Tribunal cantonal se fonde essentiellement sur leur formation juridique et leur expérience. Le Grand Conseil veille en outre à une représentation équitable des différentes sensibilités politiques.
 
-<sup>4</sup> La loi régit la désignation des juges assesseurs de la Cour de droit administratif et public et de la Cour des assurances sociales du Tribunal cantonal.[^14]
+<sup>4</sup> La loi régit la désignation des juges assesseurs de la Cour de droit administratif et public et de la Cour des assurances sociales du Tribunal cantonal.[^24]
+
+<sup>5</sup> Les juges et juges suppléants du Tribunal cantonal sont élus pour une durée de cinq ans qui débute le 1<sup>er</sup> janvier de la troisième année suivant celle du renouvellement du Grand Conseil.[^25]
 
 #### Organisation <br>et autonomie
 
@@ -1328,7 +1329,7 @@ Le Tribunal cantonal est l’autorité judiciaire supérieure du Canton.
 
 <sup>1</sup> Le Tribunal cantonal est autonome en matière d’organisation, d’administration et de finances dans le cadre du budget adopté par le Grand Conseil.
 
-<sup>2</sup> Chaque année, il soumet son budget, sa gestion et ses comptes au Grand Conseil, par l’intermédiaire du Conseil d’État.
+<sup>2</sup> Chaque année, il soumet son budget et ses comptes au Grand Conseil, par l’intermédiaire du Conseil d’État.[^26]
 
 #### Compétences
 
@@ -1354,11 +1355,7 @@ En qualité d’autorité administrative, le Tribunal cantonal:
 
 Les juges du Tribunal cantonal peuvent exprimer des avis minoritaires dans les jugements et arrêts.
 
-#### Haute <br>surveillance
-
-###### Art. 135
-
-Sauf l’indépendance des jugements, le Tribunal cantonal est placé sous la haute surveillance du Grand Conseil.
+###### Art. 135[^27]
 
 ### Section III Cour constitutionnelle
 
@@ -1375,6 +1372,44 @@ Elle:
 - c. tranche les conflits de compétence entre autorités.
 
 <sup>3</sup> Ses décisions sont publiées.
+
+### Section IV[^28] Ministère public
+
+#### Compétences
+
+###### Art. 136a
+
+<sup>1</sup> Le Ministère public est l’autorité chargée de mener l’instruction pénale et de soutenir l’accusation.
+
+<sup>2</sup> Il jouit d’une totale indépendance dans l’exercice de ses tâches légales.
+
+#### Organisation <br>et autonomie
+
+###### Art. 136b
+
+<sup>1</sup> Le Ministère public est autonome en matière d’organisation, d’administration et de finances dans le cadre du budget adopté par le Grand Conseil.
+
+<sup>2</sup> Chaque année, il soumet son budget et ses comptes au Grand Conseil, par l’intermédiaire du Conseil d’État.
+
+#### Élection du Procureur général et des procureurs généraux adjoints
+
+###### Art. 136c
+
+L’art. 131 s’applique par analogie à l’élection du Procureur général et des procureurs généraux adjoints.
+
+### Section V[^29] Conseil de la magistrature
+
+#### Conseil de la magistrature
+
+###### Art. 136d
+
+<sup>1</sup> Le Conseil de la magistrature assure la surveillance du Tribunal cantonal et du Ministère public ainsi que de leurs magistrats, dans le respect de leur indépendance juridictionnelle et de leur autonomie.
+
+<sup>2</sup> Il rapporte au Grand Conseil sur son activité.
+
+<sup>3</sup> Pour le surplus, la loi fixe sa composition, son organisation et ses compétences.
+
+<sup>4</sup> La loi peut confier des fonctions du Conseil de la magistrature à une instance intercantonale.
 
 # Titre VI Communes et districts
 
@@ -1435,7 +1470,7 @@ Les communes sont soumises à la surveillance de l’État, qui veille à ce que
 
 <sup>1</sup>
 
-Font partie du corps électoral communal, s’ils sont âgés de dix-huit ans révolus et ne sont pas protégés par une curatelle de portée générale ou un mandat pour cause d’inaptitude, en raison d’une incapacité durable de discernement:[^15]
+Font partie du corps électoral communal, s’ils sont âgés de dix-huit ans révolus et ne sont pas protégés par une curatelle de portée générale ou un mandat pour cause d’inaptitude, en raison d’une incapacité durable de discernement:[^30]
 
 - a. les Suissesses et les Suisses qui sont domiciliés dans la commune;
 - b. les étrangères et les étrangers domiciliés dans la commune qui résident en Suisse au bénéfice d’une autorisation depuis dix ans au moins et sont domiciliés dans le Canton depuis trois ans au moins.
@@ -1464,7 +1499,7 @@ Font partie du corps électoral communal, s’ils sont âgés de dix-huit ans r�
 
 <sup>2</sup> Ils sont élus en principe selon le système proportionnel; le quorum prévu à l’art. 93 al. 4 s’applique.
 
-<sup>3</sup> Dans les communes de moins de 3000 habitants, le règlement communal peut prévoir le scrutin majoritaire.[^16]
+<sup>3</sup> Dans les communes de moins de 3000 habitants, le règlement communal peut prévoir le scrutin majoritaire.[^31]
 
 ##### Composition du conseil général
 
@@ -1541,7 +1576,7 @@ La municipalité est composée de trois membres au moins, dont la syndique ou le
 
 <sup>4</sup> Aucune fusion ne peut intervenir sans le consentement du corps électoral de chacune des communes concernées. Les scrutins ont lieu simultanément.
 
-<sup>5</sup> En dérogation aux art. 144 et 148 de la Constitution, la durée des mandats des membres du conseil communal et des municipalités des communes concernées peut être prolongée sans élection jusqu’à l’entrée en vigueur d’une fusion de communes lorsque celle-ci intervient dans les six mois qui suivent la fin de ces mandats.[^17]
+<sup>5</sup> En dérogation aux art. 144 et 148 de la Constitution, la durée des mandats des membres du conseil communal et des municipalités des communes concernées peut être prolongée sans élection jusqu’à l’entrée en vigueur d’une fusion de communes lorsque celle-ci intervient dans les six mois qui suivent la fin de ces mandats.[^32]
 
 #### Droit d’initiative et procédure
 
@@ -1667,7 +1702,7 @@ Toute dépense doit reposer sur une base légale.
 
 <sup>2</sup> Les mesures qui nécessitent des modifications de rang législatif sont soumises au vote du corps électoral. Pour chacune de ces mesures, le vote oppose la modification législative proposée à une augmentation du coefficient de l’impôt cantonal direct d’effet équivalent.
 
-## Chapitre II[^18] Surveillance et contrôle des finances
+## Chapitre II[^33] Surveillance et contrôle des finances
 
 ###### Art. 166
 
@@ -1809,7 +1844,7 @@ La présente Constitution entre en vigueur le 14 avril 2003.
 
 <sup>3</sup> Jusqu’à l’entrée en vigueur du nouveau découpage territorial du Canton (art. 179 ch. 5), les arrondissements électoraux sont ceux désignés par les art. 45 et 45*a* de la loi du 16 mai 1989 sur l’exercice des droits politiques, dans sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
 
-<sup>4</sup> Le mandat des juges et des juges suppléants du Tribunal cantonal et du Tribunal administratif est prolongé jusqu’au 31 décembre 2007.[^19]
+<sup>4</sup> Le mandat des juges et des juges suppléants du Tribunal cantonal et du Tribunal administratif est prolongé jusqu’au 31 décembre 2007.[^34]
 
 ## Dispositions transitoires <br>particulières
 
@@ -1827,7 +1862,7 @@ L’assurance maternité cantonale doit entrer en vigueur au plus tard trois ans
 
 La législation d’application du titre VI *Communes et districts* devra être adoptée dans les deux ans dès l’entrée en vigueur de la présente Constitution.
 
-#### 3<sup>bis</sup>.[^20]
+#### 3<sup>bis</sup>.[^35]
 
 La législation d’application requise par l’art. 129 Cst-VD doit être édictée au plus tard à l’échéance du délai prévu par l’art. 130 de la loi du 17 juin 2005 sur le Tribunal fédéral pour l’adaptation des dispositions cantonales en matière civile et pénale.
 
@@ -1843,7 +1878,7 @@ Dans les dix ans dès l’entrée en vigueur de la présente Constitution, le Co
 
 Aussi longtemps que la nouvelle loi sur les finances n’est pas en vigueur les al. 2 à 4 de l’art. 48 de la Constitution du 1<sup>er</sup> mars 1885 s’appliquent.
 
-#### 7. [^21] …
+#### 7. [^36] …
 
 #### ad art. 13 et 14 Constitution du 1<sup>er</sup> mars 1885
 
@@ -1852,6 +1887,12 @@ Le statut et les droits des bourses publiques ayant des obligations en matière 
 #### ad art. 81 Constitution du 1<sup>er</sup> mars 1885
 
 Les droits coutumiers des bourgeoisies, fondées sur l’art. 81 de la Constitution du 1<sup>er</sup> mars 1885, sont réservés, sous l’arbitrage du Conseil d’État. Les personnes concernées par l’abrogation de cet article sont informées par publication officielle.
+
+## Disposition transitoire de la révision partielle du 25 septembre 2022
+
+###### Art. 179a[^37]
+
+La durée de fonction des juges cantonaux ainsi que celle du Procureur général, est prolongée jusqu’au 31 décembre 2024.
 
 ## Initiatives <br>et référendums
 
@@ -1989,6 +2030,11 @@ Conseil d’État
 - – séance extraordinaire du grand conseil 95<sup>2</sup>
 - – présentation du programme de législature 119
 - – projets de lois, décrets 111<sup>2</sup>
+
+Conseil de la magistrature
+
+- – élection 106<sup>1f</sup>
+- – surveillance 107, 129*a*
 
 Conseil des États
 
@@ -2188,7 +2234,7 @@ Grand Conseil
 - – incompatibilités 90
 - – nomination du Tribunal cantonal 131
 - – présence des membres du Conseil d’État aux séances 95
-- – surveillance du Tribunal cantonal 107
+- – surveillance 107
 
 Hébergement médico-social 65<sup>2c</sup><sup>bis</sup>
 
@@ -2258,7 +2304,11 @@ Médias
 
 Médiation 43, 106<sup>1d</sup>
 
-Ministère public 125*a*
+Ministère public 136*a* à 136*d*
+
+- – indépendance 126
+- – loi sur l’organisation judiciaire 127<sup>1</sup>
+- – surveillance 107, 129*a*
 
 Naturalisation
 
@@ -2380,9 +2430,7 @@ Surveillance
   - – organe chargé du contrôle de conformité 166<sup>2</sup>
 - – par le Conseil d’État
   - – direction de l’administration 123
-- – par le Grand Conseil
-  - – administration de l’État 105<sup>3</sup>, 107
-  - – corps de l’ordre judiciaire 107
+- – par le Grand Conseil 105<sup>3</sup>, 107
 - – par les conseils généraux et communaux
   - – municipalités 146
 
@@ -2404,6 +2452,7 @@ Tribunaux
 - – cour constitutionnelle 80<sup>2</sup>, 136
 - – généralités 126 à 129
 - – incompatibilités 90
+- – indépendance 126
 - – loi sur l’organisation judiciaire 127<sup>1</sup>
 - – séparation des pouvoirs v. Séparation
 - – Tribunal cantonal et tribunal administratif
@@ -2419,7 +2468,7 @@ Vote, droit de
 - – contenu 75, 142<sup>2</sup>
 - – principe 32
 
-[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^2]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
 [^3]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463).
 [^4]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 3 139).
@@ -2427,16 +2476,32 @@ Vote, droit de
 [^6]: Accepté en votation populaire du 25 nov. 2012, en vigueur depuis le 25 nov. 2012. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 7 3573).
 [^7]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
 [^8]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
-[^9]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463).
-[^10]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
-[^11]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
-[^12]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463).
+[^9]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^10]: Acceptée en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^11]: Acceptée en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^12]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
 [^13]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
-[^14]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 3 5361).
-[^15]: Accepté en votation populaire du 25 nov. 2012, en vigueur depuis le 25 nov. 2012. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 7 3573).
-[^16]: Accepté en votation populaire du 4 sept. 2011, en vigueur depuis le 4 sept. 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 5, 2012 7877).
-[^17]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 26 sept. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 6, 2011 7403).
-[^18]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
-[^19]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
-[^20]: Accepté en votation populaire du 21 oct. 2007, en vigueur depuis le 21 oct. 2007. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 3 5361
-[^21]: Abrogé en votation populaire du 9 juin 2013, avec effet au 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
+[^14]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
+[^15]: Accepté en votation populaire du 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463). Abrogé en votation populaire du 25 sept. 2022, avec effet au 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^16]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^17]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^18]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^19]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^20]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^21]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^22]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^23]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^24]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 3 5361).
+[^25]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^26]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^27]: Abrogé en votation populaire du 25 sept. 2022, avec effet au 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^28]: Acceptée en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^29]: Acceptée en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
+[^30]: Accepté en votation populaire du 25 nov. 2012, en vigueur depuis le 25 nov. 2012. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 7 3573).
+[^31]: Accepté en votation populaire du 4 sept. 2011, en vigueur depuis le 4 sept. 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 5, 2012 7877).
+[^32]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 26 sept. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 6, 2011 7403).
+[^33]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
+[^34]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
+[^35]: Accepté en votation populaire du 21 oct. 2007, en vigueur depuis le 21 oct. 2007. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 3 5361
+[^36]: Abrogé en votation populaire du 9 juin 2013, avec effet au 10 juin 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 9, 2014 8899).
+[^37]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 25 sept. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 7, 1495).
