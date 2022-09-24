@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2013-06-09"
-source: "https://www.lexfind.ch/tolv/210315/fr"
+version: "2022-09-25"
+source: "https://www.lexfind.ch/tolv/230334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 09.06.2013 (Actuelle)
-Document généré le : 11.11.2021
+Entrée en vigueur dès le 25.09.2022 (Actuelle)
+Document généré le : 24.05.2023
 
 CONSTITUTION
 du Canton de Vaud [A]
@@ -1011,11 +1011,11 @@ Corps électoral 10
 
 sont âgés de dix-huit ans révolus et ne sont pas protégés par une curatelle de portée générale ou un
 mandat pour cause d'inaptitude, en raison d'une incapacité durable de discernement.
-2 La loi[F] prévoit une procédure simple permettant à la personnes visée par l'alinéa 1er in fine d'obtenir,
+2 La loi[F] prévoit une procédure simple permettant à la personne visée par l'alinéa 1er in fine d'obtenir,
 
 en prouvant qu'elle est capable de discernement, son intégration ou sa réintégration dans le corps
 électoral.
-[F] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 
 Art. 75
 
@@ -1034,7 +1034,7 @@ Exercice des droits politiques
 
 votations, sont pris en compte dans le calcul de la majorité absolue pour les élections au système
 majoritaire.
-[F] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 
 Chapitre II
 
@@ -1138,7 +1138,7 @@ populaire lorsqu'un contre-projet est opposé à l'initiative.
 
 2 Les articles 173 et 174 sur la révision de la Constitution sont réservés.
 
-[F] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 
 11
 
@@ -1228,7 +1228,7 @@ les droits d'initiative et de référendum exercés par le Grand Conseil en vert
 
 la publication de l'acte. La loi[F] prolonge ce délai pour tenir compte de la difficulté de récolte de
 signatures à certaines périodes de l'année.
-[F] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 
 11
 
@@ -1301,17 +1301,16 @@ c.
 
 le pouvoir judiciaire.
 
-Art. 90
-
-Incompatibilités
-
-1 Les fonctions de membres du Grand Conseil, du Conseil d'Etat, d'une autorité judiciaire et de la Cour
-
-des comptes ainsi que celle de médiatrice ou médiateur sont incompatibles. La loi peut prévoir des
-exceptions pour les membres non permanents d'une autorité judiciaire.
-
 19
 
+Art. 90
+
+Incompatibilités 13
+
+1 Les fonctions de membres du Grand Conseil, du Conseil d'Etat, d'une autorité judiciaire, du Ministère
+
+public et de la Cour des comptes ainsi que celle de médiatrice ou médiateur sont incompatibles. La loi
+peut prévoir des exceptions pour les membres non permanents d'une autorité judiciaire.
 2 Les membres du Conseil d'Etat ne peuvent exercer aucune autre fonction officielle ou privée lucrative,
 
 ni siéger aux Chambres fédérales. Les fonctions exercées au titre d'une délégation sont réservées.
@@ -1359,6 +1358,12 @@ Chaque sous-arrondissement dispose de deux sièges au moins.
 
 arrondissement ne sont pas prises en compte pour l'attribution des sièges.
 
+13
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+20
+
 Section III
 Art. 94
 
@@ -1377,8 +1382,6 @@ Séances
 2 Il se réunit en séance extraordinaire à la demande d'un cinquième de ses membres ou du Conseil
 
 d'Etat.
-
-20
 
 3 Il ne peut délibérer que si la majorité absolue de ses membres sont présents.
 
@@ -1429,6 +1432,8 @@ Droit des députés
 
 motion, de postulat, d'interpellation, de question et de résolution.
 
+21
+
 2 L'administration fournit aux députés tous les renseignements utiles à l'exercice de leur mandat.
 
 Art. 102
@@ -1447,8 +1452,6 @@ Législation, traités internationaux et concordats
 2 Il approuve les traités internationaux et les concordats, à l'exception de ceux qui relèvent de la seule
 
 compétence du Conseil d'Etat.
-
-21
 
 Art. 104
 
@@ -1499,13 +1502,21 @@ Conseil d'Etat.
 
 Art. 106
 
-Elections 7
+Elections 7, 13
 
 1 Le Grand Conseil élit :
 
 a.
 
+7
+13
+
 ses propres organes ;
+
+Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+22
 
 b.
 
@@ -1521,25 +1532,23 @@ la médiatrice ou le médiateur administratif ;
 
 e.
 
-le procureur général.
+le procureur général et les procureurs généraux adjoints ;
+
+f.
+
+les membres du Conseil de la magistrature.
 
 2 Il désigne les membres de la commission de présentation judiciaire prévue aux articles 131 et 166.
 
 Art. 107
 
-Haute surveillance
+Haute surveillance 13
 
-1 Le Grand Conseil exerce la haute surveillance sur l'activité du Conseil d'Etat, ainsi que sur la gestion
+1 Le Grand Conseil exerce la haute surveillance sur l'activité du Conseil d'Etat, sur celle du Conseil de la
 
-du Tribunal cantonal. L'indépendance des jugements est réservée.
+magistrature, ainsi qu'au travers de ce dernier, sur la gestion du Tribunal cantonal et du Ministère
+public. L'indépendance des jugements est réservée.
 2 Il se prononce annuellement sur la gestion de l'Etat.
-
-7
-
-Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
-
-22
-
 3 Il peut décider à tout moment d'enquêter sur un point particulier de l'activité du Conseil d'Etat.
 
 Art. 108
@@ -1581,6 +1590,14 @@ Initiative, proposition et élaboration des actes
 
 Conseil d'Etat. Sont réservées les dispositions sur l'initiative populaire.
 
+13
+1
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
+
+23
+
 2 Les actes destinés à être adoptés par le Grand Conseil peuvent être élaborés soit par le Conseil d'Etat,
 
 soit par le Grand Conseil lui-même.
@@ -1599,12 +1616,6 @@ Principe
 
 Art. 112
 1 Le Conseil d'Etat est l'autorité exécutive supérieure du canton.
-
-1
-
-Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
-
-23
 
 Section II
 Art. 113
@@ -1651,6 +1662,13 @@ Art. 117
 Système départemental et direction de l'administration
 
 1 Chaque membre du Conseil d'Etat dirige un département.
+
+11
+
+Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
+
+24
+
 2 La présidente ou le président du Conseil d'Etat dispose de l'administration générale, coordonne
 
 l'activité des départements et veille à leur bon fonctionnement.
@@ -1664,12 +1682,6 @@ Conférence des affaires fédérales
 constituent, selon les modalités fixées par la loi[I], une commission permanente d'échange
 d'informations relatives aux affaires fédérales, dénommée « Conférence des affaires fédérales ».
 [I] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-
-11
-
-Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
-
-24
 
 Section IV
 Art. 119
@@ -1723,6 +1735,8 @@ Finances
 
 limites fixées par la loi.
 
+25
+
 Art. 123
 
 Compétences administratives
@@ -1743,26 +1757,22 @@ Clause générale de police et situations extraordinaires
 
 graves menaces ou à d'autres situations d'exception.
 
-25
-
 2 La loi fixe la procédure de ratification par le Grand Conseil.
 
 Section V
 Art. 125a
 
-Ministère public 7
-Ministère public 7
+... 7, 13
+... 7, 13
 
-1 Le Ministère public est l'autorité chargée de mener l'instruction pénale et de soutenir l'accusation.
-2 Il jouit d'une totale indépendance dans l'exercice de ses tâches légales.
-3 Il est rattaché administrativement au Conseil d'Etat.
-4 La loi[J] régit son organisation, son fonctionnement et ses compétences.
-
-[J] Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+1 ...
+2 ...
+3 ...
+4 ...
 
 Chapitre IV
 
-Tribunaux
+Tribunaux et Ministère public 13
 
 Section I
 
@@ -1770,10 +1780,13 @@ Principes généraux
 
 Art. 126
 
-Indépendance et impartialité
+Indépendance et impartialité 13
 
-1 L'indépendance des tribunaux est garantie.
-2 Les juges exercent les fonctions judiciaires d'une manière indépendante et impartiale.
+1 L'indépendance des tribunaux et du Ministère public est garantie.
+2 Les juges et les magistrats du Ministère public exercent les fonctions judiciaires d'une manière
+
+indépendante et impartiale.
+
 3 Ils ne peuvent pas exercer, en sus de leur fonction judiciaire, une activité de nature à gêner leur
 
 indépendance ou à créer une apparence de partialité. Les règles relatives à la composition des
@@ -1781,20 +1794,26 @@ tribunaux paritaires sont réservées.
 
 Art. 127
 
-Organisation judiciaire, interdiction des tribunaux d'exception
+Organisation judiciaire, interdiction des juridictions d'exception 13
 
-1 La loi[K] détermine le nombre, l'organisation et les compétences des tribunaux.
-2 Il ne peut être instauré de tribunaux d'exception, sous quelque dénomination que ce soit.
+1 La loi détermine le nombre, l'organisation et les compétences des tribunaux et du Ministère public.
+2 Il ne peut être instauré de juridictions d'exception, sous quelque dénomination que ce soit.
 
-[K] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+7
+13
+
+Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+26
 
 Art. 128
 
-Célérité et qualité de la justice
+Célérité et qualité de la justice 13
 
-1 Le Grand Conseil accorde aux autorités judiciaires des moyens suffisants pour garantir la célérité et
+1 Le Grand Conseil accorde aux autorités judiciaires et au Ministère public des moyens suffisants pour
 
-la qualité de la justice.
+garantir la célérité et la qualité de la justice.
 
 Art. 129
 
@@ -1804,15 +1823,19 @@ Double instance
 
 niveau cantonal.
 
-7
-
-Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
-
-26
-
 2 La loi veille à ce qu'il n'y ait pas plus de deux instances judiciaires cantonales à trancher le fond des
 
 litiges.
+
+Art. 129a
+
+Haute surveillance 13
+
+1 Sauf l'indépendance juridictionnelle, le Tribunal cantonal et le Ministère Public sont placés sous la
+
+haute surveillance du Grand Conseil.
+
+2 La Haute surveillance s'exerce au travers du Conseil de la magistrature.
 
 Section II
 Art. 130
@@ -1824,16 +1847,13 @@ Principe
 
 Art. 131
 
-Composition, élection des juges 1, 3
+Composition, élection des juges 1, 3, 13
 
-1 Les juges et les juges suppléants du Tribunal cantonal sont élus par le Grand Conseil pour une durée
+1 Les juges et les juges suppléants du Tribunal cantonal sont élus par le Grand Conseil, sur préavis du
 
-de cinq ans à compter du 1er janvier de l'année qui suit le renouvellement du Grand Conseil, sur préavis
-d'une commission de présentation.
-2 Cette commission est désignée par le Grand Conseil. Elle est composée de députés et d'experts
+Conseil de la magistrature et d'une commission de présentation.
 
-indépendants.
-
+2 Cette commission est désignée par le Grand Conseil. Elle est composée de députés.
 3 Le choix des candidats au Tribunal cantonal se fonde essentiellement sur leur formation juridique et
 
 leur expérience. Le Grand Conseil veille en outre à une représentation équitable des différentes
@@ -1843,17 +1863,31 @@ sensibilités politiques.
 
 des assurances sociales du Tribunal cantonal.
 
+5 Les juges et juges suppléants du Tribunal cantonal sont élus pour une durée de cinq ans qui débute le
+
+1er janvier de la troisième année suivant celle du renouvellement du Grand Conseil.
+
 Art. 132
 
-Organisation et autonomie
+Organisation et autonomie 13
 
 1 Le Tribunal cantonal est autonome en matière d'organisation, d'administration et de finances dans le
 
 cadre du budget adopté par le Grand Conseil.
 
-2 Chaque année, il soumet son budget, sa gestion et ses comptes au Grand Conseil, par l'intermédiaire
+13
+1
+3
 
-du Conseil d'Etat.
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
+Modifié par le décret du 06.05.2008 entré en vigueur le 20.05.2008
+
+27
+
+2 Chaque année, il soumet son budget et ses comptes au Grand Conseil, par l'intermédiaire du Conseil
+
+d'Etat.
 
 Art. 133
 
@@ -1872,9 +1906,6 @@ autre autorité.
 
 2 En qualité d'autorité administrative, le Tribunal cantonal :
 
-1
-3
-
 a.
 
 dirige et surveille l'ordre judiciaire;
@@ -1882,11 +1913,6 @@ dirige et surveille l'ordre judiciaire;
 b.
 
 désigne les autres magistrats et le personnel de l'ordre judiciaire.
-
-Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
-Modifié par le décret du 06.05.2008 entré en vigueur le 20.05.2008
-
-27
 
 Art. 134
 
@@ -1896,11 +1922,9 @@ Opinions dissidentes
 
 Art. 135
 
-Haute surveillance
+... 13
 
-1 Sauf l'indépendance des jugements, le Tribunal cantonal est placé sous la haute surveillance du
-
-Grand Conseil.
+1 ...
 
 Section III
 
@@ -1925,6 +1949,54 @@ c.
 tranche les conflits de compétence entre autorités.
 
 3 Ses décisions sont publiées.
+
+Section IV
+Art. 136a
+
+Ministère public 13
+Compétences 13
+
+1 Le Ministère public est l'autorité chargée de mener l'instruction pénale et de soutenir l'accusation.
+2 Il jouit d'une totale indépendance dans l'exercice de ses tâches légales.
+
+13
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+28
+
+Art. 136b
+
+Organisation et autonomie 13
+
+1 Le Ministère public est autonome en matière d'organisation, d'administration et de finances dans le
+
+cadre du budget adopté par le Grand Conseil.
+
+2 Chaque année, il soumet son budget et ses comptes au Grand Conseil, par l'intermédiaire du Conseil
+
+d'Etat.
+
+Art. 136c
+
+Élection du Procureur général et des procureurs généraux adjoints 13
+
+1 L'article 131 s'applique par analogie à l'élection du Procureur général et des procureurs généraux
+
+adjoints.
+
+Section V
+Art. 136d
+
+Conseil de la magistrature 13
+Conseil de la magistrature 13
+
+1 Le Conseil de la magistrature assure la surveillance du Tribunal cantonal et du Ministère public ainsi
+
+que de leurs magistrats, dans le respect de leur indépendance juridictionnelle et de leur autonomie.
+2 Il rapporte au Grand Conseil sur son activité.
+3 Pour le surplus, la loi fixe sa composition, son organisation et ses compétences.
+4 La loi peut confier des fonctions du Conseil de la magistrature à une instance intercantonale.
 
 Titre VI
 
@@ -1951,13 +2023,17 @@ Tâches
 
 1 Outre les tâches propres qu'elles accomplissent volontairement, les communes assument les tâches
 
-que la Constitution ou la loi [L] leur attribuent. Elles veillent au bien-être de leurs habitants et à la
+que la Constitution ou la loi [J] leur attribuent. Elles veillent au bien-être de leurs habitants et à la
 préservation d'un cadre de vie durable.
 2 L'Etat confie aux communes les tâches qu'elles sont mieux à même d'exécuter que lui.
 
-[L] Loi du 28.02.1956 sur les communes (BLV 175.11)
+[J] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
-28
+13
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+29
 
 Art. 139
 
@@ -2013,11 +2089,11 @@ Autorités
 
 d'une autorité exécutive, la municipalité.
 
-2 La loi [L] détermine à quelles conditions elle peut se doter d'un conseil communal ou d'un conseil
+2 La loi [J] détermine à quelles conditions elle peut se doter d'un conseil communal ou d'un conseil
 
 général.
 
-[L] Loi du 28.02.1956 sur les communes (BLV 175.11)
+[J] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
 Art. 142
 
@@ -2044,13 +2120,13 @@ signature des demandes d'initiative et, dans les communes à conseil communal, d
 
 Modifié par le décret du 29.05.2012 entré en vigueur le 26.06.2012
 
-29
+30
 
 3 La loi [F] précise les modalités de l'exercice de ces droits. Les articles 74, alinéa 2 et 76, alinéa 2
 
 s'appliquent.
 
-[F] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 
 Art. 143
 
@@ -2116,7 +2192,7 @@ f.
 
 adopte les comptes.
 
-2 La loi [L] peut lui confier d'autres compétences.
+2 La loi [J] peut lui confier d'autres compétences.
 3 Le conseil communal ou le conseil général peut, par voie de motion, obliger la municipalité à lui
 
 présenter une étude ou un projet. Il peut fixer un délai.
@@ -2124,9 +2200,9 @@ présenter une étude ou un projet. Il peut fixer un délai.
 
 Modifié par le décret du 03.05.2011 entré en vigueur le 17.05.2011
 
-30
+31
 
-[L] Loi du 28.02.1956 sur les communes (BLV 175.11)
+[J] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
 Art. 147
 
@@ -2183,7 +2259,7 @@ Fusion de communes
 Principes 8
 
 1 L'Etat encourage et favorise les fusions de communes.
-2 A cet effet, la loi [M] prévoit des mesures incitatives, notamment financières.
+2 A cet effet, la loi [K] prévoit des mesures incitatives, notamment financières.
 3 L'Etat facilite le processus de fusion; il ne perçoit aucune taxe ou émolument à ce titre.
 4 Aucune fusion ne peut intervenir sans le consentement du corps électoral de chacune des communes
 
@@ -2192,14 +2268,14 @@ concernées. Les scrutins ont lieu simultanément.
 
 Modifié par le décret du 16.03.2010 entré en vigueur le 30.03.2010
 
-31
+32
 
 5 En dérogation aux articles 144 et 148 de la Constitution, la durée des mandats des membres du
 
 conseil communal et des municipalités des communes concernées peut être prolongée sans élection
 jusqu'à l'entrée en vigueur d'une fusion de communes lorsque celle-ci intervient dans les six mois qui
 suivent la fin de ces mandats.
-[M] Loi du 07.12.2004 sur les fusions de communes (BLV 175.61) et décret du 25.01.2005 sur
+[K] Loi du 07.12.2004 sur les fusions de communes (BLV 175.61) et décret du 25.01.2005 sur
 
 l'incitation financière aux fusions de communes (BLV 175.611)
 
@@ -2224,11 +2300,11 @@ Art. 154
 
 Fusion proposée par l'Etat
 
-1 Si le besoin l'exige et aux conditions prévues par la loi [N] , l'Etat peut soumettre le principe d'une
+1 Si le besoin l'exige et aux conditions prévues par la loi [L] , l'Etat peut soumettre le principe d'une fusion
 
-fusion de deux ou plusieurs communes ou d'une modification de leur territoire au corps électoral de
-chacune des communes visées.
-[N] Loi du 07.12.2004 sur les fusions de communes (BLV 175.61)
+de deux ou plusieurs communes ou d'une modification de leur territoire au corps électoral de chacune
+des communes visées.
+[L] Loi du 07.12.2004 sur les fusions de communes (BLV 175.61)
 
 Chapitre II
 Art. 155
@@ -2243,7 +2319,7 @@ Collaborations intercommunales
 
 agglomérations ou à d'autres types d'organisations intercommunales; elles veillent à choisir la forme la
 plus appropriée.
-3 La loi [L] peut imposer une collaboration lorsqu'elle est nécessaire à l'accomplissement de certaines
+3 La loi [J] peut imposer une collaboration lorsqu'elle est nécessaire à l'accomplissement de certaines
 
 tâches ou à une répartition équitable des charges entre communes.
 
@@ -2251,7 +2327,7 @@ tâches ou à une répartition équitable des charges entre communes.
 
 collaboration intercommunale.
 
-[L] Loi du 28.02.1956 sur les communes (BLV 175.11)
+[J] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
 Art. 156
 
@@ -2261,7 +2337,7 @@ Fédérations
 
 principe contiguës. Elle a la personnalité juridique.
 
-32
+33
 
 2 La fédération est dotée d'une autorité délibérante et d'une autorité exécutive. L'autorité délibérante
 
@@ -2307,9 +2383,9 @@ Art. 159
 Préfet
 
 1 Un préfet est nommé par le Conseil d'Etat à la tête de chaque district.
-2 La loi [O] définit ses tâches.
+2 La loi [M] définit ses tâches.
 
-[O] Loi du 27.03.2007 sur les préfets et les préfectures ( BLV 172.165)
+[M] Loi du 27.03.2007 sur les préfets et les préfectures ( BLV 172.165)
 
 Art. 160
 
@@ -2321,7 +2397,7 @@ district si elle en est limitrophe.
 
 2 La loi prévoit la procédure de rattachement.
 
-33
+34
 
 Titre VII
 
@@ -2388,7 +2464,7 @@ dépassement.
 électoral. Pour chacune de ces mesures, le vote oppose la modification législative proposée à une
 augmentation du coefficient de l'impôt cantonal direct d'effet équivalent.
 
-34
+35
 
 Chapitre II
 Art. 166
@@ -2458,7 +2534,7 @@ capacité contributive entre les communes.
 
 Modifié par le décret du 12.03.2013 entré en vigueur le 26.03.2013
 
-35
+36
 
 Titre VIII
 Art. 169
@@ -2526,7 +2602,7 @@ de fonction.
 
 lorsque le choix sur toutes les variantes a été opéré par le corps électoral.
 
-36
+37
 
 5 Si le corps électoral rejette le projet de nouvelle Constitution, l'organe chargé de la révision totale en
 
@@ -2569,13 +2645,13 @@ Art. 177
 
 Adoption de la législation d'application
 
-1 La législation d'application [P] requise par la présente Constitution sera édictée sans retard mais dans
+1 La législation d'application [N] requise par la présente Constitution sera édictée sans retard mais dans
 
 un délai de cinq ans au plus dès l'entrée en vigueur de la Constitution.
 
 2 A cette fin, le Conseil d'Etat soumet au Grand Conseil un programme législatif avant le 14 avril 2003.
 
-[P] Décret du 02.07.2003 sur la mise en œuvre de la nouvelle Constitution cantonale (BLV 101.051)
+[N] Décret du 02.07.2003 sur la mise en œuvre de la nouvelle Constitution cantonale (BLV 101.051)
 
 Art. 178
 
@@ -2601,7 +2677,7 @@ en vigueur de la présente Constitution.
 
 Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
 
-37
+38
 
 3 Jusqu'à l'entrée en vigueur du nouveau découpage territorial du canton (article 179, chiffre 5), les
 
@@ -2612,7 +2688,7 @@ sièges au moins.
 
 prolongé jusqu'au 31 décembre 2007.
 
-[F] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 
 Art. 179
 
@@ -2668,7 +2744,15 @@ article sont informées par publication officielle.
 Modifié par le décret du 12.06.2007 entré en vigueur le 29.06.2007
 Modifié par le décret du 12.03.2013 entré en vigueur le 26.03.2013
 
-38
+39
+
+Art. 179a
+
+Disposition transitoire de la révision partielle du 25 septembre 2022 13
+
+1 La durée de fonction des juges cantonaux ainsi que celle du Procureur général, est prolongée jusqu'au
+
+31 décembre 2024.
 
 Art. 180
 
@@ -2683,4 +2767,8 @@ vigueur de la présente Constitution.
 annoncée avant l'entrée en vigueur de la présente Constitution sera transformée par le Grand Conseil
 en projet de révision de cette dernière.
 
-39
+13
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+40
