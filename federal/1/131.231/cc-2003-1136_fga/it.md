@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Costituzione del Cantone di Vaud, del 14 aprile 2003"
 lang: "it"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20200311/it/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20200311-it-xml-10.xml"
+version: "2022-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20220925/it/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20220925-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Vaud
 
-del 14 aprile 2003 (Stato 11 marzo 2020)[^2]
+del 14 aprile 2003 (Stato 25 settembre 2022)[^2]
 
 Per favorire il pieno sviluppo di ognuno in una società armoniosa
 
@@ -935,7 +935,7 @@ Le autorità comprendono:
 
 ###### Art. 90
 
-<sup>1</sup> Le funzioni di membro del Gran Consiglio, del Consiglio di Stato, di un’autorità giudiziaria e della Corte dei conti, nonché di mediatore sono incompatibili. La legge può prevedere eccezioni per i membri non permanenti di un’autorità giudiziaria.
+<sup>1</sup> Le funzioni di membro del Gran Consiglio, del Consiglio di Stato, di un’autorità giudiziaria, del Pubblico ministero e della Corte dei conti, nonché di mediatore sono incompatibili. La legge può prevedere eccezioni per i membri non permanenti di un’autorità giudiziaria.[^10]
 
 <sup>2</sup> I membri del Consiglio di Stato non possono esercitare alcun’altra funzione, ufficiale o lucrativa privata, né essere membri delle Camere federali. Sono eccettuate le funzioni esercitate nell’ambito di una delega.
 
@@ -1091,7 +1091,8 @@ Il Gran Consiglio elegge:
 - b. i giudici del Tribunale cantonale;
 - c. i membri della Corte dei conti;
 - d. il mediatore amministrativo;
-- e.[^10] il procuratore generale.
+- e.[^11] il procuratore generale e i vice procuratori generali;
+- f.[^12] i membri del Consiglio della magistratura.
 
 <sup>2</sup> Il Gran Consiglio designa inoltre i membri della Commissione per la nomina dei giudici prevista negli articoli 131 e 166.
 
@@ -1099,7 +1100,7 @@ Il Gran Consiglio elegge:
 
 ###### Art. 107
 
-<sup>1</sup> Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio di Stato e sulla gestione del Tribunale cantonale. È fatta salva l’autonomia della giurisprudenza.
+<sup>1</sup> Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio di Stato, su quella del Consiglio della magistratura, nonché per il tramite di quest’ultimo, sulla gestione del Tribunale cantonale e del Pubblico ministero. È fatta salva l’autonomia della giurisprudenza.[^13]
 
 <sup>2</sup> Il Gran Consiglio si pronuncia annualmente sulla gestione dello Stato.
 
@@ -1111,7 +1112,7 @@ Il Gran Consiglio elegge:
 
 <sup>1</sup> Il Gran Consiglio decide circa la partecipazione dello Stato alle persone giuridiche.
 
-<sup>2</sup> La legge prevede eccezioni.[^11]
+<sup>2</sup> La legge prevede eccezioni.[^14]
 
 #### Altre <br>competenze
 
@@ -1162,7 +1163,7 @@ Il Consiglio di Stato è l’autorità esecutiva suprema del Cantone.
 
 <sup>1</sup> Il Consiglio di Stato si compone di sette membri eletti per un quinquennio.
 
-<sup>2</sup> I seggi divenuti vacanti sono assegnati entro 90 giorni, se nei sei mesi seguenti non ha luogo il rinnovo integrale del Consiglio di Stato.[^12]
+<sup>2</sup> I seggi divenuti vacanti sono assegnati entro 90 giorni, se nei sei mesi seguenti non ha luogo il rinnovo integrale del Consiglio di Stato.[^15]
 
 #### Modo di elezione
 
@@ -1262,21 +1263,11 @@ Il Consiglio di Stato risponde della sicurezza e dell’ordine pubblici.
 
 <sup>2</sup> La legge disciplina la procedura di ratifica da parte del Gran Consiglio.
 
-### Sezione V: Pubblico ministero
+### Sezione V: ...
 
-#### Pubblico<br>ministero
+###### Art. 125a[^16]
 
-###### Art. 125a[^13]
-
-<sup>1</sup> Il Pubblico ministero è l’autorità incaricata di svolgere l’istruttoria e di sostenere l’accusa.
-
-<sup>2</sup> Esso fruisce di totale indipendenza nell’espletamento dei suoi compiti legali.
-
-<sup>3</sup> Sotto il profilo amministrativo, è aggregato al Consiglio di Stato.
-
-<sup>4</sup> La legge ne disciplina l’organizzazione, il funzionamento e le competenze.
-
-## Capitolo IV. Tribunali
+## Capitolo IV: Tribunali e Pubblico ministero[^17]
 
 ### Sezione I: Principi generali
 
@@ -1284,25 +1275,25 @@ Il Consiglio di Stato risponde della sicurezza e dell’ordine pubblici.
 
 ###### Art. 126
 
-<sup>1</sup> L’indipendenza dei tribunali è garantita.
+<sup>1</sup> L’indipendenza dei tribunali e del Pubblico ministero è garantita.[^18]
 
-<sup>2</sup> I giudici esercitano le funzioni giudiziarie in modo indipendente e imparziale.
+<sup>2</sup> I giudici e i magistrati del Pubblico ministero esercitano le funzioni giudiziarie in modo indipendente e imparziale.[^19]
 
 <sup>3</sup> Oltre alla funzione giudiziaria, essi non possono esercitare un’attività tale da turbare la loro indipendenza o da creare un’apparenza di parzialità. Sono fatte salve le norme relative alla composizione dei tribunali paritetici.
 
-#### Organizzazione <br>giudiziaria, <br>divieto dei tribunali d’eccezione
+#### Organizzazione giudiziaria, divieto delle giurisdizioni d’eccezione
 
-###### Art. 127
+###### Art. 127[^20]
 
-<sup>1</sup> La legge determina il numero, l’organizzazione e le competenze dei tribunali.
+<sup>1</sup> La legge determina il numero, l’organizzazione e le competenze dei tribunali e del Pubblico ministero.
 
-<sup>2</sup> Non possono essere istituiti tribunali d’eccezione, indipendentemente dalla loro denominazione.
+<sup>2</sup> Non possono essere istituite giurisdizioni d’eccezione, indipendentemente dalla loro denominazione.
 
 #### Celerità e qualità della giustizia
 
 ###### Art. 128
 
-Il Gran Consiglio accorda alle autorità giudiziarie mezzi sufficienti per garantire la celerità e la qualità della giustizia.
+Il Gran Consiglio accorda alle autorità giudiziarie e al Pubblico ministero mezzi sufficienti per garantire la celerità e la qualità della giustizia.[^21]
 
 #### Doppio grado di giurisdizione
 
@@ -1311,6 +1302,14 @@ Il Gran Consiglio accorda alle autorità giudiziarie mezzi sufficienti per garan
 <sup>1</sup> Qualsiasi decisione giudiziaria in materia civile o penale può essere impugnata in secondo grado a livello cantonale.
 
 <sup>2</sup> La legge provvede affinché a livello cantonale non vi siano più di due gradi giurisdizionali competenti a decidere nel merito delle controversie.
+
+#### Alta vigilanza
+
+###### Art. 129a[^22]
+
+<sup>1</sup> Fatta salva l’autonomia giudiziaria, il Tribunale cantonale e il Pubblico ministero sono sottoposti all’alta vigilanza del Gran Consiglio.
+
+<sup>2</sup> L’alta vigilanza è esercitata per il tramite del Consiglio della magistratura.
 
 ### Sezione II: Tribunale cantonale
 
@@ -1324,13 +1323,15 @@ Il Tribunale cantonale è l’autorità giudiziaria suprema del Cantone.
 
 ###### Art. 131
 
-<sup>1</sup> I giudici e i giudici supplenti del Tribunale cantonale sono eletti dal Gran Consiglio per un quinquennio a contare dal 1° gennaio dell’anno che segue il rinnovo del Gran Consiglio, su preavviso di una commissione di nomina.[^14]
+<sup>1</sup> I giudici e i giudici supplenti del Tribunale cantonale sono eletti dal Gran Consiglio, su preavviso del Consiglio della magistratura e di una commissione di nomina.[^23]
 
-<sup>2</sup> La commissione di nomina è designata dal Gran Consiglio. È composta di deputati e di esperti indipendenti.
+<sup>2</sup> La commissione di nomina è designata dal Gran Consiglio. È composta di deputati.[^24]
 
 <sup>3</sup> La scelta dei candidati al Tribunale cantonale si fonda essenzialmente sulla loro formazione giuridica e sulla loro esperienza. Il Gran Consiglio bada inoltre affinché sia assicurata un’equa rappresentanza delle diverse sensibilità politiche.
 
-<sup>4</sup> La legge disciplina la designazione dei giudici assessori della Corte di diritto amministrativo e pubblico e della Corte delle assicurazioni sociali del Tribunale cantonale.[^15]
+<sup>4</sup> La legge disciplina la designazione dei giudici assessori della Corte di diritto amministrativo e pubblico e della Corte delle assicurazioni sociali del Tribunale cantonale.[^25]
+
+<sup>5</sup> I giudici e i giudici supplenti del Tribunale cantonale sono eletti per un quinquennio a contare dal 1° gennaio del terzo anno che segue il rinnovo del Gran Consiglio.[^26]
 
 #### Organizzazione <br>e autonomia
 
@@ -1338,7 +1339,7 @@ Il Tribunale cantonale è l’autorità giudiziaria suprema del Cantone.
 
 <sup>1</sup> Il Tribunale cantonale è autonomo in materia di organizzazione, amministrazione e finanze nei limiti del bilancio di previsione adottato dal Gran Consiglio.
 
-<sup>2</sup> Ogni anno, per il tramite del Consiglio di Stato, il Tribunale cantonale sottopone al Gran Consiglio il suo bilancio di previsione, la sua gestione e i suoi conti.
+<sup>2</sup> Ogni anno, per il tramite del Consiglio di Stato, il Tribunale cantonale sottopone al Gran Consiglio il suo bilancio di previsione e i suoi conti.[^27]
 
 #### Competenze
 
@@ -1364,11 +1365,7 @@ In qualità di autorità amministrativa, il Tribunale cantonale:
 
 I giudici del Tribunale cantonale possono esprimere pareri di minoranza nelle sentenze e decisioni.
 
-#### Alta vigilanza
-
-###### Art. 135
-
-Fatta salva l’autonomia della giurisprudenza, il Tribunale cantonale è sottoposto all’alta vigilanza del Gran Consiglio.
+###### Art. 135[^28]
 
 ### Sezione III: Corte costituzionale
 
@@ -1385,6 +1382,44 @@ La Corte costituzionale:
 - c. risolve i conflitti di competenza tra autorità.
 
 <sup>3</sup> Le sue decisioni sono pubblicate.
+
+### Sezione IV:[^29] Pubblico ministero
+
+#### Competenze
+
+###### Art. 136a
+
+<sup>1</sup> Il Pubblico ministero è l’autorità incaricata di svolgere l’istruttoria e di sostenere l’accusa.
+
+<sup>2</sup> Esso fruisce di totale indipendenza nell’espletamento dei suoi compiti legali.
+
+#### Organizzazione e autonomia
+
+###### Art. 136b
+
+<sup>1</sup> Il Pubblico ministero è autonomo in materia di organizzazione, amministrazione e finanze nei limiti del bilancio di previsione adottato dal Gran Consiglio.
+
+<sup>2</sup> Ogni anno, per il tramite del Consiglio di Stato, il Pubblico ministero sottopone al Gran Consiglio il suo bilancio di previsione e i suoi conti.
+
+#### Elezione del procuratore generale e dei vice procuratori generali
+
+###### Art. 136c
+
+L’articolo 131 si applica per analogia all’elezione del procuratore generale e dei vice procuratori generali.
+
+### Sezione V:[^30] Consiglio della magistratura
+
+#### Consiglio della magistratura
+
+###### Art. 136d
+
+<sup>1</sup> Il Consiglio della magistratura esercita la vigilanza sul Tribunale cantonale e sul Pubblico ministero nonché sui suoi magistrati, nel rispetto della loro indipendenza giudiziaria e della loro autonomia.
+
+<sup>2</sup> Il Consiglio della magistratura riferisce al Gran Consiglio sulla sua attività.
+
+<sup>3</sup> Per il resto la legge stabilisce la sua composizione, la sua organizzazione e le sue competenze.
+
+<sup>4</sup> La legge può conferire funzioni del Consiglio della magistratura a un’autorità intercantonale.
 
 # Titolo VI: Comuni e distretti
 
@@ -1445,7 +1480,7 @@ I Comuni sottostanno alla vigilanza dello Stato, il quale si assicura che le lor
 
 <sup>1</sup>
 
-Fanno parte del corpo elettorale comunale, se hanno compiuto i 18 anni e non sono sotto curatela generale o mandato precauzionale a causa di durevole incapacità di discernimento:[^16]
+Fanno parte del corpo elettorale comunale, se hanno compiuto i 18 anni e non sono sotto curatela generale o mandato precauzionale a causa di durevole incapacità di discernimento:[^31]
 
 - a. gli Svizzeri d’ambo i sessi domiciliati nel Comune;
 - b. gli stranieri d’ambo i sessi domiciliati nel Comune autorizzati a risiedere in Svizzera da almeno dieci anni e domiciliati nel Cantone da almeno tre.
@@ -1474,7 +1509,7 @@ Fanno parte del corpo elettorale comunale, se hanno compiuto i 18 anni e non son
 
 <sup>2</sup> Essi sono eletti di norma secondo il sistema proporzionale; si applica il quorum previsto dall’articolo 93 capoverso 4.
 
-<sup>3</sup> Nei Comuni con meno di 3000 abitanti il regolamento comunale può prevedere che l’elezione si svolga secondo il sistema maggioritario.[^17]
+<sup>3</sup> Nei Comuni con meno di 3000 abitanti il regolamento comunale può prevedere che l’elezione si svolga secondo il sistema maggioritario.[^32]
 
 ##### Composizione del Consiglio generale
 
@@ -1509,7 +1544,7 @@ Il Consiglio comunale o il Consiglio generale:
 
 <sup>2</sup> La legge definisce l’esercizio di questi diritti e gli oggetti esclusi dal diritto di referendum o d’iniziativa.
 
-#### Sottosezione III:Municipio
+#### Sottosezione III: Municipio
 
 ##### Composizione <br>e durata del mandato
 
@@ -1551,7 +1586,7 @@ Il Municipio è composto di almeno tre membri, fra cui il sindaco in veste di pr
 
 <sup>4</sup> Qualsiasi aggregazione richiede il consenso del corpo elettorale di ciascun Comune coinvolto. Le votazioni nei diversi Comuni si svolgono simultaneamente.
 
-<sup>5</sup> In deroga agli articoli 144 e 148, in caso di aggregazione di Comuni, la durata dei mandati dei membri del Consiglio comunale e dei Municipi dei Comuni coinvolti può essere prolungata senza elezione fino all’entrata in vigore dell’aggregazione medesima, se questa ha luogo entro sei mesi dal termine di tali mandati.[^18]
+<sup>5</sup> In deroga agli articoli 144 e 148, in caso di aggregazione di Comuni, la durata dei mandati dei membri del Consiglio comunale e dei Municipi dei Comuni coinvolti può essere prolungata senza elezione fino all’entrata in vigore dell’aggregazione medesima, se questa ha luogo entro sei mesi dal termine di tali mandati.[^33]
 
 #### Diritto d’iniziativa e procedura
 
@@ -1677,7 +1712,7 @@ Ogni spesa deve avere una base legale.
 
 <sup>2</sup> I provvedimenti che richiedano modifiche di rango legislativo sono sottoposti al voto del corpo elettorale. Per ciascuno di questi provvedimenti, nella votazione la modifica legislativa proposta è contrapposta a un aumento di effetto equivalente dell’aliquota dell’imposta cantonale diretta.
 
-## Capitolo II.[^19] Vigilanza e controllo delle finanze
+## Capitolo II.[^34] Vigilanza e controllo delle finanze
 
 ###### Art. 166
 
@@ -1821,7 +1856,7 @@ La legislazione di applicazione richiesta dal rinnovo delle autorità dev’esse
 
 <sup>3</sup> Sino all’entrata in vigore della nuova suddivisione territoriale del Cantone (art. 179 n. 5), i circondari elettorali sono quelli designati dagli articoli 45 e 45*a* della legge del 16 maggio 1989 sull’esercizio dei diritti politici, nel tenore dell’8 giugno 1997. Ogni distretto dispone di almeno due seggi.
 
-<sup>4</sup> Il mandato dei giudici e dei giudici supplenti del Tribunale cantonale e del Tribunale amministrativo è prorogato fino al 31 dicembre 2007.[^20]
+<sup>4</sup> Il mandato dei giudici e dei giudici supplenti del Tribunale cantonale e del Tribunale amministrativo è prorogato fino al 31 dicembre 2007.[^35]
 
 ## Disposizioni transitorie <br>particolari
 
@@ -1839,7 +1874,7 @@ L’assicurazione cantonale maternità deve entrare in vigore il più tardi tre 
 
 La legislazione di applicazione del titolo VI *Comuni e distretti* dev’essere emanata entro due anni dall’entrata in vigore della presente Costituzione.
 
-#### 3bis.[^21]
+#### 3bis.[^36]
 
 La legislazione di applicazione richiesta dall’articolo 129 dev’essere emanata il più tardi alla scadenza del termine che l’articolo 130 della legge federale del 17 giugno 2005 sul Tribunale federale prevede per l’adattamento delle disposizioni cantonali in materia civile e penale.
 
@@ -1855,7 +1890,7 @@ Entro dieci anni dall’entrata in vigore della presente Costituzione, il Consig
 
 Fintanto che la nuova legge sulle finanze non sarà entrata in vigore, rimangono applicabili i capoversi dal 2 al 4 dell’articolo 48 della Costituzione del 1° marzo 1885.
 
-#### 7.[^22] …
+#### 7.[^37] …
 
 #### ad art. 13 e 14 della Costituzione del 1° marzo 1885
 
@@ -1864,6 +1899,12 @@ Lo statuto e i diritti delle borse pubbliche con obblighi in materia di culto de
 #### ad art. 81 della Costituzione del 1° marzo 1885
 
 Sono fatti salvi, sotto l’arbitrato del Consiglio di Stato, i diritti consuetudinari dei patriziati, fondati sull’articolo 81 della Costituzione del 1° marzo 1885. Le persone toccate dall’abrogazione di tale articolo sono informate mediante pubblicazione ufficiale.
+
+## Disposizione transitoria della revisione parziale del <br>25 settembre 2022
+
+###### Art. 179a[^38]
+
+La durata del mandato dei giudici cantonali e del procuratore generale è prorogata fino al 31 dicembre 2024.
 
 ## Iniziative <br>e referendum
 
@@ -2025,12 +2066,10 @@ Compito/i
 - [tab] – compiti
   - [tab] – dei Comuni 39 ss, 138
   - [tab] – dello Stato 39 ss
-  - [tab] – legali 125*a*
 - [tab] – del prefetto 159
 - [tab] – delega di compiti 39, 70, 155
 - [tab] – educativo 46
 - [tab] – esercizio dei compiti decentralizzati dello Stato 158
-- [tab] – pubblico ministero 125*a*
 - [tab] – riscossione di imposte per l’esecuzione dei loro 167
 - [tab] – servizio pubblico 39
 
@@ -2174,7 +2213,6 @@ Consiglio di Stato 112
 - [tab] – provvedimenti
   - [tab] – compensativi 163
   - [tab] – fiscali 163
-- [tab] – pubblico ministero 125*a*
 - [tab] – relazioni esterne 121
 - [tab] – seduta straordinaria del Gran Consiglio 95
 - [tab] – seggi divenuti vacanti 113
@@ -2184,6 +2222,12 @@ Consiglio di Stato 112
   - [tab] – intercantonali 103
   - [tab] – internazionali 103
 - [tab] – validità dell'iniziativa 80
+
+Consiglio della magistratura 136*d*
+
+- [tab] – elezione del 106
+- [tab] – elezioni dei giudici e i giudici supplenti del Tribunale cantonale 131
+- [tab] – alta vigilanza sul 107, 129*a*
 
 Controllo
 
@@ -2317,7 +2361,6 @@ Garanzia
 
 **Gran Consiglio**91 ss
 
-- [tab] – alta vigilanza sul Tribunale cantonale da parte del 135
 - [tab] – bilancio di previsione del Tribunale cantonale 132
 - [tab] – celerità 128
 - [tab] – clausola generale di polizia 125
@@ -2493,7 +2536,6 @@ Organizzazione/i
   - [tab] – Consiglio di Stato 116 ss
   - [tab] – Gran Consiglio 94 ss
   - [tab] – Municipio 150
-  - [tab] – Pubblico ministero 125a
   - [tab] – Tribunale cantonale 132
 - [tab] – delle
   - [tab] – Collaborazioni intercomunali 155 ss
@@ -2526,6 +2568,11 @@ Popolo 74 ss
 
 - [tab] – diritti del 91
 - [tab] – sovranità del 1
+
+Procuratore generale
+
+- [tab] – disposizione transitoria della revisione parziale del 25 settembre 2022 179*a*
+- [tab] – elezione del 106, 136*c*
 
 Progetti
 
@@ -2560,6 +2607,14 @@ Proprietà
 Pubblicità
 
 - [tab] – delle sedute del Gran Consiglio 96
+
+Pubblico ministero 136*a*-136*c*
+
+- [tab] – alta vigilanza sul 107, 129*a*
+- [tab] – incompatibilità 90
+- [tab] – indipendenza e imparzialità 126
+- [tab] – mezzi del 128
+- [tab] – organizzazione giudiziaria 127
 
 Referendum
 
@@ -2753,11 +2808,11 @@ Uguaglianza
 Vigilanza
 
 - [tab] – alta vigilanza
-  - [tab] – sul Tribunale cantonale 135
   - [tab] – sull’attività del Consiglio di Stato 107
   - [tab] – sulla gestione del Tribunale cantonale 107
 - [tab] – delle finanze 166
 - [tab] – dello Stato sui Comuni 140
+  - [tab]
 
 Votazioni
 
@@ -2765,7 +2820,7 @@ Votazioni
 - [tab] – diritti politici 142
 - [tab] – diritti politici
   - [tab] – contenuto dei 75
-  - [tab] – esercizio dei 76
+- [tab] – esercizio dei 76
 
 Voto
 
@@ -2777,7 +2832,7 @@ Voto
 - [tab] – risanamento finanziario 165
 
 [^1]: Accettata nella votazione popolare del 22 set. 2002, in vigore dal 14 apr. 2003. Garanzia dell’AF del 24 set. 2003 (FF 2003 5993 3058). Dal testo originale francese.
-[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
 [^3]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
 [^4]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
 [^5]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’11 mar. 2020 (2020 4199 art. 3 137).
@@ -2785,16 +2840,32 @@ Voto
 [^7]: Accettato nella votazione popolare del 25 nov. 2012, in vigore dal 25 nov. 2012. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
 [^8]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
 [^9]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^10]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
-[^11]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-[^12]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^13]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
+[^10]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^11]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^12]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^13]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^14]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-[^15]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
-[^16]: Accettato nella votazione popolare del 14 apr. 2014, in vigore dal 25 nov. 2012. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
-[^17]: Accettato nella votazione popolare del 4 set. 2011, in vigore dal 4 set. 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 5, 2012 7501).
-[^18]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 26 set. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 6, 2011 7145).
-[^19]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^20]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-[^21]: Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 21 ott. 2007. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
-[^22]: Abrogato nella votazione popolare del 9 giu. 2013, con effetto dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^15]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^16]: Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295). Abrogato nella votazione popolare del 25 set. 2022, con effetto dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^17]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^18]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^19]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^20]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^21]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^22]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^23]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^24]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^25]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+[^26]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^27]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^28]: Abrogato nella votazione popolare del 25 set. 2022, con effetto dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^29]: Accettata nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^30]: Accettata nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^31]: Accettato nella votazione popolare del 14 apr. 2014, in vigore dal 25 nov. 2012. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
+[^32]: Accettato nella votazione popolare del 4 set. 2011, in vigore dal 4 set. 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 5, 2012 7501).
+[^33]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 26 set. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 6, 2011 7145).
+[^34]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^35]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
+[^36]: Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 21 ott. 2007. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+[^37]: Abrogato nella votazione popolare del 9 giu. 2013, con effetto dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^38]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
