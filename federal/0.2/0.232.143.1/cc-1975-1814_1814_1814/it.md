@@ -4,34 +4,34 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Accordo di Strasburgo del 24 marzo 1971 sulla classificazione internazionale dei brevetti"
 lang: "it"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20130503/it/xml/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20130503-it-xml-1.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20220928/it/xml/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20220928-it-xml-3.xml"
 format: "akn"
 ---
 
 0.232.143.1
 
-RU **1975** 1814; FF **1972** I 537
+<sup></sup>RU **1975** 1814; FF **1972** I 537
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo di Strasburgo<br>sulla classificazione internazionale<br>dei brevetti
 
-Conchiuso a Strasburgo il 24 marzo 1971<br>Approvato dall’Assemblea federale il 3 ottobre 1972[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1972<br>Entrato in vigore per la Svizzera il 7 ottobre 1975
+Conchiuso a Strasburgo il 24 marzo 1971<br>Approvato dall’Assemblea federale il 3 ottobre 1972[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1972<br>Entrato in vigore per la Svizzera il 7 ottobre 1975
 
-(Stato 3 maggio 2013)
+(Stato 28 settembre 2022)
 
 Le Parti Contraenti,
 
 Considerando che l’adozione, sul piano mondiale, di un sistema uniforme per la classificazione dei brevetti, dei certificati d’autore d’invenzione, dei modelli d’utilità e dei certificati d’utilità è d’interesse generale e atta a stabilire una più stretta cooperazione internazionale nonché a favorire l’armonizzazione dei sistemi giuridici nel campo della proprietà industriale;
 
-Riconoscendo l’importanza della Convenzione europea sulla classificazione internazionale dei brevetti d’invenzione, del 19 dicembre 1954[^3] con la quale il Consiglio d’Europa ha istituito la classificazione internazionale dei brevetti d’invenzione;
+Riconoscendo l’importanza della Convenzione europea sulla classificazione internazionale dei brevetti d’invenzione, del 19 dicembre 1954[^2] con la quale il Consiglio d’Europa ha istituito la classificazione internazionale dei brevetti d’invenzione;
 
-Tenuto conto del valore universale di questa classificazione e dell’importanza che essa riveste per tutti i paesi facenti parte della Convenzione di Parigi per la protezione della proprietà industriale[^4];
+Tenuto conto del valore universale di questa classificazione e dell’importanza che essa riveste per tutti i paesi facenti parte della Convenzione di Parigi per la protezione della proprietà industriale[^3];
 
 Consapevoli dell’importanza che questa classificazione presenta per i paesi in via di sviluppo, aiutandoli ad accedere alla tecnologia moderna, in costante progresso;
 
-Visto l’articolo 19 della Convenzione di Parigi per la protezione della proprietà industriale del 20 marzo 1883[^5], riveduta a Bruxelles il 14 dicembre 1900[^6], a Washington il 2 giugno 1911[^7], all’Aia il 6 novembre 1925[^8], a Londra il 2 giugno 1934[^9], a Lisbona il 31 ottobre 1958[^10] e a Stoccolma il 14 luglio 1967[^11],
+Visto l’articolo 19 della Convenzione di Parigi per la protezione della proprietà industriale del 20 marzo 1883[^4], riveduta a Bruxelles il 14 dicembre 1900[^5], a Washington il 2 giugno 1911[^6], all’Aia il 6 novembre 1925[^7], a Londra il 2 giugno 1934[^8], a Lisbona il 31 ottobre 1958[^9] e a Stoccolma il 14 luglio 1967[^10],
 
 hanno convenuto quanto segue:
 
@@ -43,11 +43,11 @@ I paesi ai quali si applica il presente accordo sono costituiti in Unione partic
 
 - 1) a)
   La classificazione consta:
-  - i) del testo che è stato stabilito in conformità alle disposizioni della Convenzione europea sulla classificazione dei brevetti d’invenzione del 19 dicembre 1954[^12] (denominata in seguito «Convenzione europea») e che è entrato in vigore ed è stato pubblicato dal Segretario generale del Consiglio d’Europa il 1° settembre 1968;
+  - i) del testo che è stato stabilito in conformità alle disposizioni della Convenzione europea sulla classificazione dei brevetti d’invenzione del 19 dicembre 1954[^11] (denominata in seguito «Convenzione europea») e che è entrato in vigore ed è stato pubblicato dal Segretario generale del Consiglio d’Europa il 1° settembre 1968;
   - ii) delle modificazioni che son entrate in vigore in virtù dell’articolo 2.2) della Convenzione europea prima dell’entrata in vigore del presente accordo;
   - iii) delle modificazioni apportate in seguito in virtù dell’articolo 5 e che entrano in vigore conformemente all’articolo 6.
 - b) La guida d’utilizzazione e le note contenute nel testo della classificazione sono parti integranti della medesima.
-- 2) a) Il testo di cui all’alinea 1) a) i) è contenuto nei due esemplari autentici, nelle lingue inglese e francese, depositati, nel momento in cui il presente accordo è aperto alla firma, l’uno presso il Segretario generale del Consiglio d’Europa e l’altro presso il Direttore generale dell’Organizzazione Mondiale della Proprietà Intellettuale (denominati in seguito rispettivamente «Direttore generale» e «Organizzazione») istituita dalla Convenzione del 14 luglio 1967[^13].
+- 2) a) Il testo di cui all’alinea 1) a) i) è contenuto nei due esemplari autentici, nelle lingue inglese e francese, depositati, nel momento in cui il presente accordo è aperto alla firma, l’uno presso il Segretario generale del Consiglio d’Europa e l’altro presso il Direttore generale dell’Organizzazione Mondiale della Proprietà Intellettuale (denominati in seguito rispettivamente «Direttore generale» e «Organizzazione») istituita dalla Convenzione del 14 luglio 1967[^12].
 - b) Le modificazioni di cui all’alinea 1) a) ii) sono depositate in due esemplari autentici, nelle lingue inglese e francese, l’uno presso il Segretario generale del Consiglio d’Europa e l’altro presso il Direttore generale.
 - c) Le modificazioni di cui all’alinea 1) a) iii) sono depositate in un solo esemplare, autentico, nelle lingue inglese e francese, presso il Direttore generale.
 
@@ -120,7 +120,7 @@ i simboli completi della classificazione attribuiti all’invenzione che forma o
   - i) tratta le questioni concernenti il mantenimento e lo sviluppo dell’Unione particolare e l’applicazione del presente accordo;
   - ii) impartisce all’Ufficio internazionale le direttive sulla preparazione delle conferenze di revisione;
   - iii) esamina e approva le relazioni e le attività del Direttore generale relative all’Unione particolare e gli impartisce le necessarie direttive sulle questioni che sono di competenza dell’Unione particolare;
-  - iv) stabilisce il programma, adotta il bilancio biennale[^14] dell’Unione particolare e ne approva i conti di chiusura;
+  - iv) stabilisce il programma, adotta il bilancio biennale[^13] dell’Unione particolare e ne approva i conti di chiusura;
   - v) adotta il regolamento finanziario dell’Unione particolare;
   - vi) decide che vengano redatti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese e da quelle indicate nell’articolo 3.2);
   - vii) istituisce i comitati di esperti e i gruppi di lavoro che ritiene utili per realizzare gli scopi dell’Unione particolare;
@@ -134,7 +134,7 @@ i simboli completi della classificazione attribuiti all’invenzione che forma o
 - d) Fatte salve le disposizioni dell’articolo 11.2), l’Assemblea decide con la maggioranza dei due terzi dei voti espressi.
 - e) L’astensione non è considerata voto.
 - f) Un delegato può rappresentare un solo paese e votare soltanto a nome di esso.
-- 4) a) L’Assemblea si riunisce una volta ogni due anni[^15] in sessione ordinaria, su convocazione del Direttore generale e, salvo casi eccezionali, durante il medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
+- 4) a) L’Assemblea si riunisce una volta ogni due anni[^14] in sessione ordinaria, su convocazione del Direttore generale e, salvo casi eccezionali, durante il medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
 - b) L’Assemblea è convocata in sessione straordinaria dal Direttore generale a richiesta di un quarto dei paesi membri.
 - c) L’ordine del giorno di ogni sessione è predisposto dal Direttore generale.
 
@@ -276,11 +276,12 @@ Fatto a Strasburgo il 24 marzo 1971.
 
 (Seguono le firme)
 
-Campo d’applicazione il 3 maggio 2013
+Campo d’applicazione il 28 settembre 2022
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 24 luglio | 2006 A | 24 luglio | 2007 |
+| Arabia Saudita | 16 ottobre | 2020 A | 16 ottobre | 2021 |
 | Argentina | 13 settembre | 2007 A | 13 settembre | 2008 |
 | Armenia | 6 dicembre | 2004 A | 6 dicembre | 2005 |
 | Australia<sup>*</sup> | 7 novembre | 1974 A | 12 novembre | 1975 |
@@ -292,14 +293,15 @@ Campo d’applicazione il 3 maggio 2013
 | Brasile | 3 ottobre | 1974 | 7 ottobre | 1975 |
 | Bulgaria | 27 novembre | 2000 A | 27 novembre | 2001 |
 | Canada | 11 gennaio | 1995 A | 11 gennaio | 1996 |
-| Ceca, Repubblica | 18 dicembre | 1992 S | 1° gennaio | 1993 |
+| Ceca, Repubblica<sup>*</sup> | 18 dicembre | 1992 S | 1° gennaio | 1993 |
 | Cina<sup>*</sup> | 17 giugno | 1996 A | 19 giugno | 1997 |
 | Corea (Nord) | 21 novembre | 2001 A | 21 novembre | 2002 |
 | Corea (Sud) | 8 ottobre | 1998 A | 8 ottobre | 1999 |
 | Croazia | 25 novembre | 1999 A | 25 novembre | 2000 |
-| Cuba | 9 novembre | 1995 A | 9 novembre | 1996 |
+| Cuba* | 9 novembre | 1995 A | 9 novembre | 1996 |
 | Danimarca | 9 gennaio | 1973 | 7 ottobre | 1975 |
 | Egitto | 8 ottobre | 1974 A | 17 ottobre | 1975 |
+| Emirati Arabi Uniti | 17 febbraio | 2021 A | 17 febbraio | 2022 |
 | Estonia | 24 febbraio | 1996 A | 27 febbraio | 1997 |
 | Finlandia<sup>*</sup> | 14 maggio | 1975 | 16 maggio | 1976 |
 | Francia<sup>*</sup> | 16 novembre | 1972 | 7 ottobre | 1975 |
@@ -313,7 +315,7 @@ Campo d’applicazione il 3 maggio 2013
 | Kazakstan | 24 gennaio | 2002 A | 24 gennaio | 2003 |
 | Kirghizistan | 10 settembre | 1998 A | 10 settembre | 1999 |
 | Lussemburgo<sup>*</sup> | 6 aprile | 1976 | 9 aprile | 1977 |
-| Macedonia | 30 maggio | 2002 A | 30 maggio | 2003 |
+| Macedonia del Nord | 30 maggio | 2002 A | 30 maggio | 2003 |
 | Malawi | 24 luglio | 1995 A | 24 luglio | 1996 |
 | Messico | 26 ottobre | 2000 A | 26 ottobre | 2001 |
 | Moldova | 1° settembre | 1997 A | 1° settembre | 1998 |
@@ -324,16 +326,17 @@ Campo d’applicazione il 3 maggio 2013
 | Paesi Bassi | 13 settembre | 1974 | 7 ottobre | 1975 |
 | Aruba | 13 settembre | 1974 | 7 ottobre | 1975 |
 | Curaçao | 13 settembre | 1974 | 7 ottobre | 1975 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 13 settembre | 1974 | 7 ottobre | 1975 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 13 settembre | 1974 | 7 ottobre | 1975 |
 | Sint Maarten | 13 settembre | 1974 | 7 ottobre | 1975 |
+| Perù* | 18 luglio | 2022 A | 18 luglio | 2023 |
 | Polonia | 4 dicembre | 1996 A | 4 dicembre | 1997 |
 | Portogallo | 28 aprile | 1978 A | 1° maggio | 1979 |
 | Regno Unito<sup>*</sup> | 26 maggio | 1972 | 7 ottobre | 1975 |
 | Romania | 31 marzo | 1998 A | 31 marzo | 1999 |
-| Russia | 30 settembre | 1975 A | 3 ottobre | 1976 |
+| Russia<sup>*</sup> | 30 settembre | 1975 A | 3 ottobre | 1976 |
 | Serbia | 15 luglio | 2009 | 15 luglio | 2010 |
 | Slovacchia | 30 dicembre | 1992 S | 1° gennaio | 1993 |
-| Slovenia | 10 maggio | 2001 A | 10 maggio | 2002 |
+| Slovenia<sup>*</sup> | 10 maggio | 2001 A | 10 maggio | 2002 |
 | Spagna<sup>*</sup> | 26 novembre | 1974 | 29 novembre | 1975 |
 | Stati Uniti | 21 dicembre | 1973 | 7 ottobre | 1975 |
 | Suriname | 16 novembre | 1976 S | 25 novembre | 1975 |
@@ -346,23 +349,21 @@ Campo d’applicazione il 3 maggio 2013
 | Ucraina | 7 aprile | 2009 A | 7 aprile | 2010 |
 | Uruguay | 19 ottobre | 1999 A | 19 ottobre | 2000 |
 | Uzbekistan | 12 ottobre | 2001 A | 12 ottobre | 2002 |
-| * | Riserve e dichiarazioni. |  |  |  |
-|  | Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si<br>possono consultare sul sito Internet della Organizzazione mondiale della proprietà<br>intellettuale: www.wipo.int/wipolex/fr od ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà <br>intellettuale (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 - [tab]
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1975 1813
-[^3]: [RU 1967 899, 1968 1320, RU 1975 1830]
-[^4]: RS 0.232.01/.04
-[^5]: [RU 7 517 16 365]
-[^6]: [RU 19 213]
-[^7]: [CS 11 929]
-[^8]: RS 0.232.01
-[^9]: RS 0.232.02
-[^10]: RS 0.232.03
-[^11]: RS 0.232.04
-[^12]: [RU 1967 899, 1968 1320. RU 1975 1830]
-[^13]: RS 0.230
+[^1]: RU 1975 1813
+[^2]: [RU 1967 899, 1968 1320, RU 1975 1830]
+[^3]: RS 0.232.01/.04
+[^4]: [RU 7 517 16 365]
+[^5]: [RU 19 213]
+[^6]: [CS 11 929]
+[^7]: RS 0.232.01
+[^8]: RS 0.232.02
+[^9]: RS 0.232.03
+[^10]: RS 0.232.04
+[^11]: [RU 1967 899, 1968 1320. RU 1975 1830]
+[^12]: RS 0.230
+[^13]: Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal 25 feb. 1982 (RU 1983 1093).
 [^14]: Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal 25 feb. 1982 (RU 1983 1093).
-[^15]: Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal 25 feb. 1982 (RU 1983 1093).

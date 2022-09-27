@@ -4,8 +4,8 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Arrangement de Strasbourg du 24 mars 1971 concernant la classification internationale des brevets"
 lang: "fr"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20130503/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20130503-fr-xml-1.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20220928/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20220928-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,21 +19,21 @@ Arrangement de Strasbourg<br>concernant la classification internationale<br>des 
 
 Conclu à Strasbourg le 24 mars 1971<br>Approuvé par l’Assemblée fédérale le 3 octobre 1972[^1]<br>Instrument de ratification déposé par la Suisse le 20 décembre 1972<br>Entré en vigueur pour la Suisse le 7 octobre 1975
 
-(Etat le 3 mai 2013)
+(État le 28 septembre 2022)
 
 Les Parties Contractantes,
 
-Considérant que l’adoption, sur le plan mondial, d’un système uniforme pour la classification des brevets, des certificats d’auteur d’invention, des modèles d’utilité et des certificats d’utilité répond à l’intérêt général et est de nature à établir une coopération internationale plus étroite et à favoriser l’harmonisation des systèmes juridiques dans le domaine de la propriété industrielle,
+considérant que l’adoption, sur le plan mondial, d’un système uniforme pour la classification des brevets, des certificats d’auteur d’invention, des modèles d’utilité et des certificats d’utilité répond à l’intérêt général et est de nature à établir une coopération internationale plus étroite et à favoriser l’harmonisation des systèmes juridiques dans le domaine de la propriété industrielle,
 
-Reconnaissant l’importance de la Convention européenne sur la classification internationale des brevets d’invention, du 19 décembre 1954[^2], par laquelle le Conseil de l’Europe a institué la classification internationale des brevets d’invention,
+reconnaissant l’importance de la Convention européenne sur la classification internationale des brevets d’invention, du 19 décembre 1954[^2], par laquelle le Conseil de l’Europe a institué la classification internationale des brevets d’invention,
 
-Eu égard à la valeur universelle de cette classification et à l’importance qu’elle présente pour tous les pays parties à la Convention de Paris pour la protection de la propriété industrielle[^3],
+eu égard à la valeur universelle de cette classification et à l’importance qu’elle présente pour tous les pays parties à la Convention de Paris pour la protection de la propriété industrielle[^3],
 
-Conscientes de l’importance que cette classification présente pour les pays en voie de développement, en leur facilitant l’accès au volume toujours croissant de la technologie moderne,
+conscientes de l’importance que cette classification présente pour les pays en voie de développement, en leur facilitant l’accès au volume toujours croissant de la technologie moderne,
 
-Vu l’article 19 de la Convention de Paris pour la protection de la propriété industrielle du 20 mars 1883[^4], telle qu’elle a été revisée à Bruxelles le 14 décembre 1900[^5], à Washington le 2 juin 1911[^6], à La Haye le 6 novembre 1925[^7], à Londres le 2 juin 1934[^8], à Lisbonne le 31 octobre 1958[^9] et à Stockholm le 14 juillet 1967[^10],
+vu l’article 19 de la Convention de Paris pour la protection de la propriété industrielle du 20 mars 1883[^4], telle qu’elle a été revisée à Bruxelles le 14 décembre 1900[^5], à Washington le 2 juin 1911[^6], à La Haye le 6 novembre 1925[^7], à Londres le 2 juin 1934[^8], à Lisbonne le 31 octobre 1958[^9] et à Stockholm le 14 juillet 1967[^10],
 
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 
 ###### Art. 1 Constitution d’une Union particulière; Adoption d’une classification internationale
 
@@ -221,7 +221,7 @@ les symboles complets de la classification donnés à l’invention qui est l’
 - 1) a) Le présent arrangement entre en vigueur une année après le dépôt des instruments de ratification ou d’adhésion
   - i) des deux tiers des pays qui, à la date d’ouverture du présent arrangement à la signature, sont parties à la Convention européenne, et
   - ii) de trois pays parties à la Convention de Paris pour la protection de la propriété industrielle mais non parties à la Convention européenne, l’un au moins devant être un pays où, d’après les plus récentes statistiques annuelles publiées par le Bureau international au moment du dépôt de son instrument de ratification ou d’adhésion, plus de 40 000 demandes de brevets ou de certificats d’auteur d’invention ont été déposées.
-- b) A l’égard de tous pays autre que ceux pour lesquels l’arrangement est entré en vigueur selon le sous‑alinéa a), le présent arrangement entre en vigueur une année après la date à laquelle la ratification ou l’adhésion de ce pays a été notifiée par le Directeur général, à moins qu’une date postérieure n’ait été indiquée dans l’instrument de ratification ou d’adhésion. Dans ce dernier cas, le présent arrangement entre en vigueur, à l’égard de ce pays, à la date ainsi indiquée.
+- b) À l’égard de tous pays autre que ceux pour lesquels l’arrangement est entré en vigueur selon le sous‑alinéa a), le présent arrangement entre en vigueur une année après la date à laquelle la ratification ou l’adhésion de ce pays a été notifiée par le Directeur général, à moins qu’une date postérieure n’ait été indiquée dans l’instrument de ratification ou d’adhésion. Dans ce dernier cas, le présent arrangement entre en vigueur, à l’égard de ce pays, à la date ainsi indiquée.
 - c) Les pays parties à la Convention européenne qui ratifient le présent arrangement ou qui y adhèrent sont tenus de dénoncer cette Convention au plus tard avec effet à partir du jour où le présent arrangement entrera en vigueur à leur égard.
 
 2) La ratification ou l’adhésion emporte de plein droit accession à toutes les clauses et admission à tous les avantages stipulés par le présent arrangement.
@@ -276,12 +276,13 @@ Fait à Strasbourg, le 24 mars 1971.
 
 (Suivent les signatures)
 
-Champ d’application le 3 mai 2013
+Champ d’application le 28 septembre 2022
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 24 juillet | 2006 A | 24 juillet | 2007 |
 | Allemagne | 13 juillet | 1973 | 7 octobre | 1975 |
+| Arabie Saoudite | 16 octobre | 2020 A | 16 octobre | 2021 |
 | Argentine | 13 septembre | 2007 A | 13 septembre | 2008 |
 | Arménie | 6 décembre | 2004 A | 6 décembre | 2005 |
 | Australie* | 7 novembre | 1974 A | 12 novembre | 1975 |
@@ -297,12 +298,13 @@ Champ d’application le 3 mai 2013
 | Corée (Nord) | 21 novembre | 2001 A | 21 novembre | 2002 |
 | Corée (Sud) | 8 octobre | 1998 A | 8 octobre | 1999 |
 | Croatie | 25 novembre | 1999 A | 25 novembre | 2000 |
-| Cuba | 9 novembre | 1995 A | 9 novembre | 1996 |
+| Cuba* | 9 novembre | 1995 A | 9 novembre | 1996 |
 | Danemark | 9 janvier | 1973 | 7 octobre | 1975 |
-| Egypte | 8 octobre | 1974 A | 17 octobre | 1975 |
+| Égypte | 8 octobre | 1974 A | 17 octobre | 1975 |
+| Émirats arabes unis | 17 février | 2021 A | 17 février | 2022 |
 | Espagne* | 26 novembre | 1974 | 29 novembre | 1975 |
 | Estonie | 24 février | 1996 A | 27 février | 1997 |
-| Etats-Unis | 21 décembre | 1973 | 7 octobre | 1975 |
+| États-Unis | 21 décembre | 1973 | 7 octobre | 1975 |
 | Finlande* | 14 mai | 1975 | 16 mai | 1976 |
 | France* | 16 novembre | 1972 | 7 octobre | 1975 |
 | Grèce | 21 octobre | 1996 | 21 octobre | 1997 |
@@ -314,7 +316,7 @@ Champ d’application le 3 mai 2013
 | Kazakhstan | 24 janvier | 2002 A | 24 janvier | 2003 |
 | Kirghizistan | 10 septembre | 1998 A | 10 septembre | 1999 |
 | Luxembourg* | 6 avril | 1976 | 9 avril | 1977 |
-| Macédoine | 30 mai | 2002 A | 30 mai | 2003 |
+| Macédoine du Nord | 30 mai | 2002 A | 30 mai | 2003 |
 | Malawi | 24 juillet | 1995 A | 24 juillet | 1996 |
 | Mexique | 26 octobre | 2000 A | 26 octobre | 2001 |
 | Moldova | 1<sup>er</sup> septembre | 1997 A | 1<sup>er</sup> septembre | 1998 |
@@ -329,15 +331,16 @@ Champ d’application le 3 mai 2013
 | Curaçao | 13 septembre | 1974 | 7 octobre | 1975 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 13 septembre | 1974 | 7 octobre | 1975 |
 | Sint Maarten | 13 septembre | 1974 | 7 octobre | 1975 |
+| Pérou* | 18 juillet | 2022 A | 18 juillet | 2023 |
 | Pologne | 4 décembre | 1996 A | 4 décembre | 1997 |
 | Portugal | 28 avril | 1978 A | 1<sup>er</sup> mai | 1979 |
-| République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
+| République tchèque* | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 31 mars | 1998 A | 31 mars | 1999 |
 | Royaume-Uni* | 26 mai | 1972 | 7 octobre | 1975 |
-| Russie | 30 septembre | 1975 A | 3 octobre | 1976 |
+| Russie* | 30 septembre | 1975 A | 3 octobre | 1976 |
 | Serbie | 15 juillet | 2009 | 15 juillet | 2010 |
 | Slovaquie | 30 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
-| Slovénie | 10 mai | 2001 A | 10 mai | 2002 |
+| Slovénie* | 10 mai | 2001 A | 10 mai | 2002 |
 | Suède | 17 mai | 1973 | 7 octobre | 1975 |
 | Suisse | 20 décembre | 1972 | 7 octobre | 1975 |
 | Suriname | 16 novembre | 1976 S | 25 novembre | 1975 |
@@ -347,8 +350,7 @@ Champ d’application le 3 mai 2013
 | Turquie | 1<sup>er</sup> octobre | 1995 A | 1<sup>er</sup> octobre | 1996 |
 | Ukraine | 7 avril | 2009 A | 7 avril | 2010 |
 | Uruguay | 19 octobre | 1999 A | 19 octobre | 2000 |
-| * | Réserves et déclarations. |  |  |  |
-|  | Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle : www.wipo.int/wipolex/fr ou obtenus à la Direction <br>du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1975 1813
 [^2]: [RO 1967 908, 1968 1403. RO 1975 1830]

@@ -4,8 +4,8 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Strassburger Abkommen vom 24. März 1971 über die internationale Klassifikation der Erfindungspatente"
 lang: "de"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20130503/de/xml/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20130503-de-xml-1.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20220928/de/xml/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20220928-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1975**1814; BBl **1972** I 705
 
-Amtlicher deutscher Text nach Art. 16 Abs. 2*[^1]*
+Amtlicher deutscher Text nach Art. 16 Abs. 2[^1]
 
 Strassburger Abkommen <br>über die internationale Klassifikation <br>der Erfindungspatente
 
 Abgeschlossen in Strassburg am 24. März 1971 <br>Von der Bundesversammlung genehmigt am 3. Oktober 1972[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1972 <br>In Kraft getreten für die Schweiz am 7. Oktober 1975
 
-(Stand am 3. Mai 2013)
+(Stand am 28. September 2022)
 
 Die Vertragsparteien,
 
@@ -27,7 +27,7 @@ in der Erwägung, dass die weltweite Annahme einer einheitlichen Klassifikation 
 
 in Anerkennung der Bedeutung des Europäischen Übereinkommens vom 19. Dezember 1954[^3] über die Internationale Patentklassifikation, aufgrund dessen der Europarat die Internationale Klassifikation für Erfindungspatente erstellt hat;
 
-im Hinblick auf den weltweiten Nutzen dieser Klassifikation und ihre Bedeutung für alle Vertragsländer der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^4] ;
+im Hinblick auf den weltweiten Nutzen dieser Klassifikation und ihre Bedeutung für alle Vertragsländer der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^4];
 
 im Bewusstsein der Bedeutung, die diese Klassifikation für die Entwicklungsländer aufweist, indem sie ihnen den Zugang zu der in ständigem Wachstum begriffenen modernen Technik erleichtert;
 
@@ -274,7 +274,7 @@ Geschehen zu Strassburg am 24. März 1971.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. Mai 2013
+Geltungsbereich am 28. September 2022
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -307,10 +307,9 @@ Geltungsbereich am 3. Mai 2013
 | Korea (Nord-) | 21. November | 2001 B | 21. November | 2002 |
 | Korea (Süd-) | 8. Oktober | 1998 B | 8. Oktober | 1999 |
 | Kroatien | 25. November | 1999 B | 25. November | 2000 |
-| Kuba | 9. November | 1995 B | 9. November | 1996 |
+| Kuba* | 9. November | 1995 B | 9. November | 1996 |
 | Luxemburg* | 6. April | 1976 | 9. April | 1977 |
 | Malawi | 24. Juli | 1995 B | 24. Juli | 1996 |
-| Mazedonien | 30. Mai | 2002 B | 30. Mai | 2003 |
 | Mexiko | 26. Oktober | 2000 B | 26. Oktober | 2001 |
 | Moldau | 1. September | 1997 B | 1. September | 1998 |
 | Monaco* | 10. Juni | 1975 | 13. Juni | 1976 |
@@ -321,30 +320,34 @@ Geltungsbereich am 3. Mai 2013
 | Curaçao | 13. September | 1974 | 7. Oktober | 1975 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 13. September | 1974 | 7. Oktober | 1975 |
 | Sint Maarten | 13. September | 1974 | 7. Oktober | 1975 |
+| Nordmazedonien | 30. Mai | 2002 B | 30. Mai | 2003 |
 | Norwegen* | 30. Januar | 1973 | 7. Oktober | 1975 |
 | Österreich | 3. Juli | 1974 | 7. Oktober | 1975 |
+| Peru* | 18. Juli | 2022 B | 18. Juli | 2023 |
 | Polen | 4. Dezember | 1996 B | 4. Dezember | 1997 |
 | Portugal | 28. April | 1978 B | 1. Mai | 1979 |
 | Rumänien | 31. März | 1998 B | 31. März | 1999 |
-| Russland | 30. September | 1975 B | 3. Oktober | 1976 |
+| Russland* | 30. September | 1975 B | 3. Oktober | 1976 |
+| Saudi-Arabien | 16. Oktober | 2020 B | 16. Oktober | 2021 |
 | Schweden | 17. Mai | 1973 | 7. Oktober | 1975 |
 | Schweiz | 20. Dezember | 1972 | 7. Oktober | 1975 |
 | Serbien | 15. Juli | 2009 | 15. Juli | 2010 |
 | Slowakei | 30. Dezember | 1992 N | 1. Januar | 1993 |
-| Slowenien | 10. Mai | 2001 B | 10. Mai | 2002 |
+| Slowenien* | 10. Mai | 2001 B | 10. Mai | 2002 |
 | Spanien* | 26. November | 1974 | 29. November | 1975 |
 | Surinam | 16. November | 1976 N | 25. November | 1975 |
 | Tadschikistan | 14. Februar | 1994 N | 25. Dezember | 1991 |
 | Trinidad und Tobago | 20. Dezember | 1995 B | 20. Dezember | 1996 |
-| Tschechische Republik | 18. Dezember | 1992 N | 1. Januar | 1993 |
+| Tschechische Republik* | 18. Dezember | 1992 N | 1. Januar | 1993 |
 | Türkei | 1. Oktober | 1995 B | 1. Oktober | 1996 |
 | Turkmenistan | 7. März | 2006 B | 7. März | 2007 |
 | Ukraine | 7. April | 2009 B | 7. April | 2010 |
 | Uruguay | 19. Oktober | 1999 B | 19. Oktober | 2000 |
 | Usbekistan | 12. Oktober | 2001 B | 12. Oktober | 2002 |
+| Vereinigte Arabische Emirate | 17. Februar | 2021 B | 17. Februar | 2022 |
 | Vereinigte Staaten | 21. Dezember | 1973 | 7. Oktober | 1975 |
 | Vereinigtes Königreich* | 26. Mai | 1972 | 7. Oktober | 1975 |
-| * | Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen <br>und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum www.wipo.int/wipolex/fr/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
 [^2]: AS 1975 1813
