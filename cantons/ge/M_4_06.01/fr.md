@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218939/fr"
+version: "2022-09-28"
+source: "https://www.lexfind.ch/tolv/232548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 28 septembre 2022
 
 Règlement d’application de la loi
 sur la pêche
@@ -36,7 +36,7 @@ Art. 1
 Autorité compétente
 1 Le département du territoire(16) (ci-après : département) est chargé de l’application des dispositions de la loi
 sur la pêche, du 20 octobre 1994, et du présent règlement.(11)
-2 Il agit par l'intermédiaire de l’office cantonal de l'eau (17) auquel est rattaché le service du lac, de la renaturation
+2 Il agit par l'intermédiaire de l’office cantonal de l'eau(17) auquel est rattaché le service du lac, de la renaturation
 des cours d'eau et de la pêche (ci-après : service).(13)
 3 Le service collabore avec les gardes de l'environnement, lesquels exercent la fonction de garde-pêche au
 sens de l'article 6 de la loi sur les gardes de l'environnement et autres agents techniques chargés de fonctions
@@ -69,28 +69,31 @@ Permis de pêche
 
 Art. 5
 Pièces à présenter
-1 Les pêcheurs doivent être en mesure de présenter, lors de toute réquisition des agents officiels chargés de la
-surveillance de la pêche :
-a) le permis de pêche constitué par le récépissé postal oblitéré par la poste ou une banque;
+1 Les titulaires d'un droit de pêche doivent être en mesure de présenter, lors de toute réquisition des personnes
+officiellement chargées de la surveillance de la pêche :(18)
+a) le permis de pêche, constitué par le récépissé postal oblitéré par la poste ou une banque, ou le permis de
+pêche numérique;(18)
 Source SILGENEVE PUBLIC, 1
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
-b) le carnet de contrôle;
+b) le carnet de contrôle papier ou numérique;(18)
 c) une pièce d’identité avec photographie.
 2 Pour les titulaires de permis journalier, le permis de pêche fait office de carnet de contrôle.
-Art. 6
-Carnet de contrôle
-1 Le titulaire d'un permis annuel ne peut pêcher sans être porteur d'un carnet de contrôle.(2)
-2 Le pêcheur doit inscrire dans le carnet la date et le secteur du cours d'eau dès le début de l'action de pêche,
-ainsi que lors de tout changement de secteur. Toutes les prises de salmonidés, de perches et de brochets
-doivent être inscrites sur le carnet, immédiatement et correctement, à l’encre indélébile, après chaque capture
-et selon les indications figurant dans le carnet de contrôle.(2)
-3 Le titulaire d’un permis journalier doit inscrire ses prises au dos du permis.
-4 Le titulaire d’un permis est tenu d’inscrire dans son carnet, ou au dos du permis si celui-ci est journalier, les
-prises effectuées dans les limites de son quota par des personnes âgées de moins de 14 ans qui
+Art. 6(18) Carnet de contrôle
+1 La personne titulaire d'un permis annuel ne peut pêcher sans être porteuse d'un carnet de contrôle papier ou
+numérique.
+2 La personne titulaire d'un droit de pêche doit inscrire dans le carnet papier ou numérique la date et le secteur
+du cours d'eau dès le début de l'action de pêche, ainsi que lors de tout changement de secteur. Toutes les
+prises de salmonidés, de perches et de brochets doivent être inscrites immédiatement et correctement, sur le
+carnet papier à l’encre indélébile ou dans le carnet numérique, après chaque capture et selon les indications
+figurant dans le carnet de contrôle.
+3 La personne titulaire d’un permis journalier doit inscrire ses prises au dos du permis papier ou dans le permis
+de pêche numérique.
+4 La personne titulaire d’un permis de pêche annuel, mensuel ou journalier est tenue d’inscrire dans son carnet
+les prises effectuées dans les limites de son quota par des personnes âgées de moins de 14 ans qui
 l’accompagnent.
-5 Le carnet de contrôle, comprenant la récapitulation annuelle, correctement rempli, doit être restitué au service
-au moment du renouvellement du permis, mais au plus tard le 30 avril de l'année suivante. (2)
+5 Le carnet de contrôle papier, comprenant la récapitulation annuelle, correctement rempli, doit être restitué au
+service au moment du renouvellement du permis, mais au plus tard le 30 avril de l'année suivante.
 6 La restitution peut s’effectuer par envoi postal.
 Art. 7
 Délivrance des permis
@@ -132,11 +135,12 @@ Art. 10
 Duplicata
 1 En cas de perte, les duplicata des permis et des carnets de contrôle ne peuvent être obtenus qu’une seule
 fois pendant la période de validité du permis et moyennant le paiement d’un émolument de 40 francs.(2)
-2 En ce cas, il est interdit de faire usage du carnet de contrôle original. Si ce dernier est retrouvé, il doit être
-immédiatement remis au service.
 Source SILGENEVE PUBLIC, 2
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
+2 En ce cas, il est interdit de faire usage du carnet de contrôle original. Si ce dernier est retrouvé, il doit être
+
+immédiatement remis au service.
 Art. 11
 Droit de pêche dans les eaux privées
 Dans les eaux privées sans possibilité de communication pour le poisson avec des eaux publiques et sans
@@ -187,9 +191,7 @@ accrochés que par la bouche;
 c) l'emploi, comme appât, de salmonidés, de perches ou d'autres poissons qui n'ont pas atteint la taille légale,
 ainsi que ceux signalés dans l’annexe au présent règlement;
 d) les appâts naturels, à l’exception du ver de terre et du poisson mort, jusqu’au premier samedi de mai, sauf
-dans le Rhône et dans l’Arve;
-e) la nymphe, la mouche noyée ainsi que toute imitation de larve ou de crustacé jusqu’au premier samedi de
-mai, sauf dans le Rhône et dans l’Arve.(14)
+dans le Rhône et dans l’Arve.
 4 Sont prohibés (autres) :
 a) tous procédés, ainsi que l’usage de tous engins destinés à capturer le poisson autrement que par la
 bouche. Toutefois, l’emploi de l’épuisette est autorisé pour retirer de l’eau le poisson déjà ferré; cette
@@ -202,10 +204,10 @@ d) les engins téléguidés.(14)
 5 Aucun pêcheur ne peut se trouver à moins de 50 m d’un cours d’eau ou d’un lac, à l’exception du Léman,
 avec :
 a) un engin de pêche qui ne correspond pas aux dispositions applicables dans cette eau;
-b) un nombre de poissons supérieur à celui qu’il est autorisé à y capturer;
 Source SILGENEVE PUBLIC, 3
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
+b) un nombre de poissons supérieur à celui qu’il est autorisé à y capturer;
 c) des poissons dont la dimension est inférieure à la dimension de capture qui y est prescrite.
 Art. 14(14) Capture des appâts
 1 Tout être vivant, aquatique ou terrestre, servant de pâture aux poissons est considéré comme appât. Les
@@ -272,16 +274,15 @@ l’hameçon est engagé trop profondément dans la gorge.(14)
 2 Si le poisson capturé est nettoyé et vidé au bord de la rivière, il doit être conservé entier.(14)
 3 Les pêcheurs doivent éviter tous les mauvais traitements à l’égard du poisson. Les poissons qui ne sont pas
 gardés vivants dans de l’eau doivent être tués immédiatement afin d’éviter toute agonie.
-4 L’abandon de matériaux et de déchets de toute nature hors des lieux destinés à cet effet est formellement
-interdit.
 Source SILGENEVE PUBLIC, 4
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
-5 Les
+4 L’abandon de matériaux et de déchets de toute nature hors des lieux destinés à cet effet est formellement
 
-poissons capturés accidentellement pendant leur période de protection, ou n’ayant pas atteint leur
+interdit.
+5 Les poissons capturés accidentellement pendant leur période de protection, ou n’ayant pas atteint leur
 longueur minimale, doivent être immédiatement et soigneusement remis à l’eau, morts ou vivants. Il en va de
-même pour les poissons et écrevisses dont la capture est interdite.(14)
+même pour les poissons et écrevisses dont la capture est interdite. (14)
 6 Les poissons qui ne remplissent pas les dispositions de protection et qui sont jugés non viables par le pêcheur
 doivent être immédiatement mis à mort pour abréger leurs souffrances. (14)
 7 Il est interdit de lancer les poissons, que ce soit depuis un pont, une passerelle ou la berge.(14)
@@ -312,7 +313,8 @@ La pêche est ouverte, sous réserve des mesures de protection énoncées aux ar
 uniquement durant les périodes suivantes :
 a) toute l'année dans le Rhône entre la passerelle du Lignon et les bouées situées à l'amont du barrage de
 Verbois, ainsi que de l'aval du pont de la Plaine jusqu'à la sortie du territoire genevois;
-b) du premier samedi de mars au 30 novembre, dans les secteurs 1, 2 et 3 du Rhône et dans l'Arve;
+b) du premier samedi de mars au 30 novembre, dans les secteurs 1, 2 et 3 du Rhône, dans l'Arve et dans
+l'Aire;(18)
 c) du 1er au 31 décembre sur les secteurs 6 et 7 de l’Arve (de la Jonction au pont de Vessy) aux conditions
 énumérées à l'article 21, lettre b, chiffre 2;
 d) du premier samedi de mars au 31 octobre, dans le secteur 4 du Rhône jusqu'au pont de la Plaine;
@@ -320,8 +322,7 @@ e) du premier samedi de mars au 30 septembre, dans toutes les autres rivières, 
 limitrophes mentionnés à la lettre f;
 f) du deuxième samedi de mars au 30 septembre pour tous les secteurs limitrophes avec la France, à
 l'exception du Rhône.
-Art. 19(2)
-Heures de pêche
+Art. 19(2) Heures de pêche
 1 La pêche ne peut débuter qu’une demi-heure avant le lever du soleil et doit se terminer au plus tard une demiheure après le coucher du soleil (selon l’éphéméride). Le jour de l’ouverture défini à l’article 18, lettres b, c et d,
 la pêche est autorisée à partir de 7 h.(6)
 Pêche de nuit
@@ -336,11 +337,11 @@ Art. 20
 Jours de trêve
 1 Durant la période d’ouverture de la pêche, celle-ci est interdite les jours impairs.
 2 Cette interdiction n’est pas applicable :
-a) les samedis, dimanches et jours fériés prévus par la loi sur les jours fériés, du 3 novembre 1951 (VendrediSaint, lundi de Pâques, Ascension, lundi de Pentecôte, 1er août, Jeûne genevois(a));
-b) le 1er mai et le 1er juin;
 Source SILGENEVE PUBLIC, 5
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
+a) les samedis, dimanches et jours fériés prévus par la loi sur les jours fériés, du 3 novembre 1951 (VendrediSaint, lundi de Pâques, Ascension, lundi de Pentecôte, 1er août, Jeûne genevois(a));
+b) le 1er mai et le 1er juin;
 c) dans le Rhône, l’Arve et les tronçons de rivières formant frontière avec un Etat voisin, ces tronçons étant
 délimités en amont et en aval par des écriteaux portant la mention « parcours limitrophe ».
 Art. 21
@@ -394,18 +395,18 @@ du bâtiment des forces motrices,
 b) Arve :
 1° à l’usine de Vessy, dans le secteur dont l’accès est interdit,
 2° depuis l’île située en amont du pont du val d’Arve;
-c) Versoix : dans le canal de la Papeterie qui traverse les bâtiments de la papeterie;(14)
+c) Versoix : dans le canal de la Papeterie qui traverse les bâtiments de la papeterie; (14)
 d) Aire :
 dans le tunnel de l’Aire, du pont Rouge à l’embouchure dans l’Arve;
 e) divers :
 1° dans les canaux et bassins d’élevage, ainsi que dans les ruisseaux ou dérivations de rivières aménagés
 pour la reproduction naturelle,
-2° dans les échelles à poissons, ainsi que 25 m en aval et 25 m en amont de celles-ci; ces distances
-peuvent être matérialisées par des panneaux d’interdiction de la pêche; les échelles à poissons
-concernées sont notamment :
 Source SILGENEVE PUBLIC, 6
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
+2° dans les échelles à poissons, ainsi que 25 m en aval et 25 m en amont de celles-ci; ces distances
+peuvent être matérialisées par des panneaux d’interdiction de la pêche; les échelles à poissons
+concernées sont notamment :
 – sur le Rhône : l’échelle du Seujet et l’échelle de Verbois,
 – sur l’Arve : les 2 échelles du site de Vessy,
 – sur la Versoix : l’échelle Estier et l’échelle du Martinet.(14)
@@ -462,17 +463,17 @@ prescrite.
 au repeuplement, ni à ceux destinés à la consommation et provenant d’une pisciculture.
 
 Chapitre IV
+Art. 31
 
 Protection du milieu piscicole
 
-Art. 31
 Requête
-Les requêtes pour l’obtention des autorisations d’interventions techniques, prévues à l’article 8 de la loi fédérale
-sur la pêche, du 21 juin 1991, doivent être présentées au service en 2 exemplaires et comprendre au moins :
-a) un exposé des motifs;
 Source SILGENEVE PUBLIC, 7
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
+Les requêtes pour l’obtention des autorisations d’interventions techniques, prévues à l’article 8 de la loi fédérale
+sur la pêche, du 21 juin 1991, doivent être présentées au service en 2 exemplaires et comprendre au moins :
+a) un exposé des motifs;
 b) un plan de situation et un plan cadastral;
 c) des plans et coupes des ouvrages projetés;
 d) un concept d’exploitation pour les installations de pisciculture.
@@ -506,7 +507,7 @@ Installations piscicoles cantonales de Richelien
 Le département fixe dans un règlement interne l’utilisation de ces installations.
 Art. 38
 Fonds piscicole
-1 Le 80% du produit des permis de pêche est versé au fonds piscicole. (2)
+1 Le 80% du produit des permis de pêche est versé au fonds piscicole.(2)
 2 Il doit être affecté aux repeuplements en jeunes poissons et aux interventions favorisant le milieu piscicole.
 3 Le service prélève sur le fonds piscicole les montants nécessaires à l’élevage du poisson dans les installations
 cantonales, au perfectionnement des agents chargés de la surveillance de la pêche, à l’acquisition de matériels,
@@ -534,14 +535,14 @@ i) de contraindre les pêcheurs à accoster;
 j) de procéder à tous les contrôles et interventions utiles lors d’atteintes aux eaux.
 
 Chapitre VII
-Art. 40
 
 Dispositions finales et transitoires
-
-Clause abrogatoire
 Source SILGENEVE PUBLIC, 8
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
+
+Art. 40
+Clause abrogatoire
 Le règlement d’application de la loi sur la pêche, du 19 septembre 1988, est abrogé.
 Art. 41
 Entrée en vigueur
@@ -623,8 +624,6 @@ phr. 2;
 a. : 23/1e (d. : 23/1f >> 23/1e)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 8. n.t. : 7/1
-9. n.t. : 9/2b
-10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -656,16 +655,14 @@ vigueur
 
 18.05.2010
 01.12.2010
-27.06.2012
-03.09.2012
 
 18.05.2010
 01.12.2010
-01.11.2012
-03.09.2012
 Source SILGENEVE PUBLIC, 9
 
 rsGE M 4 06.01: Règlement d’application de la loi sur la pêche (RPêche)
+9. n.t. : 9/2b
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 11. n.t. : 1/1, 1/2
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 13. n. : 1/3; n.t. : 1/2, 13/4d
@@ -679,12 +676,18 @@ n.t. : cons., 7/1, 8/2, 13/1, 13/2c, 13/2e,
 15. n.t. : 1/3
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 17. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+18. n.t. : 5/1 phr. 1, 5/1a, 5/1b, 6, 18/b;
+a. : 13/3e
 
+27.06.2012
+03.09.2012
 11.09.2013
 15.05.2014
 25.11.2015
 02.11.2016
 
+01.11.2012
+03.09.2012
 18.09.2013
 15.05.2014
 17.05.2016
@@ -693,9 +696,11 @@ n.t. : cons., 7/1, 8/2, 13/1, 13/2c, 13/2e,
 25.04.2018
 04.09.2018
 18.02.2019
+21.09.2022
 
 01.05.2018
 04.09.2018
 18.02.2019
+28.09.2022
 
 Source SILGENEVE PUBLIC, 10
