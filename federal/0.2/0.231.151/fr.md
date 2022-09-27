@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Traité de l'OMPI du 20 décembre 1996 sur le droit d'auteur (WCT) (avec décl.)"
 short: "WCT"
 lang: "fr"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20210924/fr/xml/fedlex-data-admin-ch-eli-cc-2008-358-20210924-fr-xml-1.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20220928/fr/xml/fedlex-data-admin-ch-eli-cc-2008-358-20220928-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 31 mars 2008
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2008
 
-(Etat le 24 septembre 2021)
+(État le 28 septembre 2022)
 
 Les Parties contractantes,
 
@@ -246,7 +246,7 @@ Il est entendu que l’expression «atteinte à un droit prévu par le présent 
 
 Il est entendu en outre que les Parties contractantes ne se fonderont pas sur cet article pour concevoir ou mettre en œuvre un régime des droits qui ait pour effet d’imposer des formalités non permises en vertu de la Convention de Berne ou du présent traité, interdisant le libre mouvement des marchandises ou empêchant la jouissance des droits reconnus par le présent traité.
 
-Champ d’application le 24 septembre 2021
+Champ d’application le 28 septembre 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -274,8 +274,9 @@ Champ d’application le 24 septembre 2021
 | Cabo Verde | 22 février | 2019 A | 22 mai | 2019 |
 | Canada | 13 mai | 2014 | 13 août | 2014 |
 | Chili | 11 avril | 2001 | 6 mars | 2002 |
-| Chine <sup>a</sup> | 9 mars | 2007 A | 9 juin | 2007 |
+| Chine | 9 mars | 2007 A | 9 juin | 2007 |
 | Hong Kong | 23 septembre | 2008 | 1<sup>er</sup> octobre | 2008 |
+| Macao | 6 août | 2013 | 6 novembre | 2013 |
 | Chypre | 4 août | 2003 A | 4 novembre | 2003 |
 | Colombie | 29 novembre | 2000 | 6 mars | 2002 |
 | Comores | 25 janvier | 2021 A | 25 avril | 2021 |
@@ -300,6 +301,7 @@ Champ d’application le 24 septembre 2021
 | Guinée | 25 février | 2002 A | 25 mai | 2002 |
 | Honduras | 20 février | 2002 A | 20 mai | 2002 |
 | Hongrie | 27 novembre | 1998 | 6 mars | 2002 |
+| Îles Cook | 19 mars | 2019 A | 19 juin | 2019 |
 | Inde | 25 septembre | 2018 A | 25 décembre | 2018 |
 | Indonésie | 5 juin | 1997 | 6 mars | 2002 |
 | Irlande | 14 décembre | 2009 | 14 mars | 2010 |
@@ -330,6 +332,7 @@ Champ d’application le 24 septembre 2021
 | Nouvelle-Zélande | 17 décembre | 2018 A | 17 mars | 2019 |
 | Tokelau | 17 décembre | 2018 | 17 mars | 2019 |
 | Oman | 20 juin | 2005 A | 20 septembre | 2005 |
+| Ouganda | 28 janvier | 2022 A | 28 avril | 2022 |
 | Panama | 17 mars | 1999 | 6 mars | 2002 |
 | Paraguay | 29 novembre | 2000 A | 6 mars | 2002 |
 | Pays-Bas | 14 décembre | 2009 | 14 mars | 2010 |
@@ -342,6 +345,7 @@ Champ d’application le 24 septembre 2021
 | République tchèque | 10 octobre | 2001 A | 6 mars | 2002 |
 | Roumanie | 1<sup>er</sup> février | 2001 | 6 mars | 2002 |
 | Royaume-Uni | 14 décembre | 2009 | 14 mars | 2010 |
+| Gibraltar | 2 mars | 2022 | 17 mai | 2022 |
 | Guernesey | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Île de Man | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Russie | 5 novembre | 2008 A | 5 février | 2009 |
@@ -356,6 +360,7 @@ Champ d’application le 24 septembre 2021
 | Suède | 14 décembre | 2009 | 14 mars | 2010 |
 | Suisse | 31 mars | 2008 | 1<sup>er</sup> juillet | 2008 |
 | Tadjikistan | 5 janvier | 2009 A | 5 avril | 2009 |
+| Thaïlande | 13 juillet | 2022 A | 13 octobre | 2022 |
 | Togo | 21 février | 2003 | 21 mai | 2003 |
 | Trinité-et-Tobago | 28 août | 2008 A | 28 novembre | 2008 |
 | Turquie | 28 août | 2008 A | 28 novembre | 2008 |
@@ -363,7 +368,7 @@ Champ d’application le 24 septembre 2021
 | Union européenne | 14 décembre | 2009 | 14 mars | 2010 |
 | Uruguay | 5 mars | 2009 | 5 juin | 2009 |
 | Vanuatu | 6 mai | 2020 A | 6 août | 2020 |
-| <sup>a</sup>Le traité ne s’applique pas à Macao. |  |  |  |  |
+| Vietnam | 17 novembre | 2021 A | 17 février | 2022 |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 5 oct. 2007 (RO 2008 2497).
 [^2]: RS 0.231.15
