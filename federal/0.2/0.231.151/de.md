@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "WIPO-Urheberrechtsvertrag vom 20. Dezember 1996 (WCT) (mit Erkl.)"
 short: "WCT"
 lang: "de"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20210924/de/xml/fedlex-data-admin-ch-eli-cc-2008-358-20210924-de-xml-1.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20220928/de/xml/fedlex-data-admin-ch-eli-cc-2008-358-20220928-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 24. September 2021)
+(Stand am 28. September 2022)
 
 Die Vertragsparteien,
 
@@ -246,7 +246,7 @@ Der Verweis auf die «Verletzung eines durch diesen Vertrag oder die Berner Übe
 
 Die Vertragsparteien können sich nicht auf diesen Artikel berufen, um Verwertungssysteme zu entwerfen oder einzuführen, die Förmlichkeiten vorschreiben, die nach der Berner Übereinkunft oder diesem Vertrag nicht zulässig sind und den freien Warenverkehr unterbinden oder den Genuss von Rechten verhindern, die dieser Vertrag gewährleistet.
 
-Geltungsbereich am 24. September 2021
+Geltungsbereich am 28. September 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -271,8 +271,10 @@ Geltungsbereich am 24. September 2021
 | Burundi | 12. Januar | 2016 B | 12. April | 2016 |
 | Cabo Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
 | Chile | 11. April | 2001 | 6. März | 2002 |
-| China <sup>a</sup> | 9. März | 2007 B | 9. Juni | 2007 |
+| China | 9. März | 2007 B | 9. Juni | 2007 |
 | Hongkong | 23. September | 2008 | 1. Oktober | 2008 |
+| Macau | 6. August | 2013 | 6. November | 2013 |
+| Cook-Inseln | 19. März | 2019 B | 19. Juni | 2019 |
 | Costa Rica | 23. Mai | 2000 | 6. März | 2002 |
 | Dänemark | 14. Dezember | 2009 | 14. März | 2010 |
 | Färöer | 30. Januar | 2018 | 30. April | 2018 |
@@ -349,10 +351,12 @@ Geltungsbereich am 24. September 2021
 | Spanien | 14. Dezember | 2009 | 14. März | 2010 |
 | St. Lucia | 24. November | 1999 B | 6. März | 2002 |
 | Tadschikistan | 5. Januar | 2009 B | 5. April | 2009 |
+| Thailand | 13. Juli | 2022 B | 13. Oktober | 2022 |
 | Togo | 21. Februar | 2003 | 21. Mai | 2003 |
 | Trinidad und Tobago | 28. August | 2008 B | 28. November | 2008 |
 | Tschechische Republik | 10. Oktober | 2001 B | 6. März | 2002 |
 | Türkei | 28. August | 2008 B | 28. November | 2008 |
+| Uganda | 28. Januar | 2022 B | 28. April | 2022 |
 | Ukraine | 29. November | 2001 B | 6. März | 2002 |
 | Ungarn | 27. November | 1998 | 6. März | 2002 |
 | Uruguay | 5. März | 2009 | 5. Juni | 2009 |
@@ -360,10 +364,11 @@ Geltungsbereich am 24. September 2021
 | Vereinigte Arabische Emirate | 14. April | 2004 B | 14. Juli | 2004 |
 | Vereinigte Staaten | 14. September | 1999 | 6. März | 2002 |
 | Vereinigtes Königreich | 14. Dezember | 2009 | 14. März | 2010 |
+| Gibraltar | 2. März | 2022 | 17. Mai | 2022 |
 | Guernsey | 1. Januar | 2021 | 1. Januar | 2021 |
 | Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
+| Vietnam | 17. November | 2021 B | 17. Februar | 2022 |
 | Zypern | 4. August | 2003 B | 4. November | 2003 |
-| <sup>a</sup> Dieser Vertrag gilt nicht für Macau. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. a des BB vom 5. Okt. 2007 (AS 2008 2497).
 [^2]: SR 0.231.15

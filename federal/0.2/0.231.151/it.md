@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Trattato OMPI del 20 dicembre 1996 sul diritto d'autore (WCT) (con dich.)"
 short: "WCT"
 lang: "it"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20210924/it/xml/fedlex-data-admin-ch-eli-cc-2008-358-20210924-it-xml-1.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20220928/it/xml/fedlex-data-admin-ch-eli-cc-2008-358-20220928-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -20,15 +20,9 @@ Trattato OMPI sul diritto d’autore
 
 (WCT)
 
-Concluso a Ginevra il 20 dicembre 1996
+Concluso a Ginevra il 20 dicembre 1996<br>Approvato dall’Assemblea federale il 5 ottobre 2007[^1]<br>Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008<br>Entrato in vigore per la Svizzera il 1° luglio 2008
 
-Approvato dall’Assemblea federale il 5 ottobre 2007[^1]
-
-Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
-
-Entrato in vigore per la Svizzera il 1° luglio 2008
-
-(Stato 24 settembre 2021)
+(Stato 28 settembre 2022)
 
 Le Parti contraenti,
 
@@ -246,9 +240,9 @@ Resta inteso che l’espressione «qualsiasi violazione dei diritti contemplati 
 
 Resta altresì inteso che le Parti contraenti non potranno avvalersi di questo articolo per ideare e attuare sistemi di gestione dei diritti aventi l’effetto di imporre formalità non ammesse né dalla Convenzione di Berna né dal presente trattato, di ostacolare la libera circolazione delle merci e impedire il godimento dei diritti protetti in forza del trattato.
 
-Campo d’applicazione il 24 settembre 2021
+Campo d’applicazione il 28 settembre 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 9 novembre | 2020 A | 9 febbraio | 2021 |
 | Albania | 6 maggio | 2005 A | 6 agosto | 2005 |
@@ -274,8 +268,9 @@ Campo d’applicazione il 24 settembre 2021
 | Capo Verde | 22 febbraio | 2019 A | 22 maggio | 2019 |
 | Ceca, Repubblica | 10 ottobre | 2001 A | 6 marzo | 2002 |
 | Cile | 11 aprile | 2001 | 6 marzo | 2002 |
-| Cina<sup>a</sup> | 9 marzo | 2007 A | 9 giugno | 2007 |
+| Cina | 9 marzo | 2007 A | 9 giugno | 2007 |
 | Hong Kong | 23 settembre | 2008 | 1° dicembre | 2008 |
+| Macao | 6 agosto | 2013 | 6 novembre | 2013 |
 | Cipro | 4 agosto | 2003 A | 4 novembre | 2003 |
 | Colombia | 29 novembre | 2000 | 6 marzo | 2002 |
 | Comore | 25 gennaio | 2021 A | 25 aprile | 2021 |
@@ -306,6 +301,7 @@ Campo d’applicazione il 24 settembre 2021
 | India | 25 settembre | 2018 A | 25 dicembre | 2018 |
 | Indonesia | 5 giugno | 1997 | 6 marzo | 2002 |
 | Irlanda | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Isole Cook | 19 marzo | 2019 A | 19 giugno | 2019 |
 | Italia | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Kazakstan | 12 agosto | 2004 | 12 novembre | 2004 |
 | Kirghizistan | 10 settembre | 1998 | 6 marzo | 2002 |
@@ -338,13 +334,14 @@ Campo d’applicazione il 24 settembre 2021
 | Portogallo | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Qatar | 28 luglio | 2005 A | 28 ottobre | 2005 |
 | Regno Unito | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Gibilterra | 2 marzo | 2022 | 17 maggio | 2022 |
 | Guernesey | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 1° febbraio | 2001 | 6 marzo | 2002 |
 | Russia | 5 novembre | 2008 A | 5 febbraio | 2009 |
+| Saint Lucia | 24 novembre | 1999 A | 6 marzo | 2002 |
 | San Marino | 2 giugno | 2020 A | 2 settembre | 2020 |
 | São Tomé e Príncipe | 27 gennaio | 2020 A | 27 aprile | 2020 |
-| Saint Lucia | 24 novembre | 1999 A | 6 marzo | 2002 |
 | Senegal | 18 febbraio | 2002 | 18 maggio | 2002 |
 | Serbia | 13 marzo | 2003 A | 13 giugno | 2003 |
 | Singapore | 17 gennaio | 2005 A | 17 aprile | 2005 |
@@ -355,15 +352,17 @@ Campo d’applicazione il 24 settembre 2021
 | Svezia | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Svizzera | 31 marzo | 2008 | 1° luglio | 2008 |
 | Tagikistan | 5 gennaio | 2009 A | 5 aprile | 2009 |
+| Thailandia | 13 luglio | 2022 A | 13 ottobre | 2022 |
 | Togo | 21 febbraio | 2003 | 21 maggio | 2003 |
 | Trinidad e Tobago | 28 agosto | 2008 A | 28 novembre | 2008 |
 | Turchia | 28 agosto | 2008 A | 28 novembre | 2008 |
 | Ucraina | 29 novembre | 2001 A | 6 marzo | 2002 |
+| Uganda | 28 gennaio | 2022 A | 28 aprile | 2022 |
 | Ungheria | 27 novembre | 1998 | 6 marzo | 2002 |
 | Unione europea | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Uruguay | 5 marzo | 2009 | 5 giugno | 2009 |
 | Vanuatu | 6 maggio | 2020 A | 6 agosto | 2020 |
-| <sup>a</sup> Non si applica a Macao. |  |  |  |  |
+| Vietnam | 17 novembre | 2021 A | 17 febbraio | 2022 |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 5 ott. 2008 (RU 2008 2497).
 [^2]: RS 0.231.15
