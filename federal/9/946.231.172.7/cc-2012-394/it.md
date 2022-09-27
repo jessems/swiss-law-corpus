@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2022-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220307/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220307-it-xml-2.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220928/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220928-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 7 marzo 2022)
+dell’8 giugno 2012 (Stato 28 settembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -863,8 +863,6 @@ Allegato 10
 | 9 | 3811 21 00 3811 29 00 3811 90 90 | Inibitori di corrosione Inibitori di corrosione per oli lubrificanti:– contenenti oli di petrolio;– altri; Inibitori di corrosione per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
 | 10 | <br><br> 3811 21 00 3811 29 00 3811 90 90 | Prodotti antigelo per sistemi di alimentazione del carburante (additivi antighiaccio) Prodotti antigelo per sistemi di alimentazione del carburante per oli lubrificanti:– contenenti oli di petrolio;– altri; Prodotti antigelo per sistemi di alimentazione del carburante per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
 
-- [tab]
-
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^3]: Introdotto dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
@@ -897,6 +895,6 @@ Allegato 10
 [^30]: Introdotto dal n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^31]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
 [^32]: RS 514.511
-[^33]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^33]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 [^34]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^35]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+[^35]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/536 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
