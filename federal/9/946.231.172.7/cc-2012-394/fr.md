@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2022-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220307/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220307-fr-xml-2.xml"
+version: "2022-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220928/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220928-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Syrie
 
-du 8 juin 2012 (État le 7 mars 2022)
+du 8 juin 2012 (État le 28 septembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -921,4 +921,4 @@ Annexe 10
 [^32]: RS 514.511
 [^33]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^34]: RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^35]: Cette annexe n’est pas publiée au RO. L’annexe peut être commandée au SECO, secteur Sanctions, Holzi­kofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^35]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/536 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
