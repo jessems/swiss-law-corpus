@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Trattato del 27 ottobre 1994 sul diritto dei marchi (con RE)"
 lang: "it"
-version: "2019-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20190404/it/xml/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20190404-it-xml-1.xml"
+version: "2022-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20220929/it/xml/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20220929-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,11 @@ Testo ufficiale italiano
 
 Trattato sul diritto dei marchi
 
-Concluso a Ginevra il 27 ottobre 1994
-
-Approvato dall’Assemblea federale il 1° ottobre 1996[^1]
-
-Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
+Concluso a Ginevra il 27 ottobre 1994<br>Approvato dall’Assemblea federale il 1° ottobre 1996[^1]<br>Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 4 aprile 2019)
+(Stato 29 settembre 2022)
 
 # Elenco degli articoli
 
@@ -513,7 +509,7 @@ Regolamento d’esecuzione
 - Formulario n. 7 Richiesta di rettifica di errori in registrazioni di marchi o in domande di registrazione di marchi
 - Formulario n. 8 Richiesta di rinnovo di una registrazione
 
-## Regola 1Espressioni abbreviate
+###### Regola 1 Espressioni abbreviate
 
 1) [«Trattato»; articolo]
 
@@ -522,7 +518,7 @@ Regolamento d’esecuzione
 
 2) [Espressioni abbreviate definite nel trattato] Le espressioni definite all’articolo 1 ai fini del trattato hanno lo stesso significato ai fini del regolamento d’esecuzione.
 
-## Regola 2Indicazione del nome e dell’indirizzo
+###### Regola 2 Indicazione del nome e dell’indirizzo
 
 1) [Norme]
 
@@ -540,7 +536,7 @@ Regolamento d’esecuzione
 
 3) [Caratteri da usare] Ogni Parte contraente può richiedere che le indicazioni menzionate ai paragrafi 1) e 2) vengano redatte nei caratteri della lingua usata dall’ufficio.
 
-## Regola 3Precisazioni relative alla domanda
+###### Regola 3 Precisazioni relative alla domanda
 
 1) [Caratteri standard] Se ai sensi dell’articolo 3.1)a)ix), la domanda contiene una dichiarazione, nella quale è espresso il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio della Parte contraente, l’ufficio registra e pubblica il marchio usando tali caratteri standard.
 
@@ -565,11 +561,11 @@ Regolamento d’esecuzione
 
 6) [Termine per la presentazione di una prova relativa all’uso effettivo del marchio] Il termine di cui all’articolo 3.6) non può essere inferiore a sei mesi a decorrere dalla data di accettazione della domanda da parte dell’ufficio della Parte contraente presso il quale essa è stata depositata. Il depositante o il titolare ha diritto a una proroga di questo termine, su riserva delle condizioni previste dalla legislazione di tale Parte contraente per periodi di almeno sei mesi ciascuno, fermo restando che la durata totale della proroga deve essere di almeno due anni e mezzo.
 
-## Regola 4Precisazioni relative alla nomina di un rappresentante
+###### Regola 4 Precisazioni relative alla nomina di un rappresentante
 
 Il termine menzionato all’articolo 4.3)d), è calcolato a decorrere dalla data di ricevimento della comunicazione citata in tale articolo tramite l’ufficio della Parte contraente interessata e non è inferiore ad un mese se l’indirizzo della persona, a nome della quale è fatta la comunicazione, si trova sul territorio di tale Parte contraente ed è di almeno due mesi se tale indirizzo si trova fuori dal territorio di tale Parte contraente.
 
-## Regola 5Precisazioni relative alla data di deposito
+###### Regola 5 Precisazioni relative alla data di deposito
 
 1) Se la domanda, al momento del ricevimento da parte dell’ufficio, non adempie ad una qualsiasi delle condizioni applicabili indicate all’articolo 5.1)a) o 2)a), l’ufficio invita senza indugio il depositante ad adempiere a tale condizione entro un termine indicato nell’invito, che è di almeno un mese a decorrere dalla data dell’invito se l’indirizzo del depositante si trova nel territorio della Parte contraente interessata, e di almeno due mesi se l’indirizzo del depositante si trova fuori dal territorio della Parte contraente interessata. L’osservanza all’invito può essere soggetta al pagamento di una tassa speciale. Anche se l’ufficio non invia l’invito menzionato, le condizioni citate rimangono valide.
 
@@ -584,7 +580,7 @@ Il termine menzionato all’articolo 4.3)d), è calcolato a decorrere dalla data
 
 4) [Uso del telefax] Se una Parte contraente permette il deposito di una domanda per telefax e la domanda è depositata per telefax, la data di ricevimento della comunicazione effettuata per telefax da parte dell’ufficio di tale Parte contraente costituisce la data di ricevimento della domanda, fermo restando che tale Parte contraente può richiedere che l’originale di questa domanda pervenga all’ufficio entro un termine che non può essere inferiore a un mese, a decorrere dal giorno in cui tale ufficio ha ricevuto la comunicazione per telefax.
 
-## Regola 6Precisazioni relative alla firma
+###### Regola 6 Precisazioni relative alla firma
 
 1) [Persone giuridiche] Se una comunicazione viene firmata a nome di una persona giuridica, ogni Parte contraente può richiedere che la firma o il sigillo della persona fisica che firma o il cui sigillo è usato, sia accompagnato dall’indicazione in lettere del cognome o del nome principale e del o dei nomi personali o nomi secondari di questa persona, oppure, se detta persona lo preferisce, da uno dei nomi da essa usati abitualmente.
 
@@ -592,7 +588,7 @@ Il termine menzionato all’articolo 4.3)d), è calcolato a decorrere dalla data
 
 3) [Data] Ogni Parte contraente può richiedere che una firma o un sigillo sia accompagnato dall’indicazione della data in cui è stata apposta la firma o il sigillo. Se tale indicazione è richiesta ma non è stata fornita, la data che si reputa essere quella in cui è stata apposta la firma o il sigillo, è quella del giorno in cui la comunicazione con la firma o il sigillo è arrivata all’ufficio o, se la Parte contraente lo permette, una data anteriore a quest’ultima data.
 
-## Regola 7Modo d’identificazione di una domanda in mancanza del suo numero
+###### Regola 7 Modo d’identificazione di una domanda in mancanza del suo numero
 
 1) [Modo d’identificazione] Se viene richiesto che una domanda sia identificata dal suo numero e che questa domanda non ha ancora il numero o che il suo numero non è ancora conosciuto dal depositante o dal suo rappresentante, l’indicazione o la presentazione di uno degli elementi seguenti è considerata sufficiente all’identificazione di tale domanda:
 
@@ -602,7 +598,7 @@ Il termine menzionato all’articolo 4.3)d), è calcolato a decorrere dalla data
 
 2) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere l’adempimento di condizioni differenti da quelle menzionate al paragrafo 1) per l’identificazione di una domanda, nel caso che questa non abbia ancora un numero o che il suo numero non sia ancora conosciuto dal depositante o dal suo rappresentante.
 
-## Regola 8Precisazioni relative alla durata e al rinnovo
+###### Regola 8 Precisazioni relative alla durata e al rinnovo
 
 Ai fini dell’articolo 13.1)c), il periodo durante il quale la richiesta di rinnovo può essere presentata e la tassa di rinnovo pagata, inizia almeno sei mesi prima della data in cui il rinnovo dev’essere effettuato e termina al più presto sei mesi dopo questa data. Se la richiesta di rinnovo viene presentata, o se le tasse di rinnovo vengono pagate dopo la data in cui il rinnovo dev’essere effettuato, ogni Parte contraente può far dipendere il rinnovo dal pagamento di una tassa supplementare.
 
@@ -1185,7 +1181,7 @@ Numero di riferimento del rappresentante:[^60]
 
 (Formulario n. 8, pag. 3)
 
-- **7.** **Persona, diversa dal titolare o dal rappresentante del titolare, la quale d****e****posita la presente richiesta di rinnovo**
+- **7.** **Persona, diversa dal titolare o dal rappresentante del titolare, la quale deposita la presente richiesta di rinnovo**
 - *Importante:*
 - una persona che non è il titolare o il rappresentante del titolare può depositare una richiesta di rinnovo solamente se la Parte contraente interessata vi acconsente. Di conseguenza, il presente punto non può essere completato se la Parte contraente, il cui ufficio è l’ufficio indicato alla prima pagina della presente richiesta di rinnovo, non acconsente che una richiesta di rinnovo sia depositata da una persona diversa dal titolare o dal rappresentante del titolare.
   - ◻ Barrare questa casella se la presente richiesta di rinnovo viene depositata da una persona diversa dal titolare o dal rappresentante del titolare.
@@ -1213,9 +1209,9 @@ Numero di riferimento del rappresentante:[^60]
 - **10.** **Fogli supplementari**
   - ◻ Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
-Campo d’applicazione il 4 aprile 2019
+Campo d’applicazione il 29 settembre 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 21 ottobre | 1997 A | 21 gennaio | 1998 |
 | Bahrein | 18 dicembre | 2006 A | 18 marzo | 2007 |
@@ -1257,6 +1253,7 @@ Campo d’applicazione il 4 aprile 2019
 | Panama | 7 giugno | 2012 A | 7 settembre | 2012 |
 | Perù | 6 agosto | 2009 A | 6 novembre | 2009 |
 | Regno Unito | 1° maggio | 1996 | 1° agosto | 1996 |
+| Gibilterra | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | [tab] Man, Isola di | 1° maggio | 1996 | 1° agosto | 1996 |
 | Romania | 28 aprile | 1998 A | 28 luglio | 1998 |
 | Russia | 11 febbraio | 1998 | 11 maggio | 1998 |
@@ -1272,7 +1269,7 @@ Campo d’applicazione il 4 aprile 2019
 | Ucraina | 30 gennaio | 1996 | 1° agosto | 1996 |
 | Ungheria | 26 agosto | 1998 | 26 novembre | 1998 |
 | Uzbekistan | 4 giugno | 1998 A | 4 settembre | 1998 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Possono essere consultate sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/treaties/fr/ oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1997 2284; FF 1996 II 1273 Art. 1 cpv. 1 lett. b del DCF del 1° ott. 1996 (RU 1997 2283).
 [^2]: RS 0.232.04
