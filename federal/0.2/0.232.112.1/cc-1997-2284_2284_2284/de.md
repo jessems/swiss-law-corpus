@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Markenrechtsvertrag vom 27. Oktober 1994 (mit Ausführungsordnung)"
 lang: "de"
-version: "2019-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20190404/de/xml/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20190404-de-xml-1.xml"
+version: "2022-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20220929/de/xml/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20220929-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Markenrechtsvertrag
 
 Abgeschlossen in Genf am 27. Oktober 1994 <br>Von der Bundesversammlung genehmigt am 1. Oktober 1996[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997 <br>In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 4. April 2019)
+(Stand am 29. September 2022)
 
 # Verzeichnis der Artikel
 
@@ -530,38 +530,38 @@ Regel 8: Einzelheiten bezüglich Laufzeit und Verlängerung
 | Formblatt Nr. 7: | Antrag auf Berichtigung von Fehlern in Eintragung(en) und/oder Anmeldung(en) zur Eintragung von Marken |
 | Formblatt Nr. 8: | Antrag auf Verlängerung einer Eintragung |
 
-## Regel 1Abkürzungen
+###### Regel 1 Abkürzungen
 
-(1) [«Vertrag»; «Artikel»]
+<sup>(1)</sup> [«Vertrag»; «Artikel»]
 
 - a) In dieser Ausführungsordnung bezeichnet das Wort «Vertrag» den Markenrechtsvertrag.
 - b) In dieser Ausführungsordnung verweist das Wort «Artikel» auf den jeweils bezeichneten Artikel des Vertrags.
 
-(2) [Im Vertrag definierte Abkürzungen] Die in Artikel 1 für die Zwecke des Vertrags definierten Abkürzungen haben für die Zwecke der Ausführungsordnung dieselbe Bedeutung.
+<sup>(2)</sup> [Im Vertrag definierte Abkürzungen] Die in Artikel 1 für die Zwecke des Vertrags definierten Abkürzungen haben für die Zwecke der Ausführungsordnung dieselbe Bedeutung.
 
-## Regel 2Angabe von Namen und Anschriften
+###### Regel 2 Angabe von Namen und Anschriften
 
-(1) [Namen]
+<sup>(1)</sup> [Namen]
 
 - a) Ist der Name einer Person anzugeben, so kann jede Vertragspartei verlangen,
   - i) dass bei einer natürlichen Person als Name der Familienname oder der Hauptname und der Vor- oder Beiname beziehungsweise die Vor- oder Beinamen der Person, oder, nach Wahl dieser Person, der Name oder die Namen, die von der betreffenden Person üblicherweise benutzt werden, anzugeben sind;
   - ii) dass bei einer juristischen Person als Name die volle amtliche Bezeichnung der juristischen Person anzugeben ist.
 - b) Ist der Name eines Vertreters anzugeben, bei dem es sich um eine Kanzlei oder Kanzleigemeinschaft handelt, so erkennt jede Vertragspartei als Namensangabe die Bezeichnung an, welche die Kanzlei oder Kanzleigemeinschaft üblicherweise benutzt.
 
-(2) [Anschriften]
+<sup>(2)</sup> [Anschriften]
 
 - a) Ist die Anschrift einer Person anzugeben, so kann jede Vertragspartei verlangen, dass die Anschrift in einer Weise angegeben wird, die den üblichen Erfordernissen für eine schnelle Postzustellung an die angegebene Anschrift entspricht, und in jedem Fall die massgeblichen Verwaltungseinheiten, gegebenenfalls einschliesslich der Haus- oder Gebäudenummer, enthält.
 - b) Erfolgt eine an das Amt einer Vertragspartei gerichtete Mitteilung im Namen von zwei oder mehr Personen mit unterschiedlichen Anschriften, so kann die Vertragspartei verlangen, dass in der betreffenden Mitteilung eine einzige Anschrift als Anschrift für den Schriftwechsel angegeben wird.
 - c) Die Angabe einer Anschrift kann eine Telefon- und eine Telefaxnummer sowie für die Zwecke des Schriftwechsels eine von der unter Buchstabe a angegebenen Anschrift abweichende Anschrift enthalten.
 - d) Die Buchstaben a und c gelten sinngemäss für die Zustellungsanschriften.
 
-(3) [Zu benutzende Schrift] Jede Vertragspartei kann verlangen, dass die in den Absätzen 1 und 2 genannten Angaben in der von dem Amt benutzten Schrift gemacht werden.
+<sup>(3)</sup> [Zu benutzende Schrift] Jede Vertragspartei kann verlangen, dass die in den Absätzen 1 und 2 genannten Angaben in der von dem Amt benutzten Schrift gemacht werden.
 
-## Regel 3Einzelheiten bezüglich der Anmeldung
+###### Regel 3 Einzelheiten bezüglich der Anmeldung
 
-(1) [Übliche Schriftzeichen] Enthält die Anmeldung eine Erklärung nach Artikel 3 Absatz 1 Buchstabe a Ziffer ix dahin gehend, dass auf Wunsch des Anmelders die Marke in den von dem Amt der Vertragspartei benutzten üblichen Schriftzeichen eingetragen und veröffentlicht wird, so wird das Amt die Marke in diesen üblichen Schriftzeichen eintragen und veröffentlichen.
+<sup>(1)</sup> [Übliche Schriftzeichen] Enthält die Anmeldung eine Erklärung nach Artikel 3 Absatz 1 Buchstabe a Ziffer ix dahin gehend, dass auf Wunsch des Anmelders die Marke in den von dem Amt der Vertragspartei benutzten üblichen Schriftzeichen eingetragen und veröffentlicht wird, so wird das Amt die Marke in diesen üblichen Schriftzeichen eintragen und veröffentlichen.
 
-(2) [Anzahl der Wiedergaben]
+<sup>(2)</sup> [Anzahl der Wiedergaben]
 
 - a)
   Enthält die Anmeldung keine Erklärung dahin gehend, dass auf Wunsch des Anmelders Farbe als unterscheidendes Merkmal der Marke beansprucht wird, so darf eine Vertragspartei nicht mehr als folgendes verlangen:
@@ -569,7 +569,7 @@ Regel 8: Einzelheiten bezüglich Laufzeit und Verlängerung
   - ii) eine Wiedergabe der Marke in Schwarzweiss, wenn die Anmeldung eine Erklärung dahin gehend enthält, dass auf Wunsch des Anmelders die Marke in den von dem Amt der Vertragspartei benutzten üblichen Schriftzeichen einzutragen und zu veröffentlichen ist.
 - b) Enthält die Anmeldung eine Erklärung dahin gehend, dass auf Wunsch des Anmelders Farbe als unterscheidendes Merkmal der Marke beansprucht wird, so darf eine Vertragspartei nicht mehr als fünf Wiedergaben der Marke in Schwarzweiss und fünf Wiedergaben der Marke in Farbe verlangen.
 
-(3) [Wiedergabe einer dreidimensionalen Marke]
+<sup>(3)</sup> [Wiedergabe einer dreidimensionalen Marke]
 
 - a) Enthält die Anmeldung eine Erklärung nach Artikel 3 Absatz 1 Buchstabe a Ziffer xi dahin gehend, dass es sich bei der Marke um eine dreidimensionale Marke handelt, so besteht die Wiedergabe der Marke aus einer zweidimensionalen graphischen oder photographischen Wiedergabe.
 - b) Die nach Buchstabe a vorgelegte Wiedergabe kann nach Wahl des Anmelders aus einer einzigen Ansicht der Marke oder aus mehreren verschiedenen Ansichten der Marke bestehen.
@@ -577,50 +577,52 @@ Regel 8: Einzelheiten bezüglich Laufzeit und Verlängerung
 - d) Ist das Amt der Auffassung, dass die unter Buchstabe c bezeichneten verschiedenen Ansichten und/oder die dort genannte Beschreibung der Marke in Worten die Einzelheiten der dreidimensionalen Marke immer noch nicht ausreichend wiedergeben, so kann es den Anmelder auffordern, innerhalb einer angemessenen, in der Aufforderung festgesetzten Frist ein Muster der Marke vorzulegen.
 - e) Absatz 2 Buchstabe a Ziffer i und Buchstabe b gilt sinngemäss.
 
-(4) [Transliteration der Marke] Besteht die Marke ganz oder teilweise aus einer anderen als der von dem Amt benutzten Schrift oder aus anderen als den von dem Amt benutzten Ziffern, so kann für die Zwecke des Artikels 3 Absatz 1 Buchstabe a Ziffer xiii eine Transliteration dieser Schrift und dieser Ziffern in die von dem Amt benutzte Schrift und in die von dem Amt benutzten Ziffern verlangt werden.
+<sup>(4)</sup> [Transliteration der Marke] Besteht die Marke ganz oder teilweise aus einer anderen als der von dem Amt benutzten Schrift oder aus anderen als den von dem Amt benutzten Ziffern, so kann für die Zwecke des Artikels 3 Absatz 1 Buchstabe a Ziffer xiii eine Transliteration dieser Schrift und dieser Ziffern in die von dem Amt benutzte Schrift und in die von dem Amt benutzten Ziffern verlangt werden.
 
-(5) [Übersetzung der Marke] Besteht die Marke ganz oder teilweise aus einem Wort oder aus Wörtern in einer anderen als der von dem Amt zugelassenen Sprache oder einer der von dem Amt zugelassenen Sprachen, so kann für die Zwecke des Artikels 3 Absatz 1 Buchstabe a Ziffer xiv eine Übersetzung dieses Wortes oder dieser Wörter in die zugelassene Sprache oder eine der zugelassenen Sprachen verlangt werden.
+<sup>(5)</sup> [Übersetzung der Marke] Besteht die Marke ganz oder teilweise aus einem Wort oder aus Wörtern in einer anderen als der von dem Amt zugelassenen Sprache oder einer der von dem Amt zugelassenen Sprachen, so kann für die Zwecke des Artikels 3 Absatz 1 Buchstabe a Ziffer xiv eine Übersetzung dieses Wortes oder dieser Wörter in die zugelassene Sprache oder eine der zugelassenen Sprachen verlangt werden.
 
-(6) [Frist für die Vorlage des Nachweises über die tatsächliche Benutzung der Marke] Die in Artikel 3 Absatz 6 genannte Frist darf nicht weniger als sechs Monate betragen, gerechnet ab dem Datum der Zulassung der Anmeldung durch das Amt der Vertragspartei, bei dem die Anmeldung eingereicht wurde. Der Anmelder oder der Inhaber hat nach Massgabe der im Recht dieser Vertragspartei vorgesehenen Voraussetzungen Anspruch auf Verlängerung dieser Frist um einen Zeitraum von jeweils mindestens sechs Monaten bis zu einer Gesamtverlängerung von mindestens zweieinhalb Jahren.
+<sup>(6)</sup> [Frist für die Vorlage des Nachweises über die tatsächliche Benutzung der Marke] Die in Artikel 3 Absatz 6 genannte Frist darf nicht weniger als sechs Monate betragen, gerechnet ab dem Datum der Zulassung der Anmeldung durch das Amt der Vertragspartei, bei dem die Anmeldung eingereicht wurde. Der Anmelder oder der Inhaber hat nach Massgabe der im Recht dieser Vertragspartei vorgesehenen Voraussetzungen Anspruch auf Verlängerung dieser Frist um einen Zeitraum von jeweils mindestens sechs Monaten bis zu einer Gesamtverlängerung von mindestens zweieinhalb Jahren.
 
-## Regel 4Einzelheiten bezüglich der Vertretung
+###### Regel 4 Einzelheiten bezüglich der Vertretung
 
 Die in Artikel 4 Absatz 3 Buchstabe d genannte Frist wird ab dem Datum des Eingangs der in jenem Artikel genannten Mitteilung bei dem Amt der betreffenden Vertragspartei gerechnet und beträgt mindestens einen Monat, wenn sich die Anschrift der Person, in deren Namen die Mitteilung erfolgt, im Gebiet dieser Vertragspartei befindet, und beträgt mindestens zwei Monate, wenn sich die Anschrift ausserhalb des Gebiets dieser Vertragspartei befindet.
 
-## Regel 5Einzelheiten bezüglich des Anmeldedatums
+###### Regel 5 Einzelheiten bezüglich des Anmeldedatums
 
-(1) [Verfahren im Fall der Nichterfüllung von Erfordernissen] Erfüllt die Anmeldung zum Zeitpunkt ihres Eingangs bei dem Amt eines der anzuwendenden Erfordernisse des Artikels 5 Absatz 1 Buchstabe a oder Absatz 2 Buchstabe a nicht, so fordert das Amt den Anmelder umgehend auf, diese Erfordernisse innerhalb einer in der Aufforderung angegebenen Frist zu erfüllen, die mindestens einen Monat ab dem Datum der Aufforderung beträgt, wenn sich die Anschrift des Anmelders im Gebiet der betreffenden Vertragspartei befindet, und mindestens zwei Monate, wenn sich die Anschrift des Anmelders ausserhalb des Gebiets der betreffenden Vertragspartei befindet. Die Befolgung der Aufforderung kann der Zahlung einer besonderen Gebühr unterworfen werden. Selbst wenn das Amt es unterlässt, die genannte Aufforderung zu übersenden, so bleiben die genannten Erfordernisse unberührt.
+<sup>(1)</sup> [Verfahren im Fall der Nichterfüllung von Erfordernissen] Erfüllt die Anmeldung zum Zeitpunkt ihres Eingangs bei dem Amt eines der anzuwendenden Erfordernisse des Artikels 5 Absatz 1 Buchstabe a oder Absatz 2 Buchstabe a nicht, so fordert das Amt den Anmelder umgehend auf, diese Erfordernisse innerhalb einer in der Aufforderung angegebenen Frist zu erfüllen, die mindestens einen Monat ab dem Datum der Aufforderung beträgt, wenn sich die Anschrift des Anmelders im Gebiet der betreffenden Vertragspartei befindet, und mindestens zwei Monate, wenn sich die Anschrift des Anmelders ausserhalb des Gebiets der betreffenden Vertragspartei befindet. Die Befolgung der Aufforderung kann der Zahlung einer besonderen Gebühr unterworfen werden. Selbst wenn das Amt es unterlässt, die genannte Aufforderung zu übersenden, so bleiben die genannten Erfordernisse unberührt.
 
-(2) [Anmeldedatum im Fall einer Berichtigung] Kommt der Anmelder innerhalb der in der Aufforderung angegebenen Frist der in Absatz 1 genannten Aufforderung nach und entrichtet er eine etwa erforderliche besondere Gebühr, so gilt als Anmeldedatum das Datum des Tages, an dem alle in Artikel 5 Absatz 1 Buchstabe a genannten erforderlichen Angaben und Bestandteile bei dem Amt eingegangen sind und gegebenenfalls die in Artikel 5 Absatz 2 Buchstabe a genannte erforderliche Gebühr an das Amt entrichtet worden ist. Anderenfalls wird die Anmeldung als nicht eingereicht betrachtet.
+<sup>(2)</sup> [Anmeldedatum im Fall einer Berichtigung] Kommt der Anmelder innerhalb der in der Aufforderung angegebenen Frist der in Absatz 1 genannten Aufforderung nach und entrichtet er eine etwa erforderliche besondere Gebühr, so gilt als Anmeldedatum das Datum des Tages, an dem alle in Artikel 5 Absatz 1 Buchstabe a genannten erforderlichen Angaben und Bestandteile bei dem Amt eingegangen sind und gegebenenfalls die in Artikel 5 Absatz 2 Buchstabe a genannte erforderliche Gebühr an das Amt entrichtet worden ist. Anderenfalls wird die Anmeldung als nicht eingereicht betrachtet.
 
-(3) [Eingangsdatum] Jeder Vertragspartei steht es frei zu bestimmen, unter welchen Umständen der Eingang eines Schriftstücks oder die Zahlung einer Gebühr als Eingang bei dem Amt oder Zahlung an das Amt gilt, wenn das Schriftstück oder die Zahlung tatsächlich eingegangen ist
+<sup>(3)</sup> [Eingangsdatum] Jeder Vertragspartei steht es frei zu bestimmen, unter welchen Umständen der Eingang eines Schriftstücks oder die Zahlung einer Gebühr als Eingang bei dem Amt oder Zahlung an das Amt gilt, wenn das Schriftstück oder die Zahlung tatsächlich eingegangen ist
 
 - i) bei einer Zweigstelle oder Dienststelle des Amtes,
 - ii) bei einem nationalen Amt für das Amt der Vertragspartei, soweit es sich bei der Vertragspartei um eine in Artikel 19 Absatz 1 Ziffer ii bezeichnete zwischenstaatliche Organisation handelt,
 - iii) bei einem amtlichen Postdienst,
 - iv) bei einem von der Vertragspartei angegebenen anderen Zustellungsdienst als dem amtlichen Postdienst.
 
-(4) [Benutzung von Telefax] Gestattet eine Vertragspartei die Einreichung einer Anmeldung durch Telefax und wird die Anmeldung durch Telefax eingereicht, so stellt das Datum des Eingangs des Telefaxes bei dem Amt der Vertragspartei das Datum des Eingangs der Anmeldung dar; die betreffende Vertragspartei kann jedoch verlangen, dass das Original dieser Anmeldung innerhalb einer Frist von mindestens einem Monat nach dem Datum bei ihr eingeht, zu dem das Telefax bei dem betreffenden Amt eingegangen ist.
+<sup>(4)</sup> [Benutzung von Telefax] Gestattet eine Vertragspartei die Einreichung einer Anmeldung durch Telefax und wird die Anmeldung durch Telefax eingereicht, so stellt das Datum des Eingangs des Telefaxes bei dem Amt der Vertragspartei das Datum des Eingangs der Anmeldung dar; die betreffende Vertragspartei kann jedoch verlangen, dass das Original dieser Anmeldung innerhalb einer Frist von mindestens einem Monat nach dem Datum bei ihr eingeht, zu dem das Telefax bei dem betreffenden Amt eingegangen ist.
 
-## Regel 6Einzelheiten bezüglich der Unterschrift
+###### Regel 6 Einzelheiten bezüglich der Unterschrift
 
-(1) [Juristische Personen] Wird eine Mitteilung im Namen einer juristischen Person unterschrieben, so kann jede Vertragspartei verlangen, dass der Unterschrift oder dem Siegel der natürlichen Person, die unterschreibt oder deren Siegel benutzt wird, eine Angabe des Familien- oder Hauptnamens und des Vor- oder Beinamens oder der Vor- oder Beinamen dieser Person oder, nach Wahl dieser Person, des Namens oder der Namen, den oder die diese Person üblicherweise benutzt, in Buchstaben beigefügt wird.
+<sup>(1)</sup> [Juristische Personen] Wird eine Mitteilung im Namen einer juristischen Person unterschrieben, so kann jede Vertragspartei verlangen, dass der Unterschrift oder dem Siegel der natürlichen Person, die unterschreibt oder deren Siegel benutzt wird, eine Angabe des Familien- oder Hauptnamens und des Vor- oder Beinamens oder der Vor- oder Beinamen dieser Person oder, nach Wahl dieser Person, des Namens oder der Namen, den oder die diese Person üblicherweise benutzt, in Buchstaben beigefügt wird.
 
-(2) [Mitteilung durch Telefax] Die in Artikel 8 Absatz 2 Buchstabe b genannte Frist darf nicht weniger als einen Monat ab dem Datum des Eingangs einer Übermittlung durch Telefax betragen.
+<sup>(2)</sup> [Mitteilung durch Telefax] Die in Artikel 8 Absatz 2 Buchstabe b genannte Frist darf nicht weniger als einen Monat ab dem Datum des Eingangs einer Übermittlung durch Telefax betragen.
 
-(3) [Datum] Jede Vertragspartei kann verlangen, dass einer Unterschrift oder einem Siegel eine Angabe über das Datum des Tages beigefügt wird, an dem die Unterschriftsleistung oder das Anbringen des Siegels erfolgte. Wird diese Angabe verlangt, ist aber nicht beigebracht worden, so gilt das Datum des Tages, an dem die Mitteilung mit der Unterschrift oder dem Siegel bei dem Amt eingegangen ist, als das Datum der Unterschriftsleistung oder des Anbringens des Siegels, beziehungsweise ein früheres Datum, sofern die Vertragspartei dies gestattet.
+<sup>(3)</sup> [Datum] Jede Vertragspartei kann verlangen, dass einer Unterschrift oder einem Siegel eine Angabe über das Datum des Tages beigefügt wird, an dem die Unterschriftsleistung oder das Anbringen des Siegels erfolgte. Wird diese Angabe verlangt, ist aber nicht beigebracht worden, so gilt das Datum des Tages, an dem die Mitteilung mit der Unterschrift oder dem Siegel bei dem Amt eingegangen ist, als das Datum der Unterschriftsleistung oder des Anbringens des Siegels, beziehungsweise ein früheres Datum, sofern die Vertragspartei dies gestattet.
 
-## Regel 7Bezeichnung einer Anmeldung bei fehlender Anmeldenummer
+###### Regel 7 Bezeichnung einer Anmeldung bei fehlender Anmeldenummer
 
-(1) [Art der Bezeichnung] Wird verlangt, eine Anmeldung anhand ihrer Anmeldenummer zu bezeichnen, ist eine solche Nummer aber noch nicht erteilt oder dem Anmelder oder seinem Vertreter nicht bekannt, so gilt die Anmeldung als bezeichnet, wenn folgendes vorgelegt wird:
+<sup>(1)</sup>
+
+[Art der Bezeichnung] Wird verlangt, eine Anmeldung anhand ihrer Anmeldenummer zu bezeichnen, ist eine solche Nummer aber noch nicht erteilt oder dem Anmelder oder seinem Vertreter nicht bekannt, so gilt die Anmeldung als bezeichnet, wenn folgendes vorgelegt wird:
 
 - i) die von dem Amt gegebenenfalls vergebene vorläufige Anmeldenummer, oder
 - ii) eine Kopie der Anmeldung oder
 - iii) eine Wiedergabe der Marke mit einer Angabe des Datums des Tages, an dem nach bestem Wissen des Anmelders oder des Vertreters die Anmeldung bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder dem Vertreter vergebenes Aktenzeichen.
 
-(2) [Ausschluss anderer Erfordernisse] Eine Vertragspartei darf nicht verlangen, dass andere als die in Absatz 1 bezeichneten Erfordernisse erfüllt werden, um eine Anmeldung zu bezeichnen, wenn deren Anmeldenummer noch nicht erteilt oder dem Anmelder oder seinem Vertreter nicht bekannt ist.
+<sup>(2)</sup> [Ausschluss anderer Erfordernisse] Eine Vertragspartei darf nicht verlangen, dass andere als die in Absatz 1 bezeichneten Erfordernisse erfüllt werden, um eine Anmeldung zu bezeichnen, wenn deren Anmeldenummer noch nicht erteilt oder dem Anmelder oder seinem Vertreter nicht bekannt ist.
 
-## Regel 8Einzelheiten bezüglich Laufzeit und Verlängerung
+###### Regel 8 Einzelheiten bezüglich Laufzeit und Verlängerung
 
 Für die Zwecke des Artikels 13 Absatz 1 Buchstabe c beginnt die Frist, in welcher der Antrag auf Verlängerung gestellt und die Verlängerungsgebühr entrichtet werden kann, mindestens sechs Monate vor dem Tag, an dem die Verlängerung vorzunehmen ist, und endet frühestens sechs Monate nach diesem Tag. Wird der Antrag auf Verlängerung nach dem Tag, an dem die Verlängerung vorzunehmen war, gestellt und/oder wurden die Verlängerungsgebühren nach diesem Tag entrichtet, so kann jede Vertragspartei die Verlängerung von der Zahlung einer Zuschlagsgebühr abhängig machen.
 
@@ -653,8 +655,8 @@ Aktenzeichen des Vertreters:[^5]
 |  | Wohnsitz (Staat): |  |
 |  | Niederlassung (Staat):[^8] |  |
 | 2.5 | Handelt es sich bei dem Anmelder um eine juristische Person, so sind<br>anzugeben |  |
-| [tab] | – deren Rechtsnatur: |  |
-| [tab] | – der Staat sowie gegebenenfalls die Gebietseinheit innerhalb dieses Staates, nach deren Recht die juristische Person gegründet wurde: |  |
+|  | – deren Rechtsnatur: |  |
+|  | – der Staat sowie gegebenenfalls die Gebietseinheit innerhalb dieses Staates, nach deren Recht die juristische Person gegründet wurde: |  |
 | 2.6 | ◻ | Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen Anmelder handelt; in diesem Fall sind sie auf einem Zusatzblatt<br>anzugeben, und für jeden von ihnen sind die unter den Nummern 2.1 oder 2.2, 2.3, 2.4 und 2.5 genannten Angaben zu machen.[^9] |
 | 3. | Vertreter |  |
 | 3.1 | ◻ | Der Anmelder wird nicht vertreten. |
@@ -671,7 +673,7 @@ Aktenzeichen des Vertreters:[^5]
 
 | *(Formblatt Nr. 1, Seite 3)* |  |  |
 |---|---|---|
-| 4. | Zustellungsanschrift**[^11]** |  |
+| 4. | Zustellungsanschrift[^11] |  |
 | 5. | Beanspruchung einer Priorität |  |
 |  | ◻ | Der Anmelder beansprucht hiermit folgende Priorität: |
 | 5.1 | Land (Amt) der Erstanmeldung:[^12] |  |
@@ -687,7 +689,7 @@ Aktenzeichen des Vertreters:[^5]
 
 *(Formblatt Nr. 1, Seite 4)*
 
-| 6. | Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)**[^14]** |  |
+| 6. | Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)[^14] |  |
 |---|---|---|
 |  | ◻ | Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der Ursprungsbehörde) ist (sind) beigefügt. |
 | 7. | Schutz aufgrund einer Zurschaustellung auf einer Ausstellung |  |
@@ -748,7 +750,7 @@ Aktenzeichen der Person, die den Vertreter bestellt:[^21]
 | 1. | Bestellung |
 |---|---|
 |  | Der Unterzeichner bestellt hiermit die unter Nummer 3 bezeichnete Person zu seinem Vertreter. |
-| 2. | Name der Person, die den Vertreter bestellt**[^22]** |
+| 2. | Name der Person, die den Vertreter bestellt[^22] |
 
 *(Formblatt Nr. 2, Seite 2)*
 
@@ -809,8 +811,8 @@ Aktenzeichen des Vertreters:[^26]
 |  | ◻ | Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu machen. |
 | 3. | Inhaber und/oder Anmelder |  |
 | 3.1 | Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine <br>natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^28] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^29] |  |
+|  | a) deren Familien- oder Hauptname:[^28] |  |
+|  | b) deren Vor- oder Beiname(n):[^29] |  |
 | 3.2 | Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine <br>juristische Person, deren volle amtliche Bezeichnung: |  |
 | 3.3 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
@@ -895,8 +897,8 @@ Aktenzeichen des Vertreters:[^33]
 | 4.3.1 | ◻ | Eine Kopie des Schriftstücks, deren Übereinstimmung mit dem <br>Original beglaubigt ist, aus dem die Änderung ersichtlich ist, <br>ist beigefügt. |
 | 5. | Inhaber und/oder Anmelder |  |
 | 5.1 | Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine <br>natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^35] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^36] |  |
+|  | a) deren Familien- oder Hauptname:[^35] |  |
+|  | b) deren Vor- oder Beiname(n):[^36] |  |
 | 5.2 | Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine <br>juristische Person, deren volle amtliche Bezeichnung: |  |
 
 *(Formblatt Nr. 4, Seite 4)*
@@ -914,8 +916,8 @@ Aktenzeichen des Vertreters:[^33]
 | 7. | Zustellungsanschrift des Inhabers und/oder des Anmelders |  |
 | 8. | Neue(r) Inhaber |  |
 | 8.1 | Handelt es sich bei dem neuen Inhaber um eine natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^38] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^39] |  |
+|  | a) deren Familien- oder Hauptname:[^38] |  |
+|  | b) deren Vor- oder Beiname(n):[^39] |  |
 
 *(Formblatt Nr. 4, Seite 5)*
 
@@ -992,8 +994,8 @@ Nur vom Amt auszufüllen
 | 3.3 | ◻ | Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine Anmeldung oder Eintragung genannt wird und der Rechtsübergang bei mindestens einer von ihnen nicht alle angegebenen Waren und/oder Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für jede Anmeldung und/oder Eintragung einzeln anzugeben, ob der Rechtsübergang alle oder nur einige Waren und/oder Dienstleistungen betrifft. Betrifft bei einer Anmeldung oder Eintragung die Änderung nur einige Waren und/oder Dienstleistungen, so sind die Angaben in der unter Nummer 3.2 beschriebenen Weise zu machen. |
 | 4. | Übertragende(r) |  |
 | 4.1 | Handelt es sich bei dem Übertragenden um eine natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^45] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^46] |  |
+|  | a) deren Familien- oder Hauptname:[^45] |  |
+|  | b) deren Vor- oder Beiname(n):[^46] |  |
 | 4.2 | Handelt es sich bei dem Übertragenden um eine juristische Person, deren volle amtliche Bezeichnung: |  |
 | 4.3 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
@@ -1004,8 +1006,8 @@ Nur vom Amt auszufüllen
 |---|---|---|
 | 5. | Erwerber |  |
 | 5.1 | Handelt es sich bei dem Erwerber um eine natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^47] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^48] |  |
+|  | a) deren Familien- oder Hauptname:[^47] |  |
+|  | b) deren Vor- oder Beiname(n):[^48] |  |
 | 5.2 | Handelt es sich bei dem Erwerber um eine juristische Person, deren volle amtliche Bezeichnung: |  |
 | 5.3 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
@@ -1054,8 +1056,8 @@ Nur vom Amt auszufüllen
 | 3.3 | ◻ | Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine Anmeldung oder Eintragung genannt wird und der Rechtsübergang bei mindestens einer von ihnen nicht alle angegebenen Waren und/oder Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für jede Anmeldung und/oder Eintragung einzeln anzugeben, ob der Rechtsübergang alle oder nur einige Waren und/oder Dienstleistungen betrifft. Betrifft bei einer Anmeldung oder Eintragung die Änderung nur einige Waren und/oder Dienstleistungen, so sind die Angaben in der unter Nummer 3.2 beschriebenen Weise zu machen. |
 | 4. | Übertragende(r) |  |
 | 4.1 | Handelt es sich bei dem Übertragenden um eine natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^50] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^51] |  |
+|  | a) deren Familien- oder Hauptname:[^50] |  |
+|  | b) deren Vor- oder Beiname(n):[^51] |  |
 | 4.2 | Handelt es sich bei dem Übertragenden um eine juristische Person, deren volle amtliche Bezeichnung: |  |
 | 4.3 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
@@ -1066,8 +1068,8 @@ Nur vom Amt auszufüllen
 |---|---|---|
 | 5. | Erwerber |  |
 | 5.1 | Handelt es sich bei dem Erwerber um eine natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^52] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^53] |  |
+|  | a) deren Familien- oder Hauptname:[^52] |  |
+|  | b) deren Vor- oder Beiname(n):[^53] |  |
 | 5.2 | Handelt es sich bei dem Erwerber um eine juristische Person, deren volle amtliche Bezeichnung: |  |
 | 5.3 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
@@ -1159,8 +1161,8 @@ Aktenzeichen des Vertreters:[^55]
 |  | ◻ | Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu machen. |
 | 3. | Inhaber und/oder Anmelder |  |
 | 3.1 | Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine <br>natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^57] |  |
-| [tab] | b) deren Vor- oder Beiname(n):©41®1) |  |
+|  | a) deren Familien- oder Hauptname:[^57] |  |
+|  | b) deren Vor- oder Beiname(n):[^58] |  |
 | 3.2 | Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine <br>juristische Person, deren volle amtliche Bezeichnung: |  |
 | 3.3 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
@@ -1173,7 +1175,7 @@ Aktenzeichen des Vertreters:[^55]
 | 4.1 | Name: |  |
 | 4.2 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
-| 4.3 | Laufende Nummer der Vollmacht:[^58] |  |
+| 4.3 | Laufende Nummer der Vollmacht:[^59] |  |
 | 5. | Zustellungsanschrift |  |
 | 6. | Angabe von Fehlern und Berichtigungen |  |
 | 6.1 | ◻ | Zu berichtigende Daten: |
@@ -1204,9 +1206,9 @@ vorgelegt bei dem Amt
 
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers:[^59]
+Aktenzeichen des Inhabers:[^60]
 
-Aktenzeichen des Vertreters:[^60]
+Aktenzeichen des Vertreters:[^61]
 
 | 1. | Antrag auf Verlängerung |
 |---|---|
@@ -1221,8 +1223,8 @@ Aktenzeichen des Vertreters:[^60]
 | 3. | Inhaber |  |
 |---|---|---|
 | 3.1 | Handelt es sich bei dem Inhaber um eine natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname:[^61] |  |
-| [tab] | b) deren Vor- oder Beiname(n):[^62] |  |
+|  | a) deren Familien- oder Hauptname:[^62] |  |
+|  | b) deren Vor- oder Beiname(n):[^63] |  |
 | 3.2 | Handelt es sich bei dem Inhaber um eine juristische Person, deren volle amtliche Bezeichnung: |  |
 | 3.3 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
@@ -1231,24 +1233,24 @@ Aktenzeichen des Vertreters:[^60]
 | 4.1 | Name: |  |
 | 4.2 | Anschrift (einschliesslich Postleitzahl und Land): |  |
 |  | Telefonnummer(n): <br>(mit Vorwahl) | Telefaxnummer(n): <br>(mit Vorwahl) |
-| 4.3 | Laufende Nummer der Vollmacht:[^63] |  |
+| 4.3 | Laufende Nummer der Vollmacht:[^64] |  |
 | 5. | Zustellungsanschrift des Inhabers |  |
-| 6. | Waren und/oder Dienstleistungen**[^64]** |  |
+| 6. | Waren und/oder Dienstleistungen[^65] |  |
 | 6.1 | ◻ | Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt. |
 
 *(Formblatt Nr. 8, Seite 3)*
 
-| 6.2 | ◻ | Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:[^65] |
+| 6.2 | ◻ | Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:[^66] |
 |---|---|---|
-| 6.3 | ◻ | Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, mit Ausnahme der folgenden <br>beantragt:[^66] |
+| 6.3 | ◻ | Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, mit Ausnahme der folgenden <br>beantragt:[^67] |
 | 6.4 | ◻ | Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht; in diesem Fall ist ein Zusatzblatt zu benutzen. |
 | 7. | Die den vorliegenden Antrag auf Verlängerung einreichende Person, bei der es sich weder um den Inhaber noch um den Vertreter des <br>Inhabers handelt |  |
 |  | Wichtig: |  |
 |  | Eine andere Person als der Inhaber oder der Vertreter des Inhabers kann den Antrag auf Verlängerung nur dann einreichen, wenn die betreffende Vertragspartei dies gestattet. Demnach kann diese Nummer nicht ausgefüllt werden, wenn die Vertragspartei, deren Amt auf der ersten Seite des vorliegenden Antrags auf Verlängerung als Amt angegeben ist, nicht gestattet, dass ein Antrag auf Verlängerung von einer anderen Person als dem <br>Inhaber oder dem Vertreter des Inhabers eingereicht wird. |  |
 |  | ◻ | Dieses Kästchen ist anzukreuzen, wenn der Antrag auf Verlängerung von einer anderen Person als dem Inhaber oder dem Vertreter des <br>Inhabers eingereicht wird. |
 | 7.1 | Handelt es sich bei dem Antragsteller um eine natürliche Person, |  |
-| [tab] | a) deren Familien- oder Hauptname: |  |
-| [tab] | b) deren Vor- oder Beiname(n): |  |
+|  | a) deren Familien- oder Hauptname: |  |
+|  | b) deren Vor- oder Beiname(n): |  |
 | 7.2 | Handelt es sich bei dem Antragsteller um eine juristische Person, deren volle amtliche Bezeichnung: |  |
 
 *(Formblatt Nr. 8, Seite 4)*
@@ -1270,7 +1272,7 @@ Aktenzeichen des Vertreters:[^60]
 | 10. | Zusatzblätter |  |
 |  | ◻ | Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben: |
 
-Geltungsbereich am 4. April 2019
+Geltungsbereich am 29. September 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1327,9 +1329,10 @@ Geltungsbereich am 4. April 2019
 | Usbekistan | 4. Juni | 1998 B | 4. September | 1998 |
 | Vereinigte Staaten | 12. Mai | 2000 | 12. August | 2000 |
 | Vereinigtes Königreich | 1. Mai | 1996 | 1. August | 1996 |
+| Gibraltar | 1. Januar | 2021 | 1. Januar | 2021 |
 | [tab] Insel Man | 1. Mai | 1996 | 1. August | 1996 |
 | Zypern | 17. Januar | 1997 | 17. April | 1997 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen und französischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 1. Okt. 1996 (AS 1997 2283)
 [^2]: SR 0.232.04
@@ -1388,12 +1391,13 @@ Geltungsbereich am 4. April 2019
 [^55]: Hier kann das dem vorliegenden Antrag vom Inhaber und/oder Anmelder zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
 [^56]: Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch folgendes bezeichnet werden: i) durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer, ii) durch Vorlage einer Kopie der Anmeldung oder iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages, an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder seinem Vertreter zugewiesenes Aktenzeichen.
 [^57]: Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den) Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
-[^58]: Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber und/oder Anmelder oder dem Vertreter noch nicht bekannt ist.
-[^59]: Hier kann das dem vorliegenden Antrag auf Verlängerung vom Inhaber zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
+[^58]: Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den) Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
+[^59]: Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber und/oder Anmelder oder dem Vertreter noch nicht bekannt ist.
 [^60]: Hier kann das dem vorliegenden Antrag auf Verlängerung vom Inhaber zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
-[^61]: Die unter den Buchstaben a und b anzugebenden Namen sind die in der Eintragung eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
+[^61]: Hier kann das dem vorliegenden Antrag auf Verlängerung vom Inhaber zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
 [^62]: Die unter den Buchstaben a und b anzugebenden Namen sind die in der Eintragung eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
-[^63]: Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber oder dem Vertreter noch nicht bekannt ist.
-[^64]: Nur eines der Kästchen 6.1, 6.2 oder 6.3 ist anzukreuzen.
-[^65]: Das Verzeichnis der Waren und/oder Dienstleistungen, für die Verlängerung beantragt wird, muss in derselben Weise wiedergegeben werden, wie es in der Eintragung erscheint (Zusammenfassung in Gruppen nach den Klassen der Nizzaer Klassifikation, wobei mit der Angabe der Nummer der entsprechenden Klasse zu beginnen ist, und, wenn die Waren oder Dienstleistungen zu mehr als einer Klasse gehören, Wiedergabe in der Reihenfolge der Klassen dieser Klassifikation).
-[^66]: Die Waren und/oder Dienstleistungen, für welche eine Verlängerung nicht beantragt wird, müssen, wenn sie zu mehr als einer Klasse der Nizzaer Klassifikation gehören, nach den Klassen dieser Klassifikation in Gruppen zusammengefasst werden, wobei mit der Angabe der Nummer der entsprechenden Klasse zu beginnen ist und die Wiedergabe in der Reihenfolge der Klassen der genannten Klassifikation zu erfolgen hat.
+[^63]: Die unter den Buchstaben a und b anzugebenden Namen sind die in der Eintragung eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
+[^64]: Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber oder dem Vertreter noch nicht bekannt ist.
+[^65]: Nur eines der Kästchen 6.1, 6.2 oder 6.3 ist anzukreuzen.
+[^66]: Das Verzeichnis der Waren und/oder Dienstleistungen, für die Verlängerung beantragt wird, muss in derselben Weise wiedergegeben werden, wie es in der Eintragung erscheint (Zusammenfassung in Gruppen nach den Klassen der Nizzaer Klassifikation, wobei mit der Angabe der Nummer der entsprechenden Klasse zu beginnen ist, und, wenn die Waren oder Dienstleistungen zu mehr als einer Klasse gehören, Wiedergabe in der Reihenfolge der Klassen dieser Klassifikation).
+[^67]: Die Waren und/oder Dienstleistungen, für welche eine Verlängerung nicht beantragt wird, müssen, wenn sie zu mehr als einer Klasse der Nizzaer Klassifikation gehören, nach den Klassen dieser Klassifikation in Gruppen zusammengefasst werden, wobei mit der Angabe der Nummer der entsprechenden Klasse zu beginnen ist und die Wiedergabe in der Reihenfolge der Klassen der genannten Klassifikation zu erfolgen hat.
