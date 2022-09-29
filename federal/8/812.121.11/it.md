@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20220801-it-xml-2.xml"
+version: "2022-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20220930/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20220930-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli elenchi degli stupefacenti, delle sostanze psicotrope
 
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
 
-del 30 maggio 2011 (Stato 1° agosto 2022) (Stato 1° agosto 2022)
+del 30 maggio 2011 (Stato 30 settembre 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -104,11 +104,11 @@ Allegato 1
 | **acetilfentanile,**N-[1-(2-feniletil)-4-piperidil]-N-fenilacetammide | 7611746960522 | d |
 | **acetilmetadolo**[(±)-isomero] | 7611746002000 | a |
 | **acetorfina** | 7611746000006 | a |
-| **acido 4-idrossibutirrico<br>**l’estere gamma-butirrolattone (GBL) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone (GBL) non è escluso dalle misure di controllo. | 7611746400004 | a |
-| **acido lisergico, dietilamide dell’ <br>**vedere dietilamide dell’acido lisergico (LSD-25) | 7611746143000 | d |
+| **acido 4-idrossibutirrico****<br>**l’estere gamma-butirrolattone (GBL) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone (GBL) non è escluso dalle misure di controllo. | 7611746400004 | a |
+| **acido lisergico, dietilamide dell’****<br>**vedere dietilamide dell’acido lisergico (LSD-25) | 7611746143000 | d |
 | **Acrilfentanil****,**Acriloilfentanil, N-(1-fenetilpiperidin-4-il)-N-fenilacrilammide | 7611746941194 | d |
 | **alazepam** | 7611746193005 | b |
-| **ADB-CHMINACA (MAB-CHMINACA)****,<br>**N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide, N-[1-ammino-3,3-dimetil-1-ossobutan-2-il]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide | 7611746943273 | d |
+| **ADB-CHMINACA (MAB-CHMINACA)****,****<br>**N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide, N-[1-ammino-3,3-dimetil-1-ossobutan-2-il]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide | 7611746943273 | d |
 | **alfacetilmetadolo** [(+)-isomero] | 7611746005001 | a |
 | **alfameprodina** | 7611746006008 | a |
 | **alfametadolo** | 7611746007005 | a |
@@ -125,7 +125,7 @@ Allegato 1
 | **AM-2201,**[1-(5-fluoropentil)-1H-indolo-3-il](naftalene-1-il)metanone | 7611746960690 | d |
 | **amineptina** | 7611746250005 | a |
 | **ADB-FUBINACA,**N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-[(4-fluorofenil)metil]-1H-indazolo-3-carbossamide, N-[1-ammino-3,3-dimetil-1-ossobutan-2-il]-1-[(4-fluorofenil)metil]-1H-indazolo-3-carbossamide | 7611746941699 | d |
-| **5F-AMB-PINACA (5F-AMB, 5F-MMB-PINACA),<br>**2-{[1-(5-fluoropentil)-1H-indazolo-3-il]formammide}-3-metilmetilbutanoato, metil-2-{[1-(5-fluoropentil)-1H-indazolo-3-carbonil]ammino}-3-metilbutanoato | 7611746943211 | d |
+| **5F-AMB-PINACA (5F-AMB, 5F-MMB-PINACA),****<br>**2-{[1-(5-fluoropentil)-1H-indazolo-3-il]formammide}-3-metilmetilbutanoato, metil-2-{[1-(5-fluoropentil)-1H-indazolo-3-carbonil]ammino}-3-metilbutanoato | 7611746943211 | d |
 | **AH-7921,**3,4-dicloro-N-[(1-dimetilamino)cicloesilmetil]benzammide | 7611746960867 | d |
 | **2-amino-1-(2,5-dimetossi-4-metil)-fenilpropano**vedere sotto 2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
 | **cis-2-amino-4-metilfenil-2-oxazolina** <br>vedere sotto 4-metilaminorex | 7611746999379 | d |
@@ -140,13 +140,13 @@ Allegato 1
 | **benzfetamina** | 7611746169000 | b |
 | **benzilmorfina** | 7611746011002 | a |
 | **benzilpiperazina** | 7611746269007 | a |
-| **1-(benzo[d][1,3]diossol-5-il)-2-(pirrolidin-1-il)pentan-1-one <br>**vedere sotto 3,4-metilendiossipirovalerone | 7611746990970 | d |
+| **1-(benzo[d][1,3]diossol-5-il)-2-(pirrolidin-1-il)pentan-1-one****<br>**vedere sotto 3,4-metilendiossipirovalerone | 7611746990970 | d |
 | **betacetilmetadolo** | 7611746012009 | a |
 | **betameprodina** | 7611746013006 | a |
 | **betametadolo** | 7611746014003 | a |
 | **betaprodina** | 7611746015000 | a |
 | **bezitramide** | 7611746016007 | a |
-| **brolanfetamina <br>**vedere sotto 4-brom-2,5-dimetossianfetamina | 7611746137009 | d |
+| **brolanfetamina****<br>**vedere sotto 4-brom-2,5-dimetossianfetamina | 7611746137009 | d |
 | **bromazepam** | 7611746170006 | b |
 | **4-brom-2,5-dimetossianfetamina**(DOB) <br>[(±)-isomero] | 7611746137009 | d |
 | **4-brom-2,5-dimetossifeniletilamina**(2C-B) | 7611746350002 | d |
@@ -158,20 +158,20 @@ Allegato 1
 | **butobarbitale** | 7611746239000 | b |
 | **butylone**vedere sotto 2-metilamino-1-(3,4-metilenediossifenil)butan-1-one | 7611746990994 | d |
 | **camazepam** | 7611746172000 | b |
-| **Canapa <br>**Piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alla canapa per scopi medici) | 7611746999522 | d |
-| **Canapa per scopi medici<br>**Piante di canapa o parti delle stesse per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa****<br>**Piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alla canapa per scopi medici) | 7611746999522 | d |
+| **Canapa per scopi medici****<br>**Piante di canapa o parti delle stesse per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
 | **Canapa, estratto per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946335 | a |
-| **Canapa, estratto<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’estratto di canapa per scopi medici) | 7611746999515 | d |
+| **Canapa, estratto****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’estratto di canapa per scopi medici) | 7611746999515 | d |
 | **Canapa, olio****per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946342 | a |
-| **Canapa, olio<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’olio di canapa per scopi medici) | 7611746999485 | d |
-| **Canapa, resina (hashish)<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla resina di canapa per scopi medici) | 7611746999508 | d |
-| **Canapa, resina (hashish)****per scopi medici<br>**vedere sotto Canapa per scopi medici | 7611746946434 | a |
-| **Canapa, semi****destinati alla coltivazione <br>per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
-| **Canapa, Semi<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Canapa, olio****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’olio di canapa per scopi medici) | 7611746999485 | d |
+| **Canapa, resina (hashish)****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla resina di canapa per scopi medici) | 7611746999508 | d |
+| **Canapa, resina (hashish)****per scopi medici****<br>**vedere sotto Canapa per scopi medici | 7611746946434 | a |
+| **Canapa, semi****destinati alla coltivazione****<br>per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa, Semi****<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
 | **Canapa, talee****destinate alla coltivazione per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
-| **Semi di canapa<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Semi di canapa****<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
 | **Canapa, tintura per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946298 | a |
-| **Canapa, tintura<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla tintura di canapa per scopi medici) | 7611746999492 | d |
+| **Canapa, tintura****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla tintura di canapa per scopi medici) | 7611746999492 | d |
 | **cannabis**vedere sotto canapa |  | d |
 | **carfentanil** | 7611746958161 | a |
 | **catha edulis, foglie**(foglie della pianta di kath) | 7611746999270 | d |
@@ -181,9 +181,9 @@ Allegato 1
 | **cetobemidone** | 7611746058007 | a |
 | **ciclobarbitale** | 7611746179009 | b |
 | **Ciclopropilfentanil****,**N-fenil-N-[1-(2-feniletil)piperidina-4-il]ciclopropanocarbossammide | 7611746943297 | d |
-| **1-(2-clorofenil)piperazina <br>**vedere sotto o-clorofenil-piperazina | 7611746991045 | d |
-| **1-(3-clorofenil)piperazina <br>**vedere sotto m-clorofenil-piperazina | 7611746991038 | d |
-| **1-(4-clorofenil)piperazina <br>**vedere sotto p-clorofenil-piperazina | 7611746991021 | d |
+| **1-(2-clorofenil)piperazina****<br>**vedere sotto o-clorofenil-piperazina | 7611746991045 | d |
+| **1-(3-clorofenil)piperazina****<br>**vedere sotto m-clorofenil-piperazina | 7611746991038 | d |
+| **1-(4-clorofenil)piperazina****<br>**vedere sotto p-clorofenil-piperazina | 7611746991021 | d |
 | **m-clorofenilpiperazina**(m-CPP) | 7611746991038 | d |
 | **o-clorofenilpiperazina**(o-CPP) | 7611746991045 | d |
 | **p-clorofenilpiperazina**(p-CPP) | 7611746991021 | d |
@@ -196,11 +196,11 @@ Allegato 1
 | **clotiazepam** | 7611746177005 | b |
 | **cloxazolam** | 7611746178002 | b |
 | **4-CMC, (4-clorometcatinone, clefedrone)**,<br>1-(4-clorofenil)-2-(metilammino)propano-1-one | 7611746943372 | d |
-| **coca, estratti<br>**sono esclusi gli estratti di coca la cui concentrazione totale di cocaina, ecgonina e altri alcaloidi ecgoninici non è superiore a 1,25 ppm o 1,25 milligrammi per chilogrammo. | 7611746999461 | a |
+| **coca, estratti****<br>**sono esclusi gli estratti di coca la cui concentrazione totale di cocaina, ecgonina e altri alcaloidi ecgoninici non è superiore a 1,25 ppm o 1,25 milligrammi per chilogrammo. | 7611746999461 | a |
 | **coca, foglie** | 7611746999478 | a |
 | **cocaina, tinture** | 7611746999454 | a |
 | **cocaina** | 7611746021001 | a |
-| **codeina***(fatte salve le disposizioni applicabili ai prep**a**rati contenenti codeina)* | 7611746022008 | a |
+| **codeina***(fatte salve le disposizioni applicabili ai preparati contenenti codeina)* | 7611746022008 | a |
 | I preparati contenenti **codeina** sono esclusi parzialmente dalle misure di controllo quando contengono una o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di codeina, calcolata come base, non supera i 100 mg per unità di somministrazione o la concentrazione non è superiore al 2,5 % nelle forme non divise. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018[^4] sui medicamenti). |  | c |
 | **codeina-N-ossido** | 7611746023005 | a |
 | **codossima** | 7611746024002 | a |
@@ -219,7 +219,7 @@ Allegato 1
 | **delorazepam** | 7611746180005 | b |
 | **desomorfina** | 7611746025009 | a |
 | **destromoramide** | 7611746026006 | a |
-| **destropropossifene***(fatte salve le disposizioni applic**a**bili ai preparati contenenti destropropossifene)* | 7611746027003 | a |
+| **destropropossifene***(fatte salve le disposizioni applicabili ai preparati contenenti destropropossifene)* | 7611746027003 | a |
 | I preparati contenenti **destropropossifene** sono esclusi parzialmente dalle misure di controllo quando sono destinati a un’applicazione per via orale e quando la dose, calcolata come base, non supera i 135 mg per unità di somministrazione o quando la concentrazione non è superiore a 2,5 % nei preparati non suddivisi. Non devono contenere altri stupefacenti o sostanze psicotrope. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018 sui medicamenti). |  | c |
 | **DET**vedere sotto N,N-dietiltriptamina | 7611746135005 | d |
 | **dexanfetamina**[(+)-isomero] | 7611746119005 | a |
@@ -230,14 +230,14 @@ Allegato 1
 | **dideidro-9,10-N,N-dietilmetil-6-ergolin-carbossamide-8****β**vedere sotto dietilamide dell’acido lisergico | 7611746143000 | d |
 | **dietilamide dell’acido lisergico**(LSD-25) | 7611746143000 | d |
 | **3-(2-dietilaminoetil)-indolo**vedere sotto N,N-dietiltriptamina | 7611746135005 | d |
-| **N,N-dietillisergamide <br>**vedere sotto dietilamide dell’acido lisergico | 7611746143000 | d |
+| **N,N-dietillisergamide****<br>**vedere sotto dietilamide dell’acido lisergico | 7611746143000 | d |
 | **dietilpropione**vedere sotto amfepramone | 7611746167006 | b |
 | **dietiltiambutene** | 7611746312000 | a |
 | **N,N-dietiltriptamina**(DET) | 7611746135005 | d |
 | **difenossilato** | 7611746038009 | a |
-| **difenossina***(fatte salve le disposizioni applic**a**bili ai preparati contenenti difenossina)* | 7611746031000 | a |
+| **difenossina***(fatte salve le disposizioni applicabili ai preparati contenenti difenossina)* | 7611746031000 | a |
 | I preparati contenenti **difenossina** sono esclusi parzialmente dalle misure di controllo quando contengono, per unità di somministrazione, al massimo 0,5 mg di difenossina calcolata come base e una quantità di atropina solfato uguale al 5 % al minimo della quantità di difenossina. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018 sui medicamenti). |  | c |
-| **diidrocodeina***(fatte salve le disposizioni applicab**i**li ai preparati contenenti diidrocodeina)* | 7611746032007 | a |
+| **diidrocodeina***(fatte salve le disposizioni applicabili ai preparati contenenti diidrocodeina)* | 7611746032007 | a |
 | I preparati contenenti **diidrocodeina** sono esclusi parzialmente dalle misure di controllo quando contengono una o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di diidrocodeina, calcolata come base, non supera i 100 mg per unità di somministrazione o quando la concentrazione non è superiore a 2,5 % nelle forme non suddivise. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018 sui medicamenti). |  | c |
 | **diidrocodeinone** vedere sotto idrocodone | 7611746051008 | a |
 | **diidroetorfina** | 7611746260004 | a |
@@ -245,19 +245,19 @@ Allegato 1
 | **diidromorfinone** vedere sotto idromorfone | 7611746053002 | a |
 | **dimefeptanolo** | 7611746035008 | a |
 | **dimenoxadolo** | 7611746034001 | a |
-| **6-dimetilamino-4,4-difenil-3-eptanone <br>**vedere sotto metadone | 7611746064008 | a |
+| **6-dimetilamino-4,4-difenil-3-eptanone****<br>**vedere sotto metadone | 7611746064008 | a |
 | **3-(2-dimetilaminoetil)-indol-4-ile, diidrogenofosfato**vedere sotto psilocibina | 7611746152002 | d |
-| **3-(2-dimetilaminoetil)-indol-4-olo <br>**vedere sotto psilocina | 7611746151005 | d |
-| **3-(2-dimetilaminoetil)-indolo <br>**vedere sotto N,N-dimetiltriptamina | 7611746297000 | d |
-| **5-(1,1-dimetileptil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497 | 7611746990963 | d |
-| **3-[4-(1,1-dimetileptil)-2-idrossifenil]-cicloesanolo <br>**vedere sotto CP 47,497 | 7611746990963 | d |
+| **3-(2-dimetilaminoetil)-indol-4-olo****<br>**vedere sotto psilocina | 7611746151005 | d |
+| **3-(2-dimetilaminoetil)-indolo****<br>**vedere sotto N,N-dimetiltriptamina | 7611746297000 | d |
+| **5-(1,1-dimetileptil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497 | 7611746990963 | d |
+| **3-[4-(1,1-dimetileptil)-2-idrossifenil]-cicloesanolo****<br>**vedere sotto CP 47,497 | 7611746990963 | d |
 | **dimetileptiltetraidrocannabinolo**(DMHP) | 7611746141006 | d |
-| **5-(1,1-dimetilesil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497-C6-omologhi | 7611746990956 | d |
-| **3-[4-(1,1-dimetilesil)-2-idrossifenil]-cicloesanolo <br>**vedere sotto CP 47,497-C6- omologhi | 7611746990956 | d |
-| **5-(1,1-dimetilnonil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497-C9-omologhi | 7611746990932 | d |
-| **3-[4-(1,1-dimetilnonil)-2-idrossifenil]-cicloesanolo <br>**vedere sotto CP 47,497-C9-omologhi | 7611746990932 | d |
-| **5-(1,1-dimetiloctil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497-C8-omologhi | 7611746990949 | d |
-| **3-[4-(1,1-dimetiloctil)-2-idrossifenil]-cicloesanolo <br>**vedere sotto CP 47,497-C8-omologhi | 7611746990949 | d |
+| **5-(1,1-dimetilesil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497-C6-omologhi | 7611746990956 | d |
+| **3-[4-(1,1-dimetilesil)-2-idrossifenil]-cicloesanolo****<br>**vedere sotto CP 47,497-C6- omologhi | 7611746990956 | d |
+| **5-(1,1-dimetilnonil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497-C9-omologhi | 7611746990932 | d |
+| **3-[4-(1,1-dimetilnonil)-2-idrossifenil]-cicloesanolo****<br>**vedere sotto CP 47,497-C9-omologhi | 7611746990932 | d |
+| **5-(1,1-dimetiloctil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497-C8-omologhi | 7611746990949 | d |
+| **3-[4-(1,1-dimetiloctil)-2-idrossifenil]-cicloesanolo****<br>**vedere sotto CP 47,497-C8-omologhi | 7611746990949 | d |
 | **dimetiltiambutene** | 7611746030003 | a |
 | **N,N-dimetiltriptamina**(DMT) | 7611746297000 | d |
 | **2,5-dimetossi-4-etilanfetamina** (DOET) [(±)-isomero] | 7611746138006 | d |
@@ -274,8 +274,8 @@ Allegato 1
 | **DOC****,**1-(4-cloro-2,5-dimetossifenil)propan-2-amina, 2,5-dimetossi-4-cloranfetamina, 4-cloro-2,5-DMA | 7611746943228 | d |
 | **DOET**vedere sotto 2,5-dimetossi-4-etilanfetamina | 7611746138006 | d |
 | **DOM**(STP)**<br>**vedere sotto 2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
-| **Dronabinolo per scopi medici<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo per scopi medici | 7611746946380 | a |
-| **Dronabinolo <br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo (fatte salve le disposizioni applicabili al dronabinolo per scopi medici) | 7611746155010 | d |
+| **Dronabinolo per scopi medici****<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo per scopi medici | 7611746946380 | a |
+| **Dronabinolo****<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo (fatte salve le disposizioni applicabili al dronabinolo per scopi medici) | 7611746155010 | d |
 | **drotebanolo** | 7611746040002 | a |
 | **ecgonina e suoi esteri e derivati trasformabili in ecgonina e cocaina** | 7611746041009 | a |
 | **efedrone**vedere sotto metcatinone | 7611746331001 | d |
@@ -296,7 +296,7 @@ Allegato 1
 | **etilloflazepato** | 7611746185000 | b |
 | **α****-etil-N-metil-3,4-metilendiossianfetamina** (MBDB) | 7611746976806 | d |
 | **etilmetiltiambutene** | 7611746042006 | a |
-| **etilmorfina***(fatte salve le disposizioni applic**a**bili ai preparati contenenti etilmorfina)* | 7611746043003 | a |
+| **etilmorfina***(fatte salve le disposizioni applicabili ai preparati contenenti etilmorfina)* | 7611746043003 | a |
 | I preparati contenenti **etilmorfina** sono esclusi parzialmente dalle misure di controllo quando contengono una o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di etilmorfina, calcolata come base, non supera i 100 mg per unità di somministrazione o quando la concentrazione non supera 2,5 % nelle forme non suddivise. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018 sui medicamenti). |  | c |
 | **etilone,**1-(2H-1,3-benzodiossol-5-il)-2-(etilamino)propan-1-one | 7611746958086 | d |
 | **4-etiltio-2,5-dimetossifenetilamina** (2C-T-2) | 7611746137016 | d |
@@ -315,7 +315,7 @@ Allegato 1
 | **fenciclidina**(PCP) | 7611746124009 | a |
 | **fendimetrazina** [(±)-isomero, trans] | 7611746205012 | b |
 | **fenetillina** | 7611746120001 | a |
-| **1-(1-fenilcicloesil)-pirrolidina <br>**vedere sotto roliciclidina | 7611746153009 | d |
+| **1-(1-fenilcicloesil)-pirrolidina****<br>**vedere sotto roliciclidina | 7611746153009 | d |
 | **1-(2-feniletil)-4-fenil-4-acetossipiperidina**(PEPAP) | 7611746100003 | a |
 | **fenmetrazina** | 7611746125006 | a |
 | **fenobarbitale** | 7611746214007 | b |
@@ -329,13 +329,13 @@ Allegato 1
 | **flunitrazepam** | 7611746190004 | b |
 | **4-Fluorisobutirfentanil****,**N-(4-fluorofenil)-N-(1-fenetilpiperidina-4-il)isobutirrammide | 7611746941200 | d |
 | **4-fluoroanfetamina** | 7611746991052 | d |
-| **1-(4-fluorofenil)propan-2-amina <br>**vedere sotto 4-fluoro-anfetamina | 7611746991052 | d |
+| **1-(4-fluorofenil)propan-2-amina****<br>**vedere sotto 4-fluoro-anfetamina | 7611746991052 | d |
 | **5F-MDMB-PINACA****, 5F-ADB,**metil-2-[1-(5-fluoropentil)-1H-indazolo-3-carbossamide]-3,3-dimetilbutanoato | 7611746941231 | d |
 | **5F-PB22****,**chinolin-8-il-[1-(5-fluoropentil)-1H-indol-3-il]-carbossilato,chinolin-8-il-[1-(5-fluoropentil)-1H-indol]-3-carbossilato | 7611746941262 | d |
 | **p-fluorofentanile** | 7611746048008 | a |
 | **flurazepam** | 7611746191001 | b |
-| **2-fluorofentanil, orto-fluorofentanil****,<br>**N-(2-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]propanammide | 7611746943310 | d |
-| **4-fluorobutirilfentanil, parafluorobutirrilfentanil****,<br>**N-(4-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]butanammide | 7611746943327 | d |
+| **2-fluorofentanil, orto-fluorofentanil****,****<br>**N-(2-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]propanammide | 7611746943310 | d |
+| **4-fluorobutirilfentanil, parafluorobutirrilfentanil****,****<br>**N-(4-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]butanammide | 7611746943327 | d |
 | **FUB-AMB (MMB-FUBINACA, AMB-FUBINACA)****,**metil-2-(1-[(4-fluorofenil)metil]-1H-indazolo-3-amminocarbonil)-3-metilbutanoato | 7611746943280 | d |
 | **Flualprazolam****,**8-cloro-6-(2-fluorofenil)-1-metil-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepina | 7611746943402 | d |
 | **folcodina***(fatte salve le disposizioni applicabili ai preparati contenenti folcodina)* | 7611746103004 | a |
@@ -350,10 +350,10 @@ Allegato 1
 | **idrocodone** | 7611746051008 | a |
 | **idromorfinolo** | 7611746052005 | a |
 | **idromorfone** | 7611746053002 | a |
-| **1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo[b,d]pirano <br>**vedere sotto dimetileptiltetraidrocannabinolo | 7611746141006 | d |
+| **1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo[b,d]pirano****<br>**vedere sotto dimetileptiltetraidrocannabinolo | 7611746141006 | d |
 | **1-idrossi-3-n-esil-7,8,9,10-tetraidro-6,6,9-trimetil-6H-benzo[b,d]pirano**vedere sotto paraesile | 7611746149002 | d |
 | **β****-idrossifentanile** | 7611746054009 | a |
-| **N-idrossi-3,4-metilendiossianfetamina <br>**(N-idrossi-MDA) | 7611746142003 | d |
+| **N-idrossi-3,4-metilendiossianfetamina****<br>**(N-idrossi-MDA) | 7611746142003 | d |
 | **N-idrossi-****MDA****<br>**vedere sotto N-idrossi-3,4-metilendiossianfetamina | 7611746142003 | d |
 | **β****-idrossimetil-3-fentanile** | 7611746055006 | a |
 | **idrossipetidina** | 7611746056003 | a |
@@ -371,9 +371,9 @@ Allegato 1
 | **levofenacilmorfano** | 7611746061007 | a |
 | **levometadone** | 7611746979845 | a |
 | **levometanfetamina** | 7611746290001 | a |
-| **levometorfano<br>***Il destrometorfano non sottostà a controlli* | 7611746059004 | a |
+| **levometorfano****<br>***Il destrometorfano non sottostà a controlli* | 7611746059004 | a |
 | **levomoramide** | 7611746060000 | a |
-| **levorfanolo<br>***Il destrorfano non sottostà a controlli* | 7611746062004 | a |
+| **levorfanolo****<br>***Il destrorfano non sottostà a controlli* | 7611746062004 | a |
 | **lisdexanfetamina** | 7611764965442 | a |
 | **lisergide** vedere sotto dietilamide dell’acido lisergico | 7611746143000 | d |
 | **loflazepato d’etile**vedere sotto etilloflazepato | 7611746185000 | b |
@@ -389,7 +389,7 @@ Allegato 1
 | **MDE**vedere sotto N-etil-3,4-metilendiossianfetamina | 7611746132004 | d |
 | **MDEA**vedere sotto <br>N-etil-3,4-metilendiossianfetamina | 7611746132004 | d |
 | **4F-MDMB-BINACA (4F-MDMB-BUTINACA)**, metil-2-{[1- (4-fluorobutil)-1H-indazolo-3-carbonil]ammino}-3,3-dimetilbutanoato | 7611746943365 | d |
-| **5F-MDMB-PICA (5F-MDMB-2201),<br>**metil-2-{[1-(5-fluoropentil)-1H-indolo-3-carbonil]ammino}-3,3-dimetilbutanoato | 7611746943204 | d |
+| **5F-MDMB-PICA (5F-MDMB-2201),****<br>**metil-2-{[1-(5-fluoropentil)-1H-indolo-3-carbonil]ammino}-3,3-dimetilbutanoato | 7611746943204 | d |
 | **MDMA**vedere sotto 3,4-metilendiossimetanfetamina | 7611746148005 | d |
 | **MDMB-CHMICA,**metil N-{[1-(cicloesilmetil)-1H-indolo-3-il]carbonile}-3-metil-L-valinato | 7611746958062 | d |
 | **MDPV**vedere sotto 3,4-metilendiossipirovalerone | 7611746990970 | d |
@@ -410,7 +410,7 @@ Allegato 1
 | **metcatinone**(efedrone) [(±)-isomero] | 7611746331001 | d |
 | **para-metil-4-metilaminorex,**4,4’-DMAR | 7611746958116 | d |
 | **metilone**vedere sotto 3,4-metilendiossimetcatinone | 7611746990987 | d |
-| **2-(metilamino)-1-fenilpropan-1-one <br>**vedere sotto metcatinone | 7611746331001 | d |
+| **2-(metilamino)-1-fenilpropan-1-one****<br>**vedere sotto metcatinone | 7611746331001 | d |
 | **2-metilamino-1-(3,4-metilenediossifenil)butan-1-one**(butylone) | 7611746990994 | d |
 | **4-metilaminorex** | 7611746999379 | d |
 | **N-metil-1-(1,3-benzodiossol-5-il)-2-butilamina** vedere sotto alpha-etil-N-metil-3,4-metilendiossianfetamina | 7611746976806 | d |
@@ -422,7 +422,7 @@ Allegato 1
 | **3,4-metilendiossimetcatinone**(Methylone) | 7611746990987 | d |
 | **3,4-metilendiossipirovalerone**(MDPV) | 7611746990970 | d |
 | **metilfenidato** | 7611746122005 | a |
-| **1-(4-metilfenil)-2-metilaminopropan-1-one <br>**vedere sotto 4-metilmetcatinone | 7611746991007 | d |
+| **1-(4-metilfenil)-2-metilaminopropan-1-one****<br>**vedere sotto 4-metilmetcatinone | 7611746991007 | d |
 | **1-metil-4-fenil-4-propionossipiperidina**(MPPP) | 7611746070009 | a |
 | **metilfenobarbitale** | 7611746199007 | b |
 | **α****-metilfentanile** | 7611746068006 | a |
@@ -437,7 +437,7 @@ Allegato 1
 | **metossetamina**, 2-(3-metossifenil)-2-(etilamino cicloesanone | 7611746964728 | d |
 | **Metossiacetilfentanil****,**2-metossi-N-fenil-N-[1-(2-feniletil)piperidina-4-il]acetamide | 7611746943303 | d |
 | **p-metossianfetamina** (PMA) | 7611746150008 | d |
-| **2-(2-metossifenil)-1-(1-pentilindol-3-il)etanone <br>**vedere sotto JWH-250 | 7611746990895 | d |
+| **2-(2-metossifenil)-1-(1-pentilindol-3-il)etanone****<br>**vedere sotto JWH-250 | 7611746990895 | d |
 | **p-metossimetanfetamina** (PMMA) | 7611746150015 | d |
 | **5-metossi-3,4-metilendiossianfetamina**(MMDA) | 7611746145004 | d |
 | **midazolam** | 7611746207009 | b |
@@ -448,16 +448,16 @@ Allegato 1
 | **moramide, intermedio del** | 7611746076001 | a |
 | **morferidina** | 7611746077008 | a |
 | **morfina** | 7611746078005 | a |
-| **morfina metobromuro e altri derivati morfinici ad <br>azoto pentavalente** | 7611746079002 | a |
+| **morfina metobromuro e altri derivati morfinici ad****<br>azoto pentavalente** | 7611746079002 | a |
 | **morfina N-ossido** | 7611746080008 | a |
 | **MPPP**vedere sotto 1-metil-4-fenil-4-propionossipiperidina | 7611746070009 | a |
 | **MT-45,**1-cicloesil-4-(1,2-difeniletil)piperazina | 7611746958130 | d |
 | **4-****MTA**vedere sotto 4-metiltioanfetamina | 7611746354000 | d |
 | **N-etilnoresedrone, N-etilesedrone,** 2-(etilamino)-1-fenilesan-1-one | 7611746943389 | d |
 | **N-etilnorpentilone (efilone)****,** 1-(2H-1,3-benzodiossol-5-il)-2-(etilamino)pentan-1-one | 7611746943259 | d |
-| **(naftalene-1-il)(1-butil-1H-indol-3-il)metanone <br>**vedere sotto JWH-073 | 7611746990901 | d |
-| **(naftalene-1-il)(1-esil-1H-indol-3-il)metanone <br>**vedere sotto JWH-019 | 7611746990918 | d |
-| **(naftalene-1-il)(1-pentil-1H-indol-3-il)metanone <br>**vedere sotto JWH-018 | 7611746990925 | d |
+| **(naftalene-1-il)(1-butil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-073 | 7611746990901 | d |
+| **(naftalene-1-il)(1-esil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-019 | 7611746990918 | d |
+| **(naftalene-1-il)(1-pentil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-018 | 7611746990925 | d |
 | **nicocodina** | 7611746082002 | a |
 | **nicodicodina** | 7611746083009 | a |
 | **nicomorfina** | 7611746084006 | a |
@@ -475,12 +475,12 @@ Allegato 1
 | **Ocfentanil****,** N-(2-fluoropenil)-2-metossi-N-[1-(2-feniletil)piperidina-4-il]acetamide | 7611746941170 | d |
 | **opiale**(alcaloidi dell’oppio, sali idroclorici) | 7611746997931 | a |
 | **opii crocata tinctura 1 % morfina** <br>vedere sotto oppio, tintura crocata 1 % morfina | 7611746091905 | a |
-| **opii extractum sicc 20 % morfina <br>**vedere sotto oppio, estratto secco 20 % morfina | 7611746157908 | a |
-| **opii pulvis normatus 10 % morfina <br>**vedere sotto oppio, polvere standardizzata 10 % morfina | 7611746078302 | a |
-| **opii tinctura normata 1 % morfina <br>**vedere sotto oppio, tintura standardizzata 1 % morfina | 7611746158905 | a |
-| **oppio/oppio grezzo***(fatte salve le disposizioni <br>applicabiliai preparati contenenti oppio)* | 7611746160007 | a |
+| **opii extractum sicc 20 % morfina****<br>**vedere sotto oppio, estratto secco 20 % morfina | 7611746157908 | a |
+| **opii pulvis normatus 10 % morfina****<br>**vedere sotto oppio, polvere standardizzata 10 % morfina | 7611746078302 | a |
+| **opii tinctura normata 1 % morfina****<br>**vedere sotto oppio, tintura standardizzata 1 % morfina | 7611746158905 | a |
+| **oppio/oppio grezzo***(fatte salve le disposizioni**<br>applicabiliai preparati contenenti oppio)* | 7611746160007 | a |
 | I preparati che contengono **oppio** sono esclusi parzialmente dalle misure di controllo quando contengono al massimo 0,2 % di morfina calcolata come base nonché una o più altre componenti (principi attivi o sostanze ausiliarie), in modo tale che la morfina non possa essere estratta in una proporzione che costituirebbe un pericolo per la salute pubblica o con dei mezzi facili da applicare e che pure i suoi preparati non possano essere utilizzati in tale proporzione. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018 sui medicamenti). |  | c |
-| **oppio da fumare e residui provenienti dalla sua <br>fabbricazione o utilizzazione** | 7611746131007 | d |
+| **oppio da fumare e residui provenienti dalla sua****<br>fabbricazione o utilizzazione** | 7611746131007 | d |
 | **oppio, estratto secco 20 % morfina** | 7611746157908 | a |
 | **oppio, polvere standardizzata 10 % morfina** | 7611746078302 | a |
 | **oppio, tintura crocata 1 % morfina** | 7611746091905 | a |
@@ -490,12 +490,12 @@ Allegato 1
 | **ossimorfone** | 7611746093008 | a |
 | **oxazepam** | 7611746211006 | b |
 | **oxazolam** | 7611746212003 | b |
-| **paglia di papavero, concentrato di<br>**Il concentrato di paglia di papavero è il prodotto <br>ottenuto dalla lavorazione della paglia di papavero al fine di concentrare i suoi alcaloidi, quando questo prodotto è messo in commercio. | 7611746075004 | a |
-| **paglia di papavero per la fabbricazione <br>di stupef****a****centi** | 7611746074007 | a |
+| **paglia di papavero, concentrato di****<br>**Il concentrato di paglia di papavero è il prodotto <br>ottenuto dalla lavorazione della paglia di papavero al fine di concentrare i suoi alcaloidi, quando questo prodotto è messo in commercio. | 7611746075004 | a |
+| **paglia di papavero per la fabbricazione****<br>di stupefacenti** | 7611746074007 | a |
 | **panaeolus**vedere sotto funghi allucinogeni | 7611746370000 | d |
 | **paraesile**(sinesile) | 7611746149002 | d |
 | **para-fluorofentanile**vedere sotto p-fluorofentanile | 7611746048008 | a |
-| **para-metossianfetamina <br>**vedere sotto p-metossianfetamina (PMA) | 7611746150008 | d |
+| **para-metossianfetamina****<br>**vedere sotto p-metossianfetamina (PMA) | 7611746150008 | d |
 | **para-metossimetanfetamina**(PMMA) | 7611746150015 | d |
 | **PCE**vedere sotto eticiclidina | 7611746140009 | d |
 | **PCP**vedere sotto fenciclidina | 7611746124009 | a |
@@ -503,7 +503,7 @@ Allegato 1
 | **pemolina** | 7611746123002 | b |
 | **pentazocina**[(±)-isomero; cis ] | 7611746094005 | a |
 | **pentedrone,**2-(metilamino)-1-fenilpentan-1-one | 7611746958079 | d |
-| **1-pentil-3-(2-metossifenilacetil)indolo <br>**vedere sotto JWH-250 | 7611746990895 | d |
+| **1-pentil-3-(2-metossifenilacetil)indolo****<br>**vedere sotto JWH-250 | 7611746990895 | d |
 | **1-pentil-3-(1-naftoil)indolo**vedere sotto JWH-018 | 7611746990925 | d |
 | **pentobarbitale** | 7611746213000 | b |
 | **PEPAP** vedere sotto <br>1-(2-fenetil)-4-fenil-4-acetossipiperidina | 7611746100003 | a |
@@ -529,9 +529,9 @@ Allegato 1
 | **psilocibina** | 7611746152002 | d |
 | **psilocina** | 7611746151005 | d |
 | **psilocybe**vedere sotto funghi allucinogeni | 7611746370000 | d |
-| **racemetorfano<br>***Il destrometorfano non sottostà a controlli* | 7611746109006 | a |
+| **racemetorfano****<br>***Il destrometorfano non sottostà a controlli* | 7611746109006 | a |
 | **racemoramide** | 7611746110002 | a |
-| **racemorfano<br>***Il destrorfano non sottostà a controlli* | 7611746111009 | a |
+| **racemorfano****<br>***Il destrorfano non sottostà a controlli* | 7611746111009 | a |
 | **remifentanile** | 7611746340003 | a |
 | **roliciclidina**(PHP, PCPY) | 7611746153009 | d |
 | **salvia divinorum** | 7611123456789 | d |
@@ -551,15 +551,15 @@ Allegato 1
 | **temazepam** | 7611746220008 | b |
 | **tenociclidina**(TCP) | 7611746154006 | d |
 | **tetrabamato** | 7611746998358 | b |
-| **(-)-trans-delta-9-tetraidrocannabinolo per scopi <br>medici**(dronabinolo, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
+| **(-)-trans-delta-9-tetraidrocannabinolo per scopi****<br>medici**(dronabinolo, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
 | **(-)-trans-delta-9-tetraidrocannabinolo** (dronabinolo, <br>[-]-trans-Δ<sup>9</sup>-THC) (fatte salve le disposizioni applicabili al (-)-trans-delta-9-tetraidrocannabinolo per scopi medici) | 7611746155010 | d |
-| **Tetraidrocannabinolo (THC) per scopi medici<br>**tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC | 7611746946427 | a |
+| **Tetraidrocannabinolo (THC) per scopi medici****<br>**tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC | 7611746946427 | a |
 | **Tetraidrocannabinolo (THC)**<br>tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC (fatte salve le disposizioni applicabili al tetraidrocannabinolo (THC) per scopi medici) | 7611746155003 | d |
 | **Tetraidrofuranilfentanil****,** N-(1-fenetilpiperidin-4-il)-N-fenil-tetraidrofurano-2-carbossammide | 7611746941217 | d |
 | **tetrazepam** | 7611746221005 | b |
 | **tenanfetamina**vedere sotto 3,4-metilendiossianfetamina | 7611746459002 | d |
 | **TFMPP**vedere sotto trifluorometilfenilpiperazina | 7611746991014 | d |
-| **1-[1-(2-tienil)-cicloesil]-piperidina <br>**vedere sotto tenociclidina | 7611746154006 | d |
+| **1-[1-(2-tienil)-cicloesil]-piperidina****<br>**vedere sotto tenociclidina | 7611746154006 | d |
 | **tilidina**[(±)-isomero; trans] | 7611746116004 | a |
 | **tiofentanile** | 7611746115007 | a |
 | **TMA**vedere sotto 3,4,5-trimetossianfetamina | 7611746156000 | d |
@@ -592,7 +592,7 @@ Allegato 2
 | **acetilmetadolo**[(±)-isomero] | 7611746002000 | a |
 | **acetil-****α****-metilfentanil** | 7611746240006 | a |
 | **acetorfina** | 7611746000006 | a |
-| **acido 4-idrossibutirrico<br>**l’estere gamma-butirrolattone (GBL) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone (GBL) non è escluso dalle misure di controllo. | 7611746400004 | a |
+| **acido 4-idrossibutirrico****<br>**l’estere gamma-butirrolattone (GBL) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone (GBL) non è escluso dalle misure di controllo. | 7611746400004 | a |
 | **alfacetilmetadolo** [(+)-isomero] | 7611746005001 | a |
 | **alfameprodina** | 7611746006008 | a |
 | **alfametadolo** | 7611746007005 | a |
@@ -612,47 +612,47 @@ Allegato 2
 | **betaprodina** | 7611746015000 | a |
 | **bezitramide** | 7611746016007 | a |
 | **buprenorfina** | 7611746017004 | a |
-| **Canapa per scopi medici<br>**Piante di canapa o parti delle stesse per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati per scopi medici <br>e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % <br>o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa per scopi medici****<br>**Piante di canapa o parti delle stesse per scopi medici e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati per scopi medici <br>e la fabbricazione farmaceutica che presentano una concentrazione media di THC totale pari almeno all’1,0 % <br>o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
 | **Canapa, estratto per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946335 | a |
 | **Canapa, olio****per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946342 | a |
-| **Canapa, resina (hashish)****per scopi medici<br>**vedere sotto Canapa per scopi medici | 7611746946434 | a |
-| **Canapa, semi****destinati alla coltivazione <br>per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
+| **Canapa, resina (hashish)****per scopi medici****<br>**vedere sotto Canapa per scopi medici | 7611746946434 | a |
+| **Canapa, semi****destinati alla coltivazione****<br>per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
 | **Canapa, talee****destinate alla coltivazione per la fabbricazione farmaceutica**<br>per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % | 7611746946311 | a |
 | **Canapa, tintura per scopi medici**<br>vedere sotto Canapa per scopi medici | 7611746946298 | a |
 | **carfentanil** | 7611746958161 | a |
 | **cetobemidone** | 7611746058007 | a |
 | **clonitazene** | 7611746019008 | a |
-| **coca, estratti<br>**sono esclusi gli estratti di coca la cui concentrazione totale di cocaina, ecgonina e altri alcaloidi ecgoninici non è superiore a 1,25 ppm o 1,25 milligrammi per chilogrammo. | 7611746999461 | a |
+| **coca, estratti****<br>**sono esclusi gli estratti di coca la cui concentrazione totale di cocaina, ecgonina e altri alcaloidi ecgoninici non è superiore a 1,25 ppm o 1,25 milligrammi per chilogrammo. | 7611746999461 | a |
 | **coca, foglie** | 7611746999478 | a |
 | **cocaina, tinture** | 7611746999454 | a |
 | **cocaina** | 7611746021001 | a |
-| **codeina***(fatte salve le disposizioni applicabili ai prep**a**rati contenenti codeina)* | 7611746022008 | a |
+| **codeina***(fatte salve le disposizioni applicabili ai preparati contenenti codeina)* | 7611746022008 | a |
 | **codeina-N-ossido** | 7611746023005 | a |
 | **codossima** | 7611746024002 | a |
 | **desomorfina** | 7611746025009 | a |
 | **destromoramide** | 7611746026006 | a |
-| **destropropossifene***(fatte salve le disposizioni applic**a**bili ai preparati contenenti destropropossifene)* | 7611746027003 | a |
+| **destropropossifene***(fatte salve le disposizioni applicabili ai preparati contenenti destropropossifene)* | 7611746027003 | a |
 | **dexanfetamina**[(+)-isomero] | 7611746119005 | a |
 | **diampromide** | 7611746029007 | a |
 | **dietiltiambutene** | 7611746312000 | a |
 | **difenossilato** | 7611746038009 | a |
-| **difenossina***(fatte salve le disposizioni applic**a**bili ai preparati contenenti difenossina)* | 7611746031000 | a |
-| **diidrocodeina***(fatte salve le disposizioni applicab**i**li ai preparati contenenti diidrocodeina)* | 7611746032007 | a |
+| **difenossina***(fatte salve le disposizioni applicabili ai preparati contenenti difenossina)* | 7611746031000 | a |
+| **diidrocodeina***(fatte salve le disposizioni applicabili ai preparati contenenti diidrocodeina)* | 7611746032007 | a |
 | **diidrocodeinone** vedere sotto idrocodone | 7611746051008 | a |
 | **diidroetorfina** | 7611746260004 | a |
 | **diidromorfina** | 7611746033004 | a |
-| **6-dimetilamino-4,4-difenil-3-eptanone <br>**vedere sotto metadone | 7611746064008 | a |
+| **6-dimetilamino-4,4-difenil-3-eptanone****<br>**vedere sotto metadone | 7611746064008 | a |
 | **diidromorfinone** vedere sotto idromorfone | 7611746053002 | a |
 | **dimefeptanolo** | 7611746035008 | a |
 | **dimenoxadolo** | 7611746034001 | a |
 | **dimetiltiambutene** | 7611746030003 | a |
 | **diossafetilbutirrato** | 7611746037002 | a |
 | **dipipanone** | 7611746039006 | a |
-| **Dronabinolo per scopi medici<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo per scopi medici | 7611746946380 | a |
+| **Dronabinolo per scopi medici****<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo per scopi medici | 7611746946380 | a |
 | **drotebanolo** | 7611746040002 | a |
 | **ecgonina e suoi esteri e derivati trasformabili in ecgonina e cocaina** | 7611746041009 | a |
 | **etilmetiltiambutene** | 7611746042006 | a |
-| **etilmorfina***(fatte salve le disposizioni applic**a**bili ai preparati contenenti etilmorfina)* | 7611746043003 | a |
+| **etilmorfina***(fatte salve le disposizioni applicabili ai preparati contenenti etilmorfina)* | 7611746043003 | a |
 | **etonitazene** | 7611746044000 | a |
 | **etorfina** | 7611746045007 | a |
 | **etoxeridina** | 7611746046004 | a |
@@ -667,7 +667,7 @@ Allegato 2
 | **fenoperidina** | 7611746102007 | a |
 | **fentanile** | 7611746047001 | a |
 | **p-fluorofentanile** | 7611746048008 | a |
-| **folcodina***(fatte salve le disposizioni applicab**i**li ai preparati contenenti folcodina)* | 7611746103004 | a |
+| **folcodina***(fatte salve le disposizioni applicabili ai preparati contenenti folcodina)* | 7611746103004 | a |
 | **furetidina** | 7611746049005 | a |
 | **GHB**vedere sotto acido 4-idrossibutirrico | 7611746400004 | a |
 | **idrocodone** | 7611746051008 | a |
@@ -684,9 +684,9 @@ Allegato 2
 | **levofenacilmorfano** | 7611746061007 | a |
 | **levometadone** | 7611746979845 | a |
 | **levometanfetamina** | 7611746290001 | a |
-| **levometorfano<br>***Il destrometorfano non sottostà a controlli* | 7611746059004 | a |
+| **levometorfano****<br>***Il destrometorfano non sottostà a controlli* | 7611746059004 | a |
 | **levomoramide** | 7611746060000 | a |
-| **levorfanolo<br>***Il destrorfano non sottostà a controlli* | 7611746062004 | a |
+| **levorfanolo****<br>***Il destrorfano non sottostà a controlli* | 7611746062004 | a |
 | **lisdexanfetamina** | 7611764965442 | a |
 | **mecloqualone** | 7611746126003 | a |
 | **metadolo**vedere sotto demefeptanolo | 7611746035008 | a |
@@ -723,9 +723,9 @@ Allegato 2
 | **norpipanone** | 7611746090007 | a |
 | **opiale**(alcaloidi dell’oppio, sali idroclorici) | 7611746997931 | a |
 | **opii crocata tinctura 1 % morfina** <br>vedere sotto oppio, tintura crocata 1 % morfina | 7611746091905 | a |
-| **opii extractum sicc 20 % morfina <br>**vedere sotto oppio, estratto secco 20 % morfina | 7611746157908 | a |
-| **opii pulvis normatus 10 % morfina <br>**vedere sotto oppio, polvere standardizzata 10 % morfina | 7611746078302 | a |
-| **opii tinctura normata 1 % morfina <br>**vedere sotto oppio, tintura standardizzata 1 % morfina | 7611746158905 | a |
+| **opii extractum sicc 20 % morfina****<br>**vedere sotto oppio, estratto secco 20 % morfina | 7611746157908 | a |
+| **opii pulvis normatus 10 % morfina****<br>**vedere sotto oppio, polvere standardizzata 10 % morfina | 7611746078302 | a |
+| **opii tinctura normata 1 % morfina****<br>**vedere sotto oppio, tintura standardizzata 1 % morfina | 7611746158905 | a |
 | **oppio/oppio grezzo***(fatte salve le disposizioni applicabiliai preparati contenenti oppio)* | 7611746160007 | a |
 | **oppio, estratto secco 20 % morfina** | 7611746157908 | a |
 | **oppio, polvere standardizzata 10 % morfina** | 7611746078302 | a |
@@ -734,8 +734,8 @@ Allegato 2
 | **oripavina** | 7611746270003 | a |
 | **ossicodone** | 7611746092001 | a |
 | **ossimorfone** | 7611746093008 | a |
-| **paglia di papavero, concentrato di<br>**Il concentrato di paglia di papavero è il prodotto ottenuto dalla lavorazione della paglia di papavero al fine di concentrare i suoi alcaloidi, quando questo prodotto è messo in commercio. | 7611746075004 | a |
-| **paglia di papavero per la fabbricazione di stupef****a****centi** | 7611746074007 | a |
+| **paglia di papavero, concentrato di****<br>**Il concentrato di paglia di papavero è il prodotto ottenuto dalla lavorazione della paglia di papavero al fine di concentrare i suoi alcaloidi, quando questo prodotto è messo in commercio. | 7611746075004 | a |
+| **paglia di papavero per la fabbricazione di stupefacenti** | 7611746074007 | a |
 | **para-fluorofentanile**vedere sotto p-fluorofentanile | 7611746048008 | a |
 | **PCP**vedere sotto fenciclidina | 7611746124009 | a |
 | **pentazocina**[(±)-isomero; cis ] | 7611746094005 | a |
@@ -749,15 +749,15 @@ Allegato 2
 | **proeptazina** | 7611746106005 | a |
 | **properidina** | 7611746107002 | a |
 | **propiram** | 7611746108009 | a |
-| **racemetorfano<br>***Il destrometorfano non sottostà a controlli* | 7611746109006 | a |
+| **racemetorfano****<br>***Il destrometorfano non sottostà a controlli* | 7611746109006 | a |
 | **racemoramide** | 7611746110002 | a |
-| **racemorfano<br>***Il destrorfano non sottostà a controlli* | 7611746111009 | a |
+| **racemorfano****<br>***Il destrorfano non sottostà a controlli* | 7611746111009 | a |
 | **remifentanile** | 7611746340003 | a |
 | **sufentanile** | 7611746112006 | a |
 | **tapentadolo** | 7611746990888 | a |
 | **tebacone** | 7611746113003 | a |
 | **tebaina** | 7611746114000 | a |
-| **(-)-trans-delta-9-tetraidrocannabinolo per scopi <br>medici**(dronabinolo, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
+| **(-)-trans-delta-9-tetraidrocannabinolo per scopi****<br>medici**(dronabinolo, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
 | **Tetraidrocannabinolo (THC) per scopi medici**<br>tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC | 7611746946427 | a |
 | **tilidina**[(±)-isomero; trans] | 7611746116004 | a |
 | **tiofentanile** | 7611746115007 | a |
@@ -881,42 +881,42 @@ Allegato 5
 | **AB-CHMINACA****,**N-[1-(amminocarbonil)-2-metilpropil]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide | 7611746941224 | d |
 | **AB-FUBINACA,**N-[1-(amminocarbonil)-2-metilpropil]-1-[(4-fluorofenil)metil]-1H-indazolo-3-carbossamide, N-[1-ammino-3-metil-1-ossobutan-2-il]-1-[(4-fluorofenil)metil]-1H-indazolo-3-carbossamide | 7611746964346 | d |
 | **AB-PINACA****,** N-[1-(amminocarbonil)-2-metilpropil]-1-pentil-1H-indazolo-1-3-carbossammide | 7611746941248 | d |
-| **ADB-CHMINACA (MAB-CHMINACA)****,<br>**N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide, N-[1-ammino-3,3-dimetil-1-ossobutan-2-il]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide | 7611746943273 | d |
+| **ADB-CHMINACA (MAB-CHMINACA)****,****<br>**N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide, N-[1-ammino-3,3-dimetil-1-ossobutan-2-il]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide | 7611746943273 | d |
 | **ADB-FUBINACA,**N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-[(4-fluorofenil)metil]-1H-indazolo-3-carbossamide, N-[1-ammino-3,3-dimetil-1-ossobutan-2-il]-1-[(4-fluorofenil)metil]-1H-indazolo-3-carbossamide | 7611746941699 | d |
 | **acetilfentanile**,N-[1-(2-feniletil)-4-piperidil]-N-fenilacetammide | 7611746960522 | d |
-| **acido lisergico, dietilamide dell’ <br>**vedere sotto dietilamide dell’acido lisergico (LSD-25) | 7611746143000 | d |
+| **acido lisergico, dietilamide dell’****<br>**vedere sotto dietilamide dell’acido lisergico (LSD-25) | 7611746143000 | d |
 | **Acrilfentanil****,**Acriloilfentanil, N-(1-fenetilpiperidin-4-il)-N-fenilacrilammide | 7611746941194 | d |
 | **AH-7921**,(3,4-dicloro-N-[(1-dimetilamino)cicloesilmetil]benzammide | 7611746960867 | d |
 | **alpha-PHP, alfa-pirrolidinoesanofenone**, 1-fenil-2-(pirrolidin-1-il)esan-1-one | 7611746943396 | d |
 | **alfa-pirrolidinovalerofenone**,alfa-pirrolidinopentiofenone, alfa-PVP | 7611746958123 | d |
 | **AM-2201**,[1-(5-fluoropentil)-1H-indolo-3-il](naftalene-1-il)metanone | 7611746960690 | d |
-| **5F-AMB-PINACA (5F-AMB, 5F-MMB-PINACA),<br>**2-{[1-(5-fluoropentil)-1H-indazolo-3-il]formammide}-3-metilmetilbutanoato, metil-2-{[1-(5-fluoropentil)-1H-indazolo-3-carbonil]ammino}-3-metilbutanoato | 7611746943211 | d |
+| **5F-AMB-PINACA (5F-AMB, 5F-MMB-PINACA),****<br>**2-{[1-(5-fluoropentil)-1H-indazolo-3-il]formammide}-3-metilmetilbutanoato, metil-2-{[1-(5-fluoropentil)-1H-indazolo-3-carbonil]ammino}-3-metilbutanoato | 7611746943211 | d |
 | **2-amino-1-(2,5-dimetossi-4-metil)-fenilpropano**vedere sotto 2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
 | **cis-2-amino-4-metilfenil-2-oxazolina** <br>vedere sotto 4-metilaminorex | 7611746999379 | d |
 | **2-aminopropiofenone**vedere sotto catinone | 7611746134008 | d |
 | **3-(2-aminobutil)-indolo**vedere sotto etriptamina | 7611746227007 | d |
 | **1-(benzo[d][1,3]diossol-5-il)-2-(pirrolidin-1-il)pentan-1-one**vedere sotto 3,4-metilendiossipirovalerone | 7611746990970 | d |
-| **brolanfetamina <br>**vedere sotto 4-brom-2,5-dimetossianfetamina | 7611746137009 | d |
+| **brolanfetamina****<br>**vedere sotto 4-brom-2,5-dimetossianfetamina | 7611746137009 | d |
 | **4-brom-2,5-dimetossianfetamina**(DOB) <br>[(±)-isomero] | 7611746137009 | d |
 | **4-brom-2,5-dimetossifeniletilamina**(2C-B) | 7611746350002 | d |
 | **1-butil-3-(1-naftoil)indolo**vedere sotto JWH-073 | 7611746990901 | d |
 | **butirfentanile,** butanoil fentanile, N-fenil-N-(1-(2-feniletil)-4-piperidinil)-butanammide | 7611746958673 | d |
 | **butylone**vedere sotto 2-metilamino-1-(3,4-metilenediossifenil)butan-1-one | 7611746990994 | d |
-| **Canapa <br>**Piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alla canapa per scopi medici) | 7611746999522 | d |
-| **Canapa, estratto<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’estratto di canapa per scopi medici) | 7611746999515 | d |
-| **Canapa, olio<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’olio di canapa per scopi medici) | 7611746999485 | d |
-| **Canapa, resina (hashish)<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla resina di canapa per scopi medici) | 7611746999508 | d |
-| **Canapa, semi<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
-| **Canapa, talee<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alle talee di canapa destinate alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
-| **Canapa, tintura<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla tintura di canapa per scopi medici) | 7611746999492 | d |
+| **Canapa****<br>**Piante di canapa o parti delle stesse che presentano una concentrazione media di THC totale pari almeno all’1,0 % e tutti gli oggetti e i preparati fabbricati che presentano una concentrazione media di THC totale pari almeno all’1,0 % o fabbricati a partire da canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alla canapa per scopi medici) | 7611746999522 | d |
+| **Canapa, estratto****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’estratto di canapa per scopi medici) | 7611746999515 | d |
+| **Canapa, olio****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili all’olio di canapa per scopi medici) | 7611746999485 | d |
+| **Canapa, resina (hashish)****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla resina di canapa per scopi medici) | 7611746999508 | d |
+| **Canapa, semi****<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili ai semi di canapa destinati alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Canapa, talee****<br>**per piante di canapa con una concentrazione media di THC totale pari almeno all’1,0 % (fatte salve le disposizioni applicabili alle talee di canapa destinate alla coltivazione per la fabbricazione farmaceutica) | 7611746999522 | d |
+| **Canapa, tintura****<br>**vedere sotto Canapa (fatte salve le disposizioni applicabili alla tintura di canapa per scopi medici) | 7611746999492 | d |
 | **cannabis**vedere sotto canapa | 7611746999522 | d |
 | **catha edulis, foglie**(foglie della pianta di kath) | 7611746999270 | d |
 | **catinone** | 7611746134008 | d |
 | **Ciclopropilfentanil****,**N-fenil-N-[1-(2-feniletil)piperidina-4-il]ciclopropanocarbossammide | 7611746943297 | d |
 | **2C-B**vedere sotto 4-brom-2,5-dimetossifeniletilamina | 7611746350002 | d |
-| **1-(2-clorofenil)piperazina <br>**vedere sotto o-clorofenil-piperazina | 7611746991045 | d |
-| **1-(3-clorofenil)piperazina <br>**vedere sotto m-clorofenil-piperazina | 7611746991038 | d |
-| **1-(4-clorofenil)piperazina <br>**vedere sotto p-clorofenil-piperazina | 7611746991021 | d |
+| **1-(2-clorofenil)piperazina****<br>**vedere sotto o-clorofenil-piperazina | 7611746991045 | d |
+| **1-(3-clorofenil)piperazina****<br>**vedere sotto m-clorofenil-piperazina | 7611746991038 | d |
+| **1-(4-clorofenil)piperazina****<br>**vedere sotto p-clorofenil-piperazina | 7611746991021 | d |
 | **m-clorofenilpiperazina**(m-CPP) | 7611746991038 | d |
 | **o-clorofenilpiperazina**(o-CPP) | 7611746991045 | d |
 | **p-clorofenilpiperazina**(p-CPP) | 7611746991021 | d |
@@ -946,16 +946,16 @@ Allegato 5
 | **N,N-dietillisergamide**vedere sotto dietilamide dell’acido lisergico | 7611746143000 | d |
 | **N,N-dietiltriptamina**(DET) | 7611746135005 | d |
 | **3-(2-dimetilaminoetil)-indol-4-ile, diidrogenofosfato**vedere sotto psilocibina | 7611746152002 | d |
-| **3-(2-dimetilaminoetil)-indol-4-olo <br>**vedere sotto psilocina | 7611746151005 | d |
+| **3-(2-dimetilaminoetil)-indol-4-olo****<br>**vedere sotto psilocina | 7611746151005 | d |
 | **3-(2-dimetilaminoetil)-indolo**vedere sotto <br>N,N-dimetiltriptamina | 7611746297000 | d |
-| **5-(1,1-dimetileptil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497 | 7611746990963 | d |
+| **5-(1,1-dimetileptil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497 | 7611746990963 | d |
 | **3-[4-(1,1-dimetileptil)-2-idrossifenil]-cicloesanolo**vedere sotto CP 47,497 | 7611746990963 | d |
 | **dimetileptiltetraidrocannabinolo**(DMHP) | 7611746141006 | d |
-| **5-(1,1-dimetilesil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497-C6-omologhi | 7611746990956 | d |
+| **5-(1,1-dimetilesil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497-C6-omologhi | 7611746990956 | d |
 | **3-[4-(1,1-dimetilesil)-2-idrossifenil]-cicloesanolo**vedere sotto CP 47,497-C6- omologhi | 7611746990956 | d |
-| **5-(1,1-dimetilnonil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497-C9-omologhi | 7611746990932 | d |
+| **5-(1,1-dimetilnonil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497-C9-omologhi | 7611746990932 | d |
 | **3-[4-(1,1-dimetilnonil)-2-idrossifenil]-cicloesanolo**vedere sotto CP 47,497-C9-omologhi | 7611746990932 | d |
-| **5-(1,1-dimetiloctil)-2-[3-idrossicicloesil]-fenolo <br>**vedere sotto CP 47,497-C8-omologhi | 7611746990949 | d |
+| **5-(1,1-dimetiloctil)-2-[3-idrossicicloesil]-fenolo****<br>**vedere sotto CP 47,497-C8-omologhi | 7611746990949 | d |
 | **3-[4-(1,1-dimetiloctil)-2-idrossifenil]-cicloesanolo**vedere sotto CP 47,497-C8-omologhi | 7611746990949 | d |
 | **N,N-dimetiltriptamina**(DMT) | 7611746297000 | d |
 | **2,5-dimetossi-4-etilanfetamina** (DOET) [(±)-isomero] | 7611746138006 | d |
@@ -969,7 +969,7 @@ Allegato 5
 | **DOB** vedere sotto 4-brom-2,5-dimetossianfetamina | 7611746137009 | d |
 | **DOET**vedere sotto 2,5-dimetossi-4-etilanfetamina | 7611746138006 | d |
 | **DOM**(STP)vedere sotto <br>2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
-| **Dronabinolo <br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo (fatte salve le disposizioni applicabili al dronabinolo per scopi medici) | 7611746155010 | d |
+| **Dronabinolo****<br>**vedere sotto (-)-trans-delta-9-tetraidrocannabinolo (fatte salve le disposizioni applicabili al dronabinolo per scopi medici) | 7611746155010 | d |
 | **efedrone**vedere sotto metcatinone | 7611746331001 | d |
 | **eroina**(diacetilmorfina/dimorfina) | 7611746050001 | d |
 | **1-esil-3-(1-naftoil)indolo**vedere sotto JWH-019 | 7611746990918 | d |
@@ -983,11 +983,11 @@ Allegato 5
 | **4-etiltio-2,5-dimetossifenetilamina** (2C-T-2) | 7611746137016 | d |
 | **1-(1-fenilcicloesil)-pirrolidina**vedere sotto roliciclidina | 7611746153009 | d |
 | **Flualprazolam****,**8-cloro-6-(2-fluorofenil)-1-metil-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepina | 7611746943402 | d |
-| **2-fluorofentanil, orto-fluorofentanil****,<br>**N-(2-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]propanammide | 7611746943310 | d |
+| **2-fluorofentanil, orto-fluorofentanil****,****<br>**N-(2-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]propanammide | 7611746943310 | d |
 | **4-Fluorisobutirfentanil****,**N-(4-fluorofenil)-N-(1-fenetilpiperidina-4-il)isobutirrammide | 7611746941200 | d |
 | **4-fluoroanfetamina** | 7611746991052 | d |
-| **4-fluorobutirilfentanil, parafluorobutirrilfentanil****,<br>**N-(4-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]butanammide | 7611746943327 | d |
-| **1-(4-fluorofenil)propan-2-amina <br>**vedere sotto 4-fluoro-anfetamina | 7611746991052 | d |
+| **4-fluorobutirilfentanil, parafluorobutirrilfentanil****,****<br>**N-(4-fluorofenil)-N-[1-(2-feniletil)piperidina-4-il]butanammide | 7611746943327 | d |
+| **1-(4-fluorofenil)propan-2-amina****<br>**vedere sotto 4-fluoro-anfetamina | 7611746991052 | d |
 | **4F-MDMB-BINACA (4F-MDMB-BUTINACA)**, metil-2-{[1- (4-fluorobutil)-1H-indazolo-3-carbonil]ammino}-3,3-dimetilbutanoato | 7611746943365 | d |
 | **5F-MDMB-PICA (5F-MDMB-2201),**metil-2-{[1-(5-fluoropentil)-1H-indolo-3-carbonil]ammino}-3,3-dimetilbutanoato | 7611746943204 | d |
 | **5F-MDMB-PINACA****, 5F-ADB,**metil-2-[1-(5-fluoropentil)-1H-indazolo-3-carbossamide]-3,3-dimetilbutanoato | 7611746941231 | d |
@@ -999,7 +999,7 @@ Allegato 5
 | **ibogaina** | 7611746235002 | d |
 | **1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo[b,d]pirano**vedere sotto dimetileptiltetraidrocannabinolo | 7611746141006 | d |
 | **1-idrossi-3-n-esil-7,8,9,10-tetraidro-6,6,9-trimetil-6H-benzo[b,d]pirano**vedere sotto paraesile | 7611746149002 | d |
-| **N-idrossi-3,4-metilendiossianfetamina <br>**(N-idrossi-MDA) | 7611746142003 | d |
+| **N-idrossi-3,4-metilendiossianfetamina****<br>**(N-idrossi-MDA) | 7611746142003 | d |
 | **N-idrossi-****MDA**vedere sotto N-idrossi-3,4-metilendiossianfetamina | 7611746142003 | d |
 | **JWH-018, 1-pentil-3-(1-naftoil)indolo** | 7611746990925 | d |
 | **JWH-019, 1-esil-3-(1-naftoil)indolo** | 7611746990918 | d |
@@ -1020,11 +1020,11 @@ Allegato 5
 | **mescalina** | 7611746144007 | d |
 | **metcatinone**(efedrone) [(±)-isomero] | 7611746331001 | d |
 | **Metossiacetilfentanil****,**2-metossi-N-fenil-N-[1-(2-feniletil)piperidina-4-il]acetamide | 7611746943303 | d |
-| **2-(metilamino)-1-fenilpropan-1-one <br>**vedere sotto metcatinone | 7611746331001 | d |
+| **2-(metilamino)-1-fenilpropan-1-one****<br>**vedere sotto metcatinone | 7611746331001 | d |
 | **2-metilamino-1-(3,4-metilenediossifenil)butan-1-one**(butylone) | 7611746990994 | d |
 | **4-metilaminorex** | 7611746999379 | d |
 | **N-metil-1-(1,3-benzodiossol-5-il)-2-butilamina** vedere sotto alpha-etil-N-metil-3,4-metilendiossianfetamina | 7611746976806 | d |
-| **1-(4-metilfenil)-2-metilaminopropan-1-one <br>**vedere sotto 4-metilmetcatinone | 7611746991007 | d |
+| **1-(4-metilfenil)-2-metilaminopropan-1-one****<br>**vedere sotto 4-metilmetcatinone | 7611746991007 | d |
 | **3,4-metilendiossianfetamina**(MDA) [(±)-isomero] | 7611746459002 | d |
 | **(3,4-metilendiossifenil)-2-metilaminopropan-1-one**vedere sotto 3,4-metilendiossimetcatinone | 7611746990987 | d |
 | **3,4-metilendiossimetanfetamina**(MDMA) [(±)-isomero] | 7611746148005 | d |
@@ -1036,21 +1036,21 @@ Allegato 5
 | **metiopropamina, MPA,**N-metil-1-(tiofen-2-il)propan-2-ammina | 7611746965145 | d |
 | **metossetamina**, 2-(3-metossifenil)-2-(etilamino cicloesanone | 7611746964728 | d |
 | **p-metossianfetamina** (PMA) | 7611746150008 | d |
-| **2-(2-metossifenil)-1-(1-pentilindol-3-il)etanone <br>**vedere sotto JWH-250 | 7611746990895 | d |
+| **2-(2-metossifenil)-1-(1-pentilindol-3-il)etanone****<br>**vedere sotto JWH-250 | 7611746990895 | d |
 | **p-metossimetanfetamina** (PMMA) | 7611746150015 | d |
 | **5-metossi-3,4-metilendiossianfetamina**(MMDA) | 7611746145004 | d |
 | **MDMB-CHMICA**, metil N-{[1-(cicloesilmetil)-1H-indolo-3-il]carbonile}-3-metil-L-valinato | 7611746958062 | d |
 | **MMDA**vedere sotto 5-metossi-3,4-metilendiossianfetamina | 7611746145004 | d |
 | **MT-45,**1-cicloesil-4-(1,2-difeniletil)piperazina | 7611746958130 | d |
 | **4-****MTA**vedere sotto 4-metiltioanfetamina | 7611746354000 | d |
-| **(naftalene-1-il)(1-butil-1H-indol-3-il)metanone <br>**vedere sotto JWH-073 | 7611746990901 | d |
-| **(naftalene-1-il)(1-esil-1H-indol-3-il)metanone <br>**vedere sotto JWH-019 | 7611746990918 | d |
-| **(naftalene-1-il)(1-pentil-1H-indol-3-il)metanone <br>**vedere sotto JWH-018 | 7611746990925 | d |
+| **(naftalene-1-il)(1-butil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-073 | 7611746990901 | d |
+| **(naftalene-1-il)(1-esil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-019 | 7611746990918 | d |
+| **(naftalene-1-il)(1-pentil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-018 | 7611746990925 | d |
 | **25B-NBOMe,**(2-(4-bromo-2,5-dimetossifenil)-N-(2-metossibenzil)etilammina | 7611746964520 | d |
 | **25C-NBOMe,**(2-(4-cloro-2,5-dimetossifenil)-N-(2-metossibenzil)etilammina | 7611746963899 | d |
 | **25I-NBOMe,**(2-(4-iodio-2,5-dimetossifenil)-N-(2-metossibenzil)etilammina | 7611746958468 | d |
 | **Ocfentanil****,** N-(2-fluoropenil)-2-metossi-N-[1-(2-feniletil)piperidina-4-il]acetamide | 7611746941170 | d |
-| **oppio da fumare e residui provenienti dalla sua <br>fabbricazione o utilizzazione** | 7611746131007 | d |
+| **oppio da fumare e residui provenienti dalla sua****<br>fabbricazione o utilizzazione** | 7611746131007 | d |
 | **panaeolus**vedere sotto funghi allucinogeni | 7611746370000 | d |
 | **paraesile**(sinesile) | 7611746149002 | d |
 | **para-metil-4-metilaminorex,**4,4’-DMAR | 7611746958116 | d |
@@ -1059,7 +1059,7 @@ Allegato 5
 | **PCE**vedere sotto eticiclidina | 7611746140009 | d |
 | **PCPY**vedere sotto roliciclidina | 7611746153009 | d |
 | **pentedrone**,2-(metilamino)-1-fenilpentan-1-one | 7611746958079 | d |
-| **1-pentil-3-(2-metossifenilacetil)indolo <br>**vedere sotto JWH-250 | 7611746990895 | d |
+| **1-pentil-3-(2-metossifenilacetil)indolo****<br>**vedere sotto JWH-250 | 7611746990895 | d |
 | **1-pentil-3-(1-naftoil)indolo**vedere sotto JWH-018 | 7611746990925 | d |
 | **peyotl**(Lophophora williamsii) | 7611746371007 | d |
 | **PHP**vedere sotto roliciclidina | 7611746153009 | d |
@@ -1091,7 +1091,7 @@ Allegato 5
 | **1-(3-trifluorometilfenil)piperazina** <br>vedere sotto trifluorometilfenilpiperazina | 7611746991014 | d |
 | **2,4,5-trimetossianfetamina** (TMA-2) | 7611746156000 | d |
 | **3,4,5-trimetossianfetamina**(TMA) | 7611746136019 | d |
-| **1-(3,4,5-trimetossifenil)-2-aminoetano <br>**vedere sotto mescalina | 7611746144007 | d |
+| **1-(3,4,5-trimetossifenil)-2-aminoetano****<br>**vedere sotto mescalina | 7611746144007 | d |
 | **U-47700,**3,4-dicloro-N-(2-(dimetilamino)cicloesile)-N-metilbenzammide | 7611746958109 | d |
 | **UR-144****,**(1-pentil-1H-indolo-3-il](2,2,3,3-tetrametilciclopropil)metanone | 7611746941255 | d |
 | **Valerilfentanil****,**N-fenil-N-[1-(2-feniletil)piperidina-4-il]pentanammide | 7611746943235 | d |
@@ -1406,45 +1406,45 @@ Allegato 7
 
 | Numero | Designazione |
 |---|---|
-| 1 | **anidride acetica da 100 kg** Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
-| 2 | **acido N-acetilantranilico** |
-| 3 | **alfa-fenilacetoacetonitrile (APAAN)** |
-| 4 | **acido antranilico** |
-| 5 | **efedrina** |
-| 6 | **ergometrina** |
-| 7 | **ergotamina** |
-| 8 | **isosafrolo** |
-| 9 | **potassio permanganato da 5 kg** Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
-| 10 | **acido lisergico** |
-| 11 | **(3,4-metilendiossifenil)-2-propanone (MDP2P)** |
-| 12 | **norefedrina** |
-| 13 | **acido fenilacetico** |
-| 14 | **fenilpropanolamina (dl-norefedrina)** |
-| 15 | **fenil-2-propanone (P2P, BMK)** |
-| 16 | **piperidina** |
-| 17 | **piperonale** |
-| 18 | **pseudoefedrina** |
-| 19 | **safrolo** |
-| 20 | **olio di sassafrasso** |
-| 21 | **N-fenetil-4-piperidone (NPP)** |
-| 22 | **4-aminofenil-N-fenetilpiperidina (4-ANPP)** |
-| 23 | **3-osso-2-fenilbutanammide (APAA, alfa-fenilacetoacetamide)** |
-| 24 | **metilestere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico** |
-| 25 | **acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico** |
-| 26 | **Metil-alfa-fenilacetoacetato (metil-alfa-fenilacetoacetato, MAPA, <br>metil-3-osso-2-fenilbutanoato)** |
-| 100 | **preparati contenenti pseudoefedrina** Sono esclusi dalle misure di controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di pseudoefedrina, calcolata come base, che non supera i 50 mg per unità di somministrazione. |
-| 101 | **preparati contenenti efedrina** Sono esclusi dal controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di efedrina, calcolata come base, che non supera i 15 mg per unità di somministrazione, o non è superiore ai 10 mg/ml nelle forme non divise. |
-| 102 | **cloroefedrina** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 103 | **cloropseudoefedrina** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 1 | anidride acetica da 100 kg Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
+| 2 | acido N-acetilantranilico |
+| 3 | alfa-fenilacetoacetonitrile (APAAN) |
+| 4 | acido antranilico |
+| 5 | efedrina |
+| 6 | ergometrina |
+| 7 | ergotamina |
+| 8 | isosafrolo |
+| 9 | potassio permanganato da 5 kg Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità per il commercio interno e dall’obbligo di autorizzazione per l’importazione. |
+| 10 | acido lisergico |
+| 11 | (3,4-metilendiossifenil)-2-propanone (MDP2P) |
+| 12 | norefedrina |
+| 13 | acido fenilacetico |
+| 14 | fenilpropanolamina (dl-norefedrina) |
+| 15 | fenil-2-propanone (P2P, BMK) |
+| 16 | piperidina |
+| 17 | piperonale |
+| 18 | pseudoefedrina |
+| 19 | safrolo |
+| 20 | olio di sassafrasso |
+| 21 | N-fenetil-4-piperidone (NPP) |
+| 22 | 4-aminofenil-N-fenetilpiperidina (4-ANPP) |
+| 23 | 3-osso-2-fenilbutanammide (APAA, alfa-fenilacetoacetamide) |
+| 24 | metilestere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico |
+| 25 | acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico |
+| 26 | **Metil-alfa-fenilacetoacetato (metil-alfa-fenilacetoacetato, MAPA,****<br>metil-3-osso-2-fenilbutanoato)** |
+| 100 | preparati contenenti pseudoefedrina Sono esclusi dalle misure di controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di pseudoefedrina, calcolata come base, che non supera i 50 mg per unità di somministrazione. |
+| 101 | preparati contenenti efedrina Sono esclusi dal controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di efedrina, calcolata come base, che non supera i 15 mg per unità di somministrazione, o non è superiore ai 10 mg/ml nelle forme non divise. |
+| 102 | cloroefedrina Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 103 | cloropseudoefedrina Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 104 | ... |
-| 105 | **acido fenil-2-idrossipropansolfonico** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 106 | **estere dell****’****acido fenilacetico da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 107 | **acido 2-metil-3-fenilossirancarbonico e i suoi esteri da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 108 | **acido 3-metil-3-fenilossirancarbonico e i suoi esteri da 100 g** |
+| 105 | acido fenil-2-idrossipropansolfonico Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 106 | estere dell’acido fenilacetico da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 107 | acido 2-metil-3-fenilossirancarbonico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 108 | acido 3-metil-3-fenilossirancarbonico e i suoi esteri da 100 g |
 |  | Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 109 | **Estere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico da 100g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 110 | **acido N-alchil-N-[3****’****,4****’****-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 111 | **acido N-[3****’****,4****’****-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 109 | Estere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico da 100g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 110 | acido N-alchil-N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
+| 111 | acido N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 112 | **Olivetolo (5-pentilbenzen-1,3-diolo)** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 
 Allegato 8
