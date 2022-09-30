@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/674"
 title: "Verordnung vom 27. Oktober 2021 über Pilotversuche im Zivildienst (ZDPV)"
 short: "ZDPV"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/674/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2021-674-20211201-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/674/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2021-674-20221001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Pilotversuche im Zivildienst
 
 (ZDPV)
 
-vom 27. Oktober 2021 (Stand am 1. Dezember 2021)
+vom 27. Oktober 2021 (Stand am 1. Oktober 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -132,7 +132,9 @@ Es evaluiert insbesondere:
 
 ###### Art. 15 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Dezember 2021 in Kraft und gilt bis zum 31. Dezember 2022.
+<sup>1</sup> Diese Verordnung tritt am 1. Dezember 2021 in Kraft und gilt bis zum 31. Dezember 2022.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2023 verlängert.[^7]
 
 [^1]: SR 824.0
 [^2]: SR 824.01
@@ -140,3 +142,4 @@ Diese Verordnung tritt am 1. Dezember 2021 in Kraft und gilt bis zum 31. Dezembe
 [^4]: SR 824.01
 [^5]: SR 824.01
 [^6]: SR 824.01
+[^7]: Eingefügt durch Ziff. I der V vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 456).
