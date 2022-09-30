@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/2999/show_as_json"
+version: "2022-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/3396/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 05.07.2016 (Stand 01.09.2020)
+vom 05.07.2016 (Stand 01.10.2022)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -95,7 +95,7 @@ als Gesetz:[^2]
 
 ###### Art. 7 Zonenplan und Baureglement
 
-<sup>1</sup> Die politische Gemeinde unterteilt im Zonenplan ihr Gebiet in Zonen unterschiedlicher Nutzungsart, Nutzungsintensität und Immissionstoleranz.
+<sup>1</sup> Die politische Gemeinde unterteilt im Zonenplan ihr Gebiet in Zonen unterschiedlicher Nutzungsart, Nutzungsintensität und Immissionstoleranz. Keiner Zonierung bedürfen unproduktive Flächen, wie insbesondere Hochgebirge, Fels und Geröllhalden.\*
 
 <sup>2</sup> Sie erlässt im Baureglement die dazu gehörenden öffentlich-rechtlichen Bauvorschriften, soweit dieser Erlass solche vorsieht.
 
@@ -206,14 +206,20 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die politische Gemeinde:
 
-- a) legt im Rahmennutzungsplan die Entwicklungsziele, die Nutzungsart sowie die zulässigen Gebäudedimensionen und Abstände fest;
-- b) kann im Rahmennutzungsplan einzelne Areale oder Bauten unter Schutz stellen oder die Beseitigung bestimmter Bauten anordnen.
+- a)\* legt im Rahmennutzungsplan die Nutzungsart und die Grenzabstände an den Zonengrenzen fest;
+- b)\* kann im Rahmennutzungsplan weitere Massangaben für Hauptbauten nach Art. 79 dieses Erlasses festlegen.
+
+<sup>3</sup> Für Schwerpunktzonen besteht abweichend von Art. 7 Abs. 3 Bst. c dieses Erlasses eine unbefristete Pflicht zum Erlass von Sondernutzungsplänen.\*
+
+<sup>4</sup> Die politische Gemeinde kann im Rahmennutzungsplan eine andere Zonenart nach Art. 12 ff. dieses Erlasses festlegen, die auf Bauvorhaben im betroffenen Gebiet bis zum Vorliegen des Sondernutzungsplans nach Abs. 3 dieser Bestimmung Anwendung findet.\*
 
 ###### Art. 20 Weilerzonen (WE)
 
 <sup>1</sup> Weilerzonen dienen der Erhaltung bestehender Kleinsiedlungen ausserhalb des Siedlungsgebiets.
 
 <sup>2</sup> Sie sind zulässig, wenn sie im kantonalen Richtplan vorgesehen sind.
+
+<sup>3</sup> Neubauten sind zulässig, wenn sie nicht zu einer Ausdehnung des überbauten Gebiets führen.\*
 
 ###### Art. 21 Landwirtschaftszonen (L)
 
@@ -246,7 +252,9 @@ als Gesetz:[^2]
 - d) Landsicherung für Bauten und Anlagen im öffentlichen Interesse;
 - e) Massnahmen zugunsten des Natur- und Heimatschutzes.
 
-<sup>2</sup> Sondernutzungspläne dürfen keine materielle Änderung des Rahmennutzungsplans bewirken.
+<sup>2</sup> …\*
+
+<sup>3</sup> Die politische Gemeinde kann in Sondernutzungsplänen Bedingungen und Auflagen vorsehen.\*
 
 ###### Art. 24 b) Sondernutzungsplan als Baubewilligung
 
@@ -350,13 +358,17 @@ als Gesetz:[^2]
 
 ###### Art. 36 Fakultatives Referendum a) Gegenstände
 
-<sup>1</sup> Der Rahmennutzungsplan untersteht dem fakultativen Referendum in der politischen Gemeinde.
+<sup>1</sup> Dem fakultativen Referendum in der politischen Gemeinde unterstehen: \*
+
+- a)\* der Rahmennutzungsplan;
+- b)\* kommunale Sondernutzungspläne für Schwerpunktzonen nach Art. 19 dieses Erlasses;
+- c)\* kommunale Sondernutzungspläne, die eine materielle Zonenplanänderung bewirken. Sondernutzungspläne für den Abbau und die Deponie von Materialien gelten nicht als materielle Zonenplanänderung.
 
 <sup>2</sup> Auf die Unterstellung unter das fakultative Referendum kann verzichtet werden, wenn nur einzelne Grundeigentümerinnen oder Grundeigentümer betroffen sind, diese dem Verzicht zustimmen und keine öffentlichen Interessen berührt werden.
 
 ###### Art. 37 b) Verfahren
 
-<sup>1</sup> Im Rahmennutzungsplan wird die Unterstellung unter das fakultative Referendum festgehalten.
+<sup>1</sup> Im Rahmennutzungsplan oder im Sondernutzungsplan wird die Unterstellung unter das fakultative Referendum festgehalten.\*
 
 <sup>2</sup> Das Verfahren des fakultativen Referendums wird nach Abschluss des Einspracheverfahrens durchgeführt.
 
@@ -364,9 +376,11 @@ als Gesetz:[^2]
 
 ###### Art. 38 Genehmigung
 
-<sup>1</sup> Rahmennutzungsplan, Sondernutzungsplan und Schutzverordnung bedürfen der Genehmigung der zuständigen kantonalen Stelle.
+<sup>1</sup> Rahmennutzungsplan, kommunaler Sondernutzungsplan und Schutzverordnung bedürfen der Genehmigung der zuständigen kantonalen Stelle.\*
 
 <sup>2</sup> Die zuständige kantonale Stelle prüft die Erlasse auf Rechtmässigkeit sowie auf deren Übereinstimmung mit der kantonalen Richtplanung und der Sachplanung des Bundes.
+
+<sup>3</sup> Der kantonale Sondernutzungsplan bedarf der Genehmigung der Regierung.\*
 
 ### (1.2.2) 2. Enteignungsrecht
 
@@ -413,7 +427,7 @@ als Gesetz:[^2]
 - a) nur wenige Grundeigentümerinnen oder Grundeigentümer betroffen sind und diese dem Nutzungsplan zustimmen;
 - b) keine öffentlichen Interessen berührt werden.
 
-<sup>4</sup> Einsprachen enthalten bei Einreichung einen Antrag und eine Begründung.
+<sup>4</sup> …\*
 
 ## (1.3) III. Planungszone
 
@@ -491,7 +505,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Der Umlegungsplan regelt:
 
-- a) die Erschliessung, die Landabzüge und soweit erforderlich die Überbauungsmöglichkeiten;
+- a)\* die Erschliessung, die Landabzüge, die Umlegung oder Offenlegung von Gewässern und soweit erforderlich die Überbauungsmöglichkeiten;
 - b) die Neuzuteilung des Landes, die Lastenbereinigung, den Wertausgleich, die Entschädigungen sowie die Kostenverlegung.
 
 <sup>2</sup> Der Umlegungsplan berücksichtigt folgende Grundsätze:
@@ -746,9 +760,13 @@ als Gesetz:[^2]
 
 <sup>1</sup> Vorbauten sind punktuell oder nicht abgestützte, über die Fassade vorspringende Bauteile, wie Vordächer, Balkone, Erker, Veranden.
 
+###### Art. 76a\* Unterirdische Bauten
+
+<sup>1</sup> Unterirdische Bauten sind unbewohnte und keinem regelmässigen Aufenthalt von Personen dienende Bauten oder Bauteile, die mit Ausnahme von notwendigen Zugängen und Zufahrten sowie der Geländer und Brüstungen unter dem natürlich gewachsenen oder dem gestalteten Terrain liegen.
+
 ###### Art. 77 Niveaupunkt
 
-<sup>1</sup> Als Niveaupunkt gilt der Schwerpunkt des kleinsten aus Gebäudelänge und Gebäudebreite ohne Anbauten und Dachvorsprünge gebildeten Rechtecks auf dem massgebenden Terrain.
+<sup>1</sup> Als Niveaupunkt gilt der Schwerpunkt des flächenkleinsten Rechtecks auf dem massgebenden Terrain, welches das Gebäude ohne Vorbauten, Anbauten und Dachvorsprünge umhüllt.\*
 
 <sup>2</sup> Für Anbauten und zusammengebaute Gebäude wird der Niveaupunkt für jedes Gebäude oder jeden Gebäudeteil einzeln bestimmt.
 
@@ -762,7 +780,7 @@ als Gesetz:[^2]
 
 ###### Art. 79 Massangaben für Hauptbauten
 
-<sup>1</sup> Der kommunale Nutzungsplan enthält für Bauten und Bauteile Massangaben über Gesamthöhe, Grenzabstand und Gebäudeabstand.
+<sup>1</sup> Der kommunale Nutzungsplan enthält für Bauten und Bauteile Massangaben über Gesamthöhe und Grenzabstand.\*
 
 <sup>2</sup> Er kann Massangaben enthalten über:
 
@@ -770,9 +788,13 @@ als Gesetz:[^2]
 - b) Gebäudehöhe und Winkelmass für Dachraum;
 - c) Fassadenhöhe;
 - d) Baumassenziffer;
-- e) Terrainveränderungen.
+- d<sup>bis</sup>)\* Grünflächenziffer, ausgenommen in Arbeitszonen nach Art. 14 dieses Erlasses;
+- e)\* Terrainveränderungen;
+- f)\* Gebäudeabstand.
 
 <sup>3</sup> Die Gebäudeabstände nach den Bestimmungen der Feuerschutzgesetzgebung bleiben vorbehalten.
+
+<sup>4</sup> Für Schwerpunktzonen nach Art. 19 dieses Erlasses können im kommunalen Nutzungsplan von Abs. 1 und 2 dieser Bestimmung abweichende Regelbauvorschriften festgelegt werden.\*
 
 ###### Art. 80 Kleinbauten und Anbauten
 
@@ -790,9 +812,9 @@ als Gesetz:[^2]
 
 ###### Art. 82 Gebäudelänge und Gebäudebreite
 
-<sup>1</sup> Die Gebäudelänge bezeichnet die längere Seite des kleinsten die Baute ohne Anbauten und Dachvorsprünge umhüllenden Rechtecks.
+<sup>1</sup> Die Gebäudelänge bezeichnet die längere Seite des kleinsten die Baute umhüllenden Rechtecks, soweit diese über dem gestalteten Terrain liegt. Unberücksichtigt bleiben Anbauten, Dachvorsprünge sowie unterirdische Bauten nach Art. 76a dieses Erlasses.\*
 
-<sup>2</sup> Die Gebäudebreite bezeichnet die kürzere Seite des kleinsten die Baute ohne Anbauten und Dachvorsprünge umhüllenden Rechtecks.
+<sup>2</sup> Die Gebäudebreite bezeichnet die kürzere Seite des kleinsten die Baute umhüllenden Rechtecks, soweit diese über dem gestalteten Terrain liegt. Unberücksichtigt bleiben Anbauten, Dachvorsprünge sowie unterirdische Bauten nach Art. 76a dieses Erlasses.\*
 
 ###### Art. 83 Gesamthöhe
 
@@ -804,11 +826,11 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Gebäudehöhe bezeichnet den senkrechten Abstand zwischen dem Niveaupunkt und dem ausgemittelten Schnittpunkt der Fassade mit der Dachoberkante in der Fassadenmitte.
 
-<sup>2</sup> Bei Festlegung einer Gebäudehöhe wird wenigstens für zwei Gebäudeseiten auch ein Winkelmass für die Bestimmung des Dachraums festgelegt. Das Winkelmass beträgt höchstens 60 Grad.
+<sup>2</sup> Bei Festlegung einer Gebäudehöhe wird wenigstens für zwei Gebäudeseiten auch ein Winkelmass für die Bestimmung des Dachraums festgelegt.\*
 
 ###### Art. 85 Dachraum
 
-<sup>1</sup> Der Dachraum bezeichnet den Raum zwischen Gebäudehöhe und Gesamthöhe, wobei ab Gebäudehöhe oder entsprechender Fassade das Winkelmass nach Art. 84 Abs. 2 dieses Erlasses eingehalten wird.
+<sup>1</sup> Der Dachraum bezeichnet den Raum zwischen der höchstens zulässigen Gebäudehöhe und der höchstens zulässigen Gesamthöhe unter Einhaltung des nach Art. 84 Abs. 2 dieses Erlasses festgelegten Winkelmasses.\*
 
 <sup>2</sup> Das Winkelmass beträgt bis zum festgelegten Bruchteil des Fassadenabschnitts höchstens 90 Grad.
 
@@ -816,7 +838,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Fassadenhöhe bezeichnet den grössten Höhenunterschied zwischen der Dachoberkante und dem senkrecht darunterliegenden Punkt auf dem massgebenden Terrain der jeweiligen Fassade.
 
-### (2.2.4) 4. Dichteziffer
+### (2.2.4) 4. Nutzungsziffern\*
 
 ###### Art. 87 Baumassenziffer
 
@@ -826,27 +848,39 @@ als Gesetz:[^2]
 
 <sup>3</sup> Die Volumina offener Gebäudeteile werden nicht angerechnet.
 
+###### Art. 87a\* Grünflächenziffer
+
+<sup>1</sup> Die politischen Gemeinden können in einzelnen Zonen eine Grünflächenziffer vorschreiben. Diese bezeichnet das Verhältnis der anrechenbaren Grünfläche zur anrechenbaren Grundstücksfläche.
+
+<sup>2</sup> Als anrechenbare Grünfläche gelten natürliche oder bepflanzte Bodenflächen eines Grundstücks, die nicht versiegelt sind. Die politische Gemeinde kann im Rahmennutzungsplan festlegen, dass die Dachbegrünung angerechnet werden kann.
+
 ###### Art. 88 Anrechenbare Grundstücksfläche
 
 <sup>1</sup> Als anrechenbare Grundstücksfläche gilt die von der Baueingabe erfasste Grundstücksfläche, soweit sie nicht bereits früher beansprucht wurde.
 
-<sup>2</sup> Wird für Bau oder Korrektion öffentlicher Strassen oder Gewässer Boden abgetreten, wird dieser weiterhin zur anrechenbaren Grundstücksfläche gerechnet.
+<sup>2</sup> Wird für Bau oder Korrektion öffentlicher Strassen oder Gewässer Boden abgetreten, wird dieser bei der Baumassenziffer weiterhin zur anrechenbaren Grundstücksfläche gerechnet.\*
 
 ###### Art. 89 Nutzungsübertragung
 
-<sup>1</sup> Die Übertragung der Baumassenziffer auf ein Nachbargrundstück ist zulässig, wenn:
+<sup>1</sup> Die Übertragung der Baumassenziffer und der Grünflächenziffer auf ein Nachbargrundstück ist zulässig, wenn:\*
 
 - a) das belastete und das begünstigte Grundstück der gleichen Nutzungszone angehören;
-- b) die Grundeigentümerin oder der Grundeigentümer des belasteten Grundstücks schriftlich auf die entsprechende Nutzung verzichtet;
+- b)\* die Grundeigentümerin oder der Grundeigentümer des belasteten Grundstücks schriftlich auf eine entsprechende Nutzung verzichtet oder sich mit der Übernahme der anrechenbaren Grünfläche einverstanden erklärt;
 - c) keine öffentlichen oder schutzwürdigen privaten Interessen entgegenstehen.
 
-<sup>2</sup> Die Baubehörde verfügt den Nutzungsverzicht als öffentlich-rechtliche Eigentumsbeschränkung und lässt ihn im Grundbuch anmerken.
+<sup>2</sup> Die Baubehörde verfügt den Nutzungsverzicht oder die Übernahme der anrechenbaren Grünfläche als öffentlich-rechtliche Eigentumsbeschränkung und lässt dies im Grundbuch anmerken.\*
 
 ### (2.2.5) 5. Abstände
 
-###### Art. 90 Gewässerabstand
+###### Art. 90 Gewässerraum und Gewässerabstand\*
 
-<sup>1</sup> Die politische Gemeinde legt in der kommunalen Nutzungsplanung den Gewässerraum nach der Bundesgesetzgebung über den Gewässerschutz fest.
+<sup>1</sup> Die politische Gemeinde legt in der kommunalen Nutzungsplanung den Gewässerraum nach der Bundesgesetzgebung über den Gewässerschutz[^13] fest.\*
+
+<sup>1<sup>bis</sup></sup> Die für die Festlegung des Gewässerraums massgebliche Uferlinie liegt am:\*
+
+- a) Bodensee bei 396,7 Meter über Meer;
+- b) Walensee bei 420,6 Meter über Meer;
+- c) Zürichsee bei 406,2 Meter über Meer.
 
 <sup>2</sup> Gegenüber Gewässern, bei denen auf die Festlegung des Gewässerraums verzichtet wurde, gilt für Bauten und Anlagen in der Bauzone ein beidseitiger Abstand von fünf Metern.
 
@@ -873,7 +907,12 @@ als Gesetz:[^2]
 
 ###### Art. 92 Grenzabstand
 
-<sup>1</sup> Als Grenzabstand von Gebäuden gilt die kürzeste im Grundriss gemessene Entfernung zwischen Grenze und Fassade. Es gilt allseits der gleiche Grenzabstand.
+<sup>1</sup> Als Grenzabstand von Gebäuden gilt die kürzeste im Grundriss gemessene Entfernung zwischen Grenze und Fassade. Die politische Gemeinde kann einen grossen und einen kleinen Grenzabstand festlegen.\*
+
+<sup>1<sup>bis</sup></sup> Wird ein grosser Grenzabstand festgelegt, wird er gegenüber der am meisten nach Süden gerichteten Hauptwohnseite eingehalten. Die politische Gemeinde kann im Rahmennutzungsplan:\*
+
+- a) abweichende Ausrichtungen festlegen;
+- b) die Aufteilung der Summe der massgebenden Grenzabstände auf mehrere Hauptwohnseiten zu gleichen Teilen für den Fall zulassen, dass ein Gebäude zwei oder mehr annähernd gleichwertige Hauptwohnseiten aufweist.
 
 <sup>2</sup> Der Grenzabstand kann ungleich auf benachbarte Grundstücke verteilt werden, wenn sich die Eigentümerin oder der Eigentümer des benachbarten Grundstücks schriftlich zur Einhaltung eines entsprechend grösseren Grenzabstands verpflichtet. Die Baubehörde verfügt diese Verpflichtung als öffentlich-rechtliche Eigentumsbeschränkung und lässt sie im Grundbuch anmerken.
 
@@ -881,7 +920,7 @@ als Gesetz:[^2]
 
 ###### Art. 93 Gebäudeabstand
 
-<sup>1</sup> Als Gebäudeabstand gilt die kürzeste Entfernung zwischen zwei Fassaden. Er entspricht der Summe der für die beiden Gebäude vorgeschriebenen Grenzabstände. Er ist auch zwischen Gebäuden auf dem gleichen Grundstück einzuhalten.
+<sup>1</sup> Als Gebäudeabstand gilt die kürzeste Entfernung zwischen zwei Fassaden. Fehlen im kommunalen Rahmennutzungsplan Massangaben zum Gebäudeabstand, entspricht der Gebäudeabstand der Summe der für die beiden Gebäude vorgeschriebenen Grenzabstände. Er ist auch zwischen Gebäuden auf dem gleichen Grundstück einzuhalten.\*
 
 <sup>2</sup> Steht auf dem Nachbargrundstück ein Gebäude mit einem geringeren als dem nach den massgebenden Bestimmungen geltenden Grenzabstand, genügt anstelle des Gebäudeabstands die Einhaltung des Grenzabstands, wenn keine wichtigen öffentlichen Interessen entgegenstehen.
 
@@ -943,7 +982,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Mehrfamilienhäuser mit vier oder mehr Wohnungen, die neu erstellt werden, oder Teile, die erneuert werden, werden hinsichtlich des Zugangs hindernisfrei und bezüglich des Grundrisses anpassbar gestaltet.
 
-<sup>2</sup> Im Übrigen werden die Bestimmungen des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderung vom 13. Dezember 2002[^13] angewendet.
+<sup>2</sup> Im Übrigen werden die Bestimmungen des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderung vom 13. Dezember 2002[^14] angewendet.
 
 <sup>3</sup> Die Baubehörde kann von der Pflicht zur behindertengerechten Erstellung und Erneuerung von Bauten und Anlagen befreien, wenn der für die Menschen mit Behinderung zu erwartende Nutzen in einem Missverhältnis zum wirtschaftlichen Aufwand, zu Interessen des Umweltschutzes, des Natur- und Heimatschutzes oder zu Anliegen der Verkehrs- und Betriebssicherheit steht.
 
@@ -1015,7 +1054,7 @@ als Gesetz:[^2]
 
 ###### Art. 108 Ausnahmebewilligung
 
-<sup>1</sup> Die Baubehörde kann im Einzelfall mit Erteilung einer Ausnahmebewilligung von Vorschriften dieses Erlasses oder des Baureglements abweichen, wenn besondere Verhältnisse vorliegen oder die Durchsetzung der Vorschrift unzweckmässig und unbillig wäre.
+<sup>1</sup> Die Baubehörde kann im Einzelfall mit Erteilung einer Ausnahmebewilligung von Vorschriften dieses Erlasses, des Rahmennutzungsplans oder von Sondernutzungsplänen abweichen, wenn besondere Verhältnisse vorliegen oder die Durchsetzung der Vorschrift unzweckmässig und unbillig wäre.\*
 
 <sup>2</sup> Die Ausnahmebewilligung ist zulässig, wenn sie:
 
@@ -1031,17 +1070,17 @@ als Gesetz:[^2]
 - b) Waldabstand;
 - c) Zonenkonformität.
 
-###### Art. 109 Bestandesgarantie a) Umbauten und Erweiterungen innerhalb der Bauzone
+###### Art. 109 Bestandesgarantie a) Umbauten und Erweiterungen\*
 
-<sup>1</sup> Bestand und Erneuerung von formell rechtmässig erstellten Bauten und Anlagen innerhalb der Bauzone, die den geltenden Vorschriften oder Plänen widersprechen, sind gewährleistet.
+<sup>1</sup> Bestand und Erneuerung von formell rechtmässig erstellten Bauten und Anlagen, die den geltenden Vorschriften oder Plänen widersprechen, sind gewährleistet.\*
 
 <sup>2</sup> Umbauten, Zweckänderungen und Erweiterungen sind zulässig, soweit dadurch die Rechtswidrigkeit weder vermehrt noch wesentlich verstärkt wird. Keine Verstärkung der Rechtswidrigkeit liegt vor, wenn Bauten und Anlagen ohne Vergrösserung des umbauten Raums umgebaut oder in ihrem Zweck geändert werden, sowie beim Anbringen einer Wärme- und Schalldämmung.
 
 <sup>3</sup> Vorbehalten bleiben Anpassungs- und Sanierungspflichten nach besonderen Vorschriften.
 
-###### Art. 110 b) Wiederaufbau innerhalb der Bauzone
+###### Art. 110 b) Wiederaufbau\*
 
-<sup>1</sup> Der Wiederaufbau innerhalb der Bauzone ist im bisherigen Umfang zulässig, wenn:
+<sup>1</sup> Der Wiederaufbau ist im bisherigen Umfang zulässig, wenn:\*
 
 - a) die künftige Nutzung dem Zweck der Nutzungszone entspricht;
 - b) keine überwiegenden Interessen entgegenstehen;
@@ -1118,7 +1157,7 @@ als Gesetz:[^2]
 - b) die Errichtung, den Betrieb und die Erhaltung von Naturpärken von nationaler Bedeutung nach Bundesrecht;
 - c) die Information der Öffentlichkeit über den Natur- und Landschaftsschutz.
 
-<sup>2</sup> Beiträge an Massnahmen zur Bewahrung und Überlieferung von Bau- und archäologischen Denkmälern richten sich nach den Bestimmungen des Kulturerbegesetzes vom 15. August 2017[^14] und des Kulturförderungsgesetzes vom 15. August 2017[^15].\*
+<sup>2</sup> Beiträge an Massnahmen zur Bewahrung und Überlieferung von Bau- und archäologischen Denkmälern richten sich nach den Bestimmungen des Kulturerbegesetzes vom 15. August 2017[^15] und des Kulturförderungsgesetzes vom 15. August 2017[^16].\*
 
 <sup>3</sup> Die Beiträge werden mit Verfügung oder Leistungsvereinbarung festgesetzt.
 
@@ -1264,7 +1303,7 @@ als Gesetz:[^2]
 
 - a) Verfahren über Erlass und Änderung von Sondernutzungsplänen, die für Errichtung oder Änderung einer Baute oder einer Anlage erforderlich sind;
 - b) generelle Projekte bei landwirtschaftlichen Strukturverbesserungen;
-- c) Verfahren nach dem Enteignungsgesetz vom 31. Mai 1984[^16];
+- c) Verfahren nach dem Enteignungsgesetz vom 31. Mai 1984[^17];
 - d) Bewilligungsverfahren für Veranstaltungen nach der Einführungsgesetzgebung zur eidgenössischen Waldgesetzgebung sowie der eidgenössischen Strassenverkehrsgesetzgebung;
 - e) Verfahren über Änderung oder Erlass von Zonenplänen und Sondernutzungsplänen, die in Zusammenhang mit einem Rodungsverfahren nach der Einführungsgesetzgebung zur eidgenössischen Waldgesetzgebung stehen.
 
@@ -1311,7 +1350,7 @@ als Gesetz:[^2]
 - f) mobile Bauten und Anlagen wie Festhütten, Zelte, Verpflegungs- und Verkaufsstätten, Tribünen und dergleichen während höchstens drei Monaten je Kalenderjahr;
 - g) Unterhalt von Bauten und Anlagen sowie geringfügige Änderungen im Innern von bestehenden Gebäuden;
 - h) unbeleuchtete Aussenreklamen von insgesamt weniger als 2 m² Ansichtsflächen sowie vorübergehende Baureklamen;
-- i) Anlagen zur Gewinnung von Solarenergie nach den Bestimmungen des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^17].
+- i) Anlagen zur Gewinnung von Solarenergie nach den Bestimmungen des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^18].
 
 <sup>3</sup> Die Kombination mehrerer bewilligungsfreier Bauvorhaben ist in der Regel bewilligungspflichtig.
 
@@ -1327,7 +1366,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Baubehörde gibt das Baugesuch:
 
-- a)\* im amtlichen Publikationsorgan oder durch öffentlichen Anschlag sowie im Internet bekannt. Die zusätzliche Bekanntmachung im Internet entfällt, wenn das amtliche Publikationsorgan der Gemeinde die Publikationsplattform nach Art. 22 und 27 des Publikationsgesetzes vom 14. August 2018[^18] ist;
+- a)\* im amtlichen Publikationsorgan oder durch öffentlichen Anschlag sowie im Internet bekannt. Die zusätzliche Bekanntmachung im Internet entfällt, wenn das amtliche Publikationsorgan der Gemeinde die Publikationsplattform nach Art. 22 und 27 des Publikationsgesetzes vom 14. August 2018[^19] ist;
 - b) Grundeigentümerinnen oder Grundeigentümern, deren Grundstück nicht mehr als 30 Meter von der geplanten Baute oder Anlage entfernt ist, mit eingeschriebenem Brief zur Kenntnis.
 
 <sup>2</sup> Die Bekanntmachung durch öffentlichen Anschlag ist zulässig, wenn die geplante Baute oder Anlage keine Interessen von Eigentümerinnen oder Eigentümern von Grundstücken berührt, die mehr als 30 Meter von der geplanten Baute oder Anlage entfernt sind, und keine Auswirkungen, wie weitreichende Immissionen, verursacht.
@@ -1400,6 +1439,8 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Baubehörde verlängert die Frist auf Gesuch hin einmal um zwei Jahre.
 
+<sup>3</sup> Die Fristen ruhen während der Rechtshängigkeit von privatrechtlichen Baueinspracheprozessen.\*
+
 ###### Art. 149 Nachlaufende Bewilligung
 
 <sup>1</sup> Die Baubehörde kann anordnen, dass für das Bauvorhaben untergeordnete Einzelheiten, deren Beurteilung keinen Koordinationsbedarf auslöst, wie technische Ausführungsdetails oder Gestaltungsdetails, vor Ausführung zur Genehmigung eingereicht werden.
@@ -1429,7 +1470,7 @@ als Gesetz:[^2]
 
 ###### Art. 152 Gesetz über die Verwaltungsrechtspflege
 
-<sup>1</sup> Soweit dieser Erlass keine Vorschriften enthält, gelten für das Einspracheverfahren sachgemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^19] über den Rekurs.
+<sup>1</sup> Soweit dieser Erlass keine Vorschriften enthält, gelten für das Einspracheverfahren sachgemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^20] über den Rekurs.
 
 ###### Art. 153 Öffentlich-rechtliche Einsprache
 
@@ -1443,7 +1484,7 @@ als Gesetz:[^2]
 
 ###### Art. 154 Privatrechtliche Einsprachen im Baubewilligungsverfahren a) nach Art. 684 ZGB
 
-<sup>1</sup> Während der Auflagefrist kann schriftlich privatrechtliche Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^20] erhoben und geltend gemacht werden, dass das Bauvorhaben übermässige Einwirkungen auf fremdes Eigentum bewirke.
+<sup>1</sup> Während der Auflagefrist kann schriftlich privatrechtliche Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^21] erhoben und geltend gemacht werden, dass das Bauvorhaben übermässige Einwirkungen auf fremdes Eigentum bewirke.
 
 <sup>2</sup> Über die Einsprachen wird im öffentlich-rechtlichen Verfahren entschieden.
 
@@ -1467,9 +1508,14 @@ als Gesetz:[^2]
 
 ###### Art. 157 Entscheid
 
-<sup>1</sup> Über die öffentlich-rechtliche Einsprache wird gleichzeitig mit der Verfügung im Baubewilligungs- oder Unterschutzstellungsverfahren oder mit der Festsetzung eines Nutzungsplans entschieden.
+<sup>1</sup> Über die öffentlich-rechtliche Einsprache wird gleichzeitig mit der Verfügung im Baubewilligungs- oder Unterschutzstellungsverfahren entschieden.\*
 
-<sup>2</sup> Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^21] wird in einer gesonderten Verfügung gleichzeitig mit dem Entscheid über die Baubewilligung entschieden.
+<sup>1<sup>bis</sup></sup> Über die öffentlich-rechtliche Einsprache wird entschieden:\*
+
+- a) im kommunalen Nutzungsplanverfahren vor Einholung der Genehmigung der zuständigen kantonalen Stelle;
+- b) im kantonalen Nutzungsplanverfahren gleichzeitig mit der Genehmigung der Regierung.
+
+<sup>2</sup> Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^22] wird in einer gesonderten Verfügung gleichzeitig mit dem Entscheid über die Baubewilligung entschieden.
 
 ## (4.4) IV. Vollzug und Strafen
 
@@ -1519,25 +1565,25 @@ als Gesetz:[^2]
 
 # (5.) E. Schlussbestimmungen
 
-###### Art. 163 [^22]
+###### Art. 163 [^23]
 
-###### Art. 164 [^23]
+###### Art. 164 [^24]
 
-###### Art. 165 [^24]
+###### Art. 165 [^25]
 
-###### Art. 166 [^25]
+###### Art. 166 [^26]
 
-###### Art. 167 [^26]
+###### Art. 167 [^27]
 
-###### Art. 168 [^27]
+###### Art. 168 [^28]
 
-###### Art. 169 [^28]
+###### Art. 169 [^29]
 
-###### Art. 170 [^29]
+###### Art. 170 [^30]
 
-###### Art. 171 [^30]
+###### Art. 171 [^31]
 
-###### Art. 172 [^31]
+###### Art. 172 [^32]
 
 ###### Art. 173 Übergangsbestimmungen a) Baubewilligungsverfahren
 
@@ -1547,7 +1593,7 @@ als Gesetz:[^2]
 
 ###### Art. 174 b) Planerlassverfahren
 
-<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^32] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
+<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^33] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
 
 ###### Art. 175 c) Rahmennutzungspläne
 
@@ -1576,7 +1622,7 @@ als Gesetz:[^2]
 
 <sup>3</sup> Nach Ablauf der Frist kann das zuständige Departement anstelle der politischen Gemeinde Schutzinventare erlassen. Die Bestimmungen über das Verfahren für den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.
 
-###### Art. 177 [^33]
+###### Art. 177 [^34]
 
 nGS 2017-049
 
@@ -1585,9 +1631,57 @@ nGS 2017-049
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 7, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 19, Abs. 2, a) | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 19, Abs. 2, b) | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 19, Abs. 3 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 19, Abs. 4 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 20, Abs. 3 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 23, Abs. 2 | aufgehoben | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 23, Abs. 3 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 36, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 36, Abs. 1, a) | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 36, Abs. 1, b) | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 36, Abs. 1, c) | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 37, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 38, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 38, Abs. 3 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 41, Abs. 4 | aufgehoben | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 50, Abs. 1, a) | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 76a | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 77, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 79, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 79, Abs. 2, d<sup>bis</sup>) | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 79, Abs. 2, e) | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 79, Abs. 2, f) | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 79, Abs. 4 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 82, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 82, Abs. 2 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 84, Abs. 2 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 85, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Gliederungstitel 2.2.4 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 87a | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 88, Abs. 2 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 89, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 89, Abs. 1, b) | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 89, Abs. 2 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 90 | Artikeltitel geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 90, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 90, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 92, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 92, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 93, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 108, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 109 | Artikeltitel geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 109, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 110 | Artikeltitel geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 110, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 117, Abs. 2 | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 | Art. 127, Abs. 2 | eingefügt | 2017-059 | 15.08.2017 | 01.01.2018 |
 | Art. 139, Abs. 1, a) | geändert | 2019-028 | 14.08.2018 | 01.06.2019 |
+| Art. 148, Abs. 3 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 157, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 157, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 162, Abs. 1, d) | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 | Art. 175a | eingefügt | 2020-065 | 21.07.2020 | 01.09.2020 |
 
@@ -1601,6 +1695,54 @@ nGS 2017-049
 | 15.08.2017 | 01.01.2018 | Art. 162, Abs. 1, d) | geändert | 2017-059 |
 | 14.08.2018 | 01.06.2019 | Art. 139, Abs. 1, a) | geändert | 2019-028 |
 | 21.07.2020 | 01.09.2020 | Art. 175a | eingefügt | 2020-065 |
+| 09.08.2022 | 01.10.2022 | Art. 7, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 19, Abs. 2, a) | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 19, Abs. 2, b) | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 19, Abs. 3 | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 19, Abs. 4 | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 20, Abs. 3 | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 23, Abs. 2 | aufgehoben | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 23, Abs. 3 | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 36, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 36, Abs. 1, a) | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 36, Abs. 1, b) | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 36, Abs. 1, c) | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 37, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 38, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 38, Abs. 3 | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 41, Abs. 4 | aufgehoben | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 50, Abs. 1, a) | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 76a | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 77, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 79, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 79, Abs. 2, d<sup>bis</sup>) | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 79, Abs. 2, e) | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 79, Abs. 2, f) | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 79, Abs. 4 | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 82, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 82, Abs. 2 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 84, Abs. 2 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 85, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Gliederungstitel 2.2.4 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 87a | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 88, Abs. 2 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 89, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 89, Abs. 1, b) | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 89, Abs. 2 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 90 | Artikeltitel geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 90, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 90, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 92, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 92, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 93, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 108, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 109 | Artikeltitel geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 109, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 110 | Artikeltitel geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 110, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 148, Abs. 3 | eingefügt | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 157, Abs. 1 | geändert | 2022-045 |
+| 09.08.2022 | 01.10.2022 | Art. 157, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 |
 
 [^1]: ABl 2015, 2399 ff.
 [^2]: Abgekürzt PBG. Vom Kantonsrat erlassen am 27. April 2016; nach unbenützter Referendumsfrist rechtsgültig geworden am 5.Juli 2016; in Vollzug ab 1. Oktober 2017.
@@ -1614,16 +1756,16 @@ nGS 2017-049
 [^10]: sGS 814.1.
 [^11]: Art. 180 StG (Einsprache), Art. 194 ff. StG (Rekurs und Beschwerde), sGS 811.1.
 [^12]: Art. 836 ZGB, SR 210.
-[^13]: SR 151.3.
-[^14]: sGS 277.1.
-[^15]: sGS 275.1.
-[^16]: sGS 735.1.
-[^17]: SR 700.
-[^18]: sGS 140.3.
-[^19]: sGS 951.1.
-[^20]: SR 210.
+[^13]: SR 814.2.
+[^14]: SR 151.3.
+[^15]: sGS 277.1.
+[^16]: sGS 275.1.
+[^17]: sGS 735.1.
+[^18]: SR 700.
+[^19]: sGS 140.3.
+[^20]: sGS 951.1.
 [^21]: SR 210.
-[^22]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^22]: SR 210.
 [^23]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^24]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^25]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
@@ -1632,6 +1774,7 @@ nGS 2017-049
 [^28]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^29]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^30]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
-[^31]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-[^32]: sGS 731.1.
-[^33]: Der Vollzugsbeginn wird nicht aufgeführt.
+[^31]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^32]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^33]: sGS 731.1.
+[^34]: Der Vollzugsbeginn wird nicht aufgeführt.
