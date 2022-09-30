@@ -3,94 +3,52 @@ jurisdiction: "VD"
 number: "916.41.5"
 title: "RÈGLEMENT fixant le tarif des indemnités dues aux experts taxateurs"
 lang: "fr"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/209343/fr"
+version: "2022-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/916.41.5?id=152bfef7-9a71-4bc5-be72-8036f5aedb33"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22697"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.1991 (Actuelle)
-Document généré le : 06.10.2021
-
 RÈGLEMENT
-916.41.5
+
 fixant le tarif des indemnités dues aux experts taxateurs
+
 (Ri-ETax)
-du 7 décembre 1990
+
+du 28 septembre 2022
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi d'application du 25 mai 1970 de la législation fédérale sur les épizooties [A] et son
-règlement d'exécution du 15 juin 1970 [B]
-vu le préavis du Département des finances [C]
-vu le préavis du Département de l'intérieur et de la santé publique
+
+vu la loi d'application du 25 mai 1970 de la législation fédérale sur les épizooties[^1] et son règlement d'exécution du 15 juin 1970[^2]
+
+vu le préavis du Département des finances et de l'agriculture
+
 arrête
-[A] Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
-[B] Règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
-[C] Voir l'organigramme de l'Etat de Vaud
 
-1
+###### Art. 1 Rétributions
 
-Art. 1
-1 Les experts appelés à estimer des animaux péris ou officiellement abattus dans le cadre de la lutte
+<sup>1</sup> Les experts appelés à estimer des animaux péris ou officiellement abattus dans le cadre de la lutte contre les épizooties reçoivent les indemnités ci-après :
 
-contre les épizooties reçoivent les indemnités ci-après:
+- Par demi-journée de 4 heures : Fr. 140.-
+- Par heure si la durée du travail est inférieure à 4 heures ou par heure supplémentaire si elle est supérieure à 8 heures : Fr. 45.-
 
-Par journée de 8 heures, indemnité de subsistance comprise:
-expert cantonal
+###### Art. 2 Indemnités de transport
 
-Fr 150.
-. -
+<sup>1</sup> Les experts taxateurs reçoivent en outre, pour leurs déplacements, une indemnité kilométrique de 70 centimes, dès leur domicile.
 
-experts régionaux
+<sup>2</sup> Lorsque plusieurs taxations ont lieu dans la même journée à des endroits différents, l'indemnité de transport est calculée sur la base du circuit le plus court.
 
-Fr 125.
-. -
+###### Art. 3 Versement
 
-Par demi-journée:
-expert cantonal
+<sup>1</sup> À la fin de chaque trimestre, les experts taxateurs remettent leurs notes de vacations au Vétérinaire cantonal qui, après contrôle, en ordonne le paiement.
 
-Fr 80..
+###### Art. 4 Abrogation
 
-experts régionaux
+<sup>1</sup> Le règlement du 7 décembre 1990 fixant le tarif des indemnités dues aux experts taxateurs est abrogé.
 
-Fr 70..
+###### Art. 5 Entrée en vigueur
 
-Par heure si la durée du travail est inférieure à 4 heures ou par heure supplémentaire si elle est
-supérieure à 8 heures:
-expert cantonal
+<sup>1</sup> Le Département des finances et de l'agriculture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er octobre 2022.
 
-Fr 25..
-
-experts régionaux
-
-Fr 20..
-
-Art. 2
-1 Les experts taxateurs ont droit en outre, pour leurs déplacements, à une indemnité kilométrique de 80
-
-centimes. Il ne saurait toutefois être admis le paiement, à partir du lieu de rendez-vous, de plus d'une
-indemnité de transport par commission de taxe.
-2 Lorsque plusieurs taxations ont lieu dans la même journée à des endroits différents, l'indemnité de
-
-transport est calculée sur la base du circuit le plus court.
-
-Art. 3
-1 Si, en raison des exigences de leur programme de taxation, les experts taxateurs ne peuvent pas
-
-rentrer à leur domicile en fin de journée, ils ont droit à une indemnité complémentaire.
-
-Art. 4
-1 A la fin de chaque trimestre, les experts taxateurs remettent leurs notes de vacations au Service
-
-vétérinaire cantonal qui, après contrôle, en ordonne le paiement.
-
-Art. 5
-1 Le règlement du 4 février 1987 sur le même objet est abrogé.
-
-2
-
-Art. 6
-1 Le Département de l'intérieur et de la santé publique est chargé de l'exécution du présent règlement
-
-qui entre en vigueur le 1er janvier 1991.
-
-3
+[^1]: Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
+[^2]: Règlementdu 15.06.1970 d'exécution de la loi d'application de la législation fédérale sur les épizooties (BLV 916.41.1)
