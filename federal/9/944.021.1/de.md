@@ -4,8 +4,8 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Verordnung des WBF vom 7. Juni 2010 über die Deklaration von Holz und Holzprodukten"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2010-380-20170101-de-xml-2.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2010-380-20221001-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung des WBF <br>über die Deklaration von Holz und Holzprodukten
 
-vom 7. Juni 2010 (Stand am 1. Januar 2017)
+vom 7. Juni 2010 (Stand am 1. Oktober 2022)
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)*[^1]*,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
 
 gestützt auf die Artikel 1 Absatz 2 und 2 Absatz 2 der Verordnung vom <br>4. Juni 2010[^2] über die Deklaration von Holz und Holzprodukten,
 
@@ -44,7 +44,12 @@ Anhang
 
 | Zolltarifnummer | Warenbezeichnung |
 |---|---|
-| 4401 ohne 4401.3100, 4401.3900 und 4401.4000 | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder in ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln |
+|  | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder in ähnlichen Formen: |
+| 4401.1100 | aus Nadelholz |
+| 4401.1200 | aus anderem als Nadelholz |
+|  | Holz in Form von Plättchen oder Schnitzeln: |
+| 4401.2100 | aus Nadelholz |
+| 4401.2200 | aus anderem als Nadelholz |
 | 4402 | Holzkohle (einschliesslich Kohle aus Schalen oder Nüssen), <br>auch agglomeriert |
 | 4403 | Rohholz, auch entrindet, entsplintet oder zwei- oder vierseitig <br>behauen |
 | 4404 | Holz für Fassreifen; Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt; Holz, nur grob zugerichtet oder abgerundet, aber weder gedrechselt, gebogen noch sonstwie bearbeitet, für Spazierstöcke, Regenschirme, Werkzeuggriffe, Werkzeugstiele und dergleichen; Holzspan, Holzstreifen, Holzbänder und dergleichen |
@@ -53,8 +58,8 @@ Anhang
 | 4409 | Holz (einschliesslich Stäbe und Friese für Parkett, nicht zusammengesetzt), auf der ganzen Länge einer oder mehrerer Kanten, Enden oder Flächen profiliert (gefedert, genutet, gespundet, gefalzt, abgeschrägt, mit V-Nut, gekehlt, abgerundet oder ähnlich profiliert), auch gehobelt, geschliffen oder an den Enden durch Verleimen zusammengesetzt |
 | 4414 | Holzrahmen für Bilder, Fotografien , Spiegel oder ähnliche <br>Gegenstände, aus Massivholz |
 | 4416 | Fässer, Tröge, Bottiche und andere Küferwaren und Teile davon, <br>aus Massivholz |
+| 4418.3000 | Pfosten und Balken aus Massivholz, ausgenommen die <br>Nr. 4418.81– 4418.89 |
 | 4418.5000 | Schindeln |
-| 4418.6000 | Pfosten und Balken aus Massivholz |
 | 9401.6900 | Sitzmöbel mit Hauptbestandteilen aus Massivholz |
 | 9403.3000 <br>9403.4000 <br>9403.5000 <br>9403.6000 | andere Möbel mit Hauptbestandteilen aus Massivholz |
 
