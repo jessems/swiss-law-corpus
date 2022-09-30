@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.16"
 title: "Verordnung über die Kommission für die Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.16/versions/6429/show_as_json"
+version: "2022-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.16/versions/7714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6433"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Kommission für die Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte
 
-vom 18.01.2011 (Fassung in Kraft getreten am 01.01.2020)
+vom 18.01.2011 (Fassung in Kraft getreten am 01.10.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufsichtskommission besteht aus:
 
-- a) elf ständigen Mitgliedern (ständige Kommission);
+- a) dreizehn ständigen Mitgliedern (ständige Kommission);
 - b) nichtständigen Mitgliedern, die die nicht in der ständigen Kommission vertretenen Gesundheitsberufe vertreten, sowie allfälligen Ersatzmitgliedern;
 - c) zwei Mediatorinnen oder Mediatoren als nichtständige Mitglieder.
 
@@ -40,6 +40,7 @@ beschliesst:
 - a) zwei Personen als Vertretung der Patientenvereinigungen;
 - b) einer Person als Vertretung der Institutionen des Gesundheitswesens;
 - b1) einer Person als Vertretung der sonderpädagogischen Institutionen für Erwachsene mit Behinderungen;
+- b2) einer Person als Vertretung der Leistungsempfängerinnen und -empfänger der sonder- und sozialpädagogischen Institutionen für Erwachsene mit Behinderungen;
 - c) zwei Personen als Vertretung der Ärztinnen und Ärzte, darunter eine Fachärztin oder ein Facharzt für Psychiatrie;
 - d) vier weiteren Gesundheitsfachpersonen;
 - e) zwei Juristinnen oder Juristen, die den Vorsitz und den Vizevorsitz innehaben.
@@ -65,6 +66,12 @@ beschliesst:
 
 - a) Sie untersuchen die Angelegenheit und treffen die notwendigen Zwischenentscheide.
 - b) Sie unterbreiten der ständigen Kommission Entwürfe für Entscheide oder Stellungnahmen.
+
+###### Art. 4a Organisation – Mit der Schlichtung beauftragte Delegationen
+
+<sup>1</sup> Die Schlichtung zwischen Menschen mit Behinderungen und sonder- und sozialpädagogischen Institutionen im Sinne von Artikel 16 des Gesetzes über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien wird von einer Mediatorin oder einem Mediator der Aufsichtskommission geleitet.
+
+<sup>2</sup> Nach Abschluss des Schlichtungsverfahrens teilt die Mediatorin oder der Mediator das Ergebnis der Aufsichtskommission zum Entscheid mit.
 
 ###### Art. 5 Organisation – Ständige Kommission
 
@@ -111,6 +118,8 @@ beschliesst:
 | 18.01.2011 | Erlass | Grunderlass | 01.01.2011 | 2011_003 |
 | 06.07.2012 | Art. 9 | geändert | 01.01.2011 | 2011_003a |
 | 16.12.2019 | Art. 2 Abs. 2, b1) | eingefügt | 01.01.2020 | 2019_105 |
+| 27.09.2022 | Art. 2 Abs. 2, b2) | eingefügt | 01.10.2022 | 2022_101 |
+| 27.09.2022 | Art. 4a | eingefügt | 01.10.2022 | 2022_101 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -118,4 +127,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.01.2011 | 01.01.2011 | 2011_003 |
 | Art. 2 Abs. 2, b1) | eingefügt | 16.12.2019 | 01.01.2020 | 2019_105 |
+| Art. 2 Abs. 2, b2) | eingefügt | 27.09.2022 | 01.10.2022 | 2022_101 |
+| Art. 4a | eingefügt | 27.09.2022 | 01.10.2022 | 2022_101 |
 | Art. 9 | geändert | 06.07.2012 | 01.01.2011 | 2011_003a |
