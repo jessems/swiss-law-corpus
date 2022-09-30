@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5154/show_as_json"
+version: "2022-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2022)
+Vom 29.10.2007 (Stand 01.10.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -326,15 +326,15 @@ beschliesst:
 
 <sup>1</sup> Als ständige Kommissionen erfüllen folgende Fachkommissionen eine beratende Funktion für das Departement:
 
-- a) Fachkommission Familie und Kind;
-- b) Fachkommission Jugend;
-- c) Fachkommission Alter;
-- d) Fachkommission Integration;
-- e) Fachkommission Sucht;
-- f) Fachkommission Behinderung;
-- g) Fachkommission für Menschen in sozialen Notlagen.
+- a)\* Fachkommission Familie, Kind und Jugend;
+- b)\* Fachkommission Gesundheit;
+- c)\* Fachkommission Menschen mit Behinderungen.
+- d)\* …
+- e)\* …
+- f)\* …
+- g)\* …
 
-<sup>2</sup> Die Fachkommissionen umschreiben ihre Aufgaben in einem Pflichtenheft. Das Pflichtenheft ist vom Departement zu genehmigen.
+<sup>2</sup> Das Departement umschreibt die Aufgaben der Fachkommissionen in einem Pflichtenheft.\*
 
 ## 1.4. Finanzierung durch Kanton und Einwohnergemeinden
 
@@ -1047,6 +1047,14 @@ GS 102, 237
 | 25.10.2021 | 01.01.2022 | § 95 Abs. 1 | geändert | GS 2021, 47 |
 | 25.10.2021 | 01.01.2022 | § 95 Abs. 2 | geändert | GS 2021, 47 |
 | 25.10.2021 | 01.01.2022 | § 95 Abs. 3 | geändert | GS 2021, 47 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 1, a) | geändert | GS 2022, 27 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 1, b) | geändert | GS 2022, 27 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 1, c) | geändert | GS 2022, 27 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 1, d) | aufgehoben | GS 2022, 27 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 1, e) | aufgehoben | GS 2022, 27 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 1, f) | aufgehoben | GS 2022, 27 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 1, g) | aufgehoben | GS 2022, 27 |
+| 23.08.2022 | 01.10.2022 | § 36 Abs. 2 | geändert | GS 2022, 27 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1077,6 +1085,14 @@ GS 102, 237
 | § 23 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | GS 2012, 81 |
 | § 28 Abs. 2 | 25.11.2008 | 01.01.2009 | eingefügt | - |
 | § 35 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 36 Abs. 1, a) | 23.08.2022 | 01.10.2022 | geändert | GS 2022, 27 |
+| § 36 Abs. 1, b) | 23.08.2022 | 01.10.2022 | geändert | GS 2022, 27 |
+| § 36 Abs. 1, c) | 23.08.2022 | 01.10.2022 | geändert | GS 2022, 27 |
+| § 36 Abs. 1, d) | 23.08.2022 | 01.10.2022 | aufgehoben | GS 2022, 27 |
+| § 36 Abs. 1, e) | 23.08.2022 | 01.10.2022 | aufgehoben | GS 2022, 27 |
+| § 36 Abs. 1, f) | 23.08.2022 | 01.10.2022 | aufgehoben | GS 2022, 27 |
+| § 36 Abs. 1, g) | 23.08.2022 | 01.10.2022 | aufgehoben | GS 2022, 27 |
+| § 36 Abs. 2 | 23.08.2022 | 01.10.2022 | geändert | GS 2022, 27 |
 | § 38 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
 | § 38 Abs. 2 | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
 | § 38 Abs. 2, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
