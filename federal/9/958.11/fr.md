@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20211001-fr-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20221001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les infrastructures des marchés financiers et le comportement
 
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
 
-du 25 novembre 2015 (Etat le 1<sup>er</sup> octobre 2021)
+du 25 novembre 2015 (État le 1<sup>er</sup> octobre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1896,6 +1896,8 @@ L’obligation de faire effectuer un audit par l’organe de révision au sens d
 
 <sup>1bis</sup> Le délai transitoire visé à l’al. 1 est prolongé jusqu’au 30 septembre 2022.[^65]
 
+<sup>1ter</sup> Le délai transitoire visé à l’al. 1 est prolongé jusqu’au 30 septembre 2023.[^66]
+
 <sup>2</sup> Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
 
 ###### Art. 134 Modification d’autres actes
@@ -1914,7 +1916,7 @@ Annexe 1
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^66]
+...[^67]
 
 Annexe 2
 
@@ -1924,9 +1926,9 @@ Annexe 2
 
 Légende de la colonne «validation pour T / P / E»:
 
-T: déclaration d’une transaction unique[^67] O: obligatoirement
+T: déclaration d’une transaction unique[^68] O: obligatoirement
 
-P: déclaration d’une position[^68] R: sous réserve
+P: déclaration d’une position[^69] R: sous réserve
 
 E: déclaration d’une évaluation F: facultatif
 
@@ -1939,7 +1941,7 @@ N: non applicable
 | 2 ID de la contrepartie non tenue de déclarer | Identifiant de la contrepartie non tenue de déclarer | O | O | F | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères Si le LEI et le BIC ne sont pas disponibles: identifiant interne composé au maximum de 50 caractères |  |
 | 3 Nom de la contrepartie tenue de déclarer | Raison sociale ou nom de la contrepartie tenue de déclarer | O | O | N | Texte de 100 caractères au maximum |  |
 | 4 Siège de la contrepartie tenue de déclarer | Indications relatives au siège social enregistré, y compris adresse complète, localité et pays de la contrepartie tenue de déclarer | O | O | N | Texte de 500 caractères au maximum |  |
-| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^69]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^70]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^71]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^72] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
+| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^70]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^71]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^72]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^73] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
 | 6 Statut de la contrepartie tenue de déclarer | Indication précisant si la contrepartie tenue de déclarer agit en tant que contrepartie financière ou non financière et si la contrepartie est considérée comme petite au sens des art. 98 et 99 LIMF | O | O | N | FP = contrepartie financière qui n’est pas considérée comme petite contrepartie financière au sens de l’art. 99 LIMF FM = petite contrepartie financière au sens de l’art. 99 LIMF NP = contrepartie non financière au sens de l’art. 93, al. 3, LIMF, qui n’est pas considérée comme une petite contrepartie non financière au sens de l’art. 98 LIMF NM = contrepartie non financière au sens de l’art. 93, al. 3, LIMF Q = contrepartie centrale |  |
 | 7 ID de l’organe procédant à la déclaration | Identifiant de l’entreprise déclarante | O | O | O | Legal Entity Identifier (LEI) valable composé de 20 caractères |  |
 | 8 ID du membre compensateur de la contrepartie tenue de déclarer | Identifiant du membre compensateur de la contrepartie tenue de déclarer | R | R | N | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères | Doit être obligatoirement indiqué si la contrepartie tenue de déclarer n’est pas membre compensateur et s’il s’agit d’une transaction compensée de manière centralisée |
@@ -1954,7 +1956,7 @@ N: non applicable
 | Section 2*b* – Détails de la transaction |  |  |  |  |  |  |
 | 16 ID de la conclusion de l’opération | Identifiant univoque de conclusion d’une opération qui est fourni par la contrepartie auteur de la déclaration à la demande de sa contrepartie | O | O | O | Texte de 52 caractères au maximum |  |
 | 17 Rôle de la contrepartie tenue de déclarer | Indication précisant si la contrepartie soumise à l’obligation de déclaration intervient en tant qu’acheteuse ou vendeuse | O | O | N | B = acheteuse S = vendeuse | À déterminer selon les normes internationales reconnues |
-| 18 Réduction chiffrée des contrats en suspens (*compre**s**sion*) | Indication précisant si le contrat découle d’une telle réduction | O | F | N | Y = la déclaration porte sur la quantité résiduelle issue d’une compression en tant que transaction ou position. N = la transaction ou position déclarée n’est pas le résultat d’une compression. | Dans le cas de positions résiduelles suite à une compensation (*netting*) d’opérations, ce champ reste vide |
+| 18 Réduction chiffrée des contrats en suspens (*compression*) | Indication précisant si le contrat découle d’une telle réduction | O | F | N | Y = la déclaration porte sur la quantité résiduelle issue d’une compression en tant que transaction ou position. N = la transaction ou position déclarée n’est pas le résultat d’une compression. | Dans le cas de positions résiduelles suite à une compensation (*netting*) d’opérations, ce champ reste vide |
 | 19 Prix/taux | Prix par dérivé, le cas échéant déduction faite des commissions et des intérêts courus | O | F | N | Valeur décimale |  |
 | 20 Cotation du prix | Manière d’exprimer le prix | O | F | N | U = le prix est indiqué en valeur absolue P = le prix est indiqué en pourcentage |  |
 | 21 Monnaie du prix | La monnaie dans laquelle le prix est exprimé, si applicable | R | F | N | Dans le cas de prix qui sont indiqués en valeurs absolues, la monnaie du prix doit être indiquée selon la norme ISO 4217:2008 ou d’autres normes internationales reconnues |  |
@@ -2024,7 +2026,7 @@ N: non applicable
 | 77 Facteur d’indice | Facteur d’ajustement de l’indice de référence eu égard aux événements de crédit passés | R | R | N | Valeur en chiffres entiers comportant au maximum 3 caractères | Indication obligatoire pour les dérivés de crédit qui se rapportent à un indice en tant qu’actif sous-jacent |
 | Section 2*i* – Modifications de la déclaration |  |  |  |  |  |  |
 | 78 Type de déclaration | Indication du type de déclaration | O | O | O | N = La transaction est déclarée pour la première fois | À utiliser pour la première déclaration d’une transaction ou d’une position si le type de déclaration «X» n’est pas applicable. Une opération sur dérivés de gré à gré qui est compensée le jour même de manière centralisée après avoir été conclue doit être déclarée au moins en tant que transaction compensée de manière centralisée. La déclaration des transactions précédant la compensation du même jour est autorisée, mais n’est pas obligatoire. Une opération sur dérivés de gré à gré qui n’est pas compensée le même jour ou qui n’est pas compensée de manière centralisée doit être déclarée au moins sur la base de son statut à la fin de la journée de négociation. La déclaration des transactions précédentes du même jour est autorisée, mais n’est pas obligatoire. Les transactions portant sur des blocs de titres, ou block trades (grande position contractée globalement avant d’être attribuée) qui ne sont pas attribuées le même jour doivent être déclarées. Si l’attribution intervient le jour même, il est possible de renoncer à déclarer le block trade. Les attributions doivent être déclarées dans les deux cas. |
-| [tab] | Indication précisant si la déclaration se rapporte à une transaction ponctuelle ou à une position |  |  |  | X = La transaction est déclarée pour la première fois et il est prévu de transférer la transaction à une position le jour même. | Le total résultant des transactions doit être déclaré en fin de journée en tant que position par le biais du champ niveau «P». Cela rend inutile une nouvelle déclaration de transactions ponctuelles en tant que transactions comprimées. Ce type de déclaration est principalement prévu pour les dérivés négociés en bourse (Exchange Traded Derivatives, ETD) et les Contracts for Difference (CFD). Les dérivés négociés en bourse qui sont compensés par l’intermédiaire d’une contrepartie centrale ne sont soumis à l’obligation de déclarer qu’au niveau de la compensation centralisée (*cleared a**l**location*). Les étapes précédant la compensation centralisée ne sont pas encore soumises à l’obligation de déclarer. |
+| [tab] | Indication précisant si la déclaration se rapporte à une transaction ponctuelle ou à une position |  |  |  | X = La transaction est déclarée pour la première fois et il est prévu de transférer la transaction à une position le jour même. | Le total résultant des transactions doit être déclaré en fin de journée en tant que position par le biais du champ niveau «P». Cela rend inutile une nouvelle déclaration de transactions ponctuelles en tant que transactions comprimées. Ce type de déclaration est principalement prévu pour les dérivés négociés en bourse (Exchange Traded Derivatives, ETD) et les Contracts for Difference (CFD). Les dérivés négociés en bourse qui sont compensés par l’intermédiaire d’une contrepartie centrale ne sont soumis à l’obligation de déclarer qu’au niveau de la compensation centralisée (*cleared allocation*). Les étapes précédant la compensation centralisée ne sont pas encore soumises à l’obligation de déclarer. |
 | [tab] |  |  |  |  | M = correction d’indications erronées, ajout d’indications manquantes ou actualisation de positions |  |
 | [tab] |  |  |  |  | E = la déclaration a été effectuée à tort et doit être effacée | Par exemple, la double déclaration de la même transaction avec des «ID de conclusion de transaction» différents. |
 | [tab] |  |  |  |  | C = Échéance ou résiliation anticipées du contrat | Une échéance définie à l’avance n’est pas à déclarer. Pour les déclarations de corrections, il convient d’utiliser le type de déclaration «M». |
@@ -2054,7 +2056,7 @@ Annexe 4
 
 # Décotes sur les garanties
 
-| Classe de notation selon les annexes 2 à 4 OFR[^73] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
+| Classe de notation selon les annexes 2 à 4 OFR[^74] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
 |---|---|---|---|---|---|---|
 | n.i. | n.i. | 0 | n.i. | n.i. | 15 | Décote applicable sur les actifs investis (moyenne pondérée) |
 | 1 ou 2, et 1 pour les obligations à court terme | ≤ 1 an | n.i. | 0.5 | 1 | n.i. |  |
@@ -2170,11 +2172,12 @@ Annexe 5
 [^63]: RS 831.40
 [^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 sept. 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3801).
 [^65]: Introduit par le ch. I de l’O du DFI du 25 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 539).
-[^66]: Les mod. peuvent être consultées au RO 2015 5413.
-[^67]: Le champ «niveau de la déclaration» présente la valeur «T»
-[^68]: Le champ «niveau de la déclaration» présente la valeur «P»
-[^69]: RS 952.0
-[^70]: RS 954.1
-[^71]: RS 961.01
-[^72]: RS 831.10
-[^73]: RS 952.03
+[^66]: Introduit par le ch. I de l’O du DFI du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 489).
+[^67]: Les mod. peuvent être consultées au RO 2015 5413.
+[^68]: Le champ «niveau de la déclaration» présente la valeur «T»
+[^69]: Le champ «niveau de la déclaration» présente la valeur «P»
+[^70]: RS 952.0
+[^71]: RS 954.1
+[^72]: RS 961.01
+[^73]: RS 831.10
+[^74]: RS 952.03

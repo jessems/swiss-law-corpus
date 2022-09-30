@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2015-854-20211001-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2015-854-20221001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Finanzmarktinfrastrukturen und das Marktverhalten im Eff
 
 (Finanzmarktinfrastrukturverordnung, FinfraV)
 
-vom 25. November 2015 (Stand am 1. Oktober 2021)
+vom 25. November 2015 (Stand am 1. Oktober 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1490,7 +1490,7 @@ Fällt ein Geschäft in mehr als eine Derivatekategorie nach Absatz 2, so fällt
 
 <sup>5</sup> Finanzielle Gegenparteien, die einen von der FINMA genehmigten Marktrisiko-Modellansatz nach Artikel 88 der ERV[^35] für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den Artikeln 50*a*–50*d* der Aufsichtsverordnung vom 9. November 2005[^36] zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden, können die Ersteinschusszahlung gestützt darauf berechnen, solange sich kein international harmonisiertes, branchenweit anerkanntes Standardmodell etabliert hat. Die FINMA regelt die technischen Kriterien, die der Modellansatz oder das Marktmodell erfüllen muss.
 
-<sup>6</sup> ...[^37]
+<sup>6</sup> …[^37]
 
 ###### Art. 104 Zulässige Sicherheiten für Ersteinschuss- und Nachschusszahlung (Art. 110 FinfraG)
 
@@ -1896,6 +1896,8 @@ Die Pflicht nach Artikel 114 zur Prüfung durch die Revisionsstellen gilt nach 1
 
 <sup>1bis</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 30. September 2022 verlängert.[^65]
 
+<sup>1ter</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 30. September 2023 verlängert.[^66]
+
 <sup>2</sup> Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstrecken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
 
 ###### Art. 134 Änderung anderer Erlasse
@@ -1914,7 +1916,7 @@ Anhang 1
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^66]
+…[^67]
 
 Anhang 2
 
@@ -1924,8 +1926,8 @@ Anhang 2
 
 Legende für Kolonne «Validierung für T / P / B»:
 
-- T: Meldung einer einzelnen Transaktion<sup>[^67]</sup> Z: Zwingend
-- P: Meldung einer Position<sup>[^68]</sup> U: Unter Vorbehalt
+- T: Meldung einer einzelnen Transaktion<sup>[^68]</sup> Z: Zwingend
+- P: Meldung einer Position<sup>[^69]</sup> U: Unter Vorbehalt
 - B: Meldung einer Bewertung O: Optional
 - N: Nicht anwendbar
 
@@ -1936,7 +1938,7 @@ Legende für Kolonne «Validierung für T / P / B»:
 | 2 ID der nicht-meldepflichtigen Gegenpartei | Kennziffer zur Identifizierung der nicht-meldepflichtigen Gegenpartei | Z | Z | O | Legal Entity Identifier (LEI) bestehend aus 20 Zeichen, kann bereits verfallen sein Wenn LEI nicht verfügbar: Business Identifier Code (BIC) nach ISO Norm 9362:2014 bestehend aus 11 Zeichen Wenn weder LEI noch BIC verfügbar: Interne Kennziffer bestehend aus maximal 50 Zeichen |  |
 | 3 Name der meldepflichtigen Gegenpartei | Firma oder Name der meldepflichtigen Gegenpartei | Z | Z | N | Text bestehend aus maximal 100 Zeichen |  |
 | 4 Sitz der meldepflichtigen Gegenpartei | Angaben zum eingetragenen Geschäftssitz, einschliesslich vollständiger Anschrift, Ort und Land der meldepflichtigen Gegenpartei | Z | Z | N | Text bestehend aus maximal 500 Zeichen |  |
-| 5 Unternehmenssparte der meldepflichtigen Gegenpartei | Art der Unternehmenstätigkeiten der meldepflichtigen Gegenpartei | Z | Z | N | Für Finanzielle Gegenparteien:– A = Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^69] – B = Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^70] (FINIG)– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^71] – D = Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats– E = Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 24 und 32 FINIG – F = kollektive Kapitalanlagen nach dem Kollektivanlagengesetz– G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 1982[^72] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Für Nichtfinanzielle Gegenparteien:– H = Erdöl & Erdgas– I = Grundstoffe (Chemie, Rohstoffe)– J = Industrieunternehmen (Bau, Elektronik, Produktionstechnik, Transport etc.)– K = Verbrauchsgüter (Nahrungsmittel, Haushaltsgeräte etc.)– L = Gesundheitswesen– M = Verbraucherservice (Reisen, Medien etc.)– N = Telekommunikation– O = Versorger (Elektrizität, Wasser etc.)– P = Technologie (Soft- und Hardware) Für zentrale Gegenparteien:– Q = Zentrale Gegenpartei |  |
+| 5 Unternehmenssparte der meldepflichtigen Gegenpartei | Art der Unternehmenstätigkeiten der meldepflichtigen Gegenpartei | Z | Z | N | Für Finanzielle Gegenparteien:– A = Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^70] – B = Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^71] (FINIG)– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^72] – D = Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats– E = Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 24 und 32 FINIG – F = kollektive Kapitalanlagen nach dem Kollektivanlagengesetz– G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 1982[^73] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Für Nichtfinanzielle Gegenparteien:– H = Erdöl & Erdgas– I = Grundstoffe (Chemie, Rohstoffe)– J = Industrieunternehmen (Bau, Elektronik, Produktionstechnik, Transport etc.)– K = Verbrauchsgüter (Nahrungsmittel, Haushaltsgeräte etc.)– L = Gesundheitswesen– M = Verbraucherservice (Reisen, Medien etc.)– N = Telekommunikation– O = Versorger (Elektrizität, Wasser etc.)– P = Technologie (Soft- und Hardware) Für zentrale Gegenparteien:– Q = Zentrale Gegenpartei |  |
 | 6 Status der meldepflichtigen Gegenpartei | Angabe, ob es sich bei der meldepflichtigen Gegenpartei um eine Finanzielle oder Nichtfinanzielle Gegenpartei handelt und ob die Gegenpartei nach den Artikeln 98 und 99 FinfraG als klein gilt | Z | Z | N | FP = Finanzielle Gegenpartei, die nicht als kleine Finanzielle Gegenpartei nach Artikel 99 FinfraG gilt FM = kleine Finanzielle Gegenpartei nach Artikel 99 FinfraG NP = Nichtfinanzielle Gegenpartei nach Artikel 93 Absatz 3 FinfraG, die nicht als kleine Nichtfinanzielle Gegenpartei nach Artikel 98 FinfraG gilt NM = Nichtfinanzielle Gegenpartei nach Artikel 93 Absatz 3 FinfraG Q = Zentrale Gegenpartei |  |
 | 7 ID der meldenden Stelle | Kennziffer zur Identifizierung der meldenden Unternehmung | Z | Z | Z | Gültiger Legal Entity Identifier (LEI) bestehend aus 20 Zeichen |  |
 | 8 ID des Clearing-mitglieds der meldepflichtigen Gegenpartei | Kennziffer zur Identifizierung des Clearingmitglieds der meldepflichtigen Gegenpartei | U | U | N | Legal Entity Identifier (LEI) bestehend aus 20 Zeichen, kann bereits verfallen sein Falls LEI nicht verfügbar: Business Identifier Code (BIC) nach ISO Norm 9362:2014 bestehend aus 11 Zeichen | Ist zwingend anzugeben, falls die meldepflichtige Gegenpartei nicht Clearingmitglied ist und es sich um eine zentral abgerechnete Transaktion handelt |
@@ -2021,7 +2023,7 @@ Legende für Kolonne «Validierung für T / P / B»:
 | 77 Indexfaktor | Adjustierungsfaktor des Referenzindexes in Bezug auf vergangene Kreditereignisse | U | U | N | Ganzzahliger Wert mit maximal 3 Zeichen | Zwingende Angabe für Kreditderivate, die sich auf einen Index als Basiswert beziehen |
 | Abschnitt 2*i* – Änderungen der Meldung |  |  |  |  |  |  |
 | 78 Art der Meldung | Angabe der Art der Meldung | Z | Z | Z | N = Transaktion wird erstmalig gemeldet | Zu verwenden für die erstmalige Meldung einer Transaktion oder Position, sofern der Meldetyp «X» nicht zutrifft. Ein OTC-Derivatgeschäft, das nach Abschluss noch gleichentags zentral abgerechnet wird, ist zumindest als zentral abgerechnete Transaktion zu melden. Die Meldung der dem Clearing gleichentags vorangehenden Transaktionen ist erlaubt jedoch nicht zwingend erforderlich. Ein OTC-Derivatgeschäft, das nicht gleichentags oder gar nicht zentral abgerechnet wird, ist zumindest auf Basis seines Status am Ende des Handelstages zu melden. Die Meldung der gleichentags vorangehenden Transaktionen ist erlaubt jedoch nicht zwingend erforderlich. Grosse, gesamthaft eingegangene und anschliessend zugeteilte Positionen (Block Trades), die nicht am gleichen Tag zugeteilt werden, sind zu melden. Erfolgt die Zuteilung am gleichen Tag, kann auf die Meldung des Block Trades verzichtet werden. Die Zuteilungen sind in beiden Fällen zu melden. |
-| [tab] | Angabe, ob sich die Meldung auf eine einzelne Transaktion oder eine Position bezieht |  |  |  | X = Transaktion wird erstmalig gemeldet und es ist gleichentags vorgesehen die Transaktion in eine Position zu überführen. | Die resultierende Summe der Transaktionen ist am Tagesende als Position über Feld «Level» = «P» zu melden. Eine erneute Meldung einzelner Transaktionen als komprimiert ist damit hinfällig. Dieser Meldetyp ist primär für börsengehandelte Derivate (Exchange Traded Derivatives, ETDs) und Contracts for Difference (CFDs) vorgesehen. Bei börsengehandelten Derivaten mit Abrechnung über eine zentrale Gegenpartei besteht die Meldepflicht erst auf Stufe der zentralen Abrechnung (zentral abgerechnete Zuteilung, sog. *cleared allocat**i**on*). Die der zentralen Abrechnung vorangehenden Schritte sind noch nicht meldepflichtig. |
+| [tab] | Angabe, ob sich die Meldung auf eine einzelne Transaktion oder eine Position bezieht |  |  |  | X = Transaktion wird erstmalig gemeldet und es ist gleichentags vorgesehen die Transaktion in eine Position zu überführen. | Die resultierende Summe der Transaktionen ist am Tagesende als Position über Feld «Level» = «P» zu melden. Eine erneute Meldung einzelner Transaktionen als komprimiert ist damit hinfällig. Dieser Meldetyp ist primär für börsengehandelte Derivate (Exchange Traded Derivatives, ETDs) und Contracts for Difference (CFDs) vorgesehen. Bei börsengehandelten Derivaten mit Abrechnung über eine zentrale Gegenpartei besteht die Meldepflicht erst auf Stufe der zentralen Abrechnung (zentral abgerechnete Zuteilung, sog. *cleared allocation*). Die der zentralen Abrechnung vorangehenden Schritte sind noch nicht meldepflichtig. |
 | [tab] |  |  |  |  | M = Korrektur falscher Angaben, Ergänzung fehlender Angaben oder Aktualisierung von Positionen |  |
 | [tab] |  |  |  |  | E = Meldung wurde fälschlicherweise gemacht und sollte gelöscht werden | Z.B. die doppelte Meldung der gleichen Transaktion mit unterschiedlichen «ID des Geschäftsabschlusses». |
 | [tab] |  |  |  |  | C = Vorzeitiger Verfall/Aufhebung des Kontrakts | Ein vordefinierter Verfall ist nicht zu melden. Für Korrekturmeldungen ist «Art der Meldung» = «M» zu verwenden. |
@@ -2051,7 +2053,7 @@ Anhang 4
 
 # Wertabschläge auf Sicherheiten
 
-| Ratingklasse gemäss Anhängen 2–4 ERV[^73] | Restlaufzeit | Wertabschlag in % auf Sicherheiten in Bareinlagen | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. b | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. c und d | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst e und f | Wertabschläge für Effektenfonds |
+| Ratingklasse gemäss Anhängen 2–4 ERV[^74] | Restlaufzeit | Wertabschlag in % auf Sicherheiten in Bareinlagen | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. b | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. c und d | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst e und f | Wertabschläge für Effektenfonds |
 |---|---|---|---|---|---|---|
 | n.a. | n.a. | 0 | n.a. | n.a. | 15 | Wertabschlag, der auf die investierten Vermögenswerte anwendbar ist (gewichteter Durchschnitt) |
 | 1 oder 2 bzw. 1 für kurzfristige Schuldverschrei-bungen | ≤ 1 Jahr | n.a. | 0,5 | 1 | n.a. |  |
@@ -2167,11 +2169,12 @@ Anhang 5
 [^63]: SR 831.40
 [^64]: Fassung gemäss Ziff. I der V des EDI vom 4. Sept. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3801).
 [^65]: Eingefügt durch Ziff. I der V des EDI vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 539).
-[^66]: Die Änderungen können unter AS 2015 5413 konsultiert werden.
-[^67]: Feld «Ebene der Meldung» weist den Wert «T» auf
-[^68]: Feld «Ebene der Meldung» weist den Wert «P» auf
-[^69]: SR 952.0
-[^70]: SR 954.1
-[^71]: SR 961.01
-[^72]: SR 831.10
-[^73]: SR 952.03
+[^66]: Eingefügt durch Ziff. I der V des EDI vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 489).
+[^67]: Die Änderungen können unter AS 2015 5413 konsultiert werden.
+[^68]: Feld «Ebene der Meldung» weist den Wert «T» auf
+[^69]: Feld «Ebene der Meldung» weist den Wert «P» auf
+[^70]: SR 952.0
+[^71]: SR 954.1
+[^72]: SR 961.01
+[^73]: SR 831.10
+[^74]: SR 952.03
