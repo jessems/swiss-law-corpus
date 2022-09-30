@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220801-de-xml-4.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20221001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. August 2022)
+vom 4. April 2007 (Stand am 1. Oktober 2022)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -343,10 +343,10 @@ Anhang 1
 | 0201. 30 99 | Zugeschnittene Rindsbinden, frisch oder gekühlt, ausgebeint | zur Herstellung von Trockenfleisch | 1190.–– |
 | 0202. 30 99 | Zugeschnittene Rindsbinden, <br>gefroren, ausgebeint | zur Herstellung von Trockenfleisch | 1190.–– |
 | 0206. 22 9029 9041 9141 9949 9149 9990 90 | Geniessbare Schlachtnebenprodukte von Tieren der Rindvieh-, Schweine- oder Schafgattung, gefroren | zur Herstellung von Tierfutter für andere als landwirtschaftliche Nutztiere (Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung sowie Kaninchen und Hausgeflügel) | —.10 |
-| 0207. 14 9927 9945 9955 9960 99 | Fleisch und geniessbare Schlachtnebenprodukte von Geflügel der Nr. 0105, gefroren | zur Herstellung von Tierfutter für andere als landwirtschaftliche Nutztiere (Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung sowie Kaninchen und Hausgeflügel) | —.10 |
-| 0208. 10 0090 10 | Fleisch und geniessbare Schlachtnebenprodukte von Kaninchen oder Hasen oder von Wild | zur Herstellung von Tierfutter für andere als landwirtschaftliche Nutztiere (Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung sowie Kaninchen und Hausgeflügel) | —.10 |
-| 0301. 91 00 | Junge Regenbogenforellen (*Oncorhyn-chus mykiss*) mit einem Stückgewicht von nicht mehr als 100 g und mit einer Länge von weniger als 20 cm | zur Speisefischzucht | 2.40 |
-| 0402. 99 10 | Konzentrierte Milch, mit Zusatz von Zucker oder anderen Süssstoffen, abgepackt in Verpackungen bis 2 Liter, besonders angefertigt für eine Verwendung in vollautomatischen Kaffeemaschinen | zur Zubereitung von Kaffeespezialitäten wie Cappuccino, Latte Macchiato oder Café au lait | 190.–– |
+| 0207. 14 9927 9945 9955 9960 99 | Fleisch und geniessbare <br>Schlachtnebenprodukte von Geflügel der Nr. 0105, gefroren | zur Herstellung von Tierfutter für andere als landwirtschaftliche Nutztiere (Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung sowie Kaninchen und Hausgeflügel) | —.10 |
+| 0208. 10 0090 10 | Fleisch und geniessbare <br>Schlachtnebenprodukte von <br>Kaninchen oder Hasen oder <br>von Wild | zur Herstellung von Tierfutter für andere als landwirtschaftliche Nutztiere (Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung sowie Kaninchen und Hausgeflügel) | —.10 |
+| 0301. 91 00 | Junge Regenbogenforellen <br>(*Oncorhyn-chus mykiss*) mit einem Stückgewicht von nicht mehr als 100 g und mit einer Länge von weniger als 20 cm | zur Speisefischzucht | 2.40 |
+| 0402. 99 10 | Konzentrierte Milch, mit Zusatz von Zucker oder anderen Süssstoffen, abgepackt in Verpackungen bis 2 Liter, besonders angefertigt für eine Verwendung in vollautomatischen <br>Kaffeemaschinen | zur Zubereitung von Kaffeespezialitäten wie Cappuccino, Latte Macchiato oder Café au lait | 190.–– |
 | 0404. 10 00 | Molke in Pulverform, demineralisiert | zur Herstellung von Nahrungsmitteln | 50.— |
 | 0404. 10 00 | Molke in Pulverform, demineralisiert | als Ergänzungsfutter für Jungtiere | 50.— |
 | 0405. 10 19 | Ziegenbutter | zur Herstellung von pharmazeutischen Produkten | 20.— |
@@ -379,10 +379,10 @@ Anhang 1
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 29 29 | Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 30 20 | Kanariensaat | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 1.— |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 1.— |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.50 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.50 |
 | 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | —.50 |
-| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 1.— |
+| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.50 |
 | 1102. 20 10 | Mehl von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
 | 1102. 90 51 | Mehl von Reis | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
 | 1102. 90 61 | Mehl von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
@@ -404,13 +404,13 @@ Anhang 1
 | 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 8.40 |
 | 1104. 22 20 | Mahlhafer, geschält, noch circa 10 % ungeschälte Körner enthaltend | zur Herstellung von fertigen Haferprodukten für die menschliche Ernährung | —.60 |
 | 1104. 23 90 | Anders bearbeitete Körner von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 23 90 | Maisgrütze, d.h. grob gebrochene (geschrotete) Maiskörner, entkeimt und geschält | zur Herstellung von Cornflakes | —.20 |
+| 1104. 23 90 | Maisgrütze, d.h. grob gebrochene <br>(geschrotete) Maiskörner, entkeimt und geschält | zur Herstellung von Cornflakes | —.20 |
 | 1104. 23 90 | Maiskörner geschrotet | zu technischen Zwecken | 1.— |
 | 1104. 29 13 | Anders bearbeitete Körner von Dinkel, geschält oder gerollt | zu technischen Zwecken | 40.— |
 | 1104. 29 18 | Anders bearbeitete Körner von Weizen, Roggen, Mengkorn oder Triticale, geschält oder gerollt | zu technischen Zwecken | 40.— |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | —.50 |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 6.60 |
+| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 6.00 |
 | 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 29 99 | Anders bearbeitete Körner von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 30 89 | Weizenkeime | zur Teilentfettung für die menschliche Ernährung | 28.80 |
@@ -442,9 +442,9 @@ Anhang 1
 | 1503. 00 9100 99 | Schmalzstearin, Schmalzöl, Oleo<br>stearin, Oleomargarin und Talgöl, weder emulgiert, vermischt noch in anderer Weise zubereitet | zu technischen Zwecken | 1.— |
 | 1504. 10 9810 9920 9120 9930 9130 99 | Fette und Öle und ihre Fraktionen, von Fischen oder Meeressäugetieren, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
 | 1506. 00 9100 99 | Andere tierische Fette und Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
-| 1507. 10 9090 1890 1990 9890 99 | Sojaöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
-| 1507. 10 9090 1890 1990 9890 99 | Sojaöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
-| 1507. 90 98 | Sojaöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
+| 1507. 10 9090 1890 1990 9890 99 | Sojaöl und seine Fraktionen, auch <br>raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
+| 1507. 10 9090 1890 1990 9890 99 | Sojaöl und seine Fraktionen, auch <br>raffiniert, aber nicht chemisch <br>modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
+| 1507. 90 98 | Sojaöl und seine Fraktionen, auch <br>raffiniert, aber nicht chemisch <br>modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
 | 1508. 10 9090 1890 1990 9890 99 | Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
 | 1508. 10 9090 1890 1990 9890 99 | Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1508. 90 98 | Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
@@ -454,8 +454,8 @@ Anhang 1
 | 1510. 10 9090 9190 99 | Andere ausschliesslich aus Oliven <br>gewonnene Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, und Mischungen dieser Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509 | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.–– |
 | 1511. 10 90 | Palmöl, rohes | zur Herstellung von Produkten der Tarifnummer 2104.1000 | —.10 |
 | 1511. 10 90 | Palmöl, rohes | zur Herstellung von Brotaufstrichen der Tarifnummern 2106.9050, 2106.9073 oder 2106.9074 | 6.— |
-| 1511. 10 9090 1890 1990 9890 99 | Palmöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
-| 1511. 10 9090 1890 1990 9890 99 | Palmöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
+| 1511. 10 9090 1890 1990 9890 99 | Palmöl und seine Fraktionen, auch <br>raffiniert, aber nicht chemisch <br>modifiziert | zu technischen Zwecken | 1.— |
+| 1511. 10 9090 1890 1990 9890 99 | Palmöl und seine Fraktionen, auch <br>raffiniert, aber nicht chemisch <br>modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1511. 90 18 | Fraktionen des Palmöls | zur Nachraffination und anschliessenden Herstellung von Produkten der Tarifnummer 2104.1000 (Die Nachraffination umfasst eine oder mehrere der folgende Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | —.10 |
 | 1511. 90 1890 19 | Fraktionen des Palmöls | zur industriellen <br>Herstellung von <br>Produkten der Tarifnummer 2104.1000 | 10.— |
 | 1511. 90 18 | Fraktionen von Palmöl, auch <br>raffiniert, nicht chemisch modifiziert, mit einem Schmelzpunkt, der über demjenigen des Palmöls liegt | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 132.70 |
@@ -463,7 +463,7 @@ Anhang 1
 | 1511. 90 19 | Fraktionen von Palmöl, nicht <br>chemisch modifiziert, mit einem Schmelzpunkt, der über demjenigen <br>des Palmöls liegt, raffiniert Bemerkung: Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen mit andern Rohstoffen und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den Einzelverkauf genügt nicht. | zur Herstellung von Speiseölen und ‑fetten | 138.30 |
 | 1511. 90 98 | Palmöl, anderes als rohes | zur Nachraffination und anschliessenden Herstellung von Produkten der Tarifnummer 2104.1000 (Die Nachraffination umfasst eine oder mehrere der folgende Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | —.10 |
 | 1511. 90 9890 99 | Palmöl, anderes als rohes | zur industriellen <br>Herstellung von <br>Produkten der Tarifnummer 2104.1000 | 10.— |
-| 1511. 90 98 | Palmöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
+| 1511. 90 98 | Palmöl und seine Fraktionen, auch <br>raffiniert, aber nicht chemisch <br>modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
 | 1512. 11 9019 1819 1919 9819 9921 9029 9129 99 | Sonnenblumenöl, Safloröl oder <br>Baumwollsamenöl und ihre <br>Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
 | 1512. 11 9019 1819 1919 9819 9921 9029 9129 99 | Sonnenblumenöl, Safloröl oder <br>Baumwollsamenöl und ihre <br>Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1512. 19 9829 91 | Sonnenblumenöl, Safloröl oder <br>Baumwollsamenöl und ihre <br>Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
@@ -471,25 +471,25 @@ Anhang 1
 | 1513. 11 9019 1819 1919 9819 9921 9029 1829 1929 9829 99 | Kokosöl (Kopraöl), Palmkernöl oder Babassuöl und ihre Fraktionen, <br>auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1513. 19 9829 98 | Kokosöl (Kopraöl), Palmkernöl oder Babassuöl und ihre Fraktionen, <br>auch raffiniert, aber nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 140.50 |
 | 1513. 21 90 | Palmkernöl, roh | zur Herstellung von Brotaufstrichen der Tarifnummern 2106.9050 oder 2106.9074 | 6.— |
-| 1513. 29 18 | Fraktionen von Palmkernöl oder Babassuöl, auch raffiniert, aber nicht chemisch modifiziert, mit einem Schmelzpunkt, der über demjenigen des Palmkern- oder Babassuöls liegt | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 147.35 |
+| 1513. 29 18 | Fraktionen von Palmkernöl oder <br>Babassuöl, auch raffiniert, aber nicht chemisch modifiziert, mit einem Schmelzpunkt, der über demjenigen des Palmkern- oder Babassuöls liegt | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 147.35 |
 | 1514. 11 9019 9119 9991 9099 9199 99 | Rapsöl, Rüböl oder Senföl und ihre Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
 | 1514. 11 9019 9119 9991 9099 9199 99 | Rapsöl, Rüböl oder Senföl und ihre Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1514. 19 91 99 91 | Rapsöl, Rüböl oder Senföl und ihre Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
 | 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Andere pflanzliche oder mikrobielle Fette und andere fette pflanzliche oder mikrobielle Öle (einschliesslich Jojoba-Öl) und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.–– |
-| 1515. 29 9129 9950 9150 9990 9890 99 | Fette und Öle von Mais, Sesam und anderen pflanzlichen Ölen und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
+| 1515. 29 9129 9950 9150 9990 9890 99 | Fette und Öle von Mais, Sesam und <br>anderen pflanzlichen Ölen und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1515. 19 9129 9130 9150 9190 1890 2890 3890 98 | Andere pflanzliche Fette und andere fette pflanzliche Öle (einschliesslich Jojoba-Öl) und ihre Fraktionen, <br>auch raffiniert, aber nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
 | 1516. 10 9110 9920 9220 9320 9720 9830 9330 99 | Tierische, pflanzliche oder mikrobielle Fette und Öle und ihre Fraktionen, ganz oder teilweise hydriert, umgeestert, wiederverestert oder <br>elaidiniert, auch raffiniert, jedoch <br>nicht anders zubereitet | zu technischen Zwecken | 1.–– |
-| 1516. 10 9120 93 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 132.70 |
-| 1516. 10 9120 93 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet, raffiniert Bemerkung: Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen mit andern Rohstoffen <br>und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den Einzelverkauf genügt nicht. | zur Herstellung von Speiseölen und ‑fetten | 137.65 |
-| 1516. 10 9920 98 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.30 |
-| 1516. 10 9920 98 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet, raffiniert Bemerkung: Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen mit andern Rohstoffen <br>und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den Einzelverkauf genügt nicht. | zur Herstellung von Speiseölen und ‑fetten | 138.30 |
+| 1516. 10 9120 93 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als <br>Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 132.70 |
+| 1516. 10 9120 93 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als <br>Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet, raffiniert Bemerkung: Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen mit andern Rohstoffen <br>und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den Einzelverkauf genügt nicht. | zur Herstellung von Speiseölen und ‑fetten | 137.65 |
+| 1516. 10 9920 98 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als <br>Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.30 |
+| 1516. 10 9920 98 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als <br>Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet, raffiniert Bemerkung: Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen mit andern Rohstoffen <br>und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den Einzelverkauf genügt nicht. | zur Herstellung von Speiseölen und ‑fetten | 138.30 |
 | 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 | Flüssige, geniessbare Mischungen <br>oder Zubereitungen von tierischen, pflanzlichen oder mikrobiellen Fetten oder Ölen oder von Fraktionen <br>verschiedener Fette oder Öle dieses Kapitels | zu technischen Zwecken | 1.–– |
 | 1518. 00 19 | Nicht geniessbare Mischungen <br>pflanzlicher Öle | zu technischen Zwecken | 1.— |
-| 1518. 00 97 | Nichtgeniessbare Mischungen von tierischen Fetten | zu technischen Zwecken | 1.— |
+| 1518. 00 97 | Nichtgeniessbare Mischungen von <br>tierischen Fetten | zu technischen Zwecken | 1.— |
 | 1602. 50 98 | Rindfleisch, gekocht und gefroren, <br>in Würfeln mit einer Kantenlänge <br>von ungefähr 2 cm | zur Herstellung von Gulaschsuppe | ––.10 |
 | 1602. 50 98 | Rindfleisch, gekocht und gefroren, <br>in Würfeln mit einer Kantenlänge <br>von ungefähr 2 cm oder gewolft | zur Herstellung von Produkten der Tarifnummer 2103.9000 | ––.10 |
 | 1701. 12 0013 0014 0099 99 | Kristallzucker, fest, unbearbeitet, <br>ohne Zusatz von Aroma- oder <br>Farbstoffen | zur Herstellung von Mannit, Sorbit, deren Ester und Gluconsäure | frei |
-| 1701. 12 0013 0014 00 | Rohzucker, fest, unbearbeitet, ohne Zusatz von Aroma- oder Farbstoffen | zur Raffinierung | frei |
+| 1701. 12 0013 0014 00 | Rohzucker, fest, unbearbeitet, ohne <br>Zusatz von Aroma- oder Farbstoffen | zur Raffinierung | frei |
 | 1702. 30 2930 38 | Glukose, fest, chemisch rein oder nicht | zu technischen Zwecken | ––.80 |
 | 1702. 30 48 | Glukosesirup | als Nährstoff für Bakterien bei der Herstellung pharmazeutischer Produkte | ––.10 |
 | 1904. 90 90 | Getreidekörner, gebrochen und <br>zubereitet Bemerkung: Zollansatz für Waren aus der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) (Freihandelsverordnung 1 vom 18. Juni 2008[^16]) und aus anderen Freihandelspartnern (Freihandelsverordnung 2 vom 27. Juni 1995[^17]): Fr. 4.80. | zur Herstellung von Cornflakes und dergleichen | 6.–– |
@@ -500,9 +500,9 @@ Anhang 1
 | 2008. 19 1020 0030 1030 9070 1070 9080 0099 1199 96 | Pulpen | zur industriellen Weiterverarbeitung | —.10 |
 | 2008. 40 1050 1050 9093 1093 9099 1999 97 | Pulpen | zur Herstellung von Produkten der Tarifnummer 2007 | —.10 |
 | 2008. 99 99 | Aloe Vera | zur Herstellung von Grundstoffen zur Weiterverarbeitung | 10.— |
-| 2009. 61 11 | Traubensaft, nicht eingedickt, nicht gegoren, ohne Zusatz von Alkohol, in Behältnissen mit einem Fassungsvermögen von mehr als 3 l | zur Herstellung von alkoholfreiem Traubensaft oder alkoholfreien Mischungen von Traubensaft mit anderen Fruchtsäften | 15.— |
+| 2009. 61 11 | Traubensaft, nicht eingedickt, nicht <br>gegoren, ohne Zusatz von Alkohol, in Behältnissen mit einem <br>Fassungsvermögen von mehr als 3 l | zur Herstellung von alkoholfreiem Traubensaft oder alkoholfreien Mischungen von Traubensaft mit anderen Fruchtsäften | 15.— |
 | 2009. 81 1089 89 | Andere Säfte als von tropischen <br>Früchte, ohne Zusatz von Zucker oder anderen Süssstoffen | zur Herstellung von Produkten der Tarifnummer 2007 | —.10 |
-| 2009. 89 81 | Säfte von tropischen Früchte, ohne Zusatz von Zucker oder anderen Süssstoffen | zur industriellen Weiterverarbeitung | —.10 |
+| 2009. 89 81 | Säfte von tropischen Früchte, ohne <br>Zusatz von Zucker oder anderen Süssstoffen | zur industriellen Weiterverarbeitung | —.10 |
 | 2103. 10 00 | Sojasauce | zur Weiterverarbeitung | 10.— |
 | 2103. 90 00 | Gewürzsaucen | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 10.— |
 | 2106. 10 11 | Sojaproteinkonzentrat | zu Futterzwecken | —.10 |
@@ -517,27 +517,27 @@ Anhang 1
 | 3823. 11 90 | Stearinsäure | zur Herstellung von Textilhilfsmitteln | 1.— |
 | 3823. 11 90 | Stearinsäure | zum Beschichten von Durchschreibepapier | 1.— |
 | 3824. 99 99 | Zubereitungen auf der Basis von <br>Kaolin (Slurry) | zur Weiterverarbeitung | ––.03 |
-| 3906. 90 90 | Acrylnitril-Methacrylat-Pfropfcopolymer auf Butadien/Acrylnitril-Elastomer | zur Herstellung von Verpackungsfolien | —.10 |
+| 3906. 90 90 | Acrylnitril-Methacrylat-<br>Pfropfcopolymer auf Butadien/<br>Acrylnitril-Elastomer | zur Herstellung von Verpackungsfolien | —.10 |
 | 3920. 10 00 | Fasermasse aus Polyethylenfibrillen, in Form von rechteckigen, mit <br>Wasser getränkten Platten | zur Herstellung von Faserzement | 3.80 |
-| 3920. 62 00 | Andere Platten, Blätter und Folien <br>aus Poly(ethylenterephthalat) aus kompakten Kunststoffen, weder verstärkt, geschichtet noch auf ähnliche Weise mit anderen Stoffen vereinigt, ohne Unterlage | zur Herstellung von antistatisierten oder beschichteten Folien zum Bedrucken oder Beschriften | 10.— |
-| 3920. 62 00 | Andere Platten, Blätter und Folien <br>aus Poly(ethylenterephthalat) aus kompakten Kunststoffen, weder verstärkt, geschichtet noch auf ähnliche Weise mit anderen Stoffen vereinigt, ohne Unterlage | zur Herstellung von fotografischen Filmen, auch lediglich Auftragen einer Haftschicht für die lichtempfindliche Emulsion | 10.— |
+| 3920. 62 00 | Andere Platten, Blätter und Folien <br>aus Poly(ethylenterephthalat) aus <br>kompakten Kunststoffen, weder verstärkt, geschichtet noch auf ähnliche Weise mit anderen Stoffen vereinigt, ohne Unterlage | zur Herstellung von antistatisierten oder beschichteten Folien zum Bedrucken oder Beschriften | 10.— |
+| 3920. 62 00 | Andere Platten, Blätter und Folien <br>aus Poly(ethylenterephthalat) aus <br>kompakten Kunststoffen, weder verstärkt, geschichtet noch auf ähnliche Weise mit anderen Stoffen vereinigt, ohne Unterlage | zur Herstellung von fotografischen Filmen, auch lediglich Auftragen einer Haftschicht für die lichtempfindliche Emulsion | 10.— |
 | 4703. 11 0019 0029 00 | Sulfat-Holzzellstoff, anderer als <br>solcher zum Auflösen | zur Herstellung von Papier und Pappe oder Windeln und dgl. | —.35 |
 | 4703. 21 00 | Sulfat-Holzzellstoff, anderer als solcher zum Auflösen | zur Herstellung von Papier und Pappe oder Windeln und dgl. | —.10 |
-| 4705. 00 00 | Halbzellstoff aus Holz, chemisch, thermisch und mechanisch aufgeschlossen (CTMP = Chemical Thermo-Mecanical Pulp) | zur Herstellung von Papier und Pappe oder Windeln und dgl. | —.10 |
+| 4705. 00 00 | Halbzellstoff aus Holz, chemisch, <br>thermisch und mechanisch <br>aufgeschlossen (CTMP = Chemical Thermo-Mecanical Pulp) | zur Herstellung von Papier und Pappe oder Windeln und dgl. | —.10 |
 | 4804. 11 0019 00 | Kraftpapier und Kraftpappe | zur Herstellung von Karton zu Verpackungszwecken oder Displays | —.10 |
-| 4810. 13 10 | Karton aus Zellulose, in Rollen, mit einem Quadratmetergewicht von mehr als 150 g | zur Herstellung von Zigaretten-Verpackungs-Zuschnitten, sog. hinge lid (HL) | 6.— |
+| 4810. 13 10 | Karton aus Zellulose, in Rollen, mit <br>einem Quadratmetergewicht von <br>mehr als 150 g | zur Herstellung von Zigaretten-Verpackungs-Zuschnitten, sog. hinge lid (HL) | 6.— |
 | 4810. 39 10 | Kraftpappe, einseitig gestrichen | zur Herstellung von Verpackungen | frei |
 | 5007. 20 10 | Honan- und andere ähnliche ostasiatische Gewebe, ganz aus Wildseide, <br>roh, abgekocht oder gebleicht | zum Färben oder <br>Bedrucken | 200.— |
 | 5107. 20 92 | Kammgarne aus Wolle | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
-| 5205. 12 9024 90 | Garne aus Baumwolle, mit einem Anteil an Baumwolle von 85 Gewichtsprozent oder mehr | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
-| 5206. 24 9044 90 | Garne aus Baumwolle, mit einem Anteil an Baumwolle von weniger <br>als 85 Gewichtsprozent | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
+| 5205. 12 9024 90 | Garne aus Baumwolle, mit einem <br>Anteil an Baumwolle von 85 <br>Gewichtsprozent oder mehr | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
+| 5206. 24 9044 90 | Garne aus Baumwolle, mit einem <br>Anteil an Baumwolle von weniger <br>als 85 Gewichtsprozent | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
 | 5208. 11 0022 0023 00 | Gewebe aus Baumwolle | zur Konfektion von Bettdecken (andere als solche mit elektrischer Heizvorrichtung) der Tarifnummer 6301 oder von Bettwäsche der Tarifnummer 6302 | —.10 |
 | 5208. 12 0013 00 | Gewebe aus Baumwolle, mit einem Anteil an Baumwolle von <br>85 Gewichtsprozent oder mehr | zur Herstellung von Schleifmittelunterlagen | ––.10 |
-| 5209. 11 0012 00 | Gewebe aus Baumwolle, mit einem Anteil an Baumwolle von 85 Gewichtsprozent oder mehr | zur Herstellung von Schleifmittelunterlagen | —.10 |
+| 5209. 11 0012 00 | Gewebe aus Baumwolle, mit einem Anteil an Baumwolle von 85 <br>Gewichtsprozent oder mehr | zur Herstellung von Schleifmittelunterlagen | —.10 |
 | 5211. 11 0012 00 | Gewebe aus Baumwolle, mit einem Anteil an Baumwolle von weniger als 85 Gewichtsprozent | zur Herstellung von Schleifmittelunterlagen | —.10 |
-| 5402. 11 0019 00 | Multifilament-Garne aus Polyamid, im Titerbereich von 220 bis 5500 Dezitex | zur Herstellung von Seilen, Kordeln, Bändern und Gurten | —.50 |
-| 5402. 11 0019 0045 0051 00 | Synthetische Filamentgarne (andere als Nähgarne) aus Polyamid, roh, gebleicht oder weiss mattiert, nicht texturiert, ungezwirnt, von 16,7 Dezitex oder weniger, nicht in Aufmachung für den Einzelverkauf | zum Umspinnen oder Umzwirnen | 10.— |
-| 5402. 20 00 | Multifilament-Garne aus Polyester, im Titerbereich von 220 bis 5500 Dezitex | zur Herstellung von Seilen, Kordeln, Bänder und Gurten | —.50 |
+| 5402. 11 0019 00 | Multifilament-Garne aus Polyamid, im Titerbereich von 220 bis 5500 <br>Dezitex | zur Herstellung von Seilen, Kordeln, Bändern und Gurten | —.50 |
+| 5402. 11 0019 0045 0051 00 | Synthetische Filamentgarne (andere als Nähgarne) aus Polyamid, roh, <br>gebleicht oder weiss mattiert, nicht <br>texturiert, ungezwirnt, von 16,7 Dezitex oder weniger, nicht in Aufmachung für den Einzelverkauf | zum Umspinnen oder Umzwirnen | 10.— |
+| 5402. 20 00 | Multifilament-Garne aus Polyester, im Titerbereich von 220 bis 5500 <br>Dezitex | zur Herstellung von Seilen, Kordeln, Bänder und Gurten | —.50 |
 | 5402. 31 00 | Cordura, texturierte Garne aus Polyamid, mit einem Titer von 180 bis 370 dtex | zum Zwirnen oder Weben | 55.— |
 | 5402. 31 0033 0045 00 | Synthetische Filamentgarne | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
 | 5402. 32 00 | Cordura, texturierte Garne aus Polyamid, mit einem Titer von 560 dtex | zum Zwirnen oder Weben | 40.— |
@@ -546,7 +546,7 @@ Anhang 1
 | 5404. 11 00 | Monofile (Elastomerfäden) aus Polyurethan, roh, gebleicht oder weiss mattiert | zum Umspinnen oder Umzwirnen | 10.— |
 | 5404. 11 0012 0019 00 | Synthetische Monofile in Längen von höchstens 1,5 m, auch in Bündeln mit anderen Fasern gemischt | zur Herstellung von Bürsten- und Pinsel waren, Besen und Staubwischern | 30.— |
 | 5404. 90 00 | Fibrillierte Streifen aus Polypropylen | zur Herstellung von Seilen, Kordeln, Bändern und Gurten | —.50 |
-| 5407. 10 00 | Gewebe aus hochfesten Garnen aus Nylon oder anderen Polyamiden oder Polyester | zur Konfektion von Bettdecken (andere als solche mit elektrischer Heizvorrichtung) der Tarifnummer 6301 oder von Bettwäsche der Tarifnummer 6302 | —.10 |
+| 5407. 10 00 | Gewebe aus hochfesten Garnen aus <br>Nylon oder anderen Polyamiden oder Polyester | zur Konfektion von Bettdecken (andere als solche mit elektrischer Heizvorrichtung) der Tarifnummer 6301 oder von Bettwäsche der Tarifnummer 6302 | —.10 |
 | 5509. 21 0099 1099 20 | Garne aus synthetischen Kurzfasern | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
 | 5510. 11 00 | Garne aus künstlichen Kurzfasern | zur Herstellung von Kautschukfäden und ‑kordeln, mit Spinnstoffen überzogen der Tarifnummer 5604.1000, oder von Bindfäden (Schnüren), Seilen und Tauen der Tarifnummer 5607 | —.10 |
 | 5512. 11 00 | Gewebe aus synthetischen Kurzfasern, mit einem Anteil an Polyester-Kurzfasern von 85 Gewichtsprozent oder mehr, roh oder gebleicht | zur Herstellung von Schleifmittelunterlagen | —.10 |
@@ -554,12 +554,12 @@ Anhang 1
 | 5514. 11 0012 00 | Gewebe aus synthetischen Kurzfasern, mit einem Anteil an solchen Fasern von weniger als 85 Gewichtsprozent | zur Herstellung von Schleifmittelunterlagen | —.10 |
 | 5806. 32 00 | Bänder, gewoben, aus synthetischen Fasern | zur Herstellung von Reissverschlüssen | 104.— |
 | 5906. 91 00 | Gewirke aus Jute, im Eintauchverfahren mit Naturkautschuk imprägniert, am Stück | zur Herstellung von Teppichunterlagen | 38.— |
-| 5911. 10 00 | Kardentücher, mit Kautschuk oder ähnlichen Massen als Zwischenlage oder Auflage | zur Herstellung von Kratzengarnituren | 5.— |
+| 5911. 10 00 | Kardentücher, mit Kautschuk oder <br>ähnlichen Massen als Zwischenlage oder Auflage | zur Herstellung von Kratzengarnituren | 5.— |
 | 6006. 21 0023 00 | Andere gewirkte oder <br>gestrickte Stoffe aus Baumwolle | zur Konfektion von Bettdecken (andere als solche mit elektrischer Heizvorrichtung) der Tarifnummer 6301 oder von Bettwäsche der Tarifnummer 6302 | —.10 |
-| 6006. 31 0033 00 | Andere gewirkte oder <br>gestrickte Stoffe aus synthetischen Fasern | zur Konfektion von Bettdecken (andere als solche mit elektrischer Heizvorrichtung) der Tarifnummer 6301 oder von Bettwäsche der Tarifnummer 6302 | —.10 |
-| 6210. 10 00 | Bekleidung aus Vliesstoff aus Polypropylen oder Polyethylen, für den Einmalgebrauch | zur Verwendung in Spitälern und Kliniken | 40.— |
-| 6307. 90 99 | Andere konfektionierte Waren aus Vliesstoff aus Polypropylen oder Polyethylen, für den Einmalgebrauch | zur Verwendung in Spitälern und Kliniken | 40.— |
-| 6307. 90 99 | Hygienemasken oder chirurgische Masken vom Typ II bzw. Typ IIR (Europäische Norm EN14683) | zur Pandemievorsorge | 40.— |
+| 6006. 31 0033 00 | Andere gewirkte oder <br>gestrickte Stoffe aus synthetischen <br>Fasern | zur Konfektion von Bettdecken (andere als solche mit elektrischer Heizvorrichtung) der Tarifnummer 6301 oder von Bettwäsche der Tarifnummer 6302 | —.10 |
+| 6210. 10 00 | Bekleidung aus Vliesstoff aus <br>Polypropylen oder Polyethylen, für den Einmalgebrauch | zur Verwendung in Spitälern und Kliniken | 40.— |
+| 6307. 90 99 | Andere konfektionierte Waren aus Vliesstoff aus Polypropylen oder <br>Polyethylen, für den Einmalgebrauch | zur Verwendung in Spitälern und Kliniken | 40.— |
+| 6307. 90 99 | Hygienemasken oder chirurgische <br>Masken vom Typ II bzw. Typ IIR <br>(Europäische Norm EN14683) | zur Pandemievorsorge | 40.— |
 | 6309. 00 00 | Altwaren aus Spinnstoffen, mit beträchtlichen Gebrauchsspuren, lose oder in Ballen, Säcken oder ähnlichen Aufmachungen | zum Reissen oder zur Herstellung von Putzlappen | —.03 |
 | 6403. 19 00 | Schuhe | zur Herstellung von Schlittschuhen oder Rollschuhen | 48.— |
 | 7106. 92 90 | Silber, in Form von Halbzeug | zum Einschmelzen und zur Wiedergewinnung von Edelmetallen | 8.— |
@@ -570,14 +570,14 @@ Anhang 1
 | 7113. 19 00 | Bijouterie- und Juwelierwaren und Teile davon, aus anderen Edelmetallen | zum Einschmelzen und zur Wiedergewinnung von Edelmetallen | 8.— |
 | 7114. 11 90 | Gold- und Silberschmiedewaren und Teile davon, aus Silber | zum Einschmelzen und zur Wiedergewinnung von Edelmetallen | 8.— |
 | 7114. 19 90 | Gold- und Silberschmiedewaren und Teile davon, aus anderen Edelmetallen | zum Einschmelzen und zur Wiedergewinnung von Edelmetallen | 8.— |
-| 7115. 90 10 | Andere Waren aus Silber, auch vergoldet oder platiniert | zum Einschmelzen und zur Wiedergewinnung von Edelmetallen | 8.— |
+| 7115. 90 10 | Andere Waren aus Silber, auch <br>vergoldet oder platiniert | zum Einschmelzen und zur Wiedergewinnung von Edelmetallen | 8.— |
 | 7115. 90 20 | Andere Waren aus Gold oder Platin | zum Einschmelzen und zur Wiedergewinnung von Edelmetallen | 8.— |
 | 7217. 10 10 | Draht aus Eisen oder nicht legiertem Stahl | zur Herstellung von Drahtstiften | —.10 |
 | 7225. 19 90 | Bleche aus Siliciumstahl, sog. Elektrobleche, mit einer Breite von 600 mm oder mehr | zum Bau des elektrischen Teiles von Maschinen und Apparaten | —.20 |
 | 7226. 11 9019 90 | Bleche aus Siliciumstahl, sog. Elektrobleche, mit einer Breite von weniger <br>als 600 mm | zum Bau des elektrischen Teiles von Maschinen und Apparaten | —.20 |
 | 7601. 20 00 | Aluminiumlegierungen in Rohform | zum Pressen, Walzen oder Ziehen | 10.— |
 | 7605. 21 00 | Draht aus Aluminium | zum Ziehen und zur industriellen Weiterverarbeitung | —.60 |
-| 8408. 20 10 | Kolbenmotoren mit Kompressionszündung (Dieselmotoren) | zum Einbau in Motortransportkarren für die Landwirtschaft der Tarifnummer 8704 | 21.— |
+| 8408. 20 10 | Kolbenmotoren mit <br>Kompressionszündung <br>(Dieselmotoren) | zum Einbau in Motortransportkarren für die Landwirtschaft der Tarifnummer 8704 | 21.— |
 
 Anhang 2
 
