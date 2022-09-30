@@ -3,21 +3,21 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Gas"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211540/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/240486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
 
 772.530
 
-Gas: Gebührentarif
+Energie- und Wasserversorgung
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend Gas
 
 1)
 
-Vom 6. September 2010 (Stand 1. Januar 2022)
+Vom 6. September 2010 (Stand 1. Oktober 2022)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -31,15 +31,15 @@ nicht aber für die Raumheizung einsetzen, gilt ein Kleinbezugstarif nach Massga
 2
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem festen
 Grundpreis pro Zähler. Es gilt:
-a) 3)
-Einheitspreis = 20,60 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss
+a) *
+Einheitspreis = 25,65 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss
 Bundesgesetz über die Reduktion der CO 2-Emissionen (CO2-Gesetz) vom 23. Dezember
 2011;
-b) 4)
+b) *
 Grundpreis = 60 Fr./Jahr.
 1
 
-Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. 5)
+Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. *
 a)
 …
 b)
@@ -55,74 +55,53 @@ oder die einen massgeblichen Sommerbezug aufweisen, gilt ein allgemeiner Gastari
 der folgenden Absätze 2 und 3. Vorbehalten bleibt die Verrechnung nach § 3.
 2
 Der Energiepreis ist abhängig von der Jahresarbeit in Kilowattstunden. Er besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der Netzbelastung der
-angeschlossenen Apparate richtet. Es gilt: 6)
-a) 7)
-Einheitspreis 0 bis < 99'999 kWh/Jahr = 8,65 Rp./kWh, zuzüglich der jeweils geltenden
-CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011;
-8)
-b)
+angeschlossenen Apparate richtet. Es gilt: *
+a) *
+Einheitspreis 0 bis < 99'999 kWh/Jahr = 13,70 Rp./kWh, zuzüglich der jeweils geltenden
+CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember 2011;
+b) *
 Grundpreis 0 bis < 99'999 kWh/Jahr = 11,50 Fr./kW/Jahr, im Minimum 180 Fr./Jahr;
-c) 9)
-Einheitspreis 100'000 bis 499'999 kWh/Jahr = 8,30 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom
+c) *
+Einheitspreis 100'000 bis 499'999 kWh/Jahr = 13,35 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom
 23. Dezember 2011;
-10)
-d)
+d) *
 Grundpreis 100'000 bis 499'999 kWh /Jahr = 15,50 Fr./kW/Jahr, im Minimum 900 Fr./
 Jahr;
+e) *
+Einheitspreis ab 500'000 kWh/Jahr = 13,05 Rp./kWh, zuzüglich der jeweils geltenden
+CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011;
+f) *
+Grundpreis ab 500'000 kWh/Jahr = 17,50 Fr./kW/Jahr, im Minimum 2'160 Fr./Jahr.
 1
 
 1)
 2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
-Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 
 1
 
-Gas: Gebührentarif
-
-e) 11)
-
-f) 12)
+Energie- und Wasserversorgung
 
 772.530
 
-Einheitspreis ab 500'000 kWh/Jahr = 8,00 Rp./kWh, zuzüglich der jeweils geltenden
-CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember 2011;
-Grundpreis ab 500'000 kWh/Jahr = 17,50 Fr./kW/Jahr, im Minimum 2'160 Fr./Jahr.
-
-Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. 13)
+Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. *
 a)
 …
 b)
 …
 3
 
-§ 2bis 14)
+§ 2bis *
 
 Lieferung, Wahlrecht und Abrechnung
 
 Für die Lieferung und Abrechnung von Erdgas an Kundinnen und Kunden mit Kleinbezugstarif gemäss § 1 oder allgemeinem Gastarif gemäss § 2 gilt:
-a) 15)
+a) *
 Die IWB liefert ab 1. Oktober 2016 standardmässig Erdgas mit einem Biogasanteil von
 5%.
-b) 16)
+b) *
 Die Benützerinnen und Benützer haben das Recht, die Lieferung von Erdgas ohne Biogasanteil zu beantragen (Wahlrecht). Ein entsprechender Antrag kann jederzeit mit einer
 Frist von 4 Wochen für die folgende Abrechnungsperiode gestellt werden. Der Antrag hat
 schriftlich zu erfolgen.
@@ -138,7 +117,7 @@ Spezialverträge
 
 Bei einer speziellen Bezugsstruktur, bei Bandbezug, bei unterbrechbarer Lieferung oder bei einem
 speziellen Verwendungszweck kann der Gaspreis durch einen Spezialvertrag festgelegt werden. Zum
-Abschluss eines Spezialvertrags muss die Kundin oder der Kunde über eine Lastgangmessung verfügen. 17)
+Abschluss eines Spezialvertrags muss die Kundin oder der Kunde über eine Lastgangmessung verfügen. *
 1
 
 § 4
@@ -153,85 +132,769 @@ Es wird auf allen Energiepreisen die Mehrwertsteuer erhoben.
 Der Grundpreis ist auch für die Zeit zu bezahlen, in der kein Gas bezogen wird.
 4
 Ab 1. Januar 2013 wird auf fossilen Energieträgern die CO ₂-Abgabe gemäss Bundesgesetz über die
-Reduktion der CO₂-Emissionen vom 23. Dezember 2011 erhoben. 18)
+Reduktion der CO₂-Emissionen vom 23. Dezember 2011 erhoben. *
 5
 Die Netzentgelte als Teil des Gebührentarifs werden gemäss Branchenvereinbarung festgelegt und
-sind im Anhang ausgewiesen. 19)
+sind im Anhang ausgewiesen. *
 6
-Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWB-Gesetz erhoben. 20)
+Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWB-Gesetz erhoben. *
+7
+Die Tarifzuteilung erfolgt einmal jährlich jeweils zum 1. Oktober eines Jahres aufgrund der Werte im
+vorangegangenen Bezugsjahr. Das Bezugsjahr umfasst den Zeitraum vom 1. Oktober eines Jahres bis
+zum 30. September des Folgejahres. *
+8
+Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen
+Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Gasverbrauch auf 12 Monate hochgerechnet. *
+9
+Neue Verbrauchsstätten werden für das jeweils laufende Jahr vorläufig anhand der installierten Leis tung einem Tarif zugewiesen. Die definitive Tarifzuteilung für das neue Bezugsjahr erfolgt im darauffolgenden Oktober. *
 1
-
-11)
-12)
-13)
-
-14)
-
-15)
-16)
-17)
-18)
-
-19)
-20)
-
-Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-§ 2 Abs. 3: Ziff. IV des VR-Beschlusses der IWB vom 24. 6. 2016 enthält folgende Übergangsbestimmung: Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2016 folgt, anzu wenden.
-§ 2bis eingefügt durch VR-Beschluss der IWB vom 1. 3. 2015 (wirksam seit 1. 4. 2015, publiziert am 9. 4. 2015). Ziff. II dieses Beschlusses ent hält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat März 2015 folgt, an zuwenden. Die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 gelten ab Beginn der Abrechnungsperiode, die auf den Rechnungsmonat April
-2015 folgt.
-Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
-Fassung vom 20. März 2017, in Kraft seit 1. Mai 2017 (KB 24.05.2017)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-§ 4 Abs. 4 in der Fassung des VR-Beschlusses vom 5. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 24. 1. 2015). Ziff. II dieses Beschlusses
-enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat Dezember 2014
-folgt, anzuwenden.
-§ 4 Abs. 5 beigefügt durch VR-Beschluss der IWB vom 31. 8. 2012 (wirksam seit 1. 10. 2012, publiziert am 3. 11. 2012).
-Eingefügt am 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018)
 
 2
 
-Gas: Gebührentarif
+Energie- und Wasserversorgung
 
 772.530
 
-Die Tarifzuteilung erfolgt einmal jährlich jeweils zum 1. Oktober eines Jahres aufgrund der Werte im
-vorangegangenen Bezugsjahr. Das Bezugsjahr umfasst den Zeitraum vom 1. Oktober eines Jahres bis
-zum 30. September des Folgejahres. 21)
-8
-Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen
-Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Gasverbrauch auf 12 Monate hochgerechnet. 22)
-9
-Neue Verbrauchsstätten werden für das jeweils laufende Jahr vorläufig anhand der installierten Leis tung einem Tarif zugewiesen. Die definitive Tarifzuteilung für das neue Bezugsjahr erfolgt im darauffolgenden Oktober. 23)
-10
 Wechselt die Verbrauchsstätte die Vertragspartnerin bzw. den Vertragspartner, so übernimmt die
 neue Vertragspartnerin bzw. der neue Vertragspartner den Tarif der Vorgängerin bzw. des Vorgängers
 bis zur nächsten Jahresverbrauchsanalyse und der entsprechenden Tarifzuteilung. Bei Verbrauchsstätten mit einer stark von der Norm abweichenden Bezugscharakteristik und fehlender Übereinstimmung
-mit der Tarifzuteilung kann eine Zuteilung in den richtigen Tarif unabhängig der Jahresverbrauchsanalyse erfolgen. 24)
-7
+mit der Tarifzuteilung kann eine Zuteilung in den richtigen Tarif unabhängig der Jahresverbrauchsanalyse erfolgen. *
+10
 
 Übergangs- und Schlussbestimmungen
 Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2010
 folgt, anzuwenden.
-Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 25)
+Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 3)
 
-21)
-22)
-23)
-24)
-25)
+3)
 
-Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 Publiziert am 30. 10. 2010.
 
 3
 
+772.530
+
+Energie- und Wasserversorgung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+06.09.2010
+
+01.10.2010
+
+Erlass
+
+Erstfassung
+
+KB 30.10.2010
+
+31.08.2012
+
+01.10.2012
+
+§ 4 Abs. 5
+
+eingefügt
+
+-
+
+05.12.2014
+
+01.01.2015
+
+§ 4 Abs. 4
+
+geändert
+
+-
+
+01.03.2015
+
+01.04.2015
+
+§ 2bis
+
+eingefügt
+
+-
+
+24.06.2016
+
+01.10.2016
+
+§ 1 Abs. 3
+
+geändert
+
+KB 10.09.2016
+
+24.06.2016
+
+keine Angabe
+
+§ 2 Abs. 3
+
+geändert
+
+-
+
+24.06.2016
+
+01.10.2016
+
+§ 2 Abs. 1, lit. a)
+
+geändert
+
+KB 10.09.2016
+
+20.03.2017
+
+01.05.2017
+
+§ 2bis Abs. 1, lit. b)
+
+geändert
+
+KB 24.05.2017
+
+09.02.2018
+
+01.03.2018
+
+§ 4 Abs. 6
+
+eingefügt
+
+KB 03.03.2018
+
+20.06.2018
+
+01.10.2018
+
+§ 2 Abs. 2
+
+geändert
+
+KB 01.09.2018. Übergangsbestimmung siehe Anhang 2
+
+20.06.2018
+
+01.10.2018
+
+§ 3 Abs. 1
+
+geändert
+
+KB 01.09.2018. Übergangsbestimmung siehe Anhang 2
+
+20.06.2018
+
+01.10.2018
+
+Anhang 772.530 Anhang 2
+
+eingefügt
+
+KB 01.09.2018. Übergangsbestimmung siehe Anhang 2
+
+11.02.2021
+
+01.07.2021
+
+§ 1 Abs. 2, lit. a)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 1 Abs. 2, lit. b)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 2 Abs. 2, lit. a)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 2 Abs. 2, lit. b)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 2 Abs. 2, lit. c)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 2 Abs. 2, lit. d)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 2 Abs. 2, lit. e)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 2 Abs. 2, lit. f)
+
+geändert
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 4 Abs. 7
+
+eingefügt
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 4 Abs. 8
+
+eingefügt
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 4 Abs. 9
+
+eingefügt
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+§ 4 Abs. 10
+
+eingefügt
+
+KB 23.06.2021
+
+11.02.2021
+
+01.07.2021
+
+Anhang 772.530 Anhang
+
+Inhalt geändert
+
+KB 23.06.2021
+
+03.12.2021
+
+01.01.2022
+
+§ 1 Abs. 2, lit. a)
+
+geändert
+
+KB 15.12.2021
+
+03.12.2021
+
+01.01.2022
+
+§ 2 Abs. 2, lit. a)
+
+geändert
+
+KB 15.12.2021
+
+03.12.2021
+
+01.01.2022
+
+§ 2 Abs. 2, lit. c)
+
+geändert
+
+KB 15.12.2021
+
+03.12.2021
+
+01.01.2022
+
+§ 2 Abs. 2, lit. e)
+
+geändert
+
+KB 15.12.2021
+
+01.09.2022
+
+01.10.2022
+
+§ 1 Abs. 2, lit. a)
+
+geändert
+
+KB 28.09.2022
+
+01.09.2022
+
+01.10.2022
+
+§ 2 Abs. 2, lit. a)
+
+geändert
+
+KB 28.09.2022
+
+01.09.2022
+
+01.10.2022
+
+§ 2 Abs. 2, lit. c)
+
+geändert
+
+KB 28.09.2022
+
+01.09.2022
+
+01.10.2022
+
+§ 2 Abs. 2, lit. e)
+
+geändert
+
+KB 28.09.2022
+
+01.09.2022
+
+01.10.2022
+
+Anhang 772.530 Anhang 2
+
+Inhalt geändert
+
+KB 28.09.2022
+
+bis
+
+4
+
+772.530
+
+Energie- und Wasserversorgung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+06.09.2010
+
+01.10.2010
+
+Erstfassung
+
+KB 30.10.2010
+
+§ 1 Abs. 2, lit. a)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 1 Abs. 2, lit. a)
+
+03.12.2021
+
+01.01.2022
+
+geändert
+
+KB 15.12.2021
+
+§ 1 Abs. 2, lit. a)
+
+01.09.2022
+
+01.10.2022
+
+geändert
+
+KB 28.09.2022
+
+§ 1 Abs. 2, lit. b)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 1 Abs. 3
+
+24.06.2016
+
+01.10.2016
+
+geändert
+
+KB 10.09.2016
+
+§ 2 Abs. 2
+
+20.06.2018
+
+01.10.2018
+
+geändert
+
+KB 01.09.2018. Übergangsbestimmung siehe Anhang 2
+
+§ 2 Abs. 2, lit. a)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 2 Abs. 2, lit. a)
+
+03.12.2021
+
+01.01.2022
+
+geändert
+
+KB 15.12.2021
+
+§ 2 Abs. 2, lit. a)
+
+01.09.2022
+
+01.10.2022
+
+geändert
+
+KB 28.09.2022
+
+§ 2 Abs. 2, lit. b)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 2 Abs. 2, lit. c)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 2 Abs. 2, lit. c)
+
+03.12.2021
+
+01.01.2022
+
+geändert
+
+KB 15.12.2021
+
+§ 2 Abs. 2, lit. c)
+
+01.09.2022
+
+01.10.2022
+
+geändert
+
+KB 28.09.2022
+
+§ 2 Abs. 2, lit. d)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 2 Abs. 2, lit. e)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 2 Abs. 2, lit. e)
+
+03.12.2021
+
+01.01.2022
+
+geändert
+
+KB 15.12.2021
+
+§ 2 Abs. 2, lit. e)
+
+01.09.2022
+
+01.10.2022
+
+geändert
+
+KB 28.09.2022
+
+§ 2 Abs. 2, lit. f)
+
+11.02.2021
+
+01.07.2021
+
+geändert
+
+KB 23.06.2021
+
+§ 2 Abs. 3
+
+24.06.2016
+
+keine Angabe
+
+geändert
+
+-
+
+§2
+
+01.03.2015
+
+01.04.2015
+
+eingefügt
+
+-
+
+§ 2bis Abs. 1, lit. a)
+
+24.06.2016
+
+01.10.2016
+
+geändert
+
+KB 10.09.2016
+
+§ 2 Abs. 1, lit. b)
+
+20.03.2017
+
+01.05.2017
+
+geändert
+
+KB 24.05.2017
+
+§ 3 Abs. 1
+
+20.06.2018
+
+01.10.2018
+
+geändert
+
+KB 01.09.2018. Übergangsbestimmung siehe Anhang 2
+
+§ 4 Abs. 4
+
+05.12.2014
+
+01.01.2015
+
+geändert
+
+-
+
+§ 4 Abs. 5
+
+31.08.2012
+
+01.10.2012
+
+eingefügt
+
+-
+
+§ 4 Abs. 6
+
+09.02.2018
+
+01.03.2018
+
+eingefügt
+
+KB 03.03.2018
+
+§ 4 Abs. 7
+
+11.02.2021
+
+01.07.2021
+
+eingefügt
+
+KB 23.06.2021
+
+§ 4 Abs. 8
+
+11.02.2021
+
+01.07.2021
+
+eingefügt
+
+KB 23.06.2021
+
+§ 4 Abs. 9
+
+11.02.2021
+
+01.07.2021
+
+eingefügt
+
+KB 23.06.2021
+
+§ 4 Abs. 10
+
+11.02.2021
+
+01.07.2021
+
+eingefügt
+
+KB 23.06.2021
+
+Anhang 772.530 Anhang
+
+11.02.2021
+
+01.07.2021
+
+Inhalt geändert
+
+KB 23.06.2021
+
+Anhang 772.530 Anhang 2
+
+20.06.2018
+
+01.10.2018
+
+eingefügt
+
+KB 01.09.2018. Übergangsbestimmung siehe Anhang 2
+
+Anhang 772.530 Anhang 2
+
+01.09.2022
+
+01.10.2022
+
+Inhalt geändert
+
+KB 28.09.2022
+
+bis
+
+bis
+
+5
+
 Anhang 1 772.530
 
-Gas: Gebührentarif
+Gebührentarif: Gas
 
 Anhang 1 1)
 Gebührentarif der IWB Industrielle Werke Basel betreffend Gas
@@ -347,7 +1010,6 @@ Fr./kW
 7,00
 
 241’965
-
 Vorzonenentgelt
 Fr./a
 
@@ -421,7 +1083,7 @@ Zone
 
 1
 
-Gas: Gebührentarif
+Gebührentarif: Gas
 
 Anhang 2 772.530
 
@@ -446,5 +1108,10 @@ Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 sind beg
 Übergangsbestimmung aus Abschnitt IV des VR-Beschlusses vom 20. 6. 2018 (in Kraft seit 1. 10. 2018)
 betreffend § 1 Abs. 2 lit. a und b, § 2 Abs. 2 lit. a bis f, § 3 Abs. 1, Anhang 1:
 Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2018 folgt, anzuwenden.
+
+Übergangsbestimmung zum VR-Beschlusses vom 1. 9. 2022 (in Kraft seit 1. 10. 2022) betreffend § 1
+Abs. 2 lit. a, § 2 Abs. 2 lit. a, c und e:
+Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2022
+folgt, anzuwenden.
 
 1
