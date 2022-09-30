@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211714/it"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/242125/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.450
 
 Legge sulla Cassa pensioni dei Grigioni (LCPG)
-del 23 aprile 2013 (stato 1 gennaio 2022)
+del 23 aprile 2013 (stato 1 ottobre 2022)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2), visto il messaggio del Governo del
@@ -34,7 +34,7 @@ Vigilanza, Gran Consiglio
 1
 La Cassa pensioni sottostà alla vigilanza dell'autorità designata dal Cantone.
 2
-Il Gran Consiglio va posto ogni anno a conoscenza del conto annuale e del rappor to di gestione.
+Il Gran Consiglio va posto ogni anno a conoscenza del conto annuale e del rapporto di gestione.
 Art. 3
 Commissione amministrativa
 1
@@ -192,9 +192,9 @@ di copertura supera il 100 per cento.
 2
 Il Governo disciplina i dettagli in un contratto con la Cassa pensioni.
 Art. 13
-Diritto sugli appalti pubblici
+Diritto sugli appalti pubblici *
 1
-La Cassa pensioni non è assoggettata al diritto sugli appalti pubblici.
+La Cassa pensioni non è assoggettata al diritto sugli appalti pubblici. *
 Art. 14
 Rimedi giuridici
 1
@@ -208,12 +208,12 @@ Con l'entrata in vigore della presente legge viene abrogata la legge sulla Cassa
 Art. 16
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo4).
 2
-Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore5) della presente legge.
 
-1)
-2)
+4)
+5)
 
 4
 
@@ -283,9 +283,13 @@ Entrata in vigore
 
 26.08.2021
 26.08.2021
+07.12.2021
+07.12.2021
 
 01.01.2022
 31.12.2021
+01.10.2022
+01.10.2022
 
 Elemento
 atto normativo
@@ -325,6 +329,8 @@ Art. 8 cpv. 1, tabella,
 "..."
 Art. 10
 Art. 12a
+Art. 13
+Art. 13 cpv. 1
 
 Cambiamento
 prima versione
@@ -384,9 +390,13 @@ abrogazione
 
 abrogazione
 introduzione
+modifica titolo
+modifica
 
 2021-045
 2021-045
+2022-029
+2022-029
 
 5
 
@@ -431,6 +441,8 @@ Art. 8 cpv. 1, tabella,
 "..."
 Art. 10
 Art. 12a
+Art. 13
+Art. 13 cpv. 1
 
 6
 
@@ -550,12 +562,20 @@ abrogazione
 
 26.08.2021
 26.08.2021
+07.12.2021
+07.12.2021
 
 01.01.2022
 31.12.2021
+01.10.2022
+01.10.2022
 
 abrogazione
 introduzione
+modifica titolo
+modifica
 
 2021-045
 2021-045
+2022-029
+2022-029
