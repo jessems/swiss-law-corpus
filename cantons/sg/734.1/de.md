@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.1"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.1/versions/3230/show_as_json"
+version: "2022-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.1/versions/3397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbaugesetz
 
 (WBG)
 
-vom 17.05.2009 (Stand 01.07.2021)
+vom 17.05.2009 (Stand 01.10.2022)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -322,6 +322,8 @@ als Gesetz:[^7]
 <sup>1</sup> Wasserbauliche Massnahmen an Gemeindegewässern und übrigen Gewässern nach Art. 17 dieses Erlasses bedürfen der Genehmigung der zuständigen Stelle des Kantons.\*
 
 <sup>1<sup>bis</sup></sup> Die zuständige Stelle des Kantons prüft die wasserbaulichen Massnahmen auf Rechtmässigkeit sowie auf Übereinstimmung mit der kantonalen Richtplanung und der Sachplanung des Bundes.\*
+
+<sup>1<sup>ter</sup></sup> Wasserbauliche Massnahmen an Kantonsgewässern bedürfen der Genehmigung des zuständigen Departementes.\*
 
 <sup>2</sup> Die Genehmigung kann mit Bedingungen und Auflagen verbunden werden.
 
@@ -697,6 +699,7 @@ nGS 44–116
 | Art. 31, Abs. 1 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 32, Abs. 1 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 32, Abs. 1<sup>bis</sup> | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
+| Art. 32, Abs. 1<sup>ter</sup> | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 33, Abs. 1 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Gliederungstitel 4.3. | aufgehoben | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Gliederungstitel 4.2.2. | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
@@ -813,6 +816,7 @@ nGS 44–116
 | 13.04.2021 | 01.07.2021 | Art. 59a | eingefügt | 2021-052 |
 | 13.04.2021 | 01.07.2021 | Art. 71a | eingefügt | 2021-052 |
 | 13.04.2021 | 01.07.2021 | Art. 71b | eingefügt | 2021-052 |
+| 09.08.2022 | 01.10.2022 | Art. 32, Abs. 1<sup>ter</sup> | eingefügt | 2022-045 |
 
 [^1]: ABl 2008, 2175 ff.
 [^2]: sGS 111.1.
