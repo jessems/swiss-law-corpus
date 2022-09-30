@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220801-fr-xml-2.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20221001-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soins en cas de maladie
 
-(Ordonnance sur les prestations de l’assurance des soins, OPAS)**[^1]**
+(Ordonnance sur les prestations de l’assurance des soins, OPAS)[^1]
 
-du 29 septembre 1995 (Etat le 1<sup>er</sup> août 2022)
+du 29 septembre 1995 (Etat le 1<sup>er</sup> octobre 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1697,6 +1697,6 @@ Annexe 4
 [^298]: RO 2021 440
 [^299]: Cette annexe n’est pas publiée au RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > prestations médicales > Annexe 1 OPAS.
 [^300]: Cette annexe n’est pas publiée au RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Prestations médicales > Annexe 1a OPAS.
-[^301]: Cette annexe n’est pas publiée au RO. La liste peut être consultée sur le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et Tarifs > Liste de moyens et appareils (LiMA).
+[^301]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/527 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^302]: Cette annexe n’est pas publiée au RO. La liste peut être consultée sur le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et Tarifs > Liste des analyses (LA).
 [^303]: Cette annexe n’est pas publiée au RO. La liste peut être consultée sur le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Médicaments.
