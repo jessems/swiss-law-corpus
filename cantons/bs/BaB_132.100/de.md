@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 132.100"
 title: "Ordnung betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20132.100/versions/3418/show_as_json"
+version: "2022-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20132.100/versions/5628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5031"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 132.100
 
 Ordnung betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel[^1]
 
-Vom 8. Dezember 1992 (Stand 1. März 2015)
+Vom 8. Dezember 1992 (Stand 1. Oktober 2022)
 
 Der Bürgergemeinderat der Stadt Basel
 
@@ -37,19 +37,17 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Wahl- und stimmberechtigt sind Bürgerinnen und Bürger der Stadt Basel, die das 18. Altersjahr zurückgelegt haben und auf dem Gebiet der Einwohnergemeinde der Stadt Basel ihren Wohnsitz haben.
 
-###### § 4 Ausschluss vom Wahl- und Stimmrecht
-
-<sup>1</sup> Von Wahl- und Stimmrecht ist ausgeschlossen, wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist (Art. 369 ZGB).
+###### § 4 \* …
 
 ###### § 5 Wählbarkeit
 
-<sup>1</sup> Die in den §§ 3 und 4 aufgestellten Erfordernisse gelten auch für die Wählbarkeit als Mitglied des Bürgergemeinderates. Vorbehalten bleiben die Bestimmungen der Gemeindeordnung über die Unvereinbarkeit.
+<sup>1</sup> Die in § 3 aufgestellten Erfordernisse gelten auch für die Wählbarkeit als Mitglied des Bürgergemeinderates. Vorbehalten bleiben die Bestimmungen der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985 über die Unvereinbarkeit. \*
 
 ## 1.III. Stimmregister \*
 
 ###### § 6 \* Anlegung
 
-<sup>1</sup> Das Stimmregister wird vom Polizei- und Militärdepartement des Kantons Basel-Stadt geführt.
+<sup>1</sup> Das Stimmregister für die Bürgergemeinde wird in deren Auftrag vom zuständigen kantonalen Departement geführt. \*
 
 <sup>2</sup> Das Stimmregister steht den Wahl- und Stimmberechtigten der Bürgergemeinde jederzeit zur Einsicht offen.
 
@@ -57,11 +55,11 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Wer im Stimmregister nicht eingetragen ist, kann sein Stimm- und Wahlrecht nicht ausüben, es sei denn, dass seine Eintragung pflichtwidrig unterlassen worden wäre. \*
 
-<sup>2</sup> Über die Eintragung entscheidet das Polizei- und Militärdepartement nach Anhörung der Bürgergemeinde.
+<sup>2</sup> Über die Eintragung entscheidet das zuständige kantonale Departement nach Anhörung der Bürgergemeinde. \*
 
 ###### § 8 \* Stimmrechtsausweis
 
-<sup>1</sup> Aufgrund des Stimmregisters fertigt das Polizei- und Militärdepartement die Stimmrechtsausweise aus und stellt sie im Auftrag der Bürgergemeinde den Wahl- und Stimmberechtigten zu.
+<sup>1</sup> Aufgrund des Stimmregisters fertigt das zuständige kantonale Departement die Stimmrechtsausweise aus und stellt sie im Auftrag der Bürgergemeinde den Wahl- und Stimmberechtigten spätestens drei Wochen vor dem Urnengang zu. \*
 
 ## 1.IV. Ausübung des Wahl- und Stimmrechts
 
@@ -69,11 +67,15 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Die Berechtigten können ihr Wahl- und Stimmrecht persönlich an der Urne oder brieflich ausüben.
 
-<sup>2</sup> Stellvertretung ist nicht zulässig.
+<sup>2</sup> … \*
+
+<sup>3</sup> Es müssen die amtlichen Wahl- und Stimmzettel der Bürgergemeinde verwendet werden. \*
+
+<sup>4</sup> Das Stimmgeheimnis ist zu wahren. \*
 
 ###### § 10 Persönliche Ausübung
 
-<sup>1</sup> Das Wahl- und Stimmrecht kann persönlich nur in der Stadt Basel während der hiefür vom Bürgerrat in Absprache mit dem Polizei- und Militärdepartement festgesetzten Zeit im Wahl- bzw. Stimmlokal ausgeübt werden.
+<sup>1</sup> Das Wahl- und Stimmrecht kann persönlich nur in der Stadt Basel während der dafür vom Bürgerrat in Absprache mit dem zuständigen kantonalen Departement festgesetzten Zeit im Wahl- bzw. Stimmlokal ausgeübt werden. \*
 
 <sup>2</sup> Vorzeitig kann es persönlich schon vom Mittwoch vor dem Abstimmungssonntag an bei der Bürgerratskanzlei oder einer anderen vom Bürgerrat bezeichneten Amtsstelle ausgeübt werden.
 
@@ -81,19 +83,25 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 ###### § 11 Briefliche Ausübung
 
-<sup>1</sup> Die Berechtigten können ihr Wahl- und Stimmrecht von jedem Ort der Schweiz aus brieflich ausüben, indem sie ihre Wahl- und Stimmzettel mit dem amtlichen Couvert dem Kontrollbüro des Polizei- und Militärdepartementes zustellen.
+<sup>1</sup> Die Berechtigten können ihr Wahl- und Stimmrecht von jedem Ort der Schweiz aus brieflich ausüben, indem sie ihre Wahl- und Stimmzettel mit dem amtlichen Couvert dem zuständigen kantonalen Departement zustellen. \*
 
 <sup>2</sup> Die briefliche Ausübung ist ab Erhalt der Wahl- und Abstimmungsunterlagen zulässig.
 
-<sup>3</sup> Brieflich abgegebene Wahl- und Stimmzettel werden nur dann berücksichtigt, wenn sie bis 12.00 Uhr des Tages vor dem Wahl- oder Abstimmungssonntag beim Kontrollbüro eingetroffen sind. \*
+<sup>3</sup> Brieflich abgegebene Wahl- und Stimmzettel werden nur dann berücksichtigt, wenn sie bis 12.00 Uhr des Tages vor dem Wahl- oder Abstimmungssonntag beim zuständigen kantonalen Departement eingetroffen sind. \*
 
 ###### § 11a \* Stimmabgabe durch Dritte
 
-<sup>1</sup> Stimmberechtigte, die durch eine körperliche Behinderung nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
+<sup>1</sup> Stimmberechtigte, die durch eine körperliche Einschränkung oder dauernd aus einem anderen Grund nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen. \*
 
-<sup>2</sup> Wollen Stimmberechtigte ihre Wahl- und Stimmzettel durch einen Dritten ausfüllen lassen, so hat sich ein Mitglied des Wahlbüros von deren körperlichen Behinderung im Sinn von Abs. 1 zu überzeugen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Stimmabgabe durch Dritte erfolgt mit dem Stimmrechtsausweis der zur Stimmabgabe nicht befähigten Person sowie einem Formular, mit dem die stimmberechtigte Person eine Drittperson zur Vornahme der für die Stimmabgabe erforderlichen Handlungen ermächtigt. Das Formular ist bei der Staatskanzlei unter Angabe des Hinderungsgrundes anzufordern. \*
+
+<sup>5</sup> Die mit der Stimmabgabe betraute Drittperson hat ihren Namen, ihre Wohnadresse sowie ihre Unterschrift auf dem Stimmrechtsausweis zu vermerken und die Wahl- und Stimmzettel nach Anweisung der bzw. des Stimmberechtigen auszufüllen. \*
+
+<sup>6</sup> Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig. \*
 
 ## 1.V. Fehlerhafte Stimmabgabe
 
@@ -143,7 +151,7 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 ###### § 15 Wahl- und Abstimmungslokale
 
-<sup>1</sup> Der Bürgerrat bezeichnet die erforderlichen Wahl- und Abstimmungslokale im Einvernehmen mit dem Polizei- und Militärdepartement, welches für deren Einrichtung und Ausstattung sorgt.
+<sup>1</sup> Der Bürgerrat bezeichnet die erforderlichen Wahl- und Abstimmungslokale im Einvernehmen mit dem zuständigen kantonalen Departement, welches für deren Einrichtung und Ausstattung sorgt. \*
 
 ###### § 16 Bestellung der Wahlbüros
 
@@ -181,6 +189,8 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>6</sup> Pünktlich mit Ende der letzten Öffnungsstunde sollen die Türen des Lokals geschlossen und keine Stimmberechtigten mehr eingelassen werden. Die bereits im Lokal befindlichen Stimmberechtigten können jedoch noch wählen bzw. stimmen.
 
+<sup>7</sup> Wer in einem Wahllokal Radio-, Fernseh- oder Filmaufnahmen machen oder aus staatskundlichem Interesse ein Wahllokal als Einzelperson oder als Gruppe besuchen will, hat dafür vorgängig bei der Bürgerratskanzlei eine Bewilligung einzuholen. \*
+
 ###### § 20 Unzulässige Beeinflussung der Stimmberechtigten
 
 <sup>1</sup> Es ist untersagt, im Innern des Wahl- oder Abstimmungslokals und in den unmittelbar dazu führenden Räumen durch Einwirken auf die Stimmberechtigten, wie Anschlagen, Hinschreiben oder Verteilen von Empfehlungen usw., das Wahl- oder Abstimmungsergebnis zu beeinflussen. Während des Urnenganges und der Ermittlung der Ergebnisse ist der Aufenthalt von Unbefugten im Wahl- und Abstimmungslokal verboten. Das Wahlbüro ist verpflichtet, Personen, die diesem Verbot zuwiderhandeln, wegzuweisen.
@@ -193,7 +203,7 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 ###### § 22 Beobachtung der Wahlen und Abstimmungen
 
-<sup>1</sup> Die nach den Bestimmungen der Gemeindeordnung bestehende Wahlprüfungskommission des Bürgergemeinderates beobachtet die Wahlen und Abstimmungen in den einzelnen Wahl- und Abstimmungslokalen sowie die Ermittlung der Ergebnisse und berichtet dem Bürgergemeinderat und dem Bürgerrat über ihre Feststellungen.
+<sup>1</sup> Die nach den Bestimmungen der Geschäftsordnung des Bürgergemeinderates der Stadt Basel vom 9. September 1986 bestehende Wahlprüfungskommission des Bürgergemeinderates beobachtet die Wahlen und Abstimmungen in den einzelnen Wahl- und Abstimmungslokalen sowie die Ermittlung der Ergebnisse und berichtet dem Bürgergemeinderat und dem Bürgerrat über ihre Feststellungen. \*
 
 ###### § 23 Schweigepflicht
 
@@ -203,27 +213,29 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 ###### § 24 Anordnung der Wahlen und Abstimmungen
 
-<sup>1</sup> Die Wahlen und Abstimmungen werden vom Bürgerrat im Einvernehmen mit dem Polizei- und Militärdepartement angeordnet.
+<sup>1</sup> Die Wahlen und Abstimmungen werden vom Bürgerrat im Einvernehmen mit dem zuständigen kantonalen Departement angeordnet. \*
 
-<sup>2</sup> Die Wahltage sollen drei, die Abstimmungstage zwei Monate vorher bekanntgegeben werden.
+<sup>2</sup> Die Wahltage sollen spätestens drei, die Abstimmungstage spätestens zwei Monate vorher bekanntgegeben werden. \*
 
 ###### § 25 Zustellung der Abstimmungsvorlagen
 
-<sup>1</sup> Die Abstimmungsvorlagen sind den Stimmberechtigten so rechtzeitig zuzustellen, dass sie mindestens drei Wochen vor dem Abstimmungstag in deren Besitz sind.
+<sup>1</sup> Die Abstimmungsvorlagen sind den Stimmberechtigten so rechtzeitig zuzustellen, dass sie spätestens drei Wochen vor dem Abstimmungstag in deren Besitz sind. \*
 
 ###### § 26 Das Aufbieten zu Wahlen und Abstimmungen
 
 <sup>1</sup> Die Stimmrechtsausweise sowie die amtlichen Wahl- und Stimmzettel sollen spätestens drei Wochen vor Wahlen oder Abstimmungen an die Stimmberechtigten ausgeteilt sein.
 
-<sup>2</sup> Die Stimmberechtigten sind durch öffentliche Aufforderung einzuladen, allfällige Beschwerden wegen nicht erhaltener oder unrichtiger Stimmrechtsausweise, Wahl- oder Stimmzettel bis Freitag 16.00 Uhr vor dem Wahl- oder Abstimmungssonntag beim Kontrollbüro anzubringen. Dieses entscheidet über die Beschwerden nach Anhörung der Bürgergemeinde. \*
+<sup>2</sup> Die Stimmberechtigten sind durch öffentliche Aufforderung einzuladen, allfällige Beschwerden wegen nicht erhaltener oder unrichtiger Stimmrechtsausweise, Wahl- oder Stimmzettel bis Freitag, 16.00 Uhr vor dem Wahl- oder Abstimmungssonntag bei der zuständigen kantonalen Amtsstelle anzubringen. Diese entscheidet über die Beschwerden nach Anhörung der Bürgergemeinde. \*
 
-<sup>3</sup> Stimmberechtigte, die ihren Stimmrechtsausweis verloren haben, können bis spätestens Freitag 16.00 Uhr vor dem Wahl- oder Abstimmungssonntag beim Kontrollbüro einen neuen beziehen, sofern sie den Verlust glaubhaft machen können. \*
+<sup>3</sup> Stimmberechtigte, die ihren Stimmrechtsausweis verloren haben, können bis spätestens Freitag, 16.00 Uhr vor dem Wahl- oder Abstimmungssonntag bei der zuständigen kantonalen Amtsstelle einen neuen beziehen, sofern sie den Verlust glaubhaft machen können. \*
 
 ###### § 27 Amtliche Erläuterung
 
 <sup>1</sup> Zusammen mit dem Stimmrechtsausweis ist den Stimmberechtigten eine kurze Wahl- und Abstimmungsanleitung zuzustellen.
 
-<sup>2</sup> Ausserdem ist bei Abstimmungen dem Stimmrechtsausweis eine sachliche, kurzgefasste Erläuterung der Vorlage beizulegen.
+<sup>2</sup> Ausserdem ist bei Abstimmungen eine sachliche, kurzgefasste Erläuterung des Bürgerrates beizulegen, die auch den gegnerischen Auffassungen Rechnung trägt. \*
+
+<sup>3</sup> Bei der Ausgestaltung der Wahl- und Abstimmungsunterlagen ist auf die Bedürfnisse von Menschen mit einer Behinderung Rücksicht zu nehmen. \*
 
 # 2. Abteilung: Wahl des Bürgergemeinderates
 
@@ -245,11 +257,19 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Wahlvorschläge sind der Bürgerratskanzlei auf den bei dieser zu beziehenden amtlichen Formularen schriftlich einzureichen. Sie müssen bis spätestens am achtletzten Montag, 09.00 Uhr, vor dem Wahltag im Besitz der Bürgerratskanzlei sein.
 
-###### § 31 Inhalt
+###### § 31 Inhaltliche Erfordernisse und Unterzeichnung der Wahlvorschläge \*
 
 <sup>1</sup> Der gleiche Name darf im Vorschlag mehrfach, höchstens aber dreimal stehen. Im Ganzen darf der Wahlvorschlag nicht mehr Namen enthalten, als Personen zu wählen sind.
 
 <sup>2</sup> Die Wahlvorschläge müssen von mindestens zehn stimmberechtigten Personen unterzeichnet sein. Eine stimmberechtigte Person darf nur einen Wahlvorschlag unterzeichnen.
+
+<sup>3</sup> Vorgeschlagene dürfen ihren eigenen Wahlvorschlag nicht unterzeichnen. \*
+
+<sup>4</sup> Jeder Wahlvorschlag enthält: \*
+
+- a) eine geeignete Listenbezeichnung, welche die Unterscheidung von anderen Wahlvorschlägen ermöglicht;
+- b) Namen, Vornamen, Geburtsjahr, Beruf und Wohnadresse der Vorgeschlagenen;
+- c) Namen, Vornamen, Geburtsjahr und Wohnadresse der Unterzeichnenden.
 
 ###### § 32 Zustimmung der Kandidatinnen und Kandidaten
 
@@ -259,15 +279,15 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Eine stille Wahl ist ausgeschlossen.
 
-###### § 34 Vertreter der Wahlvorschläge
+###### § 34 Vertretung der Wahlvorschläge \*
 
 <sup>1</sup> Die erste und die zweite unterzeichnete Person eines Wahlvorschlages gelten im Verkehr mit den Behörden als dessen erste und zweite Vertretung.
 
-<sup>2</sup> Die erste Vertretung, im Verhinderungsfall die zweite, ist berechtigt oder verpflichtet, im Namen sämtlicher einen Wahlvorschlag unterzeichnenden Personen den Behörden gegenüber rechtsverbindlich die zur Beseitigung von Anständen erforderlichen Erklärungen abzugeben und für vorgeschlagene Personen, die von Amtes wegen gestrichen werden müssen, Ersatzvorschläge einzureichen. Ersatzvorschlägen ist eine schriftliche Zustimmungs- und Wahlannahmeerklärung der Neuvorgeschlagenen beizulegen.
+<sup>2</sup> Die erste Vertretung, im Verhinderungsfall die zweite, ist berechtigt oder verpflichtet, im Namen sämtlicher einen Wahlvorschlag unterzeichnenden Personen den Behörden gegenüber rechtsverbindlich die zur Beseitigung von Anständen erforderlichen Erklärungen abzugeben und für vorgeschlagene Personen, die von Amtes wegen gestrichen werden müssen, Ersatzvorschläge einzureichen. \*
 
 ###### § 35 \* Prüfung der Wahlvorschläge
 
-<sup>1</sup> Die Bürgerratskanzlei prüft in Zusammenarbeit mit dem Polizei- und Militärdepartement die eingereichten Vorschläge in bezug auf die Formerfordernisse, die Wählbarkeit der Kandidatinnen und Kandidaten und die Gültigkeit der Unterschriften. Der Vertretung der Vorschläge sind die infolge Nichterfüllung der Formerfordernisse nötigen Streichungen oder Ergänzungen unverzüglich mitzuteilen unter Ansetzung einer Frist von drei Tagen zur Behebung der Mängel. Verstreicht diese Frist unbenützt, nimmt die Bürgerratskanzlei die nötigen Korrekturen selbst vor.
+<sup>1</sup> Die Bürgerratskanzlei prüft in Zusammenarbeit mit dem zuständigen kantonalen Departement die eingereichten Vorschläge in Bezug auf die Formerfordernisse, die Wählbarkeit der Kandidatinnen und Kandidaten und die Gültigkeit der Unterschriften. Der Vertretung der Vorschläge sind die infolge Nichterfüllung der Formerfordernisse nötigen Streichungen oder Ergänzungen unverzüglich mitzuteilen unter Ansetzung einer Frist von drei Tagen zur Behebung der Mängel. Verstreicht diese Frist unbenützt, nimmt die Bürgerratskanzlei die nötigen Korrekturen selbst vor. \*
 
 ###### § 36 Mehrfacher Vorschlag
 
@@ -295,7 +315,7 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>6</sup> Wenn Wahlvorschläge gleiche Überschriften tragen, so fordert die Bürgerratskanzlei die Vertretung der Vorschläge auf, die notwendigen Unterscheidungen anzubringen. Sofern dies nicht innert drei Tagen geschieht, werden diese Listen durch eine weitere Ordnungsnummer unterschieden. \*
 
-<sup>7</sup> Die Bürgerratskanzlei macht die Listen mit ihren Bezeichnungen und ihren Ordnungsnummern zwei Wochen vor dem Wahltag im Kantonsblatt bekannt. \*
+<sup>7</sup> Die Bürgerratskanzlei macht die Listen mit ihren Bezeichnungen und ihren Ordnungsnummern spätestens drei Wochen vor dem Wahltag im Kantonsblatt bekannt. \*
 
 ###### § 39 Freie Listen
 
@@ -431,23 +451,34 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>2</sup> Ist auf der betreffenden Liste kein Ersatz vorhanden, so wird nach § 49 verfahren.
 
-# 5. Abteilung: Validierung
+# 5. Abteilung: Validierung und Rechtspflege \*
 
 ###### § 56 Bekanntmachung der Ergebnisse
 
-<sup>1</sup> Die Ergebnisse der Wahlen und Abstimmungen werden durch Anschlag am Stadthaus bekanntgemacht und im Kantonsblatt veröffentlicht.
+<sup>1</sup> Die Ergebnisse der Wahlen und Abstimmungen werden im Kantonsblatt unter Hinweis auf das Beschwerderecht veröffentlicht. \*
 
 ###### § 57 Aufbewahrung der Wahl- und Stimmzettel
 
-<sup>1</sup> Die Wahl- und Stimmzettel werden amtlich verwahrt, bis über die Gültigkeit der Wahl oder Abstimmung und über allfällige Einsprachen endgültig entschieden ist. Nachher werden sie vernichtet.
+<sup>1</sup> Die Wahl- und Stimmzettel werden amtlich verwahrt, bis über die Gültigkeit der Wahl oder Abstimmung und über allfällige Beschwerden endgültig entschieden ist. Nachher werden sie vernichtet. \*
 
-###### § 58 Zuständigkeit für die Validierung
+###### § 58 Validierung \*
 
-<sup>1</sup> Über die Gültigkeit von Wahlen und Abstimmungen sowie über Einsprachen dagegen entscheidet der Bürgergemeinderat auf Bericht und Antrag seiner Wahlprüfungskommission.
+<sup>1</sup> Über die Gültigkeit von Wahlen und Abstimmungen beschliesst der Bürgergemeinderat auf Bericht und Antrag seiner Wahlprüfungskommission. \*
 
-###### § 59 \* Einsprachen
+<sup>2</sup> Dieser Beschluss ist im Kantonsblatt zu publizieren. \*
 
-<sup>1</sup> Einsprachen gegen die Gültigkeit des Ergebnisses von Wahlen und Abstimmungen sind innert fünf Tagen seit der Publikation im Kantonsblatt schriftlich und begründet dem Bürgerrat einzureichen, wobei der Tag der Publikation nicht mitgezählt wird. Verspätete Einsprachen werden nicht berücksichtigt.
+###### § 59 \* Beschwerden \*
+
+<sup>1</sup> Die Stimmberechtigten können Beschwerde erheben wegen: \*
+
+- a) \* Verletzung des Stimmrechts gemäss §§ 3, 7, 8, 9 und 11a;
+- b) \* Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen.
+
+<sup>2</sup> Die Beschwerde ist schriftlich und begründet innert fünf Tagen seit Entdeckung des Beschwerdegrundes, jedoch spätestens am fünften Tag nach der Veröffentlichung des Wahl- oder Abstimmungsergebnisses im Kantonsblatt beim Bürgerrat einzureichen. \*
+
+<sup>3</sup> Die Beschwerde hat aufschiebende Wirkung, wenn der Bürgerrat sie anordnet. \*
+
+<sup>4</sup> Gegen den Entscheid des Bürgerrates kann innert fünf Tagen seit Eröffnung des Entscheids schriftlich und begründet beim Regierungsrat Rekurs ergriffen werden. \*
 
 ###### § 60 Anordnung einer Nachzählung
 
@@ -455,17 +486,19 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>2</sup> Zur Nachzählung werden die Wahlprüfungskommission sowie je ein Mitglied der von der Nachzählung betroffenen Wahlbüros beigezogen. Die Wahlbüros bezeichnen ihr Mitglied selbst. Soweit notwendig, können weitere Mitglieder des betroffenen Wahlbüros zur Nachzählung aufgeboten werden.
 
-###### § 61 Nichtigkeit
+###### § 61 Ungültigkeit \*
 
-<sup>1</sup> Wahlen und Abstimmungen sind nichtig:
+<sup>1</sup> Wahlen und Abstimmungen sind ungültig: \*
 
 - 1. wenn durch gerichtliches Urteil festgestellt wird, dass Gesetzesübertretungen gemäss Art. 279ff. des Schweizerischen Strafgesetzbuches vorgekommen sind und dadurch auf das Ergebnis wesentlich Einfluss ausgeübt wurde oder dies nicht mit Sicherheit als ausgeschlossen betrachtet werden kann;
 - 2. wenn mehr abgestempelte Wahl- oder Stimmzettel als Stimmrechtsausweise abgegeben worden sind und dies das Resultat der Wahl oder Abstimmung entscheidend beeinflussen kann;
 - 3. wenn sonst die rechtlichen Vorschriften in einer Weise verletzt worden sind, die die Richtigkeit des Ergebnisses der Wahl oder Abstimmung als zweifelhaft erscheinen lässt.
 
-###### § 62 Publikation der Validierung
+<sup>2</sup> Die Befugnis zur Ungültigkeitserklärung obliegt dem Bürgergemeinderat. \*
 
-<sup>1</sup> Der Entscheid über die Gültigkeit einer Wahl oder einer Abstimmung oder über eine Einsprache ist im Kantonsblatt zu publizieren. Einspracheentscheide sind ausserdem den Einsprechern schriftlich zu eröffnen.
+###### § 62 Publikation der Beschwerdeentscheide \*
+
+<sup>1</sup> Die rechtskräftigen Beschwerdeentscheide über die Gültigkeit oder die Aufhebung von Wahlen und Abstimmungen werden im Kantonsblatt publiziert. Entscheide über die Gültigkeit sind mit der verbindlichen Feststellung der Ergebnisse zu publizieren. \*
 
 ###### § 63 Neuer Wahlgang
 
@@ -526,6 +559,8 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>2</sup> Eine stimmberechtigte Person darf das gleiche Initiativbegehren nur einmal unterschreiben.
 
+<sup>3</sup> Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisung Stillschweigen. \*
+
 ###### § 72 Einreichung der Unterschriftenlisten
 
 <sup>1</sup> Die Unterschriftenlisten einer Initiative sind bei der Bürgerratskanzlei gesamthaft einzureichen. Nachträglich eingereichte Unterschriften werden nicht berücksichtigt.
@@ -534,7 +569,7 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 ###### § 73 Prüfung des Zustandekommens
 
-<sup>1</sup> Die Bürgerratskanzlei lässt durch das Polizei- und Militärdepartement[^4] prüfen, ob eine Initiative die vorgeschriebene Zahl gültiger Unterschriften aufweist.
+<sup>1</sup> Die Bürgerratskanzlei lässt durch das zuständige kantonale Departement prüfen, ob eine Initiative die vorgeschriebene Zahl gültiger Unterschriften aufweist. \*
 
 <sup>2</sup> Ungültig sind:
 
@@ -630,7 +665,7 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Das Referendum ist zustande gekommen, wenn es mindestens die in der Gemeindeordnung vorgesehene Zahl gültiger Unterschriften aufweist.
 
-<sup>2</sup> Die Bürgerratskanzlei lässt nach Ablauf der Referendumsfrist durch das Polizei- und Militärdepartement prüfen, ob ein Referendum die vorgeschriebene Zahl gültiger Unterschriften aufweist.
+<sup>2</sup> Die Bürgerratskanzlei lässt nach Ablauf der Referendumsfrist durch das zuständige kantonale Departement prüfen, ob ein Referendum die vorgeschriebene Zahl gültiger Unterschriften aufweist. \*
 
 <sup>3</sup> Ungültig sind:
 
@@ -664,15 +699,15 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Mit dem Wirksamwerden der vorliegenden Ordnung sind aufgehoben:
 
-– der Beschluss des Weitern Bürgerrates betreffend Einführung des aktiven und passiven Wahlrechts der Bürgerinnen der Stadt Basel vom 7. Oktober 1958[^5];
+– der Beschluss des Weitern Bürgerrates betreffend Einführung des aktiven und passiven Wahlrechts der Bürgerinnen der Stadt Basel vom 7. Oktober 1958[^4];
 
-– in der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^6] § 6 Abs. 3 und § 8 Abs. 2;
+– in der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^5] § 6 Abs. 3 und § 8 Abs. 2;
 
-– in der Geschäftsordnung des Bürgergemeinderates der Stadt Basel vom 9. September 1986[^7] der § 32 und von § 35 Abs. 1 die Worte «wenn der Bürgergemeinderat einen entsprechenden Auftrag erteilt hat»;
+– in der Geschäftsordnung des Bürgergemeinderates der Stadt Basel vom 9. September 1986[^6] der § 32 und von § 35 Abs. 1 die Worte «wenn der Bürgergemeinderat einen entsprechenden Auftrag erteilt hat»;
 
-– in den Ausführungsbestimmungen dazu vom 9. September 1986[^8] § 28.
+– in den Ausführungsbestimmungen dazu vom 9. September 1986[^7] § 28.
 
-<sup>2</sup> In der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^9]
+<sup>2</sup> In der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^8]
 
 – erhält § 4 Abs. 1 folgende neue Fassung: Die Stimmberechtigtenüben ihr Wahl- und Stimmrecht an der Urne oder brieflich aus.
 
@@ -682,7 +717,7 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>1</sup> Diese Ordnung ist, nach erfolgter Genehmigung der Änderungen der Gemeindeordnung durch den Regierungsrat, zu publizieren; sie unterliegt dem Referendum.
 
-<sup>2</sup> Der Bürgerrat setzt das Datum ihrer Wirksamkeit fest.[^10]
+<sup>2</sup> Der Bürgerrat setzt das Datum ihrer Wirksamkeit fest.[^9]
 
 KB 13.01.1993
 
@@ -713,42 +748,151 @@ KB 13.01.1993
 | 09.12.2014 | 01.03.2015 | § 47 Abs. 3 | geändert | KB 20.12.2014 |
 | 09.12.2014 | 01.03.2015 | § 47 Abs. 5 | geändert | KB 20.12.2014 |
 | 09.12.2014 | 01.03.2015 | § 47 Abs. 6 | aufgehoben | KB 20.12.2014 |
+| 21.06.2022 | 01.10.2022 | § 4 | aufgehoben | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 5 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 6 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 7 Abs. 2 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 8 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 9 Abs. 2 | aufgehoben | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 9 Abs. 3 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 9 Abs. 4 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 10 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11 Abs. 3 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11a Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11a Abs. 2 | aufgehoben | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11a Abs. 3 | aufgehoben | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11a Abs. 4 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11a Abs. 5 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 11a Abs. 6 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 15 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 19 Abs. 7 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 22 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 24 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 24 Abs. 2 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 25 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 26 Abs. 2 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 26 Abs. 3 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 27 Abs. 2 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 27 Abs. 3 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 31 | Titel geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 31 Abs. 3 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 31 Abs. 4 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 34 | Titel geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 34 Abs. 2 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 35 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 38 Abs. 7 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | Titel 5. Abteilung: | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 56 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 57 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 58 | Titel geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 58 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 58 Abs. 2 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 59 | Titel geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 59 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 59 Abs. 1, lit. a) | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 59 Abs. 1, lit. b) | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 59 Abs. 2 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 59 Abs. 3 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 59 Abs. 4 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 61 | Titel geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 61 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 61 Abs. 2 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 62 | Titel geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 62 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 71 Abs. 3 | eingefügt | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 73 Abs. 1 | geändert | KB 06.07.2022 |
+| 21.06.2022 | 01.10.2022 | § 82 Abs. 2 | geändert | KB 06.07.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.12.1992 | 13.02.1993 | Erstfassung | KB 13.01.1993 |
+| § 4 | 21.06.2022 | 01.10.2022 | aufgehoben | KB 06.07.2022 |
+| § 5 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | Titel 1.III. | 14.02.1995 | 21.03.1995 | geändert | - |
 | § 6 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
+| § 6 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 7 Abs. 1 | 14.02.1995 | 21.03.1995 | geändert | - |
+| § 7 Abs. 2 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 8 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
+| § 8 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 9 Abs. 2 | 21.06.2022 | 01.10.2022 | aufgehoben | KB 06.07.2022 |
+| § 9 Abs. 3 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 9 Abs. 4 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 10 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 11 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 11 Abs. 3 | 14.02.1995 | 21.03.1995 | geändert | - |
+| § 11 Abs. 3 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 11a | 14.02.1995 | 21.03.1995 | eingefügt | - |
+| § 11a Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 11a Abs. 2 | 21.06.2022 | 01.10.2022 | aufgehoben | KB 06.07.2022 |
+| § 11a Abs. 3 | 21.06.2022 | 01.10.2022 | aufgehoben | KB 06.07.2022 |
+| § 11a Abs. 4 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 11a Abs. 5 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 11a Abs. 6 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
 | § 12 Abs. 1, lit. 4. | 14.02.1995 | 21.03.1995 | geändert | - |
+| § 15 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 16 Abs. 4 | 14.02.1995 | 21.03.1995 | geändert | - |
+| § 19 Abs. 7 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 22 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 24 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 24 Abs. 2 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 25 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 26 Abs. 2 | 14.02.1995 | 21.03.1995 | geändert | - |
+| § 26 Abs. 2 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 26 Abs. 3 | 14.02.1995 | 21.03.1995 | geändert | - |
+| § 26 Abs. 3 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 27 Abs. 2 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 27 Abs. 3 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
 | § 30 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
+| § 31 | 21.06.2022 | 01.10.2022 | Titel geändert | KB 06.07.2022 |
+| § 31 Abs. 3 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 31 Abs. 4 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 34 | 21.06.2022 | 01.10.2022 | Titel geändert | KB 06.07.2022 |
+| § 34 Abs. 2 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 35 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
+| § 35 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 37 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
 | § 38 Abs. 3 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
 | § 38 Abs. 4 | 09.12.2014 | 01.03.2015 | aufgehoben | KB 20.12.2014 |
 | § 38 Abs. 5 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
 | § 38 Abs. 6 | 14.02.1995 | 21.03.1995 | geändert | - |
 | § 38 Abs. 7 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
+| § 38 Abs. 7 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 | § 47 Abs. 3 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
 | § 47 Abs. 5 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
 | § 47 Abs. 6 | 09.12.2014 | 01.03.2015 | aufgehoben | KB 20.12.2014 |
+| Titel 5. Abteilung: | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 56 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 57 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 58 | 21.06.2022 | 01.10.2022 | Titel geändert | KB 06.07.2022 |
+| § 58 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 58 Abs. 2 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
 | § 59 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
+| § 59 | 21.06.2022 | 01.10.2022 | Titel geändert | KB 06.07.2022 |
+| § 59 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 59 Abs. 1, lit. a) | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 59 Abs. 1, lit. b) | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 59 Abs. 2 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 59 Abs. 3 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 59 Abs. 4 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 61 | 21.06.2022 | 01.10.2022 | Titel geändert | KB 06.07.2022 |
+| § 61 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 61 Abs. 2 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 62 | 21.06.2022 | 01.10.2022 | Titel geändert | KB 06.07.2022 |
+| § 62 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 71 Abs. 3 | 21.06.2022 | 01.10.2022 | eingefügt | KB 06.07.2022 |
+| § 73 Abs. 1 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
+| § 82 Abs. 2 | 21.06.2022 | 01.10.2022 | geändert | KB 06.07.2022 |
 
 [^1]: Vom Regierungsrat genehmigt am 5. 1. 1993 (betr. § 87: Änderung der Gemeindeordnung der Bürgergemeinde der Stadt Basel).
 [^2]: SG 170.100.
 [^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-[^4]: Jetzt: Justiz- und Sicherheitsdepartement.
-[^5]: BaB 132.200.
-[^6]: BaB 111.100.
-[^7]: BaB 152.100.
-[^8]: BaB 152.110.
-[^9]: BaB 132.200.
-[^10]: Wirksam seit 13. 2. 1993.
+[^4]: BaB 132.200.
+[^5]: BaB 111.100.
+[^6]: BaB 152.100.
+[^7]: BaB 152.110.
+[^8]: BaB 132.200.
+[^9]: Wirksam seit 13. 2. 1993.
