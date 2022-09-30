@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211714/rm"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/242125/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.450
 
 Lescha davart la cassa da pensiun dal Grischun (LCPG)
-dals 23-04-2013 (versiun dals 01-01-2022)
+dals 23-04-2013 (versiun dals 01-10-2022)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -193,7 +193,7 @@ entaifer in termin adequat.
 2
 En spezial pon vegnir incassadas contribuziuns da sanaziun da las patrunas e dals
 patruns affiliads sco er da las persunas assicuradas, e per tschainsir ils dabuns da
-spargn po vegnir sutpassà il tschains minimal tenor la LPP1).
+spargn po vegnir sutpassà il tschains minimal tenor la LPP4).
 3
 Las patrunas ed ils patruns ston surpigliar almain la mesadad da las contribuziuns
 da sanaziun. Las contribuziuns da sanaziun na quintan betg tar il dabun da spargn.
@@ -210,14 +210,14 @@ cuvrida surpassa 100 pertschient.
 2
 La Regenza regla ils detagls en in contract cun la Cassa da pensiun.
 Art. 13
-Dretg da submissiun public
+Acquisiziuns publicas *
 1
-La cassa da pensiun n'è betg suttamessa al dretg da submissiun public.
+La cassa da pensiun n'è betg suttamessa a las acquisiziuns publicas. *
 Art. 14
 Meds legals
 1
 La via da las instanzas sa drizza tenor la lescha davart la giurisdicziun
-administrativa2).
+administrativa5).
 
 3. Disposiziuns finalas
 Art. 15
@@ -226,8 +226,8 @@ Aboliziun dal dretg vertent
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la cassa da
 pensiun chantunala dal Grischun (LCPG) dals 16 da zercladur 2005.
 
-1)
-2)
+4)
+5)
 
 4
 
@@ -238,13 +238,13 @@ DG 370.100
 Art. 16
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 3).
+Questa lescha è suttamessa al referendum facultativ6).
 2
-La regenza fixescha il termin da l'entrada en vigur 4) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur7) da questa lescha.
 
-3)
+6)
 
-4)
+7)
 
 Il termin da referendum è scadì ils 31 da fanadur 2013. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
@@ -312,10 +312,14 @@ Entrada en vigur
 26-08-2021
 26-08-2021
 26-08-2021
+07-12-2021
+07-12-2021
 
 01-01-2022
 01-01-2022
 31-12-2021
+01-10-2022
+01-10-2022
 
 6
 
@@ -356,6 +360,8 @@ da spargn"
 Art. 8 al. 1, tabella, "..."
 Art. 10
 Art. 12a
+Art. 13
+Art. 13 al. 1
 
 Modificaziun
 emprima versiun
@@ -412,10 +418,14 @@ midada
 aboliziun
 aboliziun
 integraziun
+midada dal titel
+midada
 
 2021-045
 2021-045
 2021-045
+2022-029
+2022-029
 
 170.450
 
@@ -457,6 +467,8 @@ da spargn"
 Art. 8 al. 1, tabella, "..."
 Art. 10
 Art. 12a
+Art. 13
+Art. 13 al. 1
 
 Conclus
 23-04-2013
@@ -567,17 +579,25 @@ midada
 26-08-2021
 26-08-2021
 26-08-2021
+07-12-2021
+07-12-2021
 
 01-01-2022
 01-01-2022
 31-12-2021
+01-10-2022
+01-10-2022
 
 aboliziun
 aboliziun
 integraziun
+midada dal titel
+midada
 
 2021-045
 2021-045
 2021-045
+2022-029
+2022-029
 
 7

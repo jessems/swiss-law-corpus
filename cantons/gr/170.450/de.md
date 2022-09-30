@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211714/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/242125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 170.450
 
 Gesetz über die Pensionskasse Graubünden (PKG)
-Vom 23. April 2013 (Stand 1. Januar 2022)
+Vom 23. April 2013 (Stand 1. Oktober 2022)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 15. Januar 2013 3),
+nach Einsicht in die Botschaft der Regierung vom 15. Januar 20133),
 beschliesst:
 
 1. Allgemeines und Organisation
@@ -187,9 +187,9 @@ rückzahlbare Darlehen. Gewährte Darlehen sind soweit zurückzuzahlen, als der 
 2
 Die Regierung regelt die Einzelheiten in einem Vertrag mit der Pensionskasse.
 Art. 13
-Öffentliches Submissionsrecht
+Öffentliches Beschaffungswesen *
 1
-Die Pensionskasse ist dem öffentlichen Submissionsrecht nicht unterstellt.
+Die Pensionskasse ist dem öffentlichen Beschaffungswesen nicht unterstellt. *
 Art. 14
 Rechtsmittel
 1
@@ -203,12 +203,12 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Kantonale Pensionska
 Art. 16
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Dieses Gesetz untersteht dem fakultativen Referendum4).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens5) dieses Gesetzes.
 
-1)
-2)
+4)
+5)
 
 4
 
@@ -278,9 +278,13 @@ Inkrafttreten
 
 26.08.2021
 26.08.2021
+07.12.2021
+07.12.2021
 
 01.01.2022
 31.12.2021
+01.10.2022
+01.10.2022
 
 Element
 Erlass
@@ -313,6 +317,8 @@ Art. 8 Abs. 1, Tabelle,
 "..."
 Art. 10
 Art. 12a
+Art. 13
+Art. 13 Abs. 1
 
 Änderung
 Erstfassung
@@ -372,9 +378,13 @@ aufgehoben
 
 aufgehoben
 eingefügt
+Titel geändert
+geändert
 
 2021-045
 2021-045
+2022-029
+2022-029
 
 5
 
@@ -412,6 +422,8 @@ Art. 8 Abs. 1, Tabelle,
 "..."
 Art. 10
 Art. 12a
+Art. 13
+Art. 13 Abs. 1
 
 6
 
@@ -531,12 +543,20 @@ aufgehoben
 
 26.08.2021
 26.08.2021
+07.12.2021
+07.12.2021
 
 01.01.2022
 31.12.2021
+01.10.2022
+01.10.2022
 
 aufgehoben
 eingefügt
+Titel geändert
+geändert
 
 2021-045
 2021-045
+2022-029
+2022-029
