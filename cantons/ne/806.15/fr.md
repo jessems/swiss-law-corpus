@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2021-12-06"
-source: "https://www.lexfind.ch/tolv/213421/fr"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/222718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-6 décembre 2021
+1er octobre 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -166,9 +166,9 @@ Fr.
 
 30.–
 
-Teneur selon A du 22 avril 2009 (FO 2009 N° 16), A du 18 décembre 2013 (FO 2013 N° 51)
-avec effet au 1er janvier 2014 et A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au
-1er janvier 2017
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014, A du 15
+février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017 et A du 14 septembre 2022
+(FO 2022 N° 37) avec effet au 1er octobre 2022
 17) Teneur selon A du 29 janvier 2020 (FO 2020 N° 5) avec effet rétroactif au 1 er janvier 2020, A
 du 22 février 2021 (FO 2021 N° 8) avec effet immédiat et A du 6 décembre 2021 (FO 2021 N°
 49) avec effet immédiat
@@ -1038,6 +1038,8 @@ de l'autorisation
 – Autres autorisations
 – Utiliser une installation de sonorisation
 – Organiser un loto ou une tombola
+– Organiser un loto ou une tombola sous le
+régime de petites loteries
 – Exploiter une piscine publique
 11.4
 
@@ -1045,8 +1047,6 @@ de l'autorisation
 
 11.6
 11.7
-
-11.8
 
 Modification d’autorisations:
 – Nom de l’enseigne, personne responsable,
@@ -1091,12 +1091,16 @@ Fr.
 150.–
 
 Fr.
+Fr.
+Fr.
+Fr.
+
 50.–
-Fr.
 100.–
+100.50.-
+
 Fr.
-100.Fr.
-50.Fr. 500.- à 1’000.-
+100.Fr. 500.- à 1’000.-
 
 Fr.
 
@@ -1138,13 +1142,10 @@ Fr.
 
 Fr.
 
-250.- à 500.-
-
-Encaissement de redevances redistribuées à des
-tiers:
-9
+250.- à 500.9
 
 806.15
+11.8
 
 11.9
 
@@ -1152,6 +1153,8 @@ tiers:
 
 Exceptions
 
+Encaissement de redevances redistribuées à des
+tiers:
 – Par entité taxée et par année, à charge du
 tiers bénéficiaire
 Dérogations
@@ -1221,22 +1224,22 @@ Sont abrogées les dispositions légales suivantes:
 cantonal, du 22 janvier 200322);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire cantonal,
 du 12 novembre 200323);
-- le règlement concernant l'office de vérification en métrologie, du 23 décembre
-199824).
+
 18)
 
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1er janvier 2012
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 er janvier 2012
 Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
 20) RSN 400.1
 21) Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 22) FO 2003 N° 8
 23) FO 2003 N° 88
-24) FO 1999 N° 1
 19)
 
 10
 
 806.15
+- le règlement concernant l'office de vérification en métrologie, du 23 décembre
+199824).
 Entrée en vigueur
 
 Art. 5
@@ -1249,5 +1252,9 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+24)
+
+FO 1999 N° 1
 
 11
