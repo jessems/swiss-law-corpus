@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Nationalstrassenverordnung vom 7. November 2007 (NSV)"
 short: "NSV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2007-796-20210101-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2007-796-20221001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Nationalstrassenverordnung
 
 (NSV)
 
-vom 7. November 2007 (Stand am 1. Januar 2021)
+vom 7. November 2007 (Stand am 1. Oktober 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -40,21 +40,21 @@ Bestandteil der Nationalstrasse bilden je nach ihrer Ausbauform und den von der 
 - d. Nebenanlagen mit Zu- und Wegfahrten und allfällige Erschliessungswege;
 - e. Rastplätze mit ihren Zu- und Wegfahrten sowie den dazugehörigen Bauten und Anlagen;
 - f. Einrichtungen für den Unterhalt und den Betrieb der Strassen wie Stützpunkte, Werkhöfe, Schadenwehren, Materialdepots, Fernmeldeanlagen, Vorrichtungen für Gewichts- und andere Verkehrskontrollen sowie Einrichtungen für die Verkehrsüberwachung, Strassenzustands- und Wettererfassung, einschliesslich der erforderlichen Datenbanken;
-- g. Bauten und Anlagen zur Entwässerung, Beleuchtung und Lüftung sowie Sicherheitseinrichtungen und Werkleitungen;
+- g.[^4] Bauten und Anlagen zur Entwässerung, Nutzung von erneuerbarer Energie, Beleuchtung und Lüftung sowie Sicherheitseinrichtungen und Werkleitungen;
 - h. Verkehrseinrichtungen wie Signale, Signalanlagen, Markierungen, Einfriedungen und Blendschutz;
-- i.[^4] Einrichtungen für die Führung, Erfassung und Beeinflussung des Verkehrs und für das Verkehrsmanagement, wie Verkehrsmanagementzentralen, Warteräume, Abstellplätze, Verkehrsleitsysteme und Verkehrserfassungssysteme, einschliesslich der erforderlichen Datenbanken;
+- i.[^5] Einrichtungen für die Führung, Erfassung und Beeinflussung des Verkehrs und für das Verkehrsmanagement, wie Verkehrsmanagementzentralen, Warteräume, Abstellplätze, Verkehrsleitsysteme und Verkehrserfassungssysteme, einschliesslich der erforderlichen Datenbanken;
 - j. Bepflanzungen sowie Böschungen, deren Pflege den Anstössern nicht zumutbar ist;
 - k. Lawinen‑, Steinschlag‑ und Hangverbauungen, Einrichtungen und Bauten für den Hochwasserschutz, Einrichtungen gegen Schneeverwehungen, soweit sie überwiegend der Nationalstrasse dienen;
 - l. Bauten und Anlagen zum Schutz der Umwelt;
 - m. Zentren für die Schwerverkehrskontrollen, einschliesslich Zu- und Wegfahrten sowie der zur Kontrolle notwendigen Bauten und technischen Einrichtungen wie Waagen oder Labors;
 - n. Abstellspuren und -flächen im Bereich der Nationalstrassen, einschliesslich Zu- und Wegfahrten;
-- o.[^5] Grenzzollanlagen, mit Ausnahme der Infrastrukturen, die der Zollabfertigung dienen.
+- o.[^6] Grenzzollanlagen, mit Ausnahme der Infrastrukturen, die der Zollabfertigung dienen.
 
 ###### Art. 3 Eintrag ins Grundbuch
 
 Die Nationalstrassengrundstücke sind im Grundbuch als solche anzumerken.
 
-###### Art. 3a[^6] Bericht zum strategischen Entwicklungsprogramm
+###### Art. 3a[^7] Bericht zum strategischen Entwicklungsprogramm
 
 Der Bericht nach Artikel 11*a* Absatz 2 NSG enthält insbesondere:
 
@@ -67,21 +67,21 @@ Der Bericht nach Artikel 11*a* Absatz 2 NSG enthält insbesondere:
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bestimmt das jährliche Bauprogramm.
 
-###### Art. 5[^7]
+###### Art. 5[^8]
 
 ###### Art. 6 Nebenanlagen
 
 <sup>1</sup> Nebenanlagen sind Versorgungs‑, Verpflegungs- und Beherbergungsbetriebe (Raststätten) und Tankstellen sowie die dazugehörigen Parkplätze. Die Parkplätze müssen in einer der Kapazität der Anlage genügenden Anzahl für alle Motorfahrzeugkategorien vorhanden sein. Tankstellen sowie Versorgungs‑, Verpflegungs- und Beherbergungsbetriebe können je allein errichtet oder örtlich miteinander verbunden werden. Für Motorfahrzeuge darf eine rückwärtige Erschliessung nur für Lieferungen und Fahrten des Personals der Betreiber der Nebenanlage offen stehen.
 
-<sup>2</sup> Die Versorgungs-, Verpflegungs- und Beherbergungsbetriebe haben in Ausgestaltung und Angebot den Bedürfnissen der Strassenbenützer und -benützerinnen zu entsprechen.[^8]
+<sup>2</sup> Die Versorgungs-, Verpflegungs- und Beherbergungsbetriebe haben in Ausgestaltung und Angebot den Bedürfnissen der Strassenbenützer und -benützerinnen zu entsprechen.[^9]
 
-<sup>3</sup> Die Nebenanlagen haben eine öffentliche, behindertengerechte Toilette aufzuweisen. Tankstellen und Toiletten sind täglich während 24 Stunden offen zu halten. Die Tankstellen sind mit genügend Einfüllgeräten zu versehen, an denen die gebräuchlichen Treibstoffe getankt werden können. Es sind die gebräuchlichsten Ölarten zur Verfügung zu halten.[^9]
+<sup>3</sup> Die Nebenanlagen haben eine öffentliche, behindertengerechte Toilette aufzuweisen. Tankstellen und Toiletten sind täglich während 24 Stunden offen zu halten. Die Tankstellen sind mit genügend Einfüllgeräten zu versehen, an denen die gebräuchlichen Treibstoffe getankt werden können. Es sind die gebräuchlichsten Ölarten zur Verfügung zu halten.[^10]
 
 <sup>4</sup> Das UVEK bestimmt nach Anhören der Kantone die Standorte, die Art und den Zeitpunkt der Ausführung der Nebenanlagen auf dem Nationalstrassennetz.
 
 <sup>5</sup> Verträge zwischen dem Kanton und dem Betreiber der Nebenanlage sind dem Bundesamt für Strassen (ASTRA) zur Genehmigung zu unterbreiten.
 
-###### Art. 7[^10] Rastplätze
+###### Art. 7[^11] Rastplätze
 
 <sup>1</sup>
 
@@ -102,9 +102,9 @@ Wer auf Rastplätzen Anlagen zur Abgabe von alternativen Antriebsmitteln, wie Sc
 
 <sup>7</sup> Das ASTRA schafft die für den Bau und den Betrieb von Anlagen zur Abgabe von alternativen Antriebsmitteln notwendigen technischen Voraussetzungen.
 
-###### Art. 7a[^11] Interessen des Natur- und Heimatschutzes
+###### Art. 7a[^12] Interessen des Natur- und Heimatschutzes
 
-<sup>1</sup> Der Bund klärt im Rahmen der Planung und Projektierung ab, ob Massnahmen zum Schutz von Interessen nach Artikel 3 Absatz 1 des Bundesgesetzes vom 1. Juli 1966[^12] über den Natur- und Heimatschutz notwendig sind. Bei Massnahmen im Zuständigkeitsbereich der Kantone beteiligt er sich an den Kosten der Arbeiten zu deren Umsetzung.
+<sup>1</sup> Der Bund klärt im Rahmen der Planung und Projektierung ab, ob Massnahmen zum Schutz von Interessen nach Artikel 3 Absatz 1 des Bundesgesetzes vom 1. Juli 1966[^13] über den Natur- und Heimatschutz notwendig sind. Bei Massnahmen im Zuständigkeitsbereich der Kantone beteiligt er sich an den Kosten der Arbeiten zu deren Umsetzung.
 
 <sup>2</sup> Die Massnahmen und die Kostenbeteiligung werden im Rahmen des Ausführungsprojekts bestimmt.
 
@@ -116,7 +116,7 @@ Wer auf Rastplätzen Anlagen zur Abgabe von alternativen Antriebsmitteln, wie Sc
 
 <sup>6</sup> Das ASTRA koordiniert nach Anhörung der kantonalen Stellen die Arbeiten auf dem Gebiet, das für den Nationalstrassenbau dauernd oder vorübergehend benötigt wird*.*
 
-###### Art. 7b[^13] Übergang des Eigentums
+###### Art. 7b[^14] Übergang des Eigentums
 
 <sup>1</sup> Sind die Arbeiten nach Artikel 8*a* Absatz 4 NSG abgeschlossen, so übernimmt der Bund die Gesamtrechtsnachfolge und tritt in die Vertragsverhältnisse ein, die der Kanton eingegangen ist. Er ist namentlich zur Geltendmachung von Ansprüchen aus Werkverträgen und aus Auftragsverhältnissen mit Unternehmen, Ingenieuren und Ingenieurinnen sowie Architekten und Architektinnen berechtigt.
 
@@ -167,7 +167,7 @@ Die Projektunterlagen des generellen Projekts müssen enthalten:
 - e. Angaben über die Kosten;
 - f. Umweltverträglichkeitsbericht 2. Stufe;
 - g. Vorschläge des Kantons und Stellungnahmen der Gemeinden;
-- h.[^14]
+- h.[^15]
   Mitbericht folgender Stelle:
   - 1. der kantonalen Umweltschutz- und Raumplanungsfachstelle,
   - 2. der kantonalen Stelle für Natur- und Heimatschutz,
@@ -193,14 +193,14 @@ Das Ausführungsprojekt ist dem UVEK unter Beilage folgender Unterlagen zur Gene
 - e. Querprofile im Massstab 1:100;
 - f. Hauptabmessungen der Kunstbauten;
 - g. technischer Bericht einschliesslich flankierender Massnahmen;
-- g<sup>bis</sup>.[^15] kurzer Bericht zum Langsamverkehr, soweit dieser betroffen ist;
+- g<sup>bis</sup>.[^16] kurzer Bericht zum Langsamverkehr, soweit dieser betroffen ist;
 - h. Entwässerungskonzept;
 - i. Umweltverträglichkeitsbericht 3. Stufe;
 - j. Angaben über die Kosten;
 - k. Enteignungsplan;
 - l. Grunderwerbstabelle;
 - m. Unterlagen für weitere Bewilligungen, für die der Bund zuständig ist;
-- n.[^16] allfälliges Schutz- und Grabungskonzept für archäologische und paläontologische Fundstellen.
+- n.[^17] allfälliges Schutz- und Grabungskonzept für archäologische und paläontologische Fundstellen.
 
 <sup>2</sup> Das UVEK prüft die Unterlagen innert zehn Tagen auf Vollständigkeit und übermittelt sie anschliessend dem Kanton zur Stellungnahme und zur öffentlichen Auflage.
 
@@ -215,18 +215,18 @@ Das Ausführungsprojekt ist dem UVEK unter Beilage folgender Unterlagen zur Gene
 | b. Nationalstrassen zweiter Klasse, deren späterer Ausbau |  |
 | – zu Nationalstrassen erster Klasse vorgesehen ist | 25 m |
 | – zu Nationalstrassen erster Klasse nicht vorgesehen ist, je nach Strassenquerschnitt | <br>20–25 m |
-| c.[^17] Nationalstrassen dritter Klasse, je nach Strassenquerschnitt | 10–25 m |
+| c.[^18] Nationalstrassen dritter Klasse, je nach Strassenquerschnitt | 10–25 m |
 | d. Nationalstrassen im Gebiet von Städten | 20–25 m |
 
 <sup>2</sup> Bei Anschlüssen und Verzweigungen sind die Baulinien so zu ziehen, dass deren Abstände vom Strassenkörper den Abständen nach Absatz 1 entsprechen.
 
 <sup>3</sup> Wo es die Verhältnisse erfordern, können abweichende Baulinienabstände festgesetzt oder die Baulinien vertikal begrenzt werden.
 
-<sup>4</sup> Werden bestehende Strecken neu ins Nationalstrassennetz aufgenommenen, so gelten bis zur rechtsgültigen Festlegung der Nationalstrassenbaulinien die nach kantonalem Recht festgelegten Baulinien und Strassenabstände.[^18]
+<sup>4</sup> Werden bestehende Strecken neu ins Nationalstrassennetz aufgenommenen, so gelten bis zur rechtsgültigen Festlegung der Nationalstrassenbaulinien die nach kantonalem Recht festgelegten Baulinien und Strassenabstände.[^19]
 
-###### Art. 13a[^19] Aufnahme der Baulinien in das Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+###### Art. 13a[^20] Aufnahme der Baulinien in das Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
-Die Aufnahme der Baulinien in das Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Artikel 16 des Geoinformationsgesetzes vom 5. Oktober 2007[^20] gilt als Veröffentlichung im Sinne von Artikel 29 NSG.
+Die Aufnahme der Baulinien in das Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Artikel 16 des Geoinformationsgesetzes vom 5. Oktober 2007[^21] gilt als Veröffentlichung im Sinne von Artikel 29 NSG.
 
 ###### Art. 14 Aussteckung
 
@@ -242,7 +242,7 @@ Ergeben sich während des Plangenehmigungsverfahrens wesentliche Änderungen geg
 
 ###### Art. 16 Umweltverträglichkeitsprüfung und ökologische Bauabnahme
 
-<sup>1</sup> Bei der Planung und Projektierung der Nationalstrassen ist die Umweltverträglichkeit nach Ziffer 11.1 des Anhangs der Verordnung vom 19. Oktober 1988[^21] über die Umweltverträglichkeitsprüfung mehrstufig zu prüfen.
+<sup>1</sup> Bei der Planung und Projektierung der Nationalstrassen ist die Umweltverträglichkeit nach Ziffer 11.1 des Anhangs der Verordnung vom 19. Oktober 1988[^22] über die Umweltverträglichkeitsprüfung mehrstufig zu prüfen.
 
 <sup>2</sup> In jeder Projektphase sind die technischen Grundlagen und die ökologischen Auswirkungen soweit abzuklären, als sie für den Entscheid über das Projekt stufengerecht notwendig sind.
 
@@ -282,25 +282,25 @@ Die Vorprojekte für Landumlegungen sind dem ASTRA einzureichen. Dieses stellt f
 
 ###### Art. 23 Schätzung von Verkehrswerten und Entschädigungen
 
-Die Kantone können in ihren Ausführungsbestimmungen für die Schätzung des Verkehrswertes von Land, das im Landumlegungsverfahren dem Strassenbau abzutreten ist, oder die Schätzung von Inkonvenienzen, die sich nicht bei der Neuzuteilung abgelten lassen, die Anwendung des EntG[^22] vorschreiben.
+Die Kantone können in ihren Ausführungsbestimmungen für die Schätzung des Verkehrswertes von Land, das im Landumlegungsverfahren dem Strassenbau abzutreten ist, oder die Schätzung von Inkonvenienzen, die sich nicht bei der Neuzuteilung abgelten lassen, die Anwendung des EntG[^23] vorschreiben.
 
 ###### Art. 24 Ausnahmen vom Zweckentfremdungsverbot und<br>von der Rückerstattungspflicht
 
-Für Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot und von der Rückerstattungspflicht gelten die Artikel 36 Buchstabe d und 37 Absatz 3 der Strukturverbesserungsverordnung vom 7. Dezember 1998[^23].
+Für Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot und von der Rückerstattungspflicht gelten die Artikel 36 Buchstabe d und 37 Absatz 3 der Strukturverbesserungsverordnung vom 7. Dezember 1998[^24].
 
 ###### Art. 25 Ausnahmen vom Landumlegungsverfahren
 
 Vermag das Landumlegungsverfahren berechtigten Ersatzansprüchen eines Grundeigentümers oder einer Grundeigentümerin für ein bestimmtes Grundstück offensichtlich nicht zu genügen, so ist auf Gesuch des Eigentümers oder der Eigentümerin oder von Amtes wegen das Enteignungsverfahren einzuleiten.
 
-###### Art. 26 Ergänzende Planauflage[^24]
+###### Art. 26 Ergänzende Planauflage[^25]
 
-<sup>1</sup> und <sup>2</sup> ... [^25]
+<sup>1</sup> und <sup>2</sup> …[^26]
 
-<sup>3</sup> Müssen nach der Planauflage für den Strassenbau, für Installationen, Deponien oder Anpassungsarbeiten dauernd oder vorübergehend weitere Grundstücke oder Grundstückteile beansprucht werden, so wird eine ergänzende Planauflage nur durchgeführt, wenn die Ausdehnung Rechte Dritter beansprucht und eine gütliche Einigung mit den Berechtigten nicht zustande kommt.[^26]
+<sup>3</sup> Müssen nach der Planauflage für den Strassenbau, für Installationen, Deponien oder Anpassungsarbeiten dauernd oder vorübergehend weitere Grundstücke oder Grundstückteile beansprucht werden, so wird eine ergänzende Planauflage nur durchgeführt, wenn die Ausdehnung Rechte Dritter beansprucht und eine gütliche Einigung mit den Berechtigten nicht zustande kommt.[^27]
 
 ###### Art. 27 Gebühren
 
-<sup>1</sup> Für die durch Landumlegungen im Nationalstrassenperimeter bedingte Feststellung und Bereinigung der dinglichen Rechte dürfen Gebühren nach den entsprechenden Ansätzen der kantonalen Tarife in Grundbuchsachen erhoben werden. Dagegen dürfen für die Eintragungen in das Grundbuch keine Gebühren erhoben werden (Art. 954 Zivilgesetzbuch[^27]), es sei denn, die Eintragungen sind einzig durch den Strassenbau bedingt oder betreffen nicht landwirtschaftliche Betriebe.
+<sup>1</sup> Für die durch Landumlegungen im Nationalstrassenperimeter bedingte Feststellung und Bereinigung der dinglichen Rechte dürfen Gebühren nach den entsprechenden Ansätzen der kantonalen Tarife in Grundbuchsachen erhoben werden. Dagegen dürfen für die Eintragungen in das Grundbuch keine Gebühren erhoben werden (Art. 954 Zivilgesetzbuch[^28]), es sei denn, die Eintragungen sind einzig durch den Strassenbau bedingt oder betreffen nicht landwirtschaftliche Betriebe.
 
 <sup>2</sup> Die Gebühren für die grundbuchliche Behandlung von Enteignungen, die im Zusammenhang mit dem Nationalstrassenbau notwendig sind, werden nach den bundesrechtlichen Bestimmungen über die Gebühren und Entschädigungen im Enteignungsverfahren erhoben.
 
@@ -314,11 +314,18 @@ Für den Ausbau von Nationalstrassen gelten die Bestimmungen über die Ausarbeit
 
 <sup>1</sup> Nutzungen des Areals im Eigentum der Nationalstrasse durch Dritte bedürfen der Bewilligung des ASTRA.
 
-<sup>2</sup> Die Nutzungen sind zu entgelten. Das Entgelt hat in der Regel dem Marktpreis zu entsprechen. Nutzungen durch die Kantone für ihre eigenen Bedürfnisse sind unentgeltlich, soweit sie Gegenrecht halten.[^28]
+<sup>2</sup> Die Nutzungen sind zu entgelten und gemäss den jeweiligen Besonderheiten zu befristen. Das Entgelt hat in der Regel dem Marktpreis zu entsprechen.[^29]
+
+<sup>2bis</sup>
+
+Unentgeltlich sind:
+
+- a. Nutzungen durch die Kantone und Gemeinden für ihre eigenen Bedürfnisse, soweit sie Gegenrecht halten;
+- b. Nutzungen durch Dritte für den Bau und Betrieb von Bauten und Anlagen zur Nutzung von erneuerbarer Energie.[^30]
 
 <sup>3</sup> Erhöhte Unterhalts- und Betriebskosten der Strassenanlage infolge Mehrfachnutzung sind durch den Dritten zu tragen.
 
-<sup>4</sup> Unabhängig von der Einleitung oder dem Ausgang eines Strafverfahrens kann das ASTRA auf Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtmässigen Zustandes treffen.[^29]
+<sup>4</sup> Unabhängig von der Einleitung oder dem Ausgang eines Strafverfahrens kann das ASTRA auf Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtmässigen Zustandes treffen.[^31]
 
 ###### Art. 30 Bauvorhaben Dritter im Bereich der Nationalstrassen
 
@@ -383,20 +390,20 @@ Die Kantone können die Projektierung und den Bau von Nationalstrassen im Gebiet
 Folgende Aufträge für Arbeiten, Lieferungen und Dienstleistungen sind öffentlich auszuschreiben:
 
 - a. Bauaufträge ab 2 Millionen Franken;
-- b.[^30] Liefer- und Dienstleistungsaufträge ab 350 000 Franken.
+- b.[^32] Liefer- und Dienstleistungsaufträge ab 350 000 Franken.
 
 <sup>2</sup>
 
 Folgende Aufträge können auf Einladung vergeben werden, wobei wenn möglich mindestens drei Angebote eingeholt werden müssen:
 
 - a. Bauaufträge ab 500 000 Franken;
-- b.[^31] Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
+- b.[^33] Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
 
 <sup>3</sup> Die andern Aufträge können freihändig vergeben werden.
 
 <sup>4</sup> Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
 
-<sup>5</sup> Das UVEK passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^32] und dem Eidgenössischen Finanzdepartement den Vorgaben des Übereinkommens vom 15. April 1994[^33] über das öffentliche Beschaffungswesen (GATT-Übereinkommen) an.[^34]
+<sup>5</sup> Das UVEK passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^34] und dem Eidgenössischen Finanzdepartement den Vorgaben des Übereinkommens vom 15. April 1994[^35] über das öffentliche Beschaffungswesen (GATT-Übereinkommen) an.[^36]
 
 ###### Art. 39 Anwendbares Recht
 
@@ -409,13 +416,13 @@ Im Übrigen findet das kantonale Recht Anwendung.
 Die Kantone haben folgende Aufträge vor dem Zuschlag dem ASTRA zur Genehmigung zu unterbreiten:
 
 - a. Bauaufträge ab 2 Millionen Franken;
-- b.[^35] Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
+- b.[^37] Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
 
 <sup>2</sup> Das ASTRA entscheidet über die Genehmigung innert einem Monat.
 
 <sup>3</sup> Die anderen Aufträge sind dem ASTRA vor Beginn der Bauarbeiten bzw. der Lieferung oder Dienstleistungserbringung zur Kenntnis zu bringen.
 
-<sup>4</sup> Das UVEK passt die Werte in Absatz 1 den Vorgaben des GATT-Übereinkommens[^36] an.[^37]
+<sup>4</sup> Das UVEK passt die Werte in Absatz 1 den Vorgaben des GATT-Übereinkommens[^38] an.[^39]
 
 ## 4. Abschnitt: Ausführung
 
@@ -487,7 +494,7 @@ Die Gebietseinheiten für die Ausführung des betrieblichen und des projektfreie
 
 ###### Art. 50
 
-Das UVEK erlässt zur Tunnelsicherheit Weisungen. Dabei hält es sich an die Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April 2004[^38] über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen Strassennetz oder eine entsprechende Nachfolgeregelung.
+Das UVEK erlässt zur Tunnelsicherheit Weisungen. Dabei hält es sich an die Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April 2004[^40] über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen Strassennetz oder eine entsprechende Nachfolgeregelung.
 
 ## 3. Abschnitt: Verkehrsmanagement
 
@@ -505,9 +512,9 @@ Das UVEK erlässt zur Tunnelsicherheit Weisungen. Dabei hält es sich an die Ric
 
 ###### Art. 52 Verkehrsmanagementpläne der Kantone
 
-<sup>1</sup> Für Strassen mit häufig auftretenden Ereignissen, die bedeutende Auswirkungen auf die Nationalstrasse haben und Massnahmen des nationalen Verkehrsmanagements erfordern, haben die Kantone Verkehrsmanagementpläne zu erstellen. Diese Strassen sind in Anhang 3 bezeichnet.[^39]
+<sup>1</sup> Für Strassen mit häufig auftretenden Ereignissen, die bedeutende Auswirkungen auf die Nationalstrasse haben und Massnahmen des nationalen Verkehrsmanagements erfordern, haben die Kantone Verkehrsmanagementpläne zu erstellen. Diese Strassen sind in Anhang 3 bezeichnet.[^41]
 
-<sup>2</sup> Das ASTRA kann den Anhang bei geänderten Verhältnissen anpassen.[^40]
+<sup>2</sup> Das ASTRA kann den Anhang bei geänderten Verhältnissen anpassen.[^42]
 
 <sup>3</sup> Die Kantone erstellen die Verkehrsmanagementpläne nach den Vorgaben des ASTRA und reichen sie diesem zur Genehmigung ein.
 
@@ -529,9 +536,9 @@ Im Bereich der Nationalstrassengrundstücke ist es insbesondere für folgende Ma
 
 - a. Kauf und Verkauf sowie Begründung, Änderung, Ausübung und Aufhebung von Vorkaufs-, Kaufs- und Rückkaufsrechten;
 - b. Begründung, Änderung und Aufhebung von Baurechten und anderen beschränkten dinglichen Rechten;
-- c. Vermietung und Verpachtung.[^41]
+- c. Vermietung und Verpachtung.[^43]
 
-###### Art. 54a[^42] Bildliche Erfassung der Nationalstrasseninfrastruktur
+###### Art. 54a[^44] Bildliche Erfassung der Nationalstrasseninfrastruktur
 
 <sup>1</sup> Das ASTRA kann im Rahmen seiner Aufgabenerfüllung die Nationalstrasseninfrastruktur bildlich erfassen. Fallen dabei Personendaten an, so dürfen diese nicht personenbezogen ausgewertet werden.
 
@@ -796,57 +803,59 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 18. Dezember 1995[^43] über die Nationalstrassen;
-- 2. Bundesratsbeschluss vom 18. September 1961[^44] über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
+- 1. Verordnung vom 18. Dezember 1995[^45] über die Nationalstrassen;
+- 2. Bundesratsbeschluss vom 18. September 1961[^46] über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^45]
+…[^47]
 
 [^1]: SR 725.11
 [^2]: SR 741.01
 [^3]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
-[^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
-[^5]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
-[^6]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
-[^7]: Aufgehoben durch Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
-[^8]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2137).
+[^4]: Fassung gemäss Ziff. I der V vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 479).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
+[^6]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
+[^7]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
+[^8]: Aufgehoben durch Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
 [^9]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2137).
-[^10]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
-[^11]: Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4603).
-[^12]: SR 451
-[^13]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^14]: Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^15]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^16]: Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4603).
-[^17]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
-[^18]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
-[^19]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^20]: SR 510.62
-[^21]: SR 814.011
-[^22]: SR 711
-[^23]: SR 913.1
-[^24]: Fassung gemäss Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^25]: Aufgehoben durch Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
-[^26]: Fassung gemäss Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^27]: SR 210
-[^28]: Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^29]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^30]: Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
-[^31]: Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
-[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^33]: SR 0.632.231.422
-[^34]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
-[^35]: Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
-[^36]: SR 0.632.231.422
-[^37]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
-[^38]: ABl. L 167 vom 30.4.2004, S. 39.
-[^39]: Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^40]: Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^41]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
-[^42]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^43]: [AS 1996 250, 1997 557, 2000 345 703 Ziff. II 3, 2002 1177, 2004 5051]
-[^44]: [AS 1961 796, 2000 762]
-[^45]: Die Änderungen können unter AS 2007 5957 konsultiert werden.
+[^10]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2137).
+[^11]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
+[^12]: Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4603).
+[^13]: SR 451
+[^14]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^15]: Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^16]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^17]: Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4603).
+[^18]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
+[^19]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6791).
+[^20]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^21]: SR 510.62
+[^22]: SR 814.011
+[^23]: SR 711
+[^24]: SR 913.1
+[^25]: Fassung gemäss Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^26]: Aufgehoben durch Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
+[^27]: Fassung gemäss Ziff. I 4 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^28]: SR 210
+[^29]: Fassung gemäss Ziff. I der V vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 479).
+[^30]: Eingefügt durch Ziff. I der V vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 479).
+[^31]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^32]: Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
+[^33]: Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
+[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^35]: SR 0.632.231.422
+[^36]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
+[^37]: Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
+[^38]: SR 0.632.231.422
+[^39]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
+[^40]: ABl. L 167 vom 30.4.2004, S. 39.
+[^41]: Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^42]: Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^43]: Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4281).
+[^44]: Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^45]: [AS 1996 250; 1997 557; 2000 345, 703 Ziff. II 3; 2002 1177; 2004 5051]
+[^46]: [AS 1961 796; 2000 762]
+[^47]: Die Änderungen können unter AS 2007 5957 konsultiert werden.
