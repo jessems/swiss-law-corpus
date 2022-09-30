@@ -4,8 +4,8 @@ sr: "0.631.242.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/150"
 title: "Abkommen vom 25. Juni 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Erleichterung der Kontrollen und Formalitäten im Güterverkehr und über zollrechtliche Sicherheitsmassnahmen (mit Anhängen)"
 lang: "de"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/150/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2011-150-20210315-de-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/150/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2011-150-20221001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und <br>der Europäis
 
 Abgeschlossen am 25. Juni 2009 <br>Von der Bundesversammlung genehmigt am 18. Juni 2010[^1] <br>In Kraft getreten durch Notenaustausch am 1. Januar 2011
 
-(Stand am 15. März 2021)
+(Stand am 1. Oktober 2022)
 
 Die Schweizerische Eidgenossenschaft
 
@@ -1173,6 +1173,8 @@ Die Vertragsparteien tauschen regelmässig Informationen über die Identität ih
 - e) die Zeiträume, in denen sich der Status geändert hat;
 - f) das Datum, ab dem die Entscheidung und nachfolgenden Vorgänge (Aussetzung und Widerruf) wirksam werden;
 - g) die Behörde, die die Entscheidung ausgestellt hat.
+- [tab]
+- [tab]
 
 Anhang III
 
@@ -1186,12 +1188,23 @@ Anhang III
 
 (4) Sofern die Vertragsparteien nichts anderes beschliessen, erlässt das Schiedsgericht seine Verfahrensordnung. Es trifft seine Entscheidungen durch Mehrheitsbeschluss.
 
+# Gemeinsame Erklärung[^17]
+
+zu Anhang I Art. 1 Abs. 2 des Abkommens
+
+Hinsichtlich der für die summarische Eingangs- oder Ausgangsanmeldung vorgese-henen Angaben bestätigen die Vertragsparteien, dass:
+
+- – die Bestimmungen betreffend die EORI-Nummer; und
+- – die Anforderungen in Bezug auf Umleitungsanträge (Anhang 30A Num-mer 2.6 – Tabelle 6),
+
+die mit der Verordnung (EG) Nr. 312/2009 der Kommission vom 16. April 2009 eingeführt worden sind, nicht für die bei den schweizerischen Zollbehörden einge-reichten Anmeldungen gelten.
+
 [^1]: AS 2011 981
 [^2]: [AS 1991 1490]
 [^3]: SR 0.632.401
 [^4]: SR 0.631.122
 [^5]: SR 0.916.026.81
-[^6]: Fassung gemäss Art. 1 des Beschlusses Nr. 1/2021 des Gemischten Ausschusses EU-Schweiz vom 12. März 2021, vorläufig angewendet seit 15. März 2021 (AS 2021 250).
+[^6]: Fassung gemäss Art. 1 des Beschlusses Nr. 1/2021 des Gemischten Ausschusses EU-Schweiz vom 12. März 2021, vorläufig angewendet seit 15. März 2021, in Kraft seit 1. Okt. 2022 (AS 2021 250; 2023 205).
 [^7]: Zeitfenster für die Inbetriebnahme von Release 1 des ICS2: 15.3.2021-1.10.2021; Zeitfenster für die Inbetriebnahme von Release 2 des ICS2: 1.3.2023-2.10.2023; Zeitfenster für die Inbetriebnahme von Release 3 des ICS2: 1.3.2024-1.10.2024; Durchführungsbeschluss (EU) 2019/2151 der Kommission vom 13. Dezember 2019 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der im Zollkodex der Union vorgesehenen elektronischen Systeme (ABl. EU L 325 vom 16.12.2019, S. 168).
 [^8]: Delegierte Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung der Bestimmungen des Zollkodex der Union (ABl. EU L 343 vom 29.12.2015, S. 1), zuletzt geändert durch die Delegierte Verordnung (EU) 2021/234 der Kommission vom 7. Dezember 2020 (ABl. EU L 63 vom 23.2.2021, S. 1).
 [^9]: Durchführungsverordnung (EU) 2015/2447 der Kommission vom 24. November 2015 mit Einzelheiten zur Umsetzung von Bestimmungen der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates zur Festlegung des Zollkodex der Union (ABl. EU L 343 vom 29.12.2015, S. 558), zuletzt geändert durch die Durchführungsverordnung (EU) 2021/235 der Kommission vom 8. Februar 2021 (ABl. EU L 63 vom 23.2.2021, S. 386).
@@ -1202,3 +1215,4 @@ Anhang III
 [^14]: SR 0.191.2
 [^15]: SR 0.748.127.192.68, Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Luftverkehr (ABl. EG L 114 vom 30.4.2002, S. 73, einschliesslich vom Gemischten Ausschuss beschlossener bisheriger und künftiger Änderungen des genannten Abkommens).
 [^16]: Verordnung (EU) 2018/1725 des Europäischen Parlaments und des Rates vom 23. Oktober 2018 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe, Einrichtungen und sonstigen Stellen der Union, zum freien Datenverkehr und zur Aufhebung der Verordnung (EG) Nr. 45/2001 und des Beschlusses Nr. 1247/2002/EG (ABl. EU L 295 vom 21.11.2018, S. 39).
+[^17]: AS 2018 2921
