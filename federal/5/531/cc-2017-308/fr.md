@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2022-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220924/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220924-fr-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20221001-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’approvisionnement économique du pays
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (État le 24 septembre 2022)
+du 17 juin 2016 (État le 1<sup>er</sup> octobre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -632,11 +632,14 @@ Annexe 1
 Le Conseil fédéral peut suspendre les dispositions suivantes:
 
 - 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^16];
-- 2. les art. 2, 8, al. 2, et 22 de la loi du 22 juin 1979 sur l’aménagement du territoire[^17];
-- 3. l’art. 10*a* de la loi du 7 octobre 1983 sur la protection de l’environnement[^18];
-- 4. l’art. 16, al. 1, de la loi du 24 juin 1902 sur les installations électriques[^19];
-- 5. les art. 7 et 8 de la loi du 13 mars 1964 sur le travail[^20];
-- 6. l’art. 2, al. 1, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^21].
+- 2.[^17] les art. 2, 8, al. 2, et 22 de la loi du 22 juin 1979 sur l’aménagement du territoire[^18];
+- 3.[^19] l’art. 10*a* de la loi du 7 octobre 1983 sur la protection de l’environnement[^20];
+- 3<sup>bis</sup>.[^21] l’art. 15*e* de la loi du 24 juin 1902 sur les installations électriques[^22];
+- 4.[^23] l’art. 16, al. 1, de la loi du 24 juin 1902 sur les installations électriques[^24];
+- 5.[^25] les art. 7 et 8 de la loi du 13 mars 1964 sur le travail[^26];
+- 6.[^27] l’art. 2, al. 1, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^28].
+- 7.[^29] les art. 31, al. 2, et 33 de la loi fédérale du 24 janvier 1991 sur la protection des eaux[^30];
+- 8.[^31] l’art. 9, al. 1, let. a et b, de la loi fédérale du 21 juin 1991 sur la pêche[^32].
 
 Annexe 2
 
@@ -646,13 +649,13 @@ Annexe 2
 
 I
 
-La loi du 8 octobre 1982 sur l’approvisionnement du pays[^22] est abrogée.
+La loi du 8 octobre 1982 sur l’approvisionnement du pays[^33] est abrogée.
 
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-...[^23]
+...[^34]
 
 [^1]: RS 101
 [^2]: FF 2014 6859
@@ -670,10 +673,21 @@ Les actes ci-après sont modifiés comme suit:
 [^14]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^15]: ACF du 10 mai 2017
 [^16]: RS 741.01
-[^17]: RS 700
-[^18]: RS 814.01
-[^19]: RS 734.0
-[^20]: RS 822.11
-[^21]: RS 746.1
-[^22]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
-[^23]: Les mod. peuvent être consultées au RO 2017 3097.
+[^17]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^18]: RS 700
+[^19]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^20]: RS 814.01
+[^21]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 545).
+[^22]: RS 734.0
+[^23]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^24]: RS 734.0
+[^25]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^26]: RS 822.11
+[^27]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^28]: RS 746.1
+[^29]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 546).
+[^30]: RS 814.20
+[^31]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 546).
+[^32]: RS 923.0
+[^33]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
+[^34]: Les mod. peuvent être consultées au RO 2017 3097.
