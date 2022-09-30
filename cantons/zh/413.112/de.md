@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206574/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/222522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ lich.
 nehmen mit dem Personalamt die Abfindung gemäss § 26 des Personalgesetzes2 fest.
 § 8. Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 Altersrücktritt
 
@@ -82,10 +82,8 @@ Lehrpersonen mit der Qualifikation «Sehr gut» eine Individuelle Lohnerhöhung 
 
 Rückstufung
 
-§ 13.13 Lehrpersonen, die mit «Ungenügend» qualifiziert werden,
-können durch das Mittelschul- und Berufsbildungsamt auf Antrag der
-Schulleitung in eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist
-von mindestens einem Semester.
+§ 13.20 Lehrpersonen, deren Leistung oder Verhalten mit mangelhaft bzw. unbefriedigend qualifiziert wird, können durch das Mittelschul- und Berufsbildungsamt auf Antrag der Schulleitung in eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung
+ist eine schriftliche Mahnung, verbunden mit einer Frist zur Verbesserung von längstens drei Monaten. Eine zweite Rückstufung kann frühestens ein Jahr nach der ersten Rückstufung erfolgen.
 
 Lohnfortzahlung
 
@@ -146,7 +144,7 @@ Reduktion der Pflichtlektionenzahl um zwei Lektionen pro Woche
 ohne Besoldungskürzung. Bei einem Teilpensum erfolgt die Reduktion
 anteilmässig.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 3
 
@@ -217,9 +215,15 @@ unbezahltem Urlaub.
 § 22. Die gemäss §§ 85–90 der VVO13, 4 vorgesehenen Urlaube Persönliche
 können nicht kompensiert werden, falls sie nicht in die Unterrichtszeit Angelegenheiten
 fallen.
-§ 22 a.19 Lehrpersonen müssen den bezahlten Vaterschaftsurlaub Vaterschaftsurlaub
-gemäss § 96 a VVO4 wochenweise beziehen.
-§ 23.13 Das Mittelschul- und Berufsbildungsamt kann für Tätig- Tätigkeit an
+§ 22 a.21 Lehrpersonen müssen den bezahlten Urlaub gemäss § 96 a Urlaub
+des anderen
+VVO4 wochenweise beziehen.
+Elternteils
+
+13
+
+§ 23.
+Das Mittelschul- und Berufsbildungsamt kann für Tätig- Tätigkeit an
 keiten von Lehrpersonen an anderen öffentlichen Schulen sowie kan- andern Schulen
 Institutiotonalen oder eidgenössischen Institutionen und Konferenzen Entlas- und
 nen
@@ -239,7 +243,7 @@ dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
 § 26. Die Schulleitungen bewilligen die dienstlichen Reisen von Auslandreisen
 Lehrpersonen ins Ausland.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 5
 
@@ -297,6 +301,10 @@ bis 2001/2002 das Verfahren für die Mitarbeiterbeurteilung.
 der MBVO13, 5 durch den Kantonsrat6 auf Beginn des Herbstsemesters
 1999/2000 in Kraft.
 
+Übergangsbestimmung zur Änderung vom 16. März 2022
+(OS 77, 402)
+Auf Rückstufungen, die vor Inkrafttreten der Änderung eingeleitet wurden, bleibt das bisherige Recht anwendbar.
+
 1
 
 OS 55, 327.
@@ -323,7 +331,19 @@ seit 1. August 2012.
 Kraft seit 1. August 2012.
 15 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 479; ABl 2016-11-04). In
 Kraft seit 1. Januar 2017.
-16 Eingefügt durch RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
+2
+
+1. 1. 23 - 119
+
+7
+
+413.112
+
+16
+
+Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)
+
+Eingefügt durch RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
 seit 1. August 2017.
 17 Fassung gemäss RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
 seit 1. August 2018.
@@ -331,8 +351,9 @@ seit 1. August 2018.
 Kraft seit 1. August 2018.
 19 Eingefügt durch RRB vom 31. März 2021 (OS 76, 168; ABl 2021-04-09). In
 Kraft seit 1. Januar 2021.
-2
+20 Fassung gemäss RRB vom 16. März 2022 (OS 77, 402; ABl 2022-03-25). In Kraft
+seit 1. Oktober 2022.
+21 Fassung gemäss RRB vom 31. August 2022 (OS 77, 467; ABl 2022-09-09). In
+Kraft seit 1. Juli 2022.
 
-1. 7. 21 - 113
-
-7
+8
