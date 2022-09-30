@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.215"
 title: "Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/134052/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23959"
 format: "pdf"
 ---
@@ -27,13 +27,12 @@ A. Allgemeine Bestimmungen
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)3 den Europäischen Masterstudiengang in Ergotherapie des Departements Gesundheit.
 2 Der Masterstudiengang wird in Kooperation mit nachfolgenden
-Partnerhochschulen durchgeführt:5
+Partnerhochschulen durchgeführt:7
 – Hogeschool van Amsterdam, Amsterdam University of Applied
 Sciences, School of Occupational Therapy, Niederlande,
 – Karolinska Institutet, Division of Occupational Therapy, Schweden,
-– University of Brighton, Division of Occupational Therapy, Vereinigtes Königreich,
-– University College Sjælland, Division of Occupational Therapy,
-Dänemark.
+– University of Brighton, School of Sport and Health Sciences, Vereinigtes Königreich,
+– Universidade da Coruña, Faculty of Health Sciences, Spanien.
 § 2.5 Einzelheiten zum Studiengang, insbesondere zum Zulassungs- Anhang und
 verfahren, zu den Modulen, zu den zu erreichenden Credits sowie zur «Teaching and
 Masterarbeit, werden in einem Anhang und in «Teaching and Examina- Examination
@@ -41,7 +40,7 @@ Regulations»
 tion Regulations» inklusive deren Ausführungsbestimmungen geregelt.
 Die «Teaching and Examination Regulations» und deren Ausführungsbestimmungen werden von den Kooperationspartnern gemeinsam erlassen und gelten für sämtliche Studierenden im Europäischen Masterstudiengang in Ergotherapie.
 
-1. 1. 18 - 99
+1. 10. 22 - 118
 
 1
 
@@ -135,7 +134,7 @@ erstellt. Als Abschlussbewertung wird im Diplomzeugnis das Prädikat
 OS 68, 440; Begründung siehe ABl 2013-10-11. Vom Fachhochschulrat genehmigt am 1. Oktober 2013.
 2 Inkrafttreten: 1. Januar 2014.
 3 LS 414.252.3.
-1. 1. 18 - 99
+1. 10. 22 - 118
 
 3
 
@@ -151,6 +150,8 @@ seit 1. Januar 2018.
 seit 1. Januar 2018.
 6 Aufgehoben durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In
 Kraft seit 1. Januar 2018.
+7 Fassung gemäss B vom 2. Juni 2022 (OS 77, 428; ABl 2022-08-19). In Kraft seit
+1. Oktober 2022.
 
 4
 
@@ -158,18 +159,19 @@ Masterstudiengang in Ergotherapie an der ZHAW
 
 414.253.215
 
-Anhang5
-zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule
-für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften, die «Teaching and Examination Regulations» und deren
-Ausführungsbestimmungen werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
+Anhang7
+zur Studienordnung für den Europäischen
+Masterstudiengang in Ergotherapie an der Zürcher
+Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
+die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 18 - 99
+1. 10. 22 - 118
 
 5
