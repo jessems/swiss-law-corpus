@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2019-04-24"
-source: "https://zh.odat.ch/cc/161.1-105.html"
+version: "2022-10-01"
+source: "https://zh.odat.ch/cc/161.1-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,7 +54,7 @@ Direktion im Sinne von § 10 Abs. 3 GPR und im Sinne dieser Verordnung ist die D
 - a. Fahrende, welche die politischen Rechte in ihrer Heimatgemeinde ausüben,
 - b. weitere Personen mit politischem Wohnsitz in der Gemeinde, die gemäss dem Recht der anerkannten kirchlichen Körperschaften stimm- und wahlberechtigt sind.
 
-###### § 4[^9] d. Angaben
+###### § 4[^9] Angaben
 
 <sup>1</sup> Das Stimmregister enthält über jede Person folgende Angaben:
 
@@ -67,7 +67,7 @@ Direktion im Sinne von § 10 Abs. 3 GPR und im Sinne dieser Verordnung ist die D
 
 <sup>2</sup> Das Stimmregister beruht soweit möglich auf den Daten des Einwohnerregisters.
 
-###### § 5 e. Eintragungen
+###### § 5 Eintragungen
 
 <sup>1</sup> Vor einer Wahl oder Abstimmung werden Eintragungen bis zum fünften Vortag des Wahl- oder Abstimmungstages vorgenommen, wenn feststeht, dass die Voraussetzungen für die Teilnahme am Abstimmungstag erfüllt sind.
 
@@ -75,11 +75,11 @@ Direktion im Sinne von § 10 Abs. 3 GPR und im Sinne dieser Verordnung ist die D
 
 <sup>3</sup> Will eine Fahrende oder ein Fahrender die politischen Rechte in der Heimatgemeinde ausüben, so bestätigt sie oder er schriftlich, in keiner andern Gemeinde politischen Wohnsitz zu haben. Die Registerführerin oder der Registerführer prüft, ob die oder der Fahrende nicht im Stimmregister einer andern Heimatgemeinde eingetragen ist.
 
-###### § 6 f. Auskunftserteilung
+###### § 6 Auskunftserteilung
 
 Auf Anfrage erhalten Stimmberechtigte Auskunft über die Stimmberechtigung und Wählbarkeit einer bestimmten Person.
 
-###### § 7[^7] g. Mitteilungspflicht
+###### § 7[^7] Mitteilungspflicht
 
 Die Kindes- und Erwachsenenschutzbehörde meldet dem Stimmregister
 
@@ -89,6 +89,12 @@ Die Kindes- und Erwachsenenschutzbehörde meldet dem Stimmregister
 - b. bei Vorsorgeaufträgen wegen dauernder Urteilsunfähigkeit der betroffenen Personen:
   - 1. die Feststellung und den Verlust der Wirksamkeit des Vorsorgeauftrags,
   - 2. den Zu- oder Wegzug und die Verlegung des Wohnsitzes der betroffenen Person innerhalb des Kindes- und Erwachsenenschutzkreises.
+
+###### § 7a[^13] Fristwahrung
+
+<sup>1</sup> Die Fristen zur Einreichung von Wahlvorschlägen und von Unterschriften für eine Volksinitiative oder ein Referendum sind gewahrt, wenn die notwendigen Unterlagen bis zum Ende der Frist bei der zuständigen Behörde eingetroffen sind.
+
+<sup>2</sup> Bei der Einreichung von Wahlvorschlägen bestimmt die wahlleitende Behörde in der Wahlanordnung die Uhrzeit.
 
 ###### § 8 Mustervorlagen
 
@@ -126,21 +132,20 @@ Der Kanton und die Gemeinden versenden Dokumente, die nicht oder nur mit unverh�
 
 ## 1. Wahl- und Abstimmungsorganisation
 
-###### § 13[^10] Zuständigkeit – a. Bei kantonalen Wahlen und Abstimmungen
+###### § 13 Zuständigkeit – a. Bei kantonalen Wahlen und Abstimmungen
 
-<sup>1</sup> Der Regierungsrat nimmt folgende Aufgaben des II. Teils des GPR über die Wahlen und Abstimmungen wahr:
+<sup>1</sup> Der Regierungsrat nimmt folgende Aufgaben des II. Teils des GPR über die Wahlen und Abstimmungen wahr:[^14]
 
 - a. Aufgaben, die das GPR ausdrücklich dem Regierungsrat zuweist,
 - b. Zuweisung eines Amtes bei einer Unvereinbarkeit, wenn sich die betroffene Person nicht selbst entscheidet (§ 30 Abs. 2 GPR),
 - c. Anordnung von kantonalen Wahlen und Abstimmungen (§§ 57–59 GPR),
-- d. Entscheid über die Verwendung eines Beiblatts nach § 61 GPR,
-- e. Veröffentlichen der Abstimmungsvorlage sowie Verfassen und Veröffentlichen des Beleuchtenden Berichts (§§ 63 und 64 GPR),
-- f. Anordnung von Nachzählungen (§ 75 Abs. 3 GPR),
-- g. Losziehung nach § 79 Abs. 1 GPR (durch die Präsidentin oder den Präsidenten des Regierungsrates),
-- h. Beschlussfassung über das Ergebnis der Wahl oder Abstimmung und Veröffentlichung (§§ 80 und 81 Abs. 2 GPR),
-- i. Feststellung der Rechtskraft des Wahl- oder Abstimmungsergebnisses (§ 83 Abs. 1 GPR),
-- j. Bericht und Antrag nach Kantonsratswahlen gemäss § 107 GPR,
-- k. Anordnung einer Nachwahl (§ 108 Abs. 3 GPR).
+- d. Veröffentlichen der Abstimmungsvorlage sowie Verfassen und Veröffentlichen des Beleuchtenden Berichts (§§ 63 und 64 GPR),
+- e. Anordnung von Nachzählungen (§ 75 Abs. 4 GPR),
+- f. Losziehung nach § 79 Abs. 1 GPR (durch die Präsidentin oder den Präsidenten des Regierungsrates),
+- g. Beschlussfassung über das Ergebnis der Wahl oder Abstimmung und Veröffentlichung (§§ 80 und 81 Abs. 2 GPR),
+- h. Feststellung der Rechtskraft des Wahl- oder Abstimmungsergebnisses (§ 83 Abs. 1 GPR),
+- i. Bericht und Antrag nach Kantonsratswahlen gemäss § 107 GPR,
+- j. Anordnung einer Nachwahl (§ 108 Abs. 3 GPR).
 
 <sup>2</sup> Die Direktion erfüllt folgende Aufgaben:
 
@@ -167,7 +172,7 @@ Das Statistische Amt des Kantons ist
 
 ###### § 14a c. Bei kirchlichen Wahlen und Abstimmungen
 
-<sup>1</sup> Soweit bei kantonalen kirchlichen Erneuerungswahlen und Abstimmungen die Aufgaben der wahlleitenden Behörde dem Kanton übertragen werden (§ 17 a Abs. 2 lit. a und b Kirchengesetz vom 9. Juli 2007 [KiG][^13]), erfüllt die Direktion die Aufgaben nach § 13 Abs. 1 und 2 dieser Verordnung. Zudem setzt sie Frist nach §§ 49 Abs. 1 und 53 Abs. 1 GPR an und erklärt Vorgeschlagene als gewählt (§ 54 Abs. 1 GPR). Die übrigen übertragenen Aufgaben werden vom Statistischen Amt erfüllt.[^14]
+<sup>1</sup> Soweit bei kantonalen kirchlichen Erneuerungswahlen und Abstimmungen die Aufgaben der wahlleitenden Behörde dem Kanton übertragen werden (§ 17 a Abs. 2 lit. a und b Kirchengesetz vom 9. Juli 2007 [KiG][^15]), erfüllt die Direktion die Aufgaben nach § 13 Abs. 1 und 2 dieser Verordnung. Zudem setzt sie Frist nach §§ 49 Abs. 1 und 53 Abs. 1 GPR an und erklärt vorgeschlagene Personen als gewählt (§ 54 a Abs. 1 GPR). Die übrigen übertragenen Aufgaben werden vom Statistischen Amt erfüllt.[^14]
 
 <sup>2</sup> Bei kantonalen kirchlichen Ersatzwahlen werden alle dem Kanton übertragenen Aufgaben vom Statistischen Amt erfüllt.
 
@@ -227,13 +232,13 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 | d. Bezirksgerichte | 6 Jahre | 2008 |
 | e. Notarinnen und Notare | 4 Jahre | 2006 |
 | f.<sup>[^3]</sup> Gemeindebehörden, Gemeindeparlament | 4 Jahre | 2006 |
-| g. Friedensrichterinnen und Friedensrichter h. . . .<sup>[^15]</sup> | 6 Jahre | 2009 |
+| g. Friedensrichterinnen und Friedensrichter h. . . .<sup>[^16]</sup> | 6 Jahre | 2009 |
 
-<sup>2</sup> Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^5]; Art. 82 Abs. 2 KV[^16]).
+<sup>2</sup> Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^5]; Art. 82 Abs. 2 KV[^17]).
 
 ## 4. Vorverfahren bei Mehrheitswahlen
 
-###### § 24 Angaben auf den Wahlvorschlägen
+###### § 24[^14] Angaben auf den Wahlvorschlägen
 
 <sup>1</sup> Auf den Wahlvorschlägen wird für jede vorgeschlagene Person angegeben:
 
@@ -241,58 +246,60 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 - b. Geburtsdatum,
 - c. Beruf,
 - d. Adresse,
-- e. Heimatort.
+- e. Zusatz «bisher», wenn die vorgeschlagene Person das Amt schon innehat,
+- f. Parteizugehörigkeit.
 
-<sup>2</sup> Zudem kann angegeben werden:
-
-- a. Rufname,
-- b. Hinweis, ob die vorgeschlagene Person dem Organ schon bisher angehört hat,
-- c. Parteizugehörigkeit.
+<sup>2</sup> Zudem kann der Name angegeben werden, unter dem die Person politisch oder im Alltag bekannt ist.
 
 <sup>3</sup> Personen, die einen Wahlvorschlag unterzeichnen, geben Namen, Vornamen, Geburtsdatum und Adresse an und fügen ihre Unterschrift hinzu.
 
 <sup>4</sup> Der Wahlvorschlag kann mit einer Kurzbezeichnung versehen werden.
 
-<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 13 Abs. 3 KiG[^13]). Solche Begehren können nicht eingesehen werden.[^14]
+<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 13 Abs. 3 KiG[^15]). Solche Begehren können nicht eingesehen werden.[^18]
 
 ###### § 25 Prüfung
 
 Die wahlleitende Behörde prüft, ob
 
-- a. die Vorgeschlagenen wahlfähig sind und die Angaben gemäss § 24 Abs. 1 lit. a, b, d und e mit jenen im Stimmregister übereinstimmen,
+- a. [^14] die vorgeschlagenen Personen wahlfähig sind und die Angaben gemäss § 24 Abs. 1 lit. a, b und d mit jenen im Stimmregister übereinstimmen,
 - b. die Unterzeichnenden stimmberechtigt sind.
 
-###### § 26[^10] Angaben auf gedruckten Wahlvorschlägen
+###### § 26[^14] Angaben auf gedruckten Wahlzetteln
 
-<sup>1</sup> Auf den gedruckten Wahlvorschlägen wird für jede vorgeschlagene Person angegeben:
+<sup>1</sup> Auf den gedruckten Wahlzetteln wird für jede vorgeschlagene Person angegeben:
 
 - a. Name und Vorname,
 - b. Geburtsjahr,
 - c. Wohnort,
 - d. Beruf,
-- e. die ergänzenden Angaben gemäss § 24 Abs. 2.
+- e. Zusatz «bisher», wenn die vorgeschlagene Person das Amt schon innehat,
+- f. Parteizugehörigkeit.
 
-<sup>2</sup> Kommen mehrere gedruckte Wahlvorschläge zum Einsatz (§ 55 a Abs. 2 GPR), wird auf diesen die Kurzbezeichnung gemäss § 24 Abs. 4 angegeben.
+<sup>2</sup> Bei einem Namen gemäss § 24 Abs. 2 wird dieser zusätzlich oder anstelle des Vornamens angegeben.
 
-<sup>3</sup> Werden mehrere Wahlvorschläge zu einem einzigen gedruckten Wahlvorschlag zusammengefasst (§ 55 a Abs. 1 GPR), wird bei jeder vorgeschlagenen Person auf die Kurzbezeichnung des betreffenden Wahlvorschlages hingewiesen.
+<sup>3</sup> Auf dem Beiblatt wird darauf hingewiesen, dass dieses nicht als Wahlzettel verwendet werden darf und die Stimme auch andern wahlfähigen Personen gegeben werden kann.
 
-###### § 27 Wahl von Teilämtern
+<sup>4</sup> Kommen mehrere gedruckte Wahlzettel zum Einsatz (§ 55 a Abs. 1 GPR), wird auf diesen die Kurzbezeichnung gemäss § 24 Abs. 4 angegeben.
+
+<sup>5</sup> Werden mehrere Wahlvorschläge zu einem einzigen gedruckten Wahlzettel zusammengefasst (§ 55 a Abs. 2 GPR), wird bei jeder vorgeschlagenen Person auf die Kurzbezeichnung des betreffenden Wahlvorschlages hingewiesen.
+
+###### § 27[^14] Wahl von Teilämtern
 
 <sup>1</sup> Bei der Wahl von Richterinnen und Richtern wird in der Fristansetzung zur Einreichung von Wahlvorschlägen auf die Beschäftigungsgrade hingewiesen.
 
-<sup>2</sup> Die Vorschriften über die Einreichung von Wahlvorschlägen, die stille Wahl und die Verwendung gedruckter Wahlvorschläge gemäss den §§ 50–55 a GPR gelten für je eine Gruppe von Vorgeschlagenen mit gleichem Beschäftigungsgrad.[^10]
+<sup>2</sup> Die Vorschriften über die Einreichung von Wahlvorschlägen, die stille Wahl und die Verwendung gedruckter Wahlzettel gemäss §§ 50– 56 GPR gelten für je eine Gruppe von vorgeschlagenen Personen mit gleichem Beschäftigungsgrad.
 
-<sup>3</sup> Auf den leeren oder den gedruckten Wahlzetteln wird auf den Beschäftigungsgrad der zu Wählenden hingewiesen.
+<sup>3</sup> Auf den Wahlzetteln wird auf den Beschäftigungsgrad des zu besetzenden Teilamtes hingewiesen.
 
-<sup>4</sup> In der Wahlanleitung werden die Wählenden darauf hingewiesen, dass sie den Namen derselben Person auf jede Liste mit unterschiedlichem Beschäftigungsgrad setzen können.
+<sup>4</sup> In der Wahlanleitung werden die Stimmberechtigten darauf hingewiesen, dass sie den Namen derselben Person auf jede Liste mit unterschiedlichem Beschäftigungsgrad setzen können.
 
 ## 5. Anordnung, Wahl- und Abstimmungsunterlagen
 
-###### § 28 Wahl- und Abstimmungstage
+###### § 28[^14] Wahl- und Abstimmungstermine
 
-<sup>1</sup> Kantonale Abstimmungen finden an den reservierten Abstimmungsterminen des Bundes statt. Der Regierungsrat legt die kantonalen Wahltermine bis Ende August des Vorjahres fest.
+<sup>1</sup> Der Regierungsrat legt die kantonalen Wahltermine fest. Er gibt die kantonalen und die eidgenössischen Wahltermine jeweils bis zum Ende des zweiten Kalenderjahres vor den nächsten Wahlen bekannt.
 
-<sup>2</sup> Die Direktion gibt die reservierten Abstimmungstermine und die Wahltermine für eidgenössische und kantonale Wahlen spätestens Mitte September des Vorjahres bekannt.
+<sup>2</sup> Die reservierten eidgenössischen Abstimmungstermine sind gleichzeitig die reservierten kantonalen Abstimmungstermine. Die Direktion gibt die reservierten Abstimmungstermine für die vier folgenden Kalenderjahre bis spätestens Ende August des Jahres der Erneuerungswahl des Regierungsrates bekannt.
 
 <sup>3</sup> Der Regierungsrat gibt den Gemeinden frühzeitig bekannt,
 
@@ -300,13 +307,21 @@ Die wahlleitende Behörde prüft, ob
 - b. ob an einem reservierten Abstimmungstermin weder eine eidgenössische noch eine kantonale Vorlage zur Abstimmung kommt,
 - c. zusätzliche Wahl- oder Abstimmungstermine.
 
-###### § 28a[^17] Beleuchtender Bericht
+###### § 28a[^14] Beleuchtender Bericht – a. Kantonale Volksabstimmungen
 
 <sup>1</sup> Für kantonale Volksabstimmungen stellt die Staatskanzlei die Beleuchtenden Berichte gemäss § 64 GPR in einer Abstimmungszeitung zusammen.
 
-<sup>2</sup> Die Staatskanzlei erlässt Vorschriften über den Zeitpunkt der Einreichung und den Umfang der Stellungnahme des Initiativ- oder Referendumskomitees nach § 64 Abs. 1 lit. c GPR.
+<sup>2</sup> Die Staatskanzlei erlässt Vorschriften über den Zeitpunkt der Einreichung und den Umfang der Stellungnahme des Initiativ- oder Referendumskomitees oder der Gemeinden nach § 64 Abs. 1 lit. c GPR. Ergreifen mehrere Gemeinden ein Gemeindereferendum, bezeichnen sie gegenüber der Staatskanzlei aus ihrer Mitte eine Vertreterin.
 
-<sup>3</sup> Unter den Voraussetzungen von § 64 Abs. 4 GPR kann sie Stellungnahmen abändern oder zurückweisen.
+<sup>3</sup> Die Staatskanzlei kann unter den Voraussetzungen von § 64 Abs. 4 GPR Stellungnahmen abändern oder zurückweisen.
+
+###### § 28b[^13] b. Verweisungen auf eine Internetseite
+
+<sup>1</sup> Wird im Beleuchtenden Bericht für Einzelheiten auf eine Internetseite verwiesen, ist deren Adresse aufzuführen.
+
+<sup>2</sup> Die wahlleitende Behörde gewährleistet, dass die auf einer Internetseite publizierten Einzelheiten ab Veröffentlichung des Beleuchtenden Berichts nicht mehr verändert werden und nach der Volksabstimmung auffindbar bleiben.
+
+<sup>3</sup> Für Personen ohne Internetzugang wird eine Möglichkeit zur Verfügung gestellt, kostenlos Einsicht in die auf einer Internetseite veröffentlichten Einzelheiten zu nehmen. Im Beleuchtenden Bericht wird auf diese Möglichkeit hingewiesen.
 
 ###### § 29 Information der Stimmberechtigten
 
@@ -316,12 +331,12 @@ Die wahlleitende Behörde prüft, ob
   - 1. die gesetzlichen Voraussetzungen für das Ausfüllen der Wahl- und Stimmzettel (§§ 65–67 GPR),
   - 2. die Vorschrift, dass bei Wahlen mit mehreren gedruckten Wahlzetteln nur ein Wahlzettel verwendet werden darf,
 - b. briefliche Stimmabgabe:
-  - 1. Voraussetzungen und Vorgehen bei brieflicher Stimmabgabe (§ 69 Abs. 1 GPR),
-  - 2. Aufforderung, dass jede und jeder Stimmberechtigte ein eigenes Stimmzettelkuvert verwendet und dieses verschliessen soll,
-  - 3. Information über den Zeitpunkt der letzten Leerung des Briefkastens und Postfachs der Gemeindeverwaltung, wenn der Zeitpunkt vorverlegt ist (§ 70 Abs. 2 GPR),
+  - 1. [^14] Voraussetzungen und Vorgehen bei brieflicher Stimmabgabe ( § 69 GPR),
+- 2. Aufforderung, dass jede und jeder Stimmberechtigte ein eigenes Stimmzettelkuvert verwendet und dieses verschliessen soll,
+- 3. Information über den Zeitpunkt der letzten Leerung des Briefkastens und Postfachs der Gemeindeverwaltung, wenn der Zeitpunkt vorverlegt ist ( § 70 Abs. 2 GPR),
 - c. Stimmabgabe an der Urne:
   - 1. Standorte und Öffnungszeiten der Urnen in den Abstimmungslokalen und in der Gemeindeverwaltung,
-  - 2. Voraussetzungen für die persönliche und die stellvertretende Stimmabgabe an der Urne (§ 68 Abs. 1 und 3 GPR).
+  - 2. Voraussetzungen für die persönliche und die stellvertretende Stimmabgabe an der Urne ( § 68 Abs. 1 und 3 GPR).
 
 <sup>2</sup> Die Informationen werden auf den entsprechenden Wahl- und Abstimmungsunterlagen aufgedruckt, notfalls auf einem separaten Informationsblatt.
 
@@ -338,15 +353,7 @@ Die wahlleitende Behörde prüft, ob
 
 <sup>3</sup> Er enthält zudem ein einziges Feld für die Unterschrift der stimmberechtigten Person (§ 68 Abs. 1 und Abs. 3 und § 69 Abs. 1 lit. a GPR).
 
-###### § 31 Beiblatt bei kommunalen Wahlen
-
-<sup>1</sup> Wird für die Wahl eines Gemeindeorgans das Vorverfahren nach §§ 48–53 GPR durchgeführt und kommt es in der Folge weder zur stillen Wahl noch zum Einsatz gedruckter Wahlvorschläge, so kann die wahlleitende Behörde beschliessen, den Wahlunterlagen ein Beiblatt beizulegen. Auf dem Beiblatt werden die nach Ablauf der zweiten Frist definitiv Vorgeschlagenen aufgeführt.
-
-<sup>2</sup> Ist für die Wahl eines Gemeindeorgans kein Vorverfahren vorgesehen, so kann die wahlleitende Behörde den Einsatz eines Beiblatts beschliessen. Ist der Einsatz eines Beiblatts beschlossen oder in der Gemeindeordnung vorgeschrieben, setzt die wahlleitende Behörde mit der Anordnung der Wahl eine Frist von mindestens sieben Tagen an, innert der sich Personen melden können, die auf dem Beiblatt aufgeführt sein möchten. Die Personen geben die Angaben gemäss § 24 Abs. 1 und 2 bekannt. Die wahlleitende Behörde prüft diese Angaben nach § 25.[^3]
-
-<sup>3</sup> Auf dem Beiblatt werden die Namen der Kandidierenden in alphabetischer Reihenfolge geordnet und mit den Angaben gemäss § 26 Abs. 1 ergänzt.
-
-<sup>4</sup> Auf dem Beiblatt wird ausdrücklich erwähnt, dass dieses nicht als Wahlzettel verwendet werden darf und dass die Stimme auch andern wahlfähigen Personen gegeben werden kann.
+###### § 31[^19]
 
 ###### § 32 Wohnsitzwechsel
 
@@ -362,15 +369,15 @@ Wer während der letzten vier Wochen vor einem Urnengang den politischen Wohnsit
 
 ###### § 34 Stimmabgabe an der Urne
 
-<sup>1</sup> Die stimmberechtigte Person übergibt dem Mitglied des Wahlbüros den unterschriebenen Stimmrechtsausweis, lässt den Wahlzettel, soweit erforderlich, abstempeln und legt dann die Wahl- oder Stimmzettel in die Urne.[^10]
+<sup>1</sup> Die stimmberechtigte Person übergibt dem Mitglied des Wahlbüros den unterzeichneten Stimmrechtsausweis, lässt den Wahlzettel, soweit erforderlich, abstempeln und legt die Wahl- oder Stimmzettel in die Urne.[^14]
 
 <sup>2</sup> Die Mitglieder des Wahlbüros dürfen an der Urne keine Kenntnis vom Inhalt der Wahl- und Stimmzettel nehmen.
 
 <sup>3</sup> Diese Bestimmungen gelten auch für die Gemeindeangestellten gemäss § 15 Abs. 3 GPR anlässlich der vorzeitigen Stimmabgabe in der Gemeindekanzlei.
 
-###### § 35[^10] Stellvertretung
+###### § 35 Stellvertretung
 
-<sup>1</sup> Bei der stellvertretenden Stimmabgabe an der Urne nehmen die Mitglieder des Wahlbüros den Stimmrechtsausweis sowie die Wahl- und Stimmzettel der vertretenen Person nur entgegen, wenn diese den Stimmrechtsausweis unterschrieben hat.
+<sup>1</sup> Bei der stellvertretenden Stimmabgabe an der Urne nehmen die Mitglieder des Wahlbüros den Stimmrechtsausweis sowie die Wahl- und Stimmzettel der vertretenen Person nur entgegen, wenn diese den Stimmrechtsausweis unterzeichnet hat.[^14]
 
 <sup>2</sup> Die Vertreterin oder der Vertreter gibt den eigenen Stimmrechtsausweis ab.
 
@@ -382,14 +389,15 @@ Wer während der letzten vier Wochen vor einem Urnengang den politischen Wohnsit
 
 <sup>2</sup> Werden die Antwortkuverts ungeöffnet in die Urne gelegt, so wird deren Zahl täglich gezählt oder geschätzt und im Protokoll festgehalten.
 
-###### § 37 b. Mit Vorbearbeitung
+###### § 37[^14] b. Mit Vorprüfung
 
-<sup>1</sup> Bearbeiten Gemeindeangestellte die Antwortkuverts gemäss § 69 Abs. 2 und 3 GPR, so gehen sie wie folgt vor:
+<sup>1</sup> Die Gemeindeangestellten prüfen die Antwortkuverts gemäss § 69 a GPR. Dabei gilt:
 
-- a. Enthält das Antwortkuvert gleich viele unterschriebene Stimmrechtsausweise wie Stimmzettelkuverts, so werden letztere ungeöffnet in die Urne gelegt.
-- b. In allen andern Fällen und in Zweifelsfällen legen sie die Unterlagen in das Antwortkuvert zurück, verschliessen dieses und legen es in die Urne.
+- a. Enthält ein Antwortkuvert gleich viele oder weniger Stimmzettelkuverts als unterzeichnete Stimmrechtsausweise, sind die unterzeichneten Stimmrechtsausweise gültig und die Stimmzettelkuverts werden ungeöffnet in die Urne gelegt.
+- b. Andernfalls sind die Stimmrechtsausweise ungültig und die Stimmzettelkuverts werden ungeöffnet ausgeschieden.
+- c. In Zweifelsfällen werden die Unterlagen in das Antwortkuvert zurückgesteckt und dieses wird verschlossen in die Urne gelegt.
 
-<sup>2</sup> Sie halten täglich die Zahl der unterschriebenen und der nicht unterschriebenen Stimmrechtsausweise sowie der in die Urne gelegten Antwortkuverts fest.
+<sup>2</sup> Sie halten täglich die Zahl der gültigen und der ungültigen Stimmrechtsausweise sowie der in die Urne gelegten Antwortkuverts fest.
 
 ## 7. Auswertung der Wahl- und Stimmzettel
 
@@ -401,52 +409,63 @@ Wer während der letzten vier Wochen vor einem Urnengang den politischen Wohnsit
 
 <sup>3</sup> Bei kantonalen Wahlen werden die Entscheide nach Abs. 1 und 2 vom Statistischen Amt getroffen.[^10]
 
-###### § 39 Beginn der Bearbeitung und Auszählung
+###### § 39[^14] Beginn der Bearbeitung und Auszählung
 
-<sup>1</sup> Mit der Bearbeitung des Wahl- und Stimmmaterials darf das Wahlbüro erst am Wahl- oder Abstimmungstag beginnen, mit der Auszählung erst nach der Urnenschliessung. Die Direktion kann einen früheren Arbeitsbeginn bewilligen.[^10]
+<sup>1</sup> Das Wahlbüro kann mit der Bearbeitung des Wahl- und Stimmmaterials am Vortag des Wahl- oder Abstimmungstages beginnen. Die Auszählung darf erst nach der Urnenschliessung erfolgen.
 
-<sup>2</sup> Die Präsidentin oder der Präsident des Wahlbüros trifft Vorkehrungen, damit der Ausgang der Wahl oder Abstimmung nicht vor Schliessung der Urnen abgeschätzt werden kann.
+<sup>2</sup> Die Bearbeitung des Stimmmaterials am Vortag umfasst folgende Handlungen:
 
-<sup>3</sup> Die wahlleitende Behörde bzw. bei kantonalen Wahlen und Abstimmungen die Direktion bestimmt den Zeitpunkt, bis zu dem die Wahl- und Stimmzettel ausgewertet sein sollen. Die Qualität der Auswertung der Wahl- und Stimmzettel geht der Einhaltung der Zeitvorgabe vor.[^10]
+- a. Öffnen der Stimmzettelkuverts,
+- b. Trennen und Bündeln der einzelnen Stimm- und Wahlzettel nach Vorlagen bzw. Wahlen,
+- c. bei Mehrheitswahlen das Erfassen der Stimmen der Kandidierenden mit dem vom Kanton zur Verfügung gestellten Programm, aber ohne Auszählung der erfassten Stimmen,
+- d. bei Verhältniswahlen:
+  - 1. Trennen der Wahlzettel nach Listennummern sowie nach veränderten und unveränderten Listenwahlzetteln,
+  - 2. Bereinigen der veränderten Listenwahlzettel,
+  - 3. Erfassen der veränderten Listenwahlzettel mit dem vom Kanton zur Verfügung gestellten Programm.
 
-<sup>4</sup> Finden gleichzeitig Wahlen oder Abstimmungen auf der Ebene des Bundes, des Kantons, des Bezirks, des Kreises oder der Gemeinde statt, so werden die Wahl- und Stimmzettel in dieser Reihenfolge ausgewertet.
+<sup>3</sup> Die Präsidentin oder der Präsident des Wahlbüros trifft Vorkehrungen, damit der Ausgang der Wahl oder Abstimmung nicht vor Schliessung der Urnen abgeschätzt werden kann.
+
+<sup>4</sup> Die wahlleitende Behörde bzw. bei kantonalen Wahlen und Abstimmungen die Direktion bestimmt den Zeitpunkt, bis zu dem die Wahl- und Stimmzettel ausgewertet sein sollen. Die Qualität der Auswertung der Wahl- und Stimmzettel geht der Einhaltung der Zeitvorgabe vor.[^10]
+
+<sup>5</sup> Finden gleichzeitig Wahlen oder Abstimmungen auf der Ebene des Bundes, des Kantons, des Bezirks, des Kreises oder der Gemeinde statt, so werden die Wahl- und Stimmzettel in dieser Reihenfolge ausgewertet.
 
 ###### § 40 Wahrung des Stimmgeheimnisses
 
 Die Abläufe im Wahlbüro werden so festgelegt, dass das Stimmgeheimnis gewahrt bleibt.
 
-###### § 41 Bearbeitung der Stimmzettelkuverts
+###### § 41[^14] Vorgeprüfte Stimmzettelkuverts
 
-Stimmzettelkuverts, die von den Gemeindeangestellten im Rahmen der Vorbearbeitung nach § 37 in die Urne gelegt worden sind, werden gemäss § 42 lit. a und b weiterbearbeitet.
+Stimmzettelkuverts, die von den Gemeindeangestellten im Rahmen der Vorprüfung nach § 37 in die Urne gelegt worden sind, werden gemäss § 43 weiterbearbeitet.
 
-###### § 42 Bearbeitung der Antwortkuverts – a. Gleich viele Ausweise wie Stimmzettelkuverts
+###### § 42[^14] Bearbeitung der Antwortkuverts
 
-Enthält ein von den Gemeindeangestellten in die Urne gelegtes Antwortkuvert gleich viele unterschriebene Stimmrechtsausweise wie Stimmzettelkuverts, so wird der Inhalt jedes Stimmzettelkuverts wie folgt behandelt:
+<sup>1</sup> Enthält ein Antwortkuvert gleich viele oder weniger Stimmzettelkuverts als unterzeichnete Stimmrechtsausweise, sind die unterzeichneten Stimmrechtsausweise gültig. Das Wahlbüro bearbeitet den Inhalt der Stimmzettelkuverts gemäss § 43 weiter.
 
-- a. Enthält das Stimmzettelkuvert zur gleichen Sache nur einen Wahl- oder Stimmzettel, gilt dieser als gültig eingelegt.
-- b. Enthält es zur gleichen Sache mehrere Wahl- oder Stimmzettel, so gilt Folgendes:
-  - 1. Lauten die Zettel gleich, so gilt einer von ihnen als gültig eingelegt. Die restlichen werden mit «ungültig eingelegt» bezeichnet.
-  - 2. Lauten die Zettel nicht gleich, so werden alle mit «ungültig eingelegt» bezeichnet.
+<sup>2</sup> Andernfalls sind die Stimmrechtsausweise ungültig und die Stimmzettelkuverts werden ungeöffnet ausgeschieden.
 
-###### § 43 b. Weniger Ausweise als Stimmzettelkuverts
+###### § 43[^14] Bearbeitung der Stimmzettelkuverts
 
-Enthält das Antwortkuvert weniger unterschriebene Stimmrechtsausweise als Stimmzettelkuverts, so werden sämtliche Wahl- und Stimmzettel mit «ungültig eingelegt» bezeichnet.
+<sup>1</sup> Enthält ein Stimmzettelkuvert zur gleichen Sache nur einen Wahl- oder Stimmzettel, ist dieser gültig.
 
-###### § 44 c. Mehr Ausweise als Stimmzettelkuverts
+<sup>2</sup> Enthält ein Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel, wird gemäss § 72 Abs. 2 GPR wie folgt gezählt:
 
-Enthält das Antwortkuvert mehr unterschriebene Stimmrechtsausweise als Stimmzettelkuverts, wird der Inhalt aller Stimmzettelkuverts mit Blick auf jede Abstimmungsvorlage und jeden Wahlgang wie folgt behandelt:
+- a. Lauten die Zettel gleich, ist einer von ihnen gültig. Die restlichen sind überzählig.
+- b. Lauten die Zettel nicht gleich, ist einer von ihnen ungültig. Die restlichen sind überzählig.
 
-- a. Liegen gleich viele oder mehr Stimmrechtsausweise als Wahl- oder Stimmzettel vor, gelten alle Zettel als gültig eingelegt.
-- b. Liegen weniger Stimmrechtsausweise als Wahl- oder Stimmzettel vor, so gilt Folgendes:
-  - 1. Lauten die Stimm- oder Wahlzettel gleich, gelten so viele als gültig eingelegt als Stimmrechtsausweise vorhanden sind. Die restlichen werden mit «ungültig eingelegt» bezeichnet.
-  - 2. Lauten die Stimm- oder Wahlzettel nicht gleich, werden alle mit «ungültig eingelegt» bezeichnet.
+<sup>3</sup> Die Ungültigkeitsgründe gemäss §§ 72 Abs. 1 und 98 Abs. 1 GPR bleiben vorbehalten.
 
-###### § 45 Stempelung bei gedruckten Wahlzetteln
+###### § 44[^19]
 
-Standen für eine bestimmte Wahl mehrere gedruckte Wahlzettel zur Verfügung, so werden
+###### § 45[^14] Stempelung bei gedruckten Wahlzetteln
 
-- a. die brieflich eingegangenen, gültig eingelegten Wahlzettel mit einem Kontrollstempel versehen;
-- b. die in die Urne gelegten Wahlzettel, die keinen entsprechenden Kontrollstempel aufweisen, mit «ungültig eingelegt» bezeichnet.
+<sup>1</sup> Standen für eine bestimmte Wahl mehrere gedruckte Wahlzettel zur Verfügung, wird ein Wahlzettel mit einem Kontrollstempel versehen:
+
+- a. bei der Stimmabgabe an der Urne, vor dem Einwurf in die Urne,
+- b. bei der brieflichen Stimmabgabe, nach der Bearbeitung des Stimmzettelkuverts.
+
+<sup>2</sup> Weist ein Wahlzettel bei der Auszählung keinen Kontrollstempel auf, ist der Wahlzettel ungültig.
+
+<sup>3</sup> Enthält bei der brieflichen Stimmabgabe ein Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel ohne Kontrollstempel, ist einer von ihnen ungültig. Die restlichen sind überzählig.
 
 ###### § 46 Zählung bei Mehrheitswahlen
 
@@ -455,20 +474,15 @@ Ist eine Person vor dem Wahlgang öffentlich zur Wahl vorgeschlagen worden, so w
 - a. auch auf eine andere, nicht vorgeschlagene Person zutreffen, oder
 - b. ungenau sind, aber kein begründeter Zweifel darüber besteht, dass die Stimme der vorgeschlagenen Person zukommen soll.
 
-###### § 47 Protokoll
+###### § 47[^14] Protokoll
 
-<sup>1</sup> Das Protokoll des Wahlbüros oder des Stimmkreises nennt
+<sup>1</sup> Das Protokoll des Wahlbüros oder des Stimmkreises nennt a.[^8] die Zahl der Stimmberechtigten,
 
-- a. [^8] die Zahl der Stimmberechtigten,
 - b. die Zahl der Stimmenden, gebildet aus der Summe:
   - 1. der an der Urne abgegebenen Stimmrechtsausweise,
-  - 2. der brieflich eingegangenen unterschriebenen oder nicht unterschriebenen Stimmrechtsausweise,
-  - 3. der brieflich eingegangenen Antwortkuverts ohne Stimmrechtsausweis.
+  - 2. der brieflich eingegangenen, gültigen und ungültigen Stimmrechtsausweise.
 
-<sup>2</sup> Für jede Abstimmungsvorlage und für jeden Wahlgang nennt das Protokoll ferner:
-
-- a. die Zahl der eingegangenen Wahl- oder Stimmzettel und davon die Zahl der gültig eingelegten und der ungültig eingelegten Zettel,
-- b. unter den gültig eingelegten Wahl- oder Stimmzetteln: die Zahl der gültigen, der ungültigen und der leeren Zettel.
+<sup>2</sup> Für jede Abstimmungsvorlage und für jeden Wahlgang nennt das Protokoll ferner die Zahl der eingegangenen Wahl- oder Stimmzettel und davon die Zahl der ungültigen, der leeren und der gültigen Zettel.
 
 <sup>3</sup> Bei einer Abstimmung nennt das Protokoll ferner unter der Zahl der gültigen Stimmzettel:
 
@@ -514,7 +528,7 @@ Ist eine Person vor dem Wahlgang öffentlich zur Wahl vorgeschlagen worden, so w
 
 ###### § 50 Auswertungs- und Ergebnisprotokoll
 
-<sup>1</sup> Hat die wahlleitende Behörde die Ermittlung des Ergebnisses einer kommunalen Wahl oder Abstimmung dem Wahlbüro übertragen (§ 75 Abs. 4 GPR), so können die Protokollangaben gemäss § 47 dieser Verordnung und die Ergebnisse der Wahl oder Abstimmung (§ 80 GPR) in einem einzigen Protokoll festgehalten werden.
+<sup>1</sup> Hat die wahlleitende Behörde die Ermittlung des Ergebnisses einer kommunalen Wahl oder Abstimmung dem Wahlbüro übertragen (§ 75 Abs. 5 GPR), können die Protokollangaben gemäss § 47 dieser Verordnung und die Ergebnisse der Wahl oder Abstimmung (§ 80 GPR) in einem einzigen Protokoll festgehalten werden.[^14]
 
 <sup>2</sup> Es gelten die Formvorschriften von § 74 Abs. 2 GPR.
 
@@ -524,25 +538,24 @@ Ist eine Person vor dem Wahlgang öffentlich zur Wahl vorgeschlagen worden, so w
 
 Die vorstehenden Vorschriften über Mehrheitswahlen gelten auch für die Wahl des Kantonsrates, soweit das Gesetz oder die nachfolgenden Bestimmungen nichts Abweichendes regeln.
 
-###### § 52[^10] Mehrfachkandidaturen
+###### § 52[^14] Mehrfachkandidaturen
 
-Personen, deren Name auf mehreren Wahlvorschlägen verschiedener Wahlkreise steht, werden auf allen Wahlvorschlägen gestrichen, es sei denn, sie entscheiden sich auf Nachfrage des Statistischen Amtes für einen der Wahlvorschläge.
+Eine Person darf nur auf einem Wahlvorschlag zur Wahl vorgeschlagen werden. Andernfalls entfernt das Statistische Amt ihren Namen von allen Wahlvorschlägen.
 
-###### § 53 Listen
+###### § 53[^14] Listen
 
-Die Angaben auf den Listen entsprechen jenen auf gedruckten Wahlvorschlägen (§ 26 Abs. 1). Die Parteizugehörigkeit wird nicht erwähnt.
+Die Angaben auf den Listen entsprechen jenen auf den gedruckten Wahlzetteln gemäss § 26 Abs. 1. Die Parteizugehörigkeit wird nicht erwähnt.
 
 ###### § 54 Zusammenstellung der Kandidierenden
 
-<sup>1</sup> Die Kreiswahlvorsteherschaft stellt die Namen der Personen, die auf den Listen des Wahlkreises genannt sind, in alphabetischer Reihenfolge zusammen, unter Angabe der Listenbezeichnung und der Listennummer.
+<sup>1</sup> Das Statistische Amt stellt die Namen der Personen, die auf den Listen des Wahlkreises genannt sind, in alphabetischer Reihenfolge zusammen, unter Angabe der Listenbezeichnung und der Listennummer.[^14]
 
 <sup>2</sup> Sie macht die Zusammenstellung den Wahlbüros der Gemeinden bekannt.
 
 ###### § 55 Listengruppen
 
-<sup>1</sup> Listen werden als Listengruppe behandelt, wenn
+<sup>1</sup> Listen werden als Listengruppe behandelt, wenn a.[^10] die Vertreterinnen oder Vertreter der Unterzeichnenden der Listen eine entsprechende schriftliche Erklärung gegenüber dem Statistischen Amt abgegeben haben,
 
-- a. [^10] die Vertreterinnen oder Vertreter der Unterzeichnenden der Listen eine entsprechende schriftliche Erklärung gegenüber dem Statistischen Amt abgegeben haben,
 - b. sämtliche Listen aus verschiedenen Wahlkreisen stammen,
 - c. die Listen die gleiche Bezeichnung tragen.
 
@@ -560,17 +573,19 @@ Die Angaben auf den Listen entsprechen jenen auf gedruckten Wahlvorschlägen (§
 
 <sup>2</sup> Enthält ein Wahlzettel ausschliesslich Zusatzstimmen, ist er ungültig.
 
+<sup>3</sup> Bei fehlender oder ersatzlos gestrichener Listenbezeichnung und Listennummer zählen die leeren Linien als leere Stimmen.[^13]
+
 ###### § 57 Protokoll
 
-<sup>1</sup> Das Protokoll des Wahlbüros oder des Stimmkreises nennt
+<sup>1</sup> Das Protokoll des Wahlbüros oder des Stimmkreises nennt[^14]
 
 - a. die Zahl der Stimmberechtigten und der Stimmenden gemäss § 47 Abs. 1,
-- b. die Zahl der eingegangenen Wahlzettel und davon die Zahl der gültig eingelegten und der ungültig eingelegten Zettel,
-- c. unter den gültig eingelegten Wahlzetteln: die Zahl der gültigen und der ungültigen Zettel,
-- d. unter den gültigen Wahlzetteln:
+- b. die Zahl der eingegangenen Wahlzettel und davon die Zahl der ungültigen und der gültigen Zettel,
+- c. unter den gültigen Wahlzetteln:
   - 1. die Zahl der Stimmen, die jede kandidierende Person erhalten hat (Kandidatenstimmen),
   - 2. die Zahl der Zusatzstimmen jeder Liste,
   - 3. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
+- d. die Zahl der leeren Stimmen.
 
 <sup>2</sup> Das Protokoll gibt ferner Aufschluss über
 
@@ -590,13 +605,13 @@ Die Direktion veröffentlicht:
 
 ## 10. Weitere Wahlen
 
-###### § 59[^15][^18] Ständerat
+###### § 59[^16][^20] Ständerat
 
 Der Versand des Stimmmaterials an Auslandschweizerinnen und Auslandschweizer und deren Stimmabgabe an der Urne richten sich nach Art. 12 und 13 der Auslandschweizerverordnung vom 7. Oktober 2015[^12].
 
-###### § 60 Nationalrat
+###### § 60[^14] Nationalrat
 
-Die Bereinigungsfrist gemäss Art. 29 Abs. 4 des Bundesgesetzes über die politischen Rechte endet am dritten Montag nach dem Schlusstermin für die Wahlanmeldung gemäss § 110 GPR.
+Die Bereinigungsfrist gemäss Art. 29 Abs. 4 des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte[^5] endet am zweiten Montag nach dem Schlusstermin für die Wahlanmeldung gemäss § 110 GPR.
 
 # III. Teil: Kantonale Initiativen
 
@@ -652,15 +667,15 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 ###### § 65c[^10] Information und Terminplanung
 
-<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^16]).
+<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^17]).
 
 <sup>2</sup> Die Direktion der Justiz und des Innern teilt der Staatskanzlei die Einreichung der Unterschriftenlisten für eine Volksinitiative mit.
 
 <sup>3</sup> Die Staatskanzlei erstellt für jede eingereichte Volksinitiative eine Terminplanung und führt sie laufend nach. Sie setzt die zuständige Direktion über die Terminplanung in Kenntnis. Diese ist öffentlich einsehbar.
 
-<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^16].
+<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^17].
 
-§§ 65 d–65 f.[^19]
+§§ 65 d–65 f.[^21]
 
 ###### § 66 Rückzug der Volksinitiative
 
@@ -676,11 +691,11 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 <sup>1</sup> Bei Einzelinitiativen lässt die Geschäftsleitung des Kantonsrates prüfen, ob wenigstens eine Urheberin oder ein Urheber im Kanton stimmberechtigt ist.
 
-<sup>2</sup> Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 c GPR sinngemäss.[^20]
+<sup>2</sup> Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 c GPR sinngemäss.[^22]
 
 # IV. Teil: Kantonales Referendum
 
-###### § 68[^21]
+###### § 68[^23]
 
 <sup>1</sup> Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
 
@@ -688,7 +703,7 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 <sup>3</sup> Referenden können nicht zurückgezogen werden.
 
-# V. Teil: Volksinitiativen in Zweckverbänden[^22]
+# V. Teil: Volksinitiativen in Zweckverbänden[^24]
 
 ###### § 69[^3] Zweckverbände ohne Delegiertenversammlung – a. Vorbereitung und Zustandekommen
 
@@ -705,43 +720,43 @@ Für die Vorbereitung und das Zustandekommen von Volksinitiativen gelten §§ 12
 
 <sup>2</sup> In dem Umfang, in dem der Verbandsvorstand die Initiative für gültig hält, unterbreitet er sie den Stimmberechtigten innert zwölf Monaten nach ihrer Einreichung zur Abstimmung an der Urne.
 
-<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 b GPR.[^23]
+<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 b GPR.[^25]
 
-###### § 71[^19][^22] c. Rückzug
+###### § 71[^21][^24] c. Rückzug
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an den Verbandsvorstand zurückziehen.
 
 <sup>2</sup> Der Rückzug ist nicht mehr möglich, nachdem der Verbandsvorstand die Urnenabstimmung angeordnet hat.
 
-###### § 72[^22] d. Umsetzung von allgemeinen Anregungen
+###### § 72[^24] d. Umsetzung von allgemeinen Anregungen
 
 Wird die Volksinitiative oder der Gegenvorschlag in der Form der allgemeinen Anregung von den Stimmberechtigten angenommen, arbeitet der Verbandsvorstand eine Umsetzungsvorlage aus und bringt sie innert 18 Monaten nach der ersten Abstimmung zur Abstimmung.
 
 ###### § 73 Zweckverbände mit Delegiertenversammlung
 
-Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 e GPR unter Beachtung folgender Besonderheiten[^23]:
+Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 e GPR unter Beachtung folgender Besonderheiten[^25]:
 
 - a. An die Stelle des Regierungsrates oder der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
 - b. An die Stelle des Amtsblattes tritt das Publikationsorgan des Zweckverbands.
 - c. Das Referendum richtet sich nach § 159 Abs. 1 und 2 GPR.
 
-# VI.[^24] Teil: Straf- und Schlussbestimmungen[^10]
+# VI.[^26] Teil: Straf- und Schlussbestimmungen[^10]
 
-###### § 74[^17][^24] Strafbestimmung
+###### § 74[^27][^26] Strafbestimmung
 
 Wer eine stimmberechtigte Person durch Vorspiegelung oder Unterdrückung von Tatsachen dazu veranlasst, einen Wahlvorschlag oder eine Unterschriftenliste für eine Volksinitiative oder ein Volksreferendum zu unterzeichnen, wird mit Busse bestraft.
 
-###### § 75[^24] Aufhebung bisherigen Rechts
+###### § 75[^26] Aufhebung bisherigen Rechts
 
 Die Verordnung über die Wahlen und Abstimmungen vom 2. Mai 1984 wird aufgehoben.
 
-###### § 76[^24] Inkrafttreten
+###### § 76[^26] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 # Übergangsbestimmungen zur Änderung vom 16. April 2014
 
-(OS 69, 273)[^25]
+(OS 69, 273)[^28]
 
 <sup>1</sup> Die Gemeinden übergeben der Stadt Zürich die Daten und Akten, die zur Führung des zentralen Stimmregisters für Auslandschweizerinnen und Auslandschweizer notwendig sind, gemäss Anweisungen des Statistischen Amtes.
 
@@ -761,18 +776,21 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^10]: Fassung gemäss RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
 [^11]: SR 195.1.
 [^12]: SR 195.11.
-[^13]: LS 180.1.
-[^14]: Fassung gemäss RRB vom 20. Dezember 2017 (OS 73, 123; ABl 2018-01-12). In Kraft seit 1. April 2018.
-[^15]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^16]: LS 101.
-[^17]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^18]: Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22). In Kraft seit 1. Januar 2018.
-[^19]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^20]: Fassung gemäss Berichtigung vom 24. April 2019 (OS 74, 171). In Kraft seit 24. April 2019.
-[^21]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
-[^22]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^23]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In Kraft seit 1. April 2018.
-[^24]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^25]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
-[^26]: Obsolet.
-[^27]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
+[^13]: Eingefügt durch RRB vom 31. August 2022 (OS 77, 413; ABl 2022-09-02). In Kraft seit 1. Oktober 2022.
+[^14]: Fassung gemäss RRB vom 31. August 2022 (OS 77, 413; ABl 2022-09-02). In Kraft seit 1. Oktober 2022.
+[^15]: LS 180.1.
+[^16]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^17]: LS 101.
+[^18]: Fassung gemäss RRB vom 20. Dezember 2017 (OS 73, 123; ABl 2018-01-12). In Kraft seit 1. April 2018.
+[^19]: Aufgehoben durch RRB vom 31. August 2022 (OS 77, 413; ABl 2022-09-02). In Kraft seit 1. Oktober 2022.
+[^20]: Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22). In Kraft seit 1. Januar 2018.
+[^21]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
+[^22]: Fassung gemäss Berichtigung vom 24. April 2019 (OS 74, 171). In Kraft seit 24. April 2019.
+[^23]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
+[^24]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^25]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In Kraft seit 1. April 2018.
+[^26]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^27]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
+[^28]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
+[^29]: Obsolet.
+[^30]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
