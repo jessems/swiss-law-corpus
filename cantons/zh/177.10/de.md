@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Personalgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211905/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ sehen ist.
 2 Aufsichtsbehörden sind der Regierungsrat und die Vorsteherinnen und Vorsteher seiner Direktionen, die Staatsschreiberin oder der
 Staatsschreiber, das Obergericht, das Verwaltungsgericht, das Sozialversicherungsgericht, die Ombudsperson, die Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.15
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 1
 
@@ -125,7 +125,7 @@ weise über die berufliche Ausbildung und die bisherige Tätigkeit vorzulegen.
 und zusätzliche Personendaten einholen, soweit dies für die Beurteilung der Eignung, der Leistung und des Verhaltens erforderlich ist.
 3 Der Regierungsrat regelt die Einzelheiten.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 3
 
@@ -232,7 +232,7 @@ ab dem 3. Dienstjahr sechs Monate. Der Regierungsrat bezeichnet die
 entsprechenden Funktionen.
 3 Vorbehalten bleibt im Einzelfall die Abkürzung oder Verlängerung der Kündigungsfrist im gegenseitigen Einvernehmen.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 5
 
@@ -265,14 +265,10 @@ mit der Leistung
 oder mit dem
 Verhalten
 
-§ 19.10 1 Bevor die Anstellungsbehörde eine Kündigung aufgrund
-mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht,
-räumt sie der oder dem Angestellten eine angemessene Bewährungsfrist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann
-ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren Zweck
-nicht erfüllen kann.
-2 Vorwürfe, die zu einer Kündigung Anlass geben, müssen durch
-eine Mitarbeiterbeurteilung oder durch ein gleichwertiges Verfahren
-belegt werden.
+§ 19.23 Bevor die Anstellungsbehörde eine Kündigung aufgrund
+mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht, erfolgt eine schriftliche Mahnung. Diese ist verbunden mit einer Frist zur
+Verbesserung von längstens drei Monaten. Wenn feststeht, dass die
+Frist ihren Zweck nicht erfüllen wird, kann darauf verzichtet werden.
 
 3. Kündigung
 zur Unzeit
@@ -297,6 +293,10 @@ Gründen
 
 § 22. 1 Das Arbeitsverhältnis kann aus wichtigen Gründen beidseitig ohne Einhaltung von Fristen jederzeit aufgelöst werden. Die
 Auflösung erfolgt schriftlich und mit Begründung.
+2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses
+nicht zumutbar ist.
+3 Bei vom Volk gewählten Angestellten ist die Aufsichtsbehörde
+zuständig.
 
 6
 
@@ -304,10 +304,6 @@ Personalgesetz (PG)
 
 177.10
 
-2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses
-nicht zumutbar ist.
-3 Bei vom Volk gewählten Angestellten ist die Aufsichtsbehörde
-zuständig.
 4 Tatbestand und Rechtsfolgen der fristlosen Auflösung richten sich
 nach den Bestimmungen des Obligationenrechts7. Eine Abfindung nach
 § 26 bleibt vorbehalten.
@@ -340,7 +336,10 @@ im Falle einer betrieblichen Restrukturierung nach Vollendung des
 d. Die Entlassung ist nicht auf ein Verschulden der oder des Angestellten zurückzuführen.
 e. Den Angestellten kann keine zumutbare Stelle angeboten oder vermittelt werden.
 2 Die Fristen und Termine gemäss § 17 gelten sinngemäss.
-1. 1. 22 - 115
+3 Eine Entlassung altershalber kann nur einmal erfolgen. Sie ist in
+zwei Schritten möglich.
+
+1. 10. 22 - 118
 
 7
 
@@ -348,8 +347,6 @@ e. Den Angestellten kann keine zumutbare Stelle angeboten oder vermittelt werden
 
 Personalgesetz (PG)
 
-3 Eine Entlassung altershalber kann nur einmal erfolgen. Sie ist in
-zwei Schritten möglich.
 4 Die mit der Entlassung altershalber verbundenen vorsorgerechtlichen Leistungen richten sich nach dem Reglement der Vorsorgeeinrichtung.
 5 Die Auflösung des Arbeitsverhältnisses in gegenseitigem Einvernehmen sowie die Nichtwiederwahl von Personen, die durch die
 Stimmberechtigten oder den Kantonsrat gewählt sind, werden unter
@@ -389,15 +386,15 @@ oder bei weniger als fünf Dienstjahren ausbezahlt werden.
 3 Kein Anspruch auf Abfindung besteht bei Beendigung des Arbeitsverhältnisses wegen Kündigung durch die Angestellte oder den Angestellten, wegen Ablauf der Amtsdauer, bei Entlassung gewählter
 Angestellter auf eigenes Gesuch sowie bei Beendigung des Arbeitsverhältnisses nach dem 65. Altersjahr und gemäss § 16 lit. b, c, e, f, h
 und i.17
+
 8
 
 Personalgesetz (PG)
 
 177.10
 
-4 Der Regierungsrat regelt die Festsetzung der Abfindung und
-bestimmt einen nach dem Alter abgestuften Rahmen als Richtlinie.
-Die Abfindung beträgt höchstens fünfzehn Monatslöhne.
+4 Der Regierungsrat regelt die Festsetzung der Abfindung und bestimmt einen nach dem Alter abgestuften Rahmen als Richtlinie. Die
+Abfindung beträgt höchstens neun Monatslöhne.23
 5 Die Abfindung wird nach den Umständen des Einzelfalles festgelegt. Angemessen berücksichtigt werden insbesondere die persönlichen Verhältnisse und die Arbeitsmarktchancen, die Dienstzeit und
 der Kündigungsgrund. Angestellten, die während der Abfindungsdauer
 neues Einkommen erzielen, wird die Abfindung angemessen gekürzt.
@@ -428,7 +425,7 @@ b. ein längerer Arbeitsweg und eine Herabsetzung des Bruttogehalts
 aufgrund der persönlichen Verhältnisse der oder des Angestellten
 vertretbar sind.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 9
 
@@ -521,7 +518,7 @@ III. Rechte und Pflichten der Angestellten
 A. Rechte
 § 39. 1 Der Kanton17 achtet die Persönlichkeit der Angestellten Schutz der
 und schützt sie. Er nimmt auf deren Gesundheit gebührend Rücksicht. Persönlichkeit
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 11
 
@@ -618,7 +615,7 @@ Arbeitszeugnis
 über die Art und die Dauer des Arbeitsverhältnisses sowie über ihre
 Leistungen und ihr Verhalten Auskunft gibt.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 13
 
@@ -706,7 +703,7 @@ b. aus dienstrechtlichen Gründen.
 3 Mit der Durchführung einer vertrauensärztlichen Untersuchung
 aus dienstrechtlichen Gründen kann die zuständige Vorsorgeeinrichtung oder eine andere Stelle schriftlich beauftragt werden.16
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 15
 
@@ -790,7 +787,7 @@ In Kraft seit 1. Juli 1999 (OS 55, 62).
 seit 1. Januar 2006.
 2
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 17
 
@@ -828,5 +825,7 @@ Kraft seit 1. Mai 2015.
 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
 22 Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021
 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+23 Fassung gemäss G vom 14. Dezember 2020 (OS 77, 393; ABl 2020-07-10). In
+Kraft seit 1. Oktober 2022.
 
 18
