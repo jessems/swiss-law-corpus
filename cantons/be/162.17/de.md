@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.17"
 title: "Reglement über die Delegation von Personalbefugnissen des Obergerichts"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/133855/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23897"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement
 über die Delegation von Personalbefugnissen des Obergerichts (DelR
 OG)
-vom 30.01.2015 (Stand 01.04.2015)
+vom 30.01.2015 (Stand 01.10.2022)
 
 Das Obergericht des Kantons Bern,
 gestützt auf Artikel 19 Absatz 3 des Personalgesetzes vom 16. September
@@ -42,26 +42,23 @@ die regionalen Schlichtungsbehörden.
 2
 Die durch übergeordnetes Recht zugewiesenen Personalbefugnisse werden
 durch dieses Reglement nicht berührt.
+Das Obergericht kann Weisungen bezüglich der delegierten Personalbefugnisse erlassen.
 3
 
-Das Obergericht kann Weisungen bezüglich der delegierten Personalbefugnisse erlassen.
 Art. 2
 Anstellungsbehörde
 1
 Die Geschäftsleitung des Obergerichts ist zuständig für die Anstellung des
 Personals am Obergericht, soweit nicht Behördenmitglieder betroffen sind.
 
-1)
-
 BSG 153.01
 BSG 161.16
 * Änderungstabellen am Schluss des Erlasses
 15-28
+1)
 2)
 
 162.17
-
-2
 
 2
 
@@ -70,6 +67,8 @@ Gerichtsbehörden gemäss dem für diese geltenden Geschäftsreglement sind
 innerhalb des von der Justizleitung genehmigten Stellenplans und Voranschlags zuständig für die Anstellung der Mitarbeiterinnen und Mitarbeiter in ihrem Zuständigkeitsbereich, soweit nicht Behördenmitglieder betroffen sind. Anstellungen, welche über den bewilligten Stellenplan oder Voranschlag hinaus
 gehen, benötigen die Zustimmung der Geschäftsleitung des Obergerichts oder
 der Justizleitung.
+2
+
 Art. 3
 Zuweisung der Befugnisse
 1
@@ -84,32 +83,33 @@ Art. 4
 Zusätzliche Personalbefugnisse der erstinstanzlichen Gerichtsbehörden
 1
 Die erstinstanzlichen Gerichtsbehörden sind bezüglich ihrer Mitarbeiterinnen
-und Mitarbeiter zudem zuständig für
+und Mitarbeiter zudem zuständig für *
 a
-b
-c
-d
-e
-f
-g
-h
-i
-k
-1)
 
 die Festlegung des Orts, an dem die Arbeit tatsächlich geleistet wird (Art.
 8 Abs. 2 der Personalverordnung vom 18. Mai 2005 [PV] 1));
+b
 die Anrechnung des Arbeitswegs an die Arbeitszeit, sofern Entschädigungen gemäss Artikel 27 PV ausgerichtet werden (Art. 28 PV);
+c
 die Festlegung des Anfangsgehalts mit Zustimmung der Generalsekretärin oder des Generalsekretärs (Art. 38 Abs. 1 PV);
-die Bewilligung eines bezahlten Urlaubs für eine ärztlich verordnete Badeoder Erholungskur (Art. 59 PV);
+d* …
+e
 die Abgabe der Soldmeldekarten (Art. 72 PV);
+f
 die Ausrichtung von Leistungsprämien (Art. 85 ff. PV);
+g
 den Entscheid über Gesuche um Umwandlung der Treueprämie in Entgelt
 (Art. 99 PV);
+h
 die Bewilligung zur dienstlichen Benützung von privaten Motorfahrzeugen
 (Art. 113 Abs. 1 PV);
+i
 die Anordnung von Pikettdienst (Art. 84f PV);
+k
 die Bewilligung von unbezahltem Urlaub (Art. 157 Abs. 1 PV).
+
+1)
+
 BSG 153.011.1
 
 3
@@ -118,10 +118,11 @@ BSG 153.011.1
 
 Art. 5
 
-Regelung für Behördenmitglieder, Nebenbeschäftigung und öffentliche Ämter
+Bewilligung von bezahltem Urlaub für die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes *
 1
-Die Geschäftsleitung des Obergerichts ist bezüglich Behördenmitglieder der
-erstinstanzlichen Gerichtsbehörden zuständig für die Gewährung von Urlaubstagen für die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes.
+Die Geschäftsleitung des Obergerichts ist zuständig für die Bewilligung von
+bezahltem Urlaub für die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes von Mitarbeiterinnen und Mitarbeitern (Behördenmitglieder
+und Angestellte) der erstinstanzlichen Gerichtsbehörden. *
 Art. 6
 Inkrafttreten und Publikation
 1
@@ -143,18 +144,38 @@ Die Generalsekretärin: Arioli
 Änderungstabelle - nach Beschluss
 Beschluss
 30.01.2015
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
 
 Inkrafttreten
 01.04.2015
+01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
 
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 4 Abs. 1, d
+Art. 5
+Art. 5 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 15-28
+22-084
+22-084
+22-084
+22-084
 
 5
 
@@ -163,15 +184,35 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 4 Abs. 1, d
+Art. 5
+Art. 5 Abs. 1
 
 Beschluss
 30.01.2015
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
 
 Inkrafttreten
 01.04.2015
+01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 15-28
+22-084
+22-084
+22-084
+22-084
