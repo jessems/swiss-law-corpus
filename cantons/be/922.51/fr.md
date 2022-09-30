@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.51"
 title: "Verordnung über die Verhütung und Entschädigung von Wildschäden"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/100263/fr"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19565"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 concernant la prévention et l'indemnisation des dommages causés par la
 faune sauvage * (Ordonnance sur les dommages causés par la faune
 sauvage; ODFS)
-du 22.11.1995 (état au 01.01.2010)
+du 22.11.1995 (état au 01.10.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 34 de la loi du 25 mars 2002 sur la chasse et la protection de la
@@ -28,25 +28,31 @@ arrête:
 1 Prévention
 Art. 1 *
 
-Conseils, remise de produits de protection et tir d’animaux
-sauvages
+Conseils, remise de produits de protection et tir d’animaux sauvages
 1
-L’Inspection de la chasse conseille gratuitement la population, en particulier
-les personnes actives dans l’agriculture et la sylviculture, en matière de
-mesures de prévention des dommages causés par la faune sauvage.
+L'Office de l'agriculture et de la nature (OAN) conseille gratuitement la population, en particulier les personnes actives dans l’agriculture et la sylviculture,
+en matière de mesures de prévention des dommages causés par la faune sauvage. *
 2
 
-Elle peut, à des fins de prévention des dommages causés par la faune
-sauvage, remettre gratuitement des produits de protection et ordonne le tir de
-certains animaux qui causent des dommages importants.
-3
-
+L'Inspection de la chasse peut, à des fins de prévention des dommages causés par la faune sauvage, remettre gratuitement des produits de protection et
+ordonne le tir de certains animaux qui causent des dommages importants. *
 La remise gratuite de produits de protection aux exploitants et exploitantes de
 forêts se fait exclusivement en faveur d’essences en station.
+3
+
 4
 
-En forêt, les mesures selon l’alinéa 2 sont prises de concert avec les
-forestiers de triage et forestières de triage compétents.
+En forêt, les mesures selon l’alinéa 2 sont prises de concert avec les forestiers de triage et forestières de triage compétents.
+
+RSB 922.11
+* Tableaux des modifications à la fin du document
+96-2
+1)
+
+922.51
+
+2
+
 Art. 2
 Contributions
 1
@@ -55,15 +61,6 @@ Fonds pour les dommages causés par la faune sauvage pour des mesures de
 prévention plus étendues, notamment en vue de la prévention de dommages
 dans les exploitations d'horticulteurs ou d'horticultrices, dans les pépinières
 ainsi que dans les forêts. *
-1)
-
-RSB 922.11
-* Tableaux des modifications à la fin du document
-96-2
-
-922.51
-
-2
 
 2 Indemnisation
 Art. 3
@@ -79,19 +76,14 @@ sauvage. *
 Ne sont pas réparés
 
 a
-b*
-
 les dommages mineurs dont l'estimation ne dépasse pas 100 francs;
-les dommages causés par des animaux contre lesquels la défense
-personnelle est autorisée conformément à l'article 8 de l’ordonnance du
-26 février 2003 sur la chasse (OCh)1);
+b * les dommages causés par des animaux contre lesquels la défense personnelle est autorisée conformément à l'article 8 de l’ordonnance du 26
+février 2003 sur la chasse (OCh)1);
 c* …
 d
-les dommages dont l'importance et la cause ne peuvent plus être
-constatés;
+les dommages dont l'importance et la cause ne peuvent plus être constatés;
 e
-les dommages causés dans les exploitations d'horticulteurs ou
-d'horticultrices et dans les pépinières;
+les dommages causés dans les exploitations d'horticulteurs ou d'horticultrices et dans les pépinières;
 f
 les dommages causés aux arbres fruitiers et aux espèces d'arbres non
 conformes à la station;
@@ -109,13 +101,6 @@ répétés causés également par des animaux dont la chasse est interdite. *
 
 Les dommages causés par le lynx, le castor, la loutre, l'aigle, l'ours ou le loup,
 doivent apparaître séparément. *
-Art. 4
-Organes d'estimation
-1
-L’estimation des dommages causés par la faune sauvage est effectuée par
-les gardes-faune cantonaux. En forêt, l’estimation est effectuée de concert
-avec les forestiers de triage et forestières de triage compétents. *
-
 1)
 
 RSB 922.111
@@ -124,6 +109,12 @@ RSB 922.111
 
 922.51
 
+Art. 4
+Organes d'estimation
+1
+L’estimation des dommages causés par la faune sauvage est effectuée par
+les gardes-faune cantonaux. En forêt, l’estimation est effectuée de concert
+avec les forestiers de triage et forestières de triage compétents. *
 2
 
 L'Inspection de la chasse désigne les estimateurs ou les estimatrices en chef
@@ -135,8 +126,7 @@ Elle se charge de la formation et de l'information des organes d'estimation.
 Art. 5
 Annonce
 1
-Les demandes d'indemnisation seront présentées sur formule officielle,
-dûment signées et adressées à l'Inspection de la chasse.
+Les demandes d'indemnisation seront présentées sur formule officielle, dûment signées et adressées à l'Inspection de la chasse.
 2
 
 Les formules peuvent être obtenues auprès des communes et de l'Inspection
@@ -144,26 +134,22 @@ de la chasse. *
 Art. 6
 Procédure d'estimation
 1
-L'Inspection de la chasse ordonne l'estimation après la réception de la
-demande.
-2
-
+L'Inspection de la chasse ordonne l'estimation après la réception de la demande.
 La personne requérante ou la personne qui la représente est tenue d'assister
 à l'estimation et de participer à la constatation des dommages.
+2
+
 3
 
 Le résultat de l'estimation doit être notifié oralement et le procès-verbal doit
 être dûment signé.
+Si la personne requérante n'est pas d'accord avec le résultat, l'Inspection de
+la chasse ordonne une estimation complémentaire par l'estimateur ou l'estimatrice en chef.
 4
 
-Si la personne requérante n'est pas d'accord avec le résultat, l'Inspection de
-la chasse ordonne une estimation complémentaire par l'estimateur ou
-l'estimatrice en chef.
 5
 
-Les frais de l'estimation complémentaire seront imputés sur le montant de
-l'indemnité accordée si le résultat de la première estimation est confirmé ou
-réduit.
+Les frais de l'estimation complémentaire seront imputés sur le montant de l'indemnité accordée si le résultat de la première estimation est confirmé ou réduit.
 Art. 7
 Montant de l'indemnité
 1
@@ -175,6 +161,10 @@ Art. 8 *
 
 …
 
+922.51
+
+4
+
 Art. 9
 Indemnisation des organes d'estimation
 1
@@ -184,14 +174,8 @@ Fonds pour les dommages causés par la faune sauvage. *
 
 …*
 
-922.51
-
-4
-
+Les taux des indemnités sont fixés conformément aux prescriptions de l'ordonnance du 26 juin 1996 sur les traitements (OTr) 1). *
 3
-
-Les taux des indemnités sont fixés conformément aux prescriptions de
-l'ordonnance du 26 juin 1996 sur les traitements (OTr)1). *
 
 4 Dispositions transitoires et dispositions finales *
 Art. 10 *
@@ -232,8 +216,7 @@ Décision
 26.02.2003
 18.10.2006
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.1996
 01.05.2003
 01.05.2003
@@ -255,6 +238,8 @@ vigueur
 18.10.2006
 18.10.2006
 14.10.2009
+24.08.2022
+24.08.2022
 
 01.01.2007
 01.01.2007
@@ -269,6 +254,8 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2010
+01.10.2022
+01.10.2022
 
 Elément
 
@@ -282,8 +269,7 @@ Art. 3 al. 4
 Art. 9 al. 2
 Art. 9 al. 3
 Art. 10
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 1
 Art. 2 al. 1
 Art. 3 al. 1
@@ -297,6 +283,8 @@ Art. 8
 Art. 9 al. 1
 Titre 4
 Art. 5 al. 2
+Art. 1 al. 1
+Art. 1 al. 2
 
 première version
 modifié
@@ -324,6 +312,8 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -341,6 +331,8 @@ modifié
 06-110
 06-110
 09-119
+22-074
+22-074
 
 922.51
 
@@ -358,16 +350,16 @@ Référence ROB
 22.11.1995
 18.10.2006
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.1996
 01.01.2007
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Préambule
 Art. 1
+Art. 1 al. 1
+Art. 1 al. 2
 Art. 2 al. 1
 Art. 3 al. 1
 Art. 3 al. 2, b
@@ -393,6 +385,8 @@ modifié
 
 26.02.2003
 18.10.2006
+24.08.2022
+24.08.2022
 18.10.2006
 18.10.2006
 18.10.2006
@@ -412,6 +406,8 @@ modifié
 
 01.05.2003
 01.01.2007
+01.10.2022
+01.10.2022
 01.01.2007
 01.01.2007
 01.01.2007
@@ -434,6 +430,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -450,6 +448,8 @@ abrogé
 
 03-29
 06-110
+22-074
+22-074
 06-110
 06-110
 06-110
