@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Accordo internazionale del 2010 sul cacao del 25 giugno 2010 (con allegati)"
 lang: "it"
-version: "2020-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20200811/it/xml/fedlex-data-admin-ch-eli-cc-2012-690-20200811-it-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2012-690-20221001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato il 12 maggio 2011
 
 Entrato in vigore provvisoriamente per la Svizzera il 1° ottobre 2012
 
-(Stato 11 agosto 2020)
+(Stato 1° ottobre 2022)
 
 *Preambolo*
 
@@ -68,15 +68,15 @@ Ai fini del presente Accordo:
 - 1. per *cacao*si intendono il cacao in grani e i prodotti derivati dal cacao;
 - 2*.* per *cacao fine*(«*fine*» o «*flavour*») s’intende il cacao il cui sapore e colore sono ritenuti unici e che è prodotto nei Paesi elencati nell’allegato C del presente Accordo;
 - 3*.* per *prodotti derivati dal burro di cacao*s’intendono i prodotti fabbricati esclusivamente a partire dal cacao in grani come la pasta e il liquore di cacao, il burro di cacao, la polvere di cacao senza aggiunta di zucchero, la pasta di cacao sgrassata e le mandorle decorticate;
-- 4*.* per *cioccolato e prodotti del cioccolato*si intendono i prodotti fabbricati a partire dal cacao in grani, conformemente alla norma per il cioccolato e i prodotti del cioccolato contenuta nel *Codex Al**i**mentarius*;
+- 4*.* per *cioccolato e prodotti del cioccolato*si intendono i prodotti fabbricati a partire dal cacao in grani, conformemente alla norma per il cioccolato e i prodotti del cioccolato contenuta nel *Codex Alimentarius*;
 - 5*.* per *scorte di cacao in grani*si intendono tutti i grani di cacao secchi identificabili l’ultimo giorno dell’anno cacao (30 settembre), indipendentemente dalla loro ubicazione, appartenenza o dall’uso al quale sono destinati;
 - 6*.* per *anno cacao*s’intende il periodo di dodici mesi che va dal 1° ottobre al 30 settembre compresi;
 - 7*.* per *Organizzazione*s’intende l’Organizzazione internazionale del cacao di cui all’articolo 3;
 - 8*.* per *Consiglio*s’intende il Consiglio internazionale del cacao di cui all’articolo 6;
 - 9*.* per *Parte contraente*si intendono un governo, l’Unione europea o un’organizzazione intergovernativa ai sensi dell’articolo 4, che abbiano accettato di essere vincolati dal presente Accordo a titolo provvisorio o definitivo;
 - 10. per *membro*s’intende una Parte contraente secondo la definizione di cui sopra;
-- 11. per *Paese importatore*o *membro impo**r**tatore*si intendono, rispettivamente, un Paese o un membro le cui importazioni di cacao, espresse in termini di grani, superano le sue esportazioni;
-- 12*.* per *Paese esportatore*o *membro espo**r**tatore*s’intende, rispettivamente, un Paese o un membro le cui esportazioni di cacao, espresso in termini di grani, superano le sue importazioni. Tuttavia, un Paese produttore di cacao le cui importazioni di cacao, espresse in equivalenti di grani di cacao, superano le sue esportazioni, ma la cui produzione di grani di cacao supera le sue importazioni o la cui produzione supera il suo apparente consumo interno di cacao[^8], può, se lo desidera, essere membro esportatore;
+- 11. per *Paese importatore*o *membro importatore*si intendono, rispettivamente, un Paese o un membro le cui importazioni di cacao, espresse in termini di grani, superano le sue esportazioni;
+- 12*.* per *Paese esportatore*o *membro esportatore*s’intende, rispettivamente, un Paese o un membro le cui esportazioni di cacao, espresso in termini di grani, superano le sue importazioni. Tuttavia, un Paese produttore di cacao le cui importazioni di cacao, espresse in equivalenti di grani di cacao, superano le sue esportazioni, ma la cui produzione di grani di cacao supera le sue importazioni o la cui produzione supera il suo apparente consumo interno di cacao[^8], può, se lo desidera, essere membro esportatore;
 - 13. per *esportazioni di cacao*s’intende tutto il cacao che esce dal territorio doganale di un Paese, mentre per *importazioni di cacao*s’intende tutto il cacao che entra nel territorio doganale di un Paese, rimanendo inteso che, ai sensi di queste definizioni, qualora un membro comprenda più di un territorio doganale, per territorio doganale devono intendersi tutti i territori doganali di detto membro;
 - 14. per *economia del cacao sostenibile*s’intende una catena integrata di creazione di valore aggiunto nella quale tutti gli operatori sviluppano e promuovono politiche idonee a raggiungere livelli di produzione, trasformazione e consumo economicamente sostenibili, ecologicamente ragionevoli e socialmente responsabili nell’interesse delle generazioni presenti e future e con l’intento di migliorare la produttività e la redditività lungo la catena di creazione di valore aggiunto del cacao per tutti gli operatori e, in particolare, per i piccoli produttori;
 - 15. per *settore privato*si intendono tutti gli enti giuridici privati le cui principali attività rientrano nel settore del cacao, compresi gli agricoltori, i commercianti, i trasformatori, i fabbricanti e gli istituti di ricerca. Nel quadro del presente Accordo, il settore privato comprende anche le aziende, gli organismi e gli istituti pubblici che, in alcuni Paesi, esercitano funzioni abitualmente svolte da enti giuridici privati in altri Paesi;
@@ -543,7 +543,7 @@ Se il Consiglio conclude, conformemente alle disposizioni del paragrafo 3 dell�
 
 In caso di recesso o di esclusione di un membro, il Consiglio procede alla liquidazione dei conti del medesimo. L’Organizzazione conserva le somme già versate da detto membro, il quale rimane inoltre obbligato a versare alla stessa tutte le somme dovute alla data effettiva del recesso o dell’esclusione; nondimeno, se si tratta di una Parte contraente che non può accettare una modifica e che cessa quindi di partecipare all’Accordo a norma del paragrafo 2 dell’articolo 63, il Consiglio può liquidare i conti nel modo che gli sembra più appropriato.
 
-###### Art. 62 Durata, proroga e cessazione
+###### Art. 62[^9] Durata, proroga e cessazione
 
 - 1. Il presente Accordo rimane in vigore fino al termine del decimo anno cacao intero successivo alla sua entrata in vigore, salvo che non venga prorogato in applicazione del paragrafo 4 del presente articolo o estinto anticipatamente in applicazione del paragrafo 5 del presente articolo.
 - 2. Il Consiglio riesamina il presente Accordo cinque anni dopo la sua entrata in vigore e prende le decisioni che ritiene appropriate.
@@ -732,7 +732,7 @@ Allegato B
 | Saint Vincent e Grenadine |  |  | 6 | 0 | 0 | 2 | – |
 | Totale |  | d/ | **4 778 943** | **5 000 088** | **5 000 976** | **4 926 669** | **100.00 %** |
 
-*Fonte:*Organizzazione internazionale del cacao, *Bollettino trimestrale delle statist**i**che del cacao*, vol. XXXV, n. 3, anno cacao 2008/2009.
+*Fonte:*Organizzazione internazionale del cacao, *Bollettino trimestrale delle statistiche del cacao*, vol. XXXV, n. 3, anno cacao 2008/2009.
 
 *Note*:
 
@@ -765,7 +765,7 @@ Giamaica
 
 Campo d’applicazione l’11 agosto 2020
 
-Il 1° ottobre 2012 l’Accordo è entrato in vigore interamente e a titolo provvisorio, conformemente al suo articolo 57 paragrafo 3, tra gli Stati e l’Unione europea. È parimenti entrato in vigore interamente e a titolo provvisorio, conformemente all’articolo 57 paragrafo 4, tra gli Stati seguenti:[^9]
+Il 1° ottobre 2012 l’Accordo è entrato in vigore interamente e a titolo provvisorio, conformemente al suo articolo 57 paragrafo 3, tra gli Stati e l’Unione europea. È parimenti entrato in vigore interamente e a titolo provvisorio, conformemente all’articolo 57 paragrafo 4, tra gli Stati seguenti:[^10]
 
 | Membri esportatori: | Membri importatori: |
 |---|---|
@@ -796,4 +796,5 @@ Il 1° ottobre 2012 l’Accordo è entrato in vigore interamente e a titolo prov
 [^6]: RU 1996 61
 [^7]: RU 2004 1311
 [^8]: Calcolato in termini di frantumazioni di grani di cacao maggiorate delle importazioni nette di prodotti derivati dal cacao e di cioccolato e prodotti del cioccolato convertiti nell’equivalente in grani.
-[^9]: Il campo d’applicazione dettagliato sarà pubblicato al momento dell’entrata in vigore definitiva dell’Acc.
+[^9]: Validità dell’Acc. prorogata dal 1° ott. 2022 al 30 set. 2024, dalla Dec. del Consiglio internazionale del cacao del 6/8 lug. 2021 (RU 2022 418).
+[^10]: Il campo d’applicazione dettagliato sarà pubblicato al momento dell’entrata in vigore definitiva dell’Acc.

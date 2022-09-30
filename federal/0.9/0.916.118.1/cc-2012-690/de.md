@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Internationales Kakao-Übereinkommen von 2010 vom 25. Juni 2010 (mit Anlagen)"
 lang: "de"
-version: "2020-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20200811/de/xml/fedlex-data-admin-ch-eli-cc-2012-690-20200811-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2012-690-20221001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 2011
 
 Vorläufig in Kraft getreten für die Schweiz am 1. Oktober 2012
 
-(Stand am 11. August 2020)
+(Stand am 1. Oktober 2022)
 
 *Präambel*
 
@@ -543,7 +543,7 @@ Vorbehalte zu diesem Übereinkommen sind nicht zulässig.
 
 - [tab] Der Rat regelt die Kontenabrechnung mit einem zurücktretenden oder ausgeschlossenen Mitglied. Die Organisation behält die von einem zurücktretenden oder ausgeschlossenen Mitglied bereits eingezahlten Beträge ein, und das Mitglied bleibt zur Zahlung der bei Wirksamwerden des Rücktritts oder des Ausschlusses fälligen Beträge verpflichtet; jedoch kann der Rat in Fällen, in denen eine Vertragspartei eine Änderung nicht annehmen kann und deshalb nach Artikel 63 Absatz 2 nicht länger an diesem Übereinkommen teilnimmt, eine von ihm für angemessen erachtete Kontenabrechnung festlegen.
 
-###### Art. 62 Geltungsdauer, Verlängerung und Ausserkraftsetzung
+###### Art. 62[^9] Geltungsdauer, Verlängerung und Ausserkraftsetzung
 
 - 1. Dieses Übereinkommen bleibt bis zum Ende des zehnten vollen Kakaojahr nach seinem Inkrafttreten in Kraft, sofern es nicht nach Absatz 4 verlängert oder nach Absatz 5 früher ausser Kraft gesetzt wird.
 - 2. Der Rat überprüft dieses Übereinkommen fünf Jahre nach seinem Inkrafttreten und fasst geeignete Beschlüsse.
@@ -759,7 +759,7 @@ Anlage C
 
 Geltungsbereich am 11.August 2020
 
-Das Internationale Kakao-Übereinkommen ist gemäss seinem Artikel 57 Absatz 3 seit dem 1. Oktober 2012 zwischen den Staaten und der Europäischen Union untereinander ganz und vorläufig in Kraft getreten. Für weitere Staaten ist das Übereinkommen gemäss seinem Artikel 57 Absatz 4 ebenfalls ganz und vorläufig in Kraft getreten[^9]:
+Das Internationale Kakao-Übereinkommen ist gemäss seinem Artikel 57 Absatz 3 seit dem 1. Oktober 2012 zwischen den Staaten und der Europäischen Union untereinander ganz und vorläufig in Kraft getreten. Für weitere Staaten ist das Übereinkommen gemäss seinem Artikel 57 Absatz 4 ebenfalls ganz und vorläufig in Kraft getreten[^10]:
 
 | Ausfuhrmitglieder: | Einfuhrmitglieder: |
 |---|---|
@@ -790,4 +790,5 @@ Das Internationale Kakao-Übereinkommen ist gemäss seinem Artikel 57 Absatz 3 s
 [^6]: AS 1996 61
 [^7]: AS 2004 1311
 [^8]: Berechnet als Kakaobohnenvermahlungen zuzüglich Nettoeinfuhren von Kakaoerzeugnissen, Schokolade und Schokoladeerzeugnisse in Bohnen-Äquivalenten.
-[^9]: Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses Übereinkommens veröffentlicht werden.
+[^9]: Übereinkommen verlängert vom 1. Okt. 2022 bis zum 30. Sept. 2024 durch den Beschluss des Internationalen Kakaorats vom 6.–8. Juli 2021 (AS 2022 418).
+[^10]: Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses Übereinkommens veröffentlicht werden.
