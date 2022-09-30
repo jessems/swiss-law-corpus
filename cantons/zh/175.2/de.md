@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207304/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 1
 
@@ -129,7 +129,7 @@ den Akten zu vermerken und zu begründen.
 ohne Verletzung der zu schützenden Interessen möglich ist. Bei mündlicher Bekanntgabe ist ein Protokoll zu erstellen, das derjenige zu
 unterzeichnen hat, der die Einsicht verlangt.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 3
 
@@ -219,7 +219,7 @@ einer Frist
 ablauf gestelltes Gesuch hin erstreckt werden, wenn ausreichende
 Gründe hiefür dargetan und soweit möglich belegt werden.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 5
 
@@ -311,7 +311,7 @@ gen,
 b. unrechtmässiges Verweigern oder Verzögern einer anfechtbaren
 Anordnung,
 c. Handlungen staatlicher Organe, welche die politische Stimmberechtigung der Bürgerinnen und Bürger oder Volkswahlen oder Volksabstimmungen betreffen (Stimmrechtssachen),
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 7
 
@@ -350,9 +350,9 @@ Kommission,
 3. der Bezirksräte und Statthalter,
 b. die Direktion bei Anordnungen
 1. einer Verwaltungseinheit der Direktion,
-2. einer Gemeinde oder einer Kreiswahlvorsteherschaft in
-Stimmrechtssachen des Kantons,
-c.61 der Bezirksrat bei Anordnungen
+2.73 einer Gemeinde in Stimmrechtssachen des Kantons,
+61
+c. der Bezirksrat bei Anordnungen
 1. einer politischen Gemeinde,
 2. einer Schulgemeinde,
 3. einer Anstalt,
@@ -405,7 +405,7 @@ schutzwürdiges Interesse an deren Aufhebung oder Änderung
 haben,
 b. die Verletzung von Garantien rügen, die ihnen die Kantons- oder
 Bundesverfassung gewährt,
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 9
 
@@ -502,7 +502,7 @@ zu seinem Nachteil abändern.
 
 Allgemeinen
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 11
 
@@ -588,7 +588,7 @@ Rekurs anfechtbar.
 3 In dringlichen Fällen kann von einer Zwangsandrohung abgesehen
 werden.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 13
 
@@ -683,7 +683,7 @@ d. bei Streitigkeiten betreffend
 2 In Fällen von grundsätzlicher Bedeutung kann die Entscheidung
 einer Kammer übertragen werden.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 15
 
@@ -779,7 +779,7 @@ der Kindes- und Erwachsenenschutzkreise.
 e. gegen Anordnungen des Verkehrsrates über die Ausgestaltung
 der Grundversorgung und die Festlegung der übrigen Verkehrsangebote,
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 17
 
@@ -875,7 +875,7 @@ Zivilprozessordnung27 über das Beweisverfahren sind sinngemäss anzuwenden.
 § 61. Sind Beweise erhoben worden, so erhalten die am Be- f. Schlussschwerdeverfahren Beteiligten Gelegenheit, sich hiezu mündlich vor verhandlung
 dem Gericht oder schriftlich zu äussern.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 19
 
@@ -919,10 +919,9 @@ Entscheids
 § 65.50 1 Der Entscheid des Verwaltungsgerichts ergeht begründet.
 Bei offensichtlich unzulässigen, gegenstandslos gewordenen, offensichtlich unbegründeten oder offensichtlich begründeten Rechtsmitteln
 kann der Entscheid summarisch begründet werden.
-2 Der Entscheid wird schriftlich mitgeteilt:
+2 Der Entscheid wird schriftlich mitgeteilt:72
 a. den Verfahrensbeteiligten,
-b. dem Regierungsrat,
-c. der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes25, wenn
+b. der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes25, wenn
 eine Schlichtungsverhandlung durchgeführt worden ist.
 3 Der Entscheid kann vor der schriftlichen Mitteilung mündlich
 oder durch Zustellung des Dispositives eröffnet werden.
@@ -935,16 +934,14 @@ Streitwert oder dem tatsächlichen Streitinteresse fest. Die Gebühr
 beträgt in der Regel Fr. 500 bis Fr. 50 000.
 2 Im Übrigen richtet sich die Gebührenerhebung nach §§ 13–16
 und nach der Verordnung des Verwaltungsgerichts10.
-
-20
-
-175.2
-
-Verwaltungsrechtspflegegesetz (VRG)
-
 3 Bei personalrechtlichen Streitigkeiten mit einem Streitwert bis
 Fr. 30 000 werden keine Gebühren auferlegt. Vorbehalten bleibt die
 Kostenauflage an die unterliegende Partei, wenn sie durch ihre Prozessführung einen unangemessenen Aufwand verursacht hat.
+20
+
+Verwaltungsrechtspflegegesetz (VRG)
+
+175.2
 
 § 66.34 Entscheide des Verwaltungsgerichts sind mit Eintritt der e. Vollstreckung
 Rechtskraft vollstreckbar.
@@ -954,12 +951,7 @@ bestehen, sind die Vorschriften über das Verwaltungsverfahren ent- Vorschriften
 a. Verwaltungssprechend anwendbar.
 verfahren
 
-53
-
-27
-
-§ 71.
-Die Vorschriften der ZPO betreffend die Prozessleitung, b. Zivildas prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für prozessordnung
+§ 71.53 Die Vorschriften der ZPO27 betreffend die Prozessleitung, b. Zivildas prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für prozessordnung
 den Zivilprozess geltenden Verfahrensbestimmungen des GOG11 (6. Teil,
 1. und 2. Abschnitt) finden ergänzend Anwendung.
 
@@ -981,17 +973,16 @@ entscheiden kann,
 b. Streitigkeiten aus verwaltungsrechtlichen Verträgen, ausgenommen Streitigkeiten aus Arbeitsverhältnissen, die mit öffentlichrechtlichem Vertrag begründet worden sind,
 c. Streitigkeiten aus öffentlichem Recht, wenn ein anderes Gesetz
 deren erstinstanzliche Beurteilung durch ein Gericht vorschreibt.
-1. 7. 21 - 113
+§ 82.51, 60 Der Kanton und die Gemeinden können für Streitigkei- Schiedsgericht
+ten aus Verträgen, die Gemeinden verschiedener Kantone abgeschlossen haben, Schiedsgerichte vereinbaren.
+
+1. 10. 22 - 118
 
 21
 
 175.2
 
 Verwaltungsrechtspflegegesetz (VRG)
-
-Schiedsgericht
-
-§ 82.51, 60 Der Kanton und die Gemeinden können für Streitigkeiten aus Verträgen, die Gemeinden verschiedener Kantone abgeschlossen haben, Schiedsgerichte vereinbaren.
 
 Verfahren
 a. Klageschrift
@@ -1077,7 +1068,7 @@ Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Eins
 § 88.
 son35.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 1
 
@@ -1175,7 +1166,7 @@ tungsdelegation69 der Geschäftsleitung des Kantonsrates Rekurs erho- administra
 Belange
 ben werden.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 25
 
@@ -1280,7 +1271,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 6 LS 161.
 2
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 27
 
@@ -1377,7 +1368,7 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012.
 
-1. 7. 21 - 113
+1. 10. 22 - 118
 
 29
 
@@ -1414,5 +1405,9 @@ seit 1. Mai 2020.
 70 Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
 71 Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In
 Kraft seit 1. Juli 2021.
+72 Fassung gemäss G vom 14. März 2022 (OS 77, 424; ABl 2021-04-30). In Kraft
+seit 1. Oktober 2022.
+73 Fassung gemäss G über die politischen Rechte vom 9. Mai 2022 (OS 77, 403;
+ABl 2021-07-16). In Kraft seit 1. Oktober 2022.
 
 30
