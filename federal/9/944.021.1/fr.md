@@ -4,8 +4,8 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Ordonnance du DEFR du 7 juin 2010 sur la déclaration concernant le bois et les produits en bois"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-380-20170101-fr-xml-2.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2010-380-20221001-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance du DEFR<br>sur la déclaration concernant le bois et les produits en bois
 
-du 7 juin 2010 (Etat le 1<sup>er</sup> janvier 2017)
+du 7 juin 2010 (État le 1<sup>er</sup> octobre 2022)
 
-Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)*[^1]*,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
 
 vu les art. 1, al. 2, et 2, al. 2, de l’ordonnance du 4 juin 2010 sur la déclaration<br>concernant le bois et les produits en bois[^2],
 
@@ -44,7 +44,12 @@ Annexe
 
 | Numéro du tarif des douanes | Désignation de la marchandise |
 |---|---|
-| 4401 sauf 4401.3100, 4401.3900 et 4401.4000 | Bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes similaires; bois en plaquettes ou en particules |
+|  | Bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes similaires: |
+| 4401.1100 | de conifères |
+| 4401.1200 | autres que de conifères |
+|  | Bois en plaquettes ou en particules: |
+| 4401.2100 | de conifères |
+| 4401.2200 | autres que de conifères |
 | 4402 | Charbon de bois (y c. le charbon de coques ou de noix), même aggloméré |
 | 4403 | Bois bruts, même écorcés, désaubiérés ou équarris |
 | 4404 | Bois feuillards; échalas fendus; pieux et piquets en bois, appointés, non sciés longitudinalement; bois simplement dégrossis ou arrondis, mais non tournés ni courbés ni autrement travaillés, pour cannes, parapluies, manches d’outils ou similaires; bois en éclisses, lames, rubans et similaires |
@@ -53,8 +58,8 @@ Annexe
 | 4409 | Bois (y c. les lames et frises à parquet, non assemblées) profilés (languetés, rainés, bouvetés, feuillurés, chanfreinés, joints en V, moulurés, arrondis ou similaires) tout au long d’une ou de plusieurs rives, faces ou bouts, même rabotés, poncés ou collés par assemblage en bout |
 | 4414 | Cadres en bois pour tableaux, photographies, miroirs ou objets similaires, en bois massif |
 | 4416 | Futailles, cuves, baquets et autres ouvrages de tonnellerie et leurs parties, en bois massif |
+| 4418.3000 | Poteaux et poutres en bois massif, excepté les produits des n<sup>os</sup> 4418.81 à 4418.89 |
 | 4418.5000 | Bardeaux (*shingles* et *shakes*) |
-| 4418.6000 | Poteaux et poutres en bois massif |
 | 9401.6900 | Sièges ayant des composants principaux en bois massif |
 | 9403.3000 9403.4000 9403.5000 9403.6000 | Autres meubles ayant des composants principaux en bois massif |
 
