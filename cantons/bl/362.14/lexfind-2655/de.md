@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221696/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/222614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Januar 2022)
+Vom 22. Februar 2011 (Stand 1. Oktober 2022)
 Der Regierungsrat des Kanton Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und §§ 15bbis und 15c des Einführungsgesetzes vom
@@ -42,11 +42,12 @@ Erhöhter Pflegebedarf
 1
 Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und
 Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit
-CHF 76.35 pro Stunde abgegolten. Zusätzlich werden die Kosten für Produkte
-der Mittel- und Gegenständeliste3) übernommen, welche sich aus dem erhöhten Pflegebedarf ergeben. *
+CHF 76.35 pro Stunde abgegolten. *
+2
+Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
+des Krankenversicherers und der versicherten Person. *
 1) SGS 100
 2) SGS 362
-3) Anhang 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV; SR 832.112.31 ).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -56,13 +57,10 @@ GS 37.0396
 
 2
 
-Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
-des Krankenversicherers und der versicherten Person. *
-3
 Der Pflegebedarf sowie die benötigten Produkte der Mittel- und Gegenständeliste sind vorgängig durch das Amt für Gesundheit überprüfen zu lassen. *
 4
 …*
-2
+3
 
 § 1ter *
 Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen
@@ -973,6 +971,16 @@ geändert
 
 GS 2021.082
 
+25.10.2022
+
+01.10.2022
+
+§ 1bis Abs. 1
+
+geändert
+
+GS 2022.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -1609,6 +1617,16 @@ geändert
 
 GS 2021.082
 
+§ 1bis Abs. 1
+
+25.10.2022
+
+01.10.2022
+
+geändert
+
+GS 2022.082
+
 § 1bis Abs. 2
 
 20.03.2018
@@ -1789,16 +1807,6 @@ geändert
 
 GS 2019.062
 
-§ 2 Abs. 1, lit. b.
-
-12.11.2019
-
-01.01.2020
-
-geändert
-
-GS 2019.062
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -1815,6 +1823,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 2 Abs. 1, lit. b.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
 
 § 2 Abs. 1, lit. c.
 
