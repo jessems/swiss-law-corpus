@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220601-fr-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20221001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la réduction des émissions de CO<sub>2</sub>
 
 (Ordonnance sur le CO<sub>2</sub>)
 
-du 30 novembre 2012 (Etat le 1<sup>er</sup> juin 2022)
+du 30 novembre 2012 (État le 1<sup>er</sup> octobre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -2298,15 +2298,30 @@ Les exploitants d’installations qui prolongent leur engagement de réduction e
 
 <sup>2</sup> L’OFEV adapte l’objectif d’émission au sens de l’art. 67 et l’objectif fondé sur des mesures au sens de l’art. 68 pour l’année 2021 si les émissions de gaz à effet de serre ont été inférieures à la trajectoire de réduction uniquement en raison de l’acquisition de chaleur ou de froid auprès d’un tiers ou de la fermeture d’une installation.
 
-###### Art. 146s Adaptation de l’objectif d’émission et de l’objectif fondé sur des mesures pour les années 2022 à 2024
-
-<sup>1</sup> En cas d’émissions de gaz à effet de serre inférieures à la trajectoire de réduction, l’OFEV adapte l’objectif d’émission au sens de l’art. 146*o*, al. 2, si les conditions mentionnées à l’art. 73, al. 1, sont remplies au cours des années 2022 à 2024. En dérogation à l’art. 73, al. 2, l’adaptation se fait avec effet rétroactif à 2022 au plus tôt.
-
-<sup>2</sup> L’OFEV adapte l’objectif fondé sur des mesures au sens de l’art. 146*o*, al. 3, si les conditions mentionnées à l’art. 74 sont remplies au cours des années 2022 à 2024.
+###### Art. 146s[^387]
 
 ###### Art. 146t Prise en compte de droits d’émission
 
 Les exploitants d’installations qui n’ont pas atteint leur objectif d’émission ou leur objectif fondé sur des mesures et à qui aucune attestation au sens de l’art. 12 n’a été délivrée peuvent se faire imputer des droits d’émission pour les années 2022 à 2024 à hauteur de 4,5 % des émissions de gaz à effet de serre générées au cours des années 2022 à 2024, afin de respecter leur engagement de réduction.
+
+###### Art. 146u[^388] Adaptation de l’objectif d’émission et de l’objectif fondé sur des mesures pour les années 2022 à 2024
+
+L’OFEV adapte l’objectif d’émission prévu à l’art. 67 et l’objectif fondé sur des mesures prévu à l’art. 68 pour les années 2022 à 2024 si les émissions de gaz à effet de serre ont été inférieures à la trajectoire de réduction uniquement en raison de l’acquisition de chaleur ou de froid auprès d’un tiers ou de la fermeture d’une installation.
+
+###### Art. 146v[^389] Non-prise en compte des émissions de CO<sub>2</sub> en cas de changement d’agent énergétique
+
+<sup>1</sup> Les émissions de CO<sub>2</sub> générées par un changement d’agent énergétique recommandé par le Département fédéral de l’économie, de la formation et de la recherche et par le DETEC ou ordonné par le Conseil fédéral ne sont, sur demande, pas prises en compte dans l’évaluation du respect ou du non-respect de l’engagement de réduction durant les années 2022 à 2024.
+
+<sup>2</sup>
+
+La demande de non-prise en compte des émissions de CO<sub>2</sub> prévue à l’al. 1 doit être remise chaque année à l’OFEV en la forme prescrite par celui-ci, au plus tard le 31 mai de l’année suivante. Elle doit comporter notamment les éléments suivants:
+
+- a. le type et la quantité de l’agent énergétique nouvellement utilisé suite au changement d’agent énergétique;
+- b. le type et la quantité de l’agent énergétique remplacé dans le cadre du changement d’agent énergétique;
+- c. la quantité d’émissions de CO<sub>2</sub> supplémentaires générées suite au changement d’agent énergétique;
+- d. la durée du changement d’agent énergétique.
+
+<sup>3</sup> L’OFEV peut publier la quantité d’émissions générées suite au changement d’agent énergétique.
 
 ## Section 3 Entrée en vigueur
 
@@ -2380,7 +2395,7 @@ Annexe 2
 
 3. Le ch. 1, let. a, ne s’applique pas:
 
-- a. aux certificats de réduction des émissions découlant de projets au sens de l’art. 12 du Protocole de Kyoto du 11 décembre 1997[^387] enregistrés avant le 1<sup>er</sup> janvier 2013;
+- a. aux certificats de réduction des émissions découlant de projets au sens de l’art. 12 du Protocole de Kyoto du 11 décembre 1997[^390] enregistrés avant le 1<sup>er</sup> janvier 2013;
 - b. aux certificats de réduction des émissions découlant de projets au sens de l’art. 6 du Protocole de Kyoto du 11 décembre 1997 pour des réductions d’émissions réalisées avant le 1<sup>er</sup> janvier 2013.
 
 Annexe 2a
@@ -2414,13 +2429,13 @@ Aucune attestation nationale n’est délivrée pour un projet ou un programme r
 
 - a. en ayant recours à l’énergie nucléaire;
 - b. par le biais de la recherche et du développement ou de l’information et du conseil;
-- c. en ayant recours à des biocombustibles ou à des biocarburants ne répondant pas aux exigences écologiques et sociales de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^388] et des dispositions d’exécution correspondantes;
+- c. en ayant recours à des biocombustibles ou à des biocarburants ne répondant pas aux exigences écologiques et sociales de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^391] et des dispositions d’exécution correspondantes;
 - d. par le remplacement d’agents énergétiques fossiles par des agents énergétiques fossiles (p. ex. dans des chaudières, véhicules ou véhicules hybrides);
-- e. en ayant recours à l’hydrogène, sauf en cas d’utilisation de biohydrogène au sens de l’art. 19*a*, let. f, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^389] dans les piles à combustible;
+- e. en ayant recours à l’hydrogène, sauf en cas d’utilisation de biohydrogène au sens de l’art. 19*a*, let. f, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^392] dans les piles à combustible;
 - f. par l’utilisation d’électricité en remplacement de combustibles pour la chaleur industrielle, sauf l’utilisation dans les pompes à chaleur;
 - g. par renoncement à l’utilisation ou par sous-utilisation;
-- h. en ayant recours à du charbon végétal, sauf si les quantités utilisées sont inférieures à 8 tonnes par hectare par période de crédit et que le charbon végétal utilisé répond aux exigences de l’ordonnance du 10 janvier 2001 sur les engrais[^390];
-- i. en ayant recours à des techniques d’adsorption et d’absorption pour la fourniture de froid ou de chaleur, sauf si celles-ci sont utilisées dans le cadre de l’utilisation décentralisée de rejets de chaleur au sens de l’art. 2, let. e, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^391] dont la disponibilité est suffisante.
+- h. en ayant recours à du charbon végétal, sauf si les quantités utilisées sont inférieures à 8 tonnes par hectare par période de crédit et que le charbon végétal utilisé répond aux exigences de l’ordonnance du 10 janvier 2001 sur les engrais[^393];
+- i. en ayant recours à des techniques d’adsorption et d’absorption pour la fourniture de froid ou de chaleur, sauf si celles-ci sont utilisées dans le cadre de l’utilisation décentralisée de rejets de chaleur au sens de l’art. 2, let. e, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^394] dont la disponibilité est suffisante.
 
 Annexe 3a
 
@@ -2483,8 +2498,8 @@ où:
 - ESR<sub>ce,y</sub> Émissions du scénario de référence des consommateurs existants au cours de l’année y [t éq-CO<sub>2</sub>], cf. équation (3)
 - F<sub>RPC</sub> Facteur de réduction relatif à la rétributionà prix coûtant du courant injecté (RPC); ce paramètre est égal à 1.
 - Si de l’électricité est produite à l’aide de la source de chaleur du réseau de chaleur et si elle est rétribuée à prix coûtant du courant injecté, la valeur du paramètre se détermine comme suit:
-- 1. pour les projets RPC antérieurs au 1<sup>er</sup> janvier 2018, l’exigence minimale applicable à l’utilisation de la chaleur est à mettre en rapport avec l’utilisation totale de la chaleur de l’installation, conformément à l’annexe 1.5 de l’ordonnance du 7 décembre 1998 sur l’énergie (OEne)[^392], ou
-- 2. pour les projets RPC postérieurs au 1<sup>er</sup> janvier 2018, l’exigence minimale applicable à l’utilisation de la chaleur est à mettre en rapport avec l’utilisation totale de la chaleur de l’installation, conformément à l’annexe 1.5 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables (OEneR)[^393].
+- 1. pour les projets RPC antérieurs au 1<sup>er</sup> janvier 2018, l’exigence minimale applicable à l’utilisation de la chaleur est à mettre en rapport avec l’utilisation totale de la chaleur de l’installation, conformément à l’annexe 1.5 de l’ordonnance du 7 décembre 1998 sur l’énergie (OEne)[^395], ou
+- 2. pour les projets RPC postérieurs au 1<sup>er</sup> janvier 2018, l’exigence minimale applicable à l’utilisation de la chaleur est à mettre en rapport avec l’utilisation totale de la chaleur de l’installation, conformément à l’annexe 1.5 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables (OEneR)[^396].
 
 Les termes individuels se calculent comme suit:
 
@@ -2586,7 +2601,7 @@ La mesure de la quantité de chaleur fournie (QC<sub>nc,1,y</sub>) (QC<sub>ce,l,
 - b. les données sont collectées au moyen d’un compteur de chaleur;
 - c. le résultat de la mesure est exprimé en mégawatt-heures [MWh];
 - d. la mesure est effectuée en continu;
-- e. l’assurance qualité est effectuée conformément aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)[^394] et aux dispositions d’exécution correspondantes du Département fédéral de justice et police (DFJP);
+- e. l’assurance qualité est effectuée conformément aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)[^397] et aux dispositions d’exécution correspondantes du Département fédéral de justice et police (DFJP);
 - f. la mesure est effectuée au point de fourniture de la chaleur au consommateur.
 
 ### 4.3 Âge de la chaudière remplacée
@@ -2671,7 +2686,7 @@ Le facteur d’oxydation (OX) est un paramètre indispensable au calcul des réd
 
 Les réductions d’émissions ex-ante peuvent être déterminées à partir des mesures effectuées durant les dernières années (un à trois ans) ou calculées comme suit:
 
-*RE*<sub>ex-ante,y,torche</sub>*= (EB – OX) * EA * FOD*<sub>CH4,y</sub>** PRP*<sub>eff,CH4</sub> *– EP**y*(1)
+*RE*<sub>ex-ante,y,torche</sub>*= (EB – OX) * EA * FOD*<sub>CH4,y</sub>** PRP*<sub>eff,CH4</sub> *– EP**y* (1)
 
 - [tab] où:
 - RE<sub>ex-ante,y,torche</sub> Réductions d’émissions estimées en cas de traitement du gaz pauvre au cours de l’année y (t éq.-CO<sub>2</sub>)
@@ -2926,7 +2941,7 @@ Annexe 6
 
 Tout exploitant d’installations qui exerce au moins une des activités suivantes est tenu de participer au SEQE:
 
-- 1. combustion d’agents énergétiques fossiles ou partiellement fossiles avec une puissance calorifique totale de combustion supérieure à 20 MW, à l’exception de l’incinération d’agents énergétiques fossiles ou partiellement fossiles dans des installations principalement destinées à l’élimination des déchets urbains au sens de l’art. 3, let. a, OLED[^395];
+- 1. combustion d’agents énergétiques fossiles ou partiellement fossiles avec une puissance calorifique totale de combustion supérieure à 20 MW, à l’exception de l’incinération d’agents énergétiques fossiles ou partiellement fossiles dans des installations principalement destinées à l’élimination des déchets urbains au sens de l’art. 3, let. a, OLED[^398];
 - 2. raffinage d’huiles minérales;
 - 3. production de coke;
 - 4. grillage ou frittage y compris la pelletisation, de minerai métallique (y compris de minerai sulfuré);
@@ -3102,7 +3117,7 @@ Annexe 9
 ## 3 Coefficients d’adaptation
 
 - 3.1
-  Pour les secteurs et les sous-secteurs ne figurant pas dans l’annexe de la décision 2019/708/UE[^396], les quantités calculées selon les règles fixées aux ch. 2 et 4 sont multipliées par les coefficients d’adaptation suivants:
+  Pour les secteurs et les sous-secteurs ne figurant pas dans l’annexe de la décision 2019/708/UE[^399], les quantités calculées selon les règles fixées aux ch. 2 et 4 sont multipliées par les coefficients d’adaptation suivants:
   - 3.1.1 pour 2021: 0,3
   - 3.1.2 pour 2022: 0,3
   - 3.1.3 pour 2023: 0,3
@@ -3115,7 +3130,7 @@ Annexe 9
   - 3.1.10 pour 2030: 0
 - 3.2 Lorsqu’un exploitant d’installations fournit de la chaleur à des tiers, le coefficient d’adaptation du consommateur de la chaleur est déterminant.
 - 3.3 Le coefficient d’adaptation est 0,3 pour la chaleur mesurable distribuée via un réseau et utilisée pour la production d’eau chaude ou pour le chauffage ou le refroidissement de locaux dans des bâtiments ou des sites dont les exploitants ne participent pas au SEQE; est exceptée la chaleur mesurable utilisée directement ou indirectement pour la fabrication de produits ou la production d’électricité.
-- 3.4 Pour la fabrication de niacine et pour les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, OLED[^397], le coefficient d’adaptation est 1.
+- 3.4 Pour la fabrication de niacine et pour les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, OLED[^400], le coefficient d’adaptation est 1.
 
 ## 4 Coefficients d’adaptation particuliers pour des procédés de production utilisant des combustibles et de l’électricité
 
@@ -3180,7 +3195,7 @@ Annexe 10
 
 # Carburants dont les émissions de CO<sub>2</sub> doivent être compensées
 
-| N<sup>o</sup> du tarif des douanes<sup>[^398]</sup> | Désignation de la marchandise | Facteur d’émission en t de CO<sub>2</sub>/1000 kg | Facteur d’émission en t de CO<sub>2</sub>/TJ | Facteur d’émission en t de CO<sub>2</sub>/m<sup>3</sup> |
+| N<sup>o</sup> du tarif des douanes<sup>[^401]</sup> | Désignation de la marchandise | Facteur d’émission en t de CO<sub>2</sub>/1000 kg | Facteur d’émission en t de CO<sub>2</sub>/TJ | Facteur d’émission en t de CO<sub>2</sub>/m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Essence et ses fractions et part d’huile minérale dans des mélanges de ce numéro, sans l’essence pour avions | 3,15 | 73,80 pour un pouvoir calorifique (PCl) de 42,6 MJ/kg | 2,32 pour une densité* de 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Essence pour avions | 3,17 | 72,50 pour un pouvoir calorifique (PCl) de 43,7 MJ/kg | 2,27 pour une densité* de 715 kg/m<sup>3</sup> |
@@ -3206,7 +3221,7 @@ Annexe 11
 
 Les montants suivants s’appliquent aux combustibles ci-après:
 
-| N<sup>o</sup> du tarif des douanes<sup>[^399]</sup> | Désignation de la marchandise | Montant de la taxe en francs |
+| N<sup>o</sup> du tarif des douanes<sup>[^402]</sup> | Désignation de la marchandise | Montant de la taxe en francs |
 |---|---|---|
 |  |  | par 1000 kg |
 | 2701. | Houille; briquettes et autres combustibles solides tirés de la houille: |  |
@@ -3411,7 +3426,7 @@ Annexe 12
 ## 5 Géodonnées
 
 - 5.1 Le requérant met gratuitement à la disposition de swisstopo et du canton d’implantation, au plus tard six mois après leur relevé, les géodonnées correspondantes, conformément aux prescriptions techniques de swisstopo.
-- 5.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^400] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^401], les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
+- 5.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^403] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^404], les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
 - 5.3 swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public au plus tard 24 mois après l’achèvement de la prospection et dans les 12 mois suivant l’achèvement de la mise en valeur.
 
 Annexe 13
@@ -3429,7 +3444,7 @@ Annexe 13
   - a. les vols effectués exclusivement aux fins de transporter, en mission officielle, un monarque régnant et sa proche famille, des chefs d’État, des chefs de gouvernement et des ministres, lorsque cela est corroboré par une indication appropriée du statut dans le plan de vol;
   - b. les vols effectués par un avion militaire, les services des douanes et la police;
   - c. les vols de recherche et de sauvetage, les vols de lutte contre le feu, les vols humanitaires et les vols médicaux d’urgence;
-  - d. les vols effectués exclusivement selon les règles de vol à vue telles que définies à l’annexe 2 de la convention du 7 décembre 1944 relative à l’aviation civile internationale[^402];
+  - d. les vols effectués exclusivement selon les règles de vol à vue telles que définies à l’annexe 2 de la convention du 7 décembre 1944 relative à l’aviation civile internationale[^405];
   - e. les vols se terminant à l’aérodrome d’où l’aéronef a décollé et au cours desquels aucun atterrissage intermédiaire prévu n’a été effectué;
   - f. les vols d’entraînement effectués exclusivement aux fins de l’obtention ou du maintien d’une licence, ou d’une qualification dans le cas du personnel navigant technique, pour autant que cela soit corroboré par une inscription correspondante dans le plan de vol et que les vols ne servent pas au transport de passagers ou de marchandises, ni pour la mise en place ou le convoyage des aéronefs;
   - g. les vols effectués exclusivement aux fins de travaux de recherche scientifique;
@@ -3463,7 +3478,7 @@ Annexe 14
 
 ## 2 Exploitants d’aéronefs
 
-- 2.1 Un État responsable est désigné conformément aux dispositions du règlement (CE) n<sup>o</sup> 748/2009[^403] pour tout exploitant d’aéronefs tenu de participer au SEQE.
+- 2.1 Un État responsable est désigné conformément aux dispositions du règlement (CE) n<sup>o</sup> 748/2009[^406] pour tout exploitant d’aéronefs tenu de participer au SEQE.
 - 2.2
   La responsabilité de l’exploitant d’aéronefs est attribuée:
   - a. à l’État qui a délivré la licence d’exploitation, ou
@@ -3548,7 +3563,7 @@ Annexe 16
 - kérosène (Jet A-1 ou Jet A): 3,15
 - Jet B: 3,10
 - essence pour avions (AVGAS): 3,10
-- 3.3 Le facteur d’émission des carburants produits à partir de biomasse est nul, pour autant que la biomasse utilisée satisfasse aux critères de durabilité fixés à l’art. 29 de la directive (UE) 2018/2001[^404].
+- 3.3 Le facteur d’émission des carburants produits à partir de biomasse est nul, pour autant que la biomasse utilisée satisfasse aux critères de durabilité fixés à l’art. 29 de la directive (UE) 2018/2001[^407].
 
 Annexe 17
 
@@ -3581,7 +3596,7 @@ Annexe 17
   - g. la somme, ventilée en fonction des États de départ et d’arrivée ainsi que du SEQE concerné (suisse ou européen), des émissions de CO<sub>2</sub> des vols qui ont été effectués par l’exploitant au cours de l’année civile et pour lesquels des données doivent être collectées;
   - h. s’il existe des déficits de données, une description des raisons desdits déficits et de la méthode utilisée pour déterminer les données de remplacement ainsi que les émissions calculées sur cette base;
   - i. pour chaque paire d’aérodromes, le code OACI des deux aérodromes, le nombre de vols pour lesquels des données doivent être collectées et les émissions annuelles découlant de ces derniers.
-- 2.2 Les petits émetteurs mentionnés à l’art. 55, par. 1, du règlement d’exécution (UE) 2018/2066[^405] peuvent estimer leur consommation de carburant à l’aide d’un instrument visé à l’art. 55, par. 2, dudit règlement.
+- 2.2 Les petits émetteurs mentionnés à l’art. 55, par. 1, du règlement d’exécution (UE) 2018/2066[^408] peuvent estimer leur consommation de carburant à l’aide d’un instrument visé à l’art. 55, par. 2, dudit règlement.
 
 Annexe 18
 
@@ -3616,8 +3631,8 @@ La vérification des rapports de suivi comprend les étapes suivantes:
 
 - 4.1
   Pour exercer l’activité de vérification qui lui est confiée, l’organisme de vérification doit être accrédité conformément:
-  - a. à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^406], ou
-  - b. au règlement (CE) n<sup>o</sup> 765/2008<sup>[^407]</sup> et au règlement d’exécution (UE) 2018/2067<sup>[^408]</sup>.
+  - a. à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^409], ou
+  - b. au règlement (CE) n<sup>o</sup> 765/2008<sup>[^410]</sup> et au règlement d’exécution (UE) 2018/2067<sup>[^411]</sup>.
 - 4.2 Il doit être indépendant de l’exploitant d’aéronefs et exercer ses activités avec professionnalisme et objectivité.
 - 4.3 Il doit justifier d’une compétence technique attestée en matière de vérification des données relatives aux émissions de CO<sub>2</sub> dans le secteur de l’aviation et d’une bonne connaissance de la procédure d’élaboration du rapport de suivi, en particulier aux stades de la collecte, de la mesure, du calcul et de la transmission des données.
 - 4.4 Il doit avoir une bonne connaissance de l’ensemble des dispositions pertinentes ainsi que des prescriptions légales et administratives en vigueur.
@@ -4054,25 +4069,28 @@ La vérification des rapports de suivi comprend les étapes suivantes:
 [^384]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
 [^385]: Introduite par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022, à l’exception de l’art. 146m, en vigueur depuis le 1er juin 2022 (RO 2022 311).
 [^386]: RS 0.814.01
-[^387]: RS 0.814.011
-[^388]: RS 641.61
-[^389]: RS 641.611
-[^390]: RS 916.171
-[^391]: RS 730.03
-[^392]: RS 730.01
-[^393]: RS 730.03
-[^394]: RS 941.210
-[^395]: RS 814.600
-[^396]: Décision déléguée (UE) 2019/708 de la Commission du 15 février 2019 complétant la directive 2003/87/CE du Parlement européen et du Conseil en ce qui concerne l’établissement de la liste des secteurs et sous-secteurs considérés comme exposés à un risque de fuite de carbone pour la période 2021-2030, Version du JO L 120 du 8.5.2019, p. 20.
-[^397]: RS 814.600
-[^398]: RS 632.10 annexe
-[^399]: RS 632.10, annexe
-[^400]: RS 510.62
-[^401]: RS 510.624
-[^402]: RS 0.748.0
-[^403]: Voir note de bas de page relative à l’art. 135, let. f.
-[^404]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21.12.2018, p. 82.
-[^405]: Voir note de bas de page relative à l’art. 52, al. 5
-[^406]: RS 946.512
-[^407]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, JO L 218 du 13.8.2008, p. 30; modifié en dernier lieu par le règlement (UE) 2019/1020, JO L 169 du 25.6.2019, p. 1.
-[^408]: Règlement d’exécution (UE) 2018/2067 de la Commission du 19 décembre 2018 concernant la vérification des données et l’accréditation des vérificateurs conformément à la directive 2003/87/CE du Parlement européen et du Conseil, JO L 334 du 31.12.2018, p. 94; modifié en dernier lieu par le règlement d’exécution (UE) 2020/2084, JO L 423 du 15.12.2020, p. 23.
+[^387]: Abrogé par le ch. I de l’O du 16 sept. 2022, avec effet au 1er oct. 2022 (RO 2022 513).
+[^388]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 513).
+[^389]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 513).
+[^390]: RS 0.814.011
+[^391]: RS 641.61
+[^392]: RS 641.611
+[^393]: RS 916.171
+[^394]: RS 730.03
+[^395]: RS 730.01
+[^396]: RS 730.03
+[^397]: RS 941.210
+[^398]: RS 814.600
+[^399]: Décision déléguée (UE) 2019/708 de la Commission du 15 février 2019 complétant la directive 2003/87/CE du Parlement européen et du Conseil en ce qui concerne l’établissement de la liste des secteurs et sous-secteurs considérés comme exposés à un risque de fuite de carbone pour la période 2021-2030, Version du JO L 120 du 8.5.2019, p. 20.
+[^400]: RS 814.600
+[^401]: RS 632.10 annexe
+[^402]: RS 632.10, annexe
+[^403]: RS 510.62
+[^404]: RS 510.624
+[^405]: RS 0.748.0
+[^406]: Voir note de bas de page relative à l’art. 135, let. f.
+[^407]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21.12.2018, p. 82.
+[^408]: Voir note de bas de page relative à l’art. 52, al. 5
+[^409]: RS 946.512
+[^410]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, JO L 218 du 13.8.2008, p. 30; modifié en dernier lieu par le règlement (UE) 2019/1020, JO L 169 du 25.6.2019, p. 1.
+[^411]: Règlement d’exécution (UE) 2018/2067 de la Commission du 19 décembre 2018 concernant la vérification des données et l’accréditation des vérificateurs conformément à la directive 2003/87/CE du Parlement européen et du Conseil, JO L 334 du 31.12.2018, p. 94; modifié en dernier lieu par le règlement d’exécution (UE) 2020/2084, JO L 423 du 15.12.2020, p. 23.

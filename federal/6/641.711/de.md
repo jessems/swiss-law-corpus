@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220601-de-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20221001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Reduktion der CO<sub>2</sub>-Emissionen
 
 (CO<sub>2</sub>-Verordnung)
 
-vom 30. November 2012 (Stand am 1. Juni 2022)
+vom 30. November 2012 (Stand am 1. Oktober 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -2292,15 +2292,30 @@ Betreiber von Anlagen, die nach Artikel 31 Absatz 1<sup>ter</sup> des CO<sub>2</
 
 <sup>2</sup> Das BAFU passt das Emissionsziel nach Artikel 67 sowie das Massnahmenziel nach Artikel 68 für das Jahr 2021 bei einer Unterschreitung des Reduktionspfades nur infolge eines Wärme- oder Kältebezugs von einem Dritten oder durch die Schliessung einer Anlage an.
 
-###### Art. 146s Anpassung des Emissions- und des Massnahmenziels in den Jahren 2022 bis 2024
-
-<sup>1</sup> Das BAFU passt das Emissionsziel nach Artikel 146*o* Absatz 2 bei einer Unterschreitung des Reduktionspfads an, wenn die in Artikel 73 Absatz 1 genannten Voraussetzungen in den Jahren 2022 bis 2024 erfüllt sind. Die Anpassung erfolgt in Abweichung von Artikel 73 Absatz 2 frühestens rückwirkend auf das Jahr 2022.
-
-<sup>2</sup> Das BAFU passt das Massnahmenziel nach Artikel 146*o* Absatz 3 an, wenn die Voraussetzungen nach Artikel 74 in den Jahren 2022 bis 2024 erfüllt sind.
+###### Art. 146s[^387]
 
 ###### Art. 146t Anrechnung von Emissionsrechten
 
 Ein Betreiber von Anlagen, der sein Emissions- oder Massnahmenziel nicht erreicht hat und dem keine Bescheinigungen nach Artikel 12 ausgestellt wurden, kann sich für die Jahre 2022–2024 Emissionsrechte im Umfang von 4,5 Prozent der Treibhausgasemissionen der Jahre 2022–2024 an die Erfüllung der Verminderungsverpflichtung anrechnen lassen.
+
+###### Art. 146u[^388] Anpassung des Emissions- und des Massnahmenziels in den Jahren 2022 bis 2024
+
+Das BAFU passt das Emissionsziel nach Artikel 67 sowie das Massnahmenziel nach Artikel 68 für die Jahre 2022 bis 2024 bei einer Unterschreitung des Reduktionspfades nur infolge eines Wärme- oder Kältebezugs von einem Dritten oder infolge der Schliessung einer Anlage an.
+
+###### Art. 146v[^389] Nichtberücksichtigung von CO<sub>2</sub>-Emissionen bei Wechsel des Energieträgers
+
+<sup>1</sup> CO<sub>2</sub>-Emissionen, die ein vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung und des UVEK empfohlener oder vom Bundesrat verordneter Wechsel des Energieträgers verursacht, werden in den Jahren 2022 bis 2024 auf Gesuch hin bei der Beurteilung der Erfüllung oder Nichterfüllung der Verminderungsverpflichtung nicht berücksichtigt.
+
+<sup>2</sup>
+
+Das Gesuch um Nichtberücksichtigung der CO<sub>2</sub>-Emissionen gemäss Absatz 1 ist dem BAFU jährlich bis zum 31. Mai des Folgejahres in der von diesem vorgeschriebenen Form einzureichen. Es muss insbesondere enthalten:
+
+- a. Art und Menge des in Folge des Energieträgerwechsels neu eingesetzten Energieträgers;
+- b. Art und Menge des in Folge des Energieträgerwechsels ersetzten Energieträgers;
+- c. Menge der durch den Energieträgerwechsel zusätzlich verursachten CO<sub>2</sub>-Emissionen;
+- d. Dauer des Energieträgerwechsels.
+
+<sup>3</sup> Das BAFU kann die mit dem Wechsel des Energieträgers verbundene Menge an CO<sub>2</sub>-Emissionen publizieren.
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -2374,7 +2389,7 @@ Anhang 2
 
 3. Ziffer 1 Buchstabe a gilt nicht für:
 
-- a. Emissionsminderungszertifikate aus Projekten nach Artikel 12 des Kyoto-Protokolls vom 11. Dezember 1997[^387], die vor dem 1. Januar 2013 registriert wurden;
+- a. Emissionsminderungszertifikate aus Projekten nach Artikel 12 des Kyoto-Protokolls vom 11. Dezember 1997[^390], die vor dem 1. Januar 2013 registriert wurden;
 - b. Emissionsminderungszertifikate aus Projekten nach Artikel 6 des Kyoto-Protokolls vom 11. Dezember 1997 über Emissionsverminderungen, die vor dem 1. Januar 2013 erzielt wurden.
 
 Anhang 2a
@@ -2407,13 +2422,13 @@ Für ein Projekt oder Programm im Inland werden keine nationalen Bescheinigungen
 
 - a. den Einsatz von Kernenergie;
 - b. Forschung und Entwicklung oder Information und Beratung;
-- c. den Einsatz biogener Brenn- und Treibstoffe, die den ökologischen und sozialen Anforderungen nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^388] und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
+- c. den Einsatz biogener Brenn- und Treibstoffe, die den ökologischen und sozialen Anforderungen nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^391] und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
 - d. den Ersatz fossiler Energieträger durch fossile Energieträger (z.B. in Heizkesseln, Fahrzeugen und Hybridfahrzeugen);
-- e. den Einsatz von Wasserstoff; ausgenommen ist die Verwendung von Biowasserstoff nach Artikel 19*a* Buchstabe f der Mineralölsteuerverordnung vom 20. November 1996[^389] in Brennstoffzellen;
+- e. den Einsatz von Wasserstoff; ausgenommen ist die Verwendung von Biowasserstoff nach Artikel 19*a* Buchstabe f der Mineralölsteuerverordnung vom 20. November 1996[^392] in Brennstoffzellen;
 - f. Strom als Brennstoffersatz für Prozesswärme; ausgenommen ist die Verwendung in Wärmepumpen;
 - g. Nutzungsverzicht oder Unternutzung;
-- h. den Einsatz von Pflanzenkohle; ausgenommen ist der Einsatz von weniger als acht Tonnen pro Hektare pro Kreditierungsperiode, wenn die eingesetzte Pflanzenkohle den Anforderungen nach der Dünger-Verordnung vom 10. Januar 2001[^390] entspricht;
-- i. den Einsatz von Ad- und Absorptionstechniken zur Bereitstellung von Kälte oder Wärme; ausgenommen ist deren Einsatz bei der dezentralen Nutzung von ausreichend verfügbarer Abwärme nach Artikel 2 Buchstabe e der Energieförderungsverordnung vom 1. November 2017[^391].
+- h. den Einsatz von Pflanzenkohle; ausgenommen ist der Einsatz von weniger als acht Tonnen pro Hektare pro Kreditierungsperiode, wenn die eingesetzte Pflanzenkohle den Anforderungen nach der Dünger-Verordnung vom 10. Januar 2001[^393] entspricht;
+- i. den Einsatz von Ad- und Absorptionstechniken zur Bereitstellung von Kälte oder Wärme; ausgenommen ist deren Einsatz bei der dezentralen Nutzung von ausreichend verfügbarer Abwärme nach Artikel 2 Buchstabe e der Energieförderungsverordnung vom 1. November 2017[^394].
 - [tab]
 
 Anhang 3a
@@ -2477,8 +2492,8 @@ dabei bedeuten:
 - RE<sub>bestehend,y</sub> Emissionen des Referenzszenarios von bestehenden Bezügern im Jahr y [tCO<sub>2</sub>eq] s. Gleichung (3)
 - F<sub>KEV</sub> Abschlagfaktor kostendeckende Einspeisevergütung (KEV); dieser Parameter ist gleich 1 zu setzen.
 - Wird mit der Wärmequelle des Wärmeverbundes Elektrizität produziert und wird diese durch die kostendeckende Einspeisevergütung vergütet, ist der einzusetzende Parameter wie folgt zu bestimmen:
-- 1. für KEV-Projekte vor dem 1. Januar 2018 ist nach Anhang 1.5 der Energieverordnung vom 7. Dezember 1998[^392] (EnV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen; oder
-- 2. für KEV-Projekte ab dem 1. Januar 2018 ist nach Anhang 1.5 der Verordnung über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien vom 1. November 2017[^393] (EnFV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen.
+- 1. für KEV-Projekte vor dem 1. Januar 2018 ist nach Anhang 1.5 der Energieverordnung vom 7. Dezember 1998[^395] (EnV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen; oder
+- 2. für KEV-Projekte ab dem 1. Januar 2018 ist nach Anhang 1.5 der Verordnung über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien vom 1. November 2017[^396] (EnFV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen.
 
 Die einzelnen Terme sind wie folgt zu berechnen:
 
@@ -2580,7 +2595,7 @@ Bei der Messung der gelieferten Wärme (W<sub>neu,1,y</sub>) (W<sub>bestehend,l,
 - b. als Datenquelle muss ein Wärmemengenzähler verwendet werden;
 - c. die Messung hat in Megawattstunden (MWh) zu erfolgen;
 - d. die Messung hat kontinuierlich zu erfolgen;
-- e. die Qualitätssicherung hat nach den Anforderungen der Messmittelverordnung vom 15. Februar 2006[^394] (MessMV) und den entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements (EJPD) zu erfolgen; und
+- e. die Qualitätssicherung hat nach den Anforderungen der Messmittelverordnung vom 15. Februar 2006[^397] (MessMV) und den entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements (EJPD) zu erfolgen; und
 - f. als Messort ist die Übergabestelle des Wärmeverbundes zum Bezüger zu verwenden.
 
 ### 4.3 Alter des ersetzten Kessels
@@ -2665,7 +2680,7 @@ Für die Festlegung des Werts für den in den Berechnungen der Emissionsverminde
 
 - [tab] Die Emissionsverminderungen können ex-ante aufgrund von Messdaten der vorhergegangenen ein bis drei Jahre ermittelt oder gemäss nachfolgender Formel berechnet werden:
 
-*ER**<sub>ex-ante,y,Fackel</sub>**= (AE – OX) * SE * FOD**CH4,y*** GWP**eff,CH4**– PE**y*(1)
+*ER**<sub>ex-ante,y,Fackel</sub>**= (AE – OX) * SE * FOD**CH4,y*** GWP**eff,CH4**– PE**y* (1)
 
 - [tab] dabei bedeuten:
 - ER<sub>ex-ante,y,Fackel</sub> Abgeschätzte Emissionsverminderungen bei einer Schwachgasbehandlung im Jahr y (tCO<sub>2</sub>eq).
@@ -2922,7 +2937,7 @@ Anhang 6
 
 Ein Betreiber von Anlagen, der mindestens eine der folgenden Tätigkeiten ausübt, muss am EHS teilnehmen:
 
-- 1. Verbrennung von fossilen oder teilweise fossilen Energieträgern mit einer Gesamtfeuerungswärmeleistung von über 20 MW; ausgenommen ist die Verbrennung von fossilen oder teilweise fossilen Energieträgern in Anlagen, deren Hauptzweck die Entsorgung von Siedlungsabfällen nach Artikel 3 Buchstabe a VVEA[^395] ist;
+- 1. Verbrennung von fossilen oder teilweise fossilen Energieträgern mit einer Gesamtfeuerungswärmeleistung von über 20 MW; ausgenommen ist die Verbrennung von fossilen oder teilweise fossilen Energieträgern in Anlagen, deren Hauptzweck die Entsorgung von Siedlungsabfällen nach Artikel 3 Buchstabe a VVEA[^398] ist;
 - 2. Raffination von Mineralöl;
 - 3. Herstellung von Koks;
 - 4. Röstung oder Sinterung einschliesslich Pelletierung von Metallerz, einschliesslich Sulfiderz;
@@ -3097,7 +3112,7 @@ Anhang 9
 ## 3 Anpassungsfaktoren
 
 - 3.1
-  Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2019/708/EU[^396] aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
+  Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2019/708/EU[^399] aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
   - 3.1.1 für das Jahr 2021: 0,3
   - 3.1.2 für das Jahr 2022: 0,3
   - 3.1.3 für das Jahr 2023: 0,3
@@ -3110,7 +3125,7 @@ Anhang 9
   - 3.1.10 für das Jahr 2030: 0
 - 3.2 Liefert ein Betreiber einer Anlage Wärme an Dritte, so ist der Anpassungsfaktor des Wärmebezügers massgebend.
 - 3.3 Der Anpassungsfaktor für messbare Wärme beträgt 0,3, wenn sie über ein Netzwerk verteilt und zur Warmwasserbereitung, Raumheizung oder Raumkühlung in Gebäuden oder an Standorten, deren Betreiber nicht am EHS teilnehmen, verwendet wird; ausgenommen ist messbare Wärme, die direkt oder indirekt für die Herstellung von Produkten oder die Stromerzeugung verwendet wird.
-- 3.4 Für die Herstellung von Niacin sowie für Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Buchstabe c VVEA[^397] ist, beträgt der Anpassungsfaktor 1.
+- 3.4 Für die Herstellung von Niacin sowie für Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Buchstabe c VVEA[^400] ist, beträgt der Anpassungsfaktor 1.
 
 ## 4 Besondere Anpassungsfaktoren bei mit Brennstoffen undStrom betriebenen Produktionsprozessen
 
@@ -3175,7 +3190,7 @@ Anhang 10
 
 # Treibstoffe, deren CO<sub>2</sub>-Emissionen kompensiert werden müssen
 
-| Zolltarifnummer<sup>[^398]</sup> | Warenbezeichnung | Emissionsfaktor t CO<sub>2</sub> je 1000 kg | Emissionsfaktor t CO<sub>2</sub>je TJ | Emissionsfaktor t CO<sub>2</sub> je m<sup>3</sup> |
+| Zolltarifnummer<sup>[^401]</sup> | Warenbezeichnung | Emissionsfaktor t CO<sub>2</sub> je 1000 kg | Emissionsfaktor t CO<sub>2</sub>je TJ | Emissionsfaktor t CO<sub>2</sub> je m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Benzin und seine Fraktionen, sowie Mineralölanteil in Mischungen dieser Nummer, ohne Flugbenzin | 3,15 | 73,80 bei einem Heizwert (Hu) von 42,6 MJ/kg | 2,32 bei einer Dichte* von 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Flugbenzin | 3,17 | 72,50 bei einem Heizwert (Hu) von 43,7 MJ/kg | 2,27 bei einer Dichte* von 715 kg/m<sup>3</sup> |
@@ -3201,7 +3216,7 @@ Anhang 11
 
 Für die folgenden Brennstoffe gelten die folgenden Abgabesätze:
 
-| Zolltarifnummer<sup>[^399]</sup> | Warenbezeichnung | Abgabesatz<br>Fr. |
+| Zolltarifnummer<sup>[^402]</sup> | Warenbezeichnung | Abgabesatz<br>Fr. |
 |---|---|---|
 |  |  | je 1 000 kg |
 | 2701. | Steinkohle; Briketts und ähnliche feste Brennstoffe aus Steinkohle: |  |
@@ -3406,7 +3421,7 @@ Anhang 12
 ## 5 Geodaten
 
 - 5.1 Die gesuchstellende Person stellt dem swisstopo und dem Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des swisstopo unentgeltlich zur Verfügung.
-- 5.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetz vom 5. Oktober 2007[^400] sowie der Landesgeologieverordnung vom 21. Mai 2008[^401] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
+- 5.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetz vom 5. Oktober 2007[^403] sowie der Landesgeologieverordnung vom 21. Mai 2008[^404] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
 - 5.3 Es stellt die primären und die prozessierten primären Geodaten innert 24 Monaten nach Abschluss der Prospektion und innert 12 Monaten nach Abschluss der Erschliessung der Öffentlichkeit zur Verfügung.
 - [tab]
 
@@ -3425,7 +3440,7 @@ Anhang 13
   - a. Flüge, die ausschliesslich zur Beförderung von in offizieller Mission befindlichen Monarchinnen und Monarchen und ihren unmittelbaren Familienangehörigen sowie von Staatschefinnen und -chefs, Regierungschefinnen und -chefs und von zur Regierung gehörenden Ministerinnen und Ministern durchgeführt werden, soweit dies durch einen entsprechenden Statusindikator im Flugplan vermerkt ist;
   - b. Militär-, Zoll- und Polizeiflüge;
   - c. Flüge im Zusammenhang mit Such- und Rettungsflugeinsätzen, Löschflüge, Flüge im humanitären Einsatz sowie Ambulanzflüge in medizinischen Notfällen;
-  - d. Flüge, die ausschliesslich nach Sichtflugregeln im Sinne von Anhang 2 des Übereinkommens vom 7. Dezember 1944[^402] über die internationale Zivilluftfahrt durchgeführt werden;
+  - d. Flüge, die ausschliesslich nach Sichtflugregeln im Sinne von Anhang 2 des Übereinkommens vom 7. Dezember 1944[^405] über die internationale Zivilluftfahrt durchgeführt werden;
   - e. Flüge, bei denen das Luftfahrzeug ohne geplante Zwischenlandung wieder zum Ausgangsort zurückkehrt;
   - f. Übungsflüge, die ausschliesslich zum Erwerb oder Erhalt einer Pilotenlizenz oder einer Berechtigung für die Cockpit-Besatzung durchgeführt werden, sofern dies im Flugplan entsprechend vermerkt ist und die Flüge nicht zur Beförderung von Fluggästen oder Fracht oder zur Positionierung oder Überführung von Luftfahrzeugen dienen;
   - g. Flüge, die ausschliesslich der wissenschaftlichen Forschung dienen;
@@ -3459,7 +3474,7 @@ Anhang 14
 
 ## 2 Luftfahrzeugbetreiber
 
-- 2.1 Für Luftfahrzeugbetreiber, die zur Teilnahme am EHS verpflichtet sind, ergibt sich der für deren Verwaltung zuständige Staat aus der Verordnung (EG) Nr. 748/2009[^403].
+- 2.1 Für Luftfahrzeugbetreiber, die zur Teilnahme am EHS verpflichtet sind, ergibt sich der für deren Verwaltung zuständige Staat aus der Verordnung (EG) Nr. 748/2009[^406].
 - 2.2
   Massgebend für die Verwaltung von Luftfahrzeugbetreibern ist:
   - a. welcher Staat die Betriebsgenehmigung erteilt hat; oder
@@ -3502,7 +3517,7 @@ BM Benchmark
 
 *Zuteilung**<sub>202x</sub>**= Zuteilung**<sub>2020</sub>**– x * 0.022 * Zuteilung**<sub>2020</sub>*
 
-Zuteilung<sub>202x</sub>Zuteilung für das Jahr 202x; mit x = 1, 2, 3 etc.
+Zuteilung<sub>202x</sub> Zuteilung für das Jahr 202x; mit x = 1, 2, 3 etc.
 
 Anhang 16
 
@@ -3543,7 +3558,7 @@ Anhang 16
 - Kerosin (Jet A-1 oder Jet A): 3,15
 - Jet B: 3,10
 - Flugbenzin (AvGas): 3,10
-- 3.3 Der Emissionsfaktor von Treibstoffen aus Biomasse ist null, sofern die eingesetzte Biomasse die Nachhaltigkeitskriterien nach Artikel 29 der Richtlinie (EU) 2018/2001[^404] erfüllt.
+- 3.3 Der Emissionsfaktor von Treibstoffen aus Biomasse ist null, sofern die eingesetzte Biomasse die Nachhaltigkeitskriterien nach Artikel 29 der Richtlinie (EU) 2018/2001[^407] erfüllt.
 
 Anhang 17
 
@@ -3576,7 +3591,7 @@ Anhang 17
   - g. die Summe aller CO<sub>2</sub>-Emissionen der Flüge, für die Daten zu erfassen sind und die vom Betreiber im Kalenderjahr durchgeführt wurden, aufgeschlüsselt nach Abflug- und Ankunftsstaaten sowie aufgeschlüsselt nach Schweizer EHS und EHS der Europäischen Union;
   - h. bei Datenlücken eine Beschreibung der Gründe für die Datenlücke, die angewandte Methode zur Schätzung der Ersatzdaten und die daraus berechneten Emissionen;
   - i. für jedes Flugplatzpaar die Flugplatz-Bezeichnung gemäss ICAO und die Anzahl Flüge, für die Daten zu erfassen sind, und die damit verbundenen Jahresemissionen.
-- 2.2 Kleinemittenten gemäss Artikel 55 Absatz 1 der Durchführungsverordnung (EU) 2018/2066[^405] können ihren Treibstoffverbrauch mit einem Instrument für Kleinemittenten gemäss Artikel 55 Absatz 2 der Durchführungsverordnung (EU) 2018/2066 schätzen.
+- 2.2 Kleinemittenten gemäss Artikel 55 Absatz 1 der Durchführungsverordnung (EU) 2018/2066[^408] können ihren Treibstoffverbrauch mit einem Instrument für Kleinemittenten gemäss Artikel 55 Absatz 2 der Durchführungsverordnung (EU) 2018/2066 schätzen.
 
 Anhang 18
 
@@ -3611,8 +3626,8 @@ Die Verifizierung der Monitoringberichte erfolgt in folgenden Schritten:
 
 - 4.1
   Die Verifizierungsstelle muss für die Verifizierungstätigkeit, für die sie beauftragt wird, akkreditiert sein gemäss:
-  - a. der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996<sup>[^406]</sup>; oder
-  - b. der Verordnung (EG) Nr. 765/2008<sup>[^407]</sup> sowie der Durchführungsverordnung (EU) 2018/2067<sup>[^408]</sup>.
+  - a. der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996<sup>[^409]</sup>; oder
+  - b. der Verordnung (EG) Nr. 765/2008<sup>[^410]</sup> sowie der Durchführungsverordnung (EU) 2018/2067<sup>[^411]</sup>.
 - 4.2 Sie muss vom Luftfahrzeugbetreiber unabhängig sein und ihre Aufgaben professionell und objektiv durchführen.
 - 4.3 Sie muss über nachweisbare fachliche Kompetenzen im Zusammenhang mit der Verifizierung von CO<sub>2</sub>-Emissionsdaten im Bereich des Luftverkehrs verfügen und vertraut sein mit dem Zustandekommen aller Informationen für den Monitoringbericht, insbesondere im Hinblick auf die Sammlung, messtechnische Erhebung, Berechnung und Übermittlung von Daten.
 - 4.4 Sie muss vertraut sein mit allen relevanten Bestimmungen sowie den geltenden Rechts- und Verwaltungsvorschriften.
@@ -4005,25 +4020,28 @@ Die Verifizierung der Monitoringberichte erfolgt in folgenden Schritten:
 [^384]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
 [^385]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022, Art. 146m seit 1. Juni 2022 (AS 2022 311).
 [^386]: SR 0.814.01
-[^387]: SR 0.814.011
-[^388]: SR 641.61
-[^389]: SR 641.611
-[^390]: SR 916.171
-[^391]: SR 730.03
-[^392]: SR 730.01
-[^393]: SR 730.03
-[^394]: SR 941.210
-[^395]: SR 814.600
-[^396]: Delegierter Beschluss (EU) 2019/708 der Kommission vom 15. Februar 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates hinsichtlich der Festlegung der Sektoren und Teilsektoren, bei denen davon ausgegangen wird, dass für sie im Zeitraum 2021–2030 ein Risiko der Verlagerung von CO2-Emissionen besteht, Fassung gemäss ABl. L 120 vom 8.5.2019, S. 20.
-[^397]: SR 814.600
-[^398]: SR 632.10 Anhang
-[^399]: SR 632.10 Anhang
-[^400]: SR 510.62
-[^401]: SR 510.624
-[^402]: SR 0.748.0
-[^403]: Siehe Fussnote zu Art. 135 Bst. f.
-[^404]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21.12.2018, S. 82.
-[^405]: Siehe Fussnote zu Art. 52 Abs. 5.
-[^406]: SR 946.512
-[^407]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. L 218 vom 13.8.2008, S. 30, zuletzt geändert durch Verordnung (EU) 2019/1020, ABl. L 169 vom 25.6.2019, S. 1.
-[^408]: Durchführungsverordnung (EU) 2018/2067 der Kommission vom 19. Dezember 2018 über die Prüfung von Daten und die Akkreditierung von Prüfstellen gemäss der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, ABl. L 334 vom 31.12.2018, S. 94, zuletzt geändert durch Durchführungsverordnung (EU) 2020/2084, ABl. L 423 vom 15.12.2020, S. 23.
+[^387]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2022, mit Wirkung seit 1. Okt. 2022 (AS 2022 513).
+[^388]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 513).
+[^389]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 513).
+[^390]: SR 0.814.011
+[^391]: SR 641.61
+[^392]: SR 641.611
+[^393]: SR 916.171
+[^394]: SR 730.03
+[^395]: SR 730.01
+[^396]: SR 730.03
+[^397]: SR 941.210
+[^398]: SR 814.600
+[^399]: Delegierter Beschluss (EU) 2019/708 der Kommission vom 15. Februar 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates hinsichtlich der Festlegung der Sektoren und Teilsektoren, bei denen davon ausgegangen wird, dass für sie im Zeitraum 2021–2030 ein Risiko der Verlagerung von CO2-Emissionen besteht, Fassung gemäss ABl. L 120 vom 8.5.2019, S. 20.
+[^400]: SR 814.600
+[^401]: SR 632.10 Anhang
+[^402]: SR 632.10 Anhang
+[^403]: SR 510.62
+[^404]: SR 510.624
+[^405]: SR 0.748.0
+[^406]: Siehe Fussnote zu Art. 135 Bst. f.
+[^407]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21.12.2018, S. 82.
+[^408]: Siehe Fussnote zu Art. 52 Abs. 5.
+[^409]: SR 946.512
+[^410]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. L 218 vom 13.8.2008, S. 30, zuletzt geändert durch Verordnung (EU) 2019/1020, ABl. L 169 vom 25.6.2019, S. 1.
+[^411]: Durchführungsverordnung (EU) 2018/2067 der Kommission vom 19. Dezember 2018 über die Prüfung von Daten und die Akkreditierung von Prüfstellen gemäss der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, ABl. L 334 vom 31.12.2018, S. 94, zuletzt geändert durch Durchführungsverordnung (EU) 2020/2084, ABl. L 423 vom 15.12.2020, S. 23.
