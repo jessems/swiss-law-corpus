@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213488/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/222524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -126,7 +126,7 @@ bewilligt hat,
 g. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
 dem sie das 50. Altersjahr vollenden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 3
 
@@ -145,7 +145,7 @@ ist.
 
 Zuständigkeiten
 
-§ 3.31 1 Sieht das Gesetz nichts anderes vor, übt die Schulpflege
+§ 3.56 1 Sieht das Gesetz nichts anderes vor, übt die Schulpflege
 die Rechte und Pflichten des Arbeitgebers aus.
 2 Das Volksschulamt ist zuständig für:
 a. die Auflösung des Arbeitsverhältnisses infolge Invalidität,
@@ -154,14 +154,12 @@ oder für eine allfällige Verlängerung des Anstellungsverhältnisses
 für die Abfindungsdauer,
 c. die Weiterausrichtung des Lohnes gemäss § 99 Abs. 4 und 5 der
 Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)3,
-d. die Genehmigung des Verzichts auf eine Bewährungsfrist gemäss
-§ 18 Abs. 3 VVO,
-e. die Freistellung gemäss § 15 Abs. 2 VVO,
-f.42 die Zuordnung der einzelnen Tätigkeiten der Lehrpersonen zu
+d. die Freistellung gemäss § 15 Abs. 2 VVO,
+e.42 die Zuordnung der einzelnen Tätigkeiten der Lehrpersonen zu
 den Tätigkeitsbereichen gemäss §§ 7, 10 a, 10 b, 10 c und 10 f.
-3 Das Volksschulamt fasst die Beschlüsse gemäss Abs. 2 lit. a–c sowie
-e in der Regel nach Rücksprache mit der Gemeinde. Die Festsetzung
-einer Abfindung gemäss lit. b erfolgt im Einvernehmen mit dem Personalamt.50
+3 Das Volksschulamt fasst die Beschlüsse gemäss Abs. 2 lit. a–d in
+der Regel nach Rücksprache mit der Gemeinde. Die Festsetzung einer
+Abfindung gemäss lit. b erfolgt im Einvernehmen mit dem Personalamt.
 
 Meldepflicht
 
@@ -178,6 +176,7 @@ Personalkommission
 § 6.31 1 Das Volksschulamt ernennt eine Personalkommission, die
 in Lehrpersonalfragen beratende Funktionen wahrnimmt.
 2 Es regelt die Zuständigkeit, die Zusammensetzung und die Arbeitsweise der Kommission.
+
 4
 
 Lehrpersonalverordnung (LPVO)
@@ -211,7 +210,7 @@ Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 personen
 2 Der Beschäftigungsgrad einer Lehrperson bestimmt die zu leistende Arbeitszeit.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
 
@@ -315,7 +314,7 @@ auf das nächste
 b. die Lehrperson in Bezug auf die Tätigkeitsbereiche gemäss §§ 10 a Schuljahr
 und 10 b ausserordentliche, nicht vorgesehene Leistungen erbringen muss und darüber die Schulleitung innert zweier Wochen informiert hat.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 7
 
@@ -402,7 +401,7 @@ ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) od
 schriftlichen Nachweis wie folgt angerechnet:
 a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG5, an Sonderschulen oder in Sonderschulheimen,
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 9
 
@@ -488,7 +487,7 @@ teilweise vergüten.31
 4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Gemeinde
 die Spesen vergüten.50
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 11
 
@@ -547,11 +546,10 @@ Lehrpersonalverordnung (LPVO)
 
 5 Eine Lohnerhöhung gemäss Abs. 2–4 wird gestützt auf die im laufenden Schuljahr durchgeführte Mitarbeiterbeurteilung gewährt. Wurde
 die Mitarbeiterbeurteilung ausnahmsweise verschoben, kann die Lohnerhöhung gestützt auf die letztjährige Mitarbeiterbeurteilung der gleichen Gemeinde gewährt werden.54
-6 Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit
-«Ungenügend» qualifiziert werden, können durch das Volksschulamt
-auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden.
-Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen. Diese
-beschränkt sich auf die beanstandeten Tätigkeiten.31
+6 Lehrpersonen sowie Schulleiterinnen und Schulleiter, deren Leistung oder Verhalten mit mangelhaft bzw. unbefriedigend qualifiziert
+wird, können durch das Volksschulamt auf Antrag der Schulpflege in
+eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung ist eine schriftliche Mahnung, verbunden mit einer Frist zur Verbesserung von längstens drei Monaten. Eine zweite Rückstufung kann
+frühestens ein Jahr nach der ersten Rückstufung erfolgen.56
 
 § 25.22 1 Individuelle Lohnerhöhungen sind nur im Rahmen der Ergänzende
 Bestimmungen
@@ -573,7 +571,7 @@ Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden
 Volksschulverordnung vom 28. Juni 20066 gewährleistet sind. In Ausnahmefällen kann die Gemeinde von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.50
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 13
 
@@ -598,8 +596,8 @@ Zivilschutz- und Zivildienstleistungen nicht zur Kompensation während der Unter
 Niederkunftstermin in die Schulferien, wird diese Zeit an den Mutterschaftsurlaub angerechnet. Ersucht die Lehrerin oder die Schulleiterin
 nach der Niederkunft um Entlassung, wird das Arbeitsverhältnis auf
 Ende des bezahlten Schwangerschafts- und Mutterschaftsurlaubs aufgelöst.
-5 Lehrpersonen müssen den bezahlten Vaterschaftsurlaub gemäss
-§ 96 a VVO3 wochenweise beziehen. Es besteht kein Anspruch auf unbezahlten Urlaub.52
+5 Lehrpersonen müssen den bezahlten Urlaub gemäss § 96 a VVO3
+wochenweise beziehen. Es besteht kein Anspruch auf unbezahlten Urlaub.57
 
 Bezahlter
 Urlaub
@@ -660,7 +658,7 @@ b. ein Lehrdiplom für die Sekundarstufe verfügt: um zwei Lohnstufen.
 Ferien während der Schulferien.
 2 . . .51
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 15
 
@@ -743,7 +741,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.17
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 17
 
@@ -814,7 +812,7 @@ Lohneinstufung übernommen. Die weitere Lohnentwicklung wird ausgesetzt, bis die
 3 Hat die Gemeinde eine Lehrperson gegenüber den kantonalen
 Vorgaben betragsmässig tiefer eingestuft, wird die Lehrperson gemäss
 den kantonalen Vorgaben eingestuft.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 19
 
@@ -861,6 +859,10 @@ Lehrpersonalverordnung (LPVO)
 Bei einer Anstellung an Regelklassen der Kindergartenstufe vor
 Inkraftsetzung der Änderung vom 18. März 2015 der Lehrpersonalverordnung wird der Beschäftigungsgrad für das erste nach deren Inkraftsetzung fällige Dienstaltersgeschenk zu 87% berücksichtigt.
 
+Übergangsbestimmung zur Änderung vom 16. März 2022
+(OS 77, 400)
+Auf Rückstufungen, die vor Inkrafttreten der Änderung eingeleitet wurden, bleibt das bisherige Recht anwendbar.
+
 1
 
 OS 56, 309.
@@ -884,24 +886,24 @@ seit 16. August 2007.
 Kraft seit 31. Dezember 2007.
 16 Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 1. Januar 2008.
-17 Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft
+2
+
+1. 1. 23 - 119
+
+21
+
+412.311
+17
+
+Lehrpersonalverordnung (LPVO)
+
+Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft
 seit 1. Mai 2008.
 18 Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft
 seit 16. August 2008.
 19 Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In
 Kraft seit 16. August 2008.
-2
-
-1. 4. 22 - 116
-
-21
-
-412.311
-20
-
-Lehrpersonalverordnung (LPVO)
-
-Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In
+20 Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In
 Kraft seit 16. August 2009.
 21 Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft
 seit 1. Januar 2011.
@@ -938,12 +940,6 @@ Kraft seit 1. August 2014.
 In Kraft seit 1. August 2015.
 38 Fassung gemäss RRB vom 9. Juli 2014 (OS 69, 386; ABl 2014-08-22). In Kraft
 seit 1. August 2015.
-39 Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft
-seit 1. Juli 2016.
-40 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In
-Kraft seit 1. Dezember 2016.
-41 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 478; ABl 2016-11-04). In
-Kraft seit 1. Januar 2017.
 
 22
 
@@ -951,9 +947,15 @@ Lehrpersonalverordnung (LPVO)
 
 412.311
 
-42
+39
 
-Eingefügt durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft
+Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft
+seit 1. Juli 2016.
+40 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In
+Kraft seit 1. Dezember 2016.
+41 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 478; ABl 2016-11-04). In
+Kraft seit 1. Januar 2017.
+42 Eingefügt durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft
 seit 1. August 2017.
 43 Fassung gemäss RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft
 seit 1. August 2017.
@@ -981,8 +983,12 @@ Kraft seit 1. Januar 2021.
 Kraft seit 1. August 2021.
 55 Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 6; ABl 2021-11-05). In
 Kraft seit 1. Januar 2022.
+56 Fassung gemäss RRB vom 16. März 2022 (OS 77, 400; ABl 2022-03-25). In Kraft
+seit 1. Oktober 2022.
+57 Fassung gemäss RRB vom 31. August 2022 (OS 77, 466; ABl 2022-09-09). In
+Kraft seit 1. Juli 2022.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 23
 
@@ -1188,7 +1194,7 @@ k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogi
 l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 Lohn pro Unterrichtslektion
 in Franken
