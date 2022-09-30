@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/3099/show_as_json"
+version: "2022-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/3431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Finanzierung von Pflegeleistungen
 
-Vom 22.02.2011 (Stand 01.01.2022)
+Vom 22.02.2011 (Stand 01.10.2022)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 ###### § 1<sup>bis</sup> \* Erhöhter Pflegebedarf
 
-<sup>1</sup> Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit CHF 76.35 pro Stunde abgegolten. Zusätzlich werden die Kosten für Produkte der Mittel- und Gegenständeliste[^3] übernommen, welche sich aus dem erhöhten Pflegebedarf ergeben. \*
+<sup>1</sup> Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit CHF 76.35 pro Stunde abgegolten. \*
 
 <sup>2</sup> Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags des Krankenversicherers und der versicherten Person. \*
 
@@ -168,6 +168,7 @@ GS 37.0396
 | 28.09.2021 | 01.01.2022 | § 1 Abs. 1, Bst. k. | geändert | GS 2021.082 |
 | 28.09.2021 | 01.01.2022 | § 1 Abs. 1, Bst. l. | geändert | GS 2021.082 |
 | 28.09.2021 | 01.01.2022 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2021.082 |
+| 25.10.2022 | 01.10.2022 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2022.082 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -233,6 +234,7 @@ GS 37.0396
 | § 1<sup>bis</sup> Abs. 1 | 19.03.2019 | 01.04.2019 | geändert | GS 2019.013 |
 | § 1<sup>bis</sup> Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | 2019.062 |
 | § 1<sup>bis</sup> Abs. 1 | 28.09.2021 | 01.01.2022 | geändert | GS 2021.082 |
+| § 1<sup>bis</sup> Abs. 1 | 25.10.2022 | 01.10.2022 | geändert | GS 2022.082 |
 | § 1<sup>bis</sup> Abs. 2 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
 | § 1<sup>bis</sup> Abs. 3 | 19.03.2019 | 01.04.2019 | geändert | GS 2019.013 |
 | § 1<sup>bis</sup> Abs. 4 | 20.03.2018 | 01.01.2018 | aufgehoben | GS 2018.020 |
@@ -257,4 +259,3 @@ GS 37.0396
 
 [^1]: SGS 100
 [^2]: SGS 362
-[^3]: Anhang 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV; SR 832.112.31).
