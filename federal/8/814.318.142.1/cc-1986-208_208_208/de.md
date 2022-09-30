@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20220101-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20221001/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20221001-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Luftreinhalte-Verordnung
 
 (LRV)
 
-vom 16. Dezember 1985 (Stand am 1. Januar 2022)
+vom 16. Dezember 1985 (Stand am 1. Oktober 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -257,7 +257,7 @@ Steht fest oder ist zu erwarten, dass Fahrzeuge oder Verkehrsanlagen übermässi
 
 <sup>1</sup> Maschinen und Geräte für den Einsatz auf Baustellen mit einer Leistung des Verbrennungsmotors mit Kompressionszündung von mehr als 18 kW (Baumaschinen) müssen die Anforderungen nach Anhang 4 Ziffer 3 einhalten.
 
-<sup>2</sup> ...[^16]
+<sup>2</sup> …[^16]
 
 <sup>3</sup> Baumaschinen dürfen nur mit einem Partikelfiltersystem betrieben werden, dessen Konformität mit den Anforderungen nach Anhang 4 Ziffern 32 und 33 nachgewiesen ist.
 
@@ -286,7 +286,7 @@ Der Nachweis der Konformität umfasst:
 
 <sup>3</sup> Der Hersteller oder Importeur muss die Konformitätserklärung nach dem Inverkehrbringen der Baumaschine oder des Partikelfiltersystems zehn Jahre lang aufbewahren.
 
-## 5. Abschnitt: ...
+## 5. Abschnitt: …
 
 ###### Art. 20[^22]
 
@@ -311,7 +311,7 @@ Der Nachweis der Konformität umfasst:
 
 <sup>2</sup> Der Nachweis der Konformität kann auch mit einer Bescheinigung einer Konformitätsbewertungsstelle nach Artikel 18 THG[^26], dass der Typ der Maschine oder des Geräts mit Verbrennungsmotor die Anforderungen von Anhang 4 Ziffer 4 erfüllt (Konformitätsbescheinigung), erbracht werden. Dabei muss der Motor mit der Handelsmarke oder dem Handelsnamen des Herstellers des Motors und dem Namen der Konformitätsbewertungsstelle gekennzeichnet sein.
 
-## 5b. Abschnitt: ...
+## 5b. Abschnitt: …
 
 ###### Art. 20d und 20e[^27]
 
@@ -507,7 +507,7 @@ Die Verordnung vom 10. Dezember 1984[^52] über Luftreinhalte-Massnahmen bei Feu
 
 <sup>3</sup> Für bereits bestehende übermässige Immissionen sind die Massnahmenpläne nach Artikel 3l innert dreier Jahre nach Inkrafttreten dieser Verordnung zu erstellen.
 
-## 3a. Abschnitt:...
+## 3a. Abschnitt:…
 
 ###### Art. 42a[^53]
 
@@ -533,7 +533,7 @@ Diese Verordnung tritt am 1. März 1986 in Kraft.
 
 <sup>1</sup> Für Anlagen, die gemäss der Änderung vom 23. Juni 2004 sanierungspflichtig werden, aber bereits die vorsorglichen Emissionsbegrenzungen auf Grund der bisherigen Bestimmungen erfüllen, gewährt die Behörde abweichend von Artikel 10 Sanierungsfristen von sechs bis zehn Jahren. Vorbehalten bleiben die Bestimmungen von Artikel 10 Absatz 2 Buchstaben a und c.
 
-<sup>2</sup> ...[^59]
+<sup>2</sup> …[^59]
 
 <sup>3</sup> Motorenbenzin und Dieselöl, welche die bisherigen Anforderungen nach Anhang 5 dieser Verordnung[^60] erfüllen, dürfen aus zugelassenen Lagern, Pflichtlagern und aus Lagern der Armee bis zum 31. Dezember 2008 in Verkehr gebracht werden.
 
@@ -579,6 +579,18 @@ Für Anlagen nach Anhang 2 Ziffer 551, die gemäss der Änderung vom 12. Februar
 # Übergangsbestimmungen zur Änderung vom 20. Oktober 2021[^67]
 
 Für Zementöfen und Kalkklinkeröfen, die gemäss der Änderung vom 20. Oktober 2021 sanierungspflichtig werden, aber die vorsorglichen Emissionsbegrenzungen nach den bisherigen Bestimmungen erfüllen, gewährt die Behörde abweichend von Artikel 10 Sanierungsfristen von zehn Jahren; vorbehalten bleiben die Bestimmungen von Artikel 10 Absatz 2 Buchstaben a und c.
+
+# Übergangsbestimmungen zur Änderung vom 16. September 2022[^68]
+
+<sup>1</sup> Für Feuerungsanlagen, die für den Betrieb mit Gas und Heizöl ausgerüstet sind und die aufgrund einer Empfehlung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation oder auf Anordnung des Bundesrats mit Heizöl «Extra leicht» betrieben werden, gelten abweichend von Anhang 3 Ziffer 411 folgende Emissionsgrenzwerte:
+
+| – Kohlenmonoxid (CO) | [tab]170 mg/m<sup>3</sup> |
+|---|---|
+| – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid | [tab]250 mg/m<sup>3</sup> |
+
+<sup>2</sup> Bei Anlagen nach Absatz 1 muss zum Zeitpunkt der Umstellung auf Heizöl «Extra leicht», spätestens jedoch innert 30 Tagen, der Brenner durch eine Fachperson gewartet werden. Dabei ist eine Emissionsmessung durchzuführen, und die Messresultate sind der zuständigen Behörde zu übermitteln.
+
+<sup>3</sup> Die Emissionsgrenzwerte nach Absatz 1 sind befristet bis zum 31. März 2023.
 
 Anhang 1
 
@@ -717,7 +729,7 @@ Für die Begrenzung der einzelnen Inhaltsstoffe des Staubes gelten die Anforderu
 | Thallium | und seine Verbindungen | Tl | 1 |
 | Vanadium | und seine Verbindungen | V | 3 |
 | Zinn | und seine Verbindungen | Sn | 3 |
-| <sup>1</sup>Soweit nicht als krebserzeugende Verbindung nach Ziffer 8 erfasst.<sup>2</sup>Soweit leicht löslich. | [tab] | [tab] |  |
+| <sup>1</sup> Soweit nicht als krebserzeugende Verbindung nach Ziffer 8 erfasst.<sup>2</sup> Soweit leicht löslich. | [tab] | [tab] |  |
 
 ## 6 Anorganische gas- oder dampfförmige Stoffe
 
@@ -770,9 +782,9 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 
 <sup>4</sup> Enthält das Abgas Stoffe von verschiedenen Klassen, so darf zusätzlich zu den Anforderungen nach den Absätzen 1 und 2 die Summe der Stoffe bei einem Massenstrom von insgesamt 3,0 kg/h oder mehr den Grenzwert von 150 mg/m<sup>3</sup> nicht übersteigen.
 
-<sup>5</sup> Für Stoffe, bei denen der begründete Verdacht auf eine krebserzeugende Wirkung[^68] besteht und die nicht in der Tabelle Ziffer 72 als Stoffe der Klasse 1 klassiert sind, müssen die Emissionen nach Absatz 1 Buchstabe a begrenzt werden.
+<sup>5</sup> Für Stoffe, bei denen der begründete Verdacht auf eine krebserzeugende Wirkung[^69] besteht und die nicht in der Tabelle Ziffer 72 als Stoffe der Klasse 1 klassiert sind, müssen die Emissionen nach Absatz 1 Buchstabe a begrenzt werden.
 
-<sup>6</sup> Für Stoffe, die nach Anhang 1.4 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^69] zu einem Abbau der Ozonschicht führen und die nicht in der Tabelle unter Ziffer 72 als Stoffe der Klasse 1 klassiert sind, müssen die Emissionen nach Absatz 1 Buchstabe a begrenzt werden. Vorbehalten bleiben die Bestimmungen von Ziffer 8.
+<sup>6</sup> Für Stoffe, die nach Anhang 1.4 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^70] zu einem Abbau der Ozonschicht führen und die nicht in der Tabelle unter Ziffer 72 als Stoffe der Klasse 1 klassiert sind, müssen die Emissionen nach Absatz 1 Buchstabe a begrenzt werden. Vorbehalten bleiben die Bestimmungen von Ziffer 8.
 
 ### 72 Tabelle der organischen gas-, dampf- oder <br>partikelförmigen Stoffe
 
@@ -937,7 +949,7 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 
 ### 81 Begriff
 
-Als krebserzeugend gelten Stoffe, die in der Liste der arbeitshygienischen Grenzwerte[^70] der Schweizerischen Unfallversicherungsanstalt (SUVA) als krebserzeugend (K) bezeichnet sind.
+Als krebserzeugend gelten Stoffe, die in der Liste der arbeitshygienischen Grenzwerte[^71] der Schweizerischen Unfallversicherungsanstalt (SUVA) als krebserzeugend (K) bezeichnet sind.
 
 ### 82 Emissionsbegrenzung
 
@@ -1022,7 +1034,7 @@ Anhang 2
 
 24 Anlagen zur Herstellung von 1,2-Dichlorethan und Vinylchlorid
 
-25 ...
+25 …
 
 26 Herstellung und Konfektionierung von Pflanzenschutzmittel
 
@@ -1114,7 +1126,7 @@ schaft
 
 <sup>1</sup> Ziffer 81 gilt nicht für Zementöfen.
 
-<sup>2</sup> Abfälle dürfen in Zementöfen nur verwertet werden, wenn sie nach Artikel 24 der Abfallverordnung vom 4. Dezember 2015[^71] dazu geeignet sind.
+<sup>2</sup> Abfälle dürfen in Zementöfen nur verwertet werden, wenn sie nach Artikel 24 der Abfallverordnung vom 4. Dezember 2015[^72] dazu geeignet sind.
 
 #### 111<sup>bis</sup> Bezugsgrösse
 
@@ -1157,7 +1169,7 @@ Die Emissionen von Blei und Zink sowie deren Verbindungen, angegeben als Metalle
 
 #### 118 Dioxine und Furane
 
-Die Emissionen von polychlorierten Dibenzo-p-dioxinen (Dioxine) und Dibenzofuranen (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^72], dürfen 0,1 ng/m<sup>3</sup> nicht überschreiten.
+Die Emissionen von polychlorierten Dibenzo-p-dioxinen (Dioxine) und Dibenzofuranen (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^73], dürfen 0,1 ng/m<sup>3</sup> nicht überschreiten.
 
 #### 119 Überwachung
 
@@ -1221,7 +1233,7 @@ Die Emissionsgrenzwerte beziehen sich auf folgende Sauerstoffgehalte im Abgas:
 - a. Hohlglas 2,5 kg pro Tonne produziertes Glas
 - b. übriges Glas 6,5 kg pro Tonne produziertes Glas
 
-#### 134 ...
+#### 134 …
 
 #### 135 Schwefeloxide
 
@@ -1321,7 +1333,7 @@ Bei der Chloralkali-Elektrolyse nach dem Amalgam-Verfahren dürfen die Emissione
 
 <sup>2</sup> Die Emissionsbegrenzungen für 1,2-Dichlorethan und Vinylchlorid nach Anhang 1 gelten unabhängig von den dort festgelegten Massenströmen.
 
-### 25 ...
+### 25 …
 
 ### 26 Herstellung und Konfektionierung <br>von Pflanzenschutzmitteln
 
@@ -1448,7 +1460,7 @@ Für die Lagerung sind Festdachtanks mit Schwimmdecke oder Schwimmdachtanks mit 
 <sup>3</sup> Tankstellen sind so auszurüsten und zu betreiben, dass:
 
 - a. die bei der Belieferung der Tankstelle verdrängten organischen Gase und Dämpfe erfasst und in den Transportbehälter zurückgeführt werden (Gaspendelung); das Gaspendelsystem und die angeschlossenen Anlagen dürfen während des Gaspendelns im Normalbetrieb keine Öffnungen ins Freie aufweisen;
-- b. beim Betanken von Fahrzeugen mit genormten Tankeinfüllstutzen[^73] höchstens 10 Prozent der in der Verdrängungsluft enthaltenen organischen Stoffe emittiert werden; diese Anforderung gilt als erfüllt, wenn entsprechende Messresultate einer amtlichen Fachstelle vorliegen und wenn das Gaspendelsystem ordnungsgemäss installiert und betrieben wird.
+- b. beim Betanken von Fahrzeugen mit genormten Tankeinfüllstutzen[^74] höchstens 10 Prozent der in der Verdrängungsluft enthaltenen organischen Stoffe emittiert werden; diese Anforderung gilt als erfüllt, wenn entsprechende Messresultate einer amtlichen Fachstelle vorliegen und wenn das Gaspendelsystem ordnungsgemäss installiert und betrieben wird.
 
 <sup>4</sup> Die Bestimmungen von Absatz 3 Buchstabe b gelten nicht beim Betanken mit Kleinabgabe-Geräten.
 
@@ -1574,7 +1586,7 @@ Die staubförmigen Emissionen dürfen gesamthaft 5 mg/m<sup>3</sup> nicht übers
 
 #### 483 Dioxine und Furane
 
-Die in Elektrolichtbogenöfen entstehenden Emissionen polychlorierter Dibenzo-p-dioxine (Dioxine) und Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^74], dürfen 0.1 ng/m<sup>3</sup> nicht überschreiten.
+Die in Elektrolichtbogenöfen entstehenden Emissionen polychlorierter Dibenzo-p-dioxine (Dioxine) und Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^75], dürfen 0.1 ng/m<sup>3</sup> nicht überschreiten.
 
 ## 5 Landwirtschaft und Lebensmittel
 
@@ -1586,11 +1598,11 @@ Die Bestimmungen dieser Ziffer gelten für Anlagen der bäuerlichen Tierhaltung 
 
 #### 512 Mindestabstand
 
-Bei der Errichtung von Anlagen müssen die nach den anerkannten Regeln der Tierhaltung erforderlichen Mindestabstände zu bewohnten Zonen eingehalten werden. Als solche Regeln gelten insbesondere die Empfehlungen der Eidgenössischen Forschungsanstalt für Betriebswirtschaft und Landtechnik[^75].
+Bei der Errichtung von Anlagen müssen die nach den anerkannten Regeln der Tierhaltung erforderlichen Mindestabstände zu bewohnten Zonen eingehalten werden. Als solche Regeln gelten insbesondere die Empfehlungen der Eidgenössischen Forschungsanstalt für Betriebswirtschaft und Landtechnik[^76].
 
 #### 513 Lüftungsanlagen
 
-Die Lüftungsanlagen müssen den anerkannten Regeln der Lüftungstechnik entsprechen. Als solche gelten insbesondere die Empfehlungen der Schweizerischen Stallklima-Norm.[^76]
+Die Lüftungsanlagen müssen den anerkannten Regeln der Lüftungstechnik entsprechen. Als solche gelten insbesondere die Empfehlungen der Schweizerischen Stallklima-Norm.[^77]
 
 #### 514 Ammoniak
 
@@ -1660,7 +1672,7 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 
 Einrichtungen für die Lagerung von Gülle und flüssigen Vergärungsprodukten sind mit einer dauerhaft wirksamen Abdeckung zur Begrenzung der Ammoniak- und Geruchsemissionen auszustatten. Das BAFU und das Bundesamt für Landwirtschaft erlassen gemeinsam Empfehlungen.
 
-#### 552 ...[^77]
+#### 552 …[^78]
 
 ### 56 Kaffee- und Kakao-Röstereien
 
@@ -1738,7 +1750,7 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 - h. Abfallgase nach Anhang 5 Ziffer 41 Absatz 2;
 - i. Abfälle nach Anhang 5 Ziffer 31 Absatz 2 Buchstabe b.
 
-<sup>3</sup> Sonderabfälle sind Abfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 2005[^78] über den Verkehr mit Abfällen (VeVA) erlassen wurde, als Sonderabfälle bezeichnet sind.
+<sup>3</sup> Sonderabfälle sind Abfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 2005[^79] über den Verkehr mit Abfällen (VeVA) erlassen wurde, als Sonderabfälle bezeichnet sind.
 
 #### 712 Verhältnis zu Anhang 1
 
@@ -1770,11 +1782,11 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 - h. Ammoniak und Ammoniumverbindungen, angegeben <br> als Ammoniak 5 mg/m<sup>3</sup>
 - i. Gasförmige organische Stoffe, angegeben als <br> Gesamtkohlenstoff 20 mg/m<sup>3</sup>
 - k. Kohlenmonoxid 50 mg/m<sup>3</sup>
-- l. Polychlorierte Dibenzo-p-dioxine (Dioxine) und <br> Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^79] 0,1 ng/m<sup>3</sup>
+- l. Polychlorierte Dibenzo-p-dioxine (Dioxine) und <br> Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^80] 0,1 ng/m<sup>3</sup>
 
 <sup>2</sup> Für Anlagen mit einem Gehalt an Stickoxiden (Stickstoffmonoxid und Stickstoffdioxid), angegeben als Stickstoffdioxid, von 1000 mg/m<sup>3</sup> oder mehr im Rohgas, kann die Behörde abweichend von Absatz 1 Buchstabe h einen milderen Emissionsgrenzwert für Ammoniak und Ammoniumverbindungen festlegen.
 
-#### 715 ...
+#### 715 …
 
 #### 716 Überwachung
 
@@ -2104,7 +2116,7 @@ Folgende Feuerungen müssen nicht nach Artikel 13 Absatz 3 periodisch gemessen w
 
 - a. Feuerungen, die im Kalenderjahr weniger als 100 Stunden betrieben werden;
 - b. Feuerungen mit einer Feuerungswärmeleistung bis 12 kW, die ausschliesslich zur Heizung von Einzelräumen dienen;
-- [tab] c. und d. ...
+- [tab] c. und d. …
 - e. Einzelraumfeuerungen für Kohle;
 - f. Einzelraumfeuerungen für feste Brennstoffe, sofern sie ausschliesslich mit Holzbrennstoffen nach Anhang 5 Ziffer 31 Absatz 1 Buchstabe a, b oder d Ziffer 1 betrieben werden.
 
@@ -2150,9 +2162,9 @@ Folgende Feuerungen müssen nicht nach Artikel 13 Absatz 3 periodisch gemessen w
 
 <sup>1</sup> Für Feuerungen mit einer Heizmediumtemperatur über 150 °C, bei denen die Einhaltung des Stickoxid-Grenzwertes von 150 mg/m<sup>3</sup> nach Ziffer 411 technisch oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar ist, kann die Behörde mildere Grenzwerte festlegen. Die Emissionen an Stickoxiden, angegeben als Stickstoffdioxid, dürfen jedoch 250 mg/m<sup>3</sup> nicht überschreiten.
 
-<sup>2</sup> und <sup>3</sup> ...
+<sup>2</sup> und <sup>3</sup> …
 
-#### 413 ...
+#### 413 …
 
 #### 414 Energetische Anforderungen
 
@@ -2268,7 +2280,7 @@ In Feuerungsanlagen mit einer Feuerungswärmeleistung unter 1 MW dürfen nur Koh
 | – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid (NO<sub>2</sub>) | mg/m<sup>3</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | 150 |
 | – Gasförmige organische Stoffe, angegeben als Gesamtkohlenstoff | mg/m<sup>3</sup> | – | – | – | – | 50 |
 | – Ammoniak und Ammoniumverbindungen, angegeben als Ammoniak<sup>3</sup> | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
-| Hinweise:– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach <br>Anhang 1 eine Begrenzung vorgeschrieben ist.<sup>1</sup> Bei ortsfest gesetzten Grundöfen nach der SN EN 15544 (Ortsfest gesetzte Kachelgrundöfen/Putzgrundöfen – Auslegung)[^80] gelten ungeachtet ihrer Feuerungswärmeleistung die Emissionsbegrenzungen für Feststoffe und CO bis 70 kW.<sup>2</sup> Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.<sup>3</sup> Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung. |  |  |  |  |  |  |
+| Hinweise:– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach <br>Anhang 1 eine Begrenzung vorgeschrieben ist.<sup>1</sup> Bei ortsfest gesetzten Grundöfen nach der SN EN 15544 (Ortsfest gesetzte Kachelgrundöfen/Putzgrundöfen – Auslegung)[^81] gelten ungeachtet ihrer Feuerungswärmeleistung die Emissionsbegrenzungen für Feststoffe und CO bis 70 kW.<sup>2</sup> Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.<sup>3</sup> Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung. |  |  |  |  |  |  |
 
 <sup>2</sup> Die Emissionen von Schwefeloxiden, angegeben als Schwefeldioxid und bezogen auf einen Sauerstoffgehalt im Abgas von 6 %, dürfen folgende Werte nicht überschreiten:
 
@@ -2299,12 +2311,12 @@ In Feuerungsanlagen mit einer Feuerungswärmeleistung unter 1 MW dürfen nur Koh
 
 #### 524 Messung und Kontrolle
 
-<sup>1</sup> Serienmässig hergestellte Einzelraumfeuerungen nach Ziffer 22 Buchstabe f sind von einer Abnahmemessung ausgenommen, wenn mittels einer Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^81] (EnEV) bestätigt wird, dass die Anlage den in Anhang 1.19 EnEV festgelegten Anforderungen entspricht.
+<sup>1</sup> Serienmässig hergestellte Einzelraumfeuerungen nach Ziffer 22 Buchstabe f sind von einer Abnahmemessung ausgenommen, wenn mittels einer Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^82] (EnEV) bestätigt wird, dass die Anlage den in Anhang 1.19 EnEV festgelegten Anforderungen entspricht.
 
 <sup>2</sup> Handwerklich hergestellte Einzelraumfeuerungen nach Ziffer 22 Buchstabe f sind von einer Abnahmemessung ausgenommen, wenn:
 
 - a. sie nach einem anerkannten Berechnungsverfahren, insbesondere dem Kachelofenberechnungsprogramm des Verbandes feusuisse, gebaut wurden; oder
-- b. sie mit einem Staubabscheidesystem ausgerüstet sind, welches dem Stand der Technik, namentlich den Anforderungen der technischen Regel VDI 3670[^82] (Abgasreinigung – Nachgeschaltete Staubminderungseinrichtungen für Kleinfeuerungsanlagen für feste Brennstoffe) entspricht.
+- b. sie mit einem Staubabscheidesystem ausgerüstet sind, welches dem Stand der Technik, namentlich den Anforderungen der technischen Regel VDI 3670[^83] (Abgasreinigung – Nachgeschaltete Staubminderungseinrichtungen für Kleinfeuerungsanlagen für feste Brennstoffe) entspricht.
 
 <sup>3</sup> Schützenswerte historische Zimmeröfen bis zu einem Volumen von 0,4 m<sup>3</sup> und handwerklich hergestellte Kochherde sind ebenfalls von der Abnahmemessung ausgenommen, wenn sie nach den anerkannten Regeln der Feuerungstechnik gebaut wurden oder mit einem Staubabscheidesystem nach Absatz 2 Buchstabe b ausgerüstet sind.
 
@@ -2388,19 +2400,19 @@ Wird eine Einzelfeuerung abwechselnd mit verschiedenen Brennstoffen betrieben, s
 
 <sup>2</sup> Der Mischgrenzwert wird nach der folgenden Formel berechnet:
 
-G<sub>M</sub> = G<sub>1</sub> × <sub>[Bild]</sub> + G<sub>2</sub> × <sub>[Bild]</sub> + .... + G<sub>n</sub> × <sub>[Bild]</sub>
+G<sub>M</sub> = G<sub>1</sub> × <sub>[Bild]</sub> + G<sub>2</sub> × <sub>[Bild]</sub> + …. + G<sub>n</sub> × <sub>[Bild]</sub>
 
 Dabei bedeuten:
 
 G<sub>m</sub> = Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B<sub>1</sub>
 
-G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = Emissionsgrenzwert für die verschiedenen Brennstoffe[^83]
+G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = Emissionsgrenzwert für die verschiedenen Brennstoffe[^84]
 
-E<sub>1</sub>, E<sub>2</sub> ... E<sub>n</sub> = Energie, die pro Stunde durch die einzelnen Brennstoffe zugeführt wird
+E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = Energie, die pro Stunde durch die einzelnen Brennstoffe zugeführt wird
 
-E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + .... E<sub>n</sub>
+E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + …. E<sub>n</sub>
 
-B<sub>1</sub>, B<sub>2</sub> ... B<sub>n</sub> = Bezugsgrösse (Sauerstoffgehalt, auf den sich der Emissions-grenzwert für den ersten, den zweiten und die weiteren Brennstoffe bezieht)
+B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = Bezugsgrösse (Sauerstoffgehalt, auf den sich der Emissions-grenzwert für den ersten, den zweiten und die weiteren Brennstoffe bezieht)
 
 <sup>3</sup> Bei der Berechnung des massgebenden Schwefelemissionsgrades ist sinngemäss nach Absatz 2 vorzugehen.
 
@@ -2414,17 +2426,17 @@ Anhang 4
 
 Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfiltersysteme nach Artikel 19*a* sowie für Maschinen und Geräte mit Verbrennungsmotor nach Artikel 20*b*.
 
-## 2 ...
+## 2 …
 
 ## 3 Lufthygienische Anforderungen an Baumaschinen<br>und deren Partikelfiltersysteme
 
 ### 31 Anforderungen an Baumaschinen
 
-<sup>1</sup> Die Emissionen von Baumaschinen müssen die für ihr Baujahr massgebenden Anforderungen an mobile Maschinen und Geräte nach der Richtlinie 97/68/EG[^84] einhalten.
+<sup>1</sup> Die Emissionen von Baumaschinen müssen die für ihr Baujahr massgebenden Anforderungen an mobile Maschinen und Geräte nach der Richtlinie 97/68/EG[^85] einhalten.
 
-<sup>2</sup> Die Emissionen von Baumaschinen dürfen zudem den Anzahlwert von 1×10<sup>12</sup> 1/kWh für Feststoffpartikel mit einem Durchmesser ab 23 nm im Abgas nicht übersteigen, ermittelt nach dem anerkannten Stand der Technik, namentlich nach dem Programm der UNECE zur Partikelmessung[^85] und nach den Prüfzyklen der Richtlinie 97/68/EG.
+<sup>2</sup> Die Emissionen von Baumaschinen dürfen zudem den Anzahlwert von 1×10<sup>12</sup> 1/kWh für Feststoffpartikel mit einem Durchmesser ab 23 nm im Abgas nicht übersteigen, ermittelt nach dem anerkannten Stand der Technik, namentlich nach dem Programm der UNECE zur Partikelmessung[^86] und nach den Prüfzyklen der Richtlinie 97/68/EG.
 
-<sup>2bis</sup> Die Anforderungen nach den Absätzen 1 und 2 gelten als eingehalten, wenn die Baumaschine die Anforderungen von Anhang II der Verordnung (EU) Nr. 2016/1628[^86] erfüllt.
+<sup>2bis</sup> Die Anforderungen nach den Absätzen 1 und 2 gelten als eingehalten, wenn die Baumaschine die Anforderungen von Anhang II der Verordnung (EU) Nr. 2016/1628[^87] erfüllt.
 
 <sup>3</sup> Die Anforderungen nach Absatz 2 gelten als eingehalten, wenn die Baumaschine mit einem Partikelfiltersystem betrieben wird, das die Anforderungen nach Ziffer 32 erfüllt.
 
@@ -2441,7 +2453,7 @@ Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfilt
 - g. ohne kupferhaltige Zusätze oder katalytische kupferhaltige Beschichtungen im Abgasbehandlungssystem betrieben werden; und
 - h. die bei ihrem Betrieb entstehenden sekundären Schadstoffemissionen so weit begrenzen, als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.
 
-<sup>2</sup> Die Messverfahren sowie die Prüfabläufe richten sich nach dem anerkannten Stand der Technik, namentlich nach der SN 277206[^87] oder nach dem UNECE Reglement Nr. 132[^88].
+<sup>2</sup> Die Messverfahren sowie die Prüfabläufe richten sich nach dem anerkannten Stand der Technik, namentlich nach der SN 277206[^88] oder nach dem UNECE Reglement Nr. 132[^89].
 
 ### 33 Kennzeichnung
 
@@ -2472,7 +2484,7 @@ Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfilt
 
 ### 41 Anforderungen an Maschinen und Geräte mit Verbrennungsmotor
 
-<sup>1</sup> Die Verbrennungsmotoren von Maschinen und Geräten müssen die massgebenden Anforderungen nach der Verordnung (EU) Nr. 2016/1628[^89] einhalten.
+<sup>1</sup> Die Verbrennungsmotoren von Maschinen und Geräten müssen die massgebenden Anforderungen nach der Verordnung (EU) Nr. 2016/1628[^90] einhalten.
 
 <sup>2</sup> Die Emissionsbegrenzungen nach Anhang 1 gelten nicht.
 
@@ -2494,7 +2506,7 @@ Anhang 5
 
 <sup>1</sup> Als Heizöl «Extra leicht» gelten Heizöl «Extra leicht Euro» und Heizöl «Extra leicht Öko».
 
-<sup>2</sup> Naturbelassenes Pflanzenöl sowie Pflanzenölmethylester, der den Anforderungen der Norm SN EN 14214 (Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren)[^90] entspricht, sind Heizöl «Extra leicht Öko» gleichgestellt.
+<sup>2</sup> Naturbelassenes Pflanzenöl sowie Pflanzenölmethylester, der den Anforderungen der Norm SN EN 14214 (Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren)[^91] entspricht, sind Heizöl «Extra leicht Öko» gleichgestellt.
 
 ### 11<sup>bis</sup> Schwefelgehalt von Heizölen
 
@@ -2576,8 +2588,8 @@ Der Schwefelgehalt von Kohle, Kohlebriketts und Koks darf 3,0 Prozent (% Masse) 
 
 Holzpellets und -briketts, die als naturbelassenes Holz im Sinne von Ziffer 31 Absatz 1 Buchstaben a und b gelten, dürfen nur gewerbsmässig eingeführt oder in Verkehr gebracht werden, wenn:
 
-- a. die Holzpellets den Anforderungen der Norm SN EN ISO 17225-2 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 2: Einteilung von Holzpellets)[^91] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind;
-- b. die Holzbriketts den Anforderungen der Norm SN EN ISO 17225-3 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 3: Einteilung von Holzbriketts)[^92] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind.
+- a. die Holzpellets den Anforderungen der Norm SN EN ISO 17225-2 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 2: Einteilung von Holzpellets)[^92] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind;
+- b. die Holzbriketts den Anforderungen der Norm SN EN ISO 17225-3 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 3: Einteilung von Holzbriketts)[^93] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind.
 
 ## 4 Gasbrennstoffe und Gastreibstoffe
 
@@ -2626,18 +2638,18 @@ In Gasen nach Ziffer 41 Buchstaben a und b darf der Schwefelgehalt den Wert von 
 | – andere sauerstoffhaltige Verbindungen<sup>e</sup> | <br>% (*V/V*) | <br>– | <br>15,0 |  |
 | – Schwefelgehalt | mg/kg | – | 10,0 | EN ISO 13032, EN ISO 20846, EN ISO 20884 |
 | – Bleigehalt | mg/l | – | 5,0 | EN 237 |
-| Hinweise:<sup>a</sup>Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination and application of precision data in relation to methods of test» zu beurteilen. |  |  |  |  |
-| <sup>b</sup>Für die Prüfung massgebende (gemeinsame) Normen:– EN: Norm des Europäischen Komitees für Normung CEN– ISO: Norm der Internationalen Normenorganisation ISODiese Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. |  |  |  |  |
-| <sup>c</sup>Für Normalbenzin muss abweichend von dieser Tabelle die ROZ mindestens 91 und die MOZ mindestens 81 betragen. |  |  |  |  |
-| <sup>d</sup>Gilt für Benzine, welche vom 1. Mai bis 30. September verbraucht werden. |  |  |  |  |
-| <sup>e</sup>Andere Monoalkohole und Ether mit einem Siedepunkt nicht höher als 210 °C. |  |  |  |  |
+| Hinweise:<sup>a</sup> Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination and application of precision data in relation to methods of test» zu beurteilen. |  |  |  |  |
+| <sup>b</sup> Für die Prüfung massgebende (gemeinsame) Normen:– EN: Norm des Europäischen Komitees für Normung CEN– ISO: Norm der Internationalen Normenorganisation ISODiese Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. |  |  |  |  |
+| <sup>c</sup> Für Normalbenzin muss abweichend von dieser Tabelle die ROZ mindestens 91 und die MOZ mindestens 81 betragen. |  |  |  |  |
+| <sup>d</sup> Gilt für Benzine, welche vom 1. Mai bis 30. September verbraucht werden. |  |  |  |  |
+| <sup>e</sup> Andere Monoalkohole und Ether mit einem Siedepunkt nicht höher als 210 °C. |  |  |  |  |
 
 <sup>1bis</sup> Wird dem Motorenbenzin Bioethanol beigemischt, so darf im Sommerhalbjahr bis am 30. September 2025 vom Dampfdruck-Höchstwert von 60,0 kPa nach Absatz 1 wie folgt abgewichen werden:
 
 | Bioethanolgehalt | % (*V/V*) | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 | 6,0 | 7,0 | 8,0 | 9,0 | 10,0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Maximal zulässige Dampfdruckabweichung<sup>a</sup> | kPa | 3,7 | 6,0 | 7,2 | 7,8 | 8,0 | 8,0 | 7,9 | 7,9 | 7,8 | 7,8 |
-| *Hinweise:*<sup>a</sup>Zwischenwerte werden durch lineare Interpolation zwischen dem unmittelbar über und dem unmittelbar unter dem Bioethanolgehalt liegenden Wert ermittelt. |  |  |  |  |  |  |  |  |  |  |  |
+| Hinweise:<sup>a</sup> Zwischenwerte werden durch lineare Interpolation zwischen dem unmittelbar über und dem unmittelbar unter dem Bioethanolgehalt liegenden Wert ermittelt. |  |  |  |  |  |  |  |  |  |  |  |
 
 <sup>2</sup> Flugbenzin darf gewerbsmässig nur eingeführt oder in Verkehr gebracht werden, wenn der Bleigehalt höchstens 0,56 g/l und der Benzolgehalt höchstens 1 Prozent (% *V/V*) beträgt. In Verkehr gebrachtes Flugbenzin muss blau eingefärbt sein.
 
@@ -2794,7 +2806,7 @@ S (µg/m<sup>3</sup>) = S-Wert (vgl. Ziff. 3 und 9)
 | – Klasse 1 | 0,1 |
 | – Klasse 2 | 1 |
 | – Klasse 3 | 10 |
-| <sup>1</sup>Feindisperse Schwebestoffe mit einem aerodynamischen Durchmesser von weniger als 10 µm. |  |
+| <sup>1</sup> Feindisperse Schwebestoffe mit einem aerodynamischen Durchmesser von weniger als 10 µm. |  |
 
 ## Bestimmung der Rechengrösse H<sub>0</sub> für Hochkamine
 
@@ -2910,28 +2922,29 @@ Anhang 7
 [^65]: AS 2018 1687
 [^66]: AS 2020 793
 [^67]: AS 2021 632
-[^68]: Als Stoffe mit begründetem Verdacht auf eine krebserzeugende Wirkung gelten insbesondere die in Abschnitt III (krebserzeugende Arbeitsstoffe) in den Kategorien 3–5 der «MAK- und BAT-Werte-Liste» der Deutschen Forschungsgemeinschaft aufgeführten Stoffe. Bezugsquelle: Wiley-VCH Verlag GmbH, D-69469 Weinheim.
-[^69]: SR 814.81
-[^70]: Bezugsquelle: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
-[^71]: SR 814.600
-[^72]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^73]: ISO 13331 Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^74]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^75]: Bezugsquelle: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
-[^76]: Bezugsquelle: Institut für Nutztierwissenschaften, ETH-Zentrum, 8092 Zürich.
-[^77]: Tritt am 1. Jan. 2024 in Kraft (AS 2021 682, 789).
-[^78]: SR 814.610
-[^79]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^68]: AS 2022 515
+[^69]: Als Stoffe mit begründetem Verdacht auf eine krebserzeugende Wirkung gelten insbesondere die in Abschnitt III (krebserzeugende Arbeitsstoffe) in den Kategorien 3–5 der «MAK- und BAT-Werte-Liste» der Deutschen Forschungsgemeinschaft aufgeführten Stoffe. Bezugsquelle: Wiley-VCH Verlag GmbH, D-69469 Weinheim.
+[^70]: SR 814.81
+[^71]: Bezugsquelle: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
+[^72]: SR 814.600
+[^73]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^74]: ISO 13331 Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^75]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^76]: Bezugsquelle: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
+[^77]: Bezugsquelle: Institut für Nutztierwissenschaften, ETH-Zentrum, 8092 Zürich.
+[^78]: Tritt am 1. Jan. 2024 in Kraft (AS 2021 682, 789).
+[^79]: SR 814.610
 [^80]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^81]: SR 730.02
-[^82]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^83]: Hinweis: Als Emissionsgrenzwerte für Schwefeldioxide sind einzusetzen: a. für Heizöl «Extra leicht»: G = 330 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol); b. für Gas: G = 38 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol).
-[^84]: ABl. L 59 vom 27.02.1998, S. 1; zuletzt geändert durch Richtlinie 2012/46/EU, ABl. L 353 vom 06.12.2012, S. 80.
-[^85]: UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 04 Ergänzung 8, in Kraft seit 22. Januar 2015, Annex 4C, Particle Number Measurement Test Procedure. Bezugsquelle: www.unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
-[^86]: Siehe Fussnote zu Art. 19b Abs. 1bis.
-[^87]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^88]: UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit 22. Jan. 2015 (Add.131 Rev.1). Bezugsquelle: www. unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
-[^89]: Siehe Fussnote zu Art. 19b Abs. 1bis.
-[^90]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^81]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^82]: SR 730.02
+[^83]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^84]: Hinweis: Als Emissionsgrenzwerte für Schwefeldioxide sind einzusetzen: a. für Heizöl «Extra leicht»: G = 330 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol); b. für Gas: G = 38 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol).
+[^85]: ABl. L 59 vom 27.02.1998, S. 1; zuletzt geändert durch Richtlinie 2012/46/EU, ABl. L 353 vom 06.12.2012, S. 80.
+[^86]: UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 04 Ergänzung 8, in Kraft seit 22. Januar 2015, Annex 4C, Particle Number Measurement Test Procedure. Bezugsquelle: www.unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
+[^87]: Siehe Fussnote zu Art. 19b Abs. 1bis.
+[^88]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^89]: UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit 22. Jan. 2015 (Add.131 Rev.1). Bezugsquelle: www. unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
+[^90]: Siehe Fussnote zu Art. 19b Abs. 1bis.
 [^91]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^92]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^93]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
