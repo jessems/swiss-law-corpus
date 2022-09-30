@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220601-it-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20221001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla riduzione delle emissioni di CO<sub>2</sub>
 
 (Ordinanza sul CO<sub>2</sub>)
 
-del 30 novembre 2012 (Stato 1° giugno 2022)
+del 30 novembre 2012 (Stato 1° ottobre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -577,7 +577,7 @@ Esso può chiedere ai grandi importatori il versamento di acconti trimestrali a 
 
 <sup>3</sup> L’UFE calcola gli importi degli acconti basandosi sui dati di cui al capoverso 1. Gli acconti già versati sono considerati nella fatturazione.
 
-<sup>4</sup> Se gli acconti versati superano la sanzione dovuta per l’intero anno per il parco veicoli nuovi, l’UFE rimborsa la differenza, compreso un interesse sugli importi da rimborsare. [^101]
+<sup>4</sup> Se gli acconti versati superano la sanzione dovuta per l’intero anno per il parco veicoli nuovi, l’UFE rimborsa la differenza, compreso un interesse sugli importi da rimborsare.[^101]
 
 ###### Art. 32 e 33[^102]
 
@@ -589,7 +589,7 @@ Esso può chiedere ai grandi importatori il versamento di acconti trimestrali a 
 
 ## Sezione 5: Calcolo e riscossione della sanzione per i piccoli importatori
 
-**Art. 35***[^103]*
+**Art. 35**[^103]
 
 <sup>1</sup> Se le emissioni medie di CO<sub>2</sub> di un veicolo di un piccolo importatore superano l’obiettivo individuale, l’USTRA ordina la sanzione.
 
@@ -2298,15 +2298,30 @@ I gestori di impianti che prorogano il loro impegno di riduzione secondo l’art
 
 <sup>2</sup> L’UFAM adegua l’obiettivo di emissione di cui all’articolo 67 e l’obiettivo basato su provvedimenti di cui all’articolo 68 per l’anno 2021 soltanto se le emissioni di gas serra sono state inferiori al percorso di riduzione a seguito di consumo di calore o di freddo da parte di terzi o della chiusura di un impianto.
 
-###### Art. 146s Adeguamento dell’obiettivo di emissione e dell’obiettivo basato su provvedimenti negli anni 2022-2024
-
-<sup>1</sup> L’UFAM adegua l’obiettivo di emissione di cui all’articolo 146*o* capoverso 2 in caso di emissioni di gas serra inferiori al percorso di riduzione se le condizioni di cui all’articolo 73 capoverso 1 sono adempiute negli anni 2022-2024. In deroga all’articolo 73 capoverso 2, l’adeguamento ha luogo al più presto retroattivamente per il 2022.
-
-<sup>2</sup> L’UFAM adegua l’obiettivo basato sui provvedimenti di cui all’articolo 146*o* capoverso 3, se le condizioni di cui all’articolo 74 sono adempiute negli anni 2022–2024.
+###### Art. 146s[^389]
 
 ###### Art. 146t Computo di diritti di emissione
 
 Un gestore di impianti che non ha raggiunto il suo obiettivo di emissione o il suo obiettivo basato sui provvedimenti e al quale non sono stati rilasciati attestati di cui all’articolo 12, per il periodo 2022–2024 può farsi computare all’adempimento dell’impegno di riduzione diritti di emissione nella misura del 4,5 per cento delle emissioni di gas serra degli anni 2022–2024.
+
+###### Art. 146u[^390] Adeguamento dell’obiettivo di emissione e dell’obiettivo basato su provvedimenti negli anni 2022-2024
+
+L’UFAM adegua l’obiettivo di emissione di cui all’articolo 67 e l’obiettivo basato su provvedimenti di cui all’articolo 68 per gli anni 2022-2024 soltanto se le emissioni di gas serra sono state inferiori al percorso di riduzione a seguito di consumo di calore o di freddo da parte di terzi o a seguito della chiusura di un impianto.
+
+###### Art. 146v[^391] Non considerazione delle emissioni di CO<sub>2</sub> in caso di cambiamento del vettore energetico
+
+<sup>1</sup> Per gli anni 2022-2024 le emissioni di CO<sub>2</sub> prodotte da un cambiamento del vettore energetico raccomandato dal Dipartimento federale dell’economia, della formazione e della ricerca e dal DATEC o ordinato dal Consiglio federale non sono, su domanda, tenute in considerazione nella valutazione dell’adempimento o del mancato adempimento dell’impegno di riduzione.
+
+<sup>2</sup>
+
+La domanda di non considerazione delle emissioni di CO<sub>2</sub> secondo il capoverso 1 deve essere presentata ogni anno all’UFAM entro il 31 maggio dell’anno successivo nella forma da esso prescritta. Deve contenere in particolare:
+
+- a. tipo e quantità del nuovo vettore energetico impiegato in seguito al cambiamento del vettore energetico;
+- b. tipo e quantità del vettore energetico sostituito in seguito al cambiamento del vettore energetico;
+- c. quantità delle emissioni supplementari di CO<sub>2</sub> prodotte dal cambiamento del vettore energetico;
+- d. durata del cambiamento del vettore energetico.
+
+<sup>3</sup> L’UFAM può pubblicare le quantità di emissioni di CO<sub>2</sub> relative al cambiamento del vettore energetico.
 
 ## Sezione 3: Entrata in vigore
 
@@ -2380,7 +2395,7 @@ Allegato 2
 
 <sup>3</sup> Il numero 1 lettera a non si applica ai seguenti certificati:
 
-- a. certificati di riduzione delle emissioni nell’ambito di progetti secondo l’articolo 12 del Protocollo di Kyoto dell’11 dicembre 1997[^389] registrati prima del 1° gennaio 2013;
+- a. certificati di riduzione delle emissioni nell’ambito di progetti secondo l’articolo 12 del Protocollo di Kyoto dell’11 dicembre 1997[^392] registrati prima del 1° gennaio 2013;
 - b. certificati di riduzione delle emissioni nell’ambito di progetti secondo l’articolo 6 del Protocollo di Kyoto dell’11 dicembre 1997 relativi a riduzioni delle emissioni conseguite prima del 1° gennaio 2013.
 
 Allegato 2a
@@ -2414,13 +2429,13 @@ Per un progetto o un programma realizzato in Svizzera non sono rilasciati attest
 
 - a. l’impiego di energia nucleare;
 - b. attività di ricerca e sviluppo o informazione e consulenza;
-- c. l’impiego di biocombustibili e biocarburanti che non soddisfano i requisiti ecologici e sociali secondo l’articolo 12*b* della legge sull’imposizione degli oli minerali del 21 giugno 1996[^390] e delle relative disposizioni attuative;
+- c. l’impiego di biocombustibili e biocarburanti che non soddisfano i requisiti ecologici e sociali secondo l’articolo 12*b* della legge sull’imposizione degli oli minerali del 21 giugno 1996[^393] e delle relative disposizioni attuative;
 - d. la sostituzione di vettori energetici fossili con vettori energetici fossili (ad es. in caldaie, veicoli e veicoli ibridi);
-- e. l’impiego di idrogeno, escluso l’impiego di bioidrogeno secondo l’arti-colo 19*a* lettera f dell’ordinanza del 20 novembre 1996[^391] sull’imposizione degli oli minerali in pile combustibili;
+- e. l’impiego di idrogeno, escluso l’impiego di bioidrogeno secondo l’arti-colo 19*a* lettera f dell’ordinanza del 20 novembre 1996[^394] sull’imposizione degli oli minerali in pile combustibili;
 - f. energia elettrica impiegata quale sostituto del combustibile per il calore di processo; è fatto salvo l’utilizzo in pompe di calore;
 - g. la rinuncia all’utilizzo o il sottoutilizzo;
-- h. l’impiego di carbone vegetale; è fatto salvo l’impiego di meno di otto tonnellate per ettaro per periodo di credito, se il carbone vegetale impiegato soddisfa i requisiti di cui all’ordinanza sulla messa in commercio di concimi del 10 gennaio 2001[^392];
-- i. il ricorso a tecniche di adsorbimento e assorbimento per la produzione di freddo o calore; è escluso il ricorso a esse in caso di utilizzo decentralizzato di calore residuo disponibile in misura sufficiente secondo l’articolo 2 lettera e dell’ordinanza del 1° novembre 2017[^393] sulla promozione dell’energia.
+- h. l’impiego di carbone vegetale; è fatto salvo l’impiego di meno di otto tonnellate per ettaro per periodo di credito, se il carbone vegetale impiegato soddisfa i requisiti di cui all’ordinanza sulla messa in commercio di concimi del 10 gennaio 2001[^395];
+- i. il ricorso a tecniche di adsorbimento e assorbimento per la produzione di freddo o calore; è escluso il ricorso a esse in caso di utilizzo decentralizzato di calore residuo disponibile in misura sufficiente secondo l’articolo 2 lettera e dell’ordinanza del 1° novembre 2017[^396] sulla promozione dell’energia.
 
 Allegato 3a
 
@@ -2483,8 +2498,8 @@ dove:
 - ERif<sub>in corso,y</sub> Emissioni dello scenario di riferimento degli utilizzatori esistenti nell’anno y [t CO<sub>2</sub>eq], cfr. equazione (3).
 - F<sub>RIC</sub> Fattore di riduzione della rimunerazione per l’immissione in rete a copertura dei costi (RIC); questo parametro da utilizzare deve essere definito su 1.
 - Se con la fonte di calore della rete di riscaldamento a distanza si produce elettricità e se questa è rimunerata con la RIC, il parametro da utilizzare deve essere definito come segue:
-- 1. per i progetti RIC precedenti al 1° gennaio 2018 deve essere definito il requisito minimo per l’utilizzo del calore rispetto all’utilizzo complessivo di calore dell’impianto secondo l’allegato 1.5 dell’ordinanza del 7 dicembre 1998[^394] sull’energia (OEn); o
-- 2. per i progetti RIC a partire dal 1° gennaio 2018 deve essere definito il requisito minimo per l’utilizzo del calore rispetto all’utilizzo complessivo di calore dell’impianto secondo l’allegato 1.5 dell’ordinanza del 1° novembre 2017[^395] sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (OPEn).
+- 1. per i progetti RIC precedenti al 1° gennaio 2018 deve essere definito il requisito minimo per l’utilizzo del calore rispetto all’utilizzo complessivo di calore dell’impianto secondo l’allegato 1.5 dell’ordinanza del 7 dicembre 1998[^397] sull’energia (OEn); o
+- 2. per i progetti RIC a partire dal 1° gennaio 2018 deve essere definito il requisito minimo per l’utilizzo del calore rispetto all’utilizzo complessivo di calore dell’impianto secondo l’allegato 1.5 dell’ordinanza del 1° novembre 2017[^398] sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (OPEn).
 
 I singoli termini devono essere calcolati come segue:
 
@@ -2496,7 +2511,7 @@ dove:
 - i Tutti i nuovi utilizzatori, escluse le nuove costruzioni e i gestori di impianti esentati dalla tassa sul CO<sub>2</sub> secondo l’articolo 96 capoverso 2.
 - FE<sub>WV</sub> Fattore di emissione forfetario della rete di riscaldamento a distanza = 0,22 tCO<sub>2</sub>eq/MWh.
 
-*ERif**<sub>in corso,y</sub>**=**∑**<sub>i</sub>**C**<sub>in corso,k,y</sub>*** FE * FR**<sub>y</sub>***1/(1-WVN)*(3)
+*ERif**<sub>in corso,y</sub>**=**∑**<sub>i</sub>**C**<sub>in corso,k,y</sub>*** FE * FR**<sub>y</sub>***1/(1-WVN)* (3)
 
 dove:
 
@@ -2586,7 +2601,7 @@ Nella misurazione della quantità di calore fornita (C<sub>1,y,nuovo</sub>, C<su
 - b. come fonte di dati deve essere utilizzato un contatore della quantità di calore;
 - c. la misurazione deve avvenire in megawattora (MWh);
 - d. la misurazione deve essere continua;
-- e. la qualità deve essere garantita conformemente ai requisiti dell’ordinanza del 15 febbraio 2006[^396] sugli strumenti di misurazione (OStrM) e alle relative prescrizioni d’esecuzione del Dipartimento federale di giustizia e polizia (DFGP); e
+- e. la qualità deve essere garantita conformemente ai requisiti dell’ordinanza del 15 febbraio 2006[^399] sugli strumenti di misurazione (OStrM) e alle relative prescrizioni d’esecuzione del Dipartimento federale di giustizia e polizia (DFGP); e
 - f. come luogo di misurazione deve essere utilizzato il punto di fornitura della rete di riscaldamento a distanza presso l’utilizzatore.
 
 ### 4.3 Età della caldaia sostituita
@@ -2684,7 +2699,7 @@ dove:
 - EP<sub>y</sub> Emissioni del progetto nell’anno y
 - [tab] *FOD**<sub>CH4,y</sub>**= (16/12) *F* DOC**<sub>f</sub>*****∑**<sub>x</sub>* *∑**<sub>j</sub>**A**<sub>j,x</sub>*** DOC**<sub>j</sub>****
 
-*Exp(-k**<sub>j</sub>**(y-x)) * (1**–**Exp(-k**<sub>j</sub>**))*(2)
+*Exp(-k**<sub>j</sub>**(y-x)) * (1**–**Exp(-k**<sub>j</sub>**))* (2)
 
 dove:
 
@@ -2926,7 +2941,7 @@ Allegato 6
 
 Un gestore di impianti che esercita almeno una delle seguenti attività deve partecipare al SSQE:
 
-- 1. combustione di vettori energetici fossili o parzialmente fossili con una potenza termica nominale totale superiore a 20 MW; è eccettuata la combustione di vettori energetici fossili o parzialmente fossili in impianti il cui scopo principale è lo smaltimento dei rifiuti urbani secondo l’articolo 3 lettera a OPSR[^397];
+- 1. combustione di vettori energetici fossili o parzialmente fossili con una potenza termica nominale totale superiore a 20 MW; è eccettuata la combustione di vettori energetici fossili o parzialmente fossili in impianti il cui scopo principale è lo smaltimento dei rifiuti urbani secondo l’articolo 3 lettera a OPSR[^400];
 - 2. raffinazione di oli minerali;
 - 3. produzione di coke;
 - 4. arrostimento o sinterizzazione, compresa la pellettizzazione, di minerali metallici, compresi i minerali solforati;
@@ -3101,7 +3116,7 @@ Allegato 9
 ## 3 Fattori di adeguamento
 
 - 33.1
-  Per i settori e i sottosettori non menzionati nell’allegato della decisione 2019/708/UE[^398], le quantità calcolate secondo i numeri 2 e 4 sono moltiplicate per i seguenti fattori di adeguamento:
+  Per i settori e i sottosettori non menzionati nell’allegato della decisione 2019/708/UE[^401], le quantità calcolate secondo i numeri 2 e 4 sono moltiplicate per i seguenti fattori di adeguamento:
   - 3.1.1 per il 2021: 0,3
   - 3.1.2 per il 2022: 0,3
   - 3.1.3 per il 2023: 0,3
@@ -3114,7 +3129,7 @@ Allegato 9
   - 3.1.10 per il 2030: 0
 - 3.2 Se un gestore di un impianto fornisce calore a terzi, è determinante il fattore di adeguamento degli utilizzatori di calore.
 - 3.3 Il fattore di adeguamento per il calore calcolabile ammonta a 0,3 se è distribuito tramite una rete ed è utilizzato per la preparazione di acqua calda, il riscaldamento o la refrigerazione dei locali negli edifici o nelle ubicazioni i cui gestori non prendono parte al SSQE; fa eccezione il calore misurabile utilizzato direttamente o indirettamente per la fabbricazione di prodotti o la generazione di energia elettrica.
-- 3.4 Per la fabbricazione di niacina come pure per gli impianti il cui scopo principale è lo smaltimento di rifiuti speciali di cui all’articolo 3 lettera c OPSR[^399], il fattore di adeguamento è pari a 1.
+- 3.4 Per la fabbricazione di niacina come pure per gli impianti il cui scopo principale è lo smaltimento di rifiuti speciali di cui all’articolo 3 lettera c OPSR[^402], il fattore di adeguamento è pari a 1.
 
 ## 4 Fattori di adeguamento particolari per processi di produzione <br>alimentati con combustibili e con energia elettrica
 
@@ -3178,7 +3193,7 @@ Allegato 10
 
 # Carburanti le cui emissioni di CO<sub>2</sub> devono essere compensate
 
-| Voce della tariffa doganale<sup>[^400]</sup> | Designazione della merce | Fattore di emissione t CO<sub>2</sub> per 1000 kg | Fattore di emissione t CO<sub>2</sub>per TJ | Fattore di emissione t CO<sub>2</sub> per m<sup>3</sup> |
+| Voce della tariffa doganale<sup>[^403]</sup> | Designazione della merce | Fattore di emissione t CO<sub>2</sub> per 1000 kg | Fattore di emissione t CO<sub>2</sub>per TJ | Fattore di emissione t CO<sub>2</sub> per m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Benzina e sue frazioni, nonché quota di oli minerali in miscele di questa voce, senza la benzina avio | 3,15 | 73,80 a un potere calorifico (PCI) di 42,6 MJ/kg | 2,32 a una densità* di 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Benzina avio | 3,17 | 72,50 a un potere calorifico (PCI) di 43,7 MJ/kg | 2,27 a una densità* di 715 kg/m<sup>3</sup> |
@@ -3204,7 +3219,7 @@ Allegato 11
 
 Per i combustibili menzionati qui di seguito si applicano le seguenti aliquote:
 
-| Voce di tariffa<br>doganale<sup>[^401]</sup> | Designazione della merce | Aliquota della tassa<br>in fr. |
+| Voce di tariffa<br>doganale<sup>[^404]</sup> | Designazione della merce | Aliquota della tassa<br>in fr. |
 |---|---|---|
 |  |  | ogni 1000 kg |
 | 2701. | Carboni fossili; mattonelle, ovoidi e combustibili solidi simili ottenuti da carboni fossili: |  |
@@ -3408,7 +3423,7 @@ Allegato 12
 ## 5 Geodati
 
 - 5.1 La persona richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 5.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^402] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^403] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 5.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^405] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^406] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 5.3 Esso mette a disposizione del pubblico i geodati primari e i geodati primari processati al più tardi entro 24 mesi dalla fine della prospezione ed entro 12 mesi dalla fine dello sfruttamento.
 
 Allegato 13
@@ -3426,7 +3441,7 @@ Allegato 13
   - a. i voli effettuati esclusivamente per il trasporto di monarchi in missione ufficiale e dei loro familiari più prossimi, capi di Stato, capi di governo e ministri appartenenti al governo, qualora ciò sia confermato da un relativo indicatore di stato nel piano di volo;
   - b. i voli militari, doganali e di polizia;
   - c. i voli relativi a operazioni di ricerca e salvataggio, i voli per attività antincendio, i voli umanitari e i voli per attività di aeroambulanza in emergenze mediche;
-  - d. i voli effettuati esclusivamente secondo le regole del volo a vista definite nell’allegato 2 della convenzione del 7 dicembre 1944[^404] sull’aviazione civile internazionale;
+  - d. i voli effettuati esclusivamente secondo le regole del volo a vista definite nell’allegato 2 della convenzione del 7 dicembre 1944[^407] sull’aviazione civile internazionale;
   - e. i voli in cui l’aeromobile ritorna al punto di partenza senza scalo intermedio previsto;
   - f. i voli di addestramento effettuati esclusivamente per acquisire o ottenere una licenza di pilota o un’autorizzazione per l’equipaggio della cabina di pilotaggio, a condizione che ciò sia indicato nel piano di volo e che i voli non siano utilizzati per il trasporto di passeggeri o merci o per il posizionamento o il trasferimento dell’aeromobile;
   - g. i voli utilizzati esclusivamente per la ricerca scientifica;
@@ -3460,7 +3475,7 @@ Allegato 14
 
 ## 2 Operatori di aeromobili
 
-- 2.1 Per gli operatori di aeromobili con obbligo di partecipazione al SSQE, lo Stato responsabile della loro amministrazione è definito nel regolamento (CE) n. 748/2009[^405].
+- 2.1 Per gli operatori di aeromobili con obbligo di partecipazione al SSQE, lo Stato responsabile della loro amministrazione è definito nel regolamento (CE) n. 748/2009[^408].
 - 2.2
   È determinante per l’amministrazione degli operatori di aeromobili:
   - a. quale Stato ha rilasciato l’autorizzazione di esercizio; o
@@ -3536,7 +3551,7 @@ Allegato 16
 - cherosene (Jet A-1 o Jet A): 3,15
 - Jet B: 3,10
 - carburante per aeromobili (AvGas): 3,10
-- 3.3 Il fattore di emissione per i combustibili da biomassa è pari a zero, a condizione che la biomassa utilizzata soddisfi i criteri di sostenibilità di cui all’articolo 29 della direttiva (UE) 2018/2001[^406].
+- 3.3 Il fattore di emissione per i combustibili da biomassa è pari a zero, a condizione che la biomassa utilizzata soddisfi i criteri di sostenibilità di cui all’articolo 29 della direttiva (UE) 2018/2001[^409].
 
 Allegato 17
 
@@ -3569,7 +3584,7 @@ Allegato 17
   - g. la somma di tutte le emissioni di CO<sub>2</sub> dei voli per i quali devono essere raccolti i dati e che sono stati effettuati dal gestore nell’anno civile, suddivise per Stato di partenza e di arrivo e per SSQE svizzero e SSQE europeo;
   - h. in caso di lacune nei dati, una descrizione dei motivi di tali lacune, il metodo utilizzato per stimare i dati sostitutivi e le emissioni da essi calcolate;
   - i. per ogni coppia di aeroporti, l’identificativo ICAO dell’aeroporto e il numero di voli per i quali devono essere raccolti i dati e le relative emissioni annue.
-- 2.2 Gli emettitori di entità ridotta di cui all’articolo 55 paragrafo 1 del regolamento di esecuzione (UE) 2018/2066[^407] possono stimare il proprio consumo di combustibili con uno strumento per emettitori di entità ridotta di cui all’articolo 55 paragrafo 2 del regolamento di esecuzione (UE) 2018/2066.
+- 2.2 Gli emettitori di entità ridotta di cui all’articolo 55 paragrafo 1 del regolamento di esecuzione (UE) 2018/2066[^410] possono stimare il proprio consumo di combustibili con uno strumento per emettitori di entità ridotta di cui all’articolo 55 paragrafo 2 del regolamento di esecuzione (UE) 2018/2066.
 
 Allegato 18
 
@@ -3604,8 +3619,8 @@ La verifica dei rapporti di monitoraggio prevede le fasi seguenti:
 
 - 4.1
   Per l’attività di verifica affidatagli, l’organismo di controllo deve essere accreditato secondo:
-  - a. l’ordinanza del 17 giugno 1996<sup>[^408]</sup> sull’accreditamento e la designazione; oppure
-  - b. il regolamento (CE) n. 765/2008<sup>[^409]</sup> e il regolamento di esecuzione (UE) 2018/2067<sup>[^410]</sup>.
+  - a. l’ordinanza del 17 giugno 1996<sup>[^411]</sup> sull’accreditamento e la designazione; oppure
+  - b. il regolamento (CE) n. 765/2008<sup>[^412]</sup> e il regolamento di esecuzione (UE) 2018/2067<sup>[^413]</sup>.
 - 4.2 Deve essere indipendente dall’operatore di aeromobile e svolgere i propri compiti con professionalità e obiettività.
 - 4.3 Deve disporre di una comprovata competenza tecnica nella verifica dei dati sulle emissioni di CO<sub>2</sub> nel settore dell’aviazione e conoscere le modalità con le quali sono riunite tutte le informazioni necessarie al rapporto di monitoraggio, in particolare per quanto riguarda la raccolta, la misurazione tecnica, il calcolo e la trasmissione dei dati.
 - 4.4 Deve conoscere tutte le norme rilevanti in materia, nonché le disposizioni legali e amministrative in vigore.
@@ -3998,25 +4013,28 @@ La verifica dei rapporti di monitoraggio prevede le fasi seguenti:
 [^386]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
 [^387]: Introdotta dal n. I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022, l’art 146m dal 1° giu. 2022 (RU 2022 311).
 [^388]: RS 0.814.01
-[^389]: RS 0.814.011
-[^390]: RS 641.61
-[^391]: RS 641.611
-[^392]: RS 916.171
-[^393]: RS 730.03
-[^394]: RS 730.01
-[^395]: RS 730.03
-[^396]: RS 941.210
-[^397]: RS 814.600
-[^398]: Decisione delegata (UE) 2019/708 della Commissione, del 15 febbraio 2019, che integra la direttiva 2003/87/CE del Parlamento europeo e del Consiglio per quanto concerne la determinazione dei settori e sottosettori considerati a rischio di rilocalizzazione delle emissioni di CO2 per il periodo dal 2021 al 2030, GU L 120 dell’8.5.2019, pag. 20.
-[^399]: RS 814.600
-[^400]: RS 632.10, allegato
-[^401]: RS 632.10, allegato
-[^402]: RS 510.62
-[^403]: RS 510.624
-[^404]: RS 0.748.0
-[^405]: Cfr. nota a piè di pagina all’art. 135 lett. f.
-[^406]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21.12.2018, pag. 82.
-[^407]: Cfr. nota a piè di pagina all’art. 52 cpv. 5.
-[^408]: RS 946.512
-[^409]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, GU L 218 del 13.8.2008, pag. 30, modificato da ultimo dal regolamento (UE) 2019/1020, GU L 169 del 25.6.2019, pag. 1.
-[^410]: Regolamento di esecuzione (UE) 2018/2067 della Commissione, del 19 dicembre 2018, relativo alla verifica dei dati e all’accreditamento dei verificatori a norma della direttiva 2003/87/CE del Parlamento europeo e del Consiglio, GU L 334 del 31.12.2018, pag. 94, modificato da ultimo dal regolamento di esecuzione (UE) 2020/2084, GU L 423 del 15.12.2020, pag. 23.
+[^389]: Abrogato dal n. I dell’O del 16 set. 2022, con effetto dal 1° ott. 2022 (RU 2022 513).
+[^390]: Introdotto dal n. I dell’O del 16 set. 2022, in vigore dal 1° ott. 2022 (RU 2022 513).
+[^391]: Introdotto dal n. I dell’O del 16 set. 2022, in vigore dal 1° ott. 2022 (RU 2022 513).
+[^392]: RS 0.814.011
+[^393]: RS 641.61
+[^394]: RS 641.611
+[^395]: RS 916.171
+[^396]: RS 730.03
+[^397]: RS 730.01
+[^398]: RS 730.03
+[^399]: RS 941.210
+[^400]: RS 814.600
+[^401]: Decisione delegata (UE) 2019/708 della Commissione, del 15 febbraio 2019, che integra la direttiva 2003/87/CE del Parlamento europeo e del Consiglio per quanto concerne la determinazione dei settori e sottosettori considerati a rischio di rilocalizzazione delle emissioni di CO2 per il periodo dal 2021 al 2030, GU L 120 dell’8.5.2019, pag. 20.
+[^402]: RS 814.600
+[^403]: RS 632.10, allegato
+[^404]: RS 632.10, allegato
+[^405]: RS 510.62
+[^406]: RS 510.624
+[^407]: RS 0.748.0
+[^408]: Cfr. nota a piè di pagina all’art. 135 lett. f.
+[^409]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21.12.2018, pag. 82.
+[^410]: Cfr. nota a piè di pagina all’art. 52 cpv. 5.
+[^411]: RS 946.512
+[^412]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, GU L 218 del 13.8.2008, pag. 30, modificato da ultimo dal regolamento (UE) 2019/1020, GU L 169 del 25.6.2019, pag. 1.
+[^413]: Regolamento di esecuzione (UE) 2018/2067 della Commissione, del 19 dicembre 2018, relativo alla verifica dei dati e all’accreditamento dei verificatori a norma della direttiva 2003/87/CE del Parlamento europeo e del Consiglio, GU L 334 del 31.12.2018, pag. 94, modificato da ultimo dal regolamento di esecuzione (UE) 2020/2084, GU L 423 del 15.12.2020, pag. 23.
