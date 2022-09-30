@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220801/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220801-it-xml-2.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20221001/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20221001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>delle cure medico-sanitarie
 
-(Ordinanza sulle prestazioni, OPre)**[^1]**
+(Ordinanza sulle prestazioni, OPre)[^1]
 
-del 29 settembre 1995 (Stato 1° agosto 2022)
+del 29 settembre 1995 (Stato 1° ottobre 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -437,7 +437,7 @@ I logopedisti autorizzati ai sensi dell’articolo 50 OAMal e le organizzazioni 
 
 <sup>2</sup> Assume al massimo, per ogni prescrizione medica, i costi di sei sedute. Per anno e paziente sono possibili solo due prescrizioni mediche.
 
-# Sezione 6:[^94] Psicoterapia praticata da psicologi
+### Sezione 6:[^94] Psicoterapia praticata da psicologi
 
 ###### Art. 11b
 
@@ -454,7 +454,7 @@ L’assicurazione assume i costi delle prestazioni della psicoterapia praticata 
 
 <sup>4</sup> Per le prestazioni di cui al capoverso 1 lettera b l’assicurazione assume al massimo i costi di 10 sedute d’accertamento e di terapia.
 
-## Sezione 7:[^95] Podologia
+### Sezione 7:[^95] Podologia
 
 ###### Art. 11c
 
@@ -581,7 +581,7 @@ In caso di maternità, l’assicurazione assume gli esami di controllo seguenti 
 | Misura | Condizione |
 |---|---|
 | a. Controlli |  |
-| 1. Sette esami in caso di gravidanza normale | – *Prima consultazione:* anamnesi, esame clinico e vaginale, consigli, esame delle varici e degli edemi alle gambe. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA).*–**Ulteriori consultazioni:* controllo dello stato di salute generale, in particolare del peso, della pressione sanguigna, dello stato del fondo, uroscopia e ascoltazione dei toni cardiaci fetali. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA). Consulenza approfondita sulla gravidanza, segnatamente se insorgono disturbi in relazione ad essa.– Se i controlli sono effettuati esclusivamente da medici, questi ultimi segnalano all’assicurata che un colloquio di consulenza con la levatrice secondo l’articolo 14 è opportuno nel secondo trimestre di gravidanza. |
+| 1. Sette esami in caso di gravidanza normale | – *Prima consultazione:* anamnesi, esame clinico e vaginale, consigli, esame delle varici e degli edemi alle gambe. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA).*–* *Ulteriori consultazioni:* controllo dello stato di salute generale, in particolare del peso, della pressione sanguigna, dello stato del fondo, uroscopia e ascoltazione dei toni cardiaci fetali. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA). Consulenza approfondita sulla gravidanza, segnatamente se insorgono disturbi in relazione ad essa.– Se i controlli sono effettuati esclusivamente da medici, questi ultimi segnalano all’assicurata che un colloquio di consulenza con la levatrice secondo l’articolo 14 è opportuno nel secondo trimestre di gravidanza. |
 | 2. In caso di gravidanza a rischio | Ripetizione di esami secondo la valutazione clinica |
 | b. Controllo agli ultrasuoni |  |
 | [tab]1.[^141] In caso di gravidanza normale: un esame di routine tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana di gravidanza; un esame di routine tra la 20<sup>a</sup> e la 23<sup>a</sup> settimana di gravidanza | Dopo approfondito colloquio, con spiegazioni e consulenza, che dev’essere documentato. Effettuazione, secondo le «Raccomandazioni relative agli esami con ultrasuoni durante la gravidanza» della Società Svizzera di Ultrasuoni in Medicina (SSUM), Sezione ginecologia e ostetricia, 4<sup>a</sup> edizione (2019)[^142]. Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012[^143]. |
@@ -1693,8 +1693,8 @@ Allegato 4
 [^293]: Introdotto dal n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
 [^294]: RU 2021 118, 440
 [^295]: RU 2021 440
-[^296]: Non pubblicato nella RU (art. 1). Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1 dell’Ordinanza sulle prestazioni (OPre).
-[^297]: Non pubblicato nella RU (art. 3c). Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1a dell OPre.
-[^298]: Non pubblicato nella RU (art. 20a). La mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
-[^299]: Non pubblicato nella RU (art. 28). Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
+[^296]: Non pubblicato nella RU. Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1 dell’Ordinanza sulle prestazioni (OPre).
+[^297]: Non pubblicato nella RU. Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1a dell OPre.
+[^298]: Non pubblicato nella RU. Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/527 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^299]: Non pubblicato nella RU. Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
 [^300]: Lʼelenco può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)

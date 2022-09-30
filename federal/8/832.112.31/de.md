@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220801/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220801-de-xml-2.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20221001/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20221001-de-xml-4.xml"
 format: "akn"
 ---
 
 832.112.31
 
-Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflegeversicherung**<sup>[^1]</sup>**
+Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflegeversicherung<sup>[^1]</sup>
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. August 2022)
+vom 29. September 1995 (Stand am 1. Oktober 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1702,6 +1702,6 @@ Anhang 4
 [^299]: AS 2021 440
 [^300]: Der Anhang wird nicht in der AS nicht veröffentlicht. Er kann eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > ärztliche Leistungen > Anhang 1 der KLV.
 [^301]: Der Anhang wird nicht in der AS nicht veröffentlicht. Er kann eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Ärztliche Leistungen > Anhang 1a der KLV.
-[^302]: In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Mittel- und Gegenständeliste (MiGeL).
+[^302]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/527 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^303]: In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL).
 [^304]: In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Arzneimittel > Arzneimittelliste mit Tarif (ALT).
