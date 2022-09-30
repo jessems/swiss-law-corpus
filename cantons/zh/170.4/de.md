@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188522/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Einsichtsrechte Dritter nach den spezialgesetzlichen Bestimmungen.
 2 Für die Bearbeitung von Personendaten gilt dieses Gesetz, soweit
 Spezialgesetze keine Regelungen enthalten.
 
-1. 7. 20 - 109
+1. 10. 22 - 118
 
 1
 
@@ -125,7 +125,7 @@ verantwortlich.
 § 7. 1 Das öffentliche Organ schützt Informationen durch ange- Informationssicherheit
 messene organisatorische und technische Massnahmen.
 
-1. 7. 20 - 109
+1. 10. 22 - 118
 
 3
 
@@ -217,7 +217,7 @@ und Qualitäts2 Es kann zur Sicherstellung der Qualität der Informationsbearbei
 tung seine Verfahren, seine Organisation und seine technischen Einrichtungen durch eine unabhängige und anerkannte Stelle prüfen und bewerten lassen.
 3 Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-1. 7. 20 - 109
+1. 10. 22 - 118
 
 5
 
@@ -308,7 +308,7 @@ d. die Widerrechtlichkeit des Bearbeitens feststellt.
 2 Wird die Berichtigung oder Vernichtung von Personendaten verlangt und kann weder deren Richtigkeit noch Unrichtigkeit festgestellt
 werden, bringt das öffentliche Organ den Vermerk an, dass die Personendaten bestritten sind. Es schränkt die Bearbeitung ein.27
 
-1. 7. 20 - 109
+1. 10. 22 - 118
 
 7
 
@@ -373,27 +373,21 @@ Eingang des Gesuchs Zugang zur Information oder erlässt eine Verfügung über d
 2 Kann das öffentliche Organ diese Frist nicht einhalten, teilt es vor
 deren Ablauf der gesuchstellenden Person unter Angabe der Gründe
 mit, wann der Entscheid über das Gesuch vorliegen wird.
-§ 29. 1 Das öffentliche Organ erhebt für die Bearbeitung von Ge- Gebühren und
+§ 29.29 1 Das öffentliche Organ erhebt für die Bearbeitung von Ge- Gebühren und
 Entgelte
-suchen Privater eine Gebühr.
-2 Keine Gebühr wird erhoben
-a. wenn der Zugang zu Informationen einen geringen Aufwand erfordert,
-b. für die Bearbeitung von Gesuchen, welche die eigenen Personendaten betreffen,
-c. wenn das Gesuch wissenschaftlichen Zwecken dient und die Resultate der Bearbeitung für die Öffentlichkeit einen Nutzen erwarten
-lassen.
-3 Ist die Bearbeitung des Gesuchs mit erheblichen Kosten verbunden, weist das öffentliche Organ die gesuchstellende Person darauf hin.
-In diesem Fall kann es eine angemessene Vorauszahlung verlangen.
+suchen Privater in der Regel keine Gebühr.
+2 Ist die Bearbeitung des Gesuchs mit erheblichem Aufwand verbunden und steht dieser in keinem vertretbaren Verhältnis zum öffentlichen Interesse, kann das öffentliche Organ der gesuchstellenden Person eine angemessene Gebühr auferlegen. Es teilt dieser die Höhe der
+Gebühr vorab unter Angabe der Gründe mit.
+3 Eignen sich Informationen für eine gewerbliche Nutzung, kann ein
+Entgelt erhoben werden, das sich nach dem Markt richtet.
 
-1. 7. 20 - 109
+1. 10. 22 - 118
 
 9
 
 170.4
 
 Gesetz über die Information und den Datenschutz (IDG)
-
-4 Eignen sich Informationen für eine gewerbliche Nutzung, kann ein
-Entgelt erhoben werden, das sich nach dem Markt richtet.
 
 VII. Beauftragte oder Beauftragter für Datenschutz
 Stellung und
@@ -434,16 +428,18 @@ und Organisation selbstständig. Sie stellen sicher, dass die Beauftragten über
 der Ausübung ihrer Aufgaben und Befugnisse unabhängig sind. Die
 oder der kantonale Beauftragte übt die Oberaufsicht aus.
 
+Aufgaben
+
+§ 34. Die oder der Beauftragte
+a. unterstützt und berät die öffentlichen Organe in Fragen des Datenschutzes,
+b. berät Privatpersonen über ihre Rechte,
+
 10
 
 Gesetz über die Information und den Datenschutz (IDG)
 
 170.4
 
-§ 34. Die oder der Beauftragte
-Aufgaben
-a. unterstützt und berät die öffentlichen Organe in Fragen des Datenschutzes,
-b. berät Privatpersonen über ihre Rechte,
 c. überwacht die Anwendung der Vorschriften über den Datenschutz,
 d. vermittelt zwischen betroffenen Personen und öffentlichen Organen
 bei Streitigkeiten betreffend den Datenschutz,
@@ -468,20 +464,17 @@ teilweise angepasst, unterbrochen oder abgebrochen wird und die Personendaten ga
 Beauftragten mit Beschwerde beim Verwaltungsgericht anfechten. Parteien sind die oder der Beauftragte und das betroffene öffentliche Organ.
 § 37. Die oder der Beauftragte arbeitet zur Erfüllung der Kontroll- Zusammenaufgabe gemäss § 35 mit den Organen der anderen Kantone, des Bun- arbeit
 des und des Auslandes, welche die gleichen Aufgaben erfüllen, zusammen.
+§ 38. Die oder der Beauftragte sowie die Mitarbeitenden sind in Schweigepflicht
+Bezug auf Informationen, die sie bei ihrer Tätigkeit zur Kenntnis nehmen, zur gleichen Verschwiegenheit verpflichtet wie das bearbeitende
+öffentliche Organ.
 
-1. 7. 20 - 109
+1. 10. 22 - 118
 
 11
 
 170.4
 
 Gesetz über die Information und den Datenschutz (IDG)
-
-Schweigepflicht
-
-§ 38. Die oder der Beauftragte sowie die Mitarbeitenden sind in
-Bezug auf Informationen, die sie bei ihrer Tätigkeit zur Kenntnis nehmen, zur gleichen Verschwiegenheit verpflichtet wie das bearbeitende
-öffentliche Organ.
 
 Berichterstattung
 
@@ -515,22 +508,26 @@ während fünf Jahren nach Inkrafttreten dieses Gesetzes bearbeiten
 oder bekannt geben, ohne dass die Voraussetzungen von § 8 Abs. 2 bzw.
 § 17 Abs. 1 lit. a erfüllt sind.
 
+Anpassung von
+Bezeichnungen
+
+§ 42. 1 In den folgenden Gesetzen wird der Ausdruck «Datenschutzgesetz» oder «Gesetz über den Schutz der Personendaten» ersetzt durch
+den Ausdruck «Gesetz über die Information und den Datenschutz»:
+a. Gesetz über die Auslagerung von Informatikdienstleistungen8: § 3
+Abs. 1 und 2,
+b. Steuergesetz15: § 122 Abs. 2.
+
 12
 
 Gesetz über die Information und den Datenschutz (IDG)
 
 170.4
 
-§ 42. 1 In den folgenden Gesetzen wird der Ausdruck «Datenschutz- Anpassung von
-gesetz» oder «Gesetz über den Schutz der Personendaten» ersetzt durch Bezeichnungen
-den Ausdruck «Gesetz über die Information und den Datenschutz»:
-a. Gesetz über die Auslagerung von Informatikdienstleistungen8: § 3
-Abs. 1 und 2,
-b. Steuergesetz15: § 122 Abs. 2.
 2 In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten» ersetzt durch den Ausdruck «besondere Personendaten»:
 a. Gesetz über die Auslagerung von Informatikdienstleistungen8: § 3
 Abs. 1,
 b. Finanzkontrollgesetz14: § 25 Abs. 2.
+
 § 43. Mit Inkrafttreten dieses Gesetzes wird das Datenschutzgesetz Aufhebung bisherigen Rechts
 vom 6. Juni 1993 aufgehoben.
 § 44. Die nachfolgenden Gesetze werden wie folgt geändert:
@@ -556,24 +553,24 @@ Inkrafttreten: 1. Oktober 2008 (OS 63, 317).
 5 LS 131.1.
 6 LS 170.6.
 7 LS 171.1.
+8 LS 172.71.
+9 LS 175.2.
+10 LS 177.10.
+11 Obsolet.
 2
 
-1. 7. 20 - 109
+1. 10. 22 - 118
 
 13
 
 170.4
 
-8
+12
 
 Gesetz über die Information und den Datenschutz (IDG)
 
-LS 172.71.
-LS 175.2.
-10 LS 177.10.
-11 Obsolet.
-12 LS 211.1.
-13 LS 611.
+LS 211.1.
+LS 611.
 14 LS 614.
 15 LS 631.1.
 16 LS 740.1.
@@ -600,6 +597,8 @@ seit 1. Mai 2020.
 Kraft seit 1. Juni 2020.
 28 Fassung gemäss G vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In
 Kraft seit 1. Juni 2020.
-9
+29 Fassung gemäss G vom 15. November 2021 (OS 77, 420; ABl 2020-12-18). In
+Kraft seit 1. Oktober 2022.
+13
 
 14
