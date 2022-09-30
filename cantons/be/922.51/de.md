@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.51"
 title: "Verordnung über die Verhütung und Entschädigung von Wildschäden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/100263/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19565"
 format: "pdf"
 ---
@@ -16,29 +16,28 @@ format: "pdf"
 Verordnung
 über die Verhütung und Entschädigung von Wildschäden *
 (Wildschadenverordnung, WSV)
-vom 22.11.1995 (Stand 01.01.2010)
+vom 22.11.1995 (Stand 01.10.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 34 des Gesetzes vom 25. März 2002 über Jagd und Wildtierschutz (JWG)1),
+gestützt auf Artikel 34 des Gesetzes vom 25. März 2002 über Jagd und Wild tierschutz (JWG)1),
 auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
 1 Verhütung
 Art. 1 *
+
 Beratung, Abgabe von Schutzmitteln und Abschuss von Wildtieren
 1
-Das Jagdinspektorat berät kostenlos die Bevölkerung, insbesondere die in
-der Land- und Waldwirtschaft Tätigen, über Massnahmen zur Verhütung von
-Wildschäden.
+Das Amt für Landwirtschaft und Natur (LANAT) berät kostenlos die Bevölkerung, insbesondere die in der Land- und Waldwirtschaft Tätigen, über Massnahmen zur Verhütung von Wildschäden. *
 2
 
-Es kann zur Verhütung von Wildschäden kostenlos Schutzmittel abgeben und
-ordnet den Abschuss einzelner Wildtiere an, die erheblich Schaden anrichten.
-3
-
+Das Jagdinspektorat kann zur Verhütung von Wildschäden kostenlos Schutzmittel abgeben und ordnet den Abschuss einzelner Wildtiere an, die erheblich
+Schaden anrichten. *
 Die kostenlose Abgabe von Schutzmitteln an Waldbewirtschafterinnen und
 Waldbewirtschafter erfolgt ausschliesslich zugunsten standortheimischer
 Baumarten.
+3
+
 4
 
 Im Wald werden die Massnahmen nach Absatz 2 im Einvernehmen mit den
@@ -49,11 +48,10 @@ Beiträge
 Das Jagdinspektorat kann Beiträge aus dem Wildschadenfonds an weitergehende Verhütungsmassnahmen sprechen, insbesondere zur Verhütung von
 Schäden in Gärtnereien und Baumschulen sowie im Wald. *
 
-1)
-
 BSG 922.11
 * Änderungstabellen am Schluss des Erlasses
 96-2
+1)
 
 922.51
 
@@ -70,10 +68,8 @@ hat. *
 Nicht ersetzt werden:
 
 a
-b*
-
 Bagatellschäden bis zu einem Betrag von 100 Franken,
-Schäden von Tieren, gegen die Selbsthilfe gemäss Artikel 8 der Jagdverordnung vom 26. Februar 2003 (JaV)1) zulässig ist,
+b * Schäden von Tieren, gegen die Selbsthilfe gemäss Artikel 8 der Jagdverordnung vom 26. Februar 2003 (JaV)1) zulässig ist,
 c* …
 d
 Schäden, deren Umfang und Ursache nicht mehr festgestellt werden können,
@@ -97,9 +93,9 @@ Schätzungsorgane
 1
 Die Schätzung des Wildschadens erfolgt durch die kantonalen Wildhüterinnen
 und Wildhüter. Im Wald erfolgt die Schätzung im Einvernehmen mit den zuständigen Revierförsterinnen und Revierförstern. *
+Das Jagdinspektorat bestimmt die für die Nachschätzung zuständigen Oberschätzerinnen oder Oberschätzer.
 2
 
-Das Jagdinspektorat bestimmt die für die Nachschätzung zuständigen Oberschätzerinnen oder Oberschätzer.
 3
 
 1)
@@ -124,17 +120,17 @@ Art. 6
 Schätzungsverfahren
 1
 Das Jagdinspektorat veranlasst nach Gesuchseingang die Schätzung.
-2
-
 Die gesuchstellende oder eine sie vertretende Person hat bei der Schätzung
 anwesend zu sein und bei der Feststellung des Schadens mitzuwirken.
+2
+
 3
 
 Das Schätzungsergebnis ist mündlich zu eröffnen und das Protokoll ist zu unterzeichnen.
-4
-
 Ist die gesuchstellende Person mit dem Ergebnis nicht einverstanden, veranlasst das Jagdinspektorat eine Nachschätzung durch die Oberschätzerin oder
 den Oberschätzer.
+4
+
 5
 
 Die Kosten für die Nachschätzung werden von der Entschädigungssumme
@@ -159,9 +155,8 @@ dem Wildschadenfonds angemessen entschädigt. *
 
 …*
 
-3
-
 Die Entschädigungsansätze richten sich nach den Vorschriften der Gehaltsverordnung vom 26. Juni 1996 (GehV)1). *
+3
 
 1)
 
@@ -219,6 +214,8 @@ Beschluss
 18.10.2006
 18.10.2006
 14.10.2009
+24.08.2022
+24.08.2022
 
 Inkrafttreten
 01.02.1996
@@ -241,6 +238,8 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2010
+01.10.2022
+01.10.2022
 
 Element
 Erlass
@@ -263,6 +262,8 @@ Art. 8
 Art. 9 Abs. 1
 Titel 4
 Art. 5 Abs. 2
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 
 Änderung
 Erstfassung
@@ -282,6 +283,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -307,6 +310,8 @@ BAG-Fundstelle
 06-110
 06-110
 09-119
+22-074
+22-074
 
 922.51
 
@@ -318,6 +323,8 @@ Erlass
 Erlasstitel
 Ingress
 Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 Art. 2 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 2, b
@@ -340,6 +347,8 @@ Beschluss
 18.10.2006
 26.02.2003
 18.10.2006
+24.08.2022
+24.08.2022
 18.10.2006
 18.10.2006
 18.10.2006
@@ -362,6 +371,8 @@ Inkrafttreten
 01.01.2007
 01.05.2003
 01.01.2007
+01.10.2022
+01.10.2022
 01.01.2007
 01.01.2007
 01.01.2007
@@ -387,6 +398,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -406,6 +419,8 @@ BAG-Fundstelle
 06-110
 03-29
 06-110
+22-074
+22-074
 06-110
 06-110
 06-110
