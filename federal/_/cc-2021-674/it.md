@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/674"
 title: "Ordinanza del 27 ottobre 2021 sui test pilota nell’ambito del servizio civile (OTPSC)"
 short: "OTPSC"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/674/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2021-674-20211201-it-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/674/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2021-674-20221001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui test pilota nell’ambito del servizio civile
 
 (OTPSC)
 
-del 27 ottobre 2021 (Stato 1° dicembre 2021)
+del 27 ottobre 2021 (Stato 1° ottobre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -132,7 +132,9 @@ Valuta in particolare:
 
 ###### Art. 15 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 1° dicembre 2021 con effetto sino al 31 dicembre 2022.
+<sup>1</sup> La presente ordinanza entra in vigore il 1° dicembre 2021 con effetto sino al 31 dicembre 2022.
+
+<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2023.[^7]
 
 [^1]: RS 824.0
 [^2]: RS 824.01
@@ -140,3 +142,4 @@ La presente ordinanza entra in vigore il 1° dicembre 2021 con effetto sino al 3
 [^4]: RS 824.01
 [^5]: RS 824.01
 [^6]: RS 824.01
+[^7]: Introdotto dal n. I dell’O del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 456).

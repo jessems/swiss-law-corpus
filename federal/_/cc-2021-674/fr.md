@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/674"
 title: "Ordonnance du 27 octobre 2021 sur les affectations pilotes dans le cadre du service civil (OAPSC)"
 short: "OAPSC"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/674/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-674-20211201-fr-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/674/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2021-674-20221001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les affectations pilotes dans le cadre du service civil
 
 (OAPSC)
 
-du 27 octobre 2021 (Etat le 1<sup>er</sup> décembre 2021)
+du 27 octobre 2021 (État le 1<sup>er</sup> octobre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -132,7 +132,9 @@ Il évalue notamment:
 
 ###### Art. 15 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> décembre 2021 et a effet jusqu’au 31 décembre 2022.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> décembre 2021 et a effet jusqu’au 31 décembre 2022.
+
+<sup>2</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin 2023.[^7]
 
 [^1]: RS 824.0
 [^2]: RS 824.01
@@ -140,3 +142,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> décembre 2021 et a e
 [^4]: RS 824.01
 [^5]: RS 824.01
 [^6]: RS 824.01
+[^7]: Introduit par le ch. I de l’O du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 456).
