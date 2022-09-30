@@ -4,16 +4,16 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Verordnung des EJPD vom 9. Februar 2011 über die elektronische Übermittlung im Betreibungswesen"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20201001/de/xml/fedlex-data-admin-ch-eli-cc-2011-101-20201001-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2011-101-20221001-de-xml-3.xml"
 format: "akn"
 ---
 
 281.112.1
 
-Verordnung des EJPD<br>über die elektronische Übermittlung <br>im Betreibungswesen**[^1]**
+Verordnung des EJPD<br>über die elektronische Übermittlung <br>im Betreibungswesen[^1]
 
-vom 9. Februar 2011 (Stand am 1. Oktober 2020)
+vom 9. Februar 2011 (Stand am 1. Oktober 2022)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -43,7 +43,7 @@ Diese Verordnung regelt die technischen und organisatorischen Vorgaben und das D
 
 <sup>3</sup> Erfolgt die Datenübermittlung zwischen Behörden innerhalb eines geschützten Netzes (Intranet), so sorgen die Verbundteilnehmerinnen und -teilnehmer dafür, dass Personendaten in geeigneter Weise vor anderen Benutzerinnen und Benutzern des Intranet geschützt sind und jeder Datenaustausch quittiert und protokolliert wird.
 
-<sup>4</sup> ...[^6]
+<sup>4</sup> …[^6]
 
 ###### Art. 4 Elektronische Signatur
 
@@ -66,9 +66,9 @@ Der eSchKG-Standard regelt den elektronischen Austausch von Geschäftsdaten im s
 Der verbindliche eSchKG-Standard setzt sich zusammen aus:
 
 - a. dem XML-Schema für eSchKG, Version 2.2.01 vom Oktober 2019[^7];
-- b.[^8] den technischen und organisatorischen Vorschriften für den elektronischen Datenaustausch im Betreibungswesen, Version 2.2.01 vom September 2020[^9].[^10]
+- b.[^8] den technischen und organisatorischen Vorschriften für den elektronischen Datenaustausch im Betreibungswesen, Version 2.2.01 vom Juni 2022[^9].[^10]
 
-<sup>3</sup> ...[^11]
+<sup>3</sup> …[^11]
 
 ###### Art. 5a[^12] Eingaben von ausserhalb des eSchKG-Verbundes
 
@@ -131,6 +131,10 @@ Die Betreibungsämter sind bis zum 30. Juni 2023 weiterhin verpflichtet, von nat
 
 ###### Art. 9b[^22]
 
+###### Art. 9c[^23] Übergangsbestimmungen zur Änderung vom 15. August 2022
+
+Eingaben gemäss Artikel 9 Absatz 4 dürfen ab dem 1. Oktober 2022 nicht mehr die Option «EZ» als Zahlstelle angeben gemäss der Definition von paymentType im XML-Schema für eSchKG, Version 2.1.01 vom August 2015.
+
 ###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2011 in Kraft.
@@ -142,7 +146,7 @@ Diese Verordnung tritt am 1. März 2011 in Kraft.
 [^5]: SR 281.11
 [^6]: Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
 [^7]: Das XML-Schema kann im Internet auf den Seiten des Bundesamts für Justiz unter www.eschkg.ch kostenlos abgerufen werden.
-[^8]: Fassung gemäss Ziff. I der V des EJPD vom 27. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3789).
+[^8]: Fassung gemäss Ziff. I der V des EJPD vom 15. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 473).
 [^9]: Die technischen und organisatorischen Vorschriften können im Internet auf den Seiten des Bundesamts für Justiz unter www.eschkg.ch kostenlos abgerufen werden.
 [^10]: Fassung gemäss Ziff. I der V des EJPD vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3455).
 [^11]: Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013 (AS 2013 2391). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
@@ -157,3 +161,4 @@ Diese Verordnung tritt am 1. März 2011 in Kraft.
 [^20]: Das Blue Book (inkl. Appendix) kann im Internet auf den Seiten des Bundesamts für Justiz unter www.eschkg.ch kostenlos abgerufen werden.
 [^21]: Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013 (AS 2013 2391). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
 [^22]: Eingefügt durch Ziff. I der V des EJPD vom 6. Nov. 2015 (AS 2015 4489). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
+[^23]: Eingefügt durch Ziff. I der V des EJPD vom 15. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 473).

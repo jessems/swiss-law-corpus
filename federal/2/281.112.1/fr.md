@@ -4,16 +4,16 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites"
 lang: "fr"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20201001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-101-20201001-fr-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-101-20221001-fr-xml-3.xml"
 format: "akn"
 ---
 
 281.112.1
 
-Ordonnance du DFJP<br>concernant la communication électronique dans le domaine des poursuites**<sup>[^1]</sup>**
+Ordonnance du DFJP<br>concernant la communication électronique dans le domaine des poursuites<sup>[^1]</sup>
 
-du 9 février 2011 (Etat le 1<sup>er</sup> octobre 2020)
+du 9 février 2011 (État le 1<sup>er</sup> octobre 2022)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -66,7 +66,7 @@ La norme de communication e-LP s’applique à l’échange électronique de don
 La norme de communication e-LP comprend:
 
 - a. le schéma XML e-LP, version 2.2.01 d’octobre 2019[^7];
-- b.[^8] les spécifications techniques et modalités d’organisation applicables à l’échange électronique de données dans le domaine des poursuites, version 2.2.01 de septembre 2020[^9].[^10]
+- b.[^8] les spécifications techniques et modalités d’organisation applicables à l’échange électronique de données dans le domaine des poursuites, version 2.2.01 de juin 2022[^9].[^10]
 
 <sup>3</sup> ...[^11]
 
@@ -131,6 +131,10 @@ Les offices des poursuites sont tenus de traiter jusqu’au 30 juin 2023 les act
 
 ###### Art. 9b[^22]
 
+###### Art. 9c[^23] Disposition transitoire relative à la modification du 15 août 2022
+
+Les demandes au sens de l’art. 9, al. 4, ne peuvent plus indiquer l’option «EZ» comme références bancaires à compter du 1<sup>er</sup> octobre 2022, conformément à la définition de paymentType dans le schéma XML pour e-LP, version 2.1.01 d’août 2015.
+
 ###### Art. 10 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2011.
@@ -142,8 +146,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2011.
 [^5]: RS 281.11
 [^6]: Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
 [^7]: Le schéma XML peut être consulté gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch.
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
-[^9]: Les spécifications techniques et modalités d’organisation peuvent être consultées gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 15 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 473).
+[^9]: Les spécifications techniques et modalités d’organisation peuvent être consultées gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch.
 [^10]: Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
 [^11]: Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
 [^12]: Introduit par le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
@@ -157,3 +161,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2011.
 [^20]: Le Blue book peut être consulté gratuitement sur le site de l'Office fédéral de la justice à l’adresse www.e-lp.ch
 [^21]: Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
 [^22]: Introduit par le ch. I de l’O du DFJP du 6 nov. 2015 (RO 2015 4489). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
+[^23]: Introduit par le ch. I de l’O du DFJP du 15 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 473).
