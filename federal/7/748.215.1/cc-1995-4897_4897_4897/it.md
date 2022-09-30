@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Ordinanza del DATEC del 18 settembre 1995 concernente la navigabilità degli aeromobili (ODNA)"
 short: "ODNA"
 lang: "it"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20150715/it/xml/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20150715-it-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20221001/it/xml/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20221001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 Ordinanza del DATEC<br>concernente la navigabilità degli aeromobili
 
-(ODNA)**[^1]**
+(ODNA)[^1]
 
-del 18 settembre 1995 (Stato 15 luglio 2015)
+del 18 settembre 1995 (Stato 1° ottobre 2022)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e<br>delle comunicazioni*[^2]* (DATEC),
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e<br>delle comunicazioni[^2] (DATEC),
 
 visti gli articoli 57 capoversi 1 e 2 e 58 capoverso 2 della legge federale del<br>21 dicembre 1948[^3] sulla navigazione aerea (LNA);<br>visti gli articoli 13, 21 e 138*a* capoversi 1 e 2 dell’ordinanza del 14 novembre 1973[^4] sulla navigazione aerea,[^5]
 
@@ -380,7 +380,7 @@ I lavori di manutenzione complessi su aeromobili e motoalianti con una massa mas
   - 2. disponga dei documenti di manutenzione, dell’attrezzatura e delle apparecchiature necessari;
 - c. le imprese di costruzione autorizzate ai sensi del regolamento (CE) n. 1702/2003[^88] o dell’articolo 17 capoverso 1 lettera b OICA[^89].
 
-###### Art. 33 Alianti, alianti con gruppo propulsore estraibile/retraibile,<br>dirigibili e palloni
+###### Art. 33 Alianti, alianti con gruppo propulsore estraibile/retraibile, dirigibili e palloni
 
 <sup>1</sup>
 
@@ -632,43 +632,43 @@ Allegato 1
 
 (art. 3 cpv. 3 e 4 lett. a)
 
-# Sottocategoria Ecolight
+# Sottocategoria Ecolight[^130]
 
 Allegato 2
 
 (art. 3 cpv. 3 e 4 lett. b)
 
-# Sottocategoria Ultraleggeri
+# Sottocategoria Ultraleggeri[^131]
 
 Allegato 3
 
 (art. 3 cpv. 3 e 4 lett. c)
 
-# Sottocategoria Storici / Historic
+# Sottocategoria Storici / Historic[^132]
 
 Allegato 4
 
 (art. 3 cpv. 3 e 4 lett. d)
 
-# Sottocategoria Autocostruzioni
+# Sottocategoria Autocostruzioni[^133]
 
 Allegato 5
 
 (art. 3 cpv. 3 e 4 lett. e)
 
-# Sottocategoria Limitati / Limited
+# Sottocategoria Limitati / Limited[^134]
 
 Allegato 6
 
 (art. 3 cpv. 3 e 4 lett. f)
 
-# Sottocategoria Sperimentali
+# Sottocategoria Sperimentali[^135]
 
 Allegato 7
 
 (art. 3 cpv. 3 e 4 lett. g)
 
-# Sottocategoria Con limitazioni / Restricted
+# Sottocategoria Con limitazioni / Restricted[^136]
 
 [^1]: Nuovo testo giusta il n. I dell’O del DATEC del 20 set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4271).
 [^2]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
@@ -799,3 +799,10 @@ Allegato 7
 [^127]: RU 1995 4897
 [^128]: Introdotto dal n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013 (RU 2013 309).
 [^129]: RU 2008 3629
+[^130]: Il testo dell’all. non è pubblicato nella RU. Può essere consultato gratuitamente sul sito dell’Ufficio federale dell’aviazione civile: www.bazl.admin.ch > Spazio profes­sionale > Aeromobili > Progettazione, produzione e tipo
+[^131]: Il testo dell’all. non è pubblicato nella RU. Può essere consultato gratuitamente sul sito dell’Ufficio federale dell’aviazione civile: www.bazl.admin.ch > Spazio profes­sionale > Aeromobili > Progettazione, produzione e tipo
+[^132]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/480 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^133]: Il testo dell’all. non è pubblicato nella RU. Può essere consultato gratuitamente sul sito dell’Ufficio federale dell’aviazione civile: www.bazl.admin.ch > Spazio profes­sionale > Aeromobili > Progettazione, produzione e tipo
+[^134]: Il testo dell’all. non è pubblicato nella RU. Può essere consultato gratuitamente sul sito dell’Ufficio federale dell’aviazione civile: www.bazl.admin.ch > Spazio profes­sionale > Aeromobili > Progettazione, produzione e tipo
+[^135]: Il testo dell’all. non è pubblicato nella RU. Può essere consultato gratuitamente sul sito dell’Ufficio federale dell’aviazione civile: www.bazl.admin.ch > Spazio profes­sionale > Aeromobili > Progettazione, produzione e tipo
+[^136]: Il testo dell’all. non è pubblicato nella RU. Può essere consultato gratuitamente sul sito dell’Ufficio federale dell’aviazione civile: www.bazl.admin.ch > Spazio profes­sionale > Aeromobili > Progettazione, produzione e tipo

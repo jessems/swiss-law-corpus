@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE)"
 short: "ONAE"
 lang: "fr"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20150715/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20150715-fr-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20221001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 Ordonnance du DETEC<br>sur la navigabilité des aéronefs
 
-(ONAE)**[^1]**
+(ONAE)[^1]
 
-du 18 septembre 1995 (Etat le 15 juillet 2015)
+du 18 septembre 1995 (État le 1<sup>er</sup> octobre 2022)
 
-Le Département fédéral, de l’environnement, des transports, de l’énergie <br>et de la communication*[^2]* (DETEC),
+Le Département fédéral, de l’environnement, des transports, de l’énergie <br>et de la communication[^2] (DETEC),
 
 vu les art. 57, al. 1 et 2, et 58, al. 2, de la loi du 21 décembre 1948 sur <br>l’aviation (LA)[^3],<br>vu les art. 13, 21, et 138*a*, al. 1 et 2, de l’ordonnance du 14 novembre 1973 <br>sur l’aviation[^4],[^5]
 
@@ -632,43 +632,43 @@ Annexe 1
 
 (art. 3, al. 3 et 4, let. a)
 
-# Sous-catégorie Ecolight
+# Sous-catégorie Ecolight[^131]
 
 Annexe 2
 
 (art. 3, al. 3 et 4, let. b)
 
-# Sous-catégorie Ultra-léger
+# Sous-catégorie Ultra-léger[^132]
 
 Annexe 3
 
 (art. 3, al. 3 et 4, let. c)
 
-# Sous-catégorie Historique / Historic
+# Sous-catégorie Historique / Historic[^133]
 
 Annexe 4
 
 (art. 3, al. 3 et 4, let. d)
 
-# Sous-catégorie Amateur
+# Sous-catégorie Amateur[^134]
 
 Annexe 5
 
 (art. 3, al. 3 et 4, let. e)
 
-# Sous-catégorie Limité / Limited
+# Sous-catégorie Limité / Limited[^135]
 
 Annexe 6
 
 (art. 3, al. 3 et 4, let. f)
 
-# Sous-catégorie Experimental
+# Sous-catégorie Experimental[^136]
 
 Annexe 7
 
 (art. 3, al. 3 et 4, let. g)
 
-# Sous-catégorie Restreint / Restricted
+# Sous-catégorie Restreint / Restricted[^137]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4271).
 [^2]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
@@ -800,3 +800,10 @@ Annexe 7
 [^128]: RO 1995 4897
 [^129]: Introduit par le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis le 1er fév. 2013 (RO 2013 309).
 [^130]: RO 2008 3629
+[^131]: Le texte de l’annexe n’est pas publié au RO. Il peut être consulté gratuitement sous www.bazl.admin.ch > Espace professionnel > Aéronefs > Conception, construction et certificat de type.
+[^132]: Le texte de l’annexe n’est pas publié au RO. Il peut être consulté gratuitement sous www.bazl.admin.ch > Espace professionnel > Aéronefs > Conception, construction et certificat de type.
+[^133]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/480 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^134]: Le texte de l’annexe n’est pas publié au RO. Il peut être consulté gratuitement sous www.bazl.admin.ch > Espace professionnel > Aéronefs > Conception, construction et certificat de type.
+[^135]: Le texte de l’annexe n’est pas publié au RO. Il peut être consulté gratuitement sous www.bazl.admin.ch > Espace professionnel > Aéronefs > Conception, construction et certificat de type.
+[^136]: Le texte de l’annexe n’est pas publié au RO. Il peut être consulté gratuitement sous www.bazl.admin.ch > Espace professionnel > Aéronefs > Conception, construction et certificat de type.
+[^137]: Le texte de l’annexe n’est pas publié au RO. Il peut être consulté gratuitement sous www.bazl.admin.ch > Espace professionnel > Aéronefs > Conception, construction et certificat de type.
