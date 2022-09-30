@@ -1,122 +1,51 @@
 ---
 jurisdiction: "BE"
 number: "439.71"
-title: "Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen den Kantonen Bern und Jura über die Einrichtung der interkantonalen Literaturkommission (ILK) Bern"
+title: "Arrêté du Conseil-exécutif concernant l'accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/242524/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/253615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23540"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Arrêté du Conseil-exécutif concernant l'accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature (Accord CiLi BEJUNE)
 
-439.71
+vom 24.08.2022 (Stand 01.10.2022)
 
-Regierungsratsbeschluss
-betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen den
-Kantonen Bern und Jura über die Einrichtung der interkantonalen
-Literaturkommission (ILK)
-vom 17.12.2008 (Stand 01.07.2016)
+Le Conseil-exécutif du canton de Berne,
 
-Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 4 der Kantonsverfassung1),
-auf Antrag der Erziehungsdirektion,
-beschliesst:
-Art. 1
-1
-Der Kanton Bern ist Unterzeichnerkanton der unter der BSG-Nummer 439.711 veröffentlichten Interkantonalen Vereinbarung vom 17. Dezember 2008 zwischen den Kantonen Bern und Jura über die Einrichtung der interkantonalen Literaturkommission (ILK). *
-2
+vu l’article 88, alinéa 4 de la Constitution cantonale[^1],
 
-Er stimmt der Änderung vom 18. Mai 2016 und vom 23. August 2016 der ILK
-zu. *
-Art. 2
-1
-Dieser Beschluss tritt am 1. Januar 2009 in Kraft.
-Art. 3
-1
-Er ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 19932) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+sur proposition de la Direction de l’instruction publique et de la culture,
 
-Bern, 17. Dezember 2008
+arrête:
 
-1)
+###### Art. 1 Adhésion
 
-Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Le canton de Berne adhère à l'accord du 31 mars 2025 entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature (accord CiLi BEJUNE), qui est publié sous le numéro ROB 25-029 .
 
-BSG 101.1
-BSG 103.1
-* Änderungstabellen am Schluss des Erlasses
-09-9
-2)
+###### Art. 2 Abrogation
 
-439.71
+<sup>1</sup> L'arrêté du Conseil-exécutif du 17 décembre 2008 concernant l'adhésion à l'accord intercantonal entre le canton de Berne et la République et Canton du Jura instituant la Commission intercantonale de littérature (CiLi)[^2] est abrogé.
 
-2
+###### Art. 3 Entrée en vigueur
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> octobre 2022.
+
+Berne, le 24 août 2022 Au nom du Conseil-exécutif, la présidente: Häsler le chancelier: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-17.12.2008
-18.05.2016
-18.05.2016
-18.05.2016
 
-Inkrafttreten
-01.01.2009
-01.07.2016
-01.07.2016
-01.07.2016
-
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-
-BAG-Fundstelle
-09-9
-16-038
-16-038
-16-059
-
-3
-
-439.71
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 24.08.2022 | 01.10.2022 | Erlass | Erstfassung | 25-028 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 2
 
-Beschluss
-17.12.2008
-18.05.2016
-18.05.2016
-18.05.2016
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.08.2022 | 01.10.2022 | Erstfassung | 25-028 |
 
-Inkrafttreten
-01.01.2009
-01.07.2016
-01.07.2016
-01.07.2016
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-
-BAG-Fundstelle
-09-9
-16-038
-16-038
-16-059
+[^1]: RSB 101.1
+[^2]: RSB 439.71
