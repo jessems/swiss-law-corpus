@@ -4,8 +4,8 @@ sr: "0.946.293.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1071"
 title: "Handelsabkommen vom 11. Februar 2019 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (mit Anhängen und Gemeinsamen Erkl.)"
 lang: "de"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20210901-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 2020[^1]
 
 In Kraft getreten durch Noteaustausch am 1. Januar 2021
 
-(Stand am 1. September 2021)
+(Stand am 1. Oktober 2022)
 
 Die Schweizerische Eidgenossenschaft <br>(die «Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(das «Vereinigte Königreich»), <br>gemeinsam als die «Vertragsparteien» bezeichnet;
 

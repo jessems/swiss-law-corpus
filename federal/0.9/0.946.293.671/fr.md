@@ -4,8 +4,8 @@ sr: "0.946.293.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1071"
 title: "Accord commercial du 11 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexes et déclarations)"
 lang: "fr"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20210901-fr-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 19 juin 2020[^1]
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2021
 
-(Etat le 1<sup>er</sup> septembre 2021)
+(État le 1<sup>er</sup> octobre 2022)
 
 La Confédération suisse<br>(la «Suisse»)<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord<br>(le «Royaume-Uni»),<br>dénommés collectivement les «Parties»,
 
