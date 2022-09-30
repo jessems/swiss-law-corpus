@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.13"
 title: "Verordnung über die Alimentenhilfe"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211914/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23917"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Zeitpunkt, ab dem sie erstmals zugesprochen wurden.
 § 3. Die gesuchstellende Person teilt der Jugendhilfestelle Verän- b. Verderungen, die sich auf die Leistungen auswirken können, unverzüglich änderungen
 mit.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 1
 
@@ -130,7 +130,7 @@ b. bei einer Verminderung der anrechenbaren Einnahmen um mindestens 10% auf Antr
 c. bei einer Änderung anderer für die Bemessung der Leistungen massgebender Faktoren, insbesondere bei einer Änderung der familiären Verhältnisse oder einem Vermögensanfall, ab dem Zeitpunkt
 der Änderung.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 3
 
@@ -168,12 +168,12 @@ gemäss Art. 277 Abs. 2 ZGB befinden.
 
 Vermögensgrenzen
 
-§ 19. 1 Die Vermögensgrenze beträgt:13
-a. Fr. 120 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine
+§ 19.15 1 Die Vermögensgrenze beträgt:
+a. Fr. 120 800, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine
 Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-c. Fr. 75 000 in den übrigen Fällen.
-2 Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 000 für jedes Kind
+b. Fr. 40 300 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+c. Fr. 75 500 in den übrigen Fällen.
+2 Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 200 für jedes Kind
 und Enkelkind gemäss § 18 Abs. 2.
 § 19 a.11
 
@@ -183,19 +183,19 @@ Verordnung über die Alimentenhilfe (AlimV)
 
 852.13
 
-§ 20. 1 Die anerkannten Lebenskosten betragen:13
+§ 20.15 1 Die anerkannten Lebenskosten betragen:
 Anerkannte
-a. Fr. 57 300 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Lebenskosten
+a. Fr. 57 700 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Lebenskosten
 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-b. Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne
+b. Fr. 25 200 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne
 zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-c. Fr. 41 500 pro Jahr in den übrigen Fällen.
+c. Fr. 41 800 pro Jahr in den übrigen Fällen.
 2 Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
-a. Fr. 12 400 pro Jahr für das erste und zweite Kind oder Enkelkind
+a. Fr. 12 500 pro Jahr für das erste und zweite Kind oder Enkelkind
 gemäss § 18 Abs. 2,
-b. Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind
+b. Fr. 9200 pro Jahr für das dritte und vierte Kind oder Enkelkind
 gemäss § 18 Abs. 2,
-c. Fr. 5800 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18
+c. Fr. 5900 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18
 Abs. 2.
 § 20 a.11
 § 21. 1 Als Erwerbseinnahmen der massgebenden Personen gelten Anrechenbare
@@ -222,7 +222,7 @@ a. Familienzulagen,
 b. Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen
 Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 5
 
@@ -245,14 +245,14 @@ Art. 285 a Abs. 3 ZGB vermindert.13
 3 . . .11
 c. Vermögensverzehr
 
-§ 23. 1 Als Einnahme angerechnet wird 1/15 des anrechenbaren
-Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:13
-a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-b. Fr. 60 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine
+§ 23.15 1 Als Einnahme angerechnet wird 1/15 des anrechenbaren
+Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:
+a. Fr. 20 200 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+b. Fr. 60 400, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine
 Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-c. Fr. 37 500 in den übrigen Fällen.
-2 Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 000 für
-jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
+c. Fr. 37 800 in den übrigen Fällen.
+2 Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 100 für jedes
+Kind oder Enkelkind gemäss § 18 Abs. 2.
 
 d. Abzüge
 
@@ -308,7 +308,7 @@ Sie nimmt Zahlungen für das Gemeinwesen entgegen und leitet
 diese weiter.
 g. Sie erstattet der bevorschussenden Gemeinde jährlich einen Rechenschaftsbericht über die im Einzelfall ergriffenen Inkassomassnahmen.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 7
 
@@ -408,7 +408,7 @@ stellende Person
 2 Erhält die gesuchstellende Person Zahlungen der unterhaltspflichtigen Person, die auf den Unterhalt gemäss § 37 lit. a und c anzurechnen
 sind, leitet sie diese an die Jugendhilfestelle weiter.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 9
 
@@ -501,7 +501,7 @@ Inkrafttreten: 1. Januar 2013.
 9 SR 311.0.
 2
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 11
 
@@ -521,5 +521,7 @@ Kraft seit 1. Januar 2022.
 Kraft seit 1. Januar 2022.
 14 Aufgehoben durch RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22).
 In Kraft seit 1. Januar 2022.
+15 Fassung gemäss Vfg. der Bildungsdirektion vom 23. März 2022 (OS 77, 247;
+ABl 2022-04-01). In Kraft seit 1. Oktober 2022.
 
 12
