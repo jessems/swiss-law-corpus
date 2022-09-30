@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20210301/de/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20210301-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20221001/de/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20221001-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1972** 3163; BBl **1972** II 653
 
 Originaltext
 
-Protokoll Nr. 2 <br>über bestimmte landwirtschaftliche <br>Verarbeitungserzeugnisse**<sup>[^1]</sup>**
+Protokoll Nr. 2 <br>über bestimmte landwirtschaftliche <br>Verarbeitungserzeugnisse<sup>[^1]</sup>
 
 Abgeschlossen am 22. Juli 1972 <br>Von der Bundesversammlung genehmigt am 3. Oktober 1972[^2] <br>Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972 <br>In Kraft getreten am 1. Januar 1973
 
-(Stand am 1. März 2021)
+(Stand am 1. Oktober 2022)
 
 ###### Art. 1 Allgemeine Grundsätze
 
@@ -250,21 +250,21 @@ Tabelle III
 
 # Referenzpreise der EU und der Schweiz auf dem Inlandsmarkt
 
-| Landwirtschaftlicher <br>Rohstoff | Referenzpreis auf dem Inlandsmarkt der Schweiz | Referenzpreis auf dem Inlandsmarkt der EU | **Art. 4 Abs. 1<br>auf Schweizer Seite angewendete** Referenzpreis-<br>differenz<br>Schweiz/EU | **Art. 3 Abs. 3<br>auf EU-Seite angewendete** Referenzpreis-<br>differenz Schweiz/EU |
+| Landwirtschaftlicher <br>Rohstoff | Referenzpreis auf dem Inlandsmarkt der Schweiz | Referenzpreis auf dem Inlandsmarkt der EU | **Art. 4 Abs. 1****<br>auf Schweizer Seite angewendete** Referenzpreis-<br>differenz<br>Schweiz/EU | **Art. 3 Abs. 3****<br>auf EU-Seite****angewendete** Referenzpreis-<br>differenz Schweiz/EU |
 |---|---|---|---|---|
 |  | CHF je 100 kg <br>Eigengewicht | CHF je 100 kg <br>Eigengewicht | CHF je 100 kg <br>Eigengewicht | EUR je 100 kg <br>Eigengewicht |
-| Weichweizen | 50,60 | 20,46 | 30,15 | 0,00 |
+| Weichweizen | 51,80 | 23,54 | 28,25 | 0,00 |
 | Hartweizen | – | – | 1,20 | 0,00 |
-| Roggen | 40,45 | 18,74 | 21,70 | 0,00 |
+| Roggen | 42,80 | 18,50 | 24,30 | 0,00 |
 | Gerste | – | – | – | – |
 | Mais | – | – | – | – |
-| Weichweizenmehl | 91,10 | 42,42 | 48,70 | 0,00 |
-| Vollmilchpulver | 601,45 | 321,47 | 280,00 | 0,00 |
-| Magermilchpulver | 402,60 | 200,98 | 201,60 | 0,00 |
-| Butter | 1 041,90 | 487,22 | 554,70 | 0,00 |
+| Weichweizenmehl | 91,60 | 46,68 | 44,90 | 0,00 |
+| Vollmilchpulver | 629,60 | 323,59 | 306,00 | 0,00 |
+| Magermilchpulver | 420,10 | 260,22 | 159,90 | 0,00 |
+| Butter | 1128,35 | 409,97 | 718,40 | 0,00 |
 | Weisszucker | – | – | – | – |
 | Eier | – | – | 38,00 | 0,00 |
-| Kartoffeln, frisch | 40,95 | 27,61 | 13,35 | 0,00 |
+| Kartoffeln, frisch | 40,05 | 17,05 | 23,00 | 0,00 |
 | Pflanzliche Fette | – | – | 170,00 | 0,00 |
 
 Tabelle IV
@@ -274,21 +274,21 @@ Tabelle IV
 - a) Der Zoll auf die in der Anlage zu dieser Tabelle genannten Waren ist ein auf der Grundlage des Eigengewichts berechneter Agrarteilbetrag. Die Standardzusammensetzungen werden in der Anlage beschrieben.
 - b) Grundbeträge für die landwirtschaftlichen Rohstoffe, die bei der Berechnung der Agrarteilbeträge berücksichtigt werden:
 
-| Landwirtschaftlicher Rohstoff | **Auf Schweizer Seite<br>angewendeter Grundbetrag**<br>Art. 3 Abs. 2 | **Auf EU-Seite<br>angewendeter Grundbetrag**<br>Art. 4 Abs. 2 |
+| Landwirtschaftlicher Rohstoff | **Auf Schweizer Seite****<br>angewendeter Grundbetrag**<br>Art. 3 Abs. 2 | **Auf EU-Seite****<br>angewendeter Grundbetrag**<br>Art. 4 Abs. 2 |
 |---|---|---|
 |  | CHF je 100 kg Eigengewicht | EUR je 100 kg Eigengewicht |
-| Weichweizen | 24,55 | 0,00 |
+| Weichweizen | 23,00 | 0,00 |
 | Hartweizen | 1,00 | 0,00 |
-| Roggen | 17,70 | 0,00 |
+| Roggen | 19,80 | 0,00 |
 | Gerste | – | – |
 | Mais | – | – |
-| Weichweizenmehl | 39,70 | 0,00 |
-| Vollmilchpulver | 227,80 | 0,00 |
-| Magermilchpulver | 164,30 | 0,00 |
-| Butter | 452,10 | 0,00 |
+| Weichweizenmehl | 36,60 | 0,00 |
+| Vollmilchpulver | 248,45 | 0,00 |
+| Magermilchpulver | 130,30 | 0,00 |
+| Butter | 570,15 | 0,00 |
 | Weisszucker | – | – |
 | Eier | 30,95 | 0,00 |
-| Kartoffeln, frisch | 10,90 | 0,00 |
+| Kartoffeln, frisch | 18,20 | 0,00 |
 | Pflanzliche Fette | 138,55 | 0,00 |
 
 - c) Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
@@ -320,6 +320,7 @@ Tabelle IV
 | 2208.9022 | 46.70 | 23.30 | Null |
 
 - e) Die Tarifpositionen in dieser Tabelle beziehen sich auf die in der Schweiz am 1. Januar 2002 verwendeten Positionen. Abweichend von Artikel 12<sup>bis</sup> dieses Abkommens haben Änderungen, die gegebenenfalls an der Tarifnomenklatur vorgenommen werden, keinen Einfluss auf die Bestimmungen dieser Tabelle.
+- [tab]
 
 Anlage zu Tabelle IV
 
@@ -550,6 +551,8 @@ In der folgenden Tabelle befinden sich die in Tabelle IV Absatz a (Schweizerisch
 | ex <br>3501.1090 | ausgenommen Caseinleime |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
 | ex <br>3501.9010 | ausgenommen Caseinleime |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
 | ex <br>3501.9090 | ausgenommen Caseinleime |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
+
+- [tab]
 
 Anlage zu Protokoll Nr. 2
 
