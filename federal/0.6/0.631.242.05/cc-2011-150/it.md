@@ -4,8 +4,8 @@ sr: "0.631.242.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/150"
 title: "Accordo del 25 giugno 2009 tra la Confederazione Svizzera e la Comunità europea riguardante l'agevolazione dei controlli e delle formalità nei trasporti di merci e le misure doganali di sicurezza (con allegati)"
 lang: "it"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/150/20210315/it/xml/fedlex-data-admin-ch-eli-cc-2011-150-20210315-it-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/150/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2011-150-20221001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e la Comunità europea riguardante l’agevolazione dei controlli e delle formalità nei trasporti di merci e <br>le misure doganali di sicurezza
 
-Concluso il 25 giugno 2009
+Concluso il 25 giugno 2009<br>Approvato dall’Assemblea federale il 18 giugno 2010[^1]<br>Entrato in vigore mediante scambio di note il 1° gennaio 2011
 
-Approvato dall’Assemblea federale il 18 giugno 2010[^1]
-
-Entrato in vigore mediante scambio di note il 1° gennaio 2011
-
-(Stato 15 marzo 2021)
+(Stato 1° ottobre 2022)
 
 La Confederazione Svizzera,
 
@@ -1197,12 +1193,23 @@ Allegato III
 
 4. Salva decisione contraria delle parti contraenti, il tribunale arbitrale stabilisce in modo autonomo le proprie norme di procedura. Le decisioni sono adottate a maggioranza.
 
+# Dichiarazione comune[^17]
+
+Relativa all’allegato I, articolo 1, paragrafo 2, dell’Accordo
+
+In merito alle indicazioni previste per la dichiarazione sommaria di entrata o di uscita, le parti contraenti confermano che:
+
+- – le disposizioni concernenti il numero EORI; e
+- – i requisiti relativi alle richieste di deviazione (allegato 30A, numero 2.6 – tabella 6),
+
+introdotti dal regolamento (CE) n. 312/2009 della Commissione, del 16 aprile 2009, non si applicano alle dichiarazioni presentate alle autorità doganali svizzere.
+
 [^1]: RU 2011 981
 [^2]: [RU 1991 1490]
 [^3]: RS 0.632.401
 [^4]: RS 0.631.122
 [^5]: RS 0.916.026.81
-[^6]: Nuovo testo giusta l’art. 1 della Dec. n. 1/2021 del Comitato misto UE-Svizzera del 12 mar. 2021, applicata provvisoriamente dal 15 mar. 2021 (RU 2021 250).
+[^6]: Nuovo testo giusta l’art. 1 della Dec. n. 1/2021 del Comitato misto UE-Svizzera del 12 mar. 2021, applicata provvisoriamente dal 15 mar. 2021, in vigore dal 1° ott. 2022 (RU 2021 250; 2023 205).
 [^7]: Finestra di introduzione della versione 1 dell’ICS2: dal 15.3.2021 all’1.10.2021; finestra di introduzione della versione 2 dell’ICS2: dall’1.3.2023 al 2.10.2023; finestra di introduzione della versione 3 dell’ICS2: dall’1.3.2024 all’1.10.2024; Decisione di esecuzione (UE) 2019/2151 della Commissione, del 13 dicembre 2019, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU UE L 325 del 16.12.2019, pag. 168).
 [^8]: Regolamento delegato (UE) 2015/2446 della Commissione, del 28 luglio 2015, che integra il regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio in relazione alle modalità che specificano alcune disposizioni del codice doganale dell’Unione (GU UE L 343 del 29.12.2015, pag. 1), modificato da ultimo dal regolamento delegato (UE) 2021/234 della Commissione, del 7 dicembre 2020 (GU UE L 63 del 23.2.2021, pag. 1).
 [^9]: Regolamento di esecuzione (UE) 2015/2447 della Commissione, del 24 novembre 2015, recante modalità di applicazione di talune disposizioni del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio che istituisce il codice doganale dell’Unione (GU UE L 343 del 29.12.2015, pag. 558), modificato da ultimo dal regolamento di esecuzione (UE) 2021/235 della Commissione, dell’8 febbraio 2021 (GU UE L 63 del 23.2.2021, pag. 386).
@@ -1213,3 +1220,4 @@ Allegato III
 [^14]: RS 0.191.2
 [^15]: RS 0.748.127.192.68; Accordo tra la Comunità europea e la Confederazione svizzera sul trasporto aereo (GU CE L 114 del 30.4.2002, pag. 73, comprese le modifiche precedenti e future concordate dal comitato misto nell’ambito di detto accordo).
 [^16]: Regolamento (UE) 2018/1725 del Parlamento europeo e del Consiglio, del 23 ottobre 2018, sulla tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni, degli organi e degli organismi dell’Unione e sulla libera circolazione di tali dati, e che abroga il regolamento (CE) n. 45/2001 e la decisione n. 1247/2002/CE (GU UE L 295 del 21.11.2018, pag. 39).
+[^17]: RU 2018 2921

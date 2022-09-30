@@ -4,8 +4,8 @@ sr: "0.631.242.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/150"
 title: "Accord du 25 juin 2009 entre la Confédération suisse et la Communauté européenne relatif à la facilitation des contrôles et des formalités lors du transport des marchandises ainsi qu'aux mesures douanières de sécurité (avec annexes)"
 lang: "fr"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/150/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-2011-150-20210315-fr-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/150/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-150-20221001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 2010[^1]
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2011
 
-(État le 15 mars 2021)
+(État le 1<sup>er</sup> octobre 2022)
 
 La Confédération suisse
 
@@ -1200,7 +1200,7 @@ Annexe III
 [^3]: RS 0.632.401
 [^4]: RS 0.631.122
 [^5]: RS 0.916.026.81
-[^6]: Nouvelle teneur selon l’art. 1 de la D n° 1/2021 du Comité mixte UE-Suisse du 12 mars 2021, appliquée provisoirement depuis le 15 mars 2021 (RO 2021 250).
+[^6]: Nouvelle teneur selon l’art. 1 de la D n° 1/2021 du Comité mixte UE-Suisse du 12 mars 2021, appliquée provisoirement depuis le 15 mars 2021, en vigueur depuis le 1er oct. 2022 (RO 2021 250; 2023 205).
 [^7]: Fenêtre de déploiement de la version 1 de l’ICS2: du 15 mars 2021 au 1er octobre 2021; fenêtre de déploiement de la version 2 de l’ICS2: du 1er mars 2023 au 2 octobre 2023; fenêtre de déploiement de la version 3 de l’ICS2: du 1er mars 2024 au 1er octobre 2024; Décision d’exécution (UE) 2019/2151 de la Commission du 13 décembre 2019 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO UE L 325 du 16.12.2019, p. 168).
 [^8]: Règlement délégué (UE) 2015/2446 de la Commission du 28 juillet 2015 complétant le règlement (UE) no 952/2013 du Parlement européen et du Conseil au sujet des modalités de certaines dispositions du code des douanes de l’Union (JO UE L 343 du 29.12.2015, p. 1), modifié en dernier lieu par le règlement délégué (UE) 2021/234 de la Commission du 7 décembre 2020 (JO UE L 63 du 23.2.2021, p. 1).
 [^9]: Règlement d’exécution (UE) 2015/2447 de la Commission du 24 novembre 2015 établissant les modalités d’application de certaines dispositions du règlement (UE) no 952/2013 du Parlement européen et du Conseil établissant le code des douanes de l’Union (JO UE L 343 du 29.12.2015, p. 558), modifié en dernier lieu par le règlement d’exécution (UE) 2021/235 de la Commission du 8 février 2021 (JO UE L 63 du 23.2.2021, p. 386).
