@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordinanza del 7 novembre 2007 sulle strade nazionali (OSN)"
 short: "OSN"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2007-796-20210101-it-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2007-796-20221001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle strade nazionali
 
 (OSN)
 
-del 7 novembre 2007 (Stato 1° gennaio 2021)
+del 7 novembre 2007 (Stato 1° ottobre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -40,21 +40,21 @@ Parti costitutive delle strade nazionali sono, secondo la forma della sistemazio
 - d. gli impianti accessori con le vie d’accesso, d’uscita e le eventuali vie di collegamento;
 - e. le aree di sosta comprese le vie d’accesso e d’uscita e le relative costruzioni e impianti;
 - f. le installazioni per l’esercizio e la manutenzione stradale quali punti d’appoggio, centri di manutenzione, servizi di protezione contro i danni, depositi di materiale, impianti di telecomunicazione, dispositivi per il controllo dei pesi e per altri controlli del traffico nonché installazioni per la sorveglianza del traffico e delle condizioni stradali e meteorologiche, comprese le necessarie banche dati;
-- g. le costruzioni e impianti di drenaggio, d’illuminazione e di ventilazione nonché le installazioni di sicurezza e le condotte;
+- g.[^4] le costruzioni e gli impianti di drenaggio, di sfruttamento di energie rinnovabili, di illuminazione e di ventilazione nonché le installazioni di sicurezza e le condotte;
 - h. le installazioni per la circolazione quali segnali, impianti di segnalazione, segnaletica orizzontale, recinzioni e dispositivi antiabbaglianti;
-- i.[^4] le installazioni per dirigere, rilevare e influenzare il traffico e per la gestione del traffico, quali centrali di gestione del traffico, aree di attesa e di stazionamento, sistemi di regolazione e di rilevamento del traffico, comprese le necessarie banche dati;
+- i.[^5] le installazioni per dirigere, rilevare e influenzare il traffico e per la gestione del traffico, quali centrali di gestione del traffico, aree di attesa e di stazionamento, sistemi di regolazione e di rilevamento del traffico, comprese le necessarie banche dati;
 - j. la vegetazione e le scarpate, la cui cura non possa ragionevolmente essere richiesta ai confinanti;
 - k. i ripari contro le valanghe, la caduta di sassi e le opere di consolidamento del terreno, le installazioni e le costruzioni contro le inondazioni, le installazioni contro gli ammonticchiamenti di neve, nella misura in cui servono principalmente alle strade nazionali;
 - l. le costruzioni e gli impianti per la protezione dell’ambiente;
 - m. i centri per il controllo del traffico pesante, comprese le vie di accesso e di uscita, nonché le costruzioni e installazioni tecniche necessarie ai controlli quali pese e laboratori;
 - n. corsie e aree di parcheggio situate nelle immediate vicinanze delle strade nazionali, comprese le vie d’accesso e di uscita;
-- o.[^5] gli impianti doganali, ad eccezione delle infrastrutture che servono allo sdoganamento.
+- o.[^6] gli impianti doganali, ad eccezione delle infrastrutture che servono allo sdoganamento.
 
 ###### Art. 3 Iscrizione nel registro fondiario
 
 I fondi delle strade nazionali devono essere menzionati come tali nel registro fondiario.
 
-###### Art. 3a[^6] Rapporto sul programma di sviluppo strategico
+###### Art. 3a[^7] Rapporto sul programma di sviluppo strategico
 
 Il rapporto di cui all’articolo 11*a* capoverso 2 LSN comprende in particolare:
 
@@ -67,21 +67,21 @@ Il rapporto di cui all’articolo 11*a* capoverso 2 LSN comprende in particolare
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) stabilisce il programma di costruzione annuale.
 
-###### Art. 5[^7]
+###### Art. 5[^8]
 
 ###### Art. 6 Impianti accessori
 
 <sup>1</sup> Gli impianti accessori sono gli impianti di rifornimento, vitto e alloggio (aree di servizio) e le stazioni di distribuzione di carburanti nonché i relativi parcheggi. Per tutte le categorie di veicoli a motore deve essere a disposizione un numero sufficiente di parcheggi, adeguato alla capacità dell’impianto. Le stazioni di distribuzione di carburanti e gli impianti di rifornimento, vitto e alloggio possono essere costruiti singolarmente o in modo adiacente. Per i veicoli a motore può essere autorizzato un accesso posteriore, tramite una strada di servizio, soltanto per le forniture e i tragitti del personale dei gestori degli impianti accessori.
 
-<sup>2</sup> L’attrezzatura degli impianti di rifornimento, vitto e alloggio e i servizi offerti devono corrispondere alle esigenze degli utenti della strada.[^8]
+<sup>2</sup> L’attrezzatura degli impianti di rifornimento, vitto e alloggio e i servizi offerti devono corrispondere alle esigenze degli utenti della strada.[^9]
 
-<sup>3</sup> Gli impianti accessori devono essere provvisti di gabinetti accessibili alle persone disabili. Le stazioni di distribuzione di carburanti e i gabinetti devono essere aperti 24 ore su 24. Le stazioni di distribuzione di carburanti devono disporre di un numero sufficiente di distributori per il rifornimento dei carburanti usuali. Vi si devono trovare i tipi di lubrificanti più diffusi.[^9]
+<sup>3</sup> Gli impianti accessori devono essere provvisti di gabinetti accessibili alle persone disabili. Le stazioni di distribuzione di carburanti e i gabinetti devono essere aperti 24 ore su 24. Le stazioni di distribuzione di carburanti devono disporre di un numero sufficiente di distributori per il rifornimento dei carburanti usuali. Vi si devono trovare i tipi di lubrificanti più diffusi.[^10]
 
 <sup>4</sup> Sentiti i Cantoni, il DATEC stabilisce l’ubicazione e il tipo di impianti accessori e fissa il momento in cui saranno realizzati.
 
 <sup>5</sup> I contratti tra il Cantone e il gestore degli impianti accessori devono essere sottoposti all’Ufficio federale delle strade (USTRA) per approvazione.
 
-###### Art. 7[^10] Aree di sosta
+###### Art. 7[^11] Aree di sosta
 
 <sup>1</sup>
 
@@ -102,9 +102,9 @@ Chi intende gestire sulle aree di sosta impianti di distribuzione di vettori ene
 
 <sup>7</sup> L’USTRA crea i presupposti tecnici necessari alla costruzione e all’esercizio di impianti di distribuzione di vettori energetici alternativi.
 
-###### Art. 7a[^11] Interessi della protezione della natura e del paesaggio
+###### Art. 7a[^12] Interessi della protezione della natura e del paesaggio
 
-<sup>1</sup> La Confederazione chiarisce in sede di pianificazione e progettazione se sono necessari provvedimenti a tutela degli interessi di cui all’articolo 3 capoverso 1 della legge federale del 1° luglio 1966[^12] sulla protezione della natura e del paesaggio. Essa partecipa ai costi dei lavori di esecuzione dei provvedimenti che rientrano nell’ambito di competenza dei Cantoni.
+<sup>1</sup> La Confederazione chiarisce in sede di pianificazione e progettazione se sono necessari provvedimenti a tutela degli interessi di cui all’articolo 3 capoverso 1 della legge federale del 1° luglio 1966[^13] sulla protezione della natura e del paesaggio. Essa partecipa ai costi dei lavori di esecuzione dei provvedimenti che rientrano nell’ambito di competenza dei Cantoni.
 
 <sup>2</sup> I provvedimenti e la partecipazione ai costi sono definiti nell’ambito del progetto esecutivo.
 
@@ -116,7 +116,7 @@ Chi intende gestire sulle aree di sosta impianti di distribuzione di vettori ene
 
 <sup>6</sup> Dopo aver consultato i servizi cantonali, l’USTRA coordina i lavori nell’area permanentemente o temporaneamente necessaria per la costruzione di strade nazionali.
 
-###### Art. 7b[^13] Trasferimento della proprietà
+###### Art. 7b[^14] Trasferimento della proprietà
 
 <sup>1</sup> Una volta conclusi i lavori di cui all’articolo 8*a* capoverso 4 LSN, la Confederazione assume, per successione universale, gli impegni contrattuali del Cantone. Essa è, in particolare, legittimata a far valere le pretese derivanti da contratti d’appalto e mandati assegnati a imprese, ingegneri e architetti.
 
@@ -167,7 +167,7 @@ I documenti del progetto generale devono comprendere:
 - e. le indicazioni relative ai costi;
 - f. il rapporto sull’esame di impatto ambientale, fase 2;
 - g. le proposte del Cantone e i pareri dei Comuni;
-- h.[^14]
+- h.[^15]
   i corapporti dei seguenti servizi:
   - 1. servizio cantonale della protezione dell’ambiente e della pianificazione del territorio,
   - 2. servizio cantonale incaricato della protezione della natura e del paesaggio,
@@ -193,14 +193,14 @@ Il progetto esecutivo deve essere presentato per approvazione al DATEC, corredat
 - e. i profili trasversali in scala 1:100;
 - f. le dimensioni principali delle opere di costruzione;
 - g. il rapporto tecnico comprese le misure complementari;
-- [tab] g<sup>bis</sup>.[^15] breve rapporto sul traffico lento, se del caso;
+- [tab] g<sup>bis</sup>.[^16] breve rapporto sul traffico lento, se del caso;
 - h. il piano di drenaggio;
 - i. il rapporto sull’impatto ambientale, 3<sup>a</sup> tappa;
 - j. la stima dei costi;
 - k. il piano di espropriazione;
 - l. la tabella dei fondi;
 - m. i documenti relativi ad altre autorizzazioni di competenza della Confederazione;
-- n.[^16] eventuale piano di protezione e scavo per il luogo di ritrovamento di reperti archeologici e paleontologici.
+- n.[^17] eventuale piano di protezione e scavo per il luogo di ritrovamento di reperti archeologici e paleontologici.
 
 <sup>2</sup> Il DATEC esamina entro dieci giorni se l’incartamento è completo e lo trasmette al Cantone per parere e pubblicazione.
 
@@ -215,18 +215,18 @@ Il progetto esecutivo deve essere presentato per approvazione al DATEC, corredat
 | b. per le strade nazionali di seconda classe di cui è prevista una futura sistemazione: |  |
 | – a strada nazionale di prima classe | 25 m |
 | – di cui non è prevista una tale sistemazione, secondo la sezione stradale | 20–25 m |
-| c.[^17] per le strade nazionali di terza classe, secondo la sezione stradale | 10–25 m |
+| c.[^18] per le strade nazionali di terza classe, secondo la sezione stradale | 10–25 m |
 | d. per le strade nazionali nelle regioni urbane | 20–25 m |
 
 <sup>2</sup> Per i raccordi e le diramazioni, le distanze tra l’allineamento e il corpo stradale devono essere stabilite secondo le disposizioni del capoverso 1.
 
 <sup>3</sup> Se le circostanze lo esigono, si può derogare a questa regola per stabilire distanze diverse o delimitare gli allineamenti verticalmente.
 
-<sup>4</sup> Per i nuovi tratti integrati nella rete delle strade nazionali secondo l’articolo 8*a* capoverso 1 LSN gli allineamenti e le linee di arretramento stabiliti secondo il diritto cantonale si applicano fino alla determinazione legale degli allineamenti delle strade nazionali.[^18]
+<sup>4</sup> Per i nuovi tratti integrati nella rete delle strade nazionali secondo l’articolo 8*a* capoverso 1 LSN gli allineamenti e le linee di arretramento stabiliti secondo il diritto cantonale si applicano fino alla determinazione legale degli allineamenti delle strade nazionali.[^19]
 
-###### Art. 13a[^19] Pubblicazione degli allineamenti nel Catasto delle restrizioni <br>di diritto pubblico della proprietà
+###### Art. 13a[^20] Pubblicazione degli allineamenti nel Catasto delle restrizioni <br>di diritto pubblico della proprietà
 
-La pubblicazione degli allineamenti nel Catasto delle restrizioni di diritto pubblico della proprietà, secondo l’articolo 16 della legge del 5 ottobre 2007[^20] sulla geoinformazione, deve considerarsi una pubblicazione ai sensi dell’articolo 29 LSN.
+La pubblicazione degli allineamenti nel Catasto delle restrizioni di diritto pubblico della proprietà, secondo l’articolo 16 della legge del 5 ottobre 2007[^21] sulla geoinformazione, deve considerarsi una pubblicazione ai sensi dell’articolo 29 LSN.
 
 ###### Art. 14 Picchettamento
 
@@ -242,7 +242,7 @@ Se il progetto iniziale subisce considerevoli modifiche nel corso della procedur
 
 ###### Art. 16 Esame di impatto ambientale e collaudo ecologico
 
-<sup>1</sup> Durante l’elaborazione del piano di sistemazione e la progettazione delle strade nazionali si deve procedere a un esame plurifase dell’impatto ambientale in conformità al numero 11.1 dell’allegato all’ordinanza del 19 ottobre 1988[^21] concernente l’esame dell’impatto sull’ambiente.
+<sup>1</sup> Durante l’elaborazione del piano di sistemazione e la progettazione delle strade nazionali si deve procedere a un esame plurifase dell’impatto ambientale in conformità al numero 11.1 dell’allegato all’ordinanza del 19 ottobre 1988[^22] concernente l’esame dell’impatto sull’ambiente.
 
 <sup>2</sup> In ogni fase del progetto occorre verificare le basi tecniche e l’impatto sull’ambiente in quanto questi elementi siano indispensabili per decidere delle singole tappe del progetto.
 
@@ -260,7 +260,7 @@ Se il progetto iniziale subisce considerevoli modifiche nel corso della procedur
 
 ###### Art. 18 Esame dei progetti dettagliati
 
-L’esame dei progetti dettagliati può essere affidato a un ingegnere verificatore. Questo esame non costituisce una consegna dell’opera e non esime l’ingegnere incaricato del progetto dalle sue responsabilità.[^22]
+L’esame dei progetti dettagliati può essere affidato a un ingegnere verificatore. Questo esame non costituisce una consegna dell’opera e non esime l’ingegnere incaricato del progetto dalle sue responsabilità.[^23]
 
 ###### Art. 19 Annuncio all’autorità di sorveglianza sulla misurazione ufficiale
 
@@ -282,25 +282,25 @@ I progetti preliminari di rilottizzazione devono essere presentati all’USTRA. 
 
 ###### Art. 23 Stima del valore venale e indennità
 
-Per la stima del valore venale del terreno che deve essere ceduto per la costruzione stradale nella procedura di rilottizzazione o per la stima degli inconvenienti non rimunerabili in virtù della nuova ripartizione, i Cantoni possono prescrivere, nelle loro disposizioni d’esecuzione, l’applicazione della LEspr[^23].
+Per la stima del valore venale del terreno che deve essere ceduto per la costruzione stradale nella procedura di rilottizzazione o per la stima degli inconvenienti non rimunerabili in virtù della nuova ripartizione, i Cantoni possono prescrivere, nelle loro disposizioni d’esecuzione, l’applicazione della LEspr[^24].
 
 ###### Art. 24 Eccezioni al divieto di cambiare la destinazione dei fondi e all’obbligo di restituire i contributi
 
-Per le eccezioni al divieto di cambiare la destinazione dei fondi e di frazionamento nonché all’obbligo di restituire i contributi si applicano gli articoli 36 lettera d e 37 capoverso 3 dell’ordinanza del 7 dicembre 1998[^24] sui miglioramenti strutturali.
+Per le eccezioni al divieto di cambiare la destinazione dei fondi e di frazionamento nonché all’obbligo di restituire i contributi si applicano gli articoli 36 lettera d e 37 capoverso 3 dell’ordinanza del 7 dicembre 1998[^25] sui miglioramenti strutturali.
 
 ###### Art. 25 Eccezioni nella procedura di rilottizzazione
 
 Laddove la procedura di rilottizzazione non basta manifestamente a soddisfare le pretese legittime di risarcimento del proprietario di un determinato fondo, va esperita, su domanda del proprietario o d’ufficio, la procedura d’espropriazione.
 
-###### Art. 26 Deposito suppletivo dei piani[^25]
+###### Art. 26 Deposito suppletivo dei piani[^26]
 
-<sup>1</sup> e <sup>2</sup> ... [^26]
+<sup>1</sup> e <sup>2</sup> ... [^27]
 
-<sup>3</sup> Se, dopo il deposito dei piani, occorre disporre in permanenza o temporaneamente di altri fondi o di parti di essi per la costruzione stradale, per installazioni, discariche o lavori d’adattamento, si procede a un deposito suppletivo dei piani solamente se l’ampliamento pregiudica i diritti di terzi e se non è possibile trovare un accordo con gli aventi diritto.i diritti di terzi e se non è possibile trovare un accordo con gli aventi diritto.[^27]
+<sup>3</sup> Se, dopo il deposito dei piani, occorre disporre in permanenza o temporaneamente di altri fondi o di parti di essi per la costruzione stradale, per installazioni, discariche o lavori d’adattamento, si procede a un deposito suppletivo dei piani solamente se l’ampliamento pregiudica i diritti di terzi e se non è possibile trovare un accordo con gli aventi diritto.i diritti di terzi e se non è possibile trovare un accordo con gli aventi diritto.[^28]
 
 ###### Art. 27 Tasse
 
-<sup>1</sup> Per l’accertamento e l’epurazione dei diritti reali dovuti in seguito alla rilottizzazione nel perimetro di una strada nazionale, possono essere riscosse tasse secondo le aliquote corrispondenti delle tariffe cantonali del registro fondiario. Non è tuttavia riscossa alcuna tassa per le iscrizioni in questo registro (art. 954 Codice civile[^28]), tranne quando la loro causa risiede esclusivamente nella costruzione stradale oppure quando riguardano aziende non agricole.
+<sup>1</sup> Per l’accertamento e l’epurazione dei diritti reali dovuti in seguito alla rilottizzazione nel perimetro di una strada nazionale, possono essere riscosse tasse secondo le aliquote corrispondenti delle tariffe cantonali del registro fondiario. Non è tuttavia riscossa alcuna tassa per le iscrizioni in questo registro (art. 954 Codice civile[^29]), tranne quando la loro causa risiede esclusivamente nella costruzione stradale oppure quando riguardano aziende non agricole.
 
 <sup>2</sup> Le tasse per le operazioni del registro fondiario nell’ambito di espropriazioni necessarie alla costruzione di strade nazionali sono riscosse in conformità delle disposizioni di diritto federale concernenti le tasse e le indennità nella procedura d’espropriazione.
 
@@ -314,11 +314,18 @@ Per la sistemazione di strade nazionali sono applicabili le disposizioni sull’
 
 <sup>1</sup> L’utilizzazione da parte di terzi delle aree appartenenti alle strade nazionali è soggetta all’autorizzazione dell’USTRA.
 
-<sup>2</sup> L’utilizzazione è soggetta al versamento di un’indennità. L’indennità deve di regola corrispondere al valore di mercato. L’utilizzazione da parte dei Cantoni per esigenze proprie è esente da indennità, a condizione che venga concessa la reciprocità.[^29]
+<sup>2</sup> L’utilizzazione è soggetta al versamento di un’indennità e deve essere limitata nel tempo secondo le specificità di ciascun caso. L’indennità deve di regola corrispondere al valore di mercato.[^30]
+
+<sup>2bis</sup>
+
+Sono esenti da indennità:
+
+- a. l’utilizzazione da parte di Cantoni e Comuni per esigenze proprie, a condizione che venga concessa la reciprocità;
+- b. l’utilizzazione da parte di terzi per la realizzazione e l’esercizio di costruzioni e impianti per lo sfruttamento di energie rinnovabili.[^31]
 
 <sup>3</sup> Le spese supplementari di manutenzione e di esercizio provocate da un’utilizzazione molteplice sono a carico dei terzi.
 
-<sup>4</sup> L’USTRA può adottare le misure necessarie al ripristino dello stato originario a spese del trasgressore, indipendentemente dall’avvio o dall’esito di un procedimento penale.[^30]
+<sup>4</sup> L’USTRA può adottare le misure necessarie al ripristino dello stato originario a spese del trasgressore, indipendentemente dall’avvio o dall’esito di un procedimento penale.[^32]
 
 ###### Art. 30 Progetti di costruzione di terzi nel settore delle strade nazionali
 
@@ -383,20 +390,20 @@ I Cantoni possono affidare ai Comuni urbani, interamente o in parte, la progetta
 Le seguenti commesse per lavori, forniture e servizi sono oggetto di pubblica gara:
 
 - a. le commesse edili a partire da 2 milioni di franchi;
-- b.[^31] le commesse per forniture e servizi a partire da 350 000 franchi.
+- b.[^33] le commesse per forniture e servizi a partire da 350 000 franchi.
 
 <sup>2</sup>
 
 Possono essere deliberate su invito e, se possibile, sulla base di tre offerte almeno:
 
 - a. le commesse edili a partire da 500 000 franchi;
-- b.[^32] le commesse per forniture e servizi a partire da 230 000 franchi.
+- b.[^34] le commesse per forniture e servizi a partire da 230 000 franchi.
 
 <sup>3</sup> Le altre commesse possono essere deliberate mediante trattative private.
 
 <sup>4</sup> L’offerta più conveniente dal profilo economico ottiene l’appalto.
 
-<sup>5</sup> D’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca[^33] e il Dipartimento federale delle finanze, il DATEC adegua i valori soglia alle disposizioni dell’Accordo del 15 aprile 1994[^34] sugli appalti pubblici (Accordo GATT).[^35]
+<sup>5</sup> D’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca[^35] e il Dipartimento federale delle finanze, il DATEC adegua i valori soglia alle disposizioni dell’Accordo del 15 aprile 1994[^36] sugli appalti pubblici (Accordo GATT).[^37]
 
 ###### Art. 39 Diritto applicabile
 
@@ -409,13 +416,13 @@ Per il resto è applicabile il diritto cantonale.
 Prima dell’aggiudicazione i Cantoni devono sottoporre all’approvazione dell’USTRA le seguenti commesse:
 
 - a. le commesse edili a partire da 2 milioni di franchi;
-- b.[^36] le commesse per forniture e servizi a partire da 230 000 franchi.
+- b.[^38] le commesse per forniture e servizi a partire da 230 000 franchi.
 
 <sup>2</sup> L’USTRA decide dell’approvazione entro un mese.
 
 <sup>3</sup> Le altre commesse devono essere rese note all’USTRA prima dell’inizio dei lavori di costruzione oppure prima della fornitura o della prestazione di servizi.
 
-<sup>4</sup> Il DATEC adegua i valori del capoverso 1 alle disposizioni dell’Accordo GATT[^37].[^38]
+<sup>4</sup> Il DATEC adegua i valori del capoverso 1 alle disposizioni dell’Accordo GATT[^39].[^40]
 
 ## Sezione 4: Esecuzione
 
@@ -441,7 +448,7 @@ I Cantoni devono presentare all’USTRA un conto finale per ogni opera costruita
 
 ###### Art. 44 Documentazione
 
-Al momento della consegna devono essere disponibili i documenti necessari all’esercizio, alla sorveglianza e alla manutenzione di tutte le opere e le installazioni tecniche.[^39] Essi vanno consegnati all’USTRA.
+Al momento della consegna devono essere disponibili i documenti necessari all’esercizio, alla sorveglianza e alla manutenzione di tutte le opere e le installazioni tecniche.[^41] Essi vanno consegnati all’USTRA.
 
 ## Sezione 5: Trasmissione della proprietà
 
@@ -451,7 +458,7 @@ Al momento della consegna devono essere disponibili i documenti necessari all’
 
 <sup>2</sup> Dopo la messa in esercizio del tratto, i Cantoni mantengono la competenza di regolare le operazioni d’acquisto fondiario non ancora concluse.
 
-<sup>3</sup> Con la conclusione del progetto, gli impegni vincolati alla costruzione sono trasmessi alla Confederazione per successione universale. Il progetto è considerato concluso non appena terminata la consegna dell’opera senza che siano state riscontrate importanti manchevolezze.[^40] La Confederazione è legittimata a far valere pretese da contratti d’opera e mandati conferiti a imprese, ingegneri e architetti.
+<sup>3</sup> Con la conclusione del progetto, gli impegni vincolati alla costruzione sono trasmessi alla Confederazione per successione universale. Il progetto è considerato concluso non appena terminata la consegna dell’opera senza che siano state riscontrate importanti manchevolezze.[^42] La Confederazione è legittimata a far valere pretese da contratti d’opera e mandati conferiti a imprese, ingegneri e architetti.
 
 # Capitolo 4: Manutenzione delle strade nazionali
 
@@ -463,7 +470,7 @@ Al momento della consegna devono essere disponibili i documenti necessari all’
 
 # Capitolo 5: Esercizio delle strade nazionali
 
-## Sezione 1: Esecuzione della manutenzione corrente e degli interventi <br>di manutenzione edile esenti da progettazione
+## Sezione 1: Esecuzione della manutenzione corrente e degli interventi di manutenzione edile esenti da progettazione
 
 ###### Art. 47 Delimitazione delle unità territoriali
 
@@ -487,7 +494,7 @@ Le unità territoriali per l’esecuzione della manutenzione corrente e degli in
 
 ###### Art. 50
 
-<sup>1</sup> Il DATEC emana istruzioni sulla sicurezza nelle gallerie. A tal fine si attiene alla direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004[^41], relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea, o a una regolamentazione successiva.
+<sup>1</sup> Il DATEC emana istruzioni sulla sicurezza nelle gallerie. A tal fine si attiene alla direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004[^43], relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea, o a una regolamentazione successiva.
 
 ## Sezione 3: Gestione del traffico
 
@@ -505,9 +512,9 @@ Le unità territoriali per l’esecuzione della manutenzione corrente e degli in
 
 ###### Art. 52 Piani cantonali di gestione del traffico
 
-<sup>1</sup> Per le strade su cui si verificano frequentemente eventi con ripercussioni significative sulle strade nazionali tali da richiedere misure nazionali di gestione del traffico, i Cantoni devono allestire piani di gestione del traffico. Queste strade sono indicate nell’allegato 3.[^42]
+<sup>1</sup> Per le strade su cui si verificano frequentemente eventi con ripercussioni significative sulle strade nazionali tali da richiedere misure nazionali di gestione del traffico, i Cantoni devono allestire piani di gestione del traffico. Queste strade sono indicate nell’allegato 3.[^44]
 
-<sup>2</sup> Se mutano le condizioni, l’USTRA può modificare l’allegato.[^43]
+<sup>2</sup> Se mutano le condizioni, l’USTRA può modificare l’allegato.[^45]
 
 <sup>3</sup> I Cantoni allestiscono i piani di gestione del traffico secondo le istruzioni dell’USTRA e li sottopongono alla sua approvazione.
 
@@ -529,9 +536,9 @@ Per quanto attiene ai fondi delle strade nazionali, sono in particolare di sua c
 
 - a. acquisto e vendita nonché costituzione, modifica, esercizio e soppressione di diritti di prelazione, di acquisto e di ricupera;
 - b. costituzione, modifica e soppressione di diritti di superficie e altri diritti reali limitati;
-- c. locazione e affitto.[^44]
+- c. locazione e affitto.[^46]
 
-###### Art. 54a[^45] Rilevamento di immagini relative all’infrastruttura <br>delle strade nazionali
+###### Art. 54a[^47] Rilevamento di immagini relative all’infrastruttura <br>delle strade nazionali
 
 <sup>1</sup> Nel quadro dell’adempimento dei propri compiti, l’USTRA può rilevare immagini relative all’infrastruttura delle strade nazionali. Se i rilevamenti comprendono dati personali, questi devono essere analizzati in forma anonimizzata.
 
@@ -799,60 +806,62 @@ I
 
 Sono abrogati i seguenti atti normativi:
 
-- 1. ordinanza del 18 dicembre 1995[^46] sulle strade nazionali;
-- 2. decreto del Consiglio federale del 18 settembre 1961[^47] concernente le spese per l’adattamento di opere militari cagionate dalla costruzione delle strade nazionali.
+- 1. ordinanza del 18 dicembre 1995[^48] sulle strade nazionali;
+- 2. decreto del Consiglio federale del 18 settembre 1961[^49] concernente le spese per l’adattamento di opere militari cagionate dalla costruzione delle strade nazionali.
 
 II
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^48]
+...[^50]
 
 [^1]: RS 725.11
 [^2]: RS 741.01
 [^3]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
-[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
-[^5]: Introdotto dal il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^6]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
-[^7]: Abrogato dal n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
-[^8]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2137).
+[^4]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 479).
+[^5]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
+[^6]: Introdotto dal il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^7]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
+[^8]: Abrogato dal n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
 [^9]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2137).
-[^10]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
-[^11]: Introdotto dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
-[^12]: RS 451
-[^13]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^14]: Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^15]: Introdotta dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^16]: Introdotta dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
-[^18]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
-[^19]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^20]: RS 510.62
-[^21]: RS 814.011
-[^22]: Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^23]: RS 711
-[^24]: RS 913.1
-[^25]: Nuovo testo giusta il n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^26]: Abrogati dal n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
-[^27]: Nuovo testo giusta il n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^28]: RS 210
-[^29]: Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^30]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^31]: Nuovo testo giusta il n. I dellO del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^32]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^33]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 2004 4937), con effetto dal 1° gen. 2013.
-[^34]: RS 0.632.231.422
-[^35]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^36]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^37]: RS 0.632.231.422
-[^38]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^39]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^40]: Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^41]: GU L 167 del 30.04.2004, pag. 39.
-[^42]: Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^43]: Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^44]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-[^45]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^46]: [RU 1996 250, 1997 557, 2000 345 703 n. II 3, 2002 1177, 2004 5051]
-[^47]: [RU 1961 796, 2000 762]
-[^48]: Le mod. possono essere consultate alla RU 2007 5957.
+[^10]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2137).
+[^11]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
+[^12]: Introdotto dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
+[^13]: RS 451
+[^14]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^15]: Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^16]: Introdotta dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^17]: Introdotta dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
+[^18]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
+[^19]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
+[^20]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^21]: RS 510.62
+[^22]: RS 814.011
+[^23]: Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^24]: RS 711
+[^25]: RS 913.1
+[^26]: Nuovo testo giusta il n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^27]: Abrogati dal n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
+[^28]: Nuovo testo giusta il n. I 4 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^29]: RS 210
+[^30]: Nuovo testo giusta il n. I dell’O del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 479).
+[^31]: Introdotto dal n. I dell’O del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 479).
+[^32]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^33]: Nuovo testo giusta il n. I dellO del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^34]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^35]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 2004 4937), con effetto dal 1° gen. 2013.
+[^36]: RS 0.632.231.422
+[^37]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^38]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^39]: RS 0.632.231.422
+[^40]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^41]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^42]: Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^43]: GU L 167 del 30.04.2004, pag. 39.
+[^44]: Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^45]: Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^46]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+[^47]: Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^48]: [RU 1996 250; 1997 557; 2000 345, 703 n. II 3; 2002 1177; 2004 5051]
+[^49]: [RU 1961 796, 2000 762]
+[^50]: Le mod. possono essere consultate alla RU 2007 5957.
