@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.13"
 title: "Verordnung über die Alimentenhilfe"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/852.13-115.html"
+version: "2022-10-01"
+source: "https://zh.odat.ch/cc/852.13-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23917"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -147,33 +147,33 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - c. Personen, mit denen eine Person gemäss Abs. 1 ein gemeinsames Kind hat, ab dessen Geburt,
 - d. Kinder und Enkelkinder der Personen gemäss lit. b und c bis zum Eintritt der Volljährigkeit oder solange sie sich in einer Ausbildung gemäss Art. 277 Abs. 2 ZGB befinden.
 
-###### § 19 Vermögensgrenzen
+###### § 19[^11] Vermögensgrenzen
 
-<sup>1</sup> Die Vermögensgrenze beträgt:[^7]
+<sup>1</sup> Die Vermögensgrenze beträgt:
 
-- a. Fr. 120 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-- c. Fr. 75 000 in den übrigen Fällen.
+- a. Fr. 120 800, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- b. Fr. 40 300 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+- c. Fr. 75 500 in den übrigen Fällen.
 
-<sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 000 für jedes Kind und Enkelkind gemäss § 18 Abs. 2.
+<sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 200 für jedes Kind und Enkelkind gemäss § 18 Abs. 2.
 
-###### § 19a[^11]
+###### § 19a[^12]
 
-###### § 20 Anerkannte Lebenskosten
+###### § 20[^11] Anerkannte Lebenskosten
 
-<sup>1</sup> Die anerkannten Lebenskosten betragen:[^7]
+<sup>1</sup> Die anerkannten Lebenskosten betragen:
 
-- a. Fr. 57 300 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- b. Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-- c. Fr. 41 500 pro Jahr in den übrigen Fällen.
+- a. Fr. 57 700 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- b. Fr. 25 200 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+- c. Fr. 41 800 pro Jahr in den übrigen Fällen.
 
 <sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
 
-- a. Fr. 12 400 pro Jahr für das erste und zweite Kind oder Enkelkind gemäss § 18 Abs. 2,
-- b. Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind gemäss § 18 Abs. 2,
-- c. Fr. 5800 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 2.
+- a. Fr. 12 500 pro Jahr für das erste und zweite Kind oder Enkelkind gemäss § 18 Abs. 2,
+- b. Fr. 9200 pro Jahr für das dritte und vierte Kind oder Enkelkind gemäss § 18 Abs. 2,
+- c. Fr. 5900 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 2.
 
-###### § 20a[^11]
+###### § 20a[^12]
 
 ###### § 21 Anrechenbare Einnahmen – a. Erwerbseinnahmen
 
@@ -198,24 +198,24 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - b. Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
 - c. Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, abzüglich der einkommensabhängigen Beiträge an die obligatorischen Sozialversicherungen,
 - d. gemäss kantonalem Recht steuerbare Erträge aus beweglichem Vermögen,
-- e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5 des Steuergesetzes vom 8. Juni 1997 (StG)[^12] und der geleisteten Hypothekarzinsen,
+- e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5 des Steuergesetzes vom 8. Juni 1997 (StG)[^13] und der geleisteten Hypothekarzinsen,
 - f. familienrechtliche Unterhaltsbeiträge, deren Bevorschussung weder beantragt noch zugesprochen wurde,
 - g. Zahlungen an Rückstände von familienrechtlichen Unterhaltsbeiträgen,
 - h. weitere nach kantonalem Recht steuerbare Einkünfte, mit Ausnahme von Kapitalabfindungen.
 
 <sup>2</sup> Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach Art. 285 a Abs. 3 ZGB vermindert.[^7]
 
-<sup>3</sup> ...[^11]
+<sup>3</sup> ...[^12]
 
-###### § 23 c. Vermögensverzehr
+###### § 23[^11] c. Vermögensverzehr
 
-<sup>1</sup> Als Einnahme angerechnet wird <sup>1</sup>⁄<sub>15</sub> des anrechenbaren Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:[^7]
+<sup>1</sup> Als Einnahme angerechnet wird <sup>1</sup>⁄<sub>15</sub> des anrechenbaren Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:
 
-- a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-- b. Fr. 60 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- c. Fr. 37 500 in den übrigen Fällen.
+- a. Fr. 20 200 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+- b. Fr. 60 400, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- c. Fr. 37 800 in den übrigen Fällen.
 
-<sup>2</sup> Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 000 für jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
+<sup>2</sup> Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 100 für jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
 
 ###### § 24[^7] d. Abzüge
 
@@ -237,7 +237,7 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - b. Verwandtenunterstützungsbeiträge und Schenkungen, soweit sie den Betrag von Fr. 5000 übersteigen,
 - c. Erbvorbezüge und Erbschaften.
 
-<sup>2</sup> In Abweichung von § 46 StG[^12] werden nur Hypothekarschulden der massgebenden Person abgezogen. Sie werden höchstens bis zur Summe der Beträge gemäss Abs. 1 berücksichtigt.
+<sup>2</sup> In Abweichung von § 46 StG[^13] werden nur Hypothekarschulden der massgebenden Person abgezogen. Sie werden höchstens bis zur Summe der Beträge gemäss Abs. 1 berücksichtigt.
 
 ###### § 26 Teuerungsausgleich
 
@@ -373,7 +373,7 @@ Die gesuchstellende Person reicht zusätzlich zu den Unterlagen gemäss § 11 di
 - a. [^7] am Tag, an dem ein vollstreckbarer Unterhaltstitel gemäss Art. 4 Bst. a oder b InkHV vorliegt,
 - b. am Ende des Monats, in dem eine andere Voraussetzung für die Ausrichtung wegfällt.
 
-§§ 40–43.[^11]
+§§ 40–43.[^12]
 
 ## Übergangsbestimmung zur Änderung vom 7. Januar 2014
 
@@ -405,7 +405,8 @@ Gesuche werden nach dem bisherigen Recht behandelt, wenn der Anspruch vor dem 1.
 [^8]: SR 211.214.32.
 [^9]: LS 175.2.
 [^10]: Aufgehoben durch RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22). In Kraft seit 1. Januar 2022.
-[^11]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In Kraft seit 1. April 2016.
-[^12]: LS 631.1.
-[^13]: LS 211.1.
-[^14]: SR 311.0.
+[^11]: Fassung gemäss Vfg. der Bildungsdirektion vom 23. März 2022 (OS 77, 247; ABl 2022-04-01). In Kraft seit 1. Oktober 2022.
+[^12]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In Kraft seit 1. April 2016.
+[^13]: LS 631.1.
+[^14]: LS 211.1.
+[^15]: SR 311.0.
