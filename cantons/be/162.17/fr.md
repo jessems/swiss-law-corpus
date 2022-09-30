@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.17"
 title: "Reglement über die Delegation von Personalbefugnissen des Obergerichts"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/133855/fr"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23897"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Règlement
 sur la délégation de compétences en matière de personnel de la Cour
 suprême (RDél CS)
-du 30.01.2015 (état au 01.04.2015)
+du 30.01.2015 (état au 01.10.2022)
 
 La Cour suprême du canton de Berne,
 vu l'article 19, alinéa 3 de la loi du 16 septembre 2004 sur le personnel
@@ -27,8 +27,7 @@ arrête:
 Art. 1
 Champ d'application
 1
-Le présent règlement règle la délégation de compétences en matière de
-personnel de la Cour suprême
+Le présent règlement règle la délégation de compétences en matière de personnel de la Cour suprême
 a
 b
 c
@@ -43,99 +42,86 @@ aux autorités régionales de conciliation.
 2
 Les compétences en matière de personnel attribuées par le droit supérieur ne
 sont pas affectées par le présent règlement.
+La Cour suprême peut édicter des directives concernant les compétences déléguées en matière de personnel.
 3
 
-La Cour suprême peut édicter des directives concernant les compétences
-déléguées en matière de personnel.
 Art. 2
 Autorité d'engagement
 1
 Le directoire de la Cour suprême est compétent pour engager le personnel à
 la Cour suprême, pour autant qu'il ne s'agisse pas de membres d'autorité.
 
-1)
-
 RSB 153.01
 RSB 161.16
 * Tableaux des modifications à la fin du document
 15-28
+1)
 2)
 
 162.17
 
 2
 
+Les organes dirigeants des autorités judiciaires selon le règlement d'organisation qui leur est applicable, mentionnés à l'article 1, alinéa 1, lettres a à e, sont
+compétents, dans les limites fixées par l'état des postes et le budget approuvés
+par la Direction de la magistrature, pour engager les collaborateurs et les collaboratrices dans leur domaine de compétence, pour autant qu'il ne s'agisse pas
+de membres d'autorité. Les engagements dépassant les limites prévues par
+l'état des postes ou le budget approuvés nécessitent l'autorisation du directoire
+de la Cour suprême ou de la Direction de la magistrature.
 2
 
-Les organes dirigeants des autorités judiciaires selon le règlement
-d'organisation qui leur est applicable, mentionnés à l'article 1, alinéa 1, lettres a
-à e, sont compétents, dans les limites fixées par l'état des postes et le budget
-approuvés par la Direction de la magistrature, pour engager les collaborateurs
-et les collaboratrices dans leur domaine de compétence, pour autant qu'il ne
-s'agisse pas de membres d'autorité. Les engagements dépassant les limites
-prévues par l'état des postes ou le budget approuvés nécessitent l'autorisation
-du directoire de la Cour suprême ou de la Direction de la magistrature.
 Art. 3
 Attribution des compétences
 1
-Là où la législation sur le personnel attribue une compétence à l'autorité
-d'engagement, le directoire de la Cour suprême est compétent pour les
-collaborateurs et les collaboratrices de la Cour suprême. Il peut déléguer les
-compétences au secrétaire général ou à la secrétaire générale.
+Là où la législation sur le personnel attribue une compétence à l'autorité d'engagement, le directoire de la Cour suprême est compétent pour les collaborateurs et les collaboratrices de la Cour suprême. Il peut déléguer les compétences au secrétaire général ou à la secrétaire générale.
 2
 
 Les organes dirigeants selon l'article 2, alinéa 2 sont compétents pour leurs
 collaborateurs et collaboratrices.
 Art. 4
 
-Compétences supplémentaires en matière de personnel des
-autorités judiciaires de première instance
+Compétences supplémentaires en matière de personnel des autorités judiciaires de première instance
 1
 Les autorités judiciaires de première instance sont en outre compétentes
-concernant leurs collaborateurs et collaboratrices pour
+concernant leurs collaboratrices et collaborateurs pour *
 a
-b
-c
-d
-e
-f
-g
-h
-i
-1)
 
-définir le lieu où le travail est effectivement fourni (art. 8, al. 2 de
-l'ordonnance du 18 mai 2005 sur le personnel [OPers]1));
+définir le lieu où le travail est effectivement fourni (art. 8, al. 2 de l'ordon nance du 18 mai 2005 sur le personnel [OPers]1));
+b
 considérer comme faisant partie du temps de travail le trajet jusqu'au lieu
 de travail si les indemnités au sens de l'article 27 OPers sont versées (art.
 28 OPers);
+c
 fixer le traitement de départ avec l'accord du secrétaire général ou de la
 secrétaire générale (art. 38, al. 1 OPers);
-accorder un congé payé pour une cure thermale ou de convalescence
-prescrite par un médecin (art. 59 OPers);
+d* …
+e
 remettre les cartes d'avis de solde (art. 72 OPers);
+f
 octroyer des primes de performance (art. 85 ss OPers);
-statuer sur les demandes de conversion de la prime de fidélité en
-rémunération (art. 99 OPers);
-autoriser l'utilisation de véhicules automobiles privés pour raisons de
-service (art. 113, al. 1 OPers);
+g
+statuer sur les demandes de conversion de la prime de fidélité en rémunération (art. 99 OPers);
+h
+autoriser l'utilisation de véhicules automobiles privés pour raisons de service (art. 113, al. 1 OPers);
+i
 ordonner le service de garde (art. 84f OPers);
+k
+accorder des congés non payés (art. 157, al. 1 OPers).
+1)
+
 RSB 153.011.1
 
 3
-k
 
 162.17
-accorder des congés non payés (art. 157, al. 1 OPers).
 
 Art. 5
 
-Réglementation pour les membres d'autorité, les activités
-annexes et les charges publiques
+Autorisation de congés payés pour l’exercice d’une activité accessoire ou d’une charge publique *
 1
-Le directoire de la Cour suprême est compétent pour accorder aux membres
-d'autorité des autorités judiciaires de première instance des jours de congé
-pour l'exercice d'une activité annexe ou d'une charge publique.
+Le directoire de la Cour suprême est compétent pour octroyer des congés
+payés pour l’exercice d’une activité accessoire ou d’une charge publique des
+collaboratrices et collaborateurs (membres d'autorité et employés) des autorités judiciaires de première instance. *
 Art. 6
 Entrée en vigueur et publication
 1
@@ -157,10 +143,17 @@ la secrétaire générale: Arioli
 Tableau des modifications par date de décision
 Décision
 30.01.2015
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2015
+01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
 
 Elément
 
@@ -169,10 +162,22 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 4 al. 1
+Art. 4 al. 1, d
+Art. 5
+Art. 5 al. 1
 
 première version
+modifié
+abrogé
+titre modifié
+modifié
 
 15-28
+22-084
+22-084
+22-084
+22-084
 
 5
 
@@ -184,17 +189,36 @@ Elément
 Décision
 
 Texte législatif
+Art. 4 al. 1
+Art. 4 al. 1, d
+Art. 5
+Art. 5 al. 1
 
 30.01.2015
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2015
+01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+abrogé
+titre modifié
+modifié
 
 15-28
+22-084
+22-084
+22-084
+22-084
