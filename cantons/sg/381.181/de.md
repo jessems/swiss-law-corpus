@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/221549/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/222683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. September 2022)
+vom 20. Dezember 2011 (Stand 1. Oktober 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -113,9 +113,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -155,6 +157,7 @@ nGS-Fundstelle
 2021-044
 2021-087
 2022-050
+2022-051
 
 Erlassdatum
 20.12.2011
@@ -176,6 +179,7 @@ Erlassdatum
 25.05.2021
 19.10.2021
 23.08.2022
+13.09.2022
 
 Vollzugsbeginn
 01.01.2012
@@ -197,10 +201,10 @@ Vollzugsbeginn
 01.07.2021
 01.11.2021
 01.09.2022
+01.10.2022
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -232,7 +236,6 @@ nGS-Fundstelle
 2019-041
 2019-080
 2020-006
-2021-024
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -251,7 +254,6 @@ Erlassdatum
 30.04.2019
 29.10.2019
 03.03.2020
-26.01.2021
 
 Vollzugsbeginn
 01.01.2012
@@ -269,11 +271,9 @@ Vollzugsbeginn
 01.06.2019
 01.01.2020
 01.05.2020
-01.02.2021
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,18 +293,24 @@ Anhang 1
 
 381.181
 Erlassdatum
+26.01.2021
 25.05.2021
 19.10.2021
 23.08.2022
+13.09.2022
 
 4
 
 Vollzugsbeginn
+01.02.2021
 01.07.2021
 01.11.2021
 01.09.2022
+01.10.2022
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -313,11 +319,15 @@ Anhang 1
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2021-024
 2021-044
 2021-087
 2022-050
+2022-051
 
 381.181
 Anhang
@@ -711,16 +721,13 @@ Pflegeheim Werdenberg
 Sterbehospiz Pflegeheim Werdenberg
 4.06
 Altersheim Forstegg
-4.07
-Altersheim Gärbi
+4.076
+…
 4.08 5
 Wiitsicht-Pflegewohngruppe
-
-1
-2
-3
-4
-5
+4.097
+Pflege- und Betreuungszentrum Büelriet
+– Leben im Alter
 
 Standort
 
@@ -736,8 +743,6 @@ Grabs
 Grabs
 Grabs
 Sennwald
-Sevelen
-Trübbach
 
 100
 38
@@ -745,14 +750,26 @@ Trübbach
 70
 5
 35
-27
-15
 
+Trübbach
+Sevelen
+
+15
+44
+
+1
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+2
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+3
 Geändert durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+4
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+5
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+6	Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
+7
+Eingefügt durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
 
 381.181
 Nr.
@@ -767,9 +784,9 @@ Altersheim Allmend
 Alters- und Pflegeheim Kirchbünte
 5.03 1
 …
-5.04 2
-Altersheim Mels
-5.053
+5.04 9
+…
+5.0510
 Pflegezentrum Sarganserland
 5.06
 Altersheim Monteluna
@@ -786,7 +803,8 @@ Vilters-Wangs
 Novellas Generationenhaus
 …
 5.128
-5.132
+2
+5.13
 Tertianum Blumenaupark
 
 Standort
@@ -796,17 +814,17 @@ Plätze
 Bad Ragaz
 Flums
 …
-Mels
+
+52
+62
+…
+
 Mels
 Pfäfers
 Sargans
 Walenstadt
 
-52
-62
-…
-74
-84
+120
 18
 49
 60
@@ -838,6 +856,9 @@ Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 8
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+9
+Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
+10 Geändert durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
 
 381.181
 Nr.
