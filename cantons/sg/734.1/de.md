@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.1"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/219554/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16921"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 734.1
 
 Wasserbaugesetz
-vom 17. Mai 2009 (Stand 1. Juli 2021)
+vom 17. Mai 2009 (Stand 1. Oktober 2022)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 22. April 20081 Kenntnis genommen
@@ -563,6 +563,9 @@ Rechtmässigkeit sowie auf Übereinstimmung mit der kantonalen Richtplanung
 und der Sachplanung des Bundes.*
 1bis
 
+Wasserbauliche Massnahmen an Kantonsgewässern bedürfen der Genehmigung des zuständigen Departementes.*
+1ter
+
 2
 
 Die Genehmigung kann mit Bedingungen und Auflagen verbunden werden.
@@ -608,13 +611,6 @@ Präsidenten der Schätzungskommission für Enteignungen 15 die Durchführung de
 Schätzungsverfahrens16 verlangen.
 1
 
-Die Präsidentin oder der Präsident eröffnet den Beteiligten eine Frist zur Einreichung der Begehren.
-2
-
-3
-
-Einsprache gegen die Zulässigkeit der Enteignung ist ausgeschlossen.
-
 14
 15
 16
@@ -626,6 +622,13 @@ Art. 2 ff. EntG, sGS 735.1.
 Art. 34 EntG, sGS 735.1.
 
 734.1
+Die Präsidentin oder der Präsident eröffnet den Beteiligten eine Frist zur Einreichung der Begehren.
+2
+
+3
+
+Einsprache gegen die Zulässigkeit der Enteignung ist ausgeschlossen.
+
 Art. 36
 
 Baubeginn
@@ -665,20 +668,18 @@ Lauf des Gewässers und auf die Sicherheit von Sohle und Ufer einen Einfluss
 haben können.
 1
 
-In Ergänzung zu Art. 141 des Planungs- und Baugesetzes vom 5. Juli 2016 18 werden die beschwerdeberechtigten Organisationen, soweit sie dem Vorhaben nicht
-schriftlich zugestimmt haben, mit eingeschriebenem Brief unter Eröffnung einer
-Einsprachefrist von vierzehn Tagen in Kenntnis gesetzt.
-2
-
 17
-18
 
-sGS 731.1.
 sGS 731.1.
 
 11
 
 734.1
+In Ergänzung zu Art. 141 des Planungs- und Baugesetzes vom 5. Juli 2016 18 werden die beschwerdeberechtigten Organisationen, soweit sie dem Vorhaben nicht
+schriftlich zugestimmt haben, mit eingeschriebenem Brief unter Eröffnung einer
+Einsprachefrist von vierzehn Tagen in Kenntnis gesetzt.
+2
+
 Art. 37b*
 
 Zustimmung
@@ -729,19 +730,19 @@ beträgt für Bau und Unterhalt wenigstens 25 Prozent der Kosten, die nach Abzug
 der Beiträge von Bund, Kanton und Dritten nach Art. 42 des Erlasses verbleiben.
 2
 
+18
+
+12
+
+sGS 731.1.
+
+734.1
 Die Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und
 Anlagen leisten an die Kosten von Bau und Unterhalt der Gemeindegewässer Beiträge. Die Höhe der Beiträge richtet sich nach dem Interesse des Grundeigentums
 am Schutz vor Hochwasser und Erosion sowie den Nutzungsmöglichkeiten 19.
 Für Revitalisierungsmassnahmen werden keine Beiträge erhoben.*
 3
 
-19
-
-12
-
-Vgl. Art. 12 ff. PBG, sGS 731.1.
-
-734.1
 Art. 41
 
 Übrige Gewässer
@@ -785,23 +786,25 @@ Das Kostenverlegungsverfahren wird für die nachträgliche Errichtung oder Ände
 a) die Belastung einzelner Grundeigentümerinnen oder Grundeigentümer in einem Missverhältnis zum zusätzlichen oder erneuerten Hochwasserschutz
 steht;
 b) Grundstücke, Bauten und Anlagen Dritter einen Mehrwert durch den zusätzlichen oder erneuerten Hochwasserschutz nachträglich erfahren;
-c) der zweckmässige Unterhalt es erfordert.
 2
+
+19
+20
+
+Vgl. Art. 12 ff. PBG, sGS 731.1.
+Vgl. Art. 1 ff. GGU, sGS 153.1.
+
+13
+
+734.1
+c)
+
+der zweckmässige Unterhalt es erfordert.
 
 Bau- und Unterhaltspflicht der Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und Anlagen werden als öffentlich-rechtliche Grundlast
 im Grundbuch angemerkt.21
 3
 
-20
-21
-
-Vgl. Art. 1 ff. GGU, sGS 153.1.
-Vom Eidg Justiz- und Polizeidepartement genehmigt am 4. September 2009; siehe Art. 962
-des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-
-13
-
-734.1
 Wird ein Grundstück geteilt, wird die Perimeterlast nach den Grundsätzen des
 Perimeters durch Verfügung der Aufsichtsbehörde auf die von der Teilung
 betroffenen Grundstücke verlegt.
@@ -855,6 +858,14 @@ Die Beiträge werden nach Massgabe der entstandenen Kosten in Raten oder nach
 Ausführung des Gewässerbaus gesamthaft erhoben.
 1
 
+21
+
+14
+
+Vom Eidg Justiz- und Polizeidepartement genehmigt am 4. September 2009; siehe Art. 962
+des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+
+734.1
 Die zuständige kantonale Stelle verfügt Beiträge und Zahlungsfrist bei kantonalen Gewässern, die politische Gemeinde bei den Gemeinde- und den übrigen
 Gewässern.
 2
@@ -863,9 +874,6 @@ Die Beiträge werden nach Ablauf der Zahlungsfrist verzinst. Die Erhebung eines
 Rechtsmittels hemmt den Zinsenlauf nicht.
 3
 
-14
-
-734.1
 Art. 48
 
 Stundung
@@ -921,9 +929,6 @@ Beiträge im Rahmen der gewährten Kredite und der zur Verfügung stehenden
 Bundesbeiträge.*
 1
 
-Bei Elementarereignissen kann die Regierung ausserordentliche Beiträge gewähren.
-2
-
 22
 
 Art. 836 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
@@ -931,6 +936,9 @@ Art. 836 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 15
 
 734.1
+Bei Elementarereignissen kann die Regierung ausserordentliche Beiträge gewähren.
+2
+
 Art. 53
 
 Voraussetzungen
@@ -1478,6 +1486,7 @@ Art. 28, Abs. 1, c)
 Art. 31, Abs. 1
 Art. 32, Abs. 1
 Art. 32, Abs. 1bis
+Art. 32, Abs. 1ter
 Art. 33, Abs. 1
 Gliederungstitel 4.3.
 Gliederungstitel 4.2.2.
@@ -1495,7 +1504,6 @@ Art. 52, Abs. 1
 Art. 54, Abs. 1
 Art. 55, Abs. 1
 Art. 55, Abs. 1
-Art. 55, Abs. 1bis
 
 22
 
@@ -1525,24 +1533,24 @@ aufgehoben
 geändert
 geändert
 eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2021-052
@@ -1570,6 +1578,7 @@ nGS-Fundstelle
 2021-052
 2021-052
 2021-052
+2022-045
 2021-052
 2021-052
 2021-052
@@ -1587,7 +1596,6 @@ nGS-Fundstelle
 2021-052
 2017-049
 2021-052
-2017-049
 
 Erlassdatum
 13.04.2021
@@ -1615,6 +1623,7 @@ Erlassdatum
 13.04.2021
 13.04.2021
 13.04.2021
+09.08.2022
 13.04.2021
 13.04.2021
 13.04.2021
@@ -1632,7 +1641,6 @@ Erlassdatum
 13.04.2021
 05.07.2016
 13.04.2021
-05.07.2016
 
 Vollzugsbeginn
 01.07.2021
@@ -1660,6 +1668,7 @@ Vollzugsbeginn
 01.07.2021
 01.07.2021
 01.07.2021
+01.10.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1677,10 +1686,10 @@ Vollzugsbeginn
 01.07.2021
 01.10.2017
 01.07.2021
-01.10.2017
 
 734.1
 Bestimmung
+Art. 55, Abs. 1bis
 Art. 55, Abs. 2
 Gliederungstitel 5.5.
 Art. 59, Abs. 1, a)
@@ -1689,6 +1698,7 @@ Art. 71a
 Art. 71b
 
 Änderungstyp
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1698,6 +1708,7 @@ eingefügt
 
 nGS-Fundstelle
 2017-049
+2017-049
 2021-052
 2021-052
 2021-052
@@ -1706,6 +1717,7 @@ nGS-Fundstelle
 
 Erlassdatum
 05.07.2016
+05.07.2016
 13.04.2021
 13.04.2021
 13.04.2021
@@ -1713,6 +1725,7 @@ Erlassdatum
 13.04.2021
 
 Vollzugsbeginn
+01.10.2017
 01.10.2017
 01.07.2021
 01.07.2021
@@ -1749,7 +1762,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 
@@ -1845,9 +1857,7 @@ Art. 10
 13.04.2021
 13.04.2021
 13.04.2021
-13.04.2021
 
-01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1871,9 +1881,7 @@ Art. 10, Abs. 3, 2.
 Art. 10, Abs. 3, 3.
 Art. 10, Abs. 4
 Art. 12, Abs. 2
-Art. 12, Abs. 3
 
-2021-052
 2021-052
 2021-052
 2021-052
@@ -1989,6 +1997,7 @@ Vollzugsbeginn
 01.07.2021
 
 Bestimmung
+Art. 12, Abs. 3
 Art. 13, Abs. 1, c)
 Art. 13, Abs. 1, e)
 Art. 13, Abs. 2
@@ -2031,13 +2040,13 @@ Gliederungstitel 4.2.2.
 Gliederungstitel 4.2.3.
 Art. 37a
 Art. 37b
-Art. 39, Abs. 3
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2076,7 +2085,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 nGS-Fundstelle
 2021-052
@@ -2138,6 +2146,8 @@ Erlassdatum
 13.04.2021
 13.04.2021
 13.04.2021
+13.04.2021
+09.08.2022
 
 Vollzugsbeginn
 01.07.2021
@@ -2153,8 +2163,11 @@ Vollzugsbeginn
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.10.2022
 
 Bestimmung
+Art. 39, Abs. 3
 Art. 40, Abs. 3
 Art. 41, Abs. 2, c)
 Art. 43, Abs. 1
@@ -2168,8 +2181,10 @@ Art. 59, Abs. 1, a)
 Art. 59a
 Art. 71a
 Art. 71b
+Art. 32, Abs. 1ter
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -2180,6 +2195,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2198,5 +2214,7 @@ nGS-Fundstelle
 2021-052
 2021-052
 2021-052
+2021-052
+2022-045
 
 25
