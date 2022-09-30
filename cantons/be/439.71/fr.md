@@ -1,131 +1,51 @@
 ---
 jurisdiction: "BE"
 number: "439.71"
-title: "Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen den Kantonen Bern und Jura über die Einrichtung der interkantonalen Literaturkommission (ILK) Bern"
+title: "Arrêté du Conseil-exécutif concernant l'accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/242524/fr"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/253615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23540"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Arrêté du Conseil-exécutif concernant l'accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature (Accord CiLi BEJUNE)
 
-439.71
-
-Arrêté du Conseil-exécutif
-concernant l'adhésion à l'accord intercantonal entre le canton de Berne et
-la République et Canton du Jura instituant la Commission intercantonale
-de littérature (CiLi)
-du 17.12.2008 (état au 01.07.2016)
+du 24.08.2022 (état au 01.10.2022)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 4 de la Constitution cantonale1),
-sur proposition de la Direction de l’instruction publique,
+
+vu l’article 88, alinéa 4 de la Constitution cantonale[^1],
+
+sur proposition de la Direction de l’instruction publique et de la culture,
+
 arrête:
-Art. 1
-1
-Le canton de Berne est cosignataire de l’accord intercantonal du 17 décembre 2008 entre le canton de Berne et la République et Canton du Jura instituant la Commission intercantonale de littérature (CiLi), qui est publié sous le
-numéro RSB 439.71-1. *
-2
 
-Il approuve les modifications de la CiLi du 18 mai 2016 et du 23 août 2016. *
+###### Art. 1 Adhésion
 
-Art. 2
-1
-Le présent arrêté entre en vigueur le 1er janvier 2009.
-Art. 3
-1
-Il est publié en application des articles 7 et 8 de la loi du 18 janvier 1993 sur
-les publications officielles2) (publication extraordinaire).
+<sup>1</sup> Le canton de Berne adhère à l'accord du 31 mars 2025 entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature (accord CiLi BEJUNE), qui est publié sous le numéro ROB 25-029 .
 
-Berne, le 17 décembre 2008
+###### Art. 2 Abrogation
 
-1)
+<sup>1</sup> L'arrêté du Conseil-exécutif du 17 décembre 2008 concernant l'adhésion à l'accord intercantonal entre le canton de Berne et la République et Canton du Jura instituant la Commission intercantonale de littérature (CiLi)[^2] est abrogé.
 
-Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
+###### Art. 3 Entrée en vigueur
 
-RSB 101.1
-RSB 103.1
-* Tableaux des modifications à la fin du document
-09-9
-2)
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> octobre 2022.
 
-439.71
-
-2
+Berne, le 24 août 2022 Au nom du Conseil-exécutif, la présidente: Häsler le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-17.12.2008
-18.05.2016
-18.05.2016
-18.05.2016
 
-Entrée en vigueur
-01.01.2009
-01.07.2016
-01.07.2016
-01.07.2016
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 1 al. 2
-
-première version
-modifié
-introduit
-modifié
-
-09-9
-16-038
-16-038
-16-059
-
-3
-
-439.71
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 24.08.2022 | 01.10.2022 | Texte législatif | première version | 25-028 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 24.08.2022 | 01.10.2022 | première version | 25-028 |
 
-Texte législatif
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 1 al. 2
-
-17.12.2008
-18.05.2016
-18.05.2016
-18.05.2016
-
-Entrée en vigueur
-01.01.2009
-01.07.2016
-01.07.2016
-01.07.2016
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-introduit
-modifié
-
-09-9
-16-038
-16-038
-16-059
+[^1]: RSB 101.1
+[^2]: RSB 439.71
