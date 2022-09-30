@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Legge federale sull'energia del 30 settembre 2016 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-762-20210101-it-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2017-762-20221001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’energia
 
 (LEne)
 
-del 30 settembre 2016 (Stato 1° gennaio 2021)
+del 30 settembre 2016 (Stato 1° ottobre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -452,9 +452,10 @@ Con il supplemento rete sono finanziati:
 - b. i costi non coperti dai prezzi di mercato per la rimunerazione dell’immissione di elettricità secondo il diritto anteriore;
 - c. le spese[^15] supplementari secondo l’articolo 73 capoverso 4 non coperte dai prezzi di mercato;
 - d. la rimunerazione unica secondo l’articolo 25 e i contributi d’investimento secondo gli articoli 26 e 27;
+- d<sup>bis</sup>.[^16] la rimunerazione unica secondo l’articolo 71*a* capoverso 4;
 - e. il premio di mercato per l’elettricità proveniente da grandi impianti idroelettrici secondo l’articolo 30;
 - f. i costi dei bandi di gara di cui all’articolo 32;
-- g. i contributi per l’esplorazione geotermica[^16] e le perdite derivanti dalle garanzie per la geotermia di cui all’articolo 33;
+- g. i contributi per l’esplorazione geotermica[^17] e le perdite derivanti dalle garanzie per la geotermia di cui all’articolo 33;
 - h. l’indennizzo di cui all’articolo 34;
 - i. i rispettivi costi di esecuzione, in particolare i costi indispensabili dell’organo d’esecuzione;
 - j. i costi a carico dell’UFE risultanti dai suoi compiti nei confronti dell’organo d’esecuzione.
@@ -470,7 +471,7 @@ Le risorse sono destinate ai singoli utilizzi conformemente alle quote massime s
 - a.
   una quota massima di 0,1 ct./kWh per:
   - 1. i bandi di gara,
-  - 2. i contributi per l’esplorazione geotermica[^17] e le garanzie per la geotermia,
+  - 2. i contributi per l’esplorazione geotermica[^18] e le garanzie per la geotermia,
   - 3. l’indennizzo di cui all’articolo 34;
 - b. una quota massima di 0,1 ct./kWh calcolata sulla media degli ultimi cinque anni per i contributi d’investimento secondo l’articolo 26 per gli impianti idroelettrici con una potenza superiore a 10 MW;
 - c. una quota massima di 0,2 ct./kWh per il premio di mercato per l’elettricità proveniente da grandi impianti idroelettrici*.*
@@ -483,7 +484,7 @@ Le risorse sono destinate ai singoli utilizzi conformemente alle quote massime s
 
 ###### Art. 37 Fondo per il supplemento rete
 
-<sup>1</sup> Il Consiglio federale istituisce per il supplemento rete un fondo speciale (Fondo per il supplemento rete) secondo l’articolo 52 della legge federale del 7 ottobre 2005[^18] sulle finanze della Confederazione.
+<sup>1</sup> Il Consiglio federale istituisce per il supplemento rete un fondo speciale (Fondo per il supplemento rete) secondo l’articolo 52 della legge federale del 7 ottobre 2005[^19] sulle finanze della Confederazione.
 
 <sup>2</sup> Il Fondo per il supplemento rete è amministrato in seno al DATEC. Agli uffici federali competenti e all’organo d’esecuzione spettano le risorse di cui abbisognano per effettuare i pagamenti necessari nei rispettivi ambiti di competenza esecutiva (art. 62).
 
@@ -507,7 +508,7 @@ Non vengono più presi nuovi impegni a partire dal 1° gennaio:
   - 1. la rimunerazione unica di cui all’articolo 25,
   - 2. i contributi d’investimento di cui agli articoli 26 e 27,
   - 3. i bandi di gara di cui all’articolo 32,
-  - 4. i contributi per l’esplorazione geotermica[^19] e le garanzie per la geotermia di cui all’articolo 33.
+  - 4. i contributi per l’esplorazione geotermica[^20] e le garanzie per la geotermia di cui all’articolo 33.
 
 <sup>2</sup> A partire dal 1° gennaio del sesto anno dall’entrata in vigore della presente legge non possono più essere versati premi di mercato per l’elettricità proveniente da grandi impianti idroelettrici secondo l’articolo 30.
 
@@ -576,7 +577,7 @@ Ai fini della riduzione del consumo di energia il Consiglio federale emana per g
 
 <sup>5</sup> Il Consiglio federale può disporre che le prescrizioni concernenti le esigenze relative all’immissione in commercio si applichino anche all’uso proprio.
 
-<sup>6</sup> Se impianti e apparecchi prodotti in serie o i loro componenti prodotti in serie rientrano nell’ambito di applicazione di una norma armonizzata di cui nella legge del 21 marzo 2014[^20] sui prodotti da costruzione (LProdC) o se per essi è stata rilasciata una valutazione tecnica europea secondo la LProdC, i capoversi 1–5 sono sostituiti dalle disposizioni relative all’utilizzo, alla messa in esercizio, all’applicazione o all’installazione.
+<sup>6</sup> Se impianti e apparecchi prodotti in serie o i loro componenti prodotti in serie rientrano nell’ambito di applicazione di una norma armonizzata di cui nella legge del 21 marzo 2014[^21] sui prodotti da costruzione (LProdC) o se per essi è stata rilasciata una valutazione tecnica europea secondo la LProdC, i capoversi 1–5 sono sostituiti dalle disposizioni relative all’utilizzo, alla messa in esercizio, all’applicazione o all’installazione.
 
 ###### Art. 45 Edifici
 
@@ -596,6 +597,28 @@ I Cantoni emanano in particolare disposizioni concernenti:
 <sup>4</sup> Nell’emanare le disposizioni di cui al capoverso 3 lettera d i Cantoni prevedono che negli edifici riscaldati che soddisfano almeno lo standard Minergie, lo standard MoPEC o uno standard edilizio equivalente, un superamento di 20 cm al massimo, causato dall’isolamento termico o da un impianto per un migliore impiego delle energie rinnovabili indigene, non sia considerato nel calcolo in particolare dell’altezza dell’edificio, della distanza tra edifici, della distanza dai confini, della distanza dalle acque, della distanza dalle strade o della distanza dal parcheggio e nell’ambito degli allineamenti.
 
 <sup>5</sup> I Cantoni emanano prescrizioni uniformi sull’indicazione del consumo energetico degli edifici (certificato energetico degli edifici). Possono dichiarare obbligatorio tale certificato per il loro territorio cantonale; se prevedono tale obbligo, ne definiscono il campo d’applicazione.
+
+###### Art. 45a[^22] Obbligo di sfruttamento dell’energia solare per gli edifici
+
+<sup>1</sup> I tetti o le facciate degli edifici nuovi con una superficie determinante superiore a 300 m<sup>2</sup> vanno dotati di impianti solari, in particolare fotovoltaici o termici. I Cantoni possono estendere tale obbligo agli edifici con una superficie determinante pari o inferiore a 300 m<sup>2</sup>.
+
+<sup>2</sup>
+
+I Cantoni disciplinano le eccezioni, in particolare per i casi in cui l’installazione di un impianto solare:
+
+- a. violi altre prescrizioni di diritto pubblico;
+- b. non sia tecnicamente possibile; o
+- c. sia sproporzionata dal punto di vista economico.
+
+<sup>3</sup> Sino all’entrata in vigore delle disposizioni di legge cantonali i Governi cantonali disciplinano le eccezioni mediante ordinanza.
+
+<sup>4</sup> I Cantoni che entro il 1° gennaio 2023 hanno introdotto requisiti relativi alla produzione propria di energia negli edifici nuovi secondo la sezione E del Modello di prescrizioni energetiche dei Cantoni (MoPEC 2014) o requisiti più severi sono esentati dall’attuazione dei capoversi 1−3.
+
+###### Art. 45b[^23] Sfruttamento dell’energia solare per le infrastrutture della Confederazione
+
+<sup>1</sup> L’energia solare va sfruttata nel miglior modo possibile sulle superfici delle infrastrutture della Confederazione che si prestano a tale scopo. Dette superfici devono essere equipaggiate per produrre energia solare entro il 2030.
+
+<sup>2</sup> Il Consiglio federale disciplina il quadro generale e i dettagli.
 
 ###### Art. 46 Consumo di energia nelle imprese
 
@@ -655,9 +678,9 @@ La Confederazione può promuovere le misure di cui agli articoli 47, 48 e 50 med
 - a. ha un’importanza esemplare; o
 - b. fa parte di un programma della Confederazione volto a promuovere l’introduzione sul mercato di nuove tecnologie.
 
-<sup>2</sup> Le misure di cui agli articoli 47, 48 e 50 possono essere finanziate nell’ambito dei contributi globali di cui all’articolo 34 della legge del 23 dicembre 2011[^21] sul CO<sub>2</sub>, sempre che le condizioni ivi previste siano adempiute.
+<sup>2</sup> Le misure di cui agli articoli 47, 48 e 50 possono essere finanziate nell’ambito dei contributi globali di cui all’articolo 34 della legge del 23 dicembre 2011[^24] sul CO<sub>2</sub>, sempre che le condizioni ivi previste siano adempiute.
 
-<sup>3</sup> La promozione di cui all’articolo 49 capoverso 1 è retta, anche per progetti individuali, dalla legge federale del 14 dicembre 2012[^22] sulla promozione della ricerca e dell’innovazione.
+<sup>3</sup> La promozione di cui all’articolo 49 capoverso 1 è retta, anche per progetti individuali, dalla legge federale del 14 dicembre 2012[^25] sulla promozione della ricerca e dell’innovazione.
 
 <sup>4</sup> Il sostegno di cui all’articolo 49 capoverso 2 è concesso sotto forma di aiuti finanziari secondo l’articolo 53.
 
@@ -723,7 +746,7 @@ Le informazioni e i dati personali necessari per la verifica e il monitoraggio d
 - d. l’Ufficio federale dello sviluppo territoriale;
 - e. l’Ufficio federale dell’aviazione civile;
 - f. la ElCom;
-- g. la società nazionale di rete (art. 18 LAEl[^23]);
+- g. la società nazionale di rete (art. 18 LAEl[^26]);
 - h. l’organo d’esecuzione;
 - i. le imprese di approvvigionamento energetico;
 - j. i Cantoni e i Comuni.
@@ -775,7 +798,7 @@ Le autorità federali competenti possono pubblicare in forma adeguata tali dati 
 
 ###### Art. 61 Emolumenti
 
-<sup>1</sup> La riscossione di emolumenti è retta dall’articolo 46*a* della legge del 21 marzo 1997[^24] sull’organizzazione del Governo e dell’Amministrazione. Il Consiglio federale prevede emolumenti segnatamente per prestazioni in rapporto con il rimborso del supplemento rete di cui agli articoli 39–43 della presente legge.
+<sup>1</sup> La riscossione di emolumenti è retta dall’articolo 46*a* della legge del 21 marzo 1997[^27] sull’organizzazione del Governo e dell’Amministrazione. Il Consiglio federale prevede emolumenti segnatamente per prestazioni in rapporto con il rimborso del supplemento rete di cui agli articoli 39–43 della presente legge.
 
 <sup>2</sup> Il Consiglio federale può inoltre prevedere emolumenti per verifiche e controlli.
 
@@ -806,7 +829,7 @@ L’organo d’esecuzione di cui all’articolo 64 è competente per l’esecuzi
 - b. il sistema di rimunerazione per l’immissione di elettricità (art. 19);
 - c. la rimunerazione per l’immissione di elettricità conformemente al diritto anteriore;
 - d. la rimunerazione unica per impianti fotovoltaici (art. 25);
-- e. il rimborso delle spese[^25] supplementari derivanti da contratti di cui all’articolo 73 capoverso 4;
+- e. il rimborso delle spese[^28] supplementari derivanti da contratti di cui all’articolo 73 capoverso 4;
 - f. altri compiti a esso delegati dal Consiglio federale concernenti l’impiego delle risorse derivanti dal supplemento rete o connessi alle garanzie di origine.
 
 <sup>2</sup> L’organo d’esecuzione prende le misure e le decisioni necessarie.
@@ -877,7 +900,7 @@ Tutte le persone incaricate dell’esecuzione della presente legge sottostanno a
 
 <sup>1</sup> In vista della realizzazione di impianti di interesse pubblico destinati all’impiego della geotermia e degli idrocarburi, allo stoccaggio dell’energia o al recupero e alla distribuzione del calore residuo, i Cantoni possono procedere a espropriazioni o trasferire questo diritto a terzi.
 
-<sup>2</sup> Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^26] sulla espropriazione. ...[^27]
+<sup>2</sup> Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^29] sulla espropriazione. ...[^30]
 
 <sup>3</sup> Per gli impianti conformemente al capoverso 1 che si estendono sul territorio di più Cantoni può essere esercitato il diritto d’espropriazione previsto dalla la legge federale del 20 giugno 1930 sulla espropriazione.
 
@@ -901,15 +924,60 @@ Tutte le persone incaricate dell’esecuzione della presente legge sottostanno a
 
 ###### Art. 71 Perseguimento e giudizio
 
-<sup>1</sup> Le infrazioni contro la presente legge sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^28] sul diritto penale amministrativo (DPA). L’autorità competente è l’UFE.
+<sup>1</sup> Le infrazioni contro la presente legge sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^31] sul diritto penale amministrativo (DPA). L’autorità competente è l’UFE.
 
 <sup>2</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA esige provvedimenti d’inchiesta sproporzionati rispetto all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
 # Capitolo 14: Disposizioni finali
 
+###### Art. 71a[^32] Disposizione transitoria della modifica del 30 settembre 2022 (produzione di elettricità supplementare mediante grandi impianti fotovoltaici)
+
+<sup>1</sup>
+
+Ai grandi impianti fotovoltaici che soddisfano i requisiti di cui al capoverso 2, nonché alle relative linee di allacciamento, si applicano, fino a quando in Svizzera non sono realizzati impianti che producono complessivamente 2 TWh di energia, le condizioni seguenti:
+
+- a. la loro necessità è comprovata;
+- b. sono di interesse nazionale e a ubicazione vincolata; per gli impianti situati in oggetti di cui all’articolo 5 LPN[^33] l’obbligo di salvaguardare detti oggetti per quanto possibile, per mezzo di provvedimenti di ripristino o di sostituzione, rimane applicabile anche in caso di deroga al principio di conservarli intatti;
+- c. non sottostanno all’obbligo di pianificazione;
+- d. l’interesse alla loro realizzazione prevale in linea di principio su altri interessi nazionali, regionali e locali;
+- e.
+  la loro realizzazione è esclusa:
+  - 1. nelle paludi e nei paesaggi palustri di cui all’articolo 78 capoverso 5 della Costituzione federale,
+  - 2. nei biotopi d’importanza nazionale di cui all’articolo 18*a* LPN, e
+  - 3. nelle riserve per uccelli acquatici e di passo di cui all’articolo 11 della legge del 20 giugno 1986[^34] sulla caccia.
+
+<sup>2</sup>
+
+I grandi impianti fotovoltaici devono soddisfare i requisiti seguenti:
+
+- a. la produzione annua minima è pari a 10 GWh;
+- b. la produzione di energia nel periodo compreso tra il 1° ottobre e il 31 marzo (semestre invernale) è di almeno 500 kWh per 1 kW di potenza installata.
+
+<sup>3</sup> Il Cantone concede l’autorizzazione per i grandi impianti fotovoltaici se il Comune di ubicazione e i proprietari fondiari hanno dato il loro consenso alla realizzazione.
+
+<sup>4</sup> Per gli impianti che entro il 31 dicembre 2025 immettono almeno parzialmente elettricità nella rete la Confederazione versa un’indennità unica pari al massimo al 60 per cento dei costi di investimento. Il Consiglio federale stabilisce le aliquote nel singolo caso; i gestori degli impianti forniscono il relativo calcolo della redditività. Eventuali rafforzamenti della rete necessari all’immissione di elettricità prodotta dagli impianti fanno parte delle prestazioni di servizio relative al sistema della società nazionale di rete.
+
+<sup>5</sup> Alla loro messa fuori servizio definitiva, gli impianti sono smantellati completamente e la situazione iniziale è ripristinata.
+
+<sup>6</sup> Il presente articolo rimane applicabile alle domande depositate pubblicamente entro il 31 dicembre 2025 nonché alle eventuali procedure di ricorso.
+
+###### Art. 71b[^35] Disposizione transitoria della modifica del 30 settembre 2022 (produzione di elettricità supplementare mediante impianti idroelettrici ad accumulazione)
+
+<sup>1</sup>
+
+All’ampliamento della centrale idroelettrica ad accumulazione di cui al capoverso 2 si applicano le condizioni seguenti:
+
+- a. la sua necessità è comprovata;
+- b. non sottostà all’obbligo di pianificazione;
+- c. l’interesse alla sua realizzazione prevale in linea di principio su altri interessi nazionali, regionali e locali.
+
+<sup>2</sup> Nell’ambito del progetto del Grimsel (Comune di Guttannen [BE]), che prevede l’innalzamento di 23 metri della diga e lo spostamento della strada del passo, il capoverso 1 si applica a tutte le misure necessarie alla realizzazione del progetto e allo sfruttamento razionale della forza idrica all’interno della centrale.
+
+<sup>3</sup> Il presente articolo rimane applicabile alle domande depositate pubblicamente entro il 31 dicembre 2025 nonché alle eventuali procedure di ricorso.
+
 ###### Art. 72 Disposizioni transitorie relative al sistema di rimunerazione per l’immissione di elettricità e al supplemento rete
 
-<sup>1</sup> I gestori di impianti che all’entrata in vigore della presente legge ricevono già una rimunerazione conformemente al diritto anteriore (art. 7*a* della legge del 26 giugno 1998[^29] sull’energia) continuano ad avervi diritto. Per l’esercizio corrente si applica il nuovo diritto; il Consiglio federale può disporre altrimenti se interessi degni di protezione dei gestori lo richiedono.
+<sup>1</sup> I gestori di impianti che all’entrata in vigore della presente legge ricevono già una rimunerazione conformemente al diritto anteriore (art. 7*a* della legge del 26 giugno 1998[^36] sull’energia) continuano ad avervi diritto. Per l’esercizio corrente si applica il nuovo diritto; il Consiglio federale può disporre altrimenti se interessi degni di protezione dei gestori lo richiedono.
 
 <sup>2</sup>
 
@@ -941,7 +1009,7 @@ Ai gestori ai quali la rimunerazione è stata garantita prima dell’entrata in 
 
 <sup>4</sup>
 
-Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili (finanziamento delle spese[^30] supplementari), le condizioni di raccordo di cui all’articolo 7 nel tenore del 26 giugno 1998[^31] si applicano:
+Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili (finanziamento delle spese[^37] supplementari), le condizioni di raccordo di cui all’articolo 7 nel tenore del 26 giugno 1998[^38] si applicano:
 
 - a. agli impianti idroelettrici sino al 31 dicembre 2035;
 - b. a tutti gli altri impianti sino al 31 dicembre 2025.
@@ -964,6 +1032,10 @@ Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipen
 
 Per i consumatori finali che hanno concluso una convenzione sugli obiettivi secondo il diritto anteriore l’obbligo di impiegare almeno il 20 per cento dell’importo del rimborso per misure di efficienza energetica decade per i periodi di rimborso successivi all’entrata in vigore della presente legge.
 
+###### Art. 75a[^39] Disposizione transitoria della modifica del 30 settembre 2022 (obbligo di sfruttamento dell’energia solare per gli edifici)
+
+I Cantoni emanano le disposizioni relative alle eccezioni di cui all’articolo 45*a* capoverso 2 entro il 1° gennaio 2023. Le domande presentate prima di tale data non sottostanno all’obbligo di cui all’articolo 45*a* capoverso 1.
+
 ###### Art. 76 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato.
@@ -974,7 +1046,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^32] 1° gennaio 2018
+Data dell’entrata in vigore:[^40] 1° gennaio 2018
 
 Allegato
 
@@ -984,13 +1056,13 @@ Allegato
 
 I
 
-La legge del 26 giugno 1998[^33] sull’energia è abrogata.
+La legge del 26 giugno 1998[^41] sull’energia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^34]
+...[^42]
 
 [^1]: RS 101
 [^2]: FF 2013 6489
@@ -1007,22 +1079,30 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^13]: RS 814.20
 [^14]: RS 923.0
 [^15]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^16]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^16]: Introdotta dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
 [^17]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^18]: RS 611.0
-[^19]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^20]: RS 933.0
-[^21]: RS 641.71
-[^22]: RS 420.1
-[^23]: RS 734.7
-[^24]: RS 172.010
-[^25]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^26]: RS 711
-[^27]: Per. abrogato dall’all. n. 10 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^28]: RS 313.0
-[^29]: RU 2007 3425
-[^30]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^31]: RU 1999 197
-[^32]: DCF del 1° nov. 2017.
-[^33]: [RU 1999 197, 2004 4719 all. n. II 6, 2006 2197 all. n. 69, 2007 3425 all. n. 2, 2010 4285 n. II 2 5061 n. I 2 5065, 2012 3231, 2013 4505, 2014 899 n. II, 2016 689 all. n. 26]
-[^34]: Le mod. possono essere consultate alla RU 2017 6839.
+[^18]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^19]: RS 611.0
+[^20]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^21]: RS 933.0
+[^22]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
+[^23]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
+[^24]: RS 641.71
+[^25]: RS 420.1
+[^26]: RS 734.7
+[^27]: RS 172.010
+[^28]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^29]: RS 711
+[^30]: Per. abrogato dall’all. n. 10 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^31]: RS 313.0
+[^32]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
+[^33]: RS 451
+[^34]: RS 922.0
+[^35]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
+[^36]: RU 2007 3425
+[^37]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^38]: RU 1999 197
+[^39]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
+[^40]: DCF del 1° nov. 2017.
+[^41]: [RU 1999 197, 2004 4719 all. n. II 6, 2006 2197 all. n. 69, 2007 3425 all. n. 2, 2010 4285 n. II 2 5061 n. I 2 5065, 2012 3231, 2013 4505, 2014 899 n. II, 2016 689 all. n. 26]
+[^42]: Le mod. possono essere consultate alla RU 2017 6839.
