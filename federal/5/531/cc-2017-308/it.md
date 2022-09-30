@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2022-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220924/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220924-it-xml-3.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20221001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’approvvigionamento economico del Paese
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 24 settembre 2022) (Stato 24 settembre 2022)
+del 17 giugno 2016 (Stato 1° ottobre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -632,11 +632,14 @@ Allegato 1
 Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti disposizioni:
 
 - 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^16] sulla circolazione stradale;
-- 2. gli articoli 2, 8 capoverso 2 e 22 della legge del 22 giugno 1979[^17] sulla pianificazione del territorio;
-- 3. l’articolo 10*a* della legge del 7 ottobre 1983[^18] sulla protezione dell’ambiente;
-- 4. l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^19] sugli impianti elettrici;
-- 5. gli articoli 7 e 8 della legge del 13 marzo 1964[^20] sul lavoro;
-- 6. l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^21] sugli impianti di trasporto in condotta.
+- 2.[^17] gli articoli 2, 8 capoverso 2 e 22 della legge del 22 giugno 1979[^18] sulla pianificazione del territorio;
+- 3.[^19] l’articolo 10*a* della legge del 7 ottobre 1983[^20] sulla protezione dell’ambiente;
+- 3<sup>bis</sup>.[^21] l’articolo 15*e* della legge del 24 giugno 1902[^22] sugli impianti elettrici;
+- 4.[^23] l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^24] sugli impianti elettrici;
+- 5.[^25] gli articoli 7 e 8 della legge del 13 marzo 1964[^26] sul lavoro;
+- 6.[^27] l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^28] sugli impianti di trasporto in condotta;
+- 7.[^29] gli articoli 31 capoverso 2 e 33 della legge federale del 24 gennaio 1991[^30] sulla protezione delle acque;
+- 8.[^31] l’articolo 9 capoverso 1 lettere a e b della legge federale del 21 giugno 1991[^32] sulla pesca.
 
 Allegato 2
 
@@ -646,13 +649,13 @@ Allegato 2
 
 I
 
-La legge dell’8 ottobre 1982[^22] sull’approvvigionamento del Paese è abrogata.
+La legge dell’8 ottobre 1982[^33] sull’approvvigionamento del Paese è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## ...[^23]
+## ...[^34]
 
 [^1]: RS 101
 [^2]: FF 2014 6105
@@ -662,7 +665,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^6]: RS 210
 [^7]: RS 281.1
 [^8]: RS 311.0
-[^9]: Nuovo testo giusta il n. 8 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^9]: Nuovo testo giusta l’all. n. 8 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^10]: RS 313.0
 [^11]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^12]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
@@ -670,10 +673,21 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^15]: DCF del 10 mag. 2017.
 [^16]: RS 741.01
-[^17]: RS 700
-[^18]: RS 814.01
-[^19]: RS 734.0
-[^20]: RS 822.11
-[^21]: RS 746.1
-[^22]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
-[^23]: Le mod. possono essere consultate alla RU 2017 3097.
+[^17]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^18]: RS 700
+[^19]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^20]: RS 814.01
+[^21]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 545).
+[^22]: RS 734.0
+[^23]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^24]: RS 734.0
+[^25]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^26]: RS 822.11
+[^27]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^28]: RS 746.1
+[^29]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 546).
+[^30]: RS 814.20
+[^31]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 546).
+[^32]: RS 923.0
+[^33]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
+[^34]: Le mod. possono essere consultate alla RU 2017 3097.
