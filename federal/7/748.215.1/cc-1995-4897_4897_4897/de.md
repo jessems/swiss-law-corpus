@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Verordnung des UVEK vom 18. September 1995 über die Lufttüchtigkeit von Luftfahrzeugen (VLL)"
 short: "VLL"
 lang: "de"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20150715/de/xml/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20150715-de-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20221001/de/xml/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20221001-de-xml-3.xml"
 format: "akn"
 ---
 
 748.215.1
 
-Verordnung des UVEK <br>über die Lufttüchtigkeit von Luftfahrzeugen**<sup>[^1]</sup>**
+Verordnung des UVEK <br>über die Lufttüchtigkeit von Luftfahrzeugen<sup>[^1]</sup>
 
 (VLL)
 
-vom 18. September 1995 (Stand am 15. Juli 2015)
+vom 18. September 1995 (Stand am 1. Oktober 2022)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK)*[^2]*,
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK)[^2],
 
 gestützt auf die Artikel 57 Absätze 1 und 2 sowie 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 1948[^3] (LFG) <br>und auf die Artikel 13, 21 und 138*a* Absätze 1 und 2 der Luftfahrtverordnung <br>vom 14. November 1973[^4],[^5]
 
@@ -634,43 +634,43 @@ Anhang 1
 
 (Art. 3 Abs. 3 und 4 Bst. a )
 
-# Unterkategorie Ecolight
+# Unterkategorie Ecolight[^133]
 
 Anhang 2
 
 (Art. 3 Abs. 3 und 4 Bst. b)
 
-# Unterkategorie Ultraleicht
+# Unterkategorie Ultraleicht[^134]
 
 Anhang 3
 
 (Art. 3 Abs. 3 und 4 Bst. c)
 
-# Unterkategorie Historisch / Historic
+# Unterkategorie Historisch / Historic[^135]
 
 Anhang 4
 
 (Art. 3 Abs. 3 und 4 Bst. d)
 
-# Unterkategorie Eigenbau
+# Unterkategorie Eigenbau[^136]
 
 Anhang 5
 
 (Art. 3 Abs. 3 und 4 Bst. e)
 
-# Unterkategorie Limitiert / Limited
+# Unterkategorie Limitiert / Limited[^137]
 
 Anhang 6
 
 (Art. 3 Abs. 3 und 4 Bst. f)
 
-# Unterkategorie Experimental
+# Unterkategorie Experimental[^138]
 
 Anhang 7
 
 (Art. 3 Abs. 3 und 4 Bst. g)
 
-# Unterkategorie Eingeschränkt / Restricted
+# Unterkategorie Eingeschränkt / Restricted[^139]
 
 [^1]: Fassung gemäss Ziff. I der V des UVEK vom 20. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4271).
 [^2]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -804,3 +804,10 @@ Anhang 7
 [^130]: AS 1995 4897
 [^131]: Eingefügt durch Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013 (AS 2013 309).
 [^132]: AS 2008 3629
+[^133]: Der Text des Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt kostenlos abgerufen werden unter www.bazl.admin.ch > Portal für Fachleute > Luftfahrzeuge > Entwicklung, Herstellung und Baumuster
+[^134]: Der Text des Anhangs wird in der AS nicht veröffentlicht . Er kann beim Bundesamt für Zivilluftfahrt kostenlos abgerufen werden unter www.bazl.admin.ch > Portal für Fachleute > Luftfahrzeuge > Entwicklung, Herstellung und Baumuster
+[^135]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/480 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^136]: Der Text des Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt kostenlos abgerufen werden unter www.bazl.admin.ch > Portal für Fachleute > Luftfahrzeuge > Entwicklung, Herstellung und Baumuster
+[^137]: Der Text des Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt kostenlos abgerufen werden unter www.bazl.admin.ch > Portal für Fachleute > Luftfahrzeuge > Entwicklung, Herstellung und Baumuster
+[^138]: Der Text des Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt kostenlos abgerufen werden unter www.bazl.admin.ch > Portal für Fachleute > Luftfahrzeuge > Entwicklung, Herstellung und Baumuster
+[^139]: Der Text des Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt kostenlos abgerufen werden unter www.bazl.admin.ch > Portal für Fachleute > Luftfahrzeuge > Entwicklung, Herstellung und Baumuster
