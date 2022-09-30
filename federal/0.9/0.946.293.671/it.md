@@ -4,8 +4,8 @@ sr: "0.946.293.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1071"
 title: "Accordo commerciale dell' 11 febbraio 2019 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord (con Allegati et Dichiarazioni)"
 lang: "it"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20210901-it-xml-1.xml"
+version: "2022-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 19 giugno 2020[^1]
 
 Entrato in vigore mediante scambio di note il 1° gennaio 2021
 
-(Stato 1° settembre 2021)
+(Stato 1° ottobre 2022)
 
 La Confederazione Svizzera<br>(«Svizzera»)<br>e<br>il Regno Unito di Gran Bretagna e Irlanda del Nord<br>(«Regno Unito»),<br>congiuntamente denominati «Parti»;
 
