@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211897/de"
+version: "2022-10-01"
+source: "https://www.lexfind.ch/tolv/221449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ und die Zuständigkeiten ihrer Organe in der Gemeindeordnung. Diese
 kann erst nach der Genehmigung durch den Regierungsrat in Kraft
 treten.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 1
 
@@ -127,7 +127,7 @@ das Parlament die von ihm bevorzugte Variante.
 3 Haben die Stimmberechtigten einer Grundsatzfrage zugestimmt,
 gelten für die Umsetzung die Fristen zur Behandlung von Volksinitiativen in der Form der allgemeinen Anregung.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 3
 
@@ -195,7 +195,7 @@ versammlung
 3 In dringenden Fällen kann er die Frist bis auf zwei Wochen verkürzen.
 § 19. 1 Der Gemeindevorstand verfasst einen Beleuchtenden Be- Beleuchtender
 Bericht
-richt. § 64 Abs. 2 GPR9 gilt sinngemäss.
+richt. Es gelten § 64 a Abs. 1 lit. a, b und d GPR9.20
 2 Er stellt ihn den Stimmberechtigten mindestens zwei Wochen vor
 der Gemeindeversammlung zu oder weist in der Ankündigung der
 Versammlung darauf hin, dass der Bericht aufliegt und auf Verlangen
@@ -217,7 +217,7 @@ und Anträge zum Verfahren und zum Inhalt der Vorlage stellen.
 Vorlage behandelt.
 2 Anträge, die sich gegenseitig ausschliessen, werden gegeneinander zur Abstimmung gebracht. Der Antrag mit den wenigsten Stimmen scheidet aus. Das Verfahren wird wiederholt, bis nur noch ein Antrag verbleibt. Über diesen wird in der Schlussabstimmung abgestimmt.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 5
 
@@ -309,7 +309,7 @@ b. die eine juristische Person betreffen, bei der sie in leitender Stellung tät
 2 Parlamentsmitglieder, die bei der Gemeinde angestellt sind, treten bei der Behandlung von Geschäften aus ihrem Tätigkeitsbereich in
 den Ausstand.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 7
 
@@ -402,7 +402,7 @@ Ausschluss der
 gen. Die Mitglieder und Ausschüsse sind zur Übernahme der Aufga- a. an Mitglieder
 oder Ausschüsse
 ben verpflichtet.
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 9
 
@@ -489,7 +489,7 @@ beratender Stimme teil.
 das kantonale Personalrecht13 und die kantonalen Bestimmungen über
 die Administrativuntersuchung sinngemäss anwendbar.19
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 11
 
@@ -581,7 +581,7 @@ erforderlichen Unterlagen verlangen,
 b. in Absprache mit dem Gemeindevorstand die für ihre Prüfung
 erforderlichen Auskünfte bei der Gemeindeverwaltung einholen.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 13
 
@@ -666,7 +666,7 @@ Einrichtungen ermöglicht.
 § 72. 1 Mit einem Zusammenarbeitsvertrag können die Gemein- Zusammenden vereinbaren, eine oder mehrere Aufgaben im Rahmen einer ein- arbeitsvertrag
 fachen Gesellschaft gemeinsam zu erfüllen.
 2 Befugnisse, die den Stimmberechtigten oder den Gemeindeparlamenten der beteiligten Gemeinden zustehen, dürfen nicht an die Gesellschaft übertragen werden.
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 15
 
@@ -764,7 +764,7 @@ son des Privatrechts.
 § 80. 1 Bei Zweckverbänden, gemeinsamen Anstalten und juris- Genehmigung
 tischen Personen des Privatrechts bedarf die Rechtsgrundlage der Genehmigung des Regierungsrates. Dieser prüft sie auf ihre Rechtmässigkeit.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 17
 
@@ -856,7 +856,7 @@ Rücklage beschliessen.
 2 Rücklagen stehen dem Verwaltungsbereich zusätzlich zum budgetierten Globalkredit zur Verfügung und sind für die wirtschaftliche
 Aufgabenerfüllung zu verwenden.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 19
 
@@ -942,7 +942,7 @@ gabenplan.
 C. Budget
 § 97. Das Budget legt die Finanzierung der Aufgaben für das Zweck
 nächste Rechnungsjahr fest.
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 21
 
@@ -1030,7 +1030,7 @@ und als Objektkredite für die Ausgaben der einzelnen Teile des
 Programms.
 3 Der Beschluss über den Rahmenkredit bestimmt die Zuständigkeit für die Aufteilung in einzelne Objektkredite.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 23
 
@@ -1117,7 +1117,7 @@ Kommission gemäss § 104 Abs. 2 über die Befugnis verfügt, Ausgaben in der en
 Kreditüberschreitungen zusammen mit der Jahresrechnung.
 2 Der Gemeindevorstand begründet wesentliche Kreditüberschreitungen.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 25
 
@@ -1205,7 +1205,7 @@ a. das Ergebnis aus betrieblicher Tätigkeit,
 b. das Finanzergebnis,
 c. das ausserordentliche Ergebnis.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 27
 
@@ -1289,7 +1289,7 @@ veräusserung
 Der Wert kann tiefer festgesetzt werden, wenn ein überwiegendes
 öffentliches Interesse vorliegt.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 29
 
@@ -1370,7 +1370,7 @@ a. Bestand
 2 Sie können in der Gemeindeordnung die Rechnungsprüfungskommission als Prüfstelle bezeichnen, wenn diese die Anforderungen an
 die Unabhängigkeit und Fachkunde erfüllt.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 31
 
@@ -1459,7 +1459,7 @@ a. ob eine neue Gemeinde gebildet wird oder eine Gemeinde andere
 Gemeinden oder Gemeindeteile aufnimmt,
 b. die Übergangsordnung,
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 33
 
@@ -1544,7 +1544,7 @@ Verordnung. Der Beitrag verringert sich während der Beitragsfrist.
 zwischen Gemeinden neu verlegt, ohne den Bestand der Gemeinden
 zu verändern.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 35
 
@@ -1646,7 +1646,7 @@ c. durch die übertragende Behörde bei Anordnungen von Gemeindeangestellten.
 2 Überträgt eine unterstellte Kommission Aufgaben an ein Mitglied
 oder einen Ausschuss, ist der Gemeindevorstand für die Neubeurteilung zuständig.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 37
 
@@ -1734,7 +1734,7 @@ Sie hält die Ergebnisse in einem Prüfbericht fest.
 4 Er reicht den Bilanzanpassungsbericht zusammen mit dem Prüfbericht dem Bezirksrat und der Direktion bis Ende August des Rechnungsjahres ein und informiert die Rechnungsprüfungskommission.
 Die Direktion kann eine Überprüfung der Bilanzanpassung vornehmen und Korrekturen verlangen.
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 39
 
@@ -1769,6 +1769,8 @@ seit 1. April 2019.
 1. Juni 2019.
 19 Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021
 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+20 Fassung gemäss G über die politischen Rechte vom 9. Mai 2022 (OS 77, 403;
+ABl 2021-07-16). In Kraft seit 1. Oktober 2022.
 2
 
 40
@@ -1813,7 +1815,7 @@ und Konkurs vom 26. November 2007 (LS 281): . . .16
 1963 (LS 722.2): . . .16
 22. Das Wasserwirtschaftsgesetz vom 2. Juni 1991 (LS 724.11): . . .16
 
-1. 1. 22 - 115
+1. 10. 22 - 118
 
 41
 
