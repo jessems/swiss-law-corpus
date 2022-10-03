@@ -4,24 +4,26 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (con Protocolli I-IV)"
 lang: "it"
-version: "2017-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20170510/it/xml/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20170510-it-xml-1.xml"
+version: "2022-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20221004/it/xml/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20221004-it-xml-9.xml"
 format: "akn"
 ---
 
 0.515.091
 
-Traduzione*[^1]*
+RU **1983** 1499; FF **1981** III 253
 
-Convenzione<br>sul divieto o la limitazione dell’impiego di talune armi classiche<br>che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato**[^2]**
+Traduzione
 
-Conchiusa a Ginevra il 10 ottobre 1980<br>Approvata dall’Assemblea federale il 19 marzo 1982[^3]<br>Istrumenti di ratificazione depositati dalla Svizzera il 20 agosto 1982<br>Entrata in vigore per la Svizzera il 2 dicembre 1983
+Convenzione<br>sul divieto o la limitazione dell’impiego di talune armi classiche<br>che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato[^1]
 
-(Stato 10 maggio 2017)
+Conchiusa a Ginevra il 10 ottobre 1980<br>Approvata dall’Assemblea federale il 19 marzo 1982[^2]<br>Istrumenti di ratificazione depositati dalla Svizzera il 20 agosto 1982<br>Entrata in vigore per la Svizzera il 2 dicembre 1983
+
+(Stato 4 ottobre 2022)
 
 Le Alte Parti contraenti,
 
-ricordando che ogni Stato ha il dovere, in conformità della Carta delle Nazioni Unite[^4], di astenersi nelle sue relazioni internazionali dal fare ricorso alla minaccia o all’impiego della forza, sia contro la sovranità, l’integrità territoriale o l’indipendenza politica di qualsiasi Stato, che in qualsiasi altro modo incompatibile con gli scopi delle Nazioni Unite;
+ricordando che ogni Stato ha il dovere, in conformità della Carta delle Nazioni Unite[^3], di astenersi nelle sue relazioni internazionali dal fare ricorso alla minaccia o all’impiego della forza, sia contro la sovranità, l’integrità territoriale o l’indipendenza politica di qualsiasi Stato, che in qualsiasi altro modo incompatibile con gli scopi delle Nazioni Unite;
 
 ricordando inoltre il principio generale della protezione delle persone civili contro gli effetti delle ostilità;
 
@@ -47,9 +49,9 @@ tenuto inoltre presente che il Comitato del disarmo può decidere di esaminare l
 
 hanno convenuto quanto segue:
 
-###### Art. 1[^5] Campo d’applicazione
+###### Art. 1[^4] Campo d’applicazione
 
-<sup>1.</sup> La presente Convenzione e i Protocolli allegati si applicano nelle situazioni previste nell’articolo 2 comune alle Convenzioni di Ginevra del 12 agosto 1949[^6] relative alla protezione delle vittime della guerra, comprese le situazioni descritte nel paragrafo 4 dell’articolo 1 del Protocollo aggiuntivo I a dette Convenzioni[^7].
+<sup>1.</sup> La presente Convenzione e i Protocolli allegati si applicano nelle situazioni previste nell’articolo 2 comune alle Convenzioni di Ginevra del 12 agosto 1949[^5] relative alla protezione delle vittime della guerra, comprese le situazioni descritte nel paragrafo 4 dell’articolo 1 del Protocollo aggiuntivo I a dette Convenzioni[^6].
 
 <sup>2.</sup> La presente Convenzione e i Protocolli allegati si applicano, oltre che nelle situazioni previste nel paragrafo 1 del presente articolo, alle situazioni di cui all’articolo 3 comune alle Convenzioni di Ginevra del 12 agosto 1949. La presente Convenzione e i Protocolli allegati non si applicano alle situazioni di tensione e di disordini interni, quali sommosse, atti di violenza isolati e sporadici e altri atti di carattere analogo, che non sono conflitti armati.
 
@@ -97,7 +99,7 @@ La presente Convenzione sarà aperta alla firma di tutti gli Stati, nella sede d
 
 Le Alte Parti contraenti si impegnano a diffondere il più largamente possibile nei rispettivi paesi, in tempo di pace come in periodo di conflitto armato, la presente Convenzione e i Protocolli allegati di cui esse siano Parti e, in particolare, a includerne lo studio nei loro programmi d’istruzione militare, in modo che detti strumenti siano ben conosciuti dalle loro forze armate.
 
-###### Art. 7 Relazioni convenzionali a partire dall’entrata in vigore <br>della Convenzione
+###### Art. 7 Relazioni convenzionali a partire dall’entrata in vigore della Convenzione
 
 <sup>1.</sup> Se una delle parti di un conflitto non è legata da uno dei Protocolli allegati alla presente Convenzione, le parti legate dalla presente Convenzione e dal detto Protocollo allegato restano legate dai documenti in questione nei loro reciproci rapporti.
 
@@ -107,7 +109,7 @@ Le Alte Parti contraenti si impegnano a diffondere il più largamente possibile 
 
 <sup>4.</sup>
 
-La presente Convenzione e i Protocolli allegati dai quali un’Alta Parte contraente è legata si applicano a qualsiasi conflitto armato contro la detta Parte contraente del tipo indicato nel paragrafo 4 dell’articolo 1 del I Protocollo aggiuntivo alle Convenzione di Ginevra del 12 agosto 1949[^8] relativo alla protezione delle vittime della guerra:
+La presente Convenzione e i Protocolli allegati dai quali un’Alta Parte contraente è legata si applicano a qualsiasi conflitto armato contro la detta Parte contraente del tipo indicato nel paragrafo 4 dell’articolo 1 del I Protocollo aggiuntivo alle Convenzione di Ginevra del 12 agosto 1949[^7] relativo alla protezione delle vittime della guerra:
 
 - a) quando l’Alta Parte contraente è anche parte del I Protocollo aggiuntivo, e una autorità del tipo indicato nel paragrafo 3 dell’articolo 96 di detto Protocollo si sia impegnata ad applicare le Convenzioni di Ginevra e il I Protocollo aggiuntivo conformemente al paragrafo 3 dell’articolo 96 di detto Protocollo, e si impegni ad applicare, per ciò che riguarda il conflitto in questione, la presente Convenzione e i Protocolli allegati pertinenti, o
 - b)
@@ -168,13 +170,13 @@ Protocollo I
 
 Protocollo II
 
-# Protocollo sul divieto o la limitazione dell’impiego di mine, <br>trappole e altri dispositivi, nella versione modificata il <br>3 maggio 1996[^9]
+# Protocollo sul divieto o la limitazione dell’impiego di mine, trappole e altri dispositivi, nella versione modificata il 3 maggio 1996[^8]
 
 ###### Art. 1 Campo d’applicazione
 
 <sup>1.</sup> Il presente Protocollo riguarda l’impiego terrestre di mine, trappole e altri dispositivi che sono di seguito definiti, comprese le mine posate per vietare l’accesso alle spiagge o l’attraversamento di vie navigabili o di corsi d’acqua, ma non si applica alle mine antinavi impiegate sul mare o nelle vie navigabili interne.
 
-<sup>2.</sup> Il presente Protocollo si applica, oltre alle situazioni di cui all’articolo 1 della presente Convenzione, alle situazioni di cui all’articolo 3 comune alle Convenzioni di Ginevra del 12 agosto 1949[^10]. Il presente Protocollo non si applica alle situazioni di tensione e di disordini interni, quali sommosse, atti di violenza isolati e sporadici e altri atti di carattere analogo, che non sono conflitti armati.
+<sup>2.</sup> Il presente Protocollo si applica, oltre alle situazioni di cui all’articolo 1 della presente Convenzione, alle situazioni di cui all’articolo 3 comune alle Convenzioni di Ginevra del 12 agosto 1949[^9]. Il presente Protocollo non si applica alle situazioni di tensione e di disordini interni, quali sommosse, atti di violenza isolati e sporadici e altri atti di carattere analogo, che non sono conflitti armati.
 
 <sup>3.</sup> Nel caso di conflitti armati che non hanno un carattere internazionale e si verificano sul territorio di una delle Alte Parti contraenti, ogni parte del conflitto è tenuta ad applicare i divieti e le restrizioni previsti dal presente Protocollo.
 
@@ -204,7 +206,7 @@ Ai fini del presente Protocollo, si intende:
 - 14. Per «dispositivo antimanipolazione», un dispositivo destinato a proteggere una mina e che fa parte, è collegato, fissato o posto sotto di essa, ed è attivato in caso di tentativo di manipolazione della mina.
 - 15. Per «trasferimento», oltre al ritiro materiale delle mine dal territorio di uno Stato o alla loro introduzione materiale in quello di un altro Stato, il trasferimento del diritto di proprietà e del controllo su queste mine, ma non la cessione di un territorio sul quale sono state posate mine.
 
-###### Art. 3 Restrizioni generali circa l’impiego di mine, trappole e altri <br>dispositivi
+###### Art. 3 Restrizioni generali circa l’impiego di mine, trappole e altri dispositivi
 
 <sup>1.</sup>
 
@@ -334,7 +336,7 @@ Alfine di realizzare gli obiettivi del presente Protocollo, ogni Alta Parte cont
 
 Contemporaneamente, forniscono, ognuna all’altra o alle altri parti del conflitto come pure al Segretario generale dell’Organizzazione delle Nazioni Unite, tutte le informazioni in loro possesso riguardanti i campi minati, le zone minate, mine, trappole e altri dispositivi che hanno posato in zone che non sono più sotto il loro controllo; nel caso in cui le forze di una parte del conflitto si trovino in un territorio di una parte avversa è tuttavia inteso che, secondo il principio di reciprocità, ognuna delle parti può non fornire queste informazioni al Segretario generale e all’altra parte, qualora l’esigano interessi di sicurezza, finché nessuna delle parti si trovi più nel territorio dell’altra. In quest’ultimo caso, le informazioni mantenute segrete devono essere comunicate non appena questi interessi di sicurezza lo consentano. Per quanto possibile, le parti del conflitto si sforzano, per mutuo accordo, di comunicare queste informazioni il più presto possibile, in modo compatibile con gli interessi di sicurezza di ciascuna di esse.
 
-<sup>3.</sup> Il presente articolo si applica senza pregiudicare le disposizioni degli articoli 10 <br>e 12 del presente Protocollo.
+<sup>3.</sup> Il presente articolo si applica senza pregiudicare le disposizioni degli articoli 10 e 12 del presente Protocollo.
 
 ###### Art. 10 Rimozione di campi minati, zone minate, mine, trappole e altri dispositivi e cooperazione internazionale a tale scopo
 
@@ -407,7 +409,7 @@ Contemporaneamente, forniscono, ognuna all’altra o alle altri parti del confli
   Il presente paragrafo si applica alle seguenti missioni, qualora esse non siano oggetto dei paragrafi 2–4 del presente articolo, se svolgono compiti in una zona di conflitto o se portano assistenza alle vittime di un conflitto:
   - i) ogni missione a carattere umanitario di una società nazionale della Croce Rossa o della Mezzaluna Rossa o della Federazione internazionale di queste società;
   - ii) ogni missione di un’organizzazione imparziale a carattere umanitario, compresa ogni missione di sminamento imparziale a carattere umanitario;
-  - iii) ogni missione d’inchiesta costituita in applicazione delle disposizioni delle Convenzioni di Ginevra del 12 agosto 1949 o, se del caso, in applicazione dei Protocolli aggiuntivi[^11] a queste Convenzioni.
+  - iii) ogni missione d’inchiesta costituita in applicazione delle disposizioni delle Convenzioni di Ginevra del 12 agosto 1949 o, se del caso, in applicazione dei Protocolli aggiuntivi[^10] a queste Convenzioni.
 - b)
   Ogni Alta Parte contraente o ogni parte di un conflitto, se sollecitata dal capo di una missione cui si applica il presente paragrafo e per quanto possibile:
   - i) assicura al personale della missione la protezione di cui al paragrafo 2 comma b) i) del presente articolo;
@@ -515,7 +517,7 @@ Segnale di pericolo per le zone in cui sono state posate mine
 
 Protocollo III
 
-# Protocollo sul divieto o la limitazione dell’impiego di <br>armi incendiarie
+# Protocollo sul divieto o la limitazione dell’impiego di armi incendiarie
 
 ###### Art. 1 Definizioni
 
@@ -545,22 +547,31 @@ Ai fini del presente Protocollo:
 
 Protocollo IV
 
-# Protocollo relativo alle armi laser accecanti[^12]
+# Protocollo relativo alle armi laser accecanti[^11]
 
-**Art. 1**È vietato impiegare armi laser specificamente concepite in modo tale che la loro unica funzione di combattimento o una delle loro funzioni di combattimento sia di provocare la cecità permanente delle persone la cui vista non è protetta, ossia che guardano a occhio nudo o che portano lenti correttrici. Le Alte Parti contraenti non trasferiscono simili armi ad alcuno Stato né ad alcuna entità che non sia uno Stato.
+###### Art. 1
 
-**Art. 2**Nell’impiego dei sistemi laser, le Alte Parti contraenti prendono tutte le precauzioni possibili per evitare i casi di cecità permanente di persone la cui vista non è protetta. Simili precauzioni comprendono l’istruzione delle loro forze armate e altre misure pratiche.
+È vietato impiegare armi laser specificamente concepite in modo tale che la loro unica funzione di combattimento o una delle loro funzioni di combattimento sia di provocare la cecità permanente delle persone la cui vista non è protetta, ossia che guardano a occhio nudo o che portano lenti correttrici. Le Alte Parti contraenti non trasferiscono simili armi ad alcuno Stato né ad alcuna entità che non sia uno Stato.
 
-**Art. 3**La cecità in quanto effetto fortuito o collaterale dell’impiego militare legittimo di sistemi laser, compresi i sistemi laser utilizzati contro i dispositivi ottici, non è oggetto del divieto enunciato nel presente Protocollo.
+###### Art. 2
 
-**Art. 4**Ai fini del presente Protocollo, con «cecità permanente» si intende una perdita della vista irreversibile e non correggibile, che è gravemente invalidante senza alcuna prospettiva di recupero. Un’invalidità grave equivale a un’acuità visiva inferiore a 20/200, misurata ai due occhi con l’aiuto del test di Snellen.
+Nell’impiego dei sistemi laser, le Alte Parti contraenti prendono tutte le precauzioni possibili per evitare i casi di cecità permanente di persone la cui vista non è protetta. Simili precauzioni comprendono l’istruzione delle loro forze armate e altre misure pratiche.
+
+###### Art. 3
+
+La cecità in quanto effetto fortuito o collaterale dell’impiego militare legittimo di sistemi laser, compresi i sistemi laser utilizzati contro i dispositivi ottici, non è oggetto del divieto enunciato nel presente Protocollo.
+
+###### Art. 4
+
+Ai fini del presente Protocollo, con «cecità permanente» si intende una perdita della vista irreversibile e non correggibile, che è gravemente invalidante senza alcuna prospettiva di recupero. Un’invalidità grave equivale a un’acuità visiva inferiore a 20/200, misurata ai due occhi con l’aiuto del test di Snellen.
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 maggio 2017
+Campo d’applicazione il 4 ottobre 2022
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 9 agosto | 2017 | 9 febbraio | 2018 |
 | Albania | 28 agosto | 2002 A | 28 febbraio | 2003 |
 | Algeria <sup>a</sup> | 6 maggio | 2015 A | 6 novembre | 2015 |
 | Antigua e Barbuda <sup>a</sup> | 28 agosto | 2010 A | 23 febbraio | 2011 |
@@ -572,7 +583,7 @@ Campo d’applicazione il 10 maggio 2017
 | Bangladesh | 6 settembre | 2000 A | 6 marzo | 2001 |
 | Belarus | 23 giugno | 1982 | 2 dicembre | 1983 |
 | Belgio<sup>**</sup> | 7 febbraio | 1995 | 7 agosto | 1995 |
-| Benin<sup>a</sup> | 27 marzo | 1989 A | 27 settembre | 1989 |
+| Benin <sup>a</sup> | 27 marzo | 1989 A | 27 settembre | 1989 |
 | Bolivia | 21 settembre | 2001 A | 21 marzo | 2002 |
 | Bosnia e Erzegovina | 1° settembre | 1993 S | 6 marzo | 1992 |
 | Brasile | 3 ottobre | 1995 A | 3 aprile | 1996 |
@@ -584,7 +595,7 @@ Campo d’applicazione il 10 maggio 2017
 | Canada<sup>*</sup> | 24 giugno | 1994 | 24 dicembre | 1994 |
 | Capo Verde | 16 settembre | 1997 A | 16 marzo | 1998 |
 | Ceca, Repubblica | 22 febbraio | 1993 S | 1° gennaio | 1993 |
-| Cile<sup>a</sup> | 15 ottobre | 2003 | 15 aprile | 2004 |
+| Cile <sup>a</sup> | 15 ottobre | 2003 | 15 aprile | 2004 |
 | Cina<sup>*</sup> | 7 aprile | 1982 | 2 dicembre | 1983 |
 | Cipro<sup>* **</sup> | 12 dicembre | 1988 A | 12 giugno | 1989 |
 | Colombia | 6 marzo | 2000 A | 6 settembre | 2000 |
@@ -594,7 +605,7 @@ Campo d’applicazione il 10 maggio 2017
 | Croazia | 2 dicembre | 1993 S | 8 ottobre | 1991 |
 | Cuba | 2 marzo | 1987 | 2 settembre | 1987 |
 | Danimarca<sup>**</sup> | 7 luglio | 1982 | 2 dicembre | 1983 |
-| Dominicana, Repubblica | 24 giugno | 2010 | 21 dicembre | 2010 |
+| Dominicana, Repubblica | 24 giugno | 2010 A | 21 dicembre | 2010 |
 | Ecuador | 4 maggio | 1982 | 2 dicembre | 1983 |
 | El Salvador | 26 gennaio | 2000 A | 26 luglio | 2000 |
 | Emirati Arabi Uniti<sup>a</sup> | 26 febbraio | 2009 A | 26 agosto | 2009 |
@@ -630,8 +641,9 @@ Campo d’applicazione il 10 maggio 2017
 | Liechtenstein | 16 agosto | 1989 | 16 febbraio | 1990 |
 | Lituania <sup>a</sup> | 3 giugno | 1998 A | 3 dicembre | 1998 |
 | Lussemburgo | 21 maggio | 1996 | 21 novembre | 1996 |
-| Macedonia | 30 dicembre | 1996 S | 17 novembre | 1991 |
+| Macedonia del Nord | 30 dicembre | 1996 S | 17 novembre | 1991 |
 | Madagascar | 14 marzo | 2008 A | 14 settembre | 2008 |
+| Malawi <sup>c</sup> | 23 settembre | 2022 A | 23 marzo | 2023 |
 | Maldive <sup>a</sup> | 7 luglio | 2000 A | 7 marzo | 2001 |
 | Mali | 24 ottobre | 2001 A | 24 aprile | 2002 |
 | Malta | 26 giugno | 1995 A | 26 dicembre | 1995 |
@@ -686,22 +698,16 @@ Campo d’applicazione il 10 maggio 2017
 | Uzbekistan | 29 settembre | 1997 A | 29 marzo | 1998 |
 | Venezuela | 19 aprile | 2005 A | 19 ottobre | 2005 |
 | Zambia | 25 settembre | 2013 A | 25 marzo | 2014 |
-| * Riserve e dichiarazioni.** ObiezioniLe riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Questo Stato non si ritiene legato dal Prot. II. |  |  |  |  |
-| <sup>b</sup> Questo Stato non si ritiene legato dal Prot. I. |  |  |  |  |
-| <sup>c</sup> Questo Stato non si ritiene legato dal Prot. III. |  |  |  |  |
-| <sup>d</sup> Al Regno in Europa. |  |  |  |  |
-| <sup>e</sup> Questo Stato ha accettato il Prot. III con effetto dal 21 lug. 2009. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato non si ritiene legato dal Prot. II.<sup>b</sup> Questo Stato non si ritiene legato dal Prot. I.<sup>c</sup> Questo Stato non si ritiene legato dal Prot. III.<sup>d</sup> Al Regno in Europa.<sup>e</sup> Questo Stato ha accettato il Prot. III con effetto dal 21 lug. 2009. |  |  |  |  |
 
-[^1]: RU 1983 1499; FF 1981 III 253 Dal testo originale francese.
-[^2]: Le mod. del 13 ott. 1995 (RS 0.515.091.1; RU 2003 4087), del 3 mag. 1996 (RS 0.515.091.2; RU 2004 341) e del 21 dic. 2001 (RS 0.515.091.3; RU 2004 3953) sono introdotte nel presente testo. Esse sono in vigore unicamente nei rapporti con gli Stati che vi hanno aderito. Vedi dunque i relativi campi d’applicazione.
-[^3]: RU 1983 1497
-[^4]: RS 0.120
-[^5]: Nuovo testo giusta l’em. del 21 dic. 2001, approvato dall’AF il 15 dic. 2003 ed entrato in vigore per la Svizzera il 19 lug. 2004 (RU 2004 3953 3951; FF 2003 3045).
-[^6]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^1]: Le mod. del 13 ott. 1995 (RS 0.515.091.1; RU 2003 4087), del 3 mag. 1996 (RS 0.515.091.2; RU 2004 341) e del 21 dic. 2001 (RS 0.515.091.3; RU 2004 3953) sono introdotte nel presente testo. Esse sono in vigore unicamente nei rapporti con gli Stati che vi hanno aderito. Vedi dunque i relativi campi d’applicazione.
+[^2]: RU 1983 1497
+[^3]: RS 0.120
+[^4]: Nuovo testo giusta l’em. del 21 dic. 2001, approvato dall’AF il 15 dic. 2003 ed entrato in vigore per la Svizzera il 19 lug. 2004 (RU 2004 3953 3951; FF 2003 3045).
+[^5]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^6]: RS 0.518.521
 [^7]: RS 0.518.521
-[^8]: RS 0.518.521
-[^9]: Nuovo testo giusta l’art. 1 del Prot. aggiuntivo concluso il 3 mag. 1996, approvato dall’AF l’8 dic. 1997 ed entrato in vigore per la Svizzera il 3 dic. 1998 (RU 2004 341, 2003 4085; FF 1997 IV 1).
-[^10]: RS 0.518.12, 0.518.23, 0.518.42 e 0.518.51
-[^11]: RS 0.518.521, 0.518.522
-[^12]: Introdotto dell’art. 1 del Prot. aggiuntivo concluso il 13 ott. 1995, approvato dall’AF l’8 dic. 1997 ed entrato in vigore per la Svizzera il 24 set. 1998 (RU 2003 4087 4085; FF 1997 IV 1).
+[^8]: Nuovo testo giusta l’art. 1 del Prot. aggiuntivo concluso il 3 mag. 1996, approvato dall’AF l’8 dic. 1997 ed entrato in vigore per la Svizzera il 3 dic. 1998 (RU 2004 341, 2003 4085; FF 1997 IV 1).
+[^9]: RS 0.518.12, 0.518.23, 0.518.42 e 0.518.51
+[^10]: RS 0.518.521, 0.518.522
+[^11]: Introdotto dell’art. 1 del Prot. aggiuntivo concluso il 13 ott. 1995, approvato dall’AF l’8 dic. 1997 ed entrato in vigore per la Svizzera il 24 set. 1998 (RU 2003 4087 4085; FF 1997 IV 1).
