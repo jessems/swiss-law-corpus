@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV)"
 lang: "de"
-version: "2017-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20170510/de/xml/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20170510-de-xml-1.xml"
+version: "2022-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20221004/de/xml/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20221004-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 AS **1983** 1499; BBl **1981** III 301
 
-Übersetzung*[^1]*
+Übersetzung
 
-Übereinkommen <br>über das Verbot oder die Beschränkung des Einsatzes <br>bestimmter konventioneller Waffen, die übermässige <br>Leiden verursachen oder unterschiedslos wirken können**<sup>[^2]</sup>**
+Übereinkommen <br>über das Verbot oder die Beschränkung des Einsatzes <br>bestimmter konventioneller Waffen, die übermässige <br>Leiden verursachen oder unterschiedslos wirken können<sup>[^1]</sup>
 
-Abgeschlossen in Genf am 10. Oktober 1980 <br>Von der Bundesversammlung genehmigt am 19. März 1982[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982 <br>In Kraft getreten für die Schweiz am 2. Dezember 1983
+Abgeschlossen in Genf am 10. Oktober 1980 <br>Von der Bundesversammlung genehmigt am 19. März 1982[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982 <br>In Kraft getreten für die Schweiz am 2. Dezember 1983
 
-(Stand am 10. Mai 2017)
+(Stand am 4. Oktober 2022)
 
 Die Hohen Vertragsparteien,
 
-eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen[^4] die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt zu unterlassen,
+eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen[^3] die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt zu unterlassen,
 
 sowie eingedenk des allgemeinen Grundsatzes des Schutzes der Zivilbevölkerung vor den Auswirkungen von Feindseligkeiten,
 
@@ -49,21 +49,21 @@ sowie im Hinblick darauf, dass der Abrüstungsausschuss beschliessen könnte, di
 
 sind wie folgt übereingekommen:
 
-###### Art. 1[^5] Anwendungsbereich
+###### Art. 1[^4] Anwendungsbereich
 
-<sup>1.</sup> Dieses Übereinkommen und die dazugehörigen Protokolle finden in den Situationen Anwendung, die in dem den Genfer Abkommen vom 12. August 1949[^6] zum Schutz der Kriegsopfer gemeinsamen Artikel 2 bezeichnet sind, einschliesslich jeder in Artikel 1 Absatz 4 des Zusatzprotokolls I zu diesen Abkommen[^7] beschriebenen Situation.
+<sup>1.</sup> Dieses Übereinkommen und die dazugehörigen Protokolle finden in den Situationen Anwendung, die in dem den Genfer Abkommen vom 12. August 1949[^5] zum Schutz der Kriegsopfer gemeinsamen Artikel 2 bezeichnet sind, einschliesslich jeder in Artikel 1 Absatz 4 des Zusatzprotokolls I zu diesen Abkommen[^6] beschriebenen Situation.
 
 <sup>2.</sup> Dieses Übereinkommen und die dazugehörigen Protokolle finden neben den in Absatz 1 bezeichneten Situationen auch auf die in dem den Genfer Abkommen vom 12. August 1949 gemeinsamen Artikel 3 bezeichneten Situationen Anwendung. Dieses Übereinkommen und die dazugehörigen Protokolle finden keine Anwendung auf Situationen innerer Unruhen und Spannungen wie Tumulte, vereinzelt und sporadisch auftretende Gewalttaten und sonstige Handlungen ähnlicher Art, die nicht als bewaffnete Konflikte gelten.
 
 <sup>3.</sup> Im Fall eines bewaffneten Konflikts, der keinen internationalen Charakter hat und sich im Hoheitsgebiet einer der Hohen Vertragsparteien ereignet, ist jede der am Konflikt beteiligten Parteien verpflichtet, die Verbote und Beschränkungen dieses Übereinkommens und der dazugehörigen Protokolle anzuwenden.
 
-4. Dieses Übereinkommen oder die dazugehörigen Protokolle dürfen nicht zur Beeinträchtigung der Souveränität eines Staates oder der Verantwortung der Regierung herangezogen werden, mit allen rechtmässigen Mitteln die öffentliche Ordnung im Staat aufrechtzuerhalten oder wiederherzustellen oder die nationale Einheit und territoriale Unversehrtheit des Staates zu verteidigen.
+<sup>4.</sup> Dieses Übereinkommen oder die dazugehörigen Protokolle dürfen nicht zur Beeinträchtigung der Souveränität eines Staates oder der Verantwortung der Regierung herangezogen werden, mit allen rechtmässigen Mitteln die öffentliche Ordnung im Staat aufrechtzuerhalten oder wiederherzustellen oder die nationale Einheit und territoriale Unversehrtheit des Staates zu verteidigen.
 
-5. Dieses Übereinkommen oder die dazugehörigen Protokolle dürfen nicht zur Rechtfertigung einer wie auch immer begründeten unmittelbaren oder mittelbaren Einmischung in den bewaffneten Konflikt oder in die inneren oder äusseren Angelegenheiten der Hohen Vertragspartei herangezogen werden, in deren Hoheitsgebiet dieser Konflikt stattfindet.
+<sup>5.</sup> Dieses Übereinkommen oder die dazugehörigen Protokolle dürfen nicht zur Rechtfertigung einer wie auch immer begründeten unmittelbaren oder mittelbaren Einmischung in den bewaffneten Konflikt oder in die inneren oder äusseren Angelegenheiten der Hohen Vertragspartei herangezogen werden, in deren Hoheitsgebiet dieser Konflikt stattfindet.
 
-6. Die Anwendung dieses Übereinkommens und der dazugehörigen Protokolle auf die an einem Konflikt beteiligten Parteien, die nicht Hohe Vertragsparteien sind, welche das vorliegende Übereinkommen oder die dazugehörigen Protokolle angenommen haben, ändert weder ausdrücklich noch stillschweigend ihre Rechtsstellung oder die Rechtsstellung eines umstrittenen Gebiets.
+<sup>6.</sup> Die Anwendung dieses Übereinkommens und der dazugehörigen Protokolle auf die an einem Konflikt beteiligten Parteien, die nicht Hohe Vertragsparteien sind, welche das vorliegende Übereinkommen oder die dazugehörigen Protokolle angenommen haben, ändert weder ausdrücklich noch stillschweigend ihre Rechtsstellung oder die Rechtsstellung eines umstrittenen Gebiets.
 
-7. Die Absätze 2 bis 6 berühren nicht nach dem 1. Januar 2002 angenommene Zusatzprotokolle, die hinsichtlich ihres Anwendungsbereichs die Absätze 2–6 übernehmen, ausschliessen oder ändern können.
+<sup>7.</sup> Die Absätze 2 bis 6 berühren nicht nach dem 1. Januar 2002 angenommene Zusatzprotokolle, die hinsichtlich ihres Anwendungsbereichs die Absätze 2–6 übernehmen, ausschliessen oder ändern können.
 
 ###### Art. 2 Verhältnis zu anderen internationalen Übereinkünften
 
@@ -107,7 +107,7 @@ Die Hohen Vertragsparteien verpflichten sich, in Friedenszeiten wie in Zeiten ei
 
 <sup>3.</sup> Der Depositar unterrichtet die beteiligten Hohen Vertragsparteien sofort von jeder nach Absatz 2 eingegangenen Notifikation.
 
-<sup>4.</sup> Dieses Übereinkommen und die dazugehörigen Protokolle, durch die eine Hohe Vertragspartei gebunden ist, gelten in Bezug auf einen gegen diese Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 des Zusatzprotokolls I zu den Genfer Abkommen vom 12. August 1949[^8] zum Schutz der Kriegsopfer erwähnten Art,
+<sup>4.</sup> Dieses Übereinkommen und die dazugehörigen Protokolle, durch die eine Hohe Vertragspartei gebunden ist, gelten in Bezug auf einen gegen diese Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 des Zusatzprotokolls I zu den Genfer Abkommen vom 12. August 1949[^7] zum Schutz der Kriegsopfer erwähnten Art,
 
 - a) wenn die Hohe Vertragspartei auch Vertragspartei des Zusatzprotokolls I ist und ein in Artikel 96 Absatz 3 jenes Protokolls bezeichnetes Organ sich verpflichtet hat, die Genfer Abkommen und das Zusatzprotokoll I nach Artikel 96 Absatz 3 jenes Protokolls anzuwenden, und sich verpflichtet, dieses Übereinkommen und die einschlägigen dazugehörigen Protokolle in Bezug auf den betreffenden Konflikt anzuwenden, oder
 - b)
@@ -166,13 +166,13 @@ Es ist verboten, eine Waffe zu verwenden, deren Hauptwirkung darin besteht, durc
 
 Protokoll II
 
-# Protokoll <br>über das Verbot oder die Beschränkung des Einsatzes <br>von Minen, Sprengfallen und anderen Vorrichtungen in der am <br>3. Mai 1996 geänderten Fassung<sup>[^9]</sup>
+# Protokoll <br>über das Verbot oder die Beschränkung des Einsatzes <br>von Minen, Sprengfallen und anderen Vorrichtungen in der am <br>3. Mai 1996 geänderten Fassung<sup>[^8]</sup>
 
 ###### Art. 1 Anwendungsbereich
 
 <sup>1.</sup> Dieses Protokoll bezieht sich auf den Einsatz zu Land der hierin definierten Minen, Sprengfallen und anderen Vorrichtungen, einschliesslich der zum Sperren von Stränden, Gewässer- oder Flussübergängen gelegten Minen; es findet jedoch keine Anwendung auf den Einsatz von Minen gegen Schiffe auf See oder auf Binnenwasserstrassen.
 
-<sup>2.</sup> Dieses Protokoll findet neben den in Artikel 1 des Übereinkommens bezeichneten Situationen auf die in dem den Genfer Abkommen vom 12. August 1949[^10] gemeinsamen Artikel 3 bezeichneten Situationen Anwendung. Es findet keine Anwendung auf Situationen innerer Unruhen und Spannungen wie Tumulte, vereinzelt und sporadisch auftretende Gewalttaten und sonstige Handlungen ähnlicher Art, die nicht als bewaffnete Konflikte gelten.
+<sup>2.</sup> Dieses Protokoll findet neben den in Artikel 1 des Übereinkommens bezeichneten Situationen auf die in dem den Genfer Abkommen vom 12. August 1949[^9] gemeinsamen Artikel 3 bezeichneten Situationen Anwendung. Es findet keine Anwendung auf Situationen innerer Unruhen und Spannungen wie Tumulte, vereinzelt und sporadisch auftretende Gewalttaten und sonstige Handlungen ähnlicher Art, die nicht als bewaffnete Konflikte gelten.
 
 <sup>3.</sup> Im Fall eines bewaffneten Konflikts, der keinen internationalen Charakter hat und sich im Hoheitsgebiet einer der Hohen Vertragsparteien ereignet, ist jede der am Konflikt beteiligten Parteien verpflichtet, die Verbote und Beschränkungen dieses Protokolls anzuwenden.
 
@@ -383,7 +383,7 @@ Es ist verboten, Anti-Personenminen einzusetzen, die im Sinne von Ziffer 2 des T
   - i) jede humanitäre Mission einer nationalen Gesellschaft des Roten Kreuzes
   - oder des Roten Halbmonds oder deren Internationaler Föderation,
   - ii) jede Mission einer unparteiischen humanitären Organisation, einschliesslich jeder unparteiischen humanitären Minenräummission, und
-  - iii) jede nach den Genfer Abkommen vom 12. August 1949 und, soweit anwendbar, deren Zusatzprotokollen[^11] eingesetzte Untersuchungsmission.
+  - iii) jede nach den Genfer Abkommen vom 12. August 1949 und, soweit anwendbar, deren Zusatzprotokollen[^10] eingesetzte Untersuchungsmission.
 - b) Jede Hohe Vertragspartei oder an einem Konflikt beteiligte Partei wird, falls sie vom Leiter einer Mission, auf die dieser Absatz Anwendung findet, darum ersucht wird, soweit dies praktisch möglich ist,
   - i) dem Personal der Mission den Schutz nach Absatz 2 Buchstabe b Ziffer i gewähren und
   - ii) die Massnahmen nach Absatz 3 Buchstabe b Ziffer ii treffen.
@@ -516,7 +516,7 @@ Im Sinne dieses Protokolls
 
 Protokoll IV
 
-# Protokoll über blindmachende Laserwaffen[^12]
+# Protokoll über blindmachende Laserwaffen[^11]
 
 ###### Art. 1
 
@@ -534,10 +534,11 @@ Erblindung als Neben- oder Begleitwirkung des rechtmässigen militärischen Eins
 
 Im Sinne dieses Protokolls bedeutet «dauerhafte Erblindung» den unumkehrbaren und nicht korrigierbaren Verlust des Sehvermögens, der ohne Aussicht auf Wiederherstellung schwer behindert. Eine schwere Behinderung liegt vor bei einer unter Verwendung beider Augen gemessenen Sehschärfe von weniger als 20/200 Snellen.
 
-Geltungsbereich am 10. Mai 2017
+Geltungsbereich am 4. Oktober 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br> Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 9. August | 2017 | 9. Februar | 2018 |
 | Albanien | 28. August | 2002 B | 28. Februar | 2003 |
 | Algerien <sup>a</sup> | 6. Mai | 2015 B | 6. November | 2015 |
 | Antiqua und Barbuda <sup>a</sup> | 23. August | 2010 | 23. Februar | 2011 |
@@ -560,7 +561,7 @@ Geltungsbereich am 10. Mai 2017
 | Côte d’Ivoire <sup>b</sup> <sup>c</sup> | 25. Mai | 2016 | 25. November | 2016 |
 | Dänemark** | 7. Juli | 1982 | 2. Dezember | 1983 |
 | Deutschland** | 25. November | 1992 | 25. Mai | 1993 |
-| Dominikanische Republik | 21. Juni | 2010 | 21. Dezember | 2010 |
+| Dominikanische Republik <sup>a</sup> | 21. Juni | 2010 | 21. Dezember | 2010 |
 | Dschibuti | 29. Juli | 1996 B | 29. Januar | 1997 |
 | Ecuador | 4. Mai | 1982 | 2. Dezember | 1983 |
 | El Salvador | 26. Januar | 2000 B | 26. Juli | 2000 |
@@ -604,12 +605,12 @@ Geltungsbereich am 10. Mai 2017
 | Litauen <sup>a</sup> | 3. Juni | 1998 B | 3. Dezember | 1998 |
 | Luxemburg | 21. Mai | 1996 | 21. November | 1996 |
 | Madagaskar | 14. März | 2008 B | 14. September | 2008 |
+| Malawi <sup>c</sup> | 23. September | 2022 B | 23. März | 2023 |
 | Malediven <sup>a</sup> | 7. September | 2000 B | 7. März | 2001 |
 | Mali | 24. Oktober | 2001 B | 24. April | 2002 |
 | Malta | 26. Juni | 1995 B | 26. Dezember | 1995 |
 | Marokko <sup>b</sup> <sup>c</sup> | 19. März | 2002 | 19. September | 2002 |
 | Mauritius | 6. Mai | 1996 B | 6. November | 1996 |
-| Mazedonien | 30. Dezember | 1996 N | 17. November | 1991 |
 | Mexiko | 11. Februar | 1982 | 2. Dezember | 1983 |
 | Moldau | 8. September | 2000 B | 8. März | 2001 |
 | Monaco <sup>a</sup> <sup>c</sup> | 12. August | 1997 B | 12. Februar | 1998 |
@@ -621,6 +622,7 @@ Geltungsbereich am 10. Mai 2017
 | Niederlande* ** <sup>d</sup> | 18. Juni | 1987 | 18. Dezember | 1987 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 28. April | 2014 | 28. April | 2014 |
 | Niger | 10. November | 1992 B | 10. Mai | 1993 |
+| Nordmazedonien | 30. Dezember | 1996 N | 17. November | 1991 |
 | Norwegen** | 7. Juni | 1983 | 7. Dezember | 1983 |
 | Österreich** | 14. März | 1983 | 2. Dezember | 1983 |
 | Pakistan | 1. April | 1985 | 1. Oktober | 1985 |
@@ -663,17 +665,16 @@ Geltungsbereich am 10. Mai 2017
 | Vereinigte Staaten* <sup>e</sup> | 24. März | 1995 | 24. September | 1995 |
 | Vereinigtes Königreich* ** | 13. Februar | 1995 | 13. August | 1995 |
 | Zypern* ** | 12. Dezember | 1988 B | 12. Juni | 1989 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll II gebunden zu sein, nicht gegeben.<sup>b</sup> Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein, nicht gegeben.<sup>c</sup> Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll III gebunden zu sein, nicht gegeben.<sup>d</sup> Für das Königreich in Europa.<sup>e</sup> Dieser Staat hat das Protokoll III mit Wirkung am 21. Juli 2009 angenommen. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll II gebunden zu sein, nicht gegeben.<sup>b</sup> Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein, nicht gegeben.<sup>c</sup> Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll III gebunden zu sein, nicht gegeben.<sup>d</sup> Für das Königreich in Europa.<sup>e</sup> Dieser Staat hat das Protokoll III mit Wirkung am 21. Juli 2009 angenommen. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Die Änd. vom 13. Okt. 1995 (SR 0.515.091.1; AS 2003 4087), 3. Mai 1996 (SR 0.515.091.2; AS 2004 341) und 21. Dez. 2001 (SR 0.515.091.3; AS 2004 3953) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihre eigenen Geltungsbereiche.
-[^3]: AS 1983 1497
-[^4]: SR 0.120
-[^5]: Fassung gemäss Beschluss vom 21. Dez. 2001, von der BVers genehmigt am 15. Dez. 2003 und in Kraft getreten für die Schweiz am 19. Juli 2004 (AS 2004 3953 3951; BBl 2003 3575).
-[^6]: SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^1]: Die Änd. vom 13. Okt. 1995 (SR 0.515.091.1; AS 2003 4087), 3. Mai 1996 (SR 0.515.091.2; AS 2004 341) und 21. Dez. 2001 (SR 0.515.091.3; AS 2004 3953) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihre eigenen Geltungsbereiche.
+[^2]: AS 1983 1497
+[^3]: SR 0.120
+[^4]: Fassung gemäss Beschluss vom 21. Dez. 2001, von der BVers genehmigt am 15. Dez. 2003 und in Kraft getreten für die Schweiz am 19. Juli 2004 (AS 2004 3953 3951; BBl 2003 3575).
+[^5]: SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^6]: SR 0.518.521
 [^7]: SR 0.518.521
-[^8]: SR 0.518.521
-[^9]: Fassung gemäss Art. 1 des Beschlusses vom 3. Mai 1996, von der BVers genehmigt am 8. Dez. 1997 und in Kraft getreten für die Schweiz am 3. Dez. 1998 (AS 2004 341, 2003 4085; BBl 1997 IV 1).
-[^10]: SR 0.518.12, 0.518.23, 0.518.42 und 0.518.51
-[^11]: SR 0.518.521, 0.518.522
-[^12]: Eingefügt durch Art. 1 des Beschlusses vom 13. Okt. 1995, von der BVers genehmigt am 8. Dez. 1997 und in Kraft getreten für die Schweiz am am 24. Sept. 1998 (AS 2003 4087 4085; BBl 1997 IV 1). Vgl. jedoch den Geltungsbereich in SR 0.515.091.1.
+[^8]: Fassung gemäss Art. 1 des Beschlusses vom 3. Mai 1996, von der BVers genehmigt am 8. Dez. 1997 und in Kraft getreten für die Schweiz am 3. Dez. 1998 (AS 2004 341, 2003 4085; BBl 1997 IV 1).
+[^9]: SR 0.518.12, 0.518.23, 0.518.42 und 0.518.51
+[^10]: SR 0.518.521, 0.518.522
+[^11]: Eingefügt durch Art. 1 des Beschlusses vom 13. Okt. 1995, von der BVers genehmigt am 8. Dez. 1997 und in Kraft getreten für die Schweiz am am 24. Sept. 1998 (AS 2003 4087 4085; BBl 1997 IV 1). Vgl. jedoch den Geltungsbereich in SR 0.515.091.1.
