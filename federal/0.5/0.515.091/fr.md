@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (avec prot. I à IV)"
 lang: "fr"
-version: "2017-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20170510/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20170510-fr-xml-1.xml"
+version: "2022-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20221004/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20221004-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -17,19 +17,13 @@ Texte original
 
 Convention<br>sur l’interdiction ou la limitation de l’emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination[^1]
 
-Conclue à Genève le 10 octobre 1980
+Conclue à Genève le 10 octobre 1980<br>Approuvée par l’Assemblée fédérale le 19 mars 1982[^2]<br>Instrument de ratification déposé par la Suisse le 20 août 1982<br>Entrée en vigueur pour la Suisse le 2 décembre 1983
 
-Approuvée par l’Assemblée fédérale le 19 mars 1982[^2]
-
-Instrument de ratification déposé par la Suisse le 20 août 1982
-
-Entrée en vigueur pour la Suisse le 2 décembre 1983
-
-(Etat le 10 mai 2017)
+(État le 4 octobre 2022)
 
 Les Hautes Parties contractantes,
 
-rappelant que tout Etat a le devoir, conformément à la Charte des Nations Unies[^3], de s’abstenir dans ses relations internationales de recourir à la menace ou à l’emploi de la force, soit contre la souveraineté, l’intégrité territoriale ou l’indépendance politique de tout Etat, soit de toute autre manière incompatible avec les buts des Nations Unies,
+rappelant que tout État a le devoir, conformément à la Charte des Nations Unies[^3], de s’abstenir dans ses relations internationales de recourir à la menace ou à l’emploi de la force, soit contre la souveraineté, l’intégrité territoriale ou l’indépendance politique de tout État, soit de toute autre manière incompatible avec les buts des Nations Unies,
 
 rappelant en outre le principe général de la protection des personnes civiles contre les effets des hostilités,
 
@@ -39,7 +33,7 @@ rappelant aussi qu’il est interdit d’utiliser des méthodes ou moyens de gue
 
 confirmant leur détermination selon laquelle, dans les cas non prévus par la présente Convention et les Protocoles y annexés ou par d’autres accords internationaux, les personnes civiles et les combattants restent à tout moment sous la sauvegarde et sous l’empire des principes du droit des gens, tels qu’ils résultent des usages établis, des principes de l’humanité et des exigences de la conscience publique,
 
-désirant contribuer à la détente internationale, à la cessation de la course aux armements et à l’instauration de la confiance entre les Etats et, partant, à la réalisation des aspirations de tous les peuples à vivre en paix,
+désirant contribuer à la détente internationale, à la cessation de la course aux armements et à l’instauration de la confiance entre les États et, partant, à la réalisation des aspirations de tous les peuples à vivre en paix,
 
 reconnaissant qu’il importe de poursuivre tous les efforts dans la voie du désarmement général et complet sous un contrôle international strict et efficace,
 
@@ -47,7 +41,7 @@ réaffirmant la nécessité de poursuivre la codification et le développement p
 
 souhaitant interdire ou limiter davantage l’emploi de certaines armes classiques et estimant que les résultats positifs obtenus dans ce domaine pourraient faciliter les principaux pourparlers sur le désarmement en vue de mettre fin à la production, au stockage et à la prolifération de ces armes,
 
-soulignant l’intérêt qu’il y a à ce que tous les Etats, et particulièrement les Etats militairement importants, deviennent parties à la présente Convention et aux Protocoles y annexés,
+soulignant l’intérêt qu’il y a à ce que tous les États, et particulièrement les États militairement importants, deviennent parties à la présente Convention et aux Protocoles y annexés,
 
 donsidérant que l’Assemblée générale des Nations Unies et la Commission des Nations Unies pour le désarmement peuvent décider d’examiner la question d’un élargissement possible de la portée des interdictions et des limitations contenues dans la présente Convention et les Protocoles y annexés,
 
@@ -63,7 +57,7 @@ sont convenus de ce qui suit:
 
 <sup>3.</sup> Dans le cas de conflits armés qui ne revêtent pas un caractère international et se produisent sur le territoire de l’une des Hautes Parties contractantes, chaque partie au conflit est tenue d’appliquer les interdictions et restrictions prévues par la présente Convention et les Protocoles y annexés.
 
-<sup>4.</sup> Aucune disposition de la présente Convention ou des Protocoles y annexés n’est invoquée pour porter atteinte à la souveraineté d’un Etat ou à la responsabilité qu’a le gouvernement, par tous les moyens légitimes, de maintenir ou de rétablir l’ordre public dans l’Etat ou de défendre l’unité nationale et l’intégrité territoriale de l’Etat.
+<sup>4.</sup> Aucune disposition de la présente Convention ou des Protocoles y annexés n’est invoquée pour porter atteinte à la souveraineté d’un État ou à la responsabilité qu’a le gouvernement, par tous les moyens légitimes, de maintenir ou de rétablir l’ordre public dans l’État ou de défendre l’unité nationale et l’intégrité territoriale de l’État.
 
 <sup>5.</sup> Aucune disposition de la présente Convention ou des Protocoles y annexés n’est invoquée pour justifier une intervention, directe ou indirecte, pour quelque raison que ce soit, dans le conflit armé ou dans les affaires intérieures ou extérieures de la Haute Partie contractante sur le territoire de laquelle ce conflit se produit.
 
@@ -77,17 +71,17 @@ Aucune disposition de la présente Convention ou des Protocoles y annexés ne se
 
 ###### Art. 3 Signature
 
-La présente Convention sera ouverte à la signature de tous les Etats, au Siège de l’Organisation des Nations Unies à New York, pendant une période de douze mois à compter du 10 avril 1981.
+La présente Convention sera ouverte à la signature de tous les États, au Siège de l’Organisation des Nations Unies à New York, pendant une période de douze mois à compter du 10 avril 1981.
 
 ###### Art. 4 Ratification – Acceptation – Approbation – Adhésion
 
-<sup>1.</sup> La présente Convention est sujette à ratification, acceptation ou approbation par les Signataires. Tout Etat qui n’a pas signé la Convention pourra y adhérer.
+<sup>1.</sup> La présente Convention est sujette à ratification, acceptation ou approbation par les Signataires. Tout État qui n’a pas signé la Convention pourra y adhérer.
 
 <sup>2.</sup> Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront déposés auprès du Dépositaire.
 
-<sup>3.</sup> Chaque Etat pourra accepter d’être lié par l’un quelconque des Protocoles annexés à la présente Convention, à condition qu’au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion de la présente Convention, il notifie au dépositaire son consentement à être lié par deux au moins de ces Protocoles.
+<sup>3.</sup> Chaque État pourra accepter d’être lié par l’un quelconque des Protocoles annexés à la présente Convention, à condition qu’au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion de la présente Convention, il notifie au dépositaire son consentement à être lié par deux au moins de ces Protocoles.
 
-<sup>4.</sup> A tout moment après le dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion de la présente Convention, un Etat peut notifier au Dépositaire son consentement à être lié par tout Protocole y annexé auquel il n’était pas encore Partie.
+<sup>4.</sup> À tout moment après le dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion de la présente Convention, un État peut notifier au Dépositaire son consentement à être lié par tout Protocole y annexé auquel il n’était pas encore Partie.
 
 <sup>5.</sup> Tout Protocole qui lie une Haute Partie contractante fait partie intégrante de la présente Convention en ce qui concerne ladite Partie.
 
@@ -95,11 +89,11 @@ La présente Convention sera ouverte à la signature de tous les Etats, au Sièg
 
 <sup>1.</sup> La présente Convention entrera en vigueur six mois après la date de dépôt du vingtième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-<sup>2.</sup> Pour tout Etat qui dépose un instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date de dépôt du vingtième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entrera en vigueur six mois après la date de dépôt de cet instrument.
+<sup>2.</sup> Pour tout État qui dépose un instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date de dépôt du vingtième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entrera en vigueur six mois après la date de dépôt de cet instrument.
 
-<sup>3.</sup> Chacun des Protocoles annexés à la présente Convention entrera en vigueur six mois après la date à laquelle vingt Etats auront notifié leur consentement à être liés par ce Protocole conformément aux dispositions du par. 3 ou du par. 4 de l’art. 4 de la présente Convention.
+<sup>3.</sup> Chacun des Protocoles annexés à la présente Convention entrera en vigueur six mois après la date à laquelle vingt États auront notifié leur consentement à être liés par ce Protocole conformément aux dispositions du par. 3 ou du par. 4 de l’art. 4 de la présente Convention.
 
-<sup>4.</sup> Pour tout Etat qui notifie son consentement à être lié par un Protocole annexé à la présente Convention après la date à laquelle vingt Etats ont notifié leur consentement à être liés par ce Protocole, le Protocole entrera en vigueur six mois après la date à laquelle ledit Etat aura notifié son consentement à être ainsi lié.
+<sup>4.</sup> Pour tout État qui notifie son consentement à être lié par un Protocole annexé à la présente Convention après la date à laquelle vingt États ont notifié leur consentement à être liés par ce Protocole, le Protocole entrera en vigueur six mois après la date à laquelle ledit État aura notifié son consentement à être ainsi lié.
 
 ###### Art. 6 Diffusion
 
@@ -109,7 +103,7 @@ Les Hautes Parties contractantes s’engagent à diffuser le plus largement poss
 
 <sup>1.</sup> Si l’une des parties à un conflit n’est pas liée par un Protocole annexé à la présente Convention, les parties liées par la Présente Convention et ledit Protocole y annexé restent liées par eux dans leurs relations mutuelles.
 
-<sup>2.</sup> Une Haute Partie contractante est liée par la présente Convention et par tout Protocole y annexé qui est en vigueur pour elle, dans toute situation prévue à l’article premier, vis‑à‑vis de tout Etat qui n’est pas partie à la présente Convention ou n’est pas lié par le protocole y annexé pertinent, si ce dernier Etat accepte et applique la présente Convention ou le Protocole pertinent et le notifie au Dépositaire.
+<sup>2.</sup> Une Haute Partie contractante est liée par la présente Convention et par tout Protocole y annexé qui est en vigueur pour elle, dans toute situation prévue à l’article premier, vis‑à‑vis de tout État qui n’est pas partie à la présente Convention ou n’est pas lié par le protocole y annexé pertinent, si ce dernier État accepte et applique la présente Convention ou le Protocole pertinent et le notifie au Dépositaire.
 
 <sup>3.</sup> Le Dépositaire informe immédiatement les Hautes Parties contractantes concernées de toute notification reçue au titre du par. 2 du présent article.
 
@@ -117,7 +111,7 @@ Les Hautes Parties contractantes s’engagent à diffuser le plus largement poss
 
 La présente Convention et les Protocoles y annexés par lesquels une Haute Partie contractante est liée s’appliquent à tout conflit armé contre ladite Haute Partie contractante du type visé au par. 4 de l’art. 1 du Protocole additionnel I aux Conventions de Genève du 12 août 1949[^7] relatif à la protection des victimes de la guerre:
 
-- a) lorsque la Haute Partie contractante est aussi partie au Protocole additionnel 1 et qu’une autorité visée au par. 3 de l’art. 96 dudit protocole s’est engagée à appliquer les Conventions de Genève et le Protocole additionnel 1 conformément au par. 3 de l’art. 96 dudit protocole et s’engage à appliquer en ce qui concerne ledit conflit, la présente Convention et les Protocoles y annexés pertinents; ou
+- a) lorsque la Haute Partie contractante est aussi partie au Protocole additionnel 1 et qu’une autorité visée au par. 3 de l’art. 96 dudit protocole s’est engagée à appliquer les Conventions de Genève et le Protocole additionnel 1 conformément au par. 3 de l’art. 96 dudit protocole et s’engage à appliquer en ce qui concerne ledit conflit, la présente Convention et les Protocoles y annexés pertinents, ou
 - b)
   lorsque la Haute Partie contractante n’est pas partie au Protocole additionnel 1 et qu’une autorité du type visé à l’al. a) ci‑dessus accepte et applique, en ce qui concerne ledit conflit, les obligations des Conventions de Genève et de la présente Convention et des protocoles y annexés pertinents. Cette acceptation et cette application ont à l’égard dudit conflit les effets suivants:
   - i) les Conventions de Genève et la présente Convention et ses Protocoles pertinents y annexés prennent immédiatement effet pour les parties au conflit;
@@ -128,12 +122,12 @@ La Haute Partie contractante et l’autorité peuvent aussi convenir d’accepte
 
 ###### Art. 8 Révision et amendements
 
-- 1. a) Après l’entrée en vigueur de la présente Convention, toute Haute Partie contractante peut à tout moment proposer des amendements à la présente Convention ou à l’un quelconque des Protocoles y annexés par lequel elle est liée. Toute proposition d’amendement est communiquée au Dépositaire qui la notifie à toutes les Hautes Parties contractantes en leur demandant s’il y a lieu de convoquer une Conférence pour l’examiner. Si une majorité d’au moins 18 Hautes Parties contractantes en sont d’accord, le Dépositaire convoquera dans les meilleurs délais une conférence à laquelle toutes les Hautes Parties contractantes seront invitées. Les Etats non parties à la présente Convention seront invités à la conférence en qualité d’observateurs.
+- 1. a) Après l’entrée en vigueur de la présente Convention, toute Haute Partie contractante peut à tout moment proposer des amendements à la présente Convention ou à l’un quelconque des Protocoles y annexés par lequel elle est liée. Toute proposition d’amendement est communiquée au Dépositaire qui la notifie à toutes les Hautes Parties contractantes en leur demandant s’il y a lieu de convoquer une Conférence pour l’examiner. Si une majorité d’au moins 18 Hautes Parties contractantes en sont d’accord, le Dépositaire convoquera dans les meilleurs délais une conférence à laquelle toutes les Hautes Parties contractantes seront invitées. Les États non parties à la présente Convention seront invités à la conférence en qualité d’observateurs.
 - b) Cette conférence pourra convenir d’amendements qui seront adoptés et entreront en vigueur de la même manière que la présente Convention et les protocoles y annexés; toutefois, les amendements à la présente Convention ne pourront être adoptés que par les Hautes Parties contractantes et les amendements à un Protocole y annexé ne pourront l’être que par les Hautes Parties contractantes qui sont liées par ce Protocole.
-- 2. a) Après l’entrée en vigueur de la présente Convention, toute Haute Partie contractante peut à tout moment proposer des protocoles additionnels concernant d’autres catégories d’armes classiques sur lesquelles les Protocoles annexés existants ne portent pas. Toute proposition de protocole additionnel est communiquée au Dépositaire qui la notifie à toutes les Hautes Parties contractantes conformément à l’al. a) du par. 1 du présent article. Si une majorité d’au moins 18 Hautes Parties contractantes en sont d’accord, le Dépositaire convoquera dans les meilleurs délais une conférence à laquelle tous les Etats seront invités.
-- b) Cette conférence pourra, avec la pleine participation de tous les Etats représentés à la conférence, approuver des protocoles additionnels, qui seront adoptés de la même manière que la présente Convention, y seront annexés et entreront en vigueur conformément aux dispositions des par. 3 et 4 de l’art. 5 de la présente Convention.
-- 3. a) Si, 10 ans après l’entrée en vigueur de la présente Convention aucune conférence n’a été convoquée conformément aux alinéas a) du paragraphe 1 ou a) du par. 2 du présent article, toute Haute Partie contractante pourra prier le Dépositaire de convoquer une conférence, à laquelle toutes les Hautes Parties contractantes seront invitées pour examiner la portée et l’application de la Convention et des Protocoles y annexés et étudier toute proposition d’amendement à la présente Convention ou aux Protocoles existants. Les Etats non parties à la présente Convention seront invités à la conférence en qualité d’observateurs. La conférence pourra approuver des amendements qui seront adoptés et entreront en vigueur conformément à l’al. b) du par. 1 ci‑dessus.
-- b) La conférence pourra aussi examiner toute proposition de protocoles additionnels concernant d’autres catégories d’armes classiques non couvertes par les Protocoles annexés existants. Tous les Etats représentés à la conférence pourront participer pleinement à cet examen. Les protocoles additionnels seront adoptés de la même manière que la présente Convention, y seront annexés et entreront en vigueur conformément aux dispositions des par. 3 et 4 de l’art. 5 de la présente Convention.
+- 2. a) Après l’entrée en vigueur de la présente Convention, toute Haute Partie contractante peut à tout moment proposer des protocoles additionnels concernant d’autres catégories d’armes classiques sur lesquelles les Protocoles annexés existants ne portent pas. Toute proposition de protocole additionnel est communiquée au Dépositaire qui la notifie à toutes les Hautes Parties contractantes conformément à l’al. a) du par. 1 du présent article. Si une majorité d’au moins 18 Hautes Parties contractantes en sont d’accord, le Dépositaire convoquera dans les meilleurs délais une conférence à laquelle tous les États seront invités.
+- b) Cette conférence pourra, avec la pleine participation de tous les États représentés à la conférence, approuver des protocoles additionnels, qui seront adoptés de la même manière que la présente Convention, y seront annexés et entreront en vigueur conformément aux dispositions des par. 3 et 4 de l’art. 5 de la présente Convention.
+- 3. a) Si, 10 ans après l’entrée en vigueur de la présente Convention aucune conférence n’a été convoquée conformément aux alinéas a) du paragraphe 1 ou a) du par. 2 du présent article, toute Haute Partie contractante pourra prier le Dépositaire de convoquer une conférence, à laquelle toutes les Hautes Parties contractantes seront invitées pour examiner la portée et l’application de la Convention et des Protocoles y annexés et étudier toute proposition d’amendement à la présente Convention ou aux Protocoles existants. Les États non parties à la présente Convention seront invités à la conférence en qualité d’observateurs. La conférence pourra approuver des amendements qui seront adoptés et entreront en vigueur conformément à l’al. b) du par. 1 ci‑dessus.
+- b) La conférence pourra aussi examiner toute proposition de protocoles additionnels concernant d’autres catégories d’armes classiques non couvertes par les Protocoles annexés existants. Tous les États représentés à la conférence pourront participer pleinement à cet examen. Les protocoles additionnels seront adoptés de la même manière que la présente Convention, y seront annexés et entreront en vigueur conformément aux dispositions des par. 3 et 4 de l’art. 5 de la présente Convention.
 - c) Ladite conférence pourra examiner la question de savoir s’il y a lieu de prévoir la convocation d’une nouvelle conférence à la demande d’une Haute Partie contractante au cas où, après une période similaire à celle qui est visée à l’al. a) du par. 3 du présent article, aucune conférence n’a été convoquée conformément aux al. a) du par. 1 ou a) du par. 2 du présent article.
 
 ###### Art. 9 Dénonciation
@@ -154,7 +148,7 @@ La Haute Partie contractante et l’autorité peuvent aussi convenir d’accepte
 
 <sup>2.</sup>
 
-Outre l’exercice de ses fonctions habituelles, le Dépositaire notifiera à tous les Etats:
+Outre l’exercice de ses fonctions habituelles, le Dépositaire notifiera à tous les États:
 
 - a) les signatures apposées à la présente Convention, conformément à l’art. 3;
 - b) les instruments de ratification, d’acceptation, d’approbation ou d’adhésion à la présente Convention, déposés conformément à l’art. 4;
@@ -164,7 +158,7 @@ Outre l’exercice de ses fonctions habituelles, le Dépositaire notifiera à to
 
 ###### Art. 11 Textes authentiques
 
-L’original de la présente Convention et des Protocoles y annexés, dont les textes anglais, arabe, chinois, espagnol, français et russe sont également authentiques, sera déposé auprès du Dépositaire qui fera parvenir des copies certifiées conformes à tous les Etats.
+L’original de la présente Convention et des Protocoles y annexés, dont les textes anglais, arabe, chinois, espagnol, français et russe sont également authentiques, sera déposé auprès du Dépositaire qui fera parvenir des copies certifiées conformes à tous les États.
 
 (Suivent les signatures)
 
@@ -186,7 +180,7 @@ Protocole II
 
 <sup>3.</sup> Dans le cas de conflits armés qui ne revêtent pas un caractère international et se produisent sur le territoire de l’une des Hautes Parties contractantes, chaque partie au conflit est tenue d’appliquer les interdictions et restrictions prévues par le présent Protocole.
 
-<sup>4.</sup> Aucune disposition du présent Protocole n’est invoquée pour porter atteinte à la souveraineté d’un Etat ou à la responsabilité qu’a le gouvernement, par tous les moyens légitimes, de maintenir ou de rétablir l’ordre public dans l’Etat ou de défendre l’unité nationale et l’intégrité territoriale de l’Etat.
+<sup>4.</sup> Aucune disposition du présent Protocole n’est invoquée pour porter atteinte à la souveraineté d’un État ou à la responsabilité qu’a le gouvernement, par tous les moyens légitimes, de maintenir ou de rétablir l’ordre public dans l’État ou de défendre l’unité nationale et l’intégrité territoriale de l’État.
 
 <sup>5.</sup> Aucune disposition du présent Protocole n’est invoquée pour justifier une intervention, directe ou indirecte, pour quelque raison que ce soit, dans le conflit armé ou dans les affaires intérieures ou extérieures de la Haute Partie contractante sur le territoire de laquelle ce conflit se produit.
 
@@ -210,7 +204,7 @@ Aux fins du présent Protocole, on entend:
 - 12. Par «autodésactivation», le processus automatique qui rend l’engin inopérant par l’épuisement irréversible d’un élément, par exemple une batterie, essentiel à son fonctionnement.
 - 13. Par «télécommande», la commande à distance.
 - 14. Par «dispositif antimanipulation», un dispositif destiné à protéger une mine et qui fait partie de celle-ci, est relié à celle-ci, attaché à celle-ci ou placé sous celle-ci, et qui se déclenche en cas de tentative de manipulation de la mine.
-- 15. Par «transfert», outre le retrait matériel des mines du territoire d’un Etat ou leur introduction matérielle dans celui d’un autre Etat, le transfert du droit de propriété et du contrôle sur ces mines, mais non la cession d’un territoire sur lequel des mines ont été mises en place.
+- 15. Par «transfert», outre le retrait matériel des mines du territoire d’un État ou leur introduction matérielle dans celui d’un autre État, le transfert du droit de propriété et du contrôle sur ces mines, mais non la cession d’un territoire sur lequel des mines ont été mises en place.
 
 ###### Art. 3 Restrictions générales à l’emploi des mines, pièges et autres dispositifs
 
@@ -219,7 +213,7 @@ Aux fins du présent Protocole, on entend:
 Le présent article s’applique:
 
 - a) aux mines;
-- b) aux pièges; et
+- b) aux pièges, et
 - c) aux autres dispositifs.
 
 <sup>2.</sup> Chaque Haute Partie contractante ou chaque partie à un conflit est responsable, conformément aux dispositions du présent Protocole, de toutes les mines et de tous les pièges et autres dispositifs qu’elle a employés et s’engage à les enlever, les retirer, les détruire ou les entretenir comme il est précisé à l’art. 10 du Protocole.
@@ -239,7 +233,7 @@ Le présent article s’applique:
 L’emploi sans discrimination des armes auxquelles s’applique le présent article est interdit. Par emploi sans discrimination, on entend toute mise en place de ces armes:
 
 - a) ailleurs que sur un objectif militaire, ou telle que ces armes ne sont pas dirigées contre un tel objectif. En cas de doute sur le point de savoir si un bien qui est normalement consacré à des usages civils, par exemple un lieu de culte, une maison ou un autre logement ou une école, est utilisé pour apporter une contribution effective à une action militaire, ce bien est présumé ne pas être utilisé à cette fin;
-- b) qui implique une méthode ou un moyen de transport sur l’objectif tel que ces armes ne peuvent pas être dirigées contre un objectif militaire spécifique; ou
+- b) qui implique une méthode ou un moyen de transport sur l’objectif tel que ces armes ne peuvent pas être dirigées contre un objectif militaire spécifique, ou
 - c) dont on peut attendre qu’elle cause incidemment des pertes en vies humaines dans la population civile, des blessures aux personnes civiles, des dommages aux biens de caractère civil ou une combinaison de ces pertes et dommages, qui seraient excessifs par rapport à l’avantage militaire concret et direct attendu.
 
 <sup>9.</sup> Plusieurs objectifs militaires nettement séparés et distincts situés dans une ville, une localité, un village ou une autre zone où se trouve une concentration analogue de populations civiles ou de biens de caractère civil ne sauraient être considérés comme un objectif militaire unique.
@@ -267,8 +261,8 @@ II est interdit d’employer des mines antipersonnel qui ne sont pas détectable
 
 Il est interdit d’utiliser des armes auxquelles s’applique le présent article et qui ne sont pas conformes aux dispositions de l’Annexe technique concernant l’autodestruction ou l’autodésactivation, à moins:
 
-- a) que ces armes ne soient placées dans une zone dont le périmètre est marqué, qui est surveillée par un personnel militaire et protégée par une clôture ou d’autres moyens afin d’empêcher effectivement les civils d’y pénétrer. Le marquage doit être reconnaissable et durable et doit au moins pouvoir être vu de quiconque se trouve aux abords immédiats de cette zone; et
-- b) que ces armes ne soient enlevées avant l’évacuation de la zone, sauf si celle-ci est livrée aux forces d’un autre Etat, qui acceptent la responsabilité de l’entretien des moyens de protection requis par le présent article et, ultérieurement, de l’enlèvement de ces armes.
+- a) que ces armes ne soient placées dans une zone dont le périmètre est marqué, qui est surveillée par un personnel militaire et protégée par une clôture ou d’autres moyens afin d’empêcher effectivement les civils d’y pénétrer. Le marquage doit être reconnaissable et durable et doit au moins pouvoir être vu de quiconque se trouve aux abords immédiats de cette zone, et
+- b) que ces armes ne soient enlevées avant l’évacuation de la zone, sauf si celle-ci est livrée aux forces d’un autre État, qui acceptent la responsabilité de l’entretien des moyens de protection requis par le présent article et, ultérieurement, de l’enlèvement de ces armes.
 
 <sup>3.</sup> Une partie à un conflit n’est libérée de l’obligation de respecter les dispositions des al. a) et b) du par. 2 du présent article que si elle en est empêchée du fait qu’elle a été contrainte d’abandonner le contrôle de la zone à la suite d’une action militaire de l’ennemi ou si elle en est empêchée par une action militaire directe de l’ennemi. Si cette partie reconquiert le contrôle de la zone, elle est de nouveau tenue de respecter ces dispositions.
 
@@ -280,7 +274,7 @@ Il est interdit d’utiliser des armes auxquelles s’applique le présent artic
 
 Les armes auxquelles s’applique le présent article et qui projettent des éclats selon un arc horizontal inférieur à 90° et sont placées sur le sol ou au-dessus du sol peuvent être employées sans que soient prises les mesures prévues au par. 2, al. a), du présent article pendant 72 heures au plus, si:
 
-- a) elles se trouvent à proximité immédiate de l’unité militaire qui les a mises en place; et si
+- a) elles se trouvent à proximité immédiate de l’unité militaire qui les a mises en place, et si
 - b) la zone est surveillée par du personnel militaire afin d’empêcher effectivement les civils d’y pénétrer.
 
 ###### Art. 6 Restrictions à l’emploi des mines mises en place à distance
@@ -307,7 +301,7 @@ Sans préjudice des règles du droit international applicables aux conflits arm�
 - f) à des aliments ou à des boissons;
 - g) à des ustensiles de cuisine ou à des appareils ménagers, sauf dans des établissements militaires, des sites militaires et des dépôts d’approvisionnement militaires;
 - h) à des objets de caractère indiscutablement religieux;
-- i) à des monuments historiques, des œuvres d’art ou des lieux de culte qui constituent le patrimoine culturel ou spirituel des peuples; ou
+- i) à des monuments historiques, des œuvres d’art ou des lieux de culte qui constituent le patrimoine culturel ou spirituel des peuples, ou
 - j) à des animaux ou à des carcasses d’animaux.
 
 <sup>2.</sup> Il est interdit d’employer des pièges ou d’autres dispositifs qui ont l’apparence d’objets portatifs inoffensifs, mais qui sont en fait spécialement conçus et fabriqués pour contenir des matières explosives.
@@ -316,7 +310,7 @@ Sans préjudice des règles du droit international applicables aux conflits arm�
 
 Sans préjudice des dispositions de l’art. 3, il est interdit d’employer des armes auxquelles s’applique le présent article dans toute ville, toute localité, tout village ou toute autre zone où se trouve une concentration analogue de populations civiles, où aucun combat ne se déroule entre des forces terrestres ni semble imminent, à moins:
 
-- a) que ces armes ne soient placées sur un objectif militaire ou à proximité immédiate d’un tel objectif; ou
+- a) que ces armes ne soient placées sur un objectif militaire ou à proximité immédiate d’un tel objectif, ou
 - b) que des mesures, telles que le placement de sentinelles, le lancement d’avertissements ou la mise en place de clôtures, ne soient prises pour protéger les populations civiles contre les effets desdites armes.
 
 ###### Art. 8 Transferts
@@ -326,9 +320,9 @@ Sans préjudice des dispositions de l’art. 3, il est interdit d’employer des
 Afin d’oeuvrer à la réalisation des objectifs du présent Protocole, chaque Haute Partie contractante:
 
 - a) s’engage à ne pas transférer de mines dont l’emploi est interdit par le présent Protocole;
-- b) s’engage à ne pas transférer de mines à un destinataire autre qu’un Etat ou un organisme d’Etat qui soit habilité à en recevoir;
-- c) s’engage à faire preuve de retenue en matière de transfert de mines dont l’emploi est restreint par le présent Protocole. En particulier, chaque Haute Partie contractante s’engage à ne pas transférer de mines antipersonnel à des Etats qui ne sont pas liés par le Protocole, sauf si l’Etat qui les reçoit accepte d’appliquer le présent Protocole;
-- d) s’engage à assurer que tout transfert effectué conformément au présent article se fait dans le respect entier, à la fois par l’Etat qui transfère les mines et par celui qui les reçoit, des dispositions pertinentes du présent Protocole et des normes du droit international humanitaire applicables.
+- b) s’engage à ne pas transférer de mines à un destinataire autre qu’un État ou un organisme d’État qui soit habilité à en recevoir;
+- c) s’engage à faire preuve de retenue en matière de transfert de mines dont l’emploi est restreint par le présent Protocole. En particulier, chaque Haute Partie contractante s’engage à ne pas transférer de mines antipersonnel à des États qui ne sont pas liés par le Protocole, sauf si l’État qui les reçoit accepte d’appliquer le présent Protocole;
+- d) s’engage à assurer que tout transfert effectué conformément au présent article se fait dans le respect entier, à la fois par l’État qui transfère les mines et par celui qui les reçoit, des dispositions pertinentes du présent Protocole et des normes du droit international humanitaire applicables.
 
 <sup>2.</sup> Si une Haute Partie contractante déclare qu’elle différera le respect de dispositions spécifiques relatives à l’emploi de certaines mines, comme le prévoit l’Annexe technique, l’al. a) du par. 1 du présent article s’applique cependant à de telles mines.
 
@@ -352,7 +346,7 @@ En même temps, elles fournissent, chacune à l’autre ou aux autres parties au
 
 <sup>3.</sup> Lorsqu’une partie ne contrôle plus des zones dans lesquelles elle a mis en place des champs de mines, zones minées, mines, pièges et autres dispositifs, elle fournit à la partie qui en a le contrôle, en vertu du par. 2 du présent article, dans la mesure où cette dernière le permet, l’assistance technique et matérielle dont celle-ci a besoin pour s’acquitter de cette responsabilité.
 
-<sup>4.</sup> Chaque fois qu’il est nécessaire, les parties s’efforcent de conclure un accord, tant entre elles que, s’il y a lieu, avec d’autres Etats et avec des organisations internationales, sur l’octroi d’une assistance technique et matérielle, y compris, si les circonstances s’y prêtent, sur l’organisation d’opérations conjointes nécessaires pour s’acquitter de ces responsabilités.
+<sup>4.</sup> Chaque fois qu’il est nécessaire, les parties s’efforcent de conclure un accord, tant entre elles que, s’il y a lieu, avec d’autres États et avec des organisations internationales, sur l’octroi d’une assistance technique et matérielle, y compris, si les circonstances s’y prêtent, sur l’organisation d’opérations conjointes nécessaires pour s’acquitter de ces responsabilités.
 
 ###### Art. 11 Coopération et assistance techniques
 
@@ -362,7 +356,7 @@ En même temps, elles fournissent, chacune à l’autre ou aux autres parties au
 
 <sup>3.</sup> Chaque Haute Partie contractante qui est en mesure de le faire fournit une assistance au déminage par le biais des organismes des Nations Unies ou d’autres organismes internationaux ou encore par la voie d’accords bilatéraux, ou verse des contributions au Fonds d’affectation spéciale pour l’assistance au déminage.
 
-<sup>4.</sup> Les demandes d’assistance des Hautes Parties contractantes, appuyées par des renseignements pertinents, peuvent être adressées à l’Organisation des Nations Unies, à d’autres organismes appropriés ou à d’autres Etats. Elles peuvent être présentées au Secrétaire général de l’Organisation des Nations Unies, qui les transmet à toutes les Hautes Parties contractantes et aux organisations internationales compétentes.
+<sup>4.</sup> Les demandes d’assistance des Hautes Parties contractantes, appuyées par des renseignements pertinents, peuvent être adressées à l’Organisation des Nations Unies, à d’autres organismes appropriés ou à d’autres États. Elles peuvent être présentées au Secrétaire général de l’Organisation des Nations Unies, qui les transmet à toutes les Hautes Parties contractantes et aux organisations internationales compétentes.
 
 <sup>5.</sup> Dans le cas des demandes qui sont adressées à l’Organisation des Nations Unies, le Secrétaire général de l’Organisation peut, dans les limites des ressources dont il dispose, faire le nécessaire pour évaluer la situation et, en coopération avec la Haute Partie contractante requérante, déterminer quelle assistance au déminage ou à l’application du Protocole il convient d’apporter à cette partie. Le Secrétaire général peut aussi faire rapport aux Hautes Parties contractantes sur toute évaluation ainsi effectuée de même que sur le type et l’ampleur de l’assistance requise.
 
@@ -374,7 +368,7 @@ En même temps, elles fournissent, chacune à l’autre ou aux autres parties au
 
 ### Application
 
-- a) A l’exception des forces et missions visées au par. 2, al. a) i), ci-après, le présent article s’applique uniquement aux missions s’acquittant de tâches dans une zone située sur le territoire d’une Haute Partie contractante avec le consentement de celle-ci.
+- a) À l’exception des forces et missions visées au par. 2, al. a) i), ci-après, le présent article s’applique uniquement aux missions s’acquittant de tâches dans une zone située sur le territoire d’une Haute Partie contractante avec le consentement de celle-ci.
 - b) L’application des dispositions du présent article à des parties à un conflit qui ne sont pas de Hautes Parties contractantes ne modifie ni explicitement ni implicitement leur statut juridique ni celui d’un territoire contesté.
 - c) Les dispositions du présent article s’appliquent sans préjudice de celles du droit international humanitaire en vigueur ou d’autres instruments internationaux applicables ou de décisions du Conseil de sécurité de l’Organisation des Nations Unies, qui visent à assurer une plus haute protection au personnel s’acquittant de ses tâches conformément au présent article.
 
@@ -398,12 +392,12 @@ En même temps, elles fournissent, chacune à l’autre ou aux autres parties au
   - i) assure au personnel de la mission la protection décrite au par. 2, al. b) i), du présent article;
   - ii)
     dès lors que la mission a besoin, pour s’acquitter de ses tâches, d’avoir accès à un lieu quelconque placé sous le contrôle de la partie ou de passer par un tel lieu, et afin d’assurer au personnel de la mission un accès sûr à ce lieu ou un passage sûr par ce lieu:
-    - aa) à moins que les hostilités en cours l’empêchent, signale au chef de la mission une voie sûre vers ce lieu, pour autant que la partie dispose des renseignements requis; ou
+    - aa) à moins que les hostilités en cours l’empêchent, signale au chef de la mission une voie sûre vers ce lieu, pour autant que la partie dispose des renseignements requis, ou
     - bb) si les renseignements permettant de déterminer une voie sûre ne sont pas fournis conformément à l’al. aa), dégage une voie à travers les champs de mines, pour autant que cela soit nécessaire et qu’il soit possible de le faire.
 
 ### Missions du Comité international de la Croix-Rouge
 
-- a) Le présent paragraphe s’applique à toute mission du Comité international de la Croix-Rouge qui s’acquitte de tâches avec le consentement de l’Etat ou des Etats hôtes, tel que le prévoient les Conventions de Genève du 12 août 1949 et, le cas échéant, les Protocoles additionnels à ces Conventions.
+- a) Le présent paragraphe s’applique à toute mission du Comité international de la Croix-Rouge qui s’acquitte de tâches avec le consentement de l’État ou des États hôtes, tel que le prévoient les Conventions de Genève du 12 août 1949 et, le cas échéant, les Protocoles additionnels à ces Conventions.
 - b)
   Chaque Haute Partie contractante ou chaque partie à un conflit, si elle en est priée par le chef d’une mission à laquelle s’applique le présent paragraphe:
   - i) assure au personnel de la mission la protection décrite au par. 2, al. b) i), du présent article;
@@ -429,12 +423,12 @@ Tous les renseignements fournis à titre confidentiel en application des disposi
 
 Sans préjudice des privilèges et immunités dont ils peuvent jouir ou des exigences de leurs fonctions, les membres des forces et missions visées dans le présent article:
 
-- a) respectent les lois et règlements de l’Etat hôte;
+- a) respectent les lois et règlements de l’État hôte;
 - b) s’abstiennent de toute action ou activité incompatible avec le caractère impartial et international de leurs fonctions.
 
 ###### Art. 13 Consultations des Hautes Parties contractantes
 
-<sup>1.</sup> Les Hautes Parties contractantes s’engagent à se consulter et à coopérer entre elles pour ce qui est de toutes questions concernant le fonctionnement du présent Protocole. A cette fin, une conférence des Hautes Parties contractantes se tient chaque année.
+<sup>1.</sup> Les Hautes Parties contractantes s’engagent à se consulter et à coopérer entre elles pour ce qui est de toutes questions concernant le fonctionnement du présent Protocole. À cette fin, une conférence des Hautes Parties contractantes se tient chaque année.
 
 <sup>2.</sup> La participation aux conférences annuelles est régie par le règlement intérieur adopté pour celles-ci.
 
@@ -458,7 +452,7 @@ Les Hautes Parties contractantes présentent au Dépositaire, qui en assure la d
 - e) les mesures prises concernant l’échange international d’informations techniques, la coopération internationale au déminage ainsi que la coopération et l’assistance techniques;
 - f) d’autres points pertinents.
 
-<sup>5.</sup> Les coûts de la conférence sont couverts par les Hautes Parties contractantes et les Etats qui participent aux travaux de la conférence sans être parties, selon le barème des quotes-parts de l’Organisation des Nations Unies, dûment ajusté.
+<sup>5.</sup> Les coûts de la conférence sont couverts par les Hautes Parties contractantes et les États qui participent aux travaux de la conférence sans être parties, selon le barème des quotes-parts de l’Organisation des Nations Unies, dûment ajusté.
 
 ###### Art. 14 Respect des dispositions
 
@@ -533,7 +527,7 @@ Aux fins du présent Protocole:
   - a) Les armes incendiaires peuvent prendre la forme, par exemple, de lance‑flammes, de fougasses, d’obus, de roquettes, de grenades, de mines, de bombes et d’autres conteneurs de substances incendiaires;
   - b)
     Les armes incendiaires ne comprennent pas:
-    - i) Les munitions qui peuvent avoir des effets incendiaires fortuits, par exemple, les munitions éclairantes, traceuses, fumigènes ou les systèmes de signalisation;
+    - i) Les munitions qui peuvent avoir des effets incendiaires fortuits, par exemple, les munitions éclairantes, traceuses, fumigènes ou les systèmes de signalisation,
     - ii) Les munitions qui sont conçues pour combiner des effets de pénétration, de souffle ou de fragmentation avec un effet incendiaire, par exemple les projectiles perforants, les obus à fragmentation, les bombes explosives et les munitions similaires à effets combinés où l’effet incendiaire ne vise pas expressément à infliger des brûlures à des personnes, mais doit être utilisé contre des objectifs militaires, par exemple des véhicules blindés, des aéronefs et des installations ou des moyens de soutien logistique.
 - 2. On entend par «concentration de civils» une concentration de civils, qu’elle soit permanente ou temporaire, telle qu’il en existe dans les parties habitées des villes ou dans les bourgs ou des villages habités ou comme celles que constituent les camps et les colonnes de réfugiés ou d’évacués, ou les groupes de nomades.
 - 3. On entend par «objectif militaire», dans la mesure où des biens sont visés, tout bien qui par sa nature, son emplacement, sa destination ou son utilisation apporte une contribution effective à l’action militaire et dont la destruction totale ou partielle, la capture ou la neutralisation offre en l’occurrence un avantage militaire précis.
@@ -556,7 +550,7 @@ Protocole IV
 
 ###### Art. 1
 
-II est interdit d’employer des armes à laser spécifiquement conçues de telle façon que leur seule fonction de combat ou une de leurs fonctions de combat soit de provoquer la cécité permanente chez des personnes dont la vision est non améliorée, c’est-à-dire qui regardent à l’œil nu ou qui portent des verres correcteurs. Les Hautes Parties contractantes ne transfèrent de telles armes à aucun Etat ni à aucune entité autre qu’un Etat.
+II est interdit d’employer des armes à laser spécifiquement conçues de telle façon que leur seule fonction de combat ou une de leurs fonctions de combat soit de provoquer la cécité permanente chez des personnes dont la vision est non améliorée, c’est-à-dire qui regardent à l’œil nu ou qui portent des verres correcteurs. Les Hautes Parties contractantes ne transfèrent de telles armes à aucun État ni à aucune entité autre qu’un État.
 
 ###### Art. 2
 
@@ -570,23 +564,24 @@ L’aveuglement en tant qu’effet fortuit ou collatéral de l’emploi militair
 
 Aux fins du présent Protocole, on entend par «cécité permanente» une perte de la vue irréversible et non corrigeable, qui est gravement invalidante sans aucune perspective de recouvrement. Une invalidité grave équivaut à une acuité visuelle inférieure à 20/200, mesurée aux deux yeux à l’aide du test de Snellen.
 
-Champ d’application le 10 mai 2017
+Champ d’application le 4 octobre 2022
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afghanistan | 9 août | 2017 | 9 février | 2018 |
 | Afrique du Sud | 13 septembre | 1995 A | 13 mars | 1996 |
 | Albanie | 28 août | 2002 A | 28 février | 2003 |
 | Algérie <sup>a</sup> | 6 mai | 2015 A | 6 novembre | 2015 |
-| Allemagne<sup>**</sup> | 25 novembre | 1992 | 25 mai | 1993 |
+| Allemagne** | 25 novembre | 1992 | 25 mai | 1993 |
 | Antigua-et-Barbuda <sup>a</sup> | 28 août | 2010 A | 23 février | 2011 |
 | Arabie Saoudite <sup>a</sup> | 7 décembre | 2007 A | 7 juin | 2008 |
-| Argentine<sup>*</sup> | 2 octobre | 1995 | 2 avril | 1996 |
+| Argentine* | 2 octobre | 1995 | 2 avril | 1996 |
 | Australie | 29 septembre | 1983 | 29 mars | 1984 |
-| Autriche<sup>**</sup> | 14 mars | 1983 | 2 décembre | 1983 |
+| Autriche** | 14 mars | 1983 | 2 décembre | 1983 |
 | Bangladesh | 6 septembre | 2000 A | 6 mars | 2001 |
 | Bahreïn <sup>a</sup> <sup>c</sup> | 11 mars | 2016 A | 11 septembre | 2016 |
 | Bélarus | 23 juin | 1982 | 2 décembre | 1983 |
-| Belgique<sup>**</sup> | 7 février | 1995 | 7 août | 1995 |
+| Belgique** | 7 février | 1995 | 7 août | 1995 |
 | Bénin <sup>a</sup> | 27 mars | 1989 A | 27 septembre | 1989 |
 | Bolivie | 21 septembre | 2001 A | 21 mars | 2002 |
 | Burundi <sup>b</sup> <sup>c</sup> | 13 juillet | 2012 A | 13 janvier | 2013 |
@@ -596,30 +591,30 @@ Champ d’application le 10 mai 2017
 | Burkina Faso | 26 novembre | 2003 A | 26 mai | 2004 |
 | Cambodge | 25 mars | 1997 A | 25 septembre | 1997 |
 | Cameroun | 7 décembre | 2006 A | 7 juin | 2007 |
-| Canada<sup>*</sup> | 24 juin | 1994 | 24 décembre | 1994 |
+| Canada* | 24 juin | 1994 | 24 décembre | 1994 |
 | Cap-Vert | 16 septembre | 1997 A | 16 mars | 1998 |
 | Chili <sup>a</sup> | 15 octobre | 2003 | 15 avril | 2004 |
-| Chine<sup>*</sup> | 7 avril | 1982 | 2 décembre | 1983 |
-| Chypre<sup>*</sup> <sup>**</sup> | 12 décembre | 1988 A | 12 juin | 1989 |
+| Chine* | 7 avril | 1982 | 2 décembre | 1983 |
+| Chypre* ** | 12 décembre | 1988 A | 12 juin | 1989 |
 | Colombie | 6 mars | 2000 A | 6 septembre | 2000 |
 | Corée (Sud) <sup>a</sup> <sup>b</sup> | 9 mai | 2001 A | 9 novembre | 2001 |
 | Costa Rica | 17 décembre | 1998 A | 17 juin | 1999 |
 | Côte d’Ivoire <sup>b</sup> <sup>c</sup> | 25 mai | 2016 | 25 novembre | 2016 |
 | Croatie | 2 décembre | 1993 S | 8 octobre | 1991 |
 | Cuba | 2 mars | 1987 | 2 septembre | 1987 |
-| Danemark<sup>**</sup> | 7 juillet | 1982 | 2 décembre | 1983 |
+| Danemark** | 7 juillet | 1982 | 2 décembre | 1983 |
 | Djibouti | 29 juillet | 1996 A | 29 janvier | 1997 |
 | El Salvador | 26 janvier | 2000 A | 26 juillet | 2000 |
-| Emirats arabes unis <sup>a</sup> | 26 février | 2009 A | 26 août | 2009 |
-| Equateur | 4 mai | 1982 | 2 décembre | 1983 |
-| Espagne<sup>**</sup> | 29 décembre | 1993 | 29 juin | 1994 |
-| Etats-Unis<sup>*</sup> <sup>d</sup> | 24 mars | 1995 | 24 septembre | 1995 |
+| Émirats arabes unis <sup>a</sup> | 26 février | 2009 A | 26 août | 2009 |
+| Équateur | 4 mai | 1982 | 2 décembre | 1983 |
+| Espagne** | 29 décembre | 1993 | 29 juin | 1994 |
 | Estonie <sup>a</sup> | 20 avril | 2000 A | 20 octobre | 2000 |
-| Finlande<sup>**</sup> | 8 avril | 1982 | 2 décembre | 1983 |
-| France<sup>*</sup> <sup>**</sup> | 4 mars | 1988 | 4 septembre | 1988 |
+| États-Unis* <sup>d</sup> | 24 mars | 1995 | 24 septembre | 1995 |
+| Finlande** | 8 avril | 1982 | 2 décembre | 1983 |
+| France* ** | 4 mars | 1988 | 4 septembre | 1988 |
 | Gabon <sup>a</sup> | 1<sup>er</sup> octobre | 2007 A | 1<sup>er</sup> avril | 2008 |
 | Géorgie | 29 avril | 1996 A | 29 octobre | 1996 |
-| Grèce<sup>**</sup> | 28 janvier | 1992 | 28 juillet | 1992 |
+| Grèce** | 28 janvier | 1992 | 28 juillet | 1992 |
 | Grenade <sup>a</sup> | 10 décembre | 2014 A | 10 juin | 2015 |
 | Guatemala | 21 juillet | 1983 A | 21 janvier | 1984 |
 | Guinée-Bissau | 6 août | 2008 A | 6 février | 2009 |
@@ -627,10 +622,10 @@ Champ d’application le 10 mai 2017
 | Hongrie | 14 juin | 1982 | 2 décembre | 1983 |
 | Inde | 1<sup>er</sup> mars | 1984 | 1<sup>er</sup> septembre | 1984 |
 | Iraq | 24 septembre | 2014 A | 24 mars | 2015 |
-| Irlande<sup>**</sup> | 13 mars | 1995 | 13 septembre | 1995 |
+| Irlande** | 13 mars | 1995 | 13 septembre | 1995 |
 | Islande | 22 août | 2008 | 22 février | 2009 |
 | Israël* <sup>b</sup> | 22 mars | 1995 A | 22 septembre | 1995 |
-| Italie<sup>*</sup> | 20 janvier | 1995 | 20 juillet | 1995 |
+| Italie* | 20 janvier | 1995 | 20 juillet | 1995 |
 | Jamaïque <sup>a</sup> | 25 septembre | 2008 A | 25 mars | 2009 |
 | Japon | 9 juin | 1982 | 2 décembre | 1983 |
 | Jordanie <sup>a</sup> | 19 octobre | 1995 A | 19 avril | 1996 |
@@ -644,9 +639,10 @@ Champ d’application le 10 mai 2017
 | Liechtenstein | 16 août | 1989 | 16 février | 1990 |
 | Lituanie <sup>a</sup> | 3 juin | 1998 A | 3 décembre | 1998 |
 | Luxembourg | 21 mai | 1996 | 21 novembre | 1996 |
-| Macédoine | 30 décembre | 1996 S | 17 novembre | 1991 |
+| Macédoine du Nord | 30 décembre | 1996 S | 17 novembre | 1991 |
 | Madagascar | 14 mars | 2008 A | 14 septembre | 2008 |
-| Maldives <sup>a</sup> | 7 septembre | 2000 | 7 mars | 2001 |
+| Malawi <sup>b</sup> | 23 septembre | 2022 A | 23 mars | 2023 |
+| Maldives <sup>a</sup> | 7 septembre | 2000 A | 7 mars | 2001 |
 | Mali | 24 octobre | 2001 A | 24 avril | 2002 |
 | Malte | 26 juin | 1995 A | 26 décembre | 1995 |
 | Maroc <sup>b c</sup> | 19 mars | 2002 | 19 septembre | 2002 |
@@ -654,12 +650,12 @@ Champ d’application le 10 mai 2017
 | Mexique | 11 février | 1982 | 2 décembre | 1983 |
 | Moldova | 8 septembre | 2000 A | 8 mars | 2001 |
 | Monaco <sup>a</sup> <sup>b</sup> | 12 août | 1997 A | 12 février | 1998 |
-| Mongolie<sup>c</sup> | 8 juin | 1982 | 2 décembre | 1983 |
+| Mongolie | 8 juin | 1982 | 2 décembre | 1983 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Nauru | 12 novembre | 2001 A | 12 mai | 2002 |
 | Nicaragua <sup>a</sup> | 5 décembre | 2000 | 5 juin | 2001 |
 | Niger | 10 novembre | 1992 A | 10 mai | 1993 |
-| Norvège<sup>**</sup> | 7 juin | 1983 | 7 décembre | 1983 |
+| Norvège** | 7 juin | 1983 | 7 décembre | 1983 |
 | Nouvelle-Zélande | 18 octobre | 1993 | 18 avril | 1994 |
 | Ouganda | 14 novembre | 1995 A | 14 mai | 1996 |
 | Ouzbékistan | 29 septembre | 1997 A | 29 mars | 1998 |
@@ -667,19 +663,19 @@ Champ d’application le 10 mai 2017
 | Palestine <sup>a</sup> | 5 janvier | 2015 A | 5 juillet | 2015 |
 | Panama | 26 mars | 1997 A | 26 septembre | 1997 |
 | Paraguay | 22 septembre | 2004 A | 22 mars | 2005 |
-| Pays-Bas<sup>*</sup> <sup>**</sup> <sup>e</sup> | 18 juin | 1987 | 18 décembre | 1987 |
+| Pays-Bas* ** <sup>e</sup> | 18 juin | 1987 | 18 décembre | 1987 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 28 avril | 2014 | 28 avril | 2014 |
-| Pérou<sup>a</sup> | 3 juillet | 1997 A | 3 janvier | 1998 |
+| Pérou <sup>a</sup> | 3 juillet | 1997 A | 3 janvier | 1998 |
 | Philippines | 15 juillet | 1996 | 15 janvier | 1997 |
-| Pologne<sup>**</sup> | 2 juin | 1983 | 2 décembre | 1983 |
-| Portugal<sup>**</sup> | 4 avril | 1997 | 4 octobre | 1997 |
+| Pologne** | 2 juin | 1983 | 2 décembre | 1983 |
+| Portugal** | 4 avril | 1997 | 4 octobre | 1997 |
 | Qatar <sup>a</sup> | 16 novembre | 2009 A | 16 mai | 2010 |
-| République Dominicaine | 24 juin | 2010 | 21 décembre | 2010 |
+| République Dominicaine | 24 juin | 2010 A | 21 décembre | 2010 |
 | République tchèque | 22 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
-| Roumanie<sup>*</sup> | 26 juillet | 1995 | 26 janvier | 1996 |
-| Royaume-Uni<sup>*</sup> <sup>**</sup> | 13 février | 1995 | 13 août | 1995 |
+| Roumanie* | 26 juillet | 1995 | 26 janvier | 1996 |
+| Royaume-Uni* ** | 13 février | 1995 | 13 août | 1995 |
 | Russie | 10 juin | 1982 | 2 décembre | 1983 |
-| Saint-Siège<sup>*</sup> | 22 juillet | 1997 A | 22 janvier | 1998 |
+| Saint-Siège* | 22 juillet | 1997 A | 22 janvier | 1998 |
 | Saint-Vincent-et-les Grenadines <sup>a</sup> | 6 décembre | 2010 A | 6 juin | 2011 |
 | Sénégal <sup>a c</sup> | 29 novembre | 1999 A | 29 mai | 2000 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
@@ -688,23 +684,18 @@ Champ d’application le 10 mai 2017
 | Slovaquie | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
 | Sri Lanka <sup>a c</sup> | 24 septembre | 2004 A | 24 mars | 2005 |
-| Suède<sup>**</sup> | 7 juillet | 1982 | 2 décembre | 1983 |
-| Suisse<sup>**</sup> | 20 août | 1982 | 2 décembre | 1983 |
+| Suède** | 7 juillet | 1982 | 2 décembre | 1983 |
+| Suisse** | 20 août | 1982 | 2 décembre | 1983 |
 | Tadjikistan | 12 octobre | 1999 A | 12 avril | 2000 |
 | Togo | 4 décembre | 1995 | 4 juin | 1996 |
 | Tunisie | 15 mai | 1987 A | 15 novembre | 1987 |
 | Turkménistan <sup>b</sup> | 19 mars | 2004 A | 19 septembre | 2004 |
-| Turquie<sup>*</sup> <sup>a</sup> <sup>b</sup> | 2 mars | 2005 | 2 septembre | 2005 |
+| Turquie* <sup>a</sup> <sup>b</sup> | 2 mars | 2005 | 2 septembre | 2005 |
 | Ukraine | 23 juin | 1982 | 2 décembre | 1983 |
 | Uruguay | 6 octobre | 1994 A | 6 avril | 1995 |
 | Venezuela | 19 avril | 2005 A | 19 octobre | 2005 |
 | Zambie | 25 septembre | 2013 A | 25 mars | 2014 |
-| <sup>*</sup> Réserves et déclarations.<sup>**</sup> Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne |  |  |  |  |
-| <sup>a</sup>Cet Etat n’a pas consenti à être lié par le Protocole II. |  |  |  |  |
-| <sup>b</sup>Cet Etat n’a pas consenti à être lié par le Protocole III. |  |  |  |  |
-| <sup>c</sup> Cet Etat n’a pas consenti à être lié par le Protocole I. |  |  |  |  |
-| <sup>d</sup>Cet Etat a accepté le Protocole III avec effet le 21 juillet 2009. |  |  |  |  |
-| <sup>e</sup>Pour le Royaume en Europe. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.<sup>**</sup> Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État n’a pas consenti à être lié par le Protocole II.<sup>b</sup> Cet État n’a pas consenti à être lié par le Protocole III.<sup>c</sup> Cet État n’a pas consenti à être lié par le Protocole I.<sup>d</sup> Cet État a accepté le Protocole III avec effet le 21 juillet 2009.<sup>e</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Conv. consolidée: les Prot. du 13 oct. 1995 (RS 0.515.091.1; RO 2003 4087) et du 3 mai 1996 (RS 0.515.091.2; RO 2004 341) ainsi que l’Am. du 21 déc. 2001 (RS 0.515.091.3; RO 2004 3953), en vigueur pour la Suisse, ont été insérés dans la Conv. Ils ne régissent que les rapports entre les Etats les ayant ratifiés. Voir par conséquent leurs champs d’applications dans les textes RS cités entre parenthèse.
 [^2]: RO 1983 1497
