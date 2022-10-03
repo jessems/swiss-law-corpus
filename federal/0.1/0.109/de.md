@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2020-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20200824/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20200824-de-xml-1.xml"
+version: "2022-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20221004/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20221004-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2014** 1119; BBl **2013** 661
 
 Übersetzung
 
-Übereinkommen<br>über die Rechte von Menschen mit Behinderungen
+Übereinkommen <br>über die Rechte von Menschen mit Behinderungen
 
 Abgeschlossen in New York am 13. Dezember 2006
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 24. August 2020)
+(Stand am 4. Oktober 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -603,7 +603,7 @@ Der arabische, der chinesische, der englische, der französische, der russische 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 24. August 2020
+Geltungsbereich am 4. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -614,6 +614,7 @@ Geltungsbereich am 24. August 2020
 | Andorra | 11. März | 2014 | 10. April | 2014 |
 | Angola | 19. Mai | 2014 B | 18. Juni | 2014 |
 | Antigua und Barbuda | 7. Januar | 2016 | 6. Februar | 2016 |
+| Äquatorialguinea | 25. März | 2022 B | 24. April | 2022 |
 | Argentinien | 2. September | 2008 | 2. Oktober | 2008 |
 | Armenien** | 22. September | 2010 | 22. Oktober | 2010 |
 | Aserbaidschan* | 28. Januar | 2009 | 27. Februar | 2009 |
@@ -629,6 +630,7 @@ Geltungsbereich am 24. August 2020
 | Benin | 5. Juli | 2012 | 4. August | 2012 |
 | Bolivien | 16. November | 2009 | 16. Dezember | 2009 |
 | Bosnien und Herzegowina | 12. März | 2010 | 11. April | 2010 |
+| Botsuana | 12. Juli | 2021 B | 11. August | 2021 |
 | Brasilien | 1. August | 2008 | 31. August | 2008 |
 | Brunei* | 11. April | 2016 | 11. Mai | 2016 |
 | Bulgarien | 22. März | 2012 | 21. April | 2012 |
@@ -691,7 +693,7 @@ Geltungsbereich am 24. August 2020
 | Kongo (Brazzaville) | 2. September | 2014 | 2. Oktober | 2014 |
 | Kongo (Kinshasa) | 30. September | 2015 B | 30. Oktober | 2015 |
 | Korea (Nord-) | 6. Dezember | 2016 | 5. Januar | 2017 |
-| Korea (Süd-)* | 11. Dezember | 2008 | 10. Januar | 2009 |
+| Korea (Süd-) | 11. Dezember | 2008 | 10. Januar | 2009 |
 | Kroatien | 15. August | 2007 | 3. Mai | 2008 |
 | Kuba | 6. September | 2007 | 3. Mai | 2008 |
 | Kuwait* | 22. August | 2013 B | 21. September | 2013 |
@@ -784,6 +786,7 @@ Geltungsbereich am 24. August 2020
 | Ukraine | 4. Februar | 2010 | 6. März | 2010 |
 | Ungarn** | 20. Juli | 2007 | 3. Mai | 2008 |
 | Uruguay | 11. Februar | 2009 | 13. März | 2009 |
+| Usbekistan* | 28. Juni | 2021 | 28. Juli | 2021 |
 | Vanuatu | 23. Oktober | 2008 | 22. November | 2008 |
 | Venezuela* | 24. September | 2013 B | 24. Oktober | 2013 |
 | Vereinigte Arabische Emirate | 19. März | 2010 | 18. April | 2010 |
@@ -791,7 +794,7 @@ Geltungsbereich am 24. August 2020
 | Vietnam | 5. Februar | 2015 | 7. März | 2015 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 | 10. November | 2016 |
 | Zypern* | 27. Juni | 2011 | 27. Juli | 2011 |
-| * Vorbehalte und Erklärungen.** Einwendungen. Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup>Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 2014 1117
 [^2]: SR 0.120

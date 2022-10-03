@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2020-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20200824/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20200824-fr-xml-1.xml"
+version: "2022-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20221004/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20221004-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(Etat le 24 août 2020)
+(État le 4 octobre 2022)
 
 Les États Parties à la présente Convention,
 
@@ -603,7 +603,7 @@ Les textes anglais, arabe, chinois, espagnol, français et russe de la présente
 
 (Suivent les signatures)
 
-Champ d’application le 24 août 2020
+Champ d’application le 4 octobre 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -611,7 +611,7 @@ Champ d’application le 24 août 2020
 | Afrique du Sud | 30 novembre | 2007 | 3 mai | 2008 |
 | Albanie | 11 février | 2013 | 13 mars | 2013 |
 | Algérie | 4 décembre | 2009 | 3 janvier | 2010 |
-| Allemagne<sup>**</sup> | 24 février | 2009 | 26 mars | 2009 |
+| Allemagne** | 24 février | 2009 | 26 mars | 2009 |
 | Andorre | 11 mars | 2014 | 10 avril | 2014 |
 | Angola | 19 mai | 2014 A | 18 juin | 2014 |
 | Antigua-et-Barbuda | 7 janvier | 2016 | 6 février | 2016 |
@@ -631,13 +631,14 @@ Champ d’application le 24 août 2020
 | Bénin | 5 juillet | 2012 | 4 août | 2012 |
 | Bolivie | 16 novembre | 2009 | 16 décembre | 2009 |
 | Bosnie et Herzégovine | 12 mars | 2010 | 11 avril | 2010 |
+| Botswana | 12 juillet | 2021 A | 11 août | 2021 |
 | Brésil | 1<sup>er</sup> août | 2008 | 31 août | 2008 |
 | Brunéi* | 11 avril | 2016 | 11 mai | 2016 |
 | Bulgarie | 22 mars | 2012 | 21 avril | 2012 |
 | Burkina Faso | 23 juillet | 2009 | 22 août | 2009 |
 | Burundi | 22 mai | 2014 | 21 juin | 2014 |
 | Cambodge | 20 décembre | 2012 | 19 janvier | 2013 |
-| Canada<sup>*</sup> | 11 mars | 2010 | 10 avril | 2010 |
+| Canada* | 11 mars | 2010 | 10 avril | 2010 |
 | Cap-Vert | 10 octobre | 2011 | 9 novembre | 2011 |
 | Chili | 29 juillet | 2008 | 28 août | 2008 |
 | Chine | 1<sup>er</sup> août | 2008 | 31 août | 2008 |
@@ -649,7 +650,7 @@ Champ d’application le 24 août 2020
 | Congo (Brazzaville) | 2 septembre | 2014 | 2 octobre | 2014 |
 | Congo (Kinshasa) | 30 septembre | 2015 A | 30 octobre | 2015 |
 | Corée (Nord) | 6 décembre | 2016 | 5 janvier | 2017 |
-| Corée (Sud)* | 11 décembre | 2008 | 10 janvier | 2009 |
+| Corée (Sud) | 11 décembre | 2008 | 10 janvier | 2009 |
 | Costa Rica | 1<sup>er</sup> octobre | 2008 | 31 octobre | 2008 |
 | Côte d’Ivoire | 10 janvier | 2014 | 9 février | 2014 |
 | Croatie | 15 août | 2007 | 3 mai | 2008 |
@@ -677,6 +678,7 @@ Champ d’application le 24 août 2020
 | Guatemala | 7 avril | 2009 | 7 mai | 2009 |
 | Guinée | 8 février | 2008 | 3 mai | 2008 |
 | Guinée-Bissau | 24 septembre | 2014 | 24 octobre | 2014 |
+| Guinée équatoriale | 25 mars | 2022 A | 24 avril | 2022 |
 | Guyana | 10 septembre | 2014 | 10 octobre | 2014 |
 | Haïti | 23 juillet | 2009 A | 22 août | 2009 |
 | Honduras | 14 avril | 2008 | 14 mai | 2008 |
@@ -734,6 +736,7 @@ Champ d’application le 24 août 2020
 | Nouvelle-Zélande <sup>a</sup> | 25 septembre | 2008 | 25 octobre | 2008 |
 | Oman | 6 janvier | 2009 | 5 février | 2009 |
 | Ouganda | 25 septembre | 2008 | 25 octobre | 2008 |
+| Ouzbékistan* | 28 juin | 2021 | 28 juillet | 2021 |
 | Pakistan | 5 juillet | 2011 | 4 août | 2011 |
 | Palaos | 11 juin | 2013 | 11 juillet | 2013 |
 | Palestine | 2 avril | 2014 A | 2 mai | 2014 |
@@ -791,7 +794,7 @@ Champ d’application le 24 août 2020
 | Yémen | 26 mars | 2009 | 25 avril | 2009 |
 | Zambie | 1<sup>er</sup> février | 2010 | 3 mars | 2010 |
 | Zimbabwe | 23 septembre | 2013 A | 23 octobre | 2013 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RO 2014 1117
 [^2]: RS 0.120
