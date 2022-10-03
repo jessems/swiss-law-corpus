@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2020-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20200824/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20200824-it-xml-1.xml"
+version: "2022-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20221004/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20221004-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
 
 Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 24 agosto 2020)
+(Stato 4 ottobre 2022)
 
 Gli Stati parte di questa Convenzione,
 
@@ -246,7 +246,7 @@ Ogni persona con disabilità ha il diritto al rispetto della propria integrità 
 
 <sup>1.</sup>
 
-Gli Stati parte dovranno riconoscere il diritto delle persone con disabilità alla libertà di movimento, alla libertà di scelta del propria luogo di residenza e della cittadinanza, su base di uguaglianza con altri, anche assicurando che le persone con disabilità:
+Gli Stati parte dovranno riconoscere il diritto delle persone con disabilità alla libertà di movimento, alla libertà di scelta del proprio luogo di residenza e della cittadinanza, su base di uguaglianza con altri, anche assicurando che le persone con disabilità:
 
 - (a) abbiano il diritto di acquisire e cambiare la cittadinanza e non siano privati della cittadinanza arbitrariamente o a causa della loro disabilità;
 - (b) non siano privati a causa della disabilità, della capacità di ottenere, mantenere il possesso e utilizzare la documentazione relativa alla loro cittadinanza o di altra documentazione di identificazione, o di utilizzare processi relativi quali gli atti di immigrazione, che si rendano necessari per facilitare l’esercizio del diritto alla libertà di movimento;
@@ -603,7 +603,7 @@ I testi in arabo, cinese, francese, inglese, russo e spagnolo della presente Con
 
 (Seguono le firme)
 
-Campo d’applicazione il 24 agosto 2020
+Campo d’applicazione il 4 ottobre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -615,7 +615,7 @@ Campo d’applicazione il 24 agosto 2020
 | Antigua e Barbuda | 28 settembre | 2015 | 28 settembre | 2015 |
 | Arabia Saudita | 24 giugno | 2008 A | 24 luglio | 2008 |
 | Argentina | 2 settembre | 2008 | 2 ottobre | 2008 |
-| Armenia<sup>**</sup> | 22 settembre | 2010 | 22 ottobre | 2010 |
+| Armenia** | 22 settembre | 2010 | 22 ottobre | 2010 |
 | Australia* | 17 luglio | 2008 | 16 agosto | 2008 |
 | Austria** | 26 settembre | 2008 | 26 ottobre | 2008 |
 | Azerbaigian* | 28 gennaio | 2009 | 27 febbraio | 2009 |
@@ -629,6 +629,7 @@ Campo d’applicazione il 24 agosto 2020
 | Bielorussia | 29 novembre | 2016 | 29 dicembre | 2016 |
 | Bolivia | 16 novembre | 2009 | 16 dicembre | 2009 |
 | Bosnia ed Erzegovina | 12 marzo | 2010 | 11 aprile | 2010 |
+| Botswana | 12 luglio | 2021 A | 11 agosto | 2021 |
 | Brasile | 1° agosto | 2008 | 31 agosto | 2008 |
 | Brunei* | 11 aprile | 2016 | 11 maggio | 2016 |
 | Bulgaria | 22 marzo | 2012 | 21 aprile | 2012 |
@@ -651,7 +652,7 @@ Campo d’applicazione il 24 agosto 2020
 | Congo (Kinshasa) | 30 settembre | 2015 A | 30 ottobre | 2015 |
 | Cook, Isole | 8 maggio | 2009 A | 7 giugno | 2009 |
 | Corea del Nord | 6 dicembre | 2016 | 5 gennaio | 2017 |
-| Corea del Sud* | 11 dicembre | 2008 | 10 gennaio | 2009 |
+| Corea del Sud <sup>a</sup> | 11 dicembre | 2008 | 10 gennaio | 2009 |
 | Costa d’Avorio | 10 gennaio | 2014 | 9 febbraio | 2014 |
 | Costa Rica | 1° ottobre | 2008 | 31 ottobre | 2008 |
 | Croazia | 15 agosto | 2007 | 3 maggio | 2008 |
@@ -684,6 +685,7 @@ Campo d’applicazione il 24 agosto 2020
 | Guatemala | 7 aprile | 2009 | 7 maggio | 2009 |
 | Guinea | 8 febbraio | 2008 | 3 maggio | 2008 |
 | Guinea-Bissau | 24 settembre | 2014 | 24 ottobre | 2014 |
+| Guinea equatoriale | 25 marzo | 2022 A | 24 aprile | 2022 |
 | Guyana | 10 settembre | 2014 | 10 ottobre | 2014 |
 | Haiti | 23 luglio | 2009 A | 22 agosto | 2009 |
 | Honduras | 14 aprile | 2008 | 14 maggio | 2008 |
@@ -765,7 +767,7 @@ Campo d’applicazione il 24 agosto 2020
 | Slovacchia* ** | 26 maggio | 2010 | 25 giugno | 2010 |
 | Slovenia | 24 aprile | 2008 | 24 maggio | 2008 |
 | Somalia | 6 agosto | 2019 | 5 settembre | 2019 |
-| Spagna<sup>**</sup> | 3 dicembre | 2007 | 3 maggio | 2008 |
+| Spagna** | 3 dicembre | 2007 | 3 maggio | 2008 |
 | Sri Lanka | 8 febbraio | 2016 | 9 marzo | 2016 |
 | Sudafrica | 30 novembre | 2007 | 3 maggio | 2008 |
 | Sudan | 24 aprile | 2009 | 24 maggio | 2009 |
@@ -785,14 +787,14 @@ Campo d’applicazione il 24 agosto 2020
 | Ungheria** | 20 luglio | 2007 | 3 maggio | 2008 |
 | Unione europea* ** | 23 dicembre | 2010 | 22 gennaio | 2011 |
 | Uruguay | 11 febbraio | 2009 | 13 marzo | 2009 |
+| Uzbekistan* | 28 giugno | 2021 | 28 luglio | 2021 |
 | Vanuatu | 23 ottobre | 2008 | 22 novembre | 2008 |
 | Venezuela* | 24 settembre | 2013 A | 24 ottobre | 2013 |
 | Vietnam | 5 febbraio | 2015 | 7 marzo | 2015 |
 | Yemen | 26 marzo | 2009 | 25 aprile | 2009 |
 | Zambia | 1° febbraio | 2010 | 3 marzo | 2010 |
 | Zimbabwe | 23 settembre | 2013 A | 23 ottobre | 2013 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 2014 1117
 [^2]: RS 0.120
