@@ -4,14 +4,14 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20200506/de/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20200506-de-xml-1.xml"
+version: "2022-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20221006/de/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20221006-de-xml-3.xml"
 format: "akn"
 ---
 
 0.814.05
 
-AS 1992 1125
+AS **1992** 1125
 
 Übersetzung
 
@@ -19,7 +19,7 @@ Basler Übereinkommen <br>über die Kontrolle der grenzüberschreitenden Verbrin
 
 Abgeschlossen in Basel am 22. März 1989 <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990 <br>In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 6. Mai 2020)
+(Stand am 6. Oktober 2022)
 
 *Präambel*
 
@@ -1200,7 +1200,7 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
 - B4020 Abfälle aus der Herstellung, Formulierung und Verwendung von Harzen, Latex, Weichmachern, Leimen/Klebstoffen, soweit sie nicht in Liste A aufgeführt sind und keine Lösungsmittel und andere Verunreinigungen in solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen, beispielsweise wasserlösliche Produkte oder Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Celluloseethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste A (A3050)]
 - B4030 Gebrauchte Einwegphotoapparate mit nicht in Liste A enthaltenen Batterien
 
-Geltungsbereich am 6. Mai 2020
+Geltungsbereich am 6. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1258,6 +1258,7 @@ Geltungsbereich am 6. Mai 2020
 | Gambia | 15. Dezember | 1997 B | 15. März | 1998 |
 | Georgien | 20. Mai | 1999 B | 18. August | 1999 |
 | Ghana | 30. Mai | 2003 B | 28. August | 2003 |
+| Grenada | 15. Oktober | 2021 B | 13. Januar | 2022 |
 | Griechenland | 4. August | 1994 | 2. November | 1994 |
 | Guatemala | 15. Mai | 1995 | 13. August | 1995 |
 | Guinea | 26. April | 1995 B | 25. Juli | 1995 |
@@ -1346,6 +1347,7 @@ Geltungsbereich am 6. Mai 2020
 | Ruanda | 7. Januar | 2004 B | 6. April | 2004 |
 | Rumänien* | 27. Februar | 1991 B | 5. Mai | 1992 |
 | Russland* | 31. Januar | 1995 | 1. Mai | 1995 |
+| Salomoninseln | 25. August | 2022 B | 23. November | 2022 |
 | Sambia | 15. November | 1994 B | 13. Februar | 1995 |
 | Samoa | 22. März | 2002 B | 20. Juni | 2002 |
 | São Tomé und Príncipe | 12. November | 2013 B | 10. Februar | 2014 |
@@ -1381,6 +1383,7 @@ Geltungsbereich am 6. Mai 2020
 | Tunesien | 11. Oktober | 1995 B | 9. Januar | 1996 |
 | Türkei | 22. Juni | 1994 | 20. September | 1994 |
 | Turkmenistan | 25. September | 1996 B | 24. Dezember | 1996 |
+| Tuvalu | 21. August | 2020 B | 19. November | 2020 |
 | Uganda | 11. März | 1999 B | 9. Juni | 1999 |
 | Ukraine | 8. Oktober | 1999 B | 6. Januar | 2000 |
 | Ungarn | 21. Mai | 1990 | 5. Mai | 1992 |
