@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20200506/it/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20200506-it-xml-1.xml"
+version: "2022-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20221006/it/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20221006-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Convenzione di Basilea<br>sul controllo dei movimenti oltre frontiera di rifiuti <br>pericolosi e sulla loro eliminazione
 
-Conchiusa a Basilea il 22 marzo 1989
+Conchiusa a Basilea il 22 marzo 1989<br>Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990<br>Entrata in vigore per la Svizzera il 5 maggio 1992
 
-Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
-
-Entrata in vigore per la Svizzera il 5 maggio 1992
-
-(Stato 6 maggio 2020)
+(Stato 6 ottobre 2022)
 
 *Preambolo*
 
@@ -1213,7 +1209,7 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
 - B4020 Rifiuti derivanti dalla produzione, preparazione e uso di resine, latex, plastificanti, colle/adesivi non inclusi nell’elenco A, liberi da solventi e altri agenti inquinanti in misura tale da non presentare le caratteristiche di cui all’allegato III, ad esempio prodotti a base di acqua o colle a base di amido di caseina, destrina, eteri di cellulosa, alcool polivinilici (cfr. la voce corrispondente nell’elenco A [A3050])
 - B4030 Macchine fotografiche monouso, con batterie non incluse nell’elenco A
 
-Campo d’applicazione il 6 maggio 2020
+Campo d’applicazione il 6 ottobre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1264,7 +1260,7 @@ Campo d’applicazione il 6 maggio 2020
 | Corea (Nord) | 10 luglio | 2008 A | 8 ottobre | 2008 |
 | Corea (Sud) | 28 febbraio | 1994 A | 29 maggio | 1994 |
 | Costa Rica | 7 marzo | 1995 A | 5 giugno | 1995 |
-| Côte d'Ivoire | 1° dicembre | 1994 A | 1° marzo | 1995 |
+| Côte d’Ivoire | 1° dicembre | 1994 A | 1° marzo | 1995 |
 | Croazia | 9 maggio | 1994 A | 7 agosto | 1994 |
 | Cuba* | 3 ottobre | 1994 A | 1° gennaio | 1995 |
 | Danimarca <sup>c</sup> | 6 febbraio | 1994 | 7 maggio | 1994 |
@@ -1291,6 +1287,7 @@ Campo d’applicazione il 6 maggio 2020
 | Gibuti | 31 maggio | 2002 A | 29 agosto | 2002 |
 | Giordania | 22 giugno | 1989 | 5 maggio | 1992 |
 | Grecia | 4 agosto | 1994 | 2 novembre | 1994 |
+| Grenada | 15 ottobre | 2021 A | 13 gennaio | 2022 |
 | Guatemala | 15 maggio | 1995 | 13 agosto | 1995 |
 | Guinea | 26 aprile | 1995 A | 25 luglio | 1995 |
 | Guinea equatoriale | 7 febbraio | 2003 A | 8 maggio | 2003 |
@@ -1373,6 +1370,7 @@ Campo d’applicazione il 6 maggio 2020
 | Saint Kitts e Nevis* | 7 settembre | 1994 A | 5 dicembre | 1994 |
 | Saint Lucia | 9 dicembre | 1993 A | 9 marzo | 1994 |
 | Saint Vincent e Grenadine | 2 dicembre | 1996 A | 2 marzo | 1997 |
+| Salomone, Isole | 25 agosto | 2022 A | 23 novembre | 2022 |
 | Samoa | 22 marzo | 2002 A | 20 giugno | 2002 |
 | São Tomé e Príncipe | 12 novembre | 2013 A | 10 febbraio | 2014 |
 | Seicelle | 11 maggio | 1993 A | 9 agosto | 1993 |
@@ -1400,6 +1398,7 @@ Campo d’applicazione il 6 maggio 2020
 | Tunisia | 11 ottobre | 1995 A | 9 gennaio | 1996 |
 | Turchia | 22 giugno | 1994 | 20 settembre | 1994 |
 | Turkmenistan | 25 settembre | 1996 A | 24 dicembre | 1996 |
+| Tuvalu | 21 agosto | 2020 A | 19 novembre | 2020 |
 | Ucraina | 8 ottobre | 1999 A | 6 gennaio | 2000 |
 | Uganda | 11 marzo | 1999 A | 9 giugno | 1999 |
 | Ungheria | 21 maggio | 1990 | 5 maggio | 1992 |
@@ -1413,11 +1412,11 @@ Campo d’applicazione il 6 maggio 2020
 | Zambia | 15 novembre | 1994 A | 13 febbraio | 1995 |
 | Zimbabwe | 1° marzo | 2012 A | 30 maggio | 2012 |
 | * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 30 ott. 1995 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup>Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>c</sup>La Conv. non si applica né alle isole Färoer, né alla Groenlandia. |  |  |  |  |
-| <sup>d</sup>La Conv. non si applica a Tokelau. |  |  |  |  |
-| <sup>e</sup>La Conv. si applica al Regno in Europa. |  |  |  |  |
+| <sup>a</sup> Dal 30 ott. 1995 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| <sup>c</sup> La Conv. non si applica né alle isole Färoer, né alla Groenlandia. |  |  |  |  |
+| <sup>d</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| <sup>e</sup> La Conv. si applica al Regno in Europa. |  |  |  |  |
 
 [^1]: Introdotto dalla Dec. III/1 della 3a Conferenza delle Parti il 22 set. 1995, in vigore per la Svizzera dal 5 dic. 2019 (RU 2020 4727).
 [^2]: Introdotto dalla Dec. III/1 della 3a Conferenza delle Parti il 22 set. 1995, in vigore per la Svizzera dal 5 dic. 2019 (RU 2020 4727).
