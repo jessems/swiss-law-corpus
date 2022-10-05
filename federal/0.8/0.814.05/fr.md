@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination (avec annexes)"
 lang: "fr"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20200506/fr/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20200506-fr-xml-1.xml"
+version: "2022-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20221006/fr/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20221006-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 31 janvier 1990
 
 Entrée en vigueur pour la Suisse le 5 mai 1992
 
-(Etat le 6 mai 2020)
+(État le 6 octobre 2022)
 
 *Préambule*
 
@@ -236,7 +236,7 @@ Lorsque, dans un mouvement transfrontière de déchets, ces déchets ne sont jur
 
 ###### Art. 7 Mouvements transfrontières en provenance d’une Partie à travers le territoire d’États qui ne sont pas Parties
 
-Les dispositions du par. 2 de l’art. 6 de la Convention s’appliquent *mutatis m**u**tandis*aux mouvements transfrontières de déchets dangereux ou d’autres déchets en provenance d’une Partie à travers un ou plusieurs États qui ne sont pas Parties.
+Les dispositions du par. 2 de l’art. 6 de la Convention s’appliquent *mutatis mutandis*aux mouvements transfrontières de déchets dangereux ou d’autres déchets en provenance d’une Partie à travers un ou plusieurs États qui ne sont pas Parties.
 
 ###### Art. 8 Obligation de réimporter
 
@@ -1206,7 +1206,7 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
 - B4020 Déchets issus de la production, de la préparation et de l’utilisation de résines, de latex, de plastifiants ou de colles et adhésifs, ne figurant pas sur la liste A et dépourvus de solvants et d’autres contaminants de sorte qu’ils ne possèdent pas les caractéristiques de danger mentionnées à l’annexe III, par exemple lorsqu’ils sont à base d’eau ou de colles à base de caséine, d’amidon, dextrine, éthers cellulosiques et alcools polyvinyliques [voir rubrique correspondante de la liste A (A3050)]
 - B4030 Appareils photographiques jetables hors d’usage, ne contenant pas de piles figurant sur la liste A
 
-Champ d’application le 6 mai 2020
+Champ d’application le 6 octobre 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1279,6 +1279,7 @@ Champ d’application le 6 mai 2020
 | Géorgie | 20 mai | 1999 A | 18 août | 1999 |
 | Ghana | 30 mai | 2003 A | 28 août | 2003 |
 | Grèce | 4 août | 1994 | 2 novembre | 1994 |
+| Grenade | 15 octobre | 2021 A | 13 janvier | 2022 |
 | Guatemala | 15 mai | 1995 | 13 août | 1995 |
 | Guinée | 26 avril | 1995 A | 25 juillet | 1995 |
 | Guinée-Bissau | 9 février | 2005 A | 10 mai | 2005 |
@@ -1287,6 +1288,7 @@ Champ d’application le 6 mai 2020
 | Honduras | 27 décembre | 1995 A | 26 mars | 1996 |
 | Hongrie | 21 mai | 1990 | 5 mai | 1992 |
 | Îles Cook | 29 juin | 2004 A | 27 septembre | 2004 |
+| Îles Salomon | 25 août | 2022 A | 23 novembre | 2022 |
 | Inde | 24 juin | 1992 | 22 septembre | 1992 |
 | Indonésie* | 20 septembre | 1993 A | 19 décembre | 1993 |
 | Iran | 5 janvier | 1993 A | 5 avril | 1993 |
@@ -1396,6 +1398,7 @@ Champ d’application le 6 mai 2020
 | Tunisie | 11 octobre | 1995 A | 9 janvier | 1996 |
 | Turkménistan | 25 septembre | 1996 A | 24 décembre | 1996 |
 | Turquie | 22 juin | 1994 | 20 septembre | 1994 |
+| Tuvalu | 21 août | 2020 A | 19 novembre | 2020 |
 | Ukraine | 8 octobre | 1999 A | 6 janvier | 2000 |
 | Union européenne* | 7 février | 1994 | 8 mai | 1994 |
 | Uruguay* | 20 décembre | 1991 | 5 mai | 1992 |
@@ -1405,7 +1408,7 @@ Champ d’application le 6 mai 2020
 | Yémen | 21 février | 1996 A | 21 mai | 1996 |
 | Zambie | 15 novembre | 1994 A | 13 février | 1995 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 A | 30 mai | 2012 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup>Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup>La Convention s’applique au îles Féroé et au Groenland.<sup>d</sup>La Convention ne s’applique pas aux Tokélaou.<sup>e</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> La Convention s’applique aux Îles Féroé et au Groenland.<sup>d</sup> La Convention ne s’applique pas aux Tokélaou.<sup>e</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Introduit par la D III/1 de la 3e réunion de la Conférence des Parties du 22 sept. 1995, en vigueur pour la Suisse depuis le 5 déc. 2019 (RO 2020 4727).
 [^2]: Introduit par la D III/1 de la 3e réunion de la Conférence des Parties du 22 sept. 1995, en vigueur pour la Suisse depuis le 5 déc. 2019 (RO 2020 4727).
