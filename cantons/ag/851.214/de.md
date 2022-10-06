@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.214"
 title: "Verordnung betreffend schutzbedürftige Personen aus der Ukraine"
 lang: "de"
-version: "2022-06-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.214/versions/3205/show_as_json"
+version: "2022-10-07"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.214/versions/3237/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33896"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend schutzbedürftige Personen aus der Ukraine
 
 (Schutzbedürftigen-Verordnung, SbV)
 
-Vom 06.04.2022 (Stand 01.06.2022)
+Vom 06.04.2022 (Stand 07.10.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -67,7 +67,14 @@ beschliesst:
 
 <sup>1</sup> Effektiv verfüg- und verwendbare Geldmittel von schutzbedürftigen Personen sind bei der Bedarfsprüfung anzurechnen.
 
-<sup>2</sup> Wertgegenstände und andere persönliche Effekten werden in den ersten sechs Monaten nicht berücksichtigt.
+<sup>2</sup> Verfügbare Wertgegenstände und andere persönliche Effekten sind bei der Bedarfsberechnung zu berücksichtigen. \*
+
+<sup>3</sup> Vermögenswerte in der Ukraine sind bei der Bedarfsprüfung anzurechnen, ausgenommen: \*
+
+- a) nahestehende Personen bestreiten damit ihren Lebensunterhalt und/oder
+- b) die Rückkehr sowie die Reintegration in die Ukraine würde dadurch erschwert.
+
+<sup>4</sup> Bei Fahrzeugen wird auf die Anrechnung verzichtet. \*
 
 ###### § 7 Einkommensfreibetrag, Integrationszulage
 
@@ -126,12 +133,18 @@ Filippi
 | 06.04.2022 | 08.04.2022 | Erlass | Erstfassung | 2022/09-01 |
 | 18.05.2022 | 01.06.2022 | Titel 3<sup>bis</sup>. | eingefügt | 2022/11-02 |
 | 18.05.2022 | 01.06.2022 | § 10a | eingefügt | 2022/11-02 |
+| 28.09.2022 | 07.10.2022 | § 6 Abs. 2 | geändert | 2022/15-11 |
+| 28.09.2022 | 07.10.2022 | § 6 Abs. 3 | eingefügt | 2022/15-11 |
+| 28.09.2022 | 07.10.2022 | § 6 Abs. 4 | eingefügt | 2022/15-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.04.2022 | 08.04.2022 | Erstfassung | 2022/09-01 |
+| § 6 Abs. 2 | 28.09.2022 | 07.10.2022 | geändert | 2022/15-11 |
+| § 6 Abs. 3 | 28.09.2022 | 07.10.2022 | eingefügt | 2022/15-11 |
+| § 6 Abs. 4 | 28.09.2022 | 07.10.2022 | eingefügt | 2022/15-11 |
 | Titel 3<sup>bis</sup>. | 18.05.2022 | 01.06.2022 | eingefügt | 2022/11-02 |
 | § 10a | 18.05.2022 | 01.06.2022 | eingefügt | 2022/11-02 |
 
