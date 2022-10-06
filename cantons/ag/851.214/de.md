@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.214"
 title: "Verordnung betreffend schutzbedürftige Personen aus der Ukraine"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218961/de"
+version: "2022-10-07"
+source: "https://www.lexfind.ch/tolv/221616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33896"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 betreffend schutzbedürftige Personen aus der Ukraine
 (Schutzbedürftigen-Verordnung, SbV)
-Vom 6. April 2022 (Stand 1. Juni 2022)
+Vom 6. April 2022 (Stand 7. Oktober 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 80a, 81, 82 Abs. 1, 3 und 3 bis, 82a sowie 85 Abs. 4 des Asylgesetzes (AsylG) vom 26. Juni 1998 1), Art. 30 Abs. 1 lit. l des Bundesgesetzes über
@@ -108,7 +108,16 @@ Anrechnung von Vermögen
 Effektiv verfüg- und verwendbare Geldmittel von schutzbedürftigen Personen sind
 bei der Bedarfsprüfung anzurechnen.
 2
-Wertgegenstände und andere persönliche Effekten werden in den ersten sechs Monaten nicht berücksichtigt.
+Verfügbare Wertgegenstände und andere persönliche Effekten sind bei der Bedarfsberechnung zu berücksichtigen. *
+3
+Vermögenswerte in der Ukraine sind bei der Bedarfsprüfung anzurechnen, ausgenommen: *
+a)
+nahestehende Personen bestreiten damit ihren Lebensunterhalt und/oder
+b)
+die Rückkehr sowie die Reintegration in die Ukraine würde dadurch
+erschwert.
+4
+Bei Fahrzeugen wird auf die Anrechnung verzichtet. *
 § 7
 Einkommensfreibetrag, Integrationszulage
 1
@@ -173,26 +182,41 @@ FILIPPI
 
 851.214
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 18.05.2022
 18.05.2022
+28.09.2022
+28.09.2022
+28.09.2022
 
 Inkrafttreten
 01.06.2022
 01.06.2022
+07.10.2022
+07.10.2022
+07.10.2022
 
 Element
 Titel 3bis.
 § 10a
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
 
 Änderung
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
 2022/11-02
 2022/11-02
+2022/15-11
+2022/15-11
+2022/15-11
 
 5
 
@@ -200,23 +224,38 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
 Titel 3bis.
 § 10a
 
 6
 
-Beschluss
+Beschlussdatum
+28.09.2022
+28.09.2022
+28.09.2022
 18.05.2022
 18.05.2022
 
 Inkrafttreten
+07.10.2022
+07.10.2022
+07.10.2022
 01.06.2022
 01.06.2022
 
 Änderung
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2022/15-11
+2022/15-11
+2022/15-11
 2022/11-02
 2022/11-02
