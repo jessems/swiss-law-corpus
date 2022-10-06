@@ -4,8 +4,8 @@ sr: "0.783.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/167_167_167"
 title: "Satzung des Weltpostvereins vom 10. Juli 1964"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/167_167_167/20190701/de/xml/fedlex-data-admin-ch-eli-cc-1966-167_167_167-20190701-de-xml-1.xml"
+version: "2022-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/167_167_167/20221007/de/xml/fedlex-data-admin-ch-eli-cc-1966-167_167_167-20221007-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **1966** 197; BBl **1965** II 521
 
-Satzung des Weltpostvereins**<sup>[^1]</sup>**
+Satzung des Weltpostvereins<sup>[^1]</sup>
 
 Abgeschlossen in Wien am 10. Juli 1964 <br>Von der Bundesversammlung genehmigt am 16. Dezember 1965[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 4. Februar 1966 <br>In Kraft getreten für die Schweiz am 1. Januar 1966
 
-Abgeändert durch die Zusatzprotokolle von Tokyo 1969, Lausanne 1974, Hamburg 1984, Washington 1989, Seoul 1994, Beijing 1999, Bukarest 2004, Genf 2008, Istanbul 2016 und Addis Abeba 2018[^3]
+Abgeändert durch die Zusatzprotokolle von Tokyo 1969, Lausanne 1974, Hamburg 1984, Washington 1989, Seoul 1994, Beijing 1999, Bukarest 2004, Genf 2008, Istanbul 2016, Addis Abeba 2018 und Abidjan 2021[^3]
 
-(Stand am 1. Juli 2019)
+(Stand am 7. Oktober 2022)
 
-*Präambel*[^4]
+# Präambel[^4]
 
-Im Bestreben, die Völkerverbindung durch einen wirkungsvollen Betrieb der Postdienste zu fördern und einen Beitrag zur Erreichung der hohen Ziele der internationalen Zusammenarbeit in kulturellen, sozialen und wirtschaftlichen Belangen zu leisten, haben die Bevollmächtigten der Regierungen der vertragschliessenden Länder unter dem Vorbehalt der Ratifikation diese Satzung verabschiedet.
+Im Bestreben, die Völkerverbindung durch einen wirkungsvollen Betrieb der Postdienste zu fördern und einen Beitrag zur Erreichung der hohen Ziele der internationalen Zusammenarbeit in kulturellen, sozialen und wirtschaftlichen Belangen zu leisten, haben die Bevollmächtigten der Regierungen der vertragschliessenden Länder unter dem Vorbehalt der Ratifikation, *Annahme oder Genehmigung*[^5] diese Satzung verabschiedet.
 
-Aufgabe des Vereins ist es, die nachhaltige Entwicklung weltweiter hochwertiger, effizienter und allgemein zugänglicher Postdienste mit dem Ziel zu fördern, die Kommunikation zwischen den Menschen dieser Erde zu erleichtern, und zwar durch:
+Aufgabe des *Weltpostvereins (nachfolgend als «der Verein» bezeichnet)*[^6] ist es, die nachhaltige Entwicklung weltweiter hochwertiger, effizienter und allgemein zugänglicher Postdienste mit dem Ziel zu fördern, die Kommunikation zwischen den Menschen dieser Erde zu erleichtern, und zwar durch:
 
 - – Gewährleistung des freien Umlaufs der Postsendungen auf dem einheitlichen, aus zusammengeschlossenen Netzen bestehenden Postgebiet;
 - – Förderung der Annahme fairer gemeinsamer Normen und der Nutzung der Technologie;
@@ -39,27 +39,27 @@ Aufgabe des Vereins ist es, die nachhaltige Entwicklung weltweiter hochwertiger,
 
 ###### Art. 1 Wesen und Zweck des Vereins
 
-<sup>1.</sup> Die Länder, die diese Satzung annehmen, bilden *im Rahmen der zwischenstaat**lichen Organisation mit der Bezeichnung* «Weltpostverein»[^5] ein einheitliches Postgebiet für den gegenseitigen Austausch von Postsendungen. Die Freiheit des Durchgangs ist *vorbehaltlich der in den Verträgen des Vereins*[^6]*genannten Bedingungen* im gesamten Vereinsgebiet gewährleistet
+<sup>1.</sup> Die Länder, die diese Satzung annehmen, bilden *im Rahmen der**zwischenstaat**lichen**Organisation mit der Bezeichnung* «Weltpostverein»[^7] ein einheitliches Postgebiet für den gegenseitigen Austausch von Postsendungen. Die Freiheit des Durchgangs ist *vorbehaltlich der in den Verträgen des Vereins*[^8]*und ihren Zusatzprotokollen*[^9]*genannten Bedingungen* *(nachfolgend kollektiv als «Verträge des Vereins» bezeichnet)*[^10] im gesamten Vereinsgebiet gewährleistet
 
 <sup>2.</sup> Zweck des Vereins ist der Aufbau und die Vervollkommnung der Postdienste sowie die Förderung der internationalen Zusammenarbeit in diesem Bereich.
 
 <sup>3.</sup> Der Verein beteiligt sich im Rahmen seiner Möglichkeiten an der von den Mitgliedsländern gewünschten technischen Hilfeleistung auf dem Gebiet des Postwesens.
 
-###### Art. 1<sup>bis</sup>[^7] Begriffsbestimmungen
+###### Art. 1<sup>bis</sup>[^11] Begriffsbestimmungen
 
 <sup>1.</sup>
 
-Im Rahmen der Verträge des Weltpostvereins gelten folgende Begriffsbestimmungen:
+Im Rahmen der Verträge des *Vereins*[^12] gelten folgende Begriffsbestimmungen:
 
-- 1.1 Postdienst: Sämtliche *internationale* Leistungen der Post, deren Umfang *durch die Verträge des Vereins* festgelegt *und geregelt* wird. Mit diesen Leistungen ist im Wesentlichen die Verpflichtung verbunden, bestimmten sozialen und wirtschaftlichen Bestrebungen der Mitgliedsländer durch Einsammeln, *Bearbeiten*[^8], Weiterleiten und Zustellen der Postsendungen zu entsprechen.
+- 1.1 Postdienst: Sämtliche *internationale* Leistungen der Post, deren Umfang *durch die Verträge des Vereins* festgelegt *und geregelt* wird. Mit diesen Leistungen ist im Wesentlichen die Verpflichtung verbunden, bestimmten sozialen und wirtschaftlichen Bestrebungen der Mitgliedsländer durch Einsammeln, *Bearbeiten*[^13], Weiterleiten und Zustellen der Postsendungen zu entsprechen.
 - 1.2 Mitgliedsland: Land, das die in Artikel 2 der Satzung genannten Bedingungen erfüllt.
-- 1.3 Einheitliches Postgebiet (ein und dasselbe Postgebiet): Verpflichtung der Vertragsparteien der WPV-Verträge, *vorbehaltlich der in diesen Verträgen*[^9] *genannten Bedingungen* nach dem Grundsatz der Gegenseitigkeit den Austausch der Postsendungen unter Wahrung der Freiheit des Durchgangs sicherzustellen und Postsendungen, die aus anderen Ländern stammen und durch ihr Land geleitet werden, genauso zu behandeln wie ihre eigenen Postsendungen.
-- 1.4 Freiheit des Durchgangs: Grundsatz, dass ein vermittelndes Mitgliedsland *vorbehaltlich der in den Verträgen des Vereins*[^10] *genannten Bedingungen* verpflichtet ist, den Transport der ihm im Durchgangsverkehr nach einem anderen Mitgliedsland[^11] übergebenen Postsendungen zu gewährleisten und die Postsendungen dabei wie Inlandspost zu behandeln.
-- 1.5 Briefsendungen: Die im Weltpostvertrag beschriebenen Sendungen.
-- 1.6. (*Aufgehoben*)[^12]
-- 1.6<sup>bis</sup> *Postsendung: Oberbegriff zur Bezeichnung jeder vom benannten Betreiber eines Mitgliedslands durchgeführten Beförderung (Briefsendung, Postpaket, Postanweisung usw.), wie sie im Weltpostvertrag und im Postzahlungsdienste-Übereinkommen und in ihren jeweiligen Ergänzenden Bestimmungen*[^13]*beschrieben ist.*
-- 1.7 Benannter Betreiber: Jede staatliche oder nichtstaatliche Stelle[^14], die vom Mitgliedsland offiziell zur Sicherstellung des Betriebs der Postdienste und zur Erfüllung der sich aus den Verträgen des Vereins ergebenden Pflichten auf seinem Gebiet ernannt worden ist.
-- 1.8 Vorbehalt: Ein Vorbehalt ist eine Ausnahmeregelung, durch die ein Mitgliedsland die Rechtswirkung einer Klausel aus einem der Verträge, mit Ausnahme der Satzung und der Allgemeinen Verfahrensordnung, in seiner Anwendung auf dieses Mitgliedsland ausschliessen oder abändern will. Jeder Vorbehalt muss mit Ziel und Zweck des Vereins gemäss Präambel und Artikel 1 der Satzung vereinbar sein. Er ist ordnungsgemäss zu begründen und muss mit der für die Genehmigung des betreffenden Vertrages erforderlichen Mehrheit angenommen und in sein Schlussprotokoll aufgenommen werden[^15].
+- 1.3 Einheitliches Postgebiet (ein und dasselbe Postgebiet): Verpflichtung der Vertragsparteien der WPV-Verträge, *vorbehaltlich der in diesen Verträgen*[^14] *genannten Bedingungen* nach dem Grundsatz der Gegenseitigkeit den Austausch der Postsendungen unter Wahrung der Freiheit des Durchgangs sicherzustellen und Postsendungen, die aus anderen Ländern stammen und durch ihr Land geleitet werden, genauso zu behandeln wie ihre eigenen Postsendungen.
+- 1.4 Freiheit des Durchgangs: Grundsatz, dass ein vermittelndes Mitgliedsland *vorbehaltlich der in den Verträgen des Vereins*[^15] *genannten Bedingungen* verpflichtet ist, den Transport der ihm im Durchgangsverkehr nach einem anderen Mitgliedsland[^16] übergebenen Postsendungen zu gewährleisten und die Postsendungen dabei wie Inlandspost zu behandeln.
+- 1.5 *(Aufgehoben)*[^17]
+- 1.6. (*Aufgehoben*)[^18]
+- 1.6<sup>bis</sup> *Postsendung: Oberbegriff zur Bezeichnung jeder vom benannten Betreiber eines Mitgliedslands durchgeführten Beförderung (Briefsendung, Postpaket, Postanweisung usw.), wie sie im Weltpostvertrag, in den Abkommen des Vereins (nach Art. 22 der Satzung)*[^19]*und in ihren jeweiligen Ergänzenden Bestimmungen*[^20]*beschrieben ist.*
+- 1.7 Benannter Betreiber: Jede staatliche oder nichtstaatliche Stelle[^21], die vom Mitgliedsland offiziell zur Sicherstellung des Betriebs der Postdienste und zur Erfüllung der sich aus den Verträgen des Vereins ergebenden Pflichten auf seinem Gebiet ernannt worden ist.
+- 1.8 Vorbehalt: Ein Vorbehalt ist eine Ausnahmeregelung, durch die ein Mitgliedsland die Rechtswirkung einer Klausel aus einem der Verträge, mit Ausnahme der Satzung und der Allgemeinen Verfahrensordnung, in seiner Anwendung auf dieses Mitgliedsland ausschliessen oder abändern will. Jeder Vorbehalt muss mit Ziel und Zweck des Vereins gemäss Präambel und Artikel 1 der Satzung vereinbar sein. Er ist ordnungsgemäss zu begründen und muss mit der für die Genehmigung des betreffenden Vertrages erforderlichen Mehrheit angenommen und in sein Schlussprotokoll aufgenommen werden[^22].
 
 ###### Art. 2 Mitglieder des Vereins
 
@@ -82,7 +82,7 @@ Zum Bereich des Vereins gehören:
 
 ###### Art. 4 Besondere Verbindungen
 
-<sup>1.</sup> Die Mitgliedsländer, deren benannte Betreiber Gebiete versorgen, die dem Verein nicht angehören, sind verpflichtet, den anderen Mitgliedsländern[^16] als Vermittler zu dienen. Für diese besonderen Verbindungen gelten die Bestimmungen des Weltpostvertrags sowie die Ergänzenden Bestimmungen.
+<sup>1.</sup> Die Mitgliedsländer, deren benannte Betreiber *Postdienste im Auftrag von Gebieten erbringen*[^23], die dem Verein nicht angehören, sind verpflichtet, den anderen Mitgliedsländern[^24] als Vermittler zu dienen. Für diese besonderen Verbindungen gelten die Bestimmungen des Weltpostvertrags sowie die Ergänzenden Bestimmungen.
 
 ###### Art. 5 Sitz des Vereins
 
@@ -92,15 +92,15 @@ Zum Bereich des Vereins gehören:
 
 <sup>1.</sup> Amtssprache des Vereins ist das Französische.
 
-###### Art. 7[^17] Währungseinheit
+###### Art. 7[^25] Währungseinheit
 
 <sup>1.</sup> Die in den Verträgen des Weltpostvereins festgeschriebene Währung ist die Rechnungseinheit des Internationalen Währungsfonds (IWF).
 
 ###### Art. 8 Engere Vereine. Besondere Vereinbarungen
 
-<sup>1.</sup> Die Mitgliedsländer oder ihre benannten Betreiber können, sofern es mit der Gesetzgebung dieser Länder[^18] vereinbar ist, Engere Vereine bilden und besondere Vereinbarungen über den internationalen Postdienst treffen. Derartige Vereinbarungen dürfen jedoch keine Bestimmungen enthalten, die im Vergleich zu jenen der Verträge des Weltpostvereins, denen die betreffenden Mitgliedsländer beigetreten sind, ungünstigere Bedingungen für die Postkundinnen und Postkunden mit sich bringen.
+<sup>1.</sup> Die Mitgliedsländer oder ihre benannten Betreiber können, sofern es mit der Gesetzgebung dieser Länder[^26] vereinbar ist, Engere Vereine bilden und besondere Vereinbarungen über den *Postdienst*[^27] treffen. Derartige Vereinbarungen dürfen jedoch keine Bestimmungen enthalten, die im Vergleich zu jenen der Verträge des Weltpostvereins, denen die betreffenden Mitgliedsländer beigetreten sind, ungünstigere Bedingungen für die Postkundinnen und Postkunden mit sich bringen.
 
-<sup>2.</sup> Die Engeren Vereine können Beobachterinnen und Beobachter zu den Kongressen, *zum Verwaltungsrat, zum Rat für Postbetrieb und anderen vom Verein organisierten*[^19] Konferenzen und Tagungen entsenden[^20].
+<sup>2.</sup> Die Engeren Vereine können Beobachterinnen und Beobachter zu den Kongressen, *zum Verwaltungsrat, zum Rat für Postbetrieb und anderen vom Verein organisierten*[^28] Konferenzen und Tagungen entsenden[^29].
 
 <sup>3.</sup> Der Verein kann Beobachterinnen und Beobachter zu den Kongressen, Konferenzen und Tagungen der Engeren Vereine entsenden.
 
@@ -114,7 +114,7 @@ Zum Bereich des Vereins gehören:
 
 ## 2. Kapitel: Beitritt zum oder Aufnahme in den Verein. Austritt aus dem Verein
 
-###### Art. 11[^21] Beitritt zum oder Aufnahme in den Verein. Verfahren
+###### Art. 11[^30] Beitritt zum oder Aufnahme in den Verein. Verfahren
 
 <sup>1.</sup> Jedes Mitglied der Organisation der Vereinten Nationen kann dem Verein beitreten.
 
@@ -122,19 +122,19 @@ Zum Bereich des Vereins gehören:
 
 <sup>3.</sup> Der Beitritt zum bzw. der Antrag auf Aufnahme in den Verein muss eine förmliche Beitrittserklärung zur Satzung und zu den verbindlichen Verträgen des Vereins umfassen. Die Beitrittserklärung bzw. der Aufnahmeantrag ist von der Regierung des betreffenden Landes an den Generaldirektor des Internationalen Büros zu richten, der entweder den Mitgliedsländern den erfolgten Beitritt notifiziert oder deren Stellungnahme zum eingebrachten Antrag einholt.
 
-<sup>4.</sup> Ein Land, das der Organisation der Vereinten Nationen nicht angehört, gilt in der Eigenschaft als Mitgliedsland zugelassen, wenn seinem Antrag von mindestens zwei Dritteln der Mitgliedsländer des Vereins zugestimmt worden ist. Hat ein Mitgliedsland innerhalb von vier Monaten ab dem Datum der Konsultation[^22] nicht geantwortet, so gilt dies als Stimmenthaltung.
+<sup>4.</sup> Ein Land, das der Organisation der Vereinten Nationen nicht angehört, gilt in der Eigenschaft als Mitgliedsland zugelassen, wenn seinem Antrag von mindestens zwei Dritteln der Mitgliedsländer des Vereins zugestimmt worden ist. *Ist die Antwort eines Mitgliedlands nicht*[^31] innerhalb von vier Monaten ab dem Datum der Konsultation[^32] *beim Internationalen Büro eingegangen*[^33], so gilt dies als Stimmenthaltung. *Die oben genannten Antworten, die auf physischem oder sicherem elektronischen Weg beim Internationalen Büro einzureichen sind, müssen von einer ordnungsgemäss ermächtigten Vertreterin oder von einem ordnungsgemäss ermächtigten Vertreter der Regierungsbehörde des betreffenden Mitgliedslands unterzeichnet werden. Für die Zwecke dieses Absatzes bezieht sich der Ausdruck «sicherer elektronischer Weg» auf jedes elektronische Mittel zur Verarbeitung, Speicherung und Übermittlung von Daten, das die Vollständigkeit, Integrität und Vertraulichkeit dieser Daten bei der Einreichung der oben genannten Antworten durch ein Mitgliedsland gewährleistet.*[^34]
 
 <sup>5.</sup> Der Beitritt bzw. die Aufnahme als Mitglied wird den Regierungen der Mitgliedsländer vom Generaldirektor des Internationalen Büros notifiziert. Der Beitritt bzw. die Aufnahme wird mit dem Tag dieser Notifikation wirksam.
 
-###### Art. 12[^23] Austritt aus dem Verein. Verfahren
+###### Art. 12[^35] Austritt aus dem Verein. Verfahren
 
 <sup>1.</sup> Jedes Mitgliedsland kann durch Kündigung der Satzung aus dem Verein austreten. Die Kündigung ist von der Regierung des betreffenden Landes an den Generaldirektor des Internationalen Büros und von diesem an die Regierungen der Mitgliedsländer zu richten.
 
-<sup>2.</sup> Der Austritt aus dem Verein wird mit Ablauf eines Jahres, gerechnet ab dem Tag des Eingangs der Kündigung beim Generaldirektor des Internationalen Büros nach Absatz 1, wirksam.
+<sup>2.</sup> Der Austritt aus dem Verein wird *ein Jahr nach*[^36] Eingang der Kündigung beim Generaldirektor des Internationalen Büros nach Absatz 1 wirksam.
 
 ## 3. Kapitel: Organisation des Vereins
 
-###### Art. 13[^24] Organe des Vereins
+###### Art. 13[^37] Organe des Vereins
 
 <sup>1.</sup> Die Organe des Vereins sind der Kongress, der Verwaltungsrat, der Rat für Postbetrieb und das Internationale Büro.
 
@@ -152,31 +152,31 @@ Zum Bereich des Vereins gehören:
 
 ###### Art. 16 Verwaltungskonferenzen
 
-<sup>1.</sup> (*Aufgehoben*)[^25]
+<sup>1.</sup> (*Aufgehoben*)[^38]
 
-###### Art. 17[^26] Verwaltungsrat
+###### Art. 17[^39] Verwaltungsrat
 
 <sup>1.</sup> Der Verwaltungsrat (CA) gewährleistet in der Zeit zwischen zwei Kongressen die Fortführung der Vereinsarbeiten nach den Bestimmungen der Verträge des Vereins.
 
 <sup>2.</sup> Die Mitglieder des Verwaltungsrats üben ihre Tätigkeit im Namen und im Interesse des Vereins aus.
 
-###### Art. 18[^27] Rat für Postbetrieb
+###### Art. 18[^40] Rat für Postbetrieb
 
 <sup>1.</sup> Der Rat für Postbetrieb (CEP) ist für die betrieblichen, kommerziellen, technischen und wirtschaftlichen Angelegenheiten des Postwesens zuständig.
 
-<sup>2.</sup> Die Mitglieder des CEP nehmen ihre Aufgaben im Namen und im Interesse des Vereins wahr.[^28]
+<sup>2.</sup> Die Mitglieder des CEP nehmen ihre Aufgaben im Namen und im Interesse des Vereins wahr.[^41]
 
 ###### Art. 19 Sonderkommissionen
 
-<sup>1.</sup> (*Aufgehoben*)[^29]
+<sup>1.</sup> (*Aufgehoben*)[^42]
 
-###### Art. 20[^30] Internationales Büro
+###### Art. 20[^43] Internationales Büro
 
 <sup>1.</sup> Eine zentrale Stelle, die am Sitz des Vereins unter der Bezeichnung Internationales Büro des Weltpostvereins tätig ist, von einem Generaldirektor geleitet wird und unter der Aufsicht des Verwaltungsrats steht, dient als Vollzugs-, Unterstützungs-, Verbindungs-, Informations- und Beratungsorgan.
 
 ## 4. Kapitel: Finanzen des Vereins
 
-###### Art. 21[^31] Ausgaben des Vereins. Beiträge der Mitgliedsländer
+###### Art. 21[^44] Ausgaben des Vereins. Beiträge der Mitgliedsländer
 
 <sup>1.</sup>
 
@@ -187,9 +187,9 @@ Jeder Kongress setzt die folgenden Höchstbeträge fest:
 
 <sup>2.</sup> Der Höchstbetrag nach Absatz 1 darf unter Beachtung der einschlägigen Bestimmungen der Allgemeinen Verfahrensordnung nötigenfalls überschritten werden.
 
-<sup>3.</sup> Die Ausgaben des Vereins, einschliesslich der allfälligen Ausgaben nach Absatz 2, werden von den Mitgliedsländern des Vereins gemeinsam getragen. Hierfür wählt jedes Mitgliedsland die Beitragsklasse, in die es eingeteilt werden möchte. Die Beitragsklassen werden in der Allgemeinen Verfahrensordnung festgelegt.
+<sup>3.</sup> Die Ausgaben des Vereins, einschliesslich der allfälligen Ausgaben nach Absatz 2, werden von den Mitgliedsländern des Vereins gemeinsam getragen. Hierfür wählt jedes Mitgliedsland die Beitragsklasse, in die es *nach den entsprechenden Bestimmungen in der Allgemeinen Verfahrensordnung*[^45] eingeteilt werden möchte. Die Beitragsklassen werden in der Allgemeinen Verfahrensordnung festgelegt.
 
-<sup>4.</sup> Beim Beitritt zum bzw. der Aufnahme in den Verein gemäss Artikel 11 hat das betreffende Land die freie Wahl unter den zum Zweck der Deckung der Vereinsausgaben eingerichteten Beitragsklassen.
+<sup>4.</sup> Beim Beitritt zum bzw. der Aufnahme in den Verein gemäss Artikel 11 *wählt*[^46] das betreffende Land die Beitragsklasse, in die es zum Zweck der Deckung der Vereinsausgaben,*ebenfalls nach den entsprechenden Bestimmungen in der Allgemeinen Verfahrensordnung*[^47]*,*eingeteilt werden möchte.
 
 # Titel II: Verträge des Vereins
 
@@ -197,19 +197,19 @@ Jeder Kongress setzt die folgenden Höchstbeträge fest:
 
 ###### Art. 22 Verträge des Vereins
 
-<sup>1.</sup> Die Satzung ist der Grundvertrag des Vereins. Er enthält die grundlegenden Bestimmungen des Vereins; Vorbehalte dazu sind nicht zulässig[^32].
+<sup>1.</sup> Die Satzung ist der Grundvertrag des Vereins. Er enthält die grundlegenden Bestimmungen des Vereins; Vorbehalte dazu sind nicht zulässig[^48].
 
-<sup>2.</sup> Die Allgemeine Verfahrensordnung enthält die Bestimmungen über die Anwendung der Satzung und über die Arbeitsweise des Vereins. Sie ist für alle Mitgliedsländer verbindlich; Vorbehalte dazu sind nicht zulässig[^33].
+<sup>2.</sup> Die Allgemeine Verfahrensordnung enthält die Bestimmungen über die Anwendung der Satzung und über die Arbeitsweise des Vereins. Sie ist für alle Mitgliedsländer verbindlich; Vorbehalte dazu sind nicht zulässig[^49].
 
-<sup>3.</sup> Der *Welt*postvertrag und die *Ergänzenden Bestimmungen*[^34] enthalten die gemeinsamen Vorschriften für den internationalen Postdienst sowie die Bestimmungen über die Briefpost- und die Paketpostdienste. Diese Verträge sind für alle Mitgliedsländer verbindlich[^35]. Die Mitgliedsländer sorgen dafür, dass ihre benannten Betreiber die sich aus dem Weltpostvertrag und *seinen Ergänzenden Bestimmungen*[^36] ergebenden Pflichten erfüllen.
+<sup>3.</sup> Der *Weltpostvertrag*[^50] und die *Ergänzenden Bestimmungen*[^51] enthalten die gemeinsamen Vorschriften für den *Postdienst*[^52]. Diese Verträge sind für alle Mitgliedsländer verbindlich[^53]. Die Mitgliedsländer sorgen dafür, dass ihre benannten Betreiber die sich aus dem Weltpostvertrag und *seinen Ergänzenden Bestimmungen*[^54] ergebenden Pflichten erfüllen.
 
-<sup>4.</sup> Die Abkommen des Vereins und ihre Ergänzenden Bestimmungen regeln die Postdienste, mit Ausnahme der Briefpost- und der Paketpostdienste, für diejenigen Mitgliedsländer, die Vertragsparteien der Abkommen sind. Sie sind nur für diese Mitgliedsländer verbindlich. Die Unterzeichnermitgliedsländer sorgen dafür, dass ihre benannten Betreiber die sich aus den Abkommen und ihren Ergänzenden Bestimmungen[^37] ergebenden Pflichten erfüllen.
+<sup>4.</sup> Die Abkommen des Vereins und ihre Ergänzenden Bestimmungen *definieren und*[^55] regeln *jeweils andere*[^56] Postdienste *als die im Weltpostvertrag und seinen**Ergänzenden**Bestimmungen definierten und geregelten Postdienste zwischen den*[^57] Mitgliedsländern, die Vertragsparteien sind. Sie sind nur für diese Mitgliedsländer verbindlich. Die Unterzeichnermitgliedsländer sorgen dafür, dass ihre benannten Betreiber die sich aus den Abkommen *des Vereins*[^58] und ihren Ergänzenden Bestimmungen[^59] ergebenden Pflichten erfüllen.
 
-<sup>5.</sup> Die Ergänzenden Bestimmungen, welche die für die Durchführung des Weltpostvertrags und der Abkommen erforderlichen Vorschriften enthalten, werden vom Rat für Postbetrieb unter Berücksichtigung der Beschlüsse des Kongresses festgelegt[^38].
+<sup>5.</sup> Die Ergänzenden Bestimmungen, welche die für die Durchführung des Weltpostvertrags und der Abkommen *des Vereins*[^60] erforderlichen Vorschriften enthalten, werden vom Rat für Postbetrieb unter Berücksichtigung der Beschlüsse des Kongresses festgelegt[^61].
 
 <sup>6.</sup> Die Schlussprotokolle, die den in den Absätzen 3–5 genannten Verträgen des Vereins gegebenenfalls beigefügt sind, enthalten die Vorbehalte zu diesen Verträgen.
 
-###### Art. 23[^39] Anwendung der Vereinsverträge auf Gebiete, deren internationale Beziehungen ein Mitgliedsland wahrnimmt
+###### Art. 23[^62] Anwendung der Vereinsverträge auf Gebiete, deren internationale Beziehungen ein Mitgliedsland wahrnimmt
 
 <sup>1.</sup> Jedes Land kann jederzeit erklären, dass seine Annahme der Verträge des Vereins ebenso für alle oder nur einen Teil der Gebiete gilt, deren internationale Beziehungen es wahrnimmt.
 
@@ -227,59 +227,61 @@ Jeder Kongress setzt die folgenden Höchstbeträge fest:
 
 ## 2. Kapitel: Annahme und Kündigung der Verträge des Vereins
 
-###### Art. 25[^40] Unterzeichnung, Beglaubigung, Ratifikation und andere Genehmigungsverfahren für die Verträge des Vereins
+###### Art. 25[^63] Unterzeichnung, Beglaubigung, Ratifikation, Annahme, Genehmigung[^64] der Verträge des Vereins und Beitritt zu diesen Verträgen[^65]
 
 <sup>1.</sup> Die vom Kongress verabschiedeten Verträge des Vereins werden von den Bevollmächtigten der Mitgliedsländer unterzeichnet.
 
-<sup>2.</sup> Die Ergänzenden Bestimmungen werden vom Präsidenten und vom Generalsekretär des Rates für Postbetrieb beglaubigt[^41].
+<sup>2.</sup> Die Ergänzenden Bestimmungen werden vom Präsidenten und vom Generalsekretär des Rates für Postbetrieb beglaubigt[^66].
 
-<sup>3.</sup> Die Satzung wird von den Unterzeichnerländern so bald wie möglich ratifiziert.
+<sup>3.</sup> Die *Verträge des Vereins werden*[^67] von den Unterzeichnerländern so bald wie möglich *gemäss ihren verfassungsrechtlichen Vorschriften*[^68] ratifiziert, *angenommen oder genehmigt*[^69].
 
-<sup>4.</sup> Die Genehmigung der Verträge des Vereins mit Ausnahme der Satzung erfolgt nach dem Verfassungsrecht des jeweiligen Unterzeichnerlandes.
+<sup>4.</sup> *(Aufgehoben)*[^70]
 
-<sup>5.</sup> Wenn ein Mitgliedsland[^42] die Satzung nicht ratifiziert oder die von ihm unterzeichneten anderen Verträge nicht genehmigt, bleiben die Satzung und die anderen Verträge gleichwohl für die Mitgliedsländer[^43] verbindlich, die sie ratifiziert oder genehmigt haben.
+<sup>5.</sup> Wenn ein Mitgliedsland[^71] die *von ihm unterzeichneten Verträge des Vereins*[^72] nicht ratifiziert, *annimmt oder*[^73] genehmigt, bleiben *diese Verträge*[^74] gleichwohl für die Mitgliedsländer[^75] verbindlich, die sie ratifiziert, *angenommen*[^76] oder genehmigt haben.
 
-###### Art. 26[^44] Notifikation der Ratifikation und der anderen Genehmigungsverfahren für die Verträge des Vereins
+6.*Die Mitgliedsländer können jederzeit nach den in der Geschäftsordnung der Kongresse festgelegten einschlägigen Verfahren den von ihnen nicht unterzeichneten Verträgen des Vereins beitreten.*[^77]
+
+7.*Der Beitritt der Mitgliedsländer zu den Verträgen des Vereins wird nach Artikel 26 notifiziert.*[^78]
+
+###### Art. 26[^79] Notifikation der Ratifikation, Annahme, Genehmigung[^80] der Verträge des Vereins und Beitritt zu diesen Verträgen[^81]
 
 <sup>1.</sup> Die Urkunden betreffend die Ratifikation der Satzung, der Zusatzprotokolle und gegebenenfalls die Genehmigung der anderen Verträge des Vereins sind innerhalb kürzester Frist beim Generaldirektor des Internationalen Büros zu hinterlegen, der diese Hinterlegung den Regierungen der Mitgliedsländer notifiziert.
 
 ###### Art. 27 Beitritt zu den Abkommen
 
-<sup>1.</sup> Die Mitgliedsländer können jederzeit einem oder mehreren der in Artikel 22 Absatz 4 genannten Abkommen beitreten.
+### (Aufgehoben)[^82]
 
-<sup>2.</sup> Der Beitritt eines Mitgliedslandes zu den Abkommen wird nach Artikel 11 Absatz 3 notifiziert.
+###### Art. 28 Kündigung von Abkommen des Vereins[^83]
 
-###### Art. 28 Kündigung eines Abkommens
-
-<sup>1.</sup> Jedes Mitgliedsland kann von einem oder mehreren Abkommen unter den in Artikel 12 festgelegten Bedingungen zurücktreten.
+<sup>1.</sup> Jedes Mitgliedsland kann von einem oder mehreren Abkommen *des Vereins zurücktreten, vorbehaltlich der*[^84] in Artikel 12 festgelegten Bedingungen, *die sinngemäss anwendbar sind.*[^85]
 
 ## 3. Kapitel: Änderung der Verträge des Vereins
 
 ###### Art. 29 Vorlage von Vorschlägen
 
-<sup>1.</sup> Jedes[^45] Mitgliedsland ist berechtigt, Vorschläge zu jenen Verträgen des Vereins, denen es beigetreten ist, entweder beim Kongress oder in der Zeit zwischen zwei Kongressen vorzulegen.
+<sup>1.</sup> Jedes[^86] Mitgliedsland ist berechtigt, Vorschläge zu jenen Verträgen des Vereins, denen es beigetreten ist, entweder beim Kongress oder in der Zeit zwischen zwei Kongressen vorzulegen.
 
 <sup>2.</sup> Vorschläge zur Satzung und zur Allgemeinen Verfahrensordnung können jedoch nur dem Kongress vorgelegt werden.
 
-<sup>3.</sup> Darüber hinaus werden Vorschläge zu den Ergänzenden Bestimmungen unmittelbar dem Rat für Postbetrieb vorgelegt, müssen jedoch zuvor vom Internationalen Büro allen Mitgliedsländern und benannten Betreibern[^46]<sup>,</sup>[^47] übermittelt werden.
+<sup>3.</sup> Darüber hinaus werden Vorschläge zu den Ergänzenden Bestimmungen dem Rat für Postbetrieb *über das Internationale Büro vorgelegt*.[^87]
 
 ###### Art. 30 Abänderung der Satzung
 
-<sup>1.</sup> Die Annahme der dem Kongress vorgelegten Vorschläge zur Abänderung der vorliegenden Satzung bedarf der Zustimmung von mindestens zwei Dritteln der stimmberechtigten Mitgliedsländer des Vereins[^48].
+<sup>1.</sup> Die Annahme der dem Kongress vorgelegten Vorschläge zur Abänderung der vorliegenden Satzung bedarf der Zustimmung von mindestens zwei Dritteln der stimmberechtigten Mitgliedsländer des Vereins[^88].
 
-<sup>2.</sup> Die vom Kongress angenommenen Änderungen werden Gegenstand eines Zusatzprotokolls und treten, vorbehaltlich eines anderweitigen Kongressbeschlusses, zur selben Zeit in Kraft, wie die im Laufe des jeweiligen Kongresses erneuerten Verträge. Sie werden so bald wie möglich von den Mitgliedsländern ratifiziert; mit den betreffenden Ratifikationsurkunden wird nach Artikel 26 verfahren.
+<sup>2.</sup> Die vom Kongress angenommenen Änderungen *der Satzung*[^89] werden Gegenstand eines Zusatzprotokolls und treten *ab dem von diesem Kongress festgelegten Zeitpunkt in Kraft. Unbeschadet der rechtlichen Verbindlichkeit der Satzung nach Artikel 22 Absatz 1 ratifizieren die Mitgliedsländer die genannten Änderungen*[^90], so bald wie möglich, *nehmen sie an, genehmigen sie oder schliessen sich ihnen an.* *Mit*[^91] den betreffenden Ratifikations*-, Annahme-, Genehmigungs-, oder Beitritts*urkunden[^92] wird nach Artikel 26 verfahren.
 
-###### Art. 31[^49] Abänderung der Allgemeinen Verfahrensordnung, des Vertrages und der Abkommen
+###### Art. 31[^93] Abänderung der Allgemeinen Verfahrensordnung, des Vertrages und der Abkommen des Vereins[^94]
 
-<sup>1.</sup> In der Allgemeinen Verfahrensordnung, im Vertrag und in den Abkommen sind die Bedingungen festgelegt, die bei Annahme der jeweils einschlägigen Vorschläge eingehalten werden müssen.
+<sup>1.</sup> In der Allgemeinen Verfahrensordnung, im Vertrag und in den Abkommen *des Vereins*[^95] sind die Bedingungen festgelegt, die bei Annahme der jeweils einschlägigen Vorschläge eingehalten werden müssen.
 
-<sup>2.</sup> Der Vertrag und die Abkommen treten gleichzeitig in Kraft und haben dieselbe Geltungsdauer. An dem vom Kongress für ihr Inkrafttreten festgesetzten Tag treten die entsprechenden Verträge des vorangegangenen Kongresses ausser Kraft[^50].
+<sup>2.</sup> *Änderungen der Allgemeinen Verfahrensordnung, des Weltpostvertrags und der Abkommen des Vereins werden Gegenstand eines Zusatzprotokolls und treten zu dem vom Kongress festgelegten Zeitpunkt in Kraft. Unbeschadet der rechtlichen Verbindlichkeit der genannten Verträge des Vereins nach Artikel 22 ratifizieren die Mitgliedsländer die genannten Änderungen so bald wie möglich, nehmen sie an, genehmigen sie oder schliessen sich ihnen an. Mit den betreffenden Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden wird nach Artikel 26 verfahren. Diese Bestimmung gilt auch entsprechend für jede zwischen zwei Kongressen angenommene Änderung des Weltpostvertrags und der Abkommen des Vereins.*[^96]
 
 ## 4. Kapitel: Beilegung von Streitigkeiten
 
 ###### Art. 32 Schiedsgerichtsbarkeit
 
-<sup>1.</sup> Die Streitigkeiten zwischen zwei oder mehreren Mitgliedsländern[^51] über die Auslegung der Verträge des Vereins oder die Haftung eines Mitgliedslandes[^52] aufgrund der Anwendung dieser Verträge werden durch Schiedsspruch entschieden.
+<sup>1.</sup> Die Streitigkeiten zwischen zwei oder mehreren Mitgliedsländern[^97] über die Auslegung der Verträge des Vereins oder die Haftung eines Mitgliedslandes[^98] aufgrund der Anwendung dieser Verträge werden durch Schiedsspruch entschieden.
 
 # Titel III: Schlussbestimmungen
 
@@ -287,13 +289,13 @@ Jeder Kongress setzt die folgenden Höchstbeträge fest:
 
 <sup>1.</sup> Diese Satzung tritt am 1. Januar 1966 in Kraft und gilt für unbestimmte Zeit.
 
-<sup>2.</sup> Zu Urkund dessen haben die Bevollmächtigten der Regierungen der vertragschliessenden Länder diese Satzung in einer Ausfertigung unterzeichnet, die im Archiv der Regierung des Landes hinterlegt wird, in dem der Verein seinen Sitz hat. Je eine Abschrift davon wird den einzelnen Vertragspartnern vom Internationalen Büro des Weltpostvereins übermittelt[^53].
+<sup>2.</sup> Zu Urkund dessen haben die Bevollmächtigten der Regierungen der vertragschliessenden Länder diese Satzung in einer Ausfertigung unterzeichnet, die im Archiv der Regierung des Landes hinterlegt wird, in dem der Verein seinen Sitz hat. Je eine Abschrift davon wird den einzelnen Vertragspartnern vom Internationalen Büro des Weltpostvereins übermittelt[^99].
 
 Geschehen in Wien, am 10. Juli 1964.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. Juli 2019
+Geltungsbereich am 7. Oktober 2022
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -492,56 +494,102 @@ Geltungsbereich am 1. Juli 2019
 | Zentralafrikanische Republik | 26. Juli | 1968 | 26. Juli | 1968 |
 | Zypern | 13. Januar | 1969 | 13. Januar | 1969 |
 
-[^1]: Konsolidierte Version (AS 2019 2545).
+[^1]: Konsolidierte Version (AS 2022 659).
 [^2]: Art. 1 Ziff. 1 des BB vom 16. Dez. 1965 (AS 1966 165).
-[^3]: 10. Zusatzprotokoll zur Satzung, angenommen in Addis Abeba am 7. September 2018, Schweizerische Ratifikationsurkunde hinterlegt am 21. Juni 2019, in Kraft getreten am 1. Juli 2019.
+[^3]: 11. Zusatzprotokoll zur Satzung, angenommen in Abidjan am 26. Aug. 2021, Schweizerische Ratifikationsurkunde hinterlegt am 7. Okt. 2022, in Kraft getreten für die Schweiz am 7. Okt. 2022.
 [^4]: Abgeändert am Kongress von Bukarest 2004.
-[^5]: Abgeändert am ausserordentlichen Kongress von Addis Abeba 2018.
-[^6]: Abgeändert am Kongress von Istanbul 2016.
-[^7]: Eingeführt am Kongress von Bukarest 2004.
+[^5]: Abgeändert am Kongress von Abidjan 2021.
+[^6]: Abgeändert am Kongress von Abidjan 2021.
+[^7]: Abgeändert am ausserordentlichen Kongress von Addis Abeba 2018.
 [^8]: Abgeändert am Kongress von Istanbul 2016.
-[^9]: Abgeändert am Kongress von Istanbul 2016.
-[^10]: Abgeändert am Kongress von Istanbul 2016.
-[^11]: Abgeändert am Kongress von Genf 2008.
-[^12]: Am Kongress von Istanbul 2016.
-[^13]: Eingeführt am Kongress von Istanbul 2016.
-[^14]: Abgeändert am Kongress von Genf 2008.
-[^15]: Abgeändert am Kongress von Genf 2008.
+[^9]: Abgeändert am Kongress von Abidjan 2021.
+[^10]: Abgeändert am Kongress von Abidjan 2021.
+[^11]: Eingeführt am Kongress von Bukarest 2004.
+[^12]: Abgeändert am Kongress von Abidjan 2021.
+[^13]: Abgeändert am Kongress von Istanbul 2016.
+[^14]: Abgeändert am Kongress von Istanbul 2016.
+[^15]: Abgeändert am Kongress von Istanbul 2016.
 [^16]: Abgeändert am Kongress von Genf 2008.
-[^17]: Abgeändert am Kongress von Washington 1989.
-[^18]: Abgeändert am Kongress von Genf 2008.
-[^19]: Abgeändert am ausserordentlichen Kongress von Addis Abeba 2018.
-[^20]: Abgeändert an den Kongressen von Tokyo 1969, Seoul 1994 und dem ausserordentlichen Kongress von Addis Abeba 2018.
-[^21]: Abgeändert an den Kongressen von Tokyo 1969 und Washington 1989.
+[^17]: Am Kongress von Abidjan 2021.
+[^18]: Am Kongress von Istanbul 2016.
+[^19]: Abgeändert am Kongress von Abidjan 2021.
+[^20]: Eingeführt am Kongress von Istanbul 2016.
+[^21]: Abgeändert am Kongress von Genf 2008.
 [^22]: Abgeändert am Kongress von Genf 2008.
-[^23]: Abgeändert am Kongress von Washington 1989.
-[^24]: Abgeändert an den Kongressen von Tokyo 1969, Hamburg 1984 und Seoul 1994.
-[^25]: Am Kongress von Hamburg 1984.
-[^26]: Abgeändert am Kongress von Seoul 1994.
-[^27]: Abgeändert an den Kongressen von Tokyo 1969 und Seoul 1994.
-[^28]: Eingeführt am ausserordentlichen Kongress von Addis Abeba 2018.
-[^29]: Abgeändert am Kongress von Hamburg 1984.
-[^30]: Abgeändert an den Kongressen von Hamburg 1984 und Seoul 1994.
-[^31]: Abgeändert an den Kongressen von Tokyo 1969, Lausanne 1974 und Washington 1989.
-[^32]: Abgeändert am Kongress von Bukarest 2004.
-[^33]: Abgeändert am Kongress von Bukarest 2004.
-[^34]: Abgeändert am Kongress von Istanbul 2016.
-[^35]: Abgeändert am Kongress von Beijing 1999.
-[^36]: Abgeändert am Kongress von Istanbul 2016.
-[^37]: Abgeändert am Kongress von Genf 2008.
-[^38]: Abgeändert an den Kongressen von Washington 1989, Seoul 1994 und Beijing 1999.
-[^39]: Abgeändert am Kongress von Washington 1989.
-[^40]: Abgeändert an den Kongressen von Washington 1989 und Seoul 1994.
-[^41]: Abgeändert am Kongress von Beijing 1999.
-[^42]: Abgeändert am Kongress von Genf 2008.
-[^43]: Abgeändert am Kongress von Genf 2008.
-[^44]: Abgeändert an den Kongressen von Tokyo 1969 und Washington 1989.
-[^45]: Abgeändert am Kongress von Genf 2008.
-[^46]: Abgeändert am Kongress von Genf 2008.
-[^47]: Abgeändert am Kongress von Beijing 1999 und am Kongress von Genf 2008.
+[^23]: Abgeändert am Kongress von Abidjan 2021.
+[^24]: Abgeändert am Kongress von Genf 2008.
+[^25]: Abgeändert am Kongress von Washington 1989.
+[^26]: Abgeändert am Kongress von Genf 2008.
+[^27]: Abgeändert am Kongress von Abidjan 2021.
+[^28]: Abgeändert am ausserordentlichen Kongress von Addis Abeba 2018.
+[^29]: Abgeändert an den Kongressen von Tokyo 1969, Seoul 1994 und dem ausserordentlichen Kongress von Addis Abeba 2018.
+[^30]: Abgeändert an den Kongressen von Tokyo 1969 und Washington 1989.
+[^31]: Abgeändert am Kongress von Abidjan 2021.
+[^32]: Abgeändert am Kongress von Genf 2008.
+[^33]: Abgeändert am Kongress von Abidjan 2021.
+[^34]: Abgeändert am Kongress von Abidjan 2021.
+[^35]: Abgeändert am Kongress von Washington 1989.
+[^36]: Abgeändert am Kongress von Abidjan 2021.
+[^37]: Abgeändert an den Kongressen von Tokyo 1969, Hamburg 1984 und Seoul 1994.
+[^38]: Am Kongress von Hamburg 1984.
+[^39]: Abgeändert am Kongress von Seoul 1994.
+[^40]: Abgeändert an den Kongressen von Tokyo 1969 und Seoul 1994.
+[^41]: Eingeführt am ausserordentlichen Kongress von Addis Abeba 2018.
+[^42]: Am Kongress von Hamburg 1984.
+[^43]: Abgeändert an den Kongressen von Hamburg 1984 und Seoul 1994.
+[^44]: Abgeändert an den Kongressen von Tokyo 1969, Lausanne 1974 und Washington 1989.
+[^45]: Abgeändert am Kongress von Abidjan 2021.
+[^46]: Abgeändert am Kongress von Abidjan 2021.
+[^47]: Abgeändert am Kongress von Abidjan 2021.
 [^48]: Abgeändert am Kongress von Bukarest 2004.
-[^49]: Abgeändert am Kongress von Hamburg 1984.
-[^50]: Abgeändert am Kongress von Bukarest 2004.
-[^51]: Abgeändert am Kongress von Genf 2008.
-[^52]: Abgeändert am Kongress von Genf 2008.
-[^53]: Abgeändert am Kongress von Bukarest 2004.
+[^49]: Abgeändert am Kongress von Bukarest 2004.
+[^50]: Abgeändert am Kongress von Abidjan 2021.
+[^51]: Abgeändert am Kongress von Istanbul 2016.
+[^52]: Abgeändert am Kongress von Abidjan 2021.
+[^53]: Abgeändert am Kongress von Beijing 1999.
+[^54]: Abgeändert am Kongress von Istanbul 2016.
+[^55]: Abgeändert am Kongress von Abidjan 2021.
+[^56]: Abgeändert am Kongress von Abidjan 2021.
+[^57]: Abgeändert am Kongress von Abidjan 2021.
+[^58]: Abgeändert am Kongress von Abidjan 2021.
+[^59]: Abgeändert am Kongress von Genf 2008.
+[^60]: Abgeändert am Kongress von Abidjan 2021.
+[^61]: Abgeändert an den Kongressen von Washington 1989, Seoul 1994 und Beijing 1999.
+[^62]: Abgeändert am Kongress von Washington 1989.
+[^63]: Abgeändert an den Kongressen von Washington 1989 und Seoul 1994.
+[^64]: Abgeändert am Kongress von Abidjan 2021.
+[^65]: Abgeändert am Kongress von Abidjan 2021.
+[^66]: Abgeändert am Kongress von Beijing 1999.
+[^67]: Abgeändert am Kongress von Abidjan 2021.
+[^68]: Abgeändert am Kongress von Abidjan 2021.
+[^69]: Abgeändert am Kongress von Abidjan 2021.
+[^70]: Am Kongress von Abidjan 2021.
+[^71]: Abgeändert am Kongress von Genf 2008.
+[^72]: Abgeändert am Kongress von Abidjan 2021.
+[^73]: Abgeändert am Kongress von Abidjan 2021.
+[^74]: Abgeändert am Kongress von Abidjan 2021.
+[^75]: Abgeändert am Kongress von Genf 2008.
+[^76]: Abgeändert am Kongress von Abidjan 2021.
+[^77]: Eingeführt am Kongress von Abidjan 2021.
+[^78]: Eingeführt am Kongress von Abidjan 2021.
+[^79]: Abgeändert an den Kongressen von Tokyo 1969 und Washington 1989.
+[^80]: Abgeändert am Kongress von Abidjan 2021.
+[^81]: Abgeändert am Kongress von Abidjan 2021.
+[^82]: Am Kongress von Abidjan 2021.
+[^83]: Abgeändert am Kongress von Abidjan 2021.
+[^84]: Abgeändert am Kongress von Abidjan 2021.
+[^85]: Abgeändert am Kongress von Abidjan 2021.
+[^86]: Abgeändert am Kongress von Genf 2008.
+[^87]: Abgeändert am Kongress von Abidjan 2021.
+[^88]: Abgeändert am Kongress von Bukarest 2004.
+[^89]: Abgeändert am Kongress von Abidjan 2021.
+[^90]: Abgeändert am Kongress von Abidjan 2021.
+[^91]: Abgeändert am Kongress von Abidjan 2021.
+[^92]: Abgeändert am Kongress von Abidjan 2021.
+[^93]: Abgeändert am Kongress von Hamburg 1984.
+[^94]: Abgeändert am Kongress von Abidjan 2021.
+[^95]: Abgeändert am Kongress von Abidjan 2021.
+[^96]: Abgeändert am Kongress von Abidjan 2021.
+[^97]: Abgeändert am Kongress von Genf 2008.
+[^98]: Abgeändert am Kongress von Genf 2008.
+[^99]: Abgeändert am Kongress von Bukarest 2004.

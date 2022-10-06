@@ -4,8 +4,8 @@ sr: "0.783.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/167_167_167"
 title: "Costituzione dell'Unione postale universale del 10 luglio 1964"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/167_167_167/20190701/it/xml/fedlex-data-admin-ch-eli-cc-1966-167_167_167-20190701-it-xml-1.xml"
+version: "2022-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/167_167_167/20221007/it/xml/fedlex-data-admin-ch-eli-cc-1966-167_167_167-20221007-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,27 +13,19 @@ format: "akn"
 
 RU **1966** 197; FF **1965** II 793
 
-Costituzione<br>dell’Unione postale universale**<sup>[^1]</sup>**
+Costituzione<br>dell’Unione postale universale<sup>[^1]</sup>
 
-Conclusa a Vienna il 10 luglio 1964
+Conclusa a Vienna il 10 luglio 1964<br>Approvata dall’Assemblea federale il 16 dicembre 1965[^2]<br>Istrumenti di ratificazione depositati dalla Svizzera il 4 febbraio 1966<br>Entrata in vigore per la Svizzera il 1° gennaio 1966<br>Modificata dai Protocolli aggiuntivi di Tokyo 1969, di Losanna 1974,
 
-Approvata dall’Assemblea federale il 16 dicembre 1965[^2]
+di Amburgo 1984, di Washington 1989, di Seul 1994, di Pechino 1999,<br>di Bucarest 2004, di Ginevra 2008, di Istanbul 2016, di Addis-Abeba 2018 e <br>di Abidjan 2021[^3]
 
-Istrumenti di ratificazione depositati dalla Svizzera il 4 febbraio 1966
+(Stato 7 ottobre 2022)
 
-Entrata in vigore per la Svizzera il 1° gennaio 1966
+Preambolo[^4]
 
-modificata dai Protocolli aggiuntivi di Tokyo 1969, di Losanna 1974,
+Al fine di sviluppare la comunicazione tra i popoli tramite il funzionamento efficace dei servizi postali e di contribuire a raggiungere gli obiettivi di alto livello relativi alla collaborazione internazionale in ambito culturale, sociale ed economico, i Plenipotenziari dei Governi dei Paesi contraenti hanno adottato, con riserva di ratifica, *di accettazione o di approvazione*[^5] la presente Costituzione.
 
-di Amburgo 1984, di Washington 1989, di Seul 1994, di Pechino 1999,<br>di Bucarest 2004, di Ginevra 2008, di Istanbul 2016 e di Addis-Abeba 2018[^3]
-
-(Stato 1° luglio 2019)
-
-Preambolo*[^4]*
-
-Al fine di sviluppare la comunicazione tra i popoli tramite il funzionamento efficace dei servizi postali e di contribuire a raggiungere gli obiettivi di alto livello relativi alla collaborazione internazionale in ambito culturale, sociale ed economico, i Plenipotenziari dei Governi dei Paesi contraenti hanno adottato, con riserva di ratifica, la presente Costituzione.
-
-L’Unione postale universale (di seguito «Unione») si prefigge di stimolare lo sviluppo durevole di servizi postali universali di qualità, efficaci e accessibili per facilitare la comunicazione tra gli abitanti di tutto il pianeta:
+L’Unione *postale universale (di seguito «l’Unione»)*[^6] si prefigge di stimolare lo sviluppo durevole di servizi postali universali di qualità, efficaci e accessibili per facilitare la comunicazione tra gli abitanti di tutto il pianeta:
 
 - – garantendo la libera circolazione degli invii postali su un territorio postale unico composto di reti interconnesse;
 - – incoraggiando l’adozione di norme comuni eque e l’utilizzazione della tecnologica;
@@ -47,27 +39,27 @@ L’Unione postale universale (di seguito «Unione») si prefigge di stimolare l
 
 ###### Art. 1 Portata e scopo dell’Unione
 
-<sup>1.</sup> I Paesi che adottano la presente Costituzione formano, *nel quadro dell’organiz**zazione intergovernativa denominata* «Unione postale universale»[^5], un solo territorio postale per lo scambio reciproco di invii *postali*. La libertà di transito è garantita in tutto il territorio dell’Unione, *fatte salve le condizioni previste negli Atti dell’Unione*[^6].
+<sup>1.</sup> I Paesi che adottano la presente Costituzione formano, *nel quadro dell’organiz**zazione intergovernativa denominata* «Unione postale universale»[^7], un solo territorio postale per lo scambio reciproco di invii *postali*. La libertà di transito è garantita in tutto il territorio dell’Unione, *fatte salve le condizioni previste negli Atti dell’Unione*[^8]*e in qualsivoglia relativo protocollo addizionale (di seguito denominati collettivamente «Atti dell’Unione»)*[^9].
 
 <sup>2.</sup> L’Unione si prefigge di assicurare l’organizzazione e il perfezionamento dei servizi postali e di favorire in questo ambito lo sviluppo della collaborazione internazionale.
 
 <sup>3.</sup> L’Unione partecipa, per quanto possibile, all’assistenza tecnica postale richiesta dai suoi Paesi membri.
 
-###### Art. 1<sup>bis</sup>[^7] Definizioni
+###### Art. 1<sup>bis</sup>[^10] Definizioni
 
 <sup>1.</sup>
 
-Ai sensi degli Atti dell’Unione postale universale, i termini qui di seguito sono definiti come segue:
+Ai sensi degli Atti dell’*Unione*[^11], i termini qui di seguito sono definiti come segue:
 
-- 1.1 Servizio postale: insieme di servizi postali *internazionali* la cui portata è determinata e *disciplinata negli Atti dell’Unione*. Gli obblighi principali legati a questi servizi consistono nel soddisfare certi obiettivi sociali ed economici dei Paesi membri, assicurando la raccolta, il *trattamento*[^8], la trasmissione e la distribuzione degli invii postali.
+- 1.1 Servizio postale: insieme di servizi postali *internazionali* la cui portata è determinata e *disciplinata negli Atti dell’Unione*. Gli obblighi principali legati a questi servizi consistono nel soddisfare certi obiettivi sociali ed economici dei Paesi membri, assicurando la raccolta, il *trattamento*[^12], la trasmissione e la distribuzione degli invii postali.
 - 1.2 Paese membro: Paese che soddisfa le condizioni di cui all’articolo 2 della Costituzione.
-- 1.3 Territorio postale unico (un solo e medesimo territorio postale): obbligo per le parti contraenti degli Atti dell’Unione di assicurare, secondo il principio di reciprocità, lo scambio degli invii *postali* nel rispetto della libertà di transito e di trattare indistintamente gli invii postali che provengono da altri territori e transitano attraverso il proprio Paese come propri invii postali, *fatte salve le condizioni previste negli Atti dell’Unione*[^9].
-- 1.4 Libertà di transito: principio secondo cui un Paese membro intermediario è tenuto a garantire il trasporto degli invii postali che gli sono affidati per il transito a destinazione di un altro Paese membro[^10], applicando loro lo stesso trattamento riservato agli invii in regime interno, *fatte salve le condizioni previste negli Atti dell’Unione*[^11].
-- 1.5 Invii della posta-lettere: invii descritti nella Convenzione postale universale (di seguito «Convenzione»).
-- 1.6 (*Abrogato*)[^12]
-- 1.6<sup>bis</sup> *Invio postale: termine generico che indica ogni spedizione effettuata dall’operatore designato di un Paese membro (invio della posta-lettere, pacchi postali, vaglia postale, ecc.) come descritto nella Convenzione postale universale e nell’Accordo concernente i servizi di pagamento postale nonché nei rispettivi Regolamenti*[^13]*.*
-- 1.7 Operatore designato: qualsiasi unità governativa o non governativa designata ufficialmente dal Paese membro per assicurare sul proprio territorio il funzionamento dei servizi postali e soddisfare i relativi obblighi derivanti dagli Atti dell’Unione[^14].
-- 1.8 Riserva: una riserva è una disposizione derogatoria in forza della quale un Paese membro intende escludere o modificare gli effetti giuridici di una clausola di un Atto, diverso dalla Costituzione e dal Regolamento generale, applicandola al Paese membro in questione. Qualsiasi riserva deve essere conciliabile con gli obiettivi e le finalità dell’Unione come definiti nel preambolo e nell’articolo 1 della Costituzione. Deve inoltre essere debitamente motivata e approvata dalla maggioranza richiesta per l’approvazione dell’Atto in questione e iscritta nel relativo protocollo finale[^15].
+- 1.3 Territorio postale unico (un solo e medesimo territorio postale): obbligo per le parti contraenti degli Atti dell’Unione di assicurare, secondo il principio di reciprocità, lo scambio degli invii *postali* nel rispetto della libertà di transito e di trattare indistintamente gli invii postali che provengono da altri territori e transitano attraverso il proprio Paese come propri invii postali, *fatte salve le condizioni previste negli Atti dell’Unione*[^13].
+- 1.4 Libertà di transito: principio secondo cui un Paese membro intermediario è tenuto a garantire il trasporto degli invii postali che gli sono affidati per il transito a destinazione di un altro Paese membro[^14], applicando loro lo stesso trattamento riservato agli invii in regime interno, *fatte salve le condizioni previste negli Atti dell’Unione*[^15].
+- 1.5 *(Abrogato)*[^16]
+- 1.6 (*Abrogato*)[^17]
+- 1.6<sup>bis</sup> Invio postale: termine generico che indica ogni spedizione effettuata dall’operatore designato di un Paese membro (invio della posta-lettere, pacchi postali, vaglia postale, ecc.) come descritto nella Convenzione postale universale *(di seguito la «Convenzione»), nelle Intese dell’Unione (come menzionate all’art. 22 della Costituzione)*[^18] nonché nei rispettivi Regolamenti[^19]*.*
+- 1.7 Operatore designato: qualsiasi unità governativa o non governativa designata ufficialmente dal Paese membro per assicurare sul proprio territorio il funzionamento dei servizi postali e soddisfare i relativi obblighi derivanti dagli Atti dell’Unione[^20].
+- 1.8 Riserva: una riserva è una disposizione derogatoria in forza della quale un Paese membro intende escludere o modificare gli effetti giuridici di una clausola di un Atto, diverso dalla Costituzione e dal Regolamento generale, applicandola al Paese membro in questione. Qualsiasi riserva deve essere conciliabile con gli obiettivi e le finalità dell’Unione come definiti nel preambolo e nell’articolo 1 della Costituzione. Deve inoltre essere debitamente motivata e approvata dalla maggioranza richiesta per l’approvazione dell’Atto in questione e iscritta nel relativo protocollo finale[^21].
 
 ###### Art. 2 Membri dell’Unione
 
@@ -90,7 +82,7 @@ Nella sfera di competenze dell’Unione rientrano:
 
 ###### Art. 4 Relazioni eccezionali
 
-<sup>1.</sup> I Paesi membri i cui operatori designati forniscono una copertura in territori non compresi nell’Unione sono tenuti a fungere da intermediari per gli altri Paesi membri[^16]. Le disposizioni della Convenzione e dei suoi Regolamenti sono applicabili a queste relazioni eccezionali.
+<sup>1.</sup> I Paesi membri i cui operatori designati forniscono *servizi postali per conto di*[^22] una copertura in territori non compresi nell’Unione sono tenuti a fungere da intermediari per gli altri Paesi membri[^23]. Le disposizioni della Convenzione e dei suoi Regolamenti sono applicabili a queste relazioni eccezionali.
 
 ###### Art. 5 Sede dell’Unione
 
@@ -100,21 +92,21 @@ Nella sfera di competenze dell’Unione rientrano:
 
 <sup>1.</sup> La lingua ufficiale dell’Unione è il francese.
 
-###### Art. 7[^17] Unità monetaria
+###### Art. 7[^24] Unità monetaria
 
 <sup>1.</sup> L’unità monetaria utilizzata negli Atti dell’Unione è l’unità di conto del Fondo monetario internazionale (FMI).
 
 ###### Art. 8 Unioni ristrette. Intese speciali
 
-<sup>1.</sup> I Paesi membri, o i loro operatori designati se la legislazione di questi Paesi membri[^18] non vi si oppone, possono concludere Unioni ristrette e stringere Intese speciali riguardanti il servizio postale internazionale, ma a condizione di non introdurre disposizioni meno favorevoli per il pubblico rispetto a quelle previste dagli Atti sottoscritti dai Paesi membri interessati.
+<sup>1.</sup> I Paesi membri, o i loro operatori designati se la legislazione di questi Paesi membri[^25] non vi si oppone, possono concludere Unioni ristrette e stringere Intese speciali riguardanti il servizio *postale*[^26], ma a condizione di non introdurre disposizioni meno favorevoli per il pubblico rispetto a quelle previste dagli Atti sottoscritti dai Paesi membri interessati.
 
-<sup>2.</sup> Le Unioni ristrette possono inviare osservatori ai Congressi, *al Consiglio di amministrazione, al Consiglio Operativo Postale e ad altre*[^19] Conferenze e riunioni *organizzate dall’Unione*[^20].
+<sup>2.</sup> Le Unioni ristrette possono inviare osservatori ai Congressi, *al Consiglio di amministrazione, al Consiglio Operativo Postale e ad altre*[^27] Conferenze e riunioni *organizzate dall’Unione*[^28].
 
 <sup>3.</sup> L’Unione può inviare degli osservatori ai Congressi, alle Conferenze e alle riunioni delle Unioni ristrette.
 
 ###### Art. 9 Relazioni con l’Organizzazione delle Nazioni Unite
 
-<sup>1.</sup> Le relazioni tra l’Unione e l’Organizzazione delle Nazioni Unite (ONU) sono disciplinate dagli accordi i cui testi sono allegati alla presente Costituzione.
+<sup>1.</sup> Le relazioni tra l’Unione e l’Organizzazione delle Nazioni Unite (ONU) sono disciplinate dagli *accordi*[^29] i cui testi sono allegati alla presente Costituzione.
 
 ###### Art. 10 Relazioni con le organizzazioni internazionali
 
@@ -122,7 +114,7 @@ Nella sfera di competenze dell’Unione rientrano:
 
 ## Capitolo II: Adesione o ammissione all’Unione. Uscita dall’Unione
 
-###### Art. 11[^21] Adesione o ammissione all’Unione. Procedura
+###### Art. 11[^30] Adesione o ammissione all’Unione. Procedura
 
 <sup>1.</sup> Qualsiasi membro dell’ONU può aderire all’Unione.
 
@@ -130,19 +122,19 @@ Nella sfera di competenze dell’Unione rientrano:
 
 <sup>3.</sup> L’adesione o la domanda di adesione all’Unione deve contenere una dichiarazione formale di adesione alla Costituzione e agli Atti obbligatori dell’Unione. È inviata dal Governo del Paese interessato al direttore generale dell’Ufficio internazionale che, a seconda dei casi, notifica l’adesione o consulta i Paesi membri in merito alla domanda di adesione.
 
-<sup>4.</sup> Il Paese non membro dell’ONU è considerato come ammesso in qualità di Paese membro se la sua domanda è accolta da almeno due terzi dei Paesi membri dell’Unione. I Paesi membri che non si sono espressi entro l’arco di tempo di quattro mesi a decorrere dalla data della consultazione[^22] sono considerati come astenuti.
+<sup>4.</sup> Il Paese non membro dell’ONU è considerato come ammesso in qualità di Paese membro se la sua domanda è accolta da almeno due terzi dei Paesi membri dell’Unione. I Paesi membri *le cui risposte non sono state ricevute dall’Ufficio internazionale*[^31] entro l’arco di tempo di quattro mesi a decorrere dalla data della consultazione[^32] sono considerati come astenuti. *Le risposte di cui sopra, da fornire all’Ufficio internazionale in formato cartaceo o elettronico sicuro, devono essere firmate da un rappresentante debitamente autorizzato dell’autorità governativa del Paese membro interessato. Ai fini del presente paragrafo, l’espressione «formato elettronico**sicuro**» si riferisce a qualsiasi mezzo elettronico utilizzato per il trattamento, lo stoccaggio e la trasmissione di dati che garantisca l’integralità, l’integrità e la con**fidenzialità di tali dati in occasione della fornitura delle risposte di cui sopra da parte di un Paese membro*[^33]*.*
 
 <sup>5.</sup> L’adesione o l’ammissione in qualità di membro è notificata dal direttore generale dell’Ufficio internazionale ai Governi dei Paesi membri. Ha effetto a partire dalla data di questa notifica.
 
-###### Art. 12[^23] Uscita dall’Unione. Procedura
+###### Art. 12[^34] Uscita dall’Unione. Procedura
 
 <sup>1.</sup> Ogni Paese membro ha la facoltà di recedere dall’Unione mediante denuncia della Costituzione da parte del Governo del Paese interessato al direttore generale dell’Ufficio internazionale e da parte di quest’ultimo ai Governi dei Paesi membri.
 
-<sup>2.</sup> L’uscita dall’Unione ha effetto un anno dopo la data di ricevimento, da parte del direttore generale dell’Ufficio internazionale, della denuncia di cui al paragrafo 1.
+<sup>2.</sup> L’uscita dall’Unione ha effetto un anno dopo *il ricevimento, da parte del*[^35] direttore generale dell’Ufficio internazionale, della denuncia di cui al paragrafo 1.
 
 ## Capitolo III: Organizzazione dell’Unione
 
-###### Art. 13[^24] Organi dell’Unione
+###### Art. 13[^36] Organi dell’Unione
 
 <sup>1.</sup> Gli organi dell’Unione sono il Congresso, il Consiglio di amministrazione, il Consiglio Operativo Postale e l’Ufficio internazionale.
 
@@ -160,31 +152,31 @@ Nella sfera di competenze dell’Unione rientrano:
 
 ###### Art. 16 Conferenze amministrative
 
-<sup>1.</sup> (*Abrogato*)[^25]
+<sup>1.</sup> (*Abrogato*)[^37]
 
-###### Art. 17[^26] Consiglio di amministrazione
+###### Art. 17[^38] Consiglio di amministrazione
 
 <sup>1.</sup> Tra due Congressi, il Consiglio di amministrazione (CA) assicura la continuità dei lavori dell’Unione conformemente alle disposizioni degli Atti dell’Unione.
 
 <sup>2.</sup> I membri del Consiglio di amministrazione esercitano le loro funzioni in nome e nell’interesse dell’Unione.
 
-###### Art. 18[^27] Consiglio Operativo Postale
+###### Art. 18[^39] Consiglio Operativo Postale
 
 <sup>1.</sup> Il Consiglio Operativo Postale (COP) è incaricato delle questioni operative, commerciali, tecniche ed economiche relative al servizio postale.
 
-<sup>2.</sup> I membri del Consiglio Operativo Postale esercitano le loro funzioni in nome e nell’interesse dell’Unione[^28].
+<sup>2.</sup> I membri del Consiglio Operativo Postale esercitano le loro funzioni in nome e nell’interesse dell’Unione[^40].
 
 ###### Art. 19 Commissioni speciali
 
-<sup>1.</sup> (*Abrogato*)[^29]
+<sup>1.</sup> (*Abrogato*)[^41]
 
-###### Art. 20[^30] Ufficio internazionale
+###### Art. 20[^42] Ufficio internazionale
 
 <sup>1.</sup> Un ufficio centrale, attivo presso la sede dell’Unione sotto la denominazione di Ufficio internazionale dell’Unione postale universale, diretto da un direttore generale e controllato dal Consiglio di amministrazione, costituisce l’organo esecutivo, di sostegno, di collegamento, d’informazione e di consulenza.
 
 ## Capitolo IV: Finanze dell’Unione
 
-###### Art. 21[^31] Spese dell’Unione. Contributi dei Paesi membri
+###### Art. 21[^43] Spese dell’Unione. Contributi dei Paesi membri
 
 <sup>1.</sup>
 
@@ -195,9 +187,9 @@ Ogni Congresso stabilisce l’importo massimo che possono raggiungere:
 
 <sup>2.</sup> L’importo massimo delle spese di cui al paragrafo 1 può essere oltrepassato se le circostanze lo richiedono, a condizione che le disposizioni in materia sancite dal Regolamento generale siano rispettate.
 
-<sup>3.</sup> Le spese dell’Unione, comprese eventuali spese di cui al paragrafo 2, sono sostenute in comune dai Paesi membri dell’Unione. A tal fine, ogni Paese membro sceglie la classe di contribuzione cui intende essere assegnato. Le classi di contribuzione sono stabilite nel Regolamento generale.
+<sup>3.</sup> Le spese dell’Unione, comprese eventuali spese di cui al paragrafo 2, sono sostenute in comune dai Paesi membri dell’Unione. A tal fine, ogni Paese membro sceglie la classe di contribuzione cui intende essere assegnato *in base alle disposizioni corrispondenti*[^44] stabilite nel Regolamento generale.
 
-<sup>4.</sup> In caso di adesione o di ammissione all’Unione in virtù dell’articolo 11, il Paese interessato sceglie liberamente la classe di contribuzione cui intende essere assegnato sul piano della ripartizione delle spese dell’Unione.
+<sup>4.</sup> In caso di adesione o di ammissione all’Unione in virtù dell’articolo 11, il Paese interessato *sceglie*[^45] la classe di contribuzione cui intende essere assegnato sul piano della ripartizione delle spese dell’Unione, *sempre sulla base delle disposizioni corrispondenti sancite nel Regolamento generale*[^46].
 
 # Titolo II: Atti dell’Unione
 
@@ -205,19 +197,19 @@ Ogni Congresso stabilisce l’importo massimo che possono raggiungere:
 
 ###### Art. 22 Atti dell’Unione
 
-<sup>1.</sup> La Costituzione è l’atto fondamentale dell’Unione. Contiene le regole organiche dell’Unione e non può essere oggetto di riserve[^32].
+<sup>1.</sup> La Costituzione è l’atto fondamentale dell’Unione. Contiene le regole organiche dell’Unione e non può essere oggetto di riserve[^47].
 
-<sup>2.</sup> Il Regolamento generale include le disposizioni che assicurano l’applicazione della Costituzione e il funzionamento dell’Unione. È vincolante per tutti i Paesi membri e non può essere oggetto di riserve[^33].
+<sup>2.</sup> Il Regolamento generale include le disposizioni che assicurano l’applicazione della Costituzione e il funzionamento dell’Unione. È vincolante per tutti i Paesi membri e non può essere oggetto di riserve[^48].
 
-<sup>3.</sup> La Convenzione postale *universale* e il suo Regolamento[^34] includono le regole comuni applicabili al servizio postale internazionale e le disposizioni relative ai servizi della posta-lettere e dei pacchi postali. Questi atti sono vincolanti per tutti i Paesi membri[^35]. I Paesi membri vegliano affinché i loro operatori designati soddisfino gli obblighi derivanti dalla Convenzione e dal *suo Regolamento*[^36].
+<sup>3.</sup> La *Convenzione*[^49] e il suo Regolamento[^50] includono le regole comuni applicabili al servizio *postale*[^51] e le disposizioni relative ai servizi della posta-lettere e dei pacchi postali. Questi atti sono vincolanti per tutti i Paesi membri[^52]. I Paesi membri vegliano affinché i loro operatori designati soddisfino gli obblighi derivanti dalla Convenzione e dal *suo Regolamento*[^53].
 
-<sup>4.</sup> Le Intese dell’Unione e i loro Regolamenti disciplinano i servizi diversi da quelli della posta-lettere e dei pacchi postali tra i Paesi membri contraenti. Sono obbligatori unicamente per questi Paesi membri. I Paesi membri firmatari vegliano affinché i loro operatori designati soddisfino gli obblighi derivanti dalle Intese e dai loro Regolamenti[^37].
+<sup>4.</sup> Le Intese dell’Unione e i loro Regolamenti *definiscono e*[^54] disciplinano *rispettivamente*[^55] i servizi diversi da quelli *definiti e disciplinati nella Convenzione e nel suo regolamento*[^56] tra i Paesi membri contraenti. Sono obbligatori unicamente per questi Paesi membri. I Paesi membri firmatari vegliano affinché i loro operatori designati soddisfino gli obblighi derivanti dalle Intese *dell’Unione*[^57] e dai loro Regolamenti[^58].
 
-<sup>5.</sup> I Regolamenti che includono le misure di applicazione necessarie all’esecuzione della Convenzione e delle Intese sono elaborati dal Consiglio Operativo Postale in base alle decisioni prese dal Congresso[^38].
+<sup>5.</sup> I Regolamenti che includono le misure di applicazione necessarie all’esecuzione della Convenzione e delle Intese *dell’Unione*[^59] sono elaborati dal Consiglio Operativo Postale in base alle decisioni prese dal Congresso[^60].
 
 <sup>6.</sup> Gli eventuali Protocolli finali allegati agli Atti dell’Unione di cui ai paragrafi 3–5 contengono le riserve a questi Atti.
 
-###### Art. 23[^39] Applicazione degli Atti dell’Unione ai territori per cui un Paese membro assicura le relazioni internazionali
+###### Art. 23[^61] Applicazione degli Atti dell’Unione ai territori per cui un Paese membro assicura le relazioni internazionali
 
 <sup>1.</sup> Qualsiasi Paese può dichiarare in qualsiasi momento che l’accettazione degli Atti dell’Unione da parte sua interessa tutti i territori per i quali assicura le relazioni internazionali o soltanto alcuni di questi.
 
@@ -235,59 +227,61 @@ Ogni Congresso stabilisce l’importo massimo che possono raggiungere:
 
 ## Capitolo II: Accettazione e denuncia degli Atti dell’Unione
 
-###### Art. 25[^40] Firma, autenticazione, ratifica e altre modalità di approvazione degli Atti dell’Unione
+###### Art. 25[^62] Firma, autenticazione, ratifica, accettazione, approvazione[^63] degli Atti dell’Unione e adesione a questi ultimi[^64]
 
 <sup>1.</sup> Gli Atti dell’Unione emanati dal Congresso sono firmati dai Plenipotenziari dei Paesi membri.
 
-<sup>2.</sup> I Regolamenti sono autenticati dal presidente e dal segretario generale del Consiglio Operativo Postale[^41].
+<sup>2.</sup> I Regolamenti sono autenticati dal presidente e dal segretario generale del Consiglio Operativo Postale[^65].
 
-<sup>3.</sup> La Costituzione è ratificata al più presto dai Paesi firmatari.
+<sup>3.</sup> *Gli Atti dell’Unione sono ratificati, accettati o approvati*[^66] al più presto dai Paesi firmatari, *conformemente alle loro rispettive regole costituzionali*[^67]*.*
 
-<sup>4.</sup> L’approvazione degli Atti dell’Unione diversi da quelli della Costituzione è retta dalle regole costituzionali di ciascun Paese firmatario.
+<sup>4.</sup> *(Abrogato)*[^68]
 
-<sup>5.</sup> Se un Paese membro[^42] non ratifica la Costituzione o non approva gli altri Atti da lui firmati, la Costituzione e gli altri Atti rimangono validi per i Paesi membri[^43] che li hanno ratificati o approvati.
+<sup>5.</sup> Se un Paese membro[^69] non ratifica, *non accetta o non approva gli* Atti dell’Unione da lui firmati, *tali*[^70] Atti rimangono validi per i Paesi membri[^71] che li hanno ratificati, *accettati*[^72] o approvati.
 
-###### Art. 26[^44] Notificazione di ratifiche e altre modalità di approvazione degli Atti dell’Unione
+6.*I Paesi membri possono, in qualsiasi momento, aderire agli Atti dell’Unione che non hanno ratificato, conformemente alle procedure pertinenti enunciate nel Regolamento interno del Congresso*[^73]*.*
 
-<sup>1.</sup> Gli strumenti di ratifica della Costituzione, dei suoi Protocolli aggiuntivi ed eventualmente di approvazione degli altri Atti dell’Unione saranno depositati nel più breve tempo possibile presso il direttore generale dell’Ufficio internazionale, il quale ne notifica il deposito ai Governi dei Paesi membri.
+7.*L’adesione dei Paesi membri agli Atti dell’Unione è notificata conformemente all’articolo 26*[^74]*.*
+
+###### Art. 26[^75] Notificazione di ratifiche, accettazioni, approvazioni[^76] degli Atti dell’Unione e adesione a questi ultimi[^77]
+
+<sup>1.</sup> Gli strumenti di ratifica, *di accettazione, di approvazione degli*[^78] Atti dell’Unione *e di adesione a questi ultimi*[^79] saranno depositati nel più breve tempo possibile presso il direttore generale dell’Ufficio internazionale, il quale ne notifica il deposito ai Governi dei Paesi membri.
 
 ###### Art. 27 Adesione alle Intese
 
-<sup>1.</sup> I Paesi membri possono in qualsiasi momento aderire a una o più Intese di cui all’articolo 22 paragrafo 4.
+*(Abrogato)*[^80]
 
-<sup>2.</sup> L’adesione dei Paesi membri alle Intese è notificata conformemente all’articolo 11 paragrafo 3.
+###### Art. 28 Denuncia delle Intese dell’Unione[^81]
 
-###### Art. 28 Denuncia di un’Intesa
-
-<sup>1.</sup> Ogni Paese membro ha la facoltà di interrompere la propria partecipazione a una o più Intese alle condizioni sancite dall’articolo 12.
+<sup>1.</sup> Ogni Paese membro ha la facoltà di interrompere la propria partecipazione a una o più Intese *dell’Unione, su riserva delle*[^82] condizioni sancite dall’articolo 12 *applicabili per analogia*[^83].
 
 ## Capitolo III: Modifica degli Atti dell’Unione
 
 ###### Art. 29 Presentazione delle proposte
 
-<sup>1.</sup> Qualsiasi Paese[^45] membro ha il diritto di presentare, sia al Congresso sia tra due Congressi, proposte relative agli Atti dell’Unione da esso sottoscritti.
+<sup>1.</sup> Qualsiasi Paese[^84] membro ha il diritto di presentare, sia al Congresso sia tra due Congressi, proposte relative agli Atti dell’Unione da esso sottoscritti.
 
 <sup>2.</sup> Tuttavia, le proposte relative alla Costituzione e al Regolamento generale possono essere presentate unicamente al Congresso.
 
-<sup>3.</sup> Inoltre le proposte relative ai Regolamenti sono sottoposte direttamente al Consiglio Operativo Postale, ma devono essere prima trasmesse dall’Ufficio internazionale a tutti i Paesi membri e a tutti gli operatori designati[^46]<sup>,</sup> [^47].
+<sup>3.</sup> Inoltre le proposte relative ai Regolamenti sono *sottoposte*[^85] al Consiglio Operativo Postale*tramite*[^86] l’Ufficio internazionale.
 
 ###### Art. 30 Modifica della Costituzione
 
-<sup>1.</sup> Per essere adottate, le proposte presentate al Congresso e relative alla presente Costituzione devono essere approvate da almeno due terzi dei Paesi membri dell’Unione aventi diritto di voto[^48].
+<sup>1.</sup> Per essere adottate, le proposte presentate al Congresso e relative alla presente Costituzione devono essere approvate da almeno due terzi dei Paesi membri dell’Unione aventi diritto di voto[^87].
 
-<sup>2.</sup> Le modifiche adottate da un Congresso sono oggetto di un Protocollo aggiuntivo e, salvo decisione contraria di tale Congresso, entrano in vigore allo stesso momento degli Atti modificati nel corso dello stesso Congresso. Sono ratificate al più presto dai Paesi membri e gli strumenti di tale ratifica sono trattati conformemente all’articolo 26.
+<sup>2.</sup> Le modifiche *della Costituzione*[^88] adottate da un Congresso sono oggetto di un Protocollo aggiuntivo e*d*[^89] entrano in vigore *a partire dalla data stabilita dal Congresso. Fatto salvo il carattere vincolante della Costituzione, come indicato all’articolo 22.1, i Paesi membri ratificano, accettano o approvano tali modifiche, o vi aderiscono*[^90] al più presto. Gli strumenti di tale ratifica, *accettazione, approvazione o adesione*[^91] sono trattati conformemente*alla regola enunciata*[^92] all’articolo 26.
 
-###### Art. 31[^49] Modifica del Regolamento generale, della Convenzione e delle Intese
+###### Art. 31[^93] Modifica del Regolamento generale, della Convenzione e delle Intese dell’Unione[^94]
 
-<sup>1.</sup> Il Regolamento generale, la Convenzione e le Intese stabiliscono le condizioni a cui è subordinata l’approvazione delle proposte che li riguardano.
+<sup>1.</sup> Il Regolamento generale, la Convenzione e le Intese *dell’Unione*[^95] stabiliscono le condizioni a cui è subordinata l’approvazione delle proposte che li riguardano.
 
-<sup>2.</sup> La Convenzione e le Intese entrano simultaneamente in vigore e hanno la stessa durata. A partire dalla data stabilita dal Congresso per l’entrata in vigore degli Atti, quelli corrispondenti del Congresso precedente sono abrogati[^50].
+<sup>2.</sup> *Le modifiche apportate al Regolamento generale, alla Convenzione e alle Intese dell’Unione sono oggetto di un protocollo addizionale ed entrano in vigore alla data fissata dal Congresso. Fatto salvo il carattere vincolante degli Atti dell’Unione di cui sopra, come indicato all’articolo 22, i Paesi membri ratificano, accettano o approvano tali modifiche, o vi aderiscono al più presto. Gli strumenti di tale ratifica, accettazione, approvazione o adesione sono trattati conformemente alla regola enunciata all’articolo 26. Tale disposizione si applica anche mutatis mutandis a qualsivoglia modifica della Convenzione e delle Intese dell’Unione adottata fra i due Congressi*[^96]*.*
 
 ## Capitolo IV: Composizione delle controversie
 
 ###### Art. 32 Arbitrato
 
-<sup>1.</sup> Le controversie tra due o più Paesi membri[^51] in merito all’interpretazione degli Atti dell’Unione o della responsabilità di un Paese membro[^52] derivante dall’applicazione degli Atti, sono composte da un giudizio arbitrale.
+<sup>1.</sup> Le controversie tra due o più Paesi membri[^97] in merito all’interpretazione degli Atti dell’Unione o della responsabilità di un Paese membro[^98] derivante dall’applicazione degli Atti, sono composte da un giudizio arbitrale.
 
 # Titolo III: Disposizioni finali
 
@@ -295,13 +289,13 @@ Ogni Congresso stabilisce l’importo massimo che possono raggiungere:
 
 <sup>1.</sup> La presente Costituzione entra in vigore il 1° gennaio 1966 con effetto a tempo indeterminato.
 
-<sup>2.</sup> In fede di che i Plenipotenziari dei Governi dei Paesi membri hanno firmato la presente Costituzione in un esemplare che è depositato negli archivi del Governo del Paese in cui ha sede l’Unione. Una copia sarà rilasciata a ciascuna parte contraente dall’Ufficio internazionale dell’Unione postale universale[^53].
+<sup>2.</sup> In fede di che i Plenipotenziari dei Governi dei Paesi membri hanno firmato la presente Costituzione in un esemplare che è depositato negli archivi del Governo del Paese in cui ha sede l’Unione. Una copia sarà rilasciata a ciascuna parte contraente dall’Ufficio internazionale dell’Unione postale universale[^99].
 
 Fatto a Vienna, il 10 luglio 1964.
 
 (Seguono le firme)
 
-Campo d’applicazione il 1° luglio 2019
+Campo d’applicazione il 7 ottobre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -500,56 +494,102 @@ Campo d’applicazione il 1° luglio 2019
 | Zambia | 17 gennaio | 1966 A | 22 marzo | 1967 |
 | Zimbabwe | 4 maggio | 1981 A | 31 luglio | 1981 |
 
-[^1]: Versione consolidata (RU 2019 2545).
+[^1]: Versione consolidata (RU 2022 659).
 [^2]: Art. 1 n. 1 del DF del 16 dic. 1965 (RU 1966 165)
-[^3]: 10° Prot. aggiuntivo alla Cost., adottato ad Addis-Abeba il 7 set. 2018, ratificato dalla Svizzera il 21 giu. 2019, in vigore dal 1° lug. 2019.
+[^3]: 11° Prot. aggiuntivo alla Cost., adottato ad Abidjan il 26 ago. 2021, ratificato dalla Svizzera il 7 ott. 2022, entrato in vigore per la Svizzera il 7 ott. 2022.
 [^4]: Modificato dal Congresso di Bucarest 2004.
-[^5]: Modificato dal Congresso straordinario di Addis-Abeba 2018.
-[^6]: Modificato dal Congresso di Istanbul 2016.
-[^7]: Introdotto dal Congresso di Bucarest 2004.
+[^5]: Modificato dal Congresso di Abidjan 2021.
+[^6]: Modificato dal Congresso di Abidjan 2021.
+[^7]: Modificato dal Congresso straordinario di Addis-Abeba 2018.
 [^8]: Modificato dal Congresso di Istanbul 2016.
-[^9]: Modificato dal Congresso di Istanbul 2016.
-[^10]: Modificato dal Congresso di Ginevra 2008.
-[^11]: Modificato dal Congresso di Istanbul 2016.
-[^12]: Dal Congresso di Istanbul 2016.
-[^13]: Introdotto dal Congresso di Istanbul 2016.
+[^9]: Modificato dal Congresso di Abidjan 2021.
+[^10]: Introdotto dal Congresso di Bucarest 2004.
+[^11]: Modificato dal Congresso di Abidjan 2021.
+[^12]: Modificato dal Congresso di Istanbul 2016.
+[^13]: Modificato dal Congresso di Istanbul 2016.
 [^14]: Modificato dal Congresso di Ginevra 2008.
-[^15]: Modificato dal Congresso di Ginevra 2008.
-[^16]: Modificato dal Congresso di Ginevra 2008.
-[^17]: Modificato dal Congresso di Washington 1989.
-[^18]: Modificato dal Congresso di Ginevra 2008.
-[^19]: Modificato dal Congresso straordinario di Addis-Abeba 2018.
-[^20]: Modificato dai Congressi di Tokyo 1969, di Seul 1994 e dal Congresso straordinario di Addis-Abeba 2018.
-[^21]: Modificato dai Congressi di Tokyo 1969 e di Washington 1989.
-[^22]: Modificato dal Congresso di Ginevra 2008.
-[^23]: Modificato dal Congresso di Washington 1989.
-[^24]: Modificato dai Congressi di Tokyo 1969, di Amburgo 1984 e di Seul 1994.
-[^25]: Dal Congresso di Amburgo 1984.
-[^26]: Modificato dal Congresso di Seul 1994.
-[^27]: Modificato dai Congressi di Tokyo 1969 e di Seul 1994.
-[^28]: Introdotto dal Congresso straordinario di Addis-Abeba 2018.
-[^29]: Modificato dal Congresso di Amburgo 1984.
-[^30]: Modificato dai Congressi di Amburgo 1984 e di Seul 1994.
-[^31]: Modificato dai Congressi di Tokyo 1969, di Losanna 1974 e di Washington 1989.
-[^32]: Modificato dal Congresso di Bucarest 2004.
-[^33]: Modificato dal Congresso di Bucarest 2004.
-[^34]: Modificato dal Congresso di Istanbul 2016.
-[^35]: Modificato dal Congresso di Pechino 1999.
-[^36]: Modificato dal Congresso di Istanbul 2016.
-[^37]: Modificato dal Congresso di Ginevra 2008.
-[^38]: Modificato dai Congressi di Washington 1989, di Seul 1994 e di Pechino 1999.
-[^39]: Modificato dal Congresso di Washington 1989.
-[^40]: Modificato dai Congressi di Washington 1989 e di Seul 1994.
-[^41]: Modificato dal Congresso di Pechino 1999.
-[^42]: Modificato dal Congresso di Ginevra 2008.
-[^43]: Modificato dal Congresso di Ginevra 2008.
-[^44]: Modificato dai Congressi di Tokyo 1969 e di Washington 1989.
-[^45]: Modificato dal Congresso di Ginevra 2008.
-[^46]: Modificato dal Congresso di Ginevra 2008.
-[^47]: Modificato dal Congresso di Pechino 1999 e dal Congresso di Ginevra 2008.
+[^15]: Modificato dal Congresso di Istanbul 2016.
+[^16]: Dal Congresso di Abidjan 2021.
+[^17]: Dal Congresso di Istanbul 2016.
+[^18]: Modificato dal Congresso di Abidjan 2021.
+[^19]: Introdotto dal Congresso di Istanbul 2016.
+[^20]: Modificato dal Congresso di Ginevra 2008.
+[^21]: Modificato dal Congresso di Ginevra 2008.
+[^22]: Modificato dal Congresso di Abidjan 2021.
+[^23]: Modificato dal Congresso di Ginevra 2008.
+[^24]: Modificato dal Congresso di Washington 1989.
+[^25]: Modificato dal Congresso di Ginevra 2008.
+[^26]: Modificato dal Congresso di Abidjan 2021.
+[^27]: Modificato dal Congresso straordinario di Addis-Abeba 2018.
+[^28]: Modificato dai Congressi di Tokyo 1969, di Seul 1994 e dal Congresso straordinario di Addis-Abeba 2018.
+[^29]: Modificato dal Congresso di Abidjan 2021.
+[^30]: Modificato dai Congressi di Tokyo 1969 e di Washington 1989.
+[^31]: Modificato dal Congresso di Abidjan 2021.
+[^32]: Modificato dal Congresso di Ginevra 2008.
+[^33]: Modificato dal Congresso di Abidjan 2021.
+[^34]: Modificato dal Congresso di Washington 1989.
+[^35]: Modificato dal Congresso di Abidjan 2021.
+[^36]: Modificato dai Congressi di Tokyo 1969, di Amburgo 1984 e di Seul 1994.
+[^37]: Dal Congresso di Amburgo 1984.
+[^38]: Modificato dal Congresso di Seul 1994.
+[^39]: Modificato dai Congressi di Tokyo 1969 e di Seul 1994.
+[^40]: Introdotto dal Congresso straordinario di Addis-Abeba 2018.
+[^41]: Dal Congresso di Amburgo 1984.
+[^42]: Modificato dai Congressi di Amburgo 1984 e di Seul 1994.
+[^43]: Modificato dai Congressi di Tokyo 1969, di Losanna 1974 e di Washington 1989.
+[^44]: Modificato dal Congresso di Abidjan 2021.
+[^45]: Modificato dal Congresso di Abidjan 2021.
+[^46]: Modificato dal Congresso di Abidjan 2021.
+[^47]: Modificato dal Congresso di Bucarest 2004.
 [^48]: Modificato dal Congresso di Bucarest 2004.
-[^49]: Modificato dal Congresso di Amburgo 1984.
-[^50]: Modificato dal Congresso di Bucarest 2004.
-[^51]: Modificato dal Congresso di Ginevra 2008.
-[^52]: Modificato dal Congresso di Ginevra 2008.
-[^53]: Modificato dal Congresso di Bucarest 2004.
+[^49]: Modificato dal Congresso di Abidjan 2021.
+[^50]: Modificato dal Congresso di Istanbul 2016.
+[^51]: Modificato dal Congresso di Abidjan 2021.
+[^52]: Modificato dal Congresso di Pechino 1999.
+[^53]: Modificato dal Congresso di Istanbul 2016.
+[^54]: Modificato dal Congresso di Abidjan 2021.
+[^55]: Modificato dal Congresso di Abidjan 2021.
+[^56]: Modificato dal Congresso di Abidjan 2021.
+[^57]: Modificato dal Congresso di Abidjan 2021.
+[^58]: Modificato dal Congresso di Ginevra 2008.
+[^59]: Modificato dal Congresso di Abidjan 2021.
+[^60]: Modificato dai Congressi di Washington 1989, di Seul 1994 e di Pechino 1999.
+[^61]: Modificato dal Congresso di Washington 1989.
+[^62]: Modificato dai Congressi di Washington 1989 e di Seul 1994.
+[^63]: Modificato dal Congresso di Abidjan 2021.
+[^64]: Modificato dal Congresso di Abidjan 2021.
+[^65]: Modificato dal Congresso di Pechino 1999.
+[^66]: Modificato dal Congresso di Abidjan 2021.
+[^67]: Modificato dal Congresso di Abidjan 2021.
+[^68]: Dal Congresso di Abidjan 2021.
+[^69]: Modificato dal Congresso di Ginevra 2008.
+[^70]: Modificato dal Congresso di Abidjan 2021.
+[^71]: Modificato dal Congresso di Ginevra 2008.
+[^72]: Modificato dal Congresso di Abidjan 2021.
+[^73]: Introdotto dal Congresso di Abidjan 2021.
+[^74]: Introdotto dal Congresso di Abidjan 2021.
+[^75]: Modificato dai Congressi di Tokyo 1969 e di Washington 1989.
+[^76]: Modificato dal Congresso di Abidjan 2021.
+[^77]: Modificato dal Congresso di Abidjan 2021.
+[^78]: Modificato dal Congresso di Abidjan 2021.
+[^79]: Modificato dal Congresso di Abidjan 2021.
+[^80]: Dal Congresso di Abidjan 2021.
+[^81]: Modificato dal Congresso di Abidjan 2021.
+[^82]: Modificato dal Congresso di Abidjan 2021.
+[^83]: Modificato dal Congresso di Abidjan 2021.
+[^84]: Modificato dal Congresso di Ginevra 2008.
+[^85]: Modificato dal Congresso di Abidjan 2021.
+[^86]: Modificato dal Congresso di Abidjan 2021.
+[^87]: Modificato dal Congresso di Bucarest 2004.
+[^88]: Modificato dal Congresso di Abidjan 2021.
+[^89]: Modificato dal Congresso di Abidjan 2021.
+[^90]: Modificato dal Congresso di Abidjan 2021.
+[^91]: Modificato dal Congresso di Abidjan 2021.
+[^92]: Modificato dal Congresso di Abidjan 2021.
+[^93]: Modificato dal Congresso di Amburgo 1984.
+[^94]: Modificato dal Congresso di Abidjan 2021.
+[^95]: Modificato dal Congresso di Abidjan 2021.
+[^96]: Modificato dal Congresso di Abidjan 2021.
+[^97]: Modificato dal Congresso di Ginevra 2008.
+[^98]: Modificato dal Congresso di Ginevra 2008.
+[^99]: Modificato dal Congresso di Bucarest 2004.
