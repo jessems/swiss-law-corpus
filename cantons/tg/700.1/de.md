@@ -1,28 +1,27 @@
 ---
 jurisdiction: "TG"
 number: "700.1"
-title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
+title: "Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214324/de"
+version: "2022-10-08"
+source: "https://www.lexfind.ch/tolv/227486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
 
 700.1
 
-Verordnung des Regierungsrates zum Planungs- und
-Baugesetz und zur Interkantonalen Vereinbarung über die
-Harmonisierung der Baubegriffe (PBV)
-vom 18. September 2012 (Stand 1. Januar 2021)
+Verordnung zum Planungs- und Baugesetz und zur
+Interkantonalen Vereinbarung über die Harmonisierung
+der Baubegriffe * (PBV)
+vom 18. September 2012 (Stand 8. Oktober 2022)
 
 1. Allgemeine Bestimmungen
 § 1
 Zuständiges Departement, Fachstelle
 1 Das Departement für Bau- und Umwelt ist zuständiges Departement im Sinne des
 Gesetzes.
-2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Art. 31 des Bundesgesetzes über die Raumplanung1) sowie kantonale Aufsichtsbehörde gemäss Art. 15
-des Bundesgesetzes über Zweitwohnungen2). *
+2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Art. 31 des Bundesgesetzes über die Raumplanung (Raumplanungsgesetz, RPG) 1) sowie kantonale Aufsichtsbehörde gemäss Art. 15 des Bundesgesetzes über Zweitwohnungen (Zweitwohnungsgesetz, ZWG)2). *
 § 2
 Mitwirkung
 1 Schriftliche Anträge im Rahmen der Mitwirkung sind schriftlich zu beantworten.
@@ -37,9 +36,9 @@ zu publizieren. Die regionalen und kommunalen Richtpläne sind in ortsüblicher
 Weise bekannt zu machen.
 2 Die Bekanntmachung enthält:
 1.
-die Art des Plans und das vom Plan betroffene Gebiet;
+die Art des Plans und das vom Plan betroffene Gebiet
 2.
-den Ort, den Beginn und das Ende der Einsichtsmöglichkeit;
+den Ort, den Beginn und das Ende der Einsichtsmöglichkeit
 1)
 2)
 
@@ -56,12 +55,13 @@ PBV
 
 3.
 
-den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungsfrist schriftlich zu den Entwürfen äussern zu können.
+den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungsfrist schriftlich zu den Entwürfen äussern zu können
 3 Schriftliche Eingaben im Rahmen der Bekanntmachung sind schriftlich zu beantworten.
 § 4
 Verhältnis Richt- zu Nutzungsplänen
-1 Eine geringfügige Abweichung der Nutzungspläne von den kommunalen Richtplänen gemäss § 16 Abs. 2 des Gesetzes liegt vor, wenn nur einzelne kleinere Grundstücksflächen betroffen sind und die Festsetzungen gemäss der Richtplanung nicht
-beeinträchtigt werden.
+1 Eine geringfügige Abweichung der Nutzungspläne von den kommunalen Richtplänen gemäss § 16 Abs. 2 des Planungs- und Baugesetzes (PBG)1) liegt vor, wenn nur
+einzelne kleinere Grundstücksflächen betroffen sind und die Festsetzungen gemäss
+der Richtplanung nicht beeinträchtigt werden.
 
 2.2. Zonenpläne
 2.2.1. Bauzonen
@@ -72,22 +72,27 @@ die Erhaltung und Schaffung ruhiger Wohnverhältnisse.
 2 Nicht störende Gewerbe- oder Dienstleistungsbetriebe sind zulässig, soweit sie mit
 dem Wohncharakter vereinbar sind.
 § 6
-Dorfzonen, Weilerzonen
-1 Dorfzonen und Weilerzonen umfassen Gebiete, die der gemischten baulichen Nutzung dienen und bezwecken die Erhaltung, Erneuerung und Pflege der vorhandenen
-Bausubstanz und der Freiräume.
+Dorfzonen2) *
+1 Dorfzonen umfassen Gebiete, die der gemischten baulichen Nutzung dienen. Sie
+bezwecken die Erhaltung, Erneuerung und Pflege der vorhandenen Bausubstanz und
+der Freiräume. *
 2 Neu-, An- und Umbauten sind sorgfältig in das Ortsbild einzuordnen.
 3 Zulässig sind Wohnbauten, mässig störende Gewerbe- und Dienstleistungsbetriebe,
 Mischbauten und landwirtschaftliche Betriebe.
-4 In Weilerzonen können die gemäss Abs. 3 zulässigen Nutzungen eingeschränkt
-werden.
+4 … *
 § 7
 Wohn- und Arbeitszonen
 1 Wohn- und Arbeitszonen umfassen Gebiete, die der gemischten baulichen Nutzung
 dienen.
 2 Die Gemeinden können Höchst- oder Mindestanteile der zulässigen Nutzungen
 festlegen.
+1)
+2)
 
 2
+
+RB 700
+Mit Übergansbestimmung in § 56a.
 
 PBV
 
@@ -115,9 +120,9 @@ Natur- und Heimatschutzes sowie zum Schutz von Aussichtspunkten nicht überbaut
 werden dürfen.
 2 Sie bezwecken insbesondere:
 1.
-die Gliederung der Bauzonen;
+die Gliederung der Bauzonen
 2.
-die Schaffung von Grünflächen samt Anlagen zur Erholung.
+die Schaffung von Grünflächen samt Anlagen zur Erholung
 3 Bauten und Anlagen sind zulässig, wenn sie dem Zonenzweck dienen oder
 standortgebunden sind.
 
@@ -132,12 +137,11 @@ Landwirtschaftszonen für besondere Nutzungen
 3
 
 700.1
+2
 
 PBV
 
-Bauten und Anlagen sind zulässig, wenn sie Art. 16a Abs. 3 des Bundesgesetzes
-über die Raumplanung1) entsprechen.
-2
+Bauten und Anlagen sind zulässig, wenn sie Art. 16a Abs. 3 RPG entsprechen.
 
 2.2.3. Schutzzonen
 § 13
@@ -154,42 +158,78 @@ dem Unterhalt seltener und gefährdeter Pflanzenarten und Tieren dienen.
 3 Eingriffe wie Düngungen, Ablagerungen sowie Deponierungen oder Entwässerungen mit dem Zweck der Trockenlegung eines Gebietes sind nicht gestattet.
 
 2.2.4. Weitere Zonen
+2.2.4.1. Erhaltungszonen *
 § 15
-Erhaltungszonen
-1 Erhaltungszonen im Sinne von Art. 33 der Raumplanungsverordnung2) dienen der
-Erhaltung und Pflege der Kleinsiedlungen unter Wahrung der bestehenden Bausubstanz und des Ortsbildes sowohl hinsichtlich des Charakters der ganzen Kleinsiedlung als auch der Erscheinung der einzelnen Gebäude.
-2 Zulässig sind Wohnbauten sowie mässig störende Betriebe
+Zonenzweck *
+1 Erhaltungszonen im Sinne von Art. 33 der Raumplanungsverordnung (RPV) 1) dienen der Erhaltung und Pflege der Kleinsiedlungen unter Wahrung der bestehenden
+Bausubstanz und des Ortsbildes sowohl hinsichtlich des Charakters der ganzen
+Kleinsiedlung und seiner Freiräume als auch der Erscheinung der einzelnen Gebäude. *
+2 Zulässig sind Wohnbauten und landwirtschaftliche Ökonomiebauten sowie mässig
+störende Gewerbe- und Dienstleistungsbetriebe. *
+
+1)
+
+4
+
+SR 700.1
+
+700.1
+
+PBV
+
+§ 15a *
+
+Bestehende Bauten und Ersatzbauten
+
+Bestehende Bauten dürfen erneuert, teilweise geändert, massvoll erweitert oder
+umgenutzt werden, wenn die Charakteristik der Gebäude im Wesentlichen erhalten
+bleibt.
+2 Ersatzbauten sind zulässig. Sie sind grundsätzlich an gleicher Stelle, mit gleichem
+Volumen und gleicher Charakteristik zu erstellen.
+3 Es ist unzulässig, für eine freistehende Ökonomiebaute eine Ersatzbaute zu erstellen, wenn die Ersatzbaute Wohnzwecken dienen soll.
+4 Bei Umnutzungen von bestehenden Bauten zu Wohnzwecken und bei Ersatzbauten
+müssen die Nebennutzflächen in das Gebäudevolumen integriert werden.
+1
+
+§ 15b * Neubauten
+1 Neubauten sind zulässig, wenn sie landwirtschaftlich begründet oder standortgebunden sind. Sie haben sich in Stellung, Volumen und Charakteristik den bestehenden Bauten anzupassen.
+§ 15c *
+An- und Kleinbauten sowie Anlagen
+1 An- und Kleinbauten sowie Anlagen sind zulässig, wenn der Charakter und die
+Eigenart der Kleinsiedlung nicht beeinträchtigt werden.
+§ 15d * Gestaltungsvorschriften
+1 Die Ausgestaltung, die Materialisierung sowie die Farbgebung der Fassaden und
+Dächer hat sich der traditionell ländlichen Bauweise anzupassen.
+2 Dachaufbauten und Dacheinschnitte sind bei der Erneuerung, teilweisen Änderung,
+massvollen Erweiterung, Umnutzung sowie beim Abbruch und Wiederaufbau von
+freistehenden Ökonomiebauten nicht zulässig. Vereinzelte hochstehende Dachflächenfenster bis zu einem Lichtmass von 0.6 m² können bewilligt werden.
+
+2.2.4.2. Abbauzonen und Deponiezonen *
 § 16
 Abbauzonen
 1 Abbauzonen umfassen Gebiete, die der Gewinnung von Bodenmaterialien aller Art
 dienen.
-
-1)
-2)
-
-4
-
-SR 700
-SR 700.1
-
-PBV
-
-700.1
-
-Bauten und Anlagen sind zulässig, wenn sie zur Gewinnung oder Verarbeitung des
+2 Bauten und Anlagen sind zulässig, wenn sie zur Gewinnung oder Verarbeitung des
 vor Ort gewonnenen Materials notwendig sind. Sie werden nur befristet bewilligt
 und sind nach beendetem Abbau durch den Gesuchsteller oder den Eigentümer zu
 entfernen.
-3 Abbaugebiete sind in der Regel nach Vorgaben eines Gestaltungsplans etappiert
+
+5
+
+700.1
+
+PBV
+
+Abbaugebiete sind in der Regel nach Vorgaben eines Gestaltungsplans etappiert
 abzubauen und fachgerecht zu rekultivieren.
 4 Hat die Abbauzone ihren Zweck erfüllt, ist das Abbaugebiet einer sachgerechten
 Zone zuzuweisen.
-2
+3
 
 § 17
 Deponiezonen
 1 Deponiezonen umfassen Gebiete, die für die Ablagerung von Abfällen gemäss
-Technischer Verordnung über Abfälle1) bestimmt sind.
+Verordnung über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)1) bestimmt sind.
 2 Bauten und Anlagen sind zulässig, wenn sie für den Deponiebetrieb notwendig
 sind. Sie werden nur befristet bewilligt und sind nach beendeter Ablagerung durch
 den Gesuchsteller oder den Eigentümer zu entfernen.
@@ -207,26 +247,24 @@ Art sind dem Amt für Archäologie frühzeitig anzuzeigen.
 Ortsbild- und Umgebungsschutzzonen
 1 Ortsbild- und Umgebungsschutzzonen bezwecken den Schutz und die Erhaltung
 der schutzwürdigen Ortsbilder sowie deren charakteristische Umgebung.
-
+§ 20
+Zonen mit Gestaltungsplanpflicht
+1 Zonen mit Gestaltungsplanpflicht erfassen Gebiete, die insbesondere der Einpassung von Bauten und Anlagen ins Orts- und Landschaftsbild sowie der differenzierten baulichen Verdichtung oder der Regelung von Schutzmassnahmen für Gebiete in
+den Gefahrenzonen dienen.
 1)
+
+6
 
 SR 814.600
 
-5
-
-700.1
-§ 20
-
 PBV
 
-Zonen mit Gestaltungsplanpflicht
+700.1
 
-Zonen mit Gestaltungsplanpflicht erfassen Gebiete, die insbesondere der Einpassung von Bauten und Anlagen ins Orts- und Landschaftsbild sowie der differenzierten baulichen Verdichtung oder der Regelung von Schutzmassnahmen für Gebiete in
-den Gefahrenzonen dienen.
-2 Bauten und Anlagen dürfen unter Vorbehalt von Abs. 3 nur erstellt, umgebaut oder
+Bauten und Anlagen dürfen unter Vorbehalt von Abs. 3 nur erstellt, umgebaut oder
 erneuert werden, wenn ein Gestaltungsplan vorliegt.
 3 Einzelne Baubewilligungen für Umbauten oder Erneuerungen dürfen erteilt werden, wenn sie den Gestaltungsplan nicht präjudizieren.
-1
+2
 
 § 21
 Gefahrenzonen
@@ -247,27 +285,24 @@ Unterniveaubauten
 1 Unterniveaubauten dürfen mit Ausnahme der Erschliessung das massgebende Terrain und bei Abgrabungen das tiefer gelegte Terrain, gemessen in der Fassadenflucht
 zwischen massgebendem Terrain und der darüber hinausragenden Decke der Unterniveaubaute (Mass f gemäss Figur 2.5 Anhang 2 IVHB), um nicht mehr als 1.00 m
 überschreiten.
-
+§ 24
+Vorspringende und unbedeutend rückspringende Gebäudeteile
+1 Vorspringende Gebäudeteile dürfen wie folgt über den dazugehörigen Fassadenabschnitt hinausragen: *
+1. * ausserhalb des Grenzabstandes auf der ganzen Länge um maximal 3.00 m
+2. * innerhalb des Grenzabstandes auf 1/3 der Länge um maximal 1.50 m
 1)
 
-6
-
 RB 700.2
+
+7
 
 700.1
 
 PBV
 
-§ 24
-
-Vorspringende und unbedeutend rückspringende Gebäudeteile
-
-Vorspringende Gebäudeteile dürfen wie folgt über den dazugehörigen Fassadenabschnitt hinausragen: *
-1. * ausserhalb des Grenzabstandes auf der ganzen Länge um maximal 3.00 m;
-2. * innerhalb des Grenzabstandes auf 1/3 der Länge um maximal 1.50 m.
-2 Unbedeutend rückspringende Gebäudeteile dürfen höchstens eine Tiefe von 1.00 m
+Unbedeutend rückspringende Gebäudeteile dürfen höchstens eine Tiefe von 1.00 m
 und eine maximale Breite von 1.00 m aufweisen.
-1
+2
 
 § 25
 Gebäudelänge, Gebäudebreite
@@ -289,29 +324,30 @@ Untergeschosse
 1 Untergeschosse dürfen im Mittel aller Fassaden (Mass b gemäss Figur 6.2 Anhang 2 IVHB) höchstens 0.80 m über die Fassadenlinie hinausragen.
 § 28
 Dachgeschosse
-1 Dachgeschosse gemäss Anhang 1 und 2 IVHB dürfen die kleine Kniestockhöhe
-von 1.00 m und die grosse Kniestockhöhe von 4.00 m nicht überschreiten.
+1 Dachgeschosse gemäss Anhang 1 und Anhang 2 IVHB dürfen die kleine Kniestockhöhe von 1.00 m und die grosse Kniestockhöhe von 4.00 m nicht überschreiten.
 2 Pultdächer dürfen die grosse Kniestockhöhe von 4.50 m nicht überschreiten.
+§ 29
+Attikageschosse
+1 Attikageschosse müssen bei einer der Längsfassaden um mindestens das Mass ihrer
+Höhe oder auf einer der Stirnseiten um mindestens 1/3 der Längsfassade von der
+Fassadenflucht zurückversetzt sein. *
 
-7
+8
 
 700.1
-§ 29
 
 PBV
 
-Attikageschosse
-
-Attikageschosse müssen bei einer der Längsfassaden um mindestens das Mass ihrer
-Höhe oder auf einer der Stirnseiten um mindestens 1/3 der Längsfassade von der
-Fassadenflucht zurückversetzt sein. *
-1
-
 § 30
+
 Gebäudeabstand
-1 Die Gemeinden legen im Baureglement das Mass des Gebäudeabstandes fest.
-2 Enthält das Baureglement keine besondere Vorschriften, ist der Gebäudeabstand
+
+Die Gemeinden legen im Baureglement das Mass des Gebäudeabstandes fest.
+Enthält das Baureglement keine besondere Vorschriften, ist der Gebäudeabstand
 gewahrt, sofern die Brandschutzrichtlinien der Vereinigung kantonaler Feuerversicherer (VKF) eingehalten sind.
+1
+2
+
 § 31
 Abstände, Ausnahmen
 1 Bestehende Bauten und Anlagen dürfen nach aussen nachisoliert werden, auch
@@ -335,26 +371,27 @@ Privilegierte Parkierungsanlagen *
 1 Werden für ein Gebäude unterirdische oder vollständig in das Gebäude integrierte
 Parkierungsanlagen erstellt, kann ein Zuschlag von 10 % auf die im Baureglement
 festgelegte Nutzungsziffer geltend gemacht werden. *
+2 Ist als Nutzungsziffer die Geschossflächenziffer festgelegt, kann für unterirdische
+Parkierungsanlagen zusätzlich die Differenz zwischen der zulässigen Geschossflächenziffer für das Bauwerk samt Parkierungsanlage und der Geschossflächenziffer
+des Bauwerks ohne Parkierungsanlage als Nutzungsbonus geltend gemacht werden. *
 
-8
+9
+
+700.1
+§ 35
 
 PBV
 
-700.1
-
-Ist als Nutzungsziffer die Geschossflächenziffer festgelegt, kann für unterirdische
-Parkierungsanlagen zusätzlich die Differenz zwischen der zulässigen Geschossflächenziffer für das Bauwerk samt Parkierungsanlage und der Geschossflächenziffer
-des Bauwerks ohne Parkierungsanlage als Nutzungsbonus geltend gemacht werden. *
-2
-
-§ 35
 Zuschlag für energieeffizientes Bauen
-1 Für energieeffizientes Bauen werden auf die im Baureglement oder in Sondernutzungsplänen festgelegten Nutzungsziffern folgende Zuschläge gewährt:
+
+Für energieeffizientes Bauen werden auf die im Baureglement oder in Sondernutzungsplänen festgelegten Nutzungsziffern folgende Zuschläge gewährt:
 1. * …
 2.
 20 % bei der Geschossflächenziffer und 10 % bei der Baumassenziffer für Gebäude, die den Minergie-P-Baustandard erfüllen oder deren opake Teile der
 Aussenhülle einen U-Wert von 0.12 W/m²K oder weniger und deren Fenster
 einen U-Wert von 0.8 W/m²K oder weniger einhalten.
+1
+
 § 36
 Bauweisen
 1 Bei geschlossener Bauweise besteht die Pflicht, seitlich zusammenzubauen. Gegenüber hinterliegenden Bauten gelten mit Ausnahme abweichender Regelung in
@@ -371,38 +408,38 @@ Zusammenbau
 1 Bei halboffener und geschlossener Bauweise ist jeder Eigentümer berechtigt, eine
 Scheidmauer so zu erstellen, dass Mauermitte und Grenze zusammenfallen.
 2 Die Mauer ist als Brandmauer auszugestalten und hat den Anforderungen über den
-Schallschutz nach Art. 32 der Lärmschutz-Verordnung1) zu genügen.
+Schallschutz nach Art. 32 der Lärmschutz-Verordnung (LSV)1) zu genügen.
 3 Der Miteigentümer einer gemeinsamen Mauer ist berechtigt, diese in ihrer ganzen
 Stärke zu unterfangen oder zu erhöhen, sofern dies für die Baute des Nachbarn ohne
 Gefahr oder Schaden möglich ist
-
-1)
-
-SR 814.41
-
-9
-
-700.1
-
-PBV
-
-Über die Art der Benutzung der Scheidmauer und den Einkauf entscheidet im
+4 Über die Art der Benutzung der Scheidmauer und den Einkauf entscheidet im
 Streitfall die zuständige Gemeindebehörde.
-4
-
 § 38
 Höhere Häuser, Hochhäuser
 1 Höhere Häuser sind Gebäude, welche das Höhenmass der Regelbauweise um mehr
 als 3.20 m oder um mehr als ein Vollgeschoss überschreiten und eine Gesamthöhe
 von mindestens 17 m und maximal 30 m einhalten. *
-2 Hochhäuser sind Gebäude, deren Gesamthöhe 30 m überschreitet. *
-3 Bei Hochhäusern darf der Schattenwurf die Nachbarschaft nicht wesentlich beeinträchtigen. *
+1)
+
+10
+
+SR 814.41
+
+PBV
+
+700.1
+
+Hochhäuser sind Gebäude, deren Gesamthöhe 30 m überschreitet. *
+Bei Hochhäusern darf der Schattenwurf die Nachbarschaft nicht wesentlich beeinträchtigen. *
 4 Keine wesentliche Beeinträchtigung liegt vor, wenn der auf die umliegenden
 Wohnbauten und zu Wohnzwecken bebaubaren Bereiche der benachbarten Parzellen
 fallende Dauerschatten an einem mittleren Wintertag nicht mehr als zwei Stunden
 und an einem mittleren Sommertag nicht mehr als drei Stunden beträgt oder wenn
 nachgewiesen wird, dass ein kubisches Vergleichsprojekt gemäss Regelbauweise
 keinen geringeren Dauerschatten nach sich zieht.
+2
+3
+
 § 39
 Terrassenhäuser
 1 Terrassenhäuser sind in der Höhe gestaffelte Gebäude mit mehr als zwei talwärts
@@ -422,97 +459,53 @@ als 50 Arbeitsplätzen verbindlich.
 Gesundheit
 1 Wohnbauten sind mit den erforderlichen Nebenräumen, sanitären Einrichtungen
 und der notwendigen natürlichen Belichtung zu versehen.
-
-10
-
-700.1
-
-PBV
-
 § 43
-
 Waldabstand1)
-
-Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
-Abs. 4 des Waldgesetzes2) festgelegten Waldgrenze gemessen.
-2 Über Zustimmungen nach § 93 des Gesetzes zur Unterschreitung der Abstände
-nach § 75 des Gesetzes entscheidet das Kantonsforstamt.
-1
-
-§ 44
-Gewässerabstand
-1 Der Abstand gegenüber Seen wird ab massgeblichem Hochwasserprofil gemessen.
-2 Der Abstand gegenüber Flüssen, Bächen, Kanälen und Weihern wird ab Oberkante
-der Böschung gemessen beziehungsweise ab Hochwasserlinie, wenn diese über der
-Oberkante der Böschung liegt. Bei Flüssen mit Hinterdämmen wird ab wasserseitiger Oberkante des Hochwasserdammes gemessen.
-3 Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 4
-des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren3). *
-4 Bäche im Sinne des Planungs- und Baugesetzes sind ober- oder unterirdische
-Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0.50 m aufweisen. Das Departement bezeichnet diese.
-5 Der Abstand gegenüber nicht unter Abs. 4 fallenden ober- oder unterirdischen
-Fliessgewässern beträgt mindestens 5 m ab Oberkante der Böschung oder Eindolung.
-6 Über Zustimmungen zur Unterschreitung der Abstände nach § 76 des Gesetzes entscheidet das Amt für Umwelt.
-
-4. Mehrwertabgabe
-§ 44a * Höhe, Bemessung
-1 Der nach § 64 Abs. 2 des Gesetzes berechnete Bodenmehrwert reduziert sich um
-den Betrag, der innert zwei Jahren seit der rechtskräftigen Zuweisung zu Bauzonen
-gemäss § 63 des Gesetzes zur Beschaffung einer landwirtschaftlichen Ersatzbaute
-zur Selbstbewirtschaftung verwendet wird.
-2 Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
-landwirtschaftlichen Ersatzbaute nach Abs. 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
-oder der Grundbucheintrag für deren Erwerb.
+1 Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
+Abs. 4 des Waldgesetzes (WaldG)2) festgelegten Waldgrenze gemessen.
+2 Über Zustimmungen nach § 93 PBG zur Unterschreitung der Abstände nach § 75
+PBG entscheidet das Kantonsforstamt.
 1)
 2)
-3)
 
 Vom Bund genehmigt am 26. November 2012.
 RB 921.1
-RB 721.1
 
 11
 
 700.1
+§ 44
 
 PBV
 
-Für die Bemessung des Bodenmehrwerts nach § 64 Abs. 2 des Planungs- und Baugesetzes1) wird der Verkehrswert nach der Zuweisung zur Bauzone auch für Grundstücke, die dem Bundesgesetz über das bäuerliche Bodenrecht 2) unterliegen, nach
-den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss § 12 bis § 19
-der Schätzungsverordnung3) bestimmt. *
-3
+Gewässerabstand
 
-§ 45
-Verwendung
-1 Raumplanerische Massnahmen, an welche Beiträge aus den Mitteln der Spezialfinanzierungsfonds gemäss § 66 des Gesetzes geleistet werden können, sind insbesondere:
-1.
-Zuweisung von Boden im Baugebiet zu Nichtbaugebiet;
-2.
-Sanierungen von Industriebrachen;
-3.
-der Rückbau von Altbauten in der Landwirtschaftszone;
-4.
-Gewässerrenaturierungen und ökologische Aufwertungsmassnahmen;
-5.
-Sanierung von Altbauten oder deren Abbruch mit Ersatzbauten in Bauzonen;
-6.
-der Erwerb von dinglichen Rechten an Grundstücken, welcher die Umsetzung
-raumplanerischer Ziele erleichtert;
-7.
-regionale, kantonale und internationale Planungen wie Agglomerationsprogramme;
-8.
-Spezialplanungen wie Entwicklungsschwerpunkte;
-2 Beiträge an die Kosten für Infrastrukturbauten, den öffentlichen Verkehr oder
-Erschliessungsanlagen sind nicht zulässig.
-§ 45a * Freibetrag
-1 Von der Erhebung der Mehrwertabgabe nach § 64 Abs. 1 des Gesetzes wird abgesehen, soweit der Abgabebetrag Fr. 100 nicht übersteigt.
-§ 46
-Kantonaler Spezialfinanzierungsfonds
-1 Über die Entnahmen aus dem kantonalen Spezialfinanzierungsfonds entscheidet im
-Rahmen der verfügbaren Mittel:
-1.
-das Departement bis zu einem Betrag von Fr. 100'000;
-2.
-der Regierungsrat über höhere Entnahmen.
+Der Abstand gegenüber Seen wird ab massgeblichem Hochwasserprofil gemessen.
+Der Abstand gegenüber Flüssen, Bächen, Kanälen und Weihern wird ab Oberkante
+der Böschung gemessen beziehungsweise ab Hochwasserlinie, wenn diese über der
+Oberkante der Böschung liegt. Bei Flüssen mit Hinterdämmen wird ab wasserseitiger Oberkante des Hochwasserdammes gemessen.
+3 Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 4
+des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren
+(WBSNG)1). *
+4 Bäche im Sinne des Planungs- und Baugesetzes sind ober- oder unterirdische
+Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0.50 m aufweisen. Das Departement bezeichnet diese.
+5 Der Abstand gegenüber nicht unter Abs. 4 fallenden ober- oder unterirdischen
+Fliessgewässern beträgt mindestens 5 m ab Oberkante der Böschung oder Eindolung.
+6 Über Zustimmungen zur Unterschreitung der Abstände nach § 76 PBG entscheidet
+das Amt für Umwelt.
+1
+2
+
+4. Mehrwertabgabe
+§ 44a * Höhe, Bemessung
+1 Der nach § 64 Abs. 2 PBG berechnete Bodenmehrwert reduziert sich um den Betrag, der innert zwei Jahren seit der rechtskräftigen Zuweisung zu Bauzonen gemäss
+§ 63 PBG zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.
+2 Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
+landwirtschaftlichen Ersatzbaute nach Abs. 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
+oder der Grundbucheintrag für deren Erwerb.
+3 Für die Bemessung des Bodenmehrwerts nach § 64 Abs. 2 PBG wird der Verkehrswert nach der Zuweisung zur Bauzone auch für Grundstücke, die dem Bundesgesetz
+über das bäuerliche Bodenrecht2) unterliegen, nach den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss § 12 bis § 19 der Schätzungsverordnung3)
+bestimmt. *
 
 1)
 2)
@@ -520,7 +513,7 @@ der Regierungsrat über höhere Entnahmen.
 
 12
 
-RB 700
+RB 721.1
 SR 211.412.11
 RB 640.12
 
@@ -528,26 +521,65 @@ RB 640.12
 
 PBV
 
-§ 47
+§ 45
 
-Mitteilung
+Verwendung
 
-Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
-Zuweisung gemäss § 63 des Gesetzes und den Zeitpunkt der Fälligkeit nach § 65
-Abs. 2 des Gesetzes möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis
-schriftlich mit.
+Raumplanerische Massnahmen, an welche Beiträge aus den Mitteln der Spezialfinanzierungsfonds gemäss § 66 PBG geleistet werden können, sind insbesondere:
+1.
+Zuweisung von Boden im Baugebiet zu Nichtbaugebiet
+2.
+Sanierungen von Industriebrachen
+3.
+der Rückbau von Altbauten in der Landwirtschaftszone
+4.
+Gewässerrenaturierungen und ökologische Aufwertungsmassnahmen
+5.
+Sanierung von Altbauten oder deren Abbruch mit Ersatzbauten in Bauzonen
+6.
+der Erwerb von dinglichen Rechten an Grundstücken, welcher die Umsetzung
+raumplanerischer Ziele erleichtert
+7.
+regionale, kantonale und internationale Planungen wie Agglomerationsprogramme
+8.
+Spezialplanungen wie Entwicklungsschwerpunkte
+2 Beiträge an die Kosten für Infrastrukturbauten, den öffentlichen Verkehr oder
+Erschliessungsanlagen sind nicht zulässig.
 1
 
+§ 45a * Freibetrag
+1 Von der Erhebung der Mehrwertabgabe nach § 64 Abs. 1 PBG wird abgesehen, soweit der Abgabebetrag Fr. 100 nicht übersteigt.
+§ 46
+Kantonaler Spezialfinanzierungsfonds
+1 Über die Entnahmen aus dem kantonalen Spezialfinanzierungsfonds entscheidet im
+Rahmen der verfügbaren Mittel:
+1.
+das Departement bis zu einem Betrag von Fr. 100'000
+2.
+der Regierungsrat über höhere Entnahmen
+§ 47
+Mitteilung
+1 Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
+Zuweisung gemäss § 63 PBG und den Zeitpunkt der Fälligkeit nach § 65 Abs. 2
+PBG möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis schriftlich mit.
 § 48
 Stundung
-1 Für die Beurteilung der wirtschaftlichen Lage im Zusammenhang mit Stundungsgesuchen gemäss § 67 Abs. 1 des Gesetzes können die bei der Steuerverwaltung
-vorhandenen Daten beigezogen werden.
+1 Für die Beurteilung der wirtschaftlichen Lage im Zusammenhang mit Stundungsgesuchen gemäss § 67 Abs. 1 PBG können die bei der Steuerverwaltung vorhandenen Daten beigezogen werden.
 § 49
 Verzug
 1 Auf den fakturierten Mehrwertabgaben sind 30 Tage nach deren Fälligkeit ohne
 Mahnung Verzugszinsen geschuldet.
-2 Die Frist gemäss Abs. 1 wird durch die Einreichung von Rechtsmitteln oder Stundung nicht unterbrochen.
-3 Der Zinsfuss und das Bezugsminimum richten sich sinngemäss nach § 191 des Gesetzes über die Staats- und Gemeindesteuern1).
+
+13
+
+700.1
+
+PBV
+
+Die Frist gemäss Abs. 1 wird durch die Einreichung von Rechtsmitteln oder Stundung nicht unterbrochen.
+3 Der Zinsfuss und das Bezugsminimum richten sich sinngemäss nach § 191 des Gesetzes über die Staats- und Gemeindesteuern (StG) 1).
+2
+
 § 50
 Kosten, Zuweisung
 1 Zur Deckung der Kosten für die Veranlagung steht der Steuerverwaltung eine
@@ -558,30 +590,12 @@ quartalsweise Abrechnung die Zuweisung der Mehrwertabgaben je hälftig an die
 Spezialfinanzierungskonten von Gemeinde und Kanton.
 § 50a * Baubewilligungspflicht Solaranlagen
 1 Die Baubewilligungspflicht für Solaranlagen mit einer Fläche von mehr als 35 m²
-richtet sich zusätzlich nach Art. 18a Abs. 1 des Bundesgesetzes über die Raumplanung2) in Verbindung mit Art. 32a und Art. 32b der Raumplanungsverordnung3).
-
-1)
-2)
-3)
-
-RB 640.1
-SR 700
-SR 700.1
-
-13
-
-700.1
-§ 50b *
-
-PBV
-
-Meldepflicht bewilligungsfreier Solaranlagen
-
-Baubewilligungsfreie Solaranlagen gemäss Art. 18a Abs. 1 des Bundesgesetzes
-über die Raumplanung in Verbindung mit Art. 32a Abs. 3 der Raumplanungsverordnung mit einer Fläche von mehr als 35 m² sind unter Beilage eines Beschriebs von
-Art und Einpassung der Anlage 20 Tage vor Baubeginn der Baubewilligungsbehörde zu melden.
+richtet sich zusätzlich nach Art. 18a Abs. 1 RPG in Verbindung mit Art. 32a und
+Art. 32b RPV.
+§ 50b * Meldepflicht bewilligungsfreier Solaranlagen
+1 Baubewilligungsfreie Solaranlagen gemäss Art. 18a Abs. 1 RPG in Verbindung
+mit Art. 32a Abs. 3 RPV mit einer Fläche von mehr als 35 m² sind unter Beilage eines Beschriebs von Art und Einpassung der Anlage 20 Tage vor Baubeginn der Baubewilligungsbehörde zu melden.
 2 In Arbeitszonen genügt eine Mitteilung über Fläche und Leistung der zur Installation vorgesehenen Anlage.
-1
 
 5. Baubewilligungs- und Kontrollverfahren
 § 51
@@ -592,161 +606,179 @@ Bauzonen vierfach bei der Gemeinde einzureichen.
 2 Dem Baugesuch sind folgende Unterlagen beizulegen:
 1.
 Situationsplan (Katasterplan) mit den eingetragenen Massen der Bauten und
-Anlagen beziehungsweise der projizierten Fassadenlinie oder den beabsichtigten Änderungen sowie allen Grenzabständen, Baulinien, Zufahrten und Parkfeldern;
-2.
-Grundrisse aller Geschosse in der Regel im Massstab 1:100 mit Angaben aller
-relevanten Aussenmasse, der projizierten Fassadenlinie im Grundriss des
-1. Vollgeschosses sowie der Zweckbestimmung der Räume;
-3.
-Fassadenflucht- und Schnittpläne mit dem Verlauf des massgebenden oder
-tiefer gelegten Terrains bis über die Grundstücksgrenzen, mit vollständigen
-Angaben zur Gesamt-, Fassaden- oder Geschosshöhe, zur Kniestockhöhe und
-lichten Höhe sowie mit der Höhe der öffentlichen Strassen und des Längenprofils von Garagenzufahrten;
-4.
-Projektplan der Umgebungsgestaltung einschliesslich Parkfelder, Wege,
-Spielplätze und Freizeitflächen sowie Stützmauern usw. mit Höhenkoten des
-massgebenden Terrains sowie Bepflanzung;
-5.
-Baubeschrieb mit Angaben über die Zweckbestimmung, Materialisierung und
-Farbgebung, soweit die beabsichtigte Ausführung aus den Plänen nicht ersichtlich ist;
-6.
-detaillierter Nachweis der Geschossflächen- oder Baumassenziffer;
-7.
-Formular „Deklaration für Erdarbeiten“;
-8.
-Kanalisationseingabe;
-9.
-Schutzraumeingabe;
-10. Emissionserklärung nach Art. 12 der Luftreinhalteverordnung1);
+Anlagen beziehungsweise der projizierten Fassadenlinie oder den beabsichtigten Änderungen sowie allen Grenzabständen, Baulinien, Zufahrten und Parkfeldern
 1)
 
 14
 
-SR 814.318.142.1
+RB 640.1
 
 PBV
 
 700.1
 
-die Angaben nach Art. 34 der Lärmschutzverordnung1);
-energietechnischer Nachweis gemäss der Verordnung des Regierungsrates
-zum Gesetz über die Energienutzung2);
+2.
+
+Grundrisse aller Geschosse in der Regel im Massstab 1:100 mit Angaben aller
+relevanten Aussenmasse, der projizierten Fassadenlinie im Grundriss des
+1. Vollgeschosses sowie der Zweckbestimmung der Räume
+3.
+Fassadenflucht- und Schnittpläne mit dem Verlauf des massgebenden oder
+tiefer gelegten Terrains bis über die Grundstücksgrenzen, mit vollständigen
+Angaben zur Gesamt-, Fassaden- oder Geschosshöhe, zur Kniestockhöhe und
+lichten Höhe sowie mit der Höhe der öffentlichen Strassen und des Längenprofils von Garagenzufahrten
+4.
+Projektplan der Umgebungsgestaltung einschliesslich Parkfelder, Wege,
+Spielplätze und Freizeitflächen sowie Stützmauern usw. mit Höhenkoten des
+massgebenden Terrains sowie Bepflanzung
+5.
+Baubeschrieb mit Angaben über die Zweckbestimmung, Materialisierung und
+Farbgebung, soweit die beabsichtigte Ausführung aus den Plänen nicht ersichtlich ist
+6.
+detaillierter Nachweis der Geschossflächen- oder Baumassenziffer
+7.
+Formular «Deklaration für Erdarbeiten»
+8.
+Kanalisationseingabe
+9.
+Schutzraumeingabe
+10. Emissionserklärung nach Art. 12 der Luftreinhalte-Verordnung (LRV)1)
+11. die Angaben nach Art. 34 LSV
+12. energietechnischer Nachweis gemäss der Verordnung des Regierungsrates
+zum Gesetz über die Energienutzung (ENV)2)
 13. provisorisches Minergiezertifikat oder U-Wert-Nachweis, sofern ein Zuschlag
-für energieeffizientes Bauen beantragt wird;
-14. Objektschutznachweis nach § 21.
+für energieeffizientes Bauen beantragt wird
+14. Objektschutznachweis nach § 21
 3 Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die
 Unterlagen reduzieren.
 4 In besonderen Fällen können zusätzliche Unterlagen verlangt werden, insbesondere
 ein Modell oder zu gegebener Zeit Farb- und Materialmuster.
 5 Bei Umbauten und bei Änderung bereits genehmigter Pläne sind die Änderungen
 farbig darzustellen (rot = neu, gelb = Abbruch, blau = zu ersetzende Bauteile).
-11.
-12.
-
 § 52
 Koordination
 1 Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung
 weiterer Bewilligungen oder Stellungnahmen kantonaler Behörden, hat die Gemeindebehörde das Baugesuch spätestens mit Beginn der öffentlichen Auflage dem Amt
 für Raumplanung (Baugesuchszentrale) einzureichen. Einsprachen sind den massgeblichen kantonalen Fachstellen zur Stellungnahme zu unterbreiten.
-2 Das Amt für Raumplanung koordiniert die kantonalen Stellungnahmen oder Entscheide und übermittelt diese der Gemeinde.
+1)
+2)
+
+SR 814.318.142.1
+RB 731.11
+
+15
+
+700.1
+
+PBV
+
+Das Amt für Raumplanung koordiniert die kantonalen Stellungnahmen oder Entscheide und übermittelt diese der Gemeinde.
 3 Die Gemeindebehörde entscheidet über das Baugesuch nach Vorliegen aller erforderlichen Stellungnahmen oder Entscheide.
 4 Sie eröffnet dem Gesuchsteller den Entscheid über die Baubewilligung zusammen
 mit den weiteren erforderlichen Entscheiden und Stellungnahmen.
+2
+
 § 53
 Bauvorhaben ausserhalb der Bauzone
 1 Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone, mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf die Umgebung und
 die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
 2 Allfällige Einsprachen gegen solche Vorhaben sind dem Amt für Raumplanung sowie den weiteren betroffenen kantonalen Stellen zur Kenntnis zu bringen.
 3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Art. 24 ff.
-des Bundesgesetzes über die Raumplanung3) erteilt werden kann.
-
-1)
-2)
-3)
-
-SR 814.41
-RB 731.11
-SR 700
-
-15
-
-700.1
-§ 53a *
-
-PBV
-
-Zustimmung
-
-Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
-gemäss § 21 Abs. 3 des Gesetzes.
-1
-
+RPG erteilt werden kann.
+§ 53a * Zustimmung
+1 Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
+gemäss § 21 Abs. 3 PBG.
 § 54
 Baukontrolle
 1 Der Gemeindebehörde sind folgende Vorgänge rechtzeitig zur Baukontrolle zu
 melden, sofern in der Baubewilligung nicht weniger Kontrollen verlangt werden:
 1.
-der Baubeginn;
+der Baubeginn
 2.
-die Erstellung des Schnurgerüstes;
+die Erstellung des Schnurgerüstes
 3.
-die Fertigstellung der Fundamente;
+die Fertigstellung der Fundamente
 4.
-die Vollendung des Rohbaues;
+die Vollendung des Rohbaues
 5.
 die Fertigstellung der Anschlüsse an Werkleitungen und Kanalisationen vor
-dem Eindecken;
+dem Eindecken
 6.
 die Ausführung von Arbeiten, für die besondere gesetzliche Kontrollpflichten
-bestehen;
+bestehen
 7.
-die Fertigstellung des Bauvorhabens.
+die Fertigstellung des Bauvorhabens
 2 Die Gemeindebehörde führt die Kontrollen beförderlich durch, teilt der Bauherrschaft Beanstandungen unverzüglich mit und bestätigt diese schriftlich. Sie fordert
 die Bauherrschaft auf, die beanstandeten Mängel innert angesetzter Frist nachzubessern. Die Behebung der gerügten Mängel ist zur Nachkontrolle zu melden.
+
+16
+
+700.1
+
+PBV
+
 § 55
+
 Vorprüfung
-1 Als ausserordentlicher Aufwand im Sinne von § 120 des Gesetzes gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder
-besondere Schwierigkeiten aufweisen.
+
+Als ausserordentlicher Aufwand im Sinne von § 120 PBG gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder besondere Schwierigkeiten aufweisen.
 2 Bemessung und Ansätze richten sich nach § 5 und § 9 Abs. 1 Ziff. 2 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden 1).
+1
 
 6. Übergangs- und Schlussbestimmungen
 § 56
 Anwendung bisherigen Rechtes
 1 Die Begriffe und Messweisen gemäss § 4 bis § 12 und § 12a Abs. 2 der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 in der
 Fassung vom 20. Mai 2008 bleiben bis zur Anpassung der kommunalen Rahmennutzungspläne und Sondernutzungspläne, längstens aber bis zum Ablauf der Frist gemäss § 122 des Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar.2) *
+2 Die Gemeinden bestimmen im Baureglement das anwendbare Recht für Baugesuche, die im Zeitpunkt des Inkrafttretens des revidierten kommunalen Rechts hängig
+sind. Die Hängigkeit bestimmt sich nach dem Zeitpunkt der Einreichung des Baugesuchs. *
+§ 56a * Übergangsbestimmung zur Aufhebung der Weilerzonen
+1 Für Weilerzonen gilt die Regelung des bisherigen § 6, wenn
+1.
+sie nicht in den Anwendungsbereich der Kleinsiedlungsverordnung (KSV) 3)
+fallen,
+2.
+das kommunale Baureglement auf den bisherigen § 6 verweist und
+3.
+die nach den Vorgaben des revidierten Kapitels 1.9 des Kantonalen Richtplans
+angepasste Kommunalplanung noch nicht in Kraft gesetzt ist.
+2 Die Regelung lautet:
+1.
+Dorfzonen und Weilerzonen umfassen Gebiete, die der gemischten baulichen
+Nutzung dienen. Sie bezwecken die Erhaltung, Erneuerung und Pflege der
+vorhandenen Bausubstanz und der Freiräume.
+2.
+Neu-, An- und Umbauten sind sorgfältig in das Ortsbild einzuordnen.
+3.
+Zulässig sind Wohnbauten, mässig störende Gewerbe- und Dienstleistungsbetriebe, Mischbauten und landwirtschaftliche Betriebe.
+4.
+In Weilerzonen können die gemäss Ziff. 3 zulässigen Nutzungen eingeschränkt werden.
 1)
 2)
-
-16
+3)
 
 RB 631.1
 Die entsprechenden Bestimmungen sind abgedruckt in Anhang 2.
+RB 700.3
+
+17
+
+700.1
+§ 57
 
 PBV
 
-700.1
-
-Die Gemeinden bestimmen im Baureglement das anwendbare Recht für Baugesuche, die im Zeitpunkt des Inkrafttretens des revidierten kommunalen Rechts hängig
-sind. Die Hängigkeit bestimmt sich nach dem Zeitpunkt der Einreichung des Baugesuchs. *
-2
-
-§ 57
 Umrechnungswerte
-1 Die Umrechnungswerte gemäss § 122 Abs. 4 des Gesetzes sind für die Nutzungsziffern im Anhang festgelegt.
-2 Als Umrechnungswert gemäss § 122 Abs. 4 des Gesetzes gilt für das Höhenmass
-der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
-3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Abs. 3 des Gesetzes gelten als Basis die Umrechnungswerte gemäss § 122 Abs. 4 des Gesetzes.
-§ 58
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März
-1996 wird aufgehoben.
-§ 59
-Inkrafttreten
-1 Die Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe vom
-21. April 2010, das Planungs- und Baugesetz vom 21. Dezember 2011 sowie diese
-Verordnung treten am 1. Januar 2013 in Kraft.
 
-17
+Die Umrechnungswerte gemäss § 122 Abs. 4 PBG sind für die Nutzungsziffern im
+Anhang festgelegt.
+2 Als Umrechnungswert gemäss § 122 Abs. 4 PBG gilt für das Höhenmass der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
+3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Abs. 3 PBG gelten als Basis die Umrechnungswerte gemäss § 122 Abs. 4 PBG.
+1
+
+§ 58–59 * …
+
+18
 
 700.1
 
@@ -755,8 +787,21 @@ PBV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 2
 § 1 Abs. 2
+§6
+§ 6 Abs. 1
+§ 6 Abs. 4
+Titel 2.2.4.1.
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15a
+§ 15b
+§ 15c
+§ 15d
+Titel 2.2.4.2.
 § 24 Abs. 1
 § 24 Abs. 1, 1.
 § 24 Abs. 1, 2.
@@ -782,15 +827,27 @@ Erlass
 § 56 Abs. 1
 § 56 Abs. 1
 § 56 Abs. 2
-Anhang 1
-Anhang 2
-
-18
+§ 56a
+§ 58
+§ 59
 
 Beschluss
 18.09.2012
+04.10.2022
 22.04.2014
 01.11.2016
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
+04.10.2022
 22.04.2014
 22.04.2014
 22.04.2014
@@ -816,13 +873,27 @@ Beschluss
 22.04.2014
 22.12.2020
 06.03.2018
-22.04.2014
-22.12.2020
+04.10.2022
+04.10.2022
+04.10.2022
 
 Inkrafttreten
 01.01.2013
+08.10.2022
 01.05.2014
 05.11.2016
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
+08.10.2022
 01.05.2014
 01.05.2014
 01.05.2014
@@ -848,13 +919,27 @@ Inkrafttreten
 01.05.2014
 01.01.2021
 10.03.2018
-01.05.2014
-01.01.2021
+08.10.2022
+08.10.2022
+08.10.2022
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -880,13 +965,27 @@ eingefügt
 geändert
 geändert
 eingefügt
-Inhalt geändert
 eingefügt
+aufgehoben
+aufgehoben
 
 Amtsblatt
 38/2012
+40/2022
 17/2014
 44/2016
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
+40/2022
 17/2014
 17/2014
 17/2014
@@ -912,6 +1011,34 @@ Amtsblatt
 17/2014
 53/2020
 10/2018
+40/2022
+40/2022
+40/2022
+
+19
+
+700.1
+Element
+Anhang 1
+Anhang 2
+
+20
+
+PBV
+
+Beschluss
+22.04.2014
+22.12.2020
+
+Inkrafttreten
+01.05.2014
+01.01.2021
+
+Änderung
+Inhalt geändert
+eingefügt
+
+Amtsblatt
 17/2014
 53/2020
 
@@ -919,8 +1046,8 @@ Amtsblatt
 
 PBV
 
-Anhang1)
-Umrechnungstabelle Ausnützungsziffer / Geschossflächenziffer (§ 57 der Verordnung)
+Anhang 1
+Umrechnungstabelle Ausnützungsziffer/Geschossflächenziffer (§ 57)
 Ausnützungsziffer (AZ)
 
 Geschossflächenziffer (GFZ)
@@ -950,9 +1077,11 @@ Geschossflächenziffer (GFZ)
 0.80
 
 0.55
-0.60
 
 0.85
+
+0.60
+
 0.95
 
 0.65
@@ -986,8 +1115,6 @@ Geschossflächenziffer (GFZ)
 1.00
 
 1.45
-
-1) Fassung gemäss RRV vom 22. April 2014, in Kraft gesetzt auf den 1. Mai 2014.
 
 1
 
