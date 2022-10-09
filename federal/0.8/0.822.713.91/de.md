@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protokoll von 2014 vom 11. Juni 2014 zum Übereinkommen über Zwangsarbeit, 1930"
 lang: "de"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20200423/de/xml/fedlex-data-admin-ch-eli-cc-2018-143-20200423-de-xml-1.xml"
+version: "2022-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20221010/de/xml/fedlex-data-admin-ch-eli-cc-2018-143-20221010-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 17. März 2017[^1]<br>Schweizerische Rati
 
 In Kraft getreten am 28. September 2018[^2]
 
-(Stand am 23. April 2020)
+(Stand am 10. Oktober 2022)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -131,13 +131,18 @@ Der französische und der englische Wortlaut dieses Protokolls sind in gleicher 
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 23. April 2020
+Geltungsbereich am 10. Oktober 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Antigua und Barbuda | 28. Juli | 2021 | 28. Juli | 2022 |
 | Argentinien | 9. November | 2016 | 9. November | 2017 |
+| Australien | 31. März | 2022 | 31. März | 2023 |
+| Bangladesch | 20. Januar | 2022 | 20. Januar | 2023 |
 | Belgien | 10. September | 2019 | 10. September | 2020 |
 | Bosnien und Herzegowina | 9. August | 2018 | 9. August | 2019 |
+| Chile | 19. Januar | 2021 | 19. Januar | 2022 |
+| Costa Rica | 16. November | 2020 | 16. November | 2021 |
 | Côte d’Ivoire | 1. November | 2019 | 1. November | 2020 |
 | Dänemark | 14. Juni | 2017 | 17. Juni | 2018 |
 | Deutschland | 19. Juni | 2019 | 19. Juni | 2020 |
@@ -150,11 +155,15 @@ Geltungsbereich am 23. April 2020
 | Israel | 11. Oktober | 2018 | 11. Oktober | 2019 |
 | Jamaika | 13. Juni | 2017 | 13. Juni | 2018 |
 | Kanada | 17. Juni | 2019 | 17. Juni | 2020 |
+| Kirgisistan | 6. Oktober | 2020 | 6. Oktober | 2021 |
+| Komoren | 15. Juli | 2021 | 15. Juli | 2022 |
 | Lesotho | 22. August | 2019 | 22. August | 2020 |
 | Lettland | 7. Dezember | 2017 | 7. Dezember | 2018 |
 | Litauen | 5. März | 2020 | 5. März | 2021 |
+| Luxemburg | 18. März | 2021 | 18. März | 2022 |
 | Madagaskar | 11. Juni | 2019 | 11. Juni | 2020 |
 | Malawi | 7. November | 2019 | 7. November | 2020 |
+| Malaysia | 21. März | 2022 | 21. März | 2023 |
 | Mali | 12. April | 2016 | 12. April | 2017 |
 | Malta | 14. Februar | 2019 | 14. Februar | 2020 |
 | Mauretanien | 9. Februar | 2016 | 9. Februar | 2017 |
@@ -162,18 +171,24 @@ Geltungsbereich am 23. April 2020
 | Namibia | 6. November | 2017 | 6. November | 2018 |
 | Neuseeland | 13. Dezember | 2019 | 13. Dezember | 2020 |
 | Niederlande | 8. August | 2017 | 8. August | 2018 |
-| Niger | 14. Mai | 2015 | 14. Mai | 2016 |
+| Niger | 14. Mai | 2015 | 9. November | 2016 |
 | Norwegen | 9. November | 2015 | 9. November | 2016 |
 | Österreich | 12. September | 2019 | 12. September | 2020 |
 | Panama | 7. September | 2016 | 7. September | 2017 |
+| Peru | 18. Juni | 2021 | 18. Juni | 2022 |
 | Polen | 10. März | 2017 | 10. März | 2018 |
+| Portugal | 23. Dezember | 2020 | 23. Dezember | 2021 |
 | Russland | 17. Januar | 2019 | 17. Januar | 2020 |
+| Saudi-Arabien | 26. Mai | 2021 | 26. Mai | 2022 |
 | Schweden | 14. Juni | 2017 | 14. Juni | 2018 |
 | Schweiz | 28. September | 2017 | 28. September | 2018 |
+| Sierra Leone | 25. August | 2021 | 28. August | 2022 |
 | Simbabwe | 22. Mai | 2019 | 22. Mai | 2020 |
 | Spanien | 20. September | 2017 | 20. September | 2018 |
 | Sri Lanka | 10. April | 2019 | 10. April | 2020 |
+| Sudan | 17. März | 2021 | 17. März | 2022 |
 | Suriname | 3. Juni | 2019 | 3. Juni | 2020 |
+| Tadschikistan | 24. Januar | 2020 | 24. Januar | 2021 |
 | Thailand | 4. Juni | 2018 | 4. Juni | 2019 |
 | Tschechische Republik | 9. Juni | 2016 | 9. Juni | 2017 |
 | Usbekistan | 16. September | 2019 | 16. September | 2020 |
