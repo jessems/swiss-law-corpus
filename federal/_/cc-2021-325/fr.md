@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2022-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-fr-xml-3.xml"
+version: "2022-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221010/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221010-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 22 août 2022)
+du 4 juin 2021 (État le 10 octobre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -632,10 +632,10 @@ Annexe 2
 
 - 3.2.1 Le ch. 3.2 s’applique aux vaccins suivants:
 
-| Nom(s) du/des produit(s) | Fabricant |
+| Fabricant | Nom(s) du/des produit(s) |
 |---|---|
-| COVID-19 Vaccine Janssen | Johnson&Johnson |
-| Convidecia (Ad5.CoV2-S) | CanSino |
+| Johnson&Johnson | COVID-19 Vaccine Janssen |
+| CanSino | Convidecia<br>(Ad5.CoV2-S) |
 
 - 3.2.2
   Indication du caractère complet d’une primovaccination:
@@ -649,16 +649,16 @@ Annexe 2
 
 - 3.3.1 Le ch. 3.3 s’applique aux vaccins suivants:
 
-| Nom(s) du/des produit(s) | Fabricant |
+| Fabricant | Nom(s) du/des produits |
 |---|---|
-| Comirnaty (BNT162b2) | Pfizer/BioNTech |
-| Spikevax (mRNA-1273) | Moderna |
-| Vaxzevria (ChAdOx1 nCoV-19) | AstraZeneca |
-| Nuvaxovid (NVX-CoV2373) | Novavax |
-| BIBP P-CoV | Sinopharm Wuhan/Sinopharm Beijing |
-| CoronaVac | Sinovac |
-| Bharat Biotech Covaxin | Indian Council for Medical Research |
-| Valneva (VLA 2001) | Valneva |
+| AstraZeneca | Vaxzevria (ChAdOx1 nCoV-19) |
+| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 |
+| Novavax | Nuvaxovid (NVX-CoV2373) |
+| Indian Council for Medical Research | Bharat Biotech Covaxin |
+| Pfizer/BioNTech | Comirnaty (BNT162b2) Comirnaty Bivalent Original/Omicron BA.1 Comirnaty Original/Omicron BA.4/5 |
+| Sinopharm Wuhan/Sinopharm Beijing | BIBP P-CoV |
+| Sinovac | CoronaVac |
+| Valneva | Valneva (VLA 2001) |
 
 - 3.3.2
   Indication du caractère complet d’une primovaccination:
@@ -673,19 +673,19 @@ Annexe 2
 
 - 3.4.1 Le ch. 3.4 s’applique aux vaccins ne remplissant pas les conditions fixées à l’art. 13, al. 1, mais pouvant être complétés par un vaccin autorisé en Suisse:
 
-| Nom(s) du/des produit(s) | Fabricant | Complément avec un vaccin autorisé en Suisse: |
+| Fabricant | Nom(s) du/des produit(s) | Complément avec un vaccin autorisé en Suisse: |
 |---|---|---|
-| Sputnik light | Gamaleya National Centre of Epidemiology and Microbiology | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins une dose ait déjà été administrée |
-| Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Gamaleya National Centre of Epidemiology and Microbiology | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins une dose ait déjà été administrée |
-| KoviVac | Chumakov Center | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
-| QazVac (QazCovid-in) | Kazakhstan RIBSP | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
-| Medigen (MVC-COV1901) | Medigen Vaccine Biologics | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
-| SARS-CoV-2 Vaccine (KCONVAC) | Minhai Biotechnology | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
-| EpiVacCorona | VECTOR | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
-| SoberanaPlus (Plus CIGB-66) | Center for Genetic Engineering and Biotechnology | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins une dose ait déjà été administrée |
-| RBD-Dimer, Zifivax (ZF2001) | Anhui Zhifei Longcom | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
-| Abadala (CIGB-66) | Center for Genetic Engineering and Biotechnology | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
-| ZyCoV-D | Zydus Cadila | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik light | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins une dose ait déjà été administrée |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins une dose ait déjà été administrée |
+| Chumakov Center | KoviVac | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| Kazakhstan RIBSP | QazVac (QazCovid-in) | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| Medigen Vaccine Biologics | Medigen (MVC-COV1901) | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| Minhai Biotechnology | SARS-CoV-2 Vaccine (KCONVAC) | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| VECTOR | EpiVacCorona | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| Center for Genetic Engineering and Biotechnology | SoberanaPlus <br>(Plus CIGB-66) | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins une dose ait déjà été administrée |
+| Anhui Zhifei Longcom | RBD-Dimer, Zifivax (ZF2001) | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| Center for Genetic Engineering and Biotechnology | Abadala (CIGB-66) | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
+| Zydus Cadila | ZyCoV-D | Dose unique de Comirnaty (BNT162b2) ou de Spikevax (mRNA-1273), pour autant qu’au moins deux doses aient déjà été administrées |
 
 - 3.4.2 Indication du caractère complet après complément avec un vaccin autorisé en Suisse: «1/1».
 - 3.4.3 Indication du caractère complet après une dose supplémentaire avec complément visé au ch. 3.4.2: «2/1» (doses supplémentaires: «[2+X]/1»).
@@ -699,12 +699,12 @@ Annexe 2
 
 La preuve au sens de l’art. 13, al. 1, let. d, est réputée apportée pour les vaccins produits sous licence suivants:
 
-| Nom(s) du/des produit(s) sous licence | Fabricant du/des produit(s) sous licence | équivaut à |
+| Fabricant du/des produit(s) sous licence | Nom(s) du/des produit(s) <br>sous licence | équivaut à |
 |---|---|---|
-| Covishield (ChAdOx1_nCoV-19) | Serum Institute of India | Vaxzevria® (ChAdOx1 nCoV-19) |
-| Covid-19 vaccine <br>recombinant | Fundação Instituto Oswaldo Cruz (FIOCRUZ) |  |
-| R-Covi | R-Pharma CJSC |  |
-| Covovax (NXV-CoV2373) | Serum Institute of India | Nuvaxovid (NVX-CoV2373) |
+| Serum Institute of India | Covishield (ChAdOx1_nCoV-19) | Vaxzevria <br>(ChAdOx1 nCoV-19) Vaxzevria <br>(ChAdOx1 nCoV-19 ) Vaxzevria <br>(ChAdOx1 nCoV-19 ) |
+| Fundação Instituto Oswaldo Cruz (FIOCRUZ) | Covid-19 vaccine recombinant |  |
+| R-Pharma CJSC | R-Covi |  |
+| Serum Institute of India | Covovax <br>(NXV-CoV2373) | Nuvaxovid <br>(NVX-CoV2373) |
 
 Annexe 3
 
