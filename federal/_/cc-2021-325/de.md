@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2022-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-de-xml-3.xml"
+version: "2022-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221010/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221010-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 22. August 2022)
+vom 4. Juni 2021 (Stand am 10. Oktober 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -630,10 +630,10 @@ Anhang 2
 - 3.2 Ein-Dosen-Impfstoffe
 - 3.2.1 Ziffer 3.2 gilt für die folgenden Impfstoffe:
 
-| Produktename(n) | Hersteller |
+| Hersteller | Produktename(n) |
 |---|---|
-| COVID-19 Vaccine Janssen | Johnson&Johnson |
-| Convidecia (Ad5.CoV2‑S) | CanSino |
+| Johnson&Johnson | COVID-19 Vaccine Janssen |
+| CanSino | Convidecia (Ad5.CoV2‑S) |
 
 - 3.2.2
   Angabe der Vollständigkeit bei der Grundimmunisierung:
@@ -646,16 +646,16 @@ Anhang 2
 - 3.3 Zwei-Dosen-Impfstoffe
 - 3.3.1 Ziffer 3.3 gilt für die folgenden Impfstoffe:
 
-| Produktename(n) | Hersteller |
+| Hersteller | Produktename(n) |
 |---|---|
-| Comirnaty (BNT162b2) | Pfizer/BioNTech |
-| Spikevax (mRNA-1273) | Moderna |
-| Vaxzevria (ChAdOx1 nCoV-19) | AstraZeneca |
-| Nuvaxovid (NVX-CoV2373) | Novavax |
-| BIBP P-CoV | Sinopharm Wuhan/Sinopharm <br>Beijing |
-| CoronaVac | Sinovac |
-| Bharat Biotech Covaxin | Indian Council for Medical <br>Research |
-| Valneva (VLA 2001) | Valneva |
+| AstraZeneca | Vaxzevria (ChAdOx1 nCoV-19) |
+| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 |
+| Novavax | Nuvaxovid (NVX-CoV2373) |
+| Indian Council for Medical Research | Bharat Biotech Covaxin |
+| Pfizer/BioNTech | Comirnaty (BNT162b2) Comirnaty Bivalent Original/Omicron BA.1 Comirnaty Original/Omicron BA.4/5 |
+| Sinopharm Wuhan/Sinopharm Beijing | BIBP P-CoV |
+| Sinovac | CoronaVac |
+| Valneva | Valneva (VLA 2001) |
 
 - 3.3.2
   Angabe der Vollständigkeit bei der Grundimmunisierung:
@@ -668,19 +668,19 @@ Anhang 2
 - 3.4 Ergänzung von Impfungen mit nicht anerkannten Impfstoffen
 - 3.4.1 Ziffer 3.4 gilt für Impfungen mit folgenden Impfstoffen, die die Voraussetzungen nach Artikel 13 Absatz 1 nicht erfüllen, jedoch mit einem in der Schweiz zugelassenen Impfstoff ergänzt werden:
 
-| Produktename(n) | Hersteller | Ergänzung mit einem in der Schweiz zugelassenen Impfstoff |
+| Hersteller | Produktename(n) | Ergänzung mit einem in der Schweiz zugelassenen Impfstoff |
 |---|---|---|
-| Sputnik light | Gamaleya National Centre of Epidemiology and Microbiology | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens eine Dosis erhalten |
-| Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Gamaleya National Centre of Epidemiology and Microbiology | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens eine Dosis erhalten |
-| KoviVac | Chumakov Center | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
-| QazVac (QazCovid-in) | Kazakhstan RIBSP | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
-| Medigen (MVC-COV1901) | Medigen Vaccine Biologics | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
-| SARS-CoV-2 Vaccine (KCONVAC) | Minhai Biotechnology | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
-| EpiVacCorona | VECTOR | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
-| SoberanaPlus (Plus CIGB-66) | Center for Genetic Engineering and Biotechnology | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens eine Dosis erhalten |
-| RBD-Dimer, Zifivax (ZF2001) | Anhui Zhifei Longcom | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
-| Abadala (CIGB-66) | Center for Genetic Engineering and Biotechnology | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
-| ZyCoV-D | Zydus Cadila | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik light | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens eine Dosis erhalten |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens eine Dosis erhalten |
+| Chumakov Center | KoviVac | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| Kazakhstan RIBSP | QazVac (QazCovid-in) | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| Medigen Vaccine Biologics | Medigen <br>(MVC-COV1901) | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| Minhai Biotechnology | SARS-CoV-2 Vaccine (KCONVAC) | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| VECTOR | EpiVacCorona | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| Center for Genetic Engineering and Biotechnology | SoberanaPlus<br>(Plus CIGB-66) | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens eine Dosis erhalten |
+| Anhui Zhifei<br>Longcom | RBD-Dimer, Zifivax (ZF2001) | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| Center for Genetic Engineering and Biotechnology | Abadala<br>(CIGB-66) | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
+| Zydus Cadila | ZyCoV-D | Einmalig Comirnaty (BNT162b2) oder Spikevax (mRNA-1273), falls bereits mindestens zwei Dosen erhalten |
 
 - 3.4.2 Angabe der Vollständigkeit für die Ergänzung mit einem in der Schweiz zugelassenen Impfstoff: «1/1».
 - 3.4.3 Angabe der Vollständigkeit bei einer weiteren Dosis nach einer Ergänzung nach Ziffer 3.4.2: «2/1» (für weitere: «[2+X]/1»).
@@ -689,14 +689,14 @@ Anhang 2
 - 3.5.2 Die Impfstoffe nach den Ziffern 3.2 und 3.3 können als Auffrischimpfung mit jeder Grundimmunisierung kombiniert werden. Dies gilt auch für die Kombinationen mit einer nach Ziffer 3.4 ergänzten Impfung.
 - 3.6 Anerkannte Lizenzprodukte
 
-Für folgende Lizenzprodukte von Impfstoffen gilt der Nachweis nach Artikel 13 Absatz 1 Buchstabe d als erbracht:
+Für folgende Lizenzprodukte von Impfstoffen gilt der Nachweis nach Artikel 13 <br>Absatz 1 Buchstabe d als erbracht:
 
-| Name(n) des Lizenzprodukts | Hersteller des Lizenzprodukts | entspricht |
+| Hersteller des Lizenzprodukts | Name(n) des Lizenzprodukts | entspricht |
 |---|---|---|
-| Covishield (ChAdOx1_nCoV-19) | Serum Institute of India | Vaxzevria (ChAdOx1 nCoV-19) |
-| Covid-19 vaccine <br>recombinant | Fundação Instituto Oswaldo Cruz (FIOCRUZ) |  |
-| R-Covi | R-Pharma CJSC |  |
-| Covovax (NXV-CoV2373) | Serum Institute of India | Nuvaxovid (NVX-CoV2373) |
+| Serum Institute of India | Covishield<br>(ChAdOx1_nCoV-19) | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| Fundação Instituto Oswaldo Cruz (FIOCRUZ) | Covid-19 vaccine recombinant | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| R-Pharma CJSC | R-Covi | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| Serum Institute of India | Covovax<br>(NXV-CoV2373) | Nuvaxovid<br>(NVX-CoV2373) |
 
 Anhang 3
 
