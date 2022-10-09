@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protocole de 2014 du 11 juin 2014 relatif à la convention sur le travail forcé, 1930"
 lang: "fr"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20200423/fr/xml/fedlex-data-admin-ch-eli-cc-2018-143-20200423-fr-xml-1.xml"
+version: "2022-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20221010/fr/xml/fedlex-data-admin-ch-eli-cc-2018-143-20221010-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 28 septembre 2017
 
 Entré en vigueur le 28 septembre 2018
 
-(Etat le 23 avril 2020)
+(État le 10 octobre 2022)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -133,17 +133,24 @@ Les versions anglaise et française du texte du présent Protocole font égaleme
 
 (Suivent les signatures)
 
-Champ d’application le 23 avril 2020
+Champ d’application le 10 octobre 2022
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 19 juin | 2019 | 19 juin | 2020 |
+| Antigua-et-Barbuda | 28 juillet | 2021 | 28 juillet | 2022 |
+| Arabie Saoudite | 26 mai | 2021 | 26 mai | 2022 |
 | Argentine | 9 novembre | 2016 | 9 novembre | 2017 |
+| Australie | 31 mars | 2022 | 31 mars | 2023 |
 | Autriche | 12 septembre | 2019 | 12 septembre | 2020 |
+| Bangladesh | 20 janvier | 2022 | 20 janvier | 2023 |
 | Belgique | 10 septembre | 2019 | 10 septembre | 2020 |
 | Bosnie et Herzégovine | 9 août | 2018 | 9 août | 2019 |
 | Canada | 17 juin | 2019 | 17 juin | 2020 |
+| Chili | 19 janvier | 2021 | 19 janvier | 2022 |
 | Chypre | 1<sup>er</sup> février | 2017 | 1<sup>er</sup> février | 2018 |
+| Comores | 15 juillet | 2021 | 15 juillet | 2022 |
+| Costa Rica | 16 novembre | 2020 | 16 novembre | 2021 |
 | Côte d’Ivoire | 1<sup>er</sup> novembre | 2019 | 1<sup>er</sup> novembre | 2020 |
 | Danemark | 14 juin | 2017 | 17 juin | 2018 |
 | Djibouti | 9 mars | 2018 | 9 mars | 2019 |
@@ -155,30 +162,38 @@ Champ d’application le 23 avril 2020
 | Islande | 14 juin | 2017 | 14 juin | 2018 |
 | Israël | 11 octobre | 2018 | 11 octobre | 2019 |
 | Jamaïque | 13 juin | 2017 | 13 juin | 2018 |
+| Kirghizistan | 6 octobre | 2020 | 6 octobre | 2021 |
 | Lesotho | 22 août | 2019 | 22 août | 2020 |
 | Lettonie | 7 décembre | 2017 | 7 décembre | 2018 |
 | Lituanie | 5 mars | 2020 | 5 mars | 2021 |
+| Luxembourg | 18 mars | 2021 | 18 mars | 2022 |
 | Madagascar | 11 juin | 2019 | 11 juin | 2020 |
+| Malaisie | 21 mars | 2022 | 21 mars | 2023 |
 | Malawi | 7 novembre | 2019 | 7 novembre | 2020 |
 | Mali | 12 avril | 2016 | 12 avril | 2017 |
 | Malte | 14 février | 2019 | 14 février | 2020 |
 | Mauritanie | 9 février | 2016 | 9 février | 2017 |
 | Mozambique | 14 juin | 2018 | 14 juin | 2019 |
 | Namibie | 6 novembre | 2017 | 6 novembre | 2018 |
-| Niger | 14 mai | 2015 | 14 mai | 2016 |
+| Niger | 14 mai | 2015 | 9 novembre | 2016 |
 | Norvège | 9 novembre | 2015 | 9 novembre | 2016 |
 | Nouvelle-Zélande | 13 décembre | 2019 | 13 décembre | 2020 |
 | Ouzbékistan | 16 septembre | 2019 | 16 septembre | 2020 |
 | Panama | 7 septembre | 2016 | 7 septembre | 2017 |
 | Pays-Bas | 8 août | 2017 | 8 août | 2018 |
+| Pérou | 18 juin | 2021 | 18 juin | 2022 |
 | Pologne | 10 mars | 2017 | 10 mars | 2018 |
+| Portugal | 23 décembre | 2020 | 23 décembre | 2021 |
 | République tchèque | 9 juin | 2016 | 9 juin | 2017 |
 | Royaume-Uni | 22 janvier | 2016 | 22 janvier | 2017 |
 | Russie | 17 janvier | 2019 | 17 janvier | 2020 |
+| Sierra Leone | 25 août | 2021 | 28 août | 2022 |
+| Soudan | 17 mars | 2021 | 17 mars | 2022 |
 | Sri Lanka | 10 avril | 2019 | 10 avril | 2020 |
 | Suède | 14 juin | 2017 | 14 juin | 2018 |
 | Suisse | 28 septembre | 2017 | 28 septembre | 2018 |
 | Suriname | 3 juin | 2019 | 3 juin | 2020 |
+| Tadjikistan | 24 janvier | 2020 | 24 janvier | 2021 |
 | Thaïlande | 4 juin | 2018 | 4 juin | 2019 |
 | Zimbabwe | 22 mai | 2019 | 22 mai | 2020 |
 

@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protocollo del 2014 dell' 11 giugno 2014 relativo alla Convenzione sul lavoro forzato del 1930"
 lang: "it"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20200423/it/xml/fedlex-data-admin-ch-eli-cc-2018-143-20200423-it-xml-1.xml"
+version: "2022-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20221010/it/xml/fedlex-data-admin-ch-eli-cc-2018-143-20221010-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ RU **2018**981; FF **2016** 6293
 
 Protocollo del 2014 <br>relativo alla Convenzione sul lavoro forzato del 1930
 
-Concluso a Ginevra l’11 giugno 2014
+Concluso a Ginevra l’11 giugno 2014<br>Approvato dall’Assemblea federale il 17 marzo 2017[^1]<br>Strumento di ratifica svizzero depositato il 28 settembre 2017<br>Entrato in vigore il 28 settembre 2018
 
-Approvato dall’Assemblea federale il 17 marzo 2017[^1]
-
-Strumento di ratifica svizzero depositato il 28 settembre 2017
-
-Entrato in vigore il 28 settembre 2018
-
-(Stato 23 aprile 2020)
+(Stato 10 ottobre 2022)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro,
 
@@ -131,20 +125,27 @@ Il Direttore Generale dell’Ufficio Internazionale del Lavoro, ai fini della re
 
 Il testo francese e il testo inglese del presente Protocollo faranno ugualmente fede.
 
-*(Seguono le firme)*
+(Seguono le firme)
 
-Campo d’applicazione il 23 aprile 2020
+Campo d’applicazione il 10 ottobre 2022
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Antigua e Barbuda | 28 luglio | 2021 | 28 luglio | 2022 |
+| Arabia Saudita | 26 maggio | 2021 | 26 maggio | 2022 |
 | Argentina | 9 novembre | 2016 | 9 novembre | 2017 |
+| Australia | 31 marzo | 2022 | 31 marzo | 2023 |
 | Austria | 12 settembre | 2019 | 12 settembre | 2020 |
+| Bangladesh | 20 gennaio | 2022 | 20 gennaio | 2023 |
 | Belgio | 10 settembre | 2019 | 10 settembre | 2020 |
 | Bosnia ed Erzegovina | 9 agosto | 2018 | 9 agosto | 2019 |
 | Canada | 17 giugno | 2019 | 17 giugno | 2020 |
 | Ceca, Repubblica | 9 giugno | 2016 | 9 giugno | 2017 |
+| Cile | 19 gennaio | 2021 | 19 gennaio | 2022 |
 | Cipro | 1° febbraio | 2017 | 1° febbraio | 2018 |
+| Comore | 15 luglio | 2021 | 15 luglio | 2022 |
 | Costa d’Avorio | 1° novembre | 2019 | 1° novembre | 2020 |
+| Costa Rica | 16 novembre | 2020 | 16 novembre | 2021 |
 | Danimarca | 14 giugno | 2017 | 17 giugno | 2018 |
 | Estonia | 24 novembre | 2016 | 24 novembre | 2017 |
 | Finlandia | 27 gennaio | 2017 | 27 gennaio | 2018 |
@@ -155,29 +156,37 @@ Campo d’applicazione il 23 aprile 2020
 | Irlanda | 4 febbraio | 2019 | 4 febbraio | 2020 |
 | Islanda | 14 giugno | 2017 | 14 giugno | 2018 |
 | Israele | 11 ottobre | 2018 | 11 ottobre | 2019 |
+| Kirghizistan | 6 ottobre | 2020 | 6 ottobre | 2021 |
 | Lesotho | 22 agosto | 2019 | 22 agosto | 2020 |
 | Lettonia | 7 dicembre | 2017 | 7 dicembre | 2018 |
 | Lituania | 5 marzo | 2020 | 5 marzo | 2021 |
+| Lussemburgo | 18 marzo | 2021 | 18 marzo | 2022 |
 | Madagascar | 11 giugno | 2019 | 11 giugno | 2020 |
 | Malawi | 7 novembre | 2019 | 7 novembre | 2020 |
+| Malaysia | 21 marzo | 2022 | 21 marzo | 2023 |
 | Mali | 12 aprile | 2016 | 12 aprile | 2017 |
 | Malta | 14 febbraio | 2019 | 14 febbraio | 2020 |
 | Mauritania | 9 febbraio | 2016 | 9 febbraio | 2017 |
 | Mozambico | 14 giugno | 2018 | 14 giugno | 2019 |
 | Namibia | 6 novembre | 2017 | 6 novembre | 2018 |
-| Niger | 14 maggio | 2015 | 14 maggio | 2016 |
+| Niger | 14 maggio | 2015 | 9 novembre | 2016 |
 | Norvegia | 9 novembre | 2015 | 9 novembre | 2016 |
 | Nuova Zelanda | 13 dicembre | 2019 | 13 dicembre | 2020 |
 | Paesi Bassi | 8 agosto | 2017 | 8 agosto | 2018 |
 | Panama | 7 settembre | 2016 | 7 settembre | 2017 |
+| Perù | 18 giugno | 2021 | 18 giugno | 2022 |
 | Polonia | 10 marzo | 2017 | 10 marzo | 2018 |
+| Portogallo | 23 dicembre | 2020 | 23 dicembre | 2021 |
 | Regno Unito | 22 gennaio | 2016 | 22 gennaio | 2017 |
 | Russia | 17 gennaio | 2019 | 17 gennaio | 2020 |
+| Sierra Leone | 25 agosto | 2021 | 28 agosto | 2022 |
 | Spagna | 20 settembre | 2017 | 20 settembre | 2018 |
 | Sri Lanka | 10 aprile | 2019 | 10 aprile | 2020 |
+| Sudan | 17 marzo | 2021 | 17 marzo | 2022 |
 | Suriname | 3 giugno | 2019 | 3 giugno | 2020 |
 | Svezia | 14 giugno | 2017 | 14 giugno | 2018 |
 | Svizzera | 28 settembre | 2017 | 28 settembre | 2018 |
+| Tagikistan | 24 gennaio | 2020 | 24 gennaio | 2021 |
 | Thailandia | 4 giugno | 2018 | 4 giugno | 2019 |
 | Uzbekistan | 16 settembre | 2019 | 16 settembre | 2020 |
 | Zimbabwe | 22 maggio | 2019 | 22 maggio | 2020 |
