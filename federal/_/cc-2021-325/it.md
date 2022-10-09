@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-it-xml-3.xml"
+version: "2022-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221010/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221010-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 22 agosto 2022)
+del 4 giugno 2021 (Stato 10 ottobre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -629,10 +629,10 @@ Allegato 2
 - 3.2 Vaccini che prevedono un’unica dose
 - 3.2.1 Il numero 3.2 si applica ai seguenti vaccini:
 
-| Nome(i) del prodotto | Fabbricante |
+| Fabbricante | Nome(i) del prodotto |
 |---|---|
-| COVID-19 Vaccine Janssen | Johnson&Johnson |
-| Convidecia (Ad5.CoV2‑S) | CanSino |
+| Johnson&Johnson | COVID-19 Vaccine Janssen |
+| CanSino | Convidecia (Ad5.CoV2‑S) |
 
 - 3.2.2
   Indicazione della completezza in caso di immunizzazione di base:
@@ -645,16 +645,16 @@ Allegato 2
 - 3.3 Vaccini che prevedono due dosi
 - 3.3.1 Il numero 3.3 si applica ai seguenti vaccini:
 
-| Nome(i) del prodotto | Fabbricante |
+| Fabbricante | Nome(i) del prodotto |
 |---|---|
-| Comirnaty <br>(BNT162b2) | Pfizer/BioNTech |
-| Spikevax <br>(mRNA-1273) | Moderna |
-| Vaxzevria <br>(ChAdOx1 nCoV-19) | AstraZeneca |
-| Nuvaxovid <br>(NVX-CoV2373) | Novavax |
-| BIBP P-CoV | Sinopharm Wuhan/Sinopharm <br>Beijing |
-| CoronaVac | Sinovac |
-| Bharat Biotech <br>Covaxin | Indian Council for Medical <br>Research |
-| Valneva (VLA 2001) | Valneva |
+| AstraZeneca | Vaxzevria (ChAdOx1 nCoV-19) |
+| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 |
+| Novavax | Nuvaxovid (NVX-CoV2373) |
+| Indian Council for Medical Research | Bharat Biotech Covaxin |
+| Pfizer/BioNTech | Comirnaty (BNT162b2) Comirnaty Bivalent Original/Omicron BA.1 Comirnaty Original/Omicron BA.4/5 |
+| Sinopharm Wuhan/Sinopharm Beijing | BIBP P-CoV |
+| Sinovac | CoronaVac |
+| Valneva | Valneva (VLA 2001) |
 
 - 3.3.2
   Indicazione della completezza in caso di immunizzazione di base:
@@ -667,19 +667,19 @@ Allegato 2
 - 3.4 Integrazione delle vaccinazioni con vaccini non riconosciuti
 - 3.4.1 Il numero 3.4 si applica alle vaccinazioni con i seguenti vaccini che non soddisfano i requisiti dell’articolo 13 capoverso 1, ma che possono essere completate con un vaccino autorizzato in Svizzera:
 
-| Nome(i) del prodotto | Fabbricante | Integrazione con un vaccino autorizzato in Svizzera |
+| Fabbricante | Nome(i) del prodotto | Integrazione con un vaccino autorizzato in Svizzera |
 |---|---|---|
-| Sputnik light | Gamaleya National Centre of Epidemiology and Microbiology | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se è già stata ricevuta almeno una dose |
-| Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Gamaleya National Centre of Epidemiology and Microbiology | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se è già stata ricevuta almeno una dose |
-| KoviVac | Chumakov Center | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
-| QazVac (QazCovid-in) | Kazakhstan RIBSP | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
-| Medigen (MVC-COV1901) | Medigen Vaccine Biologics | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
-| SARS-CoV-2 Vaccine (KCONVAC) | Minhai Biotechnology | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
-| EpiVacCorona | VECTOR | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
-| SoberanaPlus (Plus CIGB-66) | Center for Genetic Engineering and Biotechnology | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se è già stata ricevuta almeno una dose |
-| RBD-Dimer, Zifivax (ZF2001) | Anhui Zhifei Longcom | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
-| Abadala (CIGB-66) | Center for Genetic Engineering and Biotechnology | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
-| ZyCoV-D | Zydus Cadila | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik light | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se è già stata ricevuta almeno una dose |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se è già stata ricevuta almeno una dose |
+| Chumakov Center | KoviVac | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| Kazakhstan RIBSP | QazVac (QazCovid-in) | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| Medigen Vaccine Biologics | Medigen<br>(MVC-COV1901) | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| Minhai Biotechnology | SARS-CoV-2<br>Vaccine (KCONVAC) | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| VECTOR | EpiVacCorona | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| Center for Genetic Engineering and Biotechnology | SoberanaPlus <br>(Plus CIGB-66) | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se è già stata ricevuta almeno una dose |
+| Anhui Zhifei <br>Longcom | RBD-Dimer, Zifivax (ZF2001) | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| Center for Genetic Engineering and Biotechnology | Abadala <br>(CIGB-66) | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
+| Zydus Cadila | ZyCoV-D | Una dose di Comirnaty (BNT162b2) o Spikevax (mRNA-1273), se sono già state ricevute almeno due dosi |
 
 - 3.4.2 Indicazione di completezza per la supplementazione con un vaccino autorizzato in Svizzera: «1/1».
 - 3.4.3 Indicazione di completezza per una dose ulteriore dopo un supplemento secondo il numero 3.4.2: "2/1" (per ulteriori dosi: "[2+X]/1").
@@ -688,14 +688,14 @@ Allegato 2
 - 3.5.2 I vaccini di cui ai numeri 3.2 e 3.3 possono essere combinati, in quanto vaccinazione di richiamo, con ogni immunizzazione. Questo vale anche per le combinazioni con una vaccinazione integrata secondo il numero 3.4.
 - 3.6 Prodotti su licenza riconosciuti
 
-La prova ai sensi dell’articolo 13 capoverso 1 lettera d è considerata fornita per i vaccini prodotti su licenza seguenti:
+La prova ai sensi dell’articolo 13 capoverso 1 lettera d è considerata fornita per i seguenti vaccini prodotti su licenza:
 
-| Nome(i) del prodotto su licenza | Fabbricante del prodotto su licenza | Equivalente a |
+| Fabbricante del prodotto su licenza | Nome(i) del prodotto su licenza | Equivalente a |
 |---|---|---|
-| Covishield (ChAdOx1_nCoV-19) | Serum Institute of India | Vaxzevria® (ChAdOx1 nCoV-19) |
-| Covid-19 vaccine <br>recombinant | Fundação Instituto Oswaldo Cruz (FIOCRUZ) |  |
-| R-Covi | R-Pharma CJSC |  |
-| Covovax (NXV-CoV2373) | Serum Institute of India | Nuvaxovid (NVX-CoV2373) |
+| Serum Institute of India | Covishield (ChAdOx1_nCoV-19) | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| Fundação Instituto Oswaldo Cruz (FIOCRUZ) | Covid-19 vaccine <br>recombinant | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| R-Pharma CJSC | R-Covi | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| Serum Institute of India | Covovax <br>(NXV-CoV2373) | Nuvaxovid<br>(NVX-CoV2373) |
 
 Allegato 3
 

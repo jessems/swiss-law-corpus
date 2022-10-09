@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220822/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220822-en-xml-2.xml"
+version: "2022-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221010/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221010-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 22 August 2022)
+of 4 June 2021 (Status as of 10 October 2022)
 
 The Swiss Federal Council,
 
@@ -586,15 +586,15 @@ Annex 1
 
 COVID-19 certificates that are in a human-readable form must contain the following statement:
 
-“This certificate is not a travel document.
+«This certificate is not a travel document.
 
 The scientific evidence on COVID-19 vaccination, testing and recovery continues to evolve, also in view of new variants of concern of the virus.
 
-Before travelling, please check the applicable public health measures and related restrictions applied at the point of destination.”
+Before travelling, please check the applicable public health measures and related restrictions applied at the point of destination.»
 
 Annex 2
 
-(Arts. 14, 15 and 33)
+(Arts. 13 para. 3, 14, 15 and 33)
 
 # Special provisions concerning COVID-19 vaccination certificates
 
@@ -620,8 +620,8 @@ Annex 2
 - 3.1 General provisions
 - 3.1.1
   An indication of the level of vaccination is provided:
-  - a. in the case of full vaccination: by the codes set out in numbers 3.2–3.4, such as “3/3”;
-  - b. in the case of incomplete vaccination: according to the "A/B" system, where A stands for the number of vaccine doses received and B for the number of vaccine doses scheduled at the time of receiving the vaccine dose according to the vaccination programme concerned.
+  - a. in the case of full vaccination: by the codes set out in numbers 3.2–3.4, such as «3/3»;
+  - b. in the case of incomplete vaccination: according to the «A/B» system, where A stands for the number of vaccine doses received and B for the number of vaccine doses scheduled at the time of receiving the vaccine dose according to the vaccination programme concerned.
 - 3.1.2
   A proven infection with Sars-CoV-2 occurring before a vaccine dose is administered for which a certificate is issued is considered equivalent to a vaccine dose. The following requirements apply to proof of infection:
   - a.
@@ -634,60 +634,60 @@ Annex 2
 - 3.2 Single-dose vaccines
 - 3.2.1 Number 3.2 applies to the following vaccines:
 
-| Product name(s) | Manufacturer |
+| Manufacturer | Product name(s) |
 |---|---|
-| Janssen COVID-19 vaccine | Johnson&Johnson |
-| Convidecia (Ad5.CoV2‑S) | CanSino |
+| Johnson&Johnson | Janssen COVID-19 vaccine |
+| CanSino | Convidecia (Ad5.CoV2‑S) |
 
 - 3.2.2
   Indication of level of vaccination in the case of basic immunisation:
-  - a. basic immunisation with a single vaccine dose: “1/1”;
-  - b. basic immunisation on the continuation of a vaccination programme started with a different vaccine, for example in the case of contraindications: “2/2”.
+  - a. basic immunisation with a single vaccine dose: «1/1»;
+  - b. basic immunisation on the continuation of a vaccination programme started with a different vaccine, for example in the case of contraindications: «2/2».
 - 3.2.3
   Indication of level of vaccination in the case of booster vaccinations:
-  - a. booster vaccination following basic immunisation with a single vaccine dose (No 3.2.2 let. a): “2/1” (for further doses: “[2+X]/1”);
-  - b. booster vaccination following basic immunisation begun with a different vaccine (No 3.2.2 let. b): “3/3” (for further doses: “[3+X]/[3+X]”).
+  - a. booster vaccination following basic immunisation with a single vaccine dose (No 3.2.2 let. a): «2/1» (for further doses: « [2+X]/1»);
+  - b. booster vaccination following basic immunisation begun with a different vaccine (No 3.2.2 let. b): «3/3» (for further doses: «[3+X]/[3+X]»).
 - 3.3 Two-dose vaccines
 - 3.3.1 Number 3.3 applies to the following vaccines:
 
-| Product name(s) | Manufacturer |
+| Manufacturer | Product name(s) |
 |---|---|
-| Comirnaty (BNT162b2) | Pfizer/BioNTech |
-| Spikevax (mRNA-1273) | Moderna |
-| Vaxzevria (ChAdOx1 nCoV-19) | AstraZeneca |
-| Nuvaxovid (NVX-CoV2373) | Novavax |
-| BIBP P-CoV | Sinopharm Wuhan /Sinopharm Beijing |
-| CoronaVac | Sinovac |
-| Bharat Biotech Covaxin | Indian Council for Medical Research |
-| Valneva (VLA 2001) | Valneva |
+| AstraZeneca | Vaxzevria (ChAdOx1 nCoV-19) |
+| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 |
+| Novavax | Nuvaxovid (NVX-CoV2373) |
+| Indian Council for Medical Research | Bharat Biotech Covaxin |
+| Pfizer/BioNTech | Comirnaty (BNT162b2) Comirnaty Bivalent Original/Omicron BA.1 Comirnaty Original/Omicron BA.4/5 |
+| Sinopharm Wuhan/Sinopharm Beijing | BIBP P-CoV |
+| Sinovac | CoronaVac |
+| Valneva | Valneva (VLA 2001) |
 
 - 3.3.2
   Indication of level of vaccination in the case of basic immunisation:
-  - a. basic immunisation with two vaccine doses: “2/2”;
-  - b. basic immunisation through the combination of a single vaccine dose with an earlier infection with Sars-Cov-2 (No 3.1.2): “1/1”.
+  - a. basic immunisation with two vaccine doses: «2/2»;
+  - b. basic immunisation through the combination of a single vaccine dose with an earlier infection with Sars-Cov-2 (No 3.1.2): «1/1».
 - 3.3.3
   Indication of level of vaccination in the case of booster vaccinations:
-  - a. booster vaccination following basic immunisation with two vaccine doses (No 3.3.2 let. a): “3/3” (for further doses: “[3+X]/[3+X]”);
-  - b. booster vaccination following basic immunisation through the combination of a single vaccine dose with an earlier infection in accordance with No 3.3.2 let. b: “2/1” (for further doses: “[2+X]/1”).
+  - a. booster vaccination following basic immunisation with two vaccine doses (No 3.3.2 let. a): «3/3» (for further doses: « [3+X]/[3+X]»);
+  - b. booster vaccination following basic immunisation through the combination of a single vaccine dose with an earlier infection in accordance with No 3.3.2 let. b: «2/1» (for further doses: «[2+X]/1»).
 - 3.4 Supplementing vaccinations with unrecognised vaccines
 - 3.4.1 Number 3.4 applies to vaccinations with the following vaccines that do not meet the requirements of Article 13 paragraph 1, but which may be used to supplement a vaccine authorised in Switzerland:
 
-| Product name(s) | Manufacturer | Supplement with a vaccine authorised in Switzerland |
+| Manufacturer | Product name(s) | Supplement with a vaccine authorised in Switzerland |
 |---|---|---|
-| Sputnik light | Gamaleya National Centre of Epidemiology and Microbiology | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least one dose has already been administered |
-| Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Gamaleya National Centre of Epidemiology and Microbiology | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least one dose has already been administered |
-| KoviVac | Chumakov Center | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
-| QazVac (QazCOVID-in) | Kazakhstan RIBSP | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
-| Medigen (MVC-COV1901) | Medigen Vaccine Biologics | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
-| SARS-CoV-2 Vaccine (KCONVAC) | Minhai Biotechnology | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
-| EpiVacCorona | VECTOR | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
-| SoberanaPlus (Plus CIGB-66) | Center for Genetic Engineering and Biotechnology | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least one dose has already been administered |
-| RBD-Dimer, Zifivax (ZF2001) | Anhui Zhifei Longcom | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
-| Abadala (CIGB-66) | Center for Genetic Engineering and Biotechnology | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
-| ZyCoV-D | Zydus Cadila | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik light | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least one dose has already been administered |
+| Gamaleya National Centre of Epidemiology and Microbiology | Sputnik V (Gam-COVID-Vac, rAd26-S, rAd5-S) | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least one dose has already been administered |
+| Chumakov Center | KoviVac | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| Kazakhstan RIBSP | QazVac (QazCovid-in) | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| Medigen Vaccine Biologics | Medigen <br>(MVC-COV1901) | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| Minhai Biotechnology | SARS-CoV-2 Vaccine (KCONVAC) | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| VECTOR | EpiVacCorona | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| Center for Genetic Engineering and Biotechnology | SoberanaPlus<br>(Plus CIGB-66) | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least one dose has already been administered |
+| Anhui Zhifei<br>Longcom | RBD-Dimer, Zifivax (ZF2001) | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| Center for Genetic Engineering and Biotechnology | Abadala<br>(CIGB-66) | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
+| Zydus Cadila | ZyCoV-D | Single dose of Comirnaty (BNT162b2) or Spikevax (mRNA-1273), if at least two doses have already been administered |
 
-- 3.4.2 Indication of level of vaccination if supplemented with a vaccine authorised in Switzerland: “1/1”.
-- 3.4.3 Indication of level of vaccination if a further dose is administered following a supplement in accordance with Number 3.4.2: “2/1” (for further doses: “[2+X]/1”).
+- 3.4.2 Indication of level of vaccination if supplemented with a vaccine authorised in Switzerland: «1/1».
+- 3.4.3 Indication of level of vaccination if a further dose is administered following a supplement in accordance with Number 3.4.2: «2/1» (for further doses: «[2+X]/1»).
 - 3.5 Combinations of vaccines (heterologous vaccinations)
 - 3.5.1 Vaccines that are authorised in Switzerland or are authorised by the European Medicines Agency for the EU in accordance with Regulation (EC) No 726/2004[^78] may be combined freely with each other for the purpose of basic immunisation.
 - 3.5.2 The vaccines in accordance with numbers 3.2 and 3.3 may be combined with any basic immunisation as a booster vaccination. This also applies to combinations with vaccination supplemented in accordance with Number 3.4.
@@ -695,12 +695,12 @@ Annex 2
 
 Proof in accordance with Article 13 paragraph 1 letter d is considered to be provided for the following licensed vaccine products:
 
-| Name(s) of the licensed product | Manufacturer of the licensed product | Corresponds to |
+| Manufacturer of the licensed product | Name(s) of the licensed product | Corresponds to |
 |---|---|---|
-| Covishield (ChAdOx1_nCoV-19) | Serum Institute of India | Vaxzevria (ChAdOx1 nCoV-19) |
-| COVID-19 vaccine <br>recombinant | Fundação Instituto Oswaldo Cruz (FIOCRUZ) |  |
-| R-Covi | R-Pharma CJSC |  |
-| Covovax (NXV-CoV2373) | Serum Institute of India | Nuvaxovid (NVX-CoV2373) |
+| Serum Institute of India | Covishield<br>(ChAdOx1_nCoV-19) | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| Fundação Instituto Oswaldo Cruz (FIOCRUZ) | Covid-19 vaccine recombinant | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| R-Pharma CJSC | R-Covi | Vaxzevria<br>(ChAdOx1 nCoV-19) |
+| Serum Institute of India | Covovax<br>(NXV-CoV2373) | Nuvaxovid<br>(NVX-CoV2373) |
 
 Annex 3
 
@@ -824,15 +824,15 @@ Annex 6
 
 # Access categories
 
-- 1. “3G”: Access for persons with a vaccination, recovery or test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^80].
-- 2. “2G”: Access for persons with a vaccination or recovery certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^81].
+- 1. «3G»: Access for persons with a vaccination, recovery or test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^80].
+- 2. «2G»: Access for persons with a vaccination or recovery certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^81].
 - 3.
-  “2G+”: Access for persons with:
+  «2G+»: Access for persons with:
   - a. both a vaccination or recovery certificate and a test certificate;
   - b. a vaccination certificate, the period of validity of which did not begin more than 120 days previously;
   - c. a recovery certificate, the period of validity of which did not begin more than 120 days previously and which was not issued on the basis of an antibody test under Article 16 paragraph 3 in its version of 3 November 2021[^82]; or
   - d. an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^83].
-- 4. “Test certificate”: Access for persons with a test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^84].
+- 4. «Test certificate»: Access for persons with a test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^84].
 
 [^1]: SR 818.102
 [^2]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
