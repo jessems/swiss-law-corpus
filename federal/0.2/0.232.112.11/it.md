@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE)"
 lang: "it"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20200713/it/xml/fedlex-data-admin-ch-eli-cc-2009-150-20200713-it-xml-1.xml"
+version: "2022-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20221011/it/xml/fedlex-data-admin-ch-eli-cc-2009-150-20221011-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Trattato di Singapore<br>sul diritto dei marchi
 
-Concluso a Singapore il 27 marzo 2006
+Concluso a Singapore il 27 marzo 2006<br>Ratificato dalla Svizzera con strumento depositato il 6 luglio 2007<br>Entrato in vigore per la Svizzera il 16 marzo 2009
 
-Ratificato dalla Svizzera con strumento depositato il 6 luglio 2007
-
-Entrato in vigore per la Svizzera il 16 marzo 2009
-
-(Stato 13 luglio 2020)
+(Stato 11 ottobre 2022)
 
 # Elenco degli articoli
 
@@ -922,7 +918,7 @@ presentata all’ufficio di _________________________________
 | 3.2.3 | ◻ | La procura è allegata. |
 | 3.2.4 | ◻ | La procura verrà presentata più tardi. |
 | 3.2.5 | ◻ | La procura non è necessaria. |
-| 4. | Domicilio eletto**[^11]** |  |
+| 4. | Domicilio eletto[^11] |  |
 
 (Modulo n. 1, pag. 4)
 
@@ -939,7 +935,7 @@ presentata all’ufficio di _________________________________
 | 5.5.1 | ◻ | è allegata. |
 | 5.5.2 | ◻ | verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della presente domanda. |
 | 5.6 | ◻ | Barrare questa casella se la priorità viene rivendicata sulla base di più depositi: in tal caso, redigerne l’elenco su di un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei numeri 5.1, 5.2, 5.3, 5.4 e 5.5 e i rispettivi prodotti o servizi. |
-| 6. | Registrazione(i) nel Paese (ufficio) d’origine**[^14]** |  |
+| 6. | Registrazione(i) nel Paese (ufficio) d’origine[^14] |  |
 |  | ◻ | Il certificato o i certificati di registrazione nel Paese (ufficio) d’origine sono allegati. |
 
 (Modulo n. 1, pag. 5)
@@ -1029,7 +1025,7 @@ Numero di riferimento della persona che nomina il rappresentante[^28]:
 | 1. | Nomina del rappresentante |  |
 |---|---|---|
 |  | Il sottoscritto nomina la persona designata nella rubrica 3 quale suo rappresentante. |  |
-| 2. | Nome della persona che nomina il rappresentante**[^29]** |  |
+| 2. | Nome della persona che nomina il rappresentante[^29] |  |
 | 3. | Rappresentante |  |
 | [tab]3.1 | Nome: |  |
 | [tab]3.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
@@ -1225,7 +1221,7 @@ Modulo n. 4, pag. 2)
 | 9.2.3 | ◻ | La procura è allegata. |
 | 9.2.4 | ◻ | La procura verrà trasmessa ad una data ulteriore. |
 | 9.2.5 | ◻ | La procura non è necessaria. |
-| 10. | Domicilio eletto del nuovo proprietario**[^45]** |  |
+| 10. | Domicilio eletto del nuovo proprietario[^45] |  |
 | 11. | Firma o sigillo |  |
 | 11.1 | Nome della persona fisica che firma o di cui è utilizzato il sigillo: |  |
 | 11.2 | Barrare la casella appropriata a seconda che la firma è apposta o il sigillo è utilizzato da parte e per conto del: |  |
@@ -1509,7 +1505,7 @@ Numero di riferimento del rappresentante<sup>*</sup>:
 |  | Indirizzo elettronico: |  |
 | 4.3 | Numero d’ordine della procura[^58]: |  |
 | 5. | Domicilio eletto del titolare |  |
-| 6. | Prodotti o servizi**[^59]** |  |
+| 6. | Prodotti o servizi[^59] |  |
 | 6.1 | ◻ | Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la registrazione. |
 | 6.2 | ◻ | Il rinnovo è richiesto unicamente per i seguenti prodotti o servizi ai quali si riferisce la registrazione[^60]: |
 | 6.3 | ◻ | Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la registrazione, ad eccezione dei seguenti[^61]: |
@@ -1517,7 +1513,7 @@ Numero di riferimento del rappresentante<sup>*</sup>:
 
 (Modulo n. 8, pag. 3)
 
-| 7. | Persona, diversa dal titolare o dal rappresentante del titolare, la quale deposita la presente richiesta di rinnovo**[^62]** |  |
+| 7. | Persona, diversa dal titolare o dal rappresentante del titolare, la quale deposita la presente richiesta di rinnovo[^62] |  |
 |---|---|---|
 |  | ◻ | Barrare questa casella se la presente richiesta di rinnovo viene depositata da una persona diversa dal titolare o dal rappresentante del titolare. |
 | 7.1 | Se la persona è una persona fisica |  |
@@ -1591,7 +1587,7 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 |  | Indirizzo elettronico: |  |
 | 4.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
 | 4.4 | Numero attribuito alla procura[^66]: |  |
-| 5. | Domicilio eletto del (dei) titolare(i)/depositante(i)**[^67]** |  |
+| 5. | Domicilio eletto del (dei) titolare(i)/depositante(i)[^67] |  |
 
 (Modulo n. 9, pag. 3)
 
@@ -1622,7 +1618,7 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 | 7.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
 |---|---|---|
 | 7.4 | Numero attribuito alla procura[^69]: |  |
-| 8. | Domicilio eletto del licenziatario**[^70]** |  |
+| 8. | Domicilio eletto del licenziatario[^70] |  |
 | 9. | Prodotti o servizi per i quali è concessa la licenza[^71]* |  |
 | 9.1 | ◻ | La licenza è concessa per l’insieme dei prodotti o servizi elencati nelle registrazioni o nelle domande menzionate nella rubrica 2. |
 | 9.2 | ◻ | La rubrica 2 menziona un’unica registrazione o un’unica domanda e la licenza è concessa solo per una parte dei prodotti o servizi elencati in tale registrazione o tale domanda. La licenza si riferisce ai prodotti o ai servizi seguenti: |
@@ -1640,7 +1636,7 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 | 11.1.1 | ◻ | La licenza è soggetta a una proroga automatica. |
 |---|---|---|
 | 11.2 | ◻ | La licenza è concessa senza limitazione della durata. |
-| 12. | Firma o sigillo**[^72]** |  |
+| 12. | Firma o sigillo[^72] |  |
 | 12.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
 | 12.2 | Barrare la relativa casella a seconda che sia apposta la firma o sia utilizzato il sigillo da parte del o a nome del |  |
 | 12.2.1 | ◻ | titolare o depositante. |
@@ -1743,7 +1739,7 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 | 9.1 | ◻ | La licenza ha una durata limitata, è concessa per il periodo <br>dal ………… al ………….. |
 | 9.1.1 | ◻ | La licenza è soggetta a una proroga automatica. |
 | 9.2 | ◻ | La licenza è concessa senza limitazione della durata. |
-| 10. | Firma o sigillo**[^79]** |  |
+| 10. | Firma o sigillo[^79] |  |
 | 10.1 | Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i): |  |
 | 10.1.1 | Nome del titolare/depositante o, se il titolare/depositante è una persona giuridica, nome della persona che agisce a suo nome: |  |
 
@@ -1854,7 +1850,7 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 | 9.1 | ◻ | La licenza modificata ha una durata limitata, è concessa per il periodo dal ………… al ………….. |
 | 9.1.1 | ◻ | La licenza modificata è soggetta a una proroga automatica. |
 | 9.2 | ◻ | La licenza modificata è concessa senza limitazione della durata. |
-| 10. | Firme o sigilli**[^86]** |  |
+| 10. | Firme o sigilli[^86] |  |
 | 10.1 | Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i): |  |
 | 10.1.1 | Nome del titolare/depositante o, se il titolare/depositante è una persona giuridica, nome della persona che agisce a suo nome: |  |
 | 10.1.2 | Data della firma o dell’apposizione del sigillo: |  |
@@ -1956,7 +1952,7 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 | 7. | Prodotti o servizi per i quali è cancellata la licenza |  |
 |---|---|---|
 |  | La natura e la portata della cancellazione sono indicate su un foglio supplementare. |  |
-| 8. | Firme o sigilli**[^92]** |  |
+| 8. | Firme o sigilli[^92] |  |
 | 8.1 | Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i): |  |
 | 8.1.1 | Nome del titolare/depositante o, se il titolare/depositante è una persona giuridica, nome della persona che agisce a suo nome: |  |
 | 8.1.2 | Data della firma o dell’apposizione del sigillo: |  |
@@ -1976,9 +1972,9 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 | 9. | Fogli supplementari |  |
 |  | ◻ | Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli: |
 
-Campo d’applicazione il 13 luglio 2020
+Campo d’applicazione l’11 ottobre 2022
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 14 febbraio | 2017 A | 14 maggio | 2017 |
 | Armenia | 17 giugno | 2013 A | 17 settembre | 2013 |
@@ -1993,10 +1989,10 @@ Campo d’applicazione il 13 luglio 2020
 | Croazia | 13 gennaio | 2011 | 13 aprile | 2011 |
 | Danimarca <sup>a</sup> | 24 giugno | 2008 | 16 marzo | 2009 |
 | Estonia | 14 maggio | 2009 | 14 agosto | 2009 |
-| Finlandia | 7 maggio | 2019 | 7 agosto | 2020 |
+| Finlandia | 7 maggio | 2019 | 7 agosto | 2019 |
 | Francia | 28 agosto | 2009 | 28 novembre | 2009 |
 | Germania | 20 giugno | 2013 A | 20 settembre | 2013 |
-| Giappone | 11 marzo | 2016 A | 11 giugno | 2016 |
+| Giappone<sup>*</sup> | 11 marzo | 2016 A | 11 giugno | 2016 |
 | Iraq | 29 agosto | 2014 A | 29 novembre | 2014 |
 | Irlanda | 21 dicembre | 2015 A | 21 marzo | 2016 |
 | Islanda | 14 settembre | 2012 | 14 dicembre | 2012 |
@@ -2007,20 +2003,22 @@ Campo d’applicazione il 13 luglio 2020
 | Liechtenstein | 3 dicembre | 2009 A | 3 marzo | 2010 |
 | Lituania | 14 maggio | 2013 | 14 agosto | 2013 |
 | Lussemburgo | 3 settembre | 2013 | 8 gennaio | 2014 |
-| Macedonia del Nord | 6 giugno | 2010 | 6 ottobre | 2010 |
+| Macedonia del Nord | 6 luglio | 2010 | 6 ottobre | 2010 |
 | Mali | 1° settembre | 2009 | 13 febbraio | 2016 |
+| Marocco | 22 aprile | 2022 A | 22 luglio | 2022 |
 | Moldova | 16 dicembre | 2008 | 16 marzo | 2009 |
 | Mongolia | 3 dicembre | 2010 A | 3 marzo | 2011 |
 | Nuova Zelanda | 10 settembre | 2012 | 10 dicembre | 2012 |
-| Organizzazione africana della proprietà intellettuale | 13 novembre | 2015 A | 13 febbraio | 2016 |
-| Organizzazione della proprietà intellettuale del Benelux (BOIP) | 8 ottobre | 2013 A | 8 gennaio | 2014 |
-| Paesi Bassi |  |  |  | 2014 |
+| Organizzazione africana della<br> proprietà intellettuale | 13 novembre | 2015 A | 13 febbraio | 2016 |
+| Organizzazione della proprietà <br> intellettuale del Benelux (BOIP) | 8 ottobre | 2013 A | 8 gennaio | 2014 |
+| Paesi Bassi | 8 ottobre | 2009 A | 8 gennaio | 2014 |
 | Curaçao | 2 ottobre | 2009 | 2 gennaio | 2010 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 2 ottobre | 2009 | 2 gennaio | 2010 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 2 ottobre | 2009 | 2 gennaio | 2010 |
 | Sint Maarten | 2 ottobre | 2009 | 2 gennaio | 2010 |
 | Perù | 27 settembre | 2018 A | 27 dicembre | 2018 |
 | Polonia | 2 aprile | 2009 A | 2 luglio | 2009 |
 | Regno Unito | 21 marzo | 2012 | 21 giugno | 2012 |
+| Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 25 marzo | 2008 | 16 marzo | 2009 |
 | Russia | 18 settembre | 2009 | 18 dicembre | 2009 |
 | Serbia | 19 agosto | 2010 A | 19 novembre | 2010 |
@@ -2033,9 +2031,8 @@ Campo d’applicazione il 13 luglio 2020
 | Tagikistan | 26 settembre | 2014 | 26 dicembre | 2014 |
 | Trinidad e Tobago | 4 ottobre | 2019 A | 4 gennaio | 2020 |
 | Ucraina | 24 febbraio | 2010 | 24 maggio | 2010 |
-| Uruguay | 29 gennaio | 2020 | 29 aprile | 2020 |
-| <sup>*</sup> Riserve e dichiarazioni. |  |  |  |  |
-| Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| Uruguay<sup>*</sup> | 29 gennaio | 2020 | 29 aprile | 2020 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 | <sup>a</sup> Non si applica né alle isole Féroé né alla Groenlandia. |  |  |  |  |
 
 [^1]: RS 0.232.04
