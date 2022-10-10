@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Traité de Singapour du 27 mars 2006 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20200713/fr/xml/fedlex-data-admin-ch-eli-cc-2009-150-20200713-fr-xml-1.xml"
+version: "2022-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20221011/fr/xml/fedlex-data-admin-ch-eli-cc-2009-150-20221011-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 6 juillet 2007
 
 Entré en vigueur pour la Suisse le 16 mars 2009
 
-(Etat le 13 juillet 2020)
+(État le 11 octobre 2022)
 
 # Liste des articles
 
@@ -282,7 +282,7 @@ toutefois, une Partie contractante peut exclure la possibilité de diviser les e
 - c) Toute Partie contractante peut exiger que, pour la requête, une taxe soit payée à l’office.
 - d) Une seule requête suffit même lorsque le changement concerne plusieurs enregistrements, à condition que les numéros de tous les enregistrements en question soient indiqués dans la requête.
 
-2) [Changement de nom ou d’adresse du déposant] L’al. 1) est applicable *mut**a**tis mutandis*lorsque le changement concerne une ou plusieurs demandes ou à la fois une ou plusieurs demandes et un ou plusieurs enregistrements; toutefois, lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du déposant ou de son mandataire, la requête doit permettre d’identifier cette demande d’une autre manière conformément aux prescriptions du règlement d’exécution.
+2) [Changement de nom ou d’adresse du déposant] L’al. 1) est applicable *mutatis mutandis*lorsque le changement concerne une ou plusieurs demandes ou à la fois une ou plusieurs demandes et un ou plusieurs enregistrements; toutefois, lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du déposant ou de son mandataire, la requête doit permettre d’identifier cette demande d’une autre manière conformément aux prescriptions du règlement d’exécution.
 
 3) [Changement de nom ou d’adresse du mandataire ou changement de domicile élu] L’al. 1) est applicable *mutatis mutandis* à tout changement de nom ou d’adresse du mandataire éventuel et à tout changement de l’éventuel domicile élu.
 
@@ -317,7 +317,7 @@ toutefois, une Partie contractante peut exclure la possibilité de diviser les e
 - h) Une seule requête suffit même lorsque le changement concerne plusieurs enregistrements, à condition que le titulaire et le nouveau propriétaire soient les mêmes pour chaque enregistrement et que les numéros de tous les enregistrements en question soient indiqués dans la requête.
 - i) Lorsque le changement de titulaire ne concerne pas la totalité des produits ou services énumérés dans l’enregistrement du titulaire, et que la législation applicable permet l’inscription d’un tel changement, l’office crée un enregistrement distinct qui mentionne les produits ou services sur lesquels porte le changement de titulaire.
 
-2) [Changement de titulaire de la demande] L’al. 1) est applicable *mutatis m**u**tandis* lorsque le changement de titulaire concerne une ou plusieurs demandes ou à la fois une ou plusieurs demandes et un ou plusieurs enregistrements; toutefois, lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du déposant ou de son mandataire, la requête doit permettre d’identifier cette demande d’une autre manière conformément aux prescriptions du règlement d’exécution.
+2) [Changement de titulaire de la demande] L’al. 1) est applicable *mutatis mutandis* lorsque le changement de titulaire concerne une ou plusieurs demandes ou à la fois une ou plusieurs demandes et un ou plusieurs enregistrements; toutefois, lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du déposant ou de son mandataire, la requête doit permettre d’identifier cette demande d’une autre manière conformément aux prescriptions du règlement d’exécution.
 
 3) [Interdiction d’autres conditions] Aucune Partie contractante ne peut exiger que soient remplies des conditions autres que celles qui sont énoncées aux al. 1) et 2) et à l’art. 8 en ce qui concerne la requête visée dans le présent article. Les conditions suivantes ne peuvent notamment pas être prescrites:
 
@@ -922,7 +922,7 @@ présentée à l’office de _________________________________
 | 3.2.3 | ◻ | Le pouvoir est joint. |
 | 3.2.4 | ◻ | Le pouvoir sera remis à une date ultérieure. |
 | 3.2.5 | ◻ | Aucun pouvoir n’est nécessaire. |
-| 4. | Domicile élu**[^11]** |  |
+| 4. | Domicile élu[^11] |  |
 
 (Formulaire n<sup>o</sup> 1, page 4)
 
@@ -939,7 +939,7 @@ présentée à l’office de _________________________________
 | 5.5.1 | ◻ | est jointe. |
 | 5.5.2 | ◻ | sera remise dans les trois mois à compter de la date de dépôt de la présente demande. |
 | 5.6 | ◻ | Cocher cette case si la priorité est revendiquée sur la base de plusieurs dépôts; si tel est le cas, dresser la liste de ces dépôts sur une feuille supplémentaire et indiquer, pour chacun d’entre eux, les éléments d’information demandés aux points 5.1, 5.2, 5.3, 5.4 et 5.5 et les produits ou les services mentionnés dans chacun d’entre eux. |
-| 6. | Enregistrement(s) dans le pays (l’office) d’origine**[^14]** |  |
+| 6. | Enregistrement(s) dans le pays (l’office) d’origine[^14] |  |
 |  | ◻ | Le ou les certificats d’enregistrement dans le pays (l’office) d’origine sont joints. |
 
 (Formulaire n<sup>o</sup> 1, page 5)
@@ -1033,7 +1033,7 @@ Numéro de référence de la personne qui fait la constitution de mandataire:[^2
 | 1. | Constitution de mandataire |  |
 |---|---|---|
 |  | La personne soussignée constitue comme mandataire la personne indiquée ci-dessous à la rubrique 3. |  |
-| 2. | Nom de la personne qui fait la constitution de mandataire**[^29]** |  |
+| 2. | Nom de la personne qui fait la constitution de mandataire[^29] |  |
 | 3. | Mandataire |  |
 | [tab]3.1 | [tab]Nom: |  |
 | [tab]3.2 | [tab]Adresse (y compris le code postal et le pays): |  |
@@ -1237,7 +1237,7 @@ Numéro de référence du mandataire<sup>*</sup>:
 | 9.2.3 | ◻ | Le pouvoir est joint. |
 | 9.2.4 | ◻ | Le pouvoir sera remis à une date ultérieure. |
 | 9.2.5 | ◻ | Aucun pouvoir n’est nécessaire. |
-| 10. | Domicile élu du nouveau propriétaire**[^45]** |  |
+| 10. | Domicile élu du nouveau propriétaire[^45] |  |
 | 11. | Signature ou sceau |  |
 | 11.1 | Nom de la personne physique qui signe ou dont le sceau est utilisé: |  |
 
@@ -1543,7 +1543,7 @@ Numéro de référence du mandataire<sup>*</sup>:
 |  | Adresse électronique: |  |
 | 4.3 | Numéro d’ordre du pouvoir:[^58] |  |
 | 5. | Domicile élu du titulaire |  |
-| 6. | Produits ou services**[^59]** |  |
+| 6. | Produits ou services[^59] |  |
 | 6.1 | ◻ | Le renouvellement est demandé pour tous les produits ou services couverts par l’enregistrement. |
 | 6.2 | ◻ | Le renouvellement est demandé uniquement pour les produits ou les services ci-après couverts par l’enregistrement:[^60] |
 | 6.3 | ◻ | Le renouvellement est demandé pour tous les produits ou services couverts par l’enregistrement sauf:[^61] |
@@ -1551,7 +1551,7 @@ Numéro de référence du mandataire<sup>*</sup>:
 
 (Formulaire n<sup>o</sup> 8, page 3)
 
-| 7. | Personne, autre que le titulaire ou le mandataire du titulaire,<br>qui dépose la présente requête en renouvellement**[^62]** |  |
+| 7. | Personne, autre que le titulaire ou le mandataire du titulaire,<br>qui dépose la présente requête en renouvellement[^62] |  |
 |---|---|---|
 |  | ◻ | Cocher cette case si la présente requête en renouvellement est déposée par une personne autre que le titulaire ou le mandataire du titulaire. |
 | 7.1 | Si la personne est une personne physique, |  |
@@ -1629,9 +1629,9 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 |  | Adresse électronique: |  |
 | 4.3 | Numéro d’inscription auprès de l’office, le cas échéant: |  |
 | 4.4 | Numéro attribué au pouvoir:[^66] |  |
-| 5. | Domicile élu du (des) titulaire(s)/déposant(s)**[^67]** |  |
+| 5. | Domicile élu du (des) titulaire(s)/déposant(s)[^67] |  |
 
-(Formulaire no 9, page 3)
+(Formulaire n<sup>o</sup> 9, page 3)
 
 | 6. | Preneur de licence |  |
 |---|---|---|
@@ -1660,7 +1660,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 7.3 | Numéro d’inscription auprès de l’office, le cas échéant: |  |
 |---|---|---|
 | 7.4 | Numéro attribué au pouvoir:[^69] |  |
-| 8. | Domicile élu du preneur de licence**[^70]** |  |
+| 8. | Domicile élu du preneur de licence[^70] |  |
 | 9. | Produits ou services pour lesquels la licence est concédée[^71]* |  |
 | 9.1 | ◻ | La licence est concédée pour l’ensemble des produits ou services énumérés dans les enregistrements ou demandes visés à la rubrique 2. |
 | 9.2 | ◻ | Un seul enregistrement ou une seule demande est indiqué à la rubrique 2 et la licence est concédée pour une partie seulement des produits ou services énumérés dans cet enregistrement ou cette demande. La licence porte sur les produits ou services suivants: |
@@ -1678,7 +1678,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 11.1 | ◻ | La licence a une durée limitée; elle est concédée pour la période <br>du ………… au …………… |
 | 11.1.1 | ◻ | La licence fait l’objet d’une prolongation automatique. |
 | 11.2 | ◻ | La licence est concédée sans limitation de durée. |
-| 12. | Signature ou sceau**[^72]** |  |
+| 12. | Signature ou sceau[^72] |  |
 | 12.1 | Nom de la personne physique qui signe ou dont le sceau est utilisé: |  |
 | 12.2 | Cocher la case appropriée selon que la signature est donnée, ou le sceau utilisé, par ou au nom du |  |
 | 12.2.1 | ◻ | titulaire ou déposant. |
@@ -1724,7 +1724,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 |  | a) nom de famille ou nom principal de cette personne: |  |
 |  | b) prénom(s) ou nom(s) secondaire(s) de cette personne: |  |
 
-(Formulaire no 10, page 2)
+(Formulaire n<sup>o</sup> 10, page 2)
 
 | 3.2 | Si le titulaire/déposant est une personne morale, |  |
 |---|---|---|
@@ -1769,7 +1769,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 6.3 | Numéro d’inscription auprès de l’office, le cas échéant: |  |
 | 6.4 | Numéro attribué au pouvoir:[^77] |  |
 
-(Formulaire no 10, page 4)
+(Formulaire n<sup>o</sup> 10, page 4)
 
 | 7. | Produits ou services pour lesquels la licence est concédée[^78]* |  |
 |---|---|---|
@@ -1785,11 +1785,11 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 9.1 | ◻ | La licence a une durée limitée; elle est concédée pour la période<br>du ………… au ………… |
 | 9.1.1 | ◻ | La licence fait l’objet d’une prolongation automatique. |
 | 9.2 | ◻ | La licence est concédée sans limitation de durée. |
-| 10. | Signatures ou sceaux**[^79]** |  |
+| 10. | Signatures ou sceaux[^79] |  |
 | 10.1 | Signature(s) ou sceau(x) du ou des titulaires/déposants: |  |
 | 10.1.1 | Nom du titulaire/déposant ou, si le titulaire/déposant est une personne morale, nom de la personne agissant en son nom: |  |
 
-(<sup>Formulaire</sup> n<sup>o</sup> 10, page 5)
+(Formulaire n<sup>o</sup> 10, page 5)
 
 | 10.1.2 | Date de signature ou d’apposition du sceau: |  |
 |---|---|---|
@@ -1900,7 +1900,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 9.1 | ◻ | La licence modifiée a une durée limitée; elle est concédée pour la période du ……….… au ……………. |
 | 9.1.1 | ◻ | La licence modifiée fait l’objet d’une prolongation automatique. |
 | 9.2 | ◻ | La licence modifiée est concédée sans limitation de durée. |
-| 10. | Signatures ou sceaux**[^86]** |  |
+| 10. | Signatures ou sceaux[^86] |  |
 | 10.1 | Signature(s) ou sceau(x) du ou des titulaires/déposants: |  |
 | 10.1.1 | Nom du titulaire/déposant ou, si le titulaire/déposant est une personne morale, nom de la personne agissant en son nom: |  |
 | 10.1.2 | Date de signature ou d’apposition du sceau: |  |
@@ -1910,7 +1910,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 10.2.2 | Date de signature ou d’apposition du sceau: |  |
 | 10.2.3 | Signature ou sceau: |  |
 
-(Formulaire n<sup>o</sup> 11, <sup>page</sup> 5)
+(Formulaire n<sup>o</sup> 11, page 5)
 
 | 10.3 | Signature ou sceau du mandataire du ou des titulaires/déposants: |  |
 |---|---|---|
@@ -1956,7 +1956,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 |  | a) nom de famille ou nom principal de cette personne: |  |
 |  | b) prénom(s) ou nom(s) secondaire(s) de cette personne: |  |
 
-(<sup>Formulaire</sup> n<sup>o</sup> 12, page 2)
+(Formulaire n<sup>o</sup> 12, page 2)
 
 | 3.2 | Si le titulaire/déposant est une personne morale, |  |
 |---|---|---|
@@ -2006,7 +2006,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 7. | Produits ou services pour lesquels la licence est radiée |  |
 |---|---|---|
 |  | La nature et la portée de la radiation sont indiquées sur une feuille supplémentaire. |  |
-| 8. | Signatures ou sceaux**[^92]** |  |
+| 8. | Signatures ou sceaux[^92] |  |
 | 8.1 | Signature(s) ou sceau(x) du ou des titulaires/déposants: |  |
 | 8.1.1 | Nom du titulaire/déposant ou, si le titulaire/déposant est une personne morale, nom de la personne agissant en son nom: |  |
 | 8.1.2 | Date de signature ou d’apposition du sceau: |  |
@@ -2026,7 +2026,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 9. | Feuilles supplémentaires |  |
 |  | ◻ | Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles: |
 
-Champ d’application le 13 juillet 2020
+Champ d’application le 11 octobre 2022
 
 | États parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -2046,21 +2046,22 @@ Champ d’application le 13 juillet 2020
 | Espagne* | 18 février | 2009 | 18 mai | 2009 |
 | Estonie | 14 mai | 2009 | 14 août | 2009 |
 | États-Unis | 1<sup>er</sup> octobre | 2008 | 16 mars | 2009 |
-| Finlande | 7 mai | 2019 | 7 août | 2020 |
+| Finlande | 7 mai | 2019 | 7 août | 2019 |
 | France | 28 août | 2009 | 28 novembre | 2009 |
 | Iraq | 29 août | 2014 A | 29 novembre | 2014 |
 | Irlande | 21 décembre | 2015 A | 21 mars | 2016 |
 | Islande | 14 septembre | 2012 | 14 décembre | 2012 |
 | Italie | 21 juin | 2010 | 21 septembre | 2010 |
-| Japon | 11 mars | 2016 A | 11 juin | 2016 |
+| Japon* | 11 mars | 2016 A | 11 juin | 2016 |
 | Kazakhstan | 5 juin | 2012 A | 5 septembre | 2012 |
 | Kirghizistan | 12 septembre | 2008 | 16 mars | 2009 |
 | Lettonie | 9 septembre | 2008 | 16 mars | 2009 |
 | Liechtenstein | 3 décembre | 2009 A | 3 mars | 2010 |
 | Lituanie | 14 mai | 2013 | 14 août | 2013 |
 | Luxembourg | 3 septembre | 2013 | 8 janvier | 2014 |
-| Macédoine du Nord | 6 juin | 2010 | 6 octobre | 2010 |
+| Macédoine du Nord | 6 juillet | 2010 | 6 octobre | 2010 |
 | Mali | 1<sup>er</sup> septembre | 2009 | 13 février | 2016 |
+| Maroc | 22 avril | 2022 A | 22 juillet | 2022 |
 | Moldova | 16 décembre | 2008 | 16 mars | 2009 |
 | Mongolie | 3 décembre | 2010 A | 3 mars | 2011 |
 | Nouvelle-Zélande | 10 septembre | 2012 | 10 décembre | 2012 |
@@ -2074,6 +2075,7 @@ Champ d’application le 13 juillet 2020
 | Pologne | 2 avril | 2009 A | 2 juillet | 2009 |
 | Roumanie | 25 mars | 2008 | 16 mars | 2009 |
 | Royaume-Uni | 21 mars | 2012 | 21 juin | 2012 |
+| Île de Man | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Russie | 18 septembre | 2009 | 18 décembre | 2009 |
 | Serbie | 19 août | 2010 A | 19 novembre | 2010 |
 | Singapour | 26 mars | 2007 | 16 mars | 2009 |
@@ -2083,14 +2085,13 @@ Champ d’application le 13 juillet 2020
 | Tadjikistan | 26 septembre | 2014 | 26 décembre | 2014 |
 | Trinité-et-Tobago | 4 octobre | 2019 A | 4 janvier | 2020 |
 | Ukraine | 24 février | 2010 | 24 mai | 2010 |
-| Uruguay | 29 janvier | 2020 | 29 avril | 2020 |
-| <sup>*</sup>Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Le traité ne s’applique ni aux Îles Féroé ni au Groënland. |  |  |  |  |
+| Uruguay* | 29 janvier | 2020 | 29 avril | 2020 |
+| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Le traité ne s’applique ni aux Îles Féroé ni au Groënland. |  |  |  |  |
 
 [^1]: RS 0.232.04
 [^2]: RS 0.232.112.9
 [^3]: RS 0.232.112.1
-[^4]: Mise à jour selon la mod. adoptée par l’Assemblée du Tr. de Singapour le 29 sept. 2010, en vigueur depuis le 1er nov. 2011 (RO 2014 1365).
+[^4]: Mise à jour par la mod. adoptée par l’Assemblée du Tr. de Singapour le 29 sept. 2010, en vigueur depuis le 1er nov. 2011 (RO 2014 1365).
 [^5]: Le numéro de référence attribué par le déposant ou le numéro de référence attribué par le mandataire à la présente demande peut être indiqué ici.
 [^6]: Le numéro de référence attribué par le déposant ou le numéro de référence attribué par le mandataire à la présente demande peut être indiqué ici.
 [^7]: Les noms à indiquer sous a) et b) sont soit les noms complets du déposant soit les noms utilisés habituellement par celui-ci.
