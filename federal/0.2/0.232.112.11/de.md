@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung)"
 lang: "de"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20200713/de/xml/fedlex-data-admin-ch-eli-cc-2009-150-20200713-de-xml-1.xml"
+version: "2022-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20221011/de/xml/fedlex-data-admin-ch-eli-cc-2009-150-20221011-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 6. Juli 2007
 
 In Kraft getreten für die Schweiz am 16. März 2009
 
-(Stand am 13. Juli 2020)
+(Stand am 11. Oktober 2022)
 
 # Verzeichnis der Artikel
 
@@ -932,7 +932,7 @@ vorgelegt bei dem Amt ____________________________________
 | 3.2.3 | ◻ | Die Vollmacht ist beigefügt. |
 | 3.2.4 | ◻ | Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt. |
 | 3.2.5 | ◻ | Eine Vollmacht ist nicht erforderlich. |
-| 4. | Zustellungsanschrift**[^11]** |  |
+| 4. | Zustellungsanschrift[^11] |  |
 
 (Formblatt Nr. 1, Seite 4)
 
@@ -949,7 +949,7 @@ vorgelegt bei dem Amt ____________________________________
 | 5.5.1 | ◻ | liegt bei. |
 | 5.5.2 | ◻ | wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt. |
 | 5.6 | ◻ | Dieses Kästchen ist anzukreuzen, falls die Priorität von mehr als einer Anmeldung beansprucht wird; in diesem Fall sind die Anmeldungen auf einem Zusatzblatt anzugeben, und für jede von ihnen sind die unter den Nummern 5.1, 5.2, 5.3, 5.4 und 5.5 genannten Angaben und die jeweiligen Waren und/oder Dienstleistungen anzugeben. |
-| 6. | Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)**[^14]** |  |
+| 6. | Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)[^14] |  |
 |  | ◻ | Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der Ursprungsbehörde) ist (sind) beigefügt. |
 
 (Formblatt Nr. 1, Seite 5)
@@ -1039,7 +1039,7 @@ Aktenzeichen der Person, die den Vertreter bestellt:[^28]
 | 1. | Bestellung |  |
 |---|---|---|
 |  | Der Unterzeichner bestellt hiermit die unter Nummer 3 bezeichnete Person zu seinem Vertreter. |  |
-| 2. | Name der Person, die den Vertreter bestellt**[^29]** |  |
+| 2. | Name der Person, die den Vertreter bestellt[^29] |  |
 | 3. | Vertreter |  |
 | [tab]3.1 | [tab]Name: |  |
 | [tab]3.2 | [tab]Anschrift (einschliesslich Postleitzahl und Land): |  |
@@ -1220,7 +1220,7 @@ Aktenzeichen des Vertreters<sup>*</sup>:
 | 9.2.4 | ◻ | Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt. |
 | 9.2.5 | ◻ | Eine Vollmacht ist nicht erforderlich. |
 | (Formblatt Nr. 4, Seite 6) |  |  |
-| 10. | Zustellungsanschrift des neuen Inhabers**[^45]** |  |
+| 10. | Zustellungsanschrift des neuen Inhabers[^45] |  |
 | 11. | Unterschrift oder Siegel |  |
 | 11.1 | Name der natürlichen Person, die unterschreibt oder deren Siegel benutzt wird: |  |
 | 11.2 | Das entsprechende Kästchen ist anzukreuzen für die Unterschriftsleistung oder die Benutzung des Siegels durch oder für |  |
@@ -1486,13 +1486,13 @@ Aktenzeichen des Vertreters<sup>*</sup>:
 |  | E-Mail-Adresse: |  |
 | 4.3 | Laufende Nummer der Vollmacht:[^58] |  |
 | 5. | Zustellungsanschrift des Inhabers |  |
-| 6. | Waren und/oder Dienstleistungen**[^59]** |  |
+| 6. | Waren und/oder Dienstleistungen[^59] |  |
 | 6.1 | ◻ | Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt. |
 | 6.2 | ◻ | Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:[^60] |
 | 6.3 | ◻ | Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, mit Ausnahme der folgenden <br>beantragt:[^61] |
 | 6.4 | ◻ | Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht; in diesem Fall ist ein Zusatzblatt zu benutzen. |
 | (Formblatt Nr. 8, Seite 3) |  |  |
-| 7. | Die den vorliegenden Antrag auf Verlängerung einreichende Person, bei der es sich weder um den Inhaber noch um den Vertreter des <br>Inhabers handelt**[^62]** |  |
+| 7. | Die den vorliegenden Antrag auf Verlängerung einreichende Person, bei der es sich weder um den Inhaber noch um den Vertreter des <br>Inhabers handelt[^62] |  |
 |  | ◻ | Dieses Kästchen ist anzukreuzen, wenn der Antrag auf Verlängerung von einer anderen Person als dem Inhaber oder dem Vertreter des Inhabers eingereicht wird. |
 | 7.1 | Handelt es sich bei dem Antragsteller um eine natürliche Person, |  |
 | [tab] | a) deren Familien- oder Hauptname: |  |
@@ -1559,7 +1559,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 |  | E-Mail-Adresse: |  |
 | 4.3 | Nummer der Eintragung beim Amt (falls vorhanden): |  |
 | 4.4 | Nummer der Vollmacht:[^66] |  |
-| 5. | Zustellungsanschrift des(der) Inhaber(s)/Anmelder(s)**[^67]** |  |
+| 5. | Zustellungsanschrift des(der) Inhaber(s)/Anmelder(s)[^67] |  |
 | (Formblatt Nr. 9, Seite 3) |  |  |
 | 6. | Lizenznehmer |  |
 | 6.1 | Handelt es sich beim Lizenznehmer um eine natürliche Person, |  |
@@ -1584,7 +1584,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 | (Formblatt Nr. 9, Seite 4) |  |  |
 | 7.3 | Nummer der Eintragung beim Amt, falls vorhanden: |  |
 | 7.4 | Nummer der Vollmacht:[^69] |  |
-| 8. | Zustellungsanschrift des Lizenznehmers**[^70]** |  |
+| 8. | Zustellungsanschrift des Lizenznehmers[^70] |  |
 | 9. | Waren oder Dienstleistungen, für welche die Lizenz erteilt wird[^71]* |  |
 | 9.1 | ◻ | Die Lizenz wird für alle in den Eintragungen oder Anmeldungen aufgeführten Waren und Dienstleistungen, die in der Nummer 2 erfasst sind, erteilt. |
 | 9.2 | ◻ | In der Nummer 2 wird eine einzige Eintragung oder eine einzige <br>Anmeldung angegeben, und die Lizenz wird nur für einen Teil der in dieser Eintragung oder Anmeldung aufgeführten Waren oder Dienstleistungen erteilt. Die Lizenz betrifft die folgenden Waren oder Dienstleistungen: |
@@ -1599,7 +1599,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 | 11.1 | ◻ | Die Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum <br>vom ............... bis ............... erteilt. |
 | 11.1.1 | ◻ | Die Lizenz wird automatisch verlängert. |
 | 11.2 | ◻ | Die Lizenz wird unbefristet erteilt. |
-| 12. | Unterschrift oder Siegel**[^72]** |  |
+| 12. | Unterschrift oder Siegel[^72] |  |
 | 12.1 | Name der natürlichen Person, die unterschreibt oder deren Siegel angebracht wird: |  |
 | 12.2 | Das entsprechende Kästchen ist anzukreuzen für die Unterschriftsleistung oder für die Benutzung des Siegels durch oder für |  |
 | 12.2.1 | ◻ | den Inhaber oder den Anmelder. |
@@ -1693,7 +1693,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 | 9.1 | ◻ | Die Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum <br>vom ............... bis ............... erteilt. |
 | 9.1.1 | ◻ | Die Lizenz wird automatisch verlängert. |
 | 9.2 | ◻ | Die Lizenz wird unbefristet erteilt. |
-| 10. | Unterschriften oder Siegel**[^79]** |  |
+| 10. | Unterschriften oder Siegel[^79] |  |
 | 10.1 | Unterschrift(en) oder Siegel der Inhaber/Anmelder: |  |
 | (Formblatt Nr. 10, Seite 5) |  |  |
 | 10.1.1 | Name des Inhabers/Anmelders oder, falls der Inhaber/Anmelder eine juristische Person ist, Name der für sie handelnden Person: |  |
@@ -1794,7 +1794,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 | 9.1 | ◻ | Die geänderte Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum vom ............ bis ............ erteilt. |
 | 9.1.1 | ◻ | Die geänderte Lizenz wird automatisch verlängert. |
 | 9.2 | ◻ | Die geänderte Lizenz wird unbefristet erteilt. |
-| 10. | Unterschriften oder Siegel**[^86]** |  |
+| 10. | Unterschriften oder Siegel[^86] |  |
 | 10.1 | Unterschrift(en) oder Siegel der Inhaber/Anmelder: |  |
 | 10.1.1 | Name des Inhabers/Anmelders oder, falls der Inhaber/Anmelder eine juristische Person ist, Name der für sie handelnden Person: |  |
 | 10.1.2 | Datum der Unterschrift oder der Anbringung des Siegels: |  |
@@ -1884,7 +1884,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 | (Formblatt Nr. 12, Seite 4) |  |  |
 | 7. | Waren oder Dienstleistungen, für welche die Lizenz gelöscht wird |  |
 |  | Die Art und der Umfang der Löschung werden auf einem Zusatzblatt angegeben. |  |
-| 8. | Unterschriften oder Siegel**[^92]** |  |
+| 8. | Unterschriften oder Siegel[^92] |  |
 | 8.1 | Unterschrift(en) oder Siegel der Inhaber/Anmelder: |  |
 | 8.1.1 | Name des Inhabers/Anmelders oder, falls der Inhaber/Anmelder eine juristische Person ist, Name der für sie handelnden Person: |  |
 | 8.1.2 | Datum der Unterschrift oder der Anbringung des Siegels: |  |
@@ -1905,7 +1905,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 | 9. | Zusatzblätter |  |
 |  | ◻ | Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben: |
 
-Geltungsbereich am 13. Juli 2020
+Geltungsbereich am 11. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1921,13 +1921,13 @@ Geltungsbereich am 13. Juli 2020
 | Dänemark <sup>a</sup> | 24. Juni | 2008 | 16. März | 2009 |
 | Deutschland | 20. Juni | 2013 B | 20. September | 2013 |
 | Estland | 14. Mai | 2009 | 14. August | 2009 |
-| Finnland | 7. Mai | 2019 | 7. August | 2020 |
+| Finnland | 7. Mai | 2019 | 7. August | 2019 |
 | Frankreich | 28. August | 2009 | 28. November | 2009 |
 | Irak | 29. August | 2014 B | 29. November | 2014 |
 | Irland | 21. Dezember | 2015 B | 21. März | 2016 |
 | Island | 14. September | 2012 | 14. Dezember | 2012 |
 | Italien | 21. Juni | 2010 | 21. September | 2010 |
-| Japan | 11. März | 2016 B | 11. Juni | 2016 |
+| Japan* | 11. März | 2016 B | 11. Juni | 2016 |
 | Kanada | 17. März | 2019 B | 17. Juni | 2019 |
 | Kasachstan | 5. Juni | 2012 B | 5. September | 2012 |
 | Kirgisistan | 12. September | 2008 | 16. März | 2009 |
@@ -1939,6 +1939,7 @@ Geltungsbereich am 13. Juli 2020
 | Litauen | 14. Mai | 2013 | 14. August | 2013 |
 | Luxemburg | 3. September | 2013 | 8. Januar | 2014 |
 | Mali | 1. September | 2009 | 13. Februar | 2016 |
+| Marokko | 22. April | 2022 B | 22. Juli | 2022 |
 | Moldau | 16. Dezember | 2008 | 16. März | 2009 |
 | Mongolei | 3. Dezember | 2010 B | 3. März | 2011 |
 | Neuseeland | 10. September | 2012 | 10. Dezember | 2012 |
@@ -1946,7 +1947,7 @@ Geltungsbereich am 13. Juli 2020
 | Curaçao | 2. Oktober | 2009 | 2. Januar | 2010 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 2. Oktober | 2009 | 2. Januar | 2010 |
 | Sint Maarten | 2. Oktober | 2009 | 2. Januar | 2010 |
-| Nordmazedonien | 6. Juni | 2010 | 6. Oktober | 2010 |
+| Nordmazedonien | 6. Juli | 2010 | 6. Oktober | 2010 |
 | Peru | 27. September | 2018 B | 27. Dezember | 2018 |
 | Polen | 2. April | 2009 B | 2. Juli | 2009 |
 | Rumänien | 25. März | 2008 | 16. März | 2009 |
@@ -1960,8 +1961,9 @@ Geltungsbereich am 13. Juli 2020
 | Tadschikistan | 26. September | 2014 | 26. Dezember | 2014 |
 | Trinidad und Tobago | 4. Oktober | 2019 B | 4. Januar | 2020 |
 | Ukraine | 24. Februar | 2010 | 24. Mai | 2010 |
-| Uruguay | 29. Januar | 2020 | 29. April | 2020 |
+| Uruguay* | 29. Januar | 2020 | 29. April | 2020 |
 | Vereinigtes Königreich | 21. März | 2012 | 21. Juni | 2012 |
+| Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
 | Vereinigte Staaten | 1. Oktober | 2008 | 16. März | 2009 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Der Vertrag gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
