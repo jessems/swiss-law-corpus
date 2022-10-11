@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2021-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210908/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210908-it-xml-1.xml"
+version: "2022-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20221012/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20221012-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>di Minamata sul mercurio
 
-Conclusa il 10 ottobre 2013
+Conclusa il 10 ottobre 2013<br>Approvata dall’Assemblea federale il 18 dicembre 2015[^1]<br>Strumento di ratifica depositato dalla Svizzera il 25 maggio 2016[^2]<br>Entrata in vigore per la Svizzera il 16 agosto 2017
 
-Approvata dall’Assemblea federale il 18 dicembre 2015[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 25 maggio 2016[^2]
-
-Entrata in vigore per la Svizzera il 16 agosto 2017
-
-(Stato 8 settembre 2021)
+(Stato 12 ottobre 2022)
 
 Le parti della presente convenzione,
 
@@ -975,7 +969,7 @@ In caso di disaccordo sulla competenza della commissione di conciliazione, è qu
 
 Se non altrimenti concordato, le spese della commissione di conciliazione sono a carico in ugual misura delle parti della disputa. La commissione tiene un registro delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
-Campo d’applicazione l’8 settembre 2021
+Campo d’applicazione il 12 ottobre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -985,6 +979,7 @@ Campo d’applicazione l’8 settembre 2021
 | Arabia Saudita | 27 febbraio | 2019 A | 28 maggio | 2019 |
 | Argentina<sup>*</sup> | 25 settembre | 2017 | 24 dicembre | 2017 |
 | Armenia<sup>*</sup> | 13 dicembre | 2017 | 13 marzo | 2018 |
+| Australia | 7 dicembre | 2021 | 7 marzo | 2022 |
 | Austria* | 12 giugno | 2017 | 10 settembre | 2017 |
 | Bahama | 12 febbraio | 2020 A | 12 maggio | 2020 |
 | Bahrein | 6 luglio | 2021 A | 4 ottobre | 2021 |
@@ -1042,6 +1037,7 @@ Campo d’applicazione l’8 settembre 2021
 | India<sup>*</sup> | 18 giugno | 2018 | 16 settembre | 2018 |
 | Indonesia | 22 settembre | 2017 | 21 dicembre | 2017 |
 | Iran* | 16 giugno | 2017 | 14 settembre | 2017 |
+| Iraq | 16 settembre | 2021 | 15 dicembre | 2021 |
 | Irlanda | 18 marzo | 2019 | 16 giugno | 2019 |
 | Islanda | 3 maggio | 2018 A | 1° agosto | 2018 |
 | Italia | 5 gennaio | 2021 | 5 aprile | 2021 |
@@ -1079,6 +1075,7 @@ Campo d’applicazione l’8 settembre 2021
 | Panama | 29 settembre | 2015 | 16 agosto | 2017 |
 | Paraguay | 26 giugno | 2018 | 24 settembre | 2018 |
 | Perù* | 21 gennaio | 2016 | 16 agosto | 2017 |
+| Polonia | 30 settembre | 2021 | 29 dicembre | 2021 |
 | Portogallo | 28 agosto | 2018 A | 26 novembre | 2018 |
 | Qatar | 4 novembre | 2020 A | 2 febbraio | 2020 |
 | Regno Unito | 23 marzo | 2018 | 21 giugno | 2018 |
@@ -1096,6 +1093,7 @@ Campo d’applicazione l’8 settembre 2021
 | Siria | 26 luglio | 2017 | 24 ottobre | 2017 |
 | Slovacchia | 31 maggio | 2017 | 29 agosto | 2017 |
 | Slovenia | 23 giugno | 2017 | 21 settembre | 2017 |
+| Spagna | 13 dicembre | 2021 | 13 marzo | 2022 |
 | Sri Lanka | 19 giugno | 2017 | 17 settembre | 2017 |
 | Stati Uniti* | 6 novembre | 2013 | 16 agosto | 2017 |
 | Sudafrica | 29 aprile | 2019 | 28 luglio | 2019 |
@@ -1106,6 +1104,7 @@ Campo d’applicazione l’8 settembre 2021
 | Thailandia* | 22 giugno | 2017 A | 20 settembre | 2017 |
 | Togo | 3 febbraio | 2017 | 16 agosto | 2017 |
 | Tonga | 22 ottobre | 2018 A | 20 gennaio | 2019 |
+| Turchia* | 4 ottobre | 2022 | 2 gennaio | 2023 |
 | Tuvalu | 7 giugno | 2019 A | 5 settembre | 2019 |
 | Ungheria | 18 maggio | 2017 | 16 agosto | 2017 |
 | Unione europea* | 18 maggio | 2017 | 16 agosto | 2017 |
@@ -1114,7 +1113,7 @@ Campo d’applicazione l’8 settembre 2021
 | Vietnam | 23 giugno | 2017 | 21 settembre | 2017 |
 | Zambia | 11 marzo | 2016 | 16 agosto | 2017 |
 | Zimbabwe | 19 agosto | 2021 | 17 novembre | 2021 |
-| * Riserve e dichiarazioniLe riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2017 3915
 [^2]: Correzione del 5 nov. 2019 (RU 2019 3439).
