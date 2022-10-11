@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2021-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210908/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210908-fr-xml-1.xml"
+version: "2022-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20221012/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20221012-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 mai 2016[^2]
 
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 8 septembre 2021)
+(État le 12 octobre 2022)
 
 Les Parties à la présente Convention,
 
@@ -975,7 +975,7 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission de conciliation sont supportés par les parties au différend à parts égales, à moins qu’elles n’en conviennent autrement. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 8 septembre 2021
+Champ d’application le 12 octobre 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -987,6 +987,7 @@ Champ d’application le 8 septembre 2021
 | Arabie Saoudite | 27 février | 2019 A | 28 mai | 2019 |
 | Argentine<sup>*</sup> | 25 septembre | 2017 | 24 décembre | 2017 |
 | Arménie<sup>*</sup> | 13 décembre | 2017 | 13 mars | 2018 |
+| Australie | 7 décembre | 2021 | 7 mars | 2022 |
 | Autriche* | 12 juin | 2017 | 10 septembre | 2017 |
 | Bahamas | 12 février | 2020 A | 12 mai | 2020 |
 | Bahreïn | 6 juillet | 2021 A | 4 octobre | 2021 |
@@ -1020,6 +1021,7 @@ Champ d’application le 8 septembre 2021
 | El Salvador | 20 juin | 2017 A | 18 septembre | 2017 |
 | Émirats arabes unis | 27 avril | 2015 | 16 août | 2017 |
 | Équateur | 29 juillet | 2016 | 16 août | 2017 |
+| Espagne | 13 décembre | 2021 | 13 mars | 2022 |
 | Estonie | 21 juin | 2017 A | 19 septembre | 2017 |
 | Eswatini | 21 septembre | 2016 A | 16 août | 2017 |
 | États-Unis* | 6 novembre | 2013 | 16 août | 2017 |
@@ -1039,6 +1041,7 @@ Champ d’application le 8 septembre 2021
 | Inde* | 18 juin | 2018 | 16 septembre | 2018 |
 | Indonésie | 22 septembre | 2017 | 21 décembre | 2017 |
 | Iran* | 16 juin | 2017 | 14 septembre | 2017 |
+| Iraq | 16 septembre | 2021 | 15 décembre | 2021 |
 | Irlande | 18 mars | 2019 | 16 juin | 2019 |
 | Islande | 3 mai | 2018 A | 1<sup>er</sup> août | 2018 |
 | Italie | 5 janvier | 2021 | 5 avril | 2021 |
@@ -1079,6 +1082,7 @@ Champ d’application le 8 septembre 2021
 | Pays-Bas* <sup>a</sup> | 18 mai | 2017 | 16 août | 2017 |
 | Pérou* | 21 janvier | 2016 | 16 août | 2017 |
 | Philippines | 8 juillet | 2020 | 6 octobre | 2020 |
+| Pologne | 30 septembre | 2021 | 29 décembre | 2021 |
 | Portugal | 28 août | 2018 A | 26 novembre | 2018 |
 | Qatar | 4 novembre | 2020 A | 2 février | 2021 |
 | République centrafricaine | 31 mars | 2021 | 29 juin | 2021 |
@@ -1107,6 +1111,7 @@ Champ d’application le 8 septembre 2021
 | Thaïlande* | 22 juin | 2017 A | 20 septembre | 2017 |
 | Togo | 3 février | 2017 | 16 août | 2017 |
 | Tonga | 22 octobre | 2018 A | 20 janvier | 2019 |
+| Turquie* | 4 octobre | 2022 | 2 janvier | 2023 |
 | Tuvalu | 7 juin | 2019 A | 5 septembre | 2019 |
 | Union européenne* | 18 mai | 2017 | 16 août | 2017 |
 | Uruguay | 24 septembre | 2014 | 16 août | 2017 |
