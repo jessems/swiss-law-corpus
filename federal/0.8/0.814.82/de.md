@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2021-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210908/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210908-de-xml-1.xml"
+version: "2022-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20221012/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20221012-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2016[^2]
 
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 8. September 2021)
+(Stand am 12. Oktober 2022)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -975,7 +975,7 @@ Bei Uneinigkeit darüber, ob die Vergleichskommission für die Prüfung einer ih
 
 Die Kosten der Vergleichskommission werden von den Streitparteien zu gleichen Teilen getragen, wenn sie nichts anderes vereinbaren. Die Kommission führt über alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
-Geltungsbereich am 8. September 2021
+Geltungsbereich am 12. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -985,6 +985,7 @@ Geltungsbereich am 8. September 2021
 | Äquatorialguinea | 24. Dezember | 2019 B | 23. März | 2020 |
 | Argentinien<sup>*</sup> | 25. September | 2017 | 24. Dezember | 2017 |
 | Armenien<sup>*</sup> | 13. Dezember | 2017 | 13. März | 2018 |
+| Australien | 7. Dezember | 2021 | 7. März | 2022 |
 | Bahamas | 12. Februar | 2020 B | 12. Mai | 2020 |
 | Bahrain | 6. Juli | 2021 B | 4. Oktober | 2021 |
 | Benin | 7. November | 2016 | 16. August | 2017 |
@@ -1023,6 +1024,7 @@ Geltungsbereich am 8. September 2021
 | Honduras | 22. März | 2017 | 16. August | 2017 |
 | Indien<sup>*</sup> | 18. Juni | 2018 | 16. September | 2018 |
 | Indonesien | 22. September | 2017 | 21. Dezember | 2017 |
+| Irak | 16. September | 2021 | 15. Dezember | 2021 |
 | Iran* | 16. Juni | 2017 | 14. September | 2017 |
 | Irland | 18. März | 2019 | 16. Juni | 2019 |
 | Island | 3. Mai | 2018 B | 1. August | 2018 |
@@ -1076,6 +1078,7 @@ Geltungsbereich am 8. September 2021
 | Paraguay | 26. Juni | 2018 | 24. September | 2018 |
 | Peru* | 21. Januar | 2016 | 16. August | 2017 |
 | Philippinen | 8. Juli | 2020 | 6. Oktober | 2020 |
+| Polen | 30. September | 2021 | 29. Dezember | 2021 |
 | Portugal | 28. August | 2018 B | 26. November | 2018 |
 | Ruanda | 29. Juni | 2017 B | 27. September | 2017 |
 | Rumänien | 18. Mai | 2017 | 16. August | 2017 |
@@ -1092,6 +1095,7 @@ Geltungsbereich am 8. September 2021
 | Singapur | 22. September | 2017 | 21. Dezember | 2017 |
 | Slowakei | 31. Mai | 2017 | 29. August | 2017 |
 | Slowenien | 23. Juni | 2017 | 21. September | 2017 |
+| Spanien | 13. Dezember | 2021 | 13. März | 2022 |
 | Sri Lanka | 19. Juni | 2017 | 17. September | 2017 |
 | St. Kitts und Nevis | 24. Mai | 2017 B | 22. August | 2017 |
 | St. Lucia | 23. Januar | 2019 B | 23. April | 2019 |
@@ -1104,6 +1108,7 @@ Geltungsbereich am 8. September 2021
 | Tonga | 22. Oktober | 2018 B | 20. Januar | 2019 |
 | Tschad | 24. September | 2015 | 16. August | 2017 |
 | Tschechische Republik* | 19. Juni | 2017 | 17. September | 2017 |
+| Türkei* | 4. Oktober | 2022 | 2. Januar | 2023 |
 | Tuvalu | 7. Juni | 2019 B | 5. September | 2019 |
 | Ungarn | 18. Mai | 2017 | 16. August | 2017 |
 | Uruguay | 24. September | 2014 | 16. August | 2017 |
