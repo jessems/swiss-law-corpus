@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2022-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220602/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220602-it-xml-2.xml"
+version: "2022-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20221014/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20221014-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo str
 
 Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 2 giugno 2022)
+(Stato 14 ottobre 2022)
 
 Traduzione
 
@@ -288,10 +288,9 @@ Allegato F
 | CH<sub>3</sub>F | HFC-41 | 92 |
 | CH<sub>2</sub>FCH<sub>2</sub>F | HFC-152 | 53 |
 | CH<sub>3</sub>CHF<sub>2</sub> | HFC-152a | 124 |
+| Gruppo | Sostanza | Potenziale di riscaldamento globale su 100 anni |
 | Gruppo II |  |  |
-| CHF<sub>3</sub> | HFC-23 | 14800 |
-
-»
+| CHF<sub>3</sub> | HFC-23 | 14800» |
 
 ###### Art. 2 Relazioni con l’emendamento del 1999
 
@@ -317,7 +316,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 giugno 2022
+Campo d’applicazione il 14 ottobre 2022
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -348,9 +347,10 @@ Campo d’applicazione il 2 giugno 2022
 | Cile | 19 settembre | 2017 | 1° gennaio | 2019 |
 | Cina<sup>*</sup> | 17 giugno | 2021 | 15 settembre | 2021 |
 | Macao | 17 giugno | 2021 | 15 settembre | 2021 |
-| Cipro | 22 luglio | 2019 | 20 ottobre | 2019 |
+| Cipro<sup>**</sup> | 22 luglio | 2019 | 20 ottobre | 2019 |
 | Colombia | 25 febbraio | 2021 | 26 maggio | 2021 |
 | Comore | 16 novembre | 2017 | 1° gennaio | 2019 |
+| Congo (Brazzaville) | 16 giugno | 2022 | 14 settembre | 2022 |
 | Cook, Isole | 22 agosto | 2019 | 20 novembre | 2019 |
 | Corea (Nord) | 21 settembre | 2017 | 1° gennaio | 2019 |
 | Costa Rica | 23 maggio | 2018 | 1° gennaio | 2019 |
@@ -401,6 +401,7 @@ Campo d’applicazione il 2 giugno 2022
 | Maurizio | 1° ottobre | 2019 | 30 dicembre | 2019 |
 | Messico | 25 settembre | 2018 | 1° gennaio | 2019 |
 | Micronesia | 12 maggio | 2017 | 1° gennaio | 2019 |
+| Mongolia | 27 luglio | 2022 | 25 ottobre | 2022 |
 | Montenegro | 23 aprile | 2019 | 22 luglio | 2019 |
 | Mozambico | 16 gennaio | 2020 | 15 aprile | 2020 |
 | Namibia | 16 maggio | 2019 | 14 agosto | 2019 |
@@ -441,6 +442,7 @@ Campo d’applicazione il 2 giugno 2022
 | Sudafrica | 1° agosto | 2019 | 30 ottobre | 2019 |
 | Svezia | 17 novembre | 2017 | 1° gennaio | 2019 |
 | Svizzera | 7 novembre | 2018 | 1° gennaio | 2019 |
+| Tagikistan | 29 giugno | 2022 | 27 settembre | 2022 |
 | Tanzania | 25 marzo | 2022 | 23 giugno | 2022 |
 | Togo | 8 marzo | 2018 | 1° gennaio | 2019 |
 | Tonga | 17 settembre | 2018 | 1° gennaio | 2019 |
@@ -456,7 +458,7 @@ Campo d’applicazione il 2 giugno 2022
 | Vanuatu | 20 aprile | 2018 | 1° gennaio | 2019 |
 | Vietnam | 27 settembre | 2019 | 26 dicembre | 2019 |
 | Zambia | 15 marzo | 2021 | 13 giugno | 2021 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le Riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4
