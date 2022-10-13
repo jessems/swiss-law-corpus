@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2022-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220602/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220602-fr-xml-2.xml"
+version: "2022-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20221014/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20221014-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(Etat le 2 juin 2022)
+(État le 14 octobre 2022)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 2 juin 2022
+Champ d’application 14 octobre 2022
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -350,9 +350,10 @@ Champ d’application le 2 juin 2022
 | Chili | 19 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Chine<sup>*</sup> | 17 juin | 2021 | 15 septembre | 2021 |
 | Macao | 17 juin | 2021 | 15 septembre | 2021 |
-| Chypre | 22 juillet | 2019 | 20 octobre | 2019 |
+| Chypre<sup>**</sup> | 22 juillet | 2019 | 20 octobre | 2019 |
 | Colombie | 25 février | 2021 | 26 mai | 2021 |
 | Comores | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Congo (Brazzaville) | 16 juin | 2022 | 14 septembre | 2022 |
 | Corée (Nord) | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Costa Rica | 23 mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Côte d’Ivoire | 29 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -403,6 +404,7 @@ Champ d’application le 2 juin 2022
 | Maurice | 1<sup>er</sup> octobre | 2019 | 30 décembre | 2019 |
 | Mexique | 25 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Micronésie | 12 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Mongolie | 27 juillet | 2022 | 25 octobre | 2022 |
 | Monténégro | 23 avril | 2019 | 22 juillet | 2019 |
 | Mozambique | 16 janvier | 2020 | 15 avril | 2020 |
 | Namibie | 16 mai | 2019 | 14 août | 2019 |
@@ -444,6 +446,7 @@ Champ d’application le 2 juin 2022
 | Suisse | 7 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Suède | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Syrie | 5 avril | 2021 | 4 juillet | 2021 |
+| Tadjikistan | 29 juin | 2022 | 27 septembre | 2022 |
 | Tanzanie | 25 mars | 2022 | 23 juin | 2022 |
 | Tchad | 26 mars | 2019 | 24 juin | 2019 |
 | Togo | 8 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -458,7 +461,7 @@ Champ d’application le 2 juin 2022
 | Vanuatu | 20 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Vietnam | 27 septembre | 2019 | 26 décembre | 2019 |
 | Zambie | 15 mars | 2021 | 13 juin | 2021 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.** Objections.Les objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4

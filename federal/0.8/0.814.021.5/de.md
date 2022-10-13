@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2022-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220602/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220602-de-xml-2.xml"
+version: "2022-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20221014/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20221014-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 2. Juni 2022)
+(Stand am 14. Oktober 2022)
 
 Übersetzung
 
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. Juni 2022
+Geltungsbereich am 14. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
@@ -379,6 +379,7 @@ Geltungsbereich am 2. Juni 2022
 | Kiribati | 26. Oktober | 2018 | 1. Januar | 2019 |
 | Kolumbien | 25. Februar | 2021 | 26. Mai | 2021 |
 | Komoren | 16. November | 2017 | 1. Januar | 2019 |
+| Kongo (Brazzaville) | 16. Juni | 2022 | 14. September | 2022 |
 | Korea (Nord-) | 21. September | 2017 | 1. Januar | 2019 |
 | Kroatien | 6. Dezember | 2018 | 1. Januar | 2019 |
 | Kuba | 20. Juni | 2019 | 18. September | 2019 |
@@ -399,6 +400,7 @@ Geltungsbereich am 2. Juni 2022
 | Mauritius | 1. Oktober | 2019 | 30. Dezember | 2019 |
 | Mexiko | 25. September | 2018 | 1. Januar | 2019 |
 | Mikronesien | 12. Mai | 2017 | 1. Januar | 2019 |
+| Mongolei | 27. Juli | 2022 | 25. Oktober | 2022 |
 | Montenegro | 23. April | 2019 | 22. Juli | 2019 |
 | Mosambik | 16. Januar | 2020 | 15. April | 2020 |
 | Namibia | 16. Mai | 2019 | 14. August | 2019 |
@@ -438,6 +440,7 @@ Geltungsbereich am 2. Juni 2022
 | St. Lucia | 2. November | 2021 | 31. Januar | 2022 |
 | Südafrika | 1. August | 2019 | 30. Oktober | 2019 |
 | Syrien | 5. April | 2021 | 4. Juli | 2021 |
+| Tadschikistan | 29. Juni | 2022 | 27. September | 2022 |
 | Tansania | 25. März | 2022 | 23. Juni | 2022 |
 | Togo | 8. März | 2018 | 1. Januar | 2019 |
 | Tonga | 17. September | 2018 | 1. Januar | 2019 |
@@ -456,8 +459,8 @@ Geltungsbereich am 2. Juni 2022
 | Gibraltar | 18. Oktober | 2019 | 18. Oktober | 2019 |
 | Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
 | Vietnam | 27. September | 2019 | 26. Dezember | 2019 |
-| Zypern | 22. Juli | 2019 | 20. Oktober | 2019 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation <br>der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
+| Zypern<sup>**</sup> | 22. Juli | 2019 | 20. Oktober | 2019 |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation <br>der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: SR 0.814.021
 [^2]: SR 0.814.021.4
