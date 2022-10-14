@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d'origine végétale ou animale (OPOVA)"
 short: "OPOVA"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20210801-fr-xml-1.xml"
+version: "2022-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20221015/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20221015-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les limites maximales applicables aux résidus de pesti
 
 (OPOVA)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> août 2021)
+du 16 décembre 2016 (État le 15 octobre 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -175,6 +175,10 @@ Les denrées alimentaires non conformes à la modification du 12 mars 2018 de la
 
 <sup>2</sup> Par dérogation à l’al. 1, les limites maximales de résidus définies dans l’ancien droit pour les substances actives buprofézine, diflubenzuron et linuron utilisées dans ou sur les denrées alimentaires restent encore applicables jusqu’au 31 décembre 2020.
 
+###### Art. 13c[^22] Disposition transitoire de la modification du 26 septembre 2022
+
+Les denrées alimentaires non conformes à la modification du 26 septembre 2022 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 14 avril 2023 et remises au consommateur jusqu’à épuisement des stocks.
+
 ###### Art. 14 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
@@ -187,7 +191,7 @@ Annexe 1
 
 ## 1 Remarque explicative
 
-La liste des produits d’origine végétale ou animale selon l’annexe I, parties A et B, du règlement (CE) n<sup>o</sup> 396/2005<sup>[^22]</sup> s’applique. Les produits non répertoriés dans cette liste sont mentionnés dans le tableau de la présente annexe.
+La liste des produits d’origine végétale ou animale selon l’annexe I, parties A et B, du règlement (CE) n<sup>o</sup> 396/2005<sup>[^23]</sup> s’applique. Les produits non répertoriés dans cette liste sont mentionnés dans le tableau de la présente annexe.
 
 ## 2 Remarque explicative concernant l’annexe I du règlement (CE) n<sup>o</sup> 396/2005
 
@@ -209,7 +213,7 @@ Annexe 2
 
 (art. 3, al. 3 et 5, 8, al. 1, let. a, et 3, let. c)
 
-# Limites maximales autorisées pour les résidus de pesticides[^23]
+# Limites maximales autorisées pour les résidus de pesticides[^24]
 
 Annexe 3
 
@@ -227,13 +231,25 @@ Aucune limite maximale de résidus ne s’applique aux substances actives dans c
 |---|---|
 | Substance active | Remarques |
 | 1-Décanol |  |
-| Adoxophyes orana GV |  |
-| Silicate d’aluminium (kaolin) |  |
 | Acétate d’ammonium |  |
+| Acide acétique |  |
+| Acide benzoïque |  |
+| Acide folique |  |
+| Acide sulfurique sur terre argileuse |  |
+| Acides gras: acide caprique |  |
+| Acides gras: acide heptanoïque |  |
+| Acides gras: acide laurique |  |
+| Acides gras: acide octanoïque |  |
+| Acides gras: acide oléique, y compris oléate d’éthyle |  |
+| Acides gras: acide pélargonique |  |
+| Acides gras: C7-C20 |  |
+| Acides gras: ester méthylique d’acides gras |  |
+| Adoxophyes orana GV |  |
+| Alcools gras / alcools aliphatiques |  |
 | *Ampelomyces quisqualis* |  |
-| Virus de la granulose du carpocapse |  |
 | *Aureobasidium pullulans* |  |
 | *Bacillus amyloliquefaciens* souche FZB24 |  |
+| *Bacillus amyloliquefaciens* subsp. *planatarum* (souche D747) |  |
 | *Bacillus firmus* |  |
 | *Bacillus subtilis* |  |
 | *Bacillus thuringiensis* |  |
@@ -244,93 +260,83 @@ Aucune limite maximale de résidus ne s’applique aux substances actives dans c
 | *Beauveria bassiana* |  |
 | *Beauveria brongniartii* |  |
 | Benoxacor |  |
-| Acide benzoïque |  |
-| Extraits d’ortie |  |
+| Calcaire |  |
+| Carbonate acide de potassium |  |
 | Carbonate de calcium |  |
 | Cloquintocet-mexyl |  |
 | *Coniothyrium minitans* |  |
 | COS-OGA |  |
-| Sulfate de fer(II) |  |
-| Phosphate de fer(III) |  |
-| Sulfate de fer(III) |  |
-| Lait écrémé (lait maigre) |  |
-| Acide acétique |  |
+| Dioxyde de carbone |  |
+| Essence d’eucalyptus |  |
+| Essence de menthe poivrée |  |
+| Essence de menthe verte |  |
 | Éthylène |  |
 | Eugénol |  |
-| Essence d’eucalyptus |  |
-| *Oleum foeniculi* (huile de fenouil) |  |
-| Alcools gras / alcools aliphatiques |  |
-| Acides gras: acide laurique |  |
-| Acides gras: C7-C20 |  |
-| Acides gras: acide caprique |  |
-| Acides gras: ester méthylique d’acides gras |  |
-| Acides gras: acide heptanoïque |  |
-| Acides gras: acide octanoïque |  |
-| Acides gras: acide oléique, y compris oléate d’éthyle |  |
-| Acides gras: acide pélargonique |  |
-| Acide folique |  |
+| Extrait d’ail |  |
+| Extrait d’algues marines |  |
+| Extrait de l’arbre à thé |  |
+| Extrait de prèle |  |
+| Extrait de quassine |  |
+| Extraits d’ortie |  |
 | Géraniol |  |
 | Gibbérelline |  |
 | *Glicladium catenulatum* |  |
-| Essence de menthe verte |  |
 | *Helicoverpa armigera* – virus de la polyédrose nucléaire |  |
 | Heptamaloxyloglucan |  |
-| Isoxadifen-éthyle |  |
-| Carbonate acide de potassium |  |
-| Iodure de potassium |  |
-| Thiocyanate de potassium |  |
-| Triiodure de potassium |  |
-| Calcaire |  |
-| Terre d’infusoire (terre de diatomée) |  |
-| Extrait d’ail |  |
-| Dioxyde de carbone |  |
-| Laminarine |  |
-| Maltodextrine |  |
-| Méfenpyr diéthyl |  |
-| *Metarhizium anisopliae* |  |
-| Méthylnonylcétone |  |
-| Petit-lait |  |
-| Silicate alumino-sodique |  |
-| Vinaigre de cidre |  |
-| *Paecilomyces fumosoroseus* |  |
-| *Paecilomyces lilacinus* |  |
+| Huile de gaulthérie |  |
 | Huile de paraffine (CAS 64742-46-7) |  |
 | Huile de paraffine (CAS 72623-86-0) |  |
 | Huile de paraffine (CAS 8042-47-5) |  |
 | Huile de paraffine (CAS 97862-82-3) |  |
-| Poivre |  |
-| Essence de menthe poivrée |  |
+| Huile de sésame raffinée |  |
 | Huiles végétales: citronnellol |  |
-| Huiles végétales: eugénol / essence de clou de girofle |  |
 | Huiles végétales: essence d’orange |  |
+| Huiles végétales: eugénol / essence de clou de girofle |  |
 | Huiles végétales: huile de colza |  |
+| Iodure de potassium |  |
+| Isoxadifen-éthyle |  |
+| Lait écrémé (lait maigre) |  |
+| Laminarine |  |
+| Maltodextrine |  |
+| Méfenpyr diéthyl |  |
+| Mélange de terpène (QRD 460) |  |
+| *Metarhizium anisopliae* |  |
+| Méthylnonylcétone |  |
+| *Oleum foeniculi* (huile de fenouil) |  |
+| *Paecilomyces fumosoroseus* |  |
+| *Paecilomyces lilacinus* |  |
+| Parois cellulaires de *Saccharomyces cerevisiae* <br>(souche LAS 117) |  |
+| Petit-lait |  |
 | *Phlebia gigantea* |  |
+| Phosphate de fer(III) |  |
 | *Photorhabdus luminescens* |  |
+| Poivre |  |
 | *Pseudomonas chlororaphis* |  |
 | *Pseudomonas* sp. (DSMZ 13134) |  |
-| Sable quartzeux |  |
-| Extrait de quassine |  |
 | Répulsifs: farine de sang |  |
-| Répulsifs: huile de poisson |  |
 | Répulsifs: graisse de mouton |  |
+| Répulsifs: huile de poisson |  |
 | Répulsifs: tall-oil |  |
-| Extrait de prèle |  |
-| Virus de la granulose de la tordeuse de la pelure |  |
+| Sable quartzeux |  |
+| *Saccharomyces cerevisiae* (souche LAS02) |  |
+| Silicate alumino-sodique |  |
+| Silicate d’aluminium (kaolin) |  |
 | Soufre |  |
-| Acide sulfurique sur terre argileuse |  |
-| Extrait d’algues marines |  |
-| Huile de sésame raffinée |  |
 | *Streptomyces griseoviridis* |  |
-| Extrait de l’arbre à thé |  |
-| Mélange de terpène (QRD 460) |  |
+| Sucre blanc |  |
+| Sulfate de fer(II) |  |
+| Sulfate de fer(III) |  |
+| Terre d’infusoire (terre de diatomée) |  |
+| Thiocyanate de potassium |  |
 | Thymol |  |
+| Triiodure de potassium |  |
 | *Verticillium lecanii* |  |
 | Vin |  |
+| Vinaigre de cidre |  |
 | Vinaigre de vin |  |
-| Sucre blanc |  |
-| Huile de gaulthérie |  |
+| Virus de la granulose de la tordeuse de la pelure |  |
+| Virus de la granulose du carpocapse |  |
 | *Xenorhabdus bovienii* |  |
-| Parois cellulaires de *Saccharomyces cerevisiae* <br>(souche LAS 117) |  |
 
 Annexe 4
 
@@ -406,5 +412,6 @@ Ce tableau présente les combinaisons substance active – produit pour lesquell
 [^19]: RS 916.161
 [^20]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1281).
 [^21]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2239).
-[^22]: Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1049, JO L 189 du 26.7.2018, p. 9.
-[^23]: La liste des limites maximales autorisées pour les résidus de pesticides n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires, Schwarzenburgstrasse 155, 3003 Berne ou téléchargée à l’adresse www.osav.admin.ch > Aliments et nutrition > Bases légales et documents d’application > Législation. Elle est applicable dans sa teneur du 1er août 2021.
+[^22]: Introduit par le ch. I de l’O de l’OSAV du 26 sept. 2022, en vigueur depuis le 15 oct. 2022 (RO 2022 563).
+[^23]: Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1049, JO L 189 du 26.7.2018, p. 9.
+[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/563 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
