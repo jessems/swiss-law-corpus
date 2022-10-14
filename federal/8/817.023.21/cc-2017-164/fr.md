@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les matériaux et objets destinés à entrer en contact avec les denrées alimentaires (Ordonnance sur les matériaux et objets)"
 lang: "fr"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20201201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20201201-fr-xml-1.xml"
+version: "2022-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20221015/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20221015-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur les matériaux et objets destinés à entrer en contact
 
 (Ordonnance sur les matériaux et objets)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> décembre 2020)
+du 16 décembre 2016 (État le 15 octobre 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -874,7 +874,7 @@ La denrée alimentaire est traitée conformément aux instructions de cuisson fi
 
 ##### 2.4.1.3 Analyse des substances cédées
 
-La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 54 de l’ordonnance du 16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires (OELDAl)[^29].
+La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 46 de l’ordonnance du <br>16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires <br>(OELDAl)[^29].
 
 ##### 2.4.1.4 Prise en compte de substances provenant d’autres sources
 
@@ -975,7 +975,7 @@ Le matériau ou l’objet doit respecter la limite de migration spécifique dès
 
 ##### 2.4.2.1.7Analyse des substances cédées
 
-Au terme de la durée de contact prescrite, la migration spécifique est analysée dans la denrée alimentaire ou le simulant à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 54 OELDAl.
+Au terme de la durée de contact prescrite, la migration spécifique est analysée dans la denrée alimentaire ou le simulant à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 46 OELDAl.
 
 ##### 2.4.2.1.8Contrôle de la conformité par la teneur résiduelle par surface en contact avec les denrées alimentaires (QMS)
 
@@ -1049,7 +1049,7 @@ Annexe 6
 
 (art. 24, al. 1 et 3)
 
-# Liste des substances admises pour la fabrication de pellicules de cellulose régénérée et exigences y relatives
+# Liste des substances admises pour la fabrication de pellicules de cellulose régénérée et exigences qui s’y rapportent
 
 Explications concernant les listes
 
@@ -1119,7 +1119,7 @@ Annexe 7
 
 (art. 24, al. 2)
 
-# Liste des substances admises pour la fabrication de pellicules de cellulose régénérée vernies au moyen d’un vernis dérivé de cellulose et exigences y relatives
+# Liste des substances admises pour la fabrication de pellicules de cellulose régénérée vernies au moyen d’un vernis dérivé de cellulose et exigences qui s’y rapportent
 
 Explications concernant les listes
 
@@ -1226,7 +1226,7 @@ Annexe 10
 
 (art. 35, al. 1)
 
-# Liste des substances admises pour la fabrication des encres d’emballages et exigences y relatives[^31]
+# Liste des substances admises pour la fabrication des encres d’emballages et exigences qui s’y rapportent [^31]
 
 Annexe 11
 
@@ -1347,11 +1347,11 @@ La déclaration de conformité visée à l’art. 40*b*, al. 2, contient les inf
 [^22]: [RO 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
 [^23]: RO 2005 6363
 [^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3371).
-[^25]: Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, Schwarzenburgstrasse 155, 3003 Berne ou être consultée sur Internet, à l’adresse suivante: www.blv.admin.ch/emballages.
+[^25]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/564 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^26]: RS 817.022.31
 [^27]: RS 817.022.104
 [^28]: Règlement (CE) no 882/2004 du Parlement européen et du Conseil du 29 avril 2004 relatif aux contrôles officiels effectués pour s’assurer de la conformité avec la législation sur les aliments pour animaux et les denrées alimentaires et avec les dispositions relatives à la santé animale et au bien-être des animaux, JO L 165 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2018/1587, JO L 264 du 23.10.2018, p. 20.
 [^29]: RS 817.042
-[^30]: Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, Schwarzenburgstrasse 155, 3003 Berne ou être consultée sur Internet, à l’adresse suivante: www.blv.admin.ch/emballages.
-[^31]: Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, Schwarzenburgstrasse 155, 3003 Berne et être consultée sur Internet, à l’adresse suivante: www.blv.admin.ch/emballages
+[^30]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/564 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^31]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté sur https://fedlex.data.admin.ch/eli/oc/2022/564 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^32]: RS 817.022.104
