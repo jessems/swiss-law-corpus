@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Bedarfsgegenständeverordnung)"
 lang: "de"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20201201/de/xml/fedlex-data-admin-ch-eli-cc-2017-164-20201201-de-xml-1.xml"
+version: "2022-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20221015/de/xml/fedlex-data-admin-ch-eli-cc-2017-164-20221015-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über Materialien und Gegenstände, die dazu bestimmt sind
 
 (Bedarfsgegenständeverordnung)
 
-vom 16. Dezember 2016 (Stand am 1. Dezember 2020)
+vom 16. Dezember 2016 (Stand am 15. Oktober 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -181,7 +181,7 @@ In Abweichung von Absatz 1 dürfen Zusatzstoffe, die gemäss der Zusatzstoffvero
 
 <sup>1</sup>
 
-Kunststoffschichten, die nicht unmittelbar in Berührung mit Lebensmitteln kommen und durch eine funktionelle Barriere vom Lebensmittel getrennt sind,:
+Kunststoffschichten, die nicht unmittelbar in Berührung mit Lebensmitteln kommen und durch eine funktionelle Barriere vom Lebensmittel getrennt sind:
 
 - a. brauchen den in diesem Abschnitt festgelegten Beschränkungen und Spezifikationen nicht zu entsprechen; oder
 - b. dürfen aus Stoffen hergestellt sein, die nicht in Anhang 2 aufgeführt sind.
@@ -875,7 +875,7 @@ Das Lebensmittel ist gemäss den Zubereitungsangaben auf der Verpackung zu behan
 
 ##### 2.4.1.3 Analyse der migrierten Stoffe
 
-Die spezifische Migration wird im Lebensmittel anhand einer Analysemethode gemäss Artikel 54 der Verordnung vom 16. Dezember 2016[^29] über den Vollzug der Lebensmittelgesetzgebung (LMVV) untersucht.
+Die spezifische Migration wird im Lebensmittel anhand einer Analysemethode gemäss Artikel 46 der Verordnung vom 16. Dezember 2016[^29] über den Vollzug der Lebensmittelgesetzgebung (LMVV) untersucht.
 
 ##### 2.4.1.4 Berücksichtigung von Stoffen aus anderen Quellen
 
@@ -976,7 +976,7 @@ Bei Stoffen, für die der spezifische Migrationsgrenzwert in Anhang 2 Tabelle 1 
 
 ##### 2.4.2.1.7Analyse der migrierenden Stoffe
 
-Am Ende der vorgeschriebenen Berührungsdauer wird die spezifische Migration im Lebensmittel oder Lebensmittelsimulans unter Verwendung einer Analysemethode gemäss Artikel 54 LMVV über den Vollzug der Lebensmittelgesetzgebung untersucht.
+Am Ende der vorgeschriebenen Berührungsdauer wird die spezifische Migration im Lebensmittel oder Lebensmittelsimulans unter Verwendung einer Analysemethode gemäss Artikel 46 LMVV untersucht.
 
 ##### 2.4.2.1.8Konformitätsprüfung durch den Restgehalt je mit Lebensmitteln in Kontakt stehender Fläche (QMA)
 
@@ -1347,11 +1347,11 @@ Die in Artikel 40*b* Absatz 2 genannte Konformitätserklärung enthält folgende
 [^22]: [AS 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
 [^23]: AS 2005 6363
 [^24]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3371).
-[^25]: Die Liste der zulässigen Stoffe für die Herstellung von Kunststoffschichten für Bedarfsgegenstände aus Kunststoff und die Anforderungen an diese Stoffe werden nicht in der AS veröffentlicht (Veröffentlichung durch Verweis gemäss Art. 5 des Publikationsgesetzes vom 18. Juni 2004, SR 170.512). Sie ist beim BLV, Schwarzenburgstrasse 155, 3003 Bern, erhältlich. Sie kann auch im Internet abgerufen werden unter: www.blv.admin.ch/verpackungen
+[^25]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/564 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^26]: SR 817.022.31
 [^27]: SR 817.022.104
 [^28]: Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz; ABl. L 165 vom 30.4.2004, S. 1, zuletzt geändert durch die Durchführungsverordnung (EU) Nr. 2018/1587; ABl. L 264 vom 23.10.2018, S. 20.
 [^29]: SR 817.042
-[^30]: Die Liste der zulässigen Stoffe für die Herstellung von Bedarfsgegenständen aus Silikon und die Anforderungen an diese Stoffe werden nicht in der AS veröffentlicht (Veröffentlichung durch Verweis gemäss Art. 5 des Publikationsgesetzes vom 18. Juni 2004, SR 170.512). Sie ist beim BLV, Schwarzenburgstrasse 155, 3003 Bern, erhältlich. Sie kann auch im Internet abgerufen werden unter: www.blv.admin.ch/verpackungen
-[^31]: Die Liste der zulässigen Stoffe für die Herstellung von Verpackungstinten und die Anforderungen an diese Stoffe werden in der AS nicht veröffentlicht (Veröffentlichung durch Verweis gemäss Art. 5 des Publikationsgesetzes vom 18. Juni 2004, SR 170.512). Sie ist beim BLV, Schwarzenburgstrasse 155, 3003 Bern, erhältlich und kann im Internet abgerufen werden unter: www.blv.admin.ch/verpackungen
+[^30]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/564 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^31]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/564 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^32]: SR 817.022.104

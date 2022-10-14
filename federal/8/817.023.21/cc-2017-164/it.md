@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui materiali e gli oggetti destinati a entrare in contatto con le derrate alimentari (Ordinanza sui materiali e gli oggetti)"
 lang: "it"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20201201/it/xml/fedlex-data-admin-ch-eli-cc-2017-164-20201201-it-xml-1.xml"
+version: "2022-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20221015/it/xml/fedlex-data-admin-ch-eli-cc-2017-164-20221015-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui materiali e gli oggetti destinati a entrare in contatto
 
 (Ordinanza sui materiali e gli oggetti)
 
-del 16 dicembre 2016 (Stato 1° dicembre 2020) (Stato 1° dicembre 2020)
+del 16 dicembre 2016 (Stato 15 ottobre 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -513,7 +513,7 @@ Allegato 1
 
 # Simbolo riportato sui materiali e sugli oggetti, indicante l’uso al quale sono destinati
 
-# [Bild]
+[Bild]
 
 Allegato 2
 
@@ -547,7 +547,7 @@ Allegato 4
 
 (art. 15 cpv. 2)
 
-# Regole per la valutazione della conformità ai limiti di migrazione dei materiali e degli oggetti di plastica
+# Regole per la valutazione della conformità ai limiti di migrazione dei materiali e degli oggetti in plastica
 
 ## 1 Simulanti alimentari
 
@@ -874,7 +874,7 @@ La derrata alimentare è trattata conformemente alle istruzioni di cottura indic
 
 ##### 2.4.1.3 Analisi delle sostanze migrate
 
-La migrazione specifica è analizzata nelle derrate alimentari secondo un metodo analitico conforme alle disposizioni dell’articolo 54 dell’ordinanza del 16 dicembre 2016[^29] sull’esecuzione della legislazione sulle derrate alimentari (OELDerr).
+La migrazione specifica è analizzata nelle derrate alimentari secondo un metodo analitico conforme alle disposizioni dell’articolo 46 dell’ordinanza del 16 dicembre 2016[^29] sull’esecuzione della legislazione sulle derrate alimentari (OELDerr).
 
 ##### 2.4.1.4 Considerazione di sostanze provenienti da altre fonti
 
@@ -975,7 +975,7 @@ Il materiale o l’oggetto deve rispettare il limite di migrazione specifica gi�
 
 ##### 2.4.2.1.7Analisi delle sostanze che migrano
 
-Al termine del tempo di contatto prescritto, la migrazione specifica è analizzata nella derrata o nel simulante alimentare impiegando un metodo analitico conformemente all’articolo 54 OELDerr.
+Al termine del tempo di contatto prescritto, la migrazione specifica è analizzata nella derrata o nel simulante alimentare impiegando un metodo analitico conformemente all’articolo 46 OELDerr.
 
 ##### 2.4.2.1.8Verifica della conformità sulla base del contenuto residuo per superficie a contatto con la derrata alimentare (QMA)
 
@@ -1342,14 +1342,14 @@ La dichiarazione di conformità di cui all’articolo 40*b* capoverso 2 deve con
 [^19]: RS 813.11
 [^20]: RS 817.022.16
 [^21]: Introdotta dal n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019 (RU 2019 3371).
-[^22]: [RU 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
+[^22]: [RU 2005 6363; 2006 4989; 2008 1061, 6047; 2010 977; 2013 899]
 [^23]: RU 2005 6363
 [^24]: Introdotto dal n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019 (RU 2019 3371).
-[^25]: L’elenco non è pubblicato né nella RU, né nella RS. Può essere ottenuto presso l’USAV, Schwarzenburgstrasse 155, 3003 Berna. Può anche essere consultato su sito Internet al seguente indirizzo: www.blv.admin.ch > Oggetti d’uso > Imballaggi
+[^25]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^26]: RS 817.022.31
 [^27]: RS 817.022.104
 [^28]: Regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo ai controlli ufficiali intesi a verificare la conformità alla normativa in materia di mangimi e di alimenti e alle norme sulla salute e sul benessere degli animali, GU L 165 del 30.4.2004, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) n. 2018/1587, GU L 264 del 23.10.2018, pag. 20.
 [^29]: RS 817.042
-[^30]: L’elenco non è pubblicato né nella RU, né nella RS. Può essere ottenuto presso l’USAV, Schwarzenburgstrasse 155, 3003 Berna. Può anche essere consultato su sito Internet al seguente indirizzo: www.blv.admin.ch > Oggetti d’uso > Imballaggi
-[^31]: L’elenco delle sostanze ammesse per la fabbricazione degli inchiostri per imballaggi e requisiti in merito non sarà pubblicato nella RU (pubblicazione mediante rimando secondo l’art. 5 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali, RS 170.512). Può essere consultato presso l’USAV, Schwarzenburgstrasse 155, 3003 Berna e sul sito: www.blv.admin.ch/imballaggi
+[^30]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^31]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^32]: RS 817.022.104
