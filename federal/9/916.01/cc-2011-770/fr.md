@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20221001-fr-xml-2.xml"
+version: "2022-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20221017/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20221017-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> octobre 2022)
+du 26 octobre 2011 (État le 17 octobre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -2695,6 +2695,7 @@ Annexe 3
 | 07.4.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> avril et jusqu’au 31 décembre | <br>2000 |
 | 07.4.3 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> juillet et jusqu’au 31 décembre | **<br>1000** |
 | 07.4.4 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 22 août et jusqu’au 31 décembre | **1000** |
+| 07.4.5 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 17 octobre et jusqu’au 31 décembre | 1000 |
 | 07.5 | «Contingent de fontal» | **2624****<br>**[4] |
 | 07.6 | Autres produits laitiers | **[5]** |
 | 08 | Caséine | 697<br>**[5]** |
@@ -2735,6 +2736,7 @@ Annexe 3
 | 14.2 | Pommes de terre destinées à la transformation | **9250** |
 | 14.2.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> janvier au 30 juin 2022 | 25 000 |
 | 14.2.2 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 30 juin 2022 | **20 000** |
+| 14.2.3 | Augmentation temporaire du contingent tarifaire partiel pour 2022: du 17 octobre au 31 décembre 2022 | **15 000** |
 | 14.3 | Pommes de terre de table | **6500** |
 | 14.3.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 15 juillet 2022 | **20 000** |
 | 14.3.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: du 15 mai au 31 juillet 2022 | **5000** |
