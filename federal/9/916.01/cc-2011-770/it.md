@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20221001-it-xml-2.xml"
+version: "2022-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20221017/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20221017-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° ottobre 2022)
+del 26 ottobre 2011 (Stato 17 ottobre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -2706,6 +2706,7 @@ Allegato 3
 | 07.4.2 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 1° aprile fino al 31 dicembre 2022 | <br>2000 |
 | 07.4.3 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 1° luglio fino al 31 dicembre 2022 | <br>1000 |
 | 07.4.4 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 22 agosto fino al 31 dicembre 2022 | <br>1000 |
+| 07.4.5 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 17 ottobre fino al 31 dicembre | 1000 |
 | 07.5 | «Contingente Fontal» | **2624** |
 | 07.6 | Altri latticini | **[5]** |
 | 08 | Caseina | 697<br>**[5]** |
@@ -2749,6 +2750,7 @@ Allegato 3
 | 14.2 | Patate destinate alla valorizzazione | **9250** |
 | 14.2.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° gennaio al 30 giugno 2022 | **25 000** |
 | 14.2.2 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 1° marzo al 30 giugno 2022 | **20 000** |
+| 14.2.3 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 17 ottobre al 31 dicembre 2022 | **15 000** |
 | 14.3 | Patate da tavola | **6500** |
 | 14.3.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° marzo al 15 luglio 2022 | **20 000** |
 | 14.3.2 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 15 maggio al 31 luglio 2022 | 5000 |
