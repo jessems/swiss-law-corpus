@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20221001-de-xml-2.xml"
+version: "2022-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20221017/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20221017-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Oktober 2022)
+vom 26. Oktober 2011 (Stand am 17. Oktober 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -2722,6 +2722,7 @@ Anhang 3
 | 07.4.2 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. April bis 31. Dezember 2022 | <br>2000 |
 | 07.4.3 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. Juli bis 31. Dezember 2022 | **1000** |
 | 07.4.4 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 22. August bis 31. Dezember 2022 | 1000 |
+| 07.4.5 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 17. Oktober bis 31. Dezember 2022 | 1000 |
 | 07.5 | «Fontalkontingent» | **2624** |
 |  |  | [4] |
 | 07.6 | Übrige Milchprodukte | **[5]** |
@@ -2761,6 +2762,7 @@ Anhang 3
 | 14.2 | Veredelungskartoffeln | **9250** |
 | 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 30. Juni 2022 | 25 000 |
 | 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 30. Juni 2022 | **20 000** |
+| 14.2.3 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 17. Oktober bis 31. Dezember 2022 | **15 000** |
 | 14.3 | Speisekartoffeln | **6500** |
 | 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 15. Juli 2022 | **20 000** |
 | 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 15. Mai bis 31. Juli 2022 | **5000** |
