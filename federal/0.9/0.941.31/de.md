@@ -4,8 +4,8 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Übereinkommen vom 15. November 1972 betreffend die Prüfung und Bezeichnung von Edelmetallwaren (mit Anhängen)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20190101/de/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20190101-de-xml-1.xml"
+version: "2022-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20221018/de/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20221018-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -29,7 +29,7 @@ Revidiert in Genf am 9. Januar 2001
 
 In Kraft getreten für die Schweiz am 27. Februar 2010[^3]
 
-(Stand am 1. Januar 2019)
+(Stand am 18. Oktober 2022)
 
 *Präambel*
 
@@ -397,7 +397,7 @@ Besteht eine Ware aus Teilen, die mit Scharnieren verbunden oder leicht trennbar
 - 5.9.1 Bei Mehrmetallwaren werden die in Absatz 5.1.2 erwähnten Zeichen auf dem Edelmetallteil angebracht. Auf dem metallischen Teil wird im Einklang mit Anhang I Absatz 2.6 des Übereinkommens die Bezeichnung «METAL» (oder eine gleichwertige Bezeichnung) angebracht.
 - 5.9.2 Über weitere Einzelheiten oder Ausnahmen entscheidet der Ständige Ausschuss.
 
-Geltungsbereich am 4. Dezember 2018
+Geltungsbereich am 18. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -415,6 +415,7 @@ Geltungsbereich am 4. Dezember 2018
 | Portugal | 6. Juli | 1982 | 6. September | 1982 |
 | Schweden | 27. Februar | 1975 | 27. Juni | 1975 |
 | Schweiz | 1. April | 1974 | 27. Juni | 1975 |
+| Serbien | 24. März | 2020 B | 24. Juni | 2020 |
 | Slowakei | 6. Februar | 2007 B | 6. Mai | 2007 |
 | Slowenien | 5. Dezember | 2008 B | 5. März | 2009 |
 | Tschechische Republik | 2. August | 1994 B | 2. November | 1994 |
