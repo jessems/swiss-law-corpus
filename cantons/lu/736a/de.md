@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2022-09-20"
-source: "https://www.lexfind.ch/tolv/221609/de"
+version: "2022-10-18"
+source: "https://www.lexfind.ch/tolv/222697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 20. September 2022)
+vom 4. Juli 2017 (Stand 18. Oktober 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -96,6 +96,7 @@ Ettiswil *
 Buttisholz *
 Dierikon *
 Roggliswil *
+Dagmersellen *
 
 4. März 2018
 9. März 2018
@@ -114,6 +115,7 @@ Roggliswil *
 13. Juni 2021
 13. Dezember 2021
 15. Februar 2022
+17. Februar 2022
 
 3. Juli 2018
 19. März 2019
@@ -132,6 +134,7 @@ Roggliswil *
 31. Mai 2022
 17. Juni 2022
 20. September 2022
+18. Oktober 2022
 
 Nr. 736a
 
@@ -186,6 +189,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Dierikon"
 Ziff. 1 Abs. 1, Tabelle,
 "Roggliswil"
+Ziff. 1 Abs. 1, Tabelle,
+"Dagmersellen"
 
 21.11.2017
 
@@ -332,6 +337,14 @@ G 2022-036
 eingefügt
 
 G 2022-050
+
+18.10.2022
+
+18.10.2022
+
+eingefügt
+
+G 2022-059
 
 4
 
@@ -488,6 +501,14 @@ G 2022-036
 
 20.09.2022
 
+eingefügt
+
+G 2022-050
+
+18.10.2022
+
+18.10.2022
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -524,6 +545,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Dierikon"
 Ziff. 1 Abs. 1, Tabelle,
 "Roggliswil"
+Ziff. 1 Abs. 1, Tabelle,
+"Dagmersellen"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -531,4 +554,4 @@ G 2017-103
 
 eingefügt
 
-G 2022-050
+G 2022-059
