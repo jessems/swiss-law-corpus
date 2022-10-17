@@ -4,8 +4,8 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Convenzione del 15 novembre 1972 concernente il controllo e la punzonatura di lavori in metallo prezioso (con All.)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20190101/it/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20190101-it-xml-1.xml"
+version: "2022-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20221018/it/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20221018-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,19 +17,11 @@ Traduzione
 
 Convenzione<br>concernente il controllo e la punzonatura di lavori<br>in metallo prezioso
 
-Conclusa a Vienna il 15 novembre 1972
+Conclusa a Vienna il 15 novembre 1972<br>Approvata dall’Assemblea federale il 29 novembre 1973[^1]<br>Ratificata dalla Svizzera con strumento depositato il 1° aprile 1974[^2]
 
-Approvata dall’Assemblea federale il 29 novembre 1973[^1]
+Entrata in vigore per la Svizzera il 27 giugno 1975<br>Emendata a Ginevra il 9 gennaio 2001<br>Entrata in vigore il 27 febbraio 2010
 
-Ratificata dalla Svizzera con strumento depositato il 1° aprile 1974[^2]
-
-Entrata in vigore per la Svizzera il 27 giugno 1975
-
-Emendata a Ginevra il 9 gennaio 2001
-
-Entrata in vigore il 27 febbraio 2010
-
-(Stato 1° gennaio 2019)
+(Stato 18 ottobre 2022)
 
 *Preambolo*
 
@@ -397,7 +389,7 @@ Se un lavoro è composto da parti articolate o facilmente separabili, i punzoni 
 - 5.9.1 I punzoni citati al punto 5.1.2 sono apposti sulla parte in metallo prezioso di un lavoro plurimetallici. Il punzone «METAL» (o equivalente) è apposto sulla parte metallica in conformità con il punto 2.6 dell’allegato I della Convenzione.
 - 5.9.2 Il Comitato permanente può decidere altri dettagli o eccezioni.
 
-Campo d’applicazione il 4 dicembre 2018
+Campo d’applicazione il 18 ottobre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -416,6 +408,7 @@ Campo d’applicazione il 4 dicembre 2018
 | Polonia | 22 agosto | 2005 A | 22 novembre | 2005 |
 | Portogallo | 6 luglio | 1982 | 6 settembre | 1982 |
 | Regno Unito | 1° aprile | 1976 | 1° giugno | 1976 |
+| Serbia | 24 marzo | 2020 A | 24 giugno | 2020 |
 | Slovacchia | 6 febbraio | 2007 A | 6 maggio | 2007 |
 | Slovenia | 5 dicembre | 2008 A | 5 marzo | 2009 |
 | Svezia | 27 febbraio | 1975 | 27 giugno | 1975 |

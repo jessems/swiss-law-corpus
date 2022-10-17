@@ -4,8 +4,8 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Convention du 15 novembre 1972 sur le contrôle et le poinçonnement des ouvrages en métaux précieux (avec annexes)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20190101-fr-xml-1.xml"
+version: "2022-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20221018/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20221018-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -29,7 +29,7 @@ Amendée à Genève le 9 janvier 2001[^2]
 
 Entrée en vigueur le 27 février 2010
 
-(Etat le 1<sup>er</sup> janvier 2019)
+(État le 18 octobre 2022)
 
 *Préambule*
 
@@ -397,7 +397,7 @@ Si un ouvrage est composé de parties articulées ou facilement séparables, les
 - 5.9.1 Les poinçons mentionnés au par. 5.1.2 sont apposés sur la partie en métal précieux d’un ouvrage multimétal. Le poinçon «METAL» (ou équivalent) est apposé sur la partie métallique en accord avec le par. 2.6 de l’Annexe I de la Convention.
 - 5.9.2 Le Comité permanent peut décider d’autres détails ou exceptions.
 
-Champ d’application le 4 décembre 2018
+Champ d’application le 18 octobre 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -417,6 +417,7 @@ Champ d’application le 4 décembre 2018
 | Portugal | 6 juillet | 1982 | 6 septembre | 1982 |
 | République tchèque | 2 août | 1994 A | 2 novembre | 1994 |
 | Royaume-Uni | 1<sup>er</sup> avril | 1976 | 1<sup>er</sup> juin | 1976 |
+| Serbie | 24 mars | 2020 A | 24 juin | 2020 |
 | Slovaquie | 6 février | 2007 A | 6 mai | 2007 |
 | Slovénie | 5 décembre | 2008 A | 5 mars | 2009 |
 | Suède | 27 février | 1975 | 27 juin | 1975 |
