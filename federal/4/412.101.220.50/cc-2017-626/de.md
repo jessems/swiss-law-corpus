@@ -4,8 +4,8 @@ sr: "412.101.220.50"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/626"
 title: "Verordnung des SBFI vom 12. Oktober 2017 über die berufliche Grundbildung. Automobil-Fachfrau/Automobil-Fachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-626-20180101-de-xml-1.xml"
+version: "2022-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20221019/de/xml/fedlex-data-admin-ch-eli-cc-2017-626-20221019-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung<br>Automobil-Fachfrau/Automobil-Fachmann<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 12. Oktober 2017 (Stand am 1. Januar 2018)
+vom 12. Oktober 2017 (Stand am 19. Oktober 2022)
 
 | 46324 | Automobil-Fachfrau EFZ/Automobil-Fachmann EFZ Mécanicienne en maintenance d’automobiles CFC/<br>Mécanicien en maintenance d’automobiles CFC Meccanica/Meccanico di manutenzione per automobili AFC |
 |---|---|
@@ -344,7 +344,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^9]
 
 ###### Art. 21 Qualifikationen ausserhalb eines geregelten Bildungsganges (Spezialfall)
 
@@ -424,7 +424,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 20. Dezember 2006[^9] über die berufliche Grundbildung Automobil-Fachfrau/Automobil-Fachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 20. Dezember 2006[^10] über die berufliche Grundbildung Automobil-Fachfrau/Automobil-Fachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -448,4 +448,5 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^6]: Bildungsplan vom 12. Okt. 2017 zur Verordnung des SBFI über die berufliche Grundbildung für Automobil-Fachfrau/Automobil-Fachmann mit eidgenössischem Fähigkeitszeugnis (EFZ), zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe von A–Z.
 [^7]: SR 814.812.38
 [^8]: SR 412.101.241
-[^9]: [AS 2007 723]
+[^9]: Die Berichtigung vom 19. Okt. 2022 betrifft nur den französischen Text (AS 2022 593).
+[^10]: [AS 2007 723]
