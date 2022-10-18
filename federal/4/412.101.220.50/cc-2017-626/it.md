@@ -4,18 +4,16 @@ sr: "412.101.220.50"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/626"
 title: "Ordinanza della SEFRI sulla formazione del 12 ottobre 2017 professionale di base. Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-626-20180101-it-xml-1.xml"
+version: "2022-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20221019/it/xml/fedlex-data-admin-ch-eli-cc-2017-626-20221019-it-xml-3.xml"
 format: "akn"
 ---
 
 412.101.220.50
 
-Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Meccanica di manutenzione per automobili/ <br>Meccanico di manutenzione per automobili
+Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Meccanica di manutenzione per automobili/ <br>Meccanico di manutenzione per automobili<br>con attestato federale di capacità (AFC)
 
-con attestato federale di capacità (AFC)
-
-del 12 ottobre 2017 (Stato 1° gennaio 2018)
+del 12 ottobre 2017 (Stato 19 ottobre 2022)
 
 | 46324 | Meccanica/Meccanico di manutenzione per automobili AFC Automobil-Fachfrau EFZ/Automobil-Fachmann EFZ Mécanicienne en maintenance d’automobiles CFC/<br>Mécanicien en maintenance d’automobiles CFC |
 |---|---|
@@ -346,7 +344,7 @@ Per il calcolo della nota complessiva valgono le note sottoelencate con la ponde
 
 <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento delle conoscenze professionali, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento delle conoscenze professionali, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.
 
-<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.
+<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^9]
 
 ###### Art. 21 Qualifiche acquisite al di fuori di un ciclo di formazione regolamentato (caso particolare)
 
@@ -427,7 +425,7 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 20 dicembre 2006[^9] sulla formazione professionale di base Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 20 dicembre 2006[^10] sulla formazione professionale di base Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -451,4 +449,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^6]: Il piano di formazione del 12 ott. 2017 relativo all’O della SEFRI sulla formazione professionale di base Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch/bvz/index.html?lang=it > Professione A–Z.
 [^7]: RS 814.812.38
 [^8]: RS 412.101.241
-[^9]: [RU 2007 723]
+[^9]: La correzione del 19 ott. 2022 concerne soltanto il testo francese (RU 2022 593).
+[^10]: [RU 2007 723]
