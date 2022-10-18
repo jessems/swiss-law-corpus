@@ -4,8 +4,8 @@ sr: "412.101.220.50"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/626"
 title: "Ordonnance du SEFRI du 12 octobre 2017 sur la formation professionnelle initiale de mécanicienne en maintenance d'automobiles/mécanicien en maintenance d'automobiles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-626-20180101-fr-xml-1.xml"
+version: "2022-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20221019/fr/xml/fedlex-data-admin-ch-eli-cc-2017-626-20221019-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>de mécanicienne en maintenance d’automobiles/<br>mécanicien en maintenance d’automobiles <br>avec certificat fédéral de capacité (CFC)<sup>*</sup>
 
-du 12 octobre 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 12 octobre 2017 (État le 19 octobre 2022)
 
 | 46324 | Mécanicienne en maintenance d’automobiles CFC/<br>Mécanicien en maintenance d’automobiles CFC Automobil-Fachfrau EFZ/Automobil-Fachmann EFZ Meccanica/Meccanico di manutenzione per automobili AFC |
 |---|---|
@@ -344,7 +344,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^9]
 
 ###### Art. 21 Qualifications acquises hors du cadre d’une filière de formation réglementée (cas particulier)
 
@@ -424,7 +424,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -440,7 +440,7 @@ L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
-[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS 412.10
+[^1]: *Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 814.81
@@ -448,4 +448,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^6]: Plan de formation du 12 oct. 2017 relatif à l’O du SEFRI sur la formation professionnelle initiale de mécanicienne en maintenance d’automobiles/ mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC) disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
 [^7]: RS 814.812.38
 [^8]: RS 412.101.241
-[^9]: [RO 2007 723]
+[^9]: Erratum du 19 oct. 2022 (RO 2022 593).
+[^10]: [RO 2007 723]
