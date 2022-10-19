@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Convenzione del 14 luglio 1967 istitutiva dell'Organizzazione Mondiale della proprietà Intellettuale"
 lang: "it"
-version: "2019-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20190626/it/xml/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20190626-it-xml-1.xml"
+version: "2022-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20221020/it/xml/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20221020-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **1970** 603; FF **1968** II 905
 
-Il testo ufficiale italiano è stato stabilito in virtù dell’articolo 20 (2)*[^1]*
+Il testo ufficiale italiano è stato stabilito in virtù dell’articolo 20 (2)
 
 Convenzione<br>istitutiva dell’Organizzazione Mondiale<br>della Proprietà Intellettuale
 
-Conchiusa a Stoccolma il 14 luglio 1967<br>Approvata dall’Assemblea federale il 2 dicembre 1969[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970<br>Entrata in vigore per la Svizzera il 26 aprile 1970
+Conchiusa a Stoccolma il 14 luglio 1967<br>Approvata dall’Assemblea federale il 2 dicembre 1969[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970<br>Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 26 giugno 2019) (Stato 26 giugno 2019)
+(Stato 20 ottobre 2022)
 
 Le Parti Contraenti,
 
@@ -41,8 +41,8 @@ Ai sensi della presente Convenzione, si deve intendere per:
 
 - i) «Organizzazione», l’Organizzazione Mondiale della Proprietà Intellettuale (OMPI);
 - ii) «Ufficio internazionale», l’Ufficio internazionale della proprietà intellettuale;
-- iii) «Convenzione di Parigi», la Convenzione per la protezione della proprietà industriale, firmata il 20 marzo 1883[^3], compreso ciascuno dei suoi Atti riveduti[^4];
-- iv) «Convenzione di Berna», la Convenzione per la protezione delle opere letterarie e artistiche, firmata il 9 settembre 1886[^5], compreso ciascuno dei suoi Atti riveduti[^6];
+- iii) «Convenzione di Parigi», la Convenzione per la protezione della proprietà industriale, firmata il 20 marzo 1883[^2], compreso ciascuno dei suoi Atti riveduti[^3];
+- iv) «Convenzione di Berna», la Convenzione per la protezione delle opere letterarie e artistiche, firmata il 9 settembre 1886[^4], compreso ciascuno dei suoi Atti riveduti[^5];
 - v) «Unione di Parigi», l’Unione internazionale creata dalla Convenzione di Parigi;
 - vi) «Unione di Berna», l’Unione internazionale creata dalla Convenzione di Berna;
 - vii) «Unioni», l’Unione di Parigi, le Unioni particolari e gli Accordi particolari stabiliti in relazione alla medesima, l’Unione di Berna, come anche ogni altro impegno internazionale tendente a promuovere la protezione della proprietà intellettuale la cui amministrazione sia curata dall’Organizzazione giusta l’articolo 4.iii);
@@ -83,7 +83,7 @@ Al fine di conseguire lo scopo definito nell’articolo 3, l’Organizzazione, m
 
 2) Può parimente diventare membro dell’Organizzazione qualsiasi Stato che non sia membro di una Unione, purché:
 
-- i) sia membro dell’Organizzazione delle Nazioni Unite, di una delle Istituzioni specializzate connesse alla medesima o dell’Agenzia internazionale dell’Energia atomica, o partecipi allo Statuto della Corte internazionale di Giustizia[^7], oppure
+- i) sia membro dell’Organizzazione delle Nazioni Unite, di una delle Istituzioni specializzate connesse alla medesima o dell’Agenzia internazionale dell’Energia atomica, o partecipi allo Statuto della Corte internazionale di Giustizia[^6], oppure
 - ii) sia invitato dall’Assemblea generale a partecipare alla presente Convenzione.
 
 ###### Art. 6 Assemblea generale
@@ -97,7 +97,7 @@ Al fine di conseguire lo scopo definito nell’articolo 3, l’Organizzazione, m
 - i) nomina il Direttore generale su proposta del Comitato di coordinamento;
 - ii) esamina e approva le relazioni del Direttore generale concernenti l’Organizzazione e gli impartisce le necessarie direttive;
 - iii) esamina e approva le relazioni e le attività del Comitato di coordinamento e gli impartisce direttive;
-- iv) adotta il bilancio preventivo biennale[^8] delle spese comuni alle Unioni;
+- iv) adotta il bilancio preventivo biennale[^7] delle spese comuni alle Unioni;
 - v) approva le disposizioni proposte dal Direttore generale per l’amministrazione relativa all’attuazione degli impegni internazionali contemplati nell’articolo 4.iii);
 - vi) adotta il regolamento finanziario dell’Organizzazione;
 - vii) determina le lingue di lavoro della Segreteria, tenendo presente la prassi delle Nazioni Unite;
@@ -109,11 +109,11 @@ Al fine di conseguire lo scopo definito nell’articolo 3, l’Organizzazione, m
 - c) Nonostante le disposizioni del comma b), qualora il numero degli Stati rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo degli Stati membri dell’Assemblea generale, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea generale, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni seguenti: L’Ufficio internazionale comunica dette risoluzioni agli Stati membri dell’Assemblea generale che non erano rappresentati, invitandoli a esprimere per iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro astensione. Se, allo scadere del termine, il numero degli Stati che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero degli Stati mancanti per il conseguimento del quorum durante la sessione, le dette risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
 - d) Riservate le disposizioni dei commi e) ed f), l’Assemblea generale decide con la maggioranza dei due terzi dei voti espressi.
 - e) L’accettazione delle disposizioni per l’amministrazione relativa all’attuazione degli impegni internazionali contemplati nell’articolo 4.iii) richiede la maggioranza dei tre quarti dei voti espressi.
-- f) L’approvazione di un accordo con l’Organizzazione delle Nazioni Unite conformemente alle disposizioni degli articoli 57 e 63 della Carta delle Nazioni Unite[^9] richiede la maggioranza dei nove decimi dei voti espressi.
+- f) L’approvazione di un accordo con l’Organizzazione delle Nazioni Unite conformemente alle disposizioni degli articoli 57 e 63 della Carta delle Nazioni Unite[^8] richiede la maggioranza dei nove decimi dei voti espressi.
 - g) La nomina del Direttore generale (alinea 2)i), l’approvazione delle disposizioni proposte dal Direttore generale per l’amministrazione relativa all’attuazione degli impegni internazionali (alinea 2)v) e il trasferimento della sede (articolo 10) richiedono la maggioranza prevista, non solo nell’Assemblea generale, bensì anche nell’Assemblea dell’Unione di Parigi e nell’Assemblea dell’Unione di Berna.
 - h) L’astensione non è considerata voto.
 - i) Un delegato può rappresentare un solo Stato e votare soltanto a nome di esso.
-- 4) a) L’Assemblea generale si riunisce una volta ogni due[^10] anni in sessione ordinaria; essa è convocata dal Direttore generale.
+- 4) a) L’Assemblea generale si riunisce una volta ogni due[^9] anni in sessione ordinaria; essa è convocata dal Direttore generale.
 - b) L’Assemblea generale è convocata in sessione straordinaria dal Direttore generale, a richiesta del Comitato di coordinamento o d’un quarto degli Stati membri dell’Assemblea generale.
 - c) Le riunioni hanno luogo nella sede dell’Organizzazione.
 
@@ -130,8 +130,8 @@ Al fine di conseguire lo scopo definito nell’articolo 3, l’Organizzazione, m
 2) La Conferenza:
 
 - i) discute le questioni d’interesse generale nel campo della proprietà intellettuale e può adottare raccomandazioni concernenti tali questioni, sempre rispettando la competenza e l’autonomia delle Unioni;
-- ii) adotta il bilancio preventivo biennale[^11] della Conferenza;
-- iii) stabilisce, nei limiti di detto preventivo, il programma biennale[^12] d’assistenza tecnico‑giuridica;
+- ii) adotta il bilancio preventivo biennale[^10] della Conferenza;
+- iii) stabilisce, nei limiti di detto preventivo, il programma biennale[^11] d’assistenza tecnico‑giuridica;
 - iv) adotta le modificazioni alla presente Convenzione secondo la procedura definita nell’articolo 17;
 - v) decide quali Stati non membri dell’Organizzazione, quali organizzazioni intergovernative e quali organizzazioni internazionali non governative possono essere ammessi alle sue riunioni come osservatori;
 - vi) svolge qualsiasi altro compito utile nel quadro della presente Convenzione.
@@ -160,7 +160,7 @@ Al fine di conseguire lo scopo definito nell’articolo 3, l’Organizzazione, m
 - i) dà parere agli organi delle Unioni, all’Assemblea generale, alla Conferenza e al Direttore generale su tutte le questioni amministrative e finanziarie e su qualsiasi altra questione d’interesse comune sia a due o più Unioni, sia a una o più Unioni e all’Organizzazione, in particolare sul preventivo delle spese comuni alle Unioni;
 - ii) prepara il progetto d’ordine del giorno dell’Assemblea generale;
 - iii) prepara il progetto d’ordine dei giorno e i progetti di programma e di preventivo della Conferenza;
-- iv) ...[^13]
+- iv) ...[^12]
 - v) allo scadere delle funzioni del Direttore generale, o qualora l’ufficio divenga vacante, propone un candidato all’Assemblea generale; se l’Assemblea generale non nomina il candidato presentato, il Comitato di coordinamento ne presenta un secondo e la procedura continua fino a che l’Assemblea abbia nominato un candidato;
 - vi) qualora l’ufficio di Direttore generale divenga vacante tra una sessione e l’altra dell’Assemblea generale, nomina un Direttore generale interinale per il periodo precedente l’entrata in funzione del nuovo Direttore generale;
 - vii) svolge gli altri compiti che gli sono attribuiti nel quadro della presente Convenzione.
@@ -272,7 +272,7 @@ Classe C 1
 - ii) la loro firma con riserva di ratifica e susseguente deposito dello strumento di ratifica, o
 - iii) il deposito d’uno strumento d’adesione.
 
-2) Per divenire partecipi della presente Convenzione, nonostante qualsiasi diversa disposizione della stessa, uno Stato partecipante alla Convenzione di Parigi, alla Convenzione di Berna, o a entrambe, deve accedere simultaneamente o aver già acceduto, mediante ratifica o adesione, <br>sia all’Atto di Stoccolma della Convenzione di Parigi[^14] nel suo complesso o con la sola limitazione prevista nell’articolo 20.1) b) i) di detto Atto, <br>sia all’Atto di Stoccolma della Convenzione di Berna[^15] nel suo complesso o con la sola limitazione prevista nell’articolo 28.1) b) i) di detto Atto.
+2) Per divenire partecipi della presente Convenzione, nonostante qualsiasi diversa disposizione della stessa, uno Stato partecipante alla Convenzione di Parigi, alla Convenzione di Berna, o a entrambe, deve accedere simultaneamente o aver già acceduto, mediante ratifica o adesione, <br>sia all’Atto di Stoccolma della Convenzione di Parigi[^13] nel suo complesso o con la sola limitazione prevista nell’articolo 20.1) b) i) di detto Atto, <br>sia all’Atto di Stoccolma della Convenzione di Berna[^14] nel suo complesso o con la sola limitazione prevista nell’articolo 28.1) b) i) di detto Atto.
 
 3) Gli strumenti di ratifica o di adesione vanno depositati presso il Direttore generale.
 
@@ -338,7 +338,7 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 giugno 2019
+Campo d’applicazione il 20 ottobre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -465,6 +465,7 @@ Campo d’applicazione il 26 giugno 2019
 | Mozambico | 23 settembre | 1996 A | 23 dicembre | 1996 |
 | Myanmar | 15 febbraio | 2001 A | 15 maggio | 2001 |
 | Namibia | 23 settembre | 1991 A | 23 dicembre | 1991 |
+| Nauru | 11 febbraio | 2020 A | 11 maggio | 2020 |
 | Nepal | 4 novembre | 1996 A | 4 febbraio | 1997 |
 | Nicaragua | 5 febbraio | 1985 A | 5 maggio | 1985 |
 | Niger | 18 febbraio | 1975 | 18 maggio | 1975 |
@@ -536,24 +537,23 @@ Campo d’applicazione il 26 giugno 2019
 | Vanuatu | 2 dicembre | 2011 A | 2 marzo | 2012 |
 | Venezuela | 23 agosto | 1984 A | 23 novembre | 1984 |
 | Vietnam | 7 aprile | 1981 S | 2 luglio | 1976 |
-| Yemen<sup>a</sup> |  |  | 22 maggio | 1990 |
+| Yemen <sup>a</sup> |  |  | 22 maggio | 1990 |
 | Zambia | 14 febbraio | 1977 A | 14 maggio | 1977 |
 | Zimbabwe | 29 settembre | 1981 A | 29 dicembre | 1981 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Yemen (Sanaa) aveva aderito alla Conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989. Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato: «Yemen». |  |  |  |  |
+| <sup>a</sup> Yemen (Sanaa) aveva aderito alla Conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989. Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato: «Yemen». |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: Art. 1 n. 1 del DF del 2 dic. 1969 (RU 1970 601).
-[^3]: [RU 7 517, 16 365, 19 213; CS 11 929]
-[^4]: RS 0.232.01/.04
-[^5]: [RU 10 219, 16 632]
-[^6]: RS 0.231.12/.15
-[^7]: RS 0.193.501
-[^8]: Nuovo termine giusta la mod. in vigore dal 1° giu. 1984 (RU 1984 823 1452).
-[^9]: RS 0.120
+[^1]: Art. 1 n. 1 del DF del 2 dic. 1969 (RU 1970 601).
+[^2]: [RU 7 517, 16 365, 19 213; CS 11 929]
+[^3]: RS 0.232.01/.04
+[^4]: [RU 10 219, 16 632]
+[^5]: RS 0.231.12/.15
+[^6]: RS 0.193.501
+[^7]: Nuovo termine giusta la mod. in vigore dal 1° giu. 1984 (RU 1984 823 1452).
+[^8]: RS 0.120
+[^9]: Nuovo termine giusta la mod., in vigore dal 1° giu. 1984 (RU 1984 823 1452).
 [^10]: Nuovo termine giusta la mod., in vigore dal 1° giu. 1984 (RU 1984 823 1452).
 [^11]: Nuovo termine giusta la mod., in vigore dal 1° giu. 1984 (RU 1984 823 1452).
-[^12]: Nuovo termine giusta la mod., in vigore dal 1° giu. 1984 (RU 1984 823 1452).
-[^13]: Testo abrogato dalla la mod., con effetto dal 1° giu. 1984 (RU 1984 823).
-[^14]: RS 0.232.04
-[^15]: RS 0.231.14
+[^12]: Testo abrogato dalla la mod., con effetto dal 1° giu. 1984 (RU 1984 823).
+[^13]: RS 0.232.04
+[^14]: RS 0.231.14
