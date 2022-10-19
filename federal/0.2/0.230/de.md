@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Übereinkommen vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum"
 lang: "de"
-version: "2019-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20190626/de/xml/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20190626-de-xml-1.xml"
+version: "2022-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20221020/de/xml/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20221020-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Amtlicher deutscher Text gemäss Artikel 20 Absatz 2
 
 Abgeschlossen in Stockholm am 14. Juli 1967 <br>Von der Bundesversammlung genehmigt am 2. Dezember 1969[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970 <br>In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 26. Juni 2019)
+(Stand am 20. Oktober 2022)
 
 Die Vertragsparteien –
 
@@ -46,7 +46,8 @@ Im Sinn dieses Übereinkommens bedeutet:
 - v) «Pariser Verband» der durch die Pariser Verbandsübereinkunft errichtete internationale Verband;
 - vi) «Berner Verband» der durch die Berner Übereinkunft errichtete internationale Verband;
 - vii) «Verbände» der Pariser Verband, die im Rahmen dieses Verbandes errichteten besonderen Verbände und Sonderabkommen, der Berner Verband sowie jede andere internationale Vereinbarung zur Förderung des Schutzes des geistigen Eigentums, deren Verwaltung durch die Organisation nach Artikel 4 Ziffer iii) übernommen wird;
-- viii) «geistiges Eigentum» die Rechte betreffend
+- viii)
+  «geistiges Eigentum» die Rechte betreffend:
   - – die Werke der Literatur, Kunst und Wissenschaft,
   - – die Leistungen der ausübenden Künstler, die Tonträger und Funksendungen,
   - – die Erfindungen auf allen Gebieten der menschlichen Tätigkeit,
@@ -58,7 +59,7 @@ Im Sinn dieses Übereinkommens bedeutet:
 
 ###### Art. 3 Zweck der Organisation
 
-Zweck der Organisation ist es,
+Zweck der Organisation ist es:
 
 - i) den Schutz des geistigen Eigentums durch Zusammenarbeit der Staaten weltweit zu fördern, gegebenenfalls im Zusammenwirken mit jeder anderen internationalen Organisation,
 - ii) die verwaltungsmässige Zusammenarbeit zwischen den Verbänden zu gewährleisten.
@@ -80,19 +81,18 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 
 1) Mitglied der Organisation kann jeder Staat werden, der Mitglied eines der in Artikel 2 Ziffer vii) bezeichneten Verbände ist.
 
-2) Mitglied der Organisation kann ferner jeder Staat werden, der nicht Mitglied eines der Verbände ist, sofern er
+2) Mitglied der Organisation kann ferner jeder Staat werden, der nicht Mitglied eines der Verbände ist, sofern er:
 
-- i) Mitglied der Vereinten Nationen, einer der mit den Vereinten Nationen in Beziehung gebrachten Sonderorganisationen oder der Internationalen Atomenergie-Organisation oder Vertragspartei des Statuts des Internationalen Gerichtshofes[^6] ist oder
+- i) Mitglied der Vereinten Nationen, einer der mit den Vereinten Nationen in Beziehung gebrachten Sonderorganisationen oder der Internationalen Atomenergie-Organisation oder Vertragspartei des Statuts des Internationalen Gerichtshofes[^6] ist, oder
 - ii) von der Generalversammlung eingeladen wird, Vertragspartei dieses Übereinkommens zu werden.
 
 ###### Art. 6 Generalversammlung
 
-- [tab] 1)
-- a) Es wird eine Generalversammlung gebildet, bestehend aus den Vertragsstaaten dieses Übereinkommens, die Mitglied mindestens eines der Verbände sind.
+- 1) a) Es wird eine Generalversammlung gebildet, bestehend aus den Vertragsstaaten dieses Übereinkommens, die Mitglied mindestens eines der Verbände sind.
 - b) Die Regierung jedes Staates wird durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
 - c) Die Kosten jeder Delegation werden von der Regierung getragen, die sie entsandt hat.
 
-2) Die Generalversammlung
+2) Die Generalversammlung;
 
 - i) ernennt den Generaldirektor auf Vorschlag des Koordinierungsausschusses;
 - ii) prüft und billigt die Berichte des Generaldirektors betreffend die Organisation und erteilt ihm alle erforderlichen Weisungen;
@@ -104,8 +104,7 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 - viii) lädt die in Artikel 5 Absatz 2) Ziffer ii) bezeichneten Staaten ein, Vertragspartei dieses Übereinkommens zu werden;
 - ix) bestimmt, welche Nichtmitgliedstaaten der Organisation, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 - x) nimmt alle anderen im Rahmen dieses Übereinkommens zweckdienlichen Aufgaben wahr.
-- [tab] 3)
-- a) Jeder Staat, gleichgültig ob er Mitglied eines oder mehrerer Verbände ist, verfügt in der Generalversammlung über eine Stimme.
+- 3) a) Jeder Staat, gleichgültig ob er Mitglied eines oder mehrerer Verbände ist, verfügt in der Generalversammlung über eine Stimme.
 - b) Die Hälfte der Mitgliedstaaten der Generalversammlung bildet das Quorum (die für die Beschlussfähigkeit erforderliche Mindestzahl).
 - c) Ungeachtet des Buchstabens b) kann die Generalversammlung Beschlüsse fassen, wenn während einer Tagung die Zahl der vertretenen Staaten zwar weniger als die Hälfte, aber mindestens ein Drittel der Mitgliedstaaten der Generalversammlung beträgt; jedoch werden diese Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Generalversammlung nur dann wirksam, wenn die folgenden Bedingungen erfüllt sind: Das Internationale Büro teilt diese Beschlüsse den Mitgliedstaaten der Generalversammlung mit, die nicht vertreten waren, und lädt sie ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt dieser Mitteilung an schriftlich ihre Stimme oder Stimmenthaltung bekanntzugeben. Entspricht nach Ablauf der Frist die Zahl der Staaten, die auf diese Weise ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der Zahl der Staaten, die für die Erreichung des Quorums während der Tagung gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
 - d) Vorbehaltlich der Buchstaben e) und f) fasst die Generalversammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
@@ -114,8 +113,7 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 - g) Für die Ernennung des Generaldirektors (Absatz 2) Ziffer i)) die Billigung der vom Generaldirektor vorgeschlagenen Massnahmen betreffend die Verwaltung der internationalen Vereinbarungen (Absatz 2) Ziffer v)) und für die Verlegung des Sitzes (Artikel 10) ist die vorgesehene Mehrheit nicht nur in der Generalversammlung, sondern auch in der Versammlung des Pariser Verbandes und in der Versammlung des Berner Verbandes erforderlich.
 - h) Stimmenthaltung gilt nicht als Stimmabgabe.
 - i) Ein Delegierter kann nur einen Staat vertreten und nur in dessen Namen abstimmen.
-- [tab] 4)
-- a) Die Generalversammlung tritt nach Einberufung durch den Generaldirektor alle zwei Jahre[^9] einmal zu einer ordentlichen Tagung zusammen.
+- 4) a) Die Generalversammlung tritt nach Einberufung durch den Generaldirektor alle zwei Jahre[^9] einmal zu einer ordentlichen Tagung zusammen.
 - b) Die Generalversammlung tritt nach Einberufung durch den Generaldirektor zu einer ausserordentlichen Tagung zusammen, wenn der Koordinierungsausschuss oder ein Viertel der Mitgliedstaaten der Generalversammlung es verlangt.
 - c) Die Sitzungen finden am Sitz der Organisation statt.
 
@@ -125,12 +123,11 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 
 ###### Art. 7 Konferenz
 
-- [tab] 1)
-- a) Es wird eine Konferenz gebildet, bestehend aus den Vertragsstaaten dieses Übereinkommens, gleichgültig ob sie Mitglied eines der Verbände sind oder nicht.
+- 1) a) Es wird eine Konferenz gebildet, bestehend aus den Vertragsstaaten dieses Übereinkommens, gleichgültig ob sie Mitglied eines der Verbände sind oder nicht.
 - b) Die Regierung jedes Staates wird durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
 - c) Die Kosten jeder Delegation werden von der Regierung getragen, die sie entsandt hat.
 
-2) Die Konferenz
+2) Die Konferenz:
 
 - i) erörtert Fragen von allgemeinem Interesse auf dem Gebiet des geistigen Eigentums und kann Empfehlungen zu diesen Fragen beschliessen, wobei die Zuständigkeit und die Unabhängigkeit der Verbände zu wahren sind;
 - ii) beschliesst den Zweijahres‑Haushaltsplan[^10] der Konferenz;
@@ -138,30 +135,27 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 - iv) beschliesst Änderungen dieses Übereinkommens nach dem in Artikel 17 vorgesehenen Verfahren;
 - v) bestimmt, welche Nichtmitgliedstaaten der Organisation, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 - vi) nimmt alle anderen im Rahmen dieses Übereinkommens zweckdienlichen Aufgaben wahr.
-- [tab] 3)
-- a) Jeder Mitgliedstaat verfügt in der Konferenz über eine Stimme.
+- 3) a) Jeder Mitgliedstaat verfügt in der Konferenz über eine Stimme.
 - b) Ein Drittel der Mitgliedstaaten bildet das Quorum.
 - c) Vorbehaltlich des Artikels 17 fasst die Konferenz ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 - d) Die Höhe der Beiträge der Vertragsstaaten dieses Übereinkommens, die nicht Mitglied eines Verbandes sind, wird durch eine Abstimmung festgesetzt, an der teilzunehmen nur die Delegierten dieser Staaten berechtigt sind.
 - e) Stimmenthaltung gilt nicht als Stimmabgabe.
 - f) Ein Delegierter kann nur einen Staat vertreten und nur in dessen Namen abstimmen.
-- [tab] 4)
-- a) Die Konferenz tritt nach Einberufung durch den Generaldirektor zu derselben Zeit und an demselben Ort wie die Generalversammlung zu einer ordentlichen Tagung zusammen.
+- 4) a) Die Konferenz tritt nach Einberufung durch den Generaldirektor zu derselben Zeit und an demselben Ort wie die Generalversammlung zu einer ordentlichen Tagung zusammen.
 - b) Die Konferenz tritt nach Einberufung durch den Generaldirektor zu einer ausserordentlichen Tagung zusammen, wenn die Mehrheit der Mitgliedstaaten es verlangt.
 
 5) Die Konferenz gibt sich eine Geschäftsordnung.
 
 ###### Art. 8 Koordinierungsausschuss
 
-- [tab] 1)
-- a) Es wird ein Koordinierungsausschuss gebildet, bestehend aus den Vertragsstaaten dieses Übereinkommens, die Mitglied des Exekutivausschusses des Pariser Verbandes, des Exekutivausschusses des Berner Verbandes oder beider Ausschüsse sind. Besteht jedoch einer dieser Exekutivausschüsse aus mehr als einem Viertel der Mitgliedländer der Versammlung, die ihn gewählt hat, so bestimmt dieser Ausschuss aus dem Kreis seiner Mitglieder die Staaten, die Mitglied des Koordinierungsausschusses sein sollen, in der Weise, dass ihre Zahl dieses Viertel nicht übersteigt; das Land, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, bleibt bei der Berechnung dieses Viertels ausser Betracht.
+- 1) a) Es wird ein Koordinierungsausschuss gebildet, bestehend aus den Vertragsstaaten dieses Übereinkommens, die Mitglied des Exekutivausschusses des Pariser Verbandes, des Exekutivausschusses des Berner Verbandes oder beider Ausschüsse sind. Besteht jedoch einer dieser Exekutivausschüsse aus mehr als einem Viertel der Mitgliedländer der Versammlung, die ihn gewählt hat, so bestimmt dieser Ausschuss aus dem Kreis seiner Mitglieder die Staaten, die Mitglied des Koordinierungsausschusses sein sollen, in der Weise, dass ihre Zahl dieses Viertel nicht übersteigt; das Land, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, bleibt bei der Berechnung dieses Viertels ausser Betracht.
 - b) Die Regierung jedes Mitgliedstaates des Koordinierungsausschusses wird durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
 - c) Behandelt der Koordinierungsausschuss Fragen, die unmittelbar das Programm oder den Haushaltsplan der Konferenz und ihre Tagesordnung betreffen, oder behandelt er Vorschläge zur Änderung dieses Übereinkommens, die die Rechte oder Verpflichtungen der Vertragsstaaten dieses Übereinkommens berühren, die nicht Mitglied eines der Verbände sind, so nimmt ein Viertel dieser Staaten an den Sitzungen des Koordinierungsausschusses mit den gleichen Rechten teil, wie sie den Mitgliedern dieses Ausschusses zustehen. Die Konferenz bestimmt bei jeder ordentlichen Tagung die Staaten, die zur Teilnahme an solchen Sitzungen einzuladen sind.
 - d) Die Kosten jeder Delegation werden von der Regierung getragen, die sie entsandt hat.
 
 2) Wünschen die anderen Verbände, die von der Organisation verwaltet werden, als solche im Koordinierungsausschuss vertreten zu sein, so sind ihre Vertreter aus dem Kreis der Mitgliedstaaten des Koordinierungsausschusses zu bestimmen.
 
-3) Der Koordinierungsausschuss
+3) Der Koordinierungsausschuss:
 
 - i) äussert sich den Organen der Verbände, der Generalversammlung, der Konferenz und dem Generaldirektor gegenüber zu allen Verwaltungs‑ und Finanzfragen und zu allen anderen Fragen, die entweder für zwei oder mehrere Verbände oder für einen oder mehrere Verbände und die Organisation von gemeinsamem Interesse sind, und insbesondere zu Fragen des Haushaltsplans für die gemeinsamen Ausgaben der Verbände;
 - ii) bereitet den Entwurf der Tagesordnung der Generalversammlung vor;
@@ -170,15 +164,12 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 - v) schlägt der Generalversammlung einen Kandidaten für das Amt des Generaldirektors vor, wenn die Amtszeit des Generaldirektors abläuft oder dessen Posten nicht besetzt ist; ernennt die Generalversammlung den vorgeschlagenen Kandidaten nicht, so schlägt der Koordinierungsausschuss einen anderen Kandidaten vor; dieses Verfahren wird wiederholt, bis der zuletzt vorgeschlagene Kandidat von der Generalversammlung ernannt ist;
 - vi) ernennt einen geschäftsführenden Generaldirektor für die Zeit bis zur Amtsübernahme durch den neuen Generaldirektor, wenn der Posten des Generaldirektors zwischen zwei Tagungen der Generalversammlung frei wird;
 - [tab] vii) nimmt alle anderen Aufgaben wahr, die ihm im Rahmen dieses Übereinkommens übertragen werden.
-- [tab] 4)
-- a) Der Koordinierungsausschuss tritt nach Einberufung durch den General-direktor jedes Jahr einmal zu einer ordentlichen Tagung zusammen. Er tritt in der Regel am Sitz der Organisation zusammen.
+- 4) a) Der Koordinierungsausschuss tritt nach Einberufung durch den General-direktor jedes Jahr einmal zu einer ordentlichen Tagung zusammen. Er tritt in der Regel am Sitz der Organisation zusammen.
 - b) Der Koordinierungsausschuss tritt nach Einberufung durch den Generaldirektor zu einer ausserordentlichen Tagung zusammen, entweder auf Initiative des Generaldirektors oder wenn der Vorsitzende oder ein Viertel der Mitglieder des Koordinierungsausschusses es verlangt.
-- [tab] 5)
-- a) Jeder Staat, gleichgültig ob er Mitglied eines oder beider in Absatz 1) Buchstabe a) bezeichneten Exekutivausschüsse ist, verfügt im Koordinierungsausschuss über eine Stimme.
+- 5) a) Jeder Staat, gleichgültig ob er Mitglied eines oder beider in Absatz 1) Buchstabe a) bezeichneten Exekutivausschüsse ist, verfügt im Koordinierungsausschuss über eine Stimme.
 - b) Die Hälfte der Mitglieder des Koordinierungsausschusses bildet das Quorum.
 - c) Ein Delegierter kann nur einen Staat vertreten und nur in dessen Namen abstimmen.
-- [tab] 6)
-- a) Der Koordinierungsausschuss nimmt Stellung und fasst seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Stimmenthaltung gilt nicht als Stimmabgabe.
+- 6) a) Der Koordinierungsausschuss nimmt Stellung und fasst seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Stimmenthaltung gilt nicht als Stimmabgabe.
 - b) Selbst wenn eine einfache Mehrheit erreicht ist, kann jedes Mitglied des Koordinierungsausschusses unmittelbar nach der Abstimmung verlangen, dass eine besondere Stimmenzählung nach folgendem Verfahren stattfindet: Es werden zwei getrennte Listen angelegt, von denen eine die Namen der Mitgliedstaaten des Exekutivausschusses des Pariser Verbandes und die andere die Namen der Mitgliedstaaten des Exekutivausschusses des Berner Verbandes enthält; die Stimmabgabe jedes Staates wird in jeder Liste, in der er aufgeführt ist, neben seinem Namen eingetragen. Ergibt diese besondere Zählung, dass eine einfache Mehrheit nicht auf jeder dieser Listen erreicht worden ist, so gilt der Vorschlag nicht als angenommen.
 
 7) Jeder Mitgliedstaat der Organisation, der nicht Mitglied des Koordinierungsausschusses ist, kann bei den Sitzungen dieses Ausschusses durch Beobachter vertreten sein; diese sind berechtigt, an den Beratungen teilzunehmen, haben jedoch kein Stimmrecht.
@@ -193,8 +184,7 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 
 3) Der Generaldirektor wird für einen bestimmten Zeitabschnitt von nicht weniger als sechs Jahren ernannt. Seine Ernennung kann für bestimmte Zeitabschnitte wiederholt werden. Die Dauer des ersten Zeitabschnitts und der etwa folgenden Zeitabschnitte sowie alle anderen Bedingungen der Ernennung werden von der Generalversammlung festgesetzt.
 
-- [tab] 4)
-- a) Der Generaldirektor ist der höchste Beamte der Organisation.
+- 4) a) Der Generaldirektor ist der höchste Beamte der Organisation.
 - b) Er vertritt die Organisation.
 - c) Er legt der Generalversammlung Rechenschaft ab und befolgt ihre Weisungen in den inneren und äusseren Angelegenheiten der Organisation.
 
@@ -216,27 +206,28 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 
 1) Die Organisation hat zwei getrennte Haushaltspläne; den Haushaltsplan für die gemeinsamen Ausgaben der Verbände und den Haushaltsplan der Konferenz.
 
-- [tab] 2)
-- a) Der Haushaltsplan für die gemeinsamen Ausgaben der Verbände enthält Voranschläge für die Ausgaben, die für mehrere Verbände von Interesse sind.
-- b) Dieser Haushaltsplan umfasst folgende Einnahmen;
+- 2) a) Der Haushaltsplan für die gemeinsamen Ausgaben der Verbände enthält Voranschläge für die Ausgaben, die für mehrere Verbände von Interesse sind.
+- b)
+  Dieser Haushaltsplan umfasst folgende Einnahmen:
   - i) Beiträge der Verbände mit der Massgabe, dass die Höhe des Beitrages jedes Verbandes von seiner Versammlung unter Berücksichtigung des Interesses festgesetzt wird, das der Verband an den gemeinsamen Ausgaben hat;
   - ii) Gebühren und Beträge für Dienstleistungen des Internationalen Büros, die weder in unmittelbarem Zusammenhang mit einem der Verbände stehen noch auf dem Gebiet der juristisch‑technischen Hilfe liegen;
   - iii) Verkaufserlöse und andere Einkünfte aus Veröffentlichungen des Internationalen Büros, die nicht unmittelbar einen der Verbände betreffen;
   - iv) Schenkungen, Vermächtnisse und Zuwendungen an die Organisation, soweit sie nicht in Absatz 3) Buchstabe b) Ziffer iv) bezeichnet sind;
   - v) Mieten, Zinsen und andere verschiedene Einkünfte der Organisation.
-- [tab] 3)
-- a) Der Haushaltsplan der Konferenz enthält Ausgabenvoranschläge für die Durchführung der Tagungen der Konferenz und für das Programm der juristisch‑technischen Hilfe.
-- b) Dieser Haushaltsplan umfasst folgende Einnahmen;
+- 3) a) Der Haushaltsplan der Konferenz enthält Ausgabenvoranschläge für die Durchführung der Tagungen der Konferenz und für das Programm der juristisch‑technischen Hilfe.
+- b)
+  Dieser Haushaltsplan umfasst folgende Einnahmen:
   - i) Beiträge der Vertragsstaaten dieses Übereinkommens, die nicht Mitglied eines der Verbände sind;
   - ii) Beträge, die von den Verbänden für diesen Haushaltsplan zur Ver-fügung gestellt werden, mit der Massgabe, dass die Höhe des von jedem Verband zur Verfügung gestellten Betrages von der Versammlung dieses Verbandes festgesetzt wird und es jedem Verband freisteht, zu diesem Haushaltsplan keine solchen Beträge zu leisten;
   - iii) Beträge, die das Internationale Büro für Dienstleistungen auf dem Gebiet der juristisch‑technischen Hilfe erhält;
   - iv) Schenkungen, Vermächtnisse und Zuwendungen, die der Organisation für die unter Buchstabe a)bezeichneten Zwecke gewährt werden.
-- [tab] 4)
-- a)
-  Jeder Vertragsstaat dieses Übereinkommens, der nicht Mitglied eines der Verbände ist, wird zur Bestimmung seines Beitrags zum Haushaltsplan der Konferenz in eine Klasse eingestuft und zahlt seine Jahresbeiträge auf der Grundlage einer Zahl von Einheiten, die wie folgt festgesetzt wird:
-  - Klasse A 10
-  - Klasse B 3
-  - Klasse C 1
+- 4) a) Jeder Vertragsstaat dieses Übereinkommens, der nicht Mitglied eines der Verbände ist, wird zur Bestimmung seines Beitrags zum Haushaltsplan der Konferenz in eine Klasse eingestuft und zahlt seine Jahresbeiträge auf der Grundlage einer Zahl von Einheiten, die wie folgt festgesetzt wird:
+
+|  | Klasse A | 10 |
+|---|---|---|
+|  | Klasse B | 3 |
+|  | Klasse C | 1 |
+
 - b) Jeder dieser Staaten gibt, wenn er eine der in Artikel 14 Absatz 1) bezeichneten Handlungen vornimmt, gleichzeitig die Klasse an, in die er eingestuft zu werden wünscht. Er kann die Klasse wechseln. Wählt er eine niedrigere Klasse, so hat er dies der Konferenz auf einer ihrer ordentlichen Tagungen mitzuteilen. Ein solcher Wechsel wird zu Beginn des auf diese Tagung folgenden Kalenderjahres wirksam.
 - c) Der Jahresbeitrag jedes dieser Staaten besteht aus einem Betrag, der in demselben Verhältnis zu der Summe der Beiträge aller dieser Staaten zum Haushaltsplan der Konferenz steht wie die Zahl der Einheiten der Klasse, in die der Staat eingestuft ist, zur Summe der Einheiten aller dieser Staaten.
 - d) Die Beiträge werden am 1. Januar jedes Jahres fällig.
@@ -248,12 +239,10 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 
 7) Die Organisation kann mit Billigung des Koordinierungsausschusses alle Schenkungen, Vermächtnisse und Zuwendungen annehmen, die unmittelbar von Regierungen, öffentlichen oder privaten Einrichtungen, Vereinigungen oder Privatpersonen stammen.
 
-- [tab] 8)
-- a) Die Organisation hat einen Betriebsmittelfonds, der durch eine einmalige Zahlung der Verbände und jedes Vertragsstaates dieses Übereinkommens, der nicht Mitglied eines der Verbände ist, gebildet wird. Reicht der Fonds nicht mehr aus, so wird er erhöht.
+- 8) a) Die Organisation hat einen Betriebsmittelfonds, der durch eine einmalige Zahlung der Verbände und jedes Vertragsstaates dieses Übereinkommens, der nicht Mitglied eines der Verbände ist, gebildet wird. Reicht der Fonds nicht mehr aus, so wird er erhöht.
 - b) Die Höhe der einmaligen Zahlung jedes Verbandes und gegebenenfalls sein Anteil an jeder Erhöhung werden von der Versammlung dieses Verbandes beschlossen.
 - c) Die Höhe der einmaligen Zahlung jedes Vertragsstaates dieses Übereinkommens, der nicht Mitglied eines der Verbände ist, und sein Anteil an jeder Erhöhung sind proportional zu dem Beitrag dieses Staates für das Jahr, in dem der Fonds gebildet oder die Erhöhung beschlossen wird. Dieses Verhältnis und die Zahlungsbedingungen werden von der Konferenz auf Vorschlag des Generaldirektors und nach Äusserung des Koordinierungsausschusses festgesetzt.
-- [tab] 9)
-- a) Das Abkommen über den Sitz der Organisation, das mit dem Staat geschlossen wird, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieser Staat Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen diesem Staat und der Organisation. Solange dieser Staat verpflichtet ist, Vorschüsse zu gewähren, hat er *ex officio* einen Sitz im Koordinierungsausschuss.
+- 9) a) Das Abkommen über den Sitz der Organisation, das mit dem Staat geschlossen wird, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieser Staat Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen diesem Staat und der Organisation. Solange dieser Staat verpflichtet ist, Vorschüsse zu gewähren, hat er *ex officio* einen Sitz im Koordinierungsausschuss.
 - b) Der unter Buchstabe a) bezeichnete Staat und die Organisation sind berechtigt, die Verpflichtung zur Gewährung von Vorschüssen durch schriftliche Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des Jahres wirksam, in dem sie notifiziert worden ist.
 
 10) Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem oder mehreren Mitgliedstaaten oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Generalversammlung bestimmt werden.
@@ -276,10 +265,10 @@ Zur Erreichung des in Artikel 3 bezeichneten Zwecks nimmt die Organisation durch
 
 ###### Art. 14 Möglichkeiten, Vertragspartei zu werden
 
-1) Die in Artikel 5 bezeichneten Staaten können Vertragspartei dieses Übereinkommens und Mitglied der Organisation werden durch
+1) Die in Artikel 5 bezeichneten Staaten können Vertragspartei dieses Übereinkommens und Mitglied der Organisation werden durch:
 
-- i) Unterzeichnung ohne Vorbehalt der Ratifikation oder
-- ii) Unterzeichnung unter Vorbehalt der Ratifikation und nachfolgende Hinterlegung der Ratifikationsurkunde oder
+- i) Unterzeichnung ohne Vorbehalt der Ratifikation; oder
+- ii) Unterzeichnung unter Vorbehalt der Ratifikation und nachfolgende Hinterlegung der Ratifikationsurkunde; oder
 - iii) Hinterlegung einer Beitrittsurkunde.
 
 2) Ungeachtet aller anderen Bestimmungen dieses Übereinkommens kann ein Vertragsstaat der Pariser Verbandsübereinkunft, der Berner Übereinkunft oder beider Übereinkünfte nur dann Vertragspartei dieses Übereinkommens werden, wenn er durch Ratifikation oder Beitritt gleichzeitig oder vorher Vertragspartei entweder der Stockholmer Fassung der Pariser Verbandsübereinkunft[^13] in ihrer Gesamtheit oder mit der in Artikel 20 Absatz 1) Buchstabe b) Ziffer i) dieser Fassung vorgesehenen Einschränkung oder der Stockholmer Fassung der Berner Übereinkunft[^14] in ihrer Gesamtheit oder mit der in Artikel 28 Absatz 1) Buchstabe b) Ziffer i) dieser Fassung vorgesehenen Einschränkung wird oder geworden ist.
@@ -314,17 +303,16 @@ Vorbehalte zu diesem Übereinkommen sind nicht zulässig.
 
 ###### Art. 19 Notifikationen
 
-Der Generaldirektor notifiziert den Regierungen aller Mitgliedstaaten
+Der Generaldirektor notifiziert den Regierungen aller Mitgliedstaaten:
 
-- i) den Zeitpunkt des Inkrafttretens des Übereinkommens,
-- ii) die Unterzeichnungen und die Hinterlegungen von Ratifikations‑ oder Beitrittsurkunden,
-- iii) die Annahmen von Änderungen dieses Übereinkommens und den Zeitpunkt, zu dem diese Änderungen in Kraft treten,
+- i) den Zeitpunkt des Inkrafttretens des Übereinkommens;
+- ii) die Unterzeichnungen und die Hinterlegungen von Ratifikations‑ oder Beitrittsurkunden;
+- iii) die Annahmen von Änderungen dieses Übereinkommens und den Zeitpunkt, zu dem diese Änderungen in Kraft treten;
 - iv) die Kündigungen dieses Übereinkommens.
 
 ###### Art. 20 Schlussbestimmungen
 
-- [tab] 1)
-- a) Dieses Übereinkommen wird in einer Urschrift in englischer, französischer, russischer und spanischer Sprache unterzeichnet, wobei jeder Wortlaut gleichermassen verbindlich ist, und bei der schwedischen Regierung hinterlegt.
+- 1) a) Dieses Übereinkommen wird in einer Urschrift in englischer, französischer, russischer und spanischer Sprache unterzeichnet, wobei jeder Wortlaut gleichermassen verbindlich ist, und bei der schwedischen Regierung hinterlegt.
 - b) Dieses Übereinkommen liegt bis zum 13. Januar 1968 in Stockholm zur Unterzeichnung auf.
 
 2) Amtliche Texte werden vom Generaldirektor nach Konsultierung der beteiligten Regierungen in deutscher, italienischer und portugiesischer Sprache sowie in anderen Sprachen hergestellt, die die Konferenz bestimmen kann.
@@ -337,14 +325,12 @@ Der Generaldirektor notifiziert den Regierungen aller Mitgliedstaaten
 
 1) Bis zur Amtsübernahme durch den ersten Generaldirektor gelten Bezugnahmen in diesem Übereinkommen auf das Internationale Büro oder den Generaldirektor als Bezugnahmen auf die Vereinigten Internationalen Büros zum Schutz des gewerblichen, literarischen und künstlerischen Eigentums (auch Vereinigte Internationale Büros zum Schutz des geistigen Eigentums – BIRPI – genannt) oder ihren Direktor.
 
-- [tab] 2)
-- a) Staaten, die Mitglied eines der Verbände sind, aber noch nicht Vertragspartei dieses Übereinkommens geworden sind, können, wenn sie dies wünschen, während eines Zeitraums von fünf Jahren, gerechnet vom Zeitpunkt des Inkrafttretens dieses Übereinkommens an, die gleichen Rechte ausüben, die sie als Vertragspartei dieses Übereinkommens hätten. Jeder Staat, der diese Rechte auszuüben wünscht, hinterlegt zu diesem Zweck beim Generaldirektor eine schriftliche Notifikation, die im Zeitpunkt ihres Eingangs wirksam wird. Solche Staaten gelten bis zum Ablauf der genannten Frist als Mitglied der Generalversammlung und der Konferenz.
+- 2) a) Staaten, die Mitglied eines der Verbände sind, aber noch nicht Vertragspartei dieses Übereinkommens geworden sind, können, wenn sie dies wünschen, während eines Zeitraums von fünf Jahren, gerechnet vom Zeitpunkt des Inkrafttretens dieses Übereinkommens an, die gleichen Rechte ausüben, die sie als Vertragspartei dieses Übereinkommens hätten. Jeder Staat, der diese Rechte auszuüben wünscht, hinterlegt zu diesem Zweck beim Generaldirektor eine schriftliche Notifikation, die im Zeitpunkt ihres Eingangs wirksam wird. Solche Staaten gelten bis zum Ablauf der genannten Frist als Mitglied der Generalversammlung und der Konferenz.
 - b) Mit Ablauf der fünfjährigen Frist sind diese Staaten in der Generalversammlung, in der Konferenz und im Koordinierungsausschuss nicht mehr stimmberechtigt.
 - c) Werden diese Staaten Vertragspartei dieses Übereinkommens, so sind sie wieder stimmberechtigt.
 - 3) a) Solange nicht alle Mitgliedstaaten des Pariser und des Berner Verbandes Vertragspartei dieses Übereinkommens geworden sind, nehmen das Internationale Büro und der Generaldirektor auch die Aufgaben der Vereinigten Internationalen Büros zum Schutz des gewerblichen, literarischen und künstlerischen Eigentums und ihres Direktors wahr.
 - b) Das bei den genannten Büros im Zeitpunkt des Inkrafttretens dieses Übereinkommens beschäftigte Personal gilt während der unter Buchstabe a) bezeichneten Übergangszeit auch als beim Internationalen Büro beschäftigt.
-- [tab] 4)
-- a) Sobald alle Mitgliedstaaten des Pariser Verbandes Mitglied der Organisation geworden sind, gehen die Rechte und Verpflichtungen sowie das Vermögen des Büros dieses Verbandes auf das Internationale Büro der Organisation über.
+- 4) a) Sobald alle Mitgliedstaaten des Pariser Verbandes Mitglied der Organisation geworden sind, gehen die Rechte und Verpflichtungen sowie das Vermögen des Büros dieses Verbandes auf das Internationale Büro der Organisation über.
 - b) Sobald alle Mitgliedstaaten des Berner Verbandes Mitglied der Organisation geworden sind, gehen die Rechte und Verpflichtungen sowie das Vermögen des Büros dieses Verbandes auf das Internationale Büro der Organisation über.
 
 *Zu Urkund dessen* haben die hierzu gehörig bevollmächtigten Unterzeichneten dieses Übereinkommen unterschrieben.
@@ -353,7 +339,7 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Juni 2019
+Geltungsbereich am 20. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -475,6 +461,7 @@ Geltungsbereich am 26. Juni 2019
 | Mosambik | 23. September | 1996 B | 23. Dezember | 1996 |
 | Myanmar | 15. Februar | 2001 B | 15. Mai | 2001 |
 | Namibia | 23. September | 1991 B | 23. Dezember | 1991 |
+| Nauru | 11. Februar | 2020 B | 11. Mai | 2020 |
 | Nepal | 4. November | 1996 B | 4. Februar | 1997 |
 | Neuseeland* | 14. März | 1984 B | 20. Juni | 1984 |
 | [tab] Tokelau | 14. März | 1984 | 20. Juni | 1984 |
