@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Convention du 14 juillet 1967 instituant l'Organisation Mondiale de la Propriété Intellectuelle"
 lang: "fr"
-version: "2019-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20190626/fr/xml/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20190626-fr-xml-1.xml"
+version: "2022-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20221020/fr/xml/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20221020-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 26 janvier 1970
 
 Entrée en vigueur pour la Suisse le 26 avril 1970
 
-(Etat le 26 juin 2019)
+(État le 20 octobre 2022)
 
 Les Parties contractantes,
 
@@ -347,7 +347,7 @@ Fait à Stockholm, le 14 juillet 1967.
 
 (Suivent les signatures)
 
-Champ d’application le 26 juin 2019
+Champ d’application le 20 octobre 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -475,6 +475,7 @@ Champ d’application le 26 juin 2019
 | Mozambique | 23 septembre | 1996 A | 23 décembre | 1996 |
 | Myanmar | 15 février | 2001 A | 15 mai | 2001 |
 | Namibie | 23 septembre | 1991 A | 23 décembre | 1991 |
+| Nauru | 11 février | 2020 A | 11 mai | 2020 |
 | Népal | 4 novembre | 1996 A | 4 février | 1997 |
 | Nicaragua | 5 février | 1985 A | 5 mai | 1985 |
 | Niger | 18 février | 1975 | 18 mai | 1975 |
@@ -548,7 +549,7 @@ Champ d’application le 26 juin 2019
 | Yémen <sup>a</sup> |  |  | 22 mai | 1990 |
 | Zambie | 14 février | 1977 A | 14 mai | 1977 |
 | Zimbabwe | 29 septembre | 1981 A | 29 décembre | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Yémen (Sanaa) avait adhéré à la conv. le 29 déc. 1978 et Yémen (Aden) le 27 sept. 1989. Ces deux États ont fusionné le 22 mai 1990 en un seul État appelé «Yémen». |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Yémen (Sanaa) avait adhéré à la conv. le 29 déc. 1978 et Yémen (Aden) le 27 sept. 1989. Ces deux États ont fusionné le 22 mai 1990 en un seul État appelé «Yémen». |  |  |  |  |
 
 [^1]: Art. 1 ch. 1 de l’AF du 2 déc. 1969 (RO 1970 601)
 [^2]: [RO 7 469, 16 353, 19 214, RS 11 913]
