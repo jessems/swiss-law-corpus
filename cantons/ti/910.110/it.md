@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219367/it"
+version: "2022-10-21"
+source: "https://www.lexfind.ch/tolv/222500/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -658,15 +658,16 @@ Art. 3549 1I contributi cantonali di declività ammontano per ettaro e anno a:
 a) terreni con una declività tra il 18 e il 35% fr. 100.–;
 b) terreni con una declività tra il 35 e il 50% fr. 250.–;
 c) terreni con una declività superiore al 50% fr. 250.–;
-d) vigneti con una declività tra il 30 e il 50% fr. 500.–;
-e) vigneti con una declività superiore al 50% fr. 1000.–.
+d) vigneti con una declività tra il 30 e il 50% fr. 1’000.–;50
+e) vigneti con una declività superiore al 50% fr. 2’000.–;51
+f) vigneti in zone terrazzate con una declività naturale del terreno superiore al 30% fr. 2'000.–.52
 2Le condizioni per la concessione dei contributi di cui al cpv. 1 sono uguali a quelle previste per i
 contributi di declività e per i contributi di declività per vigneti dell’ordinanza federale sui pagamenti
 diretti del 23 ottobre 2013 (OPD).
 3I contributi di declività per i vigneti sono ridotti in analogia alle norme sulla limitazione del contributo
 di transizione previste dall’OPD.
 Contributi d’estivazione
-Art. 3650 1Ai beneficiari dei contributi d’alpeggio previsti dall’OPD è concesso un contributo massimo
+Art. 3653 1Ai beneficiari dei contributi d’alpeggio previsti dall’OPD è concesso un contributo massimo
 di fr. 30.– per carico normale di bestiame munto.
 2Per le aziende di estivazione con trasformazione del latte prive di accesso stradale e al beneficio dei
 corrispondenti contributi federali è concesso un contributo massimo di fr. 30.– per carico normale di
@@ -674,45 +675,48 @@ bestiame munto.
 3Per le aziende d’estivazione con bestiame munto e una durata d’alpeggio tra i 56 e i 91 giorni può
 essere versato un contributo proporzionale fino a concorrenza della differenza tra il sistema federale
 dei pagamenti diretti che fino al 2018 considerava anche il carico usuale in unità di bestiame grosso
-munte e quello attuale.51
+munte e quello attuale.54
 Art. 37 - 38 - 39
 
-…52
+…55
 TITOLO VIII
-Biodiversità e qualità del paesaggio53
+Biodiversità e qualità del paesaggio56
 Capitolo primo
-…54
+…57
 
 Art. 40
 
-…55
+…58
 
 Condizioni e oneri
-Art. 4156 1Le basi cantonali per valutare il livello qualitativo II della biodiversità, rispettivamente per
+Art. 4159 1Le basi cantonali per valutare il livello qualitativo II della biodiversità, rispettivamente per
 l’interconnessione, approvate dall’UFAG, sono emanate quali direttive dalla Sezione dell’agricoltura.
 2…
 3…
 Capitolo secondo
-Interconnessione
-Promotori
 Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Cpv. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 49 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
 528.
-50 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-51 Cpv. introdotto dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 317.
-52 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-53 Titolo modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-54 Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+50 Lett. modificata dal R 19.10.2022; in vigore dal 21.10.2022 - BU 2022, 248.
+51 Lett. modificata dal R 19.10.2022; in vigore dal 21.10.2022 - BU 2022, 248.
+52 Lett. introdotta dal R 19.10.2022; in vigore dal 21.10.2022 - BU 2022, 248.
+53 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+54 Cpv. introdotto dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 317.
 55 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-56 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+56 Titolo modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+57 Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+58 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+59 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 47
 48
 
 10
 
 910.110
-Art. 4257 1I promotori sottopongono preliminarmente l’impostazione del progetto d’interconnessione
+Interconnessione
+Promotori
+Art. 4260 1I promotori sottopongono preliminarmente l’impostazione del progetto d’interconnessione
 alla Sezione, che si esprime sulla sua fattibilità dopo avere sentito l’Ufficio della natura e del paesaggio
 (in seguito UNP).
 2…
@@ -720,21 +724,21 @@ alla Sezione, che si esprime sulla sua fattibilità dopo avere sentito l’Uffic
 4…
 Art. 43
 
-…58
+…61
 
 Approvazione del progetto d’interconnessione
-Art. 4459 1Il progetto d’interconnessione è inviato alla Sezione che, sentito l’UNP, lo approva.
+Art. 4462 1Il progetto d’interconnessione è inviato alla Sezione che, sentito l’UNP, lo approva.
 2…
 Capitolo terzo
-…60
+…63
 Importo dei contributi
-Art. 4561 I costi computabili per i progetti di qualità del paesaggio corrispondono a fr. 50.–/ha di
+Art. 4564 I costi computabili per i progetti di qualità del paesaggio corrispondono a fr. 50.–/ha di
 superficie agricola utile (SAU) per la preparazione del progetto e fr. 10.–/ha di SAU una tantum per
 l’accompagnamento durante gli 8 anni previsti.
 TITOLO IX
-Agriturismo62
+Agriturismo65
 Esame cantonale per l’esercizio dell’agriturismo
-Art. 4663 1Per essere ammessi agli esami i candidati devono dimostrare di avere sufficienti nozioni
+Art. 4666 1Per essere ammessi agli esami i candidati devono dimostrare di avere sufficienti nozioni
 di lingua italiana; per contro essi sono esentati dal disporre di un attestato federale di capacità o di un
 titolo equipollente e dalla dimostrazione di un periodo lavorativo nel settore dell’albergheria e della
 ristorazione.
@@ -748,7 +752,7 @@ con il rilascio dell’attestazione da parte della Commissione d’esame secondo
 RLear.
 4È prelevata la tassa d’esame prevista dal regolamento d’esame di cui al cpv. 3.
 Richiesta di autorizzazione
-Art. 4764 La richiesta di autorizzazione per l’esercizio di un agriturismo è inoltrata almeno un mese
+Art. 4767 La richiesta di autorizzazione per l’esercizio di un agriturismo è inoltrata almeno un mese
 prima dell’apertura dell’attività alla Sezione dell’agricoltura, corredata dai seguenti documenti e
 informazioni:
 a) nome del gestore dell’azienda agricola;
@@ -756,41 +760,43 @@ b) attestazione di superamento d’esame cantonale per l’esercizio dell’agri
 parificati secondo l’art. 45 della legge sull’agricoltura;
 c) copia della licenza edilizia;
 d) attestazione del municipio sull’idoneità dei locali comprensiva del numero dei posti disponibili;
-e) dichiarazione dell’Ufficio di esecuzione e fallimenti comprovante l’inesistenza di attestati di
-carenza beni o procedure fallimentari a carico del gestore;
-f) prova di assicurazione RC per i danni causati nell’esercizio dell’attività;
 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-59 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-60 Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-61 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-62 Titolo introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-63 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+62 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+63 Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+64 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+65 Titolo introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+66 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
-64 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+67 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
-57
-58
+60
+61
 
 11
 
 910.110
+e)
+f)
 g)
 h)
 
+dichiarazione dell’Ufficio di esecuzione e fallimenti comprovante l’inesistenza di attestati di
+carenza beni o procedure fallimentari a carico del gestore;
+prova di assicurazione RC per i danni causati nell’esercizio dell’attività;
 estratto del casellario giudiziale;
 indicazione del genere d’offerta agrituristica e del numero complessivo dei giorni di apertura
 all’anno.
 
 Offerta minima di prodotti indigeni
-Art. 4865 1I prodotti aziendali completati da quelli cantonali costituiscono l’offerta principale di un
+Art. 4868 1I prodotti aziendali completati da quelli cantonali costituiscono l’offerta principale di un
 agriturismo.
 2L’offerta rimanente è completata preferibilmente con prodotti regionali svizzeri.
 Responsabilità del gestore
-Art. 4966 Il gestore è responsabile per una corretta e conforme conduzione dell’agriturismo anche
+Art. 4969 Il gestore è responsabile per una corretta e conforme conduzione dell’agriturismo anche
 durante le sue assenze.
 Registro
-Art. 5067 1La Sezione polizia amministrativa assume la gestione del registro elettronico per gli
+Art. 5070 1La Sezione polizia amministrativa assume la gestione del registro elettronico per gli
 agriturismi per conto della Sezione dell’agricoltura, che rimane proprietaria dei dati.
 2Il gestore dell’agriturismo può delegare a terzi i diritti di accesso al registro elettronico; egli resta
 comunque responsabile per l’aggiornamento tempestivo delle informazioni riguardanti la sua struttura.
@@ -806,10 +812,10 @@ ammissibili; se del caso sente il preavviso della Sezione dell’agricoltura.
 6Per ogni richiesta di modifica di cui al cpv. 4 la Sezione polizia amministrativa fattura una tassa
 amministrativa di fr. 50.–.
 Controllo
-Art. 50a68 Il servizio cantonale di ispezione e controllo può ispezionare gli esercizi di agriturismo, in
+Art. 50a71 Il servizio cantonale di ispezione e controllo può ispezionare gli esercizi di agriturismo, in
 particolare verifica la provenienza dei prodotti da loro offerti.
 Revoca dell’autorizzazione
-Art. 5169 1La decisione di revoca dell’autorizzazione per l’esercizio di un agriturismo è presa dalla
+Art. 5172 1La decisione di revoca dell’autorizzazione per l’esercizio di un agriturismo è presa dalla
 Sezione dell’agricoltura, di regola previa comminatoria, da intimare al gestore dell’agriturismo.
 2Con la comminatoria il gestore viene diffidato a compiere o ad astenersi da un determinato
 comportamento.
@@ -817,29 +823,27 @@ comportamento.
 4La revoca dell’autorizzazione comporta la chiusura del locale e la sospensione dell’attività del
 gestore.
 Comunicazione
-Art. 5270 Le decisioni di revoca dell’autorizzazione sono comunicate al Municipio interessato, alla
-Sezione polizia amministrativa e al Laboratorio cantonale, quest’ultimo nel caso di esercizi con attività
-alimentare.
 
 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
-66 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
-2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
-67 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
-2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
-68 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
 69 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
 70 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
-65
+71 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
+72 Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+68
 
 12
 
 910.110
+Art. 5273 Le decisioni di revoca dell’autorizzazione sono comunicate al Municipio interessato, alla
+Sezione polizia amministrativa e al Laboratorio cantonale, quest’ultimo nel caso di esercizi con attività
+alimentare.
 Art. 53 - 64
 
-…71
+…74
 TITOLO X
 Protezione dei vegetali
 
@@ -848,7 +852,7 @@ Art. 65
 La Sezione, tramite il Servizio fitosanitario, applica le disposizioni federali e cantonali
 concernenti la protezione dei vegetali.
 Osservanza
-Art. 6672 1Tutte le persone sono tenute a rispettare le misure di lotta o di prevenzione contro gli
+Art. 6675 1Tutte le persone sono tenute a rispettare le misure di lotta o di prevenzione contro gli
 organismi nocivi di cui all’art. 29 cpv. 1 e 3 della legge sull’agricoltura e ad agevolare i controlli della
 Sezione.
 2In particolare il gestore di particelle o di vegetali contaminati o, in assenza di un gestore il loro
@@ -859,10 +863,10 @@ organismi di cui al cpv. 1;
 c) seguono le indicazioni date dal Servizio fitosanitario per evitare l’introduzione, la diffusione e la
 moltiplicazione degli organismi di cui al cpv. 1.
 Organismi nocivi per il settore agricolo
-Art. 6773 La Sezione dell’agricoltura tiene l’elenco aggiornato degli organismi nocivi per il settore
+Art. 6776 La Sezione dell’agricoltura tiene l’elenco aggiornato degli organismi nocivi per il settore
 agricolo ai sensi dell’art. 29 cpv. 3 della legge sull’agricoltura.
 Adeguate misure di lotta o di prevenzione
-Art. 6874 Sono in particolare considerate adeguate misure di lotta o di prevenzione:
+Art. 6877 Sono in particolare considerate adeguate misure di lotta o di prevenzione:
 a) la pulizia dei macchinari;
 b) la disinfezione;
 c) la potatura;
@@ -880,38 +884,42 @@ l)
 i trattamenti fitosanitari;
 m) l’estirpazione di piante o di una coltura.
 Focolai d’infezione
-Art. 6975 1Il gestore di particelle o di vegetali contaminati, o, in assenza di un gestore, il loro
+Art. 6978 1Il gestore di particelle o di vegetali contaminati, o, in assenza di un gestore, il loro
 proprietario, procedono alle misure di lotta o di prevenzione loro notificate dalla Sezione entro 10 giorni
 dall’intimazione.
 2La potatura dei platani, come pure l’eliminazione delle piante colpite dal cancro colorato, devono
 essere effettuate esclusivamente durante il riposo vegetativo delle piante (completa caduta delle
 foglie).
-3Nel caso della flavescenza dorata le misure di lotta o di prevenzione ordinate sono eseguite secondo
-i termini fissati nelle relative decisioni della Sezione.
-4Scaduti i termini di cui ai capoversi 1, 2 e 3, la Sezione applica l’esecuzione forzata tramite
-esecuzione d’ufficio a spese dell’obbligato, ai sensi dell’art. 56 della legge sulla procedura
-amministrativa del 24 settembre 2013 (LPamm).
-Autorizzazione
-Art. abrogati dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedenti modifiche: BU 2004,
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+74 Art. abrogati dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedenti modifiche: BU 2004,
 409; BU 2008, 582; BU 2010, 169.
-72 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-73 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-74 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 75 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-71
+76 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+77 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+78 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+73
 
 13
 
 910.110
-Art. 7076 1Il Servizio fitosanitario è l’autorità preposta per assumere i compiti previsti per gli organi
+3Nel caso della flavescenza dorata le misure di lotta o di prevenzione ordinate sono eseguite secondo
+
+i termini fissati nelle relative decisioni della Sezione.
+4Scaduti i termini di cui ai capoversi 1, 2 e 3, la Sezione applica l’esecuzione forzata tramite
+
+esecuzione d’ufficio a spese dell’obbligato, ai sensi dell’art. 56 della legge sulla procedura
+amministrativa del 24 settembre 2013 (LPamm).
+Autorizzazione
+Art. 7079 1Il Servizio fitosanitario è l’autorità preposta per assumere i compiti previsti per gli organi
 d’esame contemplati dall’ordinanza del DATEC concernente l’autorizzazione speciale per l’impiego di
 prodotti fitosanitari nell’agricoltura, nell’orticoltura e nel giardinaggio del 28 giugno 2005 (OASAOG).
 2Per l’esecuzione dei compiti di cui al cpv. 1 il Servizio fitosanitario si avvale della collaborazione del
 Centro professionale del verde.
 Contributi
-Art. 70a77 1Il Consiglio di Stato può accordare contributi alle aziende agricole beneficiarie dei
+Art. 70a80 1Il Consiglio di Stato può accordare contributi alle aziende agricole beneficiarie dei
 pagamenti diretti per i costi derivanti da misure di lotta imposte in virtù dell’ordinanza sulla protezione
-dei vegetali da organismi nocivi particolarmente pericolosi del 31 ottobre 2018 (OSalV).78
+dei vegetali da organismi nocivi particolarmente pericolosi del 31 ottobre 2018 (OSalV).81
 2I contributi riguardano esclusivamente l’estirpazione di piante o di una coltura e la loro sostituzione.
 3Il loro ammontare è fissato nell’allegato 3.
 4Il contributo è riferito all’area soggetta alla misura di lotta imposta.
@@ -919,9 +927,9 @@ dei vegetali da organismi nocivi particolarmente pericolosi del 31 ottobre 2018 
 a) se il loro importo risulta inferiore a fr. 2’000.–;
 b) se l’ordine di estirpazione è stato dato a seguito di un’inosservanza delle prescrizioni dell’OSalV
 o delle istruzioni o decisioni emanate dalla Sezione in base alla legislazione cantonale in
-materia agricola.79
+materia agricola.82
 Procedura
-Art. 70b80 Per ottenere i contributi, il richiedente:
+Art. 70b83 Per ottenere i contributi, il richiedente:
 a) segnala tempestivamente al Servizio fitosanitario la presenza dell’organismo nocivo
 particolarmente pericoloso;
 b) attende l’intimazione dell’ordine della misura di lotta da parte del Servizio fitosanitario;
@@ -930,8 +938,8 @@ per l’intervento, comprensivo del numero di piante e della superficie interess
 provvedimento;
 d) procede all’esecuzione delle misure di lotta ordinate;
 e) invia al Servizio fitosanitario il resoconto delle spese e dei relativi giustificativi.
-Costi trattamenti obbligatori81
-Art. 70c82 Il Consiglio di Stato può sostenere le misure di lotta imposte in virtù dell’OSalV
+Costi trattamenti obbligatori84
+Art. 70c85 Il Consiglio di Stato può sostenere le misure di lotta imposte in virtù dell’OSalV
 assumendo in tutto o in parte i costi dei trattamenti obbligatori.
 TITOLO XI
 Obbligo di tollerare la gestione dei terreni incolti
@@ -944,33 +952,32 @@ il tipo di gestione agricola che intende praticare.
 inoltrare opposizione. L’opposizione deve essere motivata.
 3Entro 15 giorni dalla scadenza del termine per presentare opposizione, il Municipio trasmette la domanda,
 con il proprio preavviso, alla Sezione, al richiedente e al proprietario.
-Decisione
-1La Sezione decide tenendo conto del preavviso del Municipio e dell’interesse pubblico.
-Art. 72
-2Se più domande concernono lo stesso terreno, la Sezione considera la domanda del richiedente per
-il quale la gestione del terreno è di maggior utilità per una gestione razionale della propria azienda.83
-Rilascio dell’autorizzazione
+
 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Art. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-78 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
-79 Lett. modificata dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
-80 Art. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-81 Nota marginale introdotta dal R 10.11.2021; in vigore dal 12.11.2021 - BU 2021, 323.
-82 Art. introdotto dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
-83 Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-76
-77
+81 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
+82 Lett. modificata dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
+83 Art. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+84 Nota marginale introdotta dal R 10.11.2021; in vigore dal 12.11.2021 - BU 2021, 323.
+85 Art. introdotto dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
+79
+80
 
 14
 
 910.110
+Decisione
+1La Sezione decide tenendo conto del preavviso del Municipio e dell’interesse pubblico.
+Art. 72
+2Se più domande concernono lo stesso terreno, la Sezione considera la domanda del richiedente per
+il quale la gestione del terreno è di maggior utilità per una gestione razionale della propria azienda.86
+Rilascio dell’autorizzazione
 1Se la domanda è accolta, la Sezione rilascia l’autorizzazione di coltivare che implica per
 Art. 73
 il proprietario l’obbligo di tollerare.
 2La Sezione può fissare condizioni relative alla gestione del terreno tenendo conto delle sue
 particolarità.
 3L’autorizzazione è personale e non è trasferibile senza il consenso della Sezione.
-
 Durata
 1L’autorizzazione è data a tempo indeterminato.
 Art. 74
@@ -982,18 +989,18 @@ TITOLO XII
 Allevamento di animali
 Art. 75
 
-…84
+…87
 
 Art. 76
 
-…85
+…88
 
 Art. 77
 
-…86
+…89
 
-Esposizioni bestiame87
-Art. 7888 1Per l’organizzazione dell’esposizione cantonale dei riproduttori maschi e delle esposizioni
+Esposizioni bestiame90
+Art. 7891 1Per l’organizzazione dell’esposizione cantonale dei riproduttori maschi e delle esposizioni
 regionali consortili del bestiame ovino e caprino è versato alla Federazione ticinese consorzi
 allevamento caprino e ovino un contributo annuo di fr. 7’000.–. Per l’organizzazione dell’esposizione
 cantonale delle pecore e delle capre può essere concesso un contributo di fr. 6’000.– per esposizione,
@@ -1019,32 +1026,31 @@ di fr. 500.– per esposizione, ritenuta una frequenza massima di due esposizion
 spese sostenute.
 Art. 79
 
-…89
+…92
 
 TITOLO XIII
-Condotte veterinarie
-Condotta veterinaria
-Art. 8090 1La Condotta veterinaria (in seguito Condotta) è un’associazione di utilità pubblica ai sensi
-dell’art. 37 della legge di applicazione e complemento al codice civile svizzero del 18 aprile 1911
-(LAC).
+Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
-86 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-87 Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-88 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
-528.
+88 Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
 89 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-90 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-84
-85
+90 Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+91 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
+528.
+92 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+86
+87
 
 15
 
 910.110
-2Gli statuti della Condotta soggiacciono all’approvazione della Sezione.91
+Condotte veterinarie
+Condotta veterinaria
+Art. 8093 1La Condotta veterinaria (in seguito Condotta) è un’associazione di utilità pubblica ai sensi
+dell’art. 37 della legge di applicazione e complemento al codice civile svizzero del 18 aprile 1911
+(LAC).
+2Gli statuti della Condotta soggiacciono all’approvazione della Sezione.94
 3Le Condotte sono tenute a collaborare tra di loro, in particolare quelle confinanti.
 4La vigilanza sulle Condotte spetta alla Sezione.
-
 Circoscrizione
 1Il territorio del Cantone è suddiviso nelle seguenti Condotte:
 Art. 81
@@ -1067,11 +1073,11 @@ Condotta.
 membro maggiorenne della propria economia domestica. Nessuno può rappresentare più di un socio.
 
 Mandato di prestazione
-Art. 8392 1Il mandato di prestazione disciplina il rapporto fra la Condotta e il veterinario, stabilendo
+Art. 8395 1Il mandato di prestazione disciplina il rapporto fra la Condotta e il veterinario, stabilendo
 segnatamente l’indennità versata al titolare.
 2Le tariffe professionali proposte dall’Ordine dei veterinari ticinesi e approvate dal Dipartimento sono
 parte integrante del mandato di prestazione.
-3Il mandato di prestazione soggiace all’approvazione della Sezione.93
+3Il mandato di prestazione soggiace all’approvazione della Sezione.96
 Veterinario di condotta
 1Il veterinario di Condotta deve essere in possesso del diploma federale in medicina
 Art. 84
@@ -1081,33 +1087,34 @@ veterinaria e disporre dell’autorizzazione al libero esercizio nel Cantone.
 cantonale, le mansioni ufficiali in conformità alla legislazione federale e cantonale sulla lotta contro le
 epizoozie e l’igiene delle carni.
 4Il veterinario di Condotta collabora nelle campagne cantonali per migliorare la sanità del bestiame e
-per ridurre i costi di cura e attua possibilmente una strategia di cura preventiva.94
+per ridurre i costi di cura e attua possibilmente una strategia di cura preventiva.97
 Competenze della condotta
-Art. 8595 1La Condotta stabilisce annualmente la propria tariffa per UBG tenendo conto del proprio
+Art. 8598 1La Condotta stabilisce annualmente la propria tariffa per UBG tenendo conto del proprio
 fabbisogno finanziario e delle UBG presenti nel comprensorio.
-2La tariffa di Condotta soggiace all’approvazione della Sezione.96
+2La tariffa di Condotta soggiace all’approvazione della Sezione.99
 3Per il calcolo delle UBG fanno stato i coefficienti che figurano nell’allegato all’OTerm.
 Specie animali
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
+95 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+96 Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
+97 Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+98 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+99 Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
+93
+94
+
+16
+
+910.110
 1Al finanziamento delle Condotte concorrono i gestori di aziende agricole con animali delle
 Art. 86
 specie bovina, ovina, caprina, suina ed equina.
 2Per la determinazione degli effettivi del bestiame la Condotta fa capo ai dati del censimento ai fini dei
 pagamenti diretti.
+
 Contributo cantonale
-
-Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
-Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-93 Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
-94 Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-95 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-96 Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
-91
-92
-
-16
-
-910.110
-Art. 8797 1La chiave di riparto per il contributo complementare considera:
+Art. 87100 1La chiave di riparto per il contributo complementare considera:
 a) il numero delle aziende, con fattore di ponderazione 1;
 b) il numero ponderato delle UBG al beneficio dei pagamenti diretti, con fattore di ponderazione 4.
 Per il calcolo del numero ponderato delle UBG si tiene conto di un fattore 4 per le UBG da latte e
@@ -1130,8 +1137,8 @@ Casse di assicurazione del bestiame
 1L’assicurazione del bestiame bovino, ovino e caprino è gestita dalle Casse di
 Art. 89
 assicurazione del bestiame (in seguito Casse).
-2Gli statuti della Cassa soggiacciono all’approvazione della Sezione.98
-3La vigilanza sulle Casse spetta alla Sezione.99
+2Gli statuti della Cassa soggiacciono all’approvazione della Sezione.101
+3La vigilanza sulle Casse spetta alla Sezione.102
 Costituzione delle Casse
 1Il Dipartimento è competente a decretare la costituzione, la modifica del comprensorio o
 Art. 90
@@ -1141,7 +1148,7 @@ convoca l’assemblea preliminare dei possessori di bestiame per la nomina di un
 elabori un progetto di Statuto da presentare all’assemblea costitutiva.
 3L’assemblea costitutiva è convocata dalla Sezione entro 60 giorni dall’assemblea preliminare.
 Soci
-Art. 91100 1Ogni detentore di bestiame con bestiame residente nel comprensorio è socio della Cassa.
+Art. 91103 1Ogni detentore di bestiame con bestiame residente nel comprensorio è socio della Cassa.
 2Il centro aziendale determina l’affiliazione alla Cassa; in caso di contestazione decide la Sezione.
 Statuto
 1La Cassa è retta da uno Statuto che definisce:
@@ -1154,26 +1161,28 @@ di età;
 d) la percentuale per il calcolo dell’indennizzo in caso di morte o macellazione ordinata dal comitato
 o dal suo delegato;
 e) la modalità di valutazione e di vendita dell’animale da macellare o macellato;
-f) a chi spetta il ricavo dalla macellazione;
-g) le eventuali prestazioni supplementari della Cassa, quali la partecipazione alle spese di visita e
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454; precedente modifica: BU
+2015, 528.
+102 Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+103 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+100
+101
+
+17
+
+910.110
+f)
+g)
+
+a chi spetta il ricavo dalla macellazione;
+le eventuali prestazioni supplementari della Cassa, quali la partecipazione alle spese di visita e
 cura veterinaria, pareggio delle unghie, ecc.;
 h) le condizioni assicurative per il bestiame venduto o di nuovo acquisto;
 i)
 le norme disciplinari verso soci che non rispettano lo Statuto o si rendono colpevoli di atti dannosi
 alla Cassa;
-Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454; precedente modifica: BU
-2015, 528.
-99 Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-100 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-97
-98
-
-17
-
-910.110
 l)
-
 la nomina di una commissione per l’evasione dei ricorsi proponibili contro le decisioni degli organi
 della Cassa;
 m) lo scioglimento e la relativa devoluzione del patrimonio sociale.
@@ -1181,7 +1190,7 @@ m) lo scioglimento e la relativa devoluzione del patrimonio sociale.
 cooperative del CO.
 Art. 93
 
-…101
+…104
 
 Bestiame non assicurabile
 Art. 94
@@ -1197,7 +1206,7 @@ capo stimato deve essere identificato con marche auricolari, conformemente alla 
 epizoozie.
 2Il detentore è tenuto a dare ai periti indicazioni ed aiuto utili a definire il valore di stima. Periti e
 detentore firmano il verbale di stima. Se vi è accordo gli effetti assicurativi entrano immediatamente in
-vigore.102
+vigore.105
 3La stima può essere effettuata annualmente o semestralmente.
 Indennizzo
 1La Cassa indennizza i danni derivanti dalla morte o macellazione dell’animale ordinata dal
@@ -1222,28 +1231,32 @@ Art. 98
 credito, in modo che dopo 10 anni esso sia almeno pari al 5% del capitale assicurato.
 2I proventi del fondo di riserva della cassa sono da impiegare a copertura dei rischi aziendali quali i
 risultati d’esercizio annuali negativi oppure l’esecuzione di spese eccezionali relative ai compiti stabiliti
-dalla legge sull’agricoltura.103
+dalla legge sull’agricoltura.106
 Obbligo di informare
 Art. 99
 Le Casse al beneficio del contributo cantonale trasmettono annualmente alla Sezione:
 a) il rendiconto finanziario;
-b) l’ammontare dei contributi versati dai detentori;104
-c) il numero dei detentori di bestiame affiliati;105
-d) il numero dei capi e delle unità di bestiame grosso (UBG) assicurati;
-e) il numero dei capi di bestiame indennizzati.
 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-103 Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-104 Lett. modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-105 Lett. modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-101
-102
+106 Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+104
+105
 
 18
 
 910.110
+b)
+c)
+d)
+e)
+
+l’ammontare dei contributi versati dai detentori;107
+il numero dei detentori di bestiame affiliati;108
+il numero dei capi e delle unità di bestiame grosso (UBG) assicurati;
+il numero dei capi di bestiame indennizzati.
+
 Contributo cantonale
-Art. 100106 1Per il calcolo del contributo annuo alle Casse fanno stato i contributi annui versati alla
+Art. 100109 1Per il calcolo del contributo annuo alle Casse fanno stato i contributi annui versati alla
 singola Cassa dai loro detentori di bestiame nell’anno precedente.
 2Nel caso di costituzione di una nuova Cassa il calcolo del contributo annuo avviene sulla base dei
 contributi annui versati dai detentori di bestiame della nuova Cassa nell’anno della sua costituzione.
@@ -1258,7 +1271,7 @@ aziende disposte a versare la quota volontaria.
 2Contestazioni sulla trattenuta di cui al cpv. 1 sono intimate direttamente all’UCT, la quale riversa
 all’avente diritto la trattenuta.
 Organizzazioni agricole nazionali
-Art. 102107 1Sono considerati di interesse generale per il settore agricolo gli enti e le associazioni
+Art. 102110 1Sono considerati di interesse generale per il settore agricolo gli enti e le associazioni
 intercantonali o nazionali seguenti:
 a) Associazione svizzera per lo sviluppo dell’agricoltura e delle aree rurali (AGRIDEA);
 b) Associazione svizzera per il miglioramento aziendale nell’agricoltura di montagna (SVVB);
@@ -1281,7 +1294,7 @@ m) Agricola-PoolPLUS.
 rispettivi membri.
 Art. 103
 
-…108
+…111
 TITOLO XVI
 Dati delle aziende agricole
 
@@ -1290,39 +1303,39 @@ Art. 104 1La Sezione può estendere la cerchia delle persone e delle aziende sot
 rilevamenti rispetto alle disposizioni federali o cantonali.
 2La Sezione può inoltre condurre indagini statistiche supplementari.
 Forma delle rilevazioni e trasmissioni dei dati
-Art. 105109 1La Sezione può impiegare questionari propri o altri mezzi per l’esecuzione delle
+Lett. modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Lett. modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+109 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+110 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
+528.
+111 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+107
+108
+
+19
+
+910.110
+Art. 105112 1La Sezione può impiegare questionari propri o altri mezzi per l’esecuzione delle
 rilevazioni. In particolare può rendere obbligatorio l’interscambio dei dati tramite sistemi elettronici.
 2I dati rilevati dalla Sezione possono essere utilizzati per l’applicazione di disposizioni federali e
 cantonali nell’ambito agricolo, veterinario, fitosanitario e statistico.
 3La Sezione trasmette ai servizi dell’amministrazione cantonale i dati indispensabili all’adempimento
 dei loro compiti legali, conformemente alle disposizioni della legge sulla protezione dei dati personali
 del 9 marzo 1987 (LPDP).
-Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
-528.
-108 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-109 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-106
-107
-
-19
-
-910.110
-
 TITOLO XVII
 Protezione giuridica, misure amministrative e disposizioni penali
 Capitolo primo
 Protezione giuridica
 Reclamo
-Art. 106110 Contro le decisioni della Sezione relative a contributi e a tasse è data facoltà di reclamo
+Art. 106113 Contro le decisioni della Sezione relative a contributi e a tasse è data facoltà di reclamo
 entro 15 giorni dall’intimazione.
 Opposizione
-Art. 107111 Contro le decisioni della Sezione che modificano il carico usuale è data facoltà di
+Art. 107114 Contro le decisioni della Sezione che modificano il carico usuale è data facoltà di
 opposizione entro 30 giorni conformemente all’OPD.
 Capitolo secondo
 Misure amministrative
 In generale
-Art. 108112 1La Sezione è l’autorità competente per pronunciare le misure amministrative secondo le
+Art. 108115 1La Sezione è l’autorità competente per pronunciare le misure amministrative secondo le
 disposizioni della legislazione federale e cantonale sull’agricoltura e della legge sui sussidi cantonali
 del 22 giugno 1994.
 2La Sezione revoca il riconoscimento delle forme di azienda qualora le condizioni definite dall’OTerm
@@ -1332,10 +1345,10 @@ condizioni per il riconoscimento non sono più adempiute.
 carico dell’ente o della persona responsabile.
 Art. 109
 
-…113
+…116
 
 Restituzione dei contributi
-Art. 110114 1Per l’importo della restituzione è determinante il rapporto tra la durata di utilizzazione
+Art. 110117 1Per l’importo della restituzione è determinante il rapporto tra la durata di utilizzazione
 conforme e quella effettiva.
 2La durata di utilizzazione conforme è di:
 a) 40 anni nel caso di bonifiche fondiarie;
@@ -1345,41 +1358,44 @@ teleferiche;
 d) 10 anni per le installazioni, le macchine e i veicoli.
 Art. 111
 
-…115
+…118
 
 Capitolo terzo
-…116
+…119
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
+2014, 119; BU 2015, 528.
+114 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+115 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+116 Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
+117 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+118 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+119 Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+112
+113
+
+20
+
+910.110
 Art. 112
 
-…117
+…120
 TITOLO XVIII
 Disposizioni finali
 Capitolo primo
 Esecuzione
 
 Collaborazione
-110 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
-2014, 119; BU 2015, 528.
-111 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-112 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-113 Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
-114 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-115 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-116 Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-117 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-
-20
-
-910.110
 Art. 113 1I Municipi, le Cancellerie comunali, le Amministrazioni patriziali, gli enti, le associazioni di
 categoria e gli Uffici dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
 2La Sezione può delegare le rilevazioni dei dati delle aziende agricole giusta il Titolo XVI ai Comuni o
 a altri Enti, nella misura in cui la protezione dei dati sia garantita.
 3La Sezione trasmette all’Interprofessione della Vite e del Vino Ticinese (IVVT), alle Condotte, all’UCT
 e al Servizio di cui all’art. 16 cpv. 2 OPD i dati indispensabili allo svolgimento dei propri compiti legali,
-conformemente alle disposizioni della LPDP.118
+conformemente alle disposizioni della LPDP.121
 Obbligo di informare
-Art. 114119 Il richiedente è tenuto a fornire alle autorità e agli organi competenti per l’applicazione della
+Art. 114122 Il richiedente è tenuto a fornire alle autorità e agli organi competenti per l’applicazione della
 legislazione in materia di agricoltura tutte le informazioni necessarie, a presentare i documenti
 giustificativi e a permettere l’accesso agli edifici e alle superfici e l’esame dei libri contabili e della
 corrispondenza come pure il prelievo di campioni.
@@ -1388,7 +1404,7 @@ Art. 115 1Le domande di riconoscimento delle forme di azienda o di contributi so
 all’autorità competente su modulo ufficiale, corredate dalla documentazione richiesta.
 2Per l’esame della domanda l’autorità competente può ricorrere ad attestati obiettivi e imparziali
 emanati da organizzazioni.
-3…120
+3…123
 Rifiuto della domanda
 Art. 116 L’autorità competente può respingere la domanda se le informazioni richieste non vengono
 fornite in tempo utile, sono incomplete o tendenziose oppure se non vengono concessi gli accessi agli
@@ -1399,19 +1415,34 @@ contributo e comunica la decisione al gestore che ha fatto la domanda.
 Direttive e istruzioni
 Art. 118 1Le autorità e gli organi competenti per l’applicazione della legislazione in materia agricola
 emanano regolamenti, direttive o istruzioni e conducono rilevamenti relativi ai compiti di loro
-competenza.121
+competenza.124
 2I regolamenti, le direttive e le istruzioni emanate da enti e associazioni dei produttori o di categoria
 entrano in vigore con l’approvazione del Dipartimento.
 Art. 119
 
-…122
+…125
 Capitolo secondo
 Tasse
 
 In generale
-Art. 120123 1A copertura delle spese, la Sezione può prelevare una tassa corrispondente ad un
+Art. 120126 1A copertura delle spese, la Sezione può prelevare una tassa corrispondente ad un
 massimo di fr. 1’000.–.
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Cpv. modificato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
+122 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+123 Cpv. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+124 Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+125 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+126 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
+2015, 421; BU 2015, 528.
+120
+121
+
+21
+
+910.110
 2I richiami di documenti o informazioni riguardanti rilevamenti nel settore agricolo rimasti inevasi per
+
 inattività e responsabilità dell’interessato sono soggetti alle seguenti tasse:
 –
 1° richiamo fr. 30.–
@@ -1421,27 +1452,12 @@ inattività e responsabilità dell’interessato sono soggetti alle seguenti tas
 e in seguito tutte le spese per l’acquisizione dei dati non forniti, ritenuta una tariffa di fr. 40.–
 all’ora.
 3Per il rilascio di certificati fitosanitari per l’esportazione la Sezione riscuote, a copertura dei costi,
-una tassa in conformità dell’OSalV.124
-Cpv. modificato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
-Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-120 Cpv. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-121 Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-122 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-123 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
-2015, 421; BU 2015, 528.
-124 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
-118
-119
-
-21
-
-910.110
+una tassa in conformità dell’OSalV.127
 4Per il rilascio delle autorizzazioni o delle revoche per l’esercizio dell’agriturismo fr. 50.–.
 5Per ogni controllo e nel caso di irregolarità riscontrate nell’ambito dell’agriturismo è prelevata una
-
 tassa da fr. 50.– a fr. 500.–.
 Prestazioni di controllo del Servizio cantonale d’ispezione e controllo
-Art. 121125 1Le prestazioni di controllo del Servizio cantonale d’ispezione e controllo sono retribuite
+Art. 121128 1Le prestazioni di controllo del Servizio cantonale d’ispezione e controllo sono retribuite
 come segue:
 lett.
 Tipo prestazione
@@ -1458,14 +1474,14 @@ Marchi di qualità
 2Le prestazioni di controllo sono fatturate dalla Sezione.
 3Nel caso in cui la diffida rimanesse inevasa, la Sezione procede alla compensazione dell’importo
 dovuto dai gestori per le prestazioni di controllo con il credito generato dalle decisioni di concessione
-dei pagamenti diretti.126
+dei pagamenti diretti.129
 Autorizzazione utilizzazione di prodotti per il trattamento delle piante
-Art. 122127 La Sezione, a copertura dei costi per i compiti di cui all’art. 70, preleva le seguenti tasse:
+Art. 122130 La Sezione, a copertura dei costi per i compiti di cui all’art. 70, preleva le seguenti tasse:
 a) per l’esame e il rilascio dell’autorizzazione: fr. 50.–;
 b) per ogni giornata di corso di preparazione: fr. 100.–;
 c) per il materiale didattico del corso di preparazione: fr. 50.–.
 Prestazioni di consulenza
-Art. 123128 1Le prestazioni di consulenza alle aziende agricole sono retribuite come segue:
+Art. 123131 1Le prestazioni di consulenza alle aziende agricole sono retribuite come segue:
 lett. Tipo prestazione
 fr.
 a)
@@ -1499,32 +1515,31 @@ tariffa oraria di fr. 80.–/ora.
 4Le prestazioni di consulenza sono fatturate dalla Sezione.
 Capitolo terzo
 Disposizioni transitorie
-Art. 124
 
-…129
-
-Art. 125
-
-…130
-
-Condotte veterinarie
-Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente regolamento entro
-1 anno dall’entrata in vigore dello stesso.
+Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
 Art. reintrodotto dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
 2010, 169; BU 2015, 421.
-126 Cpv. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
-127 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-128 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
+129 Cpv. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
+130 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+131 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
 528.
-129 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
-130 Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2004,
-409.
-125
+127
+128
 
 22
 
 910.110
+Art. 124
 
+…132
+
+Art. 125
+
+…133
+
+Condotte veterinarie
+Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente regolamento entro
+1 anno dall’entrata in vigore dello stesso.
 Capitolo quarto
 Abrogazione
 Abrogazione
@@ -1557,9 +1572,9 @@ Capitolo quinto
 Entrata in vigore
 Entrata in vigore
 Art. 128 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra immediatamente in vigore.131
+ed entra immediatamente in vigore.134
 Pubblicato nel BU 2004, 3.
-Allegato 1132
+Allegato 1135
 Contributi che i non membri interessati dalle misure di solidarietà sono tenuti a versare alle diverse
 organizzazioni di categoria e alle organizzazioni di produttori ai sensi dell’art. 23:
 1.
@@ -1569,6 +1584,18 @@ I produttori che non sono membri devono versare all’Interprofessione della vit
 ticinese (IVVT), quale organizzazione di categoria ai sensi dell’articolo 9 capoverso 3 della legge
 sull’agricoltura, riconosciuta con risoluzione n. 3174 del 13 luglio 2004 dal Consiglio di Stato quale
 «organizzazione di categoria» per il prodotto «vino», i seguenti contributi annuali massimi per quintale
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2004,
+409.
+134 Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
+135 Allegato modificato dal R 4.5.2022; in vigore dal 1.7.2022 - BU 2022, 121; precedenti modifiche: BU
+2014, 391; BU 2015, 528; BU 2018, 298; BU 2021, 177.
+132
+133
+
+23
+
+910.110
 di uve trasformate in vino commerciale nel Cantone Ticino, per finanziare la propaganda dei prodotti
 vitivinicoli ticinesi:
 a) fr. 10.–/q per tutte le uve, fatta eccezione per le uve citate alle lett. b), c) e d);
@@ -1579,16 +1606,6 @@ c) fr. 5.–/q per le uve dei vitigni che figurano nell’elenco dei vitigni non
 DOC;
 d) fr. 5.–/q per le uve destinate alla produzione di vini da tavola ai sensi dell’art. 24 cpv. 1
 dell’ordinanza sul vino.
-Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
-Allegato modificato dal R 4.5.2022; in vigore dal 1.7.2022 - BU 2022, 121; precedenti modifiche: BU
-2014, 391; BU 2015, 528; BU 2018, 298; BU 2021, 177.
-
-131
-132
-
-23
-
-910.110
 1.2 L’uso proprio annunciato nell’ambito della dichiarazione della vendemmia, inteso come consumo
 in famiglia, è esentato da queste tasse fino al quantitativo massimo previsto dall’art. 39 cpv. 1 bis
 dell’ordinanza sul vino del 14 novembre 2007.
@@ -1614,7 +1631,7 @@ novembre 2008.
 6.1. Contro le singole decisioni di imposizione della tassa è dato ricorso al Dipartimento delle finanze
 e dell’economia secondo le norme della legge sulla procedura amministrativa del 24 settembre
 2013.
-Allegato 2133
+Allegato 2136
 Organismi nocivi per il settore agricolo ai sensi dell’art. 29 cpv. 3 della legge sull’agricoltura:
 a) Animali:
 –
@@ -1648,26 +1665,7 @@ Heracleum mantegazzianum (panace di Mantegazzi)
 Impatiens glandulifera, I. balfourii (balsamine)
 –
 Parthenocissus inserta (vite canadese)
-–
-Phytolacca americana (uva turca)
-–
-Poligoni asiatici (Reynountria spp., Polygonum polystachyum e ibridi)
-–
-Prunus laurocerasus (lauroceraso)
-–
-Pueraria lobata (pueraria)
-–
-Senecio inaequidens (senecione sudafricano)
-–
-Sicyos angulatus (zucca spinosa)
-–
-Solidago canadensis, S. gigantea (verghe d’oro nordamericane)
-c) Funghi:
-–
-Complesso del mal dell’esca
-–
-Armillaria
-133
+136
 
 24
 
@@ -1675,16 +1673,36 @@ Allegato introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 
 910.110
 –
+–
+–
+–
+–
+–
+–
+c)
+–
+–
+–
 d)
 –
 –
 
+Phytolacca americana (uva turca)
+Poligoni asiatici (Reynountria spp., Polygonum polystachyum e ibridi)
+Prunus laurocerasus (lauroceraso)
+Pueraria lobata (pueraria)
+Senecio inaequidens (senecione sudafricano)
+Sicyos angulatus (zucca spinosa)
+Solidago canadensis, S. gigantea (verghe d’oro nordamericane)
+Funghi:
+Complesso del mal dell’esca
+Armillaria
 Phytophtora spp. (fitoftora)
 Fitoplasmi:
 Legno nero
 Scopazzi del melo
 
-Allegato 3134
+Allegato 3137
 Contributi per i costi derivanti da misure di lotta imposte in virtù dell’OSalV ai sensi dell’art. 70a:
 Organismo
 
@@ -1703,7 +1721,7 @@ Contributo forfettario
 per sostituzione
 2.–/mq
 
-134 Allegato modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177; precedente modifica: BU
+137 Allegato modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177; precedente modifica: BU
 2015, 528.
 
 25
