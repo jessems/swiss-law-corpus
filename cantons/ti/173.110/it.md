@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219533/it"
+version: "2022-10-21"
+source: "https://www.lexfind.ch/tolv/222503/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ universitaria, laurea, master universitario consecutivo oppure scuola universita
 
 2
 
-Cpv. modificato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377
+Cpv. modificato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377.
 Lett. modificata dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 
 173.110
@@ -996,6 +996,9 @@ Docente SME
 Docente di scuola speciale
 8
 4
+Ergoterapista
+8
+4
 Assistente delle scuole comunali
 9
 2
@@ -1065,9 +1068,8 @@ assunti nel rispetto del bando di concorso, gli anni di esperienza vengono ricon
 seguenti criteri:
 –
 esperienza d’insegnamento affine alla materia insegnata: coefficiente 1;
-
-28 Cpv. modificato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377 e 379; precedenti modifiche:
-BU 2017, 483; BU 2020, 204.
+28 Cpv. modificato dal R 19.10.2022; in vigore dal 21.10.2022 - BU 2022, 247; precedenti modifiche: BU
+2017, 483; BU 2020, 204, 377 e 379.
 
 14
 
