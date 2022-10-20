@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221433/it"
+version: "2022-10-21"
+source: "https://www.lexfind.ch/tolv/222501/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -1319,6 +1319,7 @@ Centro di risorse didattiche e digitali
 Direttore/trice Divisione della scuola
 Aggiunto/a al/alla direttore/trice I
 Capo ufficio II
+Responsabile di settore
 Capo sede ufficio orientamento
 Collaboratore/trice scientifico/a I
 Consulente informatico/a I
@@ -1340,13 +1341,13 @@ Coordinatore/trice delle biblioteche scolastiche
 Analista programmatore/trice
 Bibliotecario/a responsabile di sede
 Consulente informatico/a III
-Capo servizio II
 
 FD * 18
 FD
 13
 FD
 13
+11
 10
 10
 10
@@ -1365,7 +1366,6 @@ FD
 9
 8
 8
-7
 7
 7
 7
@@ -1373,6 +1373,7 @@ FD
 9
 
 173.310
+Capo servizio II
 Bibliotecario/a I
 Capo servizio III
 Consulente informatico/a IV
@@ -1445,10 +1446,10 @@ Bibliotecario/a II
 Segretario/a II
 Custode
 Sezione della pedagogia speciale
-Scuole speciali
 
 10
 
+7
 6
 6
 6
@@ -1530,6 +1531,7 @@ FD
 3
 
 173.310
+Scuole speciali
 Servizio di educazione precoce speciale
 Capo sezione II
 Direttore/trice di scuola speciale
@@ -1604,7 +1606,6 @@ Capo laboratorio SAM
 Collaboratore/trice scientifico/a I
 Vicedirettore/trice di centro professionale
 Capo settore I
-Docente SP con titolo accademico (BA o MA)
 
 FD
 FD
@@ -1677,11 +1678,11 @@ FD
 10
 10
 10
-9
 
 11
 
 173.310
+Docente SP con titolo accademico (BA o MA)
 Docente SSS con titolo terziario B
 Collaboratore/trice scientifico/a II
 Capo laboratorio SAM SSA con titolo SSS (senza titolo specifico)
@@ -1762,6 +1763,7 @@ Segretario/a II
 9
 9
 9
+9
 8
 8
 7
@@ -1828,6 +1830,7 @@ FD
 4
 
 173.310
+
 Pinacoteca Züst
 Direttore/trice Pinacoteca Züst
 Collaboratore/trice scientifico/a I
@@ -1889,7 +1892,7 @@ FD
 
 FD
 
-13
+12
 11
 10
 9
@@ -1953,7 +1956,6 @@ Collaboratore/trice tecnico-amministrativo/a
 Contabile revisore
 Tecnico/a assistente
 Segretario/a I
-Tecnico/a disegnatore/trice
 
 FD * 17
 FD
@@ -1978,11 +1980,11 @@ FD
 6
 5
 5
-5
 
 13
 
 173.310
+Tecnico/a disegnatore/trice
 Segretario/a II
 Operaio/a specialista
 Messaggero/a autista
@@ -2055,10 +2057,10 @@ Capo ufficio III
 Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico/a
 
 14
 
+5
 4
 3
 2
@@ -2133,9 +2135,9 @@ FD
 10
 10
 9
-9
 
 173.310
+Collaboratore/trice tecnico/a
 Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
 Ispettore/trice d’impianti
@@ -2207,8 +2209,8 @@ Piano dei trasporti del Luganese (PTL)
 Ufficio della direzione lavori del PTL
 Direttore/trice Divisione delle costruzioni
 Capo progetto Piano Trasporti Luganese
-Aggiunto/a al/alla direttore/trice II
 
+9
 7
 7
 6
@@ -2275,12 +2277,11 @@ FD
 FD * 18
 FD
 14
-FD
-12
 
 15
 
 173.310
+Aggiunto/a al/alla direttore/trice II
 Capo ufficio III
 Aggiunto/a capo progetto Piano Trasporti Luganese
 Capo ufficio V
@@ -2354,13 +2355,14 @@ Direttore/trice dei lavori Divisione delle costruzioni
 Assistente di progetto
 Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
-Tecnico/a assistente
 
 16
 
 FD
 FD
+FD
 
+12
 12
 11
 10
@@ -2435,9 +2437,9 @@ FD
 8
 7
 6
-5
 
 173.310
+Tecnico/a assistente
 Tecnico/a disegnatore/trice
 Segretario/a II
 Assistente
@@ -2471,6 +2473,7 @@ Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 
+5
 5
 4
 4
@@ -2565,7 +2568,6 @@ Ufficio registrazioni e sistemi
 Capo sezione I
 Capo ufficio III
 Capo progetto IA
-Consulente informatico/a I
 
 FD
 
@@ -2590,11 +2592,11 @@ FD
 15
 12
 11
-10
 
 17
 
 173.310
+Consulente informatico/a I
 Economista I
 Consulente informatico/a II
 Economista II
@@ -2669,10 +2671,10 @@ Psicologo/a I
 Consulente informatico/a I
 Perito/a organizzatore/trice I
 Giurista II
-Collaboratore/trice scientifico/a II
 
 18
 
+10
 10
 9
 9
@@ -2743,13 +2745,13 @@ FD
 10
 10
 9
-9
 
 FD
 FD
 FD
 
 173.310
+Collaboratore/trice scientifico/a II
 Psicologo/a II
 Consulente informatico/a II
 Perito/a organizzatore/trice II
@@ -2779,10 +2781,11 @@ Specialista in sicurezza
 Collaboratore/trice tecnico/a
 Consulente informatico/a II
 Giurista II
-Gestore/trice immobiliare
+Gestore/trice immobiliare I
 Programmatore/trice in logistica
 Tecnico/a di manutenzione
 Capo servizio I
+Gestore/trice immobiliare II
 Consulente informatico/a III
 Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
@@ -2823,9 +2826,8 @@ Relationship manager I
 Relationship manager II
 Giurista II
 Ispettore/trice fiscale I
-Ispettore/trice fiscale II
-Relationship manager III
 
+9
 9
 9
 9
@@ -2847,6 +2849,7 @@ FD
 10
 10
 10
+9
 9
 9
 9
@@ -2893,12 +2896,12 @@ FD
 9
 9
 9
-7
-7
 
 19
 
 173.310
+Ispettore/trice fiscale II
+Relationship manager III
 Controllore/a di gestione
 Ispettore/trice fiscale III
 Tassatore/trice I
@@ -2968,10 +2971,11 @@ Tecnico/a agricolo/a
 Segretario/a II
 Operaio/a specialista
 Operaio/a
-Ufficio del catasto e dei riordini fondiari
 
 20
 
+7
+7
 6
 6
 5
@@ -3049,6 +3053,8 @@ FD
 2
 
 173.310
+
+Ufficio del catasto e dei riordini fondiari
 Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
@@ -3173,8 +3179,6 @@ Ispettore/trice giurista II
 Vice-cancelliere/a II
 Relationship manager III
 Bibliotecario/a I
-Segretario/a delle camere
-Capo servizio III
 
 17
 15
@@ -3200,12 +3204,12 @@ FD
 10
 7
 6
-6
-6
 
 21
 
 173.310
+Segretario/a delle camere
+Capo servizio III
 Segretario/a II
 MINISTERO PUBBLICO
 Capo équipe finanziaria
@@ -3218,6 +3222,8 @@ Segretario/a giudiziario/a III
 Capo servizio II
 Segretario/a II
 
+6
+6
 4
 
 FD
@@ -3322,16 +3328,16 @@ Art. 3
 Riservata la norma dell’art. 2, il regolamento concernente le funzioni e le classificazioni dei
 dipendenti dello Stato del 24 febbraio 2016 è abrogato.
 Entrata in vigore
-Art. 4
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il
-1° gennaio 2018.
+
 22
 
 173.310
-
+Art. 4
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il
+1° gennaio 2018.
 Pubblicato nel BU 2017, 253.
 Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66, 142, 317,
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
-305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219 e 231.
+305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231 e 246.
 
 23
