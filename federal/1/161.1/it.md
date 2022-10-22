@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Legge federale del 17 dicembre 1976 sui diritti politici (LDP)"
 short: "LDP"
 lang: "it"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20151101/it/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20151101-it-xml-1.xml"
+version: "2022-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20221023/it/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20221023-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>sui diritti politici
 
-(LDP)**[^1]**
+(LDP)[^1]
 
-del 17 dicembre 1976 (Stato 1° novembre 2015)
+del 17 dicembre 1976 (Stato 23 ottobre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -54,7 +54,7 @@ Per persone interdette escluse dal diritto di voto ai sensi dell’articolo 136 
 
 <sup>3</sup> Il votante esprime personalmente il suo voto deponendo la scheda nell’urna o votando per corrispondenza.[^9] La sperimentazione del voto elettronico è retta dall’articolo 8*a*.[^10]
 
-<sup>4</sup> e <sup>5</sup> …[^11]
+<sup>4 e <sup>5</sup></sup> …[^11]
 
 <sup>6</sup> La scheda può essere deposta nell’urna da terzi se tale procedura è ammessa dal diritto cantonale per le votazioni ed elezioni cantonali. L’avente diritto di voto incapace di scrivere può far riempire la scheda secondo le sue istruzioni da un avente diritto di voto di sua scelta.[^12]
 
@@ -353,7 +353,7 @@ I suffragi dati a candidati deceduti dopo che le proposte di candidatura sono st
 
 <sup>2</sup> Se in un Cantone sono state depositate più liste regionali con la stessa denominazione, i suffragi di complemento inerenti a schede che non recano la designazione della regione sono attribuiti alla lista della regione in cui queste schede furono votate.[^68]
 
-<sup>2bis</sup> Negli altri casi d’applicazione dell’articolo 31 capoverso 1, i suffragi di complemento sono attribuiti alla lista che figura sulla scheda. I suffragi di complemento provenienti da schede la cui denominazione è lacunosa sono attribuiti alla lista designata dal gruppo quale lista privilegiata.[^69] [^70]
+<sup>2bis</sup> Negli altri casi d’applicazione dell’articolo 31 capoverso 1, i suffragi di complemento sono attribuiti alla lista che figura sulla scheda.[^69] I suffragi di complemento provenienti da schede la cui denominazione è lacunosa sono attribuiti alla lista designata dal gruppo quale lista privilegiata.[^70]
 
 <sup>3</sup> I nomi non recati da nessuna lista del circondario sono stralciati. …[^71]
 
@@ -516,7 +516,7 @@ Gli articoli 47 a 49 s’applicano anche alle elezioni suppletorie.
 
 <sup>2</sup> Al più tardi entro otto giorni da quello dell’elezione, il Cantone pubblica nel Foglio ufficiale i risultati concernenti tutti i candidati e, se del caso, tutte le liste e indica i rimedi di diritto.[^94]
 
-<sup>3</sup> I risultati delle elezioni per la rinnovazione integrale, delle elezioni suppletorie e di quelle complementari sono pubblicati nel Foglio federale. Tali risultati sono pubblicati integralmente anche in forma elettronica.[^95] [^96]
+<sup>3</sup> I risultati delle elezioni per la rinnovazione integrale, delle elezioni suppletorie e di quelle complementari sono pubblicati nel Foglio federale.[^95] Tali risultati sono pubblicati integralmente anche in forma elettronica.[^96]
 
 <sup>4</sup> Trascorso il termine di ricorso (art. 77 cpv. 2), il Cantone trasmette immediatamente il processo verbale alla Cancelleria federale. Nei dieci giorni successivi, le schede sono trasferite al luogo indicato dalla Cancelleria federale.[^97]
 
@@ -640,8 +640,8 @@ Chi scarica una lista delle firme pubblicata in forma elettronica per una domand
 
 Sono nulle:
 
-- [tab] a.[^124] le firme su liste che non adempiono i requisiti di cui all’articolo 60;
-- [tab] b.[^125] le firme di coloro il cui diritto di voto non è stato attestato;
+- a.[^124] le firme su liste che non adempiono i requisiti di cui all’articolo 60;
+- b.[^125] le firme di coloro il cui diritto di voto non è stato attestato;
 - c. le firme su liste depositate scaduto il termine di referendum.
 
 <sup>3</sup> La Cancelleria federale pubblica nel Foglio federale la decisione di riuscita indicando per Cantone il numero delle firme valide e nulle.[^126]
@@ -808,6 +808,138 @@ L’associazione che intende farsi iscrivere nel registro dei partiti fornisce a
 
 <sup>3</sup> La Cancelleria federale tiene un registro concernente le indicazioni fornitele dai partiti. Il registro è pubblico. L’Assemblea federale disciplina i dettagli mediante ordinanza.
 
+# Titolo quinto b:[^159] Trasparenza nel finanziamento della politica
+
+###### Art. 76b Obbligo dei partiti di rendere pubblico il loro finanziamento
+
+<sup>1</sup> I partiti rappresentati nell’Assemblea federale rendono pubblico il loro finanziamento.
+
+<sup>2</sup>
+
+Adempiono questo obbligo comunicando al servizio competente:
+
+- a. le loro entrate;
+- b. ogni vantaggio economico di valore superiore a 15 000 franchi per donatore e per anno concesso loro volontariamente (liberalità monetaria o non monetaria);
+- c. i contributi dei loro membri investiti di un mandato pubblico.
+
+<sup>3</sup> I membri senza partito dell’Assemblea federale rendono pubbliche le liberalità monetarie e non monetarie secondo il capoverso 2 lettera b.
+
+###### Art. 76c Obbligo di rendere pubblico il finanziamento di campagne in vista di elezioni o votazioni
+
+<sup>1</sup> Le persone fisiche e giuridiche nonché le società di persone che conducono una campagna in vista di un’elezione nel Consiglio nazionale o di una votazione federale impiegando più di 50 000 franchi rendono pubblico il finanziamento della campagna.
+
+<sup>2</sup>
+
+Adempiono questo obbligo comunicando al servizio competente:
+
+- a. le entrate preventivate e il conto finale delle entrate;
+- b. le liberalità monetarie e non monetarie concesse loro nei 12 mesi precedenti la votazione o l’elezione e il cui valore è superiore a 15 000 franchi per donatore e per campagna.
+
+<sup>3</sup> Le persone fisiche e giuridiche nonché le società di persone che hanno condotto una campagna in vista dell’elezione di un membro del Consiglio degli Stati impiegando a tal fine più di 50 000 franchi comunicano il conto finale delle entrate nonché le liberalità monetarie e non monetarie di cui al capoverso 2 lettera b.
+
+<sup>4</sup> Le persone o società di persone che conducono una campagna comune comunicano congiuntamente le entrate preventivate e il conto finale delle entrate; nel caso di elezioni nel Consiglio degli Stati comunicano soltanto il conto finale delle entrate. Le liberalità monetarie e non monetarie concesse loro e le loro spese sono sommate. Il Consiglio federale disciplina i dettagli.
+
+###### Art. 76d Termini e modalità dell’obbligo di rendere pubblico il finanziamento
+
+<sup>1</sup>
+
+Sono comunicati:
+
+- a. i dati di cui all’articolo 76*b*, annualmente;
+- b. nel caso di votazioni ed elezioni nel Consiglio nazionale, le entrate preventivate, 45 giorni prima della votazione o dell’elezione, e il conto finale delle entrate nonché le liberalità monetarie e non monetarie di cui all’articolo 76*c* capoverso 2 lettera b, 60 giorni dopo la votazione o l’elezione;
+- c. nel caso di elezioni nel Consiglio degli Stati, il conto finale delle entrate nonché le liberalità monetarie e non monetarie di cui all’articolo 76*c* capoverso 2 lettera b, 30 giorni dopo l’entrata in funzione.
+
+<sup>2</sup> Le liberalità monetarie e non monetarie di cui all’articolo 76*c*capoverso 2 lettera b sono comunicate senza indugio al servizio competente nel periodo compreso tra la scadenza del termine di trasmissione delle entrate preventivate e la votazione o l’elezione.
+
+<sup>3</sup> Nelle entrate preventivate e nel conto finale delle entrate le liberalità monetarie e non monetarie sono indicate separatamente.
+
+<sup>4</sup> La comunicazione delle liberalità monetarie e non monetarie di valore superiore a 15 000 franchi indica il valore della liberalità e la data della sua concessione, nonché il cognome, il nome e il Comune di domicilio o la ragione sociale e la sede dell’autore della liberalità.
+
+<sup>5</sup> I dati secondo il capoverso 4 vanno documentati.
+
+<sup>6</sup> Il Consiglio federale stabilisce la forma della comunicazione.
+
+###### Art. 76e Controllo
+
+<sup>1</sup> Il servizio competente controlla se gli attori politici hanno trasmesso i dati e i documenti di cui agli articoli 76*b* e 76*c*entro il termine stabilito. Il controllo della correttezza dei dati e dei documenti è effettuato per campionatura.
+
+<sup>2</sup> Se constata che determinati dati e documenti non sono stati trasmessi entro il termine stabilito o non sono corretti, ingiunge agli attori politici interessati di fornire i dati e i documenti necessari impartendo loro un termine a tal fine.
+
+<sup>3</sup> Se i dati e i documenti non sono forniti entro il termine impartito, il servizio competente è tenuto a denunciare all’autorità di perseguimento penale competente i reati di cui viene a conoscenza in occasione del controllo. Informa di quest’obbligo quando impartisce il termine di cui al capoverso 2.
+
+###### Art. 76f Pubblicazione
+
+<sup>1</sup> Al termine del controllo di cui all’articolo 76*e* il servizio competente pubblica i dati e i documenti sul suo sito Internet.
+
+<sup>2</sup>
+
+Sono pubblicati:
+
+- a. i dati di cui all’articolo 76*d* capoverso 1 lettera a, annualmente;
+- b. i dati di cui all’articolo 76*d* capoverso 1 lettere b e c, al più tardi 15 giorni dopo che il servizio competente li ha ricevuti*.*
+
+<sup>3</sup> I dati relativi alle liberalità monetarie e non monetarie che devono essere comunicati senza indugio secondo l’articolo 76*d* capoverso 2 sono pubblicati in modo continuativo.
+
+###### Art. 76g Servizio competente
+
+Il Consiglio federale designa l’autorità competente per il controllo e la pubblicazione.
+
+###### Art. 76h Liberalità anonime e liberalità provenienti dall’estero
+
+<sup>1</sup>
+
+Gli attori politici di cui agli articoli 76*b* e 76*c* non possono accettare:
+
+- a. liberalità monetarie e non monetarie anonime; e
+- b. liberalità monetarie e non monetarie provenienti dall’estero.
+
+<sup>2</sup> Le liberalità monetarie e non monetarie concesse da Svizzeri all’estero non sono considerate provenienti dall’estero.
+
+<sup>3</sup>
+
+Chi riceve una liberalità monetaria o non monetaria anonima deve:
+
+- a. fornire i dati relativi alla provenienza secondo l’articolo 76*d* capoverso 4; o
+- b. se possibile, restituirla; se la restituzione non è possibile o non è ragionevolmente esigibile, la liberalità è comunicata al servizio competente e versata alla Confederazione.
+
+<sup>4</sup> Chi riceve una liberalità monetaria o non monetaria proveniente dall’estero, deve restituirla. Se la restituzione non è possibile o non è ragionevolmente esigibile, la liberalità è comunicata al servizio competente e versata alla Confederazione.
+
+<sup>5</sup> In deroga ai capoversi 1–4, gli attori politici di cui all’articolo 76*c* capoverso 3 comunicano, insieme al conto finale di cui all’articolo 76*d* capoverso 1 lettera c, le liberalità monetarie e non monetarie anonime e quelle provenienti dall’estero concesse loro per una campagna in vista dell’elezione di un membro del Consiglio degli Stati.
+
+###### Art. 76i Trattamento di dati personali e scambio di informazioni
+
+<sup>1</sup>
+
+Ai fini dell’adempimento dei suoi compiti legali, in particolare di quelli relativi al controllo e alla pubblicazione, il servizio competente è autorizzato a trattare i dati personali concernenti:
+
+- a. l’identità e la situazione finanziaria degli attori politici di cui agli articoli 76*b* e 76*c*;
+- b. l’identità degli autori delle liberalità monetarie e non monetarie concesse agli attori politici di cui agli articoli 76*b* e 76*c*;
+- c. l’identità dei membri investiti di un mandato pubblico che versano un contributo ai partiti di cui all’articolo 76*b*.
+
+<sup>2</sup>
+
+Il servizio competente può trasmettere le informazioni relative agli attori politici, segnatamente i dati personali necessari all’adempimento dei loro compiti legali, alle seguenti autorità:
+
+- a. autorità cantonali e comunali competenti per la trasparenza nel finanziamento della politica secondo il diritto cantonale;
+- b. autorità di perseguimento penale competenti in caso di denuncia di un reato conformemente all’articolo 76*e* capoverso 3.
+
+<sup>3</sup> Le autorità cantonali e comunali competenti per la trasparenza nel finanziamento della politica secondo il diritto cantonale comunicano al servizio competente di cui all’articolo 76*g*, su sua richiesta, le informazioni necessarie all’esecuzione del controllo e alla pubblicazione, segnatamente i dati personali.
+
+###### Art. 76j Disposizioni penali
+
+<sup>1</sup>
+
+È punito con la multa sino a 40 000 franchi chiunque, intenzionalmente, viola:
+
+- a. uno degli obblighi di rendere pubblico il finanziamento di cui agli articoli 76*b*–76*d*;
+- b. uno degli obblighi di cui all’articolo 76*h* capoversi 3–5.
+
+<sup>2</sup> Il perseguimento penale spetta ai Cantoni.
+
+###### Art. 76k Riserva della legislazione cantonale
+
+Nell’esercizio dei diritti politici a livello federale, è riservato ai Cantoni di prevedere disposizioni più severe in materia di trasparenza nel finanziamento degli attori politici cantonali.
+
 # Titolo sesto: Rimedi di diritto
 
 ###### Art. 77 Ricorsi
@@ -816,17 +948,17 @@ L’associazione che intende farsi iscrivere nel registro dei partiti fornisce a
 
 Il ricorso al governo cantonale è ammissibile per:
 
-- a.[^159] violazione del diritto di voto a tenore degli articoli 2–4, 5 capoversi 3–6, 62 e 63 (ricorso sul diritto di voto);
-- b.[^160] irregolarità riguardanti le votazioni (ricorso sulla votazione);
+- a.[^160] violazione del diritto di voto a tenore degli articoli 2–4, 5 capoversi 3–6, 62 e 63 (ricorso sul diritto di voto);
+- b.[^161] irregolarità riguardanti le votazioni (ricorso sulla votazione);
 - c. irregolarità nella preparazione e esecuzione delle elezioni al Consiglio nazionale (ricorso sull’elezione).
 
-<sup>2</sup> Il ricorso dev’essere presentato, mediante invio raccomandato, entro tre giorni dalla scoperta del motivo di impugnazione, ma al più tardi il terzo giorno dopo la pubblicazione dei risultati nel Foglio ufficiale del Cantone.[^161]
+<sup>2</sup> Il ricorso dev’essere presentato, mediante invio raccomandato, entro tre giorni dalla scoperta del motivo di impugnazione, ma al più tardi il terzo giorno dopo la pubblicazione dei risultati nel Foglio ufficiale del Cantone.[^162]
 
 ###### Art. 78 Motivazione
 
 <sup>1</sup> Il ricorso dev’essere motivato con una breve esposizione dei fatti.
 
-<sup>2</sup> …[^162]
+<sup>2</sup> …[^163]
 
 ###### Art. 79 Decisioni su ricorso e altre disposizioni
 
@@ -834,39 +966,39 @@ Il ricorso al governo cantonale è ammissibile per:
 
 <sup>2</sup> Se, su ricorso o d’ufficio, accerta irregolarità, prende le necessarie disposizioni, se possibile prima della chiusura della procedura d’elezione o votazione.
 
-<sup>2bis</sup> Il governo cantonale respinge, senza esaminarli più approfonditamente, i ricorsi sul diritto di voto o sulle votazioni se accerta che il genere e l’entità delle irregolarità non sono in grado di influire essenzialmente sull’esito della votazione o dell’elezione.[^163]
+<sup>2bis</sup> Il governo cantonale respinge, senza esaminarli più approfonditamente, i ricorsi sul diritto di voto o sulle votazioni se accerta che il genere e l’entità delle irregolarità non sono in grado di influire essenzialmente sull’esito della votazione o dell’elezione.[^164]
 
-<sup>3</sup> Il governo cantonale notifica le decisioni su ricorso e le altre disposizioni giusta gli articoli 34–38 e 61 capoverso 2 della legge federale del 20 dicembre 1968[^164] sulla procedura amministrativa e le comunica anche alla Cancelleria federale.[^165]
+<sup>3</sup> Il governo cantonale notifica le decisioni su ricorso e le altre disposizioni giusta gli articoli 34–38 e 61 capoverso 2 della legge federale del 20 dicembre 1968[^165] sulla procedura amministrativa e le comunica anche alla Cancelleria federale.[^166]
 
-###### Art. 80[^166] Ricorso al Tribunale federale
+###### Art. 80[^167] Ricorso al Tribunale federale
 
-<sup>1</sup> Le decisioni su ricorso pronunciate dal governo cantonale (art. 77) possono essere impugnate con ricorso al Tribunale federale conformemente alla legge del 17 giugno 2005[^167] sul Tribunale federale.
+<sup>1</sup> Le decisioni su ricorso pronunciate dal governo cantonale (art. 77) possono essere impugnate con ricorso al Tribunale federale conformemente alla legge del 17 giugno 2005[^168] sul Tribunale federale.
 
-<sup>2</sup> Possono essere inoltre impugnate con ricorso al Tribunale federale le decisioni della Cancelleria federale inerenti al rifiuto dell’iscrizione nel registro dei partiti o alla non riuscita di un’iniziativa popolare o di un referendum. Il ricorso è inammissibile contro le note pubblicate nel Foglio federale indicanti che una domanda di referendum o un’iniziativa popolare non ha manifestamente raccolto il numero prescritto di firme valide (art. 66 cpv. 1 e 72 cpv. 1).[^168]
+<sup>2</sup> Possono essere inoltre impugnate con ricorso al Tribunale federale le decisioni della Cancelleria federale inerenti al rifiuto dell’iscrizione nel registro dei partiti o alla non riuscita di un’iniziativa popolare o di un referendum. Il ricorso è inammissibile contro le note pubblicate nel Foglio federale indicanti che una domanda di referendum o un’iniziativa popolare non ha manifestamente raccolto il numero prescritto di firme valide (art. 66 cpv. 1 e 72 cpv. 1).[^169]
 
 <sup>3</sup> I membri del comitato d’iniziativa possono impugnare con ricorso al Tribunale federale anche le decisioni della Cancelleria federale inerenti alla validità formale della lista delle firme (art. 69 cpv. 1) e al titolo dell’iniziativa (art. 69 cpv. 2).
 
-###### Art. 81 e 82[^169]
+###### Art. 81 e 82[^170]
 
 # Titolo settimo: Disposizioni comuni
 
 ###### Art. 83 Diritto cantonale
 
-In quanto la presente legge e i disposti federali esecutivi non contengano pertinenti disposizioni, s’applica il diritto cantonale. È riservata la legge federale del 16 dicembre 1943[^170] sull’organizzazione giudiziaria.
+In quanto la presente legge e i disposti federali esecutivi non contengano pertinenti disposizioni, s’applica il diritto cantonale. È riservata la legge federale del 16 dicembre 1943[^171] sull’organizzazione giudiziaria.
 
 ###### Art. 84 Impiego di ausili tecnici
 
-<sup>1</sup> Il Consiglio federale può autorizzare i governi cantonali ad emanare disposizioni deroganti alla presente legge per accertare con mezzi tecnici i risultati delle elezioni e votazioni.[^171]
+<sup>1</sup> Il Consiglio federale può autorizzare i governi cantonali ad emanare disposizioni deroganti alla presente legge per accertare con mezzi tecnici i risultati delle elezioni e votazioni.[^172]
 
-<sup>2</sup> L’utilizzazione di mezzi tecnici per le elezioni e le votazioni deve essere approvata dal Consiglio federale.[^172]
+<sup>2</sup> L’utilizzazione di mezzi tecnici per le elezioni e le votazioni deve essere approvata dal Consiglio federale.[^173]
 
-###### Art. 85[^173]
+###### Art. 85[^174]
 
-###### Art. 86[^174] Gratuità delle operazioni ufficiali
+###### Art. 86[^175] Gratuità delle operazioni ufficiali
 
 <sup>1</sup> Per le operazioni ufficiali in base alla presente legge non si possono riscuotere emolumenti. In caso di ricorso temerario o contrario alla buona fede, le spese possono essere addossate al ricorrente.
 
-<sup>2</sup> Nei procedimenti dinanzi al Tribunale federale, l’onere delle spese è disciplinato dalla legge del 17 giugno 2005[^175] sul Tribunale federale.
+<sup>2</sup> Nei procedimenti dinanzi al Tribunale federale, l’onere delle spese è disciplinato dalla legge del 17 giugno 2005[^176] sul Tribunale federale.
 
 ###### Art. 87 Rilevazioni statistiche
 
@@ -875,9 +1007,9 @@ In quanto la presente legge e i disposti federali esecutivi non contengano perti
 La Confederazione tiene statistiche sulle elezioni e votazioni popolari federali; tali statistiche, a livello comunale, distrettuale e cantonale, informano:
 
 - a. per le elezioni: sul numero di voti ottenuti dai candidati e dalle liste elettorali;
-- b. per le votazioni: sul numero di voti favorevoli ottenuti dagli oggetti in votazione.[^176]
+- b. per le votazioni: sul numero di voti favorevoli ottenuti dagli oggetti in votazione.[^177]
 
-<sup>1bis</sup> Il Consiglio federale può ordinare altre rilevazioni statistiche sulle elezioni al Consiglio nazionale e sulle votazioni popolari.[^177]
+<sup>1bis</sup> Il Consiglio federale può ordinare altre rilevazioni statistiche sulle elezioni al Consiglio nazionale e sulle votazioni popolari.[^178]
 
 <sup>2</sup> Udito il competente governo cantonale, può prevedere che in determinati Comuni il voto sia espresso separatamente in funzione del sesso e del gruppo d’età.
 
@@ -889,18 +1021,18 @@ La Confederazione tiene statistiche sulle elezioni e votazioni popolari federali
 
 ###### Art. 88 Modificazione di leggi federali
 
-…[^178]
+…[^179]
 
 ###### Art. 89 Abrogazione di leggi federali
 
 Sono abrogate:
 
-- a. la legge federale del 19 luglio 1872[^179] sulle elezioni e votazioni federali;
-- b. la legge federale del 17 giugno 1874[^180] concernente le votazioni popolari su leggi e risoluzioni federali;
-- c. la legge federale del 23 marzo 1962[^181] sul modo di procedere per la domanda d’iniziativa popolare concernente la revisione della Costituzione federale (legge sulle iniziative popolari);
-- d. la legge federale del 25 giugno 1965[^182] che istituisce delle agevolezze in materia di votazioni ed elezioni federali;
-- e. la legge federale dell’8 marzo 1963[^183] per la ripartizione dei deputati al Consiglio nazionale tra i Cantoni;
-- f. la legge federale del 14 febbraio 1919[^184] circa l’elezione del Consiglio nazionale.
+- a. la legge federale del 19 luglio 1872[^180] sulle elezioni e votazioni federali;
+- b. la legge federale del 17 giugno 1874[^181] concernente le votazioni popolari su leggi e risoluzioni federali;
+- c. la legge federale del 23 marzo 1962[^182] sul modo di procedere per la domanda d’iniziativa popolare concernente la revisione della Costituzione federale (legge sulle iniziative popolari);
+- d. la legge federale del 25 giugno 1965[^183] che istituisce delle agevolezze in materia di votazioni ed elezioni federali;
+- e. la legge federale dell’8 marzo 1963[^184] per la ripartizione dei deputati al Consiglio nazionale tra i Cantoni;
+- f. la legge federale del 14 febbraio 1919[^185] circa l’elezione del Consiglio nazionale.
 
 ## Capitolo 2: Diritto transitorio, esecuzione e entrata in vigore
 
@@ -910,11 +1042,11 @@ Sono abrogate:
 
 <sup>2</sup> Decorsi 18 mesi dall’entrata in vigore saranno accolte soltanto le liste di firme conformi alle disposizioni della presente legge.
 
-<sup>3</sup> …[^185]
+<sup>3</sup> …[^186]
 
-<sup>4</sup> …[^186]
+<sup>4</sup> …[^187]
 
-###### Art. 90a[^187] Disposizione transitoria della modifica del 25 settembre 2009
+###### Art. 90a[^188] Disposizione transitoria della modifica del 25 settembre 2009
 
 Alle iniziative popolari federali pendenti al momento dell’entrata in vigore della modifica del 25 settembre 2009 della presente legge si applica il nuovo diritto.
 
@@ -922,7 +1054,7 @@ Alle iniziative popolari federali pendenti al momento dell’entrata in vigore d
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni esecutive.
 
-<sup>2</sup> Le disposizioni cantonali esecutive richiedono, per essere valide, l’approvazione della Confederazione[^188]. Esse devono essere emanate entro 18 mesi dall’accettazione della presente legge da parte dell’Assemblea federale.
+<sup>2</sup> Le disposizioni cantonali esecutive richiedono, per essere valide, l’approvazione della Confederazione[^189]. Esse devono essere emanate entro 18 mesi dall’accettazione della presente legge da parte dell’Assemblea federale.
 
 ###### Art. 92 Referendum e entrata in vigore
 
@@ -930,194 +1062,195 @@ Alle iniziative popolari federali pendenti al momento dell’entrata in vigore d
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 1978[^189]
+Data dell’entrata in vigore: 1° luglio 1978[^190]
 
-[^1]: Abbreviazione introdotta dal n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^1]: Abbreviazione introdotta dalla cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^3]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
 [^4]: FF 1975 I 1313
-[^5]: Abrogato dal n. I della LF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^6]: Nuovo testo giusta il n. 3 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^7]: Per. 2 introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^8]: Per. 2 introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^9]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 dic. 1994 (RU 1994 2414; FF 1993 III 309).
-[^10]: Per. 2 introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^11]: Abrogati dal n. I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 309).
-[^12]: Nuovo testo giusta il n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^5]: Abrogato dalla cifra I della LF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^6]: Nuovo testo giusta l’all. n. 3 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^7]: Per. 2 introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^8]: Per. 2 introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^9]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 dic. 1994 (RU 1994 2414; FF 1993 III 309).
+[^10]: Per. 2 introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^11]: Abrogati dalla cifra I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 309).
+[^12]: Nuovo testo giusta la cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
 [^13]: RU 1978 1552
-[^14]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 dic. 1994 (RU 1994 2414; FF 1993 III 309).
-[^15]: Introdotto dal n. I della LF del 21 giu. 2002 , in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^16]: Introdotto dal n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
-[^17]: Abrogato dal n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, con effetto dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
-[^18]: Abrogato dal n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^19]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^20]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^21]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 15 gen. 2009 (RU 2009 1; FF 2006 8491 8509).
-[^22]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^23]: Nuovo testo giusta il n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
-[^24]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^25]: Per. introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^26]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^27]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^28]: Abrogata dal n. II della LF del 22 mar. 1991, con effetto dal 1° lug. 1992 (RU 1991 2388; FF 1990 III 393).
-[^29]: Nuova espr. giusta il n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^30]: Nuova espr. giusta il n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). Di detta mod. è tenuto conto in tutto il presente testo.
-[^31]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^32]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^33]: Introdotto dal n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^34]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^35]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^14]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 dic. 1994 (RU 1994 2414; FF 1993 III 309).
+[^15]: Introdotto dalla cifra I della LF del 21 giu. 2002 , in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^16]: Introdotto dalla cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^17]: Abrogato dalla cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, con effetto dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^18]: Abrogato dalla cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^19]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^20]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^21]: Introdotto dalla cifra I della LF del 5 ott. 2007, in vigore dal 15 gen. 2009 (RU 2009 1; FF 2006 8491 8509).
+[^22]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^23]: Nuovo testo giusta la cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^24]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^25]: Per. introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^26]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^27]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^28]: Abrogata dalla cifra II della LF del 22 mar. 1991, con effetto dal 1° lug. 1992 (RU 1991 2388; FF 1990 III 393).
+[^29]: Nuova espr. giusta la cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^30]: Nuova espr. giusta la cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). Di detta mod. è tenuto conto in tutto il presente testo.
+[^31]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^32]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^33]: Introdotto dalla cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^34]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^35]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
 [^36]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^37]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^37]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
 [^38]: Nuovo testo giusta l’art. 17 n. 1 della LF del 22 giu. 2007 sul censimento, in vigore dal 1° gen. 2008 (RU 2007 6743; FF 2007 55).
 [^39]: RS 431.112
-[^40]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^41]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^42]: Abrogato dal n. II 1 dell’all. alla L sul Parlamento del 13 dic. 2002, con effetto dal 3 dic. 2007 (RU 2003 3543; FF 2001 3097 4867).
-[^43]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° mar. 2000 (RU 2000 411; FF 1999 6784).
-[^44]: Introdotto dal n. I della LF del 18 mar. 1994 (RU 1994 2414; FF 1993 III 309). Abrogato dal n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^45]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^46]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^47]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^48]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^49]: Per. introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^50]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^51]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^52]: Introdotto dal n. I della LF del 21 giu. 2002 (RU 2002 3193; FF 2001 5665). Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^53]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^54]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^55]: Abrogato dal n. I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^56]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^57]: Nuovo testo del per. giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^58]: Nuovo testo del per. giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^59]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^60]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^61]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^62]: Introdotto dall’art. 21 n. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RU 2004 4929; FF 2003 6699). Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^63]: Introdotto dal n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^64]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^65]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^66]: Nuovo testo giusta il n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
-[^67]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^68]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^69]: Per. introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^70]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^71]: Secondo e terzo per. abrogati dal n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^72]: Abrogata dal n. II della LF del 22 mar. 1991, con effetto dal 1° lug. 1992 (RU 1991 2388; FF 1990 III 393).
-[^73]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^74]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^75]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^76]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^77]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^78]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^79]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^80]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^81]: Abrogato dal n. I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^82]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^83]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^84]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^85]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^86]: Introdotto dal n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^87]: Introdotto dal n. I della LF del 18 mar. 1994 (RU 1994 2414; FF 1993 III 309). Nuovo testo giusta il n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
-[^88]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^89]: Abrogata dal n. II della LF del 22 mar. 1991, con effetto dal 1° lug. 1992 (RU 1991 2388; FF 1990 III 393).
-[^90]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^91]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^92]: Nuovo testo giusta il n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
-[^93]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^94]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^95]: Per. introdotto dall’art. 21 n. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali, in vigore dal 1° gen. 2005 (RU 2004 4929; FF 2003 6699).
-[^96]: Introdotto dall’art. 17 n. I della LF del 21 mar. 1986 sulle pubblicazioni ufficiali, in vigore dal 15 mag. 1987 (RU 1987 600; FF 1983 III 333).
-[^97]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^98]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^99]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^100]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^101]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^102]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^103]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^104]: Le disp. rivedute del titolo quarto (art. 59-67) della legge si applicano soltanto agli atti legislativi approvati dalle Camere federali dopo il 31 mar. 1997(RU 1997 760 art. 2 cpv. 2).
-[^105]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^106]: Abrogato dal n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^107]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^108]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^109]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^110]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^111]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^112]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^40]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^41]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^42]: Abrogato dalla cifra II n. 1 dell’all. alla L sul Parlamento del 13 dic. 2002, con effetto dal 3 dic. 2007 (RU 2003 3543; FF 2001 3097 4867).
+[^43]: Nuovo testo giusta la cifra I della LF dell’8 ott. 1999, in vigore dal 1° mar. 2000 (RU 2000 411; FF 1999 6784).
+[^44]: Introdotto dalla cifra I della LF del 18 mar. 1994 (RU 1994 2414; FF 1993 III 309). Abrogato dalla cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^45]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^46]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^47]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^48]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^49]: Per. introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^50]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^51]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^52]: Introdotto dalla cifra I della LF del 21 giu. 2002 (RU 2002 3193; FF 2001 5665). Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^53]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^54]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^55]: Abrogato dalla cifra I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^56]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^57]: Nuovo testo del per. giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^58]: Nuovo testo del per. giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^59]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^60]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^61]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^62]: Introdotto dall’art. 21 n. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RU 2004 4929; FF 2003 6699). Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^63]: Introdotto dalla cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^64]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^65]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^66]: Nuovo testo giusta la cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^67]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^68]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^69]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^70]: Per. introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^71]: Secondo e terzo per. abrogati dalla cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^72]: Abrogata dalla cifra II della LF del 22 mar. 1991, con effetto dal 1° lug. 1992 (RU 1991 2388; FF 1990 III 393).
+[^73]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^74]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^75]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^76]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^77]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^78]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^79]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^80]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^81]: Abrogato dalla cifra I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^82]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^83]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^84]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^85]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^86]: Introdotto dalla cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^87]: Introdotto dalla cifra I della LF del 18 mar. 1994 (RU 1994 2414; FF 1993 III 309). Nuovo testo giusta la cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^88]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^89]: Abrogata dalla cifra II della LF del 22 mar. 1991, con effetto dal 1° lug. 1992 (RU 1991 2388; FF 1990 III 393).
+[^90]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^91]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^92]: Nuovo testo giusta la cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^93]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^94]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^95]: Introdotto dall’art. 17 cifra I della LF del 21 mar. 1986 sulle pubblicazioni ufficiali, in vigore dal 15 mag. 1987 (RU 1987 600; FF 1983 III 333).
+[^96]: Per. introdotto dall’art. 21 n. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali, in vigore dal 1° gen. 2005 (RU 2004 4929; FF 2003 6699).
+[^97]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^98]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^99]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^100]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^101]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^102]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^103]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^104]: Le disp. rivedute del titolo quarto (art. 59-67) della legge si applicano soltanto agli atti legislativi approvati dalle Camere federali dopo il 31 mar. 1997 (RU 1997 760 art. 2 cpv. 2).
+[^105]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^106]: Abrogato dalla cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^107]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^108]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^109]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^110]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^111]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^112]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
 [^113]: RS 311.0
-[^114]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^115]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^116]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^117]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^118]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^119]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^120]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^121]: Abrogato dal n. I della LF del 21 giu. 1996, con effetto dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^122]: Abrogato dal n. I della LF del 21 giu. 1996, con effetto dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^123]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^124]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^125]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^126]: Nuovo testo giusta il n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^127]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^128]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^129]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^130]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^131]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^114]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^115]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^116]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^117]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^118]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^119]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^120]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^121]: Abrogato dalla cifra I della LF del 21 giu. 1996, con effetto dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^122]: Abrogato dalla cifra I della LF del 21 giu. 1996, con effetto dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^123]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^124]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^125]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^126]: Nuovo testo giusta la cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^127]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^128]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^129]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^130]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^131]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
 [^132]: La mod. del titolo quinto (art. 68-74) della LF del 21 giu. 1996 (RU 1997 753) si applica soltanto alle iniziative popolari per le quali la raccolta delle firme ha avuto inizio dopo il 31 mar. 1997 (RU 1997 760 art. 2 cpv. 2).
-[^133]: Nuovo testo giusta il n. I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
-[^134]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^135]: Nuovo testo giusta il n. I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
-[^136]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^133]: Nuovo testo giusta la cifra I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
+[^134]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^135]: Nuovo testo giusta la cifra I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
+[^136]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
 [^137]: RS 311.0
-[^138]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^139]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^140]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^141]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^142]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^143]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^144]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^145]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^146]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^147]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
-[^148]: Introdotto dal n. I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
-[^149]: Abrogato dal n. I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), con effetto dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
-[^150]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^151]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° mar. 2000 (RU 2000 411; FF 1999 6784).
-[^152]: Introdotto dal n. I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
-[^153]: Introdotto dal n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° mar. 2015 (RU 2015 543; FF 2013 7909).
+[^138]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^139]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^140]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^141]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^142]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^143]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^144]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^145]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^146]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^147]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° apr. 1997 (RU 1997 753; FF 1993 III 309).
+[^148]: Introdotto dalla cifra I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
+[^149]: Abrogato dalla cifra I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), con effetto dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
+[^150]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^151]: Nuovo testo giusta la cifra I della LF dell’8 ott. 1999, in vigore dal 1° mar. 2000 (RU 2000 411; FF 1999 6784).
+[^152]: Introdotto dalla cifra I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
+[^153]: Introdotto dalla cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° mar. 2015 (RU 2015 543; FF 2013 7909).
 [^154]: RS 171.10
-[^155]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° mar. 2000 (RU 2000 411; FF 1999 6784).
-[^156]: Introdotta dal n. I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
-[^157]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^155]: Nuovo testo giusta la cifra I della LF dell’8 ott. 1999, in vigore dal 1° mar. 2000 (RU 2000 411; FF 1999 6784).
+[^156]: Introdotta dalla cifra I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
+[^157]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
 [^158]: RS 210
-[^159]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^160]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^161]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
-[^162]: Abrogato dal n. I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^163]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^164]: RS 172.021
-[^165]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^166]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^167]: RS 173.110
-[^168]: Nuovo testo giusta il n. I 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
-[^169]: Abrogati dal n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, con effetto dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^170]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 lett. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
-[^171]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^172]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
-[^173]: Abrogato dal n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, con effetto dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^174]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^175]: RS 173.110
-[^176]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^177]: Introdotto dal n. I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
-[^178]: Le mod. possono essere consultate alla RU 1978 688.
-[^179]: [CS 1 153; RU 1952 69, 1966 867 art. 9, 1971 1361]
-[^180]: [CS 1 168; RU 1962 848 art. 11 cpv. 3]
-[^181]: [RU 1962 848]
-[^182]: [RU 1966 867]
-[^183]: [RU 1963 435]
-[^184]: [CS 1 174; RU 1975 601]
-[^185]: Abrogato dal n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^186]: Introdotto dal n. III della LF del 9 mar. 1978 (RU 1978 1694; FF 1977 III 829). Abrogato dal n. II 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^187]: Introdotto dal n. I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
-[^188]: Espr. modificata dal n. III della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^189]: DCF del 24 mag. 1978.
+[^159]: Introdotto dalla cifra I della LF del 18 giu. 2021, in vigore dal 1° ott. 2022 (RU 2022 466; FF 2019 6555, 6831).
+[^160]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^161]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^162]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3193; FF 2001 5665).
+[^163]: Abrogato dalla cifra I della LF del 18 mar. 1994, con effetto dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^164]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^165]: RS 172.021
+[^166]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^167]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^168]: RS 173.110
+[^169]: Nuovo testo giusta la cifra I n. 1 della LF del 23 mar. 2007 che modifica la legislazione federale in materia di diritti politici, in vigore dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+[^170]: Abrogati dal n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, con effetto dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^171]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 cifra II n. 3 862 art. 52 n. 2 1323 cifra III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 cifra IV n. 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 cifra II n. 1 1665 cifra II, 1988 1776 all. II 1, 1989 504 art. 33 lett. a, 1990 938 cifra III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 cifra I n. 2, 2000 273 all. n. 6 416 cifra I n. 2 505 cifra I n. 1 2355 all. n. 1 2719, 2001 114 cifra I n. 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 cifra II n. 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. cifra II n. 4 lett. a 4557 all. cifra II n. 1, 2004 1985 all. cifra II n. 1 4719 all. cifra II n. 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
+[^172]: Nuovo testo giusta la cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^173]: Introdotto dalla cifra I della LF del 18 mar. 1994, in vigore dal 15 nov. 1994 (RU 1994 2414; FF 1993 III 309).
+[^174]: Abrogato dal n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, con effetto dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^175]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^176]: RS 173.110
+[^177]: Nuovo testo giusta la cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^178]: Introdotto dalla cifra I della LF del 26 set. 2014 (Elezione del Consiglio nazionale), in vigore dal 1° nov. 2015 (RU 2015 543; FF 2013 7909).
+[^179]: Le mod. possono essere consultate alla RU 1978 688.
+[^180]: [CS 1 153; RU 1952 69, 1966 867 art. 9, 1971 1361]
+[^181]: [CS 1 168; RU 1962 848 art. 11 cpv. 3]
+[^182]: [RU 1962 848]
+[^183]: [RU 1966 867]
+[^184]: [RU 1963 435]
+[^185]: [CS 1 174; RU 1975 601]
+[^186]: Abrogato dalla cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^187]: Introdotto dalla cifra III della LF del 9 mar. 1978 (RU 1978 1694; FF 1977 III 829). Abrogato dalla cifra II n. 4 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^188]: Introdotto dalla cifra I della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
+[^189]: Espr. modificata dalla cifra III della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^190]: DCF del 24 mag. 1978.

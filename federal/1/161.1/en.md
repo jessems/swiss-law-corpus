@@ -4,8 +4,8 @@ sr: "161.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Federal Act of 17 December 1976 on Political Rights"
 lang: "en"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20151101/en/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20151101-en-xml-1.xml"
+version: "2022-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20221023/en/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20221023-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,9 +15,9 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act<br>on Political Rights
 
-(PRA)**<sup>[^1]</sup>**
+(PRA)<sup>[^1]</sup>
 
-of 17 December 1976 (Status as of 1 November 2015)
+of 17 December 1976 (Status as of 23 October 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -55,7 +55,7 @@ Persons lacking legal capacity who are ineligible to vote in accordance with Art
 
 <sup>3</sup> Persons who are eligible to vote may vote in person or by post.[^9] Voting in electronic voting pilot schemes is governed by Article 8*a*.[^10]
 
-<sup>4</sup> and <sup>5</sup> …[^11]
+<sup>4 and <sup>5</sup></sup> ...[^11]
 
 <sup>6</sup> Votes may be cast by proxy at the polling station provided cantonal law permits this for cantonal votes and elections. Persons who are eligible to vote but who are unable to write may have their ballot paper completed in accordance with their instructions by person of their choice who is eligible to vote.[^12]
 
@@ -89,7 +89,7 @@ The cantons shall ensure that any person who, due to a disability or any other r
 
 <sup>2</sup> The verification of eligibility to vote, voting secrecy and the counting of all the votes cast must be guaranteed and abuses prevented.
 
-<sup>3</sup> …[^16]
+<sup>3</sup> ...[^16]
 
 <sup>4</sup> The Federal Council shall regulate the details of such schemes.
 
@@ -99,15 +99,15 @@ The cantons shall ensure that any person who, due to a disability or any other r
 
 ###### Art. 10 Organisation
 
-<sup>1</sup> The Federal Council shall determines the rules by which polling days are appointed. In doing so, it shall take account of the requirements of those eligible to vote, parliament, the cantons, the parties and the agencies responsible for effecting service of voting documents, and shall avoid any collisions of dates that may result from differences between the calendar year and the church year.[^18]
+<sup>1</sup> The Federal Council shall determine the rules by which polling days are appointed. In doing so, it shall take account of the requirements of those eligible to vote, parliament, the cantons, the parties and the agencies responsible for effecting service of voting documents, and shall avoid any collisions of dates that may result from differences between the calendar year and the church year.[^18]
 
-<sup>1bis</sup> The Federal Council shall determine, four months prior to the polling day at the latest, which proposals are to be submitted to the vote of the People. This period of four months may be reduced in the case of federal acts that have been declared to be urgent.[^19]
+<sup>1bis</sup> The Federal Council shall determine, four months prior to the polling day at the latest, which proposals are to be submitted to a popular vote. This period of four months may be reduced in the case of emergency federal acts.[^19]
 
 <sup>2</sup> Each canton is responsible for the conduct of the vote within its own territory and issues the required regulations.
 
 ###### Art. 10a[^20] Information for persons eligible to vote
 
-<sup>1</sup> The Federal Council shall continually inform persons eligible to vote about federal proposals to be submitted to the vote of the People.
+<sup>1</sup> The Federal Council shall continually inform persons eligible to vote about federal proposals to be submitted to a popular vote.
 
 <sup>2</sup> In doing so, it shall comply with the principles of completeness, objectivity, transparency and proportionality.
 
@@ -115,37 +115,39 @@ The cantons shall ensure that any person who, due to a disability or any other r
 
 <sup>4</sup> It shall not make a recommendation on how to vote that diverges from the position of the Federal Assembly.
 
-###### Art. 11 Proposals submitted to a vote of the People, ballot papers and <br>explanatory statements [^21]
+###### Art. 11 Proposals submitted to a popular vote, ballot papers and explanatory statements[^21]
 
-<sup>1</sup> The Confederation shall provide the cantons with the proposals to be submitted to a vote of the People and the ballot papers.
+<sup>1</sup> The Confederation shall provide the cantons with the proposals to be submitted to a popular vote and the ballot papers.
 
 <sup>2</sup> Each proposal shall be accompanied by a short, objective explanation from the Federal Council that shall also take account of the opinions of significant minorities. The proposal must contain the wording of the questions on the ballot paper. In the case of popular initiatives and referendums, the initiative committee shall inform the Federal Council of their arguments and the Federal Council shall take such arguments into account in its explanatory statement. The Federal Council may amend or reject defamatory, blatantly false or excessively long statements. References to electronic sources may be included in the explanatory statement only if the author of the references declares in writing that none of the content of the sources is illegal and that the sources are not linked to electronic publications with illegal content.[^22]
 
-<sup>3</sup> Persons eligible to vote shall receive the documents required to cast a valid vote under cantonal law (ballot paper, polling card, official voting envelope, validation stamp[^23], etc.) at least three and no more than four weeks prior to the polling day. Proposals submitted to a vote of the People and explanatory statements may be sent at an earlier date. The Federal Chancellery shall publish the proposals and the explanatory statement electronically at least six weeks prior to the polling day.[^24] [^25]
+<sup>3</sup> Persons eligible to vote shall receive the documents required to cast a valid vote under cantonal law (ballot paper, polling card, official voting envelope, validation stamp[^23], etc.) at least three and no more than four weeks prior to the polling day. The proposal submitted to a popular vote and the explanatory statements may be sent at an earlier date. The Federal Chancellery shall publish the proposals and the explanatory statement electronically at least six weeks prior to the polling day.[^24] [^25]
 
 <sup>4</sup> The cantons may by law authorise communes to send only one copy of the proposals and the explanatory statements to each household unless a member of the household who is eligible to vote requests that personal copies be sent.[^26]
 
 ###### Art. 12 Invalid ballot papers
 
-<sup>1</sup> Ballot papers are invalid if they
+<sup>1</sup>
+
+Ballot papers are invalid if they:
 
 - a. are not official;
 - b. have been completed other than by hand;
 - c. do not permit the intention of the voter to be clearly recognised;
 - d. contain defamatory remarks or obviously irrelevant markings;
-- e.[^27] …
+- e.[^27] ...
 
 <sup>2</sup> Grounds for invalidity or nullity that relate to cantonal procedures (official voting envelope, validation stamp, etc.) are reserved.
 
 <sup>3</sup> In the case of electronic voting pilot schemes[^28], the legislation of each canton conducting such a scheme shall determine the requirements according to which votes are validly cast and the grounds for invalidity.[^29]
 
-###### Art. 13 Determination of the result of the vote [^30]
+###### Art. 13 Determination of the result of the vote[^30]
 
 <sup>1</sup> Blank and invalid ballot papers shall be disregarded when determining the result of the vote.
 
 <sup>2</sup> Where the yes-votes in a canton are equal in number to the no-votes, the vote of that canton shall be counted towards the cantons voting no.[^31]
 
-<sup>3</sup> A very close result requires a recount if there are credible allegations of irregularities that by their nature and extent could have influenced the federal result.[^32]
+<sup>3</sup> A very close result only requires a recount if there are credible allegations of irregularities that by their nature and extent could have influenced the federal result.[^32]
 
 ###### Art. 14 Report on the vote
 
@@ -163,7 +165,7 @@ The cantons shall ensure that any person who, due to a disability or any other r
 
 <sup>3</sup> Amendments to the Federal Constitution shall come into force on their adoption by the People and the cantons, unless the proposal provides otherwise.
 
-<sup>4</sup> Where a change in the law cannot be delayed and as soon as the result of the vote is beyond dispute, the Federal Council or the Federal Assembly may bring draft legislation or federal decrees on the adoption of international treaties provisionally into force prior to the completion of the validation procedure, or in the case of acts that have been declared to be urgent, allow such acts to continue in force, or repeal the same.[^36]
+<sup>4</sup> Where a change in the law cannot be delayed and as soon as the result of the vote is beyond dispute, the Federal Council or the Federal Assembly may bring draft legislation or federal decrees on the adoption of international treaties provisionally into force prior to the completion of the validation procedure, or in the case of emergency federal acts, allow such acts to remain in force provisionally, or repeal the same.[^36]
 
 # Title 3 Election of the National Council
 
@@ -235,7 +237,7 @@ The candidate lists must provide the following details for each candidate:
 
 Each candidate list must bear a designation that is sufficient to distinguish it from other lists. Groups that submit lists of candidates with identical elements in the main designation and that intend to combine such lists shall declare one of these candidate lists to be the parent list.[^48]
 
-###### Art. 24 Quorum of signatures [^49]
+###### Art. 24 Quorum of signatures[^49]
 
 <sup>1</sup>
 
@@ -352,21 +354,23 @@ Votes for candidates who have died in the period since the final rectification o
 
 <sup>2</sup> Where more than one regional list with the same designation has been submitted in any canton, additional votes on a ballot paper that does not designate the region are counted towards the list relating to the region in which the ballot paper is handed in.[^66]
 
-<sup>2bis</sup> In the case of the other possible applications of Article 31 paragraph 1<sup>bis</sup>, the additional votes are counted towards the list whose designation is entered on the ballot paper. The additional votes on insufficiently designated ballot papers are counted towards the electoral list that has been declared to be the parent list by the group.[^67] [^68]
+<sup>2bis</sup> In the case of the other possible applications of Article 31 paragraph 1<sup>bis</sup>, the additional votes are counted towards the list whose designation is entered on the ballot paper.[^67] The additional votes on insufficiently designated ballot papers are counted towards the electoral list that has been declared to be the parent list by the group.[^68]
 
-<sup>3</sup> Names that do not appear on any electoral list pertaining to the constituency are deleted. …[^69]
+<sup>3</sup> Names that do not appear on any electoral list pertaining to the constituency are deleted. ...[^69]
 
 <sup>4</sup> Where there is a contradiction between the electoral list designation and the reference number, the electoral list designation shall take precedence.
 
 ###### Art. 38 Invalid ballot papers and candidate votes
 
-<sup>1</sup> Ballot papers are invalid if they
+<sup>1</sup>
+
+Ballot papers are invalid if they:
 
 - a. do not contain the name of a candidate standing in the constituency;
 - b. are not official;
-- c. have been completed or altered other than by hand;;
+- c. have been completed or altered other than by hand;
 - d. contain defamatory remarks or obviously irrelevant markings;
-- e.[^70] …
+- e.[^70] ...
 
 <sup>2</sup>
 
@@ -393,13 +397,13 @@ Following the close of voting, the cantons shall establish the following on the 
 - f. in respect of combined lists, the total of the votes cast in favour of the group on the lists;
 - g. the number of blank votes.
 
-###### Art. 40 Initial allocation of mandates to the electoral lists [^77]
+###### Art. 40 Initial allocation of mandates to the electoral lists[^77]
 
 <sup>1</sup> The number of valid party votes for all the electoral lists is divided by a number equivalent to the number of mandates to be allocated plus one. To obtain the allocation number, the result is rounded up to the nearest whole number, unless it is already a whole number, in which case it is increased to the next highest whole number.[^78]
 
 <sup>2</sup> Each electoral list shall be allocated as many mandates as the number obtained by dividing the number of votes cast in favour of the list by the allocation number.
 
-<sup>3</sup> …[^79]
+<sup>3</sup> ...[^79]
 
 ###### Art. 41[^80] Additional allocations
 
@@ -407,11 +411,11 @@ Following the close of voting, the cantons shall establish the following on the 
 
 Where not all of the mandates have been allocated, the mandates remaining shall be allocated individually and one after the other according to the following rules:
 
-- a. the number of votes cast in favour of each electoral list is divided by a number equivalent to the number of mandates already allocated to that list plus one.
-- b. the next mandate is allocated to the electoral list that has the largest quotient.
-- c. if more than one list is entitled to the next mandate as they have the same quotient, then the next mandate is allocated to the list that achieved the highest remainder in the division according to Article 40 paragraph 2.
-- d. if there are still two or more lists with the same right to the mandate, the mandate goes to the list that has obtained the highest number of party votes.
-- e. if more than one list still has the same right to the mandate, the first mandate is allocated to the list whose candidate for the mandate has obtained the highest number of votes.
+- a. the number of votes cast in favour of each electoral list is divided by a number equivalent to the number of mandates already allocated to that list plus one;
+- b. the next mandate is allocated to the electoral list that has the largest quotient;
+- c. if more than one list is entitled to the next mandate as they have the same quotient, then the next mandate is allocated to the list that achieved the highest remainder in the division according to Article 40 paragraph 2;
+- d. if there are still two or more lists with the same right to the mandate, the mandate goes to the list that has obtained the highest number of party votes;
+- e. if more than one list still has the same right to the mandate, the first mandate is allocated to the list whose candidate for the mandate has obtained the highest number of votes;
 - f. if more than one candidate has obtained the same highest number of votes, the mandate is allocated by drawing lots.
 
 <sup>2</sup> This procedure is repeated until all the mandates have been allocated.
@@ -463,7 +467,7 @@ The canton may publish electronically and in the cantonal gazette all candidacie
 - c. sex;
 - d. home address including postcode;
 - e. place and canton of origin;
-- f. party or political group affiliation: and
+- f. party or political group affiliation; and
 - g. occupation.[^84]
 
 <sup>2</sup> Cantonal legislation may provide for a tacit election where only one valid nomination has been submitted to the responsible cantonal authority by 12.00 noon on the forty-eighth day (seventh Monday) prior to the election.[^85]
@@ -474,13 +478,15 @@ The cantons shall arrange for a ballot paper to be delivered to each person elig
 
 ###### Art. 49 Invalid ballot papers
 
-<sup>1</sup> Ballot papers are deemed invalid if they
+<sup>1</sup>
+
+Ballot papers are deemed invalid if they:
 
 - a. contain the names of more than one person;
 - b. are not official;
 - c. have been completed other than by hand;
 - d. contain defamatory remarks or obviously irrelevant markings;
-- e.[^87] …
+- e.[^87] ...
 
 <sup>2</sup> Grounds for invalidity or nullity that relate to the cantonal procedure (official voting envelope, validation stamp, etc.) remain reserved.[^88]
 
@@ -511,7 +517,7 @@ Articles 47–49 also apply to by-elections.
 
 <sup>2</sup> The canton shall publish the results obtained by each candidate and, where applicable, each list in the official cantonal gazette within eight days of the polling day at the latest, making reference to the right to contest the result.[^92]
 
-<sup>3</sup> The results of general, supplementary and by-elections shall be published in the Federal Gazette. They shall also be published in full in the online version of the Federal Gazette.[^93] [^94]
+<sup>3</sup> The results of general, supplementary and by-elections shall be published in the Federal Gazette.[^93] They shall also be published in full in the online version of the Federal Gazette.[^94]
 
 <sup>4</sup> The canton shall send the election report to the Federal Chancellery immediately following the expiry of the period allowed for lodging an appeal contesting the election (Art. 77 para. 2). The ballot papers shall be delivered to the location appointed by the Federal Chancellery within ten days of the expiry of the period allowed for lodging an appeal contesting the election.[^95]
 
@@ -621,7 +627,7 @@ Any person who downloads a signature list for requesting a referendum that has b
 
 ###### Art. 64 Prohibition of inspection[^118]
 
-<sup>1</sup> …[^119]
+<sup>1</sup> ...[^119]
 
 <sup>2</sup> Signature lists that have been submitted are not returned and may not be inspected.
 
@@ -679,10 +685,10 @@ A request for a referendum is declared invalid if:
 The signature list (on forms, sheets of paper or cards) that is used to collect signatures for a popular initiative must contain the following information:[^131]
 
 - a. the canton and the political commune in which the signatory is eligible to vote;
-- [tab] b.[^132] the title and text of the initiative, together with the date of its publication in the Federal Gazette;
+- b.[^132] the title and text of the initiative, together with the date of its publication in the Federal Gazette;
 - c.[^133] a withdrawal clause within the meaning of Article 73;
-- [tab] d.[^134] reference to the fact that Any person who falsifies the result of a signature collection for a popular initiative (Art. 282 SCC[^135]) or who offers or accepts bribes in connection with a signature collection (Art. 281 SCC) commits an offence;
-- [tab] e.[^136] the names and addresses of at least seven and no more than 27 authors of the initiative, all of whom must be eligible to vote (the initiative committee).
+- d.[^134] reference to the fact that Any person who falsifies the result of a signature collection for a popular initiative (Art. 282 SCC[^135]) or who offers or accepts bribes in connection with a signature collection (Art. 281 SCC) commits an offence;
+- e.[^136] the names and addresses of at least seven and no more than 27 authors of the initiative, all of whom must be eligible to vote (the initiative committee).
 
 <sup>2</sup> Article 60 paragraph 2 also applies to popular initiatives.[^137]
 
@@ -722,7 +728,7 @@ The following are invalid:
 - b. signatures of signatories whose eligibility to vote is not certified;
 - c. signatures on lists that have been submitted after the period allowed for the collection of signatures.[^143]
 
-<sup>3</sup> The Federal Chancellery shall publishes the ruling on the success of the initiative in the Federal Gazette together with details of the numbers of valid and invalid signatures for each canton.
+<sup>3</sup> The Federal Chancellery shall publish the ruling on the success of the initiative in the Federal Gazette together with details of the numbers of valid and invalid signatures for each canton.
 
 ###### Art. 73[^144] Withdrawal
 
@@ -748,7 +754,7 @@ The conditional withdrawal becomes effective as soon as:
 
 ###### Art. 74[^146]
 
-###### Art. 75 Examination of validity [^147]
+###### Art. 75 Examination of validity[^147]
 
 <sup>1</sup> If the text of a popular initiative fails to comply with the principles of cohesion of subject matter (Art. 139 para. 3 and Art. 194 para. 2 Federal Constitution) or consistency of form (Art. 139 para. 3 and Art. 194 para. 3 Federal Constitution), or if the popular initiative violates mandatory provisions of international law (Art. 139 para. 3, Art. 193 para. 4 and Art. 194 para. 2 Federal Constitution), the Federal Assembly shall declare the initiative to be invalid as a whole or in part, to the extent that this is required.[^148]
 
@@ -760,9 +766,9 @@ The conditional withdrawal becomes effective as soon as:
 
 <sup>1</sup> The Federal Council shall submit the popular initiative to a popular vote within ten months of the final vote thereon in the Federal Assembly, but at the latest ten months after expiry of the statutory period allowed for Parliament to consider the popular vote.
 
-<sup>2</sup> In the event of a conditional withdrawal in favour of an indirect counter-proposal, the Federal Council shall submit the popular initiative to the vote of the People and the cantons within ten months of its validation in accordance with Article 15 paragraph 1 of the result of the popular vote rejecting the indirect counter-proposal.
+<sup>2</sup> In the event of a conditional withdrawal in favour of an indirect counter-proposal, the Federal Council shall submit the popular initiative to a popular vote and the cantons within ten months of its validation in accordance with Article 15 paragraph 1 of the result of the popular vote rejecting the indirect counter-proposal.
 
-<sup>3</sup> If a popular initiative in the form of a general proposal is approved, the draft amendment to the Constitution shall be submitted to a vote of the People and the cantons within ten months of the final vote in the Federal Assembly.
+<sup>3</sup> If a popular initiative in the form of a general proposal is approved, the draft amendment to the Constitution shall be submitted to a popular vote and the cantons within ten months of the final vote in the Federal Assembly.
 
 <sup>3bis</sup> The time limits in paragraphs 1–3 shall be extended by six months if they begin less than ten months but more than three months before the next general election to the National Council.[^150]
 
@@ -790,7 +796,7 @@ Where the Federal Assembly decides to submit a counter-proposal, three questions
 
 A political party may be officially registered with the Federal Chancellery:
 
-- a. if it has the legal form of an association in terms of Articles 60-79 of the Swiss Civil Code [^155]; and
+- a. if it has the legal form of an association in terms of Articles 60–79 of the Swiss Civil Code [^155]; and
 - b. if it is represented in the same name by at least one member in the National Council or by at least three members in each of any three cantonal parliaments.
 
 <sup>2</sup>
@@ -803,6 +809,138 @@ For entry in the Register of Political Parties, the association shall file the f
 
 <sup>3</sup> The Federal Chancellery shall maintain a register of the information filed by political parties. This shall be a public register. The Federal Assembly shall enact an ordinance to regulate the details of the register.
 
+# Title 5b[^156] Transparency in Political Funding
+
+###### Art. 76b Duty of disclosure for political parties
+
+<sup>1</sup> The political parties represented in the Federal Assembly shall disclose their funding.
+
+<sup>2</sup>
+
+They shall fulfil this duty by disclosing the following to the competent body:
+
+- a. their income;
+- b. all economic donations made to them voluntarily (monetary and non-monetary donations) and exceeding the value of 15,000 Swiss francs per donor and year;
+- c. the contributions of the individual mandate holders.
+
+<sup>3</sup> Members of the Federal Assembly who do not belong to a political party shall disclose monetary and non-monetary donations in accordance with paragraph 2 letter b.
+
+###### Art. 76c Duty of disclosure in election and popular vote campaigns
+
+<sup>1</sup> Individuals, legal entities and partnerships that run a campaign related to an election to the National Council or a federal vote must disclose the funding thereof if they spend more than 50,000 francs.
+
+<sup>2</sup>
+
+They shall fulfil this duty by disclosing the following to the competent body:
+
+- a. the budgeted income and the final statement of income;
+- b. monetary and non-monetary donations received in the 12 months preceding the vote or election and exceeding the value of 15,000 francs per donor and campaign.
+
+<sup>3</sup> Individuals, legal entities and partnerships that have run a campaign for the election of a member of the Council of States and have spent more than 50,000 francs on this campaign must disclose the final statement of income and the monetary and non-monetary donations specified in paragraph 2 letter b.
+
+<sup>4</sup> If two or more persons or partnerships run a joint campaign, they must jointly submit the budgeted income and the final statement of income; in the case of elections to the Council of States, only the final statement of income is required. The monetary and non-monetary donations granted to them and their expenses shall be added together. The Federal Council shall regulate the details.
+
+###### Art. 76d Deadlines and modalities of the disclosure obligation
+
+<sup>1</sup>
+
+The following shall be submitted:
+
+- a. the information specified in Article 76*b* every year;
+- b. in the case of popular votes and elections to the National Council, the budgeted income 45 days before, and the final account of income and the monetary and non-monetary donations specified in Article 76*c* paragraph 2 letter b 60 days after the popular vote or election;
+- c. in the case of elections to the Council of States, the final statement of income and the monetary and non-monetary donations specified in Article 76*c* paragraph 2 letter b 30 days after taking office.
+
+<sup>2</sup> Between the deadline for submitting the budgeted income and the date of the election or vote, the monetary and non-monetary donations specified in Article 76*c* paragraph 2 letter b shall be reported to the competent body without delay.
+
+<sup>3</sup> The monetary and non-monetary donations shall be shown separately in the budgeted income and in the final statement of income.
+
+<sup>4</sup> When reporting monetary and non-monetary donations worth more than 15,000 francs, the value and date of the benefit as well as the surname, first name and commune of residence or the business name and registered office of the donor must be stated.
+
+<sup>5</sup> The information specified in paragraph 4 shall be substantiated.
+
+<sup>6</sup> The Federal Council shall specify the form in which the information is reported.
+
+###### Art. 76e Verification
+
+<sup>1</sup> The competent body shall verify whether all the information and documents specified in Articles 76*b* and 76*c* have been submitted by the political actors within the deadline. The accuracy of the information and documents shall be verified on a random basis.
+
+<sup>2</sup> If the competent body establishes that any information and documents have not been submitted on time or are inaccurate, it shall request the actors responsible to provide the required information and documents and shall set a deadline for them to do so.
+
+<sup>3</sup> If the information and documents are not provided within the deadline set, the competent body is obliged to report offences which have come to its attention during the verification process to the competent prosecution authority. When setting deadlines in accordance with paragraph 2, it shall draw attention to this obligation to report offences.
+
+###### Art. 76f Publication
+
+<sup>1</sup> On completing the verification process in accordance with Article 76*e*, the competent body shall publish the information and the documents on its website.
+
+<sup>2</sup>
+
+The following deadlines for publication apply:
+
+- a. the information pursuant to Article 76*d* paragraph 1 letter a shall be published every year;
+- b. the information specified in Article 76*d* paragraph 1 letters b and c shall be published no later than 15 days after its receipt by the competent body.
+
+<sup>3</sup> The information on monetary and non-monetary donations to be reported immediately in accordance with Article 76*d* paragraph 2 shall be published on receipt.
+
+###### Art. 76g Competent body
+
+The Federal Council shall designate the competent authority for verification and publication.
+
+###### Art. 76h Anonymous donations and donations from abroad
+
+<sup>1</sup>
+
+It is prohibited for political actors in accordance with Articles 76*b* and 76*c* to accept:
+
+- a. monetary and non-monetary donations made anonymously; or
+- b. monetary and non-monetary donations from abroad.
+
+<sup>2</sup> Monetary and non-monetary donations from Swiss citizens resident abroad are not regarded as donations from abroad.
+
+<sup>3</sup>
+
+Any person who receives an anonymous monetary or non-monetary donation must:
+
+- a. ascertain the source in accordance with Article 76*d* paragraph 4; or
+- b. return the donation if possible; if returning the donation is not possible or not practicable, the donation must be reported to the competent body and handed over to the Confederation.
+
+<sup>4</sup> Any person who receives a monetary or non-monetary donation from abroad must return it. If returning the donation is not possible or not practicable, the donation must be reported to the competent body and handed over to the Confederation.
+
+<sup>5</sup> In derogation from paragraphs 1–4, political actors in accordance with Article 76*c* paragraph 3 must disclose the amounts of anonymous monetary and non-monetary donations and monetary and non-monetary donations from abroad made to them in respect of the campaign for the election of a member of the Council of States in the final account in accordance with Article 76*d* paragraph 1 letter c.
+
+###### Art. 76i Processing of personal data and exchange of information
+
+<sup>1</sup>
+
+In order to perform its statutory duties, in particular for verification and publication purposes, the competent body is authorised to process the following personal data:
+
+- a. data on the identity and financial circumstances of political actors in accordance with Articles 76*b* and 76*c*;
+- b. data on the identity of persons who provide monetary and non-monetary donations to political actors in accordance with Articles 76*b* and 76*c*;
+- c. data on the identity of mandate holders who pay a contribution to the political parties in accordance with Article 76*b*.
+
+<sup>2</sup>
+
+The competent body may pass on to the following authorities the information on political actors, such as personal data, that is required to perform their statutory duties:
+
+- a. the cantonal and communal authorities responsible under cantonal law for transparency in political funding;
+- b. the competent prosecution authorities, when reporting an offence in accordance with Article 76*e* paragraph 3.
+
+<sup>3</sup> At the request of the competent body in accordance with Article 76*g*, the cantonal and communal authorities that are responsible under cantonal law for transparency in political funding shall provide the competent body with the information, such as personal data, that is required to carry out the verification process and for publication.
+
+###### Art. 76j Criminal provisions
+
+<sup>1</sup>
+
+A fine of up to 40,000 francs shall be imposed on anyone who wilfully:
+
+- a. fails to comply with a duty of disclosure under Articles 76b–76d;
+- b. fails to comply with an obligation under Article 76h paragraphs 3–5.
+
+<sup>2</sup> The cantons are responsible for prosecution.
+
+###### Art. 76k Reservation of cantonal legislation
+
+The cantons shall have the right to issue stricter provisions on the disclosure of the funding of cantonal political actors when exercising political rights at federal level.
+
 # Title 6 Rights of Appeal
 
 ###### Art. 77 Appeals
@@ -811,17 +949,17 @@ For entry in the Register of Political Parties, the association shall file the f
 
 An appeal may be filed with the cantonal government:
 
-- a.[^156] in respect of a violation of the provisions on voting rights in terms of Articles 2-4, Article 5 paragraphs 3 and 6 and Articles 62 and 63 (appeal on a matter related to voting rights);
-- b.[^157] in respect of irregularities at popular votes (appeal on a matter related to popular votes);
+- a.[^157] in respect of a violation of the provisions on voting rights in terms of Articles 2–4, Article 5 paragraphs 3 and 6 and Articles 62 and 63 (appeal on a matter related to voting rights);
+- b.[^158] in respect of irregularities at popular votes (appeal on a matter related to popular votes);
 - c. in respect of irregularities in the preparation for and conduct of elections to the National Council (appeal on a matter related to elections).
 
-<sup>2</sup> The appeal must be filed by registered mail within three days of the grounds for appeal being ascertained, and at the latest on the third day following publication of the results in the official cantonal gazette.[^158]
+<sup>2</sup> The appeal must be filed by registered mail within three days of the grounds for appeal being ascertained, and at the latest on the third day following publication of the results in the official cantonal gazette.[^159]
 
 ###### Art. 78 Appeal petition
 
 <sup>1</sup> The appeal petition must contain a brief summary of the facts of the case in justification of the appeal.
 
-<sup>2</sup> …[^159]
+<sup>2</sup> ...[^160]
 
 ###### Art. 79 Appeal decisions and rulings
 
@@ -829,50 +967,50 @@ An appeal may be filed with the cantonal government:
 
 <sup>2</sup> If the cantonal government establishes, whether on the basis of the appeal or in the course of its own duties, that there have been irregularities, it shall issue the orders required to remedy the deficiencies established, if possible prior to the conclusion of the election or popular vote procedure.
 
-<sup>2bis</sup> The cantonal government shall reject any appeals on matters relating to popular votes or elections without conducting a detailed investigation if the irregularities complained of are not sufficient either in their nature or in their extent to have a material influence on the result of the vote as a whole.[^160]
+<sup>2bis</sup> The cantonal government shall reject any appeals on matters relating to popular votes or elections without conducting a detailed investigation if the irregularities complained of are not sufficient either in their nature or in their extent to have a material influence on the result of the vote as a whole.[^161]
 
-<sup>3</sup> The cantonal government shall give notice of its decision and any rulings issued in accordance with Articles 34-38 and 61 paragraph 2 of the Administrative Procedure Act [^161] and shall notify the Federal Chancellery.[^162]
+<sup>3</sup> The cantonal government shall give notice of its decision and any rulings issued in accordance with Articles 34–38 and 61 paragraph 2 of the Administrative Procedure Act of 20 December 1968[^162] and shall notify the Federal Chancellery.[^163]
 
-###### Art. 80[^163] Appeal to the Federal Supreme Court
+###### Art. 80[^164] Appeal to the Federal Supreme Court
 
-<sup>1</sup> An appeal may be filed with the Federal Supreme Court against appeal decisions of the cantonal government (Art. 77) in accordance with the Federal Supreme Court Act of 17 June 2005[^164].
+<sup>1</sup> An appeal may be filed with the Federal Supreme Court against appeal decisions of the cantonal government (Art. 77) in accordance with the Federal Supreme Court Act of 17 June 2005[^165].
 
-<sup>2</sup> An appeal to the Swiss Federal Supreme Court shall also be permitted against rulings issued by the Federal Chancellery on the refusal to make an entry in the Register of Political Parties or on the failure of a popular initiative or of a request for a referendum. No appeal shall be permitted against a simple notice in the Federal Gazette relating to a clear failure to achieve a quorum in respect of a popular initiative or request for a referendum at federal level (Art. 66 para. 1 and Art. 72 para. 1).[^165]
+<sup>2</sup> An appeal to the Swiss Federal Supreme Court shall also be permitted against rulings issued by the Federal Chancellery on the refusal to make an entry in the Register of Political Parties or on the failure of a popular initiative or of a request for a referendum. No appeal shall be permitted against a simple notice in the Federal Gazette relating to a clear failure to achieve a quorum in respect of a popular initiative or request for a referendum at federal level (Art. 66 para. 1 and Art. 72 para. 1).[^166]
 
 <sup>3</sup> The members of the initiative committee are also entitled to appeal against rulings issued by the Federal Chancellery relating to the formal validity of a signature list (Art. 69 para. 1) and relating to the title of an initiative (Art. 69 para. 2).
 
-###### Art. 81 and 82[^166]
+###### Art. 81 and 82[^167]
 
 # Title 7 General Provisions
 
 ###### Art. 83 Cantonal law
 
-In the absence of any provisions in this Act and the implementing ordinances issued by the Confederation, cantonal law applies. The provisions of the Federal Act of 16 December 1943 on the Administration of Federal Justice are reserved[^167].
+In the absence of any provisions in this Act and the implementing ordinances issued by the Confederation, cantonal law applies. The provisions of the Federal Act of 16 December 1943[^168] on the Administration of Federal Justice are reserved.
 
 ###### Art. 84 Use of technical aids
 
-<sup>1</sup> The Federal Council may authorise cantonal governments to enact provisions that derogate from this Act for the purposes of ascertaining the results of elections and popular votes by using technical aids.[^168]
+<sup>1</sup> The Federal Council may authorise cantonal governments to enact provisions that derogate from this Act for the purposes of ascertaining the results of elections and popular votes by using technical aids.[^169]
 
-<sup>2</sup> Election and popular vote procedures that use technical aids shall require the approval of the Federal Council.[^169]
+<sup>2</sup> Election and popular vote procedures that use technical aids shall require the approval of the Federal Council.[^170]
 
-###### Art. 85[^170]
+###### Art. 85[^171]
 
-###### Art. 86[^171] Administrative procedures: no fees or costs
+###### Art. 86[^172] Administrative procedures: no fees or costs
 
 <sup>1</sup> No fees or costs may be charged for any administrative procedures carried out based on this Act. In the case of appeals lodged that are dilatory in their nature or that violate the principles of good faith, the costs may be imposed on the appellant.
 
-<sup>2</sup> In proceedings before the Federal Supreme Court, the obligation to pay fees or costs is governed by the Federal Supreme Court Act of 17 June 2005[^172].
+<sup>2</sup> In proceedings before the Federal Supreme Court, the obligation to pay fees or costs is governed by the Federal Supreme Court Act of 17 June 2005[^173].
 
 ###### Art. 87 Statistical surveys
 
-<sup>1</sup> The Federal Council may order that statistical surveys be carried out in respect of elections to the National Council or popular votes.
+<sup>1</sup>
 
 The Confederation shall keep statistics on federal elections and popular votes; these shall provide information at communal, district and cantonal levels on:
 
 - a. in the case of elections: the number of votes that the candidates and electoral lists received;
-- b. in the case of votes: the number of votes in favour of the proposals being voted on.[^173]
+- b. in the case of votes: the number of votes in favour of the proposals being voted on.[^174]
 
-<sup>1bis</sup> The Federal Council may order additional statistical surveys on the elections to the National Council and on popular votes.[^174]
+<sup>1bis</sup> The Federal Council may order additional statistical surveys on the elections to the National Council and on popular votes.[^175]
 
 <sup>2</sup> It may, after consulting the relevant cantonal government, provide for the votes in selected communes to be separated according to sex and age groups.
 
@@ -884,18 +1022,18 @@ The Confederation shall keep statistics on federal elections and popular votes; 
 
 ###### Art. 88 Amendment of federal acts
 
-…[^175]
+...[^176]
 
 ###### Art. 89 Repeal of federal acts
 
 The following acts are repealed:
 
-- a. The Federal Act of 19 July 1872[^176] on Federal Elections and Popular Votes;
-- b. the Federal Act of 17 June 1874[^177] on Popular Votes on Federal Acts and Federal Decrees;
-- c. the Federal Act of 23 March 1962[^178] on the Procedure for a Request for a Popular Initiative on the Revision of the Federal Constitution (Initiative Act);
-- d. the Federal Act of 25 June 1965[^179] on the Introduction of Simplified Voting in Federal Elections and Popular Votes;
-- e. the Federal Act of 8 March 1963[^180] on the Distribution of Seats in the National Council among the Cantons;
-- f. the Federal Act of 14 February 1919[^181] on the Election of the National Council.
+- a. The Federal Act of 19 July 1872[^177] on Federal Elections and Popular Votes;
+- b. the Federal Act of 17 June 1874[^178] on Popular Votes on Federal Acts and Federal Decrees;
+- c. the Federal Act of 23 March 1962[^179] on the Procedure for a Request for a Popular Initiative on the Revision of the Federal Constitution (Initiative Act);
+- d. the Federal Act of 25 June 1965[^180] on the Introduction of Simplified Voting in Federal Elections and Popular Votes;
+- e. the Federal Act of 8 March 1963[^181] on the Distribution of Seats in the National Council among the Cantons;
+- f. the Federal Act of 14 February 1919[^182] on the Election of the National Council.
 
 ## Chapter 2 Transitional Provisions, Implementation and Commencement
 
@@ -905,11 +1043,11 @@ The following acts are repealed:
 
 <sup>2</sup> On expiry of 18 months from the date on which this Act comes into force, signature lists shall be accepted only if they comply with the provisions of this Act.
 
-<sup>3</sup> …[^182]
+<sup>3</sup> ...[^183]
 
-<sup>4</sup> …[^183]
+<sup>4</sup> ...[^184]
 
-###### Art. 90a[^184] Transitional provision on the Amendment of 25 September 2009
+###### Art. 90a[^185] Transitional provision on the Amendment of 25 September 2009
 
 The new law applies to federal popular initiatives that are pending on commencement of the Amendment of 25 September 2009 to this Act.
 
@@ -917,7 +1055,7 @@ The new law applies to federal popular initiatives that are pending on commencem
 
 <sup>1</sup> The Federal Council shall issue the implementing provisions.
 
-<sup>2</sup> The cantonal implementing legislation shall require the approval of the Confederation in order to be valid[^185]. The cantonal legislation must be enacted within 18 months of the adoption of this Act by the Federal Assembly.
+<sup>2</sup> The cantonal implementing legislation shall require the approval of the Confederation in order to be valid[^186]. The cantonal legislation must be enacted within 18 months of the adoption of this Act by the Federal Assembly.
 
 ###### Art. 92 Referendum and commencement
 
@@ -925,191 +1063,192 @@ The new law applies to federal popular initiatives that are pending on commencem
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement Date: 1 July 1978[^186]
+Commencement Date: 1 July 1978[^187]
 
-[^1]: Inserted by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^2]: [BS 1 3; AS 1962 1695, 1971 329, 1984 290]. The provisions mentioned now correspond to Articles 39, 136, 149 and 192 of the Federal Constitution of 18 April 1999 (SR 101).
-[^3]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^1]: Inserted by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^2]: SR 101
+[^3]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^4]: BBl 1975 I 1317
-[^5]: Repealed by No I of the Federal Act of 21 June 2002, with effect from 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^6]: Amended by Annex No 3 of the Federal Act of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^7]: Second sentence inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^8]: Second sentence inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^9]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Dec. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^10]: Second sentence inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^11]: Repealed by No I of the Federal Act of 18 March 1994, with effect from 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^12]: Amended by No I of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^13]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Dec. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^14]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^15]: Amended by No I of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635 4637; BBl 2006 5261).
-[^16]: Repealed by No I of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, with effect from 1 Jan. 2008 (AS 2007 4635 4637; BBl 2006 5261).
+[^5]: Repealed by No I of the FA of 21 June 2002, with effect from 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^6]: Amended by Annex No 3 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^7]: Second sentence inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^8]: Second sentence inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^9]: Amended by No I of the FA of 18 March 1994, in force since 15 Dec. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^10]: Second sentence inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^11]: Repealed by No I of the FA of 18 March 1994, with effect from 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^12]: Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^13]: Amended by No I of the FA of 18 March 1994, in force since 15 Dec. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^14]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^15]: Inserted by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635 4637; BBl 2006 5261).
+[^16]: Repealed by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, with effect from 1 Jan. 2008 (AS 2007 4635 4637; BBl 2006 5261).
 [^17]: Repealed by No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^18]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^19]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^20]: Inserted by No I of the Federal Decree of 5 Oct. 2007, in force since 15 Jan. 2009 (AS 2009 1 2; BBl 2006 9259 9279).
-[^21]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III).
-[^22]: Amended by No I of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^23]: Term in accordance with No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121). This amendment has been made throughout the text.
-[^24]: Third sentence inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^25]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^26]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^27]: Repealed by No II of the Federal Act of 22 March 1991, with effect from 1 Jul. 1992 (AS 1991 2388; BBl 1990 III 445).
+[^18]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^19]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^20]: Inserted by No I of the Federal Decree of 5 Oct. 2007, in force since 15 Jan. 2009 (AS 2009 1; BBl 2006 9259 9279).
+[^21]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^22]: Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^23]: Term in accordance with No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121). This amendment has been made throughout the text.
+[^24]: Third sentence inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^25]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^26]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^27]: Repealed by No II of the FA of 22 March 1991, with effect from 1 Jul. 1992 (AS 1991 2388; BBl 1990 III 445).
 [^28]: Term in accordance with No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121). This amendment has been made throughout the text.
-[^29]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^30]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^31]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^32]: Inserted by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^33]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^34]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^35]: Amended by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 6402).
-[^36]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^29]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^30]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^31]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^32]: Inserted by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^33]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^34]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^35]: Amended by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 4202).
+[^36]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^37]: Amended by Art. 17 No 1 of the Census Act of 22 June 2007, in force since 1 Jan. 2008 (AS 2007 6743; BBl 2007 53).
 [^38]: SR 431.112
-[^39]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^40]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^41]: Repealed by Annex No II 1 of the Parliament Act of 13 December 2002, with effect from 3 Dec. 2007 (AS 2003 3453; BBl 2001 3467 5428).
-[^42]: Amended by No I of the Ordinance of 8 Oct. 1999, in force since 1 March 2000 (AS 2000 411 413; BBl 1999 7922).
-[^43]: Inserted by No I of the Federal Act of 18 March 1994 (AS 1994 2414; BBl 1993 III 445). Repealed by No II 4 of the Federal Act of 20. March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^44]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^45]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^46]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^47]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^48]: Second sentence inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^49]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^50]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^51]: Inserted by No I of the Federal Act of 21 June 2002 (AS 2002 3193; BBl 2001 6401). Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^52]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^53]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^54]: Repealed by No I of the Federal Act of 18 March 1994, with effect from 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^55]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^56]: Wording of the first two sentences according to No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^57]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^58]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^59]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414 2422; BBl 1993 III 445).
-[^60]: Inserted by Art. 21 No I of the Publication Act of 18 June 2004, in force since 1 Jan. 2005 (AS 2004 4929; BBl 2003 7711). Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^61]: Inserted by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^62]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^63]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^39]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^40]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^41]: Repealed by Annex No II 1 of the Parliament Act of 13 Dec. 2002, with effect from 3 Dec. 2007 (AS 2003 3453; BBl 2001 3467 5428).
+[^42]: Amended by No I of the O of 8 Oct. 1999, in force since 1 March 2000 (AS 2000 411; BBl 1999 7922).
+[^43]: Inserted by No I of the FA of 18 March 1994 (AS 1994 2414; BBl 1993 III 445). Repealed by No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^44]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^45]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^46]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^47]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^48]: Second sentence inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^49]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^50]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^51]: Inserted by No I of the FA of 21 June 2002 (AS 2002 3193; BBl 2001 6401). Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^52]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^53]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^54]: Repealed by No I of the FA of 18 March 1994, with effect from 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^55]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^56]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^57]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^58]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^59]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414 2422; BBl 1993 III 445).
+[^60]: Inserted by Art. 21 No I of the Publication Act of 18 June 2004, in force since 1 Jan. 2005 (AS 2004 4929; BBl 2003 7711). Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^61]: Inserted by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^62]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^63]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^64]: Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^65]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^66]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^67]: Second sentence inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^68]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^65]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^66]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^67]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^68]: Second sentence inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^69]: Second and third sentences repealed by No II 4 of the Federal Act of 20 March 2008 on Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^70]: Repealed by No II of the Federal Act of 22 March 1991, with effect from 1 Jul. 1992 (AS 1991 2388; BBl 1990 III 445).
-[^71]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^72]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^73]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^74]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^75]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^76]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^77]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^78]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^79]: Repealed by No I of the Federal Act of 18 March 1994 (AS 1994 2414; BBl 1993 III 445).
-[^80]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^81]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^82]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^83]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^84]: Inserted by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^85]: Inserted by No I of the Federal Act of 18 March 1994 (AS 1994 2414; BBl 1993 III 445). Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^86]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^87]: Repealed by No II of the Federal Act of 22 March 1991, with effect from 1 Jul 1992 (AS 1991 2388; BBl 1990 III 445).
-[^88]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^89]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^70]: Repealed by No II of the FA of 22 March 1991, with effect from 1 Jul. 1992 (AS 1991 2388; BBl 1990 III 445).
+[^71]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^72]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^73]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^74]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^75]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^76]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^77]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^78]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^79]: Repealed by No I of the FA of 18 March 1994 , with effect from 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^80]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^81]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^82]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^83]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^84]: Inserted by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^85]: Inserted by No I of the FA of 18 March 1994 (AS 1994 2414; BBl 1993 III 445). Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^86]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^87]: Repealed by No II of the FA of 22 March 1991, with effect from 1 Jul 1992 (AS 1991 2388; BBl 1990 III 445).
+[^88]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^89]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^90]: Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^91]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^92]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^93]: Second sentence inserted by Art. 21 No 1 of the Publication Act of 18 June 2004, in force since 1 Jan. 2005 (AS 2004 4929; BBl 2003 7711).
-[^94]: Inserted by Art. 17 No 1 of the Federal Act of 21 March 1986 on the Compilations of Legislation and the Official Federal Gazette, in force since 15 May 1987 (AS 1987 600; BBl 1983 II 429).
-[^95]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^96]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^97]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^98]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^99]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^100]: Amended by No I of Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^101]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^102]: The provisions of the 4th Title (Art. 59–67) of the Act revised by the Federal Act of 21 June 1996 (AS 1997 753) apply only to legislation passed by the Federal Assembly after 31 March 1997 (AS 1997 760 Art. 2 para. 1).
-[^103]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^91]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^92]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^93]: Inserted by Art. 17 No 1 of the Federal Act of 21 March 1986 on the Compilations of Legislation and the Official Federal Gazette, in force since 15 May 1987 (AS 1987 600; BBl 1983 III 429).
+[^94]: Second sentence inserted by Art. 21 No 1 of the Publication Act of 18 June 2004, in force since 1 Jan. 2005 (AS 2004 4929; BBl 2003 7711).
+[^95]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^96]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^97]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^98]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^99]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^100]: Amended by No I of FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^101]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^102]: The provisions of the 4th Title (Art. 59–67) of the Act revised by the FA of 21 June 1996 (AS 1997 753) apply only to legislation passed by the Federal Assembly after 31 March 1997 (AS 1997 760 Art. 2 para. 1).
+[^103]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
 [^104]: Repealed by No II 4 of the Federal Act of 20 March 2008 on Formal Revision of Federal Legislation, with effect form 1 Aug. 2008 (AS 2008 3437, BBl 2007 6121).
-[^105]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^106]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^107]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^108]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^109]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^110]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^105]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^106]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^107]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^108]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^109]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^110]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
 [^111]: SR 311.0
-[^112]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^113]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^114]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^115]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^116]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^117]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^118]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^119]: Repealed by No I of the Federal Act of 21 June 1996, with effect from 1 May 1997 (AS 1997 753; BBl 1993 III 445).
-[^120]: Repealed by No I of the Federal Act of 21 June 1996, with effect from 1 May 1997 (AS 1997 753; BBl 1993 III 445).
-[^121]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^122]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^123]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^124]: Amended by No II 4 of the Federal Act of 20 March 2008 on Formal Revision of Federal Legislation, in force since 1. Aug. 2008 (AS 2008 3437, BBl 2007 6121).
-[^125]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^126]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^127]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^128]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^129]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^130]: The provisions of the 5th Title (Art. 68–74) of the Act revised by the Federal Act of 21 June 1996 (AS 1997 753) apply only to popular initiatives where the collection of signatures began after 31 March 1997 (AS 1997 760 Art. 2 para. 2).
-[^131]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^132]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^112]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^113]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^114]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^115]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^116]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^117]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^118]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^119]: Repealed by No I of the FA of 21 June 1996, with effect from 1 May 1997 (AS 1997 753; BBl 1993 III 445).
+[^120]: Repealed by No I of the FA of 21 June 1996, with effect from 1 May 1997 (AS 1997 753; BBl 1993 III 445).
+[^121]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^122]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^123]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^124]: Amended by No II 4 of the Federal Act of 20 March 2008 on Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437, BBl 2007 6121).
+[^125]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^126]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^127]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^128]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^129]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^130]: The provisions of the 5th Title (Art. 68–74) of the Act revised by the FA of 21 June 1996 (AS 1997 753) apply only to popular initiatives where the collection of signatures began after 31 March 1997 (AS 1997 760 Art. 2 para. 2).
+[^131]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^132]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
 [^133]: Amended by No I of the Federal Act of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^134]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^134]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
 [^135]: SR 311.0
-[^136]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^137]: Inserted by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^138]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^139]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^140]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^141]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^142]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^143]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^144]: Amended by No I of the Federal Act of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
-[^145]: Inserted by No I of the Federal Act of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^146]: Repealed by No I of the Federal Act of 25. Sept. 2009 (Conditional Withdrawal of a Popular Initiative), with effect from 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^147]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^148]: Amended by No I of the Ordinance of 8 Oct. 1999, in force since 1 March 2000 (AS 2000 411; BBl 1999 7922).
-[^149]: Inserted by No I of the Federal Act of 25. Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^150]: Inserted by No I of the Federal Act of 26 Sept. 2014 (National Council Elections), in force since 1 March 2015 (AS 2015 543; BBl 2013 9217).
+[^136]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^137]: Inserted by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^138]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^139]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^140]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^141]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^142]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^143]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^144]: Amended by No I of the FA of 21 June 1996, in force since 1 April 1997 (AS 1997 753; BBl 1993 III 445).
+[^145]: Inserted by No I of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^146]: Repealed by No I of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), with effect from 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^147]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^148]: Amended by No I of the O of 8 Oct. 1999, in force since 1 March 2000 (AS 2000 411; BBl 1999 7922).
+[^149]: Inserted by No I of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^150]: Inserted by No I of the FA of 26 Sept. 2014 (National Council Elections), in force since 1 March 2015 (AS 2015 543; BBl 2013 9217).
 [^151]: SR 171.10
-[^152]: Amended by No I of the Ordinance of 8 Oct. 1999, in force since 1 March 2000 (AS 2000 411; BBl 1999 7922).
-[^153]: Inserted by No I of the Federal Act of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^154]: Inserted by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^152]: Amended by No I of the O of 8 Oct. 1999, in force since 1 March 2000 (AS 2000 411; BBl 1999 7922).
+[^153]: Inserted by No I of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^154]: Inserted by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^155]: SR 210
-[^156]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^157]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^158]: Amended by No I of the Federal Act of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^159]: Repealed by No I of the Federal Act of 18 March 1994, with effect from 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 4 5).
-[^160]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^161]: SR 172.021
-[^162]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^163]: Amended by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 6402).
-[^164]: SR 173.110
-[^165]: Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635 4637; BBl 2006 5261).
-[^166]: Repealed by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 6402).
-[^167]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 let. b 767, 1977 237 No II 3 862 Art. 52 No 2 1323 No III, 1978 688 Art. 88 No 3 1450, 1979 42, 1980 31 No IV 1718 Art. 52 No 2 1819 Art. 12 para. 1, 1982 1676 Annex No 13, 1983 1886 Art. 36 No 1, 1986 926 Art. 59 No 1, 1987 226 No II 1 1665 No II, 1988 1776 Annex No II 1, 1989 504 Art. 33 let. a, 1990 938 No III para. 5, 1992 288, 1993 274 Art. 75 No 1 1945 Annex No 1, 1995 1227 Annex No 3 4093 Annex No 4, 1996 508 Art. 36 750 Art. 17 1445 Annex No 2 1498 Annex No 2, 1997 1155 Annex No 6 2465 Annex No 5, 1998 2847 Annex No 3 3033 Annex No 2, 1999 1118 Annex No 1 3071 No I 2, 2000 273 Annex No 6 416 No I 2 505 No I 1 2355 Annex No 1 2719, 2001 114 No I 4 894 Art. 40 No 3 1029 Art. 11 para. 2, 2002 863 Art. 35 1904 Art. 36 No 1 2767 No II 3988 Annex No 1, 2003 2133 Annex No 7 3543 Annex No II 4 let. a 4557 Annex No II 1, 2004 1985 Annex No II 1 4719 Annex No II 1, 2005 5685 Annex No 7. AS 2006 1205 Art. 131 para. 1]. See now the Federal Supreme Court Act of 17 June 2005 (SR 173.110).
-[^168]: Amended by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^169]: Inserted by No I of the Federal Act of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^170]: Repealed by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 6402).
-[^171]: Amended by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 6402).
-[^172]: SR 173.110
-[^173]: Amended by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^174]: Inserted by No I of the Federal Act of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^175]: The amendments may be consulted under AS 1978 688.
-[^176]: [BS 1 157; AS 1952 69, 1966 849 Art. 9, 1971 1365]
-[^177]: [BS 1 173; AS 1962 789 Art. 11 para. 3]
-[^178]: [AS 1962 789]
-[^179]: [AS 1966 849]
-[^180]: [AS 1963 419]
-[^181]: [BS 1 180; AS 1975 601 710]
-[^182]: Repealed by No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^183]: Inserted by No III of the Federal Act of 9 March 1978 (AS 1978 1694; BBl 1977 III 819). Repealed by No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1. Aug 2008 (AS 2008 3437; BBl 2007 6121).
-[^184]: Inserted by No I of the Federal Act of 25. Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^185]: Term according to No III of the Federal Act of 15 Dec. 1989 on the Approval of Cantonal Legislation by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^186]: Federal Council Decree of 24 May 1978 (AS 1978 711)
+[^156]: Inserted by No I of the FA of 18 June 2021 (Transparency in Political Funding), in force since 23 Oct. 2022 (AS 2022 466; BBl 2019 7875, 8207).
+[^157]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^158]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^159]: Amended by No I of the FA of 21 June 2002, in force since 1 Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^160]: Repealed by No I of the FA of 18 March 1994, with effect from 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 4 5).
+[^161]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^162]: SR 172.021
+[^163]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^164]: Amended by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 4202).
+[^165]: SR 173.110
+[^166]: Amended by No I 1 of the Federal Act of 23 March 2007 on the Amendment of the Federal Legislation on Political Rights, in force since 1 Jan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^167]: Repealed by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 4202).
+[^168]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 let. b 767; 1977 237 No II 3, 862 Art. 52 No 2, 1323 No III; 1978 688 Art. 88 No 3, 1450; 1979 42; 1980 31 No IV, 1718 Art. 52 No 2, 1819 Art. 12 para. 1; 1982 1676 Annex No 13; 1983 1886 Art. 36 No 1; 1986 926 Art. 59 No 1; 1987 226 No II 1, 1665 No II; 1988 1776 Annex No II 1; 1989 504 Art. 33 let. a; 1990 938 No III para. 5; 1992 288; 1993 274 Art. 75 No 1, 1945 Annex No 1; 1995 1227 Annex No 3, 4093 Annex No 4; 1996 508 Art. 36, 750 Art. 17, 1445 Annex No 2, 1498 Annex No 2; 1997 1155 Annex No 6, 2465 Annex No 5; 1998 2847 Annex No 3, 3033 Annex No 2; 1999 1118 Annex No 1, 3071 No I 2; 2000 273 Annex No 6, 416 No I 2, 505 No I 1, 2355 Annex No 1, 2719, 2001 114 No I 4, 894 Art. 40 No 3, 1029 Art. 11 para. 2; 2002 863 Art. 35, 1904 Art. 36 No 1, 2767 No II, 3988 Annex No 1; 2003 2133 Annex No 7, 3543 Annex No II 4 let. a, 4557 Annex No II 1; 2004 1985 Annex No II 1, 4719 Annex No II 1; 2005 5685 Annex No 7. AS 2006 1205 Art. 131 para. 1]. See now the Federal Supreme Court Act of 17 June 2005 (SR 173.110).
+[^169]: Amended by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^170]: Inserted by No I of the FA of 18 March 1994, in force since 15 Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^171]: Repealed by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 4202).
+[^172]: Amended by Annex No 2 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205 1069 Art. 1 let. a; BBl 2001 4202).
+[^173]: SR 173.110
+[^174]: Amended by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^175]: Inserted by No I of the FA of 26 Sept. 2014 (National Council elections), in force since 1 Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^176]: The amendments may be consulted under AS 1978 688.
+[^177]: [BS 1 157; AS 1952 69, 1966 849 Art. 9, 1971 1365]
+[^178]: [BS 1 173; AS 1962 789 Art. 11 para. 3]
+[^179]: [AS 1962 789]
+[^180]: [AS 1966 849]
+[^181]: [AS 1963 419]
+[^182]: [BS 1 180; AS 1975 601, 710]
+[^183]: Repealed by No II 4 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^184]: Inserted by No III of the FA of 9 March 1978 (AS 1978 1694; BBl 1977 III 819). Repealed by No II 4 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug 2008 (AS 2008 3437; BBl 2007 6121).
+[^185]: Inserted by No I of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^186]: Term according to No III of the Federal Act of 15 Dec. 1989 on the Approval of Cantonal Legislation by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^187]: FCD of 24 May 1978

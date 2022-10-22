@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte (BPR)"
 short: "BPR"
 lang: "de"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20151101/de/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20151101-de-xml-1.xml"
+version: "2022-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20221023/de/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20221023-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Bundesgesetz <br>über die politischen Rechte
 
-(BPR)**<sup>[^1]</sup>**
+(BPR)<sup>[^1]</sup>
 
-vom 17. Dezember 1976 (Stand am 1. November 2015)
+vom 17. Dezember 1976 (Stand am 23. Oktober 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 39 Absatz 1 der Bundesverfassung[^2],[^3]<sup><br></sup>nach Einsicht in eine Botschaft des Bundesrates vom 9. April 1975[^4],
+gestützt auf Artikel 39 Absatz 1 der Bundesverfassung[^2],[^3] <sup><br></sup>nach Einsicht in eine Botschaft des Bundesrates vom 9. April 1975[^4],
 
 beschliesst:
 
@@ -54,7 +54,7 @@ Als vom Stimmrecht ausgeschlossene Entmündigte im Sinne von Artikel 136 Absatz 
 
 <sup>3</sup> Der Stimmberechtigte kann seine Stimme persönlich an der Urne oder brieflich abgeben.[^9] Die Stimmabgabe bei Versuchen zur elektronischen Stimmabgabe richtet sich nach Artikel 8*a*.[^10]
 
-<sup>4</sup> und <sup>5</sup> …[^11]
+<sup>4 und <sup>5</sup></sup> …[^11]
 
 <sup>6</sup> Die Stimme darf durch Drittpersonen zur Urne gebracht werden, soweit das kantonale Recht dies für die kantonalen Abstimmungen und Wahlen zulässt. Schreib-unfähige Stimmberechtigte können den Stimm- oder Wahlzettel durch einen Stimmberechtigten ihrer Wahl nach ihren Anweisungen ausfüllen lassen.[^12]
 
@@ -808,6 +808,138 @@ Zur Eintragung ins Parteienregister reicht der Verein der Bundeskanzlei folgende
 
 <sup>3</sup> Die Bundeskanzlei erstellt ein Register über die Angaben der Parteien. Dieses Register ist öffentlich. Einzelheiten regelt die Bundesversammlung in einer Verordnung.
 
+# 5b. Titel:[^156] Transparenz bei der Politikfinanzierung
+
+###### Art. 76b Offenlegungspflicht der politischen Parteien
+
+<sup>1</sup> Die in der Bundesversammlung vertretenen politischen Parteien haben ihre Finanzierung offenzulegen.
+
+<sup>2</sup>
+
+Sie erfüllen diese Pflicht, indem sie der zuständigen Stelle Folgendes offenlegen:
+
+- a. ihre Einnahmen;
+- b. alle wirtschaftlichen Vorteile, die ihnen freiwillig gewährt werden (monetäre und nichtmonetäre Zuwendungen) und den Wert von 15 000 Franken pro Zuwenderin beziehungsweise Zuwender und Jahr überschreiten;
+- c. die Beiträge der einzelnen Mandatsträgerinnen und Mandatsträger.
+
+<sup>3</sup> Parteilose Mitglieder der Bundesversammlung legen monetäre und nichtmonetäre Zuwendungen gemäss Absatz 2 Buchstabe b offen.
+
+###### Art. 76c Offenlegungspflicht bei Wahl- und Abstimmungskampagnen
+
+<sup>1</sup> Natürliche und juristische Personen sowie Personengesellschaften, die im Hinblick auf eine Wahl in den Nationalrat oder auf eine eidgenössische Abstimmung eine Kampagne führen, haben deren Finanzierung offenzulegen, wenn sie mehr als 50 000 Franken aufwenden.
+
+<sup>2</sup>
+
+Sie erfüllen diese Pflicht, indem sie der zuständigen Stelle Folgendes offenlegen:
+
+- a. die budgetierten Einnahmen und die Schlussrechnung über die Einnahmen;
+- b. monetäre und nichtmonetäre Zuwendungen, die in den letzten 12 Monaten vor der Abstimmung oder Wahl erfolgten und den Wert von 15 000 Franken pro Zuwenderin beziehungsweise Zuwender und Kampagne überschreiten.
+
+<sup>3</sup> Natürliche und juristische Personen sowie Personengesellschaften, die für die Wahl eines Mitglieds des Ständerates eine Kampagne geführt und dafür mehr als 50 000 Franken aufgewendet haben, müssen die Schlussrechnung über die Einnahmen sowie die monetären und nichtmonetären Zuwendungen im Sinne von Absatz 2 Buchstabe b offenlegen.
+
+<sup>4</sup> Führen mehrere Personen oder Personengesellschaften eine gemeinsame Kampagne, so müssen sie die budgetierten Einnahmen und die Schlussrechnung über die Einnahmen beziehungsweise bei Wahlen in den Ständerat nur die Schlussrechnung über die Einnahmen gemeinsam einreichen. Die ihnen gewährten monetären und nichtmonetären Zuwendungen und ihre Aufwendungen sind zusammenzurechnen. Der Bundesrat regelt die Einzelheiten.
+
+###### Art. 76d Fristen und Modalitäten der Offenlegungspflicht
+
+<sup>1</sup>
+
+Einzureichen sind:
+
+- a. die Angaben nach Artikel 76*b* jährlich;
+- b. bei Abstimmungen und Wahlen in den Nationalrat die budgetierten Einnahmen 45 Tage vor und die Schlussrechnung über die Einnahmen sowie monetäre und nicht monetäre Zuwendungen im Sinne von Artikel 76*c* Absatz 2 Buchstabe b 60 Tage nach der Abstimmung oder Wahl;
+- c. bei Wahlen in den Ständerat die Schlussrechnung über die Einnahmen sowie monetäre und nichtmonetäre Zuwendungen im Sinne von Artikel 76*c* Absatz 2 Buchstabe b 30 Tage nach Amtsantritt.
+
+<sup>2</sup> Zwischen dem Ende der Einreichungsfrist für die budgetierten Einnahmen und der Wahl oder Abstimmung sind monetäre und nichtmonetäre Zuwendungen nach Artikel 76*c*Absatz 2 Buchstabe b der zuständigen Stelle unverzüglich zu melden.
+
+<sup>3</sup> Bei den budgetierten Einnahmen und in der Schlussrechnung über die Einnahmen sind die monetären und nichtmonetären Zuwendungen separat auszuweisen.
+
+<sup>4</sup> Bei der Meldung der monetären und nichtmonetären Zuwendungen im Wert von mehr als 15 000 Franken sind der Wert und das Datum der Zuwendung sowie der Name, der Vorname und die Wohnsitzgemeinde oder die Firma und der Sitz der Urheberin oder des Urhebers der Zuwendung anzugeben.
+
+<sup>5</sup> Die Angaben nach Absatz 4 sind zu belegen.
+
+<sup>6</sup> Der Bundesrat legt die Form der Meldung fest.
+
+###### Art. 76e Kontrolle
+
+<sup>1</sup> Die zuständige Stelle kontrolliert, ob alle Angaben und Dokumente nach den Artikeln 76*b* und 76*c*von den politischen Akteurinnen und Akteuren innert Frist eingereicht worden sind. Die Kontrolle über die Korrektheit der Angaben und Dokumente erfolgt stichprobenweise.
+
+<sup>2</sup> Stellt sie fest, dass gewisse Angaben und Dokumente nicht fristgerecht oder nicht korrekt eingereicht worden sind, fordert sie die verpflichteten Akteurinnen und Akteure auf, die erforderlichen Angaben und Dokumente nachzuliefern, und setzt ihnen dafür eine Frist.
+
+<sup>3</sup> Werden die Angaben und Dokumente nicht innert der angesetzten Frist nachgeliefert, ist die zuständige Stelle verpflichtet, Straftaten, von denen sie anlässlich der Kontrolle Kenntnis erlangt, bei der zuständigen Strafverfolgungsbehörde anzuzeigen. Bei Fristansetzungen nach Absatz 2 weist sie auf diese Anzeigepflicht hin.
+
+###### Art. 76f Veröffentlichung
+
+<sup>1</sup> Nach Abschluss der Kontrolle nach Artikel 76*e* veröffentlicht die zuständige Stelle die Angaben und die Dokumente auf ihrer Internetseite.
+
+<sup>2</sup>
+
+Veröffentlicht werden:
+
+- a. die Angaben nach Artikel 76*d*Absatz 1 Buchstabe a jährlich;
+- b. die Angaben nach Artikel 76*d*Absatz 1 Buchstaben b und c spätestens 15 Tage nach deren Eingang bei der zuständigen Stelle.
+
+<sup>3</sup> Die Angaben über monetäre und nichtmonetäre Zuwendungen, die nach Artikel 76*d* Absatz 2 unverzüglich zu melden sind, werden fortlaufend veröffentlicht.
+
+###### Art. 76g Zuständige Stelle
+
+Der Bundesrat bezeichnet die Behörde, welche für die Kontrolle und Veröffentlichung zuständig ist.
+
+###### Art. 76h Anonyme Zuwendungen und Zuwendungen aus dem Ausland
+
+<sup>1</sup>
+
+Verboten ist für die politischen Akteurinnen und Akteure nach den Artikeln 76*b* und 76*c* die Annahme:
+
+- a. von anonymen monetären und nichtmonetären Zuwendungen; und
+- b. von monetären und nichtmonetären Zuwendungen aus dem Ausland.
+
+<sup>2</sup> Monetäre und nichtmonetäre Zuwendungen von Auslandschweizerinnen und Auslandschweizern gelten nicht als Zuwendungen aus dem Ausland.
+
+<sup>3</sup>
+
+Wer eine anonyme monetäre oder nichtmonetäre Zuwendung erhält, muss:
+
+- a. die Herkunftsangaben nach Artikel 76*d* Absatz 4 ermitteln; oder
+- b. die Zuwendung wenn möglich zurückerstatten; ist eine Rückerstattung nicht möglich oder nicht zumutbar, muss die Zuwendung der zuständigen Stelle gemeldet und dem Bund abgeliefert werden.
+
+<sup>4</sup> Wer eine monetäre oder nichtmonetäre Zuwendung aus dem Ausland erhält, muss diese zurückerstatten. Ist eine Rückerstattung nicht möglich oder nicht zumutbar, muss die Zuwendung der zuständigen Stelle gemeldet und dem Bund abgeliefert werden.
+
+<sup>5</sup> In Abweichung von den Absätzen 1–4 müssen die politischen Akteurinnen und Akteure nach Artikel 76*c* Absatz 3 die Beträge der anonymen monetären und nicht monetären Zuwendungen und der monetären und nichtmonetären Zuwendungen aus dem Ausland, die ihnen im Hinblick auf die Kampagne für die Wahl eines Mitglieds des Ständerates gewährt wurden, mit der Schlussrechnung nach Artikel 76*d* Absatz 1 Buchstabe c offenlegen.
+
+###### Art. 76i Bearbeiten von Personendaten und Austausch von Informationen
+
+<sup>1</sup>
+
+Zur Wahrnehmung ihrer gesetzlichen Aufgaben, insbesondere zur Kontrolle und zur Veröffentlichung, ist die zuständige Stelle befugt, folgende Personendaten zu bearbeiten:
+
+- a. Daten über die Identität und die finanzielle Situation der politischen Akteurinnen und Akteure nach den Artikeln 76*b* und 76*c*;
+- b. Daten über die Identität von Personen, die den politischen Akteurinnen und Akteuren nach den Artikeln 76*b* und 76*c* monetäre und nichtmonetäre Zuwendungen zukommen lassen;
+- c. Daten über die Identität von Mandatsträgerinnen und Mandatsträgern, die den politischen Parteien nach Artikel 76*b* einen Beitrag entrichten.
+
+<sup>2</sup>
+
+Die zuständige Stelle darf den folgenden Behörden die Informationen über die politischen Akteurinnen und Akteure wie namentlich Personendaten weiterleiten, die für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind:
+
+- a. den kantonalen und den kommunalen Behörden, die nach kantonalem Recht für die Transparenz bei der Politikfinanzierung zuständig sind;
+- b. den zuständigen Strafverfolgungsbehörden, falls es um die Anzeige einer Straftat nach Artikel 76*e* Absatz 3 geht.
+
+<sup>3</sup> Auf Anfrage der zuständigen Stelle nach Artikel 76*g* geben die kantonalen und die kommunalen Behörden, die nach kantonalem Recht für die Transparenz bei der Politikfinanzierung zuständig sind, ihr die Informationen wie namentlich Personendaten bekannt, die für die Durchführung der Kontrolle und für die Veröffentlichung erforderlich sind.
+
+###### Art. 76j Strafbestimmungen
+
+<sup>1</sup>
+
+Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
+
+- a. eine Pflicht zur Offenlegung nach den Artikeln 76*b*–76*d* verletzt;
+- b. eine Pflicht nach Artikel 76*h* Absätze 3–5 verletzt.
+
+<sup>2</sup> Die Strafverfolgung obliegt den Kantonen.
+
+###### Art. 76k Vorbehalt der kantonalen Gesetzgebung
+
+Den Kantonen bleibt es vorbehalten, bei der Ausübung der politischen Rechte auf Bundesebene weitergehende Vorschriften über die Offenlegung der Finanzierung von kantonalen politischen Akteurinnen oder Akteuren vorzusehen.
+
 # 6. Titel: Rechtspflege
 
 ###### Art. 77 Beschwerden
@@ -816,17 +948,17 @@ Zur Eintragung ins Parteienregister reicht der Verein der Bundeskanzlei folgende
 
 Bei der Kantonsregierung kann Beschwerde geführt werden:
 
-- a.[^156] wegen Verletzung des Stimmrechts nach den Artikeln 2–4, Artikel 5 Absätze 3 und 6 sowie den Artikeln 62 und 63 (Stimmrechtsbeschwerde);
-- b.[^157] wegen Unregelmässigkeiten bei Abstimmungen (Abstimmungsbeschwerde);
+- a.[^157] wegen Verletzung des Stimmrechts nach den Artikeln 2–4, Artikel 5 Absätze 3 und 6 sowie den Artikeln 62 und 63 (Stimmrechtsbeschwerde);
+- b.[^158] wegen Unregelmässigkeiten bei Abstimmungen (Abstimmungsbeschwerde);
 - c. wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung der Nationalratswahlen (Wahlbeschwerde).
 
-<sup>2</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tag nach Veröffentlichung der Ergebnisse im kantonalen Amtsblatt eingeschrieben einzureichen.[^158]
+<sup>2</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tag nach Veröffentlichung der Ergebnisse im kantonalen Amtsblatt eingeschrieben einzureichen.[^159]
 
 ###### Art. 78 Beschwerdeschrift
 
 <sup>1</sup> Die Beschwerdeschriften müssen zur Begründung eine kurze Darstellung des Sachverhalts enthalten.
 
-<sup>2</sup> …[^159]
+<sup>2</sup> …[^160]
 
 ###### Art. 79 Beschwerdeentscheide und Verfügungen
 
@@ -834,39 +966,39 @@ Bei der Kantonsregierung kann Beschwerde geführt werden:
 
 <sup>2</sup> Stellt sie auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft sie, wenn möglich vor Schluss des Wahl- oder Abstimmungsverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.
 
-<sup>2bis</sup> Die Kantonsregierung weist Abstimmungs- oder Wahlbeschwerden ohne nähere Prüfung ab, wenn die gerügten Unregelmässigkeiten weder nach ihrer Art noch nach ihrem Umfang dazu geeignet waren, das Hauptresultat der Abstimmung oder Wahl wesentlich zu beeinflussen.[^160]
+<sup>2bis</sup> Die Kantonsregierung weist Abstimmungs- oder Wahlbeschwerden ohne nähere Prüfung ab, wenn die gerügten Unregelmässigkeiten weder nach ihrer Art noch nach ihrem Umfang dazu geeignet waren, das Hauptresultat der Abstimmung oder Wahl wesentlich zu beeinflussen.[^161]
 
-<sup>3</sup> Die Kantonsregierung eröffnet ihre Beschwerdeentscheide und andere Verfügungen nach den Artikeln 34–38 und 61 Absatz 2 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^161] und teilt sie auch der Bundeskanzlei mit.[^162]
+<sup>3</sup> Die Kantonsregierung eröffnet ihre Beschwerdeentscheide und andere Verfügungen nach den Artikeln 34–38 und 61 Absatz 2 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^162] und teilt sie auch der Bundeskanzlei mit.[^163]
 
-###### Art. 80[^163] Beschwerde an das Bundesgericht
+###### Art. 80[^164] Beschwerde an das Bundesgericht
 
-<sup>1</sup> Gegen Beschwerdeentscheide der Kantonsregierung (Art. 77) kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^164] beim Bundesgericht Beschwerde geführt werden.
+<sup>1</sup> Gegen Beschwerdeentscheide der Kantonsregierung (Art. 77) kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^165] beim Bundesgericht Beschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerde an das Bundesgericht ist ferner zulässig gegen Verfügungen der Bundeskanzlei über die Verweigerung des Eintrags in das Parteienregister oder über das Nicht-Zustandekommen einer Volksinitiative oder eines Referendums. Gegen einen blossen Hinweis im Bundesblatt über das deutliche Verfehlen des Quorums bei eidgenössischen Volksbegehren (Art. 66 Abs. 1 und Art. 72 Abs. 1) steht keine Beschwerde offen.[^165]
+<sup>2</sup> Die Beschwerde an das Bundesgericht ist ferner zulässig gegen Verfügungen der Bundeskanzlei über die Verweigerung des Eintrags in das Parteienregister oder über das Nicht-Zustandekommen einer Volksinitiative oder eines Referendums. Gegen einen blossen Hinweis im Bundesblatt über das deutliche Verfehlen des Quorums bei eidgenössischen Volksbegehren (Art. 66 Abs. 1 und Art. 72 Abs. 1) steht keine Beschwerde offen.[^166]
 
 <sup>3</sup> Den Mitgliedern des Initiativkomitees steht die Beschwerde auch gegen Verfügungen der Bundeskanzlei über die formelle Gültigkeit der Unterschriftenliste (Art. 69 Abs. 1) und betreffend den Titel der Initiative (Art. 69 Abs. 2) zu.
 
-###### Art. 81 und 82[^166]
+###### Art. 81 und 82[^167]
 
 # 7. Titel: Gemeinsame Bestimmungen
 
 ###### Art. 83 Kantonales Recht
 
-Soweit dieses Gesetz und die Ausführungserlasse des Bundes keine Bestimmungen enthalten, gilt kantonales Recht. Vorbehalten bleibt das Bundesrechtspflegegesetz vom 16. Dezember 1943[^167].
+Soweit dieses Gesetz und die Ausführungserlasse des Bundes keine Bestimmungen enthalten, gilt kantonales Recht. Vorbehalten bleibt das Bundesrechtspflegegesetz vom 16. Dezember 1943[^168].
 
 ###### Art. 84 Verwendung technischer Hilfsmittel
 
-<sup>1</sup> Der Bundesrat kann die Kantonsregierungen ermächtigen, für die Ermittlung der Wahl- und Abstimmungsergebnisse mit technischen Mitteln von diesem Gesetz abweichende Bestimmungen zu erlassen.[^168]
+<sup>1</sup> Der Bundesrat kann die Kantonsregierungen ermächtigen, für die Ermittlung der Wahl- und Abstimmungsergebnisse mit technischen Mitteln von diesem Gesetz abweichende Bestimmungen zu erlassen.[^169]
 
-<sup>2</sup> Wahl- und Abstimmungsverfahren mit technischen Mitteln bedürfen der Genehmigung des Bundesrates.[^169]
+<sup>2</sup> Wahl- und Abstimmungsverfahren mit technischen Mitteln bedürfen der Genehmigung des Bundesrates.[^170]
 
-###### Art. 85[^170]
+###### Art. 85[^171]
 
-###### Art. 86[^171] Unentgeltlichkeit der Amtshandlungen
+###### Art. 86[^172] Unentgeltlichkeit der Amtshandlungen
 
 <sup>1</sup> Für Amtshandlungen aufgrund dieses Gesetzes dürfen keine Kosten erhoben werden. Bei trölerischen oder gegen den guten Glauben verstossenden Beschwerden können die Kosten dem Beschwerdeführer überbunden werden.
 
-<sup>2</sup> Im Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^172].
+<sup>2</sup> Im Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^173].
 
 ###### Art. 87 Statistische Erhebungen
 
@@ -875,9 +1007,9 @@ Soweit dieses Gesetz und die Ausführungserlasse des Bundes keine Bestimmungen e
 Der Bund führt Statistiken über die eidgenössischen Wahlen und Volksabstimmungen; diese geben auf Gemeinde-, Bezirks- und Kantonsebene Auskunft über:
 
 - a. bei Wahlen: die Anzahl der Stimmen, welche die Kandidaten und die Wahllisten erhalten haben;
-- b. bei Abstimmungen: die Anzahl der Ja-Stimmen für die Abstimmungsvorlagen.[^173]
+- b. bei Abstimmungen: die Anzahl der Ja-Stimmen für die Abstimmungsvorlagen.[^174]
 
-<sup>1bis</sup> Der Bundesrat kann weitere statistische Erhebungen über die Nationalratswahlen und über Volksabstimmungen anordnen.[^174]
+<sup>1bis</sup> Der Bundesrat kann weitere statistische Erhebungen über die Nationalratswahlen und über Volksabstimmungen anordnen.[^175]
 
 <sup>2</sup> Er kann nach Anhören der zuständigen Kantonsregierung in ausgewählten Gemeinden die Trennung der Stimmabgabe nach Geschlecht und Altersgruppen vorsehen.
 
@@ -889,18 +1021,18 @@ Der Bund führt Statistiken über die eidgenössischen Wahlen und Volksabstimmun
 
 ###### Art. 88 Änderung von Bundesgesetzen
 
-…[^175]
+…[^176]
 
 ###### Art. 89 Aufhebung von Bundesgesetzen
 
 Es werden aufgehoben:
 
-- a. das Bundesgesetz vom 19. Juli 1872[^176] betreffend die eidgenössischen Wahlen und Abstimmungen;
-- b. das Bundesgesetz vom 17. Juni 1874[^177] betreffend Volksabstimmung über Bundesgesetze und Bundesbeschlüsse;
-- c. das Bundesgesetz vom 23. März 1962[^178] über das Verfahren bei Volksbegehren auf Revision der Bundesverfassung (Initiativengesetz);
-- d. das Bundesgesetz vom 25. Juni 1965[^179] über die Einführung von Erleichterungen der Stimmabgabe an eidgenössischen Wahlen und Abstimmungen;
-- e. das Bundesgesetz vom 8. März 1963[^180] über die Verteilung der Abgeordneten des Nationalrates unter die Kantone;
-- f. das Bundesgesetz vom 14. Februar 1919[^181] betreffend die Wahl des Nationalrates.
+- a. das Bundesgesetz vom 19. Juli 1872[^177] betreffend die eidgenössischen Wahlen und Abstimmungen;
+- b. das Bundesgesetz vom 17. Juni 1874[^178] betreffend Volksabstimmung über Bundesgesetze und Bundesbeschlüsse;
+- c. das Bundesgesetz vom 23. März 1962[^179] über das Verfahren bei Volksbegehren auf Revision der Bundesverfassung (Initiativengesetz);
+- d. das Bundesgesetz vom 25. Juni 1965[^180] über die Einführung von Erleichterungen der Stimmabgabe an eidgenössischen Wahlen und Abstimmungen;
+- e. das Bundesgesetz vom 8. März 1963[^181] über die Verteilung der Abgeordneten des Nationalrates unter die Kantone;
+- f. das Bundesgesetz vom 14. Februar 1919[^182] betreffend die Wahl des Nationalrates.
 
 ## 2. Kapitel: Übergangsrecht, Vollzug und Inkrafttreten
 
@@ -910,11 +1042,11 @@ Es werden aufgehoben:
 
 <sup>2</sup> Nach Ablauf von 18 Monaten seit Inkrafttreten werden nur noch Unterschriftenlisten entgegengenommen, welche den Bestimmungen dieses Gesetzes entsprechen.
 
-<sup>3</sup> …[^182]
+<sup>3</sup> …[^183]
 
-<sup>4</sup> …[^183]
+<sup>4</sup> …[^184]
 
-###### Art. 90a[^184] Übergangsbestimmung zur Änderung vom 25. September 2009
+###### Art. 90a[^185] Übergangsbestimmung zur Änderung vom 25. September 2009
 
 Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2009 dieses Gesetzes hängig sind, gilt das neue Recht.
 
@@ -922,7 +1054,7 @@ Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der �
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-<sup>2</sup> Die kantonalen Ausführungsbestimmungen bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes[^185]. Sie sind, nach Annahme dieses Gesetzes durch die Bundesversammlung, innert 18 Monaten zu erlassen.
+<sup>2</sup> Die kantonalen Ausführungsbestimmungen bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes[^186]. Sie sind, nach Annahme dieses Gesetzes durch die Bundesversammlung, innert 18 Monaten zu erlassen.
 
 ###### Art. 92 Referendum und Inkrafttreten
 
@@ -930,7 +1062,7 @@ Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der �
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 1978[^186]
+Datum des Inkrafttretens: 1. Juli 1978[^187]
 
 [^1]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Nationalratswahlen), in Kraft seit 1. Nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^2]: SR 101
@@ -1087,34 +1219,35 @@ Datum des Inkrafttretens: 1. Juli 1978[^186]
 [^153]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
 [^154]: Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^155]: SR 210
-[^156]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^156]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Transparenz bei der Politikfinanzierung), in Kraft seit 23. Okt. 2022 (AS 2022 466; BBl 2019 7875, 8207).
 [^157]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^158]: Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^159]: Aufgehoben durch Ziff. I des BG vom 18. März 1994, mit Wirkung seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^160]: Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^161]: SR 172.021
-[^162]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^163]: Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
-[^164]: SR 173.110
-[^165]: Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^166]: Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
-[^167]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
-[^168]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^169]: Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^170]: Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
-[^171]: Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
-[^172]: SR 173.110
-[^173]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Nationalratswahlen), in Kraft seit 1. Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^174]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Nationalratswahlen), in Kraft seit 1. Nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^175]: Die Änderungen können unter AS 1978 688 konsultiert werden.
-[^176]: [BS 1 157; AS 1952 69, 1966 849 Art. 9, 1971 1365]
-[^177]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3]
-[^178]: [AS 1962 789]
-[^179]: [AS 1966 849]
-[^180]: [AS 1963 419]
-[^181]: [BS 1 180; AS 1975 601 710]
-[^182]: Aufgehoben durch Ziff. II 4 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^183]: Eingefügt durch Ziff. III des BG vom 9. März 1978 (AS 1978 1694; BBl 1977 III 819). Aufgehoben durch Ziff. II 4 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^184]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^185]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^186]: BRB vom 24. Mai 1978
+[^158]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^159]: Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^160]: Aufgehoben durch Ziff. I des BG vom 18. März 1994, mit Wirkung seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^161]: Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^162]: SR 172.021
+[^163]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^164]: Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
+[^165]: SR 173.110
+[^166]: Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^167]: Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
+[^168]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288; 1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+[^169]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^170]: Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^171]: Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
+[^172]: Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205 1069 Art. 1 Bst. a; BBl 2001 4202).
+[^173]: SR 173.110
+[^174]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Nationalratswahlen), in Kraft seit 1. Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^175]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Nationalratswahlen), in Kraft seit 1. Nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^176]: Die Änderungen können unter AS 1978 688 konsultiert werden.
+[^177]: [BS 1 157; AS 1952 69, 1966 849 Art. 9, 1971 1365]
+[^178]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3]
+[^179]: [AS 1962 789]
+[^180]: [AS 1966 849]
+[^181]: [AS 1963 419]
+[^182]: [BS 1 180; AS 1975 601 710]
+[^183]: Aufgehoben durch Ziff. II 4 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^184]: Eingefügt durch Ziff. III des BG vom 9. März 1978 (AS 1978 1694; BBl 1977 III 819). Aufgehoben durch Ziff. II 4 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^185]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^186]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^187]: BRB vom 24. Mai 1978
