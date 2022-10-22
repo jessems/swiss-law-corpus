@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Loi fédérale du 17 décembre 1976 sur les droits politiques (LDP)"
 short: "LDP"
 lang: "fr"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20151101/fr/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20151101-fr-xml-1.xml"
+version: "2022-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20221023/fr/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20221023-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Loi fédérale<br>sur les droits politiques
 
-(LDP)**[^1]**
+(LDP)[^1]
 
-du 17 décembre 1976 (Etat le 1<sup>er</sup> novembre 2015)
+du 17 décembre 1976 (État le 23 octobre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 39, al. 1, de la Constitution[^2],[^3]<sup><br></sup>vu le message du Conseil fédéral du 9 avril 1975[^4],
+vu l’art. 39, al. 1, de la Constitution[^2],[^3] <sup><br></sup>vu le message du Conseil fédéral du 9 avril 1975[^4],
 
 arrête:
 
@@ -54,7 +54,7 @@ Les interdits exclus du droit de vote au sens de l’art. 136, al. 1, de la Cons
 
 <sup>3</sup> L’électeur doit exercer son droit en déposant personnellement son bulletin dans l’urne ou en votant par correspondance.[^9] L’expérimentation du vote électronique est régie par l’art. 8*a*.[^10]
 
-<sup>4</sup> et <sup>5</sup> …[^11]
+<sup>4 et <sup>5</sup></sup> …[^11]
 
 <sup>6</sup> Le bulletin de vote ne peut être déposé dans l’urne par un tiers que si le droit cantonal l’admet pour les élections et les votations cantonales. L’électeur qui est dans l’incapacité d’écrire peut faire remplir son bulletin de vote ou son bulletin électoral selon ses instructions par un électeur de son choix.[^12]
 
@@ -353,7 +353,7 @@ Les voix recueillies par des candidats décédés depuis la mise au point des li
 
 <sup>2</sup> Lorsque plusieurs listes régionales de même dénomination sont déposées dans un canton, les suffrages complémentaires qui figurent sur un bulletin qui ne porte pas la désignation de la région, sont attribués à la liste de la région où le bulletin a été déposé.[^70]
 
-<sup>2bis</sup> Dans les autres cas d’application de l’art. 31, al. 1<sup>bis</sup>, les suffrages complémentaires sont attribués à la liste dont la désignation est mentionnée sur le bulletin. Les suffrages complémentaires provenant des bulletins électoraux dont la dénomination est insuffisante sont attribués à la liste que le groupement a désignée comme liste mère.[^71] [^72]
+<sup>2bis</sup> Dans les autres cas d’application de l’art. 31, al. 1<sup>bis</sup>, les suffrages complémentaires sont attribués à la liste dont la désignation est mentionnée sur le bulletin.[^71] Les suffrages complémentaires provenant des bulletins électoraux dont la dénomination est insuffisante sont attribués à la liste que le groupement a désignée comme liste mère.[^72]
 
 <sup>3</sup> Les noms qui ne figurent sur aucune liste de l’arrondissement sont biffés. …[^73]
 
@@ -516,7 +516,7 @@ Les art. 47 à 49 sont applicables aux élections de remplacement.
 
 <sup>2</sup> Le canton publie dans la feuille officielle et dans les huit jours qui suivent le jour de l’élection les résultats obtenus par chacun des candidats et, le cas échéant, par chacune des listes; il mentionne les voies de recours.[^99]
 
-<sup>3</sup> Les résultats des élections pour le renouvellement intégral, des élections complémentaires et des élections de remplacement sont publiés dans la Feuille fédérale. Ils sont aussi publiés, dans leur intégralité, dans la version électronique de la Feuille fédérale.[^100] [^101]
+<sup>3</sup> Les résultats des élections pour le renouvellement intégral, des élections complémentaires et des élections de remplacement sont publiés dans la Feuille fédérale.[^100] Ils sont aussi publiés, dans leur intégralité, dans la version électronique de la Feuille fédérale.[^101]
 
 <sup>4</sup> A l’expiration du délai de recours (art. 77, al. 2), le canton transmet immédiatement son procès-verbal à la Chancellerie fédérale. Il transfère les bulletins électoraux à l’endroit indiqué par la Chancellerie fédérale dans les dix jours qui suivent l’expiration du délai de recours.[^102]
 
@@ -684,7 +684,7 @@ Sont nulles les demandes de référendum:
 Les listes (sur feuilles, pages ou cartes) au moyen desquelles les auteurs d’une initiative populaire recueillent des signatures doivent contenir les indications suivantes:[^140]
 
 - a. le canton et la commune politique où le signataire a le droit de vote;
-- [tab] b.[^141]le titre et le texte de l’initiative, ainsi que la date de sa publication dans la *Feuille fédérale;*
+- b.[^141] le titre et le texte de l’initiative, ainsi que la date de sa publication dans la *Feuille fédérale;*
 - c.[^142] une clause de retrait conforme aux exigences prévues à l’art. 73;
 - d.[^143] la mention selon laquelle quiconque falsifie le résultat d’une récolte de signatures effectuée en vue d’une initiative populaire (art. 282 CP[^144]) ou se rend coupable de corruption active ou passive relativement à une récolte de signatures (art. 281 CP) est punissable;
 - e.[^145] le nom et l’adresse des auteurs de l’initiative, qui doivent avoir le droit de vote et être au moins sept, mais pas plus de vingt-sept (comité d’initiative).
@@ -808,6 +808,138 @@ Tout parti politique qui désire se faire inscrire dans le registre des partis c
 
 <sup>3</sup> La Chancellerie fédérale tient le registre des données fournies par les partis politiques. Ce registre est public. L’Assemblée fédérale fixe les modalités dans une ordonnance.
 
+# Titre 5b[^164] Transparence du financement de la vie politique
+
+###### Art. 76b Obligation de déclarer le financement des partis politiques
+
+<sup>1</sup> Les partis politiques représentés à l’Assemblée fédérale doivent déclarer leur financement.
+
+<sup>2</sup>
+
+Ils s’acquittent de ce devoir en fournissant les indications suivantes à l’autorité compétente:
+
+- a. leurs recettes;
+- b. tout avantage économique leur ayant été octroyé volontairement (libéralité monétaire et non-monétaire) dont la valeur dépasse 15 000 francs par auteur de la libéralité et par année;
+- c. les contributions des élus et autres titulaires de mandats.
+
+<sup>3</sup> Les députés de l’Assemblée fédérale qui ne sont membres d’aucun parti déclarent les libéralités monétaires et non-monétaires conformément à l’al. 2, let. b.
+
+###### Art. 76c Obligation de déclarer le financement de campagnes de votation et de campagnes électorales
+
+<sup>1</sup> Les personnes physiques ou morales ainsi que les sociétés de personnes qui font campagne en vue d’une élection au Conseil national ou d’une votation fédérale et qui engagent plus de 50 000 francs pour ce faire doivent déclarer le financement de la campagne.
+
+<sup>2</sup>
+
+Elles s’acquittent de ce devoir en fournissant les indications suivantes à l’autorité compétente:
+
+- a. les recettes budgétisées et le décompte final des recettes;
+- b. toute libéralité monétaire et non-monétaire qui a été octroyée dans les 12 mois précédant la votation ou l’élection et dont la valeur excède 15 000 francs par auteur de la libéralité et par campagne.
+
+<sup>3</sup> Les personnes physiques ou morales ainsi que les sociétés de personnes qui ont fait campagne en vue de l’élection d’un membre du Conseil des États et ont engagé plus de 50 000 francs à cette fin doivent fournir le décompte final des recettes et déclarer les libéralités monétaires et non-monétaires visées à l’al. 2, let. b.
+
+<sup>4</sup> Si plusieurs personnes ou sociétés de personnes font une campagne commune, elles doivent soumettre conjointement les recettes budgétisées et le décompte final des recettes; en cas d’élection au Conseil des États, elles ne soumettent que le décompte final conjoint des recettes. Les libéralités monétaires et non-monétaires qui leur sont versées ainsi que leurs charges doivent être additionnées. Le Conseil fédéral règle les modalités.
+
+###### Art. 76d Délais et modalités de l’obligation de déclarer
+
+<sup>1</sup>
+
+Les informations doivent être fournies:
+
+- a. chaque année, pour celles visées à l’art. 76*b*;
+- b. en cas de votation ou d’élection au Conseil national, 45 jours avant l’élection ou la votation, s’agissant des recettes budgétisées, et 60 jours après l’élection ou la votation, s’agissant du décompte final des recettes ainsi que des libéralités monétaires et non-monétaires visées à l’art. 76*c*, al. 2, let. b;
+- c. en cas d’élection au Conseil des États, 30 jours après l’entrée en fonction, s’agissant du décompte final des recettes ainsi que des libéralités monétaires et non-monétaires visées à l’art. 76*c*, al. 2, let. b.
+
+<sup>2</sup> Entre la fin du délai de déclaration concernant les recettes budgétisées et l’élection ou la votation , la communication des libéralités monétaires et non-monétaires visées à l’art. 76*c*, al. 2, let. b, à l’autorité compétente doit avoir lieu immédiatement.
+
+<sup>3</sup> Dans les recettes budgétisées et dans le décompte final des recettes, les libéralités monétaires et non-monétaires doivent être présentées séparément.
+
+<sup>4</sup> La déclaration des libéralités monétaires et non-monétaires d’une valeur de plus de 15 000 francs précise les nom, prénom et commune de domicile ou la raison sociale et le siège de l’auteur de la libéralité, ainsi que la valeur de celle-ci et la date à laquelle elle a été octroyée.
+
+<sup>5</sup> Les informations visées à l’al. 4 doivent être accompagnées des pièces justificatives correspondantes.
+
+<sup>6</sup> Le Conseil fédéral détermine la forme de la communication.
+
+###### Art. 76e Contrôle
+
+<sup>1</sup> L’autorité compétente contrôle si les acteurs politiques ont communiqué toutes les informations et tous les documents visés aux art. 76*b* et 76*c* dans les délais. Des contrôles par échantillonnage sont effectués pour vérifier l’exactitude des informations et des documents.
+
+<sup>2</sup> Si les informations et les documents ne sont pas communiqués dans les délais ou s’ils ne sont pas exacts, l’autorité compétente somme les acteurs politiques concernés de les livrer en leur impartissant un délai supplémentaire.
+
+<sup>3</sup> Si les informations et les documents ne sont pas communiqués dans le délai supplémentaire imparti, l’autorité compétente est tenue de dénoncer à l’autorité de poursuite pénale compétente les infractions dont elle a eu connaissance à l’occasion de son contrôle. Lorsqu’elle impartit un délai supplémentaire au sens de l’al. 2, elle avertit les acteurs politiques concernés qu’ils seront dénoncés à défaut de livraison dans ce délai.
+
+###### Art. 76f Publication
+
+<sup>1</sup> Après avoir effectué le contrôle prévu à l’art. 76*e*, l’autorité compétente publie les informations et les documents sur sa page Internet.
+
+<sup>2</sup>
+
+La publication intervient:
+
+- a. chaque année, pour les informations visées à l’art. 76*d*, al. 1, let. a;
+- b. au plus tard 15 jours après leur réception par l’autorité compétente, pour les informations visées à l’art. 76*d*, al. 1, let. b et c.
+
+<sup>3</sup> Les informations relatives aux libéralités monétaires et non-monétaires devant être communiquées immédiatement en vertu de l’art. 76*d*, al. 2, sont publiées au fur et à mesure de leur réception.
+
+###### Art. 76g Autorité compétente
+
+Le Conseil fédéral désigne l’autorité chargée de procéder au contrôle et à la publication.
+
+###### Art. 76h Libéralités anonymes et libéralités provenant de l’étranger
+
+<sup>1</sup>
+
+Les acteurs politiques visés aux art. 76*b* et 76*c* ne peuvent pas accepter:
+
+- a. les libéralités monétaires et non-monétaires anonymes;
+- b. les libéralités monétaires et non-monétaires provenant de l’étranger.
+
+<sup>2</sup> Les libéralités monétaires et non-monétaires versées par des Suisses de l’étranger ne sont pas considérées comme provenant de l’étranger.
+
+<sup>3</sup>
+
+Celui qui reçoit une libéralité monétaire et non-monétaire anonyme doit:
+
+- a. réunir les informations requises en vertu de l’art. 76*d*, al. 4, ou
+- b. la restituer si possible; si une restitution n’est pas possible ou ne peut pas être raisonnablement exigée, la libéralité doit être communiquée à l’autorité compétente et transmise à la Confédération.
+
+<sup>4</sup> Celui qui reçoit une libéralité monétaire et non-monétaire de l’étranger doit la restituer à son auteur. Si une restitution n’est pas possible ou ne peut pas être raisonnablement exigée, la libéralité doit être communiquée à l’autorité compétente et transmise à la Confédération.
+
+<sup>5</sup> En dérogation aux al. 1 à 4, les acteurs politiques visés à l’art. 76*c*, al. 3, doivent déclarer avec le décompte final cité à l’art. 76*d*, al. 1, let. c, les montants des libéralités anonymes et des libéralités provenant de l’étranger, monétaires et non monétaires, qui leur ont été versées en prévision de la campagne en faveur d’un membre du Conseil des États.
+
+###### Art. 76i Traitement de données personnelles et échange d’informations
+
+<sup>1</sup>
+
+Pour l’accomplissement de ses tâches légales, en particulier celles relatives au contrôle et à la publication, l’autorité compétente est habilitée à traiter les données personnelles concernant:
+
+- a. l’identité et la situation financière des acteurs politiques visés aux art. 76*b* et 76*c*;
+- b. l’identité de l’auteur des libéralités monétaires et non-monétaires octroyées aux acteurs politiques visés aux art. 76*b* et 76*c*;
+- c. l’identité des élus et autres titulaires de mandats qui versent une contribution aux partis politiques visés à l’art. 76*b*.
+
+<sup>2</sup>
+
+L’autorité compétente peut transmettre aux autorités suivantes les informations concernant les acteurs politiques, notamment les données personnelles, qui sont nécessaires à l’accomplissement de leurs tâches légales:
+
+- a. les autorités cantonales et communales compétentes pour la transparence du financement de la vie politique selon le droit cantonal;
+- b. les autorités de poursuite pénale compétentes dans le cas où elle dénonce une infraction au sens de l’art. 76*e*, al. 3.
+
+<sup>3</sup> à la demande de l’autorité compétente au sens de l’art. 76*g*, les autorités cantonales et communales compétentes pour la transparence du financement de la vie politique selon le droit cantonal lui communiquent les informations, notamment les données personnelles, qui sont nécessaires à l’exécution du contrôle et à la publication.
+
+###### Art 76j Dispositions pénales
+
+<sup>1</sup>
+
+Est puni d’une amende de 40 000 francs au plus quiconque, intentionnellement:
+
+- a. viole l’une des obligations de déclarer prévues aux art. 76*b*à 76*d*;
+- b. viole l’une des obligations visées à l’art. 76*h*, al. 3 à 5.
+
+<sup>2</sup> La poursuite pénale incombe aux cantons.
+
+###### Art. 76k Réserve en faveur du droit cantonal
+
+Les cantons peuvent prévoir des dispositions plus sévères en matière de transparence du financement des acteurs politiques cantonaux dans l’exercice des droits politiques au niveau fédéral.
+
 # Titre 6 Voies de recours
 
 ###### Art. 77 Recours
@@ -816,17 +948,17 @@ Tout parti politique qui désire se faire inscrire dans le registre des partis c
 
 Le recours au gouvernement cantonal est recevable contre:
 
-- a.[^164] la violation des dispositions sur le droit de vote selon les art. 2 à 4, l’art. 5, al. 3 et 6, et les art. 62 et 63 (recours touchant le droit de vote);
-- b.[^165] des irrégularités affectant les votations (recours touchant les votations);
+- a.[^165] la violation des dispositions sur le droit de vote selon les art. 2 à 4, l’art. 5, al. 3 et 6, et les art. 62 et 63 (recours touchant le droit de vote);
+- b.[^166] des irrégularités affectant les votations (recours touchant les votations);
 - c. des irrégularités affectant la préparation et l’exécution des élections au Conseil national (recours touchant les élections).
 
-<sup>2</sup> Le recours doit être déposé par lettre recommandée dans les trois jours qui suivent la découverte du motif du recours, mais au plus tard le troisième jour après la publication des résultats dans la feuille officielle du canton.[^166]
+<sup>2</sup> Le recours doit être déposé par lettre recommandée dans les trois jours qui suivent la découverte du motif du recours, mais au plus tard le troisième jour après la publication des résultats dans la feuille officielle du canton.[^167]
 
 ###### Art. 78 Mémoire de recours
 
 <sup>1</sup> Les mémoires de recours doivent être motivés par un bref exposé des faits.
 
-<sup>2</sup> …[^167]
+<sup>2</sup> …[^168]
 
 ###### Art. 79 Décisions sur recours et mesures
 
@@ -834,39 +966,39 @@ Le recours au gouvernement cantonal est recevable contre:
 
 <sup>2</sup> Lorsqu’il constate des irrégularités à la suite d’un recours ou d’office, il prend, autant que possible avant la clôture du scrutin de l’élection ou de la votation, les mesures permettant de remédier aux défauts constatés.
 
-<sup>2bis</sup> Le gouvernement cantonal rejette le recours sans approfondir l’examen de l’affaire s’il constate que les irrégularités invoquées ne sont ni d’une nature ni d’une importance telles qu’elles ont pu influencer de façon déterminante le résultat principal de la votation ou de l’élection.[^168]
+<sup>2bis</sup> Le gouvernement cantonal rejette le recours sans approfondir l’examen de l’affaire s’il constate que les irrégularités invoquées ne sont ni d’une nature ni d’une importance telles qu’elles ont pu influencer de façon déterminante le résultat principal de la votation ou de l’élection.[^169]
 
-<sup>3</sup> Le gouvernement cantonal notifie sa décision sur recours et les autres mesures prises conformément aux art. 34 à 38 et 61, al. 2, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^169] et les communique aussi à la Chancellerie fédérale.[^170]
+<sup>3</sup> Le gouvernement cantonal notifie sa décision sur recours et les autres mesures prises conformément aux art. 34 à 38 et 61, al. 2, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^170] et les communique aussi à la Chancellerie fédérale.[^171]
 
-###### Art. 80[^171] Recours devant le Tribunal fédéral
+###### Art. 80[^172] Recours devant le Tribunal fédéral
 
-<sup>1</sup> Les décisions sur recours des gouvernements cantonaux (art. 77) peuvent faire l’objet d’un recours devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^172].
+<sup>1</sup> Les décisions sur recours des gouvernements cantonaux (art. 77) peuvent faire l’objet d’un recours devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^173].
 
-<sup>2</sup> Les décisions de la Chancellerie fédérale relatives au non-enregistrement d’un parti dans le registre des partis ou au non-aboutissement d’une initiative populaire ou d’un référendum peuvent faire l’objet d’un recours devant le Tribunal fédéral. Il n’est en revanche pas recevable contre la simple mention, dans la Feuille fédérale, que l’initiative populaire ou la demande de référendum n’a manifestement pas atteint le nombre de signatures visé aux art. 66, al. 1, et 72, al. 1.[^173]
+<sup>2</sup> Les décisions de la Chancellerie fédérale relatives au non-enregistrement d’un parti dans le registre des partis ou au non-aboutissement d’une initiative populaire ou d’un référendum peuvent faire l’objet d’un recours devant le Tribunal fédéral. Il n’est en revanche pas recevable contre la simple mention, dans la Feuille fédérale, que l’initiative populaire ou la demande de référendum n’a manifestement pas atteint le nombre de signatures visé aux art. 66, al. 1, et 72, al. 1.[^174]
 
 <sup>3</sup> Les membres du comité d’initiative peuvent également former recours devant le Tribunal fédéral contre les décisions de la Chancellerie fédérale relatives à la validité formelle de la liste de signatures (art. 69, al. 1) ou au titre de l’initiative (art. 69, al. 2).
 
-###### Art. 81 et 82[^174]
+###### Art. 81 et 82[^175]
 
 # Titre 7 Dispositions communes
 
 ###### Art. 83 Droit cantonal
 
-Le droit cantonal s’applique dans la mesure où la présente loi et les prescriptions d’exécution de la Confédération ne contiennent pas d’autres dispositions. La loi fédérale d’organisation judiciaire du 16 décembre 1943[^175] est réservée.
+Le droit cantonal s’applique dans la mesure où la présente loi et les prescriptions d’exécution de la Confédération ne contiennent pas d’autres dispositions. La loi fédérale d’organisation judiciaire du 16 décembre 1943[^176] est réservée.
 
 ###### Art. 84 Utilisation de techniques nouvelles
 
-<sup>1</sup> Le Conseil fédéral peut autoriser les gouvernements cantonaux à édicter des dispositions dérogeant à la présente loi s’ils entendent utiliser des moyens techniques nouveaux pour établir les résultats des scrutins.[^176]
+<sup>1</sup> Le Conseil fédéral peut autoriser les gouvernements cantonaux à édicter des dispositions dérogeant à la présente loi s’ils entendent utiliser des moyens techniques nouveaux pour établir les résultats des scrutins.[^177]
 
-<sup>2</sup> L’utilisation de moyens techniques lors des scrutins est soumise à l’autorisation du Conseil fédéral.[^177]
+<sup>2</sup> L’utilisation de moyens techniques lors des scrutins est soumise à l’autorisation du Conseil fédéral.[^178]
 
-###### Art. 85[^178]
+###### Art. 85[^179]
 
-###### Art. 86[^179] Gratuité des actes administratifs
+###### Art. 86[^180] Gratuité des actes administratifs
 
 <sup>1</sup> Aucun émolument ne peut être perçu pour les actes administratifs accomplis en vertu de la présente loi. Lorsqu’il s’agit de recours dilatoires ou contraires à la bonne foi, les frais peuvent être mis à la charge du recourant.
 
-<sup>2</sup> Pour la procédure devant le Tribunal fédéral, les frais sont régis par la loi du 17 juin 2005 sur le Tribunal fédéral[^180].
+<sup>2</sup> Pour la procédure devant le Tribunal fédéral, les frais sont régis par la loi du 17 juin 2005 sur le Tribunal fédéral[^181].
 
 ###### Art. 87 Relevés statistiques
 
@@ -875,9 +1007,9 @@ Le droit cantonal s’applique dans la mesure où la présente loi et les prescr
 La Confédération tient des statistiques sur les élections et les votations fédérales; ces statistiques, ventilées par commune, par arrondissement et par canton, portent:
 
 - a. pour les élections: sur le nombre de voix obtenues par candidat et par liste électorale;
-- b. pour les votations: sur le nombre de voix positives recueillies par les objets mis en votation.[^181]
+- b. pour les votations: sur le nombre de voix positives recueillies par les objets mis en votation.[^182]
 
-<sup>1bis</sup> Le Conseil fédéral peut ordonner d’autres relevés statistiques sur les élections au Conseil national et sur les votations populaires.[^182]
+<sup>1bis</sup> Le Conseil fédéral peut ordonner d’autres relevés statistiques sur les élections au Conseil national et sur les votations populaires.[^183]
 
 <sup>2</sup> Après avoir entendu le gouvernement cantonal compétent, il peut prévoir que, dans des communes spécialement désignées, le scrutin aura lieu séparément selon les sexes et les classes d’âge.
 
@@ -889,18 +1021,18 @@ La Confédération tient des statistiques sur les élections et les votations f�
 
 ###### Art. 88 Modification de lois fédérales
 
-… [^183]
+… [^184]
 
 ###### Art. 89 Abrogation de lois fédérales
 
 Sont abrogées:
 
-- a. la loi fédérale du 19 juillet 1872[^184] sur les élections et votations fédérales;
-- b. la loi fédérale du 17 juin 1874[^185] concernant les votations populaires sur les lois et arrêtés fédéraux;
-- c. la loi fédérale du 23 mars 1962[^186] concernant le mode de procéder pour les initiatives populaires relatives à la revision de la Constitution (loi sur les initiatives populaires);
-- d. la loi fédérale du 25 juin 1965[^187] instituant des facilités en matière de votations et d’élections fédérales;
-- e. la loi fédérale du 8 mars 1963[^188] répartissant entre les cantons les députés au Conseil national;
-- f. la loi fédérale du 14 février 1919[^189] concernant l’élection du Conseil national.
+- a. la loi fédérale du 19 juillet 1872[^185] sur les élections et votations fédérales;
+- b. la loi fédérale du 17 juin 1874[^186] concernant les votations populaires sur les lois et arrêtés fédéraux;
+- c. la loi fédérale du 23 mars 1962[^187] concernant le mode de procéder pour les initiatives populaires relatives à la revision de la Constitution (loi sur les initiatives populaires);
+- d. la loi fédérale du 25 juin 1965[^188] instituant des facilités en matière de votations et d’élections fédérales;
+- e. la loi fédérale du 8 mars 1963[^189] répartissant entre les cantons les députés au Conseil national;
+- f. la loi fédérale du 14 février 1919[^190] concernant l’élection du Conseil national.
 
 ## Chapitre 2 Dispositions transitoires, exécution et entrée en vigueur
 
@@ -910,11 +1042,11 @@ Sont abrogées:
 
 <sup>2</sup> Dix-huit mois après l’entrée en vigueur de la présente loi, seules les listes de signatures conformes à ses dispositions seront admises.
 
-<sup>3</sup> …[^190]
+<sup>3</sup> …[^191]
 
-<sup>4</sup> …[^191]
+<sup>4</sup> …[^192]
 
-###### Art. 90a[^192] Disposition transitoire relative à la modification<br>du 25 septembre 2009
+###### Art. 90a[^193] Disposition transitoire relative à la modification<br>du 25 septembre 2009
 
 Les initiatives populaires qui sont pendantes à l’entrée en vigueur de la modification du 25 septembre 2009 de la présente loi sont traitées conformément au nouveau droit.
 
@@ -922,7 +1054,7 @@ Les initiatives populaires qui sont pendantes à l’entrée en vigueur de la mo
 
 <sup>1</sup> Le Conseil fédéral arrête les dispositions d’exécution.
 
-<sup>2</sup> Pour être valables, les dispositions cantonales d’exécution doivent être approuvées par la Confédération[^193]. Elles seront établies dans le délai de dix-huit mois à compter de l’adoption de la présente loi par l’Assemblée fédérale.
+<sup>2</sup> Pour être valables, les dispositions cantonales d’exécution doivent être approuvées par la Confédération[^194]. Elles seront établies dans le délai de dix-huit mois à compter de l’adoption de la présente loi par l’Assemblée fédérale.
 
 ###### Art. 92 Référendum et entrée en vigueur
 
@@ -930,14 +1062,14 @@ Les initiatives populaires qui sont pendantes à l’entrée en vigueur de la mo
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1978[^194]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1978[^195]
 
 [^1]: Abréviation introduite par le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
 [^2]: RS 101
 [^3]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
 [^4]: FF 1975 I 1337
 [^5]: Abrogé par le ch. I de la LF du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-[^6]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^6]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 [^7]: Phrase introduite par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^8]: Phrase introduite par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^9]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 déc. 1994 (RO 1994 2414; FF 1993 III 405).
@@ -965,13 +1097,13 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1978[^194]
 [^31]: Introduit par le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
 [^32]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 [^33]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-[^34]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^34]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^35]: Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 [^36]: Nouvelle teneur selon l’art. 17 ch. 1 de la LF du 22 juin 2007 sur le recensement, en vigueur depuis le 1er janv. 2008 (RO 2007 6743; FF 2007 55).
 [^37]: RS 431.112
 [^38]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^39]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-[^40]: Abrogé par le ch. II 1 de l’annexe à la L du 13 déc. 2002 sur le Parlement, avec effet au 3 déc. 2007 (RO 2003 3543; FF 2001 3298 5181).
+[^40]: Abrogé par l’annexe ch. II 1 de la L du 13 déc. 2002 sur le Parlement, avec effet au 3 déc. 2007 (RO 2003 3543; FF 2001 3298 5181).
 [^41]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000 (RO 2000 411; FF 1999 7145).
 [^42]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405). Abrogé par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^43]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
@@ -1002,8 +1134,8 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1978[^194]
 [^68]: Nouvelle teneur selon le ch. I 1 de la LF du 23 mars 2007 sur la révision de la législation sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635; FF 2006 5001).
 [^69]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
 [^70]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-[^71]: Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-[^72]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^71]: Introduite par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^72]: Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 [^73]: Phrases abrogées par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^74]: Abrogée par le ch. II de la LF du 22 mars 1991, avec effet au 1er juil. 1992 (RO 1991 2388; FF 1990 III 429).
 [^75]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
@@ -1027,12 +1159,12 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1978[^194]
 [^93]: Abrogée par le ch. II de la LF du 22 mars 1991, avec effet au 1er juil. 1992 (RO 1991 2388; FF 1990 III 429).
 [^94]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^95]: Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-[^96]: Abrogé par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405). Nouvelle teneur selon le ch. I 1 de la LF du 23 mars 2007 sur la révision de la législation sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635; FF 2006 5001).
+[^96]: Nouvelle teneur selon le ch. I 1 de la LF du 23 mars 2007 sur la révision de la législation sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635; FF 2006 5001).
 [^97]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^98]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^99]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-[^100]: Phrase introduite par l’art. 21 ch. 1 de la L du 18 juin 2004 sur les publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
-[^101]: Introduit par l’art. 17 ch. 1 de la L du 21 mars 1986 sur les publications officielles, en vigueur depuis le 15 mai 1987 (RO 1987 600; FF 1983 III 441).
+[^100]: Introduite par l’art. 17 ch. 1 de la L du 21 mars 1986 sur les publications officielles, en vigueur depuis le 15 mai 1987 (RO 1987 600; FF 1983 III 441).
+[^101]: Phrase introduite par l’art. 21 ch. 1 de la L du 18 juin 2004 sur les publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
 [^102]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^103]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 [^104]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
@@ -1095,34 +1227,35 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1978[^194]
 [^161]: Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
 [^162]: Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 [^163]: RS 210
-[^164]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^164]: Introduit par le ch. I de la LF du 18 juin 2021 (Transparence du financement de la vie politique), en vigueur depuis le 23 oct. 2022 (RO 2022 466; FF 2019 7467, 7765).
 [^165]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-[^166]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-[^167]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-[^168]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-[^169]: RS 172.021
-[^170]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-[^171]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^172]: RS 173.110
-[^173]: Nouvelle teneur selon le ch. I 1 de la LF du 23 mars 2007 sur la révision de la législation sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635; FF 2006 5001).
-[^174]: Abrogés par le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, avec effet au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^175]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]. Voir actuellement la L du 17 juin 2005 sur le TF (RS 173.110).
-[^176]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-[^177]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-[^178]: Abrogé par le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, avec effet au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^179]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^180]: RS 173.110
-[^181]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
-[^182]: Introduit par le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
-[^183]: Les mod. peuvent être consultées au RO 1978 688.
-[^184]: [RS 1 147; RO 1952 69, 1966 875 art. 9, 1971 1361]
-[^185]: [RS 1 162; RO 1962 827 art. 11 al. 3]
-[^186]: [RO 1962 827]
-[^187]: [RO 1966 875]
-[^188]: [RO 1963 415]
-[^189]: [RS 1 168; RO 1975 601]
-[^190]: Abrogé par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^191]: Introduit par le ch. III de la LF du 9 mars 1978 (RO 1978 1694; FF 1977 III 850). Abrogé par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^192]: Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
-[^193]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^194]: ACF du 24 mai 1978
+[^166]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^167]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
+[^168]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^169]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^170]: RS 172.021
+[^171]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^172]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^173]: RS 173.110
+[^174]: Nouvelle teneur selon le ch. I 1 de la LF du 23 mars 2007 sur la révision de la législation sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635; FF 2006 5001).
+[^175]: Abrogés par l’annexe ch. 2 de la L du 17 juin 2005 sur le TF, avec effet au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^176]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]. Voir actuellement la L du 17 juin 2005 sur le TF (RS 173.110).
+[^177]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^178]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+[^179]: Abrogé par l’annexe ch. 2 de la L du 17 juin 2005 sur le TF, avec effet au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^180]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^181]: RS 173.110
+[^182]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
+[^183]: Introduit par le ch. I de la LF du 26 sept. 2014 (Election du Conseil national), en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
+[^184]: Les mod. peuvent être consultées au RO 1978 688.
+[^185]: [RS 1 147; RO 1952 69, 1966 875 art. 9, 1971 1361]
+[^186]: [RS 1 162; RO 1962 827 art. 11 al. 3]
+[^187]: [RO 1962 827]
+[^188]: [RO 1966 875]
+[^189]: [RO 1963 415]
+[^190]: [RS 1 168; RO 1975 601]
+[^191]: Abrogé par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^192]: Introduit par le ch. III de la LF du 9 mars 1978 (RO 1978 1694; FF 1977 III 850). Abrogé par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^193]: Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
+[^194]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^195]: ACF du 24 mai 1978

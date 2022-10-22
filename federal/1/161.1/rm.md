@@ -4,8 +4,8 @@ sr: "161.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Lescha federala dals 17 da december 1976 davart ils dretgs politics"
 lang: "rm"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20151101/rm/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20151101-rm-xml-1.xml"
+version: "2022-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20221023/rm/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20221023-rm-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,9 +15,9 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart ils dretgs politics
 
-(LDP)**<sup>[^1]</sup>**
+(LDP)<sup>[^1]</sup>
 
-dals 17 da december 1976 (versiun dal 1. da november 2015)
+dals 17 da december 1976 (versiun dals 23 d’october 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -55,7 +55,7 @@ Exclusas dal dretg da votar èn persunas sut curatella en il senn da l’alinea 
 
 <sup>3</sup> La persuna cun dretg da votar po votar persunalmain a l’urna ubain per correspundenza.[^9] Emprovas cun la votaziun electronica sa drizzan tenor l’artitgel 8*a*.[^10]
 
-<sup>4</sup> e <sup>5</sup> …[^11]
+<sup>4 e <sup>5</sup></sup> …[^11]
 
 <sup>6</sup> La vusch dastga vegnir deponida a l’urna da terzas persunas, sch’il dretg chantunal permetta quai per las votaziuns e per las elecziuns chantunalas. Las persunas cun dretg da votar che n’èn betg ablas da scriver pon laschar emplenir lur cedel da votar u lur cedel electoral tenor lur instrucziun tras ina persuna cun dretg da votar da lur tscherna (votaziun per procura).[^12]
 
@@ -139,19 +139,19 @@ Ils cedels da votar èn nunvalaivels, sch’els:
 
 <sup>2</sup> Resalvads restan ils motivs da nunvalaivladad e da nullitad che resultan da la procedura chantunala (cuverta da votar, bul da controlla e.u.v.).
 
-<sup>3</sup> Il dretg d’in chantun che realisescha emprovas[^28] cun la votaziun electronica definescha las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.[^29]
+<sup>3</sup> Il chantun che fa emprovas[^28] cun la votaziun electronica definescha en ses dretg las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.[^29]
 
 ###### Art. 13 Constataziun dal resultat da la votaziun[^30]
 
 <sup>1</sup> Per eruir il resultat da la votaziun na vegnan betg considerads ils cedels da votar vids e nunvalaivels.
 
-<sup>2</sup> Sch’i dat en in chantun precis uschè bleras vuschs "gea" sco "na", vegn sia vusch da chantun quintada tar ils chantuns che refusan il project da votaziun.[^31]
+<sup>2</sup> Sch’i dat en in chantun precis uschè bleras vuschs «gea» sco «na», vegn sia vusch da chantun quintada tar ils chantuns che refusan il project da votaziun.[^31]
 
 <sup>3</sup> En cas d’in resultat fitg stretg è ina verificaziun dal scrutini necessaria mo, sch’i èn vegnidas fatgas valair vardaivlamain irregularitads ch’eran – tenor il gener e la dimensiun – en cas d’influenzar considerablamain il resultat federal.[^32]
 
 ###### Art. 14 Protocol da votaziun
 
-<sup>1</sup> En mintga biro da votaziun vegn fatg in protocol davart il resultat da la votaziun che inditgescha il dumber total da las persunas cun dretg da votar, sco er il dumber dals Svizzers a l’exteriur cun dretg da votar, il dumber dals votants, dals cedels da votar vids, nunvalaivels e valaivels sco er da las vuschs "gea" e "na".[^33]
+<sup>1</sup> En mintga biro da votaziun vegn fatg in protocol davart il resultat da la votaziun che inditgescha il dumber total da las persunas cun dretg da votar, sco er il dumber dals Svizzers a l’exteriur cun dretg da votar, il dumber dals votants, dals cedels da votar vids, nunvalaivels e valaivels sco er da las vuschs «gea» e «na».[^33]
 
 <sup>2</sup> Il protocol vegn tramess vinavant a la regenza chantunala. Quella cumpilescha ils resultats provisorics da tut il chantun, als communitgescha a la Chanzlia federala ed als publitgescha en il Fegl uffizial chantunal entaifer 13 dis suenter il di da la votaziun. En cas da basegn edescha ella in supplement spezial dal Fegl uffizial chantunal.[^34]
 
@@ -249,7 +249,7 @@ Mintga proposta electorala sto esser suttascritta a maun d’in dumber minimal d
 
 <sup>2</sup> Ina persuna cun dretg da votar na dastga betg suttascriver dapli ch’ina proposta electorala. Ella na po betg retrair sia suttascripziun suenter l’inoltraziun da la proposta electorala.
 
-<sup>3</sup> Ils dumbers minimals tenor l’alinea 1 na valan betg per ina partida ch’era registrada la fin da l’onn che preceda las elecziuns confurm a l’urden tar la Chanzlia federala (art. 76*a*), premess ch’ella represchentia durant la perioda d’uffizi scadenta il medem circul electoral en il Cussegl naziunal u haja survegnì tar l’ultima elecziun per la renovaziun totala en il medem chantun almain 3 pertschient da las vuschs.[^51]
+<sup>3</sup> Ils dumbers minimals tenor l’alinea 1 na valan betg per ina partida ch’era registrada la fin da l’onn che preceda las elecziuns confurm a l’urden tar la Chanzlia federala (art. 76*a*), premess ch’ella represchentia durant la perioda d’uffizi scadenta il medem circul electoral en il Cussegl naziunal u haja survegnì tar l’ultima elecziun da renovaziun totala en il medem chantun almain 3 pertschient da las vuschs.[^51]
 
 <sup>4</sup> La partida tenor l’alinea 3 sto inoltrar mo las suttascripziuns legalmain valaivlas da tut las candidatas e da tut ils candidats sco er da las persunas che presidieschan la partida e da quellas che mainan las fatschentas.[^52]
 
@@ -334,7 +334,7 @@ Sch’ina candidatura multipla vegn scuverta suenter la rectificaziun da las pro
 
 ###### Art. 34[^64] Mussavia electoral
 
-La Chanzlia federala edescha avant mintga elecziun per la renovaziun totala in curt mussavia electoral che vegn tramess – ensemen cun ils cedels electorals (art. 33 al. 2) – a las persunas cun dretg da votar dals chantuns cun elecziuns da proporz.
+La Chanzlia federala edescha avant mintga elecziun da renovaziun totala in curt mussavia electoral che vegn tramess – ensemen cun ils cedels electorals (art. 33 al. 2) – a las persunas cun dretg da votar dals chantuns cun elecziuns da proporz.
 
 ###### Art. 35 Emplenir il cedel electoral
 
@@ -517,7 +517,7 @@ Ils artitgels 47 fin 49 valan er per las elecziuns substitutivas.
 
 <sup>2</sup> Il chantun publitgescha ils resultats da tut las candidatas e da tut ils candidats ed eventualmain da tut las glistas – inditgond la pussaivladad da far recurs – en il Fegl uffizial chantunal, e quai il pli tard entaifer 8 dis suenter il di da l’elecziun.[^92]
 
-<sup>3</sup> Ils resultats da las elecziuns per la renovaziun totala, da las elecziuns cumplementaras e da las elecziuns substitutivas ston vegnir publitgads en il Fegl uffizial federal.[^93] Ils resultats vegnan publitgads pled per pled er en la versiun electronica.[^94]<sup></sup>
+<sup>3</sup> Ils resultats da las elecziuns da renovaziun totala, da las elecziuns cumplementaras e da las elecziuns substitutivas ston vegnir publitgads en il Fegl uffizial federal.[^93] Ils resultats vegnan publitgads pled per pled er en la versiun electronica.[^94]
 
 <sup>4</sup> Immediatamain suenter ch’il termin da recurs è scadì (art. 77 al. 2) transmetta il chantun il protocol electoral a la Chanzlia federala. Ils cedels electorals vegnan tramess entaifer 10 dis suenter ch’il termin da recurs è scadì al lieu inditgà da la Chanzlia federala.[^95]
 
@@ -809,6 +809,138 @@ Per sa laschar registrar en il register da las partidas inoltrescha l’uniun a 
 
 <sup>3</sup> La Chanzlia federala maina in register cun las indicaziuns da las partidas. Quest register è public. Ils detagls regla l’Assamblea federala en in’ordinaziun.
 
+# 5b. titel[^156] Transparenza en la finanziaziun da la politica
+
+###### Art. 76b Obligaziun da las partidas politicas da declerar lur finanziaziun
+
+<sup>1</sup> Las partidas politicas ch’èn represchentadas en l’Assamblea federala ston declerar lur finanziaziun.
+
+<sup>2</sup>
+
+Ellas adempleschan questa obligaziun, sch’ellas communitgeschan al post cumpetent il suandant:
+
+- a. lur entradas;
+- b. tut ils avantatgs economics che vegnan concedids voluntarmain ad ellas (donaziuns monetaras e betg monetaras) e che surpassan la valur da 15 000 francs per donatur ed onn;
+- c. las contribuziuns dals singuls mandataris.
+
+<sup>3</sup> Commembers da l’Assamblea federala che n’appartegnan betg ad ina partida, ston declerar las donaziuns monetaras e betg monetaras tenor l’alinea 2 litera b.
+
+###### Art. 76c Obligaziun da declerar la finanziaziun da campagnas electoralas e da votaziun
+
+<sup>1</sup> Persunas natiralas e giuridicas sco er societads da persunas che fan ina campagna en vista ad in’elecziun dal Cussegl naziunal u ad ina votaziun federala e che impundan passa 50 000 francs per quest intent, ston declerar la finanziaziun da la campagna.
+
+<sup>2</sup>
+
+Ellas adempleschan questa obligaziun, sch’ellas communitgeschan al post cumpetent il suandant:
+
+- a. las entradas budgetadas ed il quint final da las entradas;
+- b. las donaziuns monetaras e betg monetaras ch’èn vegnidas concedidas durant ils 12 mais avant la votaziun u l’elecziun e che surpassan la valur da 15 000 francs per donatur e campagna.
+
+<sup>3</sup> Persunas natiralas e giuridicas sco er societads da persunas che han fatg ina campagna en vista a l’elecziun d’in commember dal Cussegl dals chantuns e che han impundì passa 50 000 francs per quest intent, ston preschentar il quint final da las entradas sco er las donaziuns monetaras e betg monetaras en il senn da l’alinea 2 litera b.
+
+<sup>4</sup> Sche pliras persunas u societads da persunas fan ina campagna cuminaivla, ston ellas inoltrar cuminaivlamain las entradas budgetadas ed il quint final da las entradas; en cas d’elecziuns dal Cussegl dals chantuns inoltreschan ellas mo il quint final da las entradas. Las donaziuns monetaras e betg monetaras concedidas ad ellas e lur expensas vegnan quintadas ensemen. Il Cussegl federal regla ils detagls.
+
+###### Art. 76d Termins e modalitads da l’obligaziun da declerar la finanziaziun
+
+<sup>1</sup>
+
+I ston vegnir inoltrads:
+
+- a. annualmain las indicaziuns tenor l’artitgel 76*b*;
+- b. en cas da votaziuns e d’elecziuns dal Cussegl naziunal: 45 dis avant la votaziun u l’elecziun las entradas budgetadas e 60 dis suenter la votaziun u l’elecziun il quint final da las entradas sco er las donaziuns monetaras e betg monetaras en il senn da l’artitgel 76*c* alinea 2 litera b;
+- c. en cas d’elecziuns dal Cussegl dals chantuns: 30 dis suenter l’entrada en uffizi il quint final da las entradas sco er las donaziuns monetaras e betg monetaras en il senn da l’artitgel 76*c* alinea 2 litera b.
+
+<sup>2</sup> Tranter la fin dal termin per inoltrar las entradas budgetadas e l’elecziun u la votaziun ston donaziuns monetaras e betg monetaras tenor l’artitgel 76*c* alinea 2 litera b vegnir communitgadas immediatamain al post cumpetent.
+
+<sup>3</sup> Tar las entradas budgetadas ed en il quint final da las entradas ston las donaziuns monetaras e betg monetaras vegnir preschentadas separadamain.
+
+<sup>4</sup> La communicaziun da las donaziuns monetaras e betg monetaras d’ina valur da passa 15 000 francs sto cuntegnair la valur e la data da la donaziun sco er il num, il prenum e la vischnanca da domicil u la firma e la sedia da l’autur da la donaziun.
+
+<sup>5</sup> Las indicaziuns tenor l’alinea 4 ston vegnir cumprovadas.
+
+<sup>6</sup> Il Cussegl federal fixescha la furma da la communicaziun.
+
+###### Art. 76e Controlla
+
+<sup>1</sup> Il post cumpetent controllescha, sch’ils acturs politics han inoltrà tut las indicaziuns e tut ils documents tenor ils artitgels 76*b* e 76*c* entaifer ils termins prescrits. Per verifitgar, sche las indicaziuns ed ils documents èn corrects, vegnan fatgas controllas sporadicas.
+
+<sup>2</sup> Sch’il post cumpetent constatescha che tschertas indicaziuns e tscherts documents n’èn betg vegnids inoltrads entaifer ils termins prescrits u n’èn betg corrects, supplitgescha el ils acturs politics pertutgads d’anc furnir las indicaziuns ed ils documents necessaris, e fixescha per els in nov termin per quest intent.
+
+<sup>3</sup> Sche las indicaziuns ed ils documents na vegnan betg furnids entaifer il nov termin, è il post cumpetent obligà d’annunziar a l’autoritad da persecuziun penala cumpetenta ils malfatgs, dals quals el survegn enconuschientscha a chaschun da la controlla. Cun fixar il nov termin tenor l’alinea 2 renda el attent a questa obligaziun d’annunzia.
+
+###### Art. 76f Publicaziun
+
+<sup>1</sup> Suenter che la controlla tenor l’artitgel 76*e* è terminada, publitgescha il post cumpetent las indicaziuns ed ils documents sin sia pagina d’internet.
+
+<sup>2</sup>
+
+Publitgadas vegnan:
+
+- a. annualmain las indicaziuns tenor l’artitgel 76*d* alinea 1 litera a;
+- b. il pli tard 15 dis suenter l’entrada tar il post cumpetent las indicaziuns tenor l’artitgel 76*d* alinea 1 literas b e c.
+
+<sup>3</sup> Las indicaziuns davart las donaziuns monetaras e betg monetaras, che ston vegnir communitgadas immediatamain tenor l’artitgel 76*d* alinea 2, vegnan publitgadas cuntinuadamain.
+
+###### Art. 76g Post cumpetent
+
+Il Cussegl federal designescha l’autoritad ch’è responsabla per la controlla e per la publicaziun.
+
+###### Art. 76h Donaziuns anonimas e donaziuns da l’exteriur
+
+<sup>1</sup>
+
+Ils acturs politics tenor ils artitgels 76*b* e 76*c* na dastgan betg acceptar:
+
+- a. donaziuns monetaras e betg monetaras anonimas; e
+- b. donaziuns monetaras e betg monetaras da l’exteriur.
+
+<sup>2</sup> Donaziuns monetaras e betg monetaras da Svizzers a l’exteriur na valan betg sco donaziuns da l’exteriur.
+
+<sup>3</sup>
+
+Tgi che retschaiva ina donaziun monetara u betg monetara anonima, sto:
+
+- a. eruir las indicaziuns da derivanza tenor l’artitgel 76*d* alinea 4; u
+- b. sche pussaivel restituir la donaziun; sch’ina restituziun n’è betg pussaivla u betg raschunaivla, sto la donaziun vegnir annunziada al post cumpetent e vegnir surdada a la Confederaziun.
+
+<sup>4</sup> Tgi che retschaiva ina donaziun monetara u betg monetara da l’exteriur, sto restituir quella. Sch’ina restituziun n’è betg pussaivla u betg raschunaivla, sto la donaziun vegnir annunziada al post cumpetent e vegnir surdada a la Confederaziun.
+
+<sup>5</sup> En divergenza dals alineas 1–4 ston ils acturs politics tenor l’artitgel 76*c* alinea 3 declerar – en il quint final tenor l’artitgel 76*d* alinea 1 litera c – ils imports da las donaziuns monetaras e betg monetaras anonimas sco er da las donaziuns monetaras e betg monetaras da l’exteriur, ch’èn vegnidas concedidas ad els per ina campagna en vista a l’elecziun d’in commember dal Cussegl dals chantuns.
+
+###### Art. 76i Elavuraziun da datas persunalas e barat d’infurmaziuns
+
+<sup>1</sup>
+
+Per ademplir sias incumbensas legalas, en spezial las incumbensas da controlla e da publicaziun, dastga il post cumpetent elavurar las suandantas datas persunalas:
+
+- a. datas davart l’identitad e davart la situaziun finanziala dals acturs politics tenor ils artitgels 76*b* e 76*c*;
+- b. datas davart l’identitad da persunas che fan donaziuns monetaras e betg monetaras als acturs politics tenor ils artitgels 76*b* e 76*c*;
+- c. datas davart l’identitad da mandataris che pajan ina contribuziun a las partidas politicas tenor l’artitgel 76*b*.
+
+<sup>2</sup>
+
+Il post cumpetent dastga transmetter las infurmaziuns davart ils acturs politics, ch’èn necessarias per ademplir lur incumbensas legalas, en spezial las datas persunalas, a las suandantas autoritads:
+
+- a. a las autoritads chantunalas e communalas ch’èn cumpetentas tenor il dretg chantunal per la transparenza en la finanziaziun da la politica;
+- b. a las autoritads da persecuziun penala cumpetentas, sch’i sa tracta d’annunziar in malfatg tenor l’artitgel 76*e* alinea 3.
+
+<sup>3</sup> Las autoritads chantunalas e communalas ch’èn cumpetentas tenor il dretg chantunal per la transparenza en la finanziaziun da la politica, communitgeschan al post cumpetent tenor l’artitgel 76*g* – sin sia dumonda – las infurmaziuns ch’èn necessarias per la controlla e per la publicaziun, en spezial las datas persunalas.
+
+###### Art. 76j Disposiziuns penalas
+
+<sup>1</sup>
+
+Cun ina multa fin 40 000 francs vegn chastià, tgi che fa intenziunadamain il suandant:
+
+- a. violescha in’obligaziun da decleraziun tenor ils artitgels 76*b*–76*d*;
+- b. violescha in’obligaziun tenor l’artitgel 76*h* alineas 3–5.
+
+<sup>2</sup> La persecuziun penala è chaussa dals chantuns.
+
+###### Art. 76k Resalva da la legislaziun chantunala
+
+Per il diever dals dretgs politics sin plaun federal pon ils chantuns prevair disposiziuns pli severas en connex cun la decleraziun da la finanziaziun d’acturs politics chantunals.
+
 # 6. titel Giurisdicziun
 
 ###### Art. 77 Recurs
@@ -817,17 +949,17 @@ Per sa laschar registrar en il register da las partidas inoltrescha l’uniun a 
 
 Tar la regenza chantunala pon ins far recurs:
 
-- a.[^156] pervia da la violaziun dal dretg da votar tenor ils artitgels 2 fin 4, tenor l’artitgel 5 alineas 3 e 6 sco er tenor ils artitgels 62 e 63 (recurs en fatgs dal dretg da votar);
-- b.[^157] pervia dad irregularitads tar las votaziuns (recurs da votaziun);
+- a.[^157] pervia da la violaziun dal dretg da votar tenor ils artitgels 2 fin 4, tenor l’artitgel 5 alineas 3 e 6 sco er tenor ils artitgels 62 e 63 (recurs en fatgs dal dretg da votar);
+- b.[^158] pervia dad irregularitads tar las votaziuns (recurs da votaziun);
 - c. pervia dad irregularitads tar la preparaziun e tar la realisaziun da las elecziuns dal Cussegl naziunal (recurs electoral).
 
-<sup>2</sup> Il recurs sto vegnir inoltrà en scrit entaifer 3 dis suenter la scuverta dal motiv da recurs, il pli tard dentant il terz di suenter la publicaziun dal resultat en il Fegl uffizial chantunal.[^158]
+<sup>2</sup> Il recurs sto vegnir inoltrà en scrit entaifer 3 dis suenter la scuverta dal motiv da recurs, il pli tard dentant il terz di suenter la publicaziun dal resultat en il Fegl uffizial chantunal.[^159]
 
 ###### Art. 78 Acta da recurs
 
 <sup>1</sup> Per motivar il recurs ston las actas cuntegnair ina curta preschentaziun dals fatgs.
 
-<sup>2</sup> …[^159]
+<sup>2</sup> ...[^160]
 
 ###### Art. 79 Decisiuns da recurs e disposiziuns
 
@@ -835,39 +967,39 @@ Tar la regenza chantunala pon ins far recurs:
 
 <sup>2</sup> Sch’ella constatescha irregularitads, sin recurs u d’uffizi, decretescha ella, sche pussaivel avant la fin da la procedura d’elecziun u da votaziun, las disposiziuns necessarias per eliminar quellas irregularitads.
 
-<sup>2bis</sup> La regenza refusa recurs da votaziun u recurs electorals senza in’examinaziun pli detagliada, sche las irregularitads crititgadas n’èn betg stadas en cas – ni pervia da lur gener ni pervia da lur dimensiun – d’influenzar decisivamain il resultat principal da la votaziun u da l’elecziun.[^160]
+<sup>2bis</sup> La regenza refusa recurs da votaziun u recurs electorals senza in’examinaziun pli detagliada, sche las irregularitads crititgadas n’èn betg stadas en cas – ni pervia da lur gener ni pervia da lur dimensiun – d’influenzar decisivamain il resultat principal da la votaziun u da l’elecziun.[^161]
 
-<sup>3</sup> La regenza chantunala communitgescha sia decisiun da recurs ed autras disposiziuns tenor ils artitgels 34 fin 38 e 61 alinea 2 da la Lescha federala dals 20 da december 1968[^161] davart la procedura administrativa e las annunzia a la Chanzlia federala.[^162]
+<sup>3</sup> La regenza chantunala communitgescha sia decisiun da recurs ed autras disposiziuns tenor ils artitgels 34 fin 38 e 61 alinea 2 da la Lescha federala dals 20 da december 1968[^162] davart la procedura administrativa e las annunzia a la Chanzlia federala.[^163]
 
-###### Art. 80[^163] Recurs tar il Tribunal federal
+###### Art. 80[^164] Recurs tar il Tribunal federal
 
-<sup>1</sup> Cunter decisiuns da recurs da la regenza chantunala (art. 77) poi vegnir fatg recurs tar il Tribunal federal a norma da la Lescha federala dals 17 da zercladur 2005[^164] davart il Tribunal federal.
+<sup>1</sup> Cunter decisiuns da recurs da la regenza chantunala (art. 77) poi vegnir fatg recurs tar il Tribunal federal a norma da la Lescha federala dals 17 da zercladur 2005[^165] davart il Tribunal federal.
 
-<sup>2</sup> Igl è ultra da quai admess da far in recurs tar il Tribunal federal cunter disposiziuns da la Chanzlia federala, nua che quella refusa da registrar ina partida en il register da las partidas ubain nua che quella decida, sch’ina iniziativa dal pievel u in referendum n’è betg reussì. I n’è betg admess da far in recurs cunter ina simpla communicaziun en il Fegl uffizial federal ch’il dumber minimal da suttascripziuns saja vegnì manchentà cleramain tar ina dumonda dal pievel en fatgs federals (art. 66 al. 1 e 72 al. 1).[^165]
+<sup>2</sup> Igl è ultra da quai admess da far in recurs tar il Tribunal federal cunter disposiziuns da la Chanzlia federala, nua che quella refusa da registrar ina partida en il register da las partidas ubain nua che quella decida, sch’ina iniziativa dal pievel u in referendum n’è betg reussì. I n’è betg admess da far in recurs cunter ina simpla communicaziun en il Fegl uffizial federal ch’il dumber minimal da suttascripziuns saja vegnì manchentà cleramain tar ina dumonda dal pievel en fatgs federals (art. 66 al. 1 e 72 al. 1).[^166]
 
 <sup>3</sup> Las commembras ed ils commembers dal comité d’iniziativa pon far recurs er cunter disposiziuns da la Chanzlia federala davart la valaivladad formala da la glista da suttascripziuns (art. 69 al. 1) e concernent il titel da l’iniziativa (art. 69 al. 2).
 
-###### Art. 81 ed 82[^166]
+###### Art. 81 ed 82[^167]
 
 # 7. titel Disposiziuns cuminaivlas
 
 ###### Art. 83 Dretg chantunal
 
-Sche questa lescha ed ils decrets federals executivs na cuntegnan naginas disposiziuns, vala il dretg chantunal. Resalvada resta la Lescha federala dals 16 da december 1943[^167] davart l’organisaziun giudiziala.
+Sche questa lescha ed ils decrets federals executivs na cuntegnan naginas disposiziuns, vala il dretg chantunal. Resalvada resta la Lescha federala dals 16 da december 1943[^168] davart l’organisaziun giudiziala.
 
 ###### Art. 84 Utilisaziun da meds auxiliars tecnics
 
-<sup>1</sup> Il Cussegl federal po autorisar las regenzas chantunalas da decretar disposiziuns che divergeschan da questa lescha per eruir ils resultats da l’elecziun e da la votaziun cun meds auxiliars tecnics.[^168]
+<sup>1</sup> Il Cussegl federal po autorisar las regenzas chantunalas da decretar disposiziuns che divergeschan da questa lescha per eruir ils resultats da l’elecziun e da la votaziun cun meds auxiliars tecnics.[^169]
 
-<sup>2</sup> L’utilisaziun da meds auxiliars tecnics per elecziuns e per votaziuns sto vegnir approvada dal Cussegl federal.[^169]
+<sup>2</sup> L’utilisaziun da meds auxiliars tecnics per elecziuns e per votaziuns sto vegnir approvada dal Cussegl federal.[^170]
 
-###### Art. 85[^170]
+###### Art. 85[^171]
 
-###### Art. 86[^171] Acts uffizials gratuits
+###### Art. 86[^172] Acts uffizials gratuits
 
 <sup>1</sup> Per acts uffizials sin fundament da questa lescha na dastgan vegnir mess a quint nagins custs. En cas da recurs targlinants u en cas da recurs cunter la buna fai pon vegnir mess a quint ils custs a la recurrenta u al recurrent.
 
-<sup>2</sup> En la procedura davant il Tribunal federal sa drizza l’obligaziun da surpigliar ils custs tenor la Lescha federala dals 17 da zercladur 2005[^172] davart il Tribunal federal.
+<sup>2</sup> En la procedura davant il Tribunal federal sa drizza l’obligaziun da surpigliar ils custs tenor la Lescha federala dals 17 da zercladur 2005[^173] davart il Tribunal federal.
 
 ###### Art. 87 Retschertgas statisticas
 
@@ -876,9 +1008,9 @@ Sche questa lescha ed ils decrets federals executivs na cuntegnan naginas dispos
 La Confederaziun fa statisticas davart las elecziuns federalas e davart las votaziuns federalas dal pievel; areguard il plaun communal, districtual e chantunal infurmeschan questas statisticas:
 
 - a. en cas d’elecziuns: davart il dumber da vuschs che las candidatas ed ils candidats sco er las glistas electoralas han survegnì;
-- b. en cas da votaziuns: davart il dumber da vuschs affirmativas ch’ils projects da votaziun han survegnì.[^173]
+- b. en cas da votaziuns: davart il dumber da vuschs affirmativas ch’ils projects da votaziun han survegnì.[^174]
 
-<sup>1bis</sup> Il Cussegl federal po ordinar ulteriuras retschertgas statisticas davart las elecziuns dal Cussegl naziunal e davart las votaziuns dal pievel.[^174]
+<sup>1bis</sup> Il Cussegl federal po ordinar ulteriuras retschertgas statisticas davart las elecziuns dal Cussegl naziunal e davart las votaziuns dal pievel.[^175]
 
 <sup>2</sup> Suenter avair consultà la regenza chantunala cumpetenta po el prevair en tschertas vischnancas la separaziun da la votaziun tenor schlattaina e tenor gruppas da vegliadetgna.
 
@@ -890,18 +1022,18 @@ La Confederaziun fa statisticas davart las elecziuns federalas e davart las vota
 
 ###### Art. 88 Midada da leschas federalas
 
-…[^175]
+...[^176]
 
 ###### Art. 89 Aboliziun da leschas federalas
 
 Abolidas vegnan:
 
-- a. la Lescha federala dals 19 da fanadur 1872[^176] davart las elecziuns e votaziuns federalas;
-- b. la Lescha federala dals 17 da zercladur 1874[^177] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals;
-- c. la Lescha federala dals 23 da mars 1962[^178] concernent la moda da proceder en cas da dumondas dal pievel davart la revisiun da la Constituziun federala (lescha davart las iniziativas dal pievel);
-- d. la Lescha federala dals 25 da zercladur 1965[^179] davart l’introducziun da facilitaziuns per elecziuns e votaziuns federalas;
-- e. la Lescha federala dals 8 da mars 1963[^180] davart la repartiziun da las deputadas e dals deputads dal Cussegl naziunal sin ils chantuns;
-- f. la Lescha federala dals 14 da favrer 1919[^181] davart l’elecziun dal Cussegl naziunal.
+- a. la Lescha federala dals 19 da fanadur 1872[^177] davart las elecziuns e votaziuns federalas;
+- b. la Lescha federala dals 17 da zercladur 1874[^178] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals;
+- c. la Lescha federala dals 23 da mars 1962[^179] concernent la moda da proceder en cas da dumondas dal pievel davart la revisiun da la Constituziun federala (lescha davart las iniziativas dal pievel);
+- d. la Lescha federala dals 25 da zercladur 1965[^180] davart l’introducziun da facilitaziuns per elecziuns e votaziuns federalas;
+- e. la Lescha federala dals 8 da mars 1963[^181] davart la repartiziun da las deputadas e dals deputads dal Cussegl naziunal sin ils chantuns;
+- f. la Lescha federala dals 14 da favrer 1919[^182] davart l’elecziun dal Cussegl naziunal.
 
 ## 2. chapitel Dretg transitoric, execuziun ed entrada en vigur
 
@@ -911,11 +1043,11 @@ Abolidas vegnan:
 
 <sup>2</sup> Suenter 18 mais dapi l’entrada en vigur da questa lescha vegnan acceptadas mo pli glistas da suttascripziuns che correspundan a las disposiziuns da questa lescha.
 
-<sup>3</sup> …[^182]
+<sup>3</sup> …[^183]
 
-<sup>4</sup> …[^183]
+<sup>4</sup> …[^184]
 
-###### Art. 90a[^184] Disposiziun transitorica tar la midada dals 25 da settember 2009
+###### Art. 90a[^185] Disposiziun transitorica tar la midada dals 25 da settember 2009
 
 Per las iniziativas federalas dal pievel ch’èn pendentas il mument che la midada dals 25 da settember 2009 entra en vigur vala il dretg nov.
 
@@ -923,7 +1055,7 @@ Per las iniziativas federalas dal pievel ch’èn pendentas il mument che la mid
 
 <sup>1</sup> Il Cussegl federal decretescha las disposiziuns executivas.
 
-<sup>2</sup> Las disposiziuns executivas chantunalas ston vegnir approvadas da la Confederaziun[^185] per esser valaivlas. Ellas ston vegnir decretadas entaifer 18 mais suenter che questa lescha è vegnida acceptada da l’Assamblea federala.
+<sup>2</sup> Las disposiziuns executivas chantunalas ston vegnir approvadas da la Confederaziun[^186] per esser valaivlas. Ellas ston vegnir decretadas entaifer 18 mais suenter che questa lescha è vegnida acceptada da l’Assamblea federala.
 
 ###### Art. 92 Referendum ed entrada en vigur
 
@@ -931,191 +1063,192 @@ Per las iniziativas federalas dal pievel ch’èn pendentas il mument che la mid
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da fanadur 1978[^186]
+Data da l’entrada en vigur: 1. da fanadur 1978[^187]
 
-[^1]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^1]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^2]: SR 101
-[^3]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^3]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^4]: BBl 1975 I 1317
-[^5]: Abolì tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^6]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da dec. 2008 (Protecziun da creschids, dretg da persunas e d’uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^5]: Abolì tras la cifra I da la LF dals 21 da zer. 2002, cun effect dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^6]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e d’uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
 [^7]: Integrà la segunda frasa tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^8]: Integrà la segunda frasa tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^9]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^10]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^11]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^12]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^10]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^11]: Abolì tras la cifra I da la LF dals 18 da mars 1994, cun effect dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^12]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
 [^13]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^14]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^15]: Integrà la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^16]: Abolì tras la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^17]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^18]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^19]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^20]: Integrà tras la cifra I da la LF dals 5 d’october 2007, en vigur dapi ils 15 da schan. 2009 (AS 2009 1; BBl 2006 9259 9279).
-[^21]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^22]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^23]: Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). Questa midada è resguardada en l’entir decret
-[^24]: Integrà la terza frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^14]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^15]: Integrà la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^16]: Abolì tras la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, cun effect dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^17]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^18]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^19]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^20]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi ils 15 da schan. 2009 (AS 2009 1; BBl 2006 9259 9279).
+[^21]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^22]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^23]: Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). Questa midada è resguardada en l’entir decret.
+[^24]: Integrà la terza frasa tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^25]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^26]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^27]: Abolì tras la cifra II da la LF dals 22 da mars 1991, en vigur dapi il 1. da fanadur 1992 (AS 1991 2388; BBl 1990 III 445).
-[^28]: Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). Questa midada è resguardada en l’entir decret
-[^29]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^30]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^31]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^32]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^33]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^34]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^35]: Versiun tenor la cifra 2 da l’agiunta tar la L dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
-[^36]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^37]: Versiun tenor l’art. 17 cifra 1 da la LF dals 22 da zercl. 2007 davart la dumbraziun dal pievel, en vigur dapi il 1. da schan. 2008 (AS 2007 6743; BBl 2007 53).
+[^27]: Abolì tras la cifra II da la LF dals 22 da mars 1991, cun effect dapi il 1. da fan. 1992 (AS 1991 2388; BBl 1990 III 445).
+[^28]: Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). Questa midada è resguardada en l’entir decret.
+[^29]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^30]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^31]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^32]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^33]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^34]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^35]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^36]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^37]: Versiun tenor l’art. 17 cifra 1 da la LF dals 22 da zer. 2007 davart la dumbraziun dal pievel, en vigur dapi il 1. da schan. 2008 (AS 2007 6743; BBl 2007 53).
 [^38]: SR 431.112
 [^39]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^40]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^41]: Abolì tras la cifra II 1 da l’agiunta tar la LF dals 13 da dec. 2002 davart l’Assamblea federala, en vigur dapi ils 3 da dec. 2007 (AS 2003 3543; BBl 2001 3467 5428).
-[^42]: Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
-[^43]: Integrà tenor la cifra I da la LF dals 18 da mars 1994 (AS 1994 2414; BBl 1993 III 445). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^40]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^41]: Abolì tras la cifra II 1 da l’agiunta da la LF dals 13 da dec. 2002 davart l’AF, cun effect dapi ils 3 da dec. 2007 (AS 2003 3543; BBl 2001 3467 5428).
+[^42]: Versiun tenor la cifra I da la O dals 8 d’oct. 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
+[^43]: Integrà tenor la cifra I da la LF dals 18 da mars 1994 (AS 1994 2414; BBl 1993 III 445). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
 [^44]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^45]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^46]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^45]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^46]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^47]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^48]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^48]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^49]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^50]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^51]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002 (AS 2002 3193; BBl 2001 6401). Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^52]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^51]: Integrà tras la cifra I da la LF dals 21 da zer. 2002 (AS 2002 3193; BBl 2001 6401). Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^52]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^53]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^54]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^55]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^54]: Abolì tras la cifra I da la LF dals 18 da mars 1994, cun effect dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^55]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
 [^56]: Versiun da las emprimas duas frasas tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^57]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^57]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^58]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^59]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^60]: Integrà tras l’art. 21 cifra 1 da la LF dals 18 da zercl. 2004 davart las publicaziuns uffizialas (AS 2004 4929; BBl 2003 7711). Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^61]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^60]: Integrà tras l’art. 21 cifra 1 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (AS 2004 4929; BBl 2003 7711). Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^61]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^62]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^63]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^64]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^65]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^63]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^64]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^65]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^66]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^67]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^68]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^69]: Abolì la segunda e la terza frasa tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^70]: Abolì tras la cifra II da la LF dals 22 da mars 1991, en vigur dapi il 1. da fanadur 1992 (AS 1991 2388; BBl 1990 III 445).
-[^71]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^72]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^68]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^69]: Abolì la segunda e la terza frasa tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^70]: Abolì tras la cifra II da la LF dals 22 da mars 1991, cun effect dapi il 1. da fan. 1992 (AS 1991 2388; BBl 1990 III 445).
+[^71]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^72]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
 [^73]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^74]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^75]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^76]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^74]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^75]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^76]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^77]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^78]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^79]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^79]: Abolì tras la cifra I da la LF dals 18 da mars 1994, cun effect dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^80]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^81]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^82]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
 [^83]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^84]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^85]: Integrà tenor la cifra I da la LF dals 18 da mars 1994 (AS 1994 2414; BBl 1993 III 445). Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^86]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^87]: Abolì tras la cifra II da la LF dals 22 da mars 1991, en vigur dapi il 1. da fanadur 1992 (AS 1991 2388; BBl 1990 III 445).
+[^84]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^85]: Integrà tenor la cifra I da la LF dals 18 da mars 1994 (AS 1994 2414; BBl 1993 III 445). Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^86]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^87]: Abolì tras la cifra II da la LF dals 22 da mars 1991, cun effect dapi il 1. da fan. 1992 (AS 1991 2388; BBl 1990 III 445).
 [^88]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^89]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^90]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^89]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^90]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
 [^91]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^92]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^93]: Integrà tras l’art. 17 cifra 1 da la LF dals 21 da mars 1986 davart las collecziuns da leschas ed il BBl, en vigur dapi ils 15 da matg 1987 (AS 1987 600; BBl 1983 III 429).
-[^94]: Integrà la segunda frasa tras l’art. 21 cifra 1 da la LF dals 18 da zercl. 2004 davart las publicaziuns uffizialas, en vigur dapi il 1. da schan. 2005 (AS 2004 4929; BBl 2003 7711).
+[^92]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^93]: Integrà tras l’art. 17 cifra 1 da la LF dals 21 da mars 1986 davart las collecziuns da leschas ed il Fegl uffizial federal, en vigur dapi ils 15 da matg 1987 (AS 1987 600; BBl 1983 III 429).
+[^94]: Integrà la segunda frasa tras l’art. 21 cifra 1 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas, en vigur dapi il 1. da schan. 2005 (AS 2004 4929; BBl 2003 7711).
 [^95]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^96]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^96]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^97]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^98]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^98]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^99]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^100]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^100]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^101]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^102]: Las disposiziuns dal 4. titel (art. 59–67) da questa lescha ch’èn vegnidas revedidas tras la LF dals 21 da zercl. 1996 (AS 1997 753) valan mo per ils decrets ch’èn vegnids deliberads da las chombras federalas suenter ils 31 da mars 1997 (AS 1997 760 art. 2 al. 1).
-[^103]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^104]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^105]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^106]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^107]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^108]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^109]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^110]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^102]: Las disposiziuns dal 4. titel (art. 59–67) da questa lescha ch’èn vegnidas revedidas tras la LF dals 21 da zer. 1996 (AS 1997 753) valan mo per ils decrets ch’èn vegnids deliberads da las chombras federalas suenter ils 31 da mars 1997 (AS 1997 760 art. 2 al. 1).
+[^103]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^104]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^105]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^106]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^107]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^108]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^109]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^110]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
 [^111]: SR 311.0
-[^112]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^113]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^114]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^115]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^116]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^117]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^118]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^119]: Abolì tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^120]: Abolì tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^121]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^122]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^123]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^112]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^113]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^114]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^115]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^116]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^117]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^118]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^119]: Abolì tras la cifra I da la LF dals 21 da zer. 1996, cun effect dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^120]: Abolì tras la cifra I da la LF dals 21 da zer. 1996, cun effect dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^121]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^122]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^123]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^124]: Versiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^125]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^126]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^127]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^128]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^129]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^130]: Las disposiziuns dal 5. titel (art. 68–74) da questa lescha ch’èn vegnidas revedidas tras la LF dals 21 da zercl. 1996 (AS 1997 753) valan mo per las iniziativas dal pievel che cumenzan a rimnar suttascripziuns suenter ils 31 da mars 1997 (AS 1997 760 art. 2 al. 2).
-[^131]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^132]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^133]: Versiun tenor la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^134]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^125]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^126]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^127]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^128]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^129]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^130]: Las disposiziuns dal 5. titel (art. 68–74) da questa lescha ch’èn vegnidas revedidas tras la LF dals 21 da zer. 1996 (AS 1997 753) valan mo per las iniziativas dal pievel che cumenzan a rimnar suttascripziuns suenter ils 31 da mars 1997 (AS 1997 760 art. 2 al. 2).
+[^131]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^132]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^133]: Versiun tenor la cifra I da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^134]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
 [^135]: SR 311.0
-[^136]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^137]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^138]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^139]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^140]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^141]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^142]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^143]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^144]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
-[^145]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^146]: Abolì tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^147]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^148]: Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
-[^149]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^150]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da mars 2015 (AS 2015 543; BBl 2013 9217).
+[^136]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^137]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^138]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^139]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^140]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^141]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^142]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^143]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^144]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^145]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^146]: Abolì tras la cifra I da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), cun effect dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^147]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^148]: Versiun tenor la cifra I da la O dals 8 d’oct. 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
+[^149]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^150]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da mars 2015 (AS 2015 543; BBl 2013 9217).
 [^151]: SR 171.10
-[^152]: Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
-[^153]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^154]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^152]: Versiun tenor la cifra I da la O dals 8 d’oct. 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
+[^153]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^154]: Integrà tras la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
 [^155]: SR 210
-[^156]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^156]: Integrà tras la cifra I da la LF dals 18 da zer. 2021 (transparenza en la finanziaziun da la politica), en vigur dapi ils 23 d’oct. 2022 (AS 2022 466; BBl 2019 7875, 8207).
 [^157]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^158]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
-[^159]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^160]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^161]: SR 172.021
-[^162]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^163]: Versiun tenor la cifra 2 da l’agiunta tar la L dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
-[^164]: SR 173.110
-[^165]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
-[^166]: Abolì tras la cifra 2 da l’agiunta tar la L dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
-[^167]: [BS 3 531; AS 1948 485 art. 86, 1955 871 art. 118, 1959 902, 1969 737 art. 80 lit. b 767, 1977 237 cifra II 3 862 art. 52 cifra 2 1323 cifra III, 1978 688 art. 88 cifra 3 1450, 1979 42, 1980 31 cifra IV 1718 art. 52 cifra 2 1819 art. 12 al. 1, 1982 1676 agiunta cifra 13, 1983 1886 art. 36 cifra 1, 1986 926 art. 59 cifra 1, 1987 226 cifra II 1 1665 cifra II, 1988 1776 agiunta cifra II 1, 1989 504 art. 33 lit. a, 1990 938 cifra III al. 5, 1992 288, 1993 274 art. 75 cifra 1 1945 agiunta cifra 1, 1995 1227 agiunta cifra 3 4093 agiunta cifra 4, 1996 508 art. 36 750 art. 17 1445 agiunta cifra 2 1498 agiunta cifra 2, 1997 1155 agiunta cifra 6 2465 agiunta cifra 5, 1998 2847 agiunta cifra 3 3033 agiunta cifra 2, 1999 1118 agiunta cifra 1 3071 cifra I 2, 2000 273 agiunta cifra 6 416 cifra I 2 505 cifra I 1 2355 agiunta cifra 1 2719, 2001 114 cifra I 4 894 art. 40 cifra 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 cifra 1 2767 cifra II 3988 agiunta cifra 1, 2003 2133 agiunta cifra 7 3543 agiunta cifra II 4 lit. a 4557 agiunta cifra II 1, 2004 1985 agiunta cifra II 1 4719 agiunta cifra II 1, 2005 5685 agiunta cifra 7. AS 2006 1205 art. 131 al. 1] vesair ussa la LF dals 17 da zercl. 2005 davart il Tribunal federal (SR 173.110).
-[^168]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^169]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
-[^170]: Abolì tras la cifra 2 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
-[^171]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
-[^172]: SR 173.110
-[^173]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^174]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
-[^175]: Las midadas pon vegnir consultadas sut AS 1978 688.
-[^176]: [BS 1 157; AS 1952 69, 1966 849 art. 9, 1971 1365]
-[^177]: [BS 1 173; AS 1962 789 art. 11 al. 3]
-[^178]: [AS 1962 789]
-[^179]: [AS 1966 849]
-[^180]: [AS 1963 419]
-[^181]: [BS 1 180; AS 1975 601 710]
-[^182]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^183]: Integrà tras la cifra III da la LF dals 9 da mars 1978 (AS 1978 1694; BBl 1977 III 819). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^184]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^185]: Expressiun tenor la cifra III da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favrer 1991 (AS 1991 362; BBl 1988 II 1333).
-[^186]: COCF dals 24 da matg 1978.
+[^158]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^159]: Versiun tenor la cifra I da la LF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^160]: Abolì tras la cifra I da la LF dals 18 da mars 1994, cun effect dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^161]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^162]: SR 172.021
+[^163]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^164]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^165]: SR 173.110
+[^166]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^167]: Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, cun effect dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^168]: [BS 3 531; AS 1948 485 art. 86; 1955 871 art. 118; 1959 902; 1969 737 art. 80 lit. b, 767; 1977 237 cifra II 3, 862 art. 52 cifra 2, 1323 cifra III; 1978 688 art. 88 cifra 3, 1450; 1979 42; 1980 31 cifra IV, 1718 art. 52 cifra 2, 1819 art. 12 al. 1; 1982 1676 agiunta cifra 13; 1983 1886 art. 36 cifra 1; 1986 926 art. 59 cifra 1; 1987 226 cifra II 1, 1665 cifra II; 1988 1776 agiunta cifra II 1; 1989 504 art. 33 lit. a; 1990 938 cifra III al. 5; 1992 288; 1993 274 art. 75 cifra 1, 1945 agiunta cifra 1; 1995 1227 agiunta cifra 3, 4093 agiunta cifra 4; 1996 508 art. 36, 750 art. 17, 1445 agiunta cifra 2, 1498 agiunta cifra 2; 1997 1155 agiunta cifra 6, 2465 agiunta cifra 5; 1998 2847 agiunta cifra 3, 3033 agiunta cifra 2; 1999 1118 agiunta cifra 1, 3071 cifra I 2; 2000 273 agiunta cifra 6, 416 cifra I 2, 505 cifra I 1, 2355 agiunta cifra 1, 2719; 2001 114 cifra I 4, 894 art. 40 cifra 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 cifra 1, 2767 cifra II, 3988 agiunta cifra 1; 2003 2133 agiunta cifra 7, 3543 agiunta cifra II 4 lit. a, 4557 agiunta cifra II 1; 2004 1985 agiunta cifra II 1, 4719 agiunta cifra II 1; 2005 5685 agiunta cifra 7. AS 2006 1205 art. 131 al. 1]. Guardar oz: LF dals 17 da zer. 2005 davart il Tribunal federal (SR 173.110).
+[^169]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^170]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^171]: Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, cun effect dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^172]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^173]: SR 173.110
+[^174]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^175]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^176]: Las midadas pon vegnir consultadas sut AS 1978 688.
+[^177]: [BS 1 157; AS 1952 69, 1966 849 art. 9, 1971 1365]
+[^178]: [BS 1 173; AS 1962 789 art. 11 al. 3]
+[^179]: [AS 1962 789]
+[^180]: [AS 1966 849]
+[^181]: [AS 1963 419]
+[^182]: [BS 1 180; AS 1975 601, 710]
+[^183]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^184]: Integrà tras la cifra III da la LF dals 9 da mars 1978 (AS 1978 1694; BBl 1977 III 819). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^185]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^186]: Expressiun tenor la cifra III da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^187]: COCF dals 24 da matg 1978.
