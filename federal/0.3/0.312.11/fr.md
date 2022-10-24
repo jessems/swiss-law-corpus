@@ -4,8 +4,8 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Amendements au Statut de Rome du 11 juin 2010 de la Cour pénale internationale relatifs au crime d'agression"
 lang: "fr"
-version: "2020-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20200414/fr/xml/fedlex-data-admin-ch-eli-cc-2015-644-20200414-fr-xml-1.xml"
+version: "2022-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20221025/fr/xml/fedlex-data-admin-ch-eli-cc-2015-644-20221025-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 10 septembre 2015
 
 Entrés en vigueur pour la Suisse le 10 septembre 2016
 
-(Etat le 14 avril 2020)
+(État le 25 octobre 2022)
 
 La Conférence de révision,
 
