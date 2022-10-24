@@ -4,8 +4,8 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Änderungen des Römer Statuts vom 11. Juni 2010 des Internationalen Strafgerichtshofs betreffend das Verbrechen der Aggression"
 lang: "de"
-version: "2020-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20200414/de/xml/fedlex-data-admin-ch-eli-cc-2015-644-20200414-de-xml-1.xml"
+version: "2022-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20221025/de/xml/fedlex-data-admin-ch-eli-cc-2015-644-20221025-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde durch die Schweiz hinterlegt am 10. September 2015
 
 In Kraft getreten für die Schweiz am 10. September 2016
 
-(Stand am 14. April 2020)
+(Stand am 25. Oktober 2022)
 
 Die Überprüfungskonferenz,
 
