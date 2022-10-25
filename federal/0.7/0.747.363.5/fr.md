@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convention internationale du 18 mai 2007 de Nairobi sur l'enlèvement des épaves, 2007 (avec annexe)"
 lang: "fr"
-version: "2020-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20200803/fr/xml/fedlex-data-admin-ch-eli-cc-2016-454-20200803-fr-xml-1.xml"
+version: "2022-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20221026/fr/xml/fedlex-data-admin-ch-eli-cc-2016-454-20221026-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’adhésion déposé par la Suisse le 16 mai 2016
 
 Entrée en vigueur pour la Suisse le 16 août 2016
 
-(Etat le 3 août 2020)
+(État le 26 octobre 2022)
 
 Les États parties à la présente Convention,
 
@@ -424,68 +424,80 @@ Par
 
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou des garants)», il convient d’indiquer l’adresse de l’établissement principal de l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
 
-Champ d’application le 3 août 2020
+Champ d’application le 26 octobre 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 4 septembre | 2015 A | 4 décembre | 2015 |
-| Albanie<sup>*</sup> | 27 avril | 2015 A | 27 juillet | 2015 |
+| Albanie* | 27 avril | 2015 A | 27 juillet | 2015 |
 | Allemagne | 20 juin | 2013 | 14 avril | 2015 |
-| Antigua-et-Barbuda<sup>*</sup> | 9 janvier | 2015 A | 14 avril | 2015 |
+| Antigua-et-Barbuda* | 9 janvier | 2015 A | 14 avril | 2015 |
 | Arabie Saoudite | 18 juillet | 2019 A | 18 octobre | 2019 |
-| Bahamas<sup>*</sup> | 5 juin | 2015 A | 5 septembre | 2015 |
+| Bahamas* | 5 juin | 2015 A | 5 septembre | 2015 |
 | Bélarus | 5 septembre | 2019 A | 5 décembre | 2019 |
 | Belgique | 17 janvier | 2017 A | 17 avril | 2017 |
 | Belize* | 17 janvier | 2018 A | 17 avril | 2018 |
-| Bulgarie<sup>*</sup> | 8 février | 2012 A | 14 avril | 2015 |
-| Canada | 30 avril | 2019 A | 30 juillet | 2019 |
+| Bulgarie* | 8 février | 2012 A | 14 avril | 2015 |
+| Canada* | 30 avril | 2019 A | 30 juillet | 2019 |
 | Chine* <sup>a</sup> | 11 novembre | 2016 A | 11 février | 2017 |
-| Chypre<sup>*</sup> | 22 juillet | 2015 A | 22 octobre | 2015 |
+| Chypre* | 22 juillet | 2015 A | 22 octobre | 2015 |
 | Comores | 1<sup>er</sup> février | 2018 A | 1<sup>er</sup> mai | 2018 |
 | Congo (Kinshasa) | 19 mai | 2014 A | 14 avril | 2015 |
 | Corée (Nord) | 8 mai | 2017 A | 8 août | 2017 |
-| Croatie | 11 juillet | 2017 A | 11 octobre | 2017 |
-| Danemark<sup>*</sup> | 14 avril | 2014 | 14 avril | 2015 |
+| Croatie* | 11 juillet | 2017 A | 11 octobre | 2017 |
+| Danemark* <sup>b</sup> | 14 avril | 2014 | 14 avril | 2015 |
 | Estonie | 29 juin | 2020 | 29 septembre | 2020 |
 | Finlande* | 27 octobre | 2016 A | 27 janvier | 2017 |
-| France<sup>*</sup> | 4 février | 2016 | 4 mai | 2016 |
+| France* | 4 février | 2016 | 4 mai | 2016 |
 | Gabon | 17 avril | 2019 A | 17 juillet | 2019 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
 | Guyana | 20 février | 2019 A | 20 mai | 2019 |
+| Honduras | 15 février | 2022 A | 15 mai | 2022 |
 | Îles Cook | 22 décembre | 2014 A | 14 avril | 2015 |
-| Îles Marshall<sup>*</sup> | 27 octobre | 2014 A | 14 avril | 2015 |
+| Îles Marshall* | 27 octobre | 2014 A | 14 avril | 2015 |
 | Inde | 23 mars | 2011 A | 14 avril | 2015 |
+| Indonésie | 14 décembre | 2020 A | 14 mars | 2021 |
 | Iran | 19 avril | 2011 A | 14 avril | 2015 |
 | Japon | 1<sup>er</sup> juillet | 2020 A | 1<sup>er</sup> octobre | 2020 |
 | Jordanie | 16 septembre | 2016 A | 16 décembre | 2016 |
-| Kenya<sup>*</sup> | 14 avril | 2015 A | 14 juillet | 2015 |
-| Libéria<sup>*</sup> | 8 janvier | 2015 A | 14 avril | 2015 |
+| Kazakhstan* | 28 avril | 2021 A | 28 juillet | 2021 |
+| Kenya* | 14 avril | 2015 A | 14 juillet | 2015 |
+| Libéria* | 8 janvier | 2015 A | 14 avril | 2015 |
+| Luxembourg | 29 juillet | 2022 A | 29 octobre | 2022 |
 | Madagascar | 26 juillet | 2019 A | 26 octobre | 2019 |
 | Malaisie | 28 novembre | 2013 A | 14 avril | 2015 |
-| Malte<sup>*</sup> | 18 janvier | 2015 A | 18 avril | 2015 |
+| Malte* | 18 janvier | 2015 A | 18 avril | 2015 |
 | Maroc | 13 juin | 2013 A | 14 avril | 2015 |
 | Nauru | 23 mars | 2020 A | 23 juin | 2020 |
 | Nigéria | 23 juillet | 2009 A | 14 avril | 2015 |
-| Nioué<sup>*</sup> | 27 avril | 2015 A | 27 juillet | 2015 |
+| Nioué* | 27 avril | 2015 A | 27 juillet | 2015 |
 | Oman | 30 avril | 2020 A | 30 juillet | 2020 |
-| Palaos | 29 septembre | 2011 A | 14 mai | 2015 |
-| Panama<sup>*</sup> | 18 août | 2015 A | 18 novembre | 2015 |
-| Pays-Bas* <sup>b</sup> | 19 janvier | 2016 | 19 avril | 2016 |
+| Pakistan | 17 juin | 2022 A | 17 septembre | 2022 |
+| Palaos | 29 septembre | 2011 A | 14 avril | 2015 |
+| Panama* | 18 août | 2015 A | 18 novembre | 2015 |
+| Pays-Bas* <sup>c</sup> | 19 janvier | 2016 | 19 avril | 2016 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 20 décembre | 2017 | 20 décembre | 2017 |
 | Portugal | 19 octobre | 2017 A | 19 janvier | 2018 |
 | Roumanie | 20 septembre | 2016 A | 20 décembre | 2016 |
-| Royaume-Uni<sup>*</sup> | 30 novembre | 2012 A | 14 avril | 2015 |
+| Royaume-Uni* | 30 novembre | 2012 A | 14 avril | 2015 |
+| Bermudes | 31 mars | 2021 | 31 mars | 2021 |
 | Gibraltar | 16 avril | 2015 | 16 avril | 2015 |
 | Île de Man | 14 avril | 2015 | 14 avril | 2015 |
 | Îles Cayman | 7 février | 2017 | 7 juillet | 2017 |
+| Russie | 3 février | 2022 A | 3 mai | 2022 |
 | Saint-Kitts-et-Nevis | 31 mars | 2016 A | 30 juin | 2016 |
+| Saint-Marin | 11 avril | 2022 A | 11 juillet | 2022 |
 | Saint-Vincent-et-les Grenadines | 2 juillet | 2020 A | 2 octobre | 2020 |
+| Sainte-Lucie | 2 décembre | 2020 A | 2 mars | 2021 |
+| Sao Tomé-et-Principe | 15 août | 2022 A | 15 novembre | 2022 |
 | Sierra Leone | 22 novembre | 2019 A | 22 février | 2020 |
 | Singapour | 8 juin | 2017 A | 8 septembre | 2017 |
 | Suisse | 16 mai | 2016 A | 16 août | 2016 |
 | Suède* | 3 novembre | 2017 A | 3 février | 2018 |
-| Tonga | 20 mars | 2015 A | 20 juin | 2015 |
+| Togo | 20 mars | 2015 A | 20 juin | 2015 |
+| Tonga | 17 mai | 2022 A | 17 août | 2022 |
 | Tuvalu | 17 février | 2015 A | 17 mai | 2015 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et Macao.<sup>b</sup> La Conv. ne s’applique qu’à la partie européenne des Pays-Bas. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et Macao.<sup>b</sup> La Conv. ne s’applique pas au Îles Féroé et au Groenland.<sup>c</sup> La Conv. ne s’applique qu’à la partie européenne des Pays-Bas. |  |  |  |  |
 
 [^1]: RS 0.747.305.15
 [^2]: RS 0.814.289
