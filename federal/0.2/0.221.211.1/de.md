@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2020-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20200206/de/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20200206-de-xml-1.xml"
+version: "2022-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20221026/de/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20221026-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
 
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 6. Februar 2020)
+(Stand am 26. Oktober 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -198,7 +198,7 @@ Für die Zwecke dieses Teils des Übereinkommens «geht» ein Angebot, eine Anna
 
 ###### Art. 25
 
-Eine von einer Partei begangene Vertragsverletzung ist wesentlich, wenn sie für die andere Partei solchen Nachteil zur Folge hat, dass ihr im wesentlichen entgeht, was sie nach dem Vertrag hätte erwarten dürfen, es sei denn, dass die vertragsbrüchige Partei diese Folge nicht vorausgesehen hat und eine vernünftige Person in gleicher Stellung diese Folge unter den gleichen Umständen auch nicht vorausgesehen hätte.
+Eine von einer Partei begangene Vertragsverletzung ist wesentlich, wenn sie für die andere Partei solchen Nachteil zur Folge hat, dass ihr im Wesentlichen entgeht, was sie nach dem Vertrag hätte erwarten dürfen, es sei denn, dass die vertragsbrüchige Partei diese Folge nicht vorausgesehen hat und eine vernünftige Person in gleicher Stellung diese Folge unter den gleichen Umständen auch nicht vorausgesehen hätte.
 
 ###### Art. 26
 
@@ -236,7 +236,7 @@ Hat der Verkäufer die Ware nicht an einem anderen bestimmten Ort zu liefern, so
 
 ###### Art. 32
 
-<sup>1</sup> Übergibt der Verkäufer nach dem Vertrag oder diesem Übereinkommen die Ware einem Beförderer und ist die Ware nicht deutlich durch daran angebrachte Kennzeichen oder durch Beförderungsdokumente oder auf andere Weise dem Vertrag zugeordnet, so hat der Verkäufer dem Käufer die Versendung anzuzeigen und dabei die Ware im einzelnen zu bezeichnen.
+<sup>1</sup> Übergibt der Verkäufer nach dem Vertrag oder diesem Übereinkommen die Ware einem Beförderer und ist die Ware nicht deutlich durch daran angebrachte Kennzeichen oder durch Beförderungsdokumente oder auf andere Weise dem Vertrag zugeordnet, so hat der Verkäufer dem Käufer die Versendung anzuzeigen und dabei die Ware im Einzelnen zu bezeichnen.
 
 <sup>2</sup> Hat der Verkäufer für die Beförderung der Ware zu sorgen, so hat er die Verträge zu schliessen, die zur Beförderung an den festgesetzten Ort mit den nach den Umständen angemessenen Beförderungsmitteln und zu den für solche Beförderungen üblichen Bedingungen erforderlich sind.
 
@@ -395,7 +395,7 @@ Ist die Ware nicht vertragsgemäss, so kann der Käufer unabhängig davon, ob de
 
 <sup>1</sup> Liefert der Verkäufer die Ware vor dem festgesetzten Zeitpunkt, so steht es dem Käufer frei, sie anzunehmen oder die Annahme zu verweigern.
 
-<sup>2</sup> Liefert der Verkäufer eine grössere als die vereinbarte Menge, so kann der Käufer die zuviel gelieferte Menge annehmen oder ihre Annahme verweigern. Nimmt der Käufer die zuviel gelieferte Menge ganz oder teilweise an, so hat er sie entsprechend dem vertraglichen Preis zu bezahlen.
+<sup>2</sup> Liefert der Verkäufer eine grössere als die vereinbarte Menge, so kann der Käufer die zu viel gelieferte Menge annehmen oder ihre Annahme verweigern. Nimmt der Käufer die zu viel gelieferte Menge ganz oder teilweise an, so hat er sie entsprechend dem vertraglichen Preis zu bezahlen.
 
 ## Kapitel III Pflichten des Käufers
 
@@ -485,7 +485,7 @@ Der Verkäufer kann die Aufhebung des Vertrages erklären:
 
 <sup>2</sup>
 
-Hat der Käufer den Kaufpreis gezahlt, so verliert Jedoch der Verkäufer sein Recht, die Aufhebung des Vertrages zu erklären, wenn er:
+Hat der Käufer den Kaufpreis gezahlt, so verliert jedoch der Verkäufer sein Recht, die Aufhebung des Vertrages zu erklären, wenn er:
 
 - a) im Falle verspäteter Erfüllung durch den Käufer die Aufhebung nicht erklärt, bevor er erfahren hat, dass erfüllt worden ist, oder
 - b)
@@ -619,13 +619,13 @@ Eine Partei kann sich auf die Nichterfüllung von Pflichten durch die andere Par
 
 ###### Art. 82
 
-<sup>1</sup> Der Käufer verliert das Recht, die Aufhebung des Vertrages zu erklären oder vom Verkäufer Ersatzlieferung zu verlangen, wenn es ihm unmöglich ist, die Ware im wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat.
+<sup>1</sup> Der Käufer verliert das Recht, die Aufhebung des Vertrages zu erklären oder vom Verkäufer Ersatzlieferung zu verlangen, wenn es ihm unmöglich ist, die Ware im Wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat.
 
 <sup>2</sup>
 
 Absatz 1 findet keine Anwendung:
 
-- a) wenn die Unmöglichkeit, die Ware zurückzugeben oder sie im wesentlichen in dem Zustand zurückzugeben, in dem der Käufer sie erhalten hat, nicht auf einer Handlung oder Unterlassung des Käufers beruht;
+- a) wenn die Unmöglichkeit, die Ware zurückzugeben oder sie im Wesentlichen in dem Zustand zurückzugeben, in dem der Käufer sie erhalten hat, nicht auf einer Handlung oder Unterlassung des Käufers beruht;
 - b) wenn die Ware ganz oder teilweise infolge der in Artikel 38 vorgesehenen Untersuchung untergegangen oder verschlechtert worden ist, oder
 - c) wenn der Käufer die Ware ganz oder teilweise im normalen Geschäftsverkehr verkauft oder der normalen Verwendung entsprechend verbraucht oder verändert hat, bevor er die Vertragswidrigkeit entdeckt hat oder hätte entdecken müssen.
 
@@ -642,7 +642,7 @@ Der Käufer, der nach Artikel 82 das Recht verloren hat, die Aufhebung des Vertr
 Der Käufer schuldet dem Verkäufer den Gegenwert aller Vorteile, die er aus der Ware oder einem Teil der Ware gezogen hat:
 
 - a) wenn er die Ware ganz oder teilweise zurückgeben muss oder
-- b) wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben oder sie ganz oder teilweise im wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
+- b) wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben oder sie ganz oder teilweise im Wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
 
 ### Abschnitt VI Erhaltung der Ware
 
@@ -768,7 +768,7 @@ Geschehen zu Wien, am 11. April 1980 in einer Urschrift in arabischer, chinesisc
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Februar 2020
+Geltungsbereich am 26. Oktober 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -778,7 +778,7 @@ Geltungsbereich am 6. Februar 2020
 | Armenien* | 2. Dezember | 2008 B | 1. Januar | 2010 |
 | Aserbaidschan<sup>*</sup> | 3. Mai | 2016 B | 1. Juni | 2017 |
 | Australien* | 17. März | 1988 B | 1. April | 1989 |
-| Australische Aussenbesitzungen mit Ausnahme der Weihnachts-<br> insel, der Kokos-Inseln <br> (Keeling) und der Ashmore- und Cartier-Inseln | 17. März | 1988 | 1. April | 1989 |
+| Australische <br> Aussenbesitzungen mit <br> Ausnahme der <br> Weihnachtsinsel, der Kokos-<br> Inseln (Keeling) und der <br> Ashmore- und Cartier-Inseln | 17. März | 1988 | 1. April | 1989 |
 | Bundesstaaten Australiens und <br> Territorien Australiens auf dem <br> Kontinent | 17. März | 1988 | 1. April | 1989 |
 | Bahrain | 25. September | 2013 B | 1. Oktober | 2014 |
 | Belarus* | 9. Oktober | 1989 B | 1. November | 1990 |
@@ -790,13 +790,14 @@ Geltungsbereich am 6. Februar 2020
 | Burundi | 4. September | 1998 B | 1. Oktober | 1999 |
 | Chile* | 7. Februar | 1990 | 1. März | 1991 |
 | China* | 11. Dezember | 1986 | 1. Januar | 1988 |
+| Hongkong | 4. Mai | 2022 | 4. Mai | 2022 |
 | Costa Rica | 12. Juli | 2017 B | 1. August | 2018 |
 | Dänemark* | 14. Februar | 1989 | 1. März | 1990 |
 | Deutschland* | 21. Dezember | 1989 | 1. Januar | 1991 |
 | Dominikanische Republik | 7. Juni | 2010 B | 1. Juli | 2011 |
 | Ecuador | 27. Januar | 1992 B | 1. Februar | 1993 |
 | El Salvador | 27. November | 2006 B | 1. Dezember | 2007 |
-| Estland* | 20. September | 1993 B | 1. Oktober | 1994 |
+| Estland | 20. September | 1993 B | 1. Oktober | 1994 |
 | Fidschi | 7. Juni | 2017 B | 1. Juli | 2018 |
 | Finnland* | 15. Dezember | 1987 | 1. Januar | 1989 |
 | Frankreich | 6. August | 1982 | 1. Januar | 1988 |
@@ -845,6 +846,7 @@ Geltungsbereich am 6. Februar 2020
 | Paraguay* | 13. Januar | 2006 B | 1. Februar | 2007 |
 | Peru | 25. März | 1999 B | 1. April | 2000 |
 | Polen | 19. Mai | 1995 | 1. Juni | 1996 |
+| Portugal | 23. September | 2020 B | 1. Oktober | 2021 |
 | Rumänien | 22. Mai | 1991 B | 1. Juni | 1992 |
 | Russland* | 16. August | 1990 B | 1. September | 1991 |
 | Sambia | 6. Juni | 1986 B | 1. Januar | 1988 |
@@ -860,6 +862,7 @@ Geltungsbereich am 6. Februar 2020
 | Syrien | 19. Oktober | 1982 B | 1. Januar | 1988 |
 | Tschechische Republik | 30. September | 1993 N | 1. Januar | 1993 |
 | Türkei | 7. Juli | 2010 B | 1. August | 2011 |
+| Turkmenistan | 4. Mai | 2022 B | 1. Juni | 2023 |
 | Uganda | 12. Februar | 1992 B | 1. März | 1993 |
 | Ukraine* | 3. Januar | 1990 B | 1. Februar | 1991 |
 | Ungarn | 16. Juni | 1983 | 1. Januar | 1988 |
