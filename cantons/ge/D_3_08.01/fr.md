@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2021-10-27"
-source: "https://www.lexfind.ch/tolv/218382/fr"
+version: "2022-10-26"
+source: "https://www.lexfind.ch/tolv/222572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 octobre 2021
+Dernières modifications au 26 octobre 2022
 
 Règlement d'application de la loi
 sur l'imposition des personnes
@@ -73,7 +73,7 @@ Sous-section 1 Prélèvements en nature et parts privées aux frais généraux d
 d’entreprises
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 Art. 7
 Prélèvements de marchandises
 1 Les prélèvements de marchandises opérés par le contribuable dans sa propre exploitation doivent être
@@ -255,7 +255,7 @@ les normes pour détaillants en denrées alimentaires sont applicables.
 pris en compte.
 Source SILGENEVE PUBLIC, 2
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 
 d) bouchers
 
@@ -387,7 +387,7 @@ exploitations
 6 120 fr.
 Source SILGENEVE PUBLIC, 3
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 
 Sous-section 2 Prélèvements en nature et parts privées aux frais généraux des propriétaires
 d’entreprises agricoles et forestières
@@ -541,7 +541,7 @@ b) logement
 990 fr.
 Source SILGENEVE PUBLIC, 4
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 An
 
 4 140 fr.
@@ -656,7 +656,6 @@ avec
 logement 8,50 255
 
 990 fr. 11 880 fr.
-
 plus de 6 ans
 jusqu’à 13 ans
 jour mois
@@ -728,7 +727,7 @@ revenu imposable, en lieu et place des forfaits susmentionnés, le montant du lo
 respectivement le montant dont le loyer a été réduit par rapport aux loyers demandés usuellement dans la
 Source SILGENEVE PUBLIC, 5
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 localité pour un logement analogue. Par personne adulte, les autres prestations de l’employeur doivent être
 appréciées comme suit :
 a) 70 francs par mois/840 francs par an pour l’agencement de l’appartement;
@@ -794,7 +793,7 @@ contribuable.
 contribuable de démontrer la valeur de la libéralité à la déduction de laquelle il prétend (valeur vénale).
 Source SILGENEVE PUBLIC, 6
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 7 La cotisation statutaire n’est pas un don.
 8 Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances et des
 
@@ -830,20 +829,20 @@ Principes(2)
 50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur le marché immobilier entre le 1 er janvier
 de l’année précédant l’année fiscale et le 30 juin de l’année fiscale. Une période d'observation plus longue peut
 être prise en considération notamment lorsque le nombre de transactions constatées durant la période est très
-faible ou que certaines d'entre elles présentent un caractère exceptionnel. (4)
+faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi
 générale sur le logement et la protection des locataires, du 4 décembre 1977, pour lesquels le taux de
 capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du
 logement et de la planification foncière.(6)
-Année fiscale 2021
-3 Pour l'année fiscale 2021, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 3,74% pour les immeubles de logements;
+Année fiscale 2022
+3 Pour l'année fiscale 2022, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 3,35% pour les immeubles de logements;
 b) 5,35% pour les immeubles HBM, HLM, HCM et HM;
-c) 3,69% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
+c) 3,36% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
 sol 1;
-d) 3,48% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
+d) 3,60% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
 sol 2;
-e) 3,96% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (18)
+e) 5,16% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones.(19)
 Commission d'experts
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le
 Conseil d'Etat. Elle comprend :
@@ -868,7 +867,7 @@ d) le règlement d’application de la loi sur l’imposition des personnes phys
 décembre 2001;
 Source SILGENEVE PUBLIC, 7
 
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 e) le règlement d’application de la loi sur l’imposition des personnes physiques – Détermination du revenu
 net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de la progression à froid, du
 19 décembre 2001;
@@ -918,6 +917,7 @@ a. : 2°cons.
 16. n.t. : 25/3
 17. n. : 26/g; n.t. : 23
 18. n.t. : 25/3
+19. n.t. : 25/3
 
 Date
 d'adoption
@@ -966,11 +966,13 @@ vigueur
 28.10.2020
 09.12.2020
 20.10.2021
+19.10.2022
 
 07.11.2018
 13.11.2019
 04.11.2020
 01.01.2021
 27.10.2021
+26.10.2022
 
 Source SILGENEVE PUBLIC, 8
