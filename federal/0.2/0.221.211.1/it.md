@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci"
 lang: "it"
-version: "2020-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20200206/it/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20200206-it-xml-1.xml"
+version: "2022-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20221026/it/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20221026-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione delle Nazioni Unite<br>sui contratti di compravendita internazionale<br>di merci
 
-Conclusa a Vienna l’11 aprile 1980
+Conclusa a Vienna l’11 aprile 1980<br>Approvata dall’Assemblea federale il 6 ottobre 1989[^1]<br>Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990<br>Entrata in vigore per la Svizzera il 1° marzo 1991
 
-Approvata dall’Assemblea federale il 6 ottobre 1989[^1]
-
-Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990
-
-Entrata in vigore per la Svizzera il 1° marzo 1991
-
-(Stato 6 febbraio 2020)
+(Stato 26 ottobre 2022)
 
 Gli Stati partecipi della presente Convenzione,
 
@@ -779,16 +773,16 @@ Fatto a Vienna, l’11 aprile millenovecentoottanta, in un solo esemplare di cui
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 febbraio 2020
+Campo d’applicazione il 26 ottobre 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 13 maggio | 2009 A | 1° giugno | 2010 |
 | Argentina* | 19 luglio | 1983 A | 1° gennaio | 1988 |
 | Armenia* | 2 dicembre | 2008 A | 1° gennaio | 2010 |
 | Australia* | 17 marzo | 1988 A | 1° aprile | 1989 |
 | Stati australiani e territori <br> continentali australiani | 17 marzo | 1988 | 1° aprile | 1989 |
-| Territori australiani esteri, ad eccezione dell’Isola Christmas, delle Isole Cocos (Keeling) e delle Isole Ashmore e Cartier | 17 marzo | 1988 | 1° aprile | 1989 |
+| Territori australiani esteri,<br> ad eccezione dell’Isola Christmas,<br> delle Isole Cocos (Keeling)<br> e delle Isole Ashmore e Cartier | 17 marzo | 1988 | 1° aprile | 1989 |
 | Austria | 29 dicembre | 1987 | 1° gennaio | 1989 |
 | Azerbaigian<sup>*</sup> | 3 maggio | 2016 A | 1° giugno | 2017 |
 | Bahrein | 25 settembre | 2013 A | 1° ottobre | 2014 |
@@ -804,6 +798,7 @@ Campo d’applicazione il 6 febbraio 2020
 | Ceca, Repubblica | 30 settembre | 1993 S | 1° gennaio | 1993 |
 | Cile* | 7 febbraio | 1990 | 1° marzo | 1991 |
 | Cina* | 11 dicembre | 1986 | 1° gennaio | 1988 |
+| Hong Kong | 4 maggio | 2022 | 4 maggio | 2022 |
 | Cipro | 7 marzo | 2005 A | 1° aprile | 2006 |
 | Colombia | 10 luglio | 2001 A | 1° agosto | 2002 |
 | Congo (Kinshasa) | 11 giugno | 2014 A | 1° luglio | 2015 |
@@ -817,7 +812,7 @@ Campo d’applicazione il 6 febbraio 2020
 | Ecuador | 27 gennaio | 1992 A | 1° febbraio | 1993 |
 | Egitto | 6 dicembre | 1982 A | 1° gennaio | 1988 |
 | El Salvador | 27 novembre | 2006 A | 1° dicembre | 2007 |
-| Estonia* | 20 settembre | 1993 A | 1° ottobre | 1994 |
+| Estonia | 20 settembre | 1993 A | 1° ottobre | 1994 |
 | Figi | 7 giugno | 2017 A | 1° luglio | 2018 |
 | Finlandia* | 15 dicembre | 1987 | 1° gennaio | 1989 |
 | Francia | 6 agosto | 1982 | 1° gennaio | 1988 |
@@ -858,6 +853,7 @@ Campo d’applicazione il 6 febbraio 2020
 | Paraguay* | 13 gennaio | 2006 A | 1° febbraio | 2007 |
 | Perù | 25 marzo | 1999 A | 1° aprile | 2000 |
 | Polonia | 19 maggio | 1995 | 1° giugno | 1996 |
+| Portogallo | 23 settembre | 2020 A | 1° ottobre | 2021 |
 | Romania | 22 maggio | 1991 A | 1° giugno | 1992 |
 | Russia<sup>*</sup> | 16 agosto | 1990 A | 1° settembre | 1991 |
 | Saint Vincent e Grenadine* | 12 settembre | 2000 A | 1° ottobre | 2001 |
@@ -872,6 +868,7 @@ Campo d’applicazione il 6 febbraio 2020
 | Svezia* | 15 dicembre | 1987 | 1° gennaio | 1989 |
 | Svizzera | 21 febbraio | 1990 A | 1° marzo | 1991 |
 | Turchia | 7 luglio | 2010 A | 1° agosto | 2011 |
+| Turkmenistan | 4 maggio | 2022 A | 1° giugno | 2023 |
 | Ucraina* | 3 gennaio | 1990 A | 1° febbraio | 1991 |
 | Uganda | 12 febbraio | 1992 A | 1° marzo | 1993 |
 | Ungheria | 16 giugno | 1983 | 1° gennaio | 1988 |

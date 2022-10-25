@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convention des Nations Unies du 11 avril 1980 sur les contrats de vente internationale de marchandises"
 lang: "fr"
-version: "2020-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20200206/fr/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20200206-fr-xml-1.xml"
+version: "2022-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20221026/fr/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20221026-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la suisse le 21 février 1990
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> mars 1991
 
-(Etat le 6 février 2020)
+(État le 26 octobre 2022)
 
 Les États parties à la présente Convention
 
@@ -779,7 +779,7 @@ Fait à Vienne, le onze avril mil neuf cent quatre-vingt, en un seul original, d
 
 (Suivent les signatures)
 
-Champ d’application le 6 février 2020
+Champ d’application le 26 octobre 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -804,6 +804,7 @@ Champ d’application le 6 février 2020
 | Canada* | 23 avril | 1991 A | 1<sup>er</sup> mai | 1992 |
 | Chili* | 7 février | 1990 | 1<sup>er</sup> mars | 1991 |
 | Chine* | 11 décembre | 1986 | 1<sup>er</sup> janvier | 1988 |
+| Hong Kong | 4 mai | 2022 | 4 mai | 2022 |
 | Chypre | 7 mars | 2005 A | 1<sup>er</sup> avril | 2006 |
 | Colombie | 10 juillet | 2001 A | 1<sup>er</sup> août | 2002 |
 | Congo (Kinshasa) | 11 juin | 2014 A | 1<sup>er</sup> juillet | 2015 |
@@ -817,7 +818,7 @@ Champ d’application le 6 février 2020
 | El Salvador | 27 novembre | 2006 A | 1<sup>er</sup> décembre | 2007 |
 | Équateur | 27 janvier | 1992 A | 1<sup>er</sup> février | 1993 |
 | Espagne | 24 juillet | 1990 A | 1<sup>er</sup> août | 1991 |
-| Estonie* | 20 septembre | 1993 A | 1<sup>er</sup> octobre | 1994 |
+| Estonie | 20 septembre | 1993 A | 1<sup>er</sup> octobre | 1994 |
 | États-Unis* | 11 décembre | 1986 | 1<sup>er</sup> janvier | 1988 |
 | Fidji | 7 juin | 2017 A | 1<sup>er</sup> juillet | 2018 |
 | Finlande* | 15 décembre | 1987 | 1<sup>er</sup> janvier | 1989 |
@@ -861,6 +862,7 @@ Champ d’application le 6 février 2020
 | Aruba | 13 décembre | 1990 | 1<sup>er</sup> janvier | 1992 |
 | Pérou | 25 mars | 1999 A | 1<sup>er</sup> avril | 2000 |
 | Pologne | 19 mai | 1995 | 1<sup>er</sup> juin | 1996 |
+| Portugal | 23 septembre | 2020 A | 1<sup>er</sup> octobre | 2021 |
 | République dominicaine | 7 juin | 2010 A | 1<sup>er</sup> juillet | 2011 |
 | République tchèque | 30 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 22 mai | 1991 A | 1<sup>er</sup> juin | 1992 |
@@ -874,6 +876,7 @@ Champ d’application le 6 février 2020
 | Suède* | 15 décembre | 1987 | 1<sup>er</sup> janvier | 1989 |
 | Suisse | 21 février | 1990 A | 1<sup>er</sup> mars | 1991 |
 | Syrie | 19 octobre | 1982 A | 1<sup>er</sup> janvier | 1988 |
+| Turkménistan | 4 mai | 2022 A | 1<sup>er</sup> juin | 2023 |
 | Turquie | 7 juillet | 2010 A | 1<sup>er</sup> août | 2011 |
 | Ukraine* | 3 janvier | 1990 A | 1<sup>er</sup> février | 1991 |
 | Uruguay | 25 janvier | 1999 A | 1<sup>er</sup> février | 2000 |
