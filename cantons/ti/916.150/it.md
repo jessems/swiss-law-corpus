@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento sulla viticoltura"
 lang: "it"
-version: "2021-12-24"
-source: "https://www.lexfind.ch/tolv/211222/it"
+version: "2022-10-28"
+source: "https://www.lexfind.ch/tolv/222594/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 916.150
 Regolamento
 sulla viticoltura
-(dell’8 luglio 2015)
+dell’8 luglio 2015 (stato 28 ottobre 2022)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 –
@@ -365,11 +365,13 @@ Art. 27
 sulle bevande del 16 dicembre 2016 e dal Codice delle buone pratiche enologiche svizzere.5
 2L’aumento del tenore alcolico è ammesso fino a un arricchimento massimo di 2,5% vol., purché
 non venga superato il tenore alcolico totale di 15% vol.
-3Il taglio mediante vini di uguale colore e della medesima categoria è ammesso nei limiti previsti
-dall’ordinanza del DFI sulle bevande del 16 dicembre 2016. Il taglio con vini provenienti da fuori
-cantone non è ammesso, ad eccezione che per i vini bianchi DOC dell’annata 2021. L’aumento di
-volume, entro il limite massimo dell’8%, ottenuto con arricchimento mediante l’aggiunta di mosto
-d’uva concentrato (rettificato o non rettificato) è computato nel limite di taglio.6
+3I vini rossi DOC Ticino possono essere tagliati al 10% con vini di uguale colore e categoria; il taglio
+con vini provenienti da fuori cantone non è ammesso. I vini bianchi DOC Ticino possono essere
+tagliati al 10% con vini dello stesso colore e categoria. I vini rosati DOC Ticino possono essere
+tagliati al 10% con vini bianchi della stessa categoria; il taglio con vini provenienti da fuori cantone
+non è ammesso. L’aumento di volume, entro il limite massimo dell’8%, ottenuto con arricchimento
+mediante l’aggiunta di mosto d’uva concentrato (rettificato o non rettificato) è computato nel limite
+di taglio.6
 4L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) di rovere destinati
 all’aromatizzazione dei vini non è ammessa.7
 5I vini DOC, oltre ai vitigni citati all’art. 23, possono contenere fino ad un 10% di qualsiasi vitigno a
@@ -393,10 +395,9 @@ crioestrazione o bloccando la fermentazione possono essere DOC.10
 10I vini liquorosi detti anche fortificati, ottenuti con aggiunta di alcool, acquavite di vino, grappa o
 mosto concentrato, possono essere DOC. L’alcool utilizzato per bloccare la fermentazione deve
 essere unicamente di provenienza svizzera.11
-Analisi e esame organolettico
 Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
-Cpv. modificato dal R 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 416; precedente modifica: BU
-2020, 213; BU 2021, 310.
+Cpv. modificato dal R 26.10.2022; in vigore dal 28.10.2022 - BU 2022, 252; precedenti modifiche: BU
+2020, 213; BU 2021, 310 e 416.
 7 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
 8 Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
 9 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
@@ -408,6 +409,8 @@ Cpv. modificato dal R 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 416; prece
 6
 
 916.150
+
+Analisi e esame organolettico
 1L’esame organolettico dei vini è effettuato dall’IVVT.
 Art. 28
 2I produttori sono tenuti a mettere a disposizione gratuitamente campioni di vini DOC per le analisi e
@@ -423,7 +426,6 @@ Laboratorio cantonale, rispettivamente alle competenti autorità del Cantone dei
 prodotti in Mesolcina.
 6La mancata messa a disposizione dei campioni di vino DOC entro i termini imposti, può comportare
 la revoca immediata del diritto all’uso della DOC per i vini in causa.
-
 Indicazione geografica di località
 1Le denominazioni di cui all’art. 20 possono essere completate con indicazioni geografiche
 Art. 29
@@ -467,14 +469,15 @@ Art. 31
 la superficie vitata totale relativa alle indicazioni è superiore a 0,5 ha.
 2I viticoltori e vinificatori interessati possono chiedere l’inclusione dei perimetri indicando il nome del
 perimetro e definendo, tramite un piano catastale e i relativi dati, la zona interessata.
-3I nomi dei perimetri così definiti possono essere usati unicamente per i vini ottenuti da uve prodotte
-all’interno degli stessi.
 12
 
 Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
 7
 
 916.150
+3I nomi dei perimetri così definiti possono essere usati unicamente per i vini ottenuti da uve prodotte
+
+all’interno degli stessi.
 4Non sono ammessi nomi di fantasia che richiamano quelli di perimetri ufficiali, né il termine «Castello»
 
 per luoghi che non hanno relazione storica e/o geografica con un simile manufatto.
@@ -535,17 +538,18 @@ perimetro delle zone di produzione di cui all’art. 22, vino DOC sfuso o in bot
 tenuto a ad assicurarsi che l’acquirente sia iscritto al registro degli imbottigliatori e commercianti come
 previsto dall’art. 35.
 Controllo
-1L’IVVT esercita i controlli che gli sono attribuiti dal regolamento sull’agricoltura e
-Art. 37
-nell’ambito dell’applicazione del presente regolamento e segnala eventuali irregolarità al Laboratorio
 8
 
 916.150
+1L’IVVT esercita i controlli che gli sono attribuiti dal regolamento sull’agricoltura e
+Art. 37
+nell’ambito dell’applicazione del presente regolamento e segnala eventuali irregolarità al Laboratorio
 cantonale o alle competenti autorità del Cantone dei Grigioni, al Controllo svizzero del commercio dei
 vini e alla Sezione dell’agricoltura, per i provvedimenti di loro competenza.
 2Su richiesta, i vinificatori che fanno uso delle DOC di cui all’art. 20 devono garantire libero accesso
 ai locali di vinificazione e stoccaggio, nonché fornire tutta la documentazione riguardante questi vini
 agli organi di controllo dell’IVVT.
+
 Capitolo terzo
 Vini ad Indicazione Geografica Tipica - IGT
 Denominazione tradizionale «Nostrano»
@@ -595,12 +599,12 @@ Art. 44
 dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
 2La Sezione può delegare le rilevazioni di dati sul settore viti-vinicolo giusta l’art. 10 ai Comuni o a altri
 enti, nella misura in cui la protezione dei dati sia garantita.
-3La Sezione è autorizzata a trasmettere all’IVVT e all’Organo di controllo di cui all’art. 36 dell’ordinanza
-sul vino i dati necessari allo svolgimento dei propri compiti.
 9
 
 916.150
+3La Sezione è autorizzata a trasmettere all’IVVT e all’Organo di controllo di cui all’art. 36 dell’ordinanza
 
+sul vino i dati necessari allo svolgimento dei propri compiti.
 Obbligo di informare
 Art. 45
 Viticoltori, vinificatori e commercianti di uva e di prodotti vitivinicoli sono tenuti a fornire alle
@@ -662,7 +666,7 @@ Entrata in vigore
 Art. 51
 Questo regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale delle
 leggi e degli atti esecutivi ed entra in vigore immediatamente.13
-Pubblicato nel BU 2015, 410.
+
 13
 
 10
@@ -670,7 +674,7 @@ Pubblicato nel BU 2015, 410.
 Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
 
 916.150
-
+Pubblicato nel BU 2015, 410.
 Allegato 1
 I seguenti vitigni non possono essere usati per il taglio di cui all’art. 27 cpv. 5:
 Categoria e Vitigno
