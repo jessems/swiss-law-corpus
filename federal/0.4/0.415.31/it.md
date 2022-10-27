@@ -4,8 +4,8 @@ sr: "0.415.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/797"
 title: "Convenzione del Consiglio d'Europa del 3 luglio 2016 su un approccio integrato in materia di sicurezza fisica, sicurezza pubblica e servizi in occasione di incontri calcistici e di altre manifestazioni sportive"
 lang: "it"
-version: "2020-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20200921/it/xml/fedlex-data-admin-ch-eli-cc-2019-797-20200921-it-xml-1.xml"
+version: "2022-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20221028/it/xml/fedlex-data-admin-ch-eli-cc-2019-797-20221028-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,19 +17,13 @@ Traduzione
 
 Convenzione del Consiglio d’Europa<br>su un approccio integrato in materia di sicurezza fisica, sicurezza pubblica e servizi in occasione di incontri calcistici e di altre manifestazioni sportive
 
-Conclusa a Saint-Denis il 3 luglio 2016
+Conclusa a Saint-Denis il 3 luglio 2016<br>Approvata dall’Assemblea federale il 21 giugno 2019[^1]<br>Strumento di ratifica depositato dalla Svizzera il 21 novembre 2019<br>Entrata in vigore per la Svizzera il 1° gennaio 2020
 
-Approvata dall’Assemblea federale il 21 giugno 2019[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 21 novembre 2019
-
-Entrata in vigore per la Svizzera il 1° gennaio 2020
-
-(Stato 21 settembre 2020)
+(Stato 28 ottobre 2022)
 
 *Preambolo*
 
-Gli Stati membri del Consiglio d’Europa e gli altri Stati parte della Convenzione culturale europea (STE n. 18)*[^2]*, firmatari della presente Convenzione,
+Gli Stati membri del Consiglio d’Europa e gli altri Stati parte della Convenzione culturale europea (STE n. 18)[^2], firmatari della presente Convenzione,
 
 considerando che lo scopo del Consiglio d’Europa è di realizzare una maggiore unità tra i suoi membri;
 
@@ -303,25 +297,34 @@ Fatto a Saint-Denis, il 3 luglio 2016, in inglese e francese, i due testi facent
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 settembre 2020
+Campo d’applicazione il 28 ottobre 2022
 
-| Stati parte | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Austria | 3 agosto | 2021 | 1° ottobre | 2021 |
 | Azerbaigian* | 11 dicembre | 2018 | 1° febbraio | 2019 |
+| Bulgaria | 10 dicembre | 2019 | 1° febbraio | 2020 |
+| Croazia | 13 novembre | 2020 | 1° gennaio | 2021 |
+| Estonia | 16 dicembre | 2019 | 1° febbraio | 2020 |
+| Finlandia | 4 gennaio | 2022 | 1° marzo | 2022 |
 | Francia* | 6 febbraio | 2017 | 1° novembre | 2017 |
+| Italia | 18 novembre | 2020 | 1° gennaio | 2021 |
+| Lituania | 2 febbraio | 2021 | 1° aprile | 2021 |
 | Moldova* | 10 gennaio | 2018 | 1° marzo | 2018 |
 | Monaco* | 2 marzo | 2017 | 1° novembre | 2017 |
 | Norvegia* | 11 dicembre | 2017 | 1° febbraio | 2018 |
-| Paesi Bassi | 6 febbraio | 2020 | 1° aprile | 2020 |
+| Paesi Bassi <sup>a</sup> | 6 febbraio | 2020 | 1° aprile | 2020 |
 | Polonia* | 18 settembre | 2017 | 1° novembre | 2017 |
 | Portogallo | 19 giugno | 2018 | 1° agosto | 2018 |
+| Repubblica Ceca | 16 maggio | 2019 | 1° luglio | 2019 |
 | Romania | 17 febbraio | 2020 | 1° aprile | 2020 |
 | Russia | 3 ottobre | 2017 | 1° dicembre | 2017 |
-| Repubblica Ceca | 16 maggio | 2019 | 1° luglio | 2019 |
+| Slovacchia | 11 marzo | 2022 | 1° maggio | 2022 |
+| Slovenia | 10 febbraio | 2021 | 1° aprile | 2021 |
 | Spagna* | 6 settembre | 2019 | 1° novembre | 2019 |
 | Svizzera | 21 novembre | 2019 | 1° gennaio | 2020 |
 | Turchia<sup>*</sup> | 25 maggio | 2020 | 1° luglio | 2020 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. si applica alla parte europea dei Paesi Bassi. |  |  |  |  |
 
 [^1]: RU 2019 5031
 [^2]: RS 0.440.1
