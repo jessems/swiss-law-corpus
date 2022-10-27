@@ -4,8 +4,8 @@ sr: "0.311.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/168"
 title: "Convenzione del Consiglio d'Europa dell' 11 maggio 2011 sulla prevenzione e la lotta contro la violenza nei confronti delle donne e la violenza domestica (Convenzione di Istanbul) (con allegato)"
 lang: "it"
-version: "2019-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20190606/it/xml/fedlex-data-admin-ch-eli-cc-2018-168-20190606-it-xml-1.xml"
+version: "2022-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20221028/it/xml/fedlex-data-admin-ch-eli-cc-2018-168-20221028-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Strumento di ratifica depositato dalla Svizzera il 14 dicembre 2017
 
 Entrata in vigore per la Svizzera il 1° aprile 2018
 
-(Stato 6 giugno 2019)
+(Stato 28 ottobre 2022)
 
 Preambolo
 
@@ -788,18 +788,18 @@ Allegato
 
 6. I privilegi e le immunità sono concessi alle persone di cui al paragrafo 1 del presente allegato non per loro vantaggio personale, bensì per garantire l’esercizio indipendente delle loro funzioni nell’interesse del GREVIO. La revoca delle immunità concesse alle persone di cui al paragrafo 1 del presente allegato è pronunciata dal Segretario Generale del Consiglio d’Europa, in tutti i casi in cui, a suo parere, l’immunità potrebbe ostacolare il corso della giustizia e tale immunità potrebbe essere sospesa senza arrecare pregiudizio agli interessi del GREVIO.
 
-Campo d’applicazione il 6 giugno 2019
+Campo d’applicazione il 28 ottobre 2022
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 4 febbraio | 2013 | 1° agosto | 2014 |
 | Andorra* | 22 aprile | 2014 | 1° agosto | 2014 |
-| Austria* ** | 14 novembre | 2013 | 1° agosto | 2014 |
+| Austria** | 14 novembre | 2013 | 1° agosto | 2014 |
 | Belgio* | 14 marzo | 2016 | 1° luglio | 2016 |
 | Bosnia ed Erzegovina | 7 novembre | 2013 | 1° agosto | 2014 |
 | Cipro* | 10 novembre | 2017 | 1° marzo | 2018 |
 | Croazia* | 12 giugno | 2018 | 1° ottobre | 2018 |
-| Danimarca* | 23 aprile | 2014 | 1° agosto | 2014 |
+| Danimarca* <sup>a</sup> | 23 aprile | 2014 | 1° agosto | 2014 |
 | Estonia* | 26 ottobre | 2017 | 1° febbraio | 2018 |
 | Finlandia* ** | 17 aprile | 2015 | 1° agosto | 2015 |
 | Francia* | 4 luglio | 2014 | 1° novembre | 2014 |
@@ -809,15 +809,18 @@ Campo d’applicazione il 6 giugno 2019
 | Irlanda* | 8 marzo | 2019 | 1° luglio | 2019 |
 | Islanda | 26 aprile | 2018 | 1° agosto | 2018 |
 | Italia | 10 settembre | 2013 | 1° agosto | 2014 |
+| Liechtenstein<sup>*</sup> | 17 giugno | 2021 | 1° ottobre | 2021 |
 | Lussemburgo | 7 agosto | 2018 | 1° dicembre | 2018 |
 | Macedonia del Nord* | 23 marzo | 2018 | 1° luglio | 2018 |
 | Malta* | 29 luglio | 2014 | 1° novembre | 2014 |
+| Moldova<sup>*</sup> | 31 gennaio | 2022 | 1° maggio | 2022 |
 | Monaco* | 7 ottobre | 2014 | 1° febbraio | 2015 |
 | Montenegro | 22 aprile | 2013 | 1° agosto | 2014 |
 | Norvegia** | 5 luglio | 2017 | 1° novembre | 2017 |
-| Paesi Bassi* ** | 18 novembre | 2015 | 1° marzo | 2016 |
+| Paesi Bassi** <sup>b</sup> | 18 novembre | 2015 | 1° marzo | 2016 |
 | Polonia* | 27 aprile | 2015 | 1° agosto | 2015 |
 | Portogallo | 5 febbraio | 2013 | 1° agosto | 2014 |
+| Regno Unito<sup>*</sup> | 21 luglio | 2022 | 1° novembre | 2022 |
 | Romania* | 23 maggio | 2016 | 1° settembre | 2016 |
 | San Marino | 28 gennaio | 2016 | 1° maggio | 2016 |
 | Serbia* | 21 novembre | 2013 | 1° agosto | 2014 |
@@ -825,8 +828,8 @@ Campo d’applicazione il 6 giugno 2019
 | Spagna* | 10 aprile | 2014 | 1° agosto | 2014 |
 | Svezia* ** | 1° luglio | 2014 | 1° novembre | 2014 |
 | Svizzera* ** | 14 dicembre | 2017 | 1° aprile | 2018 |
-| Turchia | 14 marzo | 2012 | 1° agosto | 2014 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Ucraina<sup>*</sup> | 18 luglio | 2022 | 1° novembre | 2022 |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: https://www.coe.int/fr/web/conventions/home <br>oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Convenzione non si applica alle Isole Faroe e alle Groenlandia.<sup>b</sup> La Convenzione si applica alla parte europea dei Paesi Bassi. |  |  |  |  |
 
 Dichiarazioni
 

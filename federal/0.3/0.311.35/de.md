@@ -4,8 +4,8 @@ sr: "0.311.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/168"
 title: "Übereinkommen des Europarats vom 11. Mai 2011 zur Verhütung und Bekämpfung von Gewalt gegen Frauen und häuslicher Gewalt (Istanbul-Konvention) (mit Anhang)"
 lang: "de"
-version: "2019-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20190606/de/xml/fedlex-data-admin-ch-eli-cc-2018-168-20190606-de-xml-1.xml"
+version: "2022-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20221028/de/xml/fedlex-data-admin-ch-eli-cc-2018-168-20221028-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 14. Dezember 2017
 
 In Kraft getreten für die Schweiz am 1. April 2018
 
-(Stand am 6. Juni 2019)
+(Stand am 28. Oktober 2022)
 
 *Präambel*
 
@@ -788,7 +788,7 @@ Anhang
 
 6. Die Vorrechte und Immunitäten werden den in Absatz 1 genannten Personen nicht zu ihrem persönlichen Vorteil gewährt, sondern zu dem Zweck, die unabhängige Wahrnehmung ihrer Aufgaben im Interesse von GREVIO sicherzustellen. Die Immunität der in Absatz 1 genannten Personen wird vom Generalsekretär des Europarats in allen Fällen aufgehoben, in denen sie seiner Auffassung nach verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne Schädigung der Interessen von GREVIO aufgehoben werden kann.
 
-Geltungsbereich am 6. Juni 2019
+Geltungsbereich am 28. Oktober 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -797,7 +797,7 @@ Geltungsbereich am 6. Juni 2019
 | Belgien* | 14. März | 2016 | 1. Juli | 2016 |
 | Bosnien und Herzegowina | 7. November | 2013 | 1. August | 2014 |
 | Deutschland* | 12. Oktober | 2017 | 1. Februar | 2018 |
-| Dänemark* | 23. April | 2014 | 1. August | 2014 |
+| Dänemark* <sup>a</sup> | 23. April | 2014 | 1. August | 2014 |
 | Estland* | 26. Oktober | 2017 | 1. Februar | 2018 |
 | Finnland* ** | 17. April | 2015 | 1. August | 2015 |
 | Frankreich* | 4. Juli | 2014 | 1. November | 2014 |
@@ -807,14 +807,16 @@ Geltungsbereich am 6. Juni 2019
 | Island | 26. April | 2018 | 1. August | 2018 |
 | Italien | 10. September | 2013 | 1. August | 2014 |
 | Kroatien<sup>*</sup> | 12. Juni | 2018 | 1. Oktober | 2018 |
+| Liechtenstein* | 17. Juni | 2021 | 1. Oktober | 2021 |
 | Luxemburg | 7. August | 2018 | 1. Dezember | 2018 |
 | Malta* | 29. Juli | 2014 | 1. November | 2014 |
+| Moldau<sup>*</sup> | 31. Januar | 2022 | 1. Mai | 2022 |
 | Monaco* | 7. Oktober | 2014 | 1. Februar | 2015 |
 | Montenegro | 22. April | 2013 | 1. August | 2014 |
-| Niederlande* ** | 18. November | 2015 | 1. März | 2016 |
+| Niederlande** <sup>b</sup> | 18. November | 2015 | 1. März | 2016 |
 | Nordmazedonien<sup>*</sup> | 23. März | 2018 | 1. Juli | 2018 |
 | Norwegen** | 5. Juli | 2017 | 1. November | 2017 |
-| Österreich* ** | 14. November | 2013 | 1. August | 2014 |
+| Österreich<sup>**</sup> | 14. November | 2013 | 1. August | 2014 |
 | Polen* | 27. April | 2015 | 1. August | 2015 |
 | Portugal | 5. Februar | 2013 | 1. August | 2014 |
 | Rumänien* | 23. Mai | 2016 | 1. September | 2016 |
@@ -824,9 +826,10 @@ Geltungsbereich am 6. Juni 2019
 | Serbien* | 21. November | 2013 | 1. August | 2014 |
 | Slowenien* | 5. Februar | 2015 | 1. Juni | 2015 |
 | Spanien* | 10. April | 2014 | 1. August | 2014 |
-| Türkei | 14. März | 2012 | 1. August | 2014 |
+| Ukraine<sup>*</sup> | 18. Juli | 2022 | 1. November | 2022 |
+| Vereinigtes Königreich<sup>*</sup> | 21. Juli | 2022 | 1. November | 2022 |
 | Zypern* | 10. November | 2017 | 1. März | 2018 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup> Das Übereinkommen gilt für den europäischen Teil der Niederlande. |  |  |  |  |
 
 # Erklärungen
 
