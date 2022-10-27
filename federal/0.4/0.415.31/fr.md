@@ -4,8 +4,8 @@ sr: "0.415.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/797"
 title: "Convention du Conseil de l'Europe du 3 juillet 2016 sur une approche intégrée de la sécurité, de la sûreté et des services lors des matches de football et autres manifestations sportives"
 lang: "fr"
-version: "2020-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20200921/fr/xml/fedlex-data-admin-ch-eli-cc-2019-797-20200921-fr-xml-1.xml"
+version: "2022-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20221028/fr/xml/fedlex-data-admin-ch-eli-cc-2019-797-20221028-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,11 +25,11 @@ Instrument de ratification déposé par la Suisse le 21 novembre 2019
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2020
 
-(Etat le 21 septembre 2020)
+(État le 28 octobre 2022)
 
 *Préambule*
 
-Les États membres du Conseil de l’Europe et les autres États Parties à la Convention culturelle européenne (STE n<sup>o</sup> 18)*[^2]*, signataires de la présente Convention,
+Les États membres du Conseil de l’Europe et les autres États Parties à la Convention culturelle européenne (STE n<sup>o</sup> 18)[^2], signataires de la présente Convention,
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres,
 
@@ -303,25 +303,34 @@ Fait à Saint-Denis, le 3 juillet 2016 en français et en anglais, les deux text
 
 (Suivent les signatures)
 
-Champ d’application le 21 septembre 2020
+Champ d’application le 28 octobre 2022
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Autriche | 3 août | 2021 | 1<sup>er</sup> octobre | 2021 |
 | Azerbaïdjan* | 11 décembre | 2018 | 1<sup>er</sup> février | 2019 |
+| Bulgarie | 10 décembre | 2019 | 1<sup>er</sup> février | 2020 |
+| Croatie | 13 novembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Espagne* | 6 septembre | 2019 | 1<sup>er</sup> novembre | 2019 |
+| Estonie | 16 décembre | 2019 | 1<sup>er</sup> février | 2020 |
+| Finlande | 4 janvier | 2022 | 1<sup>er</sup> mars | 2022 |
 | France* | 6 février | 2017 | 1<sup>er</sup> novembre | 2017 |
+| Italie | 18 novembre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Lituanie | 2 février | 2021 | 1<sup>er</sup> avril | 2021 |
 | Moldova* | 10 janvier | 2018 | 1<sup>er</sup> mars | 2018 |
 | Monaco* | 2 mars | 2017 | 1<sup>er</sup> novembre | 2017 |
 | Norvège* | 11 décembre | 2017 | 1<sup>er</sup> février | 2018 |
-| Pays-Bas | 6 février | 2020 | 1<sup>er</sup> avril | 2020 |
+| Pays-Bas <sup>a</sup> | 6 février | 2020 | 1<sup>er</sup> avril | 2020 |
 | Pologne* | 18 septembre | 2017 | 1<sup>er</sup> novembre | 2017 |
 | Portugal | 19 juin | 2018 | 1<sup>er</sup> août | 2018 |
 | République tchèque | 16 mai | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Roumanie | 17 février | 2020 | 1<sup>er</sup> avril | 2020 |
 | Russie | 3 octobre | 2017 | 1<sup>er</sup> décembre | 2017 |
+| Slovaquie | 11 mars | 2022 | 1<sup>er</sup> mai | 2022 |
+| Slovénie | 10 février | 2021 | 1<sup>er</sup> avril | 2021 |
 | Suisse | 21 novembre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Turquie* | 25 mai | 2020 | 1<sup>er</sup> juillet | 2020 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention s’applique pour la partie européenne des Pays-Bas. |  |  |  |  |
 
 [^1]: RO 2019 5031
 [^2]: RS 0.440.1
