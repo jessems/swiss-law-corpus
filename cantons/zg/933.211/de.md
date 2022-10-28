@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.211"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2020-11-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/933.211/versions/2145/show_as_json"
+version: "2022-10-29"
+source: "https://bgs.zg.ch/api/de/texts_of_law/933.211/versions/2377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20812"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Fischerei
 
-Vom 12. Dezember 1995 (Stand 1. November 2020)
+Vom 12. Dezember 1995 (Stand 29. Oktober 2022)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>2</sup> Für die Berufsfischerei ist die Fangstatistik am Ende jedes Monats innert 14 Tagen, für die Angelfischerei jährlich innert 30 Tagen nach Ablauf des Wirtschaftsjahres dem Amt für Wald und Wild einzureichen. \*
 
-<sup>3</sup> Wer infolge verspäteter Ablieferung der Fangstatistik gemahnt werden muss, hat eine Mahngebühr von Fr. 15.– zu bezahlen.
+<sup>3</sup> Wer infolge verspäteter Ablieferung der Fangstatistik gemahnt werden muss, hat eine Mahngebühr von Fr. 50.– zu bezahlen. \*
 
 ###### § 3 Örtliche Fangeinschränkungen
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Keinen Sachkundenachweis braucht, wer eine Fischereiberechtigung von weniger als einem Monat Gültigkeitsdauer erwerben will.
+<sup>4</sup> Einen Sachkundenachweis braucht, wer eine Fischereiberechtigung von länger als einem Tag erwerben will. Die Patentausgabestellen informieren bei Patenten ohne Sachkundenachweis die Angelfischerinnen und Angelfischer über die tiergerechte Fischerei. \*
 
 # 2. Schonbestimmungen
 
@@ -94,7 +94,7 @@ beschliesst:
 - e) Äsche: 30 cm
 - f) Hecht: 50 cm
 - g) Egli: 15 cm
-- h) Aal: 50 cm
+- h) \* …
 
 <sup>2</sup> … \*
 
@@ -130,8 +130,8 @@ beschliesst:
 
 | Fanggerät | max. Länge (in m) | max. Höhe (in m) | Mindestmaschenweiten (in mm) | Zulässige Dichte für den Ägerisee |
 |---|---|---|---|---|
-| Schwebnetze | 90 | 8 | ab 32 | 2 pro km² der Fischenze |
-| Bodennetze | 90 | 6 | ab 24 (Egli), ab 26 (Rötel), ab 32 (Felchen), ab 45 (Hecht) | 4 pro km Uferlänge der Fischenze |
+| Schwebnetze | 90 | 8 | ab 32 | 2 pro km² der Fischenze, max. 8 pro Berufsfischerin oder Berufsfischer \* |
+| Bodennetze | 90 | 6 | ab 24 (Egli), ab 26 (Rötel), ab 32 (Felchen), ab 45 (Hecht) | 4 pro km Uferlänge der Fischenze, max. 20 pro Berufsfischerin oder Berufsfischer \* |
 | Bären | – | – | ab 12 | fallweise festzulegen |
 | Trappnetze | – | – | ab 20 | fallweise festzulegen |
 
@@ -205,7 +205,7 @@ beschliesst:
 
 <sup>3</sup> Als Hilfsgerät dürfen nur der Feumer zur Anlandung von Fischen, Geräte zur Ortung von Fischen sowie zur Bestimmung der Gewässertiefen verwendet werden.
 
-<sup>4</sup> Mit Ausnahme der pro Boot limitieren Schleppangelfischerei darf jede Patentinhaberin oder jeder Patentinhaber in stehenden Gewässern maximal zwei der in Abs. 1 beschriebenen Gerätschaften einsetzen. Bei der Fischerei in Fliessgewässern sowie beim Angeln mit dem Jugendpatent ohne Sachkundenachweis ist nur eine Gerätschaft erlaubt. \*
+<sup>4</sup> Mit Ausnahme der pro Boot limitierten Schleppangelfischerei darf jede Patentinhaberin oder jeder Patentinhaber in stehenden Gewässern maximal zwei der in Abs. 1 beschriebenen Gerätschaften einsetzen. Bei der Fischerei in Fliessgewässern ist nur eine Gerätschaft pro Person erlaubt. \*
 
 <sup>5</sup> Erlaubt sind künstliche oder natürliche Köder, ausgenommen lebende Köderfische.
 
@@ -248,7 +248,11 @@ beschliesst:
 - a) \* Uferpatente für die Fischerei vom Ufer aus;
 - b) \* Bootspatente für die Fischerei vom Boot oder vom Ufer aus;
 - c) \* Jugendpatent mit Sachkundenachweis, das Personen bis zum zurückgelegten 16. Altersjahr berechtigt, die Fischerei im Rahmen des Bootspatentes auszuüben;
-- d) \* Jugendpatent ohne Sachkundenachweis, das Personen, die über keinen Sachkundenachweis verfügen, bis zum zurückgelegten 14. Altersjahr berechtigt, die Fischerei in Begleitung einer Inhaberin oder eines Inhabers eines Sachkundenachweises im Rahmen des Bootspatentes auszuüben.
+- d) \* …
+
+<sup>1a</sup> Kindern und Jugendlichen ist bis zum vollendeten 14. Altersjahr die Angelfischerei ohne Patent unter der Aufsicht einer Patentinhaberin oder eines Patentinhabers gestattet. Dabei dürfen maximal zwei der zulässigen Angelgeräte verwendet werden. Die Fänge müssen in die Statistik der Patentinhaberin oder des Patentinhabers eingetragen werden. \*
+
+<sup>1b</sup> Inhaberinnen und Inhabern eines Patents für ein Wirtschaftsjahr (Fischereijahr) kann eine Gastkarte ausgestellt werden. Diese berechtigt sie, unter ihrer Aufsicht einen Gast mitfischen zu lassen. Als Gast ausgenommen sind Personen, denen die Fischereiausübung untersagt worden ist. Die Gastkarte erlaubt keine zusätzlichen Fanggeräte und die Fänge müssen in die Statistik der Patentinhaberin oder des Patentinhabers eingetragen werden. \*
 
 <sup>2</sup> Die Patente sind nicht auf andere Personen übertragbar.
 
@@ -275,8 +279,9 @@ beschliesst:
   -  für zwei Wochen (14 Tage) Fr. 40.–
   -  pro Tag Fr. 20.–
 - c) \* Jugendpatent mit Sachkundenachweis, pro Jahr Fr. 40.–
-- d) \* Jugendpatent ohne Sachkundenachweis, pro Jahr Fr. 25.–
+- d) \* …
 - e) \* Berufsfischereipatent pro Jahr inklusive ein Hilfspersonenpatent: Fr. 350.–
+- f) \* Gastkarte zu Ufer- und Bootspatent pro Wirtschaftsjahr (Fischereijahr) Zugersee: Fr. 50.–
 
 <sup>2</sup> Personen ohne Wohnsitz im Kanton bezahlen für Ufer- und Bootspatente mit einer Gültigkeitsdauer von mehr als zwei Wochen einen Zuschlag von 100 % der massgebenden Patentgebühr. \*
 
@@ -302,7 +307,7 @@ beschliesst:
 
 <sup>2</sup> Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-Vom Bund genehmigt am 5. Februar 1996
+Vom Bund genehmigt am 5. Februar 1996. Änderungen vom Bund genehmigt am ...
 
 GS 25, 211
 
@@ -372,6 +377,17 @@ GS 25, 211
 | 08.09.2020 | 01.11.2020 | § 5 Abs. 1, c) | geändert | GS 2020/058 |
 | 08.09.2020 | 01.11.2020 | § 5 Abs. 1, d) | geändert | GS 2020/058 |
 | 08.09.2020 | 01.11.2020 | § 13 Abs. 4 | geändert | GS 2020/058 |
+| 05.07.2022 | 29.10.2022 | § 2 Abs. 3 | geändert | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 4a Abs. 4 | geändert | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 6 Abs. 1, h) | aufgehoben | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 10 Abs. 1, Tabelle, "Schwebnetze" / "Zulässige Dichte für den Ägerisee" | geändert | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 10 Abs. 1, Tabelle, "Bodennetze" / "Zulässige Dichte für den Ägerisee" | geändert | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 13 Abs. 4 | geändert | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 18 Abs. 1, d) | aufgehoben | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 18 Abs. 1a | eingefügt | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 18 Abs. 1b | eingefügt | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 20 Abs. 1, d) | aufgehoben | GS 2022/050 |
+| 05.07.2022 | 29.10.2022 | § 20 Abs. 1, f) | eingefügt | GS 2022/050 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -380,14 +396,17 @@ GS 25, 211
 | Erlass | 12.12.1995 | 01.01.1996 | Erstfassung | GS 25, 211 |
 | Ingress | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
 | § 2 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 2 Abs. 3 | 05.07.2022 | 29.10.2022 | geändert | GS 2022/050 |
 | § 4 Abs. 4 | 17.02.2015 | 13.06.2015 | eingefügt | GS 2015/017 |
 | § 4a | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
 | § 4a Abs. 3 | 17.02.2015 | 13.06.2015 | aufgehoben | GS 2015/017 |
+| § 4a Abs. 4 | 05.07.2022 | 29.10.2022 | geändert | GS 2022/050 |
 | § 5 Abs. 1, c) | 08.09.2020 | 01.11.2020 | geändert | GS 2020/058 |
 | § 5 Abs. 1, d) | 08.09.2020 | 01.11.2020 | geändert | GS 2020/058 |
 | § 5 Abs. 1, g) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 5 Abs. 2 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
 | § 6 Abs. 1, d) | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
+| § 6 Abs. 1, h) | 05.07.2022 | 29.10.2022 | aufgehoben | GS 2022/050 |
 | § 6 Abs. 2 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
 | § 8 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 8 Abs. 4 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
@@ -395,6 +414,8 @@ GS 25, 211
 | § 9a Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 10 | 23.09.2008 | 01.01.2009 | totalrevidiert | GS 29, 1019 |
 | § 10 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 10 Abs. 1, Tabelle, "Schwebnetze" / "Zulässige Dichte für den Ägerisee" | 05.07.2022 | 29.10.2022 | geändert | GS 2022/050 |
+| § 10 Abs. 1, Tabelle, "Bodennetze" / "Zulässige Dichte für den Ägerisee" | 05.07.2022 | 29.10.2022 | geändert | GS 2022/050 |
 | § 10 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 10 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 10 Abs. 4 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
@@ -416,6 +437,7 @@ GS 25, 211
 | § 13 Abs. 4 | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
 | § 13 Abs. 4 | 30.04.2019 | 11.05.2019 | geändert | GS 2019/027 |
 | § 13 Abs. 4 | 08.09.2020 | 01.11.2020 | geändert | GS 2020/058 |
+| § 13 Abs. 4 | 05.07.2022 | 29.10.2022 | geändert | GS 2022/050 |
 | § 14 | 23.09.2008 | 01.01.2009 | totalrevidiert | GS 29, 1019 |
 | § 14 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 15 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
@@ -424,6 +446,9 @@ GS 25, 211
 | § 18 Abs. 1, b) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 18 Abs. 1, c) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 18 Abs. 1, d) | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
+| § 18 Abs. 1, d) | 05.07.2022 | 29.10.2022 | aufgehoben | GS 2022/050 |
+| § 18 Abs. 1a | 05.07.2022 | 29.10.2022 | eingefügt | GS 2022/050 |
+| § 18 Abs. 1b | 05.07.2022 | 29.10.2022 | eingefügt | GS 2022/050 |
 | § 18 Abs. 3 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 18 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 20 Abs. 1, a), 1. | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
@@ -434,7 +459,9 @@ GS 25, 211
 | § 20 Abs. 1, b), 4. | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
 | § 20 Abs. 1, c) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 20 Abs. 1, d) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
+| § 20 Abs. 1, d) | 05.07.2022 | 29.10.2022 | aufgehoben | GS 2022/050 |
 | § 20 Abs. 1, e) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
+| § 20 Abs. 1, f) | 05.07.2022 | 29.10.2022 | eingefügt | GS 2022/050 |
 | § 20 Abs. 2 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 21 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 21a | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
