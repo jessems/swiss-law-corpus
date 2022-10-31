@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/414.10-109.html"
+version: "2022-11-01"
+source: "https://zh.odat.ch/cc/414.10-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,7 +110,7 @@ Der Fachhochschulrat kann von § 5 Abs. 2 des Gesetzes über die Information und
 - b. legt die Hauptstandorte der Hochschulen fest,
 - c. beschliesst die Globalbudgets der Hochschulen und die weiteren Staatsleistungen,
 - d. genehmigt die Geschäftsberichte,
-- e. genehmigt die Wahl des Fachhochschulrates.
+- e. [^6] genehmigt die Wahl der Präsidentin oder des Präsidenten und der einzelnen Mitglieder des Fachhochschulrates.
 
 ###### § 8[^3] Regierungsrat
 
@@ -119,13 +119,13 @@ Der Fachhochschulrat kann von § 5 Abs. 2 des Gesetzes über die Information und
 <sup>2</sup> Der Regierungsrat
 
 - a. stellt dem Kantonsrat Antrag für Beschlüsse gemäss § 7 Abs. 2,
-- b. wählt die Mitglieder des Fachhochschulrates und dessen Präsidentin oder Präsidenten,
+- b. [^6] wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Fachhochschulrates und legt die Entschädigung fest,
 - c. ordnet Zulassungsbeschränkungen und Höchststudiendauern an,
 - d. trifft im Bereich der nichtstaatlichen Hochschulen die Entscheidungen gemäss §§ 34 f.
 
 ## 2. Abschnitt: Fachhochschulrat
 
-###### § 9[^6] Zusammensetzung und Wahl
+###### § 9[^7] Zusammensetzung und Wahl
 
 <sup>1</sup> Der Fachhochschulrat setzt sich aus dem für das Bildungswesen zuständigen Mitglied des Regierungsrates und sechs bis acht vom Regierungsrat gewählten Persönlichkeiten aus Wissenschaft, Kultur, Wirtschaft, Sozialwesen und Politik zusammen.
 
@@ -179,7 +179,7 @@ Die Rektorinnen und Rektoren der Hochschulen bilden die Rektorenkonferenz. Diese
 
 ### A. Hochschulpersonal
 
-###### § 12[^6] Zusammensetzung
+###### § 12[^7] Zusammensetzung
 
 <sup>1</sup> Angehörige des Hochschulpersonals sind:
 
@@ -192,7 +192,7 @@ Die Rektorinnen und Rektoren der Hochschulen bilden die Rektorenkonferenz. Diese
 
 <sup>3</sup> Zum Hochschulpersonal gehören auch die mit entsprechenden Aufgaben betrauten Mitarbeitenden, die privatrechtlich angestellt sind.
 
-###### § 13[^6] Aufgaben
+###### § 13[^7] Aufgaben
 
 <sup>1</sup> Die Dozierenden sowie die Lehrbeauftragten bilden den Lehrkörper und sind verantwortlich für Lehre, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen. Sie wirken bei administrativen Aufgaben mit.
 
@@ -200,7 +200,7 @@ Die Rektorinnen und Rektoren der Hochschulen bilden die Rektorenkonferenz. Diese
 
 <sup>3</sup> Das administrative und technische Personal stellt den Betrieb sicher.
 
-###### § 14[^6] Rechtsstellung
+###### § 14[^7] Rechtsstellung
 
 <sup>1</sup> Das Hochschulpersonal untersteht dem Personalrecht der Staatsangestellten. Die Verordnung kann abweichende Bestimmungen vorsehen, soweit es die Verhältnisse an den Hochschulen erfordern.
 
@@ -208,14 +208,14 @@ Die Rektorinnen und Rektoren der Hochschulen bilden die Rektorenkonferenz. Diese
 
 <sup>3</sup> Die Verordnung kann privatrechtliche Anstellungen vorsehen.
 
-###### § 15[^6] Nebentätigkeiten
+###### § 15[^7] Nebentätigkeiten
 
 Die Verordnung regelt:
 
 - a. die Bewilligungspflicht für Nebentätigkeiten und öffentliche Ämter,
 - b. die Abgaben für die Beanspruchung von Einrichtungen oder Personal der Hochschule bei Nebentätigkeiten.
 
-###### § 16[^6] Rechte an Immaterialgütern
+###### § 16[^7] Rechte an Immaterialgütern
 
 <sup>1</sup> Bei Erfindungen, Designs und urheberrechtlich geschützten Werken, die das Hochschulpersonal in Ausübung seiner dienstlichen Tätigkeit geschaffen hat, gelten folgende Regelungen:
 
@@ -242,7 +242,7 @@ Die Verordnung regelt:
 
 <sup>4</sup> Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.
 
-<sup>5</sup> Die Regelung gilt sinngemäss für Leistungsbereiche, die nicht der Hochschulstufe zuzurechnen sind.[^7]
+<sup>5</sup> Die Regelung gilt sinngemäss für Leistungsbereiche, die nicht der Hochschulstufe zuzurechnen sind.[^8]
 
 ###### § 19[^3] Studiendauer und Studienform
 
@@ -274,7 +274,7 @@ Die Verordnung regelt:
 
 ## 2. Abschnitt: Organe der Hochschulen
 
-###### § 23[^6] Rektorin oder Rektor
+###### § 23[^7] Rektorin oder Rektor
 
 <sup>1</sup> Die Rektorin oder der Rektor leitet die Hochschule. Sie oder er führt den Vorsitz in der Hochschulleitung und vertritt die Hochschule gegen aussen.
 
@@ -285,7 +285,7 @@ Die Verordnung regelt:
 - c. entscheidet über die Zuteilung der Mittel im Rahmen des Globalbudgets,
 - d. ist für alle Belange der Hochschule zuständig, die keinem anderen Organ übertragen sind.
 
-###### § 24[^6] Hochschulleitung
+###### § 24[^7] Hochschulleitung
 
 <sup>1</sup> Die Hochschulleitung setzt sich zusammen aus
 
@@ -303,7 +303,7 @@ Die Verordnung regelt:
 - f. koordiniert die Lehre, Weiterbildung, Forschung und Entwicklung sowie die Dienstleistungen,
 - g. stellt das Personal an und nimmt die Personalführung wahr. Sie kann diese Aufgabe ganz oder teilweise an die Departementsleitungen delegieren.
 
-###### § 25[^6] Departementsleitung
+###### § 25[^7] Departementsleitung
 
 <sup>1</sup> Die Departementsleiterinnen und Departementsleiter führen ihr Departement und vertreten es gegen aussen.
 
@@ -311,7 +311,7 @@ Die Verordnung regelt:
 
 <sup>3</sup> Sie führen in der Regel den Titel einer Direktorin oder eines Direktors.
 
-###### § 26[^6] Hochschulversammlung
+###### § 26[^7] Hochschulversammlung
 
 <sup>1</sup> Die Hochschulversammlung setzt sich zusammen aus Delegierten
 
@@ -333,9 +333,9 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>1</sup> Der Kantonsrat bewilligt für jede Hochschule mit einem Globalbudget die Kostenbeiträge für den Betrieb der Hochschule.
 
-<sup>2</sup> Der Kanton kann im Rahmen des Globalbudgets Leistungsbereiche einer Hochschule finanzieren, die nicht der Hochschulstufe zuzurechnen sind und der Vorbildung für Gestaltung und Musik sowie für Tanz in der Berufsbildung dienen. Die für das Bildungswesen zuständige Direktion regelt die Einzelheiten in einer Leistungsvereinbarung mit der Hochschule.[^7]
+<sup>2</sup> Der Kanton kann im Rahmen des Globalbudgets Leistungsbereiche einer Hochschule finanzieren, die nicht der Hochschulstufe zuzurechnen sind und der Vorbildung für Gestaltung und Musik sowie für Tanz in der Berufsbildung dienen. Die für das Bildungswesen zuständige Direktion regelt die Einzelheiten in einer Leistungsvereinbarung mit der Hochschule.[^8]
 
-<sup>3</sup> Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^8] zur Verfügung.[^9]
+<sup>3</sup> Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^9] zur Verfügung.[^10]
 
 <sup>4</sup> Der Kanton haftet subsidiär für die Verbindlichkeiten der Hochschulen.
 
@@ -345,7 +345,7 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>2</sup> Die Verordnung regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zugunsten Dritter.
 
-###### § 30[^6] Gebühren – a. Ordentliche Gebühren
+###### § 30[^7] Gebühren – a. Ordentliche Gebühren
 
 <sup>1</sup> Der Regierungsrat legt folgende Gebühren fest:
 
@@ -353,8 +353,8 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 - b. Studiensemestergebühren von Fr. 600 bis Fr. 1200,
 - c. Prüfungsgebühren von Fr. 150 bis Fr. 500,
 - d. Gebühren für Eignungsabklärungen von Fr. 600 bis Fr. 1200.
-- e. [^7] Gebühren für die Benutzung des Angebots einer Einrichtung des Hochschulsports von Fr. 25 bis Fr. 100 pro Semester,
-- f. [^7] Gebühren für Vorbildungsangebote der ZHdK pro Studienjahr: für Hochschulstufe Vollzeit: Fr. 8000 bis Fr. 14 000 für Hochschulstufe Teilzeit: anteilmässig reduzierte Gebühr für Vollzeit für Berufsbildung: Fr. 2000 bis Fr. 3500.
+- e. [^8] Gebühren für die Benutzung des Angebots einer Einrichtung des Hochschulsports von Fr. 25 bis Fr. 100 pro Semester,
+- f. [^8] Gebühren für Vorbildungsangebote der ZHdK pro Studienjahr: für Hochschulstufe Vollzeit: Fr. 8000 bis Fr. 14 000 für Hochschulstufe Teilzeit: anteilmässig reduzierte Gebühr für Vollzeit für Berufsbildung: Fr. 2000 bis Fr. 3500.
 
 <sup>2</sup> Der Regierungsrat kann den Gebührenrahmen der Teuerung anpassen.
 
@@ -362,7 +362,7 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>4</sup> Die Hochschulleitung kann in besonderen Fällen die Gebühren ganz oder teilweise erlassen.
 
-###### § 31[^10] b. Zusätzliche Gebühr
+###### § 31[^11] b. Zusätzliche Gebühr
 
 <sup>1</sup> Der Regierungsrat verlangt von Studierenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr, sofern sich der entsprechende Wohnsitzkanton nicht im Rahmen einer Vereinbarung an den Kosten der Hochschulen beteiligt. Die Höhe der Gebühr darf die Beitragssätze der Vereinbarung nicht überschreiten.
 
@@ -372,7 +372,7 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>4</sup> Die Verordnung regelt die Einzelheiten.
 
-###### § 32[^6] c. Von der Hochschulleitung festgesetzte Gebühren
+###### § 32[^7] c. Von der Hochschulleitung festgesetzte Gebühren
 
 <sup>1</sup> Die Hochschulleitung regelt in einer Gebührenordnung:
 
@@ -410,13 +410,13 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 ###### § 36[^3] Rechtsmittel
 
-<sup>1</sup> Anordnungen des Fachhochschulrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^11] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^12]
+<sup>1</sup> Anordnungen des Fachhochschulrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^13]
 
 <sup>2</sup> Anordnungen staatlicher Hochschulen können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung bezeichnet die Entscheide nichtstaatlicher Schulen, die dem Rekurs an die Rekurskommission unterliegen.
 
 <sup>3</sup> Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>4</sup> Entscheide der Rekurskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^11] der Beschwerde an das Verwaltungsgericht.
+<sup>4</sup> Entscheide der Rekurskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^12] der Beschwerde an das Verwaltungsgericht.
 
 ###### § 37[^3] Titelentzug
 
@@ -426,13 +426,13 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 # 6. Teil: Schluss- und Übergangsbestimmungen
 
-###### § 38[^13] Übergangsregelung
+###### § 38[^14] Übergangsregelung
 
 <sup>1</sup> Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung.
 
-<sup>2</sup> Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979[^14] und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
+<sup>2</sup> Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979[^15] und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
 
-###### § 39[^13] Übernahme von Hochschulen und Bildung der neuen Hochschulen
+###### § 39[^14] Übernahme von Hochschulen und Bildung der neuen Hochschulen
 
 <sup>1</sup> Der Regierungsrat ist ermächtigt, die folgenden Hochschulen ganz oder teilweise als staatliche Hochschulen zu führen oder mit den Trägerschaften dieser Hochschulen Vereinbarungen gemäss § 34 Abs. 2 abzuschliessen
 
@@ -446,7 +446,7 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>3</sup> Der Regierungsrat ist ermächtigt, die Hochschule für Musik und Theater Zürich mit der Hochschule für Gestaltung und Kunst unter dem Namen Zürcher Hochschule der Künste zusammenzuführen.
 
-###### § 40[^6] Aufhebung bisherigen Rechts
+###### § 40[^7] Aufhebung bisherigen Rechts
 
 Das Fachhochschulgesetz vom 27. September 1998 wird aufgehoben.
 
@@ -454,24 +454,25 @@ Das Fachhochschulgesetz vom 27. September 1998 wird aufgehoben.
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Pädagogische Hochschule (PHG) vom 25. Oktober 1999[^15]: . . .[^16]
-- b. Das Universitätsgesetz (UniG) vom 15. März 1998[^17]: . . .[^16]
-- c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^11]: . . .[^16]
+- a. Das Gesetz über die Pädagogische Hochschule (PHG) vom 25. Oktober 1999[^16]: . . .[^17]
+- b. Das Universitätsgesetz (UniG) vom 15. März 1998[^18]: . . .[^17]
+- c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12]: . . .[^17]
 
 [^1]: OS 62, 189.
 [^2]: ABl 2006, 268.
 [^3]: In Kraft seit 1. August 2007 (OS 62, 271).
 [^4]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
 [^5]: LS 170.4.
-[^6]: In Kraft seit 1. Januar 2008 (OS 62, 271).
-[^7]: Eingefügt durch G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft seit 1. August 2020.
-[^8]: LS 172.1.
-[^9]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
-[^10]: Fassung gemäss G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft seit 1. August 2020.
-[^11]: LS 175.2.
-[^12]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^13]: §§ 38 und 39 in Kraft seit 1. Juni 2007 (OS 62, 203).
-[^14]: LS 611.
-[^15]: LS 414.41.
-[^16]: Text siehe OS 62, 189.
-[^17]: LS 415.11.
+[^6]: Fassung gemäss G vom 13. Juni 2022 (OS 77, 468; ABl 2021-09-24). In Kraft seit 1. November 2022.
+[^7]: In Kraft seit 1. Januar 2008 (OS 62, 271).
+[^8]: Eingefügt durch G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft seit 1. August 2020.
+[^9]: LS 172.1.
+[^10]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
+[^11]: Fassung gemäss G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft seit 1. August 2020.
+[^12]: LS 175.2.
+[^13]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^14]: §§ 38 und 39 in Kraft seit 1. Juni 2007 (OS 62, 203).
+[^15]: LS 611.
+[^16]: LS 414.41.
+[^17]: Text siehe OS 62, 189.
+[^18]: LS 415.11.
