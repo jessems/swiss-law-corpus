@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Tierseuchenverordnung vom 27. Juni 1995 (TSV)"
 short: "TSV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20220601/de/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20220601-de-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20221101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20221101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Tierseuchenverordnung
 
 (TSV)
 
-vom 27. Juni 1995 (Stand am 1. Juni 2022)
+vom 27. Juni 1995 (Stand am 1. November 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 10, 16, 19, 20, 31*a*, 32 Absatz 1<sup>bis</sup>, 53 Absatz 1 und <br>56*a* Absatz 2 des Tierseuchengesetzes vom 1. Juli 1966[^1] (TSG),[^2]
+gestützt auf die Artikel 9*a* Absatz 2, 10, 16, 19, 20, 31*a*, 32 Absatz 1<sup>bis</sup>, 45*f*, 53 Absatz 1, 56*a* Absatz 2 und 57*a* Absatz 2 des Tierseuchengesetzes vom 1. Juli 1966[^1] (TSG),[^2]
 
 verordnet:
 
@@ -37,19 +37,23 @@ verordnet:
 Als hochansteckende Seuchen gelten folgende Tierkrankheiten:
 
 - a. Maul- und Klauenseuche;
-- [tab] b. und c.[^3] …
+- b.[^3] Lungenseuche der Ziegen;
+- c.[^4] Rotz (Infektion mit *Burkholderia mallei*);
 - d. Rinderpest;
 - e. Pest der kleinen Wiederkäuer;
 - f. Lungenseuche der Rinder;
 - g. *Dermatitis nodularis* (Lumpy skin disease);
 - h. Rifttalfieber;
-- i.[^4] …
+- i.[^5] …
 - k. Schaf- und Ziegenpocken;
 - l. Pferdepest;
 - m. Afrikanische Schweinepest;
 - n. Klassische Schweinepest;
-- o.[^5] Aviäre Influenza[^6];
-- p. Newcastle Krankheit.
+- o.[^6] Aviäre Influenza[^7];
+- p. Newcastle Krankheit;
+- q.[^8] Epizootische Hämatopoetische Nekrose;
+- r.[^9] Infektion mit dem Taura-Syndrom-Virus;
+- s.[^10] Infektion mit dem Virus der Gelbkopf-Krankheit.
 
 ###### Art. 3 Auszurottende Seuchen
 
@@ -62,149 +66,155 @@ Als auszurottende Seuchen gelten folgende Tierkrankheiten:
 - e. Tuberkulose;
 - f. Enzootische Leukose der Rinder;
 - g. Infektiöse bovine Rhinotracheitis/Infektiöse pustulöse Vulvovaginitis;
-- [tab] g<sup>bis</sup>.[^7] Bovine Virus-Diarrhoe;
+- [tab] g<sup>bis</sup>.[^11] Bovine Virus-Diarrhoe;
 - h. Bovine spongiforme Enzephalopathie und Traberkrankheit;
-- i.[^8] Deckinfektionen der Rinder: Infektionen mit *Campylobacter fetus* und *Tri**trichomonas foetus**;*
-- i<sup>bis</sup>.[^9] Besnoitiose;
+- i.[^12] Deckinfektionen der Rinder: Infektionen mit *Campylobacter fetus* und *Tri**trichomonas foetus**;*
+- i<sup>bis</sup>.[^13] Besnoitiose;
 - k. Brucellose der Schafe und Ziegen;
 - l. Infektiöse Agalaktie;
-- m.[^10] …
-- n.[^11] Pferdeseuchen: Beschälseuche, Infektiöse Anämie, Rotz;
+- m.[^14] …
+- n.[^15] Pferdeseuchen: Beschälseuche und Infektiöse Anämie;
 - o. Brucellose der Schweine;
-- [tab] o<sup>bis</sup>.[^12] Porcines reproduktives und respiratorisches Syndrom;
+- [tab] o<sup>bis</sup>.[^16] Porcines reproduktives und respiratorisches Syndrom;
 - p. Infektiöse Hämatopoetische Nekrose;
 - q. Virale hämorrhagische Septikämie;
-- r.[^13] Infektiöse Anämie der *Salmonidae*.
+- r.[^17] Infektiöse Anämie der *Salmonidae*.
 
 ###### Art. 4 Zu bekämpfende Seuchen
 
 Als zu bekämpfende Seuchen gelten folgende Tierkrankheiten:
 
 - a. Leptospirose;
-- b.[^14] Caprine Arthritis-Enzephalitis;
+- b.[^18] Caprine Arthritis-Enzephalitis;
 - c. Salmonellose;
-- d.[^15] …
+- d.[^19] …
 - e. Dasselkrankheit;
 - f. Brucellose der Widder;
-- g.[^16] Paratuberkulose;
-- [tab] g<sup>bis</sup>.[^17] Blauzungenkrankheit (Bluetongue) und epizootische hämorrhagische Krankheit (EHD);
+- g.[^20] Paratuberkulose;
+- [tab] g<sup>bis</sup>.[^21] Blauzungenkrankheit (Bluetongue) und epizootische hämorrhagische Krankheit (EHD);
 - h. Ansteckende Pferdemetritis;
-- h<sup>bis</sup>.[^18] Pferdeenzephalomyelitiden: westliche, östliche und venezolanische Enzephalomyelitis, West-Nil-Fieber, japanische Enzephalitis;
-- i.[^19] Enzootische Pneumonie der Schweine;
-- i<sup>bis</sup>.[^20] Actinobacillose der Schweine;
-- k. Chlamydiose der Vögel;
-- l.[^21] *Salmonella*-Infektion des Geflügels;
+- h<sup>bis</sup>.[^22] venezolanische Pferdeenzephalomyelitis;
+- i.[^23] Enzootische Pneumonie der Schweine;
+- i<sup>bis</sup>.[^24] Actinobacillose der Schweine;
+- k.[^25] Chlamydiose der Vögel (*Chlamydia psittaci*);
+- l.[^26] *Salmonella*-Infektion des Geflügels;
 - m. Infektiöse Laryngotracheitis der Hühner;
 - n. Myxomatose;
 - o. Faulbrut der Bienen;
 - p. Sauerbrut der Bienen;
-- p<sup>bis</sup>.[^22] Befall mit dem Kleinen Beutenkäfer (*Aethina tumida*);
-- q.[^23] …
+- p<sup>bis</sup>.[^27] Befall mit dem Kleinen Beutenkäfer (*Aethina tumida*);
+- q.[^28] Infektion mit dem Virus der Weisspünktchenkrankheit bei Krebstieren;
 - r. Krebspest.
 
 ###### Art. 5 Zu überwachende Seuchen
 
 Als zu überwachende Seuchen gelten folgende Tierkrankheiten:
 
-- a.[^24] …
+- a.[^29] Mykoplasmose bei Hühnern und Truthühnern (*Mycoplasma gallisepticum, M. meleagridis*);
+- a<sup>bis</sup>.[^30] Infektionen bei Geflügel mit *Salmonella Pullorum*, *S. Gallinarum* oder *S. arizonae*;
 - b. Campylobacteriose;
 - c. Echinokokkose;
 - d. Listeriose;
 - e. Toxoplasmose;
-- f. Yersiniose;
-- g.[^25] …
-- [tab] g<sup>bis</sup>.[^26] Lungenseuche der Schafe und Ziegen;
+- f.[^31] Ebola-Virus-Infektion bei Affen;
+- g.[^32] Tuberkulose bei Säugetieren mit Ausnahme von Tieren der Rindergattung, Büffeln und Bisons;
+- [tab] g<sup>bis</sup>.[^33] Infektion bei Schwanzlurchen mit*Batrachochytrium salamandrivorans*;
 - h. Maedi-Visna;
 - i. Pseudotuberkulose der Schafe und Ziegen;
 - k. Lungenadenomatose;
 - l. Chlamydienabort der Schafe und Ziegen;
-- m.[^27] …
+- m.[^34] östliche und westliche Pferdeenzephalomyelitis sowie japanische Enzephalitis;
 - n. Equine Arteritis;
-- o.[^28] Rauschbrand;
-- p. Teschener Krankheit;
-- q. Transmissible Gastroenteritis;
+- o.[^35] Surra (*Trypanosoma evansi*) bei Equiden und Paarhufern;
+- p.[^36] West-Nil-Fieber;
+- q.[^37] Brucellose bei den Unpaarhufern, Raubtieren und Hasenartigen;
 - r. Trichinellose;
 - s. Tularämie;
 - t. Virale hämorrhagische Krankheit der Kaninchen;
-- u.[^29] Milbenkrankheiten der Bienen (*Varroa destructor*, *Acarapis woodi* und *Tr**o**pilaelaps* spp.);
-- u<sup>bis</sup>.[^30] …
-- v.[^31] Neosporose;
-- w. Frühlingsvirämie der Karpfen;
-- x.[^32] Coxiellose;
-- y.[^33] Kryptosporidiose;
-- z.[^34] Proliferative Nierenkrankheit der Fische.
+- u.[^38] Milbenkrankheiten der Bienen (*Varroa destructor*, *Acarapis woodi* und *Tropilaelaps* spp.);
+- u<sup>bis</sup>.[^39] …
+- v.[^40] Neosporose;
+- w.[^41] Koi-Herpesvirus-Infektion;
+- x.[^42] Coxiellose;
+- y.[^43] Kryptosporidiose;
+- z.[^44] Proliferative Nierenkrankheit der Fische.
 
 ###### Art. 6 Begriffe und Abkürzungen
 
 Die folgenden Ausdrücke bedeuten:
 
-- a.[^35] *EDI*: Eidgenössisches Departement des Innern;
-- b.[^36] BLV*:* Bundesamt für Lebensmittelsicherheit und Veterinärwesen;
-- c. *IVI:* Institut für Virologie und Immunologie[^37];
-- d.[^38] *Zentrum für Bienenforschung:* Zentrum für Bienenforschung der Forschungsanstalt Agroscope Liebefeld-Posieux ALP;
-- e.[^39] *VTNP:* Verordnung vom 25. Mai 2011[^40] über tierische Nebenprodukte;
+- a.[^45] *EDI*: Eidgenössisches Departement des Innern;
+- b.[^46] BLV*:* Bundesamt für Lebensmittelsicherheit und Veterinärwesen;
+- c. *IVI:* Institut für Virologie und Immunologie[^47];
+- d.[^48] *Zentrum für Bienenforschung:* Zentrum für Bienenforschung der Forschungsanstalt Agroscope Liebefeld-Posieux ALP;
+- e.[^49] *VTNP:* Verordnung vom 25. Mai 2011[^50] über tierische Nebenprodukte;
 - f. *Zuständige kantonale Stelle:* eine vom Kanton bezeichnete Behörde oder Amtsstelle;
 - g. *Tierarzt:* Inhaber eines eidgenössischen oder eines als gleichwertig anerkannten Tierarztdiploms;
 - h. *Amtlicher Tierarzt:* nach Artikel 302 vom Kanton ernannter Tierarzt;
-- i.[^41] …
+- i.[^51] …
 - k. *Seuchenpolizeiliche Organe:* Behörden oder Personen, die für den Bund oder einen Kanton auf dem Gebiet der Tierseuchenpolizei amtliche Verrichtungen ausüben;
 - l. *Tierseuchen:* die in den Artikeln 2–5 bezeichneten Tierkrankheiten;
 
-l<sup>bis</sup>.[^42] *Zoonose:*auf den Menschen übertragbare Tierkrankheit;
+l<sup>bis</sup>.[^52] *Zoonose:*auf den Menschen übertragbare Tierkrankheit;
 
-- l<sup>ter</sup>.[^43] *Biosicherheit:* Schutz gegen die Risiken der Einschleppung, Verschleppung und Ausbreitung einer Tierseuche;
-- m.[^44] *Ausmerzen:* Tiere aus einem Bestand entfernen, wobei sie entweder getötet und als tierische Nebenprodukte entsorgt oder geschlachtet und verwertet werden;
+- l<sup>ter</sup>.[^53] *Biosicherheit:* Schutz gegen die Risiken der Einschleppung, Verschleppung und Ausbreitung einer Tierseuche;
+- m.[^54] *Ausmerzen:* Tiere aus einem Bestand entfernen, wobei sie entweder getötet und als tierische Nebenprodukte entsorgt oder geschlachtet und verwertet werden;
 - n. *Ausrotten:* eine Seuche so auslöschen, dass weder kranke Tiere noch Tiere, die Träger des Seuchenerregers sind, zurückbleiben;
-- o.[^45]
+- o.[^55]
   *Tierhaltung**:*
-  - 1. landwirtschaftliche Tierhaltungen nach Artikel 11 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^46] (LBV),
+  - 1. landwirtschaftliche Tierhaltungen nach Artikel 11 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^56] (LBV),
   - 2. Wanderherden,
   - 3. Viehhandelsunternehmen, Tierkliniken, Schlachtbetriebe,
   - 4. Viehmärkte, Viehauktionen, Viehausstellungen und ähnliche Veranstaltungen,
   - 5. nichtkommerzielle Tierhaltungen,
-  - 6.[^47] Aquakulturbetriebe;
-- o<sup>bi</sup><sup>s</sup>.[^48] *Aquakulturbetrieb:* Anlage, in der Wassertiere unter Einsatz von Techniken gehalten werden, die auf eine Produktionssteigerung über das unter natürlichen Bedingungen mögliche Mass hinaus ausgerichtet sind;
-- p.[^49] *Bestand (Herde)**:* Tiere einer Tierhaltung, die eine epidemiologische Einheit bilden; eine Tierhaltung kann einen oder mehrere Bestände umfassen;
+  - 6.[^57] Aquakulturbetriebe;
+- o<sup>bis</sup>.[^58] *Aquakulturbetrieb:* Anlage, in der Wassertiere unter Einsatz von Techniken gehalten werden, die auf eine Produktionssteigerung über das unter natürlichen Bedingungen mögliche Mass hinaus ausgerichtet sind;
+- p.[^59] *Bestand (Herde)**:* Tiere einer Tierhaltung, die eine epidemiologische Einheit bilden; eine Tierhaltung kann einen oder mehrere Bestände umfassen;
 - q. *Ansteckungsverdächtiges Tier:* Tier, das in direktem oder indirektem Kontakt mit verseuchten Tieren war und keine seuchenähnlichen Merkmale aufweist;
-- r. *Verdächtiges Tier:* Tier, das seuchenähnliche Merkmale aufweist, ohne dass bei ihm das Vorliegen einer Seuche durch eine anerkannte Diagnostikmethode bestätigt oder widerlegt ist;
-- s. *Verseuchtes Tier:* Tier, das die charakteristischen Seuchenmerkmale aufweist oder bei dem die Seuche oder die Ansteckung durch anerkannte diagnostische Methoden bestätigt ist;
-- t.[^50] *Klauentiere:* Haustiere der Rinder‑, Schaf‑, Ziegen- und Schweinegattung einschliesslich Büffel und Neuweltkameliden (Lamas, Alpakas) sowie in Gehegen gehaltenes Wild der Ordnung Paarhufer, ausgenommen Zootiere;
+- r.[^60] *verdächtiges Tier:* Tier, bei dem klinische Anzeichen, *post mortem* festgestellte Läsionen, histologische Untersuchungsergebnisse oder Ergebnisse eines indirekten Nachweises auf die Erkrankung an einer Tierseuche hindeuten;
+- s.[^61]
+  *verseuchtes Tier:* Tier, bei dem ohne Zusammenhang mit einer Impfung:
+  - 1. der Erreger, ein für den Erreger spezifisches Antigen oder eine spezifische Nukleinsäure nachgewiesen wird, oder
+  - 2. ein indirekter Nachweis eines Erregers zusammen mit klinischen Anzeichen oder zusammen mit einem epidemiologischen Bezug zu einem verseuchten Tier vorliegt;
+- t.[^62] *Klauentiere:* Haustiere der Rinder‑, Schaf‑, Ziegen- und Schweinegattung, Büffel und Bisons, Altweltkameliden (Dromedar, Trampeltier) und Neuweltkameliden (Lamas, Alpakas) sowie in Gehegen gehaltenes Wild der Ordnung Paarhufer, ausgenommen Zootiere;
 - u. *Vieh:* Haustiere der Pferde‑, Rinder‑, Schaf‑, Ziegen- und Schweinegattung;
-- v*.*[^51] *Exotische Tiere nach Artikel 34 Absatz 2 Ziffer 1 TSG*[^52]: natürlicherweise in der Schweiz nicht vorkommende Tiere mit Ausnahme der Tiere nach Buchstabe t;
-- w.[^53] *Geflügel:* Vögel der Ordnungen Hühnervögel (*Galliformes*), Gänsevögel (*An**seriformes*) und Laufvögel (*Struthioniformes*);
-- x.[^54] *Hausgeflügel:* in Gefangenschaft gehaltenes Geflügel;
-- y.[^55] *Equiden:*domestizierte Tiere der Pferdegattung (Pferd, Esel, Maultier, Maulesel);
-- z.[^56] *Wassertiere:* Fische der Überklasse Kieferlose (*Agnatha*) und der Klassen Knorpelfische (*Chondrichthyes*) und Knochenfische (*Osteichthyes*) sowie Weichtiere (*Mollusca*) und Krebstiere (*Crustacea*);
-- z<sup>bis</sup>.[^57] *Abort:* Ausstossen eines unreifen, nicht lebensfähigen Fötus vor Ablauf der normalen Trächtigkeitsdauer;
-- z<sup>ter</sup>.[^58] *Totgeburt:* Nachkomme, der nach einer normalen Trächtigkeitsdauer tot geboren wird oder innerhalb von 24 Stunden nach der Geburt stirbt.
+- v*.*[^63] *Exotische Tiere nach Artikel 34 Absatz 2 Ziffer 1 TSG*[^64]: natürlicherweise in der Schweiz nicht vorkommende Tiere mit Ausnahme der Tiere nach Buchstabe t;
+- v<sup>bis</sup>.[^65] *Bienen*: Tiere der Art *Apis mellifera*;
+- v<sup>ter</sup>.[^66] *Hummeln*: Tiere der Gattung *Bombus*;
+- w.[^67] *Geflügel:* Vögel der Ordnungen Hühnervögel (*Galliformes*), Gänsevögel (*An**seriformes*) und Laufvögel (*Struthioniformes*);
+- x.[^68] *Hausgeflügel:* in Gefangenschaft gehaltenes Geflügel;
+- y.[^69] *Equiden:*domestizierte Tiere der Pferdegattung (Pferd, Esel, Maultier, Maulesel);
+- z.[^70] *Wassertiere:* Fische der Überklasse Kieferlose (*Agnatha*) und der Klassen Knorpelfische (*Chondrichthyes*) und Knochenfische (*Osteichthyes*) sowie Weichtiere (*Mollusca*) und Krebstiere (*Crustacea*);
+- z<sup>bis</sup>.[^71] *Abort:* Ausstossen eines unreifen, nicht lebensfähigen Fötus vor Ablauf der normalen Trächtigkeitsdauer;
+- z<sup>ter</sup>.[^72] *Totgeburt:* Nachkomme, der nach einer normalen Trächtigkeitsdauer tot geboren wird oder innerhalb von 24 Stunden nach der Geburt stirbt.
 
 # 2. Titel: Verkehr mit Tieren, tierischen Stoffen, Samen und Embryonen
 
 ## 1. Kapitel: Tiere
 
-### 1. Abschnitt:[^59] Registrierung und Kennzeichnung von sowie Verkehr mit Klauentieren[^60]
+### 1. Abschnitt:[^73] Registrierung und Kennzeichnung von sowie Verkehr mit Klauentieren[^74]
 
-###### Art. 7[^61] Registrierung
+###### Art. 7[^75] Registrierung
 
 <sup>1</sup>
 
 Die Kantone erfassen alle Tierhaltungen, in denen Klauentiere gehalten werden. Sie bezeichnen dazu eine einzige Stelle, die folgende Daten erhebt:
 
-- a. für Tierhaltungen nach Artikel 6 Buchstabe o Ziffer 1 Name, Adresse und kantonale Identifikationsnummer des Tierhalters gemäss Artikel 11 Absatz 4 LBV[^62];
+- a. für Tierhaltungen nach Artikel 6 Buchstabe o Ziffer 1 Name, Adresse und kantonale Identifikationsnummer des Tierhalters gemäss Artikel 11 Absatz 4 LBV[^76];
 - b. für Tierhaltungen nach Artikel 6 Buchstabe o Ziffern 2–5 Name, Adresse und kantonale Identifikationsnummer des Tierhalters;
 - c. Tierhaltungstyp nach Artikel 6 Buchstabe o;
-- d.[^63] die Standortadresse und die Koordinaten der Tierhaltung;
+- d.[^77] die Standortadresse und die Koordinaten der Tierhaltung;
 - e. gehaltene Klauentiergattungen;
-- f.[^64] bei Schweinen: die Haltungsform (ohne Auslauf, planbefestigter Auslauf, unbefestigter Auslauf, Weidehaltung);
-- g.[^65] Gemeindenummer nach Artikel 19 Absatz 1 Buchstabe a der Verordnung vom 21. Mai 2008[^66] über die geografischen Namen.
+- f.[^78] bei Schweinen: die Haltungsform (ohne Auslauf, planbefestigter Auslauf, unbefestigter Auslauf, Weidehaltung);
+- g.[^79] Gemeindenummer nach Artikel 19 Absatz 1 Buchstabe a der Verordnung vom 21. Mai 2008[^80] über die geografischen Namen.
 
 <sup>2</sup> Die kantonale Stelle teilt jeder Tierhaltung nach Artikel 6 Buchstabe o eine Identifikationsnummer zu. Wenn es zur Kontrolle des Tierverkehrs erforderlich ist, kann sie einer Tierhaltung mit mehreren Beständen mehr als eine Identifikationsnummer zuteilen.
 
-<sup>3</sup> Die erhobenen Daten und die damit verbundenen Mutationen werden dem Bundesamt für Landwirtschaft (BLW) elektronisch übermittelt.[^67]
+<sup>3</sup> Die erhobenen Daten und die damit verbundenen Mutationen werden dem Bundesamt für Landwirtschaft (BLW) elektronisch übermittelt.[^81]
 
-<sup>4</sup> Das BLW[^68] erlässt im Einvernehmen mit dem BLV[^69] Vorschriften technischer Art zu den Absätzen 1–3.
+<sup>4</sup> Das BLW[^82] erlässt im Einvernehmen mit dem BLV[^83] Vorschriften technischer Art zu den Absätzen 1–3.
 
-###### Art. 8[^70] Daten zu Klauentieren
+###### Art. 8[^84] Daten zu Klauentieren
 
 <sup>1</sup>
 
@@ -215,15 +225,15 @@ Tierhalter müssen für die in ihrer Tierhaltung vorhandenen Klauentiere die fol
 
 <sup>2</sup> Die Daten sind spätestens nach drei Tagen zu erfassen.
 
-###### Art. 9[^71]
+###### Art. 9[^85]
 
-###### Art. 10 Kennzeichnung und Identifikation der Klauentiere
+###### Art. 10 Kennzeichnung und Identifikation der Klauentiere: Allgemeine Bestimmungen[^86]
 
 <sup>1</sup> Die Kennzeichnung der Klauentiere muss einheitlich, eindeutig und dauerhaft sein und die Identifikation des einzelnen Tieres ermöglichen. Das BLV erlässt Vorschriften technischer Art über die Art und die Durchführung der Kennzeichnung.
 
-<sup>1bis</sup> …[^72]
+<sup>1bis</sup> …[^87]
 
-<sup>2</sup> Die Kennzeichnung von Tieren der Schweinegattung und von Wild muss nur die Identifikation der Tierhaltung, in der das Tier geboren wurde, ermöglichen.[^73]
+<sup>2</sup> …[^88]
 
 <sup>3</sup>
 
@@ -232,47 +242,71 @@ Die Kennzeichnung muss spätestens erfolgen:
 - a. bei Tieren der Rindergattung: 20 Tage nach der Geburt;
 - b. bei Wild: vor dem Verbringen aus dem Gehege, in dem es geboren wurde;
 - c. bei den übrigen Klauentieren: 30 Tage nach der Geburt;
-- d.[^74] bei den Zwergformen der übrigen Klauentiere (Minipigs, Zwergziegen usw.): nach Weisung des BLV.
+- d.[^89] bei den Zwergformen der übrigen Klauentiere (Minipigs, Zwergziegen usw.): nach Weisung des BLV.
 
 <sup>4</sup> Die Kennzeichen dürfen nur mit der Genehmigung der zuständigen kantonalen Stelle entfernt werden.
 
-<sup>5</sup> Nicht gekennzeichnete Klauentiere dürfen nicht von einer Tierhaltung in eine andere verbracht werden.[^75]
+<sup>5</sup> Nicht gekennzeichnete Klauentiere dürfen nicht von einer Tierhaltung in eine andere verbracht werden.[^90]
 
-<sup>6</sup> Die Kennzeichen umgestandener oder getöteter Klauentiere dürfen erst in der Entsorgungsanlage entfernt werden.[^76]
+<sup>6</sup> Die Kennzeichen umgestandener oder getöteter Klauentiere dürfen erst in der Entsorgungsanlage entfernt werden.[^91]
 
-###### Art. 11[^77]
+###### Art. 11[^92] Kennzeichnung und Identifikation der Klauentiere: Besondere Bestimmungen für Tiere der Schweinegattung und Wild
 
-###### Art. 12 Ausstellen des Begleitdokumentes
+Die Kennzeichnung von Tieren der Schweinegattung und von Wild muss nur die Identifikation der Tierhaltung ermöglichen, in der das Tier geboren wurde.
 
-<sup>1</sup> Wird ein Klauentier in eine andere Tierhaltung verbracht, so muss der Tierhalter ein Begleitdokument ausstellen und eine Kopie davon aufbewahren. Das Dokument kann in Papierform oder in elektronischer Form ausgestellt und aufbewahrt werden.[^78]
+###### Art. 11a[^93] Kennzeichnungen und Identifikation der Klauentiere: Besondere Bestimmungen für Alt- und Neuweltkameliden
+
+<sup>1</sup> Alt- und Neuweltkameliden müssen mit einem Mikrochip gekennzeichnet werden.
 
 <sup>2</sup>
 
-Das Begleitdokument muss folgende Angaben enthalten:
+Die Kennzeichnung darf nur von folgenden Personen vorgenommen werden:
 
-- a.[^79] die Adresse der Tierhaltung, aus der das Tier verbracht wird, und die ihr von der Identitas AG zugeteilte TVD-Nummer nach Artikel 15 Absatz 1 der Verordnung vom 3. November 2021[^80] über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V);
-- b. die Tierart;
-- c.[^81] für Tiere der Rindergattung: die Identifikationsnummer, das Alter und das Geschlecht;
-- d.[^82] für Tiere der Schaf- und der Ziegengattung: die Identifikationsnummer;
-- e.[^83] für Tiere der Schweinegattung sowie für in Gehegen gehaltenes Wild: die Anzahl Tiere aus der gleichen Tierhaltung;
-- f. das Datum, an dem das Tier aus der Tierhaltung verbracht wird;
-- g.[^84] die Adresse der Tierhaltung, in die das Tier verbracht wird;
-- h. eine unterschriftliche Bestätigung des Tierhalters, dass seine Tierhaltung keinen seuchenpolizeilichen Sperrmassnahmen unterworfen ist.
+- a. Tierärzte;
+- b. Personen mit einem eidgenössischen oder eidgenössisch anerkannten beruflichen Abschluss, der dazu befähigt, Tieren Injektionen zu verabreichen;
+- c. fachkundige Tierhalter, sofern Alt- und Neuweltkameliden aus deren eigener Haltung gekennzeichnet werden.
 
-<sup>3</sup> Kann die Bestätigung nach Absatz 2 Buchstabe h nicht abgegeben werden, darf das Begleitdokument nur mit Bescheinigung eines seuchenpolizeilichen Organs ausgestellt werden.
+<sup>3</sup> Sie erfolgt gemäss Abschluss selbständig oder unter Aufsicht.
 
-<sup>4</sup> Wird das Begleitdokument in elektronischer Form ausgestellt, so müssen die Daten während des Transports und beim Empfänger abrufbar sein. Wird es in Papierform ausgestellt, so ist es während des Transports mitzuführen und muss dem Empfänger abgegeben werden.[^85]
+<sup>4</sup> Der Mikrochip ist auf der linken Halsseite, ungefähr eine Handbreit vor dem Schulterblatt, zu implantieren. Im Anschluss an die Implantation ist die Funktion des Mikrochips mit einem Lesegerät zu überprüfen.
 
-<sup>5</sup>
+<sup>5</sup> Der Mikrochip muss den ISO-Normen 11784:1996/Amd 2:2010[^94] und 11785:1996/<br>Cor 1:2008[^95] entsprechen sowie den Landescode Schweiz und den Namen des Herstellers des Mikrochips beinhalten. Vorbehalten bleiben die Artikel 6–20 der Verordnung vom 25. November 2015[^96] über Fernmeldeanlagen (FAV).
+
+<sup>6</sup> Der Mikrochip darf ausschliesslich an Tierärzte geliefert werden. Die Personen nach Absatz 2 Buchstaben b und c dürfen ihn ausschliesslich bei Tierärzten beziehen.
+
+###### Art. 11b[^97] Ausstellen des Begleitdokuments
+
+<sup>1</sup> Wird ein Klauentier in eine andere Tierhaltung verbracht, so muss der Tierhalter ein Begleitdokument ausstellen und eine Kopie davon aufbewahren. Das Dokument muss die Angaben nach Artikel 12 enthalten und kann in Papierform oder in elektronischer Form ausgestellt und aufbewahrt werden.
+
+<sup>2</sup> Wird das Begleitdokument in elektronischer Form ausgestellt, so müssen die Daten während des Transports und beim Empfänger abrufbar sein.
+
+<sup>3</sup> Wird es in Papierform ausgestellt, so ist es während des Transports mitzuführen und muss dem Empfänger abgegeben werden.
+
+<sup>4</sup>
 
 Der Kantonstierarzt kann bei erhöhter Seuchengefahr vorschreiben, dass:
 
-- a. die Tiere vor dem Verstellen von einem seuchenpolizeilichen Organ untersucht werden; und
-- b. die Begleitdokumente der Tiere von einem seuchenpolizeilichen Organ ausgestellt werden.
+- a. die Begleitdokumente der Tiere von einem seuchenpolizeilichen Organ ausgestellt werden; und
+- b. die Tiere vor dem Verstellen von einem seuchenpolizeilichen Organ untersucht werden.
 
-<sup>6</sup> …[^86]
+###### Art. 12[^98] Inhalt des Begleitdokuments
 
-###### Art. 12a[^87] Gültigkeit des Begleitdokuments
+<sup>1</sup>
+
+Das Begleitdokument muss folgende Angaben enthalten:
+
+- a. die Adresse der Tierhaltung, aus der das Tier verbracht wird, und die ihr von der Identitas AG zugeteilte TVD-Nummer nach Artikel 15 Absatz 1 der Verordnung vom 3. November 2021[^99] über die Identitas AG und die Tierverkehrsdatenbank;
+- b. die Tierart;
+- c. für Tiere der Rindergattung: die Identifikationsnummer, das Alter und das Geschlecht;
+- d. für Alt- und Neuweltkameliden sowie für Tiere der Schaf- und Ziegengattung: die Identifikationsnummer;
+- e. für Tiere der Schweinegattung sowie für in Gehegen gehaltenes Wild: die Anzahl Tiere aus der gleichen Tierhaltung;
+- f. das Datum, an dem das Tier aus der Tierhaltung verbracht wird;
+- g. die Adresse der Tierhaltung, in die das Tier verbracht wird;
+- h. eine unterschriftliche Bestätigung des Tierhalters, dass seine Tierhaltung keinen seuchenpolizeilichen Sperrmassnahmen unterworfen ist.
+
+<sup>2</sup> Kann die Bestätigung nach Absatz 1 Buchstabe h nicht abgegeben werden, darf das Begleitdokument nur mit Bescheinigung eines seuchenpolizeilichen Organs ausgestellt werden.
+
+###### Art. 12a[^100] Gültigkeit des Begleitdokuments
 
 <sup>1</sup> Das Begleitdokument ist nur am Tag der Standortveränderung gültig.
 
@@ -282,37 +316,37 @@ Der Kantonstierarzt kann bei erhöhter Seuchengefahr vorschreiben, dass:
 
 ###### Art. 13 Einsicht und Aufbewahrung
 
-<sup>1</sup> Den Vollzugsorganen der Tierseuchen-, der Landwirtschafts-, der Tierschutz- und der Lebensmittelgesetzgebung ist auf deren Verlangen jederzeit Einsicht in die Daten über Klauentiere, die Bestandeskontrollen und die Begleitdokumente zu gewähren.[^88]
+<sup>1</sup> Den Vollzugsorganen der Tierseuchen-, der Landwirtschafts-, der Tierschutz- und der Lebensmittelgesetzgebung ist auf deren Verlangen jederzeit Einsicht in die Daten über Klauentiere, die Bestandeskontrollen und die Begleitdokumente zu gewähren.[^101]
 
 <sup>2</sup> Die Empfänger der Begleitdokumente können die darin enthaltenen Angaben frei verwenden.
 
-<sup>3</sup> Die Daten über Klauentiere, die Bestandeskontrollen sowie die Begleitdokumente und ihre Kopien sind während drei Jahren in schriftlicher oder elektronischer Form aufzubewahren.[^89]
+<sup>3</sup> Die Daten über Klauentiere, die Bestandeskontrollen sowie die Begleitdokumente und ihre Kopien sind während drei Jahren in schriftlicher oder elektronischer Form aufzubewahren.[^102]
 
-###### Art. 14[^90] Meldungen über den Tierverkehr
+###### Art. 14[^103] Meldungen über den Tierverkehr
 
-<sup>1</sup> Der Tierhalter hat der zuständigen kantonalen Stelle innert drei Arbeitstagen eine neue Tierhaltung mit Klauentieren, den Wechsel des Tierhalters sowie die Auflösung der Tierhaltung zu melden.[^91]
+<sup>1</sup> Der Tierhalter hat der zuständigen kantonalen Stelle innert drei Arbeitstagen eine neue Tierhaltung mit Klauentieren, den Wechsel des Tierhalters sowie die Auflösung der Tierhaltung zu melden.[^104]
 
 <sup>2</sup>
 
-Er meldet der Betreiberin der Tierverkehrsdatenbank:[^92]
+Er meldet der Betreiberin der Tierverkehrsdatenbank:[^105]
 
-- a.[^93] innert drei Arbeitstagen den Zu- und Abgang und die Verendung von Tieren der Rinder-, Schaf- und Ziegengattung, von Büffeln und von Bisons sowie den Verlust von Ohrmarken;
+- a.[^106] innert drei Arbeitstagen den Zu- und Abgang und die Verendung von Tieren der Rinder-, Schaf- und Ziegengattung, von Büffeln und von Bisons sowie den Verlust von Ohrmarken;
 - b. innert drei Arbeitstagen den Zugang von Tieren der Schweinegattung;
-- c.[^94] innert 30 Tagen die Geburt von Tieren der Rinder-, Schaf- und Ziegengattung sowie von Büffeln und von Bisons.[^95]
+- c.[^107] innert 30 Tagen die Geburt von Tieren der Rinder-, Schaf- und Ziegengattung sowie von Büffeln und von Bisons.[^108]
 
-<sup>3</sup> Er ist verpflichtet, der Betreiberin der Tierverkehrsdatenbank Auskunft über den Verkehr mit Klauentieren zu erteilen.[^96]
+<sup>3</sup> Er ist verpflichtet, der Betreiberin der Tierverkehrsdatenbank Auskunft über den Verkehr mit Klauentieren zu erteilen.[^109]
 
 <sup>4</sup> Das BLV erlässt im Einvernehmen mit dem BLW Vorschriften technischer Art über das Meldewesen.
 
-###### Art. 15[^97] Massnahmen bei Nichtbeachtung der Vorschriften über <br>Registrierung, Kennzeichnung und Verkehr mit Klauentieren
+###### Art. 15[^110] Massnahmen bei Nichtbeachtung der Vorschriften über <br>Registrierung, Kennzeichnung und Verkehr mit Klauentieren
 
-<sup>1</sup> Über Tierhaltungen, in denen sich ein oder mehrere nicht gekennzeichnete, nicht nach Artikel 8 erfasste oder nicht in der Tierverkehrsdatenbank aufgeführte Klauentiere oder mehr als 20 Prozent mangelhaft gekennzeichnete Klauentiere befinden, wird die einfache Sperre 1. Grades verfügt.[^98]
+<sup>1</sup> Über Tierhaltungen, in denen sich ein oder mehrere nicht gekennzeichnete, nicht nach Artikel 8 erfasste oder nicht in der Tierverkehrsdatenbank aufgeführte Klauentiere oder mehr als 20 Prozent mangelhaft gekennzeichnete Klauentiere befinden, wird die einfache Sperre 1. Grades verfügt.[^111]
 
 <sup>2</sup> Mangelhaft gekennzeichnete Klauentiere oder solche ohne Begleitdokument sind nach Artikel 67 abzusondern, solange sie nicht identifiziert sind.
 
-<sup>3</sup> Befinden sich Klauentiere nach Absatz 1 oder 2 in Schlachtbetrieben[^99], die über keine genügende Absonderungsmöglichkeit verfügen, können sie geschlachtet werden. Ihr Fleisch ist vom amtlichen Tierarzt[^100] zu beschlagnahmen, bis die Identifikation der Tiere erfolgt ist.
+<sup>3</sup> Befinden sich Klauentiere nach Absatz 1 oder 2 in Schlachtbetrieben[^112], die über keine genügende Absonderungsmöglichkeit verfügen, können sie geschlachtet werden. Ihr Fleisch ist vom amtlichen Tierarzt[^113] zu beschlagnahmen, bis die Identifikation der Tiere erfolgt ist.
 
-### 1a. Abschnitt:[^101] Kennzeichnung und Registrierung von Equiden
+### 1a. Abschnitt:[^114] Kennzeichnung und Registrierung von Equiden
 
 ###### Art. 15a Kennzeichnung der Equiden
 
@@ -320,29 +354,29 @@ Er meldet der Betreiberin der Tierverkehrsdatenbank:[^92]
 
 <sup>2</sup> Die Kennzeichnung darf von Tierärztinnen und Tierärzten und von Personen mit einem eidgenössischen oder eidgenössisch anerkannten beruflichen Abschluss durchgeführt werden, der dazu befähigt, Tieren Injektionen zu verabreichen. Sie erfolgt gemäss Abschluss selbständig oder unter Aufsicht. Diese berechtigten Personen müssen den Mikrochip zwischen Genick und Widerrist in die Mitte des Halses im Bereich des Nackenbandes auf der linken Halsseite implantieren und anschliessend die Funktion des Mikrochips mit einem Lesegerät überprüfen.
 
-<sup>3</sup> Der Mikrochip muss den ISO-Normen 11784:1996/Amd 2:2010[^102] und 11785:1996/Cor 1:2008[^103] entsprechen sowie den Landescode Schweiz und den Hersteller des Mikrochips beinhalten. Vorbehalten bleiben die Bestimmungen der Verordnung vom 25. November 2015[^104] über Fernmeldeanlagen[^105] (FAV) über das Anbieten und Inverkehrbringen von neuen Fernmeldeanlagen (Art. 6–19 FAV[^106]).[^107]
+<sup>3</sup> Der Mikrochip muss den ISO-Normen 11784:1996/Amd 2:2010[^115] und 11785:1996/<br>Cor 1:2008[^116] entsprechen sowie den Landescode Schweiz und den Hersteller des Mikrochips beinhalten. Vorbehalten bleiben Artikel 6–20 der FAV[^117].[^118]
 
 <sup>4</sup> Diese Mikrochips dürfen nur an die unter Absatz 2 berechtigten Personen geliefert und weitergegeben werden.
 
-###### Art. 15b[^108]
+###### Art. 15b[^119]
 
 ###### Art. 15c Equidenpass
 
 <sup>1</sup> Der Eigentümer eines Equiden muss für diesen bis spätestens zum 31. Dezember von dessen Geburtsjahr einen Equidenpass ausstellen lassen. Für im November und Dezember geborene Equiden muss der Equidenpass bis zum 31. Dezember des Folgejahres ausgestellt werden.
 
-<sup>2</sup> Das Tier muss vor der Ausstellung des Grundpasses (Art. 15*d*<sup>bis</sup> Abs. 1) mit einem Mikrochip nach Artikel 15*a*gekennzeichnet sein.[^109]
+<sup>2</sup> Das Tier muss vor der Ausstellung des Grundpasses (Art. 15*d*<sup>bis</sup> Abs. 1) mit einem Mikrochip nach Artikel 15*a*gekennzeichnet sein.[^120]
 
-<sup>3</sup> …[^110]
+<sup>3</sup> …[^121]
 
-<sup>4</sup> Bis zur Passausstellung gilt die Aufnahmebestätigung nach Artikel 27 Absatz 2 IdTVD-V[^111] als Ausweispapier.[^112]
+<sup>4</sup> Bis zur Passausstellung gilt die Aufnahmebestätigung nach Artikel 27 Absatz 2 IdTVD-V[^122] als Ausweispapier.[^123]
 
-<sup>5</sup> Die Aufbewahrung des Equidenpasses obliegt dem Eigentümer. Der Pass, eine Kopie des Signalementblattes oder eine Kopie des Deckblattes des Passes mit Mikrochipnummer muss sich beim Tier befinden.[^113]
+<sup>5</sup> Die Aufbewahrung des Equidenpasses obliegt dem Eigentümer. Der Pass, eine Kopie des Signalementblattes oder eine Kopie des Deckblattes des Passes mit Mikrochipnummer muss sich beim Tier befinden.[^124]
 
-<sup>6</sup> Bei der Schlachtung eines Tiers muss der Eigentümer sicherstellen, dass der Equidenpass oder die Aufnahmebestätigung nach Artikel 22 Absatz 2 der TVD-Verordnung vom 26. Oktober 2011 mit dem Equiden weitergegeben wird.[^114]
+<sup>6</sup> Bei der Schlachtung eines Tiers muss der Eigentümer sicherstellen, dass der Equidenpass oder die Aufnahmebestätigung nach Artikel 22 Absatz 2 der TVD-Verordnung vom 26. Oktober 2011 mit dem Equiden weitergegeben wird.[^125]
 
-<sup>7</sup> Nach der Schlachtung, Verendung und Euthanasierung des Tiers muss der Schlachtbetrieb beziehungsweise der Eigentümer den Equidenpass der Stelle zur Annullation zustellen, die den Pass ausgestellt hat. Der annullierte Pass muss dem Eigentümer auf Verlangen retourniert werden.[^115]
+<sup>7</sup> Nach der Schlachtung, Verendung und Euthanasierung des Tiers muss der Schlachtbetrieb beziehungsweise der Eigentümer den Equidenpass der Stelle zur Annullation zustellen, die den Pass ausgestellt hat. Der annullierte Pass muss dem Eigentümer auf Verlangen retourniert werden.[^126]
 
-<sup>8</sup> Im Zeitpunkt der Einfuhr eines Tiers muss ein Equidenpass vorhanden sein. Liegt zu diesem Zeitpunkt kein Equidenpass vor, so muss der Eigentümer einen solchen innerhalb von 30 Tagen beantragen.[^116]
+<sup>8</sup> Im Zeitpunkt der Einfuhr eines Tiers muss ein Equidenpass vorhanden sein. Liegt zu diesem Zeitpunkt kein Equidenpass vor, so muss der Eigentümer einen solchen innerhalb von 30 Tagen beantragen.[^127]
 
 ###### Art. 15d Inhalt des Equidenpasses
 
@@ -351,9 +385,9 @@ Er meldet der Betreiberin der Tierverkehrsdatenbank:[^92]
 Der Equidenpass muss folgende Angaben enthalten:
 
 - a. den Namen und die Adresse des Eigentümers zum Zeitpunkt der Passausstellung sowie einen Abschnitt zur Eintragung späterer Eigentümer;
-- b. die Identifikationsnummer gemäss der Richtlinien der Universal Equine Life Number (UELN)[^117] inklusive Strichcode;
-- c.[^118] …
-- d.[^119]
+- b. die Identifikationsnummer gemäss der Richtlinien der Universal Equine Life Number (UELN)[^128] inklusive Strichcode;
+- c.[^129] …
+- d.[^130]
   die folgenden Tierdaten:
   - 1. den Namen des Tiers,
   - 2. die Identifikationsnummer (UELN) des Muttertiers, falls vorhanden,
@@ -361,10 +395,10 @@ Der Equidenpass muss folgende Angaben enthalten:
   - 4. das Geschlecht des Tiers,
   - 5. den Sport- oder Gebrauchsnamen des Tiers, falls vorhanden,
   - 6. die Gattung (Pferd, Esel, Maultier, Maulesel);
-  - 7.[^120] die Farbe des Tiers;
+  - 7.[^131] die Farbe des Tiers;
 - e. die Mikrochipnummer;
-- f. den Verwendungszweck gemäss Artikel 3 der Tierarzneimittelverordnung vom 18. August 2004[^121];
-- g. einen Abschnitt für die Erfüllung der Mitteilungspflicht bei Halterwechsel gemäss Artikel 23 der Tierarzneimittelverordnung vom 18. August 2004 und der Gesundheitsmeldung gemäss Artikel 24 der Verordnung vom 23. No-vember 2005[^122] über das Schlachten und die Fleischkontrolle (VSFK);
+- f. den Verwendungszweck gemäss Artikel 3 der Tierarzneimittelverordnung vom 18. August 2004[^132];
+- g. einen Abschnitt für die Erfüllung der Mitteilungspflicht bei Halterwechsel gemäss Artikel 23 der Tierarzneimittelverordnung vom 18. August 2004 und der Gesundheitsmeldung gemäss Artikel 24 der Verordnung vom 23. No-vember 2005[^133] über das Schlachten und die Fleischkontrolle (VSFK);
 - h. das Lesesystem, falls dieses nicht der ISO-Norm 11784 entspricht;
 - i. das Datum und den Ort der Ausstellung des Passes, den Namen, die Adresse und die Unterschrift des Ausstellers des Passes.
 
@@ -373,13 +407,13 @@ Der Equidenpass muss folgende Angaben enthalten:
 Der Equidenpass muss zudem folgende Anhänge enthalten:
 
 - a. den Nachweis der Identitätskontrolle des Equiden, für den der Pass ausgestellt wurde;
-- b.[^123] den Nachweis der Impfung gegen Pferdegrippe einschliesslich kombinierter Impfungen;
-- c.[^124] den Nachweis anderer Impfungen als gegen Pferdegrippe;
+- b.[^134] den Nachweis der Impfung gegen Pferdegrippe einschliesslich kombinierter Impfungen;
+- c.[^135] den Nachweis anderer Impfungen als gegen Pferdegrippe;
 - d. den Nachweis von Gesundheitskontrollen des Equiden durch Laboruntersuchungen.
 
-###### Art. 15d<sup>bis</sup>[^125] Herstellung und Ausstellung des Grundpasses <br>und des Equidenpasses
+###### Art. 15d<sup>bis</sup>[^136] Herstellung und Ausstellung des Grundpasses <br>und des Equidenpasses
 
-<sup>1</sup> Der Equidenpass wird aus dem Grundpass hergestellt. Als Grundpass gilt der Passrohling mit den Daten nach Artikel 15*d* Absatz 1 Buchstaben a, b, d Ziffern 1, 3, 4 und 6 sowie Buchstabe e.[^126]
+<sup>1</sup> Der Equidenpass wird aus dem Grundpass hergestellt. Als Grundpass gilt der Passrohling mit den Daten nach Artikel 15*d* Absatz 1 Buchstaben a, b, d Ziffern 1, 3, 4 und 6 sowie Buchstabe e.[^137]
 
 <sup>2</sup> Der Equidenpass wird von den vom BLW anerkannten Stellen ausgestellt, ausser in den Fällen nach Artikel 15*f* Absatz 1.
 
@@ -387,7 +421,7 @@ Der Equidenpass muss zudem folgende Anhänge enthalten:
 
 Anerkannt werden können:
 
-- a. die nach Artikel 5 der Tierzuchtverordnung vom 31. Oktober 2012[^127] anerkannten Zuchtorganisationen von Equiden;
+- a. die nach Artikel 5 der Tierzuchtverordnung vom 31. Oktober 2012[^138] anerkannten Zuchtorganisationen von Equiden;
 - b. die Betreiberin der Tierverkehrsdatenbank;
 - c. der Schweizerische Verband für Pferdesport;
 
@@ -403,7 +437,7 @@ Das BLW anerkennt eine Stelle auf Gesuch hin, wenn sie:
 
 <sup>5</sup> Die Anerkennung ist auf maximal 10 Jahre befristet.
 
-<sup>6</sup> Vor der Bestellung eines Grundpasses bei der Identitas AG überprüft die passausstellende Stelle die in der Tierverkehrsdatenbank (TVD) zum betreffenden Equiden registrierten Daten. Sind die Daten in der TVD aus Sicht der passausstellenden Stelle nicht korrekt und liegt eine Ermächtigung des Eigentümers nach Artikel 20 IdTVD-V[^128] vor, so kann die passausstellende Stelle die Daten nach Artikel 15*d* Absatz 1 Buchstabe d Ziffern 1, 3, 4, 6 und 7 sowie die Angabe der Rasse ändern. Der Eigentümer wird von der Identitas AG umgehend über die Änderung informiert.[^129]
+<sup>6</sup> Vor der Bestellung eines Grundpasses bei der Identitas AG überprüft die passausstellende Stelle die in der Tierverkehrsdatenbank (TVD) zum betreffenden Equiden registrierten Daten. Sind die Daten in der TVD aus Sicht der passausstellenden Stelle nicht korrekt und liegt eine Ermächtigung des Eigentümers nach Artikel 20 IdTVD-V[^139] vor, so kann die passausstellende Stelle die Daten nach Artikel 15*d* Absatz 1 Buchstabe d Ziffern 1, 3, 4, 6 und 7 sowie die Angabe der Rasse ändern. Der Eigentümer wird von der Identitas AG umgehend über die Änderung informiert.[^140]
 
 <sup>7</sup> Hat die Betreiberin der Datenbank den Grundpass ausgestellt, so kann die passausstellende Stelle die Daten nicht mehr ändern.
 
@@ -411,7 +445,7 @@ Das BLW anerkennt eine Stelle auf Gesuch hin, wenn sie:
 
 <sup>1</sup>
 
-Der Eigentümer muss der Identitas AG nach Artikel 19 IdTVD-V[^130] folgende Ereignisse innerhalb folgender Fristen melden:[^131]
+Der Eigentümer muss der Identitas AG nach Artikel 19 IdTVD-V[^141] folgende Ereignisse innerhalb folgender Fristen melden:[^142]
 
 - a. die Geburt eines Equiden: innerhalb von 30 Tagen;
 - b. das Verenden oder die Euthanasierung eines Equiden: innerhalb von 30 Tagen;
@@ -430,25 +464,25 @@ Keine Meldung muss gemacht werden, wenn:
 - b. das ausgeführte Tier weniger als 30 Tage im Ausland bleibt;
 - c. das in eine andere Tierhaltung verstellte Tier weniger als 30 Tage in dieser Tierhaltung bleibt.
 
-<sup>3</sup> Der Schlachtbetrieb muss der Identitas AG die Schlachtung eines Equiden innerhalb von 3 Tagen melden.[^132]
+<sup>3</sup> Der Schlachtbetrieb muss der Identitas AG die Schlachtung eines Equiden innerhalb von 3 Tagen melden.[^143]
 
-<sup>4</sup> Die Person nach Artikel 15*a* Absatz 2, die einen Equiden kennzeichnet, muss der Identitas AG die bei der Kennzeichnung erhobenen Daten nach Anhang 1 Ziffer 4 Buchstabe k IdTVD-V innert 30 Tagen melden.[^133]
+<sup>4</sup> Die Person nach Artikel 15*a* Absatz 2, die einen Equiden kennzeichnet, muss der Identitas AG die bei der Kennzeichnung erhobenen Daten nach Anhang 1 Ziffer 4 Buchstabe k IdTVD-V innert 30 Tagen melden.[^144]
 
-<sup>5</sup> …[^134]
+<sup>5</sup> …[^145]
 
-<sup>6</sup> Die passausstellenden Stellen müssen der Identitas AG die Daten nach Anhang 1 Ziffer 4 Buchstabe l IdTVD-V innert 30 Tagen nach Ausstellung des Equidenpasses melden.[^135]
+<sup>6</sup> Die passausstellenden Stellen müssen der Identitas AG die Daten nach Anhang 1 Ziffer 4 Buchstabe l IdTVD-V innert 30 Tagen nach Ausstellung des Equidenpasses melden.[^146]
 
-<sup>7</sup> …[^136]
+<sup>7</sup> …[^147]
 
-###### Art. 15f[^137] Vereinbarungen mit im Ausland anerkannten Organisationen
+###### Art. 15f[^148] Vereinbarungen mit im Ausland anerkannten Organisationen
 
-<sup>1</sup> Führt eine Zuchtorganisation mit Sitz in der Europäischen Union ein Herdebuch für Equiden einer bestimmten Rasse und ist ihr Tätigkeitsgebiet gestützt auf Artikel 13 Absatz 2 der Tierzuchtverordnung vom 31. Oktober 2012[^138] auf die Schweiz ausgedehnt worden, so kann das BLW mit dieser Zuchtorganisation für die Tiere der betreffenden Rasse eine Vereinbarung für die UELN-Vergabe, für die Passausstellung oder für beides abschliessen.[^139]
+<sup>1</sup> Führt eine Zuchtorganisation mit Sitz in der Europäischen Union ein Herdebuch für Equiden einer bestimmten Rasse und ist ihr Tätigkeitsgebiet gestützt auf Artikel 13 Absatz 2 der Tierzuchtverordnung vom 31. Oktober 2012[^149] auf die Schweiz ausgedehnt worden, so kann das BLW mit dieser Zuchtorganisation für die Tiere der betreffenden Rasse eine Vereinbarung für die UELN-Vergabe, für die Passausstellung oder für beides abschliessen.[^150]
 
-<sup>2</sup> In den Vereinbarungen werden die Meldepflichten nach Artikel 15*e* Absatz 6 geregelt.[^140]
+<sup>2</sup> In den Vereinbarungen werden die Meldepflichten nach Artikel 15*e* Absatz 6 geregelt.[^151]
 
-### 2. Abschnitt:[^141] Kennzeichnung und Registrierung von Hunden[^142]
+### 2. Abschnitt:[^152] Kennzeichnung und Registrierung von Hunden[^153]
 
-###### Art. 16[^143] Registrierung als Hundehalter oder als Person, die einen Hund einführt oder übernimmt
+###### Art. 16[^154] Registrierung als Hundehalter oder als Person, die einen Hund einführt oder übernimmt
 
 <sup>1</sup> Die Kantone erfassen die Hundehalter sowie die Personen, die einen Hund einführen oder für länger als drei Monate übernehmen. Jeder Kanton bezeichnet dazu eine zuständige Stelle.
 
@@ -475,7 +509,7 @@ Die zuständige Stelle erhebt folgende Daten:
 
 <sup>6</sup> Sie erfasst die Daten in der Datenbank nach Artikel 30 Absatz 2 TSG (Hundedatenbank).
 
-###### Art. 17[^144] Kennzeichnung der Hunde
+###### Art. 17[^155] Kennzeichnung der Hunde
 
 <sup>1</sup> Hunde müssen spätestens drei Monate nach der Geburt, in jedem Fall jedoch vor der Weitergabe durch den Hundehalter, bei dem der Hund geboren wurde, mit einem Mikrochip gekennzeichnet werden.
 
@@ -496,9 +530,9 @@ Bei der Kennzeichnung werden folgende Daten über den Hund erhoben:
 - i. Datum der Kennzeichnung;
 - j. Mikrochipnummer.
 
-###### Art. 17a[^145] Mikrochips für die Kennzeichnung
+###### Art. 17a[^156] Mikrochips für die Kennzeichnung
 
-<sup>1</sup> Mikrochips für die Kennzeichnung müssen den ISO-Normen 11784:1996/<br>Amd 2:2010 und 11785:1996/Cor 1:2008[^146] entsprechen sowie einen Code für das Herkunftsland und den Hersteller des Mikrochips beinhalten. Vorbehalten bleiben die Bestimmungen der FAV[^147] über das Anbieten und Bereitstellen auf dem Markt von neuen Funkanlagen (Art. 6–20 FAV).[^148]
+<sup>1</sup> Der Mikrochip muss den ISO-Normen 11784:1996/Amd 2:2010[^157] und 11785:1996/<br>Cor 1:2008[^158] entsprechen sowie einen Code für das Herkunftsland und den Hersteller des Mikrochips beinhalten. Vorbehalten bleiben Artikel 6–20 der FAV[^159].[^160]
 
 <sup>2</sup> Mikrochips mit Herkunftsland Schweiz dürfen nur an Tierärzte mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz geliefert oder weitergegeben werden. Nur diese Tierärzte dürfen Mikrochips für die Kennzeichnung verwenden. Sie müssen über ein Lesegerät verfügen.
 
@@ -506,7 +540,7 @@ Bei der Kennzeichnung werden folgende Daten über den Hund erhoben:
 
 <sup>4</sup> Der Tierarzt muss bei der Weitergabe von Mikrochips der Betreiberin der Hundedatenbank den Empfänger und die Mikrochipnummern melden.
 
-###### Art. 17b[^149] Überprüfung der Kennzeichnung bei importierten Hunden
+###### Art. 17b[^161] Überprüfung der Kennzeichnung bei importierten Hunden
 
 <sup>1</sup> Führt eine Person einen Hund ein, so muss sie innerhalb von zehn Tagen nach der Einfuhr dessen Kennzeichnung von einem Tierarzt überprüfen lassen. Davon ausgenommen sind Hunde, die für Ferien oder einen anderen Kurzaufenthalt vorübergehend eingeführt werden.
 
@@ -522,13 +556,13 @@ Bei der Überprüfung der Kennzeichnung werden folgende Daten erhoben:
 - f. Datum der Einfuhr;
 - g. ausländische Mikrochipnummer.
 
-###### Art. 17c[^150] Registrierung der Hunde und Erfassung des Todes von Hunden durch die Tierärzte
+###### Art. 17c[^162] Registrierung der Hunde und Erfassung des Todes von Hunden durch die Tierärzte
 
 <sup>1</sup> Die Tierärzte erfassen die bei der Kennzeichnung oder der Überprüfung der Kennzeichnung erhobenen Daten in der Hundedatenbank.
 
 <sup>2</sup> Sie können für die Hundehalter und für die Personen, die einen Hund einführen oder für länger als drei Monate übernehmen, den Tod eines Hundes in der Hundedatenbank erfassen.
 
-###### Art. 17d[^151] Pflichten der Hundehalter und der Personen, die einen Hund einführen oder übernehmen
+###### Art. 17d[^163] Pflichten der Hundehalter und der Personen, die einen Hund einführen oder übernehmen
 
 <sup>1</sup> Personen, die einen Hund verkaufen oder erwerben oder für länger als drei Monate abgeben oder übernehmen, müssen dies innerhalb von zehn Tagen in der Hundedatenbank erfassen.
 
@@ -536,23 +570,23 @@ Bei der Überprüfung der Kennzeichnung werden folgende Daten erhoben:
 
 <sup>3</sup> Sie müssen Namens- und Adressänderungen innerhalb von zehn Tagen der zuständigen Stelle melden. Adressänderungen sind der für den neuen Wohnsitz zuständigen Stelle zu melden.
 
-###### Art. 17e[^152] Erfassung von Daten durch die zuständige Stelle
+###### Art. 17e[^164] Erfassung von Daten durch die zuständige Stelle
 
 <sup>1</sup> Die zuständige Stelle des Wohnsitzkantons erfasst in der Hundedatenbank die Namens- und Adressänderungen der Hundehalter und der Personen, die einen Hund einführen oder für länger als drei Monate übernehmen.
 
 <sup>2</sup> Sie kann für die zur Erfassung der Daten verpflichteten Personen den Verkauf und den Erwerb, die Abgabe und die Übernahme für länger als drei Monate sowie den Tod von Hunden in der Hundedatenbank erfassen.
 
-###### Art. 17f[^153] Erfassung von Daten durch die Betreiberin der Hundedatenbank
+###### Art. 17f[^165] Erfassung von Daten durch die Betreiberin der Hundedatenbank
 
 <sup>1</sup> Die Betreiberin der Hundedatenbank erfasst die nach Artikel 17*a*Absätze 3 und 4 gemeldeten Daten.
 
 <sup>2</sup> Sie kann für die zur Erfassung von Daten verpflichteten Personen, Institutionen und Behörden die entsprechenden Daten in der Hundedatenbank erfassen.
 
-###### Art. 17g[^154] Erfassung von weiteren Daten
+###### Art. 17g[^166] Erfassung von weiteren Daten
 
 Die Kantone können weitere Daten in der Hundedatenbank erfassen oder erfassen lassen.
 
-###### Art. 17h[^155] Zugriff auf die Hundedatenbank: Bearbeitungsrechte
+###### Art. 17h[^167] Zugriff auf die Hundedatenbank: Bearbeitungsrechte
 
 <sup>1</sup>
 
@@ -575,7 +609,7 @@ Hundehalter und Personen, die einen Hund einführen oder für länger als drei M
 
 <sup>4</sup> Tierheime können für die Erfüllung ihrer Aufgaben in der Hundedatenbank online Daten bearbeiten, soweit dies das kantonale Recht vorsieht.
 
-###### Art. 17i[^156] Zugriff auf die Hundedatenbank: Einsichtsrechte
+###### Art. 17i[^168] Zugriff auf die Hundedatenbank: Einsichtsrechte
 
 <sup>1</sup>
 
@@ -588,56 +622,56 @@ Folgende Behörden können für die Erfüllung ihrer gesetzlichen Aufgaben in de
 
 <sup>3</sup> Nach kantonalem Recht bezeichnete Behörden können für die Erfüllung ihrer gesetzlichen Aufgaben in der Hundedatenbank online Daten einsehen, soweit dies das kantonale Recht vorsieht.
 
-###### Art. 17j[^157] Umfang der Zugriffsrechte und berechtigter Personenkreis
+###### Art. 17j[^169] Umfang der Zugriffsrechte und berechtigter Personenkreis
 
 <sup>1</sup> Das BLV definiert für die Bundesbehörden den Umfang der Zugriffsrechte und die zugriffsberechtigten Personenkreise.
 
 <sup>2</sup> Die Kantone definieren, soweit möglich gemeinsam, für die übrigen Personen, Institutionen und Behörden den Umfang der Zugriffsrechte und gegebenenfalls die zugriffsberechtigten Personenkreise.
 
-###### Art. 17k[^158] Vergabe der Zugriffsrechte
+###### Art. 17k[^170] Vergabe der Zugriffsrechte
 
 Das BLV vergibt die Zugriffsrechte an die Bundesbehörden. Die Kantone vergeben die übrigen Zugriffsrechte.
 
-###### Art. 17l[^159] Aufbewahrung der Daten
+###### Art. 17l[^171] Aufbewahrung der Daten
 
-Die Betreiberin der Hundedatenbank bewahrt die nach Artikel 17*c* Absatz 1 dieser Verordnung sowie die nach Artikel 74 Absatz 6 der Tierschutzverordnung vom 23. April 2008[^160] erhobenen Daten auf. Die Daten zum Hundehalter werden zehn Jahre nach dem Tod des letzten Hundes gelöscht.
+Die Betreiberin der Hundedatenbank bewahrt die nach Artikel 17*c* Absatz 1 dieser Verordnung sowie die nach Artikel 74 Absatz 6 der Tierschutzverordnung vom 23. April 2008[^172] erhobenen Daten auf. Die Daten zum Hundehalter werden zehn Jahre nach dem Tod des letzten Hundes gelöscht.
 
-###### Art. 17m[^161] E-Government
+###### Art. 17m[^173] E-Government
 
-Die Kantone sorgen dafür, dass sich die technischen Anforderungen an die Hundedatenbank nach den Vorgaben gemäss den Artikeln 3 und 4 der öffentlich-rechtlichen Rahmenvereinbarung vom 18. November 2015[^162] über die E-Government-Zusammenarbeit in der Schweiz 2016–2019 richten.
+Die Kantone sorgen dafür, dass sich die technischen Anforderungen an die Hundedatenbank nach den Vorgaben gemäss den Artikeln 3 und 4 der öffentlich-rechtlichen Rahmenvereinbarung vom 18. November 2015[^174] über die E-Government-Zusammenarbeit in der Schweiz 2016–2019 richten.
 
-###### Art. 18[^163] Kantonale Hunderegister
+###### Art. 18[^175] Kantonale Hunderegister
 
 Die Kantone und Gemeinden gewähren dem Kantonstierarzt jederzeit Einsicht in die Hunderegister, die sie im Zusammenhang mit der Hundeabgabe führen.
 
-### 2a. Abschnitt: Registrierung von bestimmten Tierhaltungen und Kennzeichnungsvorschriften bei weiteren Tierarten[^164]
+### 2a. Abschnitt: Registrierung von bestimmten Tierhaltungen und Kennzeichnungsvorschriften bei weiteren Tierarten[^176]
 
-###### Art. 18a[^165] Registrierung von Tierhaltungen mit Equiden oder Hausgeflügel <br>und von Bienenständen[^166]
+###### Art. 18a[^177] Registrierung von Tierhaltungen mit Equiden oder Hausgeflügel <br>und von Bienenständen[^178]
 
 <sup>1</sup>
 
-Die Kantone erfassen alle Tierhaltungen, in denen Equiden oder Hausgeflügel gehalten werden. Sie bezeichnen dazu eine Stelle, die folgende Daten erhebt:[^167]
+Die Kantone erfassen alle Tierhaltungen, in denen Equiden oder Hausgeflügel gehalten werden. Sie bezeichnen dazu eine Stelle, die folgende Daten erhebt:[^179]
 
 - a. den Namen und die Adresse des Tierhalters;
 - b. die Standortadresse und die Koordinaten der Tierhaltungen;
 - c. bei Hausgeflügel: die Geflügelarten und die Haltungsform (ohne Auslauf, Auslauf mit Aussenklimabereich, Auslauf ins Freie);
 - d. bei Zuchtgeflügel: die Nutzungsrichtung (Elterntiere Legelinien, Elterntiere Mastlinien);
-- e.[^168] …
+- e.[^180] …
 - f. gegebenenfalls die der Tierhaltung von der Betreiberin der Tierverkehrsdatenbank zugeteilte Nummer.
 
 <sup>2</sup> Die Kantone erfassen alle besetzten und unbesetzten Bienenstände. Sie bezeichnen dazu eine Stelle, die den Namen und die Adresse des Imkers sowie die Anzahl, den Standort und die Koordinaten aller Bienenstände erhebt.
 
 <sup>3</sup> Der Tierhalter hat der zuständigen kantonalen Stelle innert zehn Arbeitstagen eine neue Tierhaltung, den Wechsel des Tierhalters sowie die Auflösung der Tierhaltung zu melden.
 
-<sup>3bis</sup> Der Imker hat der zuständigen kantonalen Stelle innert drei Arbeitstagen einen neuen Bienenstand, den Wechsel des Imkers sowie die Auflösung des Bienenstandes zu melden.[^169]
+<sup>3bis</sup> Der Imker hat der zuständigen kantonalen Stelle innert drei Arbeitstagen einen neuen Bienenstand, den Wechsel des Imkers sowie die Auflösung des Bienenstandes zu melden.[^181]
 
-<sup>4</sup> Die kantonale Stelle teilt jedem Tierhalter und jeder Tierhaltung mit Equiden oder Hausgeflügel sowie jedem Imker und jedem Bienenstand eine Identifikationsnummer zu.[^170]
+<sup>4</sup> Die kantonale Stelle teilt jedem Tierhalter und jeder Tierhaltung mit Equiden oder Hausgeflügel sowie jedem Imker und jedem Bienenstand eine Identifikationsnummer zu.[^182]
 
 <sup>5</sup> Die kantonale Stelle übermittelt die Daten und die damit verbundenen Mutationen dem BLW elektronisch.
 
 <sup>6</sup> Das BLW erlässt im Einvernehmen mit dem BLV Vorschriften technischer Art zu den Absätzen 1, 2 und 4.
 
-###### Art. 18b[^171] Meldepflicht bei der Einstallung von Geflügelherden
+###### Art. 18b[^183] Meldepflicht bei der Einstallung von Geflügelherden
 
 <sup>1</sup>
 
@@ -654,15 +688,15 @@ Bei Geflügelhaltungen in den folgenden Grössen müssen die Tierhalter der Betr
 
 Wer mit Papageienvögeln *(Psittaciformes)* Handel treibt, hat sie dauerhaft individuell zu kennzeichnen. Das Kennzeichen ist in die Bestandeskontrolle einzutragen.
 
-###### Art. 19a[^172] Kennzeichnung von Bienenständen und Meldung des Verstellens
+###### Art. 19a[^184] Kennzeichnung von Bienenständen und Meldung des Verstellens
 
 <sup>1</sup> Bienenstände sind durch den Imker nach den Vorgaben der zuständigen kantonalen Stelle mit der Identifikationsnummer zu kennzeichnen. Die Identifikationsnummer muss von aussen gut sichtbar sein.
 
-<sup>2</sup> Bevor ein Imker Bienen in einen anderen Inspektionskreis verbringt, muss er dies dem Bieneninspektor des alten und des neuen Standorts melden. Der Bieneninspektor des alten Standorts führt nötigenfalls eine Gesundheitskontrolle durch.[^173]
+<sup>2</sup> Bevor ein Imker Bienen in einen anderen Inspektionskreis verbringt, muss er dies dem Bieneninspektor des alten und des neuen Standorts melden. Der Bieneninspektor des alten Standorts führt nötigenfalls eine Gesundheitskontrolle durch.[^185]
 
-<sup>3</sup> Das Verstellen von Begattungseinheiten auf Belegstationen muss nicht gemeldet werden. Als Begattungseinheit gilt ein Kunstschwarm mit einer unbegatteten Königin auf Mittelwänden oder Leitstreifen ohne Brut.[^174]
+<sup>3</sup> Das Verstellen von Begattungseinheiten auf Belegstationen muss nicht gemeldet werden. Als Begattungseinheit gilt ein Kunstschwarm mit einer unbegatteten Königin auf Mittelwänden oder Leitstreifen ohne Brut.[^186]
 
-### 3. Abschnitt:[^175] Bestandeskontrolle für Geflügel, Papageienvögel und Bienenvölker
+### 3. Abschnitt:[^187] Bestandeskontrolle für Geflügel, Papageienvögel und Bienenvölker
 
 ###### Art. 20
 
@@ -673,15 +707,15 @@ Eine Bestandeskontrolle hat zu führen:
 - a. wer mit Geflügel und Papageienvögeln *(Psittaciformes)* Handel treibt;
 - b. wer Bienenvölker hält, kauft, verkauft oder verstellt.
 
-<sup>2</sup> In die Bestandeskontrolle sind alle Zu- und Abgänge einzutragen. Bei Bienen sind zusätzlich die Standorte der Völker und die Verstelldaten festzuhalten.[^176]
+<sup>2</sup> In die Bestandeskontrolle sind alle Zu- und Abgänge einzutragen. Bei Bienen sind zusätzlich die Standorte der Völker und die Verstelldaten festzuhalten.[^188]
 
-<sup>3</sup> Den Vollzugsorganen der Tierseuchen-, der Landwirtschafts-, der Tierschutz- und der Lebensmittelgesetzgebung ist auf Verlangen jederzeit Einsicht in die Bestandeskontrolle zu gewähren.[^177]
+<sup>3</sup> Den Vollzugsorganen der Tierseuchen-, der Landwirtschafts-, der Tierschutz- und der Lebensmittelgesetzgebung ist auf Verlangen jederzeit Einsicht in die Bestandeskontrolle zu gewähren.[^189]
 
-<sup>4</sup> Die Bestandeskontrollen sind während drei Jahren aufzubewahren.[^178]
+<sup>4</sup> Die Bestandeskontrollen sind während drei Jahren aufzubewahren.[^190]
 
-### 3a. Abschnitt: Aquakulturbetriebe[^179]
+### 3a. Abschnitt: Aquakulturbetriebe[^191]
 
-###### Art. 21[^180] Registrierung von Aquakulturbetrieben
+###### Art. 21[^192] Registrierung von Aquakulturbetrieben
 
 <sup>1</sup>
 
@@ -690,7 +724,9 @@ Die Kantone erfassen alle Aquakulturbetriebe. Sie bezeichnen dazu eine Stelle, d
 - a. den Namen und die Adresse des Tierhalters;
 - b. die Standortadresse und die Koordinaten des Betriebes;
 - c. die Haltungsart und die Produktionsform des Betriebes;
-- d. die gehaltenen Tierarten.
+- d.[^193] die Arten der gehaltenen Wassertiere im Betrieb;
+- e.[^194] die jährliche Produktionsmenge an Wassertieren oder deren Erzeugnissen im Betrieb;
+- f.[^195] eine Beschreibung der Wasserversorgung und der Abwasserentsorgung des Betriebs.
 
 <sup>2</sup>
 
@@ -701,32 +737,53 @@ Nicht erfasst werden müssen:
 
 <sup>3</sup> Die Kantone können die Registrierung von Haltungen mit Wassertieren zu Zierzwecken nach Absatz 2 Buchstabe a anordnen.
 
-<sup>4</sup> Der Tierhalter hat der zuständigen kantonalen Stelle innert zehn Arbeitstagen einen neuen registrierungspflichtigen Betrieb, den Wechsel des Tierhalters sowie die Auflösung des Betriebes zu melden.
+<sup>4</sup>
+
+Der Tierhalter muss der zuständigen kantonalen Stelle innert zehn Arbeitstagen Meldung erstatten, über:
+
+- a. neue registrierungspflichtige Betriebe;
+- b. den Wechsel des Tierhalters;
+- c. wesentliche Änderungen der nach Absatz 1 erfassten Daten;
+- d. die Auflösung des Aquakulturbetriebs.[^196]
 
 <sup>5</sup> Die kantonale Stelle teilt jedem Tierhalter und jedem Betrieb eine Identifikationsnummer zu. Sie übermittelt die Identifikationsnummer sowie die Daten nach Absatz 1 und die damit verbundenen Mutationen dem BLW elektronisch.
 
-<sup>6</sup> Das BLV veröffentlicht eine Liste der Aquakulturbetriebe, die deren Identifikationsnummer und die Angaben nach Absatz 1 enthält.
+<sup>6</sup> Das BLV veröffentlicht eine Liste der Aquakulturbetriebe, die deren Identifikationsnummer und die Angaben nach Absatz 1, ausgenommen der Angaben zur jährlichen Produktionsmenge, enthält.[^197]
 
 <sup>7</sup> Das BLW erlässt im Einvernehmen mit dem BLV Vorschriften technischer Art zu den Absätzen 1 und 5.
 
-###### Art. 22[^181] Bestandeskontrolle und weitere Pflichten
+###### Art. 22[^198] Bestandeskontrolle und weitere Pflichten
 
 <sup>1</sup>
 
-Aquakulturbetriebe müssen eine Bestandeskontrolle führen. Diese muss enthalten:
+Aquakulturbetriebe müssen eine Bestandeskontrolle führen. Diese umfasst:
 
-- a. den Herkunfts- und den Bestimmungsort der Zu- und Abgänge sowie die Anzahl, die Artzugehörigkeit und das Alter der Tiere, Eier und Samen;
-- b. die Mortalität.
+- a. die Arten der gehaltenen Wassertiere;
+- b. die Anzahl oder das Gesamtgewicht der Wassertiere pro Art;
+- c.
+  bei Zu- und Abgängen von Wassertieren, Eier und Samen:
+  - 1. den Herkunfts- oder Bestimmungsort beziehungsweise das Herkunfts- oder Bestimmungsgewässer,
+  - 2. die Art,
+  - 3. die Anzahl oder das Gesamtgewicht,
+  - 4. das Alter,
+  - 5. das Datum des Zu- oder Abgangs;
+- d.
+  bei Abgängen von Erzeugnissen:
+  - 1. den Bestimmungsort,
+  - 2. die Art,
+  - 3. das Gesamtgewicht,
+  - 4. das Datum des Abgangs;
+- e. die Mortalität in jeder epidemiologischen Einheit.[^199]
 
-<sup>2</sup> Die Bestandeskontrolle ist den Organen der Seuchenpolizei und der Fischereiaufsicht auf Verlangen vorzuweisen. Die Aufzeichnungen sind drei Jahre über die letzte Eintragung hinaus aufzubewahren.
+<sup>2</sup> Die Dokumente über die Bestandeskontrolle sind während drei Jahren aufzubewahren und den seuchenpolizeilichen Organen sowie der Fischereiaufsicht auf Verlangen vorzuweisen.[^200]
 
-<sup>3</sup> Werden lebende Wassertiere in einen anderen Aquakulturbetrieb verbracht, so muss der Tierhalter ein Begleitdokument ausstellen und ein Doppel davon aufbewahren. Die Bestimmungen der Artikel 12 und 13 gelten sinngemäss.
+<sup>3</sup> Die Aufzeichnungen über diagnostische Befunde, Impfungen und den Einsatz von Desinfektionsmitteln zwecks Therapie des Bestandes sind während drei Jahren aufzubewahren und den seuchenpolizeilichen Organen auf Verlangen vorzuweisen.[^201]
 
 <sup>4</sup> Das Verbringen von lebenden Wassertieren in ein Gewässer zu Besatzzwecken muss der kantonalen Stelle drei Jahre lang belegt werden können.
 
 <sup>5</sup> Die Aquakulturbetriebe müssen eine gute Hygienepraxis betreiben, um die Einschleppung und Ausbreitung von Seuchenerregern zu verhüten. Das BLV erlässt Vorschriften technischer Art über die gute Hygienepraxis.
 
-###### Art. 23[^182] Gesundheitsüberwachung von Aquakulturbetrieben
+###### Art. 23[^202] Gesundheitsüberwachung von Aquakulturbetrieben
 
 <sup>1</sup>
 
@@ -746,7 +803,7 @@ Bei der Prüfung müssen folgende Punkte kontrolliert und dokumentiert werden:
 
 - a. die Gesundheitssituation im Betrieb;
 - b. gesundheitliche Probleme, die seit der letzten Prüfung aufgetreten sind, sowie deswegen erfolgte Behandlungen und Nachüberprüfungen;
-- c. die Indikationen, die seit der letzten Prüfung aufgetreten sind, sowie die Behandlungen und die prophylaktischen Massnahmen, die seitdem durchgeführt worden sind;
+- c.[^203] die prophylaktischen Massnahmen, die seit der letzten Prüfung durchgeführt worden sind, und die Indikationen dafür;
 - d. das Behandlungsjournal und die Lagerung der Tierarzneimittel;
 - e. die Biosicherheit und die Hygienepraxis des Betriebs.
 
@@ -756,7 +813,7 @@ Bei der Prüfung müssen folgende Punkte kontrolliert und dokumentiert werden:
 
 ### 4. Abschnitt: Tiertransport
 
-###### Art. 24[^183]
+###### Art. 24[^204]
 
 ###### Art. 25 Anforderungen an Transportmittel für Tiere
 
@@ -764,9 +821,9 @@ Bei der Prüfung müssen folgende Punkte kontrolliert und dokumentiert werden:
 
 <sup>2</sup> Für Tiertransporte im Bahnverkehr sind in der Regel geschlossene Bahnwagen zu benützen.
 
-<sup>3</sup> Die dem Tiertransport dienenden Einrichtungen und Geräte, wie Rampen, Verladeplätze, Bahnwagen, Schiffe und Fahrzeuge, sind ständig in sauberem Zustand zu halten und nach jedem Tiertransport gründlich zu reinigen. Diese Reinigung hat für Fahrzeuge, mit denen Tiere in Schlachtbetrieben transportiert werden, vor Verlassen des Schlachtbetriebs zu erfolgen. Bahnwagen, Schiffe und Strassenfahrzeuge sind periodisch, stets aber nach dem Transport verseuchter oder verdächtiger Tiere sowie auf behördliche Anordnung zu desinfizieren. Das BLV erlässt Vorschriften technischer Art über die Anlagen zur Reinigung und Desinfektion.[^184]
+<sup>3</sup> Die dem Tiertransport dienenden Einrichtungen und Geräte, wie Rampen, Verladeplätze, Bahnwagen, Schiffe und Fahrzeuge, sind ständig in sauberem Zustand zu halten und nach jedem Tiertransport gründlich zu reinigen. Diese Reinigung hat für Fahrzeuge, mit denen Tiere in Schlachtbetrieben transportiert werden, vor Verlassen des Schlachtbetriebs zu erfolgen. Bahnwagen, Schiffe und Strassenfahrzeuge sind periodisch, stets aber nach dem Transport verseuchter oder verdächtiger Tiere sowie auf behördliche Anordnung zu desinfizieren. Das BLV erlässt Vorschriften technischer Art über die Anlagen zur Reinigung und Desinfektion.[^205]
 
-<sup>4</sup> Im Übrigen gelten die besonderen Bestimmungen der Transportverordnung vom 5. November 1986[^185], der Verkehrsregelnverordnung vom 13. November 1962[^186], der Verordnung vom 19. Juni 1995[^187] über die technischen Anforderungen an Strassenfahrzeuge und der Tierschutzverordnung vom 27. Mai 1981[^188].
+<sup>4</sup> Im Übrigen gelten die besonderen Bestimmungen der Transportverordnung vom 5. November 1986[^206], der Verkehrsregelnverordnung vom 13. November 1962[^207], der Verordnung vom 19. Juni 1995[^208] über die technischen Anforderungen an Strassenfahrzeuge und der Tierschutzverordnung vom 27. Mai 1981[^209].
 
 ###### Art. 26 Aufsicht über Tiertransporte
 
@@ -774,35 +831,35 @@ Bei der Prüfung müssen folgende Punkte kontrolliert und dokumentiert werden:
 
 <sup>2</sup> An den Grenzstationen und Flughäfen wird die Aufsicht durch die Grenztierärzte ausgeübt.
 
-<sup>3</sup> Das BLV erlässt Vorschriften technischer Art über die Aufzeichnungen betreffend den Tiertransport.[^189]
+<sup>3</sup> Das BLV erlässt Vorschriften technischer Art über die Aufzeichnungen betreffend den Tiertransport.[^210]
 
 ### 5. Abschnitt: Viehmärkte, Viehausstellungen und ähnliche Veranstaltungen
 
 ###### Art. 27 Allgemeines
 
-<sup>1</sup> Die Viehmärkte sind dem Kantonstierarzt im Voraus zu melden. Dauern sie länger als einen Tag oder besitzen sie überregionale Bedeutung, bedürfen sie einer Bewilligung.[^190]
+<sup>1</sup> Die Viehmärkte sind dem Kantonstierarzt im Voraus zu melden. Dauern sie länger als einen Tag oder besitzen sie überregionale Bedeutung, bedürfen sie einer Bewilligung.[^211]
 
-<sup>2</sup> Der Kantonstierarzt trifft die notwendigen Anordnungen für die seuchenpolizeiliche Überwachung der Viehmärkte. Das BLV erlässt nach Anhören der Kantone Vorschriften technischer Art über die notwendigen Anordnungen bei Veranstaltungen mit Beteiligung von Tieren aus dem Ausland.[^191]
+<sup>2</sup> Der Kantonstierarzt trifft die notwendigen Anordnungen für die seuchenpolizeiliche Überwachung der Viehmärkte. Das BLV erlässt nach Anhören der Kantone Vorschriften technischer Art über die notwendigen Anordnungen bei Veranstaltungen mit Beteiligung von Tieren aus dem Ausland.[^212]
 
-<sup>3</sup> Die für Viehmärkte geltenden Vorschriften finden sinngemäss Anwendung für Viehausstellungen, Viehauktionen und ähnliche Veranstaltungen.[^192]
+<sup>3</sup> Die für Viehmärkte geltenden Vorschriften finden sinngemäss Anwendung für Viehausstellungen, Viehauktionen und ähnliche Veranstaltungen.[^213]
 
 ###### Art. 28 Überwachung
 
-<sup>1</sup> Das Aufführen von Tieren und der Viehmarkt sind, wenn dafür eine Bewilligung erforderlich ist, durch den amtlichen Tierarzt zu überwachen. Die übrigen Viehmärkte werden durch den amtlichen Tierarzt stichprobenweise überwacht.[^193]
+<sup>1</sup> Das Aufführen von Tieren und der Viehmarkt sind, wenn dafür eine Bewilligung erforderlich ist, durch den amtlichen Tierarzt zu überwachen. Die übrigen Viehmärkte werden durch den amtlichen Tierarzt stichprobenweise überwacht.[^214]
 
-<sup>2</sup> Die Behörde des Ortes, an dem ein Viehmarkt stattfindet, oder der Veranstalter des Viehmarktes hat die nötigen Massnahmen für dessen Durchführung zu treffen.[^194]
+<sup>2</sup> Die Behörde des Ortes, an dem ein Viehmarkt stattfindet, oder der Veranstalter des Viehmarktes hat die nötigen Massnahmen für dessen Durchführung zu treffen.[^215]
 
 <sup>3</sup> Sie hat insbesondere dafür zu sorgen, dass für jede Tiergattung ein besonderer Platz zur Verfügung steht.
 
-###### Art. 29[^195] Kontrolle des Tierverkehrs
+###### Art. 29[^216] Kontrolle des Tierverkehrs
 
 <sup>1</sup> Die Begleitdokumente der aufgeführten Tiere sind am Eingang des Viehmarktes durch eine vom Veranstalter bezeichnete Person zu kontrollieren.
 
 <sup>2</sup> Das BLV erlässt Vorschriften technischer Art über die Kontrolle des Tierverkehrs.
 
-###### Art. 30 Viehmärkte mit regionaler und lokaler Bedeutung sowie <br>Veranstaltungen mit anderen Tieren[^196]
+###### Art. 30 Viehmärkte mit regionaler und lokaler Bedeutung sowie <br>Veranstaltungen mit anderen Tieren[^217]
 
-<sup>1</sup> Der Kantonstierarzt kann Viehmärkte mit lokaler oder regionaler Bedeutung von der Einhaltung der Vorschriften nach den Artikeln 27–29 entbinden, sofern es die seuchenpolizeiliche Lage gestattet. Handelt es sich um eine lokale Viehschau ohne Handel, müssen keine Begleitdokumente vorgewiesen werden.[^197]
+<sup>1</sup> Der Kantonstierarzt kann Viehmärkte mit lokaler oder regionaler Bedeutung von der Einhaltung der Vorschriften nach den Artikeln 27–29 entbinden, sofern es die seuchenpolizeiliche Lage gestattet. Handelt es sich um eine lokale Viehschau ohne Handel, müssen keine Begleitdokumente vorgewiesen werden.[^218]
 
 <sup>2</sup> Für Märkte oder Ausstellungen von anderen Tieren, wie Hunden, Katzen, Kaninchen und Geflügel, hat der Kantonstierarzt von Fall zu Fall die nötigen Massnahmen zur Verhütung von Seuchen zu treffen. Er verbietet solche Anlässe bei drohender Seuchengefahr.
 
@@ -818,21 +875,21 @@ Bei der Prüfung müssen folgende Punkte kontrolliert und dokumentiert werden:
 
 <sup>1</sup> Die Kantone erlassen seuchenpolizeiliche Vorschriften über die Sömmerung und Winterung.
 
-<sup>2</sup> Klauentiere, die innerhalb der gleichen Gemeinde zur Sömmerung, zur Winterung oder zum Weidgang in andere Bestände der gleichen Tierhaltung mit gleicher Nummer verstellt werden, benötigen kein Begleitdokument.[^198]
+<sup>2</sup> Klauentiere, die innerhalb der gleichen Gemeinde zur Sömmerung, zur Winterung oder zum Weidgang in andere Bestände der gleichen Tierhaltung mit gleicher Nummer verstellt werden, benötigen kein Begleitdokument.[^219]
 
 ###### Art. 33 Wanderherden
 
 <sup>1</sup> Das Treiben von Wanderherden ist verboten. Davon ausgenommen sind Wanderschafherden ohne trächtige Tiere, die in der Zeit vom 15. November bis 15. März getrieben werden. Die Ortsveränderung bei der Sömmerung und Winterung gilt nicht als Treiben einer Wanderherde.
 
-<sup>2</sup> Werden Wanderschafherden über das Gebiet mehrerer Gemeinden getrieben, so bedarf es einer Bewilligung des Kantonstierarztes. Er erteilt die Bewilligung, wenn der Eigentümer der Herde die von der Wanderroute betroffenen Gemeinden bezeichnet hat sowie bestätigt hat, dass sich in der Herde keine trächtigen Tiere befinden.[^199]
+<sup>2</sup> Werden Wanderschafherden über das Gebiet mehrerer Gemeinden getrieben, so bedarf es einer Bewilligung des Kantonstierarztes. Er erteilt die Bewilligung, wenn der Eigentümer der Herde die von der Wanderroute betroffenen Gemeinden bezeichnet hat sowie bestätigt hat, dass sich in der Herde keine trächtigen Tiere befinden.[^220]
 
 <sup>3</sup> Der Kantonstierarzt regelt in der Bewilligung die seuchenpolizeiliche Überwachung der Tiere vor und während der Wanderung.
 
 ### 7. Abschnitt: Viehhandel
 
-###### Art. 34[^200] Viehhandelspatent
+###### Art. 34[^221] Viehhandelspatent
 
-<sup>1</sup> Personen, die Viehhandel betreiben, benötigen ein Viehhandelspatent. Ausgenommen sind Metzger, die nur Tiere zur Schlachtung im eigenen Betrieb kaufen.[^201]
+<sup>1</sup> Personen, die Viehhandel betreiben, benötigen ein Viehhandelspatent. Ausgenommen sind Metzger, die nur Tiere zur Schlachtung im eigenen Betrieb kaufen.[^222]
 
 <sup>2</sup> Das Viehhandelspatent wird vom Kanton ausgestellt, in dem der Viehhändler seinen Geschäftssitz hat. Es ist drei Jahre lang gültig und berechtigt zum Viehhandel in der ganzen Schweiz.
 
@@ -847,11 +904,11 @@ Es wird erteilt, wenn der Gesuchsteller:
 
 <sup>5</sup> Viehhändler, die ihre Tiere direkt an die Schlachtbetriebe liefern, sind von der Verpflichtung zur Haltung eines Stalles befreit.
 
-<sup>6</sup> Die Ausstellung des Viehhandelspatents ist vom Kantonstierarzt im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 27. April 2022[^202] über Informationssysteme des BLV für die Lebensmittelkette zu erfassen.[^203]
+<sup>6</sup> Die Ausstellung des Viehhandelspatents ist vom Kantonstierarzt im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 27. April 2022[^223] über Informationssysteme des BLV für die Lebensmittelkette zu erfassen.[^224]
 
-###### Art. 35[^204] Erneuerung und Entzug des Viehhandelspatentes
+###### Art. 35[^225] Erneuerung und Entzug des Viehhandelspatentes
 
-<sup>1</sup> Das Viehhandelspatent wird erneuert, wenn der Viehhändler innerhalb der dreijährigen Geltungsdauer einen Weiterbildungskurs besucht hat.[^205]
+<sup>1</sup> Das Viehhandelspatent wird erneuert, wenn der Viehhändler innerhalb der dreijährigen Geltungsdauer einen Weiterbildungskurs besucht hat.[^226]
 
 <sup>2</sup> Viehhändler, deren Tätigkeit zu Beanstandungen Anlass gibt, können vor der Erneuerung des Viehhandelspatentes zur Wiederholung des Einführungskurses verpflichtet werden.
 
@@ -861,28 +918,28 @@ Die Erneuerung des Viehhandelspatentes wird verweigert oder das bereits erteilte
 
 - a. kein Stall vorhanden ist oder der Stall den Grundsätzen der Seuchenhygiene nicht genügt;
 - b. der Viehhändler oder sein Personal wiederholt oder in schwerwiegender Weise Vorschriften der Tierseuchen-, Tierschutz-, Lebensmittel-, Heilmittel- oder Landwirtschaftsgesetzgebung missachtet haben;
-- c.[^206] der Weiterbildungskurs nicht besucht oder der Einführungskurs nicht wiederholt wurde.
+- c.[^227] der Weiterbildungskurs nicht besucht oder der Einführungskurs nicht wiederholt wurde.
 
-<sup>4</sup> Der Entzug oder die Verweigerung des Viehhandelspatents ist vom Kantonstierarzt im ASAN zu erfassen.[^207]
+<sup>4</sup> Der Entzug oder die Verweigerung des Viehhandelspatents ist vom Kantonstierarzt im ASAN zu erfassen.[^228]
 
-###### Art. 36[^208] Einführungs- und Weiterbildungskurse für Viehhändler[^209]
+###### Art. 36[^229] Einführungs- und Weiterbildungskurse für Viehhändler[^230]
 
-<sup>1</sup> Die Kantonstierärzte führen die Einführungs- und die Weiterbildungskurse für Viehhändler durch. Solche Kurse können für mehrere Kantone gemeinsam abgehalten werden.[^210]
+<sup>1</sup> Die Kantonstierärzte führen die Einführungs- und die Weiterbildungskurse für Viehhändler durch. Solche Kurse können für mehrere Kantone gemeinsam abgehalten werden.[^231]
 
 <sup>2</sup>
 
 Mit der Durchführung der Kurse kann eine Organisation beauftragt werden. Eine solche Organisation muss den Nachweis erbringen, dass:
 
 - a. sie über die für die Ausbildung qualifizierten Lehrkräfte verfügt; und
-- b. eine nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^211] akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
+- b. eine nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^232] akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
 
 <sup>3</sup> In den Einführungskursen werden die Teilnehmer in die Pflichten des Viehhändlers und in die Tierseuchen-, Tierschutz-, Lebensmittel- und Heilmittelgesetzgebung eingeführt.
 
-<sup>4</sup> In den Weiterbildungskursen werden die Teilnehmer über den aktuellen Kenntnisstand in Bezug auf Tierseuchenprävention, Tierschutz sowie Lebensmittel- und Heilmittelsicherheit informiert.[^212]
+<sup>4</sup> In den Weiterbildungskursen werden die Teilnehmer über den aktuellen Kenntnisstand in Bezug auf Tierseuchenprävention, Tierschutz sowie Lebensmittel- und Heilmittelsicherheit informiert.[^233]
 
-<sup>5</sup> Das BLV erlässt nach Anhörung der Kantonstierärzte ein Reglement über die Einführungs- und Weiterbildungskurse für Viehhändler. Dieses bestimmt Umfang und Inhalt der Kurse.[^213]
+<sup>5</sup> Das BLV erlässt nach Anhörung der Kantonstierärzte ein Reglement über die Einführungs- und Weiterbildungskurse für Viehhändler. Dieses bestimmt Umfang und Inhalt der Kurse.[^234]
 
-###### Art. 37[^214] Pflichten der Viehhändler
+###### Art. 37[^235] Pflichten der Viehhändler
 
 Die Viehhändler sind verpflichtet:
 
@@ -892,7 +949,7 @@ Die Viehhändler sind verpflichtet:
 - d. die Seuchenmeldungen des BLV regelmässig zu verfolgen;
 - e. das Viehhandelspatent beim Handel mit und dem Transport von Tieren mit sich zu führen.
 
-###### Art. 37a[^215] Anforderungen an die Ställe
+###### Art. 37a[^236] Anforderungen an die Ställe
 
 Der Stall eines Viehhändlers muss verfügen über:
 
@@ -902,7 +959,7 @@ Der Stall eines Viehhändlers muss verfügen über:
 - d. eine geeignete Fläche für die Aufnahme von Einstreu und Mist;
 - e. eine Jauchegrube.
 
-###### Art. 37b[^216] Amtstierärztliche Überwachung
+###### Art. 37b[^237] Amtstierärztliche Überwachung
 
 Der Kantonstierarzt veranlasst, dass die Ställe von Viehhändlern und die Aufzeichnungen über den Tierverkehr in regelmässigen Abständen risikobasiert amtstierärztlich kontrolliert werden.
 
@@ -910,11 +967,11 @@ Der Kantonstierarzt veranlasst, dass die Ställe von Viehhändlern und die Aufze
 
 ###### Art. 38 Anforderungen an Schlachtbetriebe
 
-<sup>1</sup> Die seuchenpolizeilichen Anforderungen an den Betrieb und die Einrichtungen von Schlachtbetrieben richten sich nach Artikel 4 der Verordnung vom 23. November 2005[^217] über das Schlachten und die Fleischkontrolle.[^218]
+<sup>1</sup> Die seuchenpolizeilichen Anforderungen an den Betrieb und die Einrichtungen von Schlachtbetrieben richten sich nach Artikel 4 der Verordnung vom 23. November 2005[^238] über das Schlachten und die Fleischkontrolle.[^239]
 
 <sup>2</sup> In Grossbetrieben hat der amtliche Tierarzt einen Katalog der Sofortmassnahmen zu erstellen, die zu treffen sind, wenn eine hochansteckende Seuche festgestellt wird oder Verdacht auf eine solche besteht.
 
-### 9. Abschnitt:[^219] Schlachtabgabe
+### 9. Abschnitt:[^240] Schlachtabgabe
 
 ###### Art. 38a
 
@@ -937,41 +994,41 @@ Der Kantonstierarzt veranlasst, dass die Ställe von Viehhändlern und die Aufze
 
 <sup>1</sup> Personen und Firmen, die gewerbsmässig Honig verarbeiten, abfüllen, transportieren, lagern sowie an- und verkaufen, haben dafür zu sorgen, dass Bienen keinen Zugang zum Honig finden. Sie achten insbesondere darauf, dass keine leeren Honiggebinde im Freien deponiert werden.
 
-<sup>2</sup> Für die Herstellung von Bienenfuttermitteln, die gehandelt werden, darf nur Honig verwendet werden, der als frei von Sporen des Faulbruterregers *Paenibacillus larvae* befunden worden ist.[^220]
+<sup>2</sup> Für die Herstellung von Bienenfuttermitteln, die gehandelt werden, darf nur Honig verwendet werden, der als frei von Sporen des Faulbruterregers *Paenibacillus larvae* befunden worden ist.[^241]
 
-### 2. Abschnitt: Tierische Nebenprodukte und Nebenprodukte der Milchverarbeitung[^221]
+### 2. Abschnitt: Tierische Nebenprodukte und Nebenprodukte der Milchverarbeitung[^242]
 
-###### Art. 40 Entsorgung von tierischen Nebenprodukten[^222]
+###### Art. 40 Entsorgung von tierischen Nebenprodukten[^243]
 
-<sup>1</sup> Tierische Nebenprodukte müssen nach den Vorschriften der VTNP[^223] entsorgt werden, sofern die vorliegende Verordnung keine besondere Behandlung vorschreibt.[^224]
+<sup>1</sup> Tierische Nebenprodukte müssen nach den Vorschriften der VTNP[^244] entsorgt werden, sofern die vorliegende Verordnung keine besondere Behandlung vorschreibt.[^245]
 
 <sup>2</sup> Sie dürfen nicht zusammen mit Tieren transportiert werden.
 
-###### Art. 41−46[^225]
+###### Art. 41−46[^246]
 
-###### Art. 47[^226] Nebenprodukte der Milchverarbeitung
+###### Art. 47[^247] Nebenprodukte der Milchverarbeitung
 
-Beim Auftreten einer Seuche, die durch Milch verbreitet werden kann, schreibt der Kanton vor, dass Nebenprodukte aus der Milchverarbeitung wie Schotte, Mager- und Buttermilch, die als Futter für Klauentiere verwertet werden, vor der Abgabe aus der Milchannahmestelle nach den vom EDI gestützt auf Artikel 10 Absatz 4 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^227] (LGV) erlassenen Bestimmungen pasteurisiert werden müssen.
+Beim Auftreten einer Seuche, die durch Milch verbreitet werden kann, schreibt der Kanton vor, dass Nebenprodukte aus der Milchverarbeitung wie Schotte, Mager- und Buttermilch, die als Futter für Klauentiere verwertet werden, vor der Abgabe aus der Milchannahmestelle nach den vom EDI gestützt auf Artikel 10 Absatz 4 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^248] (LGV) erlassenen Bestimmungen pasteurisiert werden müssen.
 
 ### 3. Abschnitt: Behandlungsmittel, immunbiologische Erzeugnisse und <br>tierpathogene Mikroorganismen
 
 ###### Art. 48 Mittel zur Erkennung, Vorbeugung und Behandlung von <br>Tierseuchen
 
-<sup>1</sup> Zur Erkennung einer Seuche am Tier und zur Vorbeugung und Behandlung von Tierseuchen dürfen nur immunbiologische Erzeugnisse verwendet werden, die nach der Heilmittelgesetzgebung und zusätzlich vom BLV zugelassen sind. Sie dürfen nur an Tierärzte und Behörden abgegeben werden.[^228]
+<sup>1</sup> Zur Erkennung einer Seuche am Tier und zur Vorbeugung und Behandlung von Tierseuchen dürfen nur immunbiologische Erzeugnisse verwendet werden, die nach der Heilmittelgesetzgebung und zusätzlich vom BLV zugelassen sind. Sie dürfen nur an Tierärzte und Behörden abgegeben werden.[^249]
 
-<sup>2</sup> Das BLV veröffentlicht periodisch das Verzeichnis der zu diesem Zweck zugelassenen immunbiologischen Erzeugnisse.[^229]
+<sup>2</sup> Das BLV veröffentlicht periodisch das Verzeichnis der zu diesem Zweck zugelassenen immunbiologischen Erzeugnisse.[^250]
 
 <sup>3</sup> Das BLV kann das Anpreisen von Stoffen und Präparaten zur Vorbeugung und Behandlung von Tierseuchen verbieten, wenn deren Wirkung wissenschaftlich nicht begründet ist.
 
 ###### Art. 49 Umgang mit tierpathogenen Mikroorganismen
 
-<sup>1</sup> Arbeiten mit vermehrungsfähigen Erregern von hochansteckenden Tierseuchen dürfen nur im IVI ausgeführt werden.
+<sup>1</sup> Arbeiten mit vermehrungsfähigen Erregern von hochansteckenden Tierseuchen dürfen nur im zuständigen Referenzlabor durchgeführt werden.[^251]
 
-<sup>2</sup> Das BLV kann im Einverständnis mit der zuständigen kantonalen Stelle Ausnahmen gewähren; es bestimmt dabei die Sicherheitsvorkehren und Kontrollen. Es entscheidet innerhalb von 90 Tagen.[^230]
+<sup>2</sup> Das BLV kann im Einverständnis mit der zuständigen kantonalen Stelle Ausnahmen gewähren; es bestimmt dabei die Sicherheitsvorkehren und Kontrollen. Es entscheidet innerhalb von 90 Tagen.[^252]
 
-<sup>3</sup> Im Übrigen gilt für die Verwendung von tierpathogenen Organismen die Einschliessungsverordnung vom 9. Mai 2012[^231] und die Freisetzungsverordnung vom 10. September 2008[^232].[^233]
+<sup>3</sup> Im Übrigen gilt für die Verwendung von tierpathogenen Organismen die Einschliessungsverordnung vom 9. Mai 2012[^253] und die Freisetzungsverordnung vom 10. September 2008[^254].[^255]
 
-## 3. Kapitel: Künstliche Besamung und Embryotransfer
+## 3. Kapitel: Künstliche Besamung und Übertragung von Eizellen und Embryonen[^256]
 
 ### 1. Abschnitt: Gemeinsame Bestimmungen
 
@@ -991,22 +1048,31 @@ Beim Auftreten einer Seuche, die durch Milch verbreitet werden kann, schreibt de
 
 Das BLV hat folgende Aufgaben:
 
-- a.[^234] Es regelt die Ausbildung der Besamungstechniker und der Personen, die in der eigenen Tierhaltung oder in der Tierhaltung ihres Arbeitgebers besamen.
+- a.[^257] Es regelt die Ausbildung der Besamungstechniker und der Personen, die in der eigenen Tierhaltung oder in der Tierhaltung ihres Arbeitgebers besamen.
 - b. Es anerkennt die Ausbildungsstätten.
 - c. Es erteilt den Fähigkeitsausweis an Besamungstechniker.
-- d.[^235] …
-- e.[^236] Es erlässt Vorschriften technischer Art über die seuchenpolizeilichen Anforderungen an Tierhaltungen, in denen Tiere für die Samengewinnung gehalten werden (Besamungsstationen), an Tiere, die für die Samengewinnung gehalten werden, sowie über die Kontrolle der Gewinnung, Lagerung und Übertragung von Samen.
+- d.[^258] …
+- e.[^259] …
 
-<sup>2</sup> …[^237]
+<sup>2</sup>
+
+Es erlässt Vorschriften technischer Art über:
+
+- a.
+  die seuchenpolizeilichen Anforderungen an:
+  - 1. Tierhaltungen, in denen Tiere für die Samengewinnung gehalten werden (Besamungsstationen),
+  - 2. Tiere, die für die Samengewinnung gehalten werden,
+  - 3. Trennlabore und andere Anlagen zur Samenverarbeitung;
+- b. die Kontrolle der Gewinnung, Verarbeitung, Lagerung, Abgabe und Übertragung von Samen.[^260]
 
 <sup>3</sup>
 
 Der Kantonstierarzt hat folgende Aufgaben:
 
-- a. Er erteilt die Bewilligungen für das Betreiben von Samenlagern und Besamungsstationen mit grenzüberschreitendem Handel.
-- b. Er bezeichnet für jedes Samenlager und jede Besamungsstation mit grenzüberschreitendem Handel einen amtlichen Tierarzt, der für die seuchenpolizeiliche Überwachung zuständig ist.[^238]
+- a. Er erteilt die Bewilligungen für das Betreiben von Samenlagern, Trennlaboren und anderen Anlagen zur Samenverarbeitung sowie für Besamungsstationen mit grenzüberschreitendem Handel.
+- b. Er bezeichnet für Samenlager, Trennlabore und andere Anlagen zur Samenverarbeitung sowie für Besamungsstationen mit grenzüberschreitendem Handel einen amtlichen Tierarzt, der für die seuchenpolizeiliche Überwachung zuständig ist.[^261]
 
-###### Art. 51a[^239] Bewilligung für die künstliche Besamung
+###### Art. 51a[^262] Bewilligung für die künstliche Besamung
 
 <sup>1</sup>
 
@@ -1034,63 +1100,65 @@ Sofern die Bestimmungen des Artikels 54 Absatz 2 Buchstaben c und d sinngemäss 
 
 <sup>4</sup> Der Tierarzt meldet dem Kantonstierarzt im Voraus, wo der Samen gewonnen wird.
 
-###### Art. 53 Durchführung der künstlichen Besamung
+###### Art. 53[^263] Durchführung der künstlichen Besamung
 
-Samen übertragen dürfen Tierärzte sowie Personen, die über eine Bewilligung nach Artikel 51 Absatz 2 verfügen.
+Samen übertragen dürfen Tierärzte sowie Personen, die über eine der Bewilligungen nach Artikel 51*a* Absatz 1 verfügen.
 
-###### Art. 54[^240] Anforderungen an Besamungsstationen und Samenlager
+###### Art. 54[^264] Anforderungen an Besamungsstationen, Samenlager, Trennlabore und andere Anlagen zur Samenverarbeitung
 
-<sup>1</sup> Besamungsstationen und Samenlager müssen so angelegt und betrieben werden, dass übertragbare Krankheiten weder in die Besamungsstation oder das Samenlager noch durch die Samenübertragung in andere Bestände verschleppt werden können. Sie stehen unter der fachtechnischen Leitung eines Tierarztes.
+<sup>1</sup> Besamungsstationen, Samenlager, Trennlabore und andere Anlagen zur Samenverarbeitung müssen so angelegt und betrieben werden, dass übertragbare Krankheiten weder in die Betriebe noch durch die Samenübertragung in andere Bestände verschleppt werden können. Sie stehen unter der fachtechnischen Leitung eines Tierarztes.
 
 <sup>2</sup>
 
-Die Person, die eine Besamungsstation oder ein Samenlager führt, muss insbesondere folgende Massnahmen treffen:
+Die Person, die eine Besamungsstation, ein Samenlager, ein Trennlabor oder eine andere Anlage zur Samenverarbeitung führt, muss insbesondere folgende Vorgaben erfüllen:
 
-- a. Sie errichtet das Samenlager oder die Besamungsstation und allfällige dazugehörige Aufzucht-, Warte- und Quarantänestationen an einem seuchenpolizeilich unbedenklichen Standort und getrennt von anderen Tierhaltungen.
-- b. Sie ermöglicht durch geeignete bauliche Anlagen eine seuchenpolizeilich gefahrlose Samengewinnung, Samenlagerung und Haltung der Tiere.
+- a. Sie errichtet das Samenlager, die Besamungsstation, das Trennlabor oder eine andere Anlage zur Samenverarbeitung und allfällige dazugehörige Aufzucht-, Warte- und Quarantänestationen an einem seuchenpolizeilich unbedenklichen Standort und getrennt von anderen Tierhaltungen.
+- b. Sie ermöglicht durch geeignete bauliche Anlagen eine seuchenpolizeilich gefahrlose Samengewinnung, Samenverarbeitung, Samenlagerung und Haltung der Tiere.
 - c. Sie stellt durch betriebliche Vorkehren sicher, dass keine Krankheitskeime verbreitet werden.
 - d. Sie sorgt dafür, dass in Samenlagern mit grenzüberschreitendem Handel nur Samen aus Besamungsstationen oder Samenlagern gelagert wird, die nach Artikel 51 Absatz 3 Buchstabe a bewilligt oder durch die Europäische Union zugelassen sind.
 - e. Sie unterwirft die Tiere vor ihrer Aufnahme in die Besamungsstation einer Quarantäne.
 - f. Sie untersucht die Tiere vor ihrer Aufnahme und periodisch während ihres Aufenthalts in der Besamungsstation.
 
-###### Art. 55 Kontrolle
+###### Art. 55 Aufzeichnungspflicht[^265]
 
-<sup>1</sup> Wer Samen gewinnt, lagert, abgibt oder überträgt, hat darüber eine Kontrolle zu führen.
+<sup>1</sup> Wer Samen gewinnt, verarbeitet, lagert, abgibt oder überträgt, hat darüber Auf-zeichnungen zu führen.[^266]
 
 <sup>1bis</sup>
 
-Wer Samen ausserhalb einer Besamungsstation lagert, hat die Unterlagen der Kontrolle jährlich dem Kantonstierarzt zu übermitteln. Von dieser Pflicht ausgenommen sind:
+Wer Samen ausserhalb einer Besamungsstation lagert, hat die Aufzeichnungen jährlich dem Kantonstierarzt zu übermitteln. Von dieser Pflicht ausgenommen sind:[^267]
 
 - a. Besamungstechniker und Tierärzte, die Samen ausschliesslich über eine schweizerische Besamungsstation beziehen;
-- b. Tierhalter, die über eine Bewilligung nach Artikel 51 Absatz 2 Buchstabe b verfügen;
-- c. Depotstellen, die als befristetes Zwischenlager für Schweinesperma dienen.[^241]
+- b.[^268] Tierhalter, die über eine Bewilligung nach Artikel 51*a* Absatz 1 Buchstabe b verfügen;
+- c. Depotstellen, die als befristetes Zwischenlager für Schweinesperma dienen.[^269]
 
 <sup>2</sup> Die Unterlagen sind drei Jahre aufzubewahren und den seuchenpolizeilichen Organen auf Verlangen vorzuweisen.
 
-###### Art. 55a[^242] Bewilligungspflicht
+###### Art. 55a[^270] Bewilligungspflicht
 
-<sup>1</sup> Das Betreiben eines Samenlagers oder einer Besamungsstation mit grenzüberschreitendem Handel ist bewilligungspflichtig. Die Bewilligung wird erteilt, wenn die Betriebe den Anforderungen von Artikel 54 entsprechen.
+<sup>1</sup> Das Betreiben einer Besamungsstation, eines Samenlagers, eines Trennlabors oder einer anderen Anlage zur Samenverarbeitung mit grenzüberschreitendem Handel ist bewilligungspflichtig. Die Bewilligung wird erteilt, wenn die Betriebe den Anforderungen nach Artikel 54 entsprechen.[^271]
 
 <sup>2</sup> Ausgenommen von der Bewilligungspflicht für das Betreiben eines Samenlagers sind Personen und Stellen nach Artikel 55 Absatz 1<sup>bis</sup> Buchstaben a–c.
 
-### 3. Abschnitt: Embryotransfer
+### 3. Abschnitt: Übertragung von Eizellen und Embryonen[^272]
 
-###### Art. 56 Zuständigkeiten
+###### Art. 56[^273] Zuständigkeiten
 
 <sup>1</sup>
 
 Das BLV erlässt Vorschriften technischer Art über die seuchenpolizeilichen Anforderungen an:
 
-- a. die mobilen oder festen Räumlichkeiten und Gerätschaften, die zur Gewinnung, Bearbeitung, Lagerung und Übertragung von Embryonen benötigt werden;
+- a. die mobilen oder festen Räumlichkeiten und Gerätschaften, die zur Gewinnung, Verarbeitung, Lagerung und Übertragung von Eizellen und Embryonen benötigt werden;
 - b. die Spender- und Empfängertiere;
-- c. die Gewinnung, Bearbeitung, Lagerung und Übertragung von Embryonen.
+- c. die Gewinnung, Verarbeitung, Lagerung und Übertragung von Eizellen und Embryonen.
 
 <sup>2</sup>
 
 Der Kantonstierarzt hat folgende Aufgaben:
 
-- a. Er erteilt die Bewilligungen für den grenzüberschreitenden Handel mit Eizellen oder Embryonen.
-- b. Er kann zur Erhaltung hochwertigen Erbgutes Ausnahmebewilligungen zur Gewinnung und Übertragung von Eizellen oder Embryonen von Spendertieren erteilen, die möglicherweise Träger einer übertragbaren Krankheit sind. Er setzt die sichernden seuchenpolizeilichen Bedingungen und Auflagen fest.[^243]
+- a. Er erteilt die Bewilligungen für den grenzüberschreitenden Handel mit Eizellen und Embryonen.
+- b. Er bezeichnet einen amtlichen Tierarzt, der für die seuchenpolizeiliche Überwachung des Handels nach Buchstabe a zuständig ist.
+
+<sup>3</sup> Er kann zur Erhaltung hochwertigen Erbgutes Ausnahmebewilligungen zur Gewinnung und Übertragung von Eizellen oder Embryonen von Spendertieren erteilen, die möglicherweise Träger einer übertragbaren Krankheit sind. Er setzt die sichernden seuchenpolizeilichen Bedingungen und Auflagen fest.
 
 ###### Art. 57 Durchführung des Embryotransfers
 
@@ -1100,7 +1168,7 @@ Der Kantonstierarzt hat folgende Aufgaben:
 
 <sup>3</sup> Kantonale Berufsausübungsbewilligungen bleiben vorbehalten.
 
-###### Art. 58 Kontrolle
+###### Art. 58 Melde- und Aufzeichnungspflicht[^274]
 
 <sup>1</sup> Will ein Tierarzt Tätigkeiten im Zusammenhang mit Embryotransfers ausüben, muss er dies dem am Standort der Tiere zuständigen Kantonstierarzt melden.
 
@@ -1108,18 +1176,20 @@ Der Kantonstierarzt hat folgende Aufgaben:
 
 Der Tierarzt veranlasst nach den Vorschriften des BLV:
 
-- a. betriebliche Vorkehren, die sicherstellen, dass bei der Entnahme, Bearbeitung und Lagerung von Embryonen keine Krankheitskeime verbreitet werden;
+- a.[^275] betriebliche Vorkehren, die sicherstellen, dass bei der Entnahme, Verarbeitung und Lagerung von Embryonen keine Krankheitskeime verbreitet werden;
 - b. eine vorgängige Untersuchung der beteiligten Spender- und Empfängertiere.
 
-<sup>3</sup> Er führt eine Kontrolle über die Gewinnung und Übertragung von Eizellen und Embryonen sowie über die vorgeschriebenen Untersuchungen der Spender- und Empfängertiere.
+<sup>3</sup> Er führt Aufzeichnungen über die Gewinnung und Übertragung von Eizellen und Embryonen sowie über die vorgeschriebenen Untersuchungen der Spender- und Empfängertiere.[^276]
 
-<sup>4</sup> Wer Eizellen und Embryonen lagert, hat darüber eine Kontrolle zu führen.
+<sup>4</sup> Wer Eizellen und Embryonen lagert, hat darüber Aufzeichnungen zu führen.[^277]
 
 <sup>5</sup> Die Unterlagen sind drei Jahre aufzubewahren und den seuchenpolizeilichen Organen auf Verlangen vorzuweisen.
 
-###### Art. 58a[^244] Bewilligungspflicht
+###### Art. 58a[^278] Bewilligungspflicht und Anforderungen
 
-Der grenzüberschreitende Handel mit Eizellen oder Embryonen ist bewilligungspflichtig. Die Bewilligung wird erteilt, wenn die Anforderungen nach den Artikeln 57 und 58 erfüllt sind.
+<sup>1</sup> Embryo-Entnahmeeinheiten, Embryo-Erzeugungseinheiten sowie Betriebe, die Eizellen und Embryonen verarbeiten oder lagern, sind bewilligungspflichtig, wenn sie grenzüberschreitend Handel betreiben.
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn die Anforderungen nach den Artikeln 57 und 58 erfüllt sind.
 
 # 3. Titel: Bekämpfungsmassnahmen
 
@@ -1127,17 +1197,17 @@ Der grenzüberschreitende Handel mit Eizellen oder Embryonen ist bewilligungspfl
 
 ### 1. Abschnitt: Allgemeine Pflichten der Tierhalter
 
-###### Art. 59 Pflichten der Tierhalter[^245]
+###### Art. 59 Pflichten der Tierhalter[^279]
 
-<sup>1</sup> Tierhalter haben die Tiere ordnungsgemäss zu betreuen und zu pflegen; sie haben die notwendigen Massnahmen zu treffen, um sie gesund zu erhalten und die Biosicherheit in ihrer Tierhaltung zu gewährleisten.[^246]
+<sup>1</sup> Tierhalter haben die Tiere ordnungsgemäss zu betreuen und zu pflegen; sie haben die notwendigen Massnahmen zu treffen, um sie gesund zu erhalten und die Biosicherheit in ihrer Tierhaltung zu gewährleisten.[^280]
 
-<sup>1bis</sup> Sie sind in ihrer Tierhaltung dafür verantwortlich, dass Dritte die Massnahmen nach Absatz 1 einhalten.[^247]
+<sup>1bis</sup> Sie sind in ihrer Tierhaltung dafür verantwortlich, dass Dritte die Massnahmen nach Absatz 1 einhalten.[^281]
 
-<sup>2</sup> Sie haben die seuchenpolizeilichen Organe bei der Durchführung von Massnahmen in ihren Beständen, wie Überwachung und Untersuchung der Tiere, Registrierung und Kennzeichnung, Impfung, Verlad und Tötung, zu unterstützen und das dafür notwendige Material, soweit vorhanden, zur Verfügung zu stellen. Sie sorgen dafür, dass die Infrastruktur zur Fixierung der Tiere vorhanden ist und die Tiere den Umgang mit Menschen und die Fixierung gewohnt sind. Für ihre Mithilfe haben sie keinen Entschädigungsanspruch.[^248]
+<sup>2</sup> Sie haben die seuchenpolizeilichen Organe bei der Durchführung von Massnahmen in ihren Beständen, wie Überwachung und Untersuchung der Tiere, Registrierung und Kennzeichnung, Impfung, Verlad und Tötung, zu unterstützen und das dafür notwendige Material, soweit vorhanden, zur Verfügung zu stellen. Sie sorgen dafür, dass die Infrastruktur zur Fixierung der Tiere vorhanden ist und die Tiere den Umgang mit Menschen und die Fixierung gewohnt sind. Für ihre Mithilfe haben sie keinen Entschädigungsanspruch.[^282]
 
-<sup>3</sup> Imker haben die besetzten und unbesetzten Bienenstände ordnungsgemäss zu warten und alle Vorkehrungen zu treffen, damit von den Bienenständen keine Seuchengefahr ausgeht. Beutensysteme müssen so konstruiert sein, dass sie für Kontrollen jederzeit zugänglich sind und die Brutnester jederzeit geöffnet werden können.[^249]
+<sup>3</sup> Imker haben die besetzten und unbesetzten Bienenstände ordnungsgemäss zu warten und alle Vorkehrungen zu treffen, damit von den Bienenständen keine Seuchengefahr ausgeht. Beutensysteme müssen so konstruiert sein, dass sie für Kontrollen jederzeit zugänglich sind und die Brutnester jederzeit geöffnet werden können.[^283]
 
-###### Art. 59a[^250] Zusätzliche Pflichten der Schlachtbetriebe
+###### Art. 59a[^284] Zusätzliche Pflichten der Schlachtbetriebe
 
 Die Schlachtbetriebe müssen sicherstellen, dass die Fleischkontrolle die für die Tierseuchenüberwachung nach Artikel 76*a*notwendigen Proben unter angemessenen Bedingungen entnehmen kann. Sie sorgen insbesondere für die baulichen und betrieblichen Voraussetzungen für die Probenahme, sind bei der Probenahme behilflich und ermöglichen der Fleischkontrolle die Nutzung ihrer Betriebssoftware.
 
@@ -1151,17 +1221,17 @@ Die Bestimmungen dieses Abschnitts finden Anwendung, soweit für die einzelnen S
 
 <sup>1</sup> Wer Tiere hält, betreut oder behandelt, ist verpflichtet, den Ausbruch einer Seuche und jede verdächtige Erscheinung, die den Ausbruch einer solchen befürchten lässt, unverzüglich einem Tierarzt zu melden.
 
-<sup>1bis</sup> …[^251]
+<sup>1bis</sup> …[^285]
 
-<sup>2</sup> Der Meldepflicht unterstehen auch amtliche Fachassistenten, Mitarbeiter der Tiergesundheitsdienste und der Kontrolle der Primärproduktion, Besamungstechniker, das Personal von Entsorgungsbetrieben, das Schlachtpersonal sowie die Polizei- und Zollfunktionäre.[^252]
+<sup>2</sup> Der Meldepflicht unterstehen auch amtliche Fachassistenten, Mitarbeiter der Tiergesundheitsdienste und der Kontrolle der Primärproduktion, Besamungstechniker, das Personal von Entsorgungsbetrieben, das Schlachtpersonal sowie die Polizei- und Zollfunktionäre.[^286]
 
 <sup>3</sup> Bienenseuchen oder der Verdacht auf solche sind dem Bieneninspektor zu melden.
 
 <sup>4</sup> Die privaten Eigentümer, die Pächter von Fischereirechten und die Organe der Fischereiaufsicht sind verpflichtet, den Verdacht und den Ausbruch einer Fischseuche unverzüglich der für die Fischereiaufsicht zuständigen kantonalen Stelle zu melden.
 
-<sup>5</sup> Untersuchungslaboratorien, die eine Seuche feststellen oder einen Verdacht auf deren Vorhandensein hegen, müssen dies sofort dem für den Bestand zuständigen Kantonstierarzt melden.[^253]
+<sup>5</sup> Untersuchungslaboratorien, die eine Seuche feststellen oder einen Verdacht auf deren Vorhandensein hegen, müssen dies sofort dem für den Bestand zuständigen Kantonstierarzt melden.[^287]
 
-<sup>6</sup> Jäger und Organe der Jagdaufsicht sind verpflichtet, den Ausbruch einer Seuche bei frei lebenden Wildtieren und jede verdächtige Erscheinung, die den Ausbruch einer solchen vermuten lässt, unverzüglich einem amtlichen Tierarzt zu melden.[^254]
+<sup>6</sup> Jäger und Organe der Jagdaufsicht sind verpflichtet, den Ausbruch einer Seuche bei frei lebenden Wildtieren und jede verdächtige Erscheinung, die den Ausbruch einer solchen vermuten lässt, unverzüglich einem amtlichen Tierarzt zu melden.[^288]
 
 ###### Art. 62 Erste Massnahmen des Tierhalters und des Tierarztes
 
@@ -1171,7 +1241,7 @@ Die Bestimmungen dieses Abschnitts finden Anwendung, soweit für die einzelnen S
 
 ###### Art. 63 Erste Massnahmen seuchenpolizeilicher Organe
 
-Der amtliche Tierarzt, der amtliche Fachassistent, der Bieneninspektor oder die Organe der Fischereiaufsicht, denen ein Seuchenausbruch oder Seuchenverdacht gemeldet wird:[^255]
+Der amtliche Tierarzt, der amtliche Fachassistent, der Bieneninspektor oder die Organe der Fischereiaufsicht, denen ein Seuchenausbruch oder Seuchenverdacht gemeldet wird:[^289]
 
 - a. nehmen unverzüglich eine klinische Untersuchung und die Entnahme von Probematerial zur Sicherung der Diagnose durch ein Untersuchungslaboratorium vor;
 - b. treffen bei Feststellung einer Seuche oder Bestätigung des Seuchenverdachts die notwendigen Massnahmen;
@@ -1186,17 +1256,17 @@ Der amtliche Tierarzt, der amtliche Fachassistent, der Bieneninspektor oder die 
 
 <sup>3</sup> Ist beim Ausbruch einer Seuche eine Ausbreitung über die Kantonsgrenze hinaus zu befürchten, so hat der Kantonstierarzt die Kantonstierärzte der gefährdeten Kantone unverzüglich zu benachrichtigen.
 
-###### Art. 65 Tierseuchenbericht und Meldung von Kontrollergebnissen [^256]
+###### Art. 65 Tierseuchenbericht und Meldung von Kontrollergebnissen [^290]
 
 <sup>1</sup> Der Kantonstierarzt erstattet dem BLV jede Woche Bericht über alle im Kantonsgebiet festgestellten Seuchenfälle, die Ergebnisse der Abklärungen von Verdachtsfällen und die Anzahl der gesperrten Bestände sowie über besondere Vorkommnisse betreffend die Tiergesundheit.
 
-<sup>2</sup> Er gibt die Ergebnisse der angeordneten Kontrollen und Untersuchungen aus dem Vollzug des TSG in ASAN ein und berichtet dem BLV auf Verlangen über die angeordneten Massnahmen.[^257]
+<sup>2</sup> Er gibt die Ergebnisse der angeordneten Kontrollen und Untersuchungen aus dem Vollzug des TSG in ASAN ein und berichtet dem BLV auf Verlangen über die angeordneten Massnahmen.[^291]
 
-<sup>3</sup> Das BLV veröffentlicht die Seuchenmeldungen der Kantone in seinem amtlichen Mitteilungsorgan. Dieses wird den für die Tierseuchenbekämpfung zuständigen Kantons- und Bezirksbehörden, den für die Jagd und Fischerei zuständigen kantonalen Stellen, den Bieneninspektoren, den amtlichen Tierärzten sowie auf Verlangen den übrigen Tierärzten unentgeltlich zugestellt.[^258]
+<sup>3</sup> Das BLV veröffentlicht die Seuchenmeldungen der Kantone in seinem amtlichen Mitteilungsorgan. Dieses wird den für die Tierseuchenbekämpfung zuständigen Kantons- und Bezirksbehörden, den für die Jagd und Fischerei zuständigen kantonalen Stellen, den Bieneninspektoren, den amtlichen Tierärzten sowie auf Verlangen den übrigen Tierärzten unentgeltlich zugestellt.[^292]
 
-###### Art. 65a[^259]
+###### Art. 65a[^293]
 
-###### Art. 65b[^260]
+###### Art. 65b[^294]
 
 ### 3. Abschnitt: Sperrmassnahmen
 
@@ -1212,7 +1282,7 @@ In nach den Artikeln 69–71 gesperrten Beständen sind:
 - b. alle für die Seuche empfänglichen Klauentiere zu kennzeichnen;
 - c. verdächtige und verseuchte Tiere wenn möglich abzusondern.
 
-<sup>3</sup> Der Kantonstierarzt ist ermächtigt, in begründeten Fällen zusätzliche Einschränkungen zu verfügen oder unter sichernden Massnahmen Erleichterungen zu gewähren.
+<sup>3</sup> Der Kantonstierarzt ist ermächtigt, in begründeten Fällen zusätzliche Einschränkungen zu verfügen oder unter gleichzeitiger Anordnung der erforderlichen sichernden Massnahmen Erleichterungen zu gewähren.[^295]
 
 ###### Art. 67 Absonderung
 
@@ -1232,7 +1302,7 @@ In nach den Artikeln 69–71 gesperrten Beständen sind:
 
 <sup>4</sup> Die Dauer der Quarantäne richtet sich in der Regel nach der Inkubationszeit der vermuteten Seuche.
 
-###### Art. 68a[^261] Verbringungssperre
+###### Art. 68a[^296] Verbringungssperre
 
 <sup>1</sup> Die Verbringungssperre wird über einzelne Tiere verhängt, wenn zur Verhinderung der Verschleppung einer Seuche einzelne Tiere einer Tierhaltung nicht in eine andere Tierhaltung verbracht werden dürfen.
 
@@ -1246,7 +1316,7 @@ In nach den Artikeln 69–71 gesperrten Beständen sind:
 
 <sup>3</sup> Die gesperrten Bestände dürfen weder durch Abgabe von Tieren in andere Bestände noch durch Einstellen von Tieren aus solchen verändert werden.
 
-<sup>4</sup> Die Abgabe von Tieren direkt zur Schlachtung ist gestattet. …[^262]
+<sup>4</sup> Die Abgabe von Tieren direkt zur Schlachtung ist gestattet. …[^297]
 
 ###### Art. 70 Einfache Sperre 2. Grades
 
@@ -1257,7 +1327,7 @@ In nach den Artikeln 69–71 gesperrten Beständen sind:
 Der Tierverkehr wird wie folgt eingeschränkt:
 
 - a. Die unter Sperre stehenden Tiere sind in dem für sie bestimmten Raum eingesperrt zu halten. Das Einstellen von Tieren ist verboten.
-- b. Die Abgabe direkt zur Schlachtung ist nur mit Bewilligung des Kantonstierarztes gestattet. Dieser bezeichnet den Schlachtbetrieb. …[^263]
+- b. Die Abgabe direkt zur Schlachtung ist nur mit Bewilligung des Kantonstierarztes gestattet. Dieser bezeichnet den Schlachtbetrieb. …[^298]
 
 <sup>3</sup>
 
@@ -1275,7 +1345,7 @@ Der Personenverkehr wird wie folgt eingeschränkt:
 Der Tierverkehr wird wie folgt eingeschränkt:
 
 - a. Sämtliche Tiere der für die Seuche empfänglichen Arten sind in ihren Stallungen einzusperren. Wo auf Alpen oder Weiden keine Einstallungsmöglichkeiten vorhanden sind, müssen die Tiere zu Herden vereinigt und Tag und Nacht überwacht werden.
-- b. Tiere einer Art, die für die Seuche nicht empfänglich sind, dürfen den Bestand[^264] mit Bewilligung des Kantonstierarztes nach sachgemässer Desinfektion verlassen.
+- b. Tiere einer Art, die für die Seuche nicht empfänglich sind, dürfen den Bestand[^299] mit Bewilligung des Kantonstierarztes nach sachgemässer Desinfektion verlassen.
 - c. Das Einstellen von Tieren in den gesperrten Bestand ist verboten.
 
 <sup>3</sup>
@@ -1290,7 +1360,7 @@ Der Personenverkehr wird wie folgt eingeschränkt:
 
 Der Warenverkehr wird wie folgt eingeschränkt:
 
-- a. Lebensmittel tierischer Herkunft, Tierfutter sowie Gegenstände und andere landwirtschaftliche Produkte, welche die Seuche übertragen können, dürfen nicht vom Betrieb weggebracht werden. Der Kantonstierarzt kann unter sichernden Bedingungen Ausnahmen gewähren.
+- a.[^300] Lebensmittel tierischer Herkunft, Tierfutter und andere landwirtschaftliche Produkte sowie Gegenstände, welche die Seuche übertragen können, dürfen nicht vom Betrieb weggebracht werden. Der Kantonstierarzt kann unter gleichzeitiger Anordnung der erforderlichen sichernden Massnahmen Ausnahmen gewähren.
 - b. Der Fahrzeugverkehr vom und zum gesperrten Betrieb bedarf der Genehmigung des amtlichen Tierarztes. Bevor Fahrzeuge den Betrieb verlassen, müssen sie unter seiner Überwachung desinfiziert werden.
 
 <sup>5</sup> Zur Überwachung der behördlichen Anordnungen kann Aufsichtspersonal (Funktionäre der Polizei, Militär usw.) eingesetzt werden.
@@ -1305,7 +1375,7 @@ Der Warenverkehr wird wie folgt eingeschränkt:
 
 ###### Art. 73 Grundsätze
 
-<sup>1</sup> Der amtliche Tierarzt oder der Bieneninspektor ordnet die Reinigung und Desinfektion sowie im Bedarfsfall eine Entwesung an. Er beaufsichtigt die Arbeiten und stellt sicher, dass die Personen, die diese Arbeiten durchführen, über das notwendige Fachwissen verfügen.[^265]
+<sup>1</sup> Der amtliche Tierarzt oder der Bieneninspektor ordnet die Reinigung und Desinfektion sowie im Bedarfsfall eine Entwesung an. Er beaufsichtigt die Arbeiten und stellt sicher, dass die Personen, die diese Arbeiten durchführen, über das notwendige Fachwissen verfügen.[^301]
 
 <sup>2</sup> Bei hochansteckenden Tierseuchen ist in der Regel vor der Reinigung eine Vordesinfektion anzuordnen.
 
@@ -1315,13 +1385,13 @@ Der Warenverkehr wird wie folgt eingeschränkt:
 
 ###### Art. 74 Zuständigkeiten
 
-<sup>1</sup> Für die amtlich angeordneten Desinfektionen dürfen nur Mittel angewandt werden, die nach der Biozidprodukteverordnung vom 18. Mai 2005[^266] in Verkehr gebracht werden dürfen.[^267]
+<sup>1</sup> Für die amtlich angeordneten Desinfektionen dürfen nur Mittel angewandt werden, die nach der Biozidprodukteverordnung vom 18. Mai 2005[^302] in Verkehr gebracht werden dürfen.[^303]
 
 <sup>2</sup> Das BLV erlässt Vorschriften technischer Art über die Reinigung, Desinfektion und Entwesung sowie über die bei den einzelnen Seuchen einzusetzenden Desinfektionsmittel.
 
 <sup>3</sup> Der Kanton stellt die Desinfektionsmittel für die amtlich angeordneten Desinfektionen zur Verfügung.
 
-<sup>4</sup> Die Tierhalter haben nach Anordnung des amtlichen Tierarztes oder Bieneninspektors die Reinigung und Desinfektion vorzunehmen und ihr Personal sowie das vorhandene Material zur Verfügung zu stellen. Sofern nicht genügend Personal zur Verfügung steht, hat das zuständige Gemeinwesen für das notwendige Hilfspersonal zu sorgen.[^268]
+<sup>4</sup> Die Tierhalter haben nach Anordnung des amtlichen Tierarztes oder Bieneninspektors die Reinigung und Desinfektion vorzunehmen und ihr Personal sowie das vorhandene Material zur Verfügung zu stellen. Sofern nicht genügend Personal zur Verfügung steht, hat das zuständige Gemeinwesen für das notwendige Hilfspersonal zu sorgen.[^304]
 
 <sup>5</sup> Die Kantone können namentlich im Fall von hochansteckenden Seuchen spezialisierte Unternehmen mit der Reinigung und Desinfektion beauftragen und die Tierhalter an den Kosten beteiligen.
 
@@ -1338,20 +1408,20 @@ Der Warenverkehr wird wie folgt eingeschränkt:
 |  | Franken |
 |---|---|
 | a. Pferde | 8000.– |
-| b.[^269] Haustiere der Rindergattung, Büffel und Bisons | 6000.– |
-| c.[^270] Schafe | 1600.– |
-| d.[^271] Ziegen | 1200.– |
-| e.[^272] Schweine | 1600.– |
-| [tab]e<sup>bis</sup>.[^273] in Gehegen gehaltenes Wild der Ordnung Paarhufer | 1500.– |
-| [tab]e<sup>ter</sup>.[^274] Neuweltkameliden | 8000.– |
+| b.[^305] Haustiere der Rindergattung, Büffel und Bisons | 6000.– |
+| c.[^306] Schafe | 1600.– |
+| d.[^307] Ziegen | 1200.– |
+| e.[^308] Schweine | 1600.– |
+| [tab]e<sup>bis</sup>.[^309] in Gehegen gehaltenes Wild der Ordnung Paarhufer | 1500.– |
+| [tab]e<sup>ter</sup>.[^310] Neuweltkameliden | 8000.– |
 | f. Geflügel (exkl. Truthühner) | 35.– |
 | g. Truthühner | 50.– |
 | h. Kaninchen | 30.– |
-| i.[^275] Bienenvolk | 170.– |
-| k.[^276] Speisefische | 5.–pro kg |
-| l.[^277] Besatzfische | 20.–<br>per kg |
+| i.[^311] Bienenvolk | 170.– |
+| k.[^312] Speisefische | 5.–pro kg |
+| l.[^313] Besatzfische | 20.–<br>per kg |
 
-<sup>4</sup> Das EDI[^278] kann die Höchstansätze je nach Marktlage um 20 Prozent erhöhen oder herabsetzen.
+<sup>4</sup> Das EDI[^314] kann die Höchstansätze je nach Marktlage um 20 Prozent erhöhen oder herabsetzen.
 
 ###### Art. 76 Zusätzliche Leistungen
 
@@ -1361,9 +1431,9 @@ Viehversicherungskassen sowie weitere öffentliche oder private Versicherungsein
 - b. für Verluste von Tieren, für die Bund und Kantone nach Artikel 34 Absatz 2 TSG keine Entschädigung leisten;
 - c. für Verluste von Tieren im Zusammenhang mit Seuchen, für die diese Verordnung keinen Anspruch auf Entschädigung vorsieht.
 
-### 6. Abschnitt:[^279] Nationales Überwachungsprogramm
+### 6. Abschnitt:[^315] Nationales Überwachungsprogramm
 
-###### Art. 76a
+###### Art. 76a Gegenstand und Anforderungen[^316]
 
 <sup>1</sup> Der Tierbestand wird mit einem nationalen Überwachungsprogramm überwacht.
 
@@ -1382,6 +1452,14 @@ Das BLV bestimmt nach Anhören der Kantonstierärzte:
 
 <sup>4</sup> Es ordnet nach Absprache mit den Kantonstierärzten die weiteren Untersuchungen an, wenn im Rahmen des Überwachungsprogramms verseuchte Bestände festgestellt wurden.
 
+###### Art. 76b[^317] Abgeltung
+
+<sup>1</sup> Die Abgeltung der einzelnen Kantone für das nationale Überwachungsprogramm nach Artikel 57*a* TSG bemisst sich nach der Grösse des Viehbestandes und der Anzahl der vom Überwachungsprogramm betroffenen Betriebe.
+
+<sup>2</sup> Das BLV überträgt die Abgeltung einer externen Verrechnungsstelle. Diese bezahlt damit die Rechnungen für die Entnahme und die Untersuchung derjenigen Proben, die an einer zentralen Stelle aus Beständen von mehreren Kantonen entnommen werden. Allfällige ausstehende Beträge werden ebenfalls gemäss Verteilschlüssel nach Absatz 1 von den einzelnen Kantonen eingefordert.
+
+<sup>3</sup> Das BLV beaufsichtigt die Tätigkeiten der externen Verrechnungsstelle.
+
 ## 2. Kapitel: Hochansteckende Seuchen
 
 ### 1. Abschnitt: Gemeinsame Bestimmungen
@@ -1396,15 +1474,20 @@ Die Bestimmungen dieses Abschnitts finden Anwendung, soweit für die einzelnen S
 
 <sup>2</sup> Gesperrten Beständen sowie solchen in der Schutz- und Überwachungszone (Art. 88) wird die amtliche Anerkennung bis zur Aufhebung der Zonen entzogen.
 
-###### Art. 79[^280] Koordination und Beraterstab
+###### Art. 79[^318] Koordination und Beraterstab
 
 Das BLV koordiniert die Massnahmen zur Bekämpfung von hochansteckenden Seuchen. Zu diesem Zweck sowie zu seiner Beratung kann es im Seuchenfall einen Beraterstab einberufen, der sich aus Vertretern der Kantonstierärzte, der Wirtschaft und der Wissenschaft zusammensetzt.
 
-###### Art. 80 Diagnostik
+###### Art. 80[^319] Diagnostik
 
-<sup>1</sup> Für die Diagnostik hochansteckender Seuchen ist das IVI als nationales Referenz- und Untersuchungslaboratorium zuständig.
+<sup>1</sup>
 
-<sup>2</sup> Es ist befugt, Untersuchungen in anderen Laboratorien durchführen zu lassen.
+Als nationale Referenz- und Untersuchungslaboratorien für die Diagnostik hochansteckender Tierseuchen, mit Ausnahme der Seuchen der Wassertiere, sind zuständig:
+
+- a. das IVI für viral bedingte Tierseuchen;
+- b. das Zentrum für Zoonosen, bakterielle Tierkrankheiten und Antibiotikaresistenz für bakteriell bedingte Tierseuchen.
+
+<sup>2</sup> Sie sind befugt, Untersuchungen in anderen Laboratorien durchführen zu lassen.
 
 ###### Art. 81 Impfungen
 
@@ -1422,29 +1505,39 @@ Tierärzte und Untersuchungslaboratorien, die Verdacht auf das Vorliegen einer h
 
 ###### Art. 84 Massnahmen nach amtlicher Bestätigung des Verdachtsfalls
 
-<sup>1</sup> Der Kantonstierarzt gibt die Daten der ansteckungsverdächtigen Tiere und die Fälle, bei denen der Verdacht aufgrund der amtstierärztlichen Abklärung bestätigt wurde, unverzüglich in ASAN ein. Das BLV kann Weisungen über Form, Inhalt und Fristen der Eingabe erlassen.[^281]
+<sup>1</sup> Der Kantonstierarzt gibt die Daten der ansteckungsverdächtigen Tiere und die Fälle, bei denen der Verdacht aufgrund der amtstierärztlichen Abklärung bestätigt wurde, unverzüglich in ASAN ein. Das BLV kann Weisungen über Form, Inhalt und Fristen der Eingabe erlassen.[^320]
 
 <sup>2</sup>
 
 Er ordnet zudem folgende Massnahmen an:
 
-- a. die einfache Sperre 2. Grades über den Bestand[^282];
+- a.[^321] die verschärfte Sperre über den Bestand;
 - b. das Anbringen der gelben Anschläge (Art. 87 Abs. 3 Bst. a);
-- c. weitere Untersuchungen zur Abklärung des Seuchenverdachtes, nach Absprache mit dem IVI.
+- c.[^322] weitere Untersuchungen zur Abklärung des Seuchenverdachtes, nach Absprache mit dem zuständigen nationalen Referenzlaboratorium.
 
 ###### Art. 85 Seuchenfall
 
-<sup>1</sup> Im Seuchenfall verhängt der Kantonstierarzt über den verseuchten Bestand die einfache Sperre 2. Grades.
+<sup>1</sup> Im Seuchenfall verhängt der Kantonstierarzt über den verseuchten Bestand die verschärfte Sperre.[^323]
 
 <sup>2</sup>
 
 Er ordnet zudem folgende Massnahmen an:
 
 - a. das Anbringen der gelben Anschläge (Art. 87 Abs. 3 Bst. a);
-- b. die unverzügliche Tötung aller für die betreffende Seuche empfänglichen Tiere des Bestandes an Ort und Stelle und unter Aufsicht des amtlichen Tierarztes;
+- b. die unverzügliche Tötung aller für die betreffende Seuche empfänglichen Tiere des Bestandes[^324] an Ort und Stelle und unter Aufsicht des amtlichen Tierarztes;
 - c. die Entsorgung aller getöteten oder umgestandenen Tiere unter Aufsicht des amtlichen Tierarztes;
 - d. das Einsperren oder Töten kleiner Haustiere wie Hunde, Katzen, Geflügel und Kaninchen, wenn angenommen werden muss, dass sie die Seuche verbreiten könnten;
 - e. die Vordesinfektion, Reinigung, Desinfektion und Entwesung.
+
+<sup>2bis</sup> Bei Wassertieren kann er abweichend von Absatz 2 Buchstabe b unter gleichzeitiger Anordnung der erforderlichen sichernden Massnahmen die Schlachtung erlauben.[^325]
+
+<sup>2ter</sup>
+
+In Abweichung von Absatz 2 Buchstabe b kann der Kantonstierarzt in Absprache mit dem BLV auf die Tötung folgender Tiere verzichten, sofern davon ausgegangen werden kann, dass die getroffenen Massnahmen die Ausbreitung der Seuche auf andere Tiere verhindern werden:
+
+- a. Tiere seltener oder geschützter Arten;
+- b. Tiere, die zu wissenschaftlichen Zwecken gehalten werden;
+- c. Tiere, die einen besonderen genetischen Wert haben.[^326]
 
 <sup>3</sup> Der Kantonstierarzt dehnt in Absprache mit dem BLV die Massnahmen nach den Absätzen 1 und 2 auf Bestände aus, die aufgrund ihres Standorts der Ansteckung unmittelbar ausgesetzt sind.
 
@@ -1453,6 +1546,8 @@ Er ordnet zudem folgende Massnahmen an:
 <sup>1</sup> Der Kantonstierarzt trifft Abklärungen zum mutmasslichen Zeitpunkt der Infektion, zur Infektionsquelle und zu möglichen Verschleppungen des Seuchenerregers durch den Tier‑, Waren- und Personenverkehr.
 
 <sup>2</sup> Er ermittelt ansteckungsverdächtige Tiere und verhängt über die Bestände, in denen sich solche Tiere befinden, die Massnahmen nach Artikel 84.
+
+<sup>2bis</sup> Die verschärfte Sperre nach Artikel 84 Absatz 2 Buchstabe a kann nach fünf Tagen in eine einfache Sperre 2. Grades umgewandelt werden, wenn keine klinischen Symptome erkennbar sind.[^327]
 
 <sup>3</sup> Die Kantonstierärzte und das BLV informieren einander laufend über die durchgeführten Erhebungen und die getroffenen Massnahmen.
 
@@ -1471,11 +1566,19 @@ Entsprechend den Musterformularen des BLV sind die folgenden Anschläge zu verwe
 
 ###### Art. 88 Schutz- und Überwachungszonen
 
-<sup>1</sup> Wird eine hochansteckende Seuche festgestellt, so ordnet der Kantonstierarzt Schutz- und Überwachungszonen an. Deren Umfang wird vom BLV nach Anhören des Kantonstierarztes festgelegt. In diesen Zonen ist der Tier-, Waren- und Personenverkehr zur Verhinderung der Seuchenverschleppung eingeschränkt.[^283]
+<sup>1</sup> Wird eine hochansteckende Seuche festgestellt, so ordnet der Kantonstierarzt Schutz- und Überwachungszonen an. Deren Umfang wird vom BLV nach Anhören des Kantonstierarztes festgelegt. In diesen Zonen ist der Tier-, Waren- und Personenverkehr zur Verhinderung der Seuchenverschleppung eingeschränkt.[^328]
 
 <sup>2</sup> Die Schutzzone erfasst in der Regel ein Gebiet im Umkreis von 3 km vom verseuchten Bestand, die Überwachungszone ein solches im Umkreis von 10 km. Bei der Abgrenzung der Zonen sind natürliche Grenzen, Kontrollmöglichkeiten, Hauptstrassen, vorhandene Schlachtbetriebe und mögliche Übertragungswege zu berücksichtigen.
 
 <sup>3</sup> Das BLV entscheidet, ob im Falle eines Seuchenausbruches bei eingeführten, unter Quarantäne stehenden Tieren oder in einer nicht-landwirtschaftlichen Tierhaltung oder bei Wildtieren darauf verzichtet werden kann, Schutz- und Überwachungszonen festzulegen.
+
+###### Art. 88a[^329] Zwischenzone
+
+<sup>1</sup> Der Kantonstierarzt kann eine oder mehrere Zwischenzonen um die Überwachungszone anordnen, wenn dies zur Verhinderung der Weiterverbreitung der Seuche oder aufgrund internationaler Anforderungen an den Handel mit Tieren und Tierprodukten erforderlich ist.
+
+<sup>2</sup> Das BLV legt nach Anhören des Kantonstierarztes die Zwischenzonen fest. Es richtet sich dabei nach dem Risiko der Ausbreitung der Tierseuche auf natürlichem Weg oder durch den Menschen.
+
+<sup>3</sup> In den Zwischenzonen gelten höchstens die Massnahmen, die in der Überwachungszone angeordnet werden. Der Kantonstierarzt kann unter gleichzeitiger Anordnung der erforderlichen sichernden Massnahmen Ausnahmen gewähren.
 
 ###### Art. 89 Massnahmen in den Schutz- und Überwachungszonen
 
@@ -1483,7 +1586,7 @@ Entsprechend den Musterformularen des BLV sind die folgenden Anschläge zu verwe
 
 Der Kantonstierarzt sorgt für:
 
-- a. die unverzügliche Anwendung der Massnahmen betreffend den Personen- und Tierverkehr (Art. 90–93);
+- a.[^330] die unverzügliche Anwendung der Massnahmen betreffend den Tier-, Waren- und Personenverkehr (Art. 90–93);
 - b. das Anbringen der roten Anschläge (Art. 87 Abs. 3 Bst. b);
 - c. die Erhebung der Proben und die tierärztliche Untersuchung der Bestände, in denen Tiere der empfänglichen Arten gehalten werden;
 - d. die Führung der Tierbestandeskontrolle durch die Tierhalter; und
@@ -1503,9 +1606,13 @@ Der Kantonstierarzt sorgt für:
 
 <sup>5</sup> Der Tierhalter meldet dem amtlichen Tierarzt, wenn in seinem Bestand Tiere verendet sind oder getötet wurden. Dieser bestimmt, ob die Tierkörper zu untersuchen sind. Müssen die Tierkörper ausserhalb der Schutzzone entsorgt oder untersucht werden, ordnet er die sichernden Massnahmen an.
 
+###### Art. 90a[^331] Warenverkehr in der Schutzzone
+
+Lebensmittel tierischer Herkunft, die in der Schutzzone produziert werden, andere landwirtschaftliche Produkte sowie Gegenstände, welche die Seuche übertragen können, dürfen nicht aus der Schutzzone verbracht werden. Der Kantonstierarzt kann unter gleichzeitiger Anordnung der erforderlichen sichernden Massnahmen Ausnahmen gewähren.
+
 ###### Art. 91 Personenverkehr in der Schutzzone
 
-<sup>1</sup> Der Zutritt zu den Stallungen, in denen Tiere der empfänglichen Arten gehalten werden, ist nur den seuchenpolizeilichen Organen, den Tierärzten für kurative Tätigkeiten und den mit der Wartung betrauten Personen gestattet. Insbesondere ist fremden Personen der Zutritt zur Durchführung der künstlichen Besamung, der Klauenpflege und des Viehhandels untersagt.[^284]
+<sup>1</sup> Der Zutritt zu den Stallungen, in denen Tiere der empfänglichen Arten gehalten werden, ist nur den seuchenpolizeilichen Organen, den Tierärzten für kurative Tätigkeiten und den mit der Wartung betrauten Personen gestattet. Insbesondere ist fremden Personen der Zutritt zur Durchführung der künstlichen Besamung, der Klauenpflege und des Viehhandels untersagt.[^332]
 
 <sup>2</sup> Bleibt die Schutzzone länger als 21 Tage bestehen, kann der Kantonstierarzt zur Durchführung der künstlichen Besamung Erleichterungen gewähren.
 
@@ -1519,14 +1626,14 @@ Der Kantonstierarzt sorgt für:
 
 Tiere der empfänglichen Arten dürfen die Überwachungszone nicht verlassen. Der amtliche Tierarzt kann ausnahmsweise gestatten, dass:
 
-- a. verendete oder getötete Tiere zur Entsorgung oder ins IVI zur Untersuchung verbracht werden;
+- a.[^333] verendete oder getötete Tiere zur Untersuchung in das zuständige nationale Referenzlaboratorium oder zur Entsorgung verbracht werden;
 - b. Tiere direkt zur Schlachtung verbracht werden, wenn während 15 Tagen seit der Anordnung der Überwachungszone kein neuer Seuchenfall mehr aufgetreten ist.
 
 <sup>3</sup> Tiere dürfen in jedem Fall erst dann aus dem Bestand verbracht werden, wenn der amtliche Tierarzt alle Tiere der empfänglichen Arten im Bestand untersucht hat.
 
 <sup>4</sup> Die Durchführung von Viehmärkten, Viehausstellungen und ähnlichen Veranstaltungen mit Tieren der empfänglichen Arten sowie das Treiben von Wanderschafherden sind verboten. Das BLV kann dieses Verbot für grössere Gebiete oder landesweit anordnen.
 
-<sup>5–6</sup> …[^285]
+<sup>5–6</sup> …[^334]
 
 ###### Art. 93 Schlachtung
 
@@ -1537,11 +1644,11 @@ Für die Schlachtung von Tieren aus der Schutz- und Überwachungszone gelten fol
 - a. Der amtliche Tierarzt informiert den amtlichen Tierarzt des Schlachtbetriebs über die bevorstehende Anlieferung von Tieren aus der Schutzzone.
 - b. Der amtliche Tierarzt untersucht die Tiere bei der Schlachttier- und Fleischuntersuchung insbesondere auf Anzeichen der Seuche.
 
-<sup>2</sup> Verseuchte Tiere dürfen nicht geschlachtet werden. Verdächtige Tiere dürfen nur mit Genehmigung des Kantonstierarztes und unter sichernden Bedingungen geschlachtet werden. Die Schlachttierkörper und die entsprechenden Schlachterzeugnisse sind so lange zu beschlagnahmen, bis ein negatives Untersuchungsergebnis vorliegt.[^286]
+<sup>2</sup> Verseuchte Tiere dürfen nicht geschlachtet werden. Verdächtige Tiere dürfen nur mit Genehmigung des Kantonstierarztes und unter gleichzeitiger Anordnung der erforderlichen sichernden Massnahmen geschlachtet werden. Die Schlachttierkörper und die entsprechenden Schlachterzeugnisse sind so lange zu beschlagnahmen, bis ein negatives Untersuchungsergebnis vorliegt.[^335]
 
 <sup>3</sup> Besteht in einem Schlachtbetrieb Verdacht auf eine hochansteckende Seuche oder wird eine solche festgestellt, ist die Anlage bis zum Erlass weiterer Anordnungen des Kantonstierarztes unverzüglich für jeglichen Personen‑, Tier- und Warenverkehr zu sperren.
 
-<sup>4</sup> Das BLV erlässt Vorschriften technischer Art über die Notfallplanung und das Vorgehen bei hochansteckenden Seuchen in Schlachtbetrieben.[^287]
+<sup>4</sup> Das BLV erlässt Vorschriften technischer Art über die Notfallplanung und das Vorgehen bei hochansteckenden Seuchen in Schlachtbetrieben.[^336]
 
 ###### Art. 94 Aufhebung der Sperrmassnahmen
 
@@ -1553,7 +1660,11 @@ Für die Schlachtung von Tieren aus der Schutz- und Überwachungszone gelten fol
 
 <sup>4</sup> Die in der Schutzzone getroffenen Massnahmen dürfen frühestens nach Ablauf einer Inkubationszeit, gemessen ab dem Zeitpunkt der Ausmerzung aller Tiere der empfänglichen Arten des letzten verseuchten Bestandes, aufgehoben werden. Voraussetzung ist ein negatives Resultat der Untersuchungen nach Artikel 89 Absatz 1 Buchstabe c. Nach Aufhebung der Schutzzone gelangen die für die Überwachungszone geltenden Massnahmen zur Anwendung.
 
-<sup>5</sup> Die Massnahmen in der Überwachungszone dürfen frühestens aufgehoben werden, wenn die Massnahmen in der betroffenen Schutzzone ebenfalls aufgehoben werden können.
+<sup>5</sup> Die Massnahmen in der Überwachungszone und in den Zwischenzonen dürfen frühestens aufgehoben werden, wenn die Massnahmen in der betroffenen Schutzzone ebenfalls aufgehoben werden können.[^337]
+
+###### Art. 94a[^338] Wiederbesetzung
+
+Nach der Wiederbesetzung wird der Betrieb während 30 Tagen behördlich überwacht. Nach diesem Zeitraum werden eine klinische Untersuchung und eine repräsentative Probenahme der Tiere gemäss den Vorgaben des zuständigen nationalen Referenzlaboratoriums durchgeführt.
 
 ###### Art. 95 Regelung besonderer Fälle
 
@@ -1561,7 +1672,7 @@ Das BLV ist ermächtigt, auf Antrag des Kantonstierarztes, sofern es die Seuchen
 
 - a. den Umfang der Schutz- und Überwachungszonen zu reduzieren (Art. 88 Abs. 1 und 2);
 - b. die Sömmerung und Winterung in Schutz- und Überwachungszonen zu gestatten (Art. 90 und 92);
-- c.[^288] …
+- c.[^339] …
 - d. die Schlachtung unverdächtiger Tiere ausserhalb der Schutz- und Überwachungszonen zu gestatten, wenn diese seit mehr als 21 Tagen bestehen (Art. 90 und 92).
 
 ###### Art. 96 Notsituationen
@@ -1571,7 +1682,7 @@ In Notsituationen kann das EDI:
 - a. die Schlachtung verseuchter Bestände anordnen; die Anforderungen an Transportmittel und Schlachtbetriebe sowie die Massnahmen zur Behandlung und Verwertung des Fleisches richten sich nach den Weisungen des BLV;
 - b. die Impfung anordnen; die Art und die Anwendung des Impfstoffes sowie die Markierung der geimpften Tiere werden vom BLV bestimmt.
 
-###### Art. 97[^289] Notfalldokumentation und Ausrüstungsvorschriften
+###### Art. 97[^340] Notfalldokumentation und Ausrüstungsvorschriften
 
 <sup>1</sup> Das BLV verfasst für die seuchenpolizeilichen Organe eine Notfalldokumentation zur Bekämpfung der einzelnen Seuchen und passt sie laufend den neuen Erkenntnissen an.
 
@@ -1583,7 +1694,7 @@ In Notsituationen kann das EDI:
 
 <sup>2</sup> Der Kanton schätzt die Tiere, die im Zusammenhang mit einer hochansteckenden Seuche umgestanden sind oder ausgemerzt werden müssen. Er hört dabei die Eigentümer der Tiere an. Das Protokoll der Schätzung ist dem BLV mit allen Belegen innert zehn Tagen zu übermitteln.
 
-<sup>3</sup> Das BLV trifft den Schätzungsentscheid und legt darin die Höhe der Entschädigung fest. Der Entscheid wird dem Eigentümer der Tiere direkt zugestellt. …[^290]
+<sup>3</sup> Das BLV trifft den Schätzungsentscheid und legt darin die Höhe der Entschädigung fest. Der Entscheid wird dem Eigentümer der Tiere direkt zugestellt. …[^341]
 
 <sup>4</sup> Zu Unrecht gewährte Entschädigungen sind vom BLV zurückzufordern. Werden dadurch ungebührliche Härtefälle geschaffen, so kann es auf die Rückforderung ganz oder teilweise verzichten.
 
@@ -1591,50 +1702,38 @@ In Notsituationen kann das EDI:
 
 ###### Art. 99 Allgemeines
 
-<sup>1</sup> Als empfänglich für die Maul- und Klauenseuche gelten alle Paarhufer.[^291]
+<sup>1</sup> Als empfänglich für die Maul- und Klauenseuche gelten alle Paarhufer und Rüsseltiere.[^342]
 
 <sup>2</sup> Die Inkubationszeit beträgt 21 Tage.
 
-###### Art. 100[^292] Sperrmassnahmen
-
-<sup>1</sup> In Abweichung von den Artikeln 84 und 85 verhängt der Kantonstierarzt die verschärfte Sperre (Art. 71) über verdächtige, ansteckungsverdächtige und verseuchte Bestände.
-
-<sup>2</sup>
-
-Als ansteckungsverdächtig gelten namentlich:
-
-- a. Bestände mit Tieren, die während der Inkubationszeit in direktem Kontakt mit empfänglichen Tieren eines verseuchten Bestandes waren;
-- b. Bestände, die mutmasslich verseuchte Nebenprodukte aus der Milchverarbeitung verfüttert haben;
-- c. Bestände mit Mitarbeitern, die während der Inkubationszeit in verseuchten Beständen gearbeitet haben.
-
-<sup>3</sup> Die verschärfte Sperre über ansteckungsverdächtige Bestände kann nach fünf Tagen in eine einfache Sperre 2. Grades umgewandelt werden, wenn keine klinischen Symptome erkennbar sind.
+###### Art. 100[^343]
 
 ###### Art. 101 Milch, Milchprodukte und Fleisch aus gesperrten Beständen
 
 <sup>1</sup>
 
-Der Kantonstierarzt kann die Ablieferung von Milch aus gesperrten Beständen (Art. 100) unter sichernden Bedingungen und seuchenpolizeilicher Aufsicht gestatten, sofern die Milch auf direktem Weg:
+Der Kantonstierarzt kann die Ablieferung von Milch aus gesperrten Beständen unter Anordnung der erforderlichen sichernden Massnahmen und unter seuchenpolizeilicher Aufsicht gestatten, sofern die Milch auf direktem Weg:[^344]
 
-- a.[^293] in eine Milchannahmestelle gebracht wird, wo sie vor der Verarbeitung oder der Abgabe nach den vom EDI gestützt auf Artikel 10 Absatz 4 LGV[^294] erlassenen Bestimmungen pasteurisiert wird;
-- b. in eine Anlage gebracht wird, wo sie als tierisches Nebenprodukt der Kategorie 2 nach Artikel 6 VTNP[^295] entsorgt wird.[^296]
+- a.[^345] in eine Milchannahmestelle gebracht wird, wo sie vor der Verarbeitung oder der Abgabe nach den vom EDI gestützt auf Artikel 10 Absatz 4 LGV[^346] erlassenen Bestimmungen pasteurisiert wird;
+- b. in eine Anlage gebracht wird, wo sie als tierisches Nebenprodukt der Kategorie 2 nach Artikel 6 VTNP[^347] entsorgt wird.[^348]
 
 <sup>2</sup>
 
 Der Kantonstierarzt sorgt dafür, dass:
 
 - a. verseuchte Räume und Einrichtungen von Milchannahmestellen, in die während der Zeit zwischen der mutmasslichen Einschleppung der Seuche in den Bestand bis zur Verhängung der Sperrmassnahmen Milch abgeliefert wurde, unverzüglich gereinigt und desinfiziert werden;
-- b. Milchprodukte, die mit mutmasslich verseuchter Milch hergestellt wurden, als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^297].[^298] entsorgt oder in einer Weise verwertet werden, die geeignet ist, eine Seuchenverschleppung zu verhindern;
+- b. Milchprodukte, die mit mutmasslich verseuchter Milch hergestellt wurden, als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^349].[^350] entsorgt oder in einer Weise verwertet werden, die geeignet ist, eine Seuchenverschleppung zu verhindern;
 - c. Fleisch, das von Klauentieren eines verseuchten Bestandes stammt und in der Zeit zwischen der mutmasslichen Einschleppung der Seuche in den Bestand und der Verhängung der Sperrmassnahmen gewonnen wurde, soweit wie möglich ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP entsorgt wird.
 
-<sup>2bis</sup> Er informiert den Kantonschemiker über die Anordnung von Massnahmen nach den Absätzen 1 Buchstabe a und 2 Buchstaben b und c.[^299]
+<sup>2bis</sup> Er informiert den Kantonschemiker über die Anordnung von Massnahmen nach den Absätzen 1 Buchstabe a und 2 Buchstaben b und c.[^351]
 
-<sup>3</sup> Das BLV erlässt Vorschriften technischer Art über die Ablieferung von Milch aus gesperrten Beständen.[^300]
+<sup>3</sup> Das BLV erlässt Vorschriften technischer Art über die Ablieferung von Milch aus gesperrten Beständen.[^352]
 
-###### Art. 102[^301] Tier- und Warenverkehr in den Schutz- und Überwachungszonen
+###### Art. 102[^353] Tier- und Warenverkehr in den Schutz- und Überwachungszonen
 
 <sup>1</sup> In Abweichung von Artikel 90 Absätze 2 und 3 dürfen in den Schutzzonen Tiere erst 15 Tage nach dem letzten Seuchenfall geweidet oder zur Schlachtung abgegeben werden.
 
-<sup>1bis</sup> Unpasteurisierte Milch darf nur aus den Schutz- und Überwachungszonen verbracht werden, wenn sie auf direktem Weg und mit Genehmigung des Kantonstierarztes in einen Betrieb verbracht wird, in dem sie nach den vom EDI gestützt auf Artikel 10 Absatz 4 LGV[^302] erlassenen Bestimmungen pasteurisiert wird. Milch aus der Schutzzone darf nicht umgeladen werden und muss direkt nach der Milchsammlung bei der ersten Milchannahmestelle pasteurisiert werden.[^303]
+<sup>1bis</sup> Unpasteurisierte Milch darf nur aus den Schutz- und Überwachungszonen verbracht werden, wenn sie auf direktem Weg und mit Genehmigung des Kantonstierarztes in einen Betrieb verbracht wird, in dem sie nach den vom EDI gestützt auf Artikel 10 Absatz 4 LGV[^354] erlassenen Bestimmungen pasteurisiert wird. Milch aus der Schutzzone darf nicht umgeladen werden und muss direkt nach der Milchsammlung bei der ersten Milchannahmestelle pasteurisiert werden.[^355]
 
 <sup>1ter</sup>
 
@@ -1643,13 +1742,13 @@ Der Kantonstierarzt kann für die Schutz- und Überwachungszonen folgende Massna
 - a. ein Verbot der Abgabe von Milch durch die Betriebe an eine Milchannahmestelle oder direkt ab dem Betrieb;
 - b. das Einsammeln der Milch bei den Betrieben durch von ihm bestimmte Unternehmen entlang der von ihm bestimmten Routen;
 - c. den Ausschluss gewisser Betriebe von der Milchsammlung nach Buchstabe b aufgrund von logistischen, geografischen oder strukturellen Gegebenheiten;
-- d. den Wegfall der Milchprüfung nach der Milchprüfungsverordnung vom 20. Oktober 2010[^304].[^305]
+- d. den Wegfall der Milchprüfung nach der Milchprüfungsverordnung vom 20. Oktober 2010[^356].[^357]
 
-<sup>1quater</sup> Er kann Bedingungen für die Annahme und die Verarbeitung der Milch festlegen. Den Betrieben nach Absatz 1<sup>ter</sup> Buchstabe c kann er eine Ausnahmebewilligung für die Milchabgabe an bestimmten Milchannahmestellen erteilen.[^306]
+<sup>1quater</sup> Er kann Bedingungen für die Annahme und die Verarbeitung der Milch festlegen. Den Betrieben nach Absatz 1<sup>ter</sup> Buchstabe c kann er eine Ausnahmebewilligung für die Milchabgabe an bestimmten Milchannahmestellen erteilen.[^358]
 
-<sup>1quinquies</sup> In den Überwachungszonen kann er zusätzlich die Milchannahmestellen bestimmen, an denen die Milchproduzenten ihre Milch direkt abgeben dürfen, und die für die Abgabe erforderlichen Bedingungen festlegen.[^307]
+<sup>1quinquies</sup> In den Überwachungszonen kann er zusätzlich die Milchannahmestellen bestimmen, an denen die Milchproduzenten ihre Milch direkt abgeben dürfen, und die für die Abgabe erforderlichen Bedingungen festlegen.[^359]
 
-<sup>2</sup> Er informiert den Kantonschemiker über die Anordnung von Massnahmen nach den Absätzen 1<sup>ter</sup> Buchstabe a und 1<sup>quater</sup> sowie über Genehmigungen nach Absatz 1<sup>bis</sup>.[^308]
+<sup>2</sup> Er informiert den Kantonschemiker über die Anordnung von Massnahmen nach den Absätzen 1<sup>ter</sup> Buchstabe a und 1<sup>quater</sup> sowie über Genehmigungen nach Absatz 1<sup>bis</sup>.[^360]
 
 <sup>3</sup> Das BLV erlässt Vorschriften technischer Art über die Ablieferung von Milch aus Beständen in den Schutz- und Überwachungszonen.
 
@@ -1657,29 +1756,65 @@ Der Kantonstierarzt kann für die Schutz- und Überwachungszonen folgende Massna
 
 <sup>5</sup> In der Schutzzone dürfen Mist und Jauche nur mit Genehmigung des Kantonstierarztes ausgebracht werden.
 
-###### Art. 103[^309] Aufhebung der Sperrmassnahmen
+###### Art. 103[^361] Aufhebung der Sperrmassnahmen
 
 <sup>1</sup> In Abweichung von Artikel 94 Absatz 2 kann der Kantonstierarzt die Sperre über ansteckungsverdächtige Rinderbestände nach Rücksprache mit dem BLV frühestens nach 10 Tagen aufheben, wenn sowohl die klinische Untersuchung aller empfänglichen Tiere des Bestandes als auch die Blutserologie und der Virus-Genom-Nachweis der ansteckungsverdächtigen Tiere einen negativen Befund ergeben haben.
 
 <sup>2</sup> Die verschärfte Sperre über den verseuchten Bestand wird nach Ausmerzung aller Tiere der empfänglichen Arten und erfolgter Reinigung und Desinfektion in eine einfache Sperre 2. Grades umgewandelt. Diese wird frühestens 21 Tage nach erfolgter Desinfektion aufgehoben. Nach Ablauf dieser Frist unterliegt der Bestand den Einschränkungen derjenigen Zone, in der er sich befindet.
 
-### 3. Abschnitt: …
+### 3. Abschnitt:[^362] Lungenseuche der Ziegen
 
-###### Art. 104 und 105[^310]
+###### Art. 104
+
+<sup>1</sup> Als empfänglich für die Lungenseuche der Ziegen gelten Schafe, Ziegen und Gazellen.
+
+<sup>2</sup> Die Inkubationszeit beträgt 45 Tage.
+
+<sup>3</sup> Die Schutzzone erfasst abweichend von Artikel 88 Absatz 2 nur den verseuchten Bestand, die Überwachungszone ein Gebiet im Umkreis von 3 km um den verseuchten Bestand.
+
+### 3a. Abschnitt: Rotz[^363]
+
+###### Art. 105[^364] Geltungsbereich und Diagnose
+
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung von Rotz bei Pferden, Eseln und Zebras sowie bei Kreuzungen zwischen diesen.
+
+<sup>2</sup> Das BLV bestimmt die Untersuchungsmethoden zum Nachweis von Rotz. Es berücksichtigt dabei die vom Internationalen Tierseuchenamt anerkannten Untersuchungsmethoden.
+
+<sup>3</sup> Die Inkubationszeit beträgt 180 Tage.
+
+###### Art. 105a[^365] Meldepflicht
+
+Der Kantonstierarzt meldet jeden Ausbruch von Rotz dem Kantonsarzt.
+
+###### Art. 105b[^366] Verdachts- und Seuchenfall
+
+<sup>1</sup> Liegt ein Verdacht auf Rotz vor, so ordnet der Kantonstierarzt, abweichend von Artikel 84, bis zur Widerlegung des Verdachts die einfache Sperre 1. Grades über den seuchen- oder ansteckungsverdächtigen Bestand an.
+
+<sup>2</sup>
+
+Im Seuchenfall ordnet der Kantonstierarzt einzig an:
+
+- a. die einfache Sperre 1. Grades über den verseuchten Bestand;
+- b. die epidemiologische Abklärung;
+- c. die Tötung und Entsorgung der verseuchten Tiere;
+- d. die Untersuchung der zur Schlachtung bestimmten Tiere des gesperrten Bestandes;
+- e. die Reinigung und Desinfektion der Stallungen.
+
+<sup>3</sup> Die Sperre wird aufgehoben, wenn die Untersuchung der verbleibenden Tiere den Nachweis erbracht hat, dass diese frei von Seuchenerregern sind.
 
 ### 4. Abschnitt: Lungenseuche der Rinder
 
 ###### Art. 106 Allgemeines
 
-<sup>1</sup> Als empfänglich für die Lungenseuche der Rinder gelten alle Tiere der Rindergattung.
+<sup>1</sup> Als empfänglich für die Lungenseuche der Rinder gelten alle Tiere der Rindergattung, Büffel und Bisons.[^367]
 
-<sup>2</sup> Die Inkubationszeit beträgt 180 Tage.
+<sup>2</sup> Die Inkubationszeit beträgt 45 Tage.[^368]
 
 <sup>3</sup> Zur Feststellung der Lungenseuche dient der Nachweis von *Mycoplasma mycoides subsp. mycoides SC.*
 
-###### Art. 107 Überwachungszone
+###### Art. 107[^369] Überwachungszone
 
-Es werden keine Überwachungszonen festgelegt.
+Der Kantonstierarzt legt eine Überwachungszone im Umkreis von 3 km um den verseuchten Bestand fest.
 
 ###### Art. 108 Verdachtsfall
 
@@ -1693,7 +1828,7 @@ Es werden keine Überwachungszonen festgelegt.
 
 <sup>1</sup> Der Kantonstierarzt kann in Abweichung von Artikel 85 Absatz 2 Buchstabe b die unverzügliche Schlachtung der klinisch gesunden Tiere der Rindergattung anordnen.
 
-<sup>2</sup> Kopf und innere Organe der geschlachteten Tiere sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^311] zu entsorgen.
+<sup>2</sup> Kopf und innere Organe der geschlachteten Tiere sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^370] zu entsorgen.
 
 ###### Art. 110 Aufhebung der Sperrmassnahmen
 
@@ -1707,21 +1842,21 @@ Es werden keine Überwachungszonen festgelegt.
 
 Das BLV ordnet bei Feststellung von Lungenseuche die Erhebung und die Untersuchung einer repräsentativen Stichprobe an, damit die Seuchenlage gesamtschweizerisch erfasst werden kann.
 
-### 4a. Abschnitt:[^312] Dermatitis nodularis (Lumpy skin disease)[^313]
+### 4a. Abschnitt:[^371] Dermatitis nodularis (Lumpy skin disease)[^372]
 
-###### Art. 111a[^314] Allgemeines
+###### Art. 111a[^373] Allgemeines
 
-<sup>1</sup> Als empfänglich für die *Dermatitis nodularis* gelten alle Tiere der Rindergattung.
+<sup>1</sup> Als empfänglich für die *Dermatitis nodularis* gelten alle Tiere der Rindergattung, Büffel und Bisons.[^374]
 
 <sup>2</sup> *Dermatitis nodularis* liegt vor, wenn in einem Bestand mit empfänglichen Tieren bei mindestens einem Tier das *Dermatitis-nodularis*-Virus nachgewiesen wurde.
 
 <sup>3</sup> Die Inkubationszeit beträgt 28 Tage.
 
-###### Art. 111b[^315] Überwachung
+###### Art. 111b[^375] Überwachung
 
 Das BLV kann nach Anhören der Kantone ein Programm zur Überwachung der Bestände mit empfänglichen Tieren festlegen.
 
-###### Art. 111c[^316] Impfungen
+###### Art. 111c[^376] Impfungen
 
 <sup>1</sup> Abweichend von Artikel 81 ist die Impfung gegen *Dermatitis nodularis* zulässig bei empfänglichen Tieren, die für die Ausfuhr bestimmt sind. Für die Impfung muss eine Bewilligung des BLV vorliegen.
 
@@ -1734,23 +1869,25 @@ Bei Ausbruch oder drohendem Ausbruch der *Dermatitis nodularis* kann das BLV nac
 - a. die Gebiete, in denen die Impfung zugelassen oder vorgeschrieben ist;
 - b. Art und Einsatz der Impfstoffe.
 
-###### Art. 111d[^317] Verdachtsfall
+###### Art. 111d[^377] Verdachtsfall
 
-<sup>1</sup> Bei Seuchen- oder Ansteckungsverdacht auf *Dermatitis nodulari**s* ordnet der Kantonstierarzt die Untersuchung der betroffenen Tiere auf das *Dermatitis-nodula**ris*-Virus an.
+<sup>1</sup> Bei Seuchen- oder Ansteckungsverdacht auf *Dermatitis nodularis* ordnet der Kantonstierarzt die Untersuchung der betroffenen Tiere auf das *Dermatitis-nodula**ris*-Virus an.
 
 <sup>2</sup> Der Verdacht gilt als widerlegt, wenn kein Virus nachgewiesen wird.
 
 <sup>3</sup> Das BLV erlässt Vorschriften technischer Art über die Probenahme und die Untersuchung der Proben.
 
-###### Art. 111e[^318] Seuchenfall
+###### Art. 111e[^378] Seuchenfall
 
 <sup>1</sup> Bei Feststellung der *Dermatitis nodularis* kann der Kantonstierarzt abweichend von Artikel 85 Absatz 2 Buchstabe b anordnen, dass in Beständen, in denen eine Impfung nach Artikel 111*c* erfolgt ist, lediglich die verseuchten Tiere getötet werden.
 
+<sup>1bis</sup> Die Schutzzone erfasst abweichend von Artikel 88 Absatz 2 ein Gebiet im Umkreis von 20 km um den verseuchten Bestand, die Überwachungszone ein Gebiet im Umkreis von 50 km.[^379]
+
 <sup>2</sup> Das BLV kann anordnen, dass auf die Tötung und Entsorgung der Tiere aus verseuchten Beständen verzichtet wird, wenn dadurch die Ausbreitung der *Dermatitis nodularis* nicht verhindert werden kann.
 
-###### Art. 111f und 111g[^319]
+###### Art. 111f und 111g[^380]
 
-### 5. Abschnitt:[^320] Pferdepest
+### 5. Abschnitt:[^381] Pferdepest
 
 ###### Art. 112 Allgemeines
 
@@ -1758,7 +1895,7 @@ Bei Ausbruch oder drohendem Ausbruch der *Dermatitis nodularis* kann das BLV nac
 
 <sup>2</sup> Pferdepest liegt vor, wenn in einem Bestand mit empfänglichen Tieren bei mindestens einem Tier ein Pferdepest-Virus nachgewiesen wurde.
 
-<sup>3</sup> Die Inkubationszeit beträgt 40 Tage.
+<sup>3</sup> Die Inkubationszeit beträgt 14 Tage.[^382]
 
 ###### Art. 112a Überwachung
 
@@ -1777,7 +1914,7 @@ Das BLV kann nach Anhören der Kantone ein Programm festlegen:
 
 Der Kantonstierarzt verhängt bei Seuchen- oder Ansteckungsverdacht auf Pferdepest die einfache Sperre 1. Grades über den verdächtigen Bestand. Ausserdem ordnet er an:
 
-- a.[^321] die Untersuchung der betroffenen Tiere auf Pferdepest-Viren;
+- a.[^383] die Untersuchung der betroffenen Tiere auf Pferdepest-Viren;
 - b. Massnahmen zur Verminderung des Mückenbefalls.
 
 <sup>2</sup> Der Verdacht gilt als widerlegt, wenn keine Viren nachgewiesen werden.
@@ -1811,9 +1948,9 @@ Er hebt die Sperrmassnahmen auf, wenn alle empfänglichen Tiere des Bestandes:
 
 ###### Art. 112d Pferdepest-Zone
 
-<sup>1</sup> Die Pferdepest-Zone umfasst ein Gebiet im Umkreis von ungefähr 100 km um die verseuchten Bestände. Bei der Festlegung von Pferdepest-Zonen sind geografische Gegebenheiten, Kontrollmöglichkeiten und epidemiologische Erkenntnisse zu berücksichtigen.
+<sup>1</sup> Die Schutzzone erfasst abweichend von Artikel 88 Absatz 2 ein Gebiet im Umkreis von 100 km um den verseuchten Bestand, die Überwachungszone ein Gebiet im Umkreis von 150 km.[^384]
 
-<sup>2</sup> Das BLV legt den Umfang der Pferdepest-Zone nach Anhören der Kantone fest. Es hebt die Zone nach Anhören der Kantone auf, wenn während mindestens eines Jahres bei empfänglichen Tieren keine Pferdepest-Viren festgestellt wurden.
+<sup>2</sup> Das BLV hebt die Schutz- und Überwachungszone nach Anhören der Kantone auf, wenn während mindestens eines Jahres bei empfänglichen Tieren keine Pferdepest-Viren festgestellt wurden.[^385]
 
 <sup>3</sup> Das BLV legt fest, unter welchen Bedingungen empfängliche Tiere sowie deren Samen, Eizellen und Embryonen aus der Pferdepest-Zone verbracht werden dürfen.
 
@@ -1844,9 +1981,14 @@ Bei Ausbruch oder drohendem Ausbruch der Pferdepest in der Schweiz kann das BLV 
 
 ###### Art. 116 Allgemeines
 
-<sup>1</sup> Als empfänglich für die Afrikanische und die Klassische Schweinepest gelten alle Schweinearten, einschliesslich Wildschweine.
+<sup>1</sup>
 
-<sup>2</sup> Die Inkubationszeit beträgt 15 Tage.[^322]
+Als empfänglich für die Schweinepest gelten folgende Tierarten:
+
+- a. für die Afrikanische Schweinepest: alle Schweinegattungen, einschliesslich Wildschweine;
+- b. für die Klassische Schweinepest: alle Schweinegattungen, einschliesslich Wildschweine und Pekaris.[^386]
+
+<sup>2</sup> Die Inkubationszeit beträgt 15 Tage.[^387]
 
 <sup>3</sup> Die Artikel 117–120 gelten nicht für freilebende Wildschweine.
 
@@ -1858,17 +2000,17 @@ Bei Ausbruch oder drohendem Ausbruch der Pferdepest in der Schweiz kann das BLV 
 
 <sup>3</sup> Im Schlachtbetrieb dürfen Schweine frühestens an dem auf die Reinigung und die Desinfektion folgenden Tag wieder zur Schlachtung angenommen werden.
 
-<sup>4</sup> Der Kantonstierarzt sorgt dafür, dass Fleisch von Schweinen aus verseuchten Beständen, das in der Zeit zwischen der mutmasslichen Einschleppung der Seuche in den Bestand und der Verhängung der Sperrmassnahmen gewonnen wurde, soweit wie möglich ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^323] entsorgt wird.
+<sup>4</sup> Der Kantonstierarzt sorgt dafür, dass Fleisch von Schweinen aus verseuchten Beständen, das in der Zeit zwischen der mutmasslichen Einschleppung der Seuche in den Bestand und der Verhängung der Sperrmassnahmen gewonnen wurde, soweit wie möglich ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^388] entsorgt wird.
 
 <sup>5</sup> Aus Schutz- und Überwachungszonen darf Fleisch von Schweinen nur mit Genehmigung des Kantonstierarztes verbracht werden; das BLV erlässt Vorschriften technischer Art über die Kennzeichnung und Behandlung solchen Fleisches.
 
-###### Art. 118[^324] Tierverkehr in den Schutzzonen bei Ausbruch der Afrikanischen Schweinepest
+###### Art. 118[^389] Tierverkehr in den Schutzzonen bei Ausbruch der Afrikanischen Schweinepest
 
 <sup>1</sup> Bei Ausbruch der Afrikanischen Schweinepest kann der Kantonstierarzt in Abweichung von Artikel 90 Absatz 2 gestatten, dass Tiere in einen anderen Bestand verbracht werden, wenn alle Tiere der empfänglichen Arten untersucht worden sind und kein Seuchenverdacht vorliegt.
 
 <sup>2</sup> Die Tiere müssen eindeutig gekennzeichnet werden, bevor sie den Bestand verlassen.
 
-###### Art. 118a[^325] Tierverkehr in den Schutz- und Überwachungszonen bei Ausbruch der Klassischen Schweinepest
+###### Art. 118a[^390] Tierverkehr in den Schutz- und Überwachungszonen bei Ausbruch der Klassischen Schweinepest
 
 <sup>1</sup> Bei Ausbruch der Klassischen Schweinepest dürfen Tiere der empfänglichen Arten die Stallungen zum Auslauf auf an den Stall angrenzenden Weiden oder Laufhöfen erst verlassen, wenn alle Bestände der Schutzzone untersucht und keine weiteren Fälle festgestellt worden sind.
 
@@ -1876,7 +2018,7 @@ Bei Ausbruch oder drohendem Ausbruch der Pferdepest in der Schweiz kann das BLV 
 
 <sup>3</sup> In Abweichung von Artikel 92 Absatz 3 dürfen Schweine erst sieben Tage nach Anordnung der Überwachungszone in einen anderen Bestand oder zur Schlachtung verbracht werden. Sie müssen eindeutig gekennzeichnet werden, bevor sie den Bestand verlassen.
 
-###### Art. 119[^326] Aufhebung der Sperrmassnahmen in den Überwachungszonen
+###### Art. 119[^391] Aufhebung der Sperrmassnahmen in den Überwachungszonen
 
 Die Sperrmassnahmen in den Überwachungszonen können aufgehoben werden:
 
@@ -1904,14 +2046,26 @@ Besteht ein Verdacht auf Schweinepest bei freilebenden Wildschweinen, so trifft 
 
 Wird die Schweinepest bei freilebenden Wildschweinen festgestellt:
 
-- a. ordnet das BLV die notwendigen Untersuchungen an, damit die Ausbreitung der Seuche festgestellt werden kann;
-- b.[^327] erarbeitet das BLV zusammen mit dem BAFU, dem BLW, dem Kantons-tierarzt, den kantonalen Jagd- und Landwirtschaftsbehörden sowie weiteren Fachleuten Massnahmen zur Ausrottung der Seuche;
-- c.[^328] ordnet der Kantonstierarzt Massnahmen zur Vermeidung von Kontakten zwischen Haus- und Wildschweinen an; und
-- d.[^329] kann der Kantonstierarzt nach Absprache mit der kantonalen Jagdbehörde die Jagd auf Wild aller Arten einschränken oder verbieten.
+- a.[^392] legt das BLV nach Anhören der Kantonstierärzte Initialsperr-, Kontroll- und Beobachtungsgebiete fest und ordnet die notwendigen Untersuchungen an, um die Ausbreitung der Seuche festzustellen;
+- b.[^393] erarbeitet das BLV zusammen mit dem BAFU, dem BLW, dem Kantons-tierarzt, den kantonalen Jagd- und Landwirtschaftsbehörden sowie weiteren Fachleuten Massnahmen zur Ausrottung der Seuche;
+- c.[^394] bestimmt der Kantonstierarzt die genaue Abgrenzung der Kontroll- und Beobachtungsgebiete und ordnet die notwendigen Biosicherheitsmassnahmen zur Vermeidung von Kontakten zwischen Haus- und Wildschweinen an;
+- d.[^395] …
 
-<sup>3</sup> Das BLV erlässt im Einvernehmen mit dem BAFU Vorschriften technischer Art über Massnahmen gegen die Schweinepest bei freilebenden Wildschweinen.[^330]
+<sup>2bis</sup>
 
-### 7. Abschnitt:[^331] Viruserkrankungen der Vögel
+In Initialsperr-, Kontroll- und Beobachtungsgebieten kann der Kantonstierarzt nach Absprache mit den übrigen zuständigen kantonalen Behörden vorübergehend:
+
+- a. die Jagd auf Wild aller Arten einschränken oder verbieten;
+- b.
+  bestimmte Waldgebiete oder andere Lebensräume von Wildschweinen, namentlich Uferzonen, die mit Schilfrohr bewachsen sind, bezeichnen:
+  - 1. die nicht betreten werden dürfen,
+  - 2. in denen die Wege nicht verlassen werden dürfen und Hunde an der Leine zu führen sind.[^396]
+
+<sup>2ter</sup> Unter der Voraussetzung, dass die Biosicherheit bestmöglich gewährleistet ist, dürfen in den Gebieten nach Absatz 2<sup>bis</sup> Buchstabe b wichtige, nicht aufschiebbare Arbeiten, insbesondere entsprechende Forstarbeiten, nach Absprache und Anweisung des Kantonstierarztes durchgeführt werden.[^397]
+
+<sup>3</sup> Das BLV erlässt im Einvernehmen mit dem BAFU Vorschriften technischer Art über Massnahmen gegen die Schweinepest bei freilebenden Wildschweinen.[^398]
+
+### 7. Abschnitt:[^399] Viruserkrankungen der Vögel
 
 #### A. Aviäre Influenza
 
@@ -1924,28 +2078,15 @@ Wird die Schweinepest bei freilebenden Wildschweinen festgestellt:
 Sie gilt als hochpathogen, wenn sie verursacht wird durch:
 
 - a. Influenza-A-Viren der Subtypen H5 oder H7 mit einer Genomsequenz, die für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert;
-- b. andere Influenza-A-Viren mit einem intravenösen Pathogenitätsindex von über 1,2 bei 6 Wochen alten Hühnern.
+- b.[^400] Influenza-A-Viren mit einem intravenösen Pathogenitätsindex von über 1,2.
 
-<sup>3</sup> Sie gilt als niedrigpathogen, wenn sie durch Influenza-A-Viren der Subtypen H5 oder H7 verursacht wird, die nicht unter die Definition nach Absatz 2 Buchstabe a fallen.
+<sup>3</sup> Sie gilt als niedrigpathogen, wenn sie durch Influenza-A-Viren verursacht wird, die nicht hochpathogen sind.[^401]
 
 <sup>4</sup> Die Inkubationszeit beträgt 21 Tage.
 
-<sup>5</sup> Das BLV erlässt Vorschriften technischer Art über Massnahmen bei der Aviären Influenza.[^332]
+<sup>5</sup> Das BLV erlässt Vorschriften technischer Art über Massnahmen bei der Aviären Influenza.[^402]
 
-###### Art. 122a Hochpathogene Aviäre Influenza bei Hausgeflügel und anderen <br>in Gefangenschaft gehaltenen Vögeln: Massnahmen im Bestand
-
-<sup>1</sup> In Abweichung zu den Artikeln 84 und 85 verhängt der Kantonstierarzt die verschärfte Sperre (Art. 71) über verdächtige, ansteckungsverdächtige und verseuchte Bestände.
-
-<sup>2</sup>
-
-Als ansteckungsverdächtig gelten namentlich:
-
-- a. unmittelbar benachbarte oder durch Kontakt gefährdete Bestände;
-- b. Bestände, in die mutmasslich verseuchte Tiere oder Bruteier verbracht wurden.
-
-<sup>3</sup> Die verschärfte Sperre über verdächtige oder ansteckungsverdächtige Bestände kann nach fünf Tagen in eine einfache Sperre 2. Grades umgewandelt werden.
-
-<sup>4</sup> Die Sperrmassnahmen können auf weitere Tierarten ausgedehnt werden.
+###### Art. 122a[^403]
 
 ###### Art. 122b Hochpathogene Aviäre Influenza bei Hausgeflügel und anderen <br>in Gefangenschaft gehaltenen Vögeln: Haltungssysteme und <br>Tierverkehr in den Schutz- und Überwachungszonen
 
@@ -1986,7 +2127,7 @@ Hat der Kantonstierarzt Abweichungen nach Absatz 2 bewilligt, so sorgt er für:
 
 Der Kantonstierarzt sorgt dafür, dass:
 
-- a. die aus verseuchten Beständen stammenden Produkte wie Geflügelfleisch, Konsumeier sowie Bruteier und daraus geschlüpfte Küken, die in der Zeit zwischen der mutmasslichen Einschleppung der Seuche und der Verhängung der Sperrmassnahmen gewonnen wurden, ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^333] entsorgt werden und die Bestimmungsbetriebe gereinigt und desinfiziert werden;
+- a. die aus verseuchten Beständen stammenden Produkte wie Geflügelfleisch, Konsumeier sowie Bruteier und daraus geschlüpfte Küken, die in der Zeit zwischen der mutmasslichen Einschleppung der Seuche und der Verhängung der Sperrmassnahmen gewonnen wurden, ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^404] entsorgt werden und die Bestimmungsbetriebe gereinigt und desinfiziert werden;
 - b. kontaminierte Transport- und Verpackungsmaterialien desinfiziert oder entsorgt werden;
 - c. jeder Verdachts- und Seuchenfall dem Kantonsarzt gemeldet wird;
 - d. exponierte Personen vor einer Ansteckung geschützt werden.
@@ -1997,15 +2138,15 @@ Der Kantonstierarzt sorgt dafür, dass:
 
 <sup>1</sup> Der Kantonstierarzt verhängt über den verseuchten Bestand die einfache Sperre 2. Grades.
 
-<sup>2</sup> Eier aus dem verseuchten Bestand müssen unschädlich beseitigt werden. Der Kantonstierarzt kann bewilligen, dass Eier als Lebensmittel in Verkehr gebracht werden, wenn sie auf direktem Weg in einen Verarbeitungsbetrieb verbracht und dort aufgeschlagen und erhitzt werden. Er informiert den Kantonschemiker über die Bewilligung.[^334]
+<sup>2</sup> Eier aus dem verseuchten Bestand müssen unschädlich beseitigt werden. Der Kantonstierarzt kann bewilligen, dass Eier als Lebensmittel in Verkehr gebracht werden, wenn sie auf direktem Weg in einen Verarbeitungsbetrieb verbracht und dort aufgeschlagen und erhitzt werden. Er informiert den Kantonschemiker über die Bewilligung.[^405]
 
 <sup>3</sup> Der Kantonstierarzt ordnet in Abweichung von Artikel 88 keine Schutz- und Überwachungszonen an.
 
 <sup>4</sup> Er scheidet um den verseuchten Bestand ein Restriktionsgebiet aus und kann in diesem Gebiet Untersuchungen in weiteren Tierhaltungen und Massnahmen nach den Artikeln 89–92, 122*b*und 122*c* anordnen. Der Umfang des Restriktionsgebietes wird vom BLV nach Anhören des Kantonstierarztes festgelegt.
 
-<sup>5</sup> Der Kantonstierarzt kann in Absprache mit dem BLV Ausnahmen von der nach Artikel 85 Absatz 2 Buchstabe b anzuordnenden Tötung der empfänglichen Tiere gewähren.[^335]
+<sup>5</sup> Der Kantonstierarzt kann in Absprache mit dem BLV Ausnahmen von der nach Artikel 85 Absatz 2 Buchstabe b anzuordnenden Tötung der empfänglichen Tiere gewähren.[^406]
 
-###### Art. 122f[^336] Hochpathogene Aviäre Influenza bei freilebenden Wildvögeln
+###### Art. 122f[^407] Hochpathogene Aviäre Influenza bei freilebenden Wildvögeln
 
 <sup>1</sup> Wird die hochpathogene Aviäre Influenza bei freilebenden Wildvögeln festgestellt, so ordnet das BLV die notwendigen Untersuchungen an, um die Ausbreitung der Seuche festzustellen.
 
@@ -2029,27 +2170,39 @@ Er kann zusätzlich innerhalb der Kontroll- und Beobachtungsgebiete:
 
 <sup>5</sup> Das BLV erlässt nach Anhören des BAFU Vorschriften technischer Art über Massnahmen gegen die hochpathogene Aviäre Influenza bei freilebenden Wildvögeln.
 
-#### B. Newcastle-Krankheit[^337]
+#### B. Newcastle-Krankheit[^408]
 
-###### Art. 123 Allgemeines[^338]
+###### Art. 123 Allgemeines[^409]
 
-<sup>1</sup> Als empfänglich für die Newcastle-Krankheit gelten alle in Gefangenschaft gehaltenen Vögel sowie deren Bruteier.[^339]
+<sup>1</sup> Als empfänglich für die Newcastle-Krankheit gelten alle in Gefangenschaft gehaltenen Vögel sowie deren Bruteier.[^410]
+
+<sup>1bis</sup>
+
+Die Newcastle Krankheit liegt vor, wenn:
+
+- a.
+  sie durch ein aviäres Orthoavulavirus Typ 1 verursacht wird:
+  - 1. mit einer Genomsequenz, die für multiple basische Aminosäuren am <br> C-Terminus des F2-Proteins und Phenylalanin am Rest 117, dem N-Terminus des F1-Proteins, kodiert, oder
+  - 2. mit einem intracerebralen Pathogenitätsindex von über 0,7; oder
+- b. Antikörper gegen das aviäre Orthoavulavirus Typ 1 nachgewiesen werden.[^411]
+
+<sup>1ter</sup> Abweichend von Absatz 1<sup>bis</sup> Buchstabe b liegt die Newcastle Krankheit nicht vor, wenn bei Tauben Antikörper nachgewiesen werden.[^412]
 
 <sup>2</sup> Die Inkubationszeit beträgt 21 Tage.
 
-<sup>3</sup> Das BLV erlässt Vorschriften technischer Art über Massnahmen bei der Newcastle-Krankheit.[^340]
+<sup>3</sup> Das BLV erlässt Vorschriften technischer Art über Massnahmen bei der Newcastle-Krankheit.[^413]
 
-###### Art. 123a[^341] Massnahmen im Verdachts- und Seuchenfall
+###### Art. 123a[^414] Massnahmen im Verdachts- und Seuchenfall
 
 <sup>1</sup> Tritt die Newcastle-Krankheit bei in Gefangenschaft gehaltenen Vögeln auf, so verbietet der Kantonstierarzt das Verbringen von Eiern, Transportgebinden und Verpackungen für Eier sowie das Ausbringen von Mist aus ansteckungsverdächtigen, verdächtigen und verseuchten Beständen.
 
-<sup>2</sup> Der Kantonstierarzt sorgt dafür, dass die aus verseuchten Beständen stammenden Produkte wie Geflügelfleisch, Konsumeier sowie Bruteier und daraus geschlüpfte Küken, die in der Zeit zwischen der mutmasslichen Einschleppung der Seuche und der Verhängung der Sperrmassnahmen gewonnen wurden, ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^342] entsorgt werden. Ebenfalls zu vernichten sind die Transportgebinde und Verpackungen für Eier des verseuchten Bestandes, sofern diese nicht fachgerecht gereinigt und desinfiziert werden können.
+<sup>2</sup> Der Kantonstierarzt sorgt dafür, dass die aus verseuchten Beständen stammenden Produkte wie Geflügelfleisch, Konsumeier sowie Bruteier und daraus geschlüpfte Küken, die in der Zeit zwischen der mutmasslichen Einschleppung der Seuche und der Verhängung der Sperrmassnahmen gewonnen wurden, ausfindig gemacht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^415] entsorgt werden. Ebenfalls zu vernichten sind die Transportgebinde und Verpackungen für Eier des verseuchten Bestandes, sofern diese nicht fachgerecht gereinigt und desinfiziert werden können.
 
 <sup>3</sup> In Abweichung von Artikel 94 Absatz 2 kann der Kantonstierarzt die einfache Sperre 2. Grades über ansteckungsverdächtige Bestände nach Rücksprache mit dem BLV frühestens nach 10 Tagen aufheben, wenn sowohl die klinische Untersuchung aller empfänglichen Tiere des Bestandes als auch die Blutserologie und der Virus-Genom-Nachweis einer Stichprobe von ansteckungsverdächtigen Tieren einen negativen Befund ergeben haben.
 
 <sup>4</sup> Die einfache Sperre 2. Grades über den verseuchten Bestand wird nach Ausmerzung aller Tiere der empfänglichen Arten und nach erfolgter Reinigung und Desinfektion frühestens nach 21 Tagen aufgehoben.
 
-###### Art. 123b[^343] Newcastle-Krankheit bei Hausgeflügel
+###### Art. 123b[^416] Newcastle-Krankheit bei Hausgeflügel
 
 <sup>1</sup> Tritt die Newcastle-Krankheit bei Hausgeflügel auf, so kann der Kantonstierarzt im Einvernehmen mit dem BLV anordnen, dass Hausgeflügel, Tauben und andere in Gefangenschaft gehaltene Vögel in den Schutzzonen nur in geschlossenen Ställen oder in anderen geschlossenen Haltungssystemen mit einer überstehenden, dichten Abdeckung nach oben sowie vogelsicheren Seitenbegrenzungen gehalten werden dürfen.
 
@@ -2058,7 +2211,7 @@ Er kann zusätzlich innerhalb der Kontroll- und Beobachtungsgebiete:
 In Abweichung von den Artikeln 90 und 92 kann der Kantonstierarzt im Einvernehmen mit dem BLV bewilligen, dass:
 
 - a. Bruteier, Eintagsküken, Junghennen, Legehennen, Masttruthühner und Zoovögel in die Schutz- und Überwachungszonen oder aus diesen Zonen verbracht werden;
-- b. Geflügel direkt zur Schlachtung in einen Schlachtbetrieb ausserhalb der Zonen verbracht wird.
+- b. Geflügel direkt zur Schlachtung in einen Schlachtbetrieb ausserhalb der <br> Zonen verbracht wird.
 
 <sup>3</sup>
 
@@ -2072,9 +2225,9 @@ Hat der Kantonstierarzt Abweichungen nach Absatz 2 bewilligt, so sorgt er für:
 
 <sup>5</sup> Mist darf nicht aus den Schutz- und Überwachungszonen hinausgebracht werden. Für das Ausbringen in den Schutzzonen braucht es eine Bewilligung des amtlichen Tierarztes.
 
-###### Art. 123c[^344]
+###### Art. 123c[^417]
 
-###### Art. 124[^345] Newcastle-Krankheit bei Tauben
+###### Art. 124[^418] Newcastle-Krankheit bei Tauben
 
 <sup>1</sup> Tritt die Newcastle-Krankheit bei Tauben auf, so finden die Vorschriften betreffend die Schutz- und Überwachungszonen keine Anwendung.
 
@@ -2084,23 +2237,37 @@ Hat der Kantonstierarzt Abweichungen nach Absatz 2 bewilligt, so sorgt er für:
 
 <sup>4</sup> Der Kantonstierarzt kann in Absprache mit dem BLV Ausnahmen von der nach Artikel 85 Absatz 2 Buchstabe b anzuordnenden Tötung der Tauben gewähren.
 
-###### Art. 125[^346] Newcastle-Krankheit bei anderen in Gefangenschaft<br>gehaltenen Vögeln
+###### Art. 125[^419] Newcastle-Krankheit bei anderen in Gefangenschaft<br>gehaltenen Vögeln
 
 Tritt die Newcastle-Krankheit bei anderen in Gefangenschaft gehaltenen Vögeln als Hausgeflügel und Tauben auf, so finden die Vorschriften betreffend die Schutz- und Überwachungszonen keine Anwendung.
 
 ### 8. Abschnitt: Andere hochansteckende Seuchen
 
-###### Art. 126 Bezeichnung
+###### Art. 126[^420] Rinderpest
 
-Als andere hochansteckende Tierseuchen gelten folgende Tierkrankheiten:
+<sup>1</sup> Als empfänglich für die Rinderpest gelten alle Paarhufer.
 
-- a.[^347] …
-- b. Rinderpest;
-- c. Pest der kleinen Wiederkäuer;
-- d.[^348] …
-- e. Rifttalfieber;
-- f.[^349] …
-- g. Schaf- und Ziegenpocken.
+<sup>2</sup> Die Inkubationszeit beträgt 21 Tage.
+
+###### Art. 126a[^421] Pest der kleinen Wiederkäuer
+
+<sup>1</sup> Als empfänglich für die Pest der kleinen Wiederkäuer gelten Schafe, Ziegen, Kameliden und Hirschartige.
+
+<sup>2</sup> Die Inkubationszeit beträgt 21 Tage.
+
+###### Art. 126b[^422] Rifttalfieber
+
+<sup>1</sup> Als empfänglich für das Rifttalfieber gelten Paarhufer mit Ausnahme von Schweinen, Unpaarhufer und Rüsseltiere.
+
+<sup>2</sup> Die Inkubationszeit beträgt 30 Tage.
+
+<sup>3</sup> Die Schutzzone erfasst abweichend von Artikel 88 Absatz 2 ein Gebiet im Umkreis von 20 km um den verseuchten Bestand, die Überwachungszone ein Gebiet im Umkreis von 50 km.
+
+###### Art. 126c[^423] Schaf- und Ziegenpocken
+
+<sup>1</sup> Als empfänglich für die Schaf- und Ziegenpocken gelten Schafe und Ziegen.
+
+<sup>2</sup> Die Inkubationszeit beträgt 21 Tage.
 
 ###### Art. 127 Tierverkehr in den Schutz- und Überwachungszonen
 
@@ -2110,37 +2277,37 @@ Das BLV kann in Abweichung von den Artikeln 90 und 92 für den Verkehr mit Tiere
 
 ### 1. Abschnitt: Gemeinsame Bestimmungen
 
-###### Art. 128[^350] Geltungsbereich
+###### Art. 128[^424] Geltungsbereich
 
 Die Bestimmungen dieses Abschnitts gelten für die auszurottenden Seuchen mit Ausnahme der Infektiösen hämatopoetischen Nekrose, der Viralen hämorrhagischen Septikämie und der Infektiösen Anämie der *Salmonidae* (Art. 280–284).
 
 ###### Art. 129 Abklärung von Abortursachen
 
-<sup>1</sup> Der Tierhalter meldet jeden Abort von Tieren der Rindergattung, die drei Monate oder mehr trächtig waren, sowie jedes Verwerfen von Tieren der Schaf‑, Ziegen‑, und Schweinegattung einem Tierarzt.[^351]
+<sup>1</sup> Der Tierhalter meldet jeden Abort von Tieren der Rindergattung, die drei Monate oder mehr trächtig waren, sowie jedes Verwerfen von Tieren der Schaf‑, Ziegen‑, und Schweinegattung einem Tierarzt.[^425]
 
-<sup>2</sup> Der Tierarzt muss eine Untersuchung durchführen, wenn sich ein Abort in einem Händlerstall oder während der Sömmerung ereignet hat und wenn in einem Klauentierbestand mehr als ein Tier innert vier Monaten verworfen hat.[^352]
+<sup>2</sup> Der Tierarzt muss eine Untersuchung durchführen, wenn sich ein Abort in einem Händlerstall oder während der Sömmerung ereignet hat und wenn in einem Klauentierbestand mehr als ein Tier innert vier Monaten verworfen hat.[^426]
 
 <sup>3</sup>
 
 Die Untersuchung umfasst:
 
-- a. bei Rindern: Bovine Virus-Diarrhoe, *Brucella abortus, Coxiella burnetii* sowie Infektiöse bovine Rhinotracheitis / Infektiöse pustulöse Vulvovaginitis;
-- b. bei Schafen und Ziegen: *Brucella melitensis, Coxiella burnetii* sowie *Chl**a**my**dia*;
-- c. bei Schweinen: *Brucella suis,*Porcines reproduktives und respiratorisches Syndrom sowie Aujeszkysche Krankheit.[^353]
+- a. bei Tieren der Rindergattung, Büffeln und Bisons: Bovine-Virus-Diarrhoe, *Brucella abortus, B. melitensis*und*B. suis*, *Coxiella burnetii*sowie Infektiöse bovine Rhinotracheitis und Infektiöse pustulöse Vulvovaginitis;
+- b. bei Schafen und Ziegen:*Brucella abortus, B. melitensis*und*B. suis, Coxiella burnetii* sowie *Chlamydia abortus*;
+- c. bei Schweinen: *Brucella abortus, B. melitensis*und*B. suis,*Porcines reproduktives und respiratorisches Syndrom sowie Aujeszkysche Krankheit.[^427]
 
-<sup>4</sup> Der Tierarzt veranlasst die Untersuchung von Nachgeburten und abortierten Föten. Von Muttertieren, die verworfen haben, sind dem Laboratorium zusätzlich Blutproben einzusenden.[^354]
+<sup>4</sup> Der Tierarzt veranlasst die Untersuchung von Nachgeburten und abortierten Föten. Von Muttertieren, die verworfen haben, sind dem Laboratorium zusätzlich Blutproben einzusenden.[^428]
 
 <sup>5</sup> Der Kantonstierarzt ordnet von Fall zu Fall weitere Untersuchungen an.
 
-###### Art. 130[^355]
+###### Art. 130[^429]
 
-###### Art. 130a[^356] Nachuntersuchung nach einem Seuchenausbruch
+###### Art. 130a[^430] Nachuntersuchung nach einem Seuchenausbruch
 
 <sup>1</sup> Der Kantonstierarzt prüft nach Abschluss der Massnahmen, die zur Bekämpfung eines Seuchenausbruchs angeordnet worden sind, die Wirksamkeit der durchgeführten Massnahmen mittels Nachuntersuchung.
 
 <sup>2</sup> Er bestimmt die für die Nachuntersuchung erforderliche Auswahl von Beständen oder Tieren nach Rücksprache mit dem BLV.
 
-###### Art. 131[^357] Entschädigung
+###### Art. 131[^431] Entschädigung
 
 Tierverluste nach Artikel 32 Absatz 1 TSG werden bei allen in diesem Kapitel aufgeführten Seuchen entschädigt.
 
@@ -2164,10 +2331,10 @@ Der Kantonstierarzt ordnet bei Feststellung von Milzbrand im verseuchten Bestand
 
 - a. die einfache Sperre 2. Grades;
 - b. die Tötung der erkrankten Tiere ohne Blutentzug;
-- c.[^358] die Entsorgung der getöteten oder umgestandenen Tiere;
+- c.[^432] die Entsorgung der getöteten oder umgestandenen Tiere;
 - d. die täglich zweimalige Temperaturmessung der gefährdeten Tiere;
 - e. die Reinigung und die Desinfektion der Stallungen sowie aller kontaminierten Gegenstände;
-- f.[^359] die Pasteurisation der Milch.
+- f.[^433] die Pasteurisation der Milch.
 
 <sup>2</sup> Er kann in gefährdeten Beständen Impfungen oder Behandlungen anordnen.
 
@@ -2229,9 +2396,9 @@ Das Fleisch von Tieren aus gesperrten Beständen ist nach den Weisungen des BLV 
 
 <sup>1</sup> Das BLV bestimmt für die Diagnose der Tollwut eine nationale Tollwutzentrale.
 
-<sup>2</sup> Die Inkubationszeit beträgt 120 Tage.[^360]
+<sup>2</sup> Die Inkubationszeit beträgt 120 Tage.[^434]
 
-###### Art. 142a[^361] Amtliche Anerkennung
+###### Art. 142a[^435] Amtliche Anerkennung
 
 Alle Viehbestände gelten als amtlich anerkannt tollwutfrei.
 
@@ -2262,7 +2429,7 @@ Der Kantonstierarzt bestimmt, ob:
 
 Haustiere, die von einem tollwutverdächtigen oder an Tollwut erkrankten Tier verletzt worden oder mit einem solchen in Berührung gekommen sind:
 
-- a. müssen getötet oder während mindestens 100 Tagen so abgesondert werden, dass sie weder Personen noch Tiere gefährden können;
+- a.[^436] müssen getötet oder während mindestens 120 Tagen so abgesondert werden, dass sie weder Personen noch Tiere gefährden können;
 - b. dürfen nur geimpft werden, wenn sie nachweislich weniger als 24 Monate zuvor geimpft worden sind; für nachgeimpfte Tiere kann die Absonderungsperiode auf 30 Tage verkürzt werden;
 - c. müssen am Ende der Absonderungsperiode durch den amtlichen Tierarzt untersucht werden.
 
@@ -2289,7 +2456,7 @@ Für das Sperrgebiet gelten folgende Bestimmungen:
 - c. Wer tote Füchse oder Dachse findet, hat dies dem nächsten Polizeiposten oder der Jagdpolizei zu melden.
 - d. Tollwutverdächtige, verwilderte oder streunende Katzen sind von der Polizei, Jagdpolizei oder den Jagdberechtigten zu töten.
 - e. Streunende Hunde, die nicht eingefangen werden können, sind von der Polizei, Jagdpolizei oder den Jagdberechtigten zu töten. Der Hundehalter ist für das Einfangen nach Möglichkeit beizuziehen.
-- f. Getötete Tiere, Fallwild und abgetrennte Köpfe sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^362] zu entsorgen, sofern die Tierkörper oder Köpfe nicht zur Untersuchung einzusenden sind.
+- f. Getötete Tiere, Fallwild und abgetrennte Köpfe sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^437] zu entsorgen, sofern die Tierkörper oder Köpfe nicht zur Untersuchung einzusenden sind.
 - g. Hunde sind im Wald und entlang den Waldrändern an der Leine zu führen. Im übrigen Gebiet dürfen sie nur unter strikter Überwachung frei laufen gelassen werden. Diese Einschränkungen gelten nicht für gegen Tollwut geimpfte Grenzwacht-, Polizei-, Armee- und Lawinenhunde während des Dienstes und für Jagdhunde während der Jagd.
 - h. Tiere, die jemanden gebissen haben, müssen während zehn Tagen beobachtet und anschliessend vom amtlichen Tierarzt untersucht werden. Bis zu diesem Zeitpunkt dürfen sie nur mit Bewilligung des amtlichen Tierarztes getötet werden.
 - i. In zoologischen Gärten, Wildparks und ähnlichen Einrichtungen, in denen Besucher Tiere berühren können, müssen Massnahmen zum Schutz der Besucher getroffen werden.
@@ -2306,7 +2473,7 @@ Für das Sperrgebiet gelten folgende Bestimmungen:
 
 ###### Art. 149 Impfungen
 
-<sup>1</sup> Impfungen von Haustieren sind vom Tierarzt im Impfausweis zu bestätigen. Bei Hunden muss die Nummer des Mikrochips oder der Tätowierung im Impfausweis eingetragen sein. Das BLV erlässt Vorschriften technischer Art über die Durchführung der Impfungen.[^363]
+<sup>1</sup> Impfungen von Haustieren sind vom Tierarzt im Impfausweis zu bestätigen. Bei Hunden muss die Nummer des Mikrochips oder der Tätowierung im Impfausweis eingetragen sein. Das BLV erlässt Vorschriften technischer Art über die Durchführung der Impfungen.[^438]
 
 <sup>2</sup>
 
@@ -2322,30 +2489,21 @@ Für Wildtiere gelten folgende Bestimmungen:
 
 ###### Art. 150 Geltungsbereich
 
-<sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Brucellose der Rinder infolge Infektionen mit *Brucella abortus.*
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der Brucellose der Rinder bei Tieren der Rindergattung, Büffeln und Bisons infolge von Infektionen mit *Brucella abortus*, *B. melitensis* und *B. suis**.*[^439]
 
 <sup>2</sup> Wird die Seuche bei anderen Tierarten festgestellt, ordnet der Kantonstierarzt die Massnahmen an, die zur Bekämpfung der Brucellose der Rinder erforderlich sind.
 
-###### Art. 151 Diagnose
+###### Art. 151[^440] Inkubationszeit
 
-<sup>1</sup>
+Die Inkubationszeit beträgt 180 Tage.
 
-Brucellose der Rinder liegt vor, wenn:
+###### Art. 152[^441] Amtliche Anerkennung
 
-- a.[^364] die blutserologische Untersuchung einen positiven Befund ergeben hat; oder
-- b. im Untersuchungsmaterial *Brucella abortus* nachgewiesen wurde.
-
-<sup>2</sup> Die Inkubationszeit beträgt 180 Tage.
-
-###### Art. 152 Amtliche Anerkennung und Überwachung
-
-<sup>1</sup> Alle Rinderbestände gelten als amtlich anerkannt brucellosefrei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung der Sperre entzogen.
-
-<sup>2</sup> Der Kantonstierarzt kann die Überwachung auf Bestände mit Hirschen ausdehnen.
+Alle Rinder-, Büffel- und Bisonbestände gelten als amtlich anerkannt brucellosefrei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung der Sperre suspendiert beziehungsweise entzogen.
 
 ###### Art. 153 Meldepflicht
 
-<sup>1</sup> Die Untersuchungslaboratorien melden dem Kantonstierarzt, wenn *Brucella abor**tus* bei anderen Haus- und Wildtieren festgestellt wird.
+<sup>1</sup> …[^442]
 
 <sup>2</sup> Der Kantonstierarzt meldet jeden Fall von Brucellose der Rinder dem Kantonsarzt und dem Kantonschemiker.
 
@@ -2368,7 +2526,7 @@ Der Kantonstierarzt verhängt bei Feststellung von Rinderbrucellose die einfache
 
 - a. die verseuchten Tiere unverzüglich getötet und entsorgt werden;
 - b. verdächtige Tiere, die Anzeichen von Verwerfen zeigen, sowie normal kalbende Tiere vor dem Abgang des Fruchtwassers abgesondert oder geschlachtet werden;
-- c. alle Nachgeburten und abortierten Föten als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^365] entsorgt werden;
+- c. alle Nachgeburten und abortierten Föten als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^443] entsorgt werden;
 - d. die Milch verseuchter und verdächtiger Tiere als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
 - e. die Stallungen gereinigt und desinfiziert werden.
 
@@ -2378,6 +2536,8 @@ Er hebt die Sperre auf, nachdem:
 
 - a. alle Tiere des Bestandes ausgemerzt und die Stallungen gereinigt und desinfiziert worden sind; oder
 - b. die Untersuchung der Nachgeburt oder von Abortusmaterial aller Tiere, die im Zeitpunkt der Sperre trächtig waren, einen negativen Befund ergeben hat und zudem zwei im Abstand von mindestens 180 Tagen vorgenommene blut- und milchserologische Untersuchungen aller Tiere des Bestandes negative Befunde ergeben haben.
+
+<sup>3</sup> Die erste blut- und milchserologische Untersuchung nach Absatz 2 Buchstabe b darf frühestens 90 Tage nach Ausmerzung des letzten verdächtigen oder verseuchten Tieres erfolgen.[^444]
 
 ###### Art. 156 Schlachtung
 
@@ -2393,28 +2553,19 @@ Nach Aufhebung der Sperre müssen alle Nachgeburten und abortierten Föten währ
 
 ### 6. Abschnitt: Tuberkulose
 
-###### Art. 158 Geltungsbereich
+###### Art. 158[^445] Geltungsbereich
 
-<sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Tuberkulose der Rinder infolge von Infektionen mit *Mycobacterium bovis,**Mycobacterium caprae* und *Mycobacterium tuberculosis.*[^366]
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der Tuberkulose bei Tieren der Rindergattung, Büffeln und Bisons infolge von Infektionen mit *Mycobacterium bovis,**M. caprae* und *M. tuberculosis.*
 
-<sup>2</sup> Wird die Seuche bei andern Tierarten festgestellt, ordnet der Kantonstierarzt die Massnahmen an, die zur Bekämpfung der Tuberkulose bei Rindern erforderlich sind.
+<sup>2</sup> Wird die Seuche bei anderen Paarhufern festgestellt, so ordnet der Kantonstierarzt alle Massnahmen an, die zur Verhinderung der Weiterverbreitung der Seuche erforderlich sind.
 
-###### Art. 159 Diagnose
+###### Art. 159[^446] Inkubationszeit
 
-<sup>1</sup>
+Die Inkubationszeit beträgt 180 Tage.
 
-Tuberkulose liegt vor, wenn:
+###### Art. 160[^447] Amtliche Anerkennung
 
-- a.[^367] im Untersuchungsmaterial *Mycobacterium bovis,**Mycobacterium caprae* oder *Mycobacterium tu**berc**u**losis* nachgewiesen wurde;
-- b. die Tuberkulinprobe eines Tieres, das aus einem Bestand stammt, in dem die Tuberkulose bereits nach Buchstabe a festgestellt wurde, einen positiven Befund ergeben hat.
-
-<sup>2</sup> Die Inkubationszeit beträgt 150 Tage.
-
-###### Art. 160 Amtliche Anerkennung und Überwachung
-
-<sup>1</sup> Alle Rinderbestände gelten als amtlich anerkannt tuberkulosefrei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung der Sperre entzogen.
-
-<sup>2</sup> Der Kantonstierarzt kann die Überwachung auf Bestände mit Hirschen ausdehnen.
+Alle Rinder-, Büffel- und Bisonbestände gelten als amtlich anerkannt tuberkulosefrei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung der Sperre suspendiert beziehungsweise entzogen.
 
 ###### Art. 161 Meldepflicht
 
@@ -2430,8 +2581,8 @@ Tuberkulose liegt vor, wenn:
 
 Der Verdacht gilt als widerlegt, wenn:
 
-- a. das verdächtige Tier geschlachtet und kein Erreger nachgewiesen wurde sowie die Tuberkulinproben bei allen Rindern, die älter sind als sechs Wochen, ausschliesslich negative Befunde ergeben haben;
-- b. zwei Tuberkulinproben aller Rinder, die älter sind als sechs Wochen, ausschliesslich negative Befunde ergeben haben. Die zweite Untersuchung darf frühestens 40 Tage nach der ersten Untersuchung erfolgen.
+- a. das verdächtige Tier geschlachtet und kein Erreger nachgewiesen wurde sowie die Tuberkulinproben bei allen Tieren, die älter sind als sechs Wochen, ausschliesslich negative Befunde ergeben haben; oder
+- b. zwei Tuberkulinproben aller Tiere, die älter sind als sechs Wochen, negative Befunde ergeben haben; dabei darf die zweite Untersuchung frühestens 42 Tage nach der ersten erfolgen.[^448]
 
 ###### Art. 163 Seuchenfall
 
@@ -2439,24 +2590,22 @@ Der Verdacht gilt als widerlegt, wenn:
 
 Der Kantonstierarzt verhängt bei Feststellung von Tuberkulose die einfache Sperre 1. Grades über den verseuchten Bestand. Ausserdem ordnet er an, dass:
 
-- a.[^368] verseuchte und verdächtige Tiere sofort abgesondert werden;
-- a<sup>bis</sup>.[^369] innert 10 Tagen die verdächtigen Tiere geschlachtet und die verseuchten Tiere getötet werden;
-- b. die Milch verseuchter und verdächtiger Tiere als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^370] entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
+- a.[^449] verseuchte und verdächtige Tiere sofort abgesondert werden;
+- a<sup>bis</sup>.[^450] innert 10 Tagen die verdächtigen Tiere geschlachtet und die verseuchten Tiere getötet werden;
+- b. die Milch verseuchter und verdächtiger Tiere als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^451] entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
 - c. die Stallungen gereinigt und desinfiziert werden.
 
-<sup>2</sup> Die Sperre wird aufgehoben, wenn die zweimalige Untersuchung aller Rinder, die älter sind als sechs Wochen, ausschliesslich negative Befunde ergeben hat. Die erste Untersuchung darf frühestens 60 Tage nach Ausmerzung des letzten verdächtigen oder verseuchten Tieres und die zweite frühestens 40 Tage nach der ersten Untersuchung erfolgen.
+<sup>2</sup> Die Sperre wird aufgehoben, wenn die zweimalige Untersuchung aller Rinder, die älter sind als sechs Wochen, ausschliesslich negative Befunde ergeben hat. Die erste Untersuchung darf frühestens 180 Tage nach Ausmerzung des letzten verdächtigen oder verseuchten Tieres und die zweite Untersuchung frühestens 180 Tage nach der ersten erfolgen.[^452]
 
-###### Art. 164 Ausmerzung verseuchter und verdächtiger Tiere[^371]
+###### Art. 164 Ausmerzung verseuchter und verdächtiger Tiere[^453]
 
-<sup>1</sup> Die Ausmerzung verseuchter und verdächtiger Tiere muss unter tierärztlicher Aufsicht vorgenommen werden.[^372]
+<sup>1</sup> Die Ausmerzung verseuchter und verdächtiger Tiere muss unter tierärztlicher Aufsicht vorgenommen werden.[^454]
 
 <sup>2</sup> Der amtliche Tierarzt erstellt einen Sektionsbericht zuhanden des zuständigen Kantonstierarztes.
 
-###### Art. 165 Nachkontrolle
+###### Art. 165[^455]
 
-In einem Bestand, in dem Tuberkulose festgestellt wurde, müssen ein Jahr nach Aufhebung der Sperre alle Rinder, die älter sind als sechs Wochen, nochmals untersucht werden.
-
-###### Art. 165a[^373] Tuberkulose bei freilebenden Wildtieren
+###### Art. 165a[^456] Tuberkulose bei freilebenden Wildtieren
 
 <sup>1</sup>
 
@@ -2484,19 +2633,19 @@ Wird die Tuberkulose bei freilebenden Wildtieren festgestellt, so legt der Kanto
 
 ###### Art. 166 Diagnose
 
-<sup>1</sup> Enzootische Leukose der Rinder (EBL) liegt vor, wenn die blutserologische Untersuchung einen positiven Befund ergeben hat.[^374]
+<sup>1</sup> Enzootische Leukose der Rinder (EBL) liegt vor, wenn die blutserologische Untersuchung einen positiven Befund ergeben hat.[^457]
 
-<sup>2</sup> Die Inkubationszeit beträgt 90 Tage.
+<sup>1bis</sup> Als empfänglich für die EBL gelten Tiere der Rindergattung, Büffel und Bisons.[^458]
 
-###### Art. 167 Amtliche Anerkennung und Überwachung
+<sup>2</sup> Die Inkubationszeit beträgt 120 Tage.[^459]
 
-<sup>1</sup> Alle Rinderbestände gelten als amtlich anerkannt EBL-frei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die Anerkennung bis zur Aufhebung der Sperre entzogen.
+###### Art. 167[^460] Amtliche Anerkennung
 
-<sup>2</sup> …[^375]
+Alle Rinder-, Büffel- und Bisonbestände gelten als amtlich anerkannt EBL-frei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung der Sperre suspendiert beziehungsweise entzogen.
 
 ###### Art. 168 Verdachtsfall
 
-<sup>1</sup> Hat ein Tierarzt oder ein amtlicher Tierarzt bei der klinischen Untersuchung, der Sektion oder der Fleischuntersuchung den Verdacht, dass ein Tier der Rindergattung an EBL erkrankt ist, so ordnet er eine serologische, und wenn diese nicht durchgeführt werden kann, eine histologische Untersuchung an.
+<sup>1</sup> Hat ein Tierarzt oder ein amtlicher Tierarzt bei der klinischen Untersuchung, der Sektion oder der Fleischuntersuchung den Verdacht, dass ein Tier der Rindergattung, ein Büffel oder ein Bison an EBL erkrankt ist, so ordnet er eine serologische, und wenn diese nicht durchgeführt werden kann, eine histologische Untersuchung an.[^461]
 
 <sup>2</sup> Der Kantonstierarzt verhängt über den verdächtigen Bestand bis zur Widerlegung des Verdachtes die einfache Sperre 1. Grades.
 
@@ -2506,7 +2655,7 @@ Der Verdacht gilt als widerlegt, wenn:
 
 - a. die histologische Untersuchung keinen verdächtigen Befund ergeben hat;
 - b. die serologische Untersuchung des verdächtigen Tieres einen negativen Befund ergeben hat; oder
-- c. bei Vorliegen eines verdächtigen histologischen Befundes die serologische Untersuchung aller Rinder im Herkunftsbestand, die älter sind als 24 Monate, einen negativen Befund ergeben hat.
+- c.[^462] bei Vorliegen eines verdächtigen histologischen Befundes die serologische Untersuchung aller Tiere im Herkunftsbestand, die älter sind als 24 Monate, einen negativen Befund ergeben hat.
 
 <sup>4</sup>
 
@@ -2515,7 +2664,7 @@ Bei Ansteckungsverdacht ordnet der Kantonstierarzt im betroffenen Bestand an:
 - a. die Absonderung des ansteckungsverdächtigen Tieres;
 - b. die serologische Untersuchung aller Tiere.
 
-<sup>5</sup> Die Absonderung des ansteckungsverdächtigen Tieres wird aufgehoben, nachdem es zweimal, im Abstand von mindestens 90 Tagen, serologisch untersucht worden ist und die Untersuchung einen negativen Befund ergeben hat.
+<sup>5</sup> Die Absonderung des ansteckungsverdächtigen Tieres wird aufgehoben, nachdem es zweimal, im Abstand von mindestens 120 Tagen, serologisch untersucht worden ist und die Untersuchung einen negativen Befund ergeben hat.[^463]
 
 ###### Art. 169 Seuchenfall
 
@@ -2532,28 +2681,23 @@ Der Kantonstierarzt verhängt bei Feststellung von EBL die einfache Sperre 1. Gr
 Er hebt die Sperre auf, nachdem:
 
 - a. die verseuchten Tiere und, falls es sich um Kühe handelt, auch deren neugeborenen Kälber, entfernt worden sind; und
-- b. alle übrigen Tiere zweimal, im Abstand von mindestens 90 Tagen, serologisch untersucht worden und die Befunde negativ gewesen sind.[^376]
+- b.[^464] alle übrigen Tiere zweimal, im Abstand von mindestens 120 Tagen, serologisch untersucht worden und die Befunde negativ gewesen sind.[^465]
 
-<sup>3</sup> Die erste Probe für die serologischen Untersuchungen darf frühestens 90 Tage nach dem Zeitpunkt erhoben werden, in dem das letzte verseuchte Tier aus dem Bestand entfernt worden ist.
+<sup>3</sup> Die erste Probe für die serologischen Untersuchungen darf frühestens 120 Tage nach der Entfernung des letzten verseuchten Tiers aus dem Bestand erhoben werden.[^466]
 
 ### 8. Abschnitt: Infektiöse bovine Rhinotracheitis/Infektiöse pustulöse Vulvovaginitis
 
-###### Art. 170 Diagnose
+###### Art. 170[^467] Geltungsbereich und Inkubationszeit
 
-<sup>1</sup>
-
-Infektiöse bovine Rhinotracheitis / Infektiöse pustulöse Vulvovaginitis (IBR/IPV) liegt vor, wenn:
-
-- a. die blutserologische Untersuchung einen positiven Befund ergeben hat; oder
-- b. bovines Herpesvirus Typ I nachgewiesen wurde.[^377]
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der Infektiösen bovinen Rhinotracheitis / Infektiösen pustulösen Vulvovaginitis (IBR/IPV) bei Tieren der Rindergattung, Büffeln und Bisons infolge des Nachweises von bovinem Herpesvirus Typ I oder eines positiven Befunds in der blutserologischen Untersuchung.
 
 <sup>2</sup> Die Inkubationszeit beträgt 30 Tage.
 
 ###### Art. 171 Amtliche Anerkennung und Überwachung
 
-<sup>1</sup> Alle Rinderbestände gelten als amtlich anerkannt IBR/IPV-frei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die Anerkennung bis zur Aufhebung der Sperre entzogen.
+<sup>1</sup> Alle Rinder-, Büffel- und Bisonbestände gelten als amtlich anerkannt IBR/IPV-frei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung der Sperre suspendiert beziehungsweise entzogen.[^468]
 
-<sup>2</sup> Zuchtstiere, die älter sind als 24 Monate, werden durch eine jährliche blutserologische Untersuchung überwacht.[^378]
+<sup>2</sup> Zuchtstiere, die älter sind als 24 Monate, werden durch eine jährliche blutserologische Untersuchung überwacht.[^469]
 
 ###### Art. 172 Verdachtsfall
 
@@ -2578,31 +2722,33 @@ Der Kantonstierarzt verhängt bei Feststellung von IBR/IPV die einfache Sperre 1
 
 <sup>2</sup> Er hebt die Sperre auf, nachdem die blutserologische Untersuchung aller Tiere einen negativen Befund ergeben hat. Die Proben dürfen frühestens 30 Tage nach Ausmerzung des letzten verseuchten Tieres erhoben werden.
 
+<sup>3</sup> Wird die Seuche bei Kameliden oder Hirschen festgestellt, so ordnet der Kantonstierarzt alle Massnahmen an, die zur Verhinderung der Weiterverbreitung der Seuche erforderlich sind.[^470]
+
 ###### Art. 174 Künstliche Besamung
 
 Samen von Stieren, die serologisch positiv sind oder waren, darf nicht für die künstliche Besamung verwendet werden. Das BLV kann nach Absprache mit den Kantonstierärzten die Verwendung von Samen, der vor dem mutmasslichen Zeitpunkt der Ansteckung gewonnen wurde, bewilligen.
 
-### 8a. Abschnitt:[^379] Bovine Virus-Diarrhoe (BVD)
+### 8a. Abschnitt:[^471] Bovine Virus-Diarrhoe (BVD)
 
-###### Art. 174a[^380] Geltungsbereich und Diagnose
+###### Art. 174a[^472] Geltungsbereich und Diagnose
 
-<sup>1</sup> Die Vorschriften dieses Abschnittes gelten für die Bekämpfung des BVD-Virus bei Rindern (*Bov**i**nae*).
+<sup>1</sup> Die Bestimmungen dieses Abschnittes gelten für die Bekämpfung des Virus der Bovinen Virus-Diarrhoe (BVD) bei Tieren der Rindergattung, Büffeln und Bisons.[^473]
 
 <sup>2</sup> BVD liegt vor, wenn die virologische Untersuchung mit einem vom BLV genehmigten Verfahren einen positiven Befund ergeben hat.
 
 <sup>3</sup> Das BLV erlässt Vorschriften technischer Art über die Anforderungen an die Laboratorien, die Probenahme und die Untersuchungsmethoden.
 
-###### Art. 174b[^381] Amtliche Anerkennung und Überwachung
+###### Art. 174b[^474] Amtliche Anerkennung und Überwachung
 
-<sup>1</sup> Alle Rinderbestände gelten als anerkannt BVD-frei. Bei Ansteckungsverdacht und im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die Anerkennung bis zur Aufhebung aller Sperren entzogen.
+<sup>1</sup> Alle Rinder-, Büffel- und Bisonbestände gelten als amtlich anerkannt BVD-frei. Bei Ansteckungsverdacht und im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung der Sperre suspendiert beziehungsweise entzogen.
 
-<sup>2</sup> Das BLV erlässt Vorschriften technischer Art über die Durchführung der Überwachung der Rinderbestände. Es kann darin vorschreiben, dass die neugeborenen Kälber und die Totgeburten bis spätestens fünf Tage nach der Geburt virologisch auf BVD untersucht und die neugeborenen Kälber unter Verbringungssperre gestellt werden, bis ein negatives Untersuchungsergebnis vorliegt.
+<sup>2</sup> Das BLV erlässt Vorschriften technischer Art über die Durchführung der Überwachung der Tierbestände. Es kann darin vorschreiben, dass die neugeborenen Kälber und die Totgeburten bis spätestens fünf Tage nach der Geburt virologisch auf BVD untersucht und die neugeborenen Kälber unter Verbringungssperre gestellt werden, bis ein negatives Untersuchungsergebnis vorliegt.
 
-###### Art. 174c[^382] Ansteckungsverdacht
+###### Art. 174c[^475] Ansteckungsverdacht
 
 <sup>1</sup> Ansteckungsverdacht auf BVD liegt vor, wenn epidemiologische Hinweise auf eine mögliche Ansteckung von Tieren eines Bestandes mit dem BVD-Virus vorliegen, auch wenn die Ansteckungsquelle labordiagnostisch nicht mehr nachgewiesen werden kann.
 
-<sup>2</sup> Besteht ein Ansteckungsverdacht, so ordnet der Kantonstierarzt die Verbringungssperre über die Rinder an, die möglicherweise mit dem BVD-Virus Kontakt hatten und bei denen eine Trächtigkeit nicht ausgeschlossen werden kann.
+<sup>2</sup> Besteht ein Ansteckungsverdacht, so ordnet der Kantonstierarzt die Verbringungssperre über die Tiere an, die möglicherweise mit dem BVD-Virus Kontakt hatten und bei denen eine Trächtigkeit nicht ausgeschlossen werden kann.[^476]
 
 <sup>3</sup>
 
@@ -2611,81 +2757,81 @@ Die Verbringungssperre für ein Tier wird aufgehoben, sobald:
 - a. die Trächtigkeit widerlegt oder vorzeitig beendet ist;
 - b. die virologische Untersuchung des Kalbes oder der Totgeburt einen negativen Befund ergeben hat.
 
-<sup>4</sup> Vom Zeitpunkt des Abkalbens eines Tieres nach Absatz 2 bis zum Vorliegen eines negativen Befundes der virologischen Untersuchung des Kalbes oder der Totgeburt dürfen keine Rinder die betroffene Tierhaltung verlassen. Die Abgabe von Tieren direkt zur Schlachtung ist gestattet.
+<sup>4</sup> Vom Zeitpunkt des Abkalbens eines Tieres nach Absatz 2 bis zum Vorliegen eines negativen Befundes der virologischen Untersuchung des Kalbes oder der Totgeburt dürfen keine Tiere die betroffene Tierhaltung verlassen. Die Abgabe von Tieren direkt zur Schlachtung ist gestattet.[^477]
 
-###### Art. 174d[^383] Verdachtsfall
+###### Art. 174d[^478] Verdachtsfall
 
 <sup>1</sup>
 
 Verdacht auf BVD liegt vor, wenn:
 
 - a. die virologische Erstuntersuchung eines Tieres einen positiven Befund ergeben hat; oder
-- b. die serologische Untersuchung einer Gruppe von Rindern eines Bestandes im Rahmen der BVD-Überwachung oder -Bekämpfung einen positiven Befund ergeben hat.
+- b.[^479] die serologische Untersuchung einer Gruppe von Tieren eines Bestandes im Rahmen der BVD-Überwachung oder -Bekämpfung einen positiven Befund ergeben hat.
 
 <sup>2</sup>
 
-Der Kantonstierarzt ordnet im Verdachtsfall über alle Bestände der betroffenen Rinderhaltung an:
+Der Kantonstierarzt ordnet im Verdachtsfall über alle Bestände der betroffenen Tierhaltung an:[^480]
 
 - a. die einfache Sperre 1. Grades bis zur Widerlegung des Verdachts;
 - b. die virologische Untersuchung aller verdächtigen Tiere auf BVD.
 
-<sup>3</sup> Der Kantonstierarzt kann die Massnahmen nach Absatz 2 auf andere Bestände ausdehnen, wenn epidemiologische Hinweise darauf vorliegen, dass die Ansteckungsquelle ausserhalb der betroffenen Rinderhaltung liegt.
+<sup>3</sup> Der Kantonstierarzt kann die Massnahmen nach Absatz 2 auf andere Bestände ausdehnen, wenn epidemiologische Hinweise darauf vorliegen, dass die Ansteckungsquelle ausserhalb der betroffenen Tierhaltung liegt.[^481]
 
 <sup>4</sup> Der Verdacht gilt als widerlegt, wenn die virologische Untersuchung bei allen untersuchten Tieren einen negativen Befund ergeben hat.
 
-###### Art. 174e[^384] Seuchenfall
+###### Art. 174e[^482] Seuchenfall
 
 <sup>1</sup>
 
-Der Kantonstierarzt verhängt bei Feststellung von BVD die einfache Sperre 1. Grades über alle Bestände der verseuchten Rinderhaltung. Ausserdem ordnet er an:
+Der Kantonstierarzt verhängt bei Feststellung von BVD die einfache Sperre 1. Grades über alle Bestände der verseuchten Tierhaltung. Ausserdem ordnet er an:[^483]
 
 - a. die Schlachtung des verseuchten Tieres und der direkten Nachkommen von verseuchten weiblichen Tieren;
 - b. die Ermittlung und die virologische Untersuchung der Mütter der verseuchten Tiere;
 - c. die Durchführung von epidemiologischen Abklärungen zur Ermittlung der Ansteckungsquelle;
-- d. die Ermittlung der Rinder, die mit den verseuchten Tieren Kontakt hatten und bei denen eine Trächtigkeit nicht ausgeschlossen werden kann;
+- d.[^484] die Ermittlung der Tiere, die mit den verseuchten Tieren Kontakt hatten und bei denen eine Trächtigkeit nicht ausgeschlossen werden kann;
 - e. die virologische Untersuchung der Kälber und der Totgeburten von Tieren nach Buchstabe d bis spätestens fünf Tage nach der Geburt;
 - f. die Verbringungssperre über die Tiere nach Buchstabe d bis zur Widerlegung oder zum vorzeitigen Ende der Trächtigkeit oder bis die virologische Untersuchung des Kalbes oder der Totgeburt einen negativen Befund ergeben hat;
 - g. die Verbringungssperre über die Tiere nach Buchstabe e, bis die virologische Untersuchung einen negativen Befund ergeben hat.
 
 <sup>2</sup> Er hebt die einfache Sperre 1. Grades auf, sobald die epidemiologischen Abklärungen abgeschlossen sind, frühestens jedoch 14 Tage nachdem alle verseuchten Tiere des Bestandes ausgemerzt worden sind.
 
-<sup>2bis</sup> Er ordnet spätestens ein Jahr nach Aufhebung aller Sperren die serologische Untersuchung einer Gruppe von Rindern des Bestandes auf BVD an.[^385]
+<sup>2bis</sup> Er ordnet spätestens ein Jahr nach Aufhebung aller Sperren die serologische Untersuchung einer Gruppe von Rindern des Bestandes auf BVD an.[^485]
 
-<sup>3</sup> Vom Zeitpunkt des Abkalbens eines Tieres nach Absatz 1 Buchstabe d bis zum Vorliegen eines negativen Befunds der virologischen Untersuchung des Kalbes oder der Totgeburt dürfen keine Rinder die betroffene Tierhaltung verlassen. Die Abgabe von Tieren direkt zur Schlachtung ist gestattet.
+<sup>3</sup> Vom Zeitpunkt des Abkalbens eines Tieres nach Absatz 1 Buchstabe d bis zum Vorliegen eines negativen Befunds der virologischen Untersuchung des Kalbes oder der Totgeburt dürfen keine Tiere die betroffene Tierhaltung verlassen. Die Abgabe von Tieren direkt zur Schlachtung ist gestattet.[^486]
 
-###### Art. 174f[^386] Viehmärkte und Viehausstellungen
+###### Art. 174f[^487] Viehmärkte und Viehausstellungen
 
-Auf Viehmärkten und Viehausstellungen dürfen nur Rinder aufgeführt werden, die aus einem anerkannt BVD-freien Betrieb stammen. Ausgenommen sind Schlachtviehmärkte, wenn sichergestellt ist, dass alle aufgeführten Rinder anschliessend direkt zur Schlachtung gehen.
+Auf Viehmärkten und Viehausstellungen dürfen nur Tiere aufgeführt werden, die aus einer anerkannt BVD-freien Tierhaltung stammen. Ausgenommen sind Schlachtvieh-märkte, wenn sichergestellt ist, dass alle aufgeführten Tiere anschliessend direkt zur Schlachtung gehen.
 
-###### Art. 174g[^387] Impfungen
+###### Art. 174g[^488] Impfungen
 
 Impfungen gegen BVD sind verboten.
 
-###### Art. 174h und 174i [^388]
+###### Art. 174h und 174i [^489]
 
-### 9. Abschnitt:[^389] Transmissible spongiforme Enzephalopathien
+### 9. Abschnitt:[^490] Transmissible spongiforme Enzephalopathien
 
 #### A. Gemeinsame Bestimmungen
 
-###### Art. 175[^390] Geltungsbereich
+###### Art. 175[^491] Geltungsbereich
 
 Die Vorschriften dieses Abschnitts gelten, unter Vorbehalt von Artikel 181, für die Bekämpfung der Transmissiblen spongiformen Enzephalopatien (TSE) von Tieren der Rinder-, Schaf- und Ziegengattung.
 
 ###### Art. 176 Diagnose und Probenahme
 
-<sup>1</sup> Eine TSE liegt vor, wenn klassisch oder atypisch verändertes Prion-Protein nachgewiesen und der Befund vom Referenzlaboratorium bestätigt wurde.[^391]
+<sup>1</sup> Eine TSE liegt vor, wenn klassisch oder atypisch verändertes Prion-Protein nachgewiesen und der Befund vom Referenzlaboratorium bestätigt wurde.[^492]
 
 <sup>2</sup> Probenahmen an geschlachteten Tieren müssen unter der direkten Aufsicht des amtlichen Tierarztes durchgeführt und aufgezeichnet werden.
 
-<sup>3</sup> Die Proben dürfen nur in Laboratorien untersucht werden, die vom BLV anerkannt sind. Die Untersuchungsverfahren müssen vom BLV genehmigt sein.[^392]
+<sup>3</sup> Die Proben dürfen nur in Laboratorien untersucht werden, die vom BLV anerkannt sind. Die Untersuchungsverfahren müssen vom BLV genehmigt sein.[^493]
 
-<sup>4</sup> Das BLV erlässt Vorschriften technischer Art über die Probenahme, die Behandlung der Schlachttierkörper und die weiteren Untersuchungen.[^393]
+<sup>4</sup> Das BLV erlässt Vorschriften technischer Art über die Probenahme, die Behandlung der Schlachttierkörper und die weiteren Untersuchungen.[^494]
 
 ###### Art. 177 Überwachung
 
 <sup>1</sup> Das BLV legt nach Anhörung der Kantone ein Programm zur Überwachung der Rinder‑, Schaf- und Ziegenbestände fest*.*
 
-<sup>2</sup> Es erstellt nach Anhören der Kantonstierärzte einen Notfallplan für den Fall, dass eine TSE auftritt, die in dieser Verordnung nicht geregelt ist.[^394]
+<sup>2</sup> Es erstellt nach Anhören der Kantonstierärzte einen Notfallplan für den Fall, dass eine TSE auftritt, die in dieser Verordnung nicht geregelt ist.[^495]
 
 ###### Art. 178 Forschung
 
@@ -2693,7 +2839,7 @@ Das BLV unterstützt die Erforschung der epidemiologischen Zusammenhänge von ne
 
 #### B. Bovine spongiforme Enzephalopathie (BSE)
 
-###### Art. 179[^395] Überwachung
+###### Art. 179[^496] Überwachung
 
 Tiere der Rindergattung ab einem nachweislichen oder vermuteten Alter von 48 Monaten sind auf verändertes Prion-Protein zu untersuchen, wenn sie:
 
@@ -2705,12 +2851,12 @@ Tiere der Rindergattung ab einem nachweislichen oder vermuteten Alter von 48 Mon
 
 <sup>1</sup>
 
-Klinischer Verdacht auf BSE liegt vor, wenn bei Rindern:[^396]
+Klinischer Verdacht auf BSE liegt vor, wenn bei Rindern:[^497]
 
 - a. eine progressive Leistungsabnahme sowie andere für BSE typische Krankheitsmerkmale auftreten;
 - b. BSE klinisch nicht ausgeschlossen werden kann.
 
-<sup>2</sup> Labordiagnostischer Verdacht auf BSE liegt vor, wenn bei Rindern, bei denen kein klinischer Verdacht vorliegt, verändertes Prion-Protein nachgewiesen wurde.[^397]
+<sup>2</sup> Labordiagnostischer Verdacht auf BSE liegt vor, wenn bei Rindern, bei denen kein klinischer Verdacht vorliegt, verändertes Prion-Protein nachgewiesen wurde.[^498]
 
 ###### Art. 179b Massnahmen im Verdachtsfall
 
@@ -2720,13 +2866,13 @@ Klinischer Verdacht auf BSE liegt vor, wenn bei Rindern:[^396]
 
 <sup>3</sup>
 
-Bestätigt die klinische Untersuchung den Verdacht auf BSE, so ordnet der Kantonstierarzt an, dass:[^398]
+Bestätigt die klinische Untersuchung den Verdacht auf BSE, so ordnet der Kantonstierarzt an, dass:[^499]
 
-- a.[^399] das verdächtige Tier unblutig getötet und der Tierkörper direkt verbrannt wird;
+- a.[^500] das verdächtige Tier unblutig getötet und der Tierkörper direkt verbrannt wird;
 - b. der Kopf des Tieres in das Referenzlaboratorium eingesandt wird;
 - c. alle Tiere der Rindergattung registriert werden, die im Zeitraum von einem Jahr vor bis einem Jahr nach der Geburt des verseuchten Tieres geboren wurden und sich in diesem Zeitraum in einem Bestand, in dem das verseuchte Tier geboren und aufgezogen wurde, befunden haben.
 
-<sup>4</sup> Tritt bei einem Schlachttier auf dem Transport oder im Schlachtbetrieb ein Verdachtsfall nach Artikel 179*a* Absatz 1 ein, so muss dies unverzüglich der Fleischkontrolle gemeldet werden. Das Tier darf nicht geschlachtet werden.[^400]
+<sup>4</sup> Tritt bei einem Schlachttier auf dem Transport oder im Schlachtbetrieb ein Verdachtsfall nach Artikel 179*a* Absatz 1 ein, so muss dies unverzüglich der Fleischkontrolle gemeldet werden. Das Tier darf nicht geschlachtet werden.[^501]
 
 <sup>5</sup> Wird verändertes Prion-Protein labordiagnostisch nachgewiesen, so muss das Probematerial zur Bestätigung des Befundes umgehend an das Referenzlaboratorium weitergeleitet werden.
 
@@ -2741,25 +2887,25 @@ Der Kantonstierarzt ordnet bei Feststellung von BSE an, dass:
   alle Tiere der Rindergattung klinisch untersucht werden, die aus einem Bestand sind, in welchem:
   - 1. sich das verseuchte Tier unmittelbar vor der Tötung befunden hat,
   - 2. das verseuchte Tier geboren und aufgezogen wurde;
-- c.[^401] alle Tiere der Rindergattung, die im Zeitraum von einem Jahr vor bis einem Jahr nach der Geburt des verseuchten Tieres geboren wurden und sich in diesem Zeitraum in einem Bestand nach Buchstabe b Ziffer 2 befunden haben, registriert und spätestens am Ende der Produktionsphase getötet werden;
+- c.[^502] alle Tiere der Rindergattung, die im Zeitraum von einem Jahr vor bis einem Jahr nach der Geburt des verseuchten Tieres geboren wurden und sich in diesem Zeitraum in einem Bestand nach Buchstabe b Ziffer 2 befunden haben, registriert und spätestens am Ende der Produktionsphase getötet werden;
 - d. alle direkten Nachkommen verseuchter Kühe, die in den zwei Jahren vor der Diagnose geboren wurden, getötet werden;
-- e.[^402] von allen getöteten Tieren der Rindergattung ab einem Alter von 24 Monaten Proben zur Untersuchung auf verändertes Prion-Protein entnommen werden;
+- e.[^503] von allen getöteten Tieren der Rindergattung ab einem Alter von 24 Monaten Proben zur Untersuchung auf verändertes Prion-Protein entnommen werden;
 - f. die verseuchten Örtlichkeiten und Geräte gereinigt werden.
 
 <sup>2</sup> Der Kantonstierarzt bescheinigt dem Tierhalter den Abschluss der Massnahmen nach Absatz 1 und teilt ihm das Untersuchungsergebnis der Proben mit.
 
 ###### Art. 179d Entfernung des spezifizierten Risikomaterials <br>und andere Massnahmen beim Schlachten und Zerlegen
 
-<sup>1</sup> Als spezifiziertes Risikomaterial gelten der Schädel ohne Unterkiefer, das Hirn, die Augen und das Rückenmark von über 12 Monate alten Rindern.[^403]
+<sup>1</sup> Als spezifiziertes Risikomaterial gelten der Schädel ohne Unterkiefer, das Hirn, die Augen und das Rückenmark von über 12 Monate alten Rindern.[^504]
 
 <sup>1bis</sup>
 
-Bei Rindern, die aus Staaten stammen, die über ein kontrolliertes oder über ein unbestimmtes BSE-Risiko nach der Entscheidung 2007/453/EG[^404] verfügen, gelten zusätzlich als spezifiziertes Risikomaterial:
+Bei Rindern, die aus Staaten stammen, die über ein kontrolliertes oder über ein unbestimmtes BSE-Risiko nach der Entscheidung 2007/453/EG[^505] verfügen, gelten zusätzlich als spezifiziertes Risikomaterial:
 
 - a. von Rindern aller Altersgruppen: die Tonsillen, die letzten vier Meter des Dünndarms, das Caecum und das Mesenterium;
-- b. von über 30 Monate alten Rindern: die Wirbelsäule ohne Schwanzwirbel, die Dorn- und Querfortsätze der Hals-, Brust- und Lendenwirbel und die Crista sacralis mediana sowie der Kreuzbeinflügel einschliesslich der Spinalganglien.[^405]
+- b. von über 30 Monate alten Rindern: die Wirbelsäule ohne Schwanzwirbel, die Dorn- und Querfortsätze der Hals-, Brust- und Lendenwirbel und die Crista sacralis mediana sowie der Kreuzbeinflügel einschliesslich der Spinalganglien.[^506]
 
-<sup>2</sup> Das spezifizierte Risikomaterial ist direkt nach dem Schlachten als tierisches Nebenprodukt der Kategorie 1 nach Artikel 22 VTNP[^406] zu entsorgen.[^407]
+<sup>2</sup> Das spezifizierte Risikomaterial ist direkt nach dem Schlachten als tierisches Nebenprodukt der Kategorie 1 nach Artikel 22 VTNP[^507] zu entsorgen.[^508]
 
 <sup>3</sup> Die Hirnbasis darf nach dem Betäuben nicht zerstört werden.
 
@@ -2771,7 +2917,7 @@ Bei Rindern, die aus Staaten stammen, die über ein kontrolliertes oder über ei
 
 #### C. Traberkrankheit
 
-###### Art. 180[^408] Verdachtsfall
+###### Art. 180[^509] Verdachtsfall
 
 <sup>1</sup> Klinischer Verdacht auf Traberkrankheit liegt vor, wenn bei Schafen und Ziegen chronischer Juckreiz, zentralnervöse Störungen oder andere für die Traberkrankheit typische Krankheitsmerkmale auftreten.
 
@@ -2787,17 +2933,17 @@ Bei Rindern, die aus Staaten stammen, die über ein kontrolliertes oder über ei
 
 <sup>4</sup>
 
-Bestätigt die klinische Untersuchung den Verdacht auf die Traberkrankheit, so ordnet der Kantonstierarzt an, dass:[^409]
+Bestätigt die klinische Untersuchung den Verdacht auf die Traberkrankheit, so ordnet der Kantonstierarzt an, dass:[^510]
 
 - a. das verdächtige Tier unblutig getötet und der Tierkörper direkt verbrannt wird;
 - b. der Kopf des Tieres einschliesslich der Tonsillen in das Referenzlaboratorium eingesandt wird;
 - c. alle Tiere des Bestandes registriert werden.
 
-<sup>5</sup> Tritt bei einem Schlachttier auf dem Transport oder im Schlachtbetrieb ein Verdachtsfall nach Artikel 180 Absatz 1 ein, so muss dies unverzüglich der Fleischkontrolle gemeldet werden. Das Tier darf nur geschlachtet werden, wenn es der Kantonstierarzt erlaubt.[^410]
+<sup>5</sup> Tritt bei einem Schlachttier auf dem Transport oder im Schlachtbetrieb ein Verdachtsfall nach Artikel 180 Absatz 1 ein, so muss dies unverzüglich der Fleischkontrolle gemeldet werden. Das Tier darf nur geschlachtet werden, wenn es der Kantonstierarzt erlaubt.[^511]
 
 <sup>6</sup> Wird verändertes Prion-Protein labordiagnostisch nachgewiesen, so muss das Probematerial zur Bestätigung des Befundes umgehend an das Referenzlaboratorium weitergeleitet werden.
 
-###### Art. 180b[^411] Seuchenfall
+###### Art. 180b[^512] Seuchenfall
 
 <sup>1</sup>
 
@@ -2815,7 +2961,7 @@ Der Kantonstierarzt ordnet bei Feststellung von Traberkrankheit im Bestand, in d
 
 <sup>3</sup> Werden die in Absatz 1 Buchstabe f erwähnten Tiere einer Genotypisierung unterzogen, müssen diejenigen Tiere, die mindestens ein ARR-Allel und kein VRQ-Allel aufweisen, nicht getötet oder geschlachtet werden. Sobald der Bestand nur noch aus Tieren besteht, die mindestens ein ARR-Allel und kein VRQ-Allel aufweisen, wird die einfache Sperre 1. Grades aufgehoben.
 
-<sup>4</sup> Werden Tiere geschlachtet, die jünger sind als zwei Monate (Abs. 1 Bst. f), so müssen deren Kopf und Organe des Bauchraumes nach Artikel 22 Absatz 1 VTNP[^412] entsorgt werden.[^413]
+<sup>4</sup> Werden Tiere geschlachtet, die jünger sind als zwei Monate (Abs. 1 Bst. f), so müssen deren Kopf und Organe des Bauchraumes nach Artikel 22 Absatz 1 VTNP[^513] entsorgt werden.[^514]
 
 <sup>5</sup> Nach Absprache mit dem BLV kann der Kantonstierarzt ausnahmsweise bei seltenen Rassen auf die Tötung des Bestandes (Abs. 1 Bst. f) verzichten. In diesem Fall ist der Bestand während der Dauer der Sperre zweimal jährlich amtstierärztlich zu untersuchen. Die Sperre wird aufgehoben, wenn nach zwei Jahren kein weiterer Fall von Traberkrankheit aufgetreten ist. Werden während der Sperre Tiere zur Tötung abgegeben, so sind deren Köpfe einschliesslich der Tonsillen im Referenzlaboratorium zu untersuchen.
 
@@ -2827,9 +2973,9 @@ Als spezifiziertes Risikomaterial gilt folgendes Material von Schafen und Ziegen
 
 - a. das Gehirn in der Gehirnschale;
 - b. die Augen;
-- c. das Rückenmark mit der harten Rückenmarkhaut (*Dura mater*).[^414]
+- c. das Rückenmark mit der harten Rückenmarkhaut (*Dura mater*).[^515]
 
-<sup>2</sup> Das spezifizierte Risikomaterial ist direkt nach dem Schlachten als tierisches Nebenprodukt der Kategorie 1 zu entsorgen (Art. 22 VTNP[^415]).[^416] Das Rückenmark kann auch erst nach dem Zerlegen entsorgt werden, wenn es von ungespaltenen Schlachttierkörpern stammt, deren Wirbelsäule einschliesslich Rückenmark ungeöffnet wie spezifiziertes Risikomaterial entsorgt wird.
+<sup>2</sup> Das spezifizierte Risikomaterial ist direkt nach dem Schlachten als tierisches Nebenprodukt der Kategorie 1 zu entsorgen (Art. 22 VTNP[^516]).[^517] Das Rückenmark kann auch erst nach dem Zerlegen entsorgt werden, wenn es von ungespaltenen Schlachttierkörpern stammt, deren Wirbelsäule einschliesslich Rückenmark ungeöffnet wie spezifiziertes Risikomaterial entsorgt wird.
 
 <sup>3</sup> Die Hirnbasis darf nach dem Betäuben nicht zerstört werden.
 
@@ -2849,24 +2995,17 @@ Als spezifiziertes Risikomaterial gilt folgendes Material von Schafen und Ziegen
 
 <sup>3</sup> Er meldet dem BLV unverzüglich jeden Fall von spongiformer Enzephalopathie bei anderen Tierarten.
 
-### 9a. Abschnitt:[^417] Porcines reproduktives und respiratorisches Syndrom
+### 9a. Abschnitt:[^518] Porcines reproduktives und respiratorisches Syndrom
 
-###### Art. 182 Diagnose
+###### Art. 182[^519] Inkubationszeit
 
-<sup>1</sup>
-
-Das porcine reproduktive und respiratorische Syndrom (PRRS) liegt vor, wenn:
-
-- a. die serologische Untersuchung in einem Schweinebestand bei mehr als einem Tier einen positiven Befund ergeben hat; oder
-- b. das PRRS-Virus nachgewiesen wurde.
-
-<sup>2</sup> Die Inkubationszeit beträgt 21 Tage.
+Die Inkubationszeit beträgt 21 Tage.
 
 ###### Art. 183 Amtliche Anerkennung
 
 Alle Schweinebestände gelten als amtlich anerkannt PRRS-frei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die Anerkennung bis zur Aufhebung der Sperre entzogen.
 
-###### Art. 184 Verdachtsfall[^418]
+###### Art. 184 Verdachtsfall[^520]
 
 <sup>1</sup>
 
@@ -2877,9 +3016,9 @@ Verdacht auf PRRS liegt vor, wenn:
 - c. gehäuft Todesfälle bei Muttersauen festgestellt werden;
 - d. ein Abfall der Mastleistung um mehr als 20 Prozent beobachtet wird;
 - e. die serologische Untersuchung bei einem Tier einen positiven Befund ergeben hat; oder
-- f.[^419] für eine künstliche Besamung oder einen Embryotransfer importierte Samen, Eizellen oder Embryonen verwendet wurden.
+- f.[^521] für eine künstliche Besamung oder einen Embryotransfer importierte Samen, Eizellen oder Embryonen verwendet wurden.
 
-<sup>2</sup> Ein Verdacht nach Absatz 1 Buchstabe f liegt nicht vor, wenn für eine künstliche Besamung oder einen Embryotransfer tiefgefrorene importierte Samen, Eizellen oder Embryonen verwendet wurden, deren Herkunftsbetrieb frühestens 90 Tage nach der Entnahme negativ auf das PRRS-Virus getestet worden ist.[^420]
+<sup>2</sup> Ein Verdacht nach Absatz 1 Buchstabe f liegt nicht vor, wenn für eine künstliche Besamung oder einen Embryotransfer tiefgefrorene importierte Samen, Eizellen oder Embryonen verwendet wurden, deren Herkunftsbetrieb frühestens 90 Tage nach der Entnahme negativ auf das PRRS-Virus getestet worden ist.[^522]
 
 ###### Art. 185 Massnahmen imVerdachtsfall
 
@@ -2894,15 +3033,15 @@ Er ordnet zudem folgende Massnahmen an:
 - c. die serologische Untersuchung einer repräsentativen Auswahl von Tieren aus allen Produktionseinheiten, wenn keine Bestandesprobleme aufgetreten sind;
 - d. die Untersuchung zum Nachweis des Virus, wenn die repräsentative Auswahl (Bst. b und c) aus verendeten Tieren besteht;
 - e. die Vernichtung des Samens von Ebern, die serologisch positiv getestet worden sind;
-- f.[^421] die serologische Untersuchung und die Untersuchung zum Nachweis des Virus bei einer repräsentativen Auswahl von Muttersauen, bei denen für eine künstliche Besamung oder einen Embryotransfer importierte Samen, Eizellen oder Embryonen verwendet wurden.
+- f.[^523] die serologische Untersuchung und die Untersuchung zum Nachweis des Virus bei einer repräsentativen Auswahl von Muttersauen, bei denen für eine künstliche Besamung oder einen Embryotransfer importierte Samen, Eizellen oder Embryonen verwendet wurden.
 
-<sup>3</sup> Die Bestimmung der repräsentativen Auswahl (Abs. 2 Bst. b, c und f) erfolgt nach Rücksprache mit dem BLV aufgrund der Bestandesdaten.[^422]
+<sup>3</sup> Die Bestimmung der repräsentativen Auswahl (Abs. 2 Bst. b, c und f) erfolgt nach Rücksprache mit dem BLV aufgrund der Bestandesdaten.[^524]
 
-<sup>3bis</sup> Die Untersuchungen nach Absatz 2 Buchstabe f dürfen frühestens 21 Tage nach der künstlichen Besamung oder dem Embryotransfer durchgeführt werden.[^423]
+<sup>3bis</sup> Die Untersuchungen nach Absatz 2 Buchstabe f dürfen frühestens 21 Tage nach der künstlichen Besamung oder dem Embryotransfer durchgeführt werden.[^525]
 
 <sup>4</sup> Der Kantonstierarzt hebt die Sperre auf, wenn die Untersuchung der Tiere nach Absatz 2 einen negativen Befund ergeben hat.
 
-###### Art. 185a[^424] Seuchenfall
+###### Art. 185a[^526] Seuchenfall
 
 <sup>1</sup> Der Kantonstierarzt verhängt bei Feststellung von PRRS die einfache Sperre 1. Grades über den verseuchten Bestand.
 
@@ -2925,11 +3064,11 @@ b. eine weitere serologische Untersuchung einer repräsentativen Auswahl der ver
 
 <sup>6</sup> Die Bestimmung der repräsentativen Auswahl für die Nachuntersuchung erfolgt nach Rücksprache mit dem BLV aufgrund der Bestandesdaten.
 
-### 10. Abschnitt: Deckinfektionen der Rinder: Infektionen mit Campylobacter fetus und Tritrichomonas foetus[^425]
+### 10. Abschnitt: Deckinfektionen durch Campylobacter fetus und Tritrichomonas foetus[^527]
 
-###### Art. 186[^426] Geltungsbereich
+###### Art. 186[^528] Geltungsbereich
 
-Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der durch *Campyl**o**bacter fetus ssp. veneralis* und *Tritrichomonas foetus* verursachten Deckinfektionen der Rinder.
+Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der durch *Campylobacter fetus ssp. veneralis* und *Tritrichomonas foetus* verursachten Deckinfektionen der Rinder.
 
 ###### Art. 187 Überwachung
 
@@ -2943,7 +3082,7 @@ Der Kantonstierarzt ordnet die Absonderung von verdächtigen und ansteckungsverd
 
 <sup>1</sup>
 
-Der Kantonstierarzt verhängt bei Feststellung einer Deckinfektion die einfache Sperre 1. Grades über alle deckfähigen Rinder des verseuchten Bestandes. Ausserdem ordnet er im verseuchten Bestand an, dass:
+Der Kantonstierarzt verhängt bei Feststellung einer Deckinfektion die einfache Sperre 1. Grades über alle deckfähigen Tiere des verseuchten Bestandes. Ausserdem ordnet er im verseuchten Bestand an, dass:[^529]
 
 - a. alle deckfähigen Tiere untersucht werden;
 - b. die künstliche Besamung durchgeführt wird;
@@ -2957,7 +3096,7 @@ Er hebt die Sperre auf:
 - a. für verseuchte und ansteckungsverdächtige weibliche Rinder, wenn zwei Untersuchungen im Abstand von zwei Wochen einen negativen Befund ergeben haben;
 - b. für verseuchte und ansteckungsverdächtige Stiere, wenn drei Untersuchungen im Abstand von je zwei Wochen einen negativen Befund ergeben haben.
 
-### 10a. Abschnitt:[^427] Besnoitiose
+### 10a. Abschnitt:[^530] Besnoitiose
 
 ###### Art. 189a Geltungsbereich und Diagnose
 
@@ -3004,18 +3143,11 @@ Er hebt die Sperre auf, nachdem:
 
 ### 11. Abschnitt: Brucellose der Schafe und Ziegen
 
-###### Art. 190 Geltungsbereich und Diagnose
+###### Art. 190[^531] Geltungsbereich und Inkubationszeit
 
-<sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Brucellose der Schafe und Ziegen infolge von Infektionen mit *Brucella melitensis.*
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der Brucellose der Schafe und Ziegen infolge von Infektionen mit *Brucella abortus, B. melitensis* und *B. suis*.
 
-<sup>2</sup>
-
-Brucellose der Schafe und Ziegen liegt vor, wenn:
-
-- a. die serologische oder die allergische Untersuchung einen positiven Befund ergeben hat; oder
-- b. im Untersuchungsmaterial*Brucella melitensis* nachgewiesen wurde.
-
-<sup>3</sup> Die Inkubationszeit beträgt 120 Tage.
+<sup>2</sup> Die Inkubationszeit beträgt 180 Tage.
 
 ###### Art. 191 Amtliche Anerkennung und Überwachung
 
@@ -3049,7 +3181,7 @@ Der Kantonstierarzt verhängt bei Feststellung von Brucellose der Schafe und Zie
 - a. der ganze Bestand sofort ausgemerzt wird; sind weniger als 10 Prozent der Tiere verseucht, kann sich die Ausmerzung auf die verseuchten Tiere beschränken;
 - b. Tiere, die verworfen haben oder bei denen der Erreger nachgewiesen wurde, unverzüglich getötet und entsorgt werden;
 - c. alle Nachgeburten und abortierten Föten entsorgt werden;
-- d. die Milch verseuchter und verdächtiger Tiere als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^428] entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
+- d. die Milch verseuchter und verdächtiger Tiere als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^532] entsorgt oder gekocht und im eigenen Bestand als Tierfutter verwertet wird;
 - e. die Stallungen gereinigt und desinfiziert werden.
 
 <sup>2</sup>
@@ -3057,7 +3189,7 @@ Der Kantonstierarzt verhängt bei Feststellung von Brucellose der Schafe und Zie
 Er hebt die Sperre auf, nachdem:
 
 - a. alle Tiere des Bestandes ausgemerzt und die Stallungen gereinigt und desinfiziert worden sind; oder
-- b. zwei serologische oder allergische Untersuchungen aller Schafe und Ziegen, die älter sind als sechs Monate, negative Befunde ergeben haben; die erste Untersuchung darf frühestens nach Ausmerzung des letzten verdächtigen oder verseuchten Tieres und die zweite frühestens 120 Tage nach der ersten Untersuchung erfolgen.
+- b.[^533] zwei serologische oder allergische Untersuchungen aller Schafe und Ziegen, die älter sind als sechs Monate, negative Befunde ergeben haben; die erste Untersuchung darf frühestens 90 Tagen nach Ausmerzung des letzten verdächtigen oder verseuchten Tieres und die zweite Untersuchung frühestens 180 Tage nach der ersten erfolgen.
 
 ###### Art. 195 Schlachtung
 
@@ -3069,16 +3201,11 @@ Er hebt die Sperre auf, nachdem:
 
 ### 12. Abschnitt: Infektiöse Agalaktie
 
-###### Art. 196 Geltungsbereich und Diagnose
+###### Art. 196 Geltungsbereich[^534]
 
 <sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Infektiösen Agalaktie bei Milchschafen und Ziegen.
 
-<sup>2</sup>
-
-Infektiöse Agalaktie liegt vor, wenn:
-
-- a. die serologische Untersuchung einen positiven Befund ergeben hat; oder
-- b. im Untersuchungsmaterial*Mycoplasma agalactiae ssp. agalactiae*nachgewiesen wurde.
+<sup>2</sup> …[^535]
 
 <sup>3</sup> Die Inkubationszeit beträgt 30 Tage.
 
@@ -3108,26 +3235,17 @@ Er hebt die Sperre auf, nachdem:
 
 ### 13. Abschnitt: …
 
-###### Art. 200–203a[^429]
+###### Art. 200–203a[^536]
 
-### 14. Abschnitt: Pferdeseuchen: Beschälseuche, Infektiöse Anämie, Rotz[^430]
+### 14. Abschnitt: Pferdeseuchen: Beschälseuche und Infektiöse Anämie[^537]
 
 ###### Art. 204 Geltungsbereich und Diagnose
 
-<sup>1</sup>
-
-Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der folgenden Seuchen bei Pferden, Eseln, Zebras und bei den Kreuzungen zwischen diesen:
-
-- a. Beschälseuche (*Trypanosoma equiperdum*);
-- b.[^431] …
-- c. Infektiöse Anämie;
-- d. Rotz.
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der Beschälseuche und der Infektiösen Anämie bei Pferden, Eseln und Zebras sowie bei den Kreuzungen zwischen diesen.[^538]
 
 <sup>2</sup> Das BLV bestimmt die Untersuchungsmethoden zum Nachweis der Pferdeseuchen. Es berücksichtigt dabei die vom Internationalen Tierseuchenamt anerkannten Untersuchungsmethoden.
 
-###### Art. 205[^432] Meldepflicht
-
-Der Kantonstierarzt meldet jeden Ausbruch von Rotz dem Kantonsarzt.
+###### Art. 205[^539]
 
 ###### Art. 206 Verdachts- und Seuchenfall
 
@@ -3142,14 +3260,9 @@ Im Seuchenfall ordnet der Kantonstierarzt an:
 - c. die Ausmerzung der verseuchten Tiere;
 - d. die Reinigung und Desinfektion der Stallungen.
 
-<sup>2bis</sup> Bei Feststellung von Infektiöser Anämie ordnet der Kantonstierarzt zusätzlich die Ausdehnung der einfachen Sperre 1. Grades auf alle Equidenhaltungen im Umkreis von mindestens einem Kilometer um den verseuchten Bestand an.[^433]
+<sup>2bis</sup> Bei Feststellung von Infektiöser Anämie ordnet der Kantonstierarzt zusätzlich die Ausdehnung der einfachen Sperre 1. Grades auf alle Equidenhaltungen im Umkreis von mindestens einem Kilometer um den verseuchten Bestand an.[^540]
 
-<sup>3</sup>
-
-Bei Feststellung von Rotz ordnet der Kantonstierarzt zusätzlich an:[^434]
-
-- a. die Tötung und Entsorgung der verseuchten Tiere;
-- b. die Untersuchung der zur Schlachtung bestimmten Tiere des gesperrten Bestandes durch den amtlichen Tierarzt.
+<sup>3</sup> …[^541]
 
 <sup>4</sup> Die Sperre wird aufgehoben, wenn die Untersuchung der verbleibenden Tiere den Nachweis erbracht hat, dass sie frei von Seuchenerregern sind.
 
@@ -3158,22 +3271,15 @@ Bei Feststellung von Rotz ordnet der Kantonstierarzt zusätzlich an:[^434]
 Bei Infektiöser Anämie wird die Sperre aufgehoben, wenn:
 
 - a. nach dem Ausmerzen der verseuchten Tiere alle übrigen Equiden zweimal im Abstand von mindestens 90 Tagen mit negativem Laborbefund untersucht worden sind; oder
-- b. die verseuchten Tiere ausgemerzt wurden und feststeht, dass sie seit ihrer Ankunft im Bestand so gehalten wurden, dass eine Weiterverbreitung der Krankheit ausgeschlossen ist.[^435]
+- b. die verseuchten Tiere ausgemerzt wurden und feststeht, dass sie seit ihrer Ankunft im Bestand so gehalten wurden, dass eine Weiterverbreitung der Krankheit ausgeschlossen ist.[^542]
 
 ### 15. Abschnitt: Brucellose der Schweine
 
-###### Art. 207 Geltungsbereich und Diagnose
+###### Art. 207[^543] Geltungsbereich und Inkubationszeit
 
-<sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Brucellose der Schweine infolge von Infektionen mit *Brucella suis*sowie mit*Brucella abortus*und*Brucella melitensis.*
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der Brucellose der Schweine infolge von Infektionen mit *Brucella abortus*, *B. melitensis* und *B. suis*.
 
-<sup>2</sup>
-
-Brucellose der Schweine liegt vor, wenn:
-
-- a. im Untersuchungsmaterial*Brucella suis, abortus*oder *meliten**sis* nachgewiesen wurde;
-- b. die serologische Untersuchung eines Tieres, das aus einem Bestand stammt, in dem die Brucellose bereits nach Buchstabe a festgestellt wurde, einen positiven Befund ergeben hat.
-
-<sup>3</sup> Die Inkubationszeit beträgt 90 Tage.
+<sup>2</sup> Die Inkubationszeit beträgt 90 Tage.
 
 ###### Art. 208 Amtliche Anerkennung
 
@@ -3197,7 +3303,7 @@ Der Kantonstierarzt verhängt bei Feststellung von Brucellose der Schweine die e
 
 - a. die verseuchten und verdächtigen Tiere unverzüglich getötet und entsorgt werden;
 - b. verdächtige Schweine mit Anzeichen von Verwerfen sowie normal ferkelnde Tiere vor dem Abgang des Fruchtwassers abgesondert werden;
-- c. alle Nachgeburten und abortierten Föten bakteriologisch untersucht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^436] entsorgt werden;
+- c. alle Nachgeburten und abortierten Föten bakteriologisch untersucht und als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^544] entsorgt werden;
 - d. die Stallungen gereinigt und desinfiziert werden.
 
 <sup>2</sup>
@@ -3211,9 +3317,9 @@ Er hebt die Sperre auf, nachdem:
 
 ### 1. Abschnitt: Allgemeines
 
-###### Art. 212
+###### Art. 212[^545]
 
-Dieses Kapitel erfasst die zu bekämpfenden Seuchen mit Ausnahme der Infektiösen Pankreasnekrose (Art. 285 ff.) und der Krebspest (Art. 288 ff.).
+Dieses Kapitel erfasst die zu bekämpfenden Seuchen mit Ausnahme der Krebspest und der Infektion mit dem Virus der Weisspünktchenkrankheit bei Krebstieren.
 
 ### 2. Abschnitt: Leptospirose
 
@@ -3247,21 +3353,21 @@ Der Kantonstierarzt ordnet bei der Feststellung von Leptospirose im verseuchten 
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und b TSG werden nicht entschädigt.
 
-### 3. Abschnitt:[^437] Caprine Arthritis-Enzephalitis[^438]
+### 3. Abschnitt:[^546] Caprine Arthritis-Enzephalitis[^547]
 
 ###### Art. 217 Diagnose
 
-<sup>1</sup> Caprine Arthritis-Enzephalitis (CAE) liegt vor, wenn die serologische Untersuchung einen positiven Befund ergeben hat oder der Erreger nachgewiesen wurde.[^439]
+<sup>1</sup> Caprine Arthritis-Enzephalitis (CAE) liegt vor, wenn die serologische Untersuchung einen positiven Befund ergeben hat oder der Erreger nachgewiesen wurde.[^548]
 
 <sup>2</sup> Das BLV bestimmt die Untersuchungsmethoden zum Nachweis der CAE.
 
 <sup>3</sup> Die Inkubationszeit beträgt zwei Jahre.
 
-###### Art. 218 Amtliche Anerkennung[^440]
+###### Art. 218 Amtliche Anerkennung[^549]
 
 <sup>1</sup> Alle Ziegenbestände gelten als amtlich anerkannt CAE-frei. Im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die Anerkennung bis zur Aufhebung der Sperre entzogen.
 
-<sup>2</sup> …[^441]
+<sup>2</sup> …[^550]
 
 ###### Art. 219 Verdachtsfall
 
@@ -3278,7 +3384,7 @@ Verdacht auf CAE liegt vor, wenn klinische Symptome darauf hinweisen. Besteht ei
 
 <sup>4</sup>
 
-Der Verdacht gilt als widerlegt, wenn:
+Der Ansteckungsverdacht gilt als widerlegt, wenn:[^551]
 
 - a. zwei Untersuchungen der ansteckungsverdächtigen Tiere im Abstand von sechs Monaten einen negativen Befund ergeben haben; oder
 - b. die ansteckungsverdächtigen Tiere unverzüglich ausgemerzt wurden und sechs Monate danach eine Untersuchung aller Tiere einen negativen Befund ergeben hat.
@@ -3329,7 +3435,7 @@ Wird bei Klauentieren Salmonellose festgestellt, so ordnet der Kantonstierarzt d
 - c. die infizierten Örtlichkeiten und Geräte täglich gereinigt und desinfiziert werden;
 - d. die Milch von Tieren, die Salmonellen ausscheiden, pasteurisiert oder gekocht wird, falls sie als Tierfutter verwertet wird.
 
-<sup>2</sup> Der Tierhalter darf nur klinisch gesunde Tiere zur Schlachtung abgeben. Er benötigt hierzu die Bewilligung des amtlichen Tierarztes. Dieser bringt auf dem Begleitdokument den Vermerk «Salmonellose, zur direkten Schlachtung in …» an.[^442]
+<sup>2</sup> Der Tierhalter darf nur klinisch gesunde Tiere zur Schlachtung abgeben. Er benötigt hierzu die Bewilligung des amtlichen Tierarztes. Dieser bringt auf dem Begleitdokument den Vermerk «Salmonellose, zur direkten Schlachtung in …» an.[^552]
 
 <sup>3</sup> Erkranken andere Tiere als Klauentiere an Salmonellose, so müssen Massnahmen nach den Absätzen 1 und 2 getroffen werden, soweit sie geeignet sind, eine Gefährdung des Menschen oder eine Weiterverbreitung der Seuche zu verhindern.
 
@@ -3344,7 +3450,7 @@ Der Kantonstierarzt hebt die Sperrmassnahmen auf, wenn die Tiere, welche Salmone
 
 Die Halter von Klauentieren und Geflügel treffen hygienische Massnahmen zur Verhinderung von Salmonelleninfektionen. Sie sorgen insbesondere für die Reinigung und Desinfektion der Stallungen und Geräte vor jeder Wiederbesetzung sowie für die Bekämpfung von Schädlingen.
 
-###### Art. 226[^443]
+###### Art. 226[^553]
 
 ###### Art. 227 Entschädigung
 
@@ -3352,7 +3458,7 @@ Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d TSG werden nicht ent
 
 ### 5. Abschnitt: …
 
-###### Art. 228 und 229[^444]
+###### Art. 228 und 229[^554]
 
 ### 6. Abschnitt: Dasselkrankheit
 
@@ -3376,13 +3482,15 @@ Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und c TSG werden nicht entsch
 
 ###### Art. 233 Geltungsbereich und Diagnose
 
-<sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Brucellose der Widder infolge von Infektionen mit *Brucella ovi**s.*
+<sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Brucellose der Widder infolge von Infektionen mit *Brucella ovis.*
 
 <sup>2</sup> Brucellose der Widder liegt vor, wenn die serologische Untersuchung einen positiven Befund ergeben hat oder im Untersuchungsmaterial *Brucella ovis* nachgewiesen wurde.
 
 ###### Art. 234 Meldepflicht und erste Massnahmen
 
 <sup>1</sup> Das Untersuchungslaboratorium meldet serologisch oder bakteriologisch positive Befunde dem Kantonstierarzt.
+
+<sup>1bis</sup> Ziegenböcke, die gemeinsam mit Widdern gehalten werden, müssen bei einem serologisch oder bakteriologisch positiven Befund eines Widders aus demselben Bestand, getestet werden.[^555]
 
 <sup>2</sup> Die übrigen Vorschriften der Artikel 61–64 finden keine Anwendung.
 
@@ -3398,11 +3506,11 @@ Der Kanton kann anordnen, dass:
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und c TSG werden nicht entschädigt.
 
-### 8. Abschnitt:[^445] Paratuberkulose
+### 8. Abschnitt:[^556] Paratuberkulose
 
-###### Art. 236a[^446] Geltungsbereich
+###### Art. 236a[^557] Geltungsbereich
 
-Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Paratuberkulose bei Tieren der Rinder-, Schaf- und Ziegengattung, bei Büffeln und Neuweltkameliden sowie bei in Gehegen gehaltenen Wildwiederkäuern.
+Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der Paratuberkulose bei Tieren der Rinder-, Schaf- und Ziegengattung, bei Bisons, Büffeln und Kameliden sowie bei in Gehegen gehaltenen Wildwiederkäuern.
 
 ###### Art. 237 Diagnose und Probenahme
 
@@ -3428,9 +3536,9 @@ Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Paratuberkulo
 
 Bei jedem Verdachtsfall ordnet der Kantonstierarzt zusätzlich an, dass:
 
-- a.[^447] das verdächtige Tier abgesondert und unter Verbringungssperre gestellt wird;
-- b. [^448] die Nachkommen von weiblichen Tiere nach Buchstabe a, die innerhalb der letzten 12 Monate vor dem Verdachtsfall geboren wurden und sich noch im Bestand befinden, unter Verbringungssperre gestellt werden;
-- c. die Milch des verdächtigen Tiers als tierisches Nebenprodukt der Kategorie 2 nach Artikel 6 VTNP[^449] entsorgt wird.
+- a.[^558] das verdächtige Tier abgesondert und unter Verbringungssperre gestellt wird;
+- b.[^559] die Nachkommen von weiblichen Tieren nach Buchstabe a, die innerhalb der letzten 12 Monate vor dem Verdachtsfall geboren wurden, unter Verbringungssperre gestellt werden;
+- c. die Milch des verdächtigen Tiers als tierisches Nebenprodukt der Kategorie 2 nach Artikel 6 VTNP[^560] entsorgt wird.
 
 <sup>4</sup>
 
@@ -3443,62 +3551,62 @@ Der Verdacht auf Paratuberkulose gilt als widerlegt:
 
 <sup>1</sup>
 
-Der Kantonstierarzt verhängt bei Feststellung der Paratuberkulose die einfache Sperre 1. Grades über alle Bestände der verseuchten Tierhaltung. Ausserdem ordnet er an, dass:
+Bei jedem Seuchenfall ordnet der Kantonstierarzt zusätzlich an, dass:[^561]
 
-- a.[^450] die verseuchten Tiere abgesondert, getötet und entsorgt werden;
-- a<sup>b</sup><sup>is</sup>.[^451] die Nachkommen von weiblichen Tieren nach Buchstabe a, die innerhalb der letzten 12 Monate vor dem Seuchenfall geboren wurden und sich noch im Bestand befinden, abgesondert und bis spätestens im Alter von 12 Monaten geschlachtet werden;
+- a.[^562] die verseuchten Tiere abgesondert, getötet und entsorgt werden;
+- a<sup>bis</sup>.[^563] die Nachkommen von weiblichen Tieren nach Buchstabe a, die innerhalb der letzten 12 Monate vor dem Seuchenfall geboren wurden, abgesondert und bis spätestens im Alter von 12 Monaten geschlachtet werden;
 - b. die Tiere der empfänglichen Arten des Bestandes klinisch untersucht werden;
-- c. die Milch der verdächtigen und verseuchten Tiere als tierisches Nebenprodukt der Kategorie 2 nach Artikel 6 VTNP[^452] entsorgt wird;
+- c. die Milch der verdächtigen und verseuchten Tiere als tierisches Nebenprodukt der Kategorie 2 nach Artikel 6 VTNP[^564] entsorgt wird;
 - d. die Stallungen gereinigt und desinfiziert werden.
 
-<sup>1bis</sup> Er ordnet für die Tiere nach Absatz 1 Buchstabe a<sup>bis</sup> eine Verbringungssperre bis zu ihrer Schlachtung an.[^453]
+<sup>1bis</sup> Er ordnet für die Tiere nach Absatz 1 Buchstabe a<sup>bis</sup> eine Verbringungssperre bis zu ihrer Schlachtung an.[^565]
 
 <sup>2</sup>
 
 Er hebt die Sperre auf, nachdem:
 
 - a. die klinische Untersuchung abgeschlossen ist und dabei keine verdächtigen Tiere entdeckt wurden; und
-- b.[^454] die verseuchten Tiere getötet und entsorgt sowie die Stallungen gereinigt und desinfiziert worden sind.
+- b.[^566] die verseuchten Tiere getötet und entsorgt sowie die Stallungen gereinigt und desinfiziert worden sind.
 
 ###### Art. 239 Entschädigung
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d TSG werden nicht entschädigt.
 
-### 8a. Abschnitt:[^455] Blauzungenkrankheit und epizootische hämorrhagische Krankheit[^456]
+### 8a. Abschnitt:[^567] Blauzungenkrankheit und epizootische hämorrhagische Krankheit[^568]
 
-###### Art. 239a[^457] Allgemeines
+###### Art. 239a[^569] Allgemeines
 
-<sup>1</sup> Als empfänglich für die Blauzungenkrankheit (Bluetongue) und die epizootische hämorrhagische Krankheit (EHD) gelten alle Wiederkäuer und Kameliden.
+<sup>1</sup> Als empfänglich für die Blauzungenkrankheit (Bluetongue) und die epizootische hämorrhagische Krankheit (EHD) gelten alle Paarhufer mit Ausnahme von Schweinen.[^570]
 
-<sup>2</sup> Die Blauzungenkrankheit liegt vor, wenn in einem Bestand mit empfänglichen Tieren das Blauzungen-Virus nachgewiesen wurde.
+<sup>2</sup> Die Blauzungenkrankheit liegt vor, wenn in einem Bestand mit empfänglichen Tieren das Blauzungen-Virus der Serotypen 1 bis 24 nachgewiesen wurde.[^571]
 
 <sup>3</sup> Die EHD liegt vor, wenn in einem Bestand mit empfänglichen Tieren das EHD-Virus nachgewiesen wurde.
 
 ###### Art. 239b Überwachung
 
-Das BLV kann nach Anhören der Kantone ein Programm festlegen:[^458]
+Das BLV kann nach Anhören der Kantone ein Programm festlegen:[^572]
 
 - a. zur Überwachung der Bestände mit empfänglichen Tieren;
-- b.[^459] zur Überwachung der Mückenarten, die als Überträger von Blauzungen- und EHD-Viren in Frage kommen.
+- b.[^573] zur Überwachung der Mückenarten, die als Überträger von Blauzungen- und EHD-Viren in Frage kommen.
 
 ###### Art. 239c Verdachtsfall
 
 <sup>1</sup>
 
-Der Kantonstierarzt verhängt bei Seuchen- oder Ansteckungsverdacht auf Blauzungenkrankheit oder EHD die einfache Sperre 1. Grades über den verdächtigen Bestand. Ausserdem ordnet er an:[^460]
+Der Kantonstierarzt verhängt bei Seuchen- oder Ansteckungsverdacht auf Blauzungenkrankheit oder EHD die einfache Sperre 1. Grades über den verdächtigen Bestand. Ausserdem ordnet er an:[^574]
 
-- a.[^461] je nach Ausgangslage: die Untersuchung verdächtiger Tiere auf Blauzungen- und EHD-Viren oder auf einen der beiden Erreger;
+- a.[^575] je nach Ausgangslage: die Untersuchung verdächtiger Tiere auf Blauzungen- und EHD-Viren oder auf einen der beiden Erreger;
 - b. Massnahmen zur Verminderung des Mückenbefalls.
 
 <sup>2</sup> Der Verdacht gilt als widerlegt, wenn keine Viren nachgewiesen werden.
 
-<sup>3</sup> Das BLV kann Vorschriften technischer Art über die Probenahme und die Untersuchung der Proben sowie über die Massnahmen zur Verminderung des Mückenbefalls erlassen.[^462]
+<sup>3</sup> Das BLV kann Vorschriften technischer Art über die Probenahme und die Untersuchung der Proben sowie über die Massnahmen zur Verminderung des Mückenbefalls erlassen.[^576]
 
 ###### Art. 239d Seuchenfall
 
 <sup>1</sup>
 
-Der Kantonstierarzt verhängt bei Feststellung der Blauzungenkrankheit oder der EHD die einfache Sperre 1. Grades über den verseuchten Bestand. Ausserdem ordnet er an:[^463]
+Der Kantonstierarzt verhängt bei Feststellung der Blauzungenkrankheit oder der EHD die einfache Sperre 1. Grades über den verseuchten Bestand. Ausserdem ordnet er an:[^577]
 
 - a. die Tötung und Entsorgung schwer erkrankter Tiere;
 - b. Massnahmen zur Verminderung des Mückenbefalls.
@@ -3508,9 +3616,9 @@ Der Kantonstierarzt verhängt bei Feststellung der Blauzungenkrankheit oder der 
 Er hebt die Sperrmassnahmen auf, wenn alle empfänglichen Tiere des Bestandes:
 
 - a. zweimal im Abstand von mindestens 60 Tagen serologisch untersucht wurden und keine neue Ansteckung festgestellt wurde; oder
-- b.[^464] mindestens 60 Tage vorher gegen die festgestellte Seuche geimpft wurden.
+- b.[^578] mindestens 60 Tage vorher gegen die festgestellte Seuche geimpft wurden.
 
-###### Art. 239e[^465] Blauzungen- oder EHD-Zone
+###### Art. 239e[^579] Blauzungen- oder EHD-Zone
 
 <sup>1</sup> Die Blauzungen- oder EHD-Zone umfasst ein Gebiet im Umkreis von ungefähr 100 km um die verseuchten Bestände. Bei der Festlegung der Zone sind geografische Gegebenheiten, Kontrollmöglichkeiten und epidemiologische Erkenntnisse zu berücksichtigen.
 
@@ -3520,19 +3628,19 @@ Er hebt die Sperrmassnahmen auf, wenn alle empfänglichen Tiere des Bestandes:
 
 ###### Art. 239f Vektorfreie Perioden und Gebiete
 
-<sup>1</sup> Perioden und Gebiete, in denen keine oder nur wenige Mücken auftreten, die als Überträger von Blauzungen- oder EHD-Viren in Frage kommen, können vom BLV nach Anhören der Kantone als vektorfrei erklärt werden.[^466]
+<sup>1</sup> Perioden und Gebiete, in denen keine oder nur wenige Mücken auftreten, die als Überträger von Blauzungen- oder EHD-Viren in Frage kommen, können vom BLV nach Anhören der Kantone als vektorfrei erklärt werden.[^580]
 
 <sup>2</sup> Während vektorfreier Perioden und in vektorfreien Gebieten kann der Kantonstierarzt auf die Anordnung von Sperrmassnahmen, Massnahmen zur Verminderung des Mückenbefalls und Impfungen ganz oder teilweise verzichten.
 
-###### Art. 239g[^467] Impfungen
+###### Art. 239g[^581] Impfungen
 
 Das BLV kann nach Anhören der Kantone für empfängliche Tiere Impfungen gegen Blauzungen- oder EHD-Viren vorschreiben. In diesem Fall bestimmt es in einer Verordnung die Gebiete, in denen eine Impfung vorgeschrieben ist, sowie Art und Einsatz der Impfstoffe.
 
-###### Art. 239h[^468] Entschädigung
+###### Art. 239h[^582] Entschädigung
 
 <sup>1</sup> Tierverluste nach Artikel 32 Absatz 1 Buchstaben b–d TSG werden nicht entschädigt.
 
-<sup>2</sup> …[^469]
+<sup>2</sup> …[^583]
 
 ### 9. Abschnitt: Ansteckende Pferdemetritis
 
@@ -3590,27 +3698,27 @@ Die vorstehenden Einschränkungen gelten:
 
 Tierverluste wegen CEM werden nicht entschädigt.
 
-### 9a. Abschnitt:[^470] Pferdeenzephalomyelitiden: westliche, östliche und venezolanische Enzephalomyelitis, West-Nil-Fieber, japanische Enzephalitis
+### 9a. Abschnitt:[^584] Venezolanische Pferdeenzephalomyelitis[^585]
 
-###### Art. 244a Geltungsbereich und Diagnose
+###### Art. 244a[^586] Geltungsbereich und Diagnose
 
-<sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung von Pferdeenzephalomyelitiden bei Pferden, Eseln, Zebras und bei den Kreuzungen zwischen diesen.
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bekämpfung der venezolanischen Pferdeenzephalomyelitis bei Pferden, Eseln und Zebras sowie bei den Kreuzungen zwischen diesen.
 
-<sup>2</sup> Pferdeenzephalomyelitiden liegen vor, wenn der Erreger einer Pferdeenzephalomyelitis nachgewiesen wurde.
+<sup>2</sup> Venezolanische Pferdeenzephalomyelitis liegt vor, wenn der Erreger nachgewiesen wurde.
 
-<sup>3</sup> Das BLV bestimmt die Untersuchungsmethoden zum Nachweis der Pferdeenzephalomyelitiden. Es berücksichtigt dabei die vom Internationalen Tierseuchenamt anerkannten Untersuchungsmethoden.
+<sup>3</sup> Das BLV bestimmt die Untersuchungsmethoden zum Nachweis der venezolanischen Pferdeenzephalomyelitis. Es berücksichtigt dabei die vom Internationalen Tierseuchenamt anerkannten Untersuchungsmethoden.
 
-<sup>4</sup> Das BLV kann die notwendigen Untersuchungen und Massnahmen zur Überwachung und Bekämpfung der Pferdeenzephalomyelitiden gebietsweise oder landesweit vorschreiben und sie auf weitere Tierarten ausweiten.
+<sup>4</sup> Das BLV kann die notwendigen Untersuchungen und Massnahmen zur Überwachung und Bekämpfung der venezolanischen Pferdeenzephalomyelitis gebietsweise oder landesweit vorschreiben und sie auf weitere Tierarten ausweiten.
 
-###### Art. 244b Meldepflicht
+###### Art. 244b[^587] Meldepflicht
 
-Der Kantonstierarzt meldet jeden Verdacht auf Pferdeenzephalomyelitis dem Kantonsarzt.
+Der Kantonstierarzt meldet jeden Verdacht auf venezolanische Pferdeenzephalomyelitis dem Kantonsarzt.
 
 ###### Art. 244c Verdachtsfall
 
 <sup>1</sup>
 
-Verdacht auf Pferdeenzephalomyelitis liegt vor, wenn:
+Verdacht auf venezolanische Pferdeenzephalomyelitis liegt vor, wenn:[^588]
 
 - a. die serologische Untersuchung bei einem Tier einen positiven Befund ergeben hat; oder
 - b. epidemiologische Abklärungen auf eine Verseuchung hindeuten.
@@ -3619,17 +3727,18 @@ Verdacht auf Pferdeenzephalomyelitis liegt vor, wenn:
 
 ###### Art. 244d Seuchenfall
 
-<sup>1</sup> Der Kantonstierarzt verhängt bei Feststellung einer Pferdeenzephalomyelitis die einfache Sperre 1. Grades über den verseuchten Bestand.
+<sup>1</sup> Der Kantonstierarzt verhängt bei Feststellung der venezolanischen Pferdeenzephalomyelitis die einfache Sperre 1. Grades über den verseuchten Bestand.[^589]
 
 <sup>2</sup>
 
 Ausserdem ordnet er folgende Massnahmen an:
 
 - a. die epidemiologische Abklärung;
+- a<sup>bis</sup>.[^590] die Ausmerzung der verseuchten Tiere;
 - b. die Reinigung und Desinfektion der Stallungen;
 - c. weitere zur Verhinderung der Seuchenübertragung notwendige Massnahmen wie ein Verbot der Übertragung von Blutprodukten der Tiere des betroffenen Bestandes oder das Abschirmen des Bestandes gegenüber Mücken.
 
-<sup>3</sup> Bei Feststellung von venezolanischer Enzephalomyelitis ordnet der Kantonstierarzt zusätzlich die Ausmerzung der verseuchten Tiere an.
+<sup>3</sup> …[^591]
 
 <sup>4</sup> Er hebt die Sperre auf, wenn die Untersuchung der verbleibenden Tiere den Nachweis erbracht hat, dass diese nicht als Ansteckungsquelle für Menschen oder für andere Tiere in Betracht kommen.
 
@@ -3637,13 +3746,13 @@ Ausserdem ordnet er folgende Massnahmen an:
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d TSG werden nicht entschädigt.
 
-### 10. Abschnitt:[^471] Lungenentzündungen der Schweine
+### 10. Abschnitt:[^592] Lungenentzündungen der Schweine
 
 #### A. Enzootische Pneumonie
 
 ###### Art. 245 Geltungsbereich
 
-Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der durch *Myco**pla**s**ma**hyopneumoniae* verursachten Lungenentzündung der Schweine.
+Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der durch *Myco**plasma hyopneumoniae* verursachten Lungenentzündung der Schweine.
 
 ###### Art. 245a Diagnose
 
@@ -3720,7 +3829,7 @@ Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d TSG werden nicht ent
 
 ###### Art. 246 Diagnose
 
-Actinobacillose (APP) liegt vor, wenn Schweine nachweislich an einer Infektion mit *Actinobaci**l**lus pleuropneumoniae* erkrankt sind.
+Actinobacillose (APP) liegt vor, wenn Schweine nachweislich an einer Infektion mit *Actinobacillus pleuropneumoniae* erkrankt sind.
 
 ###### Art. 247 Verdachtsfall
 
@@ -3755,11 +3864,11 @@ Tierverluste wegen APP werden nicht entschädigt. Tritt hochpathogene APP auf, s
 
 ### 11. Abschnitt: Chlamydiose der Vögel
 
-###### Art. 250 Geltungsbereich
+###### Art. 250[^593] Geltungsbereich
 
-Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Chlamydiose bei Vögeln (Psittacose-Ornithose).
+Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Chlamydiose der Vögel (*Chlamydia psittaci*).
 
-###### Art. 251[^472] Überwachung
+###### Art. 251[^594] Überwachung
 
 Wer mit Psittaciden handelt, diese gewerbsmässig züchtet oder zur Schau stellt, ist verpflichtet, alle verendeten Psittaciden seines Bestandes einer vom Kantonstierarzt hierfür bezeichneten Untersuchungsstelle zur Abklärung der Todesursache einzusenden.
 
@@ -3775,7 +3884,7 @@ Der Kantonstierarzt ordnet bei Feststellung von Chlamydiose im verseuchten Besta
 
 - a. die einfache Sperre 2. Grades;
 - b. die Kennzeichnung mittels Fussringen und die Registrierung aller Psittaciden;
-- c. die Tötung sichtbar kranker Vögel; ausnahmsweise kann er deren Behandlung unter sichernden Bedingungen erlauben;
+- c.[^595] die Tötung sichtbar kranker Vögel; ausnahmsweise kann er deren Behandlung unter gleichzeitiger Anordnung der erforderlichen sichernden Massnahmen erlauben;
 - d. die Behandlung der übrigen Vögel, sofern es der Besitzer nicht vorzieht, sie auszumerzen;
 - e. die Untersuchung der während der Behandlung umgestandenen Vögel.
 
@@ -3790,26 +3899,26 @@ Er hebt die Sperre auf:
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und b TSG werden nicht entschädigt.
 
-### 12. Abschnitt:[^473] Salmonella-Infektion des Geflügels[^474]
+### 12. Abschnitt:[^596] Salmonella-Infektion des Geflügels[^597]
 
 ###### Art. 255 Geltungsbereich und Diagnose
 
 <sup>1</sup>
 
-Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der durch *Salmonella*spp. verursachten Infektionen von Geflügel der folgenden Nutzungstypen:[^475]
+Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der durch *Salmonella*spp. verursachten Infektionen von Geflügel der folgenden Nutzungstypen:[^598]
 
 - a. Zuchttiere der Spezies *Gallus gallus* zur Produktion von Bruteiern (Zuchttiere);
 - b. Legehennen zur Produktion von Konsumeiern (Legehennen);
-- c.[^476] Masttiere zur Produktion von Poulet- oder Trutenfleisch (Masttiere);
-- d.[^477] …
+- c.[^599] Masttiere zur Produktion von Poulet- oder Trutenfleisch (Masttiere);
+- d.[^600] …
 
-<sup>2</sup> Eine *Salmonella*-Infektion liegt vor, wenn der Erreger bei Geflügel, in Eiern oder in Schlachttierkörpern von Geflügel nachgewiesen wurde.[^478]
+<sup>2</sup> Eine *Salmonella*-Infektion liegt vor, wenn der Erreger bei Geflügel, in Eiern oder in Schlachttierkörpern von Geflügel nachgewiesen wurde.[^601]
 
-<sup>3</sup> Das BLV bestimmt in Absprache mit dem Bundesamt für Gesundheit (BAG) die Salmonella-Serotypen, deren Bekämpfung für die öffentliche Gesundheit von Bedeutung ist, und die Anforderungen an die Untersuchungsmethoden.[^479]
+<sup>3</sup> Das BLV bestimmt in Absprache mit dem Bundesamt für Gesundheit (BAG) die Salmonella-Serotypen, deren Bekämpfung für die öffentliche Gesundheit von Bedeutung ist, und die Anforderungen an die Untersuchungsmethoden.[^602]
 
-###### Art. 256[^480]
+###### Art. 256[^603]
 
-###### Art. 257[^481] Zu überwachende Geflügelhaltungen
+###### Art. 257[^604] Zu überwachende Geflügelhaltungen
 
 Geflügelhaltungen der folgenden Grössen müssen auf *Salmonella*-Infektionen untersucht werden:
 
@@ -3818,7 +3927,7 @@ Geflügelhaltungen der folgenden Grössen müssen auf *Salmonella*-Infektionen u
 - c. Mastpoulets: wenn die Stallgrundfläche der Geflügelhaltung mehr als 333 m<sup>2</sup> beträgt;
 - d. Masttruten: wenn die Stallgrundfläche der Geflügelhaltung mehr als 200 m<sup>2</sup> beträgt.
 
-###### Art. 257a[^482] Probenahmen durch den Geflügelhalter
+###### Art. 257a[^605] Probenahmen durch den Geflügelhalter
 
 <sup>1</sup>
 
@@ -3842,7 +3951,7 @@ In den zu überwachenden Geflügelhaltungen nimmt der Geflügelhalter nach Anlei
 
 <sup>4</sup> Abweichend von Absatz 2 ist bei Masttieren einmal im Jahr eine Probenahme von allen zu diesem Zeitpunkt gehaltenen Herden ausreichend, wenn während eines Jahres alle Herden negativ auf Salmonellen getestet worden sind.
 
-###### Art. 257b[^483] Probenahmen durch den Veterinärdienst
+###### Art. 257b[^606] Probenahmen durch den Veterinärdienst
 
 <sup>1</sup>
 
@@ -3856,13 +3965,13 @@ In den zu überwachenden Geflügelhaltungen nimmt der kantonale Veterinärdienst
 
 ###### Art. 258 Entnahme von Proben und Untersuchungen
 
-<sup>1</sup> Die Proben müssen zur Untersuchung in ein vom BLV anerkanntes Labor geschickt werden. Beizulegen ist der Untersuchungsantrag, der bei der Meldung nach Artikel 18*b* automatisch in der Tierverkehrsdatenbank erstellt wird.[^484]
+<sup>1</sup> Die Proben müssen zur Untersuchung in ein vom BLV anerkanntes Labor geschickt werden. Beizulegen ist der Untersuchungsantrag, der bei der Meldung nach Artikel 18*b* automatisch in der Tierverkehrsdatenbank erstellt wird.[^607]
 
-<sup>1bis</sup> …[^485]
+<sup>1bis</sup> …[^608]
 
 <sup>2</sup> Das BLV erlässt für die Entnahme von Proben und deren Untersuchung Vorschriften technischer Art.
 
-<sup>3</sup> Die Brütereien und die Geflügelhaltungen müssen die Laborbefunde während drei Jahren aufbewahren und den Kontrollorganen auf Verlangen vorweisen.[^486]
+<sup>3</sup> Die Brütereien und die Geflügelhaltungen müssen die Laborbefunde während drei Jahren aufbewahren und den Kontrollorganen auf Verlangen vorweisen.[^609]
 
 ###### Art. 259 Verdachtsfall
 
@@ -3870,30 +3979,30 @@ In den zu überwachenden Geflügelhaltungen nimmt der kantonale Veterinärdienst
 
 Es besteht der Verdacht, dass ein Bestand verseucht ist, wenn:
 
-- a.[^487] in einer Probe aus der Umgebung der Tiere *Salmonella*-Serotypen nach Artikel 255 Absatz 3 nachgewiesen werden;
-- b.[^488] die serologische Untersuchung einen positiven Befund ergibt; oder
+- a.[^610] in einer Probe aus der Umgebung der Tiere *Salmonella*-Serotypen nach Artikel 255 Absatz 3 nachgewiesen werden;
+- b.[^611] die serologische Untersuchung einen positiven Befund ergibt; oder
 - c. die Abklärungen darauf hindeuten, dass Menschen infolge des Konsums von Eiern oder Fleisch aus dem betreffenden Bestand erkrankt sind.
 
 <sup>2</sup> Der amtliche Tierarzt entnimmt bei Verdacht so schnell wie möglich Untersuchungsmaterial und lässt es bakteriologisch auf *Salmonella*-Infektionen untersuchen.
 
-<sup>3</sup> Der Verdacht auf eine *Salmonella*-Infektion gilt als widerlegt, wenn im Untersuchungsmaterial nach Absatz 2 kein Erreger nachgewiesen wird.[^489]
+<sup>3</sup> Der Verdacht auf eine *Salmonella*-Infektion gilt als widerlegt, wenn im Untersuchungsmaterial nach Absatz 2 kein Erreger nachgewiesen wird.[^612]
 
 ###### Art. 260 Seuchenfall
 
 <sup>1</sup>
 
-Der Kantonstierarzt verhängt bei Feststellung von*Salmonella*-Serotypen nach Artikel 255 Absatz 3 die einfache Sperre 1. Grades über den verseuchten Geflügelbestand. Ausserdem ordnet er an, dass:[^490]
+Der Kantonstierarzt verhängt bei Feststellung von*Salmonella*-Serotypen nach Artikel 255 Absatz 3 die einfache Sperre 1. Grades über den verseuchten Geflügelbestand. Ausserdem ordnet er an, dass:[^613]
 
 - a. der verseuchte Bestand geschlachtet oder getötet wird;
-- b. die Eier nicht mehr zu Brutzwecken verwendet werden und sie entweder als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^491] zu entsorgen oder vor ihrem Inverkehrbringen zu Speisezwecken einer Behandlung zur Tilgung der Salmonellen zu unterziehen sind;
+- b. die Eier nicht mehr zu Brutzwecken verwendet werden und sie entweder als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^614] zu entsorgen oder vor ihrem Inverkehrbringen zu Speisezwecken einer Behandlung zur Tilgung der Salmonellen zu unterziehen sind;
 - c. die Eier, die bereits bebrütet werden, als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP entsorgt werden;
 - d. das Frischfleisch von aus dem verseuchten Bestand stammenden Tieren vor dem Inverkehrbringen einer Behandlung zur Tilgung der Salmonellen unterzogen wird.
 
 <sup>2</sup> Er hebt die Sperre auf, wenn alle Tiere des verseuchten Bestandes getötet oder geschlachtet worden und die Örtlichkeiten gereinigt, desinfiziert und durch eine bakteriologische Untersuchung überprüft worden sind.
 
-<sup>3</sup> …[^492]
+<sup>3</sup> …[^615]
 
-###### Art. 260a[^493] Meldepflicht
+###### Art. 260a[^616] Meldepflicht
 
 Der Kantonstierarzt meldet verdächtige oder verseuchte Legehennenbestände sowie verseuchte Schlachttierkörper dem Kantonsarzt und dem Kantonschemiker. Im Seuchenfall informiert er sie zusätzlich über die Anordnung von Massnahmen nach Artikel 260 Absatz 1 Buchstaben b und d.
 
@@ -3932,7 +4041,7 @@ Der Kantonstierarzt ordnet bei Feststellung von ILT im verseuchten Bestand an:
 
 <sup>2</sup> Er hebt die Sperre frühestens 30 Tage nach dem letzten Seuchenfall auf.
 
-###### Art. 264a[^494] Auslagerung von Bruteiern
+###### Art. 264a[^617] Auslagerung von Bruteiern
 
 <sup>1</sup>
 
@@ -3988,11 +4097,11 @@ Tierverluste nach Artikel 32 Absatz 1 Buchstabe a TSG werden nicht entschädigt.
 
 ### 15. Abschnitt: Faulbrut der Bienen
 
-###### Art. 269[^495] Diagnose
+###### Art. 269[^618] Diagnose
 
 Faulbrut der Bienen liegt vor, wenn in der erkrankten Brut*Paenibacillus larvae* nachgewiesen wurde.
 
-###### Art. 270[^496] Verdachtsfall
+###### Art. 270[^619] Verdachtsfall
 
 Besteht Verdacht auf Faulbrut der Bienen, hat der Bieneninspektor Probematerial zur Untersuchung auf *Paenib**acillus larvae* an ein Untersuchungslaboratorium einzusenden.
 
@@ -4003,41 +4112,41 @@ Besteht Verdacht auf Faulbrut der Bienen, hat der Bieneninspektor Probematerial 
 Der Kantonstierarzt ordnet bei Feststellung von Faulbrut der Bienen auf dem verseuchten Stand an, dass:
 
 - a. sämtliche Völker vom Bieneninspektor unverzüglich untersucht werden;
-- b.[^497] alle Völker und deren Waben oder die erkrankten und verdächtigen Völker innert zehn Tagen nach den Anweisungen des Bieneninspektors vernichtet werden;
-- c.[^498] Honig nicht zu Fütterungszwecken verwendet oder zu diesem Zweck verkauft wird;
-- d.[^499] alte Waben, Wachs und Honig nach den Anweisungen des Bieneninspektors verwertet werden;
-- e.[^500] die Bienenkasten und Gerätschaften gereinigt und desinfiziert werden.
+- b.[^620] alle Völker und deren Waben oder die erkrankten und verdächtigen Völker innert zehn Tagen nach den Anweisungen des Bieneninspektors vernichtet werden;
+- c.[^621] Honig nicht zu Fütterungszwecken verwendet oder zu diesem Zweck verkauft wird;
+- d.[^622] alte Waben, Wachs und Honig nach den Anweisungen des Bieneninspektors verwertet werden;
+- e.[^623] die Bienenkasten und Gerätschaften gereinigt und desinfiziert werden.
 
-<sup>1bis</sup> Er legt nach Rücksprache mit dem zuständigen Bieneninspektor ein Sperrgebiet fest, das in der Regel ein Gebiet im Umkreis von 2 km vom verseuchten Stand erfasst. Bei der Festlegung des Gebiets sind geografische Gegebenheiten zu berücksichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.[^501]
+<sup>1bis</sup> Er legt nach Rücksprache mit dem zuständigen Bieneninspektor ein Sperrgebiet fest, das in der Regel ein Gebiet im Umkreis von 2 km vom verseuchten Stand erfasst. Bei der Festlegung des Gebiets sind geografische Gegebenheiten zu berücksichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.[^624]
 
 <sup>2</sup>
 
-Im Sperrgebiet gilt:[^502]
+Im Sperrgebiet gilt:[^625]
 
-- a.[^503] Jedes Anbieten, Verstellen und Verbringen ins Sperrgebiet von Bienen und Waben ist verboten. Gerätschaften dürfen nur nach Reinigung und Desinfektion in einen anderen Bienenstand verbracht werden.
-- b.[^504] Der Kantonstierarzt kann Transporte von Bienen innerhalb des Sperrgebietes und das Verbringen von Bienen in das Sperrgebiet unter sichernden Massnahmen bewilligen.
+- a.[^626] Jedes Anbieten, Verstellen und Verbringen ins Sperrgebiet von Bienen und Waben ist verboten. Gerätschaften dürfen nur nach Reinigung und Desinfektion in einen anderen Bienenstand verbracht werden.
+- b.[^627] Der Kantonstierarzt kann Transporte von Bienen innerhalb des Sperrgebietes und das Verbringen von Bienen in das Sperrgebiet unter Anordnung der erforderlichen sichernden Massnahmen erlauben.
 - c. Der Bieneninspektor führt innert 30 Tagen eine Kontrolle sämtlicher Völker des Sperrgebietes auf Faulbrut der Bienen durch.
 
 <sup>3</sup>
 
 Der Kantonstierarzt hebt die Sperrmassnahmen auf:
 
-- a.[^505] 30 Tage nach der Vernichtung aller Bienenvölker und Waben des verseuchten Standes, sofern die Bienenkasten und Gerätschaften gereinigt und desinfiziert worden sind und die Kontrollen im Sperrgebiet keinen neuen Verdacht erbracht haben;
+- a.[^628] 30 Tage nach der Vernichtung aller Bienenvölker und Waben des verseuchten Standes, sofern die Bienenkasten und Gerätschaften gereinigt und desinfiziert worden sind und die Kontrollen im Sperrgebiet keinen neuen Verdacht erbracht haben;
 - b. 60 Tage nach der Vernichtung der erkrankten und verdächtigen Völker, sofern weder die Nachkontrolle des befallenen Standes noch die Kontrollen im Sperrgebiet einen neuen Verdacht erbracht haben.
 
-<sup>4</sup> Die Bienenstände im ehemaligen Sperrgebiet müssen im folgenden Frühjahr nach den Anweisungen des Bieneninspektors nachkontrolliert werden.[^506]
+<sup>4</sup> Die Bienenstände im ehemaligen Sperrgebiet müssen im folgenden Frühjahr nach den Anweisungen des Bieneninspektors nachkontrolliert werden.[^629]
 
-###### Art. 271a[^507] Vorschriften zur Bekämpfung der Faulbrut
+###### Art. 271a[^630] Vorschriften zur Bekämpfung der Faulbrut
 
 Das BLV kann im Einvernehmen mit dem Zentrum für Bienenforschung Vorschriften technischer Art zur Bekämpfung der Faulbrut der Bienen erlassen, die insbesondere die Massnahmen zur Verhinderung der Seuchenverschleppung, die diagnostischen Untersuchungen, die Reinigung und Desinfektion sowie die Nachkontrollen regeln.
 
-###### Art. 272[^508] Entschädigung
+###### Art. 272[^631] Entschädigung
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d TSG werden nicht entschädigt.
 
 ### 16. Abschnitt: Sauerbrut der Bienen
 
-###### Art. 273[^509] Bekämpfung
+###### Art. 273[^632] Bekämpfung
 
 <sup>1</sup>
 
@@ -4046,8 +4155,8 @@ Der Kantonstierarzt ordnet bei Feststellung von Sauerbrut der Bienen auf dem ver
 - a. sämtliche Völker vom Bieneninspektor unverzüglich untersucht werden;
 - b. keine Bienen und Waben verstellt werden;
 - c. alle Völker und deren Waben oder die erkrankten und verdächtigen Völker innert zehn Tagen nach den Anweisungen des Bieneninspektors vernichtet werden;
-- d.[^510] Honig nicht zu Fütterungszwecken verwendet oder zu diesem Zweck verkauft wird;
-- e.[^511] die Bienenkasten und Gerätschaften gereinigt und desinfiziert werden.
+- d.[^633] Honig nicht zu Fütterungszwecken verwendet oder zu diesem Zweck verkauft wird;
+- e.[^634] die Bienenkasten und Gerätschaften gereinigt und desinfiziert werden.
 
 <sup>2</sup> Er legt nach Rücksprache mit dem zuständigen Bieneninspektor ein Sperrgebiet fest, das in der Regel ein Gebiet im Umkreis von 1 km vom verseuchten Stand erfasst. Bei der Festlegung des Gebiets sind geografische Gegebenheiten zu berücksichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.
 
@@ -4055,8 +4164,8 @@ Der Kantonstierarzt ordnet bei Feststellung von Sauerbrut der Bienen auf dem ver
 
 Im Sperrgebiet gilt:
 
-- a.[^512] Jedes Anbieten, Verstellen und Verbringen ins Sperrgebiet von Bienen und Waben ist verboten. Gerätschaften dürfen nur nach Reinigung und Desinfektion in einen anderen Bienenstand verbracht werden.
-- b.[^513] Der Kantonstierarzt kann Transporte von Bienen innerhalb des Sperrgebietes und die Einfuhr von Bienen unter sichernden Massnahmen bewilligen.
+- a.[^635] Jedes Anbieten, Verstellen und Verbringen ins Sperrgebiet von Bienen und Waben ist verboten. Gerätschaften dürfen nur nach Reinigung und Desinfektion in einen anderen Bienenstand verbracht werden.
+- b.[^636] Der Kantonstierarzt kann Transporte von Bienen innerhalb des Sperrgebietes und die Einfuhr von Bienen unter Anordnung der erforderlichen sichernden Massnahmen erlauben.
 
 <sup>4</sup> Der Bieneninspektor ordnet die Verwertung von alten Waben, Wachs und Honig an.
 
@@ -4066,20 +4175,20 @@ Im Sperrgebiet gilt:
 
 Der Kantonstierarzt hebt die Sperrmassnahmen auf:
 
-- a.[^514] 30 Tage nach der Vernichtung aller Bienenvölker und Waben des verseuchten Standes, sofern die Bienenkasten und Gerätschaften gereinigt und desinfiziert worden sind und die Kontrollen im Sperrgebiet keinen neuen Verdacht erbracht haben;
+- a.[^637] 30 Tage nach der Vernichtung aller Bienenvölker und Waben des verseuchten Standes, sofern die Bienenkasten und Gerätschaften gereinigt und desinfiziert worden sind und die Kontrollen im Sperrgebiet keinen neuen Verdacht erbracht haben;
 - b. 60 Tage nach der Vernichtung der erkrankten und verdächtigen Völker, sofern weder die Nachkontrolle des befallenen Standes noch die Kontrollen im Sperrgebiet einen neuen Verdacht erbracht haben.
 
 <sup>7</sup> Die Bienenstände im ehemaligen Sperrgebiet müssen im folgenden Frühjahr nach den Anweisungen des Bieneninspektors nachkontrolliert werden.
 
-###### Art. 273a[^515] Vorschriften zur Bekämpfung der Sauerbrut
+###### Art. 273a[^638] Vorschriften zur Bekämpfung der Sauerbrut
 
 Das BLV kann im Einvernehmen mit dem Zentrum für Bienenforschung Vorschriften technischer Art zur Bekämpfung der Sauerbrut der Bienen erlassen, die insbesondere die Massnahmen zur Verhinderung der Seuchenverschleppung, die diagnostischen Untersuchungen, die Reinigung und Desinfektion sowie die Nachkontrollen regeln.
 
-###### Art. 274[^516] Entschädigung
+###### Art. 274[^639] Entschädigung
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d TSG werden nicht entschädigt.
 
-### 17. Abschnitt:[^517] Befall mit dem Kleinen Beutenkäfer (Aethina tumida)
+### 17. Abschnitt:[^640] Befall mit dem Kleinen Beutenkäfer (Aethina tumida)
 
 ###### Art. 274a Geltungsbereich, Diagnose und Zielsetzung
 
@@ -4109,7 +4218,7 @@ Bei Feststellung eines Befalls mit dem Kleinen Beutenkäfer ordnet der Kantonsti
 - b. das gebrauchte Imkereimaterial, der Wabenhonig, die Imkereinebenprodukte sowie weitere Gegenstände, die mit dem Kleinen Beutenkäfer in Berührung gekommen sein könnten, nach den Anweisungen des Bieneninspektors unverzüglich vernichtet oder gereinigt und entseucht werden;
 - c. das Bienenhaus sowie alle Räumlichkeiten und Gerätschaften des verseuchten Betriebs nach den Anweisungen des Bieneninspektors gereinigt und entseucht werden;
 - d. der Boden in der Umgebung des verseuchten Bienenstandes oder Hummelnestes nach den Anweisungen des Bieneninspektors behandelt wird;
-- e.[^518] ein Bienenvolk als Sentinel auf dem verseuchten Betrieb eingerichtet und regelmässig durch den Bieneninspektor kontrolliert wird.
+- e.[^641] ein Bienenvolk als Sentinel auf dem verseuchten Betrieb eingerichtet und regelmässig durch den Bieneninspektor kontrolliert wird.
 
 <sup>2</sup> Der Kantonstierarzt legt nach Rücksprache mit dem zuständigen Bieneninspektor eine Schutz- und eine Überwachungszone fest. Die Schutzzone umfasst in der Regel ein Gebiet im Umkreis von drei Kilometern um den verseuchten Imkereibetrieb oder das verseuchte Hummelnest, die Überwachungszone ein Gebiet im Umkreis von zehn Kilometern. Bei der Festlegung sind geografische Gegebenheiten zu berücksichtigen, insbesondere Gemeinde-, Kantons- und Landesgrenzen sowie Geländehindernisse wie Wälder, Kuppen, Kreten, Täler oder Seen.
 
@@ -4120,13 +4229,19 @@ Der Kantonstierarzt hebt die Schutz- und die Überwachungszone auf, wenn:
 - a. die Massnahmen nach Absatz 1 durchgeführt worden sind; und
 - b. nach Abschluss der Nachkontrollen in der Schutzzone (Art. 274*e* Abs. 5) kein Verdacht mehr auf Befall mit dem Kleinen Beutenkäfer besteht.
 
-<sup>4</sup> In Abweichung von Absatz 1 Buchstaben a, d und e kann das BLV anordnen, dass auf die Vernichtung von verseuchten Bienenvölkern oder Hummelnestern, auf die Behandlung des Bodens und auf das Einrichten eines Bienenvolkes als Sentinel verzichtet wird, wenn dadurch die Ausbreitung des Kleinen Beutenkäfer nicht verhindert werden kann.[^519]
+<sup>4</sup> In Abweichung von Absatz 1 Buchstaben a, d und e kann das BLV anordnen, dass auf die Vernichtung von verseuchten Bienenvölkern oder Hummelnestern, auf die Behandlung des Bodens und auf das Einrichten eines Bienenvolkes als Sentinel verzichtet wird, wenn dadurch die Ausbreitung des Kleinen Beutenkäfer nicht verhindert werden kann.[^642]
 
 ###### Art. 274e Massnahmen in der Schutz- und der Überwachungszone
 
 <sup>1</sup> In der Schutz- und der Überwachungszone ist es verboten, Bienen und Hummeln, gebrauchtes Imkereimaterial, Wabenhonig und Imkereinebenprodukte anzubieten, zu verstellen oder in die Zonen zu verbringen. Gerätschaften dürfen nur verstellt werden, wenn sie vorgängig gereinigt und entseucht worden sind.
 
-<sup>2</sup> Der Kantonstierarzt kann das Verstellen von Bienen und von Hummeln innerhalb der Schutzzone oder innerhalb der Überwachungszone und das Verbringen von Bienen und von Hummeln aus der Überwachungs- in die Schutzzone oder von einem Gebiet ausserhalb der Zonen in die Schutz- oder die Überwachungszone unter sichernden Massnahmen bewilligen.
+<sup>2</sup>
+
+Der Kantonstierarzt kann unter Anordnung der erforderlichen sichernden Massnahmen erlauben:
+
+- a. das Verstellen von Bienen und von Hummeln innerhalb der Schutzzone oder innerhalb der Überwachungszone;
+- b. das Verbringen von Bienen und von Hummeln aus der Überwachungs- in die Schutzzone;
+- c. das Verbringen von Bienen und Hummeln aus einem Gebiet ausserhalb der Zonen in die Schutz- oder die Überwachungszone.[^643]
 
 <sup>3</sup> Der Bieneninspektor kontrolliert innert 30 Tagen nach Festlegung der Schutzzone sämtliche sich darin befindenden Bienenstände und dem zuständigen Kantonstierarzt bekannten Hummelnester auf den Befall mit dem Kleinen Beutenkäfer. In den Bienenständen und Hummelnestern, bei denen er keinen Befall feststellt, stellt er Fallen auf und kontrolliert diese regelmässig.
 
@@ -4142,15 +4257,43 @@ Das BLV kann im Einvernehmen mit dem Zentrum für Bienenforschung Vorschriften t
 
 Tierverluste nach Artikel 32 Absatz 1 Buchstaben a, b und d TSG werden nicht entschädigt.
 
-## 5. Kapitel: Seuchen der Wassertiere[^520]
+**Art. 274**h[^644]Apinella
+
+<sup>1</sup>
+
+Das BLV betreibt das Informationssystem Apinella zur Früherkennung des Befalls von Bienenvölkern mit dem Kleinen Beutenkäfer (*Aethina tumida*). Dieses enthält folgende Daten:
+
+- a.
+  von den Imkern, die Apinella verwenden:
+  - 1. den Namen, die Adresse, die Telefonnummer und die E-Mailadresse,
+  - 2. die Identifikationsnummern ihrer Bienenstände, deren Koordinaten und die Anzahl der darin gehaltenen Bienenvölker;
+- b. das Datum und das Ergebnis der Kontrollen der Bienenvölker auf den Befall mit dem Kleinen Beutenkäfer.
+
+<sup>2</sup>
+
+Für die Daten nach Absatz 1 gelten folgende Zugriffsrechte:
+
+- a. Die Imker dürfen ihre eigenen Daten bearbeiten.
+- b. Die Mitarbeitenden des BLV dürfen alle Daten bearbeiten.
+- c. Die Kantonstierärzte haben Einsicht in die Ergebnisse der Kontrollen der Bienenvölker im jeweiligen Kanton.
+
+<sup>3</sup> Das BLV ist verantwortlich für die Einhaltung der Datenschutzvorschriften sowie der Vorgaben zur Daten- und Informatiksicherheit.
+
+<sup>4</sup> Die Daten dürfen längstens 30 Jahre im Informationssystem aufbewahrt werden. Die Archivierung richtet sich nach den Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^645]. Anonymisierte Daten dürfen über die Frist von 30 Jahren hinaus aufbewahrt werden.
+
+<sup>5</sup> Der Kantonstierarzt ist verpflichtet, Imker zu suchen, die sich bereit erklären, Apinella zu verwenden. Deren Auswahl sollte nach Möglichkeit eine repräsentative Aussage über das Vorkommen des Kleinen Beutekäfers im Kanton erlauben. Der Kantonstierarzt meldet dem BLV die Daten nach Absatz 1 Buchstabe a.
+
+<sup>6</sup> Die Imker, die sich zur Verwendung von Apinella bereit erklärt haben, müssen ihre Bienenvölker zwischen Mai und Oktober alle zwei Wochen auf den Befall mit dem Kleinen Beutenkäfer kontrollieren und das Ergebnis der Kontrolle in Apinella erfassen.
+
+## 5. Kapitel: Seuchen der Wassertiere[^646]
 
 ### 1. Abschnitt: Gemeinsame Bestimmungen
 
-###### Art. 275und276[^521]
+###### Art. 275und276[^647]
 
-###### Art. 277[^522] Referenzlaboratorium
+###### Art. 277[^648] Referenzlaboratorium
 
-Das nationale Referenz- und Untersuchungslaboratorium für Seuchen der Wassertiere ist die an der veterinärmedizinischen Fakultät der Universität Bern eingerichtete Fischuntersuchungsstelle.
+Das nationale Referenz- und Untersuchungslaboratorium für Seuchen der Wassertiere ist das an der veterinärmedizinischen Fakultät der Universität Bern angesiedelte Institut für Fisch- und Wildtiergesundheit.
 
 ###### Art. 278 Entnahme von Proben und Untersuchungen
 
@@ -4158,13 +4301,62 @@ Das BLV erlässt für die Entnahme von Proben und die Untersuchung Vorschriften 
 
 ###### Art. 279 Zusammenarbeit
 
-<sup>1</sup> Das BLV arbeitet bei der Bekämpfung von Seuchen der Wassertiere mit dem BAFU zusammen.[^523]
+<sup>1</sup> Das BLV arbeitet bei der Bekämpfung von Seuchen der Wassertiere mit dem BAFU zusammen.[^649]
 
 <sup>2</sup> Die Kantone sorgen für die Zusammenarbeit zwischen den Organen der Tierseuchenpolizei und den für die Fischerei zuständigen kantonalen Stellen.
 
-### 2. Abschnitt: Infektiöse hämatopoetische Nekrose, Virale hämorrhagische <br>Septikämie und Infektiöse Anämie der Salmonidae[^524]
+### 1a. Abschnitt:[^650] Epizootische Hämatopoetische Nekrose, Taura-Syndrom und Gelbkopf-Krankheit
 
-###### Art. 280[^525] Geltungsbereich und Diagnose
+#### A. Epizootische Hämatopoetische Nekrose
+
+###### Art. 279a Allgemeines
+
+<sup>1</sup> Als empfänglich für die Epizootische Hämatopoetische Nekrose (EHN) gelten Regenbogenforellen (*Oncorhynchus mykiss*) und Flussbarsche (*Perca fluviatilis*).
+
+<sup>2</sup> EHN liegt vor, wenn in einem Bestand mit empfänglichen Tieren bei mindestens einem Tier das EHN-Virus nachgewiesen wurde.
+
+###### Art. 279b Wiederbesetzung nach einem Seuchenfall
+
+Nach Abschluss der Desinfektion und Entwesung eines verseuchten Betriebs darf während acht Wochen keine Wiederbesetzung erfolgen.
+
+#### B. Infektionen mit dem Taura-Syndrom-Virus und Infektion mit dem Virus der Gelbkopf-Krankheit
+
+###### Art. 279c Infektion mit dem Taura-Syndrom-Virus
+
+<sup>1</sup>
+
+Als empfänglich für die Infektion mit dem Taura-Syndrom-Virus gelten Garnelen der folgenden Arten:
+
+- a. *Farfantepenaeus aztecus*;
+- b. *Litopenaeus setiferus*;
+- c. *Litopenaeus stylirostris*;
+- d. *Litopenaeus vannamei*;
+- e. *Metapenaeus ensis*;
+- f. *Penaeus monodon*.
+
+<sup>2</sup> Eine Infektion mit dem Taura-Syndrom-Virus liegt vor, wenn in einem Bestand mit empfänglichen Tieren bei mindestens einem Tier das Taura-Syndrom-Virus nachgewiesen wurde.
+
+###### Art. 279d Infektion mit dem Virus der Gelbkopf-Krankheit
+
+<sup>1</sup>
+
+Als empfänglich für die Infektion mit dem Virus der Gelbkopf-Krankheit gelten Garnelen der folgenden Arten:
+
+- a. *Litopenaeus stylirostris*;
+- b. *Litopenaeus vannamei*;
+- c. *Metapenaeus affinis*;
+- d. *Palaemonetes pugio*;
+- e. *Penaeus monodon*.
+
+<sup>2</sup> Eine Infektion mit dem Virus der Gelbkopf-Krankheit liegt vor, wenn in einem Bestand mit empfänglichen Tieren bei mindestens einem Tier das Gelbkopf-Virus vom Genotyp 1 nachgewiesen wurde.
+
+###### Art. 279e Wiederbesetzung nach einem Seuchenfall
+
+Nach Abschluss der Desinfektion und Entwesung eines verseuchten Betriebs darf während sechs Wochen keine Wiederbesetzung erfolgen.
+
+### 2. Abschnitt: Infektiöse hämatopoetische Nekrose, Virale hämorrhagische <br>Septikämie und Infektiöse Anämie der Salmonidae[^651]
+
+###### Art. 280[^652] Geltungsbereich und Diagnose
 
 <sup>1</sup> Die Vorschriften dieses Abschnitts gelten für die Bekämpfung der Infektiösen hämatopoetischen Nekrose (IHN), der Viralen hämorrhagischen Septikämie (VHS) und der Infektiösen Anämie der *Salmonidae* (ISA) von Fischen.
 
@@ -4182,14 +4374,14 @@ Als Fische der empfänglichen Arten gelten für die:
 
 <sup>1</sup>
 
-Bei Verdacht auf IHN, VHS oder ISA verhängt der Kantonstierarzt die einfache Sperre 1. Grades über den verdächtigen Aquakulturbetrieb. Er kann die Schlachtung von Fischen und deren Abgabe als Lebensmittel erlauben. Ausserdem ordnet er an, dass:[^526]
+Bei Verdacht auf IHN, VHS oder ISA verhängt der Kantonstierarzt die einfache Sperre 1. Grades über den verdächtigen Aquakulturbetrieb. Er kann die Schlachtung von Fischen und deren Abgabe als Lebensmittel erlauben. Ausserdem ordnet er an, dass:[^653]
 
-- a. tote Fische und Abfälle geschlachteter Fische als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^527] entsorgt werden;
-- b.[^528] benachbarte Aquakulturbetriebe desselben Wassereinzugsgebietes auf Anzeichen von IHN, VHS oder ISA überprüft werden.
+- a. tote Fische und Abfälle geschlachteter Fische als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^654] entsorgt werden;
+- b.[^655] benachbarte Aquakulturbetriebe desselben Wassereinzugsgebietes auf Anzeichen von IHN, VHS oder ISA überprüft werden.
 
 <sup>2</sup> Er hebt die Sperre auf, nachdem der Nachweis erbracht worden ist, dass der Fischbestand virusfrei ist.
 
-###### Art. 282[^529] Seuchenfall in einem Aquakulturbetrieb
+###### Art. 282[^656] Seuchenfall in einem Aquakulturbetrieb
 
 <sup>1</sup>
 
@@ -4197,7 +4389,7 @@ Der Kantonstierarzt verhängt bei Feststellung von IHN, VHS oder ISA in einem Aq
 
 - a. alle Fische des Betriebs unverzüglich getötet oder geschlachtet werden;
 - b. sofern eine Gefahr für die Weiterverbreitung der Seuche in öffentlichen Gewässern besteht, der Wasserzulauf und der Wasserablauf des Betriebs gesperrt werden, soweit die Verhältnisse dies erlauben, und das Wasser der Haltungseinrichtungen in die Kanalisation abgeleitet wird;
-- c. tote und getötete Fische sowie die Abfälle der geschlachteten Fische als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^530] entsorgt werden;
+- c. tote und getötete Fische sowie die Abfälle der geschlachteten Fische als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^657] entsorgt werden;
 - d. die Haltungseinrichtungen geleert, gereinigt und desinfiziert sowie Gerätschaften, verwendete Schutzkleidung und Transportmittel des Betriebs gereinigt und desinfiziert werden;
 - e. Fischereierzeugnisse, Futtermittel und Gerätschaften den Betrieb nicht verlassen dürfen.
 
@@ -4216,7 +4408,7 @@ Besteht keine Gefahr für die Weiterverbreitung der festgestellten Seuche, so ka
 
 <sup>3</sup> Der Kantonstierarzt ordnet eine Schutz- und eine Überwachungszone an. Er legt deren Umfang nach dem Risiko für die Verbreitung der festgestellten Seuche fest. Die Schutzzone umfasst mindestens die Fläche des Aquakulturbetriebs.
 
-###### Art. 282a[^531] Massnahmen in der Schutz- und der Überwachungszone
+###### Art. 282a[^658] Massnahmen in der Schutz- und der Überwachungszone
 
 <sup>1</sup>
 
@@ -4232,11 +4424,11 @@ Der Kantonstierarzt ordnet für die Schutzzone Folgendes an:
 
 <sup>3</sup> Fische, die für IHN, VHS oder ISA empfänglich sind, dürfen nicht aus der Schutz- und der Überwachungszone verbracht werden. Der Kantonstierarzt kann Ausnahmen gestatten für Tiere, die klinisch gesund sind und aus einem nicht verseuchten Betrieb oder aus einer nicht verseuchten Haltungseinrichtung eines verseuchten Betriebs stammen, die von den verseuchten Haltungseinrichtungen ausreichend getrennt ist, um eine Einschleppung der Seuche zu verhindern.
 
-###### Art. 282b[^532] Ablauf und Durchführung der Massnahmen
+###### Art. 282b[^659] Ablauf und Durchführung der Massnahmen
 
 Das BLV erlässt Vorschriften technischer Art über den Ablauf und die Durchführung der Massnahmen im Seuchenfall.
 
-###### Art. 282c[^533] Wiederbesetzung und Aufhebung der Sperrmassnahmen
+###### Art. 282c[^660] Wiederbesetzung und Aufhebung der Sperrmassnahmen
 
 <sup>1</sup>
 
@@ -4253,11 +4445,11 @@ Nach Abschluss der Sanierungsmassnahmen darf während folgender Zeitspanne im ve
 
 <sup>5</sup> Er hebt die Sperre und die Überwachungszone auf, wenn die Untersuchung des sanierten Betriebs nach Absatz 3 und die Untersuchungen nach Artikel 282*a* Absätze 1 und 2 einen negativen Befund ergeben haben.
 
-###### Art. 282d[^534] Seuchenfall bei freilebenden Fischen
+###### Art. 282d[^661] Seuchenfall bei freilebenden Fischen
 
 Wird IHN, VHS oder ISA bei freilebenden Fischen festgestellt, so ordnet der Kan-tonstierarzt nach Rücksprache mit der kantonalen Fischereibehörde die Massnahmen an, die erforderlich sind, um eine Weiterverbreitung der Seuche zu verhindern.
 
-###### Art. 283[^535] Impfungen
+###### Art. 283[^662] Impfungen
 
 Impfungen gegen IHN, VHS und ISA sind verboten.
 
@@ -4267,44 +4459,44 @@ Tierverluste nach Artikel 32 Absatz 1 Buchstaben a und b TSG werden nur entschä
 
 ### 3. Abschnitt: …
 
-###### Art. 285–287[^536]
+###### Art. 285–287[^663]
 
-### 4. Abschnitt: Krebspest
+### 4. Abschnitt: Krebspest und Infektion mit dem Virus der Weisspünktchenkrankheit bei Krebstieren[^664]
 
-###### Art. 288 Diagnose
+###### Art. 288[^665] Diagnose
 
-Krebspest liegt vor, wenn *Aphanomyces astaci* nachgewiesen wurde.
+Krebspest oder eine Infektion mit dem Virus der Weisspünktchenkrankheit bei Krebstieren liegt vor, wenn der jeweilige Erreger im Untersuchungsmaterial nachgewiesen wurde.
 
 ###### Art. 289 Bekämpfung
 
-<sup>1</sup> Der Kantonstierarzt bestimmt bei Feststellung der Krebspest ein Sperrgebiet, welches das betroffene Wassereinzugsgebiet umfasst.
+<sup>1</sup> Der Kantonstierarzt bestimmt bei Feststellung der Krebspest oder einer Infektion mit dem Virus der Weisspünktchenkrankheit bei Krebstieren ein Sperrgebiet, welches das betroffene Wassereinzugsgebiet umfasst.[^666]
 
 <sup>2</sup>
 
 Im Sperrgebiet gilt:
 
 - a. Lebende Krebse dürfen weder ins Sperrgebiet noch aus diesem verbracht werden.
-- b. Tote und getötete Krebse, die nicht als Lebensmittel verwertet werden, sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^537] zu entsorgen.
+- b. Tote und getötete Krebse, die nicht als Lebensmittel verwertet werden, sind als tierische Nebenprodukte der Kategorie 2 nach Artikel 6 VTNP[^667] zu entsorgen.
 
 <sup>3</sup> Im übrigen ordnet der Kanton die zur Vermeidung einer Verschleppung des Erregers dienenden fischereipolizeilichen Massnahmen, wie das Leerfangen der betroffenen Gewässer, an.
 
-###### Art. 290 Entschädigung
+###### Art. 290[^668] Entschädigung
 
-Verluste von Krebsen wegen Krebspest werden nicht entschädigt.
+Verluste von Krebstieren wegen Krebspest oder wegen einer Infektion mit dem Virus der Weisspünktchenkrankheit bei Krebstieren werden nicht entschädigt.
 
 ## 6. Kapitel: Zu überwachende Seuchen
 
 ###### Art. 291
 
-<sup>1</sup> Untersuchungslaboratorien, Tierärzte, Bieneninspektoren sowie Organe der Jagd- und Fischereiaufsicht, die Verdacht auf eine der in Artikel 5 aufgeführten Seuchen hegen oder deren Vorhandensein feststellen, melden dies dem Kantonstierarzt. Die übrigen Bestimmungen über Meldepflicht und erste Massnahmen nach den Artikeln 61–64 finden keine Anwendung.[^538]
+<sup>1</sup> Untersuchungslaboratorien, Tierärzte, Bieneninspektoren sowie Organe der Jagd- und Fischereiaufsicht, die Verdacht auf eine der in Artikel 5 aufgeführten Seuchen hegen oder deren Vorhandensein feststellen, melden dies dem Kantonstierarzt. Die übrigen Bestimmungen über Meldepflicht und erste Massnahmen nach den Artikeln 61–64 finden keine Anwendung.[^669]
 
 <sup>2</sup> Das BLV und der Kantonstierarzt können anordnen, dass die Verdachtsfälle abgeklärt werden.
 
-<sup>2bis</sup> Tierverluste wegen zu überwachender Seuchen werden nicht entschädigt.[^539]
+<sup>2bis</sup> Tierverluste wegen zu überwachender Seuchen werden nicht entschädigt.[^670]
 
-<sup>3</sup> Das BLV kann im Einvernehmen mit dem Kantonstierarzt die Bekämpfung oder Ausrottung einer in den Artikeln 2–4 nicht aufgeführten und in der Schweiz zum ersten Mal diagnostizierten Seuche anordnen, wenn dafür ein gesundheitliches oder wirtschaftliches Bedürfnis besteht.[^540]
+<sup>3</sup> Das BLV kann im Einvernehmen mit dem Kantonstierarzt die Bekämpfung oder Ausrottung einer in den Artikeln 2–4 nicht aufgeführten und in der Schweiz zum ersten Mal diagnostizierten Seuche anordnen, wenn dafür ein gesundheitliches oder wirtschaftliches Bedürfnis besteht.[^671]
 
-## 7. Kapitel:[^541] Spezielle Vorschriften für Zoonosen
+## 7. Kapitel:[^672] Spezielle Vorschriften für Zoonosen
 
 ###### Art. 291a Überwachung von Zoonosen
 
@@ -4318,14 +4510,14 @@ Verluste von Krebsen wegen Krebspest werden nicht entschädigt.
 - d. Listeriose;
 - e. Salmonellose;
 - f. Trichinellose;
-- g. Tuberkulose, verursacht durch *Mycobacterium bovis;*
-- h. verotoxinbildende *Escherichia coli*.
+- g.[^673] Tuberkulose, verursacht durch *Mycobacterium bovis*, *M. caprae* oder <br> *M. tuber**culosis*;
+- h.[^674] Shigatoxin-bildende *Escherichia coli*.
 
 <sup>2</sup> Das BLV überwacht andere Zoonosen und Zoonoseerreger, soweit es die epidemiologische Lage oder die Risikoabschätzung erfordert.
 
 ###### Art. 291b Risikoabschätzung
 
-<sup>1</sup> Das BLV erfasst in Zusammenarbeit mit dem BAG[^542] und dem BLW die notwendigen Daten, um Gefahren durch Zoonosen zu erkennen und zu beschreiben, die Exposition von Menschen und Tieren zu bewerten und die von Zoonosen ausgehenden Risiken zu beurteilen.
+<sup>1</sup> Das BLV erfasst in Zusammenarbeit mit dem BAG[^675] und dem BLW die notwendigen Daten, um Gefahren durch Zoonosen zu erkennen und zu beschreiben, die Exposition von Menschen und Tieren zu bewerten und die von Zoonosen ausgehenden Risiken zu beurteilen.
 
 <sup>2</sup>
 
@@ -4350,7 +4542,7 @@ Die Überwachung erfolgt auf den folgenden Stufen der Lebensmittelkette:
 
 <sup>3</sup> Das BLV erlässt nach Anhören des BAG und des BLW Vorschriften technischer Art zur Überwachung von Zoonosen und Zoonoseerregern.
 
-###### Art. 291d[^543] Überwachung der Antibiotikaresistenzen
+###### Art. 291d[^676] Überwachung der Antibiotikaresistenzen
 
 <sup>1</sup> Das BLV erfasst in Zusammenarbeit mit dem BAG und dem BLW von Tieren und Lebensmitteln tierischer Herkunft Daten zur Antibiotikaresistenz von Zoonoseerregern sowie von tierpathogenen und anderen Erregern. Es führt zu diesem Zweck ein Überwachungsprogramm durch.
 
@@ -4375,25 +4567,25 @@ Das BLV erstellt und veröffentlicht in Zusammenarbeit mit dem BAG und dem BLW s
 
 <sup>1</sup> Die Aufsicht über die Tierseuchenpolizei und deren Leitung ist Sache des BLV. Es überwacht die von den Kantonen getroffenen Massnahmen und ist befugt, ungenügende oder unzweckmässige Massnahmen abzuändern oder aufzuheben.
 
-<sup>2</sup> Das BLV kann die Aufsicht nach Programmen durchführen, die es mit dem Kantonstierarzt vereinbart.[^544]
+<sup>2</sup> Das BLV kann die Aufsicht nach Programmen durchführen, die es mit dem Kantonstierarzt vereinbart.[^677]
 
-<sup>3</sup> Die zuständigen kantonalen Behörden können die Aufsichtsorgane des Bundes begleiten.[^545]
+<sup>3</sup> Die zuständigen kantonalen Behörden können die Aufsichtsorgane des Bundes begleiten.[^678]
 
-<sup>4</sup> Das BLV teilt das Ergebnis der Aufsicht dem Kantonstierarzt mit.[^546]
+<sup>4</sup> Das BLV teilt das Ergebnis der Aufsicht dem Kantonstierarzt mit.[^679]
 
-###### Art. 292a[^547] Kontrollen in Betrieben mit Nutztierhaltung
+###### Art. 292a[^680] Kontrollen in Betrieben mit Nutztierhaltung
 
-<sup>1</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^548] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^549]
+<sup>1</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^681] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^682]
 
-<sup>1bis</sup> …[^550]
+<sup>1bis</sup> …[^683]
 
-<sup>2</sup> …[^551]
+<sup>2</sup> …[^684]
 
-<sup>3</sup> Das BLV erlässt zu den Kontrollen in Betrieben mit Nutztierhaltung Vorschriften technischer Art.[^552]
+<sup>3</sup> Das BLV erlässt zu den Kontrollen in Betrieben mit Nutztierhaltung Vorschriften technischer Art.[^685]
 
-###### Art. 293 Zusammenarbeit bei der Überwachung und Bekämpfung <br>von Zoonosen[^553]
+###### Art. 293 Zusammenarbeit bei der Überwachung und Bekämpfung <br>von Zoonosen[^686]
 
-<sup>1</sup> Bund und Kantone sorgen für die Zusammenarbeit zwischen den seuchen- und den sanitätspolizeilichen Organen sowie der Lebensmittelkontrolle zur Überwachung und Bekämpfung der Zoonosen.[^554]
+<sup>1</sup> Bund und Kantone sorgen für die Zusammenarbeit zwischen den seuchen- und den sanitätspolizeilichen Organen sowie der Lebensmittelkontrolle zur Überwachung und Bekämpfung der Zoonosen.[^687]
 
 <sup>2</sup> Sie arbeiten bei der Beschaffung von Daten und Informationen zur Überwachung der Gesundheit von Menschen und Tieren eng zusammen.
 
@@ -4407,7 +4599,7 @@ Das BLV erstellt und veröffentlicht in Zusammenarbeit mit dem BAG und dem BLW s
 
 ###### Art. 295 Mitwirkung von Behörden und Organisationen
 
-<sup>1</sup> Die kantonalen Polizeibehörden, die Organe der milchwirtschaftlichen Beratungsdienste, der Tiergesundheitsdienste nach Artikel 11*a* TSG und der Lebensmittelkontrolle sowie die für die Jagd, die Fischerei und den Wald zuständigen kantonalen Stellen haben die seuchenpolizeilichen Organe in ihrer amtlichen Tätigkeit zu unterstützen.[^555]
+<sup>1</sup> Die kantonalen Polizeibehörden, die Organe der milchwirtschaftlichen Beratungsdienste, der Tiergesundheitsdienste nach Artikel 11*a* TSG und der Lebensmittelkontrolle sowie die für die Jagd, die Fischerei und den Wald zuständigen kantonalen Stellen haben die seuchenpolizeilichen Organe in ihrer amtlichen Tätigkeit zu unterstützen.[^688]
 
 <sup>2</sup> Die Kantone regeln die Mitwirkung der Organe der Lebensmittelkontrolle bei der Kontrolle tierseuchenpolizeilicher Einschränkungen im Verkehr mit Lebensmitteln.
 
@@ -4415,19 +4607,19 @@ Das BLV erstellt und veröffentlicht in Zusammenarbeit mit dem BAG und dem BLW s
 
 <sup>4</sup> Das zuständige Gemeinwesen hat die angeordneten Massnahmen zu überwachen und im Rahmen seiner Möglichkeiten dafür zu sorgen, dass das für deren Durchführung erforderliche Personal und Material zur Verfügung steht.
 
-###### Art. 295a[^556] Mitwirkung von Personenbeförderungsunternehmen, <br>Betreibern von Bahnhöfen, Flughäfen, Häfen und Rastplätzen <br>sowie Reiseveranstaltern
+###### Art. 295a[^689] Mitwirkung von Personenbeförderungsunternehmen, <br>Betreibern von Bahnhöfen, Flughäfen, Häfen und Rastplätzen <br>sowie Reiseveranstaltern
 
 <sup>1</sup>
 
 Beim Ausbruch einer hochansteckenden Seuche in der Schweiz oder im Ausland kann das BLV folgende Unternehmen verpflichten, ihre Kundschaft über die mit dem Seuchenausbruch zusammenhängenden Einschränkungen und Verbote zu informieren:
 
-- a. Unternehmen mit einer Personenbeförderungskonzession nach Artikel 6 oder einer Bewilligung nach Artikel 8 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 2009[^557];
+- a. Unternehmen mit einer Personenbeförderungskonzession nach Artikel 6 oder einer Bewilligung nach Artikel 8 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 2009[^690];
 - b. Betreiber von Bahnhöfen, Flughäfen, Häfen und Rastplätzen;
 - c. Reiseveranstalter, die Reisen in die betroffenen Seuchengebiete anbieten.
 
 <sup>2</sup> Die Unternehmen informieren die Reisenden mit Plakaten oder Informationsblättern.
 
-<sup>3</sup> Das BLV bestimmt die betroffenen Unternehmen, den Inhalt und die Dauer der Information. Es harmonisiert die Massnahmen mit den Pflichten aus Anhang 11 des Abkommens vom 21. Juni 1999[^558] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen. Es stellt das Informationsmaterial zur Verfügung.
+<sup>3</sup> Das BLV bestimmt die betroffenen Unternehmen, den Inhalt und die Dauer der Information. Es harmonisiert die Massnahmen mit den Pflichten aus Anhang 11 des Abkommens vom 21. Juni 1999[^691] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen. Es stellt das Informationsmaterial zur Verfügung.
 
 ###### Art. 296 Amtshilfe
 
@@ -4443,12 +4635,12 @@ Beim Ausbruch einer hochansteckenden Seuche in der Schweiz oder im Ausland kann 
 
 Das BLV hat folgende Aufgaben:
 
-- a.[^559] …
-- b.[^560] Es bezeichnet die nationalen Referenzlaboratorien für die Überwachung der Diagnostik von Tierseuchen und der Antibiotikaresistenz und anerkennt die Laboratorien, die Untersuchungen im Rahmen der Tierseuchenbekämpfung und zur Überwachung der Resistenzlage durchführen.
-- c.[^561] Es erlässt Vorschriften technischer Art für die Entnahme von Proben, die Zulassung von Veterinärdiagnostika und die Untersuchungen zur Feststellung von Seuchen.
-- c<sup>bis</sup>.[^562] Es erstellt zur Kontrolle des Tierverkehrs Musterdokumente und Anleitungen zuhanden der Kantone.
+- a.[^692] …
+- b.[^693] Es bezeichnet die nationalen Referenzlaboratorien für die Überwachung der Diagnostik von Tierseuchen und der Antibiotikaresistenz und anerkennt die Laboratorien, die Untersuchungen im Rahmen der Tierseuchenbekämpfung und zur Überwachung der Resistenzlage durchführen.
+- c.[^694] Es erlässt Vorschriften technischer Art für die Entnahme von Proben, die Zulassung von Veterinärdiagnostika und die Untersuchungen zur Feststellung von Seuchen.
+- c<sup>bis</sup>.[^695] Es erstellt zur Kontrolle des Tierverkehrs Musterdokumente und Anleitungen zuhanden der Kantone.
 - d. Es sorgt zusammen mit den Kantonen für die Aus- und Weiterbildung der Kantonstierärzte und der amtlichen Tierärzte.
-- e.[^563] Es genehmigt die Bekämpfungsprogramme von Branchenorganisationen, sofern sie den Zielen der Tierseuchenbekämpfung entsprechen. Die Genehmigung ist mit der Auflage zu verbinden, dass ihm die Ergebnisse regelmässig gemeldet werden.
+- e.[^696] Es genehmigt die Bekämpfungsprogramme von Branchenorganisationen, sofern sie den Zielen der Tierseuchenbekämpfung entsprechen. Die Genehmigung ist mit der Auflage zu verbinden, dass ihm die Ergebnisse regelmässig gemeldet werden.
 
 <sup>2</sup>
 
@@ -4458,17 +4650,17 @@ Das BLV hat zudem die folgenden Befugnisse:
 - b. Es kann in einem Gebiet, in dem eine Tierseuche ein gefährliches Ausmass anzunehmen droht, den Verkehr mit Tieren und Tierprodukten einschränken.
 - c. Es kann Erhebungen zur Erfassung der Seuchenlage anordnen.
 - d. Es kann prophylaktische oder therapeutische Massnahmen für bestimmte Seuchen und Tiergattungen gebietsweise oder für einzelne Bestände vorschreiben.
-- e.[^564] Es kann festlegen, welche Untersuchungsverfahren zur Überwachung und Bekämpfung der einzelnen Tierseuchen anzuwenden sind.
-- f.[^565] Es kann Fachleute und Institute ausserhalb der Bundesverwaltung mit Forschungsaufgaben im Tierseuchenbereich betrauen.
-- g.[^566] Es kann anordnen, dass die zuständigen Behörden auf Kosten des Bundes Desinfektions- und Wachtposten einrichten, Schutzimpfungen vornehmen und weitere nach dem jeweiligen Stand der Wissenschaft angezeigte Massnahmen treffen, wenn die Gefahr besteht, dass eine Tierseuche aus dem Ausland in die Schweiz eingeschleppt wird.
+- e.[^697] Es kann festlegen, welche Untersuchungsverfahren zur Überwachung und Bekämpfung der einzelnen Tierseuchen anzuwenden sind.
+- f.[^698] Es kann Fachleute und Institute ausserhalb der Bundesverwaltung mit Forschungsaufgaben im Tierseuchenbereich betrauen.
+- g.[^699] Es kann anordnen, dass die zuständigen Behörden auf Kosten des Bundes Desinfektions- und Wachtposten einrichten, Schutzimpfungen vornehmen und weitere nach dem jeweiligen Stand der Wissenschaft angezeigte Massnahmen treffen, wenn die Gefahr besteht, dass eine Tierseuche aus dem Ausland in die Schweiz eingeschleppt wird.
 
-###### Art. 298[^567]
+###### Art. 298[^700]
 
 ###### Art. 299 Vollzug in der Armee
 
 <sup>1</sup> Die militärischen Organe melden den Ausbruch einer Seuche bei Tieren der Armee unverzüglich dem BLV und den betroffenen Kantonen.
 
-<sup>2</sup> Die übrigen tierseuchenpolizeilichen Massnahmen der Armee und der Anstalten der Militärverwaltung richten sich nach der Verordnung vom 25. Oktober 1955[^568] über seuchenpolizeiliche Massnahmen der Armee.
+<sup>2</sup> Die übrigen tierseuchenpolizeilichen Massnahmen der Armee und der Anstalten der Militärverwaltung richten sich nach der Verordnung vom 25. Oktober 1955[^701] über seuchenpolizeiliche Massnahmen der Armee.
 
 ## 3. Kapitel: Kanton
 
@@ -4476,29 +4668,29 @@ Das BLV hat zudem die folgenden Befugnisse:
 
 <sup>1</sup> Der Kanton wählt einen Kantonstierarzt zum Leiter des kantonalen Veterinärdienstes und regelt dessen Stellvertretung.
 
-<sup>2</sup> …[^569]
+<sup>2</sup> …[^702]
 
 ###### Art. 301 Aufgaben des Kantonstierarztes
 
 <sup>1</sup>
 
-Der Kantonstierarzt leitet die Bekämpfung der Tierseuchen. Zur Früherkennung, Verhütung und Erledigung von Seuchenfällen hat er namentlich folgende Aufgaben:[^570]
+Der Kantonstierarzt leitet die Bekämpfung der Tierseuchen. Zur Früherkennung, Verhütung und Erledigung von Seuchenfällen hat er namentlich folgende Aufgaben:[^703]
 
 - a. Er überwacht den Vollzug der seuchenpolizeilichen Anordnungen.
 - b. Er bildet die seuchenpolizeilichen Organe aus und leitet die Einführungskurse für Viehhändler.
 - c. Er beaufsichtigt den Verkehr mit Tieren, tierischen Stoffen, Samen und Embryonen.
-- d.[^571] Er überwacht die Tierbestände in seuchenpolizeilicher Hinsicht und sorgt für die Durchführung der Kontrollen in den Betrieben mit Nutztierhaltung nach Artikel 292*a*; er kann hierzu diagnostische, prophylaktische und therapeutische Massnahmen für einzelne Bestände oder gebietsweise obligatorisch erklären.
-- [tab] d<sup>bis</sup>.[^572] Er ordnet die notwendigen Massnahmen zur Früherkennung und Überwachung der in dieser Verordnung bezeichneten Tierseuchen und anderen übertragbaren Tierkrankheiten im Sinne von Artikel 1 Absatz 1 TSG an.
+- d.[^704] Er überwacht die Tierbestände in seuchenpolizeilicher Hinsicht und sorgt für die Durchführung der Kontrollen in den Betrieben mit Nutztierhaltung nach Artikel 292*a*; er kann hierzu diagnostische, prophylaktische und therapeutische Massnahmen für einzelne Bestände oder gebietsweise obligatorisch erklären.
+- [tab] d<sup>bis</sup>.[^705] Er ordnet die notwendigen Massnahmen zur Früherkennung und Überwachung der in dieser Verordnung bezeichneten Tierseuchen und anderen übertragbaren Tierkrankheiten im Sinne von Artikel 1 Absatz 1 TSG an.
 - e. Er überwacht die künstliche Besamung und den Embryotransfer in seuchenpolizeilicher Hinsicht.
 - f. Er beschafft die zur Seuchenbekämpfung benötigten Daten und Informationen über Tierbestände.
 - g. Er ordnet die tierseuchenpolizeilichen Einschränkungen im Verkehr mit Lebensmitteln an.
 - h. Er sorgt für die technische Infrastruktur zur Seuchenbekämpfung.
-- i.[^573] Er bewilligt Tierhaltungen, Besamungsstationen, Samenlager, Embryotransfereinheiten, Anlagen zur Entsorgung tierischer Nebenprodukte, Viehmärkte und ähnliche Einrichtungen, sofern zum grenzüberschreitenden Handel mit Tieren und tierischen Produkten eine Zulassung erforderlich ist. Das BLV kann die Kriterien und Verfahren für die Anerkennung in Vorschriften technischer Art festlegen.
-- j.[^574] Er erfasst für die nach Buchstabe i bewilligten Betriebe die Bewilligungsnummer, den Namen und die Adresse des Betriebes und die bewilligten Tätigkeiten in ASAN.
+- i.[^706] Er bewilligt Tierhaltungen, Besamungsstationen, Samenlager, Trennlabore und andere Anlagen zur Samenverarbeitung, Embryo-Entnahmeeinheiten und Embryo-Erzeugungseinheiten sowie Betriebe, die Eizellen und Embryonen verarbeiten oder lagern, Anlagen zur Entsorgung tierischer Nebenprodukte, Viehmärkte und ähnliche Einrichtungen, sofern zum grenzüberschreitenden Handel mit Tieren und tierischen Produkten eine Zulassung erforderlich ist; das BLV kann die Kriterien und Verfahren für die Anerkennung in Vorschriften technischer Art festlegen.
+- j.[^707] Er erfasst für die nach Buchstabe i bewilligten Betriebe die Bewilligungsnummer, den Namen und die Adresse des Betriebes und die bewilligten Tätigkeiten in ASAN.
 
 <sup>2</sup> Die Kantone können dem Kantonstierarzt weitere Aufgaben zuweisen, die sein Tätigkeitsgebiet berühren.
 
-###### Art. 301a[^575] Information und Weitergabe von Daten im Seuchenfall
+###### Art. 301a[^708] Information und Weitergabe von Daten im Seuchenfall
 
 Im Rahmen der Bekämpfung einer Seuche kann der Kantonstierarzt Tierhalter, die von der Seuche betroffen sein könnten, und Organisationen oder Fachleute, welche die Vollzugsorgane bei der Bewältigung von Seuchenfällen unterstützen, über Seuchenfälle informieren und ihnen dabei nicht besonders schützenswerte Personendaten bekannt geben.
 
@@ -4506,7 +4698,7 @@ Im Rahmen der Bekämpfung einer Seuche kann der Kantonstierarzt Tierhalter, die 
 
 <sup>1</sup> Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl amtlicher Tierärzte und deren Stellvertreter ein. Er ernennt in der Regel pro Amtsbezirk einen amtlichen Tierarzt. Er kann für mehrere Amtsbezirke einen gemeinsamen amtlichen Tierarzt ernennen.
 
-<sup>1bis</sup> Mehrere Kantone können einen gemeinsam bestimmten amtlichen Tierarzt mit Kontrollaufträgen betrauen.[^576]
+<sup>1bis</sup> Mehrere Kantone können einen gemeinsam bestimmten amtlichen Tierarzt mit Kontrollaufträgen betrauen.[^709]
 
 <sup>2</sup>
 
@@ -4521,23 +4713,23 @@ Der amtliche Tierarzt hat die folgenden Aufgaben:
 Die Kantone können dem amtlichen Tierarzt weitere Aufgaben übertragen und sorgen für die Koordination. Insbesondere geht es um Aufgaben:
 
 - a. im Bereich des Tierschutzes;
-- b. im Vollzug von Artikel 40 Absatz 5 des Lebensmittelgesetzes vom 9. Oktober 1992[^577];
-- c.[^578] …[^579]
+- b. im Vollzug von Artikel 40 Absatz 5 des Lebensmittelgesetzes vom 9. Oktober 1992[^710];
+- c.[^711] …[^712]
 
-<sup>4</sup> …[^580]
+<sup>4</sup> …[^713]
 
-###### Art. 303[^581] Kontrollen in Schlachtbetrieben
+###### Art. 303[^714] Kontrollen in Schlachtbetrieben
 
 Das EDI regelt:
 
 - a. die Untersuchung der Schlachttiere und der Schlachttierkörper in den Schlachtbetrieben auf Tierseuchen; und
 - b. die Massnahmen aufgrund des Ergebnisses der Untersuchung.
 
-###### Art. 304[^582]
+###### Art. 304[^715]
 
-###### Art. 305[^583]
+###### Art. 305[^716]
 
-###### Art. 306und307[^584]
+###### Art. 306und307[^717]
 
 ###### Art. 308 Bieneninspektor
 
@@ -4547,31 +4739,31 @@ Die Kantone teilen ihr Gebiet in Bieneninspektionskreise ein. Sie bezeichnen die
 
 <sup>1</sup> Der Bieneninspektor vollzieht unter Leitung des Kantonstierarztes die Vorschriften zur Bekämpfung der Bienenseuchen.
 
-<sup>2</sup> …[^585]
+<sup>2</sup> …[^718]
 
-<sup>3</sup> …[^586]
+<sup>3</sup> …[^719]
 
-###### Art. 310[^587] Fähigkeitszeugnis für Bieneninspektoren
+###### Art. 310[^720] Fähigkeitszeugnis für Bieneninspektoren
 
-Bieneninspektoren müssen über ein Fähigkeitszeugnis als amtlicher Fachassistent für weitere Aufgaben nach der Verordnung vom 16. November 2011[^588] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen verfügen.
+Bieneninspektoren müssen über ein Fähigkeitszeugnis als amtlicher Fachassistent für weitere Aufgaben nach der Verordnung vom 16. November 2011[^721] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen verfügen.
 
-###### Art. 311[^589]
+###### Art. 311[^722]
 
 ## 4. Kapitel: Diagnostische Laboratorien
 
-###### Art. 312[^590] Voraussetzungen der Anerkennung
+###### Art. 312[^723] Voraussetzungen der Anerkennung
 
-<sup>1</sup> Laboratorien, einschliesslich Institute für Pathologie, bedürfen zur Durchführung von Untersuchungen, die von seuchenpolizeilichen Organen angeordnet werden, der Anerkennung durch das BLV. Vorbehalten bleiben die Bestimmungen der Einschliessungsverordnung vom 9. Mai 2012[^591].
+<sup>1</sup> Laboratorien, einschliesslich Institute für Pathologie, bedürfen zur Durchführung von Untersuchungen, die von seuchenpolizeilichen Organen angeordnet werden, der Anerkennung durch das BLV. Vorbehalten bleiben die Bestimmungen der Einschliessungsverordnung vom 9. Mai 2012[^724].
 
 <sup>2</sup>
 
 Ein Labor wird anerkannt, wenn es:
 
-- a. für die amtliche Seuchendiagnostik nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^592] akkreditiert ist;
-- b.[^593] im Rahmen seiner Kernaufgaben ein Untersuchungsspektrum von mindestens 15 Tierseuchen nach den Artikeln 3–5 anbietet und über die für die Untersuchungen erforderlichen Methoden verfügt;
+- a. für die amtliche Seuchendiagnostik nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^725] akkreditiert ist;
+- b.[^726] im Rahmen seiner Kernaufgaben ein Untersuchungsspektrum von mindestens 15 Tierseuchen nach den Artikeln 3–5 anbietet und über die für die Untersuchungen erforderlichen Methoden verfügt;
 - c. seinen Sitz in der Schweiz hat und die Untersuchungen in der Schweiz durchführt;
 - d. die personellen Anforderungen nach den Absätzen 3 und 4 erfüllt;
-- e.[^594] an das Informationssystem für Resultate von Kontrollen und Untersuchungen nach der Verordnung vom 27. April 2022[^595] über Informationssysteme des BLV für die Lebensmittelkette angeschlossen ist.
+- e.[^727] an das Informationssystem für Resultate von Kontrollen und Untersuchungen nach der Verordnung vom 27. April 2022[^728] über Informationssysteme des BLV für die Lebensmittelkette angeschlossen ist.
 
 <sup>3</sup> Das Labor muss unter der Leitung eines auf dem Gebiete der veterinärmedizinischen Infektionsdiagnostik ausgewiesenen Tierarztes und einer fachlich vergleichbaren Stellvertretung stehen. Leitung und Stellvertretung müssen eine Weiterbildung auf dem Gebiet der Tierseuchenbekämpfung absolviert haben und je zu mindestens 60 Prozent im gleichen Labor arbeiten.
 
@@ -4579,11 +4771,11 @@ Ein Labor wird anerkannt, wenn es:
 
 <sup>5</sup> Das BLV erlässt Vorschriften technischer Art über die Anerkennung von Laboratorien, die Methoden zur Diagnostik von Tierseuchen und die Berichterstattung der anerkannten Laboratorien an das BLV.
 
-###### Art. 312a[^596] Nationale Referenzlaboratorien
+###### Art. 312a[^729] Nationale Referenzlaboratorien
 
 Für nationale Referenzlaboratorien gelten die Voraussetzungen nach Artikel 312 Absätze 2–4 sinngemäss. Von den Anforderungen nach Artikel 312 Absatz 2 Buchstaben b und d können in begründeten Fällen Ausnahmen gewährt werden.
 
-###### Art. 312b[^597] Anerkennungsverfahren, Meldung von Anerkennungen und Widerruf
+###### Art. 312b[^730] Anerkennungsverfahren, Meldung von Anerkennungen und Widerruf
 
 <sup>1</sup>
 
@@ -4592,11 +4784,11 @@ Das Gesuch um Anerkennung eines Labors ist beim BLV einzureichen. Es muss folgen
 - a. die Ausbildung, die Weiterbildung auf dem Gebiet der Tierseuchenbekämpfung und das Arbeitspensum der Laborleitung und ihrer Stellvertretung;
 - b. die Anzahl der mit den Untersuchungen beauftragten Personen und deren Ausbildung;
 - c. die Tierseuchen, für die die Anerkennung beantragt wird, sowie die entsprechenden methodischen Verfahren;
-- d. den Nachweis der Akkreditierung des Labors nach der Norm SN EN ISO/IEC 17025, 2005, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^598].
+- d. den Nachweis der Akkreditierung des Labors nach der Norm SN EN ISO/IEC 17025, 2005, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^731].
 
 <sup>2</sup> Die Anerkennung wird auf fünf Jahre befristet. Das Gesuch um Erneuerung ist mindestens drei Monate vor Ablauf der Anerkennung einzureichen.
 
-<sup>3</sup> Das BLV meldet die zugelassenen Untersuchungen und den Zeitpunkt der Anerkennung der Laboratorien der Kontaktstelle Biotechnologie des Bundes (Art. 17 der Einschliessungsverordnung vom 9. Mai 2012[^599]).
+<sup>3</sup> Das BLV meldet die zugelassenen Untersuchungen und den Zeitpunkt der Anerkennung der Laboratorien der Kontaktstelle Biotechnologie des Bundes (Art. 17 der Einschliessungsverordnung vom 9. Mai 2012[^732]).
 
 <sup>4</sup> Es veröffentlicht regelmässig eine Liste der anerkannten Laboratorien und ihrer Leitung im Internet.
 
@@ -4611,7 +4803,7 @@ Das BLV kann die Anerkennung widerrufen, wenn:
 - c. das Labor nicht regelmässig an externen Qualitätskontrollen (Ringversuchen) teilnimmt;
 - d. die externe Qualitätskontrolle wiederholt zu Beanstandungen führt.
 
-###### Art. 312c[^600] Pflichten der Laboratorien und Zusammenarbeit mit den Kantonen und dem BLV
+###### Art. 312c[^733] Pflichten der Laboratorien und Zusammenarbeit mit den Kantonen und dem BLV
 
 <sup>1</sup> Anerkannte Laboratorien müssen regelmässig an externen Qualitätskontrollen (Ringversuchen) teilnehmen.
 
@@ -4631,33 +4823,33 @@ Sie melden regelmässig folgende Daten an ALIS:
 
 ## 5. Kapitel: Gebühren
 
-###### Art. 313[^601]
+###### Art. 313[^734]
 
-Die Gebühren für Dienstleistungen des BLV, wie Prüfungen, Untersuchungen, Bewilligungen und Kontrollen an der Zoll- und Landesgrenze oder im Landesinnern, richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^602].
+Die Gebühren für Dienstleistungen des BLV, wie Prüfungen, Untersuchungen, Bewilligungen und Kontrollen an der Zoll- und Landesgrenze oder im Landesinnern, richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^735].
 
 # 5. Titel: Schlussbestimmungen
 
 ###### Art. 314 Aufhebung und Änderung bisherigen Rechts
 
-### Die Tierseuchenverordnung vom 15. Dezember 1967[^603] wird aufgehoben.
+### Die Tierseuchenverordnung vom 15. Dezember 1967[^736] wird aufgehoben.
 
-### …<sup>[^604]</sup>
+### …<sup>[^737]</sup>
 
-###### Art. 315[^605] Übergangsbestimmung zur Änderung vom 28. Oktober 2015
+###### Art. 315[^738] Übergangsbestimmung zur Änderung vom 28. Oktober 2015
 
 Die im Zeitpunkt des Inkrafttretens der Änderung vom 28. Oktober 2015 anerkannten Laboratorien müssen die Anforderungen an die Laborleitung (Art. 312 Abs. 3) spätestens ab dem 1. Dezember 2020 erfüllen.
 
-###### Art. 315a[^606]
+###### Art. 315a[^739]
 
-###### Art. 315b[^607]
+###### Art. 315b[^740]
 
-###### Art. 315c[^608]
+###### Art. 315c[^741]
 
-###### Art. 315d[^609]
+###### Art. 315d[^742]
 
-###### Art. 315e[^610]
+###### Art. 315e[^743]
 
-###### Art. 315f[^611] Übergangsbestimmung zur Änderung vom 23. Juni 2004
+###### Art. 315f[^744] Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
 <sup>1</sup> Hunde, die vor dem 1. Januar 2006 geboren sind, können noch bis zum 31. Dezember 2006 nach den kantonalen Vorschriften gekennzeichnet und registriert sein. Sie müssen mindestens mit einer amtlichen Kontrollmarke versehen oder auf andere Weise eindeutig gekennzeichnet sein.
 
@@ -4665,11 +4857,15 @@ Die im Zeitpunkt des Inkrafttretens der Änderung vom 28. Oktober 2015 anerkannt
 
 <sup>3</sup> Mikrochips, welche die Anforderungen von Artikel 16 Absatz 2 nicht erfüllen, dürfen noch bis zum 31. Dezember 2006 verwendet werden.
 
-###### Art. 315g[^612] Übergangsbestimmungen zur Änderung vom 12. Mai 2010
+###### Art. 315g[^745] Übergangsbestimmungen zur Änderung vom 12. Mai 2010
 
 <sup>1</sup> Equiden, die vor dem 1. Januar 2011 geboren wurden, müssen nicht mit einem Mikrochip gekennzeichnet werden.
 
 <sup>2</sup> Für Equiden, die vor dem 1. Januar 2011 geboren wurden und die noch keinen Equidenpass haben, muss der Eigentümer bis zum 31. Dezember 2012 einen Equidenpass ausstellen lassen.
+
+###### Art. 315h[^746] Übergangsbestimmungen zur Änderung vom 31. August 2022
+
+Alt- und Neuweltkameliden, die vor dem 1. November 2022 geboren wurden, müssen nicht mit einem Mikrochip gekennzeichnet werden.
 
 ###### Art. 316 Inkrafttreten
 
@@ -4678,614 +4874,748 @@ Die im Zeitpunkt des Inkrafttretens der Änderung vom 28. Oktober 2015 anerkannt
 <sup>2</sup> Das Inkrafttreten von Artikel 8 wird später bestimmt.
 
 [^1]: SR 916.40
-[^2]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^3]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^4]: Aufgehoben durch Ziff. I der V vom 14. Mai 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 2275).
-[^5]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^6]: Ausdruck gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^7]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4659).
-[^8]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^9]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^10]: Aufgehoben durch Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2691).
-[^11]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^12]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^13]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^14]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^15]: Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009 (AS 2009 581).
-[^16]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^17]: Eingefügt gemäss Ziff. I der V vom 14. Mai 2008 (AS 2008 2275). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^18]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^19]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^20]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^21]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^22]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. April 2015 (AS 2015 1007).
-[^23]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^24]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^25]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Aug. 2014 (AS 2014 2243).
-[^26]: Eingefügt durch Ziff. I der V vom 8. Juni 1998, in Kraft seit 1. Juli 1998 (AS 1998 1575).
-[^27]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^28]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^29]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^30]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. April 2015 (AS 2015 1007).
-[^31]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^32]: Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337. Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^33]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^34]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^35]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^36]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
-[^37]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst.
-[^38]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^39]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^40]: SR 916.441.22
-[^41]: Aufgehoben durch Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
-[^42]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^43]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^44]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^45]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^46]: SR 910.91
-[^47]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^48]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^49]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^50]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^51]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^52]: Ausdruck gemäss Ziff. I der V vom 15. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 945). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^53]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^54]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^55]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4255). Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2525).
-[^56]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^57]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^58]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^59]: Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
-[^60]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
-[^61]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2007 (AS 2005 5647).
-[^62]: SR 910.91
-[^63]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^64]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^65]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^66]: SR 510.625
-[^67]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^68]: Ausdruck gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243). Diese Änd. wurde im ganzen Text vorgenommen.
-[^69]: Ausdruck gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997). Diese Änd. wurde im ganzen Erlass vorgenommen.
-[^70]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^71]: Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Jan. 2006 (AS 2004 3065).
-[^72]: Eingefügt durch Ziff. I der V vom 25. April 2018 (AS 2018 2069). Aufgehoben durch Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, mit Wirkung seit 1. Jan. 2022 (AS 2021 751).
-[^73]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^74]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^75]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^76]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^77]: Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Jan. 2006 (AS 2004 3065).
-[^78]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^79]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^80]: SR 916.404.1
-[^81]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^82]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^83]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^84]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^85]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^86]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^87]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^88]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^89]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^2]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^3]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^4]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^5]: Aufgehoben durch Ziff. I der V vom 14. Mai 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 2275).
+[^6]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^7]: Ausdruck gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^9]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^10]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^11]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4659).
+[^12]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^13]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^14]: Aufgehoben durch Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2691).
+[^15]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^16]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^17]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^18]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^19]: Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009 (AS 2009 581).
+[^20]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^21]: Eingefügt gemäss Ziff. I der V vom 14. Mai 2008 (AS 2008 2275). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^22]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^23]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^24]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^25]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^26]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^27]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. April 2015 (AS 2015 1007).
+[^28]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^29]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^30]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^31]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^32]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^33]: Eingefügt durch Ziff. I der V vom 8. Juni 1998 (AS 1998 1575). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^34]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^35]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^36]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^37]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^38]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^39]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. April 2015 (AS 2015 1007).
+[^40]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^41]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^42]: Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337. Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^43]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^44]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^45]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^46]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
+[^47]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst.
+[^48]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^49]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^50]: SR 916.441.22
+[^51]: Aufgehoben durch Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
+[^52]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^53]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^54]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^55]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
+[^56]: SR 910.91
+[^57]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^58]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^59]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
+[^60]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^61]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^62]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^63]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^64]: Ausdruck gemäss Ziff. I der V vom 15. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 945). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^65]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^66]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^67]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^68]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^69]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4255). Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2525).
+[^70]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^71]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^72]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^73]: Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
+[^74]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
+[^75]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2007 (AS 2005 5647).
+[^76]: SR 910.91
+[^77]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^78]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^79]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^80]: SR 510.625
+[^81]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^82]: Ausdruck gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243). Diese Änd. wurde im ganzen Text vorgenommen.
+[^83]: Ausdruck gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997). Diese Änd. wurde im ganzen Erlass vorgenommen.
+[^84]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
+[^85]: Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Jan. 2006 (AS 2004 3065).
+[^86]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^87]: Eingefügt durch Ziff. I der V vom 25. April 2018 (AS 2018 2069). Aufgehoben durch Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, mit Wirkung seit 1. Jan. 2022 (AS 2021 751).
+[^88]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^89]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
 [^90]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^91]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^92]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^93]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^94]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^95]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010, Bst. b seit 1. Jan. 2011 (AS 2009 4255).
-[^96]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^97]: Fassung gemäss Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank, in Kraft seit 1. Okt. 1999 (AS 1999 2622).
-[^98]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
-[^99]: Ausdruck gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^100]: Bezeichnung gemäss Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007 (AS 2007 561). Die Anpassung wurde im ganzen Text vorgenommen.
-[^101]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2525).
-[^102]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^103]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^104]: SR 784.101.2
-[^105]: Bezeichnung gemäss Art. 43 Abs. 1 Bst. c der V vom 25. Nov. 2015 über Fernmeldeanlagen, in Kraft seit 13. Juni 2016 (AS 2016 179).
-[^106]: Siehe heute: Art. 6‒20 FAV.
-[^107]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^108]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
-[^109]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^110]: Aufgehoben durch Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2691).
-[^111]: SR 916.404.1
-[^112]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^113]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^114]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^115]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^116]: Fassung gemäss Ziff. III der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^117]: Richtlinien der Universal Equine Life Number: www.ueln.net
-[^118]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
-[^119]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^120]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^121]: SR 812.212.27
-[^122]: [AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169, 2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691 Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
-[^123]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^124]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^125]: Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2691). Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^126]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^127]: SR 916.310
-[^128]: SR 916.404.1
-[^129]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^130]: SR 916.404.1
-[^131]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^132]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^133]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^134]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
-[^135]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011 (AS 2011 5449). Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^136]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011 (AS 2011 5449). Aufgehoben durch Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, mit Wirkung seit 1. Jan. 2022 (AS 2021 751).
-[^137]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^91]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^92]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^93]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^94]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^95]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^96]: SR 784.101.2
+[^97]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^98]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^99]: SR 916.404.1
+[^100]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^101]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^102]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^103]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
+[^104]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^105]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
+[^106]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
+[^107]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
+[^108]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010, Bst. b seit 1. Jan. 2011 (AS 2009 4255).
+[^109]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^110]: Fassung gemäss Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank, in Kraft seit 1. Okt. 1999 (AS 1999 2622).
+[^111]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2069).
+[^112]: Ausdruck gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^113]: Bezeichnung gemäss Anhang 2 Ziff. 5 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007 (AS 2007 561). Die Anpassung wurde im ganzen Text vorgenommen.
+[^114]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2525).
+[^115]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^116]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^117]: SR 784.101.2
+[^118]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^119]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
+[^120]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^121]: Aufgehoben durch Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2691).
+[^122]: SR 916.404.1
+[^123]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^124]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^125]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^126]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^127]: Fassung gemäss Ziff. III der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^128]: Richtlinien der Universal Equine Life Number: www.ueln.net
+[^129]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
+[^130]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^131]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^132]: SR 812.212.27
+[^133]: [AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169, 2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691 Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
+[^134]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^135]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^136]: Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2691). Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^137]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
 [^138]: SR 916.310
-[^139]: Fassung gemäss Ziff. II der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 697).
-[^140]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^141]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
-[^142]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^143]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^144]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^145]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^146]: Die Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^147]: SR 784.101.2
-[^148]: Fassung gemäss Ziff. III der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^149]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^150]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^151]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^152]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^153]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^154]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^155]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^156]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^157]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^158]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^159]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^160]: SR 455.1
-[^161]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^162]: BBl 2015 9637
-[^163]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^164]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^165]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^166]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^167]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^168]: Aufgehoben durch Ziff. 1 der V vom 30. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6859).
-[^169]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012 (AS 2012 6859). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^170]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^171]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015 (AS 2015 4255). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^172]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4255). Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^173]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^174]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^175]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
-[^176]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^177]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^178]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^179]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^180]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^181]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^182]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^183]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5217).
-[^184]: Satz eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
-[^185]: [AS 1986 1991; 1994 1848; 1996 3035; 1999 719; 2004 2697. AS 2009 6025 Art. 6]. Siehe heute: die Gütertransportverordnung vom 4. Nov. 2009 (SR 742.411).
-[^186]: SR 741.11
-[^187]: SR 741.41
-[^188]: [AS 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303; 2001 1337 Anhang Ziff. 1, 2063; 2006 1427, 5217 Anhang Ziff. 2; 2007 1847 Anhang 3 Ziff. 1. AS 2008 2985 Anhang 6 Ziff. I]. Siehe heute: die V vom 23. April 2008 (SR 455.1).
-[^189]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
-[^190]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^191]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^192]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
-[^193]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^194]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^195]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^196]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^197]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^198]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^199]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^200]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^201]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^202]: SR 916.408
-[^203]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^204]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^205]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^206]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^207]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^208]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^209]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^210]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^211]: SR 946.512
-[^212]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^213]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^214]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^215]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^216]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^217]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
-[^218]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2005 über das Schlachten und die Fleischkontrolle, in Kraft seit 1. Jan. 2006 (AS 2005 5493).
-[^219]: Eingefügt durch Ziff. I der V vom 15. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 945).
-[^220]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^221]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^222]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^223]: SR 916.441.22
-[^224]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^225]: Aufgehoben durch Ziff. III der V vom 7. März 2008, mit Wirkung seit 1. April 2008 (AS 2008 1189).
-[^226]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^227]: SR 817.02
-[^228]: Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3294).
-[^229]: Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3294).
-[^230]: Fassung gemäss Anhang 5 Ziff. 13 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^231]: SR 814.912
-[^232]: SR 814.911
-[^233]: Fassung gemäss Anhang 5 Ziff. 13 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^234]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^235]: Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2711).
-[^236]: Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2711).
-[^237]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^238]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^239]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^240]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^241]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Mai 2003 (AS 2003 956).
-[^242]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^243]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^244]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^245]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^246]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^247]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^248]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^249]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4255). Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^250]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^251]: Eingefügt durch Ziff. I der V vom 8. Juni 1998 (AS 1998 1575). Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 2069).
-[^252]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
-[^253]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^254]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^255]: Fassung gemäss Anhang 2 Ziff. II 6 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^256]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^257]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^258]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
-[^259]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durch Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, mit Wirkung seit 1. Juli 2014 (AS 2014 1691).
-[^260]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durch Art. 25 der V vom 29. Okt. 2008 über das Informationssystem für den öffentlichen Veterinärdienst, mit Wirkung seit 1. Jan. 2009 (AS 2008 5589).
-[^261]: Eingefügt durch Ziff. I del V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4659).
-[^262]: Letzter Satz aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
-[^263]: Satz aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
-[^264]: Ausdruck gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^265]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^266]: SR 813.12
-[^267]: Fassung gemäss Ziff. II 20 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-[^268]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^269]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^270]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^271]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^272]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^273]: Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337). Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^274]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^275]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^276]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^277]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^278]: Ausdruck gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^139]: SR 916.404.1
+[^140]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^141]: SR 916.404.1
+[^142]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^143]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^144]: Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^145]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
+[^146]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011 (AS 2011 5449). Fassung gemäss Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^147]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011 (AS 2011 5449). Aufgehoben durch Anhang 3 Ziff. II 9 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, mit Wirkung seit 1. Jan. 2022 (AS 2021 751).
+[^148]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^149]: SR 916.310
+[^150]: Fassung gemäss Ziff. II der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 697).
+[^151]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^152]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
+[^153]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^154]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^155]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^156]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^157]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^158]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^159]: SR 784.101.2
+[^160]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^161]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^162]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^163]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^164]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^165]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^166]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^167]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^168]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^169]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^170]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^171]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^172]: SR 455.1
+[^173]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^174]: BBl 2015 9637
+[^175]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^176]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^177]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^178]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^179]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^180]: Aufgehoben durch Ziff. 1 der V vom 30. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6859).
+[^181]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012 (AS 2012 6859). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^182]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^183]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015 (AS 2015 4255). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^184]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4255). Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^185]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^186]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^187]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2004 3065).
+[^188]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^189]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^190]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^191]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^192]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^193]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^194]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^195]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^196]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^197]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^198]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^199]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^200]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^201]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^202]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^203]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^204]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5217).
+[^205]: Satz eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
+[^206]: [AS 1986 1991; 1994 1848; 1996 3035; 1999 719; 2004 2697. AS 2009 6025 Art. 6]. Siehe heute: die Gütertransportverordnung vom 4. Nov. 2009 (SR 742.411).
+[^207]: SR 741.11
+[^208]: SR 741.41
+[^209]: [AS 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303; 2001 1337 Anhang Ziff. 1, 2063; 2006 1427, 5217 Anhang Ziff. 2; 2007 1847 Anhang 3 Ziff. 1. AS 2008 2985 Anhang 6 Ziff. I]. Siehe heute: die V vom 23. April 2008 (SR 455.1).
+[^210]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
+[^211]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^212]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^213]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
+[^214]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^215]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^216]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^217]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^218]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^219]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
+[^220]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^221]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^222]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^223]: SR 916.408
+[^224]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^225]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^226]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^227]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^228]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^229]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^230]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^231]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^232]: SR 946.512
+[^233]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^234]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^235]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^236]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^237]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^238]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
+[^239]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2005 über das Schlachten und die Fleischkontrolle, in Kraft seit 1. Jan. 2006 (AS 2005 5493).
+[^240]: Eingefügt durch Ziff. I der V vom 15. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 945).
+[^241]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^242]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^243]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^244]: SR 916.441.22
+[^245]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^246]: Aufgehoben durch Ziff. III der V vom 7. März 2008, mit Wirkung seit 1. April 2008 (AS 2008 1189).
+[^247]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^248]: SR 817.02
+[^249]: Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3294).
+[^250]: Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3294).
+[^251]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^252]: Fassung gemäss Anhang 5 Ziff. 13 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^253]: SR 814.912
+[^254]: SR 814.911
+[^255]: Fassung gemäss Anhang 5 Ziff. 13 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^256]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^257]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^258]: Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2711).
+[^259]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^260]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^261]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^262]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^263]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^264]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^265]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^266]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^267]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^268]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^269]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Mai 2003 (AS 2003 956).
+[^270]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^271]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^272]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^273]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^274]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^275]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^276]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^277]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^278]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012 (AS 2012 6859). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
 [^279]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^280]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^281]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^282]: Begriff gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^283]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^284]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^285]: Aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
-[^286]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^287]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^288]: Aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
-[^289]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^290]: Dritter Satz aufgehoben durch Ziff. IV 74 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^291]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^292]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^293]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^294]: SR 817.02
-[^295]: SR 916.441.22
-[^296]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^297]: SR 916.441.22
-[^298]: Ausdruck gemäss Anhang 8 Ziff. II 4 der V vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^299]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^300]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^301]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^302]: SR 817.02
-[^303]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^304]: SR 916.351.0
-[^305]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^306]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^307]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^308]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^309]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^310]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^311]: SR 916.441.22
-[^312]: Eingefügt durch Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2711).
-[^313]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^314]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^315]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^316]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^317]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^318]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^319]: Aufgehoben durch Ziff. I der V vom 14. Mai 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 2275).
-[^320]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^321]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^322]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^323]: SR 916.441.22
-[^324]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^325]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^326]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^327]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^328]: Fassung gemäss Ziff. I der V vom 9. April 2003, in Kraft seit 1. Mai 2003 (AS 2003 956).
-[^329]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Mai 2003 (AS 2003 956).
-[^330]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Mai 2003 (AS 2003 956).
-[^331]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^332]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^333]: SR 916.441.22
-[^334]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^335]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^336]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069). Die Berichtigung vom 12. Febr. 2019 betrifft nur den französischen Text (AS 2019 611).
-[^337]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^338]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^339]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^340]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^341]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^342]: SR 916.441.22
-[^343]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^344]: Aufgehoben durch Ziff. 1 der V vom 30. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6859).
-[^345]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^346]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^347]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^348]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^349]: Aufgehoben durch Ziff. I der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2711).
-[^350]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^351]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^352]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^353]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^354]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^355]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^356]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^357]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^358]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^359]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^360]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^361]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. April 1999 (AS 1999 1523).
-[^362]: SR 916.441.22
-[^363]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^364]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^365]: SR 916.441.22
-[^366]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^367]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^368]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^369]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^280]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^281]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^282]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^283]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4255). Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^284]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^285]: Eingefügt durch Ziff. I der V vom 8. Juni 1998 (AS 1998 1575). Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 2069).
+[^286]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
+[^287]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^288]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^289]: Fassung gemäss Anhang 2 Ziff. II 6 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^290]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^291]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^292]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
+[^293]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durch Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, mit Wirkung seit 1. Juli 2014 (AS 2014 1691).
+[^294]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 5217). Aufgehoben durch Art. 25 der V vom 29. Okt. 2008 über das Informationssystem für den öffentlichen Veterinärdienst, mit Wirkung seit 1. Jan. 2009 (AS 2008 5589).
+[^295]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^296]: Eingefügt durch Ziff. I del V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4659).
+[^297]: Letzter Satz aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
+[^298]: Satz aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
+[^299]: Ausdruck gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^300]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^301]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^302]: SR 813.12
+[^303]: Fassung gemäss Ziff. II 20 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^304]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
+[^305]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^306]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^307]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^308]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^309]: Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337). Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^310]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^311]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^312]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^313]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^314]: Ausdruck gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^315]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^316]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^317]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^318]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
+[^319]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^320]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^321]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^322]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^323]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^324]: Begriff gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^325]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^326]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^327]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^328]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^329]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^330]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^331]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^332]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^333]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^334]: Aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
+[^335]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^336]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^337]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^338]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^339]: Aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
+[^340]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^341]: Dritter Satz aufgehoben durch Ziff. IV 74 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^342]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^343]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^344]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^345]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^346]: SR 817.02
+[^347]: SR 916.441.22
+[^348]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^349]: SR 916.441.22
+[^350]: Ausdruck gemäss Anhang 8 Ziff. II 4 der V vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^351]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^352]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^353]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^354]: SR 817.02
+[^355]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^356]: SR 916.351.0
+[^357]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^358]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^359]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^360]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^361]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^362]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^363]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^364]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^365]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^366]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^367]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^368]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^369]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
 [^370]: SR 916.441.22
-[^371]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^371]: Eingefügt durch Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2711).
 [^372]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^373]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^374]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^375]: Aufgehoben durch Ziff. I der V vom 28. März 2001, mit Wirkung seit 15. April 2001 (AS 2001 1337).
-[^376]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^377]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^378]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 20011337).
-[^379]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4659).
-[^380]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^381]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^382]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^383]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^384]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^385]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^386]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^387]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^388]: Aufgehoben durch Ziff. I der V vom 30. Nov. 2012, mit Wirkung seit 15. Jan. 2013 (AS 2012 6859, 2013 203).
-[^389]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^390]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^391]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^392]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^393]: Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2711).
-[^394]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^395]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1467).
-[^396]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^397]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^398]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^399]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^400]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^401]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^402]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^403]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^404]: Entscheidung der Kommission vom 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/1396 vom 26. Juli 2017, ABl. L 197 vom 28.7.2017, S. 9.
-[^405]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^406]: SR 916.441.22
-[^407]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^408]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^409]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^410]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^411]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^412]: SR 916.441.22
-[^413]: Fassung gemäss Anhang 8 Ziff. II 4 der V vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
-[^414]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^373]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^374]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^375]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^376]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^377]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^378]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^379]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^380]: Aufgehoben durch Ziff. I der V vom 14. Mai 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 2275).
+[^381]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
+[^382]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^383]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^384]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^385]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^386]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^387]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^388]: SR 916.441.22
+[^389]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^390]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^391]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^392]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^393]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^394]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^395]: Eingefügt durch Ziff. I der V vom 9. April (AS 2003 956). Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^396]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^397]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^398]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Mai 2003 (AS 2003 956).
+[^399]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^400]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^401]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^402]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
+[^403]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^404]: SR 916.441.22
+[^405]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^406]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
+[^407]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069). Die Berichtigung vom 12. Febr. 2019 betrifft nur den französischen Text (AS 2019 611).
+[^408]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^409]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^410]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^411]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^412]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^413]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^414]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
 [^415]: SR 916.441.22
-[^416]: Fassung gemäss Anhang 8 Ziff. II 4 der V vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
-[^417]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^418]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^419]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^420]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^421]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^422]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^423]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^424]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^425]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^426]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^427]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^428]: SR 916.441.22
-[^429]: Aufgehoben durch Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2691).
-[^430]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^431]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Aug. 2014 (AS 2014 2243).
-[^432]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^433]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^434]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^435]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^436]: SR 916.441.22
-[^437]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^438]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^439]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^440]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^441]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^442]: Fassung des Satzes gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
-[^443]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^444]: Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009 (AS 2009 581).
-[^445]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^446]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^447]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^448]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^449]: SR 916.441.22
-[^450]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^451]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^452]: SR 916.441.22
-[^453]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^454]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^455]: Eingefügt durch Ziff. I der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008 (AS 2008 2275).
-[^456]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^457]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^458]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^459]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^460]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^461]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^462]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^463]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^464]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^465]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^466]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^467]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^468]: Fassung gemäss Ziff. I der V vom 20. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 395).
-[^469]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^470]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^471]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^472]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
-[^473]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^474]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^475]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^476]: In Kraft seit 1. Jan. 2008.
-[^477]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^478]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^479]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
-[^480]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^481]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^482]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^483]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^484]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^485]: Eingefügt durch Ziff. I der V vom 25. April 2018 (AS 2018 2069). Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^486]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^487]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^488]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^489]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^490]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^491]: SR 916.441.22
-[^492]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
-[^493]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^494]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^495]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^496]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^497]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^498]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^499]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^500]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^501]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^416]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^417]: Aufgehoben durch Ziff. 1 der V vom 30. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6859).
+[^418]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^419]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^420]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^421]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^422]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^423]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^424]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^425]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^426]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^427]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^428]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^429]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
+[^430]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^431]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^432]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^433]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^434]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^435]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. April 1999 (AS 1999 1523).
+[^436]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^437]: SR 916.441.22
+[^438]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^439]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^440]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^441]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^442]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^443]: SR 916.441.22
+[^444]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^445]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^446]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^447]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^448]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^449]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^450]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^451]: SR 916.441.22
+[^452]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^453]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^454]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^455]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^456]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^457]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^458]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^459]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^460]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^461]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^462]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^463]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^464]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^465]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^466]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^467]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^468]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^469]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^470]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^471]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4659).
+[^472]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^473]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^474]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^475]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^476]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^477]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^478]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^479]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^480]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^481]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^482]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^483]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^484]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^485]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^486]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^487]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^488]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^489]: Aufgehoben durch Ziff. I der V vom 30. Nov. 2012, mit Wirkung seit 15. Jan. 2013 (AS 2012 6859, 2013 203).
+[^490]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^491]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^492]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^493]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^494]: Fassung gemäss Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2711).
+[^495]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^496]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1467).
+[^497]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^498]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^499]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^500]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^501]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
 [^502]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^503]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^503]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
 [^504]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^505]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^506]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^507]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^508]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^509]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^510]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^511]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^512]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^513]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^514]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^515]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-[^516]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^517]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. April 2015 (AS 2015 1007).
-[^518]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^519]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^520]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^521]: Aufgehoben durch Ziff. 1 der V vom 30. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6859).
-[^522]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^523]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^524]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^525]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^526]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^527]: SR 916.441.22
-[^528]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^529]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^530]: SR 916.441.22
-[^531]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^532]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^533]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^534]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^535]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^536]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
-[^537]: SR 916.441.22
-[^538]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^539]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^540]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^541]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^542]: Ausdruck gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243). Diese Änd. wurde im ganzen Text vorgenommen.
-[^543]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^544]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^545]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^546]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^547]: Eingefügt durch Anhang Ziff. 1 der Inspektionskoordinationsverordnung vom 14. Nov. 2007 (AS 2007 6167). Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5449).
-[^548]: SR 817.032
-[^549]: Fassung gemäss Anhang 4 Ziff. 8 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^550]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 8 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^551]: Aufgehoben durch Anhang 4 Ziff. 8 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^552]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^553]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^554]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^555]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^556]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^557]: SR 745.1
-[^558]: SR 0.916.026.81
-[^559]: Aufgehoben durch Ziff. I der V vom 12. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 4659).
-[^560]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^561]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^562]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
-[^563]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
-[^564]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
-[^565]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
-[^566]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^567]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Aug. 2014 (AS 2014 2243).
-[^568]: SR 510.35
-[^569]: Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
-[^570]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^571]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5449).
-[^572]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^573]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007 (AS 2007 4659). Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^574]: Eingefügt durch Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^575]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^576]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^577]: [AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94 2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
-[^578]: Aufgehoben durch Anhang 3 Ziff. 3 der Tierarzneimittelverordnung vom 18. Aug. 2004, mit Wirkung seit 1. Sept. 2004 (AS 2004 4057).
-[^579]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
-[^580]: Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
-[^581]: Fassung gemäss Anhang 3 Ziff. 4 der V vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (AS 2007 1847).
-[^582]: Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
-[^583]: Aufgehoben durch Ziff. 1 der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3997).
-[^584]: Aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
-[^585]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^586]: Aufgehoben durch Ziff. I der V vom 28. März 2001, mit Wirkung seit 15. April 2001 (AS 2001 1337).
-[^587]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
-[^588]: SR 916.402
-[^589]: Aufgehoben durch Ziff. 1 der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3997).
-[^590]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^591]: SR 814.912
-[^592]: SR 946.512
-[^593]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^594]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^595]: SR 916.408
-[^596]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^597]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^598]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^599]: SR 814.912
-[^600]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^601]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^602]: SR 916.472
-[^603]: [AS 1967 2042; 1971 371; 1974 840; 1976 1136; 1977 1194 Art. 84 Abs. 1; 1978 325; 1980 1064; 1981 572 Art. 72 Ziff. 4; 1982 1300; 1084 1039; 1985 1346; 1988 206, 800 Art. 89 Ziff. 4; 1990 375; 1991 370 Anhang Ziff. 22, 1333; 1993 920Art. 29 Ziff. 4, 3373]
-[^604]: Die Änderungen können unter AS 1995 3716 konsultiert werden.
-[^605]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^606]: Eingefügt durch Ziff. I der V vom 15. März 1999 (AS 1999 1523). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^607]: Eingefügt durch Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank (AS 1999 2622). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^608]: Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^609]: Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^610]: Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
-[^611]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
-[^612]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2525).
+[^505]: Entscheidung der Kommission vom 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/1396 vom 26. Juli 2017, ABl. L 197 vom 28.7.2017, S. 9.
+[^506]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^507]: SR 916.441.22
+[^508]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^509]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^510]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^511]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^512]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^513]: SR 916.441.22
+[^514]: Fassung gemäss Anhang 8 Ziff. II 4 der V vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
+[^515]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^516]: SR 916.441.22
+[^517]: Fassung gemäss Anhang 8 Ziff. II 4 der V vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
+[^518]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^519]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^520]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^521]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^522]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^523]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^524]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^525]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^526]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^527]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^528]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^529]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^530]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^531]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^532]: SR 916.441.22
+[^533]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^534]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^535]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^536]: Aufgehoben durch Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2691).
+[^537]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^538]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^539]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^540]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^541]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^542]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^543]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^544]: SR 916.441.22
+[^545]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^546]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
+[^547]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^548]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^549]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^550]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
+[^551]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^552]: Fassung des Satzes gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
+[^553]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
+[^554]: Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. März 2009 (AS 2009 581).
+[^555]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^556]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^557]: Eingefügt durch Ziff. I der V vom 25. April 2018 (AS 2018 2069). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^558]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^559]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^560]: SR 916.441.22
+[^561]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^562]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^563]: Eingefügt durch Ziff. I der V vom 31. März 2021 (AS 2021 219). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^564]: SR 916.441.22
+[^565]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^566]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^567]: Eingefügt durch Ziff. I der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008 (AS 2008 2275).
+[^568]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^569]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^570]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^571]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^572]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^573]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^574]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^575]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^576]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^577]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^578]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^579]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^580]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^581]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^582]: Fassung gemäss Ziff. I der V vom 20. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 395).
+[^583]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
+[^584]: Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^585]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^586]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^587]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^588]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^589]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^590]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^591]: Aufgehoben durch Ziff. I der V vom 31. Aug. 2022, mit Wirkung seit 1. Nov. 2022 (AS 2022 487).
+[^592]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^593]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^594]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5647).
+[^595]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^596]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^597]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^598]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^599]: In Kraft seit 1. Jan. 2008.
+[^600]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
+[^601]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^602]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243).
+[^603]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
+[^604]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^605]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^606]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^607]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^608]: Eingefügt durch Ziff. I der V vom 25. April 2018 (AS 2018 2069). Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
+[^609]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^610]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^611]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^612]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^613]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^614]: SR 916.441.22
+[^615]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2069).
+[^616]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^617]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
+[^618]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^619]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^620]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^621]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^622]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^623]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^624]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^625]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^626]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^627]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^628]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^629]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^630]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^631]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^632]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^633]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^634]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^635]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^636]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^637]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^638]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+[^639]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^640]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. April 2015 (AS 2015 1007).
+[^641]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^642]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^643]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^644]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^645]: SR 152.1
+[^646]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^647]: Aufgehoben durch Ziff. 1 der V vom 30. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6859).
+[^648]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^649]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^650]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^651]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^652]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^653]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^654]: SR 916.441.22
+[^655]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^656]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^657]: SR 916.441.22
+[^658]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^659]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^660]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^661]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^662]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^663]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 219).
+[^664]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^665]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^666]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^667]: SR 916.441.22
+[^668]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^669]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^670]: Eingefügt durch Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^671]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^672]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^673]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^674]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^675]: Ausdruck gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2243). Diese Änd. wurde im ganzen Text vorgenommen.
+[^676]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^677]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^678]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^679]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^680]: Eingefügt durch Anhang Ziff. 1 der Inspektionskoordinationsverordnung vom 14. Nov. 2007 (AS 2007 6167). Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5449).
+[^681]: SR 817.032
+[^682]: Fassung gemäss Anhang 4 Ziff. 8 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^683]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 8 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^684]: Aufgehoben durch Anhang 4 Ziff. 8 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^685]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^686]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^687]: Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^688]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^689]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^690]: SR 745.1
+[^691]: SR 0.916.026.81
+[^692]: Aufgehoben durch Ziff. I der V vom 12. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 4659).
+[^693]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^694]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^695]: Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS 1999 1523).
+[^696]: Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5217).
+[^697]: Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 581).
+[^698]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2691).
+[^699]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^700]: Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Aug. 2014 (AS 2014 2243).
+[^701]: SR 510.35
+[^702]: Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
+[^703]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^704]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5449).
+[^705]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^706]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007 (AS 2007 4659). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
+[^707]: Eingefügt durch Anhang 3 Ziff. II 8 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^708]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^709]: Eingefügt durch Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^710]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
+[^711]: Aufgehoben durch Anhang 3 Ziff. 3 der Tierarzneimittelverordnung vom 18. Aug. 2004, mit Wirkung seit 1. Sept. 2004 (AS 2004 4057).
+[^712]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1337).
+[^713]: Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
+[^714]: Fassung gemäss Anhang 3 Ziff. 4 der V vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (AS 2007 1847).
+[^715]: Aufgehoben durch Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, mit Wirkung seit 1. April 2007 (AS 2007 561).
+[^716]: Aufgehoben durch Ziff. 1 der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3997).
+[^717]: Aufgehoben durch Ziff. I der V vom 15. März 1999, mit Wirkung seit 1. Juli 1999 (AS 1999 1523).
+[^718]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
+[^719]: Aufgehoben durch Ziff. I der V vom 28. März 2001, mit Wirkung seit 15. April 2001 (AS 2001 1337).
+[^720]: Fassung gemäss Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3997).
+[^721]: SR 916.402
+[^722]: Aufgehoben durch Ziff. 1 der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3997).
+[^723]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^724]: SR 814.912
+[^725]: SR 946.512
+[^726]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^727]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^728]: SR 916.408
+[^729]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^730]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^731]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^732]: SR 814.912
+[^733]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^734]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^735]: SR 916.472
+[^736]: [AS 1967 2042; 1971 371; 1974 840; 1976 1136; 1977 1194 Art. 84 Abs. 1; 1978 325; 1980 1064; 1981 572 Art. 72 Ziff. 4; 1982 1300; 1084 1039; 1985 1346; 1988 206, 800 Art. 89 Ziff. 4; 1990 375; 1991 370 Anhang Ziff. 22, 1333; 1993 920Art. 29 Ziff. 4, 3373]
+[^737]: Die Änderungen können unter AS 1995 3716 konsultiert werden.
+[^738]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^739]: Eingefügt durch Ziff. I der V vom 15. März 1999 (AS 1999 1523). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
+[^740]: Eingefügt durch Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank (AS 1999 2622). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
+[^741]: Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
+[^742]: Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
+[^743]: Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4255).
+[^744]: Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3065).
+[^745]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2525).
+[^746]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
