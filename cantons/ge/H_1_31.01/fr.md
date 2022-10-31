@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "H 1 31.01"
 title: "Règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218583/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32029"
 format: "pdf"
 ---
 
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Refonte
 
 Règlement d'exécution de la loi
 sur les taxis et les voitures de
@@ -22,11 +22,11 @@ transport avec chauffeur
 
 H 1 31.01
 
-du 21 juin 2017
-(Entrée en vigueur : 1er juillet 2017)
+du 19 octobre 2022
+(Entrée en vigueur : 1er novembre 2022)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur les taxis et les voitures de transport avec chauffeur, du 13 octobre 2016 (ci-après : la loi),
+vu la loi sur les taxis et les voitures de transport avec chauffeur, du 28 janvier 2022,
 arrête :
 
 Chapitre I
@@ -35,935 +35,1326 @@ Dispositions générales
 
 Art. 1
 Objet
-Le présent règlement désigne les autorités cantonales compétentes pour l'exécution de la loi, règle les
-modalités d'exécution de celle-ci, fixe le montant de la taxe annuelle pour usage accru du domaine public et le
-montant des émoluments.
+Le présent règlement contient les dispositions d'exécution de la loi sur les taxis et les voitures de transport avec
+chauffeur, du 28 janvier 2022 (ci-après : la loi).
 Art. 2
-Autorités compétentes
-1 Le département de l’économie et de l’emploi(6) (ci-après : département) est chargé de l'exécution de la loi et
-du présent règlement.
-2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (ci-après :
-service).
-3 Sont réservées les dispositions spéciales de la loi et du présent règlement attribuant des compétences à
-d'autres autorités.
+Autorité d'exécution
+La compétence attribuée par l'article 3 de la loi au département de l'économie et de l'emploi (ci-après :
+département) est déléguée au service de police du commerce et de lutte contre le travail au noir (ci-après :
+service), à moins que le présent règlement n'en dispose autrement.
+Art. 3
+Entraide
+1
+Dans le cadre de l'entraide visée à l'article 4 de la loi, l'Aéroport international de Genève, les caisses de
+compensation ainsi que les autorités compétentes en matière d'admission à la circulation routière, de
+contraventions, de police, de droit du travail, de population et de migration communiquent spontanément au
+service tous les constats et décisions définitives et exécutoires pouvant :
+a) remettre en cause les conditions d'octroi des autorisations délivrées en application de la loi et du présent
+règlement;
+b) donner lieu au prononcé d'une décision, mesure ou amende en application de la loi et du présent
+règlement.
+2
+Le service communique spontanément aux entités et autorités susmentionnées tous les constats et décisions
+définitives et exécutoires qui sont nécessaires à l'exécution de la loi et du présent règlement.
+3
+L'étendue des communications et les modalités facilitant l'entraide sont élaborées en concertation avec l'entité
+ou l'autorité concernée; le partage d'information est gratuit.
 
 Chapitre II
 
-Exercice des professions
+Accès aux professions
+
+Art. 4
+Interdiction d'exercer sans autorisation
+1
+Il est interdit d'exercer l'activité de chauffeur de taxi, de chauffeur de voiture de transport avec chauffeur (ciaprès : VTC), d'entreprise de transport ou d'entreprise de diffusion de courses avant l'obtention des
+autorisations correspondantes visées aux articles 7, 10, 11 et 13 de la loi.
+2
+Les offreurs confédérés effectuant des courses intra-cantonales au sens de l'article 16, alinéa 1, de la loi
+doivent préalablement se soumettre à une procédure de reconnaissance et avoir obtenu l'autorisation prévue
+à l'article 25 du présent règlement.
+3
+Les offreurs étrangers au bénéfice des accords internationaux visés à l'article 17, alinéa 2, de la loi doivent
+préalablement se soumettre à une procédure de reconnaissance et avoir obtenu l'autorisation prévue à
+l'article 26, alinéa 3, du présent règlement.
+Art. 5
+
+Requêtes
+Source SILGENEVE PUBLIC, 1
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+Requêtes en autorisation
+Les requêtes en autorisation doivent être déposées auprès du service au moyen de la formule officielle
+correspondante, dûment complétée par la requérante ou le requérant, et accompagnée de toutes les pièces
+mentionnées dans ladite formule.
+2
+La requête ne réalisant pas les conditions de l'alinéa 1 est retournée à la requérante ou au requérant, sans
+fixation d’un délai pour la compléter.
+3
+Le service peut demander à la requérante ou au requérant, aux entités et autorités mentionnées à l'article 3
+du présent règlement des documents ou renseignements complémentaires si l’instruction de la requête le
+nécessite.
+4
+Le service peut exiger que les documents remis en langue étrangère soient traduits en français, aux frais de
+la requérante ou du requérant, par une traductrice-jurée ou un traducteur-juré au sens de la loi sur les
+traducteurs-jurés, du 7 juin 2013.
+5
+Les requêtes en autorisation valablement déposées sont traitées dans un délai de 2 mois.
+Requêtes en reconnaissance
+6
+Les requêtes en reconnaissance sont régies par les articles 24 et 26 du présent règlement.
+1
 
 Section 1
 
 Chauffeurs
 
-Art. 3
-Carte professionnelle de chauffeur
-1 L'exercice de la profession de chauffeur de taxi et de chauffeur de voiture de transport avec chauffeur (VTC)
-est soumis à l'obtention préalable d'une carte professionnelle. Celle-ci comporte un numéro d'identification ainsi
-que la mention « chauffeur de taxi » ou « chauffeur de VTC » avec, dans ce dernier cas, l'indication éventuelle
-de la réussite des examens relatifs au maniement du compteur horokilométrique.
-2 La carte professionnelle de chauffeur de taxi ne confère à son titulaire le droit d'exercer la profession
-concernée que s'il dispose d'une voiture immatriculée pour l'usage accru du domaine public. A défaut, il peut
-exercer son activité en tant que chauffeur de voiture de transport avec chauffeur.
-3 L'exercice de la profession avant l'obtention de la carte professionnelle est strictement interdit; l'infraction est
-passible des sanctions prévues par la loi.
-Art. 4
-Requête en délivrance de la carte professionnelle
-1 La requête en délivrance de la carte professionnelle est valablement déposée lorsqu’elle est faite au moyen
-de la formule officielle établie par le service, dûment complétée, signée par le requérant, et qu’elle comporte
-toutes les pièces nécessaires à son examen.
-2 La formule officielle indique les documents à joindre parmi ceux visés à l’article 5.
-3 La requête ne réalisant pas les conditions de l'alinéa 1 est retournée au requérant, sans fixation d’un délai
-pour la compléter.
-Source SILGENEVE PUBLIC, 1
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-4 Le service peut néanmoins statuer sur une requête incomplète s'il apparaît d'emblée que celle-ci devra être
-
-rejetée, même une fois complétée.
-Art. 5
-Documents nécessaires à l’instruction de la requête
-1 Les documents nécessaires à l’instruction de la requête sont les suivants :
-a) copie d’une pièce d’identité en cours de validité;
-b) 2 photos récentes en format passeport;
-c) copie de l’autorisation permettant d’exercer une activité lucrative à Genève lorsque le requérant est un
-ressortissant étranger;
-d) copie du permis de conduire;
-e) copie du permis de transport professionnel de personnes;
-f) certificat original de capacité civile délivré par l'autorité compétente du canton de domicile datant de moins
-de 3 mois ou, si le requérant ne réside pas en Suisse, tout document équivalent;
-g) extrait original du casier judiciaire suisse datant de moins de 3 mois et, si le requérant ne réside pas en
-Suisse, extrait original du casier judiciaire du pays de résidence;
-h) certificat original de bonne vie et mœurs datant de moins de 3 mois ou, si le requérant ne réside pas à
-Genève, tout document équivalent;
-i) copie du procès-verbal attestant de la réussite des examens visés à l'article 8, respectivement 9, du présent
-règlement, et/ou copie de la décision rendue en application de l'article 10 ou 11 du présent règlement.
-2 Le service peut demander des documents ou renseignements complémentaires si l’instruction de la requête
-le nécessite.
-3 Il peut exiger que les documents remis en langue étrangère soient traduits en français, aux frais du requérant,
-par un traducteur-juré au sens de la loi sur les traducteurs-jurés, du 7 juin 2013.
 Art. 6
-Décisions ou condamnations incompatibles avec l'exercice de la profession de chauffeur
-1 Le service ne délivre pas la carte professionnelle de chauffeur au requérant ayant fait l'objet, dans les 5 ans
-précédant le dépôt de sa requête, d'une décision administrative ou d'une condamnation pénale incompatible
-avec l'exercice de la profession de chauffeur; peuvent être considérées comme telles les décisions et
-condamnations prononcées pour :
-a) infractions au droit pénal commun, suisse ou étranger, en particulier celles contre la vie, l'intégrité
-corporelle, l'intégrité sexuelle ou le patrimoine;
-b) infractions aux règles de la circulation routière ou inaptitude à la conduite ayant mené à un retrait du permis
-de conduire en application des articles 15d, 16b, 16c, 16cbis ou 16d de la loi fédérale sur la circulation
-routière, du 19 décembre 1958;
-c) infractions aux prescriptions de droit fédéral ou cantonal régissant l'activité des chauffeurs professionnels
-ainsi que les exigences liées aux véhicules.
-2 Le service tient notamment compte de la gravité des faits ou de leur réitération, du temps écoulé depuis le
-prononcé de la décision, respectivement de la condamnation, ainsi que du risque de récidive.
-3 Le service peut suspendre l'examen de la requête, en application de l'article 14 de la loi sur la procédure
-administrative, du 12 septembre 1985, lorsqu'il est porté à sa connaissance que le requérant fait l'objet d'une
-procédure pendante pouvant mener au prononcé d'une décision ou condamnation au sens du présent article.
+
+Carte professionnelle (art. 7 de la loi)
+Contenu
+1
+La carte professionnelle de chauffeur précise si sa ou son titulaire peut exercer l'activité en qualité de taxi
+et/ou de VTC. Elle contient notamment une photo de la ou du titulaire, sa date de naissance, ses noms et
+prénoms ainsi qu'un numéro d'identification.
+Condamnations ou décisions incompatibles
+2
+Sont considérées comme incompatibles avec l'exercice de la profession de chauffeur de taxi ou de VTC au
+sens de l'article 7, alinéa 3, lettre e, de la loi les condamnations pénales et décisions administratives prononcées
+pour infractions :
+a) au droit pénal suisse ou étranger, en particulier les condamnations prononcées pour infractions contre la
+vie, l'intégrité corporelle, l'intégrité sexuelle ou le patrimoine;
+b) aux règles de la circulation routière ayant mené au retrait du permis de conduire en application des articles
+15d, 16b, 16c, 16c bis ou 16d de la loi fédérale sur la circulation routière, du 19 décembre 1958;
+c) aux prescriptions du droit fédéral ou cantonal régissant l'activité des chauffeurs professionnels ainsi qu'aux
+exigences liées aux véhicules;
+d) aux prescriptions de la loi et du présent règlement ayant mené à un retrait de la carte professionnelle de
+chauffeur.
+3
+Le service tient compte de la gravité des faits, de leur réitération, du temps écoulé depuis le prononcé de la
+sanction ainsi que du risque de récidive.
+Caducité
+4
+La renonciation à l'activité de chauffeur professionnel visée à l'article 7, alinéa 6, de la loi doit revêtir la forme
+écrite. Le service prononce la caducité avec effet à la date de réception.
+Art. 7
+Examens de chauffeurs (art. 8 de la loi)
+1
+Les examens de chauffeurs de taxi comprennent les compétences pré- requises visées à l'alinéa 3 ainsi que
+les examens théoriques et pratiques visés aux alinéas 5 et 7.
+2
+Les examens de chauffeurs de VTC comprennent les compétences pré- requises visées à l'alinéa 3 ainsi que
+les examens théoriques visés à l'alinéa 5.
+Compétences pré-requises
+3
+Les compétences pré-requises sont les suivantes :
+a) connaissance orale de la langue française équivalant au moins au niveau B1 du cadre européen commun
+de référence pour les langues;
+b) connaissance orale de la langue anglaise équivalant au moins au niveau A2 du cadre de référence;
+c) accueil des clients, en particulier des familles avec enfants, des personnes âgées et des personnes en
+situation de handicap;
+d) compétences sociales et de gestion des conflits;
+e) connaissances théorique et pratique de la conduite écologique.
+4
+La candidate ou le candidat doit avoir obtenu les certificats délivrés par les institutions de formation désignées
+par le département, pour pouvoir s'inscrire aux examens théoriques.
+Examens théoriques
+5
+Les examens théoriques comprennent les matières suivantes :
+Source SILGENEVE PUBLIC, 2
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+a) la topographie de la ville et du canton : destinations (rues) et lieux (notamment hôtels, restaurants, salles
+de spectacles, cliniques, consulats, sièges des organisations nationales et internationales);
+b) les obligations résultant de la présente loi, de ses dispositions d'exécution, du règlement sur les conditions
+d'accès au périmètre de l'Aéroport international de Genève, du 13 avril 2022, ainsi que des connaissances
+relatives au maniement du système de géolocalisation et des connaissances élémentaires de gestion.
+6
+La candidate ou le candidat au diplôme de chauffeur de taxi doit avoir réussi les examens théoriques pour
+pouvoir s'inscrire aux examens pratiques.
+Examens pratiques
+7
+Les examens pratiques comprennent les matières suivantes :
+a) la topographie de la ville et du canton : destinations (rues) et lieux (notamment hôtels, restaurants, salles
+de spectacles, cliniques, consulats, sièges des organisations nationales et internationales);
+b) le maniement du compteur horokilométrique.
+Dispenses
+8
+Une dispense de tout ou partie des examens peut être demandée si la candidate ou le candidat établit avoir
+acquis les connaissances requises dans les matières correspondantes.
+Art. 8
+Organisation des examens
+1
+Le service organise au moins une session d'examens théoriques et pratiques par année.
+2
+Il publie sur le site Internet de l'Etat de Genève le plan d'étude, les dates et les lieux des sessions d'examens
+ainsi que les modalités et délais d'inscription.
+3
+L'article 9 précise les tâches déléguées à la commission d'examens et aux institutions de formation.
+Art. 9
+
+Tâches déléguées
+Commission d'examens
+1
+La commission d'examens instituée à l'article 10 a les attributions suivantes :
+a) élaborer le plan d'étude;
+b) déterminer les conditions cadre des examens;
+c) préparer le contenu des examens théoriques et pratiques visés à l'article 7, alinéas 5 et 7;
+d) statuer sur les conditions d'admission aux examens;
+e) statuer sur les examens et le résultat d'ensemble de chaque candidate ou candidat;
+f) statuer sur les demandes de dispense et le défaut aux examens visés aux articles 11, respectivement 12,
+alinéas 6 et 7;
+g) statuer sur réclamation en cas de contestation de la décision relative aux examens.
+2
+Le service peut attribuer à la commission d'examens d'autres compétences lorsqu'il le juge nécessaire.
+Institutions de formation
+3
+Les examens permettant d'attester les compétences pré-requises visées à l'article 7, alinéa 3, sont délégués
+à des institutions de formation désignées par le département.
+4
+Le service publie sur le site Internet de l'Etat de Genève la liste des institutions de formation agréées.
+Institution spécialisée
+5
+La gestion des examens théoriques et pratiques est déléguée à une institution spécialisée de droit privé ou
+public.
+6
+Le département règle la délégation par voie de contrat de prestations.
+Art. 10
+Commission d'examens
+1
+Le département institue une commission d'examens au sens de la loi sur les commissions officielles, du 18
+septembre 2009. Il nomme les membres sur proposition du service et des associations professionnelles
+intéressées.
+Composition
+2
+La composition de la commission d’examens est la suivante :
+a) 1 membre représentant la direction du service qui en assure la présidence;
+b) 1 collaboratrice ou collaborateur du service;
+c) 2 membres représentant les chauffeurs de taxis;
+d) 2 membres représentant les chauffeurs de VTC;
+e) 2 expertes ou experts permanents en matière de :
+1° droit;
+2° sécurité routière.
+3
+Pour être nommée comme membre représentant les chauffeurs de taxi ou de VTC, la personne candidate doit
+être titulaire de la carte professionnelle et ne doit pas avoir contrevenu de manière grave ou répétée à la loi, au
+Source SILGENEVE PUBLIC, 3
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+présent règlement ou aux prescriptions autonomes de l'Aéroport international de Genève. Cette condition doit
+être remplie pendant toute la durée du mandat, sous peine de perdre de plein droit la qualité de membre.
+4
+Le département publie par voie d'arrêté la composition de la commission d’examens dans la Feuille d'avis
+officielle.
+Organisation et rémunération
+5
+La commission d'examens peut mandater des expertes et experts; elle détermine librement le rythme de ses
+séances en fonction des besoins.
+6
+Ses décisions sont prises à la majorité des membres présents.
+7
+Les membres de la commission d’examens sont rémunérés conformément au règlement sur les commissions
+officielles, du 10 mars 2010.
+Art. 11
+Procédure de dispense
+1
+Toute demande de dispense au sens de l'article 7, alinéa 8, du présent règlement doit être adressée au
+secrétariat de la commission d’examens.
+2
+Elle est valablement déposée lorsqu'elle est :
+a) faite au moyen de la formule officielle, dûment complétée;
+b) accompagnée de la preuve des connaissances dont se prévaut la personne candidate, en particulier le
+titre obtenu et le plan de formation.
+3
+La personne candidate est dispensée de produire l'attestation de niveau B1 de connaissance orale de la
+langue française, si le français est sa langue maternelle, si elle a notamment suivi pendant au moins 5 ans sa
+scolarité obligatoire dans cette langue, travaillé pendant 5 ans dans une région francophone ou si elle a
+accompli dans cette langue une formation post obligatoire (maturité gymnasiale, diplôme, formation
+professionnelle initiale) ou supérieure. Les mêmes conditions de dispense atténuées valent pour l'attestation
+de niveau A2 de connaissance orale de la langue anglaise.
+4
+Les documents remis en langue étrangère sont traduits en français, aux frais de la personne candidate, par
+une traductrice-jurée ou un traducteur-juré au sens de la loi sur les traducteurs-jurés, du 7 juin 2013.
+5
+La commission d'examens traite les demandes valablement déposées dans un délai de 2 mois; elle peut faire
+appel à des expertes et experts.
+Art. 12
+Inscription aux examens
+1
+La commission d'examens statue sur les conditions d'admission aux examens.
+Conditions d'admission aux examens théoriques
+2
+Pour une inscription aux examens théoriques, la personne candidate doit être au bénéfice :
+a) du permis de conduire;
+b) du permis de transport professionnel de personnes;
+c) des attestations des compétences pré-requises visées à l'article 7, alinéa 3;
+d) d'une autorisation permettant de travailler en Suisse comme indépendant ou employé, si elle est une
+ressortissante étrangère ou un ressortissant étranger.
+Conditions d'admission aux examens pratiques
+3
+Pour une inscription aux examens pratiques, la personne candidate au diplôme de chauffeur de taxi doit avoir
+réussi les examens théoriques dans les 3 ans qui précèdent l'inscription. A défaut, elle doit repasser les
+examens théoriques.
+Demande d'inscription aux examens
+4
+La demande d'inscription aux examens théoriques ou pratiques doit être déposée auprès de l'institution
+spécialisée visée à l'article 9, alinéa 5, dans le délai publié sur le site Internet de l'Etat de Genève, au moyen
+de la formule officielle correspondante, dûment complétée par la personne candidate et accompagnée de toutes
+les pièces mentionnées dans ladite formule.
+5
+L'inscription devient effective avec le paiement des frais d'inscription. La personne candidate qui s'est
+acquittée des frais a l’obligation de passer tous les examens auxquels elle est inscrite, sous peine des
+conséquences prévues à l'alinéa 6.
+6
+Les examens auxquels la personne candidate ne se présente pas sont sanctionnés par la note 0, à moins
+qu’elle ne justifie, par pièces, que son défaut repose sur un motif suffisant. Dans ce cas, elle peut passer
+l'examen à la prochaine session sans perdre de tentatives.
+7
+Constituent notamment des motifs suffisants :
+a) la maternité;
+b) une maladie ou un accident;
+c) le décès d'un proche;
+d) le service militaire, le service de protection civile ou le service civil imprévu.
+Source SILGENEVE PUBLIC, 4
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+Art. 13
+Conditions de réussite et d'échec
+1
+La commission d'examens évalue les examens théoriques et pratiques au moyen de notes allant de 1 à 6,
+incluant des demi-notes, le 6 étant la note la plus élevée.
+2
+Toute fraude ou toute tentative de fraude est sanctionnée par la note 0.
+3
+Pour réussir un examen, la personne candidate doit obtenir la note minimale de 4. Elle dispose, le cas échéant,
+de 2 tentatives supplémentaires pour réussir l'examen lors des 5 prochaines sessions.
+4
+En cas d'échec à la troisième tentative, la personne candidate se retrouve en échec définitif et ne peut plus
+se représenter aux examens de chauffeurs.
+5
+Au terme de la session, chaque candidate ou candidat inscrit se voit notifier les résultats obtenus sur décision
+de la commission d'examens.
+Art. 14
+Voie de droit
+1
+Les décisions de la commission d’examens visées aux articles 11 (dispense), 12 (conditions d'admission) et
+13 (résultat des examens) du présent règlement peuvent faire l’objet d’une réclamation dans les 30 jours à
+compter de la notification, aux conditions prévues par la loi sur la procédure administrative, du 12 septembre
+1985.
+2
+La candidate ou le candidat peut consulter ses examens théoriques corrigés sur demande écrite formulée
+dans les 10 jours à compter de la notification de la décision sur le résultat des examens. La consultation
+s'effectue sur rendez-vous, dans les locaux du service.
+Art. 15
+Diplôme
+En cas de réussite aux examens de chauffeur de taxi, respectivement de chauffeur de VTC, le département
+délivre à la candidate ou au candidat le diplôme correspondant.
 
 Section 2
 
-Examens de chauffeurs
+Entreprises
 
-Commission d’examens
-Composition
-1 Le Conseil d’Etat nomme, sur proposition du département, une commission au sens de la loi sur les
-commissions officielles, du 18 septembre 2009, composée :
-a) d'un représentant de la direction du service;
-b) de 2 représentants des chauffeurs de taxis;
-c) de 2 représentants des chauffeurs de voitures de transport avec chauffeur;
-d) de 4 experts en matière :
-1° de droit,
-2° de sécurité routière,
-3° de conduite écologique,
-4° d'accueil des familles avec enfants, des personnes âgées et des personnes en situation de handicap.(3)
-2 La commission d'examens est présidée par la direction du service.
-Attributions
-3 Elle a notamment les attributions suivantes :
-a) élaborer le plan d'études des examens théoriques et pratiques visés aux articles 8 et 9 du présent
-règlement;
-Art. 7
-
-Source SILGENEVE PUBLIC, 2
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-b) préparer les épreuves d'examen;
-c) déterminer les conditions-cadre des examens, en particulier le temps et les supports à la disposition des
-candidats durant les épreuves écrites;
-d) évaluer les épreuves et statuer sur le résultat d'ensemble de chaque candidat;
-e) statuer sur les demandes visées aux articles 10, 11 et 15, alinéa 3, du présent règlement;
-f) prononcer les sanctions visées à l'article 16 du présent règlement;
-g) statuer sur réclamation en cas de contestations au sens de l'article 17 du présent règlement.
-Fonctionnement et organisation
-4 La commission d’examens statue valablement lorsque la majorité des membres est présente. Pour le surplus,
-elle s’organise librement.
-5 Le secrétariat de la commission d’examens est assuré par le service.
-6 Les membres de la commission d’examens sont rémunérés conformément au règlement sur les commissions
-officielles, du 10 mars 2010.
-Art. 8
-Examens de chauffeur de taxi
-1 Les examens de chauffeur de taxi portent sur les matières visées à l'article 6, alinéa 2, lettres a à f, de la loi
-précisées ci-après :
-a) topographie de la ville et du canton : destinations (rues) et lieux (hôtels, restaurants, salles de spectacles,
-cliniques, consulats, sièges des organisations nationales et internationales, etc.);
-b) obligations résultant de la loi : droit cantonal régissant l'activité de chauffeur et droit fédéral applicable à la
-profession;
-c) maniement du compteur horokilométrique;
-d) connaissances suffisantes de français et d'anglais;
-e) principes de la conduite écologique;
-f) accueil des familles avec enfants, des personnes âgées et des personnes en situation de handicap.
-2 Les matières visées à l'alinéa 1 comprennent des épreuves écrites. Celles mentionnées aux lettres a, c, e et
-f comprennent en outre une épreuve pratique.
-Art. 9
-Examens de chauffeur de voiture de transport avec chauffeur
-1 Les examens de chauffeur de voiture de transport avec chauffeur portent sur les matières visées à l'article 6,
-alinéa 2, lettres a, b, d et f, de la loi précisées ci-après :
-a) topographie de la ville et du canton : lieux (hôtels, restaurants, salles de spectacles, cliniques, consulats,
-sièges des organisations nationales et internationales, etc.);
-b) obligations résultant de la loi : droit cantonal régissant l'activité de chauffeur et droit fédéral applicable à la
-profession;
-c) connaissances suffisantes de français;
-d) accueil des familles avec enfants, des personnes âgées et des personnes en situation de handicap.
-2 Les matières visées à l'alinéa 1 comprennent uniquement des épreuves écrites.
-3 Les candidats ayant l'intention de conduire une voiture équipée d'un compteur horokilométrique doivent, en
-outre, subir les épreuves liées au maniement du compteur horokilométrique prévu à l'article 8, alinéa 1, lettre c,
-du présent règlement.
-Art. 10
-Dispense d’examens
-1 La commission d'examens peut dispenser de tout ou partie des examens quiconque prouve qu'il a acquis les
-connaissances évaluées par ces épreuves.
-2 La demande de dispense doit être adressée au secrétariat de la commission d’examens; elle est valablement
-déposée lorsqu'elle est :
-a) faite au moyen de la formule officielle établie par la commission d'examens, dûment complétée, signée par
-le requérant et mentionnant précisément les examens pour lesquels elle est requise;
-b) accompagnée de la preuve des connaissances dont se prévaut le requérant (titre, plan de formation).
-3 Les articles 4, alinéas 3 et 4, et 5, alinéa 3, sont applicables par analogie.
-4 La commission d'examens statue sur la demande de dispense dans un délai de 2 mois à compter de son
-dépôt valable.
-Art. 11
-Reconnaissance de titres ou d'acquis
-1 La demande de reconnaissance de titres d'offreurs externes est soumise à la procédure visée à l'article 10,
-alinéas 2 à 4.
-2 La commission d’examens peut soumettre la reconnaissance du titre à la condition que l'offreur externe
-réussisse un ou plusieurs examens.
-Source SILGENEVE PUBLIC, 3
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-3 Lorsque
-
-le titre est reconnu, l'offreur externe peut solliciter la délivrance d'une carte professionnelle de
-chauffeur en suivant la procédure prévue aux articles 4 à 6; l'alinéa 4 ci-après est réservé.
-4 Les offreurs confédérés bénéficient d'une procédure simplifiée.
-Art. 12
-Plan d’études
-Le plan d'études des examens théoriques et pratiques élaboré par la commission d’examens est assorti d'une
-bibliographie détaillée. Le document est publié sur le site Internet du service. Il renseigne le candidat quant aux
-connaissances exigées pour la réussite des examens.
-Art. 13
-Organisation et inscription aux examens
-1 Le service organise plusieurs sessions d'examens par année. Les dates, lieux des sessions et délais
-d’inscription sont annoncés dans la Feuille d’avis officielle de la République et canton de Genève ainsi que sur
-le site Internet du service.
-2 Chaque session permet de passer toutes les épreuves visées aux articles 8 et 9.
-3 La demande d'inscription doit être adressée au service. Elle est valablement déposée lorsqu'elle est :
-a) faite au moyen de la formule officielle établie par le service, dûment complétée et signée par le candidat;
-b) formée dans le délai d'inscription et respecte le délai-cadre visé à l’article 15, alinéa 4;
-c) accompagnée d'une copie de la pièce d'identité du requérant en cours de validité.
-4 Le requérant qui entend se prévaloir d'une dispense d'examens doit en outre produire la décision de la
-commission d’examens rendue en application de l'article 10.
-5 L'offreur externe, dont le titre est reconnu à la condition qu'il réussisse un ou plusieurs examens, doit produire
-la décision de la commission d’examens visée à l'article 11.
-6 Le service statue sur les demandes d'inscription. Il confirme l'inscription au requérant avant le début de la
-session lorsque les conditions de l'alinéa 3 sont réalisées.
-7 Le candidat doit se conformer aux instructions reçues du service. Il a l’obligation de passer toutes les épreuves
-pour lesquelles il est convoqué.
-Art. 14
-Conditions de réussite
-1 Les connaissances du candidat sont appréciées selon une échelle de notes allant de 1 à 6, avec demi-notes,
-le 6 étant la note la plus élevée.
-2 Pour réussir ses examens de chauffeur, le candidat doit satisfaire aux conditions cumulatives suivantes :
-a) obtenir, pour chacune des matières, au minimum la moyenne arithmétique de 4;
-b) ne pas obtenir, dans plus d’une épreuve, une note équivalente ou inférieure à 2,5.
-3 Les membres de la commission d'examens corrigent et évaluent les épreuves correspondant à leur domaine
-d'expertise. La commission d’examens se réunit ensuite en séance plénière, à huis clos, pour statuer sur le
-résultat d’ensemble du candidat.
-4 Un procès-verbal valant décision est dressé pour chaque candidat inscrit à la session, mentionnant les notes
-obtenues aux épreuves. Il précise si le candidat a réussi ou non les examens de chauffeur.
-5 Le procès-verbal est signé par le président de la commission d’examens et notifié au candidat.
-Art. 15
-Echecs
-1 Le candidat qui ne remplit pas les conditions de réussite dispose de 2 tentatives supplémentaires dans un
-délai maximum de 3 ans (délai-cadre), à compter de la première session.
-2 Il est dispensé de se représenter aux matières pour lesquelles il a obtenu la moyenne arithmétique de 4. En
-cas d'échec à une matière, les épreuves dans lesquelles il a obtenu une note égale ou supérieure à 5 lui sont
-acquises.
-3 Le candidat qui ne se présente pas à un examen pour lequel il est convoqué obtient la note 0. Il peut solliciter
-auprès de la commission d'examens le droit de repasser l'examen concerné à la prochaine session s'il prouve,
-par pièces, que son défaut repose sur un motif valable d'empêchement. Sa demande doit être formée dans les
-5 jours suivant la date du dernier examen, sauf cas de force majeure. La décision de la commission d’examens
-ne dispense pas le candidat des formalités d'inscriptions visées à l'article 13.
-4 Le candidat qui a épuisé ses tentatives et/ou n'a pas réussi les examens de chauffeur dans le délai-cadre de
-3 ans est en situation d'échec définitif; il ne peut plus se représenter aux examens. L'alinéa 3 est réservé.
 Art. 16
-Fraudes
-Toute fraude ou tentative de fraude entraîne, pour le candidat, l’une des sanctions suivantes, prononcées par
-la commission d’examens, selon la gravité du cas :
-a) diminution de la note de l’épreuve, respectivement des épreuves concernées;
-b) attribution de la note 0 à l’épreuve, respectivement aux épreuves concernées;
-c) échec à la session d’examens.
-Source SILGENEVE PUBLIC, 4
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-
-Art. 17
-Contestation des décisions de la commission d'examens
-1 Les décisions de la commission d’examens peuvent faire l’objet d’une réclamation dans les 30 jours à compter
-de leur notification, aux conditions prévues aux articles 50 à 52 de la loi sur la procédure administrative, du
-12 septembre 1985.
-2 Dans le même délai, sur demande écrite, le candidat est autorisé à consulter ses épreuves écrites corrigées.
-La consultation ne peut s’effectuer que sur rendez-vous, dans les locaux du service, par le candidat lui-même
-ou son représentant au sens de l'article 9, alinéa 1, de la loi sur la procédure administrative, du 12 septembre
-1985.
-3 Les décisions sur réclamation sont susceptibles de recours auprès de la chambre administrative de la Cour
-de justice, dans un délai de 30 jours à compter de leur notification, aux conditions prévues aux articles 57 à 65
-de la loi sur la procédure administrative, du 12 septembre 1985.
+Entreprises mixtes
+1
+Conformément aux articles 10, alinéa 1, et 11, alinéa 1, de la loi, les entreprises qui entendent offrir plus d'un
+service visé à l'alinéa 2 du présent article doivent requérir une autorisation pour chacune des activités.
+2
+Les activités suivantes sont soumises à autorisation :
+a) transport par taxi;
+b) transport par VTC;
+c) mise à disposition et location de VTC;
+d) diffusion de courses de taxis;
+e) diffusion de courses de VTC.
 
 Section 3
 
-Entreprises de transport et diffuseurs de courses
+Immatriculations
 
-Art. 18
-Obligation générale de s'annoncer
-1 L'exercice de la profession d'exploitant d'entreprise de transport, respectivement de diffuseur de courses, est
-soumis à l'obligation préalable d'annonce auprès du service au moyen de la formule officielle.
-2 Si l'annonceur est une personne physique, la formule doit être signée par ce dernier et être accompagnée des
-pièces suivantes :
-a) copie d'une pièce d'identité en cours de validité;
-b) justificatif de domicile en Suisse datant de moins de 3 mois (attestation originale de l'autorité cantonale
-compétente).
-3 Si l'annonceur est une personne morale, la formule doit être signée par la ou les personnes ayant le pouvoir
-de l'engager valablement et être accompagnée des pièces suivantes :
-a) copie d'une pièce d'identité en cours de validité de la ou des personnes ayant le pouvoir d'engager
-valablement la personne morale;
-b) justificatif de siège en Suisse datant de moins de 3 mois (extrait du registre du commerce de la société).
-4 Si l'annonce répond à ces exigences, le service délivre une attestation d'annonce.
-5 L'exploitation d'une entreprise de transport, respectivement la diffusion de courses, avant annonce auprès du
-service est strictement interdite.
-Art. 19
-Contrôle de l'activité
-1 Suite à l'annonce de l'activité professionnelle, le service procède au contrôle du respect des obligations
-incombant aux exploitants d'entreprises de transport, respectivement aux diffuseurs de courses.
-2 Si le service constate que ces obligations ne sont pas respectées, il peut prendre les mesures prévues à
-l’article 36 de la loi jusqu'au rétablissement d'une situation conforme au droit. La décision du service est
-immédiatement exécutoire.
-Art. 20
-Obligation d'informer
-Tout changement de siège, respectivement de domicile, de raison sociale ou de pouvoir de signature survenu
-après la délivrance de l'attestation d'annonce doit être communiqué au service sans délai, suivant la procédure
-d'annonce prévue à l'article 18, alinéa 2, respectivement 3, du présent règlement.
-
-Section 4
-
-Limitation du nombre de taxis
-
-Art. 21(5) Nombre maximal d'autorisations d'usage accru du domaine public
-Le nombre maximal d'autorisations d'usage accru du domaine public est fixé à 1 100.
-Art. 22
-Requête en autorisation d'usage accru du domaine public
-1 La requête en autorisation d'usage accru du domaine public est valablement déposée lorsqu'elle est formée
-au moyen de la formule officielle établie par le service.
-2 Si le requérant est un chauffeur, la formule doit être signée par ce dernier et être accompagnée des pièces
-suivantes :
-a) copie d’une pièce d’identité en cours de validité;
-b) copie de l’autorisation permettant d’exercer une activité lucrative à Genève lorsque le requérant est un
-ressortissant étranger;
-c) copie de la carte professionnelle de chauffeur de taxi en cours de validité;
-d) extrait original du casier judiciaire suisse du requérant datant de moins de 3 mois et, s'il ne réside pas en
-Suisse, extrait original du casier judiciaire du pays de domicile;
+Art. 17
+Autorisation d'usage accru du domaine public (art. 13 de la loi)
+1
+Chaque immatriculation de taxi correspond à une autorisation d’usage accru du domaine public.
+Nombre maximal
+2
+Le nombre maximal d'autorisations d'usage accru du domaine public est de 1 100.
+Modalités d'attribution des autorisations
+3
+Le service attribue les autorisations selon la liste d'attente visée à l'article 18 du présent règlement.
+4
+Le service ne délivre pas de nouvelles autorisations d'usage accru du domaine public tant que le nombre
+d'autorisations émises est supérieur ou égal au nombre maximal prévu à l'alinéa 1. En l'absence d'autorisations
+disponibles, la requérante ou le requérant peut demander à être inscrit sur la liste d'attente.
+Usage effectif et personnel
+5
+Les titulaires d'une autorisation d'usage accru du domaine public sont tenus d'en faire un usage effectif sous
+peine de caducité. L'usage est effectif si l'autorisation est exploitée sur l'année pendant une durée
+hebdomadaire moyenne de 32 heures au moins, à l'exclusion de 2 mois de vacances.
+6
+L’usage est personnel au sens de l’article 13, alinéa 3, de la loi lorsque l’exploitation est faite par la personne
+titulaire elle-même ou par le personnel employé.
+Infractions graves ou répétées
+7
+Sont considérées comme infractions graves ou répétées au sens de l'article 13, alinéa 5, lettre b, de la loi
+faisant obstacle à la délivrance de l'autorisation :
+a) les infractions commises par les chauffeurs au devoir général de courtoisie, aux prix des courses ainsi que
+le refus de course injustifié;
 Source SILGENEVE PUBLIC, 5
 
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-e) certificat original de bonne vie et mœurs datant de moins de 3 mois ou, si le requérant ne réside pas en
-Suisse, tout document équivalent.
-Le requérant est dispensé de produire ces pièces, si celles-ci ont été produites à l'appui d'une requête en
-délivrance de la carte professionnelle de chauffeur de taxi déposée simultanément.
-3 Si le requérant est un exploitant d'une entreprise de transport, la formule doit être signée par la ou les
-personnes ayant le pouvoir d'engager valablement l'entreprise et être accompagnée des pièces suivantes :
-a) copie de la ou des pièces d’identité en cours de validité de la ou des personnes ayant le pouvoir d'engager
-valablement l'entreprise;
-b) extrait original du registre du commerce datant de moins de 3 mois;
-c) extrait original du casier judiciaire suisse de la ou des personnes ayant le pouvoir d'engager la société,
-datant de moins de 3 mois et, si elle ou elles ne résident pas en Suisse, l'extrait original du casier judiciaire
-du pays de domicile;
-d) certificat original de bonne vie et mœurs de la ou des personnes ayant le pouvoir d'engager l'entreprise
-datant de moins de 3 mois et, si elle ou elles ne résident pas en Suisse, tout document équivalent;
-e) copie de l'attestation d'annonce visée à l'article 18, alinéa 4.
-4 L'article 4, alinéas 3 et 4, est réservé.
-5 Le service statue sur la requête dans les 2 mois à compter du jour où celle-ci a été valablement déposée.
-Art. 23
-Délivrance de l'autorisation
-1 Le service délivre l'autorisation d'usage accru du domaine public aux conditions de l'article 11, alinéa 2, de la
-loi. La condition mentionnée à la lettre b dudit alinéa est examinée conformément à l'article 6 du présent
-règlement.
-2 L'autorisation délivrée par le service précise la date de son échéance.
-3 Sur présentation de l'autorisation, l’office cantonal des véhicules (4) accorde l'immatriculation correspondante
-au requérant réalisant les obligations résultant du droit fédéral.
-4 L'usage accru du domaine public ou des signes distinctifs des voitures de taxi avant l'obtention de
-l'immatriculation correspondante est strictement interdit.
-Art. 24
-Renouvellement de l'autorisation
-La requête en renouvellement de l'autorisation d'usage accru du domaine public doit être formée au minimum
-3 mois avant la date d'échéance de l'autorisation dans les formes prévues à l'article 22.
-Art. 25
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+b) la collaboration d'entreprises de transport avec des personnes physiques ou morales ne bénéficiant pas
+des autorisations nécessaires à l'exercice des activités soumises à la loi;
+c) le prononcé de 3 mesures et/ou sanctions devenues exécutoires dans l'intervalle des 3 dernières années.
+Caducité
+8
+La caducité prononcée en application de l'article 13, alinéa 9, lettre a, de la loi prend effet à la date de réception
+de la renonciation.
+9
+Le délai de 6 mois prévu à l'article 13, alinéa 9, lettre d, de la loi est suspendu pendant la durée de l'incapacité
+totale de travail provisoire dûment attestée. En cas de doute sur le contenu du certificat médical produit à l'appui
+de la suspension du délai, le service peut solliciter l'avis d’une ou d'un médecin-conseil.
+10
+Une incapacité totale de travail est considérée comme provisoire au sens de l'article 13, alinéa 9, lettre d, de
+la loi lorsque sa durée est inférieure ou égale à une année.
+Art. 18
 Liste d'attente
-1 Lorsque la requête initiale en délivrance d'une autorisation d'usage accru du domaine public est valablement
-formée mais que le nombre maximal fixé à l'article 21 est atteint, le service en informe le requérant et l'inscrit,
-sauf opposition expresse, sur une liste d'attente anonymisée publiée sur le site Internet du service.
-2 L'inscription sur la liste d'attente s'opère de manière chronologique, selon le jour du dépôt de la requête
-valable. Elle met un terme à l'instruction de celle-ci.
-3 Dès qu'une immatriculation se libère, le service en informe la personne en tête de liste, par courrier
-recommandé, et l'invite à déposer une nouvelle requête, dans un délai de 30 jours. La personne est réputée
-renoncer à la délivrance d'une autorisation d'usage accru du domaine public si elle ne dépose pas de nouvelle
-requête dans le délai imparti.
-Art. 26
-Taxe annuelle
-1 La taxe annuelle pour l'usage accru du domaine public s'élève à 1 400 francs. Elle est destinée notamment
-au financement des effectifs supplémentaires nécessaires au sein des services de l'Etat chargés de garantir le
-respect et la bonne application de la loi et du présent règlement.
-2 La taxe est due le premier trimestre de chaque année, soit le 31 mars au plus tard. Le montant dû pro rata
-temporis pour l'année en cours doit être versé dans les 30 jours qui suivent la délivrance de l'autorisation.
-3 Le titulaire de l'autorisation d'usage accru du domaine public ayant installé dans son véhicule un dispositif de
-prise en charge d'une personne en situation de handicap peut, s'il en apporte la preuve, solliciter une réduction
-du montant de la taxe.
-4 La réduction dépend de l'importance du dispositif et de l'investissement consenti, mais ne peut représenter
-plus de la moitié du montant de la taxe.
-5 Le service peut accorder une réduction de :
-a) 50% si l'équipement permet la prise en charge d'une personne en fauteuil roulant (soulève-personne ou
-dispositif équivalent);
-b) 25% si l'équipement permet la prise en charge d'une personne à mobilité réduite (verticalisateurs, sièges
-pivotants, marchepieds ou dispositifs équivalents).
+1
+Les personnes physiques ou morales titulaires d'une carte professionnelle de chauffeur de taxi,
+respectivement d'une autorisation d'exploiter une entreprise de transport de taxi, peuvent demander à être
+inscrites sur la liste d'attente.
+2
+La liste d’attente ne peut comprendre qu'une seule inscription par personne; une réinscription sur la liste
+d’attente n'est possible qu'après radiation de l'inscription précédente, notamment suite à la délivrance d'une
+autorisation d'usage accru du domaine public.
+3
+La demande en inscription doit être déposée au moyen de la formule officielle correspondante, dûment
+complétée et accompagnée des documents mentionnés dans ladite formule.
+4
+L'inscription sur la liste d’attente est anonymisée au moyen d'un numéro personnel. Elle s'effectue de manière
+chronologique, selon la date de dépôt de la requête valablement formée.
+5
+La liste d'attente est publiée sur le site Internet de l'Etat de Genève pour permettre aux personnes concernées
+de suivre leur progression.
+6
+Lorsqu'une autorisation d'usage accru du domaine public est disponible, le service en informe par écrit la
+personne en tête de liste et l'invite à déposer une requête en autorisation d'usage accru du domaine public,
+dans un délai de 2 mois.
+7
+La personne est réputée renoncer à la délivrance d'une autorisation et est radiée de la liste d’attente si elle ne
+dépose pas de requête dans le délai imparti.
+8
+Il en va de même si la personne, au moment où l'autorisation est disponible, a atteint l'âge de 75 ans révolus,
+n'est plus atteignable à l'adresse communiquée au service ou n'est pas ou plus titulaire de la carte
+professionnelle de chauffeur de taxi, respectivement de l'autorisation d'exploiter une entreprise de transport.
+Art. 19
+Requête en autorisation d'usage accru du domaine public
+1
+La requête en autorisation d'usage accru du domaine public doit être déposée au moyen de la formule officielle
+dûment complétée et accompagnée des documents suivants :
+a) copie de la carte professionnelle de chauffeur de taxi en cours de validité;
+b) copie de la pièce d'identité de la ou du titulaire de la carte professionnelle de chauffeur de taxi en cours de
+validité;
+c) copie de l'autorisation d'entreprise de transport de taxis en cours de validité, s'il en existe une ou si la
+situation le requiert.
+2
+L'article 5 est applicable pour le surplus.
+3
+L'autorisation délivrée par le service au terme de l'examen atteste que la personne requérante peut retirer
+auprès de l'autorité compétente en matière de circulation routière la plaque d'immatriculation correspondante.
+4
+L'autorisation précise la date de son échéance ainsi que la période visée à l'article 21 pour le dépôt d'une
+requête en renouvellement.
+Art. 20
+Plaques d'immatriculation de taxis
+1
+La plaque d'immatriculation correspondant à l'autorisation d'usage accru du domaine public doit être retirée
+auprès de l'autorité compétente en matière d'admission à la circulation routière dans un délai de 3 mois à
+compter de la date de délivrance de l'autorisation. A défaut, la requérante ou le requérant doit déposer une
+nouvelle requête en autorisation.
+2
+En cas d'inactivité pendant 6 mois, le service constate la caducité de l'autorisation, conformément à l'article
+13, alinéa 9, lettre d, de la loi.
+3
+La ou le titulaire de l'autorisation doit informer le service de toute demande de reprise de plaque suite à son
+dépôt volontaire auprès de l'autorité compétente en matière d'admission à la circulation routière ou d'attribution
+par ladite autorité d'une nouvelle plaque d'immatriculation suite à une perte ou un vol. Le service met un
+formulaire à disposition à cette fin.
 Source SILGENEVE PUBLIC, 6
 
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-6 Le non-paiement de la taxe annuelle entraîne les mesures prévues à l'article 37 de la loi. L'article 38 de la loi
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+Art. 21
+Renouvellement de l'autorisation
+1
+Le service informe les titulaires 6 mois avant l'échéance de l'autorisation d'usage accru du domaine public de
+la nécessité de déposer une requête en renouvellement.
+2
+La requête peut être formée au plus tôt 4 mois avant sa date d'échéance, mais doit être formée au plus tard
+3 mois avant sa date d'échéance.
+3
+Le service n'entre pas en matière sur les requêtes en renouvellement déposées en dehors du délai.
+4
+La requête en renouvellement doit être déposée au moyen de la formule officielle correspondante, dûment
+complétée et accompagnée des documents mentionnés dans ladite formule.
+5
+L'article 5 est applicable pour le surplus.
+Art. 22
+Requête en immatriculation de VTC
+1
+La requête en vue de l'attribution d'une plage de numéros d'immatriculation de VTC doit être déposée au
+moyen de la formule officielle dûment complétée et accompagnée des documents suivants :
+a) copie de la carte professionnelle de chauffeur de VTC ou de taxi en cours de validité;
+b) copie de la pièce d'identité de la ou du titulaire de la carte professionnelle de chauffeur de VTC ou de taxi
+en cours de validité;
+c) copie de l'autorisation d'entreprise de transport de VTC en cours de validité, s'il en existe une ou si la
+situation le requiert.
+2
+L'article 5 est applicable pour le surplus.
+3
+La décision du service atteste que la personne requérante est autorisée à retirer auprès de l'autorité
+compétente en matière d'admission à la circulation routière la plaque d'immatriculation de VTC correspondant
+aux numéros attribués.
+Art. 23
+Plaques d'immatriculation de VTC
+1
+La plaque d'immatriculation doit être retirée auprès de l'autorité compétente en matière de circulation routière
+dans un délai de 3 mois à compter de la date de notification de la décision. A défaut, la requérante ou le
+requérant doit déposer une nouvelle requête.
+2
+La requérante ou le requérant doit informer le service de toute demande de reprise de plaque suite à un dépôt
+volontaire auprès de l'autorité compétente en matière d'admission à la circulation routière ou d'attribution par
+ladite autorité d'une nouvelle plaque d'immatriculation suite à une perte ou un vol. Le service met un formulaire
+à disposition à cette fin.
 
-est réservé.
-7 Il est créé un fonds de mise en œuvre de la loi géré par le département, conformément au but défini à l'alinéa
-1, 2e phrase, du présent article.
-
-Section 5
+Section 4
 
 Offreurs externes
 
-Art. 27
+Art. 24
 Offreurs confédérés
-1 L'exercice régulier de la profession de chauffeur dans le canton de Genève nécessite la reconnaissance de
-l'autorisation ou du permis délivré par l'autorité du canton de provenance selon la procédure prévue à l'article
-11.
-2 Sont réputés exercer régulièrement leur profession dans le canton de Genève les chauffeurs confédérés qui
-y effectuent des courses intra-cantonales au moins deux fois dans des intervalles de moins de 16 jours,
-respectivement qui sont liés par un contrat passé avec un exploitant d'entreprise de transport ou un diffuseur
-de courses soumis à la loi et au présent règlement.
-3 L'exercice régulier de la profession dans le canton de Genève avant la reconnaissance de l'autorisation ou du
-permis confédéré est strictement interdit.
+1
+L'offreur confédéré qui entend effectuer ou attribuer des courses intra-cantonales au sens de l'article 16, alinéa
+1, de la loi, doit préalablement faire une demande de reconnaissance auprès du service.
+2
+La demande doit être déposée au moyen de la formule officielle correspondante, dûment complétée et
+accompagnée de toutes les pièces mentionnées dans ladite formule.
+3
+La demande est recevable lorsque l'offreur confédéré peut établir :
+a) qu'il a un siège ou un établissement dans le canton ou la commune de provenance;
+b) qu'il exerce de manière effective l'activité considérée dans le canton ou la commune de provenance;
+c) qu'il exerce légalement l'activité considérée dans le canton ou la commune de provenance.
+4
+En cas de doute sur l'exercice d'une activité effective dans le canton ou la commune de provenance, l'offreur
+confédéré peut être tenu de le prouver sur une période de 6 mois au moins.
+5
+Le service peut demander à la personne requérante ou aux autorités concernées des documents ou
+renseignements complémentaires si l’instruction de la demande le nécessite.
+6
+Il peut exiger que les documents remis en langue étrangère soient traduits en français, aux frais de la personne
+requérante, par une traductrice-jurée ou un traducteur-juré au sens de la loi sur les traducteurs-jurés, du 7 juin
+2013.
+7
+Le service traite la demande en reconnaissance dans un délai d'un mois.
+8
+La reconnaissance peut être assortie de conditions et de charges.
+Art. 25
+
+Autorisations
+Carte professionnelle de chauffeur confédéré
+1
+La carte professionnelle de chauffeur confédéré délivrée après examen des conditions de reconnaissance
+porte un signe distinctif relatif au canton ou à la commune de provenance, en sus des éléments visés à l'article
+6, alinéa 1, du présent règlement.
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+2
+
+La validité de l'autorisation genevoise dépend des conditions d'accès à la profession prévues par le canton ou
+la commune de provenance. Lorsque le canton ou la commune de provenance délivre un titre valant autorisation
+d'exercer, la carte professionnelle de chauffeur confédéré perd sa validité de plein droit si ledit titre est retiré ou
+invalidé.
+Autorisation d'exploiter une entreprise
+3
+L'autorisation genevoise d'exploiter une entreprise de transport ou de diffusion de courses au sens des articles
+10 et 11 de la loi délivrée après examen des conditions de reconnaissances porte le signe distinctif mentionné
+à l'alinéa 1 du présent article.
+4
+L'alinéa 2 du présent article est applicable aux conditions de validité de l'autorisation genevoise.
+Art. 26
+Offreurs étrangers
+1
+L'offreur étranger qui est au bénéfice des accords internationaux visés à l'article 17, alinéa 2, de la loi est tenu
+de s'annoncer au moyen du formulaire officiel du Secrétariat d'Etat aux migrations conformément à l'article 6
+de l'ordonnance fédérale sur les travailleurs détachés en Suisse, du 21 mai 2003, sous peine de sanctions et
+ne peut offrir ses services en Suisse que pour une durée limitée de 90 jours par année civile, sous réserve de
+l'article 19a de l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du
+24 octobre 2007.
+2
+L'offreur étranger doit en outre se soumettre préalablement à une procédure de reconnaissance auprès du
+Secrétariat d'Etat à la formation, à la recherche et à l'innovation.
+3
+Après examen des conditions de reconnaissance, le service délivre une autorisation. Celle-ci a une durée de
+validité limitée à l'année civile en cours.
 
 Chapitre III
 
-Droits et obligations des chauffeurs, des exploitants d'entreprises et
-des diffuseurs de courses
+Exercice des professions
 
 Section 1
 
-Dispositions générales
+Dispositions communes
 
+Art. 27
+
+Obligations relatives aux voitures (art. 18 de la loi)
+Transition énergétique
+1
+Les voitures utilisées pour le transport professionnel de personnes doivent répondre aux exigences visées à
+l'article 18, alinéa 2, de la loi permettant de limiter progressivement les émissions de CO2.
+2
+Sur demande du service, l'autorité compétente en matière d'admission à la circulation routière communique
+la liste des voitures utilisées par les chauffeurs et les entreprises de transport assortie de la mention des
+étiquettes-énergie correspondantes.
+3
+Pour promouvoir la transition énergétique, le département veille à ce que le canton soit équipé, en suffisance,
+des bornes de recharge pour véhicules électriques.
+Systèmes de géolocalisation et d'émission de quittances
+4
+Les détentrices et détenteurs de voitures destinées au transport professionnel sont tenus d'équiper les
+véhicules d'un système de géolocalisation et d'un système d'émission de quittances physiques ou
+électroniques.
+5
+Le système de géolocalisation doit avoir les spécificités techniques pour permettre les contrôles visés à l'article
+49, alinéa 1, lettres b et c, du présent règlement. Le service publie sur le site Internet de l'Etat de Genève les
+spécificités techniques requises.
 Art. 28
-Détermination des prix des courses
-1 La détermination des prix des courses s'effectue selon les règles spécifiques à chaque catégorie,
-conformément à l'article 18 de la loi.
-Compteurs horokilométriques et dispositifs équivalents
-2 Le chauffeur ne peut faire usage d'une application informatique ou de tout autre moyen électronique pour
-déterminer le prix d'une course que si ce dispositif alternatif a préalablement été reconnu par le service. Ce
-dernier peut faire appel, aux frais de l'utilisateur, à des experts indépendants pour les aspects techniques.
-3 L'ordonnance du Département fédéral de justice et police sur les taximètres, du 5 novembre 2013, est
-applicable aux compteurs horokilométriques et, par analogie, aux dispositifs alternatifs.
-Prix fixés librement et par entente préalable
-4 Le prix de la course ne peut être fixé librement au sens de l'article 18, alinéa 6, lettre a, de la loi que si les
-lieux de prise en charge et de destination ont été préalablement définis de manière précise.
+
+Obligation de saisie et de conservation des données numériques
+Entreprises de transport et de diffusion de courses
+1
+Pour les données visées à l'article 37, alinéa 3, de la loi, les entreprises de transport et de diffusion de courses
+doivent saisir :
+a) les périodes d'attente, d'approche et de course des chauffeurs, ainsi que la vitesse et la distance parcourue
+par le véhicule. Ces données doivent être au moins équivalentes à celles collectées au moyen d'un
+tachygraphe utilisé conformément à l'ordonnance fédérale sur la durée du travail et du repos des
+conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures de
+tourisme lourdes, du 6 mai 1981;
+b) les données de géolocalisation relatives aux chauffeurs et aux voitures permettant les contrôles visés à
+l'article 49, alinéa 1, lettres b et c, du présent règlement.
+2
+Les entreprises de transport et de diffusion de courses doivent conserver les données visées à l'alinéa 1 du
+présent article pendant une durée de 10 ans.
+Chauffeurs indépendants
+3
+Les chauffeurs indépendants doivent collecter les données de géolocalisation permettant les contrôles visés
+à l'article 49, alinéa 1, lettres b et c, du présent règlement et les conserver pendant une durée d'une année.
+Source SILGENEVE PUBLIC, 8
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
 Art. 29
-Informations affichées à l'intérieur des voitures
-1 Le service établit un feuillet d'informations, au format A4, comprenant les données devant obligatoirement être
-affichées à la vue des clients, soit les tarifs maximaux, les prescriptions de sécurité, les principales obligations
-propres à chaque catégorie ainsi que les voies de réclamation.
-2 Le détenteur d'une voiture destinée au transport professionnel de personnes équipée d'un compteur
-horokilométrique ou d'un dispositif alternatif au sens de l'article 28 doit se procurer une version française et
-anglaise du feuillet d'informations auprès du service avant le début de l'activité. Il doit renseigner le numéro
-d'immatriculation de la voiture dans la rubrique correspondante et placer les feuillets d'informations au dos des
-2 sièges avant de la voiture.
-Art. 30
-Courses-tests
-1 Le service peut effectuer ou organiser des courses-tests afin de vérifier le respect des prescriptions de la loi
-et du présent règlement.
-2 Les courses-tests effectuées par des tiers peuvent être utilisées dans des procédures administratives ou
-pénales si elles ont été organisées par le service et réalisent les conditions suivantes :
-a) les personnes enrôlées ont donné leur accord écrit quant à leur participation;
-b) les personnes enrôlées conviennent pour l’engagement prévu et y ont été suffisamment préparées;
-d) les personnes enrôlées ont rempli leur tâche de manière anonyme;
-c) les infractions constatées ont fait l'objet d'un rapport circonstancié.
+
+Obligations vis-à-vis de la clientèle (art. 19 de la loi)
+Quittances
+1
+Les quittances émises et remises spontanément à la clientèle par les chauffeurs ou les entreprises de
+transport doivent comporter les indications suivantes :
+a) la date et l'heure d'émission;
+b) les lieux de prise en charge et de destination;
+c) le prix de la course, y compris les éventuels suppléments;
+d) le numéro d’immatriculation de la voiture;
+e) le numéro d'identification de la carte professionnelle.
+2
+Les quittances des chauffeurs ou des entreprises de transport offrant des services de taxi et de VTC ne doivent
+pas créer de confusion quant au service quittancé.
+Informations destinées à la clientèle
+3
+Le service établit un feuillet d'information en langue française, anglaise et en braille. Celui-ci renseigne sur les
+distinctions entre les services de taxi et de VTC, les modalités de fixation des prix des courses, les tarifs
+maximaux, les principales obligations propres à la catégorie des taxis et des VTC, les prescriptions de sécurité
+ainsi que les voies de réclamation de la clientèle.
+4
+Chaque prestataire habilité à offrir des services de transport soumis à la présente loi est tenu de placer dans
+son véhicule le feuillet d'information. Celui-ci doit être complété par le numéro d'immatriculation du véhicule
+dans lequel il est placé.
 
 Section 2
-Art. 31
 
 Droits et obligations spécifiques aux taxis
 
-Marquage et équipement des voitures de taxis
-Signes distinctifs
-Source SILGENEVE PUBLIC, 7
+Art. 30
 
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-1 Les voitures de taxis immatriculées à Genève se distinguent par des numéros d'immatriculation qui leur sont
+Usage accru du domaine public (art. 20 de la loi)
+Stations de taxis
+1
+Les chauffeurs disposent de stations de taxis dont ils peuvent faire usage lorsqu'ils sont en service.
+2
+Ils placent leur voiture dans l’ordre d'arrivée et restent à l'intérieur ou à proximité immédiate de la station, afin
+de permettre la progression des taxis.
+3
+La cliente ou le client dispose du libre choix du taxi sur la station. Si elle ou il n'exprime pas de choix, le taxi
+en tête de file a l'obligation d'offrir ses services, sous réserve d'un motif de refus au sens de l'article 33, alinéa
+2, du présent règlement.
+Aménagement des stations de taxis
+4
+Les stations de taxis sont aménagées conformément aux prescriptions de l'article 109, alinéa 1, de la loi sur
+les constructions et les installations diverses, du 14 avril 1988, dans la mesure du possible de la norme
+VSS SN 640 075, de décembre 2014, et de son annexe portant sur le « trafic piétonnier, espace de circulation
+sans obstacle », afin de permettre la prise en charge de toute personne en situation de handicap. L'application
+desdites prescriptions ressortit à l'autorité cantonale en matière de transport et mobilité, aux communes,
+respectivement aux propriétaires du lieu de situation des stations de taxi concernées.
+Art. 31
 
-spécialement dédiés. Elles doivent être munies du logo officiel tel que défini à l'annexe au présent règlement.
-Le logo peut être imprimé notamment sur support autocollant ou magnétique.
-2 Le logo peut être utilisé par les titulaires d'une autorisation d'usage accru du domaine public à des fins
-publicitaires propres, notamment pour la création de cartes de visites.
-3 L'utilisation du logo par une personne non titulaire d'une autorisation d'usage accru du domaine public est
-strictement interdite.
-Equipements
-4 Les voitures de taxis doivent être équipées :
-a) d'un compteur horokilométrique ou d'un dispositif alternatif reconnu au sens de l'article 28, alinéa 2;
-b) d'une enseigne lumineuse « taxi » fixée sur le toit agréée par le service;
-c) d'un système de paiement par carte bancaire;
-d) d'un dispositif permettant d'établir les quittances.
-5 Le compteur horokilométrique, respectivement le dispositif alternatif, doit permettre de transmettre aux
-témoins lumineux, visibles de l’extérieur du véhicule, l'indication :
-a) que le taxi est libre et en service, respectivement qu'il est occupé et en service;
-b) que le tarif I ou II au sens de l'article 32, alinéa 2, est appliqué à la course.
-6 Lorsque le taxi n’est pas en service ou est utilisé pour l'usage privé, l’enseigne lumineuse doit être masquée
-ou démontée.
-7 Seules les entreprises agréées par l’office cantonal des véhicules (4) sont autorisées à monter et/ou réparer ces
-appareils. La liste des entreprises concernées est fournie sur demande.
+Obligations relatives aux voitures (art. 21 de la loi)
+Enseigne lumineuse et logo officiel
+1
+Les voitures de taxis en service portent pour signes distinctifs une enseigne lumineuse et un logo officiel tel
+que défini à l'annexe I du présent règlement.
+2
+Le logo doit être imprimé en couleurs et apposé sur le véhicule conformément à la charte graphique et de
+positionnement dudit logo; il peut être imprimé sur un support autocollant ou magnétique.
+3
+Il peut être utilisé par les titulaires d'une autorisation d'usage accru du domaine public à des fins publicitaires,
+notamment pour la création de cartes de visite.
+4
+Lorsque le taxi n’est pas en service ou lorsqu'il intervient en qualité de VTC, l’enseigne lumineuse doit être
+masquée ou démontée et le logo officiel retiré.
+Compteur horokilométrique et dispositif alternatif
+5
+Le compteur horokilométrique ou le dispositif alternatif doit être préalablement reconnu par le service avant
+son utilisation. Ce dernier peut faire appel, aux frais de l’utilisatrice ou l'utilisateur, à des expertes et experts
+indépendants pour les aspects techniques.
+6
+On entend par dispositif alternatif toute application informatique ou tout autre moyen électronique ayant les
+mêmes fonctions qu'un compteur horokilométrique.
+7
+L'ordonnance du Département fédéral de justice et police sur les taximètres, du 5 novembre 2013, est
+applicable aux compteurs horokilométriques et, par analogie, aux dispositifs alternatifs.
+8
+Le compteur horokilométrique, respectivement le dispositif alternatif, transmet à l'enseigne lumineuse les
+indications permettant de signaler si le taxi est libre ou en service, respectivement s'il applique le tarif I ou II.
+Source SILGENEVE PUBLIC, 9
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+9
+
+Seules les entreprises agréées par l'autorité compétente en matière d'admission à la circulation routière sont
+autorisées à monter et/ou réparer les appareils susmentionnés. La liste des entreprises concernées est fournie
+sur demande.
 Art. 32
-Tarifs maximaux
-1 Les tarifs des taxis sont fixés librement dans les limites définies aux alinéas 2 et 3. L'alinéa 6 est réservé.
-2 Les tarifs maximaux déterminés selon l'enregistrement du compteur horokilométrique ou du dispositif alternatif
-sont les suivants :
+
+Prix des courses (art. 22 de la loi)
+Prix déterminés au moyen du compteur horokilométrique
+1
+Les tarifs maximaux, toutes taxes comprises, déterminés par l'enregistrement du compteur horokilométrique
+ou par un dispositif alternatif sont les suivants :
 a) prise en charge :
-6,30 francs
-b) prise en charge dans le périmètre de
-l'Aéroport international de Genève :
-7,80 francs
+6,30 fr.
+b) prise en charge dans le périmètre de l'Aéroport
+international de Genève :
+7,80 fr.
 c) kilomètre parcouru / tarif I :
-(de 6 h 31 à 20 h 30, sauf le samedi dès
-18 h,
-le dimanche et les jours fériés) :
-3,20 francs
+le lundi, le mardi, le mercredi, le jeudi, le
+vendredi entre 6 h 31 et 20 h 29; le samedi
+entre 6 h 31 et 17 h 59 :
+3,20 fr.
 d) kilomètre parcouru / tarif II :
-(de 20 h 31 à 6 h 30, le samedi dès 18 h,
-le dimanche et les jours fériés ou transport
-de plus de 3 personnes) :
-3,80 francs
+le lundi, le mardi, le mercredi, le jeudi, le
+vendredi entre 20 h 30 et 6 h 30; le samedi
+entre 18 h et 6 h 30;
+le dimanche et les jours fériés;
+le transport de plus de 3 personnes;
+les courses impliquant une prise en charge ou
+destination à Céligny ou en dehors des
+frontières du canton de Genève :
+3,80 fr.
 e) temps d’attente par heure :
-60,00 francs
-3 Les tarifs maximaux des suppléments pour bagages sont les
-suivants :
-a) par bagage de 5 kg à 30 kg,
-paire de skis ou par chien :
-1,50 franc
+60,00 fr.
+2
+Les tarifs maximaux des suppléments sont les suivants :
+a) par bagage de 5 kg à 30 kg, par paire de skis
+ou par chien :
+1,50 fr.
 b) par bagage de plus de 30 kg :
-3,00 francs
+3,00 fr.
 c) transport des bagages, depuis le taxi au
 domicile ou à l’étage, par objet :
-1,50 franc
-4 Aucun autre supplément que ceux mentionnés à l'alinéa 3 ne peut être demandé. Le transport des chiens
-d’assistance et des dispositifs destinés aux personnes en situation de handicap est gratuit.
-5 Les tarifs maximaux visés aux alinéas 2 et 3 comprennent le service, le pourboire et, le cas échéant, la TVA.
-6 Les courses impliquant un trajet hors des frontières cantonales peuvent être rémunérées par un montant fixé
-librement et par entente préalable.
+1,50 fr.
+3
+Aucun autre supplément que ceux mentionnés à l'alinéa 2 ne peut être demandé.
+4
+Le transport des chiens d’assistance et des dispositifs destinés aux personnes âgées ou en situation de
+handicap est gratuit.
+Prix forfaitaires
+5
+Les prix forfaitaires au départ de l'Aéroport international de Genève à destination des zones prédéfinies et des
+zones prédéfinies à destination de l'Aéroport international de Genève sont les suivants :
+zone contiguë à l'Aéroport international de
+25 fr.
+a)
+Genève
+b) zone organisations internationales
+35 fr.
+c) centre-ville / rive droite
+50 fr.
+d) centre-ville / rive gauche
+60 fr.
+6
+Le plan délimitant les zones mentionnées à l'alinéa 5 figure à l'annexe II du présent règlement.
+7
+L'Aéroport international de Genève prend des mesures, notamment d'affichage, pour informer la clientèle sur
+les prix forfaitaires.
+Prix déterminés par entente préalable avec la clientèle
+8
+Le prix de la course est valablement fixé par entente préalable au sens de l'article 22, alinéa 1, lettre c, de la
+loi, lorsque les lieux de prise en charge et de destination ont été précisément définis avant la course et que le
+compteur horokilométrique n'indique pas un montant inférieur une fois arrivé au lieu de destination.
 Art. 33
-Quittances
-1 Les chauffeurs de taxis remettent d’office une quittance à leur client, après le paiement de toute course, y
-compris lorsque le prix de celle-ci a été fixé librement et par entente préalable.
-2 La quittance comporte les indications suivantes :
-a) la date et l'heure de son émission;
-b) les lieux de prise en charge et de destination;
-c) le prix de la course, suppléments compris;
-d) le numéro d’immatriculation du véhicule;
-e) le numéro d'identification de la carte professionnelle et la signature du chauffeur.
-Source SILGENEVE PUBLIC, 8
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-3 Les chauffeurs de taxis, respectivement les exploitants d'entreprises de transport, doivent conserver une copie
-
-des quittances pendant une durée de 5 ans. Sont réservées les normes fixant des délais de conservation plus
-longs.
-Art. 34
-Stations de taxis
-1 Les chauffeurs de taxis peuvent s'arrêter aux stations qui leur sont réservées dans l'attente de clients. Ils
-placent leur voiture dans l’ordre de leur arrivée et restent à l'intérieur ou à proximité immédiate de celle-ci afin
-de permettre la progression des taxis sur la station.
-2 Ils ne peuvent faire usage des stations de taxis que lorsqu'ils sont en service.
-3 Le client dispose du libre choix du taxi sur la station. S'il n'exprime pas de choix, le taxi en tête de file a
-l'obligation d'offrir ses services, conformément à l'article 35 du présent règlement.
-4 Les stations de taxis sont aménagées conformément aux prescriptions de l'article 109, alinéa 1, de la loi sur
-les constructions et installations diverses, du 14 avril 1988, de la Norme VSS 640 075 et de son annexe portant
-sur le « trafic piétonnier, espace de circulation sans obstacle », afin de permettre la prise en charge de toute
-personne en situation de handicap. L'application desdites prescriptions ressortit aux collectivités publiques,
-respectivement aux propriétaires du lieu de situation des stations de taxi concernées.
-Art. 35
-Obligation d'accepter toutes les courses
-1 Lorsqu'ils sont en attente de clients sur une station de taxis, les chauffeurs de taxis sont tenus d'accepter toute
-course, quel que soit le lieu de destination, sous réserve de l'alinéa 2.
-2 Une course peut être refusée si :
+Obligations d'accepter toutes les courses
+1
+Les chauffeurs de taxis sont tenus d'accepter toutes les courses, lorsqu'ils sont sur une station de taxis, dans
+la zone de prise en charge de l'Aéroport international de Genève ou lorsqu'ils s'arrêtent pour prendre en charge
+la cliente ou le client qui les a hélés ou commandés, sous réserve de l'alinéa 2 du présent article.
+2
+Une course peut être refusée si :
 a) elle est susceptible de mettre en danger la sécurité du chauffeur ou d'endommager sa voiture;
-b) le client présente une impécuniosité manifeste;
-c) le chauffeur ne peut l'accomplir sans dépasser la durée maximale de travail autorisée par l'ordonnance
-fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés
-au transport de personnes et de voitures de tourisme lourdes, du 6 mai 1981 (ci-après : l’ordonnance
-fédérale sur la durée du travail);
-d) la course implique une distance supérieure à 80 km.
-3 Le fait qu'un client se présente avec un chien d'assistance ne constitue pas un motif de refus de course.
+b) la cliente ou le client présente une impécuniosité manifeste;
+Source SILGENEVE PUBLIC, 10
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+c) le chauffeur ne peut accomplir la course sans dépasser la durée maximale de travail autorisée par
+l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules
+légers affectés au transport de personnes et de voitures de tourisme lourdes, du 6 mai 1981;
+d) le lieu de destination se trouve à une distance supérieure à 80 km.
+3
+Le fait qu'une cliente ou un client se présente avec un chien d'assistance, un déambulateur ou un fauteuil
+roulant manuel et pliable ne constitue pas un motif de refus de course.
 
 Section 3
 
-Droits et obligations spécifiques aux voitures de transport avec chauffeur
+Droits et obligations spécifiques aux VTC
 
-Art. 36
-
-Marquage et équipement des voitures de transport avec chauffeur
-Signes distinctifs
-1 Les voitures de transport avec chauffeur immatriculées dans le canton se distinguent par des numéros
-d'immatriculation qui leur sont spécialement dédiés.
-2 La délivrance de l'immatriculation est subordonnée à la condition de l'article 23, alinéa 2, de la loi qui s'examine
-selon l'article 6 du présent règlement.
-3 Cette condition est réputée réalisée lorsque le requérant est au bénéfice d'une carte professionnelle depuis
-moins de 3 mois.
-4 Sur présentation d'une carte professionnelle datant de moins de 3 mois ou d'une décision du service attestant
-de la réalisation de la condition de l'article 23, alinéa 2, de la loi, l’office cantonal des véhicules (4) accorde
-l'immatriculation correspondante au requérant réalisant les obligations résultant du droit fédéral.
-Equipements
-5 Les voitures de transport avec chauffeur doivent être équipées conformément à l'article 24 de la loi. Elles
-peuvent, en outre, être équipées d'un compteur horokilométrique ou d'un dispositif alternatif reconnu pour
-calculer le prix des courses.
-Art. 37
-Tarifs
-1 Les tarifs des voitures de transport avec chauffeur sont fixés conformément à l'article 18, alinéa 6, lettres a et
-b, de la loi.
-2 Lorsque le prix des courses est déterminé au moyen d'un compteur horokilométrique ou d'un dispositif
-alternatif, l'article 32, alinéa 2, du présent règlement est applicable.
-Art. 38
-Quittances
-L'article 33 du présent règlement est applicable.
-Art. 39
-
-Autorisations d'usage accru du domaine public temporaires et exceptionnelles
-
-Source SILGENEVE PUBLIC, 9
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-1 Le service peut accorder des autorisations exceptionnelles et temporaires d'usage accru du domaine public à
-
-l'occasion d'événements entraînant un fort accroissement de la demande de taxis. Le service détermine
-l'étendue des droits découlant de ces autorisations.
-2 Les permis temporaires ne peuvent être délivrés que sur préavis favorable de l’office cantonal des transports (4)
-et s'il apparaît que les taxis ne sont pas en mesure de répondre à l'entier de la demande.
-Art. 40
-Limitation des immatriculations
-Le Conseil d'Etat peut décider de la limitation provisoire du nombre de nouvelles immatriculations de voitures
-de transport avec chauffeur par voie d'arrêté.
+Art. 34
+Prix des courses (art. 26 de la loi)
+Le prix de la course est valablement fixé par entente préalable avec la clientèle au sens de l'article 26, alinéa
+1, de la loi lorsque les lieux de prise en charge et de destination ont été précisément définis avant la course.
 
 Section 4
 
-Droits et obligations spécifiques aux exploitants d'entreprises de taxis ou de
-voitures de transport avec chauffeur
+Droits et obligations spécifiques aux entreprises de transport
 
-Art. 41
+Art. 35
 Respect des conditions de travail
-1 Lorsque le service est en possession d'indices factuels permettant de présumer le non-respect des conditions
-de travail en usage, il demande à l’employeur de signer, auprès de l’office cantonal de l’inspection et des
-relations du travail, l’engagement visé à l'article 25, alinéa 1, de la loi sur l’inspection et les relations du travail,
-du 12 mars 2004.
-2 Lorsque l’office prononce la décision visée à l’article 45, alinéa 1, lettre a ou c, de la loi sur l’inspection et les
-relations du travail, du 12 mars 2004, le service peut prononcer la mesure prévue à l'article 36, alinéa 2, de la
-loi. L'article 38 de la loi est réservé.
-Art. 42
-Registre
-1 L'exploitant d'une entreprise de transport tient à jour et en ordre un registre comportant les indications
-suivantes :
-a) les noms et prénoms des chauffeurs qu'il emploie ou avec lesquels il collabore, leur date de naissance,
-leur numéro AVS, les dates de début et de fin du contrat de travail, respectivement de la collaboration;
-b) les numéros d'immatriculation et de châssis des voitures utilisées dans l'activité de l'entreprise.
-Sont réservées les obligations découlant de l'ordonnance fédérale sur la durée du travail.
-2 Ces données ainsi que les pièces justificatives permettant de vérifier l'exacte tenue du registre doivent être
-conservées pendant une durée de 5 ans.
+1
+Lorsque le service est en possession d'indices permettant de présumer le non-respect des conditions de travail
+en usage, il demande à l’employeur de signer, auprès de l’office cantonal de l’inspection et des relations du
+travail, l’engagement visé à l'article 25, alinéa 1, de la loi sur l’inspection et les relations du travail, du 12 mars
+2004.
+2
+Lorsque l’office cantonal de l’inspection et des relations du travail prononce la décision visée à l’article 45,
+alinéa 1, lettre a ou lettre c, de la loi sur l’inspection et les relations du travail, du 12 mars 2004, le service peut
+prononcer la mesure prévue à l'article 41, alinéas 3 et 4, de la loi. L'article 40 de la loi est réservé.
+Art. 36
+Tenue d'un registre
+1
+Le registre visé à l'article 29 de la loi doit être actualisé à un rythme hebdomadaire, tenu sous la forme
+électronique et contenir les informations suivantes relatives aux chauffeurs, aux entreprises et aux voitures :
+a) noms et prénoms des chauffeurs avec lesquels l'entreprise de transport est contractuellement liée, dates
+de début et de fin des rapports contractuels, rémunération mensuelle, horaire hebdomadaire contractuel
+et effectif, date de naissance, numéro AVS, permis de séjour et de travail pour les ressortissants étrangers,
+numéro d'identification de la carte professionnelle pour les chauffeurs, adresse du domicile;
+b) raison sociale ou individuelle des entreprises avec lesquelles l'entreprise de transport est contractuellement
+liée par un contrat de transport ou de mise à disposition de VTC, dates de début et de fin des rapports
+contractuels, adresse du siège ou du domicile;
+c) numéros d'immatriculation et de châssis des voitures utilisées pour ou destinées au transport professionnel
+de personnes, identité des chauffeurs ou des entreprises qui les utilisent;
+d) planning d'utilisation des voitures destinées au transport professionnel de personnes assorti de l'identité
+du chauffeur ou de l'entreprise utilisatrice planifiée;
+e) journal des montants encaissés au sens de l'article 19, alinéa 5, de la loi.
+2
+Le service peut demander la transmission de tout ou partie du registre en tout temps.
+3
+Indépendamment de l'alinéa 2 du présent article, l'entreprise de transport transmet spontanément au service
+une copie des données visées à l'alinéa 1 du présent article, lettres a à c, 1 mois après la délivrance de
+l'autorisation d'exploiter au sens de l'article 10 de la loi. Elle lui remet ensuite une copie actualisée chaque
+année avant la fin du premier trimestre.
+4
+Les données ainsi que les pièces justificatives permettant de vérifier l'exacte tenue du registre, y compris les
+quittances, doivent être conservées pendant une durée de 10 ans.
 
 Section 5
 
-Droits et obligations spécifiques aux diffuseurs de courses
+Droits et obligations spécifiques aux entreprises de diffusion de courses
 
-Art. 43
+Art. 37
 Respect des conditions de travail
-L'article 41 est applicable aux diffuseurs de courses occupant du personnel.
-Art. 44
-Registre
-1 Le diffuseur de courses tient à jour et en ordre un registre comportant les indications suivantes :
-a) les noms et prénoms des chauffeurs avec lesquels il collabore directement, leur date de naissance, leur
-numéro AVS, les dates de début et de fin de la collaboration;
-b) la raison sociale des entreprises avec lesquelles il collabore, les dates de début et de fin de contrat;
-c) les numéros d'immatriculation et de châssis des voitures utilisées par les chauffeurs et les entreprises de
-transport avec lesquels il collabore.
-2 Ces données ainsi que les pièces justificatives permettant de vérifier l'exacte tenue du registre doivent être
-conservées pendant une durée de 5 ans.
-Art. 45
-Disponibilité des taxis
-Le service peut prévoir, par directive, des modalités de coordination entre diffuseurs de courses de taxis, afin
-de garantir une disponibilité des taxis sur tout le territoire du canton, tous les jours de l'année et à toute heure.
+L'article 35 est applicable au personnel des entreprises de diffusion de courses.
+Art. 38
+Tenue d'un registre
+1
+Le registre visé à l'article 32 de la loi doit être actualisé à un rythme hebdomadaire, tenu sous la forme
+électronique et contenir les informations suivantes relatives aux chauffeurs indépendants, aux entreprises et
+aux voitures :
+a) noms et prénoms des chauffeurs indépendants avec lesquels l'entreprise est contractuellement liée par
+contrat de diffusion de courses, dates de début et de fin des rapports contractuels, date de naissance des
+chauffeurs, numéro AVS, numéro d'identification de la carte professionnelle de chauffeur, adresse du
+domicile;
+
+Source SILGENEVE PUBLIC, 11
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+b) raison sociale ou individuelle des entreprises avec lesquels l'entreprise de diffusion de courses est liée par
+un contrat de diffusion de courses, dates de début et de fin des rapports contractuels, adresse du siège ou
+du domicile;
+c) numéros d'immatriculation et de châssis des voitures auxquelles des courses sont attribuées, identité des
+chauffeurs ou des entreprises qui les utilisent.
+2
+Le service peut demander la transmission de tout ou partie du registre en tout temps.
+3
+Indépendamment de l'alinéa 2 du présent article, l'entreprise de diffusion de courses transmet spontanément
+au service une copie de son registre 1 mois après la délivrance de l'autorisation d'exploiter visée à l'article 10
+de la loi. Elle lui transmet ensuite une copie actualisée chaque année avant la fin du premier trimestre.
+4
+Les données ainsi que les pièces justificatives permettant de vérifier l'exacte tenue du registre doivent être
+conservées pendant une durée de 10 ans.
 
 Chapitre IV
 
-Accès à l'Aéroport international de Genève
+Aéroport international de Genève
 
-Art. 46
-Conditions d'accès et de contrôle
-1 Les conditions d'accès à l'Aéroport international de Genève sont régies par les prescriptions autonomes en la
-matière.
-2 Le personnel affecté par l'Aéroport international de Genève au contrôle du respect des prescriptions est
-assermenté par le département. Le serment prévu à l'article 5 de la loi sur la prestation des serments, du 24
-septembre 1965, est applicable.
+Art. 39
+Conditions d'accès au site aéroportuaire
+Les conditions d'accès à l'Aéroport international de Genève sont régies par le règlement sur les conditions
+d'accès au périmètre de l'Aéroport international de Genève, du 13 avril 2022.
+Art. 40
+Assermentation du personnel affecté au contrôle
+Le personnel affecté par l'Aéroport international de Genève au contrôle du respect des prescriptions sur le site
+aéroportuaire est assermenté par le département. Le serment prévu à l'article 5 de la loi sur la prestation des
+serments, du 24 septembre 1965, est applicable.
 
 Chapitre V
 
-Emoluments et taxe
-Source SILGENEVE PUBLIC, 10
+Milieux professionnels et usagères et usagers
 
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-
-Art 47
-
-Dispositions générales
-Paiement anticipé
-1 Le service peut, dans des cas fondés, notamment en cas de domicile à l'étranger ou d'arriérés, exiger de la
-personne assujettie un paiement anticipé des émoluments, respectivement de la taxe annuelle.
-Défaut de paiement
-2 En cas de non-paiement de la taxe annuelle ou d’émoluments dus, le service peut percevoir des frais de
-rappel et de sommation avant poursuite de 60 francs au plus.
-3 La créance du service est productive d'intérêts au taux légal. Elle se prescrit par 5 ans à compter de son
-échéance. La prescription est interrompue par tout acte de procédure faisant valoir la créance auprès de la
-personne assujettie. Un nouveau délai de prescription commence à courir à partir de l'interruption.
-4 La facture définitive du service vaut titre de mainlevée définitive au sens de l’article 80, alinéa 2, chiffre 2, de
-la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
-5 Le service peut en outre différer l'examen d'une requête ou refuser d'entrer en matière lorsque le demandeur
-est débiteur à son égard d’une créance exigible.
-Art. 48
-
-Emoluments
-Traitement des demandes
-1 Les émoluments perçus par le service pour l’examen des demandes sont les suivants :
-a) requête en délivrance de la carte professionnelle
-de chauffeur visée à l'article 5 de la loi :
-200 francs
-b) requête en délivrance de l'autorisation d'usage
-accru du domaine public visée à l'article 10 de
-la loi :
-100 francs
-c) requête en délivrance de l'autorisation d'usage
-accru du domaine public temporaire et
-exceptionnelle, visée à l'article 22, alinéa 3, 2e
-phrase, de la loi, selon le nombre de voitures
-100 à
-concernées :
-2 000 francs
-2 Les émoluments relatifs au traitement des demandes restent acquis ou dus même en cas de rejet ou de retrait
-de ces dernières.
-Délivrance de cartes professionnelles et d'autorisations
-3 Les émoluments perçus par le service pour la délivrance de cartes professionnelles et d'autorisations sont les
-suivants :
-a) délivrance de la carte professionnelle de
-chauffeur visée à l'article 5 de la loi :
-50 francs
-b) délivrance de l'autorisation d'usage accru du
-domaine public visée à l'article 10 de la loi :
-50 francs
-c) délivrance de l'autorisation d'usage accru du
-domaine public temporaire et exceptionnelle,
-visée à l'article 22, alinéa 3, 2e phrase, de la loi :
-50 francs
-Délivrance d'une immatriculation
-4 Les émoluments perçus pour la délivrance d'une immatriculation sont régis par le règlement sur les
-émoluments de l’office cantonal des véhicules(4), du 15 décembre 1982.
-Annonce
-5 L’émolument perçu par le service pour l'examen de
-l'annonce visée à l'article 8, respectivement 9 de la loi
-s’élève à :
-100 francs
-Examens professionnels
-6 Les émoluments perçus par le service pour
-l'admission aux examens professionnels, selon le
-100 à
-nombre et la durée des épreuves :
-1 200 francs
-Décisions de la commission d'examens
-7 Les émoluments perçus pour les décisions de la commission d'examens sont les suivants :
-a) décisions sur réclamation visées à l'article 17,
-sous réserve de l'alinéa 8 :
-200 francs
-b) décisions de dispense de tout ou partie des
-80 francs
-examens :
-Source SILGENEVE PUBLIC, 11
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-c)
-
-décisions de reconnaissance d'un titre externe,
-80 francs
-sous réserve de l'alinéa 8 :
-8 Il n'est pas perçu d'émolument pour les :
-a) décisions sur réclamation donnant droit aux conclusions du réclamant;
-b) reconnaissances de permis ou d'autorisations délivrées par d'autres cantons.
-Sanctions
-9 Les émoluments perçus par le service pour le
-150 à
-prononcé des mesures prévues aux articles 36 et 37
-de la loi s'élèvent à :
-500 francs
-10 Les émoluments perçus par le service des contraventions pour le prononcé des contraventions pénales
-prévues à l'article 38 de la loi sont régis par le règlement fixant le tarif des frais en matière pénale, du 22
-décembre 2010.
-Autres émoluments
-11 Les émoluments perçus par le service pour la
-délivrance en 2 exemplaires du feuillet d'informations
-visé à l'article 29 du présent règlement s'élèvent à :
-30 francs
-12 Les émoluments perçus pour la reproduction de documents sont régis par le règlement sur les émoluments
-de l'administration cantonale, du 15 septembre 1975, les dispositions spéciales étant réservées.
+Art. 41
+Commission consultative
+1
+Pour assurer la prise en compte des avis des milieux intéressés, le département institue une commission
+consultative au sens de la loi sur les commissions officielles, du 18 septembre 2009. Il nomme les
+représentantes et représentants sur proposition du service, des associations professionnelles et des
+groupements d'usagères et d’usagers intéressés.
+Composition
+2
+La composition de la commission consultative est la suivante :
+a) 1 membre représentant le département qui en assure la présidence;
+b) 1 membre représentant la direction du service;
+c) 3 membres représentant les chauffeurs de taxis;
+d) 3 membres représentant les chauffeurs de VTC;
+e) 2 membres représentant les entreprises de transport;
+f) 2 membres représentant les entreprises de diffusion de courses;
+g) 2 membres représentant les intérêts des personnes en situation de handicap;
+h) 2 membres représentant les intérêts des personnes âgées.
+3
+Le mandat de membre de la commission consultative au sens de l'alinéa 2, lettres c, d, e et f, est incompatible
+avec un mandat à la commission d'examens visée à l'article 10 du présent règlement.
+4
+Le département publie par voie d'arrêté la composition de la commission consultative dans la Feuille d'avis
+officielle.
+Organisation
+5
+La commission consultative se réunit au moins une fois par année.
+6
+Lorsque l'objet de la consultation ne concerne qu'un groupe d'intérêt, ce dernier peut être consulté
+séparément.
+7
+Pour des sujets particuliers, des groupes de travail peuvent être constitués.
+8
+Le secrétariat de la commission consultative est assuré par le service.
+9
+Les membres ne sont pas rémunérés.
 
 Chapitre VI
 
-Mesures et sanctions
+Emoluments et taxe annuelle
 
-Art. 49
-Directive
-Le service publie sur son site Internet, conformément à l'article 11, alinéa 2, de la constitution de la République
-et canton de Genève, du 14 octobre 2012, une directive relative aux mesures et sanctions prononcées en
-application de la loi.
-Art. 50
-Suspension ou retrait de l'autorisation d'usage accru du domaine public
-1 En cas de suspension de l'autorisation d'usage accru du domaine public, au sens de l'article 37, alinéa 1, lettre
-a, de la loi, le titulaire de l'autorisation doit, dès l'entrée en force de la décision, déposer les plaques
-d'immatriculation correspondantes auprès de l’office cantonal des véhicules (4). L’enseigne lumineuse doit être
-masquée ou démontée pendant la durée de la mesure. Le chauffeur peut poursuivre son activité en tant que
-chauffeur de voiture de transport avec chauffeur, sur la base d'une nouvelle immatriculation.
-2 En cas de retrait de l'autorisation d'usage accru du domaine public, au sens de l'article 37, alinéa 1, lettre b,
-de la loi, le titulaire de l'autorisation doit, dès l'entrée en force de la décision, déposer les plaques
-d'immatriculation correspondantes auprès de l’office cantonal des véhicules (4). L’enseigne lumineuse ainsi que
-le logo officiel doivent être démontés. Le chauffeur peut poursuivre son activité en tant que chauffeur de voiture
-de transport avec chauffeur, sur la base d'une nouvelle immatriculation.
-Art. 51
-Contraventions pénales
-Le service des contraventions est chargé de poursuivre et de juger les contraventions pénales visées à l'article
-38 de la loi.
-Art. 52
-Collaboration entre autorités concernées
-1 Les autorités concernées, dont l'Aéroport international de Genève, coordonnent leurs activités et collaborent
-entre elles. Elles se transmettent les documents et renseignements nécessaires à l'accomplissement de leurs
-tâches.
-2 Le service informe en particulier l’office cantonal des véhicules (4) de toute décision exécutoire prononcée en
-application des articles 12, alinéas 3 et 4, et 37 de la loi ou lorsqu'il refuse le renouvellement de l'autorisation
-au sens de l'article 24 du présent règlement.
-3 Le service des contraventions informe en particulier le service de toute décision exécutoire prononcée en
-application de l'article 38 de la loi.
-4 Les agents de police, l’office cantonal des véhicules (4), l'Aéroport international de Genève ainsi que le service
-de l'inspection du travail communiquent au service tout fait ou décision pouvant donner lieu au prononcé d'une
-mesure ou sanction en application des articles 36 à 38 de la loi.
-5 Le service élabore, en concertation avec les autorités concernées, les modalités et documents facilitant la
-collaboration, tels les constats d'infraction.
+Art. 42
+Montant des émoluments
+1
+Les émoluments pour l’examen des requêtes et des demandes sont les suivants :
+a) requête en délivrance d'une autorisation visée aux
+articles 7, 10 ou 11 de la loi :
+200 fr.
+b) requête en délivrance ou en renouvellement de
+l'autorisation visée à l'article 13 de la loi :
+200 fr.
+Source SILGENEVE PUBLIC, 12
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+c)
+
+requête en vue de la délivrance de
+l'immatriculation VTC visée à l'article 14 de la loi :
+200 fr.
+d) demande en inscription sur la liste d'attente visée
+à l'article 18 du présent règlement :
+50 fr.
+e) demande en réduction de la taxe annuelle au sens
+de l'article 45 du présent règlement :
+50 fr.
+2
+Les émoluments pour l'établissement de documents et d'attestations sont les suivants :
+a) carte professionnelle de chauffeur :
+70 fr.
+b) duplicata de la carte professionnelle de chauffeur
+ou de toute autre autorisation :
+70 fr.
+c) attestation de reprise d'une plaque
+d'immatriculation suite à son dépôt volontaire :
+50 fr.
+d) attestation d'attribution d'une nouvelle plaque
+d'immatriculation suite à la perte ou au vol de la
+plaque :
+50 fr.
+3
+Les émoluments pour les examens de chauffeur sont les suivants :
+a) demande de dispense de tout ou partie des
+examens :
+80 fr.
+b) frais d'inscription aux examens théoriques ou
+100 fr.
+pratiques, selon le nombre et la durée des
+à
+examens :
+1 200 fr.
+4
+Les émoluments de contrôle et de sanction sont les suivants :
+a) courses-tests menant à un constat d'infraction :
+50 fr.
+b) autres contrôles et enquêtes menant à un constat
+50 fr.
+d'infraction, selon la complexité du contrôle :
+à 5 000 fr.
+c) prononcé des mesures prévues à l'article 41 de la
+100 fr.
+loi, selon la complexité du dossier :
+à 1 200 fr.
+Art. 43
+
+Perception des émoluments
+Emoluments perçus avant la prestation
+1
+Les émoluments visés à l'article 42, alinéas 1 à 3, sont payables avant la délivrance de la prestation sollicitée.
+2
+La requérante ou le requérant dispose d'un délai de 30 jours à compter de la notification de la facture pour
+s'acquitter du montant de l'émolument. En cas de défaut de paiement dans ce délai, la demande est réputée
+retirée.
+3
+Les émoluments versés restent acquis même en cas de rejet ou de retrait de la demande. Il en va de même
+en cas de défaut aux examens au sens de l'article 12, alinéas 6 et 7.
+Emoluments perçus après la prestation
+4
+Les émoluments visés à l'article 42, alinéa 4, sont payables dans les 30 jours à compter de la notification de
+la facture. L'article 46, alinéas 3 et 4, est applicable pour le surplus.
+Art. 44
+Montant de la taxe annuelle
+La taxe annuelle pour l'usage accru du domaine public s'élève à 1 400 francs, sous réserve de l'article 45.
+Art. 45
+Réduction de la taxe annuelle
+1
+Sur demande, le service accorde une réduction de la taxe de 50% si la ou le titulaire de l'autorisation d'usage
+accru du domaine public a installé dans son véhicule un dispositif de prise en charge d'une personne en fauteuil
+roulant, dûment homologué au sens de l'article 36, alinéa 4, de la loi.
+2
+La demande en réduction de la taxe doit être déposée auprès du service au moyen de la formule officielle
+correspondante. L'article 5 du présent règlement est applicable par analogie.
+Art. 46
+Perception de la taxe
+1
+La taxe annuelle est payable le premier trimestre de chaque année, soit le 31 mars au plus tard.
+2
+Le montant dû pro rata temporis pour l'année en cours doit être versé dans les 30 jours qui suivent la
+délivrance, respectivement la révocation, le retrait ou la caducité de l'autorisation d'usage accru du domaine
+public.
+3
+Le service perçoit un émolument de 60 francs pour chaque rappel ou sommation adressée à la requérante ou
+au requérant en cas de défaut de paiement dans le délai prescrit.
+Source SILGENEVE PUBLIC, 13
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+4
+
+La facture définitive du service vaut titre de mainlevée définitive au sens de l’article 80, alinéa 2, chiffre 2, de
+la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+Art. 47
+Affectation de la taxe
+1
+La taxe annuelle est affectée au financement des effectifs supplémentaires nécessaires au sein des services
+de l'Etat chargés de garantir le respect et la bonne application de la loi et du présent règlement.
+2
+Un fonds de mise en œuvre est créé à cette fin; il est géré par le département.
 
 Chapitre VII
+
+Contrôle
+
+Art. 48
+Contrôle des véhicules en service
+1
+Chaque prestataire habilité à offrir des services dans le canton de Genève est tenu de conserver dans le
+véhicule les documents suivants à des fins de contrôle :
+a) carte professionnelle, pièce d'identité et permis de circulation de la voiture utilisée, pour les chauffeurs de
+taxi et de VTC;
+b) carte professionnelle de chauffeur confédéré visée à l'article 25, alinéa 1, du présent règlement, titre valant
+autorisation d'exercer du canton ou de la commune de provenance, si l'autorité du lieu de provenance
+délivre un tel titre, pièce d'identité et permis de circulation de la voiture utilisée, pour les chauffeurs
+confédérés effectuant des courses intra-cantonales au sens de l'article 16, alinéa 1, de la loi;
+c) autorisation délivrée par l'autorité du canton ou de la commune de provenance, si cette autorité délivre un
+tel titre, pour les chauffeurs confédérés effectuant des courses extra-cantonales au sens de l'article 16,
+alinéa 3, de la loi;
+d) autorisation au sens de l'article 26, alinéa 3, du présent règlement et, pour toute prestation de plus de 8
+jours, attestation d'annonce prévue à l'article 6, alinéa 6, de l'ordonnance fédérale sur les travailleurs
+détachés en Suisse, du 21 mai 2003;
+e) copie des quittances visées à l'article 29, alinéas 1 et 2, du présent règlement des courses effectuées dans
+la journée;
+f) feuillet d'information visé à l'article 29, alinéas 3 et 4, du présent règlement.
+2
+La ou le prestataire est tenu de collaborer avec les autorités de contrôle, de répondre aux demandes de
+renseignements et de fournir d'autres documents si nécessaire.
+3
+Tout fait de nature à entraver le contrôle est passible des sanctions et mesures prévues par la loi. Constituent
+notamment des entraves :
+a) le fait de ne pas tenir à la disposition des autorités les documents visés à l'alinéa 1 du présent article;
+b) le fait de s’opposer au contrôle ou de le rendre impossible de toute autre manière;
+c) le refus de fournir les renseignements ou documents requis, ainsi que la transmission de renseignements
+ou de documents inexacts, ou de nature à induire en erreur;
+d) tout procédé manifestement dilatoire.
+4
+L’entreprise de transport offrant des services de transport répond du comportement adopté par le chauffeur
+lors du contrôle.
+Art. 49
+Contrôles au moyen de données numériques
+1
+Les contrôles au moyen de données numériques, dont celles de géolocalisation, sont destinés à vérifier le
+respect des prescriptions :
+a) visées à l'article 28 de la loi ainsi que les périodes d'attente, d'approche et de course des chauffeurs;
+b) en matière d'utilisation accrue du domaine public et d'accès aux zones restreintes à la circulation;
+c) visées aux articles 20, alinéa 3, 2e phrase, et 24 de la loi.
+2
+Sur demande du service, les entreprises de transport ou de diffusion de courses, respectivement les
+détentrices et détenteurs de voitures destinées au transport professionnel, sont tenus, dans les 10 jours, de
+livrer au service les données numériques requises ou de les rendre directement accessibles au service.
+Art. 50
+Courses-tests
+1
+Le service peut contrôler ou faire contrôler le respect des prescriptions de la loi et du présent règlement au
+moyen de courses-tests.
+2
+Les courses-tests effectuées par des tiers peuvent être utilisées dans des procédures administratives ou
+pénales si elles ont été organisées par le service et réalisent les conditions suivantes :
+a) les personnes enrôlées ont donné leur accord écrit quant à leur participation;
+b) les personnes enrôlées conviennent pour l’engagement prévu et y ont été suffisamment préparées;
+c) les personnes enrôlées ont rempli leur tâche de manière anonyme;
+d) les infractions constatées ont fait l'objet d'un rapport circonstancié.
+
+Chapitre VIII
+
+Données personnelles
+Source SILGENEVE PUBLIC, 14
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+
+Art. 51
+Traitement des données
+1
+Le traitement des données est effectué conformément à la loi sur l'information du public, l'accès aux
+documents et la protection des données personnelles, du 5 octobre 2001.
+Données personnelles
+2
+Les données personnelles sont conservées dans le système de traitement du service aussi longtemps que le
+but poursuivi l'exige, mais 10 ans au plus.
+3
+La durée de conservation des données de géolocalisation collectées dans le cadre des contrôles visés à
+l'article 49, alinéa 1, lettres b et c, du présent règlement est de 6 mois, sous réserve de l'alinéa 4 du présent
+article.
+4
+En cas de contentieux, la durée de conservation des données de géolocalisation est déterminée par la durée
+de la procédure.
+Données anonymisées
+5
+Les données traitées à des fins générales de statistiques au sens de l’article 41 de la loi sur l'information du
+public, l'accès aux documents et la protection des données personnelles, du 5 octobre 2001, sont conservées
+dans le système de traitement du service aussi longtemps que le but poursuivi l'exige, mais 30 ans au plus. Les
+alinéas 6 à 8 du présent article sont applicables pour le surplus.
+6
+Le service prend des dispositions spécifiques relatives à la collecte et à l’analyse des données. Ces mesures
+sont explicitées dans le rapport visé à l’article 52, alinéa 1, du présent règlement.
+7
+Le service peut préalablement consulter les entreprises de transport ou de diffusion de courses. Ces dernières
+sont tenues de collaborer dans le cadre de la consultation.
+8
+L’analyse des données peut être déléguée.
+Art. 52
+Information et accès aux données de géolocalisation
+1
+Le service établit un rapport annuel qui renseigne notamment sur la finalité des données de géolocalisation
+traitées.
+2
+Le droit d'accès aux données collectées par le service est régi par la loi sur l'information du public, l'accès aux
+documents et la protection des données personnelles, du 5 octobre 2001. Les chauffeurs ont un droit d'accès
+aux données les concernant.
+
+Chapitre IX
+
+Mesures et sanctions
+
 Art. 53
+
+Dispositions pénales (art. 40 de la loi)
+Autorité compétente
+1
+Le service des contraventions est chargé de poursuivre et de juger les contraventions pénales prévues par la
+loi.
+Barème des contraventions
+2
+Le barème des contraventions est fixé par voie de directive et publié sur le site Internet du pouvoir judiciaire.
+Art. 54
+
+Mesures administratives (art. 41 de la loi)
+Interdiction de poursuivre la course
+1
+Pour prononcer la mesure d'interdiction de poursuivre la course visée à l'article 41, alinéa 2, de la loi, l’agente
+ou l'agent de la force publique et toute autre agente ou tout autre agent ayant mandat de veiller à l'observation
+de la loi et du présent règlement tient compte de la gravité de l'infraction commise ainsi que de l'éventuel
+dommage qui en résulterait pour la clientèle. Il notifie immédiatement une décision au contrevenant et en
+transmet une copie au service ainsi qu'à l'autorité compétente en matière d'admission à la circulation routière.
+Interdiction de poursuivre l'activité économique et retrait de l'autorisation d'exploiter
+2
+Lorsque l'interdiction de poursuivre l'activité économique ou lorsque le retrait de l'autorisation d’exploiter est
+prononcé en raison de la violation d'une obligation commune à d'autres activités exercées par l'entreprise
+contrevenante, la mesure d'interdiction, respectivement de retrait, porte sur toutes les activités, respectivement
+toutes les autorisations concernées.
+3
+Constituent notamment des obligations communes au sens de l'alinéa 2 du présent article, les obligations
+générales visées aux articles 27, alinéas 1 et 2, respectivement 30, alinéa 1, de la loi.
+4
+Est considérée comme récidive entraînant une mesure de retrait de l'autorisation d'exploiter toute décision
+d'interdiction définitive et exécutoire prononcée dans les 3 ans qui précèdent la commission de l'infraction
+constatée.
+Barème des mesures
+5
+Le barème des mesures administratives est fixé par voie de directive et publié sur le site Internet de l'Etat de
+Genève.
+Source SILGENEVE PUBLIC, 15
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+
+Chapitre X
 
 Dispositions finales et transitoires
 
-Clause abrogatoire
-Source SILGENEVE PUBLIC, 12
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-Le règlement d'exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen
-de voitures automobiles), du 4 mai 2005, est abrogé.
-Art. 54
-Entrée en vigueur
-Le présent règlement entre en vigueur le 1er juillet 2017.
 Art. 55
-Bilan de l’impact de la loi
-Les milieux professionnels ainsi que les autorités concernées sont consultées pour l'établissement du rapport
-visé à l'article 42 de la loi.
+Clause abrogatoire
+Le règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur, du 21 juin 2017, est
+abrogé.
 Art. 56
-Requêtes en cours d'instruction
-Toute requête en cours d'instruction au jour de l'entrée en vigueur de la loi est traitée en application de cette
-dernière.
+Entrée en vigueur
+Le présent règlement entre en vigueur le 1er novembre 2022.
 Art. 57
-Cartes professionnelles et autorisations délivrées sous l'ancien droit
-1 L'entrée en vigueur de la loi entraîne la caducité des cartes professionnelles et autorisations délivrées en
-application de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures
-automobiles), du 21 janvier 2005 (ci-après : la loi sur les taxis et limousines).
-2 Leurs titulaires peuvent néanmoins poursuivre leur activité, à condition qu’ils obtiennent, dans les délais qui
-leur sont impartis, les attestations, cartes ou autorisations dont dépend l'exercice de leur activité selon le
-nouveau droit.
-Art. 58
-Liste d'attente
-1 Les personnes inscrites sur la liste d'attente visée à l'article 21, alinéa 3, de la loi sur les taxis et limousines
-sont automatiquement inscrites sur celle prévue à l'article 25 du présent règlement.
-2 La nouvelle liste d'attente est publiée sur le site Internet du service, conformément à l'article 25, alinéa 1, du
-présent règlement, dans les 12 mois à compter de l'entrée en vigueur de la loi.
-Art. 59
-Attestations d'annonce
-1 Les personnes visées à l'article 43, alinéa 3, de la loi doivent procéder à l'annonce prévue à l'article 18 du
-présent règlement dans les 6 mois à compter de l'entrée en vigueur de la loi.
-2 Les personnes visées à l'article 44, de la loi se voient délivrer une attestation d'annonce au sens de l'article
-18, alinéa 4, du présent règlement. La délivrance de celle-ci n'est pas soumise à émolument.
-Art. 60
-Cartes professionnelles et autorisations d'usage accru du domaine public
-1 Le service communique aux personnes visées aux articles 43, alinéas 1 et 2, et 46, alinéa 1, de la loi les
-instructions utiles à l'obtention de nouvelles cartes et/ou autorisations. La délivrance de celles-ci n'est pas
-soumise à émolument.
-2 Les personnes visées à l'article 46, alinéa 2, de la loi qui souhaitent faire valoir leur droit à une autorisation
-d'usage accru du domaine public doivent déposer une requête auprès du service dans le délai de 6 mois prévu
-par la loi, sous peine de péremption. La requête doit être faite au moyen de la formule officielle ad hoc publiée
-sur le site Internet du service, dûment complétée et signée.
-3 Les articles 22, alinéas 1 à 4, et 23 du présent règlement sont applicables pour le surplus. Si les conditions
-d'octroi sont réalisées, le service délivre l'autorisation sollicitée et procède, le cas échéant, à la radiation de son
-ayant-droit de la liste d'attente visée à l'article 21, alinéa 3, de la loi sur les taxis et limousines.
-4 La carte professionnelle de chauffeur de taxi est considérée avoir été délivrée avant le 1er juin 2015 lorsque
-la requête en délivrance a été déposée avant cette date et que les conditions d'octroi étaient réunies.
-Art. 61
-Marquage et équipement des voitures
-Les chauffeurs indépendants et exploitants d'entreprises de transport sont tenus d'équiper leur voiture
-conformément aux exigences de l'article 31, respectivement 36, du présent règlement, dans les 30 jours à
-compter de la délivrance des attestations, cartes ou autorisations dont dépend l'exercice de leur activité selon
-le nouveau droit.
-Art. 62
-Restitution de la taxe unique
-1 Les personnes visées à l'article 46, alinéa 3, de la loi qui souhaitent faire valoir leur droit au remboursement
-de la taxe unique ou du montant compensatoire doivent déposer leur demande dans le délai de 3 ans prévu
-par la loi, sous peine de péremption. La requête doit être faite au moyen de la formule officielle ad hoc publiée
-sur le site Internet du service, dûment complétée et signée; les éléments de preuve permettant de déterminer
-le montant à restituer doivent être joints à l'appui de la requête.
-Source SILGENEVE PUBLIC, 13
 
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-2 Le service procède au remboursement du montant dû dans les 12 mois à compter du dépôt d'une requête
-
-valable, mais au plus tôt à l'échéance du délai visé à l'article 47, alinéa 2, de la loi.
-3 Il peut compenser, sur le montant dû, d'éventuelles créances impayées.
-Art. 63
-Cession des autorisations d'usage accru du domaine public
-1 Les personnes visées à l'article 47 de la loi qui souhaitent céder leur autorisation d'usage accru du domaine
-public peuvent faire usage du contrat-type de cession établi par le service en vue d'accélérer la procédure
-d'enregistrement de la cession.
-2 Le service vérifie les conditions de l'article 47, alinéas 1 et 2, de la loi, avant de procéder à l'enregistrement
-formel de la cession. Il tient un registre des cessions.
-3 Lorsque la cession est enregistrée, le service le confirme aux parties, par courrier recommandé.
-4 Le service procède conformément à l'article 47, alinéa 3, de la loi et, le cas échéant, à la radiation du
-cessionnaire de la liste d'attente de l'article 21, alinéa 3, de la loi sur les taxis et limousines.
-5 Un émolument de 50 francs est perçu pour l'enregistrement de la cession.
-Art. 64
+Dispositions transitoires
+Cartes professionnelles de chauffeur
+1
+Les cartes professionnelles de chauffeur en cours de validité délivrées sous l'égide de la loi sur les taxis et les
+voitures de transport avec chauffeur, du 13 octobre 2016 (ci-après : ancien droit) conservent leur validité
+jusqu'au 1er janvier 2024.
 Examens de chauffeurs
-1 Les candidats à la dernière session d'examens organisée sous l'ancien droit disposent d'un module de
-rattrapage, en septembre 2017, pour retenter les épreuves dans lesquelles ils ont échoué. Les dates, lieux des
-sessions et délais d’inscription sont annoncés dans la Feuille d’avis officielle de la République et canton de
-Genève ainsi que sur le site Internet du service.
-2 La première session d'examens relative aux matières visées aux articles 8, alinéa 1, et 9, alinéa 1, a lieu en
-novembre 2017.
-3 Lors des inscriptions aux examens organisés sous l'empire du nouveau droit, la condition visée à l'article 15,
-alinéa 4, est examinée sans tenir compte du délai-cadre et du nombre de sessions auxquelles le candidat a été
-inscrit sous l'ancien droit.
-4 Le plan d'études des examens théoriques et pratiques établi par la commission d'examens en application de
-l'article 12 est publié sur le site Internet du service dans les 2 mois à compter de l'entrée en vigueur de la loi.
-Art. 65
-Aménagement des stations de taxis existantes
-Les stations de taxis existantes doivent être aménagées conformément à l'article 34, alinéa 4, dans un délai de
-5 ans à compter de l'entrée en vigueur de la loi.
-Art. 66
-Infractions commises sous l'empire de l'ancien droit
-1 Les faits constatés avant l'entrée en vigueur de la loi se poursuivent selon l'ancien droit et devant les autorités
-compétentes sous l'empire de ce droit. L'article 48 de la loi sur les taxis et limousines n'est toutefois pas
-applicable.
-2 Est en outre réservée l'application du nouveau droit si ce dernier est plus favorable à l'auteur de l'infraction.
-Art. 67
-Directive relative aux mesures et sanctions
-Le service établit la directive visée à l'article 49 dans un délai de 6 mois à compter de l'entrée en vigueur de la
-loi.
+2
+La commission d'examens statue sur la reconnaissance des acquis des candidates et candidats ayant
+partiellement réussi leurs examens sous l'égide de l'ancien droit.
+Entreprises de transport
+3
+Les entreprises de transport qui, à l'échéance du délai d'une année prévu à l'article 46, alinéa 4, de la loi, n'ont
+pas obtenu une autorisation d'exploiter, respectivement qui n'ont pas déposé dans ledit délai une requête
+valable au sens de l'article 5 du présent règlement, doivent cesser leur activité. Le cas échéant, le service
+prononce la révocation de leurs autorisations d'usage accru du domaine public et ordonne le dépôt des plaques
+d'immatriculation.
+Entreprises de diffusion de courses
+4
+Les entreprises de diffusion de courses qui, à l'échéance du délai de 6 mois prévu à l'article 46, alinéa 5, de
+la loi, n'ont pas obtenu une autorisation d'exploiter, respectivement qui n'ont pas déposé dans ledit délai une
+requête valable au sens de l'article 5 du présent règlement, doivent cesser leur activité.
+Liste d'attente
+5
+Le contenu de la liste d'attente dressée sous l'égide de l'ancien droit est repris dans la liste d’attente visée à
+l'article 18 du présent règlement. Les personnes inscrites conservent leur position ainsi que le numéro personnel
+qui leur étaient attribués, sous réserve des personnes qui ont atteint 75 ans à l'entrée en vigueur de la loi, des
+personnes visées à l'article 46, alinéa 11, de la loi et à l'alinéa 13 du présent article. Les personnes inscrites
+plusieurs fois sur la liste d’attente ne conservent que la position qui leur est la plus favorable, en application de
+la règle visée à l'article 18, alinéa 2, du présent règlement.
+Autorisations d'usage accru du domaine public
+6
+Les autorisations d'usage accru du domaine public délivrées sous l'égide de l'ancien droit conservent leur
+validité jusqu'à leur échéance.
+7
+Les chauffeurs indépendants qui ont 75 ans révolus à l'entrée en vigueur de la loi ou qui vont atteindre 75 ans
+pendant la durée de validité de l'autorisation délivrée sous l'égide de l'ancien droit conservent l'autorisation
+jusqu'à son échéance.
+Aménagement des stations de taxis
+8
+L'aménagement des stations de taxis prévu à l'article 30, alinéa 4, du présent règlement est réalisé d'ici au 1er
+juillet 2024.
+Taxe annuelle 2022
+9
+La suppression de la taxe annuelle 2022 accordée sous l'égide de l'ancien droit en raison de la situation
+sanitaire est maintenue.
+Restitution des autorisations d'usage accru du domaine public
+10
+La restitution des autorisations d'usage accru du domaine public visée à l'article 46, alinéa 8, de la loi s'opère
+par renonciation écrite de la ou du titulaire; le service met à disposition une formule officielle.
+Attribution des autorisations aux utilisatrices et utilisateurs effectifs
+11
+En application de l'article 13, alinéa 4 de la loi, le service peut, pendant le délai transitoire des 12 mois visé
+à l’article 46, alinéa 8, de la loi, délivrer jusqu'à 200 autorisations d'usage accru du domaine public
+supplémentaires aux utilisatrices et utilisateurs effectifs au sens de l'article 46, alinéa 13, de la loi.
+12
+Les personnes réalisant les conditions de l'article 46, alinéa 13, de la loi peuvent requérir la titularité d'une
+autorisation d'usage accru du domaine public. La requête doit être déposée dans le délai transitoire mentionné
+à l’alinéa 11 du présent article; l'article 5 du présent règlement est applicable pour le surplus.
+13
+Les personnes auxquelles une autorisation d'usage accru du domaine public a été octroyée en application
+de l'article 46, alinéa 13, de la loi sont radiées de la liste d'attente.
+Source SILGENEVE PUBLIC, 16
 
-Annexe(1)
-Logo officiel – voitures de taxis (art. 31, al. 1)
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
+Infractions commises sous l'ancien droit
+Les faits constatés avant l'entrée en vigueur de la loi se poursuivent selon l'ancien droit. Le nouveau droit
+s'applique si ce dernier est plus favorable à l'auteur de l'infraction.
+Antécédents
+15
+Dans le cadre de l'application de l'article 17, alinéa 7, du présent règlement, les antécédents commis avant
+l'entrée en vigueur de la loi sont pris en compte.
+Barème des mesures administratives
+16
+Le barème des mesures administratives visé à l'article 54, alinéa 5, du présent règlement est accessible au
+public d'ici au 1er juillet 2023.
+14
+
+Annexe I
+Logo officiel – voitures de taxis (art. 21, al. 1, lettre c, de la loi)
 A. Charte graphique et de positionnement
-Le logo officiel doit être imprimé et placé sur les voitures de taxis selon la charte graphique et de positionnement
-fournie par le service.
-B. Impression du logo sur support magnétique
+Le logo officiel doit être imprimé en couleurs et placé sur les voitures de taxis selon la charte graphique et de
+positionnement publiée par le service sur le site Internet du canton de Genève.
+B. Supports magnétiques
 Les supports magnétiques doivent être garantis en stabilité pour une vitesse de 180 km/h à une température
-comprise entre -20° C et +50° C.
+comprise entre -20° C et + 50° C.
 
-Source SILGENEVE PUBLIC, 14
+Annexe II
+Plan délimitant les zones prédéfinies pour les prix forfaitaires des taxis au départ et à destination de
+l'Aéroport international de Genève (art. 22, al. 1, lettre b, de la loi)
 
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
+Source SILGENEVE PUBLIC, 17
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de transport avec ...
 
 RSG
 
@@ -972,15 +1363,7 @@ Intitulé
 H 1 31.01 R d'exécution de la loi sur les
 taxis et les voitures de transport
 avec chauffeur
-Modifications :
-1. n.t. : 21, annexe
-2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-3. n.t. : 7/1, 21
-4. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-23/3, 31/7, 36/4, 39/2, 48/4, 50/1, 50/2,
-52/2, 52/4)
-5. n.t. : 21
-6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+Modification : néant
 
 Date
 d'adoption
@@ -988,24 +1371,8 @@ d'adoption
 Entrée en
 vigueur
 
-21.06.2017
+19.10.2022
 
-01.07.2017
+01.11.2022
 
-31.01.2018
-04.09.2018
-31.10.2018
-18.02.2019
-
-07.02.2018
-04.09.2018
-01.12.2018
-18.02.2019
-
-27.03.2019
-31.08.2021
-
-03.04.2019
-31.08.2021
-
-Source SILGENEVE PUBLIC, 15
+Source SILGENEVE PUBLIC, 18
