@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordonnance de l’OSAV du 15 octobre 2021 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord"
 lang: "fr"
-version: "2022-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20221015/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20221015-fr-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20221101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir l’introduction <br>de l’influenza aviaire présente dans certains États membres <br>de l’Union européenne[^1]
 
-du 15 octobre 2021 (État le 15 octobre 2022)
+du 15 octobre 2021 (État le 1<sup>er</sup> novembre 2022)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -64,9 +64,9 @@ Annexe
 
 Les États membres de l’UE concernés ainsi que leurs zones réglementées sont inscrits dans la décision d’exécution suivante:
 
-| Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication <br>des actes modificateurs |
+| Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2022/1853, JO L 257 du 5.10.2022, p. 13 |
+| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2022/1996, JO L 273 du 21.10.2022, p. 24 |
 
 ## 2 États membres de l’UE
 
