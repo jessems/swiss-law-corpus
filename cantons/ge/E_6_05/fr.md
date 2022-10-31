@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218490/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 6 05: Loi sur le notariat (LNot)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er novembre 2022
 
 Loi sur le notariat
 (LNot)
@@ -45,16 +45,16 @@ pour la réception des actes authentiques que pour la délivrance des expéditio
 et de la délicatesse que leur impose leur profession, ainsi que des égards et de la courtoisie auxquels ils sont
 tenus dans leurs relations avec leurs clients, le public et les autorités. (3)
 4 Les notaires évitent tous actes pouvant les placer dans la sujétion matérielle de leurs clients ou de tiers et
-toute opération mettant en danger leur crédit ou leur indépendance. (3)
+toute opération mettant en danger leur crédit ou leur indépendance.(3)
 Art. 3
 Domicile et ressort
 Les notaires doivent être domiciliés dans le canton de Genève; ils exercent leurs fonctions dans tout le territoire
 du canton.
 Art. 4
 Incompatibilités
-1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires,
-d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix
-suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant
+1 Les fonctions de notaire sont incompatibles avec celles de conseillère ou de conseiller d’Etat, d’avocate ou
+d’avocat, d’huissière ou d’huissier judiciaire, de magistrate ou de magistrat titulaire ou suppléant du pouvoir
+judiciaire et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. (22) Pendant
 tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où
 il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un
 autre notaire désigné par le département de la sécurité, de la population et de la santé (21) (ci-après :
@@ -243,7 +243,7 @@ département, après avoir pris l'avis dudit notaire ou de ses ayants droit, dé
 de ses minutes et répertoires.
 Art. 30
 Dépôt aux archives
-Les gardiens des minutaires doivent les déposer aux Archives d’Etat de Genève(16) 50 ans après la cessation
+Les gardiens des minutaires doivent les déposer aux Archives d’Etat de Genève (16) 50 ans après la cessation
 des fonctions du notaire, auteur des minutes, contre décharge donnée par l’archiviste.
 Art. 31
 Répertoire des dispositions de dernière volonté
@@ -289,7 +289,7 @@ Fixation
 déployée, de la responsabilité assumée, ainsi que de la situation du client.
 Commission en matière d’émoluments et d’honoraires
 3 Tout différend relatif aux émoluments et honoraires peut faire l’objet, sur requête de la partie la plus diligente,
-d’une tentative de règlement amiable et d’un préavis par une commission. (13)
+d’une tentative de règlement amiable et d’un préavis par une commission.(13)
 4 Cette commission, dont le secrétariat est assuré par le département, est composée de 3 membres de
 formation juridique, dont un notaire, et de 3 suppléants répondant aux qualités du membre qu’ils suppléent,
 nommés par le Conseil d’Etat pour une période de 6 ans, après consultation des organisations professionnelles
@@ -335,7 +335,6 @@ Emolument d’examen
 Un émolument, dont le montant est fixé par le règlement d’application, doit être versé par le candidat
 préalablement à l’examen.
 Art. 44(10) Choix des notaires
-
 Source SILGENEVE PUBLIC, 5
 
 rsGE E 6 05: Loi sur le notariat (LNot)
@@ -363,7 +362,7 @@ Art. 47
 Port du titre
 1 Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le
 département.(10)
-2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende.(7)
+2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende. (7)
 Art. 48(10) Privation de fonctions
 1 Le département peut priver un notaire de ses fonctions lorsqu'il constate, sur préavis de la commission de
 surveillance, que l'intéressé :
@@ -423,7 +422,7 @@ Art. 52(3) Saisine de la commission
 1 La commission de surveillance est convoquée par le département lorsque celui-ci a des raisons de craindre
 qu'un notaire a manqué à ses obligations, notamment suite à une dénonciation émanant d'un lésé, d'une
 autorité judiciaire ou administrative, d'un membre de la commission de surveillance ou de la Chambre des
-notaires. Son instruction peut s'étendre à d'autres faits que ceux dont elle a été saisie.(10)
+notaires. Son instruction peut s'étendre à d'autres faits que ceux dont elle a été saisie. (10)
 2 La commission ne peut valablement délibérer que si 4 membres ou suppléants au moins sont présents. Le
 notaire mis en cause doit être entendu ou avoir été dûment appelé.
 Art. 53
@@ -513,6 +512,7 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48,
 19. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 20. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 21. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+22. n.t. : 4/1 phr. 1
 
 Date
 d'adoption
@@ -563,6 +563,7 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+19.05.2022
 
 31.08.2010
 01.01.2011
@@ -575,5 +576,6 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+01.11.2022
 
 Source SILGENEVE PUBLIC, 8
