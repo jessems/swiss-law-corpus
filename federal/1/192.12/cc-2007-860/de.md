@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/860"
 title: "Bundesgesetz vom 22. Juni 2007 über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge (Gaststaatgesetz, GSG)"
 short: "GSG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20080101/de/xml/fedlex-data-admin-ch-eli-cc-2007-860-20080101-de-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20221101/de/xml/fedlex-data-admin-ch-eli-cc-2007-860-20221101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz *<br>*über die von der Schweiz als Gaststaat <br>gewährten Vorrec
 
 (Gaststaatgesetz, GSG)
 
-vom 22. Juni 2007 (Stand am 1. Januar 2008)
+vom 22. Juni 2007 (Stand am 1. November 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -87,6 +87,8 @@ Die Vorrechte und Immunitäten umfassen:
 - h. die Befreiung vom schweizerischen System der sozialen Sicherheit;
 - i. die Befreiung von den schweizerischen Einreise- und Aufenthaltsbestimmungen;
 - j. die Befreiung von allen persönlichen Dienstleistungen, von allen öffentlichen Dienstleistungen sowie von militärischen Auflagen und Pflichten jeder Art.
+
+<sup>1bis</sup> Der Bundesrat kann dem Internationalen Komitee vom Roten Kreuz das Vorrecht gewähren, in Abweichung von Artikel 5 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^3] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge diejenigen Angestellten, die nicht bei der eidgenössischen Alters- und Hinterlassenenversicherung versichert sind, der Gesetzgebung über die berufliche Vorsorge zu unterstellen.[^4]
 
 <sup>2</sup>
 
@@ -246,7 +248,7 @@ Der Bund kann:
 - c. internationale Konferenzen in der Schweiz finanzieren;
 - d. einmalige oder wiederkehrende Sachleistungen erbringen wie die Bereitstellung von Personal, Räumlichkeiten oder Material;
 - e. privatrechtliche Vereine oder Stiftungen gründen und sich an solchen beteiligen;
-- f. die zuständigen Polizeibehörden beauftragen, zusätzlich zu den im Rahmen der völkerrechtlichen Schutzpflichten der Schweiz getroffenen Massnahmen, wie sie das Bundesgesetz vom 21. März 1997[^3] über Massnahmen zur Wahrung der inneren Sicherheit vorsieht, weitere Sicherheitsmassnahmen zu ergreifen.
+- f. die zuständigen Polizeibehörden beauftragen, zusätzlich zu den im Rahmen der völkerrechtlichen Schutzpflichten der Schweiz getroffenen Massnahmen, wie sie das Bundesgesetz vom 21. März 1997[^5] über Massnahmen zur Wahrung der inneren Sicherheit vorsieht, weitere Sicherheitsmassnahmen zu ergreifen.
 
 ###### Art. 21 Entschädigung der Kantone
 
@@ -268,7 +270,7 @@ Der Bundesrat regelt die Voraussetzungen, das Verfahren und die Modalitäten fü
 
 <sup>2</sup> Der Bund kann die Niederlassung oder die Tätigkeit einer INGO in der Schweiz im Rahmen des geltenden Rechts erleichtern. Er kann einer INGO die nach diesem Gesetz vorgesehenen finanziellen Beiträge oder anderen Unterstützungsmassnahmen gewähren.
 
-<sup>3</sup> Die INGO können in den Genuss von Begünstigungen kommen, die in anderen Bundesgesetzen vorgesehen sind, insbesondere die Befreiung von der Steuerpflicht gemäss Bundesgesetz vom 14. Dezember 1990[^4] über die direkte Bundessteuer und die in der schweizerischen Gesetzgebung vorgesehene erleichterte Anstellung von ausländischem Personal.
+<sup>3</sup> Die INGO können in den Genuss von Begünstigungen kommen, die in anderen Bundesgesetzen vorgesehen sind, insbesondere die Befreiung von der Steuerpflicht gemäss Bundesgesetz vom 14. Dezember 1990[^6] über die direkte Bundessteuer und die in der schweizerischen Gesetzgebung vorgesehene erleichterte Anstellung von ausländischem Personal.
 
 <sup>4</sup> Die INGO erhalten jedoch keine Vorrechte, Immunitäten und Erleichterungen im Sinne dieses Gesetzes.
 
@@ -279,7 +281,7 @@ Eine INGO im Sinne dieses Gesetzes ist eine Organisation:
 - a. in der Rechtsform eines Vereins oder einer Stiftung nach Schweizer Recht;
 - b. deren Mitglieder natürliche Personen unterschiedlicher Staatsangehörigkeit oder juristische Personen nach dem nationalen Recht unterschiedlicher Staaten sind;
 - c. die in mehreren Staaten eine Tätigkeit tatsächlich ausübt;
-- d. die öffentliche oder gemeinnützige Zwecke im Sinne von Artikel 56 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^5] über die direkte Bundessteuer verfolgt;
+- d. die öffentliche oder gemeinnützige Zwecke im Sinne von Artikel 56 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^7] über die direkte Bundessteuer verfolgt;
 - e. die mit einer zwischenstaatlichen Organisation oder einer internationalen Institution zusammenarbeitet, beispielsweise indem sie bei einer solchen Organisation oder Institution Beobachterstatus besitzt; und
 - f. deren Anwesenheit in der Schweiz von besonderem Interesse für die Schweiz ist.
 
@@ -318,7 +320,7 @@ Der Bundesrat kann dem Departement die Befugnis übertragen:
 
 <sup>2</sup> Der Bundesrat regelt insbesondere für die privaten Hausangestellten nach Artikel 2 Absatz 2 die grundlegenden Lohn- und Arbeitsbedingungen sowie den sozialen Schutz im Falle von Krankheit, Unfall, Invalidität und Arbeitslosigkeit, soweit dies das Völkerrecht zulässt.
 
-###### Art. 28 Beilegung privatrechtlicher Streitigkeiten bei Immunität<br>von der Gerichtsbarkeit und der Vollstreckung
+###### Art. 28 Beilegung privatrechtlicher Streitigkeiten bei Immunität <br>von der Gerichtsbarkeit und der Vollstreckung
 
 Schliesst der Bundesrat ein Sitzabkommen mit einem institutionellen Begünstigten nach Artikel 2 Absatz 1 ab, so achtet er darauf, dass der Begünstigte geeignete Massnahmen ergreift zur zufriedenstellenden Beilegung:
 
@@ -331,7 +333,7 @@ Schliesst der Bundesrat ein Sitzabkommen mit einem institutionellen Begünstigte
 
 <sup>2</sup> Sehen die Vorrechte, Immunitäten und Erleichterungen Abweichungen vom Steuerrecht des Kantons vor, in dem sich der Sitz des Begünstigten befindet, so entscheidet der Bundesrat im Einvernehmen mit diesem Kanton.
 
-<sup>3</sup> Die Kantone beteiligen sich im Sinne des Bundesgesetzes vom 22. Dezember 1999[^6] über die Mitwirkung der Kantone an der Aussenpolitik des Bundes an der Aushandlung völkerrechtlicher Verträge im Bereich der Gaststaatpolitik.
+<sup>3</sup> Die Kantone beteiligen sich im Sinne des Bundesgesetzes vom 22. Dezember 1999[^8] über die Mitwirkung der Kantone an der Aussenpolitik des Bundes an der Aushandlung völkerrechtlicher Verträge im Bereich der Gaststaatpolitik.
 
 ###### Art. 30 Auskunft
 
@@ -364,11 +366,11 @@ Der Bundesrat oder, im Rahmen seiner Zuständigkeit, das Departement kann die Au
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
-###### Art. 35 Koordination mit dem Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^7] (AIG)
+###### Art. 35 Koordination mit dem Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^9] (AIG)
 
 Unabhängig davon, ob das AIG oder das vorliegende Gesetz zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer II 2. des Anhangs des vorliegenden Gesetzes gegenstandslos und Artikel 98 Absatz 2 AIG lautet wie folgt:
 
-...[^8]
+…[^10]
 
 ###### Art. 36 Referendum und Inkrafttreten
 
@@ -376,7 +378,7 @@ Unabhängig davon, ob das AIG oder das vorliegende Gesetz zuerst in Kraft tritt,
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2008[^9]
+Datum des Inkrafttretens: 1. Januar 2008[^11]
 
 Anhang
 
@@ -388,26 +390,28 @@ I
 
 Folgende Bundesgesetze und Bundesbeschlüsse werden aufgehoben:
 
-- 1. Bundesbeschluss vom 30. September 1955[^10] betreffend Vereinbarungen mit internationalen Organisationen über ihr rechtliches Statut in der Schweiz;
-- 2. Bundesgesetz vom 5. Oktober 2001[^11] über die Beteiligung und Finanzhilfe betreffend die Stiftung des Internationalen Rotkreuz- und Rothalbmondmuseums;
-- 3. Bundesgesetz vom 23. Juni 2000[^12] über die Finanzhilfen an die Immobilienstiftung für die internationalen Organisationen (FIPOI) in Genf.
+- 1. Bundesbeschluss vom 30. September 1955[^12] betreffend Vereinbarungen mit internationalen Organisationen über ihr rechtliches Statut in der Schweiz;
+- 2. Bundesgesetz vom 5. Oktober 2001[^13] über die Beteiligung und Finanzhilfe betreffend die Stiftung des Internationalen Rotkreuz- und Rothalbmondmuseums;
+- 3. Bundesgesetz vom 23. Juni 2000[^14] über die Finanzhilfen an die Immobilienstiftung für die internationalen Organisationen (FIPOI) in Genf.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^13]
+…[^15]
 
 [^1]: SR 101
 [^2]: BBl 2006 8017
-[^3]: SR 120
-[^4]: SR 642.11
-[^5]: SR 642.11
-[^6]: SR 138.1
-[^7]: SR 142.20. Der Titel wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^8]: Die Änderung kann unter AS 2007 6637 konsultiert werden.
-[^9]: BRB vom 7. Dez. 2007 (AS 2007 6649)
-[^10]: [AS 1956 1137]
-[^11]: [AS 2002 1902]
-[^12]: [AS 2000 2979]
-[^13]: Die Änderungen können unter AS 2007 6637 konsultiert werden
+[^3]: SR 831.40
+[^4]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022, in Kraft seit 1. Nov. 2022 (AS 2022 572; BBl 2021 2805).
+[^5]: SR 120
+[^6]: SR 642.11
+[^7]: SR 642.11
+[^8]: SR 138.1
+[^9]: SR 142.20. Der Titel wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^10]: Die Änderung kann unter AS 2007 6637 konsultiert werden.
+[^11]: BRB vom 7. Dez. 2007 (AS 2007 6649)
+[^12]: [AS 1956 1137]
+[^13]: [AS 2002 1902]
+[^14]: [AS 2000 2979]
+[^15]: Die Änderungen können unter AS 2007 6637 konsultiert werden
