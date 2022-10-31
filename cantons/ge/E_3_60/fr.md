@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/220671/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31399"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 3 60: Loi d’application de la loi fédérale sur la poursuite pour dett
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 mai 2019
+Dernières modifications au 1er novembre 2022
 
 Loi d’application de la loi fédérale
 sur la poursuite pour dettes et la
@@ -40,19 +40,25 @@ En général
 Celui-ci est doté d'un office cantonal des poursuites(6) et d'un office cantonal des faillites(6) (ci-après : offices
 cantonaux(6)).
 2 L'organisation et la gestion administrative des offices cantonaux (6) dépendent du Conseil d'Etat.
-Art. 2
-Organisation des offices cantonaux(6)
-1 Chaque office cantonal(6) est dirigé par un préposé. Il est assisté d'un ou de plusieurs substituts et du nombre
-de collaborateurs nécessaires au fonctionnement de l'office cantonal(6).
-2 Les préposés aux offices cantonaux (6) et les substituts, qui sont engagés à la suite d'une mise au concours
-publique, doivent être porteurs d'un titre universitaire adéquat ou bénéficier d'une formation jugée équivalente
-et disposer de bonnes connaissances théoriques et pratiques en matière d'exécution forcée. Ils doivent, en
-outre, justifier d'aptitudes à la gestion de personnel. Leur cahier des charges est établi par le Conseil d'Etat et
-leur fonction est incompatible avec toute autre fonction ou office public.
-3 Le contrôle interne et la surveillance des offices cantonaux (6) sont régis par la loi sur la gestion administrative
-et financière de l’Etat, du 4 octobre 2013, ainsi que par la loi sur la surveillance de l’Etat, du 13 mars 2014. (3)
-4 Les offices cantonaux(6) sont rattachés à un département de tutelle désigné par le Conseil d'Etat. Les préposés
-dépendent hiérarchiquement du secrétaire général de ce département.
+Art. 2(7)
+Organisation et surveillance des offices cantonaux
+1 Chaque office cantonal est dirigé par une préposée ou un préposé, qui est assisté d’un ou de plusieurs
+substitutes et substituts et du nombre de collaboratrices et collaborateurs nécessaires au fonctionnement de
+l’office cantonal.
+2 Les préposées ou préposés aux offices cantonaux et les substitutes et substituts, qui sont engagés à la suite
+d’une mise au concours publique, doivent être titulaires d’un titre universitaire adéquat ou bénéficier d’une
+formation jugée équivalente et disposer de bonnes connaissances théoriques et pratiques en matière
+d’exécution forcée. Elles et ils doivent, en outre, justifier d’aptitudes à la gestion de personnel. Leur cahier des
+charges est établi par le Conseil d’Etat et leur fonction est incompatible avec toute autre fonction ou office
+public.
+3 Le contrôle interne et la surveillance des offices cantonaux sont régis par la loi sur la gestion administrative et
+financière de l’Etat, du 4 octobre 2013, ainsi que par la loi sur la surveillance de l’Etat, du 13 mars 2014.
+4 Après consultation de l’autorité de surveillance, la Cour des comptes établit les procédures de contrôle de la
+comptabilité des offices cantonaux.
+5 Les offices cantonaux sont rattachés à un département de tutelle désigné par le Conseil d’Etat. Les préposées
+ou préposés dépendent hiérarchiquement de la secrétaire générale ou du secrétaire général de ce
+département.
+6 Le Conseil d’Etat peut réunir l’office cantonal des poursuites et l’office cantonal des faillites.
 Art. 3
 Fonctionnaires et employés
 1 Les fonctionnaires des offices cantonaux (6) sont nommés par le Conseil d'Etat. Ils sont soumis, comme les
@@ -66,15 +72,16 @@ Formation professionnelle
 de l'office du personnel de l'Etat et de son centre de formation, d'assurer les mesures de formation
 professionnelle et de perfectionnement propres à garantir ou améliorer la formation professionnelle de chaque
 collaborateur des offices cantonaux(6) dans la mesure exigée pour l'accomplissement de ses tâches.
+Source SILGENEVE PUBLIC, 1
+
+rsGE E 3 60: Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite (LaLP)
 2 Les cours obligatoires sont, en règle générale, dispensés pendant les heures de travail et sont assumés par
+
 le budget de l'Etat.
 Art. 5(2)
 Dispositions d'exécution
 Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offices cantonaux (6) propres à assurer la
 marche régulière de ceux-ci. Il précise s'il y a lieu les modalités d'application de la loi sur la gestion administrative
-Source SILGENEVE PUBLIC, 1
-
-rsGE E 3 60: Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite (LaLP)
 et financière de l'Etat, du 4 octobre 2013, qui sont propres aux offices cantonaux(6), notamment en matière de
 contrôle interne.
 
@@ -89,7 +96,7 @@ la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 
 par la chambre de surveillance de la Cour de justice.(1)
 2 L’autorité de surveillance est chargée des tâches d’inspection et de contrôle des offices cantonaux (6) et
 prononce les mesures disciplinaires prévues à l’article 14 de la loi fédérale. Elle ordonne toutes les mesures
-imposées par ses tâches d’inspection et de contrôle et les offices cantonaux(6) sont tenus d’exécuter ses
+imposées par ses tâches d’inspection et de contrôle et les offices cantonaux (6) sont tenus d’exécuter ses
 décisions.
 3 Elle statue sur les plaintes prévues à l’article 17 de la loi fédérale.
 Art. 7
@@ -103,7 +110,7 @@ b) les décisions en matière disciplinaire;
 c) les compétences qui lui sont conférées par le droit fédéral non mentionnées dans le présent article.
 3 Enfin, elle siège en séance plénière réunissant 3 juges et l’ensemble des juges assesseurs pour exercer les
 tâches suivantes :
-a) l’établissement de directives à l’attention des offices cantonaux (6) et des administrations spéciales;
+a) l’établissement de directives à l’attention des offices cantonaux(6) et des administrations spéciales;
 b) l’établissement des normes d’insaisissabilité;
 c) la fixation du tarif applicable à la rémunération des membres de l’administration spéciale et de la
 commission de surveillance;
@@ -115,14 +122,15 @@ Art. 8
 Tâches de surveillance
 1 L’autorité de surveillance a notamment pour tâches de surveillance générale :
 a) de veiller au respect de ses directives;
-b) de procéder à des inspections régulières des offices cantonaux(6);
+b) de procéder à des inspections régulières des offices cantonaux (6);
 c) d'analyser les rapports des organes de surveillance interne;
-d) d'examiner la comptabilité des offices cantonaux(6), la légalité et l'opportunité des diverses opérations de
-gestion qui leur incombent;
+d) d’examiner la légalité et l’opportunité des diverses opérations de gestion qui incombent aux offices
+cantonaux;(7)
 e) de vérifier la régularité des procédures ainsi que l'adéquation qualitative et quantitative des ressources
 humaines mises à disposition des offices cantonaux(6) pour accomplir leur mission;
 f) d'assurer la haute surveillance sur les comptes des faillites;
-g) de s'entretenir régulièrement avec les préposés des offices cantonaux (6) et leurs substituts;
+g) de s’entretenir régulièrement avec les préposées ou préposés des offices cantonaux et leurs substitutes
+et substituts;(7)
 h) de proposer toutes mesures nécessaires pour le bon fonctionnement des offices cantonaux (6).
 2 L’autorité de surveillance a accès à tous les locaux, documents et registres des offices cantonaux (6). Le
 personnel des offices cantonaux(6) est tenu de collaborer avec l’autorité de surveillance et de donner suite avec
@@ -132,17 +140,17 @@ cantonaux(6) pour s'exécuter. Ceux-ci sont tenus de se conformer aux directives
 de surveillance.
 3 L’autorité de surveillance porte immédiatement à la connaissance de toutes les autorités concernées, le cas
 échéant au Ministère public, les faits qui relèvent de leur compétence.
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 3 60: Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite (LaLP)
+
 Art. 9
 Plaintes
 1 Les plaintes à l’autorité de surveillance doivent être formulées par écrit et rédigées en français. Elles doivent
 être accompagnées des pièces auxquelles elles renvoient.
 2 Lorsque la plainte n'est pas suffisamment motivée, l’autorité de surveillance impartit au plaignant un bref délai
 pour compléter la plainte ou le dossier, cela à peine d'irrecevabilité.
-Source SILGENEVE PUBLIC, 2
-
-rsGE E 3 60: Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite (LaLP)
 3 Les plaintes sont instruites avec diligence. Le greffier peut être chargé de procéder à des actes d'instruction
-
 et de rédiger des projets de décisions.
 4 La loi sur la procédure administrative, du 12 septembre 1985, s’applique aux procédures relatives aux plaintes
 instruites par l’autorité de surveillance. Les débats ont lieu à huis clos.
@@ -175,13 +183,33 @@ Art. 14
 Département des finances et des ressources humaines(5)
 Le département des finances et des ressources humaines (5) est l'autorité cantonale compétente au sens de
 l'article 230a, alinéas 3 et 4, de la loi fédérale.
+Art. 14A(7) Assistance des communes et de la force publique cantonale
+En général
+1 Les offices cantonaux peuvent requérir l’intervention de la police cantonale pour la mise en œuvre d’un moyen
+de contrainte dans les cas prévus par la législation fédérale.
+En matière de notification des actes de poursuite
+2 Pour la notification des actes de poursuite, l’office cantonal des poursuites peut faire appel à la commune
+dans laquelle doit intervenir la notification.
+Nature de l’intervention
+3 Dans l’exécution de leur mission, la police cantonale et les fonctionnaires communaux agissent en qualité
+d’auxiliaires des offices cantonaux, au sens de l’article 5, alinéa 1, de la loi fédérale.
+Nature et montant des frais
+4 Les frais engendrés par l’intervention de la police cantonale et des fonctionnaires communaux constituent des
+débours, au sens de l’ordonnance fédérale sur les émoluments perçus en application de la loi fédérale sur la
+poursuite pour dettes et la faillite, du 23 septembre 1996.
+5 Le Conseil d’Etat fixe un tarif unique pour la notification des actes par les communes.
 Art. 15
 Consignations
 La caisse de l'Etat remplit les fonctions de caisse des consignations. Un règlement du Conseil d'Etat règle les
 rapports de la caisse avec les offices cantonaux (6).
 Art. 16
+
 Responsabilité du canton
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 3 60: Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite (LaLP)
 1 L'action en responsabilité contre le canton au sens de l'article 5 de la loi fédérale est de la compétence du
+
 Tribunal de première instance. Le code de procédure civile suisse est applicable.
 2 Lorsque le canton répond d'un dommage causé intentionnellement ou par négligence grave par une personne
 qui n'est ni magistrat, ni fonctionnaire, ni agent de l'Etat, il dispose d'une action récursoire contre cette dernière.
@@ -207,20 +235,18 @@ du code pénal suisse, du 21 décembre 1937.
 surveillance peuvent requérir l’assistance de la force publique pour le contraindre à se présenter. (4)
 
 Chapitre V
-Art. 19
 
 Dispositions finales et transitoires
 
+Art. 19
 Disposition transitoire
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 3 60: Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite (LaLP)
 Les dispositions relatives à la composition de l’autorité de surveillance s’appliquent aux procédures en cours à
 l’entrée en vigueur de la présente loi.
-Art. 20
-Clause abrogatoire
-La loi d’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite, du 16
-mars 1912, est abrogée.
+Art. 20(7) Clause abrogatoire
+Sont abrogées :
+a) la loi d’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite, du
+16 mars 1912;
+b) la loi réglementant la profession d’agent d’affaires, du 2 novembre 1927.
 Art. 21
 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
@@ -244,6 +270,7 @@ Modifications :
 (chap. I, 1/1, 1/2, 2 (note), 2/1, 2/2, 2/3,
 2/4, 3/1, 3/2, 4/1, 5, 6/2, 7/2a, 7/3a, 8/1b,
 8/1d, 8/1e, 8/1g, 8/1h, 8/2, 15, 18/1, 18/2)
+7. n. : 14A; n.t. : 2, 8/1d, 8/1g, 20
 
 Date
 d'adoption
@@ -270,5 +297,9 @@ vigueur
 14.05.2019
 
 14.05.2019
+
+19.05.2022
+
+01.11.2022
 
 Source SILGENEVE PUBLIC, 4
