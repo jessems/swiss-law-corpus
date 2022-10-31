@@ -1,27 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "I 2 12.01"
-title: "Règlement d’exécution de la loi sur les agents intermédiaires"
+title: "Règlement d’exécution de la loi sur les agentes et agents intermédiaires"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218623/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
 
-rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
+rsGE I 2 12.01: Règlement d’exécution de la loi sur les agentes et agents intermédiaires(25) (RAInt)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er novembre 2022
 
 Règlement d’exécution de la loi
-sur les agents intermédiaires
+sur les agentes et agents
+intermédiaires
 (RAInt)
 
 I 2 12.01
 
-(7)
+(25)
 
 du 31 octobre 1950
 (Entrée en vigueur : 5 novembre 1950)
@@ -62,21 +63,10 @@ lui sont parvenus.(12)
 Art. 6(12) Emoluments
 1 Le département perçoit pour toute autorisation délivrée un émolument de 500 francs.
 2 L'émolument est réduit à 20 francs s'il s'agit d'un changement d'adresse ou de qualités.
-Art. 7
-
-Agents d’affaires
-
+Art. 7(25)
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
-1 Les agents d'affaires dûment autorisés qui désirent user de la faculté que leur donne l'article 9 de la loi doivent
-
-en informer préalablement et par écrit le département.(12)
-2 Ils figurent sur le tableau officiel des agents en fonds de commerce dressé par le département et sont soumis,
-en tant qu'agents intermédiaires, à toutes les prescriptions applicables à ceux-ci.(12)
-3 Si le cautionnement fourni par eux comme agents d’affaires satisfait à tous égards aux exigences de la loi sur
-les agents intermédiaires, ils sont dispensés de fournir des garanties supplémentaires. Ce cautionnement
-garantit dans ce cas, en plus de leur gestion comme agents d’affaires, celle en tant qu’agents intermédiaires.
+rsGE I 2 12.01: Règlement d’exécution de la loi sur les agentes et agents intermédiaires(25) (RAInt)
 Art. 8(12)
 Art. 9
 Annulation de l’autorisation
@@ -115,9 +105,7 @@ Art. 15
 Taxation
 1 Tout différend quant aux honoraires, provisions, commissions, déboursés ou émoluments réclamés par un
 agent intermédiaire peut faire l’objet d’une demande de taxation adressée au département (11).
-2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée du président du
-Tribunal civil(17), qui la préside, d'un représentant du département et d'un représentant de la profession entrant
-en considération (agents en fonds de commerce, agents de renseignements). (14)
+2 Le département transmet la demande à la commission de taxation prévue à l'article 6A de la loi.(25)
 Art. 16
 Carte de légitimation des agents de renseignements
 1 Les agents de renseignements et leurs employés doivent être en possession d’une carte de légitimation qu’ils
@@ -128,11 +116,7 @@ renseignements commerciaux, détective privé ou employé). Elle ne doit conteni
 laisser supposer qu’il appartient à la police. Les termes de « police » ou de « policier » sont interdits.
 3 La carte de légitimation est délivrée par le département contre un émolument de 100 francs (60 francs pour
 un duplicata).(12)
-Source SILGENEVE PUBLIC, 2
-
-rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
 4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée au
-
 département.(12)
 Art. 17
 Personnel de l’agent de renseignements(16)
@@ -142,23 +126,27 @@ Art. 18
 Renseignements fournis aux détectives privés par l’administration
 1 Les départements sont autorisés à fournir aux détectives privés, pour les besoins de leur activité
 professionnelle, moyennant finance, des renseignements d’ordre administratif. Ils ne peuvent cependant le faire
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 2 12.01: Règlement d’exécution de la loi sur les agentes et agents intermédiaires(25) (RAInt)
 lorsqu’il s’agit de renseignements secrets (art. 320 CPS) ou lorsqu’il peut en résulter un préjudice quelconque
 pour des tiers.
 2 En cas d’abus, cette faculté est supprimée temporairement ou définitivement, sans préjudice des sanctions
 administratives ou pénales pouvant en découler (art. 16 de la loi).
-Art. 19(21) Commission de surveillance des agents en fonds de commerce
-Tous les 5 ans, les agents en fonds de commerce sont convoqués en temps utile par le département pour élire
-2 membres titulaires et 1 suppléant de la commission de surveillance (art. 10 de la loi).
+Art. 19(25) Commission de surveillance des agents en fonds de commerce
+En cas de nécessité, mais au moins tous les 5 ans, les agentes et agents en fonds de commerce sont
+convoqués par le département pour élire 1 membre titulaire et 1 membre suppléant de la commission de
+surveillance (art. 10 de la loi).
 Art. 20
 Election(12)
-1 Ne sont électeurs et éligibles que les agents en fonds de commerce et les agents d'affaires inscrits sur le
-tableau officiel dressé par le département.(12)
+1 Ne peuvent élire et se présenter à l'élection que les agentes et agents en fonds de commerce inscrits sur le
+tableau officiel dressé par le département.(25)
 2 L’élection a lieu au bulletin secret. Sont élus ceux qui obtiennent le plus grand nombre de voix. En cas d’égalité,
 le candidat le plus âgé l’emporte.
-Art. 21
-Composition du bureau électoral(16)
-Un bureau électoral est constitué par le département (11). Il se compose d’un représentant de ce département,
-qui préside l’élection, et de deux adjoints choisis parmi les agents en fonds de commerce.
+Art. 21(25) Composition du bureau électoral(16)
+Un bureau électoral est constitué par le département. Il se compose d'une personne représentant le
+département, qui préside l'élection, et de 2 autres personnes choisies parmi les agentes et agents en fonds de
+commerce.
 Art. 22
 Compétences du bureau électoral(16)
 Ce bureau tranche tous les cas litigieux. Il dresse un procès-verbal de ses opérations et le transmet dans les
@@ -184,13 +172,21 @@ RSG
 Intitulé
 
 I 2 12.01 R d’exécution de la loi sur les
-agents intermédiaires
+agentes et agents intermédiaires
 Modifications :
 1. d.t. : 26 devenu sans objet
 2. n.t. : 15/3 phr. 1, 19
 3. n.t. : 23/1
 4. n.t. : 15/2
 5. n.t. : 6/1
+6. n.t. : 3/1
+7. n.t. : intitulé du règlement, 1°cons.; a. : 2
+8. n.t. : 16/3
+9. n.t. : dénomination du département (7/1,
+8, 14/1, 15/1-2, 17, 19, 21, 23/3, 25)
+10. n.t. : 1/1d
+11. n.t. : rectification selon 7C/1, B 2 05 (7,
+8, 14, 15, 17, 19, 21, 23, 25)
 
 Date
 d'adoption
@@ -207,23 +203,29 @@ vigueur
 22.04.1969
 02.06.1970
 15.09.1975
+12.12.1983
+09.07.1986
+08.03.1993
+22.12.1993
 
 28.06.1951
 01.12.1957
 29.04.1969
 11.06.1970
 01.01.1976
+22.12.1983
+17.07.1986
+18.03.1993
+01.01.1994
+
+26.01.1996
+30.05.2006
+
+23.03.1996
+30.05.2006
 Source SILGENEVE PUBLIC, 3
 
-rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
-6. n.t. : 3/1
-7. n.t. : intitulé du règlement, 1°cons.; a. : 2
-8. n.t. : 16/3
-9. n.t. : dénomination du département (7/1,
-8, 14/1, 15/1-2, 17, 19, 21, 23/3, 25)
-10. n.t. : 1/1d
-11. n.t. : rectification selon 7C/1, B 2 05 (7,
-8, 14, 15, 17, 19, 21, 23, 25)
+rsGE I 2 12.01: Règlement d’exécution de la loi sur les agentes et agents intermédiaires(25) (RAInt)
 12. n. : 2, 5 (note), 20 (note);
 n.t. : 1, 4, 5/1, 6, 7/1, 7/2, 16/3, 16/4,
 20/1;
@@ -245,22 +247,9 @@ n.t. : 1
 22. n.t. : rectification selon 7C/1, B 2 05 (1)
 23. n.t. : rectification selon 7C/1, B 2 05 (1)
 24. n.t. : rectification selon 7C/1, B 2 05 (1)
-
-12.12.1983
-09.07.1986
-08.03.1993
-22.12.1993
-
-22.12.1983
-17.07.1986
-18.03.1993
-01.01.1994
-
-26.01.1996
-30.05.2006
-
-23.03.1996
-30.05.2006
+25. n.t. : intitulé du règlement, 15/2, 19, 20/1,
+21;
+a. : 7
 
 18.12.2008
 
@@ -291,11 +280,13 @@ n.t. : 1
 04.09.2018
 14.05.2019
 31.08.2021
+19.10.2022
 
 15.05.2014
 19.12.2015
 04.09.2018
 14.05.2019
 31.08.2021
+01.11.2022
 
 Source SILGENEVE PUBLIC, 4
