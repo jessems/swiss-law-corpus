@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219521/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/223478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 13.03: Règlement sur l’état civil (REC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2022
+Dernières modifications au 1er novembre 2022
 
 Règlement sur l’état civil
 (REC)
@@ -30,29 +30,31 @@ vu la loi sur l’état civil, du 19 décembre 1953,
 arrête :
 Art. 1
 Données non litigieuses
-Le service état civil et légalisations(12) peut admettre que la preuve de données relatives à l’état civil repose sur
-une déclaration faite à l’officier de l’état civil lorsqu’il ressort des documents et informations à disposition que
-les données en question ne sont pas litigieuses (art. 17, OEC).
+Le service état civil, naturalisations et légalisations (18) peut admettre que la preuve de données relatives à l’état
+civil repose sur une déclaration faite à l’officier de l’état civil lorsqu’il ressort des documents et informations à
+disposition que les données en question ne sont pas litigieuses (art. 17, OEC).
 Art. 2
 Mariage d'étrangers(3)
-1 Le service état civil et légalisations (12) statue sur les demandes d’autorisations de mariage par les fiancés
-étrangers et dont aucun n’est domicilié en Suisse (art. 69, al. 2, et 73, OEC).(3)
-2 Le service état civil et légalisations (12) statue sur les demandes de célébrer le mariage conformément au droit
-national de l’un des fiancés s’il peut être célébré conformément aux conditions prévues par le droit national de
-l’un des fiancés et s’il est compatible avec l’ordre public suisse (art. 73, al. 3, et 74, OEC). (3)
+1 Le service état civil, naturalisations et légalisations(18) statue sur les demandes d’autorisations de mariage par
+les fiancés étrangers et dont aucun n’est domicilié en Suisse (art. 69, al. 2, et 73, OEC).(3)
+2 Le service état civil, naturalisations et légalisations (18) statue sur les demandes de célébrer le mariage
+conformément au droit national de l’un des fiancés s’il peut être célébré conformément aux conditions prévues
+par le droit national de l’un des fiancés et s’il est compatible avec l’ordre public suisse (art. 73, al. 3, et 74,
+OEC).(3)
 Art. 3(3)
 Enfant mort-né
 Un certificat médical émanant d'un médecin autorisé à pratiquer dans le canton de Genève doit être établi pour
 chaque naissance d'un enfant mort-né (art. 35, al. 5, OEC).
 Art. 4(6)
-Service état civil et légalisations(12)
-Le service état civil et légalisations(12) est placé sous la surveillance directe du département de la sécurité, de la
-population et de la santé(16) (ci-après : département).
+Service état civil, naturalisations et légalisations(18)
+Le service état civil, naturalisations et légalisations (18) est placé sous la surveillance directe du département de
+la sécurité, de la population et de la santé(16) (ci-après : département).
 Art. 5
 Office cantonal de l'état civil spécialisé
-L’office cantonal de l’état civil spécialisé est rattaché administrativement au service état civil et légalisations (12).
+L’office cantonal de l’état civil spécialisé est rattaché administrativement au service état civil, naturalisations et
+légalisations(18).
 Art. 6
-Attributions du service état civil et légalisations(12)
+Attributions du service état civil, naturalisations et légalisations(18)
 (10)
 Ce service a, notamment les attributions suivantes :
 a) surveiller que les arrondissements disposent d'un local convenable pour la célébration des mariages et
@@ -67,11 +69,11 @@ enregistrées sur un support électronique (art. 32, al. 2, OEC);
 e) conserver les dossiers de mariage de tous les arrondissements du canton célébrés avant le 1 er janvier
 2006 ou leurs microfilms (art. 31, OEC);(3)
 f) conserver les anciens registres des légitimations et en délivrer des extraits sur demande justifiée;
-g) veiller à ce que les arrondissements soient en possession d'originaux lisibles des registres tenus dans leur
-arrondissement depuis au moins 120 ans (art. 92, al. 4, OEC);(3)
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
+g) veiller à ce que les arrondissements soient en possession d'originaux lisibles des registres tenus dans leur
+arrondissement depuis au moins 120 ans (art. 92, al. 4, OEC);(3)
 h) (14)
 i) mettre à jour les anciens livrets de famille;
 j) inspecter les arrondissements tous les 2 ans au moins (art. 85, al. 1, OEC);(3)
@@ -87,20 +89,20 @@ généalogique (art. 60, OEC);
 p) intervenir d’office dans les cas de gestion irrégulière dans les services qui lui sont subordonnés (art. 86,
 OEC);
 q) veiller au respect de la protection et la sécurité des données (art. 83, al. 1, OEC);
-r) collaborer étroitement avec l’office cantonal de la population et des migrations (10) pour les cas étrangers.
+r) collaborer étroitement avec l’office cantonal de la population et des migrations(10) pour les cas étrangers.
 Art. 7
 Attributions de l'office cantonal de l'état civil spécialisé
 Cet office a, notamment, les attributions suivantes :
 a) assurer la gestion des registres informatisés « Infostar » dans les arrondissements de l’état civil du canton
-et auprès du service état civil et légalisations(12);
+et auprès du service état civil, naturalisations et légalisations (18);
 b) assumer les tâches de support-métier auprès des officiers de l’état civil du canton pour « Infostar »;
 c) assurer la formation et le support-métier du personnel des arrondissements de l’état civil et du service état
-civil et légalisations(12) en matière de registre des personnes;
+civil, naturalisations et légalisations(18) en matière de registre des personnes;
 d) contrôler les modifications du programme « Infostar », effectuées par le service intercommunal
 d'informatique de l'Association des communes genevoises dans les arrondissements, l'office cantonal de
-l'état civil spécialisé et le service état civil et légalisations (12);(3)
+l'état civil spécialisé et le service état civil, naturalisations et légalisations (18);
 e) enregistrer dans le système « Infostar » les décisions ou les actes étrangers concernant l'état civil en vertu
-des décisions du service état civil et légalisations(12);(3)
+des décisions du service état civil, naturalisations et légalisations (18);
 f) enregistrer dans le système « Infostar » les jugements ou les décisions des tribunaux ou des autorités
 administratives prononcées dans le canton;(3)
 g) enregistrer dans le système « Infostar » les décisions administratives de la Confédération concernant les
@@ -118,7 +120,7 @@ nommer les officiers de l'état civil, selon les propositions des autorités com
 l'administration des communes, du 13 avril 1984).(6)
 2 Le nombre des officiers de l'état civil est déterminé en fonction du taux d'occupation calculé pour chaque
 arrondissement. Le taux d'activité d'un officier de l'état civil doit toutefois être supérieur à 40% en ce qui
-concerne les tâches relatives à l'état civil (art. 1, al. 1, OEC). (3)
+concerne les tâches relatives à l'état civil (art. 1, al. 1, OEC).(3)
 3 S'il y a plusieurs officiers de l'état civil dans un arrondissement, l'un d'eux est désigné comme chef de
 l'arrondissement.(3)
 4 Un officier de l’état civil peut être désigné officier de l’état civil d’un arrondissement voisin.
@@ -128,13 +130,15 @@ enregistrés en mariage sous forme de cérémonie (art. 96, OEC).(17)
 6 Les conditions de nomination sont soumises aux dispositions de l’article 4, OEC. L’article 4, alinéa 3, lettre c,
 OEC ne s’applique pas aux magistrats désignés comme officiers de l’état civil extraordinaires.
 Art. 9(6)
+
 Officiers de l'état civil nommés pour l'ensemble des arrondissements
-Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement sont tous empêchés, le directeur ou la
-directrice du service état civil et légalisations(12) et, avec son autorisation, les officiers d'un autre arrondissement
-sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
+Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement sont tous empêchés, le directeur ou la
+directrice du service état civil, naturalisations et légalisations (18) et, avec son autorisation, les officiers d'un autre
+arrondissement sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
 Art. 10
 Limite d'âge
 1 La limite d’âge pour être nommé officier de l’état civil est fixée à 65 ans révolus.
@@ -144,9 +148,9 @@ Organisation des arrondissements
 1 Les locaux des arrondissements doivent être installés dans un bâtiment officiel. (3)
 2 Ils doivent être accessibles aux heures officielles fixées.
 Art. 12(2) Heures de service, célébration des mariages et enregistrement des partenariats
-1 Sous réserve de l'approbation du service état civil et légalisations (12), le chef de l'arrondissement arrête les
-heures de service de son arrondissement, de la célébration des mariages et de l'enregistrement des
-partenariats.(3)
+1 Sous réserve de l'approbation du service état civil, naturalisations et légalisations (18), le chef de
+l'arrondissement arrête les heures de service de son arrondissement, de la célébration des mariages et de
+l'enregistrement des partenariats.(3)
 2 Aucun mariage ou partenariat ne peut respectivement être célébré ou enregistré le dimanche ou les jours
 fériés officiels (art. 72, al. 3, OEC).
 3 Les mariages et partenariats peuvent respectivement être célébrés et enregistrés entre 08h00 et 19h00.
@@ -161,45 +165,44 @@ du code civil suisse, de l’ordonnance fédérale sur l’état civil, de la lo
 règlement, ainsi qu’à toutes dispositions légales et instructions édictées en la matière par les autorités fédérales
 et cantonales.
 2 Il a en particulier l’obligation :
-a) de participer aux cours organisés par le groupe de formation des cantons latins et par le service état civil
-et légalisations(12), afin d'acquérir la formation lui permettant d'assurer une exacte exécution de ses tâches
-(art. 1, al. 1, OEC); les magistrats désignés comme officiers de l'état civil extraordinaires sont astreints à
-un cours relatif à la célébration des mariages (art. 96, al. 1, lettre b, OEC);(6)
+a) de participer aux cours organisés par le groupe de formation des cantons latins et par le service état civil,
+naturalisations et légalisations(18), afin d'acquérir la formation lui permettant d'assurer une exacte exécution
+de ses tâches (art. 1, al. 1, OEC); les magistrats désignés comme officiers de l'état civil extraordinaires
+sont astreints à un cours relatif à la célébration des mariages (art. 96, al. 1, lettre b, OEC);(6)
 b) de conserver dans un dossier spécial, muni d’un répertoire, les textes législatifs (ordonnance, loi,
 règlement), et les circulaires fédérales et cantonales relatives à l’état civil;
 c) d’être abonné à la revue de l’état civil, le coût de l’abonnement étant à la charge du budget communal;
 d) de classer les pièces justificatives qui ont servi à l'enregistrement de données de l'état civil ou ont été
 produites en vue du mariage ou du partenariat enregistré selon les mêmes prescriptions que pour les
 anciens registres;(3)
-(3)
-e)
+e)(3)
 f) d’avoir un sceau spécial portant les armoiries genevoises avec la légende « Canton de Genève –
 Arrondissement de l’état civil de …. ». Ce sceau doit être apposé sur toutes les pièces ayant un caractère
 officiel et ne peut être utilisé pour les pièces étrangères à l’état civil;
-g) d'utiliser un sceau sec pour l'établissement de documents élaborés au moyen d'un support électronique;(3)
+g) d'utiliser un sceau sec pour l'établissement de documents élaborés au moyen d'un support électronique; (3)
 h) de conserver les pièces justificatives pendant 50 ans; si ces pièces sont microfilmées ou enregistrées sur
 un support électronique, elles peuvent être supprimées au bout de 10 ans avec l’autorisation du service
-état civil et légalisations(12) (art. 32, OEC);
-i) de signaler au service état civil et légalisations (12) les inexactitudes contenues dans les inscriptions closes
-(art. 29, al. 3, OEC);
+état civil, naturalisations et légalisations(18) (art. 32, OEC);
+i) de signaler au service état civil, naturalisations et légalisations (18) les inexactitudes contenues dans les
+inscriptions closes (art. 29, al. 3, OEC);
 j) d’utiliser, pour les documents d’état civil, la qualité de papier définie dans les directives de l'Office fédéral
 de l'état civil (art. 6, al. 2, OEC);
 k) d'établir l'identité et l'état civil des candidats à la naturalisation et de saisir la séquence de leurs données
 dans le registre de l'état civil.(11)
 Art. 14
 Emoluments
-L’officier de l’état civil et le service état civil et légalisations (12) sont tenus d’appliquer les tarifs fixés dans
-l’ordonnance fédérale sur les émoluments en matière d’état civil, du 27 octobre 1999.
+L’officier de l’état civil et le service état civil, naturalisations et légalisations (18) sont tenus d’appliquer les tarifs
+fixés dans l’ordonnance fédérale sur les émoluments en matière d’état civil, du 27 octobre 1999.
 Art. 15
 Récusation
 1 L’officier de l’état civil n’est pas autorisé à divulguer des données :
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 1 13.03: Règlement sur l’état civil (REC)
 a) s’il a un intérêt personnel;
 b) s’il est parent ou allié d’une partie en ligne directe ou jusqu’au quatrième degré inclusivement, en ligne
 collatérale ou s’il est uni par mariage, partenariat enregistré, fiançailles, adoption ou par des liens
 nourriciers;(2)
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 1 13.03: Règlement sur l’état civil (REC)
 c) s’il représente une partie ou agi pour une partie dans la même affaire;
 d) s'il existe des circonstances de nature à faire suspecter son impartialité (art. 15, al. 2, de la loi sur la
 procédure administrative, du 12 septembre 1985).
@@ -214,15 +217,15 @@ b) de ressortissants genevois décédés hors du canton;
 c) de personnes résidant dans le canton.
 2 Il est interdit aux officiers de l’état civil de fournir à quiconque une liste des naissances, reconnaissances,
 mariages, et partenariats enregistrés.
-3 Le service état civil et légalisations (12) tient à jour un répertoire des personnes qu’il a autorisées à recevoir des
-données personnelles à des fins de recherche en application de l’article 60 de l’ordonnance fédérale sur l’état
-civil, du 28 avril 2004, et de l’article 6, lettre o, du présent règlement. Ce répertoire est communiqué au préposé
-cantonal à la protection des données et à la transparence.
+3 Le service état civil, naturalisations et légalisations (18) tient à jour un répertoire des personnes qu’il a autorisées
+à recevoir des données personnelles à des fins de recherche en application de l’article 60 de l’ordonnance
+fédérale sur l’état civil, du 28 avril 2004, et de l’article 6, lettre o, du présent règlement. Ce répertoire est
+communiqué au préposé cantonal à la protection des données et à la transparence.
 Art. 17
 Communications
 1 Outre les communications prescrites par l’ordonnance fédérale sur l’état civil (art. 49 à 56, OEC), les officiers
 de l’état civil doivent envoyer :
-a) au service état civil et légalisations(12) :
+a) au service état civil, naturalisations et légalisations(18) :
 1° une copie de la déclaration concernant le nom en cas de mariage à l'étranger, (3)
 2° une photocopie du certificat de capacité matrimoniale,(3)
 3° une communication pour chaque décès survenu dans le canton;
@@ -240,8 +243,8 @@ la notification de la décision ou la connaissance de l'acte (art. 90, al. 1, OE
 19 décembre 1953).
 Art. 19(6) Formation
 1 La formation du personnel de l'état civil est assurée par le groupe de formation des cantons latins.
-2 Elle peut également être assurée par le service état civil et légalisations (12), avec la collaboration de
-l'association des officiers de l'état civil.
+2 Elle peut également être assurée par le service état civil, naturalisations et légalisations(18), avec la collaboration
+de l'association des officiers de l'état civil.
 Art. 20(6) Frais
 Les frais relatifs à la participation au groupe de formation des cantons latins sont assurés par le département.
 Art. 21(6) Clause abrogatoire
@@ -249,25 +252,16 @@ Le règlement sur l’état civil, du 8 décembre 1999, est abrogé.
 Art. 22(6) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
+Source SILGENEVE PUBLIC, 4
+
+rsGE E 1 13.03: Règlement sur l’état civil (REC)
+
 RSG
 
 Intitulé
 
 E 1 13.03 R sur l’état civil
 Modifications :
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-29.11.2004
-
-07.12.2004
-Source SILGENEVE PUBLIC, 4
-
-rsGE E 1 13.03: Règlement sur l’état civil (REC)
 1. n.t. : rectification selon 7C/1, B 2 05 (4,
 8, 18, 19, 20, 23, 26, 27)
 2. n.t. : 2/1, 2/4, 6/a, 6/b, 6/e, 12, 13/2e,
@@ -301,6 +295,20 @@ légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a,
 15. n.t. : rectification selon 7C/1, B 2 05 (4)
 16. n.t. : rectification selon 7C/1, B 2 05 (4)
 17. n.t. : 8/5
+18. n.t. : rectification selon 7C/1, B 2 05 (1,
+2/1, 2/2, 4 (note), 4, 5, 6 (note), 7/a, 7/c,
+7/d, 7/e, 9, 12/1, 13/2a, 13/2h, 13/2i, 14,
+16/3, 17/1a, 19/2)
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+29.11.2004
+
+07.12.2004
 
 28.02.2006
 
@@ -343,11 +351,13 @@ légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a,
 14.05.2019
 31.08.2021
 22.06.2022
+01.11.2022
 
 04.09.2018
 27.03.2019
 14.05.2019
 31.08.2021
 01.07.2022
+01.11.2022
 
 Source SILGENEVE PUBLIC, 5
