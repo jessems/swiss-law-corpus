@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "910.11.6"
 title: "RÈGLEMENT fixant les conditions à l'octroi d'un soutien financier cantonal à une production laitière différenciée"
 lang: "fr"
-version: "2020-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/02072020-0956-4680-1234-252247318982/html"
+version: "2022-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/95bf4825-a5bf-4f84-8c33-37c88732ce0a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32724"
 format: "portal-html"
 ---
@@ -41,15 +41,15 @@ arrête
 
 <sup>1</sup> Le terme lait différencié désigne un lait produit dans une exploitation agricole respectant les conditions cumulatives suivantes : autonomie en fourrage grossier, consommation de fourrage produit localement et respect du bien-être animal.
 
-<sup>2</sup> Les termes exploitants, exploitations agricoles, communauté partielle d'exploitation, et communauté d'exploitation, s'entendent au sens de l'ordonnance fédérale du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation.
+<sup>2</sup> Les termes exploitants, exploitations agricoles, communauté partielle d'exploitation, et communauté d'exploitation, s'entendent au sens de l'ordonnance fédérale du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation[^5].
 
-<sup>3</sup> Le terme lait d'ensilage désigne le lait qui ne perçoit pas le supplément pour lait de non-ensilage, au sens de l'ordonnance fédérale du 25 juin 2008 sur le soutien du prix du lait[^5].
+<sup>3</sup> Le terme lait d'ensilage désigne le lait qui ne perçoit pas le supplément pour lait de non-ensilage, au sens de l'ordonnance fédérale du 25 juin 2008 sur le soutien du prix du lait[^6].
 
 <sup>4</sup> Le fourrage produit localement désigne le fourrage produit dans le canton de Vaud et dans une zone limitrophe.
 
 <sup>5</sup> La zone limitrophe désigne une zone limitrophe au canton de Vaud qui n'excède pas 15 km par la route depuis la frontière cantonale.
 
-<sup>6</sup> Les céréales fourragères d'origine locale s'entendent comme celles produites dans le canton de Vaud, étendu aux districts limitrophes du canton de Vaud, soit ceux des cantons de Neuchâtel, Berne, Fribourg, Valais et Genève.
+<sup>6</sup> Les céréales fourragères d'origine locale s'entendent comme celles produites dans le canton de Vaud, étendu aux districts limitrophes du canton de Vaud, soit ceux des cantons de Neuchâtel, Berne, Fribourg et Valais ainsi qu'aux communes limitrophes du canton de Genève.
 
 ###### Art. 3 Compétence
 
@@ -57,7 +57,7 @@ arrête
 
 ###### Art. 4 Bénéficiaires
 
-<sup>1</sup> Les exploitants des diverses formes d'exploitations agricoles reconnues par le service en charge de l'agriculture, et qui perçoivent des contributions au sens de l'ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (ordonnance sur les paiements directs, OPD)[^6], dont le domicile et le centre d'exploitation sont situés dans le canton de Vaud, peuvent solliciter l'octroi d'une aide individuelle.
+<sup>1</sup> Les exploitants des diverses formes d'exploitations agricoles reconnues par le service en charge de l'agriculture, et qui perçoivent des contributions au sens de l'ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (ordonnance sur les paiements directs, OPD)[^7], dont le domicile et le centre d'exploitation sont situés dans le canton de Vaud, peuvent solliciter l'octroi d'une aide individuelle.
 
 <sup>2</sup> Les exploitations d'estivage et la période d'estivage sont exclues du présent règlement.
 
@@ -75,7 +75,7 @@ arrête
 
 <sup>1</sup> L'aide est exclusivement allouée aux exploitations agricoles qui remplissent les conditions cumulatives suivantes :
 
-- a. les PER ou les exigences BIO de l'ordonnance sur les paiements directs[^6] sont respectées ;
+- a. les PER ou les exigences BIO de l'ordonnance sur les paiements directs[^7] sont respectées ;
 - b. les inscriptions aux programmes SST (système de stabulation particulièrement respectueux des animaux) ou SRPA (sortie régulière en plein air des animaux) (vaches laitières) et au programme "lait différencié" ont été réalisées auprès du service dans les délais ;
 - c. les exigences des programmes SST ou SRPA, ou d'un programme fédéral aux exigences plus élevées sont respectées pour l'ensemble des vaches laitières ;
 - d. 100 % de la production laitière est commercialisé en tant que lait d'ensilage, la quantité commercialisée par la vente directe ou dans la production fermière n'étant pas prise en compte ;
@@ -84,15 +84,15 @@ arrête
 
 <sup>2</sup> Les décisions d'octroi d'aides individuelles peuvent prévoir des conditions supplémentaires.
 
-###### Art. 8 Conditions relatives à l'alimentation[^7]
+###### Art. 8 Conditions relatives à l'alimentation[^8]
 
 <sup>1</sup> L'exploitant garantit que les animaux peuvent couvrir, par la pâture, au moins 25 % de la ration journalière en matière sèche durant les jours de sortie sur un pâturage.
 
-<sup>2</sup> Les fourrages de base, au sens de l'ordonnance sur les paiements directs[^6], sont produits à 100 % sur l'exploitation pour l'ensemble des bovins de l'exploitation et sont complétés, si nécessaire, par un achat de fourrage produit localement. L'achat de fourrage ne peut pas être réalisé hors de la Suisse.
+<sup>2</sup> Les fourrages de base, au sens de l'ordonnance sur les paiements directs[^7], sont produits à 100 % sur l'exploitation pour l'ensemble des bovins de l'exploitation et sont complétés, si nécessaire, par un achat de fourrage produit localement. L'achat de fourrage ne peut pas être réalisé hors de la Suisse.
 
 <sup>3</sup> Les sous-produits, tels que la pulpe de betteraves et les drêches de brasserie, sont considérés comme fourrage de base local lorsque la matière première est produite dans la zone limitrophe.
 
-<sup>4</sup> Le 100 % des céréales fourragères constituant les fourrages complémentaires (concentrés) des vaches laitières est d'origine locale. Le tourteau de soja et le gluten de maïs sont exclus de la ration complémentaire.
+<sup>4</sup> Le 100 % des céréales fourragères constituant les fourrages complémentaires (concentrés) des vaches laitières est d'origine locale. Le gluten de maïs est exclu de la ration complémentaire. Le tourteau de soja suisse ou certifié européen est autorisé comme complément.
 
 <sup>5</sup> La distribution d'aliments devant être déclarés comme génétiquement modifiés est interdite.
 
@@ -106,11 +106,11 @@ arrête
 
 <sup>3</sup> Le "Suisse-Bilanz" sert de référence pour le contrôle des achats de fourrages de base et complémentaires. Ces achats doivent être documentés par des bulletins de livraisons, des factures ou des attestations qui renseignent sur le contenu et la provenance des fourrages.
 
-###### Art. 10 Montant et modalités des versements[^8]
+###### Art. 10 Montant et modalités des versements[^9]
 
-<sup>1</sup> L'aide est octroyée pour les années 2020 à 2023.
+<sup>1</sup> L'aide est octroyée pour les années 2020 à 2025.
 
-<sup>2</sup> L'aide individuelle est allouée selon le calcul de l'effectif déterminant au sens de l'ordonnance sur les paiements directs[^6].
+<sup>2</sup> L'aide individuelle est allouée selon le calcul de l'effectif déterminant au sens de l'ordonnance sur les paiements directs[^7].
 
 <sup>3</sup> L'aide est allouée en principe comme suit :
 
@@ -135,15 +135,15 @@ arrête
 
 <sup>3</sup> Les contrôles sont en principe effectués en même temps que ceux prévus par les différentes législations ou par les programmes des labels.
 
-###### Art. 13 Sanctions administratives[^9]
+###### Art. 13 Sanctions administratives[^10]
 
 <sup>1</sup> En cas de non-respect des dispositions du présent règlement, le soutien accordé devra être remboursé.
 
-<sup>2</sup> Au surplus, en cas de non-respect des conditions des lettres d et f de l'article 7 du présent règlement, une sanction du double du montant octroyé devra être acquittée.
+<sup>2</sup> ...
 
-###### Art. 14 Disposition transitoire[^10]
+###### Art. 14 ...[^11]
 
-<sup>1</sup> Un délai de transition de deux ans, soit jusqu'au 31 décembre 2021, est prévu pour remplacer le gluten de maïs des rations de fourrages complémentaires.
+<sup>1</sup> ...
 
 ###### Art. 15 Exécution et entrée en vigueur
 
@@ -151,19 +151,21 @@ arrête
 
 <sup>2</sup> Le soutien financier pour l'année 2020 est versé pour l'année entière.
 
-###### Art. 16 Abrogation[^11]
+###### Art. 16 Abrogation[^12]
 
 <sup>1</sup> Le présent règlement, y compris le versement des aides financières, échoit le 31 décembre 2023.
+
+<sup>2</sup> La durée de validité du présent règlement est prolongée jusqu'au 31 décembre 2025.
 
 [^1]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
 [^2]: Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
 [^3]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^4]: Historique: Modif. 1 du 29.03.2023 (Modification Al. 6; entrée en vigueur au 01.11.2022; Introduction Art. 16, Al. 2; entrée en vigueur au 01.11.2022)
-[^5]: Ordonnance du 25.06.2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (RS 916.350.2)
-[^6]: Ordonnance du 23.10.2013 sur les paiements directs versés dans l’agriculture (RS 910.13)
-[^7]: Historique: Modif. 1 du 29.03.2023 (Modification Al. 4; entrée en vigueur au 01.11.2022; Introduction Art. 16, Al. 2; entrée en vigueur au 01.11.2022)
-[^8]: Historique: Modif. 1 du 29.03.2023 (Modification Al. 1; entrée en vigueur au 01.11.2022; Introduction Art. 16, Al. 2; entrée en vigueur au 01.11.2022)
-[^9]: Historique: Modif. 1 du 29.03.2023 (Abrogation Al. 2; entrée en vigueur au 01.11.2022; Introduction Art. 16, Al. 2; entrée en vigueur au 01.11.2022)
-[^10]: Historique: Modif. 1 du 29.03.2023 (Abrogation tArt; entrée en vigueur au 01.11.2022; Abrogation Al. 1; entrée en vigueur au 01.11.2022; Introduction Art. 16, Al. 2; entrée en vigueur au 01.11.2022)
-[^11]: Historique: Modif. 1 du 29.03.2023 (Introduction Al. 2; entrée en vigueur au 01.11.2022) / Modif. 2 du 09.12.2026 (Introduction Al. 3; entrée en vigueur au 09.12.2026)
-[^12]: Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation, RS 910.91
+[^4]: Historique: Modif. 1 du 29.03.2023 (Modification Al. 6; entrée en vigueur au 01.11.2022)
+[^5]: Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation, RS 910.91
+[^6]: Ordonnance du 25.06.2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (RS 916.350.2)
+[^7]: Ordonnance du 23.10.2013 sur les paiements directs versés dans l’agriculture (RS 910.13)
+[^8]: Historique: Modif. 1 du 29.03.2023 (Modification Al. 4; entrée en vigueur au 01.11.2022)
+[^9]: Historique: Modif. 1 du 29.03.2023 (Modification Al. 1; entrée en vigueur au 01.11.2022)
+[^10]: Historique: Modif. 1 du 29.03.2023 (Abrogation Al. 2; entrée en vigueur au 01.11.2022)
+[^11]: Historique: Modif. 1 du 29.03.2023 (Abrogation tArt; entrée en vigueur au 01.11.2022; Abrogation Al. 1; entrée en vigueur au 01.11.2022)
+[^12]: Historique: Modif. 1 du 29.03.2023 (Introduction Al. 2; entrée en vigueur au 01.11.2022) / Modif. 2 du 09.12.2026 (Introduction Al. 3; entrée en vigueur au 09.12.2026)
