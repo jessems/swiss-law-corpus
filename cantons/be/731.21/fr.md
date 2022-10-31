@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213581/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 concernant l’accord intercantonal sur les marchés publics (OAIMP)
-du 17.11.2021 (état au 01.02.2022)
+du 17.11.2021 (état au 01.11.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 8 de la loi du 8 juin 2021 concernant l'adhésion à l'accord intercanto nal sur les marchés publics (LAIMP)1),
@@ -52,8 +52,6 @@ Les collaborateurs et collaboratrices d’un adjudicateur et les tiers mandatés
 par ce dernier qui participent à une procédure d'adjudication sont tenus
 a
 
-1)
-
 de déclarer leurs activités accessoires, leurs autres mandats et les liens
 d’intérêts susceptibles de mener à un conflit d’intérêts lors de la procédure d'adjudication et
 
@@ -61,6 +59,7 @@ RSB 731.2
 RSB 731.2-1
 * Tableaux des modifications à la fin du document
 21-111
+1)
 2)
 
 731.21
@@ -82,12 +81,12 @@ s'adresser à un service indépendant de leur hiérarchie pour signaler des manq
 2
 
 Le service d'enregistrement des irrégularités traite les signalements d'irrégularités de manière confidentielle. Ces signalements ne doivent pas porter préjudice aux collaborateurs et collaboratrices qui les ont effectués.
-3
-
 Les communes ou d'autres adjudicateurs communaux peuvent renoncer à
 créer un service d'enregistrement des irrégularités au sens de l'alinéa 1. Dans
 ce cas, le préfet ou la préfète assume la fonction de service d'enregistrement
 des irrégularités.
+3
+
 4
 
 Le Contrôle des finances est, conformément à l'article 17a de la loi cantonale
@@ -116,10 +115,10 @@ RSB 622.1
 
 731.21
 
-2
-
 La peine conventionnelle n’a pas lieu d’être dans les situations visées aux
 lettres a et b, et elle est réduite de moitié dans la situation visée à la lettre c si
+2
+
 a
 
 l'adjudicataire a prévu dans le contrat conclu avec son sous-traitant ou
@@ -156,11 +155,10 @@ des justificatifs équivalents de l'Etat étranger où leur siège est établi.
 3
 L'adjudicateur peut demander d'autres justificatifs compte tenu du marché
 concret.
-4
-
 Les soumissionnaires peuvent demander au Bureau central de coordination
 des achats (BCCA) d’établir un certificat attestant qu’ils ont fourni les justificatifs requis à l’annexe 1. Ces justificatifs doivent être remis, et le certificat doit
 être établi, sous forme numérique. Celui-ci est valable jusqu'à la limite de validité de l'un des justificatifs conformément à l'annexe 1.
+4
 
 731.21
 
@@ -177,11 +175,11 @@ un dialogue.
 Le déroulement du dialogue, sa durée, les délais ainsi que les questions de
 l’indemnisation et de l’utilisation des droits de propriété intellectuelle sont réglés dans une convention. L’acceptation de la convention régissant le dialogue
 est une condition de participation au dialogue.
-3
-
 Durant le dialogue avec un soumissionnaire et après l’adjudication du marché, aucune information concernant les solutions ou les procédés proposés par
 les autres soumissionnaires ne peut être communiquée à ce dernier sans avoir
 obtenu le consentement écrit des soumissionnaires concernés.
+3
+
 Art. 9
 Questions sur les documents d'appel d'offres (art. 36 AIMP)
 1
@@ -200,11 +198,11 @@ al. 1, lit. h AIMP)
 1
 Les soumissionnaires n’ont droit à aucune indemnité pour leur participation à
 une procédure.
-2
-
 Lorsque l’adjudicateur exige des prestations préalables qui vont au-delà de la
 charge de travail habituelle, il indique dans les documents d’appel d’offres si, et
 le cas échéant comment, les soumissionnaires sont indemnisés pour ces prestations.
+2
+
 Art. 11
 Sous-traitants (art. 26 et 31 AIMP)
 1
@@ -222,10 +220,10 @@ que pour les sous-traitants, les justificatifs prévus à l'article 7 soient fou
 
 731.21
 
-3
-
 Les alinéas 1 et 2 s'appliquent aussi aux sous-traitants des sous-traitants,
 ainsi qu'à tous les sous-traitants suivants.
+3
+
 Art. 12
 
 Obligations en matière de documentation (art. 37, 38, 39, al. 4 et
@@ -253,10 +251,10 @@ Conclusion du contrat (art. 42 AIMP)
 1
 L’adjudicateur conclut le contrat par écrit. Il n'est pas exigé que le contrat
 conclu sous forme numérique porte une signature manuscrite ou électronique.
-2
-
 L’adjudicateur applique ses conditions générales, sauf si la nature du marché
 exige l’application de conditions contractuelles particulières.
+2
+
 3
 
 S'il n'a pas de conditions générales qui lui sont propres, il applique celles du
@@ -271,11 +269,10 @@ Débriefing (art. 51 AIMP)
 1
 Si un soumissionnaire non retenu le demande, l’adjudicateur procède avec lui
 à un entretien (débriefing).
-2
-
 Ce débriefing consiste en particulier à communiquer au soumissionnaire
 concerné les principales raisons pour lesquelles son offre a été écartée. Les
 règles de confidentialité définies à l’article 51, alinéa 4 AIMP doivent être ob servées.
+2
 
 731.21
 
@@ -350,11 +347,11 @@ L'invitation ou l'appel d'offres est rédigé dans la langue de la procédure.
 
 Si l'arrondissement administratif de Biel/Bienne est concerné, l'invitation ou
 l'appel d'offres est rédigé dans les deux langues officielles.
-3
-
 Dans une procédure ouverte ou sélective, l'adjudicateur joint à l'appel d'offres
 un résumé dans l'autre langue officielle qui contient au minimum les indications
 prévues à l'article 48, alinéa 4 AIMP.
+3
+
 Art. 19
 Langue de l'offre
 1
@@ -364,10 +361,9 @@ L'offre ou la demande de participation à une procédure sélective doit être r
 Les annexes peuvent être fournies en allemand, en français ou en anglais.
 Les justificatifs peuvent être remis en allemand, en français, en italien ou en
 anglais.
-3
-
 L'invitation ou l'appel d'offres peut prévoir une réglementation différente pour
 la langue de l'offre ou des annexes.
+3
 
 5 Surveillance et exécution
 Art. 20
@@ -427,6 +423,13 @@ Les organes prévus dans l'ordonnance du 5 novembre 2014 sur l'organisation
 des marchés publics (OOMP)1) et les adjudicateurs exécutent la législation sur
 les marchés publics.
 
+5a Application de l'AIMP en tant que droit cantonal ayant le rang
+de loi *
+Art. 21a *
+1
+L’AIMP s’applique par analogie en tant que droit cantonal ayant le rang de loi
+conformément à l’article 4 LAIMP.
+
 6 Dispositions transitoires et dispositions finales
 Art. 22
 
@@ -435,41 +438,40 @@ l'article 4
 1
 Les adjudicateurs cantonaux créent le service d'enregistrement des irrégularités prévu à l'article 4 dans un délai d'une année après l'entrée en vigueur de la
 présente ordonnance.
+Art. 22a * Droit applicable
+1
+L’article 64, alinéa 1 AIMP s’applique.
 Art. 23
 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
-b
-c
+
+1)
+2)
 
 ordonnance du 22 février 1995 fixant les émoluments de l'administration
 cantonale (ordonnance sur les émoluments; OEmo) 2),
-ordonnance du 5 novembre 2014 sur l'organisation des marchés publics
-(OOMP)3),
-ordonnance du 10 septembre 1997 sur l'offre de transports publics
-(OOT)4).
-
-Art. 24
-Abrogation d'un acte législatif
-1
-L'ordonnance du 16 octobre 2002 sur les marchés publics (OCMP) 5) est abrogée.
-1)
-2)
-3)
-4)
-5)
-
 RSB 731.22
 RSB 154.21
-RSB 731.22
-RSB 762.412
-RSB 731.21
 
 9
 
 731.21
 
+b
+
+ordonnance du 5 novembre 2014 sur l'organisation des marchés publics
+(OOMP)2),
+ordonnance du 10 septembre 1997 sur l'offre de transports publics
+(OOT)3).
+
+c
+
+Art. 24
+Abrogation d'un acte législatif
+1
+L'ordonnance du 16 octobre 2002 sur les marchés publics (OCMP) 4) est abrogée.
 Art. 25
 Entrée en vigueur
 1
@@ -530,29 +532,21 @@ conformité à la
 CCT a été
 prouvée».
 
-Date de l'offre
-
-b. Soumissionnaires assujettis à d’autres
-CCT/CTT
-
-Pas d’infraction connue à
-la CCT/au
-CCT constatée, ou seulement des infractions mineures
-
-1 an
-
+2)
+3)
+4)
 5)
 
+RSB 731.22
+RSB 762.412
+RSB 731.21
 RSB 731.2; 1er février 2022
 
 Forme du jus- Ancienneté
 tificatif
 maximale du
 justificatif
-
-Attestations
-des commissions paritaires professionnelles
-compétentes
+Date de l'offre
 
 731.21
 N°
@@ -572,6 +566,17 @@ tificatif
 maximale du
 justificatif
 
+b. Soumissionnaires assujettis à d’autres
+CCT/CTT
+
+Pas d’infraction connue à
+la CCT/au
+CCT constatée, ou seulement des infractions mineures
+
+Attestations
+des commissions paritaires professionnelles
+compétentes
+
 c. Soumissionnaires non assujettis à un/e
 CTT/CCT
 
@@ -589,6 +594,8 @@ Date de l'offre
 spontanée sur
 le formulaire
 du BCCA
+
+1 an
 
 2
 
@@ -633,23 +640,6 @@ l’entreprise et
 compétentes
 pour la TVA
 
-4
-
-Stabilité finan- Tous les soucière
-missionnaires
-
-Pas de procédure de saisie
-ou de faillite
-en cours ; pas
-d’actes de défaut de biens
-non encore
-prescrits
-
-Extrait du registre des
-poursuites
-
-1 an
-
 11
 
 731.21
@@ -658,9 +648,9 @@ N°
 
 Objet du justificatif
 
-5
+4
 
-6
+5
 
 1)
 
@@ -677,6 +667,19 @@ Forme du jus- Ancienneté
 tificatif
 maximale du
 justificatif
+
+Stabilité finan- Tous les soucière
+missionnaires
+
+Pas de procédure de saisie
+ou de faillite
+en cours ; pas
+d’actes de défaut de biens
+non encore
+prescrits
+
+Extrait du registre des
+poursuites
 
 Travail au noir Tous les soumissionnaires
 
@@ -704,31 +707,28 @@ force d’exclusion des marchés publics
 selon l’article
 13 LTN.
 
+1 an
+
+731.21
+
+12
+
+N°
+
+Objet du justificatif
+
+Soumissionnaires tenus
+de fournir le
+justificatif
+
+Contenu du
+justificatif
+
+6
+
 Egalité salariale entre
 femmes et
 hommes
-
-L'égalité salariale est garantie. Pour
-une analyse
-de l'égalité salariale avec la
-méthode "Logib", la différence de salaire inexpliquée ne peut
-dépasser 5%.
-
-1. Analyse de
-l’égalité des
-salaires
-conformément
-aux articles
-13a ss LEg et
-2. Justificatif
-de vérification
-de l’analyse si
-cette vérification est nécessaire en vertu
-de l’article 13d
-LEg ou 3. Attestation de
-contrôle d’un
-organe de
-l’Etat conformément à l’article 13b LEg.
 
 a. Employeurs
 ayant l’obligation d’effectuer
@@ -744,33 +744,29 @@ l’égalité entre
 femmes et
 hommes (loi
 sur l’égalité,
-LEg)2)
+LEg)1)
 
-Conformément
-à l'article 13a,
-alinéas 2 et 3
-LEg ou à l'article 13b, lettre
-c LEg
-
-731.21
-N°
-
-7
-
-12
-Objet du justificatif
-
-Soumissionnaires tenus
-de fournir le
-justificatif
-
-Contenu du
-justificatif
-
-Forme du jus- Ancienneté
-tificatif
-maximale du
-justificatif
+L'égalité sala- 1. Analyse de
+riale est gal’égalité des
+rantie. Une
+salaires
+analyse de
+conformément
+l'égalité salaaux articles
+riale, réalisée 13a ss LEg et
+avec l'outil
+2. Justificatif
+d'analyse
+de vérification
+standard de la de l’analyse si
+Confédération cette vérifica«Logib», doit
+tion est nécesmontrer que le saire en vertu
+seuil de toléde l’article 13d
+rance n'est
+LEg ou 3. Atpas dépassé. * testation de
+contrôle d’un
+organe de
+l’Etat conformément à l’article 13b LEg.
 
 b. Autres soumissionnaires
 
@@ -796,15 +792,28 @@ spontanée sur
 le formulaire
 du BCCA
 
+7
+
 Berne, le 17 novembre 2021
 
-2)
+1)
 
 RS 151.1
+
+Forme du jus- Ancienneté
+tificatif
+maximale du
+justificatif
 
 Au nom du Conseil-exécutif,
 la présidente: Simon
 le chancelier: Auer
+
+Conformément
+à l'article 13a,
+alinéas 2 et 3
+LEg ou à l'article 13b, lettre
+c LEg
 
 13
 
@@ -813,9 +822,17 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 17.11.2021
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 
 Entrée en vigueur
 01.02.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 
 Elément
 
@@ -824,10 +841,24 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre 5a
+Art. 21a
+Art. 22a
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contenu du justificatif"
 
 première version
+introduit
+introduit
+introduit
+modifié
 
 21-111
+22-085
+22-085
+22-085
+22-085
 
 731.21
 
@@ -839,16 +870,38 @@ Elément
 Décision
 
 Texte législatif
+Titre 5a
+Art. 21a
+Art. 22a
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contenu du justificatif"
 
 17.11.2021
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 
 Entrée en vigueur
 01.02.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+introduit
+introduit
+modifié
 
 21-111
+22-085
+22-085
+22-085
+22-085
