@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221409/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -94,16 +94,12 @@ Il communique régulièrement par le biais d'informations les indications
 relatives aux assurances sociales et privées.
 CHAPITRE III : Postes dans l'administration cantonale
 SECTION 1 : Création et repourvoiement
-Création et
-repourvoiement
-de postes
+Décision
 
-Art. 8 1 Dans le cadre du budget accepté par le Parlement, le Gouvernement
-décide de la création de nouveaux postes, temporaires ou fixes, et du
-repourvoiement des postes vacants.
-2 Pour les postes financés par des tiers, le Gouvernement peut déléguer cette
+Art. 830) Dans le cadre du budget accepté par le Parlement, le chef du
+département concerné décide de la création de nouveaux postes, temporaires
+ou fixes, et du repourvoiement des postes vacants.
 
-compétence au chef du département concerné.
 Allocation de
 ressources
 supplémentaires
@@ -111,31 +107,22 @@ supplémentaires
 Art. 9 1 Chaque chef de département est compétent pour autoriser
 annuellement l'attribution de ressources supplémentaires au sein de son
 département et ce, indépendamment du profil du poste.
+2 Les ressources disponibles pour chaque département sont définies chaque
+
+année par le Gouvernement, à hauteur maximum de 2 % des effectifs totaux
+inscrits au budget du département de l'année concernée.
 
 2
 
 173.111
 
-2 Les ressources disponibles pour chaque département sont définies chaque
-
-année par le Gouvernement, à hauteur maximum de 2 % des effectifs totaux
-inscrits au budget du département de l'année concernée.
 SECTION 2 : Remplacements
 Remplacements
-a) de courte
-durée
 
-Art. 10 Le Service des ressources humaines décide du remplacement
-immédiat, jusqu’à six mois au maximum, de personnes malades, accidentées
-ou absentes pour d'autres motifs, dont l’absence prévisible est d'au moins un
-mois.
-
-b) de longue
-durée
-
-Art. 11 Le chef du département concerné décide du remplacement des
-personnes malades, accidentées ou absentes pour d'autres motifs, pour une
-durée effective ou prévisible supérieure à six mois.
+Art. 1030) Le Service des ressources humaines décide du remplacement
+immédiat des personnes malades, accidentées ou absentes pour d'autres
+motifs, dont l’absence prévisible est d'au moins un mois.
+Art. 1131)
 SECTION 3 : Demande de personnel et autorités d'engagement
 
 Demande de
@@ -145,32 +132,28 @@ Art. 12 1 Pour chaque repourvoiement, remplacement ou création de poste,
 une demande de personnel est déposée auprès du Service des ressources
 humaines; elle est accompagnée si nécessaire d'une description de poste et
 d'un projet de mise au concours.
-2
+2 Le Service des ressources humaines est responsable de la planification et
 
-Le Service des ressources humaines propose au Gouvernement le
-calendrier annuel de traitement des dossiers.
+du traitement des procédures de recrutement, en collaboration avec les unités
+administratives concernées.30)
 Autorités
 d'engagement
 
-Art. 13 1 Le Gouvernement engage les employés de l'administration
-cantonale dont le poste est colloqué en classe 16 ou dans une classe
-supérieure de l'échelle des traitements, sur proposition de l’unité
-administrative concernée et du Service des ressources humaines.
+Art. 13 1 En cas de création de poste ou de repourvoiement d'un poste
+vacant, le Gouvernement engage les employés de l'administration cantonale
+dont le poste est colloqué en classe 20 ou dans une classe supérieure de
+l'échelle des traitements, sur proposition de l’unité administrative concernée et
+du Service des ressources humaines.30)
 2 Le chef du département concerné engage les employés de l'administration
 
-cantonale dont le poste est colloqué jusqu'à la classe 15 de l'échelle des
+cantonale dont le poste est colloqué jusqu'à la classe 19 de l'échelle des
 traitements, sur proposition de l’unité administrative concernée et du Service
-des ressources humaines.
+des ressources humaines.30)
 3 Le
 
 Service des ressources humaines, en accord avec le chef de l'unité
 administrative concernée, engage le personnel temporaire jusqu'à une durée
 maximale d'une année.
-
-3
-
-173.111
-
 SECTION 4 : Procédure de recrutement
 Mise au
 concours
@@ -178,6 +161,11 @@ a) Formes
 
 Art. 14 1 Le Service des ressources humaines publie les mises au concours
 publiques dans le Journal officiel et sur le site Internet de l'Etat.
+
+3
+
+173.111
+
 2 En fonction de la nature du poste à repourvoir et de la situation du marché
 
 du travail, il peut étendre la publication à d’autres journaux ou à des revues
@@ -219,16 +207,15 @@ services
 
 Art. 16 1 Le Service des ressources humaines recueille les postulations et
 gère la procédure de recrutement sur le plan administratif.
-
-4
-
-173.111
-
 2 Il
 
 peut déléguer ces tâches à l'unité administrative concernée pour des
 emplois rémunérés à l'heure et dans des cas particuliers.
-3 Les candidatures peuvent être envoyées par courrier postal ou électronique.
+3 Les candidatures sont, en principe, envoyées par voie électronique.30)
+
+4
+
+173.111
 
 Examen des
 candidatures
@@ -268,13 +255,18 @@ d'engagement
 
 Art. 20 1 L'autorité d'engagement informe le Service des ressources
 humaines du candidat engagé.
-2 Le Service des ressources humaines adresse le contrat d'engagement à la
+2
 
-personne retenue. Il informe par écrit les candidats non retenus.
-3 Dans les cas où le Service des ressources humaines a délégué ces tâches à
+Le Service des ressources humaines établit, signe et adresse le contrat
+d'engagement à la personne retenue. Il informe, en principe par voie
+électronique, les candidats non retenus.30)
+3 Les dossiers de postulation des candidats non retenus sont détruits à l'issue
+
+de la procédure de recrutement.30)
+4 Dans les cas où le Service des ressources humaines a délégué ces tâches à
 
 l'unité administrative concernée, cette dernière informe les candidats non
-retenus.
+retenus et procède à l'élimination du dossier.32)
 
 5
 
@@ -448,16 +440,17 @@ Art. 3123) Le Service de l'enseignement et le Service de la formation
 postobligatoire peuvent procéder à une évaluation complémentaire des
 candidatures.
 
-8
-
-173.111
-
 Proposition
 d'engagement
 
 Art. 32 1 A l’issue de la procédure d'évaluation des candidatures pour
 l'enseignement de la scolarité obligatoire, la commission d’école adresse une
 proposition motivée d'engagement au Service de l'enseignement. 23)
+
+8
+
+173.111
+
 1bis
 
 Pour les enseignants de la pédagogie spécialisée et les autres postes
@@ -500,12 +493,13 @@ Art. 34 1 Le supérieur hiérarchique a notamment les tâches suivantes :
 a) il établit une description pour chaque poste de son unité, conformément
 aux directives du Service des ressources humaines;
 b) il donne aux employés les instructions utiles à l'exercice de leurs tâches;
-9
-
-173.111
 c) il s'assure du respect des dispositions légales et réglementaires, ainsi que
 de ses instructions;
 d) il soutient et motive les employés dans l'accomplissement de leurs tâches;
+
+9
+
+173.111
 e) il contrôle l'exécution du travail;
 f) il procède aux entretiens de développement et d'évaluation des employés;
 g) il veille à l'accueil des nouveaux employés;
@@ -556,16 +550,15 @@ matière informatique.
 2 Il les informe des principaux droits et devoirs de l'employé et leur précise le
 
 programme de formation en relation avec leur fonction.
-
-10
-
-173.111
-
 3
 
 Les correspondants en matière de ressources humaines donnent les
 informations complémentaires et s'assurent de la bonne intégration des
 nouveaux employés.
+10
+
+173.111
+
 b) Dans les
 écoles
 
@@ -615,15 +608,15 @@ présentes dispositions.
 3 L’employé est notamment tenu :
 
 a) de signer la charte informatique de l'Etat;
-
-11
-
-173.111
 b) de respecter en tout temps les normes de sécurité édictées par le Service
 de l'informatique;
 c) de s'abstenir de tout acte mettant en péril la sécurité ou le bon
 fonctionnement des systèmes ou des réseaux de télécommunication de
 l'Etat;
+
+11
+
+173.111
 d) de veiller à protéger les informations professionnelles et les données
 internes de l'Etat de toutes divulgations ou fuites;
 e) de s'abstenir de consulter, de télécharger, d'enregistrer et de diffuser des
@@ -665,15 +658,15 @@ Art. 44 1 L'employé accomplit en principe son temps de travail quotidien entre
 d'interventions devant se dérouler en dehors de l'horaire normal ou en cas de
 demande expresse du supérieur hiérarchique. L’article 60, alinéa 2, est
 réservé.
+3 Restent
+
+réservés les cas dans lesquels les employés sont soumis à des
+obligations d'horaires particuliers.
 
 12
 
 173.111
 
-3 Restent
-
-réservés les cas dans lesquels les employés sont soumis à des
-obligations d'horaires particuliers.
 Heures flexibles
 
 Art. 45 1 Pour les employés non soumis à un horaire particulier, le travail du
@@ -727,6 +720,7 @@ vaut pour une année.
 
 Le traitement de l'employé est réduit dans les mêmes proportions. Cette
 réduction est prélevée sur le treizième salaire.
+
 13
 
 173.111
@@ -1221,6 +1215,7 @@ Art. 82 1 Les employés, hormis les employés de l'Office des sports, qui
 participent à titre de moniteurs ou de personnes d'encadrement pour des
 activités soutenues par cet office, peuvent bénéficier d'un congé payé d'une
 durée maximale de cinq jours ouvrables par année civile.
+
 21
 
 173.111
@@ -2393,14 +2388,15 @@ sur la qualité de ses prestations, sur son comportement et sur ses aptitudes,
 ou une attestation de travail portant uniquement sur la nature et la durée des
 rapports de service.
 
-42
-
-173.111
-
 Requête
 
 Art. 151 1 Les employés de l'administration cantonale adressent leur requête
 au Service des ressources humaines.
+
+42
+
+173.111
+
 2 Les enseignants adressent leur demande de certificat à la direction de leur
 
 cercle scolaire ou de la division du Service de la formation postobligatoire.
@@ -2439,11 +2435,6 @@ ainsi qu'en cas de mutation.
 
 qui souhaitent changer d'orientation professionnelle ou dont le poste est
 supprimé en vue de leur attribuer un nouveau poste.
-
-43
-
-173.111
-
 Mutation
 a) dans
 l'administration
@@ -2452,6 +2443,11 @@ Art. 154 1 En cas de mutation pour cause de suppression de poste, le dossier
 de candidature de l'employé concerné est automatiquement proposé, avec
 son accord, comme candidat à un poste ouvert pour lequel il satisfait aux
 exigences.
+
+43
+
+173.111
+
 2
 
 Si le nouveau poste est de niveau équivalent et que son attribution
@@ -2495,15 +2491,8 @@ pour les employés de l'administration cantonale, au Service des
 ressources humaines;
 b)
 pour les magistrats, au Parlement;
-23)
-c)
-pour les enseignants en fonction de leur niveau d'enseignement, au
+c)23) pour les enseignants en fonction de leur niveau d'enseignement, au
 Service de l’enseignement ou au Service de la formation postobligatoire.
-
-44
-
-173.111
-
 Modalités
 relatives à la fin
 des rapports de
@@ -2515,12 +2504,15 @@ Service de l'informatique, prend toutes les mesures utiles, notamment en ce
 qui concerne :
 a) l'accès à la messagerie informatique de l'intéressé ou à tout autre outil
 professionnel, le blocage ou la déviation de ces derniers;
+
+44
+
+173.111
 b) l'accès téléphonique de l'intéressé, le blocage ou la déviation de cet
 accès;
 c) la restitution des clés par l'intéressé;
 d) les modalités de libération du poste de travail et de la récupération des
 affaires personnelles par l'intéressé.
-
 Entretien de
 départ
 
@@ -2566,11 +2558,6 @@ du titulaire est d'au moins 30 jours civils et correspond au moins à un taux
 d'activité de 50 %. Une indemnité de suppléance est versée dès le 1er jour de
 suppléance, pour chaque mois entier ou entamé où la suppléance a été
 exercée.
-
-45
-
-173.111
-
 3 Lorsque la suppléance fait partie des attributions de l'intéressé, en qualité de
 
 remplaçant ou d'adjoint, l'indemnité de suppléance est versée dès le 1 er jour
@@ -2582,6 +2569,10 @@ L'indemnité de suppléance est fixée par le Service des ressources
 humaines. Elle correspond à la différence, calculée sur la base de l'annuité 5,
 entre la classe de traitement du suppléant et la classe de traitement de la
 personne remplacée. L'indemnité est versée trimestriellement.
+45
+
+173.111
+
 CHAPITRE IX : Application de la loi
 SECTION 1 : Autorité de conciliation
 Président
@@ -2617,10 +2608,6 @@ Secrétariat
 Art. 165 Le secrétariat de l'autorité de conciliation est assuré par le Service
 des ressources humaines.
 
-46
-
-173.111
-
 Objets soumis à
 l'autorité
 
@@ -2637,6 +2624,11 @@ exécutoire et ne peut plus être contestée ultérieurement.
 
 être adressée à l'autorité de conciliation tant que la prétention n'est pas
 prescrite.
+
+46
+
+173.111
+
 4 La procédure d'opposition est exclue.
 
 Composition de
@@ -2676,10 +2668,6 @@ Frais et dépens
 Art. 171 1 La procédure devant l'autorité de conciliation est gratuite.
 2 L'autorité de conciliation n'alloue pas de dépens.
 
-47
-
-173.111
-
 SECTION 2 : Réseau en matière de ressources humaines
 Principe
 
@@ -2695,6 +2683,11 @@ législation soient appliquées de manière uniforme.
 
 Il organise des rencontres régulières afin de faciliter la coordination des
 activités en matière de ressources humaines et de politique du personnel.
+
+47
+
+173.111
+
 Correspondants
 RH
 
@@ -2728,11 +2721,6 @@ personnel de l'Etat, le Service des ressources humaines peut, avec l'accord
 du chef du département auquel il est rattaché ou sur demande de ce dernier,
 procéder aux investigations nécessaires. Le chef du département concerné
 est informé.
-
-48
-
-173.111
-
 2 Le Gouvernement peut mandater le Service des ressources humaines, un
 
 autre service ou un tiers afin d'effectuer une enquête ou un audit au sein
@@ -2749,6 +2737,11 @@ mois de décembre, une contribution facultative annuelle de 25 francs pour les
 employés en fonction à ce moment-là qui exercent une activité à plus de
 50 %. Ce montant est reversé à la coordination des syndicats de la fonction
 publique.
+
+48
+
+173.111
+
 2 L'employé qui entend refuser de verser la contribution remplit une formule
 
 établie par le Service des ressources humaines, au plus tard jusqu'à la fin du
@@ -2778,11 +2771,6 @@ b) par conversion en espèces.
 solde éventuel du compte épargne-temps est converti en espèces et est versé
 à l'employé, conformément à l'article 177c, alinéa 2. Il en va de même
 lorsqu'un employé quitte l'administration ou qu'il est muté.
-
-49
-
-173.111
-
 b) Par la prise de
 congés
 
@@ -2802,13 +2790,18 @@ c) En espèces
 
 Art. 177c20) 1 A la demande de l’employé, le compte épargne-temps peut
 être, en tout ou en partie, compensé en espèces.
+
+49
+
+173.111
+
 2
 
 La compensation en espèces est calculée en prenant la moyenne des
 salaires de l’employé qui ont été affectés au compte épargne-temps. Lorsque
 le compte épargne-temps a été alimenté par l’affectation d’une gratification, la
 valeur de cette gratification est calculée selon sa valeur en espèces au sens
-de l’article 17, alinéa 2, du décret sur les traitements du personnel de l’Etat 21);
+de l’article 17, alinéa 2, du décret sur les traitements du personnel de l’Etat21);
 elle est payée en priorité.
 d) Remplacement
 
@@ -2836,11 +2829,6 @@ Articles 179 à 195
 Abrogés
 Article 196
 …11)
-
-50
-
-173.111
-
 Article 199
 Abrogé
 Article 204
@@ -2851,6 +2839,11 @@ Articles 210 à 212
 Abrogés
 CHAPITRE VI du Titre cinquième (art. 213)
 Abrogés
+
+50
+
+173.111
+
 Modification de
 l’ordonnance sur
 les conditions
@@ -2878,11 +2871,6 @@ SECTION 4 (art. 13 à 18)
 Abrogés
 SECTION 5 (art. 19 à 22)
 Abrogés
-
-51
-
-173.111
-
 Articles 23 à 25
 Abrogés
 Article 26
@@ -2893,6 +2881,11 @@ Article 29
 …11)
 Article 30
 …11)
+
+51
+
+173.111
+
 Article 32
 Abrogé
 Article 34
@@ -2909,26 +2902,16 @@ Clause
 abrogatoire
 
 Art. 180 Sont abrogés :
-1.
-2.
-3.
-4.
-
 l’ordonnance du 5 juillet 2011 relative à l’autorité de conciliation en
 matière de personnel de l’Etat;
-l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
+2. l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
 naissance ou d'adoption d'un enfant;
-l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
+3. l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
 les fonctions accessoires autorisées du personnel de l'Etat;
-la directive du 9 février 1999 relative aux congés payés octroyés aux
+4. la directive du 9 février 1999 relative aux congés payés octroyés aux
 magistrats, fonctionnaires et employés assumant une charge publique
 autre que celle de parlementaire fédéral ou cantonal;
-52
-
-173.111
-5.
-
-l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
+5. l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
 travail de nuit et le travail accompli hors des jours ouvrables par le
 personnel de l’Etat;
 6. l'ordonnance du 1er février 1994 sur les mutations d’agents de
@@ -2942,6 +2925,11 @@ et de perfectionnement professionnels du personnel de l'Etat;
 création de postes dans l'administration cantonale;
 10. l’ordonnance du 13 septembre 2011 concernant la contribution facultative
 à la coordination des syndicats de la fonction publique;
+1.
+
+52
+
+173.111
 11. l'ordonnance du 1er septembre 1981 portant délégation des compétences
 gouvernementales en matière de démission au chef du Service du
 personnel;
@@ -2965,19 +2953,11 @@ Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
 1)
-2)
 
 RSJU 173.11
 RSJU 172.111
-
-53
-
-173.111
-
-3)
-
-RSJU 173.51
-RSJU 410.252.5
+3) RSJU 173.51
+4) RSJU 410.252.5
 5) RSJU 555.1
 6) RSJU 173.461.111
 7) RSJU 186.1
@@ -2991,7 +2971,14 @@ vigueur depuis le 1er janvier 2014. Nouvelle teneur selon le ch. I de l'ordonnan
 11 novembre 2014, en vigueur depuis le 1er janvier 2015
 13) Introduit par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
-14) Nouvelle teneur selon l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements
+2)
+
+53
+
+173.111
+14)
+
+Nouvelle teneur selon l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements
 du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 15) Abrogé par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
@@ -3010,12 +2997,17 @@ le 15 juillet 2019
 15 juillet 2019
 24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
 25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
-26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin
+26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1er juin
 2021
-27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1er juin 2021
+27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin 2021
 28) Nouvelle teneur selon le ch. I de l'ordonnance du 10 mai 2022, en vigueur depuis le
 1er août 2022
 29) Introduit par le ch. I de l'ordonnance du 10 mai 2022, en vigueur depuis le 1er août 2022
-4)
+30) Nouvelle teneur selon le ch. I de l'ordonnance du 15 mars 2022, en vigueur depuis le
+1er novembre 2022
+31) Abrogé par le ch. I de l'ordonnance du 15 mars 2022, en vigueur depuis le 1er novembre
+2022
+32) Introduit par le ch. I de l'ordonnance du 15 mars 2022, en vigueur depuis le 1er novembre
+2022
 
 54
