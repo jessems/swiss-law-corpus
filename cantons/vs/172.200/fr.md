@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/2829/show_as_json"
+version: "2022-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur le personnel de l'Etat du Valais
 
 (OcPers)
 
-du 22.06.2011 (état 01.09.2020)
+du 22.06.2011 (état 01.11.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -316,6 +316,12 @@ ordonne:
 
 <sup>3</sup> Le Conseil d’Etat arrête, par voie de règlements et/ou de directives les dispositions régissant l’utilisation des moyens informatiques et de la téléphonie, notamment les conditions d’utilisation et les mesures de surveillance.
 
+###### Art. 29a \* Cadeaux ou autres avantages
+
+<sup>1</sup> L'acceptation de cadeaux ou d'autres avantages de faible importance n'est pas considérée comme l'acceptation d'un cadeau ou d'un avantage au sens de la loi. Sont considérés comme des cadeaux ou des avantages de faible valeur les cadeaux de courtoisie dont la valeur marchande totale n'excède pas 200 francs.
+
+<sup>2</sup> Le Conseil d'Etat arrête les dispositions nécessaires par le biais de directives.
+
 ###### Art. 30 Activité accessoire
 
 <sup>1</sup> Les activités accessoires qui manifestement ne présentent aucun caractère préjudiciable à la bonne exécution des tâches liées à la fonction sont soumises à autorisation du chef de service.
@@ -384,6 +390,14 @@ ordonne:
 <sup>4</sup> Les frais d’assistance sont mis, par décision de l’autorité d’engagement, totalement ou partiellement à la charge de l’employé si celui-ci est reconnu coupable, pour autant qu’il ait violé intentionnellement ou par négligence grave ses devoirs de service.
 
 <sup>5</sup> Le Conseil d’Etat arrête, par voie de directive ou de décision, les dispositions nécessaires.
+
+###### Art. 34a \* Signalement des irrégularités et dysfonctionnements
+
+<sup>1</sup> Les employés signalent à l’instance de lanceur d’alerte de l’Etat du Valais les irrégularités et dysfonctionnements dont ils ont eu connaissance dans l’exercice de leur fonction. Les indications de tiers ne doivent être signalées que s'il existe des preuves suffisantes ou si les faits sont allégués avec vraisemblance.
+
+<sup>2</sup> L’instance de lanceur d’alerte de l’Etat du Valais établit les faits et prend les mesures nécessaires. Elle garantit notamment l'anonymat des employés.
+
+<sup>3</sup> Nul ne doit subir un désavantage sur le plan professionnel pour avoir, de bonne foi, annoncé une irrégularité.
 
 ###### Art. 35 Protection de la santé et sécurité
 
@@ -573,6 +587,8 @@ RCV BO/Abl. 26/2011
 | 18.12.2019 | 01.01.2020 | Art. 44 al. 3 | modifié | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 44a | introduit | RO/AGS 2020-011 |
 | 18.12.2019 | 01.09.2020 | Art. 45a | introduit | RO/AGS 2020-011 |
+| 26.10.2022 | 01.11.2022 | Art. 29a | introduit | RO/AGS 2022-078 |
+| 26.10.2022 | 01.11.2022 | Art. 34a | introduit | RO/AGS 2022-078 |
 
 # Tableau des modifications par disposition
 
@@ -597,6 +613,7 @@ RCV BO/Abl. 26/2011
 | Art. 24 al. 2, b) | 18.12.2019 | 01.01.2020 | abrogé | RO/AGS 2020-011 |
 | Art. 24 al. 3 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 24a | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
+| Art. 29a | 26.10.2022 | 01.11.2022 | introduit | RO/AGS 2022-078 |
 | Art. 31a | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
 | Art. 32 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 32 al. 1, b) | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
@@ -607,6 +624,7 @@ RCV BO/Abl. 26/2011
 | Art. 33 al. 2<sup>bis</sup> | 21.02.2018 | 01.05.2018 | introduit | BO/Abl. 11/2018 |
 | Art. 33 al. 3 | 21.02.2018 | 01.05.2018 | modifié | BO/Abl. 11/2018 |
 | Art. 33 al. 4 | 21.02.2018 | 01.05.2018 | abrogé | BO/Abl. 11/2018 |
+| Art. 34a | 26.10.2022 | 01.11.2022 | introduit | RO/AGS 2022-078 |
 | Art. 36 | 18.12.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-011 |
 | Art. 36 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 36 al. 2 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |

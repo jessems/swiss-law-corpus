@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/2829/show_as_json"
+version: "2022-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Personal des Staates Wallis
 
 (kVPers)
 
-vom 22.06.2011 (Stand 01.09.2020)
+vom 22.06.2011 (Stand 01.11.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -316,6 +316,12 @@ verordnet:
 
 <sup>3</sup> Der Staatsrat beschliesst auf dem Reglementsweg und/oder mittels Weisungen die Bestimmungen über die Benutzung der Informatikmittel und der Telefonie, insbesondere die Benutzungsbedingungen und die Überwachungsmassnahmen.
 
+###### Art. 29a \* Geschenke oder andere Vorteile
+
+<sup>1</sup> Die Annahme von geringfügigen Geschenken und sonstigen Vorteilen gilt nicht als Geschenk- bzw. Vorteilsannahme im Sinne des Gesetzes. Als geringfügige Geschenke oder Vorteile gelten Höflichkeitsgeschenke, deren Marktwert gesamthaft CHF 200 Franken nicht übersteigt.
+
+<sup>2</sup> Der Staatsrat beschliesst mittels Richtlinien die notwendigen Bestimmungen.
+
 ###### Art. 30 Nebenbeschäftigung
 
 <sup>1</sup> Nebenbeschäftigungen, welche die einwandfreie Ausübung der beruflichen Aufgaben offensichtlich nicht beeinträchtigen, müssen vom Dienstchef bewilligt werden.
@@ -384,6 +390,14 @@ verordnet:
 <sup>4</sup> Durch Entscheid der Anstellungsbehörde gehen die Kosten des Rechtsbeistandes ganz oder teilweise zu Lasten des Angestellten, wenn dieser schuldig gesprochen wird und sofern er seine Dienstpflichten vorsätzlich oder grob fahrlässig verletzt hat.
 
 <sup>5</sup> Der Staatsrat beschliesst mittels Weisungen oder Entscheid die notwendigen Bestimmungen.
+
+###### Art. 34a \* Meldung von Unregelmässigkeiten und Missständen
+
+<sup>1</sup> Die Angestellten melden der Whistleblowingstelle des Staates Wallis die Unregelmässigkeiten und Missstände, von denen sie bei der Ausübung ihrer Funktion Kenntnis erhalten haben. Hinweise von Dritten müssen nur dann gemeldet werden, wenn ausreischende Beweise vorliegen oder der Sachverhalt glauhaft dargelegt wurde.
+
+<sup>2</sup> Die Whistleblowingstelle des Staates Wallis ermittelt den Sachverhalt und trifft die erforderlichen Massnahmen. Insbesondere stellt sie die Anonymität der Angestellten sicher.
+
+<sup>3</sup> Niemand darf beruflich benachteiligt werden, weil er in gutem Glauben eine Unregelmässigkeit gemeldet hat.
 
 ###### Art. 35 Schutz der Gesundheit und Sicherheit
 
@@ -573,6 +587,8 @@ CSW BO/Abl. 26/2011
 | 18.12.2019 | 01.01.2020 | Art. 44 Abs. 3 | geändert | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 44a | eingefügt | RO/AGS 2020-011 |
 | 18.12.2019 | 01.09.2020 | Art. 45a | eingefügt | RO/AGS 2020-011 |
+| 26.10.2022 | 01.11.2022 | Art. 29a | eingefügt | RO/AGS 2022-078 |
+| 26.10.2022 | 01.11.2022 | Art. 34a | eingefügt | RO/AGS 2022-078 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -597,6 +613,7 @@ CSW BO/Abl. 26/2011
 | Art. 24 Abs. 2, b) | 18.12.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-011 |
 | Art. 24 Abs. 3 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 24a | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-011 |
+| Art. 29a | 26.10.2022 | 01.11.2022 | eingefügt | RO/AGS 2022-078 |
 | Art. 31a | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 32 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 32 Abs. 1, b) | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
@@ -607,6 +624,7 @@ CSW BO/Abl. 26/2011
 | Art. 33 Abs. 2<sup>bis</sup> | 21.02.2018 | 01.05.2018 | eingefügt | BO/Abl. 11/2018 |
 | Art. 33 Abs. 3 | 21.02.2018 | 01.05.2018 | geändert | BO/Abl. 11/2018 |
 | Art. 33 Abs. 4 | 21.02.2018 | 01.05.2018 | aufgehoben | BO/Abl. 11/2018 |
+| Art. 34a | 26.10.2022 | 01.11.2022 | eingefügt | RO/AGS 2022-078 |
 | Art. 36 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
 | Art. 36 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 36 Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
