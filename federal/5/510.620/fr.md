@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20220801-fr-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20221101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> août 2022)
+du 21 mai 2008 (Etat le 1<sup>er</sup> novembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -588,7 +588,7 @@ Annexe 1
 
 # Catalogue des géodonnées de base relevant du droit fédéral
 
-| Désignation | Base légale | Service compétent (RS *510.62*, art. 8, al. 1) [Service spécialisé de la Confédération] | Géodonnées <br>de référence | Cadastre RDPPF | Niveau d'autorisation d'accès | Service de télé-chargement | Identificateur |
+| Désignation | Base légale | Service compétent (RS *510.62*, art. 8, al. 1) [Service spécialisé de la Confédération] | Géodonnées de référence | Cadastre RDPPF | Niveau d'autorisation d'accès | Service de télé-chargement | Identificateur |
 |---|---|---|---|---|---|---|---|
 | Convention pour la protection du patrimoine mondial culturel et naturel (UNESCO sites naturels) | RS *0.451.41* | OFEV |  |  | A | X | 1 |
 | Convention relative aux zones humides d’importance internationale, particulièrement comme habitats des oiseaux d’eau (Convention de Ramsar) | RS *0.451.45* | OFEV |  |  | A | X | 2 |
@@ -730,7 +730,6 @@ Annexe 1
 | Terrains en pente | RS *910.1* art. 178, al. 5 RS *910.13* art. 43 et 45 | OFAG |  |  | A | X | 152 |
 | Surfaces agricoles cultivées | RS *910.1*, art. 178, al. 5 RS *910.13*, art. 38, 45, 55, 56, 58 à 60, 63, 64, 113, annexe 1 à 4 RS *910.91*, art. 6, 9, 13, 14, 16, 24 | Cantons [OFAG] |  |  | A | X | 153 |
 | Surveillance du territoire, organismes nuisibles particulièrement dangereux | RS *916.20* art. 18 | Cantons <br>[OFAG, OFEV] |  |  | A | X | 154 |
-| Épizooties soumises à annonce obligatoire | RS *916.401* art. 65 | OSAV[^31] |  |  | A |  | 155 |
 | Limites forestières statiques | RS *921.0* art. 10, al. 2, et 13 RS *921.01*, art. 12*a* | Cantons [OFEV] |  | X | A | X | 157 |
 | Distances par rapport à la forêt | RS *921.0* art. 17 | Cantons [OFEV] |  | X | A | X | 159 |
 | Réserves forestières | RS *921.0* art. 20, al. 4 RS *921.01* art. 41 | Cantons [OFEV] |  | X | A | X | 160 |
@@ -752,7 +751,7 @@ Annexe 1
 | Convention pour la protection du patrimoine mondial culturel et naturel (UNESCO sites culturels) | RS 0.451.41 | OFC |  |  | A | X | 179 |
 | Atlas statistique de la Suisse | RS *510.62* art. 22 ss. RS *510.626* art. 23 | OFS |  |  | A |  | 180 |
 | Répertoire officiel des localités avec le code postal et le périmètre | RS *510.625* art. 24 | swisstopo |  |  | A | X | 181 |
-| Banque de données du radon | RS *814.501* art. 162[^32] | Cantons [OFSP] |  |  | B |  | 182 |
+| Banque de données du radon | RS *814.501* art. 162[^31] | Cantons [OFSP] |  |  | B |  | 182 |
 | Sécurité de l’approvisionnement en électricité: Zones de desserte | RS *734.7* art. 5, al. 1 | Cantons [ElCom] |  |  | A | X | 183 |
 | Itinéraires cantonaux pour convois exceptionnels | RS *741.11* art. 78 ss. | Cantons [OFROU] |  |  | A | X | 184 |
 | Défrichement et compensation du défrichement | RS *921.0* art. 5, 7 RS*921.01* art. 7, 8 | Cantons [OFEV] |  |  | A |  | 185 |
@@ -763,8 +762,8 @@ Annexe 1
 | Espace réservé aux eaux | RS *814.20* art. 36*a* RS *814.201* art. 41*a,* 41*b* | Cantons [OFEV] |  | X | A | X | 190 |
 | Planification de la revitalisation des eaux | RS *814.20* art. 38*a* RS *814.201* art. 41*d* | Cantons [OFEV] |  |  | A | X | 191 |
 | Planification et rapport de l’assainissement des centrales hydroélectriques | RS *814.20* art. 83*b* RS *814.201* art. 41*f*, 42*b* RS *923.01* art. 9*b* | Cantons [OFEV] |  |  | A |  | 192 |
-| Barrages sous surveillance de la Confédération | RS *721.101*art. 2, 3 al. 2, 22, 24 RS *721.101.1*art. 29[^33] | OFEN |  |  | A | X | 193 |
-| Barrages sous surveillance des cantons | RS *721.101*art. 2, 23, 24[^34] | Cantons [OFEN] |  |  | A | X | 194 |
+| Barrages sous surveillance de la Confédération | RS *721.101*art. 2, 3 al. 2, 22, 24 RS *721.101.1*art. 29[^32] | OFEN |  |  | A | X | 193 |
+| Barrages sous surveillance des cantons | RS *721.101*art. 2, 23, 24[^33] | Cantons [OFEN] |  |  | A | X | 194 |
 | Zones de tranquillité pour la faune sauvage (y compris réseau d’itinéraires) | RS *922.01* art. 4<sup>ter</sup> | Cantons [OFEV] |  |  | A | X | 195 |
 | Répertoire officiel des rues | RS *510.625* art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Répertoire officiel des adresses de bâtiments | RS *510.625* art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -806,7 +805,7 @@ Annexe 2
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^35]
+…[^34]
 
 [^1]: RS 510.62
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
@@ -838,8 +837,7 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^28]: Introduit par l’annexe ch. 2 de l’O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO 2009 4723).
 [^29]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
 [^30]: [RO 1999 689, 2009 5981, art. 26, let. c].
-[^31]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^32]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^31]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^32]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^33]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^34]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^35]: Les mod. peuvent être consultées au RO 2008 2809.
+[^34]: Les mod. peuvent être consultées au RO 2008 2809.
