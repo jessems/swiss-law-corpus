@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordonnance du DFI du 27 mai 2020 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20220401-fr-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20221101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires génétiquement modifiées
 
 (ODAlGM)
 
-du 27 mai 2020 (Etat le 1<sup>er</sup> avril 2022)
+du 27 mai 2020 (État le 1<sup>er</sup> novembre 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -276,26 +276,46 @@ Aucune autorisation de l’OSAV n’est requise pour la mise sur le marché en S
 
 | Produit OGM | Prescriptions à respecter |
 |---|---|
-| 4-alpha-D-glucane alpha-maltohydrolase <br>(EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Saccharomyces cerevisiae* (souche LALL-MA) |
-| 4 alpha-D-glucane glucanohydrolase <br>(EC 3.2.1.1)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche NBA) |
-| Alpha-acétolactate décarboxylase <br>(EC 4.1.1.5) <br>*Enzyme alimentaire utilisée pour <br>la distillation de boissons alcooliques <br>et le brassage* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis* <br>(souche NZYM‑JB) |
-| Bêta-D-glucose : oxygène 1-oxydoréductase (EC 1.1.3.4)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑KP) |
-| Bêta-D-glucose : oxygène 1-oxydoréductase (EC 1.1.3.4)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche ZGL) |
-| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans <br>la production de boissons alcooliques à base de céréales**, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae* <br>(souche NZYM‑FB) |
+| 1,4 alpha-D-glucane glucanohydrolase (EC 3.2.1.1)<br>*Enzyme alimentaire utilisée**dans la transformation**de la fécule, dans**la production**de boissons alcooliques à base de céréales, dans le brassage**de boissons**à base de céréales et dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-AC) |
+| 1,4 alpha-D-glucane glucanohydrolase (EC 3.2.1.1)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule, dans**la production**de boissons alcooliques à base de céréales, dans le brassage**de boissons**à base de céréales et dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-BC) |
+| 4-alpha-D-glucane alpha-maltohydrolase <br>(EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Saccharomyces cerevisiae* (souche LALL-MA) |
+| 4 alpha-D-glucane glucanohydrolase <br>(EC 3.2.1.1)<br>*Enzyme alimentaire utilisée dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche NBA) |
+| Alpha-acétolactate décarboxylase <br>(EC 4.1.1.5) <br>*Enzyme alimentaire utilisée pour**<br>la distillation de boissons alcooliques**<br>et le brassage* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis* <br>(souche NZYM‑JB) |
+| Asparaginase (EC 3.5.1.1)<br>*Enzyme alimentaire utilisée dans**des processus de**boulangerie et dans**la fabrication**de produits à base de pommes de terre* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche AGN) |
+| Bêta-D-glucose : oxygène 1-oxydoréductase (EC 1.1.3.4)<br>*Enzyme alimentaire utilisée dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑KP) |
+| Bêta-D-glucose : oxygène 1-oxydoréductase (EC 1.1.3.4)<br>*Enzyme alimentaire utilisée dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche ZGL) |
+| Bêta-galactosidase (EC 3.2.1.23)<br>*Enzyme alimentaire utilisée dans**la trans**formation**du lait et des produits laitiers* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-BT) |
+| Bêta-galactosidase (EC 3.2.1.23)<br>*Enzyme alimentaire utilisée dans les**denrées**alimentaires contenant du lactose* | Produite par le micro-organisme génétiquement modifié *Kluyveromyces lactis* <br>(souche KLA) |
+| Bêta-galactosidase (EC 3.2.1.23)<br>*Enzyme alimentaire utilisée dans les**denrées**alimentaires contenant du lactose* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche TOL) |
+| Carboxypeptidase D (EC 3.4.16.6)<br>*Enzyme alimentaire utilisée dans**la transformation**de protéines, dans**le brassage**et dans des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM-MK) |
+| Chymonsine (EC 3.4.23.4)<br>*Enzyme alimentaire utilisée dans la**trans**formation**du lait et des produits laitiers* | Produite par le micro-organisme génétiquement modifié *Kluyveromyces lactis* <br>(souche CIN) |
+| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans**<br>la production de boissons alcooliques à base de céréales**, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae* <br>(souche NZYM‑FB) |
 | Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule de denrées alimentaires contenant des céréales, dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis* <br>(souche NZYM‑CE) |
-| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule de denrées alimentaires contenant des céréales, dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae <br>*(souche NZYM‑FA) |
-| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée pour le brassage<br>et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* (souche XEA) |
-| Glucane 1,4‐alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>la**transformation**de la fécule dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtil**is* (souche NZYM-OC) |
-| Glucane 1,4‐alpha‐maltohydrolase <br>(EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>la**transformation**de la fécule dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche NZYM-SO) |
-| Glucane 1,4‐alpha‐maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>la**transformation**de la fécule dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche ROM) |
+| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule de denrées alimentaires contenant des céréales, dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM‑FA) |
+| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée pour le brassage**<br>et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* (souche XEA) |
+| Endo-1,4 alpha-xynalase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule, dans**la production**de boissons alcooliques à base de céréales, dans le brassage**de boissons**à base de céréales et dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche XYL) |
+| Glucane 1,4‐alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**<br>la**transformation**de la fécule dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche NZYM-OC) |
+| Glucane 1,4‐alpha‐maltohydrolase <br>(EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**<br>la**transformation**de la fécule dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche NZYM-SO) |
+| Glucane 1,4‐alpha‐maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**<br>la**transformation**de la fécule dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche ROM) |
+| Glucane 1,4-alpha-glucosidase (EC 3.2.1.3)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule, dans**la production**de boissons alcooliques à base de céréales, dans le brassage**de boissons**à base de céréales et dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche NZYM-BE) |
+| Glucane -1,4-alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule, dans**le brassage et**dans des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-FR) |
+| Glucane -1,4-alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule, dans**le brassage et**dans des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-CY) |
+| Glucane -1,4-alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule, dans**le brassage et**dans des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-SD) |
+| Glucane -1,4alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule et dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* <br>(souche MAM) |
+| Glutaminase (EC 3.5.1.2)<br>*Enzyme alimentaire utilisée dans**la transformation**de protéines et dans**des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-JQ) |
+| Leucyl-aminopeptidase (EC 3.4.11.1)<br>*Enzyme alimentaire utilisée dans**la transformation**de protéines, dans**le brassage**et dans des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM-BU) |
+| Peroxidase (EC 1.11.1.7)<br>*Enzyme alimentaire utilisée dans**la transformation**de lactosérum* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche MOX) |
 | Produits OGM qui correspondent à la définition de l’art. 31, al. 4, ODAlOUs <br>et qui peuvent être mis sur le marché en vertu du règlement (CE) 2015/2283[^9] | Les prescriptions découlant des décisions d’exécution et des notifications doivent être respectées. La personne figurant dans la décision d’exécution ou la notification, à qui la décision ou la notification est destinée, est considérée comme le titulaire de l’autorisation. Le produit cité ne peut être mis sur le marché que par cette personne ou, avec son accord, par d’autres personnes. |
 | Phospholipase A2 (EC 3.1.1.43)<br>*Enzyme alimentaire utilisée dans la transformation des œufs et des huiles et graisses végétales crues ainsi que dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche PLA-54). |
 | Phospholipase C (EC 3.1.4.3)<br>*Enzyme alimentaire utilisée dans la transformation d’huiles et de graisses* | Produite par le micro-organisme génétiquement modifié *Komagataella phaffii* <br>(souche PRF) |
-| Protéase à sérine (trypsine) (EC 3.4.21.4)<br>*Enzyme alimentaire utilisée dans la transformation d’aliments d’origine <br>animale et végétale contenant des protéines* | Produite par le micro-organisme génétiquement modifié *Fusarium venenatum* <br>(souche NZYM‑FG) |
+| Protéase à sérine (trypsine) (EC 3.4.21.4)<br>*Enzyme alimentaire utilisée dans la transformation d’aliments d’origine**<br>animale et végétale contenant des protéines* | Produite par le micro-organisme génétiquement modifié *Fusarium venenatum* <br>(souche NZYM‑FG) |
+| Pullulanase (EC 3.2.1.41)<br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule et dans**le brassage* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-LU) |
+| Subtilisine (EC 3.4.21.62)<br>*Enzyme alimentaire utilisée dans**la transformation**de protéines, dans**le brassage**et dans des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-CB) |
 | Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée pour l’hydrolyse des graisses dans le brassage de boissons à base de céréales et dans des processus de boulangerie, ainsi que pour la transformation d’huiles et de graisses.* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑AL) |
-| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée pour l’hydrolyse des graisses de denrées alimentaires <br>contenant des céréales dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑LH) |
+| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée pour l’hydrolyse des graisses de denrées alimentaires**<br>contenant des céréales dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑LH) |
 | Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée dans la transformation d’œufs, d’huiles et de graisses* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑FL) |
-| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche LFS) |
+| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée dans**<br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche LFS) |
+| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée dans des**processus**de boulangerie et dans la**trans**formation**de protéines, d’œufs, d’ovoproduits et de**produits**à base de viande* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM-PH) |
 
 [^1]: RS 817.02
 [^2]: RS 814.911

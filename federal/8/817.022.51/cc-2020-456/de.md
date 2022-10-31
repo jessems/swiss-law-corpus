@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Verordnung des EDI vom 27. Mai 2020 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20220401-de-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20221101/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20221101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über gentechnisch veränderte Lebensmittel
 
 (VGVL)
 
-vom 27. Mai 2020 (Stand am 1. April 2022)
+vom 27. Mai 2020 (Stand am 1. November 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -275,26 +275,46 @@ Anhang 3
 
 | GVO-Erzeugnis | Einzuhaltende Vorschriften |
 |---|---|
+| 1,4-alpha-D-Glucan Glucanohydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-AC). |
+| 1,4-alpha-D-Glucan Glucanohydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-BC). |
 | 4-alpha-D-Glukan alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Saccharomyces cerevisiae*(Stamm LALL-MA). |
-| 4-alpha-D-Glukan Glukanhydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm NBA). |
+| 4-alpha-D-Glukan Glukanhydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm NBA). |
 | Alpha-Acetolactate Decarboxylase (EC 4.1.1.5)<br>*Lebensmittelenzym zur Verwendung bei der Destillation von alkoholischen Getränken und beim Brauen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis*(Stamm NZYM-JB). |
-| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-KP). |
-| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger <br>*(Stamm ZGL). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von <br>alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae* <br>(Stamm NZYM-FB). |
+| Asparaginase (EC 3.5.1.1)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen**und bei der**Herstellung**von Kartoffelprodukten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm AGN). |
+| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-KP). |
+| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm ZGL). |
+| Beta-Galactosidase (EC 3.2.1.23)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Milch und**Milcherzeug**nissen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-BT). |
+| Beta-Galactosidase (EC 3.2.1.23)<br>*Lebensmittelenzym zur Verwendung**bei Lebensmitteln**mit Laktose.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Kluyveromyces lactis* <br>(Stamm KLA). |
+| Beta-Galactosidase (EC 3.2.1.23)<br>*Lebensmittelenzym zur Verwendung**bei Lebensmitteln**mit Laktose.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm TOL). |
+| Carboxypeptidase D (EC 3.4.16.6)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei**Backverarbeitungs**prozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-MK). |
+| Chymosin (EC 3.4.23.4)<br>*Lebensmittelenzym zur Verwendung bei der Herstellung von Milch und Milcherzeugnissen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Kluyveromyces lactis*<br>(Stamm CIN). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**<br>alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae* <br>(Stamm NZYM-FB). |
 | Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis* (Stamm NZYM-CE). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-FA). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger <br>*(Stamm XEA). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm NZYM-OC). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm NZYM-SO). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm ROM). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-FA). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm XEA). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm XYL). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑**<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm NZYM-OC). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑**<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm NZYM-SO). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑**<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm ROM). |
+| Glukan-1,4-alpha-Glucosidase (EC 3.2.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken, beim Brauen von**Getränken**auf Getreidebasis und bei**Back**verarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm NZYM-BE). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-FR). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-CY). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-SD). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung und bei**Backverarbei**tungsprozesse**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis* <br>(Stamm MAM). |
+| Glutaminase (EC 3.5.1.2)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen und bei Backverarbeitungsprozessen* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-JQ). |
 | GVO-Erzeugnisse, die der Definition nach <br>Artikel 31 Absatz 4 LGV entsprechen und die nach der Verordnung (EG) 2015/2283[^9] <br>in Verkehr gebracht werden dürfen. | Die Vorschriften gemäss den einzelnen Durchführungsbeschlüssen und Meldungen sind einzuhalten. Die im Durchführungsbeschluss oder in der Meldung genannte Person, an die sich der Beschluss oder die Meldung richtet, gilt als Bewilligungsinhaberin oder -inhaber. Das genannte Produkt darf nur durch diese Person oder mit deren Einverständnis durch andere Personen in Verkehr gebracht werden. |
-| Phospholipase A2 (EC 3.1.1.43)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern und rohen Pflanzenölen und -fetten sowie bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch <br>veränderten Mikroorganismus *Aspergillus <br>niger* (Stamm PLA-54). |
+| Leucyl Aminopeptidase (EC 3.4.11.1)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei**Backverarbeitungs**prozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-BU). |
+| Peroxidase (EC 1.11.1.7)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Molke.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm MOX). |
+| Phospholipase A2 (EC 3.1.1.43)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern und rohen Pflanzenölen und -fetten sowie bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch <br>veränderten Mikroorganismus *Aspergillus**<br>niger* (Stamm PLA-54). |
 | Phospholipase C (EC 3.1.4.3)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Komagataella phaffii*(Stamm PRF). |
-| Serinprotease (Trypsin) (EC 3.4.21.4)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von proteinhaltigen Lebens**‑<br>mitteln tierischen und pflanzlichen Ursprungs.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Fusarium venenatum*(Stamm NZYM-FG). |
-| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse beim Brauen von Getränken <br>auf Getreidebasis und bei Backverarbeitungsprozessen, sowie bei der Verarbeitung von Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-AL). |
-| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse von getreidehaltigen Lebens**-<br>mitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-LH). |
-| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern, Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-FL). |
-| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei <br>Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger <br>*(Stamm LFS). |
+| Pullulanase (EC 3.2.1.41)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung und beim Brauen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-LU). |
+| Serinprotease (Trypsin) (EC 3.4.21.4)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von proteinhaltigen Lebens**‑**<br>mitteln tierischen und pflanzlichen Ursprungs.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Fusarium venenatum*(Stamm NZYM-FG). |
+| Subtilisin (EC 3.4.21.62)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei**Backverarbeitungs**prozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-CB). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse beim Brauen von Getränken**<br>auf Getreidebasis und bei Backverarbeitungsprozessen, sowie bei der Verarbeitung von Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-AL). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse von getreidehaltigen Lebens**-**<br>mitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-LH). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern, Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-FL). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei**<br>Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm LFS). |
+| Triacylglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen, bei der Verarbeitung von Proteinen und bei der Verarbeitung von Eiern und Eierprodukten sowie Fleischerzeugnissen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-PH). |
 
 [^1]: SR 817.02
 [^2]: SR 814.911
