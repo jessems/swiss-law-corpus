@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.200"
 title: "Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.200/versions/2464/show_as_json"
+version: "2022-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.200/versions/3244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1731"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zum Bundesgesetz über die Krankenversicherung
 
 (KVGG)
 
-Vom 15.12.2015 (Stand 01.01.2018)
+Vom 15.12.2015 (Stand 01.11.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>2</sup> Für die Prämienverbilligung werden die Beiträge des Bundes gemäss Art. 66 KVG und ein vom Grossen Rat festgelegter Kantonsbeitrag eingesetzt.
 
-<sup>3</sup> Der Grosse Rat bestimmt durch Dekret jährlich im letzten Quartal des dem Antragsjahr vorangehenden Kalenderjahres über die Höhe des Kantonsbeitrags.
+<sup>3</sup> Der Grosse Rat bestimmt jährlich durch Dekret im zweiten Quartal des Antragsjahrs die Höhe des Kantonsbeitrags. \*
 
 <sup>4</sup> Die Höhe des Kantonsbeitrags orientiert sich an den folgenden Faktoren:
 
@@ -306,7 +306,8 @@ beschliesst:
 - a) reine Schuldnerinnen und Schuldner,
 - b) Kinder und Jugendliche,
 - c) junge Erwachsene bis 31. Dezember des Jahres, in dem das 19. Altersjahr vollendet wird,
-- d) Versicherte, die Ergänzungsleistungen zur AHV/IV oder Sozialhilfe beziehen.
+- d) \* Versicherte, die Ergänzungsleistungen zur AHV/IV oder Sozialhilfe beziehen,
+- e) \* Versicherte, gegen die ein oder mehrere Verlustscheine für nicht bezahlte Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung eines Krankenversicherers vorliegen.
 
 <sup>2</sup> Zur Bestimmung der Personen gemäss Absatz 1 lit. d kann die SVA Aargau anhand der AHV-Versichertennummer einen Abgleich zwischen den von der Betreibung betroffenen versicherten Personen und den im System der SVA Aargau erfassten Personen, die Ergänzungsleistungen oder Sozialhilfe beziehen, vornehmen.
 
@@ -428,7 +429,7 @@ beschliesst:
 
 ###### § 37 Rückerstattung
 
-<sup>1</sup> Zu Unrecht bezogene Prämienverbilligungen sind zurückzuerstatten. Die SVA Aargau macht die Rückforderung geltend. Es werden Verzugszinsen verlangt.
+<sup>1</sup> Die SVA Aargau hat Leistungen gemäss diesem Gesetz, die zu Unrecht ausgerichtet wurden, vom Krankenversicherer zurückzufordern, dem sie ausbezahlt wurden. Die direkte Geltendmachung des Anspruchs bei der versicherten Person durch die SVA Aargau bleibt vorbehalten. Es werden Verzugszinsen verlangt. \*
 
 <sup>2</sup> Die Rückforderung verjährt innert eines Jahres vom Zeitpunkt an gerechnet, in dem die SVA Aargau vom Sachverhalt Kenntnis erhalten hat, spätestens fünf Jahre nach Auszahlung.
 
@@ -501,13 +502,21 @@ Ommerli
 | 15.12.2015 | 01.07.2016 | Erlass | Erstfassung | 2016/3-14 |
 | 15.12.2015 | 01.01.2018 | § 28 Abs. 1 | geändert | 2016/3-14 |
 | 15.12.2015 | 01.01.2018 | § 43 Abs. 1 | geändert | 2016/3-14 |
+| 06.09.2022 | 01.11.2022 | § 4 Abs. 3 | geändert | 2022/15-06 |
+| 06.09.2022 | 01.11.2022 | § 25 Abs. 1, lit. d) | geändert | 2022/15-06 |
+| 06.09.2022 | 01.11.2022 | § 25 Abs. 1, lit. e) | eingefügt | 2022/15-06 |
+| 06.09.2022 | 01.11.2022 | § 37 Abs. 1 | geändert | 2022/15-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.12.2015 | 01.07.2016 | Erstfassung | 2016/3-14 |
+| § 4 Abs. 3 | 06.09.2022 | 01.11.2022 | geändert | 2022/15-06 |
+| § 25 Abs. 1, lit. d) | 06.09.2022 | 01.11.2022 | geändert | 2022/15-06 |
+| § 25 Abs. 1, lit. e) | 06.09.2022 | 01.11.2022 | eingefügt | 2022/15-06 |
 | § 28 Abs. 1 | 15.12.2015 | 01.01.2018 | geändert | 2016/3-14 |
+| § 37 Abs. 1 | 06.09.2022 | 01.11.2022 | geändert | 2022/15-06 |
 | § 43 Abs. 1 | 15.12.2015 | 01.01.2018 | geändert | 2016/3-14 |
 
 [^1]: SR 832.10
