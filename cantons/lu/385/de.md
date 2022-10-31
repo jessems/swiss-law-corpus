@@ -3,212 +3,111 @@ jurisdiction: "LU"
 number: "385"
 title: "Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/54220/de"
+version: "2022-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/385/versions/3966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10191"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 385
-Vollzugsverordnung
-zum Bundesgesetz über die
-Wehrpflichtersatzabgabe
-vom 30. Oktober 2007 (Stand 1. Juni 2013)
+385
+
+Vollzugsverordnung<br>zum Bundesgesetz über die Wehrpflichtersatzabgabe
+
+vom 30.10.2007 (Stand 01.11.2022)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 22 Absatz 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe
-vom 12. Juni 19591,
+
+gestützt auf Artikel 22 Absatz 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe vom 12. Juni 1959[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-1 Zuständigkeiten
-§ 1
+# 1 Zuständigkeiten
 
-Dienststelle Militär, Zivilschutz und Justizvollzug
-Die Dienststelle Militär, Zivilschutz und Justizvollzug ist die zuständige kantonale Behörde gemäss Bundesgesetz über die Wehrpflichtersatzabgabe (WPEG), insbesondere
-für die Veranlagung und die Erhebung dieser Abgabe.
-1
+###### § 1 Dienststelle Militär, Zivilschutz und Justizvollzug
 
-§ 2*
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist die zuständige kantonale Behörde gemäss Bundesgesetz über die Wehrpflichtersatzabgabe (WPEG), insbesondere für die Veranlagung und die Erhebung dieser Abgabe.
 
-Kantonsgericht
-Rekurskommission im Sinn von Artikel 22 Absatz 3 WPEG ist das Kantonsgericht des
-Kantons Luzern.
-1
+###### § 2 \* Kantonsgericht
 
-1
+<sup>1</sup> Rekursinstanz im Sinn von Artikel 22 Absatz 3 WPEG ist das Kantonsgericht des Kantons Luzern. \*
 
-*
+###### § 3 Amtshilfe
 
-SR 661. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Die für die Steuerveranlagung zuständige Behörde meldet der Dienststelle Militär, Zivilschutz und Justizvollzug von jedem im Kanton Luzern wohnhaften Ersatzpflichtigen
+
+- a. die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile aufgrund der Veranlagung zur direkten Bundessteuer oder, wenn keine solche vorliegt, zur Staatssteuer,
+- b. das Ergebnis von Revisionen für die direkte Bundessteuer oder die Staatssteuer,
+- c. die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundessteuer oder die Staatssteuer.
+
+<sup>2</sup> Sie meldet die erforderlichen Veranlagungsgrundlagen mit dem ihr von der Dienststelle Militär, Zivilschutz und Justizvollzug für jeden Ersatzpflichtigen zugestellten Veranlagungsformular oder durch elektronischen Datenaustausch. \*
+
+<sup>3</sup> Im Übrigen richtet sich die Amtshilfe der mit dem Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe betrauten Behörden nach Artikel 24 WPEG.
+
+###### § 4 \* Strafverfolgung und gerichtliche Beurteilung
+
+<sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinn von Artikel 44 Absatz 2 WPEG ist die Staatsanwaltschaft.
+
+<sup>2</sup> Strafverfügungen der Dienststelle Militär, Zivilschutz und Justizvollzug im Sinn von Artikel 44 Absatz 4 WPEG werden durch das örtlich zuständige Bezirksgericht gerichtlich beurteilt.
+
+# 2 Stundung und Erlass \*
+
+###### § 5 \* …
+
+###### § 5a \* \*
+
+<sup>1</sup> Entscheide in Anwendung von Artikel 37 WPEG können innert 30 Tagen seit Zustellung mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht die Ermessenskontrolle zu. \*
+
+<sup>2</sup> … \*
+
+# 3 Schlussbestimmungen
+
+###### § 6 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über den Militärpflichtersatz vom 17. März 1980[^2] wird aufgehoben.
+
+###### § 7 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
 
 G 2007 318
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 385
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 30.10.2007 | 01.01.2008 | Erstfassung | G 2007 318 |
+| § 2 | 30.04.2013 | 01.06.2013 | geändert | G 2013 187 |
+| § 2 Abs. 1 | 27.09.2022 | 01.11.2022 | geändert | G 2022-053 |
+| § 3 Abs. 2 | 27.09.2022 | 01.11.2022 | geändert | G 2022-053 |
+| § 4 | 14.12.2010 | 01.01.2011 | geändert | G 2010 358 |
+| Titel 2 | 28.11.2008 | 01.01.2009 | geändert | G 2008 425 |
+| Titel 2 | 27.09.2022 | 01.11.2022 | geändert | G 2022-053 |
+| § 5 | 27.09.2022 | 01.11.2022 | aufgehoben | G 2022-053 |
+| § 5a | 28.11.2008 | 01.01.2009 | eingefügt | G 2008 425 |
+| § 5a | 27.09.2022 | 01.11.2022 | Titel geändert | G 2022-053 |
+| § 5a Abs. 1 | 27.09.2022 | 01.11.2022 | geändert | G 2022-053 |
+| § 5a Abs. 2 | 30.04.2013 | 01.06.2013 | geändert | G 2013 187 |
+| § 5a Abs. 2 | 27.09.2022 | 01.11.2022 | aufgehoben | G 2022-053 |
 
-§ 3
+# Änderungstabelle - nach Beschlussdatum
 
-Amtshilfe
-Die für die Steuerveranlagung zuständige Behörde meldet der Dienststelle Militär, Zivilschutz und Justizvollzug von jedem im Kanton Luzern wohnhaften Ersatzpflichtigen
-a.
-die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile
-aufgrund der Veranlagung zur direkten Bundessteuer oder, wenn keine solche vorliegt, zur Staatssteuer,
-b.
-das Ergebnis von Revisionen für die direkte Bundessteuer oder die Staatssteuer,
-c.
-die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundessteuer oder die Staatssteuer.
-2
-Sie meldet die erforderlichen Veranlagungsgrundlagen mit dem ihr von der Dienststelle
-Militär, Zivilschutz und Justizvollzug für jeden Ersatzpflichtigen zugestellten Veranlagungsformular, mittels vergleichbarer Hilfsblätter oder durch elektronischen Datenaustausch.
-1
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 30.10.2007 | 01.01.2008 | Erlass | Erstfassung | G 2007 318 |
+| 28.11.2008 | 01.01.2009 | Titel 2 | geändert | G 2008 425 |
+| 28.11.2008 | 01.01.2009 | § 5a | eingefügt | G 2008 425 |
+| 14.12.2010 | 01.01.2011 | § 4 | geändert | G 2010 358 |
+| 30.04.2013 | 01.06.2013 | § 2 | geändert | G 2013 187 |
+| 30.04.2013 | 01.06.2013 | § 5a Abs. 2 | geändert | G 2013 187 |
+| 27.09.2022 | 01.11.2022 | § 2 Abs. 1 | geändert | G 2022-053 |
+| 27.09.2022 | 01.11.2022 | § 3 Abs. 2 | geändert | G 2022-053 |
+| 27.09.2022 | 01.11.2022 | Titel 2 | geändert | G 2022-053 |
+| 27.09.2022 | 01.11.2022 | § 5 | aufgehoben | G 2022-053 |
+| 27.09.2022 | 01.11.2022 | § 5a | Titel geändert | G 2022-053 |
+| 27.09.2022 | 01.11.2022 | § 5a Abs. 1 | geändert | G 2022-053 |
+| 27.09.2022 | 01.11.2022 | § 5a Abs. 2 | aufgehoben | G 2022-053 |
 
-3
-
-Im Übrigen richtet sich die Amtshilfe der mit dem Vollzug des Bundesgesetzes über die
-Wehrpflichtersatzabgabe betrauten Behörden nach Artikel 24 WPEG.
-
-§ 4*
-
-Strafverfolgung und gerichtliche Beurteilung
-Ordentliche Strafverfolgungsbehörde im Sinn von Artikel 44 Absatz 2 WPEG ist die
-Staatsanwaltschaft.
-1
-
-2
-
-Strafverfügungen der Dienststelle Militär, Zivilschutz und Justizvollzug im Sinn von
-Artikel 44 Absatz 4 WPEG werden durch das örtlich zuständige Bezirksgericht gerichtlich beurteilt.
-
-2 Mahnung und Erlass *
-§ 5
-
-Gebühr für die zweite Mahnung
-Für die zweite Mahnung zur Bezahlung der rechtskräftig festgesetzten Ersatzabgabe
-wird eine Gebühr von 40 Franken erhoben.
-1
-
-§ 5a *
-
-Erlass
-Gegen Entscheide in Anwendung von Artikel 37 Absatz 2 WPEG kann innert 30 Tagen
-seit Zustellung schriftlich bei der Dienststelle Militär, Zivilschutz und Justizvollzug Einsprache erhoben werden.
-1
-
-2
-
-Gegen Einspracheentscheide ist die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. Dem Kantonsgericht steht die Ermessenskontrolle zu. *
-
-Nr. 385
-
-3
-
-3 Schlussbestimmungen
-§ 6
-1
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung über den Militärpflichtersatz vom 17. März 1980 2 wird aufgehoben.
-
-§ 7
-1
-
-2
-
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
-
-G 1980 54 (SRL Nr. 385)
-
-4
-
-Nr. 385
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§2
-§4
-Titel 2
-§ 5a
-§ 5a Abs. 2
-
-Beschlussdatum
-30.10.2007
-30.04.2013
-14.12.2010
-28.11.2008
-28.11.2008
-30.04.2013
-
-Inkrafttreten
-01.01.2008
-01.06.2013
-01.01.2011
-01.01.2009
-01.01.2009
-01.06.2013
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-Fundstelle G
-G 2007 318
-G 2013 187
-G 2010 358
-G 2008 425
-G 2008 425
-G 2013 187
-
-Nr. 385
-
-5
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-30.10.2007
-28.11.2008
-28.11.2008
-14.12.2010
-30.04.2013
-30.04.2013
-
-Inkrafttreten
-01.01.2008
-01.01.2009
-01.01.2009
-01.01.2011
-01.06.2013
-01.06.2013
-
-Element
-Erlass
-Titel 2
-§ 5a
-§4
-§2
-§ 5a Abs. 2
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-Fundstelle G
-G 2007 318
-G 2008 425
-G 2008 425
-G 2010 358
-G 2013 187
-G 2013 187
+[^1]: SR 661. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: G 1980 54 (SRL Nr. 385)
