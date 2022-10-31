@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20220801-it-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20221101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20221101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° agosto 2022) (Stato 1° agosto 2022)
+del 21 maggio 2008 (Stato 1° novembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -734,7 +734,6 @@ Allegato 1
 | Zone declive | RS *910.1* art. 178 cpv. 5 RS *910.13* art. 43 e 45 | UFAG |  |  | A | X | 152 |
 | Superfici agricole | RS *910.1* art. 178 cpv. 5; RS *910.13* art. 38, 45, 55, 56, 58–60, 63, 64, 113, all. 1–4; RS *910.91* art. 6, 9, 13, 14, 16, 24 | Cantoni [UFAG] |  |  | A | X | 153 |
 | Sorveglianza del territorio (organismi nocivi particolarmente pericolosi) | RS *916.20* art. 18 | Cantoni <br>[UFAG, UFAM] |  |  | A | X | 154 |
-| Epizoozie soggette all’obbligo di notifica | RS *916.401* art. 65 | USAV[^32] |  |  | A |  | 155 |
 | Margini statici della foresta | RS *921.0*art. 10 cpv. 2, 13 RS *921.01* art. 12*a* | Cantoni [UFAM] |  | X | A | X | 157 |
 | Linee di distanza dalla foresta | RS *921.0* art. 17 | Cantoni [UFAM] |  | X | A | X | 159 |
 | Riserve forestali | RS *921.0* art. 20 cpv. 4 RS *921.01* art. 41 | Cantoni [UFAM] |  | X | A | X | 160 |
@@ -756,7 +755,7 @@ Allegato 1
 | Convenzione per la protezione del patrimonio mondiale culturale e naturale (patrimonio universale UNESCO, siti culturali) | RS *0.451.41* | UFC |  |  | A | X | 179 |
 | Atlante statistico della Svizzera | RS *510.62*art. 22 segg. RS *510.626* art. 23 | UST |  |  | A |  | 180 |
 | Elenco ufficiale delle località con il numero postale d’avviamento e il perimetro | RS *510.625* art. 24 | swisstopo |  |  | A | X | 181 |
-| Banca dati sul radon | RS *814.501* art. 162[^33] | Cantoni [UFSP] |  |  | B |  | 182 |
+| Banca dati sul radon | RS *814.501* art. 162[^32] | Cantoni [UFSP] |  |  | B |  | 182 |
 | Sicurezza dell’approvvigionamento elettrico: comprensori di rete | RS *734.7* art. 5 cpv. 1 | Cantoni [ElCom] |  |  | A | X | 183 |
 | Itinerari cantonali dei trasporti speciali | RS *741.11* art. 78 segg. | Cantoni [USTRA] |  |  | A | X | 184 |
 | Dissodamenti e rimboschimento compensativo | RS *921.0* art. 5, 7 RS *921.01* art. 7, 8 | Cantoni [UFAM] |  |  | A |  | 185 |
@@ -767,8 +766,8 @@ Allegato 1
 | Spazio riservato alle acque | RS *814.20* art. 36*a* RS *814.201* art. 41*a*, 41*b* | Cantoni [UFAM] |  | X | A | X | 190 |
 | Pianificazione delle rivitalizzazioni delle acque | RS *814.20* art. 38*a* RS *814.201* art. 41*d* | Cantoni [UFAM] |  |  | A | X | 191 |
 | Pianificazione del risanamento nell’ambito della forza idrica e relativi rapporti | RS *814.20* art. 83*b* RS *814.201* art. 41*f*, 42*b* RS *923.01*art. 9*b* | Cantoni [UFAM] |  |  | A |  | 192 |
-| Impianti di accumulazione sottoposti a vigilanza federale | RS *721.101* art. 2, 3 al. 2, 22, 24 RS *721.101.1* art. 29[^34] | UFE |  |  | A | X | 193 |
-| Impianti di accumulazione sottoposti a vigilanza cantonale | RS *721.101*art. 2, 23, 24[^35] | Cantoni [UFE] |  |  | A | X | 194 |
+| Impianti di accumulazione sottoposti a vigilanza federale | RS *721.101* art. 2, 3 al. 2, 22, 24 RS *721.101.1* art. 29[^33] | UFE |  |  | A | X | 193 |
+| Impianti di accumulazione sottoposti a vigilanza cantonale | RS *721.101*art. 2, 23, 24[^34] | Cantoni [UFE] |  |  | A | X | 194 |
 | Zone di tranquillità per la selvaggina (compresa la rete di percorsi) | RS *922.01* art. 4<sup>ter</sup> | Cantoni [UFAM] |  |  | A | X | 195 |
 | Elenco ufficiale delle vie | RS *510.625* art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Elenco ufficiale degli indirizzi degli edifici | RS *510.625* art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -810,7 +809,7 @@ Allegato 2
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^36]
+...[^35]
 
 [^1]: RS 510.62
 [^2]: Nuovo testo giusta l’all. n. 3 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
@@ -843,8 +842,7 @@ Le seguenti ordinanze sono modificate come segue:
 [^29]: Introdotto dall’all. n. 2 dell’O del 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
 [^30]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^31]: [RU 1999 689, 2009 5981 art. 26 lett. c].
-[^32]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014.
-[^33]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2018.
+[^32]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2018.
+[^33]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^34]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^35]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^36]: Le mod. possono essere consultate alla RU 2008 2809.
+[^35]: Le mod. possono essere consultate alla RU 2008 2809.
