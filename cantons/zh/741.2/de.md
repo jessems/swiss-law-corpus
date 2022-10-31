@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.2"
 title: "Kantonale Signalisationsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/741.2-069.html"
+version: "2022-11-01"
+source: "https://zh.odat.ch/cc/741.2-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22536"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,9 +38,11 @@ Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Signale, Lichtsignale,
 
 <sup>2</sup> Dauernde Verkehrsanordnungen auf Gemeindestrassen verfügt die Kantonspolizei[^1] auf Antrag der zuständigen Gemeindebehörde. Sind weitere Gemeinden davon betroffen, ist deren Stellungnahme einzuholen. Ein Antrag darf nur nach Anhörung der Verkehrstechnischen Kommission abgelehnt werden.
 
+<sup>3</sup> Halteverbote vor Schulgebäuden und -anlagen auf Staats- und Gemeindestrassen verfügt die Gemeinde. Sie holt vorgängig eine verkehrstechnische Stellungnahme der Kantonspolizei ein.[^4]
+
 ###### § 5 b. Vorübergehende Verkehrsanordnungen
 
-<sup>1</sup> Vorübergehende Verkehrsanordnungen für Autobahnen und Autostrassen verfügt die Kantonspolizei[^1]. Vorbehalten bleibt die Zuständigkeit der Baudirektion gemäss SMOG-Verordnung[^4].[^5]
+<sup>1</sup> Vorübergehende Verkehrsanordnungen für Autobahnen und Autostrassen verfügt die Kantonspolizei[^1]. Vorbehalten bleibt die Zuständigkeit der Baudirektion gemäss SMOG-Verordnung[^5].[^6]
 
 <sup>2</sup> Auf den übrigen Staatsstrassen sind für vorübergehende Anordnungen zuständig:
 
@@ -51,7 +53,7 @@ Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Signale, Lichtsignale,
 
 <sup>4</sup> Vorübergehende Verkehrsanordnungen mit Auswirkungen auf übergeordnete Strassen verfügt diejenige Behörde, die für diese zuständig ist.
 
-<sup>5</sup> Für die Anordnung von Versuchen mit Verkehrsmassnahmen im Sinne von Art. 107 Abs. 2<sup>bis</sup> SSV[^6] ist für alle Strassen die Kantonspolizei[^1] zuständig.
+<sup>5</sup> Für die Anordnung von Versuchen mit Verkehrsmassnahmen im Sinne von Art. 107 Abs. 2<sup>bis</sup> SSV[^7] ist für alle Strassen die Kantonspolizei[^1] zuständig.
 
 ###### § 6 c. Dringliche Massnahmen
 
@@ -64,6 +66,8 @@ Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Signale, Lichtsignale,
 <sup>1</sup> Soweit Verkehrsanordnungen nach den Bestimmungen des Bundes zu veröffentlichen sind, erfolgt die Publikation bei Autobahnen und Autostrassen im kantonalen Amtsblatt, bei den übrigen Staatsstrassen im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde, bei Gemeindestrassen im amtlichen Publikationsorgan der Gemeinde.
 
 <sup>2</sup> Vorübergehende Verkehrsanordnungen werden in gleicher Weise veröffentlicht, wenn sie länger als 60 Tage gelten sollen; dabei ist die voraussichtliche Dauer anzugeben.
+
+<sup>3</sup> Halteverbote nach § 4 Abs. 3 sind zusätzlich der Kantonspolizei mitzuteilen.[^4]
 
 ###### § 8 Kosten der Veröffentlichung
 
@@ -81,11 +85,15 @@ Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Signale, Lichtsignale,
 
 ###### § 10 Dauernde Verkehrsanordnungen – a. Art, Standort und Ausführung
 
-Über Art, Standort und Ausführung der Signale, Lichtsignale und Markierungen entscheidet die Kantonspolizei[^1], soweit diese Verordnung nichts anderes bestimmt.
+<sup>1</sup> Über Art, Standort und Ausführung der Signale, Lichtsignale und Markierungen entscheidet die Kantonspolizei[^1], soweit diese Verordnung nichts anderes bestimmt.
+
+<sup>2</sup> Über Art, Standort und Ausführung von Halteverboten nach § 4 Abs. 3 entscheidet die Gemeinde.[^4]
 
 ###### § 11[^1] b. Anschaffung und Unterhalt
 
-Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt der Signale, Lichtsignale und Markierungen obliegen, soweit diese Verordnung nichts anderes bestimmt, auf Gemeindestrassen der Gemeinde, auf den übrigen Strassen dem Tiefbauamt im Rahmen seiner Finanzkompetenzen.
+<sup>1</sup> Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt der Signale, Lichtsignale und Markierungen obliegen, soweit diese Verordnung nichts anderes bestimmt, auf Gemeindestrassen der Gemeinde, auf den übrigen Strassen dem Tiefbauamt im Rahmen seiner Finanzkompetenzen.
+
+<sup>2</sup> Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt von Halteverboten nach § 4 Abs. 3 obliegen der Gemeinde.[^4]
 
 ###### § 12 Vorübergehende Verkehrsanordnungen – a. Art, Standort und Ausführung
 
@@ -105,7 +113,7 @@ Die anordnende Behörde kann die Signalisation, die im Zusammenhang mit Bauarbei
 
 ###### § 16 Vorkehren von Organisationen und Privaten
 
-<sup>1</sup> Behördliche Weisungen an Organisationen und Private in den Fällen von Art. 104 Abs. 5 lit. a und b sowie Art. 115 Abs. 3 SSV[^6] erteilt die Kantonspolizei[^1].
+<sup>1</sup> Behördliche Weisungen an Organisationen und Private in den Fällen von Art. 104 Abs. 5 lit. a und b sowie Art. 115 Abs. 3 SSV[^7] erteilt die Kantonspolizei[^1].
 
 <sup>2</sup> Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt der entsprechenden Signale und Markierungen obliegen in diesen Fällen den dazu ermächtigten Organisationen und Privaten.
 
@@ -133,13 +141,13 @@ Haltestellen für Fahrzeuge im öffentlichen Linienverkehr werden für Bahnen un
 
 ###### § 21 Verkehrsflächen in privatem Eigentum
 
-Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in privatem Eigentum im Sinne von Art. 113 SSV[^6] erlässt die Kantonspolizei[^1].
+Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in privatem Eigentum im Sinne von Art. 113 SSV[^7] erlässt die Kantonspolizei[^1].
 
 ###### § 22 Strassennetz im Kopf des Flughafens Zürich
 
 <sup>1</sup> Für Verkehrsanordnungen auf dem Strassennetz des Flughafenkopfes ist für alle Strassen die Kantonspolizei[^1] zuständig.
 
-<sup>2</sup> Das Strassennetz des Flughafenkopfes umfasst sämtliche öffentlichen Verkehrsflächen innerhalb des Gebietes westlich der Autobahn A51 zwischen der Ausfahrt Kloten Süd, Fahrbahn Zürich, und der Brücke Werftstrasse (südliche Begrenzung), östlich des nicht öffentlichen Bereiches des Flughafens, südlich der Liegenschaften Flughafenstrasse 18–22 (einschliesslich der genannten Liegenschaften, als nördliche Begrenzung).
+<sup>2</sup> Das Strassennetz des Flughafenkopfes umfasst sämtliche öffentlichen Verkehrsflächen innerhalb des Gebietes westlich der Autobahn A51 zwischen der Ausfahrt Kloten Süd, Fahrbahn Zürich, und der Brücke Werftstrasse (südliche Begrenzung), östlich des nicht öffentlichen Bereiches des Flughafens, südlich der Liegenschaften Flughafenstrasse 18– 22 (einschliesslich der genannten Liegenschaften, als nördliche Begrenzung).
 
 <sup>3</sup> Haben Verkehrsanordnungen Auswirkungen auf das umliegende Strassennetz einer Gemeinde, wird diese angehört.
 
@@ -151,7 +159,7 @@ Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in private
 
 ###### § 24[^1] Verkehrsinformation
 
-Für die Verkehrsinformation im Sinne von Art. 57d Abs. 2 SVG[^7] ist die Kantonspolizei zuständig.
+Für die Verkehrsinformation im Sinne von Art. 57 d Abs. 2 SVG[^8] ist die Kantonspolizei zuständig.
 
 ###### § 25 Verkehrsdienste
 
@@ -190,7 +198,7 @@ Verkehrsanordnungen der städtischen Behörden werden nur im amtlichen Publikati
 
 ###### § 31[^1] Rechtsmittel
 
-Über Einsprachen im Sinne von Art. 106 Abs. 1 SSV[^6] entscheiden die anordnenden Behörden.
+Über Einsprachen im Sinne von Art. 106 Abs. 1 SSV[^7] entscheiden die anordnenden Behörden.
 
 ###### § 32 Aufsicht
 
@@ -198,7 +206,7 @@ Verkehrsanordnungen der städtischen Behörden werden nur im amtlichen Publikati
 
 <sup>2</sup> Gegenüber den Gemeindebehörden üben die Statthalterämter die erstinstanzliche Aufsicht aus.
 
-###### § 33[^8]
+###### § 33[^9]
 
 ###### § 34 Inkrafttreten
 
@@ -209,10 +217,11 @@ Verkehrsanordnungen der städtischen Behörden werden nur im amtlichen Publikati
 [^1]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
 [^2]: OS 57, 69.
 [^3]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^4]: LS 713.12.
-[^5]: Fassung gemäss RRB vom 22. November 2006 (OS 61, 464; ABl 2006, 1669). In Kraft seit 1. Januar 2007.
-[^6]: SR 741.21.
-[^7]: SR 741.01.
-[^8]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
-[^9]: LS 700.1.
-[^10]: LS 700.6.
+[^4]: Eingefügt durch RRB vom 24. August 2022 (OS 77, 526; ABl 2022-09-02). In Kraft seit 1. November 2022.
+[^5]: LS 713.12.
+[^6]: Fassung gemäss RRB vom 22. November 2006 (OS 61, 464; ABl 2006, 1669). In Kraft seit 1. Januar 2007.
+[^7]: SR 741.21.
+[^8]: SR 741.01.
+[^9]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^10]: LS 700.1.
+[^11]: LS 700.6.
