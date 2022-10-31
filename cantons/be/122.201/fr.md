@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.201"
 title: "Einführungsverordnung zum Ausländer- und Integrationsgesetz sowie zum Asylgesetz"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188840/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23592"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur
 les étrangers et l'intégration (Oi LFAE)
-du 20.05.2020 (état au 01.07.2020)
+du 20.05.2020 (état au 01.11.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 3, alinéas 2 et 3, 4, alinéa 2, 8, 11, alinéa 2, 13, alinéa 2, 22, alinéa 2, 29, alinéa 2, 36, 42 et 43, alinéa 1 de la loi du 9 décembre 2019 portant
@@ -33,6 +33,11 @@ Office de la population
 L'Office de la population (OPOP) est le service compétent de la Direction de
 la sécurité en matière d'exécution de la loi fédérale du 16 décembre 2005 sur
 les étrangers et l'intégration (LEI)2).
+Art. 1a *
+Police cantonale
+1
+La Police cantonale exécute la législation sur les étrangers et l'asile pour autant que la mise en œuvre de mesures de police ou l'usage de la contrainte
+s'imposent.
 Art. 2
 Office de l'économie
 1
@@ -42,30 +47,29 @@ L'Office de l'économie (OEC) est le service cantonal chargé de rendre les déc
 Il communique les décisions préalables positives en matière de marché du
 travail
 a
-b
-c
-d
-
-1)
 
 au requérant ou à la requérante,
-à l'OPOP,
-aux autorités de police des étrangers des villes de Berne, de Bienne et de
-Thoune,
-à l'Office de l'intégration et de l'action sociale (OIAS).
 
 RSB 122.20
 RS 142.20
 * Tableaux des modifications à la fin du document
 20-054
+1)
 2)
 
 122.201
 
 2
 
-3
+b
+c
 
+à l'OPOP,
+aux autorités de police des étrangers des villes de Berne, de Bienne et de
+Thoune,
+d
+à l'Office de l'intégration et de l'action sociale (OIAS).
+3
 La décision préalable en matière de marché du travail est contraignante pour
 les autorités de police des étrangers, mais la régularisation du séjour peut être
 refusée pour des raisons autres qu'économiques ou relevant du marché du travail, malgré une décision préalable positive.
@@ -124,15 +128,16 @@ Dans les procédures de recours devant la Direction de la sécurité, une
 avance de frais appropriée peut être perçue de la partie recourante si elle ne
 possède aucune autorisation ordinaire de séjour en Suisse ou si celle-ci a expiré.
 
-2 Aide d'urgence pour les personnes relevant du domaine de l'asile
+2 Aide d'urgence pour les personnes relevant du domaine de
+l'asile
 Art. 6
 Compétence
 1
 L'OPOP a compétence pour octroyer l'aide d'urgence.
-2
-
 Les autres services cantonaux et les communes adressent à l'OPOP les personnes visées à l'article 6 Li LFAE qui sollicitent auprès d'eux l'aide sociale ou
 l'aide d'urgence.
+2
+
 3
 
 Lorsqu'un autre canton a compétence pour l'exécution du renvoi de personnes visées à l'article 6, alinéa 1 Li LFAE, l'OPOP adresse les personnes
@@ -173,15 +178,14 @@ compter du jour de la naissance.
 La prise en charge continue jusqu'au jour où
 
 a
+b
+c
+d
 
 la personne quitte définitivement la Suisse ou part sans annoncer son départ aux autorités compétentes;
 la personne est arrêtée par la police en vue de l'exécution du renvoi;
 la personne reçoit une autorisation de séjour ou un tel droit naît ou
 la personne décède.
-
-b
-c
-d
 
 Art. 9
 Versement en espèces
@@ -191,7 +195,7 @@ Li LFAE, l'OPOP peut effectuer un versement en espèces.
 2
 
 Le versement en espèces est fonction de la taille de la famille ou du ménage
-et s'élève, par jour, à:
+et s'élève, par jour, à: *
 Nombre de personnes
 
 Par personne (CHF)
@@ -200,67 +204,73 @@ Par famille ou ménage (CHF)
 
 1
 
-8,00
+10.00 *
 
-8,00
+10.00 *
 
 2
 
-7,50
+10.00 *
 
-15,00
+20.00 *
 
 3
 
-7,00
+10.00 *
 
-21,00
+30.00 *
 
 4
 
-6,50
+9.50 *
 
-26,00
+38.00 *
 
 5
 
-6,00
+9.00 *
 
-30,00
+45.00 *
 
 6
 
-6,00
+8.50 *
 
-36,00
+51.00 *
 
 7
 
-5,50
+8.00 *
 
-38,50
+56.00 *
 
-8
+8*
 
-5,50
+…
 
-44,00
+…
 
-9
+9*
 
-5,00
+…
 
-45,00
+…
 
-10
+10 *
 
-5,00
+…
 
-50,00
+…
 
+Il augmente de quatre francs par personne supplémentaire lorsque la famille
+ou le ménage compte plus de sept membres.
 3
 
-Le versement s'effectue au moins une fois par semaine.
+Le versement s'effectue au moins une fois par semaine en cas d'hébergement dans une structure collective. *
+
+5
+
+122.201
 
 Art. 10
 Délégation de tâches
@@ -270,30 +280,24 @@ l'OPOP disposent, outre les conditions visées à l'article 11, alinéa 1 Li LFA
 a
 b
 c
-
-d'un plan d'exploitation et de sécurité,
-d'un règlement interne,
-d'un plan de développement et d'assurance de la qualité,
-
-5
-
-122.201
-
 d
 e
 f
 
+d'un plan d'exploitation et de sécurité,
+d'un règlement interne,
+d'un plan de développement et d'assurance de la qualité,
 d'un organigramme et d'un registre du personnel,
 de personnel en suffisance pour assurer le fonctionnement en tout temps,
 d'une assurance responsabilité civile d'entreprise suffisante.
 2
 Ils soumettent à temps à l'OPOP toutes les informations requises pour le pilotage de l'offre, l'assurance de la qualité et la vérification des coûts des prestations.
-3
-
 Est en particulier réputée disposer des compétences spécifiques nécessaires
 au sens de l'article 11, alinéa 1, lettre a Li LFAE la personne qui a achevé une
 formation professionnelle dans le domaine social ou qui bénéficie de plusieurs
 années d'expérience professionnelle dans ce domaine.
+3
+
 Art. 11
 Exploitation des structures d'hébergement collectives
 1
@@ -303,10 +307,10 @@ par analogie à l'exploitation des structures d'hébergement collectives selon l
 2
 
 Le règlement interne des structures d'hébergement collectives doit être soumis à l'OPOP pour approbation.
-3
-
 Tout incident compromettant la sécurité au sein ou aux environs de la structure d'hébergement collective doit être signalé sans délai par l'exploitant ou
 l'exploitante à l'OPOP et, s'il s'agit d'une infraction poursuivie d'office, à la Police cantonale.
+3
+
 Art. 12
 Mesures particulières et hébergements spécifiques
 1
@@ -316,11 +320,9 @@ Soins médicaux de base
 1
 L'accès aux soins médicaux doit être garanti à temps.
 2
-
 1)
 
 Il n'y a pas de libre choix du médecin.
-
 RSB 861.111
 
 122.201
@@ -358,9 +360,55 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.05.2020
+24.08.2022
+24.08.2022
+24.08.2022
 
 Entrée en vigueur
 01.07.2020
+01.11.2022
+01.11.2022
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
 
 Elément
 
@@ -369,31 +417,376 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1a
+Art. 9 al. 2
+Art. 9 al. 2, Tableau, "1" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "1" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "2" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "2" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "3" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "3" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "4" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "4" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "5" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "5" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "6" / "Par
+personne (CHF)"
 
 première version
+introduit
+modifié
+modifié
 
 20-054
+22-075
+22-075
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
 
 122.201
+Décision
 
 8
+
+24.08.2022
+
+Entrée en vigueur
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 9 al. 2, Tableau, "6" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "7" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "7" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "8"
+Art. 9 al. 2, Tableau, "9"
+Art. 9 al. 2, Tableau, "10"
+Art. 9 al. 3
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+modifié
+
+22-075
+
+abrogé
+
+22-075
+
+abrogé
+
+22-075
+
+abrogé
+
+22-075
+
+modifié
+
+22-075
+
+9
+
+122.201
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
+Modification
+
+Référence ROB
 
 20.05.2020
+24.08.2022
+24.08.2022
+24.08.2022
 
 Entrée en vigueur
 01.07.2020
+01.11.2022
+01.11.2022
+01.11.2022
+
+Texte législatif
+Art. 1a
+Art. 9 al. 2
+Art. 9 al. 2, Tableau, "1" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "1" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "2" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "2" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "3" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "3" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "4" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "4" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "5" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "5" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "6" / "Par
+personne (CHF)"
+
+première version
+introduit
+modifié
+modifié
+
+20-054
+22-075
+22-075
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+122.201
+
+10
+
+Elément
+
+Décision
 
 Modification
 
 Référence ROB
 
-première version
+24.08.2022
 
-20-054
+Entrée en vigueur
+01.11.2022
+
+Art. 9 al. 2, Tableau, "6" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "7" / "Par
+personne (CHF)"
+Art. 9 al. 2, Tableau, "7" / "Par
+famille ou ménage (CHF)"
+Art. 9 al. 2, Tableau, "8"
+Art. 9 al. 2, Tableau, "9"
+Art. 9 al. 2, Tableau, "10"
+Art. 9 al. 3
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+abrogé
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+abrogé
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+abrogé
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+modifié
+
+22-075
