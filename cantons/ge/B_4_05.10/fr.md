@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2021-06-30"
-source: "https://www.lexfind.ch/tolv/218213/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 juin 2021
+Dernières modifications au 1er novembre 2022
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -97,19 +97,18 @@ d) la direction générale de l’office du personnel de l’Etat, qui comprend 
 3° la direction paies et assurances,
 4° la direction évaluation et système de rémunération;(13)
 e) l’office cantonal de la statistique;
-f) le bureau de promotion de l’égalité et de prévention des violences; (9)
-g) l’office cantonal des poursuites, qui comprend :
-1° la direction de la préexécution,
-2° la direction des saisies et séquestres,
-3° la direction des caisses et services généraux,
-4° la direction financière et de la gestion des risques et de la qualité,(10)
-5° la direction juridique et de la formation;(5)
-h) l’office cantonal des faillites, qui comprend :
-1° la direction de l’exécution forcée,
-2° la direction administration, finances et logistique;(13)
-i) la direction des affaires internationales, qui comprend :
+f) le bureau de promotion de l’égalité et de prévention des violences;(9)
+g) la direction générale des poursuites et des faillites, qui comprend :
+1° l'office cantonal des poursuites, qui comprend :
+– la direction de la préexécution,
+– la direction des saisies et séquestres,
+– la direction des caisses et services généraux,
+– la direction financière et de la gestion des risques et de la qualité,
+– la direction juridique et de la formation,
+2° l'office cantonal des faillites;(18)
+h) la direction des affaires internationales, qui comprend :
 1° le service de la Genève internationale,
-2° le service de la solidarité internationale.(13)
+2° le service de la solidarité internationale.(18)
 2 Les organismes suivants sont rattachés administrativement au département :
 a) le service d'audit interne de l'Etat de Genève;
 b) le bureau de l’Amiable compositeur.(13)
@@ -131,10 +130,10 @@ a) le secrétariat général, qui comprend :
 3° la direction des ressources humaines,
 4° la direction de la gestion des risques et de la qualité,(10)
 5° la direction de la logistique,
+6° la direction de l'organisation et de la sécurité de l'information,
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-6° la direction de l'organisation et de la sécurité de l'information,
 7° la direction des affaires juridiques;
 b) le service de médiation scolaire;
 c) le service de l’enseignement privé;
@@ -153,7 +152,7 @@ comprend :
 – le service de la pédagogie spécialisée,
 – le service d'autorisation et de surveillance de l'accueil de jour,
 – le service d'autorisation et de surveillance des lieux de placement,
-– le service d’évaluation et d’accompagnement de la séparation parentale, (17)
+– le service d’évaluation et d’accompagnement de la séparation parentale,(17)
 4° dont dépend :
 – l'unité d'assistance personnelle;(7)
 h) la direction générale de l'office médico-pédagogique, qui comprend :
@@ -172,7 +171,7 @@ i) la direction générale de l'enseignement obligatoire, qui comprend :
 2° les 19 établissements scolaires du cycle d’orientation;
 j) la direction générale de l'enseignement secondaire II, qui comprend :
 1° les 11 établissements du collège de Genève y compris le collège pour adultes,
-2° les 5 établissements de l'école de culture générale y compris l'école de culture générale pour adultes, (13)
+2° les 5 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,(13)
 3° le service de l'accueil de l’enseignement secondaire II,
 4° le centre de formation pré-professionnelle,(12)
 5° les 7 centres de formation professionnelle;
@@ -197,10 +196,10 @@ a) le secrétariat général, qui comprend :
 2° la direction des finances,
 3° la direction de l'organisation, de la sécurité de l'information et de la logistique,
 4° la direction de la gestion des risques et de la qualité,(10)
+5° la direction juridique,
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-5° la direction juridique,
 6° la direction administrative;(7)
 b) le corps de police, qui comprend :
 1° police-secours,
@@ -230,10 +229,11 @@ aspects sécuritaires, qui comprend :
 10° le centre éducatif de détention et d'observation de la Clairière,
 11° la brigade de sécurité et des audiences;
 d) l'office cantonal de la population et des migrations, qui comprend :
-1° le service Suisses,
-2° le service étrangers,
-3° le service protection, asile et retour,(6)
-4° le service état civil et légalisations;
+1° le service étrangers,
+2° le service protection, asile et retour,
+3° le service état civil, naturalisations et légalisations,
+4° le service de gestion des données,
+5° le centre cantonal de biométrie;(18)
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
 1° le service de la protection civile et des affaires militaires,
 2° le centre d’instruction feu et protection civile,
@@ -391,7 +391,7 @@ d) l’Office pour la promotion de l’industrie et des technologies (OPI);
 e) la Fondation d’aide aux entreprises (FAE);
 f) la Fondation Eclosion;
 g) la caisse cantonale genevoise de chômage;(16)
-h) la Fondation pour les terrains industriels de Genève (FTI). (16)
+h) la Fondation pour les terrains industriels de Genève (FTI).(16)
 Art. 9
 
 Cohésion sociale (DCS)
@@ -414,7 +414,11 @@ b) l'office de l'action, de l'insertion et de l'intégration sociales, qui compr
 4° le service de protection de l’adulte,
 5° le service des bourses et prêts d’études,
 6° le bureau de l'intégration des étrangers;(4)
-c) l’office cantonal de la culture et du sport;(3)
+c) l’office cantonal de la culture et du sport, qui comprend :
+1° le service finances et logistique,
+2° le service de la culture,
+3° le service des sports et loisirs,
+4° le fonds cantonal d'art contemporain;(18)
 d) le service des affaires communales.(6)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l’office cantonal des assurances sociales, comprenant :
@@ -428,7 +432,7 @@ e) les établissements publics pour l’intégration (EPI);
 f) les établissements pour personnes handicapées (EPH);
 g) la Fondation genevoise pour l'animation socioculturelle (FASe);(4)
 h) le Fonds de répartition des bénéfices de la Loterie romande;(13)
-i) le centre genevois de consultation pour les victimes d’infractions (LAVI);(3)
+i) le centre genevois de consultation pour les victimes d’infractions (LAVI); (3)
 j) le Fonds cantonal de l’aide au sport.(13)
 Art. 10(13) Rectifications et dénominations
 La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans
@@ -453,10 +457,6 @@ a. : 2/1b, 2/1d (d. : 2/1c >> 2/1b), 2/3d,
 3. n. : 5/2h, (d. : 6/2e-i >> 6/2f-j) 6/2e,
 (d. : 8/1e >> 8/1f) 8/1e, 9/2i;
 n.t. : 6/1b 1°, 6/1f, 6/1h phr. 1, 6/1i phr. 1,
-6/1j phr. 1, 7/1a 2°, 7/1b, 7/1c, 7/1d phr.
-1, 7/1e phr. 1, 7/1f phr. 1, 8/1c 4°, 8/1d,
-9/1c, 9/2b;
-a. : 8/2e, 10/g (d. : 10/h-k >> 10/g-j)
 
 Date
 d'adoption
@@ -481,6 +481,10 @@ vigueur
 Source SILGENEVE PUBLIC, 7
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+6/1j phr. 1, 7/1a 2°, 7/1b, 7/1c, 7/1d phr.
+1, 7/1e phr. 1, 7/1f phr. 1, 8/1c 4°, 8/1d,
+9/1c, 9/2b;
+a. : 8/2e, 10/g (d. : 10/h-k >> 10/g-j)
 4. n. : 9/1b 6°;
 n.t. : 9/1b phr. 1, 9/2g;
 a. : 9/1d
@@ -508,6 +512,8 @@ a. : 5/1f, 5/1g (d. : 5/1h >> 5/1f), 5/2c
 (d. : 5/2d-f >> 5/2c-e), 6/2h (d. : 6/2i-k >>
 6/2h-j), 8/1a 6° (d. : 8/1a 7° >> 8/1a 6°)
 17. n.t. : 4/1g 3°, 4/1h
+18. n.t. : 3/1g, 5/1d, 9/1c;
+a. : 3/1h (d. : 3/1i >> 3/1h)
 
 19.12.2018
 
@@ -546,7 +552,9 @@ a. : 5/1f, 5/1g (d. : 5/1h >> 5/1f), 5/2c
 30.04.2021
 
 23.06.2021
+19.10.2022
 
 30.06.2021
+01.11.2022
 
 Source SILGENEVE PUBLIC, 8
