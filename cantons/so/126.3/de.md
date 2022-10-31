@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/220819/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. September 2022)
+vom 25. Oktober 2004 (Stand 1. November 2022)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2229,29 +2229,30 @@ Die Entschädigung beträgt für die Benützung von
 a) Motorrädern 35 Rappen pro Kilometer;
 b) Motorfahrrädern 18 Rappen pro Kilometer.
 § 164. Sachschäden auf Dienstfahrten
-Sachschäden an privaten Motorfahrzeugen trägt der Arbeitgeber, sofern
-der Schaden von dem oder der Arbeitnehmenden nicht vorsätzlich oder
-grobfahrlässig verursacht wurde.
+Sachschäden an privaten Motorfahrzeugen trägt unter Vorbehalt von
+Absatz 2 der Arbeitgeber, sofern der Schaden von dem oder der Arbeitnehmenden nicht vorsätzlich oder grobfahrlässig verursacht wurde.3)
+1bis
+Der Sachschaden ist der privaten Kaskoversicherung zu melden.4)
 2
-Wird der Schaden von einer privaten Kaskoversicherung getragen, übernimmt der Arbeitgeber den infolge Rückstufung im Prämientarif entstandenen Prämienmehraufwand.
+Wird der Sachschaden von einer privaten Kaskoversicherung getragen,
+übernimmt der Arbeitgeber einen allfälligen Selbstbehalt sowie den infolge Rückstufung im Prämientarif entstandenen Prämienmehraufwand. Sollten Selbstbehalt und Prämienmehraufwand die Höhe der Kosten für die
+Reparatur des Sachschadens übersteigen, trägt der Arbeitgeber den Sachschaden.5)
 3
-Der Selbstbehalt beträgt 300 Franken. Auf den Selbstbehalt wird verzichtet, wenn Schäden bei ausserordentlichen dienstlichen Einsätzen entstehen.
+…6)
 4
 Weitere Ansprüche können nicht geltend gemacht werden.
+1
+
+)
+)
+3
+)
+4
+)
 5
-Das Finanzdepartement entscheidet im Einzelfall.
-1
-
-§ 165. Verfahren
-Kilometerentschädigungen sind auf besonderen Formularen monatlich in
-Rechnung zu stellen. Die Rechnungsstellung hat folgende Angaben zu
-enthalten:
-
-1
-
 )
+6
 )
-
 1
 2
 
@@ -2259,8 +2260,20 @@ enthalten:
 
 § 161 Buchstabe a Fassung vom 27. Januar 2009.
 § 161 Buchstabe b Fassung vom 27. Januar 2009.
+§ 164 Absatz 1 Fassung vom 24. Oktober 2022.
+§ 164 Absatz 1bis eingefügt am 24. Oktober 2022.
+§ 164 Absatz 2 Fassung vom 24. Oktober 2022.
+§ 164 Absatz 3 aufgehoben am 24. Oktober 2022.
 
 126.3
+5
+
+Das Finanzdepartement entscheidet im Einzelfall.
+
+§ 165. Verfahren
+Kilometerentschädigungen sind auf besonderen Formularen monatlich in
+Rechnung zu stellen. Die Rechnungsstellung hat folgende Angaben zu
+enthalten:
 a) Anzahl Kilometer für jede Fahrt;
 b) Summe der während der Abrechnungsperiode gefahrenen Kilometer;
 c) Summe der seit Jahresbeginn gefahrenen Kilometer;
@@ -2269,6 +2282,7 @@ e) Zeit der Abreise und der Rückkehr.
 2
 Die Dienststellen prüfen die Rechnungen und weisen sie zurück, wenn sie
 den vorgängigen Bestimmungen widersprechen.1)
+1
 
 2.3. Entschädigung für Telefonkosten
 § 166. Grundsatz
@@ -2291,33 +2305,29 @@ der Zustimmung des zuständigen Departementes.
 Mitarbeitende mit persönlich zugewiesenen Fahrzeugen können je nach
 Ausrüstung von der Dienststelle verpflichtet werden, das Fahrzeug auf
 dem selbst bewohnten Grundstück in einer Garage oder einem Unterstand
-unterzubringen. Mitarbeitende mit Wohnung in einer Überbauung können zur Unterbringung in der zur Überbauung gehörenden, nicht öffentlich zugänglichen und nur der definierten Mieter- oder Eigentümerschaft
-zur Verfügung stehenden Garage verpflichtet werden. Im begründeten
-Einzelfall kann der Amtschef der Unterbringung in einer anderen nicht
-öffentlich zugänglichen Garage zustimmen, sofern sie sich in der Nachbarschaft des Mitarbeitenden befindet.3)
-1
+unterzubringen. Mitarbeitende mit Wohnung in einer Überbauung kön1
 
 )
 )
-3
-)
+
 1
 2
 
 § 165 Absatz 2 Fassung vom 30. August 2022.
 Kapitel 2.4. §§ 167bis-167sexies eingefügt am 12. März 2007.
-§ 167ter Absatz 3 eingefügt am 30. August 2022.
 
 47
 
 126.3
+nen zur Unterbringung in der zur Überbauung gehörenden, nicht öffentlich zugänglichen und nur der definierten Mieter- oder Eigentümerschaft
+zur Verfügung stehenden Garage verpflichtet werden. Im begründeten
+Einzelfall kann der Amtschef der Unterbringung in einer anderen nicht
+öffentlich zugänglichen Garage zustimmen, sofern sie sich in der Nachbarschaft des Mitarbeitenden befindet.1)
+4
 Als monatliche Entschädigung für die Unterbringung werden ausgerichtet:
 a) Für Garagenplätze im privaten Eigentum: 120 Franken;
 b) Für Unterstände im privatem Eigentum: 80 Franken;
-c) Bei Zumietung eines Garagenplatzes: die effektive Miete. Der Mietvertrag muss vor Abschluss durch die Dienststelle genehmigt werden.1)
-
-4
-
+c) Bei Zumietung eines Garagenplatzes: die effektive Miete. Der Mietvertrag muss vor Abschluss durch die Dienststelle genehmigt werden.2)
 167quater. Private Fahrten
 1
 Dienstfahrzeuge können ausnahmsweise gegen Entschädigung für private Fahrten benützt werden, sofern das Fahrzeug nicht anderweitig zu
@@ -2345,6 +2355,21 @@ Bereitstellung der Fahrzeuge verantwortlich ist. Die zu leistende Entschädigung
 3.1. Bezahlter Urlaub
 § 168. Anspruch
 Arbeitnehmende haben Anspruch auf einen bezahlten Urlaub in folgendem Umfang:
+
+1
+
+)
+)
+
+3
+2
+
+48
+
+§ 167ter Absatz 3 eingefügt am 30. August 2022.
+§ 167ter Absatz 4 eingefügt am 30. August 2022.
+
+126.3
 a) nach Vollendung des 15. Dienstjahres: 5 Arbeitstage;
 b) nach Vollendung des 20. Dienstjahres: 15 Arbeitstage;
 c) nach Vollendung des 25. Dienstjahres sowie nach je 5 weiteren
@@ -2352,17 +2377,7 @@ Dienstjahren: 20 Arbeitstage.
 2
 Zur Berechnung des Urlaubsanspruchs ist das durchschnittliche Pensum
 der letzten fünf Jahre massgebend.
-1
-
-)
-
-1
-
-48
-
-§ 167ter Absatz 4 eingefügt am 30. August 2022.
-
-126.3
+3
 Wer im Jahre 2005 mindestens 16 aber weniger als 20 Dienstjahre aufweist, hat Anspruch auf die in diesem Vertrag bei der Vollendung von 15
 Dienstjahren vorgesehene Treueprämie. Wer Urlaub bezieht, hat den Zeitpunkt des Urlaubs mit dem oder der zuständigen Vorgesetzten zu vereinbaren. Der Anspruch auf den Bezug des Urlaubs verfällt am Ende des 20.
 Dienstjahres.
@@ -2370,8 +2385,6 @@ Dienstjahres.
 Wer im Jahre 2005 20 Dienstjahre vollendet, hat Anspruch auf 20 Tage
 Urlaub. Der Urlaub ist mit dem oder der zuständigen Vorgesetzten zu vereinbaren. Der Anspruch auf den Bezug des Urlaubs verfällt am Ende des
 24. Dienstjahres.
-3
-
 § 169. Bezug
 Der Urlaub kann ganz oder teilweise auf die nachfolgenden Jahre übertragen werden.
 2
@@ -2398,12 +2411,6 @@ Arbeitnehmende mit einem Vollpensum haben Anspruch auf eine Wappenscheibe oder e
 a) nach Vollendung des 25. Dienstjahres;
 b) beim Ausscheiden aus dem öffentlichen Dienst wegen Invalidität oder
 Alter nach mindestens 21 Dienstjahren.
-2
-Für Arbeitnehmende mit einem Teilpensum wird der Anspruch anteilmässig gekürzt.
-3
-Zur Berechnung des Geschenkwertes ist das durchschnittliche Pensum der
-letzten fünf Jahre massgebend.
-
 )
 
 1
@@ -2413,13 +2420,19 @@ letzten fünf Jahre massgebend.
 49
 
 126.3
+2
+Für Arbeitnehmende mit einem Teilpensum wird der Anspruch anteilmässig gekürzt.
+3
+Zur Berechnung des Geschenkwertes ist das durchschnittliche Pensum der
+letzten fünf Jahre massgebend.
+
 3.3. Umwandlung von Urlaub in Geld
 § 172. Anspruch
-1
 Die Arbeitnehmenden können den bezahlten Urlaub ganz oder teilweise
 in Geld umwandeln lassen.
 2
 Der Amtschef oder die Amtschefin meldet die Auszahlung der Anstellungsbehörde.
+1
 
 d. Leistungen bei Krankheit, Unfall, Militärdienst, Mutterschaft
 und Vaterschaft1)
@@ -3593,10 +3606,7 @@ Beschluss, in welchem er über die von der anzeigenden Person gestellten
 Anträge entscheidet. Gegenüber der angezeigten Person kann er personalrechtliche Massnahmen anordnen. Möglich ist auch die Anordnung von
 Führungs- oder organisatorischen Massnahmen.
 1bis
-Der Regierungsrat kann der obsiegenden Partei eine durch den Kanton
-zu tragende Parteientschädigung zusprechen. Anwaltskosten werden zu
-einem Stundenansatz von höchstens 220 Franken vergütet. Bei ungebührlicher Verfahrensverzögerung oder bös- und mutwilliger Prozessführung
-können einer Partei Verfahrenskosten auferlegt werden.4)
+Der Regierungsrat kann der obsiegenden Partei eine durch den Arbeitgeber zu tragende Parteientschädigung zusprechen. Anwaltskosten werden zu einem Stundenansatz von höchstens 220 Franken vergütet. Bei ungebührlicher Verfahrensverzögerung oder bös- und mutwilliger Prozessführung können einer Partei Verfahrenskosten auferlegt werden.4)
 2
 Der Beschluss ist nach § 237 GAV anfechtbar.
 1
@@ -3606,7 +3616,7 @@ Der Beschluss ist nach § 237 GAV anfechtbar.
 3
 ) § 235 Absatz 5 aufgehoben am 30. April 2019.
 4
-) § 236 Absatz 1bis eingefügt am 30. April 2019.
+) § 236 Absatz 1bis Fassung am 24. Oktober 2022.
 1
 2
 
@@ -4524,9 +4534,47 @@ Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016 gilt der Erfahrungszuschl
 § 243 Fassung vom 11. August 2015.
 § 244 Fassung vom 24. Oktober 2016.
 
-1
+LK
 
-)
+83
+
+126.3
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
+
+§ 245 Fassung vom 24. Oktober 2016.
 
 1
 2
@@ -4776,53 +4824,15 @@ E20
 45%
 45%
 
-LK Erfahrungsstufen
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-
-LK
-
-126.3
-
-NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
-
 §245.
 Berechnung der AHV-Ersatzrente1)
 Die AHV-Ersatzrente berechnet sich wie folgt: Jahresbruttolohn inkl. 13 Monatslohn und unkl. Teuerungszulagen ohne Leistungsbonus.
 
-§ 245 Fassung vom 24. Oktober 2016.
+)
 
-83
+1
+
+LK Erfahrungsstufen
 
 126.3
 Normative Bestimmungen,
@@ -8002,14 +8012,13 @@ Kultur festgelegt.
 3
 Dem Bericht sind Ausweise über besuchte Kurse usw. beizulegen.
 § 473. Rückerstattung der Stellvertretungskosten
+1
 Sofern die Lehrperson nach ihrem Urlaub nicht weitere drei Jahre im
 Dienst einer solothurnischen Berufsschule verbleibt, hat sie die durch ihre
 Abwesenheit entstandenen Stellvertretungskosten anteilmässig zurückzuerstatten.
 2
 Liegen besondere Gründe vor, so kann das Departement für Bildung und
 Kultur eine abweichende Regelung treffen.
-1
-
 3. Altersentlastung
 § 474.1) Anspruch
 Lehrpersonen ab dem 58. Altersjahr haben Anspruch auf Altersentlastung, wenn ihr Gesamtpensum umgerechnet mindestens 80 und höchstens
@@ -8499,6 +8508,7 @@ Bst. d);
 161
 
 126.3
-- 30. August 2022 am 1. September 2022.
+- 30. August 2022 am 1. September 2022,
+- 24. Oktober 2022 am 1. November 2022.
 
 162
