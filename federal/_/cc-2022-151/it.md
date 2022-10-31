@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2022-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221012/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221012-it-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221101/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 12 ottobre 2022)
+del 4 marzo 2022 (Stato 1° novembre 2022) (Stato 1° novembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -2051,7 +2051,7 @@ Allegato 27
 [^151]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
 [^152]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^153]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^154]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/578 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^154]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/631 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
 [^155]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^156]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^157]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
