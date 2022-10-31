@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 27.01"
 title: "Règlement d’application de la loi sur le partenariat"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/218425/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/223481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31554"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 27.01: Règlement d’application de la loi sur le partenariat (RPart-G
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2015
+Dernières modifications au 1er novembre 2022
 
 Règlement d’application de la loi
 sur le partenariat
@@ -33,9 +33,9 @@ Les services de l'administration cantonale doivent fournir l'appui nécessaire �
 leurs domaines respectifs de compétence.
 Art. 2
 Déclarations de partenariat
-Les déclarations de partenariat doivent être faites au moyen du formulaire établi par le service état civil et
-légalisations(2), à remplir et signer devant un officier ou un collaborateur d'état civil de l'arrondissement de l'état
-civil du domicile de l'un des deux partenaires.
+Les déclarations de partenariat doivent être faites au moyen du formulaire établi par le service état civil,
+naturalisations et légalisations(3), à remplir et signer devant un officier ou un collaborateur d'état civil de
+l'arrondissement de l'état civil du domicile de l'un des deux partenaires.
 Art. 3
 Certificat de partenariat
 1 Si les conditions légales sont remplies, l'arrondissement de l'état civil délivre un certificat de partenariat à
@@ -47,7 +47,7 @@ déclarants et, après les avoir invités à exercer leur droit d'être entendus
 un refus d'attester du caractère officiel du partenariat qu'ils ont déclaré.
 Art. 4
 Enregistrement
-1 Le service état civil et légalisations (2) tient le registre cantonal du partenariat.
+1 Le service état civil, naturalisations et légalisations (3) tient le registre cantonal du partenariat.
 2 Ce registre comprend :
 a) les déclarations de partenariat en copie;
 b) un original du certificat de partenariat;
@@ -59,14 +59,14 @@ a) les déclarations de partenariat en original;
 b) un original du certificat de partenariat;
 c) les pièces nécessaires à l'instruction des dossiers.
 4 Le registre cantonal du partenariat est accessible seulement :
-a) au service état civil et légalisations(2);
+a) au service état civil, naturalisations et légalisations(3);
 b) aux arrondissements d'état civil;
 c) sur décision du Conseil d'Etat, à d'autres services concernés de l'Etat ou des communes.
 Art. 5
 Résiliation
-1 Les déclarations de résiliation doivent être faites au moyen du formulaire établi par le service état civil et
-légalisations(2), à remplir et signer devant un officier ou un collaborateur d'état civil de l'arrondissement de l'état
-civil du lieu de la conclusion du partenariat.
+1 Les déclarations de résiliation doivent être faites au moyen du formulaire établi par le service état civil,
+naturalisations et légalisations(3), à remplir et signer devant un officier ou un collaborateur d'état civil de
+l'arrondissement de l'état civil du lieu de la conclusion du partenariat.
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 27.01: Règlement d’application de la loi sur le partenariat (RPart-GE)
@@ -103,11 +103,13 @@ Intitulé
 E 1 27.01 R d'application de la loi sur le
 partenariat
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (2, 4/1,
-4/4a, 5/1)
-2. n.t. : Remplacement de « service de l’état
-civil » par « service état civil et
+1. n.t. : rectification selon 7C/1, B 2 05 (2,
+4/1, 4/4a, 5/1)
+2. n.t. : Remplacement de « service de
+l’état civil » par « service état civil et
 légalisations » : 2, 4/1, 4/4a, 5/1
+3. n.t. : rectification selon 7C/1, B 2 05 (2,
+4/1, 4/4a, 5/1)
 
 Date
 d'adoption
@@ -126,5 +128,9 @@ vigueur
 17.12.2014
 
 01.01.2015
+
+01.11.2022
+
+01.11.2022
 
 Source SILGENEVE PUBLIC, 2
