@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "314.11"
 title: "Verordnung zum Gesetz über die Beteiligungen (Public Corporate Governance)"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/314.11/versions/2528/show_as_json"
+version: "2022-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/314.11/versions/3430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32083"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Gesetz über die Beteiligungen (Public Corporate Governance)
 
 (PCGV)
 
-Vom 12.12.2017 (Stand 01.01.2020)
+Vom 12.12.2017 (Stand 01.11.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 11 des Gesetzes vom 15. Juni 2017[^2] über die Beteiligungen (Public Corporate Governance, PCGG),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz über die Beteiligungen (Public Corporate Governance, PCGG) vom 15. Juni 2017[^2], \*
 
 beschliesst:
 
@@ -93,11 +93,11 @@ beschliesst:
 
 ###### § 7 Umfang
 
-<sup>1</sup> Bei strategisch wichtigen Beteiligungen enthält die Eigentümerstrategie Angaben zu sämtlichen Punkten gemäss § 4 Abs. 2 PCGG.
+<sup>1</sup> … \*
 
-<sup>2</sup> Bei anderen Beteiligungen kann die Eigentümerstrategie auf einzelne Punkte gemäss § 4 Abs. 2 PCGG verzichten oder diese verkürzt darstellen, sofern die Steuerung der Beteiligung dadurch nicht beeinträchtigt wird.
+<sup>2</sup> … \*
 
-<sup>3</sup> Bei Bedarf kann die Eigentümerstrategie weitere Punkte enthalten, wenn diese zur Steuerung der Beteiligung erforderlich sind.
+<sup>3</sup> Bei Bedarf kann die Eigentümerstrategie zusätzlich zu § 4 Abs. 2 PCGG weitere Punkte enthalten, wenn diese zur Steuerung der Beteiligung erforderlich sind. \*
 
 ###### § 8 Formulierung
 
@@ -202,6 +202,14 @@ beschliesst:
 
 <sup>2</sup> Sie sorgt unter Vorbehalt abweichender übergeordneter Regelungen dafür, dass die beteiligungsinternen Normen dem Gesetz und der Verordnung entsprechen.
 
+###### § 19a \* Offenlegung von Entschädigung und Vergütungen
+
+<sup>1</sup> Die Kantonsvertretung meldet der für die Beteiligung zuständigen Direktion jährlich die Höhe der von der Beteiligung für das Mandat erhaltenen Entschädigungen und Vergütungen, falls diese nicht pro Person im Geschäftsbericht der Beteiligung aufgeführt sind.
+
+<sup>2</sup> Der Kanton publiziert die Entschädigungen und Vergütungen der Kantonsvertretung mit Namensnennung im Beteiligungsbericht, sofern dieser Publikation keine übergeordneten Regeln entgegenstehen.
+
+<sup>3</sup> Die Einzelheiten der Meldung regelt der Mandatsvertrag.
+
 # 8 Weitere Instrumente der Beteiligungssteuerung
 
 ###### § 20 Vertretung in der Eigentümerversammlung
@@ -228,17 +236,27 @@ GS 2017.078
 | 17.12.2019 | 01.01.2020 | § 2 Abs. 2, Bst. a., 2. | aufgehoben | GS 2019.082 |
 | 17.12.2019 | 01.01.2020 | § 10 | aufgehoben | GS 2019.082 |
 | 17.12.2019 | 01.01.2020 | § 11 | aufgehoben | GS 2019.082 |
+| 25.10.2022 | 01.11.2022 | Ingress | geändert | GS 2022.081 |
+| 25.10.2022 | 01.11.2022 | § 7 Abs. 1 | aufgehoben | GS 2022.081 |
+| 25.10.2022 | 01.11.2022 | § 7 Abs. 2 | aufgehoben | GS 2022.081 |
+| 25.10.2022 | 01.11.2022 | § 7 Abs. 3 | geändert | GS 2022.081 |
+| 25.10.2022 | 01.11.2022 | § 19a | eingefügt | GS 2022.081 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | GS 2017.078 |
+| Ingress | 25.10.2022 | 01.11.2022 | geändert | GS 2022.081 |
 | § 2 Abs. 2, Bst. a., 2. | 17.12.2019 | 01.01.2020 | aufgehoben | GS 2019.082 |
+| § 7 Abs. 1 | 25.10.2022 | 01.11.2022 | aufgehoben | GS 2022.081 |
+| § 7 Abs. 2 | 25.10.2022 | 01.11.2022 | aufgehoben | GS 2022.081 |
+| § 7 Abs. 3 | 25.10.2022 | 01.11.2022 | geändert | GS 2022.081 |
 | § 10 | 17.12.2019 | 01.01.2020 | aufgehoben | GS 2019.082 |
 | § 11 | 17.12.2019 | 01.01.2020 | aufgehoben | GS 2019.082 |
+| § 19a | 25.10.2022 | 01.11.2022 | eingefügt | GS 2022.081 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 2017.077, SGS 314
+[^1]: SGS 100
+[^2]: SGS 314
 [^3]: GS 2017.077, SGS 314
 [^4]: GS 38.0098, SGS 140.16
