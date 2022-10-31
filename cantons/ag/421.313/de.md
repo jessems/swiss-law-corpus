@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219939/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2022)
+Vom 27. Juni 2012 (Stand 1. November 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -510,8 +510,8 @@ GRÜNENFELDER
 13
 
 421.313
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 26.03.2014
 26.03.2014
 26.03.2014
@@ -844,7 +844,7 @@ AGS Fundstelle
 2018/7-18
 
 421.313
-Beschluss
+Beschlussdatum
 07.11.2018
 07.11.2018
 07.11.2018
@@ -888,6 +888,7 @@ Beschluss
 08.12.2021
 26.01.2022
 18.05.2022
+14.09.2022
 
 Inkrafttreten
 01.08.2019
@@ -933,6 +934,7 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.11.2022
 
 Element
 § 34 Abs. 1, lit. cbis)
@@ -978,6 +980,7 @@ Anhang 5
 Anhang 3a
 Anhang 5
 § 1 Abs. 3
+Anhang 5
 
 Änderung
 eingefügt
@@ -1023,6 +1026,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 
 AGS Fundstelle
 2018/7-18
@@ -1068,6 +1072,7 @@ AGS Fundstelle
 2022/10-05
 2022/10-06
 2022/12-09
+2022/15-08
 
 15
 
@@ -1141,7 +1146,7 @@ Titel 2.6.
 
 16
 
-Beschluss
+Beschlussdatum
 07.04.2021
 07.04.2021
 18.05.2022
@@ -1450,8 +1455,9 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
 
-Beschluss
+Beschlussdatum
 07.11.2018
 07.11.2018
 07.11.2018
@@ -1495,6 +1501,7 @@ Beschluss
 16.12.2020
 07.04.2021
 26.01.2022
+14.09.2022
 
 Inkrafttreten
 01.08.2019
@@ -1540,6 +1547,7 @@ Inkrafttreten
 01.08.2021
 01.01.2022
 01.08.2022
+01.11.2022
 
 Änderung
 eingefügt
@@ -1576,6 +1584,7 @@ eingefügt
 Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1630,6 +1639,7 @@ AGS Fundstelle
 2021/04-05
 2021/12-18
 2022/10-06
+2022/15-08
 
 17
 
@@ -70101,7 +70111,7 @@ PB
 Powered by TCPDF (www.tcpdf.org)
 
 421.313
-Anhang 5 1 (Stand 1. August 2022)
+Anhang 5 1 (Stand 1. November 2022)
 
 Lehrmittel Volksschule
 Verzeichnis über die obligatorischen und alternativ-obligatorischen
@@ -70308,10 +70318,6 @@ o
 Natur, Mensch, Gesellschaft
 Schülerkarte des Kantons
 Aargau, gefalzt
-Leben im Aargau
-Beat Guthauser,
-Andrea John, Felix
-Boller
 Die Gemeindewappen
 Max Schibli,
 des Kantons Aargau
@@ -70338,10 +70344,6 @@ Beyond A2
 Beyond A2+
 Ab Anfang Schuljahr
 2023/24
-
-Schulverlag plus
-
-o
 
 Schulverlag plus
 
@@ -70423,9 +70425,6 @@ Open World 1
 Open World 2
 Ab Anfang Schuljahr
 2023/24
-Open World 3
-Ab Anfang Schuljahr
-2024/25
 Französisch
 Envol 8
 bis Ende Schuljahr
@@ -70453,12 +70452,6 @@ Klett und Balmer
 Klett und Balmer
 
 a
-a
-
-Autorenteam
-
-Klett und Balmer
-
 a
 
 Autorenteam
