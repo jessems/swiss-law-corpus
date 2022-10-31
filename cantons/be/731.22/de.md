@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.22"
 title: "Verordnung über die Organisation des öffentlichen Beschaffungswesens"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213580/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23870"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)
-vom 05.11.2014 (Stand 01.02.2022)
+vom 05.11.2014 (Stand 01.11.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 20 Absatz 4 und Artikel 21 Absatz 1 des Gesetzes vom 20.
@@ -52,20 +52,19 @@ Ausnahme derjenigen, die sich autonom verwalten.
 Sie gilt auch für andere kantonale Träger öffentlicher Aufgaben, soweit sich
 diese an Beschaffungen der Kantonsverwaltung beteiligen.
 
-1)
-
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 14-109
+1)
 
 731.22
 
 2
 
-3
-
 Sie gilt nicht für andere Träger öffentlicher Aufgaben. Dazu gehören namentlich die Gemeinden und die anderen Körperschaften, die der Gemeindegesetzgebung unterstehen, sowie private Träger öffentlicher Aufgaben. Vorbehalten
 bleibt das Beratungsangebot auch für solche Stellen.
+3
+
 Art. 4
 Begriffe
 1
@@ -98,10 +97,10 @@ Nachhaltigkeit
 1
 Die Beschaffungsstellen berücksichtigen die Nachhaltigkeit der beschafften
 Leistungen.
-2
-
 Sie sehen dazu entsprechende Kriterien oder technische Spezifikationen vor,
 wenn dies ohne übermässige Einschränkung des Wettbewerbs möglich ist.
+2
+
 3
 
 Im Rahmen des Preises berücksichtigen sie wenn möglich alle Kosten während und nach der voraussichtlichen Nutzungsdauer der Leistung.
@@ -125,23 +124,70 @@ Lieferantenpolitik
 1
 Die Anzahl der Lieferanten pro Leistungskategorie wird so tief wie möglich
 und so hoch wie nötig gehalten.
-2
-
 Um Risiken zu vermeiden, insbesondere übermässige Abhängigkeiten von
 einzelnen Lieferanten, können mehrere Lieferanten berücksichtigt werden.
+2
+
+Art. 8a *
+Beizug externer Beraterinnen und Berater
+1
+Die Beschaffungsstellen können Dritte für Beratungsaufgaben beiziehen,
+wenn eine der folgenden Voraussetzungen erfüllt ist:
+a
+
+Die Gesetzgebung oder ein Beschluss des Regierungsrates erlaubt die
+Leistungserbringung durch Dritte ausdrücklich oder schreibt sie vor.
+b
+Die Leistungserbringung durch eigenes Personal wäre teurer, langwieriger oder minderwertiger als die Leistungserbringung durch Dritte.
+c
+Die zuständige Behörde verfügt nicht über Personal mit den nötigen Fähigkeiten oder im nötigen Umfang.
+2
+Die Beschaffungsstellen dokumentieren die Erfüllung der Voraussetzungen
+gemäss Absatz 1 vor der Vergabe von Aufträgen mit einem Wert von über
+200'000 Franken.
+Die Kantonale Beschaffungskonferenz (KBK) erlässt einen Leitfaden zur Anwendung dieser Bestimmung.
+3
+
+Art. 8b *
+Beratungsaufgaben
+1
+Zu den Beratungsaufgaben im Sinne dieser Verordnung gehören namentlich:
+a
+b
+c
+d
+
+Rechtsberatung und Rechtsvertretung,
+Erstellung von Gutachten, Studien, Plänen oder Konzepten,
+Coaching,
+Projektleitung, Projektbegleitung und Projektassistenz,
+
+731.22
+
+4
+
+e
+f
+
+Kommunikationsaufgaben,
+Qualitätssicherung.
+2
+Beratungsaufgaben im Sinne dieser Verordnung sind jedoch nicht Leistungen, die im Rahmen von Bauprojekten und Bauplanungen erbracht werden.
 Art. 9
 Interne Transparenz
 1
 Kosten, Konditionen und Lieferanten aller bedeutenden Leistungskategorien
 und die Bedarfsstruktur der Bedarfsstellen werden verwaltungsintern transparent gemacht.
 Art. 10
-Professionalität
 1
-Bedeutende oder regelmässige Beschaffungen erfolgen grundsätzlich durch
-eigens dafür angestellte Personen, die über einen anerkannten Ausbildungsnachweis im Bereich des Beschaffungswesens verfügen.
+…*
+
+Professionalität
+
 2
 
-Die anderen an Beschaffungen mitwirkenden Personen müssen über das nötige Wissen über die Grundsätze und Abläufe des öffentlichen Beschaffungswesens sowie über die zu beachtenden Verhaltensregeln verfügen.
+Die an Beschaffungen mitwirkenden Personen müssen über das nötige Wissen über die Grundsätze und Abläufe des öffentlichen Beschaffungswesens
+sowie über die zu beachtenden Verhaltensregeln verfügen. *
 3
 
 Die Beschaffungsstellen sorgen für die Weiterbildung ihres Personals.
@@ -152,18 +198,13 @@ Integrität und Nachvollziehbarkeit
 Die Beschaffungsstellen stellen die Integrität und Nachvollziehbarkeit ihrer
 Beschaffungen sicher, insbesondere durch die folgenden Massnahmen:
 a* …
+b * Folgende Entscheide müssen von mindestens zwei Personen gefällt oder
+genehmigt werden, wenn der Schwellenwert des Einladungsverfahrens
+erreicht ist: Festlegung der Anforderungen, Zuschlag, Vertragsabschluss,
+-änderung oder -kündigung.
+Art. 12 *
 
-731.22
-b
-
-4
-
-Folgende Entscheide müssen von mindestens zwei Personen mit elektronischer oder Handunterschrift bestätigt werden, wenn der Schwellenwert
-des Einladungsverfahrens erreicht ist: Festlegung der Anforderungen, Zuschlag, Vertragsabschluss, -änderung oder -kündigung.
-
-Art. 12
-
-Aufsicht
+…
 
 3 Beschaffungsorganisation
 3.1 Zuständigkeit für die Beschaffung von Gütern und Dienstleistungen
@@ -176,14 +217,20 @@ zentral durch die ZBS, soweit der Anhang dies vorsieht,
 b * bei Bauleistungen gemäss den dafür geltenden Vorschriften durch die zuständigen Ämter der Bau- und Verkehrsdirektion (BVD),
 c
 ansonsten dezentral durch die Bedarfsstellen.
-2
+
+5
+
+731.22
+
 Wo in dieser Verordnung die Zuständigkeit der Bedarfsstellen gegeben ist,
 können deren vorgesetzte Stellen diese einer anderen unterstellten Organisationseinheit übertragen.
+2
+
 Art. 14
 Zuständigkeiten bei zentraler Beschaffung
 1
 Bei zentralen Beschaffungen gelten folgende Zuständigkeiten, soweit die ZBS
-unter Mitwirkung der kantonalen Beschaffungskonferenz (KBK) oder der Regierungsrat nichts anderes festlegt:
+unter Mitwirkung der KBK oder der Regierungsrat nichts anderes festlegt: *
 a
 
 Die ZBS führt das Beschaffungsverfahren durch, schliesst Rahmenverträge ab und legt weitere Rahmenbedingungen des Leistungsabrufs fest.
@@ -195,11 +242,6 @@ einzelnen Leistungen ab. Sie tragen die damit verbundenen Risiken.
 2
 Soweit die ZBS zuständig ist, kann sie unter Mitwirkung der KBK den Bedarfsstellen die externen Kosten weiter verrechnen oder ihnen die Planung und
 den Einsatz der finanziellen Mittel in Teilbereichen delegieren.
-
-5
-
-731.22
-
 Art. 15
 
 Bestimmung des Bedarfs und der Anforderungen bei zentraler Beschaffung
@@ -207,23 +249,28 @@ Bestimmung des Bedarfs und der Anforderungen bei zentraler Beschaffung
 Bei zentralen Beschaffungen melden die Bedarfsstellen der ZBS frühzeitig, in
 der Regel direktionsweise und im Rahmen des Planungsprozesses, ihren Bedarf mit allen Angaben, die für das Einholen von Angeboten notwendig sind.
 Sie fassen nach Möglichkeit den Bedarf an gleichartigen Gütern oder Dienstleistungen zusammen.
-2
-
 Die ZBS legt die Anforderungen an die zu beschaffenden Leistungen unter
 Berücksichtigung des Grundsatzes der Wirtschaftlichkeit fest, gestützt auf die
 Bedarfsmeldungen und Angaben der Bedarfsstellen und mit ihrer Mitwirkung.
+2
+
 3
 
 Sie informiert über ihr Dienstleistungsangebot.
 
+Sie ermöglicht den möglichst einfachen und unbürokratischen Abruf der Leistungen durch die zuständigen Personen der Bedarfsstellen.
 4
 
-Sie ermöglicht den möglichst einfachen und unbürokratischen Abruf der Leistungen durch die zuständigen Personen der Bedarfsstellen.
 5
 
 Sie erlässt unter Mitwirkung der Bedarfsstellen Weisungen über den Bezug
 der Leistungen durch die Bedarfsstellen, insbesondere über den Leistungsabruf, die Qualitätskontrolle, die Leistungsprüfung, den Umgang mit Fehlern oder
 Störungen, die Berichterstattung und die Datenerfassung.
+
+731.22
+
+6
+
 Art. 16
 Delegation bei zentraler Beschaffung
 1
@@ -244,11 +291,6 @@ Verträge
 1
 Die Beschaffungsstellen wenden die von der ZBS für ihren Zuständigkeitsbereich oder von der Zentralen Koordinationsstelle Beschaffung (ZKB) vorgegebenen allgemeinen Geschäftsbedingungen und Vertragsvorlagen an, ausser
 wenn die Natur des Geschäfts die Aushandlung besonderer Bedingungen erfordert. Im Bauwesen finden die branchenüblichen Normen und Standards Anwendung.
-
-731.22
-
-6
-
 2
 
 Bei wiederkehrend benötigten Leistungen schliessen die Beschaffungsstellen
@@ -275,9 +317,14 @@ e
 Sie vermittelt in verwaltungsinternen Zuständigkeitskonflikten.
 2
 Sie besteht aus den Verantwortlichen der ZBS und der ZKB sowie einer Vertretung jeder Direktion und der Staatskanzlei.
-3
+
+7
+
+731.22
 
 Sie kann Dritte oder Vertretungen von Aufsichtsbehörden, Beschaffungsstellen oder Bedarfsstellen beiziehen.
+3
+
 4
 
 Sie kann Fachgruppen einsetzen und diesen Aufgaben aus ihrem Bereich
@@ -292,22 +339,15 @@ Zentrale Koordinationsstelle Beschaffung (ZKB)
 Die ZKB hat insbesondere folgende Aufgaben:
 a
 
-b
-c
-d
-
 Sie berät die Beschaffungsstellen der Kantonsverwaltung, anderer kantonaler Behörden und der Gemeinden beim Vorbereiten und Durchführen
 von Beschaffungsverfahren in beschaffungs- und vertragsrechtlichen Fragen.
+b
 Sie stellt dafür Vorlagen, Hilfsmittel sowie Aus- und Weiterbildungsangebote zur Verfügung.
+c
 Sie berät Beschaffungsstellen in Beschwerdeverfahren.
+d
 Sie vertritt den Kanton in interkantonalen Fachorganisationen des Beschaffungswesens.
-
-7
-
-731.22
-
 e
-
 Sie bereitet unter Mitwirkung der KBK Stellungnahmen des Kantons und
 Antworten auf parlamentarische Vorstösse im Bereich des Beschaffungswesens vor, wenn sie die Aufgaben von Beschaffungsstellen aus mehreren Direktionen betreffen.
 f
@@ -326,7 +366,17 @@ eingereichten Nachweise der Anbieterinnen und Anbieter zu regeln.
 l
 Sie sammelt und veröffentlicht statistische Informationen über öffentliche
 Beschaffungen.
-m Sie nimmt Anliegen der Organisationen der Arbeitgeber- und Arbeitnehmerschaft in Bezug auf die Beschaffungspraxis der Verwaltung entgegen.
+1)
+
+BSG 731.21
+
+731.22
+
+8
+
+m
+
+Sie nimmt Anliegen der Organisationen der Arbeitgeber- und Arbeitnehmerschaft in Bezug auf die Beschaffungspraxis der Verwaltung entgegen.
 n * Sie unterstützt bei Bedarf die Aufsichtsbehörden bei ihrer Tätigkeit.
 2
 Die Aufgaben der ZKB werden vom Amt für Informatik und Organisation
@@ -337,33 +387,26 @@ Zentrale Beschaffungsstellen (ZBS)
 Die Organisationseinheiten mit ZBS für die im Anhang näher bezeichneten
 Güter und Dienstleistungen sind:
 a
-b
-c
-d
-e
-1)
 
 die Staatskanzlei (STA) für Büromaterial, Drucksachen, Presseerzeugnisse, Fachliteratur, Kurier- und Postdienstleistungen sowie für sprachliche
 Hilfsmittel,
+b
 die Kantonspolizei (KAPO) für Mobilitätsdienstleistungen, Fahrzeuge und
 Treibstoff,
+c
 das Amt für Grundstücke und Gebäude (AGG) für Facility ManagementLeistungen für den Gebäudebetrieb sowie für Büromobiliar,
+d
 das KAIO für Informations- und Kommunikationstechnologie (ICT),
+e
 die Finanzverwaltung (FV) für Versicherungen.
-BSG 731.21
-
-731.22
 2
-
+Die ZBS sind in ihrem Zuständigkeitsbereich verantwortlich
 a
 b
 c
 d
 e
 
-8
-
-Die ZBS sind in ihrem Zuständigkeitsbereich verantwortlich
 für das Erreichen der Ziele dieser Verordnung,
 für das Beschaffungsmanagement einschliesslich des Lebenszyklus von
 Leistungen von der Beschaffung bis zur Beendigung und der Regelung
@@ -378,13 +421,17 @@ Art. 21
 Zusammenarbeit *
 1
 Die Organe des Beschaffungswesens arbeiten bei der Erfüllung ihrer Aufgaben partnerschaftlich zusammen. Sie verkehren direkt miteinander.
+Die verwaltungsinternen Beschwerdeinstanzen teilen der ZKB Beschwerdeentscheide in Beschaffungssachen mit.
 2
 
-Die verwaltungsinternen Beschwerdeinstanzen teilen der ZKB Beschwerdeentscheide in Beschaffungssachen mit.
 3
 
 Die ZBS und die ZKB greifen für die Auswertung der Beschaffungen auf die
 Daten des Finanzinformationssystems und von simap.ch zu.
+
+9
+
+731.22
 
 4 Schlussbestimmungen
 Art. 22
@@ -396,13 +443,8 @@ Die Organe des Beschaffungswesens und ihre vorgesetzten Stellen vollziehen diese
 Die Umsetzung der in dieser Verordnung vorgesehenen Beschaffungsmethoden und die Einführung der entsprechenden Weisungen, Hilfsmittel, Prozesse
 und Informatikmittel erfolgen schrittweise und in Abstimmung auf die Vertragslaufzeiten und Lebenszyklen der bereits beschafften Leistungen. Soweit die
 Umsetzung noch nicht erfolgt ist, gelten noch die bisherigen Zuständigkeiten.
-3
-
 Die Beschaffungsstellen bringen die bestehenden Verträge, für die sie zuständig sind, bis am 1. Januar 2019 in Übereinstimmung mit Artikel 17.
-
-9
-
-731.22
+3
 
 Art. 23
 Änderung von Erlassen
@@ -416,6 +458,14 @@ Folgende Erlasse werden geändert:
 6.
 7.
 
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA): 1)
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Polizei- und Militärdirektion (Organisationsverordnung POM, OrV
 POM):2)
@@ -426,21 +476,6 @@ Personalverordnung (PV) vom 18. Mai 2005:5)
 Verordnung über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV):6)
 Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV):7)
 
-Art. 24
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2015 in Kraft.
-
-Bern, 5. November 2014
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
 BSG 152.211
 BSG 152.221.141
 BSG 152.221.171
@@ -449,13 +484,24 @@ BSG 153.011.1
 BSG 154.21.
 BSG 731.21
 
+731.22
+
+10
+
+Art. 24
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+
+Bern, 5. November 2014
+
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Auer
 
-731.22
+11
 
-10
+731.22
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -468,6 +514,13 @@ Beschluss
 17.11.2021
 17.11.2021
 17.11.2021
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 
 Inkrafttreten
 01.01.2015
@@ -479,6 +532,13 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 
 Element
 Erlass
@@ -490,6 +550,13 @@ Art. 19 Abs. 1, g
 Art. 19 Abs. 1, n
 Art. 21
 Anhang 1
+Art. 8a
+Art. 8b
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 11 Abs. 1, b
+Art. 12
+Art. 14 Abs. 1
 
 Änderung
 Erstfassung
@@ -501,6 +568,13 @@ geändert
 eingefügt
 Titel geändert
 Inhalt geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
 
 BAG-Fundstelle
 14-109
@@ -512,18 +586,32 @@ BAG-Fundstelle
 21-111
 21-111
 21-111
-
-11
+22-085
+22-085
+22-085
+22-085
+22-085
+22-085
+22-085
 
 731.22
+
+12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 6a
+Art. 8a
+Art. 8b
+Art. 10 Abs. 1
+Art. 10 Abs. 2
 Art. 11 Abs. 1, a
+Art. 11 Abs. 1, b
+Art. 12
 Art. 12 Abs. 1
 Art. 13 Abs. 1, b
+Art. 14 Abs. 1
 Art. 19 Abs. 1, g
 Art. 19 Abs. 1, n
 Art. 21
@@ -532,9 +620,16 @@ Anhang 1
 Beschluss
 05.11.2014
 17.11.2021
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 17.11.2021
+21.09.2022
+21.09.2022
 17.11.2021
 10.03.2021
+21.09.2022
 17.11.2021
 17.11.2021
 17.11.2021
@@ -543,9 +638,16 @@ Beschluss
 Inkrafttreten
 01.01.2015
 01.02.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 01.02.2022
+01.11.2022
+01.11.2022
 01.02.2022
 01.05.2021
+01.11.2022
 01.02.2022
 01.02.2022
 01.02.2022
@@ -554,8 +656,15 @@ Inkrafttreten
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -565,9 +674,16 @@ Inhalt geändert
 BAG-Fundstelle
 14-109
 21-111
+22-085
+22-085
+22-085
+22-085
 21-111
+22-085
+22-085
 21-111
 21-026
+22-085
 21-111
 21-111
 21-111
