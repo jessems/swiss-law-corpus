@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/101-115.html"
+version: "2022-11-01"
+source: "https://zh.odat.ch/cc/101-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -842,6 +842,14 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Kanton und Gemeinden können die Anwendung nachhaltiger Technologien fördern.
 
+###### Art. 102a[^7] Klima
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels und dessen Auswirkungen ein. Sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen. Insbesondere richten sie ihre Massnahmen darauf aus, die Treibhausgasemissionen bis zur Treibhausgasneutralität zu vermindern.
+
+<sup>2</sup> Sie sorgen dafür, dass dazu geeignete Massnahmen, namentlich in den Bereichen Siedlungsentwicklung, Gebäude, Verkehr, Land- und Forstwirtschaft sowie Industrie und Gewerbe, umgesetzt werden.
+
+<sup>3</sup> Sie können die Entwicklung und Anwendung von Technologien, Materialien und Prozessen fördern, die zum Klimaschutz und zur Anpassung an den Klimawandel beitragen.
+
 ###### Art. 103 Natur- und Heimatschutz
 
 <sup>1</sup> Kanton und Gemeinden sorgen für die Erhaltung und den Schutz der Tier- und Pflanzenwelt.
@@ -854,7 +862,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
-<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^7]
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^8]
 
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
@@ -1158,7 +1166,7 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^8].
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^9].
 
 # Übergangsbestimmung zur Änderung vom 23. April 2012
 
@@ -1169,8 +1177,9 @@ Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage b
 [^1]: OS 60, 185.
 [^2]: Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005 (BBl 2006, 341; OS 61, 11).
 [^3]: SR 101.
-[^4]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
+[^4]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
 [^5]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
 [^6]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
-[^7]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
-[^8]: LS 131.1.
+[^7]: Eingefügt durch Änderung vom 25. Oktober 2021 (OS 77, 457; ABl 2021-04-30). In Kraft seit 1. November 2022.
+[^8]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
+[^9]: LS 131.1.
