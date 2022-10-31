@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)"
 short: "LFE"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20220101-fr-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20221101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi sur les épizooties
 
 (LFE)[^1]
 
-du 1<sup>er</sup> juillet 1966 (État le 1<sup>er</sup> janvier 2022)
+du 1<sup>er</sup> juillet 1966 (État le 1<sup>er</sup> novembre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -671,7 +671,7 @@ L’OSAV:
 
 <sup>1</sup> Les cantons sont indemnisés pour les prestations visées à l’art. 57, al. 3, let. c, et 4, au moyen d’une contribution forfaitaire destinée à couvrir une partie des coûts du programme national de surveillance.
 
-<sup>2</sup> …[^136]
+<sup>2</sup> L’indemnité est octroyée dans la limite des crédits autorisés. Le Conseil fédéral fixe les critères de répartition de l’indemnité entre les cantons et définit la procédure de paiement.
 
 ###### Art. 58 Prescriptions militaires
 
@@ -683,13 +683,13 @@ Sont réservées les prescriptions fédérales concernant les animaux employés 
 
 <sup>2</sup> Si un canton n’a pas pris en temps utile les dispositions indispensables, le Conseil fédéral édictera provisoirement en lieu et place de ce canton les ordonnances nécessaires.
 
-###### Art. 59a[^137] Substitution
+###### Art. 59a[^136] Substitution
 
 <sup>1</sup> Le DFI édicte les dispositions de portée générale nécessaires selon le droit fédéral à la lutte contre les épizooties, lorsque les cantons négligent de le faire.
 
 <sup>2</sup> L’OSAV arrête, s’il y a lieu, les mesures requises en lieu et place des organes d’exécution défaillants des cantons.
 
-###### Art. 59b[^138] Opposition
+###### Art. 59b[^137] Opposition
 
 <sup>1</sup> Les décisions de l’OSAV peuvent faire l’objet d’une opposition.
 
@@ -697,7 +697,7 @@ Sont réservées les prescriptions fédérales concernant les animaux employés 
 
 <sup>3</sup> Le délai d’opposition est de 10 jours.
 
-###### Art. 60[^139] Communication
+###### Art. 60[^138] Communication
 
 Les dispositions cantonales d’exécution sont communiquées au DFI.
 
@@ -705,19 +705,19 @@ Les dispositions cantonales d’exécution sont communiquées au DFI.
 
 <sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Sont abrogées à cette date toutes les dispositions contraires à cette loi, notamment la loi fédérale du 13 juin 1917 sur les mesures à prendre pour combattre les épizooties[^140] et la loi fédérale du 28 septembre 1962 sur la lutte contre la tuberculose bovine[^141].
+<sup>2</sup> Sont abrogées à cette date toutes les dispositions contraires à cette loi, notamment la loi fédérale du 13 juin 1917 sur les mesures à prendre pour combattre les épizooties[^139] et la loi fédérale du 28 septembre 1962 sur la lutte contre la tuberculose bovine[^140].
 
 <sup>3</sup> Les dispositions abrogées restent applicables à tous les faits qui se sont produits durant leur validité.
 
-###### Art. 62[^142]
+###### Art. 62[^141]
 
-###### Art. 62a[^143] Disposition de coordination
+###### Art. 62a[^142] Disposition de coordination
 
-Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées (LCITES)[^144] ou la modification du 16 mars 2012 de la LFE entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 52 LFE est modifié comme suit:
+Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées (LCITES)[^143] ou la modification du 16 mars 2012 de la LFE entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 52 LFE est modifié comme suit:
 
-…[^145]
+…[^144]
 
-Date de l’entrée en vigueur: <br>Art. 53, al. 1: 1<sup>er</sup> janvier 1967[^146] <br>Les autres dispositions: 1<sup>er</sup> janvier 1968[^147]
+Date de l’entrée en vigueur: <br>Art. 53, al. 1: 1<sup>er</sup> janvier 1967[^145] <br>Les autres dispositions: 1<sup>er</sup> janvier 1968[^146]
 
 [^1]: Nouvelle teneur du titre selon le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juil. 1977 (RO 1977 1187; FF 1975 II 114).
 [^2]: RS 101
@@ -853,16 +853,15 @@ Date de l’entrée en vigueur: <br>Art. 53, al. 1: 1<sup>er</sup> janvier 1967[
 [^132]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
 [^133]: Introduite par le ch. I de la LF du 20 juin 2003 (RO 2003 4237; FF 2002 4395). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
 [^134]: Introduit par le ch. I de la LF du 16 mars 2012 (RO 2013 907; FF 2011 6479). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^135]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; 2022 486; FF 2019 4013).
-[^136]: Entre en vigueur ultérieurement (RO 2020 5749; 2021 680).
-[^137]: Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-[^138]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^139]: Nouvelle teneur selon le ch. II 53 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^140]: [RS 9 257; RO 1950 II 1528 art. 12 al. 2 1566, 1954 573 ch. I 1 963 art. 1 al. 1, 1956 138 art. 1 1285, 1959 642]
-[^141]: [RO 1963 181]
-[^142]: Introduit par le ch. I de la LF du 20 juin 1980 (RO 1980 1776; FF 1980 I 477). Abrogé par l’annexe ch. 8 de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^143]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^144]: RS 453; FF 2012 3227
-[^145]: La mod. peut être consultée au RO 2013 907.
-[^146]: ACF du 16 déc. 1966
-[^147]: ACF du 15 déc. 1967
+[^135]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, sous réserve de l’al. 2, en vigueur depuis le 1er nov. 2022 (RO 2020 5749; 2022 486; FF 2019 4013).
+[^136]: Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
+[^137]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^138]: Nouvelle teneur selon le ch. II 53 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^139]: [RS 9 257; RO 1950 II 1528 art. 12 al. 2 1566, 1954 573 ch. I 1 963 art. 1 al. 1, 1956 138 art. 1 1285, 1959 642]
+[^140]: [RO 1963 181]
+[^141]: Introduit par le ch. I de la LF du 20 juin 1980 (RO 1980 1776; FF 1980 I 477). Abrogé par l’annexe ch. 8 de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^142]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^143]: RS 453; FF 2012 3227
+[^144]: La mod. peut être consultée au RO 2013 907.
+[^145]: ACF du 16 déc. 1966
+[^146]: ACF du 15 déc. 1967

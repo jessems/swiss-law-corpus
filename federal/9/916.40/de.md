@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Tierseuchengesetz vom 1. Juli 1966 (TSG)"
 short: "TSG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20220101-de-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20221101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20221101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Tierseuchengesetz
 
 (TSG)[^1]
 
-vom 1. Juli 1966 (Stand am 1. Januar 2022)
+vom 1. Juli 1966 (Stand am 1. November 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -673,7 +673,7 @@ Das BLV:
 
 <sup>1</sup> Die Leistungen der Kantone nach Artikel 57 Absätze 3 Buchstabe c und 4 werden durch einen Pauschalbeitrag zur teilweisen Deckung der Kosten des nationalen Überwachungsprogramms abgegolten.
 
-<sup>2</sup> …<sup>[^136]</sup>
+<sup>2</sup> Die Abgeltung wird im Rahmen der bewilligten Kredite ausgerichtet. Der Bundesrat legt die Kriterien fest, nach denen die Abgeltung auf die einzelnen Kantone verteilt wird, und bestimmt das Verfahren für die Auszahlung.
 
 ###### Art. 58 Militärische Vorschriften
 
@@ -685,13 +685,13 @@ Die Vorschriften des Bundes über Tiere, die in militärischen Kursen, Truppenü
 
 <sup>2</sup> Hat ein Kanton die notwendigen Anordnungen nicht rechtzeitig getroffen, so erlässt der Bundesrat vorläufig die erforderlichen Verordnungen anstelle des Kantons.
 
-###### Art. 59a[^137] Ersatzvornahme
+###### Art. 59a[^136] Ersatzvornahme
 
 <sup>1</sup> Das EDI erlässt anstelle säumiger Kantone die allgemeinverbindlichen Anordnungen, die nach Bundesrecht zur Seuchenbekämpfung notwendig sind.
 
 <sup>2</sup> Das BLV verfügt anstelle säumiger kantonaler Vollzugsorgane im Einzelfall die notwendigen Massnahmen.
 
-###### Art. 59b[^138] Einsprache
+###### Art. 59b[^137] Einsprache
 
 <sup>1</sup> Verfügungen des BLV können mit Einsprache angefochten werden.
 
@@ -699,7 +699,7 @@ Die Vorschriften des Bundes über Tiere, die in militärischen Kursen, Truppenü
 
 <sup>3</sup> Die Einsprachefrist beträgt 10 Tage.
 
-###### Art. 60[^139] Mitteilung
+###### Art. 60[^138] Mitteilung
 
 Die Kantone bringen die Ausführungsvorschriften dem EDI zur Kenntnis.
 
@@ -707,19 +707,19 @@ Die Kantone bringen die Ausführungsvorschriften dem EDI zur Kenntnis.
 
 <sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-<sup>2</sup> Auf den nämlichen Zeitpunkt sind alle diesem Gesetz widersprechenden Vorschriften aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917[^140] betreffend die Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962[^141] über die Bekämpfung der Rindertuberkulose.
+<sup>2</sup> Auf den nämlichen Zeitpunkt sind alle diesem Gesetz widersprechenden Vorschriften aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917[^139] betreffend die Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962[^140] über die Bekämpfung der Rindertuberkulose.
 
 <sup>3</sup> Die aufgehobenen Bestimmungen bleiben auf alle während ihrer Gültigkeitsdauer eingetretenen Tatsachen anwendbar.
 
-###### Art. 62[^142]
+###### Art. 62[^141]
 
-###### Art. 62a[^143] Koordinationsbestimmung
+###### Art. 62a[^142] Koordinationsbestimmung
 
-Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^144] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 16. März 2012 des TSG zuerst in Kraft tritt, wird Artikel 52 TSG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
+Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^143] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 16. März 2012 des TSG zuerst in Kraft tritt, wird Artikel 52 TSG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
 
-…[^145]
+…[^144]
 
-Datum des Inkrafttretens: <br>Art. 53 Abs. 1: 1. Jan. 1967[^146] <br>die übrigen Bestimmungen: 1. Januar 1968[^147]
+Datum des Inkrafttretens: <br>Art. 53 Abs. 1: 1. Jan. 1967[^145] <br>die übrigen Bestimmungen: 1. Januar 1968[^146]
 
 [^1]: Fassung des Tit. gemäss Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1977 (AS 1977 1187; BBl 1975 II 106).
 [^2]: SR 101
@@ -855,16 +855,15 @@ Datum des Inkrafttretens: <br>Art. 53 Abs. 1: 1. Jan. 1967[^146] <br>die übrige
 [^132]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
 [^133]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003 (AS 2003 4237; BBl 2002 4721). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
 [^134]: Eingefügt durch Ziff. I des BG vom 16. März 2012 (AS 2013 907; BBl 2011 7027). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^135]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^136]: Tritt zu einem späteren Zeitpunkt in Kraft (AS 2020 5749).
-[^137]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
-[^138]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^139]: Fassung gemäss Ziff. II 53 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^140]: [BS 9 261; AS 1950 II 1482 Art. 12 Abs. 2 1523, 1954 559 Ziff. I 1 937 Art. 1 Abs. 1, 1956 134 Art. 1 1203, 1959 620]
-[^141]: [AS 1963 185]
-[^142]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1776; BBl 1980 I 477). Aufgehoben durch Anhang Ziff. 8 des BG vom 22. März 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^143]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^144]: SR 453; BBl 2012 3465
-[^145]: Die Änd. kann unter AS 2013 907 konsultiert werden.
-[^146]: BRB vom 16. Dez. 1966
-[^147]: BRB vom 15. Dez. 1967 (AS 1967 2115)
+[^135]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021, Abs. 2 in Kraft seit 1. Nov. 2022 (AS 2020 5749; 2022 486; BBl 2019 4175).
+[^136]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
+[^137]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^138]: Fassung gemäss Ziff. II 53 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^139]: [BS 9 261; AS 1950 II 1482 Art. 12 Abs. 2 1523, 1954 559 Ziff. I 1 937 Art. 1 Abs. 1, 1956 134 Art. 1 1203, 1959 620]
+[^140]: [AS 1963 185]
+[^141]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1776; BBl 1980 I 477). Aufgehoben durch Anhang Ziff. 8 des BG vom 22. März 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^142]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^143]: SR 453; BBl 2012 3465
+[^144]: Die Änd. kann unter AS 2013 907 konsultiert werden.
+[^145]: BRB vom 16. Dez. 1966
+[^146]: BRB vom 15. Dez. 1967 (AS 1967 2115)

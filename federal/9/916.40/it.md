@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE)"
 short: "LFE"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20220101-it-xml-2.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20221101/it/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20221101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge sulle epizoozie
 
 (LFE)
 
-del 1° luglio 1966 (Stato 1° gennaio 2022)
+del 1° luglio 1966 (Stato 1° novembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -604,13 +604,7 @@ L’autore[^101] può essere, inoltre, condannato al pagamento delle tasse eluse
 
 <sup>3</sup> Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.[^116]
 
-###### Art. 53a[^117] Recepimento di prescrizioni e di norme internazionali armonizzate
-
-<sup>1</sup> Nell’emanare disposizioni, il Consiglio federale tiene conto di direttive, raccomandazioni, prescrizioni e norme tecniche armonizzate a livello internazionale.
-
-<sup>2</sup> Nell’ambito della presente legge, il Consiglio federale può dichiarare applicabili determinate prescrizioni e norme tecniche armonizzate sul piano internazionale. Può autorizzare l’Ufficio federale di veterinaria ad adeguare aspetti tecnici d’importanza minore alle prescrizioni e norme dichiarate applicabili.
-
-<sup>3</sup> Il Consiglio federale può eccezionalmente stabilire una modalità di pubblicazione particolare delle prescrizioni e norme dichiarate applicabili e decidere di rinunciare alla traduzione nelle lingue ufficiali.
+###### Art. 54a[^117]
 
 ###### Art. 53b[^118] Collaborazione internazionale
 
@@ -675,7 +669,7 @@ L’USAV:
 
 <sup>1</sup> Per le prestazioni di cui all’articolo 57 capoversi 3 lettera c e 4 i Cantoni sono indennizzati con un importo forfettario a parziale copertura dei costi per l’esecuzione del programma nazionale di sorveglianza.
 
-<sup>2</sup> ...[^135]
+<sup>2</sup> L’indennità è versata entro i limiti dei crediti stanziati. Il Consiglio federale stabilisce i criteri di ripartizione delle indennità tra i singoli Cantoni e determina la procedura per il versamento.
 
 ###### Art. 58 Prescrizioni militari
 
@@ -687,13 +681,13 @@ Le prescrizioni federali concernenti gli animali adoperati o condotti in corsi m
 
 <sup>2</sup> Se un Cantone non emana per tempo le disposizioni necessarie, esse saranno provvisoriamente emanate, in sua vece, dal Consiglio federale.
 
-###### Art. 59a[^136] Sostituzione
+###### Art. 59a[^135] Sostituzione
 
 <sup>1</sup> Il DFI emana, in luogo dei Cantoni che non vi hanno provvisto, le disposizioni d’obbligatorietà generale che sono necessarie secondo il diritto federale per la lotta contro le epizoozie.
 
 <sup>2</sup> L’USAV dispone, in luogo degli organi esecutivi cantonali che non vi hanno provvisto, le misure necessarie nel singolo caso.
 
-###### Art. 59b[^137] Opposizione
+###### Art. 59b[^136] Opposizione
 
 <sup>1</sup> Le decisioni dell’USAV possono essere impugnate con opposizione.
 
@@ -701,7 +695,7 @@ Le prescrizioni federali concernenti gli animali adoperati o condotti in corsi m
 
 <sup>3</sup> Il termine di opposizione è di dieci giorni.
 
-###### Art. 60[^138] Comunicazione
+###### Art. 60[^137] Comunicazione
 
 I Cantoni comunicano le disposizioni d’esecuzione al DFI.
 
@@ -709,21 +703,21 @@ I Cantoni comunicano le disposizioni d’esecuzione al DFI.
 
 <sup>1</sup> Il Consiglio federale stabilisce l’entrata in vigore della presente legge.
 
-<sup>2</sup> Alla stessa data sono abrogate tutte le prescrizioni contrarie a essa, segnatamente la legge federale del 13 giugno 1917[^139] sulle misure per combattere le epizoozie e la legge federale del 28 settembre 1962[^140] concernente la lotta contro la tubercolosi dei bovini.
+<sup>2</sup> Alla stessa data sono abrogate tutte le prescrizioni contrarie a essa, segnatamente la legge federale del 13 giugno 1917[^138] sulle misure per combattere le epizoozie e la legge federale del 28 settembre 1962[^139] concernente la lotta contro la tubercolosi dei bovini.
 
 <sup>3</sup> Le disposizioni abrogate rimangono applicabili ai fatti avvenuti durante la loro validità.
 
-###### Art. 62[^141]
+###### Art. 62[^140]
 
-###### Art. 62a[^142] Disposizione di coordinamento
+###### Art. 62a[^141] Disposizione di coordinamento
 
-Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo 2012[^143] sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la modifica del 16 marzo 2012 della LFE, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, l’articolo 52 LFE sarà modificato come segue:
+Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo 2012[^142] sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la modifica del 16 marzo 2012 della LFE, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, l’articolo 52 LFE sarà modificato come segue:
 
-...[^144]
+...[^143]
 
 Data dell’entrata in vigore:
 
-art. 53 cpv. 1: 1° gennaio 1967[^145] <br>le altre disposizioni: 1° gennaio 1968[^146]
+art. 53 cpv. 1: 1° gennaio 1967[^144] <br>le altre disposizioni: 1° gennaio 1968[^145]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
@@ -841,7 +835,7 @@ art. 53 cpv. 1: 1° gennaio 1967[^145] <br>le altre disposizioni: 1° gennaio 19
 [^114]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
 [^115]: Introdotto dal n. I della LF del 16 mar. 2012 (RU 2013 907; FF 2011 6259). Nuovo testo giusta l’all. n. 41 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^116]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
-[^117]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal giu. 2008 (RU 2008 2269; FF 2006 5015).
+[^117]: Introdotto dal n. I della LF del 5 ott. 2007 (RU 2008 2269; FF 2006 5015). Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5749; FF 2019 3451).
 [^118]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
 [^119]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
 [^120]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
@@ -858,16 +852,15 @@ art. 53 cpv. 1: 1° gennaio 1967[^145] <br>le altre disposizioni: 1° gennaio 19
 [^131]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5749; FF 2019 3451).
 [^132]: Introdotta dal n. I della LF del 20 giu. 2003 (RU 2003 4237; FF 2003 3930). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5749; FF 2019 3451).
 [^133]: Introdotto dal n. I della LF del 16 mar. 2012 (RU 2013 907; FF 2011 6259). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5749; FF 2019 3451).
-[^134]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5749; FF 2019 3451).
-[^135]: Non ancora in vigore (RU 2021 680).
-[^136]: Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1776; FF 1980 I 469).
-[^137]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
-[^138]: Nuovo testo giusta il n. II 53 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^139]: [CS 9 264; RU 1950 II 1493 art. 12 cpv. 2 1527, 1954 455 n. I 1 857 art. 1 cpv. 1, 1956 142 art. 1 1299, 1959 622]
-[^140]: [RU 1963 189]
-[^141]: Introdotto dal n. I della LF del 20 giu. 1980 (RU 1980 1776; FF 1980 I 469). Abrogato dall’all. n. 8 della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^142]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
-[^143]: RS 453
-[^144]: La mod. può essere consultata alla RU 2013 907.
-[^145]: Art. 1 cpv. 2 DCF del 16 dic. 1966.
-[^146]: Art. 1 DCF del 15 dic. 1967 (RU 1967 2092).
+[^134]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021, il cpv. 2 dal 1° nov. 2022 (RU 2020 5749; 2022 486; FF 2019 3451).
+[^135]: Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1776; FF 1980 I 469).
+[^136]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
+[^137]: Nuovo testo giusta il n. II 53 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^138]: [CS 9 264; RU 1950 II 1493 art. 12 cpv. 2 1527, 1954 455 n. I 1 857 art. 1 cpv. 1, 1956 142 art. 1 1299, 1959 622]
+[^139]: [RU 1963 189]
+[^140]: Introdotto dal n. I della LF del 20 giu. 1980 (RU 1980 1776; FF 1980 I 469). Abrogato dall’all. n. 8 della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^141]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907; FF 2011 6259).
+[^142]: RS 453
+[^143]: La mod. può essere consultata alla RU 2013 907.
+[^144]: Art. 1 cpv. 2 DCF del 16 dic. 1966.
+[^145]: Art. 1 DCF del 15 dic. 1967 (RU 1967 2092).
