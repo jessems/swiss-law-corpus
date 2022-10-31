@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "172.16"
-title: "Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung"
+title: "Rechtsetzungsverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://zh.odat.ch/cc/172.16-091.html"
+version: "2022-11-01"
+source: "https://zh.odat.ch/cc/172.16-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22671"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung (Rechtsetzungsverordnung)
+Rechtsetzungsverordnung (RSV)[^1]
 
-(vom 29. November 2000)[^1]
+(vom 29. November 2000)[^2]
 
 Der Regierungsrat beschliesst:
 
@@ -38,34 +38,47 @@ Der Regierungsrat erlässt Richtlinien für die Rechtsetzung.
 
 # II. Gesetzgebungsdienst und Redaktionskommission
 
-###### § 5 Organisation
+###### § 5[^1] Organisation – a. Gesetzgebungsdienst
 
-Die Direktion der Justiz und des Innern führt einen Gesetzgebungsdienst.
+Die Direktion der Justiz und des Innern führt den Gesetzgebungsdienst.
 
-###### § 6 Aufgaben
+###### § 6[^1] b. Redaktionskommission
 
-<sup>1</sup> Der Gesetzgebungsdienst koordiniert die Rechtsetzung im Kanton.
+<sup>1</sup> Die Redaktionskommission setzt sich zusammen aus der Staatsschreiberin oder dem Staatsschreiber, der stellvertretenden Staatsschreiberin oder dem stellvertretenden Staatsschreiber und drei weiteren, vom Regierungsrat gewählten Mitgliedern.
 
-<sup>2</sup> Er steht der federführenden Verwaltungsstelle bei der Erarbeitung von neuen oder zu ändernden Erlassen beratend zur Verfügung und prüft auf deren Veranlassung die Normkonzepte und Erlassentwürfe in rechtlicher und gesetzgebungstechnischer Hinsicht, insbesondere hinsichtlich
+<sup>2</sup> Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz. Sie oder er kann sich durch die stellvertretende Staatsschreiberin oder den stellvertretenden Staatsschreiber vertreten lassen.
 
-- a. Übereinstimmung mit höherrangigem Recht,
-- b. Auswirkungen auf die bestehende Rechtsordnung,
+###### § 7[^1] Aufgaben
+
+<sup>1</sup> Der Gesetzgebungsdienst berät die federführenden Verwaltungsstellen bei der Erarbeitung von neuen oder zu ändernden Erlassen. Er führt eine Liste der im Kantonsrat hängigen Verfassungs- und Gesetzesänderungen.
+
+<sup>2</sup> Die Redaktionskommission berät den Regierungsrat in allgemeinen Fragen der Rechtsetzung.
+
+<sup>3</sup> Der Gesetzgebungsdienst und die Redaktionskommission prüfen alle Erlassentwürfe vor der Antragstellung an den Regierungsrat in rechtlicher und gesetzgebungstechnischer Hinsicht, insbesondere in Bezug auf die
+
+- a. Klarheit und Verständlichkeit,
+- b. sprachliche und formale Richtigkeit,
 - c. Systematik des Aufbaus,
-- d. Klarheit und Verständlichkeit.
+- d. Übereinstimmung mit höherrangigem Recht,
+- e. Auswirkungen auf die bestehende Rechtsordnung.
 
-###### § 7 Redaktionskommission
+###### § 7a[^3] Verfahren – a. Gesetzgebungsdienst
 
-<sup>1</sup> Die Redaktionskommission berät den Regierungsrat in allgemeinen Fragen der Rechtsetzung und prüft alle Erlasse vor Antragstellung an den Regierungsrat auf formale und sprachliche Richtigkeit.
+<sup>1</sup> Die für die Antragstellung zuständige Direktion übermittelt den Erlassentwurf rechtzeitig dem Gesetzgebungsdienst zur Prüfung.
 
-<sup>2</sup> Der Staatsschreiber führt den Vorsitz. Der Regierungsrat bezeichnet zwei weitere Mitglieder.
+<sup>2</sup> Der Gesetzgebungsdienst prüft den Entwurf und die zuständige Direktion bereinigt diesen.
 
-<sup>3</sup> Der Gesetzgebungsdienst bereitet die Sitzungen vor und führt das Sekretariat.
+<sup>3</sup> Der Gesetzgebungsdienst übermittelt den bereinigten Entwurf mit seiner Stellungnahme an die Redaktionskommission.
 
-# III. Das Rechtsetzungsverfahren
+###### § 8[^1] b. Redaktionskommission
 
-###### § 8 Liste der Rechtsetzungsvorhaben
+<sup>1</sup> Die Redaktionskommission berät den Entwurf an einer Sitzung. Die oder der Vorsitzende kann auf eine Sitzung verzichten.
 
-Der Gesetzgebungsdienst führt eine Liste der konkreten Rechtsetzungsvorhaben. Die federführende Verwaltungsstelle meldet zu diesem Zweck die Rechtsetzungsvorhaben bei Aufnahme der Arbeiten und gibt ihren Zeitplan bekannt.
+<sup>2</sup> An einer Sitzung wirken drei Mitglieder der Redaktionskommission mit.
+
+<sup>3</sup> Eine Vertretung des Gesetzgebungsdienstes und der zuständigen Direktion nehmen mit beratender Stimme teil.
+
+# III. Das Rechtsetzungsverfahren[^3]
 
 ###### § 9 Rechtsänderungen von besonderer Tragweite – 1. Qualifizierung und Planung
 
@@ -133,4 +146,6 @@ Mit der Eröffnung der Vernehmlassung werden in der Regel die Direktionen und di
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-[^1]: OS 56, 391.
+[^1]: Fassung gemäss RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft seit 1. November 2022.
+[^2]: OS 56, 391.
+[^3]: Eingefügt durch RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft seit 1. November 2022.
