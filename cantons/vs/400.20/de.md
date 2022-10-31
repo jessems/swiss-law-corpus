@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.20"
 title: "Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.20/versions/2832/show_as_json"
+version: "2022-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.20/versions/3081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32196"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Personal der obligatorischen Schulzeit und der allgemein
 
 (VPOS)
 
-vom 20.06.2012 (Stand 01.09.2020)
+vom 20.06.2012 (Stand 01.11.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -250,6 +250,14 @@ verordnet:[^1]
 
 <sup>5</sup> Der Staatsrat beschliesst mittels Weisungen oder Entscheid die notwendigen Bestimmungen.
 
+###### Art. 18a \* Meldung von Unregelmässigkeiten und Missständen
+
+<sup>1</sup> Das Personal meldet der Whistleblowingstelle des Staates Wallis die Unregelmässigkeiten und Missstände, von denen sie bei der Ausübung ihrer Funktion Kenntnis erhalten haben. Hinweise von Dritten müssen nur dann gemeldet werden, wenn ausreischende Beweise vorliegen oder der Sachverhalt glauhaft dargelegt wurde.
+
+<sup>2</sup> Die Whistleblowingstelle des Staates Wallis ermittelt den Sachverhalt und trifft die erforderlichen Massnahmen. Insbesondere stellt sie die Anonymität des Personals sicher.
+
+<sup>3</sup> Niemand darf beruflich benachteiligt werden, weil er in gutem Glauben eine Unregelmässigkeit gemeldet hat.
+
 ###### Art. 19 Schutz der Gesundheit und Sicherheit
 
 <sup>1</sup> Der Staat Wallis sieht die notwendigen personellen, finanziellen und infrastrukturellen Mittel vor, welche notwendig sind, um Massnahmen zur Vorbeugung beruflicher Gefahren umzusetzen.
@@ -418,6 +426,7 @@ CSW BO/Abl. 27/2012
 | 18.12.2019 | 01.01.2020 | Art. 22 Abs. 1 | geändert | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 25 Abs. 1 | geändert | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 26a | eingefügt | RO/AGS 2020-011 |
+| 26.10.2022 | 01.11.2022 | Art. 18a | eingefügt | RO/AGS 2022-078 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -449,6 +458,7 @@ CSW BO/Abl. 27/2012
 | Art. 16c | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 18 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 18 Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
+| Art. 18a | 26.10.2022 | 01.11.2022 | eingefügt | RO/AGS 2022-078 |
 | Art. 19a | 18.12.2019 | 01.09.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 20 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
 | Art. 20 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |

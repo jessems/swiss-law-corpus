@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.20"
 title: "Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.20/versions/2832/show_as_json"
+version: "2022-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.20/versions/3081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32196"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur le personnel de la scolarité obligatoire et de l'enseignement
 
 (OPSO)
 
-du 20.06.2012 (état 01.09.2020)
+du 20.06.2012 (état 01.11.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -250,6 +250,14 @@ ordonne:[^1]
 
 <sup>5</sup> Le Conseil d’Etat arrête, par voie de directive ou de décision, les dispositions nécessaires.
 
+###### Art. 18a \* Signalement des irrégularités et dysfonctionnements
+
+<sup>1</sup> Les membres du personnel signalent à l’instance de lanceur d’alerte de l’Etat du Valais les irrégularités et dysfonctionnements dont ils ont eu connaissance dans l’exercice de leur fonction. Les indications de tiers ne doivent être signalées que s'il existe des preuves suffisantes ou si les faits sont allégués avec vraisemblance.
+
+<sup>2</sup> L’instance de lanceur d’alerte de l’Etat du Valais établit les faits et prend les mesures nécessaires. Elle garantit notamment l'anonymat des membres du personnel.
+
+<sup>3</sup> Nul ne doit subir un désavantage sur le plan professionnel pour avoir, de bonne foi, annoncé une irrégularité.
+
 ###### Art. 19 Protection de la santé et sécurité
 
 <sup>1</sup> L'Etat du Valais prévoit les moyens humains, financiers et d’infrastructures nécessaires à la mise en place de mesures de prévention des risques professionnels.
@@ -418,6 +426,7 @@ RCV BO/Abl. 27/2012
 | 18.12.2019 | 01.01.2020 | Art. 22 al. 1 | modifié | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 25 al. 1 | modifié | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 26a | introduit | RO/AGS 2020-011 |
+| 26.10.2022 | 01.11.2022 | Art. 18a | introduit | RO/AGS 2022-078 |
 
 # Tableau des modifications par disposition
 
@@ -449,6 +458,7 @@ RCV BO/Abl. 27/2012
 | Art. 16c | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
 | Art. 18 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 18 al. 2 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
+| Art. 18a | 26.10.2022 | 01.11.2022 | introduit | RO/AGS 2022-078 |
 | Art. 19a | 18.12.2019 | 01.09.2020 | introduit | RO/AGS 2020-011 |
 | Art. 20 | 18.12.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-011 |
 | Art. 20 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
