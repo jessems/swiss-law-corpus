@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "A 4 05.04"
 title: "Règlement concernant la détermination des communes d’origine des citoyens genevois"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/218186/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/223475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31211"
 format: "pdf"
 ---
 
-rsGE A 4 05.04: Règlement concernant la détermination des communes d’origine des ...
+rsGE A 4 05.04: Règlement concernant la détermination des communes d’origine des citoyens genevois ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2015
+Dernières modifications au 1er novembre 2022
 
 Règlement concernant la
 détermination des communes
@@ -64,30 +64,31 @@ commune d’origine est celle qui est désignée dans l’acte de naturalisation
 laquelle le nouveau citoyen a acquis le droit de commune que celle à laquelle il doit ressortir;
 e) dans tous les cas où les lois ont institué de nouvelles communes par division des anciennes, les citoyens
 ressortissant aux communes intéressées par ces modifications prennent comme communes d’origine
-
-Source SILGENEVE PUBLIC, 1
-
-rsGE A 4 05.04: Règlement concernant la détermination des communes d’origine des ...
 celles sur le territoire desquelles ils résidaient, eux ou leurs ascendants, au moment de la division de la
 commune primitive et de la constitution de la nouvelle commune.
+Source SILGENEVE PUBLIC, 1
+
+rsGE A 4 05.04: Règlement concernant la détermination des communes d’origine des citoyens genevois ...
+
 Art. 2
 1 La chancellerie d’Etat suit les dispositions ci-dessus dans l’établissement des actes d’origine, des certificats
 de nationalité et des autres documents qui émanent d’elle. Elle vérifie et corrige s’il y a lieu toutes les anciennes
 preuves de nationalité et en tient registre.
-2 Le service état civil et légalisations procède de même pour la rédaction des actes d’état civil et la tenue des
-registres de familles.(3)
+2 Le secteur état civil spécialisé du service état civil, naturalisations et légalisations (4) procède de même pour la
+rédaction des actes d’état civil et la tenue des registres de familles. (3)
 
 RSG
 
 Intitulé
 
-A 4 05.04 R concernant la détermination des
-communes d’origine des citoyens
-genevois
+A 4 05.04 R concernant la détermination
+des communes d’origine des
+citoyens genevois
 Modifications :
 1. n.t. : 1°cons.
 2. n.t. : 2°cons.; a. : 1°cons.
 3. n.t. : 2/2
+4. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 
 Date
 d'adoption
@@ -102,9 +103,11 @@ vigueur
 30.12.1958
 29.11.2004
 17.12.2014
+01.11.2022
 
 01.04.1959
 07.12.2004
 01.01.2015
+01.11.2022
 
 Source SILGENEVE PUBLIC, 2
