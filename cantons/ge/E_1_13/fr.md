@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218417/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/223480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er novembre 2022
 
 Loi sur l’état civil
 (LEC)
@@ -63,7 +63,7 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 les locaux nécessaires.
 Art. 5(3)
 Autorité de surveillance
-Le département de la sécurité, de la population et de la santé(19) (ci-après : département) constitue l’autorité de
+Le département de la sécurité, de la population et de la santé (19) (ci-après : département) constitue l’autorité de
 surveillance de l’état civil.
 Art. 6(14) Délégation de compétence
 La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil
@@ -73,7 +73,6 @@ mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur l
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 13: Loi sur l’état civil (LEC)
-
 Art. 7(3)
 Attributions du département de la sécurité, de la population et de la santé (19)
 Le département est l’autorité compétente dans les cas suivants :
@@ -86,10 +85,10 @@ a) déclaration de naissance (art. 61, al. 3, ordonnance fédérale); (9)
 b) déclaration du décès d’une personne inconnue (art. 77, ordonnance fédérale).
 Art. 9(7)
 Conservation de documents
-Le service état civil et légalisations(18), dont l’organisation et les attributions sont fixées par un règlement du
-Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers,
-ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires
-pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
+Le service état civil, naturalisations et légalisations (20), dont l’organisation et les attributions sont fixées par un
+règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains
+documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de
+sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
 Art. 10
 Règlement d’exécution
 Le Conseil d’Etat édicte le règlement d’exécution en matière d’état civil. Il fixe le tarif des émoluments.
@@ -137,6 +136,7 @@ Modifications :
 n.t. : 2°cons., 5, 7-9, 12, 14-15;
 a. : 3/2
 4. n.t. : 6
+5. n.t. : 1, 2/3, 9, 11
 
 Date
 d'adoption
@@ -157,12 +157,13 @@ vigueur
 01.01.1978
 
 07.05.1981
+15.10.1987
 
 01.01.1982
+01.01.1988
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 13: Loi sur l’état civil (LEC)
-5. n.t. : 1, 2/3, 9, 11
 6. n.t. : 2/3, 6, 9
 7. n.t. : 9
 8. n.t. : dénomination du département (5,
@@ -185,13 +186,12 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 7 (note), 9)
 19. n.t. : rectification selon 7C/1, B 2 05 (5,
 7 (note))
+20. n.t. : rectification selon 7C/1, B 2 05 (9)
 
-15.10.1987
 08.06.1989
 13.03.1992
 28.04.1994
 
-01.01.1988
 05.08.1989
 09.05.1992
 25.06.1994
@@ -231,5 +231,9 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 31.08.2021
 
 31.08.2021
+
+01.11.2022
+
+01.11.2022
 
 Source SILGENEVE PUBLIC, 3
