@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 27"
 title: "Loi sur le partenariat"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/218424/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/223477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31299"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 27: Loi sur le partenariat (LPart-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 mai 2019
+Dernières modifications au 1er novembre 2022
 
 Loi sur le partenariat
 (LPart-GE)
@@ -64,18 +64,16 @@ avec effet au jour de l’enregistrement de celui-ci.(1)
 5 Le partenariat est également dissous d’office si l’un des partenaires ou les deux se marient, avec effet au jour
 du mariage.(1)
 Art. 5
-
 Registre cantonal du partenariat(1)
-
+1 Le service état civil, naturalisations et légalisations (5) tient un registre cantonal du partenariat. Les officiers ou
+collaborateurs d'état civil lui communiquent dans les 3 jours les déclarations d'enregistrement de partenariat et
+leur résiliation. Le registre est soumis à la législation sur la protection des données. (2)
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 27: Loi sur le partenariat (LPart-GE)
-1 Le service état civil et légalisations(4) tient un registre cantonal du partenariat. Les officiers ou collaborateurs
+2 Le service état civil, naturalisations et légalisations (5) radie d’office les partenariats qui ont pris fin en vertu d’un
 
-d'état civil lui communiquent dans les 3 jours les déclarations d'enregistrement de partenariat et leur résiliation.
-Le registre est soumis à la législation sur la protection des données. (2)
-2 Le service état civil et légalisations (4) radie d’office les partenariats qui ont pris fin en vertu d’un des motifs
-d’exclusion de l’article 3.(2)
+des motifs d’exclusion de l’article 3.(2)
 3 Le registre cantonal du partenariat n’est pas accessible au public. Seuls les services concernés de l’Etat ou
 des communes y ont accès.
 Art. 6
@@ -111,6 +109,8 @@ n.t. : 2/c
 5/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (5/1,
 5/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (5/1,
+5/2)
 
 Date
 d'adoption
@@ -135,5 +135,9 @@ vigueur
 14.05.2019
 
 14.05.2019
+
+01.11.2022
+
+01.11.2022
 
 Source SILGENEVE PUBLIC, 2
