@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.201"
 title: "Einführungsverordnung zum Ausländer- und Integrationsgesetz sowie zum Asylgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188840/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23592"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zum Ausländer- und Integrationsgesetz sowie
 zum Asylgesetz (EV AIG und AsylG)
-vom 20.05.2020 (Stand 01.07.2020)
+vom 20.05.2020 (Stand 01.11.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 3 Absatz 2 und 3, Artikel 4 Absatz 2, Artikel 8, Artikel 11 Absatz 2, Artikel 13 Absatz 2, Artikel 22 Absatz 2, Artikel 29 Absatz 2, Artikel 36,
@@ -32,6 +32,11 @@ Amt für Bevölkerungsdienste
 1
 Das Amt für Bevölkerungsdienste (ABEV) ist die zuständige Stelle der Sicherheitsdirektion zum Vollzug des Bundesgesetzes vom 16. Dezember 2005 über
 die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)2).
+Art. 1a *
+Kantonspolizei
+1
+Der Kantonspolizei obliegt der Vollzug der Ausländer- und Asylgesetzgebung,
+soweit der Einsatz von polizeilichen Massnahmen oder polizeilichem Zwang erforderlich ist.
 Art. 2
 Amt für Wirtschaft
 1
@@ -40,30 +45,29 @@ arbeitsmarktlichen Vorentscheid.
 2
 
 a
-b
-c
-d
-
-1)
 
 Es teilt zustimmende arbeitsmarktliche Vorentscheide mit
 der Gesuchstellerin oder dem Gesuchsteller,
-dem ABEV,
-den Migrationsbehörden der Städte Bern, Biel und Thun,
-dem Amt für Integration und Soziales (AIS).
 
 BSG 122.20
 SR 142.20
 * Änderungstabellen am Schluss des Erlasses
 20-054
+1)
 2)
 
 122.201
 
 2
 
-3
+b
+c
+d
 
+dem ABEV,
+den Migrationsbehörden der Städte Bern, Biel und Thun,
+dem Amt für Integration und Soziales (AIS).
+3
 Der arbeitsmarktliche Vorentscheid ist für die Migrationsbehörden verbindlich,
 wobei die Aufenthaltsregelung trotz des zustimmenden Vorentscheids aus
 anderen als wirtschaftlichen oder arbeitsmarktlichen Gründen verweigert werden kann.
@@ -84,7 +88,8 @@ d
 melden dem ABEV Änderungen des Personenstands von ausländischen
 Personen,
 e
-überwachen die Befolgung der Anordnungen und Verfügungen des ABEV,
+überwachen die Befolgung der Anordnungen und Verfügungen des
+ABEV,
 f
 überweisen dem ABEV eingehende ausländerrechtliche Gesuche und geben dabei die für den Entscheid massgeblichen Umstände wie insbesondere zur Integration bekannt,
 g
@@ -132,10 +137,10 @@ Das ABEV ist für die Gewährung der Nothilfe zuständig.
 
 Andere kantonale Stellen und die Gemeinden verweisen Personen gemäss
 Artikel 6 EG AIG und AsylG, die bei ihnen um Sozialhilfe oder Nothilfe ersuchen, an das ABEV.
-3
-
 Ist ein anderer Kanton für den Vollzug der Wegweisung von Personen gemäss Artikel 6 Absatz 1 EG AIG und AsylG zuständig, verweist das ABEV sie
 an diesen.
+3
+
 Art. 7
 Fehlende Bedürftigkeit
 1
@@ -173,6 +178,9 @@ Tag der Geburt.
 Die Kostenübernahme dauert bis und mit dem Tag, an dem
 
 a
+b
+c
+d
 
 die Person die Schweiz definitiv verlassen hat oder unkontrolliert ausgereist ist,
 die Person für den Vollzug der Wegweisung polizeilich angehalten wird,
@@ -180,19 +188,15 @@ eine Aufenthaltsbewilligung erteilt wird oder ein gesetzlicher Anspruch auf
 eine solche entsteht oder
 die Person verstirbt.
 
-b
-c
-d
-
 Art. 9
 Bargeldauszahlung
 1
-Das ABEV kann statt Sachleistungen gemäss Artikel 16 Absatz 2 Buchstabe b
-EG AIG und AsylG eine Bargeldauszahlung ausrichten.
+Das ABEV kann statt Sachleistungen gemäss Artikel 16 Absatz 2 Buchstabe
+b EG AIG und AsylG eine Bargeldauszahlung ausrichten.
 2
 
 Die Bargeldauszahlung ist abgestuft nach der Grösse der Familieneinheit
-bzw. des Haushalts und beträgt pro Tag
+bzw. des Haushalts und beträgt pro Tag *
 Anzahl Personen
 
 Pro Person (CHF)
@@ -202,67 +206,69 @@ Haushalt (CHF)
 
 1
 
-8.00
+10.00 *
 
-8.00
+10.00 *
 
 2
 
-7.50
+10.00 *
 
-15.00
+20.00 *
 
 3
 
-7.00
+10.00 *
 
-21.00
+30.00 *
 
 4
 
-6.50
+9.50 *
 
-26.00
+38.00 *
 
 5
 
-6.00
+9.00 *
 
-30.00
+45.00 *
 
 6
 
-6.00
+8.50 *
 
-36.00
+51.00 *
 
 7
 
-5.50
+8.00 *
 
-38.50
+56.00 *
 
-8
+8*
 
-5.50
+…
 
-44.00
+…
 
-9
+9*
 
-5.00
+…
 
-45.00
+…
 
-10
+10 *
 
-5.00
+…
 
-50.00
+…
 
+Bei Familieneinheiten bzw. Haushalten mit mehr als sieben Personen werden
+je weitere Person 4.00 Franken hinzugerechnet.
 3
 
-Sie erfolgt mindestens wöchentlich.
+Die Bargeldauszahlung erfolgt bei einer Unterbringung in einer Kollektivunterkunft mindestens wöchentlich. *
 
 5
 
@@ -291,26 +297,26 @@ eine ausreichende Betriebshaftpflichtversicherung.
 Sie stellen dem ABEV fristgerecht alle Informationen zur Verfügung, die für
 die Steuerung des Angebots, die Qualitätssicherung und die Überprüfung der
 Leistungskosten erforderlich sind.
+Die erforderlichen Fachkompetenzen gemäss Artikel 11 Absatz 1 Buchstabe
+a EG AIG und AsylG erfüllt insbesondere, wer über eine abgeschlossene
+Berufsausbildung im Sozialbereich oder mehrjährige Berufserfahrung darin verfügt.
 3
 
-Die erforderlichen Fachkompetenzen gemäss Artikel 11 Absatz 1 Buchstabe a
-EG AIG und AsylG erfüllt insbesondere, wer über eine abgeschlossene Berufsausbildung im Sozialbereich oder mehrjährige Berufserfahrung darin verfügt.
 Art. 11
 Betrieb von Kollektivunterkünften
 1
-Beim Betrieb von Kollektivunterkünften gemäss Artikel 16 Absatz 2 Buchstabe
-a des Gesetzes gelten die Vorschriften gemäss Artikel 37 und 38 der Verordnung vom 20. Mai 2020 über die Sozialhilfe im Asyl- und Flüchtlingsbereich
+Beim Betrieb von Kollektivunterkünften gemäss Artikel 16 Absatz 2 Buchstabe a des Gesetzes gelten die Vorschriften gemäss Artikel 37 und 38 der Verordnung vom 20. Mai 2020 über die Sozialhilfe im Asyl- und Flüchtlingsbereich
 (SAFV)1) sinngemäss.
 2
 
 Die Hausordnung der Kollektivunterkunft muss dem ABEV zur Genehmigung
 unterbreitet werden.
-3
-
 Vorfälle, welche die Sicherheit in und um die Kollektivunterkunft betreffen,
 müssen von der Betreiberin oder dem Betreiber unverzüglich dem ABEV und,
 sofern es sich dabei um Offizialdelikte handelt, der Kantonspolizei gemeldet
 werden.
+3
+
 Art. 12
 Besondere Massnahmen und Unterbringungen
 1
@@ -320,16 +326,16 @@ Art. 13
 Medizinische Grundversorgung
 1
 Der rechtzeitige Zugang zu medizinischer Versorgung ist zu gewährleisten.
-2
-
 1)
 
-Es besteht keine freie Arztwahl.
 BSG 861.111
 
 122.201
+2
 
 6
+
+Es besteht keine freie Arztwahl.
 
 3 Schlussbestimmungen
 Art. 14
@@ -361,35 +367,445 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 20.05.2020
+24.08.2022
+24.08.2022
+24.08.2022
 
 Inkrafttreten
 01.07.2020
+01.11.2022
+01.11.2022
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
 
 Element
 Erlass
+Art. 1a
+Art. 9 Abs. 2
+Art. 9 Abs. 2, Tabelle, "1" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "1" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "2" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "2" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "3" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "3" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "4" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "4" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "5" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "5" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 20-054
+22-075
+22-075
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
 
 122.201
 
 8
 
+Beschluss
+24.08.2022
+
+Inkrafttreten
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+24.08.2022
+
+01.11.2022
+
+Element
+Art. 9 Abs. 2, Tabelle, "6" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "6" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "7" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "7" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "8"
+Art. 9 Abs. 2, Tabelle, "9"
+Art. 9 Abs. 2, Tabelle, "10"
+Art. 9 Abs. 3
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+geändert
+
+22-075
+
+aufgehoben
+
+22-075
+
+aufgehoben
+
+22-075
+
+aufgehoben
+
+22-075
+
+geändert
+
+22-075
+
+9
+
+122.201
+
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1a
+Art. 9 Abs. 2
+Art. 9 Abs. 2, Tabelle, "1" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "1" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "2" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "2" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "3" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "3" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "4" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "4" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "5" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "5" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
 
 Beschluss
 20.05.2020
+24.08.2022
+24.08.2022
+24.08.2022
 
 Inkrafttreten
 01.07.2020
+01.11.2022
+01.11.2022
+01.11.2022
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 20-054
+22-075
+22-075
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+122.201
+Element
+Art. 9 Abs. 2, Tabelle, "6" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "6" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "7" / "Pro
+Person (CHF)"
+Art. 9 Abs. 2, Tabelle, "7" / "Pro
+Familieneinheit
+bzw. Haushalt
+(CHF)"
+Art. 9 Abs. 2, Tabelle, "8"
+Art. 9 Abs. 2, Tabelle, "9"
+Art. 9 Abs. 2, Tabelle, "10"
+Art. 9 Abs. 3
+
+10
+Beschluss
+24.08.2022
+
+Inkrafttreten
+01.11.2022
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+aufgehoben
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+aufgehoben
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+aufgehoben
+
+22-075
+
+24.08.2022
+
+01.11.2022
+
+geändert
+
+22-075
