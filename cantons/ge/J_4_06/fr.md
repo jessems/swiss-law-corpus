@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220741/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er février 2022
+Dernières modifications au 1er novembre 2022
 
 Loi sur le revenu déterminant
 unifié
@@ -42,7 +42,8 @@ a) le champ d’application du revenu déterminant unifié au plan cantonal;
 b) les éléments entrant dans le calcul du revenu déterminant unifié et son processus d’actualisation;
 c) la hiérarchie des prestations sociales sous condition de ressources.
 2 Elle vise à faciliter les relations avec l’administration par la mise en place d’un système transparent et
-équitable, qui simplifie l’accès aux prestations sociales cantonales et allège les procédures.
+équitable, qui simplifie l’accès aux prestations sociales cantonales, allège les procédures et renforce l’efficacité
+ainsi que l’efficience dans la délivrance des prestations au public.(11)
 3 Elle a également pour but de renforcer l’entraide administrative afin de prévenir les versements indus de
 prestations sociales cantonales et de faciliter les procédures de recouvrement. (9)
 Art. 2(7)
@@ -57,7 +58,9 @@ que les communes;
 b) pour le traitement des dossiers de personnes sous mandat de protection gérés par les services compétents
 de l'Etat;
 c) pour le traitement des attributions de logement d'utilité publique par les fondations et établissements de
-droit public cantonaux, ainsi que les organes qui en dépendent.(8)
+droit public cantonaux, ainsi que les organes qui en dépendent;(8)
+d) pour l’instruction des dossiers de saisies, de séquestres et de faillites gérés par les offices cantonaux des
+poursuites et des faillites.(11)
 3 Le Conseil d’Etat définit par règlement les institutions, les prestations tarifaires, émoluments et tarifs visés à
 l’alinéa 2.
 Art. 3(7)
@@ -72,12 +75,12 @@ mai 1997, et par la présente loi.(9)
 alinéa 3.
 4 Pour la définition de l’unité économique de référence dont fait partie le demandeur, la loi spéciale fondant la
 prestation demandée s’applique.
-Art. 3A(7) Organe d’exécution
-Le département chargé des politiques sociales est l’organe d’exécution de la présente loi.
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 
+Art. 3A(7) Organe d’exécution
+Le département chargé des politiques sociales est l’organe d’exécution de la présente loi.
 Art. 3B(7) Organe responsable de l’exploitation du dispositif du revenu déterminant unifié
 1 Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif
 organisationnel.
@@ -140,17 +143,17 @@ de compensation AVS en vertu de la procédure simplifiée prévue aux articles 2
 concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, au sens de l’article
 44 LIPP;(7)
 b) les cotisations pour l'assurance-accidents non professionnels;
-c) les cotisations, à l'exception de tout autre versement, versées en vue d'acquérir des droits dans une
-institution de prévoyance professionnelle au sens de l'article 31, lettre b, LIPP; (1)
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
+c) les cotisations, à l'exception de tout autre versement, versées en vue d'acquérir des droits dans une
+institution de prévoyance professionnelle au sens de l'article 31, lettre b, LIPP; (1)
 d) les frais professionnels au sens de l'article 29, alinéas 1 et 2, LIPP et les frais de formation et de
 perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de
 l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP
 pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des
 intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une
-société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale;(8)
+société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale; (8)
 e) les frais de garde des enfants au sens de l'article 35 LIPP;(1)
 f) la pension alimentaire et les contributions d'entretien pour les enfants versées au conjoint divorcé, séparé
 judiciairement ou de fait, ainsi que les contributions d’entretien versées au partenaire ou ex-partenaire
@@ -160,7 +163,7 @@ g) les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP; (7
 h) les frais médicaux et dentaires à charge, pour la part qui dépasse 5% du revenu net calculé selon les
 articles 4 et 5, alinéa 1, lettres a à g, de la présente loi.(8)
 2 Le Conseil d'Etat définit par règlement les déductions pour lesquelles un coefficient ou un forfait est pris en
-compte dans le cadre de l'actualisation d'éléments composant le socle du revenu déterminant unifié. (8)
+compte dans le cadre de l'actualisation d'éléments composant le socle du revenu déterminant unifié.(8)
 Art. 6
 Fortune prise en compte
 Le socle du revenu déterminant unifié comprend les éléments de fortune immobilière et mobilière suivants (art.
@@ -209,10 +212,11 @@ définitive.
 2 Dans le cas où les éléments de revenus et de fortune ne sont pas disponibles, le socle du revenu déterminant
 unifié est calculé sur la base des revenus bruts, multipliés par un coefficient défini par voie réglementaire, et
 augmentés d'un quinzième de la fortune calculée en application des articles 6 et 7.
-3 Le socle du revenu déterminant unifié au sens des alinéas 1 et 2 peut être actualisé.
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
+3 Le socle du revenu déterminant unifié au sens des alinéas 1 et 2 peut être actualisé.
+
 Art. 10(7) Actualisation et contrôle
 1 Le revenu déterminant unifié est en principe actualisé sur la base des derniers éléments de revenus et de
 fortune connus de la personne; les articles 4, alinéa 2, et 5, alinéa 2, sont réservés.(8)
@@ -221,7 +225,7 @@ de l’intéressé s’est modifiée entre la période qui a servi de base au ca
 présente sa demande. Ces changements sont annoncés et justifiés par l’intéressé.
 3 Le processus d'actualisation du revenu déterminant unifié selon l'alinéa 1 s'applique à l'examen ou au
 réexamen des seules demandes de prestations catégorielles et de comblement visées à l'article 13, alinéa 1.
-Les exceptions définies par le Conseil d'Etat sont réservées. (8)
+Les exceptions définies par le Conseil d'Etat sont réservées.(8)
 4 Le Conseil d'Etat détermine par règlement les éléments composant le socle du revenu déterminant unifié pour
 lesquels le processus d'actualisation se fonde sur la situation au 31 décembre de l'année précédant
 l'actualisation.(8)
@@ -230,7 +234,7 @@ réglementaire pour les 2 groupes de prestations suivants :
 a) les prestations fédérales et cantonales complémentaires à l’AVS et à l’AI, les prestations complémentaires
 familiales et l’aide sociale aux rentiers AVS/AI, en raison de leur dépendance ou connexité avec le droit
 fédéral;
-b) l’aide sociale, en raison de son exigence d’actualisation continue. (8)
+b) l’aide sociale, en raison de son exigence d’actualisation continue.(8)
 6 Un contrôle du revenu déterminant actualisé intervient ultérieurement dès que le revenu déterminant unifié
 calculé selon l’article 9, alinéa 1, est disponible dans la base de données visée à l’article 13B. Ce contrôle
 permet de vérifier les informations fournies par l’intéressé lors de l’actualisation de son revenu déterminant
@@ -276,11 +280,11 @@ b) les prestations de comblement :
 3° les prestations complémentaires fédérales à l’AI,(10)
 4° les prestations complémentaires cantonales à l’AVS,(10)
 5° les prestations complémentaires cantonales à l’AI,(10)
-6° les bourses d’études,(10)
-7° les prestations complémentaires familiales,(10)
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
+6° les bourses d’études,(10)
+7° les prestations complémentaires familiales,(10)
 8° l’aide sociale,(10)
 9° l’aide sociale aux rentiers AVS/AI.(10)
 2 Les allocations de logement et les subventions personnalisées habitations mixtes (HM) sont calculées sur la
@@ -338,13 +342,13 @@ Art. 13E(7) Communication des données
 autorisée, y compris par voie électronique, lorsqu'elle est nécessaire au calcul d'une prestation sociale, à la
 détermination d'une prestation tarifaire ou à l'exécution d'une autre tâche légale, auxquelles les dispositions de
 la présente loi s'appliquent.(8)
-2 Dans le cadre de la communication des données, les services et institutions soumis à la présente loi sont
-autorisés à utiliser systématiquement le numéro AVS, selon les dispositions de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946.
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
-3 Les services et institutions délivrant des prestations visées au sens de l’article 13 sont tenus de transmettre à
+2 Dans le cadre de la communication des données, les services et institutions soumis à la présente loi sont
 
+autorisés à utiliser systématiquement le numéro AVS, selon les dispositions de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946.
+3 Les services et institutions délivrant des prestations visées au sens de l’article 13 sont tenus de transmettre à
 la base unique de données du revenu déterminant unifié :
 a) toutes les données qu’ils ont obtenues de l’intéressé dans l’examen de la demande de prestation et qui
 sont indispensables au calcul du revenu déterminant unifié au sens de l’article 9 de la présente loi;
@@ -368,6 +372,16 @@ sociales, tient à jour un fichier des services autorisés à consulter et trans
 sens de l’alinéa 1.
 4 Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les
 services et institutions visés à l’alinéa 1 peuvent s’échanger les pièces et informations qu’elle a fournies.
+Art. 13G(11) Consultation des données par les offices cantonaux des poursuites et des faillites
+Les offices cantonaux des poursuites et des faillites peuvent accéder à la base de données du revenu
+déterminant unifié aux seules fins d’établir un procès-verbal de saisie valant acte de défaut de biens, un procèsverbal de saisie ou de séquestre ou un inventaire dans la faillite, pour autant que l’une des conditions
+alternatives suivantes soit remplie :
+a) si les actifs saisis ou inventoriés sont insuffisants pour désintéresser les créancières et créanciers en
+capital, intérêts et frais;
+b) si des indices laissent penser que la débitrice ou le débiteur, la faillie ou le failli n’a pas déclaré l’ensemble
+de ses revenus et éléments de son patrimoine;
+c) si la débitrice ou le débiteur, la faillie ou le failli a fourni des pièces ou renseignements erronés;
+d) si la débitrice ou le débiteur, la faillie ou le failli ne collabore pas à l’établissement de sa situation.
 
 Chapitre IIIB
 
@@ -375,17 +389,17 @@ Chapitre IIIB
 
 Emoluments, restitution et sanctions
 
-Art. 13G(9) Emoluments
+Art. 13H(11) Emoluments
 1 La communication de données entre institutions soumises à la présente loi ne donne pas lieu à la perception
 d’un émolument.
 2 Les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données
-personnelles, du 5 octobre 2001, et de son règlement d’application, du 21 décembre 2011 , sont applicables aux
+personnelles, du 5 octobre 2001, et de son règlement d’application, du 21 décembre 2011, sont applicables aux
 institutions non soumises à la présente loi.
-Art. 13H(9) Restitution
+Art. 13I(11) Restitution
 La restitution des prestations, ainsi que la remise de l’obligation de rembourser les prestations perçues
 indûment, sont régies par les dispositions des lois spéciales des services et institutions soumis à la présente
 loi.
-Art. 13I(9) Sanctions
+Art. 13J(11) Sanctions
 Le fait de donner sciemment des renseignements inexacts ou incomplets, de même que le manquement à
 l’obligation de communiquer les éléments permettant le calcul et l’actualisation du revenu déterminant unifié
 sont réprimés selon les dispositions prévues par la loi spéciale régissant l’octroi de la prestation.
@@ -393,12 +407,15 @@ sont réprimés selon les dispositions prévues par la loi spéciale régissant 
 Chapitre IV
 
 Dispositions finales et transitoires
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 
 Art. 14
 Evaluation
 1 Les effets de la présente loi sont évalués 2 ans après son entrée en vigueur, puis tous les 5 ans par une
 instance extérieure désignée par le Conseil d’Etat.
-2 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.(7)
+2 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation. (7)
 Art. 15
 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
@@ -409,13 +426,9 @@ Art. 17
 Dispositions transitoires
 1 La présente loi régit les demandes de prestations sociales introduites après son entrée en vigueur ainsi que
 celles qui sont pendantes au moment de son entrée en vigueur.
-Source SILGENEVE PUBLIC, 6
-
-rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 Modification du 5 juin 2014
 2 Les prestations versées en application de l’article 60, alinéas 3 à 8, de la loi sur l’insertion et l’aide sociale
-
-individuelle, du 22 mars 2007, sont exclues du champ d’application de la présente loi.(7)
+individuelle, du 22 mars 2007, sont exclues du champ d’application de la présente loi. (7)
 
 RSG
 J 4 06
@@ -451,6 +464,8 @@ n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1,
 n.t. : 3/2
 10. n. : (d. : 13/1b 1°-8° >> 13/1b 2°-9°)
 13/1b 1°
+11. n. : 2/2d, (d. : 13G-13I >> 13H-13J) 13G;
+n.t. : 1/2
 
 Date
 d'adoption
@@ -493,5 +508,9 @@ vigueur
 12.11.2021
 
 01.02.2022
+
+19.05.2022
+
+01.11.2022
 
 Source SILGENEVE PUBLIC, 7
