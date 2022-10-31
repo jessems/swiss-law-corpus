@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici"
 lang: "it"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218986/it"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222633/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
@@ -574,7 +574,8 @@ pianificazione e statistica, nel rispetto delle disposizioni concernenti la prot
 Consultazione del Portale offerenti e tassa
 Art. 39c48 1La consultazione del portale, limitatamente alla valutazione d’idoneità degli offerenti che
 lo utilizzano, è pubblica e gratuita.
-2...49
+2L’offerente che fa uso del portale è soggetto a una tassa annua di 200 franchi, da versare
+anticipatamente.49
 3L’abilitazione alla valutazione dell’idoneità da parte di soggetti esterni all’Amministrazione
 cantonale è soggetta alla partecipazione ai costi.
 Capitolo V
@@ -585,21 +586,21 @@ parte.
 2L’inoltro dell’offerta implica l’accettazione di tutte le condizioni di legge e del bando.
 3L’offerta è valida solo se contiene tutta la documentazione richiesta dal bando, riservata l’eventuale
 possibilità di sanatoria dell’art. 39a cpv. 4 lett. b.51
-4L’offerente ha la facoltà di allegare separatamente speciali indicazioni tendenti a fornire semplici
-spiegazioni.
 44 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
 383.
 45 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 46 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 47 Art. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 48 Art. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
-49 Cpv. non ancora in vigore - BU 2022.31.
+49 Cpv. reintrodotto dal R 2.2.2022; in vigore dal 1.11.2022 - BU 2022, 31 e 236.
 50 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 51 Cpv. modificato dal R 25.5.2022; in vigore dal 1.6.2022 - BU 2022, 135.
 
 9
 
 730.110
+4L’offerente ha la facoltà di allegare separatamente speciali indicazioni tendenti a fornire semplici
+spiegazioni.
 5Il committente può limitarsi all’esame dei documenti di cui al cpv. 3 oppure chiedere delucidazioni
 o complementi.
 
@@ -648,7 +649,6 @@ Art. 4860 1L’eventuale obbligo di prestare congrue garanzie dev’essere previ
 2Con l’offerta è sufficiente presentare una dichiarazione incondizionata e vincolante di un garante
 che si impegna a prestare la garanzia al committente in caso di aggiudicazione.
 3In caso di appalti generali o totali va sempre prescritto nel bando l’obbligo di prestare garanzia.
-Capitolo VI
 52 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2012,
 106 e 354.
 53 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
@@ -663,6 +663,8 @@ Capitolo VI
 10
 
 730.110
+
+Capitolo VI
 …61
 Art. 49-52 …62
 Capitolo VII
@@ -704,7 +706,6 @@ svizzeri).
 2Il committente concorda con l’offerente un termine di pagamento, normalmente di 30 giorni, a
 contare dalla ricezione della fattura.
 Responsabilità di applicazione
-
 Capitolo abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 Art. abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 63 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
