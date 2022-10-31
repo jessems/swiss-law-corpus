@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213581/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zur Interkantonalen Vereinbarung über das öffentliche
 Beschaffungswesen (IVöBV)
-vom 17.11.2021 (Stand 01.02.2022)
+vom 17.11.2021 (Stand 01.11.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 8. Juni 2021 über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG) 1),
@@ -43,12 +43,11 @@ Erweiterung des Geltungsbereichs der IVöB
 1
 Die Interkantonale Vereinbarung vom 15. November 2019 über das öffentliche Beschaffungswesen (IVöB)2) findet auch Anwendung auf Aufträge an Organisationen der Arbeitsintegration.
 
-1)
-
 BSG 731.2
 BSG 731.2-1
 * Änderungstabellen am Schluss des Erlasses
 21-111
+1)
 2)
 
 731.21
@@ -77,19 +76,18 @@ Meldestelle für Missstände (Art. 11 Abs. 1 Bst. b IVöB)
 Der Auftraggeber stellt sicher, dass sich seine Mitarbeiterinnen und Mitarbeiter an eine von ihren Vorgesetzten unabhängige Meldestelle wenden können,
 um Verstösse gegen Vorschriften des öffentlichen Beschaffungswesens zu
 melden.
+Die Meldestelle behandelt solche Meldungen vertraulich. Den Mitarbeiterinnen und Mitarbeitern dürfen wegen ihrer Meldungen keine Nachteile entstehen.
 2
 
-Die Meldestelle behandelt solche Meldungen vertraulich. Den Mitarbeiterinnen und Mitarbeitern dürfen wegen ihrer Meldungen keine Nachteile entstehen.
 3
 
 Gemeinden und andere kommunale Auftraggeber können darauf verzichten,
 eine Meldestelle gemäss Absatz 1 einzurichten. In diesem Fall ist die Regierungsstatthalterin oder der Regierungsstatthalter die Meldestelle.
-4
-
 Die Finanzkontrolle ist nach Massgabe von Artikel 17a des Gesetzes vom 1.
 Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz,
 KFKG)2) die Meldestelle gemäss Absatz 1 für Mitarbeiterinnen und Mitarbeiter
 des Kantons.
+4
 
 2)
 
@@ -158,12 +156,11 @@ ein Zertifikat gemäss Absatz 4 oder
 gleichwertige Nachweise ihres ausländischen Sitzstaates.
 3
 Der Auftraggeber kann unter Berücksichtigung des konkreten Auftrags weitere Nachweise einfordern.
-4
-
 Anbieter können bei der Zentralen Koordinationsstelle Beschaffung (ZKB) ein
 Zertifikat über das Erbringen der Nachweise gemäss Anhang 1 beziehen. Die
 Nachweise sind in digitaler Form einzureichen, und das Zertifikat wird in digitaler Form ausgestellt. Es gilt bis zum Erreichen des Höchstalters eines der
 Nachweise gemäss Anhang 1.
+4
 
 3 Vergabeverfahren
 Art. 8
@@ -176,10 +173,10 @@ zum Dialog einlädt.
 Der Ablauf des Dialogs einschliesslich Dauer, Fristen, Entschädigung und
 Nutzung der Immaterialgüterrechte werden in einer Dialogvereinbarung festgelegt. Die Zustimmung zur Dialogvereinbarung bildet eine Voraussetzung für die
 Teilnahme am Dialog.
-3
-
 Während eines Dialogs und auch nach der Zuschlagserteilung dürfen ohne
 schriftliche Zustimmung der betroffenen Anbieter keine Informationen über Lösungen und Vorgehensweisen der einzelnen Anbieter weitergegeben werden.
+3
+
 Art. 9
 Fragen zu den Ausschreibungsunterlagen (Art. 36 IVöB)
 1
@@ -201,10 +198,10 @@ an einem Verfahren.
 
 731.21
 
-2
-
 Verlangt der Auftraggeber Vorleistungen, die über den gewöhnlichen Aufwand hinausgehen, so gibt er in den Ausschreibungsunterlagen bekannt, ob
 und wie er diese Vorleistungen entschädigt.
+2
+
 Art. 11
 Subunternehmer (Art. 26, 31 IVöB)
 1
@@ -250,10 +247,10 @@ Vertragsabschluss (Art. 42 IVöB)
 Der Auftraggeber schliesst den Vertrag in Schriftform ab. Eine eigenhändige
 Unterschrift oder eine elektronische Signatur beim Abschluss in digitaler
 Form sind nicht erforderlich.
-2
-
 Er wendet seine allgemeinen Geschäftsbedingungen (AGB) an, es sei denn,
 die Art der Leistung erfordere besondere Vertragsbedingungen.
+2
+
 3
 
 Verfügt er nicht über eigene AGB, wendet er die AGB des Kantons an
@@ -332,9 +329,9 @@ Art. 18
 Sprache der Einladung oder Ausschreibung
 1
 Die Einladung oder Ausschreibung erfolgt in der Sprache des Verfahrens.
+Ist der Verwaltungskreis Biel/Bienne betroffen, erfolgt sie in beiden Amtssprachen.
 2
 
-Ist der Verwaltungskreis Biel/Bienne betroffen, erfolgt sie in beiden Amtssprachen.
 3
 
 Im offenen oder selektiven Verfahren fügt der Auftraggeber der Ausschreibung eine Zusammenfassung in der anderen Amtssprache bei. Die Zusammenfassung enthält mindestens die Angaben gemäss Artikel 48 Absatz 4 IVöB.
@@ -343,10 +340,10 @@ Sprache des Angebots
 1
 Das Angebot oder der Antrag auf Teilnahme am selektiven Verfahren ist in
 der Sprache des Verfahrens einzureichen.
-2
-
 Beilagen können in Deutsch, Französisch oder Englisch eingereicht werden.
 Nachweise können in Deutsch, Französisch, Italienisch oder Englisch eingereicht werden.
+2
+
 3
 
 Die Einladung oder die Ausschreibung kann die Sprache des Angebots oder
@@ -401,49 +398,55 @@ Vollzug
 Die Organe gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV) 3) sowie die Auftraggeber
 vollziehen die Gesetzgebung über das öffentliche Beschaffungswesen.
 
+5a Anwendung der IVöB als kantonales Gesetzesrecht *
+Art. 21a *
+1
+Die IVöB gilt nach Massgabe von Artikel 4 IVöBG sinngemäss als kantonales
+Gesetzesrecht.
+
 6 Übergangs- und Schlussbestimmungen
 Art. 22
 Einrichten der Meldestelle gemäss Artikel 4
 1
 Kantonale Auftraggeber richten die Meldestelle gemäss Artikel 4 innerhalb eines Jahres nach dem Inkrafttreten dieser Verordnung ein.
-Art. 23
-Änderung von Erlassen
-1
-Folgende Erlasse werden geändert:
-a
 
 1)
 2)
 3)
-4)
 
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)4),
 BSG 101.1
 BSG 170.11
 BSG 731.22
-BSG 154.21
 
 9
 
 731.21
 
+Art. 22a * Anwendbares Recht
+1
+Artikel 64 Absatz 1 IVöB ist anwendbar.
+Art. 23
+Änderung von Erlassen
+1
+Folgende Erlasse werden geändert:
+a
 b
-
-Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)3),
-Verordnung vom 10 September 1997 über das Angebot im öffentlichen
-Verkehr (Angebotsverordnung; AGV)4).
-
 c
+
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)1),
+Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)2),
+Verordnung vom 10 September 1997 über das Angebot im öffentlichen
+Verkehr (Angebotsverordnung; AGV)3).
 
 Art. 24
 Aufhebung eines Erlasses
 1
-Die Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV)5) wird aufgehoben.
+Die Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV)4) wird aufgehoben.
 Art. 25
 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit dem Gesetz vom 8. Juni 2021 über den
-Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG)6) in Kraft.
+Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG)5) in Kraft.
 
 A1 Anhang 1 zu Artikel 7 Absätze 1 und 4
 Art. A1-1
@@ -451,6 +454,22 @@ Art. A1-1
 Nachweise
 
 1
+
+1)
+2)
+3)
+4)
+5)
+
+BSG 154.21
+BSG 731.22
+BSG 762.412
+BSG 731.21
+BSG 731.2; 1. Februar 2022
+
+731.21
+
+10
 
 Nr.
 
@@ -467,25 +486,6 @@ Nachweises
 Arbeitsschutzbestimmungen
 und Arbeitsbedingungen
 
-BescheiniGAV-Beschei- Datum des
-gungsergebnis nigung geAngebots
-«Keine Inmäss ISAB
-formationen
-über aktuelle
-GAV-Verfehlungen» oder
-«GAV-Konformität ist nachgewiesen worden».
-
-3)
-
-BSG 731.22
-BSG 762.412
-BSG 731.21
-BSG 731.2; 1. Februar 2022
-
-4)
-5)
-6)
-
 a. Anbieter,
 die Gesamtoder Normalarbeitsverträgen (GAV/
 NAV) unterstehen, die dem
@@ -493,29 +493,13 @@ Informationssystem Allianz
 Bau (ISAB)
 angeschlossen sind.
 
-Form des
-Nachweises
-
-Höchstalter
-des Nachweises
-
-731.21
-Nr.
-
-10
-Gegenstand
-Verpflichtete
-des Nachwei- Anbieter
-ses
-
-Inhalt des
-Nachweises
-
-Form des
-Nachweises
-
-Höchstalter
-des Nachweises
+BescheiniGAV-Beschei- Datum des
+gungsergebnis nigung geAngebots
+«Keine Inmäss ISAB
+formationen
+über aktuelle
+GAV-Verfehlungen» oder
+«GAV-Konformität ist nachgewiesen worden».
 
 b. Anbieter,
 die anderen
@@ -544,10 +528,6 @@ Angebots
 Formular der
 ZKB
 
-2
-
-Sozialversicherungsbeiträge
-
 Alle Anbieter
 
 Keine ausstehenden Sozialversicherungsbeiträge
@@ -564,6 +544,33 @@ EO- und ALVBeiträge), 2.
 der Pensionskasse (BVGBeiträge der
 Arbeitnehmerinnen und
 Arbeitnehmer).
+
+2
+
+Sozialversicherungsbeiträge
+
+Form des
+Nachweises
+
+Höchstalter
+des Nachweises
+
+11
+
+731.21
+
+Nr.
+
+Gegenstand
+Verpflichtete
+des Nachwei- Anbieter
+ses
+
+Inhalt des
+Nachweises
+
+Form des
+Nachweises
 
 3
 
@@ -583,20 +590,6 @@ gen: 1. der
 Steuerbehörde
 am Geschäftssitz, 2. der für
 die Mehrwertsteuer zuständigen Bundesbehörde.
-
-11
-
-731.21
-
-Nr.
-
-Gegenstand
-Verpflichtete
-des Nachwei- Anbieter
-ses
-
-Inhalt des
-Nachweises
 
 4
 
@@ -633,11 +626,9 @@ BGSA)1).
 
 SR 822.41
 
-Form des
-Nachweises
-
 Höchstalter
 des Nachweises
+
 1 Jahr
 
 1. Selbstdekla- Datum des
@@ -698,8 +689,8 @@ gewährleistet.
 Bei einer
 Lohngleichheitsanalyse
 mit dem Standard AnalyseTool des Bundes «Logib»
-darf die unerklärte Lohndifferenz 5%
-nicht überschreiten.
+darf die Analyse nicht ergeben, dass die
+Toleranzschwelle überschritten ist. *
 
 1. Lohngleichheitsanalyse
 gemäss Art.
@@ -768,18 +759,39 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 17.11.2021
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 
 Inkrafttreten
 01.02.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 
 Element
 Erlass
+Titel 5a
+Art. 21a
+Art. 22a
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Inhalt des Nachweises"
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 21-111
+22-085
+22-085
+22-085
+22-085
 
 731.21
 
@@ -788,15 +800,36 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Titel 5a
+Art. 21a
+Art. 22a
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Inhalt des Nachweises"
 
 Beschluss
 17.11.2021
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 
 Inkrafttreten
 01.02.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 21-111
+22-085
+22-085
+22-085
+22-085
