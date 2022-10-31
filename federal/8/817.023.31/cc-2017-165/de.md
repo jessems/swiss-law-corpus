@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Verordnung des EDI vom 16. Dezember 2016 über kosmetische Mittel (VKos)"
 short: "VKos"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-165-20200701-de-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20221101/de/xml/fedlex-data-admin-ch-eli-cc-2017-165-20221101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über kosmetische Mittel
 
 (VKos)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. November 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -165,10 +165,10 @@ Auf der Verpackung kosmetischer Mittel muss zum Zeitpunkt des Inverkehrbringens,
 
 - a. Bestandteile unter 1 Massenprozent des Endproduktes können in beliebiger Reihenfolge im Anschluss an diejenigen mit einer Konzentration von mehr als 1 Prozent aufgeführt werden.
 - b. Farbstoffe können nach den anderen Bestandteilen in beliebiger Reihenfolge und mit Angabe der CI-Nummer (Colour Index) oder entsprechend den in Artikel 54 Absatz 3 LGV aufgeführten Vorschriften angegeben werden.
-- c. Bei dekorativen kosmetischen Mitteln, die in einer Palette von Farbnuancen vermarktet werden, können alle in der Palette verwendeten Farbstoffe ausser solchen, die zum Färben von Haar oder Gesichtshaar und Wimpern bestimmt sind, aufgeführt werden, sofern die Worte «kann ... enthalten» oder das Symbol «+/–» hinzugefügt werden.
+- c. Bei dekorativen kosmetischen Mitteln, die in einer Palette von Farbnuancen vermarktet werden, können alle in der Palette verwendeten Farbstoffe ausser solchen, die zum Färben von Haar oder Gesichtshaar und Wimpern bestimmt sind, aufgeführt werden, sofern die Worte «kann … enthalten» oder das Symbol «+/–» hinzugefügt werden.
 - d. Riech- und Aromastoffe und ihre Ausgangsstoffe können mit den Begriffen «Parfum» oder «Aroma» angegeben werden; Stoffe, die gemäss den in Artikel 54 Absatz 2 LGV aufgeführten Vorschriften angegeben werden müssen, sind in der Liste der Bestandteile zusätzlich zum Begriff «Parfum» oder «Aroma» anzugeben.
 - e. Alle Bestandteile in Form von Nanomaterialien müssen eindeutig in der Liste der Bestandteile aufgeführt werden, gefolgt vom Wort «Nano» in Klammern.
-- f.[^9] Die Bestandteile werden gemäss der gemeinsamen Bezeichnung nach dem Anhang des Beschlusses (EU) 2019/701[^10] aufgeführt; ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus einer allgemein anerkannten Nomenklatur zu verwenden.
+- f.[^9] Die Bestandteile werden gemäss der gemeinsamen Bezeichnung nach dem Anhang des Durchführungsbeschlusses (EU) 2022/677[^10] aufgeführt; ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus einer allgemein anerkannten Nomenklatur zu verwenden.
 
 <sup>2</sup> Kann die Liste der Bestandteile aus praktischen Gründen nicht in der Kennzeichnung angegeben werden, so muss sie auf einem dem kosmetischen Mittel beigepackten oder an ihm befestigten Zettel, Papierstreifen, Anhänger, Kärtchen oder einer Etikette aufgeführt werden; zudem ist auf der Verpackung ein schriftlicher Hinweis oder das in Anhang 2 dargestellte Piktogramm anzubringen.
 
@@ -260,6 +260,12 @@ In Abweichung von den Absätzen 1 und 2 können die nachfolgend genannten Stoffe
 ###### Art. 16a[^14] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 <sup>1</sup> Kosmetische Mittel, die den Anforderungen der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht gekennzeichnet werden.
+
+<sup>2</sup> Nach bisherigem Recht gekennzeichnete kosmetische Mittel dürfen nach Ablauf der Übergangsfrist noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 16b[^15] Übergangsbestimmung zur Änderung vom 14. Oktober 2022
+
+<sup>1</sup> Kosmetische Mittel, die den Anforderungen der Änderung vom 14. Oktober 2022 nicht entsprechen, dürfen noch bis zum 28. April 2023 nach bisherigem Recht gekennzeichnet werden.
 
 <sup>2</sup> Nach bisherigem Recht gekennzeichnete kosmetische Mittel dürfen nach Ablauf der Übergangsfrist noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -410,7 +416,7 @@ Weitere sachdienliche Informationen, z. B. vorhandene Untersuchungen an menschli
 
 ### 1. Schlussfolgerungen aus der Bewertung
 
-Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 2014[^15].
+Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 2014[^16].
 
 ### 2. Warnhinweise in der Kennzeichnung und Gebrauchsanweisungen
 
@@ -500,7 +506,7 @@ Anhang 7
 
 (Art. 12 Abs. 3)
 
-# Technische Normen für kosmetische Mittel[^16]
+# Technische Normen für kosmetische Mittel[^17]
 
 | Nummer | Titel |
 |---|---|
@@ -514,11 +520,12 @@ Anhang 7
 [^6]: SR 811.11
 [^7]: SR 412.101.61
 [^8]: Berichtigung vom 30. Mai 2017 (AS 2017 3263).
-[^9]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2427).
-[^10]: Beschluss (EU) 2019/701 der Kommission vom 5. April 2019 zur Festlegung eines Glossars der gemeinsamen Bezeichnungen von Bestandteilen zur Verwendung bei der Kennzeichnung kosmetischer Mittel, Fassung gemäss ABl. L 121 vom 8.5.2019, S. 1.
+[^9]: Fassung gemäss Ziff. I der V des EDI vom 14. Okt. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 588).
+[^10]: Durchführungsbeschluss (EU) 2022/677 der Kommission vom 31. März 2022 zur Festlegung von Vorschriften zur Durchführung der Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates hinsichtlich des Glossars der gemeinsamen Bezeichnungen von Bestandteilen zur Verwendung bei der Kennzeichnung kosmetischer Mittel, Fassung gemäss ABl. L 127 vom 29.4.2022, S. 1.
 [^11]: Siehe Fussnote zu Art. 6 Abs. 1.
 [^12]: SR 813.11
-[^13]: [AS 2005 6423, 2010 4669, 2012 4747, 2015 1981 Ziff. II 4 3463]
+[^13]: [AS 2005 6423; 2010 4669; 2012 4747; 2015 1981 Ziff. II 4, 3463]
 [^14]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2427).
-[^15]: SR 817.0
-[^16]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^15]: Eingefügt durch Ziff. I der V des EDI vom 14. Okt. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 588).
+[^16]: SR 817.0
+[^17]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
