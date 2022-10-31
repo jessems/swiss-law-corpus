@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und Integrationsgesetz sowie zum Asylgesetz"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/208218/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur
 les étrangers et l'intégration (Li LFAE)
-du 09.12.2019 (état au 01.07.2020)
+du 09.12.2019 (état au 01.11.2022)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 12 de la Constitution fédérale (Cst.) 1) et de l'article 29,
@@ -44,7 +44,6 @@ But
 La présente loi a pour but
 a
 b
-1)
 
 d'assurer une exécution efficace de la LEI;
 de garantir l'aide d'urgence prévue par la Constitution pour les personnes
@@ -61,6 +60,7 @@ RS 142.201
 RSB 861.1
 * Tableaux des modifications à la fin du document
 20-055
+1)
 2)
 3)
 
@@ -84,10 +84,10 @@ Tâches du canton
 Le service compétent de la Direction de la sécurité exécute la LEI, dans la
 mesure où la présente loi ou un autre acte législatif ne prévoit pas d'autres
 compétences.
-2
-
 Le service compétent de la Direction de l'économie, de l'énergie et de l'environnement rend les décisions préalables en matière de marché du travail. Le
 Conseil-exécutif peut lui attribuer d'autres tâches dans ce contexte.
+2
+
 3
 
 Le Conseil-exécutif désigne par voie d'ordonnance les services de la Direction de la sécurité et de la Direction de l'économie, de l'énergie et de l'environnement qui ont compétence pour exécuter la LEI.
@@ -300,23 +300,22 @@ Solutions avantageuses
 Concernant l'octroi de l'aide d'urgence et des prestations conformément aux
 articles 16 et 17, les solutions les plus avantageuses doivent être privilégiées.
 
-3.4 Hébergement
+3.4 Hébergement en général *
 Art. 19
 Situation normale
 1
 En collaboration avec la Direction de la santé, des affaires sociales et de l'intégration et les organismes, le service compétent de la Direction de la sécurité
 veille à ce qu'un nombre suffisant de places adaptées à l'hébergement temporaire ou durable des personnes bénéficiaires de l'aide d'urgence soient disponibles et prévoit des réserves appropriées.
-2
-
 Il se fonde pour ce faire sur les prévisions établies par les autorités fédérales
 sur l'évolution du nombre de demandes d'asile.
+2
+
 3
 
 Les communes ainsi que les préfets et préfètes sont intégrés à un stade précoce à la recherche d'hébergements et y participent activement.
-4
-
 Le Conseil-exécutif peut déléguer aux préfets et préfètes les tâches visées à
 l'alinéa 1 et la coordination visée à l'article 23, alinéa 1.
+4
 
 1)
 
@@ -359,6 +358,98 @@ Informations et coordination
 Le service compétent de la Direction de la sécurité fournit aux communes les
 informations nécessaires et coordonne la collaboration.
 
+3.4a Hébergement volontaire chez des particuliers *
+Art. 23a * Conditions
+1
+Les personnes majeures seules ou les familles visées à l'article 6, alinéa 1
+peuvent être hébergées chez des particuliers
+a
+b
+
+c
+1)
+
+si leur renvoi ne peut pas être exécuté dans un délai prévisible;
+si elles ont déposé leur demande d'asile avant le 1 er mars 2019 ou
+qu'elles ont reçu il y a plus de deux ans une décision d'asile négative entrée en force assortie d'un renvoi dans le cadre d'une procédure étendue
+au sens de l'article 26d LAsi et
+si elles respectent les obligations définies à l'article 7, alinéa 1.
+RSB 521.1
+
+122.20
+
+8
+
+Le délai de deux ans conformément à l’alinéa 1, lettre b peut être raccourci si
+sont concernées des familles ayant des enfants mineurs.
+2
+
+3
+
+Des particuliers peuvent, avec l'accord du service compétent de la Direction
+de la sécurité, sur une base volontaire et sans indemnisation, héberger dans
+leur propre ménage ou à la même adresse de domicile des personnes remplissant les critères de l'alinéa 1
+a
+b
+c
+
+s'ils disposent d'un espace d'habitation suffisant;
+s'ils jouissent d'une bonne réputation du point de vue pénal et financier;
+si le service compétent de la Direction de la sécurité reste en mesure de
+prendre contact avec la personne visée à l'alinéa 1 à tout moment;
+d
+si cela n'entrave pas l'exécution du renvoi.
+4
+Seule une personne ou une famille peut être hébergée par ménage ou par
+adresse de domicile.
+Art. 23b * Absence de prétention
+1
+Nul ne peut prétendre à un hébergement chez des particuliers.
+Art. 23c * Exclusion de responsabilité et convention
+1
+Le canton n'assume aucune responsabilité quant à des dommages causés
+par les personnes hébergées chez des particuliers ou subis par ces dernières
+en raison de leur hébergement privé.
+2
+
+Les personnes hébergées chez des particuliers et ces derniers concluent
+avec le service compétent de la Direction de la sécurité une convention, laquelle
+a
+b
+c
+d
+
+règle leurs droits et leurs obligations;
+prévoit une clause d'exclusion de responsabilité sur la base de l'alinéa 1;
+est limitée à une durée maximale de six mois, avec possibilité de prolongation de six mois en six mois;
+peut être résiliée sans délai par les premières et les seconds.
+
+Art. 23d * Droits et obligations
+1
+Les personnes hébergées chez des particuliers
+a
+b
+c
+
+reçoivent un montant en espèces en lieu et place des prestations en nature visées à l'article 16, alinéa 2, lettre b;
+sont assurées conformément à l'article 16, alinéa 2, lettre c;
+doivent se conformer aux obligations qui leur incombent en vertu de la loi
+et de l'ordonnance.
+
+9
+
+122.20
+
+Le service compétent de la Direction de la sécurité détermine au cas par cas
+la forme et la périodicité des versements en espèces. En règle générale, le versement a lieu mensuellement.
+2
+
+Art. 23e * Conséquences en cas de violation des obligations
+1
+Si les personnes hébergées chez des particuliers ou ces derniers ne remplissent pas ou plus tout ou partie des conditions applicables à l'hébergement
+privé ou de leurs obligations, le service compétent de la Direction de la sécurité
+peut résilier la convention sans délai.
+
 3.5 Coûts
 Art. 24
 Indemnisation
@@ -371,14 +462,6 @@ Remboursement des coûts à des tiers
 1
 Quiconque fournit une aide ou une prestation médicale en faveur des personnes visées à l'article 6, alinéa 1 sans en être chargé par le canton n'a pas
 droit au remboursement des coûts.
-1)
-
-RSB 521.1
-
-122.20
-
-8
-
 2
 
 Les prestations pour des urgences médicales peuvent être facturées au service compétent de la Direction de la sécurité.
@@ -387,14 +470,19 @@ Financement
 1
 Les coûts de l'aide d'urgence découlant de l'exécution de la présente loi selon
 les articles 16 et 17 sont admis à la compensation des charges de l'aide sociale, dans la mesure où ils ne sont pas couverts par des subventions fédérales.
-2
-
 Le Conseil-exécutif a seul la compétence d'autoriser les dépenses pour les
 prestations d'aide d'urgence au sens de l'article 16 et pour la sécurité dans les
 hébergements au sens de l'article 16, alinéa 2, lettre a. La commission compétente du Grand Conseil doit être informée périodiquement de manière appropriée.
+2
+
 3
 
 Les dispositions des articles 42 et 43 LAAR s'appliquent par analogie aux dépenses et prestations selon l'article 17.
+
+122.20
+
+10
+
 Art. 27
 Remboursement de l'aide d'urgence
 1
@@ -410,18 +498,9 @@ départ expiré.
 
 Il peut proposer à ces personnes des prestations particulières pour préparer
 et faciliter leur retour dans leur pays d'origine.
-3
-
 Il peut déléguer entièrement ou partiellement les tâches prévues aux alinéas
 1 et 2 à un organisme approprié en concluant un contrat de prestations. Les articles 10 à 15 s'appliquent par analogie.
-
-1)
-
-RSB 860.1
-
-9
-
-122.20
+3
 
 5 Décision de renvoi ou d'expulsion et mesures de contraintes
 Art. 29
@@ -438,15 +517,24 @@ Art. 30
 Procédure
 1
 Les mesures de contrainte sont ordonnées et motivées par écrit.
-2
-
 Les personnes étrangères placées en détention suite à une mesure de
 contrainte doivent être informées, dans une langue qu'elles comprennent, de
 leurs droits et des motifs de la détention.
+2
+
 3
 
 Les parents accompagnés de leurs enfants et adolescents de moins de
 15 ans ne sont pas mis en détention.
+
+1)
+
+RSB 860.1
+
+11
+
+122.20
+
 Art. 31
 Protection juridique
 1
@@ -456,9 +544,9 @@ Tribunal cantonal des mesures de contrainte.
 
 Les décisions rendues par le Tribunal cantonal des mesures de contrainte
 sont susceptibles de recours devant le Tribunal administratif.
+La procédure devant le Tribunal administratif est régie par la LPJA, sous réserve des dispositions suivantes:
 3
 
-La procédure devant le Tribunal administratif est régie par la LPJA, sous réserve des dispositions suivantes:
 a
 b
 
@@ -473,16 +561,11 @@ Exécution
 Le service compétent de la Direction de la sécurité exécute les mesures de
 contrainte relevant du droit des étrangers et requérant la privation de liberté
 dans des infrastructures appropriées.
-
-122.20
-
-10
-
-2
-
 Les dispositions de la législation sur l'exécution judiciaire sont applicables
 dans la mesure où elles sont compatibles avec le but de la privation de liberté
 et que la présente loi ne contient pas de dispositions particulières.
+2
+
 Art. 33
 Droits des personnes détenues
 1
@@ -504,6 +587,11 @@ Si la privation de liberté excède deux mois, un travail approprié leur est pr
 
 L'aménagement de l'exécution doit tenir compte des besoins des personnes
 visées à l'article 17, alinéa 1 et des familles avec enfants.
+
+122.20
+
+12
+
 Art. 34
 Sécurité et ordre
 1
@@ -517,10 +605,10 @@ Art. 35
 Protection juridique
 1
 Les personnes détenues peuvent former recours devant la Direction de la sécurité contre les décisions rendues par la direction de l'établissement d'exécution.
-2
-
 Les décisions rendues par la Direction de la sécurité peuvent être contestées
 devant le Tribunal administratif.
+2
+
 3
 
 Le recours n'a pas d'effet suspensif.
@@ -529,14 +617,6 @@ Art. 36
 Dispositions d'exécution
 1
 Le Conseil-exécutif règle les détails par voie d'ordonnance.
-
-1)
-
-RSB 341.1
-
-11
-
-122.20
 
 7 Protection des données
 Art. 37
@@ -554,11 +634,19 @@ cadre de la présente loi peuvent, au cas par cas, s'échanger des données pers
 données particulièrement dignes de protection, ou les communiquer à d'autres
 autorités, pour autant que cela soit nécessaire à l'accomplissement des tâches
 qui incombent de par la loi aux destinataires de ces données.
-2
+1)
+
+RSB 341.1
+
+13
+
+122.20
 
 Au surplus, la communication de données personnelles par les autorités
 ayant compétence pour l'exécution de la présente loi est régie par les dispositions de la législation fédérale sur les étrangers et sur l'asile et de la législation
 cantonale en matière de protection des données.
+2
+
 Art. 39
 
 Obligation de garder le secret, communications à des tiers et obligation de renseigner
@@ -575,15 +663,9 @@ au retour sont traitées dans le système selon l'article 48 LAAR.
 
 L'utilisation, les droits d'accès électroniques, les responsabilités et la protection des données sont soumis aux dispositions de la LAAR et de la législation
 relative à la sécurité de l'information et à la protection des données.
-
-122.20
-
-12
-
-3
-
 Au surplus, les systèmes de traitement des données servant à l'exécution de
 la LEI et de la LAsi sont soumis aux prescriptions du droit fédéral.
+3
 
 8 Procédure et protection juridique
 Art. 41
@@ -600,6 +682,10 @@ Art. 42
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
 
+122.20
+
+14
+
 10 Dispositions transitoires
 10.1 Exécution de la LEI
 Art. 43
@@ -612,14 +698,9 @@ décisions en matière d'exécution de la LEI gardent leur compétence de décis
 
 Les communes ne peuvent prétendre à la délégation des tâches selon l'alinéa
 1. Une éventuelle délégation n'est pas indemnisée par le canton.
-3
-
 Les décisions rendues par les communes peuvent être contestées devant la
 Direction de la sécurité. Au surplus, les dispositions de la LPJA sont applicables à la procédure de recours.
-
-13
-
-122.20
+3
 
 Art. 44
 Autres compétences
@@ -639,6 +720,14 @@ Surveillance
 1
 La surveillance est régie par l'article 5.
 
+1)
+
+RS 312.0
+
+15
+
+122.20
+
 10.2 Octroi de l'aide d'urgence
 Art. 46
 Examen de structures d'hébergement particulières
@@ -650,24 +739,15 @@ en raison notamment d'un hébergement individuel ou spécialisé.
 
 Les personnes visées à l'article 6, alinéa 1 peuvent rester dans les structures
 d'hébergement particulier jusqu'au terme de cet examen.
-3
-
 Les recours contre les transferts d'une structure d'hébergement à une autre
 n'ont pas d'effet suspensif.
+3
+
 Art. 47
 Contrats de prestations
 1
 Les contrats de prestations conclus selon l'ancien droit conservent leur validité à l'entrée en vigueur de la présente loi jusqu'à la date d'échéance convenue
 dans le contrat.
-
-1)
-
-RS 312.0
-
-122.20
-
-14
-
 Art. 48
 Compensation des transferts de charges
 1
@@ -685,10 +765,23 @@ a
 b
 c
 
+1)
+2)
+3)
+4)
+
 loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)2),
 loi du 19 mars 1992 sur l'école obligatoire (LEO) 3),
 loi du 27 novembre 2000 sur la péréquation financière et la compensation
 des charges (LPFC)4).
+RSB 631.1
+RSB 161.1
+RSB 432.210
+RSB 631.1
+
+122.20
+
+16
 
 Art. 50
 Abrogation d'un acte législatif
@@ -707,30 +800,35 @@ Berne, le 9 décembre 2019
 
 ACE n° 592 du 20 mai 2020:
 entrée en vigueur le 1er juillet 2020
-1)
-2)
-3)
-4)
-
-RSB 631.1
-RSB 161.1
-RSB 432.210
-RSB 631.1
 
 Au nom du Grand Conseil,
 le président: Zaugg-Graf
 le secrétaire général: Trees
 
-15
+17
 
 122.20
 
 Tableau des modifications par date de décision
 Décision
 09.12.2019
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
 
 Entrée en vigueur
 01.07.2020
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 
 Elément
 
@@ -739,14 +837,35 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre 3.4
+Titre 3.4a
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
+Art. 23e
 
 première version
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 20-055
+22-070
+22-070
+22-070
+22-070
+22-070
+22-070
+22-070
 
 122.20
 
-16
+18
 
 Tableau des modifications par disposition
 Elément
@@ -754,16 +873,51 @@ Elément
 Décision
 
 Texte législatif
+Titre 3.4
+Titre 3.4a
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
+Art. 23e
 
 09.12.2019
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
 
 Entrée en vigueur
 01.07.2020
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
+01.11.2022
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 20-055
+22-070
+22-070
+22-070
+22-070
+22-070
+22-070
+22-070
