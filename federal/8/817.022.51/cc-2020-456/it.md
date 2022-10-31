@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordinanza del DFI del 27 maggio 2020 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20220401-it-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20221101/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20221101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente le derrate alimentari geneticamente modificate
 
 (ODerrGM)
 
-del 27 maggio 2020 (Stato 1° aprile 2022)
+del 27 maggio 2020 (Stato 1° novembre 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -275,26 +275,45 @@ Allegato 3
 
 | Prodotto OGM | Prescrizioni da rispettare |
 |---|---|
+| 1,4-alfa-D-glucano glucanoidrolasi (EC 3.2.1.1)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione**di bevande**alcoliche a base di cereali, nella**fabbricazione**di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-AC). |
+| 1,4-alfa-D-glucano glucanoidrolasi (EC 3.2.1.1)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione**di bevande**alcoliche a base di cereali, nella**fabbricazione**di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-BC). |
 | 4-alfa-D-glucano alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Saccharomyces cerevisiae* (ceppo LALL-MA). |
 | 4-alfa-D-glucano glucanoidrolasi (EC 3.2.1.1)<br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo NBA). |
 | Alfa-acetolattato decarbossilasi (EC 4.1.1.5)<br>*Enzima alimentare per l’uso nella distillazione e nella produzione di bevande alcoliche.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-JB). |
+| Asparaginasi (EC 3.5.1.1)<br>*Enzima alimentare per l’uso nei processi di cottura al forno e nella fabbricazione**di prodotti**a base di patate.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo AGN). |
 | Beta-D-glucosio: ossigeno 1-ossidoreduttasi (EC 1.1.3.4)<br>*Enzima alimentare per l’uso nei processi di cottura al forno* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-KP). |
 | Beta-D-glucosio: ossigeno 1-ossidoreduttasi (EC 1.1.3.4)<br>*Enzima alimentare per l’uso nei processi di cottura al forno* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo ZGL). |
-| Endo-1,4-beta-xilanasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione<br>di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di**cereali**nonché nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-FB). |
+| Beta-galattosidasi (EC 3.2.1.23)<br>*Enzima alimentare per l’uso nella trasfor**mazione del latte e dei prodotti a base di latte.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-BT). |
+| Beta-galattosidasi (EC 3.2.1.23)<br>*Enzima alimentare per l’uso nelle derrate**alimentari**contenenti lattosio.* | Fabbricato con il microorganismo geneticamente modificato *Kluyveromyces lactis* (ceppo KLA). |
+| Beta-galattosidasi (EC 3.2.1.23)<br>*Enzima alimentare per l’uso nelle derrate**alimentari**contenenti lattosio.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo TOL). |
+| Carbossipeptidasi D (EC 3.4.16.6)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**delle proteine, nella fabbricazione**di bevande**e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-MK). |
+| Chimosina (EC 3.4.23.4)<br>*Enzima alimentare per l’uso nella produzione del latte e dei prodotti a base di latte.* | Fabbricato con il microorganismo geneticamente modificato *Kluyveromyces lactis* (ceppo CIN). |
+| Endo-1,4-beta-xilanasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione**<br>di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di**cereali**nonché nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-FB). |
 | Endo-1,4-beta-xilanasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-CE). |
 | Endo-1,4-beta-xilanasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-FA). |
 | Endo-1,4-beta-xilanasi (EC 3.2.1.8)*Enzima alimentare per l’uso nella fabbricazione di bevande e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo XEA). |
+| Endo-1,4-beta-xinalasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione**di bevand**e alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo XYL). |
 | Fosfolipasi A2 (EC 3.1.1.43)<br>*Enzima alimentare per l’uso nella trasfor**mazione di uova e oli e grassi vegetali crudi**nonché**nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus**niger* (ceppo PLA-54). |
 | Fosfolipasi C (EC 3.1.4.3)<br>*Enzima alimentare per l’uso nella trasformazione di oli e grassi*. | Fabbricato con il microorganismo geneticamente modificato *Komagataella phaffii* (ceppo PRF). |
+| Glucano-1,4-alfa-glucosidasi (EC 3.2.1.3)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione**di bevande**alcoliche a base di cereali, nella**fabbricazione**di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo NZYM-BE). |
 | Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo NZYM-OC). |
 | Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo NZYM-SO). |
 | Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo ROM). |
+| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione**di bevande**e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-FR). |
+| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione**di bevande**e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-CY). |
+| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione**di bevande**e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-SD). |
+| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo MAM). |
+| Glutaminasi (EC 3.5.1.2)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**delle proteine e nei processi**di cottura al**forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-JQ). |
+| Leucina amminopeptidasi (EC 3.4.11.1)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**delle proteine, nella fabbricazione di bevande e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-BU). |
+| Perossidasi (EC 1.11.1.7)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**del siero di latte.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo MOX). |
 | Prodotti OGM che corrispondono alla definizione di cui all’articolo 31 capoverso 4 ODerr e che possono essere immessi sul mercato secondo il regolamento (CE) 2015/2283[^9] | Devono essere rispettate le prescrizioni di cui alle singole decisioni di esecuzione e alle notifiche. La persona menzionata nella decisione di esecuzione o nella notifica e alla quale si rivolge la decisione o la notifica è considerata titolare dell’autorizzazione. Il prodotto menzionato può essere immesso sul mercato solo da questa persona oppure, con il suo consenso, da altre persone. |
+| Pullulanasi (EC 3.2.1.41)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido e nella fabbricazione di bevande.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-LU). |
 | Serin proteasi (tripsina) (EC 3.4.21.4)<br>*Enzima alimentare per l’uso nella trasformazione di derrate alimentari di origine animale e vegetale contenenti proteine.* | Fabbricato con il microorganismo geneticamente modificato *Fusarium venenatum* (ceppo NZYM-FG). |
 | Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso**nell’idrolisi dei grassi per la fabbricazione di bevande a base di cereali, nei processi di cottura al forno**nonché**nella trasformazione di oli e grassi.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-AL). |
 | Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso nell’idrolisi dei grassi di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-LH). |
 | Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso nella trasformazione di uova, oli e grassi*. | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-FL). |
 | Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo LFS). |
+| Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso nei processi di cottura al forno, nella trasformazione delle proteine e nella trasformazione di uova, prodotti a base di uova e prodotti a base di carne.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-PH). |
 
 [^1]: RS 817.02
 [^2]: RS 814.911
