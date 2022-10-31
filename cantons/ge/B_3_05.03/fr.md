@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218209/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/223474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 3 05.03: Règlement relatif aux documents d'identité (RDId)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er novembre 2022
 
 Règlement relatif aux documents
 d'identité
@@ -36,9 +36,10 @@ Art. 2(3)
 Autorités compétentes
 1 La commune de domicile est l'autorité compétente auprès de laquelle tout citoyen suisse domicilié dans le
 canton peut déposer une demande d'établissement de carte d'identité.
-2 L'office cantonal de la population et des migrations, soit pour lui le service Suisses (secteur passeports) (ciaprès : service), est l'autorité compétente auprès de laquelle tout citoyen suisse domicilié dans le canton peut
-déposer une demande d'établissement de passeport.(8)
-3 Le service est compétent en cas de demande simultanée de passeport et de carte d'identité.
+2 L'office cantonal de la population et des migrations, soit pour lui le centre cantonal de biométrie (ci-après :
+centre(14)), est l'autorité compétente auprès de laquelle tout citoyen suisse domicilié dans le canton peut déposer
+une demande d'établissement de passeport.(8)
+3 Le centre(14) est compétent en cas de demande simultanée de passeport et de carte d'identité.
 4 La police internationale de l'Aéroport international de Genève est l'autorité compétente auprès de laquelle tout
 citoyen suisse domicilié dans le canton peut déposer une demande d'établissement de passeport provisoire. (9)
 5 La police est l'autorité compétente pour recevoir et enregistrer les déclarations de vol, de perte ou de
@@ -54,7 +55,7 @@ de l'autorité compétente au sens de l'article 2 du présent règlement.
 3 Le requérant peut être amené à produire un document personnel de l’office de l’état civil.
 Art. 4(8)
 Autorité d'établissement
-L'autorité cantonale d'établissement des documents d'identité est le service.
+L'autorité cantonale d'établissement des documents d'identité est le centre(14).
 Art. 5
 Délivrance du document d'identité
 Le requérant reçoit le document d'identité directement à l'adresse indiquée sur la formule de demande
@@ -63,7 +64,7 @@ Art. 6
 Mineurs
 1 Un mineur ne peut obtenir un document d'identité qu'avec l'accord du détenteur de l'autorité parentale : père,
 mère ou représentant légal. En règle générale, cette autorisation est donnée par une signature apposée à la
-commune de domicile ou au service. En cas d'empêchement, une autorisation écrite et légalisée doit être
+commune de domicile ou au centre(14). En cas d'empêchement, une autorisation écrite et légalisée doit être
 produite.(8)
 Source SILGENEVE PUBLIC, 1
 
@@ -83,14 +84,14 @@ l'ancien document d'identité avant l'établissement du nouveau document d'ident
 d'une personne décédée, si aucun abus n'est à craindre.
 Art. 9(8)
 Refus ou retrait
-Un document d'identité peut être refusé ou retiré par le service dans les cas prévus aux articles 6 et 7 de
+Un document d'identité peut être refusé ou retiré par le centre(14) dans les cas prévus aux articles 6 et 7 de
 l’ordonnance fédérale.
 Art. 10(8) Vol, perte ou destruction
 1 En cas de vol, de perte ou de destruction d'un document d'identité, son titulaire doit l'annoncer à la police.
 2 Le requérant d'un document d'identité de remplacement doit présenter une attestation de perte ou de vol d'une
 autorité de police suisse.
 3 Le vol, la perte ou la destruction d'un document d'identité entraîne son invalidité. Les documents d'identité
-retrouvés ne sont pas rendus à leur titulaire. Le service Suisses (secteur passeports) les rend inutilisables.
+retrouvés ne sont pas rendus à leur titulaire. Le centre(14) les rend inutilisables.
 Art. 11(3) Tarifs
 1 Les autorités compétentes au sens de l'article 2 perçoivent les émoluments suivants :
 1. Passeport
@@ -165,6 +166,8 @@ ch. 2/c
 (12/2)
 13. n.t. : rectification selon 7C/1, B 2 05
 (12/2)
+14. n.t. : rectification selon 7C/1, B 2 05 (2/2,
+2/3, 4, 6/1, 9, 10/3)
 
 Date
 d'adoption
@@ -215,5 +218,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+01.11.2022
+
+01.11.2022
 
 Source SILGENEVE PUBLIC, 3
