@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2021-12-08"
-source: "https://www.lexfind.ch/tolv/218355/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 décembre 2021
+Dernières modifications au 1er novembre 2022
 
 Règlement sur l'établissement
 des états financiers
@@ -70,7 +70,7 @@ recommandations Swiss GAAP RPC);
 b) le code des obligations;
 c) les normes internationales d'information financières (IFRS) publiées par l’« International Accounting
 Standards Board » (IASB) (ci-après : normes IFRS).
-3 Le département des finances et des ressources humaines (7) édicte les directives nécessaires afin de préciser
+3 Le département des finances et des ressources humaines(7) édicte les directives nécessaires afin de préciser
 l'application des référentiels comptables subsidiaires.
 Art. 4(6)
 
@@ -129,12 +129,12 @@ Les dérogations aux normes IPSAS pour l'établissement des états financiers so
 a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi ne sont pas comptabilisés
 selon la norme IPSAS 39;(8)
 b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des
-principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20); (12)
+principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20);(12)
 c) les mises à disposition de moyens à titre gratuit ou à des conditions préférentielles ne sont pas
 comptabilisées dans les états financiers (IPSAS 23 et 29);(12)
 d) les moins-values réalisées lors d'aliénations d'immeubles au titre d'apports en nature effectués par l'Etat
 dans le cadre de projets d'investissement d'utilité publique régis par une loi sont amorties sur la durée
-appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17). (12)
+appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17).(12)
 Art. 7A(2) Information financière liée aux dérogations
 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
 a) l'incidence de la dérogation à la norme IPSAS 39 se basant sur les données produites par les caisses de
@@ -207,7 +207,6 @@ règlement, sont gérés au bilan sans passage par les comptes de résultat ou d
 dite « bilan/bilan »). Ils font l'objet d'une comptabilité distincte.
 2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée
 selon les règles édictées par le département des finances et des ressources humaines (7).
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
@@ -226,7 +225,7 @@ plus exécuter la charge.
 4 Les libéralités dont seuls les produits font l'objet d'une affectation peuvent voir leur capital entamé lorsque les
 dépenses engendrées ne sont plus couvertes.
 5 Les libéralités effectuées sous la forme d'un bien mobilier ou immobilier peuvent être évaluées à la juste valeur
-directement par les fonds propres. Les réévaluations peuvent être effectuées au plus une fois tous les 5 ans.(6)
+directement par les fonds propres. Les réévaluations peuvent être effectuées au plus une fois tous les 5 ans. (6)
 6 Les libéralités de tiers affectées dont le bénéficiaire est l'Etat sont gérées au bilan sans passage par les
 comptes de résultat ou d'investissement, à concurrence de la part qui ne concerne pas le financement d’une
 prestation faisant partie de l’arborescence des prestations de l'Etat.(6)
@@ -293,7 +292,7 @@ s’assurer qu’ils sont exempts de toutes erreurs ou anomalies significatives.
 interne de leurs états financiers lorsqu’elles soumettent à l'Etat les données nécessaires à la consolidation.
 Art. 20
 Approbation et publication des états financiers
-1 Le département des finances et des ressources humaines (7) prépare les projets de loi approuvant les états
+1 Le département des finances et des ressources humaines(7) prépare les projets de loi approuvant les états
 financiers individuels et consolidés de l'Etat, de manière à ce qu'ils soient approuvés par le Conseil d'Etat avant
 le 31 mars. Les états financiers et le rapport de l’organe de révision sont annexés au projet de loi approuvant
 les états financiers.
@@ -490,7 +489,6 @@ Publiée, en vigueur
 Publiée, en vigueur
 
 Publiée, en vigueur
-
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
@@ -620,7 +618,6 @@ Publiée, en vigueur
 Publiée, en vigueur
 Publiée, en vigueur
 Publiée, en vigueur
-
 Publiée, en vigueur(6)
 Publiée, en vigueur(6)
 Publiée, en vigueur(6)
@@ -664,7 +661,6 @@ Publiée, en vigueur(12)
 Référentiels comptables applicables aux entités
 
 N°
-
 1
 2
 3
@@ -734,7 +730,7 @@ IPSAS*(15)
 IPSAS*(15)
 IFRS pour
 les PME(15)
-IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement (6)
+IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement(6)
 Annexe IV(3) Fonds affectés et financements spéciaux(15)
 N°
 
@@ -858,7 +854,7 @@ H 1 31
 Loi sur les taxis et les
 voitures de transport
 avec chauffeur (LTVTC),
-du 13 octobre 2016(15)
+du 28 janvier 2022(16)
 M 5 10
 Loi sur les forêts
 (LForêts), du 20 mai
@@ -1001,5 +997,10 @@ a. : 6/2 (d. : 6/3 >> 6/2), annexe II
 (ch. 41, 42), annexe IV (ch. 6)
 (d. : annexe IV (ch. 7-12) >> annexe IV
 (ch. 6-11))
+16. n.t. : annexe IV (ch. 9)
+
+19.10.2022
+
+01.11 2022
 
 Source SILGENEVE PUBLIC, 11
