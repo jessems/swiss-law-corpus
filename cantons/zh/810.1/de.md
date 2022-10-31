@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200204/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222639/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ b. sich in einem Beruf betätigt, den die Krankenversicherungsgesetzgebung zur G
 c. übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt
 oder behandelt,
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 1
 
@@ -134,7 +134,7 @@ aufnehmen kann.
 4 Auf Inhaberinnen und Inhaber ausserkantonaler Berufsausübungsbewilligungen findet dieses Verfahren unabhängig von der Dauer der
 Berufsausübung sinngemäss Anwendung.
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 3
 
@@ -224,7 +224,7 @@ b. den Ermittlungsbehörden bei der Identifikation von Leichen behilflich zu sei
 § 16. Die Bekanntmachung der Berufstätigkeit und Werbung Bekanntmüssen sachlich sein und dürfen nicht zu Täuschungen Anlass geben. machung
 Dies gilt auch für nach diesem Gesetz bewilligungsfreie Heiltätigkeiten.
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 5
 
@@ -320,7 +320,7 @@ b. durch Tarife nicht oder ungenügend gedeckte Leistungen im Rahmen der Notfall
 Durchführung des Notfalldienstes. Die durchführenden Stellen erstat- Instanzenzug
 ten der Direktion jährlich über ihre Tätigkeit Bericht.
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 7
 
@@ -344,8 +344,8 @@ zuständigen Notfalldienstleistenden oder im Bedarfsfall an andere
 medizinische Leistungserbringer,
 d. legt Regeln zur einheitlichen Gestaltung der Dienstpläne der Standesorganisationen fest.
 3 Die Direktion kann eine Standesorganisation oder Dritte mit dem
-Betrieb der Triagestelle beauftragen. Sie entschädigt ihnen die vollen
-Kosten einer wirtschaftlichen Leistungserbringung.
+Betrieb der Triagestelle beauftragen. Die Auswahl findet im Rahmen
+einer öffentlichen Ausschreibung statt, die alle zehn Jahre neu durchgeführt wird.29
 4 Die Gemeinden tragen 50% der dem Kanton gemäss Abs. 1–3 entstehenden Kosten. Die Direktion berechnet den Anteil der Gemeinden nach der Einwohnerzahl.
 5 Die Triagestelle veröffentlicht ihren Jahresbericht. Sie weist darin
 die Anzahl der Anrufe auf die Notfallrufnummer aus.
@@ -404,7 +404,7 @@ pflicht
 Weiterbildungsverpflichtung der Institutionen insbesondere den gesamtkantonalen Bedarf, die Besonderheiten der einzelnen Institutionstypen
 und Berufsgruppen und den Arbeitsmarkt.
 3 Die Institutionen dürfen Minderleistungen bei der Aus- und Weiterbildung in einem Beruf durch Mehrleistungen in einem anderen Beruf ausgleichen. Sie dürfen untereinander mit Aus- und Weiterbildungsleistungen handeln. Der Regierungsrat regelt das Nähere.
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 9
 
@@ -489,7 +489,7 @@ ein von der Direktion als gleichwertig anerkanntes ausserkantonales a.
 Anforderungen
 oder ausländisches Diplom verfügt.
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 11
 
@@ -581,7 +581,7 @@ sie betreiben.
 genden Fällen Beistand. Bei Katastrophen oder anderen aussergewöhn- Aufnahmelichen Ereignissen können sie zur Einsatzleistung nach § 23 verpflich- pflicht
 tet werden.
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 13
 
@@ -661,7 +661,7 @@ Gefährdungspotenzial ist verboten auf öffentlichem Grund sowie in
 a. Anschriften und Schilder von Betrieben,
 b. Werbung direkt in und an den Verkaufsstellen,
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 15
 
@@ -751,7 +751,7 @@ fungen grösserer Bevölkerungsgruppen durchgeführt werden können. Kanton
 Gemeinden
 Die Direktion kann die Vorbereitungsmassnahmen näher bestimmen.
 2 Die Gemeinden wirken bei der Verhütung und Bekämpfung übertragbarer Krankheiten mit.
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 17
 
@@ -839,7 +839,7 @@ oder den Bezirksbehörden überträgt,
 b. besondere Vorschriften über die Berufsbildung im Bereich des
 Gesundheitswesens und die Gesundheitspflege an den Schulen.
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 19
 
@@ -937,7 +937,7 @@ m. eine gestützt auf § 54 Abs. 2 obligatorisch erklärte Impfung verweigert,
 n.25 Melde- oder Mitwirkungspflichten nach § 54 b Abs. 1 oder § 54 d
 verletzt.
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 21
 
@@ -1019,7 +1019,7 @@ der Gesuchsteller über ein eidgenössisches oder eidgenössisch anerkanntes aus
 1. Professorinnen und Professoren der Universität Zürich mit einem
 Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung,
 
-1. 4. 21 - 112
+1. 1. 23 - 119
 
 23
 
@@ -1050,6 +1050,10 @@ der Gesuchsteller:
 Krankenversicherung10 erforderlich ist, um Leistungen zulasten der
 obligatorischen Krankenpflegeversicherung erbringen zu können.
 
+Übergangsbestimmung zur Änderung vom 21. März 2022 (OS 77, 527)
+Die erste öffentliche Ausschreibung gemäss § 17 h ist so vorzunehmen, dass die beauftragte Triagestelle per 1. Januar 2027 ihren Betrieb
+aufnehmen kann.
+
 1
 
 OS 63, 204. Inkrafttreten: 1. Juli 2008 (OS 63, 224).
@@ -1059,11 +1063,6 @@ ABl 2005, 121.
 5 LS 813.13.
 6 SR 312.0.
 7 SR 811.11.
-8 SR 812.21.
-9 SR 818.101.
-10 SR 832.10.
-11 SR 935.81.
-12 SR 0.142.112.681.
 2
 
 24
@@ -1072,9 +1071,14 @@ Gesundheitsgesetz (GesG)
 
 810.1
 
-13
+8
 
-Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
+SR 812.21.
+SR 818.101.
+10 SR 832.10.
+11 SR 935.81.
+12 SR 0.142.112.681.
+13 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
 918). In Kraft seit 1. Januar 2011.
 14 Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
@@ -1107,6 +1111,10 @@ Kraft seit 1. März 2020.
 Kraft seit 1. März 2021.
 28 Fassung gemäss G vom 21. September 2020 (OS 76, 47; ABl 2018-12-21). In
 Kraft seit 1. März 2021.
-1. 4. 21 - 112
+29 Fassung gemäss G vom 21. März 2022 (OS 77, 527; ABl 2021-11-26). In Kraft
+seit 1. November 2022.
+9
+
+1. 1. 23 - 119
 
 25
