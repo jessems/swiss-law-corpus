@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/860"
 title: "Federal Act of 22 June 2007 on the Privileges, Immunities and Facilities and the Financial Subsidies granted by Switzerland as a Host State (Host State Act, HSA)"
 short: "HSA"
 lang: "en"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20080101/en/xml/fedlex-data-admin-ch-eli-cc-2007-860-20080101-en-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20221101/en/xml/fedlex-data-admin-ch-eli-cc-2007-860-20221101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act *<br>*on the Privileges, Immunities and Facilities and the Financial
 
 (Host State Act, HSA)
 
-of 22 June 2007 (Status as at 1 January 2008)
+of 22 June 2007 (Status as at 1 November 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of Article 54 paragraph 1 of the Federal Constitution,[^1]<br>and having considered the Dispatch to Parliament of the Federal Council dated<br>13 Semptember 2006[^2],
+on the basis of Article 54 paragraph 1 of the Federal Constitution,[^1]<br>and having considered the Dispatch to Parliament of the Federal Council dated<br>13 September 2006[^2],
 
 decrees:
 
@@ -90,6 +90,8 @@ The privileges and immunities include:
 - i. exemption from Swiss entry and residence requirements;
 - j. exemption from all personal services, from all public service and from all military duties or obligations of any kind.
 
+<sup>1bis</sup> In derogation from Article 5 paragraph 1 of the Federal Act of 25 June 1982[^3] on Occupational Old Age, Survivors' and Invalidity Pension Provision, the Federal Council may grant the International Committee of the Red Cross the privilege for its employees who are not insured under the old-age and survivors’ insurance scheme to be subject to the legislation on occupation pension provision.[^4]
+
 <sup>2</sup>
 
 The facilities include:
@@ -130,7 +132,7 @@ An institutional beneficiary may be accorded privileges, immunities and faciliti
 
 - a. it has its headquarters or a branch in Switzerland or carries out activities in Switzerland;
 - b. its purposes are not for profit and are of international utility;
-- c. its carries out activities in the sphere of international relations; and
+- c. it carries out activities in the sphere of international relations; and
 - d. its presence in Switzerland is of special interest to Switzerland.
 
 ###### Art. 7 International institutions
@@ -204,7 +206,7 @@ An eminent person carrying out an international mandate may by way of exception 
 
 ###### Art. 16 Acquisition of land and buildings
 
-<sup>1</sup> Institutional beneficiaries, within the meaning of Article 2 paragraph 1, may acquire land and buildings for the purposes of their official activities. The area of the property concerned must not exceed what is necessary for those purposes.
+<sup>1</sup> Institutional beneficiaries within the meaning of Article 2 paragraph 1 may acquire land and buildings for the purposes of their official activities. The area of the property concerned must not exceed what is necessary for those purposes.
 
 <sup>2</sup> The acquirer must submit an application to the Federal Department of Foreign Affairs (the Department) and a copy of the same to the relevant authority in the canton concerned.
 
@@ -248,7 +250,7 @@ Financial subsidies and other support measures provided by the Confederation may
 - c. financial contributions to international conferences in Switzerland;
 - d. one-off or recurring subsidies in-kind such as personnel, premises or equipment;
 - e. the creation of associations or foundations governed by private law and participation in such associations or foundations;
-- f. instructions to the relevant police authorities to implement further security measures going beyond those already adopted by Switzerland to meet its security obligations under international law in the Federal Act of 21 March 1997[^3] on Measures to Safeguard Internal Security.
+- f. instructions to the relevant police authorities to implement further security measures going beyond those already adopted by Switzerland to meet its security obligations under international law in the Federal Act of 21 March 1997[^5] on Measures to Safeguard Internal Security.
 
 ###### Art. 21 Due compensation to the cantons
 
@@ -270,7 +272,7 @@ The Federal Council shall lay down the conditions, procedures and detailed rules
 
 <sup>2</sup> The Confederation may facilitate the establishment or the activities of an INGO in Switzerland subject to the applicable law. It may accord an INGO the financial subsidies and other support measures provided for under this Act.
 
-<sup>3</sup> INGOs may be entitled to benefits provided for under other federal acts, in particular the tax exemption provided for under the Federal Act of 14 December 1990[^4] on Direct Federal Taxation and the simplified procedures for the hiring of foreign personnel provided for under Swiss legislation.
+<sup>3</sup> INGOs may be entitled to benefits provided for under other federal acts, in particular the tax exemption provided for under the Federal Act of 14 December 1990[^6] on Direct Federal Taxation and the simplified procedures for the hiring of foreign personnel provided for under Swiss legislation.
 
 <sup>4</sup> INGOs are not eligible for the privileges, immunities and facilities contemplated by this Act.
 
@@ -281,7 +283,7 @@ An INGO, for the purposes of this Act, is an organisation:
 - a. with the legal form of an association or a foundation formed in accordance with Swiss law;
 - b. whose members are natural persons of different nationalities or legal persons formed in accordance with the national laws of different States;
 - c. which is genuinely active in several States;
-- d. whose objectives are charitable or in the public interest within the meaning of Article 56, letter g, of the Federal Act of 14 December 1990[^5] on Direct Federal Taxation;
+- d. whose objectives are charitable or in the public interest within the meaning of Article 56, letter g, of the Federal Act of 14 December 1990[^7] on Direct Federal Taxation;
 - e. which operates in conjunction with an intergovernmental organisation or international institution, for example by having observer status at such organisation or institution; and
 - f. whose presence in Switzerland is of special interest to Switzerland.
 
@@ -333,7 +335,7 @@ When entering into a headquarters agreement with an institutional beneficiary wi
 
 <sup>2</sup> If the privileges, immunities and facilities entail any exception to the tax law of the canton in which the beneficiary is based, the Federal Council’s decision shall be taken in consultation with the canton in question.
 
-<sup>3</sup> The cantons shall participate, within the meaning of the Federal Act of 22 December 1999[^6] on the Participation of the Cantons in the Foreign Policy of the Confederation, in the negotiation of international treaties in the area of host state policy.
+<sup>3</sup> The cantons shall participate, within the meaning of the Federal Act of 22 December 1999[^8] on the Participation of the Cantons in the Foreign Policy of the Confederation, in the negotiation of international treaties in the area of host state policy.
 
 ###### Art. 30 Information
 
@@ -366,13 +368,11 @@ The Federal Council or, if within its remit, the Department, may suspend or with
 
 The repeal and amendment of the current law is regulated in the Annex.
 
-###### Art. 35 Coordination with the the Foreign Nationals and Integration Act of 16 December 2005[^7] (FNIA)
+###### Art. 35 Coordination with the Foreign Nationals and Integration Act of 16 December 2005[^9] (FNIA)
 
-On the commencement of this Act or of the FNA, whichever is later, or on the simultaneous commencement of both, Chapter II number 2 of the Annex to this Act will become redundant and Article 98, paragraph 2, FNA is worded as follows:
+*On the commencement of this Act or of the FNA, whichever is later, or on the simultaneous commencement of both, Chapter II number 2 of the Annex to this Act will become redundant and Article 98, paragraph 2, FNA is worded as follows:*
 
-### Art. 98 para. 2
-
-…[^8]
+…[^10]
 
 ###### Art. 36 Referendum and commencement
 
@@ -380,7 +380,7 @@ On the commencement of this Act or of the FNA, whichever is later, or on the sim
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2008[^9]
+Commencement date: 1 January 2008[^11]
 
 Annex
 
@@ -392,26 +392,28 @@ I
 
 The following Federal Acts and Federal Decrees are repealed:
 
-- 1. Federal Decree of 30 September 1955[^10] on Agreements with International Organisations on their Legal Status in Switzerland;
-- 2. Federal Act of 5 October 2001[^11] on Participation and Financial Aid in relation to the Foundation for the International Red Cross and Red Crescent Museum;
-- 3. Federal Act of 23 June 2000[^12] on Financial Aid to the Building Foundation for International Organisations (FIPOI) in Geneva.
+- 1. Federal Decree of 30 September 1955[^12] on Agreements with International Organisations on their Legal Status in Switzerland;
+- 2. Federal Act of 5 October 2001[^13] on Participation and Financial Aid in relation to the Foundation for the International Red Cross and Red Crescent Museum;
+- 3. Federal Act of 23 June 2000[^14] on Financial Aid to the Building Foundation for International Organisations (FIPOI) in Geneva.
 
 II
 
 The following Federal Acts are amended as follows:
 
-…[^13]
+…[^15]
 
 [^1]: SR 101
 [^2]: BBl 2006 8017
-[^3]: SR 120
-[^4]: SR 642.11
-[^5]: SR 642.11
-[^6]: SR 138.1
-[^7]: SR 142.20. The title was amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). This amendment is inserted in the said Act.
-[^8]: The amendments may be consulted under AS 2007 6637.
-[^9]: FCD of 7 Dec. 2007.
-[^10]: [AS 1956 1137]
-[^11]: [AS 2002 1902]
-[^12]: [AS 2000 2979]
-[^13]: The amendments may be consulted under AS 2007 6637.
+[^3]: SR 831.40
+[^4]: Inserted by No I of the FA of 17 June 2022, in force since 1 Nov. 2022 (AS 2022 572; BBl 2021 2805).
+[^5]: SR 120
+[^6]: SR 642.11
+[^7]: SR 642.11
+[^8]: SR 138.1
+[^9]: SR 142.20. The title was amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). This amendment is inserted in the said Act.
+[^10]: The amendment may be consulted under AS 2007 6637.
+[^11]: FCD of 7 Dec. 2007.
+[^12]: [AS 1956 1137]
+[^13]: [AS 2002 1902]
+[^14]: [AS 2000 2979]
+[^15]: The amendments may be consulted under AS 2007 6637.

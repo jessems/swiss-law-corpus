@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/860"
 title: "Legge federale del 22 giugno 2007 sui privilegi, le immunità e le facilitazioni, nonché sugli aiuti finanziari accordati dalla Svizzera quale Stato ospite (Legge sullo Stato ospite, LSO)"
 short: "LSO"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20080101/it/xml/fedlex-data-admin-ch-eli-cc-2007-860-20080101-it-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20221101/it/xml/fedlex-data-admin-ch-eli-cc-2007-860-20221101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui privilegi, le immunità e le facilitazioni, <br>nonché su
 
 (Legge sullo Stato ospite, LSO)
 
-del 22 giugno 2007(Stato 1° gennaio 2008)
+del 22 giugno 2007 (Stato 1° novembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -87,6 +87,8 @@ i privilegi e le immunità comprendono:
 - h. l’esenzione dal regime di sicurezza sociale svizzero;
 - i. l’esenzione dalle disposizioni in materia di entrata e di soggiorno in Svizzera;
 - j. l’esenzione da qualsivoglia servizio personale, da qualsivoglia servizio pubblico e da oneri e obblighi militari di qualsiasi natura.
+
+<sup>1bis</sup> In deroga all’articolo 5 capoverso 1 della legge federale del 25 giugno 1982[^3] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, il Consiglio federale può accordare al Comitato internazionale della Croce Rossa il privilegio di assoggettare alla legislazione sulla previdenza professionale i membri del personale non assicurati presso l’assicurazione federale per la vecchiaia e per i superstiti.[^4]
 
 <sup>2</sup>
 
@@ -246,7 +248,7 @@ La Confederazione può:
 - c. finanziare conferenze internazionali in Svizzera;
 - d. accordare aiuti in natura unici o periodici, come la messa a disposizione di personale, locali o materiale;
 - e. istituire associazioni o fondazioni di diritto privato o parteciparvi;
-- f. incaricare le competenti autorità di polizia di attuare misure di sicurezza complementari alle misure prese in applicazione degli obblighi di protezione che incombono alla Svizzera in virtù del diritto internazionale pubblico, come previsto dalla legge federale del 21 marzo 1997[^3] sulle misure per la salvaguardia della sicurezza interna.
+- f. incaricare le competenti autorità di polizia di attuare misure di sicurezza complementari alle misure prese in applicazione degli obblighi di protezione che incombono alla Svizzera in virtù del diritto internazionale pubblico, come previsto dalla legge federale del 21 marzo 1997[^5] sulle misure per la salvaguardia della sicurezza interna.
 
 ###### Art. 21 Indennità ai Cantoni
 
@@ -268,7 +270,7 @@ Il Consiglio federale disciplina le condizioni, la procedura e le modalità rela
 
 <sup>2</sup> La Confederazione può facilitare lo stabilimento in Svizzera o le attività di una OING nei limiti del diritto applicabile. Può accordare a una OING gli aiuti finanziari o le altre misure di sostegno previste dalla presente legge.
 
-<sup>3</sup> Le OING possono beneficiare di misure previste da altre leggi federali, in particolare delle esenzioni fiscali menzionate nella legge federale del 14 dicembre 1990[^4] sull’imposta federale diretta e delle facilitazioni in materia di impiego di personale straniero previste dalla legislazione svizzera.
+<sup>3</sup> Le OING possono beneficiare di misure previste da altre leggi federali, in particolare delle esenzioni fiscali menzionate nella legge federale del 14 dicembre 1990[^6] sull’imposta federale diretta e delle facilitazioni in materia di impiego di personale straniero previste dalla legislazione svizzera.
 
 <sup>4</sup> Le OING non fruiscono tuttavia di privilegi, immunità e facilitazioni ai sensi della presente legge.
 
@@ -279,7 +281,7 @@ Sono OING nel senso della presente legge le organizzazioni:
 - a. costituite in forma di associazione o fondazione di diritto svizzero;
 - b. che hanno come membri persone fisiche di differenti cittadinanze o persone giuridiche costituite secondo il diritto nazionale di differenti Stati;
 - c. che esercitano un’attività effettiva in più Stati;
-- d. che perseguono uno scopo pubblico o di utilità pubblica ai sensi dell’articolo 56 lettera g della legge federale del 14 dicembre 1990[^5] sull’imposta federale diretta;
+- d. che perseguono uno scopo pubblico o di utilità pubblica ai sensi dell’articolo 56 lettera g della legge federale del 14 dicembre 1990[^7] sull’imposta federale diretta;
 - e. che collaborano con un’organizzazione intergovernativa o un’istituzione internazionale, per esempio quando dispongono di uno statuto di osservatore presso una simile organizzazione o istituzione; e
 - f. la cui presenza sul territorio svizzero presenta un interesse particolare per la Svizzera.
 
@@ -331,7 +333,7 @@ Quando conclude un accordo di sede con uno dei beneficiari istituzionali di cui 
 
 <sup>2</sup> Quando i privilegi, le immunità e le facilitazioni derogano al diritto fiscale del Cantone in cui ha sede il beneficiario, il Consiglio federale decide d’intesa con il Cantone.
 
-<sup>3</sup> I Cantoni partecipano alla negoziazione di accordi internazionali nel settore della politica di Stato ospite conformemente alla legge federale del 22 dicembre 1999[^6] concernente la partecipazione dei Cantoni alla politica estera della Confederazione.
+<sup>3</sup> I Cantoni partecipano alla negoziazione di accordi internazionali nel settore della politica di Stato ospite conformemente alla legge federale del 22 dicembre 1999[^8] concernente la partecipazione dei Cantoni alla politica estera della Confederazione.
 
 ###### Art. 30 Informazione
 
@@ -364,11 +366,11 @@ Il Consiglio federale, o il Dipartimento nei limiti delle sue competenze, può s
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
-###### Art. 35 Coordinamento con la legge federale del 16 dicembre 2005[^7] sugli stranieri e la loro integrazione (LStrI)[^8]
+###### Art. 35 Coordinamento con la legge federale del 16 dicembre 2005[^9] sugli stranieri e la loro integrazione (LStrI)[^10]
 
 Indipendentemente dal fatto che entri prima in vigore la LStrI o la presente legge, alla seconda di queste entrate in vigore o in caso entrata in vigore simultanea delle due leggi, la cifra II numero 2 dell’allegato della presente legge diviene priva d’oggetto e l’articolo 98 cpv. LStrI riceve il seguente tenore:
 
-...[^9]
+...[^11]
 
 ###### Art. 36 Referendum ed entrata in vigore
 
@@ -376,7 +378,7 @@ Indipendentemente dal fatto che entri prima in vigore la LStrI o la presente leg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 2008[^10]
+Data dell'entrata in vigore: 1° gennaio 2008[^12]
 
 Allegato
 
@@ -388,27 +390,29 @@ I
 
 Sono abrogati:
 
-- 1. il decreto federale del 30 settembre 1955[^11] concernente la conclusione o la modificazione di accordi con organizzazioni internazionali intesi a stabilire il loro statuto giuridico nella Svizzera;
-- 2. la legge federale del 5 ottobre 2001[^12] concernente la partecipazione e l’aiuto finanziario alla Fondazione del Museo internazionale della Croce Rossa e della Mezzaluna Rossa;
-- 3. la legge federale del 23 giugno 2000[^13] concernente gli aiuti finanziari alla Fondazione per gli immobili delle organizzazioni internazionali (FIPOI) a Ginevra.
+- 1. il decreto federale del 30 settembre 1955[^13] concernente la conclusione o la modificazione di accordi con organizzazioni internazionali intesi a stabilire il loro statuto giuridico nella Svizzera;
+- 2. la legge federale del 5 ottobre 2001[^14] concernente la partecipazione e l’aiuto finanziario alla Fondazione del Museo internazionale della Croce Rossa e della Mezzaluna Rossa;
+- 3. la legge federale del 23 giugno 2000[^15] concernente gli aiuti finanziari alla Fondazione per gli immobili delle organizzazioni internazionali (FIPOI) a Ginevra.
 
 II
 
 Le leggi qui appresso sono modificate come segue:
 
-...[^14]
+...[^16]
 
 [^1]: RS 101
 [^2]: FF 2006 7359
-[^3]: RS 120
-[^4]: RS 642.11
-[^5]: RS 642.11
-[^6]: RS 138.1
-[^7]: RS 142.20
-[^8]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: La mod. può essere consultata alla RU 2007 6637.
-[^10]: DCF del 7 dic. 2007 (RU 2007 6648).
-[^11]: [RU 1956 1227]
-[^12]: [RU 2002 1902]
-[^13]: [RU 2000 2979]
-[^14]: Le mod. possono essere consultate alla RU 2007 6637.
+[^3]: RS 831.40
+[^4]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° nov. 2022 (RU 2022 572; FF 2021 2805).
+[^5]: RS 120
+[^6]: RS 642.11
+[^7]: RS 642.11
+[^8]: RS 138.1
+[^9]: RS 142.20
+[^10]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^11]: La mod. può essere consultata alla RU 2007 6637.
+[^12]: DCF del 7 dic. 2007 (RU 2007 6648).
+[^13]: [RU 1956 1227]
+[^14]: [RU 2002 1902]
+[^15]: [RU 2000 2979]
+[^16]: Le mod. possono essere consultate alla RU 2007 6637.

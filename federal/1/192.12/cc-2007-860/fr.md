@@ -2,21 +2,21 @@
 jurisdiction: "CH"
 sr: "192.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/860"
-title: "Loi fédérale du 22 juin 2007 sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu'Etat hôte (Loi sur l'Etat hôte, LEH)"
+title: "Loi fédérale du 22 juin 2007 sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu'État hôte (Loi sur l'État hôte, LEH)"
 short: "LEH"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20080101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-860-20080101-fr-xml-1.xml"
+version: "2022-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/860/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-860-20221101-fr-xml-7.xml"
 format: "akn"
 ---
 
 192.12
 
-Loi fédérale <br>sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte**<sup>[^1]∗</sup>**
+Loi fédérale <br>sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’État hôte[^1]*
 
-(Loi sur l’Etat hôte, LEH)
+(Loi sur l’État hôte, LEH)
 
-du 22 juin 2007 (Etat le 1<sup>er</sup> janvier 2008)
+du 22 juin 2007 (État le 1<sup>er</sup> novembre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -30,7 +30,7 @@ arrête:
 
 <sup>1</sup>
 
-La présente loi règle, dans le domaine de la politique d’Etat hôte:
+La présente loi règle, dans le domaine de la politique d’État hôte:
 
 - a. l’octroi de privilèges, d’immunités et de facilités;
 - b. l’octroi d’aides financières et la mise en œuvre d’autres mesures de soutien.
@@ -88,6 +88,8 @@ Les privilèges et les immunités comprennent:
 - i. l’exemption des prescriptions relatives à l’accès et au séjour en Suisse;
 - j. l’exemption de toute prestation personnelle, de tout service public, ainsi que de toute charge et obligation militaires.
 
+<sup>1bis</sup> Le Conseil fédéral peut accorder au Comité international de la Croix-Rouge le privilège de soumettre à la législation sur la prévoyance professionnelle les membres de son personnel qui ne sont pas assurés à l’assurance-vieillesse et survivants fédérale, en dérogation à l’art. 5, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^4].[^5]
+
 <sup>2</sup>
 
 Les facilités comprennent:
@@ -137,22 +139,22 @@ Une institution internationale peut bénéficier de privilèges, d’immunités 
 
 - a. elle dispose de structures similaires à celles d’une organisation intergouvernementale;
 - b. elle accomplit des tâches étatiques ou habituellement dévolues à une organisation intergouvernementale;
-- c. elle jouit d’une reconnaissance internationale dans l’ordre juridique international, notamment par un traité international, une résolution d’une organisation intergouvernementale ou par un document politique agréé par un groupe d’Etats.
+- c. elle jouit d’une reconnaissance internationale dans l’ordre juridique international, notamment par un traité international, une résolution d’une organisation intergouvernementale ou par un document politique agréé par un groupe d’États.
 
 ###### Art. 8 Organisations internationales quasi gouvernementales
 
 Une organisation internationale quasi gouvernementale peut bénéficier de privilèges, d’immunités et de facilités aux conditions suivantes:
 
-- a. elle a pour membres une majorité d’Etats, d’organisations de droit public ou d’entités exerçant des tâches qui incombent à des Etats;
+- a. elle a pour membres une majorité d’États, d’organisations de droit public ou d’entités exerçant des tâches qui incombent à des États;
 - b. elle dispose de structures similaires à celles d’une organisation intergouvernementale;
-- c. elle a des activités sur le territoire de deux ou plusieurs Etats.
+- c. elle a des activités sur le territoire de deux ou plusieurs États.
 
 ###### Art. 9 Conférences internationales
 
 Une conférence internationale peut bénéficier de privilèges, d’immunités et de facilités aux conditions suivantes:
 
-- a. elle est réunie sous l’égide d’une organisation intergouvernementale, d’une institution internationale, d’une organisation internationale quasi gouvernementale, d’un secrétariat ou d’un autre organe créé par un traité international, sous l’égide de la Suisse, ou à l’initiative d’un groupe d’Etats;
-- b. les participants sont en majorité des représentants d’Etats, d’organisations intergouvernementales, d’institutions internationales, d’organisations internationales quasi gouvernementales ou de secrétariats ou d’autres organes créés par un traité international.
+- a. elle est réunie sous l’égide d’une organisation intergouvernementale, d’une institution internationale, d’une organisation internationale quasi gouvernementale, d’un secrétariat ou d’un autre organe créé par un traité international, sous l’égide de la Suisse, ou à l’initiative d’un groupe d’États;
+- b. les participants sont en majorité des représentants d’États, d’organisations intergouvernementales, d’institutions internationales, d’organisations internationales quasi gouvernementales ou de secrétariats ou d’autres organes créés par un traité international.
 
 ###### Art. 10 Secrétariats ou autres organes créés par un traité international
 
@@ -162,7 +164,7 @@ Un secrétariat ou tout autre organe peut bénéficier de privilèges, d’immun
 
 Une commission indépendante peut bénéficier de privilèges, d’immunités et de facilités aux conditions suivantes:
 
-- a. elle fonde sa légitimité sur une résolution d’une organisation intergouvernementale ou d’une institution internationale, ou elle est mandatée par un groupe d’Etats ou par la Suisse;
+- a. elle fonde sa légitimité sur une résolution d’une organisation intergouvernementale ou d’une institution internationale, ou elle est mandatée par un groupe d’États ou par la Suisse;
 - b. elle bénéficie d’un large soutien politique et financier au sein de la communauté internationale;
 - c. elle a pour mandat d’examiner une question importante pour la communauté internationale;
 - d. son mandat est limité dans le temps;
@@ -183,7 +185,7 @@ Un tribunal arbitral peut bénéficier de privilèges, d’immunités et de faci
 
 Un autre organisme international peut, à titre exceptionnel, bénéficier de privilèges, d’immunités et de facilités aux conditions suivantes:
 
-- a. il collabore étroitement avec une ou plusieurs organisations intergouvernementales ou institutions internationales établies en Suisse, ou avec des Etats, pour exécuter des tâches qui incombent en principe à ces organisations, institutions ou Etats;
+- a. il collabore étroitement avec une ou plusieurs organisations intergouvernementales ou institutions internationales établies en Suisse, ou avec des États, pour exécuter des tâches qui incombent en principe à ces organisations, institutions ou États;
 - b. il joue un rôle majeur dans un domaine important des relations internationales;
 - c. il bénéficie d’une large notoriété sur le plan international;
 - d. l’octroi de privilèges, d’immunités et de facilités est de nature à contribuer substantiellement à la réalisation de son mandat.
@@ -192,7 +194,7 @@ Un autre organisme international peut, à titre exceptionnel, bénéficier de pr
 
 Une personnalité exerçant un mandat international peut, à titre exceptionnel, bénéficier de privilèges, d’immunités et de facilités aux conditions suivantes:
 
-- a. elle exerce un mandat limité dans le temps qui lui a été confié par une organisation intergouvernementale, une institution internationale ou un groupe d’Etats;
+- a. elle exerce un mandat limité dans le temps qui lui a été confié par une organisation intergouvernementale, une institution internationale ou un groupe d’États;
 - b. elle est de nationalité étrangère;
 - c. elle est domiciliée en Suisse pendant la durée de son mandat et n’était pas au préalable résident permanent en Suisse;
 - d. elle n’exerce pas d’activité lucrative;
@@ -225,9 +227,9 @@ Une personnalité exerçant un mandat international peut, à titre exceptionnel,
 Les aides financières et les autres mesures de soutien visent notamment:
 
 - a. à améliorer les conditions d’accueil, de travail, d’intégration et de sécurité en Suisse des bénéficiaires visés à l’art. 19;
-- b. à mieux faire connaître la Suisse en tant qu’Etat hôte;
+- b. à mieux faire connaître la Suisse en tant qu’État hôte;
 - c. à promouvoir les candidatures suisses à l’accueil des bénéficiaires visés à l’art. 2;
-- d. à promouvoir les activités dans le domaine de la politique d’Etat hôte.
+- d. à promouvoir les activités dans le domaine de la politique d’État hôte.
 
 ###### Art. 19 Bénéficiaires
 
@@ -246,7 +248,7 @@ La Confédération peut:
 - c. financer des conférences internationales en Suisse;
 - d. accorder des aides en nature uniques ou périodiques telles que la mise à disposition de personnel, de locaux ou de matériel;
 - e. créer des associations ou des fondations de droit privé et participer à de telles associations ou fondations;
-- f. charger les autorités de police compétentes de mettre en place des mesures de sécurité complémentaires aux mesures prises en exécution des obligations de protection qui incombent à la Suisse en vertu du droit international public, telles qu’elles sont prévues par la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^4].
+- f. charger les autorités de police compétentes de mettre en place des mesures de sécurité complémentaires aux mesures prises en exécution des obligations de protection qui incombent à la Suisse en vertu du droit international public, telles qu’elles sont prévues par la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^6].
 
 ###### Art. 21 Indemnités en faveur des cantons
 
@@ -268,7 +270,7 @@ Le Conseil fédéral règle les conditions, la procédure et les modalités d’
 
 <sup>2</sup> La Confédération peut faciliter l’établissement d’une OING en Suisse ou ses activités dans les limites du droit applicable. Elle peut lui accorder les aides financières ou les autres mesures de soutien prévues par la présente loi.
 
-<sup>3</sup> Les OING peuvent bénéficier des mesures prévues par les autres lois fédérales, en particulier des exonérations fiscales mentionnées dans la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^5] et des facilités d’engagement de personnel étranger prévues par la législation suisse.
+<sup>3</sup> Les OING peuvent bénéficier des mesures prévues par les autres lois fédérales, en particulier des exonérations fiscales mentionnées dans la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^7] et des facilités d’engagement de personnel étranger prévues par la législation suisse.
 
 <sup>4</sup> Les OING ne peuvent pas bénéficier des privilèges, immunités ou facilités prévus par la présente loi.
 
@@ -277,9 +279,9 @@ Le Conseil fédéral règle les conditions, la procédure et les modalités d’
 Est une OING au sens de la présente loi l’organisation qui remplit les conditions suivantes:
 
 - a. elle est constituée en la forme de l’association ou de la fondation de droit suisse;
-- b. elle a pour membres des personnes physiques de nationalités différentes ou des personnes morales établies selon le droit national de différents Etats;
-- c. elle exerce une activité effective dans plusieurs Etats;
-- d. elle poursuit des buts de service public ou d’utilité publique au sens de l’art. 56, let. g, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^6];
+- b. elle a pour membres des personnes physiques de nationalités différentes ou des personnes morales établies selon le droit national de différents États;
+- c. elle exerce une activité effective dans plusieurs États;
+- d. elle poursuit des buts de service public ou d’utilité publique au sens de l’art. 56, let. g, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^8];
 - e. elle collabore avec une organisation intergouvernementale ou une institution internationale, par exemple lorsqu’elle dispose d’un statut d’observateur auprès d’une telle organisation ou institution;
 - f. sa présence sur le territoire suisse présente un intérêt particulier pour la Suisse.
 
@@ -302,7 +304,7 @@ Le Conseil fédéral peut conclure des accords internationaux portant sur:
 - b. le statut fiscal des bénéficiaires visés à l’art. 2;
 - c. le statut des membres du personnel de nationalité suisse des bénéficiaires institutionnels visés à l’art. 2, al. 1, en matière d’assurances sociales suisses;
 - d. l’octroi d’aides financières et d’autres mesures de soutien, sous réserve de la compétence budgétaire de l’Assemblée fédérale;
-- e. la coopération avec les pays limitrophes dans le domaine de la politique d’Etat hôte.
+- e. la coopération avec les pays limitrophes dans le domaine de la politique d’État hôte.
 
 <sup>3</sup>
 
@@ -331,7 +333,7 @@ Lorsqu’il conclut un accord de siège avec l’un des bénéficiaires institut
 
 <sup>2</sup> Lorsque les privilèges, les immunités et les facilités dérogent au droit fiscal du canton du siège du bénéficiaire, le Conseil fédéral décide en accord avec ledit canton.
 
-<sup>3</sup> Les cantons participent à la négociation d’accords internationaux dans le domaine de la politique d’Etat hôte conformément à la loi fédérale du 22 décembre 1999 sur la participation des cantons à la politique extérieure de la Confédération[^7].
+<sup>3</sup> Les cantons participent à la négociation d’accords internationaux dans le domaine de la politique d’État hôte conformément à la loi fédérale du 22 décembre 1999 sur la participation des cantons à la politique extérieure de la Confédération[^9].
 
 ###### Art. 30 Information
 
@@ -358,17 +360,17 @@ Le Conseil fédéral, ou le département dans les limites de ses compétences, p
 
 <sup>2</sup> Il peut associer les cantons ou des personnes morales de droit privé à l’exécution de la loi.
 
-<sup>3</sup> Il peut déléguer à des personnes morales de droit privé des tâches administratives dans le domaine de la politique d’Etat hôte.
+<sup>3</sup> Il peut déléguer à des personnes morales de droit privé des tâches administratives dans le domaine de la politique d’État hôte.
 
 ###### Art. 34 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-###### Art. 35 Coordination de la présente loi avec la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^8]
+###### Art. 35 Coordination de la présente loi avec la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^10]
 
 Quel que soit l’ordre dans lequel la présente loi et la LEI entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, le ch. II 2 de l’annexe à la présente loi devient sans objet et l’art. 98, al. 2, de la LEI a la teneur suivante:
 
-…[^9]
+…[^11]
 
 ###### Art. 36 Référendum et entrée en vigueur
 
@@ -376,7 +378,7 @@ Quel que soit l’ordre dans lequel la présente loi et la LEI entrent en vigueu
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur[^10]: 1<sup>er</sup>janvier 2008.
+Date de l'entrée en vigueur[^12]: 1<sup>er</sup>janvier 2008.
 
 Annexe
 
@@ -388,27 +390,29 @@ I
 
 Les actes suivants sont abrogés:
 
-- 1. l’arrêté fédéral du 30 septembre 1955 concernant la conclusion ou la modification d’accords avec des organisations internationales en vue de déterminer leur statut juridique en Suisse[^11];
-- 2. la loi fédérale du 5 octobre 2001 concernant la participation et l’aide financière à la Fondation du Musée international de la Croix-Rouge et du Croissant-Rouge[^12];
-- 3. la loi fédérale du 23 juin 2000 concernant les aides financières à la Fondation des immeubles pour les organisations internationales (FIPOI) à Genève[^13].
+- 1. l’arrêté fédéral du 30 septembre 1955 concernant la conclusion ou la modification d’accords avec des organisations internationales en vue de déterminer leur statut juridique en Suisse[^13];
+- 2. la loi fédérale du 5 octobre 2001 concernant la participation et l’aide financière à la Fondation du Musée international de la Croix-Rouge et du Croissant-Rouge[^14];
+- 3. la loi fédérale du 23 juin 2000 concernant les aides financières à la Fondation des immeubles pour les organisations internationales (FIPOI) à Genève[^15].
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^14]
+…[^16]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2006 7603
-[^4]: RS 120
-[^5]: RS 642.11
-[^6]: RS 642.11
-[^7]: RS 138.1
-[^8]: RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: La mod. est insérée dans ladite loi.
-[^10]: ACF du 7 déc. 2007 (RO 2007 6649)
-[^11]: [RO 1956 1216]
-[^12]: [RO 2002 1902]
-[^13]: [RO 2000 2979]
-[^14]: Les mod. peuvent être consultées au RO 2007 6637.
+[^4]: RS 831.40
+[^5]: Introduit par le ch. I de la LF du 17 juin 2022, en vigueur depuis le 1er nov. 2022 (RO 2022 572; FF 2021 2805).
+[^6]: RS 120
+[^7]: RS 642.11
+[^8]: RS 642.11
+[^9]: RS 138.1
+[^10]: RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: La mod. est insérée dans ladite loi.
+[^12]: ACF du 7 déc. 2007 (RO 2007 6649)
+[^13]: [RO 1956 1216]
+[^14]: [RO 2002 1902]
+[^15]: [RO 2000 2979]
+[^16]: Les mod. peuvent être consultées au RO 2007 6637.
