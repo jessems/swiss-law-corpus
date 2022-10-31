@@ -1,22 +1,19 @@
 ---
 jurisdiction: "ZH"
 number: "172.16"
-title: "Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung"
+title: "Rechtsetzungsverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/126849/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22671"
 format: "pdf"
 ---
 
-Rechtsetzungsverordnung
+Rechtsetzungsverordnung (RSV)
 
 172.16
 
-Verordnung
-über das Rechtsetzungsverfahren
-in der kantonalen Verwaltung
-(Rechtsetzungsverordnung)
+Rechtsetzungsverordnung (RSV)3
 (vom 29. November 2000)1
 Der Regierungsrat beschliesst:
 
@@ -38,45 +35,55 @@ relativ erheblichen Gestaltungsspielraum verfügt.
 Richtlinien
 
 II. Gesetzgebungsdienst und Redaktionskommission
-§ 5. Die Direktion der Justiz und des Innern führt einen Gesetz- Organisation
+§ 5.3 Die Direktion der Justiz und des Innern führt den Gesetz- Organisation
 gebungsdienst.
-§ 6. 1 Der Gesetzgebungsdienst koordiniert die Rechtsetzung im Aufgaben
-Kanton.
-2 Er steht der federführenden Verwaltungsstelle bei der Erarbeitung von neuen oder zu ändernden Erlassen beratend zur Verfügung
-und prüft auf deren Veranlassung die Normkonzepte und Erlassentwürfe in rechtlicher und gesetzgebungstechnischer Hinsicht, insbesondere hinsichtlich
+a. Gesetzgebungsdienst
 
-1. 1. 16 - 91
+§ 6.3 1 Die Redaktionskommission setzt sich zusammen aus der b. RedaktionsStaatsschreiberin oder dem Staatsschreiber, der stellvertretenden Staats- kommission
+schreiberin oder dem stellvertretenden Staatsschreiber und drei weiteren, vom Regierungsrat gewählten Mitgliedern.
+2 Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz.
+Sie oder er kann sich durch die stellvertretende Staatsschreiberin oder
+den stellvertretenden Staatsschreiber vertreten lassen.
+
+1. 10. 22 - 118
 
 1
 
 172.16
-a.
-b.
-c.
-d.
-Redaktionskommission
 
-Rechtsetzungsverordnung
+Rechtsetzungsverordnung (RSV)
 
-Übereinstimmung mit höherrangigem Recht,
-Auswirkungen auf die bestehende Rechtsordnung,
-Systematik des Aufbaus,
-Klarheit und Verständlichkeit.
+Aufgaben
 
-§ 7. 1 Die Redaktionskommission berät den Regierungsrat in allgemeinen Fragen der Rechtsetzung und prüft alle Erlasse vor Antragstellung an den Regierungsrat auf formale und sprachliche Richtigkeit.
-2 Der Staatsschreiber führt den Vorsitz. Der Regierungsrat bezeichnet zwei weitere Mitglieder.
-3 Der Gesetzgebungsdienst bereitet die Sitzungen vor und führt das
-Sekretariat.
+§ 7.3 1 Der Gesetzgebungsdienst berät die federführenden Verwaltungsstellen bei der Erarbeitung von neuen oder zu ändernden Erlassen. Er führt eine Liste der im Kantonsrat hängigen Verfassungs- und
+Gesetzesänderungen.
+2 Die Redaktionskommission berät den Regierungsrat in allgemeinen Fragen der Rechtsetzung.
+3 Der Gesetzgebungsdienst und die Redaktionskommission prüfen
+alle Erlassentwürfe vor der Antragstellung an den Regierungsrat in
+rechtlicher und gesetzgebungstechnischer Hinsicht, insbesondere in Bezug auf die
+a. Klarheit und Verständlichkeit,
+b. sprachliche und formale Richtigkeit,
+c. Systematik des Aufbaus,
+d. Übereinstimmung mit höherrangigem Recht,
+e. Auswirkungen auf die bestehende Rechtsordnung.
 
-III. Das Rechtsetzungsverfahren
-Liste der
-Rechtsetzungsvorhaben
+Verfahren
+a. Gesetzgebungsdienst
 
-§ 8. Der Gesetzgebungsdienst führt eine Liste der konkreten
-Rechtsetzungsvorhaben. Die federführende Verwaltungsstelle meldet
-zu diesem Zweck die Rechtsetzungsvorhaben bei Aufnahme der
-Arbeiten und gibt ihren Zeitplan bekannt.
+§ 7 a.2 1 Die für die Antragstellung zuständige Direktion übermittelt den Erlassentwurf rechtzeitig dem Gesetzgebungsdienst zur Prüfung.
+2 Der Gesetzgebungsdienst prüft den Entwurf und die zuständige
+Direktion bereinigt diesen.
+3 Der Gesetzgebungsdienst übermittelt den bereinigten Entwurf mit
+seiner Stellungnahme an die Redaktionskommission.
 
+b. Redaktionskommission
+
+§ 8.3 1 Die Redaktionskommission berät den Entwurf an einer Sitzung. Die oder der Vorsitzende kann auf eine Sitzung verzichten.
+2 An einer Sitzung wirken drei Mitglieder der Redaktionskommission mit.
+3 Eine Vertretung des Gesetzgebungsdienstes und der zuständigen
+Direktion nehmen mit beratender Stimme teil.
+
+III. Das Rechtsetzungsverfahren2
 Rechtsänderungen von besonderer Tragweite
 1. Qualifizierung
 und Planung
@@ -87,22 +94,20 @@ und Planung
 2. Konzept
 
 § 10. 1 Für Rechtsetzungsvorhaben von besonderer Tragweite erarbeitet die federführende Verwaltungsstelle ein Konzept.
+2
+
+Rechtsetzungsverordnung (RSV)
+
+172.16
+
 2 Das Konzept beschreibt die Problemlage, deren Ursachen, die Zielsetzungen des Rechtsetzungsvorhabens und den Lösungsweg.
 3 Das Konzept enthält ferner Angaben zum zeitlichen Ablauf des
 Rechtsetzungsvorhabens.
 4 Sind verschiedene Lösungen möglich, zeigt das Konzept Varianten auf.
 
-3. Beschluss
-
-§ 11. Der Regierungsrat verabschiedet das Konzept und beauftragt die federführende Verwaltungsstelle mit der Ausarbeitung eines
+§ 11. Der Regierungsrat verabschiedet das Konzept und beauf- 3. Beschluss
+tragt die federführende Verwaltungsstelle mit der Ausarbeitung eines
 Erlassentwurfs.
-
-2
-
-Rechtsetzungsverordnung
-
-172.16
-
 § 12. 1 Mit der Vernehmlassung wird betroffenen Behörden, Ver- Vernehmbänden, Körperschaften und anderen Organisationen Gelegenheit gege- lassung
 1. Zweck
 ben, sich zu einem Erlassentwurf zu äussern.
@@ -131,18 +136,22 @@ Ergebnisses und
 2 Das Vernehmlassungsergebnis wird in der Weisung und in den
 Zugänglichkeit
 Erwägungen des Regierungsrates zusammenfassend dargestellt.
-3 Die Vernehmlassungsunterlagen und die Stellungnahmen unterliegen nicht dem Amtsgeheimnis und können bei der zuständigen
-Direktion eingesehen werden.
-§ 17. Mit der Eröffnung der Vernehmlassung werden in der Regel Verwaltungsdie Direktionen und die Staatskanzlei zu einem Mitbericht eingeladen. interner
-Mitbericht
-
-1. 1. 16 - 91
+1. 10. 22 - 118
 
 3
 
 172.16
 
-Rechtsetzungsverordnung
+Rechtsetzungsverordnung (RSV)
+
+3 Die Vernehmlassungsunterlagen und die Stellungnahmen unterliegen nicht dem Amtsgeheimnis und können bei der zuständigen
+Direktion eingesehen werden.
+
+Verwaltungsinterner
+Mitbericht
+
+§ 17. Mit der Eröffnung der Vernehmlassung werden in der Regel
+die Direktionen und die Staatskanzlei zu einem Mitbericht eingeladen.
 
 IV. Schlussbestimmung
 § 18. Diese Verordnung tritt am 1. Januar 2001 in Kraft.
@@ -151,6 +160,11 @@ Inkrafttreten
 
 1
 
-4
-
 OS 56, 391.
+Eingefügt durch RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft
+seit 1. November 2022.
+3 Fassung gemäss RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft
+seit 1. November 2022.
+2
+
+4
