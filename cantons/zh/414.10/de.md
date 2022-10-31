@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190871/de"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ sichtspunkten und im Hinblick auf ihre möglichen Auswirkungen auf
 Mensch und Umwelt.
 3 Die Hochschulen treffen entsprechende Vorkehrungen.
 
-1. 7. 20 - 109
+1. 1. 23 - 119
 
 1
 
@@ -111,12 +111,13 @@ b. legt die Hauptstandorte der Hochschulen fest,
 c. beschliesst die Globalbudgets der Hochschulen und die weiteren
 Staatsleistungen,
 d. genehmigt die Geschäftsberichte,
-e. genehmigt die Wahl des Fachhochschulrates.
+e.18 genehmigt die Wahl der Präsidentin oder des Präsidenten und der
+einzelnen Mitglieder des Fachhochschulrates.
 § 8.11 1 Der Regierungsrat übt die allgemeine Aufsicht über die Regierungsrat
 Hochschulen aus.
 2 Der Regierungsrat
 a. stellt dem Kantonsrat Antrag für Beschlüsse gemäss § 7 Abs. 2,
-b. wählt die Mitglieder des Fachhochschulrates und dessen Präsidentin oder Präsidenten,
+b.18 wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Fachhochschulrates und legt die Entschädigung fest,
 c. ordnet Zulassungsbeschränkungen und Höchststudiendauern an,
 d. trifft im Bereich der nichtstaatlichen Hochschulen die Entscheidungen gemäss §§ 34 f.
 
@@ -127,7 +128,7 @@ tur, Wirtschaft, Sozialwesen und Politik zusammen.
 2 Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre. Die
 Wiederwahl ist zweimal möglich.
 
-1. 7. 20 - 109
+1. 1. 23 - 119
 
 3
 
@@ -205,7 +206,7 @@ vorsehen, soweit es die Verhältnisse an den Hochschulen erfordern.
 2 Das Hochschulpersonal hat ein Recht auf Mitwirkung.
 3 Die Verordnung kann privatrechtliche Anstellungen vorsehen.
 
-1. 7. 20 - 109
+1. 1. 23 - 119
 
 5
 
@@ -289,7 +290,7 @@ oder er führt den Vorsitz in der Hochschulleitung und vertritt die Rektor
 Hochschule gegen aussen.
 2 Die Rektorin oder der Rektor
 a. beantragt dem Fachhochschulrat die Ernennung einer Stellvertreterin oder eines Stellvertreters aus dem Kreis der Departementsleiterinnen oder Departementsleiter,
-1. 7. 20 - 109
+1. 1. 23 - 119
 
 7
 
@@ -389,7 +390,7 @@ Studiensemestergebühren von Fr. 600 bis Fr. 1200,
 Prüfungsgebühren von Fr. 150 bis Fr. 500,
 Gebühren für Eignungsabklärungen von Fr. 600 bis Fr. 1200.
 
-1. 7. 20 - 109
+1. 1. 23 - 119
 
 Gebühren
 a. Ordentliche
@@ -482,7 +483,7 @@ der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung
 3 Verfügungen über das Ergebnis von Prüfungen und Promotionen
 werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-1. 7. 20 - 109
+1. 1. 23 - 119
 
 11
 
@@ -570,8 +571,10 @@ Kraft seit 1. Januar 2018.
 seit 1. August 2020.
 17 Fassung gemäss G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft
 seit 1. August 2020.
+18 Fassung gemäss G vom 13. Juni 2022 (OS 77, 468; ABl 2021-09-24). In Kraft
+seit 1. November 2022.
 2
 
-1. 7. 20 - 109
+1. 1. 23 - 119
 
 13
