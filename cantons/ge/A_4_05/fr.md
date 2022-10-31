@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2021-06-26"
-source: "https://www.lexfind.ch/tolv/218184/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/225806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 juin 2021
+Dernières modifications au 1er novembre 2022
 
 Loi sur la nationalité genevoise
 (LNat)
@@ -124,7 +124,7 @@ Art. 11
 Conditions
 1 L’étranger qui remplit les conditions du droit fédéral peut demander la nationalité genevoise s’il a résidé 2 ans
 dans le canton d’une manière effective, dont les 12 mois précédant l’introduction de sa demande.
-2 Il peut présenter une demande de naturalisation s’il est titulaire d’une autorisation d’établissement. (13)
+2 Il peut présenter une demande de naturalisation s’il est titulaire d’une autorisation d’établissement.(13)
 3 Il doit en outre résider effectivement en Suisse et être au bénéfice de l’autorisation d’établissement en cours
 de validité pendant toute la durée de la procédure.(13)
 4 Il doit s’acquitter de l’émolument prévu à l’article 22 de la présente loi.
@@ -200,7 +200,6 @@ le montant est fixé dans le règlement d’application de la présente loi.
 la décision prise au sujet de la requête.
 3 Le règlement d’application de la présente loi fixe, conformément au principe de la couverture des frais générés
 par les différents types de procédure, un émolument pour les candidats de moins de 25 ans (procédure allégée),
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
@@ -269,7 +268,6 @@ Bourgeoisie d’honneur
 1 Le Grand Conseil, sur proposition du Conseil d’Etat, peut décerner gratuitement la bourgeoisie d’honneur à
 un Confédéré ou à un étranger qui a rendu au canton ou à la Suisse des services importants ou qui s’est
 distingué par ses mérites.
-
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
@@ -438,7 +436,7 @@ b) le droit de cité de son conjoint ou de son partenaire enregistré lorsqu’i
 Art. 41
 Conjoint, partenaire enregistré et enfants(7)
 1 Lorsque la requête émane d’un citoyen marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint
-ou le partenaire enregistré que si ce dernier y consent par écrit.(7)
+ou le partenaire enregistré que si ce dernier y consent par écrit. (7)
 2 Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de
 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité
 parentale.
@@ -460,7 +458,7 @@ commune et y a vécu pendant au moins 10 ans.
 Art. 45
 Communication
 La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au
-service état civil et légalisations(14).
+service état civil, naturalisations et légalisations(17).
 Art. 46
 Refus
 Le conseil administratif ou le maire qui refuse le droit de cité communique sa décision à l’intéressé.
@@ -504,7 +502,7 @@ son partenaire enregistré, sous réserve de l’accord formel de celui-ci, de s
 Art. 52
 Communication et effets
 La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au
-service état civil et légalisations(14) et prend effet à cette date.
+service état civil, naturalisations et légalisations(17) et prend effet à cette date.
 
 Titre V
 
@@ -523,7 +521,6 @@ Etranger
 a) la personne qui n’a pas la nationalité suisse mais possède une nationalité étrangère;
 b) la personne sans nationalité;
 c) la personne dont la nationalité est inconnue.
-Art. 53A(8)
 
 Titre VI
 
@@ -556,10 +553,12 @@ par écrit à l’engagement solennel prévu à l’article 24.(16)
 Conseil d’Etat prend acte de l’engagement écrit.
 
 RSG
-A 4 05
 
 Intitulé
-L sur la nationalité genevoise
+
+A 4 05 L sur la nationalité genevoise
+Modifications :
+1. a. : 23
 
 Date
 d'adoption
@@ -570,11 +569,13 @@ vigueur
 13.03.1992
 
 21.07.1992
+
+16.12.1994
+
+11.02.1995
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
-Modifications :
-1. a. : 23
 2. n.t. : 22/3
 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1,
 21, 22/1;
@@ -604,12 +605,12 @@ a. : 3
 (34/3a, 34/3b, 45, 52)
 15. n. : 58
 16. n.t. : 58/1
+17. n.t. : rectification selon 7C/1, B 2 05 (45,
+52)
 
-16.12.1994
 18.12.1997
 23.01.1998
 
-11.02.1995
 07.02.1998
 21.03.1998
 
@@ -653,8 +654,10 @@ a. : 3
 
 12.05.2020
 29.04.2021
+01.11.2022
 
 12.05.2020
 26.06.2021
+01.11.2022
 
 Source SILGENEVE PUBLIC, 9
