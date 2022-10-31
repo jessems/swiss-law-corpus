@@ -1,24 +1,27 @@
 ---
 jurisdiction: "GE"
 number: "I 2 12"
-title: "Loi sur les agents intermédiaires"
+title: "Loi sur les agentes et agents intermédiaires"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218622/fr"
+version: "2022-11-01"
+source: "https://www.lexfind.ch/tolv/222663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31476"
 format: "pdf"
 ---
 
-rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
+rsGE I 2 12: Loi sur les agentes et agents intermédiaires(19) (LAInt)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er novembre 2022
 
-Loi sur les agents intermédiaires
+Loi sur les agentes et agents
+intermédiaires
 (LAInt)
 
 I 2 12
+
+(19)
 
 du 20 mai 1950
 (Entrée en vigueur : 28 juin 1950)
@@ -72,7 +75,7 @@ a) usurpe un titre désignant l’une de ces professions;
 b) exerce en fait ou fait croire qu’il exerce l’une de ces professions;
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
+rsGE I 2 12: Loi sur les agentes et agents intermédiaires(19) (LAInt)
 c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon,
 des termes tendant à faire croire qu’il exerce l’une de ces professions,
 est passible de l’amende jusqu’à 20 000 francs.(8)
@@ -87,10 +90,13 @@ Celui qui, étant inscrit au tableau officiel d’une profession d’agents inte
 manquement à ses devoirs professionnels, est passible des sanctions disciplinaires prévues par la présente loi,
 sans préjudice des peines qu’il peut encourir en raison d’infractions à la présente loi et à son règlement
 d’application.
-Art. 6A(11) Commission de taxation
-Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal civil(13)
-qui la préside, d'un représentant du département et d'un représentant de la profession entrant en considération
-(agents de fonds de commerce ou agents de renseignements).
+Art. 6A(19) Commission de taxation
+1 Le Conseil d’Etat nomme une commission de taxation de 3 membres représentant respectivement :
+a) le département qui la préside;
+b) les agentes et agents de fonds de commerce;
+c) les agentes et agents de renseignements.
+2 Il est désigné en outre un membre suppléant par profession représentée.
+3 Le membre représentant la profession ne siège que pour ce qui relève de la profession qu’il représente.
 
 Chapitre II
 
@@ -110,37 +116,31 @@ derniers cas, l'assuré doit justifier en tout temps du paiement de la prime pou
 suivante.(10)
 2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est
 libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
-Art. 9(10) Agent d’affaires
-Les agents d'affaires dûment autorisés par le département qui désirent exercer également la profession d'agent
-intermédiaire en fonds de commerce sont dispensés de l'obligation de solliciter une autorisation.
-Art. 10
-Commission de surveillance
-1 Les agents en fonds de commerce sont soumis, sans préjudice des règles de droit commun, à la surveillance
-d’une commission de 5 membres, comprenant :
+Art. 9(19)
+Art. 10(19) Commission de surveillance
+1 Les agentes et agents en fonds de commerce sont soumis à la surveillance d’une commission de 3 membres,
+comprenant :
 Composition
-a) le conseiller d’Etat chargé du département ou son délégué, qui la préside;
-b) 1 juge au Tribunal civil(13), désigné par le tribunal;
-c) 3 autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont 1 nommé
-par le Conseil d’Etat et 2 par l’ensemble des agents d’affaires et des agents en fonds de commerce.
-2 Il est désigné en outre 2 suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce,
-dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agents en fonds de commerce et des agents
-d’affaires.
-3 Le règlement d'exécution fixe la procédure relative à l'élection des 2 membres titulaires et d'un membre
-suppléant par l'ensemble des agents en fonds de commerce et des agents d'affaires. (11)
+a) une présidente ou un président représentant le département et choisi par la conseillère ou le conseiller
+d’Etat chargé du département;
+b) 2 autres membres choisis parmi les agentes et agents en fonds de commerce, dont 1 nommé par le Conseil
+d’Etat et 1 par l’ensemble des agentes et agents en fonds de commerce.
+2 Il est désigné en outre 2 membres suppléants choisis parmi les agentes et agents en fonds de commerce,
+dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agentes et agents en fonds de commerce.
+3 Le règlement d’exécution fixe la procédure relative à l’élection des membres.
 Art. 11
 Séances
 La commission de surveillance ne peut siéger valablement que lorsque 3 de ses membres au moins sont
 présents.
 Art. 12
-
 Compétences
+1 La commission de surveillance a pour mission de veiller à ce que les agents en fonds de commerce exercent
+leur profession dans le respect des lois, règlements, us et coutumes en vigueur dans le canton.
 Source SILGENEVE PUBLIC, 2
 
-rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
-1 La commission de surveillance a pour mission de veiller à ce que les agents en fonds de commerce exercent
-
-leur profession dans le respect des lois, règlements, us et coutumes en vigueur dans le canton.
+rsGE I 2 12: Loi sur les agentes et agents intermédiaires(19) (LAInt)
 2 Lorsqu’un agent en fonds de commerce est fautif, la commission peut, suivant la gravité du cas, prononcer
+
 les sanctions suivantes :
 a) l’avertissement, oral ou écrit;
 b) le blâme écrit;
@@ -195,15 +195,16 @@ prévoit.(6)
 Art. 18
 Règlement d’application
 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
+Art. 19(19) Dispositions transitoires
+Les procédures en cours, à l’entrée en vigueur de la loi 13006, du 19 mai 2022, devant les commissions de
+taxation et de surveillance sont traitées par ces commissions dans leur nouvelle composition.
 
 RSG
+I 2 12
 
 Intitulé
-
-I 2 12
-L sur les agents intermédiaires
-Modifications :
-1. d.t. : 19 devenu sans objet
+L sur les agentes et agents
+intermédiaires
 
 Date
 d'adoption
@@ -214,13 +215,11 @@ vigueur
 20.05.1950
 
 28.06.1950
-
-—
-
-28.06.1951
 Source SILGENEVE PUBLIC, 3
 
-rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
+rsGE I 2 12: Loi sur les agentes et agents intermédiaires(19) (LAInt)
+Modifications :
+1. d.t. : 19 devenu sans objet
 2. n.t. : 10/3 phr. 1
 3. n.t. : 17/3; a. : 17/2 phr. 2
 4. n. : 12A, 16A
@@ -242,12 +241,17 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 16. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 17. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 18. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+19. n. : 19;
+n.t. : intitulé de la loi, 6A, 10;
+a. : 9
 
+—
 16.05.1958
 06.12.1968
 29.05.1970
 28.04.1994
 
+28.06.1951
 23.05.1958
 01.03.1969
 21.06.1971
@@ -278,11 +282,13 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 04.09.2018
 14.05.2019
 31.08.2021
+19.05.2022
 
 03.09.2012
 15.05.2014
 04.09.2018
 14.05.2019
 31.08.2021
+01.11.2022
 
 Source SILGENEVE PUBLIC, 4
