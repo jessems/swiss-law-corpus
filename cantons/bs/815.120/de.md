@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.120"
 title: "Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.120/versions/5350/show_as_json"
+version: "2022-11-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.120/versions/5668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33690"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilie
 
 (Tagesbetreuungsbeitragsverordnung, TBV)
 
-Vom 24. August 2021 (Stand 1. Januar 2022)
+Vom 24. August 2021 (Stand 3. November 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -217,7 +217,7 @@ beschliesst:
 
 <sup>2</sup> Bei Inkrafttreten dieser Verordnung hängige Gesuche um Betreuungsbeiträge werden nach neuem Recht beurteilt.
 
-<sup>3</sup> Nach altem Recht gewährte Beiträge für Kinder, welche die Altersbeschränkung nach § 6 TBG überschreiten, werden während maximal einem Jahr seit Inkrafttreten dieser Verordnung gewährt.
+<sup>3</sup> Nach altem Recht gewährte Beiträge für Kinder, welche die Altersbeschränkung nach § 6 TBG überschreiten, werden bis maximal zum Beginn des Schuljahres 2023/2024 gewährt. \*
 
 <sup>4</sup> Nach altem Recht gewährte Beiträge für Kinder, die den Mindestumfang der Betreuung nach § 6 Abs. 1 unterschreiten, werden spätestens nach zwei Jahren seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt.
 
@@ -232,12 +232,14 @@ KB 28.08.2021
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 24.08.2021 | 01.01.2022 | Erlass | Erstfassung | KB 28.08.2021 |
+| 25.10.2022 | 03.11.2022 | § 25 Abs. 3 | geändert | KB 29.10.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.08.2021 | 01.01.2022 | Erstfassung | KB 28.08.2021 |
+| § 25 Abs. 3 | 25.10.2022 | 03.11.2022 | geändert | KB 29.10.2022 |
 
 [^1]: SG 815.100
 [^2]: SG 415.100
