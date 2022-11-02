@@ -3,17 +3,20 @@ jurisdiction: "BS"
 number: "815.120"
 title: "Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211546/de"
+version: "2022-11-03"
+source: "https://www.lexfind.ch/tolv/241097/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33690"
 format: "pdf"
 ---
 
 815.120
+
+Kinderbetreuung
+
 Verordnung über die Betreuungsbeiträge in Kindertagesstätten und
 Tagesfamilien und die Leistungen an Eltern
 (Tagesbetreuungsbeitragsverordnung, TBV)
-Vom 24. August 2021 (Stand 1. Januar 2022)
+Vom 24. August 2021 (Stand 3. November 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG)
 vom 8. Mai 2019 1), das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche
@@ -78,6 +81,9 @@ SG 890.700
 1
 
 815.120
+
+Kinderbetreuung
+
 b)
 c)
 
@@ -162,6 +168,9 @@ bei drei und mehr Kindern in Tagesbetreuung: Modellkosten – 0.08 * Einkommen g
 2
 
 815.120
+
+Kinderbetreuung
+
 Bei einem nach Abs. 1 berechneten Einkommen über Fr. 60'000 pro Jahr berechnen sich die Betreuungsbeiträge für die Vollzeitbetreuung pro Kind und Jahr aufgrund folgender Formel:
 a)
 bei einem Kind in Tagesbetreuung: Modellkosten + 100 – (Einkommen gemäss
@@ -238,6 +247,9 @@ Ein Zuschlag wird einer Kindertagesstätte mit Betreuungsbeiträgen gewährt fü
 3
 
 815.120
+
+Kinderbetreuung
+
 Das Erziehungsdepartement legt die Kriterien und Modalitäten der Gewährung und Bemessung der
 Zuschläge in Richtlinien fest.
 3
@@ -319,6 +331,9 @@ in erster Linie den Wohn- oder Arbeitsort der Eltern sowie einen allfälligen be
 4
 
 815.120
+
+Kinderbetreuung
+
 7. Weitere Bestimmungen
 § 22
 
@@ -350,12 +365,12 @@ Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
 Übergangsbestimmungen
 
 Betreuungsbeiträge, Zuschläge und Beiträge in Härtefallen, die nach altem Recht gewährt worden
-sind, werden innert drei Monaten seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt. Än derungen der Beitragshöhe zugunsten der Eltern werden rückwirkend auf den Zeitpunkt des Inkrafttretens der Verordnung gewährt.
+sind, werden innert drei Monaten seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt. Änderungen der Beitragshöhe zugunsten der Eltern werden rückwirkend auf den Zeitpunkt des Inkrafttretens der Verordnung gewährt.
 2
 Bei Inkrafttreten dieser Verordnung hängige Gesuche um Betreuungsbeiträge werden nach neuem
 Recht beurteilt.
 3
-Nach altem Recht gewährte Beiträge für Kinder, welche die Altersbeschränkung nach § 6 TBG überschreiten, werden während maximal einem Jahr seit Inkrafttreten dieser Verordnung gewährt.
+Nach altem Recht gewährte Beiträge für Kinder, welche die Altersbeschränkung nach § 6 TBG überschreiten, werden bis maximal zum Beginn des Schuljahres 2023/2024 gewährt. *
 4
 Nach altem Recht gewährte Beiträge für Kinder, die den Mindestumfang der Betreuung nach
 § 6 Abs. 1 unterschreiten, werden spätestens nach zwei Jahren seit Inkrafttreten dieser Verordnung
@@ -366,3 +381,77 @@ Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2022 in Kraft.
 
 5
+
+815.120
+
+Kinderbetreuung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+24.08.2021
+
+01.01.2022
+
+Erlass
+
+Erstfassung
+
+KB 28.08.2021
+
+25.10.2022
+
+03.11.2022
+
+§ 25 Abs. 3
+
+geändert
+
+KB 29.10.2022
+
+6
+
+815.120
+
+Kinderbetreuung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+24.08.2021
+
+01.01.2022
+
+Erstfassung
+
+KB 28.08.2021
+
+§ 25 Abs. 3
+
+25.10.2022
+
+03.11.2022
+
+geändert
+
+KB 29.10.2022
+
+7
