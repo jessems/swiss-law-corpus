@@ -4,8 +4,8 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordonnance du 4 décembre 2015 instituant des mesures à l'encontre du Burundi"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-849-20220101-fr-xml-2.xml"
+version: "2022-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20221104/fr/xml/fedlex-data-admin-ch-eli-cc-2015-849-20221104-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Burundi
 
-du 4 décembre 2015 (État le 1<sup>er</sup> janvier 2022)
+du 4 décembre 2015 (État le 4 novembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -98,4 +98,4 @@ Annexe
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
 [^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^4]: Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
+[^4]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/644 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
