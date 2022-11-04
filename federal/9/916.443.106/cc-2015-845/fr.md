@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2022-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20220916/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20220916-fr-xml-2.xml"
+version: "2022-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20221105/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20221105-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (État le 16 septembre 2022)
+du 18 novembre 2015 (État le 5 novembre 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -166,7 +166,7 @@ Annexe 1
 | 100. Règlement <br>d’exécution (UE) 2020/2236 | Règlement d’exécution (UE) 2020/2236 de la Commission du 16 décembre 2020 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire pour l’entrée dans l’Union et les mouvements au sein de l’Union d’envois d’animaux aquatiques et de certains produits d’origine animale issus d’animaux aquatiques, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant le règlement (CE) n<sup>o</sup> 1251/2008, JO L 442 du 30.12.2020, p. 410; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1471, JO L 326 du 15.9.2021, p. 1 |
 | 101. Décision <br>d’exécution (UE) 2021/361 | Décision d’exécution (UE) 2021/361 de la Commission du 22 février 2021 établissant des mesures d’urgence pour les mouvements entre États membres et l’entrée dans l’Union d’envois de salamandres en rapport avec une infection à Batrachochytrium salamandrivorans, version du JO L 69 du 26.2.2021, p. 12 |
 | 102. Règlement <br>d’exécution (UE) 2021/403 | Règlement d’exécution (UE) 2021/403 de la Commission du 24 mars 2021 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire et les modèles de certificat zoosanitaire/officiel pour l’entrée dans l’Union et les mouvements entre les États membres d’envois de certaines catégories d’animaux terrestres et de leurs produits germinaux, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant la décision 2010/470/UE, JO L 113 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2022/497, JO L 101 du 29.3.2022, p. 6 |
-| 103. Règlement <br>d’exécution (UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2022/1454, JO L 228 du 2.9.2022, p. 33 |
+| 103. Règlement <br>d’exécution (UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2022/2061, JO L 276 du 26.10.2022, p. 69 |
 | 104. Règlement <br>d’exécution (UE) 2021/405 | Règlement d’exécution (UE) 2021/405 de la Commission du 24 mars 2021 établissant les listes des pays tiers ou régions de pays tiers en provenance desquels l’entrée dans l’Union de certains animaux et biens destinés à la consommation humaine est autorisée conformément au règlement (UE) 2017/625 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 118; modifié en dernier lieu par le règlement d’exécution (UE) 2022/1389, JO L 210 du 11.8.2022, p. 1 |
 | 105. Règlement <br>d’exécution (UE) 2021/1533 | Règlement d’exécution (UE) 2021/1533 de la Commission du 17 septembre 2021 imposant des conditions particulières à l’importation de denrées alimentaires et d’aliments pour animaux originaires ou expédiés du Japon à la suite de l’accident survenu à la centrale nucléaire de Fukushima et abrogeant le règlement d’exécution (UE) 2016/6, version du JO L 330 du 20.9.2021, p. 72 |
 | 106. Règlement<br>d’exécution<br>(UE) 2021/1938 | Règlement d’exécution (UE) 2021/1938 de la Commission du 9 novembre 2021 établissant le modèle de document d’identification relatif aux mouvements non commerciaux d’oiseaux de compagnie depuis un territoire ou un pays tiers à destination d’un État membre et abrogeant la décision 2007/25/CE, version du JO L 396 du 10.11.2021, p. 47 |

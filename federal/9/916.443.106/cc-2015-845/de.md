@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2022-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20220916/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20220916-de-xml-2.xml"
+version: "2022-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20221105/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20221105-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-DS-EDI)
 
-vom 18. November 2015 (Stand am 16. September 2022)
+vom 18. November 2015 (Stand am 5. November 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -166,7 +166,7 @@ Anhang 1
 | 100. Durchführungsverordnung (EU) 2020/2236Durchführungsverordnung (EU) 2020/2236 | Durchführungsverordnung (EU) 2020/2236 der Kommission vom 16. Dezember 2020 mit Durchführungsbestimmungen zu den Verordnungen (EU) 2016/429 und (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Muster für Veterinärbescheinigungen für den Eingang in die Union von Sendungen von Wassertieren und von bestimmten Erzeugnissen tierischen Ursprungs aus Wassertieren und für deren Verbringungen innerhalb der Union sowie hinsichtlich der amtlichen Bescheinigungstätigkeit im Zusammenhang mit derartigen Bescheinigungen und zur Aufhebung der Verordnung (EG) Nr. 1251/2008, ABl. L 442 vom 30.12.2020, S. 410; zuletzt geändert durch Durchführungsverordnung (EU) 2021/1471, ABl. L 326 vom 15.9.2021, S. 1. |
 | [tab]101. Durchführungsbeschluss (EU) 2021/361 | Durchführungsbeschluss (EU) 2021/361 der Kommission vom 22. Februar 2021 zur Festlegung von Sofortmassnahmen für Verbringungen zwischen Mitgliedstaaten und den Eingang in die Union von Sendungen mit Salamandern im Zusammenhang mit der Infektion mit Batrachochytrium salamandrivorans, Fassung gemäss ABl. L 69 vom 26.2.2021, S. 12. |
 | 102. Durchführungsverordnung (EU) 2021/403 | Durchführungsverordnung (EU) 2021/403 der Kommission vom 24. März 2021 mit Durchführungsbestimmungen zu den Verordnungen (EU) 2016/429 und (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Muster für Veterinärbescheinigungen, der Muster für amtliche Bescheinigungen und der Muster für Veterinär-/amtliche Bescheinigungen für den Eingang in die Union von Sendungen bestimmter Kategorien von Landtieren und ihres Zuchtmaterials und für deren Verbringungen zwischen Mitgliedstaaten, hinsichtlich der amtlichen Bescheinigungstätigkeit im Zusammenhang mit derartigen Bescheinigungen sowie zur Aufhebung des Beschlusses 2010/470/EU, ABl. L 113 vom 31.3.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/497, ABl. L 101 vom 29.3.2022, S. 6. |
-| 103. Durchführungsverordnung (EU) 2021/404 | Durchführungsverordnung (EU) 2021/404 der Kommission vom 24. März 2021 zur Festlegung der Listen von Drittländern, Gebieten und Zonen derselben, aus denen der Eingang in die Union von Tieren, Zuchtmaterial und Erzeugnissen tierischen Ursprungs gemäss der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates zulässig ist, ABl. L 114 vom 31.3.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/1454, ABl. L 228 vom 2.9.2022, S. 33. |
+| 103. Durchführungsverordnung (EU) 2021/404 | Durchführungsverordnung (EU) 2021/404 der Kommission vom 24. März 2021 zur Festlegung der Listen von Drittländern, Gebieten und Zonen derselben, aus denen der Eingang in die Union von Tieren, Zuchtmaterial und Erzeugnissen tierischen Ursprungs gemäss der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates zulässig ist, ABl. L 114 vom 31.3.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/2061, ABl. L 276 vom 26.10.2022, S. 69. |
 | 104. Durchführungsverordnung (EU) 2021/405 | Durchführungsverordnung (EU) 2021/405 der Kommission vom 24. März 2021 zur Festlegung der Listen der Drittländer oder Drittlandsgebiete, aus denen gemäss der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates der Eingang bestimmter für den menschlichen Verzehr bestimmter Tiere und Waren in die Union zulässig ist, ABl. L 114 vom 31.3.2021, S. 118; zuletzt geändert durch Durchführungsverordnung (EU) 2022/1389, ABl. L 210 vom 11.8.2022, S. 1. |
 | 105. Durchführungsverordnung (EU) 2021/1533 | Durchführungsverordnung (EU) 2021/1533 der Kommission vom 17. September 2021 mit besonderen Bedingungen für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU) 2016/6, Fassung gemäss ABl. L 330 vom 20.9.2021, S. 72. |
 | [tab]106. Durchführungsverordnung (EU) 2021/1938 | Durchführungsverordnung (EU) 2021/1938 der Kommission vom 9. November 2021 zur Festlegung des Musterausweises für die Verbringung von Heimvögeln zu anderen als Handelszwecken aus einem Gebiet oder Drittland in einen Mitgliedstaat und zur Aufhebung der Entscheidung 2007/25/EG, Fassung gemäss ABl. L 396 vom 10.11.2021, S. 47. |
