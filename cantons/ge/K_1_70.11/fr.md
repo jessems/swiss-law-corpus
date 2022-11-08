@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.11"
 title: "Règlement instituant une commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog"
 lang: "fr"
-version: "2021-12-22"
-source: "https://www.lexfind.ch/tolv/211198/fr"
+version: "2022-11-09"
+source: "https://www.lexfind.ch/tolv/222706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31314"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.11: Règlement instituant une commission de protection contre les po
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 9 novembre 2022
 
 Règlement instituant une
 commission de protection contre
@@ -54,9 +54,9 @@ l'exclusion de celui concernant le bruit des avions;
 d) suit et évalue la mise en œuvre de ces plans de mesures et fait des propositions lors des révisions de ces
 plans;
 e) est consultée sur les projets importants prévus dans ces plans de mesures.
-2 La commission peut être consultée par le service spécialisé, au sens de l'article 9, alinéa 1, du règlement
-d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 11 avril 2001, pour
-les projets soumis à une étude d'impact sur l'environnement.
+2 La commission peut être consultée par le service spécialisé, au sens de l'article 5 du règlement sur les
+évaluations environnementales, du 2 novembre 2022, pour les projets soumis à une étude de l'impact sur
+l'environnement, sous l'angle de la protection contre le bruit.(1)
 Art. 3
 Composition
 1 La commission se compose de 20 représentantes et représentants titulaires, dont 14 fixes et 6 spécialisés.
@@ -118,7 +118,8 @@ K 1 70.11 R instituant une commission de
 protection contre les pollutions
 atmosphériques, sonores et
 l'électrosmog
-Modification : néant
+Modification :
+1. n.t. : 2/2
 
 Date
 d'adoption
@@ -129,5 +130,9 @@ vigueur
 15.12.2021
 
 22.12.2021
+
+02.11.2022
+
+09.11.2022
 
 Source SILGENEVE PUBLIC, 2
