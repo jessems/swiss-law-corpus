@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20210301/de/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20210301-de-xml-1.xml"
+version: "2022-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20221109/de/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20221109-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Erwerb von Grundstücken <br>durch Personen im Ausland
 
 (BewV)
 
-vom 1. Oktober 1984 (Stand am 1. März 2021)
+vom 1. Oktober 1984 (Stand am 9. November 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -53,7 +53,7 @@ Nicht als Personen im Ausland gelten die folgenden Personen, sofern sie ihren Wo
 - a. Staatsangehörige der Mitgliedstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA);
 - b. Staatsangehörige des Vereinigten Königreichs von Grossbritannien und Nordirland nach Artikel 5 Absatz 1 Buchstabe a Ziffer 2 BewG.[^8]
 
-<sup>2</sup> Die Rechtmässigkeit des Wohnsitzes setzt ausserdem eine gültige Kurzaufenthalts‑, Aufenthalts‑ oder Niederlassungsbewilligung EU-EFTA (Art. 4 Abs. 1 und Art. 5 der V vom 23. Mai 2001[^9] über die Einführung des freien Personenverkehrs; VEP) zur Wohnsitznahme voraus.[^10]
+<sup>2</sup> Die Rechtmässigkeit des Wohnsitzes setzt ausserdem eine gültige Kurzaufenthalts‑, Aufenthalts‑ oder Niederlassungsbewilligung EU-EFTA (Art. 4 Abs. 1 und Art. 5 der V vom 22. Mai 2002[^9] über den freien Personenverkehr, VFP) zur Wohnsitznahme voraus.[^10]
 
 <sup>3</sup> Als Personen, die nicht das Recht haben, sich in der Schweiz niederzulassen (Art. 5 Abs. 1 Bst. a<sup>bis</sup> BewG), gelten Ausländer ohne gültige Niederlassungsbewilligung (Art. 34 des Ausländer- und Integrationsgesetzes vom 16. Dez. 2005[^11] (AIG)[^12].[^13]
 
@@ -92,7 +92,7 @@ Eine andere Berechtigung steht zu, wenn im Übrigen die Voraussetzungen des Wohn
 
 ###### Art. 7 Apparthotels
 
-<sup>1</sup> ...[^21]
+<sup>1</sup> …[^21]
 
 <sup>2</sup> Die dauernde hotelmässige Bewirtschaftung (Art. 10 Bst. b BewG) wird sichergestellt, indem die Stockwerkeigentümer im Begründungsakt und im Verwaltungs- und Nutzungsreglement (Art. 712*d* ff. ZGB[^22]) darauf verpflichtet werden; die Bewilligungen werden unter den dafür vorgeschriebenen Auflagen erteilt (Art. 11 Abs. 2 Bst. g).
 
@@ -123,7 +123,7 @@ Als Erwerb einer Wohnung durch eine natürliche Person (Art. 2 Abs. 2 Bst. b, 7 
 
 ###### Art. 10 Zulässige Fläche
 
-<sup>1</sup> ...[^29]
+<sup>1</sup> …[^29]
 
 <sup>2</sup> Die Nettowohnfläche von Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG, Ferienwohnungen und Wohneinheiten in Apparthotels darf 200 m<sup>2</sup> in der Regel nicht übersteigen.[^30]
 
@@ -226,7 +226,7 @@ Für einen Erwerb nach Artikel 2 Absatz 2 Buchstabe b BewG (Hauptwohnung) ist au
 
 Für den Erwerb einer Zweitwohnung durch einen Grenzgänger in der Region des Arbeitsorts (Art. 7 Bst. j Ziff. 1 und 2 BewG) ist auf die Verweisung zu verzichten, wenn:[^46]
 
-- a.[^47] der Erwerber eine gültige Grenzgängerbewilligung EU-EFTA (Art. 4 Abs. 1 VEP[^48]) vorlegt;
+- a.[^47] der Erwerber eine gültige Grenzgängerbewilligung EU-EFTA (Art. 4 Abs. 1 VFP[^48]) vorlegt;
 - b. er schriftlich erklärt, das Grundstück als Zweitwohnung zu erwerben;
 - c. die Fläche des Grundstücks 1000 m<sup>2</sup> nicht übersteigt.[^49]
 
@@ -255,7 +255,7 @@ Die Bewilligungsbehörde holt, bevor sie entscheidet, die Stellungnahme ein:
 Die Statistik über den Erwerb von Grundstücken durch Personen im Ausland (Art. 24 Abs. 3 BewG) erfasst:
 
 - a.[^54] die Anzahl der Bewilligungen für den Erwerb von Ferienwohnungen und Wohneinheiten in Apparthotels, Ort, Art und Fläche des Grundstückes, Staatsangehörigkeit des Erwerbers und die entsprechenden Handänderungen;
-- b. ...[^55]
+- b. …[^55]
 - c.[^56] den schweizerischen Rückerwerb von Ferienwohnungen und Wohneinheiten in Apparthotels.
 
 <sup>2</sup> Die Grundbuchverwalter melden die entsprechenden Eintragungen dem Bundesamt für Justiz unverzüglich und unentgeltlich mit dem Formular, das ihnen das Bundesamt zur Verfügung stellt; die Kantone können bestimmen, dass die Meldungen über die Bewilligungs- oder beschwerdeberechtigte Behörde erfolgen.
@@ -369,7 +369,7 @@ Anhang 2
 [^7]: SR 210
 [^8]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
 [^9]: SR 142.203
-[^10]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
+[^10]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87). Berichtigung vom 9. Nov. 2022 (AS 2022 656).
 [^11]: SR 142.20
 [^12]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^13]: Fassung gemäss Ziff. I 2 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5627).
