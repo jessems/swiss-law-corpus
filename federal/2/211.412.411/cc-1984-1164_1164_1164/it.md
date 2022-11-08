@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20210301/it/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20210301-it-xml-1.xml"
+version: "2022-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20221109/it/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20221109-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’acquisto di fondi da parte <br>di persone all’estero
 
 (OAFE)
 
-del 1° ottobre 1984 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
+del 1° ottobre 1984 (Stato 9 novembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -53,7 +53,7 @@ Non sono considerati persone all’estero (art. 5 cpv. 1 lett. a LAFE), se hanno
 - a. i cittadini degli Stati membri dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS);
 - b. i cittadini del Regno Unito di Gran Bretagna e Irlanda del Nord giusta l’articolo 5 capoverso 1 lettera a numero 2 LAFE.[^9]
 
-<sup>2</sup> La legittimità del domicilio presuppone inoltre un permesso per dimoranti temporanei, di dimora o di domicilio UE / AELS valido (art. 4 cpv. 1 e 5 dell’O del 23 maggio 2001[^10] sull’introduzione della libera circolazione delle persone, OLCP) per la costituzione di un domicilio.[^11]
+<sup>2</sup> La legittimità del domicilio presuppone inoltre un permesso per dimoranti tempora-nei, di dimora o di domicilio UE / AELS valido (art. 4 cpv. 1 e 5 dell’O del 22 maggio 2002[^10] sulla libera circolazione delle persone, OLCP) per la costituzione di un domicilio.[^11]
 
 <sup>3</sup> Sono considerate persone che non hanno il diritto di stabilirsi in Svizzera (art. 5 cpv. 1 lett. a<sup>bis</sup> LAFE) gli stranieri senza un permesso di domicilio valido (art. 34 della LF del 16 dicembre 2005[^12] sugli stranieri e la loro integrazione; LStrI[^13]).[^14]
 
@@ -371,7 +371,7 @@ Allegato 2
 [^8]: RS 210
 [^9]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
 [^10]: RS 142.203
-[^11]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^11]: Nuovo testo giusta il n. I dell’O del 20 gen. (RU 2021 87). Correzione del 9 nov. 2022 (RU 2022 656).
 [^12]: RS 142.20
 [^13]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
 [^14]: Nuovo testo giusta il n. I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
@@ -419,7 +419,7 @@ Allegato 2
 [^56]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^57]: Abrogata dal n. I dell’O del 23 nov. 1988, con effetto dal 1° gen. 1989 (RU 1988 1998).
 [^58]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^59]: [RU 1974 95 998, 1976 607 884 1746]
+[^59]: [RU 1974 95, 998; 1976 607, 884, 1746]
 [^60]: [RU 1964 314]
 [^61]: [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914]
 [^62]: [RU 1972 1238]

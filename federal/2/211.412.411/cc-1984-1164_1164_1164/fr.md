@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordonnance du 1<sup>er</sup> octobre 1984 sur l'acquisition d'immeubles par des personnes à l'étranger (OAIE)"
 short: "OAIE"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20210301-fr-xml-1.xml"
+version: "2022-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20221109/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20221109-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’acquisition d’immeubles <br>par des personnes à l’é
 
 (OAIE)
 
-du 1<sup>er</sup> octobre 1984 (Etat le 1<sup>er</sup> mars 2021)
+du 1<sup>er</sup> octobre 1984 (État le 9 novembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -53,7 +53,7 @@ Ne sont pas considérés comme des personnes à l’étranger les ressortissants
 - a. les ressortissants des États membres de l’Union européenne (UE) ou de l’Association européenne de libre-échange (AELE);
 - b. les ressortissants du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord au sens de l’art. 5, al. 1, let. a, ch. 2, LFAIE.[^8]
 
-<sup>2</sup> Le domicile légalement constitué présuppose en outre une autorisation de séjour de courte durée, de séjour ou d’établissement UE-AELE valable (art. 4, al. 1 et 2, et art. 5 de l’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes [OLCP][^9]) permettant de créer un domicile.[^10]
+<sup>2</sup> Le domicile légalement constitué présuppose en outre une autorisation de séjour de courte durée, de séjour ou d’établissement UE-AELE valable (art. 4, al. 1, et art. 5 de l’ordonnance du 22 mai 2002 sur la libre circulation des personnes [OLCP][^9]) permettant de créer un domicile.[^10]
 
 <sup>3</sup> Par personnes qui n’ont pas le droit de s’établir en Suisse (art. 5, al. 1, let. a<sup>bis</sup>, LFAIE), on entend les étrangers dépourvus d’une autorisation valable d’établissement (art. 34 de la LF du 16 déc. 2005 sur les étrangers; LEtr)[^11].[^12]
 
@@ -367,7 +367,7 @@ Annexe 2
 [^7]: RS 210
 [^8]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 87).
 [^9]: RS 142.203
-[^10]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 87).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 87). Erratum du 9 nov. 2022 (RO 2022 656).
 [^11]: RS 142.20
 [^12]: Nouvelle teneur selon le ch. I 2 de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5627).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2122).
