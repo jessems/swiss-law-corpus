@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2021-03-03"
-source: "https://www.lexfind.ch/tolv/218840/fr"
+version: "2022-11-09"
+source: "https://www.lexfind.ch/tolv/222750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
 
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement ...
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 mars 2021
+Dernières modifications au 9 novembre 2022
 
 Règlement d’application de la loi
 générale sur les zones de
@@ -62,23 +62,27 @@ hors sol et sous-sol composant le projet;
 c) plans des éléments du programme d’équipement visés à l’article 3, alinéa 2, lettre c, de la loi;
 d) tableau et schéma de répartition des droits à bâtir, ainsi que toutes pièces nécessaires aux remaniements
 parcellaires qu’implique la réalisation du projet;
-e) rapport d’enquête préliminaire et cahier des charges pour le rapport d’impact sur l’environnement (pour les
-installations soumises à l’étude d’impact sur l’environnement dont le plan localisé de quartier constitue la
-procédure décisive pour la 1re étape selon le règlement d’application de l’ordonnance fédérale relative à
-l’étude de l’impact sur l’environnement, du 11 avril 2001);
+e) rapport d'enquête préliminaire et cahier des charges pour le rapport d'impact sur l'environnement (pour les
+installations soumises à une étude de l'impact sur l'environnement dont le plan localisé de quartier
+constitue la procédure décisive pour la 1re étape selon le règlement sur les évaluations environnementales,
+du 2 novembre 2022);(19)
 f) études directrices complémentaires, permettant de situer le projet dans un périmètre élargi;
 g) concept énergétique territorial au sens des articles 6, alinéa 12, de la loi sur l’énergie, du 18 septembre
 1986, et 3, alinéa 1, lettre f, de la loi générale sur les zones de développement, du 29 juin 1957. (10)
-
+5 La réponse à une demande de renseignement contresignée par la majorité, en surface et en nombre, des
+propriétaires et ayants droit des terrains directement concernés donne à ceux-ci un droit à demander au Conseil
 Source SILGENEVE PUBLIC, 1
 
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement ...
-5 La réponse à une demande de renseignement contresignée par la majorité, en surface et en nombre, des
-
-propriétaires et ayants droit des terrains directement concernés donne à ceux-ci un droit à demander au Conseil
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 d’Etat le réexamen ou l’adoption d'un plan localisé de quartier ou d’un plan et règlement directeur de zone de
 développement industriel, aux conditions fixées par l'article 13A de la loi d'application de la loi fédérale sur
 l’aménagement du territoire, du 4 juin 1987.
+6 Si un projet de construction ou d'installation conforme au 1 er prix d’un concours d’urbanisme et d’architecture,
+réalisé en application de la norme applicable de la Société suisse des ingénieurs et des architectes, sur la base
+d’un cahier des charges accepté par le département chargé de l’aménagement, est assujetti à l'ordonnance
+fédérale relative à l'étude de l'impact sur l'environnement, du 19 octobre 1988, la renonciation à l'établissement
+d'un plan localisé de quartier nécessite la consultation préalable du service spécialisé au sens de l'article 5 du
+règlement sur les évaluations environnementales, du 2 novembre 2022.(19)
 Art. 3(15) Règlements de quartier
 1 A défaut de règlement de quartier adopté spécialement ou de conventions particulières, les dispositions du
 règlement type ci-annexé sont applicables et le Conseil d’Etat fixe de cas en cas les conditions relatives à la
@@ -99,7 +103,7 @@ Art. 5(11) Décision du département
 1 Après examen de la demande définitive en autorisation de construire, le département, en application de
 l'article 2, alinéa 1, lettre b, de la loi, fixe les conditions particulières conformément aux articles 4 et 5 de la loi
 et statue sur l’application au projet présenté des normes de la zone de développement considérée.
-2 La compétence attribuée au Conseil d'Etat par l'article 2, alinéa 2, de la loi est déléguée au département.(18)
+2 La compétence attribuée au Conseil d'Etat par l'article 2, alinéa 2, de la loi est déléguée au département. (18)
 Art. 6
 Autorisation de construire
 L’autorisation de construire n’est délivrée par le département (5) que si toutes les conditions imposées sont
@@ -123,19 +127,19 @@ prévu par celle-ci par le nouveau propriétaire, la taxe d'équipement est tran
 Art. 11(15) Calcul
 1 La taxe d'équipement est due à raison de l'importance des surfaces brutes de plancher assignées à la parcelle
 du débiteur, selon l’autorisation de construire considérée.
-2 La taxe d'équipement se monte à 47 francs le m2 de surface brute de plancher à créer selon l'autorisation de
+2 La taxe d'équipement se monte à 47 francs le m 2 de surface brute de plancher à créer selon l'autorisation de
 construire considérée.
 Art. 11A(16) Surface brute de plancher
 La surface de plancher prise en considération dans le calcul des surfaces destinées aux logements ou aux
 activités correspond à la surface brute de plancher utile de la totalité de la construction selon la norme 514.420
 de l'Institut für Orts-, Regional- und Landesplanung de l'Ecole polytechnique fédérale de Zurich (ORL 514.420),
 dans sa teneur au 1er août 2018, à l'exception des surfaces occupées par les façades double peau créant des
+Source SILGENEVE PUBLIC, 2
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 espaces-tampons non chauffés et des surfaces occupées par des atriums non chauffés, des halls et des paliers
 permettant un usage autre que la distribution des logements ou des activités.
 Art. 11B(15) Taxation
-Source SILGENEVE PUBLIC, 2
-
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement ...
 La taxation s’opère sur la base d’un bordereau notifié à la suite de la délivrance d’une autorisation définitive de
 construire.
 Art. 11C(15) Perception
@@ -195,15 +199,15 @@ Localisation de la compensation
 a) centre-ville;
 b) couronne suburbaine;
 c) reste du canton.
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 6 Lors de l’évaluation de la localisation de la compensation, il sera tenu compte du nombre de logements LGL
+
 et de logements LUP préexistants dans la commune faisant partie de la région de compensation considérée,
 de façon à garantir les objectifs de mixité territoriale.
 Cas de peu d’importance
-Source SILGENEVE PUBLIC, 3
-
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement ...
 7 Dans la règle, constituent un cas de peu d’importance ne nécessitant pas de compensation les surélévations
-
 d’immeubles ainsi que les projets d’immeubles de logements dont la surface brute de plancher est inférieure à
 500 m2.
 Compensation financière
@@ -266,13 +270,13 @@ Mesures et sanctions
 Art. 15(1)
 
 Dispositions applicables
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 Mesures
 Les articles 129 et 136 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont
 applicables, par analogie, en cas d’inobservation de la loi, du règlement ou des décisions prises en application
 de ces dispositions légales ou réglementaires.
-Source SILGENEVE PUBLIC, 4
-
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement ...
 Art. 16(1) Amendes
 Les articles 137 et 138 de la loi sur les constructions et les installations diverses sont applicables par analogie,
 sous réserve de l’article 9 de la loi, en cas de violation de la loi, du règlement ou des décisions prises en
@@ -330,16 +334,16 @@ autres prestations prévues par la loi et le présent règlement est garanti par
 conformément à la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre
 2012.(15)
 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du Fonds intercommunal
-d’équipement ou du département, accompagnée du bordereau ou de la décision.(15)
+d’équipement ou du département, accompagnée du bordereau ou de la décision. (15)
 3 L’hypothèque est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime
 tout autre gage immobilier; toutefois, le Fonds intercommunal d’équipement ou le département peuvent céder
+Source SILGENEVE PUBLIC, 5
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 le rang de l’hypothèque en faveur de gages immobiliers conventionnels dont le montant ne doit cependant pas
 excéder 80% de la valeur de l’immeuble à dire d’expert.(15)
 4 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang
 que le capital.
-Source SILGENEVE PUBLIC, 5
-
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement ...
 
 Chapitre VIII
 
@@ -402,10 +406,6 @@ Modifications :
 2/4 phr. 1)
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
 14. n. : 14A, 14B, 25/4
-15. n. : 25/5;
-n.t. : 3, 10/1, 11, 11B, 11C, 11E, 18,
-19/2, 22/1, 22/2, 22/3;
-a. : 8, 9, 11A, 22/5
 
 Date
 d'adoption
@@ -447,19 +447,25 @@ vigueur
 
 15.05.2014
 29.04.2015
-11.01.2017
 
 15.05.2014
 06.05.2015
-01.02.2017
-
 Source SILGENEVE PUBLIC, 6
 
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement ...
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
+15. n. : 25/5;
+n.t. : 3, 10/1, 11, 11B, 11C, 11E, 18,
+19/2, 22/1, 22/2, 22/3;
+a. : 8, 9, 11A, 22/5
 16. n. : 11A
 17. n.t. : rectification selon 7C/1, B 2 05 (1,
 14B/1, 17)
 18. n. : 5/2
+19. n. : 2/6; n.t. : 2/4e
+
+11.01.2017
+
+01.02.2017
 
 29.08.2018
 04.09.2018
@@ -468,7 +474,9 @@ rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de
 04.09.2018
 
 24.02.2021
+02.11.2022
 
 03.03.2021
+09.11.2022
 
 Source SILGENEVE PUBLIC, 7
