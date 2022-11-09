@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/812"
 title: "Ordinanza del 22 novembre 2017 sul contributo per la formazione per i quadri di milizia dell'esercito (OCFQE)"
 short: "OCFQE"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20200601/it/xml/fedlex-data-admin-ch-eli-cc-2017-812-20200601-it-xml-1.xml"
+version: "2022-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20221110/it/xml/fedlex-data-admin-ch-eli-cc-2017-812-20221110-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul contributo per la formazione per i quadri di milizia dell’ese
 
 (OCFQE)
 
-del 22 novembre 2017 (Stato 1° giugno 2020)
+del 22 novembre 2017 (Stato 10 novembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -73,7 +73,7 @@ ordina:
 Si deroga a tale principio nel caso di:
 
 - a. *militari in ferma continuata:* il diritto cessa al raggiungimento del limite d’età del grado corrispondente conformemente all’articolo 13 capoverso 1 LM;
-- b. *proscioglimento anticipato dall’obbligo di prestare servizio militare per in**i**doneità al servizio:* il diritto cessa con l’accertamento, da parte della Commissione per la visita sanitaria, dell’inidoneità al servizio, eccetto in caso di infortuni causati dal servizio militare;
+- b. *proscioglimento anticipato dall’obbligo di prestare servizio militare per inidoneità al servizio:* il diritto cessa con l’accertamento, da parte della Commissione per la visita sanitaria, dell’inidoneità al servizio, eccetto in caso di infortuni causati dal servizio militare;
 - c. *militari che presentano una domanda di ammissione al servizio civile:* il diritto cessa con la presentazione della domanda di ammissione al servizio civile;
 - d. *esenzione dal servizio secondo l’articolo 18 LM:* durante il periodo di esenzione dal servizio non sussiste alcun diritto alla riscossione del contributo per la formazione;
 - e. *esclusione dall’esercito secondo l’articolo 22 LM:* durante il periodo di esclusione non sussiste alcun diritto alla riscossione del contributo per la formazione;
@@ -121,7 +121,7 @@ Occorre inoltrare la seguente documentazione:
 - b. la fattura o il relativo giustificativo del pagamento;
 - c. l’apposito modulo debitamente compilato e firmato.
 
-<sup>3</sup> Le domande che non vengono corredate di sufficiente documentazione entro il termine di cui al capoverso 2 possono essere respinte.
+<sup>3</sup> Le domande che non vengono corredate di sufficiente documentazione entro il termine di cui al capoverso 1 lettera a possono essere respinte.[^6]
 
 ###### Art. 7 Particolarità per il calcolo del diritto
 
@@ -137,7 +137,7 @@ Occorre inoltrare la seguente documentazione:
 
 Sussiste un diritto alla concessione di contributi per la formazione per gli avanzamenti militari iniziati non prima del 1° luglio 2017 e non ancora conclusi al 31 dicembre 2017.
 
-###### Art. 8a[^6] Disposizione transitoria della modifica del 22 aprile 2020
+###### Art. 8a[^7] Disposizione transitoria della modifica del 22 aprile 2020
 
 Sussiste un diritto alla concessione di contributi per la formazione per gli avanzamenti militari a sottufficiale che sono iniziati al più presto il 1° gennaio 2020 oppure che in tale data non erano ancora conclusi.
 
@@ -150,4 +150,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^3]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
 [^4]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
 [^5]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
-[^6]: Introdotto dal n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
+[^6]: Correzione del 10 nov. 2022 (RU 2022 664).
+[^7]: Introdotto dal n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).

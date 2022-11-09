@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/812"
 title: "Verordnung vom 22. November 2017 über die Ausbildungsgutschrift für Milizkader der Armee (VAK)"
 short: "VAK"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20200601/de/xml/fedlex-data-admin-ch-eli-cc-2017-812-20200601-de-xml-1.xml"
+version: "2022-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20221110/de/xml/fedlex-data-admin-ch-eli-cc-2017-812-20221110-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ausbildungsgutschrift für Milizkader der Armee
 
 (VAK)
 
-vom 22. November 2017 (Stand am 1. Juni 2020)
+vom 22. November 2017 (Stand am 10. November 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -73,8 +73,8 @@ verordnet:
 Von diesem Grundsatz abgewichen wird bei:
 
 - a. *Durchdienenden:* Der Anspruch endet mit Ablauf der Altersgrenze des entsprechenden Grades gemäss Artikel 13 Absatz 1 MG.
-- b. *vorzeitiger Entlassung aus der Militärdienstpflicht infolge von Dienstu**n**tauglichkeit:* Der Anspruch endet mit der Feststellung der Dienstuntauglichkeit durch die medizinische Untersuchungskommission; der Anspruch bleibt bestehen bei Unfällen, die durch den Militärdienst verursacht wurden.
-- c. *Angehörigen der Armee, die ein Gesuch um Zulassung zum Zivildienst ei**n**reichen:* Der Anspruch endet mit der Einreichung des Gesuchs um Zulassung zum Zivildienst.
+- b. *vorzeitiger Entlassung aus der Militärdienstpflicht infolge von Dienstuntauglichkeit:* Der Anspruch endet mit der Feststellung der Dienstuntauglichkeit durch die medizinische Untersuchungskommission; der Anspruch bleibt bestehen bei Unfällen, die durch den Militärdienst verursacht wurden.
+- c. *Angehörigen der Armee, die ein Gesuch um Zulassung zum Zivildienst einreichen:* Der Anspruch endet mit der Einreichung des Gesuchs um Zulassung zum Zivildienst.
 - d. *Dienstbefreiung gemäss Artikel 18 MG:* Während der Dauer der Dienstbefreiung besteht kein Anspruch auf Bezug der Ausbildungsgutschrift.
 - e. *Ausschluss aus der Armee gemäss Artikel 22 MG:* Während der Dauer des Ausschlusses besteht kein Anspruch auf Bezug der Ausbildungsgutschrift.
 - f. *Degradation gemäss Artikel 22a MG:* Der Anspruch erlischt mit der Degradation.
@@ -121,7 +121,7 @@ Folgende Unterlagen sind einzureichen:
 - b. die Rechnung und der dazugehörige Zahlungsbeleg;
 - c. das vollständig ausgefüllte und unterschriebene Antragsformular.
 
-<sup>3</sup> Gesuche, die innert der Frist gemäss Absatz 1 Buchstabe a nicht ausreichend belegt werden, können abgelehnt werden.
+<sup>3</sup> Gesuche, die innert der Frist gemäss Absatz 1 Buchstabe a nicht ausreichend belegt werden, können abgelehnt werden.[^6]
 
 ###### Art. 7 Auszahlung
 
@@ -137,7 +137,7 @@ Folgende Unterlagen sind einzureichen:
 
 Ein Anspruch auf Gewährung von Ausbildungsgutschriften besteht für militärische Weiterausbildungen, die frühestens per 1. Juli 2017 begonnen wurden und die am 31. Dezember 2017 noch nicht abgeschlossen waren.
 
-###### Art. 8a[^6] Übergangsbestimmung zur Änderung vom 22. April 2020
+###### Art. 8a[^7] Übergangsbestimmung zur Änderung vom 22. April 2020
 
 Ein Anspruch auf Gewährung von Ausbildungsgutschriften besteht für militärische Weiterausbildungen zum Unteroffizier, die frühestens per 1. Januar 2020 begonnen wurden oder zu diesem Zeitpunkt noch nicht abgeschlossen waren.
 
@@ -150,4 +150,5 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^3]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
 [^4]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
 [^5]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
-[^6]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
+[^6]: Die Berichtigung vom 10. Nov. 2022 betrifft nur den italienischen Text (AS 2022 664).
+[^7]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
