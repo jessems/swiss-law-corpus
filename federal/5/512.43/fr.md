@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/812"
 title: "Ordonnance du 22 novembre 2017 sur les indemnités de formation pour les cadres de milice de l'armée (OIFC)"
 short: "OIFC"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20200601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-812-20200601-fr-xml-1.xml"
+version: "2022-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20221110/fr/xml/fedlex-data-admin-ch-eli-cc-2017-812-20221110-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les indemnités de formation pour les cadres de milice de l’
 
 (OIFC)
 
-du 22 novembre 2017 (Etat le 1<sup>er</sup> juin 2020)
+du 22 novembre 2017 (État le 10 novembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -121,7 +121,7 @@ Les documents ci-dessous doivent être présentés avec la demande:
 - b. la facture et la preuve du versement;
 - c. le formulaire de demande dûment rempli et signé.
 
-<sup>3</sup> Les demandes qui n’ont pas été suffisamment étayées dans le délai indiqué à l’al. 1, let. a, peuvent être rejetées.
+<sup>3</sup> Les demandes qui n’ont pas été suffisamment étayées dans le délai indiqué à l’al. 1, let. a, peuvent être rejetées.[^6]
 
 ###### Art. 7 Versement
 
@@ -137,7 +137,7 @@ Les documents ci-dessous doivent être présentés avec la demande:
 
 Le droit aux indemnités de formation est limité aux personnes qui ont commencé leur perfectionnement militaire au plus tôt le 1<sup>er</sup> juillet 2017 et l’achèvent après le 31 décembre 2017.
 
-###### Art. 8a[^6] Disposition transitoire relative à la modification du 22 avril 2020
+###### Art. 8a[^7] Disposition transitoire relative à la modification du 22 avril 2020
 
 Le droit aux indemnités de formation s’applique aux personnes qui ont commencé leur perfectionnement militaire de sous-officier au plus tôt le 1<sup>er</sup> janvier 2020 ou qui ne l’avaient pas encore achevé à cette date.
 
@@ -150,4 +150,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^3]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
-[^6]: Introduit par le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
+[^6]: Erratum du 10 nov. 2022, ne concerne que le texte italien (RO 2022 664).
+[^7]: Introduit par le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
