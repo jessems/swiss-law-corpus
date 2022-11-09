@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convention internationale du 2 décembre 1961 pour la protection des obtentions végétales, révisée à Genève les 10 novembre 1972, 23 octobre 1978 et 19 mars 1991"
 lang: "fr"
-version: "2020-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20200702/fr/xml/fedlex-data-admin-ch-eli-cc-2008-527-20200702-fr-xml-1.xml"
+version: "2022-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20221110/fr/xml/fedlex-data-admin-ch-eli-cc-2008-527-20221110-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> août 2008
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> septembre 2008
 
-(Etat le 2 juillet 2020)
+(État le 10 novembre 2022)
 
 # Chapitre I Définitions
 
@@ -226,7 +226,7 @@ Le droit d’obtenteur est indépendant des mesures adoptées par une Partie con
 
 <sup>(1)</sup>
 
-*Désignation des variétés par des dénominations; utilisation de la dénomin**a**tion:*
+*Désignation des variétés par des dénominations; utilisation de la dénomination:*
 
 - a) La variété sera désignée par une dénomination destinée à être sa désignation générique.
 - b) Chaque Partie contractante s’assure que, sous réserve du par. 4), aucun droit relatif à la désignation enregistrée comme la dénomination de la variété n’entrave la libre utilisation de la dénomination en relation avec la variété, même après l’expiration du droit d’obtenteur.
@@ -507,7 +507,7 @@ La présente Convention ne saurait limiter les droits d’obtenteur acquis soit 
 
 (Suivent les signatures)
 
-Champ d’application le 2 juillet 2020
+Champ d’application le 10 novembre 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -517,7 +517,8 @@ Champ d’application le 2 juillet 2020
 | Autriche | 1<sup>er</sup> juin | 2004 A | 1<sup>er</sup> juillet | 2004 |
 | Azerbaïdjan | 9 novembre | 2004 A | 9 décembre | 2004 |
 | Bélarus | 5 décembre | 2002 A | 5 janvier | 2003 |
-| Bosnie et Herzégovine | 10 octobre | 2017 | 10 octobre | 2017 |
+| Belgique | 2 mai | 2019 | 2 juin | 2019 |
+| Bosnie et Herzégovine | 10 octobre | 2017 A | 10 novembre | 2017 |
 | Bulgarie | 24 mars | 1998 A | 24 avril | 1998 |
 | Canada | 19 juin | 2016 | 19 juillet | 2016 |
 | Corée (Sud) | 7 décembre | 2001 A | 7 janvier | 2002 |
@@ -526,10 +527,12 @@ Champ d’application le 2 juillet 2020
 | Danemark <sup>a</sup> | 26 avril | 1996 | 24 avril | 1998 |
 | Espagne | 18 juin | 2007 | 18 juillet | 2007 |
 | Estonie | 24 août | 2000 A | 24 septembre | 2000 |
+| Égypte | 1<sup>er</sup> novembre | 2019 A | 1<sup>er</sup> décembre | 2019 |
 | États-Unis* | 22 janvier | 1999 | 22 février | 1999 |
 | Finlande | 20 juin | 2001 A | 20 juillet | 2001 |
 | France | 27 avril | 2012 | 27 mai | 2012 |
 | Géorgie | 29 octobre | 2008 A | 29 novembre | 2008 |
+| Ghana | 3 novembre | 2021 A | 3 décembre | 2021 |
 | Hongrie | 1<sup>er</sup> décembre | 2002 A | 1<sup>er</sup> janvier | 2003 |
 | Irlande | 8 décembre | 2011 | 8 janvier | 2012 |
 | Islande | 3 avril | 2006 A | 3 mai | 2006 |
@@ -556,6 +559,7 @@ Champ d’application le 2 juillet 2020
 | Roumanie | 16 février | 2001 A | 16 mars | 2001 |
 | Royaume-Uni | 3 décembre | 1998 | 3 janvier | 1999 |
 | Russie | 24 mars | 1998 A | 24 avril | 1998 |
+| Saint-Vincent-et-les Grenadines | 22 février | 2021 A | 22 mars | 2021 |
 | Serbie | 5 décembre | 2012 A | 5 janvier | 2013 |
 | Singapour | 30 juin | 2004 A | 30 juillet | 2004 |
 | Slovaquie | 12 mai | 2009 A | 12 juin | 2009 |
@@ -568,7 +572,7 @@ Champ d’application le 2 juillet 2020
 | Ukraine | 19 décembre | 2006 A | 19 janvier | 2007 |
 | Union européenne | 29 juin | 2005 A | 29 juillet | 2005 |
 | Vietnam | 24 novembre | 2006 A | 24 décembre | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à l'adresse du site Internet de l'Union internationale pour la protection des obtentions végétales: www.upov.int > À propos de l’UPOV > Publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup>La Convention ne s’applique pas aux îles Féroé ni au Groenland.<sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à l'adresse du site Internet de l'Union internationale pour la protection des obtentions végétales: www.upov.int > À propos de l’UPOV > Publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé ni au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 5 oct. 2007 (RO 2008 3897)
 [^2]: RS 0.232.161
