@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Internationales Übereinkommen vom 2. Dezember 1961 zum Schutz von Pflanzenzüchtungen, revidiert in Genf am 10. November 1972, 23. Oktober 1978 und 19. März 1991"
 lang: "de"
-version: "2020-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20200702/de/xml/fedlex-data-admin-ch-eli-cc-2008-527-20200702-de-xml-1.xml"
+version: "2022-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20221110/de/xml/fedlex-data-admin-ch-eli-cc-2008-527-20221110-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 1. August 2008
 
 In Kraft getreten für die Schweiz am 1. September 2008
 
-(Stand am 2. Juli 2020)
+(Stand am 10. November 2022)
 
 # Kapitel I: Begriffsbestimmungen
 
@@ -405,7 +405,7 @@ Die ständigen Organe des Verbandes sind der Rat und das Verbandsbüro.
 
 <sup>(1)</sup> *Beziehungen zwischen den durch dieses Übereinkommen gebundenen Staaten:* Zwischen den Verbandsstaaten, die sowohl durch dieses Übereinkommen als auch durch eine frühere Akte des Übereinkommens gebunden sind, ist ausschliesslich dieses Übereinkommen anwendbar.
 
-<sup>(2)</sup> *Möglichkeit von Beziehungen mit den durch dieses Übereinkommen nicht g**e**bundenen Staaten:* Jeder Verbandsstaat, der nicht durch dieses Übereinkommen gebunden ist, kann durch eine an den Generalsekretär gerichtete Notifikation erklären, dass er die letzte Akte dieses Übereinkommens, durch die er gebunden ist, in seinen Beziehungen zu jedem nur durch dieses Übereinkommen gebundenen Verbandsmitglied anwenden wird. Während eines Zeitabschnitts, der einen Monat nach dem Tag einer solchen Notifikation beginnt und mit dem Zeitpunkt endet, zu dem der Verbandsstaat, der die Erklärung abgegeben hat, durch dieses Übereinkommen gebunden wird, wendet dieses Verbandsmitglied die letzte Akte an, durch die es gebunden ist, in seinen Beziehungen zu jedem Verbandsmitglied, das nur durch dieses Übereinkommen gebunden ist, während dieses Verbandsmitglied dieses Übereinkommen in seinen Beziehungen zu jenem anwendet.
+<sup>(2)</sup> *Möglichkeit von Beziehungen mit den durch dieses Übereinkommen nicht gebundenen Staaten:* Jeder Verbandsstaat, der nicht durch dieses Übereinkommen gebunden ist, kann durch eine an den Generalsekretär gerichtete Notifikation erklären, dass er die letzte Akte dieses Übereinkommens, durch die er gebunden ist, in seinen Beziehungen zu jedem nur durch dieses Übereinkommen gebundenen Verbandsmitglied anwenden wird. Während eines Zeitabschnitts, der einen Monat nach dem Tag einer solchen Notifikation beginnt und mit dem Zeitpunkt endet, zu dem der Verbandsstaat, der die Erklärung abgegeben hat, durch dieses Übereinkommen gebunden wird, wendet dieses Verbandsmitglied die letzte Akte an, durch die es gebunden ist, in seinen Beziehungen zu jedem Verbandsmitglied, das nur durch dieses Übereinkommen gebunden ist, während dieses Verbandsmitglied dieses Übereinkommen in seinen Beziehungen zu jenem anwendet.
 
 ###### Art. 32 Besondere Abmachungen
 
@@ -503,16 +503,18 @@ Dieses Übereinkommen schränkt keine Züchterrechte ein, die auf Grund des Rech
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. Juli 2020
+Geltungsbereich am 10. November 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Ägypten | 1. November | 2019 B | 1. Dezember | 2019 |
 | Albanien | 15. September | 2005 B | 15. Oktober | 2005 |
 | Afrikanische Organisation <br>für Geistiges Eigentum | 10. Juni | 2014 B | 10. Juli | 2014 |
 | Aserbaidschan | 9. November | 2004 B | 9. Dezember | 2004 |
 | Australien | 20. Dezember | 1999 B | 20. Januar | 2000 |
 | Belarus | 5. Dezember | 2002 B | 5. Januar | 2003 |
-| Bosnien und Herzegowina | 10. Oktober | 2017 | 10. Oktober | 2017 |
+| Belgien | 2. Mai | 2019 | 2. Juni | 2019 |
+| Bosnien und Herzegowina | 10. Oktober | 2017 B | 10. November | 2017 |
 | Bulgarien | 24. März | 1998 B | 24. April | 1998 |
 | Costa Rica | 12. Dezember | 2008 B | 12. Januar | 2009 |
 | Dänemark <sup>a</sup> | 26. April | 1996 | 24. April | 1998 |
@@ -523,6 +525,7 @@ Geltungsbereich am 2. Juli 2020
 | Finnland | 20. Juni | 2001 B | 20. Juli | 2001 |
 | Frankreich | 27. April | 2012 | 27. Mai | 2012 |
 | Georgien | 29. Oktober | 2008 B | 29. November | 2008 |
+| Ghana | 3. November | 2021 B | 3. Dezember | 2021 |
 | Irland | 8. Dezember | 2011 | 8. Januar | 2012 |
 | Island | 3. April | 2006 B | 3. Mai | 2006 |
 | Israel | 3. Juni | 1996 | 24. April | 1998 |
@@ -554,6 +557,7 @@ Geltungsbereich am 2. Juli 2020
 | Slowakei | 12. Mai | 2009 B | 12. Juni | 2009 |
 | Slowenien | 29. Juni | 1999 B | 29. Juli | 1999 |
 | Spanien | 18. Juni | 2007 | 18. Juli | 2007 |
+| St. Vincent und die Grenadinen | 22. Februar | 2021 B | 22. März | 2021 |
 | Tansania | 22. Oktober | 2015 B | 22. November | 2015 |
 | Tschechische Republik | 24. Oktober | 2002 B | 24. November | 2002 |
 | Tunesien | 31. Juli | 2003 B | 31. August | 2003 |
@@ -564,7 +568,7 @@ Geltungsbereich am 2. Juli 2020
 | Vereinigte Staaten* | 22. Januar | 1999 | 22. Februar | 1999 |
 | Vereinigtes Königreich | 3. Dezember | 1998 | 3. Januar | 1999 |
 | Vietnam | 24. November | 2006 B | 24. Dezember | 2006 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können auf der Internetseite des Internationalen Verbands zum Schutz von Pflanzenzüchtungen: www.upov.int > À propos de l’UPOV > Publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können auf der Internetseite des Internationalen Verbands zum Schutz von Pflanzenzüchtungen: www.upov.int > À propos de l’UPOV > Publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 

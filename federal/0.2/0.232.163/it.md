@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convenzione internazionale del 2 dicembre 1961 per la protezione delle novità vegetali, riveduta a Ginevra il 10 novembre 1972, il 23 ottobre 1978 e il 19 marzo 1991"
 lang: "it"
-version: "2020-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20200702/it/xml/fedlex-data-admin-ch-eli-cc-2008-527-20200702-it-xml-1.xml"
+version: "2022-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20221110/it/xml/fedlex-data-admin-ch-eli-cc-2008-527-20221110-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Convenzione internazionale del 2 dicembre 1961<br>per la protezione delle novità vegetali, riveduta a Ginevra <br>il 10 novembre 1972, il 23 ottobre 1978 e il 19 marzo 1991
 
-Approvata dall’Assemblea federale il 5 ottobre 2007[^1]
+Approvata dall’Assemblea federale il 5 ottobre 2007[^1]<br>Strumento di ratifica depositato dalla Svizzera il 1° agosto 2008<br>Entrata in vigore per la Svizzera il 1° settembre 2008
 
-Strumento di ratifica depositato dalla Svizzera il 1° agosto 2008
-
-Entrata in vigore per la Svizzera il 1° settembre 2008
-
-(Stato 2 luglio 2020)
+(Stato 10 novembre 2022)
 
 # Capitolo I: Definizioni
 
@@ -237,7 +233,7 @@ Il diritto di costitutore è indipendente dalle misure adottate da una Parte con
 
 <sup>(1)</sup>
 
-*Designazione delle varietà con denominazioni; utilizzazione della denomina**zi**o**ne:*
+*Designazione delle varietà con denominazioni; utilizzazione della denomina**zione:*
 
 - a) La varietà sarà designata con una denominazione destinata ad essere la sua designazione generica.
 - b) Ciascuna Parte contraente si accerta che, fatta riserva del paragrafo 4, nessun diritto relativo alla designazione registrata come denominazione della varietà ostacoli la libera utilizzazione della denominazione in relazione alla varietà, anche dopo l’estinzione del diritto di costitutore.
@@ -524,7 +520,7 @@ La presente Convenzione non può in alcun modo pregiudicare i diritti di costitu
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 luglio 2020
+Campo d’applicazione il 10 novembre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -533,7 +529,8 @@ Campo d’applicazione il 2 luglio 2020
 | Austria | 1° giugno | 2004 A | 1° luglio | 2004 |
 | Azerbaigian | 9 novembre | 2004 A | 9 dicembre | 2004 |
 | Belarus | 5 dicembre | 2002 A | 5 gennaio | 2003 |
-| Bosnia ed Erzegovina | 10 ottobre | 2017 | 10 ottobre | 2017 |
+| Belgio | 2 maggio | 2019 | 2 giugno | 2019 |
+| Bosnia ed Erzegovina | 10 ottobre | 2017 A | 10 novembre | 2017 |
 | Bulgaria | 24 marzo | 1998 A | 24 aprile | 1998 |
 | Canada | 19 giugno | 2016 | 19 luglio | 2016 |
 | Ceca, Repubblica | 24 ottobre | 2002 A | 24 novembre | 2002 |
@@ -542,11 +539,13 @@ Campo d’applicazione il 2 luglio 2020
 | Croazia | 1° agosto | 2001 A | 1° settembre | 2001 |
 | Danimarca <sup>a</sup> | 26 aprile | 1996 | 24 aprile | 1998 |
 | Dominicana, Repubblica | 16 maggio | 2007 A | 16 giugno | 2007 |
+| Egitto | 1° novembre | 2019 A | 1° dicembre | 2019 |
 | Estonia | 24 agosto | 2000 A | 24 settembre | 2000 |
 | Finlandia | 20 giugno | 2001 A | 20 luglio | 2001 |
 | Francia | 27 aprile | 2012 | 27 maggio | 2012 |
 | Georgia | 29 ottobre | 2008 A | 29 novembre | 2008 |
 | Germania | 25 giugno | 1998 | 25 luglio | 1998 |
+| Ghana | 3 novembre | 2021 A | 3 dicembre | 2021 |
 | Giappone | 24 novembre | 1998 A | 24 dicembre | 1998 |
 | Giordania | 24 settembre | 2004 A | 24 ottobre | 2004 |
 | Irlanda | 8 dicembre | 2011 | 8 gennaio | 2012 |
@@ -561,7 +560,7 @@ Campo d’applicazione il 2 luglio 2020
 | Moldova | 28 settembre | 1998 A | 28 ottobre | 1998 |
 | Montenegro | 24 agosto | 2015 A | 24 settembre | 2015 |
 | Oman | 22 ottobre | 2009 A | 22 novembre | 2009 |
-| Organizzazione africana della proprietà intellettuale (OAPI) | 10 giugno | 2014 A | 10 luglio | 2014 |
+| Organizzazione africana della <br> proprietà intellettuale (OAPI) | 10 giugno | 2014 A | 10 luglio | 2014 |
 | Paesi Bassi <sup>b</sup> | 14 ottobre | 1996 | 24 aprile | 1998 |
 | Panama | 22 ottobre | 2012 A | 22 novembre | 2012 |
 | Perù | 8 luglio | 2011 A | 8 agosto | 2011 |
@@ -569,6 +568,7 @@ Campo d’applicazione il 2 luglio 2020
 | Regno Unito | 3 dicembre | 1998 | 3 gennaio | 1999 |
 | Romania | 16 febbraio | 2001 A | 16 marzo | 2001 |
 | Russia | 24 marzo | 1998 A | 24 aprile | 1998 |
+| Saint Vincent e Grenadine | 22 febbraio | 2021 A | 22 marzo | 2021 |
 | Serbia | 5 dicembre | 2012 A | 5 gennaio | 2013 |
 | Singapore | 30 giugno | 2004 A | 30 luglio | 2004 |
 | Slovacchia | 12 maggio | 2009 A | 12 giugno | 2009 |
@@ -587,7 +587,7 @@ Campo d’applicazione il 2 luglio 2020
 | Vietnam | 24 novembre | 2006 A | 24 dicembre | 2006 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi possono essere consultati sul sito Internet dell’Unione internazionale per la protezione delle novità vegetali: www.upov.int > À propos de l’UPOV > Publications, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
-| <sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 5 ott. 2007 (RU 2008 3897).
 [^2]: RS 0.232.161
