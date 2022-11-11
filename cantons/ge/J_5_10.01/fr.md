@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/218737/fr"
+version: "2022-11-12"
+source: "https://www.lexfind.ch/tolv/222735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 12 novembre 2022
 
 Règlement d’exécution de la loi
 sur les allocations familiales
@@ -93,10 +93,11 @@ alinéas 1 et 2 ci-dessus, ne sont dues que si aucune autre personne ne peut pr�
 aux allocations en tant que personne exerçant une active lucrative.
 4 La caisse compétente pour le versement des allocations avant l'interruption de l'activité lucrative informe son
 bénéficiaire de son droit.
-Art. 3A(5) Indexation (art. 8, al. 6, de la loi)
-Le Conseil d'Etat indexe les montants mentionnés à l'article 8, alinéa 3, de la loi toutes les années au mois de
-novembre pour le 1er janvier de l'année qui suit, en fonction de l'indice genevois des prix à la consommation du
-mois de septembre de l'année en cours.
+Art. 3A(19) Indexation (art. 8, al. 6, de la loi)
+Le Conseil d'Etat indexe, par arrêté, les montants mentionnés à l'article 8, alinéas 1 à 3, de la loi toutes les
+années au mois de novembre pour le 1 er janvier de l'année qui suit, en fonction de l'indice genevois des prix à
+la consommation du mois de septembre de l'année en cours. Les montants indexés sont arrondis au franc
+supérieur.
 Art. 4
 Restitution des prestations perçues sans droit (art. 12, al. 2, de la loi)
 Les articles 3 à 5 de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11
@@ -131,6 +132,8 @@ Chapitre III
 
 Organisation des caisses d'allocations familiales privées
 
+Art. 5
+
 Procédure d’autorisation pour une caisse d’allocations familiales privée (art. 14, al. 1, de la
 loi)
 1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d’allocations familiales au
@@ -140,14 +143,12 @@ b) la liste de ses représentants;
 c) la liste contenant nom, prénom, raison sociale et adresse des employeurs et personnes exerçant une
 activité indépendante qu’elle regroupe;
 d) l’indication du nombre des salariés occupés par chaque employeur mentionné à la lettre c.
-2 Le département de la cohésion sociale (15) (ci-après : département) statue par écrit dans les 3 mois dès la
-réception de la demande complète.(2)
-Art. 5
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
+2 Le département de la cohésion sociale (15) (ci-après : département) statue par écrit dans les 3 mois dès la
 
+réception de la demande complète.(2)
 Art. 6
 
 Procédure d'autorisation pour une caisse d'allocations familiales privée gérée par une
@@ -212,13 +213,13 @@ dûment motivée, à verser les allocations par l'intermédiaire des employeurs 
 en dehors du canton.
 3 Le fonds cantonal de compensation des allocations familiales statue sur les demandes présentées par les
 caisses.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
 
 Chapitre VI
 
 Couverture financière
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
 
 Art. 12
 Taux de contribution et taux de frais de gestion (art. 27 de la loi)
@@ -281,11 +282,13 @@ Art. 16
 Effet suspensif (art. 38 de la loi)
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale
 sur la partie générale du droit des assurances sociales, du 11 septembre 2002.
-2 La caisse peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la
-décision. Une telle requête doit être traitée sans délai.
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
+2 La
+
+caisse peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la
+décision. Une telle requête doit être traitée sans délai.
 Art. 17
 Décision sur opposition (art. 38 de la loi)
 1 La caisse n'est pas liée par les conclusions de l'opposant. Elle peut modifier la décision à l'avantage ou au
@@ -307,7 +310,7 @@ a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du
-recours auprès de la chambre des assurances sociales de la Cour de justice (3).
+recours auprès de la chambre des assurances sociales de la Cour de justice(3).
 
 Chapitre VIII
 
@@ -347,9 +350,6 @@ Modifications :
 7. n.t. : 12/2
 8. n.t. : 12/1
 9. n.t. : 12/1
-10. n.t. : rectification selon 7C/1, B 2 05 (5/2)
-11. n.t. : 12/1
-12. n.t. : 12/1
 
 Date
 d'adoption
@@ -375,9 +375,6 @@ vigueur
 14.11.2012
 21.11.2012
 06.11.2013
-15.02.2014
-12.11.2014
-11.11.2015
 
 01.01.2012
 01.01.2012
@@ -385,31 +382,40 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2014
-15.02.2014
-01.01.2015
-01.01.2016
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
+10. n.t. : rectification selon 7C/1, B 2 05 (5/2)
+11. n.t. : 12/1
+12. n.t. : 12/1
 13. n.t. : 12/2
 14. n.t. : 12/2
 15. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 16. n.t. : 14/1e
 17. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 18. n.t. : 12/1, 12/2
+19. n.t. : 3A
 
+15.02.2014
+12.11.2014
+11.11.2015
 25.11.2015
 01.11.2017
 04.09.2018
 21.11.2018
 31.08.2021
 20.10.2021
+09.11.2022
 
+15.02.2014
+01.01.2015
+01.01.2016
 01.01.2016
 01.01.2018
 04.09.2018
 01.01.2019
 31.08.2021
 01.01.2022
+12.11.2022
 
 Source SILGENEVE PUBLIC, 6
