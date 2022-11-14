@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.11"
 title: "Loi sur l’école obligatoire"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199249/fr"
+version: "2022-11-15"
+source: "https://www.lexfind.ch/tolv/222741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8887"
 format: "pdf"
 ---
@@ -597,7 +597,10 @@ Art. 45 1 L’emplacement, les plans et les devis de construction ou de
 transformation des locaux et installations scolaires sont soumis à
 l’approbation préalable du Département.
 L’Etat participe par des subventions aux frais de construction, de
-transformation et d’équipement initial.
+transformation et d’équipement initial. Il participe également aux
+dépenses complémentaires d'équipement et de renouvellement
+concernant les ordinateurs et les tablettes mis à la disposition des élèves
+et des enseignants dans le cadre de l'enseignement en classe.62)
 2
 
 3 Le Parlement fixe par décret les principes et les procédures d’octroi de
@@ -637,7 +640,6 @@ l'école obligatoire selon le principe de la journée à horaire continu. 43)
 
 une participation financière des parents est requise pour les frais de
 repas et de garde.43)
-
 12
 
 410.11
@@ -1893,7 +1895,11 @@ prestations ponctuelles de pédagogie spécialisée;
 f)33)
 les frais d'exploitation du système informatique de gestion et
 d'information, dans la mesure où ils concernent les écoles
-enfantines, primaires et secondaires.
+enfantines, primaires et secondaires;
+g)63)
+les frais d'exploitation du système de sécurisation et de
+filtrage de l'accès à l'internet des écoles enfantines, primaires
+et secondaires.
 Principe de
 financement
 
@@ -2442,7 +2448,7 @@ de l'Etat, en vigueur depuis le 1er janvier 2011 (RSJU 173.11)
 en vigueur depuis le 1er janvier 2011 (RSJU 173.11)
 39) Nouvelle teneur du titre selon le ch. I de la loi du 1 er février 2012, en vigueur depuis
 le 1er août 2012
-40) Nouvelle teneur du préambule selon le ch. I de la loi du 1 er février 2012, en vigueur
+40) Nouvelle teneur du préambule selon le ch. I de la loi du 1er février 2012, en vigueur
 depuis le 1er août 2012
 41) Nouvelle teneur selon le ch. I de la loi du 1 er février 2012, en vigueur depuis le 1er
 août 2012
@@ -2459,7 +2465,7 @@ depuis le 1er août 2013
 49) Nouvelle teneur selon le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er
 août 2013
 50) Introduit par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er août 2013
-51) Abrogé par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er août 2013
+51) Abrogé par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1er août 2013
 
 46
 
@@ -2489,6 +2495,10 @@ employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 1er janvier 2021
 61) Nouvelle dénomination selon le ch. II de la loi du 2 septembre 2020, en vigueur
 depuis le 1er janvier 2021
+62) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+15 novembre 2022
+63) Introduite par le ch. I de la loi du 31 août 2022, en vigueur depuis le 15 novembre
+2022
 
 47
 
