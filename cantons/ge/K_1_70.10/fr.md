@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2021-12-22"
-source: "https://www.lexfind.ch/tolv/220708/fr"
+version: "2022-11-15"
+source: "https://www.lexfind.ch/tolv/222744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 décembre 2021
+Dernières modifications au 15 novembre 2022
 
 Règlement sur la protection
 contre le bruit et les vibrations
@@ -138,7 +138,7 @@ Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
 les préavis émis notamment dans le cadre des procédures d'autorisation de construire ou d'approbation des
-plans auxquelles les projets doivent ultérieurement être soumis.(12)
+plans auxquelles les projets doivent ultérieurement être soumis. (12)
 Art. 7
 Commission de suivi et de coordination relative aux établissements publics
 1 Le Conseil d'Etat institue une commission interdépartementale chargée du suivi de la protection contre le bruit
@@ -168,7 +168,7 @@ Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux
 mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre. (3)
 2 Le service spécialisé est chargé de la publication et de la mise à jour des cadastres des immissions sonores
-qui relèvent de sa compétence, notamment par le biais du système d'information du territoire genevois.(12)
+qui relèvent de sa compétence, notamment par le biais du système d'information du territoire à Genève (27).
 
 Chapitre III
 
@@ -225,7 +225,7 @@ de nuisances sonores et de vibrations produites par le trafic routier. La direct
 consultée à chaque fois que cela est nécessaire.
 2 La direction générale du génie civil assure la coordination de l'assainissement des routes cantonales et
 communales ainsi que la gestion des subventions fédérales. Elle élabore les plans pluriannuels
-d'assainissement et les communique à la Confédération selon le calendrier fixé par l'OPB. (12)
+d'assainissement et les communique à la Confédération selon le calendrier fixé par l'OPB.(12)
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
 4 Le service spécialisé contrôle, sur mandat de la direction générale du génie civil, l'efficacité des mesures après
 exécution de l'assainissement du bruit routier.(12)
@@ -269,7 +269,7 @@ rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (
 3 Les contrôles d'exposition du public aux nuisances sonores, au sens de l'ordonnance son et laser, dans les
 
 établissements publics définis à l'article 3, alinéa 2, sont effectués par la police routière, qui fait procéder aux
-expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé. (21)
+expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.(21)
 
 Chapitre V
 
@@ -333,7 +333,7 @@ Art. 21(12) Voies de recours
 services du département chargé de l'environnement.
 2 L'article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010, et la loi sur la procédure
 administrative, du 12 septembre 1985, sont applicables aux recours contre les décisions prises par les services
-du département de l’aménagement, du logement et de l’énergie (17) et par la direction générale du génie civil du
+du département de l’aménagement, du logement et de l’énergie(17) et par la direction générale du génie civil du
 département de l'environnement, des transports et de l’agriculture (17). Le recours préalable auprès du Tribunal
 administratif de première instance demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
 Source SILGENEVE PUBLIC, 5
@@ -481,6 +481,7 @@ n.t. : 7/3b, 10/1, 12/1, 13, 16/1
 n.t. : 7/3 phr. 1, 7/3d, 7/3f
 25. n.t. : 16/3
 26. n.t. : 5
+27. n.t. : rectification selon 7C/1, B 2 05 (8/2)
 
 04.12.2013
 
@@ -514,8 +515,10 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 
 17.03.2021
 15.12.2021
+15.11.2022
 
 20.03.2021
 22.12.2021
+15.11.2022
 
 Source SILGENEVE PUBLIC, 7
