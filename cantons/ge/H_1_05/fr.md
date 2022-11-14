@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2022-03-26"
-source: "https://www.lexfind.ch/tolv/220728/fr"
+version: "2022-11-15"
+source: "https://www.lexfind.ch/tolv/222743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE H 1 05: Loi d’application de la législation fédérale sur la circulatio
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 mars 2022
+Dernières modifications au 15 novembre 2022
 
 Loi d’application de la législation
 fédérale sur la circulation
@@ -121,7 +121,7 @@ commune de site a qualité pour recourir.
 Art. 6B(38) Communication
 Les communes communiquent sans délai au département les réglementations locales du trafic entrées en force
 et réalisées, sur support numérique permettant notamment la mise à jour des données collectées sur le système
-d’information du territoire genevois (SITG).
+d’information du territoire à Genève(44) (SITG).
 
 Section 3(21)
 
@@ -170,7 +170,7 @@ complet plus de 50 jours par an. L’offre de référence de stationnement à us
 est celle de 2011 et est précisée dans le règlement d’exécution de la présente loi. (40)
 3 Sous réserve des dérogations prévues à l’article 7 de la loi pour une mobilité cohérente et équilibrée, du 5 juin
 2016, le principe de compensation est appliqué de manière impérative dans les zones denses du canton de
-Genève. Le Conseil d’Etat définit le périmètre des zones denses. (35)
+Genève. Le Conseil d’Etat définit le périmètre des zones denses.(35)
 4 La compensation s’effectue dans le périmètre d’influence concerné, à moins de 500 mètres de rayon.(40)
 5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte
 ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
@@ -366,7 +366,7 @@ Tribunal administratif de première instance
 
 Art. 17(16) Compétence
 Le Tribunal administratif de première instance(20) est compétent pour statuer en première instance sur les recours
-portant sur les décisions prises par l’office cantonal des véhicules(39) en application de la loi fédérale sur la
+portant sur les décisions prises par l’office cantonal des véhicules (39) en application de la loi fédérale sur la
 circulation routière, du 19 décembre 1958.
 
 Chapitre VII
@@ -579,6 +579,7 @@ du chap. V >> sections 1-2 du chap. V),
 >> 18-22)
 42. n. : 8G; n.t. : 8D, 8F
 43. n. : 8H
+44. n.t. : rectification selon 7C/1, B 2 05 (6B)
 
 24.02.2017
 15.04.2017
@@ -602,8 +603,10 @@ du chap. V >> sections 1-2 du chap. V),
 
 03.09.2021
 28.01.2022
+15.11.2022
 
 06.11.2021
 26.03.2022
+15.11.2022
 
 Source SILGENEVE PUBLIC, 8
