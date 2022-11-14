@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/218509/fr"
+version: "2022-11-15"
+source: "https://www.lexfind.ch/tolv/222738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
 
-rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux ...
+rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux du ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 avril 2017
+Dernières modifications au 15 novembre 2022
 
 Loi sur les agents de la police
 municipale, les contrôleurs
@@ -69,20 +69,20 @@ notamment aux abords des écoles, des établissements et bâtiments publics, des
 publics et lors de manifestations ou d'évènements organisés sur le territoire communal.
 2 Ils sont en outre chargés notamment :
 a) du contrôle de l’usage accru du domaine public;
+b) de la lutte contre le bruit;
 Source SILGENEVE PUBLIC, 1
 
-rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux ...
-b) de la lutte contre le bruit;
+rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux du ...
 c) du maintien de la tranquillité publique;
 d) de contrôles en matière de circulation routière;
 e) de la prévention et de la répression en matière de propreté, notamment en ce qui concerne les détritus,
 les déjections canines, les tags et l’affichage sauvage;
 f) de la répression des contraventions à la législation sur les stupéfiants;
-g) de la répression des infractions à la législation sur les étrangers.(3)
+g) de la répression des infractions à la législation sur les étrangers. (3)
 3 Ils coopèrent avec la police cantonale ainsi qu'avec les autorités compétentes dans leurs domaines d'activité
 et échangent avec elles les informations utiles à l'accomplissement de leurs missions.
 4 Ils constatent les infractions qui relèvent de leurs compétences, peuvent procéder à des auditions et
-transmettent aux autorités compétentes tous rapports ou constats établis dans le cadre de leurs missions. (3)
+transmettent aux autorités compétentes tous rapports ou constats établis dans le cadre de leurs missions.(3)
 5 Les modalités de collaboration avec la police et les autorités compétentes sont précisées dans le règlement
 d'application.
 Art. 6
@@ -126,17 +126,18 @@ par délégation de pouvoir de l'Etat, relevant notamment de :
 7° la surveillance des chiens,
 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au
 divertissement;(7)
-b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
+b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer.(3)
 Art. 10A(3) Tâches de police judiciaire
 1 En application de l’article 10A de la loi d’application du code pénal suisse et d’autres lois fédérales en matière
 pénale, du 27 août 2009, les agents de la police municipale exercent les tâches de police judiciaire incombant
 à la police, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : CPP),
-Source SILGENEVE PUBLIC, 2
-
-rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux ...
 dans les limites de leurs compétences matérielles telles que définies par la présente loi et son règlement
 d’application.
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux du ...
 2 Dans ces mêmes limites, ils sont compétents pour ordonner ou exécuter les mesures de contrainte qui peuvent
+
 l’être par la police aux termes du droit fédéral (art. 198, al. 2 CPP).
 3 Toutefois, seuls les commissaires (10) de police, au sens de l’article 6, lettre c, de la loi sur la police, du 9
 septembre 2014(10), sont compétents pour :
@@ -167,11 +168,11 @@ décente que possible.
 sexe.
 6 Ils peuvent prononcer une mesure d’éloignement au sens de l’article 53 de la loi sur la police, du 9 septembre
 2014.(5)
-7 L’article 60 de la loi sur la police, du 9 septembre 2014, s’applique par analogie.(5)
+7 L’article 60 de la loi sur la police, du 9 septembre 2014, s’applique par analogie. (5)
 Art. 11A(3) Contrôle des véhicules et des contenants
 Dans l'exercice de leurs fonctions au sens de l'article 1, les agents de la police municipale peuvent fouiller les
 véhicules et les contenants :
-a) aux fins d’identification de personnes retenues dans le cadre de l’article 11, alinéa 2, lettre a;
+a) aux fins d’identification de personnes retenues dans le cadre de l’article 11, alinéa 3(11), lettre a;
 b) aux fins d’identification de personnes inconscientes, en état de détresse ou décédées;
 c) lorsque des raisons de sécurité le justifient.
 Art. 12(2) Commission consultative de sécurité municipale
@@ -193,12 +194,11 @@ stationnement, en application des prescriptions fédérales sur la circulation r
 2 Les communes peuvent déléguer cette mission, moyennant l'accord de l'autorité cantonale compétente, à une
 entité publique tierce.
 Art. 14
-
 Gardes auxiliaires
+Les communes peuvent avoir des gardes auxiliaires en matière de police rurale.
 Source SILGENEVE PUBLIC, 3
 
-rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux ...
-Les communes peuvent avoir des gardes auxiliaires en matière de police rurale.
+rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux du ...
 Art. 15
 Statut et rattachement organique
 1 Les contrôleurs municipaux du stationnement et les gardes auxiliaires sont à la charge des communes. Ils ne
@@ -263,6 +263,7 @@ n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2,
 (11)
 5. n.t. : 11/6, 11/7
 6. n.t. : cons.
+7. n.t. : 10/a 8°; a. : 10/a 9°
 
 Date
 d'adoption
@@ -288,26 +289,31 @@ vigueur
 
 09.09.2014
 23.01.2015
+19.03.2015
 
 01.05.2016
 21.03.2015
+01.01.2016
 Source SILGENEVE PUBLIC, 4
 
-rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux ...
-7. n.t. : 10/a 8°; a. : 10/a 9°
+rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs municipaux du ...
 8. n.t. : 10A/4
 9. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 10. n.t. : rectification selon 7C/1, B 2 05
 (10A/3 phr. 1)
+11. n.t. : rectification selon 7C/1, B 2 05
+(11A/a)
 
-19.03.2015
 23.09.2016
 20.11.2016
 15.04.2017
 
-01.01.2016
 01.01.2017
 20.11.2016
 15.04.2017
+
+15.11.2022
+
+15.11.2022
 
 Source SILGENEVE PUBLIC, 5
