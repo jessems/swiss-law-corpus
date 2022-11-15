@@ -1,31 +1,33 @@
 ---
 jurisdiction: "VS"
 number: "725.100"
-title: "Beschluss betreffend die Deklassierung und Klassierung von Strassen"
+title: "Beschluss über die Deklassierung und Klassierung von Strassen"
 lang: "de"
-version: "1999-07-02"
-source: "https://lex.vs.ch/api/fr/texts_of_law/725.100/versions/2680/show_as_json"
+version: "2022-11-16"
+source: "https://lex.vs.ch/api/fr/texts_of_law/725.100/versions/3100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19283"
 format: "lexwork"
 ---
 
 725.100
 
-Beschluss<br>betreffend die Deklassierung und Klassierung von Strassen
+Beschluss<br>über die Deklassierung und Klassierung von Strassen \*
 
-vom 19.05.1999 (Stand 02.07.1999)
+vom 19.05.1999 (Stand 16.11.2022)
 
 Der Grosse Rat des Kantons Wallis
 
-eingesehen den Artikel 31 Absatz 3 Buchstabe b der Kantonsverfassung;
+eingesehen die Artikel 31 Absatz 3 Buchstabe b und 37 fortfolgende der Kantonsverfassung;
 
-eingesehen die Artikel 5, 17, 18, 19, 25 und 103 des Strassengesetzes vom 3. September 1965 (StrG);
+eingesehen das Strassengesetz vom 3. September 1965 (StrG);
 
-auf Antrag des Staatsrates,
+auf Antrag des Staatsrates, \*
 
 beschliesst:
 
 # 1 Deklassierung von Kantonsstrassen
+
+## 1.1 Stand ab dem 02.07.1999 \*
 
 ###### Art. 1 Kreis 2
 
@@ -46,10 +48,12 @@ beschliesst:
 
 - a) die "alte Landstrasse Gamsen" auf Gebiet der Gemeinde Brig-Glis;
 - b) die "alte Furkastrasse" innerorts Brig auf Gebiet der Gemeinde Brig-Glis;
-- c) die "neue Furkastrasse" (Strada Nr. 1015) vom Richtpunkt 10 + 600 bis 38 auf Gebiet der Gemeinde Naters;
+- c) \* …
 - d) die "Hauptstrasse A 19, Fiesch innerorts" (Strada Nr. A 19) vom Richtpunkt 190 + 250 bis 190 + 830 auf Gebiet der Gemeinde Fiesch.
 
 <sup>2</sup> Zu einer Bergnebenstrasse wird deklassiert: "die Hauptstrasse A19 im Ortsinnern von Fiesch" (Strada Nr. A19) vom Richtpunkt 180 + 500 bis 190 + 250 auf Gebiet der Gemeinde Fiesch.
+
+<sup>3</sup> Gemeindestrasse bleibt der Abschnitt der "neuen Furkastrasse" vom Bezugspunkt 20 + 050 bis zum Bezugspunkt 38 + 0 auf dem Gebiet der Gemeinde Naters. \*
 
 ###### Art. 3 Kreis 8 (Simplon)
 
@@ -108,7 +112,49 @@ beschliesst:
 - g) die Strasse "Mazembroz innerorts" (Strada Nr. 508) vom Richtpunkt 21 bis 24 auf Gebiet der Gemeinde Fully;
 - h) die "alte Strasse von Salvan" vom Richtpunkt 20 + 750 bis 30 + 310 der Strasse Nr. 102 auf Gebiet der Gemeinde Martigny.
 
+## 1.2 Stand ab dem 16.11.2022 \*
+
+###### Art. 7a \* Kreis 1 (Oberwallis)
+
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
+
+- a) der Abschnitt "Bahnhof / Belalpstrasse" der KS Nr. 1 "Naters – Blatten" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 546 auf dem Gebiet der Gemeinde Naters;
+- b) der Abschnitt "Hegdorn" der KS Nr. 1 "Naters – Blatten" vom Bezugspunkt 100 + 0 bis zum Bezugspunkt 102 + 0 auf dem Gebiet der Gemeinde Naters;
+- c) der Abschnitt "Visp" der KS Nr. 33 "Visp – Bürchen – Unterbäch" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 164 auf dem Gebiet der Gemeinde Visp;
+- d) der Abschnitt "Bitsch" der KS Nr. 162 "Bitsch – Eische – Guggel – Riederalp" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 165 und vom Bezugspunkt 0 + 180 bis zum Bezugspunkt 4 + 0 auf dem Gebiet der Gemeinde Bitsch;
+- e) der Abschnitt "Mund Roosse" der KS Nr. 164 "Naters – Birgisch – Mund – Roosse" vom Bezugspunkt 60 + 991 bis zum Bezugspunkt 93 + 0 auf dem Gebiet der Gemeinde Naters;
+- f) der Abschnitt "Mund Roosse" der KS Nr. 164 "Naters – Birgisch – Mund – Roosse" vom Bezugspunkt 200 + 0 bis zum Bezugspunkt 203 + 0 auf dem Gebiet der Gemeinde Naters;
+- g) der Abschnitt "Mund Roosse" der KS Nr. 164 "Naters – Birgisch – Mund – Roosse" vom Bezugspunkt 300 + 0 bis zum Bezugspunkt 308 + 0 auf dem Gebiet der Gemeinde Naters;
+- h) der Abschnitt "Innerorts Raron" der KS Nr. 703 "Steg – Niedergesteln – Raron" vom Bezugspunkt 40 + 684 bis zum Bezugspunkt 51 + 0 auf dem Gebiet der Gemeinde Raron;
+- i) der Abschnitt "Saas Bidermatten" der KS Nr. 806 "Anschluss – Bidermatten" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 3 + 0 auf dem Gebiet der Gemeinde Saas-Balen;
+- j) der Abschnitt "Innerorts Randa" der KS Nr. 813 "Innerorts Randa" vom Bezugspunkt 0 + 115 bis zum Bezugspunkt 13 + 0 auf dem Gebiet der Gemeinde Randa;
+- k) der Abschnitt "Innerorts Randa, Richtung Eie" der KS Nr. 813 "Innerorts Randa" vom Bezugspunkt 100 + 0 bis zum Bezugspunkt 100 + 275 und vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 115 auf dem Gebiet der Gemeinde Randa;
+- l) der Abschnitt "Anschluss Unter Moos" der KS Nr. 1001 "Anschluss Unter Moos" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 6 + 0 auf dem Gebiet der Gemeinde Naters;
+- m) der Abschnitt "Birgisch – Aegerten" der KS Nr. 1002 "Birgisch Aegerten" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 26 + 0 auf dem Gebiet der Gemeinde Naters;
+- n) der Abschnitt "Mund Warbflie" der KS Nr. 1003 "Mund Warbflie" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 13 + 0 auf dem Gebiet der Gemeinde Naters;
+- o) der Abschnitt "Viktoriastrasse" der KS Nr. 1015A "Viktoriastrasse Brig" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 6 + 0 auf dem Gebiet der Gemeinde Brig-Glis;
+- p) der Abschnitt "Verbindungstrasse Brig – Naters" der KS Nr. 1016 "Verbindungsstrasse Brig – Naters" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 2 + 0 auf dem Gebiet der Gemeinde Brig-Glis;
+- q) der Abschnitt "Steg – Mittal (Gampel-Bratsch)" der KS Nr. 719 "Steg – Mittal (Gampel-Bratsch)" vom Bezugspunkt 10 + 170 bis zum Bezugspunkt 20 + 200 auf dem Gebiet der Gemeinde Gampel-Bratsch;
+- r) der Abschnitt "Steg – Mittal (Steg-Hohtenn)" der KS Nr. 719 "Steg – Mittal (Steg-Hohtenn)" vom Bezugspunkt 0+0 bis zum Bezugspunkt 10 + 170 und vom Bezugspunkt 20 + 200 bis zum Bezugspunkt 35 + 0 auf dem Gebiet der Gemeinde Steg-Hohtenn.
+
+###### Art. 7b \* Kreis 2 (Mittelwallis)
+
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
+
+- a) der Abschnitt "Intérieur de Chandolin" der KS Nr. 42 "Vissoie – St-Luc – Chandolin" vom Bezugspunkt 100 + 605 bis zum Bezugspunkt 111 + 0 und vom Bezugspunkt 300 + 0 bis zum Bezugspunkt 302 + 0 auf dem Gebiet der Gemeinde Anniviers;
+- b) der Abschnitt "Intérieur de Chalais" der KS Nr. 44 "Sion – Bramois – Chippis – Sierre" vom Bezugspunkt 150 + 380 bis zum Bezugspunkt 150 + 590 auf dem Gebiet der Gemeinde Chalais;
+- c) der Abschnitt "Intérieur de La Forclaz" der KS Nr. 213 "La Sage – La Forclaz" vom Bezugspunkt 0 + 948 bis zum Bezugspunkt 15 + 0 auf dem Gebiet der Gemeinde Evolène;
+- d) der Abschnitt "Cor – Les Bioleys" der KS Nr. 220 "Aproz – Cor – Les Bioleys" vom Bezugspunkt 10 + 571 bis zum Bezugspunkt 29 + 0 auf dem Gebiet der Gemeinde Nendaz;
+- e) der Abschnitt "Limite communale entre Ayent/Arbaz – Valan" der KS Nr. 532 "raccordement de Blignou" vom Bezugspunkt 10 + 120 bis zum Bezugspunkt 15 + 0 auf dem Gebiet der Gemeinde;
+- f) der Abschnitt "Blignou – limite communale entre Ayent/Arbaz" der KS Nr. 532 "raccordement de Blignou" vom Bezugspunkt 0 + 590 bis zum Bezugspunkt 10 + 120 auf dem Gebiet der Gemeinde Ayent.
+
+###### Art. 7c \* Kreis 3 (Unterwallis)
+
+<sup>1</sup> Zur Gemeindestrasse wird deklassiert "Intérieur de La Tzoumaz" der KS Nr. 87 "Riddes – La Tzoumaz" vom Bezugspunkt 120 + 725 bis zum Bezugspunkt 143 + 0 auf dem Gebiet der Gemeinde Riddes.
+
 # 2 Klassierung von Gemeindestrassen
+
+## 2.1 Stand ab dem 02.07.1999 \*
 
 ###### Art. 8 Kreis 2
 
@@ -118,14 +164,16 @@ beschliesst:
 
 <sup>1</sup> Als Nebenstrassen im Gebirge werden klassiert:
 
-- a) die Strasse "Mund-Färchu" vom Richtpunkt 70 + 150 (Strada Nr. 164) bis zur Einfahrt des Weilers Färchu auf Gebiet der Gemeinde Mund;
+- a) \* …
 - b) die Strasse "Blitzingen-Chastebiel" vom Richtpunkt 270 (Strada A19) bis zum Weiler Chastebiel auf Gebiet der Gemeinde Blitzingen.
 
 ###### Art. 10 Kreis 3
 
 <sup>1</sup> Als Berghauptstrasse wird klassiert die Teilstrecke "Transit Süd im Montana-Vermala" vom Richtpunkt 130 + 20 bis zum Richtpunkt 130 + 700 (Strada Nr. 45), auf Gebiet der Gemeinde Randogne.
 
-<sup>2</sup> Als Bergnebenstrasse wird klassiert der "Anschluss Blignoud (Strada Nr. 532) Verlängerung vom Richtpunkt 6 bis zur Strasse Nr. 59 Grimisuat-Arbaz-Anzère" Richtpunkt 20 + 50 auf Gebiet der Gemeinden Ayent und Arbaz.
+<sup>2</sup> … \*
+
+<sup>3</sup> Kantonale Bergnebenstrasse bleibt der Abschnitt der Strasse Nr. 59 vom Bezugspunkt 10 + 885 bis zum Bezugspunkt 20 + 150 auf dem Gebiet der Gemeinde Arbaz. \*
 
 ###### Art. 11 Kreis 4
 
@@ -148,13 +196,29 @@ beschliesst:
 
 <sup>1</sup> Als Bergnebenstrasse wird klassiert: die Strasse "Dorénaz-Allesse-Champex" vom Richtpunkt 20 + 740 (Strada Nr. 103) bis zum Platz der Luftseilbahn von Champex auf Gebiet der Gemeinde Dorénaz.
 
+## 2.2 Stand ab dem 16.11.2022 \*
+
+###### Art. 13a \* Kreis 1 (Oberwallis)
+
+<sup>1</sup> Zur kantonalen Bergnebenstrasse klassiert wird der Abschnitt "Furka- / Kelchbachstrasse" der KS Nr. 1 "Naters – Blatten" vom Bezugspunkt 300 + 0 bis zum Bezugspunkt 307 + 0 auf dem Gebiet der Gemeinde Naters.
+
+###### Art. 13b \* Kreis 3 (Unterwallis)
+
+<sup>1</sup> Zur kantonalen Hauptstrasse im Gebirge klassiert wird der Abschnitt "Gare d’Orsières" der KS Nr. 96 "Orsières – Ferret" vom Bezugspunkt 400 + 0 bis zum Bezugspunkt 402 + 0 auf dem Gebiet der Gemeinde Orsières.
+
+## 2a Kategoriewechsel \*
+
+###### Art. 13c \* Kreis 1 (Oberwallis)
+
+<sup>1</sup> Zur kantonalen Hauptstrasse im Gebirge klassiert wird der Abschnitt "Goppenstein – Ferden" der KS Nr. 24 "Goppenstein – Blatten – Fafleralp" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 20 + 630, auf dem Gebiet der Gemeinde Ferden.
+
 # 3 Schlussbestimmungen
 
 ###### Art. 14
 
-<sup>1</sup> Bei der Deklassierung hat der Staat die Pflicht, die der Gemeinde übergebene Strasse entsprechend ihrer neuen Zweckbestimmung instandzustellen. Die Wiederinstandstellungskosten gehen zulasten des Kantons.
+<sup>1</sup> Bei der Deklassierung von Strassen durch diesen Beschluss verpflichtet sich der Staat, direkt oder indirekt, die der Gemeinde übergebene Strasse entsprechend ihrer neuen Zweckbestimmung instand zu stellen. Die Wiederinstandstellungskosten gehen zulasten des Kantons. \*
 
-<sup>2</sup> Bei der Klassierung einer Strasse zu einer kantonalen Strasse hat die Gemeinde den Nachweis zu erbringen, dass diese vermarkt ist und grundbuchrechtlich im Eigentum der Gemeinde steht. Der Zustand der Strasse soll ihrer Klassierung entsprechen. Die diesbezüglichen Kosten gehen zulasten der Gemeinde.
+<sup>2</sup> Bei der Klassierung einer Strasse zu einer Kantonsstrasse hat die Gemeinde den Nachweis zu erbringen, dass diese vermarkt ist und grundbuchrechtlich im Eigentum der Gemeinde steht. Der Zustand der Strasse hat, direkt oder indirekt, ihrer Klassierung zu entsprechen. Die diesbezüglichen Kosten gehen zulasten der Gemeinde. \*
 
 ###### Art. 15
 
@@ -162,7 +226,27 @@ beschliesst:
 
 <sup>2</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Beschlusses fest.
 
-<sup>3</sup> Der Staatsrat, durch das Departement für Verkehr, Bau und Umwelt, wird mit dem Vollzug dieses Beschlusses betraut. Er veranlasst die Eintragung der Mutation ins Grundbuch.
+<sup>3</sup> Der Staatsrat, durch das für die Mobilität zuständige Departement, wird mit der Umsetzung dieses Beschlusses betraut. Er veranlasst die Eintragung der Mutation ins Grundbuch. Das für die Mobilität zuständige Departement kann bestimmte Aufgaben, die mit diesem Absatz in Zusammenhang stehen, an die für die Mobilität zuständige Dienststelle delegieren. \*
+
+# T1 Übergangsbestimmungen der Änderung vom 16. November 2022 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die deklassierten Abschnitte zu öffentlichen Gemeindestrassen und diese neue Zweckbestimmung muss von öffentlichem Interesse bleiben, mit Ausnahme der Abschnitte “Steg – Mittal (Gampel–Bratsch)“ (Art. 7a Abs. 1 Bst. q) und “Steg – Mittal (Steg–Hohtenn)“ (Art. 7a Abs. 1 Bst. r), die zu öffentlichen Gemeindestrassen werden, deren Nutzung jedoch auf den Unterhalt der Gemeindeinfrastruktur beschränkt ist.
+
+<sup>2</sup> Mit dem Inkrafttreten dieses Beschlusses werden die klassierten Abschnitte zu öffentlichen Kantonsstrassen und diese neue Zweckbestimmung bleibt von öffentlichem Interesse.
+
+<sup>3</sup> Mit dem Inkrafttreten dieses Beschlusses wird das Eigentum an der Grundfläche der deklassierten Strassen unentgeltlich an die betroffenen Gemeinden übertragen. Das Eigentum an der Grundfläche der klassierten Strassen wird unentgeltlich an den Kanton Wallis übertragen.
+
+<sup>4</sup> Mit dem Inkrafttreten dieses Beschlusses üben die Gemeinden, die von den deklassierten Abschnitten betroffen sind, die Hoheit über diese Abschnitte aus, ungeachtet der Dauer der notwendigen Schritte für die Eintragung der Eigentumsübertragung der Abschnitte im Grundbuch und im Gemeindekataster.
+
+<sup>5</sup> Mit dem Inkrafttreten dieses Beschlusses übt der Kanton Wallis die Hoheit über die klassierten Strassenabschnitte aus, ungeachtet der Dauer der notwendigen Schritte für die Eintragung der Eigentumsübertragung der Abschnitte im Grundbuch und im Gemeindekataster.
+
+###### Art. T1-2 \*
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Baulinien der durch diesen Beschluss deklassierten oder klassierten Strassen durch das kantonale Strassengesetz festgelegt und entsprechen ihrer neuen Kategorie.
+
+<sup>2</sup> Möchte die neue Behörde, welche die Strassenhoheit gemäss dem kantonalen Strassengesetz ausübt, andere als die im Gesetz vorgesehenen Baulinien festlegen, kann sie dies bei der zuständigen Behörde gemäss den Artikeln des genannten Gesetzes, die das Verfahren zur Genehmigung von Baulinien regeln, beantragen.
 
 CSW RO/AGS 1999 f 81 | d 84
 
@@ -171,9 +255,57 @@ CSW RO/AGS 1999 f 81 | d 84
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 19.05.1999 | 02.07.1999 | Erlass | Erstfassung | RO/AGS 1999 f 81 \| d 84 |
+| 16.11.2022 | 16.11.2022 | Erlasstitel | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Ingress | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 1.1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 2 Abs. 1, c) | aufgehoben | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 2 Abs. 3 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 1.2 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 7a | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 7b | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 7c | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 2.1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 9 Abs. 1, a) | aufgehoben | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 10 Abs. 2 | aufgehoben | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 10 Abs. 3 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 2.2 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 13a | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 13b | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 2a | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 13c | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 14 Abs. 1 | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 14 Abs. 2 | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 15 Abs. 3 | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel T1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. T1-2 | eingefügt | RO/AGS 2022-088 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 19.05.1999 | 02.07.1999 | Erstfassung | RO/AGS 1999 f 81 \| d 84 |
+| Erlasstitel | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Ingress | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Titel 1.1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 2 Abs. 1, c) | 16.11.2022 | 16.11.2022 | aufgehoben | RO/AGS 2022-088 |
+| Art. 2 Abs. 3 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 1.2 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 7a | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 7b | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 7c | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 2.1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 9 Abs. 1, a) | 16.11.2022 | 16.11.2022 | aufgehoben | RO/AGS 2022-088 |
+| Art. 10 Abs. 2 | 16.11.2022 | 16.11.2022 | aufgehoben | RO/AGS 2022-088 |
+| Art. 10 Abs. 3 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 2.2 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 13a | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 13b | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 2a | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 13c | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 14 Abs. 1 | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Art. 14 Abs. 2 | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Art. 15 Abs. 3 | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Titel T1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. T1-1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. T1-2 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
