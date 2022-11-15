@@ -4,8 +4,8 @@ sr: "0.362.315"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/138"
 title: "Arrangement du 8 novembre 2018 entre l'Union européenne, d'une part, et le Royaume de Norvège, la République d'Islande, la Confédération suisse et la Principauté du Liechtenstein, d'autre part, concernant la participation de ces États à l'agence européenne pour la gestion opérationnelle des systèmes d'information à grande échelle au sein de l'espace de liberté, de sécurité et de justice"
 lang: "fr"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/138/20200301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-138-20200301-fr-xml-1.xml"
+version: "2022-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/138/20221116/fr/xml/fedlex-data-admin-ch-eli-cc-2020-138-20221116-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,31 +17,31 @@ RO **2020** 739; FF **2019** 2099
 
 Arrangement<br>entre l’Union européenne, d’une part, et le Royaume de Norvège,<br>la République d’Islande, la Confédération suisse et la Principauté <br>du Liechtenstein, d’autre part, concernant la participation de ces États à l’agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice
 
-Conclu à Bruxelles le 8 novembre 2018<br>Instrument de ratification déposé par la Suisse le 27 septembre 2019[^1]
+Conclu à Bruxelles le 8 novembre 2018<br>Approuvé par l’Assemblée fédérale le 27 septembre 2019[^1] [^2]
 
 Instrument de ratification déposé par la Suisse le 11 février 2020
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> mars 2020
 
-(Etat le 1<sup>er</sup> mars 2020)
+(État le 16 novembre 2022)
 
 L’Union européenne, d’une part, <br>et le Royaume de Norvège, <br>ci-après dénommé «Norvège»,<br>la République d’Islande, <br>ci-après dénommée «Islande»,<br>la Confédération suisse,<br>ci-après dénommée «Suisse», et<br>la Principauté du Liechtenstein, <br>ci-après dénommée «Liechtenstein», d’autre part,
 
-vu l’accord conclu par le Conseil de l’Union européenne, la République d’Islande et le Royaume de Norvège sur l’association de ces deux États à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^2], ci-après dénommé «accord sur l’association de l’Islande et de la Norvège à Schengen»,
+vu l’accord conclu par le Conseil de l’Union européenne, la République d’Islande et le Royaume de Norvège sur l’association de ces deux États à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^3], ci-après dénommé «accord sur l’association de l’Islande et de la Norvège à Schengen»,
 
-vu l’accord entre la Communauté européenne, la République d’Islande et le Royaume de Norvège relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre, en Islande ou en Norvège[^3], ci-après dénommé «accord sur l’association de l’Islande et de la Norvège à Dublin/Eurodac»,
+vu l’accord entre la Communauté européenne, la République d’Islande et le Royaume de Norvège relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre, en Islande ou en Norvège[^4], ci-après dénommé «accord sur l’association de l’Islande et de la Norvège à Dublin/Eurodac»,
 
-vu l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^4], ci-après dénommé «accord sur l’association de la Suisse à Schengen»,
+vu l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^5], ci-après dénommé «accord sur l’association de la Suisse à Schengen»,
 
-vu l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^5], ci-après dénommé «accord sur l’association de la Suisse à Dublin/Eurodac»,
+vu l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^6], ci-après dénommé «accord sur l’association de la Suisse à Dublin/Eurodac»,
 
-vu le protocole entre l’Union européenne, la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^6], ci-après dénommé «protocole sur l’association du Liechtenstein à Schengen»,
+vu le protocole entre l’Union européenne, la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^7], ci-après dénommé «protocole sur l’association du Liechtenstein à Schengen»,
 
-vu le protocole entre la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^7], ci‑après dénommé «protocole sur l’association du Liechtenstein à Dublin/Eurodac»,
+vu le protocole entre la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^8], ci‑après dénommé «protocole sur l’association du Liechtenstein à Dublin/Eurodac»,
 
 considérant ce qui suit:
 
-- (1) Par le biais du règlement (UE) n<sup>o</sup> 1077/2011 du Parlement européen et du Conseil[^8], l’Union européenne a créé l’agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (ci-après dénommée «agence»).
+- (1) Par le biais du règlement (UE) n<sup>o</sup> 1077/2011 du Parlement européen et du Conseil[^9], l’Union européenne a créé l’agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (ci-après dénommée «agence»).
 - (2) En ce qui concerne l’Islande et la Norvège, le règlement (UE) n<sup>o</sup> 1077/2011 constitue, dans la mesure où il concerne le système d’information Schengen (ci-après dénommé «SIS II»), le système d’information
 - [tab] sur les visas (ci-après dénommé «VIS») et le système d’entrée/de sortie (ci-après dénommé «EES»), un développement des dispositions de l’acquis de Schengen au sens de l’accord d’association avec l’Islande et la Norvège à l’espace Schengen. Dans la mesure où il concerne Eurodac et DubliNet, le règlement (UE) n<sup>o</sup> 1077/2011 constitue une nouvelle mesure au sens de l’accord sur l’association de l’Islande et de la Norvège à Dublin/Eurodac.
 - (3) En ce qui concerne la Suisse, le règlement (UE) n<sup>o</sup> 1077/2011 constitue, dans la mesure où il concerne le SIS II, le VIS et l’EES, un développement des dispositions de l’acquis de Schengen au sens de l’accord sur l’association de la Suisse à Schengen. Dans la mesure où il concerne Eurodac et DubliNet, le règlement (UE) n<sup>o</sup> 1077/2011 constitue une nouvelle mesure au sens de l’accord sur l’association de la Suisse à Dublin/Eurodac.
@@ -74,7 +74,7 @@ Limités aux systèmes d’information auxquels ils participent, la Norvège, l�
 - h) les décisions relatives à la compilation de statistiques sur les travaux du système central d’Eurodac, en vertu de l’art. 12, par. 1, point x), du règlement (UE) n<sup>o</sup> 1077/2011;
 - i) les décisions relatives à la publication de statistiques concernant l’EES, en vertu de l’art. 12, par. 1, point x *bis*), du règlement (UE) n<sup>o</sup> 1077/2011;
 - j) les décisions relatives à la publication annuelle de la liste des autorités compétentes autorisées à consulter directement les données introduites dans le SIS II, en vertu de l’art. 12, par. 1, point y), du règlement (UE) n<sup>o</sup> 1077/2011;
-- k) les décisions relatives à la publication annuelle de la liste des unités au titre de l’art. 27, par. 2, du règlement (UE) n<sup>o</sup> 603/2013 du Parlement européen et du Conseil[^9], en vertu de l’art. 12, par. 1, point z), du règlement (UE) n<sup>o</sup> 1077/2011;
+- k) les décisions relatives à la publication annuelle de la liste des unités au titre de l’art. 27, par. 2, du règlement (UE) n<sup>o</sup> 603/2013 du Parlement européen et du Conseil[^10], en vertu de l’art. 12, par. 1, point z), du règlement (UE) n<sup>o</sup> 1077/2011;
 - l) les décisions relatives à la liste des autorités compétentes au titre de l’art. 65, par. 2, du règlement (UE) 2017/2226, en vertu de l’art. 12, par. 1, point z *bis*), du règlement (UE) n<sup>o</sup> 1077/2011;
 - m) les décisions relatives aux rapports sur le fonctionnement technique d’autres systèmes d’information à grande échelle dont l’agence a été chargée par un nouvel acte législatif ou une nouvelle mesure qui constitue un développement des dispositions de l’acquis de Schengen au sens de l’accord sur l’association de l’Islande et de la Norvège à Schengen, de l’accord sur l’association de la Suisse à Schengen et du protocole sur l’association du Liechtenstein à Schengen, ou par un nouvel acte législatif ou une mesure au sens de l’accord sur l’association de l’Islande et de la Norvège à Dublin/Eurodac, de l’accord sur l’association de la Suisse à Dublin/Eurodac et du protocole sur l’association du Liechtenstein à Dublin/Eurodac;
 - n) les décisions relatives à la publication de statistiques concernant d’autres systèmes d’information à grande échelle dont l’agence a été chargée par un nouvel acte législatif ou une nouvelle mesure qui constitue un développement des dispositions de l’acquis de Schengen au sens de l’accord sur l’association de l’Islande et de la Norvège à Schengen, de l’accord sur l’association de la Suisse à Schengen et du protocole sur l’association du Liechtenstein à Schengen, ou par un nouvel acte législatif ou une mesure au sens de l’accord sur l’association de l’Islande et de la Norvège à Dublin/Eurodac, de l’accord sur l’association de la Suisse à Dublin/Eurodac et du protocole sur l’association du Liechtenstein à Dublin/Eurodac;
@@ -215,7 +215,7 @@ Annexe I
   - 1.5. Dans l’hypothèse où l’agence se voit chargée d’autres systèmes d’information à grande échelle auxquels les pays associés ne participent pas, le calcul relatif à la contribution des pays associés aux titres 1 et 2 est révisé en conséquence.
 - 2. La contribution financière est versée en euros.
 - 3. Chaque pays associé verse sa contribution financière au plus tard 45 jours après avoir reçu la note de débit. Tout retard dans le versement de la contribution donne lieu au paiement d’intérêts de retard sur le montant restant dû à la date d’échéance. Le taux d’intérêt correspond au taux appliqué par la Banque centrale européenne à ses principales opérations de refinancement le premier jour civil du mois de l’échéance, tel que publié dans la série C du *Journal officiel de l’Union européenne*, majoré de 3,5 points de pourcentage.
-- 4. La participation financière de chaque pays associé est adaptée conformément à la présente annexe en cas de modification de la contribution financière de l’Union européenne inscrite au budget général de l’Union européenne, conformément à l’art. 44 du règlement (UE, Euratom) 2018/1046 du Parlement européen et du Conseil[^10].
+- 4. La participation financière de chaque pays associé est adaptée conformément à la présente annexe en cas de modification de la contribution financière de l’Union européenne inscrite au budget général de l’Union européenne, conformément à l’art. 44 du règlement (UE, Euratom) 2018/1046 du Parlement européen et du Conseil[^11].
 
 Annexe II
 
@@ -237,7 +237,7 @@ Annexe II
 - La correspondance officielle et les autres communications officielles de l’agence ne peuvent être censurées.
 - 6. Les représentants des États membres de l’Union et ceux de la Norvège, de l’Islande, de la Suisse et du Liechtenstein participant aux travaux de l’agence ainsi que leurs conseillers et experts techniques jouissent, pendant l’exercice de leurs fonctions et au cours de leurs voyages à destination ou en provenance du lieu de la réunion, des privilèges, immunités ou facilités d’usage.
 - 7.
-  Sur le territoire de la Norvège, de l’Islande, de la Suisse et du Liechtenstein et quelle que soit leur nationalité, les membres du personnel de l’agence au sens de l’art. 1<sup>er</sup> du règlement (Euratom, CECA, CEE) n<sup>o</sup> 549/69 du Conseil[^11]:
+  Sur le territoire de la Norvège, de l’Islande, de la Suisse et du Liechtenstein et quelle que soit leur nationalité, les membres du personnel de l’agence au sens de l’art. 1<sup>er</sup> du règlement (Euratom, CECA, CEE) n<sup>o</sup> 549/69 du Conseil[^12]:
   - a) jouissent de l’immunité de juridiction pour les actes accomplis par eux, y compris leurs paroles et écrits, en leur qualité officielle, sous réserve de l’application des dispositions des traités relatives, d’une part, aux règles de la responsabilité des fonctionnaires et des agents envers l’Union et, d’autre part, à la compétence de la Cour de justice de l’Union européenne pour statuer sur les litiges entre l’agence et les membres de son personnel. Ils continueront à bénéficier de cette immunité après la cessation de leurs fonctions;
   - b) jouissent, en ce qui concerne les réglementations monétaires ou de change, des facilités reconnues par l’usage aux fonctionnaires des organisations internationales.
 - 8. Dans les conditions et suivant la procédure fixée par le Parlement européen et le Conseil, les membres du personnel de l’agence sont soumis au profit de l’Union à un impôt sur les traitements, salaires et émoluments versés par elle.
@@ -306,7 +306,7 @@ L’agence et la Commission européenne communiquent directement avec toutes les
 
 ###### Art. 2 Audits
 
-<sup>(1)</sup> Conformément au règlement (UE, Euratom) 2018/1046, au règlement délégué (UE) n<sup>o</sup> 1271/2013 de la Commission[^12], ainsi qu’aux autres réglementations auxquelles se réfère le présent arrangement, les contrats ou conventions conclus ainsi que les décisions prises avec des bénéficiaires établis en Suisse peuvent prévoir que des audits scientifiques, financiers, technologiques ou autres peuvent être effectués à tout moment auprès d’eux et de leurs sous‑traitants par des agents de l’agence et de la Commission européenne ou par d’autres personnes mandatées par l’agence et la Commission européenne.
+<sup>(1)</sup> Conformément au règlement (UE, Euratom) 2018/1046, au règlement délégué (UE) n<sup>o</sup> 1271/2013 de la Commission[^13], ainsi qu’aux autres réglementations auxquelles se réfère le présent arrangement, les contrats ou conventions conclus ainsi que les décisions prises avec des bénéficiaires établis en Suisse peuvent prévoir que des audits scientifiques, financiers, technologiques ou autres peuvent être effectués à tout moment auprès d’eux et de leurs sous‑traitants par des agents de l’agence et de la Commission européenne ou par d’autres personnes mandatées par l’agence et la Commission européenne.
 
 <sup>(2)</sup> Les agents de l’agence et de la Commission européenne ainsi que les autres personnes mandatées par celles-ci ont un accès approprié aux sites, travaux et documents, ainsi qu’à toutes les informations nécessaires, y compris sous format électronique, pour mener à bien ces audits. Ce droit d’accès figure expressément dans les contrats ou conventions conclus en application des instruments auxquels se réfère le présent arrangement.
 
@@ -318,7 +318,7 @@ L’agence et la Commission européenne communiquent directement avec toutes les
 
 ###### Art. 3 Contrôles sur place
 
-<sup>(1)</sup> Dans le cadre du présent arrangement, la Commission européenne (OLAF) peut mener des enquêtes, y compris des contrôles et des vérifications sur place, sur le territoire de la Suisse, conformément aux conditions et modalités du règlement (Euratom, CE) n<sup>o</sup> 2185/96 du Conseil[^13] et du règlement (UE, Euratom) n<sup>o</sup> 883/2013 du Parlement européen et du Conseil[^14] en vue d’établir s’il y a eu fraude, corruption ou toute autre activité illégale portant atteinte aux intérêts financiers de l’Union européenne.
+<sup>(1)</sup> Dans le cadre du présent arrangement, la Commission européenne (OLAF) peut mener des enquêtes, y compris des contrôles et des vérifications sur place, sur le territoire de la Suisse, conformément aux conditions et modalités du règlement (Euratom, CE) n<sup>o</sup> 2185/96 du Conseil[^14] et du règlement (UE, Euratom) n<sup>o</sup> 883/2013 du Parlement européen et du Conseil[^15] en vue d’établir s’il y a eu fraude, corruption ou toute autre activité illégale portant atteinte aux intérêts financiers de l’Union européenne.
 
 <sup>(2)</sup> Les contrôles et vérifications sur place sont préparés et conduits par l’OLAF en coopération étroite avec le Contrôle fédéral des finances suisse ou avec les autres autorités suisses compétentes désignées par le Contrôle fédéral des finances suisse, qui sont informés en temps utile de l’objet, du but et de la base juridique des contrôles et vérifications, de manière à pouvoir apporter toute l’aide nécessaire. À cet effet, les agents des autorités suisses compétentes peuvent participer aux contrôles et vérifications sur place.
 
@@ -342,7 +342,7 @@ Ces informations ne peuvent ni être communiquées à des personnes autres que c
 
 ###### Art. 6 Mesures et sanctions administratives
 
-Sans préjudice de l’application du droit pénal suisse, des mesures et des sanctions administratives peuvent être imposées par l’agence ou par la Commission européenne conformément au règlement (UE, Euratom) 2018/1046, au règlement délégué (UE) n<sup>o</sup> 1271/2013 et au règlement (CE, Euratom) n<sup>o</sup> 2988/95 du Conseil[^15].
+Sans préjudice de l’application du droit pénal suisse, des mesures et des sanctions administratives peuvent être imposées par l’agence ou par la Commission européenne conformément au règlement (UE, Euratom) 2018/1046, au règlement délégué (UE) n<sup>o</sup> 1271/2013 et au règlement (CE, Euratom) n<sup>o</sup> 2988/95 du Conseil[^16].
 
 ###### Art. 7 Recouvrement et exécution
 
@@ -402,27 +402,30 @@ Les décisions de l’agence ou de la Commission européenne, prises dans le cad
 
 Les arrêts de la Cour de justice de l’Union européenne rendus en vertu d’une clause compromissoire ont force exécutoire sous les mêmes conditions.
 
-Champ d’application le 18 février 2020
+Champ d’application le 16 novembre 2022
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Islande | 7 novembre | 2022 | 1<sup>er</sup> décembre | 2022 |
 | Liechtenstein | 7 février | 2020 | 1<sup>er</sup> mars | 2020 |
-| Norvège | 16 décembre | 2019 | 1<sup>er</sup> janvier | 2020 |
+| Norvège* | 16 décembre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Suisse | 11 février | 2020 | 1<sup>er</sup> mars | 2020 |
 | Union européenne | 21 mai | 2019 | 1<sup>er</sup> janvier | 2020 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à l’adresse du site Internet du Conseil de l’Union européenne: https://www.consilium.europa.eu/fr/documents-publications/treaties-agreements/agreement/?id=2018049&DocLanguage=en ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
 
 [^1]: RO 2020 737
-[^2]: JO L 176 du 10.7.1999, p. 36.
-[^3]: JO L 93 du 3.4.2001, p. 40.
-[^4]: RS 0.362.31
-[^5]: RS 0.142.392.68
-[^6]: RS 0.362.311
-[^7]: RS 0.142.395.141
-[^8]: Règlement (UE) no 1077/2011 du Parlement européen et du Conseil du 25 octobre 2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (JO L 286 du 1.11.2011, p. 1), tel que modifié en dernier lieu par le règlement (UE) 2017/2226 du Parlement européen et du Conseil du 30 novembre 2017 portant création d’un système d’entrée/de sortie (EES) pour enregistrer les données relatives aux entrées, aux sorties et aux refus d’entrée concernant les ressortissants de pays tiers qui franchissent les frontières extérieures des États membres et portant détermination des conditions d’accès à l’EES à des fins répressives, et modifiant la convention d’application de l’accord de Schengen et les règlements (CE) no 767/2008 et (UE) no 1077/2011 (JO L 327 du 9.12.2017, p. 20).
-[^9]: Règlement (UE) no 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de l’application efficace du règlement (UE) no 604/2013 établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des États membres par un ressortissant de pays tiers ou un apatride et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des États membres et Europol à des fins répressives, et modifiant le règlement (UE) no 1077/2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (JO L 180 du 29.6.2013, p. 1).
-[^10]: Règlement (UE, Euratom) 2018/1046 du Parlement européen et du Conseil du 18 juillet 2018 relatif aux règles financières applicables au budget général de l’Union, modifiant les règlements (UE) no 1296/2013, (UE) no 1301/2013, (UE) no 1303/2013, (UE) no 1304/2013, (UE) no 1309/2013, (UE) no 1316/2013, (UE) no 223/2014, (UE) no 283/2014 et la décision no 541/2014/UE, et abrogeant le règlement (UE, Euratom) no 966/2012 (JO L 193 du 30.7.2018, p. 1).
-[^11]: Règlement (Euratom, CECA, CEE) no 549/69 du Conseil du 25 mars 1969 déterminant les catégories des fonctionnaires et agents des Communautés européennes auxquelles s’appliquent les dispositions des art. 12, 13, deuxième alinéa, et 14 du protocole sur les privilèges et immunités des Communautés (JO L 74 du 27.3.1969, p. 1), tel que modifié en dernier lieu par le règlement (CE) no 371/2009 du Conseil du 27 novembre 2008 (JO L 121 du 15.5.2009, p. 1).
-[^12]: Règlement délégué (UE) no 1271/2013 de la Commission du 30 septembre 2013 portant règlement financier-cadre des organismes visés à l’art. 208 du règlement (UE, Euratom) no 966/2012 du Parlement européen et du Conseil (JO L 328 du 7.12.2013, p. 42).
-[^13]: Règlement (Euratom, CE) no 2185/96 du Conseil du 11 novembre 1996 relatif aux contrôles et vérifications sur place effectués par la Commission pour la protection des intérêts financiers des Communautés européennes contre les fraudes et autres irrégularités (JO L 292 du 15.11.1996, p. 2).
-[^14]: Règlement (UE, Euratom) no 883/2013 du Parlement européen et du Conseil du 11 septembre 2013 relatif aux enquêtes effectuées par l’Office européen de lutte antifraude (OLAF) et abrogeant le règlement (CE) no 1073/1999 du Parlement européen et du Conseil et le règlement (Euratom) no 1074/1999 du Conseil (JO L 248 du 18.9.2013, p. 1).
-[^15]: Règlement (CE, Euratom) no 2988/95 du Conseil du 18 décembre 1995 relatif à la protection des intérêts financiers des Communautés européennes (JO L 312 du 23.12.1995, p. 1).
+[^2]: Erratum du 16 nov. 2022 (RO 2022 680).
+[^3]: JO L 176 du 10.7.1999, p. 36.
+[^4]: JO L 93 du 3.4.2001, p. 40.
+[^5]: RS 0.362.31
+[^6]: RS 0.142.392.68
+[^7]: RS 0.362.311
+[^8]: RS 0.142.395.141
+[^9]: Règlement (UE) no 1077/2011 du Parlement européen et du Conseil du 25 octobre 2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (JO L 286 du 1.11.2011, p. 1), tel que modifié en dernier lieu par le règlement (UE) 2017/2226 du Parlement européen et du Conseil du 30 novembre 2017 portant création d’un système d’entrée/de sortie (EES) pour enregistrer les données relatives aux entrées, aux sorties et aux refus d’entrée concernant les ressortissants de pays tiers qui franchissent les frontières extérieures des États membres et portant détermination des conditions d’accès à l’EES à des fins répressives, et modifiant la convention d’application de l’accord de Schengen et les règlements (CE) no 767/2008 et (UE) no 1077/2011 (JO L 327 du 9.12.2017, p. 20).
+[^10]: Règlement (UE) no 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de l’application efficace du règlement (UE) no 604/2013 établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des États membres par un ressortissant de pays tiers ou un apatride et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des États membres et Europol à des fins répressives, et modifiant le règlement (UE) no 1077/2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (JO L 180 du 29.6.2013, p. 1).
+[^11]: Règlement (UE, Euratom) 2018/1046 du Parlement européen et du Conseil du 18 juillet 2018 relatif aux règles financières applicables au budget général de l’Union, modifiant les règlements (UE) no 1296/2013, (UE) no 1301/2013, (UE) no 1303/2013, (UE) no 1304/2013, (UE) no 1309/2013, (UE) no 1316/2013, (UE) no 223/2014, (UE) no 283/2014 et la décision no 541/2014/UE, et abrogeant le règlement (UE, Euratom) no 966/2012 (JO L 193 du 30.7.2018, p. 1).
+[^12]: Règlement (Euratom, CECA, CEE) no 549/69 du Conseil du 25 mars 1969 déterminant les catégories des fonctionnaires et agents des Communautés européennes auxquelles s’appliquent les dispositions des art. 12, 13, deuxième alinéa, et 14 du protocole sur les privilèges et immunités des Communautés (JO L 74 du 27.3.1969, p. 1), tel que modifié en dernier lieu par le règlement (CE) no 371/2009 du Conseil du 27 novembre 2008 (JO L 121 du 15.5.2009, p. 1).
+[^13]: Règlement délégué (UE) no 1271/2013 de la Commission du 30 septembre 2013 portant règlement financier-cadre des organismes visés à l’art. 208 du règlement (UE, Euratom) no 966/2012 du Parlement européen et du Conseil (JO L 328 du 7.12.2013, p. 42).
+[^14]: Règlement (Euratom, CE) no 2185/96 du Conseil du 11 novembre 1996 relatif aux contrôles et vérifications sur place effectués par la Commission pour la protection des intérêts financiers des Communautés européennes contre les fraudes et autres irrégularités (JO L 292 du 15.11.1996, p. 2).
+[^15]: Règlement (UE, Euratom) no 883/2013 du Parlement européen et du Conseil du 11 septembre 2013 relatif aux enquêtes effectuées par l’Office européen de lutte antifraude (OLAF) et abrogeant le règlement (CE) no 1073/1999 du Parlement européen et du Conseil et le règlement (Euratom) no 1074/1999 du Conseil (JO L 248 du 18.9.2013, p. 1).
+[^16]: Règlement (CE, Euratom) no 2988/95 du Conseil du 18 décembre 1995 relatif à la protection des intérêts financiers des Communautés européennes (JO L 312 du 23.12.1995, p. 1).

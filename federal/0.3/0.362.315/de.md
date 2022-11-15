@@ -4,8 +4,8 @@ sr: "0.362.315"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/138"
 title: "Vereinbarung vom 8. November 2018 zwischen der Europäischen Union einerseits und dem Königreich Norwegen, der Republik Island, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein andererseits zur Beteiligung dieser Staaten an der Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, der Sicherheit und des Rechts"
 lang: "de"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/138/20200301/de/xml/fedlex-data-admin-ch-eli-cc-2020-138-20200301-de-xml-1.xml"
+version: "2022-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/138/20221116/de/xml/fedlex-data-admin-ch-eli-cc-2020-138-20221116-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,13 @@ AS **2020** 739; BBl **2019** 2119
 
 Vereinbarung<br>zwischen der Europäischen Union einerseits und <br>dem Königreich Norwegen, der Republik Island, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein andererseits <br>zur Beteiligung dieser Staaten an der Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, <br>der Sicherheit und des Rechts
 
-Abgeschlossen in Brüssel am 8. November 2018<br>Von der Bundesversammlung genehmigt am 27. September 2019[^1]
+Abgeschlossen in Brüssel am 8. November 2018 <br>Von der Bundesversammlung genehmigt am 27. September 2019[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2020
 
 In Kraft getreten für die Schweiz am 1. März 2020
 
-(Stand am 1. März 2020)
+(Stand am 16. November 2022)
 
 Die Europäische Union einerseits und<br>das Königreich Norwegen, <br>im Folgenden «Norwegen»,<br>die Republik Island, <br>im Folgenden «Island»,<br>die Schweizerische Eidgenossenschaft, <br>im Folgenden «Schweiz» und<br>Das Fürstentum Liechtenstein, <br>im Folgenden «Liechtenstein», andererseits,
 
@@ -401,16 +401,18 @@ Die Entscheidungen, die die Agentur oder die Europäische Kommission innerhalb d
 
 Die Urteile, die der Gerichtshof der Europäischen Union aufgrund einer Schiedsklausel fällt, sind unter den gleichen Bedingungen vollstreckbare Titel.
 
-Geltungsbereich am 18. Februar 2020
+Geltungsbereich am 16. November 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Europäische Union | 21. Mai | 2019 | 1. Januar | 2020 |
+| Island | 7. November | 2022 | 1. Dezember | 2022 |
 | Liechtenstein | 7. Februar | 2020 | 1. März | 2020 |
-| Norwegen | 16. Dezember | 2019 | 1. Januar | 2020 |
+| Norwegen* | 16. Dezember | 2019 | 1. Januar | 2020 |
 | Schweiz | 11. Februar | 2020 | 1. März | 2020 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die Texte können auf der Internetseite des Rates der Europäischen Union https://www.consilium.europa.eu/de/documents-publications/treaties-agreements/ agreement/?id=2018049&DocLanguage=en eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
 
-[^1]: AS 2020 737
+[^1]: AS 2020 737. Die Berichtigung vom 16. Nov. 2022 betrifft nur den französischen Text (AS 2022 680).
 [^2]: ABl. L 176 vom 10.7.1999, S. 36.
 [^3]: ABl. L 93 vom 3.4.2001, S. 40.
 [^4]: SR 0.362.31

@@ -4,8 +4,8 @@ sr: "0.362.315"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/138"
 title: "Accordo dell'8 novembre 2018 tra l'Unione europea, da una parte, e il Regno di Norvegia, la Repubblica d'Islanda, la Confederazione svizzera e il Principato del Liechtenstein, dall'altra, sulla partecipazione di tali Stati all'Agenzia europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia"
 lang: "it"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/138/20200301/it/xml/fedlex-data-admin-ch-eli-cc-2020-138-20200301-it-xml-1.xml"
+version: "2022-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/138/20221116/it/xml/fedlex-data-admin-ch-eli-cc-2020-138-20221116-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ format: "akn"
 
 Accordo <br>tra l’Unione europea, da una parte, e il Regno di Norvegia,<br>la Repubblica d’Islanda, la Confederazione svizzera e<br>il Principato del Liechtenstein, dall’altra, sulla partecipazione<br>di tali Stati all’Agenzia europea per la gestione operativa<br>dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia
 
-Concluso a Bruxelles l’8 novembre 2018
+Concluso a Bruxelles l’8 novembre 2018<br>Approvato dall’Assemblea federale il 27 settembre 2019[^1]<br>Strumento di ratifica svizzero depositato l’11 febbraio 2020<br>Entrato in vigore per la Svizzera il 1° marzo 2020
 
-Approvato dall’Assemblea federale il 27 settembre 2019[^1]
-
-Strumento di ratifica svizzero depositato l’11 febbraio 2020
-
-Entrato in vigore per la Svizzera il 1° marzo 2020
-
-(Stato 1° marzo 2020)
+(Stato 16 novembre 2022)
 
 L’Unione europea, da una parte, e<br>il Regno di Norvegia, <br>di seguito denominato «Norvegia»,<br>la Repubblica d’Islanda,<br>di seguito denominata «Islanda»,<br>la Confederazione svizzera,<br>di seguito denominata «Svizzera», e<br>il Principato del Liechtenstein,
 
@@ -405,16 +399,18 @@ Le decisioni adottate dall’Agenzia o dalla Commissione europea in applicazione
 
 Le sentenze della Corte di giustizia dell’Unione europea pronunciate in virtù di una clausola compromissoria hanno forza esecutiva alle stesse condizioni.
 
-Campo d’applicazione il 18 febbraio 2020
+Campo d’applicazione il 16 novembre 2022
 
 | Stati parte | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Unione europea | 21 maggio | 2019 | 1° gennaio | 2020 |
+| Islanda | 7 novembre | 2022 | 1° dicembre | 2022 |
 | Liechtenstein | 7 febbraio | 2020 | 1° marzo | 2020 |
-| Norvegia | 16 dicembre | 2019 | 1° gennaio | 2020 |
+| Norvegia* | 16 dicembre | 2019 | 1° gennaio | 2020 |
 | Svizzera | 11 febbraio | 2020 | 1° marzo | 2020 |
+| Unione europea | 21 maggio | 2019 | 1° gennaio | 2020 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo può essere consultato sul sito Internet del Consiglio dell’Unione Europea https://www.consilium.europa.eu/it/documents-publications/treaties-agreements/<br>agreement/?id=2018049&DocLanguage=en oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
-[^1]: RU 2020 737
+[^1]: RU 2020 737. La correzione del 16 nov. 2022 concerne soltanto il testo francese (RU 2022 680).
 [^2]: GU L 176 del 10.7.1999, pag. 36.
 [^3]: GU L 93 del 3.4.2001, pag. 40.
 [^4]: RS 0.362.31
