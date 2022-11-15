@@ -1,396 +1,311 @@
 ---
 jurisdiction: "VS"
 number: "725.100"
-title: "Beschluss betreffend die Deklassierung und Klassierung von Strassen"
+title: "Beschluss über die Deklassierung und Klassierung von Strassen"
 lang: "de"
-version: "1999-07-02"
-source: "https://www.lexfind.ch/tolv/189039/de"
+version: "2022-11-16"
+source: "https://lex.vs.ch/api/fr/texts_of_law/725.100/versions/3100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19283"
-format: "pdf"
+format: "lexwork"
 ---
 
 725.100
 
-Beschluss
-betreffend die Deklassierung und Klassierung
-von Strassen
-vom 19.05.1999 (Stand 02.07.1999)
+Beschluss<br>über die Deklassierung und Klassierung von Strassen \*
+
+vom 19.05.1999 (Stand 16.11.2022)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen den Artikel 31 Absatz 3 Buchstabe b der Kantonsverfassung;
-eingesehen die Artikel 5, 17, 18, 19, 25 und 103 des Strassengesetzes vom
-3. September 1965 (StrG);
-auf Antrag des Staatsrates,
+
+eingesehen die Artikel 31 Absatz 3 Buchstabe b und 37 fortfolgende der Kantonsverfassung;
+
+eingesehen das Strassengesetz vom 3. September 1965 (StrG);
+
+auf Antrag des Staatsrates, \*
+
 beschliesst:
 
-1 Deklassierung von Kantonsstrassen
-Art. 1
-1
+# 1 Deklassierung von Kantonsstrassen
 
-Kreis 2
+## 1.1 Stand ab dem 02.07.1999 \*
 
-Zu Gemeindestrassen werden deklassiert:
+###### Art. 1 Kreis 2
 
-a)
-b)
-c)
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-die Strasse "Leukerbad innerorts" (Strada Nr. 30) vom Richtpunkt 200
-bis 211 auf Gebiet der Gemeinde Leukerbad;
-die Strasse "Leuk-Stadt innerorts" (Strada Nr. 720) vom Richtpunkt 0
-bis 11 auf Gebiet der Gemeinde Leuk-Stadt;
-die Strasse "Susten-Pletschen" (Strada Nr. 36) vom Richtpunkt 0 bis
-18 auf Gebiet der Gemeinde Leuk-Stadt.
+- a) die Strasse "Leukerbad innerorts" (Strada Nr. 30) vom Richtpunkt 200 bis 211 auf Gebiet der Gemeinde Leukerbad;
+- b) die Strasse "Leuk-Stadt innerorts" (Strada Nr. 720) vom Richtpunkt 0 bis 11 auf Gebiet der Gemeinde Leuk-Stadt;
+- c) die Strasse "Susten-Pletschen" (Strada Nr. 36) vom Richtpunkt 0 bis 18 auf Gebiet der Gemeinde Leuk-Stadt.
 
-Zu kantonalen Nebenstrassen mit funktionellen Verkehrsbeschränkungen
-werden eingereiht:
-2
+<sup>2</sup> Zu kantonalen Nebenstrassen mit funktionellen Verkehrsbeschränkungen werden eingereiht:
 
-a)
-b)
+- a) die Strasse "Steg-Mittal" (Strada Nr. 719) vom Richtpunkt 0 bis 39 auf Gebiet der Gemeinden Gampel und Steg;
+- b) die Strasse "Varen-Rumeling" (Strada Nr. 705) vom Richtpunkt 0 bis 29 auf Gebiet der Gemeinden Varen, Inden und Leuk.
 
-die Strasse "Steg-Mittal" (Strada Nr. 719) vom Richtpunkt 0 bis 39 auf
-Gebiet der Gemeinden Gampel und Steg;
-die Strasse "Varen-Rumeling" (Strada Nr. 705) vom Richtpunkt 0 bis
-29 auf Gebiet der Gemeinden Varen, Inden und Leuk.
+###### Art. 2 Kreis 7
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-1
+- a) die "alte Landstrasse Gamsen" auf Gebiet der Gemeinde Brig-Glis;
+- b) die "alte Furkastrasse" innerorts Brig auf Gebiet der Gemeinde Brig-Glis;
+- c) \* …
+- d) die "Hauptstrasse A 19, Fiesch innerorts" (Strada Nr. A 19) vom Richtpunkt 190 + 250 bis 190 + 830 auf Gebiet der Gemeinde Fiesch.
 
-725.100
-Art. 2
-1
+<sup>2</sup> Zu einer Bergnebenstrasse wird deklassiert: "die Hauptstrasse A19 im Ortsinnern von Fiesch" (Strada Nr. A19) vom Richtpunkt 180 + 500 bis 190 + 250 auf Gebiet der Gemeinde Fiesch.
 
-Kreis 7
+<sup>3</sup> Gemeindestrasse bleibt der Abschnitt der "neuen Furkastrasse" vom Bezugspunkt 20 + 050 bis zum Bezugspunkt 38 + 0 auf dem Gebiet der Gemeinde Naters. \*
 
-Zu Gemeindestrassen werden deklassiert:
+###### Art. 3 Kreis 8 (Simplon)
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-die "alte Landstrasse Gamsen" auf Gebiet der Gemeinde Brig-Glis;
-die "alte Furkastrasse" innerorts Brig auf Gebiet der Gemeinde BrigGlis;
-die "neue Furkastrasse" (Strada Nr. 1015) vom Richtpunkt 10 + 600
-bis 38 auf Gebiet der Gemeinde Naters;
-die "Hauptstrasse A 19, Fiesch innerorts" (Strada Nr. A 19) vom Richtpunkt 190 + 250 bis 190 + 830 auf Gebiet der Gemeinde Fiesch.
+- a) die "Bachstrasse" (Strada Nr. 902) vom Richtpunkt 0 bis 22 auf Gebiet der Gemeinden Brig-Glis und Ried-Brig;
+- b) die Strasse "Ried-Brig-Brei" (Strada Nr. 904) vom Richtpunkt 0 bis 13 auf Gebiet der Gemeinde Ried-Brig;
+- c) die Strasse "Glis-Napoleonsbrücke" (Strada Nr. 900) vom Richtpunkt 0 bis 15 auf Gebiet der Gemeinde Brig-Glis;
+- d) die Strasse "Napoleon-Holzji" (Strada Nr. 901) vom Richtpunkt 0 bis 8 auf Gebiet der Gemeinde Brig-Glis.
 
-Zu einer Bergnebenstrasse wird deklassiert: "die Hauptstrasse A19 im
-Ortsinnern von Fiesch" (Strada Nr. A19) vom Richtpunkt 180 + 500 bis 190
-+ 250 auf Gebiet der Gemeinde Fiesch.
-2
+<sup>2</sup> Zu einer kantonalen Nebenstrasse im Gebirge mit funktioneller Verkehrsbeschränkung wird deklassiert: die Hauptstrasse im Gebirge "Brig-Luftseilbahn Rosswald - N9 S" (Strada Nr. 8), genannt "Riederwaldstrasse", vom Richtpunkt 50 bis 79 auf Gebiet der Gemeinde Ried-Brig.
 
-Art. 3
-1
+<sup>3</sup> Die Hauptstrasse im Gebirge "Brig-Luftseilbahn Rosswald N9 S" (Strada Nr. 8), genannt "alte Ganterstrasse" auf Gebiet der Gemeinde Ried-Brig wird vom Richtpunkt 100 bis 117 deklassiert mit anschliessendem Entwidmungs- und Löschungsverfahren gemäss Strassengesetz.
 
-Kreis 8 (Simplon)
+###### Art. 4 Kreis 3
 
-Zu Gemeindestrassen werden deklassiert:
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-a)
-b)
-c)
-d)
+- a) die Strasse "Réchy innerorts" (Strada Nr. 49) vom Richtpunkt 0 bis 10 + 750 auf Gebiet der Gemeinde Chalais;
+- b) die Strasse "Pramagnon-Grône" (Strada Nr. 607) vom Richtpunkt 0 bis 10 + 300 auf Gebiet der Gemeinde Grône;
+- c) die Strasse "Transit Nord in Montana/Vermala" (Strada Nr. 45) vom Richtpunkt 130 + 200 bis 130 + 700 auf Gebiet der Gemeinde Randogne;
+- d) die Strasse "Chalais-Noës" (Strada Nr. 49) vom Richtpunkt 20 + 300 bis 39 auf Gebiet der Gemeinde Siders;
+- e) die Strasse "Granges-Village-Granges Gare" (Strada Nr. 51) vom Richtpunkt 0 + 300 bis "Granges-Bahnhof" auf Gebiet der Gemeinde Siders;
+- f) die Strasse "Glarey-Rhonebrücke-Pfynwald" (Strada Nr. 609) vom Richtpunkt 0 bis 12 auf Gebiet der Gemeinde Siders.
 
-die "Bachstrasse" (Strada Nr. 902) vom Richtpunkt 0 bis 22 auf Gebiet der Gemeinden Brig-Glis und Ried-Brig;
-die Strasse "Ried-Brig-Brei" (Strada Nr. 904) vom Richtpunkt 0 bis 13
-auf Gebiet der Gemeinde Ried-Brig;
-die Strasse "Glis-Napoleonsbrücke" (Strada Nr. 900) vom Richtpunkt
-0 bis 15 auf Gebiet der Gemeinde Brig-Glis;
-die Strasse "Napoleon-Holzji" (Strada Nr. 901) vom Richtpunkt 0 bis 8
-auf Gebiet der Gemeinde Brig-Glis.
+<sup>2</sup> Zu einer Bergnebenstrasse (Strada Nr. 43) wird deklassiert: die Talhauptstrasse "Réchy-Chalais" (Strada Nr. 49) vom Richtpunkt 10 + 750 bis 20 + 300 auf Gebiet der Gemeinde Chalais.
 
-Zu einer kantonalen Nebenstrasse im Gebirge mit funktioneller Verkehrsbeschränkung wird deklassiert: die Hauptstrasse im Gebirge "Brig-Luftseilbahn Rosswald - N9 S" (Strada Nr. 8), genannt "Riederwaldstrasse", vom
-Richtpunkt 50 bis 79 auf Gebiet der Gemeinde Ried-Brig.
-2
+###### Art. 5 Kreis 4
 
-Die Hauptstrasse im Gebirge "Brig-Luftseilbahn Rosswald N9 S" (Strada
-Nr. 8), genannt "alte Ganterstrasse" auf Gebiet der Gemeinde Ried-Brig
-wird vom Richtpunkt 100 bis 117 deklassiert mit anschliessendem Entwidmungs- und Löschungsverfahren gemäss Strassengesetz.
-3
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-Art. 4
-1
+- a) die Strasse "Ardon-Isières" (Strada Nr. 216) vom Richtpunkt 0 bis 25 auf Gebiet der Gemeinde Ardon;
+- b) die Strasse "Clèbes-Verrey" (Strada Nr. 522) vom Richtpunkt 10 + 50 bis 22 auf Gebiet der Gemeinde Nendaz;
+- c) die Strasse "Kreuzung Boléro-Anschluss an die Nord- Umfahrung von Bramois" (Strada Nr. 536) vom Richtpunkt 10 + 500 bis 49 auf Gebiet der Gemeinde Sitten. Die Deklassierung vom Richtpunkt 24 bis 49 wird erst bei der Inbetriebnahme der Umfahrung Bramois-St. Martin, auf Gebiet der Gemeinde Sitten, wirksam.
 
-Zu Gemeindestrassen werden deklassiert:
+###### Art. 6 Kreis 5
 
-a)
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-2
+- a) die alte Strasse "Merdenson-Glarier" vom Richtpunkt 20 + 350 bis 40 + 570 der Strasse Nr. 94 auf Gebiet der Gemeinden Vollèges und Bagnes;
+- b) die Strasse "Martigny-Bourg innerorts" vom Richtpunkt 10 + 860 bis 20 + 430 der Strasse Nr. 409 auf Gebiet der Gemeinde Martigny;
+- c) die alte Simplonstrasse, d.h. die Strasse "La Bâtiaz innerorts" (Strada Nr. 436) vom Richtpunkt 0 bis 5 und die Strasse "Pont de la Bâtiaz-Giratoire de la Moya" auf Gebiet der Gemeinde Martigny;
+- d) die Strasse Martigny-Martigny-Croix, d.h. die Teilstrecke "Bahnhof-strasse - ab der Kreuzung Léman/Bahnhof - Durchquerung des "Place Centrale" - Avenue du Grand-St. Bernard bis zur Kreuzung von Pré-de-Foire" (Strada Nr. 409) vom Richtpunkt 2 bis 10 + 860 auf Gebiet der Gemeinde Martigny;
+- e) die alte Strasse zum Grossen St-Bernhard "Pont des Vaux - La Duay" vom Richtpunkt 160 + 520 bis 180 + 270 der Strasse A21 auf Gebiet der Gemeinden Sembrancher und Orsières.
 
-Kreis 3
+###### Art. 7 Kreis 6
 
-die Strasse "Réchy innerorts" (Strada Nr. 49) vom Richtpunkt 0 bis 10
-+ 750 auf Gebiet der Gemeinde Chalais;
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-725.100
-b)
-c)
-
-d)
-e)
-
-f)
-
-die Strasse "Pramagnon-Grône" (Strada Nr. 607) vom Richtpunkt 0
-bis 10 + 300 auf Gebiet der Gemeinde Grône;
-die Strasse "Transit Nord in Montana/Vermala" (Strada Nr. 45) vom
-Richtpunkt 130 + 200 bis 130 + 700 auf Gebiet der Gemeinde Randogne;
-die Strasse "Chalais-Noës" (Strada Nr. 49) vom Richtpunkt 20 + 300
-bis 39 auf Gebiet der Gemeinde Siders;
-die Strasse "Granges-Village-Granges Gare" (Strada Nr. 51) vom
-Richtpunkt 0 + 300 bis "Granges-Bahnhof" auf Gebiet der Gemeinde
-Siders;
-die Strasse "Glarey-Rhonebrücke-Pfynwald" (Strada Nr. 609) vom
-Richtpunkt 0 bis 12 auf Gebiet der Gemeinde Siders.
-
-Zu einer Bergnebenstrasse (Strada Nr. 43) wird deklassiert: die Talhauptstrasse "Réchy-Chalais" (Strada Nr. 49) vom Richtpunkt 10 + 750 bis 20 +
-300 auf Gebiet der Gemeinde Chalais.
-2
-
-Art. 5
-1
-
-Zu Gemeindestrassen werden deklassiert:
+- a) die untere Teilstrecke "Branson-Colombière" (Strada Nr. 430) vom Richtpunkt 100 bis 10 auf Gebiet der Gemeinde Fully;
+- b) die obere Teilstrecke "Branson-Colombière" (Strada Nr. 430) vom Richtpunkt 100 bis 104 auf Gebiet der Gemeinde Fully;
+- c) die Strasse "Forêt-Vers l'Eglise" (Strada Nr. 430) vom Richtpunkt 20 bis 20 + 970 auf Gebiet der Gemeinde Fully;
+- d) die Strasse "La Fontaine innerorts" auf Gebiet der Gemeinde Fully;
+- e) die Strasse "Vers l'Eglise-Châtaignier" (Strada Nr. 508) vom Richtpunkt 0 bis 13 auf Gebiet der Gemeinde Fully;
+- f) die Strasse "Saxé innerorts" (Strada Nr. 508) vom Richtpunkt 15 bis 20 auf Gebiet der Gemeinde Fully;
+- g) die Strasse "Mazembroz innerorts" (Strada Nr. 508) vom Richtpunkt 21 bis 24 auf Gebiet der Gemeinde Fully;
+- h) die "alte Strasse von Salvan" vom Richtpunkt 20 + 750 bis 30 + 310 der Strasse Nr. 102 auf Gebiet der Gemeinde Martigny.
 
-a)
-b)
-c)
+## 1.2 Stand ab dem 16.11.2022 \*
 
-die Strasse "Ardon-Isières" (Strada Nr. 216) vom Richtpunkt 0 bis 25
-auf Gebiet der Gemeinde Ardon;
-die Strasse "Clèbes-Verrey" (Strada Nr. 522) vom Richtpunkt 10 + 50
-bis 22 auf Gebiet der Gemeinde Nendaz;
-die Strasse "Kreuzung Boléro-Anschluss an die Nord- Umfahrung von
-Bramois" (Strada Nr. 536) vom Richtpunkt 10 + 500 bis 49 auf Gebiet
-der Gemeinde Sitten. Die Deklassierung vom Richtpunkt 24 bis 49
-wird erst bei der Inbetriebnahme der Umfahrung Bramois-St. Martin,
-auf Gebiet der Gemeinde Sitten, wirksam.
+###### Art. 7a \* Kreis 1 (Oberwallis)
 
-Art. 6
-1
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-Kreis 4
+- a) der Abschnitt "Bahnhof / Belalpstrasse" der KS Nr. 1 "Naters – Blatten" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 546 auf dem Gebiet der Gemeinde Naters;
+- b) der Abschnitt "Hegdorn" der KS Nr. 1 "Naters – Blatten" vom Bezugspunkt 100 + 0 bis zum Bezugspunkt 102 + 0 auf dem Gebiet der Gemeinde Naters;
+- c) der Abschnitt "Visp" der KS Nr. 33 "Visp – Bürchen – Unterbäch" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 164 auf dem Gebiet der Gemeinde Visp;
+- d) der Abschnitt "Bitsch" der KS Nr. 162 "Bitsch – Eische – Guggel – Riederalp" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 165 und vom Bezugspunkt 0 + 180 bis zum Bezugspunkt 4 + 0 auf dem Gebiet der Gemeinde Bitsch;
+- e) der Abschnitt "Mund Roosse" der KS Nr. 164 "Naters – Birgisch – Mund – Roosse" vom Bezugspunkt 60 + 991 bis zum Bezugspunkt 93 + 0 auf dem Gebiet der Gemeinde Naters;
+- f) der Abschnitt "Mund Roosse" der KS Nr. 164 "Naters – Birgisch – Mund – Roosse" vom Bezugspunkt 200 + 0 bis zum Bezugspunkt 203 + 0 auf dem Gebiet der Gemeinde Naters;
+- g) der Abschnitt "Mund Roosse" der KS Nr. 164 "Naters – Birgisch – Mund – Roosse" vom Bezugspunkt 300 + 0 bis zum Bezugspunkt 308 + 0 auf dem Gebiet der Gemeinde Naters;
+- h) der Abschnitt "Innerorts Raron" der KS Nr. 703 "Steg – Niedergesteln – Raron" vom Bezugspunkt 40 + 684 bis zum Bezugspunkt 51 + 0 auf dem Gebiet der Gemeinde Raron;
+- i) der Abschnitt "Saas Bidermatten" der KS Nr. 806 "Anschluss – Bidermatten" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 3 + 0 auf dem Gebiet der Gemeinde Saas-Balen;
+- j) der Abschnitt "Innerorts Randa" der KS Nr. 813 "Innerorts Randa" vom Bezugspunkt 0 + 115 bis zum Bezugspunkt 13 + 0 auf dem Gebiet der Gemeinde Randa;
+- k) der Abschnitt "Innerorts Randa, Richtung Eie" der KS Nr. 813 "Innerorts Randa" vom Bezugspunkt 100 + 0 bis zum Bezugspunkt 100 + 275 und vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 0 + 115 auf dem Gebiet der Gemeinde Randa;
+- l) der Abschnitt "Anschluss Unter Moos" der KS Nr. 1001 "Anschluss Unter Moos" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 6 + 0 auf dem Gebiet der Gemeinde Naters;
+- m) der Abschnitt "Birgisch – Aegerten" der KS Nr. 1002 "Birgisch Aegerten" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 26 + 0 auf dem Gebiet der Gemeinde Naters;
+- n) der Abschnitt "Mund Warbflie" der KS Nr. 1003 "Mund Warbflie" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 13 + 0 auf dem Gebiet der Gemeinde Naters;
+- o) der Abschnitt "Viktoriastrasse" der KS Nr. 1015A "Viktoriastrasse Brig" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 6 + 0 auf dem Gebiet der Gemeinde Brig-Glis;
+- p) der Abschnitt "Verbindungstrasse Brig – Naters" der KS Nr. 1016 "Verbindungsstrasse Brig – Naters" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 2 + 0 auf dem Gebiet der Gemeinde Brig-Glis;
+- q) der Abschnitt "Steg – Mittal (Gampel-Bratsch)" der KS Nr. 719 "Steg – Mittal (Gampel-Bratsch)" vom Bezugspunkt 10 + 170 bis zum Bezugspunkt 20 + 200 auf dem Gebiet der Gemeinde Gampel-Bratsch;
+- r) der Abschnitt "Steg – Mittal (Steg-Hohtenn)" der KS Nr. 719 "Steg – Mittal (Steg-Hohtenn)" vom Bezugspunkt 0+0 bis zum Bezugspunkt 10 + 170 und vom Bezugspunkt 20 + 200 bis zum Bezugspunkt 35 + 0 auf dem Gebiet der Gemeinde Steg-Hohtenn.
 
-Kreis 5
+###### Art. 7b \* Kreis 2 (Mittelwallis)
 
-Zu Gemeindestrassen werden deklassiert:
+<sup>1</sup> Zu Gemeindestrassen werden deklassiert:
 
-a)
+- a) der Abschnitt "Intérieur de Chandolin" der KS Nr. 42 "Vissoie – St-Luc – Chandolin" vom Bezugspunkt 100 + 605 bis zum Bezugspunkt 111 + 0 und vom Bezugspunkt 300 + 0 bis zum Bezugspunkt 302 + 0 auf dem Gebiet der Gemeinde Anniviers;
+- b) der Abschnitt "Intérieur de Chalais" der KS Nr. 44 "Sion – Bramois – Chippis – Sierre" vom Bezugspunkt 150 + 380 bis zum Bezugspunkt 150 + 590 auf dem Gebiet der Gemeinde Chalais;
+- c) der Abschnitt "Intérieur de La Forclaz" der KS Nr. 213 "La Sage – La Forclaz" vom Bezugspunkt 0 + 948 bis zum Bezugspunkt 15 + 0 auf dem Gebiet der Gemeinde Evolène;
+- d) der Abschnitt "Cor – Les Bioleys" der KS Nr. 220 "Aproz – Cor – Les Bioleys" vom Bezugspunkt 10 + 571 bis zum Bezugspunkt 29 + 0 auf dem Gebiet der Gemeinde Nendaz;
+- e) der Abschnitt "Limite communale entre Ayent/Arbaz – Valan" der KS Nr. 532 "raccordement de Blignou" vom Bezugspunkt 10 + 120 bis zum Bezugspunkt 15 + 0 auf dem Gebiet der Gemeinde;
+- f) der Abschnitt "Blignou – limite communale entre Ayent/Arbaz" der KS Nr. 532 "raccordement de Blignou" vom Bezugspunkt 0 + 590 bis zum Bezugspunkt 10 + 120 auf dem Gebiet der Gemeinde Ayent.
 
-b)
+###### Art. 7c \* Kreis 3 (Unterwallis)
 
-die alte Strasse "Merdenson-Glarier" vom Richtpunkt 20 + 350 bis 40
-+ 570 der Strasse Nr. 94 auf Gebiet der Gemeinden Vollèges und Bagnes;
-die Strasse "Martigny-Bourg innerorts" vom Richtpunkt 10 + 860 bis
-20 + 430 der Strasse Nr. 409 auf Gebiet der Gemeinde Martigny;
+<sup>1</sup> Zur Gemeindestrasse wird deklassiert "Intérieur de La Tzoumaz" der KS Nr. 87 "Riddes – La Tzoumaz" vom Bezugspunkt 120 + 725 bis zum Bezugspunkt 143 + 0 auf dem Gebiet der Gemeinde Riddes.
 
-3
+# 2 Klassierung von Gemeindestrassen
 
-725.100
-c)
+## 2.1 Stand ab dem 02.07.1999 \*
 
-d)
+###### Art. 8 Kreis 2
 
-e)
+<sup>1</sup> Als Nebenstrasse im Gebirge wird klassiert "die Umfahrungsstrasse in Leukerbad" (Strada Nr. 30) vom Punkt 200 bis 164 auf Gebiet der Gemeinde Leukerbad.
 
-die alte Simplonstrasse, d.h. die Strasse "La Bâtiaz innerorts" (Strada
-Nr. 436) vom Richtpunkt 0 bis 5 und die Strasse "Pont de la BâtiazGiratoire de la Moya" auf Gebiet der Gemeinde Martigny;
-die Strasse Martigny-Martigny-Croix, d.h. die Teilstrecke "Bahnhofstrasse - ab der Kreuzung Léman/Bahnhof - Durchquerung des
-"Place Centrale" - Avenue du Grand-St. Bernard bis zur Kreuzung von
-Pré-de-Foire" (Strada Nr. 409) vom Richtpunkt 2 bis 10 + 860 auf Gebiet der Gemeinde Martigny;
-die alte Strasse zum Grossen St-Bernhard "Pont des Vaux - La Duay"
-vom Richtpunkt 160 + 520 bis 180 + 270 der Strasse A21 auf Gebiet
-der Gemeinden Sembrancher und Orsières.
+###### Art. 9 Kreis 7
 
-Art. 7
-1
+<sup>1</sup> Als Nebenstrassen im Gebirge werden klassiert:
 
-Kreis 6
+- a) \* …
+- b) die Strasse "Blitzingen-Chastebiel" vom Richtpunkt 270 (Strada A19) bis zum Weiler Chastebiel auf Gebiet der Gemeinde Blitzingen.
 
-Zu Gemeindestrassen werden deklassiert:
+###### Art. 10 Kreis 3
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+<sup>1</sup> Als Berghauptstrasse wird klassiert die Teilstrecke "Transit Süd im Montana-Vermala" vom Richtpunkt 130 + 20 bis zum Richtpunkt 130 + 700 (Strada Nr. 45), auf Gebiet der Gemeinde Randogne.
 
-die untere Teilstrecke "Branson-Colombière" (Strada Nr. 430) vom
-Richtpunkt 100 bis 10 auf Gebiet der Gemeinde Fully;
-die obere Teilstrecke "Branson-Colombière" (Strada Nr. 430) vom
-Richtpunkt 100 bis 104 auf Gebiet der Gemeinde Fully;
-die Strasse "Forêt-Vers l'Eglise" (Strada Nr. 430) vom Richtpunkt 20
-bis 20 + 970 auf Gebiet der Gemeinde Fully;
-die Strasse "La Fontaine innerorts" auf Gebiet der Gemeinde Fully;
-die Strasse "Vers l'Eglise-Châtaignier" (Strada Nr. 508) vom Richtpunkt 0 bis 13 auf Gebiet der Gemeinde Fully;
-die Strasse "Saxé innerorts" (Strada Nr. 508) vom Richtpunkt 15 bis
-20 auf Gebiet der Gemeinde Fully;
-die Strasse "Mazembroz innerorts" (Strada Nr. 508) vom Richtpunkt
-21 bis 24 auf Gebiet der Gemeinde Fully;
-die "alte Strasse von Salvan" vom Richtpunkt 20 + 750 bis 30 + 310
-der Strasse Nr. 102 auf Gebiet der Gemeinde Martigny.
+<sup>2</sup> … \*
 
-2 Klassierung von Gemeindestrassen
-Art. 8
+<sup>3</sup> Kantonale Bergnebenstrasse bleibt der Abschnitt der Strasse Nr. 59 vom Bezugspunkt 10 + 885 bis zum Bezugspunkt 20 + 150 auf dem Gebiet der Gemeinde Arbaz. \*
 
-Kreis 2
+###### Art. 11 Kreis 4
 
-Als Nebenstrasse im Gebirge wird klassiert "die Umfahrungsstrasse in
-Leukerbad" (Strada Nr. 30) vom Punkt 200 bis 164 auf Gebiet der Gemeinde Leukerbad.
-1
+<sup>1</sup> Als Hauptstrasse in der Talebene wird klassiert die Teilstrecke "Kreisel Transelectric-Chandoline-Kreuzung Boléro" (Strada Nr. 44) vom Richtpunkt 10 + 200 bis 30 + 700 auf Gebiet der Gemeinde Sitten.
 
-4
+<sup>2</sup> Als Nebenstrassen in der Talebene werden klassiert:
 
-725.100
-Art. 9
-1
+- a) die "Route de l'Aéroport de Sion" vom Richtpunkt 0 + 640 (Strada Nr. 44) bis zur Einfahrt des Flugplatz-Parkplatzes auf Gebiet der Gemeinde Sitten;
+- b) die Süd-Verlängerung des N9-Anschlusses von Conthey (Strada Nr. 504) vom Richtpunkt 18 bis zum Anschluss an die Strasse 67, Richtpunkt 10 + 400, Pont-de-la-Morge-Aproz auf Gebiet der Gemeinde Conthey.
 
-Kreis 7
+###### Art. 12 Kreis 5
 
-Als Nebenstrassen im Gebirge werden klassiert:
+<sup>1</sup> Als Hauptstrasse in der Talebene wird klassiert: die Teilstrecke der Strasse "du Levant zwischen dem Kreisel Neuvilles, Richtpunkt 16 (Strada Nr. 90) und der Kreuzung Pré-de-Foire" Richtpunkt 10 + 860 (Strada Nr. 403) auf Gebiet der Gemeinde Martigny.
 
-a)
-b)
+<sup>2</sup> Als Nebenstrasse in der Talebene wird klassiert: der "Anschluss Indivis" (Strada Nr. 434) vom Richtpunkt 0 bis 14 auf Gebiet der Gemeinden Charrat und Martigny.
 
-die Strasse "Mund-Färchu" vom Richtpunkt 70 + 150 (Strada Nr. 164)
-bis zur Einfahrt des Weilers Färchu auf Gebiet der Gemeinde Mund;
-die Strasse "Blitzingen-Chastebiel" vom Richtpunkt 270 (Strada A19)
-bis zum Weiler Chastebiel auf Gebiet der Gemeinde Blitzingen.
+<sup>3</sup> Als Bergnebenstrasse wird klassiert: die Strasse "Ravoire-Chez Pillet" vom Richtpunkt 50 + 600 (Strada Nr. 100) bis zum Weiler Chez Pillet auf Gebiet der Gemeinde Martigny-Combe.
 
-Art. 10
+###### Art. 13 Kreis 6
 
-Kreis 3
+<sup>1</sup> Als Bergnebenstrasse wird klassiert: die Strasse "Dorénaz-Allesse-Champex" vom Richtpunkt 20 + 740 (Strada Nr. 103) bis zum Platz der Luftseilbahn von Champex auf Gebiet der Gemeinde Dorénaz.
 
-Als Berghauptstrasse wird klassiert die Teilstrecke "Transit Süd im Montana-Vermala" vom Richtpunkt 130 + 20 bis zum Richtpunkt 130 + 700
-(Strada Nr. 45), auf Gebiet der Gemeinde Randogne.
-1
+## 2.2 Stand ab dem 16.11.2022 \*
 
-Als Bergnebenstrasse wird klassiert der "Anschluss Blignoud (Strada Nr.
-532) Verlängerung vom Richtpunkt 6 bis zur Strasse Nr. 59 GrimisuatArbaz-Anzère" Richtpunkt 20 + 50 auf Gebiet der Gemeinden Ayent und Arbaz.
-2
+###### Art. 13a \* Kreis 1 (Oberwallis)
 
-Art. 11
+<sup>1</sup> Zur kantonalen Bergnebenstrasse klassiert wird der Abschnitt "Furka- / Kelchbachstrasse" der KS Nr. 1 "Naters – Blatten" vom Bezugspunkt 300 + 0 bis zum Bezugspunkt 307 + 0 auf dem Gebiet der Gemeinde Naters.
 
-Kreis 4
+###### Art. 13b \* Kreis 3 (Unterwallis)
 
-Als Hauptstrasse in der Talebene wird klassiert die Teilstrecke "Kreisel
-Transelectric-Chandoline-Kreuzung Boléro" (Strada Nr. 44) vom Richtpunkt
-10 + 200 bis 30 + 700 auf Gebiet der Gemeinde Sitten.
-1
+<sup>1</sup> Zur kantonalen Hauptstrasse im Gebirge klassiert wird der Abschnitt "Gare d’Orsières" der KS Nr. 96 "Orsières – Ferret" vom Bezugspunkt 400 + 0 bis zum Bezugspunkt 402 + 0 auf dem Gebiet der Gemeinde Orsières.
 
-2
+## 2a Kategoriewechsel \*
 
-Als Nebenstrassen in der Talebene werden klassiert:
+###### Art. 13c \* Kreis 1 (Oberwallis)
 
-a)
+<sup>1</sup> Zur kantonalen Hauptstrasse im Gebirge klassiert wird der Abschnitt "Goppenstein – Ferden" der KS Nr. 24 "Goppenstein – Blatten – Fafleralp" vom Bezugspunkt 0 + 0 bis zum Bezugspunkt 20 + 630, auf dem Gebiet der Gemeinde Ferden.
 
-b)
+# 3 Schlussbestimmungen
 
-die "Route de l'Aéroport de Sion" vom Richtpunkt 0 + 640 (Strada Nr.
-44) bis zur Einfahrt des Flugplatz-Parkplatzes auf Gebiet der Gemeinde Sitten;
-die Süd-Verlängerung des N9-Anschlusses von Conthey (Strada Nr.
-504) vom Richtpunkt 18 bis zum Anschluss an die Strasse 67, Richtpunkt 10 + 400, Pont-de-la-Morge-Aproz auf Gebiet der Gemeinde
-Conthey.
+###### Art. 14
 
-Art. 12
+<sup>1</sup> Bei der Deklassierung von Strassen durch diesen Beschluss verpflichtet sich der Staat, direkt oder indirekt, die der Gemeinde übergebene Strasse entsprechend ihrer neuen Zweckbestimmung instand zu stellen. Die Wiederinstandstellungskosten gehen zulasten des Kantons. \*
 
-Kreis 5
+<sup>2</sup> Bei der Klassierung einer Strasse zu einer Kantonsstrasse hat die Gemeinde den Nachweis zu erbringen, dass diese vermarkt ist und grundbuchrechtlich im Eigentum der Gemeinde steht. Der Zustand der Strasse hat, direkt oder indirekt, ihrer Klassierung zu entsprechen. Die diesbezüglichen Kosten gehen zulasten der Gemeinde. \*
 
-Als Hauptstrasse in der Talebene wird klassiert: die Teilstrecke der
-Strasse "du Levant zwischen dem Kreisel Neuvilles, Richtpunkt 16 (Strada
-Nr. 90) und der Kreuzung Pré-de-Foire" Richtpunkt 10 + 860 (Strada Nr.
-403) auf Gebiet der Gemeinde Martigny.
-1
+###### Art. 15
 
-5
+<sup>1</sup> Der vorliegende Beschluss unterliegt nicht der Volksabstimmung.
 
-725.100
-Als Nebenstrasse in der Talebene wird klassiert: der "Anschluss Indivis"
-(Strada Nr. 434) vom Richtpunkt 0 bis 14 auf Gebiet der Gemeinden Charrat und Martigny.
-2
+<sup>2</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Beschlusses fest.
 
-Als Bergnebenstrasse wird klassiert: die Strasse "Ravoire-Chez Pillet"
-vom Richtpunkt 50 + 600 (Strada Nr. 100) bis zum Weiler Chez Pillet auf
-Gebiet der Gemeinde Martigny-Combe.
-3
+<sup>3</sup> Der Staatsrat, durch das für die Mobilität zuständige Departement, wird mit der Umsetzung dieses Beschlusses betraut. Er veranlasst die Eintragung der Mutation ins Grundbuch. Das für die Mobilität zuständige Departement kann bestimmte Aufgaben, die mit diesem Absatz in Zusammenhang stehen, an die für die Mobilität zuständige Dienststelle delegieren. \*
 
-Art. 13
+# T1 Übergangsbestimmungen der Änderung vom 16. November 2022 \*
 
-Kreis 6
+###### Art. T1-1 \*
 
-Als Bergnebenstrasse wird klassiert: die Strasse "Dorénaz-Allesse-Champex" vom Richtpunkt 20 + 740 (Strada Nr. 103) bis zum Platz der Luftseil bahn von Champex auf Gebiet der Gemeinde Dorénaz.
-1
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die deklassierten Abschnitte zu öffentlichen Gemeindestrassen und diese neue Zweckbestimmung muss von öffentlichem Interesse bleiben, mit Ausnahme der Abschnitte “Steg – Mittal (Gampel–Bratsch)“ (Art. 7a Abs. 1 Bst. q) und “Steg – Mittal (Steg–Hohtenn)“ (Art. 7a Abs. 1 Bst. r), die zu öffentlichen Gemeindestrassen werden, deren Nutzung jedoch auf den Unterhalt der Gemeindeinfrastruktur beschränkt ist.
 
-3 Schlussbestimmungen
-Art. 14
-Bei der Deklassierung hat der Staat die Pflicht, die der Gemeinde übergebene Strasse entsprechend ihrer neuen Zweckbestimmung instandzustellen. Die Wiederinstandstellungskosten gehen zulasten des Kantons.
-1
+<sup>2</sup> Mit dem Inkrafttreten dieses Beschlusses werden die klassierten Abschnitte zu öffentlichen Kantonsstrassen und diese neue Zweckbestimmung bleibt von öffentlichem Interesse.
 
-Bei der Klassierung einer Strasse zu einer kantonalen Strasse hat die
-Gemeinde den Nachweis zu erbringen, dass diese vermarkt ist und grundbuchrechtlich im Eigentum der Gemeinde steht. Der Zustand der Strasse
-soll ihrer Klassierung entsprechen. Die diesbezüglichen Kosten gehen zulasten der Gemeinde.
-2
+<sup>3</sup> Mit dem Inkrafttreten dieses Beschlusses wird das Eigentum an der Grundfläche der deklassierten Strassen unentgeltlich an die betroffenen Gemeinden übertragen. Das Eigentum an der Grundfläche der klassierten Strassen wird unentgeltlich an den Kanton Wallis übertragen.
 
-Art. 15
-1
+<sup>4</sup> Mit dem Inkrafttreten dieses Beschlusses üben die Gemeinden, die von den deklassierten Abschnitten betroffen sind, die Hoheit über diese Abschnitte aus, ungeachtet der Dauer der notwendigen Schritte für die Eintragung der Eigentumsübertragung der Abschnitte im Grundbuch und im Gemeindekataster.
 
-Der vorliegende Beschluss unterliegt nicht der Volksabstimmung.
+<sup>5</sup> Mit dem Inkrafttreten dieses Beschlusses übt der Kanton Wallis die Hoheit über die klassierten Strassenabschnitte aus, ungeachtet der Dauer der notwendigen Schritte für die Eintragung der Eigentumsübertragung der Abschnitte im Grundbuch und im Gemeindekataster.
 
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Beschlusses
-fest.
-2
+###### Art. T1-2 \*
 
-Der Staatsrat, durch das Departement für Verkehr, Bau und Umwelt, wird
-mit dem Vollzug dieses Beschlusses betraut. Er veranlasst die Eintragung
-der Mutation ins Grundbuch.
-3
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Baulinien der durch diesen Beschluss deklassierten oder klassierten Strassen durch das kantonale Strassengesetz festgelegt und entsprechen ihrer neuen Kategorie.
 
-6
+<sup>2</sup> Möchte die neue Behörde, welche die Strassenhoheit gemäss dem kantonalen Strassengesetz ausübt, andere als die im Gesetz vorgesehenen Baulinien festlegen, kann sie dies bei der zuständigen Behörde gemäss den Artikeln des genannten Gesetzes, die das Verfahren zur Genehmigung von Baulinien regeln, beantragen.
 
-725.100
+CSW RO/AGS 1999 f 81 | d 84
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-19.05.1999
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
-02.07.1999
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 19.05.1999 | 02.07.1999 | Erlass | Erstfassung | RO/AGS 1999 f 81 \| d 84 |
+| 16.11.2022 | 16.11.2022 | Erlasstitel | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Ingress | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 1.1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 2 Abs. 1, c) | aufgehoben | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 2 Abs. 3 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 1.2 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 7a | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 7b | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 7c | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 2.1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 9 Abs. 1, a) | aufgehoben | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 10 Abs. 2 | aufgehoben | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 10 Abs. 3 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 2.2 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 13a | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 13b | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel 2a | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 13c | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 14 Abs. 1 | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 14 Abs. 2 | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. 15 Abs. 3 | geändert | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Titel T1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-088 |
+| 16.11.2022 | 16.11.2022 | Art. T1-2 | eingefügt | RO/AGS 2022-088 |
 
-Element
-Erlass
+# Änderungstabelle - Nach Artikel
 
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1999 f 81 | d
-84
-
-7
-
-725.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-8
-
-Beschluss
-19.05.1999
-
-Inkrafttreten
-02.07.1999
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1999 f 81 | d
-84
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 19.05.1999 | 02.07.1999 | Erstfassung | RO/AGS 1999 f 81 \| d 84 |
+| Erlasstitel | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Ingress | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Titel 1.1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 2 Abs. 1, c) | 16.11.2022 | 16.11.2022 | aufgehoben | RO/AGS 2022-088 |
+| Art. 2 Abs. 3 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 1.2 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 7a | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 7b | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 7c | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 2.1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 9 Abs. 1, a) | 16.11.2022 | 16.11.2022 | aufgehoben | RO/AGS 2022-088 |
+| Art. 10 Abs. 2 | 16.11.2022 | 16.11.2022 | aufgehoben | RO/AGS 2022-088 |
+| Art. 10 Abs. 3 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 2.2 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 13a | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 13b | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Titel 2a | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 13c | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. 14 Abs. 1 | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Art. 14 Abs. 2 | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Art. 15 Abs. 3 | 16.11.2022 | 16.11.2022 | geändert | RO/AGS 2022-088 |
+| Titel T1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. T1-1 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
+| Art. T1-2 | 16.11.2022 | 16.11.2022 | eingefügt | RO/AGS 2022-088 |
