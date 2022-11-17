@@ -4,8 +4,8 @@ sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
 title: "Regolamento d'esecuzione comune del 30 settembre 2003 all'Atto del 1999 e all'Atto del 1960 relativi all'Accordo dell'Aja (con tariffe)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20220101-it-xml-2.xml"
+version: "2022-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20221118/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20221118-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Regolamento d’esecuzione comune all’Atto del 1999 e all’Atto del 1960 rela
 
 Adottato dall’Assemblea dell’Unione dell’Aja il 30 settembre 2003<br>Entrato in vigore il 1° aprile 2004
 
-(Stato 1° gennaio 2022)
+(Stato 18 novembre 2022)
 
 # Capitolo 1: Disposizioni generali
 
@@ -226,8 +226,9 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - i) per le parti contraenti il cui Ufficio non procede a un esame materiale: livello uno;
   - ii) per le parti contraenti il cui Ufficio procede a un esame materiale che non è un esame della novità: livello due;
   - iii) per le parti contraenti il cui Ufficio procede a un esame materiale, ivi incluso un esame d’ufficio della novità o un esame della novità in caso di opposizione da parte di terzi: livello tre.
-- c) i) Ogni parte contraente abilitata dalla propria legislazione ad applicare i livelli due o tre di cui alla lettera b) può notificare il fatto al Direttore generale mediante una dichiarazione. Nella dichiarazione, una parte contraente può altresì precisare che opta per l’applicazione del livello due, anche se la propria legislazione la abilita ad applicare il livello tre.
-- ii) Ogni dichiarazione di cui al punto i) ha effetto dopo tre mesi dalla data in cui è pervenuta al Direttore generale o a partire da qualsiasi data posteriore indicatavi. Può altresì essere ritirata in qualsiasi momento mediante una notifica indirizzata al Direttore generale; in tal caso, il ritiro ha effetto dopo un mese dalla data in cui la notifica perviene al Direttore generale o a qualsiasi data posteriore indicata nella notifica. In assenza di una tale dichiarazione oppure se la dichiarazione è stata ritirata, il livello uno è considerato applicabile all’emolumento di designazione standard per la parte contraente in questione.[^24]
+- c)
+  - i) Ogni parte contraente abilitata dalla propria legislazione ad applicare i livelli due o tre di cui alla lettera b) può notificare il fatto al Direttore generale mediante una dichiarazione. Nella dichiarazione, una parte contraente può altresì precisare che opta per l’applicazione del livello due, anche se la propria legislazione la abilita ad applicare il livello tre.
+  - ii) Ogni dichiarazione di cui al punto i) ha effetto dopo tre mesi dalla data in cui è pervenuta al Direttore generale o a partire da qualsiasi data posteriore indicatavi. Può altresì essere ritirata in qualsiasi momento mediante una notifica indirizzata al Direttore generale; in tal caso, il ritiro ha effetto dopo un mese dalla data in cui la notifica perviene al Direttore generale o a qualsiasi data posteriore indicata nella notifica. In assenza di una tale dichiarazione oppure se la dichiarazione è stata ritirata, il livello uno è considerato applicabile all’emolumento di designazione standard per la parte contraente in questione.[^24]
 
 2) [*Momento del pagamento degli emolumenti*] Fatto salvo il capoverso 3), gli emolumenti di cui al capoverso 1) vanno pagati al momento del deposito della domanda internazionale, tranne l’emolumento di pubblicazione che può essere pagato successivamente conformemente alla regola 16.3) a), nel caso in cui la domanda internazionale contiene una richiesta di differimento della pubblicazione.
 
@@ -770,9 +771,9 @@ Tariffe
 [^9]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
 [^10]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2018, in vigore dal 1° gen. 2019 (RU 2019 343).
 [^11]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
-[^12]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
-[^13]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
-[^14]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^12]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
+[^13]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
+[^14]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
 [^15]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
 [^16]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
 [^17]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
@@ -787,16 +788,16 @@ Tariffe
 [^26]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
 [^27]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
 [^28]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
-[^29]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^29]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
 [^30]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
 [^31]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
 [^32]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
 [^33]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
-[^34]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^34]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
 [^35]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
 [^36]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
 [^37]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^38]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^38]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
 [^39]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
 [^40]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
 [^41]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
@@ -813,7 +814,7 @@ Tariffe
 [^52]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
 [^53]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
 [^54]: [CS 11 1005; RU 1975 1599. RU 2010 403]
-[^55]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^55]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
 [^56]: Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % dell’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di base ammonta a 40 franchi svizzeri (per un disegno o modello) ed a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale), la tassa di pubblicazione ammonta a 2 franchi svizzeri per ogni raffigurazione ed a 15 franchi svizzeri per ogni pagina in più della prima in cui sono presentate una o più raffigurazioni, e la tassa supplementare quando la descrizione supera le 100 parole ammonta a 1 franco svizzero per ogni gruppo di cinque parole in più della centesima parola.
 [^57]:
 [^58]: ** Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % del’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di designazione standard ammonta a 4 franchi svizzeri (per un disegno o modello) ed a 1 franco svizzero (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello uno, a 6 franchi svizzeri (per un disegno o modello) ed a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello due ed a 9 franchi svizzeri (per un disegno o modello) ed a 5 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale per il livello tre.

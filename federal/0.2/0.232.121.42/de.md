@@ -4,8 +4,8 @@ sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
 title: "Gemeinsame Ausführungsordnung vom 30. September 2003 zur Fassung von 1999 und der Fassung von 1960 des Haager Abkommens (mit Gebührenverzeichnis)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-236-20220101-de-xml-2.xml"
+version: "2022-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20221118/de/xml/fedlex-data-admin-ch-eli-cc-2006-236-20221118-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Angenommen von der Versammlung des Haager Verbands am 30. September 2003
 
 In Kraft getreten am 1. April 2004
 
-(Stand am 1. Januar 2022)
+(Stand am 18. November 2022)
 
 # Kapitel 1 Allgemeine Bestimmungen
 
@@ -592,7 +592,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 
 Jede in Bezug auf eine Vertragspartei an das Internationale Büro entrichtete Standard-Bestimmungsgebühr oder individuelle Bestimmungsgebühr wird dem Konto dieser Vertragspartei beim Internationalen Büro im Laufe des Monats gutgeschrieben, der auf den Monat folgt, in dem die Registrierung der internationalen Eintragung oder die Verlängerung vorgenommen wurde, für die diese Gebühr entrichtet wurde; im Falle des zweiten Teilbetrags der individuellen Bestimmungsgebühr erfolgt die Gutschrift unmittelbar nach Eingang beim Internationalen Büro.
 
-# Kapitel 8 ...
+# Kapitel 8 …
 
 ## Regeln 30 und 31[^50]
 
@@ -685,7 +685,7 @@ Gebührenverzeichnis
 |  | 1.2 | Für jedes zusätzliche Muster oder Modell, das in derselben internationalen Anmeldung inbegriffen ist |  | 19.– |  |
 | 2. | Veröffentlichungsgebühr<sup>*</sup> |  |  |  |  |
 |  | 2.1 | Für jede zu veröffentlichende Abbildung |  | 17.– |  |
-|  | 2.2 | Für jede Seite, zusätzlich zur ersten, auf welcher eine oder mehrere Abbildungen präsentiert werden (falls die Abbildungen auf Papier präsentiert <br>werden) |  | 150.– |  |
+|  | 2.2 | Für jede Seite, zusätzlich zur ersten, auf welcher eine oder mehrere Abbildungen präsentiert werden (falls die Abbildungen auf Papier präsentiert werden) |  | 150.– |  |
 | 3. | Zusätzliche Gebühr, falls die Beschreibung mehr als 100 Wörter enthält (pro Wort, das das hundertste übersteigt)<sup>*</sup> |  | 2.– |  |  |
 | 4. | Standard-Bestimmungsgebühr[^57]** |  | Schweizer Franken |  |  |
 |  | 4.1 | Wenn Stufe eins Anwendung findet: |  |  |  |
@@ -699,9 +699,9 @@ Gebührenverzeichnis
 |  |  | 4.3.2 | Für jedes zusätzliche Muster oder Modell, das in derselben internationalen Anmeldung inbegriffen ist |  | 50.– |
 | 5. | Individuelle Bestimmungsgebühr (der Betrag der individuellen Bestimmungsgebühr wird durch jede betroffene Vertragspartei festgelegt)[^58]*** |  |  |  |  |
 
-# II. ...
+# II. …
 
-| 6. | ... |  |  |
+| 6. | … |  |  |
 |---|---|---|---|
 
 # III. Verlängerung einer internationalen Eintragung, die aus einer <br>internationalen Anmeldung hervorgegangen ist, die ausschliesslich oder <br>teilweise durch das Abkommen in der Fassung von 1960 oder das Abkommen in der Fassung von 1999 geregelt ist
@@ -716,9 +716,9 @@ Gebührenverzeichnis
 | 9. | Individuelle Bestimmungsgebühr (der Betrag der <br>individuellen Bestimmungsgebühr wird durch jede <br>betroffene Vertragspartei festgelegt) |  |  |  |
 | 10. | Zuschlagsgebühr (Schonfrist) |  | [^59]**** |  |
 
-# IV. ...
+# IV. …
 
-| 11. und 12 | ... |  |  |
+| 11. und 12 | … |  |  |
 |---|---|---|---|
 
 # V. Verschiedene Eintragungen
@@ -767,9 +767,9 @@ Gebührenverzeichnis
 [^8]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 106).
 [^9]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 2. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 343).
 [^10]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 11. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 697).
-[^11]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
-[^12]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
-[^13]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
+[^11]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
+[^12]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
+[^13]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
 [^14]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 11. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 697).
 [^15]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 11. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 697).
 [^16]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 1. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2011 969).
@@ -784,17 +784,17 @@ Gebührenverzeichnis
 [^25]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 2. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2014 2383).
 [^26]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 2. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2014 2383).
 [^27]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 2. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2014 2383).
-[^28]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
-[^29]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
+[^28]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
+[^29]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
 [^30]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 3715).
 [^31]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2011 963).
 [^32]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 3715).
 [^33]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 3715).
-[^34]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
+[^34]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
 [^35]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 106).
 [^36]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 106).
 [^37]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 106).
-[^38]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
+[^38]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
 [^39]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 5. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2012 2557).
 [^40]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2011 963).
 [^41]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 5. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2012 2557).
@@ -811,8 +811,8 @@ Gebührenverzeichnis
 [^52]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 1. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2011 969).
 [^53]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 1. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2011 969).
 [^54]: [BS 11 1045; AS 1975 1599. AS 2010 403]
-[^55]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 25. Sept. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 910).
+[^55]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
 [^56]: * Bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, ermässigen sich die für das Internationale Büro bestimmten Gebühren auf 10 % der vorgeschriebenen Beträge (gerundet auf die nächste ganze Zahl). Diese Ermässigung findet auch Anwendung auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist und für die internationale Anmeldung ausschliesslich das Abkommen in der Fassung von 1999 massgebend ist. Handelt es sich um mehrere Anmelder, so muss jeder diese Kriterien erfüllen. – Findet eine solche Gebührenermässigung Anwendung, so beträgt die Grundgebühr 40 Schweizer Franken (für ein Muster oder Modell) und 2 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist), die Veröffentlichungsgebühr 2 Schweizer Franken für jede Abbildung und 15 Schweizer Franken für jede Seite ab der zweiten Seite, auf der sich eine oder mehrere Abbildungen befinden, und die Zusatzgebühr 1 Schweizer Franken für jede Gruppe von 5 weiteren Wörtern, wenn die Beschreibung mehr als 100 Wörter umfasst.
 [^57]: ** Bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, ermässigen sich die Standardgebühren auf 10 % der vorgeschriebenen Beträge (gerundet auf die nächste ganze Zahl). Diese Ermässigung findet auch Anwendung auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist und für die internationale Anmeldung ausschliesslich das Abkommen in der Fassung von 1999 massgebend ist. Handelt es sich um mehrere Anmelder, so muss jeder diese Kriterien erfüllen. – Findet eine solche Ermässigung Anwendung, so beträgt die Standard-Bestimmungsgebühr 4 Schweizer Franken (für ein Muster oder Modell) und 1 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe eins, 6 Schweizer Franken (für ein Muster oder Modell) und 2 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe zwei und 9 Schweizer Franken (für ein Muster oder Modell) und 5 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe drei.
-[^58]: *** [Anmerkung der WIPO]: Von der Versammlung des Haager Verbands beschlossene Empfehlung: – «Vertragsparteien, die eine Erklärung nach Artikel 7 Absatz 2 des Abkommens in der Fassung von 1999 oder nach Regel 36 Absatz 1 der Gemeinsamen Ausführungsordnung abgeben oder abgegeben haben, sind aufgefordert, in dieser Erklärung oder einer neuen Erklärung darauf hinzuweisen, dass sich bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, die für ihre Bestimmung zu zahlende individuelle Bestimmungsgebühr auf 10 % des normalerweise eingezogenen Betrags ermässigt (gegebenenfalls gerundet auf die nächste ganze Zahl). Des Weiteren sind diese Vertragsparteien aufgefordert, darauf hinzuweisen, dass die Ermässigung auch Anwendung findet auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist und für die internationale Anmeldung ausschliesslich das Abkommen in der Fassung von 1999 massgebend ist.»
+[^58]: *** [Anmerkung der WIPO]: Von der Versammlung des Haager Verbands beschlossene Empfehlung: «Vertragsparteien, die eine Erklärung nach Artikel 7 Absatz 2 des Abkommens in der Fassung von 1999 oder nach Regel 36 Absatz 1 der Gemeinsamen Ausführungsordnung abgeben oder abgegeben haben, sind aufgefordert, in dieser Erklärung oder einer neuen Erklärung darauf hinzuweisen, dass sich bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste, beruht, die für ihre Bestimmung zu zahlende individuelle Bestimmungsgebühr auf 10 % des normalerweise eingezogenen Betrags ermässigt (gegebenenfalls gerundet auf die nächste ganze Zahl)».
 [^59]: **** 50 % der Grundgebühr der Verlängerung
