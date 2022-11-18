@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2022-05-14"
-source: "https://www.lexfind.ch/tolv/220721/fr"
+version: "2022-11-19"
+source: "https://www.lexfind.ch/tolv/222775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 03: Loi sur la santé (LS)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 mai 2022
+Dernières modifications au 19 novembre 2022
 
 Loi sur la santé
 (LS)
@@ -738,7 +738,9 @@ Mesures médicales spéciales
 
 Art. 58A(3) Prélèvement et transplantation – Autorité compétente
 L'autorité compétente pour appliquer la loi fédérale sur la transplantation d'organes, de tissus et de cellules (ciaprès : la loi sur la transplantation), du 8 octobre 2004, est le médecin cantonal.
-Art. 59(11) Prélèvement et transplantation – Prélèvement sur une personne mineure ou incapable de
+Art. 59(11)
+
+Prélèvement et transplantation – Prélèvement sur une personne mineure ou incapable de
 discernement
 L'autorité indépendante pour autoriser à titre exceptionnel le prélèvement de tissus ou de cellules régénérables
 sur une personne mineure ou incapable de discernement, selon l'article 13 de la loi fédérale sur la
@@ -780,12 +782,12 @@ santé. Il peut également retirer, à tout moment, le consentement préalableme
 un préjudice dans le cadre des soins dont il a besoin.
 3 La formation des professionnels de la santé doit être donnée dans le respect de la dignité et de la sphère
 privée des patients.
+Art. 66
 
+Interruption de grossesse
 Source SILGENEVE PUBLIC, 12
 
 rsGE K 1 03: Loi sur la santé (LS)
-Art. 66
-Interruption de grossesse
 Le Conseil d’Etat fixe les modalités d’application des dispositions du code pénal suisse, du 21 décembre 1937,
 en matière d’interruption de grossesse. Il désigne en particulier les autorités compétentes.
 Art. 67(11) Stérilisation des personnes incapables de discernement
@@ -847,16 +849,14 @@ Art. 73(28) Principe
 1 Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation
 de pratiquer délivrée par le département ou a suivi le processus d’annonce prévu par la loi fédérale sur les
 professions médicales universitaires, du 23 juin 2006 (ci-après : la loi fédérale sur les professions médicales).
-
+2 Le département peut renoncer à délivrer une autorisation de pratiquer aux professions médicales
+universitaires s'exerçant sous la surveillance professionnelle d'un professionnel de la santé autorisé à pratiquer
+la même discipline et qui suivent une formation postgrade.
 Source SILGENEVE PUBLIC, 13
 
 rsGE K 1 03: Loi sur la santé (LS)
-2 Le
-
-département peut renoncer à délivrer une autorisation de pratiquer aux professions médicales
-universitaires s'exerçant sous la surveillance professionnelle d'un professionnel de la santé autorisé à pratiquer
-la même discipline et qui suivent une formation postgrade.
 3 En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications
+
 professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du
 14 décembre 2012, les professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir
 des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.
@@ -912,12 +912,12 @@ Art. 80(28) Devoirs professionnels
 1 Les devoirs professionnels cités à l'article 27 de la loi fédérale sur les professions de la psychologie
 s'appliquent aux professionnels exerçant sous leur propre responsabilité professionnelle et sous surveillance
 professionnelle au sens de l'article 72 de la présente loi.
+2 Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts
+par une assurance-responsabilité civile professionnelle.
+Art. 80A(28)
 Source SILGENEVE PUBLIC, 14
 
 rsGE K 1 03: Loi sur la santé (LS)
-2 Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts
-
-par une assurance-responsabilité civile professionnelle.
 
 Section 5(28)
 
@@ -975,13 +975,13 @@ Art. 87(28) Publicité
 Les professionnels de la santé inscrits dans les registres sont autorisés à faire paraître les annonces
 nécessaires à leur fonctionnement dans les limites définies, par voie réglementaire, par le Conseil d’Etat après
 consultation des associations professionnelles concernées.
-Source SILGENEVE PUBLIC, 15
-
-rsGE K 1 03: Loi sur la santé (LS)
 
 Section 7(28)
 
 Exercice des professions
+Source SILGENEVE PUBLIC, 15
+
+rsGE K 1 03: Loi sur la santé (LS)
 
 Art. 88(28) Lieux de pratique
 A l'exception des soins dispensés au domicile du patient, les lieux où pratiquent les professionnels de la santé
@@ -1035,11 +1035,11 @@ département de régler le détail de cette matière.
 ce statut que pour une durée considérée comme ordinaire dans le cadre de celle-ci. Les cas exceptionnels
 restent toutefois réservés.
 Art. 96(28) Formation continue
+Le Conseil d’Etat règle les modalités de la formation continue en concertation avec les associations
+professionnelles concernées dans la mesure où celles-ci ne sont pas réglées par une disposition fédérale.
 Source SILGENEVE PUBLIC, 16
 
 rsGE K 1 03: Loi sur la santé (LS)
-Le Conseil d’Etat règle les modalités de la formation continue en concertation avec les associations
-professionnelles concernées dans la mesure où celles-ci ne sont pas réglées par une disposition fédérale.
 
 Chapitre VII
 
@@ -1101,10 +1101,10 @@ d) dispose des locaux et de l’équipement nécessaires répondant aux exigence
 patients;
 e) participe à l’établissement des statistiques et des autres moyens de mesures nécessaires à la réalisation
 et à l’évaluation de la planification sanitaire cantonale;
+f) garantit, s’il y a lieu, la fourniture adéquate en médicaments.
 Source SILGENEVE PUBLIC, 17
 
 rsGE K 1 03: Loi sur la santé (LS)
-f) garantit, s’il y a lieu, la fourniture adéquate en médicaments.
 3 L’autorisation d’exploitation indique la mission de l’institution de santé. Elle peut fixer un nombre maximal de
 
 personnes que l’institution peut prendre en charge.
@@ -1158,6 +1158,7 @@ Les dispositions de l’article 89 concernant la publicité s’appliquent par a
 Art. 109
 
 Etablissements publics
+
 Source SILGENEVE PUBLIC, 18
 
 rsGE K 1 03: Loi sur la santé (LS)
@@ -1196,7 +1197,7 @@ fédéral.(21)
 2 La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les
 dentistes peuvent cependant administrer directement de manière non renouvelable des médicaments à leurs
 patients dans les cas d’urgence.(21)
-3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral. (21)
+3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral.(21)
 Art. 115 Vente par correspondance
 Le département est compétent pour délivrer les autorisations de vente par correspondance conformément à la
 législation fédérale en la matière.
@@ -1244,13 +1245,18 @@ institution de santé,
 ou des groupes de personnes;
 b) participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements
 concernés.
-3 En cas de menace d’apparition d’organismes pouvant transmettre des agents pathogènes à l’être humain, les
-autorités cantonales compétentes se coordonnent pour lutter contre ces organismes ou prévenir leur apparition.
-4 Les autorités compétentes s’assurent que les médecins ou les institutions de santé prennent toutes les
+3 Les mesures générales et abstraites prévues par l’article 40 de la loi fédérale sur la lutte contre les maladies
+transmissibles de l’homme, du 28 septembre 2012, sont prises par le Conseil d’Etat, qui en informe le Grand
+Conseil. L’article 216, alinéa 8, de la loi portant règlement du Grand Conseil de la République et canton de
+Genève, du 13 septembre 1985, est applicable.(31)
+4 En cas de menace d’apparition d’organismes pouvant transmettre des agents pathogènes à l’être humain, les
+autorités cantonales compétentes se coordonnent pour lutter contre ces organismes ou prévenir leur
+apparition.(31)
+5 Les autorités compétentes s’assurent que les médecins ou les institutions de santé prennent toutes les
 mesures en leur pouvoir pour prévenir la transmission des maladies transmissibles, notamment par des
-enquêtes d’entourage.
-5 Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et
-au chimiste cantonal les risques de zoonoses, selon la législation fédérale.
+enquêtes d’entourage.(31)
+6 Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et
+au chimiste cantonal les risques de zoonoses, selon la législation fédérale. (31)
 Art. 122(23) Lutte contre les maladies transmissibles – Déclaration obligatoire
 1 Les professionnels de la santé, ainsi que les institutions de santé et les autorités compétentes, soumis par la
 loi fédérale sur les épidémies à l’obligation de déclarer les maladies transmissibles doivent, dans les délais,
@@ -1272,14 +1278,14 @@ permettant d’éviter la propagation de la maladie ou en ayant recours à un di
 dans la mesure où il est nécessaire de communiquer avec une personne sourde, malentendante, ou une
 personne qui, pour des raisons particulières, notamment médicales, ne peut pas communiquer
 correctement avec une personne portant un masque;
+Source SILGENEVE PUBLIC, 20
+
+rsGE K 1 03: Loi sur la santé (LS)
 c) il est autorisé de retirer le masque pour boire ou manger, sauf dans les endroits où cela est usuellement
 interdit ou lorsqu’une distance physique minimale permettant d’éviter la propagation de la maladie ne peut
 pas être observée.
 2 Lorsque le masque est rendu obligatoire ou fortement recommandé par les autorités cantonales ou fédérales
 lors de manifestations publiques ou privées, ou dans des constructions, installations et équipements, qui sont
-Source SILGENEVE PUBLIC, 20
-
-rsGE K 1 03: Loi sur la santé (LS)
 accessibles au public, comportent des places de travail, ou encore dans lesquels des prestations sont
 proposées, les dispositions suivantes sont applicables :
 a) le Conseil d’Etat prend les mesures nécessaires pour que des masques soient disponibles à prix coûtant
@@ -1303,7 +1309,7 @@ Art. 123 Contrôle des stupéfiants et lutte contre leur abus
 lutte contre leur abus, notamment les compétences du pharmacien cantonal, du médecin cantonal, du
 département, des professionnels et des institutions de la santé.
 3 Les mesures et sanctions administratives prévues aux articles 126 et suivants s’appliquent aux professionnels
-de la santé enfreignant la législation fédérale sur les stupéfiants.(4)
+de la santé enfreignant la législation fédérale sur les stupéfiants. (4)
 Art. 124 Activités pouvant mettre en danger la santé
 1 Le Conseil d’Etat peut soumettre à conditions et contrôler d’autres activités ne relevant pas de l’exercice des
 professions de la santé mais qui peuvent mettre en danger la santé humaine, comme les soins corporels ou
@@ -1336,17 +1342,18 @@ infraction à la présente loi ou à ses dispositions d’exécution dans les ca
 cadre de soins prodigués à une personne déterminée par un professionnel de la santé ou une institution de
 santé. La procédure est dans tous les cas réglée par la loi sur la commission de surveillance des professions
 de la santé et des droits des patients, du 7 avril 2006.
-2 Le médecin cantonal et le pharmacien cantonal sont compétents pour traiter des autres plaintes et
-dénonciations résultant d’une infraction à la présente loi ou à ses dispositions d’exécution, en fonction de leur
-domaine de compétence.
-3 Les alinéas 1 et 2 s’appliquent par analogie aux affaires vétérinaires.
 Source SILGENEVE PUBLIC, 21
 
 rsGE K 1 03: Loi sur la santé (LS)
+2 Le
 
+médecin cantonal et le pharmacien cantonal sont compétents pour traiter des autres plaintes et
+dénonciations résultant d’une infraction à la présente loi ou à ses dispositions d’exécution, en fonction de leur
+domaine de compétence.
+3 Les alinéas 1 et 2 s’appliquent par analogie aux affaires vétérinaires.
 Art. 126 Mesures administratives
 1 En cas de violation des dispositions de la présente loi ou de ses dispositions d’exécution, le département peut
-prendre toute mesure utile afin de faire cesser un état de fait contraire au droit. (15) Il peut en particulier :
+prendre toute mesure utile afin de faire cesser un état de fait contraire au droit.(15) Il peut en particulier :
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
 b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
 c) ordonner la fermeture de locaux;
@@ -1355,7 +1362,7 @@ activités contraires au droit ou de biens résultant de telles activités.
 2 Il prend en outre toutes les mesures prévues par la présente loi qui ne sont pas attribuées à une autre autorité.
 3 Dans les cas où les conditions de l’article 30 de la loi fédérale sur les épidémies sont réunies, le médecin
 cantonal peut requérir la force publique pour l’exécution des mesures relatives à la surveillance médicale, à la
-quarantaine, à l’isolement ou à l’examen médical des personnes pouvant propager une maladie transmissible.(23)
+quarantaine, à l’isolement ou à l’examen médical des personnes pouvant propager une maladie transmissible. (23)
 4 Les coûts de ces mesures sont à la charge des personnes responsables. La loi fédérale sur les épidémies est
 réservée.(23)
 Art. 127(4) Sanctions administratives – Dispositions générales
@@ -1397,16 +1404,17 @@ de soins.(28)
 Art. 128 Sanctions administratives – Limitation, retrait ou révocation de l’autorisation de pratiquer(28)
 1 L’autorisation de pratiquer d’un professionnel de la santé peut être limitée ou retirée :
 a) si une condition de son octroi n’est plus remplie;
-b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (28)
-2 Le retrait peut porter sur tout ou partie de l’autorisation de pratiquer et être d’une durée déterminée ou
-indéterminée.(28)
 Source SILGENEVE PUBLIC, 22
 
 rsGE K 1 03: Loi sur la santé (LS)
+b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (28)
+peut porter sur tout ou partie de l’autorisation de pratiquer et être d’une durée déterminée ou
+indéterminée.(28)
 3 Le département peut révoquer l’autorisation de pratiquer lorsqu’il a connaissance après coup de faits qui
-
 auraient justifié un refus de son octroi.(28)
 4 Le retrait et la révocation de l’autorisation font l’objet d’une publication dans la Feuille d’avis officielle.
+2 Le retrait
+
 Art. 128A(21) Sanctions administratives – Interdiction d’exercer
 1 L’exercice d’une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de
 la santé peut être interdit en cas de violation grave des devoirs professionnels ou d’infractions répétées.
@@ -1455,16 +1463,17 @@ l’autorisation est retirée.
 3 Le retrait de l’autorisation fait l’objet d’une publication dans la Feuille d’avis officielle.
 Art. 132 Sanctions administratives – Notification de la décision du département
 1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et
-des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département. (21)
+des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département.(21)
 2 La décision est communiquée au médecin cantonal ou au pharmacien cantonal.
 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation. Il est tenu compte à cet
 égard de tous les intérêts publics et privés en présence, notamment, s’il y a lieu, du secret médical protégeant
 des tiers.
-4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière
-appropriée de l’issue de la procédure concernant l’un de ses employés.
 Source SILGENEVE PUBLIC, 23
 
 rsGE K 1 03: Loi sur la santé (LS)
+4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière
+
+appropriée de l’issue de la procédure concernant l’un de ses employés.
 Art. 133(23) Sanctions administratives – Exécution
 Les décisions définitives infligeant une amende administrative en application de la présente loi et celles mettant
 à la charge des intéressés les frais de travaux d’office ou des émoluments sont assimilées à des jugements
@@ -1517,15 +1526,15 @@ Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre
 1988;
-c) la loi sur les prélèvements et les transplantations d’organes et de tissus, du 28 mars 1996;(a)
+c) la loi sur les prélèvements et les transplantations d’organes et de tissus, du 28 mars 1996; (a)
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du
 domaine médical, du 11 mai 2001;
-f) la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les
-épidémies), du 14 décembre 1978.(23)
 Source SILGENEVE PUBLIC, 24
 
 rsGE K 1 03: Loi sur la santé (LS)
+f) la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les
+épidémies), du 14 décembre 1978.(23)
 Art. 137 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 138 Dispositions transitoires
@@ -1581,8 +1590,6 @@ n.t. : 58/1, 58/3
 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a,
 125A, 125B;
 n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2,
-99/2d, 100/2, 120, chap. XI, 126/1 phr. 1,
-127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1.
 
 Date
 d'adoption
@@ -1643,6 +1650,8 @@ vigueur
 Source SILGENEVE PUBLIC, 25
 
 rsGE K 1 03: Loi sur la santé (LS)
+99/2d, 100/2, 120, chap. XI, 126/1 phr. 1,
+127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1.
 134/1 phr. 1, 135/1;
 a. : 41
 16. n.t. : 61, 62, 63, 64
@@ -1684,6 +1693,7 @@ n.t. : section 1 du chap. VI, 71 (note),
 a. : 71A, 72A, 80A, 98
 29. n. : 13A
 30. n. : 122A
+31. n. : (d. : 121/3-5 >> 121/4-6) 121/3
 
 29.01.2016
 18.03.2016
@@ -1725,8 +1735,10 @@ a. : 71A, 72A, 80A, 98
 
 28.01.2021
 18.03.2022
+23.09.2022
 
 27.03.2021
 14.05.2022
+19.11.2022
 
 Source SILGENEVE PUBLIC, 26
